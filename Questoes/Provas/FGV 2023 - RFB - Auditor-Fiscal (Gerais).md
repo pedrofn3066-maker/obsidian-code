@@ -226,8 +226,8 @@
 > > **(C) F – T – F.** O texto diz que decisões fiscais <mark style="background:#fff88f">envolvem escolhas morais</mark> que o ensino tradicional não prepara; e que os filósofos, desde o século XVIII, divergem.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Língua Inglesa#Interpretação de texto]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria; nota em esqueleto
+> > [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] — vinculado (Nota 01 Lote A; `## Interpretação de texto` `[prova:: 3]`)
+> > **Fonte:** resolução própria + `1. Noções Iniciais de Inglês.md` (p. 15–21)
 
 ### Q12
 
@@ -246,8 +246,8 @@
 > > **(A)** "Garner" é celeiro: "garnering" vem de <mark style="background:#fff88f">armazenar grãos</mark>, e daí juntar, obter. As demais brincam com palavras parecidas (garret, garland, garnet, garrison).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Língua Inglesa#Adjetivos, advérbios e afixos]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria; nota em esqueleto
+> > [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] — vinculado (Nota 03 Lote B; `## Adjetivos, advérbios e afixos` `[prova:: 3]`)
+> > **Fonte:** resolução própria + `3. Conjunções, Adjetivos, Advérbios,.md` (p. 33–37)
 
 ### Q13
 
@@ -266,8 +266,8 @@
 > > **(E)** "Fair" = justo, adequado: <mark style="background:#fff88f">befitting</mark>. Bewildering, befuddling e bemusing = confuso; beguiling = sedutor.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Língua Inglesa#Adjetivos, advérbios e afixos]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria; nota em esqueleto
+> > [[P1 - Língua Inglesa#Adjetivos: posição, substantivação (the + adjetivo), formação (-ing × -ed, sufixos) e léxico FGV]] — vinculado (Nota 03 Lote A; `## Adjetivos, advérbios e afixos` `[prova:: 3]`)
+> > **Fonte:** resolução própria + `3. Conjunções, Adjetivos, Advérbios,.md` (p. 8–13)
 
 ### Q14
 
@@ -286,8 +286,8 @@
 > > **(B)** "Regardless of" ≈ <mark style="background:#fff88f">despite</mark>. "Alike" = igualmente; "whereas" = ao passo que; "however" = porém; "concerning" = a respeito de.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Língua Inglesa#Verbos frasais e conjunções]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria; nota em esqueleto
+> > [[P1 - Língua Inglesa#Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão]] — vinculado (Nota 03 Lote A; `## Verbos frasais e conjunções` `[prova:: 1]`)
+> > **Fonte:** resolução própria + `3. Conjunções, Adjetivos, Advérbios,.md` (p. 3–7) e `2. Formação de Frases, Substantivos,.md` (p. 51)
 
 ### Q15
 
@@ -328,8 +328,8 @@
 > > **(D)** O texto traz <mark style="background:#fff88f">um alerta e uma saída</mark> (o comércio como caminho para a resiliência climática). (A) fala em repreensão; (B) em rejeição; (C) em queixa; (E) em ressalva.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Língua Inglesa#Interpretação de texto]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria; nota em esqueleto
+> > [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] — vinculado (Nota 01 Lote A; `## Interpretação de texto` `[prova:: 3]`)
+> > **Fonte:** resolução própria + `1. Noções Iniciais de Inglês.md` (p. 15–21)
 
 ### Q17
 
@@ -348,8 +348,8 @@
 > > **(C)** Para o autor, a situação <mark style="background:#fff88f">deve mudar depressa</mark> ("we must immediately rethink"). As demais minimizam o problema.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Língua Inglesa#Interpretação de texto]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria; nota em esqueleto
+> > [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] — vinculado (Nota 01 Lote A; `## Interpretação de texto` `[prova:: 3]`)
+> > **Fonte:** resolução própria + `1. Noções Iniciais de Inglês.md` (p. 15–21)
 
 ### Q18
 
@@ -368,8 +368,8 @@
 > > **(D)** "The poorest" está no <mark style="background:#fff88f">superlativo</mark>, como "the most comfortable". (A) "more attentive" e (E) "fewer" são comparativos; (B) "fine" e (C) "many" estão no grau normal.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Língua Inglesa#Adjetivos, advérbios e afixos]] — marcado (tracker `[prova:: N]`; nota em esqueleto)
-> > **Fonte:** resolução própria; nota em esqueleto
+> > [[P1 - Língua Inglesa#Graus dos adjetivos: comparativos, superlativos, irregulares (farther × further) e Q18 AFRFB 2023]] — vinculado (Nota 03 Lote A; `## Adjetivos, advérbios e afixos` `[prova:: 3]`)
+> > **Fonte:** resolução própria + `3. Conjunções, Adjetivos, Advérbios,.md` (p. 13–19)
 
 ### Q19
 

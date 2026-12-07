@@ -23,20 +23,1012 @@ status: esqueleto
 ---
 
 ## Interpretação de texto
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
+- Ficha RFB/FGV (`fichado` — 121/121 p. absorvidas): [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]]
+
+### Cognatos verdadeiros, falsos cognatos (false friends) e vocabulário fiscal-econômico de base
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Cognatos verdadeiros (*true friends*):** palavras similares ao português na grafia e no significado (ex.: *estimated*, *million*, *authorities*, *apparently*, *athleticism*, *creativity*, *offensive*, *elusive*). Reduzem a carga lexical na leitura — em prova, o foco de estudo recai sobre <mark>falsos cognatos e vocabulário recorrente não cognato</mark> (`1. Noções Iniciais de Inglês.md`, p. 8, 12–15).
+- **Falsos cognatos (*false friends*):** palavras parecidas com o português na grafia, mas com **significado diferente** (`1. Noções Iniciais de Inglês.md`, p. 8: *"por causa de um falso cognato, pode-se perder uma questão"*). As bancas raramente distinguem *falso cognato* de *falso amigo do tradutor* — cobram diretamente o sentido ou sinônimo em contexto (p. 12).
+- **Quadro integral dos 50 falsos cognatos do PDF 1 (p. 10–12) + pares corretos que a banca explora:**
+
+| Termo em inglês | Significado real | Armadilha / palavra correta para o "parecido" |
+|---|---|---|
+| `actually` | <mark>na verdade, de fato</mark> | ≠ atualmente (*currently*) |
+| `alms` | esmola | ≠ almas (*souls*) |
+| `anthem` | hino | ≠ antena (*antenna*) |
+| `application` | inscrição, requerimento | ≠ aplicação financeira (*investment*) |
+| `argument` | discussão (ou argumento) | ≠ apenas argumento pacífico |
+| `assist` | ajudar, amparar, auxiliar | ≠ assistir (*watch/attend*) |
+| `baton` | cassetete, bastão, batuta | ≠ batom (*lipstick*) |
+| `cigar` | charuto | ≠ cigarro (*cigarette*) — IBFC 2022 |
+| `collar` | colarinho, coleira | ≠ colar (*necklace*) |
+| `college` | faculdade | ≠ colégio (*high school*) |
+| `compliment` | elogio | ≠ complemento (*complement*) |
+| `comprehensive` | <mark>amplo, extenso, abrangente</mark> | ≠ compreensivo (*understanding*) |
+| `confident` | confiante | ≠ confidente (*confidant, confider*) — IBFC 2022 |
+| `costume` | fantasia, traje; vestir a caráter | ≠ costume/hábito (*custom/habit*) |
+| `data` | <mark>dados</mark> (números, informações) | ≠ data do calendário (*date*) |
+| `deception` | <mark>fraude, enganação, tramóia</mark> | ≠ decepção (*disappointment*) — IBFC 2022 |
+| `dessert` | sobremesa | ≠ deserto (*desert*) |
+| `exit` | sair, descer, saída | ≠ êxito (*success*) |
+| `expert` | especialista, perito | ≠ esperto (*smart/clever*) |
+| `exquisite` | <mark>refinado, belo</mark> | ≠ esquisito (*weird/strange*) |
+| `eventually` | <mark>posteriormente, finalmente</mark> | ≠ eventualmente (*occasionally*) |
+| `fabric` | tecido | ≠ fábrica (*factory/plant*) |
+| `grip` | agarrar firme | ≠ gripe (*flu*) |
+| `hazard` | <mark>perigo, arriscar</mark> | ≠ azar (*bad luck*) |
+| `income tax return` | <mark>declaração de imposto de renda</mark> | ⚠️ `return` = "declaração" **apenas no contexto tributário** (p. 11) |
+| `interest` | <mark>juros</mark> (ou interesse) | ⚠️ Em finanças/tributação, costuma ser **juros** |
+| `journal` | periódico, revista especializada | ≠ jornal diário (*newspaper*) |
+| `legend` | lenda | ≠ legenda (*subtitle/caption*) |
+| `library` | biblioteca | ≠ livraria (*bookstore*) |
+| `magazine` | revista | ≠ loja/magazine (*department store*) |
+| `notoriety` | notoriedade (**sentido negativo**) | Fama por algo ruim |
+| `notorious` | famoso por algo **ruim/negativo** | ≠ *famous* (sentido positivo) |
+| `office` | escritório (ou cargo/repartição) | ≠ ofício/oficina (*trade/workshop*) |
+| `parents` | pais (pai e mãe) | ≠ parentes (*relatives*) |
+| `particular` | específico | ≠ privado (*private*) |
+| `plant` | planta, **fábrica/usina** | Em economia/indústria = fábrica |
+| `policy` | <mark>política (diretrizes)</mark> / apólice | ≠ polícia (*police*) |
+| `prejudice` | <mark>preconceito</mark> (ou prejuízo jurídico em *without prejudice*) | ≠ prejuízo financeiro comum (*loss/damage*) |
+| `pretend` | <mark>fingir</mark> | ≠ pretender (*intend*) — IBFC 2022 |
+| `pull` | puxar | ≠ pular (*jump*) |
+| `push` | empurrar | ≠ puxar (*pull*) |
+| `rate` | <mark>taxa</mark> / alíquota / índice | ≠ rato (*rat*) |
+| `realize` | <mark>estar ciente de, perceber, dar-se conta de</mark> | ≠ realizar no sentido geral (*accomplish*; em contabilidade pode ser realizar lucro) |
+| `recipient` | destinatário, recebedor, premiado | ≠ recipiente (*container*) |
+| `relative` | parente | ≠ apenas "relativo" |
+| `sensible` | <mark>sensato(a)</mark> | ≠ sensível (*sensitive*) |
+| `several` | <mark>vários(as)</mark> | ≠ severo (*severe*) |
+| `tax` | <mark>imposto / tributo</mark> | ⚠️ ≠ taxa (*fee/rate*) |
+| `temper` | estado de humor | ≠ tempero (*seasoning/spice*) |
+| `vegetables` | verduras, legumes | ≠ vegetais em sentido botânico amplo |
+
+- **Quadro de vocabulário-base e sinônimos recorrentes (p. 7–8 e p. 31 — foco fiscal e econômico):**
+
+| Vocabulário | Sinônimos no PDF | Tradução |
+|---|---|---|
+| `allow` | `permit`, `acknowledge` | permitir, autorizar, reconhecer |
+| `assessment` | `evaluation` | avaliação (em tributário: lançamento/avaliação) |
+| `average` | `typical` | típico, comum, médio(a), mediano |
+| `bill` | — | conta, cédula, **projeto de lei** |
+| `boost` | `push up` | encorajar, estimular, impulsionar |
+| `budget` | `financial plan` | **orçamento** |
+| `choose` | `pick` | escolher |
+| `clean` | `wash`, `organize` | limpar, limpo, arrumar |
+| `decrease` | `fall`, `drop`, `slow`, `slash`, `slump`, `tumble`, `dwindle` | diminuir, cair, declinar, definhar, decrescer; queda, baixa |
+| `duty` | `tax`, `levy` | dever, obrigação, **imposto / direito aduaneiro** |
+| `fee` | `rate` | **taxa** |
+| `fine` | `financial penalty`; `well` | **multa**, multar; bem |
+| `goods` | `merchandise` | **mercadorias**, produtos |
+| `growth` | `development` | crescimento, desenvolvimento |
+| `halt` | `stop`, `cease` | parar, cessar |
+| `improve` | `enhance`, `get better` | melhorar, aprimorar |
+| `income` | `salary`, `wages`, `gains` | salário, remuneração, **renda** |
+| `increase` | `go up` | aumentar |
+| `manage` | `run` | administrar |
+| `power` / `power off` | `electricity` / `shut down` | luz, energia / desligar |
+| `raise` | `boom`, `increase`, `swell` | aumentar, crescer, expandir |
+| `research` | `investigate` | pesquisa, pesquisar |
+| `sluggish` | `slow` | lento, estagnado |
+| `surveillance` | `watch` | **vigilância, fiscalização** |
+| `turmoil` | `disturbance` | instabilidade, turbulência |
+| `wage` | `income` | salário, remuneração |
+
+> [!tip] Lupa — Tripla armadilha fiscal-aduaneira e regra de ouro dos *false friends*
+> 1. **Tributos em inglês não espelham o português:** `tax` = imposto/tributo (nunca "taxa"); `fee` e `rate` = taxa/alíquota; `duty` = direito aduaneiro/imposto (ou dever); `fine` = multa; `interest` = juros; `income tax return` = **declaração** de imposto de renda (`return` só assume o sentido de "declaração" no contexto tributário, p. 11).
+> 2. **Falsos cognatos que viram questão direta:** *IBFC 2022 (SEC-BA)* pediu o **único cognato verdadeiro** entre `cigar`, `offensive`, `deception`, `confident` e `pretend` → gabarito **`offensive`** (p. 12–14). *CESPE 2023 (TBG)* confirmou que `elusive` é cognato verdadeiro de *"elusivo"* (difícil de definir/capturar, p. 14–15).
+
+- **Pontes:** [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]].
+
+### Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quatro camadas de decodificação textual (p. 16–18):**
+  1. **Cognatos verdadeiros** (ex.: *creativity*, *necessity*).
+  2. **Palavras conhecidas / empréstimos assimilados** (*know-how*, *marketing*, *upgrade*, *break*, *fast-food*).
+  3. **Dedução pelo contexto anterior e/ou posterior:** essencial para termos polissêmicos — ex.: `traffic` só vira *"tráfego de dados"* quando precedido por *"Our broadband speed isn't fast enough"*; `balloon` só se define com especificadores (*spy balloon* → *Chinese spy balloon* → *shot down by U.S. military fighter jets*, p. 16–17).
+  4. **Intuição + conhecimento de mundo + estrutura da oração:** a ordem canônica em inglês é <mark>Sujeito + Verbo + Complemento (`S + V + C`)</mark>, que ancora a leitura mesmo diante de vocabulário desconhecido (p. 18, 30).
+- **Modificadores decisivos e paráfrase por sinônimos (p. 17, 20–21):**
+  - ⚠️ **Uma única palavra muda o valor de verdade da frase:** trocar *"The Chinese spy balloon"* por *"The **suspected** Chinese spy balloon"* desloca o texto de afirmação categórica para **hipótese/suposição** (*suspected* ≈ *supposed* ≈ *alleged*). Em itens V/F da FGV, a banca explora exatamente esse deslocamento de certeza/modalidade.
+  - **Sinônimos preservam a interpretação:** trocar `spy` por `surveillance` não altera o sentido; a maioria das questões usa **sinônimos nos enunciados e alternativas** em vez de copiar o texto (p. 17). Na *CESPE EMBRAPA 2025* (p. 20–21), *"help extrapolate their applications to other conditions and locations"* foi parafraseado corretamente como *"can be of use and interest to farming communities somewhere else"*.
+- **Técnicas de leitura rápida e estratégia de prova (p. 18–20, 30):**
+
+| Técnica / Estratégia | O que faz | Quando usar na prova |
+|---|---|---|
+| **Skimming** | Leitura rápida e panorâmica para captar a <mark>ideia geral / pensamento dominante</mark> do autor | Questões de objetivo do texto (*aim of the text*), título ou postura global |
+| **Scanning** | Varredura direcionada ("como um scanner") buscando <mark>dado específico</mark> (nome, data, fato, trecho citado) | Questões que indicam parágrafo, termo sublinhado ou assertiva pontual; ao achar, **ler a sentença inteira** |
+| **Ler primeiro as questões** | Ir ao texto já sabendo quais palavras e ideias procurar | Economiza tempo e evita leitura passiva |
+| **Título, subtítulo e 1ª frase dos parágrafos** | Concentram a tese / ideia central do texto | Sempre antes de mergulhar nos detalhes |
+| **Clue / link words (palavras-chave)** | Conectivos e marcas de ênfase (`but`, `because`, `best`, `worst`, `the most`, `if/whether`, nomes, datas, negrito/itálico/aspas) | Apontam viradas argumentativas, exceções e comparações cobradas nas alternativas |
+
+- **Aplicação direta na prova AFRFB 2023 (FGV — 3 questões de interpretação):**
+  - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]] (*Text I — Adding ethics to public finance*, IMF 2022 — sequência V/F **`F – T – F`**):
+    - **I (F):** *impervious to moral considerations* contradiz *"intrinsically reflect moral choices"*.
+    - **II (T):** *wanting as regards moral choices* parafraseia *"crucial but ultimately insufficient perspectives on how humans make moral choices"*.
+    - **III (F):** *on the same page* contradiz o contraste entre Hume/Smith (*sentiments are integral*) e *"But most later philosophers in the Western tradition sought to base morality on reason alone"*.
+  - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q16]] (*Text II — How trade can become a gateway to climate resilience*, WEF 2022 — objetivo do texto): **`a warning and a way out`** (alerta sobre perdas em café/cacau/fome + saída via comércio resiliente ao clima; elimina tons distorcidos como *scolding*, *dismissal*, *grievance*, *disclaimer*).
+  - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]] (*Text II* — posição do autor): **`ought to shift promptly`** parafraseia *"We must immediately rethink"* (equivalência de modal `must` ≈ `ought to` + advérbio `immediately` ≈ `promptly`; demais alternativas minimizam o problema: *shrugged off*, *taken lightly*, *overlooked*).
+
+> [!tip] Lupa — Padrão FGV de interpretação na RFB (Q11, Q16, Q17)
+> A FGV raramente pergunta por cópia literal: ela testa compreensão via **paráfrase lexical de alto registro** (*insufficient* → `wanting`; *must immediately rethink* → `ought to shift promptly`; *divergence* × `on the same page`) e usa textos reais de organismos econômicos internacionais (**IMF**, **WEF**) com vocabulário fiscal/comercial. Em V/F (Q11), cheque primeiro os **conectivos de contraste** (`However`, `But`) e **palavras de polaridade absoluta** (`impervious`, `on the same page`).
+
+- **Pontes:** [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q16]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]] · [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]].
+
+### Compreensão de textos não verbais e mistos (cartuns, tirinhas e infográficos)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Linguagem não verbal:** comunica sem palavras, por meio de figuras, ícones, rótulos, logotipos, gestos, mímicas, placas de sinalização, pintura e cores (ex.: símbolo de proibição do mosquito da dengue/zika, p. 21–23).
+- **Textos mistos (verbal + não verbal):** cartuns, tirinhas, anúncios publicitários, campanhas e infográficos combinam imagem e texto escrito. **Regra de prova:** <mark>a informação decisiva pode estar apenas na imagem</mark>, ausente no texto verbal (p. 21–24).
+  - *CESPE 2024 (MMA — tirinha):* o diálogo fala apenas em *"testing your products on animals"* e *"self-confidence"*; só o desenho no último quadrinho revela que o produto testado são **óculos de sol** (*sunglasses*) — gabarito **Certo** (p. 23–25).
+- **Leitura rigorosa de infográficos e dados numéricos (2 questões CESPE 2025 EMBRAPA, p. 26–28):**
+  - **Não inventar comparação não declarada:** afirmar que *"droughts, floods and unpredictable weather become more common"* **não** autoriza concluir que *"droughts are happening **as fast as** floods"* → gabarito **Errado** (p. 26).
+  - ⚠️ **Armadilha percentual clássica:** *"Need to produce more food – as much as 70% more than today"* (até 70% **a mais** que hoje até 2050) **não** significa que hoje os agricultores *"only produce 30% of the expected food"* → gabarito **Errado** (p. 27–28).
+- ⚠️ **Notas de revisão sobre typos na transcrição do PDF 1 (p. 25–28):** na tradução da tirinha (p. 25) saiu `boots` em vez de `boosts` (*boosts their self-confidence*); no enunciado da p. 27 saiu `form` por `from`; e na p. 28 saiu `our word` por `our world`.
+
+> [!tip] Lupa — Armadilha quantitativa em infográficos e textos econômicos
+> Em inglês, **`70% more than today`** significa crescimento relativo (`+70%`, ou `1,7 ×` a produção atual), jamais complemento para `100%` (`100% − 70% = 30%`). Da mesma forma, listar dois fenômenos crescendo juntos (*"droughts and floods become more common"*) não estabelece relação de igualdade (`as fast as`) nem de superioridade entre eles.
+
+- **Pontes:** [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]].
+
+### Fatores pragmáticos na construção da textualidade: paráfrase, paródia, citação e estilização
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O PDF 1 (seção `1.6`, p. 29–30) apresenta 4 recursos pragmático-intertextuais cobrados na construção de sentido:
+
+| Recurso | Termo em inglês | Definição objetiva | Exemplo no PDF (p. 29–30) |
+|---|---|---|---|
+| **Paráfrase** | `Paraphrase` | Reescrita com **outras palavras**, <mark>mantendo o mesmo significado</mark> | *"She said she was tired."* → *"She mentioned that she felt exhausted."* |
+| **Paródia** | `Parody` | Imitação **humorística ou satírica** de obra original, exagerando elementos para efeito cômico | *"Eat It"* (paródia de *"Beat It"*); *"Bored of the Rings"* (paródia de *The Lord of the Rings*) |
+| **Citação** | `Quotation` | Repetição **exata** das palavras de outro autor, em regra com atribuição | *"To be, or not to be, that is the question."* — William Shakespeare |
+| **Estilização** | `Stylization` | Adaptação ou modificação de obra/estilo para criar **efeito particular** ou adequá-la a propósito/contexto específico | *A modern stylization of Shakespeare's "Romeo and Juliet" set in the 21st century.* |
+
+> [!tip] Lupa — Confronto rápido dos 4 mecanismos
+> - **Mudou as palavras, preservou a ideia?** → **Paráfrase** (*paraphrase*) — é o mecanismo-base das alternativas corretas da FGV.
+> - **Manteve as palavras literais com autoria?** → **Citação** (*quotation*).
+> - **Subverteu/exagerou com humor ou sátira?** → **Paródia** (*parody*).
+> - **Recriou/adaptou o estilo ou ambientação sem fins necessariamente satíricos?** → **Estilização** (*stylization*).
+
+- **Pontes:** [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] · [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]].
+
+### Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro completo dos 25 verbetes da seção `1.9` (`1. Noções Iniciais de Inglês.md`, p. 116–119 — tradução + sinônimo FGV):**
+
+| Vocabulário | Sinônimo FGV (p. 118–119) | Tradução (p. 116–117) |
+|---|---|---|
+| `abroad` | `overseas` | no exterior, fora do país |
+| `address` | `location`, `give attention to`, `give a speech` | endereço; **abordar, dar atenção a, discursar** |
+| `avoid` | `prevent` | evitar |
+| `borrow` | `take temporarily` | pedir/tomar/pegar emprestado |
+| `breakthrough` | `major progress or advance` | grande avanço/progresso, revelação |
+| `court` | `law court` | tribunal |
+| `dangerous` | `perilous` | perigoso |
+| `hazard` | `danger` | perigo, risco |
+| `increase` | `rise` | aumentar, subir |
+| `manage` | `carry off` | administrar, gerenciar |
+| `mistake` | `misunderstand` | errar, confundir-se |
+| `offspring` | `children`, `result` | descendente, filhos, crianças, resultado |
+| `phase-out` | `gradual elimination` | <mark>eliminação gradual</mark> |
+| `requirement` | `prerequisite` | requisito, demanda, exigência |
+| `research` | `study` | pesquisa, estudo, análise |
+| `rise` | `go up` | subir, aumentar, elevar |
+| `scanty` | `meager` | escasso |
+| `shrink` | `decrease` | encolher, diminuir |
+| `sponsor` | `patron` | patrocinador |
+| `statement` | `declaration` | declaração, comunicado |
+| `target` | `goal`, `objective` | alvo, objetivo |
+| `thrive` | `flourish`, `prosper`, `grow` | desenvolver-se, prosperar |
+| `tool` | `instrument`, `methods` | ferramenta, recurso, meio |
+| `trigger` | `spark`, `provoke` | provocar, desencadear |
+| `ubiquitous` | `widespread`, `everywhere` | <mark>generalizado, ubíquo, espalhado, amplo</mark> |
+
+- **15 equivalências lexicais e expressões cobradas diretamente nas 33 questões FGV da seção `1.8` (p. 32–113) + `1.10` (p. 119–120):**
+
+| Expressão / termo no texto | Equivalente FGV (gabarito) | Prova FGV |
+|---|---|---|
+| `cry wolf` (título *The Economist*) | <mark>`issue a false alarm`</mark> | Câmara 2023 (Inf. Leg.) |
+| `astonishing` (*astonishing breakthroughs*) | `striking` | Câmara 2023 (Inf. Leg.) |
+| `on the economic scrapheap` | `downcast` (abatido) | Câmara 2023 (Inf. Leg.) |
+| `upheaval` | `turmoil` (turbulência/convulsão) | Câmara 2023 (Inf. Leg.) |
+| `as yet` (*there is as yet little evidence*) | <mark>`thus far`</mark> (até agora) | Câmara 2023 (Inf. Leg.) |
+| `Despite this` | `However` (contraste) | Pref. SJC 2026 |
+| `seed` (sentido figurado / *sow the seed*) | `sowing` (semear) | Câmara 2023 (Ass. Social) |
+| `has sparked debates` | `triggered` (desencadeou) | Câmara 2023 (Ass. Social) |
+| `phasing out` | `gradual` (processo gradual) | Câmara 2023 (Ass. Social) |
+| `poised` (*poised to address*) | <mark>`ready`</mark> (prestes a / pronto) | Câmara 2023 (Consultor) |
+| `between the proverbial rock and hard place` | `thorny position` (posição espinhosa) | Câmara 2023 (Consultor) |
+| `clutched bloodwood truncheons` | `grabbed their cudgels` | Câmara 2023 (Consultor) |
+| `harbor` (*harbor negative feelings*) | <mark>`hold`</mark> (nutrir/guardar) | Senado Federal 2022 |
+| `taxing` (situação desgastante) | <mark>árduo, exaustivo, exigente</mark> (⚠️ ≠ tributar) | EPE 2024 |
+| `feign` (Resumo `1.10`, p. 120) | `pretend` (fingir) | Resumo FGV `1.10` |
+
+- **Destaques gramaticais-lexicais do Resumo FGV (`1.10`, p. 119–120):**
+  - `yet` como **advérbio** = *já, ainda*; `yet` como **conjunção** = <mark>*mas, contudo, porém* (`but`)</mark>.
+  - `in addition` = `moreover` (além disso, ademais); `through` = `by means of` (por meio de, através de).
+  - Formação por sufixo: `sun` + `-y` → `sunny` (ensolarado); `cloud` + `-less` → `cloudless` (sem nuvem).
+  - Grau: `least` = superlativo de inferioridade; `more` = comparativo.
+  - Par antônimo recorrente em enunciados FGV: `cognizant` (ciente, informado) × `incognizant` (desinformado, desconhecedor — cobrado na Câmara 2023).
+  - Outros termos de alto registro em `1.10`: `sizzling` (escaldante/crepitante) e `skirmish` (escaramuça, conflito/confronto — cobrado na Câmara 2023).
+
+> [!tip] Lupa — Polissemia traiçoeira em provas FGV de alto nível
+> 1. **`taxing`** (EPE 2024): em texto sobre seca extrema na Amazônia, significa **exaustivo/árduo/desgastante**, não "tributando".
+> 2. **`harbor`** (Senado 2022 e EPE 2024): como verbo, significa **nutrir/abrigar/guardar** (`hold`), não "porto".
+> 3. **`address`** (Câmara 2023 e `1.9`): como verbo, significa **abordar/tratar/enfrentar** ou **discursar**, não "endereçar".
+> 4. **`yet`** (`1.10`): não traduza automaticamente como "ainda" — no início de oração ou após vírgula, funciona como conjunção adversativa (= `but`/`however`).
+
+- **Pontes:** [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]] · [[P1 - Língua Inglesa#Adjetivos, advérbios e afixos]] · [[P1 - Língua Inglesa#Verbos frasais e conjunções]].
+
+### Interpretação de textos (FGV): mapa de cobrança (39 questões do PDF 1 — 33 FGV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inventário integral do PDF 1 (`1. Noções Iniciais de Inglês.md`, 121 p.): 39 questões distintas** (0 duplicatas):
+  - **Parte teórica (`1.3`–`1.5`, p. 12–28) — 6 questões:** 1 IBFC 2022 (SEC-BA — cognatos) + 5 CESPE/CEBRASPE (2023 TBG — cognato `elusive`; 2024 MMA — tirinha verbal + não verbal; 2025 EMBRAPA — 1 inferência + 2 infográfico).
+  - **Bateria comentada FGV (`1.8`, p. 32–114) — 33 questões (100% FGV, 2022–2026) em 8 textos/tirinhas reais:**
+
+| Prova FGV | Fonte do texto | Qtd. | Itens cobrados |
+|---|---|---:|---|
+| Câmara dos Deputados 2023 (Analista — Inf. Legislativa) | *The Economist* (jun./2023) | 6 | 1 V/F (`T–F–T`), 1 expressão no título (`cry wolf`), 4 vocabulário/idioms (`striking`, `downcast`, `turmoil`, `thus far`) |
+| Prefeitura de São José dos Campos 2026 (Prof. II Inglês) | *Agência Brasil* (mai./2024) | 4 | 2 interpretação global (`limit it`, `harmful`), 1 antônimo (`faster` × `slower`), 1 conectivo (`Despite this` = `However`) |
+| Câmara dos Deputados 2023 (Analista — Ass. Social, Texto I) | *The Lancet* (2023) | 5 | 1 V/F (`T–F–T`), 2 vocabulário (`sowing`, `triggered`), 1 inferência (`feasible course of action`), 1 gramática — voz passiva (`has been paid`) |
+| Câmara dos Deputados 2023 (Analista — Ass. Social, Texto II) | *Science* (2023) | 3 | 1 V/F (`F–T–T`), 2 vocabulário (`ubiquitously` = `widespread`; `phasing out` = `gradual`) |
+| Câmara dos Deputados 2023 (Consultor Área I, Texto II) | *Reuters* (jun./2023 — DEI/ESG) | 3 | 1 assertivas I–II–III (`Only III`), 2 vocabulário/idiom (`poised` = `ready`; `rock and hard place` = `thorny position`) |
+| Câmara dos Deputados 2023 (Consultor Área I, Texto I) | *The Guardian* (set./2023) | 7 | 1 V/F (`T–T–F`), 1 referenciação (`next target` = `another warrior`), 4 inferência/detalhe/tom (`safeguard...`, `was aware...`, `cold, dry, and bright`, `skirmish`), 1 paráfrase (`clutched truncheons` = `grabbed cudgels`) |
+| Senado Federal 2022 (Analista Legislativo) | Tirinha *Dilbert* (ago./2022) | 2 | 1 ideia central de tirinha (`set too many hurdles quite wittingly`), 1 sinônimo verbal (`harbor` = `hold`) |
+| EPE 2024 (Gestão Corporativa) | *Science* (Amazônia) | 3 | 1 V/F (`F–F–T`), 2 inferência/vocabulário em contexto (`swiftly`, `taxing`) |
+
+- **Distribuição dos formatos na bateria FGV (`1.8`, 33 questões):**
+  - **Sinônimos, antônimos, conectivos e expressões em contexto:** **15/33 (45,5%)** — maior bloco individual.
+  - **Interpretação global, inferência, tom, tirinha e referenciação:** **11/33 (33,3%)**.
+  - **Blocos V/F (`T`/`F`) ou assertivas `I–II–III`:** **6/33 (18,2%)** — mesmo formato exato da [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]].
+  - **Gramática pontual em texto (voz passiva):** **1/33 (3,0%)**.
+- **Regra editorial FGV (`1.10`, p. 119):** <mark>100% dos textos da aula trazem vocabulário alinhado ao cargo ou à instituição do concurso</mark> (na AFRFB 2023: finanças públicas/ética tributária no *IMF* e comércio internacional/clima no *WEF*). A FGV também tem cobrado **tirinhas/cartuns** (como *Dilbert* no Senado 2022) e exige vocabulário formal/idiomático nas alternativas (`wittingly`, `swiftly`, `downcast`, `thorny`, `skirmish`, `felonious`, `wanting`, `befitting`, `imbued`).
+
+- **Pontes:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q16]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]] · [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]].
 
 ## Substantivos, artigos e pronomes
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`nao-lido`): [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]]
+- Ficha RFB/FGV (`fichado` — 154/154 p. absorvidas): [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]]
+
+### Formação de frases: ordem canônica (SVO/SVC), orações compostas (FANBOYS) e 4 inversões
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Oração simples (*simple sentence* / *independent clause* / *main clause*):** expressa pensamento completo com estrutura básica <mark>Sujeito + Verbo (`S + V`)</mark>, podendo expandir-se para **`SVO`** (sujeito + verbo + objeto direto/indireto: *He gave the box to the woman*) ou **`SVC`** (sujeito + verbo de ligação + complemento do sujeito ou adverbial: *My students are friendly*) (`2. Formação de Frases, Substantivos,.md`, p. 3).
+  - **Ordem indireta:** complementos adverbiais podem abrir a frase (*At noon during the summer my grandma wants BBQ for lunch*, p. 4).
+- **Oração composta (*compound sentence*):** une duas ou mais orações independentes por meio das **7 conjunções coordenativas (`FANBOYS`)** — <mark>`For`, `And`, `Nor`, `But`, `Or`, `Yet`, `So`</mark> — ou por **ponto e vírgula (`;`)** quando não há conjunção (*He works downtown in a school; his wife works in an office nearby*, p. 4).
+- **As 4 inversões clássicas do inglês frente ao português (p. 4–5):**
+
+| # | Ocorrência de inversão | Exemplo no PDF (p. 4–5) | Regra de leitura / tradução |
+|---|---|---|---|
+| 1 | **Perguntas** (inversão verbo/auxiliar + sujeito) | *Are you Brazilian?* | Inverter a ordem na tradução (*Você é brasileiro?*) |
+| 2 | **Negativa** (`not` **após** o verbo/auxiliar) | *I'm not Brazilian* | Em inglês `am not`; em português `não sou` |
+| 3 | **Adjetivo + substantivo** | *an American lawyer* | <mark>Adjetivo vem **antes** do substantivo</mark> (*advogado americano*) |
+| 4 | **Caso genitivo (`'s`)** | *John's computer is obsolete* | Traduzir **de trás para frente** (*o computador do João*) |
+
+> [!tip] Lupa — Leitura estrutural de períodos longos na FGV
+> Mesmo em textos densos do *IMF*, *WEF* ou *The Economist*, a espinha dorsal permanece `S + V + O/C`. Localize primeiro o verbo principal e leia grupos nominais com adjetivos acumulados ou `'s` **da direita para a esquerda**.
+
+- **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]] · [[P1 - Língua Inglesa#Verbos frasais e conjunções]].
+
+### Substantivos: classificação, contáveis × incontáveis, formação do plural e gênero
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Substantivos simples (*one-word nouns*) × compostos (*compound nouns*):** podem unir dois substantivos, substantivo + adjetivo ou substantivo + advérbio, juntos, separados ou com hífen — sem regra fixa de grafia (*sunrise*, *sunset*, *mother-in-law*, *sister-in-law*, *ice cream*, p. 5–6).
+  - **Plural de compostos:** em compostos do tipo `substantivo modificador + núcleo`, <mark>apenas a última palavra vai ao plural</mark> (ex.: `soda cans`, nunca *sodas can* ou *sodas cans* — *Instituto Darwin 2023*, p. 13–14).
+  - **Substantivos terminados em `-ing`:** precedidos de artigo ou determinante exercem função de **substantivo**, não de verbo (*"there isn't yet **an understanding** of..."* = "compreensão" — *CESPE MP-RO 2023*, p. 6–8).
+  - ⚠️ **Erro de letra no comentário do PDF 2 (p. 6–8):** na questão *CESPE MP-RO 2023* (`4001381959`), a alternativa correta é **`C) a noun`** (como consta no gabarito da p. 6), mas no comentário das p. 7–8 a professora trocou as letras C/D e escreveu `GABARITO: D`.
+- **Contáveis (*countable*) × incontáveis (*uncountable*, p. 9):**
+  - **Contáveis:** unidades individuais distintas, admitem plural (`two bottles of Italian wine`).
+  - **Incontáveis:** <mark>não recebem `-s` de plural</mark> (`wine`). Os 8 grupos típicos listados no PDF (p. 9): **líquidos** (*milk*, *water*), **ideias abstratas** (*advice*, *motivation*), **pó e grãos** (*rice*, *wheat*, *sand*), **substantivos de massa** (*furniture*, *hair*, *transportation*), **fenômenos naturais** (*snow*, *rain*, *weather*), **estados de ser** (*stress*, *childhood*), **gases** (*oxygen*, *air*) e **sentimentos** (*anger*, *happiness*).
+- **Regras de formação do plural (p. 10–14):**
+
+| Regra | Condição | Exemplos no PDF (p. 10–14) |
+|---|---|---|
+| Regra geral (`+s`) | Maioria dos substantivos | `books`, `months` |
+| `+es` | Terminados em **`ch`, `sh`, `s`, `ss`, `x`, `z`** | `classes`, `churches`, `sandwiches` |
+| Terminados em `-o` (`+es` vs. `+s`) | Sem regra fixa (memorização); maioria leva `+s` | **`+es` (6):** `cargoes`, `echoes`, `heroes`, `mosquitoes`, `potatoes`, `tomatoes` · **`+s` (8):** `autos`, `Eskimos`, `kilos`, `photos`, `pianos`, `radios`, `solos`, `studios` · **Duplo:** `volcanos` ou `volcanoes` |
+| Consoante + `y` → `-ies` | Retira `y` e soma `-ies` | `duty` → `duties` |
+| `-f` ou `-fe` → `-ves` | Em vários substantivos terminados em `f`/`fe` | `leaf` → `leaves`, `wolf` → `wolves` |
+| **Irregulares** | Sem regra (memorização) | `woman` → `women`, `mouse` → `mice`, `child` → `children`, `louse` → `lice`, `tooth` → `teeth`, `sheep` → `sheep` (invariável — *Igeduc 2023*, p. 12) |
+
+- **Gênero dos substantivos (*nouns gender*, p. 14–15):**
+  - **Invariáveis (mesma forma para masc./fem.):** `accountant` (contador/a), `engineer`, `janitor` (zelador/a), `lawyer`, `nurse`, `student`, `teacher`.
+  - **Variáveis:** `actor/actress`, `boy/girl`, `brother/sister`, `emperor/empress`, `father/mother`, `grandfather/grandmother`, `husband/wife`, `king/queen`, `man/woman`, `nephew/niece`, `policeman/policewoman`, `prince/princess`, `son/daughter`, `uncle/aunt`, `waiter/waitress`.
+
+> [!tip] Lupa — Três pegadinhas recorrentes em substantivos
+> 1. **Palavra em `-ing` com artigo/preposição (`an understanding`, `the filing`):** é **substantivo**, não verbo no contínuo.
+> 2. **Incontáveis que enganam falantes de português:** `advice` (conselho), `furniture` (mobília) e `transportation` (transporte) **não vão ao plural com `-s`**.
+> 3. **Plural igual ao singular:** `sheep` (ovelha/ovelhas — *Igeduc 2023*).
+
+- **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]].
+
+### Caso genitivo ('s): posse simples, plural, posse conjunta × separada e confronto com contrações
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regras do caso genitivo / possessivo (p. 16):**
+  - **Singular:** acrescenta-se **`'s`** ao possuidor (*The Queen's palaces* = os palácios da rainha).
+  - **Plural regular terminado em `-s`:** acrescenta-se <mark>apenas o apóstrofo (`'`)</mark> — mudar a posição do apóstrofo muda o número (*The Queens' palaces* = os palácios **das rainhas**).
+  - **Nome próprio terminado em `-s`:** admite apenas `'` (*James' house*) ou `'s` (*James's house* — forma mais clara).
+  - **Substantivo implícito no final da frase:** dispensa repetição (*The blue house is James's [house]*).
+  - **Posse conjunta × posse separada (p. 16):**
+
+| Estrutura | Exemplo no PDF (p. 16) | Sentido |
+|---|---|---|
+| Apóstrofo **só no último nome** | *James and Mary's house* | **Posse conjunta** (a mesma casa pertence aos dois) |
+| Apóstrofo **em cada nome** | *Bob's and Mary's children* | **Posse separada** (os filhos de Bob e os filhos de Mary, distintos) |
+
+- **Confronto direto em prova — Genitivo `'s` × Contração de `is` / `has` (2 questões IBFC 2023, p. 17–20):**
+  - *IBFC 2023 (SEC-BA):* em *"Tesla's interest in electrical invention was spurred by his mother"*, `'s` é **caso genitivo** (posse/associação), não contração de *to be* ou *to have* (gabarito B).
+  - *IBFC 2023 (SEE-AC):* entre `It's better...` (`It is`), `There's a way...` (`There is`), `That's storing...` (`That is`) e **`Teacher's PowerPoint presentation`**, apenas a última traz caso genitivo (gabarito D).
+
+> [!tip] Lupa — Teste instantâneo para distinguir `'s` genitivo de contração
+> Se `'s` vem ligado a **substantivo/nome próprio** seguido de outro **substantivo** (sem verbo auxiliar de particípio/`-ing`), é **genitivo (posse)**: *Tesla's interest*, *Teacher's presentation*. Se vem em `It's`, `There's`, `That's` ou seguido de adjetivo/verbo/`-ing`/particípio, é **contração de `is` ou `has`**.
+
+- **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]].
+
+### Artigos (the, a, an) e Zero Article: critério fonético e nomes geográficos
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Artigo definido (`the` — o, a, os, as; singular ou plural, p. 21):**
+  - Refere-se a algo **específico**, já mencionado ou identificável pelo interlocutor (*to the meeting*; *the thief who stole her purse*).
+  - **Geografia com `the` (p. 21, 23):** ~1% dos países (com `United`, nome plural ou arquipélago: *the United States*, *the United Kingdom*, *the Netherlands*, *the Dominican Republic*, *the Philippines*); **rios, oceanos e mares** (*the Nile*, *the Pacific*); **pontos do globo** (*the Equator*, *the North Pole*); **áreas geográficas** (*the Middle East*); **desertos, florestas, golfos e penínsulas** (*the Sahara*, *the Black Forest*); **cadeias de montanhas** (*the Andes*, *the Rockies*, e *the Matterhorn*); **grupos de lagos** (*The Great Lakes*); **cadeias de ilhas** (*the Aleutians*, *the Hebrides*, *the Canary Islands*); e **sobrenomes de família no plural** (*The Smiths*).
+- **Artigos indefinidos (`a` / `an` — um, uma; apenas singular contável, sentido geral/não mencionado, p. 21–22):**
+  - **Regra de ouro:** <mark>a escolha entre `a` e `an` depende do **som (fonética em inglês)** da palavra seguinte, nunca da letra escrita</mark> (p. 21–22):
+
+| Artigo | Quando usar (critério fonético) | Exemplos e exceções clássicas do PDF (p. 22) |
+|---|---|---|
+| **`a`** | Antes de **som consonantal** em inglês (inclui semivogais `/j/` e `/w/`) | `a cat`, `a library`, `a window`, `a week` · **Vogal escrita com som `/j/`:** `a unicorn`, `a European`, `a eulogy`, `a union`, `a United front`, `a used book`, `a U.S. flag`, `a user` · **Vogal `o` com som `/w/`:** `a one-time charge` |
+| **`an`** | Antes de **som vocálico** em inglês (inclui **`h` mudo**) | `an Indian`, `an uprising`, `an island`, `an accountant`, `an invitation` · **`h` mudo:** `an heir`, `an honest`, `an hour`, `an honor`, `an honorable` |
+
+  - **Plural dos artigos indefinidos:** não existe plural de `a`/`an` — usa-se **`some`** (*some distant areas*) ou **Zero Article** (p. 22–23).
+  - ⚠️ **Nota sobre typo no PDF 2 (p. 22):** aparece *"a urologista"* (forma híbrida com português; o correto em inglês é `a urologist`, mantendo `a` pelo som `/j/`).
+- **Zero Article (omissão do artigo, p. 23–24):**
+  - **Dias da semana** (*Sunday is a fascinating day*).
+  - **Nomes de pessoas, maioria dos países/territórios, cidades, estados e ruas** (*Mary traveled to Rio*).
+  - **Lagos e baías individuais** (*Lake Erie* — exceto grupos como *The Great Lakes*).
+  - **Montanhas individuais** (*Mount Everest* — exceto cadeias como *the Andes*, *the Rockies* e *the Matterhorn*).
+  - **Continentes e ilhas individuais** (*Asia* — exceto cadeias de ilhas).
+  - **Antes de pronomes possessivos** (*My parents live in Brazil* — nunca *"the my parents"*).
+
+> [!tip] Lupa — Confronto `a` × `an` e omissão do artigo
+> Não decore "vogal = `an`, consoante = `a`": cheque o **som inicial em inglês** (`a European`, `a U.S. flag`, `a one-time charge` vs. `an hour`, `an honest`, `an heir`). E lembre que em inglês **não se usa `the`** antes de possessivos (*my*, *our*), dias da semana ou nomes próprios de pessoas/países simples (*Brazil*, *Mary*).
+
+- **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]].
+
+### Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro unificado de pronomes pessoais, reflexivos e possessivos (`2. Formação de Frases, Substantivos,.md`, p. 24–31, 53–54):**
+
+| Subject (sujeito) | Object (objeto) | Reflexive (reflexivo) | Possessive Adjective (acompanha subst.) | Possessive Pronoun (retoma subst.) |
+|---|---|---|---|---|
+| `I` | `me` | `myself` | `my` | `mine` |
+| `you` (sing.) | `you` | `yourself` | `your` | `yours` |
+| `he` | `him` | `himself` | `his` | `his` |
+| `she` | `her` | `herself` | `her` | `hers` |
+| `it` | `it` | `itself` | `its` | `its` *(raro isolado)* |
+| `we` | `us` | `ourselves` | `our` | `ours` |
+| `you` (pl.) | `you` | `yourselves` | `your` | `yours` |
+| `they` | `them` | `themselves` | `their` | `theirs` |
+
+- **Pontos de prova nos pessoais, reflexivos e possessivos (p. 25–31):**
+  - **`it` sujeito vazio:** usado sem antecedente nominal para clima, temperatura, tempo, distância ou circunstância (*It's necessary to uphold the law*; *It's been raining*, p. 25).
+  - ⚠️ **`It's` × `Its`:** `It's` = contração de `it is` (ou `it has`); `Its` (sem apóstrofo) = possessivo neutro (p. 26).
+  - **`they` / `them` neutro quanto ao gênero:** usado tanto para coisas quanto para pessoas quando não se sabe ou não se especifica o gênero (*If they call from the insurance company, tell them...*, p. 29).
+  - **Reflexivos:** recaem sobre o próprio sujeito (*she hurt herself*); `by + reflexivo` = *"por si só / sozinho"* (*it stopped by itself*); expressões fixas: *Enjoy yourselves!* / *Help yourself!* (p. 29–30).
+  - **Possessivo adjetivo × pronome substantivo:** *My wallet is the black one* (`my` antes do substantivo) × *The black wallet is mine* (`mine` substitui o substantivo, p. 30–31).
+- **Demonstrativos (p. 31–32):** `this` / `these` (perto — sing./pl.) e `that` / `those` (longe — sing./pl.); atuam como **pronome substantivo** antes de verbo (*This is my city*) ou **adjetivo demonstrativo** antes de substantivo (*This city is beautiful*).
+- **Interrogativos (p. 32):** `who` (quem), `whose` (de quem — posse), **`what`** (pergunta aberta/abrangente: *What can investors expect...*) × **`which`** (escolha **restrita** entre opções: *Which app is more secure: Telegram or WhatsApp?*).
+- **Pronomes relativos e referenciação textual (p. 32–37):**
+  - `who` = apenas **pessoas**; `whom` = pessoas, mais formal — <mark>após preposição, só se usa `whom` e não pode ser trocado por `that`</mark> (*He visited the local people, most of whom were illiterate*, p. 33).
+  - `whose` = **posse** ("cujo/a": *whose identity is known to us*).
+  - `which` = apenas **coisas, situações, objetos e animais**.
+  - `that` = **pessoas e coisas**; quando o relativo atua como objeto (seguido de pronome/sujeito), pode ser **omitido** (*Jairus is the man [who/whom/that] we met last week*, p. 33).
+  - **Cobrado em prova (referenciação — 2 questões *CESGRANRIO BB 2023*, p. 26–29, 33–37):**
+    - `4001849633`: *"Saving teaches goalsetting and planning. **It** emphasizes being prepared..."* → `It` retoma **`saving`** (gabarito A).
+    - `4001849854`: *"...by using predictive analysis, **which** is the central point of AI and ML"* → `which` retoma **`predictive analysis`** (gabarito C).
+
+> [!tip] Lupa — Técnica dupla de referenciação pronominal (FGV / CESGRANRIO)
+> Em questões de referenciação (*"the word in bold refers to"*): (1) **substitua** o pronome pelo termo candidato diretamente na oração e verifique o sentido; (2) **faça a pergunta ao verbo** da oração relativa/seguinte (*"O que é o ponto central da IA?"* → `predictive analysis`). E memorize a regra formal: **preposição + pessoa = `whom`** (jamais `that`).
+
+- **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]] · [[P1 - Língua Inglesa#Interpretação de texto]].
+
+### Pronomes indefinidos, uso de some × any e concordância verbal
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Famílias de pronomes indefinidos (p. 37–39):**
+  - **Pessoais:** `anyone / anybody` (alguém, qualquer pessoa), `everyone / everybody` (todos), `no one / none / nobody` (ninguém, nenhum), `somebody / someone` (alguém).
+  - **Impessoais:** `anything` (qualquer coisa, nada, tudo), `everything` (tudo), `nothing / none` (nada, nenhum), `something` (algo).
+  - **Lugares:** `anywhere` (qualquer lugar em interrogativas / nenhum lugar em negativas), `everywhere` (em todo lugar), `somewhere` (em algum lugar).
+  - **Em massa (sem plural):** `all`, `any`, `none`, `some`.
+- **Regras de uso — `some` × `any` (p. 39–40, 53):**
+  - **`some` (e compostos):** frases **afirmativas**; também em **interrogativas** quando for oferecimento, pedido ou quando se espera resposta positiva (*Do you need some help?*).
+  - **`any` (e compostos):**
+    1. **Negativas** (com auxiliar negativo `don't/doesn't/didn't` ou `to be + not`): significa **"nenhum(a)"** (*There aren't any mistakes*).
+    2. **Interrogativas** (em geral): significa **"algum(a)"** (*Are there any tellers working now?*).
+    3. **Afirmativas** em 3 hipóteses: (a) após **`if`**; (b) significando <mark>**"qualquer"**</mark> (*more than any other news organization*; *Pests are any plant or animal...*); (c) na presença de palavras de **sentido negativo** (*seldom*, *rarely*, *never*, *without*).
+- **Concordância verbal dos indefinidos (p. 40–41):**
+
+| Concordância verbal | Pronomes indefinidos (p. 41) | Exemplo no PDF (p. 41) |
+|---|---|---|
+| **Sempre singular** | `everybody`, `everyone`, `everything`, `somebody`, `anybody`, `nobody`, `each`, `every`, `much` | *Everything in banking **is** about handling data.* |
+| **Sempre plural** | `both`, `several`, `few`, `many`, `others` | *Both banks **have** thousands of customers.* |
+| **Singular ou plural** *(conforme referente)* | `most`, `all`, `none`, `any`, `some` | *Most of the book **is** interesting.* × *Most of the managers **were** in the bank.* |
+
+> [!tip] Lupa — Duas armadilhas clássicas nos indefinidos
+> 1. **`Everybody / Everyone / Everything` levam verbo no singular** (*Everyone is*, *Everything is*), mesmo traduzindo "todos/tudo".
+> 2. **`any` em frase afirmativa** não é erro — traduz-se por **"qualquer"** (ou acompanha *if* / termos restritivos como *seldom*, *rarely*, *without*).
+
+- **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]].
+
+### Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Confronto 1 — `FOR` × `TO` (p. 42–43):**
+
+| Preposição | Usos principais no PDF (p. 42–43) | Exemplo comparativo |
+|---|---|---|
+| **`FOR`** | Finalidade (*What is this box for?*); objetivo + **substantivo** (*for dinner*); duração de **tempo** (*for five hours*); **favor/benefício** em lugar de alguém | *I sent a letter **for** him* (= enviei em nome/benefício dele) · *He came over **for** dinner* |
+| **`TO`** | **Transferência** física (*going to the library*) ou de objeto (*gave the book to me*); **troca** (*talk to you*); objetivo + **verbo** (*to have dinner*) | *I sent a letter **to** him* (= destinatário da carta) · *He came over **to** have dinner* |
+
+- **Confronto 2 — `ABOVE` × `OVER` (p. 43–45):**
+  - *Atenção:* `over-` no início de palavra é **prefixo** (*overtime*, *overdose*), não preposição (p. 43).
+  - **`ABOVE`:** acima em qualquer direção, nível superior (*700 meters above sea level*), ponto em escala (*above mine*), **sem contato físico**, **sem movimento** (*hovered above*), temperaturas relativas a zero/média (*above zero*, *above average*), sentido figurado = *better than* (*above the law*).
+  - **`OVER`:** diretamente acima, **com contato ou cobertura** (*sheet over the baby*, *cream over the pie*), **com movimento** (*flies over the mountains*), ou sinônimo de <mark>**`more than`** com números/tempo</mark> (*Over 60% of voters*; *over 100kg*; *for over two hours*).
+- **Confronto 3 — `IN` × `ON` × `AT` (tempo, lugar e expressões-chave, p. 48–51):**
+
+| Preposição | Tempo | Lugar / contexto econômico | Expressões de prova |
+|---|---|---|---|
+| **`AT`** | Horas (*at 3 p.m.*); momento exato (*at this moment*); feriados/blocos (*at the weekend*, *at Christmas*, *at Easter*) | Ponto específico (*at the station*, *at the traffic lights*, *at the Brazilian office*); taxa/valor (*Selic rate **at** 11.00%*) | <mark>`at night`</mark> (noite genérica) × **`in the night`** (noite específica) |
+| **`ON`** | Dias da semana (*on Monday*); partes de um dia específico (*on Saturday afternoon*); datas completas (*on the 15th of November*) | Superfície / em cima de (*on*); lado (*on the left/right*); *on vacation* | <mark>`on time`</mark> = **pontualmente**, exatamente no horário |
+| **`IN`** | Meses (*in January*), estações (*in the spring*), anos/séculos/semanas (*in 1958*, *since its creation in 1930*) | Cidades, áreas, dentro de (*in this city*, *in New York*) | <mark>`in time`</mark> = **a tempo** (antes do prazo/início) |
+
+- **Confronto 4 — `DESPITE` × `IN SPITE OF` (p. 51–53):**
+  - São **sinônimos perfeitos de concessão/contraste** ("apesar de"), sem diferença de sentido (*Despite / In spite of doing awful...*; *Despite / In spite of increases...*).
+  - **Ponte direta com a AFRFB 2023:** na [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]], `regardless of` foi cobrado como equivalente a **`despite`**; na *Pref. SJC 2026* (PDF 1), `Despite this` equivaleu a `However`.
+  - **Expressão idiomática:** `in spite of oneself` = *"contra a própria vontade / involuntariamente"* (*I laughed... in spite of myself!*, p. 51).
+  - ⚠️ **Correção de erro de digitação no PDF 2 (p. 51 e 53):** o texto traz *"Spite of"* sem o `in`; a locução correta em inglês é sempre **`in spite of`** (e **`despite`** nunca leva `of` — jamais *despite of*).
+- **Outras preposições essenciais de lugar, movimento e texto (p. 46–47, 52):**
+  - **Lugar:** `between` (entre **dois**) × `among` (entre elementos de um **grupo**, fazendo parte) × `amid` (em meio a); `below / beneath / under / underneath` (abaixo/sob); `beside / next to / by` (ao lado/junto a); `inside / within` (dentro de); `outside` (fora); `away from` (longe de); `in front of` × `behind`; `at the front` × `at the back`.
+  - **Movimento e conectivos preposicionais:** `across` (através de / de través) × `through` (através de, atravessando); `along` (ao longo de); `around / round` (em volta); `from` (origem); `into` (para dentro de) × `out of` (para fora de); `onto` (para cima de); `off` (afastamento); `towards` (em direção a); `about` (sobre, cerca de); `according to` (de acordo com); `ahead of` (à frente de); `during` (durante); `past` (após, além de).
+
+> [!tip] Lupa — Quatro pegadinhas de preposição recorrentes na FGV
+> 1. **`on time` × `in time`:** `on time` = no horário exato (pontual); `in time` = antes do limite (a tempo de).
+> 2. **`over` + número/tempo = `more than`** (*over 60%* = mais de 60%).
+> 3. **`between` × `among` × `amid`:** dois pontos vs. grupo integrado vs. "em meio a".
+> 4. **`despite` (sem `of`) = `in spite of` ≈ `regardless of`** ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]]).
+
+- **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[P1 - Língua Inglesa#Verbos frasais e conjunções]].
+
+### Vocabulário, sinônimos e equivalências FGV (PDF 2: 26 verbetes + 16 pares de prova)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro completo dos 26 verbetes de `2.7` (`2. Formação de Frases, Substantivos,.md`, p. 57–59 — foco jurídico, fronteiriço e institucional):**
+
+| Vocabulário | Sinônimo FGV (p. 59) | Tradução (p. 57–58) |
+|---|---|---|
+| `avoid` | `stay away` | evitar |
+| `bill` | `proposed legislation` | **projeto de lei** |
+| `border` | `frontier line` | **fronteira** |
+| `burgle` | `break in`, `rob`, `steal from` | arrombar, assaltar |
+| `catch` *(passado: `caught`)* | `capture`, `grab`, `arrest` | capturar, prender |
+| `challenge` | `something difficult` | desafio |
+| `change` | `alter`, `transform` | mudar, trocar, substituir |
+| `courtroom` | `court` | sala de audiências do tribunal |
+| `dangerous` | `risky`, `hazardous` | perigoso |
+| `enable` | `empower` | possibilitar |
+| `figures` | `number`, `calculation` | <mark>números, dados</mark> |
+| `gun` | `handgun`, `shotgun` | arma de fogo |
+| `human rights` | `basic rights` | direitos humanos |
+| `lawyer` | `attorney` | advogado |
+| `look for` | `seek` | procurar |
+| `matter` | `subject` | assunto, questão |
+| `NGO` | `non-governmental organization` | ONG |
+| `raise` | `increase`, `promote` | aumentar, elevar, levantar, provocar |
+| `reach` | `achieve` | alcançar, atingir |
+| `request` | `solicitation` | solicitação, pedido |
+| `rescue` | — | resgate, resgatar, salvar |
+| `scout` | — | espiar, observar |
+| `seize` | — | <mark>confiscar, apreender, apoderar-se</mark> |
+| `seizure` | — | <mark>captura, apreensão</mark> |
+| `threat` | — | ameaça |
+| `witness` | — | testemunha, testemunhar |
+
+- **16 equivalências, conectivos e pegadinhas lexicais de `2.8` e `2.9` (p. 60–152):**
+
+| Expressão / termo | Equivalente / sentido FGV | Prova / fonte no PDF 2 |
+|---|---|---|
+| `actual` (*actual context*) | <mark>`genuine`</mark> (verdadeiro, real — ≠ "atual") | MRE 2015 · `2.9` |
+| `then` (*then UN secretary general*) | <mark>`former`</mark> (o então, ex-, anterior) | MRE 2015 · `2.9` |
+| `stunt` (*publicity stunt*) | `event` / truque ou golpe publicitário | MRE 2015 · `2.9` |
+| `rather than` | <mark>`instead of`</mark> (ao invés de) | MRE 2015 · `2.9` |
+| `has failed` | `do not work` (fracassou / não funciona) | MRE 2015 · `2.9` |
+| `threaten` | `menace` (ameaçar) | Pref. Santo André 2022 |
+| `nevertheless` | **contraste** (porém, todavia, contudo) | Pref. Santo André 2022 · `2.9` |
+| `unless` | **condição** (a menos que) | ATRFB 2023 (RFB) |
+| `if` | **condição** (se) | TCE-SP 2023 |
+| `such as` | **exemplo** (tais como) | TCE-SP 2023 |
+| `rate` (*adoption rate*) | **substantivo** = medida / taxa | DATAPREV 2024 |
+| `browse` | verbo (*browse the store*) × **substantivo** (*well worth a browse*) | DATAPREV 2024 |
+| `do away with` | `getting rid of it` (eliminar, livrar-se de) | Resumo FGV `2.9` |
+| `unobtrusive` (`un-` + `obtrusive`) | `quiet` (discreto, reservado) | Resumo FGV `2.9` |
+| `late` | ⚠️ **3 sentidos:** <mark>`deceased` (falecido)</mark> · `recent` (recente/último) · atrasado | Resumo FGV `2.9` |
+| `make waves` / `full-fledged` / `until quite recently` | causar problema / completo, maduro / `only a short time ago` | Resumo FGV `2.9` |
+
+> [!tip] Lupa — Quatro falsos amigos e polissêmicos de ouro na FGV (PDF 2)
+> 1. **`actual` = `genuine` (real/efetivo)** — jamais "atual" (*current*) (MRE 2015).
+> 2. **`then` antes de cargo = `former` ("o então" / ex-)** — ex.: *then UN secretary general* (MRE 2015).
+> 3. **`late` antes de pessoa = `deceased` (falecido)** — mas também significa "recente" ou "atrasado" conforme o contexto (`2.9`, p. 151).
+> 4. **`figures` em textos econômicos/fiscais = números, dados estatísticos** (`2.7`, p. 57); **`seize` / `seizure`** = confiscar/apreender e apreensão (vocabulário aduaneiro central).
+
+- **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]] · [[P1 - Língua Inglesa#Verbos frasais e conjunções]] · [[P1 - Língua Inglesa#Expressões idiomáticas]].
+
+### Formação de frases, substantivos, pronomes e preposições: mapa de cobrança (43 questões do PDF 2 — 36 FGV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inventário integral do PDF 2 (`2. Formação de Frases, Substantivos,.md`, 154 p.): 43 questões distintas** (0 duplicatas):
+  - **Parte teórica (`2.2`–`2.4`, p. 6–37) — 7 questões:** 1 CESPE 2023 (MP-RO — `-ing` substantivo `understanding`, com alerta de erro de letra no comentário), 1 Igeduc 2023 (plurais irregulares), 1 Instituto Darwin 2023 (plural de compostos e `-o`/`-ch`), 2 IBFC 2023 (caso genitivo `'s` × contrações), 2 CESGRANRIO 2023 (BB — referenciação de `it` e `which`).
+  - **Bateria comentada FGV (`2.8`, p. 60–150) — 36 questões (100% FGV, 2015–2024) em 7 provas:**
+
+| Prova FGV | Tema / fonte do texto | Qtd. | Itens cobrados |
+|---|---|---:|---|
+| MRE 2015 (Oficial de Chancelaria) | *The Guardian* (música, direitos humanos e diplomacia) | 10 | Assertivas (`III e IV`), paráfrase (`has failed = do not work`), função de foto, léxico (`stunt`, `actual = genuine`, `then = former`), classe de `-ing` (*preaching*), pergunta com preposição final (*What was he involved in?*), `rather than = instead of`, discurso indireto |
+| **AFRFB 2023 (Receita Federal — Q11–Q18)** | *IMF* (ética nas finanças públicas) + *WEF* (comércio e clima) | **8** | **Prova completa de Inglês da AFRFB 2023:** Q11 V/F (`F–T–F`), Q12 `garnering`, Q13 `fair = befitting`, Q14 `regardless of = despite`, Q15 `steeped in = imbued`, Q16 objetivo (`warning + way out`), Q17 posição (`ought to shift promptly`), Q18 superlativo (`the poorest`) |
+| Pref. Santo André 2022 (APPGG) | *PA Times* (Administração Pública Global) | 5 | V/F (`T–F–T`), interpretação (conceito idealizado, conclusão), `threaten = menace`, `nevertheless` (contraste) |
+| **ATRFB 2023 (Receita Federal — Analista)** | *AuditFutures / RSA* (Auditoria e confiança) | **2** | V/F (`F–T–F`) + conectivo condicional (`unless` = condição) |
+| Senado Federal 2022 (Advogado) | Cartum jurídico *Glasbergen* | 2 | Humor baseado em trocadilho (`understanding the pun`) + inferência de histórico |
+| TCE-SP 2023 (Aux. Técnico Fiscalização — TI) | *The Guardian* (chatbots, IA e cibersegurança) | 5 | V/F (`T–F–T`), tom da manchete (`concern`), inferência (`avoided`), `such as` (exemplo), `if` (condição) |
+| DATAPREV 2024 (Analista de TI) | Artigo acadêmico *ACM* (ecossistema de apps) | 4 | Gênero acadêmico, classe/sentido de `rate` (substantivo = medida), modal `should` (sugestão), conversão de `browse` (verbo → substantivo) |
+
+- **Raio-X FGV (PDF 2 + RFB 2023):**
+  - Tanto na **AFRFB 2023** (8 questões) quanto na **ATRFB 2023** (2 questões — texto de auditoria), a FGV ancora a prova em **interpretação V/F + sinônimos de registro elevado + conectivos lógicos** (`regardless of = despite`, `unless`, `nevertheless`, `rather than`, `such as`, `if`).
+  - Quando cobra **morfologia/sintaxe** (MRE 2015 e DATAPREV 2024), a FGV testa **mudança de classe gramatical pelo contexto** (`rate` substantivo, `browse` verbo × substantivo, `-ing` substantivo, `then` adjetivo = `former`) e **estrutura de pergunta com preposição no final** (*What was he involved in?*).
+
+- **Pontes:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]] · [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]].
 
 ## Adjetivos, advérbios e afixos
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`nao-lido`): [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
+- Ficha RFB/FGV (`fichado` — 122/122 p. absorvidas): [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]]
+
+### Adjetivos: posição, substantivação (the + adjetivo), formação (-ing × -ed, sufixos) e léxico FGV
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Invariabilidade e posição (`3. Conjunções, Adjetivos, Advérbios,.md`, p. 8–9):**
+  - Em inglês, adjetivos são <mark>invariáveis em gênero e número</mark> (mesma forma para masc./fem./sing./pl.) e vêm em regra **antes do substantivo** (*low trade barriers*, *international scenario*, *natural resources*).
+  - **Adjetivos compostos antes de substantivo:** levam hífen (*part-time jobs*, *full-time students*, *kid-friendly stores*, *eco-friendly companies*, *environmentally-friendly processes*, *user-friendly product*).
+  - **Posição predicativa (após verbos de ligação):** `be`, `become`, `feel`, `get`, `look`, `seem`, `smell`, `sound`, `appear`, `make`, `taste` (*All of this sounds good*; *Some dogs can become aggressive*).
+  - **Substantivo em função adjetiva:** quando qualifica outro substantivo, **fica no singular** (*soccer team*), salvo se a palavra já tiver forma própria plural (*arms production*).
+- **Regra especial — substantivação com `the` + adjetivo (p. 9):**
+  - `the + adjetivo` designa **todo um grupo de pessoas** com aquela característica e <mark>exige verbo no plural</mark>: `the dead`, `the elderly`, `the deaf`, `the rich`, `the poor`, `the jobless`, `the old`, `the young` (*The old **are** very experienced*; *The poor **are** getting poorer*; *The Rich **Cut** Their Spending*).
+- **Formação dos adjetivos — `-ING` × `-ED` e sufixos (p. 11–13):**
+
+| Sufixo / origem | Função / valor semântico | Exemplos no PDF (p. 11–13) |
+|---|---|---|
+| **`-ING`** *(gerúndio)* | Descreve **coisas / causa** do efeito | `interesting` (causa interesse), `tiring` (causa cansaço), `boring` (causa tédio), `exciting`, `surprising`, `working-class` |
+| **`-ED`** *(particípio)* | Descreve **sentimentos / consequência** | `interested` (consequência), `tired`, `bored`, `excited`, `surprised`, `amazed`, `satisfied` |
+| **`-ful`, `-able`, `-less`, `-y`** | Transformam substantivos em adjetivos | `successful`, `enjoyable`, `careless` (*careless with taxpayers' money*), `beautiful`, `lucky` (*CESPE 2023 TBG*: mesma classe = adjetivo) |
+
+- **Adjetivos de alto registro em questões FGV (p. 10–11 + AFRFB 2023):**
+  - *FGV 2023 (BB Tecnologia, `4001379304`):* em *"conversational, if somewhat **stilted**, responses"*, `stilted` = <mark>`contrived`</mark> (forçado, artificial, afetado — gabarito D; elimina *evasive*, *effusive*, *accurate*, *effortless*).
+  - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q13]]: em *"is it **fair** for the state to collect through taxes"*, `fair` = <mark>`befitting`</mark> (justo, adequado — gabarito E; elimina `bewildering`, `befuddling`, `bemusing` [confuso] e `beguiling` [sedutor]).
+
+> [!tip] Lupa — Dois testes rápidos de adjetivos em prova
+> 1. **`-ING` causa × `-ED` sente:** *tiring* = cansativo (causa); *tired* = cansado (consequência).
+> 2. **`the` + adjetivo = substantivo plural:** *the poor*, *the homeless*, *the rich* exigem verbo no **plural** (*are*, *have*, *cut*).
+
+- **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q13]].
+
+### Graus dos adjetivos: comparativos, superlativos, irregulares (farther × further) e Q18 AFRFB 2023
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Estrutura dos graus dos adjetivos (`3. Conjunções, Adjetivos, Advérbios,.md`, p. 13–19):**
+
+| Grau | Regra de formação | Exemplos no PDF (p. 14–16) |
+|---|---|---|
+| **Comparativo de inferioridade** | `less + adjetivo + than` | *less interesting than*, *less frequent or less intense than* |
+| **Comparativo de igualdade** | `as + adjetivo + as` (afirm.) / `not as + adjetivo + as` (neg.) | *as popular as*, *not as intelligent as*, *as harmful ... as* |
+| **Comparativo de superioridade** | Curtos: **`-er` / `-ier` + `than`** · Longos (≥ 3 sílabas): **`more + adj + than`** | *colder than*, *easier than*, *bigger than*, *more expensive than*, *more comfortable than* |
+| **Superlativo de superioridade** | Curtos: **`the` + `-est` / `-iest`** · Longos: **`the most + adj`** | *the poorest*, *the prettiest*, *the healthiest*, *the biggest*, *the keenest*, *the most important*, *the most comfortable* |
+| **Superlativo de inferioridade** | **`the least + adjetivo`** | *the least interesting place* |
+
+- **Irregulares obrigatórios e distinção `farther` × `further` (p. 15–16, 19):**
+
+| Adjetivo base | Comparativo de superioridade | Superlativo | Observação de prova |
+|---|---|---|---|
+| `good` | **`better than`** | **`the best`** | Irregular total |
+| `bad` | **`worse than`** | **`the worst`** | *from bad to worse* |
+| `far` | **`farther / further than`** | **`the farthest / the furthest`** | `farther` = distância física · <mark>`further`</mark> = distância física ou **figurada** + **"adicional/extra"** (*further information*) + **verbo** "promover/avançar" → gera `furthermore` ("além disso") |
+
+- **Aplicação direta — [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]] (`4001335989`, p. 16–18):**
+  - Comando: *"The adjective in **'the poorest countries'** (5th paragraph) is in the same form as"* → gabarito **D**: *"It is hard to point out **the most comfortable** places on Earth"* (ambos no **superlativo de superioridade**: curto `-est` = longo `the most + adj`).
+  - **Dissecção dos distratores da FGV (p. 17–18):**
+    - (A) `more attentive` = **comparativo** de superioridade.
+    - (B) `fine` = grau básico; ⚠️ **`harvest`** ("colheita") é **substantivo** colocado de propósito como isca por terminar em `-est`!
+    - (C) `many` = grau básico.
+    - (E) `fewer` = **comparativo** de `few` (para contáveis).
+
+> [!tip] Lupa — Armadilha real da Q18 AFRFB 2023 (FGV)
+> Nunca caia na leitura mecânica de terminações: na Q18, a FGV colocou **`harvest`** (substantivo!) só porque acaba em `-est`, e testou a equivalência estrutural entre **superlativo curto (`the poorest`)** e **superlativo longo (`the most comfortable`)**, eliminando comparativos (`more attentive`, `fewer`).
+
+- **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]].
+
+### Advérbios: funções, tipos, inversão negativa, adjunct/disjunct/conjunct e pegadinhas FGV (pretty, yet, hard × hardly, every day × everyday)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Funções e escopo (`3. Conjunções, Adjetivos, Advérbios,.md`, p. 20–21):**
+  - Modificam **verbo** (respondem a `How?`, `When?`, `Where?`: *cleans carefully*, *washed yesterday*), **adjetivo** (*extremely careful*, *very old*), **outro advérbio** (*completely below* — respondem a `How?` = "quão?"), **particípio** (*badly washed*) ou a **oração inteira** quando no início (*Certainly, you can...*; *Probably, you can...*).
+- **Classificação semântica — 10 categorias do quadro (p. 26):**
+  - **Afirmação:** `certainly`, `surely`, `evidently` · **Dúvida:** `maybe`, `perhaps`, `possibly` · **Frequência:** `daily`, `often`, `rarely`, `always`, `never`, `sometimes` · **Intensidade:** `enough`, `rather`, `equally`, `thoroughly`, `extremely`, `very`, `pretty`, `really` · **Interrogação:** `how`, `when`, `why`, `where` · **Lugar:** `above`, `below`, `nowhere`, `there`, `outside` *(⚠️ typo no PDF p. 22: escreveu "advérbios de tempo indicam onde" por "advérbios de lugar")* · **Modo:** `faithfully`, `fast`, `straight`, `hard`, `steadily`, `peacefully` · **Negação:** `no longer`, `never` · **Ordem:** `firstly`, `secondly`, `thirdly` · **Tempo:** `already`, `shortly`, `tomorrow`, `yesterday`, `earlier`, `late`, `yet`.
+- **Três pegadinhas morfossintáticas clássicas (p. 22–24, 39):**
+
+| Par / grupo | Armadilha | Regra correta |
+|---|---|---|
+| **`hard` × `hardly`** | Confundir `-ly` como mero modo de *hard* | `hard` = **muito, duramente** (adv.) ou esforçado (adj.) · <mark>`hardly`</mark> = **quase não, dificilmente** (sentido negativo: *He hardly studied*) |
+| **Palavras em `-ly` que são adjetivos** | Achar que todo `-ly` é advérbio | `friendly`, `lively`, `lovely`, `silly` funcionam como **adjetivos** (*a friendly person*; como modo, usa-se *in a friendly manner*) |
+| **`every day` × `everyday`** | Achar que são intercambiáveis | `every day` (separado) = **advérbio de frequência** (= `each day`, todos os dias) · <mark>`everyday`</mark> (junto) = **adjetivo** (= `ordinary`, `commonplace`, `usual`, `run-of-the-mill`, cotidiano — ex. *IRS ... people's everyday lives*) |
+
+- **Inversão verbal obrigatória com advérbios negativos/restritivos no início da frase (p. 25–26, 39):**
+  - Com **`never`, `seldom`, `rarely`** (em tempos *Perfect*, modais ou comparativos): *"**Never before have we** felt so united..."*
+  - Com **`scarcely`, `hardly`, `barely`, `only`** (sucessão no passado / ênfase): *"**Barely had she** walked the door, when..."*
+- **Posição sintática — `Adjunct` × `Disjunct` × `Conjunct` (p. 26–27):**
+  - **Adjunct:** integrado à oração (*We **often** study English in the afternoon*).
+  - **Disjunct:** separado da oração, atuando como **avaliador** (*"**Fortunately**, nobody was injured"*).
+  - **Conjunct:** separado (em regra por vírgula), funcionando como **conector** entre duas ideias (*"If they start fighting again, **then** we're not staying"*).
+- **Cobrado pela FGV em 2023 (3 questões na teoria, p. 27–32 + Resumo FGV `3.7`, p. 40):**
+  - *FGV 2023 (BB Tecnologia, `4001379307`):* **`pretty`** em *"The tool seems **pretty** knowledgeable"* indica <mark>**`intensity`**</mark> ("bastante" — gabarito C; ⚠️ pegadinha: como adjetivo indica aparência = "bonito", mas antes de adjetivo é advérbio de intensidade!).
+  - *FGV 2023 (BB Tecnologia, `4001379308`):* **`yet`** em *"not omniscient or smart enough to replace all humans **yet**"* equivale a <mark>**`so far`**</mark> ("até agora" — gabarito A; ≠ `yet` conjunção adversativa = "mas/contudo").
+  - *FGV 2023 (SEDUC-TO, `4001800404`):* **`really`** antes de adjetivo indica **`intensity`** (gabarito C).
+  - **Quarteto léxico FGV (`3.7`, p. 40 — atenção à Q11 AFRFB 2023!):** `wary` (desconfiado/cauteloso) × `weary` (cansado/esgotado) × `worried` (preocupado) × <mark>**`wanting`**</mark> (insuficiente, deficiente, desprovido de — palavra exata da assertiva II da [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]]!).
+  - **Quatro sinônimos extras de `3.7` (p. 40):** `in other words` = `put simply`; `require` = `demand`; `grilling` = interrogatório intenso (*for a long time*); `expensive` = `costly`.
+
+> [!tip] Lupa — Quatro pegadinhas de advérbio e léxico da FGV
+> 1. **`pretty` + adjetivo = intensidade ("bastante")**, nunca aparência (FGV BB 2023).
+> 2. **`yet` no fim de negativa = `so far` ("até agora")**, não contraste (FGV BB 2023).
+> 3. **`hardly` = quase não** (inverte a polaridade da frase) e **`everyday`** (junto) = adjetivo "cotidiano".
+> 4. **`wanting` ≠ "querendo":** em inglês formal de prova FGV significa **insuficiente/deficiente** (Q11 AFRFB 2023).
+
+- **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]].
+
+### Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Prefixos (alteram o significado no início da palavra — 15 prefixos do PDF 3, p. 32–33):**
+
+| Prefixo | Sentido | Exemplos no PDF (p. 32–33) |
+|---|---|---|
+| `dis-` | negação, reverter ação | `dishonest` |
+| `mis-` | erradamente | `misbehaved` |
+| `pre-` | antes | `preschool` |
+| `re-` | novamente | `redo` |
+| `un-` | negação, oposição | `unhappy`, `untied`, `unable`, `unlock`, `unfair`, `unacceptable`, `unwanted` |
+| `under-` | abaixo | `underwater` |
+| `a-` | falta de | `amoral`, `atheist` |
+| `counter-` | em oposição a | `counteract` (neutralizar), `countersink` |
+| `fore-` | parte da frente | `forename`, `forehead` |
+| `in-` / `il-` / `im-` / `ir-` | não, oposto de | `impolite`, `illogical`, `immature` |
+| `inter-` | no meio de, entre | `interlinear`, `international` |
+| `over-` | excessivo, demais | `overdue` (atrasado/vencido), `overflow` |
+| `proto-` | primeiro, original | `prototype`, `protolanguage` |
+| `sub-` | abaixo | `subdue`, `subconscious` |
+| `tele-` | distante | `television`, `telescope` |
+
+- **Sufixos (alteram significado e frequentemente a classe gramatical — p. 33–37):**
+  - **Tripla função do sufixo `-ING` (p. 34):**
+    1. **Verbo (*Present Participle*):** tempos contínuos (*she was walking very fast*).
+    2. **Gerúndio = substantivo:** ocorre <mark>após preposição</mark> (*tired **of walking***; *point the way **to garnering***), após certos verbos (*avoids walking*, *stopped walking*) ou como **sujeito** (*Walking in the morning is...*) — traduz-se pelo infinitivo em português.
+    3. **Adjetivo:** *hard-working woman*, *time-consuming task*.
+  - **Sufixo `-LESS` (substantivo → adjetivo de ausência/falta — 12 termos, p. 35):** `careless` (descuidado), `faultless` (impecável), `harmless` (inofensivo), `homeless` (sem-teto), `hopeless` (sem esperança), `measureless` (imensurável), `painless` (indolor), `seamless` (contínuo/sem interrupção), `doubtless` (indubitável), `meaningless` (sem sentido), `useless` (inútil), `boundless` (ilimitado).
+  - **Sufixo `-NESS` (adjetivo → substantivo abstrato — 10 termos, p. 36):** `boldness` (coragem), `darkness`, `forwardness` (presunção), `happiness`, <mark>`indebtedness`</mark> (**endividamento, obrigação, dever**), `youthfulness`, `weakness`, `kindness`, `richness`, `goodness`.
+  - **Outros 18 sufixos-chave (p. 35, 37):** `-able` (adjetivo: *capable, teachable*), `-ade` (resultado: *blockade*), `-ance` / `-ence` (qualidade/estado: *brilliance, abstinence*), `-ation` (estado/processo: *starvation*), `-ator` / `-or` / `-er` (agente: *agitator, actor, teacher, photographer*), `-cian` (habilidade: *magician, optician*), `-cracy` / `-crat` (governo: *democracy, autocrat*), `-cule` (pequeno: *minuscule, molecule*), `-ent` (agente: *student*), `-escent` (processo: *convalescent, adolescent*), `-ess` (feminino: *actress, poetess*), `-ful` (cheio de: *careful, powerful, useful, beautiful*), `-hearted` (traço pessoal: *coldhearted, lighthearted*), `-ic` (adjetivo: *photographic*), `-ist` (adepto: *socialist*), `-logy` (estudo: *biology, geology*), `-ly` (advérbio: *photographically*), `-y` (substantivo/adjetivo: *photography, sunny*).
+- **Aplicação direta — [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q12]]:**
+  - No subtítulo do Texto I (*"point the way to **garnering** broader support"*), `garnering` é gerúndio substantivado após a preposição `to` derivado do verbo `garner` (originalmente "armazenar em celeiro" → juntar, obter). A FGV cobrou a noção de origem: <mark>**`storing grains`**</mark> (gabarito A), jogando 4 distratores puramente parônimos (*garrets* = sótãos, *garlands* = guirlandas, *garnets* = granadas/pedras, *garrisons* = guarnições militares).
+
+> [!tip] Lupa — Morfologia aplicada na FGV (`-ING` + parônimos na Q12)
+> 1. Verbo com **`-ING` logo depois de preposição** (`of`, `to`, `by`, `in`, `without`) é **gerúndio com valor de substantivo** (*to garnering* = a obter/reunir).
+> 2. Na **Q12 AFRFB 2023**, a FGV criou todas as alternativas com palavras que começam por `gar-` (*garrets, garlands, garnets, garrisons*) para testar etimologia e léxico real (*garner* = celeiro → *storing grains*), não semelhança visual.
+
+- **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q12]].
+
+### Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro completo dos 30 verbetes de `3.9` (`3. Conjunções, Adjetivos, Advérbios,.md`, p. 117–120 — foco jurídico, fiscal e de auditoria):**
+
+| Vocabulário | Sinônimo FGV (p. 119–120) | Tradução (p. 117–118) |
+|---|---|---|
+| `avoid` | `prevent` | evitar |
+| `blaze` | `fire` | incêndio |
+| `blessing` | `approval`, `benefit` | bênção |
+| `challenge` | `difficult task` | desafio, desafiar |
+| `curb` | <mark>`stop`, `limit`, `restrict`</mark> | restringir, limitar, conter |
+| `customer` | `client` | cliente, consumidor |
+| `development` | — | desenvolvimento |
+| `goal` | `purpose` | meta, objetivo, alvo |
+| `gun` | `handgun` | arma de fogo |
+| `issue` | — | questão, problema, assunto |
+| `jail term` | `sentence`, `penalty` | pena de prisão, sentença |
+| `lawsuit` | `case` | **ação judicial, processo** |
+| `lawyer` | `attorney` | advogado |
+| `live` | `reside` | viver, morar; vivo |
+| `management` | `supervision` | gestão, administração |
+| `miscreant` | `criminal`, `offender` | infrator, criminoso |
+| `overcrowding` | `excessively crowd` | superlotação |
+| `prosecute` | <mark>`take to court`</mark> | processar judicialmente |
+| `require` | `demand`, `need` | exigir, requerer |
+| `resource` | `something useful` | recurso, fonte |
+| `shout` | `yell` | gritar, berrar |
+| `steal` | `rob`, `swipe` | roubar |
+| `strength` *(⚠️ typo p. 119: `strenght`)* | `force` | força, resistência, ponto forte |
+| `surrender` | `give up`, `concede` | entregar-se, render-se |
+| `surveillance` | `vigilance`, `supervision` | **vigilância, fiscalização** |
+| `tool` | `instrument` | ferramenta, instrumento |
+| `tough` | `severe` | difícil, rigoroso |
+| `trick into` | `deceive`, `cheat` | aliciar, enganar, lograr |
+| `warn` | `advise` *(⚠️ typo p. 120: `advice`)* | avisar, advertir |
+| `weather` | `climate` | condições climáticas, tempo |
+
+- **16 equivalências, antônimos e funções gramaticais cobrados na bateria FGV `3.8` (p. 40–115):**
+
+| Expressão / termo no texto | Equivalente / função FGV (gabarito) | Prova FGV |
+|---|---|---|
+| `a silver bullet` | `offer solutions` | Senado 2008 |
+| `like` (*tools like this*) | exemplificação (= *software like Word and Excel*) | Senado 2008 |
+| `oxymoron` (*sustainable mining*) | `be contradictory` | CODEBA 2015 |
+| `shifted around` | `moved from one place to another` | CODEBA 2015 |
+| `might` (*one might argue*) | `possibility` | CODEBA 2015 |
+| `intersect` | `cross each other` | Docas 2010 |
+| `pivotal` (*pivotal role*) | <mark>`central`</mark> | CGE-MA 2013 (Auditoria) |
+| `Put simply` | <mark>`In other words`</mark> | CGE-MA 2013 (Auditoria) |
+| `troves` (*troves of customer data*) | `valuable collection` | Senado Advogado 2022 |
+| `curb` (*curb the power*) | `cutting it down` (reduzir/restringir) | Senado Advogado 2022 |
+| `as` (*as it unfolds*) | <mark>`concomitance`</mark> (tempo simultâneo) | Senado Advogado 2022 |
+| `downsides` | <mark>`drawbacks`</mark> (desvantagens) | TCE-SP TI 2023 |
+| `overlooked` (*probably would be ignored*) | ignoradas / negligenciadas | TCE-SP TI 2023 |
+| `mitigate` | `play down` (*phrasal verb*) | Seplag Niterói 2024 (ESG) |
+| `address` (*address... social inequities*) | <mark>**`verb`**</mark> (abordar/enfrentar — classe gramatical) | Seplag Niterói 2024 (ESG) |
+| `spurred` / oposto de `faulty` | `prompted` / <mark>**`flawless`**</mark> (sufixo `-less`) | Seplag Niterói 2024 (ESG) |
+
+> [!tip] Lupa — Quatro destaques de prova FGV 2022–2024 (PDF 3)
+> 1. **`address` antes de objeto = verbo** (*address inequities*, Seplag Niterói 2024), não substantivo "endereço".
+> 2. **`as` temporal simultâneo = `concomitance`** (*as it unfolds*, Senado 2022).
+> 3. **Antônimo com sufixo `-less`:** `faulty` (falho) × **`flawless`** (impecável, Seplag 2024).
+> 4. **`advice` × `advise` (correção do quadro p. 120):** `advice` (com `c`) é substantivo incontável ("conselho"); o verbo sinônimo de `warn` é **`advise`** (com `s`).
+
+- **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[P1 - Língua Inglesa#Verbos frasais e conjunções]].
+
+### Conjunções, adjetivos, advérbios e afixos: mapa de cobrança (45 questões do PDF 3 — 43 FGV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inventário integral do PDF 3 (`3. Conjunções, Adjetivos, Advérbios,.md`, 122 p.): 45 questões distintas** (0 duplicatas):
+  - **Parte teórica (`3.1`–`3.3`, p. 6–32) — 7 questões:** 1 Instituto AOCP 2023 (`as if` = `comparison`), 1 CESPE 2023 (`beautiful`/`lucky` adjetivos), **5 FGV 2023** — BB Tecnologia (3: `stilted = contrived`, `pretty` = `intensity`, `yet = so far`), SEDUC-TO (`really` = `intensity`) e **AFRFB 2023 Q18** (superlativo `the poorest` = `the most comfortable`).
+  - **Bateria comentada FGV (`3.8`, p. 40–115) — 38 questões (100% FGV, 2008–2024) em 7 provas:**
+
+| Prova FGV | Tema / fonte do texto | Qtd. | Itens cobrados |
+|---|---|---:|---|
+| Senado Federal 2008 (Produção Executiva) | YouTube como ferramenta | 3 | `wary`, `a silver bullet`, uso exemplificativo de `like` |
+| CODEBA 2015 | Mineração sustentável | 4 | Assertivas (`II e III`), `oxymoron`, `shifted around`, modal `might` (`possibility`) |
+| Companhia Docas / CODESP 2010 | *The New Yorker* (rebocadores) | 7 | 4 inferência/detalhe (`passed over`, `acquiescence`, `costly`, `come into sight`), 2 vocabulário (`intersect`, `breakwaters`), 1 exceção |
+| **CGE-MA 2013 (Auditoria)** | 2 textos sobre auditoria e tecnologia | **7** | Título (`doubt`, `difficult issues`), V/F (`F–T–F`), `fast`, `consciously`, `pivotal = central`, `put simply = in other words` |
+| Senado Federal 2022 (Advogado) | *Harvard Business Review* (privacidade de dados) | 6 | V/F (`T–F–F`), `troves`, `digital curtain = conceal`, `curb = cutting down`, `as` = `concomitance`, referenciação `they → companies` |
+| TCE-SP 2023 (Agente Fiscalização — TI) | *IEEE Computer* (deepfakes/vishing) | 5 | V/F (`F–F–T`), `wonder`, `suitable`, `overlooked`, `downsides = drawbacks` |
+| **Seplag Niterói 2024 (Gestão Gov.)** | *IIA* (Auditoria Interna e ESG) | **6** | `mitigate = play down`, V/F (`F–F–T`), classe de `address` (`verb`), `spurred = prompted`, oposto de `faulty` (`flawless`), conclusão (`suggestion`) |
+
+- **Raio-X FGV (Auditoria, Controle e RFB):**
+  - Os tópicos da Nota 03 responderam diretamente por **4 das 8 questões da AFRFB 2023** ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q12]], [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q13]], [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] e [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]]).
+  - Nos textos recentes de **Auditoria e Controle** (CGE-MA 2013, TCE-SP 2023 e Seplag Niterói 2024 — *IIA*), a FGV mantém o eixo **V/F + sinônimo/antônimo com afixo (`faulty × flawless`) + classe/valor de advérbio e conectivo (`pretty`, `yet`, `as`, `address`)**.
+
+- **Pontes:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q12]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q13]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]] · [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]].
 
 ## Verbos frasais e conjunções
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Fichas RFB/FGV (`nao-lido`): [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]]
+- Fichas RFB/FGV: [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] (`fichado` — 136/136 p. absorvidas) · [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] (`fichado` — `3.1` Conjunções absorvida)
+
+### Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **1. Conjunções coordenativas (`FANBOYS`, p. 3–4):** ligam duas orações independentes ou termos equivalentes em lista — <mark>`For` (pois/para), `And` (e — lista), `Nor` (nem), `But` (mas — contraste), `Or` (ou — alternativa), `Yet` (no entanto — contraste), `So` (então — conclusão)</mark>.
+- **2. Conjunções subordinativas (iniciam a oração dependente, p. 4, 6–7):**
+
+| Conjunção subordinativa | Tradução | Função lógica |
+|---|---|---|
+| `although` / `though` / `even though` | embora, apesar de | **contraste** / concessão |
+| `as` | como, à medida que, porque | **razão ou tempo** |
+| `as if` | como se | **comparação**, concessão (*AOCP 2023 PM-DF*: *"It's as if I don't exist"* = `comparison`, gabarito C) |
+| `because` | porque | **razão / causa** |
+| `if` | se | **condicional** |
+| `since` | desde, já que | **razão ou tempo** |
+| `when` / `whenever` | quando / sempre que | **tempo** |
+| `while` | enquanto, embora | **tempo ou contraste** |
+
+- **3. Conjunções correlativas (atuam em pares, p. 5–6):**
+  - `Both ... and` (ambos... e) · `Either ... or` (ou... ou) · `Neither ... nor` (nem... nem) · `Not ... but` (não... mas) · `Not only ... but also` (= `as well as` — não apenas... mas também).
+  - ⚠️ **Inversão verbal obrigatória:** quando expressão com palavra negativa (`Not only...`) abre a frase, <mark>inverte-se auxiliar e sujeito</mark> (*"**Not only had I** read the newspaper but also a book"*, p. 5).
+  - ⚠️ **Dupla pegadinha de `as well as` (p. 5–6):**
+    1. **Não equivale exatamente a `and`:** `as well as` **destaca o primeiro termo** como mais importante (*"understand the meaning of the words **as well as** their interactions"*), enquanto `and` coloca os dois no mesmo patamar.
+    2. **Valor comparativo (não aditivo):** quando `well` é advérbio de modo irregular dentro de `as + well + as`, expressa **comparativo de igualdade** (*"John can sing **as well as** Mary can"* = tão bem quanto, p. 6).
+- **Aplicação direta — [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]]:**
+  - Em *"regardless of who those people are"*, `regardless of` ("independentemente de / apesar de") equivale a <mark>**`despite`**</mark> (gabarito B), distinguindo-se de `whereas` (contraste "ao passo que"), `however` (adversativa "porém"), `alike` (igualmente) e `concerning` (a respeito de).
+
+> [!tip] Lupa — Três gatilhos de conectivos que a FGV explora
+> 1. **`as well as`:** confira se soma com foco no 1º termo ("bem como") ou se compara modo ("tão bem quanto").
+> 2. **Conectivos polivalentes:** `as` e `since` podem ser **causa ou tempo**; `while` pode ser **tempo ou contraste**; `yet` pode ser **advérbio ("ainda") ou conjunção adversativa ("mas/contudo")**.
+> 3. **Concessão/contraste na RFB 2023 (Q14):** `regardless of` ≈ `despite` = `in spite of` (regência nominal/preposicional) ≠ `although`/`though`/`even though` (seguidos de oração com verbo) ≠ `however`/`nevertheless` (advérbios conjuntivos entre períodos).
+
+- **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[P1 - Língua Inglesa#Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of]].
+
+### Verbos frasais (phrasal verbs): estrutura, 35 equivalências formais e famílias de to be e to do
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Estrutura e comportamento (`4. Verbos Frasais, Auxiliares e Moda.md`, p. 3–5):**
+  - Verbo principal seguido de partícula preposicional ou adverbial (`in, on, out, up, away, off, down` etc.), que modifica parcial ou completamente o sentido original (*break up* = separar-se, *break off* = romper noivado, *break down* = ficar arrasado).
+  - **Separáveis:** o objeto pode vir depois ou no meio (*Take off that black dress* = *Take that black dress off*; *drop me off*, *pick me up*, *let the guy down*).
+  - **Intransitivos (sem objeto):** *The plane took off*; *The bomb blew up*.
+  - **Tripartidos (verbo + advérbio + preposição + objeto):** `find out about` (descobrir sobre), `look forward to` (estar na expectativa de), `put up with` (tolerar), `get away with` (escapar impune de), `get along with` (dar-se bem com).
+- **Quadro completo dos 35 verbos frasais parecidos com seus equivalentes formais (p. 6–7):**
+
+| Phrasal verb | Verbo formal | Significado | Phrasal verb | Verbo formal | Significado |
+|---|---|---|---|---|---|
+| `back up` | `support` | apoiar | `go on` | `continue` | continuar, prosseguir |
+| `back out` | `abandon`, `withdraw` | desistir, recuar | `go out` | `go outdoors` | sair, passear |
+| `blow out` | `extinguish` | soprar, apagar | `hold on` | `wait` | esperar um instante |
+| `blow up` | `explode` | explodir, detonar | `hold back` | `repress feelings` | reprimir sentimentos |
+| `break in` | `interrupt` | interromper | `let down` | `delude` | decepcionar, desiludir |
+| `break out` | `escape` | fugir | `let on` | `reveal`, `indicate` | revelar, deixar escapar |
+| `call off` | <mark>`cancel`</mark> | cancelar | `look into` | <mark>`investigate`</mark> | investigar, examinar |
+| `call out` | `order` | ordenar, chamar/gritar | `look forward to` | `await with excitement` | esperar ansiosamente |
+| `come across` | `encounter` | deparar-se | `put up with` | <mark>`tolerate`</mark> | suportar, tolerar |
+| `come up with` | `invent` | inventar, propor | `put away` | `save` / guardar | guardar; economizar |
+| `fill in` | `write`; `substitute` | preencher; substituir | `take over` | <mark>`assume control`</mark> | dominar, assumir controle |
+| `fill up` | `make full` | encher | `take (sth) from (sb)` *(⚠️ p. 7: `form`)* | <mark>`confiscate`</mark> | confiscar |
+| `find out` | `discover`, `locate` | descobrir, localizar | `think over` | `consider` | considerar, refletir |
+| `find against` | `judge to be wrong` | decidir contra | `think ahead` | `prepare for future` | planejar o futuro |
+| `get away` | `escape` | escapar, fugir | `turn down` | <mark>`decline`, `refuse`</mark> | recusar, rejeitar |
+| `get away with` | `escape punishment` | safar-se impune | `turn away` | `move away from` | afastar-se |
+| `get over` | `recover`; `forget` | recuperar-se; superar | `get together` | `meet` | reunir-se |
+| `get up` | `stand`; `awake` | levantar-se; acordar | — | — | — |
+
+- **Família `TO BE` (20 formas, p. 8–9):** `be about / around` (estar por perto), `be after` (estar atrás de), `be against` (ser contra), `be at` (importunar), `be away` (estar ausente), `be back` (regressar), `be down with` (estar de cama), `be in` (estar em casa / participar), `be in for` (estar para sofrer algo desagradável), `be in on` (estar envolvido em), `be in with` (estar em boas relações com), `be off` (ir embora / desligado / de folga), `be on` (ligado / em exibição), `be on to` (suspeitar / descobrir), `be out` (fora de casa), `be out of` (sem estoque / não possuir), `be over` (terminar), `be up` (acordado / tempo esgotado), `be up for` (disponível para venda), `be up to` (<mark>caber a / decidir / tramar</mark>: *It is up to you*).
+- **Família `TO DO` (7 formas, p. 9–10):** `do away with` (eliminar, acabar com), `do down` (criticar, rebaixar), `do in` (esgotar, machucar), `do out` (limpar, decorar), `do over` (refazer), `do up` (fechar, arrumar), `do without` (passar sem, dispensar).
+- **Cobrado em prova (4 questões da parte teórica, p. 10–18):**
+  - *CESGRANRIO 2011 (BNDES):* `pitching in` = **`contributing to`** e `come up` = **`arise`** (surgir — gabarito A).
+  - *CPCON 2023:* `to take over` = **`to get control of something`** (gabarito D; diferencia de `take on` = adquirir qualidade, `take down` = anotar, `take for granted` = dar como certo, `take into account` = levar em conta).
+  - *IVIN 2023:* `call out`, `look at` e `go over` (revisar) são *phrasal verbs*; `how come` ("como assim / por quê") é expressão idiomática/interjeição (gabarito B).
+  - *FUNCERN 2024:* `call off` = **`cancel`** (cancelar entrevista/evento — gabarito D; ≠ `hang up` desligar telefone, ≠ `tell off` dar bronca, ≠ `end it`).
+
+> [!tip] Lupa — Estratégia FGV para phrasal verbs
+> A FGV testa *phrasal verbs* em dois sentidos: dá o *phrasal verb* no texto e pede o **verbo formal latino** nas alternativas (`take over` → *assume control*, `put up with` → *tolerate*, `look into` → *investigate*, `call off` → *cancel*), ou dá o verbo formal no texto e pede o *phrasal verb* equivalente (`mitigate` → `play down`, Seplag Niterói 2024).
+
+- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[P1 - Língua Inglesa#Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of]].
+
+### Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Auxiliares comuns (`be`, `have`, `do`, p. 18–21):** apoiam o verbo principal na formação de tempos verbais, interrogativas e negativas **sem alterar o sentido lexical** do principal (ao contrário dos modais).
+- **`DO` / `DOES` (Presente Simples — exceto *to be*, p. 19–20):**
+  - `does` = 3ª pessoa do singular (`he, she, it`); `do` = demais pessoas (`I, you, we, they`).
+  - **Interrogativa:** antes do sujeito (*Do you like music?*; *What kinds of music does he like?*).
+  - **Negativa:** `don't` / `doesn't` antes do verbo principal (*She doesn't know*).
+  - **Uso enfático (em afirmativas):** reforça emoção ou contraste (*He **does** love her* = Ele realmente a ama; *You **do** look pretty!*).
+- **`DID` (Passado Simples — invariável para todas as pessoas, p. 20):**
+  - Na interrogativa (*Did you visit...?*), negativa (*They didn't look back*) e **enfática** (*I **did** call you last night* = Eu liguei sim!), <mark>o verbo principal volta ao infinitivo sem `to`</mark>, pois `did` já marca o passado.
+- **`HAVE` auxiliar × `HAVE` principal (p. 21):**
+  - Como **auxiliar** (ex.: *Present Perfect* = `have/has + particípio`): faz interrogativa/negativa sozinho (*Have you invited...?*; *She has not delivered...*).
+  - Como **verbo principal** ("ter/possuir"): exige `do/does/did` (*Do you have a pen?*; *I don't have a clue*).
+- **Contração `ain't` (p. 21–22):** forma **informal/coloquial (gíria)** usada para negar `to be`, `to have` ou `to do` (`am/is/are not`, `have/has not`, `do/does/did not`) — **não aceita na escrita formal ou acadêmica** (*They ain't happy* = *They aren't happy*).
+
+> [!tip] Lupa — Pegadinha do `do`/`does`/`did` em frase afirmativa
+> Quando `do`, `does` ou `did` aparece antes do verbo principal numa **afirmativa** (*He does love her*, *I did call you*), trata-se de **uso enfático** ("realmente / de fato / sim"), nunca de erro gramatical — e o verbo principal permanece na forma base sem flexão.
+
+- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[P1 - Língua Inglesa#Tempos verbais]].
+
+### Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inventário dos modais e semi-modais (`4. Verbos Frasais, Auxiliares e Moda.md`, p. 22–23):**
+  - **9 verbos modais:** `can` (`cannot/can't`), `could` (`couldn't`), `may` (`may not/mayn't`), `might` (`mightn't`), `must` (`mustn't`), `shall` (`shan't`), `should` (`shouldn't`), `will` (`won't`), `would` (`wouldn't`).
+  - **4 verbos semi-modais** *(⚠️ o texto da p. 22 diz "três", mas a tabela da p. 23 lista 4)*: `dare` (`daren't`), `need` (`needn't`, auxiliar só na negativa/interrogativa), `ought to` (`oughtn't to`), `used to` (`didn't use to`).
+  - **Regras estruturais (p. 27–28):** no presente/futuro, `modal + verbo base` **sem `to`** (única exceção: **`ought to`**); para eventos **passados**, usa-se <mark>**`Modal + have + past participle`**</mark> (*must have left*, *can't have left*, *might/may/could have stolen*; nunca `can` para passado — usa-se `could`).
+- **Os 6 confrontos essenciais de prova (p. 24–31):**
+
+| Confronto | Regra decisiva | Exemplo / questão do PDF 4 |
+|---|---|---|
+| **`must` × `have to`** | **Afirmativa:** equivalentes (*must* = obrigação interna do falante; *have to* = obrigação imposta externamente; passado `had to`; futuro `will have to`) · **Negativa = OPOSTOS:** <mark>`mustn't` = proibição/obrigação negativa</mark> × <mark>`don't have to` = opcional (sem obrigação)</mark> *(⚠️ typo p. 24: `tmustn't`)* | *CESGRANRIO BNDES:* `have to` = **`must`** (gabarito C) · *You don't have to pay* (não precisa pagar) ≠ *We mustn't let...* |
+| **Escala de dedução / possibilidade** | `must be` = quase certeza positiva · `may / might / could be` = **~50% de possibilidade** · `can't be` = **99% de impossibilidade** (presente) · `couldn't be` = impossibilidade no passado | *FGV 2023 (BB Tecnologia, `4001379306`):* `might well be` = **`possibility`** (gabarito E) |
+| **`can` × `could`** | `can` = possibilidade geral/específica, habilidade presente, permissão informal · `could` = passado, possibilidade condicional ou pedido polido — **não intercambiáveis** em habilidade/possibilidade passada | *That church can hold 500* (real) × *could hold 1,000* (condicional) |
+| **`didn't need to` × `needn't have + particípio`** | `didn't need to prepare` = não precisou e **não fez** · <mark>`needn't have prepared` = **fez**, mas não era necessário</mark> | Interr. semi-modal: *Need we study every day?* |
+| **`should` = `ought to`** | Conselho/ação desejável, forte probabilidade, necessidade lógica, pedido de sugestão (`I/We`) e arrependimento no passado (`should have + particípio`); `ought to` é mais formal e **único com `to`** | *CESGRANRIO 2023 (Transpetro):* `should` = **`a desirable action`** (gabarito A) · **Ponte [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]]:** `must` → `ought to` |
+| **`would` × `used to` · `will` × `shall` · `dare`** | `would` = pedidos formais, futuro do pretérito (`'d like`) e **hábitos passados** (= `used to`, que só existe no passado e cobre também estados permanentes) · `will` (todas as pessoas) × `shall` (britânico `I/We`, convite formal *Shall we dance?*; contração `'ll`) · `dare` semi-modal (neg./interr. sem `to` e sem `-s`: *Dare she tell him? She daren't say...*) | *Consulplan 2024:* humor de cartum baseado em trocadilho com **`contractions`** (contrações gramaticais `can't/won't/couldn't/ain't` × parto) |
+
+> [!tip] Lupa — Três pegadinhas campeãs em verbos modais
+> 1. **Negativa invertida:** na afirmativa `must ≈ have to`, mas na negativa **`mustn't` (proibido) ≠ `don't have to` (facultativo)**.
+> 2. **Ação feita à toa:** `needn't have + particípio` indica que a ação **foi realizada** desnecessariamente (≠ `didn't need to`, em que não se fez).
+> 3. **Dedo da FGV na RFB 2023 (Q17):** a banca parafraseou *"We must immediately rethink"* usando o semi-modal formal **`ought to`** (*"ought to shift promptly"*).
+
+- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]] · [[P1 - Língua Inglesa#Tempos verbais]].
+
+### Vocabulário, sinônimos e equivalências FGV (PDF 4: 20 verbetes + 18 pares de prova)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro completo dos 20 verbetes de `4.6` (`4. Verbos Frasais, Auxiliares e Moda.md`, p. 132–133):**
+
+| Vocabulário | Sinônimo FGV (p. 133) | Tradução (p. 132) |
+|---|---|---|
+| `accomplish` | `achieve` | realizar, atingir |
+| `act` | <mark>`law`, `statute`</mark> | **lei, decreto, estatuto** |
+| `advantage` | `benefit` | vantagem, benefício |
+| `allow` | `authorize` | permitir, autorizar |
+| `bill` | `proposed legislation` | **projeto de lei** |
+| `bond` | `union` | vínculo, ligação |
+| `curb` | `stop` | parar, desacelerar, conter |
+| `damage` | `spoil`, `harm` | estrago, prejuízo, dano; danificar |
+| `environmental` | `of surroundings` | ambiental |
+| `grow` | `go up`, `increase` | crescer, desenvolver |
+| `improve` | `increase`, `progress` | melhorar, aprimorar |
+| `issue` | `question`, `problem`, `subject` | questão, problema, assunto |
+| `management` | `supervision` | gestão, administração |
+| `manager` | `boss`, `supervisor` | gestor, administrador |
+| `outcome` | `result` | resultado, desfecho |
+| `overcome` | `surpass` | vencer, superar |
+| `schedule` | `timetable` | agenda, horário, programação |
+| `skills` | `ability`, `expertise` | habilidade, competência, aptidão |
+| `struck` | `hit`, `reached` | atingiu, atingido |
+| `trigger` | `prompt`, `provoke` | desencadear; gatilho |
+
+- **18 equivalências, plurais latinos/gregos e expressões cobrados na bateria FGV `4.5` e no Resumo `4.7` (p. 42–134):**
+
+| Expressão / termo no texto | Equivalente / função FGV (gabarito) | Prova / fonte no PDF 4 |
+|---|---|---|
+| `dearth` (*no dearth of studies*) | <mark>`shortage`</mark> (escassez) | Câmara 2023 (Téc. Leg.) |
+| `corpora` / `fora` / `criterion` | `corpora` (pl. de *corpus*) = `head lice` (plural) · `fora` (pl. de *forum*) ≠ `criterion` (singular) | Câmara 2023 · MRE 2015 |
+| `hence` / `in this way` | <mark>`thus`</mark> / `hence` (portanto, assim) | Câmara 2023 · MRE 2015 |
+| `despite` | <mark>`notwithstanding`</mark> (apesar de / não obstante) | Senado 2022 |
+| `tackling` | `dealing with` (*phrasal verb* = enfrentar/lidar com) | Senado 2022 |
+| `stunting` (*stunting economic growth*) | `hindering` (prejudicar, entravar) | Senado 2022 |
+| `skills mismatch` | `imbalance` (desequilíbrio/descompasso) | Senado 2022 |
+| `backlash` | `negative reaction` (reação negativa/retaliação) | Senado 2008 · `4.7` |
+| `smoking gun` | `vestige` / prova irrefutável | Senado 2008 · `4.7` |
+| `germane` | `relevant` (pertinente, relevante) | Senado 2008 · `4.7` |
+| `outweighs` | `more significant` (supera em peso/importância) | Senado 2008 |
+| `mitigate` | `lessen` (reduzir/atenuar — na Seplag 2024: `play down`) | TCU 2021/2022 · `4.7` |
+| `sounding the death knell` | `tolling` (anunciar o fim / dobrar os sinos) | Câmara Contador 2023 |
+| `greater technical acumen` | `sharp` (perspicácia/agudeza técnica) | Câmara Contador 2023 |
+| `dim future` | `pretty despondent` (visão desanimadora/pessimista) | Câmara Contador 2023 |
+| `foreseeable future` | `can be predicted` (previsível) | CGE-PB 2024 |
+| `take into account` / `choose` | `contemplate` / `pick out` | Resumo FGV `4.7` |
+| `used to be` / collocation `make` | `was once` / **`made the right choice`** (`make` × `do`) | `4.7` · SEDUC-MT 2025 |
+
+> [!tip] Lupa — Quatro destaques FGV de alto nível (PDF 4)
+> 1. **`act` em texto jurídico/fiscal = lei/estatuto (`law, statute`)** — não "ato" genérico.
+> 2. **Quarteto concessivo FGV completo:** `despite` = `in spite of` = `regardless of` (Q14 AFRFB 2023) = **`notwithstanding`** (Senado 2022).
+> 3. **Plurais eruditos (latim/grego) que a FGV adora:** `corpus → corpora` (plural), `forum → fora` (plural), `criterion → criteria` (singular → plural).
+> 4. **Collocation `make` × `do` (SEDUC-MT 2025):** usa-se **`make a choice`** (nunca *do a choice*).
+
+- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[P1 - Língua Inglesa#Substantivos: classificação, contáveis × incontáveis, formação do plural e gênero]].
+
+### Verbos frasais, auxiliares e modais: mapa de cobrança (47 questões do PDF 4 — 40 FGV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inventário integral do PDF 4 (`4. Verbos Frasais, Auxiliares e Moda.md`, 136 p.): 47 questões distintas** (0 duplicatas):
+  - **Parte teórica (`4.1`–`4.3`, p. 10–40) — 8 questões:** 3 CESGRANRIO (BNDES 2×: `pitching in`/`come up`, `have to = must`; Transpetro 2023: `should` = `a desirable action`), 1 CPCON 2023 (`take over`), 1 IVIN 2023 (identificação de *phrasal verbs*), 1 FUNCERN 2024 (`call off`), 1 Consulplan 2024 (cartum *contractions*) e **1 FGV 2023** (BB Tecnologia: `might well be` = `possibility`).
+  - **Bateria comentada FGV (`4.5`, p. 42–130) — 39 questões (100% FGV, 2008–2025) em 8 provas:**
+
+| Prova FGV | Tema / fonte do texto | Qtd. | Itens cobrados |
+|---|---|---:|---|
+| Câmara dos Deputados 2023 (Técnica Legislativa) | *Nature* (estudos jurídicos empíricos e ciência de dados) | 5 | V/F (`T–F–F`), `dearth = shortage`, assertivas (`I e II`), plural irregular (`corpora = head lice`), `hence = thus` |
+| MRE 2015 (Oficial de Chancelaria) | Diplomacia e linguagem | 6 | Inferência, V/F (`F–F–T`), modal `should` (sugestão), singular × plural (`fora` vs. `criterion`), `in this way = hence`, referenciação (`one → tongue`) |
+| Senado Federal 2008 (Análise de Sistemas) | *Financial Times* (privacidade/servidores) | 5 | Interpretação (`double effect`), `backlash`, `smoking gun`, `germane = relevant`, `outweighs` |
+| **TCU 2021/2022 (Auditor Federal de Controle Externo)** | *IIA* (Auditoria e ESG) | **5** | V/F (`F–F–T`), paráfrase, `C-suite executives`, `mitigate = lessen`, função esclarecedora |
+| Senado Federal 2022 (Analista Legislativo) | *UNICEF* (mercado de trabalho e competências) | 5 | V/F (`F–F–T`), `tackling = dealing with`, `skills mismatch = imbalance`, `stunting = hindering`, `despite = notwithstanding` |
+| **Câmara dos Deputados 2023 (Contador)** | *Forbes* (impacto da automação na Contabilidade) | **5** | V/F (`F–F–T`), `dim future → pretty despondent`, perspectiva `bright`, `sounding the death knell = tolling`, `technical acumen = sharp` |
+| **CGE-PB 2024 (Auditoria)** | *ScienceDirect* (RPA e teste integral × amostragem) | **5** | V/F (`F–F–T`), referenciação (`they → companies`), `like` (`similarity`), `foreseeable future = can be predicted`, `has been criticized` (*present perfect, passive voice*) |
+| SEDUC-MT 2025 (Professor de Inglês) | Collocations, verbos e tirinha | 3 | Collocation (`made the right choice`), `warned`, discurso indireto imperativo negativo (`told the boy not to worry`) |
+
+- **Raio-X FGV (TCU + Câmara Contador + CGE-PB 2024):** em três provas de **Controle, Auditoria e Contabilidade** irmãs da RFB, os textos trataram de **ESG na auditoria**, **automação na contabilidade** e **teste integral × amostragem**, replicando exatamente a fórmula RFB: V/F + léxico formal (`dearth`, `despondent`, `acumen`, `foreseeable`) + modais/conectivos (`should`, `hence`, `despite = notwithstanding`) + voz passiva (`has been criticized`).
+
+- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]].
 
 ## Tempos verbais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
