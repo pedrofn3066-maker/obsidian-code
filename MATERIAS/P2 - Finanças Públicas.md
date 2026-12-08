@@ -276,8 +276,118 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 
 ### Dívida pública e sustentabilidade fiscal
 - [ ] status [dom:: 2] [peso:: 3]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 22 "Resultados fiscais; dívida pública e sustentabilidade fiscal; regras fiscais e regime fiscal sustentável" (prof. Celso Natale), item 22.11. As páginas citadas são as do PDF. Conceitos de déficit, NFSP, DLSP/DBGG e a equação da dívida/PIB estão em [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]].*
+
+**Três classificações da dívida (p. 34–35).**
+
+| Critério | Classes | O que decide |
+| --- | --- | --- |
+| Moeda e mercado | <mark>interna</mark> (mercado doméstico, moeda nacional; na União, a DPMFi, títulos do Tesouro em reais) × <mark>externa</mark> (mercado internacional, moeda estrangeira; na União, a DPFe) | ⚠️ estrangeiro que compra título do Tesouro em reais **não** torna a dívida externa: ela continua na DPMFi. Vale a moeda e o mercado, não a nacionalidade do credor |
+| Forma de contratação | <mark>mobiliária</mark> (títulos da União, inclusive os do BC, dos Estados e dos Municípios; LRF art. 29, II) × <mark>contratual</mark> (contratos de empréstimo ou financiamento com bancos, BID, Banco Mundial ou a própria União) | na União predomina a mobiliária; nos municípios, a contratual (ex. do PDF: Caixa para saneamento, BID para mobilidade) |
+| Prazo | <mark>consolidada ou fundada</mark> (amortização em prazo **superior a 12 meses**, LRF art. 29, I; também as operações de crédito de prazo inferior a 12 meses cujas receitas constaram do orçamento, art. 29, § 3º) × <mark>flutuante</mark> (curto prazo: restos a pagar, serviço da dívida a pagar, depósitos e débitos de tesouraria; Lei 4.320, art. 92) | daí sai a <mark>Dívida Consolidada Líquida (DCL)</mark>: dívida consolidada − disponibilidades de caixa, aplicações financeiras e demais haveres financeiros |
+
+A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a mesma dívida em dólar pesa mais em reais (é o ajuste patrimonial da DLSP) (p. 34). Desde 2002 o <mark>Banco Central não emite títulos próprios</mark> (LRF, art. 34); faz política monetária com títulos do Tesouro nas compromissadas (p. 35).
+
+**Regra de Ouro, leitura econômica (p. 35).** A CF, art. 167, III, veda operações de crédito que excedam as despesas de capital, ressalvadas as autorizadas por créditos suplementares ou especiais com finalidade precisa, aprovados pelo Legislativo por <mark>maioria absoluta</mark>. Em economia: o governo pode se endividar para <mark>investir</mark>, não para pagar despesa corrente (salários, custeio). Exemplo do PDF: município com R$ 300 mi de operações de crédito e R$ 250 mi de despesas de capital viola a regra em R$ 50 mi, salvo aprovação da Câmara por maioria absoluta. Desde 2019 a própria União pede ao Congresso autorizações desse tipo.
+
+- ⚠️ A <mark>ARO</mark> liquidada no prazo não entra no cálculo da Regra de Ouro (LRF, art. 38, § 1º) (p. 35).
+- ⚠️ A Regra de Ouro limita o **destino** do endividamento (só investimento), <mark>não o tamanho da dívida</mark>; para isso existem os limites legais (p. 35).
+
+> [!warning]- Texto literal pendente (fonte oficial fora do alcance da nuvem)
+> LRF (LC 101/2000), art. 29, I, II e § 3º, art. 34 e art. 38, § 1º, e Lei 4.320/1964, art. 92: o resumo acima segue o PDF (p. 34–35). O literal precisa ser baixado do Planalto no Mac. O texto da CF, art. 167, III, já está no cofre, transcrito do Planalto em [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]] (art. 167, caput, I a IX).
+
 > [!info]- Ponte
 > - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: limites, recondução e operações de crédito (arts. 29 a 40); o conteúdo completo da LRF está no Direito Financeiro.
+> - [[P1 - Direito Financeiro#Dívida fundada e dívida flutuante (Lei 4.320)]]: a mesma divisão por prazo, vista pela Lei 4.320.
+> - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: DLSP, ajustes patrimoniais (inclusive o cambial) e a equação Δb = b·(r − g) − s.
+
+### Classificações da dívida e limites legais do endividamento
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: cap. 22 do Estratégia RFB (Celso Natale), item 22.11, p. 35–37.*
+
+**Quem fixa os limites (p. 35–36).** Principalmente o <mark>Senado Federal</mark>: pela CF, art. 52, VI a IX, fixa, por proposta do Presidente da República, os limites globais da dívida consolidada da União, dos Estados, do DF e dos Municípios, e dispõe sobre limites e condições das operações de crédito, das garantias da União e da dívida mobiliária dos entes subnacionais. ⚠️ O <mark>montante da dívida mobiliária federal</mark> é matéria do <mark>Congresso Nacional</mark> (art. 48, XIV).
+
+**Os números estão em duas resoluções do Senado, ambas de 2001 (p. 36).**
+
+| Resolução | O que limita | Limite (sobre a RCL) |
+| --- | --- | --- |
+| <mark>Res. 40/2001</mark> (estoque) | DCL | <mark>2 × RCL</mark> nos Estados e no DF; <mark>1,2 × RCL</mark> nos Municípios |
+| <mark>Res. 43/2001</mark> (fluxo) | novas operações de crédito no ano | até 16% |
+| | amortizações, juros e encargos da dívida no ano | até 11,5% |
+| | saldo de garantias concedidas | até 22% (até 32% se cumpridas certas condições) |
+| | saldo de operações de ARO | até 7% |
+
+**Estouro do limite da dívida consolidada (LRF, art. 31; p. 36).** O ente tem <mark>três quadrimestres</mark> para voltar ao limite, eliminando <mark>pelo menos 25% do excesso no primeiro</mark>. Enquanto estiver acima, não pode realizar operações de crédito (ressalvado o refinanciamento do principal atualizado da dívida mobiliária) e deve buscar o resultado primário necessário à recondução. Vencido o prazo sem ajuste, fica impedido de receber <mark>transferências voluntárias</mark>.
+
+⚠️ Apesar da previsão constitucional, o Senado <mark>nunca fixou o limite da dívida consolidada da União</mark>; o tema voltou com o PRS 8/2025 (p. 36), que está no quadro de instrumentos de [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]].
+
+> [!tip]- Lupa: calcular os limites com a RCL
+> **A ideia em uma frase.** A Res. 40 limita o **estoque** (quanto o ente pode dever) e a Res. 43 limita o **fluxo** do ano (quanto pode tomar e quanto pode gastar com o serviço da dívida), tudo como múltiplo ou percentual da RCL.
+>
+> **Passo a passo (exemplo do PDF, p. 36).** Município com RCL de R$ 500 mi: (1) DCL máxima = 1,2 × 500 = R$ 600 mi; (2) novas operações de crédito no ano = 16% × 500 = R$ 80 mi; (3) serviço da dívida no ano = 11,5% × 500 = R$ 57,5 mi. Se fosse um Estado, a DCL máxima seria 2 × 500 = R$ 1 bi.
+>
+> **O erro clássico.** Trocar o 2 (Estados e DF) pelo 1,2 (Municípios); atribuir ao Congresso os limites globais da dívida consolidada (são do Senado; o Congresso trata do montante da dívida mobiliária federal); e achar que a Regra de Ouro limita o tamanho da dívida (ela só limita o destino).
+
+> [!warning]- Texto literal pendente (fonte oficial fora do alcance da nuvem)
+> CF, art. 48, XIV, e art. 52, VI a IX; Resoluções do Senado 40/2001 e 43/2001; LRF, art. 31 (o cofre tem o caput do art. 31 em [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]], transcrito do material Guruja, não do Planalto). Os números acima seguem o PDF (p. 35–36) até a conferência no Mac.
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2024 · Câmara dos Deputados · Consultor Legislativo (gab. B):** a aferição do endividamento dos governos subnacionais aparece no <mark>indicador de solvência da CAPAG-STN</mark>. Distratores: limite de pessoal (mede gasto, não dívida), Regra de Ouro (composição, não nível), arcabouço (regra de despesa da União), meta de primário (fluxo) (PDF, p. 119–120).
+
+> [!info]- Ponte
+> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: a LRF por inteiro (arts. 29 a 40: conceitos, limites, recondução, operações de crédito e ARO).
+> - [[P2 - Finanças Públicas#Dívida pública e sustentabilidade fiscal]]: as classificações (consolidada, mobiliária) que dão a base de cálculo da DCL.
+
+### Regras fiscais e regime fiscal sustentável
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: cap. 22 do Estratégia RFB (Celso Natale), item 22.12, p. 37–39. O texto oficial da LC 200/2023 está em [[P1 - Direito Financeiro#- Novo Arcabouço Fiscal (LC 200/2023)]]; aqui fica só a leitura econômica.*
+
+**Por que existem regras fiscais (p. 37).** Os governos têm <mark>viés deficitário</mark> (tendência a gastar mais do que arrecadam), por três razões:
+
+| Razão | Mecanismo |
+| --- | --- |
+| <mark>Ciclo político</mark> | o benefício do gasto novo aparece hoje, com nome e endereço; o custo (mais dívida) fica para o futuro, muitas vezes para outro governo |
+| <mark>Problema do fundo comum</mark> | cada grupo (categoria de servidores, região, setor) enxerga o benefício inteiro do gasto que o favorece e só uma fração do custo, dividido entre todos os contribuintes: o resultado é gasto demais |
+| <mark>Inconsistência temporal</mark> | o ajuste é prometido "para o ano que vem", e no ano seguinte a tentação de adiar é a mesma; sem compromisso, a promessa não é crível |
+
+<mark>Regras fiscais</mark> são limites numéricos e permanentes impostos a algum agregado fiscal; amarram as mãos do governo. Se o mercado acredita na regra, cobra juros menores, e um r menor ajuda a estabilizar a dívida em Δb = b·(r − g) − s: <mark>a credibilidade tem valor econômico</mark> (p. 37).
+
+**Tipos (p. 37).** <mark>Resultado</mark> (meta para o saldo, como a meta de primário) · <mark>despesa</mark> (limita o crescimento do gasto, como um teto) · <mark>dívida</mark> (limite como proporção do PIB ou da receita) · <mark>receita</mark> (pisos ou tetos de arrecadação; a menos comum). ⚠️ A Regra de Ouro é caso particular: limita o **destino** dos recursos (só investimento), não o tamanho do endividamento.
+
+**Dilemas do desenho (p. 38).**
+
+- <mark>Simplicidade × flexibilidade</mark>: regra simples é fácil de fiscalizar e mais crível, mas rígida demais pode ser impossível de cumprir num choque (pandemia); daí as <mark>cláusulas de escape</mark> (calamidade).
+- <mark>Prociclicidade</mark>: regra de **resultado** rígida obriga a cortar gasto na recessão (a receita caiu) e libera gasto no boom. ⚠️ Regras de **despesa** sofrem menos disso, porque o limite não acompanha a receita do momento, e assim os <mark>estabilizadores automáticos</mark> funcionam (na recessão a receita cai, o gasto segue no limite e o déficit sobe temporariamente).
+- <mark>Credibilidade × exceções</mark>: cada exceção (gasto fora do limite, meta alterada) facilita o cumprimento e tira credibilidade; regra cheia de exceções deixa de ser âncora.
+
+**Do teto ao regime fiscal sustentável (p. 38–39).** O Brasil teve metas de resultado primário na LDO desde a LRF (2000) e o <mark>teto de gastos (EC 95/2016)</mark>, regra de despesa pura: a despesa primária só crescia pela inflação, <mark>crescimento real zero</mark>. O <mark>regime fiscal sustentável (LC 200/2023)</mark> substituiu o teto e combina duas regras:
+
+| Regra | Como funciona |
+| --- | --- |
+| Resultado | meta de primário com <mark>tolerância de ±0,25 p.p. do PIB</mark> (meta zero é cumprida com qualquer resultado entre déficit de 0,25% e superávit de 0,25% do PIB) |
+| Despesa | o limite da despesa primária cresce, acima da inflação, <mark>70% do crescimento real da receita</mark>; <mark>50%</mark> se a meta de primário não tiver sido cumprida; em qualquer caso, crescimento real entre <mark>0,6% e 2,5% ao ano</mark> |
+
+O piso e o teto dão caráter <mark>anticíclico</mark> à regra, e a proporção de 70% (ou 50%) faz um ajuste gradual pelo lado da despesa. Ponto fraco: despesas obrigatórias que crescem sozinhas acima do limite (benefícios vinculados ao salário mínimo, pisos de saúde e educação) comprimem as demais, e o regime vem recebendo exceções e ajustes, o que ilustra o dilema flexibilidade × credibilidade (p. 39).
+
+> [!tip]- Lupa: a conta do 70% com piso e teto
+> **A ideia em uma frase.** A despesa cresce menos que a receita (por isso o primário melhora aos poucos), mas nunca menos de 0,6% nem mais de 2,5% reais ao ano.
+>
+> **Passo a passo (os três casos do PDF, p. 38).** (1) Receita real +3% → despesa pode crescer 70% × 3% = 2,1%: sobra espaço para melhorar o primário sem corte brusco. (2) Receita +5% → a conta daria 3,5%, mas o teto de 2,5% segura: o boom de arrecadação não vira boom de gasto. (3) Receita −1% → a conta daria −0,7%, mas o piso de 0,6% garante algum crescimento real, evitando corte que aprofundaria a recessão. Meta de primário descumprida no período: troque 70% por 50%.
+>
+> **O erro clássico.** Dizer que o arcabouço "congela" a despesa em termos reais (isso era o teto da EC 95); dizer que limita o **déficit** (limita a despesa); pôr o piso de 0,6% no teto de gastos; ou dizer que o teto da EC 95 limitava os juros (só a despesa primária). Todos esses distratores aparecem nas questões FGV abaixo.
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. A):** com a despesa primária nominal crescendo só pelo IPCA (teto da EC 95) e a receita fixa como fração do PIB, crescimento real positivo faz a despesa/PIB cair e melhora o primário. Distratores: o teto **não** limita juros (a dívida segue dependendo de r − g); déficit primário com juros positivos não dá superávit nominal; estabilizar a dívida não exige primário igual aos juros nominais; o teto não equivale a fixar o primário em % do PIB (PDF, p. 82–84).
+> - **FGV 2022 · CGU · Auditor Federal de Finanças e Controle (gab. B):** o teto de gastos, limitando a despesa primária, busca impedir trajetória insustentável da dívida e melhorar a confiança. Distratores: operacional "em baixa inflação" e "abaixo da linha" (é para alta inflação, e acima/abaixo da linha é forma de medir, não conceito); NFSP pela variação da DLSP (é pela DFL); senhoriagem total chamada de imposto inflacionário; DBGG "sem as compromissadas" (elas entram) (PDF, p. 105–107).
+> - **FGV 2024 · Câmara dos Deputados · Consultor Legislativo (gab. A):** a <mark>Regra de Ouro</mark> (CF, art. 167, III) impede endividamento para despesa corrente. Distratores: teto da EC 95 ligado à receita (era só IPCA, real zero); arcabouço que "congela" a despesa ou limita o déficit; piso de 0,6% atribuído ao teto (PDF, p. 118–119).
+
+> [!info]- Ponte
+> - [[P1 - Direito Financeiro#- Novo Arcabouço Fiscal (LC 200/2023)]]: o texto oficial da LC 200 (metas, limites, gatilhos), que esta seção só explica.
+> - [[P2 - Finanças Públicas#Política fiscal e ciclo econômico]]: estabilizadores automáticos e política anticíclica, que explicam por que a regra de despesa é menos pró-cíclica.
+> - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: a equação Δb = b·(r − g) − s e o quadro dos instrumentos (arcabouço, PRS 8/2025).
 
 ### Lei de Responsabilidade Fiscal: limites e mecanismos
 - [ ] status [dom:: 2] [peso:: 3]
