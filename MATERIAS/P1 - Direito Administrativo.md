@@ -1379,6 +1379,10 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 - **Indeferido** o pedido de desclassificação de informação secreta ou ultrassecreta = **caberá recurso à Comissão Mista de Reavaliação de Informações.**
     
 ⚠️ _Os órgãos do Poder Judiciário e do Ministério Público informarão ao Conselho Nacional de Justiça e ao Conselho Nacional do Ministério Público, respectivamente, as decisões que, em grau de recurso, negarem acesso a informações de interesse público._
+
+> [!info]- Ponte
+> Conceitos, abrangência, transparência ativa × passiva, hipóteses e graus de sigilo, informação pessoal e sanções da LAI, pelo lado da gestão, em [[P1 - Administração e Governança Pública#LAI: conceitos, abrangência e diretrizes]], [[P1 - Administração e Governança Pública#Transparência ativa × passiva, SIC e e-SIC]], [[P1 - Administração e Governança Pública#Restrição de acesso: hipóteses, graus e prazos de sigilo]] e [[P1 - Administração e Governança Pública#Informação pessoal e responsabilidades]].
+
 ## - Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).
 - [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-09-22
 

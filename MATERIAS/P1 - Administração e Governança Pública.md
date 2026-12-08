@@ -577,6 +577,36 @@ Resposta correta: A **) estratégico**.
 
 ## - Governo Aberto
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/5. Transparência.pdf` (documentos citados lá: Open Government Partnership e Declaração de Governo Aberto). Redação própria; a página do PDF vai em cada ###.
+
+### Governo aberto: princípios, OGP e Plano de Ação Nacional
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Governo aberto** (PDF p. 41): visão da administração pública que pauta projetos e ações em **4 princípios** (p. 42):
+
+| Princípio | O que exige |
+| --- | --- |
+| **Transparência** | informações abertas, compreensíveis, tempestivas, livremente acessíveis e no padrão básico de **dados abertos** |
+| **Prestação de contas e responsabilização** (accountability) | regras e mecanismos para os atores justificarem as ações, responderem a críticas e assumirem responsabilidades |
+| **Participação cidadã** | a sociedade debate, colabora e propõe, para um governo mais efetivo e responsivo |
+| **Tecnologia e inovação** | acesso às novas tecnologias e mais capacidade da sociedade de usá-las |
+
+**OGP** (Open Government Partnership, Parceria para Governo Aberto, p. 41): iniciativa internacional para difundir práticas de transparência, acesso à informação e participação social. Criada em <mark style="background:#fff88f">20/09/2011</mark> por **8 fundadores**: Brasil, Estados Unidos, Inglaterra, África do Sul, Noruega, México, Filipinas e Indonésia. O Brasil é tido como protagonista no tema (p. 42).
+
+- **Plano de Ação Nacional** (p. 42): onde cada país fixa os compromissos com a Parceria e as estratégias para cumpri-los, executados por um ou mais órgãos e alinhados aos princípios.
+- **Ingresso** (p. 42): endossar a **Declaração de Governo Aberto**, atender aos critérios de elegibilidade e passar na "verificação de valores".
+- **Os 4 objetivos da Declaração** (p. 42), um para cada princípio: aumentar a disponibilidade de informações sobre as atividades do governo; implementar os mais altos padrões de integridade profissional; apoiar a participação social; ampliar o acesso a novas tecnologias para abertura e prestação de contas.
+
+> [!tip]- Lupa: governo aberto × transparência
+> **A ideia:** transparência é só um dos 4 princípios; governo aberto soma prestação de contas, participação e tecnologia.
+> **Passo a passo:** quando a questão listar "transparência, participação, inovação e integridade", leia integridade como prestação de contas e inovação como tecnologia. A VUNESP (PDF p. 43) deu como certa a frase de que o governo aberto incentiva investimento em tecnologia para participação, consulta a informações e **acesso a serviços**.
+> **Erro clássico:** dizer que o governo aberto se tornou obrigatório com a LAI, ou que trata só de informação e não de serviço.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#- 2 Dados Abertos: princípios (abertos por padrão, acessíveis, reutilizáveis), transparência governamental e interoperabilidade.]]: o padrão de dados abertos que o princípio da transparência exige (FGV 2022 SEFAZ-AM Q25).
+> - [[#Conceito e dimensões da accountability]]: o segundo princípio, visto pela doutrina.
+> - [[#Princípios do acesso à informação (CGU)]]: a "promoção de um governo aberto" como princípio das leis de acesso.
 ## - Transparência e _Accountability;_ 
 - [x] status [dom:: 2] [peso:: 2] ✅ 2026-09-10
 *Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/4. Governabilidade. Governança. Acco.pdf` (doutrina citada lá: Matias-Pereira, Schedler, O'Donnell, Ana Mota, Smulovitz e Peruzzotti). Redação própria; a página do PDF vai em cada ###.
@@ -643,6 +673,188 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 > **Como cobrou:** literalidade — a certa diz: "a decisão não encontra amparo na LAI no que tange à negativa fundada no fato de se tratar de documento produzido por terceiros, eis que …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q82]]
 
+*Fonte dos ### abaixo:* `inbox/RFB/Administracao-Publica/5. Transparência.pdf` (normas e doutrina citadas lá: CF/88, Lei 12.527/2011, Decreto 7.724/2012, LC 101/2000, Portaria Interministerial 140/2006, Matias-Pereira e o Manual da LAI da CGU). Redação própria; a página do PDF vai em cada ###. Pedido, prazo de 20 + 10 dias e recursos ficam em [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]; aqui não se repetem.
+
+### Transparência e controle social: base constitucional
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Transparência** (PDF p. 4): não ocultar nada; tornar pública a informação. Para Matias-Pereira, ela se efetiva pelo **acesso do cidadão à informação governamental**, democratiza a relação Estado-sociedade e ganha destaque porque a corrupção enfraquece a democracia e a confiança no Estado. Na administração pública, envolve a **prestação de contas** (accountability) e a divulgação dos atos e decisões, com o objetivo de permitir o **controle social** (p. 4).
+
+**Controle social** (p. 4–5): participação da sociedade na verificação, no acompanhamento e na fiscalização das políticas públicas; o cidadão informado cobra melhor e vota com mais consciência.
+
+**Dupla face** (p. 5):
+
+| Face | Fonte |
+| --- | --- |
+| **Dever do Estado** | princípio da <mark style="background:#fff88f">publicidade</mark>, art. 37, caput, da CF |
+| **Direito fundamental do cidadão** | art. 5º, <mark style="background:#fff88f">XXXIII</mark>, da CF: informações de interesse particular, coletivo ou geral, no prazo da lei, sob pena de responsabilidade, ressalvado o sigilo imprescindível à segurança da sociedade e do Estado |
+
+> [!info]- Ponte
+> - [[#Tipos de accountability: horizontal, vertical e societal]]: o controle social organizado é a accountability societal.
+> - [[#Processos participativos: conceito e níveis de participação]]: participação e controle social como processo de gestão.
+
+### LAI: conceitos, abrangência e diretrizes
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Conceitos da LAI** (PDF p. 7):
+
+| Termo | Definição (em resumo) |
+| --- | --- |
+| **Informação** | dados, processados ou não, que servem para produzir e transmitir conhecimento, em qualquer meio, suporte ou formato |
+| **Documento** | unidade de registro de informações, em qualquer suporte ou formato |
+| **Informação sigilosa** | submetida **temporariamente** à restrição de acesso, por ser imprescindível à segurança da sociedade e do Estado |
+| **Informação pessoal** | relacionada à pessoa natural identificada ou identificável |
+| **Tratamento da informação** | produção, recepção, classificação, utilização, acesso, reprodução, transporte, transmissão, distribuição, arquivamento, armazenamento, eliminação, avaliação, destinação ou controle |
+| **Disponibilidade** | pode ser conhecida e usada por indivíduos, equipamentos ou sistemas **autorizados** |
+| **Autenticidade** | produzida, expedida, recebida ou modificada por **determinado** indivíduo, equipamento ou sistema |
+| **Integridade** | **não modificada**, inclusive quanto à origem, trânsito e destino |
+| **Primariedade** | coletada **na fonte**, com o máximo de detalhamento, sem modificações |
+
+**Abrangência** (p. 7–8): todos os órgãos e entidades dos três Poderes, nas três esferas, mais Tribunais de Contas e Ministério Público. Também as **entidades privadas sem fins lucrativos** que recebem recursos públicos para ações de interesse público, mas a publicidade alcança <mark style="background:#fff88f">só o montante e a destinação dos recursos públicos</mark>, não os de origem privada.
+
+**5 diretrizes** (p. 8): (I) publicidade como preceito geral e **sigilo como exceção**; (II) divulgação de informação de interesse público **independentemente de solicitação**; (III) uso de meios da tecnologia da informação; (IV) fomento à cultura de transparência; (V) desenvolvimento do controle social.
+
+**3 obrigações dos órgãos e entidades** (p. 8): (I) gestão transparente da informação, com amplo acesso e divulgação; (II) proteção da informação, garantindo disponibilidade, autenticidade e integridade; (III) proteção da informação sigilosa e da pessoal, observada a eventual restrição de acesso.
+
+**Direitos que o acesso compreende** (p. 10), entre outros: orientação sobre onde e como obter a informação; informação de registros e documentos, recolhidos ou não a arquivos; informação produzida ou custodiada por **particular com vínculo** com o poder público, **mesmo que o vínculo tenha cessado**; informação primária, íntegra, autêntica e atualizada; atividades, política, organização e serviços; patrimônio, recursos públicos, licitações e contratos; programas, metas e indicadores e resultados de auditorias e prestações de contas, inclusive de exercícios anteriores.
+
+> [!tip]- Lupa: integridade, autenticidade e primariedade
+> **A ideia:** cada qualidade responde a uma pergunta diferente sobre a informação.
+> **Passo a passo:** "quem produziu?" é autenticidade; "foi alterada no caminho?" é integridade; "veio direto da fonte, com todo o detalhe?" é primariedade; "quem pode ver?" é disponibilidade (só os autorizados).
+> **Erro clássico:** trocar integridade por primariedade. Informação íntegra pode ser um resumo; primária precisa vir da fonte, sem modificação.
+
+### Transparência ativa × passiva, SIC e e-SIC
+- [ ] status [dom:: 0] [peso:: 2]
+
+| | **Ativa** (PDF p. 23–25) | **Passiva** (p. 26–27) |
+| --- | --- | --- |
+| Gatilho | **iniciativa própria**, sem pedido | **pedido** de pessoa física ou jurídica |
+| Base | art. 8º da LAI; art. 7º do Decreto 7.724/2012 | pedido de acesso; SIC |
+| Meio | divulgação **obrigatória** nos sítios oficiais na internet (art. 8º, § 2º) | SIC (presencial) ou e-SIC |
+| Exemplos | portais de transparência, seções "Acesso à Informação" dos sites | SIC, e-SIC, **ouvidorias** |
+
+**Benefícios da ativa** (p. 24): simplifica o acesso, reduz o custo de prestar informação e diminui o acúmulo de pedidos semelhantes.
+
+**Rol mínimo do art. 8º da LAI** (p. 24): competências, estrutura, endereços, telefones e horários; repasses e transferências; despesas; licitações (editais e resultados) e contratos; dados gerais de programas, ações, projetos e obras; respostas às perguntas mais frequentes.
+
+**Rol do Decreto 7.724/2012** (Executivo federal, p. 24–25), 9 itens: estrutura, competências, legislação, principais cargos e ocupantes; programas, projetos e obras, com metas e indicadores; repasses; **execução orçamentária e financeira detalhada**; licitações, contratos e **notas de empenho**; **remuneração** individualizada (inclusive jetons, aposentadorias e pensões); perguntas frequentes; contato da **autoridade de monitoramento** e do SIC; programas financiados pelo <mark style="background:#fff88f">FAT</mark>.
+
+**Entidades sem fins lucrativos** publicam (p. 25): estatuto social, relação nominal dos dirigentes e cópia integral dos convênios e instrumentos congêneres com o Executivo federal.
+
+**SIC** (p. 10, 26–27): atende e orienta o público, informa a tramitação de documentos e protocoliza requerimentos. Também recebe o pedido (e fornece de imediato, quando possível), registra-o em sistema eletrônico com **número de protocolo** datado e o encaminha à unidade responsável. É obrigatório **ao menos na sede**, em local de fácil acesso. O **e-SIC** (p. 11) centraliza os pedidos ao Executivo federal: qualquer pessoa física ou jurídica pede, acompanha prazos, recorre e reclama.
+
+**Outros canais** (p. 11): audiências e consultas públicas aproximam sociedade e setor público. **Custo** (p. 9–10): a busca e o fornecimento são **gratuitos**; cobra-se só o ressarcimento da reprodução de documentos, com isenção para quem não pode pagar sem prejuízo do sustento próprio ou da família.
+
+> [!tip]- Lupa: ativa ou passiva?
+> **A ideia:** a pergunta é "houve pedido?". Sem pedido, ativa; com pedido, passiva.
+> **Passo a passo:** portal com a folha de pagamento é ativa; resposta a um requerimento pelo e-SIC é passiva; ouvidoria que responde a uma reclamação é passiva (PDF p. 27). Questão da FGV citada no PDF (p. 28) pediu o requisito da transparência passiva: a **existência do SIC**.
+> **Erro clássico:** marcar "página eletrônica oficial" como requisito da passiva; o site é o meio obrigatório da ativa.
+
+> [!info]- Ponte
+> - [[P1 - Administração Geral#Ouvidoria e Lei 13.460/2017]]: a ouvidoria como canal de transparência passiva.
+> - [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: identificação do requerente, vedação de exigir motivo, prazo e recursos.
+
+### Restrição de acesso: hipóteses, graus e prazos de sigilo
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Regra** (PDF p. 11): publicidade é a regra; sigilo, a exceção, só para o que for imprescindível à segurança da sociedade ou do Estado.
+
+**Hipóteses de restrição** (p. 11–12): informação cujo acesso irrestrito ponha em risco:
+1. defesa ou soberania nacional;
+2. integridade do território;
+3. vida, segurança ou saúde da população;
+4. estabilidade financeira, econômica ou monetária;
+5. negociações ou relações internacionais;
+6. informações recebidas em sigilo de outros Estados e organismos internacionais;
+7. planos e operações estratégicos das Forças Armadas;
+8. projetos de pesquisa e desenvolvimento científico ou tecnológico;
+9. instituições ou altas autoridades nacionais ou estrangeiras e familiares;
+10. atividades de inteligência, investigação, fiscalização e repressão de infrações;
+11. hipóteses legais de sigilo ou segredo de justiça;
+12. segredo industrial.
+
+**Não se restringe** (p. 12–13): informação sobre condutas que violem **direitos humanos** praticadas por agentes públicos ou a mando de autoridades; nem se nega a necessária à tutela judicial ou administrativa de direitos fundamentais.
+
+**Graus e prazos máximos** (p. 18):
+
+| Grau | Prazo máximo |
+| --- | --- |
+| **Ultrassecreta** | <mark style="background:#fff88f">25 anos</mark> |
+| **Secreta** | <mark style="background:#fff88f">15 anos</mark> |
+| **Reservada** | <mark style="background:#fff88f">5 anos</mark> |
+
+- O prazo corre da **produção** da informação, não da classificação (p. 14).
+- Informação que ponha em risco a segurança do Presidente, do Vice e de cônjuges e filhos é **reservada** até o fim do mandato em exercício ou do último, em caso de reeleição (p. 14).
+- A negativa de acesso tem de ser fundamentada (p. 14); informação **parcialmente** sigilosa é fornecida em parte (p. 17).
+- **Revisão** (p. 17): ultrassecretas e secretas são revistas em até **2 anos**, sob pena de acesso público automático; no âmbito federal, a **Comissão Mista de Reavaliação** pode rever o grau a qualquer tempo.
+
+> [!tip]- Lupa: contar o prazo do sigilo
+> **A ideia:** o relógio começa quando a informação nasce, não quando recebe o carimbo.
+> **Passo a passo:** produzida em 2000 e classificada como secreta em 2010, fica sigilosa até 2015, não até 2025 (exemplo do PDF, p. 14).
+> **Erro clássico:** somar o prazo à data da classificação. Outro: dizer que vencido o prazo a informação depende de ato para voltar a ser pública; o critério é o menos restritivo possível, como a FGV cobrou na SEFAZ-MG 2023 Q19 (ver a Ponte).
+
+> [!info]- Ponte
+> [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: o callout da FGV 2023 SEFAZ-MG Q19 (critério do menos restritivo) e os recursos contra a classificação.
+
+### Informação pessoal e responsabilidades
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Informação pessoal** (PDF p. 15): tratada com transparência e respeito à intimidade, vida privada, honra e imagem. A relativa a esses bens tem **acesso restrito**, independentemente de classificação, pelo prazo máximo de <mark style="background:#fff88f">100 anos</mark> da produção, só a agentes públicos legalmente autorizados e à própria pessoa. Com o **consentimento** do titular, pode ser divulgada a terceiros.
+
+**Dispensa de consentimento** (p. 15):
+1. prevenção e diagnóstico médico, quando a pessoa estiver física ou legalmente incapaz, só para o tratamento;
+2. pesquisa e estatística científica de evidente interesse público, sem identificar a pessoa;
+3. cumprimento de ordem judicial;
+4. defesa de direitos humanos;
+5. proteção do interesse público geral e preponderante.
+
+**Condutas ilícitas do agente público ou militar** (p. 15–16): recusar ou **retardar deliberadamente** a informação; fornecê-la intencionalmente incorreta, incompleta ou imprecisa; usar indevidamente, subtrair, destruir ou ocultar informação sob sua guarda; agir com dolo ou má-fé na análise dos pedidos; divulgar ou permitir acesso indevido a informação sigilosa ou pessoal; **impor sigilo** para proveito próprio ou para ocultar ato ilegal; ocultar da revisão superior informação sigilosa; destruir documentos sobre violação de direitos humanos por agentes do Estado. Pena: no mínimo <mark style="background:#fff88f">suspensão</mark>, além de **improbidade** (p. 16).
+
+**Sanções ao particular com vínculo com o poder público** (p. 16): advertência; multa; rescisão do vínculo; suspensão de licitar e impedimento de contratar por até **2 anos**; declaração de **inidoneidade**, até a reabilitação perante a própria autoridade que a aplicou. A inidoneidade é de competência **exclusiva da autoridade máxima** do órgão; a reabilitação exige ressarcimento do prejuízo e o decurso do prazo da suspensão.
+
+> [!tip]- Lupa: 100 anos não é grau de sigilo
+> **A ideia:** a informação pessoal não é classificada como ultrassecreta, secreta ou reservada; ela é restrita por natureza.
+> **Passo a passo:** sigilo por segurança tem graus de 25, 15 e 5 anos; informação pessoal sobre intimidade, vida privada, honra e imagem fica restrita até 100 anos, sem classificação.
+> **Erro clássico:** exigir sempre o consentimento; há 5 dispensas, entre elas ordem judicial e defesa de direitos humanos.
+
+> [!info]- Ponte
+> [[P1 - Direito Administrativo#- Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).]]: o tratamento de dados pessoais pelo poder público na LGPD.
+
+### Princípios do acesso à informação (CGU)
+- [ ] status [dom:: 0] [peso:: 2]
+
+Princípios das boas leis de acesso, segundo o *Manual da LAI para Estados e Municípios* da CGU (PDF p. 17–18):
+
+| Princípio | Núcleo |
+| --- | --- |
+| **Máxima divulgação** | o acesso abrange o maior número de informações, órgãos e pessoas |
+| **Obrigação de publicar** | não basta atender pedidos; publicar o que é de grande interesse público |
+| **Promoção de um governo aberto** | trocar a cultura de sigilo pela de abertura |
+| **Limitação das exceções** | exceções restritas, claras e fundadas em interesse público (dano irreversível) |
+| **Procedimentos que facilitem o acesso** | simples, rápidos, em **linguagem cidadã**, com recurso contra a negativa |
+| **Moderação dos custos** | o custo não pode impedir o pedido; taxa só razoável e em casos definidos |
+
+> [!tip]- Lupa: obrigação de publicar × máxima divulgação
+> **A ideia:** um fala de **quanto** abrir (máxima divulgação); o outro, de **abrir sem esperar pedido** (obrigação de publicar).
+> **Passo a passo:** "não basta responder aos pedidos" aponta obrigação de publicar, que é a transparência ativa; "alcançar o maior número de informações e pessoas" aponta máxima divulgação.
+> **Erro clássico:** ler "moderação dos custos" como gratuidade absoluta; a taxa razoável é admitida.
+
+### Portal da Transparência, Portaria 140/2006 e a LRF
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Portal da Transparência do Governo Federal** (PDF p. 37–38): criado pela **CGU em 2004**; novo portal em 2018 (mais dados abertos, busca integrada, versão móvel). Acesso livre, **sem usuário nem senha**. É alimentado pelo **SIAFI** e pelo **SIAPE**, além de faturas do cartão de pagamentos, imóveis funcionais e benefícios sociais; os órgãos enviam os dados à CGU, que os reúne e publica. Traz só o <mark style="background:#fff88f">Poder Executivo federal</mark>: Legislativo, Judiciário, Estados e Municípios têm portais próprios. Instrumento de **controle social**. Conteúdo (p. 38): orçamento, receitas, despesas, transferências, cartão de pagamento, programas, benefícios, emendas parlamentares, servidores, viagens, imóveis funcionais, licitações, contratações, convênios e sanções.
+
+**Portaria Interministerial 140/2006** (p. 39): disciplina a divulgação pela internet no Executivo federal. Licitações, contratos, convênios com transferência de recursos federais, diárias e passagens ficam nas páginas de Transparência Pública por no mínimo <mark style="background:#fff88f">4 anos</mark>, contados do encerramento da licitação, da vigência do contrato ou convênio ou da viagem. Apresentação simples, navegação intuitiva, **sem senha** (art. 16); conteúdo técnico com texto introdutório e "dicas de tela" (art. 17).
+
+**LRF e transparência** (p. 30–31): a responsabilidade na gestão fiscal pressupõe ação **planejada e transparente** (art. 1º, § 1º). Pelo **art. 73-A**, qualquer cidadão, partido político, associação ou sindicato é parte legítima para denunciar ao Tribunal de Contas e ao Ministério Público o descumprimento da LRF.
+
+> [!warning]- Pendência
+> A tabela de prazos de atualização da Portaria Interministerial 140/2006 (PDF p. 39) é imagem; conferir no PDF ou no texto oficial.
+
+> [!info]- Ponte
+> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: instrumentos do art. 48, tempo real do art. 48-A, RREO e RGF.
+> - [[#Projetos e sistemas: ePING, eMAG, SIAFI, SIAPE, SIASG e SEI]]: SIAFI e SIAPE, que alimentam o portal.
+
 
 ## - Governo eletrônico;
 - [ ] status [dom:: 2] [peso:: 2]
@@ -654,6 +866,269 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 **4. Governo Confiável e Seguro:** **Garante segurança digital, proteção de dados e integridade dos serviços**, fortalecendo a confiança da sociedade no governo.
 **5. Governo Transparente, Aberto e Participativo:** **Disponibiliza informações de forma clara e promove a participação** da sociedade na criação e fiscalização das políticas públicas.
 **6. Governo Eficiente e Sustentável:** **Otimiza recursos e processos com tecnologia, reduz custos e impactos ambientais** e assegura serviços públicos modernos e duradouros.
+
+*Fonte dos ### abaixo:* `inbox/RFB/Administracao-Publica/6. Governo Eletrônico.pdf` (normas e doutrina citadas lá: Decretos de 03/04/2000 e 18/10/2000, Decreto 8.638/2016, Decreto 10.332/2020, Decreto 11.260/2022, Decreto 12.069/2024, Decreto 12.198/2024, Lei 14.129/2021, Acórdão 1.469/2017-TCU-Plenário; União Europeia, ONU, UNESCO, Calmon, Diniz, Medeiros, Paludo, Reinhard e Dias, Rezende, Cunha e Ruediger). Redação própria; a página do PDF vai em cada ###. A lista dos 6 princípios da EFGD logo acima é anterior a esta absorção e fica como está.
+
+### Governo eletrônico: conceito, dimensões e linhas de ação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Conceito** (PDF p. 4–5): uso das **TICs** na administração pública, combinado com mudança organizacional e novas práticas, para melhorar serviços, processos democráticos e políticas públicas (União Europeia). Para Calmon, usar as TICs para dinamizar a relação governo-sociedade, **reduzindo custos, melhorando processos e diminuindo desigualdades**. Os demais conceitos do PDF giram em torno de ofertar informações e serviços on-line a cidadãos, empresas e outros órgãos.
+
+**Duas dimensões** (Diniz, p. 6):
+
+| Dimensão | Foco |
+| --- | --- |
+| **Interna** | modernizar a administração com TICs e tornar eficientes os processos operacionais e administrativos |
+| **Externa** | usar a internet para prestar **serviços públicos eletrônicos** |
+
+**Fatores do surgimento** (Medeiros e Diniz, p. 6): fazer mais com menos (arrecadar mais, melhorar processos); uso intensivo de TICs por cidadãos, empresas e ONGs; pressão social por gasto otimizado e transparência; migração do papel para o meio eletrônico e universalização das telecomunicações; **Reforma do Estado** e princípios gerenciais.
+
+**4 linhas de ação** (Paludo, p. 6–7): voltadas ao **cidadão** (serviços e canal de participação); à **eficiência interna** (sobretudo licitações e contratações); à **cooperação** (integrar órgãos e organizações públicas, públicas não estatais e privadas); à **gestão do conhecimento** (banco de conhecimentos do governo).
+
+**Objetivos** (p. 7): democratizar o acesso à informação (inclusão digital); modernizar a máquina e reduzir a burocracia; reduzir custos; melhorar a eficiência e a qualidade dos serviços; ampliar a participação; aumentar transparência, controle social e accountability; criar gestão do conhecimento; aprimorar a governança.
+
+> [!info]- Ponte
+> - [[P1 - Administração Geral#- Gestão de conhecimento]]: a quarta linha de ação de Paludo e a quarta diretriz do CEGE.
+> - [[#Modelos de administração pública: patrimonialista, burocrático, gerencial]]: a Reforma do Estado como fator do surgimento.
+
+### Estágios do governo eletrônico
+- [ ] status [dom:: 0] [peso:: 2]
+
+**ONU, 5 estágios** (PDF p. 7–8):
+
+| Estágio | Marca |
+| --- | --- |
+| I **Emergente** | site oficial com informação **estática**, pouca interação |
+| II **Aprimorado** | mais informação sobre políticas; links para documentos, formulários, leis e boletins |
+| III **Interativo** | serviços on-line (formulários para download), início de portal interativo |
+| IV **Transacional** | interação **bidirecional**; transações inteiramente on-line, 24 h por dia, 7 dias por semana (impostos, identidade, passaporte, licenças) |
+| V **Conectado** | infraestrutura integrada de suporte ao cidadão; o nível mais sofisticado |
+
+O estágio conectado tem 5 tipos de conexão (p. 8): **horizontais** (entre agências), **verticais** (entre esferas de governo), de **infraestrutura** (interoperabilidade), entre **governo e cidadãos** e entre as **partes interessadas** (setor privado, academia, ONGs, sociedade civil).
+
+**No Brasil** (p. 8–9):
+
+| Autor | Estágios |
+| --- | --- |
+| **Reinhard e Dias** (2005) | Pioneirismo (anos 1950 a meados de 1960); Centralização (até o fim dos 1970); Terceirização (anos 1980); Governo eletrônico propriamente dito (a partir dos 1990) |
+| **Diniz** (2005) | Gestão interna (1970–1992; ex.: declaração do IR por meio eletrônico na Receita Federal); Serviços e informações ao cidadão (1993–1998; ex.: os primeiros SACs); Entrega de serviços via internet (a partir de 1999, a fase atual) |
+
+> [!tip]- Lupa: pôr os estágios da ONU em ordem
+> **A ideia:** a escada vai de mostrar, para informar, para oferecer, para transacionar, para integrar.
+> **Passo a passo:** site estático (emergente) → links para leis e relatórios (aprimorado) → formulário para baixar (interativo) → pagar e pedir documento on-line (transacional) → rede integrada que responde ao cidadão (conectado). Foi essa a ordem cobrada pela FCC (TCE-CE), citada no PDF (p. 11–12).
+> **Erro clássico:** trocar interativo por transacional; baixar formulário ainda é interativo, concluir a transação on-line é transacional.
+
+### Governo eletrônico no Brasil: GTTI, CEGE, 3 frentes e 7 diretrizes
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Origem** (PDF p. 9): o Programa de Governo Eletrônico surgiu em **2000**. O Decreto de **03/04/2000** criou o Grupo de Trabalho Interministerial (**GTTI**), com 3 linhas: universalização de serviços; governo ao alcance de todos; infraestrutura avançada. O Decreto de <mark style="background:#fff88f">18/10/2000</mark> criou o **CEGE** (Comitê Executivo de Governo Eletrônico), para formular políticas, fixar diretrizes e coordenar a implantação, voltada a serviços e informações ao cidadão.
+
+**3 frentes ou fundamentos** (p. 12–13), cobrados com as duas redações: junto ao cidadão (**participação cidadã**); melhoria da **gestão interna**; integração com **parceiros e fornecedores**.
+
+**As 7 diretrizes do CEGE** (p. 13–15):
+1. a prioridade é a **promoção da cidadania**: o cidadão deixa de ser "cliente" e passa a sujeito de direitos coletivos (universalidade, igualdade, equidade);
+2. a **inclusão digital é indissociável** do governo eletrônico, como direito de cidadania, e não só como meio de ampliar usuários;
+3. o **software livre é recurso estratégico**, opção tecnológica prioritária onde cabível, não só por economia, e garante acesso sem plataforma específica;
+4. a **gestão do conhecimento** é instrumento estratégico de articulação e gestão das políticas;
+5. o governo eletrônico deve **racionalizar o uso de recursos** (não aumentar gasto; compartilhar recursos entre órgãos);
+6. **arcabouço integrado** de políticas, sistemas, padrões e normas;
+7. **integração** com outros níveis de governo e outros Poderes, com destaque para a **interoperabilidade**: capacidade de sistemas heterogêneos trocarem informações de modo eficaz e eficiente (p. 15).
+
+> [!tip]- Lupa: as diretrizes que a banca inverte
+> **A ideia:** as alternativas erradas costumam rebaixar uma diretriz a acessória.
+> **Passo a passo:** software livre é **estratégico**, não "opção acessória quando as demais são caras" (ISAE, PDF p. 17); inclusão digital é **constituinte**, não complemento (FMP, p. 16–17).
+> **Erro clássico:** tratar o cidadão como cliente; a diretriz 1 abandona essa visão.
+
+### Relações do governo eletrônico: G2C, G2B, G2G e G2E
+- [ ] status [dom:: 0] [peso:: 2]
+
+**No setor privado** (PDF p. 18): **B2C** (empresa → consumidor final, lojas virtuais); **B2B** (entre empresas, EDI); **C2C** (entre consumidores, leilões e classificados).
+
+**No setor público** (p. 18–19):
+
+| Relação | Quem | Exemplos |
+| --- | --- | --- |
+| **G2C** | governo ↔ cidadão | imposto e declaração de IR pela internet, urna eletrônica |
+| **G2B** | governo ↔ empresas e fornecedores | licitações, cadastro de fornecedores, portal de compras |
+| **G2G** | órgãos entre si | **horizontal**: mesmo ente (ministério × secretaria federal); **vertical**: entes diferentes (ministério federal × hospital estadual) |
+| **G2E** | governo ↔ servidores | intranet do órgão |
+
+> [!tip]- Lupa: G2G horizontal ou vertical
+> **A ideia:** olhe o ente, não a hierarquia.
+> **Passo a passo:** órgãos do mesmo ente federativo é horizontal, mesmo que um seja subordinado ao outro; entes diferentes é vertical. Tribunal de Contas com cidadão é G2C; com outros órgãos, G2G (FCC, PDF p. 20).
+> **Erro clássico:** chamar de vertical a relação entre ministério e secretaria do mesmo governo.
+
+### Projetos e sistemas: ePING, eMAG, SIAFI, SIAPE, SIASG e SEI
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Projetos** (PDF p. 21):
+- **Compras eletrônicas**: portal de compras governamentais (fornecedores, licitações, contratações).
+- **Inclusão digital**: acesso dos menos favorecidos à internet e ao governo eletrônico.
+- **ePWG**: Padrões Web em Governo Eletrônico, cartilhas de boas práticas.
+- **eMAG**: Modelo de **Acessibilidade** em Governo Eletrônico, padroniza a acessibilidade dos sítios.
+- **ePING**: Padrões de **Interoperabilidade**, o <mark style="background:#fff88f">conjunto mínimo de premissas, políticas e especificações técnicas</mark> que regula o uso das TICs no governo federal e as condições de interação com os demais Poderes, esferas e a sociedade.
+- **Segurança da informação**: disponibilidade, integridade, confidencialidade e autenticidade.
+- **Portal da Transparência**, **certificação digital** (identidade virtual por chaves públicas) e **cartão magnético** (pagamento de benefícios).
+
+**Sistemas** (p. 22):
+
+| Sistema | Função |
+| --- | --- |
+| **SIAPE** | folha de pessoal federal; integra direta, autárquica e fundacional dependentes do Tesouro |
+| **SIAFI** | registro, acompanhamento e controle da execução orçamentária, financeira e patrimonial |
+| **SIASG** / Compras.gov.br | licitações, notas de empenho, contratos, catálogo de materiais e serviços, cadastro de fornecedores |
+| **SISCONV** | transferências voluntárias da União por convênio |
+| **DOU** | publicidade dos atos federais, hoje só pela internet |
+
+**SEI** (Sistema Eletrônico de Informações, p. 22–24): criado pelo <mark style="background:#fff88f">TRF4</mark>; gestão de documentos e processos eletrônicos, para tirar o papel do suporte. Integra o **PEN** (Processo Eletrônico Nacional). É **cedido gratuitamente** às instituições públicas, o que o fez projeto estratégico (inovação, economia, transparência, compartilhamento do conhecimento, sustentabilidade). Vantagens: 100% web; acesso remoto por vários equipamentos; usuários externos (assinatura remota); controle de nível de acesso; **tramitação simultânea** em várias unidades (rompe a tramitação linear do papel); menos custo de impressão e de armazenamento.
+
+> [!tip]- Lupa: ePING × eMAG × ePWG
+> **A ideia:** cada sigla resolve um problema: **I**nteroperabilidade (ePING), **A**cessibilidade (eMAG), padrões **W**eb (ePWG).
+> **Passo a passo:** "conjunto mínimo de premissas e especificações técnicas para interação entre Poderes e esferas" é ePING (ESAF, PDF p. 25–26); "acessibilidade dos sítios" é eMAG.
+> **Erro clássico:** pôr "baixo custo de aquisição" ou "tramitação física" entre as vantagens do SEI; ele é gratuito e eletrônico (PDF p. 25).
+
+### Governança eletrônica (UNESCO)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Governança eletrônica** (UNESCO, PDF p. 26): exercício da governança por meio eletrônico, para disseminar informação de forma eficiente, rápida e transparente e executar a administração governamental. O conceito é abstrato e varia por autor (p. 26–27):
+- **Rezende**: foco nas TICs aplicadas às ações de governo, G2G e sobretudo governo-sociedade (quase igual ao governo eletrônico);
+- **Cunha**: trata como sinônimo de governo eletrônico, com 3 áreas: e-Administração, e-Serviços e e-Democracia;
+- **Ruediger**: uma versão do governo eletrônico com mais eficiência, transparência e desenvolvimento.
+
+**Linha recomendada** (UNESCO, p. 27): a governança eletrônica é <mark style="background:#fff88f">mais ampla que o governo eletrônico</mark>, porque muda a relação dos cidadãos com o governo e entre si; o objetivo é envolver, capacitar e empoderar o cidadão. Sem ela, há só informatização de alguns serviços.
+
+**Campos de implementação** (UNESCO, p. 27–28):
+
+| Campo | Melhoria |
+| --- | --- |
+| **e-administration** | processos e funcionamento **interno** com TICs |
+| **e-services** | **prestação** de serviços ao cidadão (documentos, licenças) |
+| **e-democracy** | **participação** ativa do cidadão nas decisões |
+
+> [!tip]- Lupa: governo × governança eletrônica
+> **A ideia:** governo eletrônico é a ferramenta; governança eletrônica é a relação nova que ela cria.
+> **Passo a passo:** pela UNESCO, a governança é o conceito maior e é elemento-chave do governo eletrônico.
+> **Erro clássico:** dizer que a governança eletrônica é uma parte do governo eletrônico.
+
+### Do governo eletrônico ao digital: EGD, E-Digital e decretos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Mudança de foco** (PDF p. 28): o governo eletrônico informatizou os processos internos (**visão interna**); o **governo digital**, a partir de 2015, centra-se na relação com a sociedade (**visão do cidadão**), para ser mais simples, acessível e eficiente.
+
+**Linha do tempo** (p. 28–29):
+
+| Ano | Marco |
+| --- | --- |
+| 2000 | Programa de Governo Eletrônico |
+| 2016 | **Decreto 8.638**: Política de Governança Digital; **EGD** publicada em março (revista em 2018), com **3 eixos**: acesso à informação, prestação de serviços e participação social |
+| 2018 | **E-Digital** (Estratégia Brasileira para a Transformação Digital): **2 eixos** (economia digital e governo digital) e **100 ações** |
+| 2020 | **Decreto 10.332**: Estratégia de Governo Digital 2020–2022 (princípios, objetivos e iniciativas); vigência de 4 anos, coincidente com o PPA (art. 6º-A) |
+| 2022 | **Decreto 11.260**: prorrogou a estratégia para 2020–2023 |
+| 2024 | **Decreto 12.069** (Estratégia Nacional 2024–2027 e Rede Gov.br) e **Decreto 12.198** (Estratégia Federal 2024–2027 e IND) |
+
+**TCU** (Acórdão <mark style="background:#fff88f">1.469/2017</mark>-Plenário, p. 29–30): faltava identificação única do cidadão (cadastros múltiplos) e os sistemas não se integravam, obrigando o cidadão a entregar documento que o Estado já tinha.
+
+**Objetivos da estratégia de governo digital** (p. 30): serviços digitais simples em **plataforma única**, com avaliação de satisfação; acesso amplo a dados abertos; integração e interoperabilidade das bases; políticas baseadas em dados e serviços preditivos; implementar a **LGPD** e garantir a segurança; **identificação digital** do cidadão; serviços em nuvem; otimizar a infraestrutura de TIC; equipes com competências digitais.
+
+### Decreto 12.069/2024: Estratégia Nacional e Rede Gov.br
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Estratégia Nacional de Governo Digital** (PDF p. 30–31): articula a transformação digital da **União, Estados, DF e Municípios**; contribui para os **ODS** da Agenda 2030 (art. 3º). É reeditada a cada <mark style="background:#fff88f">4 anos</mark>, com vigência igual à do PPA, e revista ao menos **2 anos** após a edição (art. 6º), com participação de agentes públicos, sociedade civil, academia e setor privado; quem articula é a **Secretaria de Governo Digital** do Ministério da Gestão e da Inovação (MGI).
+
+**Conceitos do art. 4º** (p. 31):
+- **governo digital**: abordagem de gestão para transformar as organizações públicas com tecnologias digitais, para entregar **valor público**;
+- **transformação digital de governo**: uso das tecnologias para atender o cidadão com eficiência, integrar serviços e políticas e promover transparência;
+- **infraestruturas públicas digitais (IPD)**: soluções estruturantes transversais, em rede, de interesse público, com **universalidade e interoperabilidade**, usáveis por entidades públicas e privadas, integrando canais físicos e digitais. Exemplos: Plataforma gov.br e Conecta gov.br (p. 35).
+
+**Estratégia 2024–2027** (p. 31–33): objetivo geral, um Estado **inclusivo, eficaz, proativo, participativo e sustentável** (art. 8º); 10 objetivos específicos (art. 9º), entre eles identificação única e nacional associada à **Carteira de Identidade Nacional**, reúso ético de dados e competências digitais. **7 prioridades** (art. 10): estratégias de governo digital em todos os entes; autenticação gov.br e Serviço de Identificação do Cidadão; apoio à transformação digital dos Municípios; processo administrativo eletrônico baseado no **PEN**; capacitação em inovação, governo digital e governo aberto; saúde e educação; compartilhamento seguro de dados por plataformas interoperáveis.
+
+**Rede Gov.br** (p. 33–35): rede colaborativa das três esferas; adesão <mark style="background:#fff88f">voluntária</mark>. Governança (art. 12): Secretaria de Governo Digital, órgão colegiado consultivo (art. 19) e os entes que aderirem. A Secretaria coordena a rede, fixa diretrizes e normas, articula capacitação com a **Enap** e incentiva estratégias locais (art. 13). Os entes difundem experiências e compartilham o andamento (art. 14). Quem adere ganha acesso **gratuito** a ferramentas da Plataforma gov.br e às IPD, e se compromete a publicar estratégia própria e seguir as recomendações da Secretaria.
+
+**IPD de identificação civil** (art. 18, p. 35–36): o Serviço de Identificação do Cidadão e, na Plataforma gov.br, o **acesso digital único** e as **assinaturas eletrônicas**.
+
+### Decreto 12.198/2024: EFGD 2024–2027 e IND
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Estratégia Federal de Governo Digital (EFGD) 2024–2027** (PDF p. 36): instituída pelo Decreto 12.198/2024 junto com a **Infraestrutura Nacional de Dados (IND)**, para a administração federal **direta, autárquica e fundacional**. Os **6 princípios** (p. 36–38) são os da lista no topo deste tópico: eficiente e sustentável; inteligente e inovador; centrado no cidadão e inclusivo; confiável e seguro; integrado e colaborativo; transparente, aberto e participativo.
+
+**Competências** (p. 38–39):
+- **Secretaria de Governo Digital** (art. 3º): publicar princípios, objetivos e iniciativas; coordenar e monitorar a EFGD; acompanhar os Planos de Transformação Digital; ofertar subsidiariamente soluções compartilhadas; definir normas técnicas; incentivar as IPD; capacitar as equipes com a Enap.
+- **Secretaria-Executiva do MGI** (art. 4º): supervisionar a execução e **pactuar** os Planos de Transformação Digital com os órgãos.
+
+**Comitê de Governança Digital** (art. 5º, p. 39): cada órgão institui um, ou colegiado equivalente, para deliberar sobre governo digital e recursos de TIC; ele **aprova** os instrumentos de planejamento.
+
+**3 instrumentos de planejamento** (art. 6º, p. 39–40):
+
+| Instrumento | Conteúdo mínimo |
+| --- | --- |
+| **Plano de Transformação Digital** | serviços digitais e qualidade; unificação de canais; governança e gestão de dados; segurança e privacidade |
+| **PDTIC** (Plano Diretor de TIC) | inventário de necessidades priorizado; metas e ações com unidade demandante e executora; gestão de pessoas; orçamento; gestão de riscos |
+| **Plano de Dados Abertos** | — |
+
+Os órgãos podem elaborar o Plano de Transformação Digital em conjunto, por área temática ou função de governo (p. 40).
+
+**IND** (p. 40): conjunto de normas, políticas, arquiteturas, padrões, ferramentas e ativos de informação para o uso estratégico dos dados do Executivo federal (descoberta, interoperabilidade, acesso, privacidade e segurança). Metas na EFGD e execução nos Planos de Transformação Digital; coordenação da Secretaria de Governo Digital. A EFGD é **revista 2 anos** após a publicação.
+
+> [!tip]- Lupa: Nacional × Federal
+> **A ideia:** "Nacional" (Decreto 12.069) é para todos os entes e traz a Rede Gov.br; "Federal" (Decreto 12.198) é só para a administração federal direta, autárquica e fundacional e traz a IND e os planos dos órgãos.
+> **Passo a passo:** questão sobre Municípios, adesão voluntária ou ODS aponta a Nacional; questão sobre Comitê de Governança Digital, PDTIC ou Plano de Dados Abertos aponta a Federal.
+> **Erro clássico:** pôr as empresas estatais no alcance da EFGD; o decreto fala de direta, autárquica e fundacional.
+
+> [!info]- Ponte
+> [[P2 - Fluência de Dados CD#- 2 Dados Abertos: princípios (abertos por padrão, acessíveis, reutilizáveis), transparência governamental e interoperabilidade.]]: o Plano de Dados Abertos e a interoperabilidade vistos pelo lado dos dados.
+
+### Lei 14.129/2021: princípios do Governo Digital
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Lei 14.129/2021** (PDF p. 40): princípios, regras e instrumentos para a **eficiência** da administração, pela desburocratização, inovação, transformação digital e participação do cidadão. O art. 3º lista **26 princípios e diretrizes** do Governo Digital e da eficiência pública. Os que o PDF destaca (p. 41):
+- **III**: demandar e acessar serviço por meio digital, **sem solicitação presencial**;
+- **XI**: eliminar formalidade cujo custo econômico ou social seja **superior ao risco**;
+- **XII**: exigências impostas **de imediato e de uma só vez**; exigência posterior só por dúvida superveniente;
+- **XIII**: vedada a prova de fato **já comprovado** por documento ou informação válida;
+- **XVI**: **permanece** a possibilidade de atendimento **presencial**, conforme o serviço e o público.
+
+Outros que costumam aparecer: plataforma única (II); linguagem clara (VII); interoperabilidade e dados abertos (XIV); **presunção de boa-fé** do usuário (XV); cumprimento da Carta de Serviços (XVIII); assinaturas eletrônicas (XXII); **governo como plataforma** (XXIII).
+
+> [!quote]- Texto literal: Lei 14.129/2021, art. 3º (transcrito no PDF, p. 40–42)
+> São princípios e diretrizes do Governo Digital e da eficiência pública:
+> I - a desburocratização, a modernização, o fortalecimento e a simplificação da relação do poder público com a sociedade, mediante serviços digitais, acessíveis inclusive por dispositivos móveis;
+> II - a disponibilização em plataforma única do acesso às informações e aos serviços públicos, observadas as restrições legalmente previstas e sem prejuízo, quando indispensável, da prestação de caráter presencial;
+> III - a possibilidade aos cidadãos, às pessoas jurídicas e aos outros entes públicos de demandar e de acessar serviços públicos por meio digital, sem necessidade de solicitação presencial;
+> IV - a transparência na execução dos serviços públicos e o monitoramento da qualidade desses serviços;
+> V - o incentivo à participação social no controle e na fiscalização da administração pública;
+> VI - o dever do gestor público de prestar contas diretamente à população sobre a gestão dos recursos públicos;
+> VII - o uso de linguagem clara e compreensível a qualquer cidadão;
+> VIII - o uso da tecnologia para otimizar processos de trabalho da administração pública;
+> IX - a atuação integrada entre os órgãos e as entidades envolvidos na prestação e no controle dos serviços públicos, com o compartilhamento de dados pessoais em ambiente seguro quando for indispensável para a prestação do serviço, nos termos da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), e, quando couber, com a transferência de sigilo, nos termos do art. 198 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), e da Lei Complementar nº 105, de 10 de janeiro de 2001;
+> X - a simplificação dos procedimentos de solicitação, oferta e acompanhamento dos serviços públicos, com foco na universalização do acesso e no autosserviço;
+> XI - a eliminação de formalidades e de exigências cujo custo econômico ou social seja superior ao risco envolvido;
+> XII - a imposição imediata e de uma única vez ao interessado das exigências necessárias à prestação dos serviços públicos, justificada exigência posterior apenas em caso de dúvida superveniente;
+> XIII - a vedação de exigência de prova de fato já comprovado pela apresentação de documento ou de informação válida;
+> XIV - a interoperabilidade de sistemas e a promoção de dados abertos;
+> XV - a presunção de boa-fé do usuário dos serviços públicos;
+> XVI - a permanência da possibilidade de atendimento presencial, de acordo com as características, a relevância e o público-alvo do serviço;
+> XVII - a proteção de dados pessoais, nos termos da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais);
+> XVIII - o cumprimento de compromissos e de padrões de qualidade divulgados na Carta de Serviços ao Usuário;
+> XIX - a acessibilidade da pessoa com deficiência ou com mobilidade reduzida, nos termos da Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência);
+> XX - o estímulo a ações educativas para qualificação dos servidores públicos para o uso das tecnologias digitais e para a inclusão digital da população;
+> XXI - o apoio técnico aos entes federados para implantação e adoção de estratégias que visem à transformação digital da administração pública;
+> XXII - o estímulo ao uso das assinaturas eletrônicas nas interações e nas comunicações entre órgãos públicos e entre estes e os cidadãos;
+> XXIII - a implantação do governo como plataforma e a promoção do uso de dados, preferencialmente anonimizados, por pessoas físicas e jurídicas de diferentes setores da sociedade, resguardado o disposto nos arts. 7º e 11 da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), com vistas, especialmente, à formulação de políticas públicas, de pesquisas científicas, de geração de negócios e de controle social;
+> XXIV - o tratamento adequado a idosos, nos termos da Lei nº 10.741, de 1º de outubro de 2003 (Estatuto do Idoso);
+> XXV - a adoção preferencial, no uso da internet e de suas aplicações, de tecnologias, de padrões e de formatos abertos e livres, conforme disposto no inciso V do caput do art. 24 e no art. 25 da Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet); e
+> XXVI - a promoção do desenvolvimento tecnológico e da inovação no setor público.
+
+> [!tip]- Lupa: digital sem abandonar o presencial
+> **A ideia:** a lei empurra para o digital, mas não fecha o balcão.
+> **Passo a passo:** o inciso III garante pedir sem ir pessoalmente; o II e o XVI mantêm o presencial quando indispensável ou conforme o público-alvo.
+> **Erro clássico:** dizer que a Lei 14.129 extinguiu o atendimento presencial, ou que o órgão pode pedir de novo prova de fato já comprovado (veda o XIII).
+
+> [!warning]- Pendência
+> O PDF só transcreve o art. 3º. O resto da Lei 14.129/2021 (Base Nacional de Serviços Públicos, laboratórios de inovação, plataformas de governo digital, dados abertos) sai da fonte oficial (planalto.gov.br), se a FGV cobrar.
+
+> [!info]- Ponte
+> - [[P1 - Administração Geral#Decreto 9.094/2017: diretrizes e Carta de Serviços]]: presunção de boa-fé, vedação de exigir documento que o Estado já tem e a Carta de Serviços (inciso XVIII).
+> - [[P1 - Direito Administrativo#- Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).]]: os incisos IX, XVII e XXIII remetem à LGPD.
 
 ## - Convergências e divergências na ADPU
 - [ ] status [dom:: 2] [peso:: 2]
@@ -1194,6 +1669,10 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 
 ### Governo digital e inovação no setor público
 - [ ] status [dom:: 2] [peso:: 2]
+
+> [!info]- Ponte
+> Governo digital em [[#Do governo eletrônico ao digital: EGD, E-Digital e decretos]], [[#Decreto 12.069/2024: Estratégia Nacional e Rede Gov.br]], [[#Decreto 12.198/2024: EFGD 2024–2027 e IND]] e [[#Lei 14.129/2021: princípios do Governo Digital]]; a inovação no setor público em [[#Inovação, Hélice Tríplice e Manual de Oslo]] e [[#Lei de Inovação (Lei 10.973/2004)]].
+
 
 ### Ética e integridade pública
 - [ ] status [dom:: 2] [peso:: 2]
