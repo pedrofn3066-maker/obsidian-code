@@ -4879,6 +4879,366 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 
 ## - Defesa do Estado (art. 136 a 144); 
 - [ ] status [dom:: 2] [peso:: 2]
+
+### Sistema constitucional de crises: princípios e controle
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Sistema constitucional de crises:** normas que regulam as situações de crise grave para restabelecer a normalidade. A CF/88 prevê **dois** "estados de exceção", o **estado de defesa** e o **estado de sítio**, em que a legalidade normal dá lugar à legalidade extraordinária e se admite suspender direitos e garantias (PDF 17, p. 3).
+- **Princípios:** necessidade (último recurso), temporariedade (menor duração possível), proporcionalidade (medida do tamanho da crise) e controle político e judicial (PDF 17, p. 3–4).
+- **Disposições comuns:** a CF **não pode ser emendada** na vigência de nenhum dos dois; cessado o estado, cessam os efeitos, sem prejuízo da responsabilidade pelos ilícitos dos executores ou agentes (art. 141) (PDF 17, p. 10 e 13).
+- **Controle judicial:** o Judiciário **não** examina conveniência e oportunidade, mas faz amplo controle de legalidade dos requisitos (ex.: sítio decretado sem autorização do Congresso pode ser invalidado) (PDF 17, p. 13).
+
+| Controle político | Estado de defesa | Estado de sítio |
+| --- | --- | --- |
+| Antes ou logo depois | **imediato**: decreto ao Congresso em 24 h; decide por maioria absoluta (art. 136, § 4º) | **prévio**: o Congresso **autoriza**, por maioria absoluta (art. 137, parágrafo único) |
+| Durante | **concomitante**: comissão de **5** membros designada pela Mesa do Congresso, ouvidos os líderes (art. 140) | igual |
+| Depois | **sucessivo**: o Presidente relata as medidas ao Congresso, com relação nominal dos atingidos (art. 141, parágrafo único) | igual |
+
+(PDF 17, p. 10 e 12–13)
+
+> [!quote]- Texto literal: CF/88, arts. 140 e 141 (Planalto, baixado em 05/12/2026)
+> Art. 140. A Mesa do Congresso Nacional, ouvidos os líderes partidários, designará Comissão composta de cinco de seus membros para acompanhar e fiscalizar a execução das medidas referentes ao estado de defesa e ao estado de sítio.
+>
+> Art. 141. Cessado o estado de defesa ou o estado de sítio, cessarão também seus efeitos, sem prejuízo da responsabilidade pelos ilícitos cometidos por seus executores ou agentes.
+> Parágrafo único. Logo que cesse o estado de defesa ou o estado de sítio, as medidas aplicadas em sua vigência serão relatadas pelo Presidente da República, em mensagem ao Congresso Nacional, com especificação e justificação das providências adotadas, com relação nominal dos atingidos e indicação das restrições aplicadas.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#- Poder Constituinte;]]: o estado de defesa e o de sítio são **limites circunstanciais** ao poder de emenda (art. 60, § 1º), ao lado da intervenção federal.
+> - [[P1 - Direito Constitucional#Conselho da República e Conselho de Defesa Nacional (arts. 89 a 91)]] e [[P1 - Direito Constitucional#Atribuições do Presidente (art. 84)]]: quem decreta (art. 84, IX) e quem é ouvido antes.
+
+### Estado de defesa (art. 136)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Pressupostos:** preservar ou restabelecer, em **locais restritos e determinados**, a ordem pública ou a paz social ameaçadas por **grave e iminente instabilidade institucional** ou atingidas por **calamidades de grandes proporções na natureza**. Pode ser preventivo ou repressivo (PDF 17, p. 6).
+- **Quem decreta:** o Presidente, por decreto, **depois de ouvir** o Conselho da República e o CDN. A oitiva é **obrigatória e prévia**, mas o parecer **não vincula**; decretar é ato discricionário (PDF 17, p. 6).
+- **O decreto** fixa a duração (**até 30 dias**, prorrogável **uma vez** por igual período), as áreas e as medidas coercitivas: restrição de **reunião** (ainda que no seio das associações), **sigilo de correspondência** e **sigilo de comunicação telegráfica e telefônica**; ocupação e uso temporário de bens e serviços públicos na calamidade, com a **União** respondendo por danos e custos. Não há segunda prorrogação: se a crise persistir, o caminho é o estado de sítio (PDF 17, p. 6–7).
+- **Congresso:** recebe o decreto (ou a prorrogação) em **24 horas**, aprecia em **10 dias** e decide por **maioria absoluta**; em recesso, é convocado em **5 dias**; fica funcionando enquanto durar a medida. Rejeitado o decreto, o estado de defesa **cessa imediatamente**. O Congresso **aprova** (depois), não autoriza (PDF 17, p. 7).
+- **Prisão:** por crime contra o Estado, pode ser determinada pelo **executor**, que a comunica de imediato ao juiz (que relaxa a ilegal), com declaração do estado físico e mental do detido; prisão ou detenção **até 10 dias**, salvo autorização judicial; **vedada a incomunicabilidade** do preso (PDF 17, p. 7–8).
+
+> [!quote]- Texto literal: CF/88, art. 136 (Planalto, baixado em 05/12/2026)
+> Art. 136. O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, decretar estado de defesa para preservar ou prontamente restabelecer, em locais restritos e determinados, a ordem pública ou a paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza.
+> § 1º O decreto que instituir o estado de defesa determinará o tempo de sua duração, especificará as áreas a serem abrangidas e indicará, nos termos e limites da lei, as medidas coercitivas a vigorarem, dentre as seguintes:
+> I - restrições aos direitos de:
+> a) reunião, ainda que exercida no seio das associações;
+> b) sigilo de correspondência;
+> c) sigilo de comunicação telegráfica e telefônica;
+> II - ocupação e uso temporário de bens e serviços públicos, na hipótese de calamidade pública, respondendo a União pelos danos e custos decorrentes.
+> § 2º O tempo de duração do estado de defesa não será superior a trinta dias, podendo ser prorrogado uma vez, por igual período, se persistirem as razões que justificaram a sua decretação.
+> § 3º Na vigência do estado de defesa:
+> I - a prisão por crime contra o Estado, determinada pelo executor da medida, será por este comunicada imediatamente ao juiz competente, que a relaxará, se não for legal, facultado ao preso requerer exame de corpo de delito à autoridade policial;
+> II - a comunicação será acompanhada de declaração, pela autoridade, do estado físico e mental do detido no momento de sua autuação;
+> III - a prisão ou detenção de qualquer pessoa não poderá ser superior a dez dias, salvo quando autorizada pelo Poder Judiciário;
+> IV - é vedada a incomunicabilidade do preso.
+> § 4º Decretado o estado de defesa ou sua prorrogação, o Presidente da República, dentro de vinte e quatro horas, submeterá o ato com a respectiva justificação ao Congresso Nacional, que decidirá por maioria absoluta.
+> § 5º Se o Congresso Nacional estiver em recesso, será convocado, extraordinariamente, no prazo de cinco dias.
+> § 6º O Congresso Nacional apreciará o decreto dentro de dez dias contados de seu recebimento, devendo continuar funcionando enquanto vigorar o estado de defesa.
+> § 7º Rejeitado o decreto, cessa imediatamente o estado de defesa.
+
+> [!tip]- Lupa: os números do estado de defesa
+> **A ideia:** o estado de defesa é a medida **menor**: área limitada, prazo curto e Congresso **depois**.
+> **Passo a passo:** 30 dias + **uma** prorrogação de 30 → 24 h para mandar ao Congresso → 10 dias para apreciar → 5 dias para convocar em recesso → 10 dias de prisão sem juiz no máximo.
+> **Erro clássico:** "prorrogável por sucessivas vezes" (é o sítio simples), "45 dias", "prévia autorização do Congresso" (é o sítio) ou "admite a incomunicabilidade do preso" (vedada) (PDF 17, p. 8–9).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, PC-RJ 2021 → calamidade de grandes proporções na natureza: o estado de defesa <mark>pode ser decretado, ouvidos os dois Conselhos, com apreciação posterior do Congresso</mark> (gab. C) (PDF 17, p. 39).
+> - FGV, PC-AP 2010 → guerra e agressão estrangeira não são hipóteses de estado de defesa, e calamidade natural não é hipótese de sítio (nenhuma afirmativa certa, gab. E) (PDF 17, p. 36).
+
+### Estado de sítio (arts. 137 a 139)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Hipóteses:** (I) **comoção grave de repercussão nacional** ou fatos que comprovem a **ineficácia** de medida do estado de defesa → "**sítio simples**"; (II) **declaração de estado de guerra** ou **resposta a agressão armada estrangeira** → "**sítio qualificado**" (PDF 17, p. 10).
+- **Procedimento:** o Presidente ouve os dois Conselhos (obrigatório, não vinculante) e **solicita autorização** ao **Congresso**, relatando os motivos; o Congresso decide por **maioria absoluta**, tanto para decretar quanto para prorrogar. Em recesso, o **Presidente do Senado** convoca o Congresso para se reunir em **5 dias**, e ele fica funcionando até o fim das medidas (PDF 17, p. 10–11).
+- **O decreto** indica a duração, as normas de execução e as **garantias suspensas**; depois de publicado, o Presidente designa o executor e as áreas (PDF 17, p. 11).
+- **Prazos:** sítio simples até **30 dias**, com prorrogações **sucessivas** de até 30 dias **cada**; sítio qualificado **por todo o tempo** da guerra ou da agressão (PDF 17, p. 11).
+- **Medidas no sítio simples (art. 139, rol fechado):** permanência em localidade determinada; detenção em edifício não destinado a presos comuns; restrições à correspondência, às comunicações, à prestação de informações e à liberdade de imprensa, radiodifusão e televisão (não alcança o pronunciamento de parlamentar na Casa, liberado pela Mesa); suspensão da liberdade de reunião; busca e apreensão em domicílio; intervenção nas empresas de serviços públicos; requisição de bens (PDF 17, p. 11–12).
+- **Sítio qualificado:** a CF não lista as medidas; para a doutrina, em tese qualquer garantia pode ser suspensa, se houver necessidade e temporariedade, autorização do Congresso e indicação no decreto (PDF 17, p. 12).
+- **Parlamentares:** as imunidades **subsistem** no sítio; só se suspendem por **2/3** da Casa, por atos **fora do recinto** incompatíveis com a medida (art. 53, § 8º) (PDF 17, p. 12).
+
+| | Estado de defesa | Estado de sítio |
+| --- | --- | --- |
+| Hipóteses | instabilidade institucional grave e iminente; calamidade natural de grandes proporções | comoção grave nacional ou ineficácia do estado de defesa (I); guerra ou agressão armada estrangeira (II) |
+| Área | locais restritos e determinados | áreas designadas depois do decreto |
+| Congresso | **aprova depois** (24 h + 10 dias), maioria absoluta | **autoriza antes**, maioria absoluta |
+| Prazo | 30 dias + 1 prorrogação de 30 | (I) 30 dias, prorrogações sucessivas de até 30; (II) enquanto durar a guerra |
+| Medidas | rol curto do art. 136, § 1º | rol do art. 139 (I); qualquer garantia indicada no decreto (II) |
+
+(PDF 17, p. 4–7 e 10–12)
+
+> [!quote]- Texto literal: CF/88, arts. 137 a 139 (Planalto, baixado em 05/12/2026)
+> Art. 137. O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, solicitar ao Congresso Nacional autorização para decretar o estado de sítio nos casos de:
+> I - comoção grave de repercussão nacional ou ocorrência de fatos que comprovem a ineficácia de medida tomada durante o estado de defesa;
+> II - declaração de estado de guerra ou resposta a agressão armada estrangeira.
+> Parágrafo único. O Presidente da República, ao solicitar autorização para decretar o estado de sítio ou sua prorrogação, relatará os motivos determinantes do pedido, devendo o Congresso Nacional decidir por maioria absoluta.
+>
+> Art. 138. O decreto do estado de sítio indicará sua duração, as normas necessárias a sua execução e as garantias constitucionais que ficarão suspensas, e, depois de publicado, o Presidente da República designará o executor das medidas específicas e as áreas abrangidas.
+> § 1º O estado de sítio, no caso do art. 137, I, não poderá ser decretado por mais de trinta dias, nem prorrogado, de cada vez, por prazo superior; no do inciso II, poderá ser decretado por todo o tempo que perdurar a guerra ou a agressão armada estrangeira.
+> § 2º Solicitada autorização para decretar o estado de sítio durante o recesso parlamentar, o Presidente do Senado Federal, de imediato, convocará extraordinariamente o Congresso Nacional para se reunir dentro de cinco dias, a fim de apreciar o ato.
+> § 3º O Congresso Nacional permanecerá em funcionamento até o término das medidas coercitivas.
+>
+> Art. 139. Na vigência do estado de sítio decretado com fundamento no art. 137, I, só poderão ser tomadas contra as pessoas as seguintes medidas:
+> I - obrigação de permanência em localidade determinada;
+> II - detenção em edifício não destinado a acusados ou condenados por crimes comuns;
+> III - restrições relativas à inviolabilidade da correspondência, ao sigilo das comunicações, à prestação de informações e à liberdade de imprensa, radiodifusão e televisão, na forma da lei;
+> IV - suspensão da liberdade de reunião;
+> V - busca e apreensão em domicílio;
+> VI - intervenção nas empresas de serviços públicos;
+> VII - requisição de bens.
+> Parágrafo único. Não se inclui nas restrições do inciso III a difusão de pronunciamentos de parlamentares efetuados em suas Casas Legislativas, desde que liberada pela respectiva Mesa.
+
+> [!tip]- Lupa: aprovar × autorizar
+> **A ideia:** a medida mais grave exige mais formalidade. Por isso o sítio passa pelo Congresso **antes**, e a defesa, **depois** (PDF 17, p. 7).
+> **Passo a passo:**
+> 1. Identifique a hipótese: calamidade natural ou instabilidade localizada → defesa; comoção nacional, defesa que falhou, guerra → sítio.
+> 2. Defesa: Presidente decreta → Congresso **aprova** ou rejeita. Sítio: Congresso **autoriza** → Presidente decreta.
+> 3. Dos dois Conselhos: ouvir é obrigatório, seguir não é. Quem convoca o Congresso em recesso no sítio é o **Presidente do Senado**.
+> **Erro clássico:** pedir autorização ao **Senado** (é ao Congresso) ou ouvir só o CDN (são os dois Conselhos) (CEBRASPE DPE-RS 2021, PDF 17, p. 14); "no sítio por comoção cabe suspender todas as garantias" (errado: isso é tese da doutrina só para o sítio da guerra) (CEBRASPE PRF 2021, PDF 17, p. 14).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, SEGEP-MA 2012 → no sítio por comoção **não** cabe **desapropriação sem prévia e justa indenização em dinheiro**; cabem intervenção em empresas de serviços públicos, requisição de bens, suspensão da reunião e busca domiciliar (gab. A) (PDF 17, p. 43).
+> - FGV, PC-AP 2010 → no sítio, a difusão de pronunciamento de parlamentar na Casa **não** pode ser restringida se liberada pela Mesa (afirmativa III errada) (PDF 17, p. 36).
+
+> [!warning]- Comentário trocado no PDF
+> No gabarito comentado da FGV PC-AP 2010 (PDF 17, p. 36), o professor diz que o **estado de defesa** pode ser decretado em "comoção grave de repercussão nacional". Está trocado: comoção grave é hipótese de **estado de sítio** (art. 137, I). O erro da afirmativa II é incluir as calamidades naturais no sítio.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#- Dos Deputados e Senadores (arts. 53 a 56 da CF/1988)]]: o art. 53, § 8º (imunidades no sítio) está transcrito lá.
+> - [[P1 - Direito Constitucional#- Das Reuniões (art. 57 da CF/1988)]]: a convocação extraordinária do Congresso pelo Presidente do Senado em caso de estado de defesa, de sítio ou intervenção (art. 57, § 6º, I).
+
+### Forças Armadas (arts. 142 e 143)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito:** Marinha, Exército e Aeronáutica, instituições nacionais **permanentes e regulares**, com base na **hierarquia e disciplina**, sob a autoridade suprema do Presidente. Missão: **defesa da Pátria** e **garantia dos poderes constitucionais**; a **garantia da lei e da ordem** é subsidiária e depende de **iniciativa de um dos poderes** (PDF 17, p. 15).
+- **ADI 6457 (liminar, 2020):** não existe **poder moderador** na CF/88; o art. 142 não dá às Forças Armadas papel de árbitro entre os Poderes (PDF 17, p. 15–16).
+- **Normas gerais** de organização, preparo e emprego: **lei complementar** (LC 97/1999) (PDF 17, p. 16).
+- **Regime dos militares (§ 3º):** patentes conferidas pelo Presidente; posse em cargo civil **permanente** → reserva (salvo a acumulação de saúde do art. 37, XVI, c, EC 77/2014); cargo civil **temporário** não eletivo → agregado, só promovido por antiguidade, reserva depois de 2 anos de afastamento; **proibidas sindicalização e greve**; sem filiação partidária na ativa (mas pode se candidatar); aplicam-se alguns direitos do art. 7º e do art. 37 (PDF 17, p. 16–18).
+- **Perda do posto e da patente:** só se julgado **indigno ou incompatível** com o oficialato por **tribunal militar de caráter permanente** (paz) ou **tribunal especial** (guerra). Condenação a pena privativa de liberdade **superior a 2 anos**, transitada em julgado, **leva a esse julgamento**, não à perda automática (PDF 17, p. 17).
+- **SV 6:** praça em serviço militar inicial pode receber menos que o salário mínimo (PDF 17, p. 17).
+- **HC:** não cabe contra punição disciplinar militar quanto ao **mérito**; cabe discutir a **legalidade** (PDF 17, p. 18).
+- **Serviço militar (art. 143):** obrigatório nos termos da lei; serviço alternativo para quem, em tempo de paz e já alistado, alegar **imperativo de consciência**; mulheres e eclesiásticos isentos em tempo de paz (PDF 17, p. 18).
+
+> [!quote]- Texto literal: CF/88, arts. 142 e 143 (Planalto, baixado em 05/12/2026)
+> Art. 142. As Forças Armadas, constituídas pela Marinha, pelo Exército e pela Aeronáutica, são instituições nacionais permanentes e regulares, organizadas com base na hierarquia e na disciplina, sob a autoridade suprema do Presidente da República, e destinam-se à defesa da Pátria, à garantia dos poderes constitucionais e, por iniciativa de qualquer destes, da lei e da ordem.
+> § 1º Lei complementar estabelecerá as normas gerais a serem adotadas na organização, no preparo e no emprego das Forças Armadas.
+> § 2º Não caberá habeas corpus em relação a punições disciplinares militares.
+> § 3º Os membros das Forças Armadas são denominados militares, aplicando-se-lhes, além das que vierem a ser fixadas em lei, as seguintes disposições:
+> I - as patentes, com prerrogativas, direitos e deveres a elas inerentes, são conferidas pelo Presidente da República e asseguradas em plenitude aos oficiais da ativa, da reserva ou reformados, sendo-lhes privativos os títulos e postos militares e, juntamente com os demais membros, o uso dos uniformes das Forças Armadas;
+> II - o militar em atividade que tomar posse em cargo ou emprego público civil permanente, ressalvada a hipótese prevista no art. 37, inciso XVI, alínea "c", será transferido para a reserva, nos termos da lei;
+> III - o militar da ativa que, de acordo com a lei, tomar posse em cargo, emprego ou função pública civil temporária, não eletiva, ainda que da administração indireta, ressalvada a hipótese prevista no art. 37, inciso XVI, alínea "c", ficará agregado ao respectivo quadro e somente poderá, enquanto permanecer nessa situação, ser promovido por antiguidade, contando-se-lhe o tempo de serviço apenas para aquela promoção e transferência para a reserva, sendo depois de dois anos de afastamento, contínuos ou não, transferido para a reserva, nos termos da lei;
+> IV - ao militar são proibidas a sindicalização e a greve;
+> V - o militar, enquanto em serviço ativo, não pode estar filiado a partidos políticos;
+> VI - o oficial só perderá o posto e a patente se for julgado indigno do oficialato ou com ele incompatível, por decisão de tribunal militar de caráter permanente, em tempo de paz, ou de tribunal especial, em tempo de guerra;
+> VII - o oficial condenado na justiça comum ou militar a pena privativa de liberdade superior a dois anos, por sentença transitada em julgado, será submetido ao julgamento previsto no inciso anterior;
+> VIII - aplica-se aos militares o disposto no art. 7º, incisos VIII, XII, XVII, XVIII, XIX e XXV, e no art. 37, incisos XI, XIII, XIV e XV, bem como, na forma da lei e com prevalência da atividade militar, no art. 37, inciso XVI, alínea "c";
+> X - a lei disporá sobre o ingresso nas Forças Armadas, os limites de idade, a estabilidade e outras condições de transferência do militar para a inatividade, os direitos, os deveres, a remuneração, as prerrogativas e outras situações especiais dos militares, consideradas as peculiaridades de suas atividades, inclusive aquelas cumpridas por força de compromissos internacionais e de guerra.
+>
+> Art. 143. O serviço militar é obrigatório nos termos da lei.
+> § 1º Às Forças Armadas compete, na forma da lei, atribuir serviço alternativo aos que, em tempo de paz, após alistados, alegarem imperativo de consciência, entendendo-se como tal o decorrente de crença religiosa e de convicção filosófica ou política, para se eximirem de atividades de caráter essencialmente militar.
+> § 2º - As mulheres e os eclesiásticos ficam isentos do serviço militar obrigatório em tempo de paz, sujeitos, porém, a outros encargos que a lei lhes atribuir.
+
+> [!tip]- Lupa: perda do posto e da patente
+> **A ideia:** quem tira o posto é sempre um **tribunal militar** (permanente na paz, especial na guerra), num julgamento de indignidade ou incompatibilidade.
+> **Passo a passo:** houve condenação a mais de 2 anos, transitada? → isso só **abre** o julgamento do inciso VI. Houve PAD? → não basta.
+> **Erro clássico:** "perde o posto como efeito automático da condenação superior a dois anos" ou "por processo administrativo disciplinar" (os dois errados) (PDF 17, p. 37).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, PC-RJ 2021 → oficial do Exército só perde o posto e a patente <mark>se julgado indigno ou incompatível por tribunal militar de caráter permanente</mark> (gab. E) (PDF 17, p. 37).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#- Habeas Corpus]]: o art. 142, § 2º, e a distinção mérito × legalidade da punição disciplinar.
+> - [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]]: a elegibilidade do militar (art. 14, § 8º: menos de 10 anos, afasta-se; mais de 10, agregado).
+> - [[P1 - Direito Constitucional#Jurisprudência: servidores públicos e concurso]]: a SV 6.
+
+### Segurança pública: órgãos e cooperação (art. 144, caput)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Caput vigente (EC 142/2026):** a segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida **em regime de cooperação federativa**, por meio da **atuação integrada e descentralizada** dos órgãos (CF, art. 144, caput).
+- **Rol vigente:** I – polícia federal; II – polícia rodoviária federal; III – **revogado** (era a polícia ferroviária federal); IV – polícias civis; V – polícias militares e corpos de bombeiros militares; VI – polícias penais federal, estaduais e distrital (EC 104/2019); **VII – polícias municipais** (EC 142/2026) (CF, art. 144).
+- **Polícia administrativa** (preventiva, ostensiva) × **polícia judiciária** (investigação, repressiva) (PDF 17, p. 20).
+- **Rol taxativo?** O STF disse que sim e que os Estados devem segui-lo (ADI 2575, 2020), mas admitiu polícia científica autônoma, desvinculada da Polícia Civil (ADI 6621, 2021); as bancas divergem (o CEBRASPE deu "taxativo" em 2021 e 2026) (PDF 17, p. 22–23 e 30–33).
+- **Cooperação:** convênios da Lei 11.473/2007, Força Nacional de Segurança Pública (Decreto 5.289/2004: emprego episódico e planejado, a pedido de Governador ou Ministro, decidido pelo Ministro da Justiça), PNSPDS e SUSP (Lei 13.675/2018) (PDF 17, p. 21–22).
+- **STF:** o Judiciário pode mandar o Estado inadimplente implementar políticas de segurança pública; é inconstitucional **taxa de segurança** para eventos, porque segurança é serviço geral e indivisível, custeado por impostos (PDF 17, p. 22).
+
+> [!quote]- Texto literal: CF/88, art. 144, caput e incisos (Planalto, baixado em 05/12/2026)
+> Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos seguintes órgãos:
+> I - polícia federal;
+> II - polícia rodoviária federal;
+> III - (revogado);
+> IV - polícias civis;
+> V - polícias militares e corpos de bombeiros militares.
+> VI - polícias penais federal, estaduais e distrital.
+> VII - polícias municipais.
+
+> [!warning]- PDF superado pela EC 142/2026
+> O PDF 17 (p. 20–23 e 33–34) traz o caput antigo ("através dos seguintes órgãos") e a **polícia ferroviária federal** no inciso III, revogada pela EC 142/2026, e não traz o inciso VII (polícias municipais). O caput e o rol acima vêm da CF vigente. As questões resolvidas pelo texto antigo continuam úteis para o resto do conteúdo.
+
+### Polícia federal e polícia rodoviária federal (art. 144, §§ 1º a 2º-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **PF:** órgão permanente, organizado e mantido pela **União**, estruturado em carreira (CF, art. 144, § 1º).
+- **Apurar infrações penais** (§ 1º, I, redação da EC 142/2026): (a) contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, **inclusive o meio ambiente**, ou de suas **autarquias e empresas públicas**, **excetuados os sob administração militar**, sem prejuízo das polícias da Câmara e do Senado; (b) de **repercussão interestadual ou internacional** que exija repressão uniforme, **como as de organizações criminosas e milícias privadas**, sem prejuízo das polícias estaduais e do MP (CF, art. 144, § 1º, I).
+- **Também:** prevenir e reprimir tráfico de drogas, contrabando e descaminho (sem prejuízo da ação fazendária); polícia **marítima, aeroportuária e de fronteiras**; polícia judiciária da União **com exclusividade** (CF, art. 144, § 1º, II a IV).
+- ⚠️ Sociedade de economia mista fica **fora** (PDF 17, p. 24). A exclusividade de polícia judiciária da União não impede a investigação pelo MP; dá à PF primazia entre as polícias da União (HC 89.837) (PDF 17, p. 24).
+- **PRF (EC 142/2026):** policiamento ostensivo das **rodovias, ferrovias e hidrovias** federais, ressalvadas as competências das Forças Armadas. Pelo § 2º-A, a União pode autorizar ou determinar seu emprego para proteger bens, serviços e instalações federais, auxiliar os órgãos estaduais **a pedido do Governador** e atuar no SUSP em calamidade ou desastre (CF, art. 144, §§ 2º e 2º-A).
+
+> [!quote]- Texto literal: CF/88, art. 144, §§ 1º a 3º (Planalto, baixado em 05/12/2026)
+> Art. 144. [...]
+> § 1º A polícia federal, instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se a:
+> I - apurar infrações penais:
+> a) contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, inclusive o meio ambiente, ou de suas entidades autárquicas e empresas públicas, excetuados aqueles sob administração militar, e sem prejuízo das atribuições das polícias previstas nos arts. 51, inciso IV, e 52, inciso XIII, desta Constituição;
+> b) cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, como aquelas cometidas por organizações criminosas e milícias privadas, sem prejuízo das atribuições das polícias estaduais e do Ministério Público;
+> II - prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins, o contrabando e o descaminho, sem prejuízo da ação fazendária e de outros órgãos públicos nas respectivas áreas de competência;
+> III - exercer as funções de polícia marítima, aeroportuária e de fronteiras;
+> IV - exercer, com exclusividade, as funções de polícia judiciária da União.
+> § 2º A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas.
+> § 2º-A. O emprego da polícia rodoviária federal poderá ser autorizado ou determinado pela União, nos termos da lei, para:
+> I - exercer o policiamento ostensivo na proteção de bens, serviços e instalações federais e daqueles de interesse da União, ressalvados aqueles sob administração militar;
+> II - prestar auxílio aos órgãos de segurança pública estaduais ou distritais, quando requerido por seus Governadores;
+> III - atuar em cooperação com os demais órgãos integrantes do Sistema Único de Segurança Pública em estado de calamidade pública ou em caso de desastre.
+> § 3º (Revogado).
+
+> [!tip]- Lupa: PF × PRF
+> **A ideia:** a PF **investiga** (judiciária da União) e cuida de mar, aeroporto e fronteira; a PRF **patrulha** (ostensiva) as vias federais.
+> **Passo a passo:** "investigar", "polícia judiciária", "tráfico", "contrabando", "fronteira" → PF. "Patrulhamento ostensivo de rodovia, ferrovia ou hidrovia federal" → PRF.
+> **Erro clássico:** "a PF exerce polícia rodoviária" (errado, CEBRASPE CD 2026, PDF 17, p. 31); "a PF apura crimes contra sociedade de economia mista" (errado); "existe polícia ferroviária federal" (revogada pela EC 142/2026).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, PC-RJ 2021 → à PF compete apurar infrações contra a **ordem social** (gab. D); erradas: competência "concorrente" com a polícia civil, rol "exaustivo", economia mista e "toda e qualquer" infração interestadual (PDF 17, p. 35).
+> - FGV, PC-RJ 2021 (perito) → compete à PF prevenir e reprimir o tráfico, sem prejuízo de outros órgãos (afirmativa de Joana, certa) (PDF 17, p. 40).
+> - FGV, Paulínia 2015 → patrulhar rodovias federais é da PRF, não da PF; não existem "polícia marítima federal" nem "polícia aeronáutica federal" como órgãos (PDF 17, p. 42).
+
+> [!warning]- PDF superado pela EC 142/2026
+> O PDF 17 (p. 23–25) traz a redação antiga do § 1º, I (sem meio ambiente, sem a ressalva da administração militar e sem organizações criminosas e milícias), a PRF só nas rodovias e a polícia ferroviária federal (§ 3º, revogado). O texto acima é o vigente.
+
+### Polícias estaduais, penais e do DF (art. 144, §§ 4º a 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Polícias civis:** dirigidas por **delegados de carreira**; polícia judiciária e apuração de infrações penais, **exceto as militares** e ressalvada a competência da União. Crime comum de militar, estranho à atividade, é da polícia civil (PDF 17, p. 25).
+- **STF sobre a polícia civil:** perícia pode ser órgão autônomo, sem subordinação à polícia civil; é inconstitucional dar **independência funcional** a delegados ou chamar a polícia civil de função essencial à justiça (ela é subordinada ao Governador) (PDF 17, p. 25–26).
+- **Polícias militares:** polícia **ostensiva** e preservação da **ordem pública**; podem prender em flagrante e participar de busca e apreensão judicial. **Bombeiros:** defesa civil; não podem ter exclusividade nas perícias de incêndio (ADI 2776) (PDF 17, p. 26).
+- **Polícias penais (§ 5º-A, EC 142/2026):** órgãos de **natureza civil**, em carreira, vinculados ao **órgão administrador do sistema penal** do ente; cabem-lhes **custódia, ordem e disciplina e segurança** dos estabelecimentos penais. O quadro é preenchido só por concurso ou transformação dos cargos de agentes penitenciários (EC 104/2019) (CF, art. 144, § 5º-A; PDF 17, p. 27).
+- **Sistema socioeducativo (§ 5º-B, EC 142/2026):** os órgãos estaduais e distritais cuidam da segurança e da gestão das unidades socioeducativas (CF, art. 144, § 5º-B).
+- **Subordinação (§ 6º):** PM e bombeiros (forças auxiliares e reserva do Exército), polícias civis, polícias penais e órgãos do socioeducativo subordinam-se aos **Governadores** (CF, art. 144, § 6º).
+- **DF:** polícia civil, penal, militar e bombeiros são **organizados e mantidos pela União** (art. 21, XIV); lei federal dispõe sobre seu uso pelo Governador; **SV 39**: vencimentos fixados privativamente pela União (PDF 17, p. 26–27).
+- **Greve:** vedada aos policiais civis e a todos os servidores que atuam diretamente na segurança pública (ARE 654.432, Tema 541); exigir idoneidade moral no ingresso é legítimo (PDF 17, p. 27–28).
+
+> [!quote]- Texto literal: CF/88, art. 144, §§ 4º a 7º (Planalto, baixado em 05/12/2026)
+> Art. 144. [...]
+> § 4º Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.
+> § 5º Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública; aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil.
+> § 5º-A. Às polícias penais federal, estaduais e distrital, órgãos de natureza civil, estruturados em carreiras, vinculados ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabem a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei.
+> § 5º-B. Aos órgãos do sistema socioeducativo dos Estados e do Distrito Federal cabem a segurança e a gestão das unidades socioeducativas.
+> § 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, as polícias penais e os órgãos do sistema socioeducativo estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios.
+> § 7º A lei disciplinará a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a garantir a eficiência de suas atividades.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, PC-RN 2020 → segurança de unidade prisional: <mark>polícia penal</mark>, com pedido ao **Secretário de Administração Penitenciária** (órgão administrador do sistema penal) (gab. B) (PDF 17, p. 44).
+> - FGV, PC-RJ 2021 (perito) → a polícia civil apura infrações penais, inclusive as de policiais penais; a polícia penal **não** se vincula a comandante de batalhão (afirmativa de Nana, errada) (gab. E) (PDF 17, p. 40).
+> - FGV, Paulínia 2015 → as polícias militares fazem a polícia ostensiva e a preservação da ordem pública (gab. E) (PDF 17, p. 42).
+
+> [!warning]- PDF superado pela EC 142/2026
+> O PDF 17 (p. 27 e 35) traz o § 5º-A antigo (só "segurança dos estabelecimentos penais") e o § 6º sem os órgãos do sistema socioeducativo. O texto acima é o vigente.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: federalismo e competências]]: a SV 39 (vencimentos das polícias e bombeiros do DF).
+
+### Guardas e polícias municipais (art. 144, §§ 8º a 8º-B)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Guardas municipais (§ 8º):** os Municípios **podem** criá-las para proteger **seus bens, serviços e instalações**, conforme a lei (CF, art. 144, § 8º).
+- **Jurisprudência:** exercem atividade de segurança pública e **não têm direito de greve** (RE 846.854); não têm aposentadoria especial por risco; integram o SUSP (ADPF 995, 2023); podem exercer poder de polícia de **trânsito** e multar; podem fazer **policiamento ostensivo e comunitário**, sem polícia judiciária, sob controle externo do MP (RE 608.588, Tema 656) (PDF 17, p. 28–29).
+- **Polícias municipais (§ 8º-A, EC 142/2026):** os Municípios **podem** criá-las, de **natureza civil** e em carreira, para **policiamento ostensivo e comunitário**, com: acreditação periódica pelo conselho estadual de segurança pública; Município com **receita própria** compatível, cumprimento integral da lei das guardas (se já tiver guarda), formação pelos parâmetros nacionais e pactuação prévia; e **vedação de dois órgãos municipais** com atribuições sobrepostas no mesmo Município (CF, art. 144, § 8º-A).
+- **Controle externo (§ 8º-B):** guardas e polícias municipais sujeitam-se ao controle externo do **Ministério Público** (CF, art. 144, § 8º-B).
+
+> [!quote]- Texto literal: CF/88, art. 144, §§ 8º a 8º-B (Planalto, baixado em 05/12/2026)
+> Art. 144. [...]
+> § 8º Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei.
+> § 8º-A. Os Municípios poderão constituir polícias municipais, de natureza civil, organizadas em carreira, para a realização de ações de policiamento ostensivo e comunitário, obedecido o seguinte:
+> I - será realizada a acreditação periódica pelo conselho estadual de segurança pública e defesa social, em conformidade com a padronização nacional prevista em lei federal;
+> II - para a criação da polícia municipal, são elegíveis os Municípios que:
+> a) demonstrem capacidade financeira, por meio de receita própria, compatível com a manutenção da corporação;
+> b) demonstrem o cumprimento integral da legislação a que se refere o § 8º deste artigo, na hipótese de já existir guarda municipal;
+> c) realizem a formação de acordo com os parâmetros nacionais básicos;
+> d) já tenham realizado a pactuação, prevista no inciso I deste parágrafo, que assegure a integração das ações de policiamento ostensivo e comunitário;
+> III - é vedada a coexistência, no âmbito do mesmo Município, de órgão municipal de segurança pública com atribuições sobrepostas.
+> § 8º-B. As guardas e as polícias municipais estão sujeitas ao controle externo pelo Ministério Público.
+
+> [!tip]- Lupa: guarda municipal × polícia municipal
+> **A ideia:** a **guarda** nasce para proteger o **patrimônio** do Município (§ 8º); a **polícia municipal** é órgão do rol (inciso VII) para o **policiamento ostensivo e comunitário**, com requisitos e acreditação (§ 8º-A). Nenhuma das duas é polícia judiciária.
+> **Passo a passo:** pergunta sobre investigar crime → nenhuma das duas. Sobre requisitos de criação → polícia municipal (§ 8º-A). Sobre "bens, serviços e instalações" → guarda (§ 8º).
+> **Erro clássico:** "a guarda pode investigar crime contra bens do Município" (errado, FGV Salvador 2019) ou "o Município pode manter guarda e polícia municipal com as mesmas atribuições" (vedado pelo § 8º-A, III).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, Salvador 2019 → a guarda municipal <mark>não está autorizada a investigar nenhuma espécie de crime</mark>, nem o furto de computadores do Município (gab. B) (PDF 17, p. 41).
+> - FGV, Paulínia 2015 → não cabe à guarda "a preservação da incolumidade das pessoas e do seu patrimônio" (alternativa D, errada) (PDF 17, p. 42).
+
+> [!warning]- PDF superado pela EC 142/2026
+> O PDF 17 (p. 28) diz que, "sob um ponto de vista estritamente formal", as guardas não integram os órgãos de segurança pública por não estarem no art. 144. Com a EC 142/2026, o rol tem as **polícias municipais** (inciso VII); a guarda continua no § 8º. Confira a lei regulamentadora antes de treinar os requisitos do § 8º-A.
+
+### Segurança viária e demais disposições (art. 144, §§ 9º a 15)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **§ 9º:** a remuneração dos policiais dos órgãos do art. 144 é por **subsídio** (art. 39, § 4º) (PDF 17, p. 23).
+- **Segurança viária (§ 10, EC 82/2014):** preservação da ordem pública e da incolumidade das pessoas e do patrimônio **nas vias públicas**; compreende **educação, engenharia e fiscalização de trânsito**, para garantir a mobilidade urbana eficiente; compete, nos Estados, DF e Municípios, aos **órgãos ou entidades executivos e seus agentes de trânsito**, estruturados em carreira (PDF 17, p. 29–30).
+- **Fundos (§§ 11 e 12, EC 142/2026):** a União institui o **Fundo Nacional de Segurança Pública** e o **Fundo Penitenciário Nacional** e repassa aos Estados e ao DF, como **transferência obrigatória sem convênio**, **50%** de cada um (no penitenciário, descontadas as despesas do órgão executivo da política penitenciária nacional) (CF, art. 144, §§ 11 e 12).
+- **Corregedorias e ouvidorias (§§ 13 e 14, EC 142/2026):** a responsabilidade funcional é apurada pelas **corregedorias**, com autonomia, sem prejuízo do poder disciplinar hierárquico; os entes que tiverem guarda ou polícia municipal instituem **ouvidorias** autônomas (CF, art. 144, §§ 13 e 14).
+- **Competências comuns de todos os órgãos (§ 15, EC 142/2026):** mandar o registro das infrações de **menor potencial ofensivo** direto ao Judiciário, por sistema eletrônico; conduzir o preso em flagrante ou por mandado à autoridade de polícia judiciária; conduzir quem descumpre medida cautelar, protetiva, disciplinar ou socioeducativa (CF, art. 144, § 15).
+
+> [!quote]- Texto literal: CF/88, art. 144, §§ 9º a 15 (Planalto, baixado em 05/12/2026)
+> Art. 144. [...]
+> § 9º A remuneração dos servidores policiais integrantes dos órgãos relacionados neste artigo será fixada na forma do § 4º do art. 39.
+> § 10. A segurança viária, exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas:
+> I - compreende a educação, engenharia e fiscalização de trânsito, além de outras atividades previstas em lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente; e
+> II - compete, no âmbito dos Estados, do Distrito Federal e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em Carreira, na forma da lei.
+> § 11. A União instituirá o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional, em conformidade com as respectivas políticas de segurança pública e defesa social, cujos recursos poderão ser distribuídos entre os Estados, o Distrito Federal e os Municípios, inclusive para fins de operações de garantia da lei e da ordem, na forma da lei.
+> § 12. A União repassará aos Estados e ao Distrito Federal, a título de transferência obrigatória, independentemente de convênio ou instrumento congênere:
+> I - 50% (cinquenta por cento) dos recursos do Fundo Nacional de Segurança Pública, de que trata o § 11 deste artigo; e
+> II - 50% (cinquenta por cento) dos recursos do Fundo Penitenciário Nacional, de que trata o § 11 deste artigo, excluídas as despesas de custeio e de investimento do órgão executivo da política penitenciária nacional.
+> § 13. A apuração da responsabilidade funcional dos profissionais dos órgãos de segurança pública e de defesa social caberá às respectivas corregedorias, dotadas de autonomia para o exercício de suas competências, sem prejuízo do poder disciplinar hierárquico em cada órgão.
+> § 14. A União, os Estados, o Distrito Federal e os Municípios que constituírem guardas ou polícias municipais instituirão ouvidorias dotadas de autonomia no exercício de suas competências, responsáveis pela promoção da transparência e do controle social, na forma da lei.
+> § 15. São competências comuns, na forma da lei, de todos os órgãos de segurança pública:
+> I - encaminhar, por meio de sistema eletrônico integrado, o registro das infrações penais de menor potencial ofensivo diretamente ao Poder Judiciário, sem prejuízo da prisão em flagrante ou da apuração pela polícia judiciária competente;
+> II - conduzir à autoridade de polícia judiciária competente a pessoa presa em flagrante delito ou em razão de cumprimento de mandado de prisão;
+> III - conduzir à autoridade a pessoa em descumprimento de medida cautelar de natureza penal, protetiva, disciplinar, socioeducativa ou em cometimento de falta grave.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, Salvador 2019 → a segurança viária, nos Estados, DF e Municípios, compete <mark>aos respectivos órgãos ou entidades executivos e seus agentes de trânsito</mark> (gab. E) (PDF 17, p. 41).
+
+### SUSP e Sistema de Políticas Penais (arts. 144-A e 144-B)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **SUSP (art. 144-A, EC 142/2026):** os órgãos de segurança pública articulam-se em cooperação federativa no **Sistema Único de Segurança Pública**, para a eficiência da prevenção, da persecução e da execução penal. Diretrizes: **força-tarefa** intergovernamental ou interinstitucional (admitido o MP), **interoperabilidade** de sistemas, **compartilhamento** de informações e atuação articulada na produção e no intercâmbio de provas (CF, art. 144-A).
+- Atos da força-tarefa valem em **todo o território** de atuação; a lei do § 7º do art. 144 disciplina o SUSP (planejamento pactuado, registro simplificado de menor potencial ofensivo, material militar e regime especial de dados, tecnologias e proteção de agentes); investidura em segurança pública e inteligência com **pesquisa social e exame psicológico**; os órgãos dos incisos I a VI devem prevenir e reprimir **organizações criminosas, milícias privadas** e crimes **ambientais** (CF, art. 144-A, §§ 1º a 5º).
+- **Sistema de Políticas Penais (art. 144-B, EC 142/2026):** órgãos e políticas de custódia, ordem, disciplina, correição, reeducação e integração social dos apenados; o Executivo de cada ente, **pela polícia penal**, aloca e transfere presos por critérios técnicos e legais, exerce polícia administrativa na execução penal, executa o regime disciplinar, organiza visitas e atendimento jurídico e escolar e opera tecnologias de segurança (CF, art. 144-B).
+
+> [!quote]- Texto literal: CF/88, arts. 144-A e 144-B (Planalto, baixado em 05/12/2026)
+> Art. 144-A. Os órgãos de segurança pública articular-se-ão em regime de cooperação federativa, por meio do Sistema Único de Segurança Pública, destinado a assegurar a eficiência da prevenção, da persecução e da execução penal, sendo regido pelas seguintes diretrizes:
+> I - atuação em força-tarefa intergovernamental ou interinstitucional, admitida a participação do Ministério Público, na forma da lei;
+> II - interoperabilidade de sistemas;
+> III - compartilhamento de informações;
+> IV - atuação articulada e cooperativa entre instituições e órgãos federais, distritais, estaduais e municipais na produção e no intercâmbio de provas e de informações de interesse da prevenção, da investigação ou da instrução criminal, nos termos da lei.
+> § 1º Os atos funcionais praticados pelos integrantes de força-tarefa terão validade em todo o território de sua atuação.
+> § 2º A lei prevista no § 7º do art. 144 desta Constituição disciplinará a organização e o funcionamento do Sistema Único de Segurança Pública, estabelecendo, no mínimo:
+> I - as diretrizes de planejamento pactuado e de atuação descentralizada;
+> II - o registro simplificado de infrações de menor potencial ofensivo;
+> III - as regras para aquisição de material de natureza militar;
+> IV - o regime jurídico especial para:
+> a) o tratamento e o compartilhamento de dados, inclusive os sigilosos, assegurada a finalidade pública e a interoperabilidade;
+> b) a regulação, a contratação e o desenvolvimento de tecnologias avançadas;
+> c) a proteção a agentes públicos e colaboradores envolvidos no enfrentamento de organizações criminosas de alta periculosidade ou lesividade, extensiva a seus familiares.
+> § 3º A investidura em cargos de segurança pública e inteligência observará requisitos especiais, tais como a pesquisa social e o exame psicológico, nos termos da lei.
+> § 4º É dever de todos cooperar, na forma da lei, com procedimentos preventivos e de fiscalização da segurança pública.
+> § 5º Os órgãos de segurança pública, previstos nos incisos I a VI do caput do art. 144 desta Constituição, devem prevenir e reprimir as infrações praticadas por organizações criminosas de qualquer natureza ou por milícias privadas, e contra o meio ambiente, na forma da lei.
+>
+> Art. 144-B. O Sistema de Políticas Penais é o conjunto de órgãos, instituições e políticas públicas destinadas à custódia, à ordem e à disciplina, à correição, à reeducação e à integração social das pessoas apenadas, cabendo ao Poder Executivo de cada ente federativo, por meio da respectiva polícia penal, observado o disposto no § 5º-A do art. 144 desta Constituição:
+> I - alocar e transferir presos por critérios técnicos e legais;
+> II - exercer as funções de polícia administrativa no âmbito do Sistema de Execução Penal;
+> III - executar o regime disciplinar interno e aplicar sanções administrativas;
+> IV - organizar visitas e o atendimento jurídico e escolar;
+> V - operar tecnologias de segurança.
+
+> [!warning]- Sem lastro no PDF
+> Os arts. 144-A e 144-B entraram pela EC 142/2026 e não estão no PDF 17. O texto acima vem só da CF baixada do Planalto em 05/12/2026. A Lei 13.675/2018 (SUSP), citada no PDF (p. 21–22), é anterior à emenda: confira se foi ajustada antes de treinar o ponto.
+
 ## - Ordem Econômica e Financeira (art. 170 a 192); 
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
