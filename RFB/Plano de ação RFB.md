@@ -2,16 +2,16 @@
 tipo: plano
 concurso: RFB
 banca: FGV
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 # Plano de ação RFB
 
 Ordem de trabalho da migração SEFAZ-RS (FCC) → RFB (FGV). Painel em [[RFB]].
 
-## O que falta (situação em 07/12/2026)
+## O que falta (situação em 08/12/2026)
 
-Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **61 de 161 fichadas**.
+Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **66 de 161 fichadas**.
 
 | Disciplina | Questões 2023 | Fichas | Situação |
 | --- | ---: | ---: | --- |
@@ -25,7 +25,7 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **61 d
 | Língua Portuguesa | 10 | 0/10 | nota base FCC; recalibrar para FGV |
 | Direito Constitucional | 8 | 0/12 | lacunas absolutas em Executivo, Defesa do Estado, Ordem Econômica e Social |
 | Direito Administrativo | 8 | 0/12 | LIA pós-14.230; sem aula de PPP e LINDB no pacote |
-| Administração Geral | 8 | 5/10 | Bloco D: Organização, Direção e Motivação; Bloco C: Gestão por competência e Gestão de desempenho; Bloco B: Processo de planejamento e Ferramentas estratégicas, mais a APO; Bloco A: Introdução e Teorias Administrativas (07/12); Controle, Clima, Gestão de pessoas, Grupos e o Bloco E vazios |
+| Administração Geral | 8 | 10/10 | Bloco D: Organização, Direção, Motivação, Controle e Clima e cultura (08/12); Bloco E: Comunicação (08/12); Bloco B: Indicadores de desempenho (08/12); Bloco C: Gestão por competência e Gestão de desempenho; Bloco B: Processo de planejamento e Ferramentas estratégicas, mais a APO; Bloco A: Introdução e Teorias Administrativas (07/12); Bloco C: Gestão de pessoas, Grupos e equipes e os `##` novos Gestão de conflitos e Negociação (08/12); Bloco E: Gestão de processos (08/12); Processo decisório e Projetos seguem vazios (sem aula dedicada no pacote) |
 | Administração Pública | 8 | 0/7 | Blocos B e C vazios; Kingdon e Estado-rede sem fonte no pacote |
 | Auditoria | 8 | 0/12 | lacunas reais nas NBC TA 450/330, 610/620, 550/580 e 501 |
 | Contabilidade Geral e Pública | 8 | 0/22 | 12 fichas da Geral e 10 da Pública |
@@ -74,7 +74,7 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **61 d
 - [ ] Discursivas RFB (Estratégia RFB, 6 PDFs convertidos em `inbox/RFB/Discursivas/md/`, 5 fichas criadas em `RFB/Discursivas/` com status `nao-lido`): priorizar leitura integral e fichamento de [[02 - Técnica de Produção Textual - Estudo de Caso, Macroestrutura e Apresentação]], [[04 - Rodadas de Temas RFB 1 a 4 (Contabilidade, Sigilo-RMF, Multa Qualificada e Crimes)]] e [[05 - Rodadas de Temas RFB 5 a 7 (Previdenciário, Simples Nacional, Seguros e Aduana)]]
 - [ ] Auditoria (8 questões; Estratégia RFB, 22 PDFs convertidos em `inbox/RFB/Auditoria/md/`, 12 fichas criadas em `RFB/Auditoria/` com status `nao-lido`): priorizar leitura integral e fichamento das Notas 01 a 05 (NBC TA 450/330, NBC TA 610/620, Gestão de Risco na Administração Pública e Compliance, NBC TA 550/580 e NBC TA 501 — lacunas reais em `P1 - Auditoria`)
 - [ ] Contabilidade Geral (8 questões com Pública; Estratégia RFB, 37 PDFs convertidos em `inbox/RFB/Contabilidade-Geral/md/`, 12 fichas criadas em `RFB/Contabilidade Geral/` com status `nao-lido`): priorizar leitura integral e fichamento das Notas 01 a 04 (Atos/Fatos, Análise das Demonstrações, hierarquia CPC 46/CPC 07 e CPC 47/23/32); `Analise-Demonstracoes-Contabeis/` mantida separada por sobreposição com PDF 37
-- [ ] Administração Geral (8 questões; Estratégia RFB, 18 PDFs convertidos em `inbox/RFB/Administracao-Geral/md/`, 10 fichas criadas em `RFB/Administração Geral/` com status `nao-lido`, PDF 1 apresentação fora): priorizar leitura integral e fichamento das Notas 01 a 08 (Blocos C a E vazios em `P1 - Administração Geral`); registrar ausência de aulas dedicadas no pacote para Gestão de Projetos/PMBOK, Gestão do Conhecimento e Processo Decisório; `Administracao-Compras/` e `Administracao-Financeira/` mantidas separadas
+- [ ] Administração Geral (8 questões; Estratégia RFB, 18 PDFs convertidos em `inbox/RFB/Administracao-Geral/md/`, 10 fichas em `RFB/Administração Geral/`, todas `fichado` em 08/12/2026, PDF 1 apresentação fora): falta só fonte para Processo decisório e Gestão de Projetos/PMBOK, ainda vazios em `P1 - Administração Geral`; registrar ausência de aulas dedicadas no pacote para Gestão de Projetos/PMBOK, Gestão do Conhecimento e Processo Decisório; `Administracao-Compras/` e `Administracao-Financeira/` mantidas separadas
 - [ ] Administração Pública (8 questões; Estratégia RFB, 11 PDFs convertidos em `inbox/RFB/Administracao-Publica/md/`, 7 fichas criadas em `RFB/Administração Pública/` com status `nao-lido`, PDF 1 apresentação fora): priorizar leitura integral e fichamento das Notas 01 a 05 (Accountability/Governança, Gestão por Resultados/Empreendedorismo, Processos Participativos, Qualidade/FNQ/Gespública e Atendimento/Lei 13.460/2017); pendência de fonte externa para Ciclo de Políticas Públicas/Modelo de Fluxos (Kingdon) e Estado-rede (0 ocorrências no pacote, cobrados na AFRFB 2023)
 - [ ] Direito Constitucional (8 questões; Estratégia RFB, 23 PDFs convertidos em `inbox/RFB/Direito-Constitucional/md/`, 12 fichas criadas em `RFB/Direito Constitucional/` com status `nao-lido`): priorizar leitura integral e fichamento das Notas 01 a 06 (Poder Executivo, Defesa do Estado, Ordem Econômica, Ordem Social/ADCT, Controle de Constitucionalidade e Finanças/STN com EC 132/2023); `Passo-Direito-Constitucional/` mantida separada
 - [ ] Direito Administrativo (8 questões + Discursiva 2 em 2023; Estratégia RFB, 23 PDFs convertidos em `inbox/RFB/Direito-Administrativo/md/`, 12 fichas criadas em `RFB/Direito Administrativo/` com status `nao-lido`): priorizar leitura integral e fichamento das Notas 01 a 05 (Improbidade pós-14.230/Tema 1199, Ato/Poderes, Estatais/Terceiro Setor/Consórcios, Agentes/Lei 8.112 e Intervenção/Serviços); registrar ausência de aulas dedicadas no pacote para PPP (Lei 11.079/2004) e LINDB (arts. 20–30); `Passo-Direito-Administrativo/` mantida separada

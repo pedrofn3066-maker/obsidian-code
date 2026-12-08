@@ -392,8 +392,14 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 ### Planejamento estratégico e indicadores de desempenho
 - [ ] status [dom:: 2] [peso:: 2]
 
+> [!info]- Ponte
+> Indicadores de desempenho estão em [[P1 - Administração Geral#- Indicadores de desempenho]] (componentes, propriedades, construção, tipos, OKR e KPIs) e os 6Es do Guia Referencial em [[P1 - Administração Geral#Cadeia de valor e os 6Es do desempenho]]; o controle em [[P1 - Administração Geral#- Controle e avaliação]].
+
 ### Gestão de processos e de projetos
 - [ ] status [dom:: 2] [peso:: 2]
+
+> [!info]- Ponte
+> A gestão de processos (BPM CBOK, ciclo de vida, modelagem, melhoria contínua, reengenharia, ISO 9000 e BPMS) está em [[P1 - Administração Geral#Conceito de processo e gestão por processos]] e nos ### seguintes de [[P1 - Administração Geral#- Gestão de processos]]; projetos ficam em [[P1 - Administração Geral#- Gestão de Projetos e PMBOK]].
 
 ### Gestão de riscos e controles internos
 - [ ] status [dom:: 2] [peso:: 2]

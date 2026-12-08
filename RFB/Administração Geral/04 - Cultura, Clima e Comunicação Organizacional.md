@@ -4,23 +4,23 @@ concurso: RFB
 banca: FGV
 disciplina: Administração Geral
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Administracao-Geral/9. Comunicação.pdf
   - inbox/RFB/Administracao-Geral/md/9. Comunicação.md
   - inbox/RFB/Administracao-Geral/11. Cultura e Clima.pdf
   - inbox/RFB/Administracao-Geral/md/11. Cultura e Clima.md
-atualizado: 2026-12-05
+atualizado: 2026-12-08
 ---
 
 # 04 - Cultura, Clima e Comunicação Organizacional
 
-Nota temática prioritária voltada ao fechamento de duas lacunas absolutas nos Blocos D e E de [[P1 - Administração Geral]] (`Clima e cultura organizacional` e `Comunicação`, ambos vazios). Os dois arquivos somam 57 menções à FGV (30 em Comunicação e 27 em Cultura/Clima). Status mantido como `nao-lido`.
+Nota temática prioritária voltada ao fechamento de duas lacunas absolutas nos Blocos D e E de [[P1 - Administração Geral]] (`Clima e cultura organizacional` e `Comunicação`, ambos vazios). Os dois arquivos somam 57 menções à FGV (30 em Comunicação e 27 em Cultura/Clima). Teoria dos dois PDFs lida e gravada em 08/12/2026.
 
 ## Pontes no cofre
 
-- [[P1 - Administração Geral#- Clima e cultura organizacional]]
-- [[P1 - Administração Geral#- Comunicação]]
+- [[P1 - Administração Geral#- Clima e cultura organizacional]] (Cultura e clima, 9 ### gravados em 08/12/2026: PDF 11, p. 3–60)
+- [[P1 - Administração Geral#- Comunicação]] (Comunicação, 8 ### gravados em 08/12/2026: PDF 9, p. 4–48)
 
 ## Tópicos centrais (sumário da fonte)
 
@@ -42,4 +42,6 @@ Nota temática prioritária voltada ao fechamento de duas lacunas absolutas nos 
 
 ## Pendências de leitura
 
-- Leitura integral das 82 páginas de `9. Comunicação.md` e das 104 páginas de `11. Cultura e Clima.md` (186 páginas no total) antes de alterar o status para `fichado`.
+- [x] Teoria dos PDFs 9 (p. 4–48) e 11 (p. 3–60) lida e gravada em 08/12/2026; tabelas em imagem lidas no PDF: eficiente × eficaz (PDF 9, p. 20), socialização (PDF 11, p. 47) e pesquisa de clima (PDF 11, p. 58). As questões comentadas e as listas FGV serviram só para medir a incidência.
+- [ ] Esquemas em imagem fora da nota: os 3 grupos de artefatos de Machado (PDF 11, p. 27), o quadro das vantagens dos canais ricos × pobres (PDF 9, p. 29), as figuras do iceberg e da cebola e os Resumos Estratégicos.
+- [ ] Nenhuma prova FGV do cofre (RFB 2023, SEFAZ-MG 2023, SEFAZ-AM 2022) cobrou cultura, clima ou comunicação; conferir quando entrarem novas provas.

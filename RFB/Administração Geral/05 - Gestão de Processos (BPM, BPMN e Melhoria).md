@@ -4,21 +4,21 @@ concurso: RFB
 banca: FGV
 disciplina: Administração Geral
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Administracao-Geral/12. Gestão de Processos.pdf
   - inbox/RFB/Administracao-Geral/md/12. Gestão de Processos.md
-atualizado: 2026-12-05
+atualizado: 2026-12-08
 ---
 
 # 05 - Gestão de Processos (BPM, BPMN e Melhoria)
 
-Nota temática prioritária voltada ao fechamento de lacuna absoluta no Bloco E de [[P1 - Administração Geral]] (`Gestão de processos` vazio) e ponte com [[P1 - Administração e Governança Pública]]. O arquivo concentra 425 ocorrências de BPM/BPMN/SIPOC/CBOK e 40 menções à FGV. Status da fonte mantido como `nao-lido`.
+Nota temática prioritária voltada ao fechamento de lacuna absoluta no Bloco E de [[P1 - Administração Geral]] (`Gestão de processos` vazio) e ponte com [[P1 - Administração e Governança Pública]]. O arquivo concentra 425 ocorrências de BPM/BPMN/SIPOC/CBOK e 40 menções à FGV. Teoria do PDF lida e gravada em 08/12/2026.
 
 ## Pontes no cofre
 
-- [[P1 - Administração Geral#- Gestão de processos ]]
-- [[P1 - Administração e Governança Pública#Gestão de processos e de projetos]]
+- [[P1 - Administração Geral#- Gestão de processos ]] (12 ### gravados em 08/12/2026: PDF 12, da [[P1 - Administração Geral#Conceito de processo e gestão por processos]] à [[P1 - Administração Geral#Automação de processos: BPMS e iBPMS]])
+- [[P1 - Administração e Governança Pública#Gestão de processos e de projetos]] (ponte para a nota de Adm Geral)
 
 ## Tópicos centrais (sumário da fonte)
 
@@ -38,4 +38,6 @@ Nota temática prioritária voltada ao fechamento de lacuna absoluta no Bloco E 
 
 ## Pendências de leitura
 
-- Leitura integral das 176 páginas de `12. Gestão de Processos.md` antes de alterar o status para `fichado`.
+- [x] Teoria do PDF 12 lida e gravada em 08/12/2026. As questões comentadas e as listas FGV serviram só para medir a incidência.
+- [ ] Esquemas e figuras em imagem (notação BPMN, fluxogramas, quadros de maturidade e de ciclo de vida) ficaram como pendência nos ### da nota; conferir no PDF.
+- [ ] Nenhuma prova FGV do cofre (RFB 2023, SEFAZ-MG 2023, SEFAZ-AM 2022) cobrou gestão de processos; conferir quando entrarem novas provas.

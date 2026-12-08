@@ -1259,6 +1259,185 @@ Segundo **Mauriti e Macieira (2010)**, os indicadores são a face mais represent
 
 ⚠️ **Pegadinha:** afirmar que *indicador de desempenho* é "medida em geral quantitativa dotada de significado social substantivo" está **errado** — essa é a definição de <mark style="background:rgba(255,0,0,0.25)">**indicador social**</mark> (Januzzi), que substitui ou operacionaliza um conceito social abstrato. Para **Ferreira, Cassiolato e Gonzales (2009)**, o indicador é medida <mark style="background:#fff88f">de ordem quantitativa **ou qualitativa**</mark>, usada para organizar e captar informações relevantes do objeto observado. Os dois conceitos não se equivalem.
 
+*Fonte dos ### abaixo:* `inbox/RFB/Administracao-Geral/10. Controle. Indicadores.pdf` (doutrina citada lá: Rua, Ministério do Planejamento — *Guia Referencial para Medição de Desempenho e Manual para Construção de Indicadores* e *Indicadores: Orientações Básicas Aplicadas à Gestão Pública* —, TCU, Graças Rua, Bernhoeft, Bernie Smith, PMBOK). Redação própria; a página do PDF vai em cada ###.
+
+### Conceito, finalidades e componentes do indicador
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Rua** (PDF p. 24): indicadores são medidas que **representam ou quantificam** um insumo, um resultado, uma característica ou o desempenho de um processo, serviço, produto ou da organização inteira. Servem para monitorar e medir o desempenho.
+
+**Desempenho** (p. 25): os esforços empreendidos na direção dos resultados: <mark style="background:#fff88f">**desempenho = esforços + resultados**</mark>.
+
+**Finalidades** (Guia Referencial, p. 25): mensurar os resultados e gerir o desempenho; embasar a análise crítica e a decisão; contribuir para a melhoria contínua dos processos; facilitar o planejamento e o controle; viabilizar a comparação com outras organizações de áreas semelhantes.
+
+**Componentes básicos** (p. 26–27):
+
+| Componente | O que é |
+| --- | --- |
+| **Medida** | grandeza qualitativa ou quantitativa que classifica características, resultados e consequências |
+| **Fórmula** | padrão matemático que expressa como se calcula |
+| **Índice** (número) | valor do indicador **em determinado momento** |
+| **Padrão de comparação** | índice arbitrário e **aceitável** para avaliar o cumprimento |
+| **Meta** | índice orientado por um indicador, em relação a um padrão de comparação, **a ser alcançado em certo período** |
+
+> [!tip]- Lupa: os 5 componentes
+> **A ideia:** a medida diz **o que** se conta; a fórmula, **como**; o índice, **quanto está hoje**; o padrão, **quanto basta**; a meta, **quanto se quer chegar** e até quando.
+> **Passo a passo** (exemplo do PDF, p. 27): medida = quantidade de acertos; índice = 50 (hoje); padrão de comparação = 80 (aprova); meta = 85 (escolhe a lotação). Fórmula só haveria se as questões tivessem pesos diferentes.
+> **Erro clássico:** a questão da p. 27–28 trocou os conceitos par a par (medida × índice, fórmula × medida, índice × fórmula, padrão × fórmula); só a definição de **meta** estava certa.
+
+> [!info]- Ponte
+> - [[#Etapas do processo de controle]]: o padrão de comparação é o que a 1ª etapa do controle fixa.
+
+### Propriedades e qualidades dos indicadores
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Propriedades** (Manual de Orientações Básicas, PDF p. 31–32):
+
+| Essenciais (todo indicador, em qualquer fase do ciclo de gestão) | Complementares (conforme a situação) |
+| --- | --- |
+| **Utilidade**: suporta decisões, nas necessidades de quem decide | **Simplicidade**: fácil de obter, construir, manter e entender |
+| **Validade**: representa a realidade o mais de perto possível, e mantém a significância no tempo | **Clareza**: em geral numerador/denominador; claro e documentado mesmo se complexo |
+| **Confiabilidade**: fontes confiáveis, metodologia reconhecida e transparente | **Sensibilidade**: reflete **tempestivamente** as mudanças das intervenções |
+| **Disponibilidade**: dados básicos de fácil obtenção | **Desagregabilidade**: representação regionalizada de grupos sociodemográficos |
+| | **Economicidade**: obtido a custo módico |
+| | **Estabilidade**: séries históricas estáveis |
+| | **Mensurabilidade**: alcance e medição precisos, sem ambiguidade |
+| | **Auditabilidade** (rastreabilidade): qualquer um pode verificar a aplicação das regras |
+
+**Outros aspectos na escolha** (p. 32): **publicidade** (conhecidos por todos, inclusive a sociedade); **temporalidade** (quando começar a medir, quando os resultados aparecem, acompanhamento periódico); **factibilidade** (dados que já fazem parte da gestão, com periodicidade que equilibre informação e recursos).
+
+**Qualidades desejáveis segundo o TCU** (p. 33–34): validade/representatividade (foco no **produto**), comparabilidade, estabilidade, **homogeneidade** (só variáveis homogêneas: custo médio por **tipo** de auditoria), praticidade, **independência** (mede o atribuível às ações, sem influência de fatores externos), confiabilidade (avaliadores diferentes chegam ao mesmo resultado), **seletividade** (número equilibrado), simplicidade/compreensão, completude/cobertura, economicidade, acessibilidade, tempestividade, objetividade.
+
+> [!tip]- Lupa: essencial × complementar
+> **A ideia:** as 4 essenciais respondem se o indicador **serve** (utilidade), **mede o certo** (validade), **é crível** (confiabilidade) e **tem dado** (disponibilidade). O resto melhora o indicador, mas depende da situação.
+> **Passo a passo:** decore as essenciais como "**U**ma **V**ez **C**onfiável, **D**isponível" e trate o restante como complementar.
+> **Erro clássico:** a banca põe sensibilidade, simplicidade ou economicidade no rol das essenciais, ou mistura a lista do Manual com a do TCU (homogeneidade, independência e seletividade são do TCU).
+
+### Construção de indicadores: etapas, variáveis e mitos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**6 etapas e 10 passos** (Guia Referencial, PDF p. 35–36):
+
+| Etapa | Passos |
+| --- | --- |
+| **1. O que mensurar?** | 1. identificar nível, dimensão, subdimensão e objetos de mensuração; 2. estabelecer os indicadores; 3. validação preliminar com as partes interessadas |
+| **2. Como mensurar?** | 4. fórmulas, metas e notas; 5. responsáveis |
+| **3. Coleta de informações** | 6. sistemas de coleta de dados; 7. ponderação e validação final com as partes interessadas |
+| **4. Mensuração** | 8. mensuração dos resultados |
+| **5. Análise** | 9. análise e interpretação |
+| **6. Comunicação** | 10. comunicar o desempenho e gerir a mudança |
+
+> [!warning]- Pendência
+> A divisão dos 10 passos pelas 6 etapas vem do fluxograma do Guia (PDF p. 36), que é imagem; o texto só lista as etapas e os passos em sequência. Conferir no PDF.
+
+**Variáveis dos indicadores** (TCU, p. 37–38): **custo** (unitário e total), **tempo** (prazos), **qualidade** (satisfação do usuário e padrões) e **quantidade** (produção total e demanda atendida).
+
+**Os 4 mitos da medição** (Guia Referencial, p. 39–41):
+1. **Medição absoluta**, "preciso medir tudo": quem mede tudo não mede nada (o "fetiche do pan-óptico"); a postura correta é **alta seletividade**.
+2. **Gerar todas as informações**, com coleta exaustiva e precisa: trabalhe com **aproximações** e dados já existentes, em padrões **aceitáveis** (não máximos) de qualidade.
+3. "**Primeiro vamos medir, depois vemos o que fazer**": a medição se orienta pela melhoria do desempenho, e a melhoria pela medição; saiba antes para que serve a medida.
+4. **O sistema informático perfeito**: o que falta é um bom modelo de mensuração. <mark style="background:#fff88f">"Primeiro a sistemática, depois o sistema."</mark>
+
+> [!info]- Ponte
+> - [[#Conceito, objetivos e características do controle]]: o mito 1 é o avesso da característica "foco estratégico".
+> - [[#Balanced Scorecard (BSC)]]: sistema de indicadores ligado à estratégia.
+
+### Cadeia de valor e os 6Es do desempenho
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Cadeia de valor** (Bennett e Wholey, PDF p. 42): o levantamento de toda ação ou processo necessário para gerar ou entregar produtos ou serviços a um beneficiário. Elos: **insumos → ações → produtos → impactos** (p. 47).
+
+O Guia Referencial (p. 42–43) mede o desempenho em **6 dimensões**:
+
+| Dimensão | Tipo | Elo da cadeia | Conceito | Onde achar o indicador |
+| --- | --- | --- | --- | --- |
+| **Economicidade** | esforço | insumos | obter e usar recursos com o **menor ônus** possível | unidades de suprimentos |
+| **Execução** | esforço | ações | realizar processos, projetos e planos **como estabelecidos** | monitoramento das ações do PPA |
+| **Excelência** | esforço | ações e insumos (transversal) | conformidade a padrões de qualidade, em busca da melhor execução e economicidade | IAGP |
+| **Eficiência** | resultado | insumos **e** produtos | relação entre produtos (*outputs*) e insumos; custo ou produtividade; foco **interno**, nos meios | Carta de Serviços, SIAFI |
+| **Eficácia** | resultado | produtos | quantidade e qualidade entregues ao usuário; foco **externo**, nos fins | Carta de Serviços |
+| **Efetividade** | resultado | impactos | transformação gerada, ligada à **missão**; a mais difícil de medir | dimensão estratégica do PPA |
+
+> [!tip]- Lupa: qual E é esse?
+> **A ideia:** os 3 Es de **esforço** olham para dentro (recurso, ação, padrão); os 3 de **resultado** olham para o que sai (relação custo-produto, entrega, impacto).
+> **Passo a passo** (exemplo do PDF, p. 44): campanha de desarmamento para recolher 1.000 armas com 100 servidores e R$ 200 mil, esperando reduzir em 50% as mortes por arma de fogo. Recolheu as 1.000 com 150 servidores e R$ 300 mil → **eficaz e ineficiente**. Recolheu 500 com 20 servidores e R$ 40 mil → **eficiente e ineficaz**. Em qualquer caso, se as mortes caíram 50% → **efetiva**.
+> **Erro clássico:** ligar a eficiência só aos produtos (ela liga insumos **e** produtos), tratar economicidade como sinônimo de eficiência (economicidade olha só o insumo) ou pôr a excelência entre as dimensões de resultado.
+
+> [!info]- Ponte
+> - [[#Planejamento, filosofias de Ackoff e princípios]]: eficiência × eficácia × efetividade, já explicadas lá (não repetidas aqui).
+
+### Tipos de indicadores
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Classificação de Graças Rua** (PDF p. 51):
+- **Estratégicos**: quanto a organização avança rumo à visão e aos objetivos estratégicos.
+- **De projetos**: desempenho de projetos (início, meio e fim definidos).
+- **De processo**, divididos em:
+  - **de qualidade**: como o cliente percebe o produto e se o processo atende aos requisitos; associados à **eficácia**. Subdividem-se em **da qualidade** (o feito dentro do padrão) e **da não qualidade** (o que deixou de ser feito ou foi mal feito);
+  - **de produtividade**: uso dos recursos para gerar produtos; associados à **eficiência**; devem andar ao lado dos de qualidade.
+- **De efetividade**: impacto dos produtos nos clientes ou na sociedade.
+- **De capacidade**: saídas por unidade de tempo (quantas canetas em 8 horas).
+
+**Outras classificações** (p. 52–53):
+
+| Critério | Tipos |
+| --- | --- |
+| Natureza | **quantitativos** (objetivos: aprovados, % de acertos) × **qualitativos** (subjetivos: entrevistas, pesquisas de satisfação, observação) |
+| Composição | **simples** (uma medição: natalidade, alfabetização) × **compostos** (duas ou mais variáveis ou indicadores: IDH) |
+| Nível hierárquico | **estratégicos** (missão e visão, aspectos internos e externos) × **táticos** (áreas) × **operacionais** (procedimentos e operações) |
+| Enfoque | **de processo** (meios, eficiência) × **de resultado** (fins, eficácia) × **de impacto** (efetividade) |
+| Tempo | **lag** (de resultado) × **lead** (de tendência, direcionadores) |
+
+> [!tip]- Lupa: lag × lead
+> **A ideia:** o **lag** mede o que já terminou: mostra o desempenho até ali, e o desvio só se corrige no próximo ciclo. O **lead** mede a atividade que **induz** o resultado futuro: ainda dá tempo de agir.
+> **Passo a passo** (exemplo do PDF, p. 53): meta de 10 carros por mês, que exige 40 atendimentos (1 venda a cada 4). No dia 15, o vendedor atendeu 10 clientes e vendeu 2. O **número de atendimentos** é lead: ainda cabe uma campanha para atrair clientes. As **vendas do mês passado** são lag: nada mais a fazer.
+> **Erro clássico:** chamar de "indicador de resultado" o lead, ou dizer que o lag permite corrigir o período em curso.
+
+> [!info]- Ponte
+> - [[#Controle por momento: preventivo, simultâneo e posterior]]: lag é o olhar do controle posterior.
+> - [[#Cadeia de valor e os 6Es do desempenho]]: processo → eficiência, resultado → eficácia, impacto → efetividade.
+
+### OKR (Objectives and Key Results)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**OKR** (PDF p. 58): modelo de gestão **ágil** de desempenho, com foco em resultados, que funciona como ferramenta de comunicação interna e integra as equipes por objetivos alinhados à cultura. Surgiu na **Intel (Andrew Grove)** e chegou ao **Google por John Doerr, em 1999**.
+
+**Os 2 componentes** (Bernhoeft, p. 58):
+
+| Objetivo (o que queremos alcançar) | Key results (como saber se estamos chegando) |
+| --- | --- |
+| claro e conciso; <mark style="background:#fff88f">**qualitativo**</mark>; aspiracional, motivador e memorável | <mark style="background:#fff88f">**2 a 5**</mark> por objetivo; **quantitativos**; critérios de sucesso que mostram o progresso; métricas ou *milestones* |
+
+Exemplo do PDF (p. 59): objetivo "encantar os clientes"; KRs: +30% de visitas, NPS de 56, +50% de engajamento nas redes.
+
+**Ciclos curtos**: em regra **até 3 meses** (trimestrais), pela agilidade (p. 59).
+
+**Características** (p. 59): simplicidade; ciclos curtos; foco (poucos objetivos por vez); **bottom-up e top-down** (acordados entre gestor e colaborador, com preferência pelo bottom-up); alinhamento organizacional; transparência.
+
+**As 3 formas de key result** (Bernie Smith, p. 60–61):
+1. **De métrica da linha de base** (*baseline*): métrica importante **sem dado histórico**; não se fixa valor-alvo; primeiro se estabelece a linha de base (contar as faturas recebidas a cada mês).
+2. **De métrica-alvo** (*target*):
+   - **positiva**: quanto mais, melhor (40 avaliações concluídas até junho);
+   - **negativa**: quanto menos, melhor (no máximo 2 erros materiais por trimestre);
+   - **limite** (*threshold*): faixa com mínimo e máximo aceitáveis (utilização dos consultores entre 60% e 90%).
+3. **De marco** (*milestone*): entrega que não se configura como métrica, divisível em etapas (abrir o escritório na Austrália até o fim do trimestre).
+
+### KPIs (Key Performance Indicators)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**KPIs**, indicadores-chave de desempenho (PDF p. 69): os indicadores eleitos como **os mais importantes** para a empresa; medem o progresso rumo aos objetivos e metas, de forma **contínua**, e orientam ações corretivas e de melhoria. A formulação é complexa porque depende das necessidades de cada organização. Servem a qualquer tipo de organização.
+
+Exemplos (p. 69): NPS (satisfação e lealdade), retenção de clientes, ROI, crescimento da receita, custo de aquisição por cliente, participação de mercado, número de reclamações, custo de produção.
+
+**Quantitativos × qualitativos** (p. 70–71): podem ser **quantitativos** (numéricos, objetivos: crescimento da receita) ou **qualitativos** (descritivos e subjetivos: sentimento dos clientes, por entrevistas e pesquisas).
+
+⚠️ Como a maioria é quantitativa, há autores que os definem como valores quantitativos: para o **PMBOK**, os KPIs de projetos são <mark style="background:#fff88f">"medidas quantificáveis usadas para avaliar o sucesso de um projeto"</mark> (p. 71). Olhe o autor que a questão segue.
+
+> [!info]- Ponte
+> - A abertura deste `##` (Mauriti e Macieira) já trata indicador de desempenho como KPI.
+> - [[#OKR (Objectives and Key Results)]]: o NPS aparece como key result.
+> - [[#Balanced Scorecard (BSC)]]: os KPIs organizados por perspectiva.
+
 # - Bloco C:
 
 ## - Gestão de Qualidade, 
@@ -1271,6 +1450,278 @@ Segundo **Mauriti e Macieira (2010)**, os indicadores são a face mais represent
 - [ ] status [dom:: 2] [peso:: 2]
 ## - Gestão de pessoas. 
 - [ ] status [dom:: 2] [peso:: 2]
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/14. Objetivos, características, desa.pdf` (doutrina citada lá: Chiavenato, Gil, Dutra, Fischer, Tose, Robbins e DeCenzo, Borges e Mourão, Sobral e Peci, Marras, Werther e Davis, Ulrich, Atkinson, Albuquerque, Bresser Pereira, Schikmann). Redação própria; a página do PDF vai em cada ###.
+
+### Conceito de gestão de pessoas e ARH × GP
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Interdependência** (PDF p. 5): a organização depende das pessoas para funcionar, e as pessoas dependem dela para atingir objetivos pessoais; os benefícios são recíprocos. Para Chiavenato, as pessoas são a **competência básica** e a principal vantagem competitiva, e a GP é a área que "constrói talentos" e cuida do **capital humano**.
+
+**Síntese do PDF** (p. 6–7): conjunto de **políticas e práticas** que concilia as expectativas da organização e das pessoas e orienta o comportamento, para que os objetivos organizacionais **e** individuais sejam alcançados.
+
+**ARH × GP** (p. 19–20): para Gil, "Gestão de Pessoas" veio substituir "ARH" porque "recursos" reduz as pessoas a algo ao lado dos recursos materiais e financeiros; os adeptos falam em **colaboradores** ou **parceiros**.
+
+| ARH (antes) | GP (agora) |
+| --- | --- |
+| manter a cultura, introversão, isolamento | mudança cultural, inovação, extroversão |
+| eficiência **interna**, rotina burocratizada | eficácia **organizacional**, administração participativa |
+| visão de passado e presente | visão estratégica e de **futuro** |
+
+⚠️ A banca ora trata ARH e GP como sinônimos, ora cobra a diferença; leia o contexto (p. 20).
+
+### Evolução histórica da gestão de pessoas
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Gil, no mundo** (PDF p. 7–10): Administração **Científica** (Taylor: tarefa, trabalhador como peça, tempos e movimentos) → **Clássica** (Fayol: estrutura, unidade de comando, estabilidade do pessoal) → **Relações Humanas** (fatores psicológicos e sociais; liderança, motivação, organização informal) → **Relações Industriais** (pós-guerra, força dos sindicatos; o Departamento de Pessoal vira de Relações Industriais) → **ARH** (anos 1960; trabalhador como recurso valioso; influência da Teoria dos Sistemas de Bertalanffy) → **Administração Estratégica de RH** (globalização; RH na estratégia, perspectiva de lucro) → **GP** (fim dos anos 1990; pessoas como pessoas, capital intelectual) → **Gestão Estratégica de Pessoas** (GP participa da formulação e implementação da estratégia).
+
+**Chiavenato, 3 eras** (p. 10–11):
+
+| Era | Órgão | Como vê as pessoas | Busca |
+| --- | --- | --- | --- |
+| Industrialização **clássica** (1900–1950) | DP e Relações Industriais | peças, mão de obra | eficiência a baixo custo; cumprir a lei |
+| Industrialização **neoclássica** (1950–1990) | Departamento de RH | **recursos**, agentes passivos | eficácia; funções **táticas** de serviços especializados |
+| **Informação** (após 1990) | equipes de GP | **parceiros**, agentes ativos, talentos, patrimônio intelectual | práticas descentralizadas nos gestores de linha; operacional terceirizado; GP como consultoria interna e estratégica |
+
+**Dutra, por função** (p. 13): **operacional** (até os anos 1960: captar, treinar, remunerar) → **gerencial** (1960 ao início dos 1980: parceira do desenvolvimento organizacional) → **estratégica** (a partir dos 1980: pessoas gerando valor).
+
+**Fischer, 4 modelos** (p. 13–15): GP como **departamento pessoal** (anos 1890; burocracia, cumprir a lei, produtividade e custo; compatível com a Científica e a Clássica) → **gestão do comportamento humano** (anos 1930; Maslow, Herzberg, McGregor; relações interpessoais, motivação, liderança; Relações Humanas) → **gestão estratégica** (anos 1970; GP alinhada à estratégia) → **vantagem competitiva** (articulada por **competências**, os CHAs).
+
+**Brasil, Tose (5 fases)** (p. 16): **contábil** (antes de 1930; mão de obra como custo) → **legal** (1930–1950; CLT, "chefe de pessoal") → **tecnicista** (1950–1965; modelo americano, RH vira gerência, "gerente de relações industriais") → **administrativa/sindicalista** (o PDF data de 1956 a 1985, embora a fase anterior vá até 1965; novo sindicalismo, "gerente de RH", visão humanística) → **estratégica** (a partir de 1985; RH vira diretoria, nível estratégico).
+
+**Brasil, Gil** (p. 18–19): 1890–1930 contábil e greves → 1930–1950 Vargas e o chefe de pessoal, que "administrava papéis" → 1950–1964 indústria automobilística e Relações Industriais → 1964–1979 regime militar; o nome **ARH** se consolida → 1979–1990 crise, *downsizing*, reengenharia ("década perdida") → anos 1990 globalização; consolida-se "**Gestão de Pessoas**" → século XXI: baixa escolaridade como desafio.
+
+> [!tip]- Lupa: tantas linhas do tempo
+> **A ideia:** todas contam a mesma história: de **controle legal e de custo** → **técnica de RH** → **estratégia e competências**. Muda o rótulo de cada autor.
+> **Passo a passo:** guarde as âncoras: Fischer começa no **departamento pessoal** e termina nas **competências**; Chiavenato tem **3 eras** e só a da informação vê parceiros; Tose tem **5 fases** e começa na **contábil**; Dutra tem **3 fases** (operacional, gerencial, estratégica).
+> **Erro clássico:** pôr Maslow e Herzberg no modelo estratégico de Fischer. Eles marcam a gestão do **comportamento humano** (anos 1930).
+
+> [!warning]- Pendência
+> O esquema das 3 eras de Chiavenato (PDF p. 12) e as tabelas-resumo das p. 17 e 26 são imagem; conferir no PDF.
+
+> [!info]- Ponte
+> - [[#Escola Administração Científica]], [[#Teoria Clássica (Fayol)]], [[#Teoria das Relações Humanas]] e [[#Teoria dos Sistemas]]: as escolas que marcam cada etapa.
+
+### Modelos de gestão de pessoas
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Modelo (PDF p. 21) | Visão | Conflito | Pessoas |
+| --- | --- | --- | --- |
+| **Instrumental** (funcionalista) | questão **técnica**, racionalidade meios-fins; ajustar o desempenho às expectativas; ênfase em resultados; decisões **centralizadas** | **disfuncional**, deve ser evitado | recursos |
+| **Político** | organização como **arena política**; o gestor é **mediador**; políticas contingenciais e negociáveis | **funcional**, inerente | **atores políticos** com interesses próprios |
+| **Estratégico** | políticas (proposições gerais) e práticas (ações específicas) alinhadas à missão, visão e objetivos | — | GP ampla, envolve todos os processos |
+
+Contribuições do instrumental: análise de cargos, técnicas de recrutamento, seleção, treinamento e avaliação de desempenho (p. 21).
+
+### Processos (subsistemas) de gestão de pessoas
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Chiavenato, 6 processos** (PDF p. 23), a classificação que mais cai:
+
+| Processo | Inclui |
+| --- | --- |
+| **Agregar** (provisão) | recrutamento e seleção |
+| **Aplicar** | desenho organizacional e de cargos, análise e descrição de cargos, orientação, **avaliação do desempenho** |
+| **Recompensar** | remuneração, benefícios, serviços sociais |
+| **Desenvolver** | treinamento e desenvolvimento, gestão do conhecimento e de competências, aprendizagem, carreiras |
+| **Manter** | cultura, clima, disciplina, higiene, segurança, qualidade de vida, relações sindicais |
+| **Monitorar** (controle) | banco de dados, sistemas de informações gerenciais |
+
+**Chiavenato, 5 subsistemas** (p. 25): **provisão** (quem trabalhará?), **aplicação** (o que farão?), **manutenção** (como mantê-las? inclui **remuneração e benefícios**), **desenvolvimento** (como prepará-las?) e **monitoração** (o que são e o que fazem? inclui a **auditoria de RH**).
+
+⚠️ Na versão de 5, **não há "recompensar"**: remuneração e benefícios estão na **manutenção** (p. 25).
+
+**Outros autores** (p. 27–32):
+- **Dutra** (pela natureza): **movimentação** (captação, internalização, transferências, promoções, expatriação, recolocação), **desenvolvimento** (treinamento, carreira e sucessão, avaliação de desempenho, líderes) e **valorização** (remuneração, recompensas, premiações, massa salarial).
+- **Robbins e DeCenzo** (4 funções): preenchimento de cargos, treinamento e desenvolvimento, **motivação** (inclui desenho de cargos, avaliação, benefícios e remuneração) e manutenção (segurança, saúde, comunicação).
+- **Borges e Mourão** (3 sistemas): **ingresso** (recrutamento, seleção, **socialização**), **desenvolvimento** (*coaching*, competências, desenvolvimento **político**) e **valorização**.
+- **Sobral e Peci** (3 etapas sequenciais): identificação e atração → desenvolvimento (orientação, treinamento, avaliação) → manutenção.
+- **Marras**: subsistemas mínimos de recrutamento e seleção, T&D, cargos e salários, higiene e segurança, DP, relações trabalhistas, serviços gerais e consultoria interna.
+
+> [!tip]- Lupa: 6 processos × 5 subsistemas
+> **A ideia:** a versão de 6 separa "recompensar"; a de 5 o engole na "manutenção". E a avaliação de desempenho fica em **aplicar** (6) ou **aplicação** (5), nunca em monitorar.
+> **Passo a passo:** salário e plano de saúde → recompensar (6) ou manutenção (5); higiene e segurança → manter (6) ou manutenção (5); auditoria de RH → monitoração (5).
+> **Erro clássico:** pôr a avaliação de desempenho em "monitorar pessoas". Monitorar é **banco de dados e sistema de informação**.
+
+> [!warning]- Pendência
+> Os quadros das p. 22, 24, 26 e 28–31 são imagem; conferir no PDF.
+
+> [!info]- Ponte
+> - [[#Competência e gestão por competências]]: a gestão de competências entra em "desenvolver pessoas".
+> - [[#Desempenho, gestão e avaliação do desempenho]]: a avaliação entra em "aplicar pessoas".
+> - [[#Socialização e mudança cultural]]: a socialização entra no ingresso de Borges e Mourão.
+> - [[#Desenho de cargos e formas de estimular a motivação]]: o desenho de cargos entra em "aplicar pessoas".
+
+### Responsabilidade de linha × função de staff
+- [ ] status [dom:: 0] [peso:: 2]
+
+**O princípio** (Chiavenato, PDF p. 33): "gerir pessoas é uma responsabilidade de **linha** e uma função de **staff**".
+
+| | Linha | Staff |
+| --- | --- | --- |
+| Atividade | **fim** | **meio**, assessoria |
+| Autoridade | **hierárquica**, comando direto | de **assessoria** (de conhecimento), consultiva |
+| Na GP | o **gestor de linha** (chefe imediato) decide sobre seus subordinados | o órgão de GP assessora, dá políticas e procedimentos e **uniformiza** |
+
+**A tendência é a descentralização** (p. 34–35): antes o gerente de RH decidia quem contratar, demitir ou promover; hoje o gestor de linha decide, e o RH vira **consultoria interna**. Exemplo do PDF: o chefe do marketing pede o funcionário, o RH recruta e faz a triagem, e o chefe escolhe o contratado. A GP ajuda o gestor de linha no seu PODC (p. 35).
+
+> [!tip]- Lupa: quem decide e quem ajuda
+> **A ideia:** a decisão sobre a pessoa é sempre do chefe dela; o RH desenha o método e apoia.
+> **Passo a passo** (exemplo do PDF, p. 34–35): a iniciativa de contratar e a escolha final são do gestor de linha; recrutar e pré-selecionar são do staff.
+> **Erro clássico:** dizer que o órgão de RH tem autoridade **hierárquica** sobre os empregados das outras áreas. O staff só aconselha.
+
+> [!warning]- Pendência
+> O quadro de Chiavenato com as atividades do órgão de RH × gestor de linha (PDF p. 35) é imagem; conferir no PDF.
+
+> [!info]- Ponte
+> - [[#Tipos de estrutura organizacional]]: a estrutura linha-staff e a autoridade de assessoria.
+> - [[#Avaliação de desempenho: objetivos, critérios e quem avalia]]: o gestor avalia; o RH, como staff, desenha o sistema.
+
+### Objetivos, desafios e flexibilidade organizacional
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Objetivo central** (PDF p. 36): contribuir para a **eficácia organizacional**, fazendo as pessoas colaborarem para os objetivos da organização e os individuais.
+
+**Sobral e Peci, 3 objetivos** (p. 36): identificar e atrair pessoas qualificadas; adaptá-las e desenvolver seu potencial; mantê-las comprometidas e satisfeitas. A lista ampliada (p. 36–37) inclui alcançar objetivos e missão, dar competitividade, aumentar satisfação, autorrealização e qualidade de vida no trabalho, administrar a mudança, manter políticas éticas e responsabilidade social.
+
+**Werther e Davis, 4 objetivos** (p. 37):
+
+| Objetivo | Conteúdo |
+| --- | --- |
+| **Societário** | ser socialmente responsável |
+| **Organizacional** | ser prestador de serviços a toda a organização |
+| **Funcional** | manter a contribuição do RH num nível **apropriado** |
+| **Pessoal** | ajudar os empregados nas metas pessoais, para retê-los |
+
+**Desafios** (p. 39–40): papéis múltiplos, operacionais e estratégicos; gerir o **capital humano** (o valor econômico das competências). Chiavenato aponta novos papéis: administrar estratégias de RH, a infraestrutura, a contribuição dos funcionários e a transformação e mudança.
+
+**Flexibilidade de Atkinson** (p. 42):
+
+| Flexibilidade | Como |
+| --- | --- |
+| **Numérica** | variar a duração do trabalho (tempo parcial, horário flexível, horas extras) e o número de empregados (contratos a prazo, demissões) |
+| **Funcional** | variar tarefas e ampliar competências (**polivalência**) |
+| **De distanciação** | subcontratar (temporárias) e **terceirizar** o que não é central |
+| **Remuneratória** | variar a remuneração com o desempenho ou os resultados |
+
+> [!warning]- Pendência
+> O quadro de papéis "antes × agora" de Chiavenato (PDF p. 40) é imagem; conferir no PDF.
+
+### Níveis de atuação, papéis de Ulrich e políticas de RH
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Atuação da ARH por nível** (Sobral e Peci, PDF p. 43–44):
+
+| Nível | O RH faz | Responsável |
+| --- | --- | --- |
+| **Estratégico** | políticas e estratégias de RH que geram vantagem competitiva | alta cúpula |
+| **Tático** | atividades técnicas: recrutamento, seleção, T&D, avaliação, remuneração | gerentes |
+| **Operacional** | rotina: arquivos, contratos, folha | supervisores |
+
+**Ulrich, 4 papéis** (p. 44), para enfrentar globalização, crescimento, tecnologia, capital intelectual e mudança:
+
+| Papel | Foco |
+| --- | --- |
+| **Parceiro estratégico** | traduzir a estratégia em práticas de GP |
+| **Especialista administrativo** | infraestrutura e processos de RH do dia a dia, com eficácia |
+| **Agente de mudanças** | transformação, inovação e criatividade |
+| **Defensor dos funcionários** | ouvir e traduzir as necessidades dos funcionários para obter comprometimento |
+
+**Políticas de RH** (p. 47): regras, princípios e diretrizes que orientam ações e decisões e evitam atitudes indesejadas; cada organização tem as suas. Características (Chiavenato): **estabilidade**, **consistência** (aplicação igual em todos os níveis), **flexibilidade** (admite exceções), **generalidade** e **clareza e simplicidade**.
+
+**Políticas × práticas** (p. 47): políticas são **guias** para a ação; práticas são as **técnicas e procedimentos** que as implementam.
+
+> [!info]- Ponte
+> - [[#Controle por nível: estratégico, tático e operacional]]: a mesma divisão por nível.
+
+### Estratégia e planejamento estratégico de gestão de pessoas
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Estratégia de RH** (PDF p. 48–49): traduz os objetivos e estratégias da organização em objetivos de RH, alinhando as competências (CHAs) aos objetivos. Características: foco no **longo prazo**, integração com a estratégia e reconhecimento do ambiente externo e do mercado de trabalho. A estratégia de RH depende de a organização ser **conservadora e defensiva** ou **prospectiva e ofensiva**.
+
+**Albuquerque: controle × comprometimento** (p. 52–53):
+
+| | Estratégia de **controle** | Estratégia de **comprometimento** |
+| --- | --- | --- |
+| Pessoas | números, custo, mão de obra a mandar e controlar | **parceiros** em que se investe |
+| Recompensa | salário **fixo**, pelo **cargo** e pela **antiguidade**, decisões **centralizadas** | salário **variável**, pelo **indivíduo** e pelo **desempenho**, decisões **descentralizadas** |
+
+A tendência é o comprometimento (resultados, gestão participativa, flexibilidade) (p. 53).
+
+**Planejamento estratégico de GP** (p. 54–55): decisões convergentes sobre os talentos e competências necessários, definidos **com antecedência**, considerando o contexto interno e o externo.
+
+| Relação com o plano da organização | Quem decide |
+| --- | --- |
+| **Adaptativo**: o RH é feito **depois**, a partir do plano da organização | gerentes de **linha**; o RH participa pouco |
+| **Autônomo e isolado**: foco no próprio RH | o **RH** formula e apresenta à linha |
+| **Integrado**: síntese dos dois planos | linha e RH em **parceria** |
+
+**5 modelos de planejamento** (Chiavenato, p. 57–59):
+- **Procura estimada** do produto: quantitativo; a necessidade de pessoal depende da demanda; nível operacional; ignora imprevistos.
+- **Segmentos de cargos**: escolher um fator estratégico, levantar seus níveis históricos e futuros, os da força de trabalho, e projetar. Exemplo do PDF: 1.000 vendas com 10 vendedores e 1.200 com 12 levam a 14 vendedores para 1.400 vendas.
+- **Substituição de postos-chave**: "mapas de substituição" com a promovabilidade de cada um (pronto para promoção, requer experiência, já tem substituto).
+- **Fluxo de pessoal**: entradas, saídas, promoções e transferências; previsão de **curto prazo**; vegetativo e conservador, para organizações estáveis.
+- **Planejamento operacional integrado**: o mais amplo (produção, tecnologia, mercado e carreiras), mas ainda **quantitativo**.
+
+> [!tip]- Lupa: adaptativo × autônomo × integrado
+> **A ideia:** pergunte quem segura a caneta: a linha (adaptativo), o RH sozinho (autônomo) ou os dois juntos (integrado).
+> **Passo a passo:** a diretoria fecha o plano de expansão e só depois o RH calcula quantos contratar → adaptativo; o RH lança sozinho um programa de *trainees* e o vende às áreas → autônomo; RH e diretores definem juntos as práticas prioritárias → integrado — exemplo ilustrativo (sem lastro).
+> **Erro clássico:** achar que no adaptativo quem decide é o RH. Lá o RH participa **pouco**; decidem os gerentes de linha.
+
+> [!warning]- Pendência
+> Os quadros das estratégias conservadora × prospectiva (PDF p. 49–51), parte do quadro de Albuquerque (p. 52) e o de planejamento (p. 56) são imagem; conferir no PDF.
+
+> [!info]- Ponte
+> - [[#Vantagens, etapas e níveis do planejamento]]: o planejamento organizacional que o de RH acompanha.
+
+### Equilíbrio organizacional
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A teoria** (reciprocidade organizacional, PDF p. 60): a organização recebe **contribuições** dos participantes e, em troca, oferece **incentivos**; o sucesso depende dessa troca.
+
+**Conceitos** (p. 60):
+- **incentivos** (alicientes) são os "pagamentos" da organização: salário, prêmio, elogio, promoção;
+- a **utilidade** de cada incentivo é **subjetiva** e varia de pessoa para pessoa;
+- **contribuições** são os "pagamentos" do participante: trabalho, esforço, assiduidade, lealdade;
+- a **utilidade das contribuições** é quanto elas ajudam a organização a atingir os objetivos.
+
+**Postulados** (Chiavenato, p. 61):
+- o participante **só fica** enquanto os incentivos forem **iguais ou maiores** que as contribuições exigidas;
+- as contribuições são a **fonte** dos incentivos;
+- a organização só sobrevive enquanto as contribuições bastarem para pagar incentivos que induzam mais contribuições.
+
+**Participantes** (p. 61): funcionários, investidores, fornecedores e clientes, cada um numa troca própria.
+
+> [!warning]- Pendência
+> O quadro de incentivos × contribuições de cada participante (PDF p. 62–63) é imagem; conferir no PDF.
+
+### Gestão de pessoas no setor público
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Ponto de partida** (PDF p. 64): toda prática de RH público segue a **lei**, que o PDF descreve como protecionista e inibidora do espírito empreendedor.
+
+**Dificuldades** (p. 64–65): rigidez legal; estabilidade aplicada indistintamente; **Regime Jurídico Único** uniformizando a administração direta e a indireta; contratação só por concurso, sem regularidade nem avaliação da necessidade de quadros; remuneração **desvinculada do desempenho** e pequena amplitude entre o menor e o maior salário da carreira, o que deixa o gestor sem instrumentos para motivar. Bresser Pereira: a falta de política de remuneração e de estrutura de cargos e a rigidez de contratar e demitir inibem uma administração gerencial.
+
+**Instrumentos de gestão estratégica** (Schikmann, p. 65): planejamento de RH, gestão por competências, capacitação continuada com base em competências e avaliação de desempenho fundada em competências.
+
+**Tendências** (p. 65–66): fortalecer a avaliação de desempenho e ligá-la a gratificações; corrigir distorções (reduzir o salário inicial para aumentar a amplitude); capacitação continuada; participação nas decisões; atribuições amplas e carreiras flexíveis; terceirizar atividades-meio; concursos periódicos com menos cadastro reserva; avaliação do perfil comportamental dos aprovados.
+
+> [!info]- Ponte
+> - [[#Gestão por competências no setor público (Decreto 9.991/2019)]]: a capacitação por competências na administração federal.
+
+### Pessoal terceirizado e auditoria de RH
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Terceirização** (PDF p. 67–69): transferir **atividades-meio** a fornecedores especializados para a organização se concentrar na atividade-fim. Busca competitividade, qualidade e redução de custo. O terceirizado é vinculado à **empresa prestadora**, não à tomadora. A discriminação desmotiva e anula a redução de custo pretendida. A gestão do terceirizado cabe às **duas** empresas, contratante e contratada. Práticas da contratante: participação nas ideias, avaliação periódica, reconhecimento, treinamento e não discriminação.
+
+**Auditoria de RH** (p. 70–72): revisão sistemática e formal que mede custos e benefícios do programa de GP e compara com o passado, com outras organizações e com os objetivos (Chiavenato).
+- **Objetivos**: justificar a existência e o orçamento da GP; melhorá-la continuamente; dar *feedback* a executivos e funcionários; contribuir para os *stakeholders*.
+- **Padrões**: quantidade, qualidade, tempo e custo. **Indicadores**: proporção do staff de GP, lucro por funcionário, custo de GP e de benefícios por funcionário, % treinado, resultados e custo de T&D, tempo para preencher vagas.
+- **Fontes**: os próprios 6 processos; o ideal é auditar **todos**, com apoio da alta cúpula.
+- **Benefícios**: examinar o sistema, reforçar que todo gerente é gestor de pessoas, posicionar a GP como consultora e parceira, estimular a mudança e apoiar a qualidade total.
+
+> [!info]- Ponte
+> - [[#Tipos de indicadores]]: os indicadores usados na auditoria.
+
 ## - Gestão por competência. 
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -1638,6 +2089,487 @@ A gestão do desempenho mantém e melhora o desempenho e estimula o desenvolvime
 
 ## - Grupos e equipes de trabalho
 - [ ] status [dom:: 2] [peso:: 2]
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/13. Trabalho em Equipe. Grupos.pdf` (doutrina citada lá: Chiavenato, Robbins, Moscovici, Bion, Kotler, Tuckman, Bass e Ryterband, Schutz, Hampton, Pichon-Rivière, Maximiano, Wagner III e Hollenbeck, Margerison e McCann, Katzenbach e Smith, Clocke e Goldsmith, Schermerhorn). Redação própria; a página do PDF vai em cada ###.
+
+### Conceito e tipos de grupos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Grupo** (PDF p. 5–6): duas ou mais pessoas **interdependentes e interativas** que trocam informações para alcançar objetivos **particulares** (individuais). Pode haver objetivo comum, mas em regra cada um busca o seu.
+
+**Formais × informais** (p. 6–8):
+
+| Tipo | Subtipos |
+| --- | --- |
+| **Formal** (definido pela estrutura) | **de comando**: chefe e subordinados diretos, no organograma (o juiz e seus assessores) · **de tarefa**: formado para uma tarefa, pode **romper** a hierarquia e reunir áreas diferentes (a comissão de sindicância) |
+| **Informal** (surge espontaneamente) | **de interesse** (objetivo comum: reivindicar salário atrasado) · **de amizade** (características comuns; extrapola a organização) · **primários** (pequenos, lealdade: família, amigos) · **coalizões** (alianças deliberadas para um propósito, sem estrutura formal) |
+
+⚠️ <mark style="background:#fff88f">Todo grupo de comando é de tarefa, mas nem todo grupo de tarefa é de comando</mark> (p. 7).
+
+**Outras classificações** (p. 9–11):
+- **Temporários × permanentes**: com ou sem prazo de término.
+- **Verticais × horizontais**: com ou sem níveis hierárquicos diferentes dentro do grupo; o horizontal reúne o mesmo nível de áreas diferentes.
+- **Bion**: todo grupo é ao mesmo tempo **de trabalho** (refinado: aberto ao aprendizado e à mudança, foco na tarefa) e **primitivo** (rejeita o aprendizado, é **impermeável** à experiência, resiste à mudança).
+- **Grupos de referência**: atraem quem quer entrar e retêm quem está. Kotler os cruza por influência e associação: **afinidade** (positiva e associado; primários e secundários), **negação** (negativa e associado), **aspiração** (positiva e não associado: celebridades) e **prevenção** (negativa e não associado).
+
+> [!info]- Ponte
+> - [[#Formalização, organograma e organização formal × informal]]: os grupos informais compõem a organização informal.
+
+### Estágios de desenvolvimento dos grupos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Tuckman, 5 estágios** (PDF p. 14–16):
+
+| Estágio | Marca | Termina quando |
+| --- | --- | --- |
+| 1 **Formação** | incerteza sobre propósito, estrutura e liderança | as pessoas se veem como parte do grupo |
+| 2 **Tormenta** (conflito) | conflito sobre o controle do grupo e a **liderança** | há um líder claro |
+| 3 **Normatização** | coesão, camaradagem, identidade coletiva | as expectativas comuns de comportamento se solidificam |
+| 4 **Desempenho** | grupo funcional, foco na tarefa | é o último estágio dos grupos **permanentes** |
+| 5 **Interrupção** (dissolução) | foco em concluir; emoções conflitantes | só nos grupos **temporários** |
+
+Ressalvas (p. 16): os estágios podem se sobrepor, regredir ou ser pulados, e o desempenho não é sempre o mais desejável; às vezes muito conflito rende mais.
+
+**Bass e Ryterband, 4 fases** (p. 16–17): **aceitação mútua** → **comunicação e tomada de decisões** → **motivação e produtividade** (de competitivo a cooperativo) → **controle e organização** (filiação valorizada, normas próprias, autocrítica, punição de quem descumpre).
+
+**Equilíbrio pontuado** (grupos temporários, p. 17–18): primeira reunião define a direção → **primeira inércia** → **transição exatamente na metade** do prazo, seja ele de 10 dias ou de 1 ano → mudanças importantes → segunda inércia → última reunião, com atividade intensa.
+
+> [!tip]- Lupa: Tuckman × Bass e Ryterband
+> **A ideia:** Tuckman descreve o grupo brigando (tormenta) antes de se acertar; Bass e Ryterband descrevem o grupo se comunicando cada vez mais, sem fase de briga.
+> **Passo a passo** (FCC, CNMP 2014, comentário do PDF p. 20): "os membros trabalham juntos, são flexíveis, fazem autocríticas e correções" é **controle e organização**, a última fase de Bass e Ryterband.
+> **Erro clássico:** pôr a interrupção nos grupos permanentes, ou dizer que a tormenta acaba com a definição das normas. Ela acaba com a **liderança** definida; as normas são da fase seguinte.
+
+### Estrutura dos grupos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Variáveis de Chiavenato** (PDF p. 21–25): liderança formal, papéis, desempenho de papel, normas, status, tamanho, composição e coesão.
+
+- **Papel** (Robbins): conjunto de comportamentos esperados de quem ocupa uma posição; a organização é um "sistema de papéis".
+- **Desempenho de papel**: **identidade** (atitudes coerentes com o papel), **percepção** (como **eu** acho que devo agir), **expectativa** (como **os outros** esperam que eu aja; o **contrato psicológico** é o acordo tácito dessas expectativas) e **conflito de papéis** (um papel atrapalha outro da mesma pessoa).
+- **Normas**: padrões aceitáveis compartilhados; dão previsibilidade e coesão. Tipos: de **aparência**, de **desempenho**, de **organização social** e de **alocação de recursos**.
+- **Status**: posição social; quanto mais difícil entrar, maior o status.
+- **Tamanho**: grupos pequenos executam melhor as tarefas; grupos grandes (cerca de 12 ou mais) resolvem melhor problemas e levantam fatos. **Folga social**: o indivíduo se esforça menos no grupo do que sozinho (sinergia negativa). Previne-se com metas de grupo, competição entre grupos, avaliação pelos pares, membros motivados e recompensa grupal baseada em parte na contribuição individual.
+- **Composição**: grupos **heterogêneos** são mais eficazes; o conflito bem administrado estimula a criatividade.
+- **Coesão**: grau de atração e vontade de continuar juntos; mais coesão, mais produtividade. Aumenta com grupo menor, mais tempo junto, acordo nos objetivos, status maior, entrada difícil, isolamento físico, recompensa grupal e disputa com outros grupos.
+
+**Robbins, 5 variáveis** (p. 26–27): papéis (já incluindo o desempenho de papel), normas (com **conformidade** às normas dos **grupos de referência** e **desvios** de comportamento: produção, propriedade, política, agressão pessoal), status (vem do poder, da contribuição às metas e das características individuais), tamanho e coesão.
+
+**Papéis informais** (p. 29): contribuinte, colaborador, comunicador, desafiador.
+
+**Elementos básicos** (p. 29–30): para **Hampton**, interação, atividade e sentimento; para **Pichon-Rivière**, vínculo e tarefa.
+
+> [!tip]- Lupa: coesão sozinha não basta
+> **A ideia:** a coesão amplifica o que o grupo combinou. Com normas de desempenho altas, rende muito; com normas baixas, o grupo coeso trava a produção.
+> **Passo a passo:** pelo gabarito comentado no PDF (p. 26), "normas de desempenho baixas e coesão alta → produtividade **baixa**".
+> **Erro clássico:** afirmar que todo grupo coeso é produtivo.
+
+> [!warning]- Pendência
+> O quadro dos fatores que aumentam ou reduzem a coesão (PDF p. 25), a matriz coesão × normas de desempenho (p. 25–26) e o quadro de desvios de Robbins (p. 26) são imagem; conferir no PDF.
+
+### Funcionamento, disfunções e decisão em grupo
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Schutz, 3 necessidades** (PDF p. 31–33), nesta ordem:
+
+| Necessidade | Formas |
+| --- | --- |
+| **Inclusão** (pertencer) | subsocial (retraído), social (bem sozinho ou em grupo), supersocial (precisa de atenção) |
+| **Controle** (poder, quem lidera) | abdicrata (foge da responsabilidade), democrata (dá e recebe ordens), autocrata (domina) |
+| **Afeição** (vínculo) | subpessoal (distante), pessoal (equilibrado), superpessoal (busca aprovação, possessivo) |
+
+**Disfunções** (p. 33–34):
+- **Paradoxo de Abilene**: por falha de comunicação, todos fazem o que ninguém quer, achando que os outros querem; desfaz-se quando alguém questiona.
+- **Pretorianismo**: o grupo se acha melhor que os chefes e se rebela.
+- **Conformidade social**: concordar porque outro já concordou.
+
+**Condições organizacionais que facilitam** (p. 35): estratégia, estrutura de autoridade, regulamentações, alocação de recursos, seleção, avaliação e recompensa, cultura e condições físicas.
+
+**Decisão em grupo** (Robbins e Chiavenato, p. 35–37):
+
+| Pontos fortes | Pontos fracos |
+| --- | --- |
+| informação mais completa | consome mais **tempo** |
+| mais pontos de vista | **pressão** por conformidade |
+| mais **aceitação** da solução | discussão dominada por poucos |
+| decisões de melhor qualidade | **responsabilidade diluída** |
+
+Em **precisão, criatividade e aceitação**, o grupo é mais eficaz; em **rapidez** e **eficiência** (horas gastas), o indivíduo ganha. Wagner III e Hollenbeck: o grupo eficaz atende a produção, satisfação dos membros e capacidade de continuar cooperando.
+
+**Técnicas** (p. 37–39):
+- **Brainstorming**: gera o máximo de ideias sem crítica (estruturado, por vez, ou não estruturado) e depois as seleciona.
+- **Brainwriting**: a versão **escrita** e **anônima**, para quem tem medo de crítica.
+- **Grupo nominal**: especialistas **reunidos**; cada um escreve, apresenta, discute e vota anonimamente; vence a maior nota.
+- **Delphi**: especialistas **não se reúnem**; questionários em rodadas, respostas compiladas anonimamente, até o consenso; evita a influência dos "referências", mas é **lento**.
+
+> [!tip]- Lupa: grupo nominal × Delphi
+> **A ideia:** os dois protegem a opinião individual; a diferença é a sala.
+> **Passo a passo:** no nominal, as pessoas estão **juntas**, escrevem sozinhas e votam em segredo; no Delphi, ninguém se encontra, e as ideias circulam por questionário (o PDF, p. 39, traz questão cujo gabarito é Delphi).
+> **Erro clássico:** dizer que no Delphi os especialistas debatem presencialmente.
+
+> [!info]- Ponte
+> - [[#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]]: o brainstorming como técnica de melhoria de processos.
+> - [[#Barreiras à comunicação]]: o Abilene nasce de falha de comunicação.
+
+### Equipes de trabalho e grupo × equipe
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Equipe** (PDF p. 40–41): duas ou mais pessoas com habilidades **complementares** que trabalham para um objetivo **comum**, com responsabilidade **mútua**. A coordenação gera **sinergia positiva**: o todo é maior que a soma das partes. No grupo, a sinergia é neutra ou negativa: o grupo **soma**, a equipe **multiplica**.
+
+Chiavenato: a equipe é "um grupo supermelhorado". Moscovici: o grupo vira equipe quando passa a cuidar da própria forma de operar. Logo, <mark style="background:#fff88f">toda equipe é grupo, mas nem todo grupo é equipe</mark> (p. 41).
+
+**Grupo × equipe** (comentários do PDF, p. 42–44):
+
+| | Grupo | Equipe |
+| --- | --- | --- |
+| Objetivo | individual | comum |
+| Responsabilidade | individual | mútua |
+| Habilidades | variadas | complementares |
+| Sinergia | neutra ou negativa | positiva |
+| Liderança | um líder | compartilhada |
+| Trabalho | discute, decide e **delega** | discute, decide e **faz junto** |
+
+Os membros da equipe não abandonam a individualidade: contribuem com ela (p. 43).
+
+⚠️ Nem sempre a equipe é a melhor solução: consome mais tempo e energia, e só vale quando o benefício supera o custo (p. 42). Algumas bancas tratam grupo e equipe como sinônimos (p. 42).
+
+> [!warning]- Pendência
+> A tabela de diferenças grupo × equipe (PDF p. 43) é imagem; o quadro acima vem dos comentários das questões.
+
+### Papéis, estágios e tipos de equipes
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Margerison e McCann, 9 fatores** (a "roda", PDF p. 47–48):
+
+| Fator | Membro |
+| --- | --- |
+| Assessoria | **assessor/reportador**: dá e recebe informação |
+| Inovação | **inovador/criador**: novas ideias |
+| Promoção | **promotor/explorador**: "vende" as ideias e obtém recursos |
+| Desenvolvimento | **desenvolvedor**: testa a aplicabilidade e ouve os clientes |
+| Organização | **organizador/impulsionador**: "faz acontecer" |
+| Produção | **produtor/concluidor**: entrega o resultado |
+| Inspeção | **inspetor/controlador**: detalhe, prevenção de erro |
+| Manutenção | **mantenedor**: defende padrões e processos |
+| Ligação | **interligador**: integra e faz o grupo ser equipe |
+
+Robbins acrescenta o **conselheiro/relator**, que não impõe opinião e estimula a buscar mais informação antes de decidir (p. 48).
+
+**Estágios** (p. 50–51):
+- **Chiavenato**: experimentação inicial ("ninguém escuta ninguém") → experimentação e aprendizado → consolidação → maturidade e flexibilização (liderança compartilhada).
+- **Katzenbach e Smith**: **pseudoequipe** (sem preocupação com o todo) → **grupo de trabalho** (troca informação, objetivos individuais) → **equipe potencial** (quer o coletivo, ainda sem compromisso com o resultado) → **equipe real** (habilidades complementares, responsabilidade pelo resultado) → **alto desempenho** (supera as metas).
+
+**Tipos** (p. 53–54):
+- **Robbins**: **resolução de problemas** (5 a 12 do mesmo departamento; só **sugerem**), **autogerenciadas** (10 a 15; assumem funções do antigo chefe), **multifuncionais** (mesmo nível, departamentos diferentes) e **virtuais**.
+- **Chiavenato**: troca a resolução de problemas pela **força-tarefa** (temporária, desfaz-se ao concluir; diversidade indicada).
+- **Outros**: funcionais, de risco, verdadeiras, por fluxo (células), temporárias, de projetos e de processos.
+
+> [!tip]- Lupa: resolução de problemas × autogerenciada
+> **A ideia:** a primeira **propõe**, a segunda **decide e executa**.
+> **Passo a passo:** um círculo semanal de 8 servidores de um setor que sugere melhorias à chefia é de resolução de problemas; uma equipe que planeja, distribui o trabalho e avalia os próprios membros sem chefe é autogerenciada — exemplo ilustrativo (sem lastro).
+> **Erro clássico:** dar à equipe de resolução de problemas autonomia para implementar.
+
+> [!warning]- Pendência
+> A figura da roda de Margerison e McCann (PDF p. 49) é imagem; conferir no PDF.
+
+### Equipes eficazes e de alto desempenho
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Equipes bem-sucedidas** (PDF p. 54): objetivos compartilhados, decisão por consenso, comunicação aberta, liderança compartilhada, clima de confiança, valorização da diversidade e resolução positiva dos conflitos.
+
+**Clocke e Goldsmith, 10 habilidades** (p. 56): autogestão, comunicação, liderança (compartilhada), responsabilidade (cada um responde pelo trabalho dos demais), apoio à diversidade, retroação e avaliação, planejamento estratégico, reuniões bem-sucedidas, resolução de conflitos e **desfrutar** o trabalho.
+
+**Robbins, fatores da equipe eficaz** (p. 58–59):
+
+| Fator | Variáveis |
+| --- | --- |
+| **Contexto** | recursos adequados, liderança e estrutura, clima de confiança, avaliação e recompensas |
+| **Composição** | capacidades, personalidade, alocação de papéis, diversidade, tamanho (em geral **menos de 10**), flexibilidade e preferência pelo trabalho em equipe |
+| **Processo** | propósito comum, metas específicas, eficácia, conflito em nível controlado, menos folga social |
+| **Projeto do trabalho** | autonomia, variedade de habilidades, identidade e significância da tarefa |
+
+⚠️ Em uma obra Robbins não traz o projeto do trabalho; a banca pode cobrar só **3 fatores** (p. 59).
+
+**Alto desempenho** (Chiavenato, Schermerhorn, p. 62): alta participação e respostas rápidas e inovadoras. Atributos: participação, responsabilidade, clareza, interação, flexibilidade, focalização, criatividade e rapidez.
+
+> [!tip]- Lupa: em qual fator de Robbins cai
+> **A ideia:** contexto é o que vem **de fora** da equipe; composição é **quem** está nela; processo é **como** ela trabalha.
+> **Passo a passo** (comentário do PDF, p. 59): recursos adequados = contexto; diversidade e alocação de papéis = composição; propósito comum e metas específicas = processo.
+> **Erro clássico:** pôr a avaliação de desempenho e as recompensas em "processo"; elas são do **contexto**.
+
+> [!info]- Ponte
+> - [[#Desenho de cargos e formas de estimular a motivação]]: variedade, identidade e significância da tarefa no projeto do trabalho.
+
+### Atitudes para o relacionamento interpessoal
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Empatia** (PDF p. 64–65): compreender o que o outro sente, colocando-se no lugar dele. Ligada ao altruísmo, aumenta a eficácia interpessoal e reduz conflitos. **Não** é **simpatia** (ser agradável, por afinidade). O resultado da empatia é a **compreensão mútua**, que exige comunicação eficaz.
+
+**Comportamento defensivo × receptivo** (p. 65–66): o **defensivo** surge diante de um perigo real ou imaginário, com ansiedade, desconfiança e postura fechada; é **barreira** à comunicação e gera conflito. O **receptivo** é aberto a ideias, sem pré-julgamento, e reduz as defesas do outro.
+
+**Proatividade** (p. 67–68): antever problemas e oportunidades e antecipar soluções; foco no que pode mudar. **Não** é só **iniciativa** (propor antes dos outros); busca inovar e superar as metas.
+
+> [!info]- Ponte
+> - [[#Barreiras à comunicação]]: o comportamento defensivo como barreira.
+
+## - Gestão de conflitos
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/17. Gestão de Conflitos.pdf` (doutrina citada lá: Thomas, Robbins, Pruitt e Rubin, Chiavenato, Maximiano, Schermerhorn, Burbridge e Burbridge, Blake e Mouton). Redação própria; a página do PDF vai em cada ###.
+
+### Conceito e visões do conflito
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Conflito** (PDF p. 4–5): **processo** que começa quando uma parte **percebe** que a outra a afeta, ou pode afetar, negativamente em algo importante (Robbins); nasce de uma oposição real ou potencial de interesses. Para Chiavenato, é inerente à vida e o oposto da cooperação. O resultado pode ser **funcional** ou **disfuncional**, conforme a administração.
+
+**As 3 visões** (p. 6–7):
+
+| Visão | Diz que o conflito | O gestor deve |
+| --- | --- | --- |
+| **Tradicional** (décadas de 1930 e 1940) | é **sempre ruim**: disfunção de comunicação e desconfiança | evitá-lo |
+| **Interacionista** | é necessário: o grupo sem conflito fica apático | **encorajar** um nível mínimo; estimular os funcionais e eliminar os disfuncionais |
+| **De resolução** (conflito administrado, relações humanas) | é **inevitável**; no longo prazo, todo conflito reduz confiança e coesão, porque o de tarefa vira pessoal | **administrá-lo**, com foco na resolução produtiva |
+
+Em suma (p. 7): a tradicional é limitada, a interacionista é incompleta e a de resolução foca resolver.
+
+### Tipos de conflito
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Funcional × disfuncional** (PDF p. 8–9): o ideal é um nível **moderado**. Conflito muito baixo acomoda; muito alto desperdiça esforço.
+
+⚠️ <mark style="background:#fff88f">"Todos os conflitos devem ser eliminados" está errado</mark> (p. 9).
+
+**Robbins: tarefa, relacionamento, processo** (p. 10–11):
+
+| Tipo | Sobre | Efeito |
+| --- | --- | --- |
+| **Tarefa** | conteúdo e metas do trabalho | baixo ou moderado pode ser funcional, só com objetivos comuns e confiança; em tarefa rotineira é disfuncional |
+| **Relacionamento** | relações interpessoais | quase sempre **disfuncional** |
+| **Processo** | **como** fazer o trabalho | em geral disfuncional; níveis baixos raramente funcionais |
+
+**Outras classificações** (p. 11–13):
+- **Chiavenato**: **interno** (dentro do indivíduo) × **externo** (entre pessoas ou grupos).
+- **Maximiano**: **substantivo** (recursos, objetivos, autoridade: dois colegas disputando o único computador novo) × **emocional** (ódio, ressentimento de conflito antigo).
+- **Intrapessoal**: aproximação-aproximação (duas opções boas), evitação-evitação (duas ruins), aproximação-evitação (uma opção com prós e contras).
+- **Interpessoal**: entre pessoas.
+- **Intraorganizacional**: **vertical** (chefe × subordinado) ou **horizontal** (mesmo nível); **intragrupal** ou **intergrupal** (o intergrupal dificulta a coordenação).
+- **Interorganizacional**: entre organizações, por exemplo duas disputando o mesmo fornecedor. Não é sinônimo de concorrência.
+
+> [!tip]- Lupa: tarefa × processo
+> **A ideia:** tarefa é **o quê** (meta, conteúdo); processo é **como** (método, divisão do trabalho).
+> **Passo a passo:** divergir sobre qual meta de arrecadação priorizar é conflito de tarefa; divergir sobre quem faz cada parte do relatório e em que ordem é conflito de processo — exemplo ilustrativo (sem lastro).
+> **Erro clássico:** chamar de "tarefa" a briga sobre a forma de executar; o PDF traz questão cujo gabarito é **processo** (p. 11).
+
+### Natureza e causas do conflito
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Natureza** (Burbridge e Burbridge, PDF p. 15): origem **comportamental** (personalidade, valores: a mais complexa), **estrutural** (normas, políticas, fluxos de informação) e **externa** (globalização, mercado).
+
+**Chiavenato, 4 condições antecedentes** (p. 15–16):
+- **ambiguidade de papel** (expectativas confusas);
+- **objetivos concorrentes** (a especialização gera **diferenciação**, com linguagens e objetivos próprios);
+- **recursos compartilhados** escassos (um ganha, o outro perde);
+- **interdependência** de atividades.
+
+**Robbins, 3 categorias** (p. 16): **comunicação** (ruído, jargão, falta e também **excesso** de informação), **estrutura** (o conflito é mais provável quanto maior o grupo, mais especializada a tarefa, mais jovens os membros e maior a rotatividade) e **variáveis pessoais** (personalidade, valores, emoções).
+
+**Outras causas** (p. 17): disputa de papéis, mal-entendidos, desconfiança, **conflitos anteriores**, diferenças no grupo, choque de personalidade, cultura e falta de clareza sobre quem tem o poder.
+
+> [!info]- Ponte
+> - [[#Diferenciação, integração e modelos mecanicista × orgânico]]: a diferenciação como fonte de conflito entre áreas.
+
+### Níveis e processo do conflito
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Níveis de gravidade** (PDF p. 19):
+
+| Nível | Também chamado | O que acontece |
+| --- | --- | --- |
+| **Percebido** | **latente** | as partes percebem objetivos diferentes e chance de interferência; ainda não sentem |
+| **Experienciado** | **velado** | sentem raiva, hostilidade, tensão, mas não manifestam |
+| **Manifestado** | **aberto** | ao menos uma parte expressa o conflito no comportamento |
+
+Robbins também descreve um **continuum** de intensidade, da ausência de conflito ao conflito **aniquilador** (p. 19).
+
+**Processo** (p. 20–21):
+- **Robbins**: I oposição potencial (as causas) → II **cognição e personalização** (o conflito é percebido) → III estratégia → IV **comportamento** (o conflito fica visível) → V consequências.
+- **Chiavenato**: condições antecedentes → percepção → comportamento de conflito → resolução → resultados.
+
+> [!warning]- Pendência
+> O continuum de intensidade de Robbins (PDF p. 19–20) é imagem; conferir no PDF.
+
+### Abordagens para administrar conflitos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Tipos de resolução** (PDF p. 21): **ganha-perde** e **perde-perde** (o conflito tende a continuar) × **ganha-ganha** (o conflito tende a ser extinto).
+
+**Chiavenato, 3 abordagens** (p. 22–24):
+
+| Abordagem | Quando atua | Técnicas |
+| --- | --- | --- |
+| **Estrutural** | **antes** (preventiva), sobre as causas: diferenciação, escassez, interdependência | reduzir a diferenciação (objetivo ou inimigo comum), interferir nos recursos, recompensar o desempenho conjunto, **reagrupar**, **separar** os grupos para reduzir a interdependência |
+| **De processo** | **depois** (reativa), no episódio, por uma das partes ou um terceiro | **desativação** (uma parte passa a cooperar e induz a outra), **reunião de confrontação** (catarse), **colaboração** (solução integrativa) |
+| **Mista** | sobre a estrutura e o episódio | **regras** para resolver conflitos; **papéis integradores** (terceiras partes **permanentes**, ao contrário do consultor, que é temporário) |
+
+> [!tip]- Lupa: em qual abordagem cai
+> **A ideia:** a estrutural mexe no **cenário**; a de processo mexe na **briga** em curso; a mista cria uma **regra ou um papel** permanente para as brigas futuras.
+> **Passo a passo:** aumentar o orçamento para acabar a disputa por verba é estrutural; chamar as partes para pôr tudo na mesa é de processo; criar uma comissão permanente de mediação é mista — exemplo ilustrativo (sem lastro).
+> **Erro clássico:** pôr a desativação ou a colaboração na abordagem estrutural; o PDF traz questão em que isso era a assertiva errada (p. 24).
+
+### Estilos e técnicas de administração de conflitos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Os 5 estilos** (Chiavenato; "estratégias" em Robbins), pelo cruzamento de **assertividade** (satisfazer o próprio interesse) e **cooperação** (satisfazer o do outro) (PDF p. 25–27):
+
+| Estilo | Assertivo | Cooperativo | Resultado e uso |
+| --- | --- | --- | --- |
+| **Evitação** (fuga, abstenção) | não | não | **perde-perde**; o conflito volta. Para problema trivial, sem chance de ganhar, para ganhar tempo ou quando o desacordo é perigoso |
+| **Acomodação** (suavização) | não | sim | cede para manter a harmonia; pode ignorar a essência do conflito |
+| **Competição** (dominação, comando autoritário) | sim | não | **ganha-perde**; urgência, quem tem poder impõe |
+| **Colaboração** (solução de problemas) | sim | sim | **ganha-ganha**; o **mais eficaz**; quando os dois lados são importantes e é preciso consenso |
+| **Compromisso** (concessão, transigência) | meio | meio | cada um cede algo; poder igual ou solução temporária. O PDF o classifica como ganha-perde: ninguém fica totalmente satisfeito |
+
+**Técnicas de Robbins** (p. 29–30):
+- **De resolução**: resolução de problemas (encontro e discussão aberta), **metas superordenadas** (só alcançáveis em cooperação), expansão de recursos, não enfrentamento, suavização, concessão, comando autoritário, alteração de variáveis humanas e estruturais.
+- **De estímulo**: comunicação ambígua ou ameaçadora, inclusão de **estranhos**, reestruturação e o **advogado do diabo**.
+
+**Blake e Mouton** (p. 31): **retirada** (deixar o tempo resolver), **facilitação** (apaziguar, "panos quentes"), **repressão** (força, ganha-perde), **conciliação** (regras prévias; cada um cede e ganha algo) e **confrontação** (colaboração direta e aberta).
+
+**Eficácia da solução** (p. 31–32): se impediu novos conflitos e, se surgiram, qual o caráter deles.
+
+> [!tip]- Lupa: confrontação não é estilo
+> **A ideia:** os 5 **estilos** são evitação, acomodação, competição, colaboração e compromisso; confrontação é **técnica** de Blake e Mouton (e a "reunião de confrontação" é técnica da abordagem de processo).
+> **Passo a passo:** pelo gabarito comentado (p. 28), a alternativa "estilo de confrontação: erradicar o conflito com advertências e demissões" era a errada.
+> **Erro clássico:** chamar o compromisso de ganha-ganha. Ganha-ganha é a **colaboração**.
+
+> [!warning]- Pendência
+> A matriz assertividade × cooperação (PDF p. 25 e 28) é imagem; conferir no PDF.
+
+> [!info]- Ponte
+> - [[#Posicionamento estratégico do negociador]]: as mesmas cinco posturas na negociação (uso do poder, fuga, amaciamento, barganha, integração).
+
+### Efeitos do conflito
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Positivos** (PDF p. 32): soluções criativas e inovação, motivação e produtividade, mais união e identidade do grupo, alerta para problemas, expressão de opiniões contrárias (previne o **pensamento grupal**, quando a coesão é tanta que ninguém discorda) e aprendizado.
+
+**Negativos** (p. 32–33): prejudica a tarefa e o bem-estar, gera frustração e hostilidade, desvia energia, reduz a produtividade, substitui a cooperação, paralisa o grupo, dificulta a mudança, enfraquece relações e desperdiça tempo.
+
+A questão central é gerir o conflito para aumentar os efeitos construtivos e reduzir os destrutivos (p. 33).
+
+## - Negociação
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/18. Negociação.pdf` (doutrina citada lá: Chiavenato, Robbins, Junqueira, Leite, Brandão et al., Thompson, Fontana, Carvalhal, modelo de Harvard). Redação própria; a página do PDF vai em cada ###.
+
+### Conceito e características da negociação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Negociação** (PDF p. 4–5): processo em que duas ou mais partes **interdependentes** trocam valores e, pela comunicação, buscam **acordo** e decisões **conjuntas** satisfatórias para todas.
+- **Chiavenato**: tomar decisões conjuntas quando as partes têm preferências diferentes.
+- **Robbins**: partes interdependentes, com algum conflito aparente, decidindo como alocar recursos **escassos**.
+- **Cavalcanti e Sauaia**: pode nascer também de **afinidades**, não só de conflitos.
+
+Na maioria das vezes, porém, decorre de conflito.
+
+**Características** (Chiavenato, p. 6): ao menos duas partes; conflito de interesses; relacionamento **voluntário**, ao menos temporário; troca ou divisão de recursos ou de assuntos intangíveis; atividade **sequencial** (proposta, avaliação, concessões e contrapropostas), não simultânea. Cada negociação é **única**.
+
+**Leite, 3 características infalíveis** (p. 7): **assimetria de informações**; **fatores intervenientes** (percepções, emoções, comunicação); **comportamento emotivo**.
+
+### Estrutura: MASA, preço de reserva e ZOPA
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Os elementos** (Brandão et al., PDF p. 8–10):
+
+| Elemento | O que é |
+| --- | --- |
+| **BATNA** = MAAN = **MASA** | a melhor alternativa **se não houver acordo** (o "plano B"); dá a referência para recusar proposta ruim |
+| **Preço de reserva** | o valor em que o negociador fica **indiferente** entre o acordo e o impasse; o limite da MASA |
+| **Preço-alvo** × **preço-limite** | o que se **deseja** × o máximo ou mínimo que se **aceita** |
+| **ZOPA** (ZAP, zona de acordo possível) | o intervalo entre os preços de reserva das duas partes, onde cabe um acordo bom para ambas |
+
+**Aspectos objetivos × subjetivos** (p. 11): objetivos são a parte lógica (MASA, reserva, alvo, parâmetros de mercado, laudos); subjetivos são as percepções e valores. O ideal é usar critérios **objetivos** junto com os subjetivos, sem negociar só pelo subjetivo.
+
+> [!tip]- Lupa: MASA, reserva e alvo no mesmo exemplo
+> **A ideia:** a MASA diz o que você tem garantido fora da mesa; tudo acima dela já é ganho.
+> **Passo a passo** (exemplo do PDF, p. 8–9): João quer R$ 100 da mãe (**alvo**); se ela negar, o pai dá R$ 50 (**MASA**, logo **reserva** de R$ 50). Recusa R$ 40, contrapropõe R$ 80 e aceita R$ 60, acima da MASA.
+> **Erro clássico:** confundir MASA (alternativa **fora** do acordo) com preço-alvo (o que se quer **no** acordo).
+
+> [!warning]- Pendência
+> A figura da ZOPA entre comprador e vendedor (PDF p. 10) é imagem; conferir no PDF.
+
+### Processo de negociação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Os 5 passos de Chiavenato** (PDF p. 11–12):
+1. **Preparação e planejamento**: natureza do conflito, envolvidos, metas, estratégia.
+2. **Definição de regras básicas**: quem, onde, restrições, o que fazer no impasse; aqui as partes **trocam as propostas iniciais**.
+3. **Esclarecimento e justificação**: explicar e documentar as exigências, informar em vez de confrontar.
+4. **Barganha e solução de problemas**: a negociação **propriamente dita**, com concessões.
+5. **Fechamento e implementação**: formalizar (contrato, acordo, aperto de mão).
+
+Os argumentos podem ser **racionais** (aspectos substantivos) ou **emocionais** (aspectos relacionais). Para haver acordo é preciso disposição real de ouvir e eliminar idiossincrasias e preconceitos (p. 12).
+
+> [!tip]- Lupa: onde está a proposta inicial
+> **A ideia:** a troca das propostas iniciais vem **cedo**, já nas regras básicas; a barganha é depois do esclarecimento.
+> **Passo a passo:** pelo gabarito comentado (p. 12), a etapa em que as partes fazem concessões para o consenso é a **barganha e solução de problemas**.
+> **Erro clássico:** pôr a troca das propostas iniciais na barganha.
+
+### Negociação distributiva × integrativa
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Dilema do negociador** (PDF p. 13): para criar valor é preciso revelar interesses, mas revelá-los pode criar desvantagem.
+
+| | **Distributiva** (barganha distributiva) | **Integrativa** (integradora) |
+| --- | --- | --- |
+| Lógica | **soma zero**: o ganho de um é a perda do outro | **ganha-ganha** |
+| Objetivo | levar o outro ao **seu** ponto-alvo | soluções em que todos ganham |
+| Outro nome | **competitiva**: ignora o relacionamento futuro; quem tem mais poder cede menos | **cooperativa** ou colaborativa: troca legítima de informação, relacionamento de longo prazo |
+| Base | **posições**; a chave do poder é ter alternativas | **interesses** e áreas de compatibilidade |
+| Exemplo do PDF (p. 13–14) | pedir R$ 200 de desconto na espada de R$ 1.000 | pagar R$ 1.000 e ganhar prioridade no escudo desejado |
+
+**Estratégias distributivas** (Thompson, p. 13–14): avaliar e melhorar a própria MASA; fixar os pontos de reserva **sem revelá-los**; pesquisar a MASA do outro; aspirar alto; fazer a primeira oferta; planejar concessões **bilaterais**; não cair no "dividir ao meio".
+
+**Integrativa, segundo Fontana** (p. 14–15): concentrar-se nas ideias, não nas pessoas; oferecer alternativas; ser objetivo; saber falar e ouvir; pôr-se no lugar do outro.
+
+⚠️ A negociação cooperativa só é possível quando há **áreas de compatibilidade**; sem elas, resta a competitiva (p. 15).
+
+### Posicionamento estratégico do negociador
+- [ ] status [dom:: 0] [peso:: 2]
+
+Carvalhal cruza o interesse na **tarefa** (resultado) com o interesse no **relacionamento** (PDF p. 17–18):
+
+| Posição | Tarefa | Relacionamento | Ideias associadas |
+| --- | --- | --- | --- |
+| **Uso do poder** | alto | baixo | dominar, competir, coagir; ganha-perde |
+| **Fuga** | baixo | baixo | ignorar, afastar-se; quem tem menos poder pode retaliar depois |
+| **Amaciamento** | baixo | alto | suavizar, adiar, protelar; coexistência pacífica |
+| **Barganha** | médio | médio | conceder, trocar, pechinchar; equilíbrio relativo de forças |
+| **Integração** | alto | alto | colaborar, solucionar; ganha-ganha, mais demorada, fortalece a confiança |
+
+> [!info]- Ponte
+> - [[#Estilos e técnicas de administração de conflitos]]: o mesmo desenho de dois eixos dos estilos de conflito (competição, evitação, acomodação, compromisso, colaboração).
+
+### Modelo Harvard e terceira parte
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Modelo Harvard** (negociação baseada em princípios, PDF p. 19): foca o núcleo da situação e critérios objetivos e tende a equilibrar as partes. Tem 4 elementos:
+- **Pessoas**: separar as pessoas do problema.
+- **Interesses**: foco em interesses, não em posições ou opiniões.
+- **Opções**: criar opções de ganho mútuo.
+- **Critérios**: objetivos, justos e aceitos por todos.
+
+**Terceira parte** (Robbins, p. 20–21), usada quando há impasse:
+
+| Papel | O que faz |
+| --- | --- |
+| **Mediador** | terceiro **neutro** que facilita a solução pela razão e persuasão e sugere alternativas; funciona melhor com conflito **moderado** |
+| **Árbitro** | tem **autoridade** para ditar o acordo; a arbitragem é voluntária ou compulsória e **sempre** resulta em solução |
+| **Conciliador** | terceiro **confiável** que estabelece comunicação **informal**, levanta fatos e persuade |
+| **Consultor** | imparcial e habilitado; **não** busca o acordo em si, e sim melhorar a relação para que as partes cheguem a ele; visão de longo prazo |
+
+> [!tip]- Lupa: mediador × árbitro × consultor
+> **A ideia:** pergunte quem decide. O árbitro decide; o mediador e o conciliador conduzem as partes à decisão; o consultor nem mira o acordo, mira a relação.
+> **Passo a passo:** pelo gabarito comentado (p. 21), "terceira parte neutra que facilita uma solução negociada usando a razão e a persuasão" é o **mediador**; as demais alternativas descreviam árbitro, conciliador e consultor.
+> **Erro clássico:** dizer que a mediação sempre termina em solução. Quem sempre resolve é a **arbitragem**.
 
 # - Bloco D:
 
@@ -2037,6 +2969,173 @@ O quadro da p. 56 é imagem; os traços acima saem do texto da p. 56 e das quest
 
 ## - Controle e avaliação
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/10. Controle. Indicadores.pdf` (doutrina citada lá: Djalma Oliveira, Chiavenato, Maximiano, Sobral e Peci, Perrow, Josir Gomes). Redação própria; a página do PDF vai em cada ###.
+
+### Conceito, objetivos e características do controle
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Controle (ou avaliação)** (PDF p. 5–6): a função administrativa que **monitora** as atividades, **compara** o resultado obtido com o planejado e **corrige** o rumo para que os objetivos sejam alcançados. Pressupõe o planejamento: sem objetivo definido antes, não há com o que comparar.
+
+- **Djalma Oliveira**: metodologia que, pela comparação com <mark style="background:#fff88f">padrões previamente estabelecidos</mark>, mede e avalia o desempenho para **realimentar** os tomadores de decisão, que corrigem ou reforçam esse desempenho.
+- **Chiavenato**: função que consiste em **medir e corrigir** o desempenho para assegurar que os objetivos e os planos sejam realizados.
+
+**Os 3 objetivos básicos** (p. 7):
+1. assegurar que os resultados e os objetivos planejados sejam alcançados;
+2. **corrigir os desvios negativos** (falhas e erros);
+3. <mark style="background:#fff88f">**reforçar os desvios positivos**</mark> (identificar as boas práticas e repeti-las ou aprimorá-las).
+
+⚠️ "O controle objetiva **exclusivamente** a correção de falhas" está **errado** (CESPE, EBSERH 2018, p. 7): ele também reforça o desempenho bom.
+
+**Características do controle eficaz** (Maximiano e Chiavenato, p. 8–9):
+
+| Característica | O que exige |
+| --- | --- |
+| **Orientação estratégica para resultados** (foco estratégico) | focar as atividades essenciais, que mais trazem resultado |
+| **Compreensão** (inteligibilidade) | linguagem simples, sem relatórios complicados nem estatística enganosa |
+| **Orientação rápida para as exceções** | identificar os desvios depressa, a partir de visão panorâmica |
+| **Flexibilidade** | julgamento individual, adaptável a novas situações |
+| **Autocontrole** | confiabilidade, participação e boa comunicação |
+| **Natureza positiva** | enfatizar desenvolvimento e melhoria; minimizar punição |
+| **Economia** | benefício maior que o custo do controle |
+| **Clareza e objetividade** | imparcial, acurado, "economia de palavras" |
+| **Aceitação** | aceito pelos controlados |
+| **Rapidez** | informação chega depressa a quem decide |
+| **Precisão** | informação precisa para a decisão |
+
+> [!info]- Ponte
+> - [[#- Processo organizacional e função administrativa]]: controle é o "C" do PODC; a Q40 da RFB 2023 (FGV) define o controle como "definir padrões, monitorar e avaliar desempenho".
+> - [[#Construção de indicadores: etapas, variáveis e mitos]]: o mito da medição absoluta repete a característica do foco estratégico.
+
+### Etapas do processo de controle
+- [ ] status [dom:: 0] [peso:: 2]
+
+**As 4 etapas** (PDF p. 10–11):
+
+| Etapa | O que acontece |
+| --- | --- |
+| **1. Definição dos objetivos** (padrões de desempenho) | fixa o resultado esperado |
+| **2. Monitoramento / medição / avaliação** | coleta informação sobre o desempenho **atual** (real) |
+| **3. Comparação** | confronta o desempenho atual com o padrão |
+| **4. Correção / realimentação / feedback** | corrige os desvios negativos e reforça os positivos |
+
+> [!tip]- Lupa: as 4 etapas
+> **A ideia:** sem padrão não há medida que signifique algo; sem comparação a medida não vira decisão; sem correção o controle é só registro.
+> **Passo a passo** (exemplo do PDF, p. 11): o concurseiro fixa a meta de 80 acertos em 100 (padrão) → faz um simulado (medição) → acerta 50 e confronta com os 80 (comparação) → aumenta as horas de estudo e as revisões (correção).
+> **Erro clássico:** alternativas com etapas inventadas ("ajuste dos instrumentos", "identificação da situação-problema") ou fora de ordem. Na AOCP (MP-BA 2013, p. 11–12), a certa era: parâmetros → medição do desempenho real → comparação → medidas corretivas, "ajustando o desempenho **ou os parâmetros**".
+
+> [!info]- Ponte
+> - [[#- Processo organizacional e função administrativa]]: o resumo do capítulo já lista as 4 etapas sob "Controlar".
+> - [[#Conceito, finalidades e componentes do indicador]]: padrão de comparação e meta são componentes do indicador.
+
+### Controle por nível: estratégico, tático e operacional
+- [ ] status [dom:: 0] [peso:: 2]
+
+Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p. 12–17):
+
+| | **Estratégico** (organizacional, institucional) | **Tático** | **Operacional** |
+| --- | --- | --- | --- |
+| Liga-se a | planejamento estratégico | planejamento tático | planejamento operacional |
+| Avalia | a organização **como um todo**, com informação interna e externa (forte orientação **externa**) | **unidades** (departamentos, áreas, divisões); a "articulação interna" | **tarefas e atividades** específicas; eficiência e consumo de recursos |
+| Conteúdo | genérico e sintético | menos genérico, mais detalhado | o mais detalhado e analítico |
+| Prazo | longo | médio | curto |
+| Exemplos | balanço contábil, relatórios financeiros, satisfação dos usuários, retorno sobre o investimento | controle orçamentário, contabilidade de custos | inventário de estoque, controle de qualidade, *just-in-time* |
+
+⚠️ **Controle orçamentário** (p. 15): <mark style="background:rgba(255,0,0,0.25)">**Chiavenato** o põe no controle **tático**</mark> (embora diga que orçamento é planejamento operacional); **Sobral e Peci**, no **operacional**. Aceite os dois conforme o contexto. O CESPE (TCE-PA 2016) deu como certo o orçamentário "nos níveis intermediários" como tático.
+
+> [!tip]- Lupa: qual nível é esse?
+> **A ideia:** pergunte **o que está sendo avaliado**. Organização inteira ou missão → estratégico; uma área → tático; uma tarefa ou processo de uma pessoa ou grupo → operacional.
+> **Passo a passo** (FGV, CM Salvador 2017, p. 16–17): "No nível tático, o foco do controle está..." → certa: **desempenho de unidades ou áreas**. As outras alternativas eram os outros níveis: capacidade de inovação, grau de realização da missão e desempenho financeiro global (estratégico); atividades e processos atribuídos a pessoas ou grupos (operacional).
+> **Erro clássico:** atribuir ao tático o que é "institucional" ou "a empresa em sua totalidade" (AOCP, FUNPAPA 2018, p. 17–18: assertiva errada).
+
+> [!info]- Ponte
+> - [[#Vantagens, etapas e níveis do planejamento]]: os três níveis do planejamento que o controle espelha.
+> - [[#Tipos de indicadores]]: indicadores estratégicos, táticos e operacionais seguem a mesma divisão.
+
+### Controle por momento: preventivo, simultâneo e posterior
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Quanto ao momento** (PDF p. 18–19):
+
+| Tipo | Sinônimos | Quando | Foco | Postura |
+| --- | --- | --- | --- | --- |
+| **Preventivo** | preliminar, pré-ação, avaliação diagnóstica, *ex ante*, pré-controle | **antes** da atividade | <mark style="background:#fff88f">**insumos**</mark> (recursos, máquinas, matéria-prima) | proativo: evita o problema |
+| **Simultâneo** | concorrente, monitoramento, *in itinere* | **durante** a execução | <mark style="background:#fff88f">**processo**</mark> | reativo: detecta e corrige o desvio enquanto ocorre |
+| **Posterior** | pós-ação, avaliação somativa, feedback, por retroação, *ex post* | **depois** de encerrada | <mark style="background:#fff88f">**resultado**</mark> | busca as causas para que o erro não se repita no futuro |
+
+⚠️ O posterior **não corrige o desempenho atual** (a atividade já acabou): identifica as causas para corrigir as ações **futuras** (AOCP, EBSERH 2015, p. 20).
+
+> [!tip]- Lupa: entrada, processo, saída
+> **A ideia:** cada momento vigia um pedaço do sistema. Antes de começar só há insumo para inspecionar; durante, só o processo; depois, só o resultado.
+> **Passo a passo** (CCV-UFC 2017, p. 19): "O controle simultâneo está relacionado com os processos" → certa. "O feedback antecipa os problemas" → errada (quem antecipa é o preventivo). "O feedback corrige os problemas conforme ocorrem" → errada (é o simultâneo).
+> **Erro clássico:** a banca troca "feedback" (posterior) por "corrige enquanto acontece" (simultâneo), ou liga o preventivo às saídas.
+
+> [!info]- Ponte
+> - [[#Teoria dos Sistemas]]: entrada, processo, saída e retroalimentação, os mesmos elos que cada momento vigia.
+> - [[#Tipos de indicadores]]: indicador lag olha o resultado passado, como o controle posterior; o lead direciona o resultado futuro.
+
+### Outras classificações do controle
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Níveis de Perrow** (PDF p. 21):
+- **1ª ordem**: supervisão direta (o dono controla os empregados; pequenas empresas);
+- **2ª ordem**: padronização de processos, por tecnologia (automação) e burocracia (regras racionais);
+- **3ª ordem**: controle por premissas e **cultura**, implícito, pelos valores e crenças compartilhados.
+
+**Quanto à orientação** (p. 21–22): **burocrático** (regras, normas, procedimentos); **de mercado** (participação de mercado, satisfação dos clientes); **de clã** (crenças e valores compartilhados, relações informais).
+
+**Quanto ao tipo de empresa** (Josir Gomes, p. 22):
+
+| Tipo | Empresa | Traço |
+| --- | --- | --- |
+| **Familiar** | familiar, em geral pequena | o dono controla; informal; fidelidade ao proprietário; sem mapeamento de processo |
+| **Burocrático** | grande, centralizada | normas rígidas e formais; destaca-se o "chefe" |
+| **Por resultado** | grande, em ambiente complexo e competitivo | descentralizada em **centros de responsabilidade**; o gerente responde só pelo que está sob seu controle |
+| ***Ad hoc*** | ambiente muito dinâmico e de alta tecnologia (consultoria, publicidade) | informal, autocontrole, decisões colegiadas de profissionais |
+
+**Sobre o comportamento das pessoas** (Maximiano, p. 22–23):
+- **formal**: o chefe usa o cargo (poder racional-legal), com recompensas e punições; a mera existência do chefe já controla;
+- **social**: o grupo ajusta o membro às suas normas (**conformidade social**), com censura, exclusão ou recompensa;
+- **técnico**: sistemas determinam direção, intensidade e frequência do comportamento, sem chefe nem colegas (relógio, faixa de rodagem, linha de montagem, orçamento). ⚠️ **Não premia** o desempenho.
+
+**Quanto à natureza do controlador** (p. 23): **judicial** (só o Judiciário; jurisdição una, decisão com força de coisa julgada); **legislativo** ou parlamentar (político e financeiro, espécie de controle externo); **administrativo** (autocontrole pela autotutela, espécie de controle interno).
+
+**Quanto à origem** (p. 23): **interno** (fiscalizador e fiscalizado na mesma estrutura, como a CGU no Executivo); **externo** (um Poder sobre outro, como o Congresso julgando as contas do Presidente); **popular** (o povo, diretamente ou por entidades).
+
+> [!quote]- Texto literal: CF/88, art. 74, § 2º (citado no PDF, p. 23)
+> "qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas da União".
+
+**Quanto à iniciativa** (p. 23): **de ofício** (espontâneo, pela autotutela) × **provocado** (por terceiro: recurso administrativo, ação judicial).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: controle interno, externo, judicial e popular no regime jurídico.
+> - [[#Teoria da Burocracia (Weber)]]: o controle burocrático e o de 2ª ordem de Perrow vêm das regras racionais-legais.
+
+### O fator humano no controle
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Efeitos comportamentais indesejados** (Sobral e Peci, PDF p. 54–55):
+- **Comportamento burocrático**: o esforço vai só para o que o sistema mede; bom desempenho nos parâmetros, mas rigidez e nenhum envolvimento com os problemas.
+- **Comportamento tático**: "táticas" para burlar o controle, como manipular informações diante de parâmetros irrealistas ou fixar metas fáceis demais.
+- **Resistência ao controle**: perda de autonomia ("liberdade"), medo diante da exposição dos erros e competição que reduz a integração social.
+
+**Estratégias de controle comportamental** (p. 55):
+- **Imposição externa**: as pessoas se movem por **recompensas e punições** externas.
+- **Motivação interna**: as pessoas se movem pelo **comprometimento** com os objetivos (realização, reconhecimento, autoestima).
+
+**Técnicas de controle comportamental** (p. 56–57):
+- **supervisão direta**: observação do desempenho; corrige à medida que o problema ocorre;
+- **avaliação de desempenho**: direciona o comportamento para obter boa avaliação;
+- **disciplina**: para quem ignora as regras ou tem desempenho reiteradamente insuficiente; deve ser **impessoal, consistente e imediata** à infração;
+- e ainda recrutamento e seleção, orientação, desenho de cargos, treinamento, estabelecimento de objetivos, formalização, incentivos e bônus, cultura organizacional.
+
+> [!warning]- Pendência
+> O quadro que compara imposição externa × motivação interna (PDF p. 55) é imagem; a nota traz só o texto. Conferir no PDF.
+
+> [!info]- Ponte
+> - [[#Conceito, motivação × desempenho e ciclo motivacional]]: motivação interna × imposição externa.
+> - [[#Desempenho, gestão e avaliação do desempenho]]: a avaliação de desempenho como técnica de controle.
+
 ## - Motivação
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -2194,14 +3293,766 @@ A aplicação prática clássica é a **APO**.
 ## - Clima e cultura organizacional
 - [ ] status [dom:: 2] [peso:: 2]
 
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/11. Cultura e Clima.pdf` (doutrina citada lá: Schein, Chiavenato, Robbins, Kanaane, Hofstede, Maximiano, Machado, Freitas, Handy, Daft, Miranda, Borelli, Martins). Redação própria; a página do PDF vai em cada ###.
+
+### Conceito, dimensões, formação e características da cultura
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Cultura organizacional** (PDF p. 3–4): conjunto de valores, crenças, costumes, hábitos, normas e símbolos **compartilhados** pelos membros, que gera "padrões de comportamento coletivos". É a "personalidade / identidade" da organização: toda organização tem a sua, e ela a diferencia das demais.
+
+- **Schein**: padrão de <mark style="background:#fff88f">suposições básicas compartilhadas</mark>, **aprendido** pelo grupo ao resolver problemas de **adaptação externa e integração interna**, que funcionou bem o bastante para ser considerado válido e **ensinado aos novos membros** como a maneira correta de perceber, pensar e sentir.
+- Outros conceitos (p. 3–4): normas **informais e não escritas** que orientam o comportamento; a mentalidade que predomina; a maneira costumeira de pensar e fazer que o novato precisa aprender para ser aceito; sistema de valores que diferencia uma organização das demais (Robbins).
+
+**Dimensões** (Kanaane, p. 6): **material** (sistema produtivo: ambiente, recursos, tecnologia); **psicossocial** (comunicação e interação, formais e informais); **ideológica** (missão, visão e valores).
+
+**Formação** (p. 7–8): nasce dos valores e ações dos **fundadores**, que contratam quem pensa como eles. No começo os valores são impostos; só viram cultura quando confirmados e reconhecidos como **compartilhados**. Robbins aponta 3 maneiras: (1) os fundadores só contratam e mantêm quem pensa e sente como eles; (2) doutrinam e socializam esses funcionários; (3) o próprio comportamento deles serve de modelo, e os funcionários introjetam seus valores. Com o sucesso, a personalidade dos fundadores passa a integrar a cultura.
+
+**As 7 características** (Robbins, p. 8), todas em maior ou menor grau: inovação e assunção de riscos; atenção aos detalhes; orientação para os resultados; orientação para as pessoas; orientação para a equipe; agressividade; estabilidade (manutenção do *status quo*).
+
+> [!info]- Ponte
+> - [[#- Teoria do Desenvolvimento Organizacional e Mudança Organizacional;]]: Schein entre os autores do DO e o recongelamento como formação de nova cultura.
+
+### Funções, vantagens e barreiras da cultura
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Função principal** (PDF p. 9): promover a **integração** dos indivíduos. **Outras funções segundo Robbins** (p. 10): definir fronteiras (distingue uma organização das outras); dar senso de identidade aos membros; facilitar o comprometimento com algo maior que o interesse individual; estimular a **estabilidade do sistema social** (o "cimento"); servir de **mecanismo de controle** e sinalizador de sentido (as "regras do jogo").
+
+**Vantagens**, sobretudo das culturas fortes (p. 44): identidade da organização e dos membros; comprometimento; controle que **diminui a necessidade de regras rígidas**; estabilidade do sistema social; guia de sentido; uniformidade do comportamento; imagem clara; menos conflitos e melhor desempenho.
+
+**Desvantagens (disfunções)** (p. 44–45): rigidez diante da mudança; dificuldade de adaptação a novos desafios; resistência; barreira à diversidade e à inovação.
+
+**Barreiras segundo Robbins** (p. 45):
+- **à mudança**: a uniformidade, vantagem no ambiente estável, vira obstáculo no instável;
+- **à diversidade**: a cultura forte pressiona o diferente a se encaixar, e a vantagem da diversidade se perde;
+- **a aquisições e fusões**: hoje o fator decisivo é a **compatibilidade cultural**, não só a vantagem financeira ou de produto.
+
+⚠️ "A cultura aumenta a necessidade de formalizar as regras de comportamento" está errado: ela a **diminui** (p. 46).
+
+> [!info]- Ponte
+> - [[#Outras classificações do controle]]: controle de clã e de 3ª ordem de Perrow, ambos pela cultura.
+> - [[#O fator humano no controle]]: a cultura organizacional como técnica de controle comportamental.
+
+### Níveis da cultura: Schein e Hofstede
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Iceberg** (PDF p. 11): no topo, fora da água, os aspectos **formais, visíveis e explícitos**; submersos, a maior parte, os **informais, invisíveis e tácitos**.
+
+**Os 3 níveis de Schein** (p. 14–15), a classificação que mais cai:
+
+| Nível | Visibilidade | O que é | Exemplos | Mudança |
+| --- | --- | --- | --- | --- |
+| **1. Artefatos** (observáveis) | o mais **superficial**, visível | o que se vê, ouve e sente ao chegar num grupo novo; dimensão **objetiva** | linguagem, ambiente físico, vestuário, símbolos, mitos e histórias, heróis, rituais, cerimônias | a mais fácil |
+| **2. Valores compartilhados** (crenças e valores expostos) | quase invisível | o que se tem por certo ou errado; **por que** as pessoas agem assim; nível **consciente** | filosofias, objetivos, estratégias | intermediária |
+| **3. Pressuposições básicas** | o mais **profundo** e oculto | "verdades inquestionáveis", tão arraigadas que não se discutem; a **fonte original dos valores**; dimensão **subjetiva** | pensamentos, sentimentos, percepções, crenças **inconscientes** | a mais difícil |
+
+Regras (p. 15): só os artefatos são totalmente visíveis; quanto mais profundo o nível, mais difícil mudar.
+
+**As camadas de Hofstede** (a "cebola", p. 18–19), da mais externa para a mais interna:
+- **símbolos**: palavras, gestos, figuras e objetos com significado próprio;
+- **heróis**: pessoas, vivas ou mortas, reais ou imaginárias, que servem de modelo (positivo ou negativo);
+- **rituais**: atividades coletivas tecnicamente supérfluas, mas socialmente essenciais;
+- <mark style="background:#fff88f">**práticas**</mark>: o nome que agrupa as três camadas visíveis acima;
+- **valores**: o **núcleo**, invisível e em geral inconsciente; "a tendência para se preferir um certo estado de coisas do que outro".
+
+Quanto mais para dentro, menos visível, menos acessível, mais inconsciente e mais difícil de mudar.
+
+> [!tip]- Lupa: em que nível está?
+> **A ideia:** pergunte se dá para **ver** (artefato), se as pessoas **dizem e justificam** (valor, consciente) ou se ninguém sequer questiona (pressuposto, inconsciente).
+> **Passo a passo:** o uniforme e o "grito de guerra" são artefatos; "aqui valorizamos a qualidade" é valor declarado; a certeza nunca discutida de que "o cliente sempre vem primeiro" é pressuposto básico.
+> **Erro clássico:** pôr os valores no nível mais profundo de Schein (o mais profundo é o **pressuposto**) ou confundir com Hofstede, em que os **valores são o núcleo**. Outro: dizer que os artefatos são o nível mais difícil de mudar.
+
+### Componentes e elementos da cultura
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Componentes segundo Maximiano** (PDF p. 21): **artefatos** (o mais visível: arquitetura, roupas, veículos, produtos); **tecnologia** (ferramentas e conhecimentos); **símbolos** (materiais ou imateriais: rituais, cerimônias, histórias, mitos, heróis, linguagem); **valores** (a parte mais profunda: crenças, preconceitos, ideologia, julgamentos compartilhados).
+
+**Elementos segundo Machado e Freitas** (p. 22–24):
+
+| Elemento | Traço |
+| --- | --- |
+| **Estórias** | narrativas apoiadas em fatos **reais** (às vezes misturadas com ficção) |
+| **Mitos** | narrativas **fictícias**, coerentes com os valores |
+| **Tabus** | o que não se fala nem se evidencia; demarcam o proibido (namoro entre colegas, passado comprometedor do diretor) |
+| **Heróis** | reconhecidos pelos feitos; nascem espontaneamente ou são "criados" |
+| **Símbolos** | sinais visíveis ou audíveis que difundem a cultura (bandeira, logomarca, hino, elevador privativo) |
+| **Normas** | regras que prescrevem a conduta |
+| **Crenças e pressupostos** | o que se tem por verdade |
+| **Valores** | conceitos básicos, essência da filosofia; dão senso de direção |
+| **Ritos, rituais e cerimônias** | atividades planejadas de interação: **ritos** comunicam um propósito específico; **rituais** se repetem para reforçar valores; **cerimônias** reúnem vários ritos numa ocasião, para celebrar |
+| **Comunicação** | formal ou informal |
+| **Artefatos** | objetos materiais (veículos, arquitetura, arranjo físico, roupas) |
+| **Linguagem** | o modo singular de se comunicar |
+
+**Elementos segundo Schein (2022)** (p. 26–27): regularidades comportamentais nas interações; **clima** (às vezes tratado como artefato da cultura); rituais e celebrações formais; valores expostos; filosofia formal; normas do grupo; **regras do jogo** ("o jeito que fazemos as coisas aqui"); identidade e autoimagem; habilidades natas; hábitos de pensamento e modelos mentais (ensinados no *onboarding*); significados compartilhados; metáforas raízes ou símbolos de integração.
+
+> [!warning]- Pendência
+> Os 3 grupos de artefatos de Machado (verbais, comportamentais e físicos, PDF p. 27) vêm num quadro em imagem; conferir no PDF os elementos de cada grupo.
+
+### Ritos, transmissão e mecanismos de fixação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Tipos de ritos** (PDF p. 28–29):
+
+| Rito | Para quê | Exemplo |
+| --- | --- | --- |
+| **De passagem** | facilitar a mudança de *status* e de papel | admissão, promoção, treinamento inicial do recruta |
+| **De degradação** | dissolver identidades ou retirar poder | demissão, afastamento, denúncia de falha |
+| **De reforço** (confirmação, engrandecimento) | fortalecer identidades e divulgar boas notícias | premiação da melhor equipe de vendas |
+| **De renovação** (reprodução) | renovar estruturas e aprimorar o funcionamento | programas de DO, novas formas de gestão |
+| **De redução de conflitos** | restaurar o equilíbrio de relações perturbadas | negociação coletiva |
+| **De integração** | reviver os sentimentos comuns; afrouxamento temporário das normas | festa de fim de ano, *happy hour* |
+
+**Como a cultura é aprendida** (p. 30–31): **histórias** (ligam o presente ao passado e legitimam as práticas); **rituais** (sequências repetitivas que reforçam os valores, como o "grito de guerra"); **símbolos materiais** (arquitetura, tamanho das salas, carro dos executivos: dizem **quem é importante**); **linguagem** (termos e siglas próprios). A aprendizagem é **implícita**, e o processo natural elimina quem destoa.
+
+**Mecanismos de fixação, segundo Schein** (p. 32–33):
+
+| Primários (principais) | Secundários (de reforço) |
+| --- | --- |
+| aquilo a que os líderes prestam atenção, medem e controlam | desenho e estrutura organizacional |
+| reação dos líderes a incidentes críticos e crises | sistemas e procedimentos |
+| alocação de recursos | ritos e rituais |
+| critérios de recompensas e *status* | design do espaço físico, fachadas e edifícios |
+| modelagem de papéis, ensino e *coaching* pelos líderes | histórias sobre eventos e pessoas importantes |
+| critérios de recrutamento, seleção, promoção e demissão | declarações formais de filosofia, credos e códigos |
+
+> [!tip]- Lupa: primário × secundário
+> **A ideia:** o primário é o que o **líder faz** (onde põe atenção, dinheiro, prêmio, exemplo e gente); o secundário é a **forma** que reforça (estrutura, sistemas, ritos, prédios, histórias, declarações).
+> **Passo a passo** (Marinha 2019, p. 33): entre ritos e rituais, estórias e mitos, sistemas e rotinas, declarações de filosofia e "regras deliberadas de modelagem, ensino e treino", só a última é primária.
+> **Erro clássico:** tomar a declaração formal de valores (escrita, solene) como mecanismo primário. Para Schein ela é só de reforço.
+
+### Tipos e classificações da cultura
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Os 4 tipos de Charles Handy** (PDF p. 34–35):
+- **do poder**: decisão centralizada numa pessoa, poucas regras, foco no **resultado**; pequenas empresas e familiares;
+- **de papéis**: baseada na **burocracia**; a função vale mais que o indivíduo; muitas regras; foco nos **meios**; ambientes estáveis;
+- **de tarefas**: orientada a **projetos** e equipe; poder de **perito**; regras flexíveis; adaptável, mas difícil de controlar;
+- **de pessoa**: orientada ao indivíduo; hierarquia só funciona com consentimento; a mais rara.
+
+**Dominante × subcultura × contracultura** (p. 36–37): a **dominante** reúne os valores essenciais da maioria (é "a cultura da organização"); a **subcultura** é de um grupo (setor, unidade) e <mark style="background:#fff88f">**coexiste**</mark> com a dominante; a **contracultura** é **antagônica** a ela. No exemplo do PDF, o setor financeiro que corta insumos e deixa pacientes sem atendimento num hospital beneficente é contracultura.
+
+**Forte × fraca** (Robbins, p. 37–38): forte quando a maioria aceita e compartilha os valores essenciais; ela **reduz a rotatividade**, aumenta assiduidade, lealdade e comprometimento e diminui a necessidade de controles rígidos. A fraca traz descontentamento, baixo comprometimento, alta rotatividade e absenteísmo.
+
+**Adaptativa × conservadora** (p. 38): a **adaptativa** é flexível, orientada para mudança e inovação e voltada para **fora** (*stakeholders*); a **conservadora** mantém tradições, rejeita a mudança e se volta para **dentro**. A tendência é a adaptativa, com um mínimo de estabilidade.
+
+**As 4 culturas de Daft** (p. 39–40), por dois eixos: o ambiente exige **flexibilidade ou estabilidade**; o foco estratégico é **externo ou interno**.
+
+| | **Foco externo** | **Foco interno** |
+| --- | --- | --- |
+| **Flexibilidade** | **de iniciativa** (adaptabilidade): criatividade, risco, empreendedorismo; reage e "cria" mudanças | **de clã**: envolvimento e participação dos membros, com atenção às mudanças externas; sentimento de "posse" |
+| **Estabilidade** | **de missão** (aquisição): clientes específicos, visão clara, metas mensuráveis, competitividade | **burocrática**: racionalidade, conformidade, regras; alto grau de integração e eficiência |
+
+**Ao abrir filiais** (p. 40): **etnocêntrica** (impõe a cultura da matriz, tida como superior); **policêntrica** (adota a cultura local); **geocêntrica** ("mix": mantém o essencial e adapta ao local).
+
+**Individualista × coletivista** (Miranda, p. 40–41): na **individualista** o indivíduo se vê independente, a comunicação é formal e predomina o **autocontrole** (Estados Unidos, Inglaterra); na **coletivista** o grupo vem antes, a comunicação informal é mais eficaz e predomina o **controle social** (Brasil, Japão).
+
+**Masculina × feminina** (Hofstede, p. 41): a **masculina** é racional, individualista e objetiva e enfatiza a assertividade; a **feminina** é acolhedora e prioriza qualidade de vida e relações. A classificação é relativa, não ligada ao sexo das pessoas.
+
+> [!tip]- Lupa: os dois eixos de Daft
+> **A ideia:** cruze duas perguntas: para onde a organização olha (cliente/mercado × as próprias pessoas e regras) e o quanto o ambiente muda (exige flexibilidade × permite estabilidade).
+> **Passo a passo:** externo + flexível = iniciativa; externo + estável = missão; interno + flexível = clã; interno + estável = burocrática.
+> **Erro clássico:** pôr a cultura de clã no ambiente estável (ela considera a mudança externa rápida) ou a de missão no flexível (ela dispensa mudança rápida).
+
+> [!info]- Ponte
+> - [[#Teoria da Burocracia (Weber)]]: a cultura de papéis de Handy e a burocrática de Daft.
+> - [[#Outras classificações do controle]]: individualista (autocontrole) × coletivista (controle social, como o de Maximiano).
+
+### Socialização e mudança cultural
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Socialização organizacional** (aculturamento, PDF p. 46–47): o processo de integrar os novos membros aos seus papéis e adaptá-los à **cultura dominante**. Para Chiavenato, o conjunto de processos pelos quais o novo membro aprende os valores, as normas e os padrões de comportamento exigidos. O que se aprende: (a) missão, visão, valores e objetivos básicos; (b) caminhos preferenciais para alcançar os objetivos; (c) responsabilidades básicas do papel; (d) padrões de comportamento para desempenhar bem o papel; (e) regras e princípios que mantêm a identidade e a integridade da organização. O CESPE (TCE-PA 2016, p. 47) deu como certo que as práticas socializadoras podem ser individuais, seriadas, aleatórias, formais e informais.
+
+**Mudança cultural** (p. 47–48): difícil, mas possível. Identifica-se a cultura atual e define-se a desejada; exige muito esforço e tempo e deve ser **gradual**, começando pelo mais fácil de modificar (produtos, sistemas, estrutura). **Métodos**: planejamento organizacional; sistemas de recompensa; sistemas de avaliação de desempenho; contratação de quem tem o perfil da nova cultura; treinamento, educação e aprendizagem; poder de persuasão do agente de mudança.
+
+> [!info]- Ponte
+> - [[#- Teoria do Desenvolvimento Organizacional e Mudança Organizacional;]]: descongelamento, mudança e recongelamento.
+
+### Clima organizacional, clima psicológico e cultura × clima
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Clima organizacional** (PDF p. 48–51): a **percepção compartilhada** que os membros têm do ambiente de trabalho **em determinado momento**; processo de natureza **cognitiva**. Outros conceitos: indicador do grau de **satisfação** com aspectos da cultura (política de RH, gestão, comunicação, valorização); elo entre o nível individual e o organizacional; produto dos **sentimentos** (positivos, negativos ou de indiferença); parte da cultura, mais superficial e experimentada de modo mais imediato.
+
+- <mark style="background:#fff88f">**A cultura cria o clima**</mark>: o clima é consequência e reflexo da cultura (p. 49–50). Chiavenato chega a tratá-lo como elemento da cultura; para ele, clima é a qualidade do ambiente percebida pelos membros, que influencia o comportamento e a motivação.
+- **Borelli** (p. 50–51): o clima mostra o alinhamento das atitudes com a cultura e a qualidade do ambiente; indica como o colaborador percebe e reage à cultura; afeta as relações; mostra se as expectativas são atendidas; impacta o desempenho. ⚠️ É vivo e **não pode ser criado, só influenciado** pela liderança.
+
+**Clima organizacional × clima psicológico × satisfação no trabalho** (p. 52):
+
+| | Clima organizacional | Clima psicológico | Satisfação no trabalho |
+| --- | --- | --- | --- |
+| O que é | percepções **compartilhadas** do ambiente | percepção **individual**: o significado afetivo da ligação de cada um com o trabalho | **atitude** do indivíduo: julgamento positivo ou negativo do trabalho |
+| Aspecto | cognitivo (racional) | afetivo (emocional) | cognitivo **e** afetivo |
+| Natureza | descritiva | avaliativa | descritiva **e** avaliativa |
+
+**Cultura × clima** (IADES, ALE-GO 2019, p. 59–60): a cultura é **mais estável e duradoura** e indica os valores mais arraigados; o clima é <mark style="background:#fff88f">**mais volátil**</mark>, reflete o superficial, muda mais depressa e por isso pede **avaliações periódicas**.
+
+> [!tip]- Lupa: cultura × clima
+> **A ideia:** cultura é o que a organização **é** (profundo, lento); clima é como as pessoas **se sentem** nela agora (superficial, rápido).
+> **Passo a passo:** uma reestruturação anunciada derruba o clima na mesma semana; os valores herdados dos fundadores (a cultura) continuam os mesmos — exemplo ilustrativo (sem lastro).
+> **Erro clássico:** dizer que o clima é mais estável ou duradouro que a cultura, ou que a cultura muda mais rápido. Outro: trocar clima organizacional (compartilhado, cognitivo) por clima psicológico (individual, afetivo).
+
+> [!info]- Ponte
+> - [[#Conceito, motivação × desempenho e ciclo motivacional]]: o clima influencia o grau de motivação.
+
+### Avaliação e pesquisa de clima
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Pesquisa de clima** (PDF p. 54–55): ferramenta objetiva para **medir** o clima, mapear o ambiente interno pela visão do funcionário, avaliar motivação e satisfação e achar pontos fortes e fracos.
+
+**Indicadores** (p. 55): *turnover*; tempo de permanência; absenteísmo (faltas e atrasos); resultados das avaliações de desempenho; conflitos interpessoais e interdepartamentais; greves; tipos de reclamação nos serviços médicos; satisfação com os colegas e com as políticas de RH.
+
+**Classificação** (p. 55): **favorável** (variáveis positivas, mais comprometimento; alta permanência, baixo *turnover* e baixo absenteísmo) × **não favorável** (tensão, conflito, desinteresse, resistência, ruído na comunicação, menos comprometimento).
+
+**Técnicas** (p. 55–56): questionários, entrevistas em grupo, entrevistas por especialistas, painel de debates. O **questionário** é o mais usado: custo baixo, aplicação em massa, **anonimato**, versão eletrônica. Em geral usa a **escala de Likert** (nível de concordância, de "discordo totalmente" a "concordo totalmente").
+
+**Variáveis organizacionais** (p. 57–58): salários; supervisão/liderança; comunicação; benefícios; trabalho em si; treinamento e desenvolvimento; processo decisório; condições físicas; perspectiva de carreira; imagem da organização; satisfação do cliente; qualidade; ética e responsabilidade social; relacionamentos interpessoais; identificação com a organização; clareza dos objetivos.
+
+**Modelos de pesquisa** (p. 58):
+
+| Modelo | Fatores |
+| --- | --- |
+| **Litwin e Stringer** (1968) | **9**: estrutura, responsabilidade, desafio, recompensa, relacionamento, cooperação, conflito, identidade, padrão |
+| **Kolb** (1986) | **7** (o PDF lista: recompensa, padrões, responsabilidade, conformismo, clareza organizacional, calor, apoio e liderança) |
+| **Sbragia** (1983) | **20**: conformidade, estrutura, recompensas, cooperação, padrões, conflitos, identidade, estado de tensão, ênfase na participação, proximidade da supervisão, consideração humana, autonomia, prestígio, tolerância, clareza, justiça, condições de progresso, apoio logístico, reconhecimento, forma de controle |
+
+> [!info]- Ponte
+> - [[#Desempenho, gestão e avaliação do desempenho]]: o resultado das avaliações de desempenho como indicador de clima.
+> - [[#Tipos de indicadores]]: a pesquisa de clima é indicador qualitativo.
+
 # - Bloco E
 
 ## - Comunicação
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/9. Comunicação.pdf` (doutrina citada lá: Chiavenato, Robbins, Macêdo, Kunsch, Bekin, Matos). Redação própria; a página do PDF vai em cada ###.
+
+### Conceito, tipos e funções da comunicação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Onde está** (PDF p. 4–5): a comunicação é mais presente na **direção** (liderar e motivar), mas permeia **todas** as funções: no planejamento (pedir informação, apresentar o plano), na organização (comunicar a nova estrutura) e no controle (obter informação para comparar com o padrão).
+
+**Conceito** (p. 5–6): para Chiavenato, comunicar é tornar "algo" **comum**; a comunicação é uma **ponte** que transporta esse algo de uma pessoa ou organização para outra. Outros: transferência **e compreensão** de significado; fluxo de mensagens do emissor ao destinatário por um canal, sujeito a ruído; processo de compartilhar informação.
+
+**Dado × informação** (p. 5–6): **dado** é registro sem significado (16, 03 e 89 isolados); **informação** é o conjunto de dados com significado (16/03/89 como data de nascimento).
+
+**Tipos** (p. 6–7): **organizacional** (da empresa), **interna** (com os funcionários) ou **externa** (com outras empresas, clientes, fornecedores); **interpessoal** (entre os indivíduos).
+
+**As 4 funções segundo Chiavenato** (p. 8):
+
+| Função | Como aparece |
+| --- | --- |
+| **Controle** | seguir normas escritas; comunicar problemas ao superior |
+| **Motivação** | orientar sobre objetivos, dar *feedback*, reforçar o comportamento desejado |
+| **Expressão emocional** | manifestar satisfação ou insatisfação |
+| **Informação** | subsidiar a tomada de decisão |
+
+> [!info]- Ponte
+> - [[#Função direção, liderança × chefia e bases de poder]]: a direção conduz as pessoas por liderança, motivação e comunicação.
+
+### Processo de comunicação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Elementos** (PDF p. 9–10):
+
+| Elemento | O que é |
+| --- | --- |
+| **Remetente / emissor / fonte** | quem **inicia**, codificando uma ideia |
+| **Mensagem** | o produto físico da ideia já codificada |
+| **Transmissor** | o **aparelho** que codifica (liga a fonte ao canal) |
+| **Codificação** | pôr a informação numa forma que o destinatário possa receber e entender |
+| **Canal** | o meio pelo qual a mensagem flui; **formal** (intranet, e-mail corporativo) ou **informal** (redes sociais) |
+| **Receptor** | o **aparelho** que decodifica (entre o canal e o destino) |
+| **Decodificação** | "traduzir" a mensagem num significado compreensível |
+| **Destinatário / destino** | quem recebe; o destino final |
+| **Ruído** | fator interno ou externo que distorce ou interfere, em **qualquer** etapa; nasce em geral das barreiras |
+| ***Feedback* / retroação** | a resposta do destinatário, que confirma (ou não) a compreensão |
+
+**Distorções na decodificação** (p. 10): o destinatário não conhece a codificação; tem dificuldade de interpretá-la; não está sintonizado no canal (ansiedade, cansaço, desatenção, desinteresse).
+
+**Redundância** (p. 11): se a reação do destinatário não for adequada, a fonte **reenvia** a mensagem para superar o ruído.
+
+**Habilidades** (p. 11): de **codificação**, escrita e fala; de **decodificação**, leitura e escuta; das duas, conhecimento, atitudes e pensamento.
+
+**Versão simplificada** (p. 13–17): alguns autores (inclusive o próprio Chiavenato em outra obra) fundem remetente + transmissor em "**emissor**" e destinatário + receptor em "**receptor**". Sempre aparecem remetente, canal e destinatário; ruído, *feedback* e mensagem às vezes entram, às vezes não.
+
+> [!tip]- Lupa: receptor é aparelho ou pessoa?
+> **A ideia:** no modelo completo há dois pares: quem fala e o aparelho que codifica (fonte + transmissor) e o aparelho que decodifica e quem ouve (receptor + destino). No modelo curto, cada par vira uma palavra só.
+> **Passo a passo** (exemplo do PDF, p. 12): o professor é o remetente; o texto em português é a codificação; o PDF é o transmissor; o site é o canal; o leitor de PDF é o receptor; o aluno é o destinatário; o site em manutenção é ruído; a mensagem do aluno dizendo que entendeu é *feedback*.
+> **Erro clássico:** na questão da p. 18–19, as assertivas sobre receptor e transmissor estavam **erradas**; pelo comentário, o **receptor** (decodificador) é o equipamento entre o canal e o destino, e o **transmissor** (codificador) é o que liga a fonte ao canal. A banca troca os dois aparelhos. Leia o contexto para saber se "receptor" é o aparelho ou o destinatário.
+
+> [!info]- Ponte
+> - [[#Teoria dos Sistemas]]: retroalimentação como saída devolvida ao sistema.
+
+### Comunicação eficiente × eficaz
+- [ ] status [dom:: 0] [peso:: 2]
+
+Para Chiavenato (PDF p. 19–20), a **eficiência** da comunicação liga-se aos <mark style="background:#fff88f">**meios**</mark>; a **eficácia**, ao **objetivo de transmitir uma mensagem com significado**.
+
+| Comunicação eficiente | Comunicação eficaz |
+| --- | --- |
+| o emissor fala bem | a mensagem é clara, objetiva e unívoca |
+| o transmissor funciona bem | o significado é consoante e consistente |
+| o canal não tem ruído | o destinatário compreende a mensagem |
+| o canal é o meio mais apropriado | a comunicação é totalmente completada |
+| o receptor funciona bem | a mensagem torna-se comum a ambas as partes |
+| o destinatário ouve bem | o destinatário dá *feedback* indicando que compreendeu |
+| não há ruídos ou interferências internas ou externas | o significado é o mesmo para emissor e destinatário |
+| o relacionamento entre emissor e destinatário é bom | a mensagem produz alguma consequência |
+
+**Outra visão** (p. 20): eficiência ligada aos **custos** (o mínimo de recursos); eficácia (ou efetividade, para esses autores) ligada à **compreensão** completa pelo destinatário.
+
+> [!tip]- Lupa: eficiente × eficaz
+> **A ideia:** a coluna da eficiência fala do **caminho** (emissor, aparelhos, canal, ausência de ruído); a da eficácia fala do **resultado** no destinatário (entendeu, ficou comum, produziu consequência).
+> **Passo a passo** (IFMS 2018, p. 20): pedia-se o item da comunicação **eficiente**; a resposta era "o canal utilizado não apresenta ruídos". Os demais (mensagem comum às partes, *feedback* de compreensão, mesmo significado, consequência) eram de eficácia.
+> **Erro clássico:** pôr o *feedback* de compreensão ou "a mensagem produz consequência" do lado da eficiência.
+
+> [!info]- Ponte
+> - [[#Cadeia de valor e os 6Es do desempenho]]: eficiência nos meios × eficácia nos fins, a mesma lógica.
+
+### Barreiras à comunicação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Barreiras** (PDF p. 21): fatores indesejados que **causam o ruído** e fazem a mensagem decodificada diferir da enviada.
+
+**Segundo Robbins** (p. 21–23):
+
+| Barreira | Onde e como |
+| --- | --- |
+| **Filtragem** | o **emissor** manipula a informação para que pareça mais favorável (o filho que tirou 6 diz que foi "a maior nota da sala") |
+| **Percepção seletiva** | o **receptor** interpreta conforme suas necessidades, experiências, crenças e preconceitos |
+| **Sobrecarga de informação** | mais informação do que se consegue processar |
+| **Emoções** | o estado emocional de quem recebe muda a interpretação |
+| **Linguagem / semântica** | a mesma palavra significa coisas diferentes conforme idade, cultura e educação |
+| **Medo da comunicação** (ansiedade) | tensão de falar ou escrever; a pessoa reduz a interação |
+| **Diferenças de gênero** | homens falam a linguagem do *status*; mulheres, a da conexão |
+| **Comunicação "politicamente correta"** | ajustar o vocabulário a ponto de não dizer o que se queria |
+| **Silêncio** | evita conflito, mas impede a mensagem. ⚠️ Pode ser, por si só, **forma de comunicação**, quando tem significado |
+
+**Segundo Chiavenato** (p. 23): **pessoais** (limitações, emoções, valores, preconceitos, desatenção); **físicas** (canal congestionado, falhas mecânicas, distância); **semânticas** (símbolos, palavras, gestos, gírias).
+
+**Segundo Macêdo** (p. 23–24): **no emissor** (timidez, escolha errada do canal, do momento ou do destinatário, supor que o outro já sabe); **no receptor** (preconceito, pressa, desconfiança, conclusão precipitada); **nos dois** (hostilidade, intenções ocultas, hierarquia, diferenças culturais); **no ambiente** (ruídos externos, interrupções, canal inadequado).
+
+**Outras** (p. 24): **sistema cognitivo**, com **consonância** (o significado percebido coincide com o enviado, porque bate com o que a pessoa já sabia: **não** há barreira) × **dissonância** (diverge: há barreira); **omissão** (supressão de elementos importantes); **distorção** (alteração do conteúdo original).
+
+> [!tip]- Lupa: filtragem × percepção seletiva
+> **A ideia:** a filtragem acontece **na saída** (o emissor escolhe o que e como contar); a percepção seletiva acontece **na chegada** (o receptor escolhe o que ouvir e como entender).
+> **Passo a passo:** o gerente que só leva ao diretor as notícias boas está filtrando; o diretor que, desconfiado da área, lê o relatório só buscando falhas está na percepção seletiva — exemplo ilustrativo (sem lastro).
+> **Erro clássico:** atribuir a filtragem ao receptor ou descrever a percepção seletiva como "manipulação da informação pelo emissor". Também: chamar a consonância de barreira (barreira é a dissonância).
+
+### Canais e tipos de comunicação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Canais ricos × pobres** (PDF p. 27–28):
+
+| | Canais ricos | Canais pobres |
+| --- | --- | --- |
+| Sinais de informação | **muitos** | poucos |
+| *Feedback* | rápido, instantâneo; mais pessoais | lento |
+| Custo de tempo e alcance | mais tempo, **menos** pessoas | menos tempo, **mais** pessoas |
+| Indicados para | mensagem importante, **complexa e ambígua**, ou quando é preciso ter certeza da compreensão | mensagem **rotineira**, menos importante e menos ambígua |
+
+Gradação do PDF: conversa face a face > telefone > e-mail. Resultado de vendas do dia para 30 pessoas → e-mail; mudança de sede e novos objetivos → conversa face a face (p. 28).
+
+> [!warning]- Pendência
+> O quadro das vantagens dos canais pobres e ricos (PDF p. 29) é imagem; conferir no PDF.
+
+**Tipos** (p. 30–31):
+
+| Tipo | Exemplos | Vantagens | Desvantagens |
+| --- | --- | --- | --- |
+| **Verbal (oral)** | conversa, reunião, palestra | rápida, pessoal, *feedback* instantâneo | mais sujeita a distorção ao passar por várias pessoas ("telefone sem fio") |
+| **Escrita** | e-mail, carta, relatório, memorando | mais **confiável**, tangível e verificável; pode ser arquivada e melhor elaborada | consome mais tempo; sem *feedback* instantâneo |
+| **Não verbal** | expressões faciais, gestos, postura; **ações** (o supervisor que usa o WhatsApp no expediente sinaliza que pode) | — | — |
+
+Para Robbins (p. 31), a linguagem corporal transmite sobretudo **quanto uma pessoa gosta da outra** e se interessa pelo seu ponto de vista e o **status relativo** percebido entre os dois.
+
+### Comunicação formal × informal e fluxos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Formal × informal** (PDF p. 32): a **formal** trata do trabalho, segue a rede de **autoridade e hierarquia** e usa canais definidos pela organização (e-mail corporativo com as metas do mês); a **informal** atende ao relacionamento interpessoal, flui **em qualquer direção** e usa canais espontâneos (conversa no corredor, no almoço). Da informal nascem os **boatos**.
+
+**Boatos** (p. 33): raramente vêm do gosto pela fofoca; surgem como reação a situações **importantes e ambíguas**, que geram incerteza e ansiedade, e em geral nos níveis mais baixos. Duram até que as expectativas sejam atendidas ou a ansiedade baixe. **Sugestões de Robbins**: fornecer informação (os rumores prosperam na ausência de comunicação formal); explicar decisões que pareçam injustas ou misteriosas; não atingir o mensageiro; manter os canais abertos; mostrar vantagens e desvantagens; discutir abertamente as piores possibilidades; anunciar um cronograma das decisões. A comunicação informal é parte importante do sistema e o gestor deve acompanhá-la.
+
+**Fluxos** (p. 35–37):
+
+| Fluxo | Direção | Traço |
+| --- | --- | --- |
+| **Descendente** (vertical) | de cima para baixo | atribuir tarefas, dar *feedback*, informar políticas |
+| **Ascendente** (vertical) | de baixo para cima (*bottom-up*) | relatar andamento, metas, sugestões, problemas |
+| **Lateral** (horizontal) | entre o **mesmo nível** | agiliza e facilita o trabalho em equipe; ⚠️ pode gerar conflito por "violar" os canais formais (passar por cima do chefe) |
+| **Transversal** (diagonal, multidirecional) | **todas as direções** ao mesmo tempo, níveis e áreas diferentes | organizações flexíveis e inovadoras, equipes multidisciplinares |
+
+A comunicação vertical é típica de organizações com mais **formalização** (p. 36).
+
+> [!info]- Ponte
+> - [[#Formalização, organograma e organização formal × informal]]: a organização informal de onde vem a comunicação informal.
+
+### Redes de comunicação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Formais × informais** (PDF p. 38–39): as **formais** são criadas e administradas pela organização e seguem a cadeia de comando; as **informais** surgem espontaneamente, cruzam níveis e ignoram a cadeia ("rede de rumores", "rádio peão"). **A rede de rumores segundo Robbins** (p. 39): não é controlada pela direção; a maioria a julga **mais confiável** que os comunicados formais; serve aos interesses pessoais de quem a integra.
+
+**Centralizadas × descentralizadas** (p. 39): nas **centralizadas** tudo passa pelo gestor, que decide; são mais adequadas para resolver **rapidamente problemas simples** (Chiavenato). As **descentralizadas** dão liberdade de comunicação e buscam consenso; são mais lentas nos problemas simples e **mais rápidas nos complexos**.
+
+**Redes informais segundo Chiavenato** (p. 39–40): **passeando pela organização** (o gestor conversa com os funcionários enquanto circula, transmite valores e aprende como pensam); **cachos de uva** (de pessoa a pessoa, em todas as direções e níveis; mais ativa em mudança, ansiedade e crise).
+
+**Redes formais** (p. 40–41):
+
+| Rede | Como flui | Precisão | Velocidade | Surgimento de líder | Satisfação | Tipo |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Cadeia** | só com quem está logo acima e logo abaixo | alta | moderada | moderado | moderada | centralizada |
+| **Roda** | tudo passa pelo líder, condutor central | alta | **alta** | **alto** | **baixa** | **bastante** centralizada |
+| **Todos os canais** | todos com todos, em qualquer direção | moderada | alta | **nulo** | **alta** | descentralizada |
+| **Círculo** | lateral, de pessoa a pessoa, até voltar ao emissor | **baixa** | alta | nulo | moderada | descentralizada |
+| **Y** | percorre os níveis em dois sentidos, sem comunicação horizontal | moderada | moderada | moderado | moderada | centralizada |
+
+> [!tip]- Lupa: lendo o quadro das redes
+> **A ideia:** quanto mais a rede gira em torno de uma pessoa, mais rápida e precisa ela é, e menos satisfeitos ficam os demais; quanto mais todos falam com todos, mais satisfação e menos chance de surgir um líder.
+> **Passo a passo:** a roda junta precisão alta, velocidade alta, líder alto e satisfação baixa; os todos os canais invertem: líder nulo e satisfação alta. O círculo é o "telefone sem fio" (precisão baixa).
+> **Erro clássico:** dar satisfação alta à roda, precisão alta ao círculo ou dizer que nas redes descentralizadas surge líder.
+
+> [!info]- Ponte
+> - [[#Centralização, descentralização, delegação e desconcentração]]: centralizar × descentralizar a decisão na estrutura.
+
+### Comunicação integrada, endomarketing e comunicação pública
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Comunicação organizacional integrada** (Kunsch, PDF p. 43–44), a integração de 4 tipos:
+- **institucional**: melhora a **imagem** da organização perante a sociedade, consumidores e investidores, pela gestão estratégica das relações públicas;
+- **administrativa**: faz os dados administrativos chegarem aos setores pertinentes; vincula as funções do PODC;
+- **interna**: viabiliza a interação entre a organização e os colaboradores, pelo diálogo; difunde visão, missão e valores;
+- **mercadológica**: vende ou melhora a imagem dos **produtos e serviços** (marketing e vendas).
+
+**Endomarketing** (p. 45–46): "marketing interno" dirigido aos próprios funcionários, feito pela **comunicação interna**; informa políticas, cultura, valores, produtos e objetivos, integra e busca o orgulho de pertencer. Para **Bekin**, a comunicação interna é a <mark style="background:#fff88f">**espinha dorsal**</mark> do endomarketing.
+
+**Comunicação pública** (Matos, p. 47–48): invocada como sinônimo de comunicação governamental, mas deve ser pensada como processo **político** de interação, com expressão, interpretação e diálogo. Abrange: comunicação estatal; da sociedade civil organizada em defesa da coletividade; institucional dos órgãos públicos (imagem, serviços, realizações); e política (partidos, eleições). A comunicação institucional dos órgãos públicos deve respeitar o art. 37, § 1º, da CF, uma das acepções da **impessoalidade**, que veda a promoção pessoal.
+
+> [!quote]- Texto literal: CF/88, art. 37, § 1º (como citado no PDF, p. 47)
+> "a publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos."
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: o art. 37 e a impessoalidade.
+> - [[#Conceito, tipos e funções da comunicação]]: comunicação organizacional interna × externa.
+
 ## - Processo decisório
 - [ ] status [dom:: 2] [peso:: 2]
 ## - Gestão de processos 
 - [ ] status [dom:: 2] [peso:: 2]
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/12. Gestão de Processos.pdf` (doutrina citada lá: Guia BPM CBOK 2.0, 3.0 e 4.0, Davenport, Gonçalves, Cury, Sordi, Hammer e Champy, SDPS, Guia de Gestão de Processos de Governo, Chinelato Filho, Shostack, Fitzsimmons, ISO 9000). Redação própria; a página do PDF vai em cada ###.
+
+### Conceito de processo e gestão por processos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Processo** (PDF p. 5–6): conjunto de atividades **inter-relacionadas**, encadeadas em sequência lógica, que transforma **entradas** (insumos) em **saídas** (produtos e serviços) e agrega valor para clientes internos e externos. Davenport: ordenação de atividades no tempo e no espaço, com início, fim, entradas e saídas claras, uma "estrutura para a ação".
+
+**Estrutura** (p. 6–7): **entradas** (o que será transformado) → **processamento** (*throughput*: atividades **interdependentes**; problema numa etapa afeta a saída) → **saídas** (resultado final).
+
+**Cadeia de valor** (p. 6): atividades que a empresa realiza para elaborar, produzir e comercializar; separa atividades **principais** (o caminho do produto, da matéria-prima ao pós-venda) e de **apoio** (dão suporte às principais).
+
+**Gestão DE × gestão POR processos** (p. 7–8):
+
+| | Gestão **de** processos | Gestão **por** processos |
+| --- | --- | --- |
+| Alcance | um processo específico | a organização inteira |
+| O que faz | aplica técnicas de planejamento e controle para melhorar aquele processo | gere a organização pelos processos e pela integração entre eles, com foco no cliente |
+
+⚠️ As bancas costumam tratar os termos como **sinônimos**; a diferença só importa quando a questão a cobra expressamente (p. 8).
+
+**Por que sair da gestão funcional** (p. 8–12): a estrutura por funções (atividades semelhantes no mesmo departamento) gera **foco introvertido**, dificuldade de adaptação, foco em objetivos **funcionais**, conflito entre departamentos, superespecialização e perda da visão **macro**. Cury: não mostra como se agrega valor, põe as funções acima de clientes e fornecedores, e as responsabilidades se perdem **entre** departamentos. A gestão por processos é **horizontal** (sistêmica): mostra o trabalho cortando as fronteiras e os relacionamentos cliente-fornecedor internos. O objetivo **não** é romper totalmente com a estrutura funcional, e sim compatibilizá-la com os processos (p. 11).
+
+> [!tip]- Lupa: funcional × por processos
+> **A ideia:** na gestão funcional cada departamento persegue a própria meta; na gestão por processos cada um enxerga o outro como **cliente interno** e todos olham o cliente final.
+> **Passo a passo** (exemplo do PDF, p. 9–11): na pizzaria por funções, o marketing quer atrair clientes, o comercial quer vender, compras quer baratear, a produção quer produzir muito e ninguém pergunta se há motoboys; a pizza chega fria. Organizada por processos, a produção passa a considerar os motoboys, e o comercial, os pizzaiolos.
+> **Erro clássico:** dizer que a gestão por processos **elimina** a estrutura funcional. Ela a mantém e a integra.
+
+> [!info]- Ponte
+> - [[#Cadeia de valor e os 6Es do desempenho]] e [[#Porter: cinco forças, estratégias genéricas e cadeia de valor]]: a cadeia de valor de Porter, com atividades primárias e de apoio.
+> - [[#Teoria dos Sistemas]]: entrada, processamento e saída.
+> - [[#Departamentalização: tipos, vantagens e desvantagens]]: a departamentalização funcional e a por processos.
+
+### Guia BPM CBOK e áreas de conhecimento
+- [ ] status [dom:: 0] [peso:: 2]
+
+**O guia** (PDF p. 13): corpo comum de conhecimento sobre gerenciamento de processos de negócio (BPM), hoje na **versão 4.0**; as bancas ainda cobram a 3.0. É um guia de **boas práticas**, <mark style="background:#fff88f">**não** é uma metodologia</mark>.
+
+**BPM** (p. 13–14): na v3, **disciplina gerencial** que integra estratégia e objetivos às expectativas dos clientes com foco em processos **ponta a ponta**; na v4, abordagem disciplinada para identificar, projetar, executar, documentar, medir, monitorar e controlar processos, automatizados ou não.
+
+**As 9 áreas de conhecimento** (p. 14–17):
+
+| # | Versão 3.0 | Versão 4.0 |
+| --- | --- | --- |
+| 1 | Gerenciamento de processos de negócio (base das demais) | idem |
+| 2 | Modelagem de processos | idem (inclui o **repositório** de processos) |
+| 3 | Análise de processos (**AS-IS**, o atual) | idem |
+| 4 | Desenho de processos (**TO-BE**, o futuro) | idem |
+| 5 | Gerenciamento de desempenho de processos | **Medição** do desempenho de processos |
+| 6 | Transformação de processos (melhoria, redesenho, reengenharia, mudança de paradigma) | Transformação de processos de negócio |
+| 7 | Organização do gerenciamento de processos | **Tecnologia e transformação** (iBPMS, RPA, *blockchain*, IA, IoT) |
+| 8 | Gerenciamento corporativo de processos | **Organização e cultura** (governança, Centro de Excelência) |
+| 9 | Tecnologias de BPM | Gerenciamento corporativo de processos (EPM: portfólio, maturidade) |
+
+Na v3, as áreas 7 e 8 formam a **perspectiva organizacional**; as demais, a **perspectiva de processo** (p. 15). A diferença entre AS-IS e TO-BE é o **espaço de melhoria** (p. 15).
+
+**Conceitos-chave do guia** (p. 18–19), entre eles: BPM é **disciplina gerencial** e capacidade interna; **não** prescreve metodologia nem ferramenta; trata o trabalho ponta a ponta e o "o quê, onde, quando, por quê, como e por quem"; processos se gerenciam em **ciclo contínuo**; a **tecnologia apoia, não lidera**; implementar BPM é decisão **estratégica** e exige patrocínio da alta liderança.
+
+### Elementos, dono do processo e tipos de processos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Elementos** (PDF p. 22–23): entradas, **fluxo** (métodos de transformação), saídas, **rotas**, custo, **valor agregado** (saída menos entrada: insumo de R$ 10 vira produto de R$ 25, agrega R$ 15), clientes e fornecedores externos e internos, atividades, tarefas, recursos, **atores**, regras de negócio, **eventos** (delimitam início, meio e fim), eficácia, tempos (**tempo de ciclo**: da entrada à saída de uma atividade) e metas.
+
+**Dono (gestor) do processo** (p. 23–25): o que mais diferencia a empresa por processos da funcional (Sordi). Gere equipe **multidisciplinar**, precisa de visão sistêmica e tem função **perene** (o gestor de projeto é temporário). Pelo CBOK, pode ser **uma pessoa ou um grupo**, em tempo integral ou parcial, e responde continuamente pelo desenho, execução e desempenho. Responsabilidades (Sordi): garantir recursos, medir o desempenho, capacitar e coordenar a evolução.
+
+**Gerente do processo** (p. 25): nas organizações mais **maduras**, é **subordinado** ao dono; coordena o dia a dia, mede e monitora as métricas e lidera as iniciativas de transformação.
+
+**Processo × projeto** (p. 24): processo é **perene**, rotineiro, de ciclo contínuo; projeto é **temporário**, com início, meio e fim, para um produto **único**.
+
+**Tipos pelo CBOK** (p. 27–28):
+
+| Tipo | O que faz | Valor | Peso típico |
+| --- | --- | --- | --- |
+| **Primário** (essencial, finalístico) | atividades essenciais da missão; interfuncional ponta a ponta | **direto** ao cliente; forma a cadeia de valor | **20%** |
+| **Suporte** (apoio, secundário) | gerencia recursos e infraestrutura dos primários; "invisível" ao cliente | a outros processos | **70%** |
+| **Gerencial** | mede, monitora, controla; garante metas financeiras, operacionais, regulatórias e legais | não direto | **10%** |
+
+**Outras classificações** (p. 29–31):
+- **Gonçalves**: de **negócio** (≈ primários), **organizacionais** (≈ suporte) e **gerenciais**.
+- Só **primários × suporte** (o suporte engloba os organizacionais e os gerenciais).
+- **Verticais** (dentro de uma unidade; planejamento e orçamento, alocação de recursos escassos) × **horizontais** (cortam departamentos; os primários são exemplo).
+- **Internos** × **externos** (interorganizacionais, também chamados transversais).
+- **Críticos** (processos-chave): os de maior impacto no resultado e no cliente.
+
+> [!tip]- Lupa: primário × suporte
+> **A ideia:** o teste é o impacto **imediato** na experiência do cliente. Só entra no primário o que o cliente sente na hora.
+> **Passo a passo** (exemplos do PDF, p. 27–28): fabricar o smartphone e o atendimento no banco são primários; selecionar pessoal, comprar insumos e a contabilidade são suporte; definir metas e monitorar são gerenciais.
+> **Erro clássico:** inverter os percentuais. O suporte é o maior bloco (70%), não o primário (20%).
+
+> [!info]- Ponte
+> - [[P1 - Administração e Governança Pública#Gestão de processos e de projetos]]: a mesma distinção no setor público.
+
+### Níveis de detalhamento e de maturidade
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Níveis de detalhamento** (PDF p. 32–33), do mais amplo ao mais detalhado:
+
+| Nível | Característica |
+| --- | --- |
+| **Macroprocesso** | conjunto de processos de alto impacto, ligado à missão; **menor** detalhamento |
+| **Processo** | conjunto de subprocessos ou de atividades inter-relacionadas |
+| **Subprocesso** | parte específica do processo, desdobrada em fluxo menor |
+| **Atividade** | conjunto de tarefas; diz **o que** fazer |
+| **Tarefa** | menor nível do mapeamento; diz **como** fazer; **maior** detalhamento |
+
+⚠️ Alguns autores excluem o subprocesso; a prova pode trazer só 4 níveis (macroprocesso > processo > atividade > tarefa) (p. 33).
+
+**Maturidade** (p. 35–40):
+
+| Modelo | Níveis |
+| --- | --- |
+| **CBOK 2.0** | 1 Inicial (ad hoc) · 2 Gerenciado (repetível na unidade) · 3 Padronizado (melhores práticas consolidadas) · 4 Previsível (gestão estatística, prevê o resultado durante a execução) · 5 Otimizado (inovação fecha os *gaps*) |
+| **CBOK 3.0** (baseado no CMMI) | 1 Inicial (depende de "heróis") · 2 Gerenciado (métricas; gestão de projetos) · 3 Definido (métricas ponta a ponta, foco no cliente) · 4 Gerenciado quantitativamente (planejamento estatístico da qualidade) · 5 Em otimização (gestão e medição fundidas; prevenção de defeitos e inovação) |
+| **CBOK 4.0** (Champlin) | 1 Inicial (ad hoc) · 2 Repetível (estáveis) · 3 Definido (padronizados) · 4 Gerenciado (medidos) · 5 Otimizado (eficazes) · **6 Integrado** (coordenados) |
+| **SDPS** | 1 Modelados · 2 Simulados · 3 Emulados · 4 Encenados · 5 **Interoperados** (além das fronteiras da organização, como em políticas públicas) |
+
+⚠️ Só o CBOK 4.0 tem **6** níveis (p. 38).
+
+### Ciclo de vida do gerenciamento de processos
+- [ ] status [dom:: 0] [peso:: 2]
+
+O processo é gerido em **ciclo contínuo** (feedback "sem fim") para manter a integridade e permitir a transformação (PDF p. 42).
+
+| CBOK 2.0 e 3.0 (p. 42–43) | CBOK 4.0 (p. 44–45) | SDPS (p. 46–47) |
+| --- | --- | --- |
+| 1 Planejamento (alinhamento estratégico, papéis, patrocínio) | 1 Alinhar estratégia e metas | 1 Modelagem (valores, papéis dos elementos, sincronias) |
+| 2 Análise (AS-IS) | 2 Arquitetar mudanças (modelar, analisar, desenhar, medir) | 2 Simulação (dados estatísticos estimados, cenários) |
+| 3 Desenho e modelagem | 3 Desenvolver iniciativas (planos de treinamento, mudança, projeto, tecnologia, benefícios) | 3 Emulação (dados reais + estimados; turma-piloto) |
+| 4 Implementação | 4 Implementar mudanças | 4 Encenação (a "vida real") |
+| 5 Monitoramento e controle (gerenciamento de desempenho) | 5 Medir o sucesso (benefícios alcançados × planejados) | |
+| 6 Refinamento (transformação) | | |
+
+- No CBOK 4.0, concluída a iniciativa, o **dono do processo** assume o controle, e a melhoria contínua reinicia o ciclo se o resultado ficar abaixo do esperado (p. 45).
+- No SDPS, a **encenação** é a única etapa que nunca falta: ocorre com ou sem modelagem, simulação e emulação (p. 47).
+
+> [!tip]- Lupa: o ciclo do SDPS
+> **A ideia:** cada etapa traz mais realidade ao modelo: desenho no papel → números estimados → números reais misturados → execução.
+> **Passo a passo** (exemplo do PDF, p. 48): decidir estudar e listar valores, impactos, insumos (PDF, videoaula) e infraestrutura é modelagem; descobrir que aprovados estudam 8 h líquidas e montar cenários é simulação; cruzar isso com as 4 h que você realmente tem é emulação; começar a estudar é encenação.
+> **Erro clássico:** confundir simulação (só dados **estimados**) com emulação (dados **reais** junto dos estimados).
+
+> [!info]- Ponte
+> - [[#Etapas do processo de controle]]: medir, comparar e corrigir reaparece no monitoramento e no refinamento.
+
+### Mapeamento e modelagem; fluxogramas
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Mapeamento** (PDF p. 49–50): levantar tarefas, atividades, papéis e responsabilidades e desenhar o "mapa" do passo a passo **atual**. É a **primeira** etapa para implantar a gestão por processos. **Modelagem**: retratar o **AS-IS** e desenhar o **TO-BE** para otimizar.
+
+⚠️ Alguns autores tratam os termos como **sinônimos**; outros põem o mapeamento **dentro** da modelagem ("identificação, mapeamento, análise e redesenho") (p. 50–51).
+
+**Vantagens** (p. 51): compreender o impacto do processo e o negócio, facilitar monitoramento, aumentar eficiência e produtividade, reduzir custos, identificar fatores críticos e problemas, padronizar e mostrar a inter-relação das unidades.
+
+**Abordagens pelo CBOK** (p. 51–52):
+
+| Abordagem | Como | Quando |
+| --- | --- | --- |
+| **Top-down** | do abrangente ao específico | áreas funcionais; comunica a visão por processos |
+| **Bottom-up** | do específico ao abrangente | processos curtos; organização sem processos documentados |
+| **Middle-out** (inside-out) | começa pelos processos-**chave** e expande; costuma ser complementada pela bottom-up | dificuldade: identificar os processos-chave |
+
+**Três níveis de representação** (p. 53): **diagrama** (fluxo básico) → **mapa** (mais detalhes: atores, regras, eventos) → **modelo** (alto detalhamento técnico e precisão, estado atual ou futuro e recursos). O analista deve entender **FEPSC** (fornecedor, entrada, processo, saída, cliente) (p. 52).
+
+**Fluxograma** (diagrama de processos, p. 54–60): gráfico com símbolos que mostra a sequência do trabalho. Vantagens (Cury): mostra todos os componentes, é simples, localiza deficiências, aplica-se a qualquer sistema e evidencia alterações.
+
+| Tipo | Característica |
+| --- | --- |
+| **Vertical** | formulário **padronizado** de fácil preenchimento; rotinas **dentro** de uma unidade |
+| **Administrativo** (de rotinas) | mesmos símbolos, sem formulário; mais liberdade; deve ser **precedido** do vertical |
+| **Global** (de colunas) | órgãos em **colunas**; transmite o fluxo a toda a organização; desenhado depois de racionalizado o processo |
+
+Não há padronização dos símbolos do fluxograma: cada autor usa os seus (p. 60).
+
+> [!warning]- Pendência
+> Os exemplos de fluxograma e as tabelas de símbolos de Cury e Chinelato Filho (PDF p. 56–65) são imagem; conferir no PDF.
+
+### Técnicas de modelagem e de coleta de dados
+- [ ] status [dom:: 0] [peso:: 2]
+
+As técnicas servem ao setor privado e ao público e são **complementares**, não excludentes (PDF p. 52).
+
+**BPMN** (p. 67–68): **padrão internacional** de notação, a mais aceita, criado para ser linguagem comum da modelagem. Quatro grupos de símbolos:
+
+| Grupo | Função | Forma |
+| --- | --- | --- |
+| **Atividades** | o trabalho executado | retângulo de cantos **arredondados** |
+| **Eventos** | delimitam ocorrências (início, fim) | **círculo** |
+| **Gateways** ("gatilhos") | pontos de desvio e decisão | **losango** |
+| **Conectores** | ligam os elementos | linhas e setas |
+
+**Outras técnicas** (p. 72–79):
+- **Blueprinting** (Shostack): fluxograma do **serviço** sob o ponto de vista do **cliente**, com foco nos pontos de contato. Tem 5 faixas (Fitzsimmons): evidências físicas, ações do cliente, linha de frente (*onstage*), retaguarda (*backstage*) e processos de apoio, separadas pelas linhas de **interação** (cliente × linha de frente), de **visibilidade** (linha de frente × retaguarda) e de interação **interna** (acima do apoio).
+- **SIPOC** (FIPSC): fornecedor, entrada, processo, saída, cliente; confere se as entradas batem com as saídas dos processos anteriores e se as saídas batem com o que os seguintes esperam.
+- **Mapofluxograma**: fluxograma desenhado **sobre a planta** (layout); mostra a movimentação física dos materiais.
+- **Mapeamento *lean***: foco no **tempo** entre atividades; elimina o que não agrega valor.
+- **Ishikawa** (causa-efeito, espinha de peixe): causas em **6M** (mão de obra, método, materiais, máquinas, mensuração, meio ambiente) ou **4M** (os quatro primeiros); as duas versões valem na prova.
+- **Diagrama homem-máquina**: etapas entre operador e máquina, para reduzir o tempo improdutivo.
+- **IDEF**: família de métodos (IDEF0 funções, IDEF1 dados, IDEF8 interface).
+
+**Coleta de informações pelo CBOK** (p. 81–83):
+- **pesquisa** em documentos;
+- **entrevista** estruturada (fechadas), não estruturada (abertas) ou semiestruturada;
+- **workshop** estruturado: rápido, gera senso de propriedade, pode ser caro;
+- **videoconferência**: melhor em grupos pequenos;
+- **observação direta**: vê em primeira mão, mas tem amostra pequena e o executor pode agir para o observador;
+- **fazer em vez de observar**: tarefas repetitivas;
+- **análise de vídeo**;
+- **simulação de atividades**.
+
+> [!tip]- Lupa: as três linhas do blueprint
+> **A ideia:** cada linha separa quem o cliente vê de quem ele não vê.
+> **Passo a passo** (exemplo ilustrativo, sem lastro): na oficina de computadores, o cliente entrega o notebook ao atendente (cruza a linha de **interação**); o técnico conserta nos fundos (abaixo da linha de **visibilidade**); o sistema de estoque de peças fica abaixo da linha de interação **interna**.
+> **Erro clássico:** trocar a linha de interação (cliente × linha de frente) pela de visibilidade (linha de frente × retaguarda).
+
+> [!warning]- Pendência
+> Os símbolos e exemplos de BPMN (PDF p. 68–71), o exemplo de blueprint (p. 73), a matriz SIPOC (p. 74), o mapofluxograma (p. 76), o Ishikawa e o homem-máquina (p. 77–78) são imagem; conferir no PDF.
+
+### Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Melhoria de processos (BPI)** (PDF p. 83): iniciativa para alinhar processos à estratégia e ao cliente. É **incremental** e **contínua**: soma ajustes específicos, sem refazer o processo.
+
+**Lean** (p. 83–84): reduzir desperdício e focar o cliente (coisa certa, lugar certo, hora certa, quantidade certa). Princípios do CBOK: qualidade na primeira vez, zero defeito, resolver na **fonte**, maximizar recursos, processamento **puxado** pela demanda, flexibilidade e relação longa com fornecedores. **7 desperdícios**: espera, movimentação, superprodução, transporte, defeitos, estoque e processamento sem valor.
+
+**TQM** (p. 85): práticas da organização inteira para satisfazer ou exceder o cliente; expectativas pensadas **de fora para dentro**; foco em medição e controle.
+
+**PDCA** (p. 85): 4 etapas em ciclo **contínuo** de melhoria.
+
+**Seis Sigma** (p. 86–87): reduzir a **variabilidade** com dados estatísticos, com foco na satisfação do cliente. Defeito é tudo o que está fora da especificação do cliente; em seis sigmas, no máximo **3,4 defeitos por milhão** de oportunidades.
+
+| Método | Para quê | Etapas |
+| --- | --- | --- |
+| **DMAIC** | melhorar processo **existente** | Definir, Medir, Analisar, **Melhorar** (*Improve*), Controlar |
+| **DMADV** | criar processo **novo** | Definir, Medir, Analisar, **Desenhar**, **Verificar** |
+
+**Benchmarking** (p. 87–88): estudar e comparar as práticas próprias com as **melhores** do mercado, de forma contínua e sistemática.
+
+**Rummler e Brache** (melhoria do desempenho humano, p. 88): redefinir processos críticos **interfuncionais** e integrar o desempenho individual aos níveis da organização numa matriz de desempenho.
+
+**MAMP** (p. 88–90), em 8 passos: identificação do problema → observação → análise de causas → plano de ação → execução → verificação → **padronização** → conclusão. Associa-se ao PDCA. Scartezini apresenta versões de 5 e de 9 etapas; a última, **normatização**, gera o POP.
+
+**Brainstorming** (p. 91): gerar o maior número de ideias sem crítica; serve para diagnosticar a situação atual.
+
+> [!tip]- Lupa: DMAIC × DMADV
+> **A ideia:** as três primeiras letras são iguais (Definir, Medir, Analisar); o fim diz se o processo já existe.
+> **Passo a passo:** reduzir os erros do cadastro que já roda pede **I**mprove + **C**ontrol (DMAIC); montar o atendimento de um serviço novo pede **D**esign + **V**erify (DMADV) — exemplo ilustrativo (sem lastro).
+> **Erro clássico:** usar o DMAIC para processo novo, ou ler o "I" como "implementar" (é *Improve*, melhorar).
+
+> [!warning]- Pendência
+> As etapas do PDCA (PDF p. 85), a matriz de Rummler e Brache (p. 88) e o MAMP × PDCA (p. 89) são imagem; conferir no PDF.
+
+> [!info]- Ponte
+> - [[#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: o benchmarking aparece também como ferramenta do diagnóstico estratégico.
+> - [[#Funcionamento, disfunções e decisão em grupo]]: o brainstorming como técnica de decisão em grupo.
+
+### Redesenho, reengenharia e mudança de paradigma
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Abordagem | O que faz (PDF p. 94–96) | Base |
+| --- | --- | --- |
+| **Melhoria** | ajustes incrementais e contínuos | o processo atual |
+| **Redesenho** | repensar **ponta a ponta** o que o processo faz, de forma holística | ainda sobre os **conceitos fundamentais** do processo existente |
+| **Reengenharia** (BPR) | repensar fundamental e redesenho **radical** para melhorias **dramáticas**; "parte do zero", descarta os processos existentes; foco em processos e valor ao cliente, não em tarefas | nenhuma |
+| **Mudança de paradigma** | reinventar-se de forma contínua e permanente, não só em crise; busca "**não competir**", ser a única opção, com monopólio temporário | exige ambiente que encoraje interações criativas e mobilize o conhecimento tácito |
+
+> [!tip]- Lupa: redesenho × reengenharia
+> **A ideia:** os dois mexem no processo inteiro; o que muda é se o ponto de partida sobrevive.
+> **Passo a passo** (exemplo ilustrativo, sem lastro): rever o fluxo de restituição do início ao fim, mantendo as mesmas etapas básicas, é redesenho; abolir o pedido e restituir automaticamente com o cruzamento de dados é reengenharia.
+> **Erro clássico:** dizer que o redesenho "parte do zero". Quem parte do zero é a reengenharia; o redesenho conserva os fundamentos.
+
+> [!info]- Ponte
+> - [[#- Teoria do Desenvolvimento Organizacional e Mudança Organizacional;]]: mudança incremental × radical.
+
+### ISO 9000 e princípios da gestão da qualidade
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Família ISO 9000** (PDF p. 96–97): normas internacionais que definem um modelo de gestão da qualidade.
+
+| Norma | Conteúdo |
+| --- | --- |
+| **ISO 9000** | fundamentos e vocabulário |
+| **ISO 9001** | **requisitos** do sistema e certificação |
+| **ISO 9004** | diretrizes para o sucesso sustentado |
+| **ISO 19011** | diretrizes de **auditoria** de sistemas de gestão |
+
+⚠️ <mark style="background:#fff88f">O certificado **não garante** a qualidade do produto</mark>: atesta só que a organização adota a padronização e os princípios da norma. É requisito **necessário, mas não suficiente** (p. 97).
+
+**Os 7 princípios** (p. 97–98): foco no **cliente**; **liderança**; **engajamento** das pessoas; **abordagem de processo**; **melhoria**; decisão baseada em **evidências**; gestão de **relacionamento**.
+
+### Estatística aplicada aos processos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**População × amostra** (PDF p. 99): a população é o conjunto de todos os itens; a amostra é um subconjunto.
+
+| Controle | Vantagem | Indicado quando |
+| --- | --- | --- |
+| **Censitário** (todos os itens, p. 100) | elimina a variabilidade amostral (precisão) | população pequena; amostra quase do tamanho da população; precisão alta exigida |
+| **Por amostragem** (p. 100–101) | mais barato e rápido | censo caro demais; população "infinita"; informação urgente |
+
+**Medidas** (p. 101–104), com os dados do PDF (1, 2, 2, 4, 5, 5, 6, 7, 7, 7, 9):
+- **média**: 55 / 11 = **5**;
+- **mediana**: valor central da série ordenada, aqui o 6º = **5**; com número par de itens, média dos dois centrais;
+- **moda**: o mais frequente = **7**;
+- **amplitude**: 9 − 1 = **8**;
+- **desvio-padrão**: raiz da média dos quadrados dos desvios = √(64/11) ≈ √5,81 ≈ **2,41**.
+
+Desvio-padrão alto indica processo **impreciso**, com resultados longe da média; média e desvio mostram se o processo é estável (p. 104).
+
+### Automação de processos: BPMS e iBPMS
+- [ ] status [dom:: 0] [peso:: 2]
+
+**BPMS** (PDF p. 104–105): conjunto de ferramentas automatizadas de suporte ao BPM. Modela, executa, controla e monitora processos e une o ambiente de negócio à TI. O principal motivo é gerar aplicações rapidamente, reduzindo a carga sobre a área de TI. Vantagens: mudanças rápidas por desenho e teste iterativos, velocidade, qualidade (regras externalizadas e testadas) e flexibilidade.
+
+**iBPMS** (p. 105): as mesmas funções do BPMS com recursos a mais: análise de dados em **tempo real** e modelos preditivos, integração com mídias sociais (*big data*), suporte **móvel** e processamento de vídeo, áudio e mapas; inclui **mineração de processos** e suporta as "operações inteligentes de negócio" (IBO).
+
+> [!info]- Ponte
+> - [[#Guia BPM CBOK e áreas de conhecimento]]: na v4, o iBPMS está na área Tecnologia e transformação.
+
 ## - Gestão de Projetos e PMBOK
 - [ ] status [dom:: 2] [peso:: 2]
 
