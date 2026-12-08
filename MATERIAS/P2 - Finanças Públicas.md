@@ -67,6 +67,18 @@ Não existia como disciplina autônoma no edital baiano de 2019, mas é bloco es
 
 Concessão: transfere por tempo determinado o direito de explorar a atividade, com as obrigações (rodovias com pedágio). Privatização: venda definitiva (p. 52). Objetivos da regulação: bem-estar do consumidor, eficiência produtiva e alocativa, distribuição justa da renda e redução de externalidades negativas (p. 52–53).
 
+> [!example]- Cobrado em prova — FGV (PDF 9 do Estratégia RFB, edição atual)
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. E, V-V-V-F):** seleção adversa = um lado não observa o **tipo** do outro (pode sumir o mercado); risco moral = não observa as **ações** (seguro reduz o cuidado); *lemons*: os carros ruins expulsam os bons; seleção adversa e risco moral **não** são o mesmo problema (p. 106).
+> - **FGV 2025 · CAGE-RS · Auditor do Estado (gab. C, F-V-V):** "uma parte tem mais informação" define assimetria em geral, não risco moral (que é mudança de comportamento depois do contrato); seleção adversa expulsa os produtos bons; financiar defesa nacional corrige o problema do carona (p. 109).
+> - **FGV 2024 · Câmara dos Deputados · Analista (gab. A):** a assimetria pode levar à seleção adversa: o lado desinformado compra o pior produto (p. 112).
+> - **FGV 2022 · TCU · AUFC (gab. E):** firma regulada que declara custos inflados que o regulador não vê = **seleção adversa** (problema pré-contratual); o regulador desenha mecanismos para a firma revelar o custo (p. 133–134).
+> - **FGV 2024 · ALESC · Analista Legislativo (gab. E):** falhas de mercado **não** decorrem da eficiência do mercado (é o oposto) (p. 115).
+> - **FGV 2024 · ALETO · Analista Legislativo (gab. E):** não existe função "promocional"; as funções são alocativa, distributiva e estabilizadora (p. 113).
+> - **Estabilizadora:** inflação baixa e estável (ALEP 2024, gab. D, p. 114); controle da demanda agregada contra crises inflacionárias ou recessivas (TCE-ES 2023, gab. C, p. 126); controle da demanda por austeridade fiscal (Pref. BH 2023, gab. C, p. 127); inflação, emprego e crescimento via políticas monetária, cambial e fiscal (SEFAZ-AM 2022, gab. E, p. 137); estimular a economia em recessão com fiscal contracíclica (TCE-TO 2022, gab. A, p. 138); com preços subindo, cortar gastos para conter o consumo (Senado 2022, gab. C, p. 139); política monetária para inflação baixa (ALE-RO 2018, Consultor, gab. C, p. 144); preço dos combustíveis pela cotação internacional, que o PDF chama de "desestabilizadora", mas é a melhor alternativa (ALE-RO 2018, Analista, gab. A, p. 144).
+> - **Alocativa:** corrigir falhas de mercado (Câmara de Fortaleza 2024, gab. D, p. 116); regular serviços de utilidade pública prestados por concessionárias (CGE-PB 2024, gab. A, p. 117); fornecer bens públicos de forma eficiente para compensar as falhas (SEFAZ-AM 2022, gab. A, p. 138). **Não** é alocativa conceder deduções no IR (CGE-SC 2023, gab. E, p. 125) nem a tributação progressiva para realocar renda entre classes ou regiões, que é distributiva (SEFAZ-ES 2022, gab. E, p. 135).
+> - **Distributiva:** políticas assistenciais contra a pobreza (Pref. SJC 2024, gab. B, p. 116); progressividade do IR (DPE-RS 2023, gab. A, p. 126); combate a desequilíbrios sociais e regionais (SEFAZ-AM 2022, gab. A, p. 137). Política financiada pela sociedade como um todo é **distributiva**; financiada pelos mais ricos seria **redistributiva**: aparelhos auditivos gratuitos para crianças (Pref. Niterói 2018, gab. A, p. 143).
+> - **Questões de relacionar (o padrão é sempre o mesmo):** bem público, infraestrutura, subsídio a escola ou crédito fiscal por cortar carbono e voto revelando preferências → **alocativa**. Redistribuição, previdência progressiva, imposto sobre herança, grandes fortunas, tributo destinado à saúde dos pobres e Gini → **distributiva**. Fundo que suaviza o preço dos combustíveis, PPE/PSE, emprego com preços estáveis, metas de inflação e estímulo à oferta → **estabilizadora**. Fontes: Câmara 2023 (gab. A, p. 127–128), PC-AM 2022 (gab. E, p. 135–136), Senado 2022 (gab. A, p. 140), CODEBA 2015 (gab. E, p. 146–147), IBGE 2016 (gab. E, p. 148), TCM-SP 2015 (gab. B, p. 149), DPE-RO 2015 (gab. A, V-V-V: segurança pública = alocativa; grandes fortunas = distributiva; reduzir custo de admissão para elevar emprego = estabilizadora, p. 150), DPE-RJ 2014 (gab. A, p. 150–151) e ALBA 2014 (FHC e o fim da inflação = estabilizadora; Lula e a redução da pobreza = distributiva, gab. D, p. 151).
+
 > [!info]- Ponte
 > [[P1 - Micro e Finanças Públicas#- Eficiência econômica;]] — eficiência de Pareto e os teoremas do bem-estar, que as falhas de mercado violam. [[#Teoria da tributação: eficiência, equidade, progressividade]] — o IR progressivo como instrumento distributivo. [[#Política fiscal e ciclo econômico]] — o instrumental da função estabilizadora. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q75]] — função alocativa em prova.
 
@@ -143,8 +155,57 @@ Qualquer medida do governo para reduzir externalidade negativa ou incentivar a p
 
 **Monopólio natural.** Barreira das economias de escala, peso morto e regulação (p = CMe como melhor solução prática) estão em [[P1 - Micro e Finanças Públicas#Monopólio e monopsônio]].
 
+> [!example]- Cobrado em prova — FGV (PDF 9 do Estratégia RFB, edição atual)
+> - **FGV 2024 · TCE-RR · Auditor Substituto (gab. C):** bens públicos como a defesa são não rivais e não excludentes, o que desestimula a oferta privada (carona) (p. 110).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. D):** bem público é não rival e não excludente (p. 134). Ver também a SEFAZ-BA 2022 (gab. E, fogos de artifício: ninguém é impedido e ninguém reduz a disponibilidade, p. 132) e a SEFAZ-RJ 2011 (gab. D, não excludentes, p. 151).
+> - **FGV 2023 · SEFAZ-MG · AFRE (gab. D):** não é possível impedir o usufruto de um cidadão. É a Q73 do callout "Prova anterior" acima (p. 121).
+> - **FGV 2024 · Câmara dos Deputados · Analista (gab. A):** bem público é não excludente e não rival; o semipúblico pode ser parcialmente excludente e ter rivalidade em certas condições (p. 113).
+> - **FGV 2024 · CM-SP · Consultor (gab. E):** bens meritórios (Musgrave) admitem exclusão e, ainda assim, são providos pelo setor público (p. 111). **FGV 2023 · Pref. Rio · Analista (gab. B):** educação é o exemplo de exclusividade parcial e rivalidade variável (p. 119). **FGV 2022 · CGU · AFC (gab. E):** os meritórios geram externalidades positivas, e o governo pode estimulá-los com subsídio à produção privada (p. 129–130).
+> - **FGV 2022 · Senado Federal · Consultor (gab. B, V-V-F):** o mercado é ineficiente na provisão de bens públicos por não haver exclusão; os caronas exigem provisão e financiamento pelo governo via impostos; III falsa (p. 130–131).
+> - **FGV 2017 · SEFIN-RO · Auditor Fiscal (gab. A):** a rua inaugurada deixa de ser bem público no trânsito porque o uso excessivo a torna **rival** (p. 145). **FGV 2016 · SMF Cuiabá · Auditor Fiscal (gab. D):** refrigerante reposto do estoque = bem privado; parque público sujo por falta de cuidado = bem rival (p. 147).
+> - **FGV 2024 · ALESC · Analista Legislativo (gab. A):** vacinação em massa pelo SUS é bem público com externalidade positiva: protege também quem não pode se vacinar (p. 114–115).
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. C):** com direitos de propriedade definidos e possibilidade de troca, cria-se um mercado da externalidade (direitos de poluir) e cada firma enfrenta o custo social (p. 107).
+> - **FGV 2023 · CGE-SC · Auditor (gab. C):** a externalidade negativa torna inválido o 1º Teorema do Bem-Estar (p. 120–121). **FGV 2023 · CGE-SC · Auditor (gab. B):** Coase: sem custos de transação, a negociação chega ao nível eficiente qualquer que seja a distribuição dos direitos (p. 121).
+> - **FGV 2023 · SEFAZ-MG · AFRE (gab. C, F-V-V):** o Estado também intervém em externalidades **positivas**; multas mitigam as negativas; a tragédia dos comuns é externalidade. É a Q74 do callout "Prova anterior" acima (p. 122–123).
+> - **FGV 2022 · Senado Federal · Consultor (gab. A, V-V-V):** 1º teorema com concorrência, informação completa e preferências localmente não saciáveis; com externalidades, direitos de propriedade definidos permitem trocas eficientes; com preferências quase-lineares, a quantidade eficiente da externalidade independe da distribuição dos direitos (p. 131–132).
+> - **FGV 2021 · TJ-RO · Analista (gab. E, II e III):** externalidade negativa afeta outros agentes; educação é externalidade positiva. I errada: a externalidade positiva se **subsidia**, não se tributa (p. 141). **FGV 2021 · TJ-RO · Analista (gab. E):** com externalidade negativa, o custo marginal social excede o privado (p. 142).
+
 > [!info]- Ponte
 > [[#Funções do Estado e falhas de mercado]] — a função alocativa que oferta os bens públicos e corrige externalidades. [[#Federalismo fiscal e repartição de competências]] — Tiebout é argumento a favor da descentralização fiscal. [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q91]] e [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q95]] — Pigou × Coase e a teoria pigouviana do bem-estar. [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q46]] — Tiebout e os bens públicos locais. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q73]] — bens públicos e externalidades. [[P1 - Micro e Finanças Públicas#- Eficiência econômica;]] — o 1º teorema do bem-estar supõe ausência de externalidades.
+
+### Falhas de governo: Escolha Pública, captura e rent seeking
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 9 "Falhas de mercado… papel do governo", item 9.18 (prof. Celso Natale). As páginas são as do PDF em `inbox/RFB/Economia-Financas-Publicas/`.*
+
+**O que é (p. 56).** Assim como o mercado, o governo falha: a intervenção <mark>mantém, agrava ou cria</mark> uma ineficiência, ou <mark>custa mais do que o benefício</mark> que gera. Outros nomes: falhas de Estado, falhas de não mercado.
+
+**De onde vem (p. 56–57).** A <mark>Teoria da Escolha Pública</mark> (*Public Choice*), de <mark>James Buchanan</mark> (Nobel de 1986) e <mark>Gordon Tullock</mark>, aplica a quem está dentro do Estado a mesma hipótese do interesse próprio: políticos querem se reeleger, burocratas querem poder e orçamento, grupos organizados querem vantagens. O governo deixa de ser um "corretor neutro".
+
+**As principais (p. 57).**
+
+| Falha | O que é |
+| --- | --- |
+| Informação limitada | o governo não conhece bem preferências, custos e consequências; pode ofertar bem público demais, de menos ou no lugar errado |
+| Controle limitado sobre o setor privado | decide a medida, não a reação: subsídio vira margem de lucro; controle de preços gera escassez e mercado paralelo |
+| Ineficiência burocrática (controle limitado sobre a burocracia) | quem formula não executa, e falta incentivo de lucro e de concorrência; <mark>Niskanen</mark>: o burocrata maximiza o orçamento do órgão |
+| <mark>Captura regulatória</mark> | (<mark>Stigler</mark>) a agência passa a servir aos regulados, poucos e organizados, contra os consumidores, muitos e dispersos |
+| <mark>Busca de renda (*rent seeking*)</mark> | (termo de <mark>Anne Krueger</mark>, a partir de Tullock) gastar recursos para obter do governo privilégios que geram renda sem criar riqueza: tarifa, subsídio, reserva de mercado, isenção; o lobby é desperdício social |
+| Limitações do processo político | horizonte eleitoral curto (benefício já, custo depois) e benefício concentrado com custo diluído |
+
+As quatro "limitadas" são a classificação de <mark>Joseph Stiglitz</mark>; captura e *rent seeking* são os exemplos práticos mais famosos (p. 57).
+
+⚠️ <mark>Falha de mercado é condição necessária, mas não suficiente</mark>, para intervir: a pergunta é se a intervenção deixa a sociedade melhor do que a falha deixaria. ⚠️ <mark>Captura regulatória, rent seeking e ineficiência burocrática são falhas de **governo**, não de mercado</mark>; a banca mistura as duas listas (p. 58).
+
+> [!tip]- Lupa: falha de mercado ou falha de governo?
+> **1. O que é.** Duas listas de ineficiência: uma nasce das trocas privadas, a outra da intervenção que deveria corrigi-las.
+> **2. Por que a banca cobra.** O PDF avisa que as bancas "adoram misturar as duas listas" (p. 58). Nas questões FGV do PDF 9 o tema ainda não apareceu; só em outras bancas.
+> **3. Como reconhecer.** Bens públicos, externalidades, assimetria de informação e poder de mercado são falhas de **mercado**. Captura, rent seeking, burocracia orçamento-maximizadora e miopia eleitoral são falhas de **governo**. Se o agente é político, burocrata ou regulador, é falha de governo.
+
+> [!info]- Ponte
+> - [[#Funções do Estado e falhas de mercado]]: as falhas de mercado que justificam a intervenção.
+> - [[#Bens públicos, externalidades e monopólio natural]]: a informação limitada sobre quanto bem público ofertar.
+> - [[P1 - Micro e Finanças Públicas#Monopólio e monopsônio]]: a regulação do monopólio natural, onde a captura acontece.
 
 ### Federalismo fiscal e repartição de competências
 - [ ] status [dom:: 2] [peso:: 3]

@@ -853,6 +853,24 @@ Função Leontief: a produção é o menor dos insumos. min(3, 5) = 3; min(3, 5.
 >
 > **O erro clássico.** Confundir <mark>rendimentos de escala</mark> (todos os fatores, grau da função) com <mark>rendimentos marginais decrescentes</mark> (um fator variável, o outro fixo). São conceitos diferentes: o primeiro mede o que acontece quando todos os fatores crescem na mesma proporção; o segundo, quando só um fator varia.
 
+> [!example]- Cobrado em prova — FGV (PDF 4, edição atual)
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. B):** Cobb-Douglas q = (LK)^0,5 e salário dobrando com r constante: na minimização de custo K*/L* = w/r, que **dobra**; a firma usa relativamente mais capital (p. 54).
+> - **FGV 2024 · Pref. SJC · Analista (gab. A, V-V-V):** produto marginal = produto a mais por unidade a mais do insumo; há fatores fixos; rendimento crescente = produção cresce mais que proporcionalmente aos fatores (p. 54–55).
+> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. D):** x^a·y^b com a + b > 1 tem retornos crescentes de escala (p. 56).
+> - **FGV 2024 · EPE · Analista (gab. A):** só I (função de produção) está certa. O produto marginal sai da **derivada**, não da integral (II); energia elétrica consumida na produção é custo **variável** (III) (p. 56–57).
+> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. D, F-V-F):** produto médio ≠ marginal em regra; o médio é máximo quando iguala o marginal; a TMST é entre **fatores**, não entre bens (p. 57).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. B):** trabalho → salário; terra → aluguel; capital → juros e lucros (p. 58).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. A, V-V-V):** a função de produção descreve a fronteira do conjunto de possibilidades de produção, dá o produto máximo dos insumos, e a tecnologia define os retornos de escala. O PDF tem ressalva ao 1º item (confunde com a FPP) (p. 59).
+> - **FGV 2022 · SEMSA Manaus · Especialista (gab. C):** o produto médio do trabalho é máximo quando o produto marginal o iguala (p. 60).
+> - **FGV 2021 · TJ-RO · Analista (gab. C):** isoquanta = combinações de capital e trabalho que produzem a mesma quantidade (p. 61).
+> - **FGV 2021 · FUNSAÚDE-CE · Analista (gab. A):** TTS = dy/dx = −PMg_x ÷ PMg_y (p. 62).
+> - **FGV 2021 · FUNSAÚDE-CE · Analista (gab. C):** retornos crescentes: 4f(x, y) < f(4x, 4y) (p. 63).
+> - **FGV 2018 · ALE-RO · Analista (gab. E, F-F-V):** f = xy é homogênea de grau 2: retornos **crescentes** (não constantes), e o produto marginal de cada insumo é constante (não decrescente) (p. 64).
+> - **FGV 2017 · IBGE · Analista Censitário (gab. D, II e III):** min {2K; 3L} tem retornos **constantes** (I errada); concorrência perfeita com muitos agentes e livre entrada; isoquanta (p. 65).
+> - **FGV 2015 · CODEBA · Economista (gab. B):** f = x² + y não é Cobb-Douglas; testando valores (dobrar x e y), os retornos são crescentes (p. 66).
+> - **FGV 2015 · IBGE · Tecnologista (gab. A):** retornos decrescentes = Cobb-Douglas com expoentes somando 0,9. Erradas: min {2K, L} e 5K + 4L (constantes); 0,7KL (grau 2) (p. 66–67).
+> - **FGV 2015 · DPE-RO · Analista (gab. D):** f = a + xy, com a constante positiva: retornos de escala **indefinidos** (dependem dos valores) (p. 67).
+
 > [!info]- Ponte
 > [[#Preferências e Curvas de Indiferença]] — a isoquanta é o análogo da curva de indiferença; Leontief e Cobb-Douglas aparecem nas duas teorias. [[#Custos]] — economias de escala nos custos, na mesma lógica.
     
@@ -955,6 +973,18 @@ Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg c
 >
 > **O erro clássico.** Esquecer que o custo fixo some na derivada (o CMg não tem α) ou dividir o CMg por q para achar o CVMe (o CVMe sai da divisão do CV, não do CMg).
 
+> [!example]- Cobrado em prova — FGV (PDF 5, edição atual)
+> - **FGV 2024 · CM-SP · Consultor Técnico Legislativo (gab. B):** no gráfico, A = CFM, B = CVM, C = CMg, e o custo médio fica **acima** do CVM (a distância entre eles é o CFM). O CMg corta CVM e CMe nos mínimos (p. 55–56). O gráfico não veio no texto convertido.
+> - **FGV 2024 · MACAEPREV · Analista (gab. B):** o CMg cruza o custo médio total no ponto mais baixo. Erradas: todos os fatores ajustáveis no curto prazo; produzir sempre que CMg = P (falta cobrir o CVMe); função de produção como relação inversa; lucro econômico sempre positivo (p. 57).
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. A):** economias de escala = custo médio de longo prazo decrescente. A C (duas plantas juntas mais baratas) descreve economia de **escopo** (p. 58).
+> - **FGV 2024 · Pref. SJC · Analista (gab. E):** o CVMe iguala o CMg quando a produção tende a zero (p. 59).
+> - **FGV 2021 · TJ-RO · Analista (gab. A):** C(q) = 25 + 0,5q → CMg = 0,5, constante; o custo médio cai (p. 60).
+> - **FGV 2018 · DPE-RJ · Técnico Superior (gab. B):** dobrando capital e trabalho (de 60 e 75 para 120 e 150) a produção vai de 20 para 35, menos que o dobro: deseconomias de escala, custo médio crescente e **abaixo** do CMg (p. 61–62).
+> - **FGV 2018 · ALE-RO · Analista (gab. D):** o CVMe cresce quando está abaixo do CMg. Erradas: CTMe sempre acima do CMg; CFMe crescente; CTMe nulo com produção nula (p. 63).
+> - **FGV 2016 · IBGE · Tecnologista (gab. C, I e III):** custo médio de longo prazo com todos os insumos variáveis (I); isocusto = combinações de insumos de mesmo custo (III). II errada: com economias de escala, dobrar a produção exige **menos** que o dobro do custo (p. 64).
+> - **FGV 2014 · DPE-RJ · Técnico Superior (gab. A):** com economias de escala o custo total médio cai no **longo prazo** ("escala" é longo prazo) (p. 65).
+> - **FGV 2011 · SEFAZ-RJ · Analista de Controle Interno (gab. C):** CT = 2Q³ − 3Q² − 12 → CMg = 6Q² − 6Q = 120 em Q = 5 (p. 65–66).
+
 > [!info]- Ponte
 > [[#Produção]] — CMg = w/PMg liga o custo ao produto marginal; as economias de escala dos custos espelham os rendimentos de escala da função de produção. [[#Equilíbrio do Consumidor]] — mesma lógica de tangência (aqui, isoquanta com isocusto). [[#- Conceitos básicos: Economia, escassez, escolha e custo de oportunidade;]] — custo de oportunidade.
 
@@ -1021,6 +1051,20 @@ O <mark>CVMe mínimo é o preço de encerramento</mark>, e a firma só produz no
 | Custos decrescentes (o mais raro) | economias externas de escala (insumo mais barato pela escala, avanço técnico do setor) | decrescente |
 
 **Longo prazo (p. 34–36).** No longo prazo todos os custos são variáveis (CMe = CVMe) e as firmas entram e saem livremente. Os custos já incluem o lucro normal (a remuneração dos donos); o que sobra é lucro extraordinário, que atrai entrantes, desloca a oferta para a direita e derruba o preço até que <mark>p = CMe e o lucro econômico seja zero</mark> (RT = CT, lucro normal). CEBRASPE/FUNPRESP (Certo): em concorrência perfeita não há lucro econômico no longo prazo.
+
+> [!example]- Cobrado em prova — FGV (PDF 6, edição atual)
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. B):** com produto marginal decrescente, o CMg (= w/PMg) sobe; a oferta de curto prazo é o trecho crescente do CMg **acima do CVMe**. Errada a E: diluir o custo fixo não faz o CMg cair (p. 49–50).
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. A):** a firma escolhe y com p = CMg(y) e só produz se p ≥ CVMe(y); senão, y = 0 (p. 51).
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. A):** em concorrência perfeita, o excedente total é máximo no equilíbrio. Erradas: imposto que mantém a soma dos excedentes; lucro econômico positivo no longo prazo; preço menor que o CMg (p. 52).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. B):** a condição de ótimo é p = CMg. A "p = RMg" é verdade em concorrência perfeita, mas não é a condição de produção ótima (p. 52–53).
+> - **FGV 2022 · TCU · AUFC (gab. D):** c(q) = 75 + q + 3q² → CMe mínimo em q = 5, com P = 31; demanda p = 141 − 0,5Q → Q = 220, 44 firmas. Com p = 161 − 0,5Q, Q = 260 e 52 firmas: entram **8** (p. 53–55).
+> - **FGV 2022 · SEFAZ-AM · Técnico de Arrecadação (gab. C):** c(q) = 10 + 2q + q² e P = 12 → 2 + 2q = 12, q = 5; lucro = 60 − 45 = 15 (p. 55–56).
+> - **FGV 2019 · Pref. Salvador · Especialista (gab. A):** em concorrência perfeita os produtores são tomadores de preço. Erradas: demanda individual negativamente inclinada; RMg ≠ preço; preço acima do CMg; markup positivo (p. 57).
+> - **FGV 2019 · DPE-RJ · Técnico Superior (gab. D):** C(q) = 2q³ − 2q² + 10,5q → CMe mínimo em q = 0,5, P = 10; Q = 3000 − 500 = 2.500 → N = 2.500 ÷ 0,5 = 5.000 firmas (p. 58–59).
+> - **FGV 2017 · IBGE · Analista Censitário (gab. C):** sem lucro econômico no longo prazo, RMg = CMg e livre entrada e saída = concorrência perfeita (RMg = CMg vale em todas as estruturas) (p. 60).
+> - **FGV 2016 · IBGE · Tecnologista (gab. D):** CT = 20Q³ − 400Q² + 2500Q → CMe = 20Q² − 400Q + 2500, mínimo em Q = 10: preço de longo prazo = 500 (p. 60–62).
+> - **FGV 2014 · ALBA · Auditor (gab. B, V-F-V):** no longo prazo a firma sai se P < CTMe (lá todo custo é variável); lucro é (P − **CMe**)·Q, não (P − CT)·Q; no longo prazo o lucro some e P = CMg = CTMe mínimo (p. 63).
+> - **FGV 2013 · TJ-AM · Analista (gab. B):** o preço não muda quando uma firma produz mais porque a demanda **individual** é perfeitamente elástica (p. 64).
 
 > [!info]- Ponte
 > [[#Custos]] — o CMg corta o CVMe e o CMe nos mínimos, e o lucro econômico inclui o custo de oportunidade. [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q94]] — lucro econômico zero no longo prazo considerando o custo de oportunidade. [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q58]] — receita e custo marginais na concorrência perfeita. [[#- Demanda e Oferta;]] — a oferta de mercado como soma horizontal.
@@ -1117,6 +1161,20 @@ O 2º e o 3º graus são cobrados só conceitualmente (p. 33–34).
 > Figura ilustrativa (sem lastro). Compare visualmente o ponto de fechamento no curto prazo ($P < CVMe_{\text{mín}}$), o lucro econômico zero no longo prazo competitivo e a formação de peso morto no monopólio ($P_M > P_C$ e $Q_M < Q_C$).
 > ![[Grafico - concorrencia perfeita x monopolio.svg]]
 
+> [!example]- Cobrado em prova — FGV (PDF 7, edição atual)
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. E, V-V-V):** monopolista com preço uniforme: RMg = CMg; preço como markup sobre o CMg que depende da elasticidade; P > CMg gera quantidade ineficiente e peso morto (p. 55–56).
+> - **FGV 2025 · CAGE-RS · Auditor (gab. C, II e III):** monopólio diante de monopsônio (governo comprando remédio): quantidade menor que na concorrência e preço possivelmente abaixo do monopólio puro (II); o preço final depende do poder de barganha (III). I errada: no monopsônio a quantidade sai de benefício marginal = **gasto marginal** do comprador, não do CMg do vendedor (p. 56–57).
+> - **FGV 2024 · Pref. SJC · Analista (gab. B):** o monopolista nunca opera na parte **inelástica** da demanda (lá a RMg é negativa). Erradas: P = CMg; markup sempre constante; oferta independente da demanda (p. 57–58).
+> - **FGV 2024 · Câmara dos Deputados · Analista (gab. B, I e III):** Q = 14 − 2P → RMg = 7 − Q; C = 2Q² − 18Q + 50 → CMg = 4Q − 18; Q = 5 (I) e P = 4,50, não 4,25 (II errada); preço maior que na concorrência (III) (p. 59–60).
+> - **FGV 2024 · ALETO · Analista Legislativo (gab. E):** o monopolista nunca tem peso morto positivo se a demanda for perfeitamente elástica (aí P = RMg = CMg). A A está errada porque ele opera, sim, na parte elástica (p. 61–62).
+> - **FGV 2023 · RFB · Auditor-Fiscal (gab. C):** o preço fica cada vez mais acima do CMg quanto mais inelástica a demanda. É a mesma questão do callout "Prova anterior" acima (p. 63).
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. B):** P = 20 e CMg = 10 → Lerner = (20 − 10) ÷ 20 = 0,5 = 1/|EPD| → |EPD| = 2 (p. 64).
+> - **FGV 2018 · BANESTES · Analista (gab. C):** EPD −2 e CMg 7 → P = CMg ÷ (1 − 1/2) = 14 (p. 66).
+> - **FGV 2018 · ALE-RO · Analista (gab. B):** discriminação de 1º grau = o vendedor conhece o preço máximo de cada consumidor e captura todo o excedente. Desconto a estudantes e idosos é de 3º grau; tarifa em duas partes e desconto por quantidade não são de 1º grau (p. 67).
+> - **FGV 2018 · ALE-RO · Consultor Legislativo (gab. D, pede o que não vale):** a produção ótima é CMg = **RMg**, não CMg = demanda. Valem: opera na parte elástica; markup maior que 1; markup constante com EPD constante; produz menos que a concorrência (p. 68).
+> - **FGV 2018 · DPE-RJ · Técnico Superior (gab. E):** EPD −3 e c(Q) = 10Q → CMg = 10 e P = 10 ÷ (1 − 1/3) = 15 (p. 68–69).
+> - **FGV 2017 · IBGE · Analista Censitário (gab. B):** P = 30 − Q e CMe = CMg = 10 → RMg = 30 − 2Q = 10, Q = 10, P = 20; lucro = (20 − 10) × 10 = 100 (p. 69–70).
+
 > [!info]- Ponte
 > [[#Elasticidade Preço da Demanda]] — por que o trecho inelástico tem RMg negativa (receita total × elasticidade). [[#- Demanda e Oferta;]] — o peso morto é o mesmo triângulo do controle de preços. [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] — o monopólio natural como falha de mercado. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q34]] — lucro do monopolista no gráfico de curto prazo. [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q65]] — imposto sobre o lucro do monopolista (o PDF não trata desse imposto).
 
@@ -1167,6 +1225,20 @@ O 2º e o 3º graus são cobrados só conceitualmente (p. 33–34).
 | Cinco firmas com 20% cada | 0,2 |
 
 ⚠️ Mesmo número de firmas, IHH diferente: o mercado com participações equilibradas (0,2) é mais competitivo que o concentrado (0,3).
+
+> [!example]- Cobrado em prova — FGV (PDFs 7 e 8, edição atual)
+> - **FGV 2024 · CM-SP · Consultor Técnico Legislativo (gab. C):** concorrência monopolística: só III (lucro nulo no longo prazo). Há **várias** firmas, e os produtos são diferenciados, mas **substitutos próximos** (PDF 7, p. 60–61).
+> - **FGV 2022 · Senado Federal · Consultor Legislativo (gab. C, F-V-V):** concorrência monopolística não tem barreiras à entrada; há lucro positivo no curto prazo; no longo prazo, peso morto e excesso de capacidade (PDF 7, p. 65–66).
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. D, V-V-F-V):** Cournot = cada firma maximiza dada a quantidade da rival (equilíbrio de Nash); Bertrand sem restrição de capacidade e com produto homogêneo → P = CMg; cartel é **instável** (cada membro ganha vendendo além da cota); Stackelberg = líder escolhe antes, considerando a função de reação da seguidora (PDF 8, p. 37–38).
+> - **FGV 2024 · Câmara dos Deputados · Analista (gab. A):** poucas empresas com poder de mercado e produtos diferenciados = oligopólio (que admite produto homogêneo ou diferenciado) (PDF 8, p. 38–39).
+> - **FGV 2024 · CM-SP · Consultor Técnico Legislativo (gab. B, I e II):** poucas firmas com poder de mercado e barreiras naturais e estratégicas. III errada: no Cournot com p = a − bq e CMg nulo, o preço é **a/3**, não b/3 (PDF 8, p. 39–40).
+> - **FGV 2022 · Senado Federal · Consultor Legislativo (gab. A, V-V-V):** a líder de Stackelberg lucra mais que no Cournot; no Bertrand o preço é igual ao CMg; no Cournot, quanto menor a fatia de cada firma, mais perto do competitivo (PDF 8, p. 40–41).
+> - **FGV 2022 · TCU · AUFC (gab. D):** a regulação da concorrência monopolística pode ser dispensada quando ninguém tem poder substancial e o ganho da variedade supera o custo social. Erradas: seguidora de Stackelberg lucra **menos** que no Cournot; o paradoxo de Bertrand supõe **sem** restrição de capacidade e produto homogêneo; tarifa em duas partes não é discriminação de 3º grau (PDF 8, p. 41–43).
+> - **FGV 2018 · DPE-RJ · Técnico Superior (gab. D):** duopólio de Cournot com custos diferentes, Q = 28 − P: diferença de lucros de 5 (PDF 8, p. 43–45).
+> - **FGV 2016 · IBGE · Tecnologista (gab. E):** Cournot com 25 firmas iguais, c = 88q e p = 400 − 3Q → Q = n(a − c) ÷ [(n + 1)b] = 25 × 312 ÷ 78 = 100 (PDF 8, p. 45–46).
+> - **FGV 2016 · IBGE · Tecnologista (gab. B):** Stackelberg com C = 25q e P = 175 − 1,5Q → líder 50, seguidora 25, P = 62,5; lucro da líder = 37,5 × 50 = 1.875 (PDF 8, p. 46–51).
+> - **FGV 2009 · SEFAZ-RJ · Auditor Fiscal (gab. B):** concorrência em preços (Bertrand) é mais intensa que em quantidades (Cournot), com preço igual ao CMg (PDF 8, p. 51–52).
+> - **FGV 2007 · SEFAZ-RJ · Auditor Fiscal (gab. A):** cartel com custo 10 e P = 210 − Q age como monopólio: 210 − 2Q = 10 → Q = 100, 50 para cada (PDF 8, p. 52–53).
 
 > [!info]- Ponte
 > [[#Concorrência perfeita]] — Bertrand chega ao mesmo p = CMg; a concorrência monopolística repete o lucro zero de longo prazo, mas sem eficiência. [[#Monopólio e monopsônio]] — o cartel cumprido reproduz o monopólio; o índice de Lerner é o par do IHH para medir poder de mercado. [[#Teoria dos jogos]] — Cournot é um equilíbrio de Nash e o cartel é um jogo repetido.
@@ -1257,6 +1329,11 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 >
 > **O erro clássico.** Confundir eficiência de Pareto com bem-estar máximo ou com justiça social, ou dizer que o 1º teorema vale mesmo com externalidades (ele as exclui).
 
+> [!example]- Cobrado em prova — FGV (PDF 9, edição atual)
+> - **FGV 2022 · Senado Federal · Consultor Legislativo (gab. A):** ótimo de Pareto = ninguém mais pode ser beneficiado sem prejudicar alguém (p. 128).
+> - **FGV 2018 · Pref. Niterói · Analista de Políticas Públicas (gab. D):** no equilíbrio ótimo de Pareto, qualquer alteração piora pelo menos uma pessoa (p. 142).
+> - **FGV 2015 · CODEBA · Economista (gab. D):** uma tribo com tudo e outra sem nada **é** ótimo de Pareto: não dá para melhorar uma sem piorar a outra. Eficiência não é equidade (p. 146).
+
 > [!info]- Ponte
 > [[#Teoria dos jogos]] — o dilema dos prisioneiros é o caso de equilíbrio de Nash que não é Pareto-eficiente. [[#- Demanda e Oferta;]] — os excedentes que o mercado competitivo maximiza. [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q48]] — eficiência de Pareto e princípios tributários. [[P2 - Finanças Públicas#Teoria da tributação: eficiência, equidade, progressividade]] — a separação entre eficiência e equidade do 2º teorema (heading ainda a preencher).
 
@@ -1320,6 +1397,12 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 > - **FGV 2022 · TCE-TO · Auditor de Controle Externo (gab. A):** o 1º teorema diz que todo equilíbrio competitivo é Pareto-eficiente. Pela lei de Walras, com 3 bens e 2 mercados em equilíbrio, o 3º também está (PDF, p. 22–23).
 > - **FGV 2019 · Pref. Salvador · Especialista em Políticas Públicas (gab. C):** a FGV aplicou a melhoria de Pareto a atributos. O apartamento C (120 m², R$ 900/m²) é melhor que A nos dois atributos e esgota as melhorias, então é o ótimo de Pareto (PDF, p. 23–24).
 > - **FGV 2017 · Pref. Salvador · Economia (gab. B):** o 1º teorema afirma que todo equilíbrio de mercado competitivo é eficiente no sentido de Pareto; a letra A é o 2º teorema (PDF, p. 24).
+
+> [!example]- Cobrado em prova — FGV (PDF 9, edição atual)
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. C):** alocação interior na caixa de Edgeworth é eficiente se, e somente se, TMS_A = TMS_B (tangência das curvas de indiferença) (p. 108).
+> - **FGV 2023 · TCE-ES · Auditor (gab. D):** 2º teorema: para toda alocação eficiente de Pareto existem preços e dotações iniciais que a tornam equilíbrio competitivo (p. 117–118).
+> - **FGV 2023 · BANESTES · Analista (gab. D):** hipótese do 2º teorema: preferências **convexas** (p. 119).
+> - **FGV 2023 · SEFAZ-MG · AFRE (gab. D):** 2º teorema: Pareto alcançável a partir de qualquer redistribuição da riqueza inicial. É a Q76 do callout "Prova anterior" de [[#- Eficiência econômica;]] (p. 124).
 
 > [!info]- Ponte
 > - [[P1 - Micro e Finanças Públicas#Preferências e Curvas de Indiferença]]: a TMS, cuja igualdade entre os consumidores define a eficiência nas trocas.
