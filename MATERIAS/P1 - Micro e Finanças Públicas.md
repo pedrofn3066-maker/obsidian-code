@@ -528,6 +528,134 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/12350?indice=1&materia=1605)
 
+*Fonte deste heading e dos dois seguintes: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 12 "Economia comportamental" (prof. Celso Natale). As páginas citadas são as do PDF. O capítulo é doutrina econômica: não há lei por trás.*
+
+**O que é (p. 3–4).** A <mark>Economia Comportamental</mark> é uma área nova, que combina Economia e Psicologia, e busca compreender o <mark>comportamento real</mark> dos agentes econômicos. Para fins de prova, Economia Comportamental e <mark>Finanças Comportamentais</mark> podem ser tratadas como sinônimos (p. 3). A economia clássica simplifica com premissas de racionalidade; nos experimentos, essas premissas falham. Exemplo do PDF: as preferências deveriam ser <mark>transitivas</mark> (se A > M e M > U, então A > U), mas as pessoas, de fato, escolhem U.
+
+**Erro × viés (p. 4–6), pela analogia do alvo.**
+
+| | Erro (variância) | Viés |
+| --- | --- | --- |
+| Padrão | nenhum: os tiros se espalham em todas as direções | <mark>desvio sistemático</mark> numa direção |
+| Previsível? | não | <mark>sim</mark>: dá para prever onde vai o 26º tiro |
+| Para a economia clássica | admitido: na média, os erros se compensam e o modelo continua útil | não se compensa na média |
+| Causa | — | <mark>heurísticas</mark> (heurísticas levam a vieses) |
+
+**Heurística (p. 6).** Atalho mental que o cérebro adota para decidir rápido e gastar pouca energia (o cérebro gasta cerca de 20% da energia do corpo com 2% do peso). As heurísticas se formaram na evolução; hoje levam reiteradamente a decisões erradas, sobretudo nas <mark>pequenas decisões</mark>, em que passam despercebidas.
+
+**Racionalidade limitada (p. 7–8).** Tentamos decidir de forma coerente, mas dentro de limites concretos: <mark>falta informação, tempo, atenção e energia mental</mark>. Por isso, em vez da melhor decisão possível, buscamos uma decisão <mark>boa o suficiente</mark>. ⚠️ Racionalidade limitada **não** é ausência de racionalidade: é racionalidade condicionada por limites, que depende de atalhos e da alternância entre dois modos de decidir.
+
+| Modo | Como é | Quando atua |
+| --- | --- | --- |
+| <mark>Sistema 1</mark>, automático | rápido, intuitivo, econômico, pouco esforço; usa os atalhos (as heurísticas são as ferramentas dele) | a maior parte das situações |
+| <mark>Sistema 2</mark>, analítico | lento, deliberado, custoso; compara e revisa premissas | decisão percebida como importante, risco maior, algo estranho, tempo e disposição para pensar |
+
+- A ideia dos dois sistemas costuma ser associada a <mark>Daniel Kahneman</mark> ("Rápido e Devagar: Duas Formas de Pensar"), que a popularizou. O PDF ressalva que a noção de dois modos é de uma linha mais ampla de teorias psicológicas, e os nomes "Sistema 1" e "Sistema 2" vêm de autores anteriores à popularização (p. 7).
+- O problema é que o Sistema 2 nem sempre é acionado na hora certa: uma decisão relevante pode passar como simples (p. 7).
+
+**Heurística × viés: a banca não separa (p. 8).** São conceitos diferentes (um é causa e o outro, efeito), mas a divisão não é rígida. Se a banca falar em "viés de ancoragem" ou "efeito ancoragem", considere <mark>correto</mark>.
+
+> [!tip]- Lupa: erro, viés e heurística sem confusão
+> **1. O que é.** Erro é ruído sem direção; viés é desvio com direção; heurística é o atalho que produz o viés.
+> **2. Por que a banca cobra.** A FGV chama heurística de viés, o que o PDF manda aceitar (p. 8), e troca o nome de um viés por outro, como na ALE-RO 2026.
+> **3. Como reconhecer.** Pergunte "dá para prever para que lado a pessoa vai errar?". Se der, é viés. Se o desvio sumiria na média de muitas pessoas, é erro.
+> *exemplo ilustrativo (sem lastro)*: dez pessoas estimam o preço de um carro; umas chutam alto, outras baixo, e a média acerta (erro). Se antes alguém falou "esse carro já foi vendido por R$ 500 mil", todas chutam alto (viés, pela ancoragem).
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2021 · IMBEL · Analista Administrativo (gab. A):** pela Teoria da Racionalidade Limitada, os gestores decidem com <mark>informação insuficiente</mark>, por restrições cognitivas, de tempo e de recursos para obter dados mais completos. As outras alternativas misturam decisão programada, ancoragem, excesso de racionalização e sazonalidade de mercado (PDF, p. 34).
+
+> [!info]- Ponte
+> - [[P1 - Micro e Finanças Públicas#Preferências e Curvas de Indiferença]]: os axiomas de preferência (como a transitividade) que a Economia Comportamental contesta na prática.
+> - [[P1 - Administração Geral#- Processo decisório]]: a racionalidade limitada também aparece nas teorias do processo decisório (heading ainda vazio; a ficha de Administração Geral que o preenche roda no Mac).
+
+### Heurísticas: atalhos mentais e vieses
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: cap. 12, item 12.2 (p. 8–12) e Resumo (p. 25).*
+
+| Heurística | O que é | Exemplo do PDF |
+| --- | --- | --- |
+| <mark>Efeito manada</mark> (comportamento de manada, viés de grupo) | agir como o grupo; validado pelo grupo, fazemos o que não faríamos sozinhos | as <mark>bolhas</mark> de mercado (tulipas, ações de tecnologia nos anos 2000, hipotecas de 2008, criptoativos), com a crença de que o preço não cai; na reversão, o <mark>pânico</mark> e a corrida para vender a qualquer preço (p. 8–9) |
+| <mark>Ancoragem</mark> | um valor de referência inicial puxa a resposta, mesmo sem relação com ela | a faixa "entre 0 e R$ 3.000" × "entre R$ 2.000 e R$ 100.000" muda a estimativa da renda média do brasileiro (no PDF, R$ 2.737) (p. 9) |
+| <mark>Simulação</mark> | quanto mais fácil <mark>imaginar</mark> uma situação, mais provável ela parece | "inundação destrói 2.000 moradias numa cidade do sul, por falta de obras e chuva recorde" parece mais provável que "desastre natural destrói 2.000 moradias numa cidade brasileira", mas a 1ª situação está contida na 2ª (p. 10) |
+| <mark>Disponibilidade</mark> | estima a probabilidade pela facilidade de <mark>lembrar</mark> de um caso semelhante | o cogumelo que fez mal na caverna (p. 10) |
+| <mark>Representatividade</mark> | conclui que algo pertence a uma categoria por uma <mark>característica isolada e superficial</mark> | "quem não gosta de sangue não é a médica"; está na raiz de parte dos <mark>preconceitos</mark> (p. 10–11) |
+| <mark>Afeto</mark> | a emoção do momento influencia a escolha | feliz, vê mais benefícios que riscos; cansado, com raiva ou fome, fica mais negativo (p. 11) |
+| <mark>Enquadramento</mark> (*framing*) | o mesmo caso, apresentado de outra forma, leva a outra decisão | plano que "salva 400 empregos" × plano que "provoca 600 demissões" numa empresa de 1.000; "com 5% de suco"; embalagem menor em vez de preço maior (p. 11–12) |
+
+- **Reversão de preferências (p. 12).** O *framing* leva a pessoa a trocar de preferência de forma incompatível com a racionalidade. Exemplo do PDF: a maioria escolhe o plano B de segurança (R$ 329 milhões, 3.000 homicídios a menos) contra o A (R$ 50 milhões, 1.000 a menos); perguntada sobre quanto o B deveria custar para ficar indiferente, responde um número muito menor que R$ 329 milhões.
+- As heurísticas se combinam: a pergunta da renda média é ancoragem e também enquadramento (p. 11).
+- **Simulação × disponibilidade (p. 10).** Achou mais provável porque foi mais fácil de **imaginar**: simulação. Porque foi mais fácil de **lembrar**: disponibilidade.
+
+> [!tip]- Lupa: os quatro nomes que a FGV troca
+> **1. O que é.** Quatro atalhos que a banca descreve em um caso e pede o nome: ancoragem, disponibilidade, representatividade e confirmação.
+> **2. Por que a banca cobra.** Na SEFAZ-PR 2025 (Auditor Fiscal), o caso era de ancoragem e a afirmativa o chamou de confirmação. Na ALE-RO 2026, "dar significado a eventos aleatórios" foi rotulado como escalada de comprometimento.
+> **3. Como reconhecer**, pela pergunta-chave:
+>
+> | Nome | Pergunta-chave | Caso FGV |
+> | --- | --- | --- |
+> | Ancoragem | partiu de um número inicial e ajustou pouco? | "preço original" do casaco (SEFAZ-PR), média salarial + 30% (TJDFT), preço mínimo do leilão (Pref. Salvador) |
+> | Disponibilidade | pesou o que estava fresco na memória? | *recall* amplamente divulgado (TRF1) |
+> | Representatividade | julgou pela semelhança com um estereótipo ou por um traço isolado? | ver padrão em eventos aleatórios (ALE-RO, afirmativa III) |
+> | Confirmação | só procurou o que confirma o que já pensava? | foi o rótulo **errado** dado à ancoragem na SEFAZ-PR |
+>
+> Fonte: comentários das questões, p. 27–35.
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2026 · ALE-RO · Analista Legislativo (gab. C, I e II):** decidir por uma referência inicial é ancoragem (I, certa); julgar por eventos recentes ou fáceis de lembrar é disponibilidade (II, certa). III está errada: atribuir significado a eventos aleatórios **não** é escalada de comprometimento (que é insistir numa decisão ruim pelo que já foi investido), e sim ver padrão onde só há acaso, erro ligado à representatividade (PDF, p. 27–28).
+> - **FGV 2024 · TRF 1ª Região · Técnico Judiciário (gab. A):** João evita o fabricante que fez um *recall* <mark>amplamente divulgado</mark>, embora fosse de amortecedor de caminhão e não do carro que vai comprar. É <mark>disponibilidade</mark>. Representatividade é julgar pela semelhança com um estereótipo; insensibilidade ao tamanho da amostra é tirar conclusões de poucos casos (PDF, p. 32–33).
+> - **FGV 2022 · TJDFT · Analista Judiciário (gab. A):** sem ideia do salário do novo cargo, o gerente parte da média dos salários de nível superior da casa e soma 30%. É <mark>ancoragem</mark>: o valor inicial puxa a estimativa e o ajuste costuma ser insuficiente. *Framing* é a forma de apresentar; evidência confirmadora é o viés de confirmação (PDF, p. 33–34).
+> - **FGV 2019 · Pref. Salvador · Especialista em Políticas Públicas (gab. D):** peças idênticas vendidas por 115 mil (mínimo de 100 mil) e por 550 mil (mínimo de 500 mil). O preço mínimo serviu de âncora: <mark>ancoragem</mark>. "Heurística da prudência" não é conceito da área (PDF, p. 35).
+> - Ver também a SEFAZ-PR 2025 (ancoragem no "preço original" do casaco) e a MPU 2025 (efeito manada) no heading seguinte.
+
+> [!info]- Ponte
+> - [[P1 - Micro e Finanças Públicas#Aversão à perda, Teoria do Prospecto e vieses de decisão]]: a aversão à perda, que o PDF trata como heurística à parte, e os vieses que ela gera.
+
+### Aversão à perda, Teoria do Prospecto e vieses de decisão
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: cap. 12, item 12.3 (p. 13–24) e Resumo (p. 25–26).*
+
+**Aversão à perda (p. 13–16).** É uma heurística, e das favoritas das bancas. A curva de utilidade da riqueza é sempre crescente, com <mark>utilidade marginal decrescente</mark>: U(5) − U(0) > U(10) − U(5). Mas ganhos e perdas não pesam igual: <mark>perder X dói mais do que ganhar X dá prazer</mark>. Em notação, |u(x)| < |u(−x)|. Vem da <mark>Teoria da Perspectiva</mark> (*Prospect Theory*), de <mark>Daniel Kahneman e Amos Tversky</mark>. ⚠️ É uma grande mudança em relação à teoria clássica do consumidor, que mede ganho e perda da mesma forma (p. 15). A aversão à perda vale também para perdas emocionais, não só materiais (p. 13).
+
+| Efeito ou viés | O que é | Exemplo do PDF |
+| --- | --- | --- |
+| <mark>Efeito da certeza</mark> | preferimos o ganho certo ao incerto, mesmo com valor esperado igual ou <mark>maior</mark> no incerto | R$ 1 milhão certo × R$ 12 milhões se o dado der 1: a maioria escolhe o certo, mas o valor esperado do dado é R$ 2 milhões (p. 16) |
+| <mark>Pertencimento</mark> | vale mais porque é meu; viola a premissa da <mark>reflexividade</mark> (um bem é tão bom quanto outro idêntico) | o carro de décadas que o dono não vende nem acima do mercado; o teste grátis e a garantia de devolução (p. 16–17) |
+| <mark>Custo afundado</mark> (falácia do custo afundado) | continuar investindo só porque já se investiu muito; racional é olhar só custos e benefícios <mark>futuros</mark> | projeto falido, série ruim assistida até o fim; projetos públicos bilionários mantidos sem viabilidade (p. 17) |
+| <mark>Efeito disposição</mark> | <mark>propenso</mark> ao risco para evitar perdas; <mark>avesso</mark> ao risco para obter ganhos | entre ganhar R$ 10 mil certo ou R$ 20 mil na moeda, a maioria fica com o certo (A); entre perder R$ 10 mil certo ou R$ 20 mil na moeda, arrisca (D). Investidores <mark>vendem cedo as ações com lucro e seguram as com prejuízo</mark> (p. 17–18) |
+| <mark>Viés de omissão</mark> | preferimos errar por omissão a errar por ação, mesmo que a omissão seja pior | dilema do maquinista; vacina que reduz o risco de 1% para 0,101% e ainda assim é recusada; vender ações da Petrobras na véspera da alta dói mais que nunca tê-las comprado (p. 18–20) |
+| <mark>Nudge</mark> ("empurrãozinho") | ramo da Economia Comportamental que usa as heurísticas e os vieses para levar a decisões melhores, <mark>sem tirar a liberdade de escolha</mark> | previdência 8x8 como <mark>opção padrão</mark> (*default*): a adesão é muito maior, mesmo com entrada e saída livres (p. 20–21) |
+| <mark>Viés da confirmação</mark> | buscar e aceitar o que confirma a convicção e ignorar o que a contraria | bolhas de redes sociais, notícias falsas, a ação que dá prejuízo há anos e "agora vai" (p. 21–22) |
+| <mark>Viés de autoridade</mark> | dar peso a uma opinião pela posição ou fama de quem fala | experimento de Milgram, anos 1960 (p. 22) |
+| <mark>Viés de status quo</mark> | preferir que as coisas fiquem como estão; é por ele que a opção padrão tem tanto poder | plano de celular ruim mantido por anos (p. 22–23) |
+| <mark>Sobrecarga de opções</mark> (*choice overload*, paradoxo da escolha) | com opções demais, adia-se ou não se decide, escolhe-se pior e com menos satisfação | geleias: a banca de 24 sabores atraiu 60% dos clientes, a de 6 atraiu 40%; compraram cerca de 3% na de 24 e cerca de 30% na de 6 (p. 23–24) |
+| <mark>Excesso de confiança</mark> | superestimar as próprias habilidades, conhecimento e previsões | bem mais da metade dos motoristas diz dirigir melhor que a média; o investidor que negocia demais e diversifica de menos (p. 24) |
+
+- ⚠️ A teoria clássica aceita consumidores propensos **ou** avessos ao risco, mas não alguém que seja uma coisa diante de perdas e outra diante de ganhos. Isso é o efeito disposição (p. 18).
+- ⚠️ Sobrecarga de opções: pela teoria clássica, mais opções nunca pioram ninguém. Estudos posteriores mostraram que o efeito **não aparece sempre**: é mais forte quando as opções são difíceis de comparar e a pessoa não tem preferências claras (p. 23–24).
+- **Escalada do comprometimento (p. 32, comentário da CGE-PB).** Quando o raciocínio do custo afundado leva a pessoa a pôr **ainda mais** recursos no projeto que fracassou.
+- **Falácia da conjunção (p. 32).** Achar a combinação de dois eventos mais provável que um deles sozinho (é o erro do exemplo da simulação, no heading anterior).
+- Combinações que o PDF aponta: autoridade + confirmação; status quo + autoridade ou confirmação; sobrecarga + status quo (vale a opção padrão); excesso de confiança + confirmação (p. 22–24).
+
+> [!tip]- Lupa: aversão à perda × aversão ao risco, e o caso TJ-MT
+> **1. O que é.** Aversão ao risco é preferir o certo ao incerto, e a teoria clássica já a conhece. Aversão à perda é pesar mais a perda que o ganho do mesmo valor. É ela que faz a mesma pessoa ser avessa ao risco nos ganhos e propensa ao risco nas perdas (efeito disposição).
+> **2. Por que a banca cobra.** Na ALE-AM 2025, a alternativa D usa "aversão ao risco em ambos os casos" para o investidor que segura a ação em queda. Ele está **aceitando** risco, então a alternativa está errada. Na ALE-GO 2026, a afirmativa de que a aversão à perda implica "neutralidade ao risco em apostas pequenas" é falsa: quem é neutro olha só o valor esperado, e quem tem aversão à perda recusa até a aposta vantajosa (cara ganha R$ 110, coroa perde R$ 100) (p. 26–27).
+> **3. Onde mora a armadilha.** No efeito disposição, a aversão à perda leva a **segurar** o papel que caiu. Na TJ-MT 2024, a banca deu como certa a aversão à perda levando a **vender rápido** numa queda generalizada, junto com a manada. O PDF aceita o gabarito como "o outro lado da mesma moeda" (o medo de uma perda maior) e orienta: fique com o comportamento que o enunciado descreve (p. 31–32). Fica registrado aqui como ponto de atrito, sem conclusão própria.
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2026 · ALE-GO · Analista Legislativo, Economista (gab. D, V-F-V):** aversão à perda explica a relutância em realizar prejuízo (V); **não** implica neutralidade ao risco em apostas pequenas (F); na manada, ignoram-se as próprias informações para imitar os outros, o que pode gerar escolhas coletivamente ineficientes (V) (PDF, p. 26–27).
+> - **FGV 2025 · SEFAZ-PR · Auditor Fiscal (gab. B, V-V-F):** não largar o curso porque já pagou dois semestres = <mark>custo afundado</mark> (V); manter por anos a carteira montada na primeira decisão = <mark>status quo</mark> (V); o casaco "de R$ 800 por R$ 500", preço regular em outras lojas, é <mark>ancoragem</mark>, e não confirmação (F) (PDF, p. 29–30).
+> - **FGV 2025 · ALE-AM · Analista Legislativo, Economista (gab. E):** segurar a ação que caiu 15% e vender rápido a que subiu 5% = aversão à perda (efeito disposição); comprar o fundo porque "todo mundo está entrando" = comportamento de manada (PDF, p. 30–31).
+> - **FGV 2025 · MPU · Perito em Contabilidade (gab. C):** não vender o ativo que caiu = aversão à perda; comprar no pico pelo entusiasmo = manada; confiar demais em previsões otimistas = excesso de confiança. As outras alternativas tratam de Hipótese dos Mercados Eficientes e CAPM, assunto que o cofre ainda não tem (PDF, p. 28–29).
+> - **FGV 2024 · TJ-MT · Analista Judiciário, Economia (gab. B):** na queda generalizada, a aversão à perda concentra a atenção nas perdas potenciais e leva a vender rápido, e a manada reforça a venda. Ver a lupa acima (PDF, p. 31–32).
+> - **FGV 2024 · CGE-PB · Auditor de Contas Públicas (gab. E):** "já investimos muito nesse produto, não podemos desistir", com novo investimento no livro que fracassou = <mark>escalada do comprometimento</mark> (PDF, p. 32).
+
+> [!info]- Ponte
+> - [[P1 - Micro e Finanças Públicas#Custos]]: o custo irrecuperável (afundado) na teoria dos custos, que deve ser ignorado nas decisões posteriores. É o mesmo conceito que a falácia do custo afundado viola.
+> - [[P1 - Micro e Finanças Públicas#Preferências e Curvas de Indiferença]]: a utilidade marginal decrescente da teoria clássica, ponto de partida da curva da aversão à perda.
+> - [[P1 - Micro e Finanças Públicas#Heurísticas: atalhos mentais e vieses]]: o efeito manada, a ancoragem e o *framing*, que aparecem junto com estes vieses nas questões.
+
 ## - Teoria da Produção e dos Custos;
 
 ### Produção
