@@ -917,6 +917,11 @@ Por isso a curva IS é <mark>decrescente</mark>: com juros altos (ponto A) o inv
 >
 > **O erro clássico.** Inverter o sentido: associar "menos consumo" a "curva mais plana". PMgC e multiplicador crescem juntos, e ambos andam no sentido oposto ao da inclinação.
 
+> [!example]- Cobrado em prova — FGV (PDF 20, edição atual)
+> - **FGV 2024 · STN · Auditor Federal (gab. E, exceção):** a IS **não** fica mais horizontal quando a propensão marginal a tributar aumenta (fica mais inclinada) (p. 78).
+> - **FGV 2024 · ALETO · Analista Legislativo (gab. A):** mais produtividade do capital desloca a IS: sobem produto, renda e juros (p. 77).
+> - **FGV 2023 · Pref. BH · Analista (gab. B):** reajuste do salário dos servidores desloca a IS para a direita (p. 88).
+
 ### Curva LM: demanda por moeda, inclinação e deslocamentos
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -938,6 +943,9 @@ A oferta monetária é <mark>exógena e fixa</mark>, definida pela autoridade mo
 | Para reequilibrar | uma pequena mudança nos juros exige uma grande mudança na renda | uma pequena mudança na renda basta |
 
 **Deslocamento (p. 24–25).** Aumento da oferta de moeda pelo BC desloca a LM para a **direita** e derruba os juros a qualquer renda (política monetária expansiva, "afrouxamento"); a restritiva ("aperto") desloca para a esquerda (p. 24–25). ⚠️ Maior incerteza aumenta a preferência pela liquidez, a demanda por moeda e os juros de equilíbrio, com a oferta fixa (item CEBRASPE/ANTT, p. 28).
+
+> [!example]- Cobrado em prova — FGV (PDF 20, edição atual)
+> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. E):** sem demanda especulativa, só restam os motivos transação e precaução (LM vertical, caso clássico) (p. 73).
 
 ### Equilíbrio IS-LM e álgebra
 - [ ] status [dom:: 0] [peso:: 2]
@@ -973,6 +981,11 @@ Na região I, o duplo excesso de oferta pressiona para baixo tanto a renda quant
 >
 > **O erro clássico.** Aplicar à LM a regra da IS ("direita = excesso de oferta"): na LM a direita é excesso de **demanda** por moeda. O segundo erro é trocar o canal de ajuste: bens se ajustam pela produção, moeda pelos juros (distrator do item FGV/CGE-SC do caderno C02 MACRO).
 
+> [!example]- Cobrado em prova — FGV (PDF 20, edição atual)
+> - **FGV 2024 · TCE-PA · Auditor (gab. A):** região I do gráfico = excesso de oferta de moeda e excesso de oferta de bens (EOM e EOB); ver as quatro regiões acima (p. 79–82).
+> - **FGV 2024 · EPE · Analista (gab. D, I e III):** o modelo simplifica mas é útil; II errada (menos investimento ou mais imposto levam a IS para a **esquerda**); III certa (LM para a direita com mais oferta de moeda) (p. 82).
+> - **FGV 2024 · EPE · Analista (gab. C, I e II):** IS = renda e juros que equilibram o mercado de bens; LM = renda e juros que igualam demanda e oferta de moeda (p. 83).
+
 > [!info]- Ponte
 > - [[P1 - Macro Economia#Curva IS: derivação, inclinação e deslocamentos]] e [[P1 - Macro Economia#Curva LM: demanda por moeda, inclinação e deslocamentos]]: o que cada curva equilibra, base da leitura dos lados.
 > - [[ERRO MACRO#11/11]]: em 11/11 (CD1) errou o que a LM iguala (oferta e demanda de moeda).
@@ -1007,6 +1020,24 @@ Relações entre as variáveis (p. 34):
 > - **Gasto público ($G$) e tributos ($T$)** deslocam a **IS** (nunca a LM); **oferta de moeda ($M$)** desloca a **LM**.
 > - A **LM** iguala **oferta real de moeda e demanda por moeda** ($M/P = L(Y, i)$) — nunca "demanda especulativa = demanda transacional".
 > - **Regiões fora do equilíbrio:** à direita da IS há **EOB** (excesso de oferta de bens); à direita da LM há **EDM** (excesso de demanda por moeda).
+
+> [!example]- Cobrado em prova — FGV (PDF 20, edição atual)
+> **Casos clássico e armadilha da liquidez**
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. D, V-F-V):** LM mais horizontal = fiscal mais forte; no caso clássico a fiscal **não** eleva o produto; na armadilha a monetária é ineficaz e a fiscal, potente (p. 65).
+> - **FGV 2025 · CAGE-RS · Auditor do Estado (gab. E):** no caso clássico a fiscal é ineficaz: crowding out total do investimento privado (p. 70).
+> - **FGV 2025 · SEAD-SE · EPPGG (gab. B):** na armadilha da liquidez a LM é horizontal, a monetária perde eficácia e a fiscal fica potente (p. 71).
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. B):** monetária inócua na armadilha; fiscal inócua no caso clássico (p. 76).
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. E):** na armadilha, a elasticidade da demanda por moeda aos juros é infinita (p. 86).
+> - **FGV 2023 · BANESTES · Analista (gab. D):** público retém qualquer moeda que o BC emita à taxa vigente = armadilha da liquidez (p. 87).
+> - **FGV 2022 · SEMSA Manaus · Especialista (gab. A):** armadilha = cidadãos retêm qualquer aumento da oferta monetária (p. 89).
+> - **FGV 2015 · TJ-RO · Analista (gab. D):** a fiscal contracionista reduz ao máximo o produto quando a demanda por moeda é infinitamente elástica aos juros (p. 92).
+> - **FGV 2013 · SUDENE · Economista (gab. D):** armadilha da liquidez = LM horizontal (p. 92).
+>
+> **Efeitos de política no IS-LM**
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. E):** fiscal anticíclica keynesiana = mais gasto ou menos imposto para elevar o produto (p. 68).
+> - **FGV 2024 · MACAEPREV · Analista (gab. B)**, **FGV 2024 · Pref. Vitória · Analista (gab. C)**, **FGV 2023 · Câmara dos Deputados · Analista (gab. A)** e **FGV 2015 · TCE-RJ · Auditor (gab. A):** gasto do governo desloca a IS para a direita, sobem produto e juros (p. 84, 85, 88, 91).
+> - **FGV 2024 · Câmara dos Deputados · Analista (gab. A):** juros altos contêm a inflação, mas podem aumentar o déficit pelo custo da dívida (p. 74).
+> - **FGV 2022 · TCE-TO · Auditor (gab. C):** diante de fiscal contracionista, o BC pode preservar o produto reduzindo o compulsório (p. 90).
 
 > [!info]- Ponte
 > - [[P1 - Macro Economia#Os 4 casos extremos]] e [[P1 - Macro Economia#Efeito Crowding Out (deslocamento)]]: o PDF 15 trata os casos especiais (armadilha da liquidez e caso clássico, p. 38–41) e o crowding out, que já estão nesses headings; este bloco acrescenta a derivação das curvas, a álgebra e a eficácia pela inclinação.
@@ -1069,6 +1100,34 @@ Relações entre as variáveis (p. 34):
 
 > [!warning]- Lacunas: Laspeyres, Paasche e IGPs
 > O cap. 16 traz o título "16.14 Índices de Inflação", mas a seção está vazia no PDF (p. 25): não há texto sobre Laspeyres, Paasche, IGP-M, IGP-DI, INCC ou IPA. As faixas do IPCA e do INPC vêm de comentários de questões, não de norma: confira na metodologia do IBGE antes de cravar número.
+
+**IPC da FGV e IGPs (PDF 21 da edição atual, cap. 21, p. 26–27).** A edição atual preenche parte da lacuna acima. Índice de preços = cesta de bens com pesos, cujo preço se acompanha como aproximação da inflação. O IBGE apura, por mês, o IPCA (oficial nas metas; famílias de 1 a 40 salários mínimos em regiões metropolitanas) e o INPC (1 a 5 salários mínimos, pessoa de referência assalariada). Não confunda com o <mark>IPC da FGV</mark>: conjunto fixo de bens e serviços de famílias com renda de 1 a 33 salários mínimos; parecido com o IPCA, mas **não** é o oficial. A FGV apura também o IGP, com modalidades usadas no mercado privado:
+
+| IGP | Período de coleta |
+| --- | --- |
+| IGP-M | do dia 21 do mês anterior ao dia 20 do mês de referência |
+| IGP-DI | do 1º ao último dia do mês de referência |
+| IGP-10 | do dia 11 do mês anterior ao dia 10 do mês de referência |
+
+Laspeyres e Paasche continuam sem texto no PDF. As faixas de renda vêm do curso, não da metodologia oficial do IBGE e da FGV.
+
+
+> [!example]- Cobrado em prova — FGV (PDF 21, edição atual)
+> **Conceito, tipos e causas**
+> - **FGV 2024 · ALETO · Analista Legislativo (gab. A, V-V-V):** inflação quando a demanda supera o produto potencial; inflação de demanda mais provável com alta utilização da capacidade; aumenta custos de transação (p. 59).
+> - **FGV 2024 · EPE · Analista (gab. C, I e III):** teoria quantitativa (moeda → preços) e inflação de custos certas; II errada: Phillips é relação **inversa** entre inflação e desemprego (p. 60).
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. E, I a IV):** deflação = queda generalizada e contínua; capacidade ociosa reduz a chance de inflação de demanda; inercial = indexação mantém o patamar; inflação alta tira dos preços relativos o papel de sinal (p. 61).
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. C):** monetaristas: diagnóstico de inflação de demanda, combatida com monetária contracionista (p. 63).
+> - **FGV 2024 · ALESC · Analista Legislativo (gab. B):** inflação de custos = alta de matérias-primas como petróleo e aço repassada aos preços (p. 65).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. E, incorreta):** excesso de demanda não é causa de inflação de **custos** (p. 73).
+> - **FGV 2023 · ALEMA · Técnico (gab. A):** setas do gráfico: aceleração inflacionária, deflação e hiperinflação (p. 73).
+> - **FGV 2023 · Câmara dos Deputados · Analista (gab. D):** fontes, segundo o BCB: pressões de demanda, pressões de custos, inércia e expectativas (p. 70).
+> - **FGV 2023 · Câmara dos Deputados · Analista (gab. E):** deflação é indesejável: preços em queda prejudicam a economia (p. 70).
+> - **FGV 2023 · Câmara dos Deputados · Consultor Legislativo (gab. A):** inflação acima da meta → o BC sobe a Selic (p. 71).
+>
+> **Custos sociais**
+> - **FGV 2014 · ALBA · Auditor Legislativo (gab. B):** etiquetas digitais reduzem os custos de menu (p. 78).
+> - **FGV 2010 · SEFAZ-RJ · Auditor Fiscal (gab. A, incorreta):** custo sola de sapato é **menos** moeda retida, não mais (p. 78).
 
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Política Fiscal e Monetária;]]: a política monetária e seus instrumentos, base do que o BC faz ao ajustar a Selic.
@@ -1296,6 +1355,14 @@ Com inflação esperada maior, as empresas preferem vender depois do aumento esp
 > - **Inflação esperada ($\pi^e\uparrow$):** desloca a **DA para a direita** (antecipa consumo) e a **OA para a esquerda** (reajuste de custos/salários) — sentidos opostos!
 > - **OA de Lucas (Novo-Clássica):** deriva de **preços flexíveis + assimetria/informação imperfeita** (confusão entre preço relativo e nível geral de preços). **Nunca** associe rigidez nominal à curva de Lucas (rigidez é explicação keynesiana).
 
+> [!example]- Cobrado em prova — FGV (PDF 21, edição atual)
+> - **FGV 2023 · Câmara dos Deputados · Analista (gab. A, I apenas):** o choque do gráfico (E1 → E2, hiato YP − Y1) seria causado só pela alternativa I, fiscal expansionista com mais compras do governo. O gráfico não veio no texto convertido (p. 66).
+> - **FGV 2023 · TCE-ES · Auditor (gab. E):** OA de Lucas: preços flexíveis, mas o produtor acompanha atentamente só o preço do que produz (assimetria de informação) (p. 68).
+> - **FGV 2023 · DPE-RS · Analista (gab. B):** pela OA de Lucas, preço corrente maior que o esperado leva o produto acima do potencial (p. 72).
+> - **FGV 2014 · DPE-RJ · Técnico Superior (gab. C, I e II):** clássico = OA vertical; keynesiano = OA horizontal; III errada (p. 75).
+> - **FGV 2014 · ALBA · Técnico (gab. E):** com OA vertical, estímulos de demanda só sobem os preços (p. 76).
+> - **FGV 2014 · SUSAM · Economista (gab. A):** no clássico só variáveis reais, como a produtividade do trabalho, elevam o produto (p. 77).
+
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Modelo IS-LM;]]: a DA se deduz do IS-LM; as curvas e suas inclinações estão nos headings "Curva IS" e "Curva LM".
 > - [[P1 - Macro Economia#- Curva de Phillips.]]: a Phillips é o espelho da OA (PDF 16, p. 20–22).
@@ -1383,9 +1450,65 @@ Crédito, quase débito, câmbio e reservas afetam o balanço do banco central (
 
 **Equivalência ricardiana (cap. 16 "Inflação", p. 58–59, comentários de questões).** Se o governo corta tributos hoje e amplia o déficit, a renda disponível sobe, mas os <mark>agentes racionais</mark> sabem que o governo terá de elevar os impostos no futuro para pagar a dívida e <mark>poupam todo o aumento</mark>: consumo e nível de atividade ficam iguais (item FGV/TCE-ES, gabarito "não afeta o consumo corrente e a taxa de juros real", p. 58). A mesma lógica vale para um aumento de gastos financiado por déficit: os indivíduos poupam mais no presente, a queda do consumo privado compensa o gasto público e a <mark>demanda agregada não aumenta</mark> (item FGV/Câmara dos Deputados, gabarito c, p. 59).
 
+> [!example]- Cobrado em prova — FGV (PDF 17 e PDF 21, edição atual)
+> **Política fiscal (PDF 17)**
+> - **FGV 2025 · SEFAZ-PR · Auditor Fiscal (gab. C):** investimento público em infraestrutura combate o desemprego na retração (p. 53).
+> - **FGV 2024 · Câmara dos Deputados · Analista (gab. A, PF–PF–PM–PM):** tributação e distribuição de renda e gasto público = fiscal; juros e crédito e protagonismo do BC = monetária (p. 54).
+> - **FGV 2024 · Câmara dos Deputados · Analista (gab. B, I e III):** com déficit persistente, a restritiva contém a inflação no curto prazo, mas os juros maiores encarecem a dívida (p. 56; repetida na p. 58).
+> - **FGV 2024 · TJ-MT · Analista Judiciário (gab. B, V-F-V):** imposto sobre a renda reduz a renda disponível; expansionista **não** é cortar gasto e subir tributo; gasto em infraestrutura, educação e saúde estimula o crescimento de longo prazo (p. 57).
+> - **FGV 2024 · TJ-MT · Analista Judiciário (gab. E):** a expansionista aumenta a demanda agregada e o produto no curto prazo, mas pode pressionar a inflação (p. 60).
+> - **FGV 2023 · Câmara dos Deputados · Analista (gab. A):** mais gasto ou menos tributo, relativos ao PIB = expansiva (p. 61).
+> - **FGV 2023 · Pref. RJ · Analista de Planejamento (gab. E, exceção):** desvalorizar o câmbio não é instrumento fiscal; os instrumentos são G, Tr e T (p. 62).
+> - **FGV 2023 · Câmara dos Deputados · Analista (gab. C):** redução de alíquotas = desoneração; abatimento a pedido da empresa = incentivo fiscal; dois instrumentos distintos (p. 65).
+> - **FGV 2013 · MPE-MS · Analista (gab. D):** política fiscal = administração das receitas e despesas do setor público (p. 68).
+> - **FGV 2010 · SEAD-AP · Fiscal da Receita (gab. B, exceção):** reduzir compras do governo não aumenta a demanda agregada (p. 70).
+>
+> **Política monetária (PDF 17)**
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. A):** para subir a Selic, o BC vende títulos no mercado aberto e reduz as reservas e a liquidez (p. 52).
+> - **FGV 2024 · Câmara dos Deputados · Analista (gab. D):** reduzir compulsórios = monetária expansionista (p. 55; repetida na p. 59).
+> - **FGV 2024 · MACAEPREV · Analista (gab. D):** o redesconto dá liquidez aos bancos e influencia a oferta de moeda (p. 61).
+> - **FGV 2023 · Câmara dos Deputados · Analista (gab. C):** a monetária afeta o custo e a quantidade de dinheiro (p. 62).
+> - **FGV 2023 · Câmara dos Deputados · Analista (gab. D):** compulsório serve para controlar o crédito e dar liquidez ao sistema (p. 63).
+> - **FGV 2023 · Pref. RJ · Analista de Planejamento (gab. A, 1–2–3):** incidem sobre depósitos e captações = compulsórios; balizados pelo redesconto, cobrem insuficiência de caixa = empréstimos de liquidez; regula a liquidez = mercado aberto (p. 64).
+> - **FGV 2023 · Pref. RJ · Analista de Planejamento (gab. A):** ação típica da monetária = definir a Selic (p. 65).
+> - **FGV 2022 · Senado · Consultor Legislativo (gab. E, 3–2–1):** compra e venda de títulos = mercado aberto; taxa cobrada dos bancos = redesconto; parcela dos depósitos que pode ser emprestada = compulsório (p. 66).
+> - **FGV 2016 · IBGE · Tecnologista (gab. A):** mais compulsório e mais venda de títulos sobem os juros e reduzem a moeda em circulação (p. 67).
+> - **FGV 2013 · MPE-MS · Analista (gab. D):** para contrair, o BC limita a assistência à liquidez e vende títulos (p. 68).
+> - **FGV 2013 · SUDENE · Economista (gab. C, V-F-V):** limitar assistência reduz a moeda; **elevar** compulsório não amplia; comprar títulos e alongar o redesconto ampliam (p. 69).
+>
+> **Equivalência ricardiana (PDF 21)**
+> - **FGV 2024 · ALESC · Analista Legislativo (gab. C, F-V-V):** não é keynesiana; famílias não altruístas com as gerações futuras consomem mais com corte financiado por dívida longa; corte de dT hoje vira alta de dT(1+r) amanhã (p. 64).
+> - **FGV 2023 · TCE-ES · Conselheiro Substituto (gab. D):** desoneração financiada por dívida não afeta o consumo corrente nem o juro real (p. 68).
+> - **FGV 2023 · Câmara dos Deputados · Analista (gab. C):** gasto financiado por dívida não eleva a demanda: os agentes antecipam impostos futuros e poupam (p. 69).
+
 > [!info]- Ponte
 > [[#- Modelo IS-LM;]] — política fiscal e monetária deslocam as curvas IS e LM (e o crowding out). [[#- Sistema Monetário;]] e [[#- Inflação;]] — headings ainda vazios onde a base monetária, o multiplicador e a relação entre juros e inflação se desenvolvem.
 > [[#- Curva de Phillips.]] e [[#Efeito Crowding Out (deslocamento)]] — a equivalência ricardiana usa os agentes racionais das expectativas de Lucas e chega a outro motivo para a fiscal não mover a demanda (poupança privada, não juros).
+
+### Mecanismos de transmissão da política monetária
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 17 "Política monetária", edição atual, seção 17.13 (p. 22–24). Lacuna da edição anterior.*
+
+É o caminho que liga a decisão do Copom sobre a Selic à atividade e à inflação. Com a Selic subindo (na queda, tudo ao contrário):
+
+| Canal | O que acontece |
+| --- | --- |
+| Juros | crédito e financiamento mais caros, poupar rende mais; consumo e investimento caem |
+| Crédito | foco na **quantidade**: inadimplência sobe, garantias perdem valor, bancos emprestam menos; atinge quem depende de banco (pequenas empresas, famílias) |
+| Câmbio | aplicações no Brasil mais atraentes, entram dólares, o real se valoriza: importados mais baratos e exportações menos competitivas. O repasse do câmbio aos preços é o <mark>pass-through</mark> |
+| Preço dos ativos | ações, imóveis e prefixados valem menos; as pessoas se sentem mais pobres e consomem menos (<mark>efeito riqueza</mark>) |
+| Expectativas | "talvez o mais importante" no regime de metas: com credibilidade, preços e salários se reajustam pela meta, não pela inflação passada; é o canal da política de sinalização |
+
+**Defasagens (p. 23).** Os efeitos levam meses para chegar à atividade e mais tempo para chegar à inflação; por isso o BC decide pela <mark>inflação projetada</mark>, não pela de hoje. **Crédito direcionado** (parte do rural e do habitacional, com juros por regra própria) não reage à Selic: enfraquece o canal dos juros e exige juros mais altos para o mesmo efeito. A **credibilidade** fortalece o canal das expectativas e barateia o combate à inflação.
+
+> [!tip]- Lupa: canal certo para cada efeito
+> **A ideia em uma frase.** Preço do crédito = juros; quantidade de crédito = crédito; dólar = câmbio; patrimônio = preço dos ativos; reajuste pela meta = expectativas.
+>
+> **O erro clássico.** Trocar canal de juros por canal de crédito (preço × quantidade) ou achar que a Selic age na inflação de imediato.
+
+> [!info]- Ponte
+> [[#- Política Fiscal e Monetária;]] — instrumentos, curva de juros e a sinalização (forward guidance) entre as PMNC. [[#- Inflação;]] — regime de metas e regra de Taylor. [[#- Regimes Cambiais;]] — o canal do câmbio.
 
 ## - IS/LM BP;
 - [ ] status [dom:: 2] [peso:: 2]
@@ -1483,6 +1606,98 @@ Quadro-resumo da p. 37 (figura do PDF; "−" = sem efeito):
   1. **Open Market (operações de mercado aberto):** o mais ágil e usado diariamente — **compra** de títulos pelo BC **injeta** moeda (expansionista, $i\downarrow$); **venda** de títulos **enxuga** moeda (contracionista, $i\uparrow$).
   2. **Depósito compulsório:** reduzindo a alíquota, sobra mais reserva livre nos bancos $\rightarrow$ multiplica crédito ($M\uparrow$).
   3. **Taxa de redesconto:** juros dos empréstimos de liquidez do BC aos bancos comerciais — taxa maior encarece liquidez (contracionista).
+
+> [!example]- Cobrado em prova — FGV (PDF 16, edição atual)
+> **Agregados**
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. B, 1–4–2–3):** M1 = meio de pagamento restrito; M4 = poupança financeira; M2 tem poupança e não tem compromissadas; M3 tem fundos de renda fixa e não tem títulos públicos (p. 47). Nomenclatura de 2001.
+> - **FGV 2019 · DPE-RJ · Técnico Superior (gab. B, 1–2–4–3):** só PMPP + depósitos à vista = M1; poupança eleva o M2 e os seguintes; títulos públicos de alta liquidez = M4; cotas de fundos de renda fixa = M3 (p. 54).
+> - **FGV 2018 · ALE-RO · Analista Legislativo (gab. C, V-F-F):** mais caixa no BC reduz o PMPP; menos compulsório **não** eleva a base; sacar cheque no caixa não muda os meios de pagamento (só troca depósito por papel-moeda) (p. 55).
+> - **FGV 2017 · IBGE · Analista Censitário (gab. C):** inflação em alta reduz o grau de monetização, com o público buscando aplicações que rendem juros (p. 56).
+>
+> **Base e multiplicador**
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. D):** a base se expande com o aumento das reservas dos bancos comerciais, porque as reservas **compõem** a base (BM = PMC + reservas) (p. 50).
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. D):** PMPP = depósitos à vista (c = 0,5) e reservas/PMPP = 0,6 → m = 1,25 (p. 48).
+> - **FGV 2022 · PC-AM · Perito (gab. C):** c = 0,6, d = 0,4, R = 0,5 → m = 1 ÷ [1 − 0,4 × 0,5] = 1,25 (p. 52).
+> - **FGV 2022 · Senado · Consultor Legislativo (gab. E, incorreta):** corrida bancária por medo de confisco **reduz** o multiplicador (p. 52).
+> - **FGV 2021 · TJ-RO · Analista Judiciário (gab. A):** m maior quanto maior a preferência por depósitos à vista (p. 54).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. A no PDF):** "aumento dos meios de pagamento eleva m" é a incorreta. ⚠️ Questão **anulada** (duas alternativas incorretas, segundo o PDF), mantida por ser didática (p. 51).
+
+### Funções, características e tipos de moeda
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 16 "Moeda: funções, oferta e demanda de moeda e agregados monetários" (prof. Celso Natale), edição atual. As páginas citadas são as do PDF. Os quadros das p. 3–5 são imagens que não vieram no texto convertido; o conteúdo abaixo sai do texto corrido, do resumo (p. 23) e dos comentários das questões FGV.*
+
+**Definição (p. 3).** <mark>Moeda é todo ativo que pode ser utilizado de forma imediata para realizar transações.</mark>
+
+**As três funções (p. 3; resumo p. 23).** <mark>meio de troca</mark>, <mark>reserva de valor</mark> e <mark>unidade de conta</mark>. O PDF avisa que são frequentes em prova e que é para decorar.
+
+| Função | O que faz | Como a FGV cobra |
+| --- | --- | --- |
+| Meio de troca | ativo de aceitação geral que elimina a dupla coincidência de desejos; divide a troca em venda e compra | SEFAZ-ES 2022: a principal função |
+| Reserva de valor | guardar a moeda para comprar depois; separa no tempo os atos de compra e venda | CM-SP 2024: é a função que se perde na hiperinflação; IBGE 2016: separar parte do salário para as contas do mês |
+| Unidade de conta | padrão para as demais mercadorias expressarem seus valores; linguagem comum dos contratos | CGE-SC 2023: "uma camisa custa R$ 300" |
+
+**Características desejáveis (p. 4; resumo p. 23).** Baixos custos de estocagem e transação, difícil de falsificar, alta durabilidade, divisibilidade, transportável e manuseável. O PDF diz que a lista não é rígida e cai pouco.
+
+**Tipos (p. 5; resumo p. 23).** Em ordem de surgimento: moeda-mercadoria, padrão-ouro (lastreada), fiduciária e escritural (depósitos à vista). Com eles, a moeda separa a troca em duas partes, uma compra e uma venda (p. 5).
+
+> [!tip]- Lupa: qual função a questão descreve
+> **A ideia em uma frase.** Troca agora = meio de troca; guardar para depois = reserva de valor; medir e comparar preços = unidade de conta.
+>
+> **Passo a passo.** Procure o verbo do enunciado. "Aceitação geral", "intermediário", "dupla coincidência" → meio de troca. "Guardar", "separação temporal", "perde na inflação alta" → reserva de valor. "Padrão", "referência do montante", "expressar valores" → unidade de conta.
+>
+> **O erro clássico.** Achar que a hiperinflação destrói primeiro a unidade de conta. A FGV (CM-SP 2024) ligou a perda à **reserva de valor**. Ponte com o Plano Real: a URV foi criada justamente como unidade de conta separada do meio de troca.
+
+> [!example]- Cobrado em prova — FGV (PDF 16, edição atual)
+> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. E, 3–2–1):** perde-se na hiperinflação = reserva de valor; referência do montante entre mercadorias = unidade de conta; separa compra e venda = meio de troca, na numeração da questão (p. 45).
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. C):** unidade de conta = padrão para as demais mercadorias expressarem seus valores. O PDF traz "2003"; provável erro de digitação de 2023 (p. 46).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. C):** lacunas: meio de troca, reserva de valor, unidade de conta e sistema de crédito (p. 49).
+> - **FGV 2016 · IBGE · Tecnologista (gab. A):** separar parte do salário para as contas do mês = reserva de valor (p. 57).
+
+> [!info]- Ponte
+> [[#Plano Real: PAI, URV e a reforma monetária]] — URV = unidade de conta, cruzeiro real = meio de troca. [[#Curva LM: demanda por moeda, inclinação e deslocamentos]] — os três motivos da demanda por moeda (transação, precaução, especulação) que o PDF 16 resume na p. 23.
+
+### Criação e destruição de moeda; balancetes do BC e dos bancos
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: mesmo PDF (cap. 16, edição atual), p. 7–18 e resumo p. 23–24.*
+
+**Papel-moeda (p. 7).** <mark>PME = PMC + CXBACEN = PMPP + CXBACOMS + CXBACEN</mark>. Do papel-moeda emitido (PME), parte fica no caixa do BC (CXBACEN); o resto circula (PMC), e uma parte dele fica no caixa dos bancos comerciais (CXBACOMS). "Público" é todo mundo que não é BC nem banco comercial.
+
+**Agregados pela metodologia de 2018 (p. 8–9).** O critério oficial é o **sistema emissor** (desde 2001; a Nota Técnica nº 48 do BCB, de 2018, manteve o critério e mudou a composição). O PDF aceita "grau de liquidez" se a questão não puser os dois em conflito; havendo conflito, marque emissor.
+
+| Agregado | Composição (2018) |
+| --- | --- |
+| M1 (meios de pagamento estritos) | PMPP + depósitos à vista (inclusive das cooperativas de crédito) |
+| M2 | M1 + depósitos de poupança + títulos privados emitidos por instituições depositárias (CDB, LCI, LCA, LF etc.) |
+| M3 | M2 + cotas de fundos de investimento (renda fixa, cambial e multimercado) + operações compromissadas com títulos públicos e privados |
+| M4 ("poupança financeira") | M3 + títulos públicos federais |
+
+⚠️ As bancas ainda usam a nomenclatura de 2001 ("compromissadas registradas no Selic", "quotas de fundos de renda fixa", "títulos públicos de alta liquidez"); a FGV fez isso em 2023. A posição dos componentes não mudou. A única diferença que muda resposta: os **depósitos especiais remunerados** estavam no M2 em 2001 e saíram em 2018 (p. 9).
+
+**Base monetária (p. 9–10).** Passivo monetário do BC: <mark>BM = PMC + reservas bancárias (compulsórias + voluntárias) = PMPP + encaixes bancários</mark>, em que encaixes = reservas bancárias + caixa dos bancos comerciais. Os recolhimentos compulsórios são remunerados, e por isso há reservas voluntárias acima do exigido (p. 10).
+
+**Criação e destruição de moeda (p. 10–12).** Criar ou destruir moeda é aumentar ou reduzir o **M1**. Só há criação ou destruição em transação **entre o público e o setor bancário** (BC, bancos comerciais, múltiplos com carteira comercial e cooperativas de crédito):
+- **cria:** o público recebe haver monetário em troca de não monetário (ex.: transferir da poupança para a conta corrente; o BC comprar títulos de um **banco de investimento**, que é "público" porque não capta depósito à vista);
+- **destrói:** o público recebe haver não monetário em troca de monetário (ex.: aplicar em cotas de fundo debitando a conta corrente);
+- **neutra:** transação dentro do setor bancário (Itaú paga ao Bradesco na compensação; BC com banco comercial) ou dentro do público (governo pagando servidores).
+
+O quadro de exemplos da p. 12 veio embaralhado no texto convertido; registrei só os casos que o texto corrido classifica.
+
+**Balancete do BC (p. 14–15).** Passivo: base monetária (PMPP + encaixes) e empréstimos externos. Ativo: reservas internacionais, títulos públicos, redescontos e empréstimos aos bancos. As contas espelham funções: emissão (base monetária), emprestador de última instância (redescontos), guardião das reservas (reservas internacionais). Financiar o Tesouro comprando título direto dele é proibido no Brasil; no mercado aberto o BC compra e vende, nunca "do" ou "para" o governo.
+
+**Bancos comerciais e sistema monetário (p. 15–17).** Ao emprestar, o banco lança o empréstimo no ativo e o depósito à vista no passivo: <mark>toda concessão de crédito cria moeda escritural</mark>, e o banco não precisa ter recebido depósito antes. Somando os balancetes, o que é passivo do BC e ativo dos bancos (reservas) se anula, o que é ativo do BC e passivo dos bancos (redescontos) também; o que está do mesmo lado (títulos públicos no ativo) se soma. No passivo do sistema sobra o **M1**.
+
+> [!tip]- Lupa: cria, destrói ou é neutra?
+> **A ideia em uma frase.** Pergunte quem está dos dois lados e se o M1 do público mudou.
+>
+> **Passo a passo.** 1) Os dois lados são do setor bancário, ou os dois são público? → neutra. 2) Um é público e o outro é banco/BC: o público ganhou PMPP ou depósito à vista? → cria; perdeu? → destrói. 3) Banco de investimento conta como **público**.
+>
+> **O erro clássico.** Achar que o governo pagando salário cria moeda (é público com público) ou que o BC comprando título de banco comercial cria M1 (aumenta reservas, não o M1 do público). Na FGV/TCM-SP 2015 (p. 17–18), nenhuma das transações afetava o balancete do BC, e o empréstimo do BC a Ministério era falso por ser proibido.
+
+> [!info]- Ponte
+> [[#- Sistema Monetário;]] — a fórmula do multiplicador (m = M1/B) liga a base ao M1. [[#- Política Fiscal e Monetária;]] — compra e venda de títulos no mercado aberto, compulsórios e redesconto agem sobre estas contas.
+
 ## - Regimes Cambiais;
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -1633,6 +1848,13 @@ A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **d
 > - **Curto prazo** = negativamente inclinada (trade-off entre inflação e desemprego); **Longo prazo** = **vertical** na taxa natural de desemprego ($u_N$ / NAIRU).
 > - **Choques de demanda (DA)** movem **AO LONGO** da Curva de Phillips; **choques de oferta ($\varepsilon$)** e revisões de **expectativas ($\pi^e$)** **DESLOCAM** a curva inteira.
 > - **Expectativas Racionais (Lucas/Sargent):** os agentes usam **toda a informação disponível**; logo, política monetária **antecipada** é ineficaz para mover o produto real **mesmo no curto prazo** (só uma surpresa não antecipada gera desvio temporário).
+
+> [!example]- Cobrado em prova — FGV (PDF 21, edição atual)
+> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. A):** expectativas racionais: os agentes corrigem erros e têm informação para preveni-los (p. 57).
+> - **FGV 2024 · SES-MT · Profissional Técnico (gab. A):** original = inflação salarial × crescimento do desemprego; moderna incorpora inflação esperada e choques de oferta (p. 58).
+> - **FGV 2024 · STN · Auditor Federal (gab. A, V-V-V):** original de 1958 (inflação salarial × desemprego); Phillips mais horizontal torna mais caro o combate à inflação; "inflação de demanda desloca a CP para a direita". ⚠️ O terceiro item diverge desta nota, para a qual a demanda move a economia **ao longo** da curva; registro o gabarito do PDF (p. 62).
+> - **FGV 2022 · SEMSA Manaus · Especialista (gab. E):** choque adverso no termo aleatório desloca a CP para a direita: mais inflação para o mesmo desemprego (p. 74).
+> - **FGV 2010 · SEFAZ-AP · Auditor da Receita (gab. E, I a III):** trade-off; combinações de curto prazo ao longo da OA pela demanda; sem trade-off no longo prazo (p. 79).
 
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]: as curvas DA e OA de que a Phillips é o espelho.
