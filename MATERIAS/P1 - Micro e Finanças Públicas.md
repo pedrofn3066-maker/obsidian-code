@@ -1156,6 +1156,73 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 > [!info]- Ponte
 > [[#Teoria dos jogos]] — o dilema dos prisioneiros é o caso de equilíbrio de Nash que não é Pareto-eficiente. [[#- Demanda e Oferta;]] — os excedentes que o mercado competitivo maximiza. [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q48]] — eficiência de Pareto e princípios tributários. [[P2 - Finanças Públicas#Teoria da tributação: eficiência, equidade, progressividade]] — a separação entre eficiência e equidade do 2º teorema (heading ainda a preencher).
 
+### Eficiência nas trocas: caixa de Edgeworth, curva de contrato e teoremas do bem-estar
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 10 "Eficiência econômica: eficiência nas trocas" (prof. Celso Natale), versão hoje em `inbox/RFB/Economia-Financas-Publicas/`. As páginas citadas são as desse PDF; o texto do `##` acima cita outra versão do capítulo.*
+
+**Três condições da eficiência de Pareto (p. 3).** A eficiência econômica, no sentido de Pareto, exige as três <mark>ao mesmo tempo</mark>: eficiência nas <mark>trocas</mark>, na <mark>produção</mark> e na <mark>composição do produto</mark> (também chamada eficiência na substituição). O capítulo trata da primeira, numa economia de trocas com dois consumidores e dois bens.
+
+**Melhoria × eficiência de Pareto (p. 4).** <mark>Melhoria de Pareto</mark> é a mudança, a partir de uma alocação ineficiente, que melhora alguém sem piorar ninguém. Se a alocação ainda permite melhoria de Pareto, ela é ineficiente; se não permite nenhuma, é <mark>eficiente</mark> (Pareto eficiente, ótimo de Pareto). ⚠️ Uma troca vantajosa para os dois não leva, necessariamente, a uma alocação eficiente (p. 8–9).
+
+**A condição: TMS iguais (p. 4–5).** Exemplo do PDF: juntos, Thiago e João têm 10 de alimento (A) e 6 de vestuário (V); Thiago começa com (7A, 1V) e João com (3A, 5V). A TMS de vestuário por alimento de João é 3 e a de Thiago é ½. Como as TMS são diferentes, existe troca mutuamente vantajosa: Thiago dá 1A por 1V e os dois melhoram, indo para (6A, 2V) e (4A, 4V). <mark>Sempre que as TMS de dois consumidores são diferentes, a distribuição não é eficiente.</mark> A eficiência nas trocas ocorre quando a <mark>TMS entre qualquer par de bens é a mesma para todos os consumidores</mark>, e o resultado vale para muitos bens e muitos consumidores.
+
+**Caixa de Edgeworth (p. 5–9).** Diagrama com todas as alocações possíveis de dois bens entre duas pessoas: o mapa de indiferença de um consumidor parte de uma origem (0T) e o do outro é posto "de cabeça para baixo", a partir da origem oposta (0J). As curvas de João continuam convexas em relação a 0J (côncavas vistas de 0T).
+
+- Onde as curvas de indiferença dos dois **se cruzam** (pontos A e B do PDF), as inclinações, isto é, as TMS, são diferentes: a alocação é <mark>ineficiente</mark>. A troca de A para B foi melhoria de Pareto, mas B ainda não é eficiente.
+- Onde as curvas são **tangentes** (pontos C e D), as TMS são iguais: a alocação é <mark>ótimo de Pareto</mark>. Daí, melhorar um exige piorar o outro.
+- Há inúmeras alocações eficientes.
+
+**Curva de contrato (p. 10).** É a curva que passa por <mark>todos os pontos de tangência</mark>, isto é, todas as alocações das quais não há mais troca mutuamente vantajosa. Cada ponto envolve uma distribuição diferente dos dois bens, e todos são Pareto-eficientes.
+
+**1º teorema do bem-estar, pela via dos excedentes (p. 10–13).** <mark>A alocação que resulta de um equilíbrio geral competitivo é eficiente em termos econômicos.</mark> No equilíbrio competitivo, oferta = demanda, como na igualdade das TMS. Na concorrência perfeita, RMg = P e as firmas produzem onde CMg = P, o que maximiza os excedentes.
+
+| Estrutura | Equilíbrio | Resultado |
+| --- | --- | --- |
+| Concorrência perfeita | RMg = P → CMg = P → oferta = demanda | excedentes maximizados → <mark>eficiência</mark> (ótimo de Pareto) |
+| Monopólio, oligopólio, outros | RMg < P → <mark>CMg < P</mark> | perda líquida de excedentes → <mark>peso morto</mark> → ineficiência |
+
+- A regulação que limita o poder de mercado (por exemplo, um teto de preço abaixo do preço de monopólio) reduz a ineficiência (p. 13).
+- ⚠️ Preços mínimos e máximos, impostos, tarifas, cotas e subsídios aplicados a um mercado **competitivo** geram peso morto: são ineficientes. O PDF ressalva que isso não os torna ruins, porque podem atender a objetivos sociais, políticos ou arrecadatórios (p. 13).
+
+**2º teorema do bem-estar (p. 13–14).** <mark>Desde que as preferências dos consumidores sejam convexas</mark>, cada alocação eficiente (cada ponto da curva de contrato) corresponde a um equilíbrio competitivo. Outro enunciado: qualquer alocação eficiente pode ser atingida com um equilíbrio geral competitivo por meio de uma <mark>realocação dos recursos</mark>. Na prática, para chegar a um ótimo mais igualitário, basta redistribuir as dotações iniciais, com transferências que não distorçam preços, e deixar a concorrência funcionar. Por isso se diz que o 2º teorema <mark>separa a eficiência da distribuição</mark>.
+
+> [!tip]- Lupa: curva de contrato e os dois teoremas, do jeito que a FGV troca
+> **1. O que é.** O 1º teorema vai do equilíbrio para a eficiência: todo equilíbrio competitivo é Pareto-eficiente. O 2º vai da eficiência para o equilíbrio: toda alocação eficiente vira equilíbrio competitivo, com redistribuição das dotações e preferências convexas.
+> **2. Por que a banca cobra.** A FGV troca o conteúdo de um teorema pelo do outro (TCE-TO 2022, Pref. Salvador 2017, STN 2024) e testa a curva de contrato por características.
+> **3. Como reconhecer.**
+>
+> | Afirmação sobre a curva de contrato | Certo? | Questão |
+> | --- | --- | --- |
+> | inclui as duas origens (um tem tudo, o outro nada) | certo | CGE-SC 2023, CM-SP 2024, TCE-TO 2022 |
+> | é reta entre as origens com preferências idênticas e homotéticas | certo | STN 2024, CGE-SC 2023 |
+> | inclui os quatro extremos da caixa | **errado** | CGE-SC 2023 |
+> | é o lugar das alocações com equidade | **errado** (são as eficientes) | TCE-TO 2022 |
+> | ponto de cruzamento pertence a ela | **errado** (só tangência) | CM-SP 2024 |
+> | eficiência = utilidades marginais iguais | **errado** (são as TMS) | Pref. Vitória 2024 |
+> | toda alocação factível da caixa é sem desperdício | **errado** | STN 2024 |
+>
+> Fonte: comentários das questões, p. 15–23.
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2024 · STN · Auditor Federal de Finanças e Controle (gab. E):** a característica que **não** vale para a caixa de Edgeworth é "toda alocação factível é sem desperdício"; há alocações fora da curva de contrato, com trocas vantajosas por fazer (PDF, p. 15–16).
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. E):** a curva de contrato **não** inclui necessariamente os quatro extremos da caixa; inclui as origens, é reta com preferências idênticas e homotéticas e pode ter trecho constante com preferências quase lineares (PDF, p. 16–17).
+> - **FGV 2024 · CM-SP · Consultor Técnico Legislativo (gab. E):** se as curvas se cruzam em x°, x° é ineficiente, há uma região que os dois preferem e x° **não** pertence à curva de contrato (PDF, p. 17–18).
+> - **FGV 2024 · STN · Auditor Federal de Finanças e Controle (gab. B):** "com preferências e conjuntos de produção convexos, toda alocação eficiente é equilíbrio geral competitivo para alguma realocação das dotações e das participações nos lucros" é o <mark>2º teorema</mark>. Coase trata de negociação sobre externalidades, e não existe "3º teorema" (PDF, p. 18–19).
+> - **FGV 2024 · Pref. Vitória · Economista (gab. E):** é incorreto dizer que, na curva de contrato, as <mark>utilidades marginais</mark> de Ana e João são iguais: iguais são as TMS (razão entre as utilidades marginais) (PDF, p. 19–20).
+> - **FGV 2024 · MACAEPREV · Analista Previdenciário (gab. B):** o equilíbrio walrasiano (= equilíbrio geral competitivo) é Pareto-eficiente sob condições (mercados competitivos, sem externalidades, informação perfeita), mas nem toda alocação eficiente é o equilíbrio daquela economia. O 2º teorema depende das dotações iniciais (PDF, p. 20–21).
+> - **FGV 2023 · BB Tecnologia · Analista (gab. C):** a alocação é Pareto ótima se está na fronteira de Pareto. Duas alocações da fronteira não podem ser ordenadas pelo critério de Pareto, e o critério não considera igualdade (PDF, p. 21).
+> - **FGV 2022 · Senado Federal · Consultor Legislativo (gab. D):** um ponto da curva de contrato pertence ao conjunto de Pareto <mark>independentemente da dotação inicial</mark>; a dotação só define quais pontos os dois aceitariam alcançar (PDF, p. 21–22).
+> - **FGV 2022 · TCE-TO · Auditor de Controle Externo (gab. A):** o 1º teorema diz que todo equilíbrio competitivo é Pareto-eficiente. Pela lei de Walras, com 3 bens e 2 mercados em equilíbrio, o 3º também está (PDF, p. 22–23).
+> - **FGV 2019 · Pref. Salvador · Especialista em Políticas Públicas (gab. C):** a FGV aplicou a melhoria de Pareto a atributos. O apartamento C (120 m², R$ 900/m²) é melhor que A nos dois atributos e esgota as melhorias, então é o ótimo de Pareto (PDF, p. 23–24).
+> - **FGV 2017 · Pref. Salvador · Economia (gab. B):** o 1º teorema afirma que todo equilíbrio de mercado competitivo é eficiente no sentido de Pareto; a letra A é o 2º teorema (PDF, p. 24).
+
+> [!info]- Ponte
+> - [[P1 - Micro e Finanças Públicas#Preferências e Curvas de Indiferença]]: a TMS, cuja igualdade entre os consumidores define a eficiência nas trocas.
+> - [[P1 - Micro e Finanças Públicas#Monopólio e monopsônio]]: o peso morto do monopólio (CMg < P), que torna o equilíbrio ineficiente.
+> - [[P1 - Micro e Finanças Públicas#- Eficiência econômica;]]: o resumo anterior de Pareto, Walras e dos dois teoremas.
+> - [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]]: o peso morto dos tributos, uma das intervenções que o PDF chama de ineficientes.
+
 ## - Falhas de Mercado.
 
 
