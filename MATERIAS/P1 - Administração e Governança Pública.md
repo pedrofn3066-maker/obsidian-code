@@ -26,6 +26,234 @@ Cobertura preventiva. Disciplina de leitura rápida e alto rendimento em prova o
 # - Bloco A:  
 ## - Administração Pública do modelo racional-legal ao paradigma pós burocrático;
 - [ ] status [dom:: 4] [peso:: 2]
+
+### Estado, Governo e Administração Pública; modelos de Estado
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Estado** (PDF Modelos, p. 4): termo que surge em 1513, em *O Príncipe*, de Maquiavel. É a organização burocrática com poder de legislar e tributar sobre a população de um território, a única com **poder extroverso** (constituir unilateralmente obrigações para terceiros). Elementos constitutivos, pela doutrina tradicional: <mark>território, povo e governo soberano</mark>.
+
+| Conceito | O que é (p. 4–5) |
+| --- | --- |
+| **Estado** | a organização; o "ônibus" do exemplo do PDF |
+| **Governo** | o elemento **condutor** do Estado, que administra as funções atribuídas a ele (o "motorista") |
+| **Administração Pública** | o aparelho do Estado organizado para executar serviços e satisfazer as necessidades da população: servidores, órgãos, recursos e estrutura à disposição do Governo. Para Bobbio, o conjunto de atividades destinadas à execução de tarefas de interesse público |
+
+**Modelos de Estado** (p. 6–7):
+
+| Modelo | Marca | Direitos |
+| --- | --- | --- |
+| **Absolutista** | poder concentrado no rei, confundido com o Estado ("O Estado sou eu", Luís XIV); direito divino; hereditariedade. No Brasil, o paralelo é o **Estado Oligárquico** (oligarquias cafeeiras depois de 1889; o social ficava com as instituições religiosas) | — |
+| **Liberal** | limites ao poder soberano; valorização do indivíduo; Estado não intervencionista, apoiado pela burguesia; falhou em corrigir desigualdades (educação e saúde viravam mercadoria) | 1ª geração (individuais, negativos) |
+| **Bem-Estar Social** (*Welfare State*) | garante mínimos de renda, alimentação, saúde, habitação e educação "não como caridade, mas como direito político" (Bobbio); intervencionista. Demandas infinitas com recursos limitados levaram a carga tributária alta e endividamento | 2ª geração (sociais) |
+| **Neoliberal / Regulador** | volta ao Estado mínimo; o Estado regula, fiscaliza e incentiva a livre competição; serviços prestados por particulares (delegações e privatizações). O "meio do caminho" entre o liberal e o de bem-estar | — |
+
+⚠️ Política de bem-estar é a que **garante mínimo** ao cidadão (ex.: salário mínimo nacional); privatizar, abrir mercado e reduzir intervenção são medidas neoliberais (FGV TJ-SC 2018, p. 9).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - MP-AL 2018: elementos do Estado → **povo, governo soberano e território** (p. 8).
+> - TJ-SC 2018: exemplo de política do Estado de bem-estar → **salário mínimo nacional** (p. 8–9).
+> - AMAZUL 2026: o governo é a organização que **administra o Estado e presta serviços aos cidadãos** (p. 52).
+
+> [!info]- Ponte
+> - [[#Tipos de dominação e a coexistência dos modelos]]: cada modelo de Estado puxa um modelo de administração (absolutista → patrimonialista; liberal → burocrático).
+
+### Tipos de dominação e a coexistência dos modelos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Poder × dominação (Weber)** (p. 10–11): poder é a possibilidade de impor a própria vontade, mesmo contra a resistência dos outros. <mark>Dominação é poder somado a legitimidade</mark> (aceitação e reconhecimento da autoridade), exercido pela aceitação, não pela coerção.
+
+| Dominação | Base da obediência | Exemplo e modelo |
+| --- | --- | --- |
+| **Tradicional** | tradição e costumes ("santidade" da tradição); o senhor ordena com arbitrariedade | Estados absolutistas → **patrimonialismo** |
+| **Carismática** | qualidades extraordinárias do líder; confiança, lealdade e emoção; **não é racional** e o poder pode ser retirado a qualquer momento | líder visto como herói |
+| **Racional-legal** (burocrática) | a lei e as normas; o poder está **no cargo, não na pessoa** | o servidor que obedece ao chefe porque a norma manda → **burocracia** |
+
+⚠️ Na política contemporânea **predomina** a racional-legal, mas as outras duas **não deixaram de existir** (CESPE DPU 2017, p. 12–13).
+
+**Sequência histórica** (Bresser, citado à p. 13): o Estado nasce com sistema político absoluto, passa a liberal no século XIX e a democrático no XX; como organização, nasce patrimonial, é burocrático do século XIX até quase o fim do XX e então passa a gerencial. Três modelos de administração: <mark>patrimonialista, burocrática e gerencial</mark> (p. 13).
+
+**Coexistência** (p. 14): os modelos se sucedem sem que nenhum seja inteiramente abandonado; há predominância de um, nunca exclusividade. No Brasil de hoje predomina o **gerencial**, a burocracia segue no **núcleo estratégico** e em muitos órgãos, e há traços patrimonialistas (nepotismo, corrupção).
+
+⚠️ Afirmar que um modelo **substituiu inteiramente**, **erradicou** ou **superou** outro é, em regra, a assertiva errada (FCC PROCON-MA 2017 adaptada e CESPE PRF 2012, p. 15).
+
+> [!tip]- Lupa: dominação × modelo de administração
+> **A ideia:** dominação é o tipo de legitimidade (por que se obedece); modelo de administração é o jeito de gerir o Estado. Uma sustenta o outro, mas não são a mesma coisa.
+> **Passo a passo:** pergunte "por que obedecem?". Porque sempre foi assim → tradicional → patrimonialismo. Porque o líder é extraordinário → carismática (não gera modelo de administração). Porque a norma manda e o poder está no cargo → racional-legal → burocracia (FGV ALE-RO 2018, p. 26).
+> **Erro clássico:** pôr "patrimonialista" ou "personalista-mecânica" como tipo de dominação. Patrimonialismo é modelo de administração (baseado na dominação tradicional), e "personalista-mecânica" não existe em Weber (comentário da ALE-RO 2018, p. 27).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - ALE-RO 2018 e TCE-PI 2025: o modelo burocrático deriva da dominação **racional-legal** (p. 26 e 56).
+> - SEFAZ-PR 2025 (Auditor Fiscal): a dominação racional-legal se **inspirou na Igreja e no exército prussiano** (hierarquia e disciplina) (Reformas, p. 46).
+
+> [!info]- Ponte
+> - [[P1 - Administração Geral#Teoria da Burocracia (Weber)]]: a mesma tipologia pelo lado da Administração Geral.
+> - [[#1. REFORMAS ADMINISTRATIVAS]]: a tabela antiga dos três modelos.
+
+### Patrimonialismo
+- [ ] status [dom:: 0] [peso:: 2]
+
+Traço mais marcante: <mark>confusão entre a coisa pública (*res publica*) e a coisa privada (*res principis*)</mark> (PDF Modelos, p. 16). O soberano usa os bens públicos para fins particulares; é o modelo dos Estados absolutistas.
+
+- Base: **dominação tradicional** (tradição, costumes, hereditariedade; "sempre foi assim").
+- Cargos dados aos "amigos do rei", como **troca de favores** (clientelismo); sem concurso nem carreira; nomeação de amigos e parentes (**nepotismo**).
+- Cargos como **sinecuras e prebendas**: bem remunerados e com pouco trabalho (p. 16).
+- **Corrupção** e sistema tributário injusto (os nobres pouco pagavam).
+- **Nenhuma** preocupação com as demandas sociais nem com o **controle** dos processos (p. 17).
+- Afronta clara à **impessoalidade**.
+
+⚠️ **Não foi extinto**: corrupção e nepotismo seguem como traços, inclusive o **nepotismo cruzado** (A nomeia o filho de B, e B nomeia o irmão de A) (p. 17).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - Câmara dos Deputados 2023: "na Administração Patrimonialista, os cargos são considerados **prebendas**" → verdadeira (p. 60).
+> - TJ-RO 2021: do descobrimento até a Revolução de 1930, o Estado como grande instituição garantidora de privilégios → **patrimonialista** (p. 69).
+
+> [!info]- Ponte
+> - [[#1. REFORMAS ADMINISTRATIVAS]]: a coluna "Patrimonialismo" da tabela dos três modelos.
+> - [[#Reformas de 1808 a 1930: patrimonialismo e coronelismo]]: o patrimonialismo no Brasil até 1930.
+
+### Burocracia: princípios, controle a priori e disfunções
+- [ ] status [dom:: 0] [peso:: 2]
+
+Surge na **segunda metade do século XIX**, no Estado liberal, para <mark>combater a corrupção e o nepotismo patrimonialistas</mark>, idealizada por Max Weber e baseada na dominação racional-legal (PDF Modelos, p. 19).
+
+**Princípios** (p. 19–20):
+
+| Princípio | O que significa |
+| --- | --- |
+| Meritocracia, profissionalização e especialização | contratação por mérito (concurso), servidor especialista, carreiras |
+| Padronização e previsibilidade | rotinas definidas, decisões uniformes, sem arbitrariedade |
+| Hierarquia funcional | o poder está no **cargo**, não na pessoa |
+| Estrutura verticalizada | vários níveis; decisões **centralizadas no topo**, de cima para baixo |
+| Impessoalidade | critérios objetivos para contratar e promover |
+| Legalidade das normas | as normas definem antes as funções e os procedimentos |
+| Formalidade nas comunicações | comunicação **escrita e padronizada** |
+| Segregação de funções e divisão do trabalho | divisão racional, por funções |
+
+- O modelo é **bom**: foi um avanço sobre o patrimonialismo. O modelo **puro** nunca foi aplicado (p. 20–21).
+- **Controle a priori**: os controles contra corrupção e nepotismo são feitos <mark>antes do ato</mark>, a partir de uma **desconfiança prévia** nos administradores e nos cidadãos (p. 22).
+- Efetiva em controlar abusos; o grande defeito é a **ineficiência**. É **autorreferida**: voltada para os próprios processos, não para o cidadão; o controle dos meios vira a razão de ser (p. 22).
+
+**Disfunções** (p. 22–23): excesso de formalismo; excesso de papel; dificuldade em aceitar mudanças; internalização das regras e apego extremo às normas (os meios viram fins); excesso de rigidez; **categorização** como base do processo decisório (decide quem está mais alto, saiba ou não do assunto); despersonalização dos relacionamentos; **perda da visão "macro"** (miopia); controle sobre processos, não sobre resultados; excesso de conformidade às rotinas; **exibição de sinais de autoridade** (uniforme, mesa, sala); conflitos com os cidadãos.
+
+⚠️ Pense em disfunção só quando a banca falar em "disfunções", "críticas", "problemas" ou "dilemas"; em "características", pense nos ideais de Weber (p. 23).
+
+**Weber, além do modelo** (comentários das questões FGV do PDF de Reformas):
+- A Administração Pública **weberiana** virou rótulo geral da administração tradicional, hierárquica e baseada em capacidade, aplicável **fora da Europa** e de outras épocas (TCE-RR 2025, p. 45).
+- **Weber × Wilson**: a herança de Weber é a **burocracia racional**; a de Woodrow Wilson é a **separação entre política e administração** (TCE-RR 2025, p. 46).
+- A preocupação de Weber: o **domínio e o isolamento pelos *experts***, que exige **controle democrático** (TCE-RR 2025, p. 47).
+
+> [!tip]- Lupa: característica × disfunção
+> **A ideia:** a disfunção é a característica levada ao **excesso**, uma consequência indesejada, não um traço do modelo nem resto do patrimonialismo.
+> **Passo a passo:** impessoalidade → excesso → despersonalização dos relacionamentos; divisão do trabalho → excesso → perda da visão do todo (miopia); hierarquia e centralização → excesso → categorização (decide o chefe que não conhece o assunto); formalidade → excesso → papelada. Na FGV ALE-SC 2024 (p. 58), a única disfunção entre as alternativas era a **miopia**; impessoalidade, caráter legal das normas, comunicação formal e previsibilidade eram princípios.
+> **Erro clássico:** atribuir a disfunção ao patrimonialismo (seu erro de 06/11) ou chamar de característica. Outro: dizer que o controle burocrático é *a posteriori*; é **a priori** (Câmara dos Deputados 2023).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - CM Aracaju 2021 (2 questões): profissionalização, carreiras, hierarquia e impessoalidade → **burocrático** (p. 24 e 26).
+> - Câmara dos Deputados 2023 (2 questões): controles **a priori** (verdadeiro); "a posteriori" (falso) (p. 59–60).
+> - ALE-SC 2024: disfunção → **miopia** (p. 58).
+> - Pref. BH 2023: disfunção → **despersonalização dos relacionamentos** (p. 63).
+> - AGENERSA 2023: ações da burocracia guiadas pela **impessoalidade** nos critérios e nos relacionamentos (p. 61).
+> - FUNSAÚDE-CE 2021: implantar a burocracia → **rotinas padronizadas e bem definidas** (p. 70).
+> - IMBEL 2021: contribuição positiva de Weber → **formalização das competências técnicas** (p. 71).
+> - AMAZUL 2026: troca de informações só por meio escrito → **comunicação formalizada** (p. 53).
+> - PGM-Rio 2025: decisões padronizadas e impessoais → **Teoria da Burocracia** (p. 55).
+
+> [!info]- Ponte
+> - [[#1. REFORMAS ADMINISTRATIVAS]]: a tabela escassez × característica × excesso, que mostra a mesma ideia da lupa.
+> - [[P1 - Administração Geral#Teoria da Burocracia (Weber)]]: as características e disfunções pela teoria geral.
+
+### Paradigma pós-burocrático e administração gerencial
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Por que a burocracia perdeu espaço** (PDF Modelos, p. 28): funcionava no Estado liberal "enxugado"; com o Estado de bem-estar as demandas cresceram e o controle burocrático passou a custar mais do que protegia. Paludo: a gestão contemporânea, fundada na **confiança** e na **descentralização**, exige gestão flexível, horizontalização, descentralização de funções e incentivo à criatividade.
+
+- Não é abandonar a burocracia: mantêm-se meritocracia, carreiras e avaliação de desempenho, e acrescentam-se orientação para o cidadão, confiança, descentralização e, sobretudo, **controle por resultados**. O **pós-burocrático** é o "meio-termo" entre a burocrática e a gerencial (p. 28–29).
+- **Gerencial** (p. 29): surge na segunda metade do século XX, com a crise do Estado de bem-estar e a **crise fiscal**. No Brasil, liga-se a **Bresser-Pereira** e ao PDRAE (1995). Inspira-se na empresa privada, mas não se confunde com ela. Vê o cidadão como **contribuinte** e como **cliente**; o resultado é bom porque a necessidade do cidadão-cliente foi atendida, não porque o processo está sob controle.
+- **Bresser** (p. 31): orientada para o cidadão e para resultados; pressupõe que políticos e servidores merecem um grau **real, ainda que limitado, de confiança**; serve-se da descentralização e do incentivo à criatividade e à inovação.
+- <mark>Não é rompimento absoluto com a burocracia</mark> (p. 31). O PDRAE diz que é "um avanço e até um certo ponto um rompimento", mas não nega todos os princípios: conserva, flexibilizados, o mérito na admissão, a remuneração estruturada, as carreiras, a avaliação de desempenho e o treinamento; muda a **forma de controle**, dos processos para os **resultados** (comentário da Câmara dos Deputados 2023, p. 60).
+- **Rent-seeking** (p. 32): para Matias-Pereira, a "privatização do setor público" por grupos de pressão em torno do Estado para obter vantagens. Não é vender patrimônio, é auferir renda indevida usando o aparelho estatal. Para Bresser, é forma sutil de privatizar o Estado e deve ser combatida pelo gerencialismo.
+- **Nova Gestão Pública** (NPM, NAP) (p. 33): conjunto de reformas e doutrinas para aplicar princípios gerenciais da empresa privada ao setor público. Surge primeiro na Europa, nos **anos 70**, na crise fiscal; impulsionada pela **globalização** (tecnologia, competitividade) e pela **democracia** (cobrança de eficiência e *accountability*). Ideologicamente, o governo passou a ser visto como **parte do problema** (FGV CGM Cuiabá 2025, Reformas p. 48).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - Câmara dos Deputados 2023: "a gerencial constitui a negação de todos os princípios da burocrática" → falsa; "um avanço e, até certo ponto, um rompimento" → verdadeira (p. 59–60).
+> - Senado 2022: gestão flexível, serviço mais qualificado e barato ao cidadão-cliente e papel regulador com descentralização → **gerencial**; divisão do trabalho e rotinas impessoais → **burocrático** (p. 64).
+> - SES-MT 2024 e Câmara dos Deputados 2023: avaliação constante de desempenho e controle por metas e prestação de contas → **gerencial** (p. 57 e 62).
+> - TJ-RO 2021: ênfase no **controle dos resultados por contratos de gestão** (p. 68).
+> - CGM Cuiabá 2025: consequência ideológica da NPM → o governo passou a ser **parte do problema** (Reformas, p. 48).
+
+> [!info]- Ponte
+> - [[#Gerencialismo e a gestão para resultados]]: os 8 princípios de Pimenta (foco no cidadão, descentralização, accountability, desburocratização, competitividade, ética, transparência e profissionalismo), já escritos lá.
+> - [[#1. REFORMAS ADMINISTRATIVAS]]: o resumo antigo do gerencialismo; o princípio é **descentralização**, não desconcentração (seu erro de 04/12).
+
+### Nova Gestão Pública: eficiência, eficácia, efetividade e os três estágios
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Os três conceitos** (PDF Modelos, p. 34):
+
+| Conceito | Ideia | Foco | Mede |
+| --- | --- | --- | --- |
+| **Eficiência** | fazer bem; usar os recursos da melhor forma | **interno**: meios e custos | a utilização dos recursos |
+| **Eficácia** | fazer a coisa certa; atingir as metas, independentemente do custo | externo: **fins** | o alcance dos resultados |
+| **Efetividade** | alterar a realidade; não basta atingir a meta, tem de transformar | externo: **impactos** | o impacto gerado |
+
+Exemplo do PDF (p. 34): campanha para recolher 1.000 armas com 100 servidores e R$ 200 mil. Recolher as 1.000 com 150 servidores e R$ 300 mil → **eficaz e ineficiente**; recolher 500 com 20 servidores e R$ 40 mil → **eficiente e ineficaz**; em qualquer caso, reduzir as mortes em 50% → **efetiva**.
+
+**Os três estágios da NPM** (p. 33–38):
+
+| Estágio | Origem e marca | Foco | Usuário |
+| --- | --- | --- | --- |
+| **Gerencialismo puro** (*managerialism*) | Thatcher (1979, "*rolling back the state*") e Reagan (1981), segundo Abrucio; corte de gastos e de cargos, privatizações em massa, desregulamentação, devolução de atividades à iniciativa privada; reduzir custos "a qualquer preço" | **eficiência** | contribuinte, pagador de impostos (*taxpayer*) |
+| **Consumerism** | o custo não é tudo; satisfação do cliente; **descentralização** para quem está perto do cliente (daí as entidades da **administração indireta**); competição e quebra do monopólio, parcerias com o setor privado | **qualidade e efetividade** | **cliente** |
+| **Public Service Orientation** (PSO) | estágio **ainda vigente**, a versão mais moderna da NPM; agrega **accountability** e **equidade**; descentralização para promover a **participação popular**; transparência como meio | **equidade** (isonomia) | **cidadão**, com direitos e deveres |
+
+> [!tip]- Lupa: qual estágio a banca descreveu?
+> **A ideia:** cada estágio amplia a visão do usuário: paga imposto → consome serviço → é titular da coisa pública.
+> **Passo a passo:** ache a palavra-chave. "Redução de cargos", "custos", "contribuinte" → gerencialismo puro (FGV Taubaté 2022). "Qualidade", "cliente", "competitividade", "concorrência" → consumerism (FGV IMBEL 2021). "Equidade", "cidadão", "participação", "accountability" → PSO (FGV DNIT 2024). Descentralização aparece nos dois últimos: no consumerism para satisfazer o cliente; no PSO para facilitar a participação (p. 38).
+> **Erro clássico:** dar ao PSO a competitividade e o cliente (FGV SEFAZ-BA 2022, item III, falso) ou trocar contribuinte por cliente (seus erros de 06/11 e 20/11). Eficácia não é controle de legalidade, e efetividade é impacto, não legalidade (FCC TRT-15 2018, p. 35).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - Taubaté 2022: o gerencialismo puro visava → **redução de cargos públicos para promover eficiência** (p. 40).
+> - SEFAZ-BA 2022 (Agente de Tributos): gerencialismo puro criticado pela abordagem economicista (V); burocracia com segregação de funções e profissionalização (V); PSO com competitividade e usuário-cliente (F) → **I e II** (p. 66).
+> - ALEAM 2025: o gerencialismo puro focava na **redução de custos e no aumento da eficiência** (p. 54).
+> - DNIT 2024: conceito do PSO ligado à cidadania → **equidade** (p. 58).
+> - IMBEL 2021: serviços com foco na qualidade e nas necessidades dos clientes → **consumerismo** (p. 71).
+> - SEE-MG 2023: concepção do gerencialismo → **cidadão, com direitos e deveres** (p. 64).
+> - AMAZUL 2026: programa de qualidade que visa usar melhor os recursos → **eficiência** (p. 53).
+
+> [!info]- Ponte
+> - [[#1. REFORMAS ADMINISTRATIVAS]]: as três formas de implementação do gerencialismo no resumo antigo.
+> - [[P1 - Administração Geral#Planejamento, filosofias de Ackoff e princípios]]: eficiência × eficácia × efetividade na Administração Geral.
+
+### Nova Governança Pública e Estado Neoweberiano
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Nova Governança Pública** (NPG) (PDF Modelos, p. 42–43): resposta às limitações dos modelos anteriores, sobretudo à ênfase da NPM em **mercado e competição**. Incorpora avanços gerenciais da NPM, mas desloca o foco para <mark>coordenação, colaboração, participação, redes e arranjos colaborativos</mark>. Na definição citada pelo PDF (FGV, 2022), é um "modelo de gestão marcado pela participação", alternativa aos modelos de mercado e de justiça social, que busca expandir redes de serviços cujos beneficiários participam da formulação das políticas.
+
+- **Coprodução**: Estado e outros atores (cidadãos, organizações sociais, empresas) produzem e prestam o serviço juntos, compartilhando esforços, conhecimento, recursos e responsabilidades; o cidadão deixa de ser destinatário passivo (p. 43).
+- **Valor público**: os benefícios gerados pela atuação do Estado e de outros atores para a coletividade, diferente do valor privado (retorno econômico). Não é produzido só pelo Estado. Ex. do PDF: na segurança pública, o valor está na queda da criminalidade e na sensação de segurança, não no número de operações (p. 43).
+
+| | **Nova Gestão Pública** (NPM) | **Nova Governança Pública** (NPG) |
+| --- | --- | --- |
+| Ênfase | **competição**, mecanismos de mercado, eficiência, resultados, práticas do setor privado | **cooperação**, colaboração, redes interorganizacionais, interdependência, **coprodução** |
+
+**Cadeia de valor público** (p. 44): como a Administração transforma insumos em resultados para a sociedade: <mark>insumos → atividades/processos → produtos/serviços → resultados → impactos</mark>. Ex.: recursos (insumos) → campanha de vacinação (atividade) → doses aplicadas (produto) → cobertura vacinal (resultado) → menos doenças (impacto). Benefícios: alinhamento estratégico, visão sistêmica, foco no cidadão, transparência e *accountability*.
+
+**Estado Neoweberiano** (NWS) (só pelo comentário de questão, PDF Reformas, p. 43–44): conceito de **Pollitt e Bouckaert (2004)**, depois do declínio da NPM. É uma <mark>adaptação do paradigma weberiano que incorpora elementos da NPM</mark>: reafirma a autoridade do Estado, revaloriza os princípios burocráticos (impessoalidade, mérito) e adota seletivamente ferramentas gerenciais (foco em resultados), com o cidadão visto como membro de uma coletividade.
+
+> [!warning]- Lastro só em comentário de questão
+> O Estado Neoweberiano não tem seção de teoria nos PDFs; o que está acima vem dos comentários das questões FGV do TCE-RR 2025. O **novo serviço público** (Denhardt), cobrado na RFB 2023 (Q50), não aparece em nenhum dos dois PDFs.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - TCE-RR 2025: paradigma pós-burocrático que incorpora lições da NPM com foco em valor e coordenação → **Nova Governança Pública** (p. 46).
+> - Macaé 2024: característica da NPG → **transparência, accountability e eficiência** alinhadas ao interesse público (p. 46–47).
+> - TCE-RR 2025: o NWS é **adaptação do paradigma weberiano com elementos da NPM** (Reformas, p. 44).
+> - CEBRASPE (Câmara 2026, VALEC 2026), citadas no PDF: a competição **não** é ponto comum entre NPM e NPG; a NPG se estrutura em **cooperação** entre vários atores (p. 45).
+
+> [!info]- Ponte
+> - [[#Objetivos da GPR e valor público]]: valor público pelo lado da gestão para resultados.
+> - [[#Processos participativos: conceito e níveis de participação]]: a participação que a NPG valoriza.
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q50]]: o novo serviço público, outro paradigma pós-burocrático, ainda sem fonte no cofre.
+
 ## - Evolução da administração pública no Brasil;
 ### 1. REFORMAS ADMINISTRATIVAS
 - [ ] status [dom:: 2] [peso:: 2]
@@ -262,6 +490,227 @@ Algumas informações cobradas com frequências nas provas:
 ⚠️A reforma de 1930 foi a **primeira** tentativa de implantar o modelo **burocrático no Brasil.**
 
 ⚠️Os principais objetivos do DASP das eram: **modernizar a administração pública e suprimir o modelo patrimonialista.**
+
+### Reformas de 1808 a 1930: patrimonialismo e coronelismo
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Os três grandes momentos** das reformas, os mais cobrados (PDF Reformas, p. 4): <mark>1930</mark> (do patrimonialismo para a tentativa de **burocracia**), <mark>DL 200/1967</mark> (da burocracia para o **gerencial**) e o <mark>PDRAE de 1995</mark> (a reforma **gerencial**).
+
+**De 1808 a 1930** (p. 5): sem administração pública organizada.
+- A chegada da família real (1808) cria demanda por cargos, ocupados por critérios **pessoais e sociais**; a elite era um estrato aristocrático-burocrático sustentado pelo Estado.
+- A Constituição de 1891 traz **descentralização política** (mais poder aos governadores). Na **República Velha** (1889–1930) dominam o **patrimonialismo e o clientelismo**; a política do café com leite reveza paulistas e mineiros na Presidência.
+- **Coronelismo** e **voto de cabresto**: o fazendeiro rico usava o poder econômico para eleger seus candidatos, comprando votos ou obrigando, sob ameaça e violência, os eleitores da região a votar neles.
+- Pressões por reforma: organizar a administração para o desenvolvimento, surgimento de organizações de grande porte, demandas sociais emergentes e combate ao nepotismo.
+
+> [!info]- Ponte
+> - [[#Patrimonialismo]]: o modelo que predominou até 1930.
+> - [[#2. REFORMAS NO BRASIL]]: o resumo antigo das reformas.
+
+### Reforma de 1930 e o DASP
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Contexto** (PDF Reformas, p. 6): até os anos 30, mistura de clientelismo e patrimonialismo, com troca de votos por cargos, quando a burocracia weberiana já era usada em boa parte do mundo. A crise de 1929 derruba o café; Vargas adota economia **centralizada e fechada** (protecionismo), com **centralização política, econômica e administrativa**.
+
+- Reforma para eliminar a desorganização administrativa, em **três eixos**: <mark>Administração Pública, Administração de Pessoal e Administração de Materiais</mark> (p. 6).
+- Órgão central: **DASP**, previsto desde **1936** e organizado em **1938**, pelo **Decreto-Lei 579/1938**. ⚠️ Aceite as duas datas: muitos autores dizem 1938, algumas bancas, 1936 (p. 6–7).
+- Missão (Lustosa da Costa): política de pessoal civil, inclusive **concurso público** e capacitação técnica; racionalização de métodos; **elaboração do orçamento da União** (p. 6).
+- Objetivos: <mark>modernizar a administração pública e suprimir o modelo patrimonialista</mark>; para isso, centralizar e reorganizar a administração, definir política de pessoal e racionalizar métodos e processos (p. 7).
+- **Primeira tentativa de implantar a burocracia** no Brasil, com foco nas **atividades-meio** e pouca atenção às atividades-fim. O coronelismo perde força para o **clientelismo** e o **fisiologismo**, e a administração caminha para a burocracia "através de suas disfunções" (p. 7).
+- Base nos princípios de **Taylor**: planejamento, preparo, controle e execução (p. 7).
+- **Três níveis** de ação do DASP (p. 8): órgãos formuladores de políticas (conselhos); expansão da **administração direta** (ministérios e agências de fiscalização); expansão das **atividades empresariais** (estatais, fundações públicas e sociedades de economia mista).
+- Pessoal (p. 8): tentativa de burocracia pelo mérito, sem política consistente; **concurso em 1939** para algumas classes de nível superior; as carreiras "mais baixas" seguiram patrimonialistas.
+- O DASP perde funções depois de Vargas e existe **até 1986**. Contribuiu para o **Plano SALTE** (1948, governo Dutra: saúde, alimentação, transporte e energia), antecessor dos PPAs (p. 8).
+
+> [!example]- Cobrado em prova (do PDF)
+> - FCC (Analista Judiciário, p. 9): a criação do DASP em 1938 marca a passagem do patrimonialismo para a forma **burocrática**.
+> - FGV TCE-RR 2025 (p. 49): o DASP **não** foi criado no governo JK, e sim no de Vargas.
+> - FGV TCE-TO 2022 (p. 57): o DASP é da reforma de **1930**, não das evoluções de 1995.
+
+> [!info]- Ponte
+> - [[#2. REFORMAS NO BRASIL]]: o DASP no resumo antigo (os ⚠️ de 1936/1938 e dos objetivos).
+> - [[P1 - Administração Geral]]: os princípios de Taylor na Administração Científica.
+
+### Reforma de 1967: Decreto-Lei 200/67
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Antecedentes** (PDF Reformas, p. 10–11): comissões especiais desde 1930 (no governo JK, a Comissão de Estudos e Projetos Administrativos e a Comissão de Simplificação Burocrática). A administração indireta cresce nos anos 50 e 60 e nasce a **dicotomia**: direta **burocrática, formal, defasada e rígida** × indireta **tecnocrática, moderna, ágil e flexível**.
+
+- Em 1967, no regime militar, com **centralização política**, mas a ideia de que o Estado não conseguiria gerir um aparelho tão grande → **descentralização administrativa** (p. 10).
+- ⚠️ A reforma de 1930 (burocrática) e o DL 200/67 (gerencial) foram **ambos de governos autoritários** (p. 11).
+- Pelo PDRAE, a reforma de 1967 foi a <mark>primeira tentativa de implantar a administração gerencial</mark> no Brasil, para superar a rigidez burocrática (p. 11).
+- **Principal característica**: <mark>descentralização das atividades para a administração indireta</mark> (autarquias, fundações, empresas públicas e sociedades de economia mista) (p. 11). O DL divide a administração em **direta e indireta** (p. 12).
+- Bresser (1995): a transferência para a indireta buscou dinamismo pela **descentralização funcional**; princípios de racionalidade: planejamento e orçamento, descongestionamento das chefias (desconcentração/descentralização), reunir competência e informação no processo decisório, sistematização, coordenação e controle (p. 12).
+- **Cinco princípios** (art. 6º): <mark>planejamento, coordenação, descentralização, delegação de competência e controle</mark> (p. 12).
+
+**Descentralização em três planos** (art. 10, § 1º, p. 13–14): dentro da Administração Federal (direção × execução); da União para as unidades federadas aparelhadas, **mediante convênio**; da União para a órbita privada, **mediante contratos ou concessões**.
+
+> [!quote]- Texto literal: DL 200/67, arts. 7º a 14 (transcritos no PDF, p. 12–14)
+> **Art. 7º** A ação governamental obedecerá a planejamento que vise a promover o desenvolvimento econômico-social do País e a segurança nacional, norteando-se segundo planos e programas elaborados, na forma do Título III, e compreenderá a elaboração e atualização dos seguintes instrumentos básicos:
+> a) plano geral de govêrno;
+> b) programas gerais, setoriais e regionais, de duração plurianual;
+> c) orçamento-programa anual;
+> d) programação financeira de desembôlso.
+>
+> **Art. 8º** As atividades da Administração Federal e, especialmente, a execução dos planos e programas de govêrno, serão objeto de permanente coordenação.
+> § 1º A coordenação será exercida em todos os níveis da administração, mediante a atuação das chefias individuais, a realização sistemática de reuniões com a participação das chefias subordinadas e a instituição e funcionamento de comissões de coordenação em cada nível administrativo.
+> § 2º No nível superior da Administração Federal, a coordenação será assegurada através de reuniões do Ministério, reuniões de Ministros de Estado responsáveis por áreas afins, atribuição de incumbência coordenadora a um dos Ministros de Estado (art. 36), funcionamento das Secretarias Gerais (art. 23, § 1º) e coordenação central dos sistemas de atividades auxiliares (art. 31).
+> § 3º Quando submetidos ao Presidente da República, os assuntos deverão ter sido prèviamente coordenados com todos os setores nêles interessados, inclusive no que respeita aos aspectos administrativos pertinentes, através de consultas e entendimentos, de modo a sempre compreenderem soluções integradas e que se harmonizem com a política geral e setorial do Govêrno. Idêntico procedimento será adotado nos demais níveis da Administração Federal, antes da submissão dos assuntos à decisão da autoridade competente.
+>
+> **Art. 9º** Os órgãos que operam na mesma área geográfica serão submetidos à coordenação com o objetivo de assegurar a programação e execução integrada dos serviços federais.
+> Parágrafo único. Quando ficar demonstrada a inviabilidade de celebração de convênio (alínea b do § 1º do art. 10) com os órgãos estaduais e municipais que exerçam atividades idênticas, os órgãos federais buscarão com êles coordenar-se, para evitar dispersão de esforços e de investimentos na mesma área geográfica.
+>
+> **Art. 10.** A execução das atividades da Administração Federal deverá ser amplamente descentralizada.
+> § 1º A descentralização será posta em prática em três planos principais:
+> a) dentro dos quadros da Administração Federal, distinguindo-se claramente o nível de direção do de execução;
+> b) da Administração Federal para a das unidades federadas, quando estejam devidamente aparelhadas e mediante convênio;
+> c) da Administração Federal para a órbita privada, mediante contratos ou concessões.
+> (...)
+>
+> **Art. 11.** A delegação de competência será utilizada como instrumento de descentralização administrativa, com o objetivo de assegurar maior rapidez e objetividade às decisões, situando-as na proximidade dos fatos, pessoas ou problemas a atender.
+>
+> **Art. 12.** É facultado ao Presidente da República, aos Ministros de Estado e, em geral, às autoridades da Administração Federal delegar competência para a prática de atos administrativos, conforme se dispuser em regulamento.
+> Parágrafo único. O ato de delegação indicará com precisão a autoridade delegante, a autoridade delegada e as atribuições objeto de delegação.
+>
+> **Art. 13.** O contrôle das atividades da Administração Federal deverá exercer-se em todos os níveis e em todos os órgãos, compreendendo, particularmente:
+> a) o contrôle, pela chefia competente, da execução dos programas e da observância das normas que governam a atividade específica do órgão controlado;
+> b) o contrôle, pelos órgãos próprios de cada sistema, da observância das normas gerais que regulam o exercício das atividades auxiliares;
+> c) o contrôle da aplicação dos dinheiros públicos e da guarda dos bens da União pelos órgãos próprios do sistema de contabilidade e auditoria.
+>
+> **Art. 14.** O trabalho administrativo será racionalizado mediante simplificação de processos e supressão de contrôles que se evidenciarem como puramente formais ou cujo custo seja evidentemente superior ao risco.
+
+> [!warning]- Pendência: art. 6º e conferência no Planalto
+> O PDF só parafraseia o art. 6º (os cinco princípios) e corta o art. 10 depois do § 1º. A página do Planalto (del0200.htm) recusou a conexão em 08/12/2026; conferir o art. 6º e a redação vigente dos arts. 7º a 14 na fonte oficial.
+
+**Consequências inesperadas** (p. 15–16):
+- A autonomia da indireta permitiu contratar **sem concurso**, o que facilitou práticas **patrimonialistas e clientelistas** (FGV TJ-PI 2015 adaptada: nepotismo na indireta, certo; p. 10 e 16).
+- A administração direta foi deixada de lado: carreiras menos desenvolvidas, salários menores que os da indireta, que cresceu demais até o fim dos anos 70.
+- Anos 70 e 80: **SEMOR** (Secretaria de Modernização Administrativa: planejamento, orçamento e gestão), **Ministério da Desburocratização** e **Programa Nacional de Desburocratização**, para simplificar processos, tornar a **direta** eficiente e <mark>conter a expansão excessiva da indireta</mark> (p. 15–16).
+
+> [!tip]- Lupa: 1930 × 1967 em uma linha
+> **A ideia:** as duas reformas vêm de governos autoritários e mexem no mesmo aparelho em direções opostas: 1930 **centraliza** para implantar a burocracia; 1967 **descentraliza** para fugir dela.
+> **Passo a passo:** se o enunciado fala em DASP, concurso, racionalização de meios e combate ao patrimonialismo → 1930. Se fala em administração indireta, autarquias e estatais, dicotomia direta × indireta, planejamento, coordenação, descentralização, delegação e controle → DL 200/67.
+> **Erro clássico:** dizer que o DL 200 **centralizou** na administração direta (FGV TCE-RR 2025, p. 49) ou que o Programa Nacional de Desburocratização **fomentou** a indireta, quando quis contê-la (mesma questão). Outro: trocar os 5 princípios do DL 200 pelos do art. 37 da CF (LIMPE) ou pôr o RJU no DL 200 (FGV TJ-MS 2024, p. 54).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - TJ-MS 2024: o DL 200 fixou os princípios de **planejamento, coordenação, descentralização, delegação de competência e controle** (p. 54).
+> - IMBEL 2021: medida da reforma de 1967 → **transferência de atividades para autarquias, fundações, empresas públicas e sociedades de economia mista** (p. 58).
+> - TCE-RR 2025: o fato marcante do DL 200 **não** foi a centralização; a Desburocratização quis **conter** a indireta (p. 49).
+> - TJ-PI 2015 (adaptada): contratação sem concurso na indireta gerou nepotismo → **certo** (p. 10 e 16).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]]: a divisão direta × indireta e a descentralização pelo Direito Administrativo.
+> - [[#2. REFORMAS NO BRASIL]]: o resumo antigo do DL 200 e dos outros movimentos (SEMOR, Desburocratização).
+
+### Constituição de 1988 (retrocesso) e governo Collor
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Retrocesso burocrático da CF/88** (PDF Reformas, p. 17–18): avanço em direitos, crítica em administração. A redemocratização reage ao DL 200/67, visto como culpado pela crise: <mark>o poder político volta a ser descentralizado e a gestão administrativa é centralizada</mark>.
+- **Perda de autonomia do Executivo** para estruturar órgãos, que passam a depender de **lei** instituidora ou autorizativa.
+- **Redução da flexibilidade e da autonomia da indireta**, que passa a funcionar com normas quase iguais às da direta; autarquias e fundações seguem as mesmas regras rígidas.
+- **Regime Jurídico Único** obrigatório para os servidores civis da União, dos Estados e dos Municípios.
+- **Privilégios**: aposentadoria integral sem a devida contribuição e estabilidade para antigos celetistas.
+- Consequências: volta à administração burocrática (abandono da abordagem gerencial) e benefícios concedidos sem olhar a capacidade do Estado de pagá-los.
+
+**Governo Collor** (p. 19): tentou minimizar os efeitos da CF/88, mas piorou o quadro e afastou ainda mais o modelo gerencial: campanha contra os servidores (**"marajás"**), redução da máquina, dos salários e do número de servidores (demissões em massa). Resultado: menos capacidade de governo, políticas públicas travadas e ações judiciais dos demitidos.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - Pref. BH 2023: retrocesso burocrático → **redução da flexibilidade administrativa da indireta** (p. 56).
+> - TJ-RO 2021: retrocesso da CF/88 → **extensão à indireta dos controles da direta** (p. 59).
+> - TCE-RR 2025: a CF/88 ampliou direitos, mas trouxe **engessamento e encarecimento** do aparelho estatal (p. 49).
+
+> [!info]- Ponte
+> - [[#2. REFORMAS NO BRASIL]]: "1988: retrocesso administrativo" no resumo antigo.
+> - [[#Reforma de 1967: Decreto-Lei 200/67]]: a reforma contra a qual a CF/88 reagiu.
+
+### PDRAE (1995): diretrizes, dimensões e objetivos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Origem** (PDF Reformas, p. 20): em 1995, no governo FHC, o **MARE**, sob **Bresser-Pereira**. Motivo: o retrocesso de 1988 levava o Estado a perder **governança** (a capacidade de implementar políticas, limitada pela rigidez e pela ineficiência). Influência do paradigma gerencial, a partir das experiências **americana e britânica**: eficiência, qualidade e cidadania. Um dos objetivos era <mark>aumentar a governança</mark> (governar com efetividade e eficiência).
+
+⚠️ **Reforma do Estado** é projeto amplo, de várias áreas do governo e da sociedade; **reforma do aparelho do Estado** tem escopo mais restrito: tornar a administração mais eficiente e voltada para a cidadania (p. 20).
+
+**Cinco diretrizes** (p. 20–21):
+
+| Diretriz | O que é |
+| --- | --- |
+| **Institucionalização** | a reforma só se concretiza alterando a base legal, a partir da própria **Constituição** |
+| **Racionalização** | eficiência com corte de gastos, sem perda de produção |
+| **Flexibilização** | mais autonomia aos gestores sobre recursos humanos, materiais e financeiros, com controle **a posteriori** (de resultados) |
+| **Publicização** | transferência das atividades **não exclusivas** (*devolution*) para organizações públicas **não estatais** (terceiro setor): saúde, educação, cultura, ciência e tecnologia, meio ambiente |
+| **Desestatização** | privatização, terceirização e desregulamentação |
+
+**Três dimensões do problema** (p. 21):
+
+| Dimensão | Diagnóstico | Objetivo |
+| --- | --- | --- |
+| **Institucional-legal** | obstáculos legais: regime jurídico, licitação, estabilidade, concursos irregulares | **descentralizar** a estrutura com novos formatos (agências executivas, organizações sociais) |
+| **Cultural** | coexistência de valores patrimonialistas e sobretudo burocráticos com os gerenciais | **mudança de mentalidade** |
+| **Gerencial** (de gestão) | as práticas administrativas | **autonomia aos gestores** e três novas formas de responsabilização: administração por resultados, controle social e competição administrada por excelência |
+
+**Objetivos, segundo Bresser** (p. 21–22): descentralizar os serviços sociais para Estados e Municípios (o local, inteiro; o regional, em parte, para os Estados); delimitar a área de atuação do Estado (exclusivas ficam; sociais e científicas vão ao público não estatal; produção para o mercado vai à iniciativa privada); distinguir o núcleo estratégico (políticos e altos funcionários) das atividades de serviço (contratáveis); **separar formulação e execução**; mais autonomia às atividades exclusivas, na forma de **agências executivas**; mais autonomia ainda aos serviços sociais e científicos, transformados em **organizações sociais** (públicas não estatais, sem fins lucrativos, no orçamento: hospitais, universidades, escolas, centros de pesquisa, museus).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - EPE 2024: diretriz da reforma de 1995 → **publicização** (p. 55).
+> - TJ-RO 2021: a reforma gerencial se assentava em **flexibilização, publicização e desestatização** (p. 61).
+> - MPU 2025: a principal inovação do gerencial, pelo PDRAE → **controle com foco em resultados** (p. 50).
+> - TCE-TO 2022: evolução trazida a partir de 1995 → **novas figuras para serviços não exclusivos, como as organizações sociais** (p. 57).
+
+> [!info]- Ponte
+> - [[#2. REFORMAS NO BRASIL]]: objetivos e dimensões no resumo antigo.
+> - [[#Governança no Brasil: PDRAE e Agenda Nacional]]: a governança como objetivo do PDRAE.
+> - [[#Paradigma pós-burocrático e administração gerencial]]: o "avanço e até certo ponto rompimento" do PDRAE.
+
+### PDRAE: os quatro setores, os projetos e os resultados
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Os quatro setores do Estado** (PDF Reformas, p. 22–24):
+
+| Setor | O que é | Propriedade | Gestão e caminho | Objetivos |
+| --- | --- | --- | --- | --- |
+| **Núcleo estratégico** | o governo em sentido lato; define leis e políticas e cobra seu cumprimento: **Legislativo, Judiciário**, ministros e Presidente | pública **estatal** | a **burocrática continua coexistindo** com a gerencial (o único setor assim) | aumentar a **efetividade**, modernizar a burocracia e dar capacidade gerencial |
+| **Atividades exclusivas** | só o Estado faz; exerce o **poder extroverso**: fiscalização, regulamentação e fomento (impostos, polícia, previdência básica, vigilância sanitária, trânsito, meio ambiente, passaporte) | pública **estatal** | gerencial; órgãos públicos e **agências autônomas** (ex.: reguladoras) | transformar autarquias e fundações com poder de Estado em agências autônomas; trocar a burocrática pela gerencial; participação popular |
+| **Serviços não exclusivos** | o Estado atua junto com organizações públicas não estatais e privadas; sem poder de Estado, mas com direitos fundamentais (educação, saúde) ou economias externas relevantes: universidades, hospitais, centros de pesquisa, museus | pública **não estatal** | gerencial; **publicização** (terceiro setor), mais controle social e flexibilidade | transferir ao setor não estatal; autonomia e responsabilidade dos dirigentes; controle social direto; parceria com a OS; eficiência e qualidade |
+| **Produção para o mercado** | atividades econômicas voltadas para o lucro que ainda estão no Estado (infraestrutura), por falta de capital privado ou por serem monopólios naturais | **privada** | **privatização** | continuar privatizando; fortalecer a regulação dos monopólios privatizados; contratos de gestão com as empresas que não pudessem ser privatizadas |
+
+- **Publicização**: transferência dos serviços não exclusivos para o setor público **não estatal**, pessoas jurídicas de direito privado **sem fins lucrativos** (OS, OSCIP). **Privatização**: transferência ao setor privado **com fins lucrativos** do que o mercado pode coordenar (p. 25).
+
+**Três projetos** (p. 25–26): **Avaliação Estrutural** (examinar a estrutura e as missões dos órgãos, achar superposições e possibilidades de descentralização); **Agências Autônomas** (transformar autarquias e fundações em agências com autonomia e responsabilidade por resultados); **Organizações Sociais e publicização** (transferir os serviços não exclusivos ao público não estatal).
+
+**Contrato de gestão** ("acordo-programa"), com indicadores, objetivos e metas, em três formatos (p. 26): Poder Público × entidades vinculadas (mais autonomia gerencial, orçamentária e financeira em troca de metas); ente público × entidade do **terceiro setor** (repasse de recursos ou cessão de bens e servidores em troca de metas); Poder Público × seus **próprios órgãos** (unidades despersonalizadas).
+
+**Resultados** (p. 26): atingiu só parte dos objetivos, mas foi positiva e inspirou Estados e Municípios. Institucional: emendas constitucionais e leis aprovadas, Executivo reorganizado. Cultural: consciência de que a administração existe para atender à sociedade. De gestão: <mark>o gerencial predomina, mas coexistem o burocrático e o patrimonialista</mark>.
+
+> [!tip]- Lupa: em que setor está?
+> **A ideia:** o critério é o **poder extroverso** (impor obrigação a terceiros) e se o mercado consegue coordenar a atividade.
+> **Passo a passo:** decide leis e políticas → núcleo estratégico, até o **Judiciário** (FGV TJ-RO 2021). Impõe obrigação (fiscalizar imposto, polícia, passaporte) → exclusivas, propriedade estatal, agência autônoma. Direito fundamental sem poder de Estado (saúde, educação, pesquisa, museu) → não exclusivos, público não estatal, publicização, OS. Atividade lucrativa (energia, infraestrutura) → mercado, privatização (FGV CPRM 2025).
+> **Erro clássico:** trocar publicização por privatização (a OS não tem fim lucrativo) ou dizer que a burocracia foi eliminada em todos os setores; ela fica no núcleo estratégico. Fiscalização de impostos é exclusiva, não núcleo estratégico.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - TJ-RO 2021: profissional do núcleo estratégico → **Poder Judiciário** (p. 31 e 60).
+> - Fortaleza 2024: o governo em sentido lato, que define leis e políticas → **núcleo estratégico** (p. 56).
+> - CPRM 2025: segmento das atividades econômicas voltadas para o lucro → **produção de bens e serviços para o mercado** (p. 51).
+> - ALE-RO 2018: atividades estatais por entidades fora do aparato estatal, como as OS → **publicização** (p. 32).
+
+> [!info]- Ponte
+> - [[#2. REFORMAS NO BRASIL]]: os quatro núcleos no resumo antigo e a lupa "Publicização × privatização" (FCC SEFAZ-CE 2026, Q28).
+> - [[#- Mudanças institucionais e da administração gerencial: Conselhos, Organizações Sociais, OSCIPs, agência reguladora, agência executiva, consórcios públicos.]]: as figuras que o PDRAE criou.
+
+### Governos Lula e Dilma
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Governo Lula (2003–2010)** (PDF Reformas, p. 33–34): políticas de fortalecimento do Estado, com emprego e justiça social. **"Plano de Gestão Pública para um País de Todos"**, para **reduzir o déficit institucional e ampliar a governança**. Na prática, <mark>não trouxe novo modelo de gestão nem grandes mudanças</mark>.
+
+Princípios do plano (p. 34): o Estado como **parte essencial da solução** (reduzir desigualdades, promover desenvolvimento); o **cidadão** como beneficiário principal (membro de uma comunidade cívica, com direitos e deveres); o plano como **definição de Governo**, construído coletivamente, com o Presidente como empreendedor máximo; integração às demais políticas de Governo (gerar resultados e impedir políticas concorrentes ou contraditórias); envolvimento e participação dos servidores e demais atores; **problemas em busca de soluções** (diagnóstico de causas, não de sintomas); **pluralismo** de instrumentos e metodologias, escolhidos conforme o diagnóstico.
+
+**Governo Dilma** (p. 34–35): sem grandes reformas; criação da **Câmara de Políticas de Gestão, Desempenho e Competitividade (CGDC)**.
+- Objetivos: políticas para racionalizar o uso dos recursos públicos; controle e aperfeiçoamento da gestão; eficiência, efetividade, transparência e qualidade da gestão e dos serviços.
+- Atribuições: assessorar o Presidente nos mecanismos de controle e avaliação da qualidade do gasto; diretrizes e planos de melhoria da gestão federal; propor e avaliar iniciativas de gestão, desempenho e competitividade; supervisionar a implementação de suas decisões.
+
+> [!warning]- Sigla no PDF
+> O PDF escreve "CGDC" no título e "CGDG" na frase seguinte (p. 34); a sigla do nome por extenso é CGDC.
+
+> [!info]- Ponte
+> - [[#Governança no Brasil: PDRAE e Agenda Nacional]]: a governança, objetivo comum dos planos de 1995 e de 2003.
 
 ## - Governabilidade e governança: Intermediação de interesses (clientelismo, corporativismo e neocorporativismo); Princípios de governança pública. 
 
