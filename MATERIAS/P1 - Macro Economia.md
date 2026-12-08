@@ -1009,6 +1009,172 @@ Relações entre as variáveis (p. 34):
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: o imposto inflacionário e a senhoriagem aparecem de novo no cálculo das NFSP.
 > - [[Questoes/Pontos/2026-11-11 C02 MACRO (Ninja - FCC) - Guruja]]: as questões de índices (Q14, Q17, Q19) que motivaram o bloco de índices; Laspeyres, Paasche e IGPs seguem sem lastro.
 
+## - Planos de estabilização no Brasil (1984–2001)
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 24 "Planos de estabilização econômica" (prof. Celso Natale). As páginas citadas são as do PDF.*
+
+### Planos heterodoxos: Cruzado, Bresser, Verão e Collor (1986–1991)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Ortodoxia × heterodoxia (p. 3).** Para os <mark>ortodoxos</mark>, a inflação vem da emissão excessiva de moeda (sobretudo para financiar déficit) e se combate com políticas <mark>recessivas</mark> sobre a demanda agregada, com destaque para os gastos do governo. Para os <mark>heterodoxos</mark>, a emissão é <mark>consequência</mark> da inflação, explicada pela <mark>inércia</mark> e pelas expectativas; o remédio é congelamento de preços e reforma monetária (troca de moeda). Os planos dos anos 80 misturavam as duas coisas, mas congelamentos e trocas de moeda marcam a heterodoxia.
+
+**Contexto Sarney (p. 4).** Crescimento de 5,4% (1984) e 7,8% (1985), contas externas equilibradas, inflação perto de 200% a.a. (IGP-DI de 235% em 1985). Dornelles (ortodoxo) dá lugar a Funaro em ago/1985. Diagnóstico de <mark>inflação inercial</mark> (economia indexada desde a correção monetária). Duas propostas: a <mark>Larida</mark> (André Lara Resende e Pérsio Arida), que só voltaria no Real, e o <mark>choque heterodoxo</mark> de Francisco Lopes, o escolhido em 1986.
+
+**Plano Cruzado (1986) (p. 4–6).** <mark>Nova moeda + gatilho salarial + congelamento de preços</mark>.
+- Cr$ 1.000,00 = Cz$ 1,00; salários +8% (16,1% para o mínimo); <mark>gatilho</mark>: reajuste sempre que a inflação acumulada passasse de <mark>20%</mark>.
+- Preços congelados no nível do dia anterior ao plano; aluguéis residenciais convertidos pelo <mark>valor real médio</mark> e inalterados até 28/2/1987.
+- Políticas fiscal e monetária <mark>passivas</mark> (sem metas: oferta de moeda e gasto se ajustavam ao mercado); câmbio <mark>fixado</mark> (âncora cambial).
+- Por que falhou: o congelamento de surpresa pegou preços defasados (distribuição injusta, escassez); com a inflação em queda a demanda por moeda subiu e a moeda passiva a supriu em excesso → juros baixos e demanda explosiva; receitas caíram (preços públicos congelados) e despesas subiram.
+- <mark>Cruzadinho</mark>: empréstimos compulsórios sobre combustíveis e automóveis (insuficiente). <mark>Cruzado II</mark> (fim de 1986, depois das eleições): diagnóstico passa a incluir excesso de demanda e escassez de oferta; realinhamento de preços → choque inflacionário. Déficits comerciais consumiram reservas e, em <mark>1987</mark>, veio a <mark>moratória</mark> da dívida externa (câmbio fixo por tempo demais).
+
+**Fim da conta movimento (p. 6–7).** Mecanismo de <mark>1965 a 1986</mark>: suprimento automático de recursos do BCB ao Banco do Brasil, que emprestava ao Tesouro; permitia gastar além do orçamento expandindo a moeda. A extinção em 1986 trouxe transparência.
+
+**Plano Bresser (1987) (p. 7).** Meta modesta: <mark>choque deflacionário</mark>, não inflação zero. Diagnóstico: <mark>inércia + excesso de demanda</mark>.
+- <mark>URP</mark> (Unidade de Referência de Preços): indexador dos salários, pela <mark>média geométrica</mark> da inflação dos <mark>3 meses</mark> anteriores.
+- Forte desvalorização e política de <mark>minidesvalorizações</mark>.
+- Congelamento por <mark>3 meses</mark>, com <mark>reajuste prévio</mark> de alguns preços (energia, telefonia, aço, pão, leite, combustíveis) para evitar desabastecimento; depois, reajuste pela URP → <mark>inflação corretiva</mark>.
+- Políticas fiscal e monetária <mark>contracionistas (ativas)</mark>, ao contrário do Cruzado. Reajustes de até 10% acima da URP minaram a confiança; Bresser sai no fim de 1987.
+
+**Maílson (1988) (p. 7–8).** Política "<mark>arroz-com-feijão</mark>", estritamente ortodoxa (suspensão do reajuste do funcionalismo). A CF/88 trouxe rigidez: vinculação de receitas, estabilidade do funcionalismo e novos encargos previdenciários.
+
+**Plano Verão (1989) (p. 8).** Último do governo Sarney.
+- Cz$ 1.000,00 = <mark>NCz$ 1,00</mark> (cruzado novo); antes, desvalorização de cerca de <mark>18%</mark>.
+- Ataque à indexação: <mark>extinção da URP</mark>; salários convertidos pela <mark>média real de 1988 + 26,05%</mark> (fator da Lei 7.730/1989), sem fórmula de reajuste futuro.
+- Congelamento, com reajuste prévio de alguns preços; câmbio fixado em <mark>1 para 1 com o dólar</mark> (fim das minidesvalorizações).
+- Heterodoxo na moeda; ortodoxo nas políticas fiscal e monetária contracionistas. O ajuste fiscal prometido não veio; títulos com correção e prazos mais curtos <mark>reindexaram</mark> a economia; a inflação voltou a acelerar em maio.
+
+**Plano Collor I (Brasil Novo, mar/1990) (p. 9–10).**
+- Marca: <mark>bloqueio dos ativos</mark> do setor privado ("sequestro da poupança"), cerca de <mark>80% do M4</mark>. Objetivo: evitar a remonetização excessiva na desinflação e atacar a moeda indexada (ativos com juros, convertidos rapidamente em gasto).
+- NCz$ 1,00 = <mark>Cr$ 1,00</mark> (volta do cruzeiro); imposto extraordinário sobre ativos financeiros, ações, ouro e saques da poupança.
+- Congelamento de preços e salários no início, depois reajuste pela inflação <mark>esperada</mark>; combate à sonegação; <mark>câmbio flutuante</mark>.
+- Fiscal: novos tributos, mais <mark>IPI</mark> e <mark>IOF</mark>, prazos de recolhimento menores, benefícios suspensos; menos ministérios.
+- Pontos positivos do governo: câmbio flutuante, <mark>abertura comercial</mark>, concorrência internacional e <mark>início das privatizações</mark>.
+- Crítica de <mark>Afonso Pastore</mark> (citado por Giambiagi et al., 2011): o bloqueio atacava o <mark>estoque</mark> de moeda indexada, não o <mark>fluxo</mark>, e é o fluxo que gera inflação. Resultado: inflação de <mark>80% ao mês</mark> para perto de <mark>10% ao mês</mark>, mas com forte retração e volta da inflação ainda em 1990.
+
+**Plano Collor II (1º/2/1991) (p. 10).** Racionalizar gastos e modernizar a indústria; <mark>extinção do BTN</mark>; criação do <mark>FAF</mark>, remunerado pela <mark>TR</mark>, indexação <mark>forward looking</mark> (expectativa de inflação futura, não inflação passada).
+
+**Depois de Collor (p. 10–11).** Em 1993, <mark>Cr$ 1.000,00 = CR$ 1,00</mark> (cruzeiro real). <mark>PICE</mark> (Política Industrial e de Comércio Exterior), para a eficiência da indústria, em 5 estratégias: redução progressiva da proteção tarifária e dos incentivos não transparentes; reestruturação competitiva; fortalecimento de segmentos competitivos; exposição à competição internacional; capacitação tecnológica com proteção seletiva. Privatizações aceleradas pelo <mark>PND</mark> (Programa Nacional de Desestatização).
+
+> [!tip]- Lupa: qual plano fez o quê
+> **1. O que é.** Cinco planos em cinco anos, que a banca embaralha trocando uma medida de um pelo outro.
+> **2. Por que a banca cobra.** A FGV pede a alternativa que **não** foi do Cruzado (TCE-PA 2024, BANESTES 2023, Senado 2022) e troca URP por URV no Bresser (BB 2023).
+> **3. Como reconhecer.**
+>
+> | Plano | Moeda | Marca | Fiscal e monetária | Câmbio |
+> | --- | --- | --- | --- | --- |
+> | Cruzado (1986) | Cr$ → Cz$ | gatilho de 20%, congelamento sem prazo | passivas | fixado |
+> | Bresser (1987) | sem nova moeda | URP (média geométrica de 3 meses), congelamento de 3 meses | contracionistas | minidesvalorizações |
+> | Verão (1989) | Cz$ → NCz$ | fim da URP, salário pela média de 1988 + 26,05% | contracionistas | 1:1 com o dólar |
+> | Collor I (1990) | NCz$ → Cr$ | bloqueio de ~80% do M4 | aumento de IPI e IOF | flutuante |
+> | Collor II (1991) | sem nova moeda | fim do BTN, TR e FAF | racionalizar gastos | — |
+>
+> Fonte: PDF 24, p. 4–10. O "sem nova moeda" do Bresser está no comentário da p. 71.
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2024 · STN · AFFC (gab. A):** o Cruzado foi congelamento de preços e câmbio, gatilho salarial e nova moeda contra a inflação inercial. Erradas: fiscal e monetária contracionistas; câmbio livre; inércia + excesso de demanda com URP (é o Bresser); congelamento de 3 meses com reajuste prévio (também Bresser) (p. 63–64).
+> - **FGV 2024 · TCE-PA · Auditor (gab. D):** **não** foi do Cruzado a liberalização das importações (só viria com Collor). ⚠️ O próprio PDF nota que a E ("controle rigoroso da emissão monetária") também é falsa, porque a moeda foi passiva; a FGV manteve a D (p. 64–65).
+> - **FGV 2023 · BANESTES · Analista (gab. E):** **não** foi do Cruzado a "regra única de reajuste para os ativos financeiros". Verdadeiras: gatilho de 20%, congelamento com exceção da energia elétrica, câmbio fixado sem maxidesvalorização, recomposição dos aluguéis pelos valores médios (p. 70).
+> - **FGV 2022 · Senado · Consultor (gab. E):** **não** foi do Cruzado a definição de metas para as políticas monetária e fiscal: foram acomodatícias. As demais: gatilho de 20%; congelamento exceto energia elétrica (reajustada em 20%); câmbio fixado sem maxi, pela folga cambial; aluguéis por fatores multiplicadores média-pico (p. 72–73).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. C):** o Cruzado congelou preços **sem prazo** para descompressão (durou cerca de 11 meses). Erradas: câmbio flutuante; liberdade nos índices de aluguel; reajuste real sem gatilho; BC forçando desvalorização (p. 72).
+> - **FGV 2016 · IBGE · Tecnologista (gab. A):** gatilho salarial a 20% acumulados. Erradas: poupança com rendimento semestral (foi trimestral, juros prefixados por 12 meses); revogação do congelamento; fracasso imediato; moeda indexada paralela (é a URV) (p. 74).
+> - **FGV 2015 · DPE-MT · Economista (gab. D):** gatilho salarial. Erradas: manutenção da conta movimento (foi extinta); dissonância com o Plano Austral argentino (também congelou preços); inflação não combatível por controle de preços; poupança mensal (p. 74–75).
+> - **FGV 2014 · COMPESA · Economista (gab. C, V-F-F):** V: gatilho salarial. F: "aluguéis congelados"; F: sucesso com contenção da demanda (a demanda explodiu). ⚠️ O comentário dessa questão diz que os aluguéis tiveram reajuste anual (comerciais) e semestral (residenciais), o que contradiz a teoria do mesmo PDF (residenciais pelo valor médio e inalterados até 28/2/1987, p. 5) e o comentário da SEFAZ-ES 2022 (p. 72). Não há fonte primária no cofre para desempatar.
+> - **FGV 2023 · BB Tecnologia · Analista (gab. B, V-V-F):** Bresser: congelamento de salários por três meses com resíduo em seis parcelas (V); juros reais positivos, ao contrário do Cruzado (V); "Unidade Real de Valor" após o congelamento (F: era a **URP**) (p. 70–71).
+> - **FGV 2024 · STN · AFFC (gab. B, V-F-V):** Plano Verão: elementos heterodoxos e ortodoxos como o Bresser (V); fiscal contracionista com monetária neutra (F: a monetária era restritiva); tablita nos contratos pré e pós-fixados, expurgando a aceleração da inflação (V; transferiu renda dos credores para os devedores) (p. 65–66).
+> - **FGV 2013 · TJ-AM · Analista (gab. D):** do Collor I, I (abertura comercial com redução de tarifas) e III (início da privatização) estão certas; II (combate gradualista à inflação) errada: houve congelamento e sequestro da poupança (p. 76–77).
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- Inflação;]]: inflação inercial, de demanda e o imposto inflacionário.
+> - [[P2 - Comércio Internacional#Políticas de comércio exterior do Brasil e financiamento às exportações]]: a abertura comercial que começa no Collor.
+
+### Plano Real: PAI, URV e a reforma monetária
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Ponto de partida (p. 12–13).** Inflação de quase <mark>2.500% ao ano</mark> em 1993, depois de cinco planos fracassados desde 1986. FHC, ministro da Fazenda de Itamar, monta a equipe. Chegou a se discutir a <mark>dolarização</mark> (troca da moeda local pelo dólar, por supressão ou paridade decretada; restringe ou suprime as políticas monetária e cambial; definição de Carlos Eduardo Martins, citada no PDF). O plano precisava ser <mark>transparente</mark>: sem congelamento e sem sequestro de poupança. Prelúdio: cruzeiro → cruzeiro real, cortando três zeros.
+
+**As três fases (p. 13):** (i) <mark>ajuste fiscal</mark>; (ii) <mark>URV</mark>; (iii) <mark>reforma monetária</mark>.
+
+**1. Ajuste fiscal: o PAI (jun/1993) (p. 13–14).** As contas públicas foram reconhecidas como a <mark>principal causa</mark> da inflação. O <mark>Plano de Ação Imediata</mark> buscava: racionalizar despesas; recuperar a receita tributária; equacionar os desequilíbrios entre Estados, Municípios e DF causados pela CF/88; sanear os bancos federais; avançar o PND. Criou o <mark>IPMF</mark> (0,25%, até o fim de 1994; a ideia volta em 1996 como <mark>CPMF</mark>) e desvinculou receitas da União pelo <mark>Fundo Social de Emergência</mark>. É a parte <mark>ortodoxa</mark> do plano.
+
+**2. URV: desindexação pela indexação total (p. 14–15).** É a <mark>Larida</mark> de 1984 posta em prática, e a parte <mark>heterodoxa</mark>.
+- Lançada em <mark>1º/3/1994</mark>: índice atualizado <mark>diariamente</mark> pelo BCB, em cruzeiros reais, pelo <mark>IGP-M, IPC-FIPE e IPCA-Especial</mark>; paridade inicial <mark>1 URV = 1 dólar</mark>.
+- Preços oficiais, salários, impostos e câmbio convertidos de saída; os demais, voluntariamente. Contratos novos usavam a URV por lei; os antigos podiam ser repactuados.
+- Por que funciona: com indexação parcial, cada preço reagia ao reajuste dos outros (corrida de reajustes, preços sempre desalinhados). Com tudo em URV, a retroalimentação cessa e o <mark>conflito distributivo</mark> se resolve sem congelamento.
+- Funções da moeda: a URV era <mark>unidade de conta</mark>; o <mark>meio de troca</mark> continuava o cruzeiro real.
+
+**3. Reforma monetária: o Real (1º/7/1994) (p. 15–16).**
+- <mark>CR$ 2.750,00 = 1 URV = R$ 1,00</mark>; todos os contratos convertidos por lei.
+- <mark>Âncora cambial</mark> no 2º semestre de 1994, viável pelas reservas (abertura, privatizações, juros altos). ⚠️ No início só se fixou que o dólar <mark>não passaria de R$ 1,00</mark> (podia cair): <mark>flutuação assimétrica</mark>, **não câmbio fixo** (p. 16). Ao mesmo tempo, o próprio PDF descreve a âncora como "fixação da paridade de um para um" (p. 15) e o comentário da Salvador 2019 (p. 74) repete essa fórmula.
+- Inflação de <mark>47,43% ao mês</mark> para <mark>1,53%</mark> em setembro.
+- Contra a explosão de demanda: <mark>juros altíssimos</mark> e <mark>compulsório de 100%</mark> sobre o acréscimo dos depósitos à vista. Contra a entrada de dólares: <mark>esterilização</mark> (o BC vende títulos para recolher os reais criados na compra de divisas), com juros altos até o fim dos anos 1990.
+
+> [!tip]- Lupa: a URV em uma frase
+> **1. O que é.** Uma régua de preços estável que convivia com a moeda velha: tudo se cotava em URV e se pagava em cruzeiro real pela cotação do dia.
+> **2. Por que a banca cobra.** A FGV oferece a URV como "moeda física", "meio de troca final" ou "câmbio fixo" (ALEGO 2026) e embaralha a ordem das três fases (STN 2024, Salvador 2019).
+> **3. Como reconhecer.** URV = **unidade de conta**, nunca meio de pagamento. Ordem: **ajuste fiscal → indexação total (URV) → reforma monetária**. Exemplo do PDF (p. 15): chinelo a 1 URV e salário de 100 URVs; com 10% de inflação passam a CR$ 11 e CR$ 1.100, e ninguém precisa renegociar.
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. E):** a URV atuava como unidade de conta, com preços em URV e pagamentos em cruzeiros reais pela cotação diária. Erradas: moeda física; poder liberatório; financiar o déficit por emissão; câmbio fixo permanente (p. 62–63).
+> - **FGV 2024 · STN · AFFC (gab. A):** as três fases, em ordem: ajuste fiscal, indexação completa da economia e reforma monetária. Pegadinhas: "reforma monetária e depois URV"; "PAI, IPMF e FSE" (são do ajuste fiscal, não as fases) (p. 68–69).
+> - **FGV 2019 · Prefeitura de Salvador · Especialista (gab. E):** ajuste fiscal, indexação da economia e reforma monetária. Errada, entre outras: "âncora cambial, âncora fiscal e âncora monetária" (p. 73–74).
+> - **FGV 2024 · TJ-MT · Analista (gab. D):** a estratégia central foi a URV, para acostumar a população com a nova moeda e controlar as expectativas. Erradas: indexar preços ao dólar; subir juros para desvalorizar; subsídios. O comentário cita Giambiagi e Castro (2011, p. 147): a URV simulava uma hiperinflação sem viver suas consequências (p. 69–70).
+> - **FGV 2024 · Câmara dos Deputados · Analista (gab. C, 2-1-4-3):** congelamento com nova moeda e corte de zeros = Cruzado; nova moeda com âncora cambial precedida de unidade de valor = Real; reformas fiscais com correção monetária = <mark>PAEG</mark> (1964, gradualista); bloqueio de ativos = Collor (p. 67–68). O PAEG só aparece no comentário dessa questão: nenhum PDF do Estratégia RFB nem nota do cofre trata dele.
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- Inflação;]]: a inflação inercial que a URV desmontou.
+> - [[P1 - Macro Economia#- Regimes Cambiais;]]: a âncora cambial e a flutuação assimétrica.
+> - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: o custo fiscal da estabilização (fase 1, 1994–2002).
+
+### Pós-estabilização, reformas FHC e Consenso de Washington (1994–2002)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Depois do Real (p. 17–18).** IPCA de <mark>6,84%</mark> em jul/1994 e <mark>1,86%</mark> no mês seguinte, abaixo de 3% ao mês desde então; queda mais lenta que nos planos com congelamento. Política monetária <mark>restritiva</mark> (juros reais altos). A atividade cresceu por três fatores: <mark>consumo</mark>, <mark>investimento</mark> e <mark>crédito</mark> (que reforçou os outros dois), com o fim do <mark>imposto inflacionário</mark> (perda de poder aquisitivo da moeda pela inflação). A relação dívida/PIB subia ano a ano.
+
+**As crises e o fim da âncora (p. 18–19).**
+
+| Quando | Choque | Resposta |
+| --- | --- | --- |
+| mar/1995 | crise do México | <mark>bandas cambiais</mark> |
+| fim de 1997 | crise asiática | alta de juros e <mark>51 medidas fiscais</mark> |
+| ago/1998 | crise da Rússia | acordo preventivo com o FMI de <mark>US$ 41,5 bilhões</mark> (manter a âncora e política fiscal austera) |
+| jan/1999 | fuga de capitais | <mark>banda diagonal endógena</mark> (limites ampliados com o tempo e ajustados à pressão), que não funcionou; depois, <mark>câmbio flutuante</mark> |
+| mar/1999 | medo da volta da inflação | <mark>Armínio Fraga</mark> no BC: alta da Selic e <mark>metas de inflação</mark> |
+
+**Tripé macroeconômico (p. 19, 25).** <mark>Metas de inflação + câmbio flutuante + superávit primário</mark>, adotado em <mark>1999</mark>. Em 1999 o PIB cresceu menos de 1%, com inflação dentro da meta; em 2000, mais de 4%, com IPCA de 6% (centro da meta). Em 2001: crise de energia, contágio argentino e 11 de setembro, com alta do risco-país.
+
+**Reformas FHC (p. 19–20):** privatizações; fim dos monopólios do petróleo e das telecomunicações; novo tratamento ao capital estrangeiro; saneamento do sistema financeiro; reforma (parcial) da Previdência; renegociação das dívidas estaduais; <mark>LRF</mark>; ajuste fiscal a partir de 1999; agências reguladoras; metas de inflação.
+
+**Saneamento do sistema financeiro (p. 20–21).** Com inflação alta, os bancos lucravam com captação sem remuneração e aplicação corrigida (overnight); sem ela, apareceu a ineficiência, e os bancos estaduais financiavam seus governos.
+- <mark>PROER</mark> (nov/1995): reestruturação do sistema, liberação de compulsório e estímulo à incorporação por bancos mais sólidos.
+- <mark>PROES</mark> (ago/1996; "ES" de <mark>Estadual</mark>): a União financiava a dívida do Estado que abrisse mão do controle do seu banco, para depois privatizá-lo. Banespa vendido ao Santander (2000); Banerj comprado pelo Itaú (1997). Intervenções de destaque: Econômico e Banespa.
+
+**Capital estrangeiro (p. 21–22).** Desde 1995, ritmo da abertura tarifária <mark>desacelerou</mark> (algumas tarifas subiram, como no setor automobilístico). Privatizações grandes (Telebrás em <mark>1998</mark>) com peso do capital nacional: consórcios brasileiros, <mark>BNDES</mark> e fundos de pensão de estatais (Previ, Petros, Funcef). Capital estrangeiro equiparado ao nacional em vários setores; abertura do mercado financeiro. Críticas: mais vulnerabilidade externa e desindustrialização com moeda valorizada.
+
+**Consenso de Washington (p. 22–25).** Expressão de <mark>John Williamson</mark> (<mark>1989</mark>) para as recomendações do <mark>FMI</mark>, do <mark>Banco Mundial</mark> e do <mark>Tesouro dos EUA</mark> aos países em desenvolvimento, sobretudo da América Latina. Não era documento formal. Os <mark>10 princípios</mark>:
+1. disciplina fiscal;
+2. reorientação dos gastos públicos (educação básica, saúde, infraestrutura);
+3. reforma tributária (base ampla, impostos neutros);
+4. liberalização financeira (juros de mercado);
+5. taxa de câmbio competitiva;
+6. liberalização comercial;
+7. incentivo ao investimento estrangeiro direto;
+8. privatizações;
+9. desregulamentação;
+10. garantia de direitos de propriedade.
+- No Brasil: Collor acelerou a abertura e começou as privatizações; FHC aprofundou (privatizações, metas de inflação, superávit primário, liberalização financeira).
+- Resultados: inflação de mais de 900% a.a. (1994) para menos de 10% no fim da década; concorrência e IED. Efeitos adversos: desindustrialização precoce, vulnerabilidade externa (Ásia 1997, Rússia 1998, Argentina 2001). PIB médio de cerca de <mark>2,4% a.a.</mark> em 1995–2002; desemprego metropolitano de 4,6% (1995) para mais de 7% (1999); saldo comercial virou déficit.
+- Críticas: políticas uniformes, sem olhar o contexto nacional; <mark>Stiglitz</mark> (desigualdade, pobreza, instituições); o Banco Mundial reconheceu reformas de "<mark>segunda geração</mark>" no início dos anos 2000. A âncora fiscal depois combinou primário com regras de despesa (teto de 2016, arcabouço de 2023).
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2024 · STN · AFFC (gab. D, pede a incorreta):** sobre 1998 e início de 1999, é falso que "a primeira alteração de janeiro de 1999 foi a desvalorização, extinguindo as bandas e estancando a fuga de capitais": em 13/1 veio a banda diagonal endógena (durou dois dias), só em 15/1 o câmbio flutuou, e a fuga continuou até a Selic a 45% em março e a revisão do acordo com o FMI. Verdadeiras: venda de reservas, troca de prefixados por títulos ligados à Selic e ao câmbio, venda de dólar no mercado futuro com prejuízo, perdas concentradas no setor público (p. 66–67).
+> - **FGV 2023 · BANESTES · Analista (gab. E):** a consequência da maxidesvalorização de 1999 foi a elevação acentuada da Selic (45% a.a. em março). Não houve disparada da inflação, crise financeira nem corrida bancária; o câmbio real depreciou fortemente (p. 71–72).
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- Regimes Cambiais;]]: bandas, flutuação e metas de inflação.
+> - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: a mesma cronologia vista pela dívida (tabela "Fases desde o Plano Real").
+> - [[P2 - Finanças Públicas]]: LRF e regras fiscais.
+> - [[P2 - Comércio Internacional]]: abertura comercial e Mercosul.
+
 ## - Oferta e Demanda Agregada.
 - [ ] status [dom:: 2] [peso:: 2]
 
