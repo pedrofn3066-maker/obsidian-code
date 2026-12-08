@@ -164,6 +164,48 @@ Analisa como as funções fiscais (alocativa, distributiva e estabilizadora), as
 > [!info]- Ponte
 > [[P2 - Direito Tributário]] e [[P2 - Reforma Tributária]] — repartição constitucional de competências tributárias e receitas (CF/88, arts. 153–162) e a transição para o princípio do destino no IBS/CBS (que reduz a guerra fiscal).
 
+### Financiamento do Estado: receitas e as quatro fontes
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 23 "Financiamento da atuação estatal" (prof. Celso Natale), item 23.2. As páginas citadas são as do PDF.*
+
+**Ingresso × receita (p. 6).** <mark>Ingresso</mark> é qualquer entrada de dinheiro nos cofres públicos; parte dele só transita (caução de licitação, depósito judicial) e será devolvida. <mark>Receita pública</mark>, em sentido estrito, é a entrada que passa a pertencer ao Estado sem compromisso de devolução. ⚠️ Toda receita é ingresso, mas nem todo ingresso é receita.
+
+**Originária × derivada (p. 7).** <mark>Originárias</mark> vêm do patrimônio do próprio Estado, explorado como faria um particular (aluguel de imóvel público, venda de bem, dividendos de estatal); ninguém é obrigado a pagar. <mark>Derivadas</mark> vêm do patrimônio dos particulares, por imposição (<mark>poder de império</mark>): tributos e multas. ⚠️ A multa é receita derivada, mas não é tributo, porque é sanção. As classificações orçamentárias (corrente e de capital, por natureza) são de AFO, não da abordagem econômica; ex.: a operação de crédito é registrada como receita orçamentária de capital, embora tenha de ser devolvida (p. 7).
+
+**As quatro fontes, cada uma com seu custo (p. 7–9).**
+
+| Fonte | Quem paga | Quando | Principal custo econômico |
+| --- | --- | --- | --- |
+| <mark>Tributos</mark> (principal fonte) | contribuintes | hoje | distorção de decisões (<mark>peso morto</mark>) |
+| Receitas não tributárias (patrimoniais, outorgas de concessão, royalties, privatizações) | quem contrata com o Estado, ou ninguém (venda de patrimônio) | hoje | limitadas e, em parte, voláteis ou não recorrentes |
+| <mark>Endividamento</mark> | contribuintes futuros | depois, com juros | juros e deslocamento do investimento privado (<mark>crowding out</mark>) |
+| <mark>Emissão de moeda</mark> (senhoriagem) | quem tem moeda | hoje, via inflação | inflação |
+
+- Receitas não tributárias distorcem menos as decisões privadas, mas dependem do patrimônio do Estado, algumas são voláteis (royalties seguem petróleo e câmbio) e a venda de um ativo só ocorre uma vez. ⚠️ Usar receita não recorrente para pagar despesa permanente (salários) é <mark>armadilha fiscal clássica</mark> (p. 8).
+- O endividamento <mark>não elimina o custo, só o adia</mark>: a dívida será paga com tributos futuros (p. 8).
+- O <mark>imposto inflacionário</mark> funciona economicamente como tributo, mas não é tributo do ponto de vista jurídico (não está em lei tributária nem passa pelo Congresso): é fonte não tributária com efeito de tributo. A LRF impede o BC de financiar diretamente o Tesouro (p. 8).
+
+**Função fiscal × extrafiscal (p. 9).** <mark>Fiscal</mark> é arrecadar. <mark>Extrafiscal</mark> é mudar comportamentos: impostos altos sobre cigarro e bebida, Imposto de Importação para proteger a indústria, IOF para crédito e câmbio, impostos pigouvianos sobre poluição; o IR progressivo é exemplo social (função distributiva). ⚠️ A distorção que, na função fiscal, é custo (peso morto), na extrafiscal <mark>é o objetivo</mark>.
+
+**Tributo e espécies, na visão econômica (p. 9–12).** O PDF transcreve o conceito do CTN e lista os requisitos cumulativos: prestação pecuniária, compulsória, em moeda ou que nela se exprima, que não seja sanção de ato ilícito, instituída em lei e cobrada por atividade administrativa plenamente vinculada. Em Economia do Setor Público usa-se algo parecido com a teoria tripartite, com foco nos impostos (p. 10).
+
+| Espécie | Vinculação | Ponto do PDF |
+| --- | --- | --- |
+| Taxa | vinculada a uma contraprestação: serviço público específico e divisível (lixo domiciliar, documentos) ou poder de polícia (alvará); basta estar disponível | ⚠️ iluminação pública não pode ser taxa (SV 41); municípios usam a COSIP, CF art. 149-A (p. 11) |
+| Contribuição de melhoria | vinculada à obra pública que valoriza o imóvel; paga o proprietário beneficiado | ex.: asfaltamento da rua (p. 11) |
+| Contribuições para a seguridade | receita vinculada a previdência, saúde e assistência (Cofins, CSLL, folha) | Cofins e PIS extintos em 2027, substituídos pela CBS (EC 132/2023, LC 214/2025) (p. 11–12) |
+| Imposto | <mark>não vinculado</mark> (salvo exceções constitucionais, como a saúde); fato gerador independe de atividade estatal específica | o tributo mais importante em Finanças Públicas (p. 12) |
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. D):** entre as espécies de tributo **não** estão as multas de trânsito (são sanção de ato ilícito); impostos, taxas, empréstimos compulsórios e contribuições de melhoria são tributos (PDF, p. 87–88).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Conceito de Tributo;]]: o texto literal do CTN, art. 3º, transcrito do Planalto, e a análise jurídica de cada requisito.
+> - [[P2 - Direito Tributário#Espécies de Tributos;]]: a teoria pentapartite, que o PDF só menciona.
+> - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: financiamento do déficit por títulos × moeda, crowding out e senhoriagem.
+> - [[P2 - Finanças Públicas#Tipos de impostos: diretos e indiretos, ad valorem, por dentro e por fora, cumulativo e IVA]]: senhoriagem × imposto inflacionário em detalhe.
+
 ### Teoria da tributação: eficiência, equidade, progressividade
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
@@ -194,6 +236,111 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 > Figura ilustrativa (sem lastro). Visualize a zona normal vs. proibitiva de Laffer e por que a Regra de Ramsey (eficiente) conflita com a equidade vertical.
 > ![[Grafico - curva de laffer e ramsey.svg]]
 
+**Lastro do PDF (cap. 23 do Estratégia RFB, Celso Natale).** Os princípios de tributação são <mark>teóricos, não normativos</mark>: devem ser observados sempre que possível (p. 4). O que o PDF acrescenta ao resumo acima:
+
+- <mark>Benefício</mark>: associado à função **alocativa** (financia bens públicos); esbarra nos caronas (*free riders*) e na impossibilidade de precificar o benefício (p. 5).
+- <mark>Neutralidade</mark>: o tributo não deve distorcer preços nem a competição; viola-a, por exemplo, um tributo só sobre empresas de certa origem (chinesas, alemãs) (p. 5–6). Um tributo neutro preserva a eficiência de Pareto (p. 68).
+- <mark>Simplicidade</mark>: fácil de entender e de operar; pode estimular a autoarrecadação; buscada sobretudo na criação do tributo por lei (p. 6).
+- <mark>Proporcional</mark> aplica a mesma alíquota a todas as faixas: atende à equidade **horizontal**; o valor pago cresce com a renda, o percentual não (ex.: IPVA, "essencialmente" proporcional) (p. 15–16).
+- <mark>Progressivo</mark>: alíquotas maiores para rendas maiores (não só valores maiores); atende à equidade vertical **e** à horizontal. Ex.: IRPF, IRPJ, IPTU (p. 16). Para potencializar a redistribuição: isenção nas faixas baixas e **subsídio (imposto negativo)** nas mais baixas (p. 17). ⚠️ Efeito adverso: com utilidade marginal da renda decrescente, a progressividade desestimula produzir (p. 18). A ideia vale para qualquer base de cálculo, não só renda (p. 18).
+- <mark>Regressivo</mark>: tributa mais quem ganha menos, não por decisão formal, mas de forma indireta; <mark>os impostos indiretos são regressivos na prática</mark>. Exemplo do PDF: celular de R$ 1.000 com R$ 400 de ICMS e IPI pesa 2% de uma renda de R$ 20.000 e 20% de uma de R$ 2.000 (p. 19). Na Reforma, a LC 214/2025 atenua com *cashback* e alíquota zero da Cesta Básica (p. 19).
+- <mark>Lump-sum</mark> (montante fixo por pessoa): regressivo, mas neutro (p. 22).
+- <mark>Laffer</mark>: parábola em "U" invertido; em 0% nada se arrecada; o ponto ótimo é o de arrecadação máxima; acima dele, as pessoas deixam de praticar o fato gerador ou sonegam; em 100% nada se arrecada (p. 42–43). A elasticidade da arrecadação em relação à tributação é positiva até o ponto ótimo e negativa depois (p. 44).
+
+**Elasticidade-renda da arrecadação (p. 19–21).** ERᴀ = variação % da arrecadação ÷ variação % da renda.
+
+| ERᴀ | Leitura |
+| --- | --- |
+| < 0 | (muito) regressivo: a arrecadação cai quando a renda sobe |
+| = 0 | regressivo: arrecadação constante |
+| entre 0 e 1 | regressivo: arrecadação sobe menos que a renda |
+| = 1 | proporcional |
+| <mark>> 1</mark> | <mark>progressivo</mark> |
+
+**Alíquota média × marginal (p. 66–68).** <mark>Média</mark> = imposto total ÷ renda total; mede o **sacrifício** do contribuinte. <mark>Marginal</mark> = imposto sobre R$ 1,00 adicional; é a que **distorce** decisões e, por isso, <mark>determina o peso morto</mark>. No lump-sum a marginal é **zero**, e por isso ele não causa peso morto; não é adotado porque fere a equidade. No sistema **progressivo**, média e marginal sobem com a renda e a marginal fica acima da média; no **regressivo**, ambas caem e a média fica acima da marginal (o que incentiva aumentar a renda). Questão FCC no PDF: o proporcional influencia menos a escolha trabalho × lazer que o progressivo, porque sua marginal é constante (p. 65–66).
+
+> [!tip]- Lupa: alíquota média × marginal e elasticidade-renda da arrecadação
+> **A ideia em uma frase.** A média diz quanto dói; a marginal diz quanto muda o comportamento.
+>
+> **Passo a passo (exemplos do PDF).** (1) Tabela de 10% até R$ 3.000 e 50% acima: quem ganha R$ 4.000 paga 300 + 500 = R$ 800; média = 800 ÷ 4.000 = **20%**; marginal = **50%** (p. 66). (2) Lump-sum de R$ 400: média de 10% para quem ganha R$ 4.000 e de 40% para quem ganha R$ 1.000; marginal **zero** para os dois (p. 67). (3) Elasticidade-renda com a tabela do IRPF de maio de 2025: renda de R$ 3.000 paga 3.000 × 15% − 394,16 = R$ 55,84; renda de R$ 6.000 paga 6.000 × 27,5% − 908,73 = R$ 741,27; a renda subiu 100% e a arrecadação 1.227,49%, então ERᴀ ≈ 12,27 (> 1, progressivo) (p. 19–20). O PDF avisa que, desde janeiro de 2026, a Lei 15.270/2025 aplica uma redução sobre essa tabela; para estudar a elasticidade usa-se a tabela sem ela.
+>
+> **O erro clássico.** Dizer que o imposto é progressivo porque "quem ganha mais paga mais em reais" (isso também acontece no proporcional); ou ligar a distorção à alíquota média.
+
+> [!example]- Cobrado em prova — FGV (princípios, progressividade e Laffer)
+> *Fonte: cap. 23 do Estratégia RFB, 23.21 "Questões - FGV", p. 87–116.*
+>
+> **Princípios e equidade**
+> - **FGV 2023 · SEFAZ-MG · AFRE (gab. A, 1-2-3-4):** contribuição justa = equidade; IR com alíquotas maiores nos rendimentos altos = progressividade; interferir minimamente na alocação = neutralidade; minimizar custos de fiscalização = simplicidade (p. 97–98). [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q75]]
+> - **FGV 2024 · CGE-PB · Auditor de Contas Públicas (gab. B):** a progressividade está inerentemente ligada ao princípio da capacidade de pagamento (p. 87).
+> - **FGV 2024 · CM-SP · Consultor Técnico Legislativo (gab. D, a exceção):** o princípio do benefício **não** auxilia a função distributiva; liga-se à alocativa (p. 93).
+> - **FGV 2022 · TCE-TO · Auditor de Controle Externo (gab. A):** cidadãos escolhendo municípios com melhor serviço e menor tributo (Tiebout) = princípio do **benefício** (p. 101–102).
+> - **FGV 2022 · CGU · Auditor Federal de Finanças e Controle (gab. B):** pouca tributação de renda e patrimônio e muita de bens e serviços = sistema regressivo. Distratores: ônus integral no consumidor "independentemente da elasticidade"; IR **regressivo** como estabilizador; IVA que **aumenta** a integração vertical; princípio do benefício que redistribui renda (p. 99–101).
+> - **FGV 2022 · Senado Federal · Consultor Legislativo (gab. C, V-F-F):** equidade pode ser definida pelo benefício ou pela capacidade; o fluxo de consumo **não** é melhor que a renda para medir capacidade (tende a ser regressivo); a neutralidade **não** visa corrigir falhas de mercado (p. 102–103).
+> - **FGV 2016 · IBGE · Tecnologista (gab. D):** "máximo empenho do governo na fiscalização" não é característica de sistema tributário ideal (p. 109–110).
+>
+> **Proporcional, progressivo e regressivo**
+> - **FGV 2024 · Câmara dos Deputados (gab. E):** tributação progressiva na renda e no patrimônio reduz desigualdades; reduzir tributo dos itens **mais baratos** é o que favorece os pobres (p. 88–89).
+> - **FGV 2024 · CGE-PB (gab. E):** o imposto sobre a propriedade imobiliária é o mais usado no mundo pela imobilidade da base. ⚠️ Só renda/patrimônio funcionam como estabilizadores automáticos; o imposto patrimonial não garante neutralidade plena (p. 90–91).
+> - **FGV 2024 · SES-MT (gab. oficial D):** I (progressivo) e IV (proporcional diminui a equidade) estão certas. ⚠️ O PDF diz que a II (IVA como imposto direto) é falsa e que a questão ficou **sem resposta certa** (p. 92–93).
+> - **FGV 2023 · SEFAZ-MT · Fiscal de Tributos Estaduais (gab. C, F-F-V):** regressivo **não** onera mais os ricos; "parcela proporcional aos benefícios" é o princípio do benefício, não a progressividade; o IRPF atende à progressividade e à equidade (p. 96–97).
+> - **FGV 2022 · Senado Federal (gab. E):** o sistema proporcional mantém inalterado o percentual acumulado da renda bruta e líquida ao longo da distribuição (não mexe na curva de Lorenz) (p. 103–104).
+> - **FGV 2022 · Senado Federal (gab. D):** o sistema brasileiro tem participação excessiva de impostos sobre produtos, em detrimento de renda e patrimônio, o que o torna injusto (p. 104–105).
+> - **FGV 2010 · SEAD-AP · Auditor da Receita (gab. C):** 15% só para rendas acima de R$ 10 mil é progressivo; 15% abaixo e 10% acima é regressivo; T = 1000/R acima de 1.000 é regressivo (p. 110–111).
+> - **FGV 2010 · SEFAZ-RJ · Auditor Fiscal (gab. C):** só a III está certa (proporção fixa a partir de R$ 15 mil não é progressiva em todas as faixas). Elasticidade 1,5 com renda nominal +30% e inflação de 30% dá aumento real de cerca de 11,5% (não menos de 10%); o IRPF pode, sim, ser instrumento anti-inflacionário (p. 112–113).
+> - **FGV 2009 · SEFAZ-RJ · Auditor Fiscal (gab. D):** o progressivo tem efeito perverso sobre os incentivos marginais acima de certo nível de renda (p. 113).
+>
+> **Curva de Laffer (9 questões)**
+> - **FGV 2024 · STN · Auditor Federal (gab. D):** relação côncava, em "U" invertido (p. 94).
+> - **FGV 2024 · Pref. Vitória (gab. B):** receita próxima de zero em alíquotas muito baixas e muito altas; ⚠️ o ponto ótimo **não** é necessariamente 50% (p. 94–95).
+> - **FGV 2024 e 2023 · Câmara dos Deputados (gab. E e A):** relação entre alíquota e receita; aumentar imposto pode reduzir a arrecadação. Distratores: juros × inflação (Fisher), desemprego × inflação (Phillips) (p. 95–96, 99).
+> - **FGV 2023 · CGE-SC (gab. D, a exceção):** com alíquota de 100% a população **não** fica toda desempregada: migra para a informalidade ou sonega (p. 98–99).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. E, a incorreta):** a receita é nula em 0% **e** em 100%, não "apenas" em 0% (p. 105–106).
+> - **FGV 2022 · PC-AM (gab. C):** evasão no trecho decrescente; formalização de 100% no ponto 0. ⚠️ O PDF discorda: a evasão total seria só no ponto 100 (p. 107).
+> - **FGV 2022 · Senado Federal (gab. D, a incorreta):** desemprego maior **não** desloca a curva; é movimento ao longo dela, com arrecadação menor. Efeito aritmético × efeito econômico (p. 108).
+> - **FGV 2021 · TJ-RO (gab. E, a incorreta):** não existe **uma única** alíquota que minimiza a arrecadação: 0% e todas as ≥ 100% (p. 108–109).
+
+### Tipos de impostos: diretos e indiretos, ad valorem, por dentro e por fora, cumulativo e IVA
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: cap. 23 do Estratégia RFB (Celso Natale), itens 23.3 a 23.11, p. 12–29.*
+
+**Diretos × indiretos (p. 12–13).** <mark>Diretos</mark> incidem sobre renda ou patrimônio, ou seja, sobre **pessoas** (IRPF, IRPJ, IPVA, IPTU, ITR). <mark>Indiretos</mark> incidem sobre bens e serviços, ou seja, sobre **transações** (ICMS, ISS, IPI; com a Reforma, IBS, CBS e Imposto Seletivo até 2033). Os nomes vêm de dois fatos: no direto o contribuinte paga **diretamente** ao governo, no indireto paga por meio do vendedor; e no direto a capacidade de pagar é verificada diretamente (a própria riqueza), no indireto, indiretamente (pelo consumo).
+
+**Específico × ad valorem (p. 13–14).** <mark>Específico (ad rem)</mark>: valor por unidade (R$ 1,00 por lata, não importa o preço). <mark>Ad valorem</mark>: percentual sobre o valor da transação (10% da lata). ⚠️ Os indiretos **não atendem à neutralidade** (alteram preços); isso pode ser usado de propósito com fim extrafiscal: o <mark>"imposto do pecado" (*excise tax*)</mark>, com alíquotas maiores sobre poucos produtos nocivos ou supérfluos (gasolina, álcool, tabaco). No Brasil, a Reforma criou nesse molde o <mark>Imposto Seletivo</mark> (p. 14–15).
+
+**Senhoriagem e imposto inflacionário (p. 22–23).** Senhoriagem é a receita do governo ao emitir moeda; como gera inflação, funciona como imposto inflacionário, que reduz a riqueza dos demais agentes sem trâmite legislativo. ⚠️ Os conceitos **não são idênticos**: senhoriagem é a receita real da emissão; imposto inflacionário é a perda de poder de compra dos saldos monetários; <mark>só coincidem quando a quantidade real de moeda é constante</mark>. Formalmente, o imposto inflacionário não é imposto.
+
+**Por dentro × por fora (p. 23–24).** <mark>Por fora</mark>: a base não inclui o imposto (15% sobre R$ 100 = R$ 15; ex.: IPI). <mark>Por dentro</mark>: a base inclui o imposto, então R$ 100 são só 85% do total (ex.: ICMS). ⚠️ O cálculo por dentro dá montante **maior**. Com a Reforma, IBS e CBS são cobrados <mark>por fora</mark> (p. 24).
+
+**Cumulativo × não cumulativo (p. 24–29).** <mark>Cumulativo (em cascata)</mark>: incide sobre o valor total de cada operação, em todas as etapas, sem abater o imposto anterior (ex.: a antiga CPMF). <mark>Não cumulativo (IVA)</mark>: incide só sobre o valor adicionado, com crédito do imposto pago antes (trigo a R$ 1,00 e farinha a R$ 3,50: tributa-se R$ 2,50 na segunda etapa).
+
+| | Cumulativo (cascata) | IVA |
+| --- | --- | --- |
+| Comportamento | estimula a <mark>verticalização</mark> (juntar etapas para fugir do imposto) | não estimula |
+| Concorrência | <mark>reduz</mark> (menos empresas, produzindo mais) | não prejudica |
+| Eficiência | altamente ineficiente | mais eficiente e **mais neutro** |
+| Fiscalização | — | <mark>trilha de auditoria</mark> pelos créditos; desincentiva a sonegação ("autofiscalizado") |
+
+- Alíquota efetiva da cascata: <mark>k ≤ (1 + t)ⁿ − 1</mark> (t = taxa nominal, n = número de etapas); é "≤" porque o bem pode chegar ao consumidor antes da última etapa (p. 25–26).
+- Em teoria, o IVA na venda de bens de consumo equivale a um imposto só sobre a venda ao consumidor final, pela igualdade entre a soma dos valores adicionados e o valor do produto final (p. 26).
+- <mark>IVA dual</mark> da EC 132/2023: CBS (União) e IBS (estados e municípios), não cumulativos, crédito amplo, cobrança no destino e "por fora". Pela LC 214/2025, a CBS começa em 2027 (fim de PIS e Cofins) e o IBS substitui o ICMS e o ISS de 2029 a 2032, com extinção dos dois em 2033 (p. 29).
+
+> [!tip]- Lupa: por dentro, IVA multiestágio e cascata
+> **A ideia em uma frase.** No IVA cada etapa paga o imposto da sua venda menos o crédito da compra; na cascata o imposto vira base do imposto seguinte.
+>
+> **Passo a passo (exemplos do PDF).** (1) *Por dentro*, 15% sobre R$ 100: R$ 100 = 85% do total; t = 15 ÷ 0,85 = **R$ 17,65** (p. 24). (2) *IVA de 20% por fora, 4 etapas* (FCC SEFAZ-SP 2006): etapa 1 vende 100 + 20 e paga 20; a etapa 2 dobra o valor líquido (200), vende a 240, deve 40 e abate 20 de crédito (paga 20); a etapa 3 paga 80 − 40 = 40; a etapa 4 paga 160 − 80 = 80; total **160** = 20% do valor final de 800 (p. 27–28). (3) *Cascata de 10% em 2 etapas* (FGV SEAD-AP 2010): k ≤ 1,1² − 1 = **até 21%** (p. 111–112).
+>
+> **O erro clássico.** Achar que o IVA estimula a integração vertical (é a cascata); cravar "20%" na cascata de duas etapas quando o certo é "até"; ou confundir senhoriagem com imposto inflacionário.
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2010 · SEAD-AP · Fiscal da Receita (gab. E):** cascata de 10% em dois estágios equivale a alíquota **de até 21%**. ⚠️ A (D) "de 20% se o repasse for zero" só valeria como "até 20%" (p. 111–112).
+> - **FGV 2008 · SEFAZ-RJ · Auditor Fiscal (gab. C, a incorreta):** o IVA **não** eleva a ineficiência por efeito cascata; ao contrário, substituir a cascata pelo IVA aumenta a eficiência (p. 114).
+
+> [!info]- Ponte
+> - [[P2 - Finanças Públicas#Tributação sobre consumo, renda e patrimônio]]: o resumo FCC de cumulativo × IVA e das três bases.
+> - [[P2 - Reforma Tributária]]: IBS, CBS e Imposto Seletivo pela LC 214/2025.
+> - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: senhoriagem nas questões FGV de déficit (ALESC 2024 e CGU 2022).
+
 ### Incidência tributária e ônus excedente
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -211,6 +358,40 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 > [!example] 📊 Figura: cunha fiscal ($t = P_c - P_v$), peso morto ($PM \propto t^2$) e regra da elasticidade
 > Figura ilustrativa (sem lastro). Compare a divisão da carga tributária entre demanda inelástica e demanda elástica.
 > ![[Grafico - incidencia tributaria e peso morto.svg]]
+
+**Lastro do PDF (cap. 23 do Estratégia RFB, Celso Natale, itens 23.13, 23.15 a 23.17).**
+
+**O exemplo numérico de base (p. 34–38).** Demanda Qd = 100 − 2P e oferta Qo = 2P − 20: equilíbrio em P = 30 e Q = 40. Imposto de R$ 4 por unidade recolhido pelo vendedor desloca a oferta para cima no valor do imposto (Qo = 2(P − 4) − 20): o consumidor passa a pagar **32**, o vendedor fica com **28**, a quantidade cai para **36**, o governo arrecada 4 × 36 = **144**. Excedentes antes: 400 + 400 = 800; depois: 324 + 324 + 144 = 792; o <mark>peso morto é 8</mark> (triângulo 4 × 4 ÷ 2). Divisão meio a meio, e ⚠️ ela <mark>não depende de quem recolhe</mark> (p. 35).
+
+**Quem arca com o quê (p. 52).**
+
+| Situação | Repartição |
+| --- | --- |
+| EPD > EPO | produtores arcam com a maior parte |
+| EPD < EPO | consumidores arcam com a maior parte |
+| demanda totalmente elástica | produtores arcam com tudo |
+| demanda totalmente inelástica | consumidores arcam com tudo |
+| oferta totalmente elástica | consumidores arcam com tudo |
+| oferta totalmente inelástica | produtores arcam com tudo |
+
+- <mark>Subsídio</mark> é imposto negativo: efeito oposto (aumenta a quantidade e reduz o preço), repartido pelas elasticidades (o lado menos elástico desfruta mais), ⚠️ **mas também gera peso morto** (p. 52–53).
+- **Imposto sobre vendas na curva de oferta (p. 53):** específico → <mark>P − T</mark>; ad valorem por dentro → <mark>P·(1 − T)</mark>; ad valorem por fora → <mark>P/(1 + T)</mark>. A demanda não muda, salvo se a questão disser que o imposto é cobrado do consumidor. O por dentro é <mark>mais oneroso</mark> que o por fora para qualquer alíquota (p. 56).
+- **Cobrar do consumidor ou do produtor dá no mesmo (p. 59–60):** D = 1000 − 25P, O = 200 + 25P (P = 16, Q = 600); imposto de R$ 4 no produtor ou no consumidor leva ao mesmo resultado (consumidor paga 18, produtor recebe 14, Q = 550). Vale para o mercado de trabalho: na folha recolhida pelo empregador, se as firmas substituem trabalho com facilidade, o **trabalhador** (lado mais inelástico) arca com mais.
+- <mark>Transferência para frente</mark>: o produtor repassa o tributo ao comprador. <mark>Para trás</mark>: sem conseguir repassar (comprador elástico), joga o ônus sobre fornecedores e salários (p. 58–59).
+- **Monopólio (p. 60–61):** não tem curva de oferta; também há peso morto; a repartição segue as elasticidades; o monopolista **pode repassar mais que o valor do imposto**; imposto só sobre o lucro não altera a produção.
+- **Peso morto = gravame excessivo (excesso de gravame) (p. 61–63):** perda de excedentes A + B + C + D menos a receita A + D que volta à sociedade = B + C. A ineficiência é proporcional à variação de quantidade induzida: <mark>quanto maiores as elasticidades, maior o peso morto</mark>.
+- **Ramsey (p. 63–65):** duas regras. <mark>Elasticidade invertida</mark> (τ = λ/|Epd|: alíquota maior nos bens de demanda inelástica) e <mark>base ampla</mark>: melhor tributar muitos bens a alíquota moderada que poucos a alíquota alta, porque o acréscimo de peso morto cresce com a alíquota (de 10% para 20% gera mais peso morto que de 0% para 10%). A base ampla compensa a elasticidade invertida. Equidade: o exemplo do leite (inelástico, alíquota alta) × uísque 12 anos (elástico, alíquota baixa) mostra que Ramsey fere a equidade vertical; corrigir pela renda dos consumidores custa eficiência (*trade-off*).
+
+> [!tip]- Lupa: as três substituições na curva de oferta
+> **A ideia em uma frase.** O imposto sobre vendas muda o que o produtor efetivamente recebe; por isso troca-se P, na oferta, pelo preço líquido.
+>
+> **Passo a passo (do PDF).** (1) Específico: oferta com (P − T); iguale à demanda; P′ é o preço pago pelo consumidor; o produtor recebe P′ − T; a parcela do consumidor é P′ − P (p. 53–56). (2) Ad valorem por dentro: oferta com P·(1 − T); imposto = P′·T; produtor recebe P′·(1 − T). (3) Ad valorem por fora: oferta com P/(1 + T); produtor recebe P′/(1 + T); imposto = T·P′/(1 + T). Exemplo de concurso no PDF (S = −400 + 400p, D = 5.000 − 500p, 10% por fora): consumidor paga cerca de 6,25, produtor recebe 5,682, imposto de 0,568, do qual 0,25 do consumidor (p. 54–56).
+>
+> **O erro clássico.** Mexer na demanda quando a questão não diz que o imposto é cobrado do consumidor (o resultado é o mesmo, mas o preço achado passa a ser o do produtor); ou concluir que quem recolhe é quem paga.
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2024 · Câmara dos Deputados · Analista Legislativo (gab. C, F-V-V):** imposto sobre bebida: o peso morto **não** é negativo; com Laffer, nem sempre dá para aumentar a receita subindo a alíquota; oferta mais elástica, peso morto maior (p. 89–90).
+> - **FGV 2008 · SEFAZ-RJ · Auditor Fiscal (gab. E):** q = 100 − 4p e q = 10 + p (P = 18, Q = 28); imposto de 5 por unidade cobrado do consumidor: preço vai a 19, Q = 24, arrecadação 120, peso morto 10; o consumidor paga 1 e o produtor 4 (p. 114–116).
 
 ### Tributação sobre consumo, renda e patrimônio
 - [ ] status [dom:: 2] [peso:: 3]

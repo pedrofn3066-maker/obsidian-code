@@ -4,18 +4,23 @@ concurso: RFB
 banca: FGV
 disciplina: Economia e Finanças Públicas
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Economia-Financas-Publicas/23. Financiamento da atuação estatal.pdf
   - inbox/RFB/Economia-Financas-Publicas/md/23. Financiamento da atuação estatal.md
-atualizado: 2026-12-05
+atualizado: 2026-12-08
 ---
 
 # 02 - Economia da Tributação e Financiamento da Atuação Estatal
 
-Nota temática criada para suprir cobertura rasa no eixo econômico da tributação ([[P2 - Finanças Públicas]] possui apenas 301 linhas no total). Status da fonte mantido como `nao-lido` até leitura integral.
+Nota temática criada para suprir cobertura rasa no eixo econômico da tributação ([[P2 - Finanças Públicas]] possui apenas 301 linhas no total). Fichada em **08/12/2026** (na nuvem): o PDF 23 (147 p.) foi lido. O capítulo nunca tinha sido absorvido; os `###` de tributação de [[P2 - Finanças Públicas]] estavam sem página de fonte e receberam o lastro do PDF, sem apagar o texto anterior.
 
 ## Pontes no cofre
+
+- [[P2 - Finanças Públicas#Financiamento do Estado: receitas e as quatro fontes]] (23.2)
+- [[P2 - Finanças Públicas#Teoria da tributação: eficiência, equidade, progressividade]] (23.1, 23.5 a 23.8, 23.14, 23.18)
+- [[P2 - Finanças Públicas#Tipos de impostos: diretos e indiretos, ad valorem, por dentro e por fora, cumulativo e IVA]] (23.3, 23.4, 23.9 a 23.11)
+- [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] (23.13, 23.15 a 23.17)
 
 - [[P2 - Finanças Públicas]]
 - [[P1 - Micro e Finanças Públicas]]
@@ -38,6 +43,13 @@ Nota temática criada para suprir cobertura rasa no eixo econômico da tributaç
 
 - Imposto e excedente foram cobrados na SEFAZ-MG 2023. Eixo de alta afinidade com a RFB por cruzar teoria econômica da tributação, ônus excedente e regressividade/progressividade.
 
-## Pendências de leitura
+## Questões
 
-- Leitura integral das 147 páginas de `23. Financiamento da atuação estatal.md` antes de alterar o status para `fichado`.
+- **30 questões FGV** (p. 87–116, de 2008 a 2024) estão nos callouts *Cobrado em prova* dos quatro headings acima: 1 em Financiamento, 24 em Teoria (princípios, progressividade e 9 de Laffer), 2 em Tipos de impostos e 2 em Incidência. A SEFAZ-MG 2023 é a [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q75]].
+- Gabaritos discutíveis: SES-MT 2024 (o PDF diz que não há alternativa certa; a banca deu D) e PC-AM 2022 (o PDF discorda do trecho da evasão).
+- Certo/Errado (p. 70–86), FCC (p. 116–139) e outras bancas (p. 139–147): não distribuídas.
+
+## Pendências
+
+- Nenhum literal novo: o capítulo é doutrina econômica; o CTN, art. 3º, já está em [[P2 - Direito Tributário#Conceito de Tributo;]] pelo Planalto.
+- Os gráficos do PDF (curvas, Laffer, triângulo do peso morto) não vieram no texto convertido; os números dos exemplos sim.
