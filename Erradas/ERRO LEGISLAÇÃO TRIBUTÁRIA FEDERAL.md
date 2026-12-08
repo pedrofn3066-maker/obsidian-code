@@ -18,6 +18,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/12
+
+> [!calendar]- 📅 08/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 08/12 05:36 · Legislação Tributária Federal · Treino de obrigações acessórias do ITR (DIAC e DIAT) pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — alteração cadastral vai ao DIAC em 60 dias; multa de 1% ao mês, mínimo R$ 50
+> > Joana é proprietária de um imóvel rural. Em março, ela desmembrou e vendeu parte da área. Sobre as obrigações acessórias do ITR (Lei 9.393/1996), assinale a afirmativa **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O desmembramento deve ser comunicado no DIAT, no prazo de 30 dias contados da ocorrência.</mark>
+> > (B) As informações cadastrais do DIAC integram o cadastro do INCRA e não são administradas pela Receita Federal.
+> > (C) O VTN declarado no DIAT reflete o preço de mercado da terra na data da entrega da declaração.
+> > (D) <mark style="background:#affad1">Se entregar o DIAC espontaneamente fora do prazo, Joana pagará multa de 1% ao mês ou fração sobre o imposto devido, não inferior a R$ 50,00.</mark>
+> > (E) Se o imóvel fosse isento do ITR, Joana continuaria obrigada a entregar o DIAT, ainda que sem imposto a pagar.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Cadastro e apuração são documentos diferentes: alteração no imóvel (desmembramento, venda, sucessão, usufruto) é dado ==cadastral==, vai ao ==DIAC==, no prazo de <span class="g-prazo">60 dias</span> da ocorrência. O DIAT é a declaração anual de apuração, onde vai o VTN. **(A)** errou duas vezes: trocou DIAC por DIAT e 60 por 30 dias. A certa **(D)** é a multa do DIAC entregue espontaneamente fora do prazo: <span class="g-num">1% ao mês ou fração</span> sobre o imposto devido, <span class="g-num">mínimo de R$ 50,00</span>; a mesma multa vale para o DIAT atrasado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Documento | O que leva | Regra que a banca troca |
+> > > | --- | --- | --- |
+> > > | DIAC | dados cadastrais e alterações | 60 dias da ocorrência; integra o CAFIR (RFB) |
+> > > | DIAT | apuração, VTN de 1º de janeiro | anual, por imóvel; imune ou isento dispensado |
+> > > | Multa (arts. 7º e 9º) | DIAC ou DIAT fora do prazo | 1% ao mês ou fração, mínimo R$ 50 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: 4 erros no mesmo heading em 07/12. A banca troca DIAC por DIAT e o prazo de 60 dias.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 9.393/1996, art. 6º, § 1º, e art. 7º
+> > > § 1º É obrigatória, no prazo de sessenta dias, contado de sua ocorrência, a comunicação das seguintes alterações: I - desmembramento; (...)
+> > > Art. 7º No caso de apresentação espontânea do DIAC fora do prazo estabelecido pela Secretaria da Receita Federal, será cobrada multa de 1% (um por cento) ao mês ou fração sobre o imposto devido não inferior a R$ 50,00 (cinqüenta reais), sem prejuízo da multa e dos juros de mora pela falta ou insuficiência de recolhimento do imposto ou quota.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6257` e `:6260` · Lei 9.393/1996, arts. 6º a 9º (Planalto)
+
 ### 07/12
 
 > [!calendar]- 📅 07/12/2026 (21 dúvidas · clique para expandir)

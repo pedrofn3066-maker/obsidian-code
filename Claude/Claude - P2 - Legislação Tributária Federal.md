@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 08/12
+
+> [!question]- 08/12/2026 · P2 - Legislação Tributária Federal · alteração cadastral vai ao DIAC em 60 dias; multa de 1% ao mês, mínimo R$ 50 (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> ==DIAC== é cadastro: toda alteração do imóvel (desmembramento, venda, sucessão, usufruto) em ==60 dias==, e os dados vão ao CAFIR da RFB. ==DIAT== é apuração anual, com o VTN de 1º de janeiro; imune ou isento fica dispensado. Atrasou qualquer dos dois: ==1% ao mês ou fração, mínimo R$ 50==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Documento | O que leva | Regra que a banca troca |
+> > | --- | --- | --- |
+> > | DIAC | dados cadastrais e alterações | 60 dias da ocorrência; integra o CAFIR (RFB) |
+> > | DIAT | apuração, VTN de 1º de janeiro | anual, por imóvel; imune ou isento dispensado |
+> > | Multa (arts. 7º e 9º) | DIAC ou DIAT fora do prazo | 1% ao mês ou fração, mínimo R$ 50 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6257` e `:6260` · Lei 9.393/1996, arts. 6º a 9º (Planalto)
+
 ### 07/12
 
 > [!question]- 07/12/2026 · P2 - Legislação Tributária Federal · são 30 pontos somados, não 30% da alíquota (análise enxuta do lote P1 da /slot S2)

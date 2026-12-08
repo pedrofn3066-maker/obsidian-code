@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-08
+situacao: acertou depois
+volta_em: 2026-12-10
 erros_heading: 1
 ---
 # produto parado no estabelecimento: 4º dia da emissão da nota fiscal

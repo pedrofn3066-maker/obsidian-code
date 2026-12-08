@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "4"
-situacao: ainda errando
-volta_em: 2026-12-08
+situacao: acertou depois
+volta_em: 2026-12-10
 erros_heading: 10
 ---
 # ordem em que o valor do simplificado paga os débitos

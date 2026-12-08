@@ -18,9 +18,9 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-08
-erros_heading: 5
+situacao: acertou depois
+volta_em: 2026-12-10
+erros_heading: 6
 ---
 # imune ou isento dispensa o DIAT; DIAC não substitui DIAT
 

@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-08
+situacao: acertou depois
+volta_em: 2026-12-10
 erros_heading: 4
 ---
 # ADC é só de lei federal; difuso por qualquer juiz, tribunal sob reserva de plenário

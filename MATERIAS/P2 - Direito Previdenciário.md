@@ -1649,7 +1649,7 @@ status: esqueleto
 
 - **MEI (LC 123, arts. 18-A e 18-C; PDF 5, p. 126–130):**
   - **Quem é:** empresário individual optante pelo Simples, sem participar de outra empresa, com receita bruta no ano anterior até o limite e com empregados até o número do art. 18-C. Limite e empregados mudam com a **LC 238/2026** (Planalto, conferida em 07/12/2026; o PDF traz o regime anterior):
-    - **até 31/12/2026:** <mark>R$ 81.000,00</mark> (no início de atividade, R$ 6.750,00 por mês) e **1 empregado**;
+    - **até 31/12/2026:** <mark>R$ 81.000,00</mark> (no início de atividade, R$ 6.750,00 por mês) e **<mark style="background:rgba(255,0,0,0.25)">1 empregado</mark>**;
     - **2027:** <mark>R$ 110.000,00</mark> (no início de atividade, R$ 9.166,67 por mês; LC 238, art. 2º) e **até 2 empregados** (art. 18-C na redação da LC 238, efeitos em 1º/1/2027, art. 10, II);
     - **a partir de 1º/1/2028:** <mark>R$ 140.000,00</mark> (no início de atividade, R$ 11.666,67 por mês; LC 123, art. 18-A, §§ 1º e 2º, na redação da LC 238, art. 10, I) e **até 2 empregados**.
     - Quadro e texto literal em [[#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]].

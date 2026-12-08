@@ -4758,7 +4758,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q3]]
 
 ### Jurisprudência: remédios constitucionais
-- [ ] status [dom:: 1] [peso:: 2]
+- [x] status [dom:: 1] [peso:: 2] ✅ 2026-12-08
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 11–14. A Súmula STF 629 (MS coletivo por entidade de classe independe de autorização dos associados) já está registrada nesta nota.
 

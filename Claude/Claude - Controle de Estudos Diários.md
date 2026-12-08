@@ -17,6 +17,14 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 08/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** alteração cadastral vai ao DIAC em 60 dias; multa de 1% ao mês, mínimo R$ 50 (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** até 2026: R$ 81 mil e 1 empregado; 2027: R$ 110 mil e 2; 2028: R$ 140 mil (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+
 > [!calendar]- 📅 07/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
 >   * **Assunto:** Município suplementa (art. 30, II); competência plena é dos Estados (art. 24, § 3º) (lote R3 da /revisao).

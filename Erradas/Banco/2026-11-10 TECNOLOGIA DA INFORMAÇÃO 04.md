@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "CD9"
-situacao: ainda errando
-volta_em: 2026-11-11
+situacao: acertou depois
+volta_em: 2026-12-12
 erros_heading: 1
 ---
 # "alinhado a grandes padrões" é princípio da estrutura, não do sistema

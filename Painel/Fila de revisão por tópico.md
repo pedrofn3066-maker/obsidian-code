@@ -1,68 +1,83 @@
 ---
 tipo: painel
-gerado: 07/12/2026 07:12
+gerado: 08/12/2026 05:52
 ---
 
 # Fila de revisão por tópico
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar a fila</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a></div>
 
-Gerado por `python3 PY/revisao-fila.py` em 07/12/2026 07:12. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
+Gerado por `python3 PY/revisao-fila.py` em 08/12/2026 05:52. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.
 
-**Hoje (07/12/2026):** 2 ilusão(ões) de saber · 1 tópico(s) para reler · 2 para refazer · 68 por esquecimento · 475 conceito(s) voltam hoje · 129 dominado(s) vencem.
+**Hoje (08/12/2026):** 2 ilusão(ões) de saber · 5 tópico(s) para reler · 13 para refazer · 52 por esquecimento · 473 conceito(s) voltam hoje · 128 dominado(s) vencem.
 
 ## 🎯 Ilusão de saber (errou com certeza) — vão primeiro
 
 | Conceito | Histórico |
 | --- | --- |
-| [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] — prazo de apreciação para programas de conformidade: 30 dias, os demais 180 | ⚠️ 29/11 (FCC, exceção) → ✅ 29/11 (FCC, comparação) → ✅ 30/11 (FCC, definição) → ✅ 02/12 (FCC, definição) → ✅ 03/12 (FCC, comparação) → ✅ 05/12 (FCC, caso prático) |
 | [[P1 - Macro Economia#- Balanço de Pagamentos;]] — no BP, exportações, receitas, redução de reservas e aumento de obrigações vão a crédito; importações e despesas, a débi… | ✅ 22/11 (FCC, caso prático) → ✅ 22/11 (FCC, exceção) → ✅ 24/11 (FCC, comparação) → ✅ 02/12 (FCC, caso prático) → ✅ 03/12 (FCC, caso prático) → ✅ 05/12 (FCC, caso prático) |
+| [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] — Municípios não constam do art. 24, mas suplementam a legislação federal e a estadual no que couber | ❌ 13/11 (FCC, caso prático) → ✅ 13/11 (FCC, definição) → ✅ 14/11 (FCC, definição) → ✅ 15/11 (FCC, exceção) → ❌ 07/12 (FGV, comparação) → ✅ 07/12 (FGV, definição) |
 
 ## 1. Reler antes de refazer (erro de compreensão, acerto abaixo de 60% ou `desconhecimento`)
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
 | [[P1 - Direito Civil#- Prescrição e decadência;]] | errou em 05/12 (0%) · releia o heading antes de refazer questões | 9.6% | 3 |
+| [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] | errou em 07/12 (0%) · releia o heading antes de refazer questões | 4.8% | 0 |
+| [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] | errou em 07/12 (0%) · releia o heading antes de refazer questões | 4.8% | 0 |
+| [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] | errou em 07/12 (50%) · releia o heading antes de refazer questões | 2.0% | 0 |
+| [[P2 - Legislação Tributária Federal#IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)]] | errou em 07/12 (0%) · releia o heading antes de refazer questões | 0.5% | — |
 
 ## 2. Refazer questões (desatenção, correção já escrita ou bateria curta)
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
+| [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] | errou em 08/12 (0%) · correção já escrita em 08/12 — refaça questões do tópico | 1.5% | — |
+| [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]] | errou em 07/12 (50%) · correção já escrita em 07/12 — refaça questões do tópico | 2.0% | 0 |
+| [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] | errou em 07/12 (0%) · correção já escrita em 07/12 — refaça questões do tópico | 1.0% | 0 |
 | [[P1 - Direito Empresarial#Âmbito e competência]] | errou em 17/11 (50%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
-| [[P1 - Direito Empresarial#Sociedades (Código Civil, arts. 981 a 1.122)]] | errou em 17/11 (67%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
+| [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] | errou em 07/12 (0%) · correção já escrita em 07/12 — refaça questões do tópico | 0.5% | — |
+| [[P2 - Legislação Tributária Federal#IPI: contribuintes e autonomia dos estabelecimentos (RIPI, arts. 24 e 609, IV)]] | errou em 07/12 (0%) · correção já escrita em 07/12 — refaça questões do tópico | 0.5% | — |
+| [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] | errou em 07/12 (0%) · correção já escrita em 07/12 — refaça questões do tópico | 0.5% | — |
+| [[P1 - Direito Empresarial#Sociedades (Código Civil, arts. 981 a 1.122)]] | errou em 17/11 (67%) · correção já escrita em 07/12 — refaça questões do tópico | 1.4% | — |
+| [[P2 - Legislação Tributária Federal#IRPF]] | errou em 07/12 (33%) · correção já escrita em 07/12 — refaça questões do tópico | 0.5% | — |
+| [[P2 - Legislação Tributária Federal#IPI: características e a Reforma Tributária (ADCT, art. 126, III)]] | errou em 07/12 (50%) · correção já escrita em 07/12 — refaça questões do tópico | 0.5% | — |
+| [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]] | errou em 07/12 (50%) · correção já escrita em 07/12 — refaça questões do tópico | 0.5% | — |
+| [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] | errou em 07/12 (50%) · correção já escrita em 07/12 — refaça questões do tópico | 0.5% | — |
+| [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] | errou em 08/12 (60%) · refaça uma bateria curta (~15 questões) | 0.5% | — |
 
 ## 3. Esquecimento ou agenda vencida
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
-| [[P1 - Penal#- Crimes contra a Administração Pública]] | último contato 29/11 (8 dias) · intervalo de 7d para dom 0 | 23.1% | 0 |
-| [[P1 - Direito Financeiro#Estágios da despesa]] | último contato 29/11 (8 dias) · intervalo de 7d para dom 0 | 10.3% | 0 |
-| [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]] | último contato 29/11 (8 dias) · intervalo de 7d para dom 0 | 9.9% | 0 |
-| [[P2 - Finanças Públicas#Funções do Estado e falhas de mercado]] | último contato 29/11 (8 dias) · intervalo de 7d para dom — | 7.1% | — |
-| [[P2 - Finanças Públicas#Teoria da tributação: eficiência, equidade, progressividade]] | último contato 29/11 (8 dias) · intervalo de 7d para dom — | 7.1% | — |
-| [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] | último contato 29/11 (8 dias) · intervalo de 7d para dom — | 7.1% | — |
-| [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]] | último contato 01/11 (36 dias) · intervalo de 7d para dom 0 | 3.6% | 0 |
-| [[P2 - Matemática Financeira#Taxa Interna de Retorno (TIR) e Taxa Mínima de Atratividade (TMA)]] | último contato 27/11 (10 dias) · intervalo de 7d para dom 2 | 8.3% | 2 |
-| [[P2 - Tecnologia da Informação#ITIL 4]] | último contato 29/11 (8 dias) · intervalo de 7d para dom 2 | 10.2% | 2 |
-| [[P1 - Contabilidade Geral#DFC, DMPL e DVA]] | último contato 25/11 (12 dias) · intervalo de 7d para dom 2 | 6.6% | 2 |
-| [[P1 - Contabilidade Geral#Balanço patrimonial e DRE]] | último contato 27/10 (41 dias) · intervalo de 7d para dom 2 | 5.6% | 2 |
+| [[P1 - Direito Financeiro#Estágios da despesa]] | último contato 29/11 (9 dias) · intervalo de 7d para dom 0 | 10.3% | 0 |
+| [[P2 - Finanças Públicas#Funções do Estado e falhas de mercado]] | último contato 29/11 (9 dias) · intervalo de 7d para dom — | 7.1% | — |
+| [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] | último contato 29/11 (9 dias) · intervalo de 7d para dom — | 7.1% | — |
+| [[P2 - Tecnologia da Informação#ITIL 4]] | último contato 29/11 (9 dias) · intervalo de 7d para dom 2 | 10.2% | 2 |
+| [[P2 - Matemática Financeira#Taxa Interna de Retorno (TIR) e Taxa Mínima de Atratividade (TMA)]] | último contato 27/11 (11 dias) · intervalo de 7d para dom 2 | 8.3% | 2 |
+| [[P1 - Direito Administrativo#- Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).]] | último contato 01/12 (7 dias) · intervalo de 7d para dom 0 | 6.9% | 0 |
+| [[P1 - Contabilidade Geral#Balanço patrimonial e DRE]] | último contato 27/10 (42 dias) · intervalo de 7d para dom 2 | 5.6% | 2 |
 | [[P1 - Auditoria#Auditoria Interna;]] | revisão agendada vencida desde 28/08 | 6.6% | 0 |
-| [[P1 - Direito Constitucional#- Poder Judiciário (arts. 92 a 126);]] | último contato 30/11 (7 dias) · intervalo de 7d para dom 0 | 6.5% | 0 |
-| [[P1 - Direito Constitucional#- Controle de Constitucionalidade;]] | último contato 30/11 (7 dias) · intervalo de 7d para dom 2 | 9.2% | 2 |
-| [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] | último contato 29/11 (8 dias) · intervalo de 7d para dom 0 | 4.8% | 0 |
-| [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] | último contato 29/11 (8 dias) · intervalo de 7d para dom 0 | 4.8% | 0 |
-| [[P1 - Micro e Finanças Públicas#Custos]] | último contato 26/11 (11 dias) · intervalo de 7d para dom — | 3.3% | — |
-| [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]] | último contato 09/11 (28 dias) · intervalo de 15d para dom 3 | 6.4% | 3 |
-| [[P1 - Administração Geral#- Indicadores de desempenho]] | último contato 27/11 (10 dias) · intervalo de 7d para dom — | 3.3% | — |
-| [[P2 - CASP#- Conceitos, Objeto, Objetivos e Campo de Aplicação]] | último contato 21/11 (16 dias) · intervalo de 15d para dom 3 | 10.9% | 3 |
+| [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]] | último contato 09/11 (29 dias) · intervalo de 15d para dom 3 | 6.4% | 3 |
+| [[P2 - CASP#- Conceitos, Objeto, Objetivos e Campo de Aplicação]] | último contato 21/11 (17 dias) · intervalo de 15d para dom 3 | 10.9% | 3 |
 | [[P1 - Penal#- Teoria do crime]] | revisão agendada vencida desde 24/08 | 11.5% | 3 |
-| [[P1 - Contabilidade Geral#Balanço patrimonial e DRE]] | último contato 27/10 (41 dias) · intervalo de 7d para dom 0 | 2.2% | 0 |
-| [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | último contato 30/11 (7 dias) · intervalo de 7d para dom 2 | 6.9% | 2 |
-| [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] | último contato 15/11 (22 dias) · intervalo de 7d para dom 0 | 2.0% | 0 |
-| [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)]] | último contato 30/11 (7 dias) · intervalo de 7d para dom 2 | 6.6% | 2 |
-| _(+43 tópico(s); rode com `--max N`)_ | | | |
+| [[P1 - Contabilidade Geral#Balanço patrimonial e DRE]] | último contato 27/10 (42 dias) · intervalo de 7d para dom 0 | 2.2% | 0 |
+| [[P2 - CASP#1.REGIMES ORÇAMENTÁRIO E PATRIMONIAL]] | último contato 28/11 (10 dias) · intervalo de 7d para dom 2 | 4.9% | 2 |
+| [[P2 - Fluência de Dados SGE-C#- Lei Geral de Proteção de Dados Pessoais — LGPD]] | último contato 01/12 (7 dias) · intervalo de 7d para dom 0 | 4.2% | 0 |
+| [[P2 - Tecnologia da Informação#Gerenciamento de Processos de Negócio (BPM/BPMN)]] | último contato 22/11 (16 dias) · intervalo de 15d para dom 3 | 9.4% | 3 |
+| [[P2 - Tecnologia da Informação#COBIT 2019]] | último contato 22/11 (16 dias) · intervalo de 15d para dom 3 | 9.0% | 3 |
+| [[P1 - Macro Economia#- Política Fiscal e Monetária;]] | último contato 13/11 (25 dias) · intervalo de 7d para dom 2 | 3.1% | 2 |
+| [[P1 - Macro Economia#- Balanço de Pagamentos;]] | revisão agendada vencida desde 24/08 | 4.1% | 1 |
+| [[P1 - Língua Portuguesa#Concordância nominal e verbal]] | último contato 30/11 (8 dias) · intervalo de 7d para dom 2 | 4.3% | 2 |
+| [[P1 - Contabilidade Geral#Ativo, passivo e patrimônio líquido]] | último contato 27/10 (42 dias) · intervalo de 15d para dom 3 | 3.6% | 3 |
+| [[P2 - CASP#- Imobilizado]] | último contato 02/10 (67 dias) · intervalo de 15d para dom 3 | 3.6% | 3 |
+| [[P2 - CASP#- Depreciação]] | último contato 02/10 (67 dias) · intervalo de 15d para dom 3 | 3.6% | 3 |
+| [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;]] | último contato 29/11 (9 dias) · intervalo de 7d para dom 0 | 2.2% | 0 |
+| [[P1 - Direito Empresarial#Disposições comuns: o que suspende e o que não se exige]] | último contato 22/11 (16 dias) · intervalo de 7d para dom — | 1.4% | — |
+| [[P1 - Direito Empresarial#Credores: habilitação, administrador judicial, comitê e assembleia]] | último contato 17/11 (21 dias) · intervalo de 7d para dom — | 1.4% | — |
+| _(+27 tópico(s); rode com `--max N`)_ | | | |
 
 ## 4. Conceitos que voltam hoje (log da /aula)
 
@@ -79,6 +94,13 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - passagem forçada: imposta ao vizinho, judicialmente se preciso, mediante indenização — ❌ 09/11 (FCC, caso prático) → ✅ 09/11 (FCC, comparação) · ângulo sugerido: **definição**
 - posse: adquire-se pela própria pessoa ou por representante; imóvel presume posse dos móveis — ❌ 09/11 (FCC, definição) · ângulo sugerido: **caso prático**
 - _(+3 conceito(s) neste heading)_
+
+### [[P2 - CASP#- Balanço Orçamentário]] (6)
+- receita maior que a despesa empenhada: diferença na linha Superávit (item literal) — ❌ 12/10 (drill) · ângulo sugerido: **definição**
+- déficit junto às receitas e superávit junto às despesas — ❌ 12/10 (drill) → ❌ 06/11 (FCC, caso prático) → ✅ 07/11 (FCC, comparação) · ângulo sugerido: **definição**
+- despesa executada é a empenhada; despesas pagas não incluem restos a pagar — ✅ 09/11 (FCC, caso prático) → ❌ 09/11 (FCC, comparação) → ✅ 09/11 (FCC, caso prático) → ✅ 09/11 (FCC, comparação) → ✅ 09/11 (FCC, exceção) → ✅ 10/11 (FCC, caso prático) · ângulo sugerido: **sequência**
+- receita detalhada por origem e despesa por grupo de natureza — ❌ 12/10 (drill) → ✅ 27/11 (FCC, comparação) · ângulo sugerido: **definição**
+- _(+2 conceito(s) neste heading)_
 
 ### [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (6)
 - débito só veda a opção se a exigibilidade não estiver suspensa; capital com entidade pública também veda — ❌ 13/10 (IBAM, comparação) → ✅ 13/10 (IBAM, caso prático) → ✅ 03/11 (FCC, definição) → ✅ 06/12 (FGV, comparação) · ângulo sugerido: **exceção**
@@ -108,18 +130,18 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - conversão: ativos e passivos à taxa de fechamento, capital à histórica, diferença em ajuste acumulado de conversão — ✅ 15/11 (FCC, sequência) → ✅ 17/11 (FCC, comparação) → ❌ 26/11 (FCC, comparação) → ✅ 27/11 (FCC, caso prático) · ângulo sugerido: **definição**
 - _(+2 conceito(s) neste heading)_
 
+### [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] (6)
+- externalidade negativa: CS > CP ignorado, produz acima do ótimo (superoferta) — ⚠️ 18/11 (FCC, caso prático) → ✅ 18/11 (FCC, comparação) · ângulo sugerido: **definição**
+- limite de emissão: abaixo do padrão, nenhum incentivo a reduzir — ❌ 18/11 (FCC, comparação) → ✅ 18/11 (FCC, caso prático) · ângulo sugerido: **definição**
+- com boa informação, o regulador prefere a taxa ao limite — ❌ 18/11 (FCC, comparação) → ✅ 18/11 (FCC, exceção) · ângulo sugerido: **definição**
+- Coase: com muitas vítimas, custo de transação alto e a barganha falha — ❌ 18/11 (FCC, caso prático) → ✅ 18/11 (FCC, comparação) → ✅ 27/11 (FCC, caso prático) · ângulo sugerido: **definição**
+- _(+2 conceito(s) neste heading)_
+
 ### [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]] (5)
 - assinalar a incorreta sobre inexigibilidade: subcontratação vedada — ❌ 12/10 (legado) · ângulo sugerido: **definição**
 - alta complexidade tecnológica e defesa nacional são requisitos cumulativos — ❌ 12/10 (drill) · ângulo sugerido: **definição**
 - contratação direta indevida com dolo: contratado e agente respondem solidariamente — ❌ 12/10 (drill) · ângulo sugerido: **definição**
 - dispensa por emergência: vedada prorrogação e recontratação da mesma empresa — ❌ 12/10 (drill) → ❌ 10/11 (FCC, definição) → ✅ 15/11 (FCC, caso prático) → ✅ 27/11 (FCC, exceção) · ângulo sugerido: **comparação**
-- _(+1 conceito(s) neste heading)_
-
-### [[P2 - CASP#- Balanço Orçamentário]] (5)
-- receita maior que a despesa empenhada: diferença na linha Superávit (item literal) — ❌ 12/10 (drill) · ângulo sugerido: **definição**
-- déficit junto às receitas e superávit junto às despesas — ❌ 12/10 (drill) → ❌ 06/11 (FCC, caso prático) → ✅ 07/11 (FCC, comparação) · ângulo sugerido: **definição**
-- despesa executada é a empenhada; despesas pagas não incluem restos a pagar — ✅ 09/11 (FCC, caso prático) → ❌ 09/11 (FCC, comparação) → ✅ 09/11 (FCC, caso prático) → ✅ 09/11 (FCC, comparação) → ✅ 09/11 (FCC, exceção) → ✅ 10/11 (FCC, caso prático) · ângulo sugerido: **sequência**
-- receita detalhada por origem e despesa por grupo de natureza — ❌ 12/10 (drill) → ✅ 27/11 (FCC, comparação) · ângulo sugerido: **definição**
 - _(+1 conceito(s) neste heading)_
 
 ### [[P1 - Direito Civil#- Prescrição e decadência;]] (5)
@@ -143,25 +165,11 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - trânsito para a acusação: pena aplicada, termo inicial nunca anterior à denúncia ou queixa — ✅ 04/11 (FCC, exceção) → ❌ 04/11 (FCC, caso prático) → ❌ 05/11 (FCC, definição) → ✅ 06/11 (FCC, comparação) → ❌ 04/12 (FCC, comparação) → ✅ 05/12 (FCC, caso prático) · ângulo sugerido: **sequência**
 - _(+1 conceito(s) neste heading)_
 
-### [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] (5)
-- externalidade negativa: CS > CP ignorado, produz acima do ótimo (superoferta) — ⚠️ 18/11 (FCC, caso prático) → ✅ 18/11 (FCC, comparação) · ângulo sugerido: **definição**
-- limite de emissão: abaixo do padrão, nenhum incentivo a reduzir — ❌ 18/11 (FCC, comparação) → ✅ 18/11 (FCC, caso prático) · ângulo sugerido: **definição**
-- com boa informação, o regulador prefere a taxa ao limite — ❌ 18/11 (FCC, comparação) → ✅ 18/11 (FCC, exceção) · ângulo sugerido: **definição**
-- Coase: com muitas vítimas, custo de transação alto e a barganha falha — ❌ 18/11 (FCC, caso prático) → ✅ 18/11 (FCC, comparação) → ✅ 27/11 (FCC, caso prático) · ângulo sugerido: **definição**
-- _(+1 conceito(s) neste heading)_
-
 ### [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] (5)
-- Arquivos: estrutura embutida nos programas, campo novo altera aplicação — ❌ 27/11 (FCC, comparação) · ângulo sugerido: **definição**
 - Compartilhamento multiusuário: SGBD garante controle de concorrência; transações ACID — ❌ 27/11 (FCC, caso prático) · ângulo sugerido: **definição**
 - Date: garantia de integridade por chaves e restrições de domínio — ❌ 27/11 (FCC, comparação) · ângulo sugerido: **definição**
+- Arquivos: estrutura embutida nos programas, campo novo altera aplicação — ❌ 27/11 (FCC, comparação) → ❌ 07/12 (FGV, definição) · ângulo sugerido: **caso prático**
 - SGBD cria e mantém o banco; sistema = banco + SGBD — ❌ 27/11 (FCC, definição) → ❌ 27/11 (FCC, caso prático) → ✅ 28/11 (FCC, caso prático) · ângulo sugerido: **exceção**
-- _(+1 conceito(s) neste heading)_
-
-### [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]] (5)
-- absorver prejuízo com reserva de lucros não altera o total do PL — ❌ 11/11 (FCC, comparação) → ✅ 11/11 (FCC, caso prático) → ✅ 11/11 (FCC, comparação) → ✅ 24/11 (FCC, caso prático) → ❌ 24/11 (FCC, comparação) → ✅ 26/11 (FCC, definição) · ângulo sugerido: **exceção**
-- PL final: lucro e dividendos contam; reservas e capitalização não — ✅ 11/11 (FCC, caso prático) → ❌ 24/11 (FCC, caso prático) → ✅ 26/11 (FCC, definição) · ângulo sugerido: **exceção**
-- capitalização de reservas não altera o saldo final do PL — ✅ 24/11 (FCC, comparação) → ❌ 24/11 (FCC, comparação) → ✅ 26/11 (FCC, definição) · ângulo sugerido: **caso prático**
-- venda de ações em tesouraria soma ao PL o valor recebido, não só o ganho — ❌ 24/11 (FCC, caso prático) → ✅ 24/11 (FCC, definição) → ✅ 26/11 (FCC, caso prático) · ângulo sugerido: **exceção**
 - _(+1 conceito(s) neste heading)_
 
 ### [[P2 - CASP#Três bases de apresentação de ativos e passivos]] (5)
@@ -170,12 +178,6 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - saldo bancário negativo de cheque especial é passivo circulante — ❌ 14/11 (FCC, exceção) → ✅ 15/11 (FCC, comparação) · ângulo sugerido: **definição**
 - carência só reclassifica para não circulante se concedida até a data do balanço — ❌ 14/11 (FCC, caso prático) → ✅ 14/11 (FCC, definição) → ✅ 15/11 (FCC, caso prático) · ângulo sugerido: **exceção**
 - _(+1 conceito(s) neste heading)_
-
-### [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (4)
-- valores do simplificado pagam débitos em ordem cronológica do documento fiscal — ❌ 12/10 (drill) · ângulo sugerido: **definição**
-- prazos curtos (30 e 60 dias) valem para créditos de aquisição de bens e serviços — ❌ 12/10 (drill) → ✅ 30/10 (FCC, definição) · ângulo sugerido: **caso prático**
-- fiscalização do pedido de ressarcimento não passa de 360 dias — ❌ 12/10 (drill) → ✅ 27/10 (FCC, caso prático) → ✅ 27/10 (FCC, comparação) → ✅ 11/11 (FCC, caso prático) · ângulo sugerido: **definição**
-- prazo de apreciação para programas de conformidade: 30 dias, os demais 180 — ⚠️ 29/11 (FCC, exceção) → ✅ 29/11 (FCC, comparação) → ✅ 30/11 (FCC, definição) → ✅ 02/12 (FCC, definição) → ✅ 03/12 (FCC, comparação) → ✅ 05/12 (FCC, caso prático) · ângulo sugerido: **definição**
 
 ### [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] (4)
 - prazo mínimo de propostas: contratação integrada, 60 dias úteis — ❌ 12/10 (legado) · ângulo sugerido: **definição**
@@ -195,38 +197,50 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - deságio fica em redutora do passivo; despesa pela taxa efetiva maior que a nominal — ❌ 19/11 (FCC, definição) → ✅ 19/11 (FCC, comparação) → ✅ 22/11 (FCC, caso prático) · ângulo sugerido: **exceção**
 - custos de transação reduzem o passivo inicial e vão ao resultado pela taxa efetiva — ❌ 19/11 (FCC, caso prático) → ✅ 19/11 (FCC, sequência) → ✅ 19/11 (FCC, comparação) → ✅ 19/11 (FCC, definição) → ❌ 20/11 (FCC, comparação) → ✅ 22/11 (FCC, definição) · ângulo sugerido: **exceção**
 
+### [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]] (4)
+- PL final: lucro e dividendos contam; reservas e capitalização não — ✅ 11/11 (FCC, caso prático) → ❌ 24/11 (FCC, caso prático) → ✅ 26/11 (FCC, definição) · ângulo sugerido: **exceção**
+- capitalização de reservas não altera o saldo final do PL — ✅ 24/11 (FCC, comparação) → ❌ 24/11 (FCC, comparação) → ✅ 26/11 (FCC, definição) · ângulo sugerido: **caso prático**
+- venda de ações em tesouraria soma ao PL o valor recebido, não só o ganho — ❌ 24/11 (FCC, caso prático) → ✅ 24/11 (FCC, definição) → ✅ 26/11 (FCC, caso prático) · ângulo sugerido: **exceção**
+- reserva de lucros não altera o total do PL: só muda de conta — ❌ 11/11 (FCC, definição) → ✅ 15/11 (FCC, comparação) → ✅ 24/11 (FCC, caso prático) → ✅ 26/11 (FCC, exceção) · ângulo sugerido: **sequência**
+
+### [[P2 - CASP#- BP]] (4)
+- tempestividade: pronta em até 6 meses; complexidade não justifica, só lei dilata — ❌ 14/11 (FCC, exceção) → ❌ 14/11 (FCC, caso prático) → ✅ 14/11 (drill, definição) → ✅ 15/11 (FCC, definição) · ângulo sugerido: **comparação**
+- BP no MCASP: quatro quadros (principal, financeiro × permanente, compensação, superávit/déficit financeiro) — ❌ 14/11 (FCC, definição) → ✅ 14/11 (FCC, exceção) → ✅ 15/11 (FCC, exceção) → ✅ 15/11 (FCC, exceção) · ângulo sugerido: **caso prático**
+- superávit financeiro = ativo financeiro − passivo financeiro, com crédito empenhado a liquidar no passivo — ❌ 14/11 (FCC, caso prático) → ✅ 14/11 (FCC, definição) → ❌ 14/11 (FCC, caso prático) → ✅ 14/11 (FCC, comparação) → ✅ 15/11 (FCC, definição) · ângulo sugerido: **exceção**
+- financeiro × permanente: depende ou não de autorização legislativa ou orçamentária — ❌ 14/11 (FCC, caso prático) → ✅ 15/11 (FCC, definição) → ❌ 04/12 (FCC, exceção) → ✅ 04/12 (FCC, comparação) → ❌ 05/12 (FCC, definição) → ✅ 06/12 (FGV, caso prático) · ângulo sugerido: **sequência**
+
 ### [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]] (4)
 - multivalorado: elipse de borda dupla; derivado: pontilhada; chave: sublinhado — ❌ 04/12 (FCC, definição) → ✅ 04/12 (FCC, caso prático) → ✅ 05/12 (FCC, comparação) · ângulo sugerido: **exceção**
 - participação total: linha dupla, dependência de existência; parcial: linha simples — ❌ 04/12 (FCC, definição) → ✅ 04/12 (FCC, caso prático) → ✅ 05/12 (FCC, comparação) · ângulo sugerido: **exceção**
 - composto se divide em simples e tem um valor; multivalorado pode ter vários — ❌ 04/12 (FCC, comparação) → ✅ 04/12 (FCC, caso prático) → ✅ 05/12 (FCC, comparação) · ângulo sugerido: **definição**
 - cardinalidade mínima 0 = participação parcial, opcional; 1 = total, obrigatória — ❌ 04/12 (FCC, definição) → ✅ 05/12 (FCC, comparação) · ângulo sugerido: **caso prático**
 
-### [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] (3)
-- § 4º: imunidade das alíneas b e c só no que é ligado às finalidades essenciais (não a alínea a) — ❌ 12/10 (drill) · ângulo sugerido: **definição**
-- imunidade recíproca e tarifa: § 3º afasta; STF (Tema 1140) mantém se serviço essencial sem lucro nem concorrência — ❌ 12/10 (drill) → ✅ 14/10 (IBAM, caso prático) → ✅ 06/12 (FGV, comparação) · ângulo sugerido: **definição**
-- vedação a isenção heterônoma não impede isenção de ICMS/ISS por tratado internacional — ❌ 14/10 (IBAM, caso prático) → ✅ 14/10 (IBAM, comparação) → ✅ 08/11 (FCC, definição) · ângulo sugerido: **exceção**
+### [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (3)
+- valores do simplificado pagam débitos em ordem cronológica do documento fiscal — ❌ 12/10 (drill) · ângulo sugerido: **definição**
+- prazos curtos (30 e 60 dias) valem para créditos de aquisição de bens e serviços — ❌ 12/10 (drill) → ✅ 30/10 (FCC, definição) · ângulo sugerido: **caso prático**
+- fiscalização do pedido de ressarcimento não passa de 360 dias — ❌ 12/10 (drill) → ✅ 27/10 (FCC, caso prático) → ✅ 27/10 (FCC, comparação) → ✅ 11/11 (FCC, caso prático) · ângulo sugerido: **definição**
 
 ### [[P2 - CASP#Restos a pagar — os dois quadros]] (3)
 - RP não processados inscritos em 31/12 do exercício anterior (item literal tratado como falso) — ❌ 12/10 (drill) · ângulo sugerido: **definição**
 - cancelados reduzem o saldo a pagar nos dois quadros de RP — ❌ 12/10 (drill) · ângulo sugerido: **definição**
 - saldo a pagar dos não processados: inscritos menos pagos e cancelados — ✅ 10/11 (FCC, caso prático) → ❌ 15/11 (FCC, definição) → ❌ 16/11 (FCC, caso prático) → ❌ 17/11 (FCC, caso prático) → ✅ 18/11 (FCC, definição) → ✅ 22/11 (FCC, caso prático) · ângulo sugerido: **exceção**
 
-### [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] (3)
-- termo de início vai no livro fiscal exibido, senão cópia autenticada — ❌ 13/10 (drill, sequência) → ✅ 13/10 (IBAM, comparação) · ângulo sugerido: **definição**
-- requisitar (§4º) é diferente de compartilhar bases, que dispensa requisição — ❌ 13/10 (drill, comparação) → ✅ 13/10 (drill, exceção) → ✅ 13/10 (IBAM, caso prático) · ângulo sugerido: **definição**
-- requisição do §4º convive com o art. 197 e o compartilhamento não exige convênio — ❌ 13/10 (FCC, comparação) · ângulo sugerido: **definição**
-
-### [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] (3)
-- OEA para suspender o IBS exige anuência da RFB e também dos Estados e Municípios (item disse só a RFB) — ❌ 13/10 (drill) · ângulo sugerido: **definição**
-- adquirente de agropecuário in natura com suspensão responde pelo tributo se não exportar em 180 dias — ❌ 13/10 (drill) → ✅ 01/11 (FCC, caso prático) · ângulo sugerido: **definição**
-- exportadora comercial: patrimônio líquido igual ou superior ao maior entre R$ 1 milhão e o valor dos tributos suspensos — ✅ 13/10 (drill) → ❌ 01/11 (FCC, caso prático) → ✅ 01/11 (FCC, comparação) → ✅ 15/11 (FCC, caso prático) · ângulo sugerido: **definição**
-
 ### [[P2 - Tecnologia da Informação#Certificação digital e assinatura eletrônica]] (3)
 - criptografia simétrica: mesma chave, rápida; distribuir a chave é o ponto fraco — ❌ 14/10 (IBAM, definição) · ângulo sugerido: **caso prático**
 - simétrica (uma chave), assimétrica (par de chaves) e híbrida (troca de chave + dados) e seus exemplos — ❌ 14/10 (IBAM, comparação) · ângulo sugerido: **definição**
 - assinatura digital não garante confidencialidade; algoritmo público e segredo na chave — ❌ 14/10 (IBAM, exceção) → ✅ 15/11 (FCC, definição) · ângulo sugerido: **caso prático**
 
-_(+251 heading(s); rode com `--max N`)_
+### [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]] (3)
+- inelegibilidade reflexa: cônjuge e parentes até 2º grau, no território do titular — ❌ 24/10 (FCC, definição) → ✅ 24/10 (FCC, comparação) · ângulo sugerido: **caso prático**
+- divórcio no curso do mandato não afasta a inelegibilidade reflexa (SV 18) — ❌ 24/10 (FCC, caso prático) → ✅ 24/10 (FCC, comparação) · ângulo sugerido: **definição**
+- ressalva: parente que já é titular de mandato e candidato à reeleição não é inelegível — ❌ 24/10 (FCC, exceção) → ✅ 24/10 (FCC, caso prático) · ângulo sugerido: **definição**
+
+### [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] (3)
+- opção em início de atividade: solicitação junto com a inscrição no CNPJ, efeitos da inscrição, 30 dias para regularizar… — ❌ 03/11 (FCC, definição) → ✅ 03/11 (FCC, exceção) · ângulo sugerido: **caso prático**
+- baixa importa responsabilidade solidária, não subsidiária, no período dos fatos geradores — ✅ 28/10 (FCC, definição) → ✅ 28/10 (FCC, caso prático) → ❌ 03/11 (FCC, comparação) → ✅ 03/11 (FCC, caso prático) → ✅ 08/11 (FCC, comparação) · ângulo sugerido: **exceção**
+- silêncio do órgão no prazo de baixa: presume-se a baixa da ME e EPP — ❌ 28/10 (FCC, exceção) → ✅ 28/10 (FCC, sequência) → ❌ 03/11 (FCC, definição) → ✅ 03/11 (FCC, caso prático) → ✅ 08/11 (FCC, comparação) · ângulo sugerido: **definição**
+
+_(+257 heading(s); rode com `--max N`)_
 
 ## 5. Dominados que vencem hoje (manutenção, no máximo 1 item em cada 5)
 
@@ -235,7 +249,6 @@ _(+251 heading(s); rode com `--max N`)_
 - [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]] — falta de vaga não autoriza manter condenado em regime mais gravoso (SV 56) (rodada 1)
 - [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] — garantia de proposta: teto de 1%, não 5% (o 5% é do reinício da disputa) (rodada 1)
 - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] — reserva de contingência: forma de uso e montante na LDO, com base na RCL (rodada 1)
-- [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — outro órgão só recebe sigilo com processo administrativo instaurado (rodada 1)
 - [[P1 - Estatística#Probabilidade da Intersecção]] — interseção encadeada: multiplicar cada condicional na ordem (rodada 1)
 - [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] — novo prazo decadencial após anulação vale só para vício formal, não material (rodada 1)
 - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]] — capacidade contributiva vale também para impostos reais, segundo o STF (rodada 1)
@@ -255,31 +268,32 @@ _(+251 heading(s); rode com `--max N`)_
 - [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]] — mandato classista: sem remoção ou redistribuição de ofício; tempo conta, exceto promoção por merecimento (rodada 1)
 - [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]] — ouvidoria na Assessoria, com 3 representantes da sociedade civil (rodada 1)
 - [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] — decadência de fato de 2018 sem pagamento completa-se em 31/12/2023, último dia do 5º ano (rodada 1)
+- [[P1 - Contabilidade Geral#DMPL]] — reserva de lucros não altera o total do PL; reserva de capital altera (rodada 1)
 
 ## 6. Reincidentes do caderno sem nenhum treino na /aula
 
+- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q50]] — 18 erros, o último em 04/12
+- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q24]] — 14 erros, o último em 11/11
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q48]] — 10 erros, o último em 11/11
 - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]] — 9 erros, o último em 26/11
 - [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]] — 9 erros, o último em 03/11
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]] — 6 erros, o último em 03/12
 - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]] — 6 erros, o último em 03/12
+- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]] — 6 erros, o último em 18/11
+- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]] — 6 erros, o último em 18/11
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]] — 6 erros, o último em 10/11
 - [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]] — 6 erros, o último em 21/10
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]] — 5 erros, o último em 01/12
 - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]] — 5 erros, o último em 01/12
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]] — 5 erros, o último em 01/12
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q40]] — 5 erros, o último em 26/11
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q10]] — 5 erros, o último em 23/11
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q11]] — 5 erros, o último em 23/11
+- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q70]] — 5 erros, o último em 17/11
+- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q44]] — 5 erros, o último em 28/10
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q44]] — 4 erros, o último em 04/12
 - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q58]] — 4 erros, o último em 03/12
+- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q56]] — 4 erros, o último em 02/12
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q5]] — 4 erros, o último em 23/11
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q4]] — 4 erros, o último em 08/11
 - [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]] — 4 erros, o último em 03/11
-- [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q55]] — 4 erros, o último em 01/11
-- [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]] — 4 erros, o último em 25/10
-- [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]] — 4 erros, o último em 13/10
-- [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]] — 4 erros, o último em 13/10
-- [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q27]] — 3 erros, o último em 20/11
-- [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]] — 3 erros, o último em 13/11
-- [[P2 - Fluência de Dados BD#NoSQL]] — 3 erros, o último em 03/11
-- [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q56]] — 3 erros, o último em 01/11
-- [[P1 - Contabilidade Geral#Dividendos]] — 3 erros, o último em 26/10
-- [[P1 - Direito Civil#- Fatos e Negócios Jurídicos;]] — 3 erros, o último em 25/10
-- [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]] — 3 erros, o último em 24/10
-- [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q3]] — 3 erros, o último em 14/10
-- [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q66]] — 2 erros, o último em 29/11
-- [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q3]] — 2 erros, o último em 27/11
-- [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q5]] — 2 erros, o último em 27/11
-- [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q10]] — 2 erros, o último em 27/11
-- [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q28]] — 2 erros, o último em 19/11
-- [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q30]] — 2 erros, o último em 18/11

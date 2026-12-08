@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "R4"
 situacao: ainda errando
-volta_em: 2026-12-08
+volta_em: 2026-12-09
 erros_heading: 7
 ---
 # no arquivo tradicional a estrutura fica embutida no programa; controle de concorrência é do SGBD

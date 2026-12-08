@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P4"
-situacao: ainda errando
-volta_em: 2026-12-08
+situacao: acertou depois
+volta_em: 2026-12-10
 erros_heading: 2
 ---
 # cartão internacional: imunidade olha o contribuinte de direito (a emissora)

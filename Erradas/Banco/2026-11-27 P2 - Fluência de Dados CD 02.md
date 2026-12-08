@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "avançado"
 lote: "P8"
 situacao: ainda errando
-volta_em: 2026-12-08
+volta_em: 2026-12-09
 erros_heading: 7
 ---
 # Campo novo sem alterar programas = independência de dados

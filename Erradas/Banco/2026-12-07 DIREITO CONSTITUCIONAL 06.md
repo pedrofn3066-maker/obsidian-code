@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-08
+situacao: acertou depois
+volta_em: 2026-12-12
 erros_heading: 5
 ---
 # sequestro: a requerimento do credor, pelo Presidente do Tribunal, só em 2 hipóteses

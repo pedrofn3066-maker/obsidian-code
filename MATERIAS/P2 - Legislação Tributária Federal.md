@@ -6488,7 +6488,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - Ficha RFB/FGV (`fichado`): [[07 - IOF (Decreto 6.306-2007)]]
 
 ### IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [x] status [dom:: 0] [peso:: 2] ✅ 2026-12-08
 
 - **Perfil (PDF 14, p. 3):** imposto da União, <mark>eminentemente extrafiscal</mark>, usado como instrumento de **política monetária**. Além das quatro operações do art. 153, V, incide sobre o **ouro** definido em lei como ativo financeiro ou instrumento cambial (CF, art. 153, § 5º).
 - **Princípios (p. 5):**
