@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Economia e Finanças Públicas
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Economia-Financas-Publicas/13. Contas nacionais- agregados macr.pdf
   - inbox/RFB/Economia-Financas-Publicas/14. Setor externo- exportações e imp.pdf
@@ -12,12 +12,12 @@ fontes:
   - inbox/RFB/Economia-Financas-Publicas/md/13. Contas nacionais- agregados macr.md
   - inbox/RFB/Economia-Financas-Publicas/md/14. Setor externo- exportações e imp.md
   - inbox/RFB/Economia-Financas-Publicas/md/15. Setor externo- taxas e regimes c.md
-atualizado: 2026-12-05
+atualizado: 2026-12-08
 ---
 
 # 09 - Contas Nacionais, Balanço de Pagamentos e Câmbio
 
-Ficha temática voltada à calibragem FGV sem duplicar os Blocos A e D de [[P1 - Macro Economia]]. Status das fontes mantido como `nao-lido` até leitura integral.
+Fichada em **08/12/2026** (na nuvem). Conferi o sumário dos PDFs 13 a 15 contra a [[P1 - Macro Economia]]: a teoria (agregados, identidades, BPM5 × BPM6, câmbio nominal e real, PPC, Marshall-Lerner, Curva J e regimes) já estava nos Blocos A e D, de edição anterior. Não havia lacuna de teoria; o trabalho foram as questões FGV.
 
 ## Pontes no cofre
 
@@ -41,6 +41,16 @@ Ficha temática voltada à calibragem FGV sem duplicar os Blocos A e D de [[P1 -
 
 - Balanço de pagamentos apareceu inclusive em Comércio Internacional na AFRFB 2023; atenção a identidades macroeconômicas, depreciação real e Curva J.
 
-## Pendências de leitura
+## Questões
 
-- Leitura integral dos PDFs 13 (125 p.), 14 (124 p.) e 15 (75 p.) antes de alterar o status para `fichado`.
+- **64 questões FGV** (2011 a 2026), em callouts `Cobrado em prova — FGV`:
+  - PDF 13 (31): 16 em Conceitos e Identidades, 14 em Medidas do produto e 1 no Deflator.
+  - PDF 14 (20) no `## - Balanço de Pagamentos;`, agrupadas em estrutura, estática das transações correntes e poupança externa/reservas.
+  - PDF 15 (13) no `## - Regimes Cambiais;`, em regimes e desvalorização/câmbio real.
+  - RFB 2023 Q36 (identidades) já estava como "Prova anterior": entrou só como remissão. A questão de BP marcada "RFB 2023, gab. E" no PDF 14 é a Q49 de Específicos, **anulada** no gabarito definitivo; o callout avisa.
+- Cebraspe, ESAF, FCC e outras bancas: não distribuídas.
+
+## Pendências
+
+- Nenhum literal: doutrina econômica (BPM6 é manual do FMI, não norma).
+- A tabela de distribuição contava 89 questões; a contagem real é 64 (o número de Contas Nacionais incluía questões de outra banca).

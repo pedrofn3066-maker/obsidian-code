@@ -206,6 +206,29 @@ Portanto <mark>I = Sp + Sg + Sext</mark>. Governo que gasta mais do que arrecada
 
 Pela destinação (p. 46): Renda = C + S + T + RLEE − TUR; nesse caso temos a RDB. Se desconsiderarmos as TURs, teremos a RNB, ambas a preços de mercado.
 
+> [!example]- Cobrado em prova — FGV (PDF 13, edição atual)
+> **Fluxo circular, estoque e fluxo**
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. B):** as empresas demandam fatores no mercado de fatores; salário é **fluxo** monetário, capital é **estoque** (p. 70).
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. B):** fluxo monetário = empresas pagam salários, lucros e aluguéis pelos fatores; fluxo real = empresas vendem bens e serviços às famílias (p. 74).
+> - **FGV 2024 · TJ-MT · Analista Judiciário (gab. D):** variável-fluxo só tem sentido num intervalo de tempo (p. 75).
+> - **FGV 2024 · Pref. SJC · Analista (gab. E, exceção):** a errada diz que "famílias, governo e empresas depositam poupanças no mercado financeiro" como parte do fluxo circular simples (p. 76).
+> - **FGV 2024 · ALETO · Analista Legislativo (gab. E):** mais demanda das famílias aumenta o fluxo de produto das empresas ao mercado de bens **e** o fluxo monetário de salários às famílias pelo mercado de fatores (p. 78).
+> - **FGV 2023 · ALEMA · Técnico (gab. A):** preencher o diagrama: 1 = mercado de fatores de produção; 2 = empresas; 3 = terra, trabalho e capital (p. 81).
+>
+> **Ótica da despesa, oferta e demanda global**
+> - **FGV 2025 · SEFAZ-PR · Auditor Fiscal (gab. E, I, II e III):** consumo das famílias é o componente mais estável; máquinas e fábricas são investimento; as três afirmativas sobre o PIB pela demanda estão certas (p. 72).
+> - **FGV 2022 · SEMSA Manaus · Especialista (gab. A):** PIB pela demanda = C + G + I + (X − M) (p. 96).
+> - **FGV 2022 · PC-AM · Perito (gab. A):** demanda global = C + I + G + X (p. 88).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. B, V-V-F):** oferta global = Y + M = C + I + G + X (p. 89).
+> - **FGV 2017 · Pref. Salvador · Técnico (gab. C, V-F-F):** I certa (PIBpm = PIBcf + indiretos − subsídios); II errada (PIBpm = PNBpm **+** RLEE, não "deduzida"); III errada (oferta global = oferta interna + importações, sem deduzir exportações) (p. 101).
+>
+> **Cálculos com identidades**
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. C):** renda líquida do governo = 100 + 50 − 20 − 10 = 120; renda total 340 (p. 83).
+> - **FGV 2021 · TJ-RO · Analista Judiciário (gab. D):** I = 500 + 100 + 20 + 10 = 630; a merenda escolar é consumo do governo (G), não investimento (p. 97).
+> - **FGV 2021 · TJ-RO · Analista Judiciário (gab. C):** poupança privada 500 e investimento 500 (p. 98).
+> - **FGV 2018 · ALE-RO · Analista Legislativo (gab. A):** Y = 500 e saldo da balança comercial = 150 (p. 100).
+> - **FGV 2023 · RFB · Auditor Fiscal (gab. E):** é a Q36 da prova RFB; ver o callout *Prova anterior* deste heading (p. 84).
+
 > [!info]- Ponte
 > [[ERRO MACRO]] — errou (CEBRASPE) o PIB a custo de fatores; a Renda Nacional é a mesma conta levada ao grau mais "depurado" (PNLcf). A cadeia PIBpm → PNLcf está em [[#Medidas do produto (PIB, PNB, PIL e PNLcf)]].
 
@@ -325,6 +348,21 @@ Componentes de cada medida (tabela da p. 47):
 >
 > **O erro clássico.** Colocar salários, lucros e juros na ótica da despesa (FCC/MANAUSPREV 2021, alternativa e: errada, p. 116) ou chamar de "ótica da produção" a soma dos bens finais (é despesa).
 
+> [!example]- Cobrado em prova — FGV (PDF 13, edição atual)
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. C, I, II e IV):** III errada: RLEE positiva faz o PNB **menor** que o PIB (p. 71).
+> - **FGV 2025 · SEAD-SE · EPPGG (gab. B):** para ir do PIBpm à renda nacional entram depreciação, impostos indiretos, subsídios e RLEE (p. 73).
+> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. C):** PNLpm = PIBpm − RLEE − depreciação (p. 77).
+> - **FGV 2024 · ALESC · Analista Legislativo (gab. E, incorreta):** "PIL a custo de fatores = juros + lucros + aluguéis + salários" está errada; pelo comentário, essa soma é o **PIBcf** (p. 80).
+> - **FGV 2024 · MACAEPREV · Analista (gab. E, I, II e III):** PIB é geográfico, independe da nacionalidade dos fatores; pm × cf difere pelos impostos indiretos líquidos; as três certas (p. 80).
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. E):** o PIBpm **não** sai da soma da remuneração dos fatores (trabalho, capital de empréstimo, bens de capital): essa soma é o PIBcf, sem os impostos indiretos líquidos (p. 82).
+> - **FGV 2023 · ALEMA · Técnico (gab. B):** PNBcf = PIBpm − impostos indiretos − RLEE + subsídios (p. 87).
+> - **FGV 2022 · SEFAZ-AM · Controlador de Arrecadação (gab. B)** e **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. D):** PIBcf − PIBpm = subsídios líquidos de impostos indiretos (p. 88 e 92).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. B):** cálculo dos agregados: 50, 50 e 80 (p. 91).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. C):** pela ótica da renda entram EOB, variação de estoques e (−) subsídios na montagem pedida (p. 93).
+> - **FGV 2022 · PC-AM · Perito (gab. B):** PIBpm = PNLpm + depreciação + RLEE (p. 95).
+> - **FGV 2018 · ALE-RO · Analista Legislativo (gab. C):** PNB > PIB quando a renda líquida recebida do exterior é positiva (p. 99).
+> - **FGV 2017 · SEFIN-RO · Auditor Fiscal (gab. C):** PNB = PIB − renda líquida enviada ao exterior (p. 101).
+
 > [!info]- Ponte
 > [[#Conceitos e Identidades Macroeconômicos]] — P ≡ Y ≡ D e S = I. [[ERRO MACRO]] — soma dos fatores = PIB a custo de fatores.
 
@@ -385,6 +423,9 @@ O nominal cresce todos os anos por causa dos preços; o real só cresce em 2020.
 | Negativo (deflacionário) | PIB efetivo < PIB potencial | produz abaixo da capacidade; pressão de queda nos preços |
 
 O PIB potencial tende a crescer com avanços tecnológicos; o efetivo flutua com mais frequência.
+
+> [!example]- Cobrado em prova — FGV (PDF 13, edição atual)
+> - **FGV 2011 · SEFAZ-RJ · Analista de Controle Interno (gab. C):** PIB real = nominal ÷ deflator: 3 ÷ 1,2 = 2,5 trilhões (p. 102).
 
 > [!info]- Ponte
 > [[#- Inflação;]] e [[#- Oferta e Demanda Agregada.]] — headings ainda vazios, onde o hiato e a pressão sobre preços se desenvolvem. As provas FCC acima (SEFAZ-CE Q35 e SEFAZ-GO Q64) cobraram o deflator.
@@ -528,6 +569,32 @@ CEBRASPE/SEPLAN-RR: "aumento da poupança externa decorre de política agressiva
 > **Passo a passo (exemplo do PDF, p. 45).** Transações correntes −41.540, conta capital 440, erros e omissões −1.322, conta financeira sem reservas (CF*) −45.350: −41.540 + 440 − 1.322 − (−45.350) = +2.928, que é a variação dos ativos de reserva. Superávit do BP de 2.928, isto é, aumento de reservas.
 >
 > **O erro clássico.** Concluir que entrada de investimento sobe as reservas (só o saldo total as altera) ou confundir poupança externa com reservas internacionais.
+
+> [!example]- Cobrado em prova — FGV (PDF 14, edição atual)
+> **Estrutura e classificação (BPM6)**
+> - **FGV 2024 · Pref. SJC · Analista (gab. E, incorreta):** rendas de investimento direto não vão na conta capital; são **renda primária** (p. 84).
+> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. B, incorreta):** aquisição de marcas e patentes é conta **capital**, não financeira; o uso delas é serviço (p. 85).
+> - **FGV 2023 · Câmara dos Deputados · Analista Legislativo (gab. B):** investimento direto, em carteira, derivativos e outros investimentos = **conta financeira** (p. 87).
+> - **FGV 2022 · TCE-TO · Auditor (gab. A):** merchanting (comprar de não residente e revender a outro, sem o bem passar pelo país) vai na **balança comercial** (p. 94).
+> - **FGV 2018 · ALE-RO · Analista Legislativo (gab. C, incorreta):** royalties e aluguéis alteram **serviços**, não a renda (p. 95).
+> - **FGV 2014 · TJ-BA · Analista Judiciário (gab. C, F-V-F):** turistas não geram superávit **comercial** (é serviço); empréstimo do FMI melhora a conta financeira; IED é conta financeira, não capital (p. 97).
+> - **FGV 2023 · RFB · Auditor Fiscal (gab. E no PDF):** BP = registro das operações com outros países, transações correntes + movimento de capitais. ⚠️ É a Q49 da prova RFB (Específicos), **anulada** no gabarito definitivo; ver [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q49]] (p. 90).
+>
+> **Estática comparativa das transações correntes**
+> - **FGV 2023 · Pref. BH · Analista (gab. D):** melhora em serviços financeiros melhora o saldo em transações correntes (p. 86).
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. E, BPM5):** piora das transferências unilaterais correntes deteriora o saldo em TC (p. 87).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. E):** gasto de turistas estrangeiros melhora a conta de serviços (p. 91).
+> - **FGV 2016 · TJ-RO · Analista (gab. A, adaptada BPM6):** mais quantum exportado e mais prêmios de seguro recebidos elevam a balança comercial e a conta de serviços (p. 96).
+> - **FGV 2016 · IBGE · Tecnologista (gab. D):** aumento da receita de seguros eleva o saldo de serviços (p. 97).
+> - **FGV 2018 · DPE-RJ · Técnico Superior (gab. D)** e **FGV 2017 · IBGE · Analista Censitário (gab. D):** superávit comercial = exportações FOB > importações FOB (p. 94–95).
+>
+> **Poupança externa e reservas**
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. E):** poupança externa positiva quando há **déficit** em transações correntes (p. 85).
+> - **FGV 2023 · SEFAZ-MT · Fiscal de Tributos (gab. D, exceção):** déficit em TC **não** indica necessidade de aumentar o controle do país sobre empreendimentos no exterior (p. 88).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. A):** déficit no BP = queda de reservas (p. 90).
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. C, BPM5):** TC = −50 e Ka = +40 → reservas caem 10 (p. 81).
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. A, BPM6):** TC = −85, KC = +15, CF exceto reservas = 30 − 120 = −90 → ativos de reserva +20 (p. 82–84).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. B, metodologia antiga com rendas dentro de serviços):** balança comercial 50, serviços −30 (lucros −30, fretes −10, seguros +10) e BP 30 (p. 92).
 
 > [!info]- Ponte
 > [[#Conceitos e Identidades Macroeconômicos]] — a poupança externa é a mesma de I = Sp + Sg + Sext. [[ERRO MACRO]] — reservas internacionais × base monetária.
@@ -1507,6 +1574,23 @@ A desvalorização eleva a inflação por dois canais: encarece insumos e capita
 > **Passo a passo (quadro da p. 22 e p. 7).** (1) Juros internos caem; pelo quadro, menos capital entra e a taxa de câmbio sobe (desvalorização). (2) A taxa maior desvaloriza a moeda e, segundo o PDF, aumenta as exportações (p. 7); pelo quadro, a taxa valorizada é a que estimula importações, logo a desvalorizada reduz as importações. (3) Exportações sobem e importações caem: X − M aumenta.
 >
 > **O erro clássico.** Acertar a depreciação e errar o efeito dela sobre a balança comercial: foi o erro de 28/10 (#279663), que marcou "depreciação e redução da balança". A balança anda no mesmo sentido do câmbio.
+
+> [!example]- Cobrado em prova — FGV (PDF 15, edição atual)
+> **Regimes**
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. B, 1–3–2):** flutuante = BP sempre em equilíbrio; administrado = combate ataques especulativos; fixo = previsibilidade (p. 45).
+> - **FGV 2024 · SES-MT · Profissional Técnico (gab. C, F-V-F):** câmbio fixo não é dado pelo mercado; flutuação suja = intervenções ocasionais; câmbio nominal não é o preço de duas moedas numa terceira (p. 47).
+> - **FGV 2024 · MACAEPREV · Analista (gab. C):** flutuante com intervenção eventual do BC = flutuação suja (p. 48).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. E):** no câmbio fixo o BC compra e vende divisas para manter a taxa (p. 51).
+> - **FGV 2022 · TCE-TO · Auditor (gab. A):** intervenção esterilizada (p. 53).
+> - **FGV 2023 · Pref. RJ · Analista (gab. C):** bandas: BC define piso e teto e intervém quando o câmbio atinge os limites (p. 50).
+> - **FGV 2018 · ALE-RO · Analista Legislativo (gab. D)** e **FGV 2014 · COMPESA · Analista (gab. C):** bandas = flutuante dentro dos limites, fixo nos limites (p. 54–55).
+>
+> **Desvalorização e câmbio real**
+> - **FGV 2023 · Câmara dos Deputados · Analista Legislativo (gab. D):** real desvalorizado aumenta a competitividade das exportações agrícolas (p. 49).
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. C):** competitividade sobe se a desvalorização nominal superar o diferencial de inflação doméstica sobre a americana (p. 49).
+> - **FGV 2015 · TCM-SP · Agente de Fiscalização (gab. D):** desvalorização real com deflação no Brasil e inflação nos EUA (p. 55).
+> - **FGV 2022 · SEMSA Manaus · Especialista (gab. B):** 15.000 × 5 = 75.000; o carro fica 25% mais barato nos EUA (p. 52).
+> - **FGV 2018 · BANESTES · Analista (gab. C):** câmbio real = 4 × 1,10 ÷ 1,05 ≈ 4,20 (p. 54).
 
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: a conta corrente e a conta financeira que a taxa de câmbio e os juros movem; o erro de 28/10 sobre juros, câmbio e balança está em [[ERRO MACRO#28/10]].
