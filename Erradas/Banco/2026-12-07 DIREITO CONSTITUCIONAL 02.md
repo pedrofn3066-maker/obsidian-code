@@ -15,7 +15,7 @@ nota: "P1 - Direito Constitucional"
 secao: "Jurisprudência: remédios constitucionais"
 conceito: "pedido de reconsideração administrativa não interrompe o prazo do MS (Súmula STF 430)"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando

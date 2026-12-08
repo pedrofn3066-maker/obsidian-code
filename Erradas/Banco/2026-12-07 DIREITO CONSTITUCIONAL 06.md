@@ -15,7 +15,7 @@ nota: "P1 - Direito Constitucional"
 secao: "Dos Precatórios (art. 100 da CF/1988)"
 conceito: "sequestro: a pedido do credor, pelo Presidente do Tribunal, só por preterição ou falta de verba"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando

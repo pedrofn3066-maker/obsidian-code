@@ -15,7 +15,7 @@ nota: "P1 - Direito Constitucional"
 secao: "Controle Concentrado — ADI e ADC (art. 102, I, \"a\", e art. 103 da CF/1988)"
 conceito: "Procurador-Geral de Justiça não é legitimado para ADI no STF"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "P2"
 situacao: ainda errando

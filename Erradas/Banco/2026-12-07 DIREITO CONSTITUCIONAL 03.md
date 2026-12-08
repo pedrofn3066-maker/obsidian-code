@@ -15,7 +15,7 @@ nota: "P1 - Direito Constitucional"
 secao: "Controle Concentrado — ADI e ADC (art. 102, I, \"a\", e art. 103 da CF/1988)"
 conceito: "ADI alcança lei federal ou estadual; ADC só lei federal"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
