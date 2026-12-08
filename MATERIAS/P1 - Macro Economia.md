@@ -1454,6 +1454,54 @@ Instrumentos do arcabouço institucional (p. 52):
 | PRS 8/2025 | propõe limite para a DBGG, com base no art. 52 da CF (80% do PIB, excluídas as compromissadas) | em tramitação no Senado |
 | Reforma da Previdência (EC 103/2019) | endureceu aposentadoria e pensões | em vigor, com efeitos que se diluem |
 
+> [!example]- Cobrado em prova — 35 questões FGV do PDF 22 (2017–2026), inclusive a RFB 2023
+> *Fonte: cap. 22 do Estratégia RFB (Celso Natale), 22.16 "Questões - FGV", p. 82–120. As de regra fiscal, Regra de Ouro e CAPAG estão em [[P2 - Finanças Públicas#Regras fiscais e regime fiscal sustentável]] e [[P2 - Finanças Públicas#Classificações da dívida e limites legais do endividamento]].*
+>
+> **Conceitos de resultado (primário, operacional, nominal)**
+> - **FGV 2023 · RFB · Auditor-Fiscal (gab. C, a incorreta):** "NFSP nominal = Variação de B − Emissão Monetária" está errada: é **+** emissão. As outras: nominal = G − T + iB; operacional = G − T + rB; primário = G − T + iB − [(1+r)(1+π) − 1]B, que pela equação de Fisher vira G − T (p. 100–101). [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q37]]
+> - **FGV 2024 · ALESC (gab. E, a incorreta):** "operacional = déficit real − imposto inflacionário" não existe: o operacional **já é** o déficit real; operacional = nominal − πB (p. 91–92).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. A):** NFSP operacional = NFSP nominal − πB (p. 104–105).
+> - **FGV 2024 · ALEP (gab. D):** operacional = nominal − atualização monetária **e cambial** da DLSP (p. 95).
+> - **FGV 2023 · CGE-SC (gab. A):** o nominal engloba qualquer demanda de recursos, inclusive despesas financeiras. Distratores: primário "só financeiras"; operacional "mede o esforço fiscal" (é o primário); operacional com correção cambial (exclui as duas correções); "acima da linha" pelo financiamento (é abaixo) (p. 103–104).
+> - **FGV 2024 · Pref. Vitória (gab. E):** nominal = todas as receitas e despesas, com juros nominais e receitas financeiras. ⚠️ Primário **não** é receita corrente − despesa corrente: é não financeira − não financeira (p. 95–96).
+> - **FGV 2025 · SEFAZ-PR · Auditor Fiscal (gab. A):** medir o endividamento antes dos juros = resultado primário (p. 86–87).
+> - **FGV 2023 · ALEMA (gab. E):** primário = NFSP operacional − juros reais (p. 102–103).
+> - **FGV 2022 · SEMSA Manaus (gab. B):** operacional = gastos não financeiros + juros reais − arrecadação não financeira (p. 109).
+> - **FGV 2022 · PC-AM (gab. E):** o déficit primário só sobe com mais despesa não financeira ou menos receita não financeira; Selic e inflação não o afetam (p. 107).
+> - **FGV 2018 · ALERO (gab. D, a exceção):** o primário **não** engloba todas as demandas de recursos (isso é o nominal); ele é o esforço fiscal, independe do estoque da dívida (p. 115–116).
+> - **FGV 2021 · TJ-RO (gab. B):** primário acima da linha = déficit público (nominal) − juros nominais; "déficit público" sem adjetivo é o nominal (p. 112–113).
+> - **FGV 2021 · TJ-RO (gab. B):** NFSP operacional sobe com financeiras constantes → subiu o primário. Trocar dívida em mãos privadas por base monetária não muda a DLSP nem a NFSP (p. 113–114).
+> - **FGV 2023 · Pref. RJ (gab. D):** juro real maior eleva o déficit **nominal**; juros não mexem no primário; transferência maior **reduz** a CTL; desvalorização não reduz o operacional (p. 102).
+> - **FGV 2024 · Pref. SJC (gab. A):** NFSP primária = gastos − arrecadação. ⚠️ O PDF observa que a (E) (nominal − juros nominais) também descreve o primário; a banca deu A (p. 87–88).
+>
+> **NFSP, DLSP e ajustes patrimoniais (abaixo da linha)**
+> - **FGV 2024 · CGE-PB (gab. E):** variação da DLSP + privatizações − outros ajustes patrimoniais = NFSP (p. 88).
+> - **FGV 2023 · DPE-RS (gab. A):** NFSP nominal = variação da DLSP + privatizações, excluídos os outros ajustes; dívida bruta foge da metodologia do BC (p. 100).
+> - **FGV 2017 · Pref. Salvador (gab. B):** NFSP nominal = variação da DFL (p. 118).
+> - **FGV 2024 · ALESC (gab. A):** desvalorização com dívida em moeda estrangeira **aumenta** a DLSP mesmo com NFSP nula e sem privatização (ΔDLSP = NFSP − privatizações + outros ajustes) (p. 92–93).
+> - **FGV 2023 · Pref. RJ (gab. A):** dívida líquida e bruta = análise fiscal de **estoque** (déficit é fluxo) (p. 104).
+>
+> **Poupança pública e déficit (DP = Ipub − Spub)**
+> - **FGV 2024 · CM-SP (gab. C):** com receita tributária nula não há superávit possível. Déficit convive com poupança pública positiva (p. 88–89).
+> - **FGV 2022 · Senado Federal · Consultor Legislativo (gab. E):** não há déficit se a poupança pública supera o investimento público (p. 110–111).
+> - **FGV 2019 · DPE-RJ (gab. C):** "déficit implica poupança negativa" é impreciso: a poupança pode ser positiva e insuficiente para o investimento (p. 115).
+> - **FGV 2018 · ALERO (gab. E):** poupança do governo negativa ⇔ NFSP > investimento do governo (p. 116–118).
+> - **FGV 2018 · DPE-RJ (gab. A):** havendo déficit público, há excesso de poupança privada (DP = Spriv − Ipriv + Sext) (p. 114–115).
+>
+> **Dinâmica da dívida/PIB: Δb = b·(r − y) − z**
+> - **FGV 2024 · CM-SP (gab. C):** b = 70%, i = 12%, π = 5% (r = 7%), y = 2%, z = 0 → Δb = 0,7 × 5% = 3,5 p.p. → **73,5%** (p. 90–91).
+> - **FGV 2024 · ALESC (gab. B):** b = 80%, z = 0, y = 2%; r = 6% em 2025 (→ 83,2%) e 2% em 2026 (Δb = 0) → **83,2%** (p. 93–94).
+> - **FGV 2022 · TCE-TO (gab. B):** z = 1%, b = 85%, i = 12%, π = 10% (r = 2%), y = 2% → cai 1 p.p. ao ano → **83%** em dois anos (p. 108–109).
+> - **FGV 2024 · Pref. Vitória (gab. C, a incorreta):** quanto **menor** r − y, **menor** (não maior) a variação da dívida/PIB (p. 96–97).
+> - **FGV 2025 · SEFAZ-PR · Auditor Fiscal (gab. C):** com r > g real, a sustentabilidade exige superávits primários contínuos; comparar juros nominais com PIB nominal é o mesmo que comparar os reais (p. 85–86).
+> - **FGV 2025 · CAGE-RS · Auditor do Estado (gab. B):** dívida/PIB é o indicador mais relevante de sustentabilidade. ⚠️ Déficit financiado com título também pode pressionar a inflação (dominância fiscal), não só o monetizado (p. 84–85).
+> - **FGV 2024 · TJ-MT (gab. E):** déficit = gastar mais do que arrecada, o que pode aumentar a dívida (p. 97–98).
+>
+> **Inflação, senhoriagem e déficits gêmeos**
+> - **FGV 2024 · ALESC (gab. D, F–V–F):** senhoriagem **não** é por definição o imposto inflacionário; pode ser definida como a variação nominal da base monetária; inflação muito alta **reduz** a receita de senhoriagem (cai a demanda por moeda) (p. 98–99).
+> - **FGV 2024 · CGE-PB (anulada):** inflação reduzindo o valor real do gasto comprometido no orçamento é o efeito Patinkin, também chamado efeito Bacha; com as duas opções, a questão foi anulada (p. 99–100).
+> - **FGV 2022 · TCE-ES · Conselheiro Substituto (gab. B):** déficits gêmeos: déficit público → menos poupança nacional → NX = S − I cai → déficit em transações correntes, com apreciação do câmbio real (p. 111–112).
+
 > [!info]- Ponte
 > - [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]]: a identidade I = Sp + Sg + Sext e a poupança externa como M − X + RLEE − TUR já estão lá (linhas 156 a 161). Errou em 28/10 o sinal da poupança externa (#435911): [[ERRO MACRO#28/10]].
 > - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: a lupa "acima e abaixo da linha" desse heading trata a "linha" do BP (saldo em transações correntes), que não é a do resultado fiscal.
