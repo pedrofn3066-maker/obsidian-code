@@ -671,6 +671,10 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 - [ ] status [dom:: 2] [peso:: 2]
 ### - Descentralização e democracia; Participação, atores sociais e controle social; Gestão local, cidadania e equidade social.
 - [ ] status [dom:: 2] [peso:: 2]
+
+> [!info]- Ponte
+> Participação e controle social: [[#Processos participativos: conceito e níveis de participação]], [[#Conselhos de gestão: conceito e natureza]], [[#Orçamento participativo]], [[#Conferências de políticas públicas]] e [[#Audiências públicas]]. Estado-rede e subsidiariedade (RFB 2023, Q47) ainda sem fonte no cofre.
+
 ### - Corrupção e políticas públicas: fatores que influenciam a incidência de corrupção e fatores que promovem a qualidade das políticas públicas. 
 - [ ] status [dom:: 2] [peso:: 2]
 # - Bloco C:
@@ -678,6 +682,133 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 - [ ] status [dom:: 2] [peso:: 2]
 ## - Processos participativos de gestão pública: conselhos de gestão, orçamento participativo, parceria entre governo e sociedade;
 - [ ] status [dom:: 2] [peso:: 2]
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/9. Processos Participativos de Gestã.pdf` (doutrina e normas citadas lá: Pateman, Paludo, Gohn, Carneiro, Tatagiba, Covas, Dagnino, Pires, Vasconcelos, Siqueira, LRF arts. 48 e 67, CF arts. 29 e 58, Estatuto da Cidade). Redação própria; a página do PDF vai em cada ###.
+
+### Processos participativos: conceito e níveis de participação
+- [ ] status [dom:: 0] [peso:: 2]
+
+Com a **redemocratização** (a partir de 1985), a relação entre Estado e sociedade deixa de ser vertical e passa a ser mais **horizontal**, com diálogo e negociação (PDF p. 4).
+
+**Processos participativos** (p. 5): **parcerias entre governo e sociedade** para ampliar a participação nas discussões, decisões e fiscalização, de modo que a democracia se exerça durante toda a gestão, e não só nas eleições.
+
+| Democracia representativa | Democracia participativa (direta) |
+| --- | --- |
+| participação pelo voto em representantes | participação direta na gestão e nas decisões |
+
+A participação e o controle social podem ocorrer tanto no **planejamento** quanto na **execução** das ações de governo (p. 5).
+
+**Pateman, 3 níveis de participação** (p. 5):
+- **Pseudoparticipação**: o indivíduo é só consultado e endossa o que o líder já decidiu.
+- **Participação parcial**: muitos influenciam, mas a decisão final é de **uma das partes**.
+- **Participação plena**: cada membro tem **igual poder** sobre o resultado final.
+
+**Princípios** (p. 5): cooperação, parceria, controle, inclusão, pluralismo e justiça social. Para Paludo, participação insuficiente debilita a democracia (p. 5–6).
+
+> [!tip]- Lupa: processos participativos × gestão participativa
+> **A ideia:** os nomes parecem iguais, mas os participantes são diferentes.
+> **Passo a passo** (PDF p. 6): os **processos participativos** são parcerias entre **governo e sociedade**. A **gestão participativa** do Programa da Qualidade e Participação (criado em 1995 pelo PDRAE e instituído em 1996) envolvia os **funcionários do nível operacional** na definição dos processos de trabalho, dentro da filosofia do erro zero.
+> **Erro clássico:** dizer que a gestão participativa do Programa da Qualidade era a participação do cidadão na gestão.
+
+### Conselhos de gestão: conceito e natureza
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Conselhos de gestão** (conselhos gestores de políticas públicas, PDF p. 8): canais institucionais, **plurais, autônomos**, formados por representantes da **sociedade civil e do poder público**, que propõem diretrizes, fiscalizam, controlam e deliberam sobre políticas públicas. São órgãos vinculados à estrutura do **Poder Executivo**, que garante a permanência deles.
+
+- **Gohn**: instrumentos de expressão, representação e participação; integram-se por lei aos órgãos do Executivo (p. 8).
+- Os conselhos **não pertencem** nem à sociedade nem ao Estado: os dois lados são **corresponsáveis** pelas decisões (p. 8).
+- **Carneiro**: estruturas jurídico-constitucionais **permanentes**, com representação **paritária** e amplos poderes de controle; instrumentos de **accountability societal** de institucionalidade híbrida (p. 8).
+- **Tatagiba**: uma das principais experiências de democracia participativa no Brasil, presente na maioria dos municípios (p. 9).
+
+Atuam nas **três esferas** e em várias áreas: saúde, educação, assistência social, meio ambiente, moradia (p. 9).
+
+**Natureza** (p. 10):
+
+| Conselho | O cidadão |
+| --- | --- |
+| Consultivo | é consultado sobre a execução das políticas |
+| Deliberativo | toma parte nas decisões |
+| Normativo | estabelece normas e diretrizes |
+| Fiscalizador | fiscaliza a implementação e os resultados |
+
+⚠️ As naturezas podem ser **cumulativas**: um conselho pode ser deliberativo, normativo e fiscalizador ao mesmo tempo (p. 10). Os conselhos são **criados por lei** e regulamentados por regimento interno ou estatuto; a composição pode variar de município para município (p. 10).
+
+> [!info]- Ponte
+> - [[#Tipos de accountability: horizontal, vertical e societal]]: os conselhos como instrumento de accountability societal.
+
+### Características dos conselhos e Conselho de Gestão Fiscal
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Covas, síntese das características** (PDF p. 10–11):
+- **Órgãos colegiados**, de deliberação conjunta entre poder público e sociedade.
+- **Permanentes**: previstos na Constituição, criados por lei.
+- **Paritários**: igual número de representantes do governo, em geral escolhidos pelo chefe do Executivo, e da sociedade civil, definidos pela lei (ONGs, associações, sindicatos).
+- Formulam, supervisionam e avaliam políticas nas três esferas.
+- **Previsão legislativa**: a lei define atribuições, mandatos e funções. As funções são **fiscalizatória**, **mobilizadora**, **deliberativa** e **consultiva**.
+- **Serviço relevante**: os conselheiros **não recebem remuneração** nem gratificação. Em vários conselhos (Fundeb, assistência social, saúde), não podem ocupar cargo de livre nomeação na área.
+- Sujeitam-se à fiscalização dos **Tribunais de Contas**.
+
+**Conselho de Gestão Fiscal** (LRF, art. 67, transcrito no PDF, p. 11–12): acompanha e avalia, de forma permanente, a política e a operacionalidade da gestão fiscal. Reúne representantes de **todos os Poderes e esferas**, do **Ministério Público** e de entidades técnicas da sociedade. Visa:
+- I harmonizar e coordenar os entes;
+- II disseminar boas práticas de gasto, arrecadação, endividamento e transparência;
+- III consolidar e padronizar contas e relatórios, com normas mais simples para pequenos municípios;
+- IV divulgar análises e estudos.
+
+Ainda institui premiação para titulares de Poder com resultados meritórios (§ 1º), e lei disporá sobre a composição (§ 2º). É instrumento de **controle social**, mas <mark style="background:#fff88f">ainda não foi criado</mark> (p. 11).
+
+> [!info]- Ponte
+> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: o art. 67 da LRF no bloco da gestão fiscal.
+
+### Orçamento participativo
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Conceito** (PDF p. 13): técnica orçamentária em que a alocação de **parte** dos recursos é decidida com a participação **direta** da população ou de grupos organizados, como associações de moradores (Paludo). Para **Dagnino**, espaços de deliberação sobre o orçamento **municipal**. Para **Pires**, a população passa a ser agente, e não mero paciente.
+
+- A população define, **anualmente**, prioridades de investimento (p. 13).
+- Fortalece a cidadania, a transparência e a prestação de contas, e ajuda a reduzir a corrupção e o mau gasto (p. 13).
+- Só **parte** dos recursos de investimento vai a decisão; a participação ocorre na **elaboração** e muito timidamente na fiscalização (Paludo, p. 13).
+
+**Base normativa** (como transcrita no PDF, p. 14):
+- LRF, art. 48, § 1º, I: incentivo à participação popular e audiências públicas na elaboração dos planos, da LDO e dos orçamentos.
+- CF, art. 29, XIII: cooperação das associações representativas no planejamento municipal (alguns autores veem aí a base constitucional).
+- Estatuto da Cidade (Lei 10.257/2001): a gestão orçamentária participativa, com debates, audiências e consultas sobre PPA, LDO e LOA, é **condição obrigatória** para a Câmara aprovar essas leis.
+
+**Abrangência** (p. 14): **municipal** e, excepcionalmente, **estadual**. No nível **federal** não há orçamento participativo: as tentativas a partir do PPA 2004–2007 e as audiências regionais da Câmara não o configuram (Paludo).
+
+**Vantagens** (p. 14–15): mais **legitimidade** e mais **rigidez** (fidelidade) na programação dos investimentos escolhidos.
+
+> [!tip]- Lupa: o que o orçamento participativo não faz
+> **A ideia:** a população é **parceira** do Executivo, não substituta de ninguém.
+> **Passo a passo** (PDF p. 14): o Executivo continua elaborando o orçamento e o Legislativo continua aprovando. A população só ajuda a priorizar parte dos investimentos.
+> **Erro clássico:** dizer que o orçamento participativo substitui a aprovação legislativa, que abrange todo o orçamento ou que existe no nível federal.
+
+### Conferências de políticas públicas
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Conferências** (PDF p. 15–16): espaços **amplos e democráticos** de discussão e articulação; espaços institucionais de participação e **deliberação sobre as diretrizes gerais** de uma política pública.
+
+- Reúnem **governo e sociedade civil organizada** para debater e decidir as **prioridades** da política para os próximos anos.
+- Permitem pactuar metas e trocar experiências.
+- Não são eventos isolados: fazem parte de um processo amplo de diálogo e democratização.
+- Ocorrem nas esferas **municipal, estadual e federal**; o sucesso depende da participação popular.
+- Finalidade principal: **avaliar** o que está sendo feito e **propor** novas medidas.
+
+### Audiências públicas
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Audiência pública** (PDF p. 16–17): instrumento de diálogo com a sociedade, espaço aberto para a **coconstrução de soluções**. Permite a troca de informações entre o particular e o administrador e o exercício da cidadania. O objetivo principal é incentivar as pessoas a buscar soluções para problemas públicos.
+
+**Na Constituição** (art. 58, § 2º, II, como transcrito no PDF): cabe às comissões do Congresso e de suas Casas realizar audiências públicas com entidades da sociedade civil (p. 17). Para **Oliveira**, elas aproximam representantes e representados.
+
+⚠️ <mark style="background:#fff88f">As audiências não têm caráter vinculante</mark>: os parlamentares não são obrigados a seguir o que foi defendido, e por isso o peso delas é menor que o de outras formas de participação (p. 17).
+
+**Críticas** (p. 17): para **Vasconcelos**, costumam ser expositivas, com informação complexa em pouco tempo. **Siqueira** aponta debate insuficiente e ideias desconsideradas, o que torna a audiência uma "formalidade legal".
+
+A **LRF** também prevê audiências públicas na elaboração e discussão dos planos, da LDO e dos orçamentos (p. 18).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#- Das Comissões Parlamentares - Permanentes e Temporárias (art. 58 da CF/1988)]]: as audiências públicas das comissões.
+> - [[#Orçamento participativo]]: a audiência pública no processo orçamentário.
+
 ## - Empreendedorismo Governamental;
 - [ ] status [dom:: 2] [peso:: 2]
 *Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/8. Empreendedorismo.pdf` (doutrina e normas citadas lá: Filion, Hisrich, GEM, Dornelas, Chiavenato, Leite, Etzkowitz e Zhou, Manual de Oslo, Lei 10.973/2004 com a Lei 13.243/2016, Lumpkin e Dess, Kotler, Osborne e Gaebler, Paludo, Matias-Pereira, Gohn). Redação própria; a página do PDF vai em cada ###.

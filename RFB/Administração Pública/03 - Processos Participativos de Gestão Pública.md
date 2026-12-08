@@ -4,21 +4,22 @@ concurso: RFB
 banca: FGV
 disciplina: Administração Pública
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Administracao-Publica/9. Processos Participativos de Gestã.pdf
   - inbox/RFB/Administracao-Publica/md/9. Processos Participativos de Gestã.md
-atualizado: 2026-12-05
+atualizado: 2026-12-08
 ---
 
 # 03 - Processos Participativos de Gestão Pública
 
-Nota temática prioritária voltada ao fechamento do heading vazio no Bloco C de [[P1 - Administração e Governança Pública]] (`Processos participativos de gestão pública`) e única aula do pacote com volume relevante de referências a políticas públicas (141 ocorrências, 13 menções FGV). Status da fonte mantido como `nao-lido`.
+Nota temática prioritária voltada ao fechamento do heading vazio no Bloco C de [[P1 - Administração e Governança Pública]] (`Processos participativos de gestão pública`) e única aula do pacote com volume relevante de referências a políticas públicas (141 ocorrências, 13 menções FGV). Teoria do PDF lida e gravada em 08/12/2026.
 
 ## Pontes no cofre
 
-- [[P1 - Administração e Governança Pública#- Processos participativos de gestão pública: conselhos de gestão, orçamento participativo, parceria entre governo e sociedade;]]
-- [[P1 - Administração e Governança Pública#Accountability, transparência e controle social]]
+- [[P1 - Administração e Governança Pública#- Processos participativos de gestão pública: conselhos de gestão, orçamento participativo, parceria entre governo e sociedade;]] (6 ### gravados em 08/12/2026, de [[P1 - Administração e Governança Pública#Processos participativos: conceito e níveis de participação]] a [[P1 - Administração e Governança Pública#Audiências públicas]]: PDF 9, p. 4–18)
+- [[P1 - Administração e Governança Pública#Tipos de accountability: horizontal, vertical e societal]] (conselhos como accountability societal)
+- [[P1 - Administração e Governança Pública#- Descentralização e democracia; Participação, atores sociais e controle social; Gestão local, cidadania e equidade social.]] (ponte para os ### novos)
 
 ## Tópicos centrais (sumário da fonte)
 
@@ -38,5 +39,6 @@ Nota temática prioritária voltada ao fechamento do heading vazio no Bloco C de
 
 ## Pendências de leitura
 
-- Leitura integral das 51 páginas de `9. Processos Participativos de Gestã.md` antes de alterar o status para `fichado`.
-- Lacuna externa pendente: buscar fonte complementar para Ciclo de Políticas Públicas (modelo de fluxos / Kingdon) e Estado-rede, ausentes (0 ocorrências) nos 11 PDFs desta pasta.
+- [x] Teoria do PDF 9 (p. 3–18) lida e gravada em 08/12/2026. As questões comentadas serviram só para medir a incidência.
+- [ ] LRF arts. 48 e 67, CF arts. 29 e 58 e Estatuto da Cidade vêm da transcrição do PDF; a LRF está em `P1 - Direito Financeiro` e o art. 58 em `P1 - Direito Constitucional` (só ponte, sem repetir o texto).
+- [ ] Lacuna externa pendente: coprodução, Estado-rede e subsidiariedade (RFB 2023, Q47) e Ciclo de Políticas Públicas (modelo de fluxos / Kingdon), ausentes nos 11 PDFs desta pasta.
