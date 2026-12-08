@@ -265,6 +265,267 @@ Algumas informações cobradas com frequências nas provas:
 
 ## - Governabilidade e governança: Intermediação de interesses (clientelismo, corporativismo e neocorporativismo); Princípios de governança pública. 
 
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/4. Governabilidade. Governança. Acco.pdf` (doutrina e normas citadas lá: Matias-Pereira, Diniz, Bresser-Pereira, Paludo, Canotilho, Banco Mundial, Referencial Básico de Governança do TCU, CIPFA, IBGC, Decreto 9.203/2017, PDRAE). Redação própria; a página do PDF vai em cada ###.
+
+### Governabilidade: conceito e dimensões
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Governabilidade** (PDF p. 4–6): a **capacidade política de governar**, que nasce da relação de **legitimidade** do Estado e do governo com a sociedade (Matias-Pereira). **Legitimidade** é a aceitação e o reconhecimento da autoridade de um governo.
+
+São as **condições sistêmicas gerais** do exercício do poder: sistema político, forma de governo, relações entre os Poderes, intermediação de interesses e sistema partidário.
+
+<mark style="background:#fff88f">Governabilidade = legitimidade democrática do Estado + legitimidade política do governo</mark> (p. 5).
+
+**Diniz, 3 dimensões** (p. 4–5):
+- capacidade de identificar problemas críticos e formular políticas;
+- capacidade de mobilizar meios e recursos para executá-las;
+- capacidade de **liderança** do Estado, sem a qual as decisões ficam inócuas.
+
+O governo perde governabilidade quando perde o apoio do povo ou do **Poder Legislativo**, mesmo num Estado democrático (p. 6).
+
+### Governança: conceito e aspectos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Governança** (PDF p. 7–8): a **capacidade financeira e administrativa**, em sentido amplo, de o governo **implementar políticas públicas**. São capacidades **técnicas, financeiras e gerenciais**: a forma como o governo exerce o poder e gerencia os recursos do Estado.
+- **Banco Mundial (1992)**: a maneira como o poder é exercido na administração dos recursos econômicos e sociais do país, com vistas ao desenvolvimento.
+- **TCU, 3 aspectos**: a forma do regime político; o processo pelo qual a autoridade é exercida na gestão dos recursos; a capacidade de conceber, formular e implementar políticas.
+- **Governança no setor público** (Referencial do TCU): conjunto de mecanismos de **liderança, estratégia e controle** para **avaliar, direcionar e monitorar** a gestão.
+- **Governança em políticas públicas**: os arranjos institucionais que condicionam como as políticas são formuladas, implementadas e avaliadas.
+
+Para Matias-Pereira, a governança também significa a inserção do Estado na sociedade, rompendo com o governo fechado na alta burocracia (p. 8).
+
+### Origem da governança e conflito de agência
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Origem** (Referencial do TCU, PDF p. 10): a governança surge quando as organizações deixam de ser geridas pelos **donos** e passam a **terceiros**. Os interesses divergem e há desequilíbrio de informação, poder e autoridade.
+
+- **Conflito de agência** (teoria principal-agente): a divergência de interesses entre o **principal** (proprietário, acionista) e o **agente** (gestor), cada um buscando maximizar o próprio benefício (p. 10–11).
+- **Assimetria de informação**: o **agente** tem mais informação que o principal, que por isso não consegue controlá-lo bem (p. 11).
+- **Estruturas de governança**: mecanismos para reduzir esse conflito, alinhar ações e dar segurança ao principal (p. 11).
+
+**No setor público** (p. 12), o **principal** é a **sociedade** e os **agentes** são os governos, políticos e altos gestores. As estruturas de governança são os órgãos que controlam os agentes, como os Tribunais de Contas e o Ministério Público.
+
+> [!tip]- Lupa: quem é o principal
+> **A ideia:** o principal é o **dono** do recurso; o agente é quem o **administra** por delegação.
+> **Passo a passo:** numa empresa, acionista = principal e diretor = agente; no Estado, cidadão = principal e governante = agente. Um auditor-fiscal que administra a arrecadação é agente da sociedade — exemplo ilustrativo (sem lastro).
+> **Erro clássico:** pôr o governo como principal no setor público, ou dizer que é o principal quem detém mais informação.
+
+### Princípios da boa governança
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Canotilho, 5 princípios** (PDF p. 12–13): transparência; coerência entre as políticas; negociação e participação; eficácia; democracia participativa.
+
+**Matias-Pereira, 4 princípios** (p. 13): relações éticas; conformidade; transparência (contribui de forma **indireta**); prestação de contas responsável (accountability).
+
+**Banco Mundial, 7 princípios** (p. 13–14):
+
+| Princípio | Ideia central |
+| --- | --- |
+| Transparência | acesso a todas as informações; gera confiança |
+| Equidade | acesso de todos aos direitos civis, políticos e sociais |
+| Accountability | obrigação de quem recebeu recursos de assumir as responsabilidades fiscal, gerencial e programática e informar a quem delegou |
+| Responsabilidade | zelo pela sustentabilidade da organização, com considerações sociais e ambientais |
+| Legitimidade | vai além da legalidade: o interesse público foi alcançado? Nem tudo o que é legal é legítimo |
+| Eficiência | fazer o necessário com qualidade ao menor custo |
+| Probidade | dever de zelo e observância às regras ao gerir bens públicos |
+
+**Decreto 9.203/2017, 6 princípios** (p. 14):
+1. capacidade de resposta;
+2. integridade;
+3. confiabilidade;
+4. melhoria regulatória;
+5. prestação de contas e responsabilidade;
+6. transparência.
+
+> [!tip]- Lupa: de quem é a lista
+> **A ideia:** a banca troca um princípio de uma lista por outro de outra.
+> **Passo a passo:** só o **Decreto 9.203** traz capacidade de resposta, confiabilidade e melhoria regulatória; só o **Banco Mundial** traz legitimidade, eficiência e probidade; **Canotilho** traz coerência e democracia participativa.
+> **Erro clássico:** pôr "eficiência" ou "legalidade" entre os princípios do Decreto 9.203.
+
+### Funções da governança × atividades de gestão
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Funções básicas da governança** (Referencial do TCU, PDF p. 17):
+- **Avaliar** o ambiente, os cenários, as alternativas e os resultados, com base em evidências. Avalia-se para poder direcionar.
+- **Direcionar**: priorizar e orientar políticas e planos, alinhando a organização às partes interessadas. O direcionamento dá os critérios do monitoramento.
+- **Monitorar** os resultados e o desempenho frente às metas. O monitoramento gera insumos para a avaliação.
+
+**Funções secundárias** (p. 18): definir o direcionamento estratégico, supervisionar a gestão, envolver as partes interessadas, gerenciar riscos estratégicos, gerenciar conflitos internos, auditar e avaliar o sistema de gestão e controle, promover a transparência e a accountability.
+
+**Atividades básicas de gestão** (p. 18): **planejar**, **executar** e **controlar**.
+
+**Governança × gestão** (p. 28–29):
+
+| | Governança | Gestão |
+| --- | --- | --- |
+| Função | **direcionadora** | **realizadora** |
+| Atividades | avaliar, direcionar, monitorar | planejar, executar, controlar |
+| Preocupação | qualidade do processo decisório e efetividade: os problemas certos foram resolvidos? | qualidade da implementação, com eficácia e eficiência: há recursos? quais os riscos? |
+
+> [!tip]- Lupa: o verbo diz quem é
+> **A ideia:** avaliar–direcionar–monitorar é governança; planejar–executar–controlar é gestão.
+> **Passo a passo:** "definir as prioridades do órgão a partir das evidências" é governança (direcionar); "acompanhar os indicadores da operação e tratar os riscos de não bater a meta" é gestão (controlar) — exemplo ilustrativo (sem lastro).
+> **Erro clássico:** trocar "monitorar" por "controlar". Monitorar é da governança; controlar é da gestão.
+
+> [!info]- Ponte
+> - [[P1 - Administração Geral#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: o ciclo planejar, executar e controlar da gestão.
+
+### Governança no Brasil: PDRAE e Agenda Nacional
+- [ ] status [dom:: 0] [peso:: 2]
+
+**PDRAE (1995)** (PDF p. 19): no Brasil, a governança ganhou destaque com o Plano Diretor. A reforma buscava reforçar a governança pela transição da administração burocrática para a gerencial.
+
+<mark style="background:#fff88f">O governo não carecia de governabilidade</mark>, pela legitimidade democrática e pelo apoio da sociedade civil, mas tinha um problema de **governança**: a máquina rígida e ineficiente limitava a implementação das políticas (p. 19).
+
+**Agenda Nacional de Gestão Pública** (p. 19–20):
+- **3 problemas de governança**: a relação entre Estado, setor privado e sociedade civil carece de institucionalidade; os mecanismos de participação da sociedade são deficientes; o acesso à informação é limitado.
+- **4 soluções**: participação, transparência e controle social; engajamento privado; coordenação horizontal e vertical; informação.
+
+> [!info]- Ponte
+> - [[#2. REFORMAS NO BRASIL]]: o PDRAE, o MARE e Bresser-Pereira na reforma gerencial de 1995.
+
+### Sistema e instâncias de governança (TCU)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Práticas recomendadas pelo IBGC** (Referencial, PDF p. 21): transparência, relacionamento com as partes interessadas, avaliação de desempenho da alta administração, independência da auditoria interna, gerenciamento de riscos e valores éticos.
+
+**Sistema de governança** (p. 21–22): como os atores se organizam, interagem e procedem. Envolve as estruturas (instâncias), os processos de trabalho, os instrumentos, o fluxo de informações e o comportamento das pessoas.
+
+**Instâncias** (p. 22–23):
+
+| Instância | Papel | Exemplos |
+| --- | --- | --- |
+| **Externa** | fiscalização, controle e regulação; autônoma, não vinculada à organização | Congresso Nacional, Tribunais de Contas |
+| **Externa de apoio** | avaliação, auditoria e monitoramento independentes; comunica disfunções | auditorias independentes, controle social organizado |
+| **Interna** | define ou avalia a estratégia e as políticas, monitora e age nos desvios; **elo entre principal e agente** | conselhos de administração, alta administração |
+| **Interna de apoio** | comunicação entre as partes interessadas e auditoria interna | corregedoria, ouvidoria, auditoria interna, conselho fiscal, comissões e comitês |
+
+**Outras estruturas** (p. 23): a **alta administração** (avalia, direciona e monitora internamente), a **gestão tática** (coordena áreas: secretários) e a **gestão operacional** (executa: gerentes, supervisores, chefes).
+
+> [!tip]- Lupa: onde cai cada órgão
+> **A ideia:** primeiro pergunte se é de fora ou de dentro da organização; depois, se governa ou só apoia.
+> **Passo a passo:** o TCU é externo e governa (fiscaliza com poder próprio); a auditoria independente é externa de apoio; o conselho de administração é interno; a ouvidoria e a auditoria interna são internas de apoio.
+> **Erro clássico:** pôr a auditoria interna ou o conselho fiscal como instância interna "de governança"; eles são de **apoio**.
+
+### Diretrizes e mecanismos da governança
+- [ ] status [dom:: 0] [peso:: 2]
+
+**CIPFA** (PDF p. 24–25): lista longa de diretrizes, entre elas focar o propósito em resultados para os cidadãos, decidir com informação de qualidade, gerenciar riscos, prestar contas e envolver as partes interessadas, equilibrar continuidade e renovação no corpo diretivo e pôr em prática os valores organizacionais.
+
+**Referencial Básico de Governança** (p. 25–26): a boa governança é um **direito do cidadão**. As diretrizes (a–o) incluem definir papéis das instâncias, decidir com base em evidências e riscos, promover a integridade a partir da conduta exemplar da liderança, apoiar a inovação, estabelecer gestão de riscos e controles internos, implementar transparência e accountability e usar ferramentas digitais na participação.
+
+**Decreto 9.203/2017, diretrizes** (p. 26–27), em síntese:
+- I resultados para a sociedade, com soluções tempestivas e inovadoras;
+- II simplificação administrativa, modernização e integração dos serviços, sobretudo eletrônicos;
+- III monitorar o desempenho e avaliar as políticas;
+- IV articular instituições e coordenar processos entre níveis e esferas;
+- V padrões elevados de conduta pela alta administração;
+- VI controles internos baseados na gestão de risco, **prevenção antes de sanção**;
+- VII avaliar propostas de políticas e de **incentivos fiscais**, aferindo custos e benefícios;
+- VIII decisão orientada por evidências, conformidade, qualidade regulatória, desburocratização e participação;
+- IX editar e revisar atos normativos com boas práticas regulatórias e consultas públicas;
+- X definir formalmente funções, competências e responsabilidades;
+- XI comunicação aberta, voluntária e transparente.
+
+**Mecanismos** (Decreto 9.203 e TCU, p. 27–28):
+
+| Mecanismo | O que compreende |
+| --- | --- |
+| **Liderança** | práticas humanas ou comportamentais nos principais cargos, com 4 condições mínimas: **integridade, competência, responsabilidade e motivação** |
+| **Estratégia** | diretrizes, objetivos, planos, ações e critérios de priorização e alinhamento |
+| **Controle** | processos para mitigar riscos e garantir execução ordenada, ética, econômica, eficiente e eficaz, com legalidade e economicidade |
+
+**Níveis de análise do Referencial** (p. 28): mecanismos → componentes → práticas → itens de controle.
+
+### Governabilidade × governança
+- [ ] status [dom:: 0] [peso:: 2]
+
+Os dois conceitos são **inter-relacionados** (PDF p. 29–30): sem governabilidade, a implementação das políticas sofre, e a governança também; governança ruim gera insatisfação e corrói a governabilidade. No Brasil dos anos 1990, porém, a falta de governança não reduziu a governabilidade.
+
+| | Governabilidade | Governança |
+| --- | --- | --- |
+| Natureza | **política** | **instrumental**, gerencial |
+| Fonte | legitimidade e apoio (povo e Legislativo) | capacidades técnica, financeira e gerencial |
+| Pergunta | o governo **pode** governar? | o governo **sabe** governar? |
+| Âmbito | essencialmente público | público e privado (governança corporativa) |
+
+- **Bresser-Pereira**: um governo pode ter governabilidade e governar mal por falta de governança.
+- **Matias-Pereira**: a governabilidade trata das condições do exercício da autoridade; a governança **qualifica o modo de uso** dessa autoridade.
+- **Paludo**: a governança é o <mark style="background:#fff88f">"braço operacional" da governabilidade</mark>.
+
+> [!tip]- Lupa: classificar a situação
+> **A ideia:** problema de apoio ou de legitimidade é governabilidade; problema de execução é governança.
+> **Passo a passo:** um governo eleito com ampla base no Congresso que não consegue tirar programas do papel por falta de quadros técnicos tem governabilidade e falta de governança — exemplo ilustrativo (sem lastro).
+> **Erro clássico:** dizer que governança é "a capacidade política de governar"; isso é governabilidade.
+
+### Governança corporativa: princípios e estrutura
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Origem** (IBGC, PDF p. 31–32): com o crescimento das empresas, a gestão passa aos administradores contratados e cresce o conflito de agência. A governança corporativa cria mecanismos (monitoramento e incentivos) para alinhar os executivos aos acionistas. Conceito do IBGC: o sistema pelo qual as organizações são **dirigidas, monitoradas e incentivadas**, envolvendo sócios, conselho, diretoria e órgãos de controle (p. 32).
+
+**Princípios do Código do IBGC** (p. 33–34):
+
+| 5ª edição (4) | 6ª edição (5) |
+| --- | --- |
+| Transparência (*disclosure*) | **Integridade** (nova) |
+| Equidade (*fairness*) | Transparência |
+| Prestação de contas (*accountability*) | Equidade |
+| Responsabilidade corporativa | Responsabilização (*accountability*) |
+| — | **Sustentabilidade** (no lugar da responsabilidade corporativa) |
+
+Transparência é divulgar o que interessa às partes, **não só o exigido por lei**, incluindo fatores não financeiros (p. 33). Outro princípio de sustentação é o **compliance**: agir conforme as regras internas e externas (p. 34).
+
+**Estrutura** (p. 36–38):
+- **Sócios**: detêm o capital. "Uma ação, um voto" é a estrutura que mais alinha os interesses.
+- **Conselho de administração**: órgão colegiado do direcionamento estratégico, "guardião" do sistema e elo entre sócios e diretoria; monitora a diretoria e **não interfere** no operacional. Conselheiros:
+  - **internos**: diretores ou empregados;
+  - **externos**: sem vínculo atual, mas com vínculo passado (ex-diretores, consultores), por isso **não independentes**;
+  - **independentes**: sem vínculo que influencie o julgamento.
+- **Diretoria**: gestão; executa a estratégia aprovada pelo conselho.
+- **Comitê de auditoria**: assessora o conselho de administração sobre demonstrações financeiras e controles internos; de preferência só conselheiros independentes.
+- **Conselho fiscal**: fiscalização independente dos administradores, eleito pelos sócios; atuação **individual** dos membros; permanente ou não.
+- **Auditoria independente**: opina se as demonstrações financeiras são fidedignas.
+- **Auditoria interna**: monitora e recomenda melhorias nos controles; reporta-se ao conselho de administração.
+
+> [!tip]- Lupa: comitê de auditoria × conselho fiscal
+> **A ideia:** o comitê é braço do **conselho de administração**; o conselho fiscal é braço dos **sócios**.
+> **Passo a passo** (p. 38): o comitê tem funções **delegadas** pelo conselho de administração; o conselho fiscal é **eleito pelos sócios** e, por lei, **não se subordina** ao conselho de administração. Um não substitui o outro.
+> **Erro clássico:** tratar o conselheiro externo como independente; ele teve vínculo anterior com a organização.
+
+> [!warning]- Pendência
+> O quadro comparativo dos princípios corporativos × Banco Mundial (PDF p. 34) e a figura do sistema de governança corporativa do IBGC (p. 35) são imagem; conferir no PDF.
+
+### Governança corporativa no setor público
+- [ ] status [dom:: 0] [peso:: 2]
+
+No setor público, a governança corporativa é a administração das agências pela aplicação dos princípios de governança corporativa do setor privado (PDF p. 32).
+
+- **Timmers** (p. 39–40): a proteção do inter-relacionamento entre administração, controle e supervisão, visando relacionar os objetivos políticos de forma eficaz e eficiente.
+- **Matias-Pereira, elementos** (p. 40): responsabilidade em atender à sociedade, supervisão, controle e assistência social.
+- **Marques, exigências** (p. 40): identificação clara das responsabilidades; compreensão da relação com as partes interessadas; suporte à administração de alto nível.
+- **Marques, fatores essenciais** (p. 40): estrutura administrativa, ambiente administrativo, administração de riscos, conformidade e complacência, monitoração e avaliação de desempenho, responsabilidade em prestar contas, conformidade *versus* desempenho.
+
+### Práticas de governança (Referencial do TCU)
+- [ ] status [dom:: 0] [peso:: 2]
+
+Leitura complementar do PDF (p. 48–54): cada mecanismo tem componentes e práticas.
+
+| Mecanismo | Práticas |
+| --- | --- |
+| **Liderança** | 1.1 estabelecer o modelo de governança; 1.2 promover a integridade; 1.3 promover a capacidade da liderança (nomeação transparente e por mérito) |
+| **Estratégia** | 2.1 gerir riscos; 2.2 estabelecer a estratégia; 2.3 promover a gestão estratégica (desdobramento); 2.4 monitorar o alcance dos resultados; 2.5 monitorar o desempenho das funções de gestão |
+| **Controle** | 3.1 promover a transparência (ativa e passiva, dados abertos); 3.2 garantir a accountability; 3.3 avaliar a satisfação das partes interessadas; 3.4 assegurar a efetividade da auditoria interna |
+
+⚠️ <mark style="background:#fff88f">A transparência, sozinha, não garante a accountability</mark>: esta exige também informar, justificar e responsabilizar (p. 53).
+
+Segundo o Decreto 9.203/2017, art. 6º, parágrafo único, como transcrito no PDF (p. 52), cabe à alta administração implementar instâncias, mecanismos e práticas de governança, com no mínimo acompanhamento de resultados, soluções de melhoria de desempenho e instrumentos de decisão baseada em evidências.
+
+> [!warning]- Pendência
+> O PDF repete o título "avaliar a satisfação das partes interessadas" na prática 3.4, mas o texto trata da **auditoria interna** (p. 53–54); o rótulo acima segue o conteúdo. A figura dos componentes de cada mecanismo (p. 48) é imagem.
+
+> [!info]- Ponte
+> - [[#Conceito e dimensões da accountability]]: as três dimensões que a prática 3.2 exige.
+
 ### 3. INTERMEDIAÇÃO DE INTERESSES
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -318,6 +579,55 @@ Resposta correta: A **) estratégico**.
 - [ ] status [dom:: 2] [peso:: 2]
 ## - Transparência e _Accountability;_ 
 - [x] status [dom:: 2] [peso:: 2] ✅ 2026-09-10
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/4. Governabilidade. Governança. Acco.pdf` (doutrina citada lá: Matias-Pereira, Schedler, O'Donnell, Ana Mota, Smulovitz e Peruzzotti). Redação própria; a página do PDF vai em cada ###.
+
+### Conceito e dimensões da accountability
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Accountability** (Matias-Pereira, PDF p. 41): o conjunto de mecanismos e procedimentos que levam os decisores governamentais a **prestar contas** dos resultados, com mais transparência e exposição das políticas. Quanto mais os cidadãos conseguem discernir se os governantes agem no interesse coletivo e **sancioná-los**, mais *accountable* é o governo. É também um dos princípios da governança.
+
+Em suma: dever de prestar contas, com transparência, e de ser **responsabilizado** pelos atos de gestão. Um dos objetivos da democracia é aumentar a responsabilização dos governantes (p. 41).
+
+**Schedler, 3 dimensões** (p. 43):
+
+| Dimensão | O que exige |
+| --- | --- |
+| **Informação** | transparência: a sociedade tem acesso às ações e decisões |
+| **Justificação** | os governantes explicam e respondem pelas decisões |
+| **Punição** (sanção, responsabilização) | quem descumpre a lei sofre sanção |
+
+As três previnem o abuso de poder: obrigam a transparência, forçam a justificação e sujeitam à ameaça de sanção.
+
+> [!warning]- Pendência
+> A RFB 2023 (Q48) cobrou a **dimensão dialógica** da accountability (dialética e argumentação crítica nos conselhos de políticas públicas). O PDF não traz essa classificação; falta fonte para tratar das dimensões tecnicistas e não tecnicistas.
+
+### Tipos de accountability: horizontal, vertical e societal
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Tipo | Quem controla | Relação | Exemplos |
+| --- | --- | --- | --- |
+| **Horizontal** (PDF p. 44) | órgãos e Poderes entre si (freios e contrapesos) | entre **iguais** ou autônomos | Congresso julgando as contas do Presidente; Tribunais de Contas, MP, controladorias, ouvidorias, agências fiscalizadoras |
+| **Vertical** (p. 44) | os cidadãos sobre os governantes | entre **desiguais**; caráter **político** (democrática, eleitoral) | voto (o principal, eleições livres e justas), referendo, plebiscito, **ação popular** |
+| **Societal** ou social (p. 45) | associações, sindicatos, ONGs, **mídia** | não eleitoral; forma de vertical | investigar e denunciar abusos, levar temas à agenda |
+
+**Horizontal** (O'Donnell, p. 44): agências estatais com direito, poder legal e disposição para agir, da supervisão de rotina às sanções e ao impeachment.
+
+**Vertical** (p. 44): exige informação sobre o desempenho dos candidatos; a não reeleição funciona como punição.
+
+**Societal** (Smulovitz e Peruzzotti, p. 45): usa ferramentas institucionais e não institucionais e alcança também os gestores, não só os políticos. Características:
+- **sem mandato legal**;
+- **incapaz de aplicar sanções**;
+- grande assimetria de recursos entre as entidades;
+- pressupõe liberdade de expressão.
+
+> [!tip]- Lupa: classificar o exemplo
+> **A ideia:** pergunte quem controla. Estado sobre Estado é horizontal; eleitor sobre eleito é vertical; sociedade organizada ou imprensa é societal.
+> **Passo a passo:** a CGU auditando um ministério é horizontal; o eleitor que não reelege o prefeito é vertical; um jornal que revela superfaturamento é societal (PDF p. 44–45; a banca FGV cobrou o voto como mecanismo vertical, p. 46).
+> **Erro clássico:** dizer que a accountability societal aplica sanções. Ela expõe e cobra; quem pune são as instâncias com mandato.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)]]: o controle externo como accountability horizontal.
+> - [[#Sistema e instâncias de governança (TCU)]]: Tribunais de Contas como instância externa e o controle social organizado como externa de apoio.
 ## - Lei de Acesso à Informação (Lei n° 12.527/2011);
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -370,7 +680,325 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 - [ ] status [dom:: 2] [peso:: 2]
 ## - Empreendedorismo Governamental;
 - [ ] status [dom:: 2] [peso:: 2]
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/8. Empreendedorismo.pdf` (doutrina e normas citadas lá: Filion, Hisrich, GEM, Dornelas, Chiavenato, Leite, Etzkowitz e Zhou, Manual de Oslo, Lei 10.973/2004 com a Lei 13.243/2016, Lumpkin e Dess, Kotler, Osborne e Gaebler, Paludo, Matias-Pereira, Gohn). Redação própria; a página do PDF vai em cada ###.
+
+### Empreendedorismo e o empreendedor
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Empreendedorismo** (PDF p. 5–6): a arte de **"fazer acontecer"**: iniciativa e habilidade para criar algo de valor de forma inovadora, abrindo um negócio ou inovando num existente, com **riscos calculados**. Do francês *entrepreneur*.
+- **Filion**: iniciativa, inovação e capacidade de assumir riscos.
+- **Hisrich**: exige ação, numa organização nova ou estabelecida.
+- **GEM**: qualquer tentativa de criar ou expandir um negócio.
+
+**Dornelas, 2 ângulos** (p. 6): **de oportunidade** (planejado, visionário, mais chance de sucesso) × **de necessidade** (por falta de opção, informal, tende a fracassar).
+
+**Empreendedor × empresário** (p. 7): o empresário chegou a ser **dono**; o empreendedor busca novas ideias e oportunidades. O empreendedor **não nasce pronto**: a educação empreendedora o forma, embora alguns autores admitam o empreendedor nato.
+
+**Características**:
+- **Chiavenato** (p. 8): visão própria e clara, paixão, persistência, risco com prudência, pensamento positivo, decisão.
+- **Leite** (p. 9): aceitação **moderada** de risco, responsabilidade individual, dinheiro como medida do resultado, previsão do futuro, aptidão para organizar.
+- **Espírito empreendedor, segundo Chiavenato** (p. 9): **necessidade de realização**, **disposição para assumir riscos** (até onde há controle pessoal, sem depender da sorte) e **autoconfiança**.
+
+### Inovação, Hélice Tríplice e Manual de Oslo
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Inovação** (PDF p. 10–11): fazer algo novo e diferente que gere valor. Classificações:
+- **Incremental** (melhora algo existente) × **radical** (cria algo novo). Exemplo do PDF: a internet foi radical; a banda larga, incremental.
+- **Chiavenato**: **evolucionária** (gradual), **revolucionária** (drástica, rompe paradigmas) e **disruptiva** (começa mais barata e inferior, num espaço que os líderes ignoram, e depois os desloca).
+
+**Mudança × criatividade × inovação** (p. 11–12): mudança é passar de um estado a outro; criatividade é **gerar** ideias; inovação é **pôr em prática** e gerar valor. A inovação depende da criatividade.
+
+**Hélice Tríplice** (Etzkowitz e Zhou, p. 13): **universidade, indústria e governo** interagem para inovar. A universidade deixa o papel secundário e gera empresas (incubadoras); a indústria educa (universidades corporativas); o governo investe e cria marcos legais.
+
+**Manual de Oslo (OCDE)** (p. 14–15): referência internacional para **medir** a inovação.
+
+| 3ª edição: 4 tipos | 4ª edição (2018): 2 tipos |
+| --- | --- |
+| produto, processo, marketing e organizacional | **produto** e **processo de negócios** |
+
+> [!tip]- Lupa: qual edição do Oslo
+> **A ideia:** a 4ª edição enxugou os tipos: marketing e organizacional entraram em "processo de negócios".
+> **Passo a passo:** questão que fala em "inovação de marketing" está usando a 3ª edição; a atual tem só produto e processo de negócios (PDF p. 14).
+> **Erro clássico:** dizer que a edição vigente traz quatro tipos.
+
+### Lei de Inovação (Lei 10.973/2004)
+- [ ] status [dom:: 0] [peso:: 2]
+
+A **Lei 13.243/2016** (Marco Legal da Inovação) alterou a **Lei 10.973/2004**, que trata do incentivo à inovação e à pesquisa no ambiente produtivo (PDF p. 15).
+
+**Princípios do art. 1º, parágrafo único** (síntese, p. 16): ciência e tecnologia como estratégicas; redução das **desigualdades regionais**; **descentralização** das atividades; cooperação público-privada; estímulo à inovação nas ICTs e empresas; competitividade; ambientes de inovação; capacitação; simplificação e **controle por resultados**; **poder de compra do Estado** para fomentar a inovação; apoio aos inventores independentes.
+
+**Conceitos do art. 2º** (seleção, p. 16–18):
+
+| Termo | Conceito |
+| --- | --- |
+| Inovação | novidade ou aperfeiçoamento no ambiente produtivo e social que resulte em novos produtos, serviços ou processos, ou em novas funcionalidades com ganho de qualidade ou desempenho |
+| ICT | órgão ou entidade pública, ou pessoa jurídica de direito privado **sem fins lucrativos**, com sede no País, que tenha pesquisa ou desenvolvimento na missão |
+| NIT | estrutura de uma ou mais ICTs, com ou sem personalidade jurídica, que gere a política de inovação |
+| Incubadora | apoio logístico, gerencial e tecnológico ao empreendedorismo inovador |
+| Parque tecnológico | complexo **planejado** de empresas e ICTs |
+| Polo tecnológico | ambiente com predominância de **micro, pequenas e médias** empresas, com vínculo com ICT |
+| Bônus tecnológico | subvenção a micro, pequenas e médias empresas para infraestrutura de P&D e serviços tecnológicos |
+| Inventor independente | pessoa física **não** ocupante de cargo efetivo, militar ou emprego público |
+
+> [!warning]- Pendência
+> O texto da Lei 10.973/2004 não está no cofre; princípios e conceitos vêm da transcrição do PDF. Conferir no Planalto antes de estudar a literalidade.
+
+### Processo empreendedor e intraempreendedorismo
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Processo empreendedor, Dornelas, 4 fases** (PDF p. 18):
+1. **Identificar e avaliar a oportunidade**;
+2. **Desenvolver o plano de negócios**;
+3. **Determinar e captar os recursos**;
+4. **Administrar a empresa criada**.
+
+**Intraempreendedorismo** (empreendedorismo corporativo, p. 19–20): empreender **dentro** de uma organização existente, pelos próprios funcionários, para melhorar qualidade e produtividade e reduzir custos. Hisrich: estimular e aproveitar quem acha que algo pode ser feito de modo melhor.
+
+**Orientação empreendedora, Lumpkin e Dess, 5 dimensões** (p. 21–22):
+
+| Dimensão | Ideia |
+| --- | --- |
+| Inovatividade | experimentar e criar produtos e processos |
+| Assunção de riscos | agir sem certeza dos resultados |
+| Proatividade | antecipar demandas, liderar em vez de seguir |
+| Autonomia | ação independente de indivíduo ou equipe até a conclusão |
+| Agressividade competitiva | esforço intenso para superar os rivais |
+
+> [!tip]- Lupa: a ordem das fases
+> **A ideia:** primeiro a oportunidade, depois o papel (plano), depois o dinheiro, por fim a gestão.
+> **Passo a passo** (comentário do PDF, p. 19): "a confecção do plano de negócios é a última fase" está errado; ela é a **segunda**, e a última é administrar a empresa.
+> **Erro clássico:** pôr a captação de recursos antes do plano de negócios.
+
+### Plano de negócios, incubadoras e empreendedorismo social
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Plano de negócios** (PDF p. 23–24): ferramenta de planejamento e documento para captar investimento. Seções: capa, sumário, **sumário executivo**, análise estratégica, descrição do negócio, produtos e serviços, plano operacional, plano de RH, análise de mercado, estratégia de marketing, plano financeiro (fluxo de caixa de **pelo menos 3 anos**, ponto de equilíbrio, payback, TIR) e anexos.
+
+⚠️ O sumário executivo é a seção **principal**, a primeira que o investidor lê, mas é escrito **por último**, com até 2 ou 3 páginas (p. 23).
+
+**Incubadoras** (p. 25–27): apoiam micro e pequenas empresas inovadoras, nascentes ou em operação, com suporte técnico e gerencial; o objetivo é formar empresas viáveis mesmo **depois** da saída, em geral em 2 a 4 anos (Dornelas). Tipos:
+- de **base tecnológica**;
+- dos **setores tradicionais**;
+- **mista**, a <mark style="background:#fff88f">mais comum no Brasil</mark>.
+
+**Polos × parques** (p. 27): polos são **áreas** de concentração de ensino, pesquisa e empresas, que podem abranger parques e incubadoras; parques são **complexos planejados e formais** ligados a centros de P&D.
+
+**Empreendedorismo social** (p. 28–29): ação inovadora contra um problema social, com impacto duradouro; **assistencialismo e caridade não se enquadram**. **Negócio social** (Yunus, Kotler): gera lucro, mas o **objetivo social é maior** que o de negócio; não é ONG nem fundação.
+
+### Governo empreendedor: conceito
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Origem** (PDF p. 31): anos 1990, como desdobramento da **administração gerencial**, de quem herda os princípios: foco e controle de resultados, cidadão-cliente, inovação, descentralização, flexibilização, desburocratização, competitividade, ética, profissionalismo, accountability e transparência. Referência central: *Reinventando o Governo*, de **Osborne e Gaebler** (EUA).
+
+**Paludo**: gestão moderna, **coordenada, compartilhada e descentralizada**, aberta à participação e ao trabalho em equipe, que incentiva a iniciativa para criar valor ao usuário (p. 31).
+
+**O que o governo empreendedor não é** (p. 31–32): não quer controlar a economia, possuir empresas ou "fazer" em larga escala; **não** é criar estatais nem buscar lucro. Quer **estimular a ação e a parceria da sociedade**: a maior parte da execução fica com a iniciativa privada, as ONGs e as OS.
+
+- Deve ser **avaliado continuamente pela sociedade** para reajustar metas e estratégias (p. 32).
+- Não é "mais governo" nem "menos governo", e sim **"melhor governo"** (p. 33).
+- Drucker, citado pelos autores: um governo forte porque **decide e dirige**, deixando o "fazer" para outros (p. 34).
+
+**Gestão pública × privada, segundo Osborne e Gaebler** (p. 35):
+
+| Público | Privado |
+| --- | --- |
+| motivação: **reeleição** | motivação: lucro |
+| recursos do **contribuinte** | recursos das compras do cliente |
+| decisão **democrática** | decisão a portas fechadas |
+| fazer "o bem" | fazer dinheiro |
+
+Por isso o setor público fica mais empreendedor sem virar empresa (p. 35).
+
+> [!tip]- Lupa: as armadilhas da banca
+> **A ideia:** o PDF avisa (p. 32) que a banca troca "parceria com a sociedade" por foco em lucro, ação empresarial, criação de estatais ou exploração de atividade econômica.
+> **Passo a passo:** "o governo empreendedor busca ampliar as empresas estatais para gerar receitas" é falso; "estimula a ação e a parceria da sociedade" é verdadeiro.
+> **Erro clássico:** confundir o princípio "gerar receitas em vez de despesas" com busca de lucro ou criação de empresas.
+
+### Os 10 princípios de Osborne e Gaebler
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Princípio | Lema e ideia (PDF p. 35–37) |
+| --- | --- |
+| **Catalisador** | "navegar em vez de remar": coordenar, regular e fomentar; a execução fica com os setores privado e voluntário |
+| **Pertence à comunidade** | "dar responsabilidade ao cidadão em vez de servi-lo": participação nas decisões e no controle |
+| **Competitivo** | competição na prestação de serviços, público × privado e público × público |
+| **Orientado por missões** | missão e objetivos no lugar das regras |
+| **De resultados** | "financiar resultados, não recursos"; efetividade, além de eficiência e eficácia |
+| **Voltado ao cliente** | atender às necessidades do cliente, não da burocracia |
+| **Empreendedor** | "gerar receitas em vez de despesas"; serviços podem ser custeados por **taxas**; olhar custo × benefício |
+| **Preventivo** | "prevenção em vez da cura" |
+| **Descentralizado** | "da hierarquia à participação e ao trabalho em equipe" |
+| **Orientado para o mercado** | mudanças por meio do mercado; incentivos para que ele siga a direção desejada |
+
+**Princípios da gestão pública empreendedora, segundo o MPOG** (p. 38): foco no resultado, autonomia e responsabilização, boas parcerias, trabalho em rede, gestão da informação, transparência, diálogo público e avaliação.
+
+> [!tip]- Lupa: o lema denuncia o princípio
+> **A ideia:** a banca dá o lema e pede o princípio, ou o contrário.
+> **Passo a passo:** "navegar em vez de remar" = catalisador; "financiar resultados" = de resultados; "gerar receitas" = empreendedor; "da hierarquia à participação" = descentralizado; "dar responsabilidade ao cidadão" = pertence à comunidade.
+> **Erro clássico:** pôr "navegar em vez de remar" no governo orientado para o mercado.
+
+### Obstáculos, participação e novas lideranças
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Fatores a combater no setor público** (PDF p. 39–40): hierarquia excessiva, descontinuidade, rotinas, burocracia, paternalismo, patrimonialismo, clientelismo e inflexibilidade.
+
+**Instrumentos de participação** (p. 41–42):
+- **Conselhos de gestão**: canais plurais e autônomos de sociedade e poder público, vinculados ao Executivo. Podem ser **consultivos** (opinam), **deliberativos** (decidem), **normativos** (fixam diretrizes) ou **fiscalizadores** (controlam a execução).
+- **Orçamento participativo**: a população decide a alocação de **parte** dos recursos; predomina no âmbito **municipal**, excepcionalmente estadual.
+
+**Novas lideranças** (p. 43–45): primeiro mudar a legislação para dar liberdade ao gestor (recursos, parcerias, recompensas), depois formar o espírito empreendedor. O líder mantém a **atenção disciplinada** da equipe diante de problemas adaptativos. **Liderança × chefia**: o líder influencia por qualidades pessoais (processo informal); o chefe usa a **posição hierárquica** (autoridade formal). Um não é necessariamente o outro.
+
+**Síntese de Paludo** (p. 46–47): o governo e o líder empreendedor são inovadores, assumem riscos calculados, buscam novas receitas, orientam-se ao mercado, à missão e aos resultados, são catalisadores, dão autonomia e cobram resultado, planejam a longo prazo, reduzem custos e monitoram resultados.
+
+> [!warning]- Pendência
+> A tabela chefe × líder (PDF p. 44) é imagem; conferir no PDF. Conselhos e orçamento participativo têm aqui só o resumo deste PDF; o detalhamento é da ficha 03.
+
+> [!info]- Ponte
+> - [[#- Processos participativos de gestão pública: conselhos de gestão, orçamento participativo, parceria entre governo e sociedade;]]: conselhos e orçamento participativo.
+> - [[P1 - Administração Geral#Função direção, liderança × chefia e bases de poder]]: liderança × chefia.
+
 ## - Gestão por resultado.
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/7. Gestão por Resultados.pdf` (doutrina citada lá: Bresser-Pereira, Pimenta, Paludo, Borges, Makón, Serra, Moore, Drucker, Paula, Osborne e Gaebler, Gespública, Schwarz). Redação própria; a página do PDF vai em cada ###.
+
+### Gerencialismo e a gestão para resultados
+- [ ] status [dom:: 0] [peso:: 2]
+
+A **gestão para resultados (GPR)** nasce dentro da **administração pública gerencial** (Nova Gestão Pública), que surge na segunda metade do século XX com a crise do Estado de bem-estar e a **crise fiscal** (PDF p. 4).
+
+- Inspirada na empresa privada, contrapõe-se ao formalismo da burocracia, mas **incorpora** princípios dela: avaliação sistemática, recompensa pelo desempenho e capacitação permanente. Acrescenta orientação ao **cidadão-cliente**, **controle por resultados** e **competição administrada** (p. 4).
+- Foco nos **fins**, não nos meios: o controle passa a ser nos resultados, e não só nos processos (p. 5).
+- **Bresser-Pereira**: orientada ao cidadão e a resultados; pressupõe confiança **real, ainda que limitada**, em políticos e servidores; usa **descentralização** e incentivo à criatividade e à inovação (p. 5).
+
+**Pimenta, 8 princípios das reformas gerenciais** (p. 6–7): foco no cidadão, descentralização (com horizontalização), accountability, desburocratização, competitividade (quebrar monopólios), ética, transparência e profissionalismo.
+
+**Três estágios da Nova Administração Pública** (p. 7–8): gerencialismo puro → *consumerism* → *public service orientation* (PSO).
+
+> [!info]- Ponte
+> - [[#- Administração Pública do modelo racional-legal ao paradigma pós burocrático;]]: os modelos burocrático e gerencial.
+> - [[#2. REFORMAS NO BRASIL]]: o PDRAE de 1995.
+
+> [!warning]- Pendência
+> A figura de eficiência, eficácia e efetividade (PDF p. 8) é imagem; conferir no PDF.
+
+### Introdução da GPR na administração federal
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Paludo** (PDF p. 8–9): a GPR é uma ferramenta de monitoramento e avaliação das ações governamentais num sistema democrático.
+
+- **Introduzida** no Brasil pela reforma de 1995 (**PDRAE**).
+- **Formalizada** na administração federal pelos **programas** do **PPA 2000–2003** ("Avança Brasil"), que organizou as ações em programas com objetivos e metas.
+- **Programa**: instrumento que organiza a ação do governo para resolver um problema, atender uma demanda ou aproveitar uma oportunidade; é medido por indicadores.
+- **Gerente de programa**: o agente responsável pelo resultado, que resolve os problemas de implementação.
+
+**Dois aspectos essenciais** da GPR, qualquer que seja o caminho (p. 9):
+- planejamento orientando a atuação administrativa, **integrado ao orçamento**;
+- **motivação do servidor** para alcançar as metas.
+
+> [!tip]- Lupa: introduzida × formalizada
+> **A ideia:** a GPR tem duas datas: entra com o PDRAE (1995) e ganha forma federal com o PPA 2000–2003.
+> **Passo a passo:** "a gestão por resultados foi formalmente introduzida na administração federal pelos programas do PPA Avança Brasil" está certo; trocar por "PPA 1996–1999" ou "Constituição de 1988" está errado.
+> **Erro clássico:** esquecer a motivação do servidor como um dos dois aspectos essenciais.
+
+### Conceito, princípios e elementos da GPR
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Conceito** (PDF p. 10): administrar priorizando os **resultados** em todas as ações de todos, para elevar o desempenho. Vale para a gestão **privada e pública**.
+
+**Borges, o que a organização decide** (p. 10):
+- os resultados são a referência-chave;
+- todos respondem pelos resultados obtidos e pelos **não obtidos** (oportunidades perdidas);
+- todas as unidades caminham juntas;
+- a ênfase é nos resultados, não nos procedimentos.
+
+**Makón, agenda de ações** (p. 11): foco nos resultados; políticas formuladas a partir do planejamento; decisão descentralizada; **flexibilização de recursos com cobrança de responsabilidade**; planejamento estratégico; mudança na formulação do orçamento; sistemas de informação e de **custos**; monitoramento, prestação de contas e avaliação; indicadores de impacto.
+
+**Serra, 6 elementos** (p. 11): estratégia; cultura; sistemas de informação para monitorar e informar a sociedade; qualidade do serviço; sistemas de contratação de gerentes públicos; informação para a decisão.
+
+**Definição de Serra** (p. 11–12): marco conceitual que facilita a direção efetiva e integrada dos processos de **criação de valor público**, com máxima eficácia, eficiência e efetividade, e com monitoramento e avaliação que trazem transparência, responsabilização e aprendizado.
+
+### Objetivos da GPR e valor público
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Serra** (PDF p. 14): a GPR é ferramenta **cultural, conceitual e operacional**.
+- **Objetivo** principal: o **resultado**.
+- **Objeto** de atenção: o **processo que assegura a criação de valor público**.
+
+**Valor público, segundo Moore** (p. 14): surge de respostas efetivas a demandas que sejam:
+- politicamente **desejáveis**, por legitimação democrática;
+- de **propriedade coletiva**;
+- geradoras de **mudanças sociais**.
+
+**Outros 3 objetivos** (Serra, p. 14–15): dar informação aos gestores para maximizar o valor criado; melhorar a **prestação de contas**; apoiar a alocação descentralizada de responsabilidades e a avaliação dos gerentes, com incentivos e sanções.
+
+"Resultado" inclui os **resultados intermediários**, como satisfação do usuário e capacitação, não só o final (p. 15).
+
+> [!tip]- Lupa: objetivo × objeto
+> **A ideia:** a GPR **quer** o resultado (objetivo), mas **mexe** no processo de criação de valor (objeto).
+> **Passo a passo:** "o objeto de atenção da GPR é o resultado final" está errado: o objeto é o processo; o resultado é o objetivo.
+> **Erro clássico:** limitar "resultado" ao impacto final, esquecendo os intermediários.
+
+### Ciclo de Drucker e benefícios da GPR
+- [ ] status [dom:: 0] [peso:: 2]
+
+**As 5 etapas de Drucker** (PDF p. 15–17):
+1. **Revisão dos objetivos organizacionais**: os gestores conhecem o planejamento estratégico.
+2. **Definição dos objetivos dos colaboradores**: gestor e liderado pactuam objetivos e prazo.
+3. **Monitoramento do processo**: reuniões periódicas antes do prazo.
+4. **Avaliação de desempenho**: no fim do período, pelo atingimento dos objetivos.
+5. **Recompensa** pelos resultados.
+
+**Benefícios** (p. 17): motivação (participar da definição engaja), comunicação e coordenação, clareza de objetivos (compromete-se mais com o que se definiu do que com o imposto), produtividade, accountability, transparência, qualidade dos serviços e mais **autonomia** das entidades pela contratualização.
+
+> [!info]- Ponte
+> - [[P1 - Administração Geral#- APO]]: o mesmo ciclo de objetivos pactuados da administração por objetivos.
+
+### Paradigma do cliente
+- [ ] status [dom:: 0] [peso:: 2]
+
+Surgiu com a **administração gerencial** (PDF p. 17–18). Para **Paula**, o governo deve atender ao cidadão, não à burocracia, com gestão da qualidade e serviços mais simples e transparentes.
+
+**Por que o órgão público "esquece" o cliente** (p. 18):
+- recebe recursos do **Legislativo e do Executivo**, não do cliente;
+- boa parte dos clientes é **cativa**, sem alternativa;
+- por isso tende a satisfazer quem dá o dinheiro.
+
+**Osborne e Gaebler**: para o prestador responder ao cliente, é preciso pôr os **recursos nas mãos do cliente** e deixá-lo escolher (p. 18).
+
+O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores, cidadãos e políticos e obtenha a accountability dos resultados (p. 18).
+
+### Contratualização de resultados
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Conceito** (PDF p. 19): ajuste entre o Poder Público e seus órgãos e entidades, ou entre ele e a sociedade civil, com **negociação de metas de desempenho**, para dar mais **flexibilidade e autonomia**. Fixa indicadores, responsabilidades, obrigações, recursos e metas: o "controle dos meios" cede ao **"controle dos fins"**.
+
+- **Instrumentos**: contrato de gestão, termo de parceria, acordo de desempenho, termo de compromisso e congêneres. O traço comum é a **pactuação de resultados** (p. 19).
+- **Dentro do Poder Público**: amplia a capacidade interna de implementar políticas setoriais de forma coordenada.
+- **Com terceiros**: relação de fomento e parceria com a sociedade civil (p. 19).
+- **Gespública**: o contrato de gestão relaciona as secretarias formuladoras às entidades vinculadas (p. 20).
+
+**Conteúdo do acordo de resultados** (p. 20): objeto e finalidade; direitos e obrigações; **autonomias gerencial, orçamentária e financeira**; critérios dos prêmios de produtividade; acompanhamento e avaliação; revisão, renovação e rescisão; penalidades; publicidade; vigência.
+
+**Objetivos** (p. 20): alinhar ao planejamento do governo, melhorar a qualidade e a transparência do gasto, facilitar o controle social, premiar quem cumpre as metas e dar flexibilidade. Para **Schwarz**, a contratualização apoia a **descentralização administrativa** (p. 20).
+
+### Modelos de gestão orientada a resultados
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Paludo, 4 modelos** (PDF p. 21–23):
+
+| Modelo | Ideia |
+| --- | --- |
+| **Orçamento por resultados** | rompe com o orçamento voltado aos meios; maior fidelidade entre o aprovado e o realizado; fortalece a democracia |
+| **APO** | o gestor negocia os objetivos com o superior e com os subordinados; motiva; prevê **remuneração variável** pelo alcance das metas |
+| **Gestão pela qualidade** | qualidade = satisfação das necessidades do cidadão |
+| **Contrato de gestão** | próximo da APO: a entidade se compromete com metas e recebe **orçamento global**; firmado pelo Executivo com entidade da administração direta ou indireta, ou com **Organização Social**; o controle passa de normativo a **de resultados** |
+
+**Características do contrato de gestão** (Paludo, p. 22–23): aumenta a **autonomia**; busca eficiência e eficácia, qualidade e menor custo; é instrumento de **planejamento estratégico**; fixa metas; alinha as políticas à atuação das agências; serve de controle de desempenho, comunicação com o ministério supervisor e comparação; é instrumento de **transparência**, prestação de contas, **controle político sobre a burocracia** e subsídio ao controle social.
+
+> [!info]- Ponte
+> - [[P1 - Administração Geral#- APO]]: a administração por objetivos.
+> - [[P1 - Direito Administrativo#- Terceiro Setor (OS, OSCIP, OSC, ...)]]: o contrato de gestão das Organizações Sociais.
+
 
 
 
@@ -389,6 +1017,9 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 ### Governança e governabilidade no setor público
 - [ ] status [dom:: 1] [peso:: 2]
 
+> [!info]- Ponte
+> O conteúdo está no Bloco A, a partir de [[#Governabilidade: conceito e dimensões]]: [[#Governança: conceito e aspectos]], [[#Governabilidade × governança]], [[#Princípios da boa governança]] e [[#Sistema e instâncias de governança (TCU)]].
+
 ### Planejamento estratégico e indicadores de desempenho
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -403,9 +1034,32 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 
 ### Gestão de riscos e controles internos
 - [ ] status [dom:: 2] [peso:: 2]
+**Modelo das três linhas de defesa** (IIA, em `inbox/RFB/Administracao-Publica/4. Governabilidade. Governança. Acco.pdf`, p. 47–48): proposto pelo Instituto dos Auditores Internos para melhorar a governança, o gerenciamento de riscos e a conformidade, definindo **papéis e responsabilidades** claros.
+
+| Linha | Quem | Papel |
+| --- | --- | --- |
+| **1ª** | gerência operacional | controles da gerência e medidas de controle interno no processo diário (Anderson e Eubanks) |
+| **2ª** | gestão de riscos, conformidade, controle financeiro, segurança, qualidade e inspeção | monitora continuamente se os controles da 1ª funcionam e lhe dá suporte |
+| **3ª** | **auditoria interna** | avaliação objetiva da governança, dos riscos e dos controles, com o **maior nível de independência** na organização, reportando ao órgão de governança e à alta administração |
+
+> [!tip]- Lupa: três linhas não é referencial completo
+> **A ideia:** o modelo só distribui papéis; não é um referencial completo de gestão de riscos, como o COSO ou a ISO 31000.
+> **Passo a passo** (FGV, RFB 2023, Q51): "um modelo que, sem ser um referencial completo, estabelece os papéis e responsabilidades de cada gestor" é o das **três linhas de defesa**.
+> **Erro clássico:** pôr a auditoria interna na 2ª linha. A 2ª é de supervisão e monitoramento pela gestão; a avaliação independente é a 3ª.
+
+> [!warning]- Pendência
+> A figura do modelo (IIA 2013, PDF p. 48) é imagem; conferir no PDF.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Controle das contratações (arts. 169 a 173)]]: as três linhas de defesa nas contratações da Lei 14.133/2021.
+> - [[#Sistema e instâncias de governança (TCU)]]: a auditoria interna como instância interna de apoio à governança.
+
 
 ### Accountability, transparência e controle social
 - [ ] status [dom:: 2] [peso:: 2]
+
+> [!info]- Ponte
+> Conceito, dimensões (Schedler) e tipos (horizontal, vertical, societal) em [[#Conceito e dimensões da accountability]] e [[#Tipos de accountability: horizontal, vertical e societal]].
 
 ### Governo digital e inovação no setor público
 - [ ] status [dom:: 2] [peso:: 2]

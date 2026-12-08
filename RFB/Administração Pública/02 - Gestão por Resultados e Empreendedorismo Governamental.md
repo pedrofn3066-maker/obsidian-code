@@ -4,23 +4,23 @@ concurso: RFB
 banca: FGV
 disciplina: Administração Pública
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Administracao-Publica/7. Gestão por Resultados.pdf
   - inbox/RFB/Administracao-Publica/md/7. Gestão por Resultados.md
   - inbox/RFB/Administracao-Publica/8. Empreendedorismo.pdf
   - inbox/RFB/Administracao-Publica/md/8. Empreendedorismo.md
-atualizado: 2026-12-05
+atualizado: 2026-12-08
 ---
 
 # 02 - Gestão por Resultados e Empreendedorismo Governamental
 
-Nota temática prioritária voltada ao fechamento de dois headings vazios no Bloco C de [[P1 - Administração e Governança Pública]] (`Gestão por resultado` e `Empreendedorismo Governamental`). Os dois arquivos somam 28 menções à FGV (19 em Gestão por Resultados e 9 em Empreendedorismo). Status das fontes mantido como `nao-lido`.
+Nota temática prioritária voltada ao fechamento de dois headings vazios no Bloco C de [[P1 - Administração e Governança Pública]] (`Gestão por resultado` e `Empreendedorismo Governamental`). Os dois arquivos somam 28 menções à FGV (19 em Gestão por Resultados e 9 em Empreendedorismo). Teoria dos dois PDFs lida e gravada em 08/12/2026.
 
 ## Pontes no cofre
 
-- [[P1 - Administração e Governança Pública#- Gestão por resultado.]]
-- [[P1 - Administração e Governança Pública#- Empreendedorismo Governamental;]]
+- [[P1 - Administração e Governança Pública#- Gestão por resultado.]] (8 ### gravados em 08/12/2026, de [[P1 - Administração e Governança Pública#Gerencialismo e a gestão para resultados]] a [[P1 - Administração e Governança Pública#Modelos de gestão orientada a resultados]]: PDF 7, p. 4–23)
+- [[P1 - Administração e Governança Pública#- Empreendedorismo Governamental;]] (8 ### gravados em 08/12/2026, de [[P1 - Administração e Governança Pública#Empreendedorismo e o empreendedor]] a [[P1 - Administração e Governança Pública#Obstáculos, participação e novas lideranças]]: PDF 8, p. 5–47)
 
 ## Tópicos centrais (sumário da fonte)
 
@@ -43,4 +43,8 @@ Nota temática prioritária voltada ao fechamento de dois headings vazios no Blo
 
 ## Pendências de leitura
 
-- Leitura integral das 54 páginas de `7. Gestão por Resultados.md` e das 71 páginas de `8. Empreendedorismo.md` (125 páginas no total) antes de alterar o status para `fichado`.
+- [x] Teoria dos PDFs 7 (p. 3–23) e 8 (p. 3–47) lida e gravada em 08/12/2026. As questões comentadas serviram só para medir a incidência.
+- [ ] Lei 10.973/2004 (com a Lei 13.243/2016): princípios e conceitos vêm da transcrição do PDF; o texto da lei não está no cofre para conferir.
+- [ ] Figuras em imagem fora da nota: eficiência, eficácia e efetividade (PDF 7, p. 8) e a tabela chefe × líder (PDF 8, p. 44).
+- [ ] Conselhos de gestão e orçamento participativo entraram só em resumo; o detalhamento é da ficha 03.
+- [ ] Nenhuma prova FGV do cofre (RFB 2023, SEFAZ-MG 2023, SEFAZ-AM 2022) cobrou gestão por resultados ou empreendedorismo governamental; conferir quando entrarem novas provas.
