@@ -11,7 +11,7 @@ Ordem de trabalho da migração SEFAZ-RS (FCC) → RFB (FGV). Painel em [[RFB]].
 
 ## O que falta (situação em 08/12/2026)
 
-Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **73 de 161 fichadas**.
+Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **74 de 161 fichadas**.
 
 | Disciplina | Questões 2023 | Fichas | Situação |
 | --- | ---: | ---: | --- |
@@ -29,7 +29,7 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **73 d
 | Administração Pública | 8 | 6/7 | Bloco A: Governabilidade e governança (12 ###) e Transparência e accountability (2 ###), mais as três linhas em Gestão de riscos (08/12); Bloco C: Gestão por resultado (8 ###) e Empreendedorismo governamental (8 ###) e Processos participativos (6 ###) (08/12); ficha 04 (Qualidade, FNQ e Gespública) gravada em `P1 - Administração Geral`, Bloco C, 14 ### (08/12; RFB 2023, Q43); ficha 05 (Atendimento, SERVQUAL, ouvidoria e Lei 13.460) no `##` novo Atendimento e qualidade em serviços de `P1 - Administração Geral`, 9 ### (08/12; sem incidência FGV); ficha 06 (LAI, transparência, governo aberto, governo eletrônico e digital) no Bloco A, 18 ### em Governo Aberto, LAI e Governo eletrônico (08/12; FGV SEFAZ-MG Q19 e SEFAZ-AM Q25); Bloco B e o resto do C vazios; Kingdon, Estado-rede e accountability dialógica (RFB 2023, Q48) sem fonte no pacote |
 | Auditoria | 8 | 0/12 | lacunas reais nas NBC TA 450/330, 610/620, 550/580 e 501 |
 | Contabilidade Geral e Pública | 8 | 0/22 | 12 fichas da Geral e 10 da Pública |
-| Economia e Finanças Públicas | 6 | 1/10 | ficha 01 (08/12, na nuvem): o cap. 22 repete o cap. 19 já absorvido; entraram em `P2 - Finanças Públicas` as classificações da dívida, os limites legais (Res. 40 e 43/2001) e as regras fiscais/RFS (2 `###` novos), e 35 questões FGV em `P1 - Macro Economia`; literais de LRF, CF (arts. 48 e 52), Lei 4.320 (art. 92) e Resoluções do Senado pendentes para o Mac. Próximas: Notas 02 a 06 |
+| Economia e Finanças Públicas | 6 | 2/10 | ficha 01 (08/12, na nuvem): o cap. 22 repete o cap. 19 já absorvido; entraram em `P2 - Finanças Públicas` as classificações da dívida, os limites legais (Res. 40 e 43/2001) e as regras fiscais/RFS (2 `###` novos), e 35 questões FGV em `P1 - Macro Economia`; literais de LRF, CF (arts. 48 e 52), Lei 4.320 (art. 92) e Resoluções do Senado pendentes para o Mac. Ficha 02 (08/12, na nuvem): o cap. 23 nunca tinha sido absorvido; 2 `###` novos em `P2 - Finanças Públicas` (Financiamento do Estado; Tipos de impostos), lastro do PDF em Teoria da tributação e Incidência e 30 questões FGV; sem literal novo. Próximas: Notas 03 a 06 |
 | Discursivas | 2 | 0/5 | Notas 02, 04 e 05 primeiro |
 
 **Ordem sugerida** (questões da prova × vazio no cofre):
