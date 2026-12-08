@@ -139,3 +139,51 @@ tags:
 >
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Federal#IPI: exclusões do conceito de industrialização (RIPI, arts. 5º e 7º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:369` e `:381` · PDF (2. IPI – Parte 1, p. 23–24)
+
+> [!question]- 07/12/2026 · P2 - Legislação Tributária Federal · tabelião e leiloeiro: IRPF obrigatório como trabalho não assalariado (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> Tabelião, notário, registrador e leiloeiro público não pagos pelo erário: renda de ==trabalho não assalariado==, ==IRPF obrigatório==, carnê-leão e livro-caixa. Não há opção pelo IRPJ nem tributação exclusiva na fonte.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IRPF]] — `MATERIAS/P2 - Legislação Tributária Federal.md:1336` e `:1344` · RIR/2018, art. 38, IV e V
+
+> [!question]- 07/12/2026 · P2 - Legislação Tributária Federal · cartão internacional: imunidade olha o contribuinte de direito (a emissora) (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> IOF do cartão internacional: quem fecha o câmbio é a ==emissora==, contribuinte de direito. Entidade imune que usa o cartão é só ==contribuinte de fato== e paga o IOF na fatura (Tema 342). A alíquota zero do art. 15-B, VIII, é só para entes públicos, autarquias e fundações.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6532-6533` · RIOF, art. 15-B, VII e VIII · FGV 2023 RFB Q42
+
+> [!question]- 07/12/2026 · P2 - Legislação Tributária Federal · operações da administração direta não se sujeitam ao IOF (análise enxuta do lote P4 da /slot S5)
+> **Explicação do Tutor:**
+> IOF e entes públicos: ==administração direta== fica fora do IOF sem condição; ==autarquias e fundações== (e templos, partidos, sindicatos, educação e assistência) só nas operações vinculadas às finalidades essenciais. Igreja assistencial importando bens para seus fins: imune também na importação (Tema 336).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | IOF |
+> > | --- | --- |
+> > | Administração direta (União, Estados, DF, Municípios) | fora, sem condição |
+> > | Autarquias, fundações públicas, templos, partidos, sindicatos, educação e assistência | fora só se vinculada às finalidades essenciais |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6530` e `:6537` · `:275` (Tema 336)
+
+> [!question]- 07/12/2026 · P2 - Legislação Tributária Federal · álcool é fato gerador na venda interna; exportação não incide (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> CIDE-Combustíveis: fatos geradores = ==importação e comercialização no mercado interno== de gasolina, diesel, querosenes, óleos combustíveis, GLP e ==álcool etílico combustível==. Exportação: não incide. Contribuintes: produtor, formulador (só PJ) e importador (PF ou PJ).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:7120`, `:7122` e `:7124` · Lei 10.336/2001, art. 3º, caput e § 2º
+
+> [!question]- 07/12/2026 · P2 - Legislação Tributária Federal · exportação por conta e ordem: prazo de 30 dias da contratação (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> Exportação ==por conta e ordem==: o contratante (produtor ou revendedor) é o exportador para efeitos fiscais, se a exportação ocorrer em ==30 dias da contratação==. Data da exportação = data da declaração de exportação apresentada pela trading.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:209` · RIPI, art. 19-A
+
+> [!question]- 07/12/2026 · P2 - Legislação Tributária Federal · notário e registrador: pessoa física, carnê-leão e livro-caixa (reincidente) (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> Notário, registrador, tabelião e leiloeiro não pagos pelo erário: ==IRPF==, ==carnê-leão== e livro-caixa; usuário pessoa física não retém. Exclusivo na fonte é outro regime (13º, PLR, prêmios).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IRPF]] — `MATERIAS/P2 - Legislação Tributária Federal.md:1344` e `:1336` · RIR/2018, art. 38

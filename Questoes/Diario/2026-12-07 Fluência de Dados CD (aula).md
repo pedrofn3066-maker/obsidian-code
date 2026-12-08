@@ -5,9 +5,11 @@ materia: "Fluência de Dados CD"
 bloco: "Fluência de Dados"
 assuntos:
   - "Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais"
+  - "Aprendizado de máquina: tipos de aprendizado e tipos de problema"
+  - "XML"
 slot:
-total: 1
-acertos: 1
+total: 9
+acertos: 9
 tempo_min:
 erro_tipo:
 banca: FGV

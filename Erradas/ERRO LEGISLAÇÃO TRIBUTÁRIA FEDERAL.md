@@ -20,7 +20,7 @@ tags:
 
 ### 07/12
 
-> [!calendar]- 📅 07/12/2026 (15 dúvidas · clique para expandir)
+> [!calendar]- 📅 07/12/2026 (21 dúvidas · clique para expandir)
 > > [!question]- 07/12 11:28 · Legislação Tributária Federal · Treino de IPI: alteração de alíquotas por decreto pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — são 30 pontos somados, não 30% da alíquota
 > > O produto X tem alíquota de 12% na TIPI. Por razões de política econômica, o Presidente da República quer majorá-la por decreto. Nos limites do Regulamento do IPI, o decreto pode:
 > >
@@ -360,3 +360,141 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IPI: exclusões do conceito de industrialização (RIPI, arts. 5º e 7º)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:369` e `:381` · PDF (2. IPI – Parte 1, p. 23–24)
+>
+> > [!question]- 07/12 21:44 · Legislação Tributária Federal · Treino de IRPF pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — tabelião e leiloeiro: IRPF obrigatório como trabalho não assalariado
+> > Ana, tabeliã, e Bruno, leiloeiro público, não são remunerados pelos cofres públicos. Diante desse cenário, é **correto** afirmar que suas rendas
+> >
+> > (A) podem ser tributadas pelo IRPJ, por opção pelo lucro presumido.
+> > (B) <mark style="background:#affad1">são tributadas obrigatoriamente pelo IRPF, como trabalho não assalariado.</mark>
+> > (C) seguem regimes diferentes: a de Ana vai ao IRPJ, e a de Bruno, ao IRPF.
+> > (D) são isentas, por decorrerem de delegação de serviço público.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">são tributadas exclusivamente na fonte, pelo cartório e pelo comitente.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Tabelião e leiloeiro público não remunerados pelo erário têm renda de ==trabalho não assalariado==: vai <span class="g-comp">obrigatoriamente ao IRPF</span>, com carnê-leão e livro-caixa, <span class="g-cond">sem opção</span> por lucro real ou presumido. **(E)** erra: não há tributação exclusiva na fonte; quem recebe de pessoa física recolhe pelo carnê-leão.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Exclusivo na fonte é outro regime (13º, PLR, prêmios); trabalho não assalariado de PF vai ao carnê-leão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPF]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1336` e `:1344` · RIR/2018, art. 38, IV e V
+>
+> > [!question]- 07/12 21:44 · Legislação Tributária Federal · Treino de IOF pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — cartão internacional: imunidade olha o contribuinte de direito (a emissora)
+> > O Hospital Alfa, com CEBAS, dá a seus médicos um cartão de crédito corporativo internacional para custear estadia num curso no exterior. Sobre o IOF nesses gastos, assinale a afirmativa **correta**.
+> >
+> > (A) Não incide, pois a titular do cartão é entidade imune.
+> > (B) Incide, pois os gastos não se ligam às finalidades essenciais da entidade.
+> > (C) Não incide, por se tratar de operação de crédito externo.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Incide, pois o IOF não é imposto sobre patrimônio, renda ou serviços e escapa da imunidade.</mark>
+> > (E) <mark style="background:#affad1">Incide, pois o contribuinte é a emissora do cartão, e a entidade só suporta o encargo na fatura.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A imunidade protege o ==contribuinte de direito==. No cartão internacional, a operação tributada é o <span class="g-comp">câmbio da emissora</span>; o hospital só vê o imposto repassado na fatura (contribuinte de fato). **(D)** erra o motivo: o IOF não fica fora da imunidade por sua natureza; ele incide porque o hospital não é parte do câmbio.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Certo resultado (incide) com o motivo errado: a FGV põe as duas versões lado a lado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6532-6533` · RIOF, art. 15-B, VII e VIII · FGV 2023 RFB Q42
+>
+> > [!question]- 07/12 21:44 · Legislação Tributária Federal · Treino de IOF pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — operações da administração direta não se sujeitam ao IOF
+> > Há três situações: (i) a Igreja Gama, que se caracteriza como instituição de assistência social, importa bens para seus objetivos estatutários; (ii) a Secretaria de Fazenda do Estado Ômega (administração direta) faz uma operação financeira; (iii) a Autarquia Delta faz uma operação financeira. Diante desse cenário, é **correto** afirmar que
+> >
+> > (A) a Igreja Gama não tem imunidade na importação, pois a imunidade só alcança impostos sobre patrimônio, renda e serviços.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a Igreja Gama tem imunidade na importação, mas a operação da Secretaria se sujeita ao IOF como a de qualquer contribuinte.</mark>
+> > (C) <mark style="background:#affad1">a Igreja Gama pode ter imunidade sobre os impostos na importação desses bens, e a operação da Secretaria não se sujeita ao IOF.</mark>
+> > (D) a operação da Secretaria só escapa do IOF se estiver vinculada às finalidades essenciais do ente.
+> > (E) a operação da Autarquia Delta escapa do IOF mesmo sem vínculo com as finalidades essenciais.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O RIOF tira do IOF as operações dos ==órgãos da administração direta== de todos os entes <span class="g-cond">sem condição</span>; autarquias, fundações, templos, partidos, sindicatos e entidades de educação e assistência só as <span class="g-cond">vinculadas às finalidades essenciais</span>. **(B)** acerta a Igreja (Tema 336), mas sujeita a Secretaria ao IOF.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | IOF |
+> > > | --- | --- |
+> > > | Administração direta (União, Estados, DF, Municípios) | fora, sem condição |
+> > > | Autarquias, fundações públicas, templos, partidos, sindicatos, educação e assistência | fora só se vinculada às finalidades essenciais |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A condição das finalidades essenciais é das autarquias e entidades; a administração direta não tem condição (D e E trocam isso).
+> >
+> > > [!quote]- 📜 Texto literal — RIOF, art. 2º, § 3º
+> > > Não se submetem à incidência do imposto de que trata este Decreto as operações realizadas por órgãos da administração direta da União, dos Estados, do Distrito Federal e dos Municípios, e, desde que vinculadas às finalidades essenciais das respectivas entidades, as operações realizadas por: I - autarquias e fundações instituídas e mantidas pelo Poder Público; (...)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6530` e `:6537` · `:275` (Tema 336)
+>
+> > [!question]- 07/12 23:00 · Legislação Tributária Federal · Treino de CIDE-Combustíveis pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — álcool é fato gerador na venda interna; exportação não incide
+> > A Usina Ômega vende álcool etílico combustível no mercado interno e também o exporta. Diante desse cenário, é **correto** afirmar que
+> >
+> > (A) <mark style="background:#affad1">a venda interna do álcool é fato gerador da CIDE, mas a CIDE não incide sobre a receita de exportação.</mark>
+> > (B) o álcool está fora do campo da CIDE, por não ser derivado de petróleo.
+> > (C) a CIDE incide também sobre a receita de exportação do álcool.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">só a importação de álcool é fato gerador da CIDE.</mark>
+> > (E) como a alíquota do álcool está zerada, não há fato gerador.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A CIDE-Combustíveis tem dois fatos geradores para cada produto da lista, inclusive o ==álcool etílico combustível==: a <span class="g-cond">importação</span> e a <span class="g-cond">comercialização no mercado interno</span>. Sobre a receita de exportação ela não incide. **(D)** corta a venda interna, que também é fato gerador.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Álcool com alíquota zerada continua sendo fato gerador (a incidência existe).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 10.336/2001, art. 3º, caput, VI, e § 2º
+> > > Art. 3º A Cide tem como fatos geradores as operações, realizadas pelos contribuintes referidos no art. 2º, de importação e de comercialização no mercado interno de: (...) VI - álcool etílico combustível. (...) § 2º A Cide não incidirá sobre as receitas de exportação, para o exterior, dos produtos relacionados no caput deste artigo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:7120`, `:7122` e `:7124` · Lei 10.336/2001, art. 3º, caput e § 2º
+>
+> > [!question]- 07/12 23:00 · Legislação Tributária Federal · Treino de IPI pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — exportação por conta e ordem: prazo de 30 dias da contratação
+> > A Indústria Sigma contrata a Trading Alfa para exportar seus produtos **por conta e ordem**. Diante desse cenário, para efeitos fiscais, é **correto** afirmar que
+> >
+> > (A) a trading é sempre a exportadora, e Sigma perde a imunidade.
+> > (B) a imunidade se comprova com a nota fiscal de saída para a trading.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Sigma é considerada exportadora, desde que a exportação ocorra em até 90 dias da contratação.</mark>
+> > (D) a data da exportação é a da contratação da trading.
+> > (E) <mark style="background:#affad1">Sigma é considerada exportadora, desde que a exportação ocorra em 30 dias da contratação da trading.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Na exportação por conta e ordem, para efeitos fiscais o ==exportador é o produtor ou revendedor que contratou== a trading, como se o produto saísse imune dele, desde que a exportação ocorra em <span class="g-prazo">30 dias</span> da contratação. A data da exportação é a da declaração de exportação. **(C)** troca o prazo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Prazo de 30 dias contado da contratação da exportadora; a data da exportação é a da declaração, não a da contratação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:209` · RIPI, art. 19-A
+>
+> > [!question]- 07/12 23:00 · Legislação Tributária Federal · Treino de IRPF pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — notário e registrador: pessoa física, carnê-leão e livro-caixa (reincidente)
+> > Sobre a tributação do notário e do registrador não remunerados pelos cofres públicos, é **correto** afirmar que
+> >
+> > (A) podem optar pelo lucro presumido se a serventia faturar acima de certo limite.
+> > (B) são tributados pelo IRPJ, por exercerem atividade econômica organizada.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a renda é tributada exclusivamente na fonte, retida pelos usuários do serviço.</mark>
+> > (D) <mark style="background:#affad1">são tributados na pessoa física, com carnê-leão e livro-caixa, sem opção por lucro real ou presumido.</mark>
+> > (E) são isentos, por exercerem função pública delegada.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Renda de ==trabalho não assalariado== recebida de pessoa física não tem retenção: o próprio profissional recolhe pelo <span class="g-comp">carnê-leão</span>, com livro-caixa, na pessoa física e <span class="g-cond">sem opção</span> pelo IRPJ. **(C)** repete o erro da P4: tributação exclusiva na fonte é regime de outros rendimentos (13º, PLR, prêmios).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: 2ª vez no mesmo dia marcando 'exclusivamente na fonte' (P4 item 6 e P5 item 15).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPF]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1344` e `:1336` · RIR/2018, art. 38

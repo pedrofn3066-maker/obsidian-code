@@ -19,7 +19,7 @@ causa: "ilusão de saber"
 nivel: "intermediário"
 lote: "P7"
 situacao: dominado
-volta_em: 2026-12-06
+volta_em: 2026-12-22
 erros_heading: 4
 ---
 # número contínuo é regressão, não classificação

@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "R3"
-situacao: acertou depois
-volta_em: 2026-12-05
+situacao: dominado
+volta_em: 2026-12-14
 erros_heading: 5
 ---
 # chaves: simétrica n(n−1)/2, assimétrica 2n

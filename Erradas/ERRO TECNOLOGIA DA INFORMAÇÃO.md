@@ -20,6 +20,38 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 07/12
+
+> [!calendar]- 📅 07/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 07/12 23:00 · Tecnologia da Informação · Treino de ICP-Brasil pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — AC-Raiz é o ITI; A1 dura 1 ano e é gerado em software
+> > Na ICP-Brasil, é **correto** afirmar que
+> >
+> > (A) <mark style="background:#affad1">a AC-Raiz é o ITI; o certificado dela é autoassinado, e ela certifica as ACs de nível imediatamente subsequente.</mark>
+> > (B) a AC-Raiz emite certificados diretamente aos usuários finais.
+> > (C) a AR emite o certificado depois da identificação presencial.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o certificado A1 tem validade máxima de 5 anos e tem o par de chaves gerado em hardware.</mark>
+> > (E) na Web of Trust, a confiança é hierárquica e centralizada numa raiz.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A cadeia da ICP-Brasil é hierárquica: a ==AC-Raiz (ITI)== tem certificado autoassinado e certifica só as ACs do <span class="g-comp">nível imediatamente subsequente</span>. **(D)** mistura os tipos: o A1 é gerado em <span class="g-cond">software</span> e vale no máximo <span class="g-num">1 ano</span>; 5 anos em hardware é o A3.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tipo | Geração | Validade máxima |
+> > > | --- | --- | --- |
+> > > | A1 | software | 1 ano |
+> > > | A2 | software | 2 anos |
+> > > | A3 | hardware | 5 anos |
+> > > | A4 | hardware | 6 anos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A1 = 1 ano em software; o 5 anos em hardware é do A3.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:505` e `:511-514`
+
 ### 04/12
 
 > [!calendar]- 📅 04/12/2026 (6 dúvidas · clique para expandir)

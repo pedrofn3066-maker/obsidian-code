@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "1"
-situacao: acertou depois
-volta_em: 2026-11-18
+situacao: dominado
+volta_em: 2026-12-14
 erros_heading: 5
 ---
 # segurança depende de força do algoritmo, sigilo e comprimento da chave; algoritmo é público

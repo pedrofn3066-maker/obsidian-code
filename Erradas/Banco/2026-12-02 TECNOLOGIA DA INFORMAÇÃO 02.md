@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "R4"
-situacao: ainda errando
-volta_em: 2026-12-03
+situacao: acertou depois
+volta_em: 2026-12-11
 erros_heading: 5
 ---
 # assimétrica: par de chaves por pessoa, 2n

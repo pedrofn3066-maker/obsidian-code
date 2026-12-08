@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 07/12
+
+> [!question]- 07/12/2026 · P2 - Tecnologia da Informação · AC-Raiz é o ITI; A1 dura 1 ano e é gerado em software (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> ICP-Brasil: ==AC-Raiz = ITI==, certificado autoassinado, certifica as ACs de 1º nível; AC emite para o usuário; ==AR não emite==. Tipos: A1 software 1 ano; A2 software 2; A3 hardware 5; A4 hardware 6.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo | Geração | Validade máxima |
+> > | --- | --- | --- |
+> > | A1 | software | 1 ano |
+> > | A2 | software | 2 anos |
+> > | A3 | hardware | 5 anos |
+> > | A4 | hardware | 6 anos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] — `MATERIAS/P2 - Tecnologia da Informação.md:505` e `:511-514`
+
 ### 04/12
 
 > [!question]- 04/12/2026 · P2 - Tecnologia da Informação · cold site é inativo e tem pequeno intervalo de indisponibilidade (análise enxuta do lote P5 da /slot S5)

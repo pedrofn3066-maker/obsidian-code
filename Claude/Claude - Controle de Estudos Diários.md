@@ -67,11 +67,26 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
 >   * **Assunto:** qualquer produto por encomenda: além da oficina, mão de obra de pelo menos 60% (lote P2 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** tabelião e leiloeiro: IRPF obrigatório como trabalho não assalariado (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** cartão internacional: imunidade olha o contribuinte de direito (a emissora) (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** operações da administração direta não se sujeitam ao IOF (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** álcool é fato gerador na venda interna; exportação não incide (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** exportação por conta e ordem: prazo de 30 dias da contratação (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** notário e registrador: pessoa física, carnê-leão e livro-caixa (reincidente) (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** simplificado paga débitos pela ordem do documento fiscal, não da liquidação (lote P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
 >   * **Assunto:** informações do DF-e constituem confissão do valor devido (lote P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** AC-Raiz é o ITI; A1 dura 1 ano e é gerado em software (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
 
 > [!calendar]- 📅 06/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]

@@ -25,9 +25,16 @@ assuntos:
   - "IRPF: isenções previdenciárias - maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)"
   - "IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)"
   - "IRPF: menores, outros incapazes e alimentos (RIR/2018, arts. 3º e 4º; STF, ADI 5.422)"
+  - "IPI: estabelecimento industrial (RIPI, arts. 8º e 609)"
+  - "IRPF"
+  - "IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)"
+  - "IPI: imunidades subjetivas e contribuinte de fato"
+  - "CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)"
+  - "CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)"
+  - "IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)"
 slot:
-total: 32
-acertos: 17
+total: 46
+acertos: 25
 tempo_min:
 erro_tipo: desconhecimento
 banca: FGV
@@ -48,5 +55,9 @@ obs: "Gerado de Questoes/Aula/2026-12-07.md pela /aula. Itens inéditos curtos, 
 - IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002) — 0/1
 - IRPF: isenções previdenciárias - maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627) — 1/2
 - IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40) — 0/1
+- IRPF — 1/3
+- IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII) — 1/3
+- CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º) — 1/2
+- IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A) — 0/1
 
 Log completo: [[2026-12-07]] (`Questoes/Aula/`).

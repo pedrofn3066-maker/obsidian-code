@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-03
+situacao: acertou depois
+volta_em: 2026-12-11
 erros_heading: 5
 ---
 # simétrica n(n−1)/2; assimétrica 2n
