@@ -610,6 +610,145 @@ No modelo keynesiano simples (curto prazo, preços rígidos e capacidade ociosa)
 > ![[Excalidraw/Macro Economia/Grafico - modelo keynesiano cruz e multiplicador.svg]]
 > *Figura ilustrativa (sem lastro de prova). Atenção FCC: na função consumo, $c_1 < 1$ explica por que existe poupança positiva com o aumento da renda; já o Teorema de Haavelmo derruba a pegadinha de que $\Delta G = \Delta T$ teria efeito nulo sobre o PIB.*
 
+**Lastro do PDF de Economia (Estratégia, Economia e Finanças Públicas para Receita Federal, cap. 18 "Ciclos econômicos e estabilização: modelo keynesiano", prof. Celso Natale).** O que está acima confere com o PDF: Y = DA = C + I + G + (X − M) (p. 3–10), função consumo C = Cₐ + cY_d e poupança S = (1 − c)Y_d − Cₐ (p. 4–7), multiplicador completo kₐ = 1/(1 − c + ct + m) e da tributação k_T = −c/(1 − c + ct + m) (p. 11–16, 29). O que o texto acima não tinha:
+
+- **Hiato e política anticíclica (p. 21–24).** Ao afirmar que a <mark>demanda efetiva</mark> determina a renda, Keynes legitimou a participação do governo. DA acima do produto de pleno emprego = <mark>hiato inflacionário</mark>; abaixo = <mark>hiato recessivo</mark>. Para gastar mais, o governo pode (1) aumentar a arrecadação, (2) emitir moeda ou (3) endividar-se. Na recessão: reduzir tributos, expandir o crédito e aumentar gastos; na prosperidade, o inverso.
+- **Por que há ciclos, para Keynes (p. 22).** A economia alterna expansão e recessão (pico e vale). O motor é a <mark>instabilidade do investimento</mark>, que depende das expectativas de lucro, e o multiplicador espalha a variação pela renda e pelo emprego. A economia pode ficar muito tempo presa num <mark>equilíbrio com desemprego</mark>, sem correção espontânea.
+- **Gasto × tributo (p. 23–24).** Os multiplicadores só diferem no numerador (1 contra −c), e c < 1: <mark>a política fiscal via gastos é mais efetiva que via redução de tributos</mark>, porque o corte de imposto não vira consumo integral. Países mais pobres têm PMgC maior, logo multiplicador maior (CEBRASPE/ANM 2025, Errado).
+- **Salários keynesianos (p. 16–18).** Os trabalhadores sofrem de <mark>ilusão monetária</mark>: o salário relevante para eles é o <mark>nominal</mark> (w), não o real (w/P). Os salários são <mark>rígidos para baixo</mark>, sobretudo pelo interesse no salário relativo e pela sindicalização; com salário alto demais, há desemprego, em vez do ajuste do modelo clássico.
+- **Oferta agregada keynesiana (p. 18–19).** Com <mark>alto desemprego</mark>, a OA é <mark>horizontal</mark>: a empresa contrata sem subir salário, e o aumento da DA eleva só a renda (crescimento real). Com <mark>baixo desemprego</mark>, a OA é <mark>positivamente inclinada</mark>: salários e custos marginais sobem, e o aumento da DA eleva renda e preços. No modelo clássico a OA é vertical, e o aumento da DA só eleva preços (CESGRANRIO/CEFET 2014, gab. E, p. 20–21).
+- **Moeda e juros (p. 24–28).** Para Keynes, a moeda afeta a renda pela <mark>taxa de juros</mark>, que move o investimento. Três motivos da demanda por moeda: <mark>transação</mark> e <mark>precaução</mark> (variam com a renda) e <mark>especulação</mark> (varia inversamente com os juros). Cada indivíduo tem uma <mark>taxa de juros crítica</mark>: abaixo dela, espera alta dos juros e retém moeda; acima, compra títulos. Na <mark>armadilha da liquidez</mark> (trecho horizontal da demanda especulativa), a política monetária é ineficaz.
+
+> [!tip]- Lupa: gasto, tributo e orçamento equilibrado, os três multiplicadores lado a lado
+> **1. O que é.** Com tributo autônomo e sem t nem m: k_G = 1/(1 − c), k_T = −c/(1 − c) e, somando, ΔG = ΔT dá multiplicador 1 (ΔY = ΔG) (PDF, p. 22–23).
+> **2. Por que a banca cobra.** A FGV pede o efeito de ΔG = ΔT, mas às vezes com **imposto proporcional à renda (t)**. Aí o resultado não é 1. Na ALEGO 2026, com c = 0,8 e t = 0,25, o denominador é 1 − 0,8 + 0,8 × 0,25 = 0,4, então k = 2,5 e k_T = −2: ΔG = ΔT₀ = 100 dá ΔY = 250 − 200 = **50**, e não 100 (PDF, p. 44–45).
+> **3. Como reconhecer.** Primeiro veja se há t ou m no enunciado. Se não houver, ΔG = ΔT vale ΔY = ΔG. Se houver, calcule os dois multiplicadores com o denominador completo e some. Em módulo, k_T é sempre menor que k_G.
+
+> [!example]- Cobrado em prova — FGV (cap. 18, modelo keynesiano)
+> - **Renda de equilíbrio (contas):** ALEGO 2026 (Y = 1.000, C = 800 → I = 200, gab. E); ALEP 2024 (C = 200 + 0,8Y_d, T = 0,5Y, I = 100, G = 200, X − M = 100 → Y = 1.000, gab. B); ALETO 2024 (sem Cₐ, c = 0,8, I + G = 300 → Y = 1.500, gab. E); TCE-PA 2024 (C = 50 + 0,5Y, I passa a 200 → k = 2 e Y = 500, gab. D); Câmara 2023 (economia aberta com I = 200 − 500i → Y = 1.200 e resultado orçamentário T − G = 20, gab. A); EPE 2022 (I = 5 − 0,3Y → Y = 25, gab. B); SEFAZ-ES 2022 (Cₐ = 100, PMgP = 0,1, I = 200 → Y = 3.000, c = 0,9 e k = 10, gab. A); TJ-RO 2021 (c = 0,5, t = 0,2, m = 0,4 → Y = 700, saldo comercial 20 e multiplicador 1, gab. A); ALERO 2018 (Y = 500 e saldo 150, gab. A); TJ-RO 2015 (C = 100 + 0,2Y com c = 0,4 → t = 50% e Y = 150, gab. C); TJ-AM 2013 (Y = 10, gab. C); DPE-RJ 2014 (Y = 600, gab. A); **SEFAZ-RJ 2011, Auditor Fiscal** (Y = 500, C = 490, X − M = −20, todas verdadeiras, gab. D) (PDF, p. 43–66).
+> - **Multiplicador:** ALEGO 2026 (ΔG = ΔT₀ = 100 com t → ΔY = 50, gab. C; ver a lupa); SES-MT 2024 (c = 0,75 → k = 4 e ΔY = 400, gab. D); ALEMA 2023 (c = 0,5 → k_G = 2 e k_T = 1 em módulo, gab. D); PC-AM 2022 (k = 2, ΔI = 2 → ΔY = 4, gab. E); Câmara 2024 (V-V-F-V: o multiplicador de tributos é menor que o de gastos; ΔG = ΔT **não** anula o efeito; quanto maior a PMgC, maior o multiplicador, gab. C) (PDF, p. 44–54).
+> - **O que aumenta ou reduz a renda:** Pref. Salvador 2017 (renda maior quando a PMgC se aproxima de 1, gab. A); COMPESA 2016 (mais m e menos c reduzem a renda, gab. C); TCM-SP 2015 (o multiplicador aumenta quando a propensão a importar diminui, gab. C); IBGE 2017 (mais propensão a importar reduz a renda de equilíbrio, gab. A) (PDF, p. 59–62).
+> - **Conceito:** **Pref. Rio 2023, Fiscal de Rendas** (gab. D): no modelo keynesiano, **não** é propriedade da função consumo ser afetada pela taxa de juros e pelo estoque de riqueza; os juros afetam o investimento. SUDENE 2013 (gab. D): a doutrina keynesiana fez do orçamento instrumento sistemático de <mark>política fiscal</mark> (PDF, p. 52–53 e 64).
+
+> [!example]- Cobrado em prova — FGV (cap. 19, política fiscal ao longo do ciclo)
+> - **FGV 2026 · TCE-SC · Auditor de Controle Externo (gab. B):** para os keynesianos, a política fiscal é anticíclica, opera via gastos e tributos e não sustenta o produto acima do potencial no longo prazo. Erradas: nos ciclos reais a fiscal **não** é irrelevante (tributos mudam incentivos e a oferta); com câmbio fixo e mobilidade perfeita a fiscal é **muito eficaz**; na armadilha da liquidez quem perde eficácia é a **monetária** (PDF 19, p. 32–33).
+> - **FGV 2025 · MPU · Perito em Economia (gab. C):** o déficit nominal subiu de 2% para 6% do PIB na recessão, mas o <mark>déficit ciclicamente ajustado</mark> ficou em 3%: o aumento veio do ciclo (estabilizadores automáticos), sem mudança da política fiscal subjacente (PDF 19, p. 33–34).
+> - **FGV 2024 · TJ-MT · Economia (gab. E):** na recessão, política fiscal expansionista, com mais gastos e/ou menos tributos (PDF 19, p. 34–35).
+> - **FGV 2024 · STN · Auditor Federal de Finanças e Controle (gab. E, I, II e III):** o orçamento anticíclico tem déficit na recessão e superávit na prosperidade; na pandemia evitou os inconvenientes do orçamento equilibrado (PDF 19, p. 36).
+> - **FGV 2022 · Senado Federal · Consultor Legislativo (gab. C):** com impostos progressivos, os déficits se ajustam sozinhos ao ciclo (estabilizador automático). A emissão que só acompanha o aumento da demanda por moeda não gera inflação (PDF 19, p. 37).
+> - **FGV 2022 · Senado Federal · Consultor Legislativo (gab. A):** para os keynesianos, o orçamento deficitário promove o crescimento pelo efeito na demanda agregada. Os novos clássicos, com expectativas racionais, **não** recomendam fiscal anticíclica e defendem orçamento equilibrado como regra (PDF 19, p. 37–38).
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]: OA vertical no longo prazo e a OA de Lucas (preço flexível), que contrasta com a rigidez keynesiana.
+> - [[P1 - Macro Economia#Curva LM: demanda por moeda, inclinação e deslocamentos]]: a demanda por moeda e a armadilha da liquidez no IS-LM.
+> - [[P1 - Macro Economia#- Política Fiscal e Monetária;]]: estabilizadores automáticos e a equivalência ricardiana citados nas questões do Senado.
+
+### Ciclos econômicos: fases e indicadores
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte deste heading e dos dois seguintes: Estratégia, Economia e Finanças Públicas para Receita Federal, cap. 19 "Ciclos econômicos: ciclos reais e neokeynesianos" (prof. Celso Natale), com base no cap. 12 da Macroeconomia de Richard Froyen. As páginas citadas são as do PDF.*
+
+**Ciclo econômico (p. 3).** Flutuação da atividade econômica <mark>agregada</mark> em torno da tendência de longo prazo, com alternância de expansão e contração que atingem vários setores ao mesmo tempo. ⚠️ Queda de vendas de sorvete no inverno é <mark>sazonalidade</mark>, não ciclo. Os ciclos são <mark>recorrentes, mas não periódicos</mark> (sem duração fixa).
+
+| Fase | Começa | Termina | Atividade |
+| --- | --- | --- | --- |
+| Expansão (o início, logo após o vale, é a <mark>recuperação</mark>) | no vale | no pico | crescendo |
+| Contração ou recessão | no pico | no vale | caindo |
+
+- <mark>Pico</mark> (auge) é o ponto máximo; <mark>vale</mark> (fundo), o mínimo. Recessão muito profunda ou longa é <mark>depressão</mark>, como a dos anos 1930 (p. 3–4).
+- **Quando há recessão (p. 4).** A <mark>recessão técnica</mark> (dois trimestres seguidos de queda do PIB) é convenção da imprensa, não definição oficial. O NBER (EUA) olha profundidade, difusão e duração. No Brasil, a datação cabe ao <mark>Codace</mark>, criado pela FGV em 2004: a recessão de 2014-2016 foi do 2º tri de 2014 ao 4º tri de 2016 (11 trimestres); a da pandemia começou após o pico do 4º tri de 2019 e durou dois trimestres.
+
+| Indicador | Move-se | Serve para | Exemplos do PDF |
+| --- | --- | --- | --- |
+| <mark>Antecedente</mark> | antes da atividade | prever os pontos de virada | índices de confiança e expectativas, bolsa, juros futuros, encomendas à indústria |
+| <mark>Coincidente</mark> | junto | mostrar a fase atual | PIB, produção industrial, varejo, emprego e renda real, IBC-Br |
+| <mark>Defasado</mark> | depois | confirmar a fase | <mark>taxa de desemprego</mark>, duração média do desemprego, inflação de serviços, inadimplência |
+
+- A FGV e o The Conference Board criaram o <mark>IACE</mark> (antecedente; 8 componentes: swap DI pré de 360 dias, Ibovespa, expectativas da Indústria, dos Serviços e do Consumidor, produção de duráveis, termos de troca e quantum exportado) e o <mark>ICCE</mark> (coincidente) (p. 5).
+- Variáveis <mark>pró-cíclicas</mark> sobem na expansão (produção, consumo, investimento, emprego); <mark>anticíclicas</mark> fazem o contrário (desemprego) (p. 5).
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#Modelo Keynesiano.]]: a explicação keynesiana do ciclo (instabilidade do investimento) e a política anticíclica.
+
+### Teoria dos ciclos reais (novos clássicos)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Origem e premissas (p. 5–6).** Desenvolvimento da teoria clássica (às vezes, 2ª geração novo-clássica); defende participação <mark>mínima do Estado</mark>. Premissas: (1) os agentes <mark>otimizam</mark> (maximizam utilidade; expectativas racionais); (2) os <mark>mercados se equilibram</mark>, logo o <mark>desemprego é sempre voluntário</mark>. As flutuações vêm de mudanças nas oportunidades reais, todas do lado da <mark>oferta</mark>: choques de tecnologia, mudanças ambientais, preços relativos (reais) dos insumos importados, carga tributária; também mudanças nas preferências entre lazer e trabalho. ⚠️ <mark>Choques monetários têm efeito só nominal</mark>, mesmo no curto prazo.
+
+**O modelo (p. 6–10).** Indivíduos idênticos; um deles é o "representativo". Equações do PDF:
+
+| Equação | Leitura |
+| --- | --- |
+| Uₜ = U(Cₜ, Dₜ) | utilidade do consumo e do lazer (D) |
+| Yₜ = zₜF(Kₜ, Lₜ) | z = choque de oferta (z > 1 positivo; entre 0 e 1 negativo) |
+| Yₜ = Cₜ + Sₜ | renda vai para consumo ou poupança |
+| Kₜ₊₁ = Sₜ + (1 − d)Kₜ | poupança de hoje + capital depreciado = capital de amanhã |
+
+- O capital é variável <mark>mesmo no curto prazo</mark>. Choque tecnológico positivo desloca a função de produção para cima, e o indivíduo, percebendo a maior produtividade, <mark>trabalha mais</mark> (p. 8–9).
+- Choque visto como <mark>temporário</mark> → poupa grande parte da renda extra → mais capital e mais produto no período seguinte. Visto como <mark>permanente</mark> → menos incentivo a poupar, mais consumo. Assim o modelo explica a <mark>persistência</mark> dos ciclos (p. 9).
+- Juros maiores também levam a ofertar mais trabalho (mecanismo <mark>intertemporal</mark>) (p. 10).
+
+**Políticas (p. 10).** Intervenção para atenuar ciclos é <mark>subótima</mark>. Política monetária: só controle da inflação, com crescimento lento, controlado e constante da oferta de moeda. Política fiscal: afeta produto e emprego pelo lado da <mark>oferta</mark> (alíquotas mudam a oferta de trabalho), e deve arrecadar só o necessário às funções essenciais com a menor distorção possível; daí a conclusão inesperada de financiar o governo por <mark>senhoriagem</mark>, que distorceria menos.
+
+**Críticas (p. 10–11).** (1) Os choques de tecnologia não são grandes o bastante para explicar as flutuações (costumam ser setoriais e se compensar); (2) o emprego não se explica só por escolha voluntária: exigiria elasticidade da oferta de trabalho ao salário real muito alta.
+
+> [!tip]- Lupa: ciclos reais × keynesianos, em uma tabela
+> **1. O que é.** São duas respostas opostas à pergunta "por que a economia oscila?".
+> **2. Por que a banca cobra.** A FGV põe a visão keynesiana, a monetarista ou a de Minsky nas alternativas sobre ciclos reais (CVM 2024) e testa se a fiscal é "irrelevante" nos ciclos reais (TCE-SC 2026: não é).
+> **3. Como reconhecer.**
+>
+> | | Ciclos reais | Keynesianos |
+> | --- | --- | --- |
+> | Origem do ciclo | choques de **oferta** (tecnologia) | **demanda** (investimento instável) |
+> | Mercados | sempre em equilíbrio; preços e salários flexíveis | podem não se equilibrar; rigidez |
+> | Desemprego | voluntário | involuntário |
+> | Moeda | neutra, mesmo no curto prazo | afeta a renda via juros |
+> | Política de estabilização | subótima | recomendada (anticíclica) |
+>
+> Fonte: PDF 19, p. 3, 5–6, 10–12 e comentários das p. 33 e 35.
+
+> [!example]- Cobrado em prova — FGV
+> - **FGV 2024 · CVM · Inspetor (gab. A):** para a teoria dos ciclos reais (RBC), as flutuações são o resultado natural de choques tecnológicos em mercados competitivos com preços e salários totalmente flexíveis. Erradas: DA e política de estabilização relevantes (keynesianos); moeda como causa principal (monetaristas); ciclos pela alavancagem financeira (Minsky) (PDF, p. 35–36).
+> - Ver também a TCE-SC 2026, no callout do cap. 19 em [[P1 - Macro Economia#Modelo Keynesiano.]]: nos ciclos reais a política fiscal não estabiliza, mas afeta incentivos e a oferta.
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- Curva de Phillips.]]: as expectativas racionais dos novos clássicos.
+> - [[P2 - Finanças Públicas#Financiamento do Estado: receitas e as quatro fontes]]: a senhoriagem como fonte de financiamento.
+
+### Teorias novo-keynesianas e fragilidade financeira (Minsky)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**De Keynes aos novo-keynesianos (p. 11–12).** Para Keynes, o desemprego vem da rigidez dos salários: caindo a DA, o salário não cai e quem se ajusta é o emprego (desemprego <mark>involuntário</mark>). Os novo-keynesianos dão a isso <mark>bases microeconômicas</mark>: a rigidez resulta de escolhas individuais. Pontos comuns, segundo Froyen: (1) <mark>concorrência imperfeita</mark> no mercado de produtos (os keynesianos antigos supunham concorrência perfeita); (2) além da rigidez do salário monetário, a <mark>rigidez dos preços</mark> dos produtos; (3) além da rigidez nominal, a <mark>rigidez real</mark> (do salário real ou do preço relativo).
+
+| Modelo | Ideia | Explica |
+| --- | --- | --- |
+| <mark>Preços rígidos (custo de menu)</mark> (p. 12–13) | diante da queda da demanda, a firma mantém o preço, porque mudá-lo custa: custos <mark>gerenciais</mark> (levantar informação e explicar ao consumidor), de <mark>reação</mark> (guerra de preços no oligopólio) e de <mark>imagem</mark> (subir depois parece aproveitamento). Só é possível em concorrência imperfeita | rigidez de **preços**; abre espaço para política fiscal e monetária estabilizarem a DA |
+| <mark>Salário de eficiência</mark> (p. 13–14) | a firma paga acima do mercado para elevar a produtividade: melhor nutrição (regiões pobres), menor rotatividade, força de trabalho mais qualificada e mais comprometimento. Com salário acima do equilíbrio, sobra oferta de trabalho | rigidez **real** dos salários; desemprego involuntário persistente |
+| <mark>Incluído-excluído (insider-outsider)</mark> (p. 14–15) | os incluídos (sindicalizados) são os únicos que influem na negociação do salário real. A recessão transforma incluídos em excluídos; depois dela, com menos incluídos, o salário real sobe e o desemprego persiste (<mark>armadilha de desemprego</mark>) | <mark>histerese</mark> do desemprego |
+
+- <mark>Histerese</mark> (p. 14): a variável não volta ao nível anterior mesmo depois que cessam as forças que a desviaram. No desemprego, o desemprego passado influencia o presente.
+
+**Fragilidade financeira de Hyman Minsky (p. 15–17).** Modelo **pós-keynesiano**: <mark>"a estabilidade financeira gera instabilidade financeira"</mark>. Três tipos de financiamento:
+
+| Tipo | A empresa consegue pagar | Risco |
+| --- | --- | --- |
+| <mark>Hedge</mark> (cobertura) | juros **e** principal | o menor |
+| <mark>Especulativo</mark> | só os juros; rola o principal | depende do crédito contínuo |
+| <mark>Ponzi</mark> | nem juros nem principal; depende da valorização dos ativos | o maior |
+
+- Na estabilidade prolongada, empresas e investidores migram do hedge para o especulativo e o Ponzi; uma inversão das expectativas precipita a crise. Minsky defendia regulação financeira para moderar o ciclo de boom e colapso (p. 15–16).
+- Bancos captam depósitos à vista e emprestam a prazo (<mark>descasamento</mark> entre ativo e passivo); acumulam ativos líquidos, ainda que pouco rentáveis (títulos públicos), como estratégia de hedge (ESAF/STN 2013, gab. A). Os dois problemas: <mark>prociclicidade</mark> (na bonança acumulam-se riscos) e <mark>descasamento de ativos</mark> (p. 16–17).
+
+> [!tip]- Lupa: qual modelo explica qual rigidez
+> **1. O que é.** Cada modelo novo-keynesiano explica um tipo de rigidez com base em decisões individuais.
+> **2. Por que a banca cobra.** A pergunta típica troca o modelo pela rigidez que ele explica, ou põe Minsky (pós-keynesiano) entre os novo-keynesianos e os ciclos reais (CVM 2024, alternativa E).
+> **3. Como reconhecer.** Custo de menu é rigidez de **preço**, nominal, e pede concorrência imperfeita. Salário de eficiência é rigidez **real** do salário, decidida pela firma. Insider-outsider é rigidez do salário real pela negociação dos incluídos, e é o único que explica **histerese**. Minsky não trata de rigidez, e sim de **financiamento** (hedge, especulativo, Ponzi).
+> Fonte: PDF 19, p. 12–17.
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]: rigidez de preços como explicação keynesiana da OA inclinada (× Lucas).
+> - [[P1 - Micro e Finanças Públicas#Concorrência monopolística e oligopólio]]: a concorrência imperfeita que o custo de menu pressupõe.
+
 
 # - Bloco B:  
 ## - Modelo IS-LM;
