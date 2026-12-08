@@ -49,6 +49,13 @@ status: esqueleto
   - **Núcleo:** cada país deve se especializar e exportar os bens que produz com <mark>maior eficiência absoluta (menor custo unitário / menor quantidade de trabalho por unidade)</mark>, trocando o excedente e aumentando o bem-estar global.
   - **2 limites críticos:** *(i)* **não explica** o comércio quando um país possui vantagem absoluta na produção de **todos** os bens; *(ii)* considera o **trabalho** como único fator determinante do custo (ignora capital, matéria-prima, terra).
 
+**Acréscimo do PDF de Economia (Estratégia, Economia e Finanças Públicas para Receita Federal, cap. 11 "Eficiência econômica: livre comércio", prof. Celso Natale, p. 6–8):**
+
+- O mercantilismo era um <mark>"jogo de soma zero"</mark> ("perde-ganha"): um país ganha à custa da perda de outros. Características: protecionismo alfandegário (para obter superávit), intervencionismo estatal e acumulação de ouro e prata (metalismo); o colonialismo era a base prática.
+- Dois problemas da acumulação sem limites: ouro e prata são finitos, e acumulá-los amplia a oferta de moeda lastreada neles, o que eleva preços e salários e tira competitividade das exportações, sabotando o próprio superávit.
+- <mark>Teoria fluxo-espécie-preço</mark> (David Hume): superávits e déficits da balança comercial se corrigem sozinhos. Muito metal entra → os produtos do país encarecem → a demanda externa cai → entra menos metal e surge tendência ao déficit → os preços caem → a demanda volta e o superávit retorna. É um <mark>ajuste automático</mark> da balança; logo, não há acumulação infinita de metais.
+- A visão clássica passa a exigir ganho mútuo para que o comércio se mantenha e troca a acumulação de metais pela satisfação das necessidades como objetivo do comércio.
+
 > [!abstract] Pontes
 > - [[04 - Livre Comércio, Vantagem Comparativa e Eficiência nas Trocas]]: abordagem de Economia e Finanças Públicas sobre ganhos do comércio e eficiência.
 > - [[#GATT e OMC]]: institucionalização multilateral do livre-cambismo no pós-guerra.
@@ -81,6 +88,29 @@ status: esqueleto
 >   3. **Confira produtividade relativa × salário relativo (com preço = US$ 10):** salário Brasil = US$ 20/h, Inglaterra = US$ 60/h → salário relativo do Brasil = `1/3`; produtividade relativa do Brasil em bolsas = `2/3` (`2/3 > 1/3` → Brasil tem vantagem de custo em bolsas!).
 > - **Erro clássico (`FGV 2014`):** inverter os pares dizendo que vantagem absoluta vem do menor custo de oportunidade e comparativa da maior produtividade — é exatamente o **oposto**!
 
+**Acréscimo do PDF de Economia (cap. 11, p. 13–16): salários relativos e especialização com muitos bens.**
+
+- Com 100 trabalhadores, Portugal produz 1,25 barril de vinho (100/80) e a Inglaterra 1 peça de tecido (100/100). Com preços iguais, o <mark>salário relativo de Portugal é 1,25</mark>. Ele fica entre as produtividades relativas de Portugal (1,5 em vinho e 1,11 em tecido), e é por isso que cada país tem vantagem de custo num bem diferente: a Inglaterra, pelo salário mais baixo, em tecido, mesmo sendo menos produtiva; Portugal, pela produtividade maior, em vinho, mesmo pagando mais (p. 13–14).
+- Exemplo com cinco bens (horas por unidade):
+
+| Bem | Brasil | Argentina | Produtividade relativa do Brasil |
+| --- | --- | --- | --- |
+| Laranja | 1 | 10 | 10 |
+| Soja | 2 | 16 | 8 |
+| Açúcar | 4 | 12 | 3 |
+| Castanha | 5 | 10 | 2 |
+| Carne | 20 | 15 | 0,75 |
+
+- Regra: <mark>o país se especializa nos bens cuja produtividade relativa é superior ao salário relativo</mark>. Com salário relativo 5, o Brasil produz laranja e soja e a Argentina, açúcar, castanha e carne; com 1,5, só a carne fica na Argentina (p. 15).
+- Os dois ganham. Com salário relativo 5, o açúcar importado custa ao Brasil o equivalente a 2,4 horas (12/5), contra 4 horas para produzir; a carne custa 3 horas (15/5), contra 20. Para a Argentina, a soja importada custa 10 horas (5 × 2), contra 16 para produzir (p. 15–16).
+
+> [!example]- Cobrado em prova — FGV (PDF de Economia, cap. 11)
+> - **FGV 2026 · ALEGO · Economista (gab. B):** Robinson pesca 10 kg ou colhe 20 kg de coco por hora; Sexta-Feira, 9 kg ou 4,5 kg. O peixe custa 2 cocos a Robinson e 0,5 a Sexta-Feira, então <mark>Sexta-Feira tem vantagem comparativa em peixe e Robinson em coco</mark>, embora Robinson tenha vantagem absoluta nos dois. A fronteira conjunta tem uma "quebra", com dois trechos de inclinações diferentes (PDF, p. 20–21).
+> - **FGV 2024 · ALETO · Ciências Econômicas (gab. E):** **não** é característica do modelo de Ricardo a ausência de diferenças tecnológicas relativas, que são justamente a base do modelo. São características: concorrência perfeita, trabalho sem mobilidade internacional e cada país exportando o bem de menor custo relativo (PDF, p. 22–23).
+> - **FGV 2024 · TJ-MT · Economia (gab. A):** X produz 10 t de trigo ou 20 barris de vinho; Y, 15 ou 15. Em X o vinho custa 0,5 t de trigo e em Y custa 1 t, então X se especializa em vinho e Y em trigo (PDF, p. 24–25).
+> - **FGV 2021 · TJ-RO · Economista (gab. D):** cada trabalhador produz 2 X ou 4 Y por dia, então 1 Y custa ½ X e 1 X custa 2 Y (PDF, p. 27–28).
+> - **FGV 2021 · TJ-RO · Economista (gab. A):** Gama faz 4 carros ou 20 t de milho; Beta, 5 carros ou 30 t. O carro custa 5 t em Gama e 6 t em Beta, então <mark>Gama tem vantagem comparativa em carros</mark>, embora Beta tenha vantagem absoluta nos dois bens (PDF, p. 28–29).
+
 > [!abstract] Pontes
 > - [[04 - Livre Comércio, Vantagem Comparativa e Eficiência nas Trocas]]: desenvolvimento formal em Economia.
 
@@ -97,6 +127,33 @@ status: esqueleto
   1. Assume **tecnologia constante** (idêntica entre todos os países — não atribui comércio a diferenças tecnológicas!);
   2. Não considera **economias de escala**;
   3. Ignora a **mobilidade internacional** dos fatores capital e tecnologia (e, por exigir dotações diferentes, não explica o comércio intenso entre países de estruturas produtivas semelhantes).
+
+**Acréscimo do PDF de Economia (cap. 11, item 11.4, p. 16–20): os desdobramentos neoclássicos.**
+
+- **Pressupostos do H-O (p. 16):** tecnologia constante e nenhuma movimentação de fatores entre países. Exemplo do PDF: o Brasil, abundante em terra, se especializa em alimentos; a Alemanha, abundante em capital, em manufaturados.
+- <mark>Doença holandesa</mark> (*dutch disease*, p. 17): a abundância de recursos naturais leva à especialização neles, e a industrialização não ocorre ou o país se desindustrializa. Causa imediata: os superávits da exportação de recursos naturais <mark>valorizam o câmbio</mark>, e os demais setores, inclusive a indústria, perdem competitividade.
+- <mark>Paradoxo de Leontief</mark> (p. 17): na década de 1940, Wassily Leontief testou o modelo para os EUA, economia rica em capital. Os EUA exportavam bens intensivos em **trabalho** e importavam bens intensivos em **capital**, o contrário do previsto.
+
+| Teorema | O que diz (PDF, p. 17–20) |
+| --- | --- |
+| <mark>Heckscher-Ohlin-Samuelson</mark> (equalização dos preços dos fatores) | ao especializar-se no bem intensivo no fator abundante, o país aumenta a demanda por esse fator: a remuneração do <mark>fator abundante sobe</mark> e a do <mark>escasso cai</mark>. Os preços dos fatores tendem a convergir entre os países (não necessariamente a se igualar) |
+| <mark>Stolper-Samuelson</mark> | o livre comércio beneficia a remuneração do fator abundante; <mark>barreiras às importações</mark> de bens intensivos no fator escasso elevam a remuneração desse fator escasso (ex.: proteger manufaturados eleva a remuneração do capital num país abundante em trabalho) |
+| <mark>Rybczynski</mark> | o crescimento das exportações pode vir de progresso técnico ou de <mark>aumento no estoque de um fator</mark> (ex.: imigração): a produção do setor intensivo nesse fator cresce mais que proporcionalmente, e o país tende a virar exportador líquido dele |
+| <mark>Hiato tecnológico</mark> (Posner) | o país que inova é o único produtor e exportador do novo produto até que outros dominem a tecnologia |
+
+- A partir dos anos 1950, o comércio cresceu sobretudo entre países desenvolvidos e semelhantes, trocando manufaturados por manufaturados: duas violações ao H-O, que motivaram as explicações por progresso técnico e economias de escala (p. 19–20).
+
+> [!tip]- Lupa: qual teorema é qual
+> **1. O que é.** São quatro ideias que partem do H-O. Cada uma responde a uma pergunta diferente: quem exporta o quê, o que acontece com o preço dos fatores, o que faz a barreira comercial e o que faz o aumento de um fator.
+> **2. Por que a banca cobra.** Na ALEP 2024 e na ALESC 2024, quase idênticas, a FGV pôs uma teoria em cada alternativa e perguntou qual era o H-O.
+> **3. Como reconhecer.** Procure a palavra-chave do enunciado: "especialização pelo fator abundante" é **H-O**; "convergência ou equalização dos preços dos fatores" é **H-O-Samuelson**; "barreira para elevar o preço do fator não abundante" é **Stolper-Samuelson**; "progresso técnico ou aumento do estoque de fatores (imigração)" é **Rybczynski**; "especializar-se no que é absolutamente mais eficiente" é **Smith**; "subdesenvolvidos precisam exportar mais pela deterioração dos termos de troca" é **Prebisch/Cepal**. E o Leontief **contrariou** o H-O, não o confirmou.
+> Fonte: comentários da ALEP 2024 e da ALESC 2024, p. 25–26.
+
+> [!example]- Cobrado em prova — FGV (PDF de Economia, cap. 11)
+> - **FGV 2025 · PGM-Rio · Analista de Procuradoria (gab. D):** o modelo de Ricardo mostra que mesmo um país menos produtivo em todos os setores ganha com o comércio. Erradas: Ricardo é tecnologia e H-O é dotação (não o contrário); o H-O exporta o bem intensivo no fator **abundante**; Stolper-Samuelson **não** beneficia igualmente todos os fatores; Leontief **contrariou** o H-O (PDF, p. 21–22).
+> - **FGV 2024 · Pref. São José dos Campos · Ciências Econômicas (gab. D, II e III):** I está errado, porque especializar-se no que é absolutamente mais eficiente é Smith; II está certo, porque para a corrente estruturalista (Prebisch e a Cepal) a especialização em primários pelas vantagens comparativas ajuda a explicar o subdesenvolvimento, pela deterioração dos termos de troca; III está certo, porque é o H-O (PDF, p. 23–24).
+> - **FGV 2024 · ALEP · Economista (gab. A)** e **FGV 2024 · ALESC · Economista (gab. A):** o H-O é o comércio pela diferença de dotações, com especialização no fator abundante; as outras alternativas são H-O-Samuelson, Stolper-Samuelson, Rybczynski e Prebisch (ALEP) ou Smith (ALESC) (PDF, p. 25–26).
+> - **FGV 2022 · Senado Federal · Consultor Legislativo (gab. D):** nas teorias neoclássicas, numa pequena economia aberta, a demanda por fatores é <mark>infinitamente elástica</mark>: os preços dos bens vêm do mercado externo e determinam a remuneração dos fatores, e o aumento da oferta de um fator é absorvido produzindo mais do bem intensivo nele (Rybczynski). Erradas: diferença tecnológica e tecnologia linear são do modelo ricardiano; com a abertura, os donos do fator abundante **ganham**; por Stolper-Samuelson, a alta do preço de um bem eleva a remuneração do seu fator e **reduz** a do outro (PDF, p. 26–27).
 
 > [!abstract] Pontes
 > - [[#Integração comercial: zona de preferência, área de livre comércio, união aduaneira]]: criação e desvio de comércio em blocos regionais.
