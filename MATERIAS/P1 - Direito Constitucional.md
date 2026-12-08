@@ -3505,6 +3505,398 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 - [ ] status [dom:: 2] [peso:: 2]
 - #jurisprudencia 
 - STF, ADI 4728/DF: <mark style="background:rgba(240, 167, 216, 0.55)">ofende os arts. 2º e 84, II, CF, norma de legislação estadual que estabelece prazo para o chefe do Poder Executivo apresentar a regulamentação de disposições legais</mark> — viola a separação dos poderes e a competência privativa do Executivo para regulamentar e administrar. O chefe do Executivo tem discricionariedade quanto ao momento oportuno para editar regulamentos.
+
+### Forma e sistema de governo; chefias do Executivo
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Forma de governo** (organização das instituições que exercem o poder soberano) ≠ **sistema de governo** (relação entre Executivo e Legislativo) ≠ **forma de Estado** (unitário × federal) (PDF 14, p. 3).
+- **Monarquia:** vitaliciedade, hereditariedade, irresponsabilidade. **República:** <mark>temporariedade, eletividade e responsabilidade</mark> (PDF 14, p. 3).
+- **Brasil:** forma de Estado = federação; regime = democracia; forma de governo = república; sistema = presidencialismo. ⚠️ Só houve parlamentarismo de <mark>setembro de 1961 a janeiro de 1963</mark> (PDF 14, p. 5).
+
+| Critério | Presidencialismo | Parlamentarismo |
+| --- | --- | --- |
+| Chefia do Executivo | **unipessoal**: o Presidente é chefe de Estado e de governo | **dual**: chefe de Estado (monarca ou Presidente) ≠ chefe de governo (Primeiro-Ministro) |
+| Relação entre Poderes | independência; o Presidente pode governar sem maioria | interdependência; o Gabinete sai do Parlamento e cai se perder o apoio |
+| Mandato | prazo fixo; o Legislativo só tira o Presidente por *impeachment* | prazo indeterminado, enquanto houver apoio; o Parlamento pode ser dissolvido |
+
+(PDF 14, p. 4–5)
+
+- **Função típica** do Executivo: a função executiva, que abrange a chefia de Estado, a de governo e a da Administração Pública. **Atípicas:** legislar (medida provisória, lei delegada, decreto autônomo) e julgar no contencioso administrativo (ex.: PAD). A doutrina majoritária nega que o Executivo exerça função jurisdicional (PDF 14, p. 5–6).
+- **Chefe de Estado:** atribuições simbólicas e diplomáticas (representa o país lá fora). **Chefe de governo:** formula e conduz as políticas públicas internas e dirige as instituições (PDF 14, p. 5).
+- Gilmar Mendes fala em **hiperpotencialização** do Executivo, centrado no Presidente (PDF 14, p. 6).
+
+> [!quote]- Texto literal: CF/88, art. 76 (Planalto, baixado em 05/12/2026)
+> Art. 76. O Poder Executivo é exercido pelo Presidente da República, auxiliado pelos Ministros de Estado.
+
+> [!tip]- Lupa: chefe de Estado × chefe de governo no art. 84
+> **A ideia:** a FGV pede para classificar o inciso. Pergunte: *o ato olha para fora do país (ou é símbolo da unidade nacional) ou para dentro, para a máquina e as políticas públicas?*
+> **Passo a passo:**
+> 1. Relações exteriores, tratados, guerra e paz, forças estrangeiras, condecorações, presidir o CDN → **chefe de Estado** (PDF 14, p. 17, 20–21 e 44).
+> 2. Políticas públicas internas e funcionamento das instituições (ex.: enviar o PPA, presidir o Conselho da República) → **chefe de governo** (PDF 14, p. 5, 17 e 44).
+> **Erro clássico:** pôr os dois Conselhos no mesmo lado. Pela doutrina citada no PDF, o **Conselho da República** é ato de chefe de **governo** e o **CDN** é de chefe de **Estado** (PDF 14, p. 17).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, ALE-MA 2013 → das alternativas, a função de **chefe de governo** é enviar o **plano plurianual** ao Congresso; celebrar a paz, presidir o CDN, manter relações e celebrar tratados são de chefe de Estado (PDF 14, p. 44).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Formas de Estado e Governo, Sistemas de Governo, Separação de Poderes. Freio e Contrapesos]]: a tabela de sistemas de governo e o plebiscito de 1993 estão na Teoria Geral.
+
+### Eleição, posse e mandato (arts. 77, 78 e 82)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Requisitos para Presidente:** brasileiro **nato**, alistamento eleitoral, pleno gozo dos direitos políticos, **35 anos comprovados na data da posse**, não ser inelegível e ter filiação partidária (PDF 14, p. 7).
+- **Sistema majoritário de dois turnos:** eleito quem tem a **maioria absoluta dos votos válidos** (brancos e nulos fora). Vale para Presidente, Governador e Prefeito de município com **mais de 200 mil eleitores**; o majoritário simples vale para Senador e Prefeito de município com até 200 mil (PDF 14, p. 7).
+- **Datas:** 1º turno no **primeiro domingo de outubro**; 2º turno no **último domingo de outubro** do ano anterior ao fim do mandato (art. 77). A eleição do Presidente importa a do Vice registrado com ele (PDF 14, p. 7).
+- **2º turno:** os dois mais votados; empate em 2º lugar → o **mais idoso**. Se, antes do 2º turno, houver **morte, desistência ou impedimento legal**, chama-se **o remanescente de maior votação** (o 3º colocado), <mark>não o Vice do candidato que saiu</mark> (PDF 14, p. 8).
+- **Posse:** em sessão do Congresso Nacional, com o compromisso do art. 78. Pela **EC 111/2021**, mandato de **4 anos** a partir de <mark>5 de janeiro</mark> do ano seguinte ao da eleição (art. 82) (PDF 14, p. 8–9).
+- **Regra dos 10 dias** (art. 78, parágrafo único): sem força maior, quem não assumir em 10 dias da data da posse tem o cargo declarado vago (PDF 14, p. 8).
+- **Reeleição:** um único período subsequente; é possível ter mais de dois mandatos, desde que não consecutivos (PDF 14, p. 9).
+
+| Quem não comparece em 10 dias | Sem força maior | Com força maior |
+| --- | --- | --- |
+| Presidente e Vice | vacância dos dois → nova eleição | posse adiada até cessar o motivo |
+| Só o Presidente | o Vice assume e governa o mandato inteiro sem Vice | o Vice toma posse e exerce a Presidência interinamente |
+| Só o Vice | o Presidente governa o mandato inteiro sem Vice | o Presidente governa sem Vice até cessar o motivo |
+
+(PDF 14, p. 8)
+
+> [!quote]- Texto literal: CF/88, arts. 77, 78 e 82 (Planalto, baixado em 05/12/2026)
+> Art. 77. A eleição do Presidente e do Vice-Presidente da República realizar-se-á, simultaneamente, no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato presidencial vigente.
+> § 1º A eleição do Presidente da República importará a do Vice-Presidente com ele registrado.
+> § 2º Será considerado eleito Presidente o candidato que, registrado por partido político, obtiver a maioria absoluta de votos, não computados os em branco e os nulos.
+> § 3º Se nenhum candidato alcançar maioria absoluta na primeira votação, far-se-á nova eleição em até vinte dias após a proclamação do resultado, concorrendo os dois candidatos mais votados e considerando-se eleito aquele que obtiver a maioria dos votos válidos.
+> § 4º Se, antes de realizado o segundo turno, ocorrer morte, desistência ou impedimento legal de candidato, convocar-se-á, dentre os remanescentes, o de maior votação.
+> § 5º Se, na hipótese dos parágrafos anteriores, remanescer, em segundo lugar, mais de um candidato com a mesma votação, qualificar-se-á o mais idoso.
+>
+> Art. 78. O Presidente e o Vice-Presidente da República tomarão posse em sessão do Congresso Nacional, prestando o compromisso de manter, defender e cumprir a Constituição, observar as leis, promover o bem geral do povo brasileiro, sustentar a união, a integridade e a independência do Brasil.
+> Parágrafo único. Se, decorridos dez dias da data fixada para a posse, o Presidente ou o Vice-Presidente, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago.
+>
+> Art. 82. O mandato do Presidente da República é de 4 (quatro) anos e terá início em 5 de janeiro do ano seguinte ao de sua eleição.
+
+> [!warning]- Vigência da EC 111/2021
+> A posse em 5 de janeiro só tem efeito prático a partir das eleições de 2026: o Presidente eleito em 2022 tomou posse em 1º/1/2023 e fica até a posse do sucessor, em **5/1/2027** (PDF 14, p. 9). Questão que diga "1º de janeiro" está errada pelo texto atual (PDF 14, p. 9, item de CRF/DF 2026).
+
+### Impedimento, vacância, substituição e sucessão (arts. 79 a 81 e 83)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Impedimento** = afastamento **temporário** → o Vice **substitui**. **Vacância** = afastamento **definitivo** → o Vice **sucede** (PDF 14, p. 10).
+- **Hipóteses de vacância:** não assumir em 10 dias sem força maior; morte, renúncia, perda ou suspensão dos direitos políticos, perda da nacionalidade; condenação por crime de responsabilidade (Senado) ou comum (STF); ausência do país por **mais de 15 dias sem licença do Congresso** (art. 83) (PDF 14, p. 10).
+- **Simetria (ADI 3046):** a Constituição estadual só pode exigir licença da Assembleia para o Governador sair do país se reproduzir o modelo federal (**mais de 15 dias**); exigir licença para qualquer prazo é inconstitucional (PDF 14, p. 10).
+- **Linha sucessória (art. 80):** <mark>Presidente da Câmara → do Senado → do STF</mark>. Só o **Vice** sucede em caráter **definitivo**; os demais exercem a Presidência **interinamente** (PDF 14, p. 12).
+- **Dupla vacância (art. 81):** nova eleição, e os eleitos só completam o período (**mandato-tampão**) (PDF 14, p. 12).
+
+| Quando abre a última vaga | Prazo | Eleição |
+| --- | --- | --- |
+| Dois **primeiros** anos do mandato | **90 dias** | **direta** (povo) |
+| Dois **últimos** anos do mandato | **30 dias** | **indireta**, pelo Congresso Nacional, na forma da lei |
+
+(PDF 14, p. 12)
+
+- **Estados e Municípios:** o STF reconhece **autonomia** para disciplinar a dupla vacância (sem simetria obrigatória). A Constituição estadual pode prever eleição **indireta** pela Assembleia nos dois últimos anos (**ADI 1057**), mas não pode suprimir a eleição: é obrigatória nova eleição, direta ou indireta (**ADI 7139**). Viola a autonomia municipal a Constituição estadual que regula a sucessão de Prefeito e Vice (PDF 14, p. 13 e 43).
+
+> [!quote]- Texto literal: CF/88, arts. 79 a 81 e 83 (Planalto, baixado em 05/12/2026)
+> Art. 79. Substituirá o Presidente, no caso de impedimento, e suceder-lhe-á, no de vaga, o Vice-Presidente.
+> Parágrafo único. O Vice-Presidente da República, além de outras atribuições que lhe forem conferidas por lei complementar, auxiliará o Presidente, sempre que por ele convocado para missões especiais.
+>
+> Art. 80. Em caso de impedimento do Presidente e do Vice-Presidente, ou vacância dos respectivos cargos, serão sucessivamente chamados ao exercício da Presidência o Presidente da Câmara dos Deputados, o do Senado Federal e o do Supremo Tribunal Federal.
+>
+> Art. 81. Vagando os cargos de Presidente e Vice-Presidente da República, far-se-á eleição noventa dias depois de aberta a última vaga.
+> § 1º Ocorrendo a vacância nos últimos dois anos do período presidencial, a eleição para ambos os cargos será feita trinta dias depois da última vaga, pelo Congresso Nacional, na forma da lei.
+> § 2º Em qualquer dos casos, os eleitos deverão completar o período de seus antecessores.
+>
+> Art. 83. O Presidente e o Vice-Presidente da República não poderão, sem licença do Congresso Nacional, ausentar-se do País por período superior a quinze dias, sob pena de perda do cargo.
+
+> [!tip]- Lupa: dupla vacância direta × indireta
+> **A ideia:** o relógio é o **mandato**, e o marco é a **última** vaga.
+> **Passo a passo:**
+> 1. Em que metade do mandato abriu a **segunda** vaga? 1ª metade → 90 dias, direta. 2ª metade → 30 dias, indireta, pelo Congresso.
+> 2. Quem assume até a eleição? O Presidente da Câmara, interinamente (depois o do Senado e o do STF).
+> 3. O eleito completa o período; não começa mandato novo.
+> **Erro clássico:** trocar os prazos (30 com direta) ou contar da primeira vaga. *Exemplo ilustrativo (sem lastro):* o Presidente morre no 1º ano e o Vice renuncia no 3º ano → a última vaga caiu na 2ª metade → eleição indireta em 30 dias.
+> **Erro clássico 2:** levar a regra federal para o Estado como obrigatória. O Estado escolhe direta ou indireta, mas não pode dar o cargo definitivamente ao Presidente da Assembleia ou do TJ (ADI 7139) (PDF 14, p. 43).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, Câmara dos Deputados 2023 → Constituição estadual sobre dupla vacância no último biênio: <mark>pode prever eleição direta ou indireta (pela Assembleia), vedada outra forma de provimento definitivo</mark> (gab. D; ADI 7139 e ADI 1057) (PDF 14, p. 41–43).
+> - Adaptada (Pref. Santa Luzia do Norte 2026) → dupla vacância nos dois primeiros anos **não** gera eleição indireta (errado) (PDF 14, p. 13).
+> - Adaptada (TCE-RJ 2022) → morte no início do 3º ano e renúncia do Vice em seguida = eleição **indireta** pelo Congresso, não direta em 90 dias (errado) (PDF 14, p. 14).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: Executivo, Judiciário e Funções Essenciais]]: os julgados de vacância e reeleição (chefia exercida por decisão judicial; pressuposto da dupla vacância) estão lá.
+
+### Atribuições do Presidente (art. 84)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O rol do art. 84 é **exemplificativo**: o inciso XXVII remete a outras atribuições da CF (ex.: editar **leis delegadas**) (PDF 14, p. 14–15).
+- **Decreto executivo (inciso IV):** ato normativo **secundário**, para a fiel execução da lei; não inova, mas pode explicitar e suprir lacunas práticas. É **indelegável**. O "regulamento autorizado" complementa a lei por ordem expressa dela (PDF 14, p. 15–16).
+- **Decreto autônomo (inciso VI, EC 32/2001):** ato normativo **primário**, com a hierarquia da lei, porque tira validade direto da CF. Só para: (a) organização e funcionamento da administração federal **sem aumento de despesa nem criação ou extinção de órgão**; (b) extinção de funções ou cargos **vagos**. Criar ou extinguir órgão, aumentar despesa e extinguir cargo **ocupado** exigem lei. É **delegável** (PDF 14, p. 16).
+- **XII:** indulto (perdão da pena) e comutação (troca por pena mais leve), por decreto; delegável (PDF 14, p. 17).
+- **XV:** nomeia **todos** os 9 Ministros do TCU, inclusive os 2/3 escolhidos pelo Congresso; os do seu 1/3 passam antes pelo Senado (PDF 14, p. 17).
+- **XXV:** prover e extinguir cargos federais, na forma da lei. Prover inclui **desprover** (exonerar e demitir) (PDF 14, p. 18).
+- **XI e XXIV:** mensagem e plano de governo na abertura da sessão legislativa; contas ao Congresso em **60 dias** após a abertura. Se não prestar, a **Câmara** faz a tomada de contas (art. 51, II); quem **julga** as contas é o Congresso, com parecer prévio do TCU (PDF 14, p. 19).
+- **XXIII:** iniciativa **privativa** de PPA, LDO e LOA (PDF 14, p. 20). **XXVI:** medidas provisórias (função atípica) (PDF 14, p. 20).
+- **XXVIII (EC 109/2021):** o Presidente **propõe**; quem **decreta** a calamidade pública nacional é o **Congresso** (art. 167-B). Decretada, vale regime extraordinário fiscal, financeiro e de contratações (ex.: dispensa da "regra de ouro" do art. 167, III, no exercício, art. 167-E) (PDF 14, p. 20).
+- **Tratados (VIII):** o Presidente assina e ratifica; a ratificação depende de aprovação do Congresso por **decreto legislativo**, que autoriza mas **não obriga** (ratificar é discricionário); depois, promulga e publica por decreto executivo (PDF 14, p. 21).
+- **IX e X:** decreta estado de defesa, de sítio e a intervenção federal. ⚠️ O **sítio** exige **autorização prévia** do Congresso; **suspender** qualquer das três medidas é do **Congresso** (PDF 14, p. 22; o PDF cita o art. 49, V, mas o texto transcrito é o do art. 49, IV).
+- **XIII:** comando supremo das Forças Armadas é função real de comando, não título honorífico (PDF 14, p. 22).
+- **XIV:** nomeia, **após aprovação do Senado**, Ministros do STF e dos Tribunais Superiores, Governadores de Territórios, PGR, presidente e diretores do Banco Central e outros servidores quando a lei determinar. **XVI:** magistrados e o **AGU** (sem sabatina) (PDF 14, p. 22).
+
+| Grupo (Gilmar Mendes) | Incisos |
+| --- | --- |
+| Direção da administração federal | I, II, IV, VI, XII, XV, XVII, XVIII, XXV |
+| Relação com o Congresso e processo legislativo | III, IV, V, XI, XXIII, XXIV, XXVI, XXVIII |
+| Relações internacionais (chefia de Estado) | VII, VIII, XIX, XX, XXI, XXII |
+| Segurança interna, ordem institucional e relações federativas | IX, X, XIII |
+| Nomeação de autoridades | XIV, XVI |
+
+(PDF 14, p. 15–22)
+
+> [!quote]- Texto literal: CF/88, art. 84, I a XXIX (Planalto, baixado em 05/12/2026)
+> Art. 84. Compete privativamente ao Presidente da República:
+> I - nomear e exonerar os Ministros de Estado;
+> II - exercer, com o auxílio dos Ministros de Estado, a direção superior da administração federal;
+> III - iniciar o processo legislativo, na forma e nos casos previstos nesta Constituição;
+> IV - sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução;
+> V - vetar projetos de lei, total ou parcialmente;
+> VI - dispor, mediante decreto, sobre:
+> a) organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos;
+> b) extinção de funções ou cargos públicos, quando vagos;
+> VII - manter relações com Estados estrangeiros e acreditar seus representantes diplomáticos;
+> VIII - celebrar tratados, convenções e atos internacionais, sujeitos a referendo do Congresso Nacional;
+> IX - decretar o estado de defesa e o estado de sítio;
+> X - decretar e executar a intervenção federal;
+> XI - remeter mensagem e plano de governo ao Congresso Nacional por ocasião da abertura da sessão legislativa, expondo a situação do País e solicitando as providências que julgar necessárias;
+> XII - conceder indulto e comutar penas, com audiência, se necessário, dos órgãos instituídos em lei;
+> XIII - exercer o comando supremo das Forças Armadas, nomear os Comandantes da Marinha, do Exército e da Aeronáutica, promover seus oficiais-generais e nomeá-los para os cargos que lhes são privativos;
+> XIV - nomear, após aprovação pelo Senado Federal, os Ministros do Supremo Tribunal Federal e dos Tribunais Superiores, os Governadores de Territórios, o Procurador-Geral da República, o presidente e os diretores do banco central e outros servidores, quando determinado em lei;
+> XV - nomear, observado o disposto no art. 73, os Ministros do Tribunal de Contas da União;
+> XVI - nomear os magistrados, nos casos previstos nesta Constituição, e o Advogado-Geral da União;
+> XVII - nomear membros do Conselho da República, nos termos do art. 89, VII;
+> XVIII - convocar e presidir o Conselho da República e o Conselho de Defesa Nacional;
+> XIX - declarar guerra, no caso de agressão estrangeira, autorizado pelo Congresso Nacional ou referendado por ele, quando ocorrida no intervalo das sessões legislativas, e, nas mesmas condições, decretar, total ou parcialmente, a mobilização nacional;
+> XX - celebrar a paz, autorizado ou com o referendo do Congresso Nacional;
+> XXI - conferir condecorações e distinções honoríficas;
+> XXII - permitir, nos casos previstos em lei complementar, que forças estrangeiras transitem pelo território nacional ou nele permaneçam temporariamente;
+> XXIII - enviar ao Congresso Nacional o plano plurianual, o projeto de lei de diretrizes orçamentárias e as propostas de orçamento previstos nesta Constituição;
+> XXIV - prestar, anualmente, ao Congresso Nacional, dentro de sessenta dias após a abertura da sessão legislativa, as contas referentes ao exercício anterior;
+> XXV - prover e extinguir os cargos públicos federais, na forma da lei;
+> XXVI - editar medidas provisórias com força de lei, nos termos do art. 62;
+> XXVII - exercer outras atribuições previstas nesta Constituição.
+> XXVIII - propor ao Congresso Nacional a decretação do estado de calamidade pública de âmbito nacional previsto nos arts. 167-B, 167-C, 167-D, 167-E, 167-F e 167-G desta Constituição.
+> XXIX - fixar a Política Nacional de Inteligência.
+
+> [!warning]- Inciso XXIX (EC 142/2026) fora do PDF
+> A cópia da CF baixada do Planalto em 05/12/2026 traz o inciso **XXIX** ("fixar a Política Nacional de Inteligência"), com a nota "Incluído pela Emenda Constitucional nº 142, de 2026". O PDF 14 não o menciona. Conferir o texto da EC 142 antes de treinar o ponto.
+
+> [!tip]- Lupa: decreto executivo × decreto autônomo
+> **A ideia:** o executivo **segue** uma lei; o autônomo **ocupa o lugar** da lei, mas só em duas matérias estreitas.
+> **Passo a passo:**
+> 1. Há lei por trás e o decreto só a executa? → executivo (IV), secundário, **indelegável**.
+> 2. O decreto organiza a administração **sem** despesa nova e **sem** criar ou extinguir órgão, ou extingue cargo **vago**? → autônomo (VI), primário, **delegável**.
+> 3. Faltou alguma condição (aumenta despesa, cria órgão, cargo ocupado)? → exige **lei**.
+> **Erro clássico:** "o Presidente pode extinguir por decreto cargo público ocupado" ou "pode criar órgão por decreto" (errado). Outro: dizer que o decreto executivo é delegável; o delegável é o autônomo (PDF 14, p. 16).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - Adaptada (Pref. São Benedito 2026) → o Presidente representa o Brasil lá fora (VII) e dirige a administração federal (II) (certo) (PDF 14, p. 6).
+> - FGV, ALE-MA 2013 → enviar o PPA (XXIII) é função de chefe de governo (PDF 14, p. 44).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Poderes da Administração.]]: o poder regulamentar e o decreto autônomo (art. 84, VI) do lado do Direito Administrativo.
+> - [[P1 - Direito Constitucional#- Das Atribuições do Congresso Nacional (arts. 48 a 50 da CF/1988)]]: o art. 49, V, deixa o Congresso **sustar** o ato normativo do Executivo que exorbita do poder regulamentar. A FGV cobrou por simetria em [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q30]] (a Assembleia susta o decreto do Governador) e em [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q10]] (sustar vale; autorização prévia de convênio e recurso hierárquico ao Legislativo não).
+> - [[P1 - Direito Constitucional#- Do Senado Federal (art. 52 da CF/1988)]]: a lista de nomeações do inciso XIV pode ser ampliada por **lei ordinária** (art. 52, III, f), como em [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q36]].
+> - [[P1 - Direito Constitucional#- Da Câmara dos Deputados (art. 51 da CF/1988)]]: a tomada de contas do Presidente que não as prestou em 60 dias (art. 51, II).
+
+### Atribuições delegáveis (art. 84, parágrafo único)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Só três atribuições são delegáveis, e só a **Ministros de Estado, PGR ou AGU**, que observam os limites da delegação (PDF 14, p. 22–23):
+
+| Inciso | O que se delega | O que fica de fora |
+| --- | --- | --- |
+| **VI** | decreto autônomo: organização sem despesa nem órgão novo; extinção de cargo **vago** | — |
+| **XII** | indulto e comutação de penas | — |
+| **XXV, 1ª parte** | **prover** (e desprover: exonerar, demitir) cargos federais | **extinguir** cargo **ocupado** (2ª parte, exige lei) |
+
+(PDF 14, p. 16–18 e 23)
+
+- O STF admite que o Presidente delegue aos Ministros, por decreto, a demissão de servidores federais das respectivas pastas (PDF 14, p. 18).
+
+> [!quote]- Texto literal: CF/88, art. 84, parágrafo único (Planalto, baixado em 05/12/2026)
+> Parágrafo único. O Presidente da República poderá delegar as atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União, que observarão os limites traçados nas respectivas delegações.
+
+> [!tip]- Lupa: o que não se delega
+> **A ideia:** a lista é fechada; tudo o que não é VI, XII e XXV (1ª parte) é **indelegável**.
+> **Passo a passo:**
+> 1. O verbo é "dispor por decreto autônomo", "indultar/comutar" ou "prover"? → delegável.
+> 2. Os destinatários são só três: Ministro, PGR, AGU. Governador, Presidente do Banco Central ou Vice não entram.
+> **Erro clássico:** "o Presidente pode delegar a edição de decretos regulamentares" (errado: o decreto executivo do inciso IV é indelegável) ou "pode delegar a extinção de cargos públicos ocupados" (errado) (PDF 14, p. 16 e 23).
+
+> [!example]- Cobrado em prova (questões do PDF)
+> - Adaptada (SEFA/PA 2026) → prover e extinguir cargos federais é "na forma da **lei**", não de lei complementar (PDF 14, p. 23).
+
+### Crimes de responsabilidade (art. 85)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Crime comum:** infração penal do Código Penal e das leis penais. **Crime de responsabilidade:** infração **político-administrativa** cometida no exercício do cargo (PDF 14, p. 27).
+- O art. 85 é **exemplificativo**. Os crimes são definidos em **lei especial** (hoje, a **Lei 1.079/50**), de competência **privativa da União** (art. 22, I), inclusive para Governadores e Prefeitos (PDF 14, p. 28).
+- **Denúncia popular:** qualquer cidadão denuncia à **Câmara**, que faz o juízo político de admissibilidade; o STF assegura ampla defesa e contraditório já nessa fase (PDF 14, p. 28–29).
+
+> [!quote]- Texto literal: CF/88, art. 85 (Planalto, baixado em 05/12/2026)
+> Art. 85. São crimes de responsabilidade os atos do Presidente da República que atentem contra a Constituição Federal e, especialmente, contra:
+> I - a existência da União;
+> II - o livre exercício do Poder Legislativo, do Poder Judiciário, do Ministério Público e dos Poderes constitucionais das unidades da Federação;
+> III - o exercício dos direitos políticos, individuais e sociais;
+> IV - a segurança interna do País;
+> V - a probidade na administração;
+> VI - a lei orçamentária;
+> VII - o cumprimento das leis e das decisões judiciais.
+> Parágrafo único. Esses crimes serão definidos em lei especial, que estabelecerá as normas de processo e julgamento.
+
+> [!example]- Cobrado em prova (questões do PDF)
+> - Adaptada (PROCON-RJ 2026) → atentar contra o livre exercício dos Poderes, do MP e dos Poderes das unidades da Federação é crime de responsabilidade (art. 85, II) (certo) (PDF 14, p. 31).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: federalismo e competências]]: a **SV 46** (definição dos crimes de responsabilidade e do processo é privativa da União) está lá.
+
+### Imunidades e processo do Presidente (art. 86)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O Presidente tem só **imunidades formais** (de processo); **não** tem imunidade material por palavras e opiniões (PDF 14, p. 24).
+- **(a) Irresponsabilidade penal relativa (§ 4º):** no mandato, só responde por atos *in officio* ou *propter officium*. Atos estranhos à função, inclusive crimes **anteriores** ao mandato, esperam o fim do mandato, com **suspensão da prescrição**. Vale só para a esfera **penal**: a responsabilidade civil, administrativa, fiscal ou tributária pode ser apurada (PDF 14, p. 24).
+- **(b) Vedação de prisão cautelar (§ 3º):** nas infrações comuns, só preso após sentença condenatória (do STF); sem flagrante, temporária ou preventiva. <mark>Não se estende a Governador</mark> (PDF 14, p. 24–25).
+- **(c) Autorização de 2/3 da Câmara**, em votação nominal, para crime comum e de responsabilidade. Alcança o **Vice** (sempre) e os **Ministros** (nos crimes conexos). **Não** alcança outros codenunciados sem foro: há desmembramento e eles vão à 1ª instância (PDF 14, p. 25–27).
+- **Rito na Câmara (ADPF 378):** o Presidente da Câmara recebe ou arquiva a denúncia **sem defesa prévia**; comissão especial com representação **proporcional** dos partidos, indicada pelos líderes; parecer aprovado por **maioria simples** da comissão; Plenário autoriza por **2/3** em votação nominal (PDF 14, p. 25–26).
+- **Governador (ADI 4764, 4797, 4798; 2017):** o Estado **não** pode condicionar a ação penal por crime comum à autorização da Assembleia; o **STJ** recebe a denúncia sem ela, e o afastamento não é automático (cautelar fundamentada do STJ) (PDF 14, p. 26).
+- **Crime comum:** julgamento no **STF**. A denúncia vai ao STF, que a remete à Câmara antes de qualquer análise jurídica; autorizada, o STF pode ainda **rejeitá-la** (receber é ato discricionário da Corte). Condenado, perde o mandato pela suspensão dos direitos políticos (art. 15, III) (PDF 14, p. 27).
+- **Crime de responsabilidade:** julgamento no **Senado**, presidido pelo **Presidente do STF**. O Senado faz **novo juízo de admissibilidade** por **maioria simples** e não fica vinculado à Câmara (ADPF 378). Condenação por **2/3** em votação nominal → **perda do cargo + inabilitação por 8 anos** para qualquer função pública, sem pena de prisão. Não se aplicam aos Senadores o impedimento e a suspeição do CPP; não cabe recurso ao STF contra o mérito, só controle dos aspectos formais (PDF 14, p. 27 e 29–30).
+- **Renúncia de Collor:** apresentada já iniciada a sessão de julgamento, não paralisou o *impeachment* (PDF 14, p. 30).
+- **ADPF 402:** réu em ação penal **não substitui** o Presidente da República, mas **pode continuar** presidindo a Câmara, o Senado ou o STF (PDF 14, p. 30).
+
+| | Crime comum | Crime de responsabilidade |
+| --- | --- | --- |
+| Admissibilidade | Câmara, 2/3 | Câmara, 2/3; Senado de novo, maioria simples |
+| Julgamento | **STF** | **Senado**, presidido pelo Presidente do STF |
+| Suspensão das funções | desde o **recebimento** da denúncia ou queixa pelo **STF** | desde a **instauração** do processo pelo **Senado** |
+| Volta ao cargo | absolvição ou 180 dias sem julgamento | absolvição ou 180 dias sem julgamento |
+| Condenação | perde o mandato (direitos políticos suspensos) + pena | 2/3 do Senado: perda do cargo + inabilitação por 8 anos |
+
+(PDF 14, p. 27–30)
+
+> [!quote]- Texto literal: CF/88, art. 86 (Planalto, baixado em 05/12/2026)
+> Art. 86. Admitida a acusação contra o Presidente da República, por dois terços da Câmara dos Deputados, será ele submetido a julgamento perante o Supremo Tribunal Federal, nas infrações penais comuns, ou perante o Senado Federal, nos crimes de responsabilidade.
+> § 1º O Presidente ficará suspenso de suas funções:
+> I - nas infrações penais comuns, se recebida a denúncia ou queixa-crime pelo Supremo Tribunal Federal;
+> II - nos crimes de responsabilidade, após a instauração do processo pelo Senado Federal.
+> § 2º Se, decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, cessará o afastamento do Presidente, sem prejuízo do regular prosseguimento do processo.
+> § 3º Enquanto não sobrevier sentença condenatória, nas infrações comuns, o Presidente da República não estará sujeito a prisão.
+> § 4º O Presidente da República, na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções.
+
+> [!tip]- Lupa: quando começa a suspensão
+> **A ideia:** a suspensão começa no ato de quem **vai julgar**, nunca na Câmara.
+> **Passo a passo:**
+> 1. Crime comum → quem julga é o STF → suspende quando o **STF recebe** a denúncia ou queixa.
+> 2. Crime de responsabilidade → quem julga é o Senado → suspende quando o **Senado instaura** o processo.
+> 3. Nos dois: 180 dias sem julgamento → volta ao cargo, e o processo segue.
+> **Erro clássico (o PDF diz que as bancas adoram):** "no crime de responsabilidade, o Presidente fica suspenso desde o recebimento da denúncia" (errado) ou "desde a autorização da Câmara" (errado) (PDF 14, p. 29).
+> **Erro clássico 2:** estender ao Governador a vedação de prisão cautelar ou a autorização prévia da Assembleia (os dois errados) (PDF 14, p. 25–26).
+
+> [!example]- Cobrado em prova (questões do PDF)
+> - CEBRASPE, PGE-RJ 2022 → imunidade penal relativa para infrações **antes ou durante** o mandato sem relação com a função (certo) (PDF 14, p. 31–32).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#- Da Câmara dos Deputados (art. 51 da CF/1988)]]: autorizar, por 2/3, a instauração de processo contra o Presidente, o Vice e os Ministros (art. 51, I).
+> - [[P1 - Direito Constitucional#- Do Senado Federal (art. 52 da CF/1988)]]: processar e julgar o Presidente e o Vice nos crimes de responsabilidade, e os Ministros nos conexos (art. 52, I).
+> - [[P1 - Direito Constitucional#Jurisprudência: Executivo, Judiciário e Funções Essenciais]]: os julgados sobre Lei 1.079 e o processo contra Governador.
+
+### Vice-Presidente e Ministros de Estado (arts. 87 e 88)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Vice: funções próprias** (substituir, art. 79; suceder, art. 80; integrar o Conselho da República e o CDN; as da lei complementar do art. 79, parágrafo único) × **impróprias** (auxiliar o Presidente em missões especiais quando convocado) (PDF 14, p. 32).
+- **Ministros:** auxiliares diretos, de livre nomeação e exoneração; brasileiros natos ou naturalizados, **maiores de 21 anos**, no exercício dos direitos políticos. O **Ministro da Defesa** tem de ser **nato** (PDF 14, p. 32).
+- O rol do art. 87, parágrafo único, é exemplificativo. **Referendo ministerial:** o STF decidiu que **não é requisito de validade** do decreto presidencial (na prática, o Ministro que não referenda tende a perder o cargo). As "instruções" do inciso II são, na prática, as **portarias** (PDF 14, p. 33).
+- **Foro dos Ministros:** **STF** nos crimes comuns e nos de responsabilidade **autônomos**; **Senado** nos de responsabilidade **conexos** com os do Presidente (PDF 14, p. 34).
+- **Art. 88:** criar e extinguir Ministérios e órgãos depende de **lei** (por isso o decreto autônomo não cria órgão).
+
+> [!quote]- Texto literal: CF/88, arts. 87 e 88 (Planalto, baixado em 05/12/2026)
+> Art. 87. Os Ministros de Estado serão escolhidos dentre brasileiros maiores de vinte e um anos e no exercício dos direitos políticos.
+> Parágrafo único. Compete ao Ministro de Estado, além de outras atribuições estabelecidas nesta Constituição e na lei:
+> I - exercer a orientação, coordenação e supervisão dos órgãos e entidades da administração federal na área de sua competência e referendar os atos e decretos assinados pelo Presidente da República;
+> II - expedir instruções para a execução das leis, decretos e regulamentos;
+> III - apresentar ao Presidente da República relatório anual de sua gestão no Ministério;
+> IV - praticar os atos pertinentes às atribuições que lhe forem outorgadas ou delegadas pelo Presidente da República.
+>
+> Art. 88. A lei disporá sobre a criação e extinção de Ministérios e órgãos da administração pública.
+
+> [!tip]- Lupa: foro do Ministro de Estado
+> **A ideia:** o Ministro só "vai junto" com o Presidente ao Senado quando o crime de responsabilidade é **conexo**.
+> **Passo a passo:** crime comum → STF; crime de responsabilidade sozinho → STF; crime de responsabilidade conexo com o do Presidente → Senado (e, aí, precisa da autorização da Câmara).
+> **Erro clássico:** "o Ministro é sempre julgado pelo Senado nos crimes de responsabilidade" (errado) ou trocar a idade mínima (21 anos para Ministro × 35 para Presidente e para os cidadãos do Conselho da República) (PDF 14, p. 7, 32 e 34).
+
+> [!example]- Cobrado em prova (questões do PDF)
+> - CEBRASPE, MJSP 2021 → a CF prevê expressamente que o Ministro **referenda** os decretos do Presidente (certo) (PDF 14, p. 34).
+> - Adaptada (TRT 1ª Região 2025) → o Ministro expede instruções para a execução das leis, decretos e regulamentos (certo) (PDF 14, p. 35).
+
+### Conselho da República e Conselho de Defesa Nacional (arts. 89 a 91)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Os dois são órgãos **consultivos**: manifestam-se por parecer **opinativo**, sem efeito vinculante, quando consultados. O Presidente os **convoca e preside** (art. 84, XVIII) (PDF 14, p. 17 e 35).
+- **Conselho da República** (órgão **superior** de consulta): intervenção federal, estado de defesa e de sítio; questões relevantes para a estabilidade das instituições democráticas (art. 90) (PDF 14, p. 35).
+- **CDN** (consulta em soberania nacional e defesa do Estado democrático): opinar sobre guerra e paz; sobre estado de defesa, de sítio e intervenção federal; propor critérios de uso de áreas indispensáveis à segurança (faixa de fronteira, recursos naturais); acompanhar iniciativas pela independência nacional (art. 91, § 1º) (PDF 14, p. 36).
+
+| Membro | Conselho da República | CDN |
+| --- | --- | --- |
+| Vice-Presidente, Presidentes da Câmara e do Senado | ✅ | ✅ |
+| Ministro da Justiça | ✅ (o **único** Ministro) | ✅ |
+| Líderes da maioria e da minoria na Câmara e no Senado | ✅ | — |
+| 6 brasileiros **natos** com mais de 35 anos (2 do Presidente, 2 do Senado, 2 da Câmara; mandato de 3 anos, sem recondução) | ✅ | — |
+| Ministros da Defesa, das Relações Exteriores e do Planejamento | — | ✅ |
+| Comandantes da Marinha, do Exército e da Aeronáutica | — | ✅ |
+
+(PDF 14, p. 36–37)
+
+> [!quote]- Texto literal: CF/88, arts. 89 a 91 (Planalto, baixado em 05/12/2026)
+> Art. 89. O Conselho da República é órgão superior de consulta do Presidente da República, e dele participam:
+> I - o Vice-Presidente da República;
+> II - o Presidente da Câmara dos Deputados;
+> III - o Presidente do Senado Federal;
+> IV - os líderes da maioria e da minoria na Câmara dos Deputados;
+> V - os líderes da maioria e da minoria no Senado Federal;
+> VI - o Ministro da Justiça;
+> VII - seis cidadãos brasileiros natos, com mais de trinta e cinco anos de idade, sendo dois nomeados pelo Presidente da República, dois eleitos pelo Senado Federal e dois eleitos pela Câmara dos Deputados, todos com mandato de três anos, vedada a recondução.
+>
+> Art. 90. Compete ao Conselho da República pronunciar-se sobre:
+> I - intervenção federal, estado de defesa e estado de sítio;
+> II - as questões relevantes para a estabilidade das instituições democráticas.
+> § 1º O Presidente da República poderá convocar Ministro de Estado para participar da reunião do Conselho, quando constar da pauta questão relacionada com o respectivo Ministério.
+> § 2º A lei regulará a organização e o funcionamento do Conselho da República.
+>
+> Art. 91. O Conselho de Defesa Nacional é órgão de consulta do Presidente da República nos assuntos relacionados com a soberania nacional e a defesa do Estado democrático, e dele participam como membros natos:
+> I - o Vice-Presidente da República;
+> II - o Presidente da Câmara dos Deputados;
+> III - o Presidente do Senado Federal;
+> IV - o Ministro da Justiça;
+> V - o Ministro de Estado da Defesa;
+> VI - o Ministro das Relações Exteriores;
+> VII - o Ministro do Planejamento.
+> VIII - os Comandantes da Marinha, do Exército e da Aeronáutica.
+> § 1º Compete ao Conselho de Defesa Nacional:
+> I - opinar nas hipóteses de declaração de guerra e de celebração da paz, nos termos desta Constituição;
+> II - opinar sobre a decretação do estado de defesa, do estado de sítio e da intervenção federal;
+> III - propor os critérios e condições de utilização de áreas indispensáveis à segurança do território nacional e opinar sobre seu efetivo uso, especialmente na faixa de fronteira e nas relacionadas com a preservação e a exploração dos recursos naturais de qualquer tipo;
+> IV - estudar, propor e acompanhar o desenvolvimento de iniciativas necessárias a garantir a independência nacional e a defesa do Estado democrático.
+> § 2º A lei regulará a organização e o funcionamento do Conselho de Defesa Nacional.
+
+> [!tip]- Lupa: quem está em qual Conselho
+> **A ideia:** o **núcleo comum** são 4 (Vice, Presidente da Câmara, Presidente do Senado, Ministro da Justiça). O Conselho da República acrescenta **políticos e cidadãos**; o CDN acrescenta **ministros e militares**.
+> **Passo a passo:** viu líderes partidários ou os 6 natos? → só Conselho da República. Viu Defesa, Relações Exteriores, Planejamento ou Comandantes? → só CDN.
+> **Erro clássico:** "compete privativamente ao Presidente nomear os integrantes do Conselho da República" (errado: ele nomeia **2** dos 6 cidadãos; Senado e Câmara elegem 2 cada) (PDF 14, p. 38). "Membros natos" do art. 91 é a condição de membro, não de nacionalidade.
+
+> [!example]- Cobrado em prova (questões do PDF)
+> - Adaptada (Pref. Três Passos 2026) → os líderes da maioria e da minoria na Câmara participam do Conselho da República (certo) (PDF 14, p. 37–38).
+> - CEBRASPE, SEE-PE 2022 → o Presidente não nomeia todos os membros do Conselho da República (errado) (PDF 14, p. 38).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Distinções Constitucionais entre Brasileiros Natos e Naturalizados]]: os 6 assentos de natos do Conselho da República (art. 89, VII) são uma das quatro exceções do art. 12, § 2º.
+
 ## - Poder Judiciário (arts. 92 a 126);
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
