@@ -51,6 +51,21 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
 
 ⚠️ CEBRASPE (Errado, p. 19): pela teoria, a economia de mercado é usualmente eficiente; as falhas de mercado são exceção, não regra.
 
+> [!example]- Cobrado em prova — FGV (PDF 1, edição atual)
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. B):** recurso escasso = disponibilidade limitada diante dos desejos; destiná-lo a um uso é renunciar ao melhor uso alternativo (custo de oportunidade). Erradas: escassez só para os pobres; custo de oportunidade = desembolso explícito; economia como estudo da escassez mesmo sem escassez; só "quando, onde e por quem" produzir (p. 110–111).
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. C):** largar o emprego para fazer a pós é custo **de oportunidade** (não envolve desembolso) (p. 112).
+> - **FGV 2021 · FUNSAÚDE-CE · Analista (gab. B):** o custo de oportunidade de o técnico de enfermagem cursar Medicina é a renda que ele deixa de receber como técnico (p. 113).
+> - **FGV 2018 · ALE-RO · Analista (gab. D):** cursar o superior em tempo integral custa o salário sacrificado no mercado de trabalho; mensalidade, material e transporte são custos incorridos (p. 113–114).
+> - **FGV 2014 · TJ-BA · Analista (gab. C):** o custo de oportunidade do superior é a renda de quem tem **ensino médio** (a que ele deixa de ganhar), não a de quem tem superior nem o diferencial entre as duas. O PDF acha o enunciado pouco claro (p. 114–115).
+> - **FGV 2015 · CODEBA · Economista (gab. A):** João estuda em vez de sair: o custo de oportunidade é o valor da satisfação de sair com os amigos (I); o dinheiro que deixou de gastar (II) e o valor do tempo de estudo (III) não são (p. 116).
+> - **FGV 2014 · ALBA · Auditor Legislativo (gab. A):** reduz o custo de oportunidade do crime o aumento do desemprego no grupo do potencial criminoso (o trabalho honesto fica menos atraente) (p. 117).
+> - **FGV 2022 · PC-AM · Perito (gab. A):** com só trabalho e lazer, o custo de oportunidade do lazer é o salário esperado (p. 117–118).
+> - **FGV 2021 · SEFAZ-ES · Consultor do Tesouro (gab. B):** escolher o ensino médio em vez do crime custa o ganho esperado do crime, (1 − p) × w, sem o custo c, que é incorrido (p. 118–119).
+> - **FGV 2014 · COMPESA · Economista (gab. A):** o custo de oportunidade de cursar o superior sobe quando sobe a renda de quem tem **ensino médio** (p. 120).
+> - **FGV 2021 · SEFAZ-ES · Consultor do Tesouro (gab. C, V-F-V):** livre mercado é descentralizado (V); "divisão do trabalho **e da propriedade privada**" é a pegadinha: não há divisão da propriedade (F); as trocas só ocorrem se as duas partes esperam ganhar (V) (p. 121).
+> - **FGV 2024 · ALESC · Economista (gab. A):** na economia de mercado o sistema de preços é livre, automático e contínuo e sinaliza escassez, abundância ou equilíbrio. A E descreve a economia mista (p. 122).
+> - **FGV 2024 · ALETO · Analista (gab. A, 1-2-3):** propriedade privada dos meios de produção = mercado; produção decidida centralmente = planificada; setor privado e Estado decidindo juntos = mista (p. 123).
+
 > [!info]- Ponte
 > [[P1 - Macro Economia#- Conceitos Básicos;]] — o que separa Micro de Macro é o grau de agregação. [[#- Curva de Possibilidades de Produção;]] — o tradeoff e o custo de oportunidade viram gráfico na CPP.
 
@@ -83,6 +98,16 @@ Andar sobre a curva é um tradeoff: mais cerveja exige menos pizza (p. 21).
 > [!example] 📊 Figura: Curva de Possibilidades de Produção (CPP) — eficiência, concavidade e deslocamentos
 > Figura ilustrativa (sem lastro). Note que a concavidade vem da **especialização** (custo de oportunidade crescente) e que empregar fatores ociosos move um ponto de dentro para cima da curva sem deslocá-la.
 > ![[Grafico - cpp e custo de oportunidade.svg]]
+
+> [!example]- Cobrado em prova — FGV (PDF 1, edição atual)
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. D):** ponto W, dentro da CPP, indica desemprego (fatores ociosos); X e Y, na curva, são igualmente eficientes; Z, fora dela, só com mais fatores (p. 124). O gráfico não veio no texto convertido.
+> - **FGV 2024 · ALETO · Analista (gab. C):** a CPP mostra as quantidades máximas de dois bens com recursos e tecnologia dados (p. 125).
+> - **FGV 2021 · TJ-RO · Analista (gab. D):** os pontos da fronteira são a produção máxima com a dotação de fatores plenamente usada, dada a tecnologia. Erradas: "mínimo custo" e "máxima utilidade" (p. 125–126).
+> - **FGV 2024 · Pref. SJC · Analista (gab. D):** em pleno emprego a economia obtém o máximo dos recursos escassos; não dá para aumentar um bem sem reduzir o outro (p. 126).
+> - **FGV 2014 · DPE-MT · Economista (gab. D, pede a incorreta):** o país **não** produz além da FPP "expandindo o uso" dos fatores que já tem; abaixo dela é ineficiente, sobre ela é eficiente (p. 127).
+> - **FGV 2021 · TJ-RO · Analista (gab. D):** cada trabalhador faz 2 X ou 4 Y → 1 Y custa ½ X (e 1 X custa 2 Y) (p. 128).
+> - **FGV 2021 · SEFAZ-ES · Consultor do Tesouro (gab. C):** sobre a FPP (B) = pleno emprego; abaixo (A) = capacidade ociosa; acima (C) = sem tecnologia para produzir. O PDF prefere "sem capacidade produtiva", porque pode faltar fator e não tecnologia (p. 129).
+> - **FGV 2022 · SEFAZ-AM · Técnico de Arrecadação (gab. E):** fora da FPP está a economia com desemprego elevado e produção reduzida. O PDF acha "desemprego gera escassez de mão de obra" impreciso (p. 130).
 
 > [!info]- Ponte
 > [[#- Conceitos básicos: Economia, escassez, escolha e custo de oportunidade;]] — o que se perde de um bem ao andar sobre a curva é o custo de oportunidade. [[#Custos]] — as curvas de transformação da economia de escopo usam o mesmo desenho (côncava, convexa, linear).
@@ -178,6 +203,22 @@ Macete do PDF (p. 66): <mark>preço e quantidade na mesma direção = mudou a de
 > Figura ilustrativa (sem lastro). À esquerda: preço do próprio bem (endógena) move **ao longo**; fatores exógenos **deslocam** a curva. À direita: excedentes (EC, EP) e o triângulo de peso morto gerado pelo teto de preços.
 > ![[Grafico - demanda oferta deslocamento e excedentes.svg]]
 
+> [!example]- Cobrado em prova — FGV (PDF 1, edição atual)
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. A):** bem normal e renda maior: a demanda se desloca para a direita, e preço e quantidade de equilíbrio sobem (p. 111).
+> - **FGV 2025 · CAGE-RS · Auditor do Estado (gab. B):** subsídio à compra de carro elétrico desloca a **demanda**; bateria mais barata desloca a **oferta**; as duas para a direita: quantidade sobe e o preço fica ambíguo (p. 131).
+> - **FGV 2024 · Pref. SJC · Analista (gab. B):** a tecnologia afeta a oferta; renda, gostos, preços de bens relacionados e população afetam a demanda (p. 132).
+> - **FGV 2023 · Pref. BH · Analista de Planejamento (gab. C):** a renda é variável **exógena** da demanda (desloca a curva); preço e quantidade do bem são endógenas (p. 132–133).
+> - **FGV 2023 · Câmara dos Deputados · Analista (gab. A):** substitutos normais: o preço de X cai e a demanda de Y diminui (p. 133).
+> - **FGV 2023 · Câmara dos Deputados · Analista (gab. B):** insumos mais caros reduzem a oferta (p. 134).
+> - **FGV 2017 · SEPOG-RO · Especialista (gab. C):** pão mais caro reduz a oferta de lanche e sobe o preço; a demanda não muda (p. 137).
+> - **FGV 2015 · TCM-SP · Agente de Fiscalização (gab. B):** açúcar mais caro reduz a oferta de chocolate: Q1 < Q0 e P1 > P0 (p. 138).
+> - **FGV 2015 · TCM-SP · Agente de Fiscalização (gab. A):** supersafra de trigo → trigo mais barato → oferta de pão para a direita → pão mais barato e movimento **ao longo** da demanda de pão, sem deslocá-la (p. 136–137).
+> - **FGV 2018 · AL-RO · Analista (gab. D):** o bem de Giffen tem demanda positivamente inclinada (p. 136). A mesma questão está no PDF 3, em [[#Efeitos Renda e Substituição]].
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. B):** Qs = 1 + 2P e Qd = 4 − P → P = 1; com a demanda deslocada em 3 unidades (Qd = 7 − P), P = 2 e Qs = 5 (p. 115).
+> - **FGV 2022 · PC-AM · Perito (gab. C):** Qd = 10 − 2P e Qs = 5 + 3P → P* = 1 e Q* = 8; excesso de oferta com P > 1 (p. 135).
+> - **FGV · IBGE · Analista Censitário (gab. D):** QD = 10 − P, QS = P e preço fixado em 4 → QD = 6, QS = 4: excesso de demanda de 2 (p. 140). O ano não aparece no texto convertido.
+> - **FGV 2024 · ALEMA · Economista (gab. A):** Qd = 120 − P e Qs = 2P → P = 40, Q = 80; excedente do consumidor ½ × 80 × 80 = 3.200; do produtor ½ × 80 × 40 = 1.600 (p. 140–141).
+
 > [!info]- Ponte
 > [[#Efeitos Renda e Substituição]] — inferior e Giffen pela decomposição em efeito renda e substituição. [[#Elasticidade Preço Cruzada]] — o sinal da cruzada mede substitutos e complementares. [[#Falhas de mercado e intervenção estatal]] — as FCC SEFAZ-SP Q87 e Q92 (controle de preço) apontam para lá. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q42]] — choques simultâneos em substitutos (café e chá). [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] — o peso morto do tributo é o mesmo triângulo.
 
@@ -250,6 +291,25 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 > Figura ilustrativa (sem lastro). A elasticidade nunca é constante numa reta linear: é elástica no topo, unitária no ponto médio (onde a RT é máxima) e inelástica na base.
 > ![[Grafico - elasticidade linear e receita total.svg]]
 
+> [!example]- Cobrado em prova — FGV (PDF 2, edição atual)
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. C, F-F-V-V):** perfeitamente inelástica = 0 (não 1); perfeitamente elástica = ∞ (não 0); elástica entre 1 e ∞; inelástica entre 0 e 1 (p. 29–30).
+> - **FGV 2025 · CAGE-RS · Auditor do Estado (gab. B, I e III):** EPD −0,8 e preço +10% → quantidade −8% (I); com EPO 1,2 a ofertada subiria 12%, não 6% (II errada; e a seca desloca a oferta, a elasticidade mede só o movimento ao longo da curva); demanda inelástica → preço sobe, receita total sobe (III) (p. 30).
+> - **FGV 2024 · ALEP · Analista Legislativo (gab. E, F-F-F):** demanda linear não tem elasticidade unitária constante (varia ao longo da curva); complementares têm cruzada **negativa**, não nula; mais peso no orçamento = demanda **mais** elástica (p. 31).
+> - **FGV 2024 · EPE · Analista (gab. D, V-F-V):** definição da EPD (V); "quanto mais vertical, maior a variação da quantidade" inverte o conceito: vertical = menos elástica (F); substitutos próximos → elástica, essenciais → pouco elástica (V) (p. 32).
+> - **FGV 2024 · TJ-MT · Analista Judiciário (gab. A):** EPD −0,8 → inelástica, e aumento de preço aumenta a receita total (p. 33).
+> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. C):** preço de 2 para 3 (+50%) e quantidade de 10 para 12 (+20%) → elasticidade 0,4, positiva: bem de **Giffen** (p. 33).
+> - **FGV 2023 · ALEMA · Economista (gab. B):** de (P 4; Q 120) para (P 6; Q 90): −25% ÷ +50% = −0,5, inelástica. O PDF usa o ponto inicial como base, não o ponto médio (p. 34).
+> - **FGV 2022 · EPE · Analista de Gestão (gab. C):** a EPD lida no gráfico é −0,1492. Erradas: variações percentuais iguais só na unitária; muitos substitutos tornam a demanda elástica; fora o Giffen, a EPD é negativa; curva vertical é perfeitamente **in**elástica (p. 35–36). O gráfico não veio no texto convertido.
+> - **FGV 2022 · SEMSA Manaus · Especialista (gab. E, pede o que não explica):** a EPD da gasolina passou de −0,581 para −1,264; não explica o aumento o subsídio a carros a gasolina (deixa a demanda **menos** elástica). ⚠️ O PDF diz que a B (gasolina pesando menos no orçamento) também torna a demanda menos elástica e que a questão deveria ter sido anulada; a FGV manteve a E (p. 37).
+> - **FGV 2022 · PC-AM · Perito (gab. C):** na demanda linear a EPD é maior que 1 quando a quantidade está perto de zero (trecho de cima). Erradas: constante; positiva; menor que 1 perto de zero; zero com quantidade nula (p. 38).
+> - **FGV 2021 · PC-AM · Perito (gab. B, V-V-F):** mais horizonte temporal → mais elástica; mercado mais competitivo → mais elástica; bem essencial → **menos** elástica (p. 40).
+> - **FGV 2021 · SEFAZ-ES · Consultor do Tesouro (gab. D):** demanda linear q = a − bp com q > a/2 → trecho de baixo, abaixo do ponto médio: inelástica (p. 41–42).
+> - **FGV 2021 · TJ-RO · Analista (gab. E):** para x = a − bP, EPD = −bP/(a − bP). O PDF avisa que pede derivada e que isso é raro em elasticidade (p. 50).
+> - **FGV 2017 · IBGE · Analista Censitário (gab. B):** a meia-entrada acaba (preço +100%) e a EPD é −0,15 → demanda cai 15% (p. 55).
+> - **FGV 2015 · TCM-SP · Agente de Fiscalização (gab. E, V-F-V-F):** EPD menor que 1 em módulo é demanda **in**elástica; bem normal é o que tem demanda **subindo** com a renda (p. 58–59).
+> - **FGV 2015 · TCM-SP · Agente de Fiscalização (gab. B):** demanda Q = 2400 − 120P e oferta Q = 1800 + 80P → P = 3 e Q = 2040; |EPD| = 120 × 3 ÷ 2040 ≈ 0,18 (p. 62).
+> - **FGV 2015 · TJ-RO · Analista (gab. A):** demanda de eletricidade perfeitamente inelástica: o consumidor demanda sempre a mesma quantidade a qualquer preço, e o controle de preços não muda a quantidade demandada (p. 67).
+
 > [!info]- Ponte
 > [[ERRO MICRO E FINANÇAS PÚBLICAS#📎 Anotações antigas (por banca)]] — erros FGV 1 (demanda linear "unitária") e 3 (peso no orçamento "mais inelástica"), que este heading responde. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q33]] — a mesma elasticidade-arco em prova. [[#- Estruturas de mercado;]] — o monopolista não opera no trecho inelástico da demanda (cap. 7).
 
@@ -278,6 +338,10 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 >
 > **O erro clássico.** Tomar "pesa mais no orçamento quando a renda cai" como definição de bem inferior ou de bem normal; o que define o tipo é o sinal da ERD.
 
+> [!example]- Cobrado em prova — FGV (PDF 2, edição atual)
+> - **FGV 2016 · SMF Cuiabá · Auditor Fiscal (gab. D):** renda −10%; bem A −20% (cai mais que a renda) = supérfluo ou de luxo; bem B +10% (sobe com a renda caindo) = inferior (p. 58).
+> - **FGV 2014 · Pref. Cuiabá · Auditor Fiscal (gab. B):** elasticidades-renda de −0,7756 (açúcar), 1,0380 (queijo) e 0,3642 (arroz) → inferior, normal e necessário (p. 68–69).
+
 > [!info]- Ponte
 > [[#Efeitos Renda e Substituição]] — o sinal do efeito renda segue a mesma classificação (normal, inferior, Giffen). [[#Equilíbrio do Consumidor]] — a curva de Engel mostra a demanda contra a renda. [[#- Demanda e Oferta;]] — renda como fator que desloca a curva de demanda.
 
@@ -297,6 +361,10 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 
 ⚠️ <mark>Cruzada nula = bens independentes</mark>, não complementares.
 
+> [!example]- Cobrado em prova — FGV (PDF 2, edição atual)
+> - **FGV 2023 · Pref. BH · Analista de Planejamento (gab. B):** cruzada de x em relação a y negativa = complementares: o preço de y sobe e a curva de demanda de x se **desloca** para a esquerda. Erradas: substitutos; independentes; o preço de x mexe na quantidade de y "sem deslocar a curva" (p. 35).
+> - **FGV 2010 · BADESC · Economista (gab. A):** só I está certa (complementares têm cruzada negativa). II: Giffen não tem demanda infinitamente elástica, tem EPD **positiva**. III: aumento de preço **reduz** o excedente do consumidor (p. 69–70).
+
 > [!info]- Ponte
 > [[ERRO MICRO E FINANÇAS PÚBLICAS#📎 Anotações antigas (por banca)]] — erro FGV 2: "complementares com cruzada nula" é falso. [[#- Demanda e Oferta;]] — os mesmos bens relacionados como fator que desloca a demanda.
 
@@ -309,6 +377,9 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 **Definição (p. 25–26).** <mark>EPO = variação % da quantidade ofertada ÷ variação % do preço</mark>, o mesmo raciocínio da EPD do ponto de vista do produtor. Tem os mesmos cinco graus: perfeitamente inelástica (0), inelástica (entre 0 e 1), unitária (1), elástica (> 1) e infinitamente elástica (∞).
 
 **Fatores (p. 26).** <mark>Disponibilidade de insumos</mark>: insumos fáceis permitem responder rápido ao preço (EPO maior); insumos raros a reduzem. <mark>Tempo para adaptação</mark>: a EPO costuma ser maior em prazos mais longos. ⚠️ IADES/IRBR 2022 (Errado, p. 26–27): a hemodiálise pode ter oferta inelástica, mas pela dificuldade de obter insumos e profissionais treinados, e não por ser um serviço vital (essencialidade é fator da demanda).
+
+> [!example]- Cobrado em prova — FGV (PDF 2, edição atual)
+> - **FGV 2022 · SEFAZ-AM · Técnico de Arrecadação (gab. A):** torna a oferta mais elástica o maior horizonte temporal. ⚠️ O PDF considera a C (choque positivo na oferta de insumos) também correta e diz que a questão deveria ser anulada; a "mais certa" é a A, porque o tempo vale para alta e para queda de preço. Substitutos e essencialidade afetam a **demanda** (p. 39–40).
 
 > [!info]- Ponte
 > [[#Elasticidade Preço da Demanda]] — os fatores da demanda (substitutos, essencialidade, peso no orçamento) não valem para a oferta. [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] — as elasticidades de oferta e demanda decidem quem arca com o tributo (heading ainda a preencher).
@@ -354,6 +425,10 @@ Exemplos do PDF: com p₁ de R$ 3 para R$ 5, o máximo do bem 1 cai de 100 para 
 > **Passo a passo (exemplo do PDF, p. 17–18).** Parta da reta de R$ 300 (interceptos 100 e 75). Se o pão de queijo vai de R$ 3 para R$ 5, o ponto de 100 passa a 60 e o de 75 fica: a reta gira em torno do intercepto vertical. Se a renda vai para R$ 240 com preços iguais, os dois interceptos caem na mesma proporção e a reta fica paralela à anterior.
 >
 > **O erro clássico.** Dizer que a variação da renda altera a inclinação (não altera) ou que a variação de preços sempre muda a inclinação (se os dois preços variam na mesma proporção, ela fica igual).
+
+> [!example]- Cobrado em prova — FGV (PDF 3, edição atual)
+> - **FGV 2024 · ALETO · Analista Legislativo (gab. C):** a restrição orçamentária são **todas** as combinações de pizza e refrigerante que a renda compra aos preços dados, não só o máximo de um bem (p. 113).
+> - **FGV 2022 · TCE-TO · Auditor (gab. D):** preço do bem 1 +80%, do bem 2 +40% e renda dobrando: 1,8pA + 1,4qB ≤ 2M, que, dividida por 2, dá 0,9pA + 0,7qB ≤ M (p. 121–122).
 
 > [!info]- Ponte
 > [[#Custos]] — a linha de isocusto da firma (inclinação −w/r) é o análogo da restrição orçamentária.
@@ -424,6 +499,15 @@ Exemplo do PDF (p. 33): U = min(q₁, ½·q₂) com 6 saquinhos e 8 litros → m
 >
 > **O erro clássico.** Tomar o expoente como fatia sem dividir pela soma dos expoentes (quando a + b ≠ 1), ou achar que a TMS da Cobb-Douglas depende dos preços (ela depende do consumo: a/b · q₂/q₁).
 
+> [!example]- Cobrado em prova — FGV (PDF 3, edição atual)
+> - **FGV 2024 · Pref. SJC · Analista (gab. E):** x ~ y e y fracamente preferível a z → pela transitividade, x é fracamente preferível a z (p. 111).
+> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. B):** indiferença entre x e y ⇔ x fracamente preferível a y **e** y fracamente preferível a x (p. 115–116).
+> - **FGV 2024 · CM-SP · Consultor Técnico Legislativo (gab. A):** complementares perfeitos = U = min {ax, y}. Erradas: max; linear (substitutos perfeitos); quase-linear x + v(y) (p. 112).
+> - **FGV 2023 · RFB · Auditor-Fiscal (gab. B):** substitutos perfeitos = utilidade linear. ⚠️ A TMS é **constante**, não necessariamente −1 (p. 116). Mesma questão do callout "Prova anterior" acima.
+> - **FGV 2023 · BANESTES · Analista (gab. D):** curva de indiferença vertical = o bem do eixo vertical é **neutro**. Erradas: curvas que se cruzam; curvas que não podem ser convexas; mapa só de bens (há males); "L" como substitutos (é complementar) (p. 118).
+> - **FGV 2018 · ALE-RO · Analista (gab. E):** com preferências estritamente convexas e monotônicas, a média aritmética de duas cestas indiferentes é estritamente preferida a elas: médias acima dos extremos (p. 125–126).
+> - **FGV 2011 · SEFAZ-RJ · Auditor Fiscal (gab. C, pede a incorreta):** curvas **côncavas** não indicam gosto pela variedade (isso é das convexas). Certas: não se cruzam; mais longe da origem = preferidas; inclinação negativa = trade-off; lineares = TMS constante (p. 127–128).
+
 > [!info]- Ponte
 > [[#Produção]] — a função min(K, L) é a mesma Leontief da firma, e a Cobb-Douglas também aparece na função de produção. [[#-Restrição Orçamentária]] — a TMS só iguala a razão de preços no equilíbrio.
 
@@ -456,6 +540,15 @@ No ponto de tangência as inclinações são iguais: <mark>TMS = Δq₂/Δq₁ =
 **Impostos (p. 43–44).** As curvas de indiferença independem dos preços; o imposto atua na restrição orçamentária. Imposto sobre a renda deixa o consumidor mais "pobre" (desloca a reta). Imposto sobre o consumo de um bem o encarece: m = (p₁ + t)·x₁ + p₂·x₂, e o efeito gráfico é o do aumento do preço (muda a inclinação). Para a mesma arrecadação do governo, o consumidor alcança uma curva de indiferença <mark>mais baixa</mark> com o imposto sobre a quantidade do que com o imposto sobre a renda.
 
 **Curva renda-consumo e curva de Engel (p. 45–48; incidência MÉDIA).** Deslocando a renda e marcando os equilíbrios obtém-se a curva renda-consumo (caminho de expansão da renda). A <mark>curva de Engel</mark> mostra como a demanda de um bem varia com a renda, mantidos os preços constantes. Para bens inferiores a demanda varia em sentido contrário à renda, então a curva de Engel é <mark>descendente</mark> (negativamente inclinada).
+
+> [!example]- Cobrado em prova — FGV (PDF 3, edição atual)
+> - **FGV 2024 · ALETO · Analista Legislativo (gab. C):** o equilíbrio do consumidor é a tangência entre a restrição orçamentária e a curva de indiferença (TMS = razão de preços) (p. 114).
+> - **FGV 2024 · STN · AFFC (gab. D):** Cobb-Douglas x⁵y¹⁵ → gasto com y = 15 ÷ (5 + 15) = 75% da renda (p. 112–113).
+> - **FGV 2024 · ALESC · Analista Legislativo (gab. B):** x³y¹² → gasto com x = 3 ÷ 15 = 20% (p. 115).
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. B):** u = x²y → x* = 2w/(3px) e y* = w/(3py) (p. 120–121).
+> - **FGV 2022 · TCE-TO · Auditor (gab. C):** Cobb-Douglas com b = 0,6, p1 = 0,5p2 e M = 100p1 → x = 0,4 × 100 = 40 e y = 0,6 × 100p1 ÷ 2p1 = 30; soma 70 (p. 122–123).
+> - **FGV 2014 · ALBA · Técnico Superior (gab. E):** U = x²z⁶ (carne e água) → gasto com água = 6 ÷ 8 = 75% (p. 126–127).
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. A):** u = min {2x, y} + ln x e m = 12: com px = py = 1, ótimo na quina y = 2x → (4, 8); com px = 2, (3, 6). y cai quando px sobe: **complementares** (p. 107–109).
 
 > [!info]- Ponte
 > [[#Custos]] — a minimização de custos da firma tem a mesma tangência (isoquanta com isocusto; PMgL/w = PMgK/r). [[#Efeitos econômicos da tributação sobre o consumo]] — heading deste assunto ainda a preencher.
@@ -516,6 +609,17 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 > [!example] 📊 Figura: equilíbrio do consumidor ($TMS = p_1/p_2$), imposto (renda × consumo) e efeitos renda × substituição
 > Figura ilustrativa (sem lastro). Mostra a tangência do ótimo, por que o imposto sobre a renda preserva utilidade maior que o sobre o consumo (para a mesma arrecadação) e a decomposição Normal × Inferior × Giffen.
 > ![[Grafico - consumidor equilibrio e efeitos renda substituicao.svg]]
+
+> [!example]- Cobrado em prova — FGV (PDF 3, edição atual)
+> - **FGV 2026 · ALEGO · Analista Legislativo (gab. E, I e III):** bem normal: preço cai e os dois efeitos aumentam a quantidade (I); no Giffen o efeito substituição **não** é nulo, o efeito renda é que o supera (II errada); demanda de mercado = soma horizontal das individuais, e mais consumidores a deslocam para a direita (III) (p. 109–110).
+> - **FGV 2025 · CAGE-RS · Auditor do Estado (gab. D, I e III):** subsídio derruba o preço de X: os dois efeitos atuam, e o substituição aumenta X (I); a reta muda de inclinação e o conjunto de consumo cresce (III). II errada: com complementares perfeitos a quantidade **muda** (o efeito substituição é nulo, mas o efeito renda aumenta X e Y) (p. 110–111).
+> - **FGV 2024 · ALETO · Analista Legislativo (gab. D):** com um bem inferior e outro normal, mais renda reduz a demanda do inferior e aumenta a do outro (p. 114).
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. B, V-F-V):** o efeito substituição de Slutsky mantém o poder de compra constante (V); no bem inferior o efeito renda **não** supera o substituição (só no Giffen) (F). ⚠️ O gabarito dá V ao 1º item ("efeitos renda e substituição positivos" no bem normal); o PDF diz que o efeito substituição é sempre negativo e que o item deveria ser falso (p. 117–118).
+> - **FGV 2023 · Câmara dos Deputados · Analista (gab. A):** Giffen = bem inferior cujo efeito renda domina o substituição; demanda com inclinação **ascendente** (p. 119–120).
+> - **FGV 2022 · SEFAZ-AM · Técnico de Arrecadação (gab. D):** bem inferior: mais renda, menos demanda (p. 121).
+> - **FGV 2022 · TCE-TO · Auditor (gab. C):** efeito renda positivo e maior, em módulo, que o efeito substituição → o bem inferior é de Giffen (p. 123–124).
+> - **FGV 2022 · EPE · Analista (gab. B):** a matéria-prima X encarece e a firma passa para a Y, de mesma qualidade e mais barata: efeito **substituição** (o PDF observa que o caso é de teoria da firma) (p. 124–125).
+> - **FGV 2018 · ALE-RO · Analista (gab. D):** o bem de Giffen tem demanda positivamente inclinada (p. 125).
 
 > [!info]- Ponte
 > [[#Elasticidade Renda da Demanda]] — a classificação de bem normal e inferior pelo sinal da elasticidade-renda é a mesma que define o sinal do efeito renda.
