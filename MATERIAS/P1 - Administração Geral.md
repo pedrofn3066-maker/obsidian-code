@@ -1442,10 +1442,412 @@ Exemplos (p. 69): NPS (satisfação e lealdade), retenção de clientes, ROI, cr
 
 ## - Gestão de Qualidade, 
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/10. Gestão da Qualidade. Excelência.pdf` (doutrina citada lá: Maximiano, Garvin, Paladini, Carpinetti, Martins, Chiavenato, Wellington, Toledo). Redação própria; a página do PDF vai em cada ###.
+
+### Conceitos de qualidade e gestão da qualidade
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Qualidade** é conceito complexo e dinâmico: reúne vários aspectos ao mesmo tempo e muda com o tempo (Paladini, PDF p. 4). A tendência predominante é tratá-la como **satisfação do cliente**, que abrange adequação ao uso e conformidade (Carpinetti, p. 6).
+
+**Significados de Maximiano** (p. 5):
+
+| Significado | O que é |
+| --- | --- |
+| **Excelência** | o melhor que se pode fazer; ideal **absoluto** |
+| **Especificações** | a qualidade **planejada**: como o produto deve ser |
+| **Conformidade** | grau de identidade entre o executado e o planejado (qualidade de conformação ou de aceitação); não conformidade = falta de qualidade |
+| **Adequação ao uso** | engloba as anteriores: **qualidade de projeto** (atende à necessidade do cliente) + **ausência de deficiências** |
+
+**Qualidade × gestão da qualidade** (p. 6–7): não são sinônimos. A gestão da qualidade é a aplicação **sistemática** de métodos e ferramentas para identificar as necessidades do cliente, projetar e produzir de acordo, entregar e avaliar a satisfação, inclusive o pós-venda. ⚠️ Produto pode ter qualidade **sem** programa de gestão (ex.: inspeção final que descarta os defeituosos), mas com grande desperdício; a gestão age **preventivamente** e abrange toda a organização.
+
+**Gerenciamento da rotina × para melhoria** (p. 7–8): o da **rotina** padroniza os processos, dá estabilidade e resultados **previsíveis**; o **para melhoria** cria condições para melhorar processos e aumentar a competitividade, superando as expectativas do cliente.
+
+**As 5 abordagens de Garvin** (p. 9–11):
+
+| Abordagem | Qualidade é | Variável |
+| --- | --- | --- |
+| **Transcendental** | excelência absoluta e universalmente reconhecível | difícil de medir |
+| **Baseada no produto** | quantidade de **atributos** do produto | precisa e mensurável |
+| **Baseada na produção** (fabricação) | **conformidade** às especificações | precisa e mensurável |
+| **Baseada no usuário** | adequação ao uso de **cada** usuário | **subjetiva** |
+| **Baseada no valor** | adequação ao uso + **preço** (excelência a preço aceitável) | **relativa** |
+
+**As 8 dimensões de Garvin** (p. 14–15), para medir e comparar a qualidade: **desempenho** (atributos básicos), **características** secundárias (o "algo a mais"), **conformidade**, **durabilidade** (vida útil), **confiabilidade** (probabilidade de não falhar num período), **estética**, **assistência técnica** (atendimento, pós-venda) e **qualidade percebida** (imagem, reputação da marca).
+
+> [!tip]- Lupa: abordagens × dimensões de Garvin
+> **A ideia:** as **abordagens** (5) são modos de **definir** qualidade; as **dimensões** (8) são critérios para **medir** um produto.
+> **Passo a passo:** "quanto mais funções, melhor" é abordagem do produto; "atendeu à especificação" é da produção; "serve para mim" é do usuário; "vale o que custa" é do valor. Já "não quebra no período" é a dimensão confiabilidade, e "dura muitos anos" é durabilidade.
+> **Erro clássico:** aceitar "custo", "produtividade" ou "valor agregado" como dimensão de Garvin, ou trocar confiabilidade (não falhar) por durabilidade (tempo de vida).
+
+> [!info]- Ponte
+> - [[#ISO 9000 e princípios da gestão da qualidade]]: a família ISO 9000 e os 7 princípios estão lá; este PDF repete o mesmo conteúdo (p. 106–108).
+
+### Eras da qualidade
+- [ ] status [dom:: 0] [peso:: 2]
+
+**As 4 eras de Garvin** (PDF p. 16–19):
+
+| Era | Como se controla | Ênfase / orientação | Visão da qualidade |
+| --- | --- | --- | --- |
+| **Inspeção** | todo produto inspecionado **um a um**, depois de pronto (artesão, depois departamento de inspeção) | verificação; produto; uniformidade | problema a resolver, de forma **reativa** |
+| **Controle estatístico** | inspeção por **amostragem**; começa a busca das causas | controle, rumo à prevenção; **processo** | problema a resolver; início do movimento da qualidade |
+| **Garantia da qualidade** | **prevenção**; envolve todos os departamentos, a média gerência e o treinamento | todo o ciclo de produção; **sistema** | problema enfrentado de forma **proativa**; surgem zero defeito, controle total, engenharia da confiabilidade e custos da qualidade |
+| **Gestão estratégica** (qualidade total) | todos responsáveis, inclusive a cúpula e os fornecedores | satisfação do **cliente** | **oportunidade** de diferenciação; ligada à administração estratégica |
+
+**As 3 eras de Maximiano** (p. 19): inspeção; controle estatístico; **qualidade total**, que junta a garantia da qualidade e a qualidade total de Garvin.
+
+> [!tip]- Lupa: em que era estou?
+> **A ideia:** a pergunta-chave é **quem** inspeciona e **quanto** se inspeciona.
+> **Passo a passo:** tudo, no fim da linha → inspeção; amostra, no fim da linha → controle estatístico; prevenir em todas as etapas → garantia; cliente e estratégia, com a cúpula → gestão estratégica.
+> **Erro clássico:** pôr a **amostragem** na era da inspeção, ou a **prevenção** já no controle estatístico (ali ela só começa).
+
+### Gurus da qualidade
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Autor | Marca | Qualidade é |
+| --- | --- | --- |
+| **Shewhart** (PDF p. 22–23) | **gráfico de controle** (1924); pai do **CEP**; criou o ciclo **PDCA** | subjetiva e objetiva |
+| **Deming** (p. 23–26) | aprimorou e difundiu o PDCA (ciclo de Deming ou de Shewhart); reconstrução do Japão; **14 pontos**; **7 doenças mortais**; prêmio japonês leva seu nome | satisfação das necessidades do cliente, presentes e futuras |
+| **Juran** (p. 26–28) | primeiro a tratar os **custos da qualidade**; **trilogia** | **adequação ao uso** |
+| **Feigenbaum** (p. 28) | **TQC** (controle total da qualidade): qualidade é dever de todos, com a alta administração ativa e um **departamento** de qualidade de apoio | composição total das características de marketing, projeto, produção e manutenção |
+| **Crosby** (p. 28–29) | **zero defeito** ("fazer certo da primeira vez"); *Quality is Free*; também 14 pontos | **conformidade** às especificações |
+| **Ishikawa** (p. 29–30) | **CWQC** (controle da qualidade por toda a empresa); **círculos da qualidade** (grupos voluntários do mesmo setor); difundiu 7 ferramentas | satisfazer radicalmente o cliente |
+| **Taguchi** (p. 30–31) | foco no **projeto**; qualidade robusta; **função perda**: quanto mais longe do valor-alvo, maior a perda para a sociedade, **mesmo dentro** da tolerância | diminuição das perdas da produção ao uso |
+
+**Deming: alguns dos 14 pontos** (p. 24–25): constância de propósitos; acabar com a dependência da **inspeção** em massa; não comprar só pelo **preço** (rumo a um único fornecedor por item, relação longa); treinamento no trabalho; liderança; **eliminar o medo**; quebrar barreiras entre departamentos; **eliminar slogans e metas** como "defeito zero", cotas e administração por metas numéricas; educação e automelhoria; a transformação é tarefa de todos.
+
+**Deming: 7 doenças mortais** (p. 25–26): falta de constância de propósito; ênfase no lucro de **curto prazo**; avaliação de desempenho individual (administração por medo); **rotatividade** da administração; gerir só pelos números visíveis; gastos médicos excessivos; gastos excessivos com garantias e despesas jurídicas. ⚠️ Como as duas últimas se ligam mais aos EUA, vários autores citam **5** doenças (p. 26).
+
+**Juran: custos da qualidade** (p. 26–27):
+- **falhas**, que são **evitáveis**: internas (retrabalho, desperdício) e externas (garantia, perda de clientes, reclamações);
+- **prevenção** (controle do processo, revisão do projeto) e **avaliação** (inspeção), que são **inevitáveis**.
+
+**Juran: trilogia** (p. 27): **planejamento** (conhecer o cliente e projetar para ele), **controle** (comparar o real com o planejado e corrigir) e **melhoria** (elevar o desempenho continuamente). A qualidade aparece ainda de 3 maneiras: de projeto, de conformidade e do serviço de campo (p. 27–28).
+
+**Crosby: alguns dos 14 pontos** (p. 29): comprometimento da alta gestão; levantar os custos da **não qualidade**; planejar o programa e instaurar o **dia do zero defeito**; reconhecer publicamente, **sem** premiação financeira; círculos de qualidade.
+
+> [!tip]- Lupa: Deming × Juran × Crosby
+> **A ideia:** cada um tem uma "palavra" própria. Deming é **PDCA e 14 pontos**; Juran é **adequação ao uso, trilogia e custos**; Crosby é **zero defeito e conformidade**.
+> **Passo a passo:** "fazer certo da primeira vez" → Crosby; "custos evitáveis × inevitáveis" → Juran; "eliminar slogans como defeito zero" → Deming, que **critica** a ideia de Crosby; "círculos da qualidade" → Ishikawa; "perda mesmo dentro da tolerância" → Taguchi.
+> **Erro clássico:** dar a Deming a criação do PDCA (quem criou foi Shewhart; Deming aprimorou e difundiu) ou dar a Juran o conceito de conformidade (é de Crosby).
+
+> [!warning]- Pendência
+> A lista das 7 ferramentas atribuída a Ishikawa na p. 30 (com "diagramas de escada" e "fluxos de controle") não bate com a lista usual nem com as ferramentas das p. 35–41; conferir em fonte primária antes de cobrar a lista exata. O resumo das eras de Carvalho (p. 19–21) e os quadros dos gurus (p. 31–34) são imagem.
+
+### Ferramentas da qualidade
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Ferramenta | Para quê (PDF) |
+| --- | --- |
+| **Folha de verificação** (lista de verificação ou de controle, p. 35–36) | **coletar** quantas vezes cada defeito ocorre num período; transforma opinião em **fato** |
+| **Histograma** (p. 36) | gráfico de barras da **frequência**; mostra como os dados se **distribuem** e a variação do processo |
+| **Pareto** (regra 80/20, p. 37–38) | **priorizar**: poucas causas (20%) geram a maior parte dos problemas (80%); barras em ordem **decrescente** |
+| **Ishikawa** (causa-efeito, espinha de peixe, p. 38–40) | identificar e organizar as **causas** de um efeito, em 6M (ou 4M) |
+| **Dispersão** (correlação, p. 40) | ver se há relação (positiva, negativa ou nenhuma) entre **duas variáveis** |
+| **Estratificação** (p. 40–41) | **separar** dados agrupados por setor, período, tipo, para gerar informação mais precisa |
+| **Gráfico de controle** (carta de controle ou de tendência, p. 41–42) | analisar a **variabilidade**: linha média, limite superior (**LSC**) e inferior (**LIC**); ponto fora dos limites pede investigação das causas |
+| **Diagrama de concentração de defeitos** (p. 58–59) | desenhar o produto em vários ângulos e marcar **onde** os defeitos acontecem |
+| **Brainwriting** (p. 62) | versão **escrita** do brainstorming, para quem teme a crítica |
+
+> [!tip]- Lupa: ferramenta certa para cada pergunta
+> **A ideia:** a FGV descreve o objetivo e pede a ferramenta (RFB 2023, Q43).
+> **Passo a passo:** "limites mínimo e máximo de variabilidade" → gráfico de controle; "mapear o processo e achar gargalos" → fluxograma; "identificar e hierarquizar causas" → Ishikawa; "priorizar os fatores de maior impacto" → Pareto; "como dois fatores se relacionam" → dispersão; "quantas vezes ocorreu" → folha de verificação.
+> **Erro clássico:** trocar **Pareto** (prioriza causas pelo peso) por **Ishikawa** (levanta e organiza as causas), ou **histograma** (distribuição de uma variável) por **dispersão** (relação entre duas).
+
+> [!info]- Ponte
+> - [[#Mapeamento e modelagem; fluxogramas]]: fluxograma (vertical, administrativo, global) e Ishikawa 6M/4M; o PDF repete o fluxograma de Cury nas p. 48–58.
+> - [[#Ferramentas de plano de ação e prioridade: 5W2H e GUT]]: 5W2H e Matriz GUT (aqui nas p. 59–61).
+> - [[#Funcionamento, disfunções e decisão em grupo]]: brainstorming estruturado × não estruturado (aqui nas p. 61–62).
+> - [[#Estatística aplicada aos processos]]: média e desvio-padrão por trás do gráfico de controle.
+
+> [!warning]- Pendência
+> Os exemplos de folha de verificação, histograma, Pareto, Ishikawa, dispersão, gráfico de controle e concentração de defeitos (p. 36–42 e 59) e a tabela da Matriz GUT (p. 61) são imagem; conferir no PDF.
+
+### Benchmarking, 5S e PDSA
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Benchmarking** (PDF p. 42–43): para a FNQ, comparar o desempenho de um processo ou produto com um similar executado de forma mais eficaz e eficiente, **dentro ou fora** da organização, para entender as razões, adaptar e melhorar.
+
+| Tipo | Com quem se compara |
+| --- | --- |
+| **Competitivo** | concorrentes do **mesmo** segmento; difícil, porque eles não abrem os dados |
+| **Interno** | áreas da **própria** organização; mais barato e fácil |
+| **Genérico** | empresas de **outro** segmento, não concorrentes, no processo como um todo |
+| **Funcional** | espécie do genérico: só uma **função** específica de outra organização, de qualquer ramo |
+| **Com cooperação** | as duas organizações cooperam (*benchmark partners*) |
+
+**Programa 5S** (*housekeeping*, p. 43–44): filosofia japonesa de organização e disciplina no trabalho.
+
+| Senso | Ideia |
+| --- | --- |
+| **Seiri** | **utilização**: manter o que se usa, descartar o resto, liberar a área |
+| **Seiton** | **ordenação**: um lugar para cada coisa |
+| **Seiso** | **limpeza** (inclui cheiro, barulho, iluminação, temperatura) |
+| **Seiketsu** | **padronização**, higiene e saúde |
+| **Shitsuke** | **disciplina** (autodisciplina) para manter tudo |
+
+**PDSA** (p. 46): Deming trocou o *Check* por **Study**, porque "verificar" é raso; é preciso **estudar** as consequências do planejamento e da execução para achar as causas dos resultados.
+
+> [!tip]- Lupa: genérico × funcional
+> **A ideia:** os dois olham para fora do ramo; o funcional recorta **uma função**.
+> **Passo a passo:** a montadora que estuda todo o processo produtivo de uma fabricante de aviões faz benchmarking genérico; a que estuda só o atendimento ao cliente de uma fabricante de TVs faz o funcional (exemplos do PDF, p. 43).
+> **Erro clássico:** chamar de competitivo a comparação com empresa de outro ramo; competitivo exige **concorrente**.
+
+> [!info]- Ponte
+> - [[#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]]: PDCA e Seis Sigma (DMAIC × DMADV, 3,4 defeitos por milhão), que o PDF repete nas p. 45–47.
+
+> [!warning]- Pendência
+> As etapas do PDCA (p. 45) são imagem; conferir no PDF.
+
+### Os 5 gaps da qualidade em serviços
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Gaps** são divergências, dentro da empresa ou entre ela e o cliente, que geram má qualidade do serviço (Martins, PDF p. 71–72):
+
+| Gap | Divergência entre |
+| --- | --- |
+| **1** | a expectativa do cliente e o que a empresa **entendeu** dela |
+| **2** | esse entendimento e as **especificações** que a empresa elabora |
+| **3** | as especificações e o serviço **gerado** |
+| **4** | o serviço gerado e a **comunicação externa** ao cliente |
+| **5** | o serviço **esperado** e o **percebido** |
+
+Para resolvê-los, 3 etapas (p. 72): identificar e analisar os gaps; planejar as ações para eliminá-los ou reduzi-los; executar, com comunicação, direcionamento e compromisso de todos.
+
+> [!tip]- Lupa: a ordem dos gaps
+> **A ideia:** os gaps seguem o caminho do serviço: ouvir → especificar → entregar → prometer → perceber.
+> **Passo a passo:** a propaganda promete atendimento em 1 hora e a unidade leva 3 horas → gap 4 (serviço × comunicação externa) — exemplo ilustrativo (sem lastro).
+> **Erro clássico:** tratar o gap 5 como mais um gap interno; ele é a soma vista pelo cliente (esperado × percebido).
+
+### TQC, CWQC e TQM; kaizen e empowerment
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Conceito | Origem | Ideia central |
+| --- | --- | --- |
+| **TQC** (controle total da qualidade) | Feigenbaum | sistema que integra os esforços de todos os grupos; foco na relação empresa × **cliente** (PDF p. 73) |
+| **CWQC** (controle da qualidade por toda a empresa) | Ishikawa | aprimoramento do TQC, baseado no **kaizen** (p. 73) |
+| **TQM** (gestão da qualidade total) | evolução das duas | qualidade é responsabilidade de **todos os envolvidos** (operários, cúpula, clientes, fornecedores); gerencia a relação com todos, não só com o cliente (p. 73, 76) |
+
+Ideias do TQC segundo Maximiano (p. 73): qualidade é satisfação do cliente, não só uniformidade; é construída passo a passo e embutida **desde o começo**; garantida ao longo do processo, não achada no fim da linha; todos são responsáveis, do início da hierarquia ao presidente.
+
+**Kaizen** (p. 74–75): melhoria contínua **incremental**, sem mudanças radicais (diferente da reengenharia), por redução de desperdícios e de variabilidade, com envolvimento de todos. Os 10 princípios de Wellington incluem: aprimorar continuamente, enfatizar o cliente, reconhecer os problemas abertamente, discussão franca, equipes (inclusive **multifuncionais** nos projetos), autodisciplina, comunicar a todos e treinar intensamente.
+
+**Empowerment** (p. 76): a qualidade total se apoia em dar autonomia e poder de decisão aos níveis tático e operacional; ganha flexibilidade e rapidez, mas dificulta o controle do comportamento.
+
+**3 princípios da qualidade total** (Maximiano, p. 76–77): o interesse do **cliente** é o ponto de partida; envolvimento de **todos**; abrange **todo o ciclo** do produto, dos requisitos ao pós-venda.
+
+**Melhoria contínua × qualidade total** (Chiavenato, p. 76–78): a melhoria contínua se aplica ao nível **operacional**; a qualidade total estende o conceito a **todos os níveis**. Ambas são **incrementais** e seguem 6 etapas: escolher a área → organizar a equipe → identificar **benchmarks** → analisar o método atual → estudo **piloto** → implementar.
+
+> [!tip]- Lupa: TQC → CWQC → TQM
+> **A ideia:** cada sigla amplia o alcance da anterior.
+> **Passo a passo:** TQC integra os grupos internos com foco no cliente; CWQC leva o controle à empresa inteira com o kaizen; TQM gerencia a relação com **todos** os envolvidos, fornecedores inclusive.
+> **Erro clássico:** dizer que o kaizen pede mudança radical (isso é a reengenharia) ou que a qualidade total se restringe ao nível operacional (é a melhoria contínua que se aplica lá).
+
+> [!info]- Ponte
+> - [[#Redesenho, reengenharia e mudança de paradigma]]: melhoria incremental × reengenharia radical.
+> - [[#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]]: a TQM vista pelo BPM CBOK.
+
+### Gerenciamento pelas diretrizes (Hoshin Kanri)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**GPD** (*Hoshin Kanri*, japonês; PDF p. 79–80): método de **priorizar** objetivos estratégicos e **desdobrá-los** por todos os níveis hierárquicos; ajuda a implementar o planejamento estratégico. Foco no **cliente**. O elemento principal é o **PDCA**:
+- **Plan**: a cúpula fixa as diretrizes e as desdobra;
+- **Do**: executam-se as medidas prioritárias;
+- **Check**: verificam-se os resultados frente às metas;
+- **Act**: comparam-se metas e resultados, acham-se as causas dos desvios e recomendam-se correções.
+
+Dois sistemas conduzidos **ao mesmo tempo** (Toledo, p. 80):
+
+| Gerenciamento | Cuida de | Sentido |
+| --- | --- | --- |
+| **Funcional** | manter e melhorar as operações do dia a dia; é a **rotina**, a prática do controle da qualidade | vertical |
+| **Interfuncional** | resolver os problemas **prioritários** da alta administração, desdobrando as diretrizes entre departamentos; olha o **futuro** | horizontal |
+
+> [!tip]- Lupa: funcional × interfuncional
+> **A ideia:** o funcional é a rotina de cada área; o interfuncional atravessa as áreas para cumprir as diretrizes da cúpula.
+> **Passo a passo:** padronizar e manter o tempo de resposta de um setor é funcional; desdobrar a meta "reduzir o estoque de processos em 30%" entre vários setores é interfuncional — exemplo ilustrativo (sem lastro).
+> **Erro clássico:** dar ao funcional a solução dos problemas prioritários da cúpula, ou ao interfuncional a gestão da rotina.
+
+> [!info]- Ponte
+> - [[#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: o GPD é um meio de levar o plano estratégico aos níveis tático e operacional.
+> - [[#Conceitos de qualidade e gestão da qualidade]]: gerenciamento da rotina × para melhoria.
+
 ## - Modelo de excelência gerencial (FNQ)
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/10. Gestão da Qualidade. Excelência.pdf` (doutrina citada lá: FNQ e seu estatuto). Redação própria; a página do PDF vai em cada ###.
+
+### FNQ e Prêmio Nacional da Qualidade
+- [ ] status [dom:: 0] [peso:: 2]
+
+**FNQ** (Fundação Nacional da Qualidade, PDF p. 82): instituição **sem fins lucrativos**, com representantes de organizações públicas e privadas, que dissemina educação e conhecimento para a gestão voltada à excelência e à transformação das organizações do Brasil. Desde **2018** foca a **gestão para a transformação**.
+
+Finalidades do estatuto (p. 82), entre outras:
+- disseminar os fundamentos da gestão para a excelência e a competitividade;
+- instituir o **PNQ** (Prêmio Nacional da Qualidade), concedido **anualmente** às organizações estabelecidas no Brasil, e organizar todo o processo de premiação;
+- articular a rede nacional de prêmios da qualidade para disseminar o **MEG**;
+- ações educativas para estimular a adoção do MEG;
+- estudos, pesquisas, voluntariado e promoção da ética, da cidadania e dos direitos humanos.
+
+O PNQ é o modo de **avaliar e reconhecer** quem adota as boas práticas (p. 83).
+
+### MEG: características, benefícios e 8 fundamentos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**MEG** (Modelo de Excelência da Gestão, PDF p. 83): guia de referência da gestão para a excelência, o "carro-chefe" da FNQ. Leva a organização ao **autoconhecimento**: identificar e fortalecer os diferenciais e corrigir as falhas, por **autoavaliação** e capacitação. Cada organização o **adapta** ao próprio modelo. Serve a qualquer organização, pública ou privada, de qualquer tamanho.
+
+**Características** (p. 83–84):
+- **sistêmico**: aprendizado e melhoria contínua, inspirado no ciclo **PDCL** (*Plan, Do, Check, **Learn***);
+- **não prescritivo**: não impõe práticas; levanta perguntas para reflexão;
+- **adaptável** a todo tipo de organização, respeitando a cultura existente.
+
+**Benefícios** (p. 84–85), entre outros: competitividade e sustentabilidade; aprendizado organizacional; avaliação abrangente da gestão; preparo para o PNQ; visão sistêmica dos executivos; linguagem uniforme; diagnóstico objetivo do **grau de maturidade** da gestão.
+
+**Os 8 fundamentos da excelência** (p. 85–86):
+
+| Fundamento | Núcleo |
+| --- | --- |
+| **Pensamento sistêmico** | interdependência entre as partes da organização e com o ambiente |
+| **Aprendizado organizacional e inovação** | novos patamares de competência; ambiente favorável à criatividade |
+| **Liderança transformadora** | líderes éticos, inspiradores e exemplares, atentos a cenários |
+| **Compromisso com as partes interessadas** | entender necessidades e pactuar, sobretudo com os clientes |
+| **Adaptabilidade** | flexibilidade e mudança em tempo hábil; ciclos rápidos e métodos ágeis |
+| **Desenvolvimento sustentável** | responder pelos impactos na sociedade e no meio ambiente |
+| **Orientação por processos** | a organização é um conjunto de processos, de ponta a ponta |
+| **Geração de valor** | resultados econômicos, sociais e ambientais em nível de excelência |
+
+> [!tip]- Lupa: MEG não é receita
+> **A ideia:** o MEG é referência para **autoavaliação**, não manual de práticas.
+> **Passo a passo:** "o MEG prescreve as práticas que a organização deve adotar" → errado (não prescritivo); "o MEG se inspira no PDCL" → certo (o L é *Learn*, não *Act*).
+> **Erro clássico:** escrever PDCA no lugar de **PDCL**, ou dar ao MEG os 14 fundamentos do MEGP (o MEG tem **8**).
+
+> [!info]- Ponte
+> - [[#Benchmarking, 5S e PDSA]]: o conceito de benchmarking usado na prova vem da FNQ.
+> - [[#- Gespública]]: o MEGP é a adaptação do MEG para a administração pública.
+
+> [!warning]- Pendência
+> O esquema da FNQ que integra os 8 fundamentos ao ambiente interno e externo (p. 86–91) é imagem; conferir no PDF.
+
 ## - Gespública
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/10. Gestão da Qualidade. Excelência.pdf` (normas citadas lá: Decreto 5.378/2005, Decreto 9.094/2017 e documentos do Gespública). Redação própria; a página do PDF vai em cada ###.
+
+### Gespública: criação, extinção, objetivos e princípios
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Gespública** (Programa Nacional de Gestão Pública e Desburocratização, PDF p. 93): criado pelo <mark style="background:#fff88f">Decreto 5.378/2005</mark> e **extinto** pelo <mark style="background:#fff88f">Decreto 9.094/2017</mark>, mas ainda cobrado. Finalidade: melhorar a qualidade dos serviços públicos ao cidadão e aumentar a competitividade do País. Participavam órgãos e entidades públicos (adesão **voluntária** ou por convocação) e entidades privadas (só voluntariamente). Para isso criou o **MEGP**.
+
+**Objetivos** (art. 2º do Decreto 5.378/2005, p. 94):
+1. eliminar o **déficit institucional**;
+2. promover a **governança** (formular, implementar e avaliar políticas);
+3. promover a **eficiência** (melhor uso dos recursos);
+4. assegurar a **eficácia e a efetividade** (meios, ações, impactos e resultados);
+5. promover a gestão **democrática, participativa, transparente e ética**.
+
+**Princípios constitucionais na visão do Gespública** (p. 94): a gestão excelente tem de ser legal, impessoal, moral, pública e eficiente.
+- **Legalidade**: nada é excelente à revelia da lei.
+- **Impessoalidade**: cortesia, rapidez e conforto para **todos**; todos os usuários são preferenciais.
+- **Moralidade**: princípios morais de aceitação **pública**, não ética de foro íntimo.
+- **Publicidade**: transparência como indutora do controle social.
+- **Eficiência**: melhor relação entre qualidade do serviço e qualidade do **gasto**, não corte de custo a qualquer custo.
+
+> [!warning]- Pendência
+> Os 4 programas da qualidade no setor público que marcam a evolução do Gespública (p. 93) são imagem; conferir no PDF.
+
+### MEGP: os 14 fundamentos e a relação com o MEG
+- [ ] status [dom:: 0] [peso:: 2]
+
+**MEGP** (Modelo de Excelência em Gestão Pública, PDF p. 93): modelo de padrão internacional, com elementos integrados, que visa a eficiência, a eficácia e a efetividade e leva as organizações públicas a alto desempenho. Os **fundamentos da excelência gerencial**, orientados pelos princípios constitucionais, são a sua base (p. 95). O MEGP é uma **adaptação do MEG** à administração pública (p. 97).
+
+**Os 14 fundamentos** (p. 95–97):
+
+| Fundamento | Núcleo |
+| --- | --- |
+| Pensamento sistêmico | interdependência interna e externa, **com foco na sociedade**; valoriza redes formais e informais |
+| Aprendizado organizacional | novos patamares de conhecimento, compartilhados |
+| Cultura da inovação | ambiente favorável à criatividade e à experimentação |
+| Liderança e constância de propósitos | exercida pela **alta administração**; transparência e prestação de contas |
+| Orientação por processos e informações | decisão com base em medição e análise do desempenho |
+| Visão de futuro | direcionalidade estratégica; antecipar-se às necessidades |
+| Geração de valor | resultados consistentes, valor tangível e intangível |
+| Comprometimento com as pessoas | autonomia, desenvolvimento de competências, reconhecimento |
+| Foco no cidadão e na sociedade | cidadão como **sujeito de direitos** e destinatário do poder de Estado |
+| Desenvolvimento de parcerias | atividades conjuntas, competências complementares |
+| Responsabilidade social | acesso a bens e serviços essenciais e preservação ambiental |
+| Controle social | participação das partes interessadas no planejamento, acompanhamento e avaliação |
+| Gestão participativa | máxima cooperação das pessoas, harmonizando interesses |
+| Agilidade | resposta rápida às demandas da sociedade |
+
+> [!tip]- Lupa: lista do MEGP
+> **A ideia:** a FGV e outras bancas montam listas misturando fundamentos com intrusos.
+> **Passo a passo:** os 6 primeiros (sistêmico, aprendizado, inovação, liderança, processos e informações, valor) formam a alternativa certa da questão comentada no PDF (p. 101–102); intrusos usados nas erradas: **sustentabilidade**, **gestão de riscos**, **governabilidade**.
+> **Erro clássico:** importar para o MEGP o "desenvolvimento sustentável" e a "adaptabilidade" do MEG; no MEGP os vizinhos são **responsabilidade social** e **agilidade**.
+
+> [!info]- Ponte
+> - [[#MEG: características, benefícios e 8 fundamentos]]: o MEG da FNQ, de onde o MEGP deriva.
+> - [[P1 - Administração e Governança Pública#Processos participativos: conceito e níveis de participação]]: o controle social e a gestão participativa do MEGP.
+> - [[P1 - Administração e Governança Pública#Accountability, transparência e controle social]]: transparência e prestação de contas da liderança.
+
+> [!warning]- Pendência
+> A tabela de correlação entre os fundamentos do MEG e os do MEGP (p. 97) é imagem; conferir no PDF.
+
+### Instrumento de avaliação: 8 critérios, 250 pontos e 4 blocos
+- [ ] status [dom:: 0] [peso:: 2]
+
+O **Instrumento para Avaliação da Gestão Pública** tem **8 critérios** (dimensões) e **72 alíneas** (PDF p. 98–99):
+1. **Governança**: liderança e atuação da alta administração na análise do desempenho;
+2. **Estratégia e planos**;
+3. **Cidadão-usuário** (público-alvo): imagem e relacionamento;
+4. **Interesse público e cidadania**: regime administrativo, participação e controle social;
+5. **Informação e conhecimento**;
+6. **Pessoas**: sistema de trabalho, desenvolvimento e qualidade de vida;
+7. **Processos**: finalísticos, financeiros, compras, parcerias, patrimônio;
+8. **Resultados**.
+
+A pontuação vai de **0 a 250**; **Resultados** é a dimensão de maior peso, com **38,4%** do total, coerente com a administração gerencial voltada a resultados (p. 99).
+
+**Os 4 blocos** (p. 99–100):
+
+| Bloco | Dimensões | Papel |
+| --- | --- | --- |
+| **Planejamento** | 1 a 4 | dão **direcionalidade** estratégica |
+| **Execução** | 6 e 7 | centro prático da ação |
+| **Controle** | 8 | só pelos resultados se avalia o sistema |
+| **Informação e conhecimento** | 5 | a **inteligência** da organização |
+
+> [!tip]- Lupa: os blocos fora de ordem
+> **A ideia:** a numeração dos critérios não segue a ordem dos blocos; o critério 5 fica sozinho.
+> **Passo a passo:** 1-2-3-4 planejam; 6-7 executam; 8 controla; o 5 (informação e conhecimento) é a inteligência que alimenta tudo.
+> **Erro clássico:** pôr "Pessoas" no planejamento ou "Informação e conhecimento" na execução.
+
+> [!warning]- Pendência
+> A tabela de pontos por critério (p. 99) e o esquema dos 4 blocos (p. 100) são imagem; conferir no PDF.
+
+### Decreto 9.094/2017: diretrizes e Carta de Serviços
+- [ ] status [dom:: 0] [peso:: 2]
+
+O Decreto 9.094/2017, que extinguiu o Gespública, trata também do atendimento aos usuários (PDF p. 104). **Usuários**: pessoas físicas e jurídicas, de direito público ou privado, **diretamente** atendidas por serviço público.
+
+**Diretrizes do art. 1º** para o Executivo federal, entre os órgãos e com os usuários (p. 104):
+1. presunção de **boa-fé**;
+2. compartilhamento de informações, nos termos da lei;
+3. atuação integrada na expedição de atestados, certidões e comprovantes de regularidade;
+4. racionalização dos métodos de controle;
+5. eliminar formalidades cujo custo econômico ou social supere o **risco** envolvido;
+6. soluções tecnológicas que simplifiquem o atendimento e o compartilhamento;
+7. linguagem **clara**, sem siglas, jargões e estrangeirismos;
+8. articulação com Estados, DF, Municípios e outros Poderes.
+
+**Carta de Serviços ao Usuário** (p. 104–105): órgãos que atendem o usuário, direta ou indiretamente, devem elaborá-la e divulgá-la. Informa os serviços, as formas de acesso, os serviços no portal único **gov.br** e os compromissos e padrões de qualidade. Para detalhar o padrão, estabelece, entre outros: quem tem **prioridade**, o **tempo de espera**, o **prazo** dos serviços, os canais de comunicação, o tratamento de sugestões e reclamações, as etapas e a consulta ao andamento, a sinalização visual, as condições mínimas das unidades (acessibilidade, limpeza, conforto) e o atendimento com o sistema fora do ar.
+
+> [!info]- Ponte
+> - [[#Gespública: criação, extinção, objetivos e princípios]]: o mesmo decreto extinguiu o programa.
+
+> [!warning]- Pendência
+> O decreto já foi alterado várias vezes (a menção ao portal gov.br vem de redação posterior); conferir o texto vigente no Planalto antes de cobrar a literalidade. A Carta de Serviços também está na Lei 13.460/2017, fonte da ficha 05 de Administração Pública.
+
 ## - Gestão de conhecimento
 - [ ] status [dom:: 2] [peso:: 2]
 ## - Gestão de pessoas. 
