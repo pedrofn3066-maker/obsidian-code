@@ -1842,11 +1842,250 @@ O Decreto 9.094/2017, que extinguiu o Gespública, trata também do atendimento 
 
 **Carta de Serviços ao Usuário** (p. 104–105): órgãos que atendem o usuário, direta ou indiretamente, devem elaborá-la e divulgá-la. Informa os serviços, as formas de acesso, os serviços no portal único **gov.br** e os compromissos e padrões de qualidade. Para detalhar o padrão, estabelece, entre outros: quem tem **prioridade**, o **tempo de espera**, o **prazo** dos serviços, os canais de comunicação, o tratamento de sugestões e reclamações, as etapas e a consulta ao andamento, a sinalização visual, as condições mínimas das unidades (acessibilidade, limpeza, conforto) e o atendimento com o sistema fora do ar.
 
+**Complemento** (`inbox/RFB/Administracao-Publica/11. Atendimento.pdf`, p. 62–64):
+- Da Carta devem constar, para cada serviço (art. 11, § 2º): o serviço oferecido; requisitos e documentos; etapas; **prazo**; forma de prestação; forma de comunicação com o solicitante; locais e formas de acesso.
+- **Simplifique!**: formulário de **Solicitação de Simplificação**, que o usuário apresenta quando vê chance de simplificar ou melhorar um serviço; de preferência por meio **eletrônico**, no canal único da **Ouvidoria-Geral da União** (CGU); se chegar em papel, o órgão digitaliza. Traz a identificação do solicitante, o serviço, o órgão e a proposta de melhoria.
+- A Carta, as orientações e o Simplifique! ficam permanentemente divulgados no portal **gov.br** e, impressos, nos locais de atendimento.
+- O órgão **não pode exigir** requisito, documento ou procedimento que não esteja informado no gov.br; criar ou alterar a lista exige publicação **prévia** no portal.
+- Quem descumprir responde pela Lei 8.112/1990 (servidor) ou pela Lei 6.880/1980 (militar); o usuário lesado pode representar à **CGU**, que, com o controle interno, zela pelo cumprimento e responsabiliza os infratores e seus superiores.
+
 > [!info]- Ponte
 > - [[#Gespública: criação, extinção, objetivos e princípios]]: o mesmo decreto extinguiu o programa.
+> - [[#Ouvidoria e Lei 13.460/2017]]: as ouvidorias da lei que o decreto regulamenta.
 
 > [!warning]- Pendência
 > O decreto já foi alterado várias vezes (a menção ao portal gov.br vem de redação posterior); conferir o texto vigente no Planalto antes de cobrar a literalidade. A Carta de Serviços também está na Lei 13.460/2017, fonte da ficha 05 de Administração Pública.
+
+## - Atendimento e qualidade em serviços
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/11. Atendimento.pdf` (doutrina citada lá: Gadelha, Monteiro, Dantas, Albrecht, Parasuraman, Zeithaml e Berry, Lovelock e Wright, Kotler e Keller, Sheth, Raphel, Oliver; normas: Decreto 9.094/2017 e Lei 13.460/2017). Redação própria; a página do PDF vai em cada ###.
+
+### Atendimento: conceito, importância, perfil e postura
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Atendimento ao público** (PDF p. 4): processo que gera um serviço para atender às necessidades do cliente com mais rapidez e eficiência que os concorrentes (Gadelha); a relação interpessoal entre o funcionário e o destinatário dos produtos, ideias ou serviços da organização (Monteiro).
+
+**Importância** (p. 5): o atendimento forma a **imagem** da organização; bons produtos não compensam um atendimento ruim.
+
+**Perfil** (p. 5): o primeiro passo é **selecionar** quem tem o perfil: gostar de pessoas, paciência, equilíbrio emocional, resistência à frustração, saber ouvir reclamações, empatia, norma padrão sem gírias, lealdade e discrição. **Postura** (p. 6): vestuário, asseio, postura, atitudes e comportamentos.
+
+> [!info]- Ponte
+> - [[#Atitudes para o relacionamento interpessoal]]: empatia × simpatia, comportamento defensivo × receptivo e proatividade, que o PDF repete nas p. 24–27.
+
+### Consumidor × cliente e tipos de clientes
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Consumidor × cliente** (PDF p. 7–9): as bancas costumam tratá-los como sinônimos. Quando pedem a diferença, o critério é a **habitualidade**: o consumidor compra sem vínculo; ao comprar do mesmo fornecedor com frequência, vira **cliente**. ⚠️ "O cliente tem sempre razão" é falso: o que importa é resolver o problema da melhor maneira (Dantas, p. 9).
+
+| Classificação (p. 10–12) | Tipos |
+| --- | --- |
+| Pela interação | **intermediário** (compra para revender, transformar ou distribuir) × **final** (destinatário) |
+| Pela necessidade | **individual** (atendida pessoa a pessoa) × **coletivo** (atendida em bloco, sem medir quanto cada um ganhou: ordem pública, iluminação, esgoto) |
+| Pela posição (Tani) | **interno** (funcionários e parceiros) × **externo** (quem adquire, fonte de renda) |
+
+As classificações **não se excluem** (p. 10). A qualidade do atendimento ao cliente externo depende de como a organização trata o **interno** (p. 12).
+
+> [!tip]- Lupa: cliente interno
+> **A ideia:** quem atende bem por fora precisa ser bem tratado por dentro.
+> **Passo a passo:** "o problema da qualidade no atendimento é aplicá-la só aos clientes externos" → é exatamente o defeito apontado na questão comentada (p. 12).
+> **Erro clássico:** achar que cliente interno é só o funcionário do atendimento; são todos os funcionários e parceiros.
+
+### Canais de atendimento
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Telefônico / telemarketing** (PDF p. 14–16): comunicação à distância pela voz, com respostas pré-estabelecidas para as situações frequentes.
+- **ativo**: a empresa **liga** para o cliente (informar, vender, pesquisar a qualidade);
+- **passivo** (receptivo): o cliente liga para a empresa.
+
+Regras (p. 14–15): identificar a empresa e o próprio nome e cumprimentar; atender **o quanto antes** (não há regra do "quinto toque", p. 17); ritmo cadenciado; norma padrão, sem apelidos; evitar termos técnicos e frases negativas ("não podemos"); códigos fonéticos para confirmar dados; pedir licença antes de pôr em espera e desculpar-se na volta; dizer o que está fazendo; discrição e sigilo.
+
+**Rapport** (p. 15–16): "trazer para perto"; entrar no mundo do cliente, criar empatia e sincronizar o ritmo e a voz com os dele.
+
+**Automatizado** (p. 16): atende o básico, **reduz custos**, mas é impessoal, tende a gerar **insatisfação** e não substitui o atendimento pessoal nos casos complexos.
+
+**Pessoal** (p. 18): cara a cara; exige conhecimento técnico e da organização. **E-mail** (p. 18–19): documenta e dá credibilidade; usa textos-padrão. **Fale conosco** (p. 19): obriga o cliente a ser breve (limite de caracteres). **Chat** (p. 19): tempo real; pode ter **rodízio** de atendentes.
+
+> [!tip]- Lupa: ativo × passivo
+> **A ideia:** a direção da chamada decide. Quem disca é quem dá o nome.
+> **Passo a passo:** a empresa liga para oferecer um plano → ativo; o cliente liga para reclamar → passivo (receptivo).
+> **Erro clássico:** chamar de "ativo" o atendente que é proativo numa ligação recebida; continua passivo.
+
+### Bom atendimento: características, princípios e pecados
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Características do atendente** (PDF p. 20–21): cortesia, apresentação, competência, **presteza** (disponibilidade e rapidez), comunicabilidade, interesse, **atenção exclusiva**, eficiência, **discrição** (sigilo), tolerância, organização, credibilidade, **confiabilidade** (só prometer o que cumpre), objetividade, conduta, iniciativa e flexibilidade, **equidade** e paciência. Diante do cliente frustrado, o primeiro passo é **ouvir sem interromper** (p. 21).
+
+**Os 10 princípios de Albrecht** (p. 30), que valem também no serviço público: acesso fácil, em horas oportunas e com **pouca espera**; linguagem do **consumidor**; funcionários habilitados, amáveis e confiáveis; serviço **padronizado** (consistência e precisão); rapidez e criatividade; sem perigo, risco ou dúvida; tangíveis que projetem a qualidade; esforço para compreender o cliente e dar-lhe atenção especial.
+
+**Os 7 pecados de Albrecht** (p. 30–31):
+
+| Pecado | O que é |
+| --- | --- |
+| **Apatia** | falta de entusiasmo |
+| **Automatismo** (robotismo) | gestos e frases mecânicos, "cabeça longe" |
+| **Desdém** (condescendência) | tratar o cliente como criança, com ar de superioridade |
+| **Dispensa** (má vontade) | livrar-se do cliente sem resolver |
+| **Frieza** | tratamento distante e indiferente |
+| **Jogo de responsabilidade** (passeio) | mandar o cliente de um setor a outro sem solução |
+| **Livro de regras** | apego excessivo às normas, inflexibilidade |
+
+> [!tip]- Lupa: os 7 pecados
+> **A ideia:** a banca mistura pecados com virtudes ou com defeitos genéricos.
+> **Passo a passo:** a lista certa tem apatia, má vontade, frieza, desdém, robotismo, apego às normas e jogo de responsabilidade (questão comentada, p. 32); "agressividade", "informalidade" e "otimismo" são intrusos.
+> **Erro clássico:** confundir **desdém** (superioridade) com **frieza** (indiferença), ou **dispensa** (livrar-se) com **jogo de responsabilidade** (passar adiante).
+
+> [!info]- Ponte
+> - [[#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: eficiência × eficácia × efetividade, que o PDF repete nas p. 21–22 com o exemplo da campanha de desarmamento.
+
+### SERVQUAL: 10 critérios, 5 dimensões e gaps
+- [ ] status [dom:: 0] [peso:: 2]
+
+**SERVQUAL** (Parasuraman, Zeithaml e Berry, PDF p. 33): modelo para entender como o usuário **percebe** e avalia a qualidade do serviço; a percepção depende da diferença entre o serviço **esperado** e o **percebido** (p. 42–43).
+
+**Modelo original, 10 critérios** (p. 34): tangibilidade, confiabilidade, **responsividade**, competência, acessibilidade, cortesia, comunicação, credibilidade, segurança e compreensão do cliente.
+
+**Modelo reestruturado, 5 dimensões** (p. 35): 3 ficaram intactas e 7 foram agrupadas em 2.
+
+| Dimensão | O que é | Agrupa |
+| --- | --- | --- |
+| **Tangibilidade** | aparência das instalações, equipamentos, materiais e pessoal | (intacta) |
+| **Confiabilidade** | prestar o serviço **prometido** com precisão e consistência, certo da primeira vez | (intacta) |
+| **Responsividade** | disposição de ajudar **prontamente** | (intacta) |
+| **Garantia** (segurança) | conhecimento e cortesia que inspiram confiança | competência, cortesia, credibilidade, segurança |
+| **Empatia** | atenção **individualizada** | acessibilidade, comunicação, compreensão |
+
+As mesmas 5 aparecem como **fatores CESAR** (p. 36): Confiabilidade, Empatia, Segurança, Aparência, Resposta.
+
+**Os 5 gaps com os nomes do SERVQUAL** (p. 37): 1 **conhecimento**; 2 **padronização** (padrões); 3 **entrega** (execução); 4 **comunicação**; 5 **percepções**, o gap do consumidor, que resulta dos 4 anteriores.
+
+**Os 7 gaps de Lovelock e Wright** (p. 37–38):
+
+| Gap | Diferença entre |
+| --- | --- |
+| 1 Conhecimento | o que o fornecedor acha que o cliente espera e o que ele espera de fato |
+| 2 Padrões | essa percepção e os padrões de qualidade fixados |
+| 3 Entrega | os padrões e o desempenho real |
+| 4 Comunicações internas | o que propaganda e vendas julgam que o serviço é e o que a empresa entrega |
+| 5 Percepções | o que é entregue e o que o cliente **percebe** ter recebido |
+| 6 Interpretação | o que a comunicação promete e o que o cliente **entende** que foi prometido |
+| 7 Serviço | o que o cliente espera e o que percebe receber |
+
+> [!tip]- Lupa: garantia × empatia
+> **A ideia:** garantia é **confiança** (saber e ser cortês); empatia é **atenção individual** (acesso, comunicação, compreensão).
+> **Passo a passo:** "competência, cortesia, credibilidade e segurança" → garantia; "atenção individualizada às necessidades específicas" → empatia; "disposição de prestar o serviço prontamente" → responsividade; "serviço prometido com precisão" → confiabilidade (associação da FGV, MPE-AL 2018, p. 39–40).
+> **Erro clássico:** pôr a **cortesia** na empatia (ela está na garantia), ou trocar o gap 5 de Lovelock (entregue × percebido) pelo gap 5 do SERVQUAL (esperado × percebido), que em Lovelock é o gap 7.
+
+> [!info]- Ponte
+> - [[#Os 5 gaps da qualidade em serviços]]: a versão de Martins, com as mesmas 5 divergências.
+> - [[#Conceitos de qualidade e gestão da qualidade]]: as 8 dimensões de Garvin medem o **produto**; as do SERVQUAL, o **serviço**.
+
+> [!warning]- Pendência
+> O quadro de serviços individuais × coletivos (p. 11) e as tabelas consumidor × cliente (p. 9) e de valor (p. 53) são imagem; conferir no PDF.
+
+### Momentos da verdade e ciclo de serviços
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Momento da verdade** (Albrecht e Lawrence, PDF p. 44): todo episódio em que o cliente entra em contato com algum aspecto da organização e forma uma **opinião**. O serviço é a **soma** dos momentos da verdade; a qualidade do todo depende de cada um.
+
+**Linha de frente** (Las Casas, p. 44): os funcionários em contato direto com o cliente, responsáveis pela impressão de qualidade.
+
+**Ciclo de serviços** (p. 44): os momentos da verdade organizados em ordem **cronológica**, mostrando todo o processo de atendimento.
+
+> [!info]- Ponte
+> - [[#Mapeamento e modelagem; fluxogramas]]: o *blueprinting* desenha o serviço do ponto de vista do cliente, com a linha de interação e a linha de frente.
+
+> [!warning]- Pendência
+> O exemplo do ciclo de serviços numa academia (p. 44–45) é imagem; conferir no PDF.
+
+### Satisfação, expectativas e valor percebido
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Satisfação** (Kotler e Keller, PDF p. 46): comparação entre o desempenho **percebido** e a **expectativa**.
+
+| Desempenho × expectativa | Cliente fica |
+| --- | --- |
+| abaixo | **decepcionado** (insatisfeito) |
+| igual | **satisfeito** |
+| acima | **encantado** |
+
+A satisfação é **subjetiva**: o mesmo serviço pode decepcionar um cliente e encantar outro; quanto mais alta a expectativa, mais difícil satisfazê-la. Por isso a empresa **gerencia** as expectativas: nem altas a ponto de serem inalcançáveis, nem baixas a ponto de não atrair (p. 46–48).
+
+**O que forma a expectativa** (p. 48–50):
+- **comunicação boca a boca**: o relato da experiência de outras pessoas;
+- **necessidades pessoais** (secundárias): esperar do restaurante brinquedoteca e wi-fi, que não são o serviço;
+- **experiências anteriores**: com a mesma empresa ou com outra; uma experiência "**inflacionada**" sobe a régua das próximas;
+- **comunicação externa**: propaganda e promessas da própria empresa ou da mídia.
+
+**Valor percebido** (p. 51–52): avaliação do cliente sobre a utilidade, pela troca de **benefícios por custos** (Zeithaml); depende da percepção do cliente, não da empresa. **Margem** (p. 52–53): diferença entre o **custo de produção** e o **valor percebido**.
+
+**Tríade do valor** (Kotler e Keller, p. 53): **qualidade, serviço e preço**; qualidade e serviço **aumentam** a percepção de valor, o preço a **diminui**.
+
+**As 5 dimensões do valor** (Sheth, p. 54–55): **funcional** (desempenho, utilidade), **emocional** (sentimentos), **social** (autoimagem, grupo), **epistêmico** (novidade, curiosidade) e **condicional** (a situação: protetor solar na praia, guarda-chuva na chuva).
+
+> [!tip]- Lupa: os 4 fatores de expectativa
+> **A ideia:** pergunte **de onde** veio a expectativa.
+> **Passo a passo:** o amigo contou → boca a boca; a própria loja anunciou "entrega em 20 minutos" → comunicação externa; o chef o atendeu pessoalmente da primeira vez → experiência anterior inflacionada; queria wi-fi no restaurante → necessidade pessoal.
+> **Erro clássico:** pôr o relato de terceiros na comunicação externa; esta vem da empresa ou da mídia, aquele é boca a boca.
+
+### Marketing de relacionamento e lealdade
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Marketing de relacionamento** (PDF p. 55–56): surgiu nos anos 90; além de captar, **reter** clientes. Estimula a lealdade pelo contato constante, sem se preocupar especificamente com a venda, mas com um relacionamento **duradouro** e mutuamente satisfatório. O cliente fiel recompra e **indica** a organização.
+
+**Escala da lealdade** (Raphel, p. 58): **potencial** (interessado) → **pesquisador** (visitou ao menos uma vez) → **eventual** (compra de vez em quando) → **assíduo** (compra regularmente) → **divulgador** (compra e convence outros).
+
+**As 4 fases da lealdade** (Oliver, p. 58–59):
+
+| Fase | Base | Vulnerabilidade |
+| --- | --- | --- |
+| **Cognitiva** | crença no desempenho, pelas informações (preço, características); "lealdade fantasma" | a **maior** |
+| **Afetiva** | afeto pela marca, depois de várias satisfações | menor |
+| **Conativa** | **intenção** de recomprar, que pode não virar compra | cupons, amostras e promoções da concorrência |
+| **De ação** | recompra por inércia, superando obstáculos | a **menor**; só a falta do produto abre espaço |
+
+> [!tip]- Lupa: conativa × de ação
+> **A ideia:** conativa é **querer** comprar de novo; de ação é **comprar** de fato, mesmo com obstáculo.
+> **Passo a passo:** pela ordem: pensar (cognitiva) → gostar (afetiva) → pretender (conativa) → fazer (ação).
+> **Erro clássico:** dizer que a lealdade cognitiva é a mais sólida; é a mais **vulnerável**.
+
+### Ouvidoria e Lei 13.460/2017
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Ouvidoria** (PDF p. 68): canal de **pós-atendimento** que recebe denúncias, elogios, críticas, reclamações e sugestões e intermedeia, de forma **imparcial** e personalizada, os conflitos entre o cidadão e a organização. Não tem poder **decisório**, mas dá crédito à organização e subsidia os gestores com informação para melhorar as políticas. O profissional é o **ombudsman** (ouvidor). Canais: pessoal, telefone, eletrônico (cadastro, chat, e-mail), carta, formulário ou fax (p. 68–69).
+
+A **Lei 13.460/2017** (participação, proteção e defesa dos direitos do usuário dos serviços públicos) regulamentou as ouvidorias da administração pública (p. 70).
+
+**Atribuições precípuas** (art. 13, p. 70):
+1. promover a **participação** do usuário, em cooperação com entidades de defesa do usuário;
+2. acompanhar a prestação dos serviços, para garantir a **efetividade**;
+3. propor aperfeiçoamentos;
+4. auxiliar na prevenção e correção de atos incompatíveis com a lei;
+5. propor medidas de defesa dos direitos do usuário;
+6. receber, analisar e encaminhar as manifestações e acompanhar sua conclusão;
+7. promover **mediação e conciliação** entre o usuário e o órgão.
+
+**Art. 14** (p. 71): a ouvidoria deve
+- receber, analisar e responder as manifestações, por mecanismos **proativos e reativos**;
+- elaborar **anualmente** o **relatório de gestão**, com, no mínimo: número de manifestações do ano anterior, motivos, análise dos pontos recorrentes e providências adotadas. O relatório vai à **autoridade máxima** do órgão e fica **integralmente na internet**.
+
+**Prazos** (p. 71):
+- decisão administrativa final ao usuário: <mark style="background:#fff88f">30 dias, prorrogáveis uma vez por igual período</mark>, de forma justificada;
+- resposta dos agentes do órgão às solicitações da ouvidoria: <mark style="background:#fff88f">20 dias, prorrogáveis uma vez por igual período</mark>.
+
+A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em atos normativos próprios (p. 71).
+
+> [!tip]- Lupa: 30 × 20
+> **A ideia:** o prazo maior é o do **usuário**; o menor, o **interno**.
+> **Passo a passo:** a ouvidoria tem 30 (+30) dias para dar a decisão final ao cidadão; dentro desse prazo, pede informações ao setor, que responde em 20 (+20).
+> **Erro clássico:** inverter os prazos, admitir mais de uma prorrogação ou esquecer que a prorrogação precisa ser **justificada**.
+
+> [!info]- Ponte
+> - [[#Decreto 9.094/2017: diretrizes e Carta de Serviços]]: a Carta de Serviços e o Simplifique!, que regulamentam a mesma lei.
+> - [[P1 - Administração e Governança Pública#Accountability, transparência e controle social]]: a ouvidoria como instrumento de controle social.
+
+> [!warning]- Pendência
+> O PDF traz da Lei 13.460/2017 só os arts. 13 e 14 e os prazos, e cita a lei pelo resumo. Conferir no Planalto o texto vigente e completar com o que o PDF não traz: direitos básicos e deveres do usuário, manifestações, conselhos de usuários e avaliação continuada dos serviços.
 
 ## - Gestão de conhecimento
 - [ ] status [dom:: 2] [peso:: 2]
