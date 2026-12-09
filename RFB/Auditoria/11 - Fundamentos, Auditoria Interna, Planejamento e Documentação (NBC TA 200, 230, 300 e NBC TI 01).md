@@ -56,5 +56,9 @@ Gravado em [[P1 - Auditoria]], Bloco A, com 12 `###` novos, texto literal recolh
 - **NBC TA 300 (PDF 3, p. 6–25)**, sob `## - Planejamento de Auditoria Independente;`: benefícios e atividades preliminares; estratégia global × plano (lupa); direcionamento e supervisão (lupa da Q61 RFB 2023); documentação do planejamento e planejamento contínuo; auditoria inicial; NBC T 11 revogada.
 - **NBC TA 230 (PDF 4, p. 4–12)**, sob `## - Documentação de Auditoria/Papéis de Trabalho.`: finalidades e definições; o que registrar; montagem (60 dias), guarda (5 anos) e alterações (lupa do erro de 04/10); propriedade e confidencialidade (normas revogadas).
 
-**Falta para `fichado`:** PDF 2 inteiro (NBC TI 01 e NBC PI 01, Auditoria Interna) e PDF 1, p. 1–21 (classificação da auditoria, NBC PA e ética). Pendências de literal oficial (CFC): item 2 da NBC TA 300 (lista em imagem na p. 6), atividades antes da auditoria inicial (paráfrase na p. 17) e prazos e alterações da NBC TA 230 (paráfrase nas p. 9–12).
+## Absorção (09/12/2026, lote B, tabela de 10 linhas aprovada)
+
+- **NBC TI 01 e NBC PI 01 (PDF 2, p. 3–42 e 56)**, sob `## Auditoria Interna;`: 8 `###` novos (conceito, objetivo e finalidade; papéis de trabalho; fraude e erro; planejamento; riscos; procedimentos, evidências e informação, com contingências e observância de normas; amostragem e processamento de dados; relatório; normas profissionais da NBC PI 01, revogada), texto literal de todos os itens numerados e 2 lupas (interna × independente × controle interno; observância × substantivo e os 4 atributos).
+
+**Falta para `fichado`:** PDF 1, p. 1–21 (classificação da auditoria, NBC PA e ética). Pendências de literal oficial (CFC): item 2 da NBC TA 300 (lista em imagem na p. 6), atividades antes da auditoria inicial (paráfrase na p. 17) e prazos e alterações da NBC TA 230 (paráfrase nas p. 9–12).
 

@@ -240,6 +240,210 @@ f) os riscos de auditoria, quer pelo volume ou pela complexidade das transaçõe
 h) as orientações e as expectativas externadas pela administração aos auditores internos; e 
 i) o conhecimento da missão e objetivos estratégicos da entidade.
 
+
+### Conceito, objetivo e finalidade (NBC TI 01, 12.1.1)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark>Exercida em pessoas jurídicas de **direito público, interno ou externo, e de direito privado**</mark> (12.1.1.2). ⚠️ A banca restringe a "empresas privadas" (VUNESP TJ-SP 2018, letra B) (Estratégia RFB, Auditoria aula 2, p. 4 e 6).
+- Avalia **integridade, adequação, eficácia, eficiência e economicidade** dos processos, dos sistemas de informação, dos controles internos e do gerenciamento de riscos (12.1.1.3).
+- **Objetivo:** assistir a administração no cumprimento dos objetivos dela (12.1.1.3). **Finalidade:** <mark>agregar valor ao resultado da organização</mark>, com subsídios para aperfeiçoar **processos, gestão e controles internos**, recomendando soluções para as não conformidades (12.1.1.4). Enfoque **técnico, objetivo, sistemático e disciplinado** (mnemônico do PDF: T.O.D.S.) (aula 2, p. 12).
+- ⚠️ "Obter achados que fundamentem as evidências" **não** é o objetivo principal (DPU 2016, aula 2, p. 5).
+
+> [!quote]- Texto literal: NBC TI 01, 12.1.1.2 a 12.1.1.4 (aula 2, p. 4)
+> 12.1.1.2 – A Auditoria Interna é exercida nas pessoas jurídicas de direito público, interno ou externo, e de direito privado.
+> 12.1.1.3 – A Auditoria Interna compreende os exames, análises, avaliações, levantamentos e comprovações, metodologicamente estruturados para a avaliação da integridade, adequação, eficácia, eficiência e economicidade dos processos, dos sistemas de informações e de controles internos integrados ao ambiente, e de gerenciamento de riscos, com vistas a assistir à administração da entidade no cumprimento de seus objetivos.
+> 12.1.1.4 – A atividade da Auditoria Interna está estruturada em procedimentos, com enfoque técnico, objetivo, sistemático e disciplinado, e tem por finalidade agregar valor ao resultado da organização, apresentando subsídios para o aperfeiçoamento dos processos, da gestão e dos controles internos, por meio da recomendação de soluções para as não-conformidades apontadas nos relatórios.
+
+> [!tip]- Lupa: auditoria interna × auditoria independente × controle interno
+> **A ideia:** a interna trabalha **para a administração** (ajudar a gestão a funcionar); a independente trabalha **para os usuários das demonstrações** (dar confiança com uma opinião); o controle interno é o **sistema** que as duas avaliam.
+> **Passo a passo:** na afirmativa, pergunte "para quem e para quê". Melhorar processos, gestão e controles, agregar valor → interna. Segurança razoável e opinião sobre as demonstrações → independente. Processo da própria entidade para proteger ativos e gerar registros confiáveis → controle interno, que é o **gênero**; a auditoria interna é **espécie** dele, parte dos controles internos abrangentes (comentário de questão, aula 2, p. 41–42).
+> **O erro clássico:** "interna e externa cumprem a mesma função e respondem à administração" (TJ-SP 2018, letra C); "controle interno e auditoria interna são equivalentes" (p. 41, letra D); "independente não se confunde com externa" (são a mesma coisa, TJ-SP letra E).
+
+> [!info]- Ponte
+> - [[#Normas Profissionais do Auditor Independente;]]: o objetivo da independente (aumentar a confiança dos usuários) e os objetivos gerais do auditor (item 11).
+> - [[#- Controle Interno da Entidade Auditada;]]: o gênero de que a auditoria interna faz parte.
+
+### Papéis de trabalho (NBC TI 01, 12.1.2)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Em meio **físico ou eletrônico**, organizados e arquivados de forma **sistemática e racional** (12.1.2.1). Registram fatos, informações e provas para evidenciar os exames e sustentar opinião, críticas, sugestões e recomendações (12.1.2.2).
+- <mark>Abrangência e grau de detalhe **suficientes**</mark> para compreender o planejamento, a natureza, a oportunidade e a extensão dos procedimentos, o julgamento e as conclusões (12.1.2.3) (FCC CLDF 2018 pediu a palavra "suficientes").
+- <mark>Integridade verificada **sempre** que um documento for anexado</mark>, inclusive os de terceiros (12.1.2.4; Porto Alegre 2024, item I falso) (aula 2, p. 15–17).
+
+> [!quote]- Texto literal: NBC TI 01, 12.1.2.1 a 12.1.2.4 (aula 2, p. 16)
+> 12.1.2.1 – A Auditoria Interna deve ser documentada por meio de papéis de trabalho, elaborados em meio físico ou eletrônico, que devem ser organizados e arquivados de forma sistemática e racional.
+> 12.1.2.2 – Os papéis de trabalho constituem documentos e registros dos fatos, informações e provas, obtido no curso da auditoria, a fim de evidenciar os exames realizados e dar suporte à sua opinião, críticas, sugestões e recomendações.
+> 12.1.2.3 – Os papéis de trabalho devem ter abrangência e grau de detalhe suficientes para propiciarem a compreensão do planejamento, da natureza, da oportunidade e da extensão dos procedimentos de Auditoria Interna aplicados, bem como do julgamento exercido e do suporte das conclusões alcançadas.
+> 12.1.2.4 – Análises, demonstrações ou quaisquer outros documentos devem ter sua integridade verificada sempre que forem anexados aos papéis de trabalho.
+
+> [!info]- Ponte
+> - [[#Finalidades e definições (NBC TA 230, itens 2, 3 e 6)]]: na independente, a medida do detalhe é o **auditor experiente** sem envolvimento anterior; na interna, a **compreensão** do planejamento, dos procedimentos e das conclusões.
+
+### Fraude e erro (NBC TI 01, 12.1.3)
+- [ ] status [dom:: 0] [peso:: 2]
+
+| | Fraude (12.1.3.2) | Erro (12.1.3.3) |
+| --- | --- | --- |
+| Intenção | **intencional** | **não intencional** |
+| Formas | omissão e/ou **manipulação** de transações; **adulteração** de documentos, registros, relatórios e demonstrações | omissão, **desatenção**, **desconhecimento** ou **má interpretação** de fatos |
+| Alcance | termos físicos e monetários | termos físicos e monetários |
+
+(aula 2, p. 18–19)
+
+- A responsabilidade **primária** pela prevenção é da **administração**; a auditoria interna **assessora** e informa <mark>**sempre por escrito, de maneira reservada**</mark> (12.1.3.1, transcrito acima neste `##`) (aula 2, p. 18).
+  ⚠️ "Intencional ou não intencional" para fraude (SEGEP-MA 2018); "por escrito ou, excepcionalmente, verbalmente" (idem); "de imediato e verbalmente" (Liquigás 2018); a auditoria interna "promove as mudanças" ou "registra os ajustes" (idem): tudo errado (aula 2, p. 10–11 e 20–21).
+
+> [!quote]- Texto literal: NBC TI 01, 12.1.3.2 e 12.1.3.3 (aula 2, p. 19)
+> 12.1.3.2 – O termo "fraude" aplica-se a ato intencional de omissão e/ou manipulação de transações e operações, adulteração de documentos, registros, relatórios, informações e demonstrações contábeis, tanto em termos físicos quanto monetários.
+> 12.1.3.3 – O termo "erro" aplica-se a ato não-intencional de omissão, desatenção, desconhecimento ou má interpretação de fatos na elaboração de registros, informações e demonstrações contábeis, bem como de transações e operações da entidade, tanto em termos físicos quanto monetários.
+
+> [!info]- Ponte
+> - [[#- Fraude e Erro;]]: a mesma distinção na NBC TA 240 (intencional × não intencional, item 2).
+> - [[#Normas Profissionais do Auditor Independente;]]: a lupa NBC TA 240 sobre quem tem a responsabilidade primária.
+
+### Planejamento da auditoria interna (NBC TI 01, 12.2.1)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Compreende os **exames preliminares** de áreas, atividades, produtos e processos para definir a **amplitude e a época**, conforme as **diretrizes da administração** (12.2.1.1).
+- Os fatores do 12.2.1.2 estão transcritos acima neste `##`. ⚠️ A FGV (ALBA 2014) pôs "**a localização geográfica da entidade**" como o que **não** é fator (aula 2, p. 56).
+- Planejamento **documentado**; programas de trabalho **formalmente preparados** (natureza, oportunidade, extensão, equipe técnica e especialistas) (12.2.1.3), estruturados como **guia e meio de controle** e **revisados sempre que as circunstâncias exigirem** (12.2.1.4) (aula 2, p. 22–23).
+
+> [!quote]- Texto literal: NBC TI 01, 12.2.1.1, 12.2.1.3 e 12.2.1.4 (aula 2, p. 22–23)
+> 12.2.1.1 – O planejamento do trabalho da Auditoria Interna compreende os exames preliminares das áreas, atividades, produtos e processos, para definir a amplitude e a época do trabalho a ser realizado, de acordo com as diretrizes estabelecidas pela administração da entidade.
+> 12.2.1.3 – O planejamento deve ser documentado e os programas de trabalho formalmente preparados, detalhando-se o que for necessário à compreensão dos procedimentos que serão aplicados, em termos de natureza, oportunidade, extensão, equipe técnica e uso de especialistas.
+> 12.2.1.4 – Os programas de trabalho devem ser estruturados de forma a servir como guia e meio de controle de execução do trabalho, devendo ser revisados e atualizados sempre que as circunstâncias o exigirem.
+
+> [!info]- Ponte
+> - [[#Planejamento na NBC T 11 (revogada, ainda cobrada)]]: lista de fatores quase igual e a mesma ideia de programas como "guia e meio de controle".
+> - [[ERRO AUDITORIA]]: em 26/11 você acertou a questão de "não é fator" pelo motivo errado ("atividades operacionais" está na lista, alínea b).
+
+### Riscos da auditoria interna (NBC TI 01, 12.2.2)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark>Analisados **na fase de planejamento**</mark>; risco = possibilidade de **não atingir, de forma satisfatória, o objetivo dos trabalhos** (12.2.2.1) (aula 2, p. 25).
+- Aspectos principais: (a) verificar e **comunicar limitações ao alcance** dos procedimentos, pelo volume ou complexidade das operações; (b) a **extensão da responsabilidade** do auditor interno no uso de **especialistas**.
+  ⚠️ "Análise de riscos na fase de execução" (aula 2, p. 32 e 56) e "limitações não atreladas aos riscos" (CESPE CGM-João Pessoa, p. 26): errados.
+
+> [!quote]- Texto literal: NBC TI 01, 12.2.2.1 (aula 2, p. 25)
+> 12.2.2.1 – A análise dos riscos da Auditoria Interna deve ser feita na fase de planejamento dos trabalhos; estão relacionados à possibilidade de não se atingir, de forma satisfatória, o objetivo dos trabalhos. Nesse sentido, devem ser considerados, principalmente, os seguintes aspectos:
+> a) a verificação e a comunicação de eventuais limitações ao alcance dos procedimentos da Auditoria Interna, a serem aplicados, considerando o volume ou a complexidade das transações e das operações;
+> b) a extensão da responsabilidade do auditor interno no uso dos trabalhos de especialistas.
+
+> [!info]- Ponte
+> - [[#- Materialidade, Relevância e Risco em Auditoria Independente;]]: na independente, o risco de auditoria é outro conceito (opinião inadequada sobre demonstrações com distorção relevante).
+
+### Procedimentos, evidências e informação (NBC TI 01, 12.2.3)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Procedimentos = **exames e investigações**, com **testes de observância** e **testes substantivos**, para fundamentar conclusões e recomendações (12.2.3.1).
+
+| | Testes de observância (12.2.3.2, acima) | Testes substantivos (12.2.3.3) |
+| --- | --- | --- |
+| Alvo | os **controles internos** estão em efetivo funcionamento | os **dados** produzidos pelos sistemas de informação |
+| Busca | razoável segurança do funcionamento e do cumprimento | **suficiência, exatidão e validade** (mnemônico do PDF: S.E.V.) |
+| Como | inspeção; observação; investigação e confirmação | — |
+
+- **Evidências** = as informações que fundamentam os resultados; devem ser **suficientes, fidedignas, relevantes e úteis** (12.2.3.4).
+- Os 4 atributos da **informação** (12.2.3.5, I) e a avaliação da efetividade das informações, com testes substantivos se preciso (12.2.3.5, II). O processo é **supervisionado** para razoável segurança, e "segurança razoável" não é "segurança máxima" (12.2.3.6) (aula 2, p. 26–31).
+
+| Informação | É a que… | Mnemônico do PDF |
+| --- | --- | --- |
+| **Suficiente** | é **factual e convincente**, entendida igual por pessoa prudente e informada | SUFACO |
+| **Adequada** | sendo confiável, dá a **melhor evidência** alcançável | AME |
+| **Relevante** | dá **suporte às conclusões** e recomendações | RECO |
+| **Útil** | ajuda a entidade a atingir suas **metas** | UM |
+
+> [!quote]- Texto literal: NBC TI 01, 12.2.3.1 e 12.2.3.3 a 12.2.3.6 (aula 2, p. 27–29)
+> 12.2.3.1 – Os procedimentos da Auditoria Interna constituem exames e investigações, incluindo testes de observância e testes substantivos, que permitem ao auditor interno obter subsídios suficientes para fundamentar suas conclusões e recomendações à administração da entidade.
+> 12.2.3.3 – Os testes substantivos visam à obtenção de evidência quanto à suficiência, exatidão e validade dos dados produzidos pelos sistemas de informação da entidade.
+> 12.2.3.4 – As informações que fundamentam os resultados da Auditoria Interna são denominadas de "evidências", que devem ser suficientes, fidedignas, relevantes e úteis, de modo a fornecer base sólida para as conclusões e recomendações à administração da entidade.
+> 12.2.3.5 – O processo de obtenção e avaliação das informações compreende:
+> I – a obtenção de informações sobre os assuntos relacionados aos objetivos e ao alcance da Auditoria Interna, devendo ser observado que:
+> a) a informação suficiente é aquela que é factual e convincente, de tal forma que uma pessoa prudente e informada possa entendê-la da mesma forma que o auditor interno;
+> b) a informação adequada é aquela que, sendo confiável, propicia a melhor evidência alcançável, por meio do uso apropriado das técnicas de Auditoria Interna;
+> c) a informação relevante é a que dá suporte às conclusões e às recomendações da Auditoria Interna;
+> d) a informação útil é a que auxilia a entidade a atingir suas metas.
+> II – a avaliação da efetividade das informações obtidas, mediante a aplicação de procedimentos da Auditoria Interna, incluindo testes substantivos, se as circunstâncias assim o exigirem.
+> 12.2.3.6 – O processo deve ser supervisionado para alcançar razoável segurança de que o objetivo do trabalho da Auditoria Interna está sendo atingido.
+
+> [!tip]- Lupa: observância × substantivo e os 4 atributos
+> **A ideia:** o teste de observância olha o **controle** (ele funciona?); o substantivo olha o **dado** (o número está certo?). Os 4 atributos dizem quanto a informação vale como prova.
+> **Passo a passo:** ① ache o objeto da frase: "controles em funcionamento" → observância; "suficiência, exatidão e validade dos dados" → substantivo. ② Para os atributos, ligue cada adjetivo à sua dupla fixa: suficiente–factual e convincente; adequada–melhor evidência; relevante–conclusões; útil–metas.
+> **O erro clássico:** a FGV troca os pares. "Os testes de observância visam à suficiência, exatidão e validade dos dados" (CM-SP, letra A, falso); "suficiente é a que propicia a melhor evidência" (letra B, falso); "adequada é a que dá suporte às conclusões" (letra C, falso) (aula 2, p. 30–31). A SEFAZ-AM 2022 (Q36 e Q37, nos callouts acima) cobrou os dois lados.
+
+**Contingências e observância de normas (12.2.3.7 e 12.2.3.8)**
+
+- Procedimentos para assegurar que as **contingências ativas e passivas** relevantes (processos judiciais e extrajudiciais, reivindicações, reclamações, tributos e contribuições em disputa) foram **identificadas e são do conhecimento da administração** (12.2.3.7).
+- Quando aplicável, examinar a observância dos **Princípios de Contabilidade**, das **NBC** e da legislação **tributária, trabalhista e societária**, e das normas reguladoras da entidade (12.2.3.8) (aula 2, p. 29).
+
+> [!quote]- Texto literal: NBC TI 01, 12.2.3.7 e 12.2.3.8 (aula 2, p. 29)
+> 12.2.3.7 – Devem ser adotados procedimentos adequados para assegurar que as contingências ativas e passivas relevantes - decorrentes de processos judiciais e extrajudiciais, reivindicações e reclamações, bem como de lançamentos de tributos e de contribuições em disputa, - foram identificadas e são do conhecimento da administração da entidade.
+> 12.2.3.8 – No trabalho da Auditoria Interna, quando aplicável, deve ser examinada a observância dos Princípios Fundamentais de Contabilidade, das Normas Brasileiras de Contabilidade e da legislação tributária, trabalhista e societária, bem como o cumprimento das normas reguladoras a que estiver sujeita a entidade.
+
+> [!info]- Ponte
+> - [[#- Contingências e Estimativas Contábeis;]]: o lado da auditoria independente.
+
+### Amostragem e processamento eletrônico de dados (NBC TI 01, 12.2.4 e 12.2.5)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark>**Podem** ser empregadas técnicas de amostragem</mark> para definir a extensão do teste ou selecionar itens (12.2.4.1). A amostra, **estatística ou não**, deve proporcionar evidência **suficiente e apropriada** (12.2.4.2) (aula 2, p. 32–33).
+- Se a entidade usa processamento eletrônico de dados, a equipe precisa de **profissional com conhecimento suficiente de TI** e dos sistemas (12.2.5.1), para executar os próprios procedimentos ou **orientar, supervisionar e revisar** especialistas (12.2.5.2) (aula 2, p. 34–35).
+
+> [!quote]- Texto literal: NBC TI 01, 12.2.4.1, 12.2.4.2, 12.2.5.1 e 12.2.5.2 (aula 2, p. 32 e 34–35)
+> 12.2.4.1 – Ao determinar a extensão de um teste de auditoria ou um método de seleção de itens a serem testados, podem ser empregadas técnicas de amostragem.
+> 12.2.4.2 – Ao usar método de amostragem, estatística ou não, deve ser projetada e selecionada uma amostra que possa proporcionar evidência de auditoria suficiente e apropriada.
+> 12.2.5.1 – A utilização de processamento eletrônico de dados pela entidade requer que exista, na equipe da Auditoria Interna, profissional com conhecimento suficiente sobre a tecnologia da informação e os sistemas de informação utilizados.
+> 12.2.5.2 – O uso de técnicas de Auditoria Interna, que demandem o emprego de recursos tecnológicos de processamento de informações, requer que exista na equipe da Auditoria Interna profissional com conhecimento suficiente de forma a implementar os próprios procedimentos ou, se for o caso, orientar, supervisionar e revisar os trabalhos de especialistas.
+
+> [!info]- Ponte
+> - [[#- Amostragem em Auditoria;]]: amostragem estatística × não estatística na independente (NBC TA 530).
+
+### Relatório da auditoria interna (NBC TI 01, 12.3)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Redigido com <mark>**objetividade e imparcialidade**</mark>, expressando conclusões, recomendações e providências para a administração (12.3.1).
+- Conteúdo **mínimo** (12.3.2): objetivo e extensão; metodologia; principais procedimentos e extensão; **limitações ao alcance**; fatos constatados e evidências; **riscos** associados; conclusões e recomendações.
+  ⚠️ "Julgamento sobre a adequação das demonstrações contábeis" **não** está no rol; é papel da auditoria independente (Porto Alegre 2024) (aula 2, p. 37).
+- Apresentado a **quem solicitou ou a quem este autorizar**, preservando a **confidencialidade** (12.3.3). O **parcial** (12.3.4) está transcrito acima neste `##`.
+  ⚠️ **Imparcial** (isento) é dever; **parcial** (incompleto) é exceção para providência imediata. A banca usa "parcial" no sentido de tendencioso (aula 2, p. 36 e 38).
+
+> [!quote]- Texto literal: NBC TI 01, 12.3.1 a 12.3.3 (aula 2, p. 36)
+> 12.3.1 – O relatório é o documento pelo qual a Auditoria Interna apresenta o resultado dos seus trabalhos, devendo ser redigido com objetividade e imparcialidade, de forma a expressar, claramente, suas conclusões, recomendações e providências a serem tomadas pela administração da entidade.
+> 12.3.2 – O relatório da Auditoria Interna deve abordar, no mínimo, os seguintes aspectos:
+> a) o objetivo e a extensão dos trabalhos;
+> b) a metodologia adotada;
+> c) os principais procedimentos de auditoria aplicados e sua extensão;
+> d) eventuais limitações ao alcance dos procedimentos de auditoria;
+> e) a descrição dos fatos constatados e as evidências encontradas;
+> f) os riscos associados aos fatos constatados; e
+> g) as conclusões e as recomendações resultantes dos fatos constatados.
+> 12.3.3 – O relatório da Auditoria Interna deve ser apresentado a quem tenha solicitado o trabalho ou a quem este autorizar, devendo ser preservada a confidencialidade do seu conteúdo.
+
+> [!info]- Ponte
+> - [[#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: o relatório da independente expressa **opinião** sobre as demonstrações; o da interna traz **conclusões e recomendações** à administração.
+
+### Normas profissionais do auditor interno (NBC PI 01, revogada)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- A NBC PI 01 foi **revogada pela NBC PG 100** (DOU de 25/03/2014), mas os conceitos ainda são cobrados (aula 2, p. 38). Pontos (aula 2, p. 39–40):
+  - **Competência:** conhecimento atualizado das NBC, das técnicas contábeis e de auditoria, da legislação da profissão, das técnicas administrativas e da legislação da entidade.
+  - **Autonomia profissional**, apesar da posição funcional. A independência do auditor interno (em grau menor que a do externo) não tem respaldo expresso nas normas nacionais, só nas internacionais (IIA) e na doutrina.
+  - **Responsabilidade:** máximo cuidado, imparcialidade e zelo; <mark>amplitude do trabalho e responsabilidade **limitadas à sua área de atuação**</mark>; equipe técnica com capacitação e treinamento; **assessoria ao Conselho Fiscal**, quando solicitado.
+  - **Outras áreas:** trabalho compartilhado, com divisão de tarefas pela habilitação técnica e legal.
+  - **Sigilo:** não divulgar a terceiros sem **autorização expressa** da entidade; <mark>o dever **continua depois de terminado o vínculo**</mark>.
+  - **Cooperação com o auditor independente:** se previamente estabelecido com a administração, apresenta os papéis de trabalho e entrega cópias (3.6.1). ⚠️ "Acesso vedado à auditoria externa" está errado (aula 2, p. 40–41).
+
+> [!quote]- Texto literal: NBC PI 01 (revogada), 3.6.1 (aula 2, p. 40–41)
+> 3.6.1 – O auditor interno, quando previamente estabelecido com a administração da entidade em que atua, e no âmbito de planejamento conjunto do trabalho a realizar, deve apresentar os seus papéis de trabalho ao auditor independente e entregar-lhe cópias, quando este entender necessário.
+
+> [!warning]- Pendência
+> Os demais itens da NBC PI 01 vêm no PDF sem número e possivelmente em paráfrase (p. 39–40). Conferir no texto da norma revogada e ver o que a NBC PG 100 manteve.
+
+> [!info]- Ponte
+> - [[#- Utilização do Trabalho de Outros Profissionais.]]: o lado da independente (usar o trabalho da auditoria interna).
+> - [[#Propriedade e confidencialidade dos papéis de trabalho (normas revogadas)]]: o sigilo e a propriedade dos papéis na independente.
+
+
 ## - Planejamento de Auditoria Independente;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
