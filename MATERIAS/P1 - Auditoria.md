@@ -83,6 +83,25 @@ Concentre na metade **aplicada** — é o que o cargo faz e o que alimenta a dis
 > **Como cobrou:** conceito — o diretor pede garantias; a certa é a (B), segurança razoável e opinião sobre as demonstrações como um todo
 > **Lastro:** PDF p. 13 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q41]]
 
+
+### Objetivo da auditoria e responsabilidade pelas demonstrações (NBC TA 200, itens 3 e 4)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Onde fica a norma:** as Normas Brasileiras de Contabilidade dividem-se em **técnicas** e **profissionais**. Na auditoria importam as **NBC TA** (técnicas de auditoria independente de informação contábil histórica), as **NBC PA** (profissionais do auditor independente) e a **NBC TI** (técnica de auditoria interna). Desde 2010 elas convergem para as normas da **IFAC**; a tradução e adequação cabem ao **CFC** e ao **IBRACON** (Estratégia RFB, Auditoria aula 1, p. 4). A NBC TA 200 (R1) é a "norma-base" da auditoria independente; o "R1" marca a consolidação de 2016 (aula 1, p. 18).
+- <mark>**Objetivo da auditoria** (item 3): aumentar o grau de confiança dos **usuários** nas demonstrações</mark>, por meio da **opinião** do auditor sobre se foram elaboradas, em todos os aspectos relevantes, conforme a estrutura de relatório financeiro aplicável (aula 1, p. 18–19).
+  ⚠️ Não confundir com os **objetivos gerais do auditor** (item 11, acima): segurança razoável e relatório.
+- <mark>As demonstrações são **da entidade**, elaboradas pela **administração**, com supervisão geral dos **responsáveis pela governança**</mark> (item 4). As NBC TA **não impõem** responsabilidades a elas, e a auditoria **não as exime** das que têm (aula 1, p. 19). Exame de Suficiência CFC 2024 cobrou os itens 3 e 4 em V/F (p. 20–21).
+
+> [!quote]- Texto literal: NBC TA 200 (R1), itens 3 e 4 (aula 1, p. 18–19)
+> 3. O objetivo da auditoria é aumentar o grau de confiança nas demonstrações contábeis por parte dos usuários. Isso é alcançado mediante a expressão de uma opinião pelo auditor sobre se as demonstrações contábeis foram elaboradas, em todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro aplicável. No caso da maioria das estruturas conceituais para fins gerais, essa opinião expressa se as demonstrações contábeis estão apresentadas adequadamente, em todos os aspectos relevantes, em conformidade com a estrutura de relatório financeiro. A auditoria conduzida em conformidade com as normas de auditoria e exigências éticas relevantes capacita o auditor a formar essa opinião.
+>
+> 4. As demonstrações contábeis sujeitas à auditoria são as da entidade, elaboradas pela sua administração, com supervisão geral dos responsáveis pela governança. As NBC TAs não impõem responsabilidades à administração ou aos responsáveis pela governança e não se sobrepõem às leis e regulamentos que governam as suas responsabilidades. Contudo, a auditoria em conformidade com as normas de auditoria é conduzida com base na premissa de que a administração e, quando apropriado, os responsáveis pela governança têm conhecimento de certas responsabilidades que são fundamentais para a condução da auditoria. A auditoria das demonstrações contábeis não exime dessas responsabilidades a administração ou os responsáveis pela governança.
+
+> [!info]- Ponte
+> - [[#Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)]]: a **premissa** do item 13 detalha as responsabilidades que o item 4 menciona.
+> - A lupa NBC TA 240, no início deste `##`: a responsabilidade primária pela fraude também é da administração.
+
+
 ### Asseguração razoável, limitações inerentes e abstenção (NBC TA 200, itens 5 e 12)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -442,6 +461,61 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > [!info]- Ponte
 > - [[#- Utilização do Trabalho de Outros Profissionais.]]: o lado da independente (usar o trabalho da auditoria interna).
 > - [[#Propriedade e confidencialidade dos papéis de trabalho (normas revogadas)]]: o sigilo e a propriedade dos papéis na independente.
+
+
+### Auditoria interna × externa: quadro, obrigatoriedade e formação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Obrigatoriedade** (aula 1, p. 5 e 7)
+
+- <mark>**Companhias abertas**: auditoria obrigatória, por auditores independentes **registrados na CVM**</mark> (Lei 6.404/1976, art. 177, § 3º).
+- Também se submetem: **sociedades de grande porte** (no exercício anterior, ativo total > **R$ 240 milhões** ou receita bruta anual > **R$ 300 milhões**), instituições financeiras, seguradoras, fundos de previdência complementar, fundações públicas ou privadas de interesse público e empresas subordinadas a agências reguladoras.
+- ⚠️ **Não há previsão legal** de auditoria **interna** obrigatória (comentário de questão AOCP 2024, p. 7).
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 177, § 3º (aula 1, p. 5)
+> § 3º As demonstrações financeiras das companhias abertas observarão, ainda, as normas expedidas pela Comissão de Valores Mobiliários e serão obrigatoriamente submetidas a auditoria por auditores independentes nela registrados.
+
+> [!warning]- Pendência
+> O PDF traz os limites da sociedade de grande porte e a lista das outras entidades sem citar a base legal. Conferir a fonte (lei e normas setoriais) antes de citar artigo.
+
+**Quadro comparativo** (Crepaldi, adaptado; aula 1, p. 10–11)
+
+| Elemento | Auditoria interna | Auditoria externa |
+| --- | --- | --- |
+| Sujeito | funcionários da empresa (via de regra) | profissional independente |
+| Ação e objetivo | exame dos **controles operacionais** | exame das **demonstrações financeiras** |
+| Finalidade | promover melhorias nos controles | **opinar** sobre as demonstrações |
+| Relatório principal | recomendações de controle interno e eficiência administrativa | relatório (antigo parecer) |
+| Grau de independência | **menos amplo** (autonomia profissional) | **mais amplo** |
+| Interessados | a própria empresa | a empresa e o público em geral |
+| Responsabilidade | **trabalhista** | **profissional, civil e criminal** |
+| Continuidade | **contínua** | **periódica / pontual** |
+| Tipo | contábil e operacional | contábil |
+
+- <mark>O auditor interno é subordinado à **alta administração**</mark> (presidência, conselho de administração), não à controladoria: "pegadinha clássica" (aula 1, p. 6).
+- Interno **via de regra** é funcionário, mas nenhuma norma obriga ("necessariamente" torna a afirmativa errada); o externo **não pode** ser funcionário da entidade (p. 9).
+- Escopo da interna: em geral **definido pela gerência**; extensão do exame da externa: **pelas normas** do país ou por lei específica, não pelo conselho de administração. Os métodos de trabalho são, em geral, idênticos (Crepaldi, p. 13).
+
+**Formação do auditor interno** (aula 1, p. 12)
+
+- A NBC T 12 (**revogada**) dava a auditoria interna como competência exclusiva de **contador** com registro no CRC. A NBC TI 01, que a substituiu, **não diz** a formação.
+- A **Res. CFC 1.640/2021** põe auditoria interna e operacional e auditoria externa independente entre as atribuições **privativas de contador**.
+- Conclusão do PDF: <mark>leve "contador" para a prova</mark>, salvo se a questão citar expressamente a NBC TI 01.
+
+> [!quote]- Texto literal: NBC T 12 (revogada), 12.1.1.2, e Res. CFC 1.640/2021, art. 3º (aula 1, p. 12)
+> 12.1.1.2 – A auditoria interna é de competência exclusiva de contador, registrado em Conselho Regional de Contabilidade, nesta norma denominado auditor interno.
+>
+> Art. 3º São atribuições privativas dos profissionais da contabilidade: [...]
+> XXI - auditoria interna e operacional;
+> XXII - auditoria externa independente;
+> § 1º São atribuições privativas dos contadores, observado o disposto no §2º, as enunciadas neste artigo, sob os incisos I, II, III, IV, VII, XVI, XX, XXI, XXII, XXIII, XXVII, XXVIII e XXXI.
+
+> [!warning]- Pendência
+> Conferir se a Res. CFC 1.640/2021 segue vigente com essa redação.
+
+> [!info]- Ponte
+> - [[#Conceito, objetivo e finalidade (NBC TI 01, 12.1.1)]]: a lupa interna × independente × controle interno.
+> - [[#Normas profissionais do auditor interno (NBC PI 01, revogada)]]: autonomia profissional e responsabilidade limitada à área.
 
 
 ## - Planejamento de Auditoria Independente;
@@ -2437,6 +2511,11 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
 ## - Perícia Contábil;
 - [ ] status [dom:: 2] [peso:: 2]
+- **Perícia ≠ auditoria.** As duas são técnicas da contabilidade, mas a perícia contábil é o conjunto de procedimentos técnicos e científicos que leva à **instância decisória** elementos de **prova** para a justa solução do **litígio**, por meio de **laudo pericial** e/ou **parecer pericial** contábil (Estratégia RFB, Auditoria aula 1, p. 14).
+
+> [!info]- Ponte
+> - [[#Auditoria Interna;]]: o callout FCC Manaus Q43 cobrou quatro situações (auditoria interna, independente, fiscal e perícia).
+
 ## - Controle Interno da Entidade Auditada;
 - [ ] status [dom:: 1] [peso:: 2]
 

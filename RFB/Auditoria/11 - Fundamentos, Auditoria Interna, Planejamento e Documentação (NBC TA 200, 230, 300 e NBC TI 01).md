@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Auditoria
 prioridade: baixa
-status: parcial
+status: fichado
 fontes:
   - inbox/RFB/Auditoria/1. Conceitos iniciais de Auditoria.pdf
   - inbox/RFB/Auditoria/md/1. Conceitos iniciais de Auditoria.md
@@ -60,5 +60,9 @@ Gravado em [[P1 - Auditoria]], Bloco A, com 12 `###` novos, texto literal recolh
 
 - **NBC TI 01 e NBC PI 01 (PDF 2, p. 3–42 e 56)**, sob `## Auditoria Interna;`: 8 `###` novos (conceito, objetivo e finalidade; papéis de trabalho; fraude e erro; planejamento; riscos; procedimentos, evidências e informação, com contingências e observância de normas; amostragem e processamento de dados; relatório; normas profissionais da NBC PI 01, revogada), texto literal de todos os itens numerados e 2 lupas (interna × independente × controle interno; observância × substantivo e os 4 atributos).
 
-**Falta para `fichado`:** PDF 1, p. 1–21 (classificação da auditoria, NBC PA e ética). Pendências de literal oficial (CFC): item 2 da NBC TA 300 (lista em imagem na p. 6), atividades antes da auditoria inicial (paráfrase na p. 17) e prazos e alterações da NBC TA 230 (paráfrase nas p. 9–12).
+## Absorção (09/12/2026, lote C, tabela de 7 linhas aprovada)
+
+- **PDF 1, p. 1–21:** `### Objetivo da auditoria e responsabilidade pelas demonstrações (NBC TA 200, itens 3 e 4)`, primeiro `###` de `## Normas Profissionais…`; `### Auditoria interna × externa: quadro, obrigatoriedade e formação` no fim de `## Auditoria Interna;` (Lei 6.404, art. 177, § 3º; quadro de Crepaldi; NBC T 12 e Res. CFC 1.640/2021); perícia × auditoria em `## - Perícia Contábil;`. Fora: IN SFC 01/2001 (revogada, auditoria governamental) e a definição doutrinária da p. 4.
+
+**Ficha `fichado` em 09/12/2026.** Pendências de literal oficial (CFC): item 2 da NBC TA 300 (lista em imagem na p. 6), atividades antes da auditoria inicial (paráfrase na p. 17) e prazos e alterações da NBC TA 230 (paráfrase nas p. 9–12).
 
