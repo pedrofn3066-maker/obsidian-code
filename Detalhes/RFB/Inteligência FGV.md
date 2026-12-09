@@ -176,6 +176,8 @@ O que isso diz para o treino:
 
 26. **Em Direito Tributário, o volume FGV fiscal se concentra em competência e legislação (40 questões), princípios e imunidades (49) e ICMS, ISS, IPTU e IBS/CBS (62).** Contagem dos PDFs 2 a 7 e 14 a 20 do Estratégia RFB (fechamento em lote de 07/12/2026; listas nos *Cobrado em prova* da P2). O IBS/CBS já aparece em 21 questões FGV de 2024 e 2025 (Cuiabá, SEFAZ-SP), quase sempre na letra da EC 132/2023.
 
+27. **Em RLM (equivalências e negações), a FGV pede "a negação" ou "a equivalente" quase sempre a partir de uma condicional com termo negativo ou composto.** Nas 29 questões FGV comentadas do PDF 4 do Estratégia RFB (2021–2024: SEFAZ-MG 2023 AFRE, Senado 2022, TRT-16, Câmara dos Deputados 2023, MP-SP 2023), o comando se divide entre negação e equivalência (contagem aproximada pelos enunciados). A AFRFB 2023 não teve lógica proposicional: as 8 de RLM foram probabilidade, combinatória, porcentagem e geometria. Gravado em [[P1 - Raciocínio Lógico#Equivalências Lógicas]] (09/12/2026).
+
 ## 5. Discursivas (tarde)
 
 Duas questões em itens curtos, cada item pedindo "Justifique":

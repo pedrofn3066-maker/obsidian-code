@@ -346,6 +346,86 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 - Para verificar "se é par, então tem vogal", vira-se o cartão que pode tornar a regra **falsa**: o **antecedente V** (o "par") e o **consequente F** (a "consoante"). Virar o "vogal" ou o "ímpar" é inútil.
 - FCC 2025 SEFAZ-PI e FCC 2018 SEFAZ-SC já cobraram esse padrão.
 
+
+#### Equivalências Lógicas
+- [ ] status [dom:: 0] [peso:: 2]
+
+As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação da condicional) estão acima, em **1.6** e **1.7**. Este heading junta o método e as equivalências da ⊻ e da ↔ (Estratégia RFB, RLM aula 4, *Equivalências e Negações Lógicas*).
+
+**O que é equivalência** (aula 4, p. 4–5)
+
+- A e B são equivalentes quando têm o **mesmo valor lógico em todas as linhas** da tabela-verdade. Símbolos: **⇔** ou **≡**.
+- ⚠️ **⇔ não é o conectivo ↔.** ⇔ é a relação entre duas proposições; ↔ é o conectivo de uma proposição só.
+- Negação também é equivalência: ~(p∧q) **é equivalente** a ~p∨~q, e ~p∨~q tem sempre o valor oposto de p∧q (p. 28–29).
+
+**A condicional só tem duas equivalentes** (aula 4, p. 20)
+
+- <mark>p→q ≡ ~q→~p e p→q ≡ ~p∨q. Logo, uma condicional só pode ser equivalente a **outra condicional** ou a uma **disjunção inclusiva**.</mark> Alternativa com "e" ou "ou…ou" está fora.
+- ⚠️ p→q **não** equivale a ~p→~q: se não choveu, nada se sabe da barba do João (p. 9–10).
+
+**Os procedimentos, passo a passo** (aula 4, p. 9, 16, 25, 30–37)
+
+| Transformação | Passos |
+| --- | --- |
+| Contrapositiva p→q ≡ ~q→~p | inverte as posições **e** nega os dois termos |
+| p→q ≡ ~p∨q | nega o 1º, troca → por ∨, mantém o 2º |
+| p∨q ≡ ~p→q | nega o 1º, troca ∨ por →, mantém o 2º |
+| ~(p∧q) ≡ ~p∨~q | nega as duas, troca "e" por "ou" |
+| ~(p∨q) ≡ ~p∧~q | nega as duas, troca "ou" por "e" |
+| ~(p→q) ≡ p∧~q | **mantém** o 1º, troca → por "e", **nega** o 2º |
+
+- <mark>Não confundir a **equivalência** da condicional (~p∨q) com a sua **negação** (p∧~q)</mark> (p. 38–39).
+- Termo que já vem negado: aplique a regra e **elimine a dupla negação**. Ex. do PDF: p→~a ≡ ~(~a)→~p ≡ a→~p, "Se Antônio for aprovado, então a prova não está difícil" (p. 14).
+
+> [!tip]- Lupa: escolher a regra pelo formato das alternativas
+> **A ideia:** a questão de equivalência é resolvida olhando primeiro **o conectivo das alternativas**, não o enunciado.
+> **Passo a passo:** ① escreva a frase em símbolos, guardando o "não" dentro da letra (c→~l). ② Olhe as alternativas: só condicionais → contrapositiva; "ou" → nega o 1º e mantém o 2º; "e" → só pode ser **negação** (p∧~q), nunca equivalência. ③ Aplique os passos da tabela e elimine a dupla negação. Exemplo do PDF (p. 23–24): "Se Marcos cozinha, então ele não lava a louça" = c→~l; a contrapositiva (l→~c) não estava nas alternativas; a →∨ deu ~c∨~l, "Marcos não cozinha ou não lava a louça".
+> **O erro clássico:** marcar a inversa ~p→~q (a mais "natural" no dia a dia) ou trocar equivalência por negação, respondendo "p e não q" quando o pedido era a equivalente.
+
+**Negação da conjunção em forma condicional** (aula 4, p. 84–88)
+
+- Além de De Morgan: <mark>~(p∧q) ≡ p→~q ≡ q→~p</mark>. Ex. do PDF: a negação de "Corro e não fico cansado" (c∧~f) pode ser "Se corro, então fico cansado" (c→f) (p. 87–88).
+- Caminho: De Morgan dá ~p∨~q; a ∨→ dá p→~q; a contrapositiva dá q→~p (p. 86).
+
+**Conjunção de condicionais** (aula 4, p. 88–93)
+
+- <mark>Consequente comum → **"ou"** no antecedente: (p→r)∧(q→r) ≡ (p∨q)→r.</mark>
+- <mark>Antecedente comum → **"e"** no consequente: (p→q)∧(p→r) ≡ p→(q∧r).</mark>
+- ⚠️ (P∨Q)→S **não** equivale a (P→S)∨(Q→S): as equivalências são **conjunções** de condicionais (p. 92–93).
+- Na dúvida, a tabela-verdade sempre decide (p. 90).
+
+> [!tip]- Lupa: conjunção de condicionais
+> **A ideia:** juntar duas regras com a mesma ponta. Se dois caminhos levam ao mesmo lugar, basta um **ou** outro; se um ponto de partida leva a dois lugares, leva a um **e** a outro.
+> **Passo a passo:** ① confira que as duas condicionais estão ligadas por **"e"**. ② Ache o termo comum. ③ Comum à direita (r) → junte os antecedentes com "ou"; comum à esquerda (p) → junte os consequentes com "e". Exemplo do PDF (p. 90): "Se há carência de recursos, o trabalho fica prejudicado" e "Se há carência de recursos, os beneficiários são mal atendidos" ≡ "Se há carência, então o trabalho fica prejudicado **e** os beneficiários são mal atendidos".
+> **O erro clássico:** trocar "ou" por "e" no antecedente comum, ou partir de duas condicionais ligadas por "ou" (P→S)∨(Q→S), que não tem a mesma tabela (p. 93).
+
+**Disjunção exclusiva (⊻) e bicondicional (↔): equivalências e negações** (aula 4, p. 84–85, 93–109)
+
+| | Equivalentes | Negações |
+| --- | --- | --- |
+| **p⊻q** ("ou…ou") | (~p)⊻(~q) · (~p)↔q · p↔(~q) | p↔q · (~p)⊻q · p⊻(~q) |
+| **p↔q** ("se e somente se") | (p→q)∧(q→p) · (~p)↔(~q) · (~p)⊻q · p⊻(~q) | p⊻q · (~p)↔q · p↔(~q) · (p∧~q)∨(q∧~p) |
+
+- **Ir e voltar:** p↔q ≡ (p→q)∧(q→p). Aplicando a contrapositiva na volta: p↔q ≡ (p→q)∧(~p→~q) (p. 101 e 104).
+- A **⊻ é comutativa**: (~a)⊻g = g⊻(~a) (p. 104).
+- A negação da ↔ só com "e" e "ou" sai de negar o "ir e voltar": ~(p↔q) ≡ ~(p→q)∨~(q→p) ≡ (p∧~q)∨(q∧~p) (p. 107).
+- A negação da ⊻ **não pode** ser condicional, conjunção nem disjunção inclusiva; a equivalente da ↔ **não pode** ser conjunção simples (p. 99 e 104).
+- O próprio PDF diz que esses itens têm "baixa incidência" (p. 85).
+
+> [!tip]- Lupa: negar uma parcela × negar as duas
+> **A ideia:** na ⊻ e na ↔, cada "não" inverte o resultado. Negar **uma** parcela inverte uma vez (dá a negação); negar **as duas** inverte duas vezes (volta à equivalente).
+> **Passo a passo** (atalho de leitura do quadro, sem lastro): conte os "nãos" que você acrescentou e se trocou o conectivo (⊻ ↔ ↔ também inverte). Número **ímpar** de inversões → negação; **par** → equivalência. Ex.: p⊻q → (~p)⊻(~q): dois "nãos" = equivalente. p⊻q → p↔q: troca de conectivo = negação. p⊻q → (~p)↔q: um "não" + troca = equivalente.
+> **O erro clássico:** marcar (~p)⊻(~q) como negação de p⊻q. Foi a alternativa errada da questão do Flávio (servidor público × empresa privada): ela é equivalente, não negação (p. 99–100).
+
+> [!example]- Padrão FGV no PDF (aula 4, p. 45–82 e 110–112)
+> O PDF traz 29 questões FGV comentadas (2021–2024: SEFAZ-MG 2023 AFRE, Senado 2022, TRT-16, Câmara dos Deputados 2023, MP-SP 2023, entre outras). Pelos enunciados, o pedido se divide entre **negação** e **equivalente**, quase sempre a partir de uma **condicional** com termo negativo ou composto ("Se a TV não está ligada, então eu estou dormindo ou estou lendo"). A prova da RFB de 2023 não teve questão de lógica proposicional (RLM foi probabilidade, combinatória, porcentagem e geometria).
+
+> [!info]- Ponte
+> - [[#- Lógica de Proposição e Lógica de Argumentação.]]: as fórmulas de **1.6** e **1.7**, a lupa "contrapositiva não é inversa nem recíproca", a lupa "De Morgan só gera ou inclusivo" e "Bicondicional como critério de equivalência", todas acima neste `###`.
+> - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q14]]: equivalentes da condicional, já marcada acima.
+> - [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q18]]: encadeamento de condicionais, vizinho da conjunção de condicionais.
+
+
 **Bloco B**
 
 ### - Sequência de Números, Figuras, Letras;

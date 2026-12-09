@@ -83,6 +83,104 @@ Concentre na metade **aplicada** — é o que o cargo faz e o que alimenta a dis
 > **Como cobrou:** conceito — o diretor pede garantias; a certa é a (B), segurança razoável e opinião sobre as demonstrações como um todo
 > **Lastro:** PDF p. 13 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q41]]
 
+### Asseguração razoável, limitações inerentes e abstenção (NBC TA 200, itens 5 e 12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark>Asseguração razoável é **nível elevado, mas não absoluto**, de segurança</mark>: alcançado quando a evidência apropriada e suficiente reduz o risco de auditoria a um nível **aceitavelmente baixo** (não a zero). Não é absoluto porque a maioria das evidências é **persuasiva, não conclusiva** (Estratégia RFB, Auditoria aula 1, p. 22).
+  ⚠️ "Nível absoluto de segurança", "certeza absoluta", "eliminação do risco" na alternativa = errada.
+
+> [!quote]- Texto literal: NBC TA 200 (R1), item 5 (aula 1, p. 22)
+> 5. Como base para a opinião do auditor, as NBC TAs exigem que ele obtenha segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante, independentemente se causadas por fraude ou erro. Asseguração razoável é um nível elevado de segurança. Esse nível é conseguido quando o auditor obtém evidência de auditoria apropriada e suficiente para reduzir a um nível aceitavelmente baixo o risco de auditoria (isto é, o risco de que o auditor expresse uma opinião inadequada quando as demonstrações contábeis contiverem distorção relevante). Contudo, asseguração razoável não é um nível absoluto de segurança porque há limitações inerentes em uma auditoria, as quais resultam do fato de que a maioria das evidências de auditoria em que o auditor baseia suas conclusões e sua opinião, é persuasiva e não conclusiva.
+
+- **Limitações inerentes** vêm de três fontes (aula 1, p. 23): (1) natureza das informações contábeis; (2) natureza dos procedimentos de auditoria; (3) necessidade de conduzir a auditoria em **tempo e custo razoáveis**.
+- Limites práticos e legais dos procedimentos (aula 1, p. 23–24): a administração pode não fornecer informação completa, por intenção ou não; a fraude com **conluio** e documentos falsificados pode escapar (o auditor <mark>não é treinado nem obrigado a ser especialista em autenticidade de documentos</mark>); a auditoria **não é investigação oficial de delito**, e o auditor não tem poderes legais como o de busca.
+  ⚠️ Dificuldade, falta de tempo ou custo **não são, por si sós, base válida** para omitir procedimento sem alternativa ou para se contentar com evidência menos que persuasiva; o planejamento adequado é que torna tempo e recursos suficientes (aula 1, p. 24).
+
+- <mark>Sem segurança razoável e com a ressalva insuficiente → **abstenção de opinião** ou **renúncia** ao trabalho</mark> (esta, quando lei ou regulamento permitirem) (aula 1, p. 29).
+
+> [!quote]- Texto literal: NBC TA 200 (R1), item 12 (aula 1, p. 29)
+> 12. Em todos os casos em que não for possível obter segurança razoável e a opinião com ressalva no relatório do auditor for insuficiente nas circunstâncias para atender aos usuários previstos das demonstrações contábeis, as NBC TAs requerem que o auditor se abstenha de emitir sua opinião ou renuncie ao trabalho, quando a renúncia for possível de acordo com lei ou regulamentação aplicável.
+
+> [!info]- Ponte
+> - [[#- Materialidade, Relevância e Risco em Auditoria Independente;]]: a mesma regra pelo lado do risco ("o auditor não pode reduzir o risco de auditoria a zero"), com a prova IBAM Guarulhos Q142.
+> - [[#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: os tipos de opinião modificada; o item 12 é a porta de saída quando nem a ressalva basta.
+
+### Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Termo (item 13) | Núcleo da definição |
+| --- | --- |
+| Julgamento profissional | aplicar **treinamento, conhecimento e experiência**, no contexto das normas, para **decidir** o curso de ação |
+| Ceticismo profissional | **postura**: mente questionadora, alerta a sinais de distorção por erro ou fraude, **avaliação crítica** das evidências |
+| Asseguração razoável | nível **alto, mas não absoluto**, de segurança |
+| Risco de auditoria | opinião inadequada quando há distorção relevante; função do **risco de distorção relevante** e do **risco de detecção** |
+| Premissa | a administração (e, quando apropriado, a governança) **reconhece** que responde pelas demonstrações, pelo controle interno e por dar **acesso** ao auditor |
+
+(aula 1, p. 32–33)
+
+> [!quote]- Texto literal: NBC TA 200 (R1), item 13 — premissa, julgamento, ceticismo, asseguração razoável e risco de auditoria (aula 1, p. 32–33)
+> Premissa, relativa às responsabilidades da administração e, quando apropriado, dos responsáveis pela governança, com base na qual a auditoria é conduzida – Que a administração e, quando apropriado, os responsáveis pela governança, tenham conhecimento e entendido que eles têm as seguintes responsabilidades, fundamentais para a condução da auditoria em conformidade com as normas de auditoria. Isto é, a responsabilidade:
+> (i) pela elaboração das demonstrações contábeis em conformidade com a estrutura de relatório financeiro aplicável, incluindo quando relevante sua apresentação adequada;
+> (ii) pelo controle interno que os administradores e, quando apropriado, os responsáveis pela governança, determinam ser necessário para permitir a elaboração de demonstrações contábeis que estejam livres de distorção relevante, independentemente se causada por fraude ou erro;
+> (iii) por fornecer ao auditor:
+> a. acesso às informações que os administradores e, quando apropriado, os responsáveis pela governança, tenham conhecimento que sejam relevantes para a elaboração e apresentação das demonstrações contábeis como registros, documentação e outros assuntos;
+> b. quaisquer informações adicionais que o auditor possa solicitar da administração e, quando apropriado, dos responsáveis pela governança para o propósito da auditoria; e
+> c. acesso irrestrito àqueles dentro da entidade que o auditor determina ser necessário obter evidências de auditoria.
+>
+> Julgamento profissional é a aplicação do treinamento, conhecimento e experiência relevantes, dentro do contexto fornecido pelas normas de auditoria, contábeis e éticas, na tomada de decisões informadas a respeito dos cursos de ação apropriados nas circunstâncias do trabalho de auditoria.
+>
+> Ceticismo profissional é a postura que inclui uma mente questionadora e alerta para condições que possam indicar possível distorção devido a erro ou fraude e uma avaliação crítica das evidências de auditoria.
+>
+> Asseguração razoável é, no contexto da auditoria de demonstrações contábeis, um nível alto, mas não absoluto, de segurança.
+>
+> Risco de auditoria é o risco de que o auditor expresse uma opinião de auditoria inadequada quando as demonstrações contábeis contiverem distorção relevante. O risco de auditoria é uma função dos riscos de distorção relevante e do risco de detecção.
+
+- **Ceticismo (item 15)**: planejar e executar a auditoria **reconhecendo que podem existir** circunstâncias que causem distorção relevante. Fica alerta a evidências contraditórias, a informação que ponha em dúvida documentos e respostas, a sinais de fraude e à necessidade de procedimentos além dos exigidos (A20). Serve para reduzir o risco de **ignorar circunstâncias não usuais**, **generalizar demais** e **usar premissas inadequadas** (A21) (aula 1, p. 39–40).
+  - O auditor <mark>pode aceitar registros e documentos como genuínos, salvo razão para crer no contrário</mark>; havendo dúvida ou indício de fraude, investiga mais e ajusta os procedimentos (A23).
+  - ⚠️ A experiência de honestidade da administração **não livra** o auditor do ceticismo nem permite evidência menos que persuasiva (A24) (aula 1, p. 40).
+- **Julgamento (item 16)**: exigido em especial nas decisões sobre materialidade e risco; natureza, época e extensão dos procedimentos; suficiência da evidência; opiniões da administração sobre a estrutura de relatório; e conclusões, como a razoabilidade das estimativas (A25). Exercido ao longo de toda a auditoria e **documentado**; <mark>não justifica decisão que os fatos e a evidência não sustentem</mark> (A29) (aula 1, p. 41–42).
+
+> [!quote]- Texto literal: NBC TA 200 (R1), itens 15 e 16; A20 a A25 e A29 (aula 1, p. 39–42)
+> 15. O auditor deve planejar e executar a auditoria com ceticismo profissional, reconhecendo que podem existir circunstâncias que causam distorção relevante nas demonstrações contábeis.
+>
+> A20. O ceticismo profissional inclui estar alerta, por exemplo, a:
+> • evidências de auditoria que contradigam outras evidências obtidas;
+> • informações que coloquem em dúvida a confiabilidade dos documentos e respostas a indagações a serem usadas como evidências de auditoria;
+> • condições que possam indicar possível fraude;
+> • circunstâncias que sugiram a necessidade de procedimentos de auditoria além dos exigidos pelas NBC TAs.
+>
+> A21. A manutenção do ceticismo profissional ao longo de toda a auditoria é necessária, por exemplo, para que o auditor reduza os riscos de:
+> • ignorar circunstâncias não usuais;
+> • generalização excessiva ao tirar conclusões das observações de auditoria;
+> • uso inadequado de premissas ao determinar a natureza, a época e a extensão dos procedimentos de auditoria e ao avaliar os resultados destes.
+>
+> A22. O ceticismo profissional é necessário para a avaliação crítica das evidências de auditoria. Isso inclui questionar evidências de auditoria contraditórias e a confiabilidade dos documentos e respostas a indagações e outras informações obtidas junto à administração e aos responsáveis pela governança. Também inclui a consideração da suficiência e adequação das evidências de auditoria obtidas considerando as circunstâncias, por exemplo, no caso de existência de fatores de risco de fraude e um documento individual, de natureza suscetível de fraude, for a única evidência que corrobore um valor relevante da demonstração contábil.
+>
+> A23. O auditor pode aceitar registros e documentos como genuínos, a menos que tenha razão para crer no contrário. Contudo, exige-se que o auditor considere a confiabilidade das informações a serem usadas como evidências de auditoria. Em casos de dúvida a respeito da confiabilidade das informações ou indicações de possível fraude (por exemplo, se condições identificadas durante a auditoria fizerem o auditor crer que um documento pode não ser autêntico ou que termos de documento podem ter sido falsificados), as normas de auditoria exigem que o auditor faça investigações adicionais e determine que modificações ou adições aos procedimentos de auditoria são necessárias para solucionar o assunto.
+>
+> A24. Não se pode esperar que o auditor desconsidere a experiência passada de honestidade e integridade da administração da entidade e dos responsáveis pela governança. Contudo, a crença de que a administração e os responsáveis pela governança são honestos e têm integridade não livra o auditor da necessidade de manter o ceticismo profissional ou permitir que ele se satisfaça com evidências de auditoria menos que persuasivas na obtenção de segurança razoável.
+>
+> 16. O auditor deve exercer julgamento profissional ao planejar e executar a auditoria de demonstrações contábeis.
+>
+> A25. O julgamento profissional é essencial para a condução apropriada da auditoria. Isso porque a interpretação das exigências éticas e profissionais relevantes, das normas de auditoria e as decisões informadas requeridas ao longo de toda a auditoria não podem ser feitas sem a aplicação do conhecimento e experiência relevantes para os fatos e circunstâncias. O julgamento profissional é necessário, em particular, nas decisões sobre:
+> ∙ materialidade e risco de auditoria;
+> ∙ a natureza, a época e a extensão dos procedimentos de auditoria aplicados para o cumprimento das exigências das normas de auditoria e a coleta de evidências de auditoria;
+> ∙ avaliar se foi obtida evidência de auditoria suficiente e apropriada e se algo mais precisa ser feito para que sejam cumpridos os objetivos das NBCs TA e, com isso, os objetivos gerais do auditor;
+> ∙ avaliação das opiniões da administração na aplicação da estrutura de relatório financeiro aplicável da entidade;
+> ∙ extração de conclusões baseadas nas evidências de auditoria obtidas, por exemplo, pela avaliação da razoabilidade das estimativas feitas pela administração na elaboração das demonstrações contábeis.
+>
+> A29. O julgamento profissional precisa ser exercido ao longo de toda a auditoria. Ele também precisa ser adequadamente documentado. Neste aspecto, exige-se que o auditor elabore documentação de auditoria suficiente para possibilitar que outro auditor experiente, sem nenhuma ligação prévia com a auditoria, entenda os julgamentos profissionais significativos exercidos para se atingir as conclusões sobre assuntos significativos surgidos durante a auditoria. O julgamento profissional não deve ser usado como justificativa para decisões que, de outra forma, não são sustentados pelos fatos e circunstâncias do trabalho nem por evidência de auditoria apropriada e suficiente.
+
+> [!tip]- Lupa: ceticismo × julgamento
+> **A ideia:** o ceticismo é uma **atitude** (desconfiar e avaliar criticamente); o julgamento é uma **competência** (usar a bagagem técnica para decidir). Um olha a evidência; o outro escolhe o que fazer com ela.
+> **Passo a passo:** diante da afirmativa, procure o verbo. "Questionar", "estar alerta", "avaliar criticamente", "não se satisfazer com evidência fraca" → ceticismo. "Decidir", "determinar materialidade", "escolher natureza, época e extensão", "avaliar a razoabilidade da estimativa" → julgamento. Exemplo do PDF: confiar na honestidade passada da administração não dispensa o ceticismo (A24).
+> **O erro clássico:** a banca troca as definições ("ceticismo é a aplicação de treinamento e experiência na tomada de decisão") ou inverte o ceticismo ("presumir que os registros são autênticos e dispensar procedimentos adicionais", item falso da FCC MT Q51 acima). Outra troca: "o auditor deve presumir que os documentos são falsos". A norma diz o contrário: pode aceitá-los como genuínos, **salvo razão para crer no contrário** (A23).
+
+> [!info]- Ponte
+> - [[#- Fraude e Erro;]]: o ceticismo é a defesa do auditor contra a fraude; a lupa NBC TA 240, acima neste heading, trata de quem tem a responsabilidade primária.
+> - [[#- Materialidade, Relevância e Risco em Auditoria Independente;]]: risco de auditoria = risco de distorção relevante × risco de detecção, desenvolvido lá.
+
+
 ## Auditoria Interna;
 - [ ] status [dom:: 3.5] [peso:: 2] [prova:: 3]
  [cad:: 7d] [prox:: 2026-08-28]
@@ -162,6 +260,189 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > **Como cobrou:** conceito — a certa é "(C) o planejamento adequado auxilia o auditor na identificação tempestiva de problemas potenciais, na adequada alocação de recursos e na realização eficaz e eficiente da auditoria"; (E) diz que o auditor "não deve discutir aspectos do planejamento com a administração"
 > **Lastro:** PDF p. 20 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q74]]
 
+### Benefícios do planejamento e atividades preliminares (NBC TA 300, itens 2, 5 e 6)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O objetivo do auditor é **planejar para realizar a auditoria de forma eficaz**. O planejamento traz **seis benefícios**: atenção às áreas importantes; identificar e resolver **tempestivamente** problemas potenciais; organizar o trabalho para ser eficaz e eficiente; **selecionar a equipe** com capacidade e competência adequadas aos riscos e alocar tarefas; facilitar **direção, supervisão e revisão**; coordenar, se for o caso, o trabalho de outros auditores e especialistas (Estratégia RFB, Auditoria aula 3, p. 6 e 8; FGV Senado 2022 cobrou o 2º, o 4º e o 5º).
+- O **sócio do trabalho e outros membros-chave** participam do planejamento e da discussão da equipe (item 5) (aula 3, p. 8).
+- **Atividades preliminares**, no início da auditoria corrente: procedimentos de **aceitação e continuidade** (NBC TA 220); conformidade com os **requisitos éticos, inclusive independência**; **entendimento dos termos** do trabalho (NBC TA 210). Servem para detectar o que possa afetar a capacidade de planejar e executar (aula 3, p. 14).
+  ⚠️ Afirmativa que diz que essas atividades vêm **antes** do planejamento também está correta (comentário da FGV ALE-SC 2024, aula 3, p. 14).
+
+> [!quote]- Texto literal: NBC TA 300 (R1), itens 2, 5 e 6 (aula 3, p. 8 e 14)
+> 2. O planejamento da auditoria envolve a definição de estratégia global para o trabalho e o desenvolvimento de plano de auditoria. Um planejamento adequado é benéfico para a auditoria das demonstrações contábeis de várias maneiras, inclusive para:
+> Auxiliar o auditor a dedicar atenção apropriada às áreas importantes da auditoria;
+> Auxiliar o auditor a identificar e resolver tempestivamente problemas potenciais;
+> Auxiliar o auditor a organizar adequadamente o trabalho de auditoria para que seja realizado de forma eficaz e eficiente;
+> Auxiliar na seleção dos membros da equipe de trabalho com níveis apropriados de capacidade e competência para responderem aos riscos esperados e na alocação apropriada de tarefas;
+> Facilitar a direção e a supervisão dos membros da equipe de trabalho e a revisão do seu trabalho;
+> Auxiliar, se for o caso, na coordenação do trabalho realizado por outros auditores e especialistas.
+>
+> 5. O sócio do trabalho e outros membros-chave da equipe de trabalho devem ser envolvidos no planejamento da auditoria, incluindo o planejamento e a participação na discussão entre os membros da equipe de trabalho.
+>
+> 6. O auditor deve realizar as seguintes atividades no início do trabalho de auditoria corrente:
+> (a) realizar os procedimentos exigidos pela NBC TA 220 – Controle de Qualidade da Auditoria de Demonstrações Contábeis relacionados à aceitação a continuidade do relacionamento e do trabalho;
+> (b) avaliação da conformidade com os requisitos éticos, inclusive independência, conforme exigido pela NBC TA 220, itens 9 a 11; e
+> (c) estabelecimento do entendimento dos termos do trabalho, conforme exigido pela NBC TA 210 – Concordância com os Termos do Trabalho de Auditoria, itens 9 a 13.
+
+> [!warning]- Pendência
+> O item 2 aparece na aula 3 dentro do comentário de uma questão (p. 8), com a lista em bullets; a lista da p. 6 é imagem. Conferir a redação contra o texto oficial do CFC.
+
+### Estratégia global × plano de auditoria (NBC TA 300, itens 7 a 10; A8 a A12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+| | Estratégia global | Plano de auditoria |
+| --- | --- | --- |
+| Nível | amplo, **estratégico** | restrito, **operacional**, mais detalhado (A12) |
+| Define | **alcance, época e direção** da auditoria (item 7) | **natureza, época e extensão dos procedimentos** (item 9) |
+| Pergunta | "o que fazer" | "como fazer" |
+| Conteúdo | características do trabalho → alcance; objetivos do relatório → época e comunicações; fatores significativos; resultados das atividades preliminares e de outros trabalhos do sócio; recursos (item 8) | procedimentos de **avaliação de risco** (NBC TA 315); procedimentos **adicionais** no nível de afirmação (NBC TA 330); outros procedimentos exigidos (item 9) |
+| Serve para | orientar o plano; alocar recursos: quem, quanto, quando, como supervisionar (A8) | executar os objetivos com uso eficiente dos recursos (A10) |
+
+(aula 3, p. 8–10 e 20–21)
+
+- <mark>Os dois são atualizados e alterados **sempre que necessário** no curso da auditoria</mark> (item 10); não são necessariamente **isolados nem sequenciais**: mudar um pode mudar o outro (A10).
+- Ambos continuam de **responsabilidade exclusiva do auditor**, mesmo discutidos com a administração (A3, já transcrito acima).
+- Entidade de **pequeno porte**: a estratégia não precisa ser complexa; um **memorando breve** da auditoria anterior, atualizado, pode servir de documentação, se cobrir o item 8 (A11) (aula 3, p. 21).
+  ⚠️ Estimativa de custo, horas e número de auditores **não** estão no rol do item 8 (comentário da FUNDATEC Porto Alegre 2024, aula 3, p. 16).
+
+> [!quote]- Texto literal: NBC TA 300 (R1), itens 7 a 10 (aula 3, p. 9–10)
+> 7. O auditor deve estabelecer uma estratégia global de auditoria que defina o alcance, a época e a direção da auditoria, para orientar o desenvolvimento do plano de auditoria.
+>
+> 8. Ao definir a estratégia global, o auditor deve:
+> (a) identificar as características do trabalho para definir o seu alcance;
+> (b) definir os objetivos do relatório do trabalho de forma a planejar a época da auditoria e a natureza das comunicações requeridas;
+> (c) considerar os fatores que no julgamento profissional do auditor são significativos para orientar os esforços da equipe do trabalho;
+> (d) considerar os resultados das atividades preliminares do trabalho de auditoria e, quando aplicável, se é relevante o conhecimento obtido em outros trabalhos realizados pelo sócio do trabalho para a entidade; e
+> (e) determinar a natureza, a época e a extensão dos recursos necessários para realizar o trabalho
+>
+> 9. O auditor deve desenvolver o plano de auditoria, que deve incluir a descrição de:
+> (a) a natureza, a época e a extensão dos procedimentos planejados de avaliação de risco, conforme estabelecido na NBC TA 315 – Identificação e Avaliação dos Riscos de Distorção Relevante por meio do Entendimento da Entidade e de seu Ambiente;
+> (b) a natureza, a época e a extensão dos procedimentos adicionais de auditoria planejados no nível de afirmação, conforme previsto na NBC TA 330 – Resposta do Auditor aos Riscos Avaliados;
+> (c) outros procedimentos de auditoria planejados e necessários para que o trabalho esteja em conformidade com as normas de auditoria.
+>
+> 10. O auditor deve atualizar e alterar a estratégia global de auditoria e o plano de auditoria sempre que necessário no curso da auditoria.
+
+> [!quote]- Texto literal: NBC TA 300 (R1), A8, A10, A11 e A12 (aula 3, p. 20–21)
+> A8. O processo de definição da estratégia global auxilia o auditor a determinar, dependendo da conclusão dos procedimentos de avaliação de risco, temas como:
+> (a) os recursos a serem alocados em áreas de auditoria específicas, tais como membros da equipe com experiência adequada para áreas de alto risco ou o envolvimento de especialista em temas complexos;
+> (b) os recursos a alocar a áreas de auditoria específicas, tais como o número de membros da equipe alocados para observar as contagens de estoque em locais relevantes, a extensão da revisão do trabalho de outros auditores no caso de auditoria de grupo de empresas ou o orçamento de horas de auditoria a serem alocadas nas áreas de alto risco;
+> (c) quando esses recursos devem ser alocados, por exemplo, se em etapa intermediária de auditoria ou em determinada data-base de corte; e
+> (d) como esses recursos são gerenciados, direcionados e supervisionados, por exemplo, para quando estão previstas as reuniões preparatórias e de atualização, como devem ocorrer as revisões do sócio e do gerente do trabalho (por exemplo, em campo ou fora dele) e se devem ser realizadas revisões de controle de qualidade do trabalho.
+>
+> A10. Uma vez definida a estratégia global de auditoria, pode ser desenvolvido plano de auditoria para tratar dos diversos temas identificados na estratégia global de auditoria, levando-se em conta a necessidade de atingir os objetivos da auditoria por meio do uso eficiente dos recursos do auditor. A definição da estratégia global de auditoria e o plano de auditoria detalhado não são necessariamente processos isolados ou sequenciais, estando intimamente relacionados, uma vez que as mudanças em um podem resultar em mudanças no outro.
+>
+> A11. Em auditoria de entidade de pequeno porte, toda a auditoria pode ser conduzida por equipe pequena de auditoria. Muitas auditorias de entidades de pequeno porte envolvem o sócio do trabalho trabalhando com um membro da equipe de trabalho ou sozinho. Com uma equipe menor, a coordenação e a comunicação entre membros da equipe ficam facilitadas. A definição da estratégia global para a auditoria de entidade de pequeno porte não precisa ser complexa ou um exercício demorado, variando de acordo com o tamanho da entidade, a complexidade da auditoria e o tamanho da equipe de trabalho. Por exemplo, um memorando breve, elaborado na conclusão da auditoria anterior, baseado na revisão dos papéis de trabalho e destacando assuntos identificados na auditoria que acabou de ser concluída, atualizado no período corrente, com base em discussões com o proprietário ou administrador da entidade, podem servir como documentação da estratégia de auditoria para o trabalho de auditoria corrente, caso cubra os temas mencionados no item 8.
+>
+> A12. O plano de auditoria é mais detalhado que a estratégia global de auditoria visto que inclui a natureza, a época e a extensão dos procedimentos de auditoria a serem realizados pelos membros da equipe de trabalho. O planejamento desses procedimentos de auditoria ocorre no decurso da auditoria, à medida que o plano de auditoria para o trabalho é desenvolvido.
+
+> [!tip]- Lupa: estratégia × plano
+> **A ideia:** a estratégia diz **para onde e quando** a auditoria vai e com quais recursos; o plano diz **quais procedimentos** cada um executa. Falou em procedimento (natureza, época e extensão), é plano.
+> **Passo a passo:** na afirmativa, ache o objeto. "Alcance, época e direção", "objetivos do relatório", "recursos", "fatores significativos" → estratégia. "Procedimentos de avaliação de risco", "procedimentos adicionais no nível de afirmação" → plano. Depois confira o verbo de mudança: os dois podem ser alterados, e a qualquer tempo.
+> **O erro clássico:** inverter os conteúdos ("o auditor deve estabelecer um plano que defina o alcance, a época e a direção, para orientar a estratégia": AOCP 2024, falso) ou travar um dos dois ("o plano pode ser alterado, mas a estratégia não": FUNDATEC 2024, falso). Também: "estratégia e plano são etapas sequenciais e isoladas", quando o A10 diz que não necessariamente.
+
+> [!info]- Ponte
+> - [[#- Materialidade, Relevância e Risco em Auditoria Independente;]]: os procedimentos de avaliação de risco (NBC TA 315) que o plano descreve no item 9(a).
+> - [[#- Testes e Procedimentos em Auditoria;]]: os procedimentos adicionais (testes de controle e substantivos, NBC TA 330) do item 9(b).
+
+### Direcionamento, supervisão e revisão da equipe (NBC TA 300, item 11; A16 e A17)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O auditor planeja a natureza, a época e a extensão do **direcionamento e supervisão** da equipe e da **revisão** do trabalho (item 11). <mark>Variam com quatro fatores: porte e complexidade da entidade; área da auditoria; riscos de distorção relevante; capacidade e competência de cada membro da equipe</mark> (A16) (aula 3, p. 16–17 e 22–23).
+  - Risco **maior** → supervisão **maior** e revisão mais detalhada (relação **direta**).
+  - Auditoria feita **inteiramente pelo sócio** → não há questões de direção e supervisão; em assunto complexo ou incomum, pode ser recomendável **consultar** outros auditores ou a entidade profissional (A17).
+
+> [!quote]- Texto literal: NBC TA 300 (R1), item 11; A16 e A17 (aula 3, p. 17 e 22–23)
+> 11. O auditor deve planejar a natureza, a época e a extensão do direcionamento e supervisão da equipe de trabalho e a revisão do seu trabalho.
+>
+> A16. A natureza, a época e a extensão do direcionamento e da supervisão dos membros da equipe e a revisão do seu trabalho podem variar dependendo de diversos fatores, incluindo:
+> (a) o porte e a complexidade da entidade;
+> (b) a área da auditoria;
+> (c) os riscos de distorções relevantes (por exemplo, um aumento no risco de distorções relevantes para uma dada área de auditoria costuma exigir um correspondente aumento na extensão e no direcionamento e supervisão tempestiva por parte dos membros da equipe e uma revisão mais detalhada do seu trabalho);
+> (d) a capacidade e a competência dos membros individuais da equipe que realiza o trabalho de auditoria.
+>
+> A17. Quando a auditoria é realizada integralmente pelo sócio do trabalho, não se colocam questões de direção e supervisão dos membros da equipe de trabalho e de revisão do seu trabalho. Nesses casos, o sócio do trabalho, tendo dirigido todos os aspectos do trabalho, estará ciente de todos os assuntos relevantes. A formação de uma visão objetiva da adequação dos julgamentos feitos no decurso da auditoria pode gerar problemas práticos quando a mesma pessoa também executa toda a auditoria. Quando existem assuntos particularmente complexos ou incomuns e a auditoria é realizada por um único profissional, pode ser recomendável a consulta a outros auditores com experiência adequada ou à entidade profissional dos auditores.
+
+> [!tip]- Lupa: os quatro fatores da supervisão (a Q61 da RFB de 2023)
+> **A ideia:** quanto mais difícil o cenário ou menos experiente a equipe, mais perto o responsável fica do trabalho.
+> **Passo a passo:** decore os quatro fatores, **P**orte, **Á**rea, **R**isco e **C**ompetência (mnemônico: **PARC**, exemplo ilustrativo (sem lastro)). Para cada alternativa, pergunte: ela nega um dos quatro? Ela inverte a relação com o risco? Ela fala do sócio sozinho?
+> **O erro clássico:** na Q61 da prova da RFB de 2023, as quatro erradas negam um fator ou trocam a regra: "deve ser considerado inclusive quando a auditoria é realizada integralmente pelo sócio" (o A17 diz que aí a questão nem se coloca); "indiferente ao porte e à complexidade"; "independe da área"; "extensão inversa ao nível de risco" (é direta). A certa é a (E), o fator (d) do A16.
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q61]]: a questão inteira saiu do A16 e do A17 (callout no início deste heading).
+
+### Documentação do planejamento e planejamento contínuo (NBC TA 300, item 12; A1, A2, A18 a A20)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O auditor **documenta**: (a) a estratégia global; (b) o plano de auditoria; (c) as **alterações significativas** de um e de outro durante o trabalho, **e as razões** delas (item 12) (aula 3, p. 17).
+  - Estratégia documentada = registro das **decisões-chave**, por exemplo em **memorando** (A18). Plano documentado = registro dos procedimentos de avaliação de risco e adicionais, que podem ser revisados e aprovados antes da aplicação; aceita **programas padrão** ou **listas de verificação** adaptados (A19). Alterações = explicam o motivo e mostram a resposta às mudanças (A20) (aula 3, p. 23).
+- As atividades de planejamento variam com o **porte e complexidade** da entidade, a **experiência anterior** dos membros-chave com ela e as **mudanças** durante o trabalho (A1) (aula 3, p. 18).
+- <mark>Planejamento **não é fase isolada**: é processo **contínuo e iterativo**</mark>, que muitas vezes começa logo após a auditoria anterior e vai até o fim da atual. Mesmo assim, há o que se conclui **antes** dos procedimentos adicionais e da avaliação de riscos: procedimentos analíticos de avaliação de risco, entendimento da estrutura jurídica e regulatória, **materialidade**, envolvimento de **especialistas** e outros procedimentos de avaliação de risco (A2) (aula 3, p. 18–19).
+  ⚠️ FGV ALE-SC 2024: a incorreta era a que chamava o planejamento de "fase isolada" (aula 3, p. 14).
+
+> [!quote]- Texto literal: NBC TA 300 (R1), item 12; A2; A18 a A20 (aula 3, p. 17–18 e 23)
+> 12. O auditor deve documentar:
+> (a) a estratégia global de auditoria;
+> (b) o plano de auditoria; e
+> (c) eventuais alterações significativas ocorridas na estratégia global de auditoria ou no plano de auditoria durante o trabalho de auditoria, e as razões dessas alterações.
+>
+> A2. Planejamento não é uma fase isolada da auditoria, mas um processo contínuo e iterativo, que muitas vezes começa logo após (ou em conexão com) a conclusão da auditoria anterior, continuando até a conclusão do trabalho de auditoria atual. Entretanto, o planejamento inclui a consideração da época de certas atividades e procedimentos de auditoria que devem ser concluídos antes da realização de procedimentos adicionais de auditoria. Por exemplo, o planejamento inclui a necessidade de considerar, antes da identificação e avaliação pelo auditor dos riscos de distorções relevantes, aspectos como:
+> (a) os procedimentos analíticos a serem aplicados como procedimentos de avaliação de risco;
+> (b) obtenção de entendimento global da estrutura jurídica e o ambiente regulatório aplicável à entidade e como a entidade cumpre com os requerimentos dessa estrutura;
+> (c) a determinação da materialidade;
+> (d) o envolvimento de especialistas;
+> (e) a aplicação de outros procedimentos de avaliação de risco.
+>
+> A18. A documentação da estratégia global de auditoria é o registro das decisões-chave consideradas necessárias para planejar adequadamente a auditoria e comunicar temas importantes à equipe de trabalho. Por exemplo, o auditor pode resumir a estratégia global de auditoria na forma de memorando contendo as decisões-chave relativas ao alcance global, a época e a condução da auditoria.
+>
+> A19. A documentação do plano de auditoria é o registro da natureza, época e extensão planejadas dos procedimentos de avaliação de risco e dos procedimentos adicionais de auditoria no nível da afirmação, em resposta aos riscos avaliados. Também serve para registrar o apropriado planejamento dos procedimentos de auditoria que podem ser revisados e aprovados antes da sua aplicação. O auditor pode utilizar programas de auditoria padrão ou listas de verificação de conclusão da auditoria, adaptados de forma a refletirem as circunstâncias particulares do trabalho.
+>
+> A20. O registro das mudanças significativas na estratégia global de auditoria e no plano de auditoria, e respectivas mudanças na natureza, época e extensão planejadas dos procedimentos de auditoria explica o motivo de mudanças significativas, a estratégia global e o plano de auditoria adotado para a auditoria. Também reflete a resposta apropriada a mudanças significativas ocorridas no decurso da auditoria.
+
+> [!info]- Ponte
+> - [[#- Documentação de Auditoria/Papéis de Trabalho.]]: a regra geral da documentação (NBC TA 230); o item 12 é a parte dela que cabe ao planejamento.
+
+### Auditoria inicial (NBC TA 300, item 13 e A22)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Antes de começar uma auditoria inicial, o auditor: (a) aplica os procedimentos de controle de qualidade (NBC TA 220) de **aceitação do cliente** e do trabalho; (b) **contata o auditor antecessor**, se houve troca, conforme os requisitos éticos (aula 3, p. 17, em paráfrase do PDF).
+- A finalidade do planejamento **não muda** entre auditoria inicial e recorrente; na inicial, o auditor pode **estender** o planejamento por falta de experiência anterior e considerar: contato com o antecessor para revisar seus papéis de trabalho (salvo proibição legal); assuntos discutidos com a administração na escolha do auditor; procedimentos sobre os **saldos iniciais**; e procedimentos extras do controle de qualidade da firma (A22) (aula 3, p. 23–24).
+
+> [!quote]- Texto literal: NBC TA 300 (R1), A22 (aula 3, p. 23–24)
+> A22. A finalidade e o objetivo do planejamento da auditoria não mudam caso a auditoria seja inicial ou em trabalho recorrente. Entretanto, no caso de auditoria inicial, o auditor pode ter a necessidade de estender as atividades de planejamento por falta da experiência anterior que é normalmente utilizada durante o planejamento dos trabalhos. Para a auditoria inicial, o auditor pode considerar os seguintes temas adicionais na definição da estratégia global e do plano de auditoria:
+> exceto se for proibido por lei ou norma, manter contato com o auditor antecessor, por exemplo, para conduzir a revisão de seus papéis de trabalho;
+> quaisquer assuntos importantes (inclusive a aplicação de princípios contábeis ou de auditoria e normas de elaboração de relatórios) discutidos com a administração e relacionados à escolha do auditor, a comunicação desses temas aos responsáveis pela governança e como eles afetam a estratégia global de auditoria e o plano de auditoria;
+> os procedimentos de auditoria necessários para obter evidência de auditoria suficiente e apropriada relativa aos saldos iniciais;
+> outros procedimentos exigidos pelo sistema de controle de qualidade da firma para trabalhos de auditoria inicial (por exemplo, esse sistema pode exigir o envolvimento de outro sócio ou profissional experiente para a revisão da estratégia global de auditoria antes de iniciar procedimentos de auditoria significativos ou de revisão dos relatórios antes da sua emissão).
+
+> [!warning]- Pendência
+> As duas atividades "antes de começar a auditoria inicial" vêm em paráfrase do PDF (p. 17), sem o número do item. Conferir a redação no texto oficial da NBC TA 300 (R1).
+
+### Planejamento na NBC T 11 (revogada, ainda cobrada)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Norma revogada**, mas a doutrina e as bancas ainda a usam (aula 3, p. 24). O planejamento pressupõe conhecer as atividades, os fatores econômicos, a legislação, as práticas operacionais e a competência da administração. Considera **oito fatores** (práticas contábeis e alterações; sistema contábil e controles internos; riscos e áreas importantes; natureza, oportunidade e extensão dos procedimentos; entidades associadas, filiais e partes relacionadas; uso de outros auditores, especialistas e auditores internos; pareceres e relatórios a entregar; prazos de reguladores). Os **programas de trabalho** são escritos e servem de **guia e meio de controle**; planejamento e programas são **revisados sempre que novos fatos o recomendarem** (aula 3, p. 25).
+
+> [!quote]- Texto literal: NBC T 11 (revogada), planejamento (aula 3, p. 24–25)
+> O auditor deve planejar seu trabalho consoante as Normas Profissionais de Auditor Independente e estas normas, e de acordo com os prazos e demais compromissos contratualmente assumidos com a entidade.
+> O planejamento pressupõe adequado nível de conhecimento sobre as atividades, os fatores econômicos, legislação aplicável e as práticas operacionais da entidade, e o nível geral de competência de sua administração.
+> O planejamento deve considerar todos os fatores relevantes na execução dos trabalhos, especialmente os seguintes:
+> a) o conhecimento detalhado das práticas contábeis adotadas pela entidade e as alterações procedidas em relação ao exercício anterior;
+> b) o conhecimento detalhado do sistema contábil e de controles internos da entidade e seu grau de confiabilidade;
+> c) os riscos de auditoria e identificação das áreas importantes da entidade, quer pelo volume de transações, quer pela complexidade de suas atividades;
+> d) a natureza, oportunidade e extensão dos procedimentos de auditoria a serem aplicados;
+> e) a existência de entidades associadas, filiais e partes relacionadas;
+> f) o uso dos trabalhos de outros auditores independentes, especialistas e auditores internos;
+> g) a natureza, conteúdo e oportunidade dos pareceres, relatórios e outros informes a serem entregues à entidade; e
+> h) a necessidade de atender prazos estabelecidos por entidades reguladoras ou fiscalizadoras e para a entidade prestar informações aos demais usuários externos.
+> O auditor deve documentar seu planejamento geral e preparar programas de trabalho por escrito, detalhando o que for necessário à compreensão dos procedimentos que serão aplicados, em termos de natureza, oportunidade e extensão.
+> Os programas de trabalho devem ser detalhados de forma a servir como guia e meio de controle de sua execução.
+> O planejamento da auditoria, quando incluir a designação de equipe técnica, deve prever a orientação e a supervisão do auditor, que assumirá total responsabilidade pelos trabalhos executados.
+> A utilização de equipe técnica deve ser prevista de maneira a fornecer razoável segurança de que o trabalho venha a ser executado por pessoa com capacitação profissional, independência e treinamento requeridos nas circunstâncias.
+> O planejamento e os programas de trabalho devem ser revisados e atualizados sempre que novos fatos o recomendarem.
+
+> [!info]- Ponte
+> - [[#Auditoria Interna;]]: a NBC TI 01 (12.2.1.2) tem uma lista de fatores do planejamento quase igual a esta. Em 26/11 você acertou a questão de "não é fator" pelo motivo errado: "atividades operacionais" está nas duas listas ([[ERRO AUDITORIA]]).
+
 
 ## - Documentação de Auditoria/Papéis de Trabalho.
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
@@ -183,6 +464,109 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > **Como cobrou:** literalidade — a certa é a (D), o teste do auditor experiente sem envolvimento anterior
 > **Lastro:** PDF p. 15 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q48]]
 
+### Finalidades e definições (NBC TA 230, itens 2, 3 e 6)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Finalidades principais** (item 2): evidência da base para concluir que o **objetivo global** do auditor foi cumprido; evidência de que a auditoria foi **planejada e executada conforme as normas** e as exigências legais (Estratégia RFB, Auditoria aula 4, p. 4–5).
+- **Finalidades adicionais** (item 3): assistir a equipe no planejamento e na execução; assistir quem dirige, supervisiona e revisa; permitir que a equipe seja **responsabilizada**; registrar assuntos de importância recorrente para **auditorias futuras**; permitir revisões e inspeções de **controle de qualidade**; permitir **inspeções externas** (aula 4, p. 5–6).
+
+| Termo (item 6) | Definição curta |
+| --- | --- |
+| Documentação de auditoria ("papéis de trabalho") | registro dos **procedimentos** executados, da **evidência** relevante e das **conclusões** |
+| Arquivo de auditoria | **pastas** ou outras formas de armazenamento, físicas ou eletrônicas, que **contêm** os registros |
+| Auditor experiente | interno ou externo à firma, com experiência prática e conhecimento razoável de processos, normas, ambiente de negócios e assuntos do setor |
+
+(aula 4, p. 6)
+
+⚠️ A banca troca **documentação** por **arquivo** (CM São Paulo 2024, letra D, aula 4, p. 10–11).
+
+> [!quote]- Texto literal: NBC TA 230 (R1), itens 2, 3 e 6 (aula 4, p. 5–6)
+> 2. A documentação de auditoria, que atende às exigências desta Norma e às exigências específicas de documentação de outras normas de auditoria relevantes, fornece:
+> (a) evidência da base do auditor para uma conclusão quanto ao cumprimento do objetivo global do auditor (NBC TA 200); e
+> (b) evidência de que a auditoria foi planejada e executada em conformidade com as normas de auditoria e exigências legais e regulamentares aplicáveis.
+>
+> 3. A documentação de auditoria serve para várias finalidades adicionais, que incluem:
+> • assistir a equipe de trabalho no planejamento e execução da auditoria;
+> • assistir aos membros da equipe de trabalho responsáveis pela direção e supervisão do trabalho de auditoria e no cumprimento de suas responsabilidades de revisão...;
+> • permitir que a equipe de trabalho possa ser responsabilizada por seu trabalho;
+> • manter um registro de assuntos de importância recorrente para auditorias futuras;
+> • permitir a condução de revisões e inspeções de controle de qualidade em conformidade com a NBC PA 01 – Controle de Qualidade...;
+> • permitir a condução de inspeções externas em conformidade com as exigências legais, regulamentares e outras exigências aplicáveis.
+>
+> 6. Para fins das normas de auditoria, os seguintes termos possuem os significados atribuídos abaixo:
+> (a) Documentação de auditoria é o registro dos procedimentos de auditoria executados, da evidência de auditoria relevante obtida e conclusões alcançadas pelo auditor (usualmente também é utilizada a expressão "papéis de trabalho").
+> (b) Arquivo de auditoria compreende uma ou mais pastas ou outras formas de armazenamento, em forma física ou eletrônica que contêm os registros que constituem a documentação de trabalho específico.
+> (c) Auditor experiente é um indivíduo (interno ou externo à firma de auditoria) que possui experiência prática de auditoria e conhecimento razoável de:
+> (i) processos de auditoria;
+> (ii) normas de auditoria e exigências legais e regulamentares aplicáveis;
+> (iii) ambiente de negócios em que opera a entidade; e
+> (iv) assuntos de auditoria e de relatório financeiro relevantes ao setor de atividade da entidade.
+
+### O que registrar e quando (NBC TA 230)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark>Preparar a documentação **tempestivamente**</mark>: a feita depois do trabalho tende a ser **menos precisa** (aula 4, p. 7–8).
+- Nível de detalhe: **suficiente** para um **auditor experiente** sem envolvimento anterior entender o trabalho (item 8, já transcrito acima), não para qualquer usuário (aula 4, p. 8).
+- Ao documentar os procedimentos, registrar também: (a) as **características que identificam** os itens testados; (b) **quem executou** e quando concluiu; (c) **quem revisou**, quando e com que extensão (aula 4, p. 8).
+- Documentar ainda (aula 4, p. 8–9):
+  - as **discussões** de assuntos significativos com a administração e a governança (o quê, quando e com quem);
+  - informação **inconsistente** com a conclusão final: como foi tratada;
+  - requisito relevante **não atendido**, em circunstância excepcional: como o procedimento alternativo cumpre a finalidade, e por quê;
+  - procedimento novo ou conclusão nova **após a data do relatório**, em circunstância excepcional: as circunstâncias; os procedimentos, a evidência, as conclusões e o efeito no relatório; quem fez e revisou as modificações, e quando.
+
+> [!quote]- Texto literal: NBC TA 230 (R1), registros exigidos (aula 4, p. 8–9)
+> Ao documentar a natureza, a época e a extensão dos procedimentos de auditoria executados, o auditor deve registrar ainda:
+> (a) as características que identificam os itens ou assuntos específicos testados;
+> (b) quem executou o trabalho de auditoria e a data em que foi concluído; e
+> (c) quem revisou o trabalho de auditoria executado e a data e extensão de tal revisão.
+>
+> Se, também em circunstâncias excepcionais, o auditor executar procedimentos novos ou adicionais ou chegar a outras conclusões após a data do relatório, o auditor deve documentar:
+> (a) as circunstâncias identificadas;
+> (b) os procedimentos novos ou adicionais executados, a evidência de auditoria obtida e as novas conclusões alcançadas, e seu efeito sobre o relatório do auditor; e
+> (c) quando e por quem as modificações resultantes da documentação de auditoria foram executadas e revisadas.
+
+> [!warning]- Pendência
+> O PDF reproduz essas listas no corpo do texto, sem o número do item; o resto deste heading é paráfrase do PDF. Conferir os números dos itens e a redação no texto oficial da NBC TA 230 (R1).
+
+### Montagem do arquivo final, guarda e alterações (NBC TA 230)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark>Montagem do arquivo final: processo **administrativo**, concluído em prazo que **geralmente não ultrapassa 60 dias após a data do relatório**</mark> (aula 4, p. 9).
+- <mark>Guarda: **não inferior a 5 anos**, contados da **data do relatório**</mark>. Os dois prazos contam da data do relatório (aula 4, p. 9–12).
+- **Durante** a montagem: só alterações **administrativas**, como descartar documentação superada e acrescentar referências cruzadas (A22) (aula 4, p. 9).
+- **Depois** de montado o arquivo: <mark>nada se **apaga nem descarta** antes do fim da guarda</mark>. **Modificar ou acrescentar** pode, por exemplo em resposta a inspeções; aí documentam-se as razões e quem fez e revisou, e quando (aula 4, p. 9).
+  ⚠️ Pegadinhas do PDF: "3 anos" (Telebrás 2022, errado); montar o arquivo "antes da data do relatório" (TCE-RJ 2021, errado); "é vedado modificar ou acrescentar após a montagem" (CM São Paulo 2024, errado) (aula 4, p. 10–11).
+
+> [!warning]- Pendência
+> O PDF dá os prazos e as regras de alteração em paráfrase, sem o texto da norma. Trazer o literal do CFC.
+
+> [!tip]- Lupa: a linha do tempo dos papéis de trabalho
+> **A ideia:** a data do relatório é o marco zero. Antes dela se audita; depois dela só se arruma e se guarda.
+> **Passo a passo:**
+> 1. Até a data do relatório: procedimentos, evidências e conclusões.
+> 2. Da data do relatório até ~60 dias: **montagem**, processo administrativo, sem auditoria nova (pode descartar o que foi superado e pôr referências cruzadas).
+> 3. Montado o arquivo: começa a vida de **arquivo fechado**. Acrescentar ou modificar pode, documentando o porquê, quem e quando. Apagar ou descartar não pode.
+> 4. Guarda: no mínimo 5 anos, também **contados da data do relatório** (não da montagem).
+> Exemplo ilustrativo (sem lastro): relatório datado de 10/03 → montagem até cerca de 09/05 → guarda até pelo menos 10/03 de cinco anos depois.
+> **O erro clássico:** dizer que a montagem envolve **novos procedimentos e conclusões** (foi o seu erro de 04/10, #3930472). Procedimento novo depois do relatório é **exceção**, com documentação própria (heading acima), e não faz parte da montagem. Outras trocas: 3 anos no lugar de 5; contagem a partir da montagem; "vedado acrescentar".
+
+> [!info]- Ponte
+> - [[ERRO AUDITORIA]]: entrada de 04/10/2026 sobre montagem e retenção (#3930472).
+
+### Propriedade e confidencialidade dos papéis de trabalho (normas revogadas)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- A NBC TA 230 em vigor **não trata** do tema; valem as normas revogadas (NBC T 11 e a versão antiga da NBC PA 01) (aula 4, p. 12):
+  - papéis de trabalho são de <mark>**propriedade exclusiva do auditor**</mark>;
+  - partes podem ir ao **cliente**, a critério do auditor, sem prejudicar a validade do trabalho nem a independência;
+  - a **terceiros**, só com **autorização formal da entidade** auditada;
+  - a confidencialidade é **dever permanente**, salvo autorização específica do cliente ou dever legal, regulamentar ou ético.
+
+> [!quote]- Texto literal: NBC T 11 e NBC PA 01 (revogadas), propriedade e confidencialidade (aula 4, p. 12)
+> Os papéis de trabalho são de propriedade exclusiva do auditor.
+> Partes ou excertos destes podem, a critério do auditor, ser postos à disposição da entidade (cliente), desde que essa divulgação não prejudique a validade do trabalho realizado ou a independência da firma ou do seu pessoal.
+> Os papéis de trabalho, quando solicitados por terceiros, somente podem ser disponibilizados após autorização formal da entidade auditada.
+> A confidencialidade dos papéis de trabalho é dever permanente do auditor. Os requisitos éticos relevantes estabelecem a obrigação do pessoal da firma de observar durante todo o tempo a confidencialidade das informações contidas na documentação do trabalho, a menos que tenha sido fornecida uma autorização específica pelo cliente para a sua divulgação, ou que haja responsabilidades nos termos de leis, de regulamentos ou de requisitos éticos relevantes para isso.
 
 
 # Bloco B:
