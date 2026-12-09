@@ -21,6 +21,192 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/12
+
+> [!calendar]- 📅 08/12/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 08/12 18:06 · Língua Portuguesa · Treino de relação lógica entre períodos pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — o fato vem antes e a causa depois: consequência, não ampliação
+> > "O imposto de renda surgiu relativamente tarde na história dos povos. Instituir um imposto sobre a renda exige um modelo econômico que possa ser medido e fiscalizado." É **correto** afirmar que:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o segundo período amplia as informações do primeiro.</mark>
+> > (B) <mark style="background:#affad1">o primeiro período mostra uma consequência do segundo.</mark>
+> > (C) o segundo período situa no tempo e no espaço o fato do primeiro.
+> > (D) o primeiro período tem valor concessivo em relação ao segundo.
+> > (E) o segundo período dá forma concreta à ideia geral do primeiro.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Teste o ==porque== entre os períodos: o IR surgiu tarde **porque** exige um modelo econômico mensurável. Se o conectivo causal cabe entre eles, o segundo é a causa e o primeiro é a ==consequência==. **(A)** "ampliação" seria o segundo período acrescentar dados sobre o mesmo fato (quando, onde, quanto), sem explicar por que ele ocorreu.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ampliação × explicação: o segundo período não acrescenta dado novo ao fato, ele diz por que o fato ocorreu.
+> >
+> > > [!tip] 💡 Macete
+> > > Nomeie a relação inserindo um conectivo (porque, portanto, embora) entre os períodos antes de ler as alternativas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Coesão, coerência]]
+> > > **Fonte:** `MATERIAS/P1 - Língua Portuguesa.md:221` (lupa: nomear a relação antes) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q5]] (gab. A oficial)
+>
+> > [!question]- 08/12 18:06 · Língua Portuguesa · Treino de parônimos × homófonos pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — censo × senso é homófono (mesmo som); parônimo só se parece
+> > O par de palavras é de **parônimos** em:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">censo × senso.</mark>
+> > (B) cedo (verbo) × cedo (advérbio).
+> > (C) gato × animal.
+> > (D) <mark style="background:#affad1">comprimento × cumprimento.</mark>
+> > (E) vela (de barco) × vela (de parafina).
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > ==Parônimos== são palavras **parecidas**, na grafia e na pronúncia, mas diferentes (com**pri**mento × cum**pri**mento: o som muda). **(A)** censo × senso soam **iguais** e só mudam na grafia: são ==homônimos homófonos==. B = homônimos perfeitos; C = hipônimo × hiperônimo; E = polissemia.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Relação | Som | Grafia | Exemplo |
+> > > | --- | --- | --- | --- |
+> > > | Homófonos | igual | diferente | censo × senso |
+> > > | Homógrafos | diferente | igual | colher (verbo) × colher (subst.) |
+> > > | Perfeitos | igual | igual | cedo × cedo |
+> > > | Parônimos | parecido | parecida | comprimento × cumprimento |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Par que difere numa letra parece parônimo, mas se o som é idêntico é homófono.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]]
+> > > **Fonte:** `MATERIAS/P1 - Língua Portuguesa.md:347-348` (bizu: homônimos e parônimos)
+>
+> > [!question]- 08/12 18:06 · Língua Portuguesa · Treino de perífrase × sinonímia pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — perífrase descreve o referente; sinônimo só troca a palavra
+> > O termo destacado é retomado por **perífrase** em:
+> >
+> > (A) A **Receita Federal** abriu o concurso. Ela publicará o edital em breve.
+> > (B) **Brasília** recebeu os candidatos. Lá, a prova correu sem incidentes.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O **auditor** chegou cedo. O fiscal revisou os autos antes do almoço.</mark>
+> > (D) O **auditor** chegou cedo e revisou os autos antes do almoço.
+> > (E) <mark style="background:#affad1">**Machado de Assis** morreu em 1908. O autor de *Dom Casmurro* deixou obra extensa.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > ==Perífrase== retoma o referente por uma ==expressão descritiva== que o caracteriza ("o autor de *Dom Casmurro*" = Machado). **(C)** troca "auditor" por "fiscal": é retomada por ==sinônimo== (coesão lexical por reiteração), uma palavra no lugar de outra, sem descrição. A = pronome; B = advérbio pronominal; D = elipse.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Retomada | Como | Exemplo |
+> > > | --- | --- | --- |
+> > > | Pronome | ele, ela, isso | A Receita… Ela |
+> > > | Sinônimo | outra palavra de mesmo sentido | auditor → fiscal |
+> > > | Perífrase | expressão que descreve | Machado → o autor de Dom Casmurro |
+> > > | Elipse | omissão | (ele) revisou |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Sinônimo e perífrase são substituições lexicais; só a perífrase caracteriza o referente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Coesão, coerência]]
+> > > **Fonte:** `MATERIAS/P1 - Língua Portuguesa.md:232-233` (bizu perífrase) · `:199` (coesão lexical por sinonímia)
+>
+> > [!question]- 08/12 21:42 · Língua Portuguesa · Treino de preposição antes do relativo pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — obedecer a: as normas a que obedecemos
+> > A preposição exigida pelo verbo está **corretamente** empregada em:
+> >
+> > (A) <mark style="background:#affad1">Este é o cargo a que aspiro.</mark>
+> > (B) O documento que precisamos foi assinado.
+> > (C) A vaga que concorro exige experiência.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">As normas que obedecemos são antigas.</mark>
+> > (E) A cidade que resido é calma.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A preposição pedida pelo verbo **da oração adjetiva** ==sobe para antes do relativo==: aspirar **a** (pretender) → "o cargo **a** que aspiro". **(D)** omite a preposição: obedecer pede **a** → "as normas ==a que== obedecemos". B (precisar de), C (concorrer a) e E (residir em) caem no mesmo erro.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Quatro alternativas sem a preposição e só uma com ela: procure o verbo depois do "que" e pergunte a regência dele.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]]
+> > > **Fonte:** `MATERIAS/P1 - Língua Portuguesa.md:551-554` e lupa `:561-562` (exemplo "As normas A que obedecemos")
+>
+> > [!question]- 08/12 21:42 · Língua Portuguesa · Treino de objeto direto preposicionado × objeto indireto pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — chegar é intransitivo; à eternidade é adjunto adverbial de lugar
+> > A preposição "a" tem seu papel **corretamente** identificado em:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Introduzir objeto indireto: "Chegar à eternidade na flor da idade."</mark>
+> > (B) Preceder complemento nominal: "Decidiu entregar à sorte a sua decisão."
+> > (C) Introduzir adjunto adverbial: "Deu bom-dia a todos os presentes."
+> > (D) <mark style="background:#affad1">Introduzir objeto direto preposicionado: "Amar a Deus sobre todas as coisas."</mark>
+> > (E) Evitar ambiguidade: "O turista cumprimentou a todos os presentes."
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > **Amar** é ==transitivo direto==; o "a" de "amar a Deus" não é exigido pelo verbo, por isso o termo continua ==objeto direto, só que preposicionado==. **(A)** **chegar** é verbo de movimento (intransitivo): "à eternidade" indica ==lugar/destino==, é adjunto adverbial (complemento circunstancial), não objeto indireto. O infinitivo não muda isso: forma nominal mantém a transitividade que o verbo já tem.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Termo | Função real |
+> > > | --- | --- | --- |
+> > > | A | chegar à eternidade | adjunto adverbial de lugar |
+> > > | B | entregar à sorte | objeto indireto |
+> > > | C | dar bom-dia a todos | objeto indireto |
+> > > | D | amar a Deus | objeto direto preposicionado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Preposição depois de verbo não garante objeto indireto: verbo de movimento pede adjunto de lugar; verbo transitivo direto com "a" dá OD preposicionado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Regência e crase]]
+> > > **Fonte:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q8]] (gab. A oficial) · `MATERIAS/P1 - Língua Portuguesa.md:570` (forma nominal mantém a transitividade); a classificação de "chegar" não está na nota
+>
+> > [!question]- 08/12 21:42 · Língua Portuguesa · Treino de crase: exceção do à qual e terra firme pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — terra = terra firme não tem crase; à qual tem
+> > A crase é **obrigatória** em:
+> >
+> > (A) Esta é a pessoa a quem me referi.
+> > (B) <mark style="background:#affad1">A data à qual me refiro está chegando.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Finalmente, chegamos a terra depois da travessia.</mark>
+> > (D) Entreguei a tarefa a estudantes do turno da manhã.
+> > (E) Entreguei a carta a Dona Maria.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Pronome relativo não admite artigo e por isso ==não tem crase==, com uma exceção: =="a qual"== traz o artigo, e referir-se **a** + **a** qual = **à qual**. **(C)** "terra" no sentido de ==terra firme== (oposta a mar) não leva artigo, então não há crase: "chegamos a terra". Seria "à terra" só com terra determinada ("à terra natal").
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Caso | Crase? |
+> > > | --- | --- |
+> > > | a quem / a que (relativo) | não |
+> > > | à qual / às quais | sim (exceção) |
+> > > | a terra (= terra firme) | não |
+> > > | a Dona Maria | não |
+> > > | a estudantes (plural sem artigo) | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Frase de chegada de viagem parece pedir crase, mas terra firme é exceção de proibição.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Regência e crase]]
+> > > **Fonte:** `MATERIAS/P1 - Língua Portuguesa.md:527` (Quadro 6, imagem: proibido antes de "terra" = terra firme; exceção do "à qual")
+>
+> > [!question]- 08/12 21:42 · Língua Portuguesa · Treino de cujo: sem artigo, preposição antes pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — a cuja obra me referi (nunca cuja a)
+> > O pronome "cujo" está **corretamente** empregado em:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O autor cuja a obra li foi premiado.</mark>
+> > (B) O autor cuja obra me referi foi premiado.
+> > (C) <mark style="background:#affad1">O autor a cuja obra me referi foi premiado.</mark>
+> > (D) O autor cujo a obra admiro foi premiado.
+> > (E) O autor que a obra me referi foi premiado.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > "Cujo" tem duas travas: ==nunca leva artigo depois== (cuja obra, jamais "cuja a obra") e ==recebe antes a preposição== do verbo da oração adjetiva (referir-se **a** → "**a** cuja obra me referi"). **(A)** quebra a primeira trava ("cuja a"). B esquece a preposição; D erra artigo e gênero; E troca cujo por "que".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Corrigir só uma das travas do cujo: B tira o artigo, mas esquece a preposição.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]]
+> > > **Fonte:** `MATERIAS/P1 - Língua Portuguesa.md:553` (cujo rejeita artigo; "O autor a cuja obra me referi")
+
 ### 29/11
 
 > [!calendar]- 📅 29/11/2026 (1 dúvida · clique para expandir)

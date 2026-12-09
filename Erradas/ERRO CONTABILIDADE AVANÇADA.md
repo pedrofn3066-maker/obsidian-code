@@ -32,6 +32,122 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/12
+
+> [!calendar]- 📅 08/12/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 08/12 16:59 · Contabilidade Avançada · Treino de conciliação bancária pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — extrato recebe o que só a empresa lançou
+> > Na conciliação bancária da Cia. Pi, as pendências que ajustam o saldo do **extrato** (e não o do Razão) são:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">as tarifas debitadas e as cobranças creditadas pelo banco.</mark>
+> > (B) os cheques em trânsito e as tarifas debitadas pelo banco.
+> > (C) os depósitos ainda não creditados e as cobranças creditadas pelo banco.
+> > (D) as cobranças creditadas pelo banco e os cheques em trânsito.
+> > (E) <mark style="background:#affad1">os cheques emitidos e não sacados e os depósitos ainda não creditados pelo banco.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Ajusta-se o lado que ==ainda não sabe==. Cheque emitido e depósito feito já estão no **Razão** (a empresa lançou) e faltam no **extrato**: corrigem o extrato (cheque −, depósito +). Tarifa e cobrança já estão no **extrato** (o banco fez) e faltam no Razão: corrigem o **Razão**, com lançamento contábil. **(A)** trocou os lados: tarifas e cobranças são do Razão.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pendência | Quem já sabe | Ajusta |
+> > > | --- | --- | --- |
+> > > | cheque não sacado | empresa | extrato (−) |
+> > > | depósito não creditado | empresa | extrato (+) |
+> > > | tarifa | banco | Razão (−) |
+> > > | cobrança creditada | banco | Razão (+) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que o que veio do banco corrige o extrato: é o contrário, corrige o Razão.
+> >
+> > > [!tip] 💡 Macete
+> > > Iniciativa da empresa → ajusta o extrato; iniciativa do banco → lança no Razão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6504` a 6507
+>
+> > [!question]- 08/12 17:31 · Contabilidade Avançada · Treino de conciliação bancária pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — lança no Razão só o que o banco fez
+> > Em 31/03, a conta Bancos da Cia. Lambda tem saldo de R$ 15.000 no Razão, e o extrato mostra R$ 18.400. Pendências: cheque emitido e não sacado, R$ 4.000; depósito não creditado pelo banco, R$ 1.000; tarifa debitada e não lançada, R$ 100; cobrança de duplicata creditada e não lançada, R$ 500. Diante desse cenário, é **correto** afirmar que a empresa deve
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">lançar no Razão o cheque e o depósito, e o saldo ajustado é R$ 15.400.</mark>
+> > (B) lançar no Razão a tarifa e a cobrança, e o saldo ajustado é R$ 14.600.
+> > (C) <mark style="background:#affad1">lançar no Razão a tarifa e a cobrança, e o saldo ajustado é R$ 15.400.</mark>
+> > (D) lançar no Razão as quatro pendências, e o saldo ajustado é R$ 12.400.
+> > (E) não fazer nenhum lançamento, e o saldo ajustado é R$ 18.400.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Cheque emitido e depósito feito ==a contabilidade já lançou== quando aconteceram: não se lança de novo, só se ajusta o **extrato** (18.400 + 1.000 − 4.000 = 15.400). O que pede lançamento é o que **só o banco** fez: tarifa (− 100) e cobrança (+ 500): 15.000 + 500 − 100 = 15.400. **(A)** acertou o saldo, mas mandou lançar o que já está no Razão.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pendência | Já está no Razão? | Lançar? |
+> > > | --- | --- | --- |
+> > > | cheque não sacado | sim | não |
+> > > | depósito não creditado | sim | não |
+> > > | tarifa | não | sim (−) |
+> > > | cobrança creditada | não | sim (+) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no mesmo dia (3ª vez): inverter quem ajusta o quê.
+> >
+> > > [!tip] 💡 Macete
+> > > Lançar no Razão só o que eu ainda não sei: o que o banco fez sozinho.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6504` a 6507
+>
+> > [!question]- 08/12 17:31 · Contabilidade Avançada · Treino de disponibilidades pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — depósito em banco em liquidação vai para o ARLP
+> > A Cia. Sigma tem R$ 80 mil depositados à vista no Banco Theta, que entrou em liquidação extrajudicial em novembro. A liberação do saldo está prevista para depois do fim do exercício seguinte. No balanço de 31/12, esse valor deve
+> >
+> > (A) <mark style="background:#affad1">sair das disponibilidades e ir para o realizável a longo prazo, com perda estimada sobre o saldo duvidoso.</mark>
+> > (B) continuar em disponibilidades, por ser depósito à vista.
+> > (C) ir para o grupo de investimentos, por ser recurso aplicado em instituição financeira.
+> > (D) ser baixado por inteiro como despesa na data da liquidação.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">ficar no ativo circulante como direito realizável no exercício seguinte.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Dinheiro preso em banco em ==liquidação extrajudicial== deixa de ser disponibilidade e, com liberação só depois do exercício seguinte, vai para o **realizável a longo prazo**, com perda estimada (PECLD) sobre o que talvez não volte. **(E)** manteve no circulante, mas o próprio enunciado diz que o dinheiro só volta depois do exercício seguinte: pelo critério do prazo, já é longo prazo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (19/11): o 'depósito à vista' do enunciado puxa para o circulante.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Ativo Circulante (AC) — Critérios de Composição (art. 179, I)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6477`
+>
+> > [!question]- 08/12 17:47 · Contabilidade Avançada · Treino de depósito judicial pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — levantamento em até 12 meses é circulante
+> > A Cia. Ípsilon tem R$ 40 mil em depósito judicial numa ação tributária. A ação já tem sentença definitiva favorável à empresa, e o levantamento do valor está previsto para março do ano seguinte. No balanço de 31/12, esse depósito deve ser classificado
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">no realizável a longo prazo, porque o depósito judicial fica fora do circulante enquanto o valor não for levantado.</mark>
+> > (B) em disponibilidades, porque a sentença já reconheceu o direito da empresa ao valor.
+> > (C) compensado com a provisão da ação no passivo, porque os dois se referem ao mesmo processo.
+> > (D) no grupo de investimentos, porque o valor está aplicado em conta judicial remunerada.
+> > (E) <mark style="background:#affad1">no ativo circulante, porque há previsão fundamentada de levantamento em até 12 meses.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Depósito judicial **não é sempre longo prazo**: segue a pergunta ==quando o dinheiro volta?==. Com <span class="g-cond">previsão fundamentada de levantamento em até 12 meses</span> (sentença definitiva, levantamento em março), é **ativo circulante**; sem prazo ou com prazo maior (regra das ações em curso), é **ARLP**. **(A)** transformou o caso típico (ação sem fim previsto, do lote anterior) em regra absoluta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação do processo | Classificação |
+> > > | --- | --- |
+> > > | levantamento previsto em até 12 meses | AC |
+> > > | prazo indeterminado ou maior que 12 meses | ARLP |
+> > > | em qualquer caso | não compensa com a provisão |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Generalizar o 'depósito judicial vai para o ARLP' do caso sem prazo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Depósitos Judiciais e Bloqueios Judiciais (BACENJUD)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6516` e 6517
+
 ### 03/12
 
 > [!calendar]- 📅 03/12/2026 (3 dúvidas · clique para expandir)

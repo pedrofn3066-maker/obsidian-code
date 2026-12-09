@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 1
+erros_heading: 3
 ---
 # Realizável a longo prazo: empréstimo a sócio (Lei 6.404/76, art. 179, II)
 

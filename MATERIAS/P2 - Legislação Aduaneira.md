@@ -49,7 +49,7 @@ status: esqueleto
 | **Aduaneiro** | **RFB** (CF, art. 237: Ministério da Fazenda) | fiscaliza entrada e saída de mercadorias e veículos, acompanha o despacho, confere a base de cálculo dos tributos e controla a aplicação da **defesa comercial** | DI ou **DUIMP** na importação; **DU-E** na exportação |
 | **Cambial** | **BACEN** | regula o mercado de câmbio e fiscaliza as instituições autorizadas | contrato de câmbio |
 
-- **CAMEX:** não exerce nenhum dos três controles; é o **órgão de cúpula**, que formula e coordena a política de comércio exterior (p. 5).
+- **CAMEX:** não exerce nenhum dos três controles; é o **órgão de cúpula**, que <mark style="background:rgba(255,0,0,0.25)">formula e coordena a política de comércio exterior</mark> (p. 5).
 - **Controle aduaneiro é extrafiscal:** a arrecadação é objetivo **secundário** (p. 7). E pode ser exercido <mark>a posteriori</mark>, depois da entrada, olhando a operação de fronteira; a mercadoria nacionalizada **não sai** do controle aduaneiro (p. 8 e 11).
 - **Alfândega × autoridade aduaneira** (p. 7): a **alfândega** é a unidade da RFB que faz o controle; a **autoridade aduaneira** é o **Auditor-Fiscal**, que tem o poder decisório.
 - **Câmbio desvinculado:** o BACEN <mark>não faz mais controle individual</mark> de cada contrato de câmbio; não existe mais a obrigação de vincular o contrato à DI ou à declaração de exportação (Comunicado BACEN 20.503/2011, segundo o PDF) (p. 9 e 15).
@@ -74,7 +74,7 @@ status: esqueleto
 - **Portal Único (Pucomex)** (art. 9º-A): é o **guichê único eletrônico** da **Lei 14.195/2021, art. 8º**. Um só ponto de entrada pela internet; ele distribui os dados aos órgãos, e cada órgão responde pelo próprio Portal. Segundo o PDF, nasceu com o **Decreto 8.229/2014**, para cumprir o **Acordo de Facilitação de Comércio da OMC (2013)** (p. 17 e 21).
 - **Onde está a transição, segundo o PDF** (p. 17–18):
   - **exportação:** só **DU-E** e LPCO; a DE e o RE do Siscomex acabaram;
-  - **importação:** a **DUIMP** e o LPCO convivem com a **DI** e a **LI**, conforme o cronograma de desligamento da RFB e da SECEX.
+  - **importação:** a **DUIMP** e o LPCO <mark style="background:rgba(255,0,0,0.25)">convivem com a</mark> **DI** e a **LI**, conforme o cronograma de desligamento da RFB e da SECEX.
 - **Novo Processo de Importação** (p. 6 e 10): a DUIMP pode ser registrada **antes** do deferimento do LPCO (registro antecipado; licença e despacho correm **em paralelo**). A anuência tem de estar deferida para o **desembaraço**.
 - **Licença para várias declarações** (art. 5º-A): a licença ou autorização emitida pelo Portal Único ampara **mais de uma** declaração única, dentro do limite de prazo, quantidade ou valor.
 
@@ -211,8 +211,8 @@ status: esqueleto
 
 - <mark>O território aduaneiro compreende todo o território nacional</mark> (art. 2º), e a jurisdição dos serviços aduaneiros se estende por todo ele (art. 3º): não há local imune à fiscalização aduaneira (p. 34). Território aduaneiro = zona primária + zona secundária.
 - **Zona primária** (art. 3º, I): áreas <mark>demarcadas pela autoridade aduaneira local</mark>, por onde entram e saem mercadorias, pessoas e veículos (p. 34):
-  - portos alfandegados: área **terrestre ou aquática, contínua ou descontínua**;
-  - aeroportos alfandegados: área **terrestre**;
+  - <mark style="background:rgba(255,0,0,0.25)">portos alfandegados: área</mark> **terrestre ou aquática, contínua ou descontínua**;
+  - <mark style="background:rgba(255,0,0,0.25)">aeroportos alfandegados</mark>: área **terrestre**;
   - pontos de fronteira alfandegados: área **terrestre**.
   - Na demarcação, ouve-se o órgão ou empresa que administra o local (§ 2º); a autoridade pode exigir obstáculos contra o acesso indiscriminado de veículos, pessoas ou animais (§ 3º) e restringir a entrada de quem não trabalha ali e de veículos fora de serviço (§ 4º) (p. 35).
 - **Zona secundária** (art. 3º, II): o restante do território aduaneiro, <mark>incluídas as águas territoriais e o espaço aéreo</mark> (p. 35).
@@ -267,7 +267,7 @@ status: esqueleto
 ### Zonas de vigilância aduaneira (RA, art. 4º)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- Demarcadas por <mark>ato do Ministro da Fazenda</mark>, **na orla marítima ou na faixa de fronteira**; nelas a permanência ou a circulação de mercadorias, veículos, pessoas ou animais fica sujeita a exigências fiscais, proibições e restrições especiais (art. 4º). Servem para um controle mais cerrado em áreas propícias a operações clandestinas, e são **zona secundária** (p. 37).
+- Demarcadas por <mark>ato do Ministro da Fazenda</mark>, **na orla marítima ou na faixa de fronteira**; nelas a permanência ou a circulação de mercadorias, veículos, pessoas ou animais fica sujeita a exigências fiscais, proibições e restrições especiais (art. 4º). Servem para um controle mais cerrado em áreas propícias a operações clandestinas, e são **<mark style="background:rgba(255,0,0,0.25)">zona secundária</mark>** (p. 37).
 - O ato pode ser geral ou específico para segmentos da orla ou da faixa, fixar medidas para determinado local e ter **vigência temporária** (§ 1º). Na orla, pesa a existência de portos ou ancoradouros naturais propícios a carga e descarga clandestinas (§ 2º) (p. 37).
 - ⚠️ <mark style="background:rgba(255,0,0,0.25)">A totalidade do Município atravessado pela linha de demarcação</mark> entra na zona de vigilância, ainda que parte dele fique fora da área demarcada (§ 3º) (p. 37).
 - A precedência da autoridade aduaneira também vale aqui (art. 17, § 2º; ver [[#Precedência da autoridade aduaneira (CF, art. 37, XVIII; RA, art. 17)]]) (p. 63).
@@ -366,7 +366,7 @@ status: esqueleto
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Recintos alfandegados** são declarados pela autoridade aduaneira **na zona primária ou na zona secundária** para movimentação, armazenagem e despacho de mercadorias (inclusive em regime especial), bagagem de viajantes e remessas postais internacionais (art. 9º). O alfandegamento é condição *sine qua non* para essas operações (p. 42).
-- Em zona primária podem ainda ser alfandegados recintos para **lojas francas** (*free shops*) (art. 9º, parágrafo único), e recintos de uso privativo podem ser alfandegados para expor mercadoria estrangeira em feiras e congressos no regime de entreposto aduaneiro (p. 42).
+- <mark style="background:rgba(255,0,0,0.25)">Em zona primária podem ainda ser alfandegados</mark> recintos para **lojas francas** (*free shops*) (art. 9º, parágrafo único), e recintos de uso privativo podem ser alfandegados para expor mercadoria estrangeira em feiras e congressos no regime de entreposto aduaneiro (p. 42).
 - **Portos secos** (art. 11): recintos alfandegados <mark>de uso público</mark> para movimentação, armazenagem e despacho de mercadorias e bagagem. O nome cobre todos os terminais, **exceto os portuários e aeroportuários** (p. 42).
   - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não podem ficar na zona primária de portos e aeroportos alfandegados</mark> (§ 1º), mas podem ficar em **ponto de fronteira alfandegado** (portos secos de fronteira) (p. 43).
   - Operam com importação, exportação ou ambas (§ 2º) e despacham regime comum, especial ou aplicado em área especial; prestam serviços conexos (pesagem, amostras, lacres, etiquetagem), mas é **vedado armazenar mercadoria fora de controle aduaneiro** (p. 43).
@@ -635,7 +635,7 @@ status: esqueleto
 - Na chegada, o responsável apresenta o manifesto, **cópia dos conhecimentos** e a lista de sobressalentes e provisões de bordo (art. 42). ⚠️ Não apresentar manifesto ou declaração equivalente = <mark style="background:rgba(255,0,0,0.25)">declaração negativa de carga</mark> (art. 43, parágrafo único) (p. 75). Conteúdo do manifesto: art. 44.
 - **Correções** (p. 77):
   - carga embarcada após o encerramento → **manifesto complementar** (art. 45);
-  - ⚠️ divergência entre manifesto e conhecimento → <mark>prevalece o conhecimento</mark>, com correção de ofício do manifesto (art. 47);
+  - ⚠️ divergência entre manifesto e conhecimento → <mark>prevalece o conhecimento</mark>, <mark style="background:rgba(255,0,0,0.25)">com correção de ofício do manifesto</mark> (art. 47);
   - volume omitido no manifesto, mas com conhecimento regular → suprido com a apresentação da mercadoria e **declaração escrita** do responsável pelo veículo, <mark style="background:rgba(255,0,0,0.25)">antes de a autoridade conhecer a irregularidade</mark> (art. 48);
   - conhecimento → **carta de correção** do emitente à autoridade do local de descarga, com o conhecimento, **antes do início do despacho** (art. 46).
 - **Descarga:** registrada pelo transportador e pelo depositário (art. 63); volume quebrado, com diferença de peso, violado ou avariado → conserto e pesagem, com anotação do depositário no registro de descarga (§ 1º); a autoridade pode impor cautelas e isolamento, inclusive em extravio ou avaria (§ 2º) (p. 75-76).
@@ -3380,7 +3380,7 @@ status: esqueleto
   - **consumo:** regime comum (inclusive com isenção ou imunidade) e o <mark style="background:rgba(255,0,0,0.25)">drawback</mark>, que é regime especial mas sai em despacho para consumo;
   - **admissão:** regimes aduaneiros especiais e entrada na ZFM **com** isenção (sem isenção, é consumo);
   - **internação:** saída de bens da ZFM para o resto do País, com recolhimento.
-- **Prazo de suspensão** (art. 307): <mark>até 1 ano</mark>, prorrogável a juízo da autoridade (ato discricionário) até <mark>5 anos no total</mark>; acima de 5 anos só em caso excepcional justificado, pela regulamentação do Ministério da Fazenda (segundo o PDF, a Portaria MF 320/2006 admite protótipos e unidades pré-série adaptados em ensaios e motivo alheio à vontade do beneficiário) (p. 7-8).
+- **Prazo de suspensão** (art. 307): <mark>até 1 ano</mark>, <mark style="background:rgba(255,0,0,0.25)">prorrogável a juízo da autoridade</mark> (ato discricionário) até <mark>5 anos no total</mark>; acima de 5 anos só em caso excepcional justificado, pela regulamentação do Ministério da Fazenda (segundo o PDF, a Portaria MF 320/2006 admite protótipos e unidades pré-série adaptados em ensaios e motivo alheio à vontade do beneficiário) (p. 7-8).
 - **Contrato de serviço por prazo certo, de relevante interesse nacional:** o prazo do regime é o do contrato, prorrogável na mesma medida, e ele <mark>prevalece</mark> sobre o de 1 + 5 anos e sobre os prazos específicos (art. 307, §§ 2º e 3º). Exemplo do PDF: máquinas alugadas para obra com contrato de 3 anos (p. 8).
 - **Termo de responsabilidade:** as obrigações suspensas são constituídas nele, salvo no Capítulo VII (RECOF) (art. 308); detalhe em [[#Termo de responsabilidade e garantia (RA, arts. 758 a 766)]].
 - **AFRMM:** a aplicação do regime depende da informação da suspensão ou isenção do adicional ao frete pelo Ministério dos Transportes (art. 309).
@@ -4734,7 +4734,7 @@ status: esqueleto
 
 - **Conceito** (art. 463): importação de **petróleo bruto e derivados** com suspensão dos impostos federais, do PIS/PASEP-Importação e da COFINS-Importação, <mark>para posterior exportação, no mesmo estado em que foram importados</mark> (p. 15).
 - **Quem:** empresa **previamente habilitada pela RFB** e com **autorização da ANP** para importar e exportar os produtos; a RFB lista os produtos admitidos (arts. 464 e 465) (p. 15).
-- **Para que serve:** segundo o PDF, funciona como um entreposto de petróleo, usando a infraestrutura brasileira para abastecer mercados estrangeiros, em regra países limítrofes, e também dá fluxo aos estoques, pois permite vender no mercado interno desde que se exporte depois produto equivalente (art. 467) (p. 15).
+- **Para que serve:** segundo o PDF, funciona como um entreposto de petróleo, usando a infraestrutura brasileira para <mark style="background:rgba(255,0,0,0.25)">abastecer mercados estrangeiros</mark>, em regra países limítrofes, e também dá fluxo aos estoques, pois permite vender no mercado interno desde que se exporte depois produto equivalente (art. 467) (p. 15).
 - **Prazo** (art. 466): <mark>90 dias, prorrogável uma única vez por igual período</mark>, contado do desembaraço de admissão (p. 15).
 - **Extinção** (art. 468): exportar o produto importado ou exportar produto nacional **em igual quantidade e idêntica classificação fiscal**, em moeda nacional ou estrangeira conversível. ⚠️ Abastecer aeronaves ou embarcações estrangeiras ou em viagem internacional <mark style="background:rgba(255,0,0,0.25)">não conta</mark> como exportação (§ 2º). Prazo descumprido → tributos com acréscimos, contados do registro da admissão (§ 3º). Controle por processo informatizado (art. 469) (p. 15).
 

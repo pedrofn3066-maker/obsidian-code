@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 
 # Agenda
@@ -42,6 +42,26 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 > [!tip] Regra de ouro dos erros
 > Em quase todos os cadernos o erro foi **de leitura, não de conteúdo**: marcar Errado em cópia fiel da lei, ou aceitar uma palavra, número ou instituto vizinho. Antes de marcar, nomeio o que o item **garante** e o que ele **nega**. Item que só **corta** texto não está errado. Só marco Errado quando uma palavra for **trocada**.
+
+## Direito Previdenciário (Seguridade Social: princípios e financiamento constitucional)
+
+**Treinado:** 08/12 (/slot S4, bateria P1; /aula lotes 4 a 7): [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (I a III): universalidade, uniformidade/equivalência e seletividade/distributividade (CF, art. 194, parágrafo único, I a III)]], [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]], [[P2 - Direito Previdenciário#Irredutibilidade do valor dos benefícios × preservação do valor real e deflação (CF, arts. 194, parágrafo único, IV, e 201, § 4º)]], [[P2 - Direito Previdenciário#Anterioridade nonagesimal, evolução histórica (Q20 RFB) e mapa de cobrança (FGV 2023 + 123 questões do PDF 1)]], [[P2 - Direito Previdenciário#Seguridade Social: conceito constitucional, tripé e organização (CF, arts. 194 e 195)]], [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]. Caderno de erros: [[ERRO DIREITO PREVIDENCIÁRIO]].
+
+> [!todo] Próxima sessão
+> **09/12, `/revisao`** nos conceitos que voltam: **gestão quadripartite** (TEAG: trabalhadores, empregadores, aposentados e Governo), **bases de cálculo diferenciadas só para receita/faturamento e lucro**, **cobertura = riscos × atendimento = pessoas**, **seletividade = escolha × distributividade = entrega**, **receitas locais da seguridade no orçamento do ente** e **benefício assistencial só com valor nominal** (a escada: nominal na seguridade toda, real só na previdência, conforme lei). Confirmar em outro ângulo os acertos com `?` (contrapartida, noventena, deflação). Depois `/aula` em **Tripé (CF, arts. 196 a 204)**, ainda sem lote da `/aula` (Saúde, Assistência e Previdência), e em *Legislação previdenciária: conteúdo, fontes e autonomia*, nunca treinado.
+
+> [!info]- Desempenho (08/12, /slot S4 e /aula)
+> **22 de 28** (79%): bateria P1 11/16; aula 3/3, 3/3, 3/3 e 2/3. Sem ilusão de saber (a única certeza foi certa). Calibração: certeza 1/1, sem marca 11/13, chute 10/14. Padrões: **pares trocados** (cobertura × atendimento, seletividade × distributividade; 3 reincidentes depois do reforço, todos acertados nos lotes 4 e 5), **escada nominal × real invertida** (deu o valor real à assistência) e **lembrança de ponto isolado** (orçamento local, CAPs × IAPs, base de cálculo da folha). Causa de todos os erros: **desconhecimento**. O erro da noventena do lote 6 era digitação (corrigido, saiu do caderno). Funcionou: reforço curto com TEAG e o quadro escada, e reincidente com redação nova no lote seguinte. Quadro visual salvo em [[Claude - P2 - Direito Previdenciário]].
+
+## Legislação Aduaneira
+
+**Treinado:** 08/12 (/slot S2, baterias P1 e P2; /aula lotes 1 a 3): [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]], [[P2 - Legislação Aduaneira#Zonas de vigilância aduaneira (RA, art. 4º)]], [[P2 - Legislação Aduaneira#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]], [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] e mais 1 a 2 questões em cada sub-heading de Jurisdição, Tributos e Regimes especiais · **Caderno:** [[ERRO LEGISLAÇÃO ADUANEIRA]] (bloco `08/12`, criado hoje) · **Aula:** [[Claude - P2 - Legislação Aduaneira]]
+
+> [!todo] Próxima sessão
+> **09/12, `/revisao`** nos conceitos que voltam: ZPE é zona primária **só para efeito de controle** e a área da zona primária (porto: terrestre ou aquática, contínua ou descontínua; aeroporto e fronteira: só terrestre). Confirmar com `!`, em ângulo novo, os reincidentes de hoje: **zona de vigilância é zona secundária** (Município inteiro, ato do Ministro) e **o recinto de zona secundária fica sob controle da RFB do local**, nunca do beneficiário nem da alfândega de entrada. Depois, `/aula` em [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]], pelo prazo geral (1 ano + até 5) × REPEX (90 + 90 dias). Erros sem retreino: os três controles (CAMEX não controla; administrativo = SECEX e anuentes), contribuinte do II (Q53), denúncia espontânea no curso do despacho, REPEX (Q58), sinistro com documentos (por escrito, 48 h), manifesto × conhecimento (prevalece o conhecimento). Ainda sem treino: o resto de Tributos e de Regimes especiais, controle de mercadorias, áreas especiais e infrações.
+
+> [!info]- Desempenho (08/12, /slot S2 e /aula)
+> **23 de 38** (61%): P1 11/15, P2 6/15, aula 3/3, 1/3 e 2/2. Sem ilusão de saber; 2 certezas, as duas certas. Padrões: **zona e controle** (6 erros, 3 reincidentes: pôr na zona primária o que é secundária e dar o controle do recinto a quem opera); **contaminação** (prazo do REPEX na regra geral; lógica do CTN na denúncia espontânea do despacho); **lembrança certa vencida pela dúvida** (48 h, manifesto). O que funcionou: a regra "zona pelo **lugar**, controle pela **jurisdição do lugar**" fechou o lote 3. 19 de 38 sem marca de confiança. Causas: P1 = d d d d; P2 e aula 2 não informadas. 9 questões da FGV RFB 2023 usadas (Q51 a Q60, menos a Q56, anulada): as de Aduaneira da prova acabaram.
 
 ## Reforma Tributária
 
@@ -562,3 +582,13 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 > [!info]- Desempenho (03/12, /slot S2 P1)
 > **12 de 15 (80%)** em bateria mista: **CPC 23** 7/8 (100% nas 6 questões reais FCC, incluindo cálculos de SEFAZ-CE 2026 e SEFAZ-MT 2026; 1 erro = ilusão de saber na zona cinzenta política × estimativa) e **Operações com Mercadorias** 5/7 (cálculos de SEFAZ-GO 2026 firmes; errou Conta Mista e estorno de tributos na devolução de vendas; 1 chute certo em descontos/frete). **Calibração da sessão:** certeza 2/3 (1 ilusão de saber), sem marca 9/10, chute 1/2 (1 acerto frágil). **Global (`aula-fila.py --calibracao`):** certeza 94% (1058/1116), sem marca 77% (2205/2833), chute 57% (545/951).
+
+## Contabilidade Avançada (Balanço Patrimonial: conciliação, ARLP, depósitos judiciais e covenants)
+
+**Treinado:** [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]], [[P2 - Contabilidade Avançada e de Custos#Ativo Não Circulante (ANC) — Estrutura dos 4 Subgrupos (art. 178, § 1º, II)]], [[P2 - Contabilidade Avançada e de Custos#Ativo Circulante (AC) — Critérios de Composição (art. 179, I)]], [[P2 - Contabilidade Avançada e de Custos#Depósitos Judiciais e Bloqueios Judiciais (BACENJUD)]] e [[P2 - Contabilidade Avançada e de Custos#Descumprimento de Cláusulas Contratuais (*Covenants*) e Perdão (*Waiver*) (CPC 26, itens 74 e 75)]] (08/12, `/slot S3` P3 e `/aula` lotes 8 a 11) · **Caderno:** [[ERRO CONTABILIDADE AVANÇADA#08/12]], [[ERRO CONTABILIDADE GERAL#08/12]] · **Aula:** [[Claude - P2 - Contabilidade Avançada e de Custos]]
+
+> [!todo] Próxima sessão
+> Voltar à **conciliação** num caso novo, sem pista (3 erros em 08/12; só o último lote saiu limpo): o que vai ao Razão é só o que o banco fez sozinho. Confirmar **depósito judicial** pelo prazo de levantamento (até 12 meses AC; indeterminado ARLP; nunca compensa com provisão) e **banco em liquidação extrajudicial** (ARLP), os dois que ele generalizou. Confirmar sem chute o **mútuo usual com coligada** (segue o prazo). Ainda sem item: [[P2 - Contabilidade Avançada e de Custos#Confronto Direto: Propriedade para Investimento × Imobilizado × Estoques]] (1 prova), refinanciamento (roll-over) em caso numérico e passivos operacionais no ciclo.
+
+> [!info]- Desempenho (08/12, /aula lotes 8 a 11)
+> **8 de 12 (67%)**: lote 8 2/3, lote 9 1/3, lote 10 3/3 (drill com pista no enunciado: não confirma), lote 11 2/3. Antes, na bateria `/slot S3` P3, 12 de 15 (erros: conciliação, usuários primários do RCPG e empréstimo a diretor). Certos: ARLP de partes relacionadas fora do negócio usual, mútuo usual (chute), ciclo operacional maior que o exercício (FCC SEFAZ-GO 2026), covenant quebrado com waiver posterior (corrigiu a ilusão de saber de 21/11). Padrões: **inverter os lados da conciliação** (3×) e **generalizar o caso do lote anterior** (depósito judicial "sempre" ARLP; depósito à vista "sempre" disponível). Sem ilusão de saber na sessão.

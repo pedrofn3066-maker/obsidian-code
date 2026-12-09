@@ -43,6 +43,62 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/12
+
+> [!calendar]- 📅 08/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 08/12 16:24 · Contabilidade Geral · Treino de conciliação bancária pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — depósito não creditado soma ao extrato
+> > No Razão de uma loja, Bancos tem saldo de R$ 24.000, e o extrato mostra saldo credor de R$ 38.800. Pendências: cheques emitidos e não sacados, R$ 12.800; depósitos ainda não creditados pelo banco, R$ 5.000; cobrança de duplicatas creditada pelo banco e não lançada, R$ 7.200; tarifas debitadas e não lançadas, R$ 200. O saldo real de Bancos no Balanço é (ESAF · RFB 2002, reescrita em estilo FGV)
+> >
+> > (A) <mark style="background:#affad1">R$ 31.000.</mark>
+> > (B) R$ 31.200.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 26.000.</mark>
+> > (D) R$ 46.600.
+> > (E) R$ 23.800.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Saldo real = o que **os dois lados** já sabem. O que a empresa já lançou e o banco não: ajusta o **extrato** (depósito pendente <span class="g-cond">soma</span>, cheque em trânsito <span class="g-cond">deduz</span>). O que o banco já fez e a empresa não: ajusta o **Razão** (cobrança soma, tarifa deduz). Extrato: 38.800 + 5.000 − 12.800 = ==31.000==; Razão: 24.000 + 7.200 − 200 = 31.000. **(C)** 26.000 deduziu os cheques e esqueceu de somar o depósito pendente.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pendência | Ajusta | Sinal |
+> > > | --- | --- | --- |
+> > > | cheque não sacado | extrato | − |
+> > > | depósito não creditado | extrato | + |
+> > > | cobrança creditada pelo banco | Razão | + |
+> > > | tarifa debitada | Razão | − |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Fazer só um lado do ajuste; a prova é fazer os dois e ver se batem.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6505` · ESAF 2002 RFB (callout na nota)
+>
+> > [!question]- 08/12 16:24 · Contabilidade Geral · Treino de classificação no ativo pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — empréstimo a diretor fora do negócio usual é ARLP
+> > Em 31/12/X1, a Cia. Kappa tem: (1) duplicata de cliente a vencer em 30/06/X2; (2) empréstimo concedido a um diretor, fora dos negócios usuais, a vencer em 30/04/X2. No balanço,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">os dois vão para o ativo circulante, pois vencem no exercício seguinte.</mark>
+> > (B) os dois vão para o realizável a longo prazo.
+> > (C) <mark style="background:#affad1">a duplicata vai para o circulante, e o empréstimo ao diretor para o realizável a longo prazo.</mark>
+> > (D) a duplicata vai para o realizável a longo prazo, e o empréstimo ao diretor para o circulante.
+> > (E) o empréstimo ao diretor vai para investimentos, por ser direito contra parte relacionada.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > É o contrário do que você supôs: o crédito contra **coligada, controlada, diretor, acionista ou participante nos lucros** que ==não decorra de negócio usual== vai <span class="g-cond">sempre</span> para o **realizável a longo prazo**, mesmo vencendo amanhã. A lei não confia que esse dinheiro volte no prazo. A duplicata segue o critério do prazo: vence no exercício seguinte, então é circulante. **(A)** aplicou o critério do prazo aos dois.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Vencimento curto no enunciado para puxar o empréstimo ao diretor para o circulante.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.404/1976, art. 179, II
+> > > no ativo realizável a longo prazo: os direitos realizáveis após o término do exercício seguinte, assim como os derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas ou controladas, diretores, acionistas ou participantes no lucro da companhia, que não constituírem negócios usuais na exploração do objeto da companhia
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6547` · Lei 6.404/1976, art. 179, II
+
 ### 10/11
 
 > [!calendar]- 📅 10/11/2026 (2 dúvidas · clique para expandir)

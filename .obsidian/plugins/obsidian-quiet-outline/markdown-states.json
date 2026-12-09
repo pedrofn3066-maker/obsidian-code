@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 189.672679694551
+    "scroll": 7.812865140145285
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -202,14 +202,28 @@
       "item-2-7",
       "item-2-11"
     ],
-    "scroll": 220.4375
+    "scroll": 118.56565163352273,
+    "cursor": {
+      "from": {
+        "line": 122,
+        "ch": 0
+      },
+      "to": {
+        "line": 122,
+        "ch": 0
+      }
+    }
   },
   "MATERIAS/P2 - Contabilidade Avançada e de Custos.md": {
     "expandedKeys": [
-      "item-1-313",
-      "item-2-327"
+      "item-1-189",
+      "item-2-190",
+      "item-2-221",
+      "item-1-235",
+      "item-2-257",
+      "item-2-227"
     ],
-    "scroll": 669.2063078703703,
+    "scroll": 5665.8036483990145,
     "cursor": {
       "from": {
         "line": 688,
@@ -316,7 +330,7 @@
       "item-1-0",
       "item-2-1"
     ],
-    "scroll": 22.970429451234878
+    "scroll": 0
   },
   "MATERIAS/P2 - CASP.md": {
     "expandedKeys": [
@@ -324,7 +338,7 @@
       "item-2-105",
       "item-2-96"
     ],
-    "scroll": 19.502026028103298,
+    "scroll": 2592.9994383169933,
     "cursor": {
       "from": {
         "line": 2595,
@@ -454,34 +468,10 @@
   },
   "MATERIAS/P2 - Direito Tributário.md": {
     "expandedKeys": [
-      "item-1-0",
-      "item-1-4",
-      "item-2-5",
-      "item-2-7",
-      "item-2-9",
-      "item-2-11",
-      "item-2-20",
-      "item-1-30",
-      "item-2-31",
-      "item-2-35",
-      "item-2-42",
-      "item-2-47",
-      "item-2-49",
-      "item-1-51",
-      "item-2-52",
-      "item-2-70",
-      "item-2-79",
       "item-1-81",
-      "item-2-82",
-      "item-2-103",
-      "item-1-122",
-      "item-2-123",
-      "item-2-131",
-      "item-2-153",
-      "item-2-158",
-      "item-2-163"
+      "item-2-82"
     ],
-    "scroll": 133.69536994485293
+    "scroll": 5580.923157294833
   },
   "MATERIAS/P2 - Reforma Tributária.md": {
     "scroll": 2593.007662835249,
@@ -781,13 +771,9 @@
     "expandedKeys": [
       "item-1-0",
       "item-2-2",
-      "item-3-24",
-      "item-4-25",
-      "item-5-34",
-      "item-4-33",
-      "item-3-38"
+      "item-3-51"
     ],
-    "scroll": 1162.5032679738563
+    "scroll": 1439.5345779833838
   },
   "Detalhes/Painel/S1 - Revisão de ontem.md": {
     "expandedKeys": [
@@ -1000,7 +986,7 @@
       "item-2-1",
       "item-1-0"
     ],
-    "scroll": 167.72972972972974
+    "scroll": 16.737211747602984
   },
   "Claude/Claude - P2 - Fluência de Dados BD.md": {
     "expandedKeys": [
@@ -1155,10 +1141,11 @@
     ]
   },
   "MATERIAS/P2 - Legislação Aduaneira.md": {
-    "scroll": 8173.961596385542,
+    "scroll": 125.7979886239035,
     "expandedKeys": [
       "item-1-0",
-      "item-2-124"
+      "item-2-2",
+      "item-2-17"
     ]
   },
   "Questoes/Provas/FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos).md": {
@@ -1198,15 +1185,19 @@
       "item-2-9",
       "item-2-15"
     ],
-    "scroll": 611.9304085664971
+    "scroll": 631.2705882352941
   },
   "MATERIAS/P1 - Língua Inglesa.md": {
     "expandedKeys": [
       "item-1-0",
+      "item-2-10",
       "item-2-2",
-      "item-2-9"
+      "item-2-22",
+      "item-2-29",
+      "item-2-55",
+      "item-2-41"
     ],
-    "scroll": 417.5258360745614
+    "scroll": 1746.357700892857
   },
   "MATERIAS/MOC - Legislação Tributária Estadual.md": {
     "expandedKeys": [
@@ -1287,7 +1278,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 88.32340494791667
+    "scroll": 16.867790997347093
   },
   "RFB/Registro de Decisões.md": {
     "expandedKeys": [
@@ -1309,7 +1300,7 @@
       "item-2-1",
       "item-1-0"
     ],
-    "scroll": 110.54299816139725
+    "scroll": 0
   },
   "MATERIAL/FLUENCIA DE DADOS /Ciência de dados /pasta sem título.md": {
     "expandedKeys": []
@@ -1322,6 +1313,31 @@
       "item-2-12",
       "item-2-17"
     ],
-    "scroll": 47.811100260416666
+    "scroll": 0
+  },
+  "Claude/Claude - P1 - Direito Constitucional.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 0
+  },
+  "Detalhes/SEFAZ RS/Grade semanal SEFAZ-RS.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "Claude/Claude - P2 - Legislação Aduaneira.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 75.79333333333334
+  },
+  "Claude/Claude - P2 - Direito Previdenciário.md": {
+    "expandedKeys": [
+      "item-2-1",
+      "item-1-0"
+    ],
+    "scroll": 0
   }
 }

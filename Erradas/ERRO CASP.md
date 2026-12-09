@@ -37,6 +37,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/12
+
+> [!calendar]- 📅 08/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 08/12 16:24 · CASP · Treino de usuários primários dos RCPG pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — banco e agência de risco não são usuários primários
+> > A prestação de contas do Estado Épsilon recebe pedidos de: I. associação de moradores usuária de escola estadual; II. banco de fomento que avalia a capacidade de pagamento de um financiamento; III. agência de risco contratada por investidores; IV. deputado estadual que acompanha as políticas públicas em nome dos cidadãos. São usuários primários dos RCPG (FCC · SEFAZ-CE 2026, reescrita em estilo FGV)
+> >
+> > (A) <mark style="background:#affad1">I e IV.</mark>
+> > (B) I e II.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">II e III.</mark>
+> > (D) I, II e IV.
+> > (E) I, II, III e IV.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O RCPG é feito para quem ==não pode exigir relatório sob medida==: os **usuários de serviços** (cidadão, associação de moradores) e os **provedores de recursos**, mais os seus **representantes** (o Legislativo). Quem tem força para pedir informação específica (banco credor, agência de risco, analistas, mídia) usa o RCPG, mas não é para ele que o RCPG é feito. **(C)** escolheu justamente os dois técnicos, que ficam de fora.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Interessado | Primário? | Por quê |
+> > > | --- | --- | --- |
+> > > | associação de moradores | sim | usuária de serviço |
+> > > | deputado estadual | sim | representante (Legislativo) |
+> > > | banco de fomento | não | pode exigir relatório específico |
+> > > | agência de risco | não | usa, mas o RCPG não é feito para ela |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O banco de fomento parece provedor de recursos, mas é credor com poder de exigir informação própria.
+> >
+> > > [!tip] 💡 Macete
+> > > Primário = quem depende do RCPG: cidadão e quem fala por ele.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- NBC TSP - Estrutura Conceitual]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:159` · FCC 2026 SEFAZ-CE Q69
+
 ### 05/12
 
 > [!calendar]- 📅 05/12/2026 (1 dúvida · clique para expandir)

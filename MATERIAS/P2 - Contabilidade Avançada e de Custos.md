@@ -6474,7 +6474,7 @@ O Ativo Circulante é composto por três grupos fundamentais:
 
 1. **Disponibilidades:**
    - Recursos financeiros imediatos: caixa, depósitos bancários à vista e aplicações em títulos com liquidez imediata e risco insignificante de mudança de valor.
-   - ⚠️ **Restrições de liquidez:** depósitos em instituições financeiras sob **liquidação extrajudicial** ou saldos bancários bloqueados judicialmente com liberação estimada para além do exercício subsequente **<mark style="background:rgba(255,0,0,0.25)">deixam de ser disponibilidades imediatas</mark>** e devem ser reclassificados para o **Ativo Realizável a Longo Prazo (ARLP)** (com constituição de PECLD sobre o saldo duvidoso).
+   - ⚠️ **Restrições de liquidez:** depósitos em instituições financeiras sob **liquidação extrajudicial** ou saldos bancários bloqueados judicialmente com liberação estimada para além do exercício subsequente **<mark style="background:rgba(255,0,0,0.25)">deixam de ser disponibilidades imediatas</mark>** e devem ser reclassificados para o **Ativo Realizável a Longo Prazo (ARLP)** (<mark style="background:rgba(255,0,0,0.25)">com constituição de PECLD sobre o saldo duvidoso</mark>).
 2. **Direitos realizáveis no curso do exercício social subsequente:**
    - **Critério temporal ordinário:** todo direito cuja data de realização ocorra até o término do exercício social seguinte ao do balanço levantado.
    - ⚠️ **Exceção do Ciclo Operacional maior que o exercício social (art. 179, parágrafo único c/c CPC 26, item 66):** se o ciclo operacional da entidade durar mais de 1 ano (ex.: estaleiros navais, construção aeronáutica, vinícolas de envelhecimento lento), a classificação no circulante **terá por base o prazo desse ciclo**. Logo, direitos realizáveis dentro do ciclo (mesmo após 14 ou 18 meses) são **Ativo Circulante**.
@@ -6501,9 +6501,9 @@ A conciliação bancária consiste no procedimento de confronto e cotejamento pe
 
 | Tipo de Pendência Conciliatória | Onde já consta registrado | Efeito no Ajuste Conciliatório | Exige Lançamento Contábil de Ajuste no Razão? |
 | --- | --- | --- | --- |
-| **Cheques emitidos pela empresa e ainda não sacados (em trânsito)** | No Razão contábil (já creditou bancos) | **Deduz do saldo do Extrato Bancário** | **NÃO** (a contabilidade já lançou; aguarda o saque pelo favorecido) |
-| **Depósitos efetuados em cheque / terminal ainda não compensados** | No Razão contábil (já debitou bancos) | **Soma ao saldo do Extrato Bancário** | **NÃO** (aguarda compensação e liberação pelo banco) |
-| **Débitos bancários não avisados (tarifas, juros, IOF, devolução de cheques de clientes)** | No Extrato Bancário (o banco já debitou) | **Deduz do saldo do Razão Contábil** | **SIM** (`D Despesas Bancárias / C Bancos Conta Movimento`) |
+| **Cheques emitidos pela empresa e ainda não sacados (em trânsito)** | No Razão contábil (já creditou bancos) | **Deduz do saldo do Extrato Bancário** | **NÃO** (<mark style="background:rgba(255,0,0,0.25)">a contabilidade já lançou</mark>; aguarda o saque pelo favorecido) |
+| **Depósitos efetuados em cheque / terminal ainda não compensados** | No Razão contábil (já debitou bancos) | **<mark style="background:rgba(255,0,0,0.25)">Soma ao saldo do Extrato Bancário</mark>** | **NÃO** (aguarda compensação e liberação pelo banco) |
+| **Débitos bancários não avisados (tarifas, juros, IOF, devolução de cheques de clientes)** | No Extrato Bancário (o banco já debitou) | **<mark style="background:rgba(255,0,0,0.25)">Deduz do saldo do Razão Contábil</mark>** | **SIM** (`D Despesas Bancárias / C Bancos Conta Movimento`) |
 | **Créditos bancários não avisados (cobrança de duplicatas creditada, rendimentos de aplicação)** | No Extrato Bancário (o banco já creditou) | **Soma ao saldo do Razão Contábil** | **SIM** (`D Bancos Conta Movimento / C Clientes ou Receita Financeira`) |
 | **Erros de escrituração do banco ou da empresa** | Em um dos controles | Corrige o controle que cometeu o erro | **SIM**, se o erro tiver sido cometido pela empresa |
 
@@ -6513,7 +6513,7 @@ $$\text{Saldo Ajustado (Real)} = \text{Saldo do Razão} + \text{Créditos Bancá
 #### Depósitos Judiciais e Bloqueios Judiciais (BACENJUD)
 - **Recursos bloqueados judicialmente:** valores depositados em juízo ou bloqueados eletronicamente via SISBAJUD/BACENJUD em garantia de processos judiciais em curso.
 - **Classificação patrimonial:**
-  - **Ativo Circulante:** quando houver previsão fundamentada de levantamento ou encerramento da demanda no prazo de até 12 meses;
+  - **Ativo Circulante:** <mark style="background:rgba(255,0,0,0.25)">quando houver previsão fundamentada de levantamento</mark> ou encerramento da demanda no prazo de até 12 meses;
   - **Ativo Realizável a Longo Prazo (ARLP):** quando a demanda tramitar por prazo indeterminado ou superior a 12 meses (regra geral das ações tributárias e trabalhistas).
 - 🚨 **Proibição Absoluta de Compensação ([[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25, item 53]]):** os depósitos judiciais vinculados a litígios <mark style="background:#fff88f">NÃO DEVEM ser compensados com o passivo de provisão</mark> para contingências judiciais. A obrigação é apresentada integralmente no Passivo (Provisões para Litígios) e o depósito em garantia é evidenciado no Ativo (Depósitos Judiciais), assegurando a transparência do risco total da entidade.
 
@@ -6544,7 +6544,7 @@ Com a Lei 11.638/07, o antigo "Ativo Permanente" e o "Ativo Diferido" foram exti
 
 1. **Ativo Realizável a Longo Prazo (ARLP):**
    - Direitos realizáveis após o término do exercício social subsequente.
-   - Direitos contra sociedades coligadas, controladas, diretores, acionistas ou participantes nos lucros que **não decorram de negócios usuais** (art. 179, II, 2ª parte) $\rightarrow$ sempre ARLP.
+   - Direitos contra sociedades coligadas, controladas, <mark style="background:rgba(255,0,0,0.25)">diretores, acionistas ou participantes nos lucros</mark> que **não decorram de negócios usuais** (art. 179, II, 2ª parte) $\rightarrow$ sempre ARLP.
    - Ativos fiscais diferidos (CPC 26 item 56) $\rightarrow$ sempre ARLP.
 2. **Investimentos (art. 179, III):**
    - Participações permanentes no capital de outras sociedades (coligadas, controladas ou simples participações de caráter duradouro).

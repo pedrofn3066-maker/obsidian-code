@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 08/12
+
+> [!question]- 08/12/2026 · P2 - CASP · banco e agência de risco não são usuários primários (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Usuários primários dos RCPG: ==usuários de serviços e provedores de recursos, mais os seus representantes (Legislativo)==. Credor, agência de risco, mídia e analistas usam a informação, mas o RCPG não é feito para eles, porque podem exigir relatório próprio.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Interessado | Primário? | Por quê |
+> > | --- | --- | --- |
+> > | associação de moradores | sim | usuária de serviço |
+> > | deputado estadual | sim | representante (Legislativo) |
+> > | banco de fomento | não | pode exigir relatório específico |
+> > | agência de risco | não | usa, mas o RCPG não é feito para ela |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- NBC TSP - Estrutura Conceitual]] — `MATERIAS/P2 - CASP.md:159` · FCC 2026 SEFAZ-CE Q69
+
 ### 05/12
 
 > [!question]- 05/12/2026 · P2 - CASP · passivo financeiro = dívidas cujo pagamento independa de autorização orçamentária; B era o ativo financeiro (análise enxuta do lote R2 da /revisao S1)

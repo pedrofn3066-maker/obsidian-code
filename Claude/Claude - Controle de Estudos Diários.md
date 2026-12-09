@@ -24,6 +24,80 @@ tags:
 > * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
 >   * **Assunto:** até 2026: R$ 81 mil e 1 empregado; 2027: R$ 110 mil e 2; 2028: R$ 140 mil (lote R2 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+>   * **Assunto:** gestão quadripartite = trabalhadores, empregadores, aposentados e Governo (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** cobertura = riscos, atendimento = pessoas; seletividade = escolha, distributividade = entrega (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+>   * **Assunto:** receitas locais da seguridade ficam no orçamento do ente, não no da União (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** CAPs foram absorvidas pelos IAPs décadas antes do INSS; Eloy Chaves = ferroviários (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** bases diferenciadas só em receita/lucro; contrapartida exige fonte de custeio total (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** benefício assistencial: só valor nominal garantido (lote 7 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** ZPE é zona primária para controle; aeroporto só área terrestre (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** é zona secundária e abrange o Município inteiro (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** DI e LI ainda convivem com DUIMP; exportação já unificada na DU-E (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** controle da repartição da jurisdição do local; extensão da zona primária (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** CAMEX não controla; administrativo é SECEX e anuentes (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** quem ingressa com mercadoria sujeita a tributo; entrada irregular não define o contribuinte (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** no curso do despacho, até o desembaraço, não há espontaneidade (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** porto: terrestre ou aquática, contínua ou descontínua; aeroporto: só terrestre (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** importação de petróleo para posterior exportação, não estoque (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** sinistro: comunicação por escrito em 48 horas (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** uso público; fora da zona primária de portos e aeroportos; pode em ponto de fronteira (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** regra: até 1 ano, prorrogável até 5 anos; 90 dias é do REPEX (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** prevalece o conhecimento, com correção de ofício do manifesto (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** Município inteiro entra e continua zona secundária (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** zona primária ou secundária; lojas francas só na primária; controle não é do beneficiário (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** depósito não creditado soma ao extrato (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** empréstimo a diretor fora do negócio usual é ARLP (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** extrato recebe o que só a empresa lançou (lote 8 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** lança no Razão só o que o banco fez (lote 9 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** depósito em banco em liquidação vai para o ARLP (lote 9 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** levantamento em até 12 meses é circulante (lote 11 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** banco e agência de risco não são usuários primários (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Língua Portuguesa|P1 - Língua Portuguesa]]
+>   * **Assunto:** o fato vem antes e a causa depois: consequência, não ampliação (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta).
+>   * **Assunto:** censo × senso é homófono (mesmo som); parônimo só se parece (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta, com quadro).
+>   * **Assunto:** perífrase descreve o referente; sinônimo só troca a palavra (lote P4 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta, com quadro).
+>   * **Assunto:** obedecer a: as normas a que obedecemos (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta).
+>   * **Assunto:** chegar é intransitivo; à eternidade é adjunto adverbial de lugar (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta, com quadro).
+>   * **Assunto:** terra = terra firme não tem crase; à qual tem (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta, com quadro).
+>   * **Assunto:** a cuja obra me referi (nunca cuja a) (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta).
 
 > [!calendar]- 📅 07/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]

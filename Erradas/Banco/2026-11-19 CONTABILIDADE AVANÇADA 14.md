@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P2"
 situacao: acertou depois
 volta_em: 2026-11-24
-erros_heading: 1
+erros_heading: 2
 ---
 # banco em liquidação extrajudicial vai para o ARLP
 

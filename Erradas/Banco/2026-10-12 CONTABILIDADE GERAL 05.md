@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "E7"
-situacao: ainda errando
-volta_em: 2026-10-13
+situacao: acertou depois
+volta_em: 2026-12-10
 erros_heading: 2
 ---
 # DVA × DRE: riqueza gerada e sua distribuição

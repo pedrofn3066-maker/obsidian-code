@@ -33,7 +33,7 @@ status: esqueleto
   - ⚠️ **Pegadinha clássica:** a iniciativa **não** é exclusiva dos Poderes Públicos — envolve <mark>Poderes Públicos e sociedade</mark>. Também não abrange educação, moradia ou trabalho (que integram a Ordem Social / direitos sociais, mas fora do tripé estrito da Seguridade Social).
 - **Organização (CF, art. 194, parágrafo único):** compete ao **Poder Público**, nos termos da lei, organizar a seguridade social com base nos sete objetivos/princípios constitucionais.
 - **Orçamento da Seguridade Social:**
-  - As receitas dos **Estados, DF e Municípios** destinadas à seguridade social constam de seus **respectivos orçamentos** — <mark>não integram o orçamento da União</mark> (CF, art. 195, § 1º).
+  - As receitas dos **Estados, DF e Municípios** destinadas à seguridade social constam de seus **respectivos orçamentos** — <mark><mark style="background:rgba(255,0,0,0.25)">não integram o orçamento da União</mark></mark> (CF, art. 195, § 1º).
   - A proposta de orçamento da seguridade social é elaborada de forma **integrada** pelos órgãos responsáveis pela saúde, previdência social e assistência social, observadas as metas e prioridades da **LDO**, <mark>assegurada a cada área a gestão de seus recursos</mark> (CF, art. 195, § 2º).
   - Segundo a **Lei 8.212/1991, art. 8º** (`só pelo PDF`), as propostas orçamentárias anuais ou plurianuais da seguridade social são elaboradas por **comissão integrada por representantes das áreas da saúde, da previdência social e da assistência social**.
 - **Ponte:** [[P1 - Direito Constitucional#- Ordem Social (art. 193 a 232);]] · [[P1 - Direito Financeiro#- Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)]]
@@ -170,7 +170,7 @@ status: esqueleto
 - Os sete incisos do **art. 194, parágrafo único, da CF/88** (literal recolhido no primeiro tópico acima) são chamados pelo texto constitucional de **objetivos**, mas cobrados pela doutrina e pelas bancas como **princípios constitucionais da Seguridade Social**.
 - **I — Universalidade da cobertura e do atendimento:**
   - **Universalidade da cobertura (aspecto objetivo):** proteção contra o maior número possível de **contingências/riscos sociais** (doença, incapacidade, idade avançada, maternidade, desemprego involuntário, morte, reclusão etc.).
-  - **Universalidade do atendimento (aspecto subjetivo):** alcance ao maior número possível de **pessoas** (todos na Saúde; quem necessitar na Assistência; trabalhadores/segurados na Previdência — com abertura ao segurado facultativo para quem não exerce atividade remunerada).
+  - **Universalidade do atendimento (aspecto subjetivo):** <mark style="background:rgba(255,0,0,0.25)">alcance ao maior número possível de</mark> **pessoas** (todos na Saúde; quem necessitar na Assistência; trabalhadores/segurados na Previdência — com abertura ao segurado facultativo para quem não exerce atividade remunerada).
   - ⚠️ **Pegadinha clássica:** na **Previdência Social**, a universalidade é temperada pelo **caráter contributivo** (nem todos recebem sem contribuir; quem não contribui fica amparado pela Saúde e, se necessitado, pela Assistência Social).
 - **II — Uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais:**
   - ⚠️ **Fato literal de altíssima incidência:** é o **único** inciso do parágrafo único do art. 194 que menciona expressamente **populações urbanas e rurais** (também reproduzido no art. 2º da Lei 8.213/1991 `só pelo PDF`).
@@ -199,7 +199,7 @@ status: esqueleto
 
 - **Escopo estrito (pegadinha clássica — ESAF RFB 2009):** o inciso IV do parágrafo único do art. 194 fala em **irredutibilidade do valor dos benefícios** — <mark>nunca de serviços</mark>, pois serviços não têm expressão pecuniária sujeita a redução de valor.
 - **Distinção fundamental (jurisprudência consolidada do STF — RE 263.252/PR e AI 668.444-AgR, citados no PDF):**
-  - **CF, art. 194, parágrafo único, IV (Seguridade Social — gênero):** garante apenas a **irredutibilidade do valor nominal** (vedação de redução numérica do *quantum* recebido). Portanto, benefícios pecuniários da **Assistência Social** e da **Saúde** têm garantia constitucional apenas de **valor nominal**.
+  - **CF, art. 194, parágrafo único, IV (Seguridade Social — gênero):** garante apenas a **irredutibilidade do valor nominal** (vedação de redução numérica do *quantum* recebido). Portanto, benefícios pecuniários da **Assistência Social** e da **Saúde** <mark style="background:rgba(255,0,0,0.25)">têm garantia constitucional apenas de</mark> **valor nominal**.
   - **CF, art. 201, § 4º (Previdência Social — espécie):** assegura o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o **valor real** (poder aquisitivo contra inflação), <mark>conforme critérios definidos em lei ordinária</mark> (não independe de lei — STF, AI 668.444-AgR). O **Decreto 3.048/1999, art. 1º, parágrafo único, IV** (`só pelo PDF`), acrescenta a expressão *"de forma a preservar-lhe o poder aquisitivo"*.
 - **Deflação (índice negativo de correção — STJ, Corte Especial, REsp 1.265.580/RS, Rel. Min. Teori Zavascki, citado no PDF):**
   - Os índices negativos mensais (deflação) **entram no cálculo** ao longo do período de apuração.
@@ -230,7 +230,7 @@ status: esqueleto
 
 - **V — Equidade na forma de participação no custeio (CF, art. 194, parágrafo único, V):**
   - Traduz a **igualdade material** e a **capacidade contributiva** no financiamento da seguridade: quem pode mais contribui com mais; quem pode menos contribui com menos (admite "ações de discriminação positiva").
-  - **Exemplos clássicos cobrados (`alíquotas citadas no PDF`):** tabela **progressiva** dos segurados empregado, trabalhador avulso e empregado doméstico (**7,5%, 9%, 12% e 14%**); alíquota patronal maior para **instituições financeiras** (**22,5%**) frente às empresas em geral (**20%**); tratamento simplificado e favorecido para **ME e EPP**; autorização constitucional para **alíquotas diferenciadas** (atividade econômica, uso intensivo de mão de obra, porte ou condição estrutural do mercado de trabalho) e **bases de cálculo diferenciadas** apenas para receita/faturamento e lucro (CF, art. 195, § 9º — EC 103/2019).
+  - **Exemplos clássicos cobrados (`alíquotas citadas no PDF`):** tabela **progressiva** dos segurados empregado, trabalhador avulso e empregado doméstico (**7,5%, 9%, 12% e 14%**); alíquota patronal maior para **instituições financeiras** (**22,5%**) frente às empresas em geral (**20%**); tratamento simplificado e favorecido para **ME e EPP**; autorização constitucional para **alíquotas diferenciadas** (atividade econômica, uso intensivo de mão de obra, porte ou condição estrutural do mercado de trabalho) e **bases de cálculo diferenciadas** <mark style="background:rgba(255,0,0,0.25)">apenas para receita/faturamento e lucro</mark> (CF, art. 195, § 9º — EC 103/2019).
   - ⚠️ **Pegadinha:** não existe "equidade na cobertura" (cobertura é **universalidade**; equidade é **na forma de participação no custeio**).
 - **VI — Diversidade da base de financiamento (CF, art. 194, parágrafo único, VI — redação EC 103/2019):**
   - Busca multiplicar e variar as fontes de arrecadação para dar **estabilidade financeira** ao sistema caso alguma fonte caia (CF, art. 195, caput e incisos I a V — incl. CBS sobre bens e serviços da EC 132/2023 — e **competência residual** da União para novas fontes via lei complementar, art. 195, § 4º).
@@ -291,7 +291,7 @@ status: esqueleto
 - **Evolução histórica — Lei Eloy Chaves (Q20 AFRFB 2023 FGV — ⚠️ lacuna dos 8 PDFs da inbox):**
   - ⚠️ **Alerta de cobertura:** nenhum dos 8 PDFs de `inbox/RFB/Direito-Previdenciario/md/` aborda evolução histórica da previdência. Os pontos abaixo têm **lastro direto na Q20** de [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]:
     - A **Lei Eloy Chaves (Decreto Legislativo 4.682, de 24/01/1923)** é celebrada como o marco histórico da Previdência Social brasileira (centenário em 24/01/2023), mas <mark>não foi o primeiro instrumento normativo a produzir algum tipo de amparo a trabalhadores nacionais</mark> (item I — **CORRETO**).
-    - As **Caixas de Aposentadorias e Pensões (CAPs)**, na forma original, **não** perduraram até a criação do INSS — foram absorvidas/unificadas décadas antes pelos **IAPs** (e depois INPS/SINPAS) (item II — **ERRADO**).
+    - As **Caixas de Aposentadorias e Pensões (CAPs)**, na forma original, **não** perduraram até a criação do INSS — <mark style="background:rgba(255,0,0,0.25)">foram absorvidas/unificadas décadas antes</mark> pelos **IAPs** (e depois INPS/SINPAS) (item II — **ERRADO**).
     - O modelo original da Lei Eloy Chaves era voltado aos trabalhadores das **empresas de estradas de ferro (ferroviários)**, e **não** à indústria têxtil (item III — **ERRADO**).
 
 > [!example]- Cobrado em prova — FGV 2023 (AFRFB, Q19 e Q20) + 123 questões únicas do PDF 1

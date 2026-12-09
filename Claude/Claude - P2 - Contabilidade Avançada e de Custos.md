@@ -8,6 +8,81 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 08/12
+
+> [!question]- 08/12/2026 · P2 - Contabilidade Avançada e de Custos · depósito não creditado soma ao extrato (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Conciliação = dois caminhos que precisam ==bater==. Extrato recebe o que **a empresa** já lançou (depósito +, cheque −); Razão recebe o que **o banco** já fez (cobrança +, tarifa −). Se os dois saldos não coincidirem, faltou um ajuste.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pendência | Ajusta | Sinal |
+> > | --- | --- | --- |
+> > | cheque não sacado | extrato | − |
+> > | depósito não creditado | extrato | + |
+> > | cobrança creditada pelo banco | Razão | + |
+> > | tarifa debitada | Razão | − |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6505` · ESAF 2002 RFB (callout na nota)
+
+> [!question]- 08/12/2026 · P2 - Contabilidade Avançada e de Custos · empréstimo a diretor fora do negócio usual é ARLP (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Crédito contra ==gente de dentro== (coligada, controlada, diretor, acionista) fora do negócio usual vai **sempre** para o ARLP, qualquer que seja o vencimento. Venda normal a uma coligada, que é negócio usual, segue o prazo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6547` · Lei 6.404/1976, art. 179, II
+
+> [!question]- 08/12/2026 · P2 - Contabilidade Avançada e de Custos · extrato recebe o que só a empresa lançou (análise enxuta do lote 8 da /aula)
+> **Explicação do Tutor:**
+> Conciliação: o ajuste vai no lado que ==ainda não sabe==. O que a empresa fez (cheque emitido, depósito feito) ajusta o **extrato**; o que o banco fez (tarifa, cobrança) ajusta o **Razão**, e só esses pedem lançamento.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pendência | Quem já sabe | Ajusta |
+> > | --- | --- | --- |
+> > | cheque não sacado | empresa | extrato (−) |
+> > | depósito não creditado | empresa | extrato (+) |
+> > | tarifa | banco | Razão (−) |
+> > | cobrança creditada | banco | Razão (+) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6504` a 6507
+
+> [!question]- 08/12/2026 · P2 - Contabilidade Avançada e de Custos · lança no Razão só o que o banco fez (análise enxuta do lote 9 da /aula)
+> **Explicação do Tutor:**
+> Na conciliação, a empresa **só lança** o que o banco fez sem avisar (==tarifa e cobrança==). Cheque emitido e depósito feito já estão no Razão: ajustam o extrato, sem lançamento. Confira sempre: os dois saldos ajustados têm de bater.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pendência | Já está no Razão? | Lançar? |
+> > | --- | --- | --- |
+> > | cheque não sacado | sim | não |
+> > | depósito não creditado | sim | não |
+> > | tarifa | não | sim (−) |
+> > | cobrança creditada | não | sim (+) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6504` a 6507
+
+> [!question]- 08/12/2026 · P2 - Contabilidade Avançada e de Custos · depósito em banco em liquidação vai para o ARLP (análise enxuta do lote 9 da /aula)
+> **Explicação do Tutor:**
+> Depósito em banco em ==liquidação extrajudicial== ou bloqueado com liberação depois do exercício seguinte **sai das disponibilidades** e vai para o **ARLP**, com PECLD sobre o saldo duvidoso. A pergunta é sempre: quando o dinheiro volta?
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Ativo Circulante (AC) — Critérios de Composição (art. 179, I)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6477`
+
+> [!question]- 08/12/2026 · P2 - Contabilidade Avançada e de Custos · levantamento em até 12 meses é circulante (análise enxuta do lote 11 da /aula)
+> **Explicação do Tutor:**
+> Depósito judicial segue o **prazo de levantamento**: ==até 12 meses, circulante==; indeterminado ou maior, ARLP. Em qualquer caso, fica no ativo **sem compensar** com a provisão do passivo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação do processo | Classificação |
+> > | --- | --- |
+> > | levantamento previsto em até 12 meses | AC |
+> > | prazo indeterminado ou maior que 12 meses | ARLP |
+> > | em qualquer caso | não compensa com a provisão |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Depósitos Judiciais e Bloqueios Judiciais (BACENJUD)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6516` e 6517
+
 ### 03/12
 
 > [!question]- 03/12/2026 · P2 - Contabilidade Avançada e de Custos · zona cinzenta entre política e estimativa resolve-se pela estimativa (prospectiva) (análise enxuta do lote P1 da /slot S2)

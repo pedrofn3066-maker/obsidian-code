@@ -552,7 +552,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
   - *"Este é o cargo **a** que aspiro."* (aspirar a = pretender)
   - *"O documento **de** que precisamos foi assinado."* (precisar de)
   - *"A cidade **em** que / **onde** resido é calma."* (residir em)
-- **Pronome relativo "Cujo":** expressa relação de posse (*possuidor cujo possuído*), concorda em gênero e número com o termo consequente e <mark>REJEITA terminantemente artigo posterior</mark> (*cujo o / cuja a* são construções incorretas). Se o verbo da oração adjetiva exigir preposição, ela antecede *cujo* (*"O autor **a** cuja obra me referi"*).
+- **Pronome relativo "Cujo":** expressa relação de posse (*possuidor cujo possuído*), concorda em gênero e número com o termo consequente e <mark>REJEITA terminantemente artigo posterior</mark> (*cujo o / cuja a* são construções incorretas). Se o verbo da oração adjetiva exigir preposição, <mark style="background:rgba(255,0,0,0.25)">ela antecede *cujo*</mark> (*"O autor **a** cuja obra me referi"*).
 
 > [!quote]- Resumo da aula: Preposição e Pronomes Relativos (LDI Pronomes, p. 21–22)
 > Os pronomes relativos (que, o qual, cujo, quem, onde) introduzem orações subordinadas adjetivas. A preposição exigida pela regência do verbo da oração adjetiva deve vir antes do pronome relativo: "As pessoas a quem perguntaram a localização"; "A casa aonde vou" (verbo ir exige preposição a).
