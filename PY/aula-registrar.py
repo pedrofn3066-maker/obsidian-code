@@ -18,7 +18,8 @@ O que faz, nesta ordem (nada é gravado se o JSON tiver erro):
   4. Cada `grifos` do erro: vermelho no trecho exato da linha indicada da nota (só envolve texto que já existe).
   5. `aula-diario.py` (itens contam como questões feitas).
   6. `erros-banco.py` (regera `Erradas/Banco/`; só regrava as notas que mudaram).
-  7. Imprime o relato curto.
+  7. `learnkit-erros.py --rfb --gravar` (regera os baralhos de erros do LearnKit em `LearnKit/Erros/`).
+  8. Imprime o relato curto.
 
 Campos do JSON (ver --modelo):
   lote      "3", "R1", "P2", "V1", "CD1"…
@@ -33,8 +34,8 @@ Campos do JSON (ver --modelo):
 Causa depois do registro (o Pedro responde na mensagem seguinte à correção):
     python3 PY/aula-registrar.py --causa 2026-12-04 R3 "d, a"
   grava a coluna Causa das linhas erradas do lote, na ordem em que estão no log (um valor por linha
-  errada: d = não sabia, a = desatenção, e = exceção, ! = tinha certeza); depois roda aula-diario.py e
-  erros-banco.py.
+  errada: d = não sabia, a = desatenção, e = exceção, ! = tinha certeza); depois roda aula-diario.py,
+  erros-banco.py e learnkit-erros.py.
   itens[]   heading, conceito, resultado ("certa" | "errada" | "certa-motivo-errado"), angulo, marcou, gab,
             estilo (padrão: BANCA_ALVO de PY/banca_alvo.py, hoje "FGV"), conf ("!" | "?" | ""), nivel, questao (questão leve de caderno: /caderno e /slot)
             item combinado: em vez de heading/conceito/resultado, "pontos": [{heading, conceito, resultado}, …]
@@ -342,6 +343,9 @@ def grifar(g, dry):
     return f"grifo NÃO feito: não achei '{trecho}' perto da linha {n} de {p.name}"
 
 
+LEARNKIT = [str(PY / "learnkit-erros.py"), "--rfb", "--gravar"]
+
+
 def rodar(args):
     r = subprocess.run([sys.executable] + args, capture_output=True, text=True, cwd=VAULT)
     return r.returncode, (r.stdout + r.stderr).strip()
@@ -401,8 +405,10 @@ def gravar_causa(data, lote, causas, dry=False):
     log.write_text("\n".join(L), encoding="utf-8")
     rc1, out1 = rodar([str(PY / "aula-diario.py"), data])
     rc2, out2 = rodar([str(PY / "erros-banco.py")])
+    rc3, out3 = rodar(LEARNKIT) if rc2 == 0 else (1, "")
     print(f"Causa gravada no lote {lote} de {data}: {resumo}"
-          + ("" if rc1 == 0 else " · ATENÇÃO aula-diario falhou") + ("" if rc2 == 0 else " · ATENÇÃO erros-banco falhou"))
+          + ("" if rc1 == 0 else " · ATENÇÃO aula-diario falhou") + ("" if rc2 == 0 else " · ATENÇÃO erros-banco falhou")
+          + ("" if rc3 == 0 else " · ATENÇÃO learnkit-erros falhou"))
 
 
 def main():
@@ -603,6 +609,11 @@ def main():
     if not a.dry:
         rc, out = rodar([str(PY / "erros-banco.py")])
         relato.append("Banco de erros: " + (out.split("\n")[0][:200] if out else "atualizado") + ("" if rc == 0 else " · ATENÇÃO: falhou"))
+        # ---------- 8. Baralhos do LearnKit (LearnKit/Erros/), derivados do banco ----------
+        if rc == 0:
+            rc, out = rodar(LEARNKIT)
+            tot = next((l for l in out.split("\n") if l.startswith("Total:")), out[:200])
+            relato.append("LearnKit: " + tot + ("" if rc == 0 else " · ATENÇÃO: falhou"))
     hs = sorted({ln[1] for ln in linhas_log})
     relato.append("headings: " + ", ".join(hs))
     print(("(dry: nada gravado)\n" if a.dry else "") + "\n".join(relato))

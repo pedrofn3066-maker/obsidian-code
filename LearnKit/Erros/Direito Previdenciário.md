@@ -1,0 +1,48 @@
+# Erros · Direito Previdenciário
+
+Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco` das matérias da prova-alvo. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+
+T | 08/12 05:52 · até 2026: R$ 81 mil e 1 empregado; 2027: R$ 110 mil e 2; 2028: R$ 140 mil |
+MCQ | Considerando as alterações da LC 238/2026 no regime do Microempreendedor Individual, assinale a afirmativa **correta**. |
+A | (D) Em 2027, o limite passa a ser de R$ 110.000,00 e o MEI pode ter até 2 empregados. |
+O | (A) Em 2026, o limite de receita bruta é de R$ 81.000,00 e o MEI pode ter até 2 empregados. |
+O | (B) Em 2027, o limite é de R$ 140.000,00 e o MEI pode ter apenas 1 empregado. |
+O | (C) A partir de 2028, o limite passa a ser de R$ 110.000,00. |
+O | (E) O empregado do MEI pode receber qualquer salário, desde que registrado. |
+I | Você marcou A; gabarito D. Causa: chute. A LC 238/2026 amplia o MEI em duas etapas: até 31/12/2026, R$ 81.000,00 e 1 empregado; em 2027, R$ 110.000,00 e até 2 empregados; a partir de 1º/1/2028, R$ 140.000,00, ainda com 2. **(A)** acertou o limite de 2026, mas antecipou os 2 empregados, que só valem a partir de 2027. O empregado ganha exclusivamente 1 salário mínimo ou o piso da categoria. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1652` a `:1654` · LC 238/2026, arts. 2º e 10 (Planalto, conferida em 07/12/2026). [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] |
+
+T | 08/12 11:12 · CAPs foram absorvidas pelos IAPs décadas antes do INSS; Eloy Chaves = ferroviários |
+MCQ | Em 24 de janeiro de 2023, a Previdência Social brasileira comemorou 100 anos. Sobre sua origem e evolução, avalie. I. A "Lei Eloy Chaves" não foi o primeiro instrumento normativo a produzir algum tipo de amparo a trabalhadores nacionais. II. As Caixas de Aposentadorias e Pensões, na forma original, perduraram até a criação do INSS. III. O modelo original da "Lei Eloy Chaves" era voltado especialmente aos trabalhadores da indústria têxtil, sem outras categorias. Está correto apenas o que se afirma em |
+A | (A) I. |
+O | (B) II. |
+O | (C) I e II. |
+O | (D) I e III. |
+O | (E) II e III. |
+I | Você marcou C; gabarito A. Causa: não sabia. Só a I está certa. A II erra: as CAPs foram absorvidas pelos IAPs décadas antes do INSS (depois INPS/SINPAS), então não perduraram até ele. A III erra: o modelo de 1923 era dos ferroviários, não da indústria têxtil. Fonte: MATERIAS/P2 - Direito Previdenciário.md:291-295; FGV 2023 RFB Q20. [[P2 - Direito Previdenciário#Anterioridade nonagesimal, evolução histórica (Q20 RFB) e mapa de cobrança (FGV 2023 + 123 questões do PDF 1)]] |
+
+T | 08/12 11:12 · cobertura = riscos, atendimento = pessoas; seletividade = escolha, distributividade = entrega |
+MCQ | Avalie as afirmativas sobre os princípios da seguridade social. I. A uniformidade refere-se aos eventos cobertos, e a equivalência, ao valor dos benefícios e à qualidade dos serviços, sem exigir igualdade matemática absoluta entre populações urbanas e rurais. II. A universalidade da cobertura diz respeito às pessoas alcançadas, e a do atendimento, aos riscos sociais protegidos. III. A seletividade atua na entrega das prestações, priorizando quem mais necessita. Está correto apenas o que se afirma em |
+A | (D) I. |
+O | (A) II. |
+O | (B) III. |
+O | (C) I e II. |
+O | (E) II e III. |
+I | Você marcou E; gabarito D. Causa: não sabia. Só a I está certa. Na II os objetos estão invertidos: universalidade da cobertura = **riscos** protegidos; universalidade do atendimento = **pessoas** alcançadas. Na III também: seletividade é a **escolha** do legislador diante da escassez; priorizar quem mais necessita na entrega é distributividade. Fonte: MATERIAS/P2 - Direito Previdenciário.md:172-173, 177-181. [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (I a III): universalidade, uniformidade/equivalência e seletividade/distributividade (CF, art. 194, parágrafo único, I a III)]] |
+
+T | 08/12 11:12 · gestão quadripartite = trabalhadores, empregadores, aposentados e Governo |
+MCQ | A administração da seguridade social tem caráter democrático e descentralizado, mediante gestão quadripartite nos órgãos colegiados. Participam dessa gestão |
+A | (C) os trabalhadores, os empregadores, os aposentados e o Governo. |
+O | (A) a União, os Estados, o Distrito Federal e os Municípios. |
+O | (B) o Governo, os trabalhadores e os empregadores. |
+O | (D) os segurados, os dependentes, as empresas e o Governo. |
+O | (E) o Poder Executivo, o Legislativo, o Judiciário e a sociedade. |
+I | Você marcou E; gabarito C. Causa: não sabia. A gestão é quadripartite: quatro **segmentos sociais** nos órgãos colegiados, trabalhadores, empregadores, aposentados e Governo. Não são os Poderes nem os entes federativos. A letra E troca os segmentos pelos três Poderes mais a sociedade; a B é a gestão tripartite (falta o aposentado, incluído pela EC 20/1998). Fonte: MATERIAS/P2 - Direito Previdenciário.md:240-243. [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]] |
+
+T | 08/12 12:05 · benefício assistencial: só valor nominal garantido |
+MCQ | Joana recebe benefício da assistência social (BPC) e pergunta qual garantia constitucional protege o valor desse benefício. Segundo a jurisprudência do STF, é correto afirmar que |
+A | (B) o benefício tem apenas a garantia da irredutibilidade do valor nominal, prevista para a seguridade social. |
+O | (A) o benefício tem garantia de preservação do valor real, como na previdência, independentemente de lei. |
+O | (C) o benefício não tem nenhuma garantia constitucional de valor. |
+O | (D) o benefício tem reajuste automático pela inflação, sem necessidade de lei. |
+O | (E) o benefício tem irredutibilidade apenas do valor real, e não do nominal. |
+I | Você marcou E; gabarito B. Causa: não sabia. A seguridade social garante a irredutibilidade do valor nominal dos benefícios, e a assistência e a saúde só têm isso. O valor real (poder de compra) é garantia da previdência, e mesmo ali conforme critérios definidos em lei. Na E você inverteu: o piso é o nominal, o real é extra e só previdenciário. Fonte: MATERIAS/P2 - Direito Previdenciário.md:202-203, 208-212. [[P2 - Direito Previdenciário#Irredutibilidade do valor dos benefícios × preservação do valor real e deflação (CF, arts. 194, parágrafo único, IV, e 201, § 4º)]] |
