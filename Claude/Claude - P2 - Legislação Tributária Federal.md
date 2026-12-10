@@ -24,6 +24,21 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] — MATERIAS/P2 - Legislação Tributária Federal.md:779-784 · RIPI, art. 11
 
+> [!question]- 10/12/2026 · P2 - Legislação Tributária Federal · atacadista de joias e metais preciosos é equiparado (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Atacadista de ==joias, pérolas, pedras e metais preciosos== é equiparado a industrial ==sempre==, comprando de qualquer fornecedor. Não confundir com cosmético importado (precisa comprar de importador) nem com concessionária (20% de atacado no semestre).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Produto | Condição da equiparação |
+> > | --- | --- |
+> > | Joias e metais preciosos (VI) | qualquer atacadista |
+> > | Bebidas quentes a granel (VII) | recipiente acima de 1 L, destino a industrial, atacadista, cooperativa ou engarrafador |
+> > | Cosméticos importados (VIII) | compra de estabelecimento importador |
+> > | Automóveis (X) | inclusive fabricante que revende veículo de outro |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)]] — MATERIAS/P2 - Legislação Tributária Federal.md:687 · RIPI, art. 9º, VI
+
 ### 08/12
 
 > [!question]- 08/12/2026 · P2 - Legislação Tributária Federal · alteração cadastral vai ao DIAC em 60 dias; multa de 1% ao mês, mínimo R$ 50 (análise enxuta do lote R1 da /revisao S1)

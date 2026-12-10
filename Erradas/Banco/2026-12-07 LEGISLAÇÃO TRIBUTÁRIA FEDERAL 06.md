@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-08
+situacao: acertou depois
+volta_em: 2026-12-12
 erros_heading: 2
 ---
 # venda de R$ 30 mil no mês fica abaixo do limite de R$ 35 mil

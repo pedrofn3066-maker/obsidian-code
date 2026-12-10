@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "R2"
-situacao: ainda errando
-volta_em: 2026-12-06
+situacao: acertou depois
+volta_em: 2026-12-12
 erros_heading: 12
 ---
 # só a decadência pode ser convencional; a prescrição é sempre legal (3º erro no ponto)

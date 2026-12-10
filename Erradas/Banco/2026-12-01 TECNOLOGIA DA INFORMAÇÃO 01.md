@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "R1"
-situacao: acertou depois
-volta_em: 2026-12-04
+situacao: ainda errando
+volta_em: 2026-12-11
 erros_heading: 6
 ---
 # domínio abordagem de desenvolvimento e ciclo de vida

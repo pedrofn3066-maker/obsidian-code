@@ -18,6 +18,63 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 10/12
+
+> [!calendar]- 📅 10/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 10/12 10:47 · Legislação Aduaneira · Treino de prerrogativas da fiscalização pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — sinistro com documentos: unidade do domicílio da matriz
+> > Os arquivos da Importadora Ômega Ltda. foram furtados. Entre eles estavam as faturas comerciais e os contratos de câmbio de importações feitas três anos antes. Sobre a guarda desses documentos e a providência diante do sinistro, é correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">a empresa deve comunicar o furto por escrito, em 48 horas, à unidade de fiscalização aduaneira que jurisdiciona o domicílio da matriz, com a prova do registro da ocorrência.</mark>
+> > (B) a empresa deve comunicar o furto por escrito, em 24 horas, à unidade de fiscalização aduaneira que jurisdiciona o domicílio da matriz, com a prova do registro da ocorrência.
+> > (C) a comunicação pode ser feita por qualquer meio, inclusive verbal, em 48 horas, à unidade de fiscalização aduaneira.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a comunicação deve ser feita, em 48 horas, à unidade aduaneira com jurisdição sobre o local em que ocorreu o furto.</mark>
+> > (E) a obrigação de guardar os documentos pelo prazo decadencial alcança o importador, o exportador e o adquirente por conta e ordem, mas não o despachante aduaneiro nem o transportador.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Perdeu documentos por sinistro: ==comunicação por escrito, em 48 horas, à unidade que jurisdiciona o domicílio da matriz==, com a prova do registro da ocorrência. A D erra só o destino: não é a unidade do local do furto, é a da <span class="g-comp">matriz do sujeito passivo</span>, que é quem fiscaliza a empresa. O prazo (<span class="g-prazo">48 horas</span>) e a forma escrita você já tinha.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Troca o destino da comunicação (local do fato × domicílio da matriz), mantendo prazo e forma certos.
+> >
+> > > [!quote]- 📜 Texto literal — RA, art. 18, § 2º
+> > > Nas hipóteses de incêndio, furto, roubo, extravio ou qualquer outro sinistro que provoque a perda ou deterioração dos documentos a que se refere o caput, deverá ser feita comunicação, por escrito, no prazo de quarenta e oito horas do sinistro, à unidade de fiscalização aduaneira da Secretaria da Receita Federal do Brasil que jurisdicione o domicílio matriz do sujeito passivo, instruída com os documentos que comprovem o registro da ocorrência junto à autoridade competente para apurar o fato.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Aduaneira.md:464 e 477 · RA, art. 18, § 2º
+>
+> > [!question]- 10/12 12:12 · Legislação Aduaneira · Treino de REPEX pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — prazo do REPEX: 90 dias, uma prorrogação
+> > A Petro Sul Ltda., habilitada pela RFB e autorizada pela ANP, admitiu petróleo bruto no REPEX. Sobre esse regime, é correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">o prazo é de 90 dias, prorrogável uma única vez por igual período, contado do desembaraço aduaneiro de admissão.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o prazo é de até um ano, prorrogável a juízo da autoridade até cinco anos no total.</mark>
+> > (C) o abastecimento de embarcações estrangeiras em viagem internacional conta como exportação e extingue o regime.
+> > (D) o regime só se extingue com a exportação do próprio produto importado; produto nacional equivalente não serve.
+> > (E) o regime suspende apenas o Imposto de Importação, sem alcançar o PIS/PASEP-Importação e a COFINS-Importação.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O REPEX tem ==prazo próprio==: <span class="g-prazo">90 dias</span>, prorrogável <span class="g-cond">uma única vez por igual período</span>, contado do desembaraço de admissão. A B traz a regra geral dos regimes especiais (até 1 ano, prorrogável até 5), que você acertou na R5 e transportou para cá: o regime específico com prazo próprio afasta a regra geral.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Regime | Prazo |
+> > > | --- | --- |
+> > > | Regra geral (art. 307) | até 1 ano, prorrogável a juízo da autoridade até 5 anos no total |
+> > > | REPEX (art. 466) | 90 dias, prorrogável uma única vez por igual período |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação pela regra geral do art. 307 (1 + 5 anos), treinada minutos antes.
+> >
+> > > [!quote]- 📜 Texto literal — RA, art. 466
+> > > O prazo de vigência do regime será de noventa dias, prorrogável uma única vez, por igual período, tendo como termo inicial a data do desembaraço aduaneiro de admissão das mercadorias.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466
+
 ### 09/12
 
 > [!calendar]- 📅 09/12/2026 (2 dúvidas · clique para expandir)

@@ -19,7 +19,7 @@ causa: ""
 nivel: "intermediário"
 lote: "CD12"
 situacao: ainda errando
-volta_em: 2026-11-11
+volta_em: 2026-12-11
 erros_heading: 6
 ---
 # comparar com a linha de base é do domínio da medição

@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-10
+situacao: acertou depois
+volta_em: 2026-12-12
 erros_heading: 1
 ---
 # no desvio do produto destinado ao exterior, o fato gerador retroage à saída do estabelecimento

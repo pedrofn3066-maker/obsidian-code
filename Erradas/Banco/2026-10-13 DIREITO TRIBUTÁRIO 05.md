@@ -19,7 +19,7 @@ causa: ""
 nivel: ""
 lote: "2"
 situacao: ainda errando
-volta_em: 2026-10-14
+volta_em: 2026-12-11
 erros_heading: 7
 ---
 # art. 198, §4º × §5º: requisitar × compartilhar

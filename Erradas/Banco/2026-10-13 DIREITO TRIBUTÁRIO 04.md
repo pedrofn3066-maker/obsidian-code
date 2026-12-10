@@ -19,7 +19,7 @@ causa: ""
 nivel: ""
 lote: "3"
 situacao: ainda errando
-volta_em: 2026-10-14
+volta_em: 2026-12-11
 erros_heading: 7
 ---
 # art. 196, p.ú.: onde se lavram os termos de início

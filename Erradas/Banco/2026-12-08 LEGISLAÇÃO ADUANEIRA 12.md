@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-09
+situacao: acertou depois
+volta_em: 2026-12-12
 erros_heading: 1
 ---
 # regra: até 1 ano, prorrogável até 5 anos; 90 dias é do REPEX

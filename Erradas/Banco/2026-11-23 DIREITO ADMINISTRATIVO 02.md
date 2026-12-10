@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P4"
-situacao: ainda errando
-volta_em: 2026-11-25
+situacao: acertou depois
+volta_em: 2026-12-12
 erros_heading: 3
 ---
 # município pode vedar parentes de agentes políticos, não de todo servidor

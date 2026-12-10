@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "R3"
-situacao: acertou depois
-volta_em: 2026-12-04
+situacao: ainda errando
+volta_em: 2026-12-11
 erros_heading: 6
 ---
 # abordagem de desenvolvimento define abordagem, cadência e fases; medição trata de métricas

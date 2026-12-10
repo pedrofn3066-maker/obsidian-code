@@ -684,7 +684,7 @@ status: esqueleto
 
 | Inciso | Quem é equiparado | Condição | Págs |
 | --- | --- | --- | --- |
-| VI | atacadista de **pérolas, pedras e metais preciosos** e suas obras (posições 71.01 a 71.16 da TIPI) | <mark>qualquer atacadista</mark>, sem exigir que seja da mesma firma | 13 |
+| VI | atacadista de **pérolas, pedras e metais preciosos** e suas obras (posições 71.01 a 71.16 da TIPI) | <mark>qualquer atacadista</mark>, <mark style="background:rgba(255,0,0,0.25)">sem exigir que seja da mesma firma</mark> | 13 |
 | VII | **atacadistas e cooperativas de produtores** que dão saída a **bebidas quentes** nacionais (posições 22.04, 22.05, 22.06 e 22.08: vinhos, vermutes, fermentadas, aguardentes, uísques, rum, vodcas, licores) | bebida em recipiente **acima do limite do varejo**, destinada a (a) industrial que a use como insumo de bebida, (b) atacadista ou cooperativa, ou (c) engarrafador | 13–14 |
 | VIII | atacadista de **produtos de beleza importados** (perfumes, maquiagem, xampus, higiene bucal), comprados de importador | <mark>3 fatos geradores</mark>: desembaraço, saída do importador e saída do atacadista | 15 |
 | X | atacadista de **automóveis** | inclusive o **fabricante** que revende automóveis de outro fabricante, ainda que do exterior (§ 4º) | 15 |

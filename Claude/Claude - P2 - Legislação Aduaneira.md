@@ -8,6 +8,28 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/12
+
+> [!question]- 10/12/2026 · P2 - Legislação Aduaneira · sinistro com documentos: unidade do domicílio da matriz (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Sinistro com documentos aduaneiros: ==por escrito==, em ==48 horas==, à unidade da RFB que jurisdiciona o ==domicílio da matriz==, com o registro da ocorrência (B.O.). Não é a unidade do local do fato.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]] — MATERIAS/P2 - Legislação Aduaneira.md:464 e 477 · RA, art. 18, § 2º
+
+> [!question]- 10/12/2026 · P2 - Legislação Aduaneira · prazo do REPEX: 90 dias, uma prorrogação (análise enxuta do lote R7 da /revisao)
+> **Explicação do Tutor:**
+> REPEX (petróleo para reexportação): ==90 dias==, prorrogável ==uma única vez== por igual período, do desembaraço de admissão. A regra geral de 1 ano até 5 anos (art. 307) só vale onde o regime não tem prazo próprio.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Regime | Prazo |
+> > | --- | --- |
+> > | Regra geral (art. 307) | até 1 ano, prorrogável a juízo da autoridade até 5 anos no total |
+> > | REPEX (art. 466) | 90 dias, prorrogável uma única vez por igual período |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] — MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466
+
 ### 09/12
 
 > [!question]- 09/12/2026 · P2 - Legislação Aduaneira · zona de vigilância é zona secundária; porto seco fora da zona primária de porto e aeroporto (análise enxuta do lote R1 da /revisao S1)

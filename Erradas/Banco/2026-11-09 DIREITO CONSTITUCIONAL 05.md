@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "P12"
 situacao: ainda errando
-volta_em: 2026-11-10
+volta_em: 2026-12-11
 erros_heading: 1
 ---
 # veto só no prazo de 15 dias, nunca depois

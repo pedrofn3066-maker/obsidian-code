@@ -20,7 +20,7 @@ tags:
 
 ### 10/12
 
-> [!calendar]- 📅 10/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 10/12/2026 (3 dúvidas · clique para expandir)
 > > [!question]- 10/12 05:59 · Legislação Tributária Federal · Treino de IRPF doença grave pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — doença grave contraída depois da aposentadoria ou pensão também isenta
 > > Sobre a isenção do IRPF dos portadores de doença grave, assinale a afirmativa correta.
 > >
@@ -62,6 +62,35 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]]
 > > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:779-784 · RIPI, art. 11
+>
+> > [!question]- 10/12 10:47 · Legislação Tributária Federal · Treino de IPI: equiparados por produto pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — atacadista de joias e metais preciosos é equiparado
+> > A Joalheria Beta Ltda., estabelecimento comercial atacadista, compra de diversos fornecedores, nenhum deles ligado a ela, pedras preciosas e obras de ourivesaria do Capítulo 71 da TIPI e as revende a varejistas. Ela não industrializa nem importa. Nesse contexto hipotético, é correto afirmar que a Joalheria Beta
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">não é contribuinte do IPI, por ser comerciante que não industrializa nem importa os produtos.</mark>
+> > (B) só é equiparada a estabelecimento industrial se adquirir os produtos de estabelecimento industrial da mesma firma.
+> > (C) <mark style="background:#affad1">é equiparada a estabelecimento industrial, como qualquer atacadista desses produtos, independentemente de quem seja o fornecedor.</mark>
+> > (D) só é equiparada a estabelecimento industrial se as vendas por atacado excederem 20% do total no semestre civil.
+> > (E) só é equiparada a estabelecimento industrial se adquirir os produtos de estabelecimento importador.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Em alguns produtos a lei leva o IPI até o atacado, mesmo sem industrialização: é a ==equiparação por produto==. Joias, pérolas, pedras e metais preciosos (posições 71.01 a 71.16) entram para <span class="g-cond">qualquer atacadista</span>, sem exigir que compre de industrial da mesma firma. A A aplica a regra geral (comerciante não é contribuinte) e ignora a exceção do inciso VI.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Produto | Condição da equiparação |
+> > > | --- | --- |
+> > > | Joias e metais preciosos (VI) | qualquer atacadista |
+> > > | Bebidas quentes a granel (VII) | recipiente acima de 1 L, destino a industrial, atacadista, cooperativa ou engarrafador |
+> > > | Cosméticos importados (VIII) | compra de estabelecimento importador |
+> > > | Automóveis (X) | inclusive fabricante que revende veículo de outro |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: errou em 09/12 por definição e agora no caso. O comerciante puro de joia é contribuinte do IPI.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:687 · RIPI, art. 9º, VI
 
 ### 09/12
 

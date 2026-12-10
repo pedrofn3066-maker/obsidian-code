@@ -26,6 +26,13 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
 >   * **Assunto:** só optam o comerciante de bens de produção e a cooperativa de venda em comum (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** atacadista de joias e metais preciosos é equiparado (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** sinistro com documentos: unidade do domicílio da matriz (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** prazo do REPEX: 90 dias, uma prorrogação (lote R7 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
 
 > [!calendar]- 📅 09/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]

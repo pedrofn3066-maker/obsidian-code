@@ -1,17 +1,17 @@
 ---
 tipo: painel
-gerado: 10/12/2026 05:45
+gerado: 10/12/2026 10:21
 ---
 
 # Fila de revisão por tópico
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar a fila</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a></div>
 
-Gerado por `python3 PY/revisao-fila.py` em 10/12/2026 05:45. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
+Gerado por `python3 PY/revisao-fila.py` em 10/12/2026 10:21. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.
 
-**Hoje (10/12/2026):** 2 ilusão(ões) de saber · 17 tópico(s) para reler · 10 para refazer · 57 por esquecimento · 532 conceito(s) voltam hoje · 149 dominado(s) vencem.
+**Hoje (10/12/2026):** 2 ilusão(ões) de saber · 9 tópico(s) para reler · 11 para refazer · 56 por esquecimento · 522 conceito(s) voltam hoje · 149 dominado(s) vencem.
 
 ## 🎯 Ilusão de saber (errou com certeza) — vão primeiro
 
@@ -27,33 +27,26 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P1 - Direito Civil#- Prescrição e decadência;]] | errou em 05/12 (0%) · releia o heading antes de refazer questões | 9.6% | 3 |
 | [[P1 - Contabilidade Geral#Balanço patrimonial e DRE]] | errou em 08/12 (50%) · releia o heading antes de refazer questões | 5.6% | 2 |
 | [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]] | errou em 08/12 (0%) · releia o heading antes de refazer questões | 0.7% | — |
-| [[P2 - Legislação Tributária Federal#IPI: filial atacadista e valor tributável mínimo (RIPI, arts. 9º, III, e 195)]] | errou em 09/12 (0%) · releia o heading antes de refazer questões | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)]] | errou em 09/12 (0%) · releia o heading antes de refazer questões | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IPI: atacadista de empresa interligada (RIPI, art. 10)]] | errou em 09/12 (0%) · releia o heading antes de refazer questões | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IPI: industrial que revende bens de produção e bebidas frias (RIPI, art. 9º, § 6º e XVI a XVIII)]] | errou em 09/12 (0%) · releia o heading antes de refazer questões | 0.5% | — |
-| [[P2 - Legislação Tributária Federal#IPI: fatos geradores no CTN e no RIPI (CTN, art. 46; RIPI, arts. 35 e 39)]] | errou em 09/12 (0%) · releia o heading antes de refazer questões | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IPI: desvio de destinação e descumprimento de isenção ou suspensão (RIPI, art. 37)]] | errou em 09/12 (0%) · releia o heading antes de refazer questões | 0.5% | — |
-| [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] | errou em 09/12 (25%) · releia o heading antes de refazer questões | 0.5% | — |
-| [[P2 - Legislação Tributária Federal#IPI: atacadista, varejista e bens de produção (RIPI, arts. 14 e 610)]] | errou em 09/12 (50%) · releia o heading antes de refazer questões | 0.5% | — |
-| [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] | errou em 09/12 (50%) · releia o heading antes de refazer questões | 0.5% | — |
-| [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] | errou em 09/12 (50%) · releia o heading antes de refazer questões | 0.5% | — |
-| [[P2 - Legislação Tributária Federal#IPI: base de cálculo sem valor de operação e no recondicionamento (RIPI, arts. 192 e 194)]] | errou em 09/12 (50%) · releia o heading antes de refazer questões | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] | errou em 09/12 (67%) · releia o heading antes de refazer questões | 0.5% | — |
-| [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]] | errou em 09/12 (67%) · releia o heading antes de refazer questões | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] | errou em 09/12 (67%) · releia o heading antes de refazer questões | 0.5% | — |
 
 ## 2. Refazer questões (desatenção, correção já escrita ou bateria curta)
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
-| [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] | errou em 09/12 (50%) · correção já escrita em 09/12 — refaça questões do tópico | 8.5% | 4 |
 | [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]] | errou em 08/12 (0%) · correção já escrita em 08/12 — refaça questões do tópico | 0.7% | — |
 | [[P2 - Legislação Aduaneira#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]] | errou em 08/12 (0%) · correção já escrita em 08/12 — refaça questões do tópico | 0.7% | — |
 | [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] | errou em 08/12 (0%) · correção já escrita em 08/12 — refaça questões do tópico | 0.7% | — |
 | [[P1 - Direito Empresarial#Âmbito e competência]] | errou em 17/11 (50%) · correção já escrita em 17/11 — refaça questões do tópico | 1.4% | — |
+| [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] | errou em 10/12 (0%) · correção já escrita em 10/12 — refaça questões do tópico | 0.5% | — |
+| [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]] | errou em 10/12 (0%) · correção já escrita em 10/12 — refaça questões do tópico | 0.5% | — |
 | [[P1 - Direito Empresarial#Sociedades (Código Civil, arts. 981 a 1.122)]] | errou em 17/11 (67%) · correção já escrita em 07/12 — refaça questões do tópico | 1.4% | — |
 | [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]] | errou em 08/12 (50%) · correção já escrita em 08/12 — refaça questões do tópico | 0.7% | — |
-| [[P2 - Legislação Tributária Federal#IRPF]] | errou em 07/12 (33%) · correção já escrita em 07/12 — refaça questões do tópico | 0.5% | — |
+| [[P2 - Legislação Tributária Federal#IRPF]] | errou em 07/12 (33%) · correção já escrita em 10/12 — refaça questões do tópico | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IPI: características e a Reforma Tributária (ADCT, art. 126, III)]] | errou em 07/12 (50%) · correção já escrita em 07/12 — refaça questões do tópico | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] | errou em 07/12 (50%) · correção já escrita em 07/12 — refaça questões do tópico | 0.5% | — |
 
@@ -86,7 +79,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;]] | último contato 29/11 (11 dias) · intervalo de 7d para dom 0 | 2.2% | 0 |
 | [[P1 - Macro Economia#- Balanço de Pagamentos;]] | revisão agendada vencida desde 24/08 | 4.1% | 1 |
 | [[P1 - Contabilidade Geral#Ativo, passivo e patrimônio líquido]] | último contato 27/10 (44 dias) · intervalo de 15d para dom 3 | 3.6% | 3 |
-| _(+32 tópico(s); rode com `--max N`)_ | | | |
+| _(+31 tópico(s); rode com `--max N`)_ | | | |
 
 ## 4. Conceitos que voltam hoje (log da /aula)
 
@@ -249,7 +242,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - simétrica (uma chave), assimétrica (par de chaves) e híbrida (troca de chave + dados) e seus exemplos — ❌ 14/10 (IBAM, comparação) · ângulo sugerido: **definição**
 - assinatura digital não garante confidencialidade; algoritmo público e segredo na chave — ❌ 14/10 (IBAM, exceção) → ✅ 15/11 (FCC, definição) · ângulo sugerido: **caso prático**
 
-_(+294 heading(s); rode com `--max N`)_
+_(+286 heading(s); rode com `--max N`)_
 
 ## 5. Dominados que vencem hoje (manutenção, no máximo 1 item em cada 5)
 
@@ -288,13 +281,13 @@ _(+294 heading(s); rode com `--max N`)_
 - [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]] — 9 erros, o último em 03/11
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]] — 6 erros, o último em 03/12
 - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]] — 6 erros, o último em 03/12
-- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]] — 6 erros, o último em 18/11
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]] — 6 erros, o último em 18/11
+- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]] — 6 erros, o último em 18/11
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]] — 6 erros, o último em 10/11
 - [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]] — 6 erros, o último em 21/10
-- [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]] — 5 erros, o último em 01/12
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]] — 5 erros, o último em 01/12
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]] — 5 erros, o último em 01/12
+- [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]] — 5 erros, o último em 01/12
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q40]] — 5 erros, o último em 26/11
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q70]] — 5 erros, o último em 17/11
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q44]] — 5 erros, o último em 28/10

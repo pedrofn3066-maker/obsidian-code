@@ -474,7 +474,7 @@ status: esqueleto
 >
 > § 1º Os documentos de que trata o caput compreendem os documentos de instrução das declarações aduaneiras, a correspondência comercial, incluídos os documentos de negociação e cotação de preços, os instrumentos de contrato comercial, financeiro e cambial, de transporte e seguro das mercadorias, os registros contábeis e os correspondentes documentos fiscais, bem como outros que a Secretaria da Receita Federal do Brasil venha a exigir em ato normativo (Lei nº 10.833, de 2003, art. 70, § 1º).
 >
-> § 2º Nas hipóteses de incêndio, furto, roubo, extravio ou qualquer outro sinistro que provoque a perda ou deterioração dos documentos a que se refere o caput, deverá ser feita comunicação, por escrito, no prazo de quarenta e oito horas do sinistro, à unidade de fiscalização aduaneira da Secretaria da Receita Federal do Brasil que jurisdicione o domicílio matriz do sujeito passivo, instruída com os documentos que comprovem o registro da ocorrência junto à autoridade competente para apurar o fato (Lei nº 10.833, de 2003, art. 70, §§ 2º e 4º).
+> § 2º Nas hipóteses de incêndio, furto, roubo, extravio ou qualquer outro sinistro que provoque a perda ou deterioração dos documentos a que se refere o caput, deverá ser feita comunicação, por escrito, no prazo de quarenta e oito horas do sinistro, à unidade de fiscalização aduaneira da Secretaria da Receita Federal do Brasil <mark style="background:rgba(255,0,0,0.25)">que jurisdicione o domicílio matriz do sujeito passivo</mark>, instruída com os documentos que comprovem o registro da ocorrência junto à autoridade competente para apurar o fato (Lei nº 10.833, de 2003, art. 70, §§ 2º e 4º).
 >
 > § 3º No caso de encerramento das atividades da pessoa jurídica, a guarda dos documentos referidos no caput será atribuída à pessoa responsável pela guarda dos demais documentos fiscais, nos termos da legislação específica (Lei nº 10.833, de 2003, art. 70, § 5º).
 >
@@ -4745,7 +4745,7 @@ status: esqueleto
 >
 > Art. 465. A Secretaria da Receita Federal do Brasil especificará os produtos que poderão ser admitidos no regime.
 >
-> Art. 466. O prazo de vigência do regime será de noventa dias, prorrogável uma única vez, por igual período, tendo como termo inicial a data do desembaraço aduaneiro de admissão das mercadorias.
+> Art. 466. O prazo de vigência do regime será de noventa dias, <mark style="background:rgba(255,0,0,0.25)">prorrogável uma única vez, por igual período</mark>, tendo como termo inicial a data do desembaraço aduaneiro de admissão das mercadorias.
 >
 > Art. 467. Será permitido o abastecimento interno, com o produto importado admitido no REPEX, no prazo de vigência do regime, desde que cumprido o compromisso de exportação, mediante a exportação de produto nacional em substituição àquele importado.
 >
