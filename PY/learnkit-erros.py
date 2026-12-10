@@ -220,7 +220,7 @@ def titulo_materia(mat):
     for i, w in enumerate(mat.split()):
         if w in SIGLAS:
             out.append(w)
-        elif i and w in MINUSC:
+        elif i and w.upper() in MINUSC:
             out.append(w.lower())
         else:
             out.append(w.capitalize())

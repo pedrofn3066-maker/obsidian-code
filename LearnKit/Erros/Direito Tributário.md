@@ -1,6 +1,130 @@
 # Erros · Direito Tributário
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco` das matérias da prova-alvo. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+
+T | 20/09 15:52 · Responsabilidade tributária |
+MCQ | O CTN define responsável tributário como aquele que, sem revestir a condição de contribuinte, tenha sua obrigação decorrente de disposição expressa de lei. Analise as afirmações e assinale a alternativa correta.
+I. A responsabilidade tributária, de acordo com o momento em que surge o vínculo, poderá ser classificada como por substituição ou por transferência.
+II. O adquirente de boa-fé não pode ser responsabilizado pelo tributo que deixou de ser oportunamente recolhido pela empresa vendedora que realizou a operação mediante indevida emissão de nota fiscal.
+III. Na responsabilidade por transferência, a lei atribui a outros o dever de pagar o tributo, tendo em vista eventos futuros ao surgimento da obrigação tributária.
+IV. A responsabilidade por transferência abrange os modos de responsabilidade por sucessão, por solidariedade, por terceiros e por substituição. |
+A | (A) Somente a sentença IV é falsa. |
+O | (B) As sentenças II e IV são verdadeiras. |
+O | (C) A sentença I é verdadeira e a sentença III é falsa. |
+O | (D) Somente a sentença III é verdadeira. |
+O | (E) Somente a sentença I é falsa. |
+I | **A.** Só a IV é falsa: a transferência abrange sucessão, solidariedade e terceiros, mas não a substituição, que é categoria à parte. Erro típico: marcar a IV como verdadeira. **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:759` (só cobre o art. 128) · classificação substituição × transferência e item II (adquirente de boa-fé): sem fonte confirmada |
+
+T | 20/09 15:53 · Crédito tributário |
+MCQ | De acordo com a legislação tributária, o crédito tributário é constituído mediante lançamento, ressalvadas as hipóteses reconhecidas pela jurisprudência. Analise as afirmativas e assinale a alternativa correta.
+I. O crédito tributário decorre da obrigação principal, mas as circunstâncias que modificam o crédito tributário ou que excluem sua exigibilidade não afetam a obrigação tributária.
+II. O crédito tributário regularmente constituído somente se modifica ou extingue, ou tem sua exigibilidade suspensa ou excluída, nos casos previstos em lei, não podendo a autoridade administrativa dispensar sua efetivação fora das hipóteses legais, sob pena de responsabilidade funcional.
+III. A entrega de declaração pelo contribuinte, reconhecendo o débito fiscal, constitui o crédito tributário, dispensando qualquer outra providência por parte do fisco. |
+A | (B) Todos os itens estão corretos. |
+O | (A) Somente o item I está correto. |
+O | (C) Somente o item II está correto. |
+O | (D) Somente os itens I e II estão corretos. |
+O | (E) Todos os itens estão incorretos. |
+I | **B.** Os três estão corretos: art. 140 CTN (circunstâncias que modificam o crédito não afetam a obrigação), art. 141 (taxatividade) e Súmula 436 STJ (a declaração constitui o crédito). **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:863` e `MATERIAS/P2 - Direito Tributário.md:869` · art. 140: sem fonte confirmada |
+
+T | 20/09 15:54 · Dívida ativa e CDA |
+MCQ | Acerca da dívida ativa tributária e da Certidão de Dívida Ativa, assinale a alternativa correta. |
+A | (D) A Fazenda Pública pode substituir a Certidão de Dívida Ativa até a prolação da sentença de embargos para corrigir erro material ou formal, desde que não haja modificação do sujeito passivo da execução. |
+O | (A) A inscrição em dívida ativa constitui, por si só, o crédito tributário, razão pela qual somente após esse ato nasce a obrigação de pagamento pelo contribuinte. |
+O | (B) A Certidão de Dívida Ativa possui presunção absoluta de certeza e liquidez, não podendo o sujeito passivo discutir vícios formais ou materiais que tenham ocorrido na inscrição ou no lançamento que lhe deu origem. |
+O | (C) A Certidão de Dívida Ativa deve ser obrigatoriamente acompanhada de demonstrativo de cálculo do débito para que possa embasar validamente a execução fiscal. |
+O | (E) Em ações de execução fiscal, a petição inicial pode ser indeferida sob o argumento da falta de indicação do CPF ou CNPJ da parte executada. |
+I | **D** (Súmula 392 STJ): a CDA pode ser substituída até a sentença dos embargos, só para erro material ou formal, sem trocar o sujeito passivo. A: falsa (a inscrição não constitui o crédito) · B: presunção é relativa (art. 204 CTN) · C: demonstrativo dispensável (Súm. 559) · E: falta de CPF/CNPJ não indefere a inicial (Súm. 558). **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1971`, `:2001`, `:2138`, `:2140` |
+
+T | 20/09 20:45 · Moratória e isenção heterônomas |
+MCQ | É prerrogativa das pessoas jurídicas de direito público interno conceder isenções e moratória. À luz do CTN e da CF, a União: |
+A | (E) não pode conceder isenções de tributos da competência dos Estados, do DF ou dos Municípios, mesmo quando concedê-la aos tributos de competência federal, mas pode conceder moratória, em caráter geral, quanto a tributos de competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado. |
+O | (A) não pode conceder moratória de tributos da competência dos Estados, do DF ou dos Municípios, em caráter geral, mesmo quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado, nem pode conceder isenções quanto a tributos de competência dos Estados, do DF ou dos Municípios. |
+O | (B) pode conceder moratória, em caráter individual, mediante despacho de autoridade federal, inclusive quanto a tributos de competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado. |
+O | (C) não pode conceder moratória de tributos da competência dos Estados, do DF ou dos Municípios, em caráter geral, mesmo quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado, mas pode conceder isenções quanto a tributos de competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-las aos tributos de competência federal. |
+O | (D) pode conceder isenções de tributos da competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-las aos tributos de competência federal, bem como pode conceder moratória, em caráter geral ou individual, quanto a tributos de competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado. |
+I | Você marcou B; gabarito E. **E.** Isenção heterônoma a União **não** pode dar (CF, art. 151, III). Moratória heterônoma ela **pode**, mas só **em caráter geral** e se conceder ao mesmo tempo aos tributos federais e às obrigações de direito privado (CTN, art. 152, I, "b"). A "B" erra ao trocar para caráter **individual**: o individual é por despacho da autoridade, com autorização em lei (art. 152, II), e a via da União sobre tributo alheio é a geral. **Pegadinha:** a banca alterna "geral/individual" e "isenção/moratória" nas alternativas; só a combinação *sem isenção + moratória geral* fecha. **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:961-966`, `:322` |
+
+T | 20/09 20:48 · Parcelamento |
+MCQ | No que se refere ao parcelamento do crédito tributário é correto afirmar que: |
+A | (D) o pedido de parcelamento do crédito tributário deve ser formulado pelo sujeito passivo da obrigação tributária ou fiscal, somente após a assinatura do Termo de Reconhecimento de Dívida |
+O | (A) pode ser parcelado de forma compulsória se não quitado até a data de seu vencimento |
+O | (B) não pode ser objeto de parcelamento o crédito tributário e fiscal que tenha sido denunciado espontaneamente pelo contribuinte |
+O | (C) o parcelamento de crédito tributário e fiscal, quando ajuizado, deverá ser isento do pagamento das custas e honorários advocatícios |
+I | Você marcou B; gabarito D. **D.** É a única que descreve o rito comum: o sujeito passivo **pede** o parcelamento e, para isso, **reconhece o débito** (termo de reconhecimento de dívida, que é confissão). A "A" está errada porque parcelamento não é compulsório: é benefício concedido "na forma e condição estabelecidas em lei específica" (CTN, art. 155-A, caput), a pedido do devedor. A "B" não tem base no CTN: a denúncia espontânea não impede parcelar o débito. A "C" (isenção de custas e honorários) não decorre do CTN. **Pegadinha:** a "D" é cobrança de prática administrativa, não de literalidade do CTN; a banca prefere a alternativa que ninguém consegue derrubar pela lei. **Fonte:** (sem fonte confirmada): o art. 155-A do CTN não está no cofre (só o parcelamento do Simples, `MATERIAS/P2 - Direito Tributário.md:2415-2432`) e o Planalto não abriu na checagem. A leitura do art. 155-A vem da anotação do Pedro e da memória do CTN. |
+
+T | 21/09 15:56 · Vedações: S/A e fretamento contínuo |
+MCQ | "Transportando Pessoas XPTO S/A" presta transporte coletivo municipal de trabalhadores, na modalidade fretamento contínuo. De acordo com a legislação, essa empresa: |
+A | (B) não poderá ser optante do Simples Nacional, em razão da sua forma de constituição. |
+O | (A) poderá ser optante do Simples Nacional, independentemente de se enquadrar como ME ou EPP. |
+O | (C) poderá usufruir dos benefícios tributários do Simples Nacional, ainda que não seja optante, em razão da natureza do serviço. |
+O | (D) poderá usufruir apenas dos benefícios não tributários do Simples Nacional, mesmo que seja optante. |
+O | (E) não poderá ser optante, porque não realiza transporte de estudantes de baixa renda. |
+I | Você marcou D; gabarito B. **B.** O que veda a empresa é a **forma de constituição: sociedade por ações** (art. 3º, §4º, X; na Res. CGSN 140, art. 15, XI). Sociedade por ações fica fora do tratamento diferenciado "para nenhum efeito legal". **A pegadinha é o transporte.** A vedação de transporte de passageiros do art. 17 é só de **intermunicipal e interestadual** (com exceções, como fretamento contínuo em área metropolitana para estudantes ou trabalhadores). O serviço aqui é **municipal**, então nem entra nessa vedação. E "não realiza transporte de estudantes de baixa renda" (E) é invenção: a exceção é para estudantes ou trabalhadores, e nem seria necessária. **Por que D erra:** o §4º diz "para nenhum efeito legal", então nem benefícios não tributários sobram. **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 3º §4º X · cofre `MATERIAS/P2 - Direito Tributário.md:1907` e `:1915` (vedações e transporte) |
+
+T | 21/09 15:56 · Cooperativa, ICMS-ST e DAS |
+MCQ | Cooperativa criada para industrializar produtos rurais insurgiu-se contra lançamento de ICMS por substituição tributária, alegando já ter pago o tributo no DAS do Simples Nacional. De acordo com a LC 123/2006, o argumento: |
+A | (C) não é válido, pois essa cooperativa não pode aderir ao Simples Nacional e não pode recolher ICMS por substituição tributária pelo documento de arrecadação única mensal. |
+O | (A) é válido caso o tributo tenha sido integralmente pago na forma do Simples Nacional. |
+O | (B) não é válido, pois nenhuma cooperativa poderá aderir ao Simples Nacional. |
+O | (D) não é válido, pois, embora possa recolher o ICMS-ST pelo documento único, não pode aderir ao Simples Nacional. |
+O | (E) não é válido, pois, embora possa se enquadrar como microempresa, não pode aderir ao Simples Nacional. |
+I | Você marcou E; gabarito C. **C.** Duas travas, e a alternativa tem que trazer as duas: 1. **Cooperativa (salvo de consumo) não pode ser ME/EPP nem optar** pelo Simples: art. 3º, §4º, VI. Ela é excluída "para nenhum efeito legal" do tratamento diferenciado. 2. **ICMS devido por substituição tributária fica fora do DAS**: art. 13, §1º, XIII, "a". Vale até para quem é optante; o DAS não quita o ICMS-ST. **Por que E erra:** diz que ela "poderia se enquadrar como microempresa". O §4º, VI a barra de ser ME/EPP, não só de optar. **Por que D erra:** afirma que o ICMS-ST pode ir no DAS, o que é falso. **Pegadinha:** a banca acerta o primeiro ponto e erra o segundo (ou o contrário). Confira sempre os dois. **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 3º §4º VI e art. 13 §1º XIII "a" · cofre `MATERIAS/P2 - Direito Tributário.md:1907` (vedações por forma jurídica) |
+
+T | 21/09 15:57 · Requisitos do MEI |
+MCQ | Para se enquadrar como MEI, o empresário deve atender requisitos cumulativos, sendo-lhe permitido: |
+A | (A) contratar no máximo um único empregado, remunerado com um salário mínimo ou o piso da categoria. |
+O | (B) ser constituído na forma de startup. |
+O | (C) ser optante pelo lucro presumido e seguir os requisitos da modalidade escolhida. |
+O | (D) auferir receita bruta acumulada nos anos-calendário anterior e em curso de até R$ 180 mil. |
+O | (E) possuir dois ou mais estabelecimentos. |
+I | Você marcou C; gabarito A. **A.** Art. 18-C: pode ser MEI quem tem **um único empregado** que receba **exclusivamente 1 salário mínimo ou o piso da categoria**. **Por que as outras erram:** - **B:** startup é vedada ao MEI (art. 18-A, §4º, V, incluído pela LC 167/2019). - **C:** o MEI é **optante pelo Simples Nacional**, não pelo lucro presumido (art. 18-A, §1º). - **D:** o limite é **R$ 81.000,00** no ano-calendário anterior (art. 18-A, §1º), não R$ 180 mil. - **E:** mais de um estabelecimento é vedado (art. 18-A, §4º, II). ⚠️ O PDF traz o texto antigo e o novo lado a lado (R$ 60 mil cortado, R$ 81 mil vigente). Na prova, use o valor do último texto. **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 18-A §1º e §4º, art. 18-C |
+
+T | 21/09 15:57 · Omissão de receita |
+MCQ | De acordo com a LC 123/2006, no que diz respeito à omissão de receita: |
+A | (D) aplicam-se às ME e EPP as presunções de omissão de receita existentes nas legislações dos impostos e contribuições incluídos no Simples Nacional. |
+O | (A) as administrações poderão utilizar notificação prévia para autorregularização, que constituirá início de procedimento fiscal. |
+O | (B) se utilizarem a notificação prévia, fica prejudicada a possibilidade de ação fiscal individual. |
+O | (C) é permitida a assistência mútua e a permuta de informações entre as Fazendas, para planejamento ou execução de procedimentos fiscais, mediante convênio específico. |
+O | (E) aplicam-se às ME e EPP, exclusivamente, as presunções de omissão de receita da legislação do Imposto de Renda. |
+I | Você marcou C; gabarito D. **D.** É a literalidade do **art. 34, caput**: valem as presunções de omissão de receita **da legislação de cada tributo incluído no Simples** (não só a do IR). **O que derruba as outras (art. 34):** - **A:** a notificação prévia **não** constituirá início de procedimento fiscal (§3º). - **B:** a notificação vale "**sem prejuízo de ação fiscal individual**" (§3º). - **C:** a assistência mútua e a permuta de informações são permitidas (§1º) **sem exigir convênio específico**. O erro está no "mediante convênio". - **E:** "exclusivamente" do IR é falso; vale a legislação de todos os tributos do Simples. **Pegadinha:** a banca adiciona um requisito que a lei não tem ("convênio específico") ou inverte um efeito ("constituirá", "prejudicada"). **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 34, caput, §1º e §3º |
+
+T | 21/09 15:58 · Regras gerais do Estatuto (MEI e cooperativa) |
+MCQ | De acordo com a LC 123/2006, é correto afirmar que: |
+A | (A) o empresário individual que exerça atividade de comercialização e processamento de produtos extrativistas, observadas as condições da lei, poderá optar pela sistemática de recolhimento do Simples Nacional. |
+O | (B) o MEI constituído na forma de startup poderá optar pelo Simples, em valores fixos mensais, independentemente da receita bruta do mês. |
+O | (C) o desenquadramento do empresário individual como microempresa implicará alteração ou restrição em relação a contratos anteriormente firmados. |
+O | (D) o MEI é política pública para legalização de pequenos e médios empresários, com formalização de caráter eminentemente econômico e fiscal. |
+O | (E) poderão se beneficiar do tratamento diferenciado as PJ constituídas como cooperativa, salvo as de consumo. |
+I | Você marcou E; gabarito A. **A.** Art. 18-A, §4º-A: quem exerce **comercialização e processamento de produtos extrativistas** pode optar pelo MEI, observadas as demais condições. **Por que as outras erram:** - **B:** MEI **startup** é vedado (art. 18-A, §4º, V). - **C:** o desenquadramento **não implica** alteração, denúncia ou restrição em contratos anteriores (art. 3º, §3º). - **D:** o art. 18-E diz que o MEI visa à formalização de **pequenos empreendimentos** e à inclusão social e previdenciária, e a formalização **não tem caráter eminentemente econômico ou fiscal** (§1º). - **E:** cooperativa, **salvo as de consumo**, é justamente a que **não pode** se beneficiar do tratamento diferenciado (art. 3º, §4º, VI). Você inverteu a regra: a exceção (consumo) é a única que pode. **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 18-A §4º-A, art. 3º §3º e §4º VI, art. 18-E |
+
+T | 21/09 15:59 · Sociedade de propósito específico (SPE) |
+MCQ | Nos termos que autoriza a LC 123/2006, a sociedade de propósito específico: |
+A | (A) não terá direito a créditos relativos a impostos e contribuições abrangidos pelo Simples Nacional na aquisição de bens destinados à exportação. |
+O | (B) poderá ser integrada por pessoas jurídicas, desde que ao menos uma delas seja optante pelo Simples Nacional. |
+O | (C) apurará o IRPJ com base no lucro presumido. |
+O | (D) deverá apurar Cofins e PIS/PASEP de modo cumulativo. |
+O | (E) poderá exercer atividade vedada às ME e EPP, ainda que optantes. |
+I | Você marcou C; gabarito A. **A.** Art. 56, §3º: a aquisição de bens destinados à exportação pela SPE **não gera direito a créditos** de impostos e contribuições do Simples. **Por que as outras erram (art. 56):** - **B:** **não podem integrar** a SPE PJ **não optantes** (§1º). Todas têm de ser optantes, não basta uma. - **C:** a SPE apura IRPJ pelo **lucro real**, com escrituração de Diário e Razão (§2º, IV). - **D:** Cofins e PIS/PASEP **não cumulativos** (§2º, V). - **E:** a SPE **não pode** exercer atividade vedada às ME/EPP optantes (§5º). **Macete SPE:** sociedade **limitada**, sócios **optantes**, lucro **real**, PIS/Cofins **não cumulativo**, exporta **só** bens dos sócios e **sem crédito**. **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 56 §1º a §5º |
+
+T | 21/09 20:43 · Taxa de licença e ciclos do poder de polícia |
+MCQ | #1120324 IBAM - 2016 - Auditor Fiscal Tributário Municipal (Pref Araraquara)
+A taxa de licença para funcionamento de um estabelecimento urbano tem como hipótese de incidência: |
+A | (B) o exercício do Poder de Polícia, na sua fase de consentimento de polícia. |
+O | (A) a prestação do serviço público de licenciamento de atividades urbanas. |
+O | (C) a prestação do serviço público de ordenamento do solo urbano. |
+O | (D) o exercício do Poder de Polícia, na sua fase de fiscalização de polícia. |
+I | Você marcou A; gabarito B. Gabarito B. A licença de funcionamento é taxa de **poder de polícia**, e o ato que a gera é o **consentimento** (alvará/licença). A errou por tratar como serviço público; D troca a fase pela fiscalização, que é o fato gerador de outra taxa (a de fiscalização do estabelecimento). O fato gerador da taxa é o exercício **regular** do poder de polícia ou a utilização, efetiva ou potencial, de serviço público específico e divisível (CTN, arts. 77 e 78). Pegadinha: alternativa que chama licença ou alvará de "serviço público". **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:204-212` (arts. 77 e 78 do CTN). Os quatro ciclos do poder de polícia não têm trecho no cofre, vêm do comentário do professor. |
+
+T | 21/09 20:45 · COSIP e progressividade |
+MCQ | #2360047 IBAM - 2023 - Procurador Autárquico (IBASS)
+O Prefeito do Município de Saquarema consulta você sobre a possibilidade de fixação de alíquotas progressivas para a contribuição para o custeio da iluminação pública entre os consumidores de energia elétrica. O objetivo seria fazer incidir uma alíquota maior sobre a conta daqueles que consomem mais.
+De forma a emitir um parecer correto, sua breve resposta deve ser: |
+A | (A) é possível, por não afrontar o princípio da capacidade contributiva; aliás nem é imposto, nem taxa, é sim sui generis |
+O | (B) é possível, por não afrontar o princípio da capacidade contributiva, pois se trata de um imposto |
+O | (C) não é possível, por afrontar o princípio da capacidade contributiva, pois se trata de taxa revestida de contribuição |
+O | (D) não é possível, por afrontar o princípio da capacidade contributiva, pois não se pode presumir riqueza de consumo maior |
+I | Você marcou D; gabarito A. Gabarito A. Segundo o STF (RE 573.675), a COSIP (CF, art. 149-A) é tributo **sui generis**, nem imposto nem taxa. Alíquota progressiva pelo consumo de energia é possível: ela só faz o rateio do custo do serviço e não fere a capacidade contributiva. B e C erram a natureza jurídica; D erra a conclusão. Reforço: a **SV 41** proíbe remunerar iluminação pública por **taxa**. O art. 149-A, após a EC 132, também cobre sistemas de monitoramento para segurança e preservação de logradouros públicos, e a cobrança pode vir na fatura de energia. Pegadinha: alternativa que chama a COSIP de taxa ou de imposto. **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:190` e `:252` (COSIP) · cofre `MATERIAS/P2 - Reforma Tributária.md:240` (art. 149-A) · cofre `wiki/concepts/Sumulas Vinculantes - Direito Tributario.md:42` (SV 41). O RE 573.675 vem do comentário do professor, sem trecho no cofre (conferir em stf.jus.br). |
 
 ^learnkit-353730154
 T | 27/09 · Contribuição confederativa × contribuição sindical |
@@ -11,6 +135,14 @@ O | (C) tem natureza jurídica tributária de contribuição social sindical. |
 O | (D) é compulsória. |
 O | (E) é cobrada de todos os trabalhadores, incluídos os não filiados. |
 I | Você marcou C; gabarito B. A **contribuição confederativa** (art. 8º, IV, CF) é fixada pela **assembleia-geral**, não por lei, e só é cobrada dos **filiados** (Súmula Vinculante 40, STF) — por não ser compulsória nem legal, não tem natureza tributária. É diferente da **contribuição sindical** (antigo imposto sindical, arts. 578 e ss. da CLT), que era compulsória até a reforma trabalhista de 2017 e hoje depende de autorização expressa e prévia do trabalhador. **(C)** confunde as duas: quem tem natureza tributária histórica é a contribuição *sindical*, não a *confederativa* perguntada no enunciado. **(A)/(D)/(E)** erram porque a confederativa não depende de lei, não é compulsória e só atinge filiados. Fonte: comentário do TEC, com CF art. 8º, IV, e Súmula Vinculante 40/STF.. [[P2 - Direito Tributário#Disposições Finais e Transitórias (arts. 209 a 218 do CTN)]] |
+
+T | 27/09 · Repercussão econômica (imposto direto × indireto) |
+MCQ | Quando a carga tributária é transferida pelo contribuinte de direito a terceiros, que passam a ser contribuintes de fato, enquanto a responsabilidade de efetuar o pagamento do tributo permanece com o primeiro, ocorre o que a doutrina denomina: |
+A | (B) repercussão |
+O | (A) difusão |
+O | (C) transmissão |
+O | (D) dispersão |
+I | Você marcou A; gabarito B. Na classificação quanto à translação do ônus financeiro: **imposto direto** = quem a lei manda pagar (contribuinte de direito) é quem sofre o encargo; **imposto indireto** = o encargo é transferido a outra pessoa (contribuinte de fato) pelo fenômeno da repercussão econômica (Sabbag). **(A)** e **(D)** — "difusão" e "dispersão" não têm definição na doutrina tributária. **(C)** "transmissão" é termo do Direito Civil (transmissão de obrigações), não da classificação direto/indireto. Fonte: comentário do TEC, citando Sabbag, Eduardo. Manual de Direito Tributário, 9. ed., Saraiva, 2017.. |
 
 ^learnkit-922770297
 T | 08/10 · Responsabilidade dos sucessores: espólio, meeiro, arrematante e fusão (arts. 129 a 132) |

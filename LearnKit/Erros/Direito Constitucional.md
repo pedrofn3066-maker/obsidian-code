@@ -1,6 +1,6 @@
 # Erros · Direito Constitucional
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco` das matérias da prova-alvo. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-930092051
 T | 23/10 · Mutação constitucional |
@@ -11,6 +11,15 @@ O | (B) há nova constituição vigente. |
 O | (D) o que antes era legal, passou a ser ilegal. |
 O | (E) houve alteração formal da Constituição, por qualquer meio de revisão. |
 I | Você marcou E; gabarito C. Mutação constitucional é mudança informal do significado da norma, sem alterar o texto (novo costume constitucional ou via interpretativa). É a interpretação evolutiva (Novelino). **(A)** emenda é o processo **formal** (art. 60) e muda a letra. **(B)** nova Constituição é obra do poder constituinte originário. **(D)** legal × ilegal não define mutação. **(E)** é o inverso: alteração formal é reforma (emenda/revisão), não mutação. Fonte: comentário do TEC (Novelino, Gilmar Mendes, Lenza) · cofre `MATERIAS/P1 - Direito Constitucional.md:434`. [[P1 - Direito Constitucional#- Poder Constituinte;]] |
+
+T | 23/10 · Acesso à justiça: três ondas renovatórias (Cappelletti e Garth) |
+MCQ | Considerando o aspecto plurissignificativo da expressão “acesso à justiça” e o estudo realizado pelo Projeto Florentino de Acesso à Justiça, publicado em 1979, com especial atenção às ondas renovatórias relatadas por Cappelletti e Garth, a preocupação com a facilitação e simplificação dos procedimentos dispostos aos jurisdicionados e também com a criação de vias alternativas de Justiça identificam |
+A | (E) a terceira onda, já que o simples acesso à Justiça não é suficiente à garantia dos direitos e, ainda, não se deve promover toda solução de conflito por meio do Poder Judiciário. |
+O | (A) a primeira onda, garantindo o acesso à justiça ou outro modelo de efetivação de direitos, inclusive, pelas pessoas economicamente hipossuficientes. |
+O | (B) a segunda onda, que propõe abordagem diferenciada, eficiente e alternativa do ponto de vista da efetivação do direito. |
+O | (C) as segunda e terceira ondas, haja vista a identificação de objeto e finalidade, buscando-se abordagem diferenciada e acessível à resolução da situação concreta de determinado indivíduo. |
+O | (D) as primeira e segunda ondas, haja vista a identificação de objeto e finalidade, buscando-se o acesso sem necessidade de enfrentar-se pagamento de custas judiciais, com a criação de juizados de pequenas causas. |
+I | Você marcou D; gabarito E. Simplificar procedimentos e criar **vias alternativas** (mediação, conciliação, autocomposição) é a terceira onda: o simples acesso ao Judiciário não basta e nem todo conflito deve passar por ele. **(A)** descreve a primeira onda corretamente, mas não é o que o enunciado pede. **(B)** e **(C)** puxam a segunda onda (ações coletivas). **(D)** junta primeira e segunda e põe os juizados de pequenas causas como se fossem delas; segundo o comentário, os juizados especiais (art. 98, I, CF) são exemplo típico da terceira onda. A isenção de custas é só em **1º grau** (Lei 9.099/1995, art. 54). Fonte: comentário do TEC (Cappelletti e Garth, *Acesso à justiça*, 1988; CF art. 98, I; Lei 9.099/1995, art. 54). |
 
 ^learnkit-126376046
 T | 23/10 · Direitos coletivos dos trabalhadores: unicidade sindical (art. 8º) |

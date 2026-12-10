@@ -8,7 +8,7 @@ python3 PY/aula-registrar.py - <<'JSON'
 JSON
 ```
 
-O script grava o log (`Questoes/Aula/AAAA-MM-DD.md`), a entrada de cada erro em `Erradas/ERRO <MATÉRIA>.md` no layout do `/tirar-duvida`, a análise enxuta em `Claude/Claude - <Nota>.md` com a linha no Controle de Estudos Diários, o grifo vermelho na nota, roda `erros-dias.py`, `aula-diario.py`, `erros-banco.py`, `learnkit-erros.py --rfb --gravar` (baralhos de erros do LearnKit em `LearnKit/Erros/`) e as conferências, e imprime o relato. **Não escreva essas notas à mão nem leia os layouts de outras skills**: o layout está no script. `--dry` mostra sem gravar; `--modelo` imprime um JSON completo de exemplo.
+O script grava o log (`Questoes/Aula/AAAA-MM-DD.md`), a entrada de cada erro em `Erradas/ERRO <MATÉRIA>.md` no layout do `/tirar-duvida`, a análise enxuta em `Claude/Claude - <Nota>.md` com a linha no Controle de Estudos Diários, o grifo vermelho na nota, roda `erros-dias.py`, `aula-diario.py`, `erros-banco.py`, `learnkit-erros.py --gravar` (baralhos de erros do LearnKit em `LearnKit/Erros/`, todas as matérias) e as conferências, e imprime o relato. **Não escreva essas notas à mão nem leia os layouts de outras skills**: o layout está no script. `--dry` mostra sem gravar; `--modelo` imprime um JSON completo de exemplo.
 
 Se sair `ERRO: …`, nada foi gravado: corrija o JSON e rode de novo. Lote repetido é pulado (o script reconhece lote + heading + conceito). `ATENÇÃO` no relato pede conferência à mão do arquivo citado.
 

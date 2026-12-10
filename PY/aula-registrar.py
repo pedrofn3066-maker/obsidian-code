@@ -18,7 +18,7 @@ O que faz, nesta ordem (nada é gravado se o JSON tiver erro):
   4. Cada `grifos` do erro: vermelho no trecho exato da linha indicada da nota (só envolve texto que já existe).
   5. `aula-diario.py` (itens contam como questões feitas).
   6. `erros-banco.py` (regera `Erradas/Banco/`; só regrava as notas que mudaram).
-  7. `learnkit-erros.py --rfb --gravar` (regera os baralhos de erros do LearnKit em `LearnKit/Erros/`).
+  7. `learnkit-erros.py --gravar` (regera os baralhos de erros do LearnKit em `LearnKit/Erros/`, todas as matérias).
   8. Imprime o relato curto.
 
 Campos do JSON (ver --modelo):
@@ -343,7 +343,7 @@ def grifar(g, dry):
     return f"grifo NÃO feito: não achei '{trecho}' perto da linha {n} de {p.name}"
 
 
-LEARNKIT = [str(PY / "learnkit-erros.py"), "--rfb", "--gravar"]
+LEARNKIT = [str(PY / "learnkit-erros.py"), "--gravar"]
 
 
 def rodar(args):

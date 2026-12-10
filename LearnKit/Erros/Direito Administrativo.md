@@ -1,6 +1,37 @@
 # Erros · Direito Administrativo
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco` das matérias da prova-alvo. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+
+T | 21/09 19:14 · Aplicação da lei (art. 3º) |
+MCQ | #2163505 FCC - 2022 - Auditor da Receita Estadual (SEFAZ AP)
+A LGPD aplica-se a qualquer operação de tratamento de dados realizada por pessoa natural ou por pessoa jurídica de direito público ou privado, desde que |
+A | (C) a atividade de tratamento tenha por objetivo a oferta ou o fornecimento de bens ou serviços. |
+O | (A) os dados sejam utilizados apenas para fins particulares, jornalísticos ou artísticos. |
+O | (B) os dados pessoais, objeto do tratamento, tenham sido coletados fora do território nacional. |
+O | (D) a operação de tratamento seja realizada fora do território nacional. |
+O | (E) os dados pessoais tenham sido coletados de forma online, em meios digitais. |
+I | Você marcou E; gabarito C. O art. 3º lista condições **alternativas** (basta uma): (I) operação realizada **no território nacional**; (II) atividade voltada à **oferta de bens ou serviços** (ou tratamento de dados de pessoas no Brasil); (III) dados **coletados no Brasil** (titular aqui no momento da coleta, § 1º). A LGPD vale **independentemente do meio**, então "online/digital" (E) não é requisito. A e B são hipóteses de **não aplicação** (art. 4: fins particulares não econômicos, jornalísticos, artísticos; dados de fora sem uso compartilhado com agentes brasileiros). D inverte o inciso I (a operação tem de ser **no** território). Nota: a expressão "independentemente do meio" do caput não está transcrita no cofre; vem do texto da lei (conferir no planalto). **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:203-227` (arts. 3º e 4º) |
+
+T | 21/09 19:16 · Transferência de dados pelo Poder Público a entidade privada |
+MCQ | #4144827 CEBRASPE (CESPE) - 2026 - Assistente em Arrecadação (Pref Porto Velho)
+A secretaria de saúde do município X firmou convênio administrativo com uma rede de laboratórios privados de diagnóstico para descentralizar a realização de exames laboratoriais vinculados a uma campanha de medicina preventiva. Para a operacionalização do serviço, o órgão público realizou a transferência de dados pessoais e históricos médicos dos pacientes para a base de dados da empresa parceira, tendo limitado o tratamento estritamente ao cumprimento daquela atividade pública específica, e comunicou formalmente a assinatura do instrumento à ANPD.
+Nessa situação, de acordo com a LGPD, a conduta do poder público consistente em transferir os dados pessoais para a entidade privada é |
+A | (C) válida, visto que a transferência está respaldada em convênio administrativo e visa à execução descentralizada de atividade pública, tendo sido observada a comunicação formal à ANPD. |
+O | (A) inválida, pois depende, obrigatoriamente, de prévia autorização judicial específica ou de consentimento por escrito e individualizado de cada paciente. |
+O | (B) inválida, pois o ordenamento proíbe o envio de prontuários a laboratórios particulares se o município mantiver os dados em formato estruturado interoperável. |
+O | (D) inválida, pois o poder público é proibido de transferir dados a pessoas jurídicas de direito privado, devendo o tratamento ser exclusivo de servidores e órgãos públicos. |
+O | (E) válida, desde que a comunicação à ANPD tenha sido acompanhada do pagamento da taxa de expediente regulamentar. |
+I | Você marcou E; gabarito C. Art. 26, § 1º: é **vedado** ao Poder Público transferir a entidades privadas dados de bases a que tenha acesso, **exceto** (entre outras) na **execução descentralizada de atividade pública** que exija a transferência, só para aquele fim específico (I), e quando houver previsão legal ou **contrato/convênio** (IV). O § 2º manda **comunicar à ANPD** os contratos e convênios. Não existe taxa (E), nem exigência de autorização judicial/consentimento em todo caso (A: o art. 27 dispensa consentimento nas exceções do art. 26, § 1º), nem proibição absoluta (D). **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:365-393` (arts. 26 e 27) |
+
+T | 21/09 19:18 · Responsabilidade por dano |
+MCQ | #3863311 FCC - 2026 - Fiscal de Tributos Estaduais (MT)
+De acordo com a LGPD, em caso de dano patrimonial, moral, individual ou coletivo, em violação à legislação de proteção de dados pessoais, ressalvadas as exceções legais, há responsabilidade |
+A | (D) solidária do controlador que estiver diretamente envolvido no tratamento do qual decorreram danos ao titular dos dados. |
+O | (A) subsidiária do controlador quando o dano for decorrente de culpa exclusiva do titular dos dados ou de terceiro. |
+O | (B) subsidiária do controlador, ainda que não tenha realizado o tratamento de dados que lhe é atribuído, ressalvado o direito de regresso. |
+O | (C) solidária do operador pelos danos causados pelo tratamento quando não tiver seguido as instruções lícitas ou ilícitas do controlador. |
+O | (E) exclusiva do operador pelos danos causados pelo tratamento quando descumprir as obrigações da legislação de proteção de dados. |
+I | Você marcou C; gabarito D. Art. 42, § 1º, II: os **controladores diretamente envolvidos** no tratamento que causou o dano respondem **solidariamente** (D). Por que as outras caem: C troca "instruções **lícitas**" por "lícitas ou ilícitas" (o operador só é solidário se descumprir a lei **ou não seguir instruções lícitas**, § 1º, I); A e B falam em responsabilidade "subsidiária", que a lei não usa, e culpa exclusiva de terceiro ou não ter feito o tratamento são **excludentes** (art. 43, III e I), não hipóteses de responsabilidade; E é "exclusiva", mas o regime é **solidário**. **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:435-438` (arts. 42 e 43) e lupa logo abaixo |
 
 ^learnkit-482820239
 T | 08/10 · Princípios: impessoalidade e art. 37, § 1º (comando "incorreta") |

@@ -1,6 +1,24 @@
 # Erros · Tecnologia da Informação
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco` das matérias da prova-alvo. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+
+T | 06/11 · Firewall bridge = transparente: move quadros (camada 2) sem endereço IP |
+MCQ | O firewall do tipo bridge, também conhecido como |
+A | (B) firewall transparente, é capaz de inspecionar, filtrar e mover quadros de rede entre interfaces. |
+O | (A) NAT firewall, é capaz de inspecionar, filtrar e mover pacotes de rede entre interfaces. |
+O | (C) IP firewall, é capaz de inspecionar, filtrar e mover pacotes de rede entre interfaces. |
+O | (D) firewall de transporte, é capaz de inspecionar, filtrar e mover pacotes de rede entre interfaces. |
+O | (E) firewall de aplicação, é capaz de inspecionar, filtrar e mover dados da aplicação. |
+I | Você marcou D; gabarito B. O firewall do tipo bridge é o **firewall transparente**: fica entre interfaces como uma ponte, sem IP próprio, e inspeciona, filtra e move quadros de rede (enlace). **(A)**, **(C)** e **(D)** falam de **pacotes** (camada 3) e dão nomes de outros tipos. **(E)** é o firewall de aplicação. Fonte: comentário do TEC. |
+
+T | 06/11 · UTM protege a rede inteira; WAF só aplicações web; DMZ isola interna e externa |
+MCQ | Em uma reunião relativa a segurança da informação, uma Analista do Tribunal Regional do Trabalho foi solicitada a apresentar as diferenças entre os sistemas de proteção UTM WAF, e explicar como esses só relacionam com uma DMZ. A Analista afirmou, corretamente, que o UTM |
+A | (D) é voltado para a proteção de toda a rede, incluindo funções de firewall, antivírus e IDS/IPS, enquanto o WAF se concentra exclusivamente em proteger aplicativos web. A DMZ atua como uma camada adicional de isolamento entre a rede interna e a externa. |
+O | (A) oferece proteção exclusiva para o tráfego de entrada, enquanto o WAF se concentra no tráfego de saída. A DMZ age como um proxy reverso para inspecionar todo o trafego antes que este alcance a rede interna. |
+O | (B) e o WAF agem de forma conjunta e centralizada, oferecendo recursos como antivírus, filtragem de conteúdo, filtragem de e-mail, antispam etc., enquanto a DMZ fornece segregação entre redes internas e externas. |
+O | (C) é projetado para proteger apenas a camada de aplicação das ameaças da web, enquanto o WAF abrange todas as ameaças de rede. Havendo esses sistemas de segurança implantados, a DMZ ficaria como uma proteção redundante. |
+O | (E) e o WAF oferecem mecanismos de proteção à rede interna contra ameaças internas, enquanto a DMZ lida principalmente com a filtragem de tráfego externo não autorizado, devendo ser utilizados em conjunto. |
+I | Você marcou A; gabarito D. O UTM reúne firewall, antivírus e IDS/IPS para a **rede toda**; o **WAF** protege exclusivamente aplicações web (camada 7). A **DMZ** é camada extra de isolamento entre rede interna e externa. **(A)** inventa entrada × saída e põe a DMZ como proxy reverso. **(B)** junta UTM e WAF numa coisa só. **(C)** inverte os papéis. **(E)** "ameaças internas" não é o foco de nenhum dos dois. Fonte: (sem fonte confirmada no cofre; gabarito do TEC, sem comentário publicado). |
 
 ^learnkit-174663361
 T | 10/11 13:13 · áreas de foco não são os domínios: nuvem, privacidade e DevOps, em número ilimitado |
