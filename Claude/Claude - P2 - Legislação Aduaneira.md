@@ -8,6 +8,37 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 09/12
+
+> [!question]- 09/12/2026 · P2 - Legislação Aduaneira · zona de vigilância é zona secundária; porto seco fora da zona primária de porto e aeroporto (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Zona de vigilância = ==zona secundária== com controle reforçado (orla ou fronteira, ato do Ministro da Fazenda, Município inteiro). Porto seco = recinto de uso público ==fora da zona primária de porto e aeroporto==; pode ficar em ponto de fronteira. Loja franca = zona primária.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Lugar | Zona |
+> > | --- | --- |
+> > | zona de vigilância (orla ou faixa de fronteira) | secundária |
+> > | porto seco | secundária (ou ponto de fronteira), nunca na zona primária de porto/aeroporto |
+> > | loja franca | recinto alfandegado na zona primária |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Zonas de vigilância aduaneira (RA, art. 4º)]] — `MATERIAS/P2 - Legislação Aduaneira.md:270` e `:371` · RA, arts. 4º e 11, § 1º
+
+> [!question]- 09/12/2026 · P2 - Legislação Aduaneira · área aquática só no porto; aeroporto e fronteira só terrestre (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Porto = ==terrestre ou aquática==; aeroporto e fronteira = ==só terrestre==. Zona secundária = o resto, **com águas territoriais e espaço aéreo**. ZPE: zona primária ==só para controle==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Local | Zona primária |
+> > | --- | --- |
+> > | porto alfandegado | terrestre ou aquática, contínua ou descontínua |
+> > | aeroporto alfandegado | terrestre |
+> > | ponto de fronteira | terrestre |
+> > | ZPE | zona primária só para controle; integra a secundária |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]] — `MATERIAS/P2 - Legislação Aduaneira.md` (Território aduaneiro, art. 3º, I e II, §1º) · RA, art. 3º
+
 ### 08/12
 
 > [!question]- 08/12/2026 · P2 - Legislação Aduaneira · ZPE é zona primária para controle; aeroporto só área terrestre (análise enxuta do lote P1 da /slot S2)

@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
 volta_em: 2026-12-09
-erros_heading: 2
+erros_heading: 3
 ---
 # é zona secundária e abrange o Município inteiro
 

@@ -30,6 +30,44 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/12
+
+> [!calendar]- 📅 09/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 09/12 18:16 · Auditoria · Treino de auditoria interna × independente pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — independente não busca achar todas as fraudes
+> > Analise as afirmativas:
+> > I. A auditoria interna integra a estrutura de governança e controle da entidade e pode avaliar a eficácia da gestão de riscos e dos controles internos.
+> > II. A auditoria independente tem como finalidade exclusiva identificar todas as fraudes praticadas pela administração.
+> > III. A auditoria independente busca obter segurança razoável para fundamentar sua conclusão sobre as demonstrações contábeis.
+> > Está **correto** o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) II, apenas.
+> > (C) II e III, apenas.
+> > (D) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A auditoria independente ==não existe para achar todas as fraudes==: o objetivo geral do auditor é obter **segurança razoável** de que as demonstrações, como um todo, estão livres de distorção relevante, <span class="g-cond">independentemente de causada por fraude ou erro</span>, e emitir relatório. A responsabilidade primária por prevenir e detectar fraude é da **administração** e da governança. A II erra duas vezes: "finalidade <span class="g-cond">exclusiva</span>" e "<span class="g-num">todas</span> as fraudes". **(E)** aceitou a II; a I (governança, riscos e controles) e a III estavam certas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Afirmativa | Julgamento | Por quê |
+> > > | --- | --- | --- |
+> > > | I | certa | interna avalia gestão de riscos, controles e governança |
+> > > | II | errada | não é finalidade exclusiva nem alcança todas as fraudes |
+> > > | III | certa | segurança razoável sobre as demonstrações |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Exclusiva" e "todas" transformam o objetivo da auditoria em garantia absoluta contra fraude.
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 200 (R1), item 11
+> > > (i) obter segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante, independentemente de causada por fraude ou erro; (ii) emitir e apresentar relatório com base nas evidências.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:65` (NBC TA 200, item 11) · `:70` (IBAM Guarulhos Q155) · `:269` (NBC TI 01, 12.1.1.3)
+
 ### 03/12
 
 > [!calendar]- 📅 03/12/2026 (1 dúvida · clique para expandir)

@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "avançado"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-09
+situacao: acertou depois
+volta_em: 2026-12-11
 erros_heading: 2
 ---
 # bases diferenciadas só em receita/lucro; contrapartida exige fonte de custeio total

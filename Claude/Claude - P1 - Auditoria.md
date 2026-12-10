@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 09/12
+
+> [!question]- 09/12/2026 · P1 - Auditoria · independente não busca achar todas as fraudes (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> A auditoria independente dá ==segurança razoável== sobre as demonstrações **como um todo**, por fraude ou erro; não é caça a ==todas as fraudes==. Palavras absolutas ("exclusiva", "todas", "certeza") derrubam a afirmativa. Quem previne e detecta fraude em primeiro lugar é a administração.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Afirmativa | Julgamento | Por quê |
+> > | --- | --- | --- |
+> > | I | certa | interna avalia gestão de riscos, controles e governança |
+> > | II | errada | não é finalidade exclusiva nem alcança todas as fraudes |
+> > | III | certa | segurança razoável sobre as demonstrações |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] — `MATERIAS/P1 - Auditoria.md:65` (NBC TA 200, item 11) · `:70` (IBAM Guarulhos Q155) · `:269` (NBC TI 01, 12.1.1.3)
+
 ### 03/12
 
 > [!question]- 03/12/2026 · P1 - Auditoria · saldo credor de caixa e reconstituição (análise enxuta do lote P4 da /slot S5)

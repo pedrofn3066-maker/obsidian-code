@@ -18,6 +18,70 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/12
+
+> [!calendar]- 📅 09/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 09/12 10:39 · Legislação Aduaneira · Treino de território aduaneiro pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — zona de vigilância é zona secundária; porto seco fora da zona primária de porto e aeroporto
+> > Uma auditora-fiscal da RFB analisa três afirmativas sobre o território aduaneiro.
+> > I. A zona de vigilância aduaneira, demarcada na orla marítima ou na faixa de fronteira, integra a zona secundária.
+> > II. O porto seco, recinto alfandegado de uso público, pode ser instalado na zona primária de aeroporto alfandegado, desde que atenda aos requisitos de alfandegamento.
+> > III. Em zona primária, podem ainda ser alfandegados recintos destinados à instalação de lojas francas.
+> > Está **correto** o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">II e III, apenas.</mark>
+> > (D) III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A zona de vigilância é um ==controle mais cerrado dentro da zona secundária==, demarcado por ato do Ministro da Fazenda <span class="g-cond">na orla marítima ou na faixa de fronteira</span>: a I está certa. O porto seco existe para desafogar porto e aeroporto, por isso ==não pode ficar na zona primária de portos e aeroportos alfandegados== (pode ficar em ponto de fronteira): a II está errada. **(C)** inverteu as duas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Lugar | Zona |
+> > > | --- | --- |
+> > > | zona de vigilância (orla ou faixa de fronteira) | secundária |
+> > > | porto seco | secundária (ou ponto de fronteira), nunca na zona primária de porto/aeroporto |
+> > > | loja franca | recinto alfandegado na zona primária |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A orla marítima não faz da zona de vigilância uma zona primária. Reincidente: 3º erro em recintos/zonas desde 08/12.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Zonas de vigilância aduaneira (RA, art. 4º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:270` e `:371` · RA, arts. 4º e 11, § 1º
+>
+> > [!question]- 09/12 10:57 · Legislação Aduaneira · Treino de zona primária e secundária pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — área aquática só no porto; aeroporto e fronteira só terrestre
+> > Sobre o território aduaneiro, assinale a afirmativa **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Nos aeroportos alfandegados, a zona primária abrange área terrestre ou aquática, contínua ou descontínua.</mark>
+> > (B) As zonas de processamento de exportação integram a zona primária.
+> > (C) <mark style="background:#affad1">A zona secundária compreende o restante do território aduaneiro, incluídas as águas territoriais e o espaço aéreo.</mark>
+> > (D) A zona primária é demarcada por ato do Ministro da Fazenda, na orla marítima ou na faixa de fronteira.
+> > (E) O território aduaneiro compreende apenas as áreas alfandegadas, por onde entram e saem mercadorias.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A zona primária muda de forma conforme o lugar: no **porto** é área <span class="g-cond">terrestre ou aquática, contínua ou descontínua</span>; no **aeroporto** e no ponto de fronteira, ==só terrestre==. **(A)** levou o desenho do porto para o aeroporto. (B) erra porque a ZPE é zona primária só **para efeito de controle** e integra a secundária; (D) descreve a zona de vigilância; (E) esquece que o território aduaneiro é todo o território nacional.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Local | Zona primária |
+> > > | --- | --- |
+> > > | porto alfandegado | terrestre ou aquática, contínua ou descontínua |
+> > > | aeroporto alfandegado | terrestre |
+> > > | ponto de fronteira | terrestre |
+> > > | ZPE | zona primária só para controle; integra a secundária |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (P2 de 08/12): "aquática" só existe no porto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md` (Território aduaneiro, art. 3º, I e II, §1º) · RA, art. 3º
+
 ### 08/12
 
 > [!calendar]- 📅 08/12/2026 (15 dúvidas · clique para expandir)

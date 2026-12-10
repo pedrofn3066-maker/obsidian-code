@@ -18,8 +18,8 @@ conf: ""
 causa: "exceção"
 nivel: "iniciante"
 lote: "9"
-situacao: ainda errando
-volta_em: 2026-12-09
+situacao: acertou depois
+volta_em: 2026-12-11
 erros_heading: 2
 ---
 # lança no Razão só o que o banco fez

@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "intermediário"
 lote: "2"
 situacao: ainda errando
-volta_em: 2026-12-09
+volta_em: 2026-12-10
 erros_heading: 3
 ---
 # zona primária ou secundária; lojas francas só na primária; controle não é do beneficiário

@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 09/12
+
+> [!question]- 09/12/2026 · P1 - Língua Portuguesa · a preposição do verbo da adjetiva sobe para antes do relativo (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Ache o verbo **depois** do relativo, pergunte a regência e ==ponha a preposição antes do relativo==: *a que aspiro*, *de que preciso*, *a cujo parecer aludiu*. *Cujo* nunca leva artigo depois.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Verbo | Rege | Forma certa |
+> > | --- | --- | --- |
+> > | aspirar (pretender) | a | o cargo a que aspira |
+> > | obedecer | a | as normas a que obedecemos |
+> > | precisar | de | o documento de que precisamos |
+> > | aludir | a | o parecer a cujo... / a que aludiu |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]] — `MATERIAS/P1 - Língua Portuguesa.md:551` e `:555` · LDI Pronomes, p. 21–22
+
 ### 08/12
 
 > [!question]- 08/12/2026 · P1 - Língua Portuguesa · o fato vem antes e a causa depois: consequência, não ampliação (análise enxuta do lote P4 da /slot S5)

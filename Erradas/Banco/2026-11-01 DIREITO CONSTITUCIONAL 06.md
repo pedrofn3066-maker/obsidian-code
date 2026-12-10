@@ -19,7 +19,7 @@ causa: "ilusão de saber"
 nivel: ""
 lote: "T5"
 situacao: acertou depois
-volta_em: 2026-12-12
+volta_em: 2026-12-11
 erros_heading: 5
 ---
 # o Município suplementa a legislação federal e a estadual pelo art. 30, II, não pelo art. 24

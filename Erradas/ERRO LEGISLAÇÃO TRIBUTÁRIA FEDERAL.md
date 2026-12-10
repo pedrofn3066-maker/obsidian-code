@@ -18,6 +18,387 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/12
+
+> [!calendar]- 📅 09/12/2026 (16 dúvidas · clique para expandir)
+> > [!question]- 09/12 11:23 · Legislação Tributária Federal · Treino de IPI: atacadista × varejista pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — vendas por atacado acima de 20% do total no semestre civil fazem do varejista um atacadista
+> > A Loja Delta vende diretamente a consumidores. No primeiro semestre civil, as vendas por atacado somaram 25% do total das vendas. Para fins de IPI, Delta é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">varejista, porque o limite das vendas por atacado esporádicas é de 30% do total.</mark>
+> > (B) varejista, porque o percentual é apurado no ano-calendário, e não no semestre.
+> > (C) <mark style="background:#affad1">atacadista, porque as vendas por atacado no semestre civil ultrapassaram 20% do total.</mark>
+> > (D) varejista, porque vende principalmente a consumidor, qualquer que seja o volume por atacado.
+> > (E) atacadista, porque qualquer venda por atacado, ainda que esporádica, afasta a condição de varejista.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Varejista pode vender por atacado de forma ==esporádica==: até <span class="g-num">20%</span> do total de vendas no <span class="g-prazo">mesmo semestre civil</span>. Delta vendeu 25%, então passou a atacadista. **(A)** trocou o limite por 30%.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar 20% por outro percentual ou o semestre civil pelo ano-calendário.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 14, II
+> > > estabelecimento comercial varejista, o que efetuar vendas diretas a consumidor, ainda que realize vendas por atacado esporadicamente, considerando-se esporádicas as vendas por atacado quando, no mesmo semestre civil, o seu valor não exceder a vinte por cento do total das vendas realizadas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: atacadista, varejista e bens de produção (RIPI, arts. 14 e 610)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:561` · RIPI, art. 14, II
+>
+> > [!question]- 09/12 11:23 · Legislação Tributária Federal · Treino de IRPF: pensão de portador de doença grave pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — pensão é isenta nas doenças graves do rol, exceto moléstia profissional, mesmo se a doença vier depois (reincidente)
+> > Marta recebe pensão e é portadora de doença grave. Sobre a isenção do imposto de renda dessa pensão, é **correto** afirmar que
+> >
+> > (A) <mark style="background:#affad1">alcança as doenças graves listadas para a aposentadoria, exceto a moléstia profissional, ainda que a doença tenha surgido depois da concessão da pensão.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">alcança todas as doenças graves listadas para a aposentadoria, inclusive a moléstia profissional.</mark>
+> > (C) só alcança a doença preexistente à concessão da pensão.
+> > (D) exige que o laudo demonstre sintomas atuais ou recidiva da doença para manter a isenção.
+> > (E) estende-se aos rendimentos de trabalho que Marta receba como empregada.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A pensão segue o rol da aposentadoria ==com uma exceção: a moléstia profissional== (faz sentido: moléstia *profissional* é do trabalhador, não do pensionista). E vale <span class="g-cond">mesmo que a doença tenha sido contraída após a concessão da pensão</span>. **(B)** apagou a exceção. Reincidente de 07/12.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Na aposentadoria a moléstia profissional entra; na pensão, não.
+> >
+> > > [!quote]- 📜 Texto literal — RIR/2018, art. 35, II, c
+> > > os valores recebidos a título de pensão, quando o beneficiário desse rendimento for portador de doença relacionada na alínea “b”, exceto aquela decorrente de moléstia profissional, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída após a concessão da pensão
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1820` · RIR/2018, art. 35, II, c
+>
+> > [!question]- 09/12 11:23 · Legislação Tributária Federal · Treino de IPI: fatos geradores CTN × RIPI pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — o CTN prevê 3 fatos geradores; o RIPI adota só 2 (sem a arrematação)
+> > Sobre os fatos geradores do IPI, é **correto** afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o RIPI adota os três fatos geradores previstos no CTN, inclusive a arrematação.</mark>
+> > (B) a saída do estabelecimento só é fato gerador quando há transferência de propriedade do produto.
+> > (C) não se considera ocorrido o desembaraço quando o produto importado se extravia sob regime suspensivo.
+> > (D) o IPI deixa de ser devido quando a saída se dá a título de comodato ou doação.
+> > (E) <mark style="background:#affad1">a arrematação de produto apreendido, embora prevista no CTN, não é fato gerador do IPI, porque a lei instituidora não exerceu toda a competência.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > CTN: desembaraço, saída e ==arrematação==. RIPI: só <span class="g-num">dois</span>, desembaraço e saída. A arrematação ficou de fora por ==não exercício da competência==. **(A)** é justamente o que o RIPI não fez.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tratar o rol do CTN (normas gerais) como o que a lei ordinária efetivamente instituiu.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: fatos geradores no CTN e no RIPI (CTN, art. 46; RIPI, arts. 35 e 39)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:823` · CTN, art. 46; RIPI, art. 35
+>
+> > [!question]- 09/12 11:23 · Legislação Tributária Federal · Treino de IPI: filial que recebe direto da repartição pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — filial varejista que recebe o importado direto da repartição é equiparada por lei, sem opção
+> > A Importadora Alfa importa notebooks. Os produtos são entregues pela repartição aduaneira que os liberou diretamente a Beta, filial da mesma firma que opera exclusivamente no varejo. Quanto ao IPI, Beta
+> >
+> > (A) não é equiparada a industrial, por operar exclusivamente no varejo.
+> > (B) não é equiparada, porque só o estabelecimento importador responde pela saída.
+> > (C) é equiparada apenas se vender mais de 20% por atacado no semestre civil.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">é equiparada apenas se optar pela equiparação por alteração cadastral.</mark>
+> > (E) <mark style="background:#affad1">é equiparada a industrial, ainda que varejista.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Filial da mesma firma que recebe o importado ==diretamente da repartição que o liberou== é equiparada <span class="g-cond">ainda que varejista</span>, por força de lei. A **opção** (D) é outra coisa: é do comerciante de **bens de produção** e das cooperativas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Equiparação por lei (obrigatória) × equiparação por opção (comerciante de bens de produção).
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 9º, II
+> > > os estabelecimentos, ainda que varejistas, que receberem, para comercialização, diretamente da repartição que os liberou, produtos importados por outro estabelecimento da mesma firma;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:598` · RIPI, art. 9º, II
+>
+> > [!question]- 09/12 11:23 · Legislação Tributária Federal · Treino de IPI: desvio de destinação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — no desvio do produto destinado ao exterior, o fato gerador retroage à saída do estabelecimento
+> > Um produto da Indústria Gama saiu do estabelecimento com destino ao exterior, mas acabou vendido no País meses depois. O IPI é devido, e o fato gerador se considera ocorrido na data
+> >
+> > (A) <mark style="background:#affad1">da saída do produto do estabelecimento industrial.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">da venda no mercado interno.</mark>
+> > (C) em que a fiscalização constatou o desvio.
+> > (D) da emissão da nota fiscal da venda interna.
+> > (E) do vencimento do prazo para a exportação.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No desvio (vendido, exposto à venda ou consumido no País) ou no descumprimento de isenção/suspensão, o fato gerador ==volta para a saída== do estabelecimento industrial ou equiparado, não para a data do desvio. **(B)** é a data do desvio.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A data é a da saída, não a do desvio nem a da constatação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: desvio de destinação e descumprimento de isenção ou suspensão (RIPI, art. 37)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:940` · RIPI, art. 37
+>
+> > [!question]- 09/12 11:23 · Legislação Tributária Federal · Treino de IPI: exportação sem saída a prazo pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — pagamento a prazo: efeitos desde a contratação, sob condição resolutória, aperfeiçoados com o recebimento integral
+> > Na exportação sem saída do produto do território nacional, com pagamento a prazo, os efeitos fiscais e cambiais
+> >
+> > (A) só nascem com o recebimento integral do preço.
+> > (B) nascem no embarque, sob condição suspensiva.
+> > (C) nascem na entrega do produto ao comprador, de forma definitiva.
+> > (D) <mark style="background:#affad1">nascem na contratação, sob condição resolutória, e se aperfeiçoam com o recebimento integral.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">nascem na contratação, sob condição suspensiva, e se aperfeiçoam com a entrega.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Os efeitos ==já nascem na contratação== e caem se o pagamento não vier: é condição <span class="g-cond">resolutória</span> (desfaz o que já valia), não suspensiva (que impediria de valer). Aperfeiçoam-se com o ==recebimento integral==, não com a entrega. **(E)** troca as duas coisas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Resolutória × suspensiva; recebimento integral × entrega.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 19, § 2º
+> > > Nas operações de exportação de que trata o caput, com pagamento a prazo, os efeitos fiscais e cambiais, caso reconhecidos pela legislação vigente, serão produzidos no momento da contratação, sob condição resolutória, aperfeiçoando-se pelo recebimento integral em moeda nacional ou estrangeira de livre conversibilidade
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:208` · RIPI, art. 19, § 2º
+>
+> > [!question]- 09/12 12:33 · Legislação Tributária Federal · Treino de IPI: base de cálculo na locação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — saída em locação ou gratuita, sem preço: base = preço corrente no mercado atacadista da praça do remetente
+> > A Indústria Kappa fabrica máquinas e cede uma delas em locação a um cliente, sem preço de venda. A base de cálculo do IPI nessa saída é
+> >
+> > (A) o valor do aluguel cobrado no contrato.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o custo de produção da máquina, acrescido de margem de lucro fixada pela RFB.</mark>
+> > (C) <mark style="background:#affad1">o preço corrente do produto ou similar no mercado atacadista da praça do remetente.</mark>
+> > (D) o preço corrente no mercado varejista da praça do destinatário.
+> > (E) inexistente, pois a saída em locação não é fato gerador do IPI.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Sem preço (locação, arrendamento, saída gratuita), a base é o ==preço corrente no mercado atacadista== da <span class="g-comp">praça do remetente</span>. **(B)** inventou custo mais margem fixada pela RFB, regra que não existe aqui. A 1ª saída em locação é fato gerador; só as seguintes não são (art. 38).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar atacadista por varejista, remetente por destinatário, ou dizer que a locação nunca é fato gerador.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 192
+> > > Considera-se valor tributável o preço corrente do produto ou seu similar, no mercado atacadista da praça do remetente, [...] quando a saída se der a título de locação ou arrendamento mercantil ou decorrer de operação a título gratuito [...].
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: base de cálculo sem valor de operação e no recondicionamento (RIPI, arts. 192 e 194)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1091` · RIPI, art. 192
+>
+> > [!question]- 09/12 12:33 · Legislação Tributária Federal · Treino de IPI: conta e ordem e equiparação do varejista pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — recursos do adquirente presumem conta e ordem, e o inciso IX equipara atacadista e varejista
+> > A Comercial Lambda, varejista, adquire produtos estrangeiros importados pela Trading Mu, que fez a importação com recursos da própria Lambda. Para o IPI, é correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">presume-se importação por conta e ordem, e Lambda é equiparada a industrial.</mark>
+> > (B) é importação por encomenda, e Lambda não é equiparada, por ser varejista.
+> > (C) é importação por encomenda, porque Mu realizou a operação no exterior.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">presume-se conta e ordem, mas só o atacadista se equipara a industrial.</mark>
+> > (E) Lambda não é contribuinte, pois só a importadora responde pelo IPI.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Recursos do adquirente → ==presume-se conta e ordem== (§ 2º, I). E o inciso IX equipara <span class="g-comp">o atacadista ou o varejista</span> que adquire o importado por encomenda ou por conta e ordem. **(D)** acertou a presunção e tirou o varejista.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Excluir o varejista da equiparação do inciso IX, ou trocar conta e ordem (recursos do adquirente) por encomenda (recursos da importadora).
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 9º, § 2º
+> > > Presume-se por conta e ordem de terceiro, ressalvado o disposto no § 3º, a operação de comércio exterior realizada nas condições previstas no inciso IX: I - mediante utilização de recursos daquele; ou II - em desacordo com os requisitos e condições estabelecidos [...].
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:599` · RIPI, art. 9º, IX e § 2º
+>
+> > [!question]- 09/12 12:33 · Legislação Tributária Federal · Treino de IPI: valor tributável mínimo pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — remessa a filial exclusivamente varejista: piso de 90% do preço de venda ao consumidor e do preço corrente no atacado do remetente
+> > A Indústria Rho remete produtos, a preço simbólico, à sua filial que opera exclusivamente no varejo. A base de cálculo do IPI nessa remessa
+> >
+> > (A) é o preço simbólico declarado, por se tratar de transferência entre estabelecimentos da mesma empresa.
+> > (B) não existe, porque a transferência entre filiais não é fato gerador.
+> > (C) não pode ser inferior a 70% do preço de venda aos consumidores.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">é o preço corrente no mercado varejista da praça da filial.</mark>
+> > (E) <mark style="background:#affad1">não pode ser inferior a 90% do preço de venda aos consumidores, nem ao preço corrente no mercado atacadista da praça do remetente.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > É o ==valor tributável mínimo==, que impede a transferência simbólica para a filial varejista, que não recolheria IPI: a base não pode ser inferior a <span class="g-num">90%</span> do preço de venda aos consumidores, nem ao preço corrente no <span class="g-comp">mercado atacadista da praça do remetente</span>. **(D)** trocou por mercado varejista da praça da filial.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar 90% por 70%, ou atacadista do remetente por varejista do destinatário.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 195, II
+> > > a noventa por cento do preço de venda aos consumidores, não inferior ao previsto no inciso I, quando o produto for remetido a outro estabelecimento da mesma empresa, desde que o destinatário opere exclusivamente na venda a varejo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: filial atacadista e valor tributável mínimo (RIPI, arts. 9º, III, e 195)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:665` · RIPI, art. 195, I e II
+>
+> > [!question]- 09/12 12:33 · Legislação Tributária Federal · Treino de IPI: 2ª saída em locação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — da 2ª saída em diante na locação ou arrendamento não há fato gerador, salvo nova industrialização
+> > A Empresa Sigma fabrica copiadoras e as aluga. Uma máquina devolvida por um cliente é alugada a outro, sem nova industrialização. Nessa nova saída para locação,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">há novo IPI, porque cada saída do estabelecimento industrial é fato gerador.</mark>
+> > (B) <mark style="background:#affad1">não há fato gerador do IPI.</mark>
+> > (C) há IPI só sobre a diferença entre os aluguéis.
+> > (D) há IPI, com base no preço corrente no mercado atacadista.
+> > (E) não há IPI, mas só se a máquina estiver no ativo há mais de cinco anos.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Só a 1ª saída em locação é fato gerador (com a base do art. 192). Da ==2ª saída em diante== não há fato gerador, <span class="g-cond">salvo se houver nova industrialização</span>. **(A)** generalizou "toda saída é fato gerador"; o art. 38 tira justamente esses casos do campo do IPI.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Exigir prazo de 5 anos no ativo (que é outra hipótese do art. 38) ou tributar toda nova saída.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 38, II, a
+> > > Não constituem fato gerador: [...] II - as saídas de produtos subsequentes à primeira: a) nos casos de locação ou arrendamento, salvo se o produto tiver sido submetido a nova industrialização.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:957` · RIPI, art. 38, II, a
+>
+> > [!question]- 09/12 12:33 · Legislação Tributária Federal · Treino de IRPF: FII pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — FII: rendimentos distribuídos isentos para a pessoa física; ganho na venda das cotas tributado
+> > Carla, pessoa física, tem cotas de FII negociadas exclusivamente em bolsa e atende aos requisitos legais de cotista. No ano, recebeu rendimentos do fundo e vendeu parte das cotas com lucro. Sobre o imposto de renda, é correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">os rendimentos distribuídos são isentos, mas o ganho na venda das cotas é tributado.</mark>
+> > (B) os rendimentos e o ganho na venda são isentos.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">os rendimentos são tributados, e o ganho na venda é isento até R$ 20.000,00 no mês.</mark>
+> > (D) os rendimentos e o ganho na venda são isentos, se o fundo tiver ao menos 50 cotistas.
+> > (E) só os rendimentos acima de R$ 35.000,00 no mês são tributados.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No FII é o contrário do que **(C)** diz: os ==rendimentos distribuídos== são isentos para a pessoa física (Lei 11.033/2004, art. 3º, III), e o <span class="g-cond">ganho na alienação das cotas continua tributado</span>. Os R$ 20 mil mensais valem para ações à vista em bolsa e ouro, não para cotas de FII.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar a isenção dos rendimentos para o ganho na venda, ou aplicar às cotas de FII o teto de R$ 20 mil das ações.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 11.033/2004, art. 3º, III
+> > > na fonte e na declaração de ajuste anual das pessoas físicas, os rendimentos distribuídos pelos Fundos de Investimento Imobiliário e pelos Fundos de Investimento nas Cadeias Produtivas Agroindustriais (Fiagro) cujas cotas sejam admitidas à negociação exclusivamente em bolsas de valores ou no mercado de balcão organizado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1944` · Lei 11.033/2004, art. 3º, III
+>
+> > [!question]- 09/12 16:54 · Legislação Tributária Federal · Treino de IPI: atacadistas equiparados por produto pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — qualquer atacadista de pérolas, pedras e metais preciosos é equiparado, sem exigir vínculo com o remetente
+> > Entre os atacadistas abaixo, é equiparado a estabelecimento industrial, para o IPI, independentemente de adquirir os produtos de estabelecimento da mesma firma, o atacadista de
+> >
+> > (A) produtos de beleza nacionais adquiridos diretamente do fabricante.
+> > (B) <mark style="background:#affad1">pérolas, pedras e metais preciosos e suas obras.</mark>
+> > (C) vinhos em garrafas de 750 ml destinados a supermercados.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">bens de produção adquiridos de industrial não interligado.</mark>
+> > (E) automóveis, desde que não seja também fabricante de veículos.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O art. 9º, VI equipara ==qualquer atacadista== de pérolas, pedras e metais preciosos (posições 71.01 a 71.16), <span class="g-cond">sem exigir que seja da mesma firma</span>. **(D)** descreve o comerciante de bens de produção, que só se equipara **por opção** (art. 11). Nas iscas: beleza só se equipara se for **importada** (VIII), vinho só em recipiente **acima de 1 litro** (VII), e o atacadista de automóveis é equiparado **inclusive** o fabricante (X).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o rol da equiparação obrigatória por produto pela equiparação por opção, ou tirar as condições de cada inciso (importado, recipiente acima de 1 litro, inclusive o fabricante).
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 9º, VI (pela nota; literal do inciso não está no cofre)
+> > > Equiparam-se a estabelecimento industrial os estabelecimentos atacadistas dos produtos das posições 71.01 a 71.16 da TIPI (pérolas, pedras e metais preciosos e suas obras).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:686` · RIPI, art. 9º, VI
+>
+> > [!question]- 09/12 16:54 · Legislação Tributária Federal · Treino de IPI: industrial que revende insumos pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — o mesmo estabelecimento é industrial no que fabrica e equiparado (obrigatoriamente) só nas revendas de insumos de terceiros
+> > A Indústria Pi fabrica tintas. Ela também compra resinas de terceiros e as revende a outras indústrias, sem industrializá-las. Para o IPI, é correto afirmar que Pi
+> >
+> > (A) <mark style="background:#affad1">é industrial quanto às tintas e equiparada a industrial quanto às revendas de resina.</mark>
+> > (B) perde a condição de industrial, porque passa a exercer atividade comercial.
+> > (C) não recolhe IPI na revenda das resinas, que é operação comercial.
+> > (D) pode optar pela equiparação quanto às resinas, por alteração no CNPJ.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">é equiparada a industrial em todas as suas operações, inclusive nas saídas de tintas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A equiparação do § 6º é por ==operação==, não pela natureza da empresa: o industrial que revende insumos comprados de terceiros é <span class="g-cond">obrigatoriamente</span> equiparado <span class="g-cond">só em relação a essas operações</span>. Nas tintas ele continua industrial. ⚠️ O mesmo estabelecimento pode ser industrial e equiparado. **(E)** estendeu a equiparação a tudo; **(D)** trocou obrigatória por opção.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Estender a equiparação a todas as operações, ou tratá-la como opção.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 9º, § 6º
+> > > Os estabelecimentos industriais quando derem saída a matéria-prima, produto intermediário e material de embalagem, adquiridos de terceiros, com destino a outros estabelecimentos, para industrialização ou revenda, serão considerados estabelecimentos comerciais de bens de produção e obrigatoriamente equiparados a estabelecimento industrial em relação a essas operações.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: industrial que revende bens de produção e bebidas frias (RIPI, art. 9º, § 6º e XVI a XVIII)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:750` · RIPI, art. 9º, § 6º
+>
+> > [!question]- 09/12 16:54 · Legislação Tributária Federal · Treino de IPI: encomenda de bebidas do Capítulo 22 pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — bebida do Cap. 22 por encomenda: encomendante equiparado por lei, sem remessa de insumos e com marca do encomendante, de terceiro ou do executor
+> > A Comercial Sigma encomenda a uma indústria a produção de um licor da posição 22.08 da TIPI, que será vendido com a marca da própria indústria. Sigma não remete à indústria matérias-primas, embalagens nem outros insumos. Para o IPI, Sigma
+> >
+> > (A) não é equiparada, porque não remeteu insumos ao executor da encomenda.
+> > (B) não é equiparada, porque o produto sai com a marca do executor.
+> > (C) <mark style="background:#affad1">é equiparada a industrial.</mark>
+> > (D) só é equiparada se a bebida for importada.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">é equiparada só se optar pela equiparação.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > No inciso V (bebidas do Capítulo 22) a equiparação é ==por lei==, <span class="g-cond">sem exigir remessa de insumos</span>, e a marca pode ser do encomendante, de terceiro <span class="g-cond">ou do próprio executor</span>. **(E)** confundiu com a equiparação por opção do art. 11, que é só de quem vende bens de produção. A remessa de insumos é exigência do inciso IV (encomenda de outros produtos).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar para as bebidas a exigência de remessa do inciso IV, restringir a marca ao encomendante ou tratar como opção.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 9º, V
+> > > os estabelecimentos comerciais de produtos do Capítulo 22 da TIPI, cuja industrialização tenha sido encomendada a estabelecimento industrial, sob marca ou nome de fantasia de propriedade do encomendante, de terceiro ou do próprio executor da encomenda.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:605` · RIPI, art. 9º, V
+>
+> > [!question]- 09/12 16:54 · Legislação Tributária Federal · Treino de IPI: atacadista de empresa interligada pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — art. 10 exige vínculo (controladora, controlada, coligada, interligada, interdependente); o rol do Anexo III muda por decreto
+> > Sobre a equiparação a industrial dos atacadistas que adquirem produtos relacionados no Anexo III da Lei 7.798/1989, é correto afirmar que ela
+> >
+> > (A) alcança qualquer atacadista desses produtos, haja ou não vínculo com o remetente.
+> > (B) só vale se o remetente for estabelecimento importador.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">tem rol fixo, que só pode ser alterado por lei.</mark>
+> > (D) <mark style="background:#affad1">depende de o adquirente e o remetente serem controladora e controlada, coligadas, interligadas ou interdependentes.</mark>
+> > (E) permite incluir no rol, por decreto, produtos de qualquer alíquota.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A equiparação do art. 10 só existe quando há ==vínculo== entre adquirente e remetente (<span class="g-comp">controladoras, controladas, coligadas, interligadas ou interdependentes</span>): o vínculo é o que permite a manobra para reduzir a arrecadação. **(C)** erra porque o rol muda **por decreto**, que pode excluir produtos ou incluir os de alíquota <span class="g-num">igual ou superior a 15%</span> (daí a E também errar).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dizer que o rol só muda por lei, tirar o limite de 15% para inclusão ou dispensar o vínculo entre as empresas.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 10, caput e § 1º
+> > > São equiparados a estabelecimento industrial os estabelecimentos atacadistas que adquirirem os produtos relacionados no Anexo III da Lei nº 7.798, de 10 de julho de 1989, de estabelecimentos industriais ou dos estabelecimentos equiparados a industriais de que tratam os incisos I a V do art. 9º. § 1º O disposto neste artigo aplica-se nas hipóteses em que o adquirente e o remetente dos produtos sejam empresas controladoras ou controladas [...], coligadas [...], interligadas [...] ou interdependentes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: atacadista de empresa interligada (RIPI, art. 10)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:738` · RIPI, art. 10
+>
+> > [!question]- 09/12 16:54 · Legislação Tributária Federal · Treino de IPI: quem pode optar pela equiparação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — só optam o comerciante que vende bens de produção a industriais ou revendedores e a cooperativa de venda em comum de bens de produção
+> > Pode optar pela equiparação a estabelecimento industrial, para o IPI,
+> >
+> > (A) <mark style="background:#affad1">a cooperativa que se dedica à venda em comum de bens de produção recebidos de seus associados.</mark>
+> > (B) o varejista que vende bens de consumo diretamente ao consumidor final.
+> > (C) o importador que dá saída a produtos de procedência estrangeira.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a filial varejista que recebe produtos importados diretamente da repartição aduaneira.</mark>
+> > (E) o atacadista de automóveis.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O art. 11 dá a ==opção== a só dois: o comerciante que dá saída a <span class="g-comp">bens de produção</span> para industriais ou revendedores e a <span class="g-comp">cooperativa de venda em comum de bens de produção</span> recebidos dos associados. **(D)** (filial que recebe direto da repartição), **(C)** (importador) e **(E)** (atacadista de automóveis) são equiparados **por lei**, sem opção: é a mesma confusão da questão 7 da P1.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pôr no rol da opção um caso de equiparação obrigatória do art. 9º.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 11, II
+> > > Equiparam-se a estabelecimento industrial, por opção: [...] II - as cooperativas, constituídas nos termos da Lei nº 5.764, de 16 de dezembro de 1971, que se dedicarem à venda em comum de bens de produção, recebidos de seus associados para comercialização.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:782` · RIPI, art. 11
+
 ### 08/12
 
 > [!calendar]- 📅 08/12/2026 (1 dúvida · clique para expandir)

@@ -21,6 +21,38 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/12
+
+> [!calendar]- 📅 09/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 09/12 10:39 · Língua Portuguesa · Treino de regência com pronome relativo pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — a preposição do verbo da adjetiva sobe para antes do relativo
+> > Assinale a frase escrita de acordo com a norma-padrão quanto à regência e ao uso do pronome relativo.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O cargo que ela aspira exige dedicação exclusiva.</mark>
+> > (B) A empresa cuja a sede foi leiloada recorreu da decisão.
+> > (C) As normas que obedecemos foram revistas no último ano.
+> > (D) O documento que precisamos ainda não foi assinado.
+> > (E) <mark style="background:#affad1">O servidor a cujo parecer o relatório aludiu foi promovido.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A preposição pedida pelo verbo **que vem depois** do relativo ==sobe para antes do pronome relativo==. *Aspirar* (= pretender) pede **a**: "o cargo <span class="g-cond">a que</span> ela aspira". **(A)** omite a preposição, como (C) (*obedecer a*) e (D) (*precisar de*). (B) erra porque *cujo* não aceita artigo depois. (E) está certa: *aludir a* → "a cujo parecer".
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Verbo | Rege | Forma certa |
+> > > | --- | --- | --- |
+> > > | aspirar (pretender) | a | o cargo a que aspira |
+> > > | obedecer | a | as normas a que obedecemos |
+> > > | precisar | de | o documento de que precisamos |
+> > > | aludir | a | o parecer a cujo... / a que aludiu |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Frase sem preposição soa natural na fala; a FGV cobra a norma-padrão. Reincidente (P5 de 08/12).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]]
+> > > **Fonte:** `MATERIAS/P1 - Língua Portuguesa.md:551` e `:555` · LDI Pronomes, p. 21–22
+
 ### 08/12
 
 > [!calendar]- 📅 08/12/2026 (7 dúvidas · clique para expandir)

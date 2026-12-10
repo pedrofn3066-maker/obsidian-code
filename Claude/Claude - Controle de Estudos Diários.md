@@ -17,6 +17,25 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 09/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** zona de vigilância é zona secundária; porto seco fora da zona primária de porto e aeroporto (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** área aquática só no porto; aeroporto e fronteira só terrestre (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Língua Portuguesa|P1 - Língua Portuguesa]]
+>   * **Assunto:** a preposição do verbo da adjetiva sobe para antes do relativo (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Administração Geral|P1 - Administração Geral]]
+>   * **Assunto:** conhecimento e cortesia que inspiram confiança = garantia (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Administração Geral (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** RCPG é feito para usuários de serviços e provedores de recursos (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** independente não busca achar todas as fraudes (lote P3 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+
 > [!calendar]- 📅 08/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
 >   * **Assunto:** alteração cadastral vai ao DIAC em 60 dias; multa de 1% ao mês, mínimo R$ 50 (lote R1 da /revisao S1).

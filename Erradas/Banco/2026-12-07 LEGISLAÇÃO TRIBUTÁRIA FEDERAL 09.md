@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-09
+situacao: acertou depois
+volta_em: 2026-12-11
 erros_heading: 6
 ---
 # CAFIR é da RFB; domicílio é o município da sede, não o da maior área

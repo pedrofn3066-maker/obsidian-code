@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "R2"
 situacao: ainda errando
-volta_em: 2026-12-09
+volta_em: 2026-12-10
 erros_heading: 1
 ---
 # até 2026: R$ 81 mil e 1 empregado; 2027: R$ 110 mil e 2; 2028: R$ 140 mil

@@ -156,7 +156,7 @@ O conceito antigo (NBC T 16.1) desdobrava o fornecimento de informação em 4 na
 
 Componente central da transparência contábil do setor público. Engloba as demonstrações contábeis **e** as notas explicativas — não é só o conjunto de demonstrações. Elaborado para atender **usuários em geral**, não uma necessidade específica de um grupo.
 
-**Usuários primários:** <mark class="prova" style="background:rgba(0,170,170,0.28)">usuários de serviços e seus representantes (Legislativo) + provedores de recursos e seus representantes</mark>. Outros usuários (analistas, mídia, agências de risco, entidades de auditoria) usam a informação, mas <mark style="background:rgba(255,0,0,0.25)">não é para eles que o RCPG é feito</mark>.
+**Usuários primários:** <mark class="prova" style="background:rgba(0,170,170,0.28)">usuários de serviços e seus representantes (Legislativo) + provedores de recursos e seus representantes</mark>. <mark style="background:rgba(255,0,0,0.25)">Outros usuários (analistas, mídia, agências de risco, entidades de auditoria)</mark> usam a informação, mas <mark style="background:rgba(255,0,0,0.25)">não é para eles que o RCPG é feito</mark>.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q69 (gab. C · preliminar)
 > **Trecho usado:** "usuários de serviços e seus representantes (Legislativo) + provedores de recursos e seus representantes"

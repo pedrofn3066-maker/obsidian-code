@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "intermediário"
 lote: "2"
 situacao: ainda errando
-volta_em: 2026-12-09
-erros_heading: 2
+volta_em: 2026-12-10
+erros_heading: 3
 ---
 # Município inteiro entra e continua zona secundária
 

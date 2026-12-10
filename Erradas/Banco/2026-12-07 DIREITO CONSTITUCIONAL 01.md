@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "intermediário"
 lote: "R3"
 situacao: acertou depois
-volta_em: 2026-12-12
+volta_em: 2026-12-11
 erros_heading: 5
 ---
 # Município suplementa (art. 30, II); competência plena é dos Estados (art. 24, § 3º)

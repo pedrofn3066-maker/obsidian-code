@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 09/12
+
+> [!question]- 09/12/2026 · P2 - CASP · RCPG é feito para usuários de serviços e provedores de recursos (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Usuários primários = ==usuários de serviços + provedores de recursos== e seus representantes. Mídia, analistas, agências de risco e auditoria usam a informação, mas ==não são o alvo== do RCPG.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Primários (o RCPG é para eles) | Outros (usam, mas não são o alvo) |
+> > | --- | --- |
+> > | usuários de serviços e representantes (Legislativo) | analistas, mídia |
+> > | provedores de recursos e representantes | agências de risco, entidades de auditoria |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#RCPG — Relatório Contábil de Propósito Geral]] — `MATERIAS/P2 - CASP.md:159` · NBC TSP Estrutura Conceitual
+
 ### 08/12
 
 > [!question]- 08/12/2026 · P2 - CASP · banco e agência de risco não são usuários primários (análise enxuta do lote P3 da /slot S3)

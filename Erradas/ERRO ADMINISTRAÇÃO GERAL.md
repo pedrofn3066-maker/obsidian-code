@@ -20,6 +20,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/12
+
+> [!calendar]- 📅 09/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 09/12 10:39 · Administração Geral · Treino de SERVQUAL pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — conhecimento e cortesia que inspiram confiança = garantia
+> > A ouvidoria de uma unidade da RFB usa o modelo SERVQUAL de 5 dimensões para avaliar o atendimento. Um dos quesitos mede se os atendentes "demonstram conhecimento e cortesia, transmitindo confiança ao contribuinte". Esse quesito avalia a dimensão
+> >
+> > (A) empatia.
+> > (B) <mark style="background:#affad1">garantia.</mark>
+> > (C) responsividade.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">confiabilidade.</mark>
+> > (E) tangibilidade.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > **Garantia** (ou segurança) é ==conhecimento e cortesia que inspiram confiança==; ela agrupa competência, cortesia, credibilidade e segurança. **(D) confiabilidade** é outra coisa: <span class="g-cond">prestar o serviço prometido</span> com precisão, certo da primeira vez. A palavra "confiança" no enunciado puxa para "confiabilidade": é a armadilha.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dimensão | Palavra-chave |
+> > > | --- | --- |
+> > > | confiabilidade | serviço **prometido**, preciso |
+> > > | garantia | conhecimento + cortesia → **confiança** |
+> > > | responsividade | ajudar **prontamente** |
+> > > | empatia | atenção **individualizada** |
+> > > | tangibilidade | aparência |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Confiança" é garantia; "confiabilidade" é cumprir o prometido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração Geral#SERVQUAL: 10 critérios, 5 dimensões e gaps]]
+> > > **Fonte:** `MATERIAS/P1 - Administração Geral.md:1955` · PDF Atendimento, p. 35 e 39–40
+
 ### 04/12
 
 > [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)

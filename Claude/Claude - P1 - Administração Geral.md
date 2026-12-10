@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 09/12
+
+> [!question]- 09/12/2026 · P1 - Administração Geral · conhecimento e cortesia que inspiram confiança = garantia (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Garantia = ==saber + cortesia que geram confiança== (competência, cortesia, credibilidade, segurança). Confiabilidade = ==cumprir o prometido== com precisão. Cortesia fica na garantia, não na empatia.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dimensão | Palavra-chave |
+> > | --- | --- |
+> > | confiabilidade | serviço **prometido**, preciso |
+> > | garantia | conhecimento + cortesia → **confiança** |
+> > | responsividade | ajudar **prontamente** |
+> > | empatia | atenção **individualizada** |
+> > | tangibilidade | aparência |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração Geral#SERVQUAL: 10 critérios, 5 dimensões e gaps]] — `MATERIAS/P1 - Administração Geral.md:1955` · PDF Atendimento, p. 35 e 39–40
+
 ### 04/12
 
 > [!question]- 04/12/2026 · P1 - Administração Geral · plano detalhado de tarefas, recursos, prazos e responsáveis é operacional (análise enxuta do lote P3 da /slot S4)

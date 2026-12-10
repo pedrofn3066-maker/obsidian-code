@@ -1952,7 +1952,7 @@ Regras (p. 14–15): identificar a empresa e o próprio nome e cumprimentar; ate
 | **Tangibilidade** | aparência das instalações, equipamentos, materiais e pessoal | (intacta) |
 | **Confiabilidade** | prestar o serviço **prometido** com precisão e consistência, certo da primeira vez | (intacta) |
 | **Responsividade** | disposição de ajudar **prontamente** | (intacta) |
-| **Garantia** (segurança) | conhecimento e cortesia que inspiram confiança | competência, cortesia, credibilidade, segurança |
+| **Garantia** (segurança) | <mark style="background:rgba(255,0,0,0.25)">conhecimento e cortesia que inspiram confiança</mark> | competência, cortesia, credibilidade, segurança |
 | **Empatia** | atenção **individualizada** | acessibilidade, comunicação, compreensão |
 
 As mesmas 5 aparecem como **fatores CESAR** (p. 36): Confiabilidade, Empatia, Segurança, Aparência, Resposta.

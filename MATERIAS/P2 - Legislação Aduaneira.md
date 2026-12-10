@@ -267,7 +267,7 @@ status: esqueleto
 ### Zonas de vigilância aduaneira (RA, art. 4º)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- Demarcadas por <mark>ato do Ministro da Fazenda</mark>, **na orla marítima ou na faixa de fronteira**; nelas a permanência ou a circulação de mercadorias, veículos, pessoas ou animais fica sujeita a exigências fiscais, proibições e restrições especiais (art. 4º). Servem para um controle mais cerrado em áreas propícias a operações clandestinas, e são **<mark style="background:rgba(255,0,0,0.25)">zona secundária</mark>** (p. 37).
+- Demarcadas por <mark>ato do Ministro da Fazenda</mark>, **<mark style="background:rgba(255,0,0,0.25)">na orla marítima ou na faixa de fronteira</mark>**; nelas a permanência ou a circulação de mercadorias, veículos, pessoas ou animais fica sujeita a exigências fiscais, proibições e restrições especiais (art. 4º). Servem para um controle mais cerrado em áreas propícias a operações clandestinas, e são **<mark style="background:rgba(255,0,0,0.25)">zona secundária</mark>** (p. 37).
 - O ato pode ser geral ou específico para segmentos da orla ou da faixa, fixar medidas para determinado local e ter **vigência temporária** (§ 1º). Na orla, pesa a existência de portos ou ancoradouros naturais propícios a carga e descarga clandestinas (§ 2º) (p. 37).
 - ⚠️ <mark style="background:rgba(255,0,0,0.25)">A totalidade do Município atravessado pela linha de demarcação</mark> entra na zona de vigilância, ainda que parte dele fique fora da área demarcada (§ 3º) (p. 37).
 - A precedência da autoridade aduaneira também vale aqui (art. 17, § 2º; ver [[#Precedência da autoridade aduaneira (CF, art. 37, XVIII; RA, art. 17)]]) (p. 63).

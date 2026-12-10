@@ -548,7 +548,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 > **Como resolver:** Apague o termo anterior: se a preposição continua fazendo falta pelo sentido, ela é semântica; se cai junto, era regência.
 
 ### Regência com Pronomes Relativos
-- **Deslocamento obrigatório da preposição:** quando o verbo da oração subordinada adjetiva rege preposição, esta <mark>desloca-se obrigatoriamente para antes do pronome relativo</mark> (*que, quem, cujo, o qual, onde*) (LDI Pronomes, p. 21–22):
+- **Deslocamento obrigatório da preposição:** <mark style="background:rgba(255,0,0,0.25)">quando o verbo da oração subordinada adjetiva rege preposição</mark>, esta <mark>desloca-se obrigatoriamente para antes do pronome relativo</mark> (*que, quem, cujo, o qual, onde*) (LDI Pronomes, p. 21–22):
   - *"Este é o cargo **a** que aspiro."* (aspirar a = pretender)
   - *"O documento **de** que precisamos foi assinado."* (precisar de)
   - *"A cidade **em** que / **onde** resido é calma."* (residir em)

@@ -62,7 +62,7 @@ Concentre na metade **aplicada** — é o que o cargo faz e o que alimenta a dis
 - [x] status [dom:: 2] [peso:: 2] [prova:: 3] ✅ 2026-09-15
 
 
-> NBC TA 200 (R1), item 11 — <mark style="background:rgba(240, 200, 0, 0.2)">objetivos gerais do auditor independente</mark>: <mark class="prova" style="background:rgba(0,170,170,0.28)">(i) obter segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante</mark>, independentemente de causada por fraude ou erro; (ii) emitir e apresentar relatório com base nas evidências, comunicando-se com a administração e o mercado conforme as normas exigirem.
+> NBC TA 200 (R1), item 11 — <mark style="background:rgba(240, 200, 0, 0.2)">objetivos gerais do auditor independente</mark>: <mark class="prova" style="background:rgba(0,170,170,0.28)">(i) obter segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante</mark>, <mark style="background:rgba(255,0,0,0.25)">independentemente de causada por fraude ou erro</mark>; (ii) emitir e apresentar relatório com base nas evidências, comunicando-se com a administração e o mercado conforme as normas exigirem.
   ⚠️ "Aumentar a confiança da sociedade e dos usuários da informação" é o <mark style="background:rgba(255,0,0,0.25)">objetivo da auditoria em si</mark> — banca costuma confundir isso com os objetivos gerais do auditor do item 11, que são só os dois acima.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q75 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q155 (gab. D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q51 (gab. E · preliminar)

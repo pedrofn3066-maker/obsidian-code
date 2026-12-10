@@ -37,6 +37,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/12
+
+> [!calendar]- 📅 09/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 09/12 10:57 · CASP · Treino de usuários dos RCPG pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — RCPG é feito para usuários de serviços e provedores de recursos
+> > Segundo a Estrutura Conceitual das NBC TSP, os relatórios contábeis de propósito geral (RCPG) são elaborados, primariamente, para
+> >
+> > (A) <mark style="background:#affad1">os usuários de serviços e os provedores de recursos, bem como seus representantes.</mark>
+> > (B) os analistas financeiros e as agências de classificação de risco.
+> > (C) as entidades de auditoria, que avaliam a gestão da entidade.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a mídia, que divulga a informação ao cidadão.</mark>
+> > (E) exclusivamente os credores privados da entidade.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O RCPG é feito para ==quem recebe o serviço e quem banca o setor público==: usuários de serviços e provedores de recursos, mais seus representantes (o Legislativo). **(D)** a mídia usa a informação, mas <span class="g-cond">não é para ela que o RCPG é feito</span>; o mesmo vale para analistas, agências de risco e auditoria.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Primários (o RCPG é para eles) | Outros (usam, mas não são o alvo) |
+> > > | --- | --- |
+> > > | usuários de serviços e representantes (Legislativo) | analistas, mídia |
+> > > | provedores de recursos e representantes | agências de risco, entidades de auditoria |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (P3 de 08/12): "divulga ao cidadão" puxa para a mídia; o cidadão entra como usuário de serviço, não a mídia.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#RCPG — Relatório Contábil de Propósito Geral]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:159` · NBC TSP Estrutura Conceitual
+
 ### 08/12
 
 > [!calendar]- 📅 08/12/2026 (1 dúvida · clique para expandir)
