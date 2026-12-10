@@ -9,7 +9,7 @@ fontes:
   - inbox/RFB/Direito-Tributario/14. Administração Tributária.pdf
   - inbox/RFB/Direito-Tributario/md/14. Administração Tributária.md
 paginas-lidas: 88/88
-atualizado: 2026-12-07
+atualizado: 2026-12-10
 ---
 
 # 10 - Administração Tributária (CTN)
@@ -51,5 +51,5 @@ Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 
 
 ## Pendências
 
-- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- ~~Curadoria dos dois callouts automáticos~~ feita em 10/12/2026: jurisprudência já na nota (callout apagado), salvo os Temas 743 (STF) e 402 (STJ), que entraram em `Certidão Negativa`; as 32 questões viraram um callout limpo, por tema e com link, em `Fiscalização e Dívida Ativa (LC 236/2026)`. A conferência achou a lupa do art. 196 (aula 13/10) desatualizada pela LC 236/2026: corrigida, com o literal dos arts. 194, § 1º, 195 e 196 do Planalto.
 - Conferir no STF/STJ a jurisprudência que veio só pelo PDF.

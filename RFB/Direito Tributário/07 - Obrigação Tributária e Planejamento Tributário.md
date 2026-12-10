@@ -9,7 +9,7 @@ fontes:
   - inbox/RFB/Direito-Tributario/7. Obrigação Tributária.pdf
   - inbox/RFB/Direito-Tributario/md/7. Obrigação Tributária.md
 paginas-lidas: 83/83
-atualizado: 2026-12-07
+atualizado: 2026-12-10
 ---
 
 # 07 - Obrigação Tributária e Planejamento Tributário
@@ -52,5 +52,5 @@ Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 
 
 ## Pendências
 
-- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- ~~Curadoria dos dois callouts automáticos~~ feita em 10/12/2026: os 4 julgados (REsp 1.189.924, 1.387.990, 834.044 e 23.371) e o EDcl no REsp 1.116.792 entraram nos headings (Fato Gerador, Sujeito Passivo, Domicílio e Obrigação principal e acessória) e o callout de jurisprudência saiu; as 24 questões viraram um callout limpo, por tema e com link, em `Obrigação principal e acessória: multas, fato gerador e capacidade`.
 - Conferir no STF/STJ a jurisprudência que veio só pelo PDF.

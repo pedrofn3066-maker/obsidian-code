@@ -15,7 +15,7 @@ fontes:
   - inbox/RFB/Direito-Tributario/md/18. IBS - Regras Constitucionais.md
   - inbox/RFB/Direito-Tributario/md/19. CBS - Regras Constitucionais.md
 paginas-lidas: 372/372
-atualizado: 2026-12-07
+atualizado: 2026-12-10
 ---
 
 # 12 - Impostos Estaduais, Municipais e Reforma Tributária (IBS-CBS)
@@ -63,5 +63,8 @@ Ficha temática consolidada em nível constitucional para a RFB. ICMS, IPVA, ITC
 
 ## Pendências
 
-- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- ~~Curadoria dos dois callouts automáticos~~ (concluída em 10/12/2026): reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+  - **PDF 16 feito em 10/12/2026:** heading novo `ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)` com os julgados do ICMS em tabelas por tema; 4 julgados de ITCMD e IPVA em `10. ITCMD e IPVA`; os callouts, que estavam no IRPJ, saíram; 22 questões em dois callouts limpos (12 de ICMS, 10 de ITCMD e IPVA).
+  - **PDF 17 feito em 10/12/2026:** 22 julgados novos de IPTU e ISS em tabela no `IPTU, ISS e ITBI: jurisprudência nova` (Súmula 588 rotulada como do STF); número do julgado acrescentado em 5 pontos que já estavam; callouts do IRPJ apagados; 14 questões num callout limpo.
+  - **PDFs 18 e 19 feitos em 10/12/2026:** sem jurisprudência; os dois callouts viraram um callout limpo com 50 questões (26 FGV), por tema, ligadas aos headings da `P2 - Reforma Tributária`. **Curadoria da ficha 12 concluída.**
 - Conferir no STF/STJ a jurisprudência que veio só pelo PDF.

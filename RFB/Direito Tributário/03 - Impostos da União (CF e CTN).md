@@ -9,7 +9,7 @@ fontes:
   - inbox/RFB/Direito-Tributario/15. Impostos da União.pdf
   - inbox/RFB/Direito-Tributario/md/15. Impostos da União.md
 paginas-lidas: 75/75
-atualizado: 2026-12-07
+atualizado: 2026-12-10
 ---
 
 # 03 - Impostos da União (CF e CTN)
@@ -52,5 +52,5 @@ Nota temática de reforço direto para a RFB (as seções de impostos federais e
 
 ## Pendências
 
-- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- ~~Curadoria dos dois callouts automáticos~~ feita em 10/12/2026: a jurisprudência do PDF 15 já estava toda na nota (callout apagado; os rótulos "Súmula 598/590" estavam trocados pelo script); as 19 questões viraram um callout limpo, uma linha por questão com o ponto e o link do heading, dentro de `### Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)` (saiu do fim do Lucro Real, onde estava fora de lugar).
 - Conferir no STF/STJ a jurisprudência que veio só pelo PDF.
