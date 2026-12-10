@@ -6,7 +6,8 @@ Painel/Fechamento da semana.md. O PY/plano-dia.py lê essa nota.
 
 O que o fechamento decide (a grade NÃO é reescrita — ela continua sendo o piso):
   1. Ranking de blocos por ganho potencial (pontos × quanto falta até 85%).
-  2. Qual matéria entra em cada rodízio de S5 na semana.
+  2. Qual matéria entra em cada rodízio da grade na semana (a grade da RFB não tem rodízio).
+     Blocos e pontos vêm do frontmatter das notas de MATERIAS/ (`bloco`, `pontos`), desde 09/12/2026.
   3. Quanto cada nota pesa na ordem dos tópicos de um slot (erro em questões +
      lacuna do edital) — nota sem caderno não some: o edital cobre.
   4. Quais blocos ganham +1 item de questões/revisão (os 3 primeiros do ranking).
@@ -32,17 +33,33 @@ _spec.loader.exec_module(pd)
 SAIDA = pd.VAULT / "Painel" / "Fechamento da semana.md"
 
 # ---------------------------------------------------------------------------
-# CONFIGURAÇÃO — mesmos números do painel Ganho potencial.md (Dataview). Se mudar
-# um, mude o outro: o Dataview não consegue ser lido daqui.
+# CONFIGURAÇÃO
 # ---------------------------------------------------------------------------
-PONTOS = {
-    "Cont. Avançada e de Custos": 40, "Direito Tributário": 40,
-    "Legislação Tributária": 40, "Finanças Públicas": 20,
-    "Fluência de Dados": 20, "Mat. Fin./Estat./RLM": 12,
-    "Const./Adm./Civil/Penal": 12, "Língua Portuguesa": 10,
-    "Adm. e Governança": 10, "Economia": 10,
-    "Cont. Geral e Pública": 10, "Direito Financeiro": 8, "Auditoria": 8,
-}
+# Desde 09/12/2026 (foco RFB), blocos e pontos vêm do frontmatter das notas de MATERIAS/ (`bloco` e
+# `pontos`, este = questões da prova FGV de 2023 para a RFB; ver RFB/RFB.md). Antes eram fixos aqui, na
+# régua do SEFAZ-RS (pesos do edital do RS, nota da LTE do RS, Fluência de Dados com 20 pontos).
+# Mudou o peso de uma matéria? Mude o `pontos` da nota. O painel Detalhes/Painel/Ganho potencial.md
+# (Dataview, só consulta) ainda tem os números antigos do RS.
+
+
+def _regua_das_notas():
+    """(PONTOS, NOTA_BLOCO): bloco -> soma dos `pontos` das notas; nota (stem) -> bloco."""
+    pontos, nota_bloco = {}, {}
+    for f in sorted(pd.MATERIAS.glob("P*.md")):
+        m = re.match(r"---\n(.*?)\n---", f.read_text(encoding="utf-8"), re.S)
+        if not m:
+            continue
+        b = re.search(r"^bloco:\s*(.+)$", m.group(1), re.M)
+        if not b:
+            continue
+        bloco = pd.nfc(b.group(1).strip().strip("\"'"))
+        p = re.search(r"^pontos:\s*(\d+)", m.group(1), re.M)
+        nota_bloco[pd.nfc(f.stem)] = bloco
+        pontos[bloco] = pontos.get(bloco, 0) + (int(p.group(1)) if p else 0)
+    return pontos, nota_bloco
+
+
+PONTOS, NOTA_BLOCO = _regua_das_notas()
 META = 0.85
 JANELA = 30            # dias de Diario que entram na conta
 K_BLOCO = 60           # "questões fantasma" na média geral: amostra pequena puxa para a média
@@ -52,39 +69,6 @@ TOP = 3                # blocos que ganham cota extra no plano
 PESO_ERRO, PESO_EDITAL = 0.7, 0.3   # mistura da ordem entre notas: erro em questões × lacuna do edital
 FOME = 0.25            # rodízio: +25% no score por semana sem aparecer (máx. 4 semanas)
 HISTORICO = 8
-
-# nota (stem de MATERIAS) -> bloco do Ganho potencial
-NOTA_BLOCO = {
-    "P2 - Contabilidade Avançada e de Custos": "Cont. Avançada e de Custos",
-    "P2 - Direito Tributário": "Direito Tributário",
-    "P2 - Reforma Tributária": "Direito Tributário",
-    "P2 - Legislação Tributária Estadual (RS)": "Legislação Tributária",
-    "P2 - Finanças Públicas": "Finanças Públicas",
-    "P2 - Fluência de Dados BD": "Fluência de Dados",
-    "P2 - Fluência de Dados CD": "Fluência de Dados",
-    "P2 - Fluência de Dados SGE": "Fluência de Dados",
-    "P2 - Fluência de Dados SGE-C": "Fluência de Dados",
-    "P2 - Tecnologia da Informação": "Fluência de Dados",
-    "P2 - Matemática Financeira": "Mat. Fin./Estat./RLM",
-    "P1 - Estatística": "Mat. Fin./Estat./RLM",
-    "P2 - Estatística Aplicada": "Mat. Fin./Estat./RLM",
-    "P1 - Raciocínio Lógico": "Mat. Fin./Estat./RLM",
-    "P1 - Direito Constitucional": "Const./Adm./Civil/Penal",
-    "P1 - Direito Administrativo": "Const./Adm./Civil/Penal",
-    "P1 - Direito Civil": "Const./Adm./Civil/Penal",
-    "P1 - Penal": "Const./Adm./Civil/Penal",
-    "P1 - Direito Empresarial": "Const./Adm./Civil/Penal",
-    "P1 - Língua Portuguesa": "Língua Portuguesa",
-    "P1 - Administração e Governança Pública": "Adm. e Governança",
-    "P1 - Administração Geral": "Adm. e Governança",
-    "P1 - Macro Economia": "Economia",
-    "P1 - Micro e Finanças Públicas": "Economia",
-    "P1 - Contabilidade Geral": "Cont. Geral e Pública",
-    "P2 - CASP": "Cont. Geral e Pública",
-    "P1 - Direito Financeiro": "Direito Financeiro",
-    "P1 - Auditoria": "Auditoria",
-}
-
 
 NOME_RODIZIO = {
     "rodizio 4 (constitucional, administrativo, civil, penal)": "Rodízio 4 (S5 de quarta)",
@@ -124,10 +108,11 @@ def calcular(hoje):
 
     agg = {b: [0, 0, 0] for b in PONTOS}          # bloco -> [questões, acertos, cadernos]
     alvo = {}                                     # caderno -> notas que recebem o crédito dele
+    fora = {}                                     # bloco fora da régua -> cadernos ignorados
     for c in cads:
         b = do_bloco.get(c.nome)
         if b not in PONTOS:
-            avisos.append(f"caderno {c.nome!r}: bloco {b!r} fora de PONTOS — ignorado")
+            fora[b] = fora.get(b, 0) + 1
             continue
         agg[b][0] += c.total
         agg[b][1] += c.acertos
@@ -139,6 +124,9 @@ def calcular(hoje):
         for s in alvo[c.nome] - {s for s in stems if NOTA_BLOCO.get(s) == b}:
             avisos.append(f"{c.materia}: cadernos com bloco {b!r}, mas a nota {s!r} está fixa em "
                           f"{NOTA_BLOCO.get(s)!r} — crédito dado à nota mesmo assim (confira NOTA_BLOCO ou o `bloco` do caderno)")
+
+    for b, n in sorted(fora.items(), key=lambda kv: str(kv[0])):
+        avisos.append(f"bloco {b!r} não é de nenhuma nota de MATERIAS (régua RFB): {n} caderno(s) ignorado(s)")
 
     tot_q = sum(v[0] for v in agg.values())
     media = sum(v[1] for v in agg.values()) / tot_q if tot_q else 0.6
@@ -193,13 +181,22 @@ def texto_ausencia(h, stem):
     return "escolhida na semana passada" if i == 0 else f"escolhida há {i + 1} semanas"
 
 
+def rodizios_da_grade(seg):
+    """Rótulos de rodízio (pd.RODIZIOS) que aparecem na grade da semana. A grade da RFB não tem nenhum;
+    os do SEFAZ-RS e de Santos só valem para datas anteriores a RFB_DESDE."""
+    na_grade = {pd.chave(rot) for slots in pd.ler_grade(seg).values() for _, _, rot in slots}
+    return {rot: op for rot, op in pd.RODIZIOS.items() if rot in na_grade}
+
+
 def escolher_rodizios(seg, notas, antigo):
     """Um rodízio por rótulo de S5. Score = ordem da nota × (1 + FOME × semanas sem aparecer)."""
     semana = (seg - pd.inicio_ciclo(seg)).days // 7 + 1
     hist_antigo = (antigo or {}).get("historico_rodizios", {})
     mesma = (antigo or {}).get("semana_inicio") == seg.isoformat()
     rodizios, historico = {}, {}
-    for rot, opcoes in pd.RODIZIOS.items():
+    for rot, opcoes in rodizios_da_grade(seg).items():
+        if any(op[0][0] not in notas for op in opcoes):
+            continue  # rodízio com nota fora de MATERIAS/ (arquivada): não escolhe
         h = list(hist_antigo.get(rot) or [])
         if mesma and h:
             h = h[1:]                       # refazendo a mesma semana: descarta a escolha anterior
@@ -264,7 +261,7 @@ def md(s):
 
 def tabela_slots(seg, rodizios, por_bloco, notas):
     semana = (seg - pd.inicio_ciclo(seg)).days // 7 + 1
-    grade = pd.ler_grade()
+    grade = pd.ler_grade(seg)
     linhas = ["| Dia | S2 | S3 | S4 | S5 |", "| --- | --- | --- | --- | --- |"]
     for k, dia in enumerate(pd.DIAS[:6]):
         cel = {}
@@ -292,7 +289,7 @@ def meta_semana(seg, rodizios, hoje):
     """Meta da semana do cofre (desde 14/11/2026, no lugar da meta do Guruja): por bloco, os minutos que a
     grade dá, as questões que cabem neles no ritmo das últimas semanas e os headings de primeiro treino."""
     semana = (seg - pd.inicio_ciclo(seg)).days // 7 + 1
-    grade = pd.ler_grade()
+    grade = pd.ler_grade(seg)
     minutos, stems_bloco = {b: 0 for b in PONTOS}, {b: set() for b in PONTOS}
     for dia in pd.DIAS:
         for slot, mins, rot in grade.get(dia, []):
@@ -376,7 +373,7 @@ def montar(hoje, seg):
          "Gerado por `PY/fechamento-semana.py` — não edite à mão, "
          "[▶ rode de novo](obsidian://shell-commands/?vault=nexus&execute=fechasemana01). O [[Plano do dia]] lê o bloco "
          "`json` no fim desta nota e só o aplica nos dias da semana acima.", "",
-         "A grade continua sendo o piso: o fechamento só decide o rodízio de S5, a ordem dos tópicos dentro do slot "
+         "A grade continua sendo o piso: o fechamento só decide o rodízio (quando a grade tem um), a ordem dos tópicos dentro do slot "
          f"e o item extra de questões/revisão dos {TOP} primeiros blocos.", "",
          "## Ganho potencial", "",
          f"`pontos × máx(0, {META:.0%} − acerto)`. O acerto é **suavizado** com {K_BLOCO} questões fantasma na média "
@@ -411,10 +408,12 @@ def montar(hoje, seg):
           "Lida do [[Histórico de metas]] e do banco de erros (`Erradas/Banco/`).", ""] + equilibrio(blocos) + sug
     L += ["", f"**Prioridade da semana:** {', '.join(f'{i}. {b}' for i, b in enumerate(top, 1))}.", "",
           "## Slots da semana", "",
-          "`#` é a posição do bloco no ranking. Rodízios de S5 mostram a matéria escolhida.", "",
+          "`#` é a posição do bloco no ranking. Rodízios, quando a grade tem, mostram a matéria escolhida.", "",
           tabela_slots(seg, rodizios, por_bloco, notas), "", "### Rodízios", ""]
     for rot, r in rodizios.items():
         L.append(f"- **{NOME_RODIZIO.get(rot, rot)}**: {r['motivo']}")
+    if not rodizios:
+        L.append("A grade desta semana não tem rodízio: cada slot já tem matéria fixa (grade da RFB).")
     L += ["", "## Fila de reforço", "",
           f"Cadernos dos últimos {JANELA} dias abaixo de {pd.CORTE_ERRO:.0%}: abaixo de {pd.CORTE_RELEITURA:.0%} volta para "
           "releitura; entre os dois, nova bateria em 7 dias. O plano do dia já puxa isso **por tópico**, ao vivo "
