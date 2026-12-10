@@ -3761,6 +3761,65 @@ Percentuais do quadro da perg. 015 (p. 15–16, conferido na imagem da página):
 
 ⚠️ O adiantamento **não** gera passivo — é conta do ativo sendo baixada. O incremento efetivo no passivo é só a soma das obrigações a recolher/pagar (100 + 250 + 70 + 1.080 = 1.500), não o salário bruto.
 
+### Benefícios a Empregados (CPC 33 R1): categorias, contribuição definida e benefício definido
+
+- Quatro categorias (item 5, p. 3–4): (a) **curto prazo** — salários, encargos, férias e licenças remuneradas, participação nos lucros e bônus, benefícios não monetários, desde que liquidados em até 12 meses após o período; (b) **pós-emprego** — aposentadoria, seguro de vida e assistência médica pós-emprego; (c) **outros de longo prazo** — licença sabática, jubileu, invalidez de longo prazo; (d) **rescisórios**.
+- **Curto prazo:** reconhece o valor <mark style="background:#fff88f">não descontado</mark> como passivo (menos o já pago; excesso pago vira ativo) e como despesa, salvo se outro CPC mandar para o custo de um ativo (estoque, imobilizado) (item 11, p. 8).
+- **Contribuição definida (CD):** a patrocinadora paga contribuições fixas a um fundo e <mark style="background:#fff88f">não tem obrigação de aportar mais</mark> se o fundo não bastar (definições, p. 5). O **risco atuarial e o de investimento recaem sobre o empregado** (item 28, p. 11). Contabiliza-se a contribuição devida no período como despesa e passivo, sem cálculo atuarial (item 51, p. 16).
+- **Benefício definido (BD):** todo plano pós-emprego que não seja CD; a entidade deve entregar o benefício pactuado e <mark style="background:#fff88f">os riscos recaem substancialmente sobre a entidade</mark> (definições, p. 5; item 30, p. 12). Exige cálculo atuarial pelo **método de crédito unitário projetado**: valor presente da obrigação − valor justo dos ativos do plano = déficit ou superávit, limitado pelo teto de ativo (*asset ceiling*) (item 57, p. 17).
+
+**Onde vai cada componente do custo de BD (item 120, p. 32; itens 122 e 127, p. 33–35)**
+
+| Componente | Onde | Recicla para o resultado? |
+| --- | --- | --- |
+| Custo do serviço (corrente e passado) | resultado | — |
+| Juros líquidos sobre o passivo (ativo) líquido | resultado | — |
+| <mark style="background:#fff88f">Remensurações</mark>: ganhos e perdas atuariais, retorno dos ativos (fora os juros), mudança no teto | **ORA** | **não** (pode transferir dentro do PL) |
+
+- **Benefícios rescisórios:** o fato gerador é a <mark style="background:#fff88f">rescisão, não o serviço</mark> (item 159, p. 42). Passivo e despesa na data que ocorrer **primeiro**: quando a entidade não puder mais cancelar a oferta, ou quando reconhecer custos de reestruturação do CPC 25 com pagamento de rescisão (item 165, p. 43).
+
+> [!quote]- Texto literal: CPC 33 (R1), item 5, definições de CD e BD, itens 11, 28, 30, 51, 57, 120, 122, 127, 159 e 165 (CPC 33 R1)
+>
+> 5. Os benefícios a empregados incluem: (a) benefícios de curto prazo a empregados, como, por exemplo, os seguintes, desde que se espere que sejam integralmente liquidados em até doze meses após o período a que se referem as demonstrações contábeis em que os empregados prestarem os respectivos serviços: (i) ordenados, salários e contribuições para a seguridade social; (ii) licença anual remunerada e licença médica remunerada; (iii) participação nos lucros e bônus; e (iv) benefícios não monetários (tais como assistência médica, moradia, carros e bens ou serviços gratuitos ou subsidiados) para empregados atuais; (b) benefícios pós-emprego, como, por exemplo, os seguintes: (i) benefícios de aposentadoria (por exemplo, pensões e pagamentos integrais por ocasião da aposentadoria); e (ii) outros benefícios pós-emprego, tais como seguro de vida e assistência médica pósemprego; (c) outros benefícios de longo prazo aos empregados, tais como: (i) ausências remuneradas de longo prazo, tais como licenças por tempo de serviço ou sabáticas; (ii) jubileu ou outros benefícios por tempo de serviço; e (iii) benefícios por invalidez de longo prazo; (d) benefícios rescisórios. (p. 3–4)
+>
+> Planos de contribuição definida são planos de benefícios pós-emprego nos quais a entidade patrocinadora paga contribuições fixas a uma entidade separada (fundo), não tendo nenhuma obrigação legal ou construtiva de pagar contribuições adicionais se o fundo não possuir ativos suficientes para pagar todos os benefícios aos empregados relativamente aos seus serviços do período corrente e anterior. Planos de benefício definido são planos de benefícios pós-emprego que não sejam planos de contribuição definida. (p. 5)
+>
+> 11. Quando o empregado tiver prestado serviços à entidade durante o período contábil, a entidade deve reconhecer o montante não descontado dos benefícios de curto prazo aos empregados, que se espera sejam pagos, em troca desse serviço: (a) como passivo (despesa acumulada), após a dedução de qualquer quantia já paga. Se a quantia já paga exceder o valor não descontado dos benefícios, a entidade deve reconhecer o excesso como ativo (despesa paga antecipadamente), desde que a despesa antecipada conduza, por exemplo, a uma redução dos pagamentos futuros ou a uma restituição de caixa; (b) como despesa, salvo se outro Pronunciamento Técnico exigir ou permitir a inclusão dos benefícios no custo de ativo (ver, por exemplo, os Pronunciamentos Técnicos CPC 16 – Estoques e CPC 27 – Ativo Imobilizado). (p. 8)
+>
+> 28. Nos planos de contribuição definida, a obrigação legal ou construtiva da entidade está limitada à quantia que ela aceita contribuir para o fundo. Assim, o valor do benefício pósemprego recebido pelo empregado deve ser determinado pelo montante de contribuições pagas pela entidade patrocinadora (e, em alguns casos, também pelo empregado) para um plano de benefícios pós-emprego ou para uma entidade à parte, juntamente com o retorno dos investimentos provenientes das contribuições. Em consequência, o risco atuarial (risco de que os benefícios sejam inferiores ao esperado) e o risco de investimento (risco de que os ativos investidos venham a ser insuficientes para cobrir os benefícios esperados) recaem sobre o empregado. (p. 11)
+>
+> 30. Em conformidade com os planos de benefício definido: (a) a obrigação da entidade patrocinadora é a de fornecer os benefícios pactuados aos atuais e aos ex-empregados; e (b) risco atuarial (de que os benefícios venham a custar mais do que o esperado) e risco de investimento recaem, substancialmente, sobre a entidade. Se a experiência atuarial ou de investimento for pior que a esperada, a obrigação da entidade pode ser aumentada. (p. 12)
+>
+> 51. Quando o empregado tiver prestado serviços à entidade durante um período, a entidade deve reconhecer a contribuição devida para plano de contribuição definida em troca desses serviços: (a) como passivo (despesa acumulada), após a dedução de qualquer contribuição já paga. Se a contribuição já paga exceder a contribuição devida relativa ao serviço prestado antes do período contábil a que se referem as demonstrações contábeis, a entidade deve reconhecer esse excesso como ativo (despesa antecipada), na medida em que as antecipações conduzirão, por exemplo, a uma redução nos pagamentos futuros ou em um reembolso em dinheiro; e (b) como despesa, a menos que outro Pronunciamento exija ou permita a inclusão da contribuição no custo de ativo (ver, por exemplo, os Pronunciamentos Técnicos CPC 16 - Estoques e CPC 27 – Ativo Imobilizado). (p. 16)
+>
+> 57. A contabilização de planos de benefício definido pela entidade envolve os seguintes passos: (a) determinar o déficit ou superávit. Isto envolve: (i) utilizar uma técnica atuarial, o método de crédito unitário projetado, para estimar de maneira confiável o custo final para a entidade do benefício obtido pelos empregados em troca dos serviços prestados nos períodos corrente e anteriores (vide itens 67 a 69). Isso exige que a entidade determine quanto do benefício deve ser atribuível aos períodos corrente e anteriores (vide itens 70 a 74) e que faça estimativas (premissas atuariais) acerca de variáveis demográficas (tais como rotatividade e mortalidade de empregados) e variáveis financeiras (tais como futuros aumentos nos salários e nos custos médicos), que afetarão o custo do benefício (vide itens 75 a 98); (ii) descontar esse benefício para determinar o valor presente da obrigação de benefício definido e o custo do serviço corrente (vide itens 67 a 69 e 83 a 86); (iii) deduzir o valor justo de quaisquer ativos do plano (vide itens 113 a 115) do valor presente da obrigação de benefício definido; (b) determinar o valor líquido de passivo (ativo) de benefício definido como o valor do déficit ou superávit determinado em (a), ajustado por qualquer efeito de limitação de ativo líquido de benefício definido ao teto de ativo (asset ceiling) (vide item 64); (c) determinar os valores a serem reconhecidos em resultado: (i) custo do serviço corrente (vide itens 70 a 74); (i) custo do serviço corrente (ver itens 70 a 74 e 122A); (Alterado pela Revisão CPC 13) (ii) qualquer custo do serviço passado e ganho ou perda na liquidação (vide itens 99 a 112); (iii) juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido (vide itens 123 a 126); (d) determinar as remensurações do valor líquido de passivo (ativo) de benefício definido, a serem reconhecidas em outros resultados abrangentes, compreendendo: (i) ganhos e perdas atuariais (vide itens 128 e 129); (ii) retorno sobre os ativos do plano, excluindo valores considerados nos juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido (vide item 130); e (iii) qualquer mudança no efeito do teto de ativo (asset ceiling) (vide item 64), excluindo os valores considerados nos juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido. Quando a entidade possuir mais de um plano de benefício definido, deve aplicar esses procedimentos separadamente para cada plano relevante. (p. 17)
+>
+> 120. A entidade deve reconhecer os componentes de custo de benefício definido, exceto na medida em que outro pronunciamento exigir ou permitir a sua inclusão no custo do ativo, da seguinte maneira: (a) custo do serviço (ver itens 66 a 112 e 122A) no resultado; (Alterada pela Revisão CPC 13) (b) os juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido (vide itens 123 a 126) no resultado; e (c) remensurações do valor líquido de passivo (ativo) de benefício definido (vide itens 127 a 130) em outros resultados abrangentes. (p. 32)
+>
+> 122. Remensurações do valor líquido de passivo (ativo) de benefício definido reconhecidas em outros resultados abrangentes não devem ser reclassificadas para o resultado no período subsequente. Contudo, a entidade pode transferir esses montantes reconhecidos em outros resultados abrangentes dentro do patrimônio líquido. (p. 33)
+>
+> 127. Remensurações do valor líquido de passivo (ativo) de benefício definido compreendem: (a) ganhos e perdas atuariais (vide item 128 e 129); (b) o retorno sobre os ativos do plano (vide item 130), excluindo montantes incluídos nos juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido (vide item 125); e (c) qualquer mudança no efeito do teto de ativo (asset ceiling) excluindo montantes incluídos nos juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido (vide item 126). (p. 34–35)
+>
+> 159. Este Pronunciamento trata de benefícios rescisórios separadamente de outros benefícios a empregados, porque o evento gerador da obrigação é a rescisão do contrato de trabalho e não a prestação do serviço pelo empregado. Benefícios rescisórios resultam da decisão da entidade de rescindir o contrato de trabalho ou da decisão do empregado de aceitar uma oferta de benefícios por parte da entidade em troca da rescisão do contrato de trabalho. (p. 42)
+>
+> 165. A entidade deve reconhecer um passivo e uma despesa com benefícios rescisórios no momento que ocorrer primeiro dentre as seguintes datas: (a) quando a entidade não mais puder cancelar a oferta desses benefícios; e (b) quando a entidade reconhecer os custos de reestruturação que estiver no alcance do Pronunciamento CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes e envolver o pagamento de benefícios rescisórios. (p. 43)
+>
+> *(No item 120(a), mantida só a redação dada pela Revisão CPC 13; a anterior, que o PDF compilado ainda mostra, foi omitida.)*
+
+> [!tip]- Lupa: contribuição definida × benefício definido
+> **A ideia:** a pergunta é **quem fica com o risco** se o dinheiro do fundo não bastar. No CD fica com o empregado e a empresa só registra o que deve pagar no mês; no BD fica com a empresa, que precisa estimar a obrigação com cálculo atuarial.
+>
+> **Passo a passo** (exemplo ilustrativo (sem lastro)):
+> 1. CD: contribuição do mês de 2.000. `D Despesa com previdência privada 2.000 / C Contribuições a recolher 2.000`. Fim.
+> 2. BD: obrigação a valor presente 900.000, ativos do plano a valor justo 700.000 → passivo líquido de 200.000 no BP.
+> 3. No ano: custo do serviço e juros líquidos vão à DRE. Se a taxa de desconto cair e a obrigação subir 50.000, essa perda atuarial vai para **ORA** e nunca volta à DRE.
+>
+> **O erro clássico:** pôr ganho ou perda atuarial no resultado; dizer que remensuração em ORA é reciclada depois; descontar a valor presente o benefício de curto prazo; ou atribuir ao empregado o risco do plano BD.
+
+> [!info]- Ponte
+> - [[#- Demonstração do Resultado Abrangente (DRA); e]]: remensurações do BD são o exemplo clássico de ORA não reciclável.
+> - [[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]]: rescisão ligada a reestruturação (item 165(b)).
+
 ## - Contas do Patrimônio Líquido (Capital Social; Ações; Reservas...)
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -5655,6 +5714,57 @@ $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompa
 > [!info]- Ponte
 > - [[#- Investimentos MEP (CPC 18);|Investimentos MEP (CPC 18)]]: apuração do cálculo de equivalência patrimonial em coligadas e controladas e eliminação de lucros não realizados.
 > - [[#- Combinação de Negócios (CPC 15);|Combinação de Negócios (CPC 15)]]: mensuração do valor justo dos ativos líquidos adquiridos, mais-valia e goodwill na data da aquisição do controle.
+
+## - Negócios em Conjunto (CPC 19);
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Negócio em conjunto** é aquele em que duas ou mais partes têm **controle conjunto**, vinculadas por acordo contratual. Ele é uma **operação em conjunto** ou um **empreendimento controlado em conjunto (*joint venture*)** (itens 4 a 6, p. 2).
+- **Controle conjunto** é o compartilhamento contratual do controle, que só existe quando as decisões sobre as atividades relevantes exigem <mark style="background:#fff88f">consentimento unânime</mark> das partes que o compartilham (item 7, p. 2).
+- A classificação depende dos **direitos e obrigações** das partes (item 14, p. 3), não do nome do contrato:
+
+| | Operação em conjunto (*joint operation*) | Empreendimento controlado em conjunto (*joint venture*) |
+| --- | --- | --- |
+| Direito das partes | sobre os **ativos** e obrigações pelos **passivos** (item 15) | sobre os **ativos líquidos** (item 16) |
+| Nome das partes | operadores em conjunto | empreendedores em conjunto |
+| Contabilização | reconhece seus ativos, passivos, receitas e despesas e a sua parcela nos conjuntos (item 20) | **investimento pelo MEP** (CPC 18) (item 24) |
+
+- ⚠️ Negócio <mark style="background:#fff88f">sem veículo separado</mark> é sempre operação em conjunto (item B16, p. 10).
+
+> [!quote]- Texto literal: CPC 19 (R2), itens 4, 5, 7, 14 a 16, 20, 24 e B16 (CPC 19 R2)
+>
+> 4. Negócio em conjunto é um negócio do qual duas ou mais partes têm o controle conjunto. (p. 2)
+>
+> 5. Negócio em conjunto tem as seguintes características: (a) As partes integrantes estão vinculadas por acordo contratual (ver itens B2 a B4). (b) O acordo contratual dá a duas ou mais dessas partes integrantes o controle conjunto do negócio (ver itens 7 a 13). (p. 2)
+>
+> 7. Controle conjunto é o compartilhamento, contratualmente convencionado, do controle de negócio, que existe somente quando decisões sobre as atividades relevantes exigem o consentimento unânime das partes que compartilham o controle. (p. 2)
+>
+> 14. A entidade deve determinar o tipo de negócio em conjunto com o qual está envolvida. A classificação de negócio em conjunto como operação em conjunto (joint operation) ou como empreendimento controlado em conjunto (joint venture) depende dos direitos e obrigações das partes integrantes do negócio. (p. 3)
+>
+> 15. Operação em conjunto (joint operation) é um negócio em conjunto segundo o qual as partes integrantes que detêm o controle conjunto do negócio têm direitos sobre os ativos e têm obrigações pelos passivos relacionados ao negócio. Essas partes são denominadas de operadores em conjunto. (p. 3)
+>
+> 16. Empreendimento controlado em conjunto (joint venture) é um negócio em conjunto segundo o qual as partes que detêm o controle conjunto do negócio têm direitos sobre os ativos líquidos do negócio. Essas partes são denominadas de empreendedores em conjunto. (p. 3)
+>
+> 20. Operador em conjunto deve reconhecer, com relação aos seus interesses em operação em conjunto (joint operation): (a) seus ativos, incluindo sua parcela sobre quaisquer ativos detidos em conjunto; (b) seus passivos, incluindo sua parcela sobre quaisquer passivos assumidos em conjunto; (c) sua receita de venda da sua parcela sobre a produção advinda da operação em conjunto (joint operation); (d) sua parcela sobre a receita de venda da produção da operação em conjunto (joint operation); e (e) suas despesas, incluindo sua parcela sobre quaisquer despesas incorridas em conjunto. (p. 4)
+>
+> 24. Empreendedor em conjunto deve reconhecer seus interesses em empreendimento controlado em conjunto (joint venture) como investimento e deve contabilizar esse investimento utilizando o método da equivalência patrimonial, de acordo com o Pronunciamento Técnico CPC 18 - Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto, a menos que a entidade esteja isenta da aplicação do método da equivalência patrimonial, conforme especificado no Pronunciamento e se permitido legalmente. (p. 4–5)
+>
+> B16. O negócio em conjunto que não é estruturado por meio de veículo separado é uma operação em conjunto. Nesses casos, o acordo contratual estabelece os direitos das partes integrantes sobre os ativos e as obrigações pelos passivos relacionados ao negócio e os direitos das partes integrantes sobre as respectivas receitas e as obrigações pelas respectivas despesas. (p. 10)
+
+> [!tip]- Lupa: operação em conjunto × joint venture
+> **A ideia:** o que decide é a que a parte tem direito. Se tem direito aos bens e responde pelas dívidas, registra a sua parte de cada item, linha a linha. Se só tem direito ao resultado líquido de uma sociedade, registra um investimento.
+>
+> **Passo a passo:**
+> 1. Há controle conjunto (decisões relevantes por unanimidade)? Se não, não é CPC 19 (pode ser coligada, controlada ou instrumento financeiro).
+> 2. Existe veículo separado (uma sociedade)? Se não, é operação em conjunto.
+> 3. Se existe, a forma legal, o contrato e as circunstâncias dão às partes direitos sobre os ativos e obrigações pelos passivos? Operação em conjunto. Só sobre os ativos líquidos? *Joint venture* → MEP.
+>
+> Exemplo ilustrativo (sem lastro): duas empresas dividem meio a meio um oleoduto sem criar sociedade → cada uma registra 50% do oleoduto, das dívidas e dos custos.
+>
+> **O erro clássico:** consolidar proporcionalmente uma *joint venture* (o CPC 19 manda MEP) ou aplicar MEP a uma operação em conjunto.
+
+> [!info]- Ponte
+> - [[#- Investimentos MEP (CPC 18);]]: a *joint venture* é avaliada pelo MEP do CPC 18.
+> - [[#- Partes Relacionadas (CPC 05);]]: dois empreendedores não são partes relacionadas só por compartilharem o controle de uma *joint venture* (CPC 05, item 11(b)).
 
 ## - Investimentos MEP (CPC 18);
 - [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-17
@@ -7637,8 +7747,281 @@ A definição de equivalentes de caixa está no parágrafo acima. Relacionado: C
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** conceito — Arrendamento de curto prazo; a certa é "(E) Despesa, com base no prazo de duração do contrato."
 > **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q14]]
+
+### Alcance e isenções de reconhecimento (itens 3 a 8, B3 a B8)
+
+- Vale para **todos os arrendamentos**, inclusive subarrendamento, menos cinco exceções: exploração de minerais, petróleo e gás; ativo biológico do CPC 29 mantido por arrendatário; concessão da ICPC 01; licença de propriedade intelectual dada pelo arrendador (CPC 47); e direitos de licenciamento do CPC 04 (filmes, patentes, direitos autorais). Para outros intangíveis, o arrendatário **pode, mas não é obrigado** a aplicar o CPC 06 (CPC 06 R2, itens 3 e 4, p. 2).
+- <mark style="background:#fff88f">Isenção opcional do arrendatário</mark>: **arrendamento de curto prazo** e **ativo subjacente de baixo valor** podem ficar fora do BP. Os pagamentos vão para <mark style="background:#fff88f">despesa em base linear</mark> ao longo do prazo (ou outra base sistemática que represente melhor o benefício) (itens 5 e 6, p. 3).
+- **Curto prazo** = prazo de <mark style="background:#fff88f">12 meses ou menos</mark> na data de início. ⚠️ Contrato com **opção de compra nunca é de curto prazo** (Apêndice A, p. 18).
+- A escolha do curto prazo é feita **por classe de ativo subjacente**; a de baixo valor, **arrendamento por arrendamento** (item 8, p. 3). Modificação ou mudança de prazo num contrato de curto prazo faz dele um **novo arrendamento** (item 7, p. 3).
+- **Baixo valor**: mede-se pelo valor do ativo <mark style="background:#fff88f">quando novo</mark>, independentemente da idade do bem arrendado, em **base absoluta** (não importa o porte do arrendatário nem a materialidade). ⚠️ Veículo não se qualifica (o carro novo não é de baixo valor); ativo que será subarrendado também não. Exemplos do pronunciamento: computadores pessoais, tablets, pequenos móveis de escritório e telefones (itens B3 a B8, p. 21).
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 3 a 8, Apêndice A (curto prazo) e B3 a B8 (CPC 06 R2)
+>
+> 3. A entidade deve aplicar este pronunciamento a todos os arrendamentos, incluindo arrendamentos de ativos de direito de uso em subarrendamento, exceto para: (a) arrendamentos para explorar ou usar minerais, petróleo, gás natural e recursos não renováveis similares; (b) arrendamentos de ativos biológicos dentro do alcance do CPC 29 – Ativo Biológico e Produto Agrícola mantidos por arrendatário; (c) acordos de concessão de serviço dentro do alcance da ICPC 01 – Contratos de Concessão; (d) licenças de propriedade intelectual concedidas por arrendador dentro do alcance do CPC 47 – Receita de Contrato com Cliente; e (e) direitos detidos por arrendatário previstos em contratos de licenciamento dentro do alcance do CPC 04 – Ativo Intangível para itens como: filmes, gravações de vídeo, reproduções, manuscritos, patentes e direitos autorais. (p. 2)
+>
+> 4. O arrendatário pode, mas não é obrigado a, aplicar este pronunciamento a arrendamentos de ativos intangíveis que não sejam aqueles descritos no item 3(e). (p. 2)
+>
+> 5. O arrendatário pode decidir não aplicar os requisitos dos itens 22 a 49 a: (a) arrendamentos de curto prazo; e (b) arrendamentos para os quais o ativo subjacente é de baixo valor (conforme descrito nos itens B3 a B8). 6. Se o arrendatário decidir não aplicar os requisitos dos itens 22 a 49 a arrendamentos de curto prazo ou a arrendamentos para os quais o ativo subjacente é de baixo valor, o arrendatário deve reconhecer os pagamentos de arrendamento associados a esses arrendamentos como despesa em base linear ao longo do prazo do arrendamento ou em outra base sistemática. O arrendatário deve aplicar outra base sistemática se essa base representar melhor o padrão do benefício do arrendatário. 7. Se o arrendatário contabilizar arrendamentos de curto prazo aplicando o item 6, o arrendatário deve considerar o arrendamento como novo arrendamento para as finalidades deste pronunciamento se: (a) houver modificação do arrendamento; ou (b) houver qualquer alteração no prazo do arrendamento (por exemplo, o arrendatário exercer uma opção não incluída anteriormente em sua determinação do prazo do arrendamento). 8. A escolha de arrendamentos de curto prazo deve ser feita por classe de ativo subjacente ao qual se refere o direito de uso. Uma classe de ativo subjacente é o agrupamento de ativos subjacentes de natureza e uso similares nas operações da entidade. A escolha de arrendamentos para os quais o ativo subjacente é de baixo valor pode ser feita na base de arrendamento por arrendamento. (p. 3)
+>
+> Arrendamento de curto prazo é o arrendamento que, na data de início, possui o prazo de arrendamento de 12 meses ou menos. O arrendamento que contém opção de compra não é arrendamento de curto prazo. (p. 18)
+>
+> B3. Exceto conforme especificado no item B7, este pronunciamento permite que o arrendatário aplique o item 6 para contabilizar arrendamentos para os quais o ativo subjacente é de baixo valor. O arrendatário deve avaliar o valor do ativo subjacente com base no valor do ativo quando este é novo, independentemente da idade do ativo que está sendo arrendado. B4. A avaliação sobre se o ativo subjacente é de baixo valor deve ser realizada em base absoluta. Os arrendamentos de ativos de baixo valor qualificam-se para o tratamento contábil descrito no item 6, independentemente de se esses arrendamentos são materiais para o arrendatário. A avaliação não é afetada pelo porte, natureza ou circunstâncias do arrendatário. Consequentemente, espera-se que diferentes arrendatários cheguem às mesmas conclusões sobre se o ativo subjacente específico é de baixo valor. B5. O ativo subjacente pode ser de baixo valor somente se: (a) o arrendatário puder beneficiar-se do uso do ativo subjacente por si só ou juntamente com outros recursos que estiverem imediatamente disponíveis ao arrendatário; e (b) o ativo subjacente não for altamente dependente de outros ativos ou não estiver altamente inter-relacionado a outros ativos. B6. O arrendamento do ativo subjacente não se qualifica como arrendamento de baixo valor se a natureza do ativo é tal que, quando novo, o ativo não é normalmente de baixo valor. Por exemplo, arrendamentos de veículos não se qualificariam como arrendamentos de ativos de baixo valor porque o veículo novo normalmente não seria de baixo valor. B7. Se o arrendatário subarrenda o ativo, ou espera subarrendar o ativo, o arrendamento principal não se qualifica como arredamento de ativo de baixo valor. B8. Exemplos de ativos subjacentes de baixo valor podem incluir computadores pessoais, tablets, pequenos itens de mobiliário de escritório e telefones. (p. 21)
+
+> [!tip]- Lupa: quando o arrendatário pode lançar direto em despesa
+> **A ideia:** o CPC 06 põe quase todo arrendamento no balanço do arrendatário; as duas isenções existem para poupar trabalho em contratos curtos ou bens baratos, e são **opção**, não obrigação.
+>
+> **Passo a passo:**
+> 1. O contrato tem opção de compra? Se sim, **não** é curto prazo, mesmo que dure 6 meses.
+> 2. Prazo do arrendamento (com as prorrogações razoavelmente certas, item 18) ≤ 12 meses na data de início? É curto prazo.
+> 3. O bem, **novo**, é de baixo valor em termos absolutos (computador, telefone)? É baixo valor, ainda que a empresa seja pequena e o contrato seja relevante para ela.
+> 4. Usou a isenção: `D Despesa de arrendamento / C Caixa`, linear no prazo. Não nasce ativo de direito de uso nem passivo de arrendamento.
+>
+> Na FGV 2022 (SEFAZ-AM, Q14), o contrato de sete meses era de curto prazo e a resposta certa foi "despesa, com base no prazo de duração do contrato".
+>
+> **O erro clássico:** tratar a isenção como obrigatória ("deve reconhecer como despesa"), aplicar baixo valor a veículo, ou medir o "baixo valor" pelo bem usado ou pelo porte da empresa.
+
+> [!info]- Ponte
+> - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q14]]: a FGV cobrou exatamente a isenção de curto prazo (despesa pelo prazo do contrato).
+
+### Identificação, componentes e prazo do arrendamento (itens 9 a 21)
+
+- O contrato é (ou contém) arrendamento se <mark style="background:#fff88f">transmite o direito de controlar o uso de ativo identificado por um período, em troca de contraprestação</mark>. O período pode ser medido em quantidade de uso (ex.: unidades produzidas). Só se reavalia se os termos do contrato mudarem (itens 9 a 11, p. 3).
+- Componentes de arrendamento e de não arrendamento (ex.: manutenção) são separados; a contraprestação é alocada pelo preço individual relativo. **Expediente prático do arrendatário:** por classe de ativo, pode não separar e tratar tudo como um único componente de arrendamento (itens 12 a 16, p. 3–4).
+- **Prazo do arrendamento** = período não cancelável + períodos de <mark style="background:#fff88f">opção de prorrogar</mark> que o arrendatário esteja **razoavelmente certo de exercer** + períodos de <mark style="background:#fff88f">opção de rescindir</mark> que esteja **razoavelmente certo de não exercer** (item 18, p. 4).
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 9, 12, 15 e 18 (CPC 06 R2)
+>
+> 9. Na celebração de contrato, a entidade deve avaliar se o contrato é, ou contém, um arrendamento. O contrato é, ou contém, um arrendamento se ele transmite o direito de controlar o uso de ativo identificado por um período de tempo em troca de contraprestação. Os itens B9 a B31 estabelecem orientação sobre a avaliação se o contrato é, ou contém, um arrendamento. (p. 3)
+>
+> 12. Para o contrato que é, ou contém, um arrendamento, a entidade deve contabilizar cada componente do arrendamento dentro do contrato como arrendamento separadamente de componentes de não arrendamento do contrato, salvo se a entidade aplicar o expediente prático do item 15. Os itens B32 e B33 estabelecem orientação sobre como separar componentes do contrato. (p. 3)
+>
+> 15. Como expediente prático, o arrendatário pode escolher, por classe de ativo subjacente, não separar componentes de não arrendamento de componentes de arrendamento e, em vez disso, contabilizar cada componente de arrendamento e quaisquer componentes de não arrendamento associados como um único componente de arrendamento. O arrendatário não deve aplicar esse expediente prático a derivativos embutidos que atendem aos critérios no item 4.3.3 do CPC 48 – Instrumentos Financeiros. (p. 4)
+>
+> 18. A entidade deve determinar o prazo do arrendamento como o prazo não cancelável do arrendamento, juntamente com: (a) períodos cobertos por opção de prorrogar o arrendamento, se o arrendatário estiver razoavelmente certo de exercer essa opção; e (b) períodos cobertos por opção de rescindir o arrendamento, se o arrendatário estiver razoavelmente certo de não exercer essa opção. (p. 4)
+
+### Arrendatário: reconhecimento e mensuração inicial (itens 22 a 28)
+
+- Na data de início, o arrendatário reconhece <mark style="background:#fff88f">ativo de direito de uso</mark> e <mark style="background:#fff88f">passivo de arrendamento</mark> (item 22, p. 5). É o **modelo único**: para o arrendatário não existe mais a divisão financeiro × operacional.
+- **Passivo de arrendamento** = <mark style="background:#fff88f">valor presente dos pagamentos ainda não efetuados</mark>, descontados pela **taxa implícita** no arrendamento; se ela não puder ser determinada imediatamente, pela **taxa incremental sobre empréstimo** do arrendatário (item 26, p. 5).
+- Pagamentos que entram no passivo: (a) fixos (menos incentivos a receber); (b) variáveis que dependem de **índice ou taxa** (pelo índice da data de início); (c) valores esperados por **garantia de valor residual**; (d) preço da **opção de compra** razoavelmente certa; (e) **multa de rescisão**, se o prazo considerar a rescisão (item 27, p. 5–6). ⚠️ Variável que **não** depende de índice ou taxa (ex.: % das vendas) fica fora do passivo e vai ao resultado quando ocorre (item 38(b), p. 7).
+- **Ativo de direito de uso** = <mark style="background:#fff88f">custo</mark> (item 23), formado por: (a) passivo inicial; (b) pagamentos feitos até a data de início, menos incentivos recebidos; (c) custos diretos iniciais do arrendatário; (d) estimativa de custos de desmontagem, remoção e restauração (item 24, p. 5). A obrigação de desmontagem é mensurada pelo CPC 25 (item 25, p. 5).
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 22 a 27 (CPC 06 R2)
+>
+> 22. Na data de início, o arrendatário deve reconhecer o ativo de direito de uso e o passivo de arrendamento. (p. 5)
+>
+> 23. Na data de início, o arrendatário deve mensurar o ativo de direito de uso ao custo. (p. 5)
+>
+> 24. O custo do ativo de direito de uso deve compreender: (a) o valor da mensuração inicial do passivo de arrendamento, conforme descrito no item 26; (b) quaisquer pagamentos de arrendamento efetuados até a data de início, menos quaisquer incentivos de arrendamento recebidos; (c) quaisquer custos diretos iniciais incorridos pelo arrendatário; e (d) a estimativa de custos a serem incorridos pelo arrendatário na desmontagem e remoção do ativo subjacente, restaurando o local em que está localizado ou restaurando o ativo subjacente à condição requerida pelos termos e condições do arrendamento, salvo se esses custos forem incorridos para produzir estoques. O arrendatário incorre na obrigação por esses custos seja na data de início ou como consequência de ter usado o ativo subjacente durante um período específico. (p. 5)
+>
+> 26. Na data de início, o arrendatário deve mensurar o passivo de arrendamento ao valor presente dos pagamentos do arrendamento que não são efetuados nessa data. Os pagamentos do arrendamento devem ser descontados, utilizando a taxa de juros implícita no arrendamento, se essa taxa puder ser determinada imediatamente. Se essa taxa não puder ser determinada imediatamente, o arrendatário deve utilizar a taxa incremental sobre empréstimo do arrendatário. (p. 5)
+>
+> 27. Na data de início, os pagamentos do arrendamento incluídos na mensuração do passivo de arrendamento compreendem os seguintes pagamentos, para o direito de utilizar o ativo subjacente durante o prazo do arrendamento, os quais não são efetuados na data de início: (a) pagamentos fixos (incluindo pagamentos fixos na essência, conforme descrito no item B42), menos quaisquer incentivos de arrendamento a receber; (b) pagamentos variáveis de arrendamento, que dependem de índice ou de taxa, inicialmente mensurados utilizando o índice ou a taxa da data de início (conforme descrito no item 28); (c) valores que se espera que sejam pagos pelo arrendatário, de acordo com as garantias de valor residual; (d) o preço de exercício da opção de compra se o arrendatário estiver razoavelmente certo de exercer essa opção (avaliado considerando os fatores descritos nos itens B37 a B40); e (e) pagamentos de multas por rescisão do arrendamento, se o prazo do arrendamento refletir o arrendatário exercendo a opção de rescindir o arrendamento. (p. 5–6)
+
+> [!tip]- Lupa: o lançamento inicial do arrendatário
+> **A ideia:** o arrendatário passa a mostrar no BP o que de fato tem: o direito de usar o bem (ativo) e a dívida dos aluguéis futuros a valor presente (passivo).
+>
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): 3 parcelas anuais postecipadas de 10.000, taxa incremental de 10% a.a., custo direto inicial de 500 pago à vista.
+> 1. Passivo = 10.000/1,1 + 10.000/1,1² + 10.000/1,1³ ≈ 24.869.
+> 2. Ativo de direito de uso = 24.869 + 500 (custo direto) = 25.369.
+> 3. `D Ativo de direito de uso 25.369 / C Passivo de arrendamento 24.869 / C Caixa 500`.
+> 4. Se houvesse obrigação de desmontar o bem ao final, o valor presente dessa estimativa entraria a débito no ativo e a crédito numa provisão (CPC 25).
+>
+> **O erro clássico:** pôr no passivo a soma nominal das parcelas (30.000), somar o custo direto inicial ao **passivo** em vez do ativo, ou incluir pagamento variável por % de vendas no passivo.
+
+> [!info]- Ponte
+> - [[#- Ajuste a Valor Presente (CPC 12); e]]: o passivo de arrendamento é um caso de valor presente de fluxo futuro.
+> - [[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]]: a estimativa de desmontagem do item 24(d) é mensurada pelo CPC 25.
+
+### Arrendatário: mensuração subsequente (itens 29 a 38)
+
+- **Ativo:** pelo <mark style="background:#fff88f">método de custo</mark> (custo − depreciação − perda por impairment ± remensuração do passivo) (itens 29 e 30, p. 6). Se a entidade usa **valor justo** para propriedade para investimento, aplica-o também ao direito de uso que seja propriedade para investimento; se usa reavaliação numa classe do imobilizado (se permitido por lei), pode aplicá-la aos direitos de uso dessa classe (itens 34 e 35, p. 6–7).
+- **Depreciação** (CPC 27): se o contrato <mark style="background:#fff88f">transfere a propriedade</mark> ao final ou a opção de compra é razoavelmente certa → até o fim da **vida útil do ativo subjacente**; nos demais casos → até o **menor** entre o fim da vida útil do direito de uso e o fim do prazo do arrendamento (item 32, p. 6). Impairment pelo CPC 01 (item 33).
+- **Passivo:** <mark style="background:#fff88f">aumenta pelos juros</mark>, diminui pelos pagamentos e é remensurado nas reavaliações e modificações (item 36, p. 7). Os juros produzem **taxa periódica constante** sobre o saldo remanescente (item 37, p. 7).
+- Vão ao resultado: os juros do passivo e os pagamentos variáveis que não entraram no passivo (item 38, p. 7).
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 29 a 38 (CPC 06 R2)
+>
+> 29. Após a data de início, o arrendatário deve mensurar o ativo de direito de uso, utilizando o método de custo, salvo se utilizar um dos modelos de mensuração descritos nos itens 34 e 35. (p. 6)
+>
+> 30. Para aplicar o método de custo, o arrendatário deve mensurar o ativo de direito de uso ao custo: (a) menos qualquer depreciação acumulada e quaisquer perdas acumuladas por redução ao valor recuperável; e (b) corrigido por qualquer remensuração do passivo de arrendamento especificada no item 36(c). (p. 6)
+>
+> 32. Se o arrendamento transferir a propriedade do ativo subjacente ao arrendatário ao fim do prazo do arrendamento, ou se o custo do ativo de direito de uso refletir que o arrendatário exercerá a opção de compra, o arrendatário deve depreciar o ativo de direito de uso desde a data de início até o fim da vida útil do ativo subjacente. De outro modo, o arrendatário deve depreciar o ativo de direito de uso desde a data de início até o que ocorrer primeiro entre o fim da vida útil do ativo de direito de uso ou o fim do prazo de arrendamento. (p. 6)
+>
+> 34. Se o arrendatário aplicar o método de valor justo no CPC 28 – Propriedade para Investimento à sua propriedade para investimento, o arrendatário também deve aplicar esse método de valor justo aos ativos de direito de uso que atendem à definição de propriedade para investimento no CPC 28. (p. 6)
+>
+> 36. Após a data de início, o arrendatário deve mensurar o passivo de arrendamento: (a) aumentando o valor contábil para refletir os juros sobre o passivo de arrendamento; (b) reduzindo o valor contábil para refletir os pagamentos do arrendamento efetuados; e (c) remensurando o valor contábil para refletir qualquer reavaliação ou modificações do arrendamento, especificadas nos itens 39 a 46, ou para refletir pagamentos fixos na essência revisados (ver item B42). (p. 7)
+>
+> 37. Os juros sobre o passivo de arrendamento em cada período, durante o prazo do arrendamento, deve ser o valor que produz a taxa de juros periódica constante sobre o saldo remanescente do passivo de arrendamento. A taxa de juros periódica é a taxa de desconto descrita no item 26 ou, se aplicável, a taxa de desconto revisada, descrita nos itens 41, 43 ou 45(c). (p. 7)
+>
+> 38. Após a data de início, o arrendatário deve reconhecer no resultado, salvo se os custos forem incluídos no valor contábil de outro ativo mediante utilização de outros pronunciamentos aplicáveis: (a) juros sobre o passivo de arrendamento; e (b) pagamentos variáveis de arrendamento não incluídos na mensuração do passivo de arrendamento no período em que ocorre o evento ou a condição que gera esses pagamentos. (p. 7)
+
+> [!tip]- Lupa: depreciação do direito de uso e juros do passivo
+> **A ideia:** depois do lançamento inicial, o ativo e o passivo seguem caminhos separados. O ativo se deprecia como imobilizado; o passivo se comporta como um empréstimo.
+>
+> **Passo a passo** (continua o exemplo ilustrativo (sem lastro) da lupa anterior: ativo 25.369, passivo 24.869, 3 anos, 10%; sem opção de compra; vida útil do bem 8 anos):
+> 1. Prazo da depreciação: não há transferência nem opção de compra → menor entre 3 anos (prazo) e 8 anos (vida útil) = 3 anos. Depreciação anual = 25.369/3 ≈ 8.456.
+> 2. Ano 1, juros = 24.869 × 10% ≈ 2.487. `D Despesa financeira 2.487 / C Passivo de arrendamento 2.487`.
+> 3. Pagamento: `D Passivo de arrendamento 10.000 / C Caixa 10.000`. Saldo ≈ 24.869 + 2.487 − 10.000 = 17.356.
+> 4. Na DRE do ano 1: depreciação 8.456 + juros 2.487 = 10.943, mais que o aluguel de 10.000. A despesa total é **maior no início** e cai com os juros.
+>
+> **O erro clássico:** depreciar pela vida útil do bem quando não há opção de compra nem transferência; lançar o pagamento inteiro como despesa; ou achar que a despesa total é linear como o aluguel antigo.
+
+> [!info]- Ponte
+> - [[#- Imobilizado (CPC 27);]]: a depreciação do direito de uso segue o CPC 27.
+> - [[#- Redução ao Valor Recuperável (CPC 01);]]: o direito de uso faz teste de impairment.
+> - [[#- Propriedades para Investimento]]: direito de uso que é propriedade para investimento segue o método de valor justo da entidade (item 34).
+
+### Arrendatário: remensuração e modificação (itens 39 a 46)
+
+- A remensuração do passivo **ajusta o ativo de direito de uso**; se o ativo chegar a zero, o excesso vai ao resultado (item 39, p. 7).
+
+| Evento | Taxa de desconto | Item |
+| --- | --- | --- |
+| Mudança no **prazo** ou na avaliação da **opção de compra** | **revisada** | 40 e 41 (p. 7) |
+| Mudança na **garantia de valor residual** ou em **índice/taxa** dos pagamentos | **inalterada** (salvo juros flutuantes) | 42 e 43 (p. 7–8) |
+| **Modificação** que não é arrendamento separado | **revisada** | 45 (p. 8) |
+
+- Modificação vira **arrendamento separado** quando acrescenta o direito de usar mais ativos **e** a contraprestação aumenta de forma compatível com o preço individual (item 44, p. 8). Modificação que **reduz o alcance** reduz o ativo, e o ganho ou perda da rescisão parcial vai ao resultado (item 46, p. 8).
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 39, 40, 43, 44 e 46 (CPC 06 R2)
+>
+> 39. Após a data de início, o arrendatário deve aplicar os itens 40 a 43 para remensurar o passivo de arrendamento para refletir as alterações nos pagamentos do arrendamento. O arrendatário deve reconhecer o valor da remensuração do passivo de arrendamento como ajuste ao ativo de direito de uso. Contudo, se o valor contábil do ativo de direito de uso for reduzido a zero e houver uma redução adicional na mensuração do passivo de arrendamento, o arrendatário deve reconhecer qualquer valor remanescente da remensuração no resultado. (p. 7)
+>
+> 40. O arrendatário deve remensurar o passivo de arrendamento descontando os pagamentos de arrendamento revisados, utilizando a taxa de desconto revisada, se: (a) houver alteração no prazo do arrendamento, conforme descrito nos itens 20 e 21. O arrendatário deve determinar os pagamentos de arrendamento revisados com base no prazo do arrendamento revisado; ou (b) houver alteração na avaliação da opção de compra do ativo subjacente, avaliada considerando os eventos e circunstâncias descritos nos itens 20 e 21 no contexto da opção de compra. O arrendatário deve determinar os pagamentos de arrendamento revisados para refletir a alteração nos valores a pagar previstos na opção de compra. (p. 7)
+>
+> 43. Ao aplicar o item 42, o arrendatário deve utilizar a taxa de desconto inalterada, salvo se a alteração nos pagamentos de arrendamento resultar de alteração nas taxas de juros flutuantes. Nesse caso, o arrendatário deve utilizar a taxa de desconto revisada que reflita as alterações na taxa de juros. (p. 8)
+>
+> 44. O arrendatário deve contabilizar a modificação do arrendamento como arrendamento separado se: (a) a modificação aumentar o alcance do arrendamento ao acrescentar o direito de utilizar um ou mais ativos subjacentes; e (b) a contraprestação pelo arrendamento aumentar em valor compatível com o preço individual para o aumento no alcance e quaisquer ajustes apropriados a esse preço individual para refletir as circunstâncias do contrato específico. (p. 8)
+>
+> 46. Para a modificação do arrendamento que não seja contabilizada como arrendamento separado, o arrendatário deve contabilizar a remensuração do passivo de arrendamento: (a) reduzindo o valor contábil do ativo de direito de uso para refletir a rescisão parcial ou total do arrendamento para modificações do arrendamento que reduzam o alcance do arrendamento. O arrendatário deve reconhecer no resultado qualquer ganho ou perda referente à rescisão parcial ou total do arrendamento; (b) realizando o ajuste correspondente ao ativo de direito de uso para todas as outras modificações do arrendamento. (p. 8)
+
+### Arrendatário: apresentação (itens 47 a 50)
+
+- **BP:** direito de uso e passivo de arrendamento separados dos demais, no balanço ou nas notas. Se não separar, o direito de uso fica na mesma rubrica em que estaria o bem se fosse próprio, com divulgação das rubricas; direito de uso que é propriedade para investimento aparece como propriedade para investimento (itens 47 e 48, p. 9).
+- **DRE:** <mark style="background:#fff88f">juros do passivo separados da depreciação</mark> do direito de uso; os juros são despesa financeira (item 49, p. 9).
+
+**DFC do arrendatário (item 50, p. 9)**
+
+| Pagamento | Atividade |
+| --- | --- |
+| Principal do passivo de arrendamento | **financiamento** |
+| Juros do passivo de arrendamento | conforme o CPC 03 para juros pagos |
+| Curto prazo, baixo valor e variáveis fora do passivo | **operacional** |
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 47 a 50 (CPC 06 R2)
+>
+> 47. O arrendatário deve apresentar no balanço patrimonial ou divulgar nas notas explicativas: (a) ativos de direito de uso separadamente de outros ativos. Se o arrendatário não apresentar ativos de direito de uso separadamente no balanço patrimonial, o arrendatário deve: (i) incluir ativos de direito de uso na mesma rubrica que aquela em que os ativos subjacentes correspondentes seriam apresentados se fossem próprios; e (ii) divulgar quais rubricas no balanço patrimonial incluem esses ativos de direito de uso; (b) passivos de arrendamento separadamente de outros passivos. Se o arrendatário não apresentar passivos de arrendamento separadamente no balanço patrimonial, o arrendatário deve divulgar quais rubricas no balanço patrimonial incluem esses passivos. (p. 9)
+>
+> 48. O requisito do item 47(a) não se aplica a ativos de direito de uso que atendem à definição de propriedade para investimento, que devem ser apresentados no balanço patrimonial como propriedade para investimento. (p. 9)
+>
+> 49. Na demonstração do resultado e de outros resultados abrangentes, o arrendatário deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de depreciação para o ativo de direito de uso. Despesas de juros sobre o passivo de arrendamento são um componente de despesas financeiras, em que o item 82(b) do CPC 26 – Apresentação de Demonstrações Contábeis requer que seja apresentado separadamente na demonstração do resultado e de outros resultados abrangentes. (p. 9)
+>
+> 50. Na demonstração dos fluxos de caixa, o arrendatário deve classificar: (a) pagamentos à vista para a parcela do principal do passivo de arrendamento dentro de atividades de financiamento; (b) pagamentos à vista para a parcela dos juros do passivo de arrendamento, aplicando os requisitos do CPC 03 – Demonstração dos Fluxos de Caixa para juros pagos; e (c) pagamentos do arrendamento de curto prazo, pagamentos de arrendamentos de ativos de baixo valor e pagamentos variáveis de arrendamento não incluídos na mensuração do passivo de arrendamento dentro de atividades operacionais. (p. 9–10)
+
+> [!info]- Ponte
+> - [[#- Demonstração de Fluxo de Caixa (CPC 03)]]: a classificação dos juros pagos segue a opção do CPC 03; o principal vai sempre para financiamento.
+
+### Arrendador: financeiro × operacional (itens 61 a 97)
+
+- O arrendador <mark style="background:#fff88f">continua classificando</mark> cada arrendamento: **financeiro** se transfere substancialmente todos os riscos e benefícios da propriedade; **operacional** se não transfere (itens 61 e 62, p. 11). Decide a **essência**, não a forma do contrato (item 63).
+- Situações que normalmente levam ao financeiro (item 63, p. 11–12): (a) transferência da propriedade ao final; (b) opção de compra por preço bem abaixo do valor justo, razoavelmente certa; (c) prazo equivalente à **maior parte da vida econômica**; (d) valor presente dos recebimentos ≈ **totalidade do valor justo**; (e) bem tão especializado que só o arrendatário usa sem grandes modificações. Indicadores adicionais no item 64 (perdas do cancelamento arcadas pelo arrendatário; ganho ou perda no residual com o arrendatário; período secundário com aluguel bem abaixo do mercado).
+- A classificação é feita na **celebração** e só se reavalia se houver **modificação**; mudança de estimativa (vida econômica, residual) ou de circunstância (inadimplência) não reclassifica (item 66, p. 12).
+- **Financeiro:** o arrendador reconhece um <mark style="background:#fff88f">recebível pelo investimento líquido</mark> no arrendamento, pela taxa implícita, com os custos diretos iniciais já incluídos (itens 67 a 69, p. 12). Receita financeira à taxa de retorno periódica constante (item 75, p. 14).
+- **Fabricante ou revendedor** (financeiro): reconhece na data de início a receita (valor justo do bem ou, se menor, o valor presente dos recebimentos à taxa de mercado), o custo de venda e o resultado, como numa venda direta; com taxa artificialmente baixa, limita o ganho ao da taxa de mercado; os custos de obter o contrato vão para despesa (itens 71 a 74, p. 13).
+- **Operacional:** o bem <mark style="background:#fff88f">fica no BP do arrendador</mark>, conforme sua natureza, e é depreciado normalmente; os recebimentos são **receita linear** (ou outra base sistemática); custos diretos iniciais somam-se ao bem e viram despesa ao longo do prazo; fabricante ou revendedor **não** reconhece ganho de venda (itens 81 a 88, p. 14–15).
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 61 a 63, 66, 67, 75, 81 e 86 (CPC 06 R2)
+>
+> 61. O arrendador deve classificar cada um de seus arrendamentos como arrendamento operacional ou arrendamento financeiro. (p. 11)
+>
+> 62. O arrendamento é classificado como arrendamento financeiro se transferir substancialmente todos os riscos e benefícios inerentes à propriedade do ativo subjacente. O arrendamento é classificado como arrendamento operacional se não transferir substancialmente todos os riscos e benefícios inerentes à propriedade do ativo subjacente. (p. 11)
+>
+> 63. O fato de o arrendamento ser arrendamento financeiro ou arrendamento operacional depende da essência da transação, em vez da forma do contrato. A seguir, exemplos de situações que, individualmente ou em combinação, normalmente levariam o arredamento a ser classificado como arrendamento financeiro: (a) o arrendamento transfere a propriedade do ativo subjacente ao arrendatário ao final do prazo do arrendamento; (b) o arrendatário tem a opção de comprar o ativo subjacente a preço que se espera que seja suficientemente mais baixo do que o valor justo na data em que a opção se tornar exercível, para que seja razoavelmente certo, na data de celebração do arrendamento, que a opção será exercida; (c) o prazo do arrendamento é equivalente à maior parte da vida econômica do ativo subjacente, mesmo se a propriedade não for transferida; (d) na data da celebração do arrendamento, o valor presente dos recebimentos do arrendamento equivale substancialmente à totalidade do valor justo do ativo subjacente; e (e) o ativo subjacente é de natureza tão especializada que somente o arrendatário pode usá-lo sem modificações importantes. (p. 11–12)
+>
+> 66. A classificação do arrendamento é feita na data de celebração do arrendamento e é reavaliada somente se houver modificação do arrendamento. Alterações nas estimativas (por exemplo, alterações nas estimativas da vida econômica ou do valor residual do ativo subjacente) ou alterações nas circunstâncias (por exemplo, inadimplência por parte do arrendatário) não originam nova classificação do arrendamento para fins contábeis. (p. 12)
+>
+> 67. Na data de início, o arrendador deve reconhecer os ativos mantidos em arrendamento financeiro em seu balanço patrimonial e deve apresentá-los como recebível ao valor equivalente ao investimento líquido no arrendamento. (p. 12)
+>
+> 75. O arrendador deve reconhecer a receita financeira ao longo do prazo do arrendamento, com base em padrão que reflita a taxa de retorno periódica constante sobre o investimento líquido do arrendador no arrendamento. (p. 14)
+>
+> 81. O arrendador deve reconhecer os recebimentos de arrendamento decorrentes de arrendamentos operacionais como receita pelo método linear ou em outra base sistemática. O arrendador deve aplicar outra base sistemática, se essa base representar melhor o padrão em que o benefício do uso do ativo subjacente é diminuído. (p. 14)
+>
+> 86. O arrendador fabricante ou revendedor não deve reconhecer nenhum ganho na venda na celebração de arrendamento operacional, pois essa operação não é equivalente a uma venda. (p. 15)
+
+> [!tip]- Lupa: a assimetria arrendatário × arrendador
+> **A ideia:** o CPC 06 (R2) mudou só um lado. O arrendatário tem modelo único (tudo no BP, salvo as isenções); o arrendador manteve a divisão antiga entre financeiro e operacional.
+>
+> **Passo a passo para classificar no arrendador:**
+> 1. Procure os sinais do item 63: transferência da propriedade, opção de compra barata, prazo ≈ vida econômica, VP ≈ valor justo, bem especializado.
+> 2. Algum deles, na essência, transfere riscos e benefícios? Financeiro: sai o bem e entra o recebível (investimento líquido); a receita é financeira, pela taxa constante.
+> 3. Nenhum transfere? Operacional: o bem continua no ativo do arrendador e é depreciado; o aluguel é receita linear.
+>
+> **O erro clássico:** dizer que o arrendatário classifica o contrato como operacional e lança aluguel em despesa (só cabe nas isenções); dizer que o arrendador também usa modelo único; ou reclassificar por mudança de estimativa.
+
+> [!info]- Ponte
+> - [[#- Receita com Contrato com Cliente (CPC 47)]]: fabricante ou revendedor reconhece o resultado na venda pela mesma política das vendas diretas (item 71(c)).
+
+### Venda e retroarrendamento (sale and leaseback) (itens 98 a 103)
+
+- Primeiro se pergunta se a transferência é **venda pelo CPC 47** (obrigação de performance satisfeita) (item 99, p. 16).
+- **É venda:** o vendedor-arrendatário mede o direito de uso pela proporção do valor contábil anterior que reteve e <mark style="background:#fff88f">reconhece ganho ou perda só sobre os direitos transferidos</mark>; o comprador-arrendador contabiliza a compra e aplica as regras do arrendador (item 100, p. 16–17). Preço ou aluguel fora de mercado: termos abaixo do mercado = pagamento antecipado; acima = financiamento adicional (item 101, p. 17).
+- **Não é venda:** o vendedor <mark style="background:#fff88f">mantém o ativo</mark> e reconhece **passivo financeiro** pelo valor recebido; o comprador reconhece **ativo financeiro**, ambos pelo CPC 48 (item 103, p. 17).
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 99 a 101 e 103 (CPC 06 R2)
+>
+> 99. A entidade deve aplicar os requisitos para determinar quando a obrigação de performance estará satisfeita com base no CPC 47, para determinar se a transferência do ativo deve ser contabilizada como venda desse ativo. (p. 16)
+>
+> 100. Se a transferência do ativo pelo vendedor-arrendatário satisfizer aos requisitos do CPC 47 para ser contabilizada como venda do ativo: (a) o vendedor-arrendatário deve mensurar o ativo de direito de uso resultante do retroarrendamento proporcionalmente ao valor contábil anterior do ativo referente ao direito de uso retido pelo vendedor-arrendatário. Consequentemente, o vendedorarrendatário deve reconhecer somente o valor de qualquer ganho ou perda referente aos direitos transferidos ao comprador-arrendador; (b) o comprador-arrendador deve contabilizar a compra do ativo utilizando os pronunciamentos aplicáveis, e o arrendamento, aplicando os requisitos de contabilização do arrendador deste pronunciamento. 101. Se o valor justo da contraprestação pela venda do ativo não equivale ao valor justo do ativo, ou se os pagamentos pelo arrendamento não são a taxas de mercado, a entidade deve fazer os seguintes ajustes para mensurar os rendimentos da venda ao valor justo: (a) quaisquer termos abaixo do mercado devem ser contabilizados como pagamentos antecipados de pagamentos do arrendamento; e (b) quaisquer condições acima do mercado devem ser contabilizadas como financiamento adicional fornecido pelo comprador-arrendador ao vendedor-arrendatário. (p. 16–17)
+>
+> 103. Se a transferência do ativo pelo vendedor-arrendatário não satisfizer aos requisitos do CPC 47 para ser contabilizado como venda do ativo: (a) o vendedor-arrendatário deve continuar a reconhecer o ativo transferido e deve reconhecer o passivo financeiro equivalente aos rendimentos da transferência. Ele deve contabilizar o passivo financeiro, aplicando o CPC 48; (b) o comprador-arrendador não deve reconhecer o ativo transferido e deve reconhecer o ativo financeiro equivalente aos rendimentos da transferência. Ele deve contabilizar o ativo financeiro, aplicando o CPC 48. (p. 17)
+
+> [!info]- Ponte
+> - [[#- Instrumentos Financeiros (CPC 48);]]: quando não há venda, a operação vira passivo e ativo financeiros pelo CPC 48.
+> - [[#- Receita com Contrato com Cliente (CPC 47)]]: o teste de "é venda?" é o da transferência de controle do CPC 47.
 ## - Partes Relacionadas (CPC 05);
 - [ ] status [dom:: 2] [peso:: 3]
+
+- **Parte relacionada** é a pessoa ou entidade relacionada com a entidade que reporta (item 9, p. 3–4). **Pessoa** (ou membro próximo da família): tem <mark style="background:#fff88f">controle pleno ou compartilhado</mark>, **influência significativa** ou é do **pessoal-chave da administração** da entidade ou da controladora. **Entidade**: mesmo grupo econômico; coligada ou *joint venture*; ambas sob controle conjunto de uma terceira; uma sob controle conjunto de terceira e a outra coligada dela; plano de benefício pós-emprego dos empregados; controlada por pessoa do grupo (a); entidade que fornece pessoal-chave da administração.
+- **Transação com parte relacionada** é a transferência de recursos, serviços ou obrigações, **independentemente de ser cobrado preço**. **Membros próximos da família**: filhos, cônjuge ou companheiro(a), filhos do cônjuge e dependentes (item 9, p. 4).
+- Olha-se a <mark style="background:#fff88f">essência do relacionamento, não a forma legal</mark> (item 10, p. 5–6).
+- ⚠️ **Não são** partes relacionadas por si sós (item 11, p. 6): duas entidades só por terem administrador em comum; dois empreendedores só por compartilharem o controle de uma *joint venture*; financiadores, sindicatos, prestadoras de serviço público e órgãos do Estado, só pelos negócios normais; cliente, fornecedor, franqueador, distribuidor com volume significativo de negócios, só pela dependência econômica.
+- O relacionamento controladora–controlada é divulgado <mark style="background:#fff88f">mesmo sem transação</mark>, com o nome da controladora direta e da controladora final (item 13, p. 6).
+- **Remuneração do pessoal-chave**: total e por categoria — curto prazo, pós-emprego, outros de longo prazo, rescisão e remuneração baseada em ações (item 17, p. 7).
+- **Havendo transação**: natureza do relacionamento + no mínimo montante das transações, saldos (prazos, condições, garantias), perdas estimadas sobre os saldos e despesa com dívidas incobráveis do período (item 18, p. 7–8).
+- Isenção do item 18 para transações com **ente estatal** que controla ou influencia a entidade e com outras entidades sob o mesmo ente (item 25, p. 9).
+
+> [!quote]- Texto literal: CPC 05 (R1), itens 9 (definições), 10, 11, 13, 17 e 18 (CPC 05 R1)
+>
+> Parte relacionada é a pessoa ou a entidade que está relacionada com a entidade que está elaborando suas demonstrações contábeis (neste Pronunciamento Técnico, tratada como “entidade que reporta a informação”). (a) Uma pessoa, ou um membro próximo de sua família, está relacionada com a entidade que reporta a informação se: (i) tiver o controle pleno ou compartilhado da entidade que reporta a informação; (ii) tiver influência significativa sobre a entidade que reporta a informação; ou (iii) for membro do pessoal chave da administração da entidade que reporta a informação ou da controladora da entidade que reporta a informação. (b) Uma entidade está relacionada com a entidade que reporta a informação se qualquer das condições abaixo for observada: (i) a entidade e a entidade que reporta a informação são membros do mesmo grupo econômico (o que significa dizer que a controladora e cada controlada são interrelacionadas, bem como as entidades sob controle comum são relacionadas entre si); (ii) a entidade é coligada ou controlada em conjunto (joint venture) de outra entidade (ou coligada ou controlada em conjunto de entidade membro de grupo econômico do qual a outra entidade é membro); (iii) ambas as entidades estão sob o controle conjunto (joint ventures) de uma terceira entidade; (iv) uma entidade está sob o controle conjunto (joint venture) de uma terceira entidade e a outra entidade for coligada dessa terceira entidade; (v) a entidade é um plano de benefício pós-emprego cujos beneficiários são os empregados de ambas as entidades, a que reporta a informação e a que está relacionada com a que reporta a informação. Se a entidade que reporta a informação for ela própria um plano de benefício pós-emprego, os empregados que contribuem com a mesma serão também considerados partes relacionadas com a entidade que reporta a informação; (vi) a entidade é controlada, de modo pleno ou sob controle conjunto, por uma pessoa identificada na letra (a); (vii) uma pessoa identificada na letra (a)(i) tem influência significativa sobre a entidade, ou for membro do pessoal chave da administração da entidade (ou de controladora da entidade); (viii) a entidade, ou qualquer membro de grupo do qual ela faz parte, fornece serviços de pessoal-chave da administração da entidade que reporta ou à controladora da entidade que reporta. (Incluído pela Revisão CPC 06) Transação com parte relacionada é a transferência de recursos, serviços ou obrigações entre uma entidade que reporta a informação e uma parte relacionada, independentemente de ser cobrado um preço em contrapartida. Membros próximos da família de uma pessoa são aqueles membros da família dos quais se pode esperar que exerçam influência ou sejam influenciados pela pessoa nos negócios desses membros com a entidade e incluem: (a) os filhos da pessoa, cônjuge ou companheiro(a); (b) os filhos do cônjuge da pessoa ou de companheiro(a); e (c) dependentes da pessoa, de seu cônjuge ou companheiro(a). (p. 3–4)
+>
+> 10. Ao considerar cada um dos possíveis relacionamentos com partes relacionadas, a atenção deve ser direcionada para a essência do relacionamento e não meramente para sua forma legal. (p. 5–6)
+>
+> 11. No contexto deste Pronunciamento Técnico, não são partes relacionadas: (a) duas entidades simplesmente por terem administrador ou outro membro do pessoal chave da administração em comum, ou porque um membro do pessoal chave da administração da entidade exerce influência significativa sobre a outra entidade; (b) dois empreendedores em conjunto simplesmente por compartilharem o controle conjunto sobre um empreendimento controlado em conjunto (joint venture); (Alterada pela Revisão CPC 03) (c) (i) entidades que proporcionam financiamentos; (ii) sindicatos; (iii) entidades prestadoras de serviços públicos; e (iv) departamentos e agências de Estado que não controlam, de modo pleno ou em conjunto, ou exercem influência significativa sobre a entidade que reporta a informação, simplesmente em virtude dos seus negócios normais com a entidade (mesmo que possam afetar a liberdade de ação da entidade ou participar no seu processo de tomada de decisões); (d) cliente, fornecedor, franqueador, concessionário, distribuidor ou agente geral com quem a entidade mantém volume significativo de negócios, meramente em razão da resultante dependência econômica. (p. 6)
+>
+> 13. Os relacionamentos entre controladora e suas controladas devem ser divulgados independentemente de ter havido ou não transações entre essas partes relacionadas. A entidade deve divulgar o nome da sua controladora direta e, se for diferente, da controladora final. Se nem a controladora direta tampouco a controladora final elaborarem demonstrações contábeis consolidadas disponíveis para o público, o nome da controladora do nível seguinte da estrutura societária que proceder à elaboração de ditas demonstrações também deve ser divulgado. (p. 6)
+>
+> 17. A entidade deve divulgar a remuneração do pessoal chave da administração no total e para cada uma das seguintes categorias: (a) benefícios de curto prazo a empregados e administradores; (b) benefícios pós-emprego; (c) outros benefícios de longo prazo; (d) benefícios de rescisão de contrato de trabalho; e (e) remuneração baseada em ações. (p. 7)
+>
+> 18. Se a entidade tiver realizado transações entre partes relacionadas durante os períodos cobertos pelas demonstrações contábeis, a entidade deve divulgar a natureza do relacionamento entre as partes relacionadas, assim como as informações sobre as transações e saldos existentes, incluindo compromissos, necessárias para a compreensão dos usuários do potencial efeito desse relacionamento nas demonstrações contábeis. Esses requisitos de divulgação são adicionais aos referidos no item 17. No mínimo, as divulgações devem incluir: (a) montante das transações; (b) montante dos saldos existentes, incluindo compromissos, e: (i) seus prazos e condições, incluindo eventuais garantias, e a natureza da contrapartida a ser utilizada na liquidação; e (ii) detalhes de quaisquer garantias dadas ou recebidas; (c) provisão para créditos de liquidação duvidosa relacionada com o montante dos saldos existentes; e (d) despesa reconhecida durante o período relacionada a dívidas incobráveis ou de liquidação duvidosa de partes relacionadas. (p. 7–8)
+>
+> *(No item 11(b), mantida só a redação dada pela Revisão CPC 03; a anterior, que o PDF compilado ainda mostra, foi omitida.)*
+
+> [!tip]- Lupa: é ou não é parte relacionada?
+> **A ideia:** a norma quer mostrar ao usuário quem pode fazer a entidade negociar fora de condições de mercado. Por isso o critério é poder (controle, controle conjunto, influência significativa, gestão), não o volume de negócios.
+>
+> **Passo a passo:**
+> 1. Há controle, controle conjunto ou influência significativa, direta ou por familiar próximo? Parte relacionada.
+> 2. A pessoa é do pessoal-chave da administração da entidade ou da controladora? Parte relacionada.
+> 3. A ligação é só comercial ou financeira (banco, grande cliente, fornecedor exclusivo, sindicato) ou só um administrador em comum? **Não** é, pelo item 11.
+> 4. É controladora × controlada? Divulga o relacionamento mesmo sem nenhuma transação.
+>
+> **O erro clássico:** tratar o cliente de quem a entidade depende economicamente como parte relacionada, ou achar que sem preço cobrado não há transação a divulgar.
+
+> [!info]- Ponte
+> - [[#- Ativo Realizável a Longo Prazo - ARLP;]]: créditos com coligadas, controladas e administradores fora do negócio usual vão para o ARLP (Lei 6.404, art. 179, II).
+> - [[#- Ajuste a Valor Presente (CPC 12); e]]: venda a parte relacionada com juros subsidiados (exemplo na nota).
 ## - Subvenções (CPC 07);
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
