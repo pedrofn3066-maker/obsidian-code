@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Reforma Tributária (LTC)
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/LTC-Reforma-Consumo/7. Imposto Seletivo - LC 214-25 - At.pdf
   - inbox/RFB/LTC-Reforma-Consumo/md/7. Imposto Seletivo - LC 214-25 - At.md
-atualizado: 2026-12-05
+atualizado: 2026-12-10
 ---
 
 # 02 - Imposto Seletivo (LC 214-25 e LC 227-26)
@@ -50,6 +50,8 @@ Nota temática criada para cobrir lacuna quase absoluta do cofre (o Imposto Sele
 
 - Tributo estritamente federal (competência da União) com alto potencial de cobrança em casos concretos envolvendo base de cálculo, sujeição passiva, responsabilidade de empresa comercial exportadora, pena de perdimento e alterações recentes da LC 227/26.
 
-## Pendências de leitura
+## Fichamento (10/12/2026)
 
-- Leitura integral das 74 páginas de `7. Imposto Seletivo - LC 214-25 - At.md` e conferência completa dos literais antes de alterar o status para `fichado`.
+- Teoria lida inteira (p. 3–44; p. 46–47 são esquemas em imagem; p. 48–74 só têm 1 questão CEBRASPE). Literais dos arts. 409 a 438 pela LC 214 do Planalto (`.vault-meta/leis/`, 05/12/2026), sem as redações anteriores à LC 227.
+- Gravado no Bloco 5 de [[P2 - Reforma Tributária]]: 10 `##` novos (arts. 409 a 411, 413, 414 e 416, 419 a 421, 422 e 423, 424 e 425, 426 e 427, 428, 430 a 433, 434 e 435, 436 a 438) e 2 complementados (fato gerador e base; tabaco), com lupas da base por fato gerador, da alíquota híbrida e escadinha 2029–2033 e do IS × IBS/CBS na importação.
+- Avisos: o PDF (p. 16) põe IPI e PIS/Cofins fora da base do IS sem lastro no art. 417; o esquema da p. 44 põe a embalagem primária nas bebidas açucaradas (a lei: fumígenos e alcoólicas). Anexo XVII não conferido.

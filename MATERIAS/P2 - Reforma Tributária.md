@@ -72,6 +72,44 @@ Facilitadores de leitura da lei seca: [[Resumo EC 132-2023 Reforma Tributaria (V
 
 ## EC nº 132/2023 (IBS)
 
+### Por que a reforma: o modelo pré-reforma e os pilares do IVA-dual
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: PDF 1 da ficha 03 (Estratégia, EC 132/23), p. 6–37. Heading de **conceito**: a lei está nos headings seguintes; aqui fica o porquê, que a FGV cobra em afirmativas.*
+
+- **Cinco defeitos do modelo antigo (p. 6–15):** (1) **base fragmentada**: vários tributos sobre o consumo (IPI, ICMS, ISS, PIS/Cofins), a indústria sujeita a três deles; (2) **complexidade**: 27 leis de ICMS com seus regulamentos e cerca de 5 mil leis de ISS; (3) **incerteza** quanto ao valor real do tributo embutido no preço; (4) **neutralidade afetada**: onde há cascata, encurtar a cadeia reduz o tributo, o que estimula a **verticalização**; (5) **não cumulatividade limitada**: no ICMS, o crédito de material de uso e consumo foi adiado repetidamente (último adiamento para 1º/1/2033); e (6) **cobrança mista** origem/destino, que alimenta a **guerra fiscal**. *(PDF 1, p. 6–15)*
+- **A promessa e o resultado (p. 16–24):** a ideia era trocar 5 tributos (PIS, Cofins, IPI, ICMS, ISS) por 3 (CBS, IBS, IS). Saíram PIS, Cofins, ICMS e ISS (com transição), mas o **IPI ficou** (para os produtos concorrentes dos fabricados na Zona Franca) e **surgiu** a contribuição estadual sobre produtos primários e semielaborados (ADCT, art. 136). O **PASEP não foi extinto**, porque não onera o consumo (sua receita vem dos tributos e transferências do próprio ente). O IOF continua sobre crédito, câmbio e títulos; o **seguro** sai do IOF e passa ao IBS/CBS em regime específico *(PDF 1, p. 24; dispositivo não citado pela fonte)*. *(PDF 1, p. 16–24)*
+- **IVA-dual (p. 25–29):** IBS (Estados, DF e Municípios, art. 156-A) + CBS (União, art. 195, V). **Unicidade** = uma única lei complementar institui o IBS (e, pelo ADCT, art. 124, parágrafo único, a mesma lei institui a CBS); mudanças entram no corpo dessa lei, não em leis esparsas, e leis auxiliares (Comitê Gestor, processo administrativo) não a violam. **Uniformidade** = a mesma regra em todo o território (art. 156-A, § 1º, IV). Pelo art. 149-B, IBS e CBS têm os mesmos fatos geradores, bases, não incidências, sujeitos passivos, imunidades, regimes e regras de crédito: só a **alíquota** os separa (os "tributos gêmeos"). *(PDF 1, p. 25–29)*
+- **Crédito financeiro × físico (p. 32–37):** no **físico** só dá crédito o que integra o produto ou é consumido na produção; no **financeiro** (o do IVA), toda aquisição gera crédito, inclusive uso e consumo, energia e comunicação de todo o estabelecimento. Os limites que sobram: uso e consumo pessoal (art. 156-A, § 1º, VIII); isenção e imunidade, que anulam o crédito das operações anteriores, salvo previsão constitucional ou da LC (§ 7º); e o crédito condicionado ao **pagamento** (§ 5º, II), porque a CF fala em montante "cobrado", não em "destacado". **Base "por fora":** IBS e CBS não integram a própria base nem a um do outro (§ 1º, IX); o **IS integra** a base do IBS e da CBS. *(PDF 1, p. 32–37)*
+
+> [!tip]- Lupa: defeito antigo → resposta da EC 132
+> | Defeito do modelo antigo | Resposta da EC 132 |
+> | --- | --- |
+> | Base fragmentada (IPI, ICMS, ISS, PIS/Cofins) | base ampla: bens materiais e imateriais, direitos e serviços |
+> | 27 leis de ICMS e milhares de ISS | legislação **única e uniforme** (art. 156-A, § 1º, IV) |
+> | Tributo opaco no preço | cálculo **por fora** (§ 1º, IX) |
+> | Cascata e verticalização | **não cumulatividade plena**, crédito financeiro (§ 1º, VIII) |
+> | Crédito de uso e consumo adiado | crédito de tudo, salvo **uso ou consumo pessoal** |
+> | Origem mista e guerra fiscal | **destino** (§ 1º, VII) e vedação de benefícios (§ 1º, X) |
+>
+> **Pegadinha:** "a reforma extinguiu o IPI" ou "trocou cinco tributos por três" é **falso**: o IPI fica para proteger a Zona Franca e nasceu a contribuição estadual do art. 136 do ADCT.
+
+> [!tip]- Lupa: neutralidade e verticalização (exemplo ilustrativo (sem lastro))
+> Tributo **neutro** não muda a decisão econômica. Numa cadeia insumo → indústria → atacado → varejo com tributo em **cascata** (sem crédito), cada etapa paga sobre o valor cheio; eliminar o atacadista reduz o total pago, e a empresa passa a fazer tudo dentro de casa, mesmo sendo menos eficiente. Com **não cumulatividade**, cada etapa abate o que a anterior pagou, e o total é o mesmo com 2 ou 4 etapas: ninguém ganha cortando elos. Nenhum tributo é 100% neutro (o PDF dá o exemplo de quem desiste de comprar por causa do imposto), mas o IVA chega perto.
+
+> [!tip]- Lupa: competência "compartilhada" (opinião do autor do PDF)
+> O PDF critica o termo: **competência** é o poder de **instituir** o tributo; **capacidade tributária ativa** é o poder de **cobrar e arrecadar**. No IBS, quem institui é a lei complementar nacional, e os entes só fixam a própria alíquota e arrecadam por meio do Comitê Gestor. Para o autor, o constituinte chamou de competência o que é capacidade. É **opinião doutrinária**: em prova, vale a letra do art. 156-A ("competência compartilhada entre Estados, Distrito Federal e Municípios").
+
+> [!tip]- Lupa: crédito físico × financeiro (exemplo do PDF)
+> Um **barbeiro** quase não teria crédito no modelo físico, porque seu custo é mão de obra. No financeiro, credita a lâmina, a máquina, o barbeador, a energia e a comunicação. Por isso o modelo financeiro importa tanto para serviços. Na outra ponta, a regra da CF é que isenção e imunidade **anulam** o crédito das etapas anteriores (§ 7º), salvo exceção expressa (ex.: exportação).
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]]: os incisos que respondem a cada defeito (neutralidade, destino, legislação única, crédito, base por fora).
+> - [[P2 - Reforma Tributária#Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)]]: o art. 149-B, que faz do IBS e da CBS tributos gêmeos.
+> - [[P2 - Reforma Tributária#ADCT: Zona Franca de Manaus (art. 92-B)]] e [[P2 - Reforma Tributária#ADCT: base de cálculo, saldos credores e demais transições (arts. 133 a 137)]]: o IPI que sobrou e a contribuição estadual do art. 136.
+> - [[P2 - Reforma Tributária#Disposições finais da EC 132 (arts. 6º, 11, 16 a 23)]]: o PASEP mantido (art. 20).
+> - [[P2 - Reforma Tributária#Não cumulatividade: apropriação de créditos (arts. 47 e 48)]]: o crédito financeiro na LC 214.
+
 ### Art. 156-A: princípios e características do IBS
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 5]
 
@@ -984,6 +1022,90 @@ O inciso VIII do § 1º do art. 225 manda <mark style="background:#fff88f">mante
 
 
 ## Disposições Preliminares. IBS/CBS sobre Operações I
+- [ ] status [dom:: 0] [peso:: 2]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Eduardo da Rocha, *LTC – Reforma Tributária para Receita Federal*, aula 2 (Estratégia, PDF de 105 págs.: `inbox/RFB/LTC-Reforma-Consumo/2. IBS e CBS - LC 214-25 - Atualizad.pdf`), p. 3–13 ("PDF 2"). Os arts. 4º a 10 do mesmo PDF já estão no Bloco 2, com as mudanças da LC 227. **Texto literal:** LC 214/2025, arts. 1º a 3º, Planalto (já com a LC 227/2026), baixado em 05/12/2026. Ficha: [[04 - IBS e CBS - Incidência, Fato Gerador, Local, Base, Alíquotas e Sujeição Passiva (LC 214-25)]].
+
+- **Instituição** (art. 1º): a LC 214 <mark>institui</mark> o **IBS**, de competência **compartilhada** entre Estados, Municípios e DF (CF, art. 156-A), e a **CBS**, de competência da **União** (CF, art. 195, V). A CF só outorga a competência; o ADCT (art. 124, parágrafo único, segundo o PDF) exigiu **lei complementar única**, e o art. 149-B da CF dá aos dois a mesma regra-matriz, salvo alíquotas (PDF 2, p. 5–6).
+- **Neutralidade** (art. 2º): o IBS e a CBS devem <mark>evitar distorcer as decisões de consumo e de organização da atividade econômica</mark>, observadas as exceções da CF e da LC (PDF 2, p. 6–7).
+- **Conceitos** (art. 3º; PDF 2, p. 7–12):
+
+| Conceito | Definição |
+| --- | --- |
+| operações com **bens** | todas as que envolvam bens móveis ou imóveis, materiais ou imateriais, **inclusive direitos** (I, "a"); incluem **locação, arrendamento e cessão temporária** (§ 3º, LC 227) |
+| operações com **serviços** | **residual**: todas as que não sejam com bens (I, "b") |
+| **fornecimento** | entrega **ou disponibilização** de bem material; instituição, transferência, cessão, concessão, licenciamento ou disponibilização de bem imaterial; prestação **ou disponibilização** de serviço (II) |
+| **fornecedor** | PF ou PJ, residente ou domiciliada **no País ou no exterior**, que fornece (III); inclui entes **sem personalidade jurídica**: sociedade em comum, SCP, consórcio, condomínio e fundo de investimento (§ 2º) |
+| **adquirente** | quem é obrigado ao pagamento ou outra contraprestação; no pagamento por conta e ordem ou em nome de terceiro, aquele por conta de quem se paga (IV) |
+| **destinatário** | a quem o bem ou serviço é fornecido; pode ser ou não o adquirente (V) |
+| **energia** | as energias com valor econômico equiparam-se a **bens materiais** (§ 1º) |
+
+- ⚠️ **Disponibilização já é fornecimento:** a academia paga e nunca usada foi fornecida (PDF 2, p. 8).
+- ⚠️ **Fornecedor não é sinônimo de contribuinte:** o conceito de fornecedor não exige habitualidade; o art. 26 tira condomínio edilício, consórcio e SCP do rol de contribuintes, salvo importação ou opção (PDF 2, p. 8–9).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 1º a 3º (Planalto, baixado em 05/12/2026; § 3º do art. 3º incluído pela LC 227/2026)
+> Art. 1º Ficam instituídos:
+>
+> I - o Imposto sobre Bens e Serviços (IBS), de competência compartilhada entre Estados, Municípios e Distrito Federal, de que trata o art. 156-A da Constituição Federal; e
+>
+> II - a Contribuição Social sobre Bens e Serviços (CBS), de competência da União, de que trata o inciso V do caput do art. 195 da Constituição Federal.
+>
+> Art. 2º O IBS e a CBS são informados pelo princípio da neutralidade, segundo o qual esses tributos devem evitar distorcer as decisões de consumo e de organização da atividade econômica, observadas as exceções previstas na Constituição Federal e nesta Lei Complementar.
+>
+> Art. 3º Para fins desta Lei Complementar, consideram-se:
+>
+> I - operações com:
+>
+> a) bens todas e quaisquer que envolvam bens móveis ou imóveis, materiais ou imateriais, inclusive direitos;
+>
+> b) serviços todas as demais que não sejam enquadradas como operações com bens nos termos da alínea “a” deste inciso;
+>
+> II - fornecimento:
+>
+> a) entrega ou disponibilização de bem material;
+>
+> b) instituição, transferência, cessão, concessão, licenciamento ou disponibilização de bem imaterial, inclusive direito;
+>
+> c) prestação ou disponibilização de serviço;
+>
+> III - fornecedor: pessoa física ou jurídica que, residente ou domiciliado no País ou no exterior, realiza o fornecimento;
+>
+> IV - adquirente:
+>
+> a) aquele obrigado ao pagamento ou a qualquer outra forma de contraprestação pelo fornecimento de bem ou serviço;
+>
+> b) nos casos de pagamento ou de qualquer outra forma de contraprestação por conta e ordem ou em nome de terceiros, aquele por conta de quem ou em nome de quem decorre a obrigação de pagamento ou de qualquer outra forma de contraprestação pelo fornecimento de bem ou serviço; e
+>
+> V - destinatário: aquele a quem for fornecido o bem ou serviço, podendo ser o próprio adquirente ou não.
+>
+> § 1º Para fins desta Lei Complementar, equiparam-se a bens materiais as energias que tenham valor econômico.
+>
+> § 2º Incluem-se no conceito de fornecedor de que trata o inciso III do caput deste artigo as entidades sem personalidade jurídica, incluindo sociedade em comum, sociedade em conta de participação, consórcio, condomínio e fundo de investimento.
+>
+> § 3º Incluem-se nas operações de que trata a alínea “a” do inciso I do caput deste artigo a locação, o arrendamento e a cessão temporária do bem.
+
+> [!tip]- Lupa: adquirente × destinatário
+> **A ideia em uma frase:** quem paga é o adquirente, quem recebe é o destinatário, e o IBS segue, em regra, o **destinatário**; na CBS a distinção quase não importa, porque ela é toda da União (PDF 2, p. 10).
+> **Passo a passo (exemplos do PDF, p. 10–11), fornecedor em São Paulo:** (1) Dimulé, de Curitiba, compra um notebook e manda entregar à mãe em Niterói → adquirente Dimulé, destinatária a mãe, IBS para **Niterói e RJ**. (2) Dimulé compra outro para si → adquirente e destinatário Dimulé, IBS para **Curitiba e PR**. (3) A irmã reserva o notebook e Dimulé só faz o PIX → adquirente e destinatária a **irmã** (quem é obrigado a pagar, não quem transfere o dinheiro), IBS para Curitiba e PR.
+> **O erro clássico:** chamar de adquirente quem fez o pagamento por outro, ou mandar o IBS para o domicílio de quem paga.
+
+**Regra-matriz de incidência (RMIT) e onde cada critério está nesta nota (PDF 2, p. 12–13)**
+
+| Critério | Pergunta | No IBS e na CBS | Heading |
+| --- | --- | --- | --- |
+| material | o quê? | operação onerosa com bem ou serviço | [[P2 - Reforma Tributária#Hipóteses de incidência: operação onerosa (art. 4º)]] |
+| espacial | onde? | local da operação | [[P2 - Reforma Tributária#Local da operação (art. 11)]] |
+| temporal | quando? | momento do fornecimento | [[P2 - Reforma Tributária#Momento de ocorrência do fato gerador (art. 10)]] |
+| pessoal | quem? | ativo: União (CBS), Estados, DF e Municípios (IBS); passivo: em regra o fornecedor | [[P2 - Reforma Tributária#Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)]] |
+| quantitativo | quanto? | base (valor da operação) × alíquota | [[P2 - Reforma Tributária#Base de cálculo: complementos (arts. 12 e 13)]] e [[P2 - Reforma Tributária#Alíquotas padrão (arts. 14 a 17)]] |
+
+> [!info]- Ponte
+> - Competências do IBS e da CBS (heading logo abaixo) — o quadro compartilhada × exclusiva que o art. 1º repete.
+> - [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]] — a neutralidade na CF (§ 1º) e a pegadinha de pô-la no rol do art. 145, § 3º.
+> - [[P2 - Reforma Tributária#Local da operação (art. 11)]] — onde o destinatário decide o ente do IBS.
+> - [[P2 - Reforma Tributária#Não contribuintes (art. 26)]] — condomínio, consórcio e SCP: fornecedores que não são contribuintes.
+
 
 ## Competências do IBS e da CBS (**GURUJA**)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1306,6 +1428,111 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **A armadilha:** (E) "cada um dos três Municípios, proporcionalmente à área"
 > **Como resolver:** art. 11, § 2º: imóvel em mais de um Município → maior parte da área; sem rateio
 
+> [!quote]- Texto literal: LC 214/2025, art. 11 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 11. Considera-se local da operação com:
+>
+> I - bem móvel material, o local da entrega ou disponibilização do bem ao destinatário;
+>
+> II - bem imóvel, bem móvel imaterial, inclusive direito, relacionado a bem imóvel, serviço prestado fisicamente sobre bem imóvel e serviço de administração e intermediação de bem imóvel, o local onde o imóvel estiver situado;
+>
+> III - serviço prestado fisicamente sobre a pessoa física ou fruído presencialmente por pessoa física, o local da prestação do serviço;
+>
+> IV - serviço de planejamento, organização e administração de feiras, exposições, congressos, espetáculos, exibições e congêneres, o local do evento a que se refere o serviço;
+>
+> V - serviço prestado fisicamente sobre bem móvel material e serviços portuários, o local da prestação do serviço;
+>
+> VI - serviço de transporte de passageiros, o local de início do transporte;
+>
+> VII - serviço de transporte de carga, o local da entrega ou disponibilização do bem ao destinatário constante no documento fiscal;
+>
+> VIII - serviço de exploração de via, mediante cobrança de valor a qualquer título, incluindo tarifas, pedágios e quaisquer outras formas de cobrança, o território de cada Município e Estado, ou do Distrito Federal, proporcionalmente à correspondente extensão da via explorada;
+>
+> IX - serviço de telefonia fixa e demais serviços de comunicação prestados por meio de cabos, fios, fibras e meios similares, o local de instalação do terminal; e
+>
+> X - bem ou serviço não abrangido pelos demais incisos deste artigo:
+>
+> a) se a operação for onerosa:
+>
+> 1. o local do domicílio principal do adquirente residente ou domiciliado no País; ou
+>
+> 2. o local do domicílio principal do destinatário residente ou domiciliado no País, caso o adquirente não seja residente ou domiciliado no País.
+>
+> b) se a operação for não onerosa, o local do domicílio principal do destinatário residente ou domiciliado no País.
+>
+> § 1º Para fins do disposto no inciso I do caput deste artigo:
+>
+> I - em operação realizada de forma não presencial, assim entendida aquela em que a entrega ou disponibilização não ocorra na presença do adquirente ou destinatário no estabelecimento do fornecedor, considera-se local da entrega ou disponibilização do bem ao destinatário o destino final indicado pelo adquirente:
+>
+> a) ao fornecedor, caso o serviço de transporte seja de responsabilidade do fornecedor; ou
+>
+> b) ao terceiro responsável pelo transporte, caso o serviço de transporte seja de responsabilidade do adquirente;
+>
+> II - considera-se ocorrida a operação no local do domicílio principal do destinatário, na aquisição de veículo automotor terrestre, aquático ou aéreo;
+>
+> III - considera-se ocorrida a operação no local onde se encontra o bem móvel material:
+>
+> a) na aquisição de bem nas hipóteses de:
+>
+> 1. licitação promovida pelo poder público de bem apreendido ou abandonado; ou
+>
+> 2. leilão judicial; e
+>
+> b) na constatação de irregularidade pela falta de documentação fiscal ou pelo acobertamento por documentação inidônea.
+>
+> § 2º Para fins do disposto no inciso II do caput deste artigo, caso o bem imóvel esteja situado em mais de um Município, considera-se local do imóvel o Município onde está situada a maior parte da sua área.
+>
+> § 3º Para fins desta Lei Complementar, considera-se local do domicílio principal do adquirente ou, conforme o caso, do destinatário:
+>
+> I - o local constante do cadastro com identificação única de que trata o art. 59 desta Lei Complementar, que deverá considerar:
+>
+> a) para as pessoas físicas, o local da sua habitação permanente ou, na hipótese de inexistência ou de mais de uma habitação permanente, o local onde as suas relações econômicas forem mais relevantes; e
+>
+> b) para as pessoas jurídicas e entidades sem personalidade jurídica, conforme aplicável, o local de cada estabelecimento para o qual seja fornecido o bem ou serviço;
+>
+> II - na hipótese de adquirente ou destinatário não regularmente cadastrado, o que resultar da combinação de ao menos 2 (dois) critérios não conflitantes entre si, à escolha do fornecedor, entre os seguintes:
+>
+> a) endereço declarado ao fornecedor;
+>
+> b) endereço obtido mediante coleta de outras informações comercialmente relevantes no curso da execução da operação;
+>
+> c) endereço do adquirente constante do cadastro do arranjo de pagamento utilizado para o pagamento da operação; e
+>
+> d) endereço de Protocolo de Internet (IP) do dispositivo utilizado para contratação da operação ou obtido por emprego de método de geolocalização;
+>
+> III - caso não seja possível cumprir o disposto no inciso II deste parágrafo, será considerado o endereço declarado ao fornecedor.
+>
+> § 4º Nas aquisições realizadas de forma centralizada por contribuinte sujeito ao regime regular do IBS e da CBS que possui mais de um estabelecimento e que não estejam sujeitas a vedação à apropriação de créditos:
+>
+> I - os serviços de que trata o inciso IX do caput deste artigo e a locação de bem móvel material serão considerados fornecidos no domicílio principal do adquirente; e
+>
+> II - para fins do disposto no inciso X do caput deste artigo e no inciso I deste parágrafo, considera-se como domicílio principal do adquirente o local do seu estabelecimento matriz.
+>
+> § 5º Aplica-se aos serviços de que trata o inciso III do caput deste artigo que forem prestados à distância, ainda que parcialmente, o disposto no inciso X do caput deste artigo.
+>
+> § 6º Caso a autoridade tributária constate que as informações prestadas pelo adquirente nos termos do § 3º deste artigo estejam incorretas e resultem em pagamento a menor do IBS e da CBS, a diferença será exigida do adquirente, com acréscimos legais.
+>
+> § 7º Nas operações com abastecimento de água, gás canalizado e energia elétrica, considera-se como local da operação:
+>
+> I - o local da entrega ou disponibilização, nas operações destinadas a consumo;
+>
+> II - o local do estabelecimento principal do adquirente, definido nos termos do § 4º deste artigo, nas operações que não envolvam efetivo consumo:
+>
+> a) no fornecimento de serviços de transmissão de energia elétrica; e
+>
+> b) nas demais operações, inclusive nas hipóteses de geração, distribuição ou comercialização de energia elétrica.
+>
+> § 8º (Revogado).
+>
+> § 9º Nas aquisições de energia elétrica realizadas de forma multilateral, considera-se local da operação o do estabelecimento do agente ou de seus representados que figurem na posição devedora da liquidação financeira apurada pela Câmara de Comercialização de Energia Elétrica.
+>
+> § 10. Nas operações de transporte dutoviário de gás natural, o local da operação será o do estabelecimento principal do:
+>
+> I - fornecedor na contratação de capacidade de entrada de gás natural do duto, nos termos da legislação aplicável; e
+>
+> II - adquirente, na contratação de capacidade de saída do gás natural do duto.
+>
+> § 11. Aplica-se o disposto no inciso X do caput deste artigo às operações de cessão de espaço para prestação de serviços publicitários.
+
 
 ## Base de cálculo: complementos (arts. 12 e 13)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
@@ -1343,6 +1570,79 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **A armadilha:** (A) tributos e preços públicos "excluídos" (entram); (B) descontos incondicionais "integram" (não integram); (D) IBS, CBS e IPI "integram" (não integram).
 > **Como resolver:** entram: juros, multas, descontos condicionais, tributos e preços públicos (com as exceções do §2º); saem: IBS e CBS incidentes, IPI, descontos incondicionais, reembolsos de terceiros e a COSIP.
 
+> [!quote]- Texto literal: LC 214/2025, arts. 12 e 13 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 12. A base de cálculo do IBS e da CBS é o valor da operação, salvo disposição em contrário prevista nesta Lei Complementar.
+>
+> § 1º O valor da operação compreende o valor integral cobrado pelo fornecedor a qualquer título, inclusive os valores correspondentes a:
+>
+> I - acréscimos decorrentes de ajuste do valor da operação;
+>
+> II - juros, multas, acréscimos e encargos;
+>
+> III - descontos concedidos sob condição;
+>
+> IV - valor do transporte cobrado como parte do valor da operação, no transporte efetuado pelo próprio fornecedor ou no transporte por sua conta e ordem;
+>
+> V - tributos e preços públicos, inclusive tarifas, incidentes sobre a operação ou suportados pelo fornecedor, exceto aqueles previstos no § 2º deste artigo; e
+>
+> VI - demais importâncias cobradas ou recebidas como parte do valor da operação, inclusive seguros e taxas.
+>
+> § 2º Não integram a base de cálculo do IBS e da CBS:
+>
+> I - o montante do IBS e da CBS incidentes sobre a operação;
+>
+> II - o montante do Imposto sobre Produtos Industrializados (IPI);
+>
+> III - os descontos incondicionais;
+>
+> IV - os reembolsos ou ressarcimentos recebidos por valores pagos relativos a operações por conta e ordem ou em nome de terceiros, desde que a documentação fiscal relativa a essas operações seja emitida em nome do terceiro; e
+>
+> V - o montante incidente na operação dos tributos a que se referem o inciso II do caput do art. 155, o inciso III do caput do art. 156 e a alínea “b” do inciso I e o inciso IV do caput do art. 195 da Constituição Federal, e da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) a que se refere o art. 239 da Constituição Federal, de 1º de janeiro de 2026 a 31 de dezembro de 2032;
+>
+> VI - a contribuição de que trata o art. 149-A da Constituição Federal.
+>
+> § 3º Para efeitos do disposto no inciso III do § 2º deste artigo, considera-se desconto incondicional a parcela redutora do preço da operação que conste do respectivo documento fiscal e não dependa de evento posterior, inclusive se realizado por meio de programa de fidelidade concedido de forma não onerosa pelo próprio fornecedor.
+>
+> § 4º A base de cálculo corresponderá ao valor de mercado dos bens ou serviços, entendido como o valor praticado em operações comparáveis entre partes não relacionadas, nas seguintes hipóteses:
+>
+> I - falta do valor da operação;
+>
+> II - operação sem valor determinado;
+>
+> III - valor da operação não representado em dinheiro; e
+>
+> IV - operação entre partes relacionadas, nos termos do inciso IV do caput do art. 5º, observado o disposto nos seus §§ 2º a 7º.
+>
+> § 5º Caso o valor da operação esteja expresso em moeda estrangeira, será feita sua conversão em moeda nacional por taxa de câmbio apurada pelo Banco Central do Brasil, de acordo com o disposto no regulamento.
+>
+> § 6º Caso o contribuinte contrate instrumentos financeiros derivativos fora de condições de mercado e que ocultem, parcial ou integralmente, o valor da operação, o ganho no derivativo comporá a base de cálculo do IBS e da CBS.
+>
+> § 7º A base de cálculo relativa à devolução ou ao cancelamento será a mesma utilizada na operação original.
+>
+> § 8º No transporte internacional de passageiros, caso os trechos de ida e volta sejam vendidos em conjunto, a base de cálculo será a metade do valor cobrado.
+>
+> § 9º Nas aquisições de energia elétrica realizadas de forma multilateral, a base de cálculo é o valor da liquidação financeira apurada pela Câmara de Comercialização de Energia Elétrica, observada a participação proporcional dos estabelecimentos do agente ou de seus representados.
+>
+> Art. 13. O valor da operação será arbitrado pela administração tributária quando:
+>
+> I - não forem exibidos à fiscalização, inclusive sob alegação de perda, extravio, desaparecimento ou sinistro, os elementos necessários à comprovação do valor da operação nos casos em que:
+>
+> a) for realizada a operação sem emissão de documento fiscal ou estiver acobertada por documentação inidônea; ou
+>
+> b) for declarado em documento fiscal valor notoriamente inferior ao valor de mercado da operação;
+>
+> II - em qualquer outra hipótese em que forem omissos, conflitantes ou não merecerem fé as declarações, informações ou documentos apresentados pelo sujeito passivo ou por terceiro legalmente obrigado.
+>
+> Parágrafo único. Para fins do arbitramento de que trata este artigo, a base de cálculo do IBS e da CBS será:
+>
+> I - o valor de mercado dos bens ou serviços fornecidos, entendido como o valor praticado em operações comparáveis entre partes não relacionadas; ou
+>
+> II - quando não estiver disponível o valor de que trata o inciso I deste parágrafo, aquela calculada:
+>
+> a) com base no custo do bem ou serviço, acrescido das despesas indispensáveis à manutenção das atividades do sujeito passivo ou do lucro bruto apurado com base na escrita contábil ou fiscal; ou
+>
+> b) pelo valor fixado por órgão competente, pelo preço final a consumidor sugerido pelo fabricante ou importador ou pelo preço divulgado ou fornecido por entidades representativas dos respectivos setores, conforme o caso.
+
 
 ## Alíquotas padrão (arts. 14 a 17)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
@@ -1362,14 +1662,55 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **A armadilha:** "as alíquotas padrão serão fixadas pela Receita Federal, no caso da CBS e pelo Comitê Gestor do IBS, no caso do IBS" (B e D).
 > **Como resolver:** art. 14: lei específica de cada ente; a União fixa a da CBS, cada Estado e cada Município a do IBS, e o DF exerce as duas competências. A referência, por sua vez, é resolução do Senado (art. 18).
 
-> [!warning]- Pendência
-> O PDF, na p. 29, traz duas redações do parágrafo único do art. 16 (uma delas fora do quadro verde, citando só o Título IV). Registrei a do quadro verde; conferir na lei.
+> [!info]- Conferido no Planalto (10/12/2026)
+> A redação vigente do parágrafo único do art. 16 é a da LC 227/2026, a do quadro verde do PDF: as reduções dos regimes diferenciados **e específicos** (Títulos IV e V) incidem sobre a alíquota de cada ente, **ressalvados os casos de aplicação de alíquota nacionalmente uniforme**. A outra redação do PDF (só o Título IV) é a original, substituída. Texto no literal abaixo.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q19 (Específicos)
 > **Q19 (Específicos, gab. C · oficial, definitivo)**
 > **Trecho usado:** "Art. 15: a alíquota do IBS de cada operação é a soma da alíquota do Estado de destino e da do Município de destino, ou"
 > **Como cobrou:** conceito — a certa diz: "cada Município fixará sua alíquota do IBS, por lei municipal específica, podendo vinculá-la, por meio de acréscimo ou decréscimo de pontos percentuais, à alíquota de …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q19]]
+
+> [!quote]- Texto literal: LC 214/2025, arts. 14 a 17 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 14. As alíquotas da CBS e do IBS serão fixadas por lei específica do respectivo ente federativo, nos seguintes termos:
+>
+> I - a União fixará a alíquota da CBS;
+>
+> II - cada Estado fixará sua alíquota do IBS;
+>
+> III - cada Município fixará sua alíquota do IBS; e
+>
+> IV - o Distrito Federal exercerá as competências estadual e municipal na fixação de suas alíquotas.
+>
+> § 1º Para fins do disposto no inciso III do caput deste artigo, o Estado de Pernambuco exercerá a competência municipal relativamente às operações realizadas no Distrito Estadual de Fernando de Noronha, conforme o art. 15 do Ato das Disposições Constitucionais Transitórias (ADCT).
+>
+> § 2º Ao fixar sua alíquota, cada ente federativo poderá:
+>
+> I - vinculá-la à alíquota de referência da respectiva esfera federativa, de que trata o art. 18 desta Lei Complementar, por meio de acréscimo ou decréscimo de pontos percentuais; ou
+>
+> II - defini-la sem vinculação à alíquota de referência da respectiva esfera federativa.
+>
+> § 3º Na ausência de lei específica que estabeleça a alíquota do ente federativo, será aplicada a alíquota de referência da respectiva esfera federativa.
+>
+> § 4º As referências nesta Lei Complementar às alíquotas-padrão devem ser entendidas como remissões às alíquotas fixadas por cada ente federativo nos termos deste artigo.
+>
+> Art. 15. A alíquota do IBS incidente sobre cada operação corresponderá:
+>
+> I - à soma:
+>
+> a) da alíquota do Estado de destino da operação; e
+>
+> b) da alíquota do Município de destino da operação; ou
+>
+> II - à alíquota do Distrito Federal, quando este for o destino da operação.
+>
+> Parágrafo único. Para fins do disposto neste artigo, o destino da operação é o local da ocorrência da operação, definido nos termos do art. 11 desta Lei Complementar.
+>
+> Art. 16. A alíquota fixada por cada ente federativo na forma do art. 14 desta Lei Complementar será a mesma para todas as operações com bens ou com serviços, ressalvadas as hipóteses previstas nesta Lei Complementar.
+>
+> Parágrafo único. As reduções de alíquotas estabelecidas nos regimes diferenciados e específicos de que tratam os Títulos IV e V deste Livro serão aplicadas sobre a alíquota de cada ente federativo, ressalvados os casos de aplicação de alíquota nacionalmente uniforme.
+>
+> Art. 17. A alíquota aplicada para fins de devolução ou cancelamento da operação será a mesma cobrada na operação original.
 
 
 ## Alíquotas de referência (arts. 18 a 20)
@@ -1391,6 +1732,67 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **O padrão:** a mesma frase-base com cinco combinações de quem fixa cada alíquota. (padrão de 1 prova, não confirmado)
 > **A armadilha:** para a referência: "resolução do Comitê Gestor do IBS" e "resolução do Ministério da Fazenda"; para a padrão: "fixadas pela Receita Federal, no caso da CBS e pelo Comitê Gestor do IBS, no caso do IBS".
 > **Como resolver:** referência: resolução do Senado Federal (art. 18); padrão: lei específica de cada ente, a União na CBS e cada Estado e cada Município no IBS (art. 14).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 18 a 20 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 18. As alíquotas de referência serão fixadas por resolução do Senado Federal:
+>
+> I - para a CBS, de 2027 a 2035, nos termos dos arts. 353 a 359, 366, 368 e 369 desta Lei Complementar;
+>
+> II - para o IBS, de 2029 a 2035, nos termos dos arts. 361 a 366 e 369 desta Lei Complementar;
+>
+> III - para o IBS e a CBS, após 2035, as vigentes no ano anterior.
+>
+> Art. 19. Qualquer alteração na legislação federal que reduza ou eleve a arrecadação do IBS ou da CBS:
+>
+> I - deverá ser compensada pela elevação ou redução, pelo Senado Federal, da alíquota de referência da CBS e das alíquotas de referência estadual e municipal do IBS, de modo a preservar a arrecadação das esferas federativas;
+>
+> II - somente entrará em vigor com o início da produção de efeitos do ajuste das alíquotas de referência de que trata o inciso I deste caput.
+>
+> § 1º Para fins do disposto no caput deste artigo:
+>
+> I - deverá ser considerada qualquer alteração na legislação federal que reduza ou eleve a arrecadação do IBS ou da CBS, contemplando, entre outros:
+>
+> a) alterações nos critérios relativos à devolução geral de IBS e de CBS a pessoas físicas, de que trata o Capítulo I do Título III deste Livro;
+>
+> b) alterações nos regimes diferenciados, específicos ou favorecidos de tributação previstos nesta Lei Complementar, inclusive em decorrência da avaliação quinquenal de que trata o Capítulo I do Título III do Livro III desta Lei Complementar; e
+>
+> c) alterações no regime favorecido de tributação do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional) e do Microempreendedor Individual (MEI), de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006;
+>
+> II - não serão consideradas:
+>
+> a) alterações na alíquota da CBS, nos termos do inciso I do caput e do § 2º do art. 14 desta Lei Complementar; e
+>
+> b) alterações no montante da devolução específica da CBS a pessoas físicas por legislação federal, de que trata o Capítulo I do Título III deste Livro;
+>
+> III - deverá o ajuste das alíquotas de referência ser estabelecido por resolução do Senado Federal, com base em cálculos elaborados pelo Comitê Gestor do IBS e pelo Poder Executivo da União e homologados pelo Tribunal de Contas da União, observada a anterioridade nonagesimal prevista na alínea “c” do inciso III do caput do art. 150 da Constituição Federal e, para o IBS, também a anterioridade anual prevista na alínea “b” do inciso III do caput do art. 150 da Constituição Federal.
+>
+> § 2º Para fins do disposto no inciso III do § 1º deste artigo:
+>
+> I - os cálculos deverão ser enviados ao Tribunal de Contas da União, acompanhados da respectiva metodologia, no prazo de 60 (sessenta) dias após a promulgação da lei que reduzir ou elevar a arrecadação do IBS ou da CBS:
+>
+> a) pelo Comitê Gestor do IBS, no caso de alterações legais que afetem apenas a receita do IBS;
+>
+> b) pelo Poder Executivo da União, no caso de alterações legais que afetem apenas a receita da CBS; ou
+>
+> c) em ato conjunto do Comitê Gestor do IBS e do Poder Executivo da União, no caso de alterações legais que afetem a receita do IBS e da CBS;
+>
+> II - o Tribunal de Contas da União poderá solicitar ajustes na metodologia ou nos cálculos, no prazo de 60 (sessenta) dias após seu recebimento;
+>
+> III - o Comitê Gestor do IBS e o Poder Executivo da União terão até 30 (trinta) dias para ajustar a metodologia ou os cálculos;
+>
+> IV - o Tribunal de Contas da União decidirá de forma definitiva em relação aos cálculos e os encaminhará ao Senado Federal, no prazo de 30 (trinta) dias; e
+>
+> V - o Senado Federal estabelecerá o ajuste das alíquotas de referência, no prazo de 30 (trinta) dias.
+>
+> Art. 20. Os projetos de lei complementar que reduzam ou aumentem a arrecadação do IBS ou da CBS, nos termos do art. 19, somente serão apreciados pelo Congresso Nacional se estiverem acompanhados de estimativa de impacto nas alíquotas de referência do IBS e da CBS.
+>
+> § 1º A estimativa de impacto de que trata o caput deste artigo, acompanhada da respectiva metodologia, será elaborada:
+>
+> I - pelo Poder Executivo da União, nos projetos de sua iniciativa, com a manifestação do Comitê Gestor do IBS no prazo de até 30 (trinta) dias; ou
+>
+> II - pelo autor e pelo relator do projeto perante o órgão responsável por se manifestar em relação aos aspectos financeiros e orçamentários do projeto, nos demais casos.
+>
+> § 2º Para fins do disposto no inciso II do § 1º deste artigo, a Câmara dos Deputados, o Senado Federal, ou quaisquer de suas Comissões, poderão consultar o Poder Executivo da União, o Comitê Gestor do IBS ou o Tribunal de Contas da União, que deverão apresentar a estimativa de impacto no prazo de 60 (sessenta) dias.
 
 
 ## Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)
@@ -1426,6 +1828,136 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **A armadilha:** o item (8): plataforma que "atua como intermediária em operações não presenciais e controla a cobrança ou o pagamento, mas… executa apenas serviços de publicidade, não é considerada plataforma digital".
 > **Como resolver:** só deixa de ser plataforma quem executa somente uma das atividades do §2º (acesso à internet, pagamentos, publicidade, busca ou comparação sem cobrar sobre as vendas); quem também controla cobrança ou pagamento continua sendo plataforma.
 
+> [!quote]- Texto literal: LC 214/2025, arts. 21 a 23 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 21. É contribuinte do IBS e da CBS:
+>
+> I - o fornecedor que realizar operações:
+>
+> a) no desenvolvimento de atividade econômica;
+>
+> b) de modo habitual ou em volume que caracterize atividade econômica; ou
+>
+> c) de forma profissional, ainda que a profissão não seja regulamentada;
+>
+> II - o adquirente, ainda que não enquadrado no inciso I deste caput, na aquisição de bem:
+>
+> a) apreendido ou abandonado, em licitação promovida pelo poder público; ou
+>
+> b) em leilão judicial;
+>
+> III - o importador;
+>
+> IV - aquele previsto expressamente em outras hipóteses nesta Lei Complementar.
+>
+> § 1º O contribuinte de que trata o caput deste artigo é obrigado a se inscrever nos cadastros relativos ao IBS e à CBS.
+>
+> § 2º O fornecedor residente ou domiciliado no exterior fica obrigado a se cadastrar como contribuinte caso realize operações no País ou como responsável tributário no caso de importações, observada a definição do local da operação prevista no art. 11 e o disposto no art. 23 desta Lei Complementar.
+>
+> § 3º O regulamento também poderá exigir inscrição nos cadastros relativos ao IBS e à CBS dos responsáveis pelo cumprimento de obrigações principais ou acessórias previstas nesta Lei Complementar.
+>
+> § 4º Na importação de bens materiais, o disposto no § 2º deste artigo somente se aplica às remessas internacionais sujeitas a regime de tributação simplificada nos termos do art. 95.
+>
+> Art. 22. As plataformas digitais, ainda que domiciliadas no exterior, são responsáveis pelo pagamento do IBS e da CBS relativos às operações e importações realizadas por seu intermédio, nas seguintes hipóteses:
+>
+> I - solidariamente com o adquirente ou destinatário e em substituição ao fornecedor, caso este seja residente ou domiciliado no exterior; e
+>
+> II - solidariamente com o fornecedor residente e domiciliado no País, caso:
+>
+> a) a plataforma digital não forneça as informações previstas no § 5º deste artigo; ou
+>
+> b) o fornecedor:
+>
+> 1. seja contribuinte, ainda que não inscrito nos termos do § 1º do art. 21 desta Lei Complementar; e
+>
+> 2. não emita documento fiscal eletrônico no valor da operação realizada por meio da plataforma.
+>
+> § 1º Considera-se plataforma digital aquela que:
+>
+> I - atua como intermediária entre fornecedores e adquirentes nas operações e importações realizadas de forma não presencial ou por meio eletrônico; e
+>
+> II - controla um ou mais dos seguintes elementos essenciais à operação:
+>
+> a) cobrança;
+>
+> b) pagamento;
+>
+> c) definição dos termos e condições; ou
+>
+> d) entrega.
+>
+> § 2º Não é considerada plataforma digital aquela que executa somente uma das seguintes atividades:
+>
+> I - fornecimento de acesso à internet;
+>
+> II - serviços de pagamentos prestados por instituições autorizadas a funcionar pelo Banco Central do Brasil;
+>
+> III - publicidade; ou
+>
+> IV - busca ou comparação de fornecedores, desde que não cobre pelo serviço com base nas vendas realizadas.
+>
+> § 3º Na hipótese de que trata o inciso I do caput deste artigo, o fornecedor residente ou domiciliado no exterior fica dispensado da inscrição de que trata o § 2º do art. 21 desta Lei Complementar se realizar operações exclusivamente por meio de plataforma digital inscrita no cadastro do IBS e da CBS no regime regular.
+>
+> § 4º Para fins de aplicação do disposto no inciso II do caput deste artigo, compete ao Comitê Gestor do IBS e à Secretaria Especial da Receita Federal do Brasil (RFB) informar à plataforma digital a condição de contribuinte do fornecedor residente ou domiciliado no País que não esteja inscrito no cadastro.
+>
+> § 5º A plataforma digital apresentará ao Comitê Gestor do IBS e à RFB, na forma do regulamento, informações sobre as operações e importações com bens ou com serviços realizadas por seu intermédio, inclusive identificando o fornecedor, ainda que não seja contribuinte.
+>
+> § 6º Na hipótese em que o processo de pagamento da operação ou importação seja iniciado pela plataforma digital, esta deverá apresentar as informações necessárias para a segregação e o recolhimento dos valores do IBS e da CBS devidos pelo fornecedor na liquidação financeira da operação (split payment), quando disponível, inclusive no procedimento simplificado, nos termos dos arts. 31 a 35 desta Lei Complementar.
+>
+> § 7º A plataforma digital não será responsável pelo pagamento de eventuais diferenças entre os valores de IBS e CBS recolhidos e aqueles devidos na operação pelo fornecedor residente e domiciliado no País caso:
+>
+> I - seja possível realizar o split payment na liquidação financeira da operação e a plataforma digital apresente as informações de que trata o § 6º deste artigo; e
+>
+> II - a plataforma digital apresente as informações de que trata o § 5º deste artigo.
+>
+> § 8º (Revogado).
+>
+> § 9º (Revogado).
+>
+> § 10. Nas hipóteses em que a plataforma digital for responsável, nos termos dos incisos I e II do caput deste artigo:
+>
+> I - a plataforma será responsável solidária pelos débitos de IBS e de CBS do fornecedor relativos à operação, de acordo com as regras tributárias a ele aplicáveis, caso o fornecedor seja residente ou domiciliado no País e esteja inscrito como contribuinte do IBS e da CBS, no regime regular ou em regime favorecido; e
+>
+> II - nos demais casos, os débitos de IBS e de CBS serão calculados pelas regras do regime regular, inclusive quanto às alíquotas, regimes diferenciados e regimes específicos aplicáveis aos bens e serviços.
+>
+> § 11. A plataforma digital não será responsável tributária em relação às operações em que ela não controle nenhum dos elementos essenciais, nos termos do inciso II do § 1º deste artigo.
+>
+> § 12. A plataforma digital poderá optar, com anuência do fornecedor residente ou domiciliado no País, observados os critérios estabelecidos no regulamento:
+>
+> I - por emitir documentos fiscais eletrônicos em nome do fornecedor, inclusive de forma consolidada; e
+>
+> II - por pagar o IBS e a CBS, com base no valor e nas demais informações da operação intermediada pela plataforma, mantida a obrigação do fornecedor em relação a eventuais diferenças.
+>
+> § 13. A plataforma digital poderá optar, com anuência do fornecedor, na forma estabelecida em regulamento, por ser substituta tributária em relação às operações que intermediar de fornecedor residente ou domiciliado no País, hipótese na qual deverá:
+>
+> I - emitir documentos fiscais eletrônicos relativos às operações do fornecedor substituído, inclusive de forma consolidada;
+>
+> II - apurar o IBS e a CBS decorrentes das mencionadas operações de acordo com o disposto nos incisos I ou II do § 10 deste artigo, conforme o caso; e
+>
+> III - pagar o IBS e a CBS com base no valor e nas demais informações da operação intermediada pela plataforma, mantida a obrigação do fornecedor em relação a eventuais diferenças.
+>
+> § 14. Na hipótese da alínea “b” do inciso II do caput deste artigo, caso a plataforma emita o documento fiscal no prazo de 30 (trinta) dias contado da data em que o fornecedor deveria tê-lo emitido e pague o IBS e a CBS conforme regulamento, com base no valor e nas demais informações da operação por ela intermediada, os acréscimos de que trata o § 2º do art. 29 desta Lei Complementar e a penalidade por falta de emissão do documento fiscal serão exigidos exclusivamente do fornecedor.
+>
+> § 15. Nas hipóteses dos §§ 12, 13 e 14 deste artigo, a plataforma digital fica autorizada a calcular os débitos de IBS e de CBS pelas alíquotas de referência no caso de indisponibilidade de informação quanto às regras tributárias aplicáveis ao fornecedor e eventual diferença do IBS e da CBS devidos na operação deverá ser:
+>
+> I - paga pelo fornecedor, caso as alíquotas incidentes sejam maiores que as alíquotas de referência; ou
+>
+> II - devolvida caso as alíquotas incidentes sejam menores que as alíquotas de referência.
+>
+> Art. 23. A plataforma digital, inclusive a domiciliada no exterior, deverá se inscrever no cadastro do IBS e da CBS no regime regular para fins de cumprimento do disposto no art. 22.
+>
+> Parágrafo único. Caso o fornecedor ou a plataforma digital residentes ou domiciliados no exterior não se inscrevam no cadastro do IBS e da CBS no regime regular de que trata o caput deste artigo:
+>
+> I - o IBS e a CBS serão segregados e recolhidos, pelas alíquotas de referência, nas remessas ao fornecedor ou à plataforma, pela instituição que realiza a operação de câmbio, observados os critérios estabelecidos em regulamento; e
+>
+> II - eventual diferença do IBS e da CBS devidos na operação ou importação deverá ser:
+>
+> a) paga pelo adquirente ou importador, caso as alíquotas incidentes sejam maiores que as alíquotas de referência; ou
+>
+> b) devolvida ao adquirente ou importador, caso as alíquotas incidentes sejam menores que as alíquotas de referência.
+
+> [!warning]- Alínea omitida no art. 22, II
+> A página do Planalto (05/12/2026) mantém sem marcação de revogada a alínea "c) não registre a operação em documento fiscal eletrônico", que era da redação original do inciso II. A LC 227 reescreveu o inciso em "a" e "b" (com os itens 1 e 2, que já cobrem a falta de documento fiscal), e o PDF 3 da ficha 04 não traz essa alínea. Ela foi omitida acima.
+
 
 ## Responsabilidade solidária (arts. 24 e 25)
 - [ ] status [dom:: 1] [peso:: 3]
@@ -1433,6 +1965,49 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - **Art. 24 — são solidariamente responsáveis**, sem prejuízo do CTN e da legislação civil: (I) quem adquire, importa, recebe, dá entrada ou saída, mantém em depósito ou toma serviço **sem documento fiscal idôneo**; (II) o **transportador** (inclusive serviço postal ou entrega expressa) com bem desacobertado ou entregue em local distinto do documento; (III) o **leiloeiro**; (IV) **desenvolvedores de programas** com funções para descumprir a legislação; (V) quem concorra para o descumprimento por **ocultação** da operação ou do valor ou por **abuso da personalidade jurídica** (desvio de finalidade ou confusão patrimonial); (VI) entreposto aduaneiro, recinto alfandegado, depositário ou despachante em relação a bem enviado ao exterior sem documentação, recebido para exportação e não exportado, entregue a pessoa diversa da que importou ou arrematou, ou entregue sem autorização. *(Resumo LC 214 Tít. I, p. 37)*
 - §1º: a imunidade do art. 9º, §1º **não exime** a empresa pública prestadora de serviço postal da responsabilidade solidária do inciso II. §2º: a responsabilidade do inciso V, "a", **restringe-se ao valor ocultado** da operação. §3º: a **mera existência de grupo econômico**, sem ação ou omissão do inciso V, não gera responsabilidade solidária. §4º e §5º: **rerrefinadores ou coletores autorizados pela ANP** respondem pelo IBS e CBS na aquisição de óleo lubrificante usado ou contaminado de contribuinte do regime regular e emitem o DF-e da operação. *(Resumo LC 214 Tít. I, p. 38–39)*
 - **Art. 25:** as responsabilidades compreendem o tributo, com **correção e atualização monetária, multa de mora, multas punitivas** e demais encargos. *(Resumo LC 214 Tít. I, p. 39)*
+
+> [!quote]- Texto literal: LC 214/2025, arts. 24 e 25 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 24. Sem prejuízo das demais hipóteses previstas na Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional) e na legislação civil, são solidariamente responsáveis pelo pagamento do IBS e da CBS:
+>
+> I - a pessoa ou entidade sem personalidade jurídica que, a qualquer título, adquire, importa, recebe, dá entrada ou saída ou mantém em depósito bem, ou toma serviço, não acobertado por documento fiscal idôneo;
+>
+> II - o transportador, inclusive empresa de serviço postal ou entrega expressa:
+>
+> a) em relação a bem transportado desacobertado de documento fiscal idôneo;
+>
+> b) quando efetuar a entrega de bem em local distinto daquele indicado no documento fiscal;
+>
+> III - o leiloeiro, pelo IBS e pela CBS devidos na operação realizada em leilão;
+>
+> IV - os desenvolvedores ou fornecedores de programas ou aplicativos utilizados para registro de operações com bens ou com serviços que contenham funções ou comandos inseridos com a finalidade de descumprir a legislação tributária;
+>
+> V - qualquer pessoa física, pessoa jurídica ou entidade sem personalidade jurídica que concorra por seus atos e omissões para o descumprimento de obrigações tributárias, por meio de:
+>
+> a) ocultação da ocorrência ou do valor da operação; ou
+>
+> b) abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial; e
+>
+> VI - o entreposto aduaneiro, o recinto alfandegado ou estabelecimento a ele equiparado, o depositário ou o despachante, em relação ao bem:
+>
+> a) destinado para o exterior sem documentação fiscal correspondente;
+>
+> b) recebido para exportação e não exportado;
+>
+> c) destinado a pessoa ou entidade sem personalidade jurídica diversa daquela que o tiver importado ou arrematado; ou
+>
+> d) importado e entregue sem a devida autorização das administrações tributárias competentes.
+>
+> § 1º A imunidade de que trata o § 1º do art. 9º desta Lei Complementar não exime a empresa pública prestadora de serviço postal da responsabilidade solidária nas hipóteses previstas no inciso II do caput deste artigo.
+>
+> § 2º A responsabilidade a que se refere a alínea “a” do inciso V do caput deste artigo restringe-se ao valor ocultado da operação.
+>
+> § 3º Não enseja responsabilidade solidária a mera existência de grupo econômico quando inexistente qualquer ação ou omissão que se enquadre no disposto no inciso V do caput deste artigo.
+>
+> § 4º Os rerrefinadores ou coletores autorizados pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) são solidariamente responsáveis pelo pagamento do IBS e da CBS incidentes na aquisição de óleo lubrificante usado ou contaminado de contribuinte sujeito ao regime regular.
+>
+> § 5º Na hipótese do § 4º, a emissão do documento fiscal eletrônico relativo à operação será efetuada pelos rerrefinadores ou coletores, na forma estabelecida em regulamento, que poderá prever, inclusive, que a emissão ocorra de forma periódica, englobando as operações realizadas no período.
+>
+> Art. 25. As responsabilidades de que trata esta Lei Complementar compreendem a obrigação pelo pagamento do IBS e da CBS, acrescidos de correção e atualização monetária, multa de mora, multas punitivas e demais encargos.
 
 
 ## Não contribuintes (art. 26)
@@ -1444,6 +2019,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - **§5º-A — fundos que não são contribuintes:** (I) **FII e Fiagro** com imóveis que cumulativamente (a) tenham cotas negociadas exclusivamente em bolsa ou balcão organizado e no mínimo <mark>100 cotistas</mark>, e (b) não tenham cotista PF com <mark>20% ou mais</mark> das cotas (ou dos rendimentos), conjunto de PFs ligadas (parentes até o 2º grau) com <mark>40% ou mais</mark>, nem PJs (com controladores, controladas e coligadas) com <mark>mais de 50%</mark>, exceto entidade fechada de previdência; (II) FII e Fiagro que não atendam ao inciso I, com cotas detidas em **mais de 95%** por fundos qualificados, previdência complementar ou fundos de pensão; (III) demais fundos cujo patrimônio seja formado só por participações societárias e ativos financeiros permitidos pela CVM. *(Resumo LC 214 Tít. I, p. 41–42)*
 - **§6º-A — são contribuintes do regime regular:** FII e Fiagro que não atendam ao §5º-A ou estejam sujeitos à tributação de PJ; **FIDC** e demais fundos que liquidem antecipadamente recebíveis, salvo entidade de investimento. §7º-A: FII e Fiagro do §5º-A **podem optar a qualquer momento, de forma irretratável**, pelo regime regular. §5º-B: a posse temporária de bens obtidos em recuperação de ativos não descaracteriza os requisitos. *(Resumo LC 214 Tít. I, p. 41–42)*
 - §9º: as entidades de autogestão em saúde e as de previdência complementar fechada **passam a ser contribuintes** se descumprirem o art. 14 do CTN. §10: para o enquadramento como nanoempreendedor, a receita bruta da PF que presta **transporte privado individual de passageiros ou entrega de bens**, inclusive por plataformas, é de <mark>25% do valor bruto mensal recebido</mark> (motoristas de aplicativo). §11: o regulamento poderá prever obrigações acessórias simplificadas. *(Resumo LC 214 Tít. I, p. 43)*
+- **§8º-A (LC 227):** se, depois da LC 227, a regulação do Sistema Financeiro Nacional permitir que **fundo de investimento** faça **novas operações** sujeitas ao IBS e à CBS, esse fundo será **contribuinte do regime regular**. **§9º-A:** se o fundo for contribuinte do regime regular e o cotista estiver no **regime específico de serviços financeiros**, a parcela dos rendimentos do cotista correspondente às operações tributadas no fundo <mark>não integra a base</mark> desse regime específico. *(PDF 3 da ficha 04, p. 6)*
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q59 (gab. D · preliminar)
 > **Trecho usado:** "§1º — podem optar pelo regime regular: as entidades sem personalidade dos incisos I a III; a PF nanoempreendedora; o produtor rural (art. 165); o…"
@@ -1459,6 +2035,113 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Trecho usado:** "Art. 26 (IMPORTANTE) — não são contribuintes, ressalvado o art. 156-A, §1º, II, da CF"
 > **Como cobrou:** rol — a certa é «(D) a entidade … de autogestão» em saúde; as erradas trocam os limites do nanoempreendedor (R$ 240 mil), do transportador (R$ 120 mil) e do produtor rural (R$ 7,2 milhões)
 > **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q37]]
+
+> [!quote]- Texto literal: LC 214/2025, art. 26 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 26. Não são contribuintes do IBS e da CBS, ressalvado o disposto no inciso II do § 1º do art. 156-A da Constituição Federal:
+>
+> I - condomínio edilício;
+>
+> II - consórcio de que trata o art. 278 da Lei nº 6.404, de 15 de dezembro de 1976;
+>
+> III - sociedade em conta de participação;
+>
+> IV - nanoempreendedor, assim entendido a pessoa física que tenha auferido receita bruta inferior a 50% (cinquenta por cento) do limite estabelecido para adesão ao regime do MEI previsto no § 1º do art. 18-A observado ainda o disposto nos §§ 4º e 4º-B do referido artigo da Lei Complementar nº 123, de 14 de dezembro de 2006, e não tenha aderido a esse regime; e
+>
+> V - fundos de investimento, observado o disposto nos §§ 5º-A a 8º-A deste artigo;
+>
+> VI - produtor rural de que trata o art. 164 desta Lei Complementar;
+>
+> VII - transportador autônomo de carga de que trata o art. 169 desta Lei Complementar;
+>
+> VIII - entidade ou unidade de natureza econômico-contábil, sem fins lucrativos que presta serviços de planos de assistência à saúde sob a modalidade de autogestão;
+>
+> IX - entidades de previdência complementar fechada, constituídas de acordo com a Lei Complementar nº 109, de 29 de maio de 2001; e
+>
+> X - fundos patrimoniais instituídos nos termos da Lei nº 13.800, de 4 de janeiro de 2019.
+>
+> § 1º Poderão optar pelo regime regular do IBS e da CBS, observado o disposto no § 6º do art. 41 desta Lei Complementar:
+>
+> I - as entidades sem personalidade jurídica de que tratam os incisos I a III do caput deste artigo;
+>
+> II - a pessoa física de que trata o inciso IV do caput deste artigo; e
+>
+> III - (VETADO);
+>
+> IV - o produtor rural de que trata o inciso VI do caput deste artigo, na forma do art. 165 desta Lei Complementar; e
+>
+> V - o transportador autônomo de carga de que trata o inciso VII do caput deste artigo.
+>
+> § 2º Em relação ao condomínio edilício de que trata o inciso I do caput deste artigo:
+>
+> I - caso exerça a opção pelo regime regular, nos termos do § 1º deste artigo, o IBS e a CBS incidirão sobre todas as taxas e demais valores cobrados pelo condomínio dos seus condôminos e de terceiros; e
+>
+> II - caso não exerça a opção pelo regime regular e desde que as taxas e demais valores condominiais cobrados de seus condôminos representem menos de 80% (oitenta por cento) da receita total do condomínio:
+>
+> a) ficará sujeito à incidência do IBS e da CBS sobre as operações com bens e com serviços que realizar de acordo com o disposto no inciso I do caput do art. 21 desta Lei Complementar; e
+>
+> b) apropriará créditos na proporção da receita decorrente das operações tributadas na forma da alínea “a” deste inciso, em relação à receita total do condomínio.
+>
+> § 3º Caso o consórcio de que trata o inciso II do caput não exerça a opção pelo regime regular de que trata o § 1º deste artigo, os consorciados ficarão obrigados ao pagamento do IBS e da CBS quanto às operações realizadas pelo consórcio, proporcionalmente às suas participações.
+>
+> § 4º Caso a sociedade em conta de participação de que trata o inciso III do caput não exerça a opção pelo regime regular de que trata o § 1º deste artigo, o sócio ostensivo ficará obrigado ao pagamento do IBS e da CBS quanto às operações realizadas pela sociedade, vedada a exclusão de valores devidos a sócios participantes.
+>
+> § 5º (VETADO).
+>
+> § 5º-A. Para fins do disposto no inciso V do caput deste artigo, não são contribuintes do IBS e da CBS:
+>
+> I - os Fundos de Investimento Imobiliário (FII) e os Fundos de Investimento nas Cadeias Produtivas do Agronegócio (Fiagro), de que trata a Lei nº 8.668, de 25 de junho de 1993, que realizem operações com bens imóveis, inclusive operações com direitos reais sobre bens imóveis, e que, cumulativamente:
+>
+> a) tenham suas cotas admitidas à negociação exclusivamente em bolsas de valores ou mercado de balcão organizado e possuam, no mínimo, 100 (cem) cotistas;
+>
+> b) não possuam:
+>
+> 1. cotista pessoa física titular de cotas que representem 20% (vinte por cento) ou mais da totalidade das cotas emitidas pelos FII ou pelos Fiagro, ou ainda cujas cotas lhe derem direito ao recebimento de rendimento superior a 20% (vinte por cento) do total de rendimentos;
+>
+> 2. conjunto de cotistas pessoas físicas ligadas, assim entendidos os parentes até segundo grau, titulares de cotas que representem 40% (quarenta por cento) ou mais da totalidade das cotas emitidas pelos FII ou pelos Fiagro, ou ainda cujas cotas lhes deem direito ao recebimento de rendimento superior a 40% (quarenta por cento) do total de rendimentos auferidos pelo fundo;
+>
+> 3. cotistas pessoas jurídicas que, isoladamente ou em conjunto com cotistas que sejam seu sócio controlador ou suas controladas e coligadas, detenham mais de 50% (cinquenta por cento) das cotas do fundo, exceto quando o cotista for entidade fechada de previdência;
+>
+> II - os FII e os Fiagro que realizem operações com bens imóveis, inclusive operações com direitos reais sobre bens imóveis, e que não atendam às condições estabelecidas no inciso I deste parágrafo, cujas cotas sejam detidas, direta ou indiretamente, em mais de 95% (noventa e cinco por cento), por:
+>
+> a) FII ou Fiagro que atenda ao disposto no inciso I deste parágrafo;
+>
+> b) fundo de investimento constituído no País exclusivamente para acolher recursos de planos de benefícios de previdência complementar e de planos de seguros de pessoas, regulados e fiscalizados pelos órgãos governamentais competentes;
+>
+> c) entidades de previdência e fundos de pensão no País, regulados e fiscalizados pelos órgãos governamentais competentes; ou
+>
+> d) fundo de investimento que, embora não constituído como FII ou Fiagro, atenda aos requisitos previstos nas alíneas “a” e “b” do inciso I deste parágrafo; e
+>
+> III - os demais fundos de investimento cujo patrimônio seja constituído exclusivamente por aplicações em participações societárias, certificados, direitos, títulos, valores mobiliários e demais ativos financeiros permitidos pela Comissão de Valores Mobiliários, observado o disposto no § 6º-A e no § 8º-A deste artigo.
+>
+> § 5º-B. Não descaracteriza o cumprimento das exigências de que tratam os incisos do § 5º-A deste artigo a posse temporária pelo fundo de investimento de bens obtidos em decorrência de procedimentos judiciais ou extrajudiciais relativos à recuperação de ativos integrantes de sua carteira.
+>
+> § 6º (VETADO).
+>
+> § 6º-A. São contribuintes do IBS e da CBS no regime regular:
+>
+> I - os FII e os Fiagro que realizem operações com bens imóveis, inclusive operações com direitos reais sobre bens imóveis, que:
+>
+> a) não atendam às condições estabelecidas no inciso I ou no inciso II do § 5º-A deste artigo; ou
+>
+> b) estejam sujeitos à tributação aplicável às pessoas jurídicas, nos termos da legislação vigente; e
+>
+> II - os Fundos de Investimento em Direitos Creditórios (FIDC) e os demais fundos de investimentos que liquidem antecipadamente recebíveis, não caracterizados como entidade de investimento, nos termos previstos no art. 193, § 5º, ou no art. 219, § 6º, ambos desta Lei Complementar.
+>
+> § 7º (Revogado).
+>
+> § 7º-A. Os FII e os Fiagro de que tratam os incisos I e II do § 5º-A deste artigo poderão optar a qualquer momento, de forma irretratável, pelo regime regular do IBS e da CBS.
+>
+> § 8º (VETADO).
+>
+> § 8º-A. Caso, após a data da publicação desta Lei Complementar, venha a ser permitida, conforme regulamentação a ser expedida pelos órgãos governamentais que compõem o Sistema Financeiro Nacional, a realização de novas operações com bens ou com serviços sujeitas à incidência do IBS e da CBS por fundo de investimento, esse fundo será considerado contribuinte no regime regular.
+>
+> § 9º As entidades e as unidades de natureza econômico-contábil referidas nos incisos VIII e IX do caput deste artigo serão contribuintes do IBS e da CBS caso descumpram os requisitos previstos no art. 14 do Código Tributário Nacional.
+>
+> § 9º-A. Na hipótese em que os fundos de investimento sejam contribuintes do IBS e da CBS no regime regular, quando o cotista estiver sujeito à tributação pelo regime específico de serviços financeiros, nos termos do Capítulo II do Título V deste Livro, a parcela dos rendimentos percebidos pelo cotista correspondente às operações tributadas no fundo não integrará a base de cálculo do regime específico de serviços financeiros.
+>
+> § 10. Para fins de enquadramento como nanoempreendedor nos termos do inciso IV do caput deste artigo, será considerada como receita bruta da pessoa física prestadora de serviço de transporte privado individual de passageiros ou de entrega de bens, inclusive na hipótese em que houver intermediação por plataformas digitais, 25% (vinte e cinco por cento) do valor bruto mensal recebido.
+>
+> § 11. O regulamento poderá estabelecer obrigações acessórias simplificadas para as pessoas e entes sem personalidade jurídica e as unidades de natureza econômico-contábil de que trata este artigo.
 
 
 
@@ -1491,6 +2174,59 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Como cobrou:** rol/lista fechada — a certa diz: "serão extintos por compensação com créditos, respectivamente, de IBS e de CBS, apropriados pelo contribuinte, sendo imputados os valores dos créditos aos valores dos débitos …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q24]]
 
+> [!quote]- Texto literal: LC 214/2025, arts. 27 e 28 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 27. Os débitos do IBS e da CBS decorrentes da incidência sobre operações com bens ou com serviços serão extintos mediante as seguintes modalidades:
+>
+> I - compensação com créditos, respectivamente, de IBS e de CBS apropriados pelo contribuinte, nos termos dos arts. 47 a 56 e das demais disposições desta Lei Complementar;
+>
+> II - pagamento pelo contribuinte;
+>
+> III - recolhimento na liquidação financeira da operação (split payment), nos termos dos arts. 31 a 35 desta Lei Complementar;
+>
+> IV - recolhimento pelo adquirente, nos termos do art. 36 desta Lei Complementar; ou
+>
+> V - pagamento por aquele a quem esta Lei Complementar atribuir responsabilidade.
+>
+> Parágrafo único. A extinção de débitos de que trata o caput deste artigo:
+>
+> I - nas hipóteses dos incisos I e II do caput deste artigo, será imputada aos valores dos débitos não extintos do IBS e da CBS incidentes sobre as operações ocorridas no período de apuração na ordem cronológica do documento fiscal, segundo critérios estabelecidos no regulamento;
+>
+> II - nas hipóteses dos incisos III e IV do caput deste artigo, será vinculada à respectiva operação; e
+>
+> III - na hipótese do inciso V do caput deste artigo, será vinculada à operação específica a que se refere ou, caso não se refira a uma operação específica, será imputada na forma do inciso I deste parágrafo.
+>
+> Art. 28. Nas operações com energia elétrica ou com direitos a ela relacionados, o recolhimento do IBS e da CBS relativo a importação, geração, comercialização, distribuição e transmissão será realizado exclusivamente:
+>
+> I - pela distribuidora de energia elétrica, nas hipóteses de fornecimento para adquirente atendido no ambiente de contratação regulada ou de cobrança pelo uso dos sistemas de distribuição para consumidores atendidos no ambiente de contratação livre;
+>
+> II - pelo alienante, caso se trate de aquisição no ambiente de contratação livre de energia para consumo do adquirente ou quando o adquirente não esteja sujeito ao regime regular do IBS e da CBS;
+>
+> III - na hipótese de aquisição para consumo, realizada de forma multilateral:
+>
+> a) pelo comercializador varejista, em relação ao consumo das unidades consumidoras representadas; ou
+>
+> b) nos demais casos, pelo estabelecimento consumidor;
+>
+> IV - pela transmissora de energia elétrica, na prestação de serviço de transmissão de energia elétrica e de conexão ao sistema de transmissão a consumidor conectado diretamente à rede básica de transmissão.
+>
+> § 1º O recolhimento do IBS e da CBS incidentes nas operações com energia elétrica, ou com direitos a ela relacionados, relativas a importação, geração, comercialização, distribuição e transmissão ocorrerá somente no fornecimento:
+>
+> I - para consumo; ou
+>
+> II - para contribuinte não sujeito ao regime regular do IBS e da CBS.
+>
+> § 2º No serviço de transmissão de energia elétrica e de conexão aos sistemas de transmissão, considera-se ocorrido o fornecimento no momento definido nos termos do § 3º do art. 10 desta Lei Complementar.
+>
+> § 3º Exclui-se da base de cálculo da CBS e do IBS a energia elétrica fornecida pela distribuidora à unidade consumidora, na quantidade correspondente à energia injetada na rede de distribuição pela mesma unidade consumidora, acrescidos dos créditos de energia elétrica originados na própria unidade consumidora no mesmo mês, em meses anteriores ou em outra unidade consumidora do mesmo titular.
+>
+> § 4º A exclusão de que trata o § 3º deste artigo:
+>
+> I - aplica-se somente a consumidores participantes do Sistema de Compensação de Energia Elétrica, de que trata a Lei nº 14.300, de 6 de janeiro de 2022;
+>
+> II - aplica-se somente à compensação de energia elétrica produzida por microgeração e minigeração, cuja potência instalada seja, respectivamente, menor ou igual a 75 kW e superior a 75 kW e menor ou igual a 1 MW; e
+>
+> III - não se aplica ao custo de disponibilidade, à energia reativa, à demanda de potência, aos encargos de conexão ou uso do sistema de distribuição, aos componentes tarifárias não associadas ao custo da energia e a quaisquer outros valores cobrados pela distribuidora.
+
 ## Energia elétrica: recolhimento e exclusão da base (art. 28, §§ 1º a 4º)
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -1506,6 +2242,29 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - **§2º — pagamento após o vencimento:** (I) **multa de mora de <mark>0,33% por dia</mark> de atraso**; (II) **juros pela Selic**, do 1º dia do mês seguinte ao vencimento até o mês anterior ao do pagamento, e de <mark>1% no mês do pagamento</mark>. §3º: a multa corre do dia seguinte ao vencimento até o pagamento. §4º: a multa de mora **fica limitada a 20%**. §5º: incidem juros de mora sobre as **multas punitivas** inadimplidas. *(Resumo LC 214 Tít. I, p. 45–46)*
 - **Art. 30:** CGIBS e RFB podem oferecer **mecanismo automatizado de pagamento**, opcional e <mark>condicionado à prévia autorização</mark> do contribuinte, com retirada e depósito em contas de depósito e de pagamento de sua titularidade. *(Resumo LC 214 Tít. I, p. 46)*
 
+> [!quote]- Texto literal: LC 214/2025, arts. 29 e 30 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 29. O contribuinte deverá, até a data de vencimento, efetuar o pagamento do saldo a recolher de que trata o art. 45 desta Lei Complementar.
+>
+> § 1º Caso o pagamento efetuado pelo contribuinte seja maior do que o saldo a recolher, a parcela excedente, até o montante dos débitos do período de apuração que tenham sido extintos pelas modalidades previstas nos incisos III a V do caput do art. 27 desta Lei Complementar entre o final do período de apuração e o processamento do pagamento efetuado pelo contribuinte, será transferida ao contribuinte em até 3 (três) dias úteis.
+>
+> § 2º O pagamento efetuado após a data de vencimento será acrescido de:
+>
+> I - multa de mora, calculada à taxa de 0,33% (trinta e três centésimos por cento), por dia de atraso; e
+>
+> II - juros de mora, calculados à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), a partir do primeiro dia do mês subsequente ao vencimento do prazo até o mês anterior ao do pagamento, e de 1% (um por cento) no mês de pagamento.
+>
+> § 3º A multa de que trata o inciso I do § 2º deste artigo será calculada a partir do primeiro dia subsequente ao do vencimento do prazo previsto para o pagamento do tributo até o dia em que ocorrer o seu pagamento.
+>
+> § 4º O percentual da multa de que trata o inciso I do § 2º deste artigo fica limitado a 20% (vinte por cento).
+>
+> § 5º Incidem juros de mora, nos termos do inciso II do § 2º deste artigo, sobre as multas punitivas inadimplidas.
+>
+> Art. 30. O Comitê Gestor do IBS e a RFB poderão oferecer, como opção ao contribuinte, mecanismo automatizado de pagamento, respectivamente, do IBS e da CBS.
+>
+> § 1º A utilização do mecanismo previsto no caput deste artigo pelo contribuinte fica condicionada à sua prévia autorização.
+>
+> § 2º O mecanismo automatizado de que trata o caput deste artigo permitirá a retirada e o depósito de valores em contas de depósito e contas de pagamento de titularidade do contribuinte.
+
 
 ## Split payment (arts. 31 a 35)
 - [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-09-27
@@ -1519,6 +2278,61 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Trecho usado:** "os prestadores de serviço de pagamento eletrônico e as instituições operadoras de sistemas de pagamento devem segregar e recolher ao CGIBS e à RFB o IBS e a CBS no momento da liquidação financeira"
 > **Como cobrou:** literalidade — a certa é "(D) … os prestadores de serviços de pagamento eletrônico e as instituições operadoras de sistemas de pagamentos deverão segregar e recolher ao Comitê Gestor do IBS e à RFB os valores do IBS e da CBS no momento da liquidação financeira da transação (split payment)". As erradas trocam a multa e os juros (A, "exclusivamente pela taxa Selic"), a opcionalidade do pagamento automatizado (B, "compulsória") e a devolução do excedente (C).
 > **Lastro:** PDF p. 27 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q52]]
+
+> [!quote]- Texto literal: LC 214/2025, arts. 31 e 32 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 31. Nas transações de pagamento relativas a operações com bens ou com serviços, os prestadores de serviços de pagamento eletrônico e as instituições operadoras de sistemas de pagamentos deverão segregar e recolher ao Comitê Gestor do IBS e à RFB, no momento da liquidação financeira da transação (split payment), os valores do IBS e da CBS, de acordo com o disposto nesta Subseção.
+>
+> § 1º Os procedimentos do split payment previstos nesta Subseção compreendem:
+>
+> I - o procedimento padrão, de que trata o art. 32 desta Lei Complementar; e
+>
+> II - o procedimento simplificado, de que trata o art. 33 desta Lei Complementar.
+>
+> § 1º-A. Para fins do disposto nesta Subseção, entende-se por:
+>
+> I - originador da transação de pagamento aquele que iniciar a transação junto ao arranjo de pagamento, podendo ser o pagador ou o recebedor dos recursos;
+>
+> II - transações de pagamento iniciadas pelo recebedor aquelas originadas por meio de instrução ou instrumento emitido pelo recebedor dos recursos, que define o valor do pagamento, cabendo ao pagador apenas efetivar o pagamento, ainda que parcial; e
+>
+> III - transações de pagamento iniciadas pelo pagador aquelas originadas pelo pagador, que define o valor do pagamento, sem intervenção prévia do recebedor dos recursos junto ao arranjo de pagamento.
+>
+> § 2º Atos conjuntos do Comitê Gestor do IBS e da RFB disciplinarão o disposto nesta Subseção, inclusive no que se refere às atribuições dos prestadores de serviços de pagamento eletrônico e das instituições operadoras de sistemas de pagamento, considerando as características de cada arranjo de pagamento e das operações com bens e serviços.
+>
+> § 3º O disposto nesta Subseção aplica-se a todos os prestadores de serviços de pagamento eletrônico de que trata o caput deste artigo, participantes de arranjos de pagamento, abertos e fechados, públicos e privados, inclusive os participantes e arranjos que não estão sujeitos à regulação do Banco Central do Brasil.
+>
+> Art. 32. O procedimento padrão do split payment obedecerá ao disposto neste artigo.
+>
+> § 1º O originador da transação de pagamento deverá transmitir ao prestador de serviço de pagamento informações que permitam:
+>
+> I - a vinculação das operações com a transação de pagamento; e
+>
+> II - a identificação dos valores do IBS e da CBS incidentes sobre as operações.
+>
+> § 2º As informações previstas no § 1º deste artigo deverão ser transmitidas aos prestadores de serviço de pagamento:
+>
+> I - pelo fornecedor ou pelo adquirente, nos casos em que iniciarem a transação de pagamento;
+>
+> II - pela plataforma digital, em relação às operações e importações realizadas por seu intermédio, nos termos do art. 22 desta Lei Complementar; ou
+>
+> III - por outra pessoa ou entidade sem personalidade jurídica, nos casos em que iniciarem a transação de pagamento.
+>
+> § 2º-A. Nas transações de pagamento iniciadas pelo recebedor, esse poderá optar por não transmitir ao prestador de serviço de pagamento a informação a que se refere o inciso I do § 1º deste artigo, hipótese em que o fornecedor ou a plataforma digital deverá incluir no documento fiscal eletrônico informações que permitam a vinculação da operação com a transação de pagamento.
+>
+> § 3º Antes da disponibilização dos recursos ao fornecedor, o prestador de serviço de pagamento ou a instituição operadora do sistema de pagamento deverá, com base nas informações recebidas, consultar sistema do Comitê Gestor do IBS e da RFB sobre os valores a serem segregados e recolhidos, que corresponderão à diferença positiva entre:
+>
+> I - os valores dos débitos do IBS e da CBS incidentes sobre a operação, destacados no documento fiscal eletrônico; e
+>
+> II - as parcelas dos débitos referidos no inciso I deste parágrafo já extintas por quaisquer das modalidades previstas no art. 27 desta Lei Complementar.
+>
+> § 4º Caso a consulta não possa ser efetuada nos termos do § 3º deste artigo, deverá ser adotado o seguinte procedimento:
+>
+> I - o prestador de serviços de pagamento ou a instituição operadora do sistema de pagamentos segregará e recolherá ao Comitê Gestor do IBS e à RFB o valor dos débitos do IBS e da CBS incidentes sobre as operações vinculadas à transação de pagamento, com base nas informações recebidas; e
+>
+> II - o Comitê Gestor do IBS e a RFB:
+>
+> a) efetuarão o cálculo dos valores dos débitos do IBS e da CBS das operações vinculadas à transação de pagamento, com a dedução das parcelas já extintas por quaisquer das modalidades previstas no art. 27 desta Lei Complementar; e
+>
+> b) transferirão ao fornecedor, em até 3 (três) dias úteis, os valores recebidos que excederem ao montante de que trata a alínea “a” deste inciso.
 
 
 ## Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)
@@ -1557,6 +2371,67 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > - Este heading, art. 33, § 6º e art. 35, § 2º — reproduzem as alternativas A (ato conjunto pode impor o simplificado) e C (implementação gradual por ato conjunto). [[P2 - Reforma Tributária#Split payment (arts. 31 a 35)]], art. 31 — reproduz a B (segregar e recolher na liquidação financeira).
 - **Art. 35:** Executivo e CGIBS aprovam orçamento para o sistema. §1º: o split deve entrar em funcionamento **simultaneamente**, nas operações com adquirentes que não são contribuintes do regime regular, para os principais instrumentos de pagamento (os preponderantes no varejo, §3º). §2º: ato conjunto CGIBS/RFB estabelece a **implementação gradual** e pode prever hipóteses de adoção **facultativa**. *(Resumo LC 214 Tít. I, p. 51)*
 
+> [!quote]- Texto literal: LC 214/2025, arts. 33 a 35 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 33. O procedimento simplificado do split payment será opcional e obedecerá ao disposto neste artigo.
+>
+> § 1º No procedimento simplificado de que trata o caput deste artigo, os valores do IBS e da CBS a serem segregados e recolhidos pelo prestador de serviço de pagamento ou pela instituição operadora do sistema de pagamentos serão calculados com base em percentual preestabelecido do valor das operações.
+>
+> § 2º O percentual de que trata o § 1º deste artigo:
+>
+> I - será estabelecido pelo Comitê Gestor do IBS, para o IBS, e pela RFB, para a CBS, vedada a aplicação de procedimento simplificado para apenas um desses tributos;
+>
+> II - poderá ser diferenciado por setor econômico ou por contribuinte, a partir de cálculos baseados em metodologia uniforme previamente divulgada, incluindo dados da alíquota média incidente sobre as operações e do histórico de utilização de créditos; e
+>
+> III - não guardará relação com o valor dos débitos do IBS e da CBS efetivamente incidentes sobre a operação.
+>
+> § 2º-A. A originação de transação de pagamento relativa à operação com bem ou com serviço sem a identificação dos valores do IBS e da CBS, nos termos do inciso II do § 1º do art. 32 desta Lei Complementar, implica opção pelo procedimento simplificado de que trata este artigo.
+>
+> § 3º Os valores do IBS e da CBS recolhidos por meio do procedimento simplificado de que trata este artigo serão utilizados para pagamento, em ordem cronológica do documento fiscal:
+>
+> I - de débitos não extintos do contribuinte decorrentes de operações ocorridas no período de apuração em que o adquirente não seja contribuinte do IBS e da CBS no regime regular; e
+>
+> II - de outros débitos não extintos do contribuinte, no final do período de apuração, caso remanesçam valores não utilizados nos termos do inciso I do § 3º deste artigo.
+>
+> § 4º O Comitê Gestor do IBS (CGIBS) e a RFB transferirão ao fornecedor, em até 3 (três) dias úteis contados da conclusão da apuração, os valores do IBS e da CBS recolhidos por meio do procedimento simplificado no período de apuração e não utilizados nos termos do § 3º deste artigo.
+>
+> § 5º (Revogado).
+>
+> § 6º Ato conjunto do CGIBS e da RFB poderá determinar a utilização do procedimento simplificado de que trata este artigo para as operações em que o adquirente não seja contribuinte do IBS e da CBS no regime regular, enquanto o procedimento padrão descrito no art. 32 não estiver em funcionamento em nível adequado para os principais instrumentos de pagamento eletrônico utilizados nessas operações.
+>
+> § 7º O recolhimento do IBS e da CBS por meio do procedimento simplificado de que trata este artigo:
+>
+> I - assegura a extinção de débitos do contribuinte exclusivamente nos termos do § 3º deste artigo; e
+>
+> II - não gera direito ao adquirente contribuinte do IBS e da CBS no regime regular à apropriação de crédito pelo valor segregado e recolhido.
+>
+> Art. 34. Deverão ser observadas ainda as seguintes regras para o split payment:
+>
+> I - a segregação e o recolhimento do IBS e da CBS ocorrerão na data da liquidação financeira da transação de pagamento, observados os fluxos de pagamento estabelecidos entre os participantes do arranjo;
+>
+> II - nas operações com bens ou com serviços com pagamento parcelado pelo fornecedor, a segregação e o recolhimento do IBS e da CBS deverão ser efetuados, de forma proporcional, na liquidação financeira de todas as parcelas;
+>
+> III - a liquidação antecipada de recebíveis não altera a obrigação de segregação e de recolhimento do IBS e da CBS na forma dos incisos I e II deste caput;
+>
+> IV - o disposto nesta Subseção não afasta a responsabilidade do sujeito passivo pelo pagamento do eventual saldo a recolher do IBS e da CBS, observados o momento da ocorrência do fato gerador e o prazo de vencimento dos tributos; e
+>
+> V - os prestadores de serviços de pagamentos e as instituições operadoras de sistemas de pagamento:
+>
+> a) serão responsáveis por segregar e recolher os valores do IBS e da CBS de acordo com o disposto nesta Subseção; e
+>
+> b) não serão responsáveis tributários pelo IBS e pela CBS incidentes sobre as operações com bens e com serviços cujos pagamentos eles liquidem.
+>
+> Art. 35. O Poder Executivo da União e o Comitê Gestor do IBS deverão aprovar orçamento para desenvolvimento, implementação, operação e manutenção do sistema do split payment. Produção de efeitos
+>
+> § 1º O split payment deverá entrar em funcionamento de forma simultânea, nas operações com adquirentes que não são contribuintes do IBS e da CBS no regime regular, para os principais instrumentos de pagamento eletrônico utilizados nessas operações.
+>
+> § 2º Ato conjunto do Comitê Gestor do IBS e da RFB:
+>
+> I - estabelecerá a implementação gradual do split payment; e
+>
+> II - poderá prever hipóteses em que a adoção do split payment será facultativa.
+>
+> § 3º São instrumentos de pagamento eletrônico principais, para fins do disposto no § 1º deste artigo, aqueles preponderantemente utilizados no setor de varejo.
+
 
 ## Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)
 - [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-11-20
@@ -1569,6 +2444,23 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Q55 (SEFAZ-GO, 2026) — como cobrou:** literalidade — a certa é "(B) o recolhimento, pelo adquirente, por opção deste, que será exercida <mark style="background:rgba(255,0,0,0.25)">exclusivamente mediante o recolhimento</mark> do IBS e da CBS incidentes sobre a operação" (art. 36, §1º)
 > **Q29 (São Vicente, 2026) — como cobrou:** conceito — o item II é verdadeiro: "O adquirente de bens ou serviços que seja contribuinte do IBS e da CBS pelo regime regular poderá optar por pagar o imposto incidente sobre a operação, caso o pagamento ao fornecedor seja efetuado por instrumento que não permita o split payment". O item I é falso: "a responsabilidade solidária impede a aplicação do split payment" (o art. 37 aplica ao responsável as regras do art. 29).
 > **Lastro:** Q55: PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q55]] · Q29: PDF p. 15 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q29]]
+
+> [!quote]- Texto literal: LC 214/2025, arts. 36 e 37 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 36. O adquirente de bens ou de serviços que seja contribuinte do IBS e da CBS pelo regime regular poderá pagar o IBS e a CBS incidentes sobre a operação caso o pagamento ao fornecedor seja efetuado mediante a utilização de instrumento de pagamento que não permita a segregação e o recolhimento nos termos dos arts. 32 e 33 desta Lei Complementar.
+>
+> § 1º A opção de que trata o caput deste artigo será exercida exclusivamente mediante o recolhimento, pelo adquirente, do IBS e da CBS incidentes sobre a operação.
+>
+> § 2º (VETADO).
+>
+> § 3º O valor recolhido na forma deste artigo:
+>
+> I - será utilizado exclusivamente para pagamento dos valores dos débitos ainda não extintos do IBS e da CBS relativos às respectivas operações; e
+>
+> II - quando excedente ao valor utilizado nos termos do inciso I deste parágrafo, será transferido ao contribuinte em até 3 (três) dias úteis.
+>
+> § 4º O Comitê Gestor do IBS e a RFB estabelecerão mecanismo para acompanhamento, pelo fornecedor, do recolhimento pelo adquirente.
+>
+> Art. 37. Aplica-se o disposto no art. 29 desta Lei Complementar, no que couber, ao pagamento do IBS e da CBS por aquele a quem esta Lei Complementar atribuir a condição de responsável.
 
 
 ## Pagamento indevido ou a maior (art. 38)
@@ -1598,6 +2490,67 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Como cobrou:** conceito — o item III é verdadeiro: "poderá solicitar seu ressarcimento integral ou parcial, sendo que o valor remanescente não solicitado constituirá crédito para compensação futura".
 > **Lastro:** PDF p. 15 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q29]]
 
+> [!quote]- Texto literal: LC 214/2025, arts. 39 e 40 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 39. O contribuinte do IBS e da CBS que apurar saldo a recuperar na forma do art. 45 ao final do período de apuração poderá solicitar seu ressarcimento integral ou parcial.
+>
+> § 1º Caso o ressarcimento não seja solicitado ou a solicitação seja parcial, o valor remanescente do saldo a recuperar constituirá crédito do contribuinte, o qual poderá ser utilizado para compensação ou ressarcido em períodos posteriores.
+>
+> § 2º A solicitação de ressarcimento de que trata este artigo será apreciada pelo Comitê Gestor do IBS, em relação ao IBS, e pela RFB, em relação à CBS.
+>
+> § 3º O prazo para apreciação do pedido de ressarcimento será de:
+>
+> I - até 30 (trinta) dias contados da data da solicitação de que trata o caput deste artigo, para pedidos de ressarcimento de contribuintes enquadrados em programas de conformidade desenvolvidos pelo Comitê Gestor do IBS e pela RFB que atendam ao disposto no art. 40 desta Lei Complementar;
+>
+> II - até 60 (sessenta) dias contados da data de solicitação de que trata o caput deste artigo, para pedidos de ressarcimento que atendam ao disposto no art. 40 desta Lei Complementar, ressalvada a hipótese prevista no inciso I deste parágrafo; ou
+>
+> III - até 180 (cento e oitenta) dias contados da data da solicitação de que trata o caput deste artigo, nos demais casos.
+>
+> § 4º Se não houver manifestação do Comitê Gestor do IBS ou da RFB nos prazos previstos no § 3º deste artigo, o crédito será ressarcido ao contribuinte nos 15 (quinze) dias subsequentes.
+>
+> § 5º Caso seja iniciado procedimento de fiscalização relativo ao pedido de ressarcimento antes do encerramento dos prazos estabelecidos no § 3º deste artigo serão:
+>
+> I - suspensos os prazos; e
+>
+> II - ressarcidos os créditos homologados em até 15 (quinze) dias contados da conclusão da fiscalização.
+>
+> § 6º O procedimento de fiscalização de que trata o § 5º deste artigo não poderá estender-se por mais de 360 (trezentos e sessenta) dias.
+>
+> § 7º Caso o procedimento de fiscalização não seja encerrado no prazo de que trata o § 6º deste artigo, o crédito será ressarcido ao contribuinte nos 15 (quinze) dias subsequentes.
+>
+> § 8º O ressarcimento efetuado nos termos deste artigo não afasta a possibilidade de fiscalização posterior dos créditos ressarcidos nem prejudica a conclusão do procedimento de que trata o § 6º deste artigo.
+>
+> § 9º O valor dos saldos credores cujo ressarcimento tenha sido solicitado nos termos deste artigo será corrigido, caso o pagamento ocorra a partir do primeiro dia do segundo mês seguinte ao do pedido, pela taxa Selic acumulada mensalmente a partir desta data até o mês anterior ao pagamento, acrescido de 1% (um por cento) no mês de pagamento.
+>
+> § 10. Os prazos de que trata o § 3º serão suspensos, por até 5 (cinco) anos, não aplicado o disposto no § 9º deste artigo, caso o contribuinte realize a opção:
+>
+> I - pelo Simples Nacional ou pelo MEI, exceto na hipótese de que trata o § 3º do art. 41 desta Lei Complementar; ou
+>
+> II - por não ser contribuinte de IBS e de CBS, nas hipóteses autorizadas nesta Lei Complementar.
+>
+> § 11. Na hipótese de descumprimento dos prazos previstos nos §§ 3º a 5º deste artigo, o valor do saldo credor será corrigido diariamente pela taxa Selic a partir do primeiro dia do início do prazo para apreciação do pedido até o dia anterior ao do ressarcimento.
+>
+> Art. 40. Aplicam-se os prazos de ressarcimento previstos nos incisos I ou II do § 3º do art. 39 desta Lei Complementar para:
+>
+> I - os créditos apropriados de IBS e de CBS relativos à aquisição de bens e serviços incorporados ao ativo imobilizado do contribuinte;
+>
+> II - os pedidos de ressarcimento cujo valor seja igual ou inferior a 150% (cento e cinquenta por cento) do valor médio mensal da diferença entre:
+>
+> a) os créditos de IBS e de CBS apropriados pelo contribuinte; e
+>
+> b) os débitos de IBS e de CBS incidentes sobre as operações do contribuinte.
+>
+> § 1º O cálculo do valor médio mensal de que trata o inciso II do caput será realizado com base nas informações relativas aos 24 (vinte e quatro) meses anteriores ao período de apuração, excluídos do cálculo os créditos apropriados nos termos do inciso I do caput deste artigo.
+>
+> § 2º Cabe ao regulamento dispor sobre a forma de aplicação do disposto neste artigo, inclusive quanto:
+>
+> I - à utilização de estimativas para os valores de que tratam as alíneas “a” e “b” do inciso II do caput deste artigo, durante os anos iniciais de cobrança do IBS e da CBS, enquanto as informações referidas nessas alíneas não estiverem disponíveis;
+>
+> II - à possibilidade de ajuste no cálculo de que trata o inciso II do caput deste artigo, em decorrência da elevação da alíquota do IBS entre 2029 e 2033.
+>
+> § 3º O valor calculado nos termos do inciso II do caput deste artigo poderá ser ajustado, nos termos do regulamento, de modo a contemplar variações sazonais no valor das operações e das aquisições do contribuinte e variações decorrentes de expansão ou implantação de empreendimento econômico pelo contribuinte.
+>
+> § 4º Para os fins do disposto no inciso I do caput deste artigo, também serão considerados como bens e serviços incorporados ao ativo imobilizado aqueles com a mesma natureza que, em decorrência das normas contábeis aplicáveis, forem contabilizados por concessionárias de serviços públicos como ativo de contrato, intangível ou financeiro.
+
 
 ## Ressarcimento: prazos (art. 39, §§ 3º a 11)
 - [ ] status [dom:: 1] [peso:: 3]
@@ -1621,6 +2574,21 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - [ ] status [dom:: 1] [peso:: 3]
 
 - **Art. 41:** o **regime regular** compreende todas as regras de incidência e apuração da LC, inclusive dos regimes diferenciados e específicos. §1º: fica no regular quem **não optar** pelo Simples ou MEI. §2º: os optantes seguem as regras desses regimes. *(Resumo LC 214 Tít. I, p. 55)*
+
+> [!quote]- Texto literal: LC 214/2025, art. 41 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 41. O regime regular do IBS e da CBS compreende todas as regras de incidência e de apuração previstas nesta Lei Complementar, incluindo aquelas aplicáveis aos regimes diferenciados e aos regimes específicos.
+>
+> § 1º Fica sujeito ao regime regular do IBS e da CBS de que trata esta Lei Complementar o contribuinte que não realizar a opção pelo Simples Nacional ou pelo MEI, de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006.
+>
+> § 2º Os contribuintes optantes pelo Simples Nacional ou pelo MEI ficam sujeitos às regras desses regimes.
+>
+> § 3º Os optantes pelo Simples Nacional poderão exercer a opção de apurar e recolher o IBS e a CBS pelo regime regular, hipótese na qual o IBS e a CBS serão apurados e recolhidos conforme o disposto nesta Lei Complementar.
+>
+> § 4º A opção a que se refere o § 3º será exercida nos termos da Lei Complementar nº 123, de 14 de dezembro de 2006.
+>
+> § 5º É vedado ao contribuinte do Simples Nacional ou ao contribuinte que venha a fazer a opção por esse regime retirar-se do regime regular do IBS e da CBS caso tenha recebido ressarcimento de créditos desses tributos no ano-calendário corrente ou anterior, nos termos do art. 39 desta Lei Complementar.
+>
+> § 6º Aplica-se o disposto no § 5º deste artigo, em relação às demais hipóteses em que a pessoa física, pessoa jurídica ou entidade sem personalidade jurídica exerça a opção facultativa pela condição de contribuinte sujeito ao regime regular, nos casos previstos nesta Lei Complementar.
 
 
 ## Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)
@@ -1649,6 +2617,67 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **O passo a passo:** (1) **igual ao ICMS** — apuração periódica (mensal, art. 43) por confronto entre débitos do período e créditos apropriados (art. 45), com saldo a recolher ou a recuperar; (2) **diferença 1, centralização** — o IBS/CBS consolida **todos** os estabelecimentos do contribuinte, com pagamento e ressarcimento centralizados em um único estabelecimento (art. 42, caput e § 1º); no ICMS, cada estabelecimento é **autônomo** por regra (LC 87/96, art. 11, § 3º, II), e compensar saldos entre estabelecimentos do mesmo contribuinte depende de autorização do Fisco estadual — entre Estados diferentes, é sempre vedado; (3) **diferença 2, confissão de dívida automática** — a LC 214 diz expressamente que a apuração "implica confissão de dívida e constitui o crédito tributário" (art. 42, § 4º); no ICMS esse efeito também existe na prática (Súmula 436/STJ: a entrega da declaração, como a GIA, já constitui o crédito, dispensado lançamento), mas foi construído pela jurisprudência, não pela letra da lei; (4) **diferença 3, apuração assistida** (art. 46) — CGIBS e RFB **podem** apresentar ao contribuinte uma apuração pré-pronta, montada a partir do DF-e e dos dados de extinção dos débitos (inclusive do split payment); se o contribuinte não se manifestar, presume-se correto o saldo e o crédito já está constituído (§ 4º) — isso só é viável porque o split payment e a nota fiscal eletrônica universal dão ao Fisco, em tempo quase real, os dados da operação; o ICMS não tem equivalente com esse nível de automação, apenas malha fiscal e cruzamento a posteriori.
 > **O erro clássico:** achar que a apuração assistida é obrigatória ou substitui a apuração do contribuinte — ela é uma faculdade do Fisco ("poderão", art. 46, caput); uma vez apresentada, o contribuinte só pode **ajustá-la**, não ignorá-la e apurar do zero (art. 46, § 2º).
 
+> [!quote]- Texto literal: LC 214/2025, arts. 42 a 46 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 42. A apuração relativa ao IBS e à CBS consolidará as operações realizadas por todos os estabelecimentos do contribuinte.
+>
+> § 1º O pagamento do IBS e da CBS e o pedido de ressarcimento serão centralizados em um único estabelecimento.
+>
+> § 2º A apuração consolidará todos os débitos e créditos do contribuinte no regime regular, inclusive aqueles decorrentes da apuração dos regimes diferenciados e específicos, salvo nas hipóteses previstas expressamente nesta Lei Complementar.
+>
+> Art. 43. O período de apuração do IBS e da CBS será mensal.
+>
+> Art. 44. O regulamento estabelecerá:
+>
+> I - o prazo para conclusão da apuração; e
+>
+> II - a data de vencimento dos tributos.
+>
+> Art. 45. Para cada período de apuração, o contribuinte deverá apurar, separadamente, o saldo do IBS e da CBS, que corresponderá à diferença entre os valores:
+>
+> I - dos débitos do IBS e da CBS decorrentes dos fatos geradores ocorridos no período de apuração;
+>
+> II - dos créditos apropriados no mesmo período, incluindo os créditos presumidos, acrescido do saldo a recuperar de período ou períodos anteriores não utilizado para compensação ou ressarcimento.
+>
+> § 1º O contribuinte poderá realizar ajustes positivos ou negativos no saldo apurado na forma do caput deste artigo, nos termos previstos no regulamento.
+>
+> § 2º Inclui-se entre os ajustes de que trata o § 1º deste artigo o estorno de crédito apropriado em período de apuração anterior, aplicados os acréscimos de que tratam os §§ 2º a 4º do art. 29 desta Lei Complementar desde a data em que tiver ocorrido a apropriação indevida do crédito.
+>
+> § 3º Do saldo apurado na forma do caput e do § 1º deste artigo, serão deduzidos os valores extintos pelas modalidades previstas nos incisos III a V do caput do art. 27, que resultará:
+>
+> I - quando positivo, saldo a recolher que deverá ser pago pelo contribuinte; e
+>
+> II - quando negativo, saldo a recuperar que poderá ser utilizado para ressarcimento ou compensação na forma prevista nesta Lei Complementar.
+>
+> § 4º A apuração realizada nos termos deste artigo implica confissão de dívida pelo contribuinte e constitui o crédito tributário.
+>
+> § 5º A confissão de dívida de que trata o § 4º é instrumento hábil e suficiente para a exigência do valor do IBS e da CBS incidentes sobre as operações nela consignadas.
+>
+> § 6º A apuração de que trata este artigo deverá ser realizada e entregue ao Comitê Gestor do IBS e à RFB no prazo para conclusão da apuração, de que trata o inciso I do caput do art. 44 desta Lei Complementar.
+>
+> Art. 46. O Comitê Gestor do IBS e a RFB poderão, respectivamente, apresentar ao sujeito passivo apuração assistida do saldo do IBS e da CBS do período de apuração.
+>
+> § 1º O saldo da apuração de que trata o caput deste artigo será calculado nos termos do caput do art. 45 desta Lei Complementar e terá por base:
+>
+> I - documentos fiscais eletrônicos;
+>
+> II - informações relativas à extinção dos débitos do IBS e da CBS por quaisquer das modalidades previstas no art. 27 desta Lei Complementar; e
+>
+> III - outras informações prestadas pelo contribuinte ou a ele relativas.
+>
+> § 2º Caso haja a apresentação da apuração assistida de que trata o caput deste artigo, a apuração pelo contribuinte de que trata o art. 45 desta Lei Complementar somente poderá ser realizada mediante ajustes na apuração assistida.
+>
+> § 3º A apuração assistida realizada nos termos deste artigo, caso o contribuinte a confirme ou nela realize ajustes, implica confissão de dívida e constitui o crédito tributário.
+>
+> § 4º Na ausência de manifestação do contribuinte sobre a apuração assistida no prazo para conclusão da apuração de que trata o inciso I do caput do art. 44 desta Lei Complementar, presume-se correto o saldo apurado e considera-se constituído o crédito tributário.
+>
+> § 5º A confissão de dívida e a apuração assistida a que se referem, respectivamente, os §§ 3º e 4º deste artigo, são instrumentos hábeis e suficientes para a exigência dos valores do IBS e da CBS incidentes sobre as operações nelas consignadas.
+>
+> § 6º O saldo resultante da apuração de que trata este artigo constituirá saldo a recolher ou saldo a recuperar, conforme o caso, aplicado o disposto no § 3º do art. 45 desta Lei Complementar.
+>
+> § 7º O disposto neste artigo não afasta a prerrogativa de lançamento de ofício de crédito tributário relativo a diferenças posteriormente verificadas pela administração tributária.
+>
+> § 8º A apuração assistida de que trata o caput deste artigo deverá ser uniforme e sincronizada para o IBS e a CBS.
+
 
 ## Não cumulatividade: apropriação de créditos (arts. 47 e 48)
 - [ ] status [dom:: 1] [peso:: 3]
@@ -1664,6 +2693,61 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **O erro clássico:** tratar o art. 57 como lista **exemplificativa** (como o conceito aberto de "insumo" do PIS/COFINS) — é rol **fechado**, e a regra geral continua sendo o crédito amplo; também confundir "uso ou consumo **pessoal**" com "uso ou consumo **do estabelecimento**" — a vedação mira o consumo da pessoa física (sócio, empregado, família), não qualquer despesa que não se incorpore ao produto vendido, ao contrário da lógica restritiva do ICMS.
 - §1º: apropriação **segregada** para IBS e CBS, <mark>vedada a compensação cruzada</mark> (crédito de IBS com débito de CBS e vice-versa); condicionada à comprovação por **DF-e idôneo**. §2º: o crédito corresponde aos débitos destacados no documento de aquisição e extintos, ou ao **crédito presumido**. **§3º (IMPORTANTE):** vale também nas aquisições de fornecedor **optante do Simples**. *(Resumo LC 214 Tít. I, p. 58–59)*
 - §§4º e 5º: na aquisição de **combustíveis** do regime específico, dispensa-se a comprovação da extinção; o crédito é o valor do IBS e da CBS registrado no DF-e. §6º: **estorno** do crédito se o bem perecer, deteriorar-se ou for objeto de roubo, furto ou extravio; §7º: no roubo ou furto de **ativo imobilizado**, o estorno é proporcional à vida útil e às taxas de depreciação. §8º: na devolução ou cancelamento com adquirente **não contribuinte**, o fornecedor credita ou estorna débitos. *(Resumo LC 214 Tít. I, p. 59)*
+
+> [!quote]- Texto literal: LC 214/2025, art. 47 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 47. O contribuinte sujeito ao regime regular poderá apropriar créditos do IBS e da CBS quando ocorrer a extinção por qualquer das modalidades previstas no art. 27 dos débitos relativos às operações em que seja adquirente, excetuadas exclusivamente aquelas consideradas de uso ou consumo pessoal, nos termos do art. 57 desta Lei Complementar, e as demais hipóteses previstas nesta Lei Complementar.
+>
+> § 1º A apropriação dos créditos de que trata o caput deste artigo:
+>
+> I - será realizada de forma segregada para o IBS e para a CBS, vedadas, em qualquer hipótese, a compensação de créditos de IBS com valores devidos de CBS e a compensação de créditos de CBS com valores devidos de IBS; e
+>
+> II - está condicionada à comprovação da operação por meio de documento fiscal eletrônico idôneo.
+>
+> § 2º Os valores dos créditos do IBS e da CBS apropriados corresponderão:
+>
+> I - aos valores dos débitos, respectivamente, do IBS e da CBS que tenham sido destacados no documento fiscal de aquisição e extintos por qualquer das modalidades previstas no art. 27; ou
+>
+> II - aos valores de crédito presumido, nas hipóteses previstas nesta Lei Complementar.
+>
+> § 3º O disposto neste artigo aplica-se, inclusive, nas aquisições de bem ou serviço fornecido por optante pelo Simples Nacional.
+>
+> § 4º Nas operações em que o contribuinte seja adquirente de combustíveis tributados no regime específico de que trata o Capítulo I do Título V deste Livro, fica dispensada a comprovação de extinção dos débitos do IBS e da CBS para apropriação dos créditos.
+>
+> § 5º Na hipótese de que trata o § 4º, os créditos serão equivalentes aos valores do IBS e da CBS registrados em documento fiscal eletrônico idôneo.
+>
+> § 6º O adquirente deverá estornar o crédito apropriado caso o bem adquirido venha a perecer, deteriorar-se ou ser objeto de roubo, furto ou extravio.
+>
+> § 7º No caso de roubo ou furto de bem do ativo imobilizado, o estorno de crédito de que trata o § 6º deste artigo será feito proporcionalmente ao prazo de vida útil e às taxas de depreciação definidos em regulamento.
+>
+> § 8º Na devolução e no cancelamento de operações em que o adquirente não seja contribuinte no regime regular, o fornecedor sujeito ao regime regular poderá apropriar créditos ou estornar débitos com base nos valores dos débitos incidentes na operação devolvida ou cancelada.
+>
+> § 9º Na hipótese de o pagamento do IBS e da CBS ser realizado por meio do Simples Nacional, quando não for exercida a opção pelo regime regular de que trata o § 3º do art. 41 desta Lei Complementar:
+>
+> I - não será permitida a apropriação de créditos do IBS e da CBS pelo optante pelo Simples Nacional; e
+>
+> II - será permitida ao contribuinte sujeito ao regime regular do IBS e da CBS a apropriação de créditos do IBS e da CBS correspondentes aos valores desses tributos pagos na aquisição de bens e de serviços de optante pelo Simples Nacional, em montante equivalente ao devido por meio desse regime.
+>
+> § 10. A realização de operações sujeitas a alíquota reduzida não acarretará o estorno, parcial ou integral, dos créditos apropriados pelo contribuinte em suas aquisições, salvo quando expressamente previsto nesta Lei Complementar.
+>
+> § 11. O contribuinte do IBS e da CBS no regime regular poderá creditar-se dos valores dos débitos extintos relativos a fornecimentos de bens e serviços não pagos por adquirente que tenha a falência decretada, nos termos da Lei nº 11.101, de 9 de fevereiro de 2005, desde que:
+>
+> I - a aquisição do bem ou serviço não tenha permitido a apropriação de créditos pelo adquirente;
+>
+> II - a operação tenha sido registrada na contabilidade do contribuinte desde o período de apuração em que ocorreu o fato gerador do IBS e da CBS; e
+>
+> III - o pagamento dos credores do adquirente falido tenha sido encerrado de forma definitiva.
+>
+> § 12. Nas hipóteses de devolução e no cancelamento de operações em que o adquirente seja contribuinte do regime regular, o regulamento disciplinará os procedimentos e requisitos a serem observados, que poderão consistir em:
+>
+> I - para o adquirente, constituição de débito ou estorno de crédito; e
+>
+> II - para o fornecedor, apropriação de crédito ou estorno de débito.
+>
+> § 13. Na devolução e no cancelamento de operações cujo débito do IBS e da CBS tenha sido extinto, no todo ou em parte, em razão de recolhimento na liquidação financeira realizado na forma dos arts. 31 a 34 desta Lei Complementar (split payment), o regulamento poderá prever a transferência total ou parcial ao fornecedor do valor recolhido, observado o seguinte:
+>
+> I - a transferência deverá ser realizada no prazo de até 3 (três) dias úteis contado da data do estorno do débito ou da data em que seria permitida a apropriação de crédito pelo fornecedor; e
+>
+> II - o valor transferido não poderá ser apropriado como crédito pelo fornecedor.
 
 
 ## Não cumulatividade: Simples, alíquota reduzida, falência e devolução (art. 47, §§ 9º a 13)
@@ -1684,6 +2768,33 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - **Art. 49:** operações **imunes, isentas, com alíquota zero, diferidas ou suspensas** <mark>não permitem crédito</mark> ao adquirente (salvo os créditos presumidos previstos). **Art. 50:** na **suspensão**, se o crédito suspenso for exigido, o crédito é admitido só na **extinção** dos débitos, vedado em relação aos acréscimos legais. *(Resumo LC 214 Tít. I, p. 61)*
 - **Art. 51:** **imunidade e isenção anulam** os créditos das operações anteriores, na proporção do valor das operações imunes e isentas sobre o valor de todas as operações do fornecedor; a anulação **não se aplica** às **exportações** nem às operações do art. 9º, IV e VI (livros e jornais; radiodifusão). **Art. 52:** na **alíquota zero**, <mark>mantêm-se</mark> os créditos das operações anteriores. *(Resumo LC 214 Tít. I, p. 61)*
 
+> [!quote]- Texto literal: LC 214/2025, arts. 48 a 52 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 48. Ficará dispensado o requisito de extinção dos débitos para fins de apropriação dos créditos de que trata o caput do art. 47 desta Lei Complementar, exclusivamente, se não houver sido implementada nenhuma das seguintes modalidades de extinção:
+>
+> I - recolhimento na liquidação financeira da operação (split payment), nos termos dos arts. 31 e 32 desta Lei Complementar; ou
+>
+> II - recolhimento pelo adquirente, nos termos do art. 36 desta Lei Complementar.
+>
+> Parágrafo único. Na hipótese de que trata o caput deste artigo, a apropriação dos créditos ficará condicionada ao destaque dos valores corretos do IBS e da CBS no documento fiscal eletrônico relativo à aquisição.
+>
+> Art. 49. As operações imunes, isentas ou sujeitas a alíquota zero, a diferimento ou a suspensão não permitirão a apropriação de créditos pelos adquirentes dos bens e serviços.
+>
+> Parágrafo único. O disposto no caput deste artigo não impede a apropriação dos créditos presumidos previstos expressamente nesta Lei Complementar.
+>
+> Art. 50. Nas hipóteses de suspensão, caso haja a exigência do crédito suspenso, a apropriação dos créditos será admitida somente no momento da extinção dos débitos por qualquer das modalidades previstas no art. 27 desta Lei Complementar, vedada a apropriação de créditos em relação aos acréscimos legais.
+>
+> Art. 51. A imunidade e a isenção acarretarão a anulação dos créditos relativos às operações anteriores.
+>
+> § 1º A anulação dos créditos de que trata o caput deste artigo será proporcional ao valor das operações imunes e isentas sobre o valor de todas as operações do fornecedor.
+>
+> § 2º O disposto no caput e no § 1º deste artigo não se aplica às:
+>
+> I - exportações; e
+>
+> II - operações de que tratam os incisos IV e VI do caput do art. 9º desta Lei Complementar.
+>
+> Art. 52. No caso de operações sujeitas a alíquota zero, serão mantidos os créditos relativos às operações anteriores.
+
 
 ## Não cumulatividade: utilização, prazo e transferência (arts. 53 a 56)
 - [ ] status [dom:: 1] [peso:: 3]
@@ -1692,21 +2803,119 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - **§2º (IMPORTANTE):** os créditos são apropriados e compensados ou ressarcidos pelo **valor nominal**, <mark>vedadas correção ou atualização monetária</mark>, sem prejuízo dos juros de ressarcimento previstos na LC. *(Resumo LC 214 Tít. I, p. 62)*
 - **Art. 54:** o direito de usar o crédito **extingue-se em 5 anos**, <mark style="background:rgba(255,0,0,0.25)">contados do 1º dia do período</mark> **subsequente** ao da apropriação. **Art. 55:** <mark>vedada a transferência</mark> de créditos a outra pessoa ou entidade; na **fusão, cisão ou incorporação**, os créditos não usados passam à sucessora, **preservada a data original** de apropriação para o prazo do art. 54. **Art. 56:** aplica-se a todas as hipóteses de apropriação e utilização de créditos da LC. *(Resumo LC 214 Tít. I, p. 62)*
 
+> [!quote]- Texto literal: LC 214/2025, arts. 53 a 56 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 53. Os créditos do IBS e da CBS apropriados em cada período de apuração poderão ser utilizados, na seguinte ordem, mediante:
+>
+> I - compensação com o saldo a recolher do IBS e da CBS vencido, não extinto e não inscrito em dívida ativa relativo a períodos de apuração anteriores, inclusive os acréscimos legais; e
+>
+> II - compensação com os débitos do IBS e da CBS decorrentes de fatos geradores do mesmo período de apuração, observada a ordem cronológica de que trata o inciso I do parágrafo único do art. 27 desta Lei Complementar; e
+>
+> III - compensação, respectivamente, com os débitos do IBS e da CBS decorrentes de fatos geradores de períodos de apuração subsequentes, observada a ordem cronológica de que trata o inciso I do parágrafo único do art. 27 desta Lei Complementar.
+>
+> § 1º Alternativamente ao disposto no inciso III, o contribuinte poderá solicitar ressarcimento, nos termos da Seção X deste Capítulo.
+>
+> § 2º Os créditos do IBS e da CBS serão apropriados e compensados ou ressarcidos pelo seu valor nominal, vedadas correção ou atualização monetária, sem prejuízo das hipóteses de acréscimos de juros relativos a ressarcimento expressamente previstas nesta Lei Complementar.
+>
+> Art. 54. O direito de utilização dos créditos extinguir-se-á após o prazo de 5 (cinco) anos, contado do primeiro dia do período subsequente ao de apuração em que tiver ocorrido a apropriação do crédito.
+>
+> Art. 55. É vedada a transferência, a qualquer título, para outra pessoa ou entidade sem personalidade jurídica, de créditos do IBS e da CBS.
+>
+> Parágrafo único. Na hipótese de fusão, cisão ou incorporação, os créditos apropriados e ainda não utilizados poderão ser transferidos para a pessoa jurídica sucessora, ficando preservada a data original da apropriação dos créditos para efeitos da contagem do prazo de que trata o art. 54 desta Lei Complementar.
+>
+> Art. 56. O disposto nesta Seção aplica-se a todas as hipóteses de apropriação e de utilização de créditos do IBS e da CBS previstas nesta Lei Complementar.
+
 
 ## Bens e serviços de uso ou consumo pessoal (art. 57)
 - [ ] status [dom:: 2] [peso:: 3]
 
-- **Consideram-se de uso ou consumo pessoal (inciso I):** joias, pedras e metais preciosos; obras de arte e antiguidades de valor histórico ou arqueológico; bebidas alcoólicas; derivados do tabaco; armas e munições; bens e serviços **recreativos, esportivos e estéticos**. **Inciso II:** bens e serviços adquiridos pelo contribuinte e fornecidos **de forma não onerosa ou a valor inferior ao de mercado** ao próprio contribuinte PF, a PFs sócias, acionistas, administradoras e conselheiras, a **empregados** e a cônjuges, companheiros ou parentes até o 3º grau. *(Resumo LC 214 Tít. I, p. 62–63)*
+- **Consideram-se de uso ou consumo pessoal (inciso I):** joias, pedras e metais preciosos; obras de arte e antiguidades de valor histórico ou arqueológico; bebidas alcoólicas; derivados do tabaco; armas e munições; bens e serviços **recreativos, esportivos e estéticos**; e (g, LC 227) os bens e serviços relacionados à **aquisição ou à manutenção** desses bens (ex.: manutenção de arma). **Inciso II:** bens e serviços adquiridos pelo contribuinte e fornecidos **de forma não onerosa ou a valor inferior ao de mercado** ao próprio contribuinte PF, a PFs sócias, acionistas, administradoras e conselheiras, a **empregados** e a cônjuges, companheiros ou parentes até o 3º grau. *(Resumo LC 214 Tít. I, p. 62–63)*
 - **§1º (entre outros):** imóvel residencial e bens e serviços ligados à sua aquisição e manutenção; **veículo** e bens e serviços ligados à sua aquisição e manutenção, inclusive seguro e combustível. **§2º:** na sociedade cuja atividade principal é a gestão de bens e ativos financeiros das PFs do inciso II (***family office***), os bens e serviços da gestão são de uso ou consumo pessoal. *(Resumo LC 214 Tít. I, p. 63–64)*
 - **§3º — não são de uso ou consumo pessoal** os utilizados **preponderantemente na atividade econômica**: (I) os bens das alíneas "a" a "d" do inciso I comercializados ou usados na fabricação de bens para venda; (II) armas e munições nessa mesma situação ou usadas por **empresas de segurança**; (III) os bens da alínea "f" nessa situação ou usados **exclusivamente em estabelecimento físico** pelos clientes; (IV) os do inciso II que sejam: uniformes e fardamentos; EPIs; alimentação e bebida não alcoólica no estabelecimento durante a jornada; serviços de saúde e de **creche** no estabelecimento; **planos de assistência à saúde** por acordo ou convenção coletiva; benefícios **educacionais** oferecidos a todos os empregados por acordo ou convenção coletiva; **vale-transporte, vale-refeição e vale-alimentação**; (V) outros conforme o regulamento. *(Resumo LC 214 Tít. I, p. 64–65)*
 - ⚠️ **§5º:** nos bens e serviços de uso ou consumo pessoal <mark>fica vedada a apropriação de créditos</mark>. §9º: na **alienação** de bem que não permitiu crédito na aquisição, o contribuinte pode **excluir da base** o valor de aquisição, até o limite do valor da alienação, se o bem for identificável de forma inequívoca. §8º: o regulamento disporá sobre a identificação da PF destinatária. *(Resumo LC 214 Tít. I, p. 65)*
+
+> [!quote]- Texto literal: LC 214/2025, art. 57 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 57. Consideram-se de uso ou consumo pessoal:
+>
+> I - os seguintes bens e serviços:
+>
+> a) joias, pedras e metais preciosos;
+>
+> b) obras de arte e antiguidades de valor histórico ou arqueológico;
+>
+> c) bebidas alcoólicas;
+>
+> d) derivados do tabaco;
+>
+> e) armas e munições;
+>
+> f) bens e serviços recreativos, esportivos e estéticos;
+>
+> g) bens e serviços relacionados à aquisição ou à manutenção dos bens de que trata este inciso;
+>
+> II - os bens e serviços adquiridos pelo contribuinte e fornecidos de forma não onerosa ou a valor inferior ao de mercado para:
+>
+> a) o próprio contribuinte, quando este for pessoa física;
+>
+> b) as pessoas físicas que sejam sócios, acionistas, administradores e membros de conselhos de administração e fiscal e comitês de assessoramento do conselho de administração do contribuinte previstos em lei;
+>
+> c) os empregados do contribuinte; e
+>
+> d) os cônjuges, companheiros ou parentes, consanguíneos ou afins, até o terceiro grau, das pessoas físicas referidas nas alíneas “a”, “b” e “c” deste inciso.
+>
+> § 1º Para fins do inciso II do caput deste artigo, consideram-se bens e serviços de uso ou consumo pessoal, entre outros:
+>
+> I - bem imóvel residencial e os demais bens e serviços relacionados à sua aquisição e manutenção; e
+>
+> II - veículo e os demais bens e serviços relacionados à sua aquisição e manutenção, inclusive seguro e combustível.
+>
+> § 2º No caso de sociedade que tenha como atividade principal a gestão de bens das pessoas físicas referidas no inciso II do caput deste artigo e dos ativos financeiros dessas pessoas físicas (family office), os bens e serviços relacionados à gestão serão considerados de uso e consumo pessoal.
+>
+> § 3º Não se consideram bens e serviços de uso ou consumo pessoal aqueles utilizados preponderantemente na atividade econômica do contribuinte, de acordo com os seguintes critérios:
+>
+> I - os bens previstos nas alíneas “a” a “d” do inciso I do caput deste artigo que sejam comercializados ou utilizados para a fabricação de bens a serem comercializados;
+>
+> II - os bens previstos na alínea “e” do inciso I do caput deste artigo que cumpram o disposto no inciso I deste parágrafo ou sejam utilizados por empresas de segurança;
+>
+> III - os bens previstos na alínea “f” do inciso I do caput deste artigo que cumpram o disposto no inciso I deste parágrafo ou sejam utilizados exclusivamente em estabelecimento físico pelos seus clientes;
+>
+> IV - os bens e serviços previstos no inciso II do caput deste artigo que consistam em:
+>
+> a) uniformes e fardamentos;
+>
+> b) equipamentos de proteção individual;
+>
+> c) alimentação e bebida não alcoólica disponibilizada no estabelecimento do contribuinte para seus empregados e administradores durante a jornada de trabalho;
+>
+> d) serviços de saúde disponibilizados no estabelecimento do contribuinte para seus empregados e administradores durante a jornada de trabalho;
+>
+> e) serviços de creche disponibilizados no estabelecimento do contribuinte para seus empregados e administradores durante a jornada de trabalho;
+>
+> f) serviços de planos de assistência à saúde destinados a empregados e seus dependentes em decorrência de acordo ou convenção coletiva de trabalho, sendo os créditos na aquisição desses serviços equivalentes aos respectivos débitos do fornecedor apurados e extintos de acordo com o disposto no regime específico de planos de assistência à saúde;
+>
+> g) benefícios educacionais a seus empregados e dependentes em decorrência de acordo ou convenção coletiva de trabalho, inclusive mediante concessão de bolsas de estudo ou de descontos na contraprestação, desde que esses benefícios sejam oferecidos a todos os empregados, autorizada a diferenciação em favor dos empregados de menor renda ou com maior núcleo familiar; e
+>
+> h) fornecimento de vale-transporte, vale-refeição e vale-alimentação, sendo os créditos na aquisição desses serviços equivalentes aos respectivos débitos do fornecedor apurados e extintos de acordo com o disposto no regime específico de serviços financeiros, observada a disciplina aplicável aos arranjos de pagamento;
+>
+> V - outros bens e serviços que obedeçam a critérios estabelecidos no regulamento.
+>
+> § 4º (Revogado).
+>
+> § 5º Em relação aos bens e serviços de uso ou consumo pessoal de que trata este artigo, fica vedada a apropriação de créditos.
+>
+> § 6º (Revogado).
+>
+> § 7º (Revogado).
+>
+> § 8º O regulamento disporá sobre a forma de identificação da pessoa física destinatária dos bens e serviços de que trata este artigo.
+>
+> § 9º Na hipótese de alienação de bem que não tenha permitido a apropriação de crédito quando de sua aquisição, nos termos do § 5º deste artigo, o contribuinte poderá excluir da base de cálculo o valor de aquisição do bem, até o limite do valor da alienação, desde que seja possível a identificação inequívoca do bem.
 
 # BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações
 - [x] status [dom:: 1] [peso:: 1] ✅ 2026-09-18
 **Drawback**: as modalidades de isenção e restituição do drawback não se aplicam ao IBS e à CBS.
 
-> [!note] Nota
-> Os Blocos 6 a 9 (Regimes Diferenciados/Específicos, transição, etc. — ver tabela "📚Os Blocos são" no topo da nota) ainda não têm conteúdo próprio nesta nota, só a linha da tabela de blocos. Esse ponto do drawback ficou aqui em Bloco 4 por afinidade temática (importações/exportações), mas rigorosamente pertenceria a um Bloco 6/9 ainda não criado.
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Aperfeiçoamento: drawback, Recof e exportação temporária (arts. 90 a 92)]] — o drawback e os demais regimes aduaneiros especiais da LC 214 (arts. 84 a 111) estão no Bloco 7.
 
 ## Operacionalização: plataforma, cadastro e documento fiscal (arts. 58 a 62)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-27
@@ -1719,6 +2928,89 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - **Art. 60 — documento fiscal eletrônico:** o sujeito passivo, ao realizar operações (inclusive exportações e importações), **deve emitir DF-e**. §1º: as informações <mark style="background:rgba(255,0,0,0.25)">têm caráter declaratório</mark> e <mark>constituem confissão</mark> do valor devido consignado. §2º: a obrigação vale **inclusive** para operações imunes, isentas, com alíquota zero ou suspensão e para a **transferência entre estabelecimentos** do mesmo contribuinte. §4º: os DF-e são **compartilhados com todos os entes** no momento da autorização ou recepção, com padrões técnicos uniformes. §7º: o ato conjunto deve permitir **documentos consolidados**. *(Resumo LC 214 Tít. I, p. 67)*
 - **Art. 61 — cidadania fiscal:** CGIBS e RFB podem instituir programas de incentivo à exigência de documentos fiscais pelos consumidores, financiados por até <mark>0,05%</mark> da arrecadação do IBS e da CBS. *(Resumo LC 214 Tít. I, p. 68)*
 - **Art. 62 (transitório):** União, Estados, DF e Municípios ficam **obrigados** a adaptar seus sistemas de emissão de DF-e ao leiaute padronizado e a **compartilhar** os documentos com o ambiente nacional. §1º: **a partir de 1º/1/2026**, Municípios e DF devem autorizar a emissão da **NFS-e de padrão nacional** ou compartilhar os documentos do emissor próprio; §2º: **até 31/12/2032**. §7º: o descumprimento gera **suspensão temporária das transferências voluntárias**. *(Resumo LC 214 Tít. I, p. 68–69)*
+
+> [!quote]- Texto literal: LC 214/2025, arts. 58 a 62 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 58. O Comitê Gestor do IBS e a RFB atuarão de forma conjunta para implementar soluções integradas para a administração do IBS e da CBS, sem prejuízo das respectivas competências legais. Produção de efeitos
+>
+> § 1º O contribuinte acessará as informações da apuração e do pagamento do IBS e da CBS em plataforma eletrônica unificada, com gestão compartilhada entre o Comitê Gestor do IBS e a RFB.
+>
+> § 2º A plataforma eletrônica unificada de que trata o § 1º deste artigo disponibilizará canal de atendimento ao contribuinte para resolução de problemas operacionais relacionados à apuração e pagamento do IBS e da CBS.
+>
+> § 3º Sem prejuízo do disposto nos §§ 1º e 2º deste artigo, o Comitê Gestor do IBS e a RFB poderão manter seus próprios sistemas para administração do IBS e da CBS.
+>
+> § 4º É assegurada ao contribuinte a gratuidade de acesso aos mecanismos de integração sistêmica para envio e recebimento de dados e transações mínimos destinados à apuração e ao cumprimento de obrigações acessórias relativas ao IBS e à CBS, disponibilizados, respectivamente, pelo CGIBS e pela RFB.
+>
+> § 5º O CGIBS e a RFB poderão fornecer, mediante ressarcimento dos custos, transações automatizadas que extrapolem as mínimas necessárias para apuração e cumprimento de obrigações acessórias, conforme definido em regulamento.
+>
+> Art. 59. As pessoas físicas e jurídicas e as entidades sem personalidade jurídica sujeitas ao IBS e à CBS são obrigadas a se registrar em cadastro com identificação única, observado o disposto nas alíneas “a” e “b” do inciso I do § 3º do art. 11 desta Lei Complementar.
+>
+> § 1º Para efeitos do disposto no caput deste artigo, consideram-se os seguintes cadastros administrados pela RFB:
+>
+> I - de pessoas físicas, o Cadastro de Pessoas Físicas (CPF);
+>
+> II - de pessoas jurídicas e entidades sem personalidade jurídica, o Cadastro Nacional da Pessoa Jurídica (CNPJ); e
+>
+> III - de imóveis rurais e urbanos, o Cadastro Imobiliário Brasileiro (CIB).
+>
+> § 2º As informações cadastrais terão integração, sincronização, cooperação e compartilhamento obrigatório e tempestivo em ambiente nacional de dados entre as administrações tributárias federal, estaduais, distrital e municipais.
+>
+> § 3º O ambiente nacional de compartilhamento e integração das informações cadastrais terá gestão compartilhada por meio do Comitê para Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios (CGSIM) de que trata o inciso III do caput do art. 2º da Lei Complementar nº 123, de 14 de dezembro de 2006.
+>
+> § 4º As administrações tributárias federal, estaduais, distrital e municipais poderão tratar dados complementares e atributos específicos para gestão fiscal do IBS e da CBS, observado o disposto no § 2º deste artigo.
+>
+> § 5º O Domicílio Tributário Eletrônico (DTE) previsto no art. 332 desta Lei Complementar será unificado, no âmbito do IBS, e obrigatório para todas as entidades e demais pessoas jurídicas sujeitas à inscrição no CNPJ.
+>
+> Art. 60. O sujeito passivo do IBS e da CBS, ao realizar operações com bens ou com serviços, inclusive exportações, e importações, deverá emitir documento fiscal eletrônico.
+>
+> § 1º As informações prestadas pelo sujeito passivo nos termos deste artigo possuem caráter declaratório e constituem confissão do valor devido de IBS e de CBS consignados no documento fiscal.
+>
+> § 2º A obrigação de emissão de documentos fiscais eletrônicos aplica-se inclusive:
+>
+> I - a operações imunes, isentas ou contempladas com alíquota zero ou suspensão;
+>
+> II - à transferência de bens entre estabelecimentos pertencentes ao mesmo contribuinte; e
+>
+> III - a outras hipóteses previstas no regulamento.
+>
+> § 3º Para fins de apuração do IBS e da CBS, o Comitê Gestor do IBS e as administrações tributárias responsáveis pela autorização ou recepção de documentos fiscais eletrônicos observarão a forma, o conteúdo e os prazos previstos em ato conjunto do Comitê Gestor do IBS e da RFB. Produção de efeitos
+>
+> § 4º Os documentos fiscais eletrônicos relativos às operações com bens ou com serviços deverão ser compartilhados com todos os entes federativos no momento da autorização ou da recepção, com utilização de padrões técnicos uniformes.
+>
+> § 5º O regulamento poderá exigir do sujeito passivo a apresentação de informações complementares necessárias à apuração do IBS e da CBS.
+>
+> § 6º Considera-se documento fiscal idôneo o registro de informações que atenda às exigências estabelecidas no regulamento, observado o disposto nesta Lei Complementar.
+>
+> § 7º Para fins de simplificação, o ato conjunto de que trata o § 3º deste artigo deverá permitir a emissão de documentos fiscais consolidados.
+>
+> Art. 61. O Comitê Gestor do IBS e a RFB poderão instituir programas de incentivo à cidadania fiscal por meio de estímulo à exigência, pelos consumidores, da emissão de documentos fiscais.
+>
+> § 1º Os programas de que trata o caput deste artigo poderão ser financiados pelo montante equivalente a até 0,05% (cinco centésimos por cento) da arrecadação do IBS e da CBS.
+>
+> § 2º O regulamento poderá prever hipóteses em que as informações apresentadas nos termos do inciso I do § 1º do art. 32 desta Lei Complementar poderão ser utilizadas para identificar o adquirente que não seja contribuinte do IBS e da CBS nos respectivos documentos fiscais eletrônicos, garantida a opção do adquirente por outra forma de identificação.
+>
+> Art. 62. Ficam a União, os Estados, o Distrito Federal e os Municípios obrigados a: Produção de efeitos
+>
+> I - adaptar os sistemas autorizadores e aplicativos de emissão simplificada de documentos fiscais eletrônicos vigentes para utilização de leiaute padronizado, que permita aos contribuintes informar os dados relativos ao IBS e à CBS, necessários à apuração desses tributos; e
+>
+> II - compartilhar os documentos fiscais eletrônicos, após a recepção, validação e autorização, com o ambiente nacional de uso comum do Comitê Gestor do IBS e das administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios.
+>
+> § 1º Para fins do disposto no caput deste artigo, os Municípios e o Distrito Federal ficam obrigados, a partir de 1º de janeiro de 2026, a:
+>
+> I - autorizar seus contribuintes a emitir a Nota Fiscal de Serviços Eletrônica de padrão nacional (NFS-e) no ambiente nacional ou, na hipótese de possuir emissor próprio, compartilhar os documentos fiscais eletrônicos gerados, conforme leiaute padronizado, para o ambiente de dados nacional da NFS-e; e
+>
+> II - compartilhar o conteúdo de outras modalidades de declaração eletrônica, conforme leiaute padronizado definido no regulamento, para o ambiente de dados nacional da NFS-e.
+>
+> § 2º O disposto no § 1º deste artigo aplica-se até 31 de dezembro de 2032.
+>
+> § 3º Os dados do ambiente centralizador nacional da NFS-e deverão ser imediatamente compartilhados em ambiente nacional nos termos do inciso II do § 1º deste artigo.
+>
+> § 4º O padrão e o leiaute a que se referem os incisos I e II do § 1º deste artigo são aqueles definidos em convênio firmado entre a administração tributária da União, do Distrito Federal e dos Municípios que tiver instituído a NFS-e, desenvolvidos e geridos pelo Comitê Gestor da Nota Fiscal de Serviços Eletrônica de padrão nacional (CGNFS-e).
+>
+> § 5º O ambiente de dados nacional da NFS-e é o repositório que assegura a integridade e a disponibilidade das informações constantes dos documentos fiscais compartilhados.
+>
+> § 6º O Comitê Gestor do IBS e a RFB poderão definir soluções alternativas à plataforma NFS-e, respeitada a adoção do leiaute do padrão nacional da NFS-e para fins de compartilhamento em ambiente nacional.
+>
+> § 7º O não atendimento ao disposto no caput deste artigo implicará a suspensão temporária das transferências voluntárias.
 
 
 ## Importações: incidência e bens imateriais e serviços (arts. 63 e 64)
@@ -1738,6 +3030,63 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **A armadilha:** (A) "no momento do pagamento da compra"; (B) "será o fornecedor no exterior"; (D) base com "excluídos [...] Imposto de Importação, Imposto Seletivo".
 > **Como resolver:** art. 64: fornecimento por residente no exterior com consumo no País; o adquirente é o contribuinte (§5º); a base inclui II e IS e exclui IPI, ICMS e ISS.
 
+> [!quote]- Texto literal: LC 214/2025, arts. 63 e 64 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 63. O IBS e a CBS incidem sobre a importação de bens ou de serviços do exterior realizada por pessoa física ou jurídica ou entidade sem personalidade jurídica, ainda que não inscrita ou obrigada a se inscrever no regime regular do IBS e da CBS, qualquer que seja a sua finalidade.
+>
+> Parágrafo único. Salvo disposição específica prevista neste Capítulo, aplicam-se à importação de que trata o caput deste artigo as regras relativas às operações onerosas de que trata o Capítulo II deste Título.
+>
+> Art. 64. Para fins do disposto no art. 63 desta Lei Complementar, considera-se importação de serviço ou de bem imaterial, inclusive direitos, o fornecimento realizado por residente ou domiciliado no exterior cujo consumo ocorra no País, ainda que o fornecimento seja realizado no exterior.
+>
+> § 1º Considera-se consumo no País de serviço ou de bem imaterial, inclusive direitos, o fornecimento realizado por residente ou domiciliado no exterior:
+>
+> I - cujo local da operação seja no País, nos termos dos incisos II a IX do caput do art. 11 desta Lei Complementar; ou
+>
+> II - em que o adquirente ou o destinatário tenham residência ou domicílio no País, nos demais casos.
+>
+> § 2º Considera-se ainda importação de serviço a prestação por residente ou domiciliado no exterior:
+>
+> I - executada no País;
+>
+> II - relacionada a bem imóvel ou bem móvel localizado no País; ou
+>
+> III - relacionada a bem móvel que seja remetido para o exterior para execução do serviço e retorne ao País após a sua conclusão.
+>
+> § 3º Na hipótese de haver consumo de serviços ou de bens imateriais, inclusive direitos, concomitantemente no território nacional e no exterior, apenas a parcela cujo consumo ocorrer no País será considerada importação.
+>
+> § 4º Os bens imateriais, inclusive direitos, e serviços cujo valor esteja incluído no valor aduaneiro de bens materiais importados nos termos do art. 69 desta Lei Complementar sujeitam-se à incidência do IBS e da CBS na forma da Seção III deste Capítulo.
+>
+> § 5º Na importação de bens imateriais ou de serviços a que se refere o caput deste artigo:
+>
+> I - considera-se ocorrido o fato gerador do IBS e da CBS:
+>
+> a) no momento definido conforme o disposto no art. 10 desta Lei Complementar;
+>
+> b) (revogada);
+>
+> II - a base de cálculo é o valor da operação nos termos do art. 12 desta Lei Complementar;
+>
+> III - as alíquotas do IBS e da CBS incidentes sobre cada importação de bem imaterial ou de serviço são as mesmas incidentes no fornecimento do mesmo bem imaterial ou serviço no País, observadas as disposições próprias relativas à fixação das alíquotas nas importações de bens imateriais ou de serviços sujeitos aos regimes específicos de tributação;
+>
+> IV - para fins da determinação das alíquotas estadual, distrital e municipal do IBS, considera-se ocorrida a importação no local:
+>
+> a) da operação definido nos termos dos incisos II a IX do caput do art. 11 desta Lei Complementar; ou
+>
+> b) do domicílio principal do adquirente ou do destinatário, nos demais casos;
+>
+> V - o adquirente é contribuinte do IBS e da CBS nas aquisições de bens imateriais, inclusive direitos, e serviços de fornecedor residente ou domiciliado no exterior;
+>
+> VI - caso o adquirente seja residente ou domiciliado no exterior, o destinatário é contribuinte do IBS e da CBS nas aquisições de bens imateriais, inclusive direitos, e serviços de fornecedor residente ou domiciliado no exterior;
+>
+> VII - o adquirente sujeito ao regime regular do IBS e da CBS pode apropriar e utilizar crédito conforme o disposto nos arts. 47 a 56 desta Lei Complementar;
+>
+> VIII - o fornecedor residente ou domiciliado no exterior é responsável solidário pelo pagamento do IBS e da CBS com o contribuinte, observando-se o disposto nos arts. 21 e 23 desta Lei Complementar;
+>
+> IX - as plataformas digitais, ainda que residentes e domiciliadas no exterior, serão responsáveis pelo pagamento do IBS e da CBS nas importações realizadas por seu intermédio, observando-se o disposto nos arts. 22 e 23 desta Lei Complementar.
+>
+> § 6º Aplicam-se também as regras específicas previstas no Título V deste Livro às importações de bens e serviços objeto de regimes específicos.
+>
+> § 7º (Revogado).
+
 
 ## Importação de bens materiais (arts. 65 a 78)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-27
@@ -1746,9 +3095,160 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - **Art. 66 — não são fato gerador** os bens materiais: que retornem ao País (enviados em consignação e não vendidos; devolvidos por defeito técnico para reparo ou substituição; por modificação na sistemática de importação do país importador; por guerra ou calamidade pública; por outros fatores alheios à vontade do exportador); que cheguem por **erro inequívoco de expedição** e sejam redestinados ou devolvidos; **idênticos** enviados para **reposição** de bens defeituosos; objeto de **perdimento** antes da liberação; **devolvidos** antes do registro da declaração de importação; **pescado** capturado fora das águas territoriais por empresa nacional; sob **exportação temporária**; em **trânsito aduaneiro** de passagem acidentalmente destruídos; **destruídos** sob controle aduaneiro antes da liberação. *(Resumo LC 214 Tít. I, p. 72)*
 - **Momento (art. 67):** (I) na **liberação** dos bens submetidos a despacho para consumo; (II) na liberação sob **admissão temporária** para utilização econômica; (III) no **lançamento do crédito**, para bagagem, bens de manifesto extraviados e bens sem declaração de importação. §2º: vale também para bens sob regime suspensivo e para remessa internacional ou de viajante em tributação comum. **Local (art. 68):** entrega ao destinatário final (inclusive remessa internacional), domicílio principal do adquirente de mercadoria **entrepostada**, ou local do **extravio**. *(Resumo LC 214 Tít. I, p. 73)*
 - **Base de cálculo (art. 69):** o **valor aduaneiro** acrescido de **II, IS, Siscomex, AFRMM, Cide-Combustíveis, direitos antidumping, direitos compensatórios, medidas de salvaguarda** e outros tributos e direitos incidentes até a liberação. **Não compõem** a base: <mark><mark style="background:rgba(255,0,0,0.25)">IPI, ICMS e ISS</mark></mark> (§2º). **Art. 70:** conversão pela taxa de câmbio usada para o Imposto de Importação, sem ajuste posterior por variação cambial. *(Resumo LC 214 Tít. I, p. 74–75)*
-- **Alíquota (art. 71):** as mesmas da aquisição do bem no País; o destino é o local da importação (art. 68). §2º: bem não identificável (extravio ou consumo) e sem descrição: **alíquotas-padrão** do destino. **Sujeição passiva (art. 72):** o **importador** (quem promove a entrada) e o **adquirente de mercadoria entrepostada**; na importação **por conta e ordem**, o importador é o adquirente dos bens no exterior. *(Resumo LC 214 Tít. I, p. 75)*
+- **Alíquota (art. 71):** as mesmas da aquisição do bem no País, <mark>ressalvado o art. 126, § 6º</mark> (LC 227): remessa internacional no **RTS** não tem as reduções dos regimes diferenciados, **salvo medicamento** importado por pessoa física para uso próprio ou individual; o destino é o local da importação (art. 68). §2º: bem não identificável (extravio ou consumo) e sem descrição: **alíquotas-padrão** do destino. **Sujeição passiva (art. 72):** o **importador** (quem promove a entrada) e o **adquirente de mercadoria entrepostada**; na importação **por conta e ordem**, o importador é o adquirente dos bens no exterior. *(Resumo LC 214 Tít. I, p. 75)*
 - **Responsável em substituição (art. 73):** o **transportador** (extravio até o fim da descarga), o **depositário** (extravio após a descarga), o beneficiário de regime aduaneiro especial que não promoveu a entrada e o beneficiário que der causa ao descumprimento do regime suspensivo para industrialização com exportação; nos incisos I e II a responsabilidade é **excluída por caso fortuito ou força maior**. **Solidários (art. 74):** quem registra em seu nome a DI de bem adquirido por outrem; o **encomendante predeterminado**; o representante do transportador estrangeiro; o expedidor e o operador de transporte multimodal; o tomador ou contratante de afretamento em contrato internacional. *(Resumo LC 214 Tít. I, p. 76)*
 - **Pagamento (art. 76):** até a **entrega dos bens** submetidos a despacho para consumo, ainda que antes da liberação aduaneira; o sujeito passivo pode **antecipar** para o registro da DI (§1º). §3º: o regulamento pode admitir pagamento posterior para certificados no **Programa OEA** e para bens de remessas em **Regime de Tributação Simplificada (RTS)**. **§4º:** o pagamento é <mark>condição para a entrega dos bens</mark>. §5º: extinção **exclusivamente** por recolhimento pelo sujeito passivo. **Art. 77:** quebra ou acréscimo de **bens a granel**, até o limite do regulamento, não entra na exigência. **Art. 78:** o importador do regime regular (e o adquirente de remessa internacional do art. 95) apropria crédito do valor **efetivamente pago** na importação (arts. 47 a 56). *(Resumo LC 214 Tít. I, p. 77)*
+
+> [!quote]- Texto literal: LC 214/2025, arts. 65 a 78 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 65. Para fins do disposto no art. 63 desta Lei Complementar, o fato gerador da importação de bens materiais é a entrada de bens de procedência estrangeira no território nacional.
+>
+> Parágrafo único. Para efeitos do disposto no caput deste artigo, presumem-se entrados no território nacional os bens que constem como tendo sido importados e cujo extravio venha a ser apurado pela autoridade aduaneira, exceto quanto às malas e às remessas postais internacionais.
+>
+> Art. 66. Não constituem fatos geradores do IBS e da CBS sobre a importação os bens materiais:
+>
+> I - que retornem ao País nas seguintes hipóteses:
+>
+> a) enviados em consignação e não vendidos no prazo autorizado;
+>
+> b) devolvidos por motivo de defeito técnico, para reparo ou para substituição;
+>
+> c) por motivo de modificações na sistemática de importação por parte do país importador;
+>
+> d) por motivo de guerra ou de calamidade pública; ou
+>
+> e) por outros fatores alheios à vontade do exportador;
+>
+> II - que, corretamente descritos nos documentos de transporte, cheguem ao País por erro inequívoco ou comprovado de expedição e que sejam redestinados ou devolvidos para o exterior;
+>
+> III - que sejam idênticos, em igual quantidade e valor, e que se destinem à reposição de outros anteriormente importados que se tenham revelado, após sua liberação pela autoridade aduaneira, defeituosos ou imprestáveis para o fim a que se destinavam, nos termos do regulamento;
+>
+> IV - que tenham sido objeto de pena de perdimento antes de sua liberação pela autoridade aduaneira;
+>
+> V - que tenham sido devolvidos para o exterior antes do registro da declaração de importação;
+>
+> VI - que sejam considerados como pescado capturado fora das águas territoriais do País por empresa localizada no seu território, desde que satisfeitas as exigências que regulam a atividade pesqueira;
+>
+> VII - aos quais tenha sido aplicado o regime de exportação temporária;
+>
+> VIII - que estejam em trânsito aduaneiro de passagem, acidentalmente destruídos; e
+>
+> IX - que tenham sido destruídos sob controle aduaneiro, sem ônus para o poder público, antes de sua liberação pela autoridade aduaneira.
+>
+> Art. 67. Para efeitos de cálculo do IBS e da CBS, considera-se ocorrido o fato gerador do IBS e da CBS na importação de bens materiais:
+>
+> I - na liberação dos bens submetidos a despacho para consumo;
+>
+> II - na liberação dos bens submetidos ao regime aduaneiro especial de admissão temporária para utilização econômica;
+>
+> III - no lançamento do correspondente crédito tributário, quando se tratar de:
+>
+> a) bens compreendidos no conceito de bagagem, acompanhada ou desacompanhada;
+>
+> b) bens constantes de manifesto ou de outras declarações de efeito equivalente, cujo extravio tenha sido verificado pela autoridade aduaneira; ou
+>
+> c) bens importados que não tenham sido objeto de declaração de importação.
+>
+> § 1º Para efeitos do inciso I do caput deste artigo, entende-se por despacho para consumo na importação o despacho aduaneiro a que são submetidos os bens importados a título definitivo.
+>
+> § 2º O disposto no inciso I do caput deste artigo aplica-se, inclusive, no caso de despacho para consumo de bens sob regime suspensivo de tributação e de bens contidos em remessa internacional ou conduzidos por viajante, sujeitos ao regime de tributação comum.
+>
+> Art. 68. Para efeitos do IBS e da CBS incidentes sobre as importações de bens materiais, o local da importação de bens materiais corresponde ao:
+>
+> I - local da entrega dos bens ao destinatário final, nos termos do art. 11 desta Lei Complementar, inclusive na remessa internacional;
+>
+> II - domicílio principal do adquirente de mercadoria entrepostada; ou
+>
+> III - local onde ficou caracterizado o extravio.
+>
+> Art. 69. A base de cálculo do IBS e da CBS na importação de bens materiais é o valor aduaneiro acrescido de:
+>
+> I - Imposto sobre a Importação;
+>
+> II - Imposto Seletivo (IS);
+>
+> III - taxa de utilização do Sistema Integrado do Comércio Exterior (Siscomex);
+>
+> IV - Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM);
+>
+> V - Contribuição de Intervenção no Domínio Econômico incidente sobre a importação e a comercialização de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível (Cide-Combustíveis);
+>
+> VI - direitos antidumping;
+>
+> VII - direitos compensatórios;
+>
+> VIII - medidas de salvaguarda; e
+>
+> IX - quaisquer outros impostos, taxas, contribuições ou direitos incidentes sobre os bens importados até a sua liberação.
+>
+> § 1º A base de cálculo do IBS e da CBS na hipótese de que trata o § 2º do art. 71 desta Lei Complementar será o valor que servir ou que serviria de base para o cálculo do Imposto de Importação acrescido dos valores de que tratam o caput, ressalvado o disposto no § 2º deste artigo.
+>
+> § 2º Não compõem a base de cálculo do IBS e da CBS:
+>
+> I - O Imposto sobre Produtos Industrializados (IPI), previsto no inciso IV do caput do art. 153 da Constituição Federal;
+>
+> II - o Imposto sobre operações relativas à Circulação de Mercadorias e sobre prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS), previsto no inciso II do caput do art. 155 da Constituição Federal; e
+>
+> III - o Imposto sobre Serviços de Qualquer Natureza (ISS), previsto no inciso III do caput do art. 156 da Constituição Federal.
+>
+> Art. 70. Para efeitos de apuração da base de cálculo, os valores expressos em moeda estrangeira deverão ser convertidos em moeda nacional pela taxa de câmbio utilizada para cálculo do Imposto sobre a Importação, sem qualquer ajuste posterior decorrente de eventual variação cambial.
+>
+> Parágrafo único. Na hipótese de não ser devido o Imposto sobre a Importação, deverá ser utilizada a taxa de câmbio que seria empregada caso houvesse tributação.
+>
+> Art. 71. As alíquotas do IBS e da CBS incidentes sobre cada importação de bem material são as mesmas incidentes sobre a aquisição do respectivo bem no País, observadas as disposições próprias relativas à fixação das alíquotas nas importações de bens sujeitos aos regimes específicos de tributação e ressalvado o disposto no § 6º do art. 126 desta Lei Complementar.
+>
+> § 1º Para fins da determinação das alíquotas estadual, distrital e municipal do IBS, o destino da operação é o local da importação, definido nos termos do art. 68 desta Lei Complementar.
+>
+> § 2º Na impossibilidade de identificação do bem material importado, em razão de seu extravio ou consumo, e de descrição genérica nos documentos comerciais e de transporte disponíveis, serão aplicadas, para fins de determinação do IBS e da CBS incidentes na importação, as alíquotas-padrão do destino da operação.
+>
+> Art. 72. É contribuinte do IBS e da CBS na importação de bens materiais:
+>
+> I - o importador, assim considerado qualquer pessoa ou entidade sem personalidade jurídica que promova a entrada de bens materiais de procedência estrangeira no território nacional; e
+>
+> II - o adquirente de mercadoria entrepostada.
+>
+> Parágrafo único. Na importação por conta e ordem de terceiro, quem promove a entrada de bens materiais de procedência estrangeira no território nacional é o adquirente dos bens no exterior.
+>
+> Art. 73. É responsável pelo IBS e pela CBS na importação de bens materiais, em substituição ao contribuinte:
+>
+> I - o transportador, em relação aos bens procedentes do exterior, ou sob controle aduaneiro, que transportar, quando constatado o extravio até a conclusão da descarga dos bens no local ou recinto alfandegado;
+>
+> II - o depositário, em relação aos bens procedentes do exterior que se encontrarem sob controle aduaneiro e sob sua custódia, quando constatado o extravio após a conclusão da descarga no local ou recinto alfandegado;
+>
+> III - o beneficiário de regime aduaneiro especial que não tiver promovido a entrada dos bens estrangeiros no território nacional; e
+>
+> IV - o beneficiário que der causa ao descumprimento de aplicação de regime aduaneiro suspensivo destinado à industrialização para exportação, no caso de admissão de mercadoria no regime por outro beneficiário, mediante sua anuência, com vistas à execução de etapa da cadeia industrial do produto a ser exportado.
+>
+> Parágrafo único. Nos casos dos incisos I e II do caput deste artigo, a responsabilidade será excluída nas hipóteses de caso fortuito ou de força maior.
+>
+> Art. 74. É responsável solidário pelo IBS e pela CBS na importação de bens materiais:
+>
+> I - a pessoa que registra, em seu nome, a declaração de importação de bens de procedência estrangeira adquiridos no exterior por outra pessoa;
+>
+> II - o encomendante predeterminado que adquire bens de procedência estrangeira de pessoa jurídica importadora;
+>
+> III - o representante, no País, do transportador estrangeiro;
+>
+> IV - o expedidor, o operador de transporte multimodal ou qualquer subcontratado para a realização do transporte multimodal; e
+>
+> V - o tomador de serviço ou o contratante de afretamento de embarcação ou aeronave, em contrato internacional, em relação aos bens admitidos em regime aduaneiro especial por terceiro.
+>
+> Art. 75. Os sujeitos passivos a que se referem os arts. 72 a 74 desta Lei Complementar devem se inscrever para cumprimento das obrigações relativas ao IBS e à CBS sobre importações, nos termos do regulamento.
+>
+> Art. 76. O IBS e a CBS devidos na importação de bens materiais deverão ser pagos até a entrega dos bens submetidos a despacho para consumo, ainda que esta ocorra antes da liberação dos bens pela autoridade aduaneira.
+>
+> § 1º O sujeito passivo poderá optar por antecipar o pagamento do IBS e da CBS para o momento do registro da declaração de importação.
+>
+> § 2º Eventual diferença de tributos gerada pela antecipação do pagamento será cobrada do sujeito passivo na data de ocorrência do fato gerador para efeitos de cálculo do IBS e da CBS, sem a incidência de acréscimos moratórios.
+>
+> § 3º O regulamento poderá estabelecer hipóteses em que o pagamento do IBS e da CBS possa ocorrer em momento posterior ao definido no caput deste artigo, para os sujeitos passivos certificados no Programa Brasileiro de Operador Econômico Autorizado (Programa OEA) estabelecido na forma da legislação específica e para bens de remessas internacionais em que se tenha aplicado o Regime de Tributação Simplificada (RTS).
+>
+> § 4º O pagamento do IBS e da CBS é condição para a entrega dos bens, observado o disposto no § 3º deste artigo.
+>
+> § 5º O IBS e a CBS devidos na importação serão extintos exclusivamente mediante recolhimento pelo sujeito passivo.
+>
+> Art. 77. As diferenças percentuais de bens a granel que, por sua natureza ou condições de manuseio, estejam sujeitos a quebra, a decréscimo ou a acréscimo, apuradas pela autoridade aduaneira, não serão consideradas para efeito de exigência do IBS e da CBS, até o limite percentual a ser definido no regulamento, o qual poderá ser diferenciado por tipo de bem.
+>
+> Art. 78. Quando estiverem sujeitos ao regime regular do IBS e da CBS, os contribuintes de que trata o art. 72 e os adquirentes de bens tributados pelo regime de remessa internacional de que trata o art. 95 poderão apropriar e utilizar créditos correspondentes aos valores do IBS e da CBS efetivamente pagos na importação de bens materiais, observado o disposto nos arts. 47 a 56 desta Lei Complementar.
 
 
 ## Exportações (arts. 79 a 83)
@@ -1783,6 +3283,185 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **O padrão:** a errada mais tentadora troca "imunes" por "isentas". (padrão de 1 prova, não confirmado)
 > **A armadilha:** "(D) isentas em relação ao IBS e a CBS".
 > **Como resolver:** art. 79 (e art. 8º): as exportações de bens e serviços são imunes, com os créditos do exportador assegurados; a CF diz que o IBS "não incide" sobre exportações (art. 156-A, §1º, III).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 79 a 83 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
+> Art. 79. São imunes ao IBS e à CBS as exportações de bens e de serviços para o exterior, nos termos do art. 8º desta Lei Complementar, asseguradas ao exportador a apropriação e a utilização dos créditos relativos às operações nas quais seja adquirente de bem ou de serviço, observadas as vedações ao creditamento previstas nos arts. 49 e 51, as demais disposições dos arts. 47 e 52 a 57 desta Lei Complementar e o disposto neste Capítulo.
+>
+> Art. 80. Para fins do disposto no art. 79 desta Lei Complementar, considera-se exportação de serviço ou de bem imaterial, inclusive direitos, o fornecimento para residente ou domiciliado no exterior e consumo no exterior.
+>
+> § 1º Considera-se ainda exportação:
+>
+> I - a prestação de serviço para residente ou domiciliado no exterior relacionada a:
+>
+> a) bem imóvel localizado no exterior;
+>
+> b) bem móvel que ingresse no País para a prestação do serviço e retorne ao exterior após a sua conclusão, observado o prazo estabelecido no regulamento; e
+>
+> II - o fornecimento dos seguintes bens e serviços, desde que vinculados direta e exclusivamente à exportação de bens materiais ou associados à entrega no exterior de bens materiais:
+>
+> a) intermediação na distribuição de mercadorias no exterior (comissão de agente);
+>
+> b) seguro de cargas;
+>
+> c) despacho aduaneiro;
+>
+> d) armazenagem de mercadorias;
+>
+> e) transporte rodoviário, ferroviário, aéreo, aquaviário ou multimodal de cargas;
+>
+> f) manuseio de cargas;
+>
+> g) manuseio de contêineres;
+>
+> h) unitização ou desunitização de cargas;
+>
+> i) consolidação ou desconsolidação documental de cargas;
+>
+> j) agenciamento de transporte de cargas;
+>
+> k) remessas expressas;
+>
+> l) pesagem e medição de cargas;
+>
+> m) refrigeração de cargas;
+>
+> n) arrendamento mercantil operacional ou locação de contêineres;
+>
+> o) instalação e montagem de mercadorias exportadas; e
+>
+> p) treinamento para uso de mercadorias exportadas.
+>
+> § 1º-A. Considera-se consumo no exterior de serviço ou de bem imaterial, inclusive direitos, o fornecimento:
+>
+> I - cujo local da operação não seja no País, nos termos dos incisos II a IX do caput do art. 11 desta Lei Complementar; ou
+>
+> II - em que o adquirente e o destinatário sejam residentes ou domiciliados no exterior, nos demais casos.
+>
+> § 2º (Revogado).
+>
+> § 3º (Revogado).
+>
+> § 4º A pessoa que não promover a exportação dos bens materiais de que trata o inciso II do § 1º fica obrigada a recolher o IBS e a CBS, acrescidos de juros e multa de mora, na forma do § 2º do art. 29 desta Lei Complementar, contados a partir da data da ocorrência da operação, na condição de responsável.
+>
+> § 5º Na hipótese de haver fornecimento de serviços ou de bens imateriais, inclusive direitos, concomitantemente no território nacional e no exterior, apenas a parcela cuja execução ou consumo ocorrer no exterior será considerada exportação.
+>
+> § 6º (Revogado).
+>
+> § 7º Aplicam-se também as regras específicas previstas no Título V deste Livro às exportações de bens e serviços objeto de regimes específicos.
+>
+> Art. 81. A imunidade do IBS e da CBS sobre a exportação de bens materiais a que se refere o art. 79 desta Lei Complementar aplica-se às exportações sem saída do território nacional, na forma disciplinada no regulamento, quando os bens exportados forem:
+>
+> I - totalmente incorporados a bem que se encontre temporariamente no País, de propriedade do comprador estrangeiro, inclusive em regime de admissão temporária sob a responsabilidade de terceiro;
+>
+> II - entregues a órgão da administração direta, autárquica ou fundacional da União, dos Estados, do Distrito Federal ou dos Municípios, em cumprimento de contrato decorrente de licitação internacional;
+>
+> III - entregues no País a órgão do Ministério da Defesa, para ser incorporados a produto de interesse da defesa nacional em construção ou fabricação no território nacional, em decorrência de acordo internacional;
+>
+> IV - entregues a empresa nacional autorizada a operar o regime de loja franca;
+>
+> V - vendidos para empresa sediada no exterior, quando se tratar de aeronave industrializada no País e entregue a fornecedor de serviços de transporte aéreo regular sediado no território nacional;
+>
+> VI - entregues no País para ser incorporados a embarcação ou plataforma em construção ou conversão contratada por empresa sediada no exterior ou a seus módulos, com posterior destinação às atividades de exploração, de desenvolvimento e de produção de petróleo, de gás natural e de outros hidrocarbonetos fluidos previstas na legislação específica; e
+>
+> VII - destinados exclusivamente às atividades de exploração, de desenvolvimento e de produção de petróleo, de gás natural e de outros hidrocarbonetos fluidos previstas na legislação específica, quando vendidos a empresa sediada no exterior e conforme definido em legislação específica, ainda que se faça por terceiro sediado no País.
+>
+> Art. 81-A. A exportação de bens materiais, inclusive nos casos em que não haja saída física do território nacional de que trata o art. 81, será comprovada mediante registro pelo órgão competente ou documentação e procedimentos estabelecidos na legislação aduaneira, nos termos do regulamento.
+>
+> § 1º Decorrido o prazo de 180 (cento e oitenta) dias, contado da emissão do documento fiscal eletrônico, sem a comprovação da exportação, considera-se ocorrida operação onerosa e serão exigidos do exportador, com os devidos acréscimos, a CBS e o IBS incidentes na operação, inclusive os relativos às operações de que trata o inciso II do § 1º do art. 80.
+>
+> § 2º O regulamento poderá prever hipóteses de ampliação do prazo previsto no § 1º deste artigo.
+>
+> Art. 82. Poderá ser suspenso o pagamento do IBS e da CBS no fornecimento de bens materiais com o fim específico de exportação a empresa comercial exportadora que atenda cumulativamente aos seguintes requisitos:
+>
+> I - seja certificada no Programa OEA;
+>
+> II - possua patrimônio líquido igual ou superior ao maior entre os seguintes valores:
+>
+> a) R$ 1.000.000,00 (um milhão de reais); e
+>
+> b) uma vez o valor total dos tributos suspensos;
+>
+> III - faça a opção pelo DTE, na forma da legislação específica;
+>
+> IV - mantenha escrituração contábil e a apresente em meio digital; e
+>
+> V - esteja em situação de regularidade fiscal perante as administrações tributárias federal, estadual ou municipal de seu domicílio.
+>
+> § 1º Para fins do disposto no caput deste artigo, a empresa comercial exportadora deverá ser habilitada em ato conjunto do Comitê Gestor do IBS e da RFB.
+>
+> § 2º Para fins da suspensão do pagamento do IBS, a certificação a que se refere o inciso I do caput deste artigo será condicionada à anuência das administrações tributárias estadual e municipal de domicílio da empresa.
+>
+> § 3º Consideram-se adquiridos com o fim específico de exportação os bens remetidos para embarque de exportação ou para recintos alfandegados, por conta e ordem da empresa comercial exportadora, sem que haja qualquer outra operação comercial ou industrial nesse interstício.
+>
+> § 4º A suspensão do pagamento do IBS e da CBS prevista no caput converte-se em alíquota zero após a efetiva exportação dos bens, desde que observado o prazo previsto no inciso I do § 5º deste artigo.
+>
+> § 5º A empresa comercial exportadora fica responsável pelo pagamento do IBS e da CBS que tiverem sido suspensos no fornecimento de bens para a empresa comercial exportadora, nas seguintes hipóteses:
+>
+> I - transcorridos 180 (cento e oitenta) dias da data da emissão da nota fiscal pelo fornecedor, não houver sido efetivada a exportação;
+>
+> II - forem os bens redestinados para o mercado interno;
+>
+> III - forem os bens submetidos a processo de industrialização; ou
+>
+> IV - ocorrer a destruição, o extravio, o furto ou o roubo antes da efetiva exportação dos bens.
+>
+> § 6º Para efeitos do disposto no § 5º deste artigo, consideram-se devidos o IBS e a CBS no momento de ocorrência do fato gerador, conforme definido no art. 10 desta Lei Complementar.
+>
+> § 7º Nas hipóteses do § 5º deste artigo, os valores que forem pagos espontaneamente ficarão sujeitos à incidência de multa e juros de mora, na forma do § 2º do art. 29 desta Lei Complementar.
+>
+> § 8º O valor fixado no inciso II do caput deste artigo será atualizado pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA), em periodicidade não inferior a 12 (doze) meses, mediante ato conjunto do Comitê Gestor do IBS e da RFB, que fixará os termos inicial e final da atualização.
+>
+> § 9º O regulamento estabelecerá:
+>
+> I - os requisitos específicos para o procedimento de habilitação a que se refere o § 1º deste artigo;
+>
+> II - a periodicidade para apresentação da escrituração contábil a que se refere o inciso IV do caput deste artigo;
+>
+> III - hipóteses em que os bens possam ser remetidos para locais diferentes daqueles previstos no § 3º deste artigo, sem que reste descaracterizado o fim específico de exportação; e
+>
+> IV - requisitos e condições para a realização de operações de transbordo, baldeação, descarregamento ou armazenamento no curso da remessa a que se refere o § 3º deste artigo.
+>
+> § 10. O regulamento poderá estabelecer prazo estendido para aplicação do disposto no inciso I do § 5º deste artigo, em razão do tipo de bem.
+>
+> § 11. Também fica suspenso o pagamento do IBS e da CBS no fornecimento de produtos agropecuários in natura para contribuinte do regime regular que promova industrialização destinada a exportação para o exterior:
+>
+> § 12. O adquirente a que se refere o § 11 fica responsável pelo pagamento do IBS e CBS suspensos, com os acréscimos previstos no § 2º do art. 29 desta Lei Complementar, caso, no prazo de 180 (cento e oitenta) dias contados da data da emissão da nota fiscal pelo fornecedor:
+>
+> I - o produto agropecuário in natura adquirido com suspensão não seja utilizado para industrialização; ou
+>
+> II - o produto industrializado resultante dos produtos agropecuários in natura adquiridos com suspensão:
+>
+> a) não seja exportado para o exterior; ou
+>
+> b) não seja comercializado no mercado doméstico, com a respectiva tributação.
+>
+> § 13. O regulamento poderá estabelecer:
+>
+> I - critérios para enquadramento no disposto neste artigo para o contribuinte em início de atividade ou que tenha iniciado as suas atividades há menos de 3 (três) anos; e
+>
+> II - hipóteses em que o prazo de que trata o § 12 deste artigo poderá ser estendido.
+>
+> Art. 83. A habilitação a que se refere o § 1º do art. 82 desta Lei Complementar poderá ser cancelada nas seguintes hipóteses:
+>
+> I - descumprimento dos requisitos estabelecidos nos incisos I a V do caput do art. 82 desta Lei Complementar; ou
+>
+> II - pendência no pagamento a que se refere o § 5º do art. 82 desta Lei Complementar.
+>
+> § 1º O cancelamento da habilitação será realizado pela autoridade fiscal da RFB ou da administração tributária estadual, distrital ou municipal de domicílio da empresa comercial exportadora.
+>
+> § 2º Nas hipóteses previstas no caput deste artigo, será aberto processo de cancelamento da habilitação, instruído com termo de constatação, e a empresa comercial exportadora será intimada a se regularizar ou a apresentar impugnação no prazo de 30 (trinta) dias úteis, contado da data da ciência da intimação.
+>
+> § 3º A intimação a que se refere o § 2º deste artigo será efetuada preferencialmente por meio eletrônico, mediante envio ao domicílio tributário eletrônico da empresa comercial exportadora.
+>
+> § 4º Caso a empresa comercial exportadora se regularize por meio do cumprimento de todos os requisitos e condições estabelecidos no caput do art. 82, e desde que não haja pendência de pagamento relativo às hipóteses referidas no § 5º do art. 82 desta Lei Complementar, o processo de cancelamento de que trata o § 2º deste artigo será extinto.
+>
+> § 5º Fica caracterizada a revelia, e será dado prosseguimento ao processo de cancelamento, caso a empresa comercial exportadora não se regularize na forma do § 4º nem apresente a impugnação referida no § 2º deste artigo.
+>
+> § 6º Apresentada a impugnação referida no § 2º deste artigo, a autoridade preparadora terá o prazo de 15 (quinze) dias para remessa do processo a julgamento.
+>
+> § 7º Caberá recurso da decisão que cancelar a habilitação, a ser apresentado no prazo de 20 (vinte) dias úteis, contado da data da ciência da decisão, ao Comitê Gestor do IBS ou à RFB, de acordo com a autoridade fiscal que houver realizado o cancelamento da habilitação nos termos do § 1º deste artigo.
+>
+> § 8º O regulamento poderá prever atos procedimentais complementares ao disposto neste artigo.
 
 
 # BLOCO 5 . LC 214: Administração do IBS e da CBS e Imposto Seletivo
@@ -1841,6 +3520,52 @@ XIII - receita líquida inferior ao custo dos produtos/mercadorias vendidos ou d
 § 3º Momento do fato gerador não identificável → presume-se ocorrido no último dia, na ordem: <mark style="background:rgba(255,0,0,0.25)">(I) período de apuração; (II) exercício; (III) período fiscalizado</mark>.
 § 4º Local da operação não identificável → domicílio principal do sujeito passivo.
 
+## Imposto Seletivo: bens e serviços alcançados e administração (arts. 409 a 411)
+- [ ] status [dom:: 0] [peso:: 2]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Eduardo da Rocha, *LTC – Reforma Tributária para Receita Federal*, aula 7 (Estratégia, PDF de 74 págs.: `inbox/RFB/LTC-Reforma-Consumo/7. Imposto Seletivo - LC 214-25 - At.pdf`), teoria lida inteira (p. 3–44); as páginas citadas nos headings do IS da LC 214 são as desse PDF ("PDF 7"). Questões: só 1 do CEBRASPE, nenhuma da FGV.
+> **Texto literal:** LC 214/2025, arts. 409 a 438, pela página compilada do Planalto (já com a LC 227/2026), baixada em 05/12/2026 (`.vault-meta/leis/`), sem as redações anteriores.
+> **LC 227/2026 no IS (PDF 7, p. 3–4):** art. 414, III, "c" (importação de fumígenos) e VI (valor de mercado); art. 422, §§ 2º (redação) e 5º (bebidas açucaradas no escalonamento); art. 424, I ("primeiro fornecimento"); art. 434, § 2º-A. Ficha: [[02 - Imposto Seletivo (LC 214-25 e LC 227-26)]].
+
+- **Incidência** (art. 409): produção, extração, comercialização ou importação de bens e serviços **prejudiciais à saúde ou ao meio ambiente**: os bens da NCM/SH e o **carvão mineral**, e os serviços do **Anexo XVII**, de sete grupos (§ 1º): (I) veículos; (II) embarcações e aeronaves; (III) produtos fumígenos; (IV) bebidas alcoólicas; (V) bebidas açucaradas; (VI) bens minerais; (VII) concursos de prognósticos e *fantasy sport* (PDF 7, p. 5–6).
+- ⚠️ **Embalagem primária** (§ 2º): só os <mark>fumígenos e as bebidas alcoólicas</mark> (incisos III e IV) exigem estar em embalagem primária, a que tem contato direto com o produto e vai ao consumidor final. O esquema do próprio PDF (p. 44) põe a embalagem nas bebidas **açucaradas**: é erro, vale a lei.
+- **Monofasia** (art. 410): incide <mark>uma única vez</mark>, sem crédito de operações anteriores nem para posteriores (mandamento da CF, art. 153, § 6º, II, segundo o PDF, p. 6).
+- **Administração** (art. 411): <mark>RFB</mark> administra e fiscaliza; o contencioso segue o **Decreto 70.235/1972** (parágrafo único) (PDF 7, p. 5–6).
+- No Anexo XVII, os veículos, aeronaves e embarcações com características específicas para uso operacional das **Forças Armadas** ou da **Segurança Pública** ficam fora do IS, segundo o PDF (p. 20); o Anexo não foi conferido.
+
+> [!quote]- Texto literal: LC 214/2025, arts. 409 a 411 (Planalto, baixado em 05/12/2026)
+> Art. 409. Fica instituído o Imposto Seletivo, de que trata o inciso VIII do art. 153 da Constituição Federal, incidente sobre a produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente.
+>
+> § 1º Para fins de incidência do Imposto Seletivo, consideram-se prejudiciais à saúde ou ao meio ambiente os bens classificados nos códigos da NCM/SH e o carvão mineral, e os serviços listados no Anexo XVII, referentes a:
+>
+> I - veículos;
+>
+> II - embarcações e aeronaves;
+>
+> III - produtos fumígenos;
+>
+> IV - bebidas alcoólicas;
+>
+> V - bebidas açucaradas;
+>
+> VI - bens minerais;
+>
+> VII - concursos de prognósticos e fantasy sport.
+>
+> § 2º Os bens a que se referem os incisos III e IV do § 1º estão sujeitos ao Imposto Seletivo quando acondicionados em embalagem primária, assim entendida aquela em contato direto com o produto e destinada ao consumidor final.
+>
+> Art. 410. O Imposto Seletivo incidirá uma única vez sobre o bem ou serviço, sendo vedado qualquer tipo de aproveitamento de crédito do imposto com operações anteriores ou geração de créditos para operações posteriores.
+>
+> Art. 411. Compete à RFB a administração e a fiscalização do Imposto Seletivo.
+>
+> Parágrafo único. O contencioso administrativo no âmbito do Imposto Seletivo atenderá ao disposto no Decreto nº 70.235, de 6 de março de 1972.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]] — a competência da União e as sete regras do § 6º que a LC 214 executa.
+> - [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]] — quando o IS nasce e sobre quanto incide.
+
+
 ## Imposto Seletivo: incidência única, fato gerador e base de cálculo
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -1866,6 +3591,348 @@ Base de cálculo (art. 415):
 IS <mark style="background:#fff88f">não integra sua própria BC</mark>, mas integra a BC do ICMS, ISS, IBS e CBS.
 Não integram a BC do IS: IBS e CBS; bonificações e descontos incondicionais que constem do documento fiscal e não dependam de evento posterior (exceto bonificação sujeita a alíquota específica); ICMS e ISS — até 31/12/2032.
 
+**Complemento (PDF 7, p. 7–10 e 15–17):**
+
+- **Leilão** (art. 412, II): é a porta de entrada do bem no mercado quando não houve fornecimento anterior (ex.: bebida apreendida e leiloada); não é segunda incidência.
+- ⚠️ **Ativo imobilizado × consumo pelo fabricante** (incisos IV e VI): no primeiro o bem integra o patrimônio para uso duradouro; no segundo é consumido sem integrar o ativo. Muda a base (ver o heading da base por fato gerador).
+- **Serviço** (inciso VII): o que ocorrer primeiro, fornecimento ou pagamento (anuidade de *fantasy sport* paga em janeiro → IS em janeiro).
+- **Fora da própria base** (art. 417, I): o **CBS, o IBS e o próprio IS**. Bonificação com alíquota específica **entra** na base em unidade de medida (§ 3º).
+- **Devoluções** (art. 418): <mark>abatem o IS</mark> cobrado na operação, no período da devolução ou nos seguintes (ex. do PDF: IS de R$ 1.000, devolução de R$ 200 → abate R$ 200).
+
+> [!warning]- Afirmação do PDF sem lastro na lei
+> O PDF (p. 16) diz que também não integram a base do IS o **IPI** e, até 2032, o **PIS/Cofins**. O art. 417 só exclui CBS, IBS e o próprio IS (caput, I), os descontos incondicionais (II) e, até 31/12/2032, o ICMS e o ISS (§ 4º). Não usar a frase do PDF como regra.
+
+> [!quote]- Texto literal: LC 214/2025, arts. 412, 415, 417 e 418 (Planalto, baixado em 05/12/2026)
+> Art. 412. Considera-se ocorrido o fato gerador do Imposto Seletivo no momento:
+>
+> I - do primeiro fornecimento a qualquer título do bem, inclusive decorrente dos negócios jurídicos mencionados nos incisos I a VIII do § 2º do art. 4º desta Lei Complementar;
+>
+> II - da arrematação em leilão público;
+>
+> III - da transferência não onerosa de bem produzido;
+>
+> IV - da incorporação do bem ao ativo imobilizado pelo fabricante;
+>
+> V - da extração de bem mineral;
+>
+> VI - do consumo do bem pelo fabricante;
+>
+> VII - do fornecimento ou do pagamento do serviço, o que ocorrer primeiro; ou
+>
+> VIII - da importação de bens e serviços.
+>
+> Art. 415. Na comercialização de bem sujeito à alíquota ad valorem, a base de cálculo é o valor integral cobrado na operação a qualquer título, incluindo o valor correspondente a:
+>
+> I - acréscimos decorrentes de ajuste do valor da operação;
+>
+> II - juros, multas, acréscimos e encargos;
+>
+> III - descontos concedidos sob condição;
+>
+> IV - valor do transporte cobrado como parte do valor da operação, seja o transporte efetuado pelo próprio fornecedor ou por sua conta e ordem;
+>
+> V - tributos e preços públicos, inclusive tarifas, incidentes sobre a operação ou suportados pelo fornecedor, exceto aqueles previstos no § 2º do art. 12 desta Lei Complementar; e
+>
+> VI - demais importâncias cobradas ou recebidas como parte do valor da operação, inclusive seguros e taxas.
+>
+> Parágrafo único. Caso o valor da operação esteja expresso em moeda estrangeira, será feita sua conversão em moeda nacional por taxa de câmbio apurada pelo Banco Central do Brasil, nos termos do regulamento.
+>
+> Art. 417. Não integram a base de cálculo do Imposto Seletivo:
+>
+> I - o montante da CBS, do IBS e do próprio Imposto Seletivo incidentes na operação; e
+>
+> II - os descontos incondicionais.
+>
+> § 1º Para efeitos do disposto no inciso II do caput, considera-se desconto incondicional a parcela redutora do preço da operação que conste do respectivo documento fiscal e não dependa de evento posterior.
+>
+> § 2º Não integra a base de cálculo do Imposto Seletivo a bonificação que atenda as mesmas condições especificadas no § 1º para a caracterização dos descontos incondicionais.
+>
+> § 3º O disposto no § 2º não se aplica à tributação por meio de alíquota específica, em que a base de cálculo, expressa em unidade de medida, deve considerar os bens fornecidos em bonificação.
+>
+> § 4º Até 31 de dezembro de 2032, não integra a base de cálculo do Imposto Seletivo o montante do:
+>
+> I - Imposto sobre operações relativas à Circulação de Mercadorias e sobre prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS), previsto no inciso II do art. 155 da Constituição Federal;
+>
+> II - Imposto sobre Serviços de Qualquer Natureza (ISS), previsto no inciso III do art. 156 da Constituição Federal.
+>
+> Art. 418. As devoluções de bens vendidos geram direito ao abatimento do valor do Imposto Seletivo cobrado na respectiva operação no período de apuração em que ocorreu a devolução ou nos subsequentes.
+
+## Imposto Seletivo: não incidência (art. 413)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inciso I vetado:** previa a não incidência na **exportação**. Não faz falta: a CF já afasta o IS nas exportações (art. 153, § 6º, I), <mark>salvo na extração</mark>, tributada independentemente da destinação (§ 6º, VII) (PDF 7, p. 10–11).
+- **Energia elétrica e telecomunicações** (inciso II): não incide; é a própria CF que veda (PDF 7, p. 11).
+- ⚠️ **Redução do art. 9º, § 1º, da EC 132** (inciso III): o IS não incide **só** sobre bens e serviços com a redução de <mark>60%</mark> do IBS e da CBS; com outra redução (ex.: 30% de regime específico), o IS continua possível (PDF 7, p. 11).
+
+> [!quote]- Texto literal: LC 214/2025, art. 413 (Planalto, baixado em 05/12/2026)
+> Art. 413. O Imposto Seletivo não incide sobre:
+>
+> I - (VETADO);
+>
+> II - as operações com energia elétrica e com telecomunicações; e
+>
+> III - os bens e serviços cujas alíquotas sejam reduzidas nos termos do § 1º do art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]] — o inciso I do § 6º (exportação, energia e telecom) e o VII (extração).
+> - [[P2 - Reforma Tributária#Cesta Básica Nacional e regimes diferenciados (EC 132, arts. 8º e 9º)]] — o § 9º do art. 9º da EC 132, que o inciso III executa.
+
+## Imposto Seletivo: base de cálculo por fato gerador (arts. 414 e 416)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Base de cálculo conforme o fato gerador (art. 414; PDF 7, p. 11–14)**
+
+| Fato gerador | Base |
+| --- | --- |
+| comercialização | valor de **venda** (I) |
+| arrematação | valor de **arremate** (II) |
+| transação não onerosa ou consumo do bem | **valor de referência** (III, "a") |
+| extração de bem mineral | **valor de referência** (III, "b") |
+| comercialização e importação de **fumígenos** (LC 227) | **valor de referência**, considerado o preço de venda no **varejo** (III, "c", e § 3º) |
+| incorporação ao ativo imobilizado | **valor contábil** de incorporação (IV) |
+| concursos de prognósticos e *fantasy sport* | **receita própria** da entidade, pelo art. 245 (V) |
+| demais hipóteses (LC 227) | **valor de mercado** (VI) |
+
+- **Alíquota específica:** a base é a **unidade de medida** (§ 1º). A metodologia do valor de referência é de **ato do chefe do Poder Executivo da União** (cotações, índices, preços em bolsas e agências) (§ 2º).
+- **Partes relacionadas** (art. 416): com alíquota *ad valorem* e **sem** valor de referência, a base <mark>não pode ser inferior ao valor de mercado</mark> (operações comparáveis entre partes não relacionadas); partes relacionadas são as do art. 5º, §§ 2º a 5º (PDF 7, p. 12–13).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 414 e 416 (Planalto, baixado em 05/12/2026)
+> Art. 414. A base de cálculo do Imposto Seletivo é:
+>
+> I - o valor de venda na comercialização;
+>
+> II - o valor de arremate na arrematação;
+>
+> III - o valor de referência na:
+>
+> a) transação não onerosa ou no consumo do bem;
+>
+> b) extração de bem mineral; ou
+>
+> c) comercialização e importação de produtos fumígenos;
+>
+> IV - o valor contábil de incorporação do bem produzido ao ativo imobilizado;
+>
+> V - a receita própria da entidade que promove a atividade, na hipótese de que trata o inciso VII do § 1º do art. 409 desta Lei Complementar, calculada nos termos do art. 245.
+>
+> VI - o valor de mercado do bem, nas demais hipóteses.
+>
+> § 1º Nas hipóteses em que se prevê a aplicação de alíquotas específicas, nos termos desta Lei Complementar, a base de cálculo é aquela expressa em unidade de medida.
+>
+> § 2º Ato do chefe do Poder Executivo da União definirá a metodologia para o cálculo do valor de referência mencionado no inciso III do caput deste artigo com base, entre outros, em cotações, índices ou preços vigentes na data do fato gerador, em bolsas de mercadorias e futuros, em agências de pesquisa ou em agências governamentais.
+>
+> § 3º Na comercialização de produtos fumígenos, o valor de referência levará em consideração o preço de venda no varejo.
+>
+> Art. 416. Na comercialização entre partes relacionadas, na hipótese de incidência sujeita à alíquota ad valorem e na ausência do valor de referência de que trata o § 2º do art. 414, a base de cálculo não deverá ser inferior ao valor de mercado dos bens, entendido como o valor praticado em operações comparáveis entre partes não relacionadas.
+>
+> Parágrafo único. Para fins do disposto no caput, consideram-se partes relacionadas aquelas definidas no §§ 2º a 5º do art. 5º desta Lei Complementar.
+
+> [!tip]- Lupa: referência, contábil ou mercado
+> **A ideia em uma frase:** quando não há preço de venda confiável, a lei escolhe um substituto, e cada fato gerador tem o seu.
+> **Passo a passo:** (1) houve venda? valor de venda, salvo fumígeno (valor de referência pelo varejo). (2) leilão? arremate. (3) o fabricante doou ou consumiu? valor de **referência**; incorporou ao próprio ativo? valor **contábil**. (4) extraiu? referência. (5) nenhum caso? valor de mercado. **Piso entre partes relacionadas** (exemplo do PDF, p. 13): A vende a B, do mesmo grupo, por R$ 40 o que vale R$ 100 entre independentes; com 20% *ad valorem* e sem valor de referência, o IS é de **pelo menos R$ 20** (20% × R$ 100), não R$ 8.
+> **O erro clássico:** dar ao **consumo** o valor contábil e ao **ativo** o valor de referência (é o contrário), ou aplicar o piso de mercado quando **há** valor de referência.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]] — a lista do art. 415 do que entra na base da comercialização *ad valorem*.
+
+## Imposto Seletivo: alíquotas de veículos, aeronaves e embarcações (arts. 419 a 421)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Veículos** (art. 419): alíquotas em **lei ordinária**, graduadas por 10 critérios: potência; eficiência energética; desempenho estrutural e tecnologias assistivas; reciclabilidade de materiais; pegada de carbono; densidade tecnológica; emissão de CO₂ do **poço à roda**; reciclabilidade veicular; **etapas fabris no País**; categoria do veículo (PDF 7, p. 19).
+- **Alíquota zero** (art. 420): veículo destinado a adquirente com o benefício do regime diferenciado do **art. 149** reconhecido pela RFB (pessoas com deficiência, TEA ou taxistas, segundo o PDF, p. 20); para a pessoa do art. 149, II, só veículo de até <mark>R$ 200.000</mark>, com os tributos que incidiriam sem a redução (§ 1º).
+- **Aeronaves e embarcações** (art. 421): lei ordinária, **podem** ser graduadas por sustentabilidade ambiental; a lei ordinária **pode** prever alíquota zero para as de **zero emissão** de CO₂ ou alta eficiência (PDF 7, p. 20–21).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 419 a 421 (Planalto, baixado em 05/12/2026)
+> Art. 419. As alíquotas do Imposto Seletivo aplicáveis aos veículos classificados nos códigos da NCM/SH relacionados no Anexo XVII serão estabelecidas em lei ordinária.
+>
+> Parágrafo único. As alíquotas referidas no caput deste artigo serão graduadas em relação a cada veículo conforme enquadramento nos seguintes critérios, nos termos de lei ordinária:
+>
+> I - potência do veículo;
+>
+> II - eficiência energética;
+>
+> III - desempenho estrutural e tecnologias assistivas à direção;
+>
+> IV - reciclabilidade de materiais;
+>
+> V - pegada de carbono;
+>
+> VI - densidade tecnológica;
+>
+> VII - emissão de dióxido de carbono (eficiência energético-ambiental), considerado o ciclo do poço à roda;
+>
+> VIII - reciclabilidade veicular;
+>
+> IX - realização de etapas fabris no País; e
+>
+> X - categoria do veículo.
+>
+> Art. 420. A alíquota do Imposto Seletivo fica reduzida a zero para veículos que sejam destinados a adquirentes cujo direito ao benefício do regime diferenciado de que trata o art. 149 desta Lei Complementar haja sido reconhecido pela RFB, nos termos do art. 153.
+>
+> § 1º No caso de o adquirente ser pessoa referida no inciso II do caput do art. 149 desta Lei Complementar, a redução de alíquota de que trata o caput alcança veículo cujo preço de venda ao consumidor, incluídos os tributos incidentes caso não houvesse as reduções, não seja superior a R$ 200.000,00 (duzentos mil reais).
+>
+> § 2º Observado o disposto no § 1º, aplicam-se ao Imposto Seletivo, no que couber, as disposições aplicáveis ao regime diferenciado de que trata a Seção VII do Capítulo IV do Título IV do Livro I, inclusive em relação à alienação do veículo e ao intervalo para a fruição do benefício.
+>
+> Art. 421. As alíquotas do Imposto Seletivo aplicáveis às aeronaves e embarcações classificadas nos códigos da NCM/SH relacionados no Anexo XVII serão estabelecidas em lei ordinária e poderão ser graduadas conforme critérios de sustentabilidade ambiental nos termos da lei ordinária.
+>
+> Parágrafo único. A lei ordinária poderá prever alíquota zero para embarcações e aeronaves de zero emissão de dióxido de carbono ou com alta eficiência energético-ambiental.
+
+## Imposto Seletivo: alíquotas de fumígenos, bebidas, minerais e gás natural (arts. 422 e 423)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- ⚠️ **Ad valorem + específica** (art. 422, § 1º): <mark>obrigatória</mark> para **fumígenos da posição 24.02** (cigarros, charutos) e **bebidas alcoólicas** (específica = teor alcoólico × volume); para os **demais fumígenos** é <mark>faculdade</mark> da lei ordinária (§ 3º; ex.: refil de cigarro eletrônico, 24.04, e tabaco de narguilé, 24.03, segundo o PDF, p. 22–23).
+- **Minerais extraídos** (§ 2º): teto de <mark>0,25%</mark> (a CF permite até 1%) (PDF 7, p. 22).
+- **Bebidas alcoólicas:** *ad valorem* por categoria e **progressiva pelo teor alcoólico** (§ 4º); tratamento diferenciado para **pequenos produtores**, por volume de produção ou categoria (§§ 7º e 8º).
+- **Escalonamento** (§§ 5º e 6º): para **fumígenos, bebidas alcoólicas e bebidas açucaradas** (incisos III a V do art. 409, § 1º; as açucaradas pela LC 227), incorpora-se de **2029 a 2033** o diferencial entre o ICMS desses produtos e a alíquota modal; nas alcoólicas pode ser por estimativa do conjunto ou por categoria; e <mark>não garante a manutenção da carga</mark> dos setores (PDF 7, p. 21–24).
+- **Gás natural** (art. 423): alíquota **zero** se destinado a insumo industrial e combustível de transporte, com **declaração** do adquirente ou importador; desvio → recolhe com multa e juros, como **responsável** (adquirente) ou **contribuinte** (importador) (PDF 7, p. 24).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 422 e 423 (Planalto, baixado em 05/12/2026)
+> Art. 422. Observado o disposto nos arts. 419 e 420, as alíquotas do Imposto Seletivo aplicáveis nas operações com os bens e os serviços referidos no Anexo XVII são aquelas previstas em lei ordinária.
+>
+> § 1º Serão aplicadas alíquotas ad valorem cumuladas com alíquotas específicas para:
+>
+> I - produtos fumígenos classificados na posição 24.02 da NCM/SH; e
+>
+> II - bebidas alcoólicas, em que as alíquotas específicas devem considerar o produto do teor alcoólico pelo volume dos produtos.
+>
+> § 2º As alíquotas do Imposto Seletivo respeitarão o percentual máximo de 0,25% (vinte e cinco centésimos por cento), nas operações com bens minerais extraídos.
+>
+> § 3º Lei ordinária poderá estabelecer alíquotas específicas para os demais produtos fumígenos não referidos no inciso I do § 1º, as quais serão aplicadas cumulativamente com as alíquotas ad valorem.
+>
+> § 4º As alíquotas ad valorem estabelecidas nas operações com bebidas alcoólicas poderão ser diferenciadas por categoria de produto e progressivas em virtude do teor alcoólico.
+>
+> § 5º As alíquotas do Imposto Seletivo incidentes sobre os produtos previstos nos incisos III a V do § 1º do art. 409 desta Lei Complementar serão fixadas de forma escalonada, de modo a incorporar, a partir de 2029 até 2033, progressivamente, o diferencial entre as alíquotas de ICMS incidentes sobre os produtos fumígenos, as bebidas alcoólicas e as bebidas açucaradas e as alíquotas modais desse imposto.
+>
+> § 6º O ajuste de que trata o § 5º:
+>
+> I - no caso das bebidas alcóolicas poderá ser realizado por estimativa para o conjunto das bebidas ou ser diferenciado por categoria de bebidas; e
+>
+> II - não condicionará a fixação das alíquotas do Imposto Seletivo à manutenção da carga tributária dos setores ou de categorias específicas.
+>
+> § 7º As alíquotas aplicáveis a bebidas alcoólicas poderão ser estabelecidas de modo a diferenciar as operações realizadas pelos pequenos produtores, definidos em lei ordinária.
+>
+> § 8º Para assegurar o disposto no § 7º, as alíquotas poderão ser:
+>
+> I - progressivas em função do volume de produção; e
+>
+> II - diferenciadas por categoria de produto.
+>
+> Art. 423. Caso o gás natural seja destinado à utilização como insumo em processo industrial e como combustível para fins de transporte, a alíquota estabelecida na forma do § 2º do art. 422 desta Lei Complementar deverá ser fixada em zero.
+>
+> § 1º Para fins de aplicação do disposto no caput, o adquirente ou o importador deverá, na forma do regulamento, declarar que o gás natural será destinado à utilização como insumo em processo industrial.
+>
+> § 2º Na hipótese de ser dado ao gás natural adquirido ou importado com redução de alíquota destino diverso daquele previsto no caput, o adquirente ou o importador deverá recolher o Imposto Seletivo calculado com a aplicação da alíquota estabelecida na forma do § 2º do art. 422 desta Lei Complementar, acrescida de multa e juros de mora nos termos do § 2º do art. 29 desta Lei Complementar, na condição de:
+>
+> I - responsável, para o adquirente; ou
+>
+> II - contribuinte, para o importador.
+
+> [!tip]- Lupa: a alíquota híbrida e a escadinha de 2029 a 2033
+> **A ideia em uma frase:** no álcool e no cigarro o IS cobra duas vezes o mesmo produto: pelo preço e pela dose de substância nociva.
+> **Passo a passo (exemplos do PDF, p. 22–24):** cachaça de 2 L, 40% de teor, R$ 25; *ad valorem* 10% e específica R$ 0,50 por grau por litro → R$ 2,50 + (2 × 40 × 0,50 = R$ 40,00) = **R$ 42,50**. Escadinha: ICMS modal de 20% e do cigarro de 35% (diferencial de 15 pontos); em 2029 o ICMS cai a 90% → 18% e 31,5% (diferencial de 13,5) → o 1,5 ponto que sumiu do ICMS é **somado** à alíquota do IS (de 20% iria a 21,5%, ilustrativo do PDF).
+> **O erro clássico:** dizer que todo fumígeno tem alíquota híbrida obrigatória (só a posição 24.02), que o teto dos minerais é 1% (é o da CF; a LC fixou 0,25%), que as açucaradas ficam fora do escalonamento (entraram pela LC 227) ou que a escadinha garante a carga atual (o § 6º, II, diz que não).
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]] — os incisos VI (lei ordinária, específica ou *ad valorem*) e VII (1% na extração).
+
+## Imposto Seletivo: contribuintes e responsáveis (arts. 424 e 425)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Fato gerador × contribuinte (PDF 7, p. 31)**
+
+| Fato gerador (art. 412) | Contribuinte (art. 424) |
+| --- | --- |
+| primeiro fornecimento, transferência não onerosa, incorporação ao ativo, consumo | **fabricante** (I; "primeiro fornecimento" pela LC 227) |
+| importação | **importador** (II) |
+| arrematação | **arrematante** (III) |
+| extração | **produtor-extrativista** (IV) |
+| serviço (prognósticos e *fantasy sport*) | **fornecedor**, ainda que no exterior (V) |
+
+- **Responsáveis** (art. 425), sem prejuízo do perdimento: (I) o **transportador** de produto sem documentação fiscal de procedência; (II) o **possuidor ou detentor** para venda ou industrialização sem essa documentação; (III) quem detiver **produto nacional saído com imunidade para exportação** encontrado no País em situação diversa, **salvo em trânsito** para: consumo de bordo em tráfego internacional com moeda conversível; lojas francas (DL 1.455, art. 15); comercial exportadora do art. 82, por conta e ordem; recintos alfandegados ou locais de despacho de exportação (PDF 7, p. 32–33).
+- ⚠️ **Fabricante que concorre** para o desvio do inciso III: <mark>solidário</mark> (parágrafo único).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 424 e 425 (Planalto, baixado em 05/12/2026)
+> Art. 424. O contribuinte do Imposto Seletivo é:
+>
+> I - o fabricante, no primeiro fornecimento, na incorporação do bem ao ativo imobilizado, na tradição do bem em transação não onerosa ou no consumo do bem;
+>
+> II - o importador na entrada do bem de procedência estrangeira no território nacional;
+>
+> III - o arrematante na arrematação;
+>
+> IV - o produtor-extrativista que realiza a extração; ou
+>
+> V - o fornecedor do serviço, ainda que residente ou domiciliado no exterior, na hipótese de que trata o inciso VII do § 1º do art. 409 desta Lei Complementar.
+>
+> Art. 425. São obrigados ao pagamento do Imposto Seletivo como responsáveis, sem prejuízo das demais hipóteses previstas em lei e da aplicação da pena de perdimento:
+>
+> I - o transportador, em relação aos produtos tributados que transportar desacompanhados da documentação fiscal comprobatória de sua procedência;
+>
+> II - o possuidor ou detentor, em relação aos produtos tributados que possuir ou mantiver para fins de venda ou industrialização, desacompanhados da documentação fiscal comprobatória de sua procedência;
+>
+> III - o proprietário, o possuidor, o transportador ou qualquer outro detentor de produtos nacionais saídos do fabricante com imunidade para exportação, encontrados no País em situação diversa, exceto quando os produtos estiverem em trânsito:
+>
+> a) destinados ao uso ou ao consumo de bordo, em embarcações ou aeronaves de tráfego internacional, com pagamento em moeda conversível;
+>
+> b) destinados a lojas francas, em operação de venda direta, nos termos e condições estabelecidos pelo art. 15 do Decreto-Lei nº 1.455, de 7 de abril de 1976;
+>
+> c) adquiridos pela empresa comercial exportadora de que trata o art. 82 desta Lei Complementar, com o fim específico de exportação, e remetidos diretamente do estabelecimento industrial para embarque de exportação ou para recintos alfandegados, por conta e ordem da adquirente; ou
+>
+> d) remetidos a recintos alfandegados ou a outros locais onde se processe o despacho aduaneiro de exportação.
+>
+> Parágrafo único. Caso o fabricante tenha de qualquer forma concorrido para a hipótese prevista no inciso III do caput, ficará solidariamente responsável pelo pagamento do imposto.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Responsabilidade solidária (arts. 24 e 25)]] — a solidariedade no IBS e na CBS, com a mesma lógica de documento fiscal.
+
+## Imposto Seletivo: empresa comercial exportadora (arts. 426 e 427)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Não incidência** (art. 426): no fornecimento com **fim específico de exportação** a comercial exportadora que cumpra o **art. 82**, caput e §§ 1º e 2º (OEA, patrimônio líquido, DTE, escrituração digital, regularidade fiscal e habilitação, segundo o PDF, p. 34).
+- **Responsabilidade** (art. 427): nas hipóteses do **art. 82, § 5º**, a exportadora recolhe o IS não pago no fornecimento, devido <mark>desde o fato gerador</mark> (§ 1º), com multa e juros de mora (§ 2º) (PDF 7, p. 34–35).
+- ⚠️ No IBS e na CBS o art. 82 dá **suspensão** que vira alíquota zero; no IS o art. 426 fala em **não incidência**.
+
+> [!quote]- Texto literal: LC 214/2025, arts. 426 e 427 (Planalto, baixado em 05/12/2026)
+> Art. 426. O Imposto Seletivo não incide no fornecimento de bens com o fim específico de exportação a empresa comercial exportadora que atenda ao disposto no caput e nos §§ 1º e 2º do art. 82 desta Lei Complementar.
+>
+> Art. 427. A empresa comercial exportadora fica responsável pelo recolhimento do Imposto Seletivo que não foi pago no fornecimento de bens para a empresa comercial exportadora, nas hipóteses de que trata § 5º do art. 82 desta Lei Complementar.
+>
+> § 1º Para efeitos do disposto no caput, considera-se devido o Imposto Seletivo na data de ocorrência do fato gerador, conforme definido no art. 412 desta Lei Complementar.
+>
+> § 2º Os valores que não forem pagos ficarão sujeitos à incidência de multa e juros de mora nos termos do § 2º do art. 29 desta Lei Complementar.
+>
+> § 3º Aplica-se ao Imposto Seletivo o disposto no § 10 do art. 82 desta Lei Complementar.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] — os requisitos do art. 82 e as hipóteses do § 5º.
+
+## Imposto Seletivo: pena de perdimento (art. 428)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Perdimento** de **fumígenos** do Anexo XVII em transporte, depósito ou exposição à venda **sem documentação fiscal** de procedência, sem prejuízo de outras hipóteses (caput); <mark>não afasta a cobrança do IS</mark> (§ 1º) (PDF 7, p. 35–36).
+- **Veículo** em transporte: perdido se o proprietário, possuidor ou prepostos, por ação ou omissão, **contribuíram, facilitaram ou se beneficiaram** (§ 2º).
+- **§ 3º:** (I) é **omissão** não exigir documento idôneo quando características, volume ou quantidade permitem inferir o ilícito; (II) **presume-se** a concorrência com **estrutura adaptada** para ocultar; (III) **irrelevantes** a titularidade do veículo e o valor dos bens; (IV) a **locadora** deve se acautelar dos antecedentes, sob pena de presunção de colaboração.
+
+> [!quote]- Texto literal: LC 214/2025, art. 428 (Planalto, baixado em 05/12/2026)
+> Art. 428. Sem prejuízo das demais hipóteses legais, aplica-se a pena de perdimento nas hipóteses de transporte, depósito ou exposição à venda dos produtos fumígenos relacionados no Anexo XVII desacompanhados da documentação fiscal comprobatória de sua procedência.
+>
+> § 1º A aplicação da pena de perdimento de que trata o caput deste artigo, não prejudica a cobrança do Imposto Seletivo devido.
+>
+> § 2º Na hipótese do caput deste artigo, caso os bens estejam em transporte, aplica-se também a pena de perdimento ao veículo utilizado, se as circunstâncias evidenciarem que o proprietário do veículo, seu possuidor ou seus prepostos, mediante ação ou omissão, contribuiu para a prática do ilícito, facilitou sua ocorrência ou dela se beneficiou.
+>
+> § 3º Para fins do disposto no § 2º:
+>
+> I - considera-se omissão do proprietário do veículo, seu possuidor ou seus prepostos a não exigência de documentação idônea nas situações em que as características, volume ou quantidade de bens transportados por conta e ordem do contratante ou passageiro permita inferir a prática ilícita;
+>
+> II - presume-se a concorrência do proprietário do veículo, seu possuidor ou seus prepostos na prática do ilícito nas situações em que constatada adaptação da estrutura veicular tendente a ocultar as mercadorias transportadas;
+>
+> III - é irrelevante a titularidade do veículo e o valor dos bens transportados; e
+>
+> IV - compete às locadoras de veículos acautelarem-se dos antecedentes dos locatários ou condutores habilitados, sob pena de presunção da sua colaboração para a prática do ilícito.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Imposto Seletivo: tabaco em folhas tratadas (regime específico)]] — o tabaco vendido fora das regras do art. 429 cai nesta pena (§ 3º).
+
 ## Imposto Seletivo: tabaco em folhas tratadas (regime específico)
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -1873,6 +3940,527 @@ LC nº 214/2025, art. 429.
 
 Tabaco em folhas tratadas (total ou parcialmente destaladas, aparadas ou não, mesmo cortadas em forma regular ou picadas): só pode ser <mark style="background:#fff88f">vendido ou remetido a empresa industrializadora</mark> de charutos, cigarros, cigarrilhas ou de fumo desfiado, picado, migado ou em pó, em rolo ou em corda — ressalvada a exportação.
 Exceção: comercialização permitida entre estabelecimentos que exerçam atividade de <mark style="background:#fff88f">beneficiamento e acondicionamento por enfardamento</mark>.
+
+**Complemento (PDF 7, p. 35–36):** o Poder Executivo da União exige os **meios de controle** (§ 2º); bens em transporte, depósito ou exposição em desacordo com o caput sujeitam-se ao **perdimento do art. 428** (§ 3º); o § 4º foi vetado.
+
+> [!quote]- Texto literal: LC 214/2025, art. 429 (Planalto, baixado em 05/12/2026)
+> Art. 429. Ressalvado o caso de exportação, o tabaco em folhas tratadas, total ou parcialmente destaladas, aparadas ou não, mesmo cortadas em forma regular ou picadas, somente será vendido ou remetido a empresa industrializadora de charutos, cigarros, cigarrilhas ou de fumo desfiado, picado, migado ou em pó, em rolo ou em corda.
+>
+> § 1º Fica admitida a comercialização dos produtos de que trata o caput deste artigo entre estabelecimentos que exerçam a atividade de beneficiamento e acondicionamento por enfardamento.
+>
+> § 2º O Poder Executivo da União exigirá, para as operações de que trata este artigo, os meios de controle necessários.
+>
+> § 3º Os bens encontrados em transporte, depósito ou exposição a venda em desacordo à determinação do caput estão sujeitos à pena prevista no art. 428 desta Lei Complementar.
+>
+> § 4º (VETADO).
+
+## Imposto Seletivo: apuração e pagamento (arts. 430 a 433)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Apuração <mark>mensal</mark>; prazo de conclusão e vencimento no **regulamento** (art. 430); **consolida todos os estabelecimentos** (art. 431); pagamento pelo recolhimento do sujeito passivo (art. 432), **centralizado em um único estabelecimento**, podendo ocorrer no **split payment** (arts. 31 a 35) (art. 433) (PDF 7, p. 37).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 430 a 433 (Planalto, baixado em 05/12/2026)
+> Art. 430. O período de apuração do Imposto Seletivo será mensal e o regulamento estabelecerá:
+>
+> I - o prazo para conclusão da apuração; e
+>
+> II - a data de vencimento.
+>
+> Art. 431. A apuração relativa ao Imposto Seletivo deverá consolidar as operações realizadas por todos os estabelecimentos do contribuinte.
+>
+> Art. 432. O Imposto Seletivo será pago mediante recolhimento do montante devido pelo sujeito passivo.
+>
+> Art. 433. O pagamento do Imposto Seletivo será centralizado em um único estabelecimento e, na forma do seu regulamento, poderá ocorrer na liquidação financeira da operação (split payment), observado o disposto nos arts. 31 a 35 desta Lei Complementar.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] — o recolhimento na liquidação financeira que o art. 433 admite.
+
+## Imposto Seletivo na importação (arts. 434 e 435)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Remissões** (art. 434): fato gerador do **art. 65**; não incidência do **art. 66** e do **art. 413, III**; momento do **art. 67**; sujeição passiva dos **arts. 72 a 74** (PDF 7, p. 38).
+- **Base *ad valorem*** (§ 2º): <mark>valor aduaneiro + II</mark>. ⚠️ **Fumígenos** (§ 2º-A, LC 227): o **maior** entre o valor de referência (varejo) e o valor aduaneiro + II (PDF 7, p. 38–39).
+- ⚠️ **Pagamento** (§ 3º): <mark>no registro da DI</mark>, antes da liberação (PDF 7, p. 39).
+- **Suspensão** nos regimes dos Capítulos I e II do Título II do Livro I (regimes aduaneiros especiais e ZPE) (§ 4º); na **loja franca** alcança também as compras internas (§ 5º); na **admissão temporária para utilização econômica** é **parcial**, pelo art. 89 (§ 6º).
+- **Isenção do IS** (art. 435): **bagagem** no **regime de tributação especial** e **remessa** no **regime de tributação simplificada**. Afasta só o IS; o II do regime continua (PDF 7, p. 39–40).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 434 e 435 (§ 2º-A incluído pela LC 227/2026) (Planalto, baixado em 05/12/2026)
+> Art. 434. Aplica-se ao Imposto Seletivo, na importação de bens materiais, o disposto:
+>
+> I - no art. 65 desta Lei Complementar, em relação ao fato gerador;
+>
+> II - no art. 66 e no inciso III do art. 413 desta Lei Complementar, em relação à não incidência;
+>
+> III - no art. 67 desta Lei Complementar, em relação ao momento da ocorrência do fato gerador; e
+>
+> IV - nos arts. 72, 73 e 74 desta Lei Complementar, em relação à sujeição passiva.
+>
+> § 1º As alíquotas do Imposto Seletivo incidentes na importação serão fixadas em lei ordinária.
+>
+> § 2º Caso a alíquota do Imposto Seletivo seja ad valorem, a sua base de cálculo, na importação, será o valor aduaneiro acrescido do montante do Imposto sobre a Importação.
+>
+> § 2º-A. No caso de importação de produtos fumígenos sujeitos à alíquota ad valorem do Imposto Seletivo, a base de cálculo será a maior entre a prevista na alínea “c” do inciso III do art. 414 e a prevista no § 2º deste artigo.
+>
+> § 3º O Imposto Seletivo, na importação, deverá ser pago no registro da declaração de importação.
+>
+> § 4º Fica suspenso o pagamento do Imposto Seletivo incidente na importação de bens materiais quando admitidos nos regimes a que se referem os Capítulos I e II do Título II do Livro I, observada a disciplina estabelecida na legislação aduaneira.
+>
+> § 5º No caso de lojas francas, a suspensão de que trata o § 4º deste artigo alcança os bens importados e os bens adquiridos no mercado interno.
+>
+> § 6º No caso de bens admitidos temporariamente no País para utilização econômica, a suspensão do pagamento do Imposto Seletivo será parcial, devendo ser pago proporcionalmente ao tempo de permanência dos bens no País, nos termos do art. 89 desta Lei Complementar.
+>
+> Art. 435. São isentas do pagamento do Imposto Seletivo na importação de bens materiais:
+>
+> I - as bagagens de viajantes e de tripulantes, acompanhadas ou desacompanhadas, quando submetidas ao regime de tributação especial; e
+>
+> II - as remessas internacionais, quando submetidas ao regime de tributação simplificada.
+
+> [!tip]- Lupa: IS × IBS/CBS na importação
+> **A ideia em uma frase:** o IS copia do IBS/CBS o "quando" e o "quem" da importação, mas não o "quanto" nem o "até quando pagar".
+> **Passo a passo:** fato gerador, momento e sujeição passiva → os mesmos do IBS/CBS (arts. 65, 67, 72 a 74). Base → valor aduaneiro + II (fumígeno: o maior entre isso e o valor de referência). Pagamento → no **registro da DI**, enquanto o IBS e a CBS vão até a **entrega** (art. 76). Bagagem e remessa → no IBS/CBS a isenção pede bagagem ou remessa entre pessoas físicas sem plataforma (art. 94); no IS, basta estar no RTE ou no RTS (art. 435).
+> **O erro clássico:** pôr o pagamento do IS "até a entrega" ou dar ao fumígeno importado só o valor aduaneiro + II.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]] — os arts. 65 a 67 e 72 a 74 para onde o art. 434 remete, e o pagamento até a entrega do art. 76.
+> - [[P2 - Reforma Tributária#Permanência temporária e utilização econômica (arts. 88 e 89)]] — os 0,033% ao dia que o § 6º manda aplicar ao IS.
+> - [[P2 - Reforma Tributária#Bagagem e remessas internacionais (arts. 94 a 97)]] — a isenção do IBS e da CBS, mais estreita que a do IS.
+
+## Imposto Seletivo: disposições finais (arts. 436 a 438)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- ⚠️ Só as alíquotas <mark>específicas</mark> são atualizadas pelo **IPCA**, uma vez ao ano, nos termos da lei ordinária (art. 436); as *ad valorem*, não (PDF 7, p. 40).
+- A RFB **pode** instituir **DTE** para notificações e intimações do IS (art. 437); o regulamento é do **chefe do Poder Executivo da União** (art. 438) (PDF 7, p. 40–41).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 436 a 438 (Planalto, baixado em 05/12/2026)
+> Art. 436. As alíquotas específicas referidas neste Livro serão atualizadas pelo IPCA uma vez ao ano, nos termos da lei ordinária.
+>
+> Art. 437. A RFB poderá estabelecer sistema de comunicação eletrônica a ser atribuído como DTE, que será utilizado para fins de notificação, intimação ou avisos previstos na legislação do Imposto Seletivo.
+>
+> Art. 438. O regulamento do Imposto Seletivo de que trata este Livro será editado pelo chefe do Poder Executivo da União.
+
+
+# BLOCO 7 . LC 214: Regimes Aduaneiros Especiais, ZPE e Regime dos Bens de Capital
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Eduardo da Rocha, *LTC – Reforma Tributária para Receita Federal*, aula 6 (Estratégia, PDF de 69 págs.: `inbox/RFB/LTC-Reforma-Consumo/6. IBS e CBS - LC 214-25 - Atualizad.pdf`), teoria lida inteira (p. 3–34); as páginas citadas são as desse PDF. As questões das p. 52–69 são inéditas do professor, nenhuma da FGV.
+> **Texto literal:** LC 214/2025, arts. 84 a 111, pela página compilada do Planalto (já com a LC 227/2026), baixada em 05/12/2026 (`.vault-meta/leis/`). A redação do PDF confere com a oficial.
+> **LC 227/2026 neste bloco (PDF, p. 3–4):** art. 89, § 4º (aeronaves, "seus componentes e motores", e "será dispensado o pagamento"), arts. 98-A e 98-B (novos) e art. 106, § 7º (Rehidro). O resto não mudou.
+> **Fora deste bloco:** regimes diferenciados da CBS, ZFM e ALC (linha 7 da tabela de blocos) não estão neste PDF; ZFM e ALC estão em [[P2 - Legislação Aduaneira]]. Ficha: [[01 - Regimes Aduaneiros Especiais, ZPE e Bens de Capital (LC 214-25)]].
+
+## Trânsito, depósito e loja franca (arts. 84 a 87)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Trânsito aduaneiro** (art. 84): <mark>suspenso</mark> o pagamento do IBS e da CBS na importação enquanto o bem estiver no regime, em **qualquer modalidade**. No **trânsito de passagem**, se o bem sai regularmente do País, o regime se encerra **sem recolhimento** (p. 5–6).
+- **Depósito** (art. 85): suspensão enquanto o bem estiver em regime de depósito; o **regulamento** discrimina as espécies (p. 6).
+- ⚠️ **Depósito alfandegado certificado (DAC)** (art. 86): <mark>não tem a suspensão do art. 85</mark>; os bens admitidos no DAC **consideram-se exportados**, nos termos do regulamento (parágrafo único). A venda recebe tratamento de exportação (imunidade), que depende do **embarque efetivo**; sem embarque, IBS e CBS são devidos com acréscimos (p. 6–8).
+- **Loja franca** (art. 87): suspensão na **importação e na aquisição no mercado interno**. Venda ao viajante que **sai** do País = exportação, imune; venda ao viajante que **chega** = IBS e CBS devidos, em regra, sobre a venda da loja. Desvio das condições do regime → cobra o suspenso com acréscimos (p. 8).
+- **Bordo** (art. 87, parágrafo único): o regime alcança bens de uso ou consumo de bordo em aeronave **exclusivamente em tráfego internacional** com destino ao exterior, entregues em **zona primária alfandegada** ou **área de porto organizado alfandegado** (p. 8–9).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 84 a 87 (Planalto, baixado em 05/12/2026)
+> Art. 84. Fica suspenso o pagamento do IBS e da CBS incidentes na importação enquanto os bens materiais estiverem submetidos ao regime aduaneiro especial de trânsito aduaneiro, em qualquer de suas modalidades, observada a disciplina estabelecida na legislação aduaneira.
+>
+> Art. 85. Fica suspenso o pagamento do IBS e da CBS incidentes na importação enquanto os bens materiais estiverem submetidos a regime aduaneiro especial de depósito, observada a disciplina estabelecida na legislação aduaneira.
+>
+> Parágrafo único. O regulamento discriminará as espécies de regimes aduaneiros especiais de depósito.
+>
+> Art. 86. O disposto no caput do art. 85 desta Lei Complementar não se aplica aos bens admitidos no regime aduaneiro especial de depósito alfandegado certificado.
+>
+> Parágrafo único. Consideram-se exportados os bens admitidos no regime aduaneiro especial de depósito alfandegado certificado, nos termos do regulamento.
+>
+> Art. 87. Fica suspenso o pagamento do IBS e da CBS incidentes na importação e na aquisição no mercado interno de bens materiais submetidos a regime aduaneiro especial de lojas franca, observada a disciplina estabelecida na legislação aduaneira.
+>
+> Parágrafo único. Aplica-se o regime previsto no caput ao fornecimento de bens materiais destinados ao uso ou consumo de bordo, em aeronaves exclusivamente em tráfego internacional com destino ao exterior e entregues em zona primária alfandegada ou área de porto organizado alfandegado.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)]] — o regime no RA (modalidades, beneficiários).
+> - [[P2 - Legislação Aduaneira#Depósito alfandegado certificado (RA, arts. 493 a 498)]] — o DAC no RA; lá já está a saída da suspensão pelo art. 86.
+> - [[P2 - Legislação Aduaneira#Loja franca: conceito, habilitação e tributação (RA, arts. 476 a 479)]] — habilitação e tributação da loja franca.
+> - [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]] — fato gerador (art. 65), momento (art. 67) e pagamento até a entrega (art. 76), que o trânsito só desloca.
+
+## Permanência temporária e utilização econômica (arts. 88 e 89)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra** (art. 88): suspensão na importação enquanto o bem estiver em **permanência temporária no País** ou em **saída temporária do País**; o regulamento discrimina as espécies (p. 9). O bem nacional que volta no prazo e no estado em que saiu **não é fato gerador** na importação (art. 66, VII, citado na p. 10).
+- **Utilização econômica** (art. 89): a suspensão é <mark>parcial</mark>: paga-se IBS e CBS **proporcionais ao tempo de permanência**, a <mark>0,033% por dia</mark> do prazo de concessão sobre o IBS e a CBS originalmente devidos (§ 1º). Pagamento depois da data do art. 67, II → **Selic** a partir dela, mais acréscimos (§ 2º) (p. 9–10).
+- **Suspensão total mesmo com utilização econômica** (§ 3º): (I) até **31/12/2040**, bens de **petróleo e gás** temporários e de **GNL** (transporte, movimentação, transferência, armazenamento, regaseificação), da relação do regulamento; (II) até a data do **art. 92-A do ADCT** (2073, p. 11), bens de empresas do **DL 288/1967** enquanto permanecerem na **ZFM** (p. 10–11).
+- ⚠️ **Aeronave em arrendamento mercantil** (§ 4º, LC 227): importação temporária de aeronaves, **seus componentes e motores**, por contribuinte do **regime regular** → <mark>dispensado o pagamento</mark> na importação; IBS e CBS incidem nas **contraprestações** do arrendamento, pelo regime específico de serviços financeiros (p. 3, 10–11).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 88 e 89 (§ 4º na redação da LC 227/2026) (Planalto, baixado em 05/12/2026)
+> Art. 88. Fica suspenso o pagamento do IBS e da CBS incidentes na importação enquanto os bens materiais estiverem submetidos a regime aduaneiro especial de permanência temporária no País ou de saída temporária do País, observada a disciplina estabelecida na legislação aduaneira.
+>
+> Parágrafo único. O regulamento discriminará as espécies de regimes aduaneiros especiais de permanência temporária.
+>
+> Art. 89. No caso de bens admitidos temporariamente no País para utilização econômica, a suspensão do pagamento do IBS e da CBS será parcial, devendo ser pagos o IBS e a CBS proporcionalmente ao tempo de permanência dos bens no País.
+>
+> § 1º A proporcionalidade a que se refere o caput deste artigo será obtida pela aplicação do percentual de 0,033% (trinta e três milésimos por cento), relativamente a cada dia compreendido no prazo de concessão do regime, sobre o montante do IBS e da CBS originalmente devidos.
+>
+> § 2º Na hipótese de pagamento após a data em que seriam devidos, conforme disposto no inciso II do caput do art. 67 desta Lei Complementar, o IBS e a CBS serão corrigidos pela taxa Selic, calculados a partir da referida data, sem prejuízo dos demais acréscimos previstos na legislação.
+>
+> § 3º O disposto no caput deste artigo não se aplica:
+>
+> I - até 31 de dezembro de 2040:
+>
+> a) aos bens destinados às atividades de exploração, de desenvolvimento e de produção de petróleo e de gás natural, cuja permanência no País seja de natureza temporária, constantes de relação especificada no regulamento; e
+>
+> b) aos bens destinados às atividades de transporte, de movimentação, de transferência, de armazenamento ou de regaseificação de gás natural liquefeito, constantes de relação especificada no regulamento; e
+>
+> II - até a data estabelecida pelo art. 92-A do Ato das Disposições Constitucionais Transitórias, aos bens importados temporariamente e para utilização econômica por empresas que se enquadrem nas disposições do Decreto-Lei nº 288, de 28 de fevereiro de 1967, durante o período de sua permanência na Zona Franca de Manaus, os quais serão submetidos ao regime de admissão temporária com suspensão total do pagamento dos tributos.
+>
+> § 4º Na hipótese de a importação temporária de aeronaves, seus componentes e motores, ser realizada por contribuinte do regime regular do IBS e da CBS mediante contrato de arrendamento mercantil:
+>
+> I - será dispensado o pagamento do IBS e da CBS; e
+>
+> II - haverá a incidência do IBS e da CBS no pagamento das contraprestações pelo arrendamento mercantil de acordo com o disposto no regime específico de serviços financeiros para importações.
+
+> [!tip]- Lupa: o cálculo dos 0,033% ao dia
+> **A ideia em uma frase:** quem usa o bem estrangeiro para ganhar dinheiro aqui paga um "aluguel tributário" proporcional ao prazo concedido; o resto fica suspenso e cai se o bem voltar.
+> **Passo a passo (exemplo do PDF, p. 11):** IBS + CBS de uma importação definitiva = R$ 500.000; prazo concedido = 300 dias → 0,033% × 300 = 9,9% → paga **R$ 49.500**. Devolvida a máquina no prazo, os **R$ 450.500** suspensos não são cobrados. Se a empresa ficar com a máquina, faz o despacho para consumo e paga o **saldo**, descontando os R$ 49.500.
+> **O erro clássico:** contar os dias de **uso efetivo** (a lei fala em "cada dia compreendido no **prazo de concessão** do regime") ou aplicar o percentual sobre o **valor aduaneiro** (incide sobre o **montante do IBS e da CBS** originalmente devidos). Outro: achar que petróleo/GNL e ZFM pagam proporcional; o § 3º afasta o caput, e a suspensão é total.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Admissão temporária para utilização econômica (RA, arts. 373 a 378)]] — o regime no RA; lá os 0,033% estão só "segundo o PDF", aqui com o literal.
+> - [[P2 - Legislação Aduaneira#Admissão temporária: conceito, requisitos, prazo e garantia (RA, arts. 353 a 366)]] — prazo e garantia do regime.
+> - [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]] — art. 67, II: o momento do fato gerador na liberação em admissão temporária para utilização econômica, de onde corre a Selic do § 2º.
+
+## Aperfeiçoamento: drawback, Recof e exportação temporária (arts. 90 a 92)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra** (art. 90): suspensão na importação enquanto o bem estiver em regime de **aperfeiçoamento**; pode alcançar bens **importados e adquiridos no mercado interno** (§ 2º). O regulamento discrimina as espécies (§ 1º) e as condições do **drawback suspensão**, para bens e serviços (§ 3º) (p. 12).
+- **Drawback suspensão — quando paga** (§ 4º): (I) o bem **deixar de ser empregado** no processo produtivo dos bens exportados (ex.: botões que sobraram na prateleira); (II) for empregado **em desacordo** com o ato concessório, destinado ao **mercado interno** no estado em que veio ou incorporado ao produto final (ex.: 200 das 1.000 camisas vendidas no Recife) (p. 13–14).
+- ⚠️ **§ 5º:** destinação ao mercado interno <mark>mais de 30 dias depois do prazo para exportar</mark> → tributos com **multa e juros de mora** (art. 29, § 2º) (p. 12, 14).
+- ⚠️ **Art. 91:** <mark>isenção e restituição do drawback não se aplicam</mark> ao IBS e à CBS; só a **suspensão** (p. 12, 14).
+- **Recof** (§ 6º): é **regime de aperfeiçoamento** para o IBS e a CBS; diferente do drawback, pode vender parte da produção no País, recolhendo o suspenso dos componentes usados nessas unidades (p. 12, 14).
+- **Quatro modalidades** (p. 13–14): no Brasil, drawback suspensão, Recof e **admissão temporária para aperfeiçoamento ativo** (bem estrangeiro consertado aqui e devolvido, sem recolher); no exterior, a **exportação temporária para aperfeiçoamento passivo** (art. 92).
+- **Aperfeiçoamento passivo — base no retorno** (art. 92): (I) **transformação, elaboração, beneficiamento ou montagem** → a <mark>diferença</mark> entre o IBS/CBS sobre o produto resultante e o IBS/CBS que incidiriam, na mesma data, sobre o bem que saiu, se importado do mesmo país; (II) **conserto, reparo ou restauração** → o <mark>valor dos bens e serviços empregados</mark> (p. 13–15).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 90 a 92 (Planalto, baixado em 05/12/2026)
+> Art. 90. Fica suspenso o pagamento do IBS e da CBS incidentes na importação enquanto os bens materiais estiverem submetidos a regime aduaneiro especial de aperfeiçoamento, observada a disciplina estabelecida na legislação aduaneira.
+>
+> § 1º O regulamento discriminará as espécies de regimes aduaneiros especiais de aperfeiçoamento.
+>
+> § 2º A suspensão de que trata o caput deste artigo poderá alcançar bens materiais importados e aqueles adquiridos no mercado interno.
+>
+> § 3º O regulamento estabelecerá os requisitos e as condições para a admissão de bens materiais e serviços no regime aduaneiro especial de drawback, na modalidade de suspensão.
+>
+> § 4º Ficam sujeitos ao pagamento do IBS e da CBS os bens materiais submetidos ao regime aduaneiro especial de drawback, na modalidade de suspensão, que, no todo ou em parte:
+>
+> I - deixarem de ser empregados ou consumidos no processo produtivo de bens finais exportados, conforme estabelecido no ato concessório; ou
+>
+> II - sejam empregados em desacordo com o ato concessório, caso destinados para o mercado interno, no estado em que foram importados ou adquiridos ou, ainda, incorporados aos referidos bens finais.
+>
+> § 5º Na hipótese prevista no § 4º, caso a destinação para o mercado interno seja realizada após 30 (trinta) dias do prazo fixado para exportação os valores dos tributos devidos serão acrescidos de multa e juros de mora nos termos do § 2º do art. 29 desta Lei Complementarão.
+>
+> § 6º Para fins do disposto nesta Seção, o Regime Aduaneiro Especial de Entreposto Industrial sob Controle Informatizado (Recof) é considerado regime aduaneiro especial de aperfeiçoamento.
+>
+> Art. 91. Não se aplicam ao IBS e à CBS as modalidades de isenção e de restituição do regime aduaneiro especial de drawback.
+>
+> Art. 92. No caso de os bens nacionais ou nacionalizados saírem, temporariamente, do País para operação de transformação, elaboração, beneficiamento ou montagem ou, ainda, para processo de conserto, reparo ou restauração, o IBS e a CBS devidos no retorno dos bens ao País serão calculados:
+>
+> I - sobre a diferença entre o valor do IBS e da CBS incidentes sobre o produto da operação de transformação, elaboração, beneficiamento ou montagem e o valor do IBS e da CBS que incidiriam, na mesma data, sobre os bens objeto da saída, se estes estivessem sendo importados do mesmo país em que se deu a operação de exportação temporária; ou
+>
+> II - sobre o valor dos bens e serviços empregados no processo de conserto, reparo ou restauração.
+>
+> Parágrafo único. O regulamento poderá estabelecer outras operações de industrialização a que se aplicará o disposto no caput deste artigo.
+
+> [!tip]- Lupa: as duas bases do aperfeiçoamento passivo
+> **A ideia em uma frase:** no retorno, só se tributa o que o exterior **acrescentou** ao bem brasileiro, nunca o bem inteiro.
+> **Passo a passo (exemplos do PDF, p. 14–15):** (I) transformador de R$ 500 mil beneficiado na Alemanha volta valendo R$ 650 mil; IBS/CBS sobre o beneficiado = R$ 130 mil; sobre o original, se importado naquela data = R$ 100 mil → paga **R$ 30 mil** (diferença de **tributos**, não de valores). (II) ressonância magnética consertada no exterior com R$ 20 mil de peças e serviços → IBS e CBS sobre **R$ 20 mil**.
+> **O erro clássico:** trocar as bases entre si (diferença para o conserto, valor do serviço para a transformação) ou calcular a diferença sobre os **valores aduaneiros** (R$ 150 mil) em vez de sobre os **tributos**.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] — as três modalidades no II e no IPI; no IBS/CBS sobra só a suspensão.
+> - [[P2 - Legislação Aduaneira#Drawback: prazo, fungibilidade, extinção e ICMS (RA, arts. 388 a 390 e 402-A)]] — prazo e extinção do drawback no RA.
+> - [[P2 - Legislação Aduaneira#RECOF (RA, arts. 420 a 426)]] — o Recof no RA.
+> - [[P2 - Legislação Aduaneira#Admissão temporária para aperfeiçoamento ativo e Carnê ATA (RA, arts. 380 a 382)]] — a modalidade ativa no RA.
+> - [[P2 - Legislação Aduaneira#Exportação temporária para aperfeiçoamento passivo (RA, arts. 449 a 457)]] — a mesma lógica da diferença no II.
+> - [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] — onde o art. 91 apareceu primeiro.
+
+## Repetro (art. 93)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Suspensão do IBS e da CBS em **seis modalidades**, tanto na importação quanto, em várias, na **aquisição no mercado interno**; só para fatos geradores <mark>até 31/12/2040</mark> (§ 8º) (p. 15–18).
+- ⚠️ **Repetro-Permanente:** vedado para embarcações de **cabotagem**, **navegação interior de percurso nacional**, **apoio portuário** e **apoio marítimo** (§ 1º). Vira **alíquota zero em 5 anos** do registro da DI (§ 2º); sem a destinação em **3 anos** do registro → paga com **multa e juros de mora** desde o fato gerador (§ 3º) (p. 16–17).
+- **Fabricante intermediário** (§ 4º): também tem suspensão ao comprar bens para fazer o produto intermediário do Repetro-Industrialização (p. 16–17).
+- **Conversão:** Industrialização e fabricante intermediário → alíquota zero com o **fornecimento do produto final** (§ 5º); Nacional → com a **destinação** do produto final (§ 6º); Nacional sem destinação em **3 anos da aquisição** → paga com **multa de mora e Selic** (§ 7º) (p. 16–18).
+
+**Quadro das modalidades (PDF, p. 19–20)**
+
+| Modalidade | Operação | Tratamento |
+| --- | --- | --- |
+| Repetro-Temporário (I) | importação de bens de exploração, desenvolvimento e produção, com permanência temporária | suspensão |
+| GNL-Temporário (II) | importação de bens de transporte, movimentação, transferência, armazenamento ou regaseificação de GNL, temporários | suspensão |
+| Repetro-Permanente (III) | importação de bens com permanência definitiva destinados às atividades do inciso I | suspensão → alíquota zero em 5 anos; vedado para embarcações de cabotagem, navegação interior, apoio portuário e marítimo; sem destinação em 3 anos, multa e juros |
+| Repetro-Industrialização (IV) | importação ou compra interna de insumos usados integralmente no produto final; também o fabricante intermediário (§ 4º) | suspensão → alíquota zero com o fornecimento do produto final |
+| Repetro-Nacional (V) | aquisição interna do produto final | suspensão → alíquota zero com a destinação; sem destinação em 3 anos, multa de mora e Selic |
+| Repetro-Entreposto (VI) | importação ou compra interna para construção ou conversão de bens no País, contratada por empresa no exterior | suspensão |
+
+> [!quote]- Texto literal: LC 214/2025, art. 93 (Planalto, baixado em 05/12/2026)
+> Art. 93. Observada a disciplina estabelecida na legislação aduaneira, fica suspenso o pagamento do IBS e da CBS nas seguintes operações:
+>
+> I - importação de bens destinados às atividades de exploração, de desenvolvimento e de produção de petróleo, de gás natural e de outros hidrocarbonetos fluidos previstas na legislação específica, cuja permanência no País seja de natureza temporária, constantes de relação especificada no regulamento (Repetro-Temporário);
+>
+> II - importação de bens destinados às atividades de transporte, movimentação, transferência, armazenamento ou regaseificação de gás natural liquefeito constantes de relação especificada no regulamento (GNL-Temporário);
+>
+> III - importação de bens constantes de relação especificada no regulamento cuja permanência no País seja definitiva e que sejam destinados às atividades a que se refere o inciso I deste caput (Repetro-Permanente);
+>
+> IV - importação ou aquisição no mercado interno de matérias-primas, produtos intermediários e materiais de embalagem para ser utilizados integralmente no processo produtivo de produto final a ser fornecido a empresa que o destine às atividades a que se refere o inciso I deste caput (Repetro-Industrialização);
+>
+> V - aquisição de produto final a que se refere o inciso IV deste caput (Repetro-Nacional); e
+>
+> VI - importação ou aquisição no mercado interno de bens constantes de relação especificada no regulamento, para conversão ou construção de outros bens no País, contratada por empresa sediada no exterior, cujo produto final deverá ser destinado às atividades a que se refere o inciso I deste caput (Repetro-Entreposto).
+>
+> § 1º Fica vedada a suspensão prevista no inciso III do caput deste artigo para importação de embarcações destinadas à navegação de cabotagem e à navegação interior de percurso nacional, bem como à navegação de apoio portuário e à navegação de apoio marítimo, nos termos da legislação específica.
+>
+> § 2º A suspensão do pagamento do IBS e da CBS prevista no inciso III do caput deste artigo converte-se em alíquota zero após decorridos 5 (cinco) anos contados da data de registro da declaração de importação.
+>
+> § 3º O beneficiário que realizar importação com suspensão do pagamento nos termos do inciso III do caput deste artigo e não destinar os bens na forma nele prevista no prazo de 3 (três) anos, contado da data de registro da declaração de importação, fica obrigado a recolher o IBS e a CBS não pagos em decorrência da suspensão usufruída, acrescidos de multa e juros de mora nos termos do § 2º art. 29 desta Lei Complementar, calculados a partir da data de ocorrência dos respectivos fatos geradores.
+>
+> § 4º Fica também suspenso o pagamento do IBS e da CBS na importação ou na aquisição de bens no mercado interno por empresa denominada fabricante intermediário para a industrialização de produto intermediário a ser fornecido a empresa que o utilize no processo produtivo de que trata o inciso IV do caput deste artigo.
+>
+> § 5º Efetivado o fornecimento do produto final, as suspensões de que tratam o inciso IV do caput e o § 4º deste artigo convertem-se em alíquota zero.
+>
+> § 6º Efetivada a destinação do produto final, a suspensão de que trata o inciso V do caput deste artigo converte-se em alíquota zero.
+>
+> § 7º O beneficiário que realizar a aquisição no mercado interno com suspensão do pagamento nos termos do inciso V do caput e não destinar o bem às atividades de que trata o inciso I do caput deste artigo no prazo de 3 (três) anos, contado da data de aquisição, fica obrigado a recolher o IBS e a CBS não pagos em decorrência da suspensão usufruída, acrescidos de multa de mora e corrigidos pela taxa Selic, calculados a partir da data de ocorrência dos respectivos fatos geradores.
+>
+> § 8º As suspensões do IBS e da CBS previstas no caput deste artigo somente serão aplicadas aos fatos geradores ocorridos até 31 de dezembro de 2040.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#REPETRO (RA, arts. 458 a 461-A)]] — o regime no RA, com o REPETRO-SPED; lá a conversão em alíquota zero estava só pelo PDF.
+> - [[P2 - Reforma Tributária#Permanência temporária e utilização econômica (arts. 88 e 89)]] — o mesmo petróleo/GNL com suspensão total até 2040 no art. 89, § 3º, I.
+
+## Bagagem e remessas internacionais (arts. 94 a 97)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Isenção na importação** (art. 94): (I) **bagagem** de viajantes e tripulantes, **acompanhada ou desacompanhada**; (II) **remessa internacional** só se, ao mesmo tempo, <mark>isenta do II</mark>, <mark>remetente e destinatário pessoas físicas</mark> e <mark>sem plataforma digital</mark> (p. 20–21). Bens incompatíveis com a viagem (ex.: dez malas de perfumes iguais) saem do conceito de bagagem (p. 21).
+- **Regime de tributação simplificada** (art. 95): o **fornecedor estrangeiro**, ainda que no exterior, é **responsável solidário** e obrigado a se inscrever no **regime regular** (p. 20–21).
+- **Plataforma digital** (art. 96): ainda que no exterior, **responsável pelo pagamento** nas remessas feitas por seu intermédio; a loja que vende ao Brasil só por plataforma inscrita fica dispensada de inscrição própria (p. 20–21).
+- ⚠️ **Destinatário** (art. 97): <mark>solidário</mark>, ainda que **não seja o importador**, se o fornecedor estrangeiro **não estiver inscrito** ou se o tributo **não for pago** pelo fornecedor (mesmo inscrito) ou pela plataforma (p. 20–21).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 94 a 97 (Planalto, baixado em 05/12/2026)
+> Art. 94. São isentas do pagamento do IBS e da CBS na importação de bens materiais:
+>
+> I - bagagens de viajantes e de tripulantes, acompanhadas ou desacompanhadas; e
+>
+> II - remessas internacionais, desde que:
+>
+> a) sejam isentas do Imposto sobre a Importação;
+>
+> b) o remetente e o destinatário sejam pessoas físicas; e
+>
+> c) não tenha ocorrido a intermediação de plataforma digital.
+>
+> Art. 95. Na remessa internacional em que seja aplicado o regime de tributação simplificada, nos termos da legislação aduaneira, é responsável solidário do IBS e da CBS e obrigado a se inscrever no regime regular do IBS e da CBS o fornecedor dos bens materiais de procedência estrangeira, ainda que residente ou domiciliado no exterior, observado o disposto no § 2º do art. 21, no § 3º do art. 22 e no art. 23 desta Lei Complementar.
+>
+> Art. 96. A plataforma digital, ainda que domiciliada no exterior, é responsável pelo pagamento do IBS e da CBS relativos aos bens materiais objeto de remessa internacional cuja operação ou importação tenha sido realizada por seu intermédio, observado o disposto nos arts. 22 e 23 desta Lei Complementar.
+>
+> Art. 97. Nas hipóteses dos arts. 95 e 96 desta Lei Complementar, o destinatário de remessa internacional, ainda que não seja o importador, é solidariamente responsável pelo pagamento do IBS e da CBS relativos aos bens materiais objeto de remessa internacional caso:
+>
+> I - o fornecedor residente ou domiciliado no exterior não esteja inscrito; ou
+>
+> II - os tributos não tenham sido pagos pelo fornecedor residente ou domiciliado no exterior, ainda que inscrito, ou por plataforma digital.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)]] — a inscrição do fornecedor e da plataforma do exterior, que os arts. 95 e 96 mandam observar.
+> - [[P2 - Reforma Tributária#Responsabilidade solidária (arts. 24 e 25)]] — a regra geral de solidariedade.
+> - [[P2 - Legislação Aduaneira#II: regimes de tributação simplificada, especial e unificada]] — o RTS do II e a isenção de remessa entre pessoas físicas.
+
+## Combustível de aeronave e disposições finais (arts. 98, 98-A e 98-B)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Combustível e lubrificante** (art. 98): o abastecimento de aeronave **em tráfego internacional e com destino ao exterior** <mark>considera-se exportação</mark> (imune), só se feito **exclusivamente** em zona primária alfandegada ou área de porto organizado alfandegado (parágrafo único). Os dois critérios são cumulativos (p. 22–23).
+- **Art. 98-A (LC 227):** o regulamento pode aplicar os regimes de **trânsito, depósito, permanência temporária e aperfeiçoamento** (arts. 84, 85, 88 e 90) a bens **com destino ao exterior**, inclusive na **saída temporária** (p. 4, 23–24).
+- ⚠️ **Art. 98-B (LC 227):** a suspensão de qualquer regime aduaneiro especial <mark>converte-se em alíquota zero</mark> se o bem for **destruído sob controle aduaneiro** e **às expensas do interessado**, para extinguir o regime. As duas condições são cumulativas (p. 4, 24).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 98, 98-A e 98-B (os dois últimos incluídos pela LC 227/2026) (Planalto, baixado em 05/12/2026)
+> Art. 98. Considera-se exportação o fornecimento de combustível ou lubrificante para abastecimento de aeronaves em tráfego internacional e com destino ao exterior.
+>
+> Parágrafo único. O disposto neste artigo somente se aplica no abastecimento de combustível ou lubrificante realizados exclusivamente em zona primária alfandegada ou área de porto organizado alfandegado.
+>
+> Art. 98-A. O regulamento poderá prever hipóteses em que os regimes aduaneiros especiais de que tratam os arts. 84, 85, 88 e 90 desta Lei Complementar serão aplicados a bens materiais com destino ao exterior, inclusive em caso de saída temporária do País.
+>
+> Art. 98-B. A suspensão do pagamento do IBS e da CBS decorrente da aplicação de regime aduaneiro especial converte-se em alíquota zero na hipótese em que o bem material for destruído, sob controle aduaneiro e às expensas do interessado, como providência para extinção da aplicação do regime.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] — a imunidade das exportações, que o art. 98 estende ao abastecimento de aeronaves.
+> - [[P2 - Legislação Aduaneira#Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)]] — a destruição como forma de extinguir a admissão temporária no RA.
+
+## ZPE (arts. 99 a 104)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O IBS e a CBS na ZPE (bens de capital com alíquota zero em **2 anos**, insumos com alíquota zero na **exportação**, venda no mercado interno, energia renovável como matéria-prima e frete com alíquota zero) já estão em [[P2 - Legislação Aduaneira#IBS e CBS na ZPE (LC 214/2025, arts. 99 a 104)]], com o texto literal do Planalto e a lupa isenção × alíquota zero. Não se repete aqui (PDF, p. 25–28).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#IBS e CBS na ZPE (LC 214/2025, arts. 99 a 104)]] — o conteúdo deste heading.
+> - [[P2 - Legislação Aduaneira#ZPE: suspensões, venda no mercado interno e perdimento (Lei 11.508/2007, arts. 6º-A a 6º-F, 18-B e 23)]] — o mesmo regime no II e no AFRMM (isenção em 5 anos).
+
+## Reporto (art. 105)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Suspensão** do IBS e da CBS na importação e na compra interna de **máquinas, equipamentos, peças de reposição e outros bens**, feitas **diretamente** pelo beneficiário, para o **ativo imobilizado**, com uso **exclusivo** em: (I) carga, descarga, armazenagem e movimentação, inclusive em recinto alfandegado de zona secundária; (II) sistemas suplementares de apoio operacional; (III) proteção ambiental; (IV) segurança e monitoramento de fluxo; (V) dragagens; (VI) treinamento e formação de trabalhadores (p. 28–29).
+- **Ferrovias** (§ 1º): também bens de transporte de mercadorias em ferrovias (NCM 86.01, 86.02 e 86.06) e trilhos e elementos de vias férreas (NCM 73.02) (p. 29).
+- **Conversão:** <mark>alíquota zero após 5 anos</mark> do fato gerador (§ 2º). **Transferência** em 5 anos → **autorização prévia do Comitê Gestor do IBS e da RFB** e **recolhimento** do suspenso com multa e juros (§ 3º); para **outro beneficiário do Reporto**, segue com suspensão se o adquirente assumir a responsabilidade desde o fato gerador (§ 4º) (p. 29–30).
+- ⚠️ **Peças de reposição** ≥ <mark>20% do valor</mark> da máquina ou equipamento (§ 6º); operações **até 31/12/2028** (§ 7º); <mark>Simples Nacional não pode aderir</mark> (§ 8º) (p. 29–30).
+
+> [!quote]- Texto literal: LC 214/2025, art. 105 (Planalto, baixado em 05/12/2026)
+> Art. 105. Observada a disciplina estabelecida na legislação específica, serão efetuadas com suspensão do pagamento do IBS e da CBS as importações e as aquisições no mercado interno de máquinas, equipamentos, peças de reposição e outros bens realizadas diretamente pelos beneficiários do Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária (Reporto) e destinadas ao seu ativo imobilizado para utilização exclusiva na execução de serviços de:
+>
+> I - carga, descarga, armazenagem e movimentação de mercadorias e produtos, inclusive quando realizadas em recinto alfandegado de zona secundária;
+>
+> II - sistemas suplementares de apoio operacional;
+>
+> III - proteção ambiental;
+>
+> IV - sistemas de segurança e de monitoramento de fluxo de pessoas, mercadorias, produtos, veículos e embarcações;
+>
+> V - dragagens; e
+>
+> VI - treinamento e formação de trabalhadores, inclusive na implantação de Centros de Treinamento Profissional.
+>
+> § 1º O disposto no caput deste artigo aplica-se também aos bens utilizados na execução de serviços de transporte de mercadorias em ferrovias, classificados nas posições 86.01, 86.02 e 86.06 da Nomenclatura Comum do Mercosul baseada no Sistema Harmonizado (NCM/SH), e aos trilhos e demais elementos de vias férreas, classificados na posição 73.02 da NCM/SH.
+>
+> § 2º A suspensão do pagamento do IBS e da CBS prevista no caput deste artigo converte-se em alíquota zero após decorridos 5 (cinco) anos contados da data de ocorrência dos respectivos fatos geradores.
+>
+> § 3º A transferência, a qualquer título, de propriedade dos bens importados ou adquiridos no mercado interno ao amparo do Reporto, no prazo de 5 (cinco) anos, contado da data da ocorrência dos respectivos fatos geradores, deverá ser precedida de autorização do Comitê Gestor do IBS e da RFB e do recolhimento do IBS e da CBS com pagamento suspenso, acrescidos de multa e juros de mora nos termos do § 2º do art. 29 desta Lei Complementar.
+>
+> § 4º A transferência a que se refere o § 3º deste artigo, previamente autorizada pelo Comitê Gestor do IBS e pela RFB, para outro beneficiário do Reporto será efetivada com suspensão do pagamento do IBS e da CBS desde que o adquirente assuma a responsabilidade, desde o momento de ocorrência dos respectivos fatos geradores, pelo IBS e pela CBS com pagamento suspenso.
+>
+> § 5º Os bens beneficiados pela suspensão referida no caput e no § 1º deste artigo serão relacionados no regulamento.
+>
+> § 6º As peças de reposição referidas no caput deverão ter seu valor igual ou superior a 20% (vinte por cento) do valor da máquina ou equipamento ao qual se destinam, de acordo com a respectiva declaração de importação ou nota fiscal.
+>
+> § 7º Os beneficiários do Reporto poderão efetuar importações e aquisições no mercado interno amparadas pelo regime até 31 de dezembro de 2028.
+>
+> § 8º As pessoas jurídicas optantes pelo Simples Nacional não poderão aderir ao Reporto.
+
+## Reidi e Rehidro (art. 106)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Suspensão** na importação e na compra interna de máquinas, aparelhos, instrumentos e equipamentos **novos** e de **materiais de construção**, feitas diretamente pelo beneficiário, para **obras de infraestrutura** destinadas ao ativo imobilizado (caput); também **importação e compra interna de serviços** e **locação** de máquinas para essas obras (§ 1º) (p. 30). Beneficiária é a PJ com projeto aprovado em **transportes, portos, energia, saneamento básico e irrigação** (Lei 11.488/2007, segundo o PDF, p. 31).
+- **Conversão:** alíquota zero <mark>após a utilização ou incorporação na obra</mark> (§ 2º). Sem utilização → recolhe com multa e juros, como **contribuinte** (importação de bens) ou **responsável** (serviços, locações, compras internas) (§ 3º) (p. 30–31).
+- **Concessionárias** (§ 4º): alcança receitas reconhecidas como ativo de contrato, intangível ou financeiro, inclusive projetos já habilitados (p. 31).
+- ⚠️ Prazo de <mark>5 anos da habilitação</mark> do titular do projeto (§ 5º); **Simples vedado** (§ 6º); **LC 227:** benefícios estendidos ao **Rehidro** (hidrogênio de baixa emissão de carbono, Lei 14.948/2024) (§ 7º) (p. 4, 31–32).
+
+> [!quote]- Texto literal: LC 214/2025, art. 106 (§ 7º incluído pela LC 227/2026) (Planalto, baixado em 05/12/2026)
+> Art. 106. Observada a disciplina estabelecida na legislação específica, serão efetuadas com suspensão do pagamento do IBS e da CBS as importações e as aquisições no mercado interno de máquinas, aparelhos, instrumentos e equipamentos, novos, e de materiais de construção, realizadas diretamente pelos beneficiários do Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (Reidi) para utilização ou incorporação em obras de infraestrutura destinadas ao ativo imobilizado.
+>
+> § 1º A suspensão do pagamento do IBS e da CBS prevista no caput deste artigo aplica-se também:
+>
+> I - à importação de serviços destinados a obras de infraestrutura para incorporação ao ativo imobilizado;
+>
+> II - à aquisição no mercado interno de serviços destinados a obras de infraestrutura para incorporação ao ativo imobilizado; e
+>
+> III - à locação de máquinas, aparelhos, instrumentos e equipamentos destinados a obras de infraestrutura para incorporação ao ativo imobilizado.
+>
+> § 2º A suspensão do pagamento do IBS e da CBS prevista no caput e no § 1º deste artigo converte-se em alíquota zero após a utilização ou incorporação do bem, material de construção ou serviço na obra de infraestrutura.
+>
+> § 3º O beneficiário do Reidi que não utilizar ou incorporar o bem, material de construção ou serviço na obra de infraestrutura fica obrigado a recolher o IBS e a CBS que se encontrem com o pagamento suspenso, acrescidos de multa e juros de mora nos termos do § 2º do art. 29 desta Lei Complementar, calculados a partir da data de ocorrência dos respectivos fatos geradores, na condição de:
+>
+> I - contribuinte, em relação às operações de importação de bens materiais; ou
+>
+> II - responsável, em relação aos serviços, às locações ou às aquisições de bens materiais no mercado interno.
+>
+> § 4º Os benefícios previstos neste artigo aplicam-se também na hipótese de, em conformidade com as normas contábeis aplicáveis, as receitas das pessoas jurídicas titulares de contratos de concessão de serviços públicos reconhecidas durante a execução das obras de infraestrutura elegíveis ao Reidi terem como contrapartida ativo de contrato, ativo intangível representativo de direito de exploração ou ativo financeiro representativo de direito contratual incondicional de receber caixa ou outro ativo financeiro, estendendo-se, inclusive, aos projetos em andamento já habilitados perante a RFB.
+>
+> § 5º Os benefícios previstos neste artigo poderão ser usufruídos nas importações e aquisições no mercado interno realizadas no período de 5 (cinco) anos, contado da data da habilitação no Reidi da pessoa jurídica titular do projeto de infraestrutura.
+>
+> § 6º As pessoas jurídicas optantes pelo Simples Nacional não poderão aderir ao Reidi.
+>
+> § 7º Os benefícios fiscais do regime especial de que trata este artigo aplicam-se também aos beneficiários do Regime Especial de Incentivos para a Produção de Hidrogênio de Baixa Emissão de Carbono (Rehidro), instituído pela Lei nº 14.948, de 2 de agosto de 2024, observada a disciplina estabelecida na legislação específica.
+
+## Renaval (art. 107)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quem:** só contribuintes do **regime regular** que exercem **precipuamente** construção, conservação, modernização e reparo de embarcações, **previamente habilitados** (§ 1º) (p. 32–33).
+- **Suspensão em três operações:** (I) fornecimento de **embarcações** registradas ou pré-registradas no **REB** para o ativo imobilizado de adquirente do regime regular; (II) **máquinas, equipamentos e veículos** para o ativo imobilizado; (III) **insumos** (matérias-primas, produtos intermediários, partes, peças e componentes) para embarcações do REB (p. 32).
+- ⚠️ **Conversão em alíquota zero** (§ 2º): (I) <mark>12 meses</mark> no ativo imobilizado (embarcação); (II) <mark>5 anos</mark> no ativo imobilizado (máquinas); (III) com a **incorporação ou consumo** (insumos) (p. 32–33).
+- Descumprimento ou **transferência antes da conversão** → recolhe com acréscimos, como contribuinte (importação) ou responsável (mercado interno) (§§ 3º e 4º). Concessionárias: ativo de contrato, intangível ou financeiro contam como imobilizado (§ 5º) (p. 32–33).
+
+> [!quote]- Texto literal: LC 214/2025, art. 107 (Planalto, baixado em 05/12/2026)
+> Art. 107. O Regime Tributário para Incentivo à Atividade Econômica Naval - Renaval permite aos beneficiários previamente habilitados suspensão do pagamento de IBS e CBS:
+>
+> I - nos fornecimentos de embarcações registradas ou pré-registradas no Registro Especial Brasileiro - REB instituído pelo art. 11 da Lei nº 9.432, de 8 de janeiro de 1997, para incorporação ao ativo imobilizado de adquirente sujeito ao regime regular do IBS e da CBS;
+>
+> II - nas importações e nas aquisições no mercado interno de máquinas, equipamentos e veículos destinados a utilização nas atividades de que trata o inciso III efetuadas para incorporação a seu ativo imobilizado; e
+>
+> III - nas importações e nas aquisições no mercado interno de matérias-primas, produtos intermediários, partes, peças e componentes para utilização na construção, conservação, modernização e reparo de embarcações pré-registradas ou registradas no REB.
+>
+> § 1º Somente contribuintes sujeitos ao regime regular do IBS e da CBS que exercem precipuamente as atividades de construção, conservação, modernização e reparo de embarcações poderão ser habilitados como beneficiários do Renaval, nos termos do regulamento.
+>
+> § 2º A suspensão do pagamento do IBS e da CBS prevista no caput deste artigo converte-se em alíquota zero após:
+>
+> I - 12 (doze) meses de permanência do bem no ativo imobilizado do adquirente, no caso do inciso I do caput;
+>
+> II - 5 (cinco) anos de permanência do bem no ativo imobilizado do adquirente, no caso do inciso II do caput; e
+>
+> III - a incorporação ou consumo nas atividades de que trata o inciso III do caput.
+>
+> § 3º O beneficiário do Renaval que não cumprir a condição estabelecida nos incisos I a III do caput fica obrigado a recolher o IBS e a CBS suspensos, com os acréscimos de que trata o § 2º do art. 29 desta Lei Complementar, calculados a partir da data de ocorrência dos respectivos fatos geradores, na condição de:
+>
+> I - contribuinte, em relação às operações de importação de bens materiais; ou
+>
+> II - responsável, em relação às operações no mercado interno.
+>
+> § 4º Aplica-se o disposto no § 3º ao beneficiário que transferir, a qualquer título, a propriedade dos bens importados ou adquiridos no mercado interno sob amparo do Renaval antes da conversão em alíquota zero.
+>
+> § 5º Para os fins do disposto neste artigo, também serão considerados como bens e serviços incorporados ao ativo imobilizado aqueles com a mesma natureza e que, em decorrência das normas contábeis aplicáveis, forem contabilizados por concessionárias de serviços públicos como ativo de contrato, intangível ou financeiro.
+
+## Desoneração da aquisição de bens de capital (arts. 108 a 111)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra** (art. 108): <mark>crédito integral e imediato</mark> de IBS e CBS na aquisição de bens de capital, pelos arts. 47 a 56 (p. 34).
+- **Suspensão por ato conjunto** (art. 109): ato do **Poder Executivo da União** e do **Comitê Gestor do IBS** pode prever suspensão para contribuinte do **regime regular**, e aí **não se aplica o crédito do art. 108**; o ato discrimina os bens e o prazo (§ 1º); vira alíquota zero com a **incorporação ao ativo imobilizado** (§ 2º); sem incorporação → recolhe como contribuinte (importação) ou responsável (mercado interno) (§ 3º). ⚠️ Alcança o **Simples Nacional inscrito no regime regular** (§ 4º) (p. 34).
+- **Alíquota zero** (art. 110), no fornecimento e na importação dos bens do regulamento: (I) **tratores, máquinas e implementos agrícolas** para **produtor rural não contribuinte** (art. 164); (II) **veículos de carga** para **transportador autônomo de carga pessoa física não contribuinte** (art. 169) (p. 34).
+- **Concessionárias** (art. 111): ativo de contrato, intangível ou financeiro conta como imobilizado (p. 34).
+
+> [!quote]- Texto literal: LC 214/2025, arts. 108 a 111 (Planalto, baixado em 05/12/2026)
+> Art. 108. Fica assegurado o crédito integral e imediato de IBS e CBS, na forma do disposto nos arts. 47 a 56, na aquisição de bens de capital.
+>
+> Art. 109. Ato conjunto do Poder Executivo da União e do Comitê Gestor do IBS poderá definir hipóteses em que importações e aquisições no mercado interno de bens de capital por contribuinte no regime regular serão realizadas com suspensão do pagamento do IBS e da CBS, não se aplicando o disposto no art. 108 desta Lei Complementar.
+>
+> § 1º O ato conjunto de que trata o caput deste artigo discriminará os bens alcançados e o prazo do benefício.
+>
+> § 2º A suspensão do pagamento do IBS e da CBS prevista no caput deste artigo converte-se em alíquota zero após a incorporação do bem ao ativo imobilizado do adquirente, observado o prazo de que trata o § 1º deste artigo.
+>
+> § 3º O beneficiário que não incorporar o bem ao seu ativo imobilizado fica obrigado a recolher o IBS e a CBS que se encontrem com o pagamento suspenso, acrescidos de multa e juros de mora na forma do § 2º do art. 29 desta Lei Complementar, calculados a partir da data de ocorrência dos respectivos fatos geradores, na condição de:
+>
+> I - contribuinte, em relação às importações; ou
+>
+> II - responsável, em relação às aquisições no mercado interno.
+>
+> § 4º O disposto neste artigo aplica-se também às pessoas jurídicas optantes pelo Simples Nacional inscritas no regime regular de que trata esta Lei Complementar.
+>
+> Art. 110. Ficam reduzidas a zero as alíquotas do IBS e da CBS no fornecimento e na importação:
+>
+> I - de tratores, máquinas e implementos agrícolas, destinados a produtor rural não contribuinte de que trata o art. 164; e
+>
+> II - de veículos de transporte de carga destinados a transportador autônomo de carga pessoa física não contribuinte de que trata o art. 169.
+>
+> Parágrafo único. O disposto neste artigo se aplica aos bens de capital listados no regulamento.
+>
+> Art. 111. Para fins desta Seção, também serão considerados bens incorporados ao ativo imobilizado aqueles com a mesma natureza e que, em decorrência das normas contábeis aplicáveis, forem contabilizados por concessionárias de serviços públicos como ativo de contrato, intangível ou financeiro.
+
+> [!tip]- Lupa: quando a suspensão vira alíquota zero (e quem pode entrar)
+> **A ideia em uma frase:** em todos os regimes do bloco a suspensão nunca vira isenção no IBS/CBS; vira **alíquota zero**, e o que muda é o gatilho, que a banca troca entre os regimes.
+>
+> | Regime | Gatilho da alíquota zero | Prazo ou trava |
+> | --- | --- | --- |
+> | Destruição (art. 98-B) | destruição sob controle aduaneiro e às expensas do interessado | — |
+> | Repetro-Permanente (art. 93) | 5 anos do registro da DI | destinação em 3 anos; até 2040 |
+> | Repetro-Industrialização / Nacional | fornecimento / destinação do produto final | Nacional: 3 anos da aquisição |
+> | ZPE, bens de capital (art. 99) | 2 anos do fato gerador | sem desvio nem revenda |
+> | ZPE, insumos (art. 100) | exportação do produto ou do serviço | — |
+> | Reporto (art. 105) | 5 anos do fato gerador | até 31/12/2028; sem Simples |
+> | Reidi (art. 106) | utilização ou incorporação na obra | 5 anos da habilitação; sem Simples |
+> | Renaval (art. 107) | 12 meses (embarcação), 5 anos (máquinas), consumo (insumos) | só regime regular |
+> | Bens de capital (art. 109) | incorporação ao imobilizado | Simples no regime regular **entra** |
+>
+> **O erro clássico:** dar à ZPE os 5 anos do Reporto (ou o contrário), dizer que o Simples pode aderir ao Reporto ou ao Reidi (não pode) ou que não entra no art. 109 (entra, se inscrito no regime regular), e trocar "alíquota zero" por "isenção".
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]] — a CF manda a lei complementar dispor sobre a desoneração dos bens de capital.
+> - [[P2 - Reforma Tributária#Não cumulatividade: apropriação de créditos (arts. 47 e 48)]] — o crédito integral e imediato do art. 108 segue os arts. 47 a 56.
+> - [[P2 - Legislação Aduaneira#IBS e CBS na ZPE (LC 214/2025, arts. 99 a 104)]] — a lupa isenção × alíquota zero na ZPE.
 
 # BLOCO 9 . EC 132: Demais Disposições (regime de transição, ITCMD, IPVA, contribuições, etc.)
 

@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Reforma Tributária (LTC)
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/LTC-Reforma-Consumo/1. Reforma Tributária (EC 132-23).pdf
   - inbox/RFB/LTC-Reforma-Consumo/md/1. Reforma Tributária (EC 132-23).md
-atualizado: 2026-12-05
+atualizado: 2026-12-10
 ---
 
 # 03 - EC 132-23 - Estrutura Constitucional da Reforma do Consumo
@@ -36,6 +36,9 @@ Ficha temática de revisão dirigida sem duplicar a teoria consolidada em [[P2 -
 
 - Questões conceituais e afirmativas combinadas sobre mudanças constitucionais estruturais introduzidas pela EC 132/23.
 
-## Pendências de leitura
+## Fichamento (10/12/2026)
 
-- Leitura integral das 112 páginas de `1. Reforma Tributária (EC 132-23).md` antes de alterar o status para `fichado`.
+- A parte de lei do PDF (arts. 156-A, 156-B, 149-B, 153, VIII, 195, V; ADCT, arts. 126, 136 e transição) já estava nos Blocos 1 e 9 de [[P2 - Reforma Tributária]], com literal.
+- Gravado o heading conceitual [[P2 - Reforma Tributária#Por que a reforma: o modelo pré-reforma e os pilares do IVA-dual]] (p. 6–37): defeitos do modelo antigo, promessa × resultado (IPI, contribuição do art. 136, PASEP, IOF-seguros), IVA-dual, unicidade × uniformidade, tributos gêmeos, crédito físico × financeiro e base por fora, com 4 lupas e ponte.
+- O IOF-seguros entrou com o aviso "dispositivo não citado pela fonte". A crítica à "competência compartilhada" está rotulada como opinião do autor.
+- As questões do fim (p. 77–110) são inéditas do professor, não de prova real: ficaram de fora.

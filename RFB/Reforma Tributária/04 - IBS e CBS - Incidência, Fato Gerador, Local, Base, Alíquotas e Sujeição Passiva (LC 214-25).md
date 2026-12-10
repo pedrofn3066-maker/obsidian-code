@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Reforma Tributária (LTC)
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/LTC-Reforma-Consumo/2. IBS e CBS - LC 214-25 - Atualizad.pdf
   - inbox/RFB/LTC-Reforma-Consumo/3. IBS e CBS - LC 214-25 - Atualizad.pdf
   - inbox/RFB/LTC-Reforma-Consumo/md/2. IBS e CBS - LC 214-25 - Atualizad.md
   - inbox/RFB/LTC-Reforma-Consumo/md/3. IBS e CBS - LC 214-25 - Atualizad.md
-atualizado: 2026-12-05
+atualizado: 2026-12-10
 ---
 
 # 04 - IBS e CBS - Incidência, Fato Gerador, Local, Base, Alíquotas e Sujeição Passiva (LC 214-25)
@@ -43,6 +43,9 @@ Ficha temática focada nas alterações da LC 227/26 sobre a LC 214/25 e calibra
 
 - Casos concretos com empresas fictícias testando local da operação, sujeição passiva, responsabilidade solidária e ajustes legislativos recentes da LC 227/26.
 
-## Pendências de leitura
+## Fichamento
 
-- Leitura integral das 105 páginas do PDF 2 e 148 páginas do PDF 3 (priorizando a seção de alterações da LC 227/26) antes de alterar o status para `fichado`.
+- **Lote A (10/12/2026), PDF 2 inteiro:** p. 3–13 lidas; p. 13–48 conferidas contra o Bloco 2 (arts. 4º a 10 já estavam, com as mudanças da LC 227: art. 4º, § 6º; art. 5º, I, "a" a "c", e §§ 8º a 10; art. 6º, XII; art. 7º-A; art. 10, §§ 3º, 5º a 7º). Gravados os arts. 1º a 3º (literal do Planalto, quadro de conceitos, lupa adquirente × destinatário e quadro da RMIT) em [[P2 - Reforma Tributária#Disposições Preliminares. IBS/CBS sobre Operações I]].
+- **Lote B (10/12/2026), PDF 3:** mudanças da LC 227 (p. 3–6) e dispositivos citados conferidos contra o Bloco 2, que já tinha os arts. 11 a 26 com a LC 227. Gravados: art. 26, §§ 8º-A e 9º-A; a pendência do art. 16, parágrafo único, resolvida pelo Planalto (vale a redação da LC 227); e o texto literal vigente dos arts. 11 a 26 no fim dos 7 headings. A alínea "c" do art. 22, II, que o Planalto deixou sem risco, foi omitida (é da redação original). Exemplos e quadros das p. 7–78 não foram lidos linha a linha.
+
+

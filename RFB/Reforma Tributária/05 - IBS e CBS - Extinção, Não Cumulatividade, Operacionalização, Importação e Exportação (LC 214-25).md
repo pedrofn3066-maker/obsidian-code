@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Reforma Tributária (LTC)
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/LTC-Reforma-Consumo/4. IBS e CBS - LC 214-25 - Atualizad.pdf
   - inbox/RFB/LTC-Reforma-Consumo/5. IBS e CBS - LC 214-25 - Atualizad.pdf
   - inbox/RFB/LTC-Reforma-Consumo/md/4. IBS e CBS - LC 214-25 - Atualizad.md
   - inbox/RFB/LTC-Reforma-Consumo/md/5. IBS e CBS - LC 214-25 - Atualizad.md
-atualizado: 2026-12-05
+atualizado: 2026-12-10
 ---
 
 # 05 - IBS e CBS - Extinção, Não Cumulatividade, Operacionalização, Importação e Exportação (LC 214-25)
@@ -41,6 +41,9 @@ Ficha temática focada nas alterações da LC 227/26 sobre a LC 214/25 e calibra
 
 - Casos concretos testando apropriação de créditos (não cumulatividade plena x uso ou consumo pessoal), importação por não contribuinte e regras de exportação.
 
-## Pendências de leitura
+## Fichamento (10/12/2026)
 
-- Leitura integral das 124 páginas do PDF 4 e 112 páginas do PDF 5 (priorizando a seção de alterações da LC 227/26) antes de alterar o status para `fichado`.
+- Alterações da LC 227 (PDF 4, p. 3–7; PDF 5, p. 3–6) conferidas contra os Blocos 3 e 4 de [[P2 - Reforma Tributária]]: quase todas já estavam na nota.
+- Gravados: art. 57, I, "g" (aquisição ou manutenção dos bens do inciso I); ressalva do art. 126, § 6º no art. 71 (RTS sem as reduções, salvo medicamento de pessoa física); texto literal vigente dos arts. 27 a 83 (Planalto, sem as redações antigas) no fim de 16 headings (o art. 38 manteve o literal que já tinha).
+- O PDF 4 cita um "art. 80-A, § 1º-A" que não existe: é o art. 80, § 1º-A, já na nota.
+- Exemplos e quadros das páginas de teoria não foram lidos linha a linha.

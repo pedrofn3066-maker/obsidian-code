@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Reforma Tributária (LTC)
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/LTC-Reforma-Consumo/6. IBS e CBS - LC 214-25 - Atualizad.pdf
   - inbox/RFB/LTC-Reforma-Consumo/md/6. IBS e CBS - LC 214-25 - Atualizad.md
-atualizado: 2026-12-05
+atualizado: 2026-12-10
 ---
 
 # 01 - Regimes Aduaneiros Especiais, ZPE e Bens de Capital (LC 214-25)
@@ -43,6 +43,8 @@ Nota temática criada para cobrir lacuna absoluta do cofre (o Bloco 7 aparece ap
 
 - Interface direta com Legislação Aduaneira (10 questões na AFRFB 2023, cobrando regimes aduaneiros especiais, REPEX, admissão temporária e entreposto) e foco em atualizações legislativas recentes (LC 214/25 atualizada pela LC 227/26).
 
-## Pendências de leitura
+## Fichamento (10/12/2026)
 
-- Leitura integral das 69 páginas de `6. IBS e CBS - LC 214-25 - Atualizad.md` e conferência completa dos literais antes de alterar o status para `fichado`.
+- Teoria lida inteira (p. 3–34; p. 36–51 repetem os arts. 105 a 111 e o resumo; p. 52–69 só inéditas do professor). Literais conferidos com a LC 214 do Planalto (`.vault-meta/leis/`, 05/12/2026): redação idêntica à do PDF.
+- Gravado como `# BLOCO 7` de [[P2 - Reforma Tributária#BLOCO 7 . LC 214: Regimes Aduaneiros Especiais, ZPE e Regime dos Bens de Capital]]: 11 `##` (arts. 84 a 111), com lupas do cálculo de 0,033% ao dia, do aperfeiçoamento passivo e dos gatilhos de alíquota zero. A ZPE ficou só como ponte para [[P2 - Legislação Aduaneira#IBS e CBS na ZPE (LC 214/2025, arts. 99 a 104)]].
+- Fora: regimes diferenciados da CBS, ZFM e ALC (não estão neste PDF).
