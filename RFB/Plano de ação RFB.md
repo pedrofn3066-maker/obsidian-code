@@ -36,7 +36,7 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **85 d
 
 1. ~~Direito Previdenciário~~ ✅ **8/8 concluído em 07/12/2026** (última específica fechada!).
 2. Língua Inglesa: tirar a nota do esqueleto (8 questões, 7/7 fichadas — Notas 01 a 07 concluídas; 8/8 questões 2023 vinculadas). ✅ 2026-12-07
-3. Curadoria dos callouts automáticos de Direito Tributário (fichas 03 a 07 e 10 a 12, prioridade para o ICMS da 12) e Reforma Tributária 01 e 02. Feita: PDF 15 / ficha 03, PDF 14 / ficha 10 e PDF 7 / ficha 07 e PDFs 16 a 19 / ficha 12, completa (10/12).
+3. Curadoria dos callouts automáticos de Direito Tributário (fichas 03 a 07 e 10 a 12, prioridade para o ICMS da 12) e Reforma Tributária 01 e 02. Feita: PDF 15 / ficha 03, PDF 14 / ficha 10 e PDF 7 / ficha 07 e PDFs 16 a 19 / ficha 12, completa (10/12). PDFs 5 e 6 / ficha 06, completa (10/12). PDF 4 / ficha 05 (10/12).
 4. As gerais com bloco vazio na nota: Administração Geral e Pública, Constitucional (Executivo, Defesa, Ordem Econômica e Social) e Auditoria.
 5. As gerais com nota já cheia (Português, Administrativo, Contabilidade, Economia): conferir as fichas contra a nota e recalibrar para FGV.
 6. Discursivas, em paralelo com o treino de escrita.

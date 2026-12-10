@@ -11,7 +11,7 @@ fontes:
   - inbox/RFB/Direito-Tributario/md/5. Competência Tributária.md
   - inbox/RFB/Direito-Tributario/md/6. Legislação Tributária.md
 paginas-lidas: 176/176
-atualizado: 2026-12-07
+atualizado: 2026-12-10
 ---
 
 # 06 - Competência e Legislação Tributária
@@ -55,5 +55,7 @@ Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 
 
 ## Pendências
 
-- Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+- ~~Curadoria dos dois callouts automáticos~~ (concluída em 10/12/2026): reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+  - **PDF 6 feito em 10/12/2026:** 7 julgados nos headings de Fontes, Vigência e Interpretação; callout de jurisprudência apagado; 26 questões (21 FGV) num callout limpo em `Interpretação, integração e a solução de consulta (LC 236/2026)`.
+  - **PDF 5 feito em 10/12/2026:** RE 466.480-AgR em `Competência na CF/88`; callout de jurisprudência apagado; 29 questões (19 FGV) num callout limpo. **Curadoria da ficha 06 concluída.**
 - Conferir no STF/STJ a jurisprudência que veio só pelo PDF.

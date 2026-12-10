@@ -11,7 +11,7 @@ fontes:
   - inbox/RFB/Direito-Tributario/md/3. Princípios Tributários.md
   - inbox/RFB/Direito-Tributario/md/4. Imunidades Tributárias.md
 paginas-lidas: 217/217
-atualizado: 2026-12-07
+atualizado: 2026-12-10
 ---
 
 # 05 - Limitações ao Poder de Tributar - Princípios e Imunidades
@@ -53,4 +53,5 @@ Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 
 ## Pendências
 
 - Curadoria dos dois callouts automáticos: reescrever em palavras próprias, ligar cada questão ao heading do ponto e descartar o que repete a nota.
+  - **PDF 4 feito em 10/12/2026:** callouts tirados do `Transparência` (lugar errado); 23 julgados que faltavam numa tabela no `Imunidades: … (jurisprudência)`; corrigidos dois erros da nota (a OAB é imune e as Caixas de Assistência também, RE 405.267; a ADI-MC 1.802 reserva à lei ordinária a constituição e o funcionamento, e à LC os limites); 16 questões FGV num callout limpo. Falta o PDF 3 (Princípios).
 - Conferir no STF/STJ a jurisprudência que veio só pelo PDF.
