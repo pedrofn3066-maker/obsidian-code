@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-10
+situacao: acertou depois
+volta_em: 2026-12-12
 erros_heading: 1
 ---
 # saída em locação ou gratuita, sem preço: base = preço corrente no mercado atacadista da praça do remetente

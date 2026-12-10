@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-10
+situacao: acertou depois
+volta_em: 2026-12-12
 erros_heading: 1
 ---
 # vendas por atacado acima de 20% do total no semestre civil fazem do varejista um atacadista

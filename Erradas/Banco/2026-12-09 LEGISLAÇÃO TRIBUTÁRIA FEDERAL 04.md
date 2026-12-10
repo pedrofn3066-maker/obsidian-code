@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-10
+situacao: acertou depois
+volta_em: 2026-12-12
 erros_heading: 3
 ---
 # filial varejista que recebe o importado direto da repartição é equiparada por lei, sem opção

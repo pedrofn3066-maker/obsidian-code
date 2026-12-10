@@ -18,6 +18,51 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 10/12
+
+> [!calendar]- 📅 10/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 10/12 05:59 · Legislação Tributária Federal · Treino de IRPF doença grave pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — doença grave contraída depois da aposentadoria ou pensão também isenta
+> > Sobre a isenção do IRPF dos portadores de doença grave, assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:#affad1">A aposentadoria de portador de cardiopatia grave é isenta, ainda que a doença tenha surgido depois da aposentadoria.</mark>
+> > (B) A pensão de portador de moléstia profissional é isenta, assim como a aposentadoria.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A isenção não alcança a doença contraída depois da concessão da pensão.</mark>
+> > (D) Segundo a Súmula 627 do STJ, a manutenção da isenção exige sintomas contemporâneos ou recidiva da doença.
+> > (E) A isenção alcança também o salário do portador que continua trabalhando na ativa.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A isenção olha para a ==doença no momento do pagamento==, não para quando ela surgiu: vale <span class="g-cond">mesmo que contraída depois da aposentadoria, reforma ou concessão da pensão</span>. Você marcou C, que exige a doença antes do benefício. A única restrição da pensão é outra: ==não isenta a moléstia profissional==.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (09/12 e 10/12): a FGV troca o momento da doença; o tempo não importa, só a exceção da moléstia profissional na pensão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:1818 · RIR/2018, art. 35, II, b
+>
+> > [!question]- 10/12 06:12 · Legislação Tributária Federal · Treino de IPI equiparação por opção pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — só optam o comerciante de bens de produção e a cooperativa de venda em comum
+> > Segundo o RIPI, podem optar pela equiparação a estabelecimento industrial:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o varejista que vende bens de consumo diretamente ao consumidor final.</mark>
+> > (B) o atacadista de pérolas, pedras preciosas e metais preciosos.
+> > (C) qualquer estabelecimento comercial, e a opção é irretratável.
+> > (D) o comerciante de bens de produção, por requerimento ao Delegado da Receita, com opção irretratável por cinco anos.
+> > (E) <mark style="background:#affad1">o comerciante que dá saída a bens de produção para industriais ou revendedores, e a cooperativa que vende em comum os bens de produção recebidos dos associados.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A opção existe para quem vende ==bens de produção== a quem vai usá-los na cadeia (industriais ou revendedores): pagando IPI, o cliente ganha ==crédito== pela não cumulatividade. Por isso só optam o comerciante de bens de produção e a <span class="g-comp">cooperativa de venda em comum</span> de bens de produção dos associados. Você marcou A: o varejista de bens de consumo vende ao consumidor final, que não se credita, e não tem a opção. A opção e a desistência são por alteração no CNPJ e não são irretratáveis.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (09/12 e 10/12): o atacadista de pedras preciosas é equiparado por lei (obrigatório), não por opção.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:779-784 · RIPI, art. 11
+
 ### 09/12
 
 > [!calendar]- 📅 09/12/2026 (16 dúvidas · clique para expandir)

@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/12
+
+> [!question]- 10/12/2026 · P2 - Legislação Tributária Federal · doença grave contraída depois da aposentadoria ou pensão também isenta (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Isenção por doença grave: ==vale mesmo se a doença vier depois== da aposentadoria, reforma ou pensão. Pensão: isenta, ==exceto moléstia profissional==. Não alcança salário da ativa nem aluguel; Súmula STJ 627 dispensa sintomas contemporâneos.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]] — MATERIAS/P2 - Legislação Tributária Federal.md:1818 · RIR/2018, art. 35, II, b
+
+> [!question]- 10/12/2026 · P2 - Legislação Tributária Federal · só optam o comerciante de bens de produção e a cooperativa de venda em comum (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Equiparação por opção = ==bens de produção para industriais ou revendedores== (comerciante) + ==cooperativa de venda em comum==. Motivo: dar crédito ao cliente. Opção e desistência pelo CNPJ, retratável. Varejista de consumo e atacadista de pedras não entram aqui.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] — MATERIAS/P2 - Legislação Tributária Federal.md:779-784 · RIPI, art. 11
+
 ### 08/12
 
 > [!question]- 08/12/2026 · P2 - Legislação Tributária Federal · alteração cadastral vai ao DIAC em 60 dias; multa de 1% ao mês, mínimo R$ 50 (análise enxuta do lote R1 da /revisao S1)

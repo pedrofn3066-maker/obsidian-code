@@ -17,6 +17,16 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 10/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** usuários primários dos RCPG incluem o Legislativo; agência de risco não (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** doença grave contraída depois da aposentadoria ou pensão também isenta (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** só optam o comerciante de bens de produção e a cooperativa de venda em comum (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+
 > [!calendar]- 📅 09/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
 >   * **Assunto:** zona de vigilância é zona secundária; porto seco fora da zona primária de porto e aeroporto (lote R1 da /revisao S1).

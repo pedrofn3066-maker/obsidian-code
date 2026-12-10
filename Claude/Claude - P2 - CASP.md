@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/12
+
+> [!question]- 10/12/2026 · P2 - CASP · usuários primários dos RCPG incluem o Legislativo; agência de risco não (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Usuário primário do RCPG = ==quem usa o serviço ou dá recursos, e quem os representa== (Legislativo). Analista, mídia, agência de risco e auditoria ficam de fora: usam, mas o relatório não é feito para eles.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#RCPG — Relatório Contábil de Propósito Geral]] — MATERIAS/P2 - CASP.md:159
+
 ### 09/12
 
 > [!question]- 09/12/2026 · P2 - CASP · RCPG é feito para usuários de serviços e provedores de recursos (análise enxuta do lote R3 da /revisao)

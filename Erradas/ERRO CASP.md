@@ -37,6 +37,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 10/12
+
+> [!calendar]- 📅 10/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 10/12 05:44 · CASP · Treino de RCPG pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — usuários primários dos RCPG incluem o Legislativo; agência de risco não
+> > O Município de Lagoa Azul divulgou seus Relatórios Contábeis de Propósito Geral (RCPG). Considere os seguintes interessados: I. a Câmara Municipal; II. a associação de moradores que usa os serviços de saúde do Município; III. um jornal regional que acompanha as contas públicas; IV. uma agência de classificação de risco. Segundo a Estrutura Conceitual do setor público, são usuários primários dos RCPG apenas:
+> >
+> > (A) I.
+> > (B) <mark style="background:#affad1">I e II.</mark>
+> > (C) I, II e III.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">II e IV.</mark>
+> > (E) I, II, III e IV.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O RCPG é feito para ==usuários de serviços e provedores de recursos, e seus representantes==. A Câmara Municipal entra como representante dos usuários (Legislativo). Mídia e ==agências de risco== usam a informação, mas o RCPG não é feito para elas. Você marcou D: tirou a Câmara e pôs a agência de risco, invertendo os dois papéis.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (09/12 e 10/12): o representante (Legislativo) é usuário primário; quem só analisa (mídia, agência de risco, auditoria) não é.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#RCPG — Relatório Contábil de Propósito Geral]]
+> > > **Fonte:** MATERIAS/P2 - CASP.md:159
+
 ### 09/12
 
 > [!calendar]- 📅 09/12/2026 (1 dúvida · clique para expandir)
