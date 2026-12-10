@@ -2,6 +2,7 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
+^learnkit-181197321
 T | 12/11 08:35 · dividendo de participação avaliada pelo custo: até seis meses da compra, abate o investimento |
 MCQ | Pelo método de custo, a companhia recebeu dividendos de uma participação societária adquirida cinco meses antes, sem distribuição deliberada na data da compra. Esse recebimento deve ser registrado como: |
 A | (B) redução do custo do investimento, porque a aquisição ocorreu há menos de seis meses. |
@@ -11,6 +12,7 @@ O | (D) outros resultados abrangentes, sem transitar pelo resultado do período.
 O | (E) receita de dividendos na DRE, com contrapartida direta em caixa e sem efeito no investimento. |
 I | Você marcou E; gabarito B. No método de custo, o dividendo recebido até seis meses depois da aquisição (ou já deliberado na compra) é devolução de parte do preço pago: reduz o custo do investimento e não passa pelo resultado. Passado esse prazo, aí sim vira receita de dividendos na DRE. São duas hipóteses independentes (prazo OU deliberação na compra), não uma só — por isso a C ("apenas se deliberada") erra (art. 416 do RIR/Decreto 9.580/2018). Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5495–5512` (art. 183, III da Lei 6.404/76 e art. 416 do RIR, p. 6–10). [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] |
 
+^learnkit-831148829
 T | 12/11 09:01 · capital social pela taxa histórica e lucros acumulados pela média |
 MCQ | Na conversão das demonstrações de uma controlada no exterior, o capital social e os lucros acumulados são convertidos, respectivamente, pela taxa: |
 A | (B) histórica e média do período. |
@@ -20,6 +22,7 @@ O | (D) histórica e de fechamento. |
 O | (E) de fechamento e histórica. |
 I | Você marcou D; gabarito B. O capital social entra pela taxa histórica (a do dia da integralização) e os lucros acumulados pela média do período. O AAC nasce exatamente dessas diferenças: fechamento × histórica no capital e fechamento × média nos lucros acumulados (CPC 02, itens 39 a 47). Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5022–5030` (CPC 02, itens 39 a 47 — sem PDF no cofre). [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] |
 
+^learnkit-985281030
 T | 16/11 14:44 · devolução de venda de exercício anterior vai para outras despesas operacionais |
 MCQ | Devolução, em 2026, de mercadorias vendidas em 2025 é classificada na DRE de 2026 como: |
 A | (C) outras despesas operacionais. |
@@ -29,6 +32,7 @@ O | (D) despesa financeira. |
 O | (E) redução do custo das mercadorias vendidas. |
 I | Você marcou B; gabarito C. Causa: chute. Só a devolução do próprio exercício deduz a receita bruta. A de venda de exercício anterior passa pela DRE do ano como outras despesas operacionais. Não é ajuste de exercícios anteriores (B): devolução é fato novo do ano, não correção de erro nem mudança de política. Fonte: P2 - Contabilidade Avançada e de Custos.md:6538-6539. [[P2 - Contabilidade Avançada e de Custos#Deduções da Receita Bruta — Pegadinhas Clássicas de Prova]] |
 
+^learnkit-770870911
 T | 17/11 16:01 · escrituração resumida do Diário: totais de até 30 dias |
 MCQ | A escrituração resumida do Diário é admitida desde que os totais **não excedam** o período de: |
 A | (B) 30 dias. |
@@ -38,6 +42,7 @@ O | (D) um trimestre. |
 O | (E) um exercício social. |
 I | Você marcou D; gabarito B. Causa: chute. O Diário é cronológico, dia a dia, mas admite escrituração resumida por totais, desde que cada total cubra no máximo 30 dias. **(D)** troca o mês pelo trimestre. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:773`. [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] |
 
+^learnkit-949335138
 T | 17/11 17:10 · estoque fica na taxa do dia; só a dívida vai ao fechamento |
 MCQ | Em 10/12, uma empresa comprou mercadorias a prazo de fornecedor estrangeiro por US$ 50.000. O dólar valia R$ 5,20 em 10/12 e R$ 5,00 em 31/12, e a média de dezembro foi R$ 5,10. Nas demonstrações de dezembro, a empresa reconheceu estoque de: |
 A | (D) R$ 260.000 e receita de variação cambial de R$ 10.000. |
@@ -47,6 +52,7 @@ O | (C) R$ 260.000 e despesa de variação cambial de R$ 10.000. |
 O | (E) R$ 255.000 e receita de variação cambial de R$ 5.000. |
 I | Você marcou B; gabarito D. Na transação há dois itens, cada um com sua taxa. A entrada (o estoque comprado) fica pela taxa do dia da compra: 50.000 × 5,20 = 260.000, e não muda depois. O saldo a pagar em dólar vai à taxa de fechamento: 50.000 × 5,00 = 250.000. A dívida encolheu 10.000 → receita de variação cambial. **(B)** levou o estoque à taxa de fechamento, que é só do saldo a pagar. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3101` e `:3105` · `:5026` (a nota não traz a regra item monetário × não monetário do CPC 02). [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] |
 
+^learnkit-746095625
 T | 17/11 19:06 · vira financiamento bancário com despesa financeira, não receita |
 MCQ | Na operação de risco sacado (*forfait*), a empresa compradora deve: |
 A | (D) baixar Fornecedores e reconhecer um financiamento perante o banco, apropriando os juros da antecipação como despesa financeira. |
@@ -56,6 +62,7 @@ O | (C) baixar Fornecedores em contrapartida ao patrimônio líquido. |
 O | (E) registrar os juros da antecipação como custo da mercadoria. |
 I | Você marcou B; gabarito D. Causa: chute. No risco sacado o banco paga o fornecedor antes e o comprador passa a dever ao banco: a dívida deixa de ser comercial e vira financiamento oneroso. Baixa Fornecedores, reconhece Financiamentos (risco sacado) e apropria os juros como despesa financeira. **(B)** inverte o lado: o desconto é do fornecedor com o banco; para o comprador só há encargo, nunca receita. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3088` · CPC 14 LDI SEFAZ-RS, p. 6-8. [[P2 - Contabilidade Avançada e de Custos#Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)]] |
 
+^learnkit-465055410
 T | 18/11 07:39 · dívida vira financiamento bancário, não fica em Fornecedores |
 MCQ | Numa operação de risco sacado, o banco antecipa ao fornecedor o pagamento das faturas devidas pela compradora, que pagará ao banco com encargos. Na compradora, a operação leva a |
 A | (C) baixar Fornecedores e reconhecer financiamento bancário, apropriando os juros como despesa financeira. |
@@ -65,6 +72,7 @@ O | (D) baixar Fornecedores contra o caixa, sem reconhecer outro passivo. |
 O | (E) reconhecer os encargos de uma só vez, como custo das mercadorias. |
 I | Você marcou A; gabarito C. No risco sacado a compradora deixa de dever ao fornecedor e passa a dever ao banco, com juros. A essência é de empréstimo: baixa Fornecedores, reconhece Financiamentos (risco sacado) com a redutora de encargos a transcorrer e apropria os juros como **despesa financeira** ao longo do prazo. Manter tudo em Fornecedores (a A) é justamente o que escondeu a dívida bancária no caso Americanas. Fonte: P2 - Contabilidade Avançada e de Custos.md:3088 e :3090 (p. 6-8). [[P2 - Contabilidade Avançada e de Custos#Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)]] |
 
+^learnkit-328702544
 T | 18/11 09:14 · transação em moeda estrangeira vai ao resultado, não ao AAC |
 MCQ | Uma empresa brasileira tem US$ 20.000 a pagar a um fornecedor no exterior, registrados à taxa de R$ 5,00. Na data do balanço, a taxa é R$ 4,80. A empresa |
 A | (E) ajusta a dívida para R$ 96.000 e reconhece receita financeira de R$ 4.000. |
@@ -74,6 +82,7 @@ O | (C) lança a diferença de R$ 4.000 no PL, como ajuste acumulado de convers�
 O | (D) reduz o estoque em R$ 4.000, mantendo a dívida. |
 I | Você marcou C; gabarito E. Dívida em moeda estrangeira é transação da própria empresa: vai para a taxa do balanço e a diferença vai ao resultado. Com o câmbio em queda, a dívida cai para 20.000 × 4,80 = R$ 96.000, e os R$ 4.000 são receita financeira. O ajuste acumulado de conversão (a C) é só para a conversão de investimento no exterior, que vai direto ao PL. Fonte: P2 - Contabilidade Avançada e de Custos.md:3105 e :5032 (CPC 02; Lei 6.404/76, art. 184, II). [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] |
 
+^learnkit-115636965
 T | 19/11 07:39 · baixa Fornecedores e reconhece financiamento bancário |
 MCQ | Na operação de risco sacado (forfait / confirming), sob a ótica contábil da empresa compradora, assinale a alternativa correta. |
 A | (A) A obrigação é baixada de Fornecedores e reconhecida como financiamento bancário, apropriando-se os encargos da antecipação como despesa financeira ao longo do prazo. |
@@ -83,6 +92,7 @@ O | (D) Os encargos financeiros da operação integram o custo do estoque adquir
 O | (E) A empresa compradora reconhece um ativo financeiro contra o banco em contrapartida à baixa de Fornecedores. |
 I | Você marcou B; gabarito A. No risco sacado (*forfait* / *confirming*), a compradora deixa de dever uma obrigação comercial sem juros ao fornecedor e passa a dever um empréstimo financeiro oneroso ao banco. Contabilmente, baixa-se Fornecedores (débito) e reconhece-se Financiamentos — Risco Sacado (crédito), com Encargos Financeiros a Transcorrer apropriados como despesa financeira na DRE. A B erra ao manter a dívida em Fornecedores — justamente a prática que mascarou o endividamento bancário no caso Americanas S.A. Fonte: P2 - Contabilidade Avançada e de Custos.md:3088-3096. [[P2 - Contabilidade Avançada e de Custos#Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)]] |
 
+^learnkit-625338663
 T | 19/11 10:47 · base é o valor líquido; taxa é a efetiva |
 MCQ | Em 31/12/2023, a Alfa S.A. emitiu debêntures de R$ 40.000.000, a 10% ao ano, para pagamento em 15 parcelas anuais iguais de R$ 5.258.951. Ela pagou R$ 416.000 de custos de transação na emissão e vendeu os títulos por R$ 42.800.000. A taxa efetiva da operação é 9% ao ano. O impacto no resultado de 2024 e o valor contábil líquido das debêntures em 31/12/2024, depois do pagamento da primeira parcela, são, em reais: |
 A | (E) 3.814.560 e 40.939.609 |
@@ -92,6 +102,7 @@ O | (C) 3.958.400 e 38.283.449 |
 O | (D) 4.696.000 e 42.237.049 |
 I | Você marcou B; gabarito E. Duas escolhas decidem a conta: a base é o valor líquido captado e a taxa é a efetiva. Base = 42.800.000 − 416.000 = 42.384.000; despesa = 42.384.000 × 9% = 3.814.560; saldo = 42.384.000 + 3.814.560 − 5.258.951 = 40.939.609. **(B)** parte dos 42.800.000 sem tirar os custos (o saldo 41.809.049 = 42.800.000 + 4.268.000 − 5.258.951 mostra isso), o mesmo erro de sinal dos custos da P1 e da P2. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3220` e prova anterior na nota (:3240, FCC SEFAZ-GO 2026 Q26, gab. E). [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]] |
 
+^learnkit-454593471
 T | 19/11 10:47 · mesma série, mesmo valor nominal e mesmos direitos |
 MCQ | Sobre a emissão de debêntures, segundo a Lei 6.404/76, é **correto** afirmar: |
 A | (D) as debêntures da mesma série têm igual valor nominal e conferem a seus titulares os mesmos direitos. |
@@ -101,6 +112,7 @@ O | (C) o valor nominal pode ser expresso livremente em moeda estrangeira. |
 O | (E) a debênture sem vencimento fixado pode ser resgatada a qualquer tempo, a pedido do debenturista. |
 I | Você marcou B; gabarito D. Causa: chute. A companhia pode fazer mais de uma emissão, e cada emissão se divide em séries. A série é o grupo homogêneo: igual valor nominal e mesmos direitos. Valores diferentes só entre séries, nunca dentro da mesma. **(B)** desmancha justamente o que define a série. Este ponto não está na nota de Debêntures (só na lei). Fonte: Lei 6.404/76, art. 53 e parágrafo único (`.vault-meta/pdf-md/Lei 6.404-1976 S.A. (Planalto, consolidada).md:1426`); art. 54 (moeda nacional); art. 55, § 4º (perpétua). [[P2 - Contabilidade Avançada e de Custos#1. Características e Debêntures Perpétuas]] |
 
+^learnkit-753959202
 T | 22/11 11:27 · Trocou custo corrente (entrada: quanto custaria repor hoje, com custos de transação) pela definição de valor justo (saída: preço de venda entre participantes do mercado). |
 MCQ | O **custo corrente** de um ativo corresponde: |
 A | (A) ao custo de um ativo equivalente na data de mensuração, incluindo a contraprestação que seria paga e os custos de transação incorridos nessa data |
@@ -110,6 +122,7 @@ O | (D) à contraprestação paga na data da transação original, ajustada por 
 O | (E) ao custo de um ativo equivalente na data de mensuração, excluídos os custos de transação |
 I | Você marcou B; gabarito A. Causa: chute. **(A)**. O custo corrente é valor de entrada: quanto custaria repor hoje um ativo equivalente, mais os custos de transação dessa data. **(B)** é a definição de valor justo (saída), **(C)** é valor em uso, **(D)** é custo histórico e **(E)** tira os custos de transação, que no custo corrente entram. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:434` · CPC 00 (R2) (pdf-md 22:735, p. 69–70). [[P2 - Contabilidade Avançada e de Custos#Capítulo 6: Bases de Mensuração]] |
 
+^learnkit-972576796
 T | 23/11 15:49 · subvenção passa pelo resultado antes da reserva de incentivos |
 MCQ | A Cia. Alfa teve redução de ICMS que caracteriza subvenção para investimento e quer destiná-la à reserva de incentivos fiscais (art. 195-A da Lei 6.404/76). O tratamento correto é este: |
 A | (B) a subvenção é reconhecida no resultado e, por proposta da administração e aprovação da assembleia, a parcela do lucro dela decorrente pode ir para a reserva de incentivos fiscais. |
@@ -119,6 +132,7 @@ O | (D) a reserva é constituída pelo valor bruto do incentivo, independentemen
 O | (E) é vedado reconhecer a subvenção no resultado, e ela deve ser registrada como ajuste de capital. |
 I | Você marcou C; gabarito B. A ordem tem dois tempos: primeiro o resultado, depois a reserva. A subvenção entra como **receita** na DRE. A **parcela do lucro** que ela gerou pode então ser destinada à reserva de incentivos fiscais, por proposta da administração e deliberação da assembleia. **(C)** pula a DRE, que é justamente o que o CPC 07 proíbe: a subvenção jamais é creditada direto no PL. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7385-7387` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3956` (Lei 6.404, art. 195-A). [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] |
 
+^learnkit-447436367
 T | 23/11 16:21 · dividendo até 6 meses da compra reduz o custo |
 MCQ | Em 10/03, a Cia. X comprou 8% da Cia. Y, sem influência significativa, e avaliou a participação ao custo. Em 20/07, recebeu R$ 40.000 de dividendos de Y. O registro correto é |
 A | (A) débito em Caixa ou Dividendos a Receber e crédito em Investimento, reduzindo o custo. |
@@ -128,6 +142,7 @@ O | (D) débito em Investimento e crédito em Caixa. |
 O | (E) nenhum registro até o fim do exercício. |
 I | Você marcou B; gabarito A. Num investimento avaliado ao custo, o dividendo recebido até 6 meses da aquisição é tratado como devolução de parte do preço pago, porque o preço já embutia aquele lucro. Por isso abate o custo do investimento e não passa pelo resultado. Entre 10/03 e 20/07 passaram cerca de 4 meses. **(B)** é a regra geral, que só vale depois de 6 meses. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5499-5500` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5509` (RIR, art. 416). [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] |
 
+^learnkit-753285308
 T | 23/11 16:21 · ORA reflexo vai ao PL, não à receita de equivalência |
 MCQ | A Cia. A tem 40% da coligada B, registrados por R$ 200.000 no início do ano. No ano, B teve lucro de R$ 60.000, declarou dividendos de R$ 20.000 e reconheceu ORA credor de R$ 10.000. No balanço de A, o investimento e a receita de equivalência na DRE são, respectivamente, |
 A | (D) R$ 220.000 e R$ 24.000 |
@@ -137,6 +152,7 @@ O | (C) R$ 216.000 e R$ 24.000 |
 O | (E) R$ 220.000 e R$ 28.000 |
 I | Você marcou E; gabarito D. O MEP espelha a **natureza** de cada mutação da investida. O lucro vai à DRE (40% × 60.000 = **24.000** de equivalência). O ORA vai direto ao PL da investidora (4.000), sem passar pela DRE. O dividendo só baixa o investimento (−8.000). Investimento: 200.000 + 24.000 + 4.000 − 8.000 = **220.000**. Você acertou o saldo, mas pôs o ORA dentro da receita de equivalência (28.000). Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5609-5614` · lupa em `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5619-5626` (CPC 18, item 10). [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] |
 
+^learnkit-696890524
 T | 23/11 16:44 · LÑR só sobre a parte em estoque, líquida de tributos |
 MCQ | A Cia. A tem 30% da coligada B. B teve lucro de R$ 400.000 e vendeu mercadorias a A com lucro de R$ 60.000; metade dessas mercadorias continua no estoque de A. A alíquota de IR/CSLL é de 34%. O resultado de equivalência patrimonial de A é |
 A | (C) R$ 114.060 |
@@ -146,6 +162,7 @@ O | (D) R$ 108.120 |
 O | (E) R$ 100.200 |
 I | Você marcou D; gabarito C. Causa: chute. Só é não realizado o lucro das mercadorias que **ainda estão no estoque** de A; a metade revendida já se realizou. São três filtros, nesta ordem: ① % em estoque: 60.000 × 50% = 30.000; ② líquido de tributos: 30.000 × 0,66 = 19.800; ③ coligada: (400.000 − 19.800) × 30% = **114.060**. **(D)** pulou o filtro ①: usou o lucro inteiro (60.000 × 0,66 = 39.600). Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5585-5586` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5687-5703` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5714-5716` (CPC 18, item 28). [[P2 - Contabilidade Avançada e de Custos#6. Resultado da Equivalência Patrimonial (REP)]] |
 
+^learnkit-489982584
 T | 23/11 16:44 · controlada reconhece todo o prejuízo, com provisão |
 MCQ | A parcela da investidora no prejuízo da investida (R$ 150.000) supera o valor contábil do investimento (R$ 100.000). Não há garantias nem obrigações assumidas. É **correto** afirmar: |
 A | (B) Se for coligada, a investidora reconhece R$ 100.000, zera o investimento e não registra passivo; se for controlada, reconhece R$ 150.000, com provisão de R$ 50.000 no passivo. |
@@ -155,6 +172,7 @@ O | (D) Nos dois casos, a investidora reconhece R$ 150.000 e uma provisão de R$
 O | (E) Se for coligada, a investidora registra provisão de R$ 50.000 no passivo e divulga em nota explicativa. |
 I | Você marcou A; gabarito B. A falta de garantias só limita a perda na coligada, onde a investidora para no zero. Na controlada a regra é outra (CPC 18, item 39A): ela continua reconhecendo o prejuízo integralmente mesmo com o investimento zerado, com provisão para perdas no passivo, para que o PL e o resultado do balanço individual fiquem iguais aos do consolidado. **(A)** estendeu à controlada a regra da coligada. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5659-5667` (CPC 18, itens 38, 39 e 39A). [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] |
 
+^learnkit-692355278
 T | 24/11 09:20 · ORA reflexo aumenta ou reduz o investimento contra o PL; não é baixa como dividendo (reincidente) |
 MCQ | Contabilidade Avançada · MEP. Os outros resultados abrangentes reconhecidos pela investida refletem-se nas demonstrações individuais da investidora: |
 A | (E) ajustando o investimento na proporção detida, em contrapartida de outros resultados abrangentes no PL da investidora, sem passar pela DRE. |
@@ -164,6 +182,7 @@ O | (C) como redução do investimento, da mesma forma que os dividendos. |
 O | (D) como ganho de capital no resultado do período. |
 I | Você marcou C; gabarito E. No MEP o investimento acompanha o PL da investida: o ORA dela (ajuste de avaliação patrimonial, conversão etc.) entra na investidora na proporção detida, ajustando o investimento contra o ORA do PL da investidora, sem DRE. Dividendo é outra coisa: é parte do PL que a investida entrega, por isso só **reduz** o investimento (contra Dividendos a Receber). A C pegou o lançamento do dividendo e aplicou ao ORA; o ORA pode aumentar ou reduzir o investimento, conforme o sinal. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5609-5614 (CPC 18, item 10). [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] |
 
+^learnkit-727438878
 T | 24/11 12:07 · adicional declarado antes do encerramento fica no PL (C Dividendo Adicional Proposto); só o mínimo sai para o passivo |
 MCQ | PL de 600.000 (com contingência antiga de 40.000). Lucro 200.000; reserva legal 10.000; nova contingência 30.000; reversão da antiga; dividendo mínimo (estatuto omisso); adicional de 20.000 declarado antes do encerramento. PL final: |
 A | (C) 700.000 |
@@ -173,6 +192,7 @@ O | (D) 680.000 |
 O | (E) 600.000 |
 I | Você marcou D; gabarito C. Ajustado = 200 − 10 − 30 + 40 = 200; mínimo = 100 (sai para o passivo). O adicional declarado antes do encerramento é D Lucros Acumulados / C Dividendo Adicional Proposto (PL): troca de conta dentro do PL. PL = 600 + 200 − 100 = **700**. **(D)** 680 tirou os 20 do adicional. O mínimo você acertou. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5808` e `:5810`. [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] |
 
+^learnkit-967015727
 T | 26/11 11:29 · variação do investimento no exterior vai ao AAC, não ao resultado |
 MCQ | Sobre a conversão das demonstrações de investida no exterior, assinale a **incorreta**: |
 A | (B) a variação cambial do investimento no exterior é reconhecida no resultado do exercício da investidora |
@@ -182,6 +202,7 @@ O | (D) a diferença de conversão vai ao ajuste acumulado de conversão, no PL 
 O | (E) receitas e despesas usam a taxa da transação ou a média do período |
 I | Você marcou D; gabarito B. Mesmo erro da questão 4, no mesmo lote: o ajuste do investimento no exterior por variação cambial não transita pelo resultado; vai ao PL, em Ajuste Acumulado de Conversão. Por isso **(D)** é correta e **(B)** é a incorreta. Você marcou como errada justamente a regra certa. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5030-5032`. [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] |
 
+^learnkit-479540740
 T | 26/11 11:29 · diferença de conversão vai ao AAC no PL, não ao resultado |
 MCQ | Controlada no exterior: capital integralizado com US$ 1 = R$ 4,00; taxa média do período R$ 5,00; taxa de fechamento R$ 5,50. Na conversão do PL da controlada: |
 A | (B) capital pela taxa de R$ 4,00, lucros pela média de R$ 5,00; a diferença até o fechamento vai ao ajuste acumulado de conversão |
@@ -191,6 +212,7 @@ O | (D) capital pela histórica, com a diferença de conversão no resultado do 
 O | (E) tudo pela média, inclusive ativos e passivos |
 I | Você marcou D; gabarito B. Causa: chute. As taxas você acertou (capital pela histórica). O erro foi o destino da diferença: na conversão de operação no exterior a diferença não passa pelo resultado; vai direto ao PL, no Ajuste Acumulado de Conversão. **(D)** manda a diferença para a DRE. A variação que vai ao resultado é a de **transação** em moeda estrangeira (dívida em US$, exportação a receber), não a de conversão de investida. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5028-5032`. [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] |
 
+^learnkit-918055293
 T | 26/11 16:46 · alta do dólar aumenta a dívida em reais e gera despesa, não receita |
 MCQ | Importação de máquina por US$ 80.000 a prazo, com US$ 1 = R$ 5,00; no encerramento, sem pagamento, US$ 1 = R$ 5,40. A obrigação e o efeito cambial são: |
 A | (B) R$ 432.000, despesa de variação cambial de R$ 32.000 no resultado |
@@ -200,6 +222,7 @@ O | (D) R$ 432.000, R$ 32.000 no AAC do PL |
 O | (E) R$ 416.000, taxa média, despesa de R$ 16.000 |
 I | Você marcou B (acerto com motivo errado); gabarito B. Você marcou **(B)**, que é a certa, mas pensou em receita por ser compra. O que decide não é compra × venda, e sim **o lado do balanço**: o fornecedor é passivo em dólar; o dólar subiu, a dívida em reais aumentou (80.000 × 5,40 = R$ 432.000) e os R$ 32.000 a mais são despesa de variação cambial. A máquina fica pela taxa do dia da compra; quem é atualizado é o item monetário (a dívida). Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3100-3106`. [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] |
 
+^learnkit-969622194
 T | 28/11 13:30 · custo primário = o que nasceu no próprio departamento |
 MCQ | Na departamentalização, o custo primário de um departamento é: |
 A | (A) o custo que nasceu no próprio departamento. |
@@ -209,6 +232,7 @@ O | (D) o total do departamento depois de receber a parcela da manutenção. |
 O | (E) a parcela do departamento já distribuída aos produtos. |
 I | Você marcou C; gabarito A. Causa: chute. Primário e secundário falam de **onde o custo nasceu**, não de direto × indireto. Custo primário é o que se origina no próprio setor (aluguel, depreciação, energia rateados a ele na 1ª etapa); custo secundário é o que chega transferido de outro setor (a manutenção repassada ao corte). A marcada (C) troca o eixo: custo direto vai ao produto sem passar pelo rateio departamental, e não é o primário do departamento. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8414 e :8426 (TEC Departamentalização, p. 1–4). [[P2 - Contabilidade Avançada e de Custos#Departamentalização]] |
 
+^learnkit-415586506
 T | 28/11 14:02 · diretos são apropriados antes do rateio dos indiretos |
 MCQ | A sequência das etapas do custeio por absorção é: |
 A | (D) separar custos de despesas, apropriar os custos diretos, apropriar os custos indiretos. |
@@ -218,6 +242,7 @@ O | (C) separar custos de despesas, ratear os indiretos, apropriar os diretos. |
 O | (E) apropriar os diretos, ratear os indiretos, separar as despesas do período. |
 I | Você marcou C; gabarito D. Causa: chute. A ordem segue a lógica: primeiro decidir o que é custo (só custo vai ao produto), depois apropriar os diretos (medidos por produto, sem rateio) e só então ratear os indiretos. Os diretos vêm antes porque são eles que dão a base do rateio no caso do PDF (55/30/15%). A marcada (C) inverte as duas últimas etapas. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24). [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] |
 
+^learnkit-411765854
 T | 29/11 07:06 · 1º separar custos de despesas, depois diretos, depois indiretos |
 MCQ | No custeio por absorção, a sequência correta das etapas é: |
 A | (D) separar custos de despesas; apropriar os custos diretos; apropriar os custos indiretos. |
@@ -227,6 +252,7 @@ O | (C) separar custos de despesas; apropriar os custos indiretos; apropriar os 
 O | (E) apropriar os custos diretos e indiretos juntos; depois separar custos de despesas. |
 I | Você marcou B; gabarito D. A primeira pergunta da absorção é o que é custo e o que é despesa: só o custo vai para o produto, a despesa vai direto ao resultado. Depois vem o fácil, o custo direto (vai sem rateio), e por último o indireto, que precisa de rateio. A marcada (B) apropria diretos antes de separar: você estaria jogando no produto algo que talvez fosse despesa. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24). [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] |
 
+^learnkit-450986948
 T | 29/11 15:22 · no direto aparecem recebimentos e pagamentos, não ajustes do lucro |
 MCQ | Wave Comércio S.A. (valores da FCC ISS Manaus 2026 Q83 multiplicados por 2). Clientes 860.000 → 1.180.000; estoques 300.000 → 414.000; imobilizado 0 → 690.000; fornecedores 280.000 → 867.000; IR a pagar 0 → 241.400. DRE: vendas líquidas 2.350.000; CMV (1.260.000); despesas comerciais (30.000); pessoal (240.000); depreciação (110.000); IR (241.400); LL 468.600. Pelo método direto, a DFC apresentará |
 A | (A) recebimento de clientes de R$ 2.030.000, positivo. |
@@ -236,6 +262,7 @@ O | (D) pagamento a fornecedores de R$ 587.000, positivo. |
 O | (E) aquisição de imobilizado de R$ 690.000, negativa. |
 I | Você marcou C; gabarito A. Causa: chute. O método direto mostra entradas e saídas brutas de caixa (recebido de clientes, pago a fornecedores, pago de salários); o indireto parte do lucro e ajusta (lucro ajustado, variação de clientes, de estoques). "Variação de clientes" (C) e "lucro ajustado" (B) são linhas do indireto. Recebimento = clientes inicial + vendas − clientes final = 860.000 + 2.350.000 − 1.180.000 = 2.030.000. (D) pagamento é saída, negativo (e vale 1.260.000 + 114.000 − 587.000 = 787.000); (E) a aquisição foi 690.000 + 110.000 de depreciação = 800.000. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7432 · CPC 03, itens 18 e 19. [[P2 - Contabilidade Avançada e de Custos#Método direto × indireto]] |
 
+^learnkit-724879032
 T | 03/12 12:06 · Conta Mista de Mercadorias recebe EI e Compras a débito e Vendas a crédito |
 MCQ | Em relação à dinâmica contábil do inventário permanente e do inventário periódico nas operações com mercadorias, assinale a alternativa incorreta. |
 A | (D) Na Conta Mista de Mercadorias utilizada no inventário periódico, o Estoque Inicial e as Compras são lançados a crédito, enquanto as Vendas são lançadas a débito. |
@@ -245,6 +272,7 @@ O | (C) A fórmula geral do CMV no inventário periódico corresponde ao Estoque
 O | (E) O Resultado com Mercadorias (Lucro Bruto) é apurado pela diferença entre as Vendas Líquidas e o Custo das Mercadorias Vendidas (CMV). |
 I | Você marcou C; gabarito D. Causa: chute. No inventário periódico, a Conta Mista de Mercadorias recebe Estoque Inicial e Compras a débito e Vendas a crédito — exatamente o oposto do que diz a letra D (por isso D é a incorreta). A letra C está correta: CMV = EI + Compras Líquidas − EF. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7703-7705. [[P2 - Contabilidade Avançada e de Custos#Dinâmica Contábil: Inventário Permanente × Periódico]] |
 
+^learnkit-593991061
 T | 08/12 16:59 · extrato recebe o que só a empresa lançou |
 MCQ | Na conciliação bancária da Cia. Pi, as pendências que ajustam o saldo do **extrato** (e não o do Razão) são: |
 A | (E) os cheques emitidos e não sacados e os depósitos ainda não creditados pelo banco. |
@@ -254,6 +282,7 @@ O | (C) os depósitos ainda não creditados e as cobranças creditadas pelo banc
 O | (D) as cobranças creditadas pelo banco e os cheques em trânsito. |
 I | Você marcou A; gabarito E. Causa: não sabia. Ajusta-se o lado que ainda não sabe. Cheque emitido e depósito feito já estão no **Razão** (a empresa lançou) e faltam no **extrato**: corrigem o extrato (cheque −, depósito +). Tarifa e cobrança já estão no **extrato** (o banco fez) e faltam no Razão: corrigem o **Razão**, com lançamento contábil. **(A)** trocou os lados: tarifas e cobranças são do Razão. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6504` a 6507. [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] |
 
+^learnkit-918328053
 T | 08/12 17:31 · depósito em banco em liquidação vai para o ARLP |
 MCQ | A Cia. Sigma tem R$ 80 mil depositados à vista no Banco Theta, que entrou em liquidação extrajudicial em novembro. A liberação do saldo está prevista para depois do fim do exercício seguinte. No balanço de 31/12, esse valor deve |
 A | (A) sair das disponibilidades e ir para o realizável a longo prazo, com perda estimada sobre o saldo duvidoso. |
@@ -263,6 +292,7 @@ O | (D) ser baixado por inteiro como despesa na data da liquidação. |
 O | (E) ficar no ativo circulante como direito realizável no exercício seguinte. |
 I | Você marcou E; gabarito A. Causa: exceção. Dinheiro preso em banco em liquidação extrajudicial deixa de ser disponibilidade e, com liberação só depois do exercício seguinte, vai para o **realizável a longo prazo**, com perda estimada (PECLD) sobre o que talvez não volte. **(E)** manteve no circulante, mas o próprio enunciado diz que o dinheiro só volta depois do exercício seguinte: pelo critério do prazo, já é longo prazo. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6477`. [[P2 - Contabilidade Avançada e de Custos#Ativo Circulante (AC) — Critérios de Composição (art. 179, I)]] |
 
+^learnkit-966746395
 T | 08/12 17:47 · levantamento em até 12 meses é circulante |
 MCQ | A Cia. Ípsilon tem R$ 40 mil em depósito judicial numa ação tributária. A ação já tem sentença definitiva favorável à empresa, e o levantamento do valor está previsto para março do ano seguinte. No balanço de 31/12, esse depósito deve ser classificado |
 A | (E) no ativo circulante, porque há previsão fundamentada de levantamento em até 12 meses. |

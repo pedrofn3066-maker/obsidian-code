@@ -2,6 +2,7 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
+^learnkit-442471567
 T | 04/10 · Direito de recesso do acionista (Lei 6.404, art. 109, V) |
 MCQ | É correto afirmar que o direito de recesso, um dos instrumentos de proteção dos acionistas minoritários nas sociedades anônimas, consiste: |
 A | (D) na faculdade de o acionista retirar-se da sociedade em circunstâncias legalmente previstas, recebendo o valor de suas ações. |
@@ -10,6 +11,7 @@ O | (B) na proteção do minoritário no caso de fechamento do capital de compan
 O | (C) na faculdade conferida aos acionistas minoritários de participar na composição do conselho de administração da companhia por meio de eleição de um conselheiro. |
 I | Você marcou A; gabarito D. **Art. 109, V:** nem o estatuto nem a assembleia podem privar o acionista do direito de retirar-se da sociedade nos casos previstos em lei, com **reembolso** do valor das ações (exemplo: art. 252, § 1º). Recesso é o mesmo que direito de retirada. As outras três são proteções reais do minoritário, mas **outros** institutos: **(A)** limite de 50% de ações preferenciais sem voto (art. 15, § 2º); **(B)** oferta pública no fechamento de capital e prêmio ao minoritário (art. 254-A); **(C)** eleição em separado e voto múltiplo no conselho de administração (art. 141). Fonte: comentário do TEC (Lei 6.404/1976, arts. 15, 109, 141, 252 e 254-A; Tomazette, Curso de Direito Empresarial) · TEC #1550791. |
 
+^learnkit-865100104
 T | 04/10 · CPC 26: informação que deve ser divulgada de forma destacada (item 51) |
 MCQ | As demonstrações contábeis devem ser identificadas claramente e distinguidas de qualquer outra informação que porventura conste no mesmo documento divulgado. Cada componente das demonstrações contábeis também deverá ser identificado claramente. Algumas informações devem ser divulgadas de forma destacada para a devida compreensão da informação apresentada. Um exemplo está apresentado na seguinte alternativa: |
 A | (D) o nome da entidade à qual as demonstrações contábeis dizem respeito ou outro meio que permita sua identificação, bem como qualquer alteração que possa ter ocorrido nessa identificação desde o término do período anterior |
@@ -29,6 +31,7 @@ O | (D) subscrição particular – o estudo de viabilidade econômica e finance
 O | (E) subscrição pública – projeto de estatuto – escritura pública. |
 I | Você marcou B; gabarito A. Na **subscrição particular** não há prospecto nem registro na CVM, e a constituição se formaliza por deliberação dos subscritores em assembleia geral ou escritura pública (**art. 88**). O prospecto organizado e assinado pelos fundadores é documento do pedido de registro da **subscrição pública** (**art. 82, § 1º, "c"**). **(B)** põe "laudo de avaliação dos bens" onde o gabarito tem o prospecto e deixa de fora a escritura pública. **(C)** e **(D)** trocam o prospecto pelo estudo de viabilidade (que também é da pública) e deixam só a escritura. **(E)** fala em subscrição pública, mas a pública exige assembleia geral de constituição. Fonte: comentário do TEC (Lei 6.404/1976, arts. 82 e 88) · TEC #337203. |
 
+^learnkit-721697318
 ^learnkit-373326658
 T | 04/10 · Capital circulante líquido: ativo circulante a partir da variação |
 MCQ | Considere as seguintes informações do demonstrativo de origem e aplicação de recursos.
@@ -44,6 +47,7 @@ O | (C) R$ 1.800,00 |
 O | (E) R$ 2.100,00 |
 I | Você marcou C; gabarito D. O enunciado dá a **variação** do CCL (+400), não o CCL de 2018. Primeiro ache o CCL de 2017 e some o aumento, depois volte para o ativo: CCL = AC − PC. CCL 2017 = 1.100 − 1.000 = 100 · CCL 2018 = 100 + 400 = 500 · AC 2018 = CCL 2018 + PC 2018 = 500 + 1.500 = 2.000. Pelo caminho do TEC (variação): 400 = (AC 2018 − 1.100) − (1.500 − 1.000), logo AC 2018 = 2.000. **(A)** R$ 500 é só o CCL de 2018, sem somar o passivo circulante. Fonte: comentário do TEC (equação da variação do CCL) · cofre `MATERIAS/P1 - Contabilidade Geral.md:321` · TEC #1117772. [[P1 - Contabilidade Geral#Índices de Liquidez]] |
 
+^learnkit-567199127
 T | 09/10 · Operação descontinuada: controlada adquirida exclusivamente para revenda (CPC 31) |
 MCQ | A Cia Amarela é controlada da Cia Laranja.
 A Cia Laranja considera o investimento na Cia Amarela como uma Operação Descontinuada.
@@ -64,6 +68,7 @@ O | (C) os fatos contábeis modificativos se dão entre o Ativo Circulante e o P
 O | (E) a distribuição de lucros aos acionistas é considerada um fato contábil permutativo. |
 I | Você marcou B; gabarito D. Partidas dobradas: todo débito tem um crédito de igual valor, então toda transação afeta no mínimo duas contas. **(A)** recebimento de cliente é **permutativo** (D Caixa / C Contas a Receber; PL não muda). **(B)** aumento de capital com ativo (D Caixa / C Capital Social) sobe Ativo **e** PL: modificativo aumentativo, não permutativo. **(C)** modificativo é o que altera o **PL**, não o que liga Ativo Circulante a Passivo Circulante. **(E)** distribuição de lucros reduz o PL: não é permutativo. Fonte: TEC #3204706 · comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md` (seção Atos e fatos). [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]] |
 
+^learnkit-443660034
 ^learnkit-698219698
 T | 26/10 · Destinação do resultado e cálculo do Patrimônio Líquido final |
 MCQ | TEC #3553917. Para responder à questão abaixo, utilize as informações a seguir:
@@ -95,6 +100,7 @@ O | (D) criou a obrigatoriedade de se reverterem as reservas para contingências
 O | (E) estabeleceu que o montante do dividendo obrigatório que ultrapassar a parcela realizada do lucro líquido do exercício pode ser destinado à constituição de reserva de lucros a realizar. |
 I | Você marcou D; gabarito A. A Lei nº 11.638/2007 acrescentou o **art. 195-A** à Lei 6.404/1976, criando a Reserva de Incentivos Fiscais. Antes dela, doações e subvenções para investimento entravam direto como Reserva de Capital no PL; a partir da 11.638/2007 (alinhamento ao CPC 07 / IFRS), passam pela DRE como receita e podem ser destinadas a essa reserva de lucros específica, permitindo sua exclusão da base do dividendo obrigatório. - **(B)** os requisitos da reserva estatutária (finalidade precisa, critério anual e limite máximo) constavam no **art. 194** desde a redação original de 1976. - **(C)** a alíquota de 5% do lucro líquido para a Reserva Legal já constava no **art. 193** em 1976. - **(D)** foi a que marquei: a reversão da reserva de contingência quando cessadas as razões ou ocorrida a perda já estava no **art. 195, § 2º** da lei original de 1976. - **(E)** a Reserva de Lucros a Realizar pelo excesso sobre a parcela realizada foi incluída pela **Lei nº 10.303/2001** (art. 197), e não pela 11.638/2007. Fonte: TEC #3365913 · Lei 11.638/2007 · Lei 6.404/1976, art. 195-A · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1853-1855`. [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED]] |
 
+^learnkit-325914092
 ^learnkit-393433431
 T | 26/10 · Destinação do resultado: Reserva Legal, Reserva de Incentivos Fiscais e Dividendo Obrigatório |
 MCQ | TEC #3846744. O Patrimônio Líquido de uma empresa, em 31/12/2024, era composto das contas a seguir, com os valores expressos em reais:
@@ -115,6 +121,7 @@ O | (D) retido na forma de Retenção de Lucros foi R$ 166.250. |
 O | (E) distribuído como Dividendos Mínimos Obrigatórios foi R$ 85.500. |
 I | Você marcou D; gabarito B. A parcela destinada à Reserva de Incentivos Fiscais pode ser excluída da base de cálculo do dividendo obrigatório (**Lei 6.404/76, art. 195-A c/c art. 202, I**). Reserva Legal: 5% × 300.000 = **15.000** (abaixo do teto de 20% do Capital de 1.000.000, que seria 200.000). Base dos dividendos = 300.000 − 15.000 (RL) − 50.000 (RIF) = **235.000**. Dividendos mínimos = 30% × 235.000 = **70.500**. Retenção de lucros (saldo remanescente) = 300.000 − 15.000 − 50.000 − 70.500 = **164.500**. - **(A)** e **(D)** trazem valores incorretos para a Retenção de Lucros (o saldo real remanescente é R$ 164.500; na D errei o valor ao calcular a retenção residual). - **(C)** calcula a Reserva Legal como 5% sobre 250.000 (12.500), mas a RL incide sobre o lucro líquido total do exercício (5% × 300.000 = 15.000). - **(E)** aplica 30% sobre 285.000 (300.000 − 15.000), esquecendo de abater os R$ 50.000 da Reserva de Incentivos Fiscais da base de cálculo. Fonte: TEC #3846744 · Lei 6.404/1976 (arts. 193, 195-A e 202) · cofre `MATERIAS/P1 - Contabilidade Geral.md:252-256` e `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1845-1855`. [[P1 - Contabilidade Geral#Dividendos]] |
 
+^learnkit-491887010
 T | 29/10 17:29 · lei tributária que prescreve método diferente vai só em livros ou registros auxiliares |
 MCQ | Segundo a Lei das Sociedades por Ações, as disposições da lei tributária que prescrevam métodos ou critérios contábeis diferentes devem ser observadas pela companhia: |
 A | (D) exclusivamente em livros ou registros auxiliares, sem modificação da escrituração mercantil e das demonstrações reguladas pela Lei. |
@@ -124,6 +131,7 @@ O | (C) em substituição ao regime de competência. |
 O | (E) em registros auxiliares, desde que modifiquem a escrituração mercantil. |
 I | Você marcou A; gabarito D. A escrituração oficial (mercantil) **não muda** por causa da lei tributária. O que a lei tributária ou uma lei especial exige de diferente vai exclusivamente em livros ou registros auxiliares, sem tocar na escrituração mercantil nem nas demonstrações da Lei. **(A)** e **(B)** misturam com outro instituto: a **nota explicativa** é para quando a própria companhia **muda** de método ou critério com efeito relevante (§ 1º), e não para a lei tributária. **(C)** o regime de competência continua valendo. **(E)** é o inverso: os registros auxiliares existem justamente para **não** modificar a escrituração mercantil. Fonte: Lei 6.404/76, art. 177, § 2º (pdf-md `Lei 6.404-1976 S.A. (Planalto, vigente).md`).. [[P2 - Contabilidade Avançada e de Custos#Escrituração (Lei 6.404/76)]] |
 
+^learnkit-792247531
 T | 08/12 16:24 · empréstimo a diretor fora do negócio usual é ARLP |
 MCQ | Em 31/12/X1, a Cia. Kappa tem: (1) duplicata de cliente a vencer em 30/06/X2; (2) empréstimo concedido a um diretor, fora dos negócios usuais, a vencer em 30/04/X2. No balanço, |
 A | (C) a duplicata vai para o circulante, e o empréstimo ao diretor para o realizável a longo prazo. |
@@ -133,6 +141,7 @@ O | (D) a duplicata vai para o realizável a longo prazo, e o empréstimo ao dir
 O | (E) o empréstimo ao diretor vai para investimentos, por ser direito contra parte relacionada. |
 I | Você marcou A; gabarito C. É o contrário do que você supôs: o crédito contra **coligada, controlada, diretor, acionista ou participante nos lucros** que não decorra de negócio usual vai sempre para o **realizável a longo prazo**, mesmo vencendo amanhã. A lei não confia que esse dinheiro volte no prazo. A duplicata segue o critério do prazo: vence no exercício seguinte, então é circulante. **(A)** aplicou o critério do prazo aos dois. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6547` · Lei 6.404/1976, art. 179, II. [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]] |
 
+^learnkit-495890034
 T | 08/12 16:24 · depósito não creditado soma ao extrato |
 MCQ | No Razão de uma loja, Bancos tem saldo de R$ 24.000, e o extrato mostra saldo credor de R$ 38.800. Pendências: cheques emitidos e não sacados, R$ 12.800; depósitos ainda não creditados pelo banco, R$ 5.000; cobrança de duplicatas creditada pelo banco e não lançada, R$ 7.200; tarifas debitadas e não lançadas, R$ 200. O saldo real de Bancos no Balanço é (ESAF · RFB 2002, reescrita em estilo FGV) |
 A | (A) R$ 31.000. |

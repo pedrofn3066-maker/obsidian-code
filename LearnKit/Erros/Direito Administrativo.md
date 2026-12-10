@@ -2,6 +2,7 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
+^learnkit-671232335
 T | 21/09 19:14 · Aplicação da lei (art. 3º) |
 MCQ | #2163505 FCC - 2022 - Auditor da Receita Estadual (SEFAZ AP)
 A LGPD aplica-se a qualquer operação de tratamento de dados realizada por pessoa natural ou por pessoa jurídica de direito público ou privado, desde que |
@@ -12,6 +13,7 @@ O | (D) a operação de tratamento seja realizada fora do território nacional. 
 O | (E) os dados pessoais tenham sido coletados de forma online, em meios digitais. |
 I | Você marcou E; gabarito C. O art. 3º lista condições **alternativas** (basta uma): (I) operação realizada **no território nacional**; (II) atividade voltada à **oferta de bens ou serviços** (ou tratamento de dados de pessoas no Brasil); (III) dados **coletados no Brasil** (titular aqui no momento da coleta, § 1º). A LGPD vale **independentemente do meio**, então "online/digital" (E) não é requisito. A e B são hipóteses de **não aplicação** (art. 4: fins particulares não econômicos, jornalísticos, artísticos; dados de fora sem uso compartilhado com agentes brasileiros). D inverte o inciso I (a operação tem de ser **no** território). Nota: a expressão "independentemente do meio" do caput não está transcrita no cofre; vem do texto da lei (conferir no planalto). **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:203-227` (arts. 3º e 4º) |
 
+^learnkit-192595747
 T | 21/09 19:16 · Transferência de dados pelo Poder Público a entidade privada |
 MCQ | #4144827 CEBRASPE (CESPE) - 2026 - Assistente em Arrecadação (Pref Porto Velho)
 A secretaria de saúde do município X firmou convênio administrativo com uma rede de laboratórios privados de diagnóstico para descentralizar a realização de exames laboratoriais vinculados a uma campanha de medicina preventiva. Para a operacionalização do serviço, o órgão público realizou a transferência de dados pessoais e históricos médicos dos pacientes para a base de dados da empresa parceira, tendo limitado o tratamento estritamente ao cumprimento daquela atividade pública específica, e comunicou formalmente a assinatura do instrumento à ANPD.
@@ -291,6 +293,7 @@ O | (C) 15 dias úteis. |
 O | (E) 35 dias úteis. |
 I | Você marcou E; gabarito D. Causa: chute. O par do art. 55, II vale para serviços e obras julgados por menor preço ou maior desconto: comum 10 dias úteis; especial 25 dias úteis, inclusive obra especial de engenharia. **(E)** voltou ao 35, que é da semi-integrada e das hipóteses residuais (e da técnica e preço, inciso IV). Maior desconto tem o mesmo prazo do menor preço. Fonte: `MATERIAS/P1 - Direito Administrativo.md:3306-3309` (Lei 14.133/2021, art. 55, II, a, b e d). [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] |
 
+^learnkit-488208330
 ^learnkit-125225913
 T | 30/11 21:06 · Serviços e fornecimentos contínuos (incl. software) têm prazo inicial de até 5 anos |
 MCQ | Determinado órgão público estadual pretende celebrar contrato administrativo para fornecimento de plataforma de segurança cibernética com suporte técnico contínuo e especializado 24x7 pelo prazo inicial de 36 meses. De acordo com a Lei nº 14.133/2021 (art. 106), esse prazo de vigência inicial é |

@@ -172,6 +172,7 @@ O | (D) só por concurso, porque implica nomeação para cargo efetivo. |
 O | (E) só com vínculo efetivo anterior, porque a chefia é privativa de titular de cargo efetivo. |
 I | Você marcou A; gabarito B. Chefia, direção e assessoramento são o único destino de cargos em comissão e funções de confiança (art. 37, V). Por isso a chefia se remunera pelo cargo em comissão que tenha essa atribuição em lei. A A erra no fim: chefiar não cria um segundo vínculo acumulável, nem permite somar tetos separados. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1736` e `:1749` (CF, art. 37, V). [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]] |
 
+^learnkit-558318396
 ^learnkit-752854614
 T | 07/12 18:18 · ADI: lei federal ou estadual; ADC: só federal |
 MCQ | Considere as afirmativas: I. O STF julga originariamente a ADI de lei federal ou estadual, que pode ser proposta pela Mesa de Assembleia Legislativa. II. O STF julga originariamente a ADC de lei federal ou estadual, que pode ser proposta pelo Presidente da República. III. Os tribunais declaram a constitucionalidade ou a inconstitucionalidade de lei pelo voto da maioria relativa de seus membros. Está **correto** apenas o que se afirma em |

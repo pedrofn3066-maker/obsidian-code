@@ -2,6 +2,7 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
+^learnkit-143768036
 T | 06/11 · Firewall bridge = transparente: move quadros (camada 2) sem endereço IP |
 MCQ | O firewall do tipo bridge, também conhecido como |
 A | (B) firewall transparente, é capaz de inspecionar, filtrar e mover quadros de rede entre interfaces. |
@@ -168,6 +169,7 @@ O | (C) Organiza o projeto em fases, que podem ser sequenciais ou superpostas. |
 O | (E) Relaciona a escolha da abordagem ao grau de incerteza e de volatilidade dos requisitos. |
 I | Você marcou A; gabarito D. O domínio trata da abordagem (preditiva, adaptativa, híbrida), da cadência de entrega e das fases do ciclo de vida. Métricas e linhas de base são do domínio Medição — a **(D)** é a afirmação **incorreta**. Você marcou **(A)**, que é uma afirmação correta: o comando pedia a incorreta. Fonte: `MATERIAS/P2 - Tecnologia da Informação.md:1168` (Medição: `:1172`). [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] |
 
+^learnkit-344962087
 ^learnkit-610433936
 T | 04/12 21:50 · cold site é inativo e tem pequeno intervalo de indisponibilidade |
 MCQ | Num **cold site**, em comparação com o hot site, |
