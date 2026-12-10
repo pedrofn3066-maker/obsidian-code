@@ -1877,7 +1877,12 @@ Objetivo do CPC 23: melhorar relevância e confiabilidade das demonstrações e 
 
 A entidade **deve** alterar a política se: for exigida por um CPC (obrigatória), ou se resultar em informação **confiável e mais relevante** (voluntária).
 
-**Estimativa contábil** — ajuste nos saldos contábeis decorrente da avaliação da situação atual e de obrigações e benefícios futuros. Alterações vêm de **nova informação**, e por isso **não são retificação de erro**. Exemplos: PECLD, valor justo de ativos e passivos financeiros, vida útil, obrigações de garantia, obsolescência de estoque. O uso de estimativas razoáveis é essencial e **não** reduz a confiabilidade.
+**Estimativa contábil** — <mark style="background:#fff88f">montantes monetários nas demonstrações contábeis sujeitos a incerteza de mensuração</mark> (definição dada pela Revisão CPC 20; CPC 23, p. 2). A estimativa envolve julgamento baseado na última informação disponível e confiável. Exemplos do pronunciamento: créditos de liquidação duvidosa, obsolescência de estoque, valor justo de ativos e passivos financeiros, vida útil de ativos depreciáveis e obrigações de garantia (item 32, p. 8–9). A mudança de estimativa decorre de mudança nas circunstâncias, de nova informação ou de maior experiência e, por natureza, **não se relaciona com períodos anteriores nem é correção de erro** (item 34, p. 9). Mudança de informação ou de técnica de mensuração é mudança de estimativa, salvo se corrigir erro de período anterior (item 34A, p. 9).
+
+> [!warning]- Redação anterior desta linha, corrigida em 10/12/2026
+> A nota usava a definição antiga de "mudança na estimativa contábil", excluída pela Revisão CPC 20 (o PDF compilado a marca como "Excluído"). Texto que estava aqui:
+>
+> **Estimativa contábil** — ajuste nos saldos contábeis decorrente da avaliação da situação atual e de obrigações e benefícios futuros. Alterações vêm de **nova informação**, e por isso **não são retificação de erro**. Exemplos: PECLD, valor justo de ativos e passivos financeiros, vida útil, obrigações de garantia, obsolescência de estoque. O uso de estimativas razoáveis é essencial e **não** reduz a confiabilidade.
 
 <mark style="background:#fff88f">A distinção que decide a questão é a forma de aplicação:</mark>
 
@@ -1936,6 +1941,40 @@ Quando for impraticável determinar o efeito em períodos anteriores, aplica-se 
 > **O padrão:** A FGV junta numa questão uma mudança de critério de estoque e uma correção de erro e pergunta onde cada efeito é registrado. (padrão de 1 prova FGV estadual, não confirmado)
 > **A armadilha:** Mandar um dos efeitos para a DRE, que é o tratamento da mudança de estimativa.
 > **Como resolver:** Política e erro: retrospectivos, ajuste em lucros acumulados (DMPL); estimativa: prospectiva, no resultado.
+
+
+**Regras de aplicação no texto do pronunciamento**
+
+- Mudança de política retrospectiva: ajusta-se o <mark style="background:#fff88f">saldo de abertura de cada componente do patrimônio líquido</mark> do período mais antigo apresentado e os comparativos, como se a política sempre tivesse sido aplicada (item 22, p. 6). Por isso o efeito aparece na **DMPL** (ajuste de exercícios anteriores), não na DRE do ano.
+- Mudança de estimativa: reconhecida prospectivamente <mark style="background:#fff88f">no resultado</mark> do período da mudança, ou do período da mudança e dos seguintes, se afetar todos (item 36, p. 9–10).
+- Erro material de período anterior: corrigido no primeiro conjunto de demonstrações publicado após a descoberta, reapresentando os comparativos do período em que ocorreu ou, se anterior a eles, os saldos de abertura do período mais antigo apresentado (item 42, p. 11).
+
+> [!quote]- Texto literal: CPC 23, definições, itens 14, 16, 22, 32, 34, 34A, 35, 36, 41 e 42 (CPC 23, Revisão 20)
+>
+> As estimativas contábeis são montantes monetários nas demonstrações contábeis que estão sujeitas a incerteza de mensuração. (Incluida pela Revisão de Pronunciamentos Técnicos n.º20) (p. 2)
+>
+> 14. A entidade deve alterar uma política contábil apenas se a mudança: (a) for exigida por Pronunciamento, Interpretação ou Orientação; ou (b) resultar em informação confiável e mais relevante nas demonstrações contábeis sobre os efeitos das transações, outros eventos ou condições acerca da posição patrimonial e financeira, do desempenho ou dos fluxos de caixa da entidade. (p. 5)
+>
+> 16. Não constituem mudanças nas políticas contábeis: (a) a adoção de política contábil para transações, outros eventos ou condições que difiram em essência daqueles que ocorriam anteriormente; e (b) a adoção de nova política contábil para transações, outros eventos ou condições que não ocorriam anteriormente ou eram imateriais. (p. 5)
+>
+> 22. Observado o disposto no item 23, quando uma mudança na política contábil é aplicada, retrospectivamente, de acordo com os itens 19(a) ou (b), a entidade deve ajustar o saldo de abertura de cada componente do patrimônio líquido afetado para o período anterior mais antigo apresentado e os demais montantes comparativos divulgados para cada período anterior apresentado, como se a nova política contábil tivesse sempre sido aplicada. (p. 6)
+>
+> 32. Como consequência das incertezas inerentes às atividades empresariais, muitos itens nas demonstrações contábeis não podem ser mensurados com precisão, podendo apenas ser estimados. A estimativa envolve julgamentos baseados na última informação disponível e confiável. Por exemplo, podem ser exigidas estimativas de: (a) créditos de liquidação duvidosa; (b) obsolescência de estoque; (c) valor justo de ativos financeiros ou passivos financeiros; (d) vida útil de ativos depreciáveis ou o padrão esperado de consumo dos futuros benefícios econômicos incorporados nesses ativos; e (e) obrigações decorrentes de garantias. Estimativas 32. Uma política contábil pode exigir que os itens em demonstrações contábeis sejam mensuradas de uma forma que envolva a incerteza de mensuração - ou seja, a política contábil pode exigir que esses itens sejam mensurados em quantidades monetárias que não possam ser observadas diretamente e devem ser estimadas. Nesse caso, a entidade desenvolve uma estimativa contábil para atingir o objetivo estabelecido pela política contábil. Desenvolver estimativas contábeis envolve o uso de julgamentos ou pressupostos baseados na última informação disponível e confiável. Exemplos de estimativas contábeis incluem: (a) ajuste para perdas de crédito esperadas, aplicando o CPC 48; (b) valor líquido realizável de um item de estoque, aplicando o CPC 16; (c) valor justo de um ativo ou passivo, aplicando o CPC 46; (d) despesa de depreciação para um item do ativo imobilizado, aplicando o CPC 27; e (e) uma provisão para obrigações decorrentes de garantias, aplicando o CPC 25. (Alterado pela Revisão de Pronunciamentos Técnicos n.º 20) 32A. A entidade utiliza informações e técnicas de mensuração para desenvolver uma estimativa contábil. As técnicas de mensuração incluem técnicas de estimativa (por exemplo, técnicas usadas para mensurar ajuste para perdas de crédito esperadas aplicando o CPC 48) e técnicas de valorização (por exemplo, técnicas usadas para mensurar o valor justo de um ativo ou passivo aplicando o CPC 46). (Incluída pela Revisão de Pronunciamentos Técnicos n.º 20) 32B. O termo “estimativa” nos Pronunciamentos Técnicos do CPC às vezes se refere a uma estimativa que não é uma estimativa contábil conforme definido neste Pronunciamento. Por exemplo, às vezes se refere a uma informação utilizada no desenvolvimento de estimativas contábeis. (Incluída pela Revisão de Pronunciamentos Técnicos n.º 20) (p. 8–9)
+>
+> 34. A entidade pode precisar alterar uma estimativa contábil se ocorrerem mudanças nas circunstâncias em que a estimativa contábil se baseou ou em consequência de novas informações ou maior experiência. Por sua natureza, uma mudança em uma estimativa contábil não se relaciona com períodos anteriores e não é a correção de um erro. (Alterado pela Revisão de Pronunciamentos Técnicos n.º 20). 34A. Os efeitos em uma estimativa contábil de uma alteração em uma informação ou uma alteração em uma técnica de mensuração são alterações nas estimativas contábeis, a menos que resultem da correção de erro de período anterior. (Incluída pela Revisão de Pronunciamentos Técnicos n.º 20). (p. 9)
+>
+> 35. A mudança na base de avaliação é uma mudança na política contábil e não uma mudança na estimativa contábil. Quando for difícil distinguir uma mudança na política contábil de uma mudança na estimativa contábil, a mudança é tratada como mudança na estimativa contábil. (p. 9)
+>
+> 36. O efeito de mudança na estimativa contábil que não seja uma mudança à qual se aplique o item 37 deve ser reconhecido prospectivamente, incluindo-o nos resultados do: (a) período da mudança, se a mudança afetar apenas esse período; ou (b) período da mudança e futuros períodos, se a mudança afetar todos eles. (p. 9–10)
+>
+> 41. Erros podem ocorrer no registro, na mensuração, na apresentação ou na divulgação de elementos de demonstrações contábeis. As demonstrações contábeis não estarão em conformidade com os Pronunciamentos, Interpretações e Orientações deste CPC se contiverem erros materiais ou erros imateriais cometidos intencionalmente para alcançar determinada apresentação da posição patrimonial e financeira, do desempenho ou dos fluxos de caixa da entidade. Os potenciais erros do período corrente descobertos nesse período devem ser corrigidos antes de as demonstrações contábeis serem autorizadas para publicação. Contudo, os erros materiais, por vezes, não são descobertos até um período subsequente, e esses erros de períodos anteriores são corrigidos na informação comparativa apresentada nas demonstrações contábeis desse período subsequente (ver itens 42 a 47). (p. 10–11)
+>
+> 42. Sujeito ao disposto no item 43, a entidade deve corrigir os erros materiais de períodos anteriores retrospectivamente no primeiro conjunto de demonstrações contábeis cuja autorização para publicação ocorra após a descoberta de tais erros: (a) por reapresentação dos valores comparativos para o período anterior apresentado em que tenha ocorrido o erro; ou (b) se o erro ocorreu antes do período anterior mais antigo apresentado, da reapresentação dos saldos de abertura dos ativos, dos passivos e do patrimônio líquido para o período anterior mais antigo apresentado. (p. 11)
+>
+> *(No item 34, mantida só a redação dada pela Revisão CPC 20; a anterior, que o PDF ainda mostra, foi omitida.)*
+
+> [!info]- Ponte
+> - [[#- Demonstração de Mudança do Patrimônio Líquido (DMPL);]]: onde aparecem os ajustes retrospectivos de política e de erro (o ponto da FGV 2022, SEFAZ-AM, Q9).
 
 ### - Receita com Contrato com Cliente (CPC 47)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
@@ -2705,6 +2744,49 @@ O CPC 48 permite duas faculdades excepcionais na data de aquisição inicial:
 | **VJORA $\to$ VJR** | Continua a ser mensurado ao Valor Justo `(item 5.6.7)`. | O ganho/perda acumulado em AAP (PL) é **reclassificado para o Resultado (DRE)** como ajuste de reclassificação! |
 
 ---
+
+#### 8. Passivo financeiro × instrumento patrimonial (CPC 39)
+
+- **Instrumento patrimonial** é contrato que evidencia <mark style="background:#fff88f">participação nos ativos da entidade depois de deduzidos todos os passivos</mark> (definições, p. 8).
+- O emissor classifica o instrumento (ou seus componentes) no reconhecimento inicial como passivo financeiro, ativo financeiro ou instrumento patrimonial pela <mark style="background:#fff88f">essência do contrato</mark>, não pela forma jurídica (itens 15 e 18, p. 10 e 14).
+- É instrumento patrimonial **só se** não houver obrigação contratual de entregar caixa ou outro ativo financeiro, nem de trocar ativos ou passivos financeiros em condições potencialmente desfavoráveis (item 16(a), p. 10). ⚠️ Ação preferencial com **resgate obrigatório** por valor fixo ou determinável (ou que dê ao titular o direito de exigir o resgate) é **passivo financeiro**, ainda que tenha forma de ação (item 18(a), p. 14).
+- **Instrumento composto** (ex.: debênture conversível em ações): separa-se o componente de passivo do componente de PL (itens 28 e 29, p. 19). Mede-se <mark style="background:#fff88f">primeiro o passivo</mark>, pelo valor justo de uma dívida similar sem a opção de conversão; o PL é o **resíduo** (item 32, p. 20).
+- **Compensação** de ativo e passivo financeiro só quando a entidade tem <mark style="background:#fff88f">direito legalmente executável</mark> de liquidar pelo líquido **e** intenção de liquidar em base líquida ou simultaneamente (item 42, p. 22–23).
+
+> [!quote]- Texto literal: CPC 39, definição de instrumento patrimonial, itens 15, 16(a), 18 (caput e alínea a), 28, 32 e 42 (CPC 39, Revisão 21)
+>
+> Instrumento patrimonial é qualquer contrato que evidencie uma participação nos ativos de uma entidade após a dedução de todos os seus passivos. (p. 8)
+>
+> 15. O emissor de instrumento financeiro deve classificar o instrumento, ou parte de seus componentes, no reconhecimento inicial como passivo financeiro, ativo financeiro ou instrumento patrimonial de acordo com a essência do acordo contratual e as definições de passivo financeiro, ativo financeiro e instrumento patrimonial. (p. 10)
+>
+> 16. Quando um emitente aplicar as definições do item 11 para determinar se um instrumento financeiro é um instrumento patrimonial em vez de um passivo financeiro, o instrumento será um instrumento patrimonial se, e somente se, estiver de acordo com ambas as condições (a) e (b) a seguir: (a) o instrumento não possuir obrigação contratual de: (i) entregar caixa ou outro ativo financeiro à outra entidade; ou (ii) trocar ativos financeiros ou passivos financeiros com outra entidade sob condições potencialmente desfavoráveis ao emissor. (p. 10)
+>
+> 18. A essência de um instrumento financeiro, em vez de sua forma jurídica, rege sua classificação no balanço patrimonial da entidade. Essência e forma legal são comumente consistentes, mas nem sempre. Alguns instrumentos financeiros assumem a forma legal de patrimônio líquido, mas são passivos em sua essência e outros podem combinar características associadas a instrumentos patrimoniais e características associadas a passivos financeiros. Por exemplo: (a) uma ação preferencial que proporcione resgate obrigatório pelo emitente por uma quantia fixa ou determinável em data fixa ou futura, ou dê ao titular o direito de exigir que o emitente resgate o instrumento numa ou após uma data específica por uma quantia fixa ou determinável, é um passivo financeiro; (p. 14)
+>
+> 28. O emitente de instrumento financeiro não derivativo deve avaliar os termos do instrumento financeiro para determinar se ele contém tanto um passivo quanto um componente de patrimônio líquido. Tais componentes devem ser classificados separadamente como passivos financeiros, ativos financeiros ou instrumentos patrimoniais de acordo com o item 15. (p. 19)
+>
+> 32. De acordo com a abordagem descrita no item 31, o emissor de título conversível em ações ordinárias deve determinar primeiro o valor contábil do componente do passivo, mensurando o valor justo de passivo similar (incluindo quaisquer características embutidas de derivativo que não seja de patrimônio líquido) que não tenha um componente de patrimônio líquido associado. O valor contábil do instrumento patrimonial representado pela opção de conversão do instrumento em ações ordinárias deve ser, então, determinado pela dedução do valor justo do passivo financeiro do valor justo do instrumento financeiro composto como um todo. (p. 20)
+>
+> 42. O ativo financeiro e o passivo financeiro devem ser compensados, e o montante líquido apresentado nas demonstrações contábeis, quando, e somente quando, a entidade: (a) dispõe de um direito legalmente executável para liquidar pelo montante líquido; e (b) tiver a intenção tanto de liquidar em base líquida, ou realizar o ativo e liquidar o passivo simultaneamente. Na contabilização da transferência de ativo financeiro que não se qualifica para baixa, a entidade não deve compensar o ativo transferido e o passivo associado (ver CPC 48, item 3.2.22). (Alterado pela Revisão CPC 12) (p. 22–23)
+>
+> *(Itens 16 e 18 transcritos só até a parte citada (16(a); 18 caput e alínea a).)*
+>
+> *(No item 42, mantida só a remissão dada pela Revisão CPC 12 (CPC 48, item 3.2.22); a anterior, ao CPC 38, foi omitida.)*
+
+> [!tip]- Lupa: separar a debênture conversível
+> **A ideia:** a debênture conversível é duas coisas num papel só: uma dívida e uma opção de virar sócio. A dívida é medida primeiro, porque tem valor de mercado comparável; o que sobra é patrimônio.
+>
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): emissão de debêntures conversíveis por R$ 1.000.000; uma dívida igual, sem conversão, valeria R$ 920.000.
+> 1. Passivo = valor justo da dívida similar = 920.000.
+> 2. PL = 1.000.000 − 920.000 = 80.000 (opção de conversão).
+> 3. `D Caixa 1.000.000 / C Debêntures a pagar 920.000 / C PL – opção de conversão 80.000`.
+>
+> **O erro clássico:** medir primeiro o componente de PL; registrar tudo como passivo; ou tratar ação preferencial resgatável obrigatoriamente como PL porque "é ação".
+
+> [!info]- Ponte
+> - [[#- Debêntures]]: a nota trata das debêntures pelo lado da dívida; a conversível tem um pedaço no PL.
+> - [[#- Ações em Tesouraria]]: recompra do próprio instrumento patrimonial (CPC 39, item 33).
+
 
 #### Questões Comentadas e Provas Anteriores (CPC 48)
 
@@ -4396,6 +4478,33 @@ Conta **retificadora** do Patrimônio Líquido (apresenta saldo **devedor**), qu
 > 2. Afirma que ações em tesouraria geram direito a dividendos que a própria empresa recebe. **ERRADO: direitos políticos e patrimoniais ficam suspensos.**
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Reservas de Capital|Reservas de Capital]] — Reserva de alienação de ações em tesouraria (LVAT); [[P2 - Contabilidade Avançada e de Custos#- Capital Social (Subscrito, a Realizar, Realizado)|Capital Social]] — cancelamento de ações e redução de capital.
+
+**O que o CPC 39 diz sobre ações em tesouraria e custos de transação**
+
+- Instrumento patrimonial readquirido (ação em tesouraria) é <mark style="background:#fff88f">deduzido do PL</mark>; nenhum ganho ou perda vai ao resultado na compra, venda, emissão ou cancelamento; os valores pagos ou recebidos vão direto ao PL (item 33, p. 20).
+- **Custos de transação** de uma operação com o próprio capital (registro, taxas, advogados, consultores, impressão) são <mark style="background:#fff88f">dedução do PL, líquidos do benefício fiscal</mark>, se incrementais e diretamente atribuíveis; se a operação for abandonada, viram despesa (itens 35 e 37, p. 21–22).
+
+> [!quote]- Texto literal: CPC 39, itens 33, 35 e 37 (CPC 39, Revisão 21)
+>
+> 33. Se a entidade readquire seus próprios instrumentos patrimoniais, esses instrumentos (ações em tesouraria) devem ser deduzidos do patrimônio líquido. Nenhum ganho ou perda deve ser reconhecido no resultado na compra, venda, emissão ou cancelamento de instrumentos patrimoniais da própria entidade. Tais ações em tesouraria podem ser adquiridas e mantidas pela entidade ou outro membro do grupo consolidado. Montantes pagos ou recebidos devem ser contabilizados diretamente no patrimônio. (p. 20)
+>
+> 35. Juros, dividendos, perdas e ganhos relativos a um instrumento financeiro ou a um componente que é um passivo financeiro devem ser reconhecidos como receita ou despesa no resultado. Distribuições a titulares de instrumento patrimonial devem ser debitadas pela entidade diretamente no patrimônio líquido, líquido de qualquer benefício tributário. Custos de transação de uma transação de patrimônio líquido devem ser contabilizados como dedução do patrimônio líquido, líquido de qualquer benefício fiscal. (p. 21)
+>
+> 37. A entidade incorre normalmente em vários custos na emissão ou aquisição de seus próprios instrumentos patrimoniais. Esses custos podem incluir registro e outras taxas regulatórias, montantes pagos a consultores jurídicos, contábeis e outros profissionais, custos de impressão e outros tributos. Os custos de transação de uma transação de patrimônio líquido são contabilizados como dedução do patrimônio (líquido de qualquer benefício tributário) na medida em que representam custos incrementais atribuídos diretamente à transação de patrimônio líquido que de outra forma seriam evitados. Os custos de transação de patrimônio líquido que é abandonada devem ser reconhecidos como despesa. (p. 21–22)
+
+> [!tip]- Lupa: compra de ações em tesouraria com custos de transação
+> **A ideia:** comprar as próprias ações é transação com os sócios, não com terceiros. Por isso nada passa pela DRE, nem o custo pago para fazer a operação.
+>
+> **Passo a passo** (dados da FGV 2022, SEFAZ-AM, Q8): ações recompradas por R$ 100.000, com R$ 15.000 de custos de transação.
+> 1. Os custos são incrementais e diretamente atribuíveis à operação → vão para o PL junto com a ação (item 37).
+> 2. `D (−) Ações em tesouraria 115.000 / C Caixa 115.000` (gabarito B).
+>
+> **O erro clássico:** mandar os R$ 15.000 para despesa (alternativas D e E) ou debitar o capital social na compra (alternativa A).
+
+> [!info]- Ponte
+> - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q8]]: a FGV cobrou exatamente esse lançamento.
+> - [[#- Instrumentos Financeiros (CPC 48);]]: a classificação entre passivo e instrumento patrimonial está no tópico "8. Passivo financeiro × instrumento patrimonial (CPC 39)".
+
 - [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4733?indice=1&materia=4726)
     
@@ -5257,6 +5366,65 @@ Uma entidade mantém atividades em moeda estrangeira de duas formas: **transaç�
 **Ajuste Acumulado de Conversão (AAC)** é a diferença originada entre a taxa de fechamento e a histórica na conversão do **capital social**, e entre a taxa de fechamento e a média na conversão dos **lucros acumulados**.
 
 ⚠️ O ajuste de um investimento no exterior por variação cambial **<mark style="background:rgba(255,0,0,0.25)">não transita pelo resultado</mark>** — vai direto ao PL, em Ajuste Acumulado de Conversão.
+
+**Transação em moeda estrangeira, passo a passo (CPC 02 R2)**
+
+- **Moeda funcional** é a do ambiente econômico principal em que a entidade opera, normalmente aquele em que ela <mark style="background:#fff88f">gera e despende caixa</mark>; pesam a moeda que mais influencia os preços de venda e a que mais influencia os custos (mão de obra, matéria-prima) (definições, p. 4; item 9, p. 5).
+- **Itens monetários** são dinheiro em caixa e ativos e passivos a receber ou pagar em <mark style="background:#fff88f">número fixo ou determinável de unidades de moeda</mark> (clientes, fornecedores, empréstimos). O resto (estoque, imobilizado, adiantamentos em bens) é não monetário (definições, p. 4).
+- **Reconhecimento inicial:** pela taxa de câmbio **à vista da data da transação** (item 21, p. 9).
+
+**No fechamento de cada período (item 23, p. 9)**
+
+| Item | Taxa |
+| --- | --- |
+| Monetário | <mark style="background:#fff88f">fechamento</mark> |
+| Não monetário mensurado a custo histórico | **histórica** (data da transação) |
+| Não monetário mensurado a valor justo | da data em que o valor justo foi mensurado |
+
+- Variação cambial de **item monetário** (na liquidação ou na conversão) vai para o <mark style="background:#fff88f">resultado do período</mark> (item 28, p. 11). Na de **item não monetário**, a variação acompanha o ganho ou a perda do item: se o ganho vai a ORA, a variação vai a ORA; se vai ao resultado, ao resultado (item 30, p. 11).
+- **Conversão para a moeda de apresentação** (entidade no exterior): ativos e passivos pela taxa de **fechamento**; receitas e despesas pelas taxas das **datas das transações**; <mark style="background:#fff88f">todas as diferenças em ORA</mark> (item 39, p. 13–14).
+- **Baixa da entidade no exterior:** o montante acumulado em ORA é <mark style="background:#fff88f">transferido para o resultado</mark> (ajuste de reclassificação) quando se reconhece o ganho ou a perda na baixa (item 48, p. 17). ⚠️ Não reciclar seria o erro: essa é uma das ORA que voltam ao resultado.
+
+> [!quote]- Texto literal: CPC 02 (R2), definições, itens 9, 21, 23, 28, 30, 39 e 48 (CPC 02 R2)
+>
+> Moeda funcional é a moeda do ambiente econômico principal no qual a entidade opera. (p. 4)
+>
+> Itens monetários são unidades de moeda mantidas em caixa e ativos e passivos a serem recebidos ou pagos em um número fixo ou determinado de unidades de moeda. (p. 4)
+>
+> 9. O ambiente econômico principal no qual a entidade opera é normalmente aquele em que principalmente ela gera e despende caixa. A entidade deve considerar os seguintes fatores na determinação de sua moeda funcional: (c) a moeda: (i) que mais influencia os preços de venda de bens e serviços (geralmente é a moeda na qual os preços de venda para seus bens e serviços estão expressos e são liquidados); e (ii) do país cujas forças competitivas e regulações mais influenciam na determinação dos preços de venda para seus bens e serviços; (d) a moeda que mais influencia fatores como mão de obra, matéria-prima e outros custos para o fornecimento de bens ou serviços (geralmente é a moeda na qual tais custos estão expressos e são liquidados). (p. 5)
+>
+> 21. Uma transação em moeda estrangeira deve ser reconhecida contabilmente, no momento inicial, pela moeda funcional, mediante a aplicação da taxa de câmbio à vista entre a moeda funcional e a moeda estrangeira, na data da transação, sobre o montante em moeda estrangeira. (p. 9)
+>
+> 23. Ao término da cada período de reporte: (a) os itens monetários em moeda estrangeira devem ser convertidos, usando-se a taxa de câmbio de fechamento; (b) os itens não monetários que são mensurados pelo custo histórico em moeda estrangeira devem ser convertidos, usando-se a taxa de câmbio vigente na data da transação; e (c) os itens não monetários que são mensurados pelo valor justo em moeda estrangeira devem ser convertidos, usando-se as taxas de câmbio vigentes nas datas em que o valor justo tiver sido mensurado. (Alterada pela Revisão CPC 03) (p. 9)
+>
+> 28. As variações cambiais advindas da liquidação de itens monetários ou da conversão de itens monetários por taxas diferentes daquelas pelas quais foram convertidos quando da mensuração inicial, durante o período ou em demonstrações contábeis anteriores, devem ser reconhecidas na demonstração do resultado no período em que surgirem, com exceção daquelas descritas no item 32. (p. 11)
+>
+> 30. Quando um ganho ou uma perda sobre itens não monetários for reconhecido em conta específica de outros resultados abrangentes, qualquer variação cambial atribuída a esse componente de ganho ou perda deve ser também reconhecida em conta específica de outros resultados abrangentes. Por outro lado, quando um ganho ou uma perda sobre item não monetário for reconhecido na demonstração do resultado do período, qualquer variação cambial atribuída a esse ganho ou perda deve ser também reconhecida na demonstração do resultado do período. (p. 11)
+>
+> 39. Os resultados e a posição financeira da entidade, cuja moeda funcional não é moeda de economia hiperinflacionária, devem ser convertidos para moeda de apresentação diferente, adotando-se os seguintes procedimentos: (a) ativos e passivos para cada balanço patrimonial apresentado (incluindo os balanços comparativos) devem ser convertidos, utilizando-se a taxa de câmbio de fechamento na data do respectivo balanço; (b) receitas e despesas para cada demonstração do resultado abrangente ou demonstração do resultado apresentada (incluindo as demonstrações comparativas) devem ser convertidas pelas taxas de câmbio vigentes nas datas de ocorrência das transações; e (c) todas as variações cambiais resultantes devem ser reconhecidas em outros resultados abrangentes. (p. 13–14)
+>
+> 48. Na baixa de entidade no exterior, o montante acumulado de variações cambiais relacionadas a essa entidade no exterior, reconhecido em outros resultados abrangentes e registrado em conta específica do patrimônio líquido, deve ser transferido do patrimônio líquido para a demonstração do resultado (como ajuste de reclassificação) quando o ganho ou a perda na baixa for reconhecido (a esse respeito ver Pronunciamento Técnico CPC 26 − Apresentação das Demonstrações Contábeis). (p. 17)
+>
+> *(No item 9, o PDF compilado traz só as alíneas (c) e (d), sem (a) e (b); transcrito como está.)*
+>
+> *(No item 23(c), mantida só a redação dada pela Revisão CPC 03; a anterior, que o PDF ainda mostra, foi omitida.)*
+
+> [!tip]- Lupa: item monetário × não monetário no fechamento
+> **A ideia:** só o que vai virar uma quantia fixa de moeda estrangeira (receber ou pagar) é reavaliado pelo câmbio do fechamento; o bem comprado fica pelo câmbio do dia da compra.
+>
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): empresa com moeda funcional real compra estoque por US$ 10.000 a prazo, em 01/11, com dólar a R$ 5,00. Em 31/12 o dólar está a R$ 5,20.
+> 1. Na compra: `D Estoque 50.000 / C Fornecedores estrangeiros 50.000` (taxa à vista, item 21).
+> 2. Em 31/12, o estoque (não monetário, a custo) **continua 50.000**: taxa histórica.
+> 3. O fornecedor (monetário) vai a 10.000 × 5,20 = 52.000: `D Despesa de variação cambial 2.000 / C Fornecedores estrangeiros 2.000`, no resultado (item 28).
+> 4. Se a subsidiária no exterior for convertida para reais, a diferença de conversão vai para ORA (item 39) e só passa ao resultado na baixa do investimento (item 48).
+>
+> **O erro clássico:** atualizar o estoque ou o imobilizado pelo câmbio de fechamento; mandar a variação de fornecedor ou empréstimo para ORA; ou dizer que o ajuste acumulado de conversão nunca volta ao resultado.
+
+> [!info]- Ponte
+> - [[#Variações Cambiais em Moeda Estrangeira (CPC 02)]]: a Lei 6.404 (art. 184, II) manda converter as obrigações em moeda estrangeira pela taxa da data do balanço, o mesmo resultado do item 23(a).
+> - [[#- Ajustes Acumulados de Conversão]]: a conta do PL onde ficam as diferenças do item 39.
+> - [[#- Demonstração do Resultado Abrangente (DRA); e]]: a diferença de conversão é ORA que se recicla na baixa.
+
 
 -Resumo tec:
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4747).  #tec/resumo 
@@ -7520,6 +7688,17 @@ Os equivalentes de caixa são mantidos com a finalidade de atender a compromisso
 > 25. Os fluxos de caixa advindos de transações em moeda estrangeira devem ser registrados na moeda funcional da entidade pela aplicação, ao montante em moeda estrangeira, das taxas de câmbio entre a moeda funcional e a moeda estrangeira observadas na data da ocorrência do fluxo de caixa.
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);|Ajustes de Conversão de Câmbio (CPC 02)]] — conversão de demonstrações e variação cambial.
+
+- ⚠️ **Variação cambial sobre o caixa** (item 28, p. 8): ganho ou perda cambial não realizado não é fluxo de caixa. O efeito do câmbio sobre o caixa e equivalentes em moeda estrangeira aparece <mark style="background:#fff88f">separadamente das atividades operacionais, de investimento e de financiamento</mark>, só para conciliar o saldo inicial com o final.
+
+> [!quote]- Texto literal: CPC 03 (R2), item 28 (CPC 03 R2)
+>
+> 28. Ganhos e perdas não realizados resultantes de mudanças nas taxas de câmbio de moedas estrangeiras não são fluxos de caixa. Todavia, o efeito das mudanças nas taxas de câmbio sobre o caixa e equivalentes de caixa, mantidos ou devidos em moeda estrangeira, é apresentado na demonstração dos fluxos de caixa, a fim de conciliar o caixa e equivalentes de caixa no começo e no fim do período. Esse valor é apresentado separadamente dos fluxos de caixa das atividades operacionais, de investimento e de financiamento e inclui as diferenças, se existirem, caso tais fluxos de caixa tivessem sido divulgados às taxas de câmbio do fim do período. (p. 8)
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q66]]: a FGV cobrou esta regra na DFC do setor público; a resposta foi "separadamente dos fluxos de caixa das três atividades".
+> - [[P2 - CASP#- DFC]]: a mesma apresentação na DFC do setor público.
+
 
 **Transações Não Caixa (Itens 43 e 44 do CPC 03 R2)**:
 - Transações de investimento e financiamento que **não demandam o uso de caixa ou equivalentes de caixa** <mark style="background:#fff88f">não devem ser incluídas no corpo da demonstração dos fluxos de caixa</mark> `(CPC 03, p. 34, 49)`.
