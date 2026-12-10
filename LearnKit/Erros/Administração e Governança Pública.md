@@ -2,6 +2,7 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco` das matérias da prova-alvo. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
+^learnkit-163381893
 T | 04/12 21:14 · competitividade é princípio do gerencialismo; desconcentração não |
 MCQ | São princípios do gerencialismo, exceto: |
 A | (B) desconcentração. |

@@ -2,6 +2,7 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco` das matérias da prova-alvo. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
+^learnkit-373326658
 T | 04/10 · Capital circulante líquido: ativo circulante a partir da variação |
 MCQ | Considere as seguintes informações do demonstrativo de origem e aplicação de recursos.
 Ativo circulante em 31 de dezembro de 2017: R$ 1.100,00
@@ -16,6 +17,7 @@ O | (C) R$ 1.800,00 |
 O | (E) R$ 2.100,00 |
 I | Você marcou C; gabarito D. O enunciado dá a **variação** do CCL (+400), não o CCL de 2018. Primeiro ache o CCL de 2017 e some o aumento, depois volte para o ativo: CCL = AC − PC. CCL 2017 = 1.100 − 1.000 = 100 · CCL 2018 = 100 + 400 = 500 · AC 2018 = CCL 2018 + PC 2018 = 500 + 1.500 = 2.000. Pelo caminho do TEC (variação): 400 = (AC 2018 − 1.100) − (1.500 − 1.000), logo AC 2018 = 2.000. **(A)** R$ 500 é só o CCL de 2018, sem somar o passivo circulante. Fonte: comentário do TEC (equação da variação do CCL) · cofre `MATERIAS/P1 - Contabilidade Geral.md:321` · TEC #1117772. [[P1 - Contabilidade Geral#Índices de Liquidez]] |
 
+^learnkit-698219698
 T | 26/10 · Destinação do resultado e cálculo do Patrimônio Líquido final |
 MCQ | TEC #3553917. Para responder à questão abaixo, utilize as informações a seguir:
 O Patrimônio Líquido da empresa Importadora de Tecidos S.A., apresentado no Balanço Patrimonial de 31/12/2022, era composto das seguintes contas com os saldos expressos em reais:
@@ -37,6 +39,7 @@ O | (C) R$ 74.160.000,00 |
 O | (D) R$ 73.584.000,00 |
 I | Você marcou D; gabarito E. Para apurar o PL final, basta lembrar que as reservas de lucros são permutações internas do PL e a única saída de valor do PL é o dividendo obrigatório. Reserva Legal: 5% × 28.800.000 = **1.440.000** (abaixo do teto de 20% de 48.000.000 = 9.600.000). Base do dividendo = 28.800.000 − 1.440.000 = **27.360.000**. Dividendo obrigatório = 30% × 27.360.000 = **8.208.000**. PL Final = PL Inicial (54.000.000) + Lucro Líquido (28.800.000) − Dividendos (8.208.000) = **74.592.000,00**. - **(A)**, **(B)**, **(C)** e **(D)** decorrem de erros na dinâmica das reservas ou na base de cálculo dos dividendos. Na (D), que marquei, o valor decorre de deduzir parcelas de reservas do PL final ou aplicar dedução equivocada de retenções. Fonte: TEC #3553917 · Lei 6.404/1976 (art. 193 e art. 202) · cofre `MATERIAS/P1 - Contabilidade Geral.md:245-246`. [[P1 - Contabilidade Geral#Dividendos]] |
 
+^learnkit-393433431
 T | 26/10 · Destinação do resultado: Reserva Legal, Reserva de Incentivos Fiscais e Dividendo Obrigatório |
 MCQ | TEC #3846744. O Patrimônio Líquido de uma empresa, em 31/12/2024, era composto das contas a seguir, com os valores expressos em reais:
 • Capital Social .......................................................................... 1.000.000

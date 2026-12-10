@@ -2,6 +2,7 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco` das matérias da prova-alvo. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
+^learnkit-258832135
 T | 06/11 · Preço do próprio bem move ao longo da curva; não a desloca |
 MCQ | Sobre a curva de demanda, é correto afirmar: |
 A | (A) A mudança no preço das bicicletas não levará a um deslocamento da curva de demanda por bicicletas. |

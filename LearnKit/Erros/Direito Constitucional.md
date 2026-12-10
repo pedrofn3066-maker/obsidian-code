@@ -2,6 +2,7 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco` das matérias da prova-alvo. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
+^learnkit-930092051
 T | 23/10 · Mutação constitucional |
 MCQ | A mutação constitucional pressupõe que |
 A | (C) há nova interpretação sem alteração do texto. |
@@ -11,6 +12,7 @@ O | (D) o que antes era legal, passou a ser ilegal. |
 O | (E) houve alteração formal da Constituição, por qualquer meio de revisão. |
 I | Você marcou E; gabarito C. Mutação constitucional é mudança informal do significado da norma, sem alterar o texto (novo costume constitucional ou via interpretativa). É a interpretação evolutiva (Novelino). **(A)** emenda é o processo **formal** (art. 60) e muda a letra. **(B)** nova Constituição é obra do poder constituinte originário. **(D)** legal × ilegal não define mutação. **(E)** é o inverso: alteração formal é reforma (emenda/revisão), não mutação. Fonte: comentário do TEC (Novelino, Gilmar Mendes, Lenza) · cofre `MATERIAS/P1 - Direito Constitucional.md:434`. [[P1 - Direito Constitucional#- Poder Constituinte;]] |
 
+^learnkit-126376046
 T | 23/10 · Direitos coletivos dos trabalhadores: unicidade sindical (art. 8º) |
 MCQ | De acordo com a Constituição Federal de 1988, “todos são iguais perante a lei [...]”. No segundo capítulo da Constituição estão dispostos os direitos sociais que versam pela garantia de proteção e garantias dadas pelo estado de direito. Nesse sentido, VETA-SE: |
 A | (D) Criação de mais de uma organização sindical em qualquer grau de representatividade. |
@@ -20,6 +22,7 @@ O | (C) Participação dos sindicatos nas negociações coletivas de trabalho na
 O | (E) Criação de mais de uma associação sindical em qualquer categoria profissional ou econômica. |
 I | Você marcou B; gabarito D. O comando é de **vedação** ("veta-se"). A CF veda mais de uma organização sindical, em qualquer grau, da mesma categoria na mesma base territorial, que não pode ser inferior a um Município (art. 8º, II): é a **unicidade sindical**. As demais alternativas são direitos assegurados. **(B)** é o art. 8º, IV (a assembleia geral fixa a contribuição descontada em folha). **(A)** é o art. 8º, VII. **(C)** é o art. 8º, VI. **(E)** a vedação só vale para a **mesma base territorial**, então "em qualquer categoria" não é vedado. Fonte: comentário do TEC (cita Convenção 87 da OIT, não ratificada pelo Brasil por causa da unicidade) · cofre `MATERIAS/P1 - Direito Constitucional.md:943`. [[P1 - Direito Constitucional#Direitos Coletivos dos Trabalhadores (arts. 8º a 11 da CF/1988)]] |
 
+^learnkit-691621204
 T | 23/10 · Dignidade da pessoa humana como fundamento (art. 1º, III) |
 MCQ | Ao apreciar a constitucionalidade da previsão legal relativa à separação obrigatória de bens nos casamentos e uniões estáveis com pessoa maior de setenta anos, o Supremo Tribunal Federal assentou que sua aplicação absoluta implica violação de determinado princípio, consagrado como norma constitucional, "em duas de suas vertentes: I. da autonomia individual, porque impede que pessoas capazes para praticar atos da vida civil façam suas escolhas existenciais livremente; e II. do valor intrínseco de toda pessoa, por tratar idosos como instrumento para a satisfação do interesse patrimonial dos herdeiros". A mesma norma constitucional havia sido invocada como razão de decidir pela Corte, ao concluir pela inconstitucionalidade de regulamento técnico que restringia a doação de sangue por homossexuais, com base no estabelecimento de grupos, e não de condutas de risco na ocasião; na ocasião, consignou que a aludida normal constitucional "busca proteger de forma integral o sujeito na qualidade de pessoa vivente em sua existência concreta", e que estaria sendo violada por afrontar a autonomia privada das pessoas, ao impedir "que elas exerçam plenamente suas escolhas de vida, com quem relacionar, com que frequência, ainda que de maneira sexualmente segura e saudável; e a sua autonomia pública, pois se veda a possibilidade de auxiliarem àqueles que necessitam, por qualquer razão, de transfusão de sangue".
 O princípio referido nos julgados em questão, consagrado como fundamento da República Federal do Brasil, é o da |
@@ -30,6 +33,7 @@ O | (D) promoção do bem de todas, sem preconceitos de origem, raça, sexo, cor
 O | (E) cidadania. |
 I | Você marcou B; gabarito A. O comando pede **fundamento** da República (art. 1º, caput). Os cinco são **SO CI DI VA PLU**: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político. Os julgados são o ARE 1.309.642 (separação de bens, com repercussão geral) e a ADI 5.543 (doação de sangue). **(B)** igualdade não é fundamento do art. 1º. **(C)** prevalência dos direitos humanos é princípio das relações internacionais (art. 4º, II). **(D)** é objetivo (art. 3º, IV). **(E)** cidadania é fundamento, mas é participação política/direitos, não a autonomia e o valor intrínseco da pessoa. Fonte: comentário do TEC (cita STF, ARE 1309642/SP, Barroso, 01/02/2024; ADI 5543/DF, Fachin, 11/05/2020) · cofre `MATERIAS/P1 - Direito Constitucional.md:443`. [[P1 - Direito Constitucional#- Princípios Fundamentais (art. 1º a 4º);]] |
 
+^learnkit-127972884
 T | 24/10 06:59 · SV 18: divórcio no curso do mandato não salva |
 MCQ | Rita se divorciou do Prefeito Caio no curso do mandato dele. Na eleição seguinte, Rita pretende ser candidata a Prefeita do mesmo Município, e Caio não disputa. Segundo a Súmula Vinculante 18 do STF, Rita |
 A | (E) é inelegível, pois a dissolução do vínculo conjugal no curso do mandato não afasta a inelegibilidade. |
@@ -39,6 +43,7 @@ O | (C) é inelegível apenas se o divórcio ocorreu nos seis meses anteriores a
 O | (D) é elegível, desde que Caio não seja candidato. |
 I | Você marcou A; gabarito E. Mudar o estado civil **depois** de o titular assumir não limpa a família: a dissolução do vínculo conjugal no curso do mandato não afasta a inelegibilidade reflexa. A súmula nasceu para barrar o divórcio de fachada, mas o texto dela não pede prova de fraude. **(A)** é o raciocínio que a súmula derruba. **(B)** exige prova de simulação, que a súmula não exige. **(C)** inventa a janela de seis meses (ela é da substituição do titular). **(D)** a ressalva da reeleição é do **parente titular que disputa**, e Caio sequer entra aí. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1059` e `:1065`. [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]] |
 
+^learnkit-877619350
 T | 24/10 06:59 · Inelegibilidade reflexa: quem e até que grau |
 MCQ | Sobre a inelegibilidade reflexa prevista na CF para o cônjuge e os parentes de chefes do Poder Executivo, é correto afirmar que |
 A | (C) alcança cônjuge e parentes consanguíneos ou afins até o segundo grau, no território de jurisdição do titular. |
@@ -48,6 +53,7 @@ O | (D) alcança cônjuge e parentes até o segundo grau, mesmo que o titular se
 O | (E) alcança somente os parentes consanguíneos, e não os afins. |
 I | Você marcou B; gabarito C. A inelegibilidade reflexa impede que a família do chefe do Executivo fique com o poder em casa: vale para cônjuge e parentes consanguíneos ou afins até o segundo grau (ou por adoção), só no território de jurisdição do titular. **(B)** troca o grau (terceiro no lugar de segundo). **(A)** limita ao cônjuge e estende ao país todo. **(D)** esquece a ressalva: não vale quando o titular disputa a **reeleição**. **(E)** tira os afins. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1065` · PDF `CF88_EC139_livro.atualizada.md:600`. [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]] |
 
+^learnkit-765338063
 T | 24/10 07:03 · Ressalva da reeleição na inelegibilidade reflexa |
 MCQ | Clara é casada com o Prefeito Jonas e já exerce o mandato de Vereadora no mesmo Município. Ela pretende concorrer à **reeleição** como Vereadora. Nessa situação, Clara |
 A | (B) é elegível, pois a inelegibilidade reflexa não alcança quem já é titular de mandato eletivo e candidato à reeleição. |
@@ -57,6 +63,7 @@ O | (D) é inelegível, porque a ressalva da reeleição só vale para o titular
 O | (E) é elegível apenas se Jonas não for candidato. |
 I | Você marcou A; gabarito B. A inelegibilidade reflexa tem uma saída: o parente que já é titular de mandato eletivo e é candidato à reeleição não é atingido. Clara já é Vereadora e quer se reeleger, então fica elegível, mesmo casada com o Prefeito do mesmo Município. **(A)** esquece a ressalva e aplica só a regra-base. **(D)** inventa que a ressalva é do titular do Executivo; ela é do **parente** que já tem mandato. **(C)** confunde com a desincompatibilização (renúncia 6 meses antes, regra do § 6º). **(E)** a candidatura de Jonas não é condição. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1065` · PDF `CF88_EC139_livro.atualizada.md:600`. [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]] |
 
+^learnkit-565438946
 T | 27/10 16:09 · IPI-exportações: 10% é a fatia dos Estados, 20% é o teto por unidade (reincidência de 12/10) |
 MCQ | Na partilha, entre os Estados exportadores, da parcela do IPI proporcional às exportações, a Constituição limita o que cada unidade federada pode receber. Assinale a correta. |
 A | (C) O limite é de 20% do montante, e o excedente é distribuído entre os demais, mantido o critério de partilha. |
@@ -66,6 +73,7 @@ O | (D) O limite é de 20% do montante, e o excedente vai para o Fundo de Partic
 O | (E) Não há limite: cada Estado recebe o total proporcional às suas exportações. |
 I | Você marcou A; gabarito C. Há **dois números** no mesmo dispositivo: os 10% são a **fatia** do IPI (e do Imposto Seletivo) que vai ao conjunto dos Estados exportadores; o teto de 20% do montante vale para **cada Estado** dentro dessa fatia. O que passar do teto **não volta à União**: é distribuído entre os demais participantes, pelo mesmo critério (proporção das exportações). **(A)** usou o 10% da fatia como se fosse o teto. **(B)** o excedente não fica com a União. **(D)** não vai ao FPM: fica entre os próprios Estados exportadores. **(E)** há teto. Fonte: `.vault-meta/pdf-md/CF88_EC139_livro.atualizada.md:4216` e `:4222` (CF/88 atualizada até a EC 139).. [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] |
 
+^learnkit-522755913
 T | 01/11 · total de Deputados é fixado por lei complementar |
 MCQ | Sobre a composição e as deliberações do Congresso Nacional: |
 A | (E) Salvo disposição constitucional em contrário, as deliberações de cada Casa são tomadas por maioria dos votos, presente a maioria absoluta de seus membros. |
@@ -75,6 +83,7 @@ O | (C) Os Territórios elegem quatro Deputados e um Senador. |
 O | (D) O número total de Deputados é fixado na própria Constituição. |
 I | Você marcou D; gabarito E. O número total de Deputados, e a representação por Estado e pelo DF, é estabelecido por lei complementar, proporcionalmente à população. A CF fixa só o piso (8) e o teto (70). **(E)** é o quórum do art. 47. **(A)** inverte os sistemas: Câmara é proporcional, Senado é majoritário. **(B)** são três Senadores por Estado, com mandato de oito anos. **(C)** o Território elege quatro Deputados e nenhum Senador. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:2153`, `:2159` (art. 45, §1º, e Lupa); baseado só na nota. [[P1 - Direito Constitucional#Do Congresso Nacional (arts. 44 a 47 da CF/1988)]] |
 
+^learnkit-425410546
 T | 01/11 12:34 · atividades nucleares: a União explora e legisla; legislar não é concorrente |
 MCQ | Sobre os serviços e as atividades nucleares, é correto afirmar: |
 A | (B) a União explora os serviços nucleares e legisla privativamente sobre atividades nucleares de qualquer natureza. |
@@ -84,6 +93,7 @@ O | (D) a exploração e a legislação sobre o tema são competências comuns d
 O | (E) a legislação sobre o tema cabe aos Municípios, por se tratar de interesse local. |
 I | Você marcou A; gabarito B. Os artigos vizinhos têm verbos diferentes: o art. 21 é de fazer (explorar) e o art. 22 é de legislar, os dois só da União. Explorar serviços nucleares é do art. 21; legislar sobre atividades nucleares é privativo da União, e não concorrente. **(A)** acerta a primeira metade e troca a segunda. **(C)** peculiaridades é o argumento da competência plena do Estado na concorrente. **(D)** comum é só para tarefas materiais. **(E)** o interesse local não alcança o tema. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1237`, `:1273`, `:1274`, `:1281` (arts. 21, XXIII, e 22, XXVI); baseado só na nota (o texto literal do art. 22, XXVI, não está na nota). [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] |
 
+^learnkit-963650821
 T | 01/11 14:30 · competência concorrente (art. 24): o Município não consta do caput, mas suplementa pelo art. 30, II |
 MCQ | Na competência legislativa concorrente (art. 24), os Municípios: |
 A | (A) não constam do caput, mas podem suplementar a legislação federal e a estadual no que couber. |
@@ -93,6 +103,7 @@ O | (D) só podem legislar com autorização de lei complementar federal. |
 O | (E) podem editar normas gerais no lugar da União. |
 I | Você marcou C (com certeza); gabarito A. O caput do art. 24 lista União, Estados e DF: o Município <u>não consta</u>. Mas estar fora do caput não é ficar sem competência: o art. 30, II manda o Município suplementar a legislação federal e a estadual no que couber. **(B)** põe o Município no art. 24 (ele está no art. 23, o da competência comum). **(C)** confunde "fora do caput" com "não legisla". **(D)** o art. 30, II já dá a competência, sem exigir lei complementar. **(E)** normas gerais são da União. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1250`, `:1308`, `:1541`, `:1549` (arts. 24 e 30, II); baseado só na nota. [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] |
 
+^learnkit-313277846
 T | 01/11 15:20 · competência plena dos Estados na falta de lei federal: art. 24, § 3º |
 MCQ | Na falta de lei federal sobre normas gerais, os Estados exercem competência legislativa plena, para atender a suas peculiaridades. Essa regra está no: |
 A | (D) art. 24, § 3º. |
@@ -102,6 +113,7 @@ O | (C) art. 24, § 1º. |
 O | (E) art. 25, § 1º. |
 I | Você marcou A; gabarito D. A competência plena do Estado é o art. 24, § 3º: <u>inexistindo</u> lei federal de normas gerais, o Estado legisla por inteiro, para atender a suas peculiaridades. **(A)** o parágrafo único do art. 22 é a lei complementar que autoriza o Estado em matéria <u>privativa</u> da União, e não tem a ver com a falta de lei federal. **(B)** o parágrafo único do art. 23 é a lei complementar de cooperação. **(C)** o § 1º limita a União a normas gerais. **(E)** o § 1º do art. 25 é a competência remanescente. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1252`, `:1259` (art. 24, § 3º); baseado só na nota. [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] |
 
+^learnkit-967215318
 T | 08/11 18:05 · reserva de plenário dispensada quando o STF ou o Plenário do tribunal já decidiu a questão |
 MCQ | Ao julgar uma apelação, a câmara de um Tribunal de Justiça conclui que uma lei estadual aplicável ao caso é incompatível com a Constituição Federal. O Plenário do STF já havia declarado, em julgamento anterior, a inconstitucionalidade dessa mesma lei. Nesse caso, a câmara |
 A | (B) pode deixar de aplicar a lei sem submeter a questão ao Plenário ou ao órgão especial, porque já há pronunciamento do STF sobre ela. |
@@ -111,6 +123,7 @@ O | (D) pode afastar a incidência da lei no caso concreto, sem declará-la inco
 O | (E) deve aguardar a resolução do Senado Federal que suspenda a execução da lei. |
 I | Você marcou A; gabarito B. A reserva de plenário existe para que a turma não decida sozinha e pela primeira vez que uma lei é inconstitucional. Se o STF ou o Plenário/órgão especial do próprio tribunal já firmou esse entendimento, a turma só replica a tese e dispensa nova remessa. A remessa obrigatória vale quando a questão é nova no tribunal. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:2993-2996` (CF, art. 97). [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]] |
 
+^learnkit-471371832
 T | 08/11 18:18 · súmula vinculante: 2/3 dos membros do STF, de ofício ou por provocação, após reiteradas decisões |
 MCQ | Sobre a súmula vinculante, prevista no art. 103-A da Constituição Federal, está correto afirmar que |
 A | (D) pode ser aprovada pelo STF de ofício ou por provocação, por decisão de dois terços de seus membros, após reiteradas decisões sobre matéria constitucional. |
@@ -120,6 +133,7 @@ O | (C) sua aprovação, revisão ou cancelamento só podem ser provocados pelo 
 O | (E) produz efeito vinculante desde a data do julgamento, independentemente de publicação. |
 I | Você marcou A (chute); gabarito D. Causa: chute. A súmula vinculante é um "atalho" do STF para fixar entendimento já repetido: exige dois terços dos membros (8 de 11), reiteradas decisões sobre matéria constitucional, pode nascer de ofício ou por provocação (os legitimados da ADI) e só vincula a partir da publicação na imprensa oficial. Vincula o Judiciário e a Administração, não o Legislativo. Fonte: PDF `CF88_EC139` (pdf-md:2717 e 2721), CF, art. 103-A. [[P1 - Direito Constitucional#- Poder Judiciário (arts. 92 a 126);]] |
 
+^learnkit-121704090
 T | 09/11 11:55 · Mesa declara a perda (III a V); Ministro de Estado não perde o mandato |
 MCQ | Sobre o Poder Legislativo e seus membros, está correto: |
 A | (E) a perda do mandato por falta a um terço das sessões ordinárias é declarada pela Mesa, de ofício ou por provocação. |
@@ -129,6 +143,7 @@ O | (C) qualquer parlamentar pode, individualmente, encaminhar pedido escrito de
 O | (D) a CPI pode determinar busca e apreensão domiciliar, por ter poderes de investigação próprios das autoridades judiciais. |
 I | Você marcou B (chute); gabarito E. Causa: chute. Fato objetivo (falta a 1/3 das sessões, perda ou suspensão de direitos políticos, decisão da Justiça Eleitoral): a Mesa declara, de ofício ou por provocação. Juízo político (incompatibilidades, decoro, condenação criminal): decide o Plenário. E quem vira Ministro de Estado não perde o mandato: o suplente é convocado. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:2334`, `:2339` e `:2343` (CF, arts. 55 e 56). [[P1 - Direito Constitucional#- Dos Deputados e Senadores (arts. 53 a 56 da CF/1988)]] |
 
+^learnkit-631929589
 T | 09/11 12:26 · veto só no prazo de 15 dias, nunca depois |
 MCQ | Sobre o veto presidencial, o STF decidiu que ele |
 A | (B) só pode ser exercido dentro do prazo expressamente previsto na Constituição, de 15 dias, sem possibilidade de exercício depois disso. |
@@ -138,6 +153,7 @@ O | (D) pode ser retratado a qualquer tempo pelo Presidente. |
 O | (E) não tem prazo, pois é ato político discricionário. |
 I | Você marcou A; gabarito B. O veto tem prazo fatal: 15 dias. Passou o prazo, o poder de vetar acabou, mesmo que o projeto ainda não tenha sido promulgado. Não existe veto tardio. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:3840` (ADPF 893; Resumo de Jurisprudência D. Constitucional, p. 30). [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]] |
 
+^learnkit-931528132
 T | 09/11 13:20 · chefia remunerada: cargo em comissão, sem acumular vínculos nem somar tetos |
 MCQ | A remuneração de atribuições de chefia a um servidor pode se dar |
 A | (B) por nomeação para cargo em comissão cujas atribuições legais incluam a chefia. |
@@ -147,6 +163,7 @@ O | (D) só por concurso, porque implica nomeação para cargo efetivo. |
 O | (E) só com vínculo efetivo anterior, porque a chefia é privativa de titular de cargo efetivo. |
 I | Você marcou A; gabarito B. Chefia, direção e assessoramento são o único destino de cargos em comissão e funções de confiança (art. 37, V). Por isso a chefia se remunera pelo cargo em comissão que tenha essa atribuição em lei. A A erra no fim: chefiar não cria um segundo vínculo acumulável, nem permite somar tetos separados. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1736` e `:1749` (CF, art. 37, V). [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]] |
 
+^learnkit-752854614
 T | 07/12 18:18 · ADI: lei federal ou estadual; ADC: só federal |
 MCQ | Considere as afirmativas: I. O STF julga originariamente a ADI de lei federal ou estadual, que pode ser proposta pela Mesa de Assembleia Legislativa. II. O STF julga originariamente a ADC de lei federal ou estadual, que pode ser proposta pelo Presidente da República. III. Os tribunais declaram a constitucionalidade ou a inconstitucionalidade de lei pelo voto da maioria relativa de seus membros. Está **correto** apenas o que se afirma em |
 A | (D) I. |
