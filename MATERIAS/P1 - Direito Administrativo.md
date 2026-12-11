@@ -211,7 +211,7 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 > - **Passo a passo / exemplo concreto**: A CET/SP ou BHTRANS (empresas públicas de controle de trânsito em regime não concorrencial) podem aplicar multas de trânsito válidas. Porém, estatais que exploram atividade econômica concorrencial (ex.: Petrobras, Banco do Brasil) jamais podem exercer poder de polícia.
 > - **O erro clássico**: Dizer que o Poder de Polícia é absolutamente indelegável em todas as fases a qualquer entidade de direito privado. O STF assentou que estatais não concorrenciais de capital público podem exercer até mesmo a fase sancionatória.
 
-> [!quote]- Texto literal: CTN, art. 78; CF, art. 84, VI; STF Tema 532 (PDF 6 pp. 26–52)
+> [!quote]- Texto literal: CTN, art. 78; CF, art. 84, VI; STF Tema 532 (PDF 5, Poderes, pp. 29–52)
 > Art. 78 (CTN). Considera-se poder de polícia atividade da administração pública que, limitando ou disciplinando direito, interêsse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de intêresse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranqüilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
 > Art. 84 (CF). Compete privativamente ao Presidente da República: VI - dispor, mediante decreto, sobre: a) organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos; b) extinção de funções ou cargos públicos, quando vagos.
 > STF Tema 532: É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da Administração Pública indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial.
@@ -224,6 +224,257 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 A avocação é o ato discricionário mediante o qual **o superior hierárquico traz para si o exercício temporário de determinada competência** atribuída por lei a um subordinado. De um modo geral, a doutrina enfatiza que a avocação de competência deve ser medida excepcional e devidamente fundamentada. Ainda, prelecionam os principais autores que a avocação não é possível quando se tratar de **competência exclusiva do subordinado**, o que nos parece irrefutavelmente lógico.
 
 ![[Pasted image 20260817170833.png|788]]
+
+### Deveres administrativos e poder-dever
+- [ ] status [dom:: 0] [peso:: 2]
+- **Poder-dever:** os poderes são instrumentais (meio para o fim público) e não se confundem com os Poderes estruturais do Estado; para o agente, o poder de agir é <mark style="background:#fff88f">dever de agir</mark>, e a competência é irrenunciável (Estratégia, Poderes, p. 3–4). Celso Antônio prefere "deveres-poderes" (p. 4).
+- **Omissão:** a omissão diante de situação que exige atuação é abuso de poder e pode gerar responsabilidade civil da Administração; o agente omisso pode responder nas esferas penal, civil e administrativa (p. 4–5).
+- **Três deveres de Hely:**
+  - *eficiência*: qualidade, celeridade, economicidade, técnica; virou princípio com a EC 19/1998 (perda do cargo por avaliação periódica, avaliação especial para a estabilidade, cursos para promoção, contrato de gestão) (p. 5–6);
+  - *probidade*: como princípio, probidade = moralidade; como infração, <mark style="background:#fff88f">improbidade é mais ampla que imoralidade</mark> (alcança várias formas de ilegalidade) (p. 6);
+  - *prestar contas*: regra universal do art. 70, parágrafo único, da CF, para quem gere dinheiro público, inclusive particular; parte da doutrina vê inversão do ônus da prova (quem usou o recurso prova a boa aplicação) (p. 7). Alcança também a transparência: certidões (CF, art. 5º, XXXIV, "b") e diretrizes da LAI (art. 3º) (p. 7–8).
+- **Rol não exaustivo:** os poderes mais cobrados são vinculado/discricionário, hierárquico, disciplinar, regulamentar e de polícia (p. 9).
+
+> [!quote]- Texto literal: Lei 9.784/1999, art. 11; CF, art. 70, parágrafo único; DL 200/1967, art. 93 (como transcritos no PDF Poderes, p. 4 e 7)
+> Lei 9.784/1999, art. 11: a competência "é irrenunciável e se exerce pelos órgãos administrativos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos".
+> CF, art. 70, parágrafo único: "Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em nome desta, assuma obrigações de natureza pecuniária".
+> DL 200/1967, art. 93. Quem quer que utilize dinheiros públicos terá de justificar seu bom e regular emprêgo na conformidade das leis, regulamentos e normas emanadas das autoridades administrativas competentes.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Competência, delegação e avocação (arts. 11 a 17)]]: o art. 11 da Lei 9.784 e as regras de delegação.
+> - [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]]: por que improbidade é mais ampla que imoralidade.
+
+### Poder vinculado e poder discricionário
+- [ ] status [dom:: 0] [peso:: 2]
+- **Vinculado (regrado):** a lei não deixa margem; verificado o fato, a única conduta é a prevista (multa de exatos R$ 500) (Estratégia, Poderes, p. 10).
+- **Poder vinculado ≠ ato vinculado:** no ato discricionário também há manifestação do poder vinculado, porque <mark style="background:#fff88f">competência, finalidade e forma são sempre vinculadas</mark>; só motivo e objeto podem ser discricionários (p. 10).
+- **Discricionário:** margem de conveniência e oportunidade (mérito), indicada por "poderá", "a juízo da autoridade", "de um a noventa dias" ou por **conceitos jurídicos indeterminados** ("falta grave") (p. 10–11).
+- **Limites:** a lei e os princípios da razoabilidade e da proporcionalidade; o ato desproporcional é **arbitrário**, ilegal, e o Judiciário pode anulá-lo, sem que isso seja controle de mérito (p. 11). A discricionariedade aparece na edição e na **revogação** do ato (p. 11).
+- **Di Pietro:** vinculado e discricionário não são poderes autônomos, mas atributos de outros poderes; as bancas os cobram assim mesmo (p. 11–12).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Poderes)
+> - FGV, CM Salvador 2017 (Legislativo) → lei que fixa todos os elementos sem espaço de valoração: poder **vinculado**; preenchidos os requisitos, o ato tem de ser praticado (gab. E) (p. 105).
+> - FGV, Senado 2008 → é **incorreto** dizer que o poder discricionário gera atos insuscetíveis de controle judicial (gab. B) (p. 128).
+> - FGV, ALEMA 2013 → liberdade de escolha de conveniência, oportunidade e conteúdo: poder **discricionário** (gab. E) (p. 131).
+
+### Poder hierárquico: ordens, revisão, delegação e avocação
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceito:** distribuir e escalonar funções, ordenar e rever a atuação dos agentes, numa relação de subordinação; manifesta-se na **função administrativa** (Estratégia, Poderes, p. 14).
+- **Conteúdo:** dar ordens; editar atos normativos internos (atos **ordinatórios**: portarias, ofícios, circulares); fiscalizar e rever; delegar; avocar; aplicar sanções (p. 14–15).
+- **Ordens:** o subordinado não avalia a conveniência da ordem, mas pode recusar a <mark style="background:#fff88f">manifestamente ilegal</mark> (Lei 8.112, art. 116, IV) (p. 14). Lucas Rocha Furtado acrescenta três situações que afastam ou mitigam o dever de obedecer: competência exclusiva do subordinado, consultoria jurídica ou técnica (pareceres) e órgão que decide (o Carf não recebe ordem sobre como julgar) (p. 15).
+- **Revisão:** o superior anula atos ilegais, revoga os inconvenientes, convalida os sanáveis ou mantém o ato (p. 16).
+- **Delegação:** ato discricionário, temporário e revogável a qualquer momento; transfere só o **exercício**, não a titularidade; não cabe para atos políticos, entre Poderes (salvo autorização constitucional), em competência exclusiva ou com vedação legal. <mark style="background:#fff88f">Não depende de hierarquia</mark>: ao subordinado, por ato unilateral que ele não recusa; a órgão do mesmo nível, por ato bilateral (convênio). Subdelegação só com concordância expressa do delegante (p. 16).
+- **Avocação:** excepcional, por motivos relevantes justificados e por tempo determinado; <mark style="background:#fff88f">pressupõe hierarquia</mark> e não alcança competência exclusiva do subordinado (p. 16).
+- **Sanções:** decorrem **mediatamente** do hierárquico (e imediatamente do disciplinar); o chefe do Executivo não demite servidor do Legislativo (p. 17).
+- **Onde não há hierarquia:** entre a administração direta e a indireta (há **vinculação**, tutela restrita e prevista em lei); entre os Poderes; entre a Administração e os particulares; no Legislativo e no Judiciário nas funções **típicas** (nas atividades-meio, há) (p. 17–18). Desde a EC 45/2004 fala-se em "hierarquia mitigada" do STF pelas súmulas vinculantes e pelas decisões em ADI e ADC (p. 18).
+
+> [!quote]- Texto literal: Lei 8.112/1990, art. 116, IV (como transcrito no PDF Poderes, p. 14)
+> É dever do servidor "cumprir as ordens superiores, exceto quando manifestamente ilegais."
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Poderes)
+> - FGV, Câmara dos Deputados 2024 (Analista, Direito) → avocação temporária, excepcional e motivada: poder **hierárquico** (gab. C) (p. 68).
+> - FGV, CM Fortaleza 2024 (Consultor) → o governador quer usar o poder hierárquico sobre autarquia estadual: não cabe, porque não há hierarquia entre pessoas jurídicas distintas (gab. D) (p. 71).
+> - FGV, PC-SC 2024 (Delegado) → manifestação do poder hierárquico: a **avocação temporária** de competência (gab. A) (p. 79).
+> - FGV, MP-AL 2018 (Técnico) → secretário revoga decisão do subsecretário por contrariar o interesse público: poder hierárquico, que autoriza anular e revogar atos dos subordinados (gab. E) (p. 102).
+> - FGV, CM Salvador 2017 (Licitação) → escalonamento vertical de órgãos e agentes para organizar a função administrativa: hierárquico (gab. A) (p. 104).
+> - FGV, IBGE 2016 (Auditoria) → vínculo que coordena e subordina os órgãos, graduando a autoridade: hierárquico (gab. C) (p. 112).
+> - FGV, CM Caruaru 2015 → escalonamento em plano vertical para organizar a função administrativa: hierárquico (gab. D) (p. 120).
+> - FGV, TJ-AM 2013 → certas só I e II: o hierárquico vale dentro da mesma pessoa jurídica e o de polícia incide sobre a coletividade; errada a III (não há hierarquia entre autarquia e ente criador) (gab. A) (p. 130).
+
+### Poder disciplinar
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceito:** poder-dever de punir internamente as infrações funcionais dos servidores e das demais pessoas sujeitas à disciplina da Administração; é espécie do poder punitivo do Estado, ao lado do poder de polícia (Estratégia, Poderes, p. 20).
+- **Vínculo específico × vínculo geral:** o disciplinar alcança quem tem vínculo jurídico **específico** com a Administração (servidor; empresa contratada; aluno da rede pública; detento que comete falta disciplinar); o de polícia, quem tem só o vínculo **geral** de qualquer cidadão (multa de trânsito) (p. 20–21).
+- **Relação com o hierárquico:** a sanção ao servidor decorre **imediatamente** do disciplinar e **mediatamente** do hierárquico; mas o disciplinar também pune particulares com vínculo especial, então um não se reduz ao outro (p. 21, 24).
+- **Vinculado e discricionário:** é vinculado o dever de apurar (ou comunicar à autoridade competente, sob pena de condescendência criminosa, CP, art. 320) e de punir o ilícito comprovado; em regra é discricionária a **tipificação** da falta e a escolha e gradação da pena (ex.: "insubordinação grave", Lei 8.112, art. 132, VI). Há autores que o veem como sempre vinculado (p. 22–23).
+- **Garantias:** contraditório e ampla defesa sempre, <mark style="background:#fff88f">sem "verdade sabida"</mark>, mesmo com o fato filmado e confessado (Lei 8.112, art. 143; Lei 14.133, arts. 157 e 158); toda sanção é **motivada**, sem exceção (p. 23).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Poderes)
+> - FGV, TCE-PA 2024 (Auxiliar Técnico) → a relação de **sujeição especial** (como a do investido em cargo) é o diferencial do poder disciplinar (gab. B) (p. 65).
+> - FGV, TJ-SC 2024 (Técnico) → demissão de servidor após o devido processo por falta grave: poder **disciplinar** (o hierárquico só mediatamente) (gab. B) (p. 66).
+> - FGV, Câmara dos Deputados 2023 (Analista) → punição de aluno de escola pública é poder disciplinar; no caso, aplicada por interesse pessoal do diretor, houve **desvio de poder** (gab. C) (p. 67).
+> - FGV, TJ-AP 2024 (Técnico) → sanção a empresa contratada que descumpriu o contrato (Lei 14.133): poder disciplinar, pela sujeição especial (gab. B) (p. 75).
+> - FGV, Paulínia 2015 (Guarda) → demissão após PAD com contraditório e ampla defesa: disciplinar (gab. E) (p. 119).
+> - FGV, Hemocentro SP 2013 → multa contratual a concessionária de serviço público: disciplinar (gab. A) (p. 129).
+
+### Poder regulamentar (normativo)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Normas primárias × secundárias:** as primárias decorrem da CF e inovam (lei, EC, MP; função legislativa, fora do poder regulamentar); as secundárias (decretos, regulamentos, resoluções) regulamentam a lei e **não inovam** (Estratégia, Poderes, p. 25–26).
+- **Regulamentar × normativo:** em sentido amplo (Carvalho Filho), é a prerrogativa da Administração de editar atos gerais que complementam a lei; em sentido estrito, só o chefe do Executivo, por decreto. Pela segunda leitura, <mark style="background:#fff88f">normativo é gênero e regulamentar é espécie</mark>: tudo o que é regulamentar é normativo, não o contrário (p. 26–27). As bancas não sistematizam: só diferencie quando a questão exigir (p. 27).
+- **Decreto regulamentar (de execução):** competência privativa e <mark style="background:#fff88f">indelegável</mark> do chefe do Executivo para a fiel execução das leis, por simetria também de governadores e prefeitos (p. 27). Só as leis **administrativas** pedem regulamento; a regulamentação cabe mesmo sem ordem expressa da lei (CF, art. 84, IV). Para Hely, lei que manda regulamentar não é exequível antes do decreto (condição suspensiva) (p. 28). Serve a procedimentos e a expressões genéricas (isonomia) e pode criar **obrigações secundárias**, derivadas das legais (p. 28).
+- **Decreto autônomo (CF, art. 84, VI; EC 32/2001):** inova com base direta na CF, só para (a) organização e funcionamento da administração federal sem aumento de despesa nem criação ou extinção de órgãos e (b) extinção de funções ou cargos **vagos** (p. 29). É **delegável** a ministros, PGR e AGU (art. 84, parágrafo único), vale para todos os chefes do Executivo e é reserva da Administração. Para Di Pietro, a alínea "b" é ato de efeitos concretos, não regulamento (p. 30).
+- **Regulamento autorizado (deslegalização):** a lei fixa as diretrizes e autoriza o Executivo a suprir lacunas técnicas (CVM, Contran, agências); não é lei delegada; sem previsão expressa na CF, de constitucionalidade discutida; não cabe "delegação em branco" nem em matéria de reserva legal. Em prova, só aceite quando a questão tratar dele (p. 31–32).
+- **Controle:** o Congresso **susta** os atos que exorbitam do poder regulamentar (CF, art. 49, V); o Judiciário faz controle de legalidade e só admite ADI contra regulamento **normativo e autônomo** (que ofende diretamente a CF); a Administração anula ou revoga por autotutela (p. 32–33).
+- **Jurisprudência:** é proibido extinguir por decreto colegiado mencionado em lei formal (STF, ADI 6121 MC); é inconstitucional a lei que fixa prazo para o Executivo regulamentar (STF, ADI 4728) (p. 63).
+
+> [!quote]- Texto literal: STF, ADI 6121 MC (como transcrito no PDF Poderes, p. 63)
+> É proibida a extinção, por ato unilateralmente editado pelo chefe do Poder Executivo, de colegiado cuja existência encontre menção em lei em sentido formal, ainda que ausente a expressa referência "sobre a competência ou a composição".
+
+> [!tip]- Lupa: "regulamentar" ou "normativo"? Como a FGV pergunta
+> - **A ideia em uma frase:** se o ato é do chefe do Executivo e regulamenta lei por decreto, a resposta é **regulamentar**; se é de outra autoridade (resolução de tribunal, ato do PGJ, instrução normativa), a FGV aceita os dois rótulos, conforme a alternativa que oferecer.
+> - **Passo a passo:** (1) é decreto do Presidente, governador ou prefeito para a fiel execução? → regulamentar; (2) inova sem lei, nas alíneas do art. 84, VI? → decreto autônomo; (3) ato geral de outra autoridade? → procure a alternativa "normativo"; se só houver "regulamentar" (sentido amplo), é ela.
+> - **O erro clássico:** descartar "normativo" por achar que "isso é regulamentar". Normativo é o gênero: a alternativa não fica errada por usar o termo mais amplo.
+> - **Prova da incoerência da banca:** FGV TJ-CE 2019 chamou resolução do Órgão Especial de "normativo" (p. 90); FGV MP-BA 2017 chamou ato normativo do PGJ de "regulamentar" (p. 109).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Poderes)
+> - FGV, TCE-PA 2024 (Auditor) → regulamentos com fundamento direto na CF, que inovam sem intermediação legislativa: **autônomos** (gab. D) (p. 64).
+> - FGV, ALETO 2024 (Policial Legislativo) → governador extingue órgãos por decreto e cria outro no lugar: extrapolou o poder regulamentar (extinguir órgão com atribuições em lei não cabe a decreto) (gab. B) (p. 81).
+> - FGV, TJ-CE 2019 (Técnico) → resolução do Órgão Especial sobre substituição de juízes, autorizada por lei estadual: poder **normativo** (gab. E) (p. 90).
+> - FGV, Salvador 2019 (Agente de Fiscalização) → decreto do prefeito que regulamenta lei municipal de meio ambiente: **regulamentar**, atos gerais e abstratos para executar a lei (gab. C) (p. 94).
+> - FGV, TJ-SC 2018 (Técnico) → decreto com normas gerais que complementam lei municipal (regulamentar) e apreensão de produtos impróprios em mercado (polícia) (gab. C) (p. 99).
+> - FGV, TRT-12 2017 (Analista) → resolução do TRT que regulamenta o porte de arma dos servidores de segurança: **normativo** (gab. C) (p. 107).
+> - FGV, MP-BA 2017 (Analista) → ato do PGJ sobre identidade funcional, geral e abstrato, que complementa a lei: **regulamentar** (gab. E) (p. 109).
+> - FGV, PGE-RO 2015 → governador edita decreto com normas genéricas para complementar lei: regulamentar (gab. B) (p. 115).
+> - FGV, SSP-AM 2015 → decreto do governador que complementa lei (regulamentar) e interdição de mercado sem alvará (polícia) (gab. E) (p. 121).
+> - FGV, TJ-SC 2014 (Assistente Social) → regulamentar é a prerrogativa de editar atos gerais para complementar as leis; erradas: polícia "exclusiva" das forças de segurança, poder "soberano" do chefe do Executivo (gab. B) (p. 122).
+> - FGV, TJ-RO 2015 → governador edita decreto com atos gerais para complementar lei: regulamentar (gab. A) (p. 128).
+> - FGV, TJ-AM 2013 → decreto autônomo sem ofensa à separação de poderes: **extinção de cargos públicos vagos** (gab. D) (p. 133).
+> - FGV, SUDENE 2013 → certas só I e II: o regulamentar sofre controle legislativo e judicial; errada a III (a CF não veda o decreto autônomo) (gab. E) (p. 135).
+
+### Poder de polícia: conceito, competência e polícia administrativa × judiciária
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceito:** prerrogativa de direito público que, calcada na lei, autoriza a Administração a restringir o uso e o gozo da liberdade e da propriedade em favor da coletividade (Carvalho Filho, a definição que a FGV mais repete) (Estratégia, Poderes, p. 36).
+- **Amplo × estrito:** em sentido amplo inclui a lei restritiva (Legislativo e Executivo); em sentido estrito, só a atividade administrativa: regulamentar a lei de polícia, fiscalizar e consentir (alvarás) e sancionar. O CTN, art. 78, adota o sentido estrito (p. 36–37). Abrange regulamentação, controle preventivo e controle repressivo (Di Pietro) (p. 37).
+- **Fundamento:** supremacia **geral** do interesse público, vínculo genérico que alcança todos no território (p. 37–38).
+- **Competência:** predominância do interesse (nacional: União, ex. CVM; regional: estados, ex. prevenção de incêndio; local: municípios, ex. uso do solo e alvará de funcionamento; o DF acumula) (p. 38). Súmula 19 do STJ (horário bancário: União) e SV 38 (horário do comércio: Município) (p. 39); SV 49 (lei municipal não pode impedir estabelecimento do mesmo ramo numa área) (p. 62).
+- **Polícia administrativa × judiciária:**
+
+| | Administrativa | Judiciária |
+| --- | --- | --- |
+| Atua sobre | bens, direitos e atividades | pessoas |
+| Ilícito | administrativo | penal (crime e contravenção) |
+| Quem exerce | órgãos e entidades de direito público com competência fiscalizatória | corporações de segurança (polícias) |
+| Natureza predominante | preventiva | repressiva |
+| Termina | <mark style="background:#fff88f">exaure-se na função administrativa</mark> | prepara a função jurisdicional |
+
+  O critério preventivo × repressivo não é absoluto: interdição e apreensão são polícia administrativa repressiva (p. 39–40).
+
+> [!quote]- Texto literal: CTN, art. 78, parágrafo único; SV 38; SV 49; Súmula 19 do STJ (como transcritos no PDF Poderes, p. 37, 39 e 62)
+> Parágrafo único. Considera-se regular o exercício do poder de polícia quando desempenhado pelo órgão competente nos limites da lei aplicável, com observância do processo legal e, tratando-se de atividade que a lei tenha como discricionária, sem abuso ou desvio de poder.
+> Súmula Vinculante 38-STF: É competente o município para fixar o horário de funcionamento de estabelecimento comercial.
+> Súmula Vinculante 49: Ofende o princípio da livre concorrência lei municipal que impede a instalação de estabelecimentos comerciais do mesmo ramo em determinada área.
+> Súmula 19-STJ: A fixação do horário bancário, para atendimento ao público, é da competência da União.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Poderes)
+> - FGV, PC-SC 2024 (Psicólogo) → medidas de polícia administrativa podem ser autoexecutórias, na forma da lei, sem intervenção judicial (gab. D) (p. 78).
+> - FGV, PC-RJ 2021 (Oficial) → agentes municipais removem, com base em lei, o trailer que obstruía a calçada: poder de polícia (gab. A) (p. 87).
+> - FGV, Salvador 2019 (Agente de Trânsito) → fiscalizar obras e eventos que afetam a circulação, autuando por infrações: polícia; investigação criminal, ordem de serviço interna e comissão de PAD não são (gab. A) (p. 92).
+> - FGV, Salvador 2019 (Agente de Fiscalização) → fiscalizar e lavrar notificações, autos e embargos: polícia; interceptação telefônica em PAD e inquérito não são (gab. B) (p. 93).
+> - FGV, Salvador 2019 (Agente de Fiscalização) → fiscal que autua publicidade irregular: polícia, para restringir liberdade e propriedade (gab. D) (p. 95).
+> - FGV, Salvador 2019 (Especialista) → revista com detector de metais na entrada da Assembleia: polícia, ação fiscalizadora e preventiva (gab. E) (p. 96).
+> - FGV, Salvador 2019 (Guarda Civil) → conceito de Carvalho Filho do poder de polícia (gab. C) (p. 98).
+> - FGV, ALERJ 2016 (Procurador) → multa do PROCON a concessionária de energia por serviço precário: correta, poder de polícia do órgão do SNDC (STJ) (gab. C) (p. 110).
+> - FGV, Compesa 2016 (Advogado) → só a I: administrativa predominantemente preventiva e judiciária repressiva; erradas a indelegabilidade absoluta e a vinculação sempre (gab. A) (p. 110).
+> - FGV, IBGE 2016 → vistoria de agentes de endemias em imóveis contra o Aedes: polícia (gab. D) (p. 111).
+> - FGV, TJ-PI 2015 (Analista) → órgão ambiental aplica multa e interdição a posto com contaminação do solo: polícia (gab. C) (p. 113).
+> - FGV, Niterói 2015 (Contador) → conceito de Carvalho Filho (gab. E) (p. 116).
+> - FGV, Cuiabá 2015 → o poder de polícia restringe liberdade e propriedade em favor da coletividade (gab. D) (p. 117).
+> - FGV, Paulínia 2015 (Guarda) → guarda que restringe liberdade e propriedade com base na lei: polícia (gab. B) (p. 118).
+> - FGV, TJ-BA 2014 (Administrativa) → fiscalização de posto com solo contaminado e combustível adulterado: polícia (gab. E) (p. 125).
+> - FGV, Niterói 2015 (Fiscal de Posturas) → auto de infração com multa e apreensão: polícia, no conceito de Carvalho Filho (gab. D) (p. 126).
+
+### Poder de polícia: atributos, meios de atuação e ciclo
+- [ ] status [dom:: 0] [peso:: 2]
+- **Atributos (Hely, "DAC"):** discricionariedade, autoexecutoriedade e coercibilidade (Estratégia, Poderes, p. 41).
+  - *Discricionariedade* em regra (o que fiscalizar, qual medida entre as previstas), mas a **licença** é vinculada (p. 41).
+  - *Autoexecutoriedade*: decidir e executar sem o Judiciário. Divide-se em **exigibilidade** (meios indiretos: multa, não licenciar o veículo sem pagar as multas) e **executoriedade** (meios diretos: dissolver reunião, apreender, interditar) (p. 41). Para Di Pietro, depende de lei ou urgência; a exigibilidade está em todas as medidas, a executoriedade não (p. 42).
+  - *Coercibilidade*: imposição independente da vontade do administrado, quase sinônimo da autoexecutoriedade (p. 42). Atos preventivos (licenças) e a cobrança da multa não paga não são autoexecutórios nem coercitivos (p. 42).
+  - *Aspecto negativo* (limitar, impedir), com exceção positiva na função social da propriedade (p. 42).
+- **Meios de atuação:** atos **normativos** (gerais) e **concretos** (multa, licença, fiscalização de um estabelecimento); **preventivos** (consentimento) e **repressivos** (após a infração: auto, defesa e sanção) (p. 44–45). Fiscalização: para parte da doutrina, preventiva; a sanção é sua consequência (p. 45).
+- **Licença × autorização:** <mark style="background:#fff88f">licença é vinculada</mark> (direito do particular que cumpre os requisitos: profissão, construção); <mark style="background:#fff88f">autorização é discricionária e precária</mark> (interesse, não direito: feira em praça). Ambas se formalizam em alvará, certificado ou carteira (CNH, registro de arma) (p. 44).
+- **Ciclo de polícia:** ordem (legislação), consentimento, fiscalização, sanção. O **consentimento nem sempre existe** (a função social da propriedade só é fiscalizada depois). Exemplo do STJ no CTB: requisitos da CNH (ordem), emissão da carteira (consentimento), radar (fiscalização), multa (sanção) (p. 45–46).
+- **Vacinação obrigatória:** as restrições a quem não se vacina são sanções indiretas, que não se confundem com vacinação forçada (STF, cobrado pela FGV no TJ-AP 2024, p. 76).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q7 (gab. D · oficial)
+> **Trecho usado:** "pela exigibilidade a Administração se utiliza de meios indiretos de coação, como a aplicação de multas ou a impossibilidade de licenciar um veículo enquanto não pagas as multas de trânsito" (Estratégia, Poderes, p. 41)
+> **Como cobrou:** jurisprudência — exigir a quitação de tributos e multas para expedir o novo CRV (CTB, arts. 124, VIII, 128 e 131, § 2º) é **constitucional**: não é coação política para arrecadar, e sim exigência de **poder de polícia** sobre a circulação de veículos (STF, ADI 2998, Inf. 937). A certa é a D; a E erra ao chamar de coação política e de poder disciplinar.
+> **Lastro:** PDF Poderes p. 84–85 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q7]]
+
+> [!tip]- Lupa: exigibilidade × executoriedade (o ponto da Q7 da RFB 2023)
+> - **A ideia em uma frase:** na exigibilidade a Administração **pressiona** e o particular cumpre (meio indireto); na executoriedade ela **faz por conta própria** (meio direto).
+> - **Passo a passo:** pergunte quem pratica o ato final. Exigir a quitação das multas para licenciar o carro: é você quem paga → exigibilidade. Apreender a mercadoria, demolir a obra, interditar a fábrica: é o Estado quem age → executoriedade.
+> - **O erro clássico:** chamar a exigência de quitação de "autoexecutoriedade" ou de "sanção política" inconstitucional. O STF a julgou constitucional e ligada ao poder de polícia, não ao disciplinar.
+> - **Para não confundir com o Tributário:** sanção política (meio indireto de cobrar tributo que inviabiliza a atividade) é vedada pelo STF; a exigência do CTB não é sanção política porque se liga à regularidade do veículo. (exemplo ilustrativo (sem lastro): o fiscal que lacra o estabelecimento só para forçar o pagamento do imposto estaria no campo da sanção política).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Poderes)
+> - FGV, ADAB 2024 (Técnico) → escolher as datas de fiscalização em cada zona da cidade é discricionariedade; apreender alimentos vencidos sem o Judiciário é autoexecutoriedade (gab. A) (p. 70).
+> - FGV, CM Fortaleza 2024 → atributos típicos: discricionariedade, autoexecutoriedade e coercibilidade (gab. D) (p. 72).
+> - FGV, TJ-AP 2024 (Analista) → restrições a não vacinados: sanções indiretas, apoiadas na proporcionalidade, que não são vacinação forçada (gab. B) (p. 76).
+> - FGV, CGE-PB 2024 (Auditor) → medicamentos vencidos em farmácia: autuar e **apreender prontamente**, com contraditório e ampla defesa **diferidos** (gab. C) (p. 82).
+> - FGV, **RFB 2023 (AFRFB)** → quitação de débitos para o novo CRV: constitucional, poder de polícia (gab. D) (p. 84); é a Q7 dos Específicos, acima.
+> - FGV, Salvador 2019 (Fiscal) → demolição de obra que dificulta o tráfego de pedestres: poder de polícia e atributo da **autoexecutoriedade** (gab. C) (p. 97).
+> - FGV, MP-AL 2018 (Analista) → regulamento, inutilização de alimentos e multa: polícia, com atos preventivos e repressivos, normativos e concretos, autoexecutórios e coercitivos (gab. A) (p. 101).
+> - FGV, TJ-AL 2017 (Oficial de Justiça) → atributos: discricionariedade, autoexecutoriedade e coercibilidade (gab. C) (p. 102).
+> - FGV, CM Salvador 2017 → demolição da parte construída em área pública após processo: correta, polícia, autoexecutoriedade (gab. B) (p. 103).
+> - FGV, Salvador 2017 (Direito) → a ANVISA (autarquia) pode apreender suplemento irregular sem autorização judicial prévia (gab. A) (p. 106).
+> - FGV, TJ-PI 2015 (Escrivão) → interdição de atividade irregular, apreensão de mercadoria deteriorada e demolição de construção com risco: polícia (gab. C) (p. 113).
+> - FGV, Niterói 2015 (Agente Fazendário) → demolição de obra irregular com risco iminente de desabamento: polícia (gab. B) (p. 114).
+> - FGV, TCM-SP 2015 → interdição de salão instalado sem licença: o Município agiu no poder de polícia e o Judiciário só aprecia a legalidade (gab. E) (p. 119).
+> - FGV, TJ-SC 2014 (Técnico) → demolição, após processo, de imóvel construído ilegalmente em área pública: polícia (gab. A) (p. 123).
+> - FGV, TJ-AM 2013 (Leiloeiro) → os atos de polícia gozam de autoexecutoriedade (gab. A) (p. 134).
+
+### Poder de polícia: originário, delegado e delegação
+- [ ] status [dom:: 0] [peso:: 2]
+- **Originário × delegado:** originário é o da administração direta (Exército na importação de produtos perigosos, alvará da prefeitura); delegado (outorgado), o da indireta que o recebe por lei, em regra as entidades de direito público (conselhos profissionais, salvo a OAB; CVM) (Estratégia, Poderes, p. 46–47).
+- **Quem pode receber:**
+
+| Destinatário | Delegação |
+| --- | --- |
+| Autarquia e fundação de direito público | possível em todas as fases (a ordem só no âmbito normativo) |
+| Estatal de direito privado prestadora exclusiva de serviço público, em regime não concorrencial, capital majoritariamente público | <mark style="background:#fff88f">consentimento, fiscalização e sanção</mark>, por lei (Tema 532); vale para SEM, EP e fundação de direito privado |
+| Estatal exploradora de atividade econômica (ou em regime concorrencial) | não pode |
+| Particular | não pode (ADI 1.717); só se terceirizam atividades **materiais**, preparatórias ou sucessivas (instalar radar, fotografar, demolir) |
+
+  Fonte: p. 48–52. A ordem de polícia é <mark style="background:#fff88f">absolutamente indelegável</mark> (voto do Min. Fux, RE 633.782) (p. 51). O STF não decidiu expressamente a delegação a particulares, mas prevalece a vedação (p. 51–52).
+- **Jurisprudência:** a CCEE, associação privada fora da Administração, não pode receber a função sancionadora (STJ, REsp 1.950.332-RJ, 2023) (p. 62); as guardas municipais podem exercer o poder de polícia de trânsito, inclusive aplicar sanções (STF, RE 658.570) (p. 63).
+
+> [!quote]- Texto literal: voto do Min. Luiz Fux no RE 633.782; RE 658.570 (como transcritos no PDF Poderes, p. 51 e 63)
+> [...] a única fase do ciclo de polícia que, por sua natureza, é absolutamente indelegável: a ordem de polícia, ou seja, a função legislativa. Os atos de consentimento, de fiscalização e de aplicação de sanções podem ser delegados a estatais que, à luz do entendimento desta Corte, possam ter um regime jurídico próximo daquele aplicável à Fazenda Pública.
+> É constitucional a atribuição às guardas municipais do exercício do poder de polícia de trânsito, inclusive para a imposição de sanções administrativas legalmente previstas.
+
+> [!info]- Ponte
+> - A lupa *Ciclo de Polícia e Delegação a Estatais (Tema 532 STF)* e o literal do Tema 532, no começo deste `##`, continuam valendo; este `###` só acrescenta o quadro dos quatro destinatários e a jurisprudência posterior.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Poderes)
+> - FGV, ALEP 2024 (Analista) → cabe delegar, por lei, a fase de **sanção** a empresa pública que presta serviço público em regime não concorrencial (gab. E) (p. 73).
+> - FGV, CM São Paulo 2023 (Procurador) → ordem e sanção de polícia a pessoa privada fora da Administração, em concorrência e com lucro: não cabe a delegação (gab. A) (p. 80).
+> - FGV, CGU 2021 (AFFC) → União delega por lei o poder de polícia, inclusive a multa, a SEM não concorrencial de capital majoritariamente público: **viável**, inclusive na sanção (gab. A) (p. 85).
+> - FGV, SEFAZ-AM 2022 (AFTE) → delegação, ressalvada a ordem, a estatal não concorrencial: constitucional, inclusive na sanção (gab. B) (p. 86); é a Q48 já registrada no começo deste `##`.
+> - FGV, TJ-AP 2022 (Juiz) → ação do MP contra a delegação do poder de polícia de trânsito a estatal municipal não concorrencial: não deve ser acolhida (gab. A) (p. 88).
+> - FGV, SEFIN-RO 2017 (Contador) → contrato que dá a empresa privada a aplicação de sanções na fiscalização tributária, paga por tarifa: irregular, porque o poder de polícia não se delega à iniciativa privada (gab. C) (p. 106).
+
+### Sanções de polícia, prescrição e taxa de polícia
+- [ ] status [dom:: 0] [peso:: 2]
+- **Sanção de polícia × sanção disciplinar:** nem toda sanção administrativa é de polícia; as infrações funcionais e contratuais são do poder disciplinar (Estratégia, Poderes, p. 54).
+- **Limites:** só a lei cria sanção; devido processo com contraditório e ampla defesa (CF, art. 5º, LIV); razoabilidade e proporcionalidade (p. 54). Pagar a multa não é confissão: Súmula 434 do STJ (p. 54).
+- **Exemplos:** multa, interdição, suspensão de direitos, demolição, embargo de obra, destruição de alimentos impróprios, apreensão de mercadoria irregular (p. 54). Parte da doutrina separa **medida de polícia** (proteger a coletividade de um mal maior) de **sanção** (punir), mas na prática a interdição é as duas coisas (p. 54–55).
+- **Prescrição (âmbito federal):** <mark style="background:#fff88f">5 anos</mark> para a ação punitiva, contados da prática do ato ou, na infração permanente ou continuada, do dia em que cessou; se o fato também for crime, vale o prazo da lei penal (Lei 9.873/1999, art. 1º e § 2º). O prazo é para **instaurar** o processo, não para aplicar a sanção; a execução da multa ambiental prescreve em 5 anos do **término** do processo (Súmula 467 do STJ) (p. 55).
+- **Taxa de polícia (CF, art. 145, II):** custeia o poder de polícia e não exige vistoria in loco: basta órgão e estrutura competentes, com exercício efetivo (STF, RE 588.322) (p. 55–56). É inconstitucional a taxa de segurança para eventos, porque segurança pública é serviço geral e indivisível (STF, ADI 2692) (p. 63).
+
+> [!quote]- Texto literal: Súmulas 434 e 467 do STJ; Lei 9.873/1999, art. 1º; RE 588.322 (como transcritos no PDF Poderes, p. 54–56)
+> Súmula 434: "o pagamento da multa por infração de trânsito não inibe a discussão judicial do débito".
+> Súmula 467: "prescreve em cinco anos, contados do término do processo administrativo, a pretensão da Administração Pública de promover a execução da multa por infração ambiental".
+> Lei 9.873/1999, art. 1º: Prescreve em cinco anos a ação punitiva da Administração Pública federal, direta e indireta, no exercício do poder de polícia, com o objetivo de apurar possíveis infrações à legislação em vigor (o PDF parafraseia a contagem: da data do ato ou, na infração permanente ou continuada, do dia em que cessou).
+> RE 588.322: "é constitucional taxa de renovação de funcionamento e localização municipal, desde que efetivo o exercício do poder de polícia, demonstrado pela existência de órgão e estrutura competentes para o respectivo exercício".
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]] e [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]]: outro regime de prescrição sancionatória (8 anos), para não misturar com os 5 anos da Lei 9.873.
+
+### Uso e abuso de poder
+- [ ] status [dom:: 0] [peso:: 2]
+- **Abuso de poder (gênero):** exercício ilegítimo das prerrogativas, espécie de ilegalidade (Estratégia, Poderes, p. 60).
+  - **Excesso de poder:** atua **fora** da competência (aplica sanção acima da sua alçada; concede licença sem competência nem delegação) → vício na **competência**;
+  - **Desvio de poder (de finalidade):** atua **dentro** da competência, mas contra a finalidade geral (interesse público) ou específica da lei (remover servidor para puni-lo; desapropriar para beneficiar ou prejudicar alguém) → vício na **finalidade** (p. 60).
+- Pode ser **comissivo ou omissivo**; o ato é arbitrário e ilícito, com responsabilidade civil, penal e administrativa; remédios: direito de petição (CF, art. 5º, XXXIV) e mandado de segurança (p. 60). ⚠️ O PDF cita o mandado de segurança também como "art. 5º, XXXIV"; o certo é o **art. 5º, LXIX**.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Poderes)
+> - FGV, TJ-AP 2024 (Técnico) → I excesso de poder; II desvio de poder (beneficiar parentes); III omissão de mais de dois anos em ato vinculado, que também caracteriza abuso (gab. C) (p. 74).
+> - FGV, MP-RJ 2019 (Oficial) → oficial apreende documento à força para retaliar desafeto: ato inválido por abuso de poder, com vício na competência (excesso) e na finalidade (desvio) (gab. E) (p. 89).
+> - FGV, TJ-BA 2014 (Analista) → remoção de ofício por retaliação: pode ser invalidada, pois mesmo no ato discricionário houve desvio de poder, vício na finalidade (gab. E) (p. 124).
+> - FGV, Niterói 2015 (Fiscal de Posturas) → ato discricionário, dentro da competência, para retaliar desafeto: desvio de poder (gab. E) (p. 125).
+> - FGV, TJ-AM 2013 (Administração) → ato que ultrapassa as atribuições ou se desvia das finalidades: **abuso de poder** (gab. B) (p. 132).
+> - Ver também: Câmara dos Deputados 2023, punição de aluno por interesse pessoal (desvio de poder), no `### Poder disciplinar`.
+
 
 
 ## - Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.

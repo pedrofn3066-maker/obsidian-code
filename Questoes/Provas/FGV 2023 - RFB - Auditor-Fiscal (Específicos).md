@@ -137,8 +137,8 @@
 > > **(D)** O STF julgou a exigência constitucional: não é coação para arrecadar, e sim <mark style="background:#fff88f">poder de polícia</mark> sobre a circulação de veículos. **(A)**, **(B)** e **(C)** a dão por inconstitucional; **(E)** chama de coação política e de poder disciplinar, que é o poder sobre quem tem vínculo especial com a Administração.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: o cofre não trata (quitação de débitos para o novo crv (ctb): poder de polícia)
-> > **Fonte:** resolução própria (jurisprudência do STF sobre o art. 124 do CTB; não está no cofre)
+> > [[P1 - Direito Administrativo#Poder de polícia: atributos, meios de atuação e ciclo]] — marcado (callout `Prova anterior`; lacuna fechada em 11/12/2026)
+> > **Fonte:** cofre (Estratégia RFB, Poderes, p. 41 e 84–85; STF, ADI 2998)
 
 ### Q8
 

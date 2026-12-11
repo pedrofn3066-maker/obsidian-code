@@ -10,7 +10,7 @@ fontes:
   - inbox/RFB/Direito-Administrativo/md/5. 2. Poderes administrativos. 2.1.md
   - inbox/RFB/Direito-Administrativo/6. 3. Ato administrativo. 3.1. Conce.pdf
   - inbox/RFB/Direito-Administrativo/md/6. 3. Ato administrativo. 3.1. Conce.md
-atualizado: 2026-12-05
+atualizado: 2026-12-11
 ---
 
 # 02 - Ato Administrativo e Poderes Administrativos
@@ -38,4 +38,7 @@ Nota temática prioritária porque os dois headings correspondentes em [[P1 - Di
 
 ## Pendências de leitura
 
-- Leitura integral das 145 páginas de `5. 2. Poderes administrativos. 2.1.md` e das 262 páginas de `6. 3. Ato administrativo. 3.1. Conce.md` (407 páginas no total) antes de alterar o status para `fichado`.
+- Ficha em 3 lotes (proposta e gravação por lote); vira `fichado` ao fim do lote C.
+- [x] **Lote A, PDF 5 (Poderes), gravado em 11/12/2026:** 10 `###` novos em [[P1 - Direito Administrativo#- Poderes da Administração.]] (deveres, vinculado × discricionário, hierárquico, disciplinar, regulamentar, polícia em 4 partes, abuso), com literais, 2 lupas (normativo × regulamentar; exigibilidade × executoriedade) e as **72 questões FGV** do PDF em callouts. Fechou a lacuna da **Q7 dos Específicos da AFRFB 2023** (quitação de multas para o novo CRV, poder de polícia). Padrão no item 31 de [[Inteligência FGV]]. ⚠️ Erros do PDF anotados: mandado de segurança citado como art. 5º, XXXIV (é o LXIX).
+- [ ] **Lote B, PDF 6 (Ato), p. 1 a ~100:** conceito, atributos, elementos, vícios e mérito.
+- [ ] **Lote C, PDF 6, p. ~100 a 262:** classificação, espécies, extinção, convalidação e jurisprudência, mais as questões FGV restantes.
