@@ -5966,6 +5966,288 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - [[P1 - Direito Constitucional#Fundamentos e princípios da ordem econômica (art. 170)]]: o mercado interno como patrimônio nacional (art. 219) dialoga com a soberania nacional e o desenvolvimento da ordem econômica.
 > - [[P1 - Direito Constitucional#Educação: direito, princípios do ensino e autonomia universitária (arts. 205 a 207)]]: o art. 207, § 2º, estende a autonomia universitária às instituições de pesquisa científica e tecnológica.
 
+### Comunicação social: liberdade de informação e seus limites (arts. 220 e 221)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra (art. 220, caput):** pensamento, criação, expressão e informação, sob qualquer forma, processo ou veículo, **não sofrem restrição**, salvo o que a própria Constituição ressalva (PDF 21, p. 66).
+- **Garantias:**
+  - nenhuma lei pode embaraçar a plena liberdade de informação jornalística, observado o art. 5º, IV, V, X, XIII e XIV (§ 1º);
+  - <mark>vedada toda censura de natureza política, ideológica e artística</mark> (§ 2º);
+  - ⚠️ <mark>veículo impresso não depende de licença de autoridade</mark> (§ 6º);
+  - os meios de comunicação **não podem ser objeto de monopólio ou oligopólio**, direta ou indiretamente (§ 5º) (PDF 21, p. 66–67 e 70).
+- **STF:** o **diploma** de curso superior **não é obrigatório** para exercer o jornalismo, profissão ligada às liberdades de expressão e informação (PDF 21, p. 66).
+- **Limites que a própria CF põe:**
+  - lei federal regula diversões e espetáculos (classificação indicativa: natureza, faixa etária, locais e horários) e dá meios de defesa contra programação que fira o art. 221 e propaganda nociva à saúde e ao meio ambiente (§ 3º);
+  - propaganda de **tabaco, bebidas alcoólicas, agrotóxicos, medicamentos e terapias** sofre restrição legal e traz advertência (§ 4º) (PDF 21, p. 67).
+- **Programação de rádio e TV (art. 221):** preferência a finalidades educativas, artísticas, culturais e informativas; promoção da cultura nacional e regional e da produção independente; regionalização da produção, por percentuais em lei; respeito aos valores éticos e sociais da pessoa e da família (PDF 21, p. 66–67).
+
+> [!quote]- Texto literal: CF/88, arts. 220 e 221 (Planalto, baixado em 05/12/2026)
+> Art. 220. A manifestação do pensamento, a criação, a expressão e a informação, sob qualquer forma, processo ou veículo não sofrerão qualquer restrição, observado o disposto nesta Constituição.
+> § 1º Nenhuma lei conterá dispositivo que possa constituir embaraço à plena liberdade de informação jornalística em qualquer veículo de comunicação social, observado o disposto no art. 5º, IV, V, X, XIII e XIV.
+> § 2º É vedada toda e qualquer censura de natureza política, ideológica e artística.
+> § 3º Compete à lei federal:
+> I - regular as diversões e espetáculos públicos, cabendo ao Poder Público informar sobre a natureza deles, as faixas etárias a que não se recomendem, locais e horários em que sua apresentação se mostre inadequada;
+> II - estabelecer os meios legais que garantam à pessoa e à família a possibilidade de se defenderem de programas ou programações de rádio e televisão que contrariem o disposto no art. 221, bem como da propaganda de produtos, práticas e serviços que possam ser nocivos à saúde e ao meio ambiente.
+> § 4º A propaganda comercial de tabaco, bebidas alcoólicas, agrotóxicos, medicamentos e terapias estará sujeita a restrições legais, nos termos do inciso II do parágrafo anterior, e conterá, sempre que necessário, advertência sobre os malefícios decorrentes de seu uso.
+> § 5º Os meios de comunicação social não podem, direta ou indiretamente, ser objeto de monopólio ou oligopólio.
+> § 6º A publicação de veículo impresso de comunicação independe de licença de autoridade.
+>
+> Art. 221. A produção e a programação das emissoras de rádio e televisão atenderão aos seguintes princípios:
+> I - preferência a finalidades educativas, artísticas, culturais e informativas;
+> II - promoção da cultura nacional e regional e estímulo à produção independente que objetive sua divulgação;
+> III - regionalização da produção cultural, artística e jornalística, conforme percentuais estabelecidos em lei;
+> IV - respeito aos valores éticos e sociais da pessoa e da família.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF 21)
+> - FGV, PC-AM 2022 (Delegado) → lei municipal que exige **licença** para circular jornal e **verificação prévia** da moralidade de cada exemplar: <mark>as duas exigências são inconstitucionais</mark> (impresso não depende de licença; a verificação é censura prévia) (gab. B) (p. 98–99).
+> - FGV, PC-RJ 2021 (Oficial) → fiscal municipal suspende o informativo impresso de um ambientalista até obter licença do secretário: atuação **incorreta**, porque o impresso independe de licença (gab. A) (p. 99–100).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: o art. 5º, IX (expressão livre, "independentemente de censura ou licença"), que o art. 220 repete para a comunicação social.
+> - [[P1 - Direito Constitucional#Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)]]: a ADI 2.566 (proselitismo em rádio comunitária) e a vedação de censura privada.
+
+### Empresas de comunicação e radiodifusão: nacionalidade, capital e outorga (arts. 222 a 224)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Propriedade (art. 222):** empresa jornalística e de radiodifusão é privativa de <mark>brasileiro nato ou naturalizado há mais de 10 anos</mark>, ou de **pessoa jurídica constituída sob as leis brasileiras e com sede no País** (PDF 21, p. 67).
+  - pelo menos <mark>70% do capital total e do votante</mark> pertence, direta ou indiretamente, a esses brasileiros, que **exercem obrigatoriamente a gestão** e **estabelecem o conteúdo da programação** (§ 1º); o estrangeiro fica com até 30%, na forma da lei (§ 4º);
+  - responsabilidade editorial e seleção e direção da programação: privativas desses brasileiros, **em qualquer meio** de comunicação social (§ 2º);
+  - a comunicação **eletrônica** observa os princípios do art. 221 e a prioridade de profissionais brasileiros (§ 3º);
+  - mudança de controle societário é **comunicada ao Congresso Nacional** (§ 5º) (PDF 21, p. 67–68).
+- **STF:** é inconstitucional lei que proíbe, na TV por assinatura, canais com publicidade dirigida ao público brasileiro contratada no exterior por agência estrangeira: cria **reserva de mercado** para as agências nacionais, por tempo indeterminado e sem justificativa, e fere a isonomia (PDF 21, p. 68).
+- **Outorga (art. 223):** o **Poder Executivo** outorga e renova concessão, permissão e autorização de radiodifusão, observada a **complementaridade dos sistemas privado, público e estatal**; o ato só produz efeitos **depois de deliberação do Congresso** (prazos do art. 64, §§ 2º e 4º) (PDF 21, p. 68).
+  - prazo: <mark>10 anos para rádio e 15 para televisão</mark> (§ 5º);
+  - **não renovar** exige no mínimo <mark>2/5 do Congresso, em votação nominal</mark> (§ 2º);
+  - **cancelar** antes do prazo depende de **decisão judicial** (§ 4º) (PDF 21, p. 68).
+- **Conselho de Comunicação Social (art. 224):** órgão **auxiliar do Congresso Nacional**, instituído na forma da lei.
+
+> [!quote]- Texto literal: CF/88, arts. 222, 223 e 224 (Planalto, baixado em 05/12/2026)
+> Art. 222. A propriedade de empresa jornalística e de radiodifusão sonora e de sons e imagens é privativa de brasileiros natos ou naturalizados há mais de dez anos, ou de pessoas jurídicas constituídas sob as leis brasileiras e que tenham sede no País.
+> § 1º Em qualquer caso, pelo menos setenta por cento do capital total e do capital votante das empresas jornalísticas e de radiodifusão sonora e de sons e imagens deverá pertencer, direta ou indiretamente, a brasileiros natos ou naturalizados há mais de dez anos, que exercerão obrigatoriamente a gestão das atividades e estabelecerão o conteúdo da programação.
+> § 2º A responsabilidade editorial e as atividades de seleção e direção da programação veiculada são privativas de brasileiros natos ou naturalizados há mais de dez anos, em qualquer meio de comunicação social.
+> § 3º Os meios de comunicação social eletrônica, independentemente da tecnologia utilizada para a prestação do serviço, deverão observar os princípios enunciados no art. 221, na forma de lei específica, que também garantirá a prioridade de profissionais brasileiros na execução de produções nacionais.
+> § 4º Lei disciplinará a participação de capital estrangeiro nas empresas de que trata o § 1º.
+> § 5º As alterações de controle societário das empresas de que trata o § 1º serão comunicadas ao Congresso Nacional.
+>
+> Art. 223. Compete ao Poder Executivo outorgar e renovar concessão, permissão e autorização para o serviço de radiodifusão sonora e de sons e imagens, observado o princípio da complementaridade dos sistemas privado, público e estatal.
+> § 1º O Congresso Nacional apreciará o ato no prazo do art. 64, § 2º e § 4º, a contar do recebimento da mensagem.
+> § 2º A não renovação da concessão ou permissão dependerá de aprovação de, no mínimo, dois quintos do Congresso Nacional, em votação nominal.
+> § 3º O ato de outorga ou renovação somente produzirá efeitos legais após deliberação do Congresso Nacional, na forma dos parágrafos anteriores.
+> § 4º O cancelamento da concessão ou permissão, antes de vencido o prazo, depende de decisão judicial.
+> § 5º O prazo da concessão ou permissão será de dez anos para as emissoras de rádio e de quinze para as de televisão.
+>
+> Art. 224. Para os efeitos do disposto neste capítulo, o Congresso Nacional instituirá, como seu órgão auxiliar, o Conselho de Comunicação Social, na forma da lei.
+
+> [!tip]- Lupa: os números da radiodifusão
+> **A ideia:** a CF blinda a opinião pública contra o controle estrangeiro e contra o Executivo agindo sozinho.
+> **Passo a passo:** (1) **quem é dono**: brasileiro nato, naturalizado **há mais de 10 anos** ou pessoa jurídica brasileira com sede aqui; (2) **capital**: ≥ **70%** total e votante com esses brasileiros, que fazem a **gestão e a programação**; (3) **outorga**: Executivo dá, Congresso delibera, só então vale; (4) **prazo**: **10** anos (rádio) / **15** (TV); (5) **sair**: não renovar = **2/5** do Congresso em votação nominal; cancelar antes = **juiz**.
+> **Erro clássico:** "só brasileiro nato" (UNESP 2022), "a gestão pode ser de estrangeiro se a programação for de brasileiro" (SEFAZ-ES 2021), "a não renovação exige maioria absoluta" ou "o Executivo cancela a concessão" (PDF 21, p. 67–69 e 100).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF 21)
+> - FGV, SEFAZ-ES 2021 (Consultor do Tesouro) → rádio com 20% do capital votante de estrangeiros: o responsável pela **gestão e pela programação** <mark>deve ser brasileiro nato ou naturalizado há mais de dez anos</mark> (gab. B) (p. 100).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Distinções Constitucionais entre Brasileiros Natos e Naturalizados]]: o art. 222 como uma das poucas distinções entre nato e naturalizado que a própria CF faz.
+> - [[P1 - Direito Constitucional#Capital estrangeiro e empresa brasileira (arts. 171 e 172)]]: o tratamento geral do capital estrangeiro na ordem econômica.
+
+### Meio ambiente (art. 225)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Caput:** todos têm direito ao meio ambiente ecologicamente equilibrado, <mark>bem de uso comum do povo</mark> e essencial à sadia qualidade de vida; o **Poder Público e a coletividade** têm o dever de defendê-lo para as **presentes e futuras gerações**. É direito de **3ª geração**, de titularidade coletiva (STF). A CF/88 foi a primeira Constituição brasileira a tratar do tema (PDF 21, p. 70–71).
+- **Incumbências do Poder Público (§ 1º):**
+  - preservar processos ecológicos e manejar espécies e ecossistemas (I);
+  - preservar o patrimônio genético e <mark>fiscalizar as entidades de pesquisa e manipulação de material genético</mark> (II);
+  - definir **espaços territoriais especialmente protegidos**, cuja <mark>alteração e supressão só por lei</mark> (III);
+  - exigir, **na forma da lei**, <mark>estudo prévio de impacto ambiental</mark>, com publicidade, para obra ou atividade potencialmente causadora de **significativa** degradação (IV);
+  - controlar técnicas e substâncias de risco (V); educação ambiental em todos os níveis (VI); proteger fauna e flora, vedada a crueldade com animais (VII);
+  - **regime fiscal favorecido** para biocombustíveis e hidrogênio de baixa emissão de carbono, por **lei complementar**, com tributação menor que a dos fósseis (VIII, EC 123/2022 e EC 132/2023) (PDF 21, p. 71–72 e 75).
+- **Responsabilidade:** quem explora **recursos minerais** recupera o ambiente degradado (§ 2º); condutas lesivas sujeitam **pessoas físicas ou jurídicas** a sanções **penais e administrativas**, independentemente da reparação civil (§ 3º), o que permite punir penalmente a pessoa jurídica (PDF 21, p. 73–74).
+- ⚠️ **Patrimônio nacional (§ 4º):** Floresta Amazônica, Mata Atlântica, Serra do Mar, Pantanal Mato-Grossense e Zona Costeira são **patrimônio nacional**, <mark>não bens da União</mark> nem dos Estados; podem ser explorados, na forma da lei, preservando o ambiente (PDF 21, p. 74).
+- **Outros:** terras devolutas necessárias aos ecossistemas são indisponíveis (§ 5º); <mark>usina nuclear só com localização definida em lei federal</mark> (§ 6º); práticas desportivas com animais registradas como patrimônio imaterial não são cruéis (§ 7º, EC 96/2017) (PDF 21, p. 73–74).
+- **Competência:** proteção ambiental é competência **comum** de todos os entes (art. 23, VI) e legislativa **concorrente** (art. 24, VI); o Município legisla suplementarmente no interesse local (art. 30, I e II) (PDF 21, p. 72).
+
+| Tema (STF) | Entendimento | Fonte |
+| --- | --- | --- |
+| Criar espaço protegido | a lei só é exigida para **alterar ou suprimir**; criar pode ser por outro ato do Poder Público | ADI 3.646 (PDF 21, p. 71) |
+| Medida provisória | **não pode** alterar espaço territorial especialmente protegido | ADI 4.717 (PDF 21, p. 71–72) |
+| Sacolas plásticas | lei **municipal** que obriga a trocar por biodegradáveis é constitucional | STF (PDF 21, p. 72–73) |
+| Vaquejada | lei estadual que a regulamentava é inconstitucional (maus-tratos prevalecem sobre a manifestação cultural); o Congresso reagiu com a EC 96/2017 | ADI 4.983 (PDF 21, p. 73) |
+| Animais | proibido o abate de animais apreendidos em maus-tratos; sem norma federal, lei estadual pode proibir teste de cosméticos em animais | STF (PDF 21, p. 73) |
+| Pessoa jurídica | pode ser condenada por crime ambiental **mesmo com os dirigentes absolvidos** | RE 548.181 (PDF 21, p. 74 e 77) |
+| Reparação civil | a pretensão de reparar dano ambiental é **imprescritível** | STF (PDF 21, p. 74) |
+
+> [!quote]- Texto literal: CF/88, art. 225 (Planalto, baixado em 05/12/2026)
+> Art. 225. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
+> § 1º Para assegurar a efetividade desse direito, incumbe ao Poder Público:
+> I - preservar e restaurar os processos ecológicos essenciais e prover o manejo ecológico das espécies e ecossistemas;
+> II - preservar a diversidade e a integridade do patrimônio genético do País e fiscalizar as entidades dedicadas à pesquisa e manipulação de material genético;
+> III - definir, em todas as unidades da Federação, espaços territoriais e seus componentes a serem especialmente protegidos, sendo a alteração e a supressão permitidas somente através de lei, vedada qualquer utilização que comprometa a integridade dos atributos que justifiquem sua proteção;
+> IV - exigir, na forma da lei, para instalação de obra ou atividade potencialmente causadora de significativa degradação do meio ambiente, estudo prévio de impacto ambiental, a que se dará publicidade;
+> V - controlar a produção, a comercialização e o emprego de técnicas, métodos e substâncias que comportem risco para a vida, a qualidade de vida e o meio ambiente;
+> VI - promover a educação ambiental em todos os níveis de ensino e a conscientização pública para a preservação do meio ambiente;
+> VII - proteger a fauna e a flora, vedadas, na forma da lei, as práticas que coloquem em risco sua função ecológica, provoquem a extinção de espécies ou submetam os animais a crueldade.
+> VIII - manter regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, na forma de lei complementar, a fim de assegurar-lhes tributação inferior à incidente sobre os combustíveis fósseis, capaz de garantir diferencial competitivo em relação a estes, especialmente em relação às contribuições de que tratam o art. 195, I, "b", IV e V, e o art. 239 e aos impostos a que se referem os arts. 155, II, e 156-A.
+> § 2º Aquele que explorar recursos minerais fica obrigado a recuperar o meio ambiente degradado, de acordo com solução técnica exigida pelo órgão público competente, na forma da lei.
+> § 3º As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.
+> § 4º A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional, e sua utilização far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais.
+> § 5º São indisponíveis as terras devolutas ou arrecadadas pelos Estados, por ações discriminatórias, necessárias à proteção dos ecossistemas naturais.
+> § 6º As usinas que operem com reator nuclear deverão ter sua localização definida em lei federal, sem o que não poderão ser instaladas.
+> § 7º Para fins do disposto na parte final do inciso VII do § 1º deste artigo, não se consideram cruéis as práticas desportivas que utilizem animais, desde que sejam manifestações culturais, conforme o § 1º do art. 215 desta Constituição Federal, registradas como bem de natureza imaterial integrante do patrimônio cultural brasileiro, devendo ser regulamentadas por lei específica que assegure o bem-estar dos animais envolvidos.
+
+> [!tip]- Lupa: o que exige lei e a reação do Congresso
+> **A ideia:** o art. 225 tem reservas de lei pontuais, e a FGV troca uma pela outra.
+> **Passo a passo:** (1) espaço protegido: **criar** pode por decreto ou outro ato; **alterar ou suprimir** só por **lei**, e nunca por medida provisória; (2) estudo de impacto: exigido **na forma da lei**, mas a lei não pode dispensá-lo para atividade de significativa degradação; (3) usina nuclear: local em **lei federal**; (4) regime fiscal dos biocombustíveis: **lei complementar**. Na vaquejada, o STF julgou e o Congresso respondeu com emenda: a decisão em controle concentrado **não vincula o Legislativo**, e a EC 96 só cai se ferir cláusula pétrea.
+> **Erro clássico:** "a criação de espaço protegido exige lei" (MPE-TO 2022), "a Mata Atlântica é bem do Estado onde fica" ou "o estudo de impacto pode ser feito depois" (PM-RJ 2021) (PDF 21, p. 71–76 e 102–103).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF 21)
+> - FGV, SEFAZ-BA 2022 (Agente de Tributos) → fiscalizar como uma fundação privada **pesquisa e manipula material genético**: <mark>lícito, porque é imposição constitucional</mark> (art. 225, § 1º, II) (gab. C) (p. 101–102).
+> - FGV, PM-RJ 2021 (Oficial) → lei estadual que dispensa o estudo prévio de impacto ambiental para acelerar empreendimentos: <mark>inconstitucional</mark>, porque o estudo deve ser exigido, na forma da lei, nas atividades de significativa degradação (gab. C) (p. 102–103).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]]: os bens da União (art. 20), que não incluem os biomas do § 4º, e as competências comum (art. 23, VI) e concorrente (art. 24, VI) sobre meio ambiente.
+> - [[P1 - Direito Constitucional#Fundamentos e princípios da ordem econômica (art. 170)]]: a defesa do meio ambiente como princípio da ordem econômica (art. 170, VI).
+> - [[P1 - Direito Constitucional#Recursos minerais e monopólios da União (arts. 176 e 177)]]: a lavra, ligada ao dever de recuperar a área degradada (§ 2º).
+
+### Família (art. 226)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base da sociedade:** a família tem especial proteção do Estado; a CF/88 adota uma **pluralidade de modelos**: casamento, **união estável** e família **monoparental** (qualquer dos pais com seus descendentes) (PDF 21, p. 77–78).
+- **Casamento:** civil, com **celebração gratuita** (§ 1º); o religioso tem **efeito civil**, nos termos da lei (§ 2º); direitos e deveres conjugais exercidos **igualmente** pelo homem e pela mulher (§ 5º); dissolução pelo **divórcio**, sem prazo de separação desde a **EC 66/2010** (§ 6º) (PDF 21, p. 79).
+- **União estável (§ 3º):** reconhecida como entidade familiar, devendo a lei facilitar sua conversão em casamento (PDF 21, p. 103–104).
+- **Planejamento familiar (§ 7º):** <mark>livre decisão do casal</mark>, fundado na dignidade e na paternidade responsável; o Estado dá recursos educacionais e científicos, <mark>vedada qualquer coerção</mark> por instituições oficiais ou privadas, e o Estado não pode adotar medida coercitiva de controle de natalidade (PDF 21, p. 79).
+- **Violência (§ 8º):** o Estado assiste cada integrante da família e cria mecanismos para coibir a violência nas suas relações (PDF 21, p. 78).
+
+| Tema (STF) | Entendimento | Fonte |
+| --- | --- | --- |
+| União homoafetiva | é **entidade familiar**, com o mesmo regime da união estável entre pessoas de gêneros diferentes | STF (PDF 21, p. 78) |
+| Sucessão | é inconstitucional diferenciar o regime sucessório de **cônjuge e companheiro** | STF (PDF 21, p. 78) |
+| Filiação | a paternidade **socioafetiva**, registrada ou não, não impede o vínculo **biológico** concomitante (multiparentalidade) | STF (PDF 21, p. 78) |
+| ⚠️ Concubinato | <mark>não gera pensão por morte</mark> a quem manteve, por longo tempo e com aparência familiar, união com pessoa **casada**: o concubinato não se equipara ao casamento nem à união estável | RE 883.168 (PDF 21, p. 103–104) |
+
+> [!quote]- Texto literal: CF/88, art. 226 (Planalto, baixado em 05/12/2026)
+> Art. 226. A família, base da sociedade, tem especial proteção do Estado.
+> § 1º O casamento é civil e gratuita a celebração.
+> § 2º O casamento religioso tem efeito civil, nos termos da lei.
+> § 3º Para efeito da proteção do Estado, é reconhecida a união estável entre o homem e a mulher como entidade familiar, devendo a lei facilitar sua conversão em casamento.
+> § 4º Entende-se, também, como entidade familiar a comunidade formada por qualquer dos pais e seus descendentes.
+> § 5º Os direitos e deveres referentes à sociedade conjugal são exercidos igualmente pelo homem e pela mulher.
+> § 6º O casamento civil pode ser dissolvido pelo divórcio.
+> § 7º Fundado nos princípios da dignidade da pessoa humana e da paternidade responsável, o planejamento familiar é livre decisão do casal, competindo ao Estado propiciar recursos educacionais e científicos para o exercício desse direito, vedada qualquer forma coercitiva por parte de instituições oficiais ou privadas.
+> § 8º O Estado assegurará a assistência à família na pessoa de cada um dos que a integram, criando mecanismos para coibir a violência no âmbito de suas relações.
+
+> [!tip]- Lupa: união estável × concubinato
+> **A ideia:** a CF protege a família formada por casamento, união estável ou monoparental; a união **paralela** a um casamento não entra.
+> **Passo a passo:** (1) o companheiro era **casado** e convivia com o cônjuge? → a outra união é **concubinato**, sem pensão (RE 883.168); (2) era solteiro, divorciado ou **separado de fato**? → pode haver **união estável**, com direito à pensão como dependente; (3) o tempo de convivência e a "aparência de família" não mudam a conclusão do item 1.
+> **Erro clássico:** "divide-se a pensão entre a esposa e a concubina" ou "a aparência de família supera o casamento" (SEFAZ-BA 2022) (PDF 21, p. 103–104).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF 21)
+> - FGV, SEFAZ-BA 2022 (Agente de Tributos) → companheira de quase 10 anos de servidor **casado**, que convivia com a esposa: <mark>sem direito à pensão</mark>, porque o concubinato não se equipara ao casamento (gab. C) (p. 103–104).
+> - FGV, PC-RJ 2021 (Oficial) → benefício assistencial condicionado a usar contraceptivos e a não ter mais filhos: <mark>inconstitucional</mark>, porque a situação das famílias torna o planejamento **indiretamente coercitivo** (gab. B) (p. 104–105).
+
+> [!info]- Ponte
+> - [[P2 - Direito Previdenciário#Dependentes do RGPS: as três classes, equiparados a filho, dependência econômica e prova (Lei 8.213/1991, art. 16)]]: o companheiro como dependente (art. 16, § 3º, da Lei 8.213/1991, que remete ao art. 226, § 3º); o RE 883.168 diz quem fica de fora.
+> - [[P2 - Direito Previdenciário#Jurisprudência do STF na seguridade: saúde, previdência e assistência]]: o RE 659.424 (pensão do viúvo em condições iguais às da viúva), a outra tese de pensão cobrada pela FGV.
+
+### Criança, adolescente, jovem e idoso (arts. 227 a 230)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Absoluta prioridade (art. 227):** é dever <mark>da família, da sociedade e do Estado</mark> assegurar à criança, ao adolescente e ao **jovem**, **com absoluta prioridade**, vida, saúde, alimentação, educação, lazer, profissionalização, cultura, dignidade, respeito, liberdade e convivência familiar e comunitária, a salvo de negligência, discriminação, exploração, violência, crueldade e opressão (PDF 21, p. 79).
+- **Proteção especial (§ 3º):** trabalho a partir dos **14 anos**, observado o art. 7º, XXXIII (antes dos 16, só como aprendiz); direitos previdenciários e trabalhistas; acesso à escola do trabalhador adolescente e jovem; conhecimento formal do ato infracional, igualdade processual e defesa técnica; **brevidade, excepcionalidade** e respeito à condição de pessoa em desenvolvimento nas medidas privativas de liberdade; estímulo à **guarda** de órfãos e abandonados; programas contra a dependência de drogas (PDF 21, p. 79–80).
+- **Saúde e acessibilidade (§§ 1º e 2º):** programas de assistência integral à saúde, admitidas entidades não governamentais, com percentual da verba da saúde para a assistência **materno-infantil**; lei sobre acessibilidade de logradouros, edifícios públicos e transporte coletivo (PDF 21, p. 80).
+- **Filiação e adoção (§§ 5º e 6º):** adoção assistida pelo Poder Público, com casos e condições para **estrangeiros** fixados em lei; filhos de dentro ou de fora do casamento, ou adotados, têm **os mesmos direitos**, proibida designação discriminatória (PDF 21, p. 79).
+- **Outros:** a lei punirá severamente o abuso, a violência e a exploração sexual da criança e do adolescente (§ 4º); a lei criará o **Estatuto da Juventude** e o **Plano Nacional de Juventude, decenal** (§ 8º) (PDF 21, p. 80).
+- **Inimputabilidade (art. 228):** <mark>menores de 18 anos são penalmente inimputáveis</mark>, sujeitos à legislação especial: praticam **ato infracional** e recebem **medida socioeducativa** (ECA) (PDF 21, p. 79).
+- **Reciprocidade (art. 229):** os pais assistem, criam e educam os filhos menores; os filhos maiores ajudam e amparam os pais na velhice, carência ou enfermidade (PDF 21, p. 78).
+- **Idoso (art. 230):** a família, a sociedade e o Estado amparam as pessoas idosas (60 anos ou mais, segundo o PDF, com base no Estatuto do Idoso, Lei 10.741/2003); os programas de amparo são executados <mark>preferencialmente nos lares</mark>; <mark>transporte coletivo urbano gratuito aos maiores de 65 anos</mark> (PDF 21, p. 80).
+
+> [!quote]- Texto literal: CF/88, arts. 227 a 230 (Planalto, baixado em 05/12/2026)
+> Art. 227. É dever da família, da sociedade e do Estado assegurar à criança, ao adolescente e ao jovem, com absoluta prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão.
+> § 1º O Estado promoverá programas de assistência integral à saúde da criança, do adolescente e do jovem, admitida a participação de entidades não governamentais, mediante políticas específicas e obedecendo aos seguintes preceitos:
+> I - aplicação de percentual dos recursos públicos destinados à saúde na assistência materno-infantil;
+> II - criação de programas de prevenção e atendimento especializado para as pessoas portadoras de deficiência física, sensorial ou mental, bem como de integração social do adolescente e do jovem portador de deficiência, mediante o treinamento para o trabalho e a convivência, e a facilitação do acesso aos bens e serviços coletivos, com a eliminação de obstáculos arquitetônicos e de todas as formas de discriminação.
+> § 2º A lei disporá sobre normas de construção dos logradouros e dos edifícios de uso público e de fabricação de veículos de transporte coletivo, a fim de garantir acesso adequado às pessoas portadoras de deficiência.
+> § 3º O direito a proteção especial abrangerá os seguintes aspectos:
+> I - idade mínima de quatorze anos para admissão ao trabalho, observado o disposto no art. 7º, XXXIII;
+> II - garantia de direitos previdenciários e trabalhistas;
+> III - garantia de acesso do trabalhador adolescente e jovem à escola;
+> IV - garantia de pleno e formal conhecimento da atribuição de ato infracional, igualdade na relação processual e defesa técnica por profissional habilitado, segundo dispuser a legislação tutelar específica;
+> V - obediência aos princípios de brevidade, excepcionalidade e respeito à condição peculiar de pessoa em desenvolvimento, quando da aplicação de qualquer medida privativa da liberdade;
+> VI - estímulo do Poder Público, através de assistência jurídica, incentivos fiscais e subsídios, nos termos da lei, ao acolhimento, sob a forma de guarda, de criança ou adolescente órfão ou abandonado;
+> VII - programas de prevenção e atendimento especializado à criança, ao adolescente e ao jovem dependente de entorpecentes e drogas afins.
+> § 4º A lei punirá severamente o abuso, a violência e a exploração sexual da criança e do adolescente.
+> § 5º A adoção será assistida pelo Poder Público, na forma da lei, que estabelecerá casos e condições de sua efetivação por parte de estrangeiros.
+> § 6º Os filhos, havidos ou não da relação do casamento, ou por adoção, terão os mesmos direitos e qualificações, proibidas quaisquer designações discriminatórias relativas à filiação.
+> § 7º No atendimento dos direitos da criança e do adolescente levar-se-á em consideração o disposto no art. 204.
+> § 8º A lei estabelecerá:
+> I - o estatuto da juventude, destinado a regular os direitos dos jovens;
+> II - o plano nacional de juventude, de duração decenal, visando à articulação das várias esferas do poder público para a execução de políticas públicas.
+>
+> Art. 228. São penalmente inimputáveis os menores de dezoito anos, sujeitos às normas da legislação especial.
+>
+> Art. 229. Os pais têm o dever de assistir, criar e educar os filhos menores, e os filhos maiores têm o dever de ajudar e amparar os pais na velhice, carência ou enfermidade.
+>
+> Art. 230. A família, a sociedade e o Estado têm o dever de amparar as pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem-estar e garantindo-lhes o direito à vida.
+> § 1º Os programas de amparo aos idosos serão executados preferencialmente em seus lares.
+> § 2º Aos maiores de sessenta e cinco anos é garantida a gratuidade dos transportes coletivos urbanos.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF 21)
+> - FGV, PC-RJ 2021 (Oficial) → a **absoluta prioridade** dos direitos de crianças, adolescentes e jovens <mark>é determinação constitucional</mark> (art. 227), e não só objetivo filosófico, opção do legislador ou privilégio dos idosos (gab. E) (p. 105).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Dever do Estado com a educação e sistemas de ensino (arts. 208 a 211)]]: o direito à educação da criança e do adolescente (4 a 17 anos e creche até 5).
+> - O art. 7º, XXXIII (14 anos aprendiz, 16 trabalho comum, 18 noturno, perigoso ou insalubre), está no aprofundamento dos arts. 6º e 7º da mesma nota (`### - Direitos Sociais e dos Trabalhadores`).
+
+### Índios e terras indígenas (arts. 231 e 232)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Reconhecimento (art. 231, caput):** organização social, costumes, línguas, crenças e tradições, e os <mark>direitos originários</mark> sobre as terras que tradicionalmente ocupam; à **União** cabe demarcá-las, protegê-las e fazer respeitar os seus bens. A União legisla privativamente sobre populações indígenas (art. 22, XIV); a primeira Constituição a protegê-los foi a de 1934 (PDF 21, p. 82–83).
+- **Posse × propriedade:** os índios têm a **posse permanente**; a **propriedade é da União** (art. 20, XI). São bens públicos de **uso especial** (PDF 21, p. 83).
+- **Terras tradicionalmente ocupadas (§ 1º):** as habitadas em caráter permanente, as usadas em atividades produtivas, as imprescindíveis à preservação dos recursos ambientais do seu bem-estar e as necessárias à sua reprodução física e cultural (PDF 21, p. 83).
+- **Regime das terras:**
+  - posse permanente e <mark>usufruto exclusivo das riquezas do solo, dos rios e dos lagos</mark> (§ 2º), ⚠️ não do subsolo;
+  - **inalienáveis e indisponíveis**, com direitos **imprescritíveis** (§ 4º);
+  - recursos hídricos (inclusive potenciais energéticos), pesquisa e lavra mineral <mark>só com autorização do Congresso Nacional</mark>, **ouvidas as comunidades**, que participam dos resultados da lavra (§ 3º);
+  - atos sobre ocupação, domínio e posse dessas terras são **nulos e extintos**, sem indenização, salvo quanto às benfeitorias de boa-fé, ressalvado relevante interesse público da União em lei complementar (§ 6º);
+  - não se aplicam as regras das cooperativas de garimpeiros (art. 174, §§ 3º e 4º) (§ 7º) (PDF 21, p. 83–86).
+- **Remoção (§ 5º):** vedada, salvo (a) <mark>*ad referendum* do Congresso</mark>, em catástrofe ou epidemia que ponha a população em risco, ou (b) <mark>após deliberação do Congresso</mark>, no interesse da soberania; em qualquer caso, **retorno imediato** cessado o risco (PDF 21, p. 86).
+- **Em juízo (art. 232):** os índios, suas comunidades e organizações são **partes legítimas** para defender seus direitos, com o **Ministério Público intervindo em todos os atos** do processo (PDF 21, p. 86).
+- **STF:**
+  - a União e a FUNAI devem proteger as terras indígenas **independentemente de homologação** (PDF 21, p. 83);
+  - aldeamentos extintos, ainda que ocupados por índios no passado remoto, não são terras tradicionalmente ocupadas (PDF 21, p. 86);
+  - ⚠️ **quilombolas** têm **propriedade definitiva** das terras que ocupam, com título emitido pelo Estado (ADCT, art. 68): não são bens da União (PDF 21, p. 84).
+- **Marco temporal rejeitado (Tema 1.031, RE 1.017.365, 2023):** vale a **teoria do indigenato**. Teses, em resumo (PDF 21, p. 84–86):
+  - **tese 1:** a demarcação é **declaratória** do direito originário;
+  - **tese 2:** a posse indígena é distinta da posse civil (critérios do § 1º);
+  - **tese 3:** a proteção <mark>independe de marco temporal em 5/10/1988</mark> ou de renitente esbulho;
+  - **teses 4 e 5:** havendo ocupação tradicional em 1988, indenizam-se só as benfeitorias úteis e necessárias (§ 6º); não havendo, o particular de boa-fé com justo título recebe da União as benfeitorias e, se inviável o reassentamento, o valor da terra nua (com regresso contra o ente que titulou a área);
+  - **tese 6:** sem indenização nos casos já pacificados, salvo os judicializados e em andamento;
+  - **tese 7:** a União deve demarcar; áreas reservadas só na absoluta impossibilidade, ouvida a comunidade;
+  - **tese 8:** revisão da demarcação pedida em até **5 anos**, provando erro grave e insanável;
+  - **tese 9:** o **laudo antropológico** (Decreto 1.775/1996) é elemento fundamental;
+  - **teses 10 a 12:** repetem a posse permanente, o usufruto exclusivo, a inalienabilidade e a compatibilidade com a proteção ambiental;
+  - **tese 13:** os povos indígenas têm **capacidade civil e postulatória**, com legitimidade concorrente da FUNAI e intervenção do MP.
+
+> [!quote]- Texto literal: CF/88, arts. 231 e 232 (Planalto, baixado em 05/12/2026)
+> Art. 231. São reconhecidos aos índios sua organização social, costumes, línguas, crenças e tradições, e os direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las, proteger e fazer respeitar todos os seus bens.
+> § 1º São terras tradicionalmente ocupadas pelos índios as por eles habitadas em caráter permanente, as utilizadas para suas atividades produtivas, as imprescindíveis à preservação dos recursos ambientais necessários a seu bem-estar e as necessárias a sua reprodução física e cultural, segundo seus usos, costumes e tradições.
+> § 2º As terras tradicionalmente ocupadas pelos índios destinam-se a sua posse permanente, cabendo-lhes o usufruto exclusivo das riquezas do solo, dos rios e dos lagos nelas existentes.
+> § 3º O aproveitamento dos recursos hídricos, incluídos os potenciais energéticos, a pesquisa e a lavra das riquezas minerais em terras indígenas só podem ser efetivados com autorização do Congresso Nacional, ouvidas as comunidades afetadas, ficando-lhes assegurada participação nos resultados da lavra, na forma da lei.
+> § 4º As terras de que trata este artigo são inalienáveis e indisponíveis, e os direitos sobre elas, imprescritíveis.
+> § 5º É vedada a remoção dos grupos indígenas de suas terras, salvo, "ad referendum" do Congresso Nacional, em caso de catástrofe ou epidemia que ponha em risco sua população, ou no interesse da soberania do País, após deliberação do Congresso Nacional, garantido, em qualquer hipótese, o retorno imediato logo que cesse o risco.
+> § 6º São nulos e extintos, não produzindo efeitos jurídicos, os atos que tenham por objeto a ocupação, o domínio e a posse das terras a que se refere este artigo, ou a exploração das riquezas naturais do solo, dos rios e dos lagos nelas existentes, ressalvado relevante interesse público da União, segundo o que dispuser lei complementar, não gerando a nulidade e a extinção direito a indenização ou a ações contra a União, salvo, na forma da lei, quanto às benfeitorias derivadas da ocupação de boa fé.
+> § 7º Não se aplica às terras indígenas o disposto no art. 174, § 3º e § 4º.
+>
+> Art. 232. Os índios, suas comunidades e organizações são partes legítimas para ingressar em juízo em defesa de seus direitos e interesses, intervindo o Ministério Público em todos os atos do processo.
+
+> [!tip]- Lupa: terra indígena × terra quilombola, e as duas remoções
+> **A ideia:** a FGV mistura quem é dono e quem decide.
+> **Passo a passo:** (1) **terra indígena**: propriedade da **União**, posse permanente e usufruto do solo, rios e lagos dos índios; recursos hídricos e minério dependem do **Congresso** (não do Senado nem do Executivo), ouvidas as comunidades; (2) **terra quilombola**: **propriedade** dos remanescentes, com título emitido pelo Estado (ADCT, art. 68); (3) **remoção** de índios: emergência (catástrofe, epidemia) = remove primeiro e o Congresso referenda depois; soberania = o Congresso delibera antes.
+> **Erro clássico:** "autorização do Senado" (IBAMA), "usufruto do subsolo", "terra quilombola é bem da União" ou "a remoção por soberania é *ad referendum*" (PDF 21, p. 83–88).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]]: as terras tradicionalmente ocupadas pelos índios como bens da União (art. 20, XI) e a competência privativa sobre populações indígenas (art. 22, XIV).
+> - [[P1 - Direito Constitucional#Recursos minerais e monopólios da União (arts. 176 e 177)]]: a lavra em terra indígena, que o art. 176, § 1º, também condiciona à forma da lei.
+
 
 # Jurisprudência 
 - #jurisprudencia 
