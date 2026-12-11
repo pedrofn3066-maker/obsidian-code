@@ -1261,6 +1261,80 @@ _Representação_:
 ## - Representações Formais/Carta de Responsabilidade.
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
+*Fonte:* PDF Aud. 15 (Estratégia RFB), que resume e transcreve trechos da NBC TA 580 (R1). O texto oficial do CFC não está no cofre; os literais vêm como transcritos no PDF.
+
+### Conceito, objetivos e espécies (NBC TA 580 R1)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Definição (item 7):** <mark>declaração **escrita** pela administração, fornecida ao auditor, para confirmar certos assuntos ou suportar outra evidência</mark>; **não inclui** as demonstrações contábeis, as afirmações nelas contidas nem os livros e registros comprobatórios (PDF Aud. 15, p. 3, 5). "Carta de responsabilidade da administração" é o nome antigo; os dois termos são sinônimos (p. 4).
+- **Por que escrita:** a forma escrita leva a administração a tratar os assuntos com mais rigor; modificar ou não fornecer a representação pedida é sinal de alerta (p. 3).
+- **É evidência, mas não basta (item 4):** a representação formal é evidência de auditoria necessária, mas <mark>**sozinha não fornece evidência apropriada e suficiente**</mark> sobre nenhum dos assuntos; e uma representação confiável **não muda** a natureza nem a extensão das demais evidências (p. 5).
+- **Objetivos:** obter da administração (e, quando apropriado, da governança) a representação de que cumpriu suas responsabilidades; dar suporte a outras evidências quando necessário ou exigido por outra norma; reagir à representação fornecida ou à recusa (p. 4–5).
+- **As 2 espécies exigidas (itens 10 e 11):** sobre a **elaboração** das demonstrações de acordo com a estrutura aplicável (incluindo a apresentação adequada); e sobre as **informações fornecidas e a integridade das transações** (todas as informações e acessos fornecidos; todas as transações registradas e refletidas) (p. 4, 7). Outras normas pedem representações próprias, como a de eventos subsequentes e a do item 14 da NBC TA 450.
+  - ⚠️ O PDF (p. 4) chama a norma de eventos subsequentes de "NBC TA 580"; o certo é **NBC TA 560**.
+- **De quem (A2):** dos responsáveis pela elaboração das demonstrações; em regra a **administração** (diretor executivo e diretor financeiro, ou equivalentes), às vezes também a governança (p. 7). A administração pode consultar terceiros (atuário, engenheiro, jurídico) e usar a ressalva "com base no seu melhor conhecimento e crença", que o auditor pode aceitar (p. 3–4).
+- **Forma (item 15):** carta de representação **dirigida ao auditor** (p. 6).
+
+> [!quote]- Texto literal: NBC TA 580 (R1), itens 4, 7, 15 e A2 (como transcritos no PDF Aud. 15, p. 5–7)
+> 4. Embora forneçam evidência de auditoria necessária, as representações formais, sozinhas, não fornecem evidência de auditoria apropriada e suficiente a respeito de nenhum dos assuntos dos quais tratam. Além disso, o fato de que a administração forneceu representações formais confiáveis não afetam a natureza ou extensão de outras evidências de auditoria que o auditor obtenha a respeito da responsabilidade da administração ou de afirmações específicas.
+>
+> 7. Para fins das normas de auditoria, representação formal é uma declaração escrita pela administração, fornecida ao auditor, para confirmar certos assuntos ou suportar outra evidência de auditoria. Representações formais, neste contexto, não incluem as demonstrações contábeis, as afirmações nelas contidas ou livros e registros comprobatórios.
+>
+> 15. As representações formais devem ter a forma de carta de representação dirigida ao auditor. [...]
+>
+> A2. São solicitadas representações formais dos responsáveis pela elaboração e apresentação das demonstrações contábeis. Estas pessoas podem variar dependendo da estrutura de governança da entidade e de lei ou regulamento relevante; contudo, a administração (e não os responsáveis pela governança), é frequentemente a parte responsável. Podem, portanto, ser solicitadas representações formais do diretor executivo e do diretor financeiro da entidade ou outras pessoas equivalentes nas entidades que não usam tais títulos. Em algumas circunstâncias, porém, outras pessoas, tais como os responsáveis pela governança, também são responsáveis pela elaboração e apresentação das demonstrações contábeis.
+
+### Data, confiabilidade, recusa e efeito na opinião (NBC TA 580 R1)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Data (item 14 e A15):** <mark>tão próxima quanto praticável, mas **não posterior** à data do relatório do auditor</mark>; abrange **todas** as demonstrações e períodos do relatório. Como é evidência necessária, a opinião não pode ser expressa nem o relatório datado **antes** da data da representação (p. 5, 7). A norma revogada mandava emitir a carta na **mesma data do parecer**; também não se obtém a carta **antes do início** dos trabalhos (p. 5–6, 15).
+- **Dúvida sobre a confiabilidade (itens 16 a 18):** preocupação com competência, integridade, valores éticos ou diligência da administração → determinar o efeito sobre a confiabilidade das representações (verbais ou escritas) e da evidência em geral; representação **incompatível** com outra evidência → procedimentos para resolver; não resolvido → reconsiderar a avaliação da administração; não confiável → ações apropriadas, inclusive o efeito na opinião (NBC TA 705) (p. 6).
+- **Representação não fornecida (item 19):** <mark>discutir com a administração; reavaliar a **integridade** da administração e o efeito na confiabilidade; tomar ações apropriadas</mark>, inclusive o efeito na opinião (p. 6).
+- **Abstenção (item 20):** o auditor <mark>deve **abster-se** de emitir opinião</mark> se houver dúvida suficiente sobre a integridade da administração a ponto de as representações dos itens 10 e 11 não serem confiáveis, ou se a administração **não fornecer** essas representações (p. 6–7).
+
+> [!quote]- Texto literal: NBC TA 580 (R1), itens 14, 16 a 20 e A15 (como transcritos no PDF Aud. 15, p. 5–7)
+> 14. A data das representações formais deve ser tão próxima quanto praticável, mas não posterior à data do relatório do auditor sobre as demonstrações contábeis. As representações formais devem ser para todas as demonstrações contábeis e período(s) mencionado(s) no relatório do auditor.
+>
+> 16. Se o auditor tem preocupação a respeito da competência, integridade, valores éticos ou diligência da administração ou do seu comprometimento com estes ou com sua aplicação, ele deve determinar o efeito que tais preocupações podem ter sobre a confiabilidade das representações (verbais ou escritas) e da evidência de auditoria em geral.
+>
+> 17. Em particular, se as representações formais forem incompatíveis com outras evidências de auditoria, o auditor deve executar procedimentos de auditoria para tentar solucionar o assunto. Se o assunto não for solucionado, o auditor deve reconsiderar a avaliação da competência, integridade, valores éticos ou diligência da administração, ou do seu compromisso com estes e com a sua aplicação, e deve determinar o efeito que isso pode ter sobre a confiabilidade das representações (verbais ou escritas) e da evidência de auditoria em geral.
+>
+> 18. Se o auditor concluir que as representações formais não são confiáveis, ele deve tomar ações apropriadas, inclusive determinar o possível efeito na sua opinião no relatório de auditoria, em conformidade com a NBC TA 705 – Modificações na Opinião do Auditor Independente (...).
+>
+> 19. Se a administração não fornecer uma ou mais das representações formais solicitadas, o auditor deve:
+> (a) discutir o assunto com a administração;
+> (b) reavaliar a integridade da administração e avaliar o efeito que isso pode ter sobre a confiabilidade das representações (verbais ou escritas) e da evidência de auditoria em geral; e
+> (c) tomar ações apropriadas, inclusive determinar o possível efeito sobre a sua opinião no relatório de auditoria, em conformidade com a NBC TA 705 (...).
+>
+> 20. O auditor deve abster-se de emitir opinião no relatório sobre as demonstrações contábeis em conformidade com a NBC TA 705 se:
+> (a) o auditor concluir que há dúvida suficiente a respeito da integridade da administração, de tal modo que as representações formais exigidas pelos itens 10 e 11 não sejam confiáveis; ou
+> (b) a administração não fornecer as representações formais exigidas pelos itens 10 e 11.
+>
+> A15. Como as representações formais são evidências de auditoria necessárias, a opinião do auditor não pode ser expressa e o relatório não pode ser datado, antes da data das representações formais. Além disso, como o auditor está interessado em eventos que ocorram até a data do seu relatório e que possam exigir ajuste ou divulgação nas demonstrações contábeis, as representações formais são datadas o mais próximo possível da data do seu relatório sobre as demonstrações contábeis, mas não após a data do relatório.
+
+> [!tip]- Lupa: a carta que não veio
+> **A ideia:** sem a palavra escrita da administração sobre as próprias responsabilidades, o auditor não tem base para opinar.
+> **Passo a passo:** pediu e não veio → **discute** com a administração → **reavalia a integridade** → era uma das 2 espécies obrigatórias (itens 10 e 11) ou a integridade ficou em dúvida? → **abstenção de opinião**. Data: o mais perto possível do relatório, **nunca depois**; o relatório não sai antes dela.
+> **Erro clássico:** "ressalva" ou "adversa" pela recusa (é abstenção); "rever a avaliação de riscos" como resposta à recusa (é reavaliar a integridade); carta "antes do início dos trabalhos" ou "na data de divulgação das demonstrações"; achar que a carta sozinha basta como evidência.
+
+> [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 15)
+> - ESAF, RFB 2009 → carta emitida na data "de emissão do parecer dos auditores" (gab. D). ⚠️ Norma revogada; hoje: tão próxima quanto praticável, mas não posterior ao **relatório** (p. 9–10).
+> - CESPE, SEFAZ-RS 2019 → a gestão anterior recusa a representação: o auditor deve **reavaliar a integridade** da administração e o efeito sobre a confiabilidade (gab. E) (p. 10–11).
+> - CESPE, SEFAZ-RS 2019 (mesmo caso) → o relatório sai com **abstenção de opinião** (gab. C) (p. 11).
+> - CESPE, TCE-ES 2012 (adaptada) → "a veracidade das informações fornecidas pela entidade é responsabilidade exclusiva do auditor" (errado) (p. 11–12).
+> - CESPE, BACEN 2000 → o auditor deve obter carta sobre a responsabilidade da administração por informações e pela preparação das demonstrações (certo) (p. 12).
+> - FCC, AFAP 2018 → I, II e III certos (gab. A). ⚠️ Cobra a NBC T 11.17, revogada (p. 12–13).
+> - VUNESP, Francisco Morato 2019 → representação de que forneceu todas as informações e acessos e de que todas as transações foram registradas (gab. A); erradas: data "de divulgação", representação que "inclui as demonstrações" (p. 14–15).
+> - CESPE, ANEEL 2010 → carta obtida "previamente ao início dos trabalhos" (errado) (p. 15).
+> - CESPE, TRT-17 2009 → "recusada a carta, o parecer não deverá conter opinião" (gab. oficial: errado). ⚠️ Pela NBC TA 580 (R1), item 20, a recusa leva à **abstenção**; hoje o item seria certo. O próprio comentário do PDF cita a abstenção (p. 15–16).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Avaliação das distorções identificadas (NBC TA 450 R1)]]: a representação sobre as distorções não corrigidas (item 14 da NBC TA 450).
+> - [[P1 - Auditoria#- Transações e Eventos Subsequentes.]]: a representação sobre eventos subsequentes (item 9 da NBC TA 560).
+> - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] e [[P1 - Auditoria#Asseguração razoável, limitações inerentes e abstenção (NBC TA 200, itens 5 e 12)]]: a abstenção de opinião.
+
+
+
 
 # Bloco C:
 
@@ -2055,6 +2129,101 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 
 ## - Transações com Partes Relacionadas;
 - [ ] status [dom:: 3] [peso:: 2]
+
+*Fonte:* PDF Aud. 13 (Estratégia RFB), que resume e transcreve trechos da NBC TA 550. O texto oficial do CFC não está no cofre; os literais vêm como transcritos no PDF.
+
+### Conceito de parte relacionada e riscos (NBC TA 550)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Alcance (item 1):** a norma trata da responsabilidade do auditor sobre relacionamentos e transações com partes relacionadas e <mark>amplia a aplicação das NBC TA 315, 330 e 240</mark> aos **riscos de distorção relevante** ligados a essas transações (PDF Aud. 13, p. 3 e 9).
+- **Risco (item 2):** muitas transações ocorrem no **curso normal dos negócios** e podem **não** ter risco maior que as feitas com partes não relacionadas; em algumas circunstâncias o risco é maior: estruturas extensas e complexas, sistemas de informação que não identificam as transações e saldos, transações **fora das condições de mercado** (até sem contraprestação) (p. 3–4, 10).
+- **Com ou sem exigência da estrutura:** se a estrutura de relatório financeiro exige contabilização e divulgação, o auditor identifica, avalia e responde aos riscos de não contabilizar ou não divulgar (item 3); se não exige (ou exige o mínimo), ele **ainda assim** precisa entender as transações para concluir se as demonstrações atingem a **apresentação adequada** ou **não são enganosas** (p. 4, 11).
+- **Fraude:** a fraude é cometida **mais facilmente** por meio de partes relacionadas; as **limitações inerentes** pesam mais aqui, porque a administração pode não conhecer todas as partes relacionadas e porque esses relacionamentos dão maior oportunidade de **conluio, ocultação ou manipulação**; daí o **ceticismo profissional** (p. 4–5).
+- **Definição (item 10):** parte relacionada é a definida pela estrutura de relatório financeiro; sem exigência (ou com exigência mínima), é quem tem **controle ou influência significativa** sobre a entidade, quem é controlado ou influenciado por ela, ou quem está sob **controle comum** (controlador comum, proprietários parentes próximos, administração-chave comum). <mark>Entidades sob controle comum de um **Estado** só são partes relacionadas se houver **transações significativas** ou **compartilhamento significativo de recursos**</mark> (p. 5–6).
+- **Controle × influência significativa (A4):** controle é o poder de **governar** as políticas financeiras e operacionais para obter benefícios; influência significativa é o poder de **participar** dessas decisões **sem controlá-las**. Indícios (A5): participação no capital, ser da governança ou da administração-chave, ser parente próximo de quem é, ter relação de negócios significativa com quem é (p. 7).
+
+> [!quote]- Texto literal: NBC TA 550, itens 9, 10, A4 e A5 (como transcritos no PDF Aud. 13, p. 5–7)
+> 9. Os objetivos do auditor são:
+> (a) independentemente de serem estabelecidas exigências para partes relacionadas na estrutura de relatório financeiro aplicável, atingir entendimento suficiente dos relacionamentos e transações com partes relacionadas para que ele seja capaz de:
+> (i) reconhecer fatores de risco de fraude, se houver, decorrentes de relacionamentos e transações com partes relacionadas, que sejam relevantes para a identificação e avaliação dos riscos de distorção relevante devido à fraude; e
+> (ii) concluir, com base nas evidências de auditoria obtidas, se as demonstrações contábeis, afetadas por esses relacionamentos e transações:
+> a. atingem a apresentação adequada (como requerido pela estrutura aplicável no Brasil); ou
+> b. não são enganosas (para estar de acordo com a estrutura de conformidade - compliance);
+> (b) além disso, quando a estrutura de relatório financeiro aplicável estabelece requerimentos para obter evidência de auditoria apropriada e suficiente para determinar se os relacionamentos e transações com partes relacionados foram ou não adequadamente identificados, contabilizados e divulgados nas demonstrações contábeis, em conformidade com essa estrutura.
+>
+> 10. [...] Transação em condições normais de mercado é a transação conduzida em termos e condições como aqueles entre um comprador voluntário e um vendedor voluntário, que não são relacionados e estão agindo de maneira mutuamente independente e buscando os seus melhores interesses.
+> Parte relacionada é a parte que é:
+> (a) uma parte relacionada, como definida na estrutura de relatório financeiro adequada; ou
+> (b) quando a estrutura de relatório financeiro aplicável não estabelece nenhuma exigência ou estabelece exigências mínimas para partes relacionadas:
+> (i) uma pessoa ou outra entidade que tem controle ou influência significativa, direta ou indiretamente, por meio de um ou mais intermediários, sobre a entidade que reporta;
+> (ii) outra entidade sobre a qual a entidade que reporta tem controle ou influência significativa, direta ou indiretamente, por meio de um ou mais intermediários; ou
+> (iii) outra entidade que está sob controle comum juntamente com a entidade que reporta, por ter:
+> a. controlador comum;
+> b. proprietários que são parentes próximos; ou
+> c. administração-chave comum.
+> Contudo, entidades que estão sob o controle comum de um estado (isto é, governo nacional, regional ou local) não são consideradas partes relacionadas a menos que se envolvam em transações significativas ou compartilhem recursos em medida significativa.
+>
+> A4. [...] (a) controle é o poder de governar as políticas financeiras e operacionais de uma entidade de modo a obter benefícios de suas atividades; e
+> (b) influência significativa (que pode ser conseguida por meio de propriedade de ações, estatuto ou acordo) é o poder de participar das decisões de política financeira e operacional de uma entidade, mas não tem controle sobre essas políticas.
+>
+> A5. A existência dos seguintes relacionamentos pode indicar a presença de controle ou influência significativa:
+> (a) participações diretas ou indiretas no capital ou outros interesses financeiros na entidade;
+> (b) participações em capital direto ou indireto da entidade ou outros interesses financeiros em outras entidades;
+> (c) ser parte dos responsáveis pela governança ou administração-chave (isto é, os membros da administração que detêm a autoridade e responsabilidade pelo planejamento, direção e controle das atividades da entidade);
+> (d) ser parente próximo de qualquer pessoa mencionada em (c);
+> (e) ter relação de negócios significativa com qualquer pessoa mencionada em (c).
+
+> [!tip]- Lupa: quem é parte relacionada
+> **A ideia:** o fio é o **poder** de uma parte sobre a outra (controle ou influência significativa) ou um **dono em comum**; sem isso, não há parte relacionada.
+> **Passo a passo:** a estrutura de relatório define? use a dela → não define? procure controle ou influência significativa (nos dois sentidos) → procure controle comum (controlador, parentes próximos, administração-chave) → ente estatal em comum? só conta com transação ou recurso **significativo**.
+> **Erro clássico:** incluir acionista minoritário **sem** influência, fornecedor qualquer ou participação sem controle nem influência; dizer que "apenas controladas e coligadas" são partes relacionadas; tratar toda entidade do mesmo governo como parte relacionada.
+
+### Procedimentos e conclusão do auditor (NBC TA 550)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Indagações (item 13):** quem são as partes relacionadas (e as mudanças em relação ao período anterior), a natureza do relacionamento e se houve transações no período, com tipo e finalidade (p. 6). A administração **tem** a responsabilidade de informar (p. 10).
+- **Parte relacionada não divulgada (itens 21 e 22):** confirmar se as circunstâncias indicam o relacionamento; se confirmado, comunicar **prontamente** à equipe, pedir à administração todas as transações com a parte nova e indagar por que os controles falharam, aplicar procedimentos **substantivos**, reconsiderar o risco de haver outras e, <mark>se a omissão parecer **intencional**, avaliar as implicações (risco de fraude)</mark> (p. 6–7).
+- **Afirmação de "condições de mercado" (item 24):** se a administração afirma nas demonstrações que a transação foi feita em termos equivalentes aos de partes independentes, o auditor <mark>deve obter **evidência apropriada e suficiente**</mark> sobre a afirmação; não basta a nota explicativa (p. 11).
+- **Na formação da opinião (item 25):** avaliar se as transações foram adequadamente contabilizadas e divulgadas e se seus efeitos impedem a apresentação adequada ou tornam as demonstrações enganosas. Contabilizadas e divulgadas corretamente, **não há motivo para modificar** a opinião; transações com partes relacionadas **não são proibidas** (p. 7, 10).
+- **Quando:** a análise ocorre **durante** a execução da auditoria, não só depois de terminada (p. 13–14).
+
+> [!quote]- Texto literal: NBC TA 550, itens 13, 22, 24 e 25 (como transcritos no PDF Aud. 13, p. 6–7 e 11)
+> 13. O auditor deve fazer indagações junto à administração sobre:
+> (a) a identificação das partes relacionadas à entidade, incluindo mudanças em relação ao período anterior;
+> (b) a natureza dos relacionamentos entre a entidade e essas partes relacionadas; e
+> (c) se a entidade realizou transações com essas partes relacionadas durante o período e, se o fez, o tipo e a finalidade das transações.
+>
+> 22. Se o auditor identificar partes relacionadas ou transações significativas com partes relacionadas que a administração não tenha anteriormente identificado ou divulgado para o auditor, ele deve:
+> (a) comunicar prontamente as informações relevantes aos outros membros da equipe de trabalho;
+> (b) quando a estrutura de relatório financeiro aplicável estabelecer exigências para partes relacionadas:
+> (i) solicitar à administração que identifique todas as transações com as partes relacionadas recém-identificadas para avaliação adicional do auditor; e
+> (ii) fazer indagações quanto ao motivo pelo qual os controles da entidade sobre relacionamentos e transações com partes relacionadas deixaram de possibilitar a identificação ou divulgação dos relacionamentos e transações com partes relacionadas;
+> (c) executar procedimentos de auditoria substantivos relativos a essas partes relacionadas recém identificadas ou a transações significativas com essas partes relacionadas;
+> (d) reconsiderar o risco de que possam existir outras partes relacionadas ou transações significativas com partes relacionadas que a administração não tenha anteriormente identificado nem divulgado ao auditor e executar procedimentos adicionais de auditoria conforme a necessidade; e
+> (e) se a não divulgação pela administração parece intencional (e, portanto, indicativa de um risco de distorção relevante devido à fraude), avaliar as implicações para a auditoria.
+>
+> 24. Se a administração fez uma afirmação nas demonstrações contábeis no sentido de que uma transação com parte relacionada foi conduzida em termos equivalentes àqueles prevalecentes entre partes independentes, o auditor deve obter evidência de auditoria apropriada e suficiente sobre a afirmação.
+>
+> 25. Ao formar uma opinião sobre as demonstrações contábeis em conformidade com a NBC TA 700 [...], o auditor deve avaliar:
+> (a) se os relacionamentos e transações com as partes relacionadas identificados foram adequadamente contabilizados e divulgados, em conformidade com a estrutura de relatório financeiro aplicável;
+> (b) se os efeitos dos relacionamentos e transações com partes relacionadas:
+> (i) impedem que as demonstrações contábeis tenham uma apresentação adequada (para estrutura de relatório financeiro com objetivo de apresentação adequada como no Brasil); ou
+> (ii) tornam as demonstrações contábeis enganosas (para estrutura de relatório com objetivo de conformidade).
+
+> [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 13)
+> - CESPE, SEFAZ-RS 2018 → incluem-se as partes "assim definidas na adequada estrutura de relatório financeiro" (gab. A); erradas: fornecedor sem valor estratégico, minoritário sem influência, participação sem controle nem influência, entes do mesmo Estado sem transação significativa (p. 8–9).
+> - VUNESP, SEFAZ-SP 2013 → a NBC TA 550 amplia as NBC TA 315, 330 e 240 em relação aos riscos **de distorção relevante** (gab. E) (p. 9).
+> - FUNDATEC, CAGE-RS 2014 → o auditor avalia se as transações seguem condições normais de mercado e estão registradas e divulgadas (gab. E); erradas: transações proibidas com ressalva, transações sem risco, administração sem dever de informar, auditor satisfeito com a nota explicativa (p. 10–11).
+> - CESPE, ANAC 2012 → "apenas controladas ou coligadas" são partes relacionadas (errado: o conceito é mais amplo) (p. 13).
+> - CESPE, TRE-MA 2009 (adaptada) → "terminada a auditoria, o auditor deve buscar as associações entre partes relacionadas" (errado: é durante a execução) (p. 13–14).
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Partes Relacionadas (CPC 05);]]: o lado contábil, a definição e a divulgação no CPC 05.
+> - [[P2 - CASP#- Partes Relacionadas (NBC TSP 22)]]: as partes relacionadas no setor público.
+> - [[P2 - Legislação Tributária Federal#IRPJ: preços de transferência — partes relacionadas e transação controlada (Lei 14.596/2023, arts. 3º e 4º)]]: o mesmo conceito no preço de transferência, com outra régua.
+> - [[P1 - Auditoria#- Fraude e Erro;]]: o risco de fraude que a parte relacionada facilita (conluio, ocultação).
+
+
 ## - Transações e Eventos Subsequentes.
 - [x] status [dom:: 3] [peso:: 2] [prova:: 1] ✅ 2026-10-06
 Resumo Tec:
@@ -2121,7 +2290,7 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#- Evidência em Auditoria;]]: os procedimentos do item 7 (indagação, leitura de atas) são o mesmo vocabulário de evidência; o heading está sem conteúdo próprio ainda.
-> - [[P1 - Auditoria#- Representações Formais/Carta de Responsabilidade.]]: o item 9 é a aplicação da NBC TA 580 aos eventos subsequentes; o heading ainda está vazio.
+> - [[P1 - Auditoria#- Representações Formais/Carta de Responsabilidade.]] e [[P1 - Auditoria#Conceito, objetivos e espécies (NBC TA 580 R1)]]: o item 9 é a aplicação da NBC TA 580 aos eventos subsequentes.
 
 **Entre o relatório e a divulgação (itens 10 a 13; A3, A13, A16, A17)** *(Resumo TEC, p. 1)*
 - **Sem obrigação (item 10):** o auditor <span class="g-cond">não tem obrigação</span> de executar procedimento após a data do relatório. Mas, se tomar conhecimento de fato que, conhecido na data do relatório, **poderia ter levado a alterar o relatório**, deve: (a) discutir com a administração e, se apropriado, com a governança; (b) determinar se as demonstrações precisam ser alteradas; (c) indagar como a administração pretende tratar o assunto.
