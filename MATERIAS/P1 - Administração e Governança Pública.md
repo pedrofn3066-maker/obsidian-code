@@ -1601,6 +1601,17 @@ Outros que costumam aparecer: plataforma única (II); linguagem clara (VII); int
 
 ### - Corrupção e políticas públicas: fatores que influenciam a incidência de corrupção e fatores que promovem a qualidade das políticas públicas. 
 - [ ] status [dom:: 2] [peso:: 2]
+
+**Fraude × corrupção (Referencial TCU, como transcrito no PDF Aud. 20, p. 5):**
+- No **sentido penal estrito**, corrupção **ativa** (oferecer) e **passiva** (solicitar) vantagem indevida; no cotidiano, é termo guarda-chuva.
+- **Transparência Internacional:**
+  - **grande**: no alto nível de governo, distorce políticas e o funcionamento central do Estado, com somas expressivas, envolvendo classe política, altos funcionários e elite empresarial;
+  - **pequena**: pequenos valores, de forma isolada, abuso diário de servidores de nível baixo e médio no contato com o cidadão (hospitais, escolas, polícia);
+  - **política**: manipulação de políticas, instituições e regras na alocação de recursos pelos decisores políticos, para manter poder, status e riqueza.
+- **Corrupção sistêmica:** criada ou estimulada pelo **próprio sistema** (ineficiência, falta de rigor, informalidade ou burocracia em excesso); suborno como prática corrente, alta tolerância, instituições fracas, Judiciário não independente, sem supervisão legislativa, sociedade civil e mídia inativas.
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Mecanismos de combate: prevenção, detecção, investigação, correção e monitoramento]]: os 5 mecanismos de combate do Referencial TCU.
 # - Bloco C:
 ## - Mudanças institucionais e da administração gerencial: Conselhos, Organizações Sociais, OSCIPs, agência reguladora, agência executiva, consórcios públicos.
 - [ ] status [dom:: 2] [peso:: 2]
@@ -2108,6 +2119,9 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Controle das contratações (arts. 169 a 173)]]: as três linhas de defesa nas contratações da Lei 14.133/2021.
 > - [[#Sistema e instâncias de governança (TCU)]]: a auditoria interna como instância interna de apoio à governança.
+
+> [!info]- Ponte (gestão de risco de fraude)
+> - [[P1 - Auditoria#- Gestão de Riscos de Fraude e Corrupção no Setor Público e Compliance]]: o Referencial de Combate à Fraude e à Corrupção do TCU (integração, ISO 31000, custo-benefício, 5 mecanismos) e o compliance.
 
 
 ### Accountability, transparência e controle social

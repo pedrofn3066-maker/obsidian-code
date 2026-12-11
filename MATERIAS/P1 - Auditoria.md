@@ -1239,6 +1239,22 @@ _Representação_:
 
 ![471](https://cdn.tecconcursos.com.br/discussoes/00172306/01bbfbd8-1b59-4bb2-8c47-ea9e00f3a4bf.png)
 
+**Fraude × erro e o risco de não detectar (NBC TA 240, como resumida no PDF Aud. 20, p. 3–4):**
+- **Fraude**: ato **intencional** de administração, governança, empregados ou terceiros, com dolo para vantagem injusta ou ilegal; **erro**: ato **não intencional** (omissão, desatenção, má interpretação).
+- O risco de não detectar distorção relevante por **fraude** é <mark>maior</mark> que por erro: esquemas para ocultar (falsificação, omissão deliberada, falsas representações) e **conluio**, que faz a evidência falsa parecer persuasiva.
+- O risco é ainda maior na fraude **da administração** do que na dos empregados, porque ela pode manipular registros e **burlar controles**; por isso o **ceticismo** e a lembrança de que procedimentos eficazes contra erro podem não servir contra fraude.
+
+**Fatores de risco de apropriação indevida de ativos (NBC TA 240, Apêndice 1, como transcrito no PDF Aud. 20, p. 8–10)**, nas 3 condições do triângulo:
+- **incentivo/pressão**: obrigações financeiras pessoais; relações adversas com empregados (demissões, mudança de remuneração ou benefícios, recompensas abaixo da expectativa);
+- **oportunidade**: muito dinheiro em mão; estoque pequeno, valioso ou procurado; ativos facilmente conversíveis; e controle inadequado: segregação de funções falha, supervisão fraca, registros e conciliações falhos, **falta de férias obrigatórias** em funções-chave, acesso mal controlado a sistemas;
+- **atitude/racionalização**: descaso com o monitoramento e com o controle, insatisfação com a entidade, mudança de estilo de vida, **tolerância a pequenos roubos**.
+
+> [!example]- Cobrado em prova (outras bancas, questão do PDF Aud. 20)
+> - CESPE, TCE-RO 2019 → os fatores do triângulo da fraude são **pressão, oportunidade e racionalização** (gab. B) (p. 7–8).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Gestão de risco de fraude e corrupção (Referencial TCU)]]: o diamante da fraude (a capacidade) e a gestão de risco de fraude no setor público.
+
 
 
 
@@ -2678,6 +2694,93 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > [!info]- Ponte
 > - [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]]: a NBC TA 330, item 4, define teste de controle como o procedimento que avalia a efetividade operacional dos controles; aqui entra a NBC TA 265, que diz quando a deficiência desses controles é significativa.
 > - [[ERRO AUDITORIA]]: a #2893655 está na entrada de 29/09 e foi errada de novo em 06/10.
+
+## - Gestão de Riscos de Fraude e Corrupção no Setor Público e Compliance
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte:* PDF Aud. 20 (Estratégia RFB), que segue o **Referencial de Combate à Fraude e à Corrupção** do TCU nas p. 3–29 e a doutrina de compliance nas p. 29–34. O texto do Referencial não está no cofre; tudo vem como transcrito no PDF.
+
+### Gestão de risco de fraude e corrupção (Referencial TCU)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Toda organização** com recursos públicos está sob risco de fraude e corrupção; nenhuma medida isolada resolve: o combate é diário, em várias frentes e por todos (PDF Aud. 20, p. 5).
+- **Fraude** (ISA 240, do IAASB): ato **intencional** de gestores, governança, empregados ou terceiros, com uso de falsidade, para obter vantagem injusta ou ilegal. A **intenção** a separa do erro. Pode ocorrer por **omissão**; pode haver **lesão sem benefício** do agente, ou **benefício sem lesão**; o ganho pode ser direto ou indireto, até sem valor financeiro (p. 5).
+- **Diamante da fraude:** ao triângulo de Cressey (pressão, oportunidade, racionalização) soma-se a <mark>**capacidade**</mark>, as habilidades pessoais e técnicas do transgressor. A **pressão** é a causa-raiz (p. 6–7).
+- **Integração:** a gestão de risco de fraude e corrupção <mark>deve estar **integrada** à gestão de riscos da organização</mark>, que é mais ampla e sistêmica; os riscos se cruzam, e um controle pensado para um risco pode mitigar outro (p. 11).
+- **Naturezas de risco** (p. 12): **operacional** (atividades rotineiras), **legal** (mudança de leis e normas), **de TI** (vulnerabilidade dos ativos informacionais), **patrimonial** (perdas em ativos tangíveis e intangíveis) e **de fraude e corrupção** (condutas contra o patrimônio ou os interesses da organização). A **reputação** é ativo intangível valioso e costuma ser negligenciado.
+- **Gestão de riscos:** identificação, avaliação e priorização de riscos, seguidas de aplicação coordenada e econômica de recursos para minimizar, monitorar e controlar a **probabilidade e o impacto** dos eventos negativos ou **maximizar oportunidades**; objetivo: que as incertezas não desviem a organização dos seus objetivos (p. 12).
+- **Padrões:** COSO II e **NBR ISO 31000**; no Executivo federal, a **IN Conjunta MP/CGU 1/2016** (controles internos, gestão de riscos e governança), cuja parte de riscos se baseia no COSO II. A ISO 31000 é **norma geral**, para qualquer risco e organização, e não concorre com normas setoriais (p. 13).
+- **ISO 31000 aplicada à fraude** (p. 14–15): comunicação e consulta em todas as fases; **estabelecer o contexto**; identificar riscos internos e externos (cultura, fraude internacional, riscos futuros, como mudança de sistema de TI); considerar o risco já na **concepção** de sistemas e programas; atitude **cética** ("como um fraudador burlaria nossos controles?"); documentar e **atribuir responsabilidade** e prazo; monitorar; a **auditoria interna avalia periodicamente** se a estrutura de controle funciona de forma econômica e eficaz.
+- **Custo-benefício dos controles** (p. 15–17):
+  - o benefício dos controles <mark>deve **superar** o custo</mark>; burocracia com controles desnecessários deve ser evitada; sempre é possível ter controles, mas eles devem permitir entregar resultados aos cidadãos honestos no menor tempo e custo (GAO, 2015);
+  - **preventivos** têm, em geral, melhor custo-benefício e são a **primeira opção**; quando o preventivo é claramente desfavorável, usa-se o **detectivo**, sem tolerância: descoberta a fraude, **tolerância zero**; o ideal é ter os dois;
+  - **automáticos** tendem a ser mais confiáveis e eficientes que manuais; controles **específicos** custam mais que os **gerais**, mas encontram mais rápido onde a fraude ocorreu;
+  - **estimar as perdas** (financeiras e não financeiras) é a **primeira medida** para definir os controles; alguma estimativa é melhor que nenhuma;
+  - as medidas **não** são uniformes: dependem do tamanho, da natureza e da complexidade; organização **pequena** foca preventivo e detectivo nas áreas de **alto risco inerente** e usa **medidas compensatórias** (autorizações relevantes submetidas à alta administração) quando não consegue segregar funções.
+
+> [!tip]- Lupa: custo-benefício dos controles antifraude
+> **A ideia:** controle antifraude é meio, não fim; ele não pode custar mais do que evita nem travar a entrega ao cidadão.
+> **Passo a passo:** estime as perdas → compare com o custo do controle → prefira o **preventivo**; se ele travar a política pública, use o **detectivo** e puna com tolerância zero → concentre recursos nas áreas de **maior** risco e maior impacto → ajuste ao tamanho da organização.
+> **Erro clássico:** "nem toda organização está sujeita à fraude" (toda está); "focar as áreas de **menor** risco" (é maior); "o detectivo significa tolerância à fraude" (não significa); "o controle deve ser uniforme em todas as organizações" (depende do tamanho, natureza e complexidade).
+
+> [!example]- Cobrado em prova (outras bancas, questão do PDF Aud. 20)
+> - CESPE, TCE-RO 2019 → certos só II (controles sempre possíveis, mas entregando resultados no menor tempo e custo) e IV (benefício maior que o custo); errados I ("nem toda organização está sujeita") e III (focar áreas de "menor" risco) (gab. D) (p. 18).
+
+### Mecanismos de combate: prevenção, detecção, investigação, correção e monitoramento
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Estrutura:** <mark>5 mecanismos (prevenção, detecção, investigação, correção e monitoramento)</mark>, cada um com componentes e práticas; a divisão é conceitual, e as práticas se comunicam (p. 19).
+- **Prevenção** (p. 19–21): a atitude **mais eficiente e proativa**; componentes: **gestão da ética e integridade**, **controles preventivos**, **transparência e accountability**.
+  - recuperar o desviado é lento, caro e incerto; a maior perda é a **perda de oportunidade**, o benefício social que não volta;
+  - o risco deve ser pensado **desde a concepção** das políticas e programas;
+  - a gestão da ética é o componente **imprescindível**; a alta administração demonstra o compromisso e a não tolerância; comissão de ética em funcionamento;
+  - os controles alcançam **todos**, do servidor à alta administração; a **adesão da alta administração** é fator-chave; a capacitação cria a cultura;
+  - ambientes **transparentes** dificultam os desvios.
+- **Detecção** (p. 21–23): identificar **tempestivamente** a fraude que ocorreu ou ocorre; produz informação suficiente para **investigar**.
+  - na prevenção as medidas são **aparentes**; na detecção, <mark>**ocultas**</mark>; saber que há detecção tem efeito **dissuasório**;
+  - as **denúncias** estão entre as medidas mais efetivas de detecção;
+  - a **auditoria interna** é a **terceira linha**, reportando-se à alta administração e à governança.
+- **Investigação** (p. 23–24): atividade **administrativa** da própria organização (não é a da polícia nem do MP); procedimento preliminar sumário, <mark>**sigiloso, investigativo, não punitivo e sem contraditório e ampla defesa**</mark>.
+  - **sindicância investigativa** (preparatória ou inquisitorial): base do PAD, sem rito rígido, instaurada por qualquer autoridade;
+  - **sindicância patrimonial**: evolução patrimonial do agente (enriquecimento ilícito); consulta a cartórios, Detran, juntas comerciais; afastamento de sigilo fiscal e bancário **pedido ao Judiciário** pela AGU;
+  - **sindicância celetista**: empregados de estatais; obrigatória só se prevista em normativo da empresa ou acordo coletivo;
+  - componentes: pré-investigação, execução e pós-investigação.
+- **Correção** (p. 25–26): 4 componentes, um por esfera, em ordem de **gravidade** do ilícito e da sanção; "correção" é corrigir o problema, não necessariamente punir. **Divulgar** os resultados dissuade, mostra que há sanção e reforça a cultura de integridade.
+- **Monitoramento** (p. 26–29): **contínuo** (cada gestor ajusta práticas e controles na hora, com painel de indicadores) × **geral** (reavaliação **periódica** de todo o arcabouço, que pode reforçar, abrandar ou eliminar práticas; quem avalia precisa ter competência para mudar).
+
+> [!tip]- Lupa: os 5 mecanismos numa linha
+> **A ideia:** antes, durante e depois da fraude.
+> **Passo a passo:** **prevenir** (ética, controles preventivos, transparência) → **detectar** (oculto; denúncia, auditoria) → **investigar** (sindicância sigilosa e não punitiva) → **corrigir** (sanção e reparação, pela gravidade) → **monitorar** (contínuo pelo gestor, geral e periódico pela organização).
+> **Erro clássico:** dizer que a detecção é aparente (é oculta), que a investigação exige contraditório (não exige), que o monitoramento geral é o do dia a dia (esse é o contínuo).
+
+### Compliance e auditoria de compliance
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Na NBC TA 200 (R1):** "estrutura de conformidade" e "compliance" são sinônimas, para a estrutura de relatório financeiro que exige conformidade com exigências previstas (p. 29).
+- **Conceito (doutrina):** compliance busca assegurar, com as demais áreas, a adequação e o funcionamento do **sistema de controles internos**, mitigando riscos e disseminando a cultura de controles para cumprir **leis e regulamentos**; atua de forma <mark>**rotineira e permanente**</mark> (p. 29).
+- **No COSO:** compliance (conformidade) é uma das 3 categorias de objetivos, ao lado de **operações** e **informação (divulgação)** (p. 29).
+- **Auditoria de compliance** (Crepaldi): verificar o cumprimento das normas e procedimentos da companhia ou dos órgãos reguladores; exemplo do PDF: conferir se o Município aplica os mínimos constitucionais em educação e saúde (p. 29–30).
+  - ⚠️ O PDF (p. 29) diz "12% e 15%" para educação e saúde nos Municípios. Na educação, o art. 212 da CF exige **25%** dos Municípios; o número do PDF está errado (ver a ponte).
+- **Compliance × auditoria interna** (p. 30 e 33): auditoria interna trabalha de forma <mark>**aleatória e temporal, por amostragem**</mark>; compliance, de forma **rotineira e permanente**, monitorando todas as unidades. São **complementares**, e o compliance **não substitui** a auditoria interna.
+- **Na Administração Pública:** prevenir e combater ilícitos contra a administração, num ambiente em que a reputação vale e propina e suborno são infrações punidas. <mark>Não é sinônimo de **accountability**</mark> (prestação de contas aos órgãos de controle) (p. 30–31).
+- **Lei Sarbanes-Oxley (2002):** 4 valores da governança: **compliance** (conformidade legal, com código de ética dos executivos sobre conflito de interesses, divulgação e cumprimento de leis), **accountability**, **disclosure** e **fairness** (p. 33–34).
+
+> [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 20)
+> - CESPE, SEFAZ-DF 2019 → "compliance garante que os servidores prestem contas aos órgãos de controle" (errado: isso é accountability) (p. 31–32).
+> - FCC, SEPLAG Recife 2019 → compliance é atuar conforme as normas para evitar fraudes, ilícitos e desvios de conduta (gab. D) (p. 32).
+> - FEPESE, CELESC 2018 → compliance é cumprir regras preestabelecidas, internas e externas; erradas: sem relação com governança, só ambiente interno, só área financeira (gab. B) (p. 32–33).
+> - CESGRANRIO, BACEN 2009 → cabe ao compliance monitorar, de forma corporativa e tempestiva, as unidades; errada a que o põe para substituir a auditoria interna ou trabalhar por amostragem (gab. A) (p. 33).
+> - CESGRANRIO, Transpetro 2011 → código de ética dos executivos (conflitos, divulgação, leis) na Sarbanes-Oxley é o valor **compliance** (gab. B) (p. 33–34).
+> - Consulplan, CM Nova Friburgo 2017 → auditoria que verifica o cumprimento de normas e regulamentos é a **de compliance** (gab. D) (p. 30–31).
+
+> [!info]- Ponte
+> - [[P1 - Administração e Governança Pública#Gestão de riscos e controles internos]]: as três linhas de defesa (Q51 da RFB 2023), com a auditoria interna na 3ª.
+> - [[P1 - Administração e Governança Pública#Princípios da boa governança]]: a integridade entre os princípios do Decreto 9.203/2017.
+> - [[P1 - Administração e Governança Pública#- Corrupção e políticas públicas: fatores que influenciam a incidência de corrupção e fatores que promovem a qualidade das políticas públicas.]]: corrupção grande, pequena, política e sistêmica.
+> - [[P1 - Direito Administrativo#Processo administrativo disciplinar (arts. 143 a 182)]]: a sindicância e o PAD da Lei 8.112 para onde a investigação leva.
+> - [[P1 - Direito Administrativo#- Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).]]: os programas de integridade das pessoas jurídicas.
+> - [[P1 - Auditoria#- Controle Interno da Entidade Auditada;]] e [[P1 - Auditoria#- Fraude e Erro;]]: o controle interno e a fraude vistos pelo auditor independente.
+> - [[P1 - Direito Constitucional#Financiamento da educação: art. 212, Fundeb, escolas não públicas e PNE (arts. 212 a 214)]]: o mínimo de 25% dos Municípios em educação, que o PDF erra.
 
 ## - Contingências e Estimativas Contábeis;
 - [ ] status [dom:: 2] [peso:: 2]
