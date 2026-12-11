@@ -629,6 +629,192 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 
 ![[Pasted image 20260823125124.png]]
 
+### Conceito, atos da administração, fatos administrativos e silêncio
+- [ ] status [dom:: 0] [peso:: 2]
+- **Ato jurídico × fato jurídico:** o fato jurídico em sentido estrito independe da vontade (nascimento, decurso do tempo); o ato jurídico é manifestação unilateral de vontade para alterar o mundo jurídico; o contrato é bilateral. O ato administrativo é espécie de ato jurídico marcada pelo **fim público** (Estratégia, Ato, p. 3–4).
+- **Traços do conceito** (Carvalho Filho, Di Pietro, Hely, Celso Antônio):
+  - manifestação **unilateral**;
+  - da Administração em **qualquer Poder**, quando exerce função administrativa (licitação, nomeação, sanção a servidor do Legislativo), ou de **delegatário** investido de prerrogativa pública (motorista de concessionária que manda desembarcar);
+  - efeitos jurídicos **imediatos** (certidões e atestados são atos só em sentido formal);
+  - finalidade pública, sob pena de desvio;
+  - regime de **direito público**, "na qualidade de Poder Público" (banco público emprestando não pratica ato administrativo; licitando, pratica);
+  - sujeito a **controle judicial**, vinculado ou discricionário, sem invadir o mérito (p. 4–7).
+- **Atos da administração (gênero, Di Pietro):** atos de direito privado; atos materiais (demolição, apreensão); atos de conhecimento, opinião, juízo ou valor (atestados, certidões, pareceres, votos); atos políticos (veto, sanção); contratos e convênios; atos normativos; e os atos administrativos propriamente ditos (p. 8–9).
+- **Fato administrativo, três sentidos:**
+  - atividade **material**, muitas vezes execução de um ato (demolir o prédio interditado; a transferência do imóvel desapropriado);
+  - atuação que produz efeitos jurídicos **sem visar** a eles (colisão de viatura oficial, que gera o dever de indenizar);
+  - **evento da natureza** com efeito previsto em norma administrativa (morte do servidor, que gera vacância e pensão), em Di Pietro (p. 10–11).
+  
+  Em comum: não há declaração de vontade nem presunção de legitimidade; não se anula nem revoga; não é vinculado nem discricionário (p. 12).
+- **Silêncio administrativo:**
+  - em regra é **fato jurídico administrativo**, não ato; a corrente do "ato tácito" é minoritária (p. 13–14);
+  - os efeitos dependem da lei: **anuência tácita** (parcelamento na RFB deferido em 90 dias, Lei 10.522/2000, art. 12, § 1º, II) ou **negativa tácita** (Lei do Habeas Data, art. 8º, parágrafo único) (p. 14);
+  - sem previsão legal, vencido o prazo ou o tempo razoável, vai-se ao Judiciário: no ato **vinculado**, o juiz manda conceder; no **discricionário**, manda decidir motivadamente (p. 14–15);
+  - efeitos indiretos sempre existem: ação judicial, responsabilidade disciplinar do omisso e responsabilidade civil do Estado (p. 15).
+
+> [!quote]- Texto literal: Lei 10.522/2000, art. 12, § 1º, II (como transcrito no PDF Ato, p. 14)
+> O pedido de parcelamento será "considerado automaticamente deferido quando decorrido o prazo de 90 (noventa) dias, contado da data do pedido de parcelamento sem que a Fazenda Nacional tenha se pronunciado".
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Ato)
+> - FGV, CGM Cuiabá 2025 (Auditor) → característica própria do ato administrativo: produzir efeitos jurídicos imediatos e estar sempre sujeito a controle judicial (gab. B) (p. 165).
+> - FGV, Caraguatatuba 2024 (Advogado) → exemplo de **fato** administrativo: a **desapropriação indireta** (gab. E) (p. 183).
+> - FGV, TJ-AM 2013 → o ato administrativo produz efeito jurídico **intencionado** pela Administração (gab. B) (p. 236).
+
+### Atributos: presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade
+- [ ] status [dom:: 0] [peso:: 2]
+- **Quais e onde ("PATI"):** presunção de legitimidade e veracidade, autoexecutoriedade, tipicidade e imperatividade; presunção e tipicidade estão em **todos** os atos; imperatividade e autoexecutoriedade, **só em alguns** (Estratégia, Ato, p. 18, 31).
+- **Presunção de legitimidade e de veracidade:**
+  - legitimidade = ato conforme a lei; veracidade = fatos alegados verdadeiros; provas e autores usam "legitimidade" ou "legalidade" para as duas coisas (p. 19);
+  - fundamentos: celeridade, legalidade, fé dos documentos públicos (CF, art. 19, II) e sujeição a controles; vale para todos os atos da administração (p. 19–20);
+  - consequências: o ato, <mark style="background:#fff88f">mesmo viciado, produz efeitos até ser invalidado</mark> (salvo ordem manifestamente ilegal); presunção **relativa** (iuris tantum), que **inverte o ônus da prova**; o Judiciário não anula de ofício (p. 20). A inversão não é absoluta: no PAD, a Administração prova a infração (presunção de inocência) (p. 20–21).
+- **Imperatividade:** impõe obrigações a terceiros independentemente de concordância (poder extroverso); só nos atos que impõem obrigações, **não** nos que concedem direitos (licença, autorização, permissão, admissão) nem nos enunciativos; depende de lei (p. 22–23).
+- **Autoexecutoriedade:**
+  - execução direta, sem ordem judicial, inclusive com força (reboque do carro largado na rua); decorre da presunção de legitimidade; aparece no poder de polícia e no disciplinar (p. 24–25);
+  - não afasta o controle judicial, inclusive prévio (mandado de segurança preventivo) (p. 25);
+  - só existe com **previsão legal** ou em **urgência**; <mark style="background:#fff88f">não alcança o patrimônio financeiro</mark>: a multa e a desapropriação de imóvel não são autoexecutórias (p. 25–26);
+  - **exigibilidade × executoriedade** (Celso Antônio): meio indireto (não licenciar o carro sem pagar a multa; exigir a quitação de impostos para o alvará) × meio direto (dissolver passeata, apreender, interditar) (p. 26–27).
+- **Tipicidade (Di Pietro):** o ato deve corresponder a figura prevista em lei; impede ato imperativo sem lei e ato totalmente discricionário; não há ato unilateral "inominado", mas **contrato inominado** pode existir (p. 28–29).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Poder de polícia: atributos, meios de atuação e ciclo]]: os mesmos atributos no poder de polícia (DAC) e a lupa *exigibilidade × executoriedade*, com a Q7 da AFRFB 2023.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Ato)
+> - FGV, TJ-GO 2025 (Residente) → não é autoexecutória a **cobrança** da multa aplicada no poder de polícia (gab. D) (p. 163).
+> - FGV, TCE-RR 2025 → o atributo que fundamenta a inversão do ônus da prova: **presunção de veracidade** (gab. A) (p. 164).
+> - FGV, TJ-RR 2024 (Técnico) → a multa é dotada de **imperatividade, mas não de autoexecutoriedade** (gab. A) (p. 168).
+> - FGV, MACAEPREV 2024 → interdição imediata de prédio com risco iminente de desabamento, sem o Judiciário: regular, pela autoexecutoriedade (gab. E) (p. 177).
+> - FGV, TJDFT 2022 (Analista) → constituir obrigações contra a vontade do destinatário: **imperatividade** (gab. B) (p. 186).
+> - FGV, MP-AL 2018 (Técnico) → lei prevê que o ato alcance a realidade por iniciativa direta da Administração, sem o Judiciário: autoexecutoriedade (gab. C) (p. 196).
+> - FGV, CM Salvador 2017 → carro guinchado da calçada: meio direto de coerção, **autoexecutoriedade** (gab. C) (p. 201).
+> - FGV, MP-BA 2017 (Analista) → reboque do carro estacionado na calçada: autoexecutoriedade, sem autorização judicial nem participação do particular (gab. D) (p. 209).
+> - FGV, Compesa 2016 → F, V, V: o silêncio **não** implica necessariamente anuência; há atos não autoexecutórios; vícios sanáveis se convalidam (gab. D) (p. 210).
+> - FGV, IBGE 2016 → presunção de legitimidade: até prova em contrário, o ato foi emitido conforme a lei (gab. C) (p. 216).
+> - FGV, Niterói 2015 (Agente Fazendário) → autoexecutoriedade: execução imediata, sem prévia intervenção judicial (gab. B) (p. 223).
+> - FGV, TJ-RO 2015 → autoexecutoriedade: o ato pode ser executado pela própria Administração (gab. C) (p. 231).
+> - FGV, MP-MS 2013 → só a I (atributos de imperatividade, autoexecutoriedade e presunção); errada a II (motivo e objeto **nem sempre** são vinculados) e a III (a motivação não se troca à vontade) (gab. A) (p. 233).
+> - FGV, TJ-AM 2013 (Administração) → atributo que é garantia do particular por impedir o agir totalmente discricionário: **tipicidade** (gab. E) (p. 234).
+> - FGV, TJ-AM 2013 (Assistente) → tipicidade: o ato está previsto em lei (gab. B) (p. 237).
+> - FGV, BADESC 2010 → imposição a terceiros contra a sua concordância: imperatividade (gab. D) (p. 238).
+> - FGV, ALEMA 2013 → presumem-se verdadeiros e legais até prova em contrário, com o ônus no destinatário: presunção de legitimidade e veracidade (gab. A) (p. 241).
+
+### Elementos: competência, delegação e avocação
+- [ ] status [dom:: 0] [peso:: 2]
+- **Elementos essenciais (requisitos de validade):** competência (ou sujeito), finalidade, forma, motivo e objeto, os mesmos do art. 2º da Lei da Ação Popular; vício em um deles torna o ato inválido (Estratégia, Ato, p. 32–33). **Acidentais** (Di Pietro): termo, condição e modo, só nos atos discricionários e sempre ligados ao objeto (p. 34).
+- **Competência:** poder legal atribuído para o desempenho das funções; decorre de lei (**primária**: CF e lei; **secundária**: resoluções e regulamentos internos); poder-dever; sempre **vinculada** (p. 35–36).
+- **Características** (Celso Antônio e Carvalho Filho): exercício obrigatório; **irrenunciável** (delega-se só o exercício); **intransferível/inderrogável** (não se transaciona); **imodificável** pelo titular; **imprescritível** (não se perde pelo desuso); **improrrogável** (a incompetência não vira competência por falta de impugnação: a autoridade que só podia suspender até 30 dias e aplicou 45 várias vezes continua incompetente) (p. 36–37).
+- **Delegação (Lei 9.784, arts. 11 a 14):** transfere a execução, não a titularidade; revogável a qualquer tempo; com hierarquia, por ato unilateral; sem hierarquia, por ato bilateral (convênio DETRAN–PM); o colegiado pode delegar ao presidente (p. 37–38). É a **regra**, salvo vedação: atos normativos, recursos administrativos e competência **exclusiva** ("CENORA") (p. 38–39). Formalidades: publicação, matérias, limites, duração e recurso; o ato menciona a delegação (p. 39–40). <mark style="background:#fff88f">O ato se considera praticado pelo delegado</mark>, que responde por ele e define o foro (Súmula 510 do STF) (p. 40).
+- **Avocação (art. 15):** excepcional, por motivos relevantes justificados, temporária, **só com hierarquia**, nunca sobre competência exclusiva do subordinado (p. 40–41).
+- **Critérios de distribuição (Di Pietro):** matéria, território, grau hierárquico, tempo e fracionamento (p. 41–42).
+
+> [!quote]- Texto literal: Súmula 510 do STF (como transcrita no PDF Ato, p. 40)
+> "praticado o ato por autoridade, no exercício de competência delegada, contra ela cabe o mandado de segurança ou a medida judicial"
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Competência, delegação e avocação (arts. 11 a 17)]]: o texto dos arts. 11 a 15 da Lei 9.784.
+> - [[P1 - Direito Administrativo#Poder hierárquico: ordens, revisão, delegação e avocação]]: delegação e avocação como manifestações do poder hierárquico.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Ato)
+> - FGV, Caraguatatuba 2024 (Fiscal de Posturas) → certas II e III: a finalidade de todo ato é o interesse público; o objeto pode não estar expressamente na lei; errada a I (expor competência, finalidade e objeto não basta) (gab. E) (p. 172). ⚠️ Redação frouxa reconhecida pelo próprio professor: a teoria exige também a finalidade **específica** e o objeto "não previsto" quis dizer discricionário.
+> - FGV, SEFAZ-AM 2022 (Técnico) → delegar a auditor competência **privativa** do superior, que não é ato normativo nem recurso: lícita, porque privativa não é exclusiva (gab. A) (p. 187).
+> - FGV, CM Salvador 2017 (Advogado) → característica da competência: **irrenunciabilidade**, ressalvadas delegação e avocação legais (gab. B) (p. 197).
+> - FGV, CM Salvador 2017 → competência é a atribuição normativa de legitimação para praticar o ato (gab. A) (p. 200).
+> - FGV, IBGE 2016 (Auditoria) → a competência decorre da lei; o órgão não fixa as próprias atribuições (gab. A) (p. 217).
+> - FGV, TJ-PI 2015 → **improrrogabilidade**: a incompetência não se transmuda em competência, salvo mudança da norma (gab. C) (p. 221).
+> - FGV, TJ-AM 2013 → elementos: competência, finalidade, forma, motivo e objeto; distratores trocam por legalidade, impessoalidade, moralidade ou eficiência (gab. D) (p. 232).
+> - FGV, DPE-RJ 2014 → elementos: competência, objeto, forma, motivo e finalidade (gab. C) (p. 238).
+> - FGV, ALMT 2013 → só requisitos: forma, motivo e finalidade (gab. D) (p. 243).
+
+### Elementos: finalidade, forma, motivo e objeto
+- [ ] status [dom:: 0] [peso:: 2]
+- **Finalidade:** sempre vinculada; manifestação da impessoalidade; **geral** (interesse público, invariável) e **específica** (a da lei para aquele ato, variável). A remoção de ofício para punir atende ao interesse público mas não ao fim específico (adequar a lotação) e é inválida (Estratégia, Ato, p. 45).
+- **Forma:** exteriorização (decreto, edital, CNH) em sentido estrito; em sentido amplo, todas as formalidades do processo de formação da vontade (devido processo: falta de contraditório, de notificação, de licitação é vício de forma) (p. 46). Vinculada para fins de prova, mas com **formalismo moderado** (Lei 9.784, art. 22); a regra é a forma **escrita**, com exceções por gestos, palavras e sinais; contrato verbal é nulo, salvo pequenas compras (Lei 14.133, art. 95, § 2º) (p. 47).
+- **Motivo (causa):** pressuposto de direito (a norma) e de fato (o que ocorreu); vinculado ou discricionário (p. 49). **Móvel** é a intenção do agente, só relevante no ato discricionário (p. 50).
+- **Motivação:** é a **exposição** dos motivos; não é elemento e nem todo ato a exige (exoneração de cargo em comissão); a Lei 9.784, art. 50, lista os casos obrigatórios (p. 50–51). <mark style="background:#fff88f">Faltar motivação obrigatória é vício de forma</mark>, não de motivo (p. 51–52). Prévia ou concomitante; a motivação **posterior** convalida se o motivo preexistia, era idôneo e foi determinante (p. 52). Pode ser **contextual** ou **aliunde** (per relationem, remetendo a parecer) (p. 52). A LINDB exige demonstrar necessidade, adequação e alternativas (p. 53).
+- **Teoria dos motivos determinantes:** motivado o ato, a validade fica presa à veracidade dos motivos; vale para atos **vinculados e discricionários** e com motivação **obrigatória ou não** (exonerou o comissionado "por excesso de despesa" e nomeou outro no dia seguinte: ato nulo) (p. 53–54).
+- **Objeto (conteúdo):** o efeito jurídico imediato (a finalidade é o mediato); vinculado ou discricionário; deve ser lícito, possível, certo e moral (p. 57–58). Objeto **natural** existe em todo ato; **acidental** (termo = evento futuro e certo; condição suspensiva ou resolutiva = futuro e incerto; encargo ou modo = ônus ao beneficiário) só no discricionário (p. 58–59).
+
+> [!quote]- Texto literal: Lei 9.784/1999, art. 22; LINDB (Lei 13.655/2018), motivação (como transcritos no PDF Ato, p. 47 e 53)
+> "os atos do processo administrativo não dependem de forma determinada senão quando a lei expressamente a exigir" (art. 22, caput)
+> "a motivação demonstrará a necessidade e a adequação da medida imposta ou da invalidação de ato, contrato, ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas"
+
+> [!tip]- Lupa: motivo, móvel e motivação
+> - **A ideia em uma frase:** motivo é **o que aconteceu** e a regra que se aplica (objetivo, externo); móvel é **o que o agente queria** (subjetivo, interno); motivação é **o papel** que expõe o motivo.
+> - **Passo a passo:** o servidor faltou (motivo de fato), o estatuto pune a falta (motivo de direito), o chefe queria se livrar dele (móvel), e o ato diz "considerando a falta do dia X, aplico advertência" (motivação). Motivo falso → vício de **motivo**; motivação ausente quando obrigatória → vício de **forma**; móvel de perseguição no ato discricionário → **desvio de finalidade**.
+> - **O erro clássico:** chamar o motivo de "situação subjetiva do agente" (isso é o móvel) ou achar que a teoria dos motivos determinantes só vale quando a motivação é obrigatória. Exonerar comissionado dispensa motivação, mas, se motivar, o motivo tem de ser verdadeiro.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Decisão e motivação (arts. 48 a 50)]]: o rol do art. 50 da Lei 9.784 e os §§ 1º (motivação por remissão a parecer) e 2º (meio mecânico), que a FGV cobrou no ENAM 2025.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Ato)
+> - FGV, DPE-RO 2025 (Técnico) → motivação obrigatória nos três casos: quando afetarem direitos, decidirem recursos e declararem inexigibilidade de licitação (gab. E) (p. 158).
+> - FGV, ENAM 2025 (3º Exame) → só a I (motivar quando imponham ou agravem deveres, encargos ou sanções); erradas a II (a motivação **pode** remeter a pareceres) e a III (meio mecânico é **admitido** para assuntos da mesma natureza) (gab. A) (p. 161).
+> - FGV, PC-RJ 2021 (Agente) → as razões de fato e de direito da demissão por abandono de cargo, e não a exposição delas: o **motivo** (gab. E) (p. 188).
+> - FGV, DPE-MS 2021 (Defensor) → revogação de permissão de uso para instalar UTI que nunca veio: viável anular, pois a teoria dos motivos determinantes vale também no ato discricionário (gab. D) (p. 193).
+> - FGV, TJ-SC 2018 (Técnico) → remoção motivada por estudo real de sobrecarga de trabalho: o pedido da servidora não prospera, ato discricionário com interesse público demonstrado (gab. D) (p. 194).
+> - FGV, SEPOG-RO 2017 (Analista) → remoção pela "baixa produtividade", motivo comprovadamente falso: inválida pela teoria dos motivos determinantes (gab. C) (p. 205).
+> - FGV, MP-RJ 2016 (Técnico) → multa por falta de equipamentos que a perícia mostra existirem: procedência, teoria dos motivos determinantes (gab. E) (p. 214).
+> - FGV, MRE 2015 (Oficial de Chancelaria) → portaria de expulsão anulada porque o motivo não correspondia aos fatos: teoria dos motivos determinantes (gab. A) (p. 219).
+> - FGV, PGE-RO 2015 → exoneração de comissionado com motivação genérica: pedido inviável, livre exoneração sem necessidade de motivação específica (gab. A) (p. 223).
+
+### Vícios do ato administrativo
+- [ ] status [dom:: 0] [peso:: 2]
+- **Competência:**
+  - **Excesso de poder:** o agente excede seus limites; <mark style="background:#fff88f">sanável</mark> por ratificação, salvo competência **exclusiva** (Estratégia, Ato, p. 61).
+  - **Função de fato:** investidura irregular (diploma falso); pela teoria da aparência, o ato vale para terceiros de boa-fé (p. 61).
+  - **Usurpação de função:** quem nunca teve vínculo se passa por agente (CP, art. 328); ato **inexistente** (p. 61–62).
+  - **Incapacidade:** a autoridade é competente mas está impedida (hipóteses objetivas, presunção absoluta, nulidade desde a origem) ou suspeita (hipóteses subjetivas, presunção relativa, atos anteriores à arguição valem); para Di Pietro, ambos convalidáveis por autoridade não impedida (p. 62–63).
+- **Finalidade:** desvio de poder ou de finalidade, contra o interesse público (desapropriar para favorecer ou prejudicar) ou contra o fim específico (remover para punir); Lei 4.717, art. 2º; **insanável** (p. 63–64). O ato pode atender também a interesse privado, se cumprir as finalidades geral e específica (autorização e permissão) (p. 64).
+- **Forma:** forma diversa da legal (resolução no lugar de decreto) ou rito descumprido (sem licitação, sem prazo de notificação, sem contraditório) (p. 64). Em regra **sanável** quando não atinge direitos (portaria no lugar de ordem de serviço; comparecimento que supre a notificação); **insanável** quando essencial (resolução declarando utilidade pública quando a lei exige decreto; demissão de estável sem processo; contratação sem licitação) (p. 65).
+- **Motivo:** falso, inexistente ou juridicamente inadequado (demitir por ser "muito alto"); **insanável** (p. 65).
+- **Objeto:** proibido ou não previsto em lei; diverso do previsto (demissão no lugar de suspensão); impossível (licença a servidor falecido); imoral (nepotismo); incerto; em regra **insanável** (p. 66–67).
+
+> [!quote]- Texto literal: Lei 4.717/1965, desvio de finalidade (como transcrito no PDF Ato, p. 64)
+> O desvio de finalidade "se verifica quando o agente pratica o ato visando a fim diverso daquele previsto, explícita ou implicitamente, na regra de competência".
+
+> [!tip]- Lupa: o que se convalida
+> - **A ideia em uma frase:** só se salvam os vícios de **competência** e de **forma** ("FOCO"); finalidade, motivo e objeto são insanáveis.
+> - **Passo a passo:** (1) o vício é de quem praticou? se não for competência exclusiva, a autoridade competente ratifica; (2) é de forma? se não era essencial nem atingiu direito, corrige; (3) é de finalidade, motivo ou objeto? anula.
+> - **O erro clássico:** convalidar ato de competência **exclusiva** praticado por outro, ou tratar a falta de motivação obrigatória como vício de motivo (é de forma, e pode ser suprida pela motivação posterior nas condições da p. 52).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Ausência de Competência: agente de fato.]]: o agente de fato e a teoria da aparência.
+> - [[P1 - Direito Administrativo#Uso e abuso de poder]]: excesso e desvio como espécies do abuso de poder.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Ato)
+> - FGV, Niterói 2024 (Analista) → João excede a competência e Maria a usa para fim diverso: abuso de poder, ele por **excesso** e ela por **desvio** (gab. D) (p. 170).
+> - FGV, PC-RJ 2021 (Agente) → auxiliar faz a perícia e assina sozinha o laudo, contra as normas do cargo: vício de **competência** (gab. B) (p. 190).
+> - FGV, CM Salvador 2017 → remoção por intolerância religiosa: invalidar, desvio de poder, vício na **finalidade** (gab. D) (p. 199).
+> - FGV, IBGE 2016 → remoção por perseguição religiosa: o Judiciário pode anular o ato discricionário praticado com desvio de finalidade (gab. E) (p. 215).
+> - FGV, TJ-PI 2015 (Oficial de Justiça) → remoção por retaliação, sem motivação específica: anulável, desvio de poder (gab. B) (p. 220).
+
+### Mérito e controle judicial do ato
+- [ ] status [dom:: 0] [peso:: 2]
+- **Vinculado × discricionário:** no vinculado a lei fixa todos os elementos e não há mérito; no discricionário há valoração do motivo e escolha do objeto (Estratégia, Ato, p. 71).
+
+| | Competência | Finalidade | Forma | Motivo | Objeto |
+| --- | --- | --- | --- | --- | --- |
+| Ato vinculado | V | V | V | V | V |
+| Ato discricionário | V | V | V | D | D |
+
+  Há doutrina que admite forma discricionária (lei que permite duas formas) e certa discricionariedade na finalidade geral, mas a prova adota o quadro clássico (p. 72).
+- **Mérito:** margem legal de conveniência e oportunidade para decidir **se** pratica o ato e **qual** o conteúdo; só existe no ato discricionário (p. 72). No motivo, quando a lei não define os motivos ("a critério da administração") ou usa **conceitos indeterminados de valor** (utilidade pública), com limite nas interpretações absurdas (15 minutos de atraso não é "falta grave"); no objeto, quando há várias soluções ou limites mínimo e máximo (p. 73–74). O mérito aparece também na **revogação** (p. 74).
+- **Controle:** o mérito é da Administração; o Judiciário faz controle de legalidade em sentido amplo (juridicidade, inclusive princípios) e pode **anular**, nunca **revogar** (p. 74). Razoabilidade e proporcionalidade limitam a discricionariedade: a multa máxima para infração leve é ilegal, e anulá-la não é controle de mérito (p. 74).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Poder vinculado e poder discricionário]]: o mesmo quadro visto como poder.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Ato)
+> - FGV, TJ-RR 2024 (Técnico) → elementos que podem ser discricionários: **motivo e objeto** (gab. D) (p. 169).
+> - FGV, Caraguatatuba 2024 (Advogado) → elementos que integram o mérito: motivo e objeto (gab. B) (p. 173).
+> - FGV, PC-RJ 2021 (Agente) → lotação inicial de perita num posto do interior: ato discricionário, por oportunidade e conveniência (gab. C) (p. 189).
+> - FGV, MP-AL 2018 (Técnico) → lei que deixa escolher a melhor solução, valorando motivos e objeto: ato discricionário (gab. A) (p. 204).
+> - FGV, Niterói 2015 (Fiscal de Tributos) → o controle de mérito é da própria Administração e, em regra, escapa ao Judiciário (gab. A) (p. 222).
+> - FGV, Paulínia 2015 (Guarda) → no ato discricionário o agente decide por oportunidade e conveniência, visando ao interesse público (gab. E) (p. 224).
+> - FGV, MP-RJ 2016 (Técnico) → demissão após PAD questionada em juízo: o Judiciário examina só a legalidade, não o mérito (gab. A) (p. 227).
+> - FGV, SMF Niterói 2015 (Fiscal de Posturas) → valorar motivo e objeto por conveniência e oportunidade: ato discricionário (gab. C) (p. 230).
+> - FGV, ALMT 2013 (Procurador) → **incorreta**: o Judiciário "pode revogar" atos inconvenientes dos outros Poderes (gab. E) (p. 242).
+
+
 ## - Controle da administração pública no direito brasileiro.
 - [x] status [dom:: 1] [peso:: 2] [prova:: 6] ✅ 2026-10-25
 
