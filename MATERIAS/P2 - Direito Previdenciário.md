@@ -164,6 +164,9 @@ status: esqueleto
 > § 11. São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea "a" do inciso I e o inciso II do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 > § 14. O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria, assegurado o agrupamento de contribuições. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
+> [!example]- Cobrado em prova: FGV, Câmara dos Deputados 2023 (questão do PDF Const. 22, p. 23–24)
+> - Tempo fictício depois da EC 103/2019: <mark>a conversão de tempo especial em comum vale só para períodos até a publicação da emenda</mark> (13/11/2019) (gab. B). Distratores: vedação retroativa que anula aposentadorias já concedidas; tempo fictício admitido com contribuição adicional do empregador; conversão de até 50% do tempo rural em urbano.
+
 ### SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)
 - [ ] status [dom:: 0] [peso:: 2]
 

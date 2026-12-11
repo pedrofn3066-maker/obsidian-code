@@ -675,6 +675,9 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 >
 > VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota MÁXIMA corresponderá a 1% (um por cento) do valor de mercado do produto."
 
+> [!example]- Cobrado em prova: FGV, Câmara dos Deputados 2023 (questão do PDF Const. 22, p. 24–25)
+> - V-F-V (gab. A): a reforma **simplifica** extinguindo tributos sem tirar a autonomia de Estados e Municípios (V); o foco é **consumo e renda juntos** (F: o foco é o **consumo**); cria um **imposto seletivo federal** sobre bens e serviços com externalidades negativas (V).
+
 ### Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 

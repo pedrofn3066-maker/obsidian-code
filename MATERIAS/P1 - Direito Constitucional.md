@@ -3076,6 +3076,9 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 > - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: os §§ 10, 11, 14 e 15 do art. 37 remetem ao art. 40.
 > - [[P1 - Direito Constitucional#Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)]]: acumulação de proventos e aposentadorias pelo RGPS e pelo RPPS.
 
+> [!example]- Cobrado em prova: FGV, TCE-ES 2023 (questão do PDF Const. 22, p. 22–23)
+> - Atuário de entidade fechada de previdência complementar que toma posse no TCE-ES em 2022, aos 50 anos: <mark>pode se aposentar voluntariamente aos 65</mark>, cumpridos os demais requisitos (gab. A). Distratores: continuar no RGPS por ser atividade técnica (vai para o regime próprio); contar o tempo na entidade fechada como serviço público (é atividade privada); exigir que ele prove os recolhimentos do ex-empregador (a obrigação é do empregador); inconstitucionalidade automática de ajuste local sem a lei complementar federal.
+
 
 ### Organização da Administração Pública (Direta e Indireta)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -6247,6 +6250,183 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]]: as terras tradicionalmente ocupadas pelos índios como bens da União (art. 20, XI) e a competência privativa sobre populações indígenas (art. 22, XIV).
 > - [[P1 - Direito Constitucional#Recursos minerais e monopólios da União (arts. 176 e 177)]]: a lavra em terra indígena, que o art. 176, § 1º, também condiciona à forma da lei.
+
+## - Disposições Constitucionais Gerais (arts. 234 a 250) e ADCT
+- [ ] status [dom:: 0] [peso:: 2]
+
+### Criação de Estado, cartórios, comércio exterior e combustíveis (arts. 234 a 238)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Título IX:** vai do art. 234 ao art. 250 (o art. 233 foi revogado pela EC 28/2000); reúne temas soltos, alguns deles transitórios, como o art. 235 (PDF 22, p. 3).
+- **Criação de Estado (art. 234):** a União <mark>não pode assumir</mark>, direta ou indiretamente, os encargos com **pessoal inativo** nem com a **dívida** interna ou externa da administração do novo Estado (PDF 22, p. 3–4).
+- **Dez primeiros anos do novo Estado (art. 235):** Assembleia com **17** deputados (população abaixo de 600 mil) ou **24** (de 600 mil a 1,5 milhão); **até 10** Secretarias; Tribunal de Contas com **3** membros; Tribunal de Justiça com **7** desembargadores (5 magistrados com mais de 35 anos e 2 entre promotores e advogados com 10 anos de exercício); primeiro juiz, promotor e defensor de cada comarca nomeados pelo Governador **após concurso**; despesa com pessoal de no máximo **50% da receita**. Essas regras não se aplicaram a Tocantins, Roraima e Amapá, criados pelo ADCT (PDF 22, p. 3–4).
+- **Cartórios (art. 236):** serviços notariais e de registro <mark>exercidos em caráter privado, por delegação do Poder Público</mark>; a lei regula a responsabilidade e a **fiscalização pelo Judiciário** (Lei 8.935/1994); lei federal dá normas gerais de emolumentos; ingresso por **concurso de provas e títulos**, sem serventia vaga por **mais de 6 meses** sem concurso de provimento ou de remoção (PDF 22, p. 5–6).
+  - STF (Tema 777, RE 842.846): o **Estado** responde **objetivamente** pelos danos de tabeliães e registradores, com regresso contra o responsável por dolo ou culpa, sob pena de improbidade (PDF 22, p. 5).
+- **Comércio exterior (art. 237):** fiscalização e controle exercidos pelo **Ministério da Fazenda**, por serem essenciais aos interesses fazendários nacionais (PDF 22, p. 6).
+  - ⚠️ O PDF escreve "Ministério da Fazenda (atual Ministério da Economia)"; a observação está desatualizada, porque o Ministério da Fazenda foi recriado em 2023. O texto do art. 237 não mudou.
+- **Combustíveis (art. 238):** a **lei** ordena a venda e revenda de combustíveis de petróleo, álcool carburante e renováveis (PDF 22, p. 6).
+
+> [!quote]- Texto literal: CF/88, arts. 234 a 238 (Planalto, baixado em 05/12/2026)
+> Art. 234. É vedado à União, direta ou indiretamente, assumir, em decorrência da criação de Estado, encargos referentes a despesas com pessoal inativo e com encargos e amortizações da dívida interna ou externa da administração pública, inclusive da indireta.
+>
+> Art. 235. Nos dez primeiros anos da criação de Estado, serão observadas as seguintes normas básicas:
+> I - a Assembléia Legislativa será composta de dezessete Deputados se a população do Estado for inferior a seiscentos mil habitantes, e de vinte e quatro, se igual ou superior a esse número, até um milhão e quinhentos mil;
+> II - o Governo terá no máximo dez Secretarias;
+> III - o Tribunal de Contas terá três membros, nomeados, pelo Governador eleito, dentre brasileiros de comprovada idoneidade e notório saber;
+> IV - o Tribunal de Justiça terá sete Desembargadores;
+> V - os primeiros Desembargadores serão nomeados pelo Governador eleito, escolhidos da seguinte forma:
+> a) cinco dentre os magistrados com mais de trinta e cinco anos de idade, em exercício na área do novo Estado ou do Estado originário;
+> b) dois dentre promotores, nas mesmas condições, e advogados de comprovada idoneidade e saber jurídico, com dez anos, no mínimo, de exercício profissional, obedecido o procedimento fixado na Constituição;
+> VI - no caso de Estado proveniente de Território Federal, os cinco primeiros Desembargadores poderão ser escolhidos dentre juízes de direito de qualquer parte do País;
+> VII - em cada Comarca, o primeiro Juiz de Direito, o primeiro Promotor de Justiça e o primeiro Defensor Público serão nomeados pelo Governador eleito após concurso público de provas e títulos;
+> VIII - até a promulgação da Constituição Estadual, responderão pela Procuradoria-Geral, pela Advocacia-Geral e pela Defensoria-Geral do Estado advogados de notório saber, com trinta e cinco anos de idade, no mínimo, nomeados pelo Governador eleito e demissíveis "ad nutum";
+> IX - se o novo Estado for resultado de transformação de Território Federal, a transferência de encargos financeiros da União para pagamento dos servidores optantes que pertenciam à Administração Federal ocorrerá da seguinte forma:
+> a) no sexto ano de instalação, o Estado assumirá vinte por cento dos encargos financeiros para fazer face ao pagamento dos servidores públicos, ficando ainda o restante sob a responsabilidade da União;
+> b) no sétimo ano, os encargos do Estado serão acrescidos de trinta por cento e, no oitavo, dos restantes cinqüenta por cento;
+> X - as nomeações que se seguirem às primeiras, para os cargos mencionados neste artigo, serão disciplinadas na Constituição Estadual;
+> XI - as despesas orçamentárias com pessoal não poderão ultrapassar cinqüenta por cento da receita do Estado.
+>
+> Art. 236. Os serviços notariais e de registro são exercidos em caráter privado, por delegação do Poder Público.
+> § 1º Lei regulará as atividades, disciplinará a responsabilidade civil e criminal dos notários, dos oficiais de registro e de seus prepostos, e definirá a fiscalização de seus atos pelo Poder Judiciário.
+> § 2º Lei federal estabelecerá normas gerais para fixação de emolumentos relativos aos atos praticados pelos serviços notariais e de registro.
+> § 3º O ingresso na atividade notarial e de registro depende de concurso público de provas e títulos, não se permitindo que qualquer serventia fique vaga, sem abertura de concurso de provimento ou de remoção, por mais de seis meses.
+>
+> Art. 237. A fiscalização e o controle sobre o comércio exterior, essenciais à defesa dos interesses fazendários nacionais, serão exercidos pelo Ministério da Fazenda.
+>
+> Art. 238. A lei ordenará a venda e revenda de combustíveis de petróleo, álcool carburante e outros combustíveis derivados de matérias-primas renováveis, respeitados os princípios desta Constituição.
+
+> [!tip]- Lupa: os números do novo Estado
+> **A ideia:** o art. 235 é uma "constituição provisória" do Estado recém-criado, e a banca troca os números.
+> **Passo a passo:** deputados **17 / 24** (corte em 600 mil habitantes, até 1,5 milhão) → secretarias **≤ 10** → TCE **3** → TJ **7** (5 juízes + 2 promotores ou advogados) → pessoal **≤ 50%** da receita. Se o Estado vier de Território Federal, a União passa o custo dos servidores aos poucos: **20%** no 6º ano, mais **30%** no 7º e os **50%** restantes no 8º.
+> **Erro clássico:** "a União assume a dívida do novo Estado" (vedado, art. 234) ou "TCE com 7 membros" (são 3; os 7 do art. 75 valem para o Estado já instalado) (PDF 22, p. 3–4).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Responsabilidade Civil do Estado (art. 37, § 6º)]]: o Tema 777 (responsabilidade do Estado pelos atos dos cartórios) já está lá.
+> - [[P2 - Legislação Aduaneira#Administração aduaneira (CF, art. 237; RA, arts. 15, 16 e 25)]]: o art. 237 como base constitucional da administração aduaneira.
+
+### PIS/PASEP, Sistema S e consórcios públicos (arts. 239 a 241)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **PIS/PASEP (art. 239):** a arrecadação das contribuições ao **PIS** (LC 7/1970, empresas privadas) e ao **PASEP** (LC 8/1970, entes públicos) financia o **seguro-desemprego**, outras ações da previdência e o **abono** do § 3º (PDF 22, p. 6–7).
+  - no mínimo <mark>28%</mark> vão a programas de desenvolvimento econômico pelo **BNDES**, com remuneração que preserve o valor, avaliados todo ano (§§ 1º e 5º);
+  - os patrimônios acumulados são preservados, mas a arrecadação não é mais depositada nas contas individuais; caiu o saque por casamento (§ 2º);
+  - **abono**: <mark>1 salário mínimo por ano</mark> a quem recebe até 2 salários mínimos do ano-base de 2025, valor corrigido pelo INPC a partir de 2026, e nunca menos que 1,5 salário mínimo do período (§§ 3º e 3º-A, EC 135/2024);
+  - **contribuição adicional** ao seguro-desemprego da empresa com rotatividade acima da média do setor (§ 4º) (PDF 22, p. 7–8).
+- ⚠️ **PASEP obrigatório:** com a constitucionalização, o ente público **não pode deixar de contribuir** por lei própria; ser mais gravoso que o PIS não gera vício, porque são regimes distintos para entes públicos e privados (FGV, CAM DEP 2023, PDF 22, p. 21–22).
+- **Sistema S (art. 240):** ficam <mark>fora do art. 195</mark> as contribuições compulsórias dos empregadores sobre a folha destinadas às entidades privadas de serviço social e de formação profissional ligadas ao sistema sindical (PDF 22, p. 7–8).
+- **Consórcios públicos e convênios de cooperação (art. 241):** cada ente os disciplina **por lei**, autorizando a **gestão associada de serviços públicos** e a transferência de encargos, serviços, pessoal e bens; normas gerais na Lei 11.107/2005 (PDF 22, p. 8).
+
+> [!quote]- Texto literal: CF/88, arts. 239 a 241 (Planalto, baixado em 05/12/2026)
+> Art. 239. A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e para o Programa de Formação do Patrimônio do Servidor Público, criado pela Lei Complementar nº 8, de 3 de dezembro de 1970, passa, a partir da promulgação desta Constituição, a financiar, nos termos que a lei dispuser, o programa do seguro-desemprego, outras ações da previdência social e o abono de que trata o § 3º deste artigo.
+> § 1º Dos recursos mencionados no caput, no mínimo 28% (vinte e oito por cento) serão destinados para o financiamento de programas de desenvolvimento econômico, por meio do Banco Nacional de Desenvolvimento Econômico e Social, com critérios de remuneração que preservem o seu valor.
+> § 2º Os patrimônios acumulados do Programa de Integração Social e do Programa de Formação do Patrimônio do Servidor Público são preservados, mantendo-se os critérios de saque nas situações previstas nas leis específicas, com exceção da retirada por motivo de casamento, ficando vedada a distribuição da arrecadação de que trata o "caput" deste artigo, para depósito nas contas individuais dos participantes.
+> § 3º Aos empregados que percebam de empregadores que contribuem para o Programa de Integração Social ou para o Programa de Formação do Patrimônio do Servidor Público remuneração mensal de até 2 (duas) vezes o salário mínimo do ano-base para pagamento em 2025, corrigida, a partir de 2026, pela variação anual do Índice Nacional de Preços ao Consumidor (INPC), calculado e divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, acumulada no segundo exercício anterior ao de pagamento do benefício, é assegurado o pagamento de 1 (um) salário mínimo anual, computado nesse valor o rendimento das contas individuais, no caso daqueles que já participavam dos referidos Programas, até a data de promulgação desta Constituição.
+> § 3º-A. O limite para elegibilidade do benefício de que trata o § 3º deste artigo não será inferior ao valor equivalente ao salário mínimo do período trabalhado multiplicado pelo índice de 1,5 (um inteiro e cinco décimos).
+> § 4º O financiamento do seguro-desemprego receberá uma contribuição adicional da empresa cujo índice de rotatividade da força de trabalho superar o índice médio da rotatividade do setor, na forma estabelecida por lei.
+> § 5º Os programas de desenvolvimento econômico financiados na forma do § 1º e seus resultados serão anualmente avaliados e divulgados em meio de comunicação social eletrônico e apresentados em reunião da comissão mista permanente de que trata o § 1º do art. 166.
+>
+> Art. 240. Ficam ressalvadas do disposto no art. 195 as atuais contribuições compulsórias dos empregadores sobre a folha de salários, destinadas às entidades privadas de serviço social e de formação profissional vinculadas ao sistema sindical.
+>
+> Art. 241. A União, os Estados, o Distrito Federal e os Municípios disciplinarão por meio de lei os consórcios públicos e os convênios de cooperação entre os entes federados, autorizando a gestão associada de serviços públicos, bem como a transferência total ou parcial de encargos, serviços, pessoal e bens essenciais à continuidade dos serviços transferidos.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF 22)
+> - FGV, Câmara dos Deputados 2023 → lei estadual que dispensa sociedades de economia mista de contribuir ao PASEP: <mark>a constitucionalização do PASEP impede o Estado de se eximir</mark>, e ser mais gravoso que o PIS não é vício (gab. B) (p. 21–22).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]]: o Sistema S como contribuição social geral (art. 240).
+> - [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]]: o consórcio como associação pública (autarquia interfederativa) ou pessoa de direito privado.
+> - [[P2 - Direito Previdenciário#Financiamento constitucional da Seguridade Social: proibições, contribuições residuais, imunidade EBAS, diferenciações, tempo mínimo e CBS (CF, art. 195)]]: o art. 195, do qual o art. 240 ressalva o Sistema S.
+
+### Expropriação confiscatória e demais disposições gerais (arts. 242 a 250)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Expropriação confiscatória (art. 243):** imóveis **rurais e urbanos** com <mark>cultivo ilegal de plantas psicotrópicas ou exploração de trabalho escravo</mark> são expropriados **sem qualquer indenização** e destinados à **reforma agrária e à habitação popular**, sem prejuízo de outras sanções; todo bem de valor econômico apreendido no tráfico ou no trabalho escravo é **confiscado** e vai a fundo especial (parágrafo único). Só a **União** promove (PDF 22, p. 8–9).
+- **Ensino (art. 242):** a gratuidade do art. 206, IV, <mark>não se aplica</mark> às instituições oficiais **criadas por lei estadual ou municipal**, existentes em 5/10/1988, que **não sejam total ou preponderantemente mantidas com recursos públicos**; o ensino de História do Brasil considera as diferentes culturas e etnias; o **Colégio Pedro II** fica na órbita federal (norma só formalmente constitucional) (PDF 22, p. 9–10).
+- **Acessibilidade (art. 244):** lei sobre a adaptação dos logradouros, edifícios públicos e transporte coletivo **existentes** (PDF 22, p. 10).
+- **Vítimas de crime doloso (art. 245):** a lei dirá quando o Poder Público assiste herdeiros e dependentes **carentes**, sem afastar a responsabilidade civil do autor (PDF 22, p. 10).
+- **Medida provisória (art. 246):** <mark>vedada para regulamentar artigo alterado por emenda promulgada de 1º/1/1995 até a EC 32/2001</mark>, inclusive (PDF 22, p. 10–11).
+- **Servidor em atividade exclusiva de Estado (art. 247):** a lei fixa critérios e garantias especiais para a perda do cargo do estável; por **insuficiência de desempenho**, só com processo administrativo, contraditório e ampla defesa (PDF 22, p. 11).
+- **Previdência (arts. 248 a 250):** benefícios pagos pelo INSS, mesmo à conta do Tesouro, e os não sujeitos ao teto do RGPS respeitam o **teto do art. 37, XI**; os entes **podem** criar fundos para pagar aposentadorias e pensões dos seus servidores (art. 249), e a União, para o RGPS (art. 250) (PDF 22, p. 11–12).
+
+> [!quote]- Texto literal: CF/88, arts. 242 a 250 (Planalto, baixado em 05/12/2026)
+> Art. 242. O princípio do art. 206, IV, não se aplica às instituições educacionais oficiais criadas por lei estadual ou municipal e existentes na data da promulgação desta Constituição, que não sejam total ou preponderantemente mantidas com recursos públicos.
+> § 1º O ensino da História do Brasil levará em conta as contribuições das diferentes culturas e etnias para a formação do povo brasileiro.
+> § 2º O Colégio Pedro II, localizado na cidade do Rio de Janeiro, será mantido na órbita federal.
+>
+> Art. 243. As propriedades rurais e urbanas de qualquer região do País onde forem localizadas culturas ilegais de plantas psicotrópicas ou a exploração de trabalho escravo na forma da lei serão expropriadas e destinadas à reforma agrária e a programas de habitação popular, sem qualquer indenização ao proprietário e sem prejuízo de outras sanções previstas em lei, observado, no que couber, o disposto no art. 5º.
+> Parágrafo único. Todo e qualquer bem de valor econômico apreendido em decorrência do tráfico ilícito de entorpecentes e drogas afins e da exploração de trabalho escravo será confiscado e reverterá a fundo especial com destinação específica, na forma da lei.
+>
+> Art. 244. A lei disporá sobre a adaptação dos logradouros, dos edifícios de uso público e dos veículos de transporte coletivo atualmente existentes a fim de garantir acesso adequado às pessoas portadoras de deficiência, conforme o disposto no art. 227, § 2º.
+>
+> Art. 245. A lei disporá sobre as hipóteses e condições em que o Poder Público dará assistência aos herdeiros e dependentes carentes de pessoas vitimadas por crime doloso, sem prejuízo da responsabilidade civil do autor do ilícito.
+>
+> Art. 246. É vedada a adoção de medida provisória na regulamentação de artigo da Constituição cuja redação tenha sido alterada por meio de emenda promulgada entre 1º de janeiro de 1995 até a promulgação desta emenda, inclusive.
+>
+> Art. 247. As leis previstas no inciso III do § 1º do art. 41 e no § 7º do art. 169 estabelecerão critérios e garantias especiais para a perda do cargo pelo servidor público estável que, em decorrência das atribuições de seu cargo efetivo, desenvolva atividades exclusivas de Estado.
+> Parágrafo único. Na hipótese de insuficiência de desempenho, a perda do cargo somente ocorrerá mediante processo administrativo em que lhe sejam assegurados o contraditório e a ampla defesa.
+>
+> Art. 248. Os benefícios pagos, a qualquer título, pelo órgão responsável pelo regime geral de previdência social, ainda que à conta do Tesouro Nacional, e os não sujeitos ao limite máximo de valor fixado para os benefícios concedidos por esse regime observarão os limites fixados no art. 37, XI.
+>
+> Art. 249. Com o objetivo de assegurar recursos para o pagamento de proventos de aposentadoria e pensões concedidas aos respectivos servidores e seus dependentes, em adição aos recursos dos respectivos tesouros, a União, os Estados, o Distrito Federal e os Municípios poderão constituir fundos integrados pelos recursos provenientes de contribuições e por bens, direitos e ativos de qualquer natureza, mediante lei que disporá sobre a natureza e administração desses fundos.
+>
+> Art. 250. Com o objetivo de assegurar recursos para o pagamento dos benefícios concedidos pelo regime geral de previdência social, em adição aos recursos de sua arrecadação, a União poderá constituir fundo integrado por bens, direitos e ativos de qualquer natureza, mediante lei que disporá sobre a natureza e administração desse fundo.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Política urbana (arts. 182 e 183)]]: o art. 243 já está lá, no quadro das quatro desapropriações (comum, sanção urbana, sanção agrária e confiscatória), com a tese do STF sobre a culpa do proprietário.
+> - [[P1 - Direito Constitucional#Educação: direito, princípios do ensino e autonomia universitária (arts. 205 a 207)]]: a gratuidade do art. 206, IV, que o art. 242 excepciona.
+> - [[P1 - Direito Constitucional#Art. 40 da CF/1988 (regime próprio de previdência social, RPPS)]]: o fundo previdenciário do art. 249 já é citado lá.
+
+### ADCT: natureza, classificação e dispositivos que ainda valem
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Partes da Constituição:** preâmbulo, parte dogmática (arts. 1º a 250, o corpo permanente) e disposições transitórias, que fazem a ponte entre a ordem antiga e a nova. Na CF/88, o **ADCT** tem **numeração própria** (art. 1º ao art. 120, na contagem do PDF); para José Afonso da Silva, é **elemento formal de aplicabilidade** (PDF 22, p. 13–14).
+- **Natureza:** as normas do ADCT <mark>são constitucionais</mark>: só mudam por **emenda**, que respeita as cláusulas pétreas (o art. 68, sobre os quilombolas, é direito fundamental e não pode ser abolido), e servem de **parâmetro de controle** de constitucionalidade (PDF 22, p. 17–18).
+- **Classificação (Raul Machado Horta, por Pedro Lenza):**
+  - **exauridas**: arts. 4º e 15 (mandato do Presidente de 1988; Fernando de Noronha incorporado a Pernambuco);
+  - **dependentes de lei ou de execução**: art. 10, § 1º (licença-paternidade de 5 dias até a lei) e art. 14 (Roraima e Amapá);
+  - **de duração temporária expressa**: art. 40 (Zona Franca de Manaus, prorrogada pelos arts. 92 e 92-A) e art. 42 (irrigação);
+  - **de recepção**: art. 34, § 5º (sistema tributário) e art. 66 (concessões de telecomunicações);
+  - **de benefícios e direitos**: arts. 53 e 54 (ex-combatentes e seringueiros);
+  - **com prazo ultrapassado**: art. 29, § 1º (AGU) e art. 48 (Código de Defesa do Consumidor, em 120 dias) (PDF 22, p. 14). ⚠️ O PDF diz "art. 49"; no texto do Planalto, o prazo do Código de Defesa do Consumidor está no **art. 48** do ADCT (o art. 49 trata da enfiteuse).
+- **Estabilidade do art. 19:** servidor civil da administração **direta, autárquica e fundacional pública** em exercício em 5/10/1988 há <mark>pelo menos 5 anos continuados</mark>, **sem concurso**, é **estável** (não efetivo); o tempo conta como título no concurso de efetivação; não vale para cargos de confiança ou em comissão, nem para professores de nível superior. STF: <mark>não se estende aos empregados de fundação pública de direito privado</mark> (PDF 22, p. 14–15).
+- **Art. 35, § 2º (ainda aplicado):** enquanto não vem a lei complementar do art. 165, § 9º, valem os prazos de envio e de devolução para sanção do **PPA, da LDO e da LOA** da União (ver a lupa) (PDF 22, p. 15–16).
+- **Normas permanentes postas no ADCT por emenda:** art. 96 (convalidou municípios criados até 31/12/2006 contra o art. 18, § 4º); precatórios (arts. 97 e 107-A); o **Novo Regime Fiscal** ("teto de gastos", EC 95/2016, alterado pelas EC 108/2020 e 109/2021); arts. 118 a 120 (em 2022, regras da renda básica do art. 6º, parágrafo único, e da assistência do art. 203, VI; sem responsabilização pelo mínimo da educação não aplicado em 2020 e 2021, por causa da Covid; emergência dos combustíveis em 2022, EC 123/2022), de efeitos já esgotados (PDF 22, p. 16–17).
+  - ⚠️ Os arts. 107 e 108 do ADCT (limites do teto de gastos) estão **revogados**, segundo o próprio PDF (p. 19–20); a regra fiscal atual está em [[P1 - Direito Financeiro]] (LC 200/2023).
+
+> [!quote]- Texto literal: ADCT, arts. 19 e 35, § 2º (Planalto, baixado em 05/12/2026)
+> Art. 19 (ADCT). Os servidores públicos civis da União, dos Estados, do Distrito Federal e dos Municípios, da administração direta, autárquica e das fundações públicas, em exercício na data da promulgação da Constituição, há pelo menos cinco anos continuados, e que não tenham sido admitidos na forma regulada no art. 37, da Constituição, são considerados estáveis no serviço público.
+> § 1º O tempo de serviço dos servidores referidos neste artigo será contado como título quando se submeterem a concurso para fins de efetivação, na forma da lei.
+> § 2º O disposto neste artigo não se aplica aos ocupantes de cargos, funções e empregos de confiança ou em comissão, nem aos que a lei declare de livre exoneração, cujo tempo de serviço não será computado para os fins do "caput" deste artigo, exceto se se tratar de servidor.
+> § 3º O disposto neste artigo não se aplica aos professores de nível superior, nos termos da lei.
+>
+> Art. 35 (ADCT). (...)
+> § 2º Até a entrada em vigor da lei complementar a que se refere o art. 165, § 9º, I e II, serão obedecidas as seguintes normas:
+> I - o projeto do plano plurianual, para vigência até o final do primeiro exercício financeiro do mandato presidencial subseqüente, será encaminhado até quatro meses antes do encerramento do primeiro exercício financeiro e devolvido para sanção até o encerramento da sessão legislativa;
+> II - o projeto de lei de diretrizes orçamentárias será encaminhado até oito meses e meio antes do encerramento do exercício financeiro e devolvido para sanção até o encerramento do primeiro período da sessão legislativa;
+> III - o projeto de lei orçamentária da União será encaminhado até quatro meses antes do encerramento do exercício financeiro e devolvido para sanção até o encerramento da sessão legislativa.
+
+> [!tip]- Lupa: os prazos do art. 35, § 2º, do ADCT
+> **A ideia:** o exercício financeiro coincide com o ano civil; contando para trás a partir de 31/12, saem as datas de envio.
+> **Passo a passo:**
+>
+> | Projeto | Envio pelo Executivo | Devolução para sanção |
+> | --- | --- | --- |
+> | PPA | até **4 meses** antes do fim do **1º exercício do mandato** (31/8) | até o fim da sessão legislativa (22/12) |
+> | LDO | até **8 meses e meio** antes do fim do exercício (15/4) | até o fim do **1º período** da sessão legislativa (17/7) |
+> | LOA | até **4 meses** antes do fim do exercício (31/8) | até o fim da sessão legislativa (22/12) |
+>
+> **Erro clássico:** trocar "8 meses e meio" por "8 meses", dar à LDO a devolução até o fim da sessão legislativa, ou dizer que o PPA vai todo ano. As datas entre parênteses são `exemplo ilustrativo (sem lastro)`: saem da conta com o ano civil e com as datas da sessão legislativa do art. 57; o PDF só traz a regra (PDF 22, p. 15–16).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF 22)
+> - FGV, Câmara dos Deputados 2024 → quilombolas com medo de que as terras sejam afetadas a interesse público: <mark>a propriedade é coletiva, com direito subjetivo aos títulos</mark> (ADCT, art. 68); não é usucapião, não depende do Congresso e não é norma programática (gab. A) (p. 18–19).
+> - FGV, TRF1 2023 → grupo que prova o vínculo com antigo quilombo: <mark>direito subjetivo à propriedade definitiva, com o título</mark>; não é bem da União, uso precário nem concessão (gab. C) (p. 20–21).
+> - FGV, ALESC 2024 → a **incorreta** sobre a EC 95/2016 é dizer que, descumprido o teto, ficava vedado concurso **até para repor vacâncias**: a reposição era exceção (gab. E) (p. 19–20).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Índios e terras indígenas (arts. 231 e 232)]]: o art. 68 do ADCT (propriedade quilombola) contra a posse indígena sobre bem da União.
+> - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: a estabilidade do art. 41, que exige concurso, ao lado da estabilidade excepcional do art. 19 do ADCT.
+> - [[P1 - Direito Financeiro#- Lei orçamentárias (LDO, PPA e LOA)]]: o PPA, a LDO e a LOA cujos prazos o art. 35, § 2º, fixa.
+> - [[P1 - Direito Constitucional#- Constituição - Conceito, Estrutura e Classificação;]]: os elementos da Constituição (José Afonso da Silva) e a estrutura preâmbulo, parte dogmática e ADCT.
 
 
 # Jurisprudência 
