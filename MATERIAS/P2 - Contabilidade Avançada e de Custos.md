@@ -8242,6 +8242,22 @@ A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o 
 > **Como cobrou:** literalidade — Subvenção em ativo não monetário; a certa é "(D) redutor da conta do ativo relacionado ou da receita diferida no passivo."
 > **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q16]]
 
+**Complementos do CPC 07 (R1), como transcritos no PDF Aud. 19 (Estratégia RFB, Auditoria), p. 21–28 e 44–45:**
+- **Assistência governamental:** ação do governo que dá benefício econômico **específico** a uma entidade ou grupo que atenda a critérios. **Não** inclui benefícios indiretos de ações sobre as condições comerciais gerais (infraestrutura, restrição a concorrentes, irrigação ou rede de águas para a comunidade). **Não é subvenção** a assistência que não pode ter valor razoavelmente atribuído (assistência técnica gratuita, concessão de garantias) nem a que não se distingue das operações normais (política de compras do governo); se for material, divulga-se a natureza, extensão e duração (p. 22, 27–28).
+- **Subsídio em empréstimo:** reconhecido como subvenção quando há segurança de cumprir os compromissos, o que em geral só se demonstra quando eles dependem de **providências internas** da entidade; se dependem de fatores externos (volume de vendas, nível de emprego), só quando cumpridos (p. 22, 24).
+- **Sem despesa futura:** subvenção para compensar gastos ou perdas **já incorridos** ou dar suporte financeiro imediato é receita **no período em que se torna recebível**, com divulgação (p. 25–26).
+- **Devolução:** contabilizada como **revisão de estimativa** (CPC 23); o reembolso abate primeiro o crédito diferido não amortizado e o excesso vai a despesa; em subvenção de ativo, aumenta o ativo ou reduz a receita diferida, e a depreciação adicional acumulada vai a despesa de imediato; pode exigir teste de recuperabilidade (CPC 01) (p. 27).
+- **Isenção ou redução de IR em área incentivada (38D e 38E):** atende ao conceito de subvenção; registra-se o imposto total como se devido fosse, em contrapartida à receita de subvenção, um deduzido do outro (p. 28, 45).
+- **Retenção:** quando a subvenção não pode ser distribuída, após transitar pelo resultado vai à **reserva de incentivos fiscais**, a partir de lucros ou prejuízos acumulados (p. 25).
+
+> [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 19)
+> - VUNESP, Campinas 2019 → na auditoria das subvenções para investimento, a contrapartida do aumento do ativo é **receita, diferida ou não** (gab. B) (p. 44–45).
+> - FCC, SEFAZ-SC 2018 → a reserva de incentivos fiscais é auditada no **Patrimônio Líquido** (gab. E) (p. 28–30).
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED]]: o art. 195-A da Lei 6.404 e a reserva.
+
+
 
 ## - Estoques (CPC 16)
 - [ ] status [dom:: 4] [peso:: 3] [prova:: 4]

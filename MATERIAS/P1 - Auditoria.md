@@ -1999,6 +1999,72 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > - [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e|Contabilidade Avançada › Tributos sobre Lucro]] — a mesma presunção pelo art. 293 do RIR.
 > - [[ERRO AUDITORIA]] — quadro de 27/09 (FCC SEFAZ SP) sobre efeitos de fraudes e erros em disponibilidades, o mesmo mecanismo de partidas dobradas.
 
+### Auditoria dos estoques: contagem física (NBC TA 501)
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte:* PDF Aud. 19 (Estratégia RFB), que resume e transcreve trechos da NBC TA 501. O texto oficial do CFC não está no cofre; os literais vêm como transcritos no PDF.
+
+- **Alcance:** considerações específicas para obter evidência apropriada e suficiente (em conformidade com as NBC TA 330 e 500) sobre **estoques**, **litígios e reclamações** e **informações por segmento**. Objetivos: evidência sobre (a) **existência e condições** do estoque; (b) **totalidade** dos litígios e reclamações; (c) apresentação e divulgação das informações por segmento (PDF Aud. 19, p. 4).
+- **O que o auditor quer saber do estoque** (Crepaldi, citado no PDF): se há bom controle, se o cliente é o **proprietário**, a quantidade, se o preço atribuído é adequado, se há **ônus**, se é vendável (danificado, obsoleto) e se está bem apresentado (p. 4).
+- **Estoque relevante (item 4):** acompanhar a contagem física, <mark>a não ser que seja impraticável</mark> (avaliar instruções e procedimentos da administração, observar a contagem, **inspecionar** o estoque, executar **testes de contagem**), e testar os **registros finais** contra o resultado real da contagem. Os procedimentos podem ser teste de controle ou substantivo, conforme a avaliação de riscos (p. 6, 13).
+- **Contagem em outra data:** além do item 4, obter evidência de que as **variações** entre a data da contagem e a das demonstrações estão bem registradas; a eficácia dos controles das variações decide se a outra data serve. Controle **permanente** não dispensa a contagem: diferenças entre o registro e o físico indicam controle das variações falho (p. 6, 14).
+- **Ausência por imprevisto (item 6):** efetuar ou observar algumas contagens em **data alternativa** e testar as transações entre as duas datas; <mark>não é caso de ressalva</mark> (p. 6, 8).
+- **Contagem impraticável (A12 e A13):** natureza ou localização do estoque (ex.: ameaça à segurança do auditor). <mark>**Inconveniência geral** não basta</mark>, nem dificuldade, tempo ou custo (NBC TA 200, A48). Primeiro, **procedimentos alternativos** (ex.: documentação da **venda subsequente** de itens comprados antes da contagem); se não derem evidência, **opinião modificada** por limitação de alcance (NBC TA 705) (p. 7, 14–15).
+- **Estoque com terceiros (item 8):** se **relevante**, confirmação do terceiro (quantidades e condições) e/ou inspeção ou outro procedimento; se há dúvida sobre o terceiro: acompanhar a contagem dele (ou pedir a outro auditor), relatório do auditor do custodiante sobre o controle interno, recibos de almoxarifado, confirmação com quem recebeu o estoque em **penhor** (p. 7, 15).
+- **Inspeção (A6):** prova a **existência**, <mark>**não necessariamente a propriedade**</mark>, e revela estoques obsoletos, danificados ou parados. **Testes de contagem (A7):** rastrear dos registros para o físico e do físico para os registros dá evidência de **integridade e precisão**; obter cópias completas dos registros de contagem da administração (a contagem do auditor não a substitui) (p. 13–14).
+- **Planejamento:** riscos, controle interno, instruções de contagem, época, controle permanente, **locais** (outro auditor, NBC TA 600), necessidade de **especialista** (NBC TA 620); a observação do movimento antes, durante e depois da contagem dá informação de **corte** (p. 13).
+- **Informações por segmento:** a responsabilidade é pelas demonstrações **como um todo**; não se exigem os procedimentos que seriam necessários para opinar sobre o segmento isoladamente (p. 17).
+
+> [!quote]- Texto literal: NBC TA 501, itens 4, 6 e 8, A6, A7, A12 e A13 (como transcritos no PDF Aud. 19, p. 14, 30–31, 33, 35, 41 e 43)
+> 4. Se o estoque for relevante para as demonstrações contábeis, o auditor deve obter evidência de auditoria apropriada e suficiente com relação a existência e as condições do estoque mediante:
+> (a) acompanhamento da contagem física dos estoques, a não ser que seja impraticável, para:
+> (i) avaliar as instruções e os procedimentos da administração para registrar e controlar os resultados da contagem física dos estoques da entidade;
+> (ii) observar a realização dos procedimentos de contagem pela administração;
+> (iii) inspecionar o estoque; e
+> (iv) executar testes de contagem; e
+> (b) execução de procedimentos de auditoria nos registros finais de estoque da entidade para determinar se refletem com precisão os resultados reais da contagem de estoque.
+>
+> 6. Se o auditor não puder estar presente na contagem física dos estoques, devido a imprevistos, ele deve efetuar ou observar algumas contagens físicas, em uma data alternativa, e executar procedimentos de auditoria sobre transações ocorridas entre as duas datas.
+>
+> 8. Se o estoque custodiado e controlado por terceiros for relevante para as demonstrações contábeis, o auditor deve obter evidência de auditoria apropriada e suficiente com relação à existência e as condições do estoque executando uma ou as duas possibilidades a seguir:
+> a. solicitar confirmação do terceiro quanto às quantidades e condições do estoque mantido por esse terceiro em nome da entidade;
+> b. executar inspeção ou outro procedimento de auditoria apropriado nas circunstâncias.
+>
+> A6. A inspeção do estoque, ao acompanhar sua contagem física, ajuda o auditor a averiguar a existência do estoque (embora não necessariamente a sua propriedade), e a identificar, por exemplo, estoques obsoletos, danificados ou sem movimentação.
+>
+> [A7, como transcrito na p. 14] Executar testes de contagem, por exemplo, mediante o rastreamento de itens selecionados dos registros de contagem da administração para o estoque físico e o rastreamento de itens selecionados do estoque físico para os registros de contagem da administração, fornece evidência de auditoria quanto à integridade e a precisão desses registros.
+>
+> A12. Em alguns casos, o acompanhamento da contagem física dos estoques pode ser impraticável. Isso pode acontecer devido a fatores como a natureza e a localização do estoque, por exemplo, quando o estoque fica em um local que pode apresentar alguma ameaça à segurança do auditor. O assunto de inconveniência geral para o auditor, contudo, não é suficiente para fundamentar a decisão do auditor de que o acompanhamento é impraticável. [...]
+>
+> A13. Em alguns casos, onde o acompanhamento é impraticável, procedimentos alternativos de auditoria, por exemplo, inspeção da documentação da venda subsequente de itens específicos do estoque adquiridos ou comprados antes da contagem física dos estoques pode fornecer evidência de auditoria apropriada e suficiente quanto à existência e condição do estoque.
+
+> [!tip]- Lupa: as 5 situações do estoque
+> **A ideia:** o auditor sempre busca **existência e condições**; o que muda é o caminho até a evidência.
+> **Passo a passo:** relevante → acompanha a contagem e testa os registros finais → contagem em outra data → testa as **variações** entre as datas → faltou por **imprevisto** → conta em data alternativa e testa o intervalo → **impraticável** → procedimento alternativo; não deu → opinião modificada → com **terceiros** e relevante → confirma e/ou inspeciona.
+> **Erro clássico:** ressalva por ausência na contagem (é data alternativa); abstenção ou modificação **antes** de tentar o procedimento alternativo; "inconveniência" como impraticável; inspeção provando **propriedade**; exigir evidência de estoque com terceiros **irrelevante**; contagem em outra data "vedada".
+
+> [!example]- Cobrado em prova (questões do PDF Aud. 19)
+> **FGV:**
+> - FGV, SEFAZ-ES 2021 (AFRE) → contagem impraticável pela localização, efeitos possíveis relevantes mas não generalizados: **usar procedimentos alternativos**, como a documentação da venda subsequente (gab. D); erradas: abstenção, usar os dados da empresa, omitir, renunciar (p. 30–31).
+>
+> **Outras bancas:**
+> - CESPE, SEFAZ-RS 2017 (Auditor do Estado) → falsificação de NF de saída com subtração de estoques: **contagem física ou checagem do inventário** (gab. C) (p. 32–33).
+> - VUNESP, Itapevi 2018 → a inspeção na contagem ajuda a averiguar a existência e a identificar obsoletos e danificados (gab. C); erradas: controle permanente dispensa a contagem, ressalva por ausência, contagem do auditor dispensa os documentos da administração, estoque com terceiros irrelevante (p. 7–8, 33–35).
+> - FUNDEP, CODEMIG 2017 (INCORRETA) → "limitação prática é suficiente para considerar impraticável" (gab. D) (p. 35–36).
+> - FEPESE, Criciúma 2017 → testar os registros finais contra a contagem real (gab. C); as demais são gestão de estoques, não auditoria (p. 36–37).
+> - INAZ, DPE-PR 2017 → ausência por imprevisto: contagens em data alternativa e testes entre as datas (gab. D) (p. 41).
+> - FAURGS, UFRGS 2013 (INCORRETA) → "é vedada a contagem em outra data" (gab. C) (p. 41–43).
+> - FCC, TCE-AM (adaptada) → "o procedimento mais comum para a existência física de ativos fixos é a circularização" (errado: é a **inspeção**) (p. 20–21, 43–44).
+> - CFC 2016 → recálculo pelo menor entre custo e VRL: reduzir em R$ 300 a mercadoria II (custo 1.800 × VRL 1.500) (gab. C) (p. 38–40).
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]]: o que se audita no estoque (custo × VRL, componentes do custo, critérios de valoração), que o PDF resume nas p. 9–12.
+> - [[P1 - Auditoria#- Evidência em Auditoria;]]: inspeção, observação e confirmação externa (NBC TA 505).
+> - [[P1 - Auditoria#Substantivos, suficiência da evidência e documentação (NBC TA 330 R1)]]: procedimentos em data intermediária, que a contagem em outra data reaproveita.
+> - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: a opinião modificada por limitação de alcance quando nem o procedimento alternativo dá evidência.
+> - [[P1 - Auditoria#Especialista do auditor e especialista da administração (NBC TA 620)]]: especialista na contagem.
+
+
 ### Auditoria do imobilizado
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q59 (gab. D · oficial)
@@ -2985,6 +3051,27 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > - [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]]: a versão completa do CPC 25, com a tabela provável/possível/remota e as provas já absorvidas.
 > - [[P2 - CASP#- Provisões, passivos e ativos contingentes]]: a mesma estrutura na ótica pública, com contas de controle do PCASP.
 > - O procedimento da NBC TA 501, item 10 (circularização aos consultores jurídicos), logo acima, trata dos litígios e reclamações dos quais costumam sair essas obrigações.
+
+### Litígios e reclamações: carta aos advogados (NBC TA 501)
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte:* PDF Aud. 19, p. 15–17 e 31–32, 37–38 (NBC TA 501, como resumida e transcrita no PDF).
+
+- **Procedimentos para identificar litígios e reclamações** que gerem risco de distorção relevante: (a) **indagação** à administração e a outros na entidade, inclusive o jurídico interno; (b) revisão das **atas** da governança e da **correspondência** com os advogados externos; (c) revisão das contas de **despesas legais** (e, se for o caso, das faturas) (p. 15–16).
+- **Comunicação direta** (item 10, já transcrito acima): risco identificado ou indício de outros litígios → comunicar-se diretamente com os advogados externos por **circularização** (carta de indagação), <mark>**elaborada pela administração e enviada pelo auditor**</mark>, pedindo que respondam **diretamente ao auditor**; se lei, regulamento ou órgão profissional proibir, **procedimentos alternativos** (p. 16).
+- **Carta genérica × específica:** a **genérica** pede ao advogado que informe todos os litígios que conhece, com avaliação do resultado e estimativa das implicações financeiras; se for improvável que ele responda à genérica (ex.: proibição do órgão profissional), usa-se a **específica**: lista de litígios, avaliação da administração sobre cada um e pedido para o advogado **confirmar** se é razoável e completar a lista (p. 16–17).
+- **Reunião com o advogado:** quando o assunto é **risco significativo**, é **complexo** ou há **desacordo** entre a administração e o advogado; em regra com **permissão e presença** da administração (p. 17).
+- **Data do relatório:** o relatório não é datado antes de haver evidência suficiente (NBC TA 700); a situação dos litígios até essa data se obtém por indagação à administração e, se preciso, atualização com o advogado externo (p. 17).
+- **A19:** a evidência obtida para identificar litígios também serve para outras considerações, como a **avaliação ou mensuração** deles (NBC TA 540) (p. 16, 38).
+
+> [!example]- Cobrado em prova (questões do PDF Aud. 19)
+> - FGV, ALE-RO 2018 (Consultor Legislativo) → o contato com os consultores jurídicos externos é por **circularização elaborada pela administração e enviada pelo auditor** (gab. D); erradas: telefone, entrevista pessoal, circularização elaborada e enviada pelo auditor, visita técnica (p. 31–32).
+> - FUNDEP, INB 2018 → V para o A19 (evidência de litígios serve também à avaliação deles) e para a avaliação do especialista da administração (NBC TA 500); F para "evidência de natureza não cumulativa" e para "exatidão e **materialidade**" (é **integridade**) (gab. D, F V V F) (p. 37–38).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#- Transações e Eventos Subsequentes.]]: a atualização dos litígios até a data do relatório.
+> - [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]]: o que fazer com o litígio confirmado (provisão, divulgação ou nada).
+
 
 ## - Continuidade Normal das Atividades da Entidade;
 - [ ] status [dom:: 1] [peso:: 2]

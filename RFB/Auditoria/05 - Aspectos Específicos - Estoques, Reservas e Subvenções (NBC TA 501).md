@@ -4,40 +4,46 @@ concurso: RFB
 banca: FGV
 disciplina: Auditoria
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Auditoria/19. Aspectos específicos - Auditoria.pdf
   - inbox/RFB/Auditoria/md/19. Aspectos específicos - Auditoria.md
-atualizado: 2026-12-05
+atualizado: 2026-12-11
 ---
 
 # 05 - Aspectos Específicos - Estoques, Reservas e Subvenções (NBC TA 501)
 
-Nota temática prioritária voltada ao fechamento de lacuna parcial relevante em [[P1 - Auditoria]], que menciona `NBC TA 501` apenas duas vezes (item 10, litígios), sem cobrir a parte de contagem física de estoques, reservas e subvenções sob a ótica de auditoria. Status da fonte mantido como `nao-lido` até leitura integral.
+Nota temática que fecha a lacuna da NBC TA 501 em [[P1 - Auditoria]], que só tinha o item 10 (litígios). Fichada em 11/12/2026: PDF 19 lido inteiro (54 p.: NBC TA 501 nas p. 4–21, resumo do CPC 16 e de custos nas p. 9–20, CPC 07 nas p. 21–30, 17 questões, 2 da FGV).
 
 ## Pontes no cofre
 
-- [[P1 - Auditoria#- Contingências e Estimativas Contábeis;]]
-- [[P1 - Auditoria#- Testes em Áreas Específicas das Demonstrações Contábeis;]]
-- [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]]
+- `###` novo [[P1 - Auditoria#Auditoria dos estoques: contagem física (NBC TA 501)]] em [[P1 - Auditoria#- Testes em Áreas Específicas das Demonstrações Contábeis;]] (antes do imobilizado): as 5 situações do estoque, A6, A7, A12 e A13, segmentos.
+- `###` novo [[P1 - Auditoria#Litígios e reclamações: carta aos advogados (NBC TA 501)]] em [[P1 - Auditoria#- Contingências e Estimativas Contábeis;]], apoiado no literal do item 10 que já estava lá.
+- [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] ganhou os complementos que faltavam (assistência governamental, subsídio em empréstimo, devolução, área incentivada, retenção em reserva).
+- Já estavam no cofre e só ganharam ponte: [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]] e a reserva de incentivos fiscais.
+- Padrão registrado em [[Inteligência FGV]] (item 29).
 
 ## Tópicos centrais (sumário da fonte)
 
-- Principais aspectos da NBC TA 501 (evidência de auditoria — considerações específicas para itens selecionados)
-- Auditoria nos estoques: acompanhamento da contagem física, contagem em data diversa e impossibilidade de presença
-- Contabilização de reservas e procedimentos de auditoria aplicáveis
-- Subvenção e assistência governamentais sob o enfoque de auditoria
-- Questões comentadas, questões subjetivas e resumo em mapas e esquemas
+- NBC TA 501: estoques (contagem, outra data, imprevisto, impraticável, terceiros), litígios e reclamações (carta genérica × específica), informações por segmento
+- CPC 16 e custos (resumo; o cofre já tem)
+- CPC 07: conceitos, reconhecimento, apresentação, devolução, assistência governamental, área incentivada
 
 ## Trechos literais conferidos
 
-- `19. Aspectos específicos - Auditoria.pdf`, p. 4:
-  > Segundo Aparecido Crepaldi, "o objetivo dos auditores, com respeito ao exame dos estoques, compreende o seguinte: Determinação de que há bom controle sobre os estoques; Verificação de que o cliente é realmente o proprietário do estoque;
+- NBC TA 501, itens 4, 6 e 8, A6, A7, A12 e A13, como transcritos no PDF; o item 10 já estava no cofre. O texto oficial do CFC não está no cofre.
 
-## Padrão de cobrança da FGV
+## Padrão de cobrança
 
-- Na AFRFB 2023, Auditoria cobrou diretamente evidência de auditoria, procedimentos substantivos e teste de corte. A NBC TA 501 detalha os procedimentos obrigatórios quando o estoque é relevante e quando a contagem física ocorre fora da data das demonstrações ou é impraticável.
+- FGV (2): SEFAZ-ES 2021 (contagem impraticável → procedimento alternativo antes de modificar a opinião) e ALE-RO 2018 (carta aos advogados elaborada pela administração e enviada pelo auditor). As outras bancas cobram as situações do estoque pela troca do passo (ressalva, vedação de outra data, inconveniência).
 
-## Pendências de leitura
+## Incidência
 
-- Leitura integral das 54 páginas de `19. Aspectos específicos - Auditoria.md` antes de alterar o status para `fichado`.
+- RFB 2023: nenhuma questão sobre a NBC TA 501.
+
+## Pendências
+
+- "Reservas" está só no título da fonte: o PDF não traz teoria de reservas, só a questão FCC SEFAZ-SC 2018 (reserva de incentivos fiscais no PL), gravada no CPC 07.
+- ⚠️ Comentários do PDF que fecham com a letra errada: FCC SEFAZ-SC 2018 (diz "A"; o gabarito é E) e VUNESP Campinas 2019 (diz "D"; o gabarito é B).
+- ⚠️ O comentário da FAURGS numera como "item 4" a regra da contagem em outra data; a nota não dá número a essa regra.
+- Não distribuído: o resumo do CPC 16 e as fórmulas de custos (o cofre já tem), a questão de custo da VUNESP Campinas 2019, as perguntas subjetivas e os mapas.
