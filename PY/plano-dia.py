@@ -7,6 +7,7 @@ slot do dia, por subtópico da matéria que a Grade Semanal marca para o slot.
     python3 PY/plano-dia.py --data 2026-09-16   # outro dia
     python3 PY/plano-dia.py --texto             # saída no terminal
     python3 PY/plano-dia.py --nota              # grava Painel/Dia/AAAA-MM-DD.md e abre no Obsidian
+    python3 PY/plano-dia.py --leitura           # roda PY/leitura-dia.py: Painel/Dia/Leitura AAAA-MM-DD.md no Obsidian
     python3 PY/plano-dia.py --diag Penal        # audita casamentos e métricas de uma matéria
     python3 PY/plano-dia.py --diag-santos       # confere LTM ISS SANTOS/Checklist Santos por bloco.md
 
@@ -2659,7 +2660,8 @@ def render_nota(p, antigo):
            f"gerado: {datetime.now().strftime('%Y-%m-%d %H:%M')}", "---",
            f"# Plano do dia — {p['dia']}, {hoje.strftime('%d/%m/%Y')}", "",
            f"semana {p['semana']} do ciclo · fase {p['fase']} · [[Detalhes/Painel/Hoje|Hoje]] · [[Painel/Plano do dia|critérios]] · "
-           f"[[Painel/Slots (Grade Semanal)|grade]]", ""]
+           f"[[Painel/Slots (Grade Semanal)|grade]] · "
+           f"[📖 Leitura do dia](obsidian://shell-commands/?vault={quote(VAULT.name)}&execute=leitura01)", ""]
     if not p["fechamento_ok"]:
         out += [f"> [!warning] Fechamento", f"> {p['fechamento']}", ""]
     if p.get("reta_final"):
@@ -2933,6 +2935,7 @@ def render_html(p):
         h.append(
             '<div class="barra"><strong id="cont"></strong><span class="sp"></span>'
             f'<a class="chip" href="{s1}">S1 · revisão de ontem</a>'
+            f'<a class="chip" href="obsidian://shell-commands/?vault={quote(VAULT.name)}&execute=leitura01">Leitura do dia</a>'
             f'<a class="chip" href="{abrir("Questoes/Capturas")}">Capturas</a>'
             '<button id="b-feitos">Ocultar feitos</button></div>')
 
@@ -3157,7 +3160,13 @@ def main():
                     help="confere o Checklist Santos por bloco contra as notas do nexus")
     ap.add_argument("--refazer", action="store_true",
                     help="ignora a foto do dia (.vault-meta/plano/) e escolhe os tópicos de novo")
+    ap.add_argument("--leitura", action="store_true",
+                    help="roda PY/leitura-dia.py: nota temporária com o texto dos headings de Ler/Revisar/Completar")
     a = ap.parse_args()
+    if a.leitura:
+        subprocess.run([sys.executable, str(Path(__file__).with_name("leitura-dia.py")), "--abrir"]
+                       + (["--data", a.data] if a.data else []))
+        return
     hoje = date.fromisoformat(a.data) if a.data else date.today()
 
     if a.diag_santos:

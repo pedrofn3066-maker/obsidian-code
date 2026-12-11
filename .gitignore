@@ -34,3 +34,6 @@ MATERIAL/**/*.pdf
 .obsidian/plugins/flashcards-obsidian/
 .obsidian/plugins/notebook-navigator/
 .obsidian/plugins/obsidian-icon-folder/
+
+# Leitura do dia: nota temporária (PY/leitura-dia.py), desde 11/12/2026
+Painel/Dia/Leitura *.md

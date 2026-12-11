@@ -4,7 +4,7 @@ tipo: painel
 
 # Plano do dia
 
-<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>
+<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=leitura01">📖 Leitura do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>
 
 A [[Slots (Grade Semanal)]] diz **qual matéria** cai em cada slot. Não diz o que fazer dentro dela — e numa matéria de 26 tópicos, abrir a nota e escolher na hora é onde o slot se perde: o olho vai para o que está mais à mão, não para o que vale mais ponto.
 
@@ -38,6 +38,27 @@ python3 "$HOME/Documents/nexus/PY/plano-dia.py" --diag Penal
 Cada execução lê o estado atual das notas, do Diario e da grade, com duas exceções: o [[Fechamento da semana]] (abaixo) e a **foto do dia**.
 
 **Foto do dia e ✓ automático (desde 30/10/2026).** A 1ª geração do dia grava os tópicos de cada slot em `.vault-meta/plano/AAAA-MM-DD.json` (fora do git). As gerações seguintes do mesmo dia mostram **os mesmos tópicos**, com os motivos da manhã; `--refazer` descarta a foto e escolhe de novo. Um item fica marcado sozinho (✓, com a fonte) quando entra no Diario, com a data de hoje, um caderno do **TEC** ou uma **/aula** naquele heading (*Fazer questões* e *Revisar*), ou quando o heading recebe texto hoje (*Ler*). Questões de outro heading não marcam nada: aparecem no fim, em "Fora do plano hoje". A caixinha manual continua valendo. A /aula casa pelo **heading exato** que treinou (o item conta para o tópico cujo heading é ele ou o contém); o TEC continua casando pelo nome do assunto.
+
+## Leitura do dia (desde 11/12/2026)
+
+**[📖 Gerar a leitura de hoje](obsidian://shell-commands/?vault=nexus&execute=leitura01)**, ou `Cmd+P` → *Execute: Leitura do dia*, ou `python3 PY/plano-dia.py --leitura` (que chama `PY/leitura-dia.py --abrir`). Grava `Painel/Dia/Leitura AAAA-MM-DD.md` (fora do git) e abre no Obsidian; o topo traz o tempo total estimado. A nota é **temporária**: apague ao fechar o dia.
+
+O que ela traz, slot a slot e na ordem do plano (os mesmos tópicos da foto do dia):
+
+- o **texto** de cada heading de *Ler*, *Revisar* e *Completar o slot*, por embed (`![[Nota#Heading]]`), com o tempo estimado (200 palavras/min);
+- antes de cada embed, uma **caixa com os seus erros** naquele heading, lidos de `Erradas/Banco` (situação, causa, marquei × gabarito e link da nota do erro); vermelha se há erro "ainda errando" ou 3+ erros no heading;
+- depois, a **recuperação ativa**: uma pergunta por erro, sem a regra (só a pista antes do `:` do tema, ou a data e as alternativas do erro), com as respostas num callout recolhido;
+- no fim, o checklist de pós-leitura, **Fora do escopo** (o que deu vontade de abrir e fica para outro dia) e as dúvidas.
+
+Variações:
+
+```
+python3 "$HOME/Documents/nexus/PY/leitura-dia.py" --data 2026-12-10
+python3 "$HOME/Documents/nexus/PY/leitura-dia.py" --incluir-questoes
+python3 "$HOME/Documents/nexus/PY/leitura-dia.py" --sem-completar
+```
+
+`--data` gera a leitura de outro dia. `--incluir-questoes` embute também os headings de *Fazer questões*. `--sem-completar` deixa de fora a seção *Completar o slot*. A **causa** do erro só existe nos erros gravados desde 04/12/2026; nos mais antigos a caixa avisa que ela não foi classificada. Tópico sem heading com texto vira aviso no fim da nota (nada a ler).
 
 ## Completar o slot (desde 14/11/2026)
 
