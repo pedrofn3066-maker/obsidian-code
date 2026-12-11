@@ -549,17 +549,110 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > 2. **Patrimônio destacado para fim social, sem fins lucrativos** (saúde, pesquisa, cultura)? → **Fundação pública**. Se a lei diz que ela tem personalidade de direito público, trate como uma "autarquia fundacional" (mesmo regime); se de direito privado, regime mais próximo de empresa estatal.
 > 3. **Tem sócios, é sociedade e o capital é 100% público**? → **Empresa pública** (qualquer forma societária — inclusive **Ltda.** ou forma singular, como a EBC ou os Correios).
 > 4. **Capital público e privado, com o Estado no controle acionário**? → **Sociedade de economia mista** — e ela **só pode ser S.A.** (nunca Ltda.).
-> 5. Quer saber o **foro**? Só a empresa pública **federal** foge da regra do art. 109, I (vai para a Justiça Estadual, junto com a sociedade de economia mista).
+> 5. Quer saber o **foro**? A empresa pública **federal** vai para a **Justiça Federal** (CF, art. 109, I); a sociedade de economia mista, mesmo federal, vai para a **Justiça Estadual** (Súmula 556 do STF), salvo se a União intervier como assistente ou opoente (Súmula 517) (Estratégia, Estatais, p. 38).
 >
 > _Exemplo ilustrativo (sem lastro):_ um edital cria uma "sociedade anônima com 60% do capital votante da União e ações negociadas em bolsa" para operar um porto. É **sociedade de economia mista** (capital misto + S.A. obrigatória), sujeita à Lei 13.303/2016, sem imunidade tributária (exploração econômica), Justiça Estadual.
 >
-> **O erro clássico:** achar que toda empresa pública é S.A. (pode ser qualquer forma, a SEM que é sempre S.A.); dizer que empresa pública federal litiga na Justiça Federal (é a **exceção expressa** do art. 109, I); confundir a **imunidade tributária** (existe se presta serviço público, não existe se explora atividade econômica em concorrência) com **isenção** (que é benefício legal, revogável, e não constitucional).
+> **O erro clássico:** achar que toda empresa pública é S.A. (pode ser qualquer forma, a SEM que é sempre S.A.); mandar a sociedade de economia mista federal para a Justiça Federal (ela fica na Estadual; quem vai para a Federal é a empresa pública federal, pelo art. 109, I); confundir a **imunidade tributária** (existe se presta serviço público, não existe se explora atividade econômica em concorrência) com **isenção** (que é benefício legal, revogável, e não constitucional).
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q9 (Básicos)
 > **Q9 (Básicos, gab. B · oficial, definitivo)**
 > **Trecho usado:** "Falência | Não se sujeita (bens impenhoráveis, execução por precatório) | Não se sujeita | Em regra não se sujeita à Lei 11.101/2005 (art. 2º,"
 > **Como cobrou:** conceito — a certa diz: "autarquias são instituídas por lei e possuem as mesmas prerrogativas do ente instituidor no que concerne ao regime de seus bens e forma de execução …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q9]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Estatais)
+> - FGV, Amazul 2026 (Técnico) → V, F, V: autarquia é entidade autônoma; EP **não** é de direito público; SEM é de direito privado (gab. D) (p. 53).
+> - FGV, TCE-RR 2025 (Técnico Administrativo) → só administração direta: **Secretaria de Educação, Tribunal de Contas e Polícia Civil** (gab. A) (p. 69).
+> - FGV, DNIT 2024 (Analista Administrativo) → DNIT autarquia, BHTrans SEM, Ministério dos Transportes ministério, CPTM empresa pública (gab. B) (p. 79).
+> - FGV, SEFIN-RO 2017 (Contador) → compõem a indireta pela CF: **autarquias, EP, fundações públicas e SEM** (gab. D) (p. 86).
+> - FGV, SEPOG-RO 2017 (Técnico) → não integram a indireta: os **Tribunais de Contas** (gab. E) (p. 88).
+> - FGV, Niterói 2015 (Agente Fazendário) → as SEM integram a **indireta**; erradas: criadas por decreto, fundações na direta (gab. A) (p. 94).
+> - FGV, SSP-AM 2015 (Técnico) → integra a direta e atua de forma centralizada: a **delegacia de polícia civil** (gab. D) (p. 95).
+> - FGV, SEAD-AP 2010 (Auditor da Receita) → autarquias podem celebrar contratos de natureza privada, regidos pelo direito privado; erradas: SEM "dentre outras" formas, bens de toda EP como públicos, acumulação livre (gab. E) (p. 101).
+
+### Fundações públicas (direito público e direito privado)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Origem privada:** patrimônio personalizado com fim social (educação, saúde, pesquisa, cultura) (Estratégia, Estatais, p. 40).
+  - Traços (Carvalho Filho): instituidor, fim social e ausência de fins lucrativos.
+  - Na fundação **pública**, o instituidor é a pessoa política. Particular pode doar parte da dotação, que passa a ser patrimônio público.
+- **Conceito do DL 200 (art. 5º, IV):** só direito privado e só "autorizada" por lei. É antigo e não bate com a disciplina atual, que admite direito público ou privado e criação por lei ou autorização (p. 40–41).
+- **Di Pietro** (p. 41): patrimônio total ou parcialmente público, personalidade pública ou privada, destinado por lei a atividade social do Estado. Características:
+  - dotação patrimonial;
+  - personalidade própria, pública ou privada;
+  - atividade social atribuída pelo Estado;
+  - autoadministração;
+  - controle ou tutela da Administração Direta, nos limites da lei.
+- **Natureza:** a doutrina e a jurisprudência (STF e STJ) admitem as duas formas (p. 42).
+  - **Direito público:** espécie do gênero **autarquia** (STF, RE 101.126), chamada "fundação autárquica" ou "autarquia fundacional"; o regime é idêntico ao da autarquia. A diferença é só conceitual: autarquia é serviço personificado, fundação é patrimônio personificado (p. 42).
+  - **Direito privado:** regime **híbrido**, com concurso, licitação e contratos administrativos (p. 42–43).
+  - O regime depende do **estatuto** de criação ou autorização e da **atividade**: atividade econômica ou delegável pode ser privada (STF, RE 716.378, Tema 545) (p. 52).
+- **Criação** (p. 43):
+  - **direito público:** criada **pela lei**, com personalidade desde a vigência;
+  - **direito privado:** a lei autoriza e a personalidade nasce com o **registro** no Registro Civil de Pessoas Jurídicas.
+- **Atividade:** sempre de caráter social e sem lucro; não serve para explorar atividade econômica em sentido estrito, que é das EP e SEM (p. 44). Costuma cobrir assistência social, assistência médica e hospitalar, educação, pesquisa e cultura.
+- **Lei complementar do art. 37, XIX** (áreas de atuação) ainda não foi editada (p. 44–45):
+  - parte da doutrina entende que ela só vale para as de **direito privado**, já que as de direito público seguem a lei instituidora e podem ter atividade típica, até poder de polícia;
+  - o PLP 92/2007 segue essa linha, mas é só projeto, não norma vigente.
+- **Regime** (p. 45–47):
+  - **imunidade recíproca:** as duas (CF, art. 150, § 2º: "fundações instituídas e mantidas pelo Poder Público");
+  - **prazo em dobro e remessa necessária** (CPC, arts. 183 e 496, I) e **precatórios:** só as de direito público;
+  - **bens:** públicos nas de direito público; privados nas de direito privado, mas os empregados diretamente em serviço público ficam impenhoráveis (continuidade);
+  - **licitação:** a Lei 14.133 se aplica **integralmente** às duas;
+  - **pessoal (direito público):** estatutário ou celetista, conforme a lei da carreira, porque caiu a obrigatoriedade do RJU (EC 19/1998). Ainda predomina o estatutário;
+  - **pessoal (direito privado):** celetista (a Lei 12.618/2012 deu CLT às Funpresp);
+  - **as duas:** concurso, vedação de acumular e teto (CF, art. 37, II, XI e XVII).
+- **Estabilidade do art. 19 do ADCT:** não alcança os empregados de fundação de direito privado (RE 716.378) (p. 52).
+- **Foro** (p. 47–48):
+  - direito público federal: Justiça Federal, como a autarquia;
+  - direito público estadual ou municipal: Justiça Estadual;
+  - **direito privado federal:** a doutrina diz Justiça **Estadual** (Carvalho Filho); o STJ diz Justiça **Federal**, equiparando-a à empresa pública.
+- **Jurisprudência** (p. 52–53):
+  - é constitucional a fundação pública de direito privado para serviço de **saúde** (ADI 4197, 2023);
+  - é constitucional a lei estadual que dá regime **celetista** a essas fundações de saúde (ADI 4247, 2020);
+  - a fundação de direito privado **não** tem isenção de custas (STJ, REsp 1.409.199, 2020).
+- **Controle:** a Administração Direta exerce a supervisão ministerial (controle finalístico), por isso o Ministério Público **não vela** pela fundação pública de direito público (CC, art. 66). Há autores que estendem o velamento às de direito privado (comentários às questões, p. 90, 104).
+
+> [!quote]- Texto literal: DL 200/1967, art. 5º, IV; STF, RE 101.126 e RE 716.378 (como transcritos no PDF Estatais, p. 40, 42, 52)
+> **DL 200, art. 5º, IV.** "Fundação Pública - a entidade dotada de personalidade jurídica de direito privado, sem fins lucrativos, criada em virtude de autorização legislativa, para o desenvolvimento de atividades que não exijam execução por órgãos ou entidades de direito público, com autonomia administrativa, patrimônio próprio gerido pelos respectivos órgãos de direção, e funcionamento custeado por recursos da União e de outras fontes."
+>
+> **RE 101.126/RJ (STF):** "Nem toda fundação instituída pelo Poder Público é fundação de direito privado. As fundações, instituídas pelo Poder Público, que assumem a gestão de serviço estatal e se submetem a regime administrativo previsto, nos Estados-membros, por leis estaduais, são fundações de direito público, e, portanto, pessoas jurídicas de direito público. Tais fundações são espécie do gênero autarquia [...]."
+>
+> **RE 716.378 (STF, Plenário, Tema 545, 7/8/2019):** "1. A qualificação de uma fundação instituída pelo Estado como sujeita ao regime público ou privado depende (i) do estatuto de sua criação ou autorização e (ii) das atividades por ela prestadas. As atividades de conteúdo econômico e as passíveis de delegação, quando definidas como objetos de dada fundação, ainda que essa seja instituída ou mantida pelo Poder Público, podem se submeter ao regime jurídico de direito privado. 2. A estabilidade especial do art. 19 do ADCT não se estende aos empregados das fundações públicas de direito privado, aplicando-se tão somente aos servidores das pessoas jurídicas de direito público."
+
+> [!tip]- Lupa: fundação pública de direito público × de direito privado
+> - **A ideia em uma frase:** a de direito público é uma autarquia com outro nome; a de direito privado parece uma estatal sem lucro, mas conserva a imunidade e a Lei 14.133.
+>
+> | | Direito público | Direito privado |
+> | --- | --- | --- |
+> | Nasce com | a lei | o registro (a lei autoriza) |
+> | Imunidade recíproca | sim | **sim** |
+> | Prazo em dobro, remessa necessária | sim | não |
+> | Precatório | sim | não |
+> | Bens | públicos | privados (os afetados a serviço, impenhoráveis) |
+> | Licitação | Lei 14.133 | Lei 14.133 |
+> | Pessoal | estatutário ou celetista (predomina estatutário) | celetista |
+> | Foro, se federal | Justiça Federal | doutrina: Estadual; STJ: Federal |
+>
+> - **O erro clássico:** "toda fundação pública é de direito público" (ou "só de direito privado", como o DL 200); negar imunidade à de direito privado; dar isenção de custas ou precatório a ela; pôr o Ministério Público velando a fundação autárquica.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#As quatro entidades — características comparadas]]: a coluna "Fundação Pública" do quadro.
+> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: a extensão do art. 150, § 2º às fundações instituídas e mantidas pelo Poder Público.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Estatais)
+> - FGV, ALERJ 2026 (Especialista Legislativo IV) → Estado quer pessoa de direito privado sem fins lucrativos, por afetação de patrimônio, para manter um hospital: **fundação** (gab. C) (p. 55).
+> - FGV, MPU 2025 (Técnico) → entidade sem fins lucrativos, autorizada por lei, pessoal celetista, personalidade com o registro no Registro Civil: **fundação pública de direito privado** (gab. D) (p. 68).
+> - FGV, CAGE-RS 2025 (Auditor do Estado) → fundação com atividade econômica delegável: pode ser de direito público ou privado, **conforme o estatuto** de criação ou autorização (RE 716.378) (gab. E) (p. 71).
+> - FGV, Pref. Caraguatatuba 2024 (Fiscal de Posturas) → fundação pública (público ou privado, sem lucro), autarquia (direito público, autonomia) e EP (direito privado, capital público): 3, 2, 1 (gab. E) (p. 74).
+> - FGV, EPE 2024 (Analista) → definição do DL 200 (direito privado, autorização legislativa, sem fins lucrativos): **fundação pública** (gab. B) (p. 77).
+> - FGV, TJ-MT 2024 (Juiz) → fundação estatal de direito privado para população de rua: **goza de imunidade recíproca**; erradas: área por lei ordinária, pessoal estatutário, bens públicos, velada pelo MP (gab. C) (p. 78).
+> - FGV, MP-GO 2021 (Promotor) → lei estadual de fundações de direito privado para saúde, com CLT: **constitucional**; sem isenção de custas, integram a indireta e sujeitam-se ao Tribunal de Contas (ADI 4247; RE 716.378) (gab. D) (p. 82).
+> - FGV, IBGE 2016 (Analista) → fundação federal de direito público: incide o controle do Ministério a que se vincula, por **supervisão ministerial** (a alternativa chamou esse controle de "externo") (gab. B) (p. 90).
+> - FGV, Senado 2008 (adaptada) → "fundações de direito público não têm imunidade" está **errado**: o art. 150, § 2º as abrange (gab. Errado) (p. 103).
+> - FGV, Senado 2008 (adaptada) → "fundações de direito público são veladas pelo Ministério Público" está **errado**: o controle finalístico é da Administração Direta (gab. Errado) (p. 104).
+> - FGV, Senado 2008 (adaptada) → "fundações governamentais não podem ter forma autárquica" está **errado**: as de direito público são autarquias fundacionais (gab. Errado) (p. 104).
+> - Questão adaptada (banca não indicada) → fundação pode prestar assistência hospitalar, mas **não** escapa da lei de licitações (no PDF, a Lei 8.666; hoje, a 14.133) (gab. Errado) (p. 104–105).
 
 ### Agências reguladoras e agências executivas
 
@@ -6084,7 +6177,287 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]]: o quadro comparativo consolidado da Administração Indireta.
-> - [[P1 - Direito Tributário#Imunidades Tributárias (CF art. 150, VI)]]: a imunidade tributária recíproca conferida pelo STF às estatais prestadoras de serviço público não concorrencial.
+> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: a imunidade tributária recíproca conferida pelo STF às estatais prestadoras de serviço público não concorrencial.
+
+### Estatais: conceito, criação, extinção e subsidiárias
+- [ ] status [dom:: 0] [peso:: 2]
+- **Fundamento (CF, art. 173):** o Estado só explora diretamente atividade econômica em 3 hipóteses (Estratégia, Estatais, p. 3):
+  - nos casos previstos na Constituição (monopólio do refino, art. 177, II);
+  - por imperativo de **segurança nacional** (Imbel);
+  - por **relevante interesse coletivo** (Caixa).
+- **Função social** (Lei 13.303): realizar o interesse coletivo ou o imperativo de segurança nacional expresso na lei que autorizou a criação (p. 3).
+- **Conceitos legais** (p. 5–6):
+  - **EP:** direito privado, criação autorizada por lei, patrimônio próprio, capital **integralmente** do ente (art. 3º);
+  - **SEM:** direito privado, criação autorizada por lei, **sociedade anônima**, maioria das ações com voto do ente ou de entidade da indireta (art. 4º).
+- **Traços comuns** (Di Pietro) (p. 6):
+  - criação e extinção autorizadas por lei;
+  - personalidade de direito privado;
+  - controle estatal;
+  - **derrogação parcial** do regime privado por normas de direito público;
+  - vinculação aos fins da lei;
+  - atividade de natureza econômica.
+- **Regime:** é **híbrido**; a questão que fala só em "regime de direito privado" também pode estar certa (p. 18).
+- **Criação (CF, art. 37, XIX):** a lei específica **autoriza** e a personalidade nasce com o **registro** do ato constitutivo (p. 8).
+  - O decreto que costuma aprovar o estatuto só dá publicidade.
+  - "Específica" = lei cuja matéria é a da nova entidade, não uma autorização solta em lei de outro assunto.
+- **Extinção:** basta autorização legislativa **genérica**, em lei que veicule programa de desestatização (PND, Lei 9.491/1997; PPI, Lei 13.334/2016) (STF, ADI 6.241) (p. 8, 50).
+  - Lei específica só se a própria lei de criação a exigir.
+  - O Executivo nunca extingue sozinho.
+- **Subsidiárias (CF, art. 37, XX):** empresa controlada pela matriz, com personalidade própria (Caixa Seguridade, Caixa Cartões). Controlada só indiretamente pelo Poder Público, não integra o conceito formal de Administração (p. 9).
+  - Criar subsidiária ou participar de empresa privada exige lei, mas basta autorização **genérica**, que pode vir na própria lei que autorizou a criação da entidade (STF) (p. 10).
+- **Alienação do controle** (STF, ADI 5624 MC-Ref) (p. 10–11, 50):
+  - da **EP ou SEM**: autorização legislativa (pode ser genérica) **e** licitação;
+  - da **subsidiária ou controlada**: **nem** lei **nem** licitação, desde que haja procedimento competitivo e respeito aos princípios do art. 37.
+- **Atividades** (p. 12–14, 21):
+  - explorar atividade econômica (art. 173), a atividade preferencial: se a questão não disser a área, presuma esta;
+  - prestar serviço público (art. 175), em sentido amplo (a Ebserh presta assistência hospitalar, atividade social);
+  - a Lei 13.303 vale para as duas, inclusive em monopólio da União.
+- **Atividade típica de Estado:** em regra as estatais não a exercem. Exceção: a prestadora de serviço público próprio do Estado, em regime não concorrencial, pode receber **poder de polícia** por lei, inclusive o sancionatório (STF, RE 633.782, Tema 532) (p. 14, 52).
+- **Empresa sob controle acionário do Estado:** pessoa de direito privado controlada pelo Estado que não é EP nem SEM; a participação vem do art. 37, XX (comentário à questão, p. 66–67).
+- **Vinculação:** tutela ou supervisão ministerial, sem hierarquia (p. 15).
+
+> [!quote]- Texto literal: CF, art. 173, caput, e art. 37, XX; Lei 13.303/2016, arts. 3º e 4º; STF, ADI 5624 e ADI 6.241 (como transcritos no PDF Estatais, p. 3, 5–6, 9, 50)
+> **CF, art. 173.** "Ressalvados os casos previstos nesta Constituição, a exploração direta de atividade econômica pelo Estado só será permitida quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei."
+>
+> **CF, art. 37, XX.** "depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;"
+>
+> **Lei 13.303, art. 3º.** "Empresa pública é a entidade dotada de personalidade jurídica de direito privado, com criação autorizada por lei e com patrimônio próprio, cujo capital social é integralmente detido pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios."
+>
+> **Lei 13.303, art. 4º.** "Sociedade de economia mista é a entidade dotada de personalidade jurídica de direito privado, com criação autorizada por lei, sob a forma de sociedade anônima, cujas ações com direito a voto pertençam em sua maioria à União, aos Estados, ao Distrito Federal, aos Municípios ou a entidade da administração indireta."
+>
+> **ADI 5624 MC-Ref/DF (STF, Plenário, 5 e 6/6/2019):** "1) a alienação do controle acionário de empresas públicas e sociedades de economia mista exige autorização legislativa e licitação; 2) a exigência de autorização legislativa, todavia, não se aplica à alienação do controle de suas subsidiárias e controladas. Nesse caso, a operação pode ser realizada sem a necessidade de licitação, desde que siga procedimentos que observem os princípios da administração pública inscritos no art. 37 da CF/88, respeitada, sempre, a exigência de necessária competitividade."
+>
+> **ADI 6.241/DF (STF, 8/2/2021):** "Para a desestatização de empresa estatal é suficiente a autorização prevista em lei que veicule programa de desestatização."
+
+> [!tip]- Lupa: o que a lei faz em cada etapa da vida da estatal
+> - **A ideia em uma frase:** a lei **autoriza** e nunca **cria** a estatal; depois, quanto mais longe da "mãe", menos lei se exige.
+>
+> | Etapa | Lei? | Licitação? |
+> | --- | --- | --- |
+> | Criar EP ou SEM | lei **específica** autoriza; nasce com o registro | — |
+> | Extinguir EP ou SEM | autorização **genérica** basta (programa de desestatização) | — |
+> | Criar subsidiária ou participar de empresa privada | autorização **genérica** basta | — |
+> | Vender o controle da EP ou SEM | sim (pode ser genérica) | **sim** |
+> | Vender o controle da subsidiária | **não** | **não** (só procedimento competitivo) |
+>
+> - **O erro clássico:** "a empresa pública é **criada** por lei" (é autorizada; criada por lei é a autarquia); "cada subsidiária exige lei própria" ("em cada caso" admite autorização genérica); "vender a subsidiária exige leilão" (não exige licitação).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Características comuns às entidades da Administração Indireta]]: criação por lei × autorização para as quatro entidades.
+> - [[P1 - Direito Administrativo#Poder de polícia: originário, delegado e delegação]]: o RE 633.782 e a delegação a estatal não concorrencial.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Estatais)
+> - FGV, ALERJ 2026 (Especialista Legislativo III) → pessoa de direito privado da indireta, com criação autorizada por lei, que pode atuar em atividade econômica não concorrencial: **empresa pública** (gab. E) (p. 54).
+> - FGV, TRF2 2026 (Juiz Federal) → vender ações e perder o controle de **subsidiária** dispensa autorização legislativa, com procedimento competitivo e os princípios do art. 37; as erradas pediam lei para cada subsidiária e leilão para a SEM (gab. D) (p. 57).
+> - FGV, NAV Brasil 2026 (Advogado) → empresa pública: direito privado, integrante da indireta, como a SEM (gab. E) (p. 59).
+> - FGV, Prodam (Empresa de Tecnologia da Prefeitura) 2026 (Analista) → a SEM é autorizada por lei específica, constituída pelos atos próprios, vinculada às finalidades da lei, e a extinção depende de autorização legislativa (gab. A) (p. 60).
+> - FGV, TRF5 2025 (Juiz Federal) → extinção e alienação do controle de EP e SEM exigem autorização legislativa; erradas: liberdade para contratar sem licitação e ausência de controle do TC (gab. D) (p. 64).
+> - FGV, TRT-MT 2025 (Analista) → pessoa de direito privado controlada pelo Estado que não preenche os requisitos de EP ou SEM: **empresa sob controle acionário do Estado** (gab. C) (p. 66).
+> - FGV, TCE-RR 2025 (Analista de TI) → SEM municipal quer criar subsidiária S.A.: a criação **é autorizada por lei** (gab. C) (p. 70).
+> - FGV, Pref. Belo Horizonte 2024 (Auditor de Controle Interno) → SEM executa atividades econômicas, umas típicas da iniciativa privada e outras assumidas pelo Estado como serviço público (gab. A) (p. 72).
+> - FGV, TJ-MT 2024 (Técnico) → S.A. com maioria das ações com voto do Estado, para atividade econômica de relevante interesse: **SEM, da indireta** (gab. E) (p. 73).
+> - FGV, Pref. Abreu e Lima 2024 (Controle Interno) → direito privado, criação autorizada por lei e dependente de registro: **empresa pública** (gab. C) (p. 75).
+> - FGV, CM Salvador 2017 → direito público com atividade típica de Estado + direito privado, S.A., controle acionário público: **autarquia e SEM** (gab. D) (p. 83).
+> - FGV, CM Salvador 2017 (Legislativo Municipal) → exemplo de entidade da indireta criada para titularizar e executar serviço: **SEM com personalidade de direito privado** (gab. E) (p. 84).
+> - FGV, SMF Cuiabá 2016 (Auditor Fiscal) → F, F, F: subsidiária não exige nova lei específica, empregado da subsidiária se submete à vedação de acumular e prestar serviço público não impede criar subsidiária (gab. B) (p. 90).
+> - FGV, TJ-PI 2015 (Oficial de Justiça) → direito público com função típica + direito privado sob **qualquer forma jurídica**: **autarquia e empresa pública** (gab. E) (p. 92).
+> - FGV, TJ-PI 2015 (Analista Judicial) → SEM: entidade da **indireta**, de direito privado, criada por autorização legal, sob forma de S.A. (gab. E) (p. 93).
+> - FGV, Codemig (Companhia de Desenvolvimento Econômico) 2015 → EP e SEM, respectivamente: **Correios e Eletrobras** (gab. C) (p. 93).
+> - FGV, PGE-RO 2015 (Técnico) → direito privado, da indireta, criadas por autorização legal: **EP e SEM** (gab. B) (p. 94).
+> - FGV, Sudene 2013 (Analista) → autarquia é criada por lei; EP e SEM têm a criação autorizada em lei (gab. C) (p. 97).
+
+### Estatais: regime híbrido (controle, responsabilidade, bens, falência, tributos e prescrição)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Três graus de direito público** (Estratégia, Estatais, p. 18–21):
+  - **exploradora de atividade econômica:** predomina o direito privado (CF, art. 173, § 1º, II); só valem as regras de direito público que a Constituição impuser, expressa ou implicitamente: princípios do art. 37, concurso (art. 37, II), licitação pelo rito da Lei 13.303 (art. 37, XXI; art. 173, § 1º, III) e prestação de contas ao Tribunal de Contas (arts. 70 e 71, II), além do controle do Congresso (art. 49, X);
+  - **prestadora de serviço público:** predomina o direito público, sobretudo na atividade-fim (continuidade do serviço);
+  - **prestadora de serviço público próprio do Estado em regime não concorrencial:** o direito público é ainda mais forte, a ponto de equiparar a estatal à Fazenda Pública em vários pontos. É a "**autarquização**" (Correios, Infraero): poder de polícia, precatórios e imunidade recíproca.
+- **Controle** (p. 15–17):
+  - o Tribunal de Contas fiscaliza EP e SEM, que prestam contas e podem instaurar tomada de contas especial (STF, MS 25.092, 10/11/2005, que superou o entendimento antigo);
+  - a Lei 13.303 confirma: controle externo e interno, inclusive das domiciliadas no exterior (art. 85), e das despesas de contratos (art. 87);
+  - a fiscalização não pode reduzir a autonomia nem virar ingerência (arts. 89 e 90);
+  - cabe mandado de segurança contra os atos de autoridade.
+- **Responsabilidade civil** (p. 16, 22):
+  - prestadora: **objetiva** (risco administrativo, direito público);
+  - exploradora: em regra **subjetiva** (direito privado);
+  - se a estatal fica insolvente, o ente instituidor responde **subsidiariamente**.
+- **Bens** (p. 21): são **privados**, mas os afetados diretamente ao serviço público têm os atributos de bem público. Os Correios têm impenhorabilidade e se sujeitam a precatório.
+- **Precatório e constrição** (p. 20, 51): a SEM prestadora de serviço público não concorrencial sujeita-se a precatório e não sofre constrição de bens, rendas e serviços (STF, ADPF 275, 2018; ADPF 387, 2017). É inconstitucional bloquear bens da Caesb para pagar verbas trabalhistas (ADPF 890, 2021).
+- **Falência:** nenhuma estatal se sujeita, qualquer que seja a atividade (Lei 11.101, art. 2º, I) (p. 22).
+- **Privilégios fiscais (art. 173, § 2º)** (p. 23):
+  - a vedação atinge só o privilégio **exclusivo** da estatal: benefício dado a todo o setor é válido;
+  - não alcança o **monopólio**, onde não há concorrente privado.
+- **Imunidade recíproca:** o art. 150, § 2º não menciona EP nem SEM, então a regra é **não** ter (p. 23). Exceções do STF (p. 24–25):
+  - Correios (RE 407.099: serviço de prestação obrigatória e exclusiva do Estado);
+  - Infraero (monopólio);
+  - SEM de saúde, sem fim lucrativo e com capital quase todo estatal;
+  - **sem** imunidade: a SEM com ações em bolsa voltada a remunerar os acionistas.
+- **Os 3 requisitos** (STF, ACO 3410, 2022; SEM estadual de saneamento): serviço público, ausência de intuito de lucro e atuação sem concorrência (p. 20, 50).
+- **Prescrição** (p. 25–26, 50):
+  - ação de terceiro contra a estatal: em regra o Código Civil (art. 205, 10 anos, ou os prazos do art. 206);
+  - **exceção:** indenização por dano causado por agente de **prestadora** de serviço público prescreve em **5 anos** (Lei 9.494/1997);
+  - ação da estatal contra terceiro: Código Civil, mas o STJ dá 5 anos aos Correios;
+  - o Decreto 20.910/1932 (5 anos) vale para a estatal que presta serviço público essencial sem fim lucrativo nem concorrência (STJ, REsp 1.635.716, 2022).
+
+> [!quote]- Texto literal: STF, ACO 3410, ADPF 275 e RE 633.782; STJ, REsp 1.635.716 (como transcritos no PDF Estatais, p. 50–52)
+> **ACO 3410/SE (STF, Plenário, 20/4/2022):** "Para a extensão da imunidade tributária recíproca da Fazenda Pública a sociedades de economia mista e empresas públicas, é necessário preencher 3 (três) requisitos: a) a prestação de um serviço público; b) a ausência do intuito de lucro e c) a atuação em regime de exclusividade, ou seja, sem concorrência."
+>
+> **ADPF 275/PB (STF, Plenário, 17/10/2018):** "Sociedade de economia mista prestadora de serviço público não concorrencial está sujeita ao regime de precatórios (art. 100 da CF/88) e, por isso, impossibilitada de sofrer constrição judicial de seus bens, rendas e serviços, em respeito ao princípio da legalidade orçamentária (art. 167, VI, da CF/88) e da separação funcional dos poderes (art. 2º c/c art. 60, § 4º, III)."
+>
+> **RE 633.782 (STF, Tema 532, 26/10/2020):** "É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da Administração Pública indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial."
+>
+> **REsp 1.635.716-DF (STJ, 1ª Turma, 4/10/2022):** "Aplica-se a prescrição quinquenal do Decreto nº 20.910/1932 às empresas estatais prestadoras de serviços públicos essenciais, não dedicadas à exploração de atividade econômica com finalidade lucrativa e natureza concorrencial."
+
+> [!tip]- Lupa: a "autarquização" em três perguntas
+> - **A ideia em uma frase:** quanto mais a estatal se parece com o Estado (serviço público, sem lucro, sem concorrente), mais ela ganha as prerrogativas da Fazenda Pública.
+>
+> | | Exploradora (concorrência) | Prestadora em concorrência | Prestadora não concorrencial, sem lucro |
+> | --- | --- | --- | --- |
+> | Responsabilidade | subjetiva | objetiva | objetiva |
+> | Bens | privados, penhoráveis | os afetados ao serviço são impenhoráveis | impenhoráveis; execução por precatório |
+> | Imunidade recíproca | não | em regra não | **sim** (ACO 3410) |
+> | Poder de polícia | não | não | pode receber por lei (RE 633.782) |
+> | Falência | não | não | não |
+>
+> - **O passo a passo:** (1) presta serviço público? (2) visa lucro, distribui a acionistas ou tem ações em bolsa? (3) atua com concorrentes? Só "sim, não, não" leva à autarquização.
+> - **O erro clássico:** dar imunidade porque a estatal "é da Administração"; negar falência só à prestadora (nenhuma estatal vai à falência); chamar a estatal autarquizada de "Fazenda Pública" (ela ganha prerrogativas, mas continua de direito privado).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: imunidade recíproca e a extensão do § 2º.
+> - [[P1 - Direito Administrativo#- Bens Públicos.]]: atributos que os bens afetados ao serviço "emprestam" das estatais.
+> - [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]]: o art. 37, § 6º e a prestadora de serviço público.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Estatais)
+> - FGV, TRF2 2026 (Juiz Federal) → SEM de fertilizantes em concorrência: o regime próprio das empresas privadas alcança direitos e obrigações civis, comerciais, trabalhistas e tributárias, **sem afastar** licitação e os princípios do art. 37; errado dar privilégio fiscal exclusivo por lei (gab. C) (p. 55).
+> - FGV, TCE-RR 2025 (Auditor Substituto de Conselheiro) → SEM, sua subsidiária integral e a Ltda. controlada pela subsidiária: as três sujeitas ao Tribunal de Contas e ao **concurso público** (gab. B) (p. 61).
+> - FGV, MP-RJ 2025 (Analista) → ente municipal de direito privado, capital majoritariamente público, serviço público próprio em regime não concorrencial: pode prestar o serviço e até receber **poder de polícia** por lei (gab. B) (p. 65).
+> - FGV, **Receita Federal 2023 (Analista Tributário)** → hospital SEM estadual, atividade típica de saúde, sem lucro e sem concorrência: tem **imunidade recíproca**; erradas: integra a Fazenda Pública, responde só por culpa, bens penhoráveis (gab. B) (p. 80).
+> - FGV, MP-MS 2013 (Técnico) → SEM federal: só é certo que é de direito privado; não tem foro na Justiça Federal nem isenção de impostos federais (gab. A) (p. 98).
+> - FGV, SEFAZ-RJ 2011 (Analista de Controle Interno) → empresa pública federal: direito privado, da indireta, sob controle do TCU (MS 25.092) (gab. C) (p. 102).
+
+### Estatais: pessoal e administradores (Lei 13.303, art. 17)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Empregados** (Estratégia, Estatais, p. 27–29):
+  - emprego público, regido pela **CLT**, por contrato de trabalho;
+  - **concurso** obrigatório (CF, art. 37, II), mas **sem estabilidade**, nem depois de 3 anos;
+  - a demissão do concursado deve ser **motivada**, em ato formal, com fundamento razoável, sem processo administrativo e sem enquadrar em justa causa (STF, RE 688.267, 2024) (p. 27, 49);
+  - vedação de acumular cargos, empregos e funções, que alcança EP, SEM, subsidiárias e controladas (CF, art. 37, XVII) (p. 28);
+  - **teto** remuneratório só se a estatal recebe recursos do ente para pessoal ou custeio em geral (CF, art. 37, § 9º); a Petrobras não recebe, então o teto não se aplica (p. 28);
+  - RGPS; litígios trabalhistas na Justiça do Trabalho (CF, art. 114); agentes públicos para improbidade e funcionários públicos para fins penais (CP, art. 327, § 1º) (p. 28–29).
+- **Concurso de estatal:** controvérsia da fase **pré-contratual** (seleção, admissão, nulidade do certame) é da **Justiça comum**, mesmo no regime celetista (STF, RE 960.429, Tema 992) (p. 51).
+- **Administradores** (conselho de administração e diretoria) indicados de fora (p. 29):
+  - vínculo **especial**, por contrato: nem cargo estatutário nem CLT (Lei 13.303, lei comercial e estatuto);
+  - nomeados pelo chefe do Executivo; é inconstitucional exigir aprovação do Legislativo para nomear ou exonerar;
+  - respondem por improbidade, ação popular e crime contra a Administração.
+- **Mandado de segurança** (p. 29): cabe contra **ato de autoridade** do dirigente (barrar candidato em concurso, empresa em licitação), não contra **ato de gestão comercial** (negar financiamento de carro).
+- **Requisitos (art. 17)** (p. 29–30):
+  - reputação ilibada, notório conhecimento, formação compatível e não ser inelegível;
+  - experiência de **10 anos** na área da estatal ou conexa; **ou 4 anos** em direção ou chefia superior em empresa semelhante, em cargo DAS-4 ou superior, ou como docente ou pesquisador na área; **ou 4 anos** como profissional liberal na área.
+- **Dispensa da experiência** para empregado da própria estatal, com 3 requisitos **cumulativos** (art. 17, § 5º) (p. 30):
+  - ingresso por concurso;
+  - mais de 10 anos de trabalho efetivo na estatal;
+  - cargo na gestão superior.
+- **Vedações (art. 17, § 2º)** (p. 31–32):
+  - **inc. I:** representante do órgão regulador; Ministro e Secretário estadual ou municipal; titular, sem vínculo permanente, de cargo de natureza especial ou de direção e assessoramento superior; dirigente estatutário de partido; titular de mandato legislativo de qualquer ente. Vale **ainda que licenciados** e alcança parentes até o **3º grau** (§ 3º);
+  - **inc. II:** quem, nos últimos **36 meses**, participou de estrutura decisória de partido ou de campanha eleitoral;
+  - quem exerce cargo em **sindicato**;
+  - quem contratou com a estatal ou com o ente controlador nos **3 anos** anteriores à nomeação;
+  - quem tem conflito de interesse.
+- **ADI 7.331 (STF, 2024):** os incisos I e II são **constitucionais**; ficam mantidas as indicações feitas antes ou durante a liminar de 16/3/2023 (p. 49).
+
+> [!quote]- Texto literal: STF, RE 688.267 e ADI 7.331 (como transcritos no PDF Estatais, p. 49)
+> **RE 688.267/CE (STF, 28/2/2024):** "As empresas públicas e as sociedades de economia mista, sejam elas prestadoras de serviço público ou exploradoras de atividade econômica, ainda que em regime concorrencial, têm o dever jurídico de motivar, em ato formal, a demissão de seus empregados concursados, não se exigindo processo administrativo. Tal motivação deve consistir em fundamento razoável, não se exigindo, porém, que se enquadre nas hipóteses de justa causa da legislação trabalhista."
+>
+> **ADI 7.331/DF (STF, julgamento finalizado em 9/5/2024):** "São constitucionais as normas dos incisos I e II do § 2º do art. 17 da Lei 13.303/2016, que impõem vedações à indicação de membros para o Conselho de Administração e para a diretoria de empresas estatais (CF, art. 173, § 1º)."
+
+> [!tip]- Lupa: os números do art. 17
+> - **A ideia em uma frase:** a Lei das Estatais pede experiência (10 ou 4 anos) e afasta quem esteve perto da política (36 meses) ou do negócio (3 anos).
+> - **O passo a passo:**
+>   1. **10 anos** na área; ou **4 anos** em chefia superior, DAS-4, docência ou pesquisa; ou **4 anos** como profissional liberal.
+>   2. Empregado de carreira se livra da exigência só com concurso **+** mais de 10 anos na casa **+** gestão superior.
+>   3. Partido ou campanha: quarentena de **36 meses**. Contrato com a estatal ou o ente: **3 anos**. Parentes: até o **3º grau**, só para a lista do inciso I.
+> - **O erro clássico:** tratar o dirigente como celetista ou estatutário (o vínculo é especial); exigir PAD para demitir empregado de estatal (basta motivação); aplicar o teto à estatal que não depende do ente.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Classificação dos Agentes Públicos]]: empregado público × servidor estatutário.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Estatais)
+> - FGV, TRT-SC 2017 (Analista Judiciário) → empregados regidos pela CLT, com restrições dos servidores; erradas: teto em qualquer caso, acumulação livre, estabilidade após 3 anos (gab. B) (p. 88).
+> - FGV, MP-MS 2013 (Analista) → a SEM criada pela União segue as regras trabalhistas da iniciativa privada; erradas: criada por lei, presidente brasileiro nato, nunca licita (gab. C) (p. 96).
+
+### Estatais: licitações (Lei 13.303)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Regime próprio** (CF, art. 173, § 1º, III): as estatais licitam pela Lei 13.303, não pela Lei 14.133 (antes, pela 8.666). Da 14.133 continuam a valer o **pregão**, os **crimes** (art. 178) e alguns **critérios de desempate** (art. 60) (Estratégia, Estatais, p. 32–33).
+- **Licitação dispensada:** a estatal fica fora de todas as regras de licitação e contratação da Lei 13.303 (p. 33):
+  - **atividade-fim:** comercializar, prestar ou executar diretamente produtos, serviços ou obras do objeto social (a Petrobras não licita para vender petróleo, nem o Banco do Brasil para dar crédito);
+  - **oportunidade de negócio:** escolha do parceiro por suas características particulares, justificada a inviabilidade de competição (parcerias, compra e venda de participação societária, operações no mercado de capitais).
+- **Dispensável e inexigível:** parecidas com as da Lei 14.133, mas a estatal ainda cumpre formalidades mínimas, como a justificativa de preço e a razão da escolha (p. 33).
+- **Dispensa por valor (art. 29, I e II)** (p. 34):
+  - **até R$ 100 mil:** obras e serviços de engenharia;
+  - **até R$ 50 mil:** compras e demais serviços;
+  - o Conselho de Administração pode alterar os valores para refletir a variação de custos (art. 29, § 3º).
+
+> [!tip]- Lupa: dispensa por valor na Lei 13.303 × na Lei 14.133
+> - **A ideia em uma frase:** os números são os mesmos (100 e 50 mil); o que muda é a palavra, a lista e a atualização.
+>
+> | | Lei 13.303 (estatais) | Lei 14.133 |
+> | --- | --- | --- |
+> | Limite | "**até**" R$ 100 mil / R$ 50 mil | "**inferior**" a R$ 100 mil / R$ 50 mil |
+> | Valor maior vale para | obras e serviços de engenharia | também manutenção de veículos |
+> | Atualização | Conselho de Administração pode alterar | anual, por decreto |
+>
+> - **O erro clássico:** dizer que a estatal que vende o próprio produto "dispensa" licitação pelos casos de dispensável (é licitação **dispensada**, fora da lei inteira); aplicar a Lei 14.133 às estatais por inteiro.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: dispensa e inexigibilidade na Lei 14.133, para comparar.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Estatais)
+> - FGV, SEPOG-RO 2017 (Analista de Planejamento) → tese de regime de contratação idêntico para todas as estatais é parcialmente correta: as **exploradoras** de atividade econômica devem ter regras diferenciadas (gab. B) (p. 87).
+> - FGV, Compesa 2016 (Advogado) → **incorreta**: mandatos, avaliação de desempenho e responsabilidade dos administradores "exclusivamente pelo ato constitutivo" (é a lei, art. 173, § 1º, V); certas: sem privilégio fiscal exclusivo, regime privado trabalhista, licitação, subsidiária com autorização legislativa (gab. D) (p. 89).
+
+### Diferenças entre empresa pública e sociedade de economia mista
+- [ ] status [dom:: 0] [peso:: 2]
+- **Só três diferenças:** forma jurídica, composição do capital e foro, este só para as federais (Estratégia, Estatais, p. 35).
+- **Forma** (p. 35):
+  - **SEM:** sempre **sociedade anônima** (Lei 13.303, art. 5º), regida pela Lei das S.A. (Lei 6.404/1976, arts. 235 a 240);
+  - **EP:** qualquer forma admitida em direito, **unipessoal** (um só ente) ou **pluripessoal** (ente dominante + outras pessoas administrativas), até S.A. com capital de entidades públicas;
+  - só a **União** pode criar EP de forma inédita, porque legisla sobre direito civil e comercial (CF, art. 22, I);
+  - Carvalho Filho vê formas incompatíveis com a EP: sociedade em nome coletivo, cooperativa e empresa individual de responsabilidade limitada, típicas de pessoas físicas.
+- **Capital** (p. 37):
+  - **SEM:** público e privado, com a maioria do capital votante do ente ou da entidade da indireta;
+  - **EP:** só público, com a maioria votante do ente instituidor, admitida a participação de outros entes, de autarquias e até de **SEM** (art. 3º, parágrafo único).
+- **Foro** (p. 38):
+  - EP **federal**: Justiça Federal (CF, art. 109, I);
+  - EP estadual ou municipal: Justiça Estadual;
+  - SEM de qualquer ente: Justiça Estadual (Súmula 556 do STF);
+  - SEM com a União como assistente ou opoente: Justiça Federal (Súmula 517 do STF);
+  - relação de trabalho: Justiça do Trabalho.
+- **Empresa supranacional** (Itaipu Binacional): capital de mais de um país, não é EP nem SEM e fica fora da Lei 13.303 e da Lei 14.133 (STJ, RO 275-PR, 2025) (p. 48–49).
+
+> [!quote]- Texto literal: Súmula 517 do STF; STJ, RO 275-PR (como transcritos no PDF Estatais, p. 48–49)
+> **Súmula 517 (STF):** "As sociedades de economia mista só têm foro na Justiça Federal, quando a União intervém como assistente ou opoente."
+>
+> **RO 275-PR (STJ, Segunda Turma, julgado em 4/2/2025):** "A Lei das Estatais (Lei n. 13.303/2016) não incide às empresas supranacionais, condição da Itaipu Binacional."
+
+> [!tip]- Lupa: EP × SEM em três linhas
+> - **A ideia em uma frase:** SEM é sempre S.A., com sócio privado e na Justiça Estadual; EP tem qualquer forma, só dinheiro público e, se federal, Justiça Federal.
+>
+> | | Empresa pública | Sociedade de economia mista |
+> | --- | --- | --- |
+> | Forma | qualquer (até S.A.; inédita, só a União) | só S.A. |
+> | Capital | só público (outros entes, autarquias e até SEM) | público + privado, maioria votante pública |
+> | Foro, se federal | Justiça Federal | Justiça Estadual (Federal se a União intervier) |
+>
+> - **O erro clássico:** "SEM sob forma de S.A. **ou Ltda.**"; "EP não pode ser S.A."; ver capital de SEM numa EP e concluir que ela virou SEM (o capital continua todo público); dizer que a personalidade jurídica ou o controle estatal diferenciam as duas (são iguais).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#As quatro entidades — características comparadas]]: o quadro com as quatro entidades lado a lado.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Estatais)
+> - FGV, SEFIN-RO 2017 (Técnico Tributário) → lei autorizou ente cujo capital só pode ser do instituidor, de outras pessoas de direito público e de entidades da indireta: **empresa pública** (gab. E) (p. 85).
+> - FGV, Inea-RJ 2013 (Técnico) → direito privado, capital exclusivo do governo, exploração de atividade econômica: **empresa pública** (gab. C) (p. 98).
+> - FGV, Badesc 2010 (Advogado) → as duas diferenças fundamentais: **composição do capital e forma jurídica** (gab. A) (p. 99).
+> - FGV, ALEMA 2013 (Advogado) → EP **pode ser pluripessoal**; erradas: vedada a S.A., subordinada ao ente criador, sem licitação nem concurso, direito público (gab. C) (p. 100).
 
 ## - Parcerias Público-Privadas (Lei nº 11.079/2004).
 - [ ] status [dom:: 2] [peso:: 2]
