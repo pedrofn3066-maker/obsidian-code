@@ -1,6 +1,6 @@
 # Erros · Direito Previdenciário
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-187791046
 T | 08/12 05:52 · até 2026: R$ 81 mil e 1 empregado; 2027: R$ 110 mil e 2; 2028: R$ 140 mil |
@@ -14,7 +14,11 @@ I | Você marcou A; gabarito D. Causa: chute. A LC 238/2026 amplia o MEI em duas
 
 ^learnkit-180913884
 T | 08/12 11:12 · CAPs foram absorvidas pelos IAPs décadas antes do INSS; Eloy Chaves = ferroviários |
-MCQ | Em 24 de janeiro de 2023, a Previdência Social brasileira comemorou 100 anos. Sobre sua origem e evolução, avalie. I. A "Lei Eloy Chaves" não foi o primeiro instrumento normativo a produzir algum tipo de amparo a trabalhadores nacionais. II. As Caixas de Aposentadorias e Pensões, na forma original, perduraram até a criação do INSS. III. O modelo original da "Lei Eloy Chaves" era voltado especialmente aos trabalhadores da indústria têxtil, sem outras categorias. Está correto apenas o que se afirma em |
+MCQ | Em 24 de janeiro de 2023, a Previdência Social brasileira comemorou 100 anos. Sobre sua origem e evolução, avalie.
+I. A "Lei Eloy Chaves" não foi o primeiro instrumento normativo a produzir algum tipo de amparo a trabalhadores nacionais.
+II. As Caixas de Aposentadorias e Pensões, na forma original, perduraram até a criação do INSS.
+III. O modelo original da "Lei Eloy Chaves" era voltado especialmente aos trabalhadores da indústria têxtil, sem outras categorias.
+Está correto apenas o que se afirma em |
 A | (A) I. |
 O | (B) II. |
 O | (C) I e II. |
@@ -24,7 +28,11 @@ I | Você marcou C; gabarito A. Causa: não sabia. Só a I está certa. A II err
 
 ^learnkit-361573935
 T | 08/12 11:12 · cobertura = riscos, atendimento = pessoas; seletividade = escolha, distributividade = entrega |
-MCQ | Avalie as afirmativas sobre os princípios da seguridade social. I. A uniformidade refere-se aos eventos cobertos, e a equivalência, ao valor dos benefícios e à qualidade dos serviços, sem exigir igualdade matemática absoluta entre populações urbanas e rurais. II. A universalidade da cobertura diz respeito às pessoas alcançadas, e a do atendimento, aos riscos sociais protegidos. III. A seletividade atua na entrega das prestações, priorizando quem mais necessita. Está correto apenas o que se afirma em |
+MCQ | Avalie as afirmativas sobre os princípios da seguridade social.
+I. A uniformidade refere-se aos eventos cobertos, e a equivalência, ao valor dos benefícios e à qualidade dos serviços, sem exigir igualdade matemática absoluta entre populações urbanas e rurais.
+II. A universalidade da cobertura diz respeito às pessoas alcançadas, e a do atendimento, aos riscos sociais protegidos.
+III. A seletividade atua na entrega das prestações, priorizando quem mais necessita.
+Está correto apenas o que se afirma em |
 A | (D) I. |
 O | (A) II. |
 O | (B) III. |

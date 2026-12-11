@@ -1,6 +1,6 @@
 # Erros · Macro
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-876961105
 T | 28/10 · Função consumo: c1 é a inclinação, e c1 menor que 1 gera poupança |
@@ -52,16 +52,6 @@ O | (C) o poder de mercado das firmas, somado a preços rígidos, gera relação
 O | (E) o salário real efetivo sempre iguala o de equilíbrio, e a OA é horizontal no longo prazo. |
 I | Você marcou C; gabarito D. Causa: chute. Lucas é da escola das expectativas racionais: preços flexíveis, sem rigidez. A OA de curto prazo sobe porque o produtor confunde alta geral de preços com alta do seu preço: ele acompanha bem o que vende e mal o resto (informação imperfeita). Rigidez de preços (A, C) é explicação keynesiana/novo-keynesiana, não de Lucas. Fonte: cofre `MATERIAS/P1 - Macro Economia.md:810`, `:1102` (p. 14, 19–20). [[P1 - Macro Economia#- Curva de Phillips.]] |
 
-^learnkit-465540205
-T | 11/11 · poupança externa = déficit em TC; armadilha perde o canal dos juros |
-MCQ | Sobre o modelo macroeconômico tradicional e as políticas monetária e fiscal, é correto afirmar que |
-A | (E) a poupança externa equivale ao déficit em transações correntes. |
-O | (A) mais gasto do governo eleva a renda e reduz os juros de equilíbrio. |
-O | (B) maior incerteza na economia reduz os juros e a renda de equilíbrio. |
-O | (C) mais oferta de moeda reduz os juros e a renda de equilíbrio. |
-O | (D) na armadilha da liquidez, a política monetária perde o efeito pelo canal do câmbio. |
-I | Você marcou D; gabarito E. Causa: chute. A poupança externa é o saldo em transações correntes com sinal trocado: déficit em TC = o resto do mundo poupou para nós (−TC = S_ext). A D erra o canal: na armadilha da liquidez a moeda nova é retida e os juros não caem; o canal perdido é o dos juros (modelo de economia fechada, sem câmbio). Fonte: cofre `MATERIAS/P1 - Macro Economia.md:501`, `:607`, `:697`. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
-
 ^learnkit-178381260
 T | 11/11 · aumento de salários desloca a OA para a esquerda |
 MCQ | Desloca a curva de oferta agregada para a esquerda: |
@@ -101,16 +91,6 @@ O | (B) elevação de impostos. |
 O | (C) redução dos gastos públicos. |
 O | (E) redução das exportações. |
 I | Você marcou A; gabarito D. Despesa abaixo do pleno emprego = a economia produz menos do que pode (falta demanda, hiato recessivo). A política coerente expande a DA: estímulo ao consumo (gasto autônomo maior). Juro maior desloca a DA para a esquerda: aprofunda o problema. As cinco alternativas, menos a D, são contracionistas. Fonte: cofre `MATERIAS/P1 - Macro Economia.md:801`–`806` (p. 8–12). [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] |
-
-^learnkit-554563866
-T | 02/12 15:58 · poupança externa positiva = déficit em transações correntes |
-MCQ | Em economia aberta, a poupança externa corresponde: |
-A | (A) ao saldo em transações correntes com sinal invertido: é positiva quando o país tem déficit em transações correntes. |
-O | (B) ao estoque de reservas internacionais do país. |
-O | (C) ao superávit em transações correntes. |
-O | (D) ao saldo da balança comercial (exportações menos importações). |
-O | (E) à variação dos ativos de reserva no período. |
-I | Você marcou C; gabarito A. Poupança externa é a poupança do **resto do mundo** que financia o país: −TC = S_ext. Há poupança externa positiva quando o país gasta mais do que recebe nas transações correntes, isto é, com **déficit**. **(C)** inverte o sinal: superávit em TC é poupança externa **negativa** (o país financia o resto do mundo). Fonte: `MATERIAS/P1 - Macro Economia.md:504` · `:164`. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
 
 ^learnkit-266357211
 T | 02/12 15:58 · BP registra a variação das reservas; a PII, o estoque |

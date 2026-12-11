@@ -1,6 +1,6 @@
 # Erros · Legislação Aduaneira
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-254871820
 T | 08/12 09:58 · controle da repartição da jurisdição do local; extensão da zona primária |
@@ -102,16 +102,6 @@ O | (D) A zona primária é demarcada por ato do Ministro da Fazenda, na orla ma
 O | (E) O território aduaneiro compreende apenas as áreas alfandegadas, por onde entram e saem mercadorias. |
 I | Você marcou A; gabarito C. Causa: chute. A zona primária muda de forma conforme o lugar: no **porto** é área terrestre ou aquática, contínua ou descontínua; no **aeroporto** e no ponto de fronteira, só terrestre. **(A)** levou o desenho do porto para o aeroporto. (B) erra porque a ZPE é zona primária só **para efeito de controle** e integra a secundária; (D) descreve a zona de vigilância; (E) esquece que o território aduaneiro é todo o território nacional. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md` (Território aduaneiro, art. 3º, I e II, §1º) · RA, art. 3º. [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]] |
 
-^learnkit-236282448
-T | 10/12 10:47 · sinistro com documentos: unidade do domicílio da matriz |
-MCQ | Os arquivos da Importadora Ômega Ltda. foram furtados. Entre eles estavam as faturas comerciais e os contratos de câmbio de importações feitas três anos antes. Sobre a guarda desses documentos e a providência diante do sinistro, é correto afirmar que |
-A | (A) a empresa deve comunicar o furto por escrito, em 48 horas, à unidade de fiscalização aduaneira que jurisdiciona o domicílio da matriz, com a prova do registro da ocorrência. |
-O | (B) a empresa deve comunicar o furto por escrito, em 24 horas, à unidade de fiscalização aduaneira que jurisdiciona o domicílio da matriz, com a prova do registro da ocorrência. |
-O | (C) a comunicação pode ser feita por qualquer meio, inclusive verbal, em 48 horas, à unidade de fiscalização aduaneira. |
-O | (D) a comunicação deve ser feita, em 48 horas, à unidade aduaneira com jurisdição sobre o local em que ocorreu o furto. |
-O | (E) a obrigação de guardar os documentos pelo prazo decadencial alcança o importador, o exportador e o adquirente por conta e ordem, mas não o despachante aduaneiro nem o transportador. |
-I | Você marcou D; gabarito A. Causa: chute. Perdeu documentos por sinistro: comunicação por escrito, em 48 horas, à unidade que jurisdiciona o domicílio da matriz, com a prova do registro da ocorrência. A D erra só o destino: não é a unidade do local do furto, é a da matriz do sujeito passivo, que é quem fiscaliza a empresa. O prazo (48 horas) e a forma escrita você já tinha. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:464 e 477 · RA, art. 18, § 2º. [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]] |
-
 ^learnkit-493822764
 T | 10/12 12:12 · prazo do REPEX: 90 dias, uma prorrogação |
 MCQ | A Petro Sul Ltda., habilitada pela RFB e autorizada pela ANP, admitiu petróleo bruto no REPEX. Sobre esse regime, é correto afirmar que |
@@ -121,3 +111,12 @@ O | (C) o abastecimento de embarcações estrangeiras em viagem internacional co
 O | (D) o regime só se extingue com a exportação do próprio produto importado; produto nacional equivalente não serve. |
 O | (E) o regime suspende apenas o Imposto de Importação, sem alcançar o PIS/PASEP-Importação e a COFINS-Importação. |
 I | Você marcou B; gabarito A. Causa: exceção. O REPEX tem prazo próprio: 90 dias, prorrogável uma única vez por igual período, contado do desembaraço de admissão. A B traz a regra geral dos regimes especiais (até 1 ano, prorrogável até 5), que você acertou na R5 e transportou para cá: o regime específico com prazo próprio afasta a regra geral. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+
+T | 11/12 15:05 · termo inicial do prazo do REPEX |
+MCQ | A Petrol Sul, habilitada pela RFB e autorizada pela ANP, admitiu óleo diesel no REPEX. Sobre o prazo e a extinção do regime, é correto afirmar que: |
+A | (D) o prazo é de 90 dias contados do desembaraço de admissão, prorrogável uma única vez por igual período. |
+O | (A) o prazo é de 1 ano, prorrogável até o limite de 5 anos. |
+O | (B) o prazo é de 90 dias, prorrogável sucessivamente enquanto houver compromisso de exportação. |
+O | (C) o prazo é de 90 dias contados do registro da declaração de importação, prorrogável uma vez. |
+O | (E) o prazo é de 90 dias, e abastecer embarcação estrangeira em viagem internacional vale como exportação para extinguir o regime. |
+I | Você marcou C; gabarito D. Causa: não sabia. O REPEX dura 90 dias, prorrogável uma única vez por igual período, e o relógio começa no desembaraço aduaneiro de admissão, não no registro da declaração. A C acertou o prazo e a prorrogação, mas trocou o termo inicial. Repare que a regra dos acréscimos no prazo descumprido conta do registro da admissão (art. 468, § 3º): é aí que mora a confusão. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |

@@ -1,6 +1,6 @@
 # Erros · Direito Administrativo
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-671232335
 T | 21/09 19:14 · Aplicação da lei (art. 3º) |
@@ -293,7 +293,6 @@ O | (C) 15 dias úteis. |
 O | (E) 35 dias úteis. |
 I | Você marcou E; gabarito D. Causa: chute. O par do art. 55, II vale para serviços e obras julgados por menor preço ou maior desconto: comum 10 dias úteis; especial 25 dias úteis, inclusive obra especial de engenharia. **(E)** voltou ao 35, que é da semi-integrada e das hipóteses residuais (e da técnica e preço, inciso IV). Maior desconto tem o mesmo prazo do menor preço. Fonte: `MATERIAS/P1 - Direito Administrativo.md:3306-3309` (Lei 14.133/2021, art. 55, II, a, b e d). [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] |
 
-^learnkit-488208330
 ^learnkit-125225913
 T | 30/11 21:06 · Serviços e fornecimentos contínuos (incl. software) têm prazo inicial de até 5 anos |
 MCQ | Determinado órgão público estadual pretende celebrar contrato administrativo para fornecimento de plataforma de segurança cibernética com suporte técnico contínuo e especializado 24x7 pelo prazo inicial de 36 meses. De acordo com a Lei nº 14.133/2021 (art. 106), esse prazo de vigência inicial é |

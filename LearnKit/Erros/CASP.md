@@ -1,6 +1,6 @@
 # Erros · CASP
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-634058921
 T | 24/10 · contrato oneroso: o contrato a executar só entra se for oneroso, e o impairment vem antes da provisão |
@@ -134,7 +134,11 @@ I | Você marcou A; gabarito B. A natureza orçamentária tem duas classes: 5 (c
 
 ^learnkit-196694379
 T | 29/11 19:36 · transferências recebidas são fluxo operacional |
-MCQ | Um ente público teve quatro fluxos de caixa: I. recebimento de transferências intergovernamentais; II. aquisição de imobilizado; III. amortização do principal de empréstimo contraído; IV. pagamento dos juros desse empréstimo. As atividades são, respectivamente: |
+MCQ | Um ente público teve quatro fluxos de caixa:
+I. recebimento de transferências intergovernamentais;
+II. aquisição de imobilizado;
+III. amortização do principal de empréstimo contraído;
+IV. pagamento dos juros desse empréstimo. As atividades são, respectivamente: |
 A | (A) operacional, investimento, financiamento e operacional. |
 O | (B) operacional, investimento, financiamento e financiamento. |
 O | (C) financiamento, investimento, financiamento e operacional. |
@@ -144,30 +148,14 @@ I | Você marcou C; gabarito A. Causa: chute. No setor público, transferências
 
 ^learnkit-832812746
 T | 08/12 16:24 · banco e agência de risco não são usuários primários |
-MCQ | A prestação de contas do Estado Épsilon recebe pedidos de: I. associação de moradores usuária de escola estadual; II. banco de fomento que avalia a capacidade de pagamento de um financiamento; III. agência de risco contratada por investidores; IV. deputado estadual que acompanha as políticas públicas em nome dos cidadãos. São usuários primários dos RCPG (FCC · SEFAZ-CE 2026, reescrita em estilo FGV) |
+MCQ | A prestação de contas do Estado Épsilon recebe pedidos de:
+I. associação de moradores usuária de escola estadual;
+II. banco de fomento que avalia a capacidade de pagamento de um financiamento;
+III. agência de risco contratada por investidores;
+IV. deputado estadual que acompanha as políticas públicas em nome dos cidadãos. São usuários primários dos RCPG (FCC · SEFAZ-CE 2026, reescrita em estilo FGV) |
 A | (A) I e IV. |
 O | (B) I e II. |
 O | (C) II e III. |
 O | (D) I, II e IV. |
 O | (E) I, II, III e IV. |
 I | Você marcou C; gabarito A. Causa: não sabia. O RCPG é feito para quem não pode exigir relatório sob medida: os **usuários de serviços** (cidadão, associação de moradores) e os **provedores de recursos**, mais os seus **representantes** (o Legislativo). Quem tem força para pedir informação específica (banco credor, agência de risco, analistas, mídia) usa o RCPG, mas não é para ele que o RCPG é feito. **(C)** escolheu justamente os dois técnicos, que ficam de fora. Fonte: `MATERIAS/P2 - CASP.md:159` · FCC 2026 SEFAZ-CE Q69. [[P2 - CASP#- NBC TSP - Estrutura Conceitual]] |
-
-^learnkit-551800187
-T | 09/12 10:57 · RCPG é feito para usuários de serviços e provedores de recursos |
-MCQ | Segundo a Estrutura Conceitual das NBC TSP, os relatórios contábeis de propósito geral (RCPG) são elaborados, primariamente, para |
-A | (A) os usuários de serviços e os provedores de recursos, bem como seus representantes. |
-O | (B) os analistas financeiros e as agências de classificação de risco. |
-O | (C) as entidades de auditoria, que avaliam a gestão da entidade. |
-O | (D) a mídia, que divulga a informação ao cidadão. |
-O | (E) exclusivamente os credores privados da entidade. |
-I | Você marcou D; gabarito A. O RCPG é feito para quem recebe o serviço e quem banca o setor público: usuários de serviços e provedores de recursos, mais seus representantes (o Legislativo). **(D)** a mídia usa a informação, mas não é para ela que o RCPG é feito; o mesmo vale para analistas, agências de risco e auditoria. Fonte: `MATERIAS/P2 - CASP.md:159` · NBC TSP Estrutura Conceitual. [[P2 - CASP#RCPG — Relatório Contábil de Propósito Geral]] |
-
-^learnkit-962524954
-T | 10/12 05:44 · usuários primários dos RCPG incluem o Legislativo; agência de risco não |
-MCQ | O Município de Lagoa Azul divulgou seus Relatórios Contábeis de Propósito Geral (RCPG). Considere os seguintes interessados: I. a Câmara Municipal; II. a associação de moradores que usa os serviços de saúde do Município; III. um jornal regional que acompanha as contas públicas; IV. uma agência de classificação de risco. Segundo a Estrutura Conceitual do setor público, são usuários primários dos RCPG apenas: |
-A | (B) I e II. |
-O | (A) I. |
-O | (C) I, II e III. |
-O | (D) II e IV. |
-O | (E) I, II, III e IV. |
-I | Você marcou D; gabarito B. Causa: não sabia. O RCPG é feito para usuários de serviços e provedores de recursos, e seus representantes. A Câmara Municipal entra como representante dos usuários (Legislativo). Mídia e agências de risco usam a informação, mas o RCPG não é feito para elas. Você marcou D: tirou a Câmara e pôs a agência de risco, invertendo os dois papéis. Fonte: MATERIAS/P2 - CASP.md:159. [[P2 - CASP#RCPG — Relatório Contábil de Propósito Geral]] |

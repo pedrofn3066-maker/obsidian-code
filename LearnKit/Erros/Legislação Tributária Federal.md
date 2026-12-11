@@ -1,26 +1,20 @@
 # Erros · Legislação Tributária Federal
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-497133067
 T | 07/12 11:28 · consumidor final é contribuinte de fato, não de direito |
-MCQ | Analise as afirmativas: I. O IPI é extrafiscal por vocação, com alíquotas próprias por produto na TIPI. II. No IPI, o contribuinte de direito é o consumidor final, que suporta o ônus. III. A redução a zero do IPI prevista na LC 214/2025 para produtos ligados à ZFM não alcança os bens de tecnologia da informação e comunicação. Está correto apenas o que se afirma em: |
+MCQ | Analise as afirmativas:
+I. O IPI é extrafiscal por vocação, com alíquotas próprias por produto na TIPI.
+II. No IPI, o contribuinte de direito é o consumidor final, que suporta o ônus.
+III. A redução a zero do IPI prevista na LC 214/2025 para produtos ligados à ZFM não alcança os bens de tecnologia da informação e comunicação.
+Está correto apenas o que se afirma em: |
 A | (D) I e III. |
 O | (A) I. |
 O | (B) II. |
 O | (C) I e II. |
 O | (E) II e III. |
 I | Você marcou B; gabarito D. Causa: não sabia. O IPI é tributo indireto: quem recolhe (contribuinte de direito, o industrial) não é quem suporta o ônus (o consumidor final, contribuinte de fato). Por isso II é falsa. I é verdadeira (extrafiscal, TIPI) e III também (LC 214/2025, art. 454, § 2º: a redução não alcança bens de TIC). **(B)** marcou só a afirmativa falsa. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:37` · PDF (2. IPI – Parte 1, p. 3–4). [[P2 - Legislação Tributária Federal#IPI: características e a Reforma Tributária (ADCT, art. 126, III)]] |
-
-^learnkit-777551956
-T | 07/12 11:55 · pensão por moléstia profissional não é isenta; AVC fora do rol |
-MCQ | Analise as afirmativas: I. É isenta a pensão recebida por viúva portadora de moléstia profissional. II. É isenta a aposentadoria de portador de esclerose múltipla, ainda que a doença tenha sido contraída depois da aposentadoria. III. O acidente vascular cerebral (AVC) está no rol de doenças graves que dão isenção. Está correto apenas o que se afirma em: |
-A | (B) II. |
-O | (A) I. |
-O | (C) III. |
-O | (D) I e II. |
-O | (E) I e III. |
-I | Você marcou E; gabarito B. Causa: não sabia. Só II é verdadeira. A isenção da pensão cobre as doenças graves exceto a moléstia profissional (I falsa, pegadinha da FGV ATRFB 2023). Vale mesmo para doença contraída depois da aposentadoria (II). O rol é taxativo e não inclui AVC (III falsa). **(E)** aceitou o AVC. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1819` · PDF (7. IRPF – Parte 2, p. 12–13). [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]] |
 
 ^learnkit-344177038
 T | 07/12 21:44 · tabelião e leiloeiro: IRPF obrigatório como trabalho não assalariado |
@@ -72,16 +66,6 @@ O | (C) nascem na entrega do produto ao comprador, de forma definitiva. |
 O | (E) nascem na contratação, sob condição suspensiva, e se aperfeiçoam com a entrega. |
 I | Você marcou E; gabarito D. Causa: não sabia. Os efeitos já nascem na contratação e caem se o pagamento não vier: é condição resolutória (desfaz o que já valia), não suspensiva (que impediria de valer). Aperfeiçoam-se com o recebimento integral, não com a entrega. **(E)** troca as duas coisas. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:208` · RIPI, art. 19, § 2º. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
 
-^learnkit-870639876
-T | 09/12 11:23 · pensão é isenta nas doenças graves do rol, exceto moléstia profissional, mesmo se a doença vier depois (reincidente) |
-MCQ | Marta recebe pensão e é portadora de doença grave. Sobre a isenção do imposto de renda dessa pensão, é **correto** afirmar que |
-A | (A) alcança as doenças graves listadas para a aposentadoria, exceto a moléstia profissional, ainda que a doença tenha surgido depois da concessão da pensão. |
-O | (B) alcança todas as doenças graves listadas para a aposentadoria, inclusive a moléstia profissional. |
-O | (C) só alcança a doença preexistente à concessão da pensão. |
-O | (D) exige que o laudo demonstre sintomas atuais ou recidiva da doença para manter a isenção. |
-O | (E) estende-se aos rendimentos de trabalho que Marta receba como empregada. |
-I | Você marcou B; gabarito A. Causa: não sabia. A pensão segue o rol da aposentadoria com uma exceção: a moléstia profissional (faz sentido: moléstia *profissional* é do trabalhador, não do pensionista). E vale mesmo que a doença tenha sido contraída após a concessão da pensão. **(B)** apagou a exceção. Reincidente de 07/12. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1820` · RIR/2018, art. 35, II, c. [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]] |
-
 ^learnkit-130253026
 T | 09/12 16:54 · só optam o comerciante que vende bens de produção a industriais ou revendedores e a cooperativa de venda em comum de bens de produção |
 MCQ | Pode optar pela equiparação a estabelecimento industrial, para o IPI, |
@@ -132,16 +116,6 @@ O | (C) tem rol fixo, que só pode ser alterado por lei. |
 O | (E) permite incluir no rol, por decreto, produtos de qualquer alíquota. |
 I | Você marcou C; gabarito D. Causa: chute. A equiparação do art. 10 só existe quando há vínculo entre adquirente e remetente (controladoras, controladas, coligadas, interligadas ou interdependentes): o vínculo é o que permite a manobra para reduzir a arrecadação. **(C)** erra porque o rol muda **por decreto**, que pode excluir produtos ou incluir os de alíquota igual ou superior a 15% (daí a E também errar). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:738` · RIPI, art. 10. [[P2 - Legislação Tributária Federal#IPI: atacadista de empresa interligada (RIPI, art. 10)]] |
 
-^learnkit-250648322
-T | 10/12 05:59 · doença grave contraída depois da aposentadoria ou pensão também isenta |
-MCQ | Sobre a isenção do IRPF dos portadores de doença grave, assinale a afirmativa correta. |
-A | (A) A aposentadoria de portador de cardiopatia grave é isenta, ainda que a doença tenha surgido depois da aposentadoria. |
-O | (B) A pensão de portador de moléstia profissional é isenta, assim como a aposentadoria. |
-O | (C) A isenção não alcança a doença contraída depois da concessão da pensão. |
-O | (D) Segundo a Súmula 627 do STJ, a manutenção da isenção exige sintomas contemporâneos ou recidiva da doença. |
-O | (E) A isenção alcança também o salário do portador que continua trabalhando na ativa. |
-I | Você marcou C; gabarito A. Causa: chute. A isenção olha para a doença no momento do pagamento, não para quando ela surgiu: vale mesmo que contraída depois da aposentadoria, reforma ou concessão da pensão. Você marcou C, que exige a doença antes do benefício. A única restrição da pensão é outra: não isenta a moléstia profissional. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:1818 · RIR/2018, art. 35, II, b. [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]] |
-
 ^learnkit-157817843
 T | 10/12 06:12 · só optam o comerciante de bens de produção e a cooperativa de venda em comum |
 MCQ | Segundo o RIPI, podem optar pela equiparação a estabelecimento industrial: |
@@ -161,3 +135,25 @@ O | (B) só é equiparada a estabelecimento industrial se adquirir os produtos d
 O | (D) só é equiparada a estabelecimento industrial se as vendas por atacado excederem 20% do total no semestre civil. |
 O | (E) só é equiparada a estabelecimento industrial se adquirir os produtos de estabelecimento importador. |
 I | Você marcou A; gabarito C. Causa: chute. Em alguns produtos a lei leva o IPI até o atacado, mesmo sem industrialização: é a equiparação por produto. Joias, pérolas, pedras e metais preciosos (posições 71.01 a 71.16) entram para qualquer atacadista, sem exigir que compre de industrial da mesma firma. A A aplica a regra geral (comerciante não é contribuinte) e ignora a exceção do inciso VI. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:687 · RIPI, art. 9º, VI. [[P2 - Legislação Tributária Federal#IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)]] |
+
+T | 11/12 15:05 · opção pela equiparação não é irretratável |
+MCQ | Considere as afirmativas sobre a equiparação a estabelecimento industrial no IPI.
+I. A cooperativa que se dedica à venda em comum de bens de produção recebidos dos associados pode optar pela equiparação.
+II. O atacadista de pérolas, pedras e metais preciosos só é equiparado a industrial quando adquire os produtos de estabelecimento da mesma firma.
+III. Feita a opção pela equiparação, ela é irretratável.
+Está correto o que se afirma em: |
+A | (B) I, apenas. |
+O | (A) I, II e III. |
+O | (C) II, apenas. |
+O | (D) I e III, apenas. |
+O | (E) II e III, apenas. |
+I | Você marcou D; gabarito B. Causa: exceção. A equiparação **por opção** é uma escolha que o estabelecimento pode desfazer: a desistência se formaliza do mesmo jeito que a opção, por alteração cadastral no CNPJ (RIPI, art. 12, parágrafo único). Não há regra de irretratabilidade nem de permanência pelo ano-calendário. A afirmativa III é falsa; a I é verdadeira (art. 11, II) e a II é falsa (o atacadista de pérolas é equiparado sem a exigência da mesma firma). Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:784 e 794 · RIPI, art. 12. [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] |
+
+T | 11/12 15:18 · equiparação do art. 10 exige vínculo entre as empresas |
+MCQ | A Distribuidora Alfa, estabelecimento atacadista, compra da Beta Indústria produtos relacionados no Anexo III da Lei 7.798/1989. Para que Alfa seja equiparada a estabelecimento industrial com base nessa aquisição, é necessário que: |
+A | (D) Alfa e Beta sejam controladora e controlada, coligadas, interligadas ou interdependentes. |
+O | (A) Alfa revenda os produtos exclusivamente a consumidor final. |
+O | (B) os produtos tenham alíquota igual ou superior a 15%, independentemente de vínculo entre as empresas. |
+O | (C) Alfa e Beta sejam estabelecimentos da mesma firma. |
+O | (E) Alfa faça a opção pela equiparação mediante alteração cadastral no CNPJ. |
+I | Você marcou A; gabarito D. Causa: chute. O atacadista que compra produtos do Anexo III da Lei 7.798/1989 de industrial (ou de equiparado dos incisos I a V do art. 9º) só é equiparado quando adquirente e remetente têm vínculo: controladoras ou controladas, coligadas, interligadas ou interdependentes. A razão é evitar que empresas ligadas joguem o valor para a etapa do atacado e reduzam o IPI. O destino da revenda (consumidor final) não é requisito. Os 15% são a condição para o decreto incluir produto no rol, não para a equiparação. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:737-739 e 744 · RIPI, art. 10, § 1º. [[P2 - Legislação Tributária Federal#IPI: atacadista de empresa interligada (RIPI, art. 10)]] |

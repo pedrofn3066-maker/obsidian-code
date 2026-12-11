@@ -9,7 +9,7 @@
       "workspaceContentZoom": 1,
       "githubStars": {
         "count": 189,
-        "fetchedAt": 1796918237762
+        "fetchedAt": 1797012767754
       },
       "enableAnimations": true,
       "themePreset": "glass",
@@ -172,7 +172,7 @@
       "revealMode": "group"
     },
     "readingView": {
-      "preset": "flashcards",
+      "preset": "classic",
       "advancedEnabled": false,
       "layout": "masonry",
       "cardMode": "flip",
@@ -181,7 +181,7 @@
         "question": true,
         "options": false,
         "answer": true,
-        "info": false,
+        "info": true,
         "groups": false,
         "edit": false
       },
@@ -193,7 +193,7 @@
       "cardAccentLight": "",
       "cardAccentDark": "",
       "fontSize": 0.9,
-      "activeMacro": "flashcards",
+      "activeMacro": "classic",
       "macroConfigs": {
         "flashcards": {
           "fields": {
@@ -201,7 +201,7 @@
             "question": true,
             "options": false,
             "answer": true,
-            "info": false,
+            "info": true,
             "groups": false,
             "edit": false,
             "labels": false,
@@ -228,12 +228,12 @@
         },
         "classic": {
           "fields": {
-            "title": true,
+            "title": false,
             "question": true,
             "options": true,
             "answer": true,
             "info": true,
-            "groups": true,
+            "groups": false,
             "edit": true,
             "labels": true,
             "displayAudioButton": true,

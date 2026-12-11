@@ -1,6 +1,6 @@
 # Erros · Direito Financeiro
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-571323798
 T | 11/10 · LOA na CF: vedação de iniciar programas ou projetos fora da LOA |
@@ -41,35 +41,14 @@ O | (D) A Ciência das Finanças estuda também aspectos políticos, econômicos
 O | (E) O Direito Financeiro regula a atividade financeira do Estado depois da escolha política do legislador. |
 I | Você marcou D; gabarito B. A Ciência das Finanças **não se restringe** a receitas e despesas: tem o **mesmo objeto** do Direito Financeiro (receita, despesa, orçamento e crédito público). Por isso a (B) é a afirmação falsa. **(D)** é **verdadeira**: a Ciência das Finanças estuda a atividade financeira inclusive em seus aspectos políticos, econômicos e sociais. Você marcou uma afirmação certa num item que pedia a incorreta. **(A)**, **(C)** e **(E)** também são verdadeiras. Fonte: nota `MATERIAS/P1 - Direito Financeiro.md:70-72` (doutrina: Harada; Petter; sem texto literal de lei).. [[P1 - Direito Financeiro#A Atividade Financeira do Estado]] |
 
-^learnkit-757625072
-T | 28/11 18:37 · global = valor conhecido e parcelado; estimativo = valor indeterminável; ordinário = uma vez |
-MCQ | Três despesas: (1) contrato de manutenção de informática, de valor conhecido, pago conforme as manutenções; (2) conta de energia, de valor que não se pode determinar; (3) compra de material de consumo paga de uma só vez. Os empenhos são, **respectivamente**, |
-A | (D) global, estimativo e ordinário. |
-O | (A) estimativo, global e ordinário. |
-O | (B) ordinário, estimativo e global. |
-O | (C) global, ordinário e estimativo. |
-O | (E) estimativo, ordinário e global. |
-I | Você marcou B; gabarito D. Duas perguntas resolvem: o valor é conhecido? e é pago de uma vez? Valor conhecido e parcelado é global (o contrato de manutenção); valor que não se pode determinar é estimativo (energia); valor conhecido pago de uma só vez é ordinário (material de consumo). **(B)** chamou o contrato parcelado de ordinário e a compra única de global. Fonte: `MATERIAS/P1 - Direito Financeiro.md:1020` a `:1022` · Lei 4.320/64, art. 60. [[P1 - Direito Financeiro#Estágios da despesa]] |
-
-^learnkit-382143904
-T | 28/11 19:06 · global = contratual e parcelada (2º erro no dia) |
-MCQ | Pela Lei 4.320/64, o empenho **global** é permitido para |
-A | (A) despesas contratuais e outras, sujeitas a parcelamento. |
-O | (B) despesas cujo montante não se possa determinar. |
-O | (C) despesas de valor conhecido, pagas de uma só vez. |
-O | (D) despesas de urgência, com empenho contemporâneo. |
-O | (E) despesas extraorçamentárias, como a devolução de cauções. |
-I | Você marcou C; gabarito A. O nome engana: global não é a compra feita "de uma vez". É o contrato com valor conhecido e sujeito a parcelamento: empenha-se o total e paga-se em parcelas, conforme a execução. A despesa de valor conhecido paga de uma só vez (**C**) é a do empenho ordinário, que a lei nem nomeia. Fonte: `MATERIAS/P1 - Direito Financeiro.md:1021` · Lei 4.320/64, art. 60, § 3º. [[P1 - Direito Financeiro#Estágios da despesa]] |
-
-^learnkit-283058893
-T | 29/11 06:44 · valor conhecido e pago em parcelas = empenho global |
-MCQ | Um órgão contrata suporte técnico de informática por valor total conhecido, pago conforme as manutenções ocorrem ao longo do contrato. Pela Lei 4.320/64, a modalidade de empenho adequada é o empenho |
-A | (C) global, porque o valor é conhecido e a despesa está sujeita a parcelamento. |
-O | (A) estimativo, porque o valor de cada parcela depende das manutenções realizadas. |
-O | (B) ordinário, porque o valor total do contrato já é conhecido. |
-O | (D) dispensado, pois o contrato substitui a nota de empenho. |
-O | (E) estimativo, porque toda despesa contratual de execução continuada é empenhada por estimativa. |
-I | Você marcou B; gabarito C. Duas perguntas decidem a modalidade: o valor é conhecido? e é pago de uma vez? Valor conhecido + pago de uma só vez = ordinário; valor conhecido + sujeito a parcelamento = global; valor que não se pode determinar = estimativo. A marcada (B) acerta que o valor é conhecido, mas ignora o parcelamento: o ordinário é pago de uma vez. Fonte: MATERIAS/P1 - Direito Financeiro.md:1022 a :1025 · Lei 4.320/64, art. 60, §§ 2º e 3º. [[P1 - Direito Financeiro#Estágios da despesa]] |
+T | 28/11 19:06 · vedado; admite-se parcela contratual na vigência, com cautelas ou garantias |
+MCQ | Sobre o pagamento antecipado (Decreto 93.872/86), é **correto** afirmar: |
+A | (C) não é permitido, mas admite-se o pagamento de parcela contratual na vigência do contrato, na forma nele prevista, com as cautelas ou garantias indispensáveis. |
+O | (A) é a regra para serviços de utilidade pública. |
+O | (B) é livre, desde que haja empenho prévio. |
+O | (D) é permitido para material e obra, mas vedado para serviços. |
+O | (E) dispensa a liquidação, que é feita no exercício seguinte. |
+I | Você marcou E; gabarito C. Causa: chute. A regra é não pagar antes de receber (o pagamento só vem depois da liquidação). A exceção é estreita: parcela contratual na vigência do contrato, na forma nele prevista, com as indispensáveis cautelas ou garantias. **(E)** inventa dispensa de liquidação; a ordem empenho → liquidação → pagamento não se quebra. Fonte: `MATERIAS/P1 - Direito Financeiro.md:1067` · Decreto 93.872/86, art. 38. [[P1 - Direito Financeiro#Estágios da despesa]] |
 
 ^learnkit-194499652
 T | 29/11 10:32 · juros e privatização ficam fora do primário |
@@ -93,7 +72,13 @@ I | Você marcou D; gabarito E. Causa: chute. Receita financeira é a que cria o
 
 ^learnkit-567781681
 T | 29/11 19:36 · juros recebidos são financeiros; alienação de bens comum é primária |
-MCQ | Na apuração do resultado primário da União, são receitas primárias: I. dividendos recebidos de estatais; II. juros de aplicações financeiras; III. alienação de bens (não ligada a crédito ou dívida); IV. operação de crédito; V. concessões. Estão corretos apenas os itens: |
+MCQ | Na apuração do resultado primário da União, são receitas primárias:
+I. dividendos recebidos de estatais;
+II. juros de aplicações financeiras;
+III. alienação de bens (não ligada a crédito ou dívida);
+IV. operação de crédito;
+V. concessões.
+Estão corretos apenas os itens: |
 A | (B) I, III e V. |
 O | (A) I, II e V. |
 O | (C) II e IV. |

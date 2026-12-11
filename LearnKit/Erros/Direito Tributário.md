@@ -1,6 +1,6 @@
 # Erros · Direito Tributário
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-610781836
 T | 20/09 15:52 · Responsabilidade tributária |
@@ -138,7 +138,6 @@ O | (C) não é possível, por afrontar o princípio da capacidade contributiva,
 O | (D) não é possível, por afrontar o princípio da capacidade contributiva, pois não se pode presumir riqueza de consumo maior |
 I | Você marcou D; gabarito A. Gabarito A. Segundo o STF (RE 573.675), a COSIP (CF, art. 149-A) é tributo **sui generis**, nem imposto nem taxa. Alíquota progressiva pelo consumo de energia é possível: ela só faz o rateio do custo do serviço e não fere a capacidade contributiva. B e C erram a natureza jurídica; D erra a conclusão. Reforço: a **SV 41** proíbe remunerar iluminação pública por **taxa**. O art. 149-A, após a EC 132, também cobre sistemas de monitoramento para segurança e preservação de logradouros públicos, e a cobrança pode vir na fatura de energia. Pegadinha: alternativa que chama a COSIP de taxa ou de imposto. **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:190` e `:252` (COSIP) · cofre `MATERIAS/P2 - Reforma Tributária.md:240` (art. 149-A) · cofre `wiki/concepts/Sumulas Vinculantes - Direito Tributario.md:42` (SV 41). O RE 573.675 vem do comentário do professor, sem trecho no cofre (conferir em stf.jus.br). |
 
-^learnkit-777322912
 ^learnkit-353730154
 T | 27/09 · Contribuição confederativa × contribuição sindical |
 MCQ | De acordo com a Constituição Federal de 1988, a contribuição fixada pela assembleia-geral para custeio do sistema confederativo do respectivo sindicato |
@@ -217,7 +216,6 @@ O | (D) a indicação dispensa a anuência do cônjuge se o casamento for em sep
 O | (E) a indicação exige o consentimento expresso do cônjuge, e os embargos são oferecidos no juízo deprecante. |
 I | Você marcou E; gabarito B. Os embargos se entregam onde a carta está (juízo deprecado, que fez a penhora) e se julgam onde a execução nasceu (juízo deprecante). Exceção: vício de ato do próprio deprecado é julgado só por ele. A metade do cônjuge você acertou: imóvel indicado à penhora exige consentimento expresso do cônjuge. Fonte: `.vault-meta/pdf-md/L6830.md:234-236` (Lei 6.830/1980, arts. 9º, § 1º, e 20). [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] |
 
-^learnkit-106295756
 ^learnkit-562036346
 T | 05/12 05:27 · FPE é transferência livre e recebe 21,5% do IR e IPI; condicionada corrige spillover |
 MCQ | Sobre as transferências intergovernamentais no federalismo fiscal brasileiro, está correto: |

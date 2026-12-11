@@ -1,6 +1,6 @@
 # Erros · Contabilidade Geral
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-442471567
 T | 04/10 · Direito de recesso do acionista (Lei 6.404, art. 109, V) |
@@ -31,7 +31,6 @@ O | (D) subscrição particular – o estudo de viabilidade econômica e finance
 O | (E) subscrição pública – projeto de estatuto – escritura pública. |
 I | Você marcou B; gabarito A. Na **subscrição particular** não há prospecto nem registro na CVM, e a constituição se formaliza por deliberação dos subscritores em assembleia geral ou escritura pública (**art. 88**). O prospecto organizado e assinado pelos fundadores é documento do pedido de registro da **subscrição pública** (**art. 82, § 1º, "c"**). **(B)** põe "laudo de avaliação dos bens" onde o gabarito tem o prospecto e deixa de fora a escritura pública. **(C)** e **(D)** trocam o prospecto pelo estudo de viabilidade (que também é da pública) e deixam só a escritura. **(E)** fala em subscrição pública, mas a pública exige assembleia geral de constituição. Fonte: comentário do TEC (Lei 6.404/1976, arts. 82 e 88) · TEC #337203. |
 
-^learnkit-721697318
 ^learnkit-373326658
 T | 04/10 · Capital circulante líquido: ativo circulante a partir da variação |
 MCQ | Considere as seguintes informações do demonstrativo de origem e aplicação de recursos.
@@ -68,7 +67,6 @@ O | (C) os fatos contábeis modificativos se dão entre o Ativo Circulante e o P
 O | (E) a distribuição de lucros aos acionistas é considerada um fato contábil permutativo. |
 I | Você marcou B; gabarito D. Partidas dobradas: todo débito tem um crédito de igual valor, então toda transação afeta no mínimo duas contas. **(A)** recebimento de cliente é **permutativo** (D Caixa / C Contas a Receber; PL não muda). **(B)** aumento de capital com ativo (D Caixa / C Capital Social) sobe Ativo **e** PL: modificativo aumentativo, não permutativo. **(C)** modificativo é o que altera o **PL**, não o que liga Ativo Circulante a Passivo Circulante. **(E)** distribuição de lucros reduz o PL: não é permutativo. Fonte: TEC #3204706 · comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md` (seção Atos e fatos). [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]] |
 
-^learnkit-443660034
 ^learnkit-698219698
 T | 26/10 · Destinação do resultado e cálculo do Patrimônio Líquido final |
 MCQ | TEC #3553917. Para responder à questão abaixo, utilize as informações a seguir:
@@ -100,7 +98,6 @@ O | (D) criou a obrigatoriedade de se reverterem as reservas para contingências
 O | (E) estabeleceu que o montante do dividendo obrigatório que ultrapassar a parcela realizada do lucro líquido do exercício pode ser destinado à constituição de reserva de lucros a realizar. |
 I | Você marcou D; gabarito A. A Lei nº 11.638/2007 acrescentou o **art. 195-A** à Lei 6.404/1976, criando a Reserva de Incentivos Fiscais. Antes dela, doações e subvenções para investimento entravam direto como Reserva de Capital no PL; a partir da 11.638/2007 (alinhamento ao CPC 07 / IFRS), passam pela DRE como receita e podem ser destinadas a essa reserva de lucros específica, permitindo sua exclusão da base do dividendo obrigatório. - **(B)** os requisitos da reserva estatutária (finalidade precisa, critério anual e limite máximo) constavam no **art. 194** desde a redação original de 1976. - **(C)** a alíquota de 5% do lucro líquido para a Reserva Legal já constava no **art. 193** em 1976. - **(D)** foi a que marquei: a reversão da reserva de contingência quando cessadas as razões ou ocorrida a perda já estava no **art. 195, § 2º** da lei original de 1976. - **(E)** a Reserva de Lucros a Realizar pelo excesso sobre a parcela realizada foi incluída pela **Lei nº 10.303/2001** (art. 197), e não pela 11.638/2007. Fonte: TEC #3365913 · Lei 11.638/2007 · Lei 6.404/1976, art. 195-A · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1853-1855`. [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED]] |
 
-^learnkit-325914092
 ^learnkit-393433431
 T | 26/10 · Destinação do resultado: Reserva Legal, Reserva de Incentivos Fiscais e Dividendo Obrigatório |
 MCQ | TEC #3846744. O Patrimônio Líquido de uma empresa, em 31/12/2024, era composto das contas a seguir, com os valores expressos em reais:

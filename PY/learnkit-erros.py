@@ -154,6 +154,22 @@ def montar(e):
             "expl": limpa(" ".join(expl)), "link": link, "fonte": limpa(fonte)}
 
 
+# Afirmativas I., II., III. ... coladas num parágrafo só viram uma linha cada,
+# e a pergunta final ("Está correto...") também. Só corta numeral romano depois
+# de fim de frase (". ", ": ", "; ", "? "), para não quebrar "art. 195, I.".
+AFIRM = re.compile(r"(?<=[.:;?])\s+(?=(?:I|II|III|IV|V|VI|VII|VIII)\.\s)")
+FECHO = re.compile(r"(?<=[.;])\s+(?=(?:Está|Estão|É correto|São corretas|Assinale|Quais|Das afirmativas|"
+                   r"Somente|Apenas|Agora|Considerando as afirmativas|Sobre as afirmativas|Com base)\b)")
+
+
+def quebra_afirmativas(linha):
+    partes = AFIRM.split(linha)
+    if len(partes) < 3:  # ao menos I e II, senão não é questão de afirmativas
+        return [linha]
+    fim = FECHO.split(partes[-1], maxsplit=1)
+    return partes[:-1] + fim
+
+
 # ---------- saída ----------
 
 def titulo(fm):
@@ -163,7 +179,7 @@ def titulo(fm):
 
 def card(fm, c):
     linhas = [f"T | {titulo(fm)} |"]
-    enun = c["enun"]
+    enun = [p for l in c["enun"] for p in quebra_afirmativas(l)]
     if len(enun) == 1:
         linhas.append(f"MCQ | {enun[0]} |")
     else:

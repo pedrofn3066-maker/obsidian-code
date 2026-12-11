@@ -1,6 +1,6 @@
 # Erros · Micro e Finanças Públicas
 
-Gerado por `python3 PY/learnkit-erros.py` em 10/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 T | 04/11 22:57 · categoria econômica avalia poupança, investimento e rigidez; participação na renda é o grau agregado |
 MCQ | A análise dos gastos por **categoria econômica** permite avaliar |
@@ -11,7 +11,6 @@ O | (D) somente os gastos da esfera federal, em visão macro. |
 O | (E) as despesas de cada programa de governo, de forma individualizada. |
 I | Você marcou A (chute `?`); gabarito B. Causa: chute. Os gastos têm **três graus de detalhe**. O **agregado** é a visão de longe (pessoal, transferências, juros) e mostra só o peso na renda do país. A **categoria econômica** (despesas correntes × de capital) já abre a composição e deixa ver se o governo consegue **poupar**, **investir** e o quanto os gastos são **rígidos**. A **função** mostra para onde vai o dinheiro (saúde, educação). A alternativa A descreve o grau agregado, e a C, a função. Fonte: `MATERIAS/P2 - Finanças Públicas.md:158`; PDF `.vault-meta/pdf-md/19. Déficit orçamentário e dívida p.md` (p. 4).. [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] |
 
-^learnkit-640260203
 ^learnkit-258832135
 T | 06/11 · Preço do próprio bem move ao longo da curva; não a desloca |
 MCQ | Sobre a curva de demanda, é correto afirmar: |
@@ -54,7 +53,11 @@ I | Você marcou D; gabarito C. Causa: chute. O peso morto é o triângulo das t
 
 ^learnkit-532111432
 T | 02/12 15:58 · efeito Baumol: custo relativo dos serviços públicos sobe |
-MCQ | Considere: I. Para Musgrave e Rostow, na maturidade o gasto se concentra em serviços sociais e transferências. II. Para Peacock e Wiseman, o gasto cresce de forma contínua e proporcional à renda. III. Pelo efeito Baumol, o custo relativo dos serviços públicos sobe porque eles têm pouco ganho de produtividade, mas os salários acompanham os do resto da economia. Está correto o que se afirma em: |
+MCQ | Considere:
+I. Para Musgrave e Rostow, na maturidade o gasto se concentra em serviços sociais e transferências.
+II. Para Peacock e Wiseman, o gasto cresce de forma contínua e proporcional à renda.
+III. Pelo efeito Baumol, o custo relativo dos serviços públicos sobe porque eles têm pouco ganho de produtividade, mas os salários acompanham os do resto da economia.
+Está correto o que se afirma em: |
 A | (D) I e III, apenas. |
 O | (A) I, apenas. |
 O | (B) II, apenas. |
