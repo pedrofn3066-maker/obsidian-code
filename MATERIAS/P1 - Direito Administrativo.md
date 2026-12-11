@@ -730,6 +730,7 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 - **Forma:** exteriorização (decreto, edital, CNH) em sentido estrito; em sentido amplo, todas as formalidades do processo de formação da vontade (devido processo: falta de contraditório, de notificação, de licitação é vício de forma) (p. 46). Vinculada para fins de prova, mas com **formalismo moderado** (Lei 9.784, art. 22); a regra é a forma **escrita**, com exceções por gestos, palavras e sinais; contrato verbal é nulo, salvo pequenas compras (Lei 14.133, art. 95, § 2º) (p. 47).
 - **Motivo (causa):** pressuposto de direito (a norma) e de fato (o que ocorreu); vinculado ou discricionário (p. 49). **Móvel** é a intenção do agente, só relevante no ato discricionário (p. 50).
 - **Motivação:** é a **exposição** dos motivos; não é elemento e nem todo ato a exige (exoneração de cargo em comissão); a Lei 9.784, art. 50, lista os casos obrigatórios (p. 50–51). <mark style="background:#fff88f">Faltar motivação obrigatória é vício de forma</mark>, não de motivo (p. 51–52). Prévia ou concomitante; a motivação **posterior** convalida se o motivo preexistia, era idôneo e foi determinante (p. 52). Pode ser **contextual** ou **aliunde** (per relationem, remetendo a parecer) (p. 52). A LINDB exige demonstrar necessidade, adequação e alternativas (p. 53).
+- **Motivação per relationem no PAD:** a autoridade pode fundamentar por remissão (Súmula 674 do STJ) (PDF Ato, p. 158).
 - **Teoria dos motivos determinantes:** motivado o ato, a validade fica presa à veracidade dos motivos; vale para atos **vinculados e discricionários** e com motivação **obrigatória ou não** (exonerou o comissionado "por excesso de despesa" e nomeou outro no dia seguinte: ato nulo) (p. 53–54).
 - **Objeto (conteúdo):** o efeito jurídico imediato (a finalidade é o mediato); vinculado ou discricionário; deve ser lícito, possível, certo e moral (p. 57–58). Objeto **natural** existe em todo ato; **acidental** (termo = evento futuro e certo; condição suspensiva ou resolutiva = futuro e incerto; encargo ou modo = ônus ao beneficiário) só no discricionário (p. 58–59).
 
@@ -814,6 +815,278 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 > - FGV, SMF Niterói 2015 (Fiscal de Posturas) → valorar motivo e objeto por conveniência e oportunidade: ato discricionário (gab. C) (p. 230).
 > - FGV, ALMT 2013 (Procurador) → **incorreta**: o Judiciário "pode revogar" atos inconvenientes dos outros Poderes (gab. E) (p. 242).
 
+
+### Classificação dos atos administrativos
+- [ ] status [dom:: 0] [peso:: 2]
+- **Destinatários:** **gerais ou normativos** (sem destinatário determinado: regulamentos, portarias, resoluções, regimentos) × **individuais ou especiais** (destinatário certo ou determinável: nomeação, demissão, tombamento, licença) (Estratégia, Ato, p. 76). Traços do ato geral em Di Pietro (p. 77):
+  - o lesado não o impugna diretamente em juízo (só os legitimados do art. 103 da CF, no controle de constitucionalidade);
+  - prevalece sobre o ato individual;
+  - é **sempre revogável**, enquanto o individual que gera direito subjetivo não é;
+  - não admite recurso administrativo; o individual admite.
+- **Estrutura:** **concreto** (esgota-se num caso: exoneração) × **abstrato** (situações reiteradas: regulamento); equivalem a individual e geral (p. 78).
+- **Âmbito:** **internos** (órgãos e agentes; em regra não geram direito adquirido, revogáveis a qualquer tempo, dispensam publicação oficial) × **externos** (administrados, contratantes e, às vezes, servidores; publicação obrigatória; incluem os que oneram o patrimônio público) (p. 78).
+- **Prerrogativas:** **de império** (supremacia, impostos coercitivamente: atos de polícia) × **de gestão** (igualdade com o particular, para conservar o patrimônio e gerir serviços: compra, aluguel; na verdade atos da administração) × **de expediente** (andamento interno de processos, sem conteúdo decisório: ofício, entrega de certidão) (p. 78–79).
+- **Liberdade de ação:** vinculados × discricionários, como no quadro do `###` de mérito (p. 79).
+- **Formação da vontade** (p. 80–81):
+  - **simples:** vontade de **um** órgão, unipessoal ou **colegiado** (despacho de chefe de seção; decisão de conselho de contribuintes);
+  - **complexo:** vontades de **dois ou mais órgãos** fundidas num **único ato**; só fica perfeito, e só se impugna em juízo, depois da última manifestação (instrução interministerial);
+  - **composto:** **dois atos**, o principal de um órgão e o acessório de outro, que o aprova antes (autorização) ou depois (eficácia, exequibilidade);
+  - não se confunde com o **processo administrativo**, cujos atos intermediários se impugnam um a um.
+- **Aposentadoria, reforma e pensão:** a doutrina dizia composto; para o STF é **ato complexo**, que se aperfeiçoa com o registro no Tribunal de Contas (CF, art. 71, III) (p. 82). Consequências (p. 83–84):
+  - negar o registro não exige contraditório (SV 3), porque o ato ainda não estava pronto;
+  - o TCU tem **5 anos** da chegada do processo para apreciar, sob pena de **registro tácito**;
+  - do registro, expresso ou tácito, correm os **5 anos** do art. 54 da Lei 9.784 para anular;
+  - depois do registro, desfazer exige contraditório e a participação do TCU e do órgão.
+- **Efeitos** (Hely): **constitutivo** (cria direito ou obrigação: nomeação, licença, multa); **modificativo** (altera sem criar nem extinguir: muda local ou horário de audiência pública); **extintivo ou desconstitutivo** (demissão, exoneração, cassação de alvará, encampação, caducidade); **declaratório** (reconhece situação preexistente: certidão de regularidade fiscal, atestado de saúde); mais os **alienativos** e os **abdicativos** (renúncia, que depende de lei) (p. 84–85). Carvalho Filho e Di Pietro: **constitutivo** (cria, modifica ou extingue), **declaratório** e **enunciativo** (juízo de valor que depende de outro ato decisório: pareceres, certidões, atestados) (p. 86).
+- **Eficácia** (p. 86–87):
+  - **válido:** conforme a lei em todos os elementos;
+  - **nulo:** vício insanável;
+  - **anulável:** vício sanável (em geral forma e competência), convalidável se não lesar o patrimônio público nem terceiros;
+  - **inexistente:** só aparência de ato (usurpador que lavra auto de infração como "auditor da Receita"; para Celso Antônio, também a ordem para cometer crime). Não deixa efeitos a preservar, não gera responsabilidade civil e não tem prazo de desfazimento; o nulo tem as três coisas;
+  - **irregular** (Celso Antônio): vício material irrelevante ou violação de padronização interna ("aviso" no lugar de "portaria"). Fora da questão de classificação, "irregular" é sinônimo de inválido (p. 87).
+- **Exequibilidade** (p. 89):
+  - **perfeito** (ciclo de formação completo) × **imperfeito** (falta assinatura ou a vontade de outro órgão). Perfeito não é o contrário de inválido: a licença dada por autoridade incompetente é perfeita e inválida;
+  - **eficaz** (apto a produzir efeitos, também dito exequível) × **pendente** (perfeito, à espera de condição suspensiva ou termo);
+  - **exaurido ou consumado** (já produziu todos os efeitos: a autorização de uso da praça no fim de semana, depois dele).
+
+> [!quote]- Texto literal: Súmula Vinculante 3 do STF (como transcrita no PDF Ato, p. 82–83)
+> Nos processos perante o TCU asseguram-se o contraditório e a ampla defesa quando da decisão puder resultar anulação ou revogação de ato administrativo que beneficie o interessado, excetuada a apreciação da legalidade do ato de concessão inicial de aposentadoria, reforma e pensão.
+
+> [!tip]- Lupa: simples, complexo ou composto
+> - **A ideia em uma frase:** conte **vontades** e **atos**: uma vontade é simples (mesmo que seja de um colegiado); duas vontades fundidas num ato só é complexo; um ato principal mais um ato que o aprova é composto.
+> - **Passo a passo:** (1) quantos órgãos se manifestam? um só, ainda que colegiado, é simples; (2) se são dois ou mais, as manifestações formam **um** ato (portaria interministerial, nomeação de ministro do STF depois da aprovação do Senado, aposentadoria com registro no TCU) ou **dois** (ato principal + visto, aprovação ou homologação de outra autoridade)? um é complexo, dois é composto.
+> - **O erro clássico:** chamar de complexa a decisão de colegiado (é simples) ou de composta a aposentadoria, que o STF trata como complexa. E esquecer que o ato complexo só se **revoga** com as mesmas vontades que o formaram (STJ, MS 14.731, no `###` de revogação).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: registro de aposentadoria no Tribunal de Contas e o prazo do art. 54.
+> - [[P1 - Direito Administrativo#Mérito e controle judicial do ato]]: o critério da liberdade de ação (vinculado × discricionário).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Ato)
+> - FGV, IBGE 2016 (Analista de PAD) → parecer pedido pelo superior, quanto aos efeitos: **enunciativo**, juízo de valor que depende de outro ato decisório (gab. D) (p. 215).
+> - FGV, CODEMIG 2015 (Advogado) → parecer sobre a viabilidade de um contrato: **enunciativo** (gab. B) (p. 219).
+> - FGV, MP-AL 2018 (Analista) → exemplo de ato **constitutivo**: a licença sanitária para preparar comida num hotel; os distratores eram exoneração (extintivo) e mudança de horário de discurso (modificativo) (gab. A) (p. 195).
+> - FGV, SEFIN-RO 2017 (Contador) → concessão de aposentadoria enviada ao Tribunal de Contas para registro: ato **complexo** (gab. E) (p. 203).
+> - FGV, Paulínia 2016 (Procurador) → nomeação de ministro do STF, com vontades autônomas de órgãos diversos: ato **complexo** (gab. A) (p. 211).
+> - FGV, CODEBA 2015 (Advogado) → TCU suprime parcela indevida ao registrar a aposentadoria: pode, porque o ato é complexo e só se aperfeiçoa com o registro (gab. D) (p. 218).
+> - FGV, ALEMA 2013 (Consultor) → ato praticado em igualdade com o particular para conservar o patrimônio público: ato **de gestão** (gab. C) (p. 240).
+
+### Espécies: normativos, ordinatórios e enunciativos
+- [ ] status [dom:: 0] [peso:: 2]
+- **Normativos:** gerais, abstratos e impessoais; discricionários, mas sem contrariar a lei; atos administrativos só em **sentido formal**, porque não têm efeito concreto imediato (Estratégia, Ato, p. 95–96).
+  - Não inovam (não são atos primários) e têm a lei como limite (p. 96).
+  - **Não cabe recurso administrativo** contra o ato normativo em si; cabe contra o efeito concreto que ele produziu (a promoção negada) (p. 96).
+  - Submetem-se ao controle judicial das leis, inclusive ao concentrado, se violarem diretamente a CF (p. 96).
+  - O Congresso **susta** os atos normativos do Executivo que exorbitem do poder regulamentar (CF, art. 49, V); sustar = retirar a eficácia (p. 96).
+  - LINDB: o ato normativo pode ser precedido de **consulta pública**, preferencialmente eletrônica, salvo os de mera organização interna; regulamentos, súmulas administrativas e respostas a consultas **vinculam** o órgão a que se destinam até revisão (art. 30) (p. 96–97).
+- **Exemplos de normativos** (p. 97–99):
+  - **decreto:** privativo do chefe do Executivo; **executivo ou regulamentar** (fiel execução da lei); com efeito concreto (nomear ministro); **autônomo** (CF, art. 84, VI), que inova, para organizar a administração federal sem aumento de despesa nem criação ou extinção de órgão (normativo) ou para extinguir cargo ou função **vagos** (concreto);
+  - **regulamento:** explica e supre a lei, com eficácia externa, e depende de um ato que o aprove, em geral decreto (o Regulamento de Produtos Controlados é anexo do Decreto 10.030/2019);
+  - **resolução:** de altas autoridades que não o chefe do Executivo, presidentes de tribunais, órgãos legislativos e colegiados (Contran, agências); em regra geral, às vezes individual (sanção por colegiado); não é a resolução legislativa do art. 59, VII, da CF;
+  - **regimento:** funcionamento interno de colegiados e casas legislativas; sem hierarquia com a lei, cada um na sua competência; aprovado em regra por resolução;
+  - **instrução normativa:** de ministros ou órgãos superiores, para executar leis, decretos e regulamentos;
+  - **deliberação:** de colegiado, normativa (geral) ou decisória (individual); abaixo de regulamentos e regimentos.
+- **Ordinatórios:** disciplinam o funcionamento interno e a conduta funcional; fundamento no **poder hierárquico**; alcance interno, só na linha hierárquica de quem os edita; podem ter algum teor normativo (circular de uniforme), abaixo de leis, decretos, regulamentos e regimentos; criam deveres para agentes, não para particulares, e servem para designar comissões (p. 99–100). Espécies: **instruções, ofícios, circulares, portarias, avisos, ordens de serviço e despachos** (p. 100). Governador nomeia por **decreto**, não por resolução (p. 99).
+- **Enunciativos** (declaram fato, emitem opinião ou juízo de valor sem efeito jurídico próprio; atos só em sentido formal, ditos **meros atos administrativos**): certidões, atestados, pareceres e apostilas, "**CAPA**" (p. 101–102).
+  - **Certidão:** cópia fiel de registro público; autenticada, vale como o original (CPC, art. 425, III); direito de todos, sem taxa (CF, art. 5º, XXXIV, "b"); prazo **improrrogável de 15 dias** do registro do pedido, salvo norma especial (Lei 9.051/1995, art. 1º); só se exige certidão com previsão em lei (Lei 13.874/2019) (p. 102).
+  - **Atestado:** fato de que o agente teve conhecimento e que **não está registrado** (vacina, saúde, comparecimento); parte da doutrina liga a certidão ao permanente e o atestado ao transitório (p. 102).
+  - **Parecer:** opinião de órgão consultivo, técnico ou jurídico; não produz efeito, só subsidia a decisão (p. 102–103). Tipos na lupa abaixo. Aprovado pela autoridade, o parecer de efeito interno passa a funcionar como ato **ordinatório**; o de efeito externo, publicado, vira **parecer normativo**, interpretativo e vinculante para a administração e os particulares (p. 103).
+  - **Apostila (averbação):** atualiza, corrige ou complementa documento: reajuste do contrato e aplicação de penalidade por "simples apostila" (Lei 14.133, art. 136); averbação de tempo de contribuição na ficha funcional (p. 104).
+
+> [!quote]- Texto literal: CF, art. 49, V (como transcrito no PDF Ato, p. 96)
+> Compete exclusivamente ao Congresso Nacional "sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa".
+
+> [!tip]- Lupa: os três pareceres
+> - **A ideia em uma frase:** "obrigatório" fala de **pedir** o parecer; "vinculante" fala de **seguir** o parecer.
+> - **Passo a passo:** (1) a lei manda ouvir o órgão? se não manda, o parecer é **facultativo** e a autoridade decide como quiser; (2) se manda e só manda ouvir, é **obrigatório**: a falta dele é **vício de forma**, mas a autoridade pode decidir contra a opinião; (3) se manda ouvir e acatar, é **vinculante** (aposentadoria por invalidez presa ao laudo da junta médica, em Di Pietro).
+> - **O erro clássico:** achar que o parecer obrigatório prende a autoridade às suas conclusões "sob pena de responsabilidade" (Cespe, Câmara dos Deputados 2014, no PDF p. 104: errado).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Poder regulamentar (normativo)]]: decreto executivo × autônomo e o art. 84, VI, da CF.
+> - [[P1 - Direito Administrativo#Poder hierárquico: ordens, revisão, delegação e avocação]]: o fundamento dos atos ordinatórios.
+> - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]]: consulta pública e o art. 30.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Ato)
+> - FGV, DPE-RO 2025 (Técnico) → certidão de quitação eleitoral: ato **enunciativo** (gab. C) (p. 159).
+> - FGV, MP-RJ 2025 (Técnico) → instrução do promotor para ordenar a atuação dos subordinados: ato **ordinatório** (gab. C) (p. 162).
+> - FGV, TJ-RR 2024 (Técnico) → regimento interno do tribunal sobre o funcionamento das suas atividades: ato **normativo** (gab. A) (p. 166).
+> - FGV, TJ-RR 2024 (Técnico) → decreto que inova sem lei prévia é **autônomo**, com fundamento direto na CF; o outro, de fiel execução, é executivo (gab. E) (p. 167).
+> - FGV, Caraguatatuba 2024 (Fiscal Municipal) → atestam situação = enunciativos; comandos gerais e abstratos = normativos; vontade da Administração coincidente com a do particular = negociais (1 – 3 – 2) (gab. B) (p. 171).
+> - FGV, TRF1 2024 (Técnico) → exemplo de ato ordinatório: os **avisos**; os distratores eram autorização, parecer, demissão e multa (gab. C) (p. 179).
+
+### Espécies: negociais e punitivos
+- [ ] status [dom:: 0] [peso:: 2]
+- **Negociais (de consentimento):** a vontade da Administração coincide com a pretensão do particular, que precisa da anuência estatal para exercer a atividade (Estratégia, Ato, p. 104–105).
+  - Não são contratos: há pedido do particular, mas o ato é **unilateral**; dependem de solicitação, não saem de ofício; têm efeito individual e concreto (p. 105).
+  - **Sem imperatividade, autoexecutoriedade nem coercibilidade**: concedem direito ou faculdade, não impõem dever (quem tem licença para construir não é obrigado a construir) (p. 105).
+  - Podem ser **vinculados** (reconhecem direito subjetivo: licença) ou **discricionários** (autorização, permissão) (p. 105–106).
+  - Podem ser **definitivos** (não se revogam por conveniência, mas podem ter prazo, ser cassados ou anulados: a CNH) ou **precários** (revogáveis a qualquer tempo, em regra sem indenização; só os discricionários: autorização) (p. 106).
+- **Licença:** unilateral, **vinculada e definitiva**; reconhece direito subjetivo, exigível por mandado de segurança; não se revoga (regra), mas se cassa ou anula; pode ter prazo de eficácia (CNH); declaratória para uns, constitutiva para outros. Exemplos: alvará de obra ou de funcionamento, licença para profissão e para dirigir (p. 106–107).
+- **Autorização:** unilateral, **discricionária e precária**; faculta atividade ou uso de bem público; pode ser negada a quem cumpre os requisitos (p. 107). Usos (p. 107–108):
+  - de polícia: compra de arma, serviços sociais livres à iniciativa privada (CF, art. 209, II) e atividades econômicas que a lei condicione;
+  - de **uso de bem público** (praça para evento no fim de semana);
+  - de **serviço público** (táxi);
+  - em regra por prazo indeterminado, justamente por ser revogável.
+- **Permissão (ato):** unilateral, **discricionária e precária**, para atividade ou **uso privativo** de bem público (quiosque na praça); a simples ou incondicionada é revogável sem indenização (p. 108). Diferença da autorização: na permissão predomina o **interesse público**; na autorização, o do **particular** (p. 109). A de **serviço público** é **contrato** precedido de licitação, precário (Lei 8.987/1995); a **condicionada ou contratual** pode ter prazo e garantias, e revogá-la gera indenização (p. 109).
+- **Outros atos negociais** (p. 110–112):
+  - **aprovação:** discricionária, controle prévio (Senado aprova o nome antes da nomeação) ou posterior (referendo);
+  - **homologação:** **vinculada e sempre posterior**, reconhece a legalidade (concurso, licitação);
+  - **visto:** ciência da legitimidade formal, sem juízo de concordância; mero ato. Aprovação, homologação e visto são "atos de confirmação" em Carvalho Filho;
+  - **admissão:** vinculada; direito a receber um serviço que o próprio Estado presta (universidade, escola, hospital públicos); na licença, o Estado não presta nada;
+  - **dispensa:** discricionária; libera de obrigação legal (serviço militar);
+  - **renúncia:** a Administração extingue crédito ou direito próprio; é abdicativa e depende de lei.
+- **Punitivos:** reprimem infrações administrativas (p. 115).
+  - **Internos:** regime funcional (advertência, suspensão, demissão). **Externos:** administrado (multa de polícia, apreensão, destruição de coisas).
+  - Não se confundem com o poder punitivo penal, que é do Judiciário.
+  - Princípios: legalidade, contraditório e ampla defesa, devido processo legal, proporcionalidade e motivação.
+  - Fundamento: **poder disciplinar** (servidores e particulares com vínculo especial, como o contratado) ou **poder de polícia** (sempre sanção externa).
+
+> [!tip]- Lupa: licença, autorização ou permissão
+> - **A ideia em uma frase:** cumpriu os requisitos e **tem direito**? licença; a Administração **ainda escolhe** e o interesse é sobretudo do particular? autorização; a escolha é dela e o uso privativo serve sobretudo ao público? permissão.
+> - **Passo a passo:** (1) a lei obriga a conceder a quem preenche os requisitos? licença (vinculada, definitiva; acaba por cassação ou anulação, não por revogação); (2) senão, é discricionária e precária: quem ganha mais, o particular (arma, fechar a rua para a festa da associação) ou o público (quiosque na praia)? autorização ou permissão; (3) é delegação de **serviço público** com licitação? permissão como contrato (Lei 8.987).
+> - **O erro clássico:** dizer que a licença se revoga, ou chamar de licença o fechamento de rua para festa (é autorização, Paulínia 2016 e MACAEPREV 2024).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Poder de polícia: atributos, meios de atuação e ciclo]]: o consentimento de polícia (licença e autorização) como fase do ciclo.
+> - [[P1 - Direito Administrativo#- Bens Públicos.]]: autorização, permissão e concessão de uso de bem público.
+> - [[P1 - Direito Administrativo#- Serviço Público.]]: a permissão de serviço público da Lei 8.987.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Ato)
+> - FGV, Caraguatatuba 2024 (Fiscal de Saúde Pública) → documento que atesta que o estabelecimento cumpre as condições sanitárias da legislação: **licenciamento** (gab. D) (p. 171).
+> - FGV, MACAEPREV 2024 (Analista) → fechamento temporário de rua para festa junina aberta à população, a pedido de João: ato **negocial, discricionário** (gab. B) (p. 176).
+> - FGV, Nova Iguaçu 2024 (Analista Tributário) → admissão de aluno que preencheu os requisitos na escola pública: ato **negocial** (gab. E) (p. 178).
+> - FGV, Paulínia 2016 (Procurador) → fechamento de parte da rua para a festa da associação de moradores: **autorização** (gab. D) (p. 212).
+> - FGV, CM Caruaru 2015 (Técnico) → autorização comum de uso de bem público: ato **discricionário e unilateral** (gab. B) (p. 225).
+
+### Extinção: modalidades, autotutela e anulação
+- [ ] status [dom:: 0] [peso:: 2]
+- **Modalidades de extinção** (Estratégia, Ato, p. 117–118):
+  - **natural**, pelo cumprimento dos efeitos: esgotamento do conteúdo (férias gozadas), execução material (casa demolida) ou implemento de condição resolutiva ou termo final;
+  - **subjetiva:** desaparece o beneficiário de ato personalíssimo (morre o titular do porte de arma);
+  - **objetiva:** desaparece o objeto (a praça da banca de jornal é demolida);
+  - **renúncia:** o beneficiário abre mão da vantagem;
+  - **retirada** pelo Estado: caducidade, contraposição, cassação, anulação e revogação.
+- **As três retiradas "menores"** (p. 118):
+  - **caducidade:** **lei superveniente** impede a situação antes consentida, uma "ilegalidade posterior" (lei proíbe o uso privativo do bem dado em permissão);
+  - **contraposição ou derrubada:** **novo ato** com efeitos opostos ao anterior (exoneração × nomeação);
+  - **cassação:** desfaz ato **válido** porque o beneficiário **descumpriu as condições** de manutenção; **vinculada** (só nas hipóteses legais) e **sancionatória** (CNH cassada, licença de construir cassada por descumprir normas de segurança).
+- **Autotutela** (Súmula 473 do STF): anular o ilegal e revogar o inconveniente (p. 120–121).
+  - É autoexecutória: não depende do Judiciário.
+  - Cabe de ofício ou por provocação.
+  - Alcança **legalidade e mérito**; o controle judicial é só de legalidade e sempre provocado (p. 121).
+  - Desfazer ato que atinge a esfera do cidadão exige **contraditório e ampla defesa** (STF): na anulação de promoção e, às vezes, na revogação (licitação depois da homologação ou adjudicação) (p. 121–122).
+  - O ato que anula ou revoga também se sujeita ao Judiciário (p. 122).
+- **Motivação e segurança jurídica:** motivar anulação, revogação, suspensão e convalidação (Lei 9.784, art. 50, VIII, só federal); LINDB, para toda a administração (p. 122):
+  - a decisão que invalida indica as **consequências** jurídicas e administrativas (art. 21, caput) e as **condições de regularização** proporcional, sem ônus anormais ou excessivos (parágrafo único);
+  - a revisão de situação já completada considera as **orientações gerais da época**, e a mudança posterior de orientação não invalida situações plenamente constituídas (art. 24).
+- **Efeitos próprios e impróprios** (p. 123–124):
+  - **típicos ou próprios:** a função do ato (a demissão encerra o vínculo);
+  - atípicos **preliminares ou prodrômicos:** o dever do órgão controlador de apreciar o ato composto;
+  - atípicos **reflexos:** atingem terceiros (a desapropriação extingue a locação do inquilino);
+  - o desfazimento apaga os efeitos próprios; os impróprios, como o dever de indenizar o dano causado ao imóvel, ficam.
+- **Anulação (invalidação):** desfaz o ato **ilegal**, em sentido amplo, inclusive por ofensa a princípio (p. 124–125).
+  - Efeitos **ex tunc**, em regra.
+  - Feita pela Administração (de ofício ou provocada) ou pelo Judiciário (só provocado) (p. 124–125).
+  - É, em regra, **dever** (Lei 9.784: "deve"; Súmula 473: "pode"; na dúvida, "dever"), mas pode ceder à segurança jurídica, à decadência e à convalidação do vício sanável (p. 126).
+  - Preservam-se os efeitos para **terceiros de boa-fé**: as certidões do servidor de nomeação anulada valem; não é direito adquirido (p. 126–127).
+  - A Administração não "revoga" ato ilegal: anula (p. 127).
+- **Decadência** (p. 127–130):
+  - prazo para **anular**, não para propor ação (prescrição);
+  - os 5 anos do art. 54, contados do primeiro pagamento nos efeitos patrimoniais contínuos, estão no `##` de Controle;
+  - **sem prazo:** ato desfavorável ao administrado (a sanção se revê a qualquer tempo: Lei 9.784, art. 65; Lei 8.112, art. 174), má-fé, situação **flagrantemente inconstitucional** (STF, RE 817.338: provimento sem concurso) e ato **inexistente** (a "autorização" do falso policial nunca vale);
+  - estados e municípios sem lei própria aplicam a Lei 9.784 (Súmula 633 do STJ); sem âmbito indicado na questão, o prazo é de **5 anos**, não de 10.
+
+> [!quote]- Texto literal: Súmula 473 do STF; Súmula 633 do STJ; RE 817.338 (como transcritos no PDF Ato, p. 120–121, 129 e 158)
+> **Súmula 473 (STF):** "A administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial."
+>
+> **Súmula 633 (STJ):** "A Lei 9.784/1999, especialmente no que diz respeito ao prazo decadencial para a revisão de atos administrativos no âmbito da Administração Pública federal, pode ser aplicada, de forma subsidiária, aos estados e municípios, se inexistente norma local e específica que regule a matéria."
+>
+> **RE 817.338 (STF, 16/10/2019):** "As situações flagrantemente inconstitucionais não devem ser consolidadas pelo transcurso do prazo decadencial previsto no art. 54 da Lei nº 9.784/99, sob pena de subversão dos princípios, das regras e dos preceitos previstos na Constituição Federal de 1988."
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: autotutela, decadência de 5 anos, estabilização e a lupa da flagrante inconstitucionalidade.
+> - [[P1 - Direito Administrativo#Anulação, revogação e convalidação (arts. 53 a 55)]]: literal dos arts. 53 a 55 da Lei 9.784.
+> - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]]: arts. 21 e 24.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Ato)
+> - FGV, MACAEPREV 2024 (Analista) → construtora desrespeita as condições de altura e andares da licença: **cassação**, extinção por vontade da Administração (gab. D) (p. 174).
+> - FGV, Vitória 2024 (Auditor de Controle Interno) → extinção do ato negocial a pedido do particular, mesmo já usufruído em parte: **renúncia** (gab. A) (p. 184).
+> - FGV, TJ-MT 2024 (Juiz) → comissionado efetivado sem concurso, ação civil pública do MP: **não se aplicam** prescrição nem decadência (gab. E) (p. 182).
+> - FGV, MP-RJ 2016 (Analista) → investidura de candidata que fraudou o concurso declarada nula: **autotutela**, que permite invalidar os ilegais (gab. D) (p. 213).
+> - FGV, SMF Niterói 2015 (Fiscal de Posturas) → auto de infração invalidado porque a licença existia: princípio da **autotutela** (gab. E) (p. 229).
+> - FGV, SEPOG-RO 2017 (Técnico) → V, F, V: a anulação desfaz as relações resultantes; é falso que os efeitos "não retroagem"; os efeitos ex tunc podem ser **flexibilizados** (modulação) (gab. C) (p. 207).
+> - FGV, Paulínia 2015 (Guarda) → ato vinculado do Executivo municipal: invalidado por vício de legalidade pelo próprio Executivo **e** pelo Judiciário (gab. A) (p. 225).
+> - FGV, ALMT 2013 (Técnico) → a invalidação pode ser reconhecida **de ofício** pela Administração; erradas: ex nunc, convalidação impossível, Judiciário impedido, revogação com o mesmo efeito (gab. A) (p. 244).
+> - FGV, TJ-MG 2021 (Juiz) → a Administração pode **revogar** por conveniência ou oportunidade, respeitados os direitos adquiridos; erradas a anulação "a qualquer tempo" e a revogação "sem gerar direitos" (gab. C) (p. 192).
+
+### Revogação e convalidação
+- [ ] status [dom:: 0] [peso:: 2]
+- **Revogação:** supressão de ato **válido** por interesse público superveniente que o tornou inconveniente ou inoportuno (Estratégia, Ato, p. 131).
+  - Recai sobre ato **válido, eficaz** (excepcionalmente ainda não eficaz, **nunca exaurido**) e **discricionário**; é ato discricionário sobre ato discricionário (p. 131–132).
+  - Só quem editou: nenhum Poder revoga ato de outro, e o Judiciário não revoga (p. 131).
+  - Efeitos **ex nunc**. Macete: "tapa na testa" (ex tunc, a cabeça vai para trás) × "tapa na nuca" (ex nunc, vai para a frente) (p. 132–133).
+  - Competência: a autoridade que editou ou a superior; outra fora da cadeia, só com lei expressa; a competência tem de ser **atual** (p. 133).
+- **Não se revogam** (p. 134–135):
+  - atos **ilegais** (anulam-se ou convalidam-se);
+  - atos **vinculados** (anulação ou cassação);
+  - atos **exauridos** (a licença para interesses particulares já terminada);
+  - quando já se **esgotou a competência**: o recurso subiu e quem decidiu só podia reconsiderar em 5 dias (Lei 9.784, art. 56, § 1º);
+  - **meros atos** (certidão, atestado, parecer, voto: não se revoga a realidade);
+  - atos de procedimento já superados (**preclusão**: assinado o contrato, não se revoga a licitação);
+  - atos que geraram **direito adquirido** (CF, art. 5º, XXXVI).
+- **Ab-rogação** (total) × **derrogação** (parcial); ambas desfazem só os efeitos **próprios**, nunca os impróprios (o dano ao imóvel desapropriado continua a indenizar) (p. 137–139).
+- **Ato complexo se revoga por simetria:** só com a vontade de todos os órgãos que o formaram (STJ, MS 14.731/DF, Primeira Seção, 14/12/2016) (p. 158). **Súmula 6 do STF:** revogar ou anular aposentadoria ou outro ato aprovado pelo Tribunal de Contas não produz efeitos antes de aprovado por ele (p. 157).
+- **Convalidação:** o Brasil adota a **teoria dualista** (atos nulos × anuláveis), por isso há vício sanável (p. 139). Convalidar (saneamento, aperfeiçoamento) é **corrigir**, não desfazer; mantém os efeitos, **ex tunc** (as férias dadas por Ana valem desde o início quando Maria, a competente, convalida) (p. 140).
+  - **Condições** (Lei 9.784, art. 55): sem lesão ao interesse público, sem prejuízo a terceiros e com defeito sanável (p. 140).
+  - **Vícios sanáveis, "FoCo":** **competência**, salvo a **exclusiva** e a em razão da **matéria** (Ministério da Educação editando ato da Saúde), e **forma**, salvo a **essencial**, ligada a garantia de direitos (ampla defesa no PAD, decreto na desapropriação, edital na concorrência); a forma de mero padrão interno é sanável (requerimento em uma via em vez de duas) (p. 141–142).
+  - Vale para atos **vinculados e discricionários**, porque é controle de legalidade (p. 143).
+- **Quem convalida:** a **Administração**; o Judiciário não convalida, só invalida (p. 142, 144). O **particular** convalida quando faltou a manifestação dele exigida para o ato (exoneração a pedido sem requerimento escrito, suprido depois), o que se chama **saneamento** (p. 144–145).
+- **Dever ou faculdade** (Di Pietro): a convalidação é **vinculada**, salvo **vício de competência em ato discricionário**, em que o competente refaz o juízo de conveniência; a licença dada por subordinado incompetente o superior **tem de** convalidar (p. 146).
+- **Barreiras:** vício insanável; lesão ou prejuízo; **impugnação** do interessado, expressa (ação, recurso) ou por resistência, salvo quanto à motivação, que pode vir depois; e **decurso do tempo** (prescrição ou decadência) (p. 147).
+- **Espécies** (Carvalho Filho) (p. 148–149):
+  - **ratificação:** corrige competência e forma, pela mesma autoridade ou pela superior (para Di Pietro, só competência);
+  - **reforma:** novo ato **retira a parte inválida** e mantém a válida (férias e licença no mesmo ato; tira-se a licença);
+  - **conversão:** retira a parte inválida e **põe uma parte válida** no lugar (a licença vira afastamento legal).
+- **Divergências** (p. 149–150):
+  - reforma e conversão incidem sobre **objeto plúrimo**, a exceção à regra de que vício de objeto não se convalida;
+  - Di Pietro e Celso Antônio dizem que a **conversão** não é convalidação, mas a troca de um ato por outro de outra categoria, com efeitos retroativos;
+  - Di Pietro diz que a **reforma** atinge ato **válido**, por conveniência, ex nunc (decreto que desapropria parte do imóvel e depois o inteiro);
+  - na prova, siga o enunciado: "retira a parte inválida" é convalidação.
+- **Confirmação** (Di Pietro): a Administração **não corrige nem anula**, renuncia ao poder de anular o ato ilegal, sem prejuízo a terceiros, quando desfazer custaria mais que manter (loteamento de baixa renda ocupado há anos), ou fica impedida pela **prescrição**. Para Celso Antônio, confirmação é a convalidação feita por autoridade diversa da que editou o ato (p. 152–153).
+
+> [!quote]- Texto literal: Súmula 6 do STF; STJ, MS 14.731/DF (como transcritos no PDF Ato, p. 157–158)
+> **Súmula 6 (STF):** "A revogação ou anulação, pelo Poder Executivo, de aposentadoria, ou qualquer outro ato aprovado pelo Tribunal de Contas, não produz efeitos antes de aprovada por aquele tribunal, ressalvada a competência revisora do Judiciário."
+>
+> **MS 14.731/DF (STJ, Primeira Seção, julgado em 14/12/2016):** "Por simetria, apenas se admite a revogação do ato administrativo por autoridade/órgão competente para produzi-lo."
+
+> [!tip]- Lupa: anulação, revogação, cassação ou caducidade
+> - **A ideia em uma frase:** pergunte **por que** o ato morre: nasceu ilegal (anulação), ficou inconveniente (revogação), o beneficiário descumpriu as condições (cassação) ou uma lei nova o proibiu (caducidade).
+>
+> | | Ato atingido | Causa | Quem faz | Natureza e efeitos |
+> | --- | --- | --- | --- | --- |
+> | Anulação | ilegal | vício de legalidade | Administração ou Judiciário (provocado) | ex tunc (modulável) |
+> | Revogação | válido, discricionário | mérito superveniente | só a Administração que editou | ex nunc |
+> | Cassação | válido | falta do beneficiário | Administração | vinculada e sancionatória |
+> | Caducidade | válido | lei superveniente | Administração (retirada) | "ilegalidade posterior" |
+>
+> - **O erro clássico:** "revogar" o ato ilegal, revogar a licença (vinculada: cassa-se ou anula-se) ou dar efeito ex nunc à convalidação (ela retroage, como a anulação).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Vícios do ato administrativo]]: a lupa *o que se convalida* (FoCo) e os vícios de cada elemento.
+> - [[P1 - Direito Administrativo#Anulação, revogação e convalidação (arts. 53 a 55)]]: literal do art. 55 da Lei 9.784.
+> - [[P1 - Direito Administrativo#Recurso administrativo e revisão (arts. 56 a 65)]]: reconsideração em 5 dias (art. 56, § 1º), que fecha a competência para revogar.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Ato)
+> - FGV, CGU 2021 (AFFC) → portaria interministerial de Educação e Economia que o novo ministro quer revogar sem o outro: ato **complexo**, e a revogação exige a vontade de ambos, por simetria (STJ) (gab. B) (p. 191).
+> - FGV, TJ-PE 2024 (Juiz) → portaria conjunta das Secretarias de Educação e de Fazenda: a revogação é ato complexo e depende das **duas** secretarias (gab. E) (p. 181).
+> - FGV, SEFIN-RO 2017 (Contador) → secretário, no recurso, troca a prioridade escolhida pelo diretor por ser mais adequada ao interesse público: ato **discricionário revogado** (gab. B) (p. 202).
+> - FGV, SEPOG-RO 2017 (Técnico) → V, V, V: a revogação é discricionária e só sobre ato discricionário, mantém os direitos adquiridos e opera ex nunc (gab. D) (p. 206).
+> - FGV, SEFAZ-RJ 2011 (Analista de Controle Interno) → desfazimento pela própria Administração por conveniência e oportunidade: **revogação** (gab. A) (p. 239).
+> - FGV, CM Salvador 2017 → aproveitar ato com vício superável de forma ou competência, sem prejuízo a terceiros e com interesse público: **convalidação, ex tunc**; os distratores eram ratificação ex nunc, cassação, contraposição e confirmação (gab. B) (p. 198).
+> - FGV, Niterói 2015 (Fiscal de Tributos) → convalidação: aproveitar atos com vícios superáveis, no todo ou em parte, com efeitos **ex tunc** (gab. E) (p. 228).
+> - FGV, Pref. Salvador 2017 (Direito) → férias deferidas pelo chefe imediato, sendo o Secretário o competente: o Secretário **convalida** e Zacarias continua de férias (gab. E) (p. 208).
+> - FGV, MP-RJ 2016 (Técnico) → Secretário-Geral supre o vício de competência não exclusiva do diretor de RH: convalidação por **ratificação**, retroativa (gab. D) (p. 226).
+> - FGV, TRF1 2024 (Técnico) → convalidação cabível quando o ato **já começou a produzir efeitos**; impedem-na má-fé, desvio de finalidade, lesão ao interesse público e prejuízo a terceiros (gab. C) (p. 185).
+> - FGV, TJ-AM 2013 (Analista) → **convalidação e anulação** produzem, em regra, efeitos **retroativos** (gab. B) (p. 235).
 
 ## - Controle da administração pública no direito brasileiro.
 - [x] status [dom:: 1] [peso:: 2] [prova:: 6] ✅ 2026-10-25
