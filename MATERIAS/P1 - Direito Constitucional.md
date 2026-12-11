@@ -5246,6 +5246,411 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** conceito — Atividade econômica não regulamentada; a certa é "(B) não impede a sua exploração, o que decorre do princípio da livre iniciativa."
 > **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q34]]
+
+### Fundamentos e princípios da ordem econômica (art. 170)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Constituição econômica:** conjunto de normas que regulam o sistema econômico e a forma de intervenção do Estado na economia; a **material** é o núcleo que rege a economia, esteja ou não no texto constitucional; a **formal** é o que está positivado na CF, ainda que sem relevância material. Para José Afonso da Silva, são **elementos socioideológicos** (Estado social, intervencionista) (PDF 20, p. 3–4).
+- **Fundamentos:** <mark>valorização do trabalho humano</mark> e <mark>livre iniciativa</mark>. **Fim:** assegurar a todos **existência digna, conforme os ditames da justiça social**. A CF adota a economia de mercado, de índole capitalista, temperada pela justiça social (PDF 20, p. 4).
+- **Os 9 princípios (art. 170, I a IX):** soberania nacional; propriedade privada; função social da propriedade; livre concorrência; defesa do consumidor; defesa do meio ambiente (inclusive com **tratamento diferenciado conforme o impacto ambiental** de produtos, serviços e processos); redução das desigualdades **regionais e sociais**; busca do pleno emprego; tratamento favorecido para as **empresas de pequeno porte** constituídas sob as leis brasileiras **e** com sede e administração no País (PDF 20, p. 4–6).
+- **Livre concorrência não é absoluta:** o Estado intervém de forma direta (monopólios) ou indireta (regulação), e a lei reprime o abuso do poder econômico (art. 173, § 4º). O privilégio postal da ECT não viola a livre concorrência, porque serviço público pode ser prestado com exclusividade (PDF 20, p. 5).
+- **Princípios de integração** (José Afonso da Silva): defesa do consumidor, defesa do meio ambiente, redução das desigualdades e busca do pleno emprego, porque resolvem a marginalização regional ou social (PDF 20, p. 7).
+- **Parágrafo único:** é assegurado a todos o **livre exercício de qualquer atividade econômica, independentemente de autorização de órgãos públicos, salvo nos casos previstos em lei**; com o art. 5º, XIII, forma o princípio da liberdade de exercício de atividade econômica. A **Lei 13.874/2019** (Liberdade Econômica) dá garantias de livre mercado (PDF 20, p. 8).
+- ⚠️ A **dignidade da pessoa humana** é fundamento da República, mas **não** está no rol do art. 170 (COREN-CE 2021, PDF 20, p. 10); **saúde** e **seguridade social** também não (FGV, Senado 2008, PDF 20, p. 44).
+
+> [!quote]- Texto literal: CF/88, art. 170 (Planalto, baixado em 05/12/2026)
+> Art. 170. A ordem econômica, fundada na valorização do trabalho humano e na livre iniciativa, tem por fim assegurar a todos existência digna, conforme os ditames da justiça social, observados os seguintes princípios:
+> I - soberania nacional;
+> II - propriedade privada;
+> III - função social da propriedade;
+> IV - livre concorrência;
+> V - defesa do consumidor;
+> VI - defesa do meio ambiente, inclusive mediante tratamento diferenciado conforme o impacto ambiental dos produtos e serviços e de seus processos de elaboração e prestação;
+> VII - redução das desigualdades regionais e sociais;
+> VIII - busca do pleno emprego;
+> IX - tratamento favorecido para as empresas de pequeno porte constituídas sob as leis brasileiras e que tenham sua sede e administração no País.
+> Parágrafo único. É assegurado a todos o livre exercício de qualquer atividade econômica, independentemente de autorização de órgãos públicos, salvo nos casos previstos em lei.
+
+> [!tip]- Lupa: o que é e o que não é princípio do art. 170
+> **A ideia:** o art. 170 mistura liberalismo (propriedade privada, livre concorrência) e intervencionismo (função social, consumidor, ambiente, desigualdades, emprego); a banca testa o rol pela **troca de uma palavra**.
+> **Passo a passo:** (1) confira se o termo está entre os 9 incisos; (2) se estiver, confira o qualificador: "pequeno porte" (não médio nem grande), "constituídas sob as leis brasileiras **e** com sede e administração no País" (as duas coisas), "regionais **e** sociais", "propriedade **privada**" (não coletiva), "defesa do **consumidor**" (não do fornecedor); (3) desconfie de palavra estranha ao artigo: supremacia do interesse público, autonomia nacional, regulação da concorrência, privilégio às empresas nacionais, defesa de monopólios.
+> **Erro clássico:** "tratamento favorecido às empresas de pequeno **e médio** porte" (SEFAZ-RJ 2011, errado), "dignidade da pessoa humana" como princípio do art. 170 (é fundamento do art. 1º, III) e "a defesa do meio ambiente segue um padrão conceitual, sem olhar o impacto de produtos e serviços" (CODEMIG 2015, errado) (PDF 20, p. 40–43).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, SEFAZ-RJ 2011 (Auditor Fiscal) → "pequeno e médio porte" está errado: o tratamento favorecido <mark>não se estende às empresas de médio porte</mark> (gab. E) (PDF 20, p. 42–43).
+> - FGV, Pref. Recife 2014 (Auditor do Tesouro) → só "soberania nacional / redução das desigualdades regionais e sociais" são princípios; "supremacia do interesse público", "grande porte", "pleno cargo público" e "regulação da concorrência" não (gab. D) (PDF 20, p. 41).
+> - FGV, ALBA 2014 → princípio é a **redução das desigualdades regionais**; propriedade coletiva, privilégio às empresas nacionais, defesa de monopólios e proteção aos fornecedores não (gab. D) (PDF 20, p. 41–42).
+> - FGV, SEAD-AP 2010 (Fiscal da Receita) → escolher a opção que não corresponde ao art. 170 (gab. C) (PDF 20, p. 44–45).
+> - FGV, Senado 2008 → saúde e seguridade social não são princípios da ordem econômica; a livre iniciativa admite exploração direta pelo Estado em situações excepcionais (gab. D, só a II certa) (PDF 20, p. 43–44).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#- Princípios Fundamentais (art. 1º a 4º);]]: os valores sociais do trabalho e da livre iniciativa como fundamento da República (art. 1º, IV), repetidos no *caput* do art. 170, e a dignidade (art. 1º, III), que não entra no rol do art. 170.
+> - [[P1 - Direito Constitucional#Jurisprudência: livre iniciativa e livre concorrência]]: os julgados do STF que aplicam estes princípios.
+
+### Jurisprudência: livre iniciativa e livre concorrência
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Caso | Entendimento | Fonte |
+| --- | --- | --- |
+| Lei **municipal** que impede estabelecimentos do **mesmo ramo** em determinada área | <mark>ofende a livre concorrência</mark>; a súmula é princípio geral, não se aplica a todos os casos | SV 49 (PDF 20, p. 5) |
+| Lei municipal que fixa **distância mínima entre postos de combustíveis** | constitucional, por motivo de **segurança** | STF (PDF 20, p. 5) |
+| Lei que proíbe ou restringe o **transporte individual por aplicativo** | inconstitucional (livre iniciativa e livre concorrência); restrição à atividade econômica passa pelo teste da proporcionalidade | STF (PDF 20, p. 5 e 9) |
+| Regras de **regulamentação do mercado** e de **defesa do consumidor** | não violam a livre iniciativa, que não pode ser invocada para afastá-las | STF (PDF 20, p. 5–6) |
+| **Terceirização de atividade-fim** | legítima: a livre iniciativa dá liberdade para escolher a estratégia empresarial | STF (PDF 20, p. 6) |
+| Tarifa do CMN por **disponibilizar limite de cheque especial** | inconstitucional: põe o consumidor em vulnerabilidade, medida desproporcional | STF (PDF 20, p. 6) |
+| Exigir **certidão negativa de débitos fiscais** para exercer atividade econômica | <mark>sanção política</mark>: afronta a livre iniciativa, inconstitucional | STF, RE 374.981 (PDF 20, p. 37) |
+| Serviços estratégicos de TI da União com **exclusividade** de empresa pública federal | legítimo: arts. 170, p. ú., e 173 permitem restringir o livre exercício por soberania, segurança nacional e privacidade dos contribuintes | STF (PDF 20, p. 13) |
+
+> [!quote]- Texto literal: SV 49 e RE 374.981 (PDF 20, p. 5 e 37)
+> **Súmula Vinculante nº 49:** Ofende o princípio da livre concorrência lei municipal que impede a instalação de estabelecimentos comerciais do mesmo ramo em determinada área.
+> **RE 374981/RS (DJ 08/04/2005), como transcrito no PDF:** A exigência de certidão negativa de débitos fiscais com o Estado configura sanção política, ou seja, o estado se vale de meios indiretos de coerção, convertendo-os em instrumentos de acertamento da relação tributária, para, em função deles — e mediante interdição ou grave estrição ao exercício da atividade empresarial, econômica ou profissional — constranger o contribuinte a adimplir obrigações fiscais eventualmente em atraso.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, CGU 2021 (Auditor Federal de Finanças e Controle) → lei estadual que exige certidão negativa de débitos com o Estado para a inscrição de produtor rural é <mark>inconstitucional, por ser sanção política que afronta a livre iniciativa</mark> (gab. B) (PDF 20, p. 36–37).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: federalismo e competências]]: a SV 49 já está lá, no quadro das súmulas de competência municipal; aqui ela aparece pelo lado da livre concorrência.
+> - [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]]: o Tema 732 (conselho que suspende o exercício profissional por anuidade em atraso) é outra sanção política em matéria tributária.
+
+### Capital estrangeiro e empresa brasileira (arts. 171 e 172)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 172:** a lei disciplina, **com base no interesse nacional**, os investimentos de capital estrangeiro, **incentiva os reinvestimentos** e **regula a remessa de lucros**. É corolário da soberania nacional; a CF **não impede** o ingresso de capital estrangeiro (PDF 20, p. 10–11).
+- **EC 6/1995:** acabou com a distinção entre empresa brasileira de capital nacional e empresa brasileira de capital estrangeiro (o art. 171 foi revogado). Hoje só se distingue **empresa brasileira** (constituída sob as leis brasileiras **e** com sede e administração no País, seja o capital nacional ou estrangeiro) de **empresa estrangeira** (PDF 20, p. 11).
+
+> [!quote]- Texto literal: CF/88, art. 172 (Planalto, baixado em 05/12/2026)
+> Art. 172. A lei disciplinará, com base no interesse nacional, os investimentos de capital estrangeiro, incentivará os reinvestimentos e regulará a remessa de lucros.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Fundamentos e princípios da ordem econômica (art. 170)]]: o mesmo critério de empresa brasileira (leis brasileiras + sede e administração no País) aparece no tratamento favorecido do art. 170, IX, e na lavra de recursos minerais do art. 176, § 1º.
+
+### Exploração direta da atividade econômica (art. 173)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra (caput):** ressalvados os casos previstos na própria CF, a exploração direta de atividade econômica pelo Estado só é permitida quando necessária aos <mark>imperativos da segurança nacional</mark> ou a <mark>relevante interesse coletivo</mark>, **conforme definidos em lei**. É o princípio da **subsidiariedade** (PDF 20, p. 12).
+- ⚠️ **"Só" nesses dois casos?** A literalidade diz que sim, e a Cebraspe costuma cobrar assim; mas a ressalva "casos previstos nesta Constituição" abre outros, como os **monopólios da União** (art. 177) (PDF 20, p. 13 e 15).
+- **Quem atua:** empresas públicas e sociedades de economia mista **exploradoras** de atividade econômica (PDF 20, p. 13).
+- **§ 1º, estatuto jurídico** das estatais exploradoras: função social e fiscalização; **regime jurídico próprio das empresas privadas** (civil, comercial, trabalhista e tributário); licitação e contratação, observados os princípios da administração pública; conselhos de administração e fiscal com minoritários; mandatos, desempenho e responsabilidade dos administradores (PDF 20, p. 13–14).
+- **§ 1º não alcança as prestadoras de serviço público** (STF, ARE 689.588 AgR). Para o STF, a Lei 8.666/1993 é inconciliável com a agilidade do mercado concorrencial das estatais exploradoras (RE 441.280/RS) (PDF 20, p. 14–15).
+- **§ 2º:** EP e SEM **não podem gozar de privilégios fiscais não extensivos às do setor privado**; vale só para as exploradoras de atividade econômica (PDF 20, p. 13).
+- **§§ 4º e 5º** (normas de eficácia limitada): a lei **reprime o abuso do poder econômico** que vise à dominação dos mercados, à eliminação da concorrência e ao aumento arbitrário dos lucros; e responsabiliza a **pessoa jurídica**, sem prejuízo da responsabilidade individual dos dirigentes, nos atos contra a ordem econômica e financeira e contra a economia popular. A **Lei 12.529/2011** estrutura o Sistema Brasileiro de Defesa da Concorrência e o **CADE** (PDF 20, p. 16).
+
+> [!quote]- Texto literal: CF/88, art. 173 (Planalto, baixado em 05/12/2026)
+> Art. 173. Ressalvados os casos previstos nesta Constituição, a exploração direta de atividade econômica pelo Estado só será permitida quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei.
+> § 1º A lei estabelecerá o estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias que explorem atividade econômica de produção ou comercialização de bens ou de prestação de serviços, dispondo sobre:
+> I - sua função social e formas de fiscalização pelo Estado e pela sociedade;
+> II - a sujeição ao regime jurídico próprio das empresas privadas, inclusive quanto aos direitos e obrigações civis, comerciais, trabalhistas e tributários;
+> III - licitação e contratação de obras, serviços, compras e alienações, observados os princípios da administração pública;
+> IV - a constituição e o funcionamento dos conselhos de administração e fiscal, com a participação de acionistas minoritários;
+> V - os mandatos, a avaliação de desempenho e a responsabilidade dos administradores.
+> § 2º As empresas públicas e as sociedades de economia mista não poderão gozar de privilégios fiscais não extensivos às do setor privado.
+> § 3º A lei regulamentará as relações da empresa pública com o Estado e a sociedade.
+> § 4º A lei reprimirá o abuso do poder econômico que vise à dominação dos mercados, à eliminação da concorrência e ao aumento arbitrário dos lucros.
+> § 5º A lei, sem prejuízo da responsabilidade individual dos dirigentes da pessoa jurídica, estabelecerá a responsabilidade desta, sujeitando-a às punições compatíveis com sua natureza, nos atos praticados contra a ordem econômica e financeira e contra a economia popular.
+
+> [!tip]- Lupa: os três filtros do art. 173
+> **A ideia:** a livre iniciativa é do particular; o Estado empresário é exceção, e a CF diz **quem** define a exceção.
+> **Passo a passo:** (1) a hipótese está prevista na própria CF (monopólio do art. 177)? Pode explorar. (2) Se não, é segurança nacional ou relevante interesse coletivo? (3) Quem definiu isso foi **lei** (não decreto, não Constituição Estadual)? Só então a exploração é válida. Depois, para o regime: estatal **exploradora** segue o § 1º (regime privado) e o § 2º (sem privilégio fiscal); **prestadora de serviço público** fica fora dos dois.
+> **Erro clássico:** Constituição Estadual que obriga o Executivo a explorar certas atividades, ou decreto que define o "relevante interesse coletivo" → ambos inconstitucionais (Niterói 2015); "a lei isenta a pessoa jurídica e responsabiliza só os dirigentes" → errado, o § 5º responsabiliza a PJ **sem prejuízo** da dos dirigentes (Senado 2008); dominar o mercado vendendo abaixo do custo até quebrar os concorrentes não é "livre iniciativa", é abuso reprimido pelo § 4º (Salvador 2019) (PDF 20, p. 37–39 e 43–44).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, SMF Niterói 2015 (Fiscal de Tributos) → arts. 100 e 101 da Constituição do Estado YX <mark>são inconstitucionais</mark>: a CE não pode criar a obrigação de explorar, e a relevância para o interesse coletivo deve ser definida em **lei**, não em decreto (gab. C) (PDF 20, p. 38–39).
+> - FGV, CODEMIG 2015 → a exploração direta é possível quando necessária a **relevante interesse coletivo** (gab. B); exclusividade não vem do legislador infraconstitucional, mas da CF (monopólios) (PDF 20, p. 39–40).
+> - FGV, ALBA 2014 → salvo as situações expressas na CF, só quando **necessária aos imperativos da segurança nacional** (gab. B) (PDF 20, p. 42).
+> - FGV, Pref. Salvador 2019 (Fiscal de Serviços Municipais) → vender pela metade do custo até falir os concorrentes foi <mark>incorreto</mark>: a lei reprime a dominação dos mercados e a eliminação da concorrência (gab. B) (PDF 20, p. 37–38).
+> - FGV, Senado 2008 → afirmativa III errada: a PJ também responde pelos atos contra a ordem econômica (art. 173, § 5º) (PDF 20, p. 43–44).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.]]: a Lei 13.303/2016 é o estatuto que o § 1º manda editar; lá está, entre outras regras, a licitação própria das estatais.
+> - [[P1 - Direito Constitucional#Recursos minerais e monopólios da União (arts. 176 e 177)]]: o monopólio é o principal "caso previsto nesta Constituição" da ressalva do *caput*.
+
+### Estado agente normativo e regulador (art. 174)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Intervenção indireta:** como agente normativo e regulador, o Estado exerce, na forma da lei, três funções: **fiscalização**, **incentivo** e **planejamento**; este é <mark>determinante para o setor público e indicativo para o setor privado</mark> (PDF 20, p. 15).
+- **Fiscalização:** atividade tipicamente estatal (poder regulamentar, investigação e sanção); exemplo nos §§ 4º e 5º do art. 173 e na Lei 12.529/2011 (PDF 20, p. 16).
+- **Incentivo (fomento):** estímulo ao **cooperativismo** e ao associativismo (art. 174, § 2º); garimpo organizado em **cooperativas**, com prioridade na autorização ou concessão de pesquisa e lavra (§§ 3º e 4º); microempresas e EPP (art. 179) (PDF 20, p. 15–16).
+- **Planejamento:** a lei fixa as diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, que incorpora e compatibiliza os planos nacionais e regionais (§ 1º); se instrumenta por planos, em consonância com o plano plurianual (arts. 48, II e IV, e 165, § 4º) (PDF 20, p. 16).
+
+> [!quote]- Texto literal: CF/88, art. 174 (Planalto, baixado em 05/12/2026)
+> Art. 174. Como agente normativo e regulador da atividade econômica, o Estado exercerá, na forma da lei, as funções de fiscalização, incentivo e planejamento, sendo este determinante para o setor público e indicativo para o setor privado.
+> § 1º A lei estabelecerá as diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, o qual incorporará e compatibilizará os planos nacionais e regionais de desenvolvimento.
+> § 2º A lei apoiará e estimulará o cooperativismo e outras formas de associativismo.
+> § 3º O Estado favorecerá a organização da atividade garimpeira em cooperativas, levando em conta a proteção do meio ambiente e a promoção econômico-social dos garimpeiros.
+> § 4º As cooperativas a que se refere o parágrafo anterior terão prioridade na autorização ou concessão para pesquisa e lavra dos recursos e jazidas de minerais garimpáveis, nas áreas onde estejam atuando, e naquelas fixadas de acordo com o art. 21, XXV, na forma da lei.
+
+> [!tip]- Lupa: determinante × indicativo
+> **A ideia:** o plano do governo **manda** na administração pública e só **orienta** o particular; obrigar o privado a seguir o plano mataria a livre iniciativa.
+> **Passo a passo:** ao ler "planejamento", pergunte para **quem**: setor público → determinante (vincula); setor privado → indicativo (sinaliza). E confira as três funções: **fiscalizar, incentivar e planejar**, nenhuma a menos.
+> **Erro clássico:** inverter ("determinante para o setor privado", MPE-AM 2023; "determinante para ambos, vinculando os investimentos privados", Itajaí 2026) ou tirar uma das funções ("o Estado só fiscaliza, não incentiva nem planeja", Niterói 2018) (PDF 20, p. 17 e 38).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, Pref. Niterói 2018 → José (Estado só fiscaliza) e Antônio (fiscaliza, incentiva e planeja; planejamento determinante para o público e indicativo para o privado): <mark>Antônio está totalmente certo e José, só quanto à fiscalização</mark> (gab. E) (PDF 20, p. 38).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Transportes, MPE, turismo e requisição estrangeira (arts. 178 a 181)]]: o art. 179 é o outro exemplo de incentivo que o PDF dá.
+
+### Serviços públicos (art. 175)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Titularidade × execução:** o Estado é titular exclusivo dos serviços públicos (nenhum é livre à iniciativa privada); só a **execução** pode ser delegada ao particular. A CF e a lei não definem serviço público (PDF 20, p. 19–20).
+- **Formas (art. 175):** **diretamente** (órgãos ou entidades da administração indireta) ou **indiretamente**, sob **concessão** ou **permissão**, <mark>sempre através de licitação</mark>. O STF declarou inconstitucional lei estadual que prorrogava indefinidamente contratos administrativos (ADI 3.521) (PDF 20, p. 19–20).
+- **Lei do parágrafo único:** regime das concessionárias e permissionárias (contrato, prorrogação, caducidade, fiscalização e rescisão), direitos dos usuários, política tarifária e serviço adequado. É lei de normas gerais nacionais, a **Lei 8.987/1995**; também tratam do tema a Lei 9.074/1995 e a Lei 11.079/2004 (PDF 20, p. 20–21).
+- **Autorização** (art. 21, XII): outra forma de prestação indireta que, ao contrário da concessão e da permissão, em geral **dispensa licitação** (PDF 20, p. 21).
+
+| | Concessão | Permissão |
+| --- | --- | --- |
+| Delegatário | pessoa **jurídica** ou consórcio de empresas (nunca pessoa física) | pessoa **física ou jurídica** |
+| Licitação | concorrência ou diálogo competitivo | sim, sem modalidade prevista |
+| Natureza | prazo determinado, sem precariedade | **precária**, revogável a qualquer tempo |
+| Risco e remuneração | por conta e risco do particular, tarifa do usuário | idem |
+
+*(Lei 8.987/1995, art. 2º, como resumido no PDF 20, p. 20)*
+
+> [!quote]- Texto literal: CF/88, art. 175 (Planalto, baixado em 05/12/2026)
+> Art. 175. Incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre através de licitação, a prestação de serviços públicos.
+> Parágrafo único. A lei disporá sobre:
+> I - o regime das empresas concessionárias e permissionárias de serviços públicos, o caráter especial de seu contrato e de sua prorrogação, bem como as condições de caducidade, fiscalização e rescisão da concessão ou permissão;
+> II - os direitos dos usuários;
+> III - política tarifária;
+> IV - a obrigação de manter serviço adequado.
+
+> [!example]- Cobrado em prova (questões do PDF)
+> - TCE-RJ 2023 → a prestação pode ser direta, por concessão ou por permissão (certo, art. 175) (PDF 20, p. 22).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Serviço Público.]]: a Lei 8.987/1995 em detalhe (princípios do serviço adequado, extinção da concessão, encampação × caducidade); aqui fica só a moldura constitucional.
+
+### Recursos minerais e monopólios da União (arts. 176 e 177)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Jazidas × solo (art. 176):** jazidas, demais recursos minerais e potenciais de energia hidráulica são **propriedade distinta da do solo** e **pertencem à União** (também art. 20, VIII e IX); ao **concessionário** fica a propriedade do **produto da lavra** (PDF 20, p. 22).
+- **Quem pode lavrar:** só mediante **autorização ou concessão da União**, no interesse nacional, por **brasileiros** ou **empresa constituída sob as leis brasileiras e com sede e administração no País** (§ 1º) (PDF 20, p. 22–24).
+- **Contrapartidas:** participação no resultado da exploração ou compensação financeira aos entes (art. 20, § 1º) e participação do **proprietário do solo** nos resultados da lavra, na forma e no valor da lei (art. 176, § 2º) (PDF 20, p. 22–23).
+- **§§ 3º e 4º:** a autorização de pesquisa é **sempre por prazo determinado**; autorizações e concessões **não podem ser cedidas ou transferidas** sem prévia anuência do poder concedente; o aproveitamento de **energia renovável de capacidade reduzida** dispensa autorização ou concessão (exemplo do PDF: a pequena cachoeira do sítio que abastece a família) (PDF 20, p. 23).
+- **Monopólio da União (art. 177), rol exaustivo:** (I) pesquisa e lavra de petróleo, gás natural e outros hidrocarbonetos fluidos; (II) **refinação** do petróleo nacional **ou estrangeiro**; (III) importação e exportação dos produtos e derivados básicos dessas atividades; (IV) transporte marítimo do petróleo bruto nacional ou dos derivados básicos produzidos no País e transporte por conduto de petróleo, derivados e gás de qualquer origem; (V) minérios e minerais nucleares, salvo os **radioisótopos** (PDF 20, p. 17–18).
+- **Flexibilização:** a União **pode contratar com empresas estatais ou privadas** as atividades dos incisos **I a IV** (§ 1º); os radioisótopos podem ser autorizados sob **regime de permissão** (art. 21, XXIII, b e c: uso agrícola, industrial e de pesquisa; produção para uso médico) (PDF 20, p. 18).
+
+> [!quote]- Texto literal: CF/88, art. 176 (Planalto, baixado em 05/12/2026)
+> Art. 176. As jazidas, em lavra ou não, e demais recursos minerais e os potenciais de energia hidráulica constituem propriedade distinta da do solo, para efeito de exploração ou aproveitamento, e pertencem à União, garantida ao concessionário a propriedade do produto da lavra.
+> § 1º A pesquisa e a lavra de recursos minerais e o aproveitamento dos potenciais a que se refere o "caput" deste artigo somente poderão ser efetuados mediante autorização ou concessão da União, no interesse nacional, por brasileiros ou empresa constituída sob as leis brasileiras e que tenha sua sede e administração no País, na forma da lei, que estabelecerá as condições específicas quando essas atividades se desenvolverem em faixa de fronteira ou terras indígenas.
+> § 2º É assegurada participação ao proprietário do solo nos resultados da lavra, na forma e no valor que dispuser a lei.
+> § 3º A autorização de pesquisa será sempre por prazo determinado, e as autorizações e concessões previstas neste artigo não poderão ser cedidas ou transferidas, total ou parcialmente, sem prévia anuência do poder concedente.
+> § 4º Não dependerá de autorização ou concessão o aproveitamento do potencial de energia renovável de capacidade reduzida.
+
+> [!quote]- Texto literal: CF/88, art. 177 (Planalto, baixado em 05/12/2026)
+> Art. 177. Constituem monopólio da União:
+> I - a pesquisa e a lavra das jazidas de petróleo e gás natural e outros hidrocarbonetos fluidos;
+> II - a refinação do petróleo nacional ou estrangeiro;
+> III - a importação e exportação dos produtos e derivados básicos resultantes das atividades previstas nos incisos anteriores;
+> IV - o transporte marítimo do petróleo bruto de origem nacional ou de derivados básicos de petróleo produzidos no País, bem assim o transporte, por meio de conduto, de petróleo bruto, seus derivados e gás natural de qualquer origem;
+> V - a pesquisa, a lavra, o enriquecimento, o reprocessamento, a industrialização e o comércio de minérios e minerais nucleares e seus derivados, com exceção dos radioisótopos cuja produção, comercialização e utilização poderão ser autorizadas sob regime de permissão, conforme as alíneas b e c do inciso XXIII do caput do art. 21 desta Constituição Federal.
+> § 1º A União poderá contratar com empresas estatais ou privadas a realização das atividades previstas nos incisos I a IV deste artigo observadas as condições estabelecidas em lei.
+> § 2º A lei a que se refere o § 1º disporá sobre:
+> I - a garantia do fornecimento dos derivados de petróleo em todo o território nacional;
+> II - as condições de contratação;
+> III - a estrutura e atribuições do órgão regulador do monopólio da União;
+> § 3º A lei disporá sobre o transporte e a utilização de materiais radioativos no território nacional.
+> § 4º A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de importação ou comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool combustível deverá atender aos seguintes requisitos:
+> I - a alíquota da contribuição poderá ser:
+> a) diferenciada por produto ou uso;
+> b) reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 150, III, b;
+> II - os recursos arrecadados serão destinados:
+> a) ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus derivados e derivados de petróleo;
+> b) ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás;
+> c) ao financiamento de programas de infra-estrutura de transportes.
+> d) ao pagamento de subsídios a tarifas de transporte público coletivo de passageiros.
+
+> [!quote]- Texto literal: CF/88, art. 20, VIII, IX e § 1º (Planalto, baixado em 05/12/2026)
+> Art. 20. São bens da União:
+> (...)
+> VIII - os potenciais de energia hidráulica;
+> IX - os recursos minerais, inclusive os do subsolo;
+> § 1º É assegurada, nos termos da lei, à União, aos Estados, ao Distrito Federal e aos Municípios a participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica e de outros recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação financeira por essa exploração.
+
+> [!warning]- Redação do art. 20, § 1º, no PDF
+> O PDF (p. 23) transcreve a redação antiga ("aos Estados, ao Distrito Federal e aos Municípios, bem como a órgãos da administração direta da União"). A CF do Planalto baixada em 05/12/2026 traz "à União, aos Estados, ao Distrito Federal e aos Municípios", que é o texto acima. Treine pela redação do Planalto.
+
+> [!tip]- Lupa: o que a União pode repassar no monopólio
+> **A ideia:** monopólio é **titularidade** exclusiva da União, não execução exclusiva; a CF deixa a União contratar quem execute.
+> **Passo a passo:** inciso I a IV (petróleo e gás) → a União pode **contratar** estatais **ou privadas** (§ 1º); inciso V (nuclear) → **sem** contratação; só os **radioisótopos** escapam, por **permissão**. Para recurso mineral comum (art. 176), não há monopólio: há **autorização ou concessão** a brasileiro ou empresa brasileira.
+> **Erro clássico:** "o monopólio impede contratar empresas privadas para explorar petróleo" (AGU 2023, errado); "a refinação só do petróleo nacional" (é nacional **ou estrangeiro**); "lavra concedida a empresa brasileira **sediada no exterior**" (MPE-PA 2023, errado: precisa de sede e administração no País) (PDF 20, p. 21–24).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#CIDE-Combustíveis na importação (CF, art. 177, § 4º; RA, arts. 299 a 304)]]: o § 4º do art. 177 (CIDE-Combustíveis, com a alínea "d" do inciso II incluída pela EC 132/2023) está lá, pelo lado da importação; o PDF não trata do § 4º.
+> - [[P1 - Direito Constitucional#Exploração direta da atividade econômica (art. 173)]]: o monopólio é o "caso previsto nesta Constituição" que o *caput* ressalva.
+
+### Transportes, MPE, turismo e requisição estrangeira (arts. 178 a 181)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Transportes (art. 178):** a lei ordena os transportes aéreo, aquático e terrestre; no transporte **internacional**, observa os acordos firmados pela União, atendido o **princípio da reciprocidade**. A redação atual vem da **EC 7/1995**, que acabou com a exclusividade das embarcações brasileiras na **cabotagem** (PDF 20, p. 24).
+- **Microempresas e EPP (art. 179):** União, Estados, DF e Municípios dispensam **tratamento jurídico diferenciado**, simplificando ou eliminando/reduzindo por lei as obrigações administrativas, tributárias, previdenciárias e creditícias (PDF 20, p. 6–7).
+- **Turismo (art. 180):** todos os entes promovem e incentivam o turismo como fator de desenvolvimento social e econômico; é **norma programática** (PDF 20, p. 24).
+- **Requisição estrangeira (art. 181):** atender requisição de documento ou informação **de natureza comercial**, feita por autoridade administrativa ou judiciária **estrangeira**, a pessoa residente ou domiciliada no País **depende de autorização do Poder competente** (PDF 20, p. 24).
+
+> [!quote]- Texto literal: CF/88, art. 178 (Planalto, baixado em 05/12/2026)
+> Art. 178. A lei disporá sobre a ordenação dos transportes aéreo, aquático e terrestre, devendo, quanto à ordenação do transporte internacional, observar os acordos firmados pela União, atendido o princípio da reciprocidade.
+> Parágrafo único. Na ordenação do transporte aquático, a lei estabelecerá as condições em que o transporte de mercadorias na cabotagem e a navegação interior poderão ser feitos por embarcações estrangeiras.
+
+> [!quote]- Texto literal: CF/88, art. 179 (Planalto, baixado em 05/12/2026)
+> Art. 179. A União, os Estados, o Distrito Federal e os Municípios dispensarão às microempresas e às empresas de pequeno porte, assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e creditícias, ou pela eliminação ou redução destas por meio de lei.
+
+> [!quote]- Texto literal: CF/88, art. 180 (Planalto, baixado em 05/12/2026)
+> Art. 180. A União, os Estados, o Distrito Federal e os Municípios promoverão e incentivarão o turismo como fator de desenvolvimento social e econômico.
+
+> [!quote]- Texto literal: CF/88, art. 181 (Planalto, baixado em 05/12/2026)
+> Art. 181. O atendimento de requisição de documento ou informação de natureza comercial, feita por autoridade administrativa ou judiciária estrangeira, a pessoa física ou jurídica residente ou domiciliada no País dependerá de autorização do Poder competente.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Fundamentos e princípios da ordem econômica (art. 170)]]: o art. 179 concretiza o princípio do art. 170, IX (que fala só em empresas de **pequeno porte**; o art. 179 inclui as **microempresas**).
+
+### Política urbana (arts. 182 e 183)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quem executa:** o **Poder Público municipal**, conforme diretrizes gerais fixadas em **lei federal** de caráter nacional; o objetivo é ordenar as funções sociais da cidade e garantir o bem-estar dos habitantes (PDF 20, p. 24).
+- **Plano diretor:** instrumento básico da política urbana, **aprovado pela Câmara Municipal**, <mark>obrigatório para cidades com mais de 20 mil habitantes</mark>; a propriedade urbana cumpre a função social quando atende às exigências do plano diretor (§§ 1º e 2º) (PDF 20, p. 24–25).
+- **Desapropriação urbana comum:** <mark>prévia e justa indenização em dinheiro</mark> (§ 3º), a regra geral (PDF 20, p. 25).
+- **Solo urbano não edificado, subutilizado ou não utilizado (§ 4º):** o Município, por **lei específica** para área incluída no plano diretor e nos termos da lei federal, pode exigir o adequado aproveitamento, sob pena, **sucessivamente**, de: (I) parcelamento ou edificação compulsórios; (II) **IPTU progressivo no tempo**; (III) **desapropriação-sanção**, paga em **títulos da dívida pública** aprovados previamente pelo **Senado**, resgatáveis em **até 10 anos**, em parcelas anuais, iguais e sucessivas (PDF 20, p. 25).
+- **Desapropriação confiscatória (art. 243, EC 81/2014):** imóveis rurais **e** urbanos com **culturas ilegais de plantas psicotrópicas** ou **exploração de trabalho escravo** são expropriados **sem qualquer indenização** e destinados à reforma agrária e a programas de habitação popular. Para o STF, afasta-se a expropriação se o proprietário provar que **não teve culpa**, nem *in vigilando* nem *in eligendo*; o ônus da prova é dele, e não ter participado diretamente não basta (responsabilidade subjetiva, próxima da objetiva) (PDF 20, p. 25–26).
+- **Usucapião especial urbana (art. 183, pró-moradia):** área urbana de **até 250 m²**, posse por **5 anos** ininterruptos e sem oposição, para **moradia** própria ou da família, sem ser proprietário de **outro imóvel urbano ou rural**; reconhecida **uma só vez** ao mesmo possuidor; **imóvel público não é usucapido**. O tempo de posse anterior à CF/88 não conta (STF). Lei municipal de **módulo mínimo** de lote (ex.: 300 m²) não impede a usucapião (STF, RE 422.349/RS) (PDF 20, p. 26–27).
+
+> [!quote]- Texto literal: CF/88, art. 182 (Planalto, baixado em 05/12/2026)
+> Art. 182. A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes.
+> § 1º O plano diretor, aprovado pela Câmara Municipal, obrigatório para cidades com mais de vinte mil habitantes, é o instrumento básico da política de desenvolvimento e de expansão urbana.
+> § 2º A propriedade urbana cumpre sua função social quando atende às exigências fundamentais de ordenação da cidade expressas no plano diretor.
+> § 3º As desapropriações de imóveis urbanos serão feitas com prévia e justa indenização em dinheiro.
+> § 4º É facultado ao Poder Público municipal, mediante lei específica para área incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de:
+> I - parcelamento ou edificação compulsórios;
+> II - imposto sobre a propriedade predial e territorial urbana progressivo no tempo;
+> III - desapropriação com pagamento mediante títulos da dívida pública de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o valor real da indenização e os juros legais.
+
+> [!quote]- Texto literal: CF/88, art. 183 (Planalto, baixado em 05/12/2026)
+> Art. 183. Aquele que possuir como sua área urbana de até duzentos e cinqüenta metros quadrados, por cinco anos, ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.
+> § 1º O título de domínio e a concessão de uso serão conferidos ao homem ou à mulher, ou a ambos, independentemente do estado civil.
+> § 2º Esse direito não será reconhecido ao mesmo possuidor mais de uma vez.
+> § 3º Os imóveis públicos não serão adquiridos por usucapião.
+
+> [!quote]- Texto literal: CF/88, art. 243 (Planalto, baixado em 05/12/2026)
+> Art. 243. As propriedades rurais e urbanas de qualquer região do País onde forem localizadas culturas ilegais de plantas psicotrópicas ou a exploração de trabalho escravo na forma da lei serão expropriadas e destinadas à reforma agrária e a programas de habitação popular, sem qualquer indenização ao proprietário e sem prejuízo de outras sanções previstas em lei, observado, no que couber, o disposto no art. 5º.
+> Parágrafo único. Todo e qualquer bem de valor econômico apreendido em decorrência do tráfico ilícito de entorpecentes e drogas afins e da exploração de trabalho escravo será confiscado e reverterá a fundo especial com destinação específica, na forma da lei.
+
+> [!tip]- Lupa: a escada do § 4º e os números da usucapião urbana
+> **A ideia:** a cidade cobra a função social do terreno parado em degraus, do mais leve ao mais grave; só o último degrau tira a propriedade, e mesmo assim com indenização (em títulos).
+> **Passo a passo:** lei específica + área no plano diretor → (1) parcelar ou edificar; não cumpriu → (2) IPTU progressivo no tempo; não cumpriu → (3) desapropriação com títulos da dívida pública (Senado aprova, resgate em até 10 anos). Compare com as outras: urbana comum = dinheiro prévio; confiscatória (art. 243) = **nenhuma** indenização. Na usucapião urbana: **250 m², 5 anos, moradia, nenhum outro imóvel, uma vez só, nunca bem público**.
+> **Erro clássico:** pular degrau ("desapropriar de imediato" ou "multa de até 100% do IPTU", OAB XI); "plano diretor obrigatório para mais de **15 mil** habitantes" (MPE-SE 2023, errado: 20 mil); "a política urbana é executada pelas três esferas" (CONDER 2013, errado: Município); "desapropriação urbana com indenização em dinheiro ou não" (CONDER 2013, errado: a regra é dinheiro) (PDF 20, p. 27–28 e 46).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF)
+> - FGV, CONDER-BA 2013 → só a II está certa: <mark>o plano diretor é o instrumento básico</mark>; a política urbana é do Município e a desapropriação urbana é em dinheiro (gab. B) (PDF 20, p. 46).
+> - OAB XI (FGV) → terreno ocioso que descumpre o plano diretor: o Município pode <mark>determinar a edificação compulsória</mark> (gab. C) (PDF 20, p. 45–46).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)]]: o quadro das desapropriações (comum, sanção urbana, sanção agrária, confiscatória) já está lá, ao lado da função social do art. 5º, XXIII.
+> - [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]] e [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU]]: a progressividade **no tempo** (art. 182, § 4º, II, extrafiscal) convive com a progressividade em razão do valor (art. 156, § 1º, fiscal).
+> - [[P1 - Direito Civil#Da Aquisição da Propriedade Imóvel - Usucapião, Acessão e Registro (arts. 1.238 a 1.259)]]: as usucapiões do Código Civil, com o mesmo par 250 m² / 5 anos no art. 1.240.
+> - [[P1 - Direito Administrativo#- Intervenção do Estado na propriedade. ]]: a desapropriação pelo lado do Direito Administrativo.
+
+### Política agrícola, fundiária e reforma agrária (arts. 184 a 191)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Política agrícola (art. 187):** planejada e executada na forma da lei, com participação efetiva de produtores e trabalhadores rurais e dos setores de comercialização, armazenamento e transportes, considerando crédito e instrumentos fiscais, preços compatíveis com os custos e garantia de comercialização, pesquisa e tecnologia, assistência técnica e extensão rural, seguro agrícola, cooperativismo, eletrificação rural e irrigação e habitação do trabalhador rural; inclui as atividades agroindustriais, agropecuárias, pesqueiras e florestais e se compatibiliza com a reforma agrária (PDF 20, p. 29–30).
+- **Política fundiária (arts. 188 e 190):** a destinação das terras **públicas e devolutas** se compatibiliza com a política agrícola e a reforma agrária. Alienar ou conceder terras públicas **acima de 2.500 hectares** a pessoa física ou jurídica, ainda que por interposta pessoa, depende de <mark>prévia aprovação do Congresso Nacional</mark>, **salvo** para reforma agrária. A lei regula e limita a aquisição ou o arrendamento de imóvel rural por **estrangeiro** e define os casos que dependem de autorização do Congresso (PDF 20, p. 30).
+- **Usucapião especial rural (art. 191, *pro labore*):** quem **não é proprietário de imóvel rural ou urbano**, possui por **5 anos** ininterruptos, sem oposição, área rural **de até 50 hectares**, tornando-a **produtiva** por seu trabalho ou da família e **morando** nela; imóvel público não é usucapido (PDF 20, p. 30).
+- **Impenhorabilidade:** para o STF, é impenhorável a pequena propriedade rural familiar formada por mais de um terreno, se **contínuos** e com área total **inferior a 4 módulos fiscais**; para o STJ (REsp 1.591.298/RJ), nem por dívida estranha à atividade produtiva. O módulo fiscal, fixado pelo INCRA por município, varia de 5 a 110 hectares (PDF 20, p. 31).
+- **Reforma agrária (art. 184):** compete à **União** desapropriar por **interesse social** o imóvel rural que **não cumpre a função social**, com prévia e justa indenização em <mark>títulos da dívida agrária</mark> (cláusula de preservação do valor real, resgatáveis em **até 20 anos, a partir do 2º ano** de emissão); **benfeitorias úteis e necessárias em dinheiro**; o decreto de interesse social autoriza a ação; **lei complementar** fixa o rito sumário; as transferências são **isentas** de impostos federais, estaduais e municipais (PDF 20, p. 31–32).
+- **Função social rural (art. 186):** cumprida quando a propriedade atende, **simultaneamente**, a aproveitamento racional e adequado; uso adequado dos recursos naturais e preservação do meio ambiente; observância das relações de trabalho; exploração que favoreça o bem-estar de proprietários e trabalhadores (PDF 20, p. 32).
+- **Insuscetíveis de desapropriação para reforma agrária (art. 185):** a **pequena e média** propriedade rural, **desde que o proprietário não possua outra**, e a **propriedade produtiva** (PDF 20, p. 32–33).
+- **Beneficiários (art. 189):** recebem títulos de domínio ou de concessão de uso **inegociáveis por 10 anos**, conferidos ao homem, à mulher ou a ambos, independentemente do estado civil (PDF 20, p. 33).
+
+> [!quote]- Texto literal: CF/88, art. 184 (Planalto, baixado em 05/12/2026)
+> Art. 184. Compete à União desapropriar por interesse social, para fins de reforma agrária, o imóvel rural que não esteja cumprindo sua função social, mediante prévia e justa indenização em títulos da dívida agrária, com cláusula de preservação do valor real, resgatáveis no prazo de até vinte anos, a partir do segundo ano de sua emissão, e cuja utilização será definida em lei.
+> § 1º As benfeitorias úteis e necessárias serão indenizadas em dinheiro.
+> § 2º O decreto que declarar o imóvel como de interesse social, para fins de reforma agrária, autoriza a União a propor a ação de desapropriação.
+> § 3º Cabe à lei complementar estabelecer procedimento contraditório especial, de rito sumário, para o processo judicial de desapropriação.
+> § 4º O orçamento fixará anualmente o volume total de títulos da dívida agrária, assim como o montante de recursos para atender ao programa de reforma agrária no exercício.
+> § 5º São isentas de impostos federais, estaduais e municipais as operações de transferência de imóveis desapropriados para fins de reforma agrária.
+
+> [!quote]- Texto literal: CF/88, art. 185 (Planalto, baixado em 05/12/2026)
+> Art. 185. São insuscetíveis de desapropriação para fins de reforma agrária:
+> I - a pequena e média propriedade rural, assim definida em lei, desde que seu proprietário não possua outra;
+> II - a propriedade produtiva.
+> Parágrafo único. A lei garantirá tratamento especial à propriedade produtiva e fixará normas para o cumprimento dos requisitos relativos a sua função social.
+
+> [!quote]- Texto literal: CF/88, art. 186 (Planalto, baixado em 05/12/2026)
+> Art. 186. A função social é cumprida quando a propriedade rural atende, simultaneamente, segundo critérios e graus de exigência estabelecidos em lei, aos seguintes requisitos:
+> I - aproveitamento racional e adequado;
+> II - utilização adequada dos recursos naturais disponíveis e preservação do meio ambiente;
+> III - observância das disposições que regulam as relações de trabalho;
+> IV - exploração que favoreça o bem-estar dos proprietários e dos trabalhadores.
+
+> [!quote]- Texto literal: CF/88, art. 187 (Planalto, baixado em 05/12/2026)
+> Art. 187. A política agrícola será planejada e executada na forma da lei, com a participação efetiva do setor de produção, envolvendo produtores e trabalhadores rurais, bem como dos setores de comercialização, de armazenamento e de transportes, levando em conta, especialmente:
+> I - os instrumentos creditícios e fiscais;
+> II - os preços compatíveis com os custos de produção e a garantia de comercialização;
+> III - o incentivo à pesquisa e à tecnologia;
+> IV - a assistência técnica e extensão rural;
+> V - o seguro agrícola;
+> VI - o cooperativismo;
+> VII - a eletrificação rural e irrigação;
+> VIII - a habitação para o trabalhador rural.
+> § 1º Incluem-se no planejamento agrícola as atividades agro-industriais, agropecuárias, pesqueiras e florestais.
+> § 2º Serão compatibilizadas as ações de política agrícola e de reforma agrária.
+
+> [!quote]- Texto literal: CF/88, art. 188 (Planalto, baixado em 05/12/2026)
+> Art. 188. A destinação de terras públicas e devolutas será compatibilizada com a política agrícola e com o plano nacional de reforma agrária.
+> § 1º A alienação ou a concessão, a qualquer título, de terras públicas com área superior a dois mil e quinhentos hectares a pessoa física ou jurídica, ainda que por interposta pessoa, dependerá de prévia aprovação do Congresso Nacional.
+> § 2º Excetuam-se do disposto no parágrafo anterior as alienações ou as concessões de terras públicas para fins de reforma agrária.
+
+> [!quote]- Texto literal: CF/88, art. 189 (Planalto, baixado em 05/12/2026)
+> Art. 189. Os beneficiários da distribuição de imóveis rurais pela reforma agrária receberão títulos de domínio ou de concessão de uso, inegociáveis pelo prazo de dez anos.
+> Parágrafo único. O título de domínio e a concessão de uso serão conferidos ao homem ou à mulher, ou a ambos, independentemente do estado civil, nos termos e condições previstos em lei.
+
+> [!quote]- Texto literal: CF/88, art. 190 (Planalto, baixado em 05/12/2026)
+> Art. 190. A lei regulará e limitará a aquisição ou o arrendamento de propriedade rural por pessoa física ou jurídica estrangeira e estabelecerá os casos que dependerão de autorização do Congresso Nacional.
+
+> [!quote]- Texto literal: CF/88, art. 191 (Planalto, baixado em 05/12/2026)
+> Art. 191. Aquele que, não sendo proprietário de imóvel rural ou urbano, possua como seu, por cinco anos ininterruptos, sem oposição, área de terra, em zona rural, não superior a cinqüenta hectares, tornando-a produtiva por seu trabalho ou de sua família, tendo nela sua moradia, adquirir-lhe-á a propriedade.
+> Parágrafo único. Os imóveis públicos não serão adquiridos por usucapião.
+
+> [!tip]- Lupa: urbano × rural, lado a lado
+> **A ideia:** as duas políticas punem a propriedade que não cumpre a função social e premiam quem dá uso à terra, mas cada uma com ente, moeda e números próprios.
+> **Passo a passo:**
+>
+> | | Urbano | Rural |
+> | --- | --- | --- |
+> | Quem desapropria por função social | **Município** (art. 182, § 4º, III) | **União** (art. 184) |
+> | Como paga | títulos da dívida **pública**, Senado aprova, até **10 anos** | títulos da dívida **agrária**, até **20 anos a partir do 2º ano**; benfeitorias úteis e necessárias em **dinheiro** |
+> | Usucapião especial | até **250 m²**, 5 anos, moradia | até **50 ha**, 5 anos, moradia **e** produtividade |
+> | Não ter outro imóvel | nem urbano nem rural | nem rural nem urbano |
+> | Bem público | não se usucape | não se usucape |
+>
+> **Erro clássico:** "terras públicas acima de **1.500** ha" (MPE-PA 2023, errado: 2.500); "indenização em dinheiro, incluindo benfeitorias" ou "títulos da dívida agrária, incluindo as benfeitorias" (OAB XI, errados: benfeitorias úteis e necessárias em dinheiro, o resto em TDA); "a pequena propriedade é sempre insuscetível" (só se o dono não tiver outra) (PDF 20, p. 34 e 47).
+
+> [!example]- Cobrado em prova (questões do PDF)
+> - OAB XI (FGV) → a desapropriação para reforma agrária se faz <mark>em títulos da dívida agrária, mas as benfeitorias úteis e necessárias são indenizadas em dinheiro</mark> (gab. D) (PDF 20, p. 46–47).
+> - TJ-PA 2026 → usucapião rural: até 50 ha, moradia, produtividade e posse mansa por 5 anos (certo) (PDF 20, p. 33–34).
+> - Pref. São Paulo 2023 → o título de domínio da reforma agrária é inegociável por 10 anos (certo) (PDF 20, p. 34–35).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Política urbana (arts. 182 e 183)]]: o lado urbano da mesma lógica, comparado na lupa acima.
+> - [[P1 - Direito Administrativo#- Intervenção do Estado na propriedade. ]]: a desapropriação por interesse social no Direito Administrativo.
+> - [[P1 - Direito Constitucional#Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)]]: a impenhorabilidade da pequena propriedade rural (art. 5º, XXVI) e a desapropriação-sanção agrária no quadro das intervenções na propriedade.
+
+### Sistema Financeiro Nacional (art. 192)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 192 (EC 40/2003):** a emenda suprimiu os incisos, alíneas e parágrafos originais sem mudar o conteúdo de forma substancial. O SFN, estruturado para promover o desenvolvimento equilibrado e servir aos interesses da coletividade, **abrangendo as cooperativas de crédito**, é regulado por <mark>leis complementares</mark> (no plural), que tratam inclusive da **participação do capital estrangeiro** nas instituições que o integram (PDF 20, p. 35).
+- A regulação do **DPVAT** e do seguro obrigatório de danos pessoais causados por embarcações exige **lei complementar**, pelo art. 192 (PDF 20, p. 35).
+- ⚠️ A CF **não veda** o capital estrangeiro no SFN: estabelece condições (art. 192 e art. 52 do ADCT) (Cebraspe, SUSEP 2025, PDF 20, p. 35–36).
+
+> [!warning]- Erro de digitação no PDF
+> O PDF (p. 35) diz que a EC 40/2003 suprimiu os incisos e parágrafos "do art. 182"; o dispositivo é o **art. 192**.
+
+> [!quote]- Texto literal: CF/88, art. 192 (Planalto, baixado em 05/12/2026)
+> Art. 192. O sistema financeiro nacional, estruturado de forma a promover o desenvolvimento equilibrado do País e a servir aos interesses da coletividade, em todas as partes que o compõem, abrangendo as cooperativas de crédito, será regulado por leis complementares que disporão, inclusive, sobre a participação do capital estrangeiro nas instituições que o integram.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Capital estrangeiro e empresa brasileira (arts. 171 e 172)]]: a regra geral do capital estrangeiro (art. 172), da qual a participação no SFN é caso específico, por lei complementar.
+
 ## - Ordem Social (art. 193 a 232);
 - [ ] status [dom:: 2] [peso:: 2]
 
