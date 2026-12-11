@@ -740,7 +740,7 @@
     "scroll": 0.1721311475409836
   },
   "Detalhes/Painel/Hoje.md": {
-    "scroll": 20.327964077942212,
+    "scroll": 0,
     "expandedKeys": []
   },
   "MATERIAS/P1 - Direito Constitucional.md": {
@@ -844,9 +844,21 @@
   "MATERIAS/P1 - Macro Economia.md": {
     "expandedKeys": [
       "item-2-5",
-      "item-1-3"
+      "item-1-3",
+      "item-1-0",
+      "item-2-10"
     ],
-    "scroll": 112.62751677852349
+    "scroll": 793.2024291497976,
+    "cursor": {
+      "from": {
+        "line": 435,
+        "ch": 0
+      },
+      "to": {
+        "line": 435,
+        "ch": 0
+      }
+    }
   },
   "2026-11-23.md": {
     "expandedKeys": [],
@@ -1141,7 +1153,7 @@
     ]
   },
   "MATERIAS/P2 - Legislação Aduaneira.md": {
-    "scroll": 125.7979886239035,
+    "scroll": 802.9939759036145,
     "expandedKeys": [
       "item-1-0",
       "item-2-2",
@@ -1278,7 +1290,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 16.867790997347093
+    "scroll": 34.577777777777776
   },
   "RFB/Registro de Decisões.md": {
     "expandedKeys": [
@@ -1338,6 +1350,42 @@
       "item-2-1",
       "item-1-0"
     ],
+    "scroll": 0
+  },
+  "inbox/RFB/Legislacao-Aduaneira/md/5. Regimes aduaneiros aplicados em á.md": {
+    "expandedKeys": [],
+    "scroll": 147.48205731813178
+  },
+  "LearnKit/Erros/Administração e Governança Pública.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "LearnKit/Erros/Auditoria.md": {
+    "expandedKeys": [],
+    "scroll": 64.72131147540983
+  },
+  "LearnKit/Erros/Contabilidade Geral.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "LearnKit/Erros/Português.md": {
+    "expandedKeys": [],
+    "scroll": 0.014388489208633094
+  },
+  "LearnKit/Erros/Legislação Aduaneira.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "LearnKit/Erros/Direito Administrativo.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "LearnKit/Erros/Macro.md": {
+    "expandedKeys": [],
+    "scroll": 6.703703703703704
+  },
+  "LearnKit/Erros/Direito Empresarial.md": {
+    "expandedKeys": [],
     "scroll": 0
   }
 }
