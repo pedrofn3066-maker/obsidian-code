@@ -957,6 +957,57 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 ![[Pasted image 20260817083040.png|999]]
 
+### Avaliação das distorções identificadas (NBC TA 450 R1)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Objeto:** a NBC TA 450 (R1) trata da responsabilidade do auditor em avaliar o efeito das distorções identificadas e das **não corrigidas** nas demonstrações contábeis (PDF Aud. 16, p. 3).
+- **Distorção:** diferença entre o valor, a classificação, a apresentação ou a divulgação de um item nas demonstrações e o que a estrutura de relatório financeiro aplicável exige; <mark>pode decorrer de fraude ou erro</mark>. Na opinião sobre a apresentação adequada, inclui também os ajustes que o auditor julga necessários. Origem: da **imprecisão dos dados** usados na elaboração até **estimativas** que o auditor não considera razoáveis (p. 4).
+- **Distorções não corrigidas:** as que o auditor detectou durante a auditoria e **não foram corrigidas** (p. 4).
+- **Caminho da distorção (itens 7 a 14):**
+  - o auditor <mark>comunica tempestivamente **todas** as distorções</mark> ao nível apropriado da administração, salvo proibição legal, e **requer a correção** (item 8);
+  - a administração **corrigiu** a pedido dele → o auditor executa **procedimentos adicionais** para ver se ainda há distorção (item 7);
+  - a administração **recusou** → o auditor obtém o entendimento das **razões** e o considera ao avaliar se as demonstrações, **como um todo**, estão livres de distorção relevante (item 9);
+  - o auditor determina se as não corrigidas são relevantes, <mark>**individualmente ou em conjunto**</mark>, pela **magnitude e natureza** e pelas circunstâncias, e pelo efeito das não corrigidas de **períodos anteriores** (item 11);
+  - comunica aos **responsáveis pela governança** as não corrigidas, o efeito delas na opinião (identificando as individualmente relevantes, e requerendo a correção) e o efeito das de períodos anteriores (itens 12 e 13);
+  - solicita **representação formal** de que os efeitos das não corrigidas são **não relevantes**, individualmente e em conjunto; o **resumo** (demonstrativo de ajustes não registrados) vai **na representação ou anexo a ela** (item 14) (p. 5–6, 20–24).
+- **Três tipos de distorção** (úteis para avaliar e comunicar; a distinção <mark>não é irrelevante</mark>) (p. 6–8):
+  - **factual**: a que **não deixa dúvida**;
+  - **de julgamento**: decorre de julgamento **da administração** (reconhecimento, mensuração, apresentação, divulgação, políticas contábeis que o auditor considera não razoáveis);
+  - **projetada**: a <mark>melhor estimativa do auditor</mark> das distorções na população, projetando as encontradas na **amostra**.
+
+> [!quote]- Texto literal: NBC TA 450 (R1), itens 7, 8, 9, 11, 12, 13 e 14 (como transcritos no PDF Aud. 16, p. 20–24)
+> 7. Se, por solicitação do auditor, a administração examinou uma classe de transações, saldos contábeis ou divulgação e corrigiu distorções que foram detectadas, o auditor deve executar procedimentos adicionais de auditoria para determinar se continua havendo distorções.
+>
+> 8. O auditor deve comunicar tempestivamente ao nível apropriado da administração todas as distorções detectadas durante a auditoria, a menos que seja proibido por lei ou regulamento (NBC TA 260 – Comunicação com os Responsáveis pela Governança, item 7). O auditor deve requerer que a administração corrija essas distorções.
+>
+> 9. Se a administração recusar-se a corrigir algumas das distorções reportadas pelo auditor, este deve obter o entendimento sobre as razões pelas quais a administração decidiu por não efetuar as correções e deve considerar esse entendimento ao avaliar se as demonstrações contábeis como um todo estão livres de distorções relevantes.
+>
+> 11. O auditor deve determinar se as distorções não corrigidas são relevantes, individualmente ou em conjunto. Ao fazer essa determinação, o auditor deve considerar:
+> (a) a magnitude e a natureza das distorções, tanto em relação a classes específicas de transações, saldos contábeis ou divulgação quanto às demonstrações contábeis como um todo, e as circunstâncias específicas de sua ocorrência (ver itens A16 a A22 e A24 a A25); e
+> (b) o efeito de distorções não corrigidas relacionadas a períodos anteriores sobre as classes relevantes de transações, saldos contábeis ou divulgação, e sobre as demonstrações contábeis como um todo (ver item A23).
+>
+> 12. O auditor deve comunicar as distorções não corrigidas aos responsáveis pela governança e o efeito que elas, individualmente ou em conjunto, podem ter sobre a opinião no seu relatório de auditoria, a menos que seja proibido por lei ou regulamento. (NBC TA 260, item 7) A comunicação do auditor deve identificar distorções não corrigidas individualmente relevantes. O auditor deve requerer a correção das distorções não corrigidas (ver itens A26 a A28).
+>
+> 13. O auditor deve, também, comunicar aos responsáveis pela governança o efeito de distorções não corrigidas relacionadas a períodos anteriores sobre as classes relevantes de transações, saldos contábeis ou divulgação, e sobre as demonstrações contábeis como um todo.
+>
+> 14. O auditor deve solicitar representação formal da administração e, quando apropriado, dos responsáveis pela governança, sobre se acreditam que os efeitos de distorções não corrigidas são não relevantes, individualmente e em conjunto, para as demonstrações contábeis como um todo. O resumo desses itens (demonstrativo de ajustes não registrados) deve estar incluído na representação formal ou anexo a ela.
+
+> [!tip]- Lupa: o caminho da distorção e os três tipos
+> **A ideia:** o auditor não corrige nada; ele **acha, conta, pede a correção e pesa o que sobrou**.
+> **Passo a passo:** detecta → comunica **todas** à administração e **requer** a correção → corrigiu? procedimentos adicionais → recusou? entende as razões → pesa as não corrigidas **individualmente ou em conjunto** (magnitude, natureza, períodos anteriores) → comunica à governança → pede a **representação formal**, com o resumo anexo. Para classificar: sem dúvida = **factual**; escolha da administração = **de julgamento**; amostra extrapolada pelo auditor = **projetada**.
+> **Erro clássico:** "comunicar **apenas as principais**" (são todas), "o auditor **não deve requerer** a correção" (deve), "relevantes **individualmente**" sozinho (é individualmente **ou em conjunto**), "demonstrações **do período atual**" (é **como um todo**), "distorção de julgamento é a que não deixa dúvida" (essa é a factual).
+
+> [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 16)
+> - CESPE, SEFAZ-CE 2021 → recusa em corrigir: entender as razões e considerá-las (certo); a administração corrigiu: procedimentos adicionais (certo) (p. 19–20).
+> - CESPE, SEFAZ-AL 2019 → "determinar se são relevantes as não corrigidas, apontadas **individualmente**" (errado: individualmente **ou em conjunto**); comunicar à governança o efeito de períodos anteriores (certo); representação formal sobre a irrelevância das não corrigidas (certo); "comunicar **apenas as principais** distorções" (errado) (p. 21–24).
+> - FUNDEP, INB 2018 → V F V F: o "não deve requerer a correção" e o "período atual" são os falsos (gab. A) (p. 8–9).
+> - ISS Várzea Grande 2011 → a certa define a **projetada** como a melhor estimativa do auditor na população a partir da amostra (gab. E) (p. 7–8).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#1. MATERIALIDADE E RELEVÂNCIA DE AUDITORIA]]: a materialidade do planejamento não fixa um piso abaixo do qual as não corrigidas são sempre irrelevantes, e é aplicada na avaliação dessas distorções.
+> - [[P1 - Auditoria#- Representações Formais/Carta de Responsabilidade.]]: a representação formal do item 14.
+> - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: não corrigidas relevantes levam à opinião com ressalva ou adversa.
+
 
 ## - Testes e Procedimentos em Auditoria;
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
@@ -1025,6 +1076,85 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > - [[P1 - Auditoria#- Materialidade, Relevância e Risco em Auditoria Independente;|Materialidade, Relevância e Risco]] — é ali (NBC TA 315) que um risco é classificado como "significativo"; aqui, vemos o efeito prático dessa classificação.
 > - [[P1 - Auditoria#- Evidência em Auditoria;|Evidência em Auditoria]] — os testes e procedimentos acima são o **meio**; a evidência apropriada e suficiente (NBC TA 500) é o **fim**.
 > - [[ERRO AUDITORIA]]: a #3952163 está na entrada de 29/09 e foi errada de novo em 06/10 (ponto cego "Listas de norma que a banca cobra ao pé da letra").
+
+### Respostas gerais e procedimentos adicionais (NBC TA 330 R1, itens 5 e 6)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Objeto:** a NBC TA 330 (R1) trata das **respostas** do auditor aos riscos de distorção relevante identificados e avaliados pela NBC TA 315; o objetivo é obter evidência apropriada e suficiente sobre esses riscos (PDF Aud. 16, p. 10).
+- **Dois níveis de risco, duas respostas** (p. 11):
+  - no **nível das demonstrações como um todo** (risco disseminado, que afeta muitas afirmações) → <mark>**respostas gerais**</mark> (item 5);
+  - no **nível das afirmações** (classes de transações, saldos e divulgações) → <mark>**procedimentos adicionais**</mark> (testes de controle e procedimentos substantivos), com natureza, época e extensão baseadas no risco avaliado (item 6).
+- **Ao planejar os procedimentos adicionais**, o auditor considera as razões da avaliação: a probabilidade de distorção pelas características da conta (**risco inerente**) e se a avaliação conta com os controles (**risco de controle**, o que exige testá-los); e obtém evidência <mark>**mais persuasiva quanto maior o risco**</mark> (p. 12).
+- **Ambiente de controle:** eficaz → mais confiança no controle interno e na evidência interna, e alguns procedimentos podem ir para **data intermediária**; **ineficaz** → mais procedimentos **no fim do período**, evidência substantiva **mais extensa** e **mais locais** no alcance (p. 16–17).
+
+> [!quote]- Texto literal: NBC TA 330 (R1), itens 5 e 6 (como transcritos no PDF Aud. 16, p. 24–25)
+> Respostas gerais
+> 5. O auditor deve planejar e implementar respostas gerais para tratar dos riscos avaliados de distorção relevante no nível das demonstrações contábeis.
+>
+> Procedimentos de auditoria em resposta aos riscos avaliados de distorção relevante no nível de afirmações
+> 6. O auditor deve planejar e executar procedimentos adicionais de auditoria, cuja natureza, época e extensão se baseiam e respondem aos riscos avaliados de distorção relevante no nível de afirmações.
+
+> [!tip]- Lupa: nível das demonstrações × nível das afirmações
+> **A ideia:** risco espalhado pede mudança de postura; risco localizado pede procedimento.
+> **Passo a passo:** o risco atinge as demonstrações como um todo (ambiente de controle fraco, pressão da administração)? → **resposta geral** (equipe, supervisão, imprevisibilidade, mais trabalho no fim do período). O risco está numa afirmação de uma conta? → **procedimentos adicionais** (teste de controle e/ou substantivo), dimensionados pelo risco: mais risco, evidência mais persuasiva.
+> **Erro clássico:** trocar "respostas gerais" por "procedimentos adicionais" no nível das demonstrações, ou acrescentar "executando-os **parcialmente**" ao item 6 (CESPE, SEFAZ-AL 2019, errado) (p. 25).
+
+> [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 16)
+> - CESPE, SEFAZ-AL 2019 → respostas gerais para o risco no nível das demonstrações (certo); procedimentos adicionais "executando-os parcialmente" (errado); risco significativo pede substantivos que respondam especificamente a ele (certo) (p. 24–27).
+
+
+### Testes de controle: quando, como e reaproveitamento (NBC TA 330 R1)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quando testar o controle:** (a) a avaliação de risco **espera** que os controles funcionem (o auditor pretende **confiar** neles para dimensionar os substantivos); ou (b) os **substantivos sozinhos não bastam** no nível das afirmações. Evidência <mark>mais persuasiva quanto maior a confiança</mark> no controle (p. 12).
+- **Como testar:** <mark>**indagação junto com outros procedimentos**</mark>, sobre o **modo** como o controle foi aplicado no período, a **consistência** e **por quem** ou por que meios; e verificar se o controle depende de outros (**controles indiretos**) (p. 12).
+- **Período intermediário:** obter evidência das alterações significativas depois dele e decidir a evidência adicional do período remanescente (p. 13).
+- **Evidência de auditoria anterior:** pesa-se a efetividade dos outros elementos do controle interno, se o controle é **manual ou automatizado**, os controles gerais de TI, desvios e troca de pessoal, mudança de circunstâncias e o risco. Confirma-se por **indagação com observação ou inspeção** se houve alteração (p. 13):
+  - **houve alteração** → testar **na auditoria corrente**;
+  - **não houve** → testar <mark>**pelo menos uma vez a cada três auditorias**</mark>, e **alguns controles em todas**, para não testar tudo num ano e nada nos dois seguintes.
+- **Risco significativo:** se o auditor vai confiar em controles sobre ele, testa-os <mark>**no período corrente**</mark> (p. 13–14).
+- **Avaliação da efetividade** (item 16): distorções achadas pelos substantivos podem **indicar** que o controle falha, mas a <mark>**ausência** de distorção nos substantivos **não prova** que o controle é efetivo</mark>. Achado desvio num controle em que pretende confiar: indagações específicas e decisão entre (a) os testes bastam, (b) mais testes de controle, ou (c) tratar o risco com substantivos (p. 14).
+
+> [!quote]- Texto literal: NBC TA 330 (R1), item 16 (como transcrito no PDF Aud. 16, p. 27)
+> Avaliação da efetividade operacional dos controles
+> 16. Ao avaliar a efetividade operacional dos controles relevantes, o auditor deve avaliar se as distorções que foram detectadas pelos procedimentos substantivos indicam que os controles não estão operando efetivamente. A ausência de detecção de distorções por procedimentos substantivos, entretanto, não fornece evidência de auditoria de que os controles relacionados com a afirmação que está sendo testada são efetivos
+
+> [!tip]- Lupa: quando posso reaproveitar o teste do ano passado
+> **A ideia:** evidência antiga de controle só vale se o controle não mudou, e nunca para risco significativo.
+> **Passo a passo:** o controle cobre risco significativo? → teste **este ano**. Não cobre: houve alteração desde a última auditoria (verificada por indagação + observação ou inspeção)? → teste **este ano**. Não houve: pode reaproveitar, mas teste **ao menos 1 vez a cada 3 auditorias**, espalhando alguns controles por todos os anos.
+> **Erro clássico:** "a cada **dois** anos" ou "a cada **cinco**"; "só a indagação basta"; "sem distorção nos substantivos, o controle está comprovado".
+
+> [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 16)
+> - CESPE, SEFAZ-AL 2019 → distorções achadas pelos substantivos podem indicar que os controles não operam (certo; o professor avisa que a leitura apressada leva ao "errado") (p. 26–27).
+> - FUNDEP, INB 2018 → associar: teste de controle (efetividade operacional), substantivo (detectar distorção relevante na afirmação), teste de detalhe (classes de transações, saldos e divulgações) e analítico (grandes volumes previsíveis): 2-1-4-3 (gab. D) (p. 18–19).
+> - FUNDATEC, Porto Alegre 2019 → só o item I (espécies do substantivo) está certo; os itens II e III trocam as definições de substantivo e teste de controle (gab. A) (p. 17–18).
+
+
+### Substantivos, suficiência da evidência e documentação (NBC TA 330 R1)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Confirmação externa:** o auditor deve **considerar** se a executa como procedimento substantivo (p. 14).
+- **Encerramento** (o PDF não dá o número do item): confrontar ou conciliar as informações das demonstrações, **inclusive das divulgações**, com os registros que as suportam, obtidas **dentro ou fora do razão geral e dos auxiliares**, e examinar os lançamentos relevantes de diário e outros ajustes (p. 14).
+  - ⚠️ O PDF (p. 14) repete a alínea (a): primeiro a redação antiga ("confrontar ou conciliar as demonstrações contábeis com os registros"), depois a vigente, que inclui as divulgações. Vale a segunda.
+- **Risco significativo só com substantivos:** os procedimentos <mark>devem incluir **testes de detalhes**</mark> (p. 14–15).
+- **Distorção inesperada em data intermediária:** reavaliar o risco e a natureza, época e extensão dos substantivos do período remanescente (p. 15).
+- **Adequação da apresentação** (item 24): procedimentos para avaliar se a apresentação das demonstrações **como um todo**, com as divulgações, segue a estrutura de relatório financeiro (p. 28).
+- **Suficiência da evidência:** antes de concluir, reavaliar se a avaliação de risco nas afirmações continua apropriada; considerar **toda** evidência relevante, <mark>**corrobore ou contradiga**</mark> as afirmações; sem evidência suficiente sobre afirmação relevante, tentar obter mais e, não conseguindo, <mark>opinião **com ressalva** ou **abstenção**</mark> (p. 15).
+- **Documentação:** (a) as respostas gerais e a natureza, época e extensão dos procedimentos adicionais; (b) a ligação desses procedimentos com os riscos nas afirmações; (c) os resultados e as conclusões não evidentes; mais as conclusões sobre controles testados em auditoria anterior que serão reaproveitados, e a demonstração de que as demonstrações batem com os registros (p. 15–16).
+
+> [!quote]- Texto literal: NBC TA 330 (R1), item 24 (como transcrito no PDF Aud. 16, p. 28)
+> Adequação da apresentação das demonstrações contábeis
+> 24. O auditor deve executar procedimentos de auditoria para avaliar se a apresentação das demonstrações contábeis como um todo está de acordo com a estrutura de relatórios financeiros. Ao fazer essa avaliação, o auditor deve considerar se as demonstrações contábeis estão apresentadas de forma a refletir a adequada:
+> • classificação e descrição de informações financeiras e de transações, eventos e condições subjacentes; e
+> • apresentação, estrutura e conteúdo das demonstrações contábeis (ver item A59).
+
+> [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 16)
+> - CESPE, SEFAZ-AL 2019 → procedimentos para avaliar se a apresentação das demonstrações, com as divulgações, segue a estrutura de relatório financeiro (certo, item 24) (p. 28).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#2. RISCO DE AUDITORIA]]: o risco de distorção relevante e o risco significativo vêm da NBC TA 315; aqui está a resposta a eles.
+> - [[P1 - Auditoria#- Evidência em Auditoria;]]: a evidência apropriada e suficiente (NBC TA 500) que a NBC TA 330 manda avaliar no fim.
+> - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: a ressalva ou abstenção por falta de evidência é limitação de alcance.
 
 
 ## - Evidência em Auditoria;
