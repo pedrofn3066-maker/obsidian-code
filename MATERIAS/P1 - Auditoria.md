@@ -2758,3 +2758,149 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - [ ] status [dom:: 2] [peso:: 2]
 
 > A9. Quando a administração utilizou um especialista da administração na elaboração das demonstrações contábeis, a decisão do auditor sobre a utilização de especialista do auditor também pode ser influenciada por fatores como: a natureza, o alcance e os objetivos do trabalho do especialista da administração; se o especialista da administração é empregado da entidade, ou é contratado para prestar serviços relevantes; até que ponto a administração pode exercer controle ou influência sobre o trabalho do especialista da administração; a competência e habilidades do especialista da administração; se o especialista da administração está sujeito a padrões de desempenho técnico ou outros requisitos profissionais ou da área de atuação; quaisquer controles na entidade sobre o trabalho do especialista da administração.
+
+### Utilização do trabalho da auditoria interna (NBC TA 610)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Duas formas de uso** (PDF Aud. 17, p. 3–4): (a) usar o **trabalho da função de auditoria interna** para obter evidência; (b) usar os auditores internos em **assistência direta**, na equipe e sob direção, supervisão e revisão do auditor independente.
+- **Definições:** auditoria interna é a função (ou as pessoas) que executa atividades de **asseguração e consultoria** para avaliar e melhorar a governança, o controle interno e a gestão de risco; **assistência direta** é usar auditores internos para executar procedimentos sob direção, supervisão e revisão do auditor independente (p. 4).
+- ⚠️ O auditor independente tem <mark>**total responsabilidade** pela opinião</mark>, que **não se reduz** pelo uso do trabalho da auditoria interna nem pela assistência direta (p. 4).
+- **Objetivos (item 13):** (a) decidir **se** o trabalho ou a assistência direta podem ser usados e **em que áreas e extensão**; (b) usando o trabalho, determinar que ele é **adequado**; (c) usando assistência direta, **dirigir, supervisionar e revisar** (p. 5).
+- **Os 3 critérios (item 15)**, que o próprio PDF diz que "despencam" em prova: <mark>(a) **objetividade** (posição hierárquica, políticas e procedimentos); (b) **competência**; (c) **abordagem sistemática e disciplinada, incluindo controle de qualidade**</mark>. Falhou qualquer um, **não usa** (item 16) (p. 5–6).
+- **Onde usar (item 17 e A16):** pela natureza e alcance do trabalho e pela relevância para a estratégia global e o plano. Exemplos: testes da eficácia operacional dos controles; **substantivos com menor grau de julgamento**; observação das contagens de estoque; rastreamento de transações no sistema; testes de observância de regulamentação; em algumas circunstâncias, auditoria de controladas que **não** são componentes significativos (p. 6).
+- **Ao usar (itens 21 a 24):** **discutir** o uso planejado com a auditoria interna para coordenar; **ler os relatórios** dela; executar procedimentos suficientes sobre o conjunto do trabalho (planejamento, execução, supervisão, revisão e documentação; evidência suficiente; conclusões e relatórios coerentes); a natureza e a extensão desses procedimentos seguem o julgamento envolvido, o risco, a objetividade e a competência, e <mark>incluem a **reexecução** de parte do trabalho</mark> (p. 7).
+
+> [!quote]- Texto literal: NBC TA 610, itens 13, 15, 16, 23 e A16 (como transcritos no PDF Aud. 17, p. 5–7)
+> 13. Os objetivos do auditor independente, onde a entidade tenha a função de auditoria interna e ele espera utilizar o trabalho dessa função para modificar a natureza, a época ou para reduzir a extensão dos procedimentos de auditoria a serem diretamente executados pelo próprio auditor independente, inclusive quando ele pretende obter assistência direta dos auditores internos são:
+> (a) determinar se o trabalho da auditoria interna ou se a assistência direta dos auditores internos pode ser utilizado e, em caso positivo, em quais áreas e em que extensão;
+> (b) se utilizar o trabalho da auditoria interna, o auditor independente deve determinar que esse trabalho é adequado para os fins da sua auditoria; e
+> (c) se utilizar os auditores internos para prestar assistência direta, o auditor independente deve dirigir, supervisionar e revisar o trabalho executado pelos auditores internos de forma apropriada.
+>
+> 15. O auditor independente deve determinar se o trabalho da auditoria interna pode ser utilizado para os fins da auditoria, considerando o seguinte:
+> (a) a extensão na qual a posição hierárquica da auditoria interna na organização e suas políticas e procedimentos propiciam objetividade dos auditores internos;
+> (b) o nível de competência da função de auditoria interna; e
+> (c) se a função de auditoria interna aplica uma abordagem sistemática e disciplinada, incluindo controle de qualidade.
+>
+> 16. O auditor independente não deve usar o trabalho da auditoria interna se ele determinar que:
+> (a) a posição hierárquica da auditoria interna na organização e suas políticas e procedimentos não propiciam adequada objetividade dos auditores internos;
+> (b) a função da auditoria interna não tem suficiente competência; ou
+> (c) a função não aplica uma abordagem sistemática e disciplinada, incluindo controle de qualidade.
+>
+> 23. O auditor independente deve executar procedimentos de auditoria suficientes sobre o conjunto do trabalho da auditoria interna que ele planeja utilizar para determinar a sua adequação para fins da sua auditoria, incluindo a avaliação se:
+> (a) o trabalho da auditoria interna foi planejado, executado, supervisionado, revisado e documentado de modo apropriado;
+> (b) foi obtida evidência suficiente e apropriada que possibilite a auditoria interna chegar a conclusões razoáveis; e
+> (c) as conclusões alcançadas são apropriadas nas circunstâncias e os relatórios elaborados pela auditoria interna são consistentes com os resultados do trabalho realizado.
+>
+> A16. Os exemplos de trabalho da auditoria interna que podem ser utilizados pelo auditor independente incluem:
+> ∙ testes da eficácia operacional dos controles;
+> ∙ procedimentos substantivos envolvendo menor grau de julgamento;
+> ∙ observação das contagens do estoque;
+> ∙ rastreamento de transações pelo sistema de informações aplicável para as demonstrações contábeis;
+> ∙ testes sobre a observância dos requisitos de regulamentação; e
+> ∙ em algumas circunstâncias, as auditorias ou revisões das informações financeiras das controladas que não sejam componentes significativos para o grupo (onde isso não conflita com os requisitos da NBC TA 600).
+
+> [!tip]- Lupa: os 3 critérios e os distratores da FGV
+> **A ideia:** antes de aproveitar a auditoria interna, o auditor externo faz três perguntas sobre a **função**, não sobre a conveniência dele.
+> **Passo a passo:** ela é **objetiva** (a posição hierárquica e as políticas a protegem)? É **competente**? Trabalha de forma **sistemática e disciplinada, com controle de qualidade**? Três "sim" → pode usar, nas áreas de **menor julgamento** (lista do A16). Um "não" → não usa.
+> **Erro clássico:** a FGV põe na lista do "EXCETO" um critério de bom senso que a norma não tem: **custo e tempo** (IMBEL 2021), **uso em auditorias anteriores** (TJ-PI 2015), **materialidade** da evidência (Recife 2014); no A16, troca por **"julgamento sobre processos de riscos judiciais"** (Cuiabá 2016) ou **"testes objetivos adequados às operações subjetivas"** (ALBA 2014). Julgamento é exatamente o que o externo não delega.
+
+> [!example]- Cobrado em prova (FGV e outras bancas, questões do PDF Aud. 17)
+> - FGV, SEFAZ-AM 2022 → os três objetivos do item 13 (decidir se usa e onde; determinar a adequação; dirigir, supervisionar e revisar a assistência direta) estão corretos (gab. E: I, II e III) (p. 25–26).
+> - FGV, IMBEL 2021 → **não** é critério "se a utilização implica custos menores e otimização do tempo" (gab. B) (p. 37).
+> - FGV, TJ-PI 2015 → **não** é critério "a utilização da auditoria interna em trabalhos anteriores" (gab. E) (p. 26–27).
+> - FGV, SMF Cuiabá 2016 → **não** pode ser usado "julgamento sobre processos de riscos judiciais" (gab. E) (p. 17–18).
+> - FGV, ALBA 2014 → fora da lista do A16: "testes objetivos adequados às operações subjetivas" (gab. D) (p. 27–28).
+> - FGV, Recife 2014 → **não** se avalia "o grau de materialidade envolvido na avaliação da evidência" (gab. C) (p. 28–29). ⚠️ As alternativas "devido zelo profissional" e "comunicação eficaz" vêm da redação **antiga** da NBC TA 610; o PDF as encaixa nos critérios atuais, mas hoje os critérios são só os 3 do item 15.
+> - FCC, TCE-RS 2018 → admite-se a assistência direta, com o auditor independente dirigindo, supervisionando e revisando (gab. E) (p. 33–34).
+> - FCC, TRE-CE 2011 → para usar a auditoria interna é preciso avaliar a objetividade da função e a competência técnica (gab. E) (p. 35–36).
+> - FEPESE, Criciúma 2017 → o externo deve **discutir** com a auditoria interna o uso planejado para coordenar as atividades (item 21, gab. E) (p. 34–35).
+> - UPENET, Petrolina 2018 → o item III ("não poderá dirigir, supervisionar e revisar") é o errado (gab. A: I e II) (p. 16–17).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Auditoria Interna;]]: a auditoria interna pela NBC TI 01 (conceito, papéis de trabalho, procedimentos), vista por dentro.
+> - [[P1 - Auditoria#Auditoria interna × externa: quadro, obrigatoriedade e formação]]: o quadro que separa as duas; aqui está o ponto em que o externo aproveita o interno.
+> - [[P1 - Auditoria#Testes de controle: quando, como e reaproveitamento (NBC TA 330 R1)]]: os testes de controle e os substantivos de menor julgamento que a lista do A16 permite aproveitar.
+
+
+### Assistência direta dos auditores internos (NBC TA 610, itens 28 a 37)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quando não usar (item 28):** <mark>ameaças **significativas** à objetividade</mark> do auditor interno, ou **falta de competência** para o trabalho proposto (p. 7).
+- **O que pesar (item 29):** o **julgamento** envolvido em planejar e executar procedimentos e em avaliar a evidência; o **risco** avaliado de distorção relevante; as ameaças à objetividade e a competência dos auditores internos (p. 8).
+- **Procedimentos vedados à assistência direta (item 30):** <mark>(a) **julgamentos significativos**; (b) **riscos significativos** em que o julgamento é mais do que limitado; (c) trabalhos em que os auditores internos **já se envolveram** e que reportaram ou vão reportar à administração ou à governança; (d) **decisões** que o auditor independente toma sobre a própria função de auditoria interna</mark>. O que é sensível fica com o auditor externo (p. 8).
+- **Uso excessivo (A39):** mesmo com direção, supervisão e revisão, o uso excessivo pode afetar a **percepção de independência** da auditoria (p. 8–9).
+- **Antes de usar (item 33):** concordância **formal** do representante autorizado da entidade (os auditores internos seguirão as instruções do externo, e a administração **não vai interferir**) e concordância **formal** dos auditores internos (confidencialidade e aviso imediato de ameaça à objetividade) (p. 9).
+- **Direção, supervisão e revisão (itens 34 e 35):** pela NBC TA 220, reconhecendo que <mark>os auditores internos **não são independentes** da entidade</mark>; a revisão inclui **verificar a evidência** de alguns trabalhos; o externo fica alerta a sinais de que suas avaliações deixaram de valer (p. 9).
+- **Documentação:** do **uso do trabalho** (item 36): a avaliação dos 3 critérios, a natureza e a extensão do trabalho usado e os procedimentos do externo sobre ele; da **assistência direta** (item 37): ameaças e competência, base da decisão, **quem revisou**, data e extensão, os **acordos formais** do item 33 e os **papéis de trabalho** dos auditores internos (p. 9–10).
+
+> [!quote]- Texto literal: NBC TA 610, itens 28, 30 e 33 (como transcritos no PDF Aud. 17, p. 7–9)
+> 28. O auditor independente não deve utilizar auditor interno para prestar assistência direta se:
+> (a) existirem ameaças significativas à objetividade do auditor interno; ou
+> (b) o auditor interno não tem competência suficiente para executar o trabalho proposto.
+>
+> 30. O auditor independente não deve utilizar os auditores internos para prestar assistência direta para executar procedimentos que:
+> (a) envolvam julgamentos significativos na auditoria;
+> (b) estejam relacionados com riscos de distorção relevante avaliados como significativos, onde o julgamento exigido na execução dos procedimentos aplicáveis de auditoria ou na avaliação da evidência de auditoria obtida é mais do que limitado;
+> (c) estejam relacionados com trabalhos com os quais os auditores internos estejam envolvidos e que já reportaram ou reportarão à administração ou aos responsáveis pela governança, em decorrência da função de auditoria interna exercida; ou
+> (d) estejam relacionados com decisões que o auditor independente toma de acordo com esta Norma sobre a função de auditoria interna e o uso de seu trabalho ou assistência direta.
+>
+> 33. Antes de utilizar os auditores internos para prestar assistência direta para fins de auditoria, o auditor independente deve:
+> (a) obter concordância formal do representante autorizado da entidade de que os auditores internos estão autorizados e seguirão as instruções do auditor independente e que a administração da entidade não vai interferir no trabalho que o auditor interno executar para o auditor independente; e
+> (b) obter a concordância, também formal, dos auditores internos de que eles vão manter confidencialidade sobre os assuntos específicos, conforme instruído pelo auditor independente e que qualquer ameaça à objetividade será prontamente informada aos auditores independentes.
+
+> [!tip]- Lupa: o que fica com o auditor externo
+> **A ideia:** o auditor interno pode ser "mão de obra" na equipe externa, mas não "cabeça": ele não é independente da entidade.
+> **Passo a passo:** o procedimento exige julgamento significativo? Toca risco significativo com julgamento mais que limitado? É trabalho que o próprio interno já reporta à administração? É decisão sobre a auditoria interna? Qualquer "sim" → o externo faz. Os demais → o interno pode fazer, depois das **duas concordâncias formais** (entidade e auditores internos) e sob direção, supervisão e revisão.
+> **Erro clássico:** "o auditor interno em assistência direta passa a ser independente" (nunca é); "basta a concordância verbal" (é formal, e são duas); "a responsabilidade pela opinião é compartilhada" (é toda do externo).
+
+> [!example]- Cobrado em prova (outras bancas, questão do PDF Aud. 17)
+> - VUNESP, Itapevi 2018 → o julgamento a pesar no item 29 é o de **planejar e executar** procedimentos e o de **avaliar as evidências** obtidas (gab. E) (p. 30–31).
+
+
+### Especialista do auditor e especialista da administração (NBC TA 620)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Objeto:** o trabalho de pessoa ou organização com especialização em área <mark>**que não seja contabilidade ou auditoria**</mark>, usado para ajudar o auditor a obter evidência suficiente e apropriada (PDF Aud. 17, p. 11).
+- ⚠️ O auditor é o <mark>**único responsável**</mark> pela opinião, e o uso do especialista **não reduz** essa responsabilidade; mas, se concluir que o trabalho é adequado, pode aceitar as constatações dele (na área dele) como evidência apropriada (p. 11).
+- **Objetivos:** (a) decidir **se precisa** de especialista; (b) usando especialista do auditor, determinar se o trabalho é **adequado** (p. 12).
+- **Especialista do auditor × da administração** (p. 12):
+  - **do auditor**: contratado **pelo auditor** para ajudá-lo a obter evidência; pode ser <mark>**interno** (sócio ou membro da equipe, inclusive temporária, da firma ou da rede) ou **externo**</mark>;
+  - **da administração**: contratado **pela administração** para ajudá-la a **elaborar as demonstrações** (exemplo do PDF: o atuário de seguradora ou fundo de pensão que estima provisões).
+- **Em que o especialista do auditor pode ajudar** (p. 13): entendimento da entidade e do controle interno; identificação e avaliação dos riscos; **respostas gerais** aos riscos **no nível das demonstrações contábeis**; procedimentos adicionais no nível de afirmação; avaliação da suficiência e adequação da evidência.
+- **Acordo por escrito, quando apropriado** (p. 13): (a) natureza, alcance e objetivos do trabalho; (b) atribuições e responsabilidades de cada um; (c) natureza, época e extensão da comunicação, inclusive o formato do relatório do especialista; (d) **confidencialidade**.
+- **Referência no relatório (itens 14 e 15):** <mark>**nenhuma** referência ao especialista do auditor em relatório com **opinião não modificada**</mark>; se a referência for relevante para entender uma **ressalva ou outra modificação**, o relatório diz que ela **não reduz** a responsabilidade do auditor (p. 13 e 35).
+- **Exemplos de áreas** (p. 14): avaliação de instrumentos financeiros complexos, imóveis, máquinas, joias, arte, intangíveis, combinação de negócios e ativos com possível perda por recuperabilidade; cálculo atuarial; reservas de petróleo e gás; passivo ambiental; interpretação de contratos, leis e regulamentos; assuntos fiscais complexos ou não usuais.
+- **Competência × habilidades × objetividade** (p. 14–16):
+  - **competência**: natureza e nível da especialização;
+  - **habilidades**: capacidade de exercer essa competência nas circunstâncias, influenciada pela **localização geográfica** e pela **disponibilidade de tempo e recursos**;
+  - **objetividade**: efeitos de **tendenciosidade, conflito de interesse** ou influência de outros sobre o julgamento;
+  - fontes de informação: experiência anterior, discussões com o especialista e com outros auditores, qualificações e registro profissional, publicações, políticas de qualidade da firma;
+  - no especialista **externo**, indagar a administração sobre interesses e relações com ele, discutir salvaguardas (interesses financeiros, relações comerciais e pessoais, outros serviços) e, em alguns casos, obter **representação formal** dele.
+- **Trabalho inadequado:** se não resolver com procedimentos adicionais (trabalho adicional dos dois ou outro especialista), pode ser preciso **opinião modificada**, por falta de evidência suficiente e apropriada (p. 16).
+
+> [!quote]- Texto literal: NBC TA 620, definições e referência ao especialista (como transcritos no PDF Aud. 17, p. 12–13)
+> Especialista do auditor é uma pessoa ou organização com especialização em área que não contabilidade ou auditoria, contratado pelo auditor, cujo trabalho nessa área é utilizado pelo auditor para ajudá-lo a obter evidência de auditoria suficiente e apropriada. O especialista do auditor pode ser interno (um sócio, ou equivalente no setor público quando relevante, ou uma pessoa que faz parte da equipe, incluindo equipe temporária, da firma do auditor ou de firma da rede), ou externo.
+>
+> Especialização compreende habilidades, conhecimento e experiência em área específica.
+>
+> Especialista da administração é uma pessoa ou organização com especialização em área que não seja contabilidade ou auditoria, contratado pela administração, em que o trabalho nessa área é usado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
+>
+> O auditor não deve fazer referência ao trabalho do especialista do auditor em seu relatório que contenha opinião não modificada. Se ele fizer referência ao trabalho de especialista do auditor em seu relatório, porque essa referência é relevante para o entendimento de ressalva ou outra modificação na sua opinião, o auditor deve indicar no relatório que essa referência não reduz a sua responsabilidade por essa opinião.
+
+> [!tip]- Lupa: competência, habilidade e objetividade
+> **A ideia:** competência é **o que** o especialista sabe; habilidade é **se consegue aplicar aqui e agora**; objetividade é **se está livre** para concluir.
+> **Passo a passo:** "nível de especialização" → competência. "Localização geográfica, tempo, recursos" → habilidade. "Conflito de interesse, tendenciosidade, influência de outros" → objetividade. Depois: de quem é o especialista? Contratado pelo auditor → especialista **do auditor** (interno ou externo); pela administração, para as demonstrações → especialista **da administração**.
+> **Erro clássico:** a FCC põe a **localização geográfica** na competência (é habilidade) e a "capacidade de transmitir conclusões" na objetividade (SEFAZ-BA 2019); a FGV diz que o especialista do auditor tem especialização em **contabilidade ou auditoria**, que **divide a responsabilidade** ou que **auxilia na elaboração** das demonstrações (IMBEL 2021), ou troca "demonstrações contábeis" por **"relatórios"** nas respostas gerais (Recife 2014).
+
+> [!example]- Cobrado em prova (FGV e outras bancas, questões do PDF Aud. 17)
+> - FGV, IMBEL 2021 → o especialista do auditor **pode ser interno ou externo** (gab. C); errados: contratado pela administração, especialização em contabilidade ou auditoria, auxilia na elaboração das demonstrações, divide a responsabilidade (p. 38).
+> - FGV, IMBEL 2021 → o auditor **não** faz referência ao especialista quando o relatório tem **opinião não modificada** (gab. A) (p. 38–39).
+> - FGV, Recife 2014 → fora da lista: "respostas gerais às evidências avaliadas no nível **dos relatórios**" (o certo é "aos riscos avaliados no nível das demonstrações contábeis") (gab. E) (p. 18–19).
+> - FCC, SEFAZ-BA 2019 → a **objetividade** trata de tendenciosidade, conflito de interesse e influência de outros (gab. A) (p. 31–32).
+> - FCC, SEFAZ-BA 2019 → referência relevante para entender a ressalva: o relatório diz que ela **não reduz** a responsabilidade (gab. B) (p. 32–33).
+> - FCC, TCM-GO 2014 → a referência ao especialista do auditor só cabe com **opinião modificada** (gab. B) (p. 35).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Respostas gerais e procedimentos adicionais (NBC TA 330 R1, itens 5 e 6)]]: as respostas gerais e os procedimentos adicionais da lista dos assuntos em que o especialista ajuda.
+> - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: a opinião modificada, único caso em que o especialista pode aparecer no relatório.
+> - [[P1 - Auditoria#- Contingências e Estimativas Contábeis;]]: as estimativas (provisões atuariais, valor justo) em que o especialista da administração costuma atuar.
