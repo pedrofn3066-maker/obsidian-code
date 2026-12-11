@@ -4,18 +4,30 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Constitucional
 prioridade: alta
-status: nao-lido
+status: parcial
 fontes:
   - inbox/RFB/Direito-Constitucional/21. 19. Da ordem social.pdf
   - inbox/RFB/Direito-Constitucional/md/21. 19. Da ordem social.md
   - inbox/RFB/Direito-Constitucional/22. 20. Das disposições constitucion.pdf
   - inbox/RFB/Direito-Constitucional/md/22. 20. Das disposições constitucion.md
-atualizado: 2026-12-05
+  - .vault-meta/leis/CF-1988 (Planalto, baixado 2026-12-05).htm
+atualizado: 2026-12-11
 ---
 
 # 04 - Ordem Social e Disposições Gerais-ADCT (Arts. 193 a 232)
 
-Nota temática prioritária voltada ao fechamento da lacuna absoluta no Bloco E de [[P1 - Direito Constitucional]], onde `Ordem Social (art. 193 a 232)` possui apenas 4 linhas e Disposições Gerais/ADCT não tem heading. Os dois arquivos somam 32 menções à FGV e dialogam diretamente com Direito Previdenciário (Seguridade Social, arts. 194 a 204). Status mantido como `nao-lido`.
+Nota temática prioritária voltada ao fechamento da lacuna absoluta no Bloco E de [[P1 - Direito Constitucional]], onde `Ordem Social (art. 193 a 232)` possui apenas 4 linhas e Disposições Gerais/ADCT não tem heading. Os dois arquivos somam 32 menções à FGV e dialogam diretamente com Direito Previdenciário (Seguridade Social, arts. 194 a 204). Em `parcial` desde 11/12/2026 (lote A gravado).
+
+## Lotes
+
+| Lote | Trecho | Situação |
+| --- | --- | --- |
+| A | art. 193 e Seguridade (arts. 194 a 204), PDF 21, p. 4–44, e as 6 FGV de seguridade (p. 89–94) | ✅ 11/12/2026: decidido que a Seguridade fica em [[P2 - Direito Previdenciário]] (já tinha o literal dos arts. 194 a 204); entraram lá 2 `###` novos ([[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] e [[P2 - Direito Previdenciário#Jurisprudência do STF na seguridade: saúde, previdência e assistência]]) e o callout das 6 FGV no `### Anterioridade nonagesimal… e mapa de cobrança`; no Constitucional, [[P1 - Direito Constitucional#Disposição geral da ordem social (art. 193)]], com ponte para o Previdenciário |
+| B | Educação, Cultura, Desporto, Ciência e Tecnologia (arts. 205 a 219-B), PDF 21, p. 44–66 | pendente |
+| C | Comunicação Social, Meio Ambiente, Família e Índios (arts. 220 a 232), PDF 21, p. 66–89 (inclui as FGV SEFAZ-BA 2022, RE 883.168, e PC-RJ 2021, art. 226) | pendente |
+| D | Disposições gerais e ADCT, PDF 22 | pendente |
+
+As p. 106–239 do PDF 21 são questões de outras bancas por tema (nenhuma FGV).
 
 ## Pontes no cofre
 

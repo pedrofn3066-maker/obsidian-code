@@ -164,6 +164,98 @@ status: esqueleto
 > § 11. São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea "a" do inciso I e o inciso II do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 > § 14. O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria, assegurado o agrupamento de contribuições. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
+### SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Rede do SUS (art. 198, caput):** regionalizada (adapta as ações às necessidades locais) e hierarquizada (tarefas distribuídas entre os entes por níveis crescentes de complexidade). A **direção é única em cada esfera** (Ministério da Saúde na União, Secretarias de Saúde nos Estados e Municípios); as **ações** é que são descentralizadas (PDF Const. 21, p. 21).
+- **Aplicação mínima em saúde (§§ 2º e 3º):** a **União** aplica, por ano, pelo menos <mark>15% da receita corrente líquida</mark> do exercício; Estados, DF e Municípios aplicam percentuais sobre seus impostos (inclusive o IBS, art. 156-A) e transferências, fixados por **lei complementar reavaliada pelo menos a cada 5 anos**, hoje a **LC 141/2012** (PDF Const. 21, p. 20–21).
+- **Agentes comunitários de saúde (ACS) e de combate às endemias (ACE):**
+  - atuação **obrigatória e permanente**, atividade **essencial ao SUS e exclusiva de Estado** (inciso IV, EC 140/2026);
+  - admitidos pelos **gestores locais** do SUS por **processo seletivo público** (§ 4º);
+  - ⚠️ **vedada a contratação temporária ou terceirizada**, salvo **emergência em saúde pública** (§ 4º-A), e submetidos ao **regime dos servidores de cargo efetivo** (§ 4º-B), ambos da EC 140/2026;
+  - lei federal fixa regime, **piso salarial nacional** e carreira, com assistência financeira complementar da União (§ 5º); perda do cargo também por descumprir os requisitos legais do exercício (§ 6º);
+  - **vencimento a cargo da União**, em dotação própria e exclusiva, **não inferior a 2 salários mínimos**, repassado aos entes, que podem somar incentivos e gratificações; o repasse **não entra no limite de despesa com pessoal** (§§ 7º a 9º e 11, EC 120/2022);
+  - **aposentadoria com requisitos diferenciados** (art. 40, § 5º-A, e art. 201, § 8º-A: 57 anos se mulher e 60 se homem, com **25 anos** de contribuição e de efetivo exercício) e **adicional de insalubridade** (§ 10, EC 140/2026) (PDF Const. 21, p. 23–25 e 33).
+- **Piso da enfermagem (§§ 12 a 15, EC 124 e 127/2022):** lei federal institui pisos para **enfermeiro, técnico, auxiliar de enfermagem e parteira**, observados por pessoas jurídicas de direito **público e privado** (Lei 14.434/2022); a União presta assistência financeira complementar aos entes, às **filantrópicas** e aos prestadores que atendam **no mínimo 60% dos pacientes pelo SUS**. Para o STF (ADI 7222), nos celetistas o piso se implementa de forma **regionalizada, por negociação coletiva**; é piso da **remuneração global**, não do vencimento-base, e pode ser reduzido proporcionalmente abaixo de 8 h/dia ou 44 h/semana (PDF Const. 21, p. 25–26).
+- **Competências do SUS (art. 200):** rol **não exaustivo** ("além de outras atribuições, nos termos da lei"): controle e fiscalização de produtos e substâncias e participação na produção de medicamentos; vigilância sanitária, epidemiológica e saúde do trabalhador; formação de recursos humanos; saneamento básico (participar); ciência, tecnologia e inovação; fiscalização de alimentos, bebidas e águas; controle de psicoativos, tóxicos e radioativos (participar); proteção do meio ambiente, inclusive o do trabalho (colaborar) (PDF Const. 21, p. 21–22).
+
+> [!quote]- Texto literal: CF/1988, art. 198, §§ 2º a 15 (Planalto, baixado em 05/12/2026)
+> Art. 198. (...)
+> § 2º A União, os Estados, o Distrito Federal e os Municípios aplicarão, anualmente, em ações e serviços públicos de saúde recursos mínimos derivados da aplicação de percentuais calculados sobre:
+> I - no caso da União, a receita corrente líquida do respectivo exercício financeiro, não podendo ser inferior a 15% (quinze por cento);
+> II - no caso dos Estados e do Distrito Federal, o produto da arrecadação dos impostos a que se referem os arts. 155 e 156-A e dos recursos de que tratam os arts. 157 e 159, I, "a", e II, deduzidas as parcelas que forem transferidas aos respectivos Municípios;
+> III - no caso dos Municípios e do Distrito Federal, o produto da arrecadação dos impostos a que se referem os arts. 156 e 156-A e dos recursos de que tratam os arts. 158 e 159, I, "b", e § 3º.
+> § 3º Lei complementar, que será reavaliada pelo menos a cada cinco anos, estabelecerá:
+> I - os percentuais de que tratam os incisos II e III do § 2º;
+> II - os critérios de rateio dos recursos da União vinculados à saúde destinados aos Estados, ao Distrito Federal e aos Municípios, e dos Estados destinados a seus respectivos Municípios, objetivando a progressiva redução das disparidades regionais;
+> III - as normas de fiscalização, avaliação e controle das despesas com saúde nas esferas federal, estadual, distrital e municipal;
+> IV - (revogado)
+> § 4º Os gestores locais do sistema único de saúde poderão admitir agentes comunitários de saúde e agentes de combate às endemias por meio de processo seletivo público, de acordo com a natureza e complexidade de suas atribuições e requisitos específicos para sua atuação.
+> § 4º-A. É vedada a contratação temporária ou terceirizada de agentes comunitários de saúde e de agentes de combate às endemias, salvo a hipótese de emergência em saúde pública, na forma da lei.
+> § 4º-B. Os agentes de que trata o § 4º deste artigo submetem-se ao regime jurídico dos servidores nomeados para cargo de provimento efetivo.
+> § 5º Lei federal disporá sobre o regime jurídico, o piso salarial profissional nacional, as diretrizes para os Planos de Carreira e a regulamentação das atividades de agente comunitário de saúde e agente de combate às endemias, competindo à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios, para o cumprimento do referido piso salarial.
+> § 6º Além das hipóteses previstas no § 1º do art. 41 e no § 4º do art. 169 da Constituição Federal, o servidor que exerça funções equivalentes às de agente comunitário de saúde ou de agente de combate às endemias poderá perder o cargo em caso de descumprimento dos requisitos específicos, fixados em lei, para o seu exercício.
+> § 7º O vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias fica sob responsabilidade da União, e cabe aos Estados, ao Distrito Federal e aos Municípios estabelecer, além de outros consectários e vantagens, incentivos, auxílios, gratificações e indenizações, a fim de valorizar o trabalho desses profissionais.
+> § 8º Os recursos destinados ao pagamento do vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias serão consignados no orçamento geral da União com dotação própria e exclusiva.
+> § 9º O vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias não será inferior a 2 (dois) salários mínimos, repassados pela União aos Municípios, aos Estados e ao Distrito Federal.
+> § 10. Os agentes comunitários de saúde e os agentes de combate às endemias terão, em razão dos riscos inerentes às funções desempenhadas, direito à aposentadoria mediante requisitos diferenciados, na forma do § 5º-A do art. 40 e do § 8º-A do art. 201 desta Constituição, e ao adicional de insalubridade.
+> § 11. Os recursos financeiros repassados pela União aos Estados, ao Distrito Federal e aos Municípios para pagamento do vencimento ou de qualquer outra vantagem dos agentes comunitários de saúde e dos agentes de combate às endemias não serão objeto de inclusão no cálculo para fins do limite de despesa com pessoal.
+> § 12. Lei federal instituirá pisos salariais profissionais nacionais para o enfermeiro, o técnico de enfermagem, o auxiliar de enfermagem e a parteira, a serem observados por pessoas jurídicas de direito público e de direito privado.
+> § 13. A União, os Estados, o Distrito Federal e os Municípios, até o final do exercício financeiro em que for publicada a lei de que trata o § 12 deste artigo, adequarão a remuneração dos cargos ou dos respectivos planos de carreiras, quando houver, de modo a atender aos pisos estabelecidos para cada categoria profissional.
+> § 14. Compete à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, bem como aos prestadores de serviços contratualizados que atendam, no mínimo, 60% (sessenta por cento) de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais de que trata o § 12 deste artigo.
+> § 15. Os recursos federais destinados aos pagamentos da assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, bem como aos prestadores de serviços contratualizados que atendam, no mínimo, 60% (sessenta por cento) de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais de que trata o § 12 deste artigo serão consignados no orçamento geral da União com dotação própria e exclusiva.
+
+> [!quote]- Texto literal: CF/1988, art. 200 (Planalto, baixado em 05/12/2026)
+> Art. 200. Ao sistema único de saúde compete, além de outras atribuições, nos termos da lei:
+> I - controlar e fiscalizar procedimentos, produtos e substâncias de interesse para a saúde e participar da produção de medicamentos, equipamentos, imunobiológicos, hemoderivados e outros insumos;
+> II - executar as ações de vigilância sanitária e epidemiológica, bem como as de saúde do trabalhador;
+> III - ordenar a formação de recursos humanos na área de saúde;
+> IV - participar da formulação da política e da execução das ações de saneamento básico;
+> V - incrementar, em sua área de atuação, o desenvolvimento científico e tecnológico e a inovação;
+> VI - fiscalizar e inspecionar alimentos, compreendido o controle de seu teor nutricional, bem como bebidas e águas para consumo humano;
+> VII - participar do controle e fiscalização da produção, transporte, guarda e utilização de substâncias e produtos psicoativos, tóxicos e radioativos;
+> VIII - colaborar na proteção do meio ambiente, nele compreendido o do trabalho.
+
+> [!tip]- Lupa: os números dos agentes comunitários e do SUS
+> **A ideia:** a EC 120/2022 e a EC 140/2026 tiraram o ACS e o ACE da precariedade: cargo efetivo, piso pago pela União e aposentadoria própria.
+> **Passo a passo:** (1) **entrada**: processo seletivo público pelo gestor local, nunca temporário ou terceirizado (salvo emergência em saúde pública); (2) **vínculo**: regime de cargo efetivo; (3) **dinheiro**: vencimento ≥ **2 salários mínimos**, pago pela **União**, fora do limite de pessoal; (4) **aposentadoria**: **57/60** anos com **25** de contribuição e exercício. No financiamento: União **15% da RCL**; os demais entes pelos percentuais da **LC 141/2012**. No piso da enfermagem: assistência da União a quem atende **60%** pelo SUS.
+> **Erro clássico:** "o vencimento dos agentes cabe aos Municípios" (é da União), "o repasse entra no limite de despesa com pessoal" (não entra), "direção única no Ministério da Saúde" (é única **em cada esfera**, AGU 2023) (PDF Const. 21, p. 24–25 e 27–28).
+
+> [!info]- Ponte
+> - [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]: o caput e os incisos do art. 198, o art. 199 e o art. 201, § 8º-A já estão lá, com texto literal.
+> - [[P1 - Direito Constitucional#Art. 40 da CF/1988 (regime próprio de previdência social, RPPS)]]: o RPPS dos servidores; o § 5º-A do art. 40, para o qual o § 10 remete a aposentadoria dos agentes no regime próprio, ainda não está nessa nota.
+
+### Jurisprudência do STF na seguridade: saúde, previdência e assistência
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Tema | Entendimento | Fonte |
+| --- | --- | --- |
+| Caráter programático do art. 196 | não pode virar <mark>promessa constitucional inconsequente</mark>; vale para todos os entes | RE 368.041 (PDF Const. 21, p. 18–19) |
+| "Diferença de classe" no SUS | é constitucional a regra que **veda** internação em acomodação superior ou atendimento diferenciado mediante pagamento da diferença | STF (PDF Const. 21, p. 19) |
+| Medicamento **sem registro na ANVISA** | regra: o Estado não fornece medicamento experimental nem sem registro; exceção, com **mora irrazoável da ANVISA**: pedido de registro no Brasil (salvo órfãos para doenças raras), registro em agência renomada no exterior e nenhum substituto registrado aqui; a ação é **contra a União** | STF (PDF Const. 21, p. 22–23) |
+| Medicamento **registrado e não incorporado** ao SUS | **Justiça Federal** e custeio integral da **União** quando o tratamento anual custa **210 salários mínimos ou mais**; abaixo disso, Justiça Estadual; só para ações ajuizadas depois do acórdão (2024) | Tema 1234, RE 1.366.243 (PDF Const. 21, p. 23) |
+| Recusa de tratamento por **religião** | permitida ao paciente **plenamente capaz**, com decisão inequívoca, livre, informada e esclarecida; o SUS pode fazer o procedimento sem transfusão se houver viabilidade técnica e anuência da equipe | Tema 1069, RE 1.212.272 (PDF Const. 21, p. 27) |
+| Prazo para o benefício previdenciário | o núcleo do direito à previdência é **imprescritível, irrenunciável e indisponível**: não há decadência para indeferimento, cancelamento ou cessação; há prazo decadencial para **revisão** do ato de concessão | STF (PDF Const. 21, p. 30 e 36) |
+| Internação pós-parto acima de 2 semanas | licença e salário-maternidade contam da **alta hospitalar** da mãe ou do bebê, a que vier por último, prorrogados pelo tempo da internação | STF (PDF Const. 21, p. 30) |
+| BPC a **estrangeiro** residente | tem direito, atendidos os requisitos constitucionais (igualdade do art. 5º, caput) | STF (PDF Const. 21, p. 37) |
+| Pensão por morte do **viúvo** de servidora | requisitos diferentes dos exigidos da viúva (invalidez, dependência econômica) são **inconstitucionais** | RE 659.424 (PDF Const. 21, p. 94) |
+
+> [!quote]- Texto literal: teses do STF como transcritas no PDF Const. 21 (p. 19, 27 e 94)
+> **Diferença de classe (p. 19):** "é constitucional a regra que veda, no âmbito do Sistema Único de Saúde, a internação em acomodações superiores, bem como o atendimento diferenciado por médico do próprio Sistema Único de Saúde (SUS) ou por conveniado, mediante o pagamento da diferença dos valores correspondentes".
+> **Tema 1069, RE 1.212.272 (p. 27):** 1. É permitido ao paciente, no gozo pleno de sua capacidade civil, recusar-se a se submeter a tratamento de saúde, por motivos religiosos. A recusa a tratamento de saúde, por razões religiosas, é condicionada à decisão inequívoca, livre, informada e esclarecida do paciente, inclusive, quando veiculada por meio de diretivas antecipadas de vontade. 2. É possível a realização de procedimento médico, disponibilizado a todos pelo sistema público de saúde, com a interdição da realização de transfusão sanguínea ou outra medida excepcional, caso haja viabilidade técnico-científica de sucesso, anuência da equipe médica com a sua realização e decisão inequívoca, livre, informada e esclarecida do paciente.
+> **RE 659.424 (p. 94):** "É inconstitucional, por transgressão ao princípio da isonomia entre homens e mulheres (CF, art. 5º, I), a exigência de requisitos legais diferenciados para efeito de outorga de pensão por morte de ex-servidores públicos em relação a seus respectivos cônjuges ou companheiros/companheiras (CF, art. 201, V)".
+
+> [!tip]- Lupa: o caminho do pedido judicial de medicamento
+> **A ideia:** o STF separa o medicamento **sem registro** (exceção estreita, contra a União) do medicamento **registrado mas fora do SUS** (competência pelo custo).
+> **Passo a passo:** (1) tem registro na ANVISA? **Não** → só com mora irrazoável da ANVISA e os três requisitos, e a ação vai **contra a União**; (2) **sim**, mas não está incorporado ao SUS → custo anual ≥ **210 salários mínimos**: Justiça Federal, União paga tudo; abaixo: Justiça Estadual. Experimental: nunca.
+> **Erro clássico:** "o Estado é obrigado a fornecer medicamento experimental", "basta o registro no exterior" (precisa também do pedido no Brasil e da falta de substituto) ou "Tema 1234 vale para todas as ações em curso" (só as ajuizadas depois de 2024) (PDF Const. 21, p. 22–23).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)]]: o Tema 1069 (transfusão e Testemunhas de Jeová) já está lá, pelo lado da liberdade religiosa.
+> - [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]]: a SV 61, que manda aplicar os Temas 6 e 1234 ao medicamento registrado fora das listas do SUS; os Temas 6, 500 e 1234 também estão no aprofundamento dos direitos sociais (arts. 6º e 7º) da mesma nota.
+> - [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]: os dispositivos que estas teses interpretam.
+
+
 ### Princípios constitucionais da Seguridade Social (I a III): universalidade, uniformidade/equivalência e seletividade/distributividade (CF, art. 194, parágrafo único, I a III)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -309,6 +401,14 @@ status: esqueleto
 
 > [!quote]- Texto literal — CF/1988, art. 195, § 6º (Planalto local, 2026-12-05)
 > § 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
+
+> [!example]- Cobrado em prova: FGV fora da RFB (questões do PDF Const. 21, p. 89–94)
+> - FGV, PC-RJ 2021 → a seguridade abrange <mark>saúde, previdência e assistência social</mark> (art. 194) (gab. D) (p. 89–90).
+> - FGV, TJDFT 2022 (Medicina do Trabalho) → conceito do art. 194: ações integradas dos Poderes Públicos **e** da sociedade (gab. A) (p. 91).
+> - FGV, TCE-AM 2021 (Auditoria de Obras) → lei que reduz benefícios por 12 meses, paga 10% a menos ao rural e centraliza a gestão: <mark>todos os artigos inconstitucionais</mark> (irredutibilidade, uniformidade urbano-rural e gestão quadripartite, art. 194, p. ú., IV, II e VII) (gab. B) (p. 91–92).
+> - FGV, TJ-MS 2022 → entidades com e sem fins lucrativos podem atuar no SUS, de forma complementar, por **contrato de direito público ou convênio**, com preferência às filantrópicas e sem fins lucrativos (art. 199, § 1º) (gab. A) (p. 92–93).
+> - FGV, TJDFT 2022 (Oficial de Justiça) → empresa hospitalar sediada na Alemanha <mark>só pode explorar a assistência à saúde se houver permissivo legal</mark> (art. 199, § 3º) (gab. E) (p. 93–94).
+> - FGV, TCE-AM 2021 (MP de Contas) → pensão do viúvo em condições **idênticas** às da viúva (RE 659.424) (gab. C) (p. 94).
 
 ## Legislação previdenciária: conteúdo, fontes, autonomia, vigência e interpretação
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]

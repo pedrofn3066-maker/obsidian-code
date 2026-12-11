@@ -5654,6 +5654,22 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 ## - Ordem Social (art. 193 a 232);
 - [ ] status [dom:: 2] [peso:: 2]
 
+### Disposição geral da ordem social (art. 193)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Ordem social:** conjunto de normas que concretizam os direitos sociais do art. 6º (direitos de segunda geração, liberdades positivas): seguridade; educação, cultura e desporto; ciência e tecnologia; comunicação social; meio ambiente; família, criança, adolescente, jovem e idoso; índios. A **Constituição de 1934** foi a primeira a prevê-la; a CF/88 reservou-lhe o **Título VIII** inteiro (PDF 21, p. 4).
+- **Art. 193:** <mark>base no primado do trabalho</mark>; <mark>objetivo o bem-estar e a justiça sociais</mark>. O trabalho liga a ordem social à ordem econômica, fundada na valorização do trabalho humano (art. 170) (PDF 21, p. 4).
+- **Parágrafo único (EC 108/2020):** o Estado planeja as políticas sociais, assegurada, na forma da lei, a **participação da sociedade** na formulação, no monitoramento, no controle e na avaliação; é norma de **eficácia limitada** (PDF 21, p. 4–5).
+- **Seguridade social (arts. 194 a 204):** estudada na nota de Direito Previdenciário (decisão de 11/12/2026, para não repetir o mesmo artigo em duas notas); ver a ponte abaixo.
+
+> [!quote]- Texto literal: CF/88, art. 193 (Planalto, baixado em 05/12/2026)
+> Art. 193. A ordem social tem como base o primado do trabalho, e como objetivo o bem-estar e a justiça sociais.
+> Parágrafo único. O Estado exercerá a função de planejamento das políticas sociais, assegurada, na forma da lei, a participação da sociedade nos processos de formulação, de monitoramento, de controle e de avaliação dessas políticas.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Fundamentos e princípios da ordem econômica (art. 170)]]: o trabalho é fundamento da ordem econômica (art. 170) e base da ordem social (art. 193).
+> - [[P2 - Direito Previdenciário#Seguridade Social: conceito constitucional, tripé e organização (CF, arts. 194 e 195)]], [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]], [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] e [[P2 - Direito Previdenciário#Jurisprudência do STF na seguridade: saúde, previdência e assistência]]: a Seguridade inteira (arts. 194 a 204), com texto literal, jurisprudência e as questões FGV do PDF 21.
+
 
 # Jurisprudência 
 - #jurisprudencia 
