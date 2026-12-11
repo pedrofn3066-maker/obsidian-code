@@ -5804,6 +5804,26 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#Alterações legislativas e crimes em licitações (arts. 177 a 180)]]: o quadro do art. 337-E (contratação direta ilegal), a face penal da mesma dispensa indevida do art. 10, VIII.
 > - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q8]]: a FCC cobrou exatamente a definição de dolo do § 2º.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Improbidade)
+> - FGV, MP-ES 2026 (Agente de Apoio) → prefeita contrata direto, acima do mercado, crendo haver amparo legal: sem dolo demonstrado não há improbidade; irregularidade ou resultado ruim não bastam (gab. D) (p. 107).
+> - FGV, NAV Brasil 2026 → dois agentes, um imprudente e outro negligente, em parcerias: não há improbidade, por ausência de dolo (gab. E) (p. 111).
+> - FGV, TJ-MT 2024 (Analista) → estagiário voluntário revela segredo por imprudência: não é improbidade por falta de dolo (o estagiário é agente público) (gab. E) (p. 114).
+> - FGV, TJ-MT 2024 (Técnico) → servidora negligente em conduta do art. 11: o mero exercício da função não basta; exige-se ato doloso com fim ilícito (gab. C) (p. 115).
+> - FGV, Niterói 2024 (Auditor CGM) → só é certa a III: divergência interpretativa baseada em jurisprudência não pacificada não é improbidade; errada a I (a autoridade representa ao **MP**, não ao juízo) (gab. C) (p. 116).
+> - FGV, Niterói 2024 (Auditor CGM) → a Lei 14.230 exige a comprovação de **dolo** (gab. A) (p. 117).
+> - FGV, DATAPREV 2024 → empregada de empresa pública lança dados errados por negligência: não é improbidade, porque não há responsabilização objetiva nem culposa (gab. B) (p. 125).
+> - FGV, Vitória 2024 (Auditor) → nenhum ato de improbidade pode resultar de conduta culposa (gab. E) (p. 129).
+> - FGV, TCE-PA 2024 → responsabilização objetiva: em **nenhuma** das espécies (gab. E) (p. 139).
+> - FGV, ADAB 2024 → agente concorre culposamente para incorporação de bem municipal ao patrimônio de particular: não é improbidade, por falta de dolo; o valor baixo não é o motivo (gab. B) (p. 143).
+> - FGV, CM Fortaleza 2024 → exemplo de mudança da Lei 14.230: o **fim da modalidade culposa** (gab. A) (p. 145).
+> - FGV, CGU 2021 (AFFC) → benefício concedido sem formalidades com base em divergência interpretativa provada: não é improbidade (gab. E) (p. 152).
+> - FGV, CGU 2021 (AFFC) → operação financeira irregular, culposa, com prejuízo: não é improbidade; dolo é vontade livre e consciente, não basta a voluntariedade (gab. D) (p. 153).
+> - FGV, TJDFT 2022 → estrutura **aberta** nos arts. 9º e 10 e **taxativa** no art. 11; elemento subjetivo: dolo, com especial fim de agir (gab. D) (p. 154).
+> - FGV, CAGE-RS 2025 (Auditor do Estado) → revelação culposa de segredo com benefício por informação privilegiada: não pode ser punido pela LIA (gab. D) (p. 168).
+> - FGV, TJ-SC 2024 (Juiz) → condenação por ato **culposo** antes da Lei 14.230, com recursos pendentes: extinção da punibilidade quanto a **todas** as sanções (sem trânsito, retroage) (gab. B) (p. 177).
+> - FGV, TJ-SC 2024 (Analista Jurídico) → processo por conduta culposa ainda não sentenciado: a nova lei repercute (gab. B) (p. 193).
+> - FGV, ENAM 2024 (1º Exame) → condenação culposa transitada em 2020, defesa pede extinção da multa na execução: rejeitar; a revogação da modalidade culposa não alcança o trânsito em julgado nem a execução (gab. D) (p. 201).
+
 ### Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
@@ -5840,6 +5860,15 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Como cobrou:** literalidade — Pessoa jurídica: LIA × Lei Anticorrupção; a certa é "(D) As sanções da Lei de Improbidade Administrativa não se aplicarão à pessoa jurídica, caso o ato de improbidade administrativa seja também sancionado como ato lesivo à Administração Pública de que…"
 > **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q20]]
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Improbidade)
+> - FGV, Abreu e Lima 2024 (Controle Interno) → o particular sem vínculo responde por ter **induzido ou concorrido** (o "se beneficiou" saiu com a reforma) (gab. B) (p. 137).
+> - FGV, TJ-SC 2024 (Analista Administrativo) → estagiário temporário e servidora só comissionada são agentes públicos; o empresário que propôs o esquema não (é terceiro) (gab. E) (p. 142).
+> - FGV, CM Fortaleza 2024 → servidor de órgão, empregado de estatal e militar das Forças Armadas são sujeitos ativos (I, II e III) (gab. E) (p. 146).
+> - FGV, MP-GO 2021 (Promotor) → voluntário que se apropria de doações a vítimas de enchente: sujeito ativo, como **agente de fato necessário** em calamidade, por enriquecimento ilícito (gab. E) (p. 155).
+> - FGV, IMBEL 2021 (Advogado) → empregado de empresa pública recebe propina por locação superfaturada, em conluio com o locador: os dois respondem, o empregado como agente e o particular como terceiro (gab. D) (p. 158). ⚠️ O gabarito diz "concorreu **e se beneficiou**", redação anterior à Lei 14.230 (hoje: induzir ou concorrer dolosamente).
+> - FGV, MP-RJ 2019 (Oficial) → oficial recebe propina para certificar que não achou a intimada; os dois cometem improbidade, ela como particular (gab. D) (p. 160). ⚠️ Mesma redação antiga ("se beneficiou").
+> - FGV, CGU 2021 (Auditoria) → ONG com subvenção da União, dirigente com dolo: cabe ação contra a ONG e o dirigente, equiparado a agente público (STJ) (gab. D) (p. 216).
+
 ### Enriquecimento ilícito (art. 9º)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -5875,6 +5904,15 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!info]- Ponte
 > - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: na #3829476 a certa era do art. 11 e as outras três eram de outros grupos; na #3359033 (responsabilidade civil), a alternativa do carro da Prefeitura usado em diligência não era art. 9º, IV, porque o serviço não era particular.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Improbidade)
+> - FGV, Niterói 2024 (APPG) → auditor recebe R$ 10 mil para omitir ato de ofício: enriquecimento ilícito, sujeito à perda da função (gab. A) (p. 118).
+> - FGV, Vitória 2024 (Administrador) → servidora usa maquinário e insumos do cargo para construir piscina em casa: enriquecimento ilícito; as sanções da LIA independem das penais, civis e administrativas (gab. E) (p. 128).
+> - FGV, Abreu e Lima 2024 (Técnico em Enfermagem) → a exceção ao art. 9º é a vantagem para facilitar aquisição "por preço **inferior**" ao de mercado (no inciso II o preço é **superior**) (gab. C) (p. 135).
+> - FGV, **RFB 2023 (Analista Tributário)** → auditor-fiscal presta consultoria remunerada a contribuinte em malha que ele mesmo analisará: os dois respondem por enriquecimento ilícito, com multa equivalente ao acréscimo patrimonial (gab. B) (p. 147).
+> - FGV, SSP-AM 2022 → PMs recebem propina para tolerar narcotráfico: enriquecimento ilícito, com suspensão dos direitos políticos até 14 anos (gab. D) (p. 148).
+> - FGV, CGU 2021 (AFFC) → patrimônio desproporcional à renda (art. 9º, VII): enriquecimento ilícito, assegurada ao agente a prova da origem lícita (gab. C) (p. 151).
+> - FGV, IMBEL 2021 (Comprador) → exercer consultoria para quem tem interesse atingível pelas atribuições é enriquecimento ilícito; as demais alternativas eram do art. 10 (gab. C) (p. 157).
 
 ### Lesão ao erário (art. 10)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -5917,6 +5955,12 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#Alterações legislativas e crimes em licitações (arts. 177 a 180)]]: o art. 337-E do CP, a mesma dispensa na esfera penal.
 > - [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]]: o contrato de rateio do inciso XV.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Improbidade)
+> - FGV, MACAEPREV 2024 → nomear a esposa para cargo em comissão é art. 11; frustrar licitação com perda patrimonial efetiva é art. 10 (gab. C) (p. 126).
+> - FGV, SEAP-BA 2024 → temporário permite ao pai usar veículos do sistema prisional em obra particular, danificando-os: lesão ao erário (gab. E) (p. 134).
+> - FGV, ALE-SC 2024 → estagiário voluntário concorre dolosamente para incorporação de móveis públicos ao patrimônio de particular: lesão ao erário (gab. E) (p. 144).
+> - FGV, MP-RJ 2019 (Analista) → vigia deixa o amigo furtar bens da repartição e o amigo fica com tudo: os dois respondem por **dano ao patrimônio** (quem enriqueceu foi o terceiro) (gab. D) (p. 159).
+
 ### Atentado aos princípios (art. 11)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -5947,6 +5991,17 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: a #3829476 tinha como certa o inciso III (revelar fato sigiloso), que o cofre não trazia.
 > - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: o art. 37, § 1º, que o inciso XII toma como parâmetro da promoção pessoal.
 > - [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: a LAI regulamenta a publicidade que o inciso IV protege.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Improbidade)
+> - FGV, TCE-RR 2025 → nepotismo cruzado entre prefeitos e prova vazada ao marido em concurso: art. 11 nos dois casos, com multa de até 24 vezes a remuneração (gab. C) (p. 112).
+> - FGV, TJ-RR 2024 (Analista) → condenada por ato do art. 11, a servidora não perde a função: a lei não prevê essa sanção ali (gab. C) (p. 120).
+> - FGV, TJ-MT 2024 (Juiz) → publicidade com promoção pessoal: só há improbidade se comprovado o fim de obter proveito ou benefício indevido (art. 11, § 1º) (gab. A) (p. 123).
+> - FGV, TRF1 2024 (Analista) → revelar segredo com benefício por informação privilegiada, alegando culpa: está no art. 11, que não admite culpa e tem rol taxativo (gab. A) (p. 132).
+> - FGV, STN 2024 (AFFC) → revelar medida política antes da divulgação oficial: sanções do art. 11, multa de até 24 vezes a remuneração e proibição de contratar (até 4 anos) (gab. D) (p. 140).
+> - FGV, PC-AM 2022 (Delegado) → policial revela segredo (art. 11): não está sujeito à perda da função, por ausência de previsão legal (gab. A) (p. 150).
+> - FGV, Câmara dos Deputados 2023 → policial que usa o sistema com seus dados: exige-se comprovar o fim de proveito ou benefício indevido (gab. A) (p. 195).
+> - FGV, CM Fortaleza 2024 → multa de 20 vezes a remuneração e proibição de 4 anos indicam ato do art. 11: **negar publicidade** a atos oficiais (gab. E) (p. 204).
+> - FGV, TJDFT 2022 (Oficial de Justiça) → revelar segredo com risco à segurança: multa até 24 vezes e proibição de contratar, isolada ou cumulativamente (gab. A) (p. 212).
 
 ### Sanções (arts. 12, 20 e 21)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -5998,6 +6053,18 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q36]]: o delegado afastado para ser prefeito (lesão ao erário); a perda da função pode ser estendida ao cargo de delegado (gabarito E). A primeira resolução do cofre marcou A pela redação literal do § 1º e foi revisada em 23/10 com base neste PDF.
 > - [[P1 - Direito Constitucional#Perda e Suspensão dos Direitos Políticos]]: a improbidade (art. 37, § 4º) como causa de suspensão dos direitos políticos.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Improbidade)
+> - FGV, TCE-PA 2024 (Direito) → suspensão dos direitos políticos por 13 anos só cabe no enriquecimento ilícito (até 14) (gab. A) (p. 138).
+> - FGV, MP-BA 2022 (Estagiário) → frustrar licitação com perda efetiva: perda da função, suspensão dos direitos políticos e multa; sem prisão nem "cassação" (gab. D) (p. 149).
+> - FGV, NAV Brasil 2026 → condenação confirmada no TJ e no STJ, recurso pendente no STF: as sanções só se executam após o trânsito em julgado (gab. D) (p. 162).
+> - FGV, MP-ES 2026 (Agente Técnico) → enriquecimento ilícito: suspensão de até 14 anos e multa equivalente ao acréscimo patrimonial (gab. A) (p. 163).
+> - FGV, CAGE-RS 2025 → só a III: sanções executadas após o trânsito em julgado; errada a I, que dava ao art. 10 as sanções do art. 9º (gab. C) (p. 169).
+> - FGV, Caraguatatuba 2024 → sanção de natureza civil: o **ressarcimento** dos prejuízos (gab. C) (p. 176).
+> - FGV, TRF1 2024 (Agente da Polícia Judicial) → art. 10: suspensão dos direitos políticos até **12 anos** (gab. C) (p. 185).
+> - FGV, CM Fortaleza 2024 → afastamento cautelar por até **90 dias, prorrogável uma vez** por igual período (gab. E) (p. 203).
+> - FGV, CGE-PB 2024 → multa ineficaz pela situação econômica do réu: pode ir **até o dobro** (gab. A) (p. 210).
+> - FGV, MP-GO 2021 (Promotor) → servidor que se aposentou durante a ação: não cabe cassação da aposentadoria, por falta de previsão expressa (gab. C) (p. 217). ⚠️ O STJ passou a admitir a cassação como consequência da perda da função (MS 26.106-DF, 5/6/2025, já na nota); o gabarito de 2021 não vale mais.
+
 ### Independência das instâncias e declaração de bens
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -6033,6 +6100,13 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: a #3182473 errou o art. 21, § 3º ("apenas as sentenças penais") e a compensação do § 5º; o caderno registra o texto literal dos arts. 20 e 21.
 > - [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]]: heading ainda vazio; é onde fica o PAD e a demissão por improbidade (art. 132, IV) da Súmula 651.
 > - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: o julgamento de contas pelo Tribunal de Contas, que o art. 21, II, declara irrelevante para a sanção.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Improbidade)
+> - FGV, MPU 2025 (Analista) → contas julgadas irregulares pelo TC com débito e multa, e ação de improbidade: as sanções do TC são **compensadas** com as da LIA; a ação não depende da rejeição das contas (gab. E) (p. 166).
+> - FGV, TRF1 2024 (Análise de Dados) → recusa a apresentar a declaração de bens no prazo: **demissão** (art. 13, § 3º) (gab. B) (p. 187).
+> - FGV, **RFB 2023 (AFRFB)** → as sanções de outras esferas são compensadas com as da LIA (gab. B) (p. 211); é a Q2 dos Específicos, já registrada acima.
+> - FGV, TCU 2021 (AUFC) → servidor usa terceirizados em obra particular; o PAD não espera a ação de improbidade: a demissão independe de prévia condenação judicial à perda da função (STJ) (gab. A) (p. 214).
+> - FGV, IMBEL 2021 (Comprador) → quem se recusa a prestar a declaração de bens no prazo é punido com **demissão** (gab. A) (p. 219).
 
 ### Apuração e ação de improbidade (arts. 14 a 18-A)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
@@ -6152,6 +6226,21 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: a ação civil pública e o controle judicial, para onde vai o que o art. 17-D tira da ação de improbidade.
 > - [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]]: o processo administrativo de apuração do art. 14, § 3º.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Improbidade)
+> - FGV, MPU 2025 (Técnico) → indisponibilidade **não** atinge até 40 salários mínimos em poupança, outras aplicações ou conta-corrente (gab. C) (p. 165).
+> - FGV, TJ-PE 2024 (Juiz) → "deve ser indicado apenas um tipo" (gab. A) (p. 170). ⚠️ Gabarito apoiado no art. 17, § 10-D, que o STF declarou inconstitucional (ver *Capitulação*, acima); hoje a alternativa estaria errada.
+> - FGV, Niterói 2024 (Auditor CGM) → é inconstitucional obrigar a assessoria jurídica a defender o administrador (STF, ADIs 7042 e 7043) (gab. E) (p. 172).
+> - FGV, ENAM 2024 (2º Exame) → indisponibilidade em valores desiguais entre os réus, desde que a soma não passe do total indicado (STJ) (gab. A) (p. 174).
+> - FGV, TJ-SC 2024 (Juiz) → acórdão nulo por condenar em tipo diverso do da inicial e sem as provas pedidas (gab. E) (p. 179). ⚠️ A parte do "tipo diverso" (art. 17, § 10-F, I) foi declarada inconstitucional; continua nula a condenação sem a prova tempestivamente especificada (ver a pendência acima).
+> - FGV, MACAEPREV 2024 → quem descumpriu ANPC em outro processo não pode celebrar novo acordo (impedimento de 5 anos) (gab. C) (p. 181).
+> - FGV, Vitória 2024 (Procurador) → Municípios têm legitimidade concorrente e disjuntiva para a ação e para o ANPC; é inconstitucional obrigar a advocacia pública a defender o administrador (gab. D) (p. 184).
+> - FGV, EPE 2024 (Advogado) → a sentença de improbidade não se sujeita a reexame necessário (art. 17, § 19) (gab. C) (p. 190).
+> - FGV, SES-MT 2024 → conflito de atribuições entre MPs de Estados diferentes: resolve o **CNMP** (gab. C) (p. 199).
+> - FGV, CM Fortaleza 2024 (Consultor) → no ANPC consideram-se a personalidade do agente, a natureza, as circunstâncias, a gravidade e a repercussão do ato e as vantagens da solução rápida (gab. A) (p. 200).
+> - FGV, CGE-PB 2024 → o Estado pode celebrar ANPC mesmo depois da sentença condenatória (gab. A) (p. 205).
+> - FGV, CVM 2024 (Analista) → o inquérito civil termina em 365 dias corridos, prorrogável uma vez por igual período, por ato fundamentado revisto pela instância do MP (gab. A) (p. 208).
+> - FGV, MP-GO 2022 (Analista Jurídico) → solução consensual com o MP: ANPC, com homologação judicial (gab. E) (p. 213).
+
 ### Prescrição e ressarcimento (art. 23)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -6183,6 +6272,14 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]]: o cofre já registra lá a tese do RE 852.475 como Tema 897 (imprescritibilidade do ressarcimento por ato doloso), ligada ao regresso contra o agente.
 > - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: o Tribunal de Contas, cujo título de ressarcimento prescreve (Tema 899).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Improbidade)
+> - FGV, TRF1 2024 (Técnico) → as ações de ressarcimento fundadas em ato **doloso** de improbidade são imprescritíveis (STF) (gab. D) (p. 131).
+> - FGV, Nova Iguaçu 2024 (Auditor Fiscal) → é **incorreto** que a publicação da decisão de recebimento da inicial interrompa a prescrição (interrompe o **ajuizamento**) (gab. D) (p. 182).
+> - FGV, SEAP-BA 2024 → certas só I e II; errada a IV, que dava prazo de 5 anos (é 8) (gab. D) (p. 189).
+> - FGV, TCE-GO 2024 (Jurídica) → o regime prescricional novo é irretroativo e os marcos contam da publicação da lei (STF) (gab. D) (p. 192).
+> - FGV, CVM 2024 (Inspetor) → deputado com ato de 2015: o novo regime é irretroativo, ainda que benéfico, e o prazo conta da publicação da lei (gab. E) (p. 206).
+> - FGV, CGU 2021 (AFFC) → sanções prescritas não impedem o prosseguimento para o ressarcimento do dano (STJ) (gab. D) (p. 215).
 
 
 ## - Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).
