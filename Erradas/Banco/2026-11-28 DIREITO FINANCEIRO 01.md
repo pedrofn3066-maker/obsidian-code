@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "avançado"
 lote: "P4"
-situacao: ainda errando
-volta_em: 2026-11-30
+situacao: acertou depois
+volta_em: 2026-12-13
 erros_heading: 7
 ---
 # global = valor conhecido e parcelado; estimativo = valor indeterminável; ordinário = uma vez

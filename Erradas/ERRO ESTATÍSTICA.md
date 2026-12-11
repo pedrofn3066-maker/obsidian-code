@@ -26,6 +26,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 11/12
+
+> [!calendar]- 📅 11/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 11/12 15:40 · ESTATÍSTICA · Treino de testes de hipóteses pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — potência 1-β × confiança 1-α
+> > Um auditor-fiscal testa H0: "o contribuinte está regular" contra H1: "o contribuinte sonega". A probabilidade de autuar um contribuinte que de fato sonega corresponde a:
+> >
+> > (A) <mark style="background:#affad1">a potência do teste, 1 − β.</mark>
+> > (B) o nível de significância, α.
+> > (C) β, a probabilidade do erro tipo II.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o nível de confiança, 1 − α.</mark>
+> > (E) o p-valor do teste.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Autuar = rejeitar H0. Rejeitar H0 quando ela é ==falsa== (o contribuinte sonega de verdade) é o acerto chamado <span class="g-cond">potência, 1 − β</span>. Já 1 − α é a probabilidade de ==não rejeitar H0 verdadeira==: deixar em paz quem está regular. A pergunta é sempre: H0 é verdadeira ou falsa no caso? Verdadeira → α / 1−α; falsa → β / 1−β.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | H0 verdadeira (regular) | H0 falsa (sonegador) |
+> > > | --- | --- | --- |
+> > > | Autuar (rejeitar H0) | erro tipo I (α) | potência (1 − β) |
+> > > | Não autuar | confiança (1 − α) | erro tipo II (β) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 1 − α e 1 − β são os dois acertos; o que muda é se H0 é verdadeira (regular) ou falsa (sonegador).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Testes de Hipóteses]]
+> > > **Fonte:** MATERIAS/P1 - Estatística.md:1496 e 1525
+
 ### 06/12
 
 > [!calendar]- 📅 06/12/2026 (2 dúvidas · clique para expandir)

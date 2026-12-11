@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "G5"
-situacao: acertou depois
-volta_em: 2026-11-15
+situacao: dominado
+volta_em: 2026-12-18
 erros_heading: 18
 ---
 # despesa com pessoal: regime de COMPETÊNCIA, não de caixa

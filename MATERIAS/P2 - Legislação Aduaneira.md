@@ -4735,7 +4735,7 @@ status: esqueleto
 - **Conceito** (art. 463): importação de **petróleo bruto e derivados** com suspensão dos impostos federais, do PIS/PASEP-Importação e da COFINS-Importação, <mark>para posterior exportação, no mesmo estado em que foram importados</mark> (p. 15).
 - **Quem:** empresa **previamente habilitada pela RFB** e com **autorização da ANP** para importar e exportar os produtos; a RFB lista os produtos admitidos (arts. 464 e 465) (p. 15).
 - **Para que serve:** segundo o PDF, funciona como um entreposto de petróleo, usando a infraestrutura brasileira para <mark style="background:rgba(255,0,0,0.25)">abastecer mercados estrangeiros</mark>, em regra países limítrofes, e também dá fluxo aos estoques, pois permite vender no mercado interno desde que se exporte depois produto equivalente (art. 467) (p. 15).
-- **Prazo** (art. 466): <mark>90 dias, prorrogável uma única vez por igual período</mark>, contado do desembaraço de admissão (p. 15).
+- **Prazo** (art. 466): <mark>90 dias, prorrogável uma única vez por igual período</mark>, <mark style="background:rgba(255,0,0,0.25)">contado do desembaraço de admissão</mark> (p. 15).
 - **Extinção** (art. 468): exportar o produto importado ou exportar produto nacional **em igual quantidade e idêntica classificação fiscal**, em moeda nacional ou estrangeira conversível. ⚠️ Abastecer aeronaves ou embarcações estrangeiras ou em viagem internacional <mark style="background:rgba(255,0,0,0.25)">não conta</mark> como exportação (§ 2º). Prazo descumprido → tributos com acréscimos, contados do registro da admissão (§ 3º). Controle por processo informatizado (art. 469) (p. 15).
 
 > [!quote]- Texto literal: RA, arts. 463 a 470
@@ -4745,7 +4745,7 @@ status: esqueleto
 >
 > Art. 465. A Secretaria da Receita Federal do Brasil especificará os produtos que poderão ser admitidos no regime.
 >
-> Art. 466. O prazo de vigência do regime será de noventa dias, <mark style="background:rgba(255,0,0,0.25)">prorrogável uma única vez, por igual período</mark>, tendo como termo inicial a data do desembaraço aduaneiro de admissão das mercadorias.
+> Art. 466. O prazo de vigência do regime será de noventa dias, <mark style="background:rgba(255,0,0,0.25)">prorrogável uma única vez, por igual período</mark>, <mark style="background:rgba(255,0,0,0.25)">tendo como termo inicial a data do desembaraço aduaneiro de admissão</mark> das mercadorias.
 >
 > Art. 467. Será permitido o abastecimento interno, com o produto importado admitido no REPEX, no prazo de vigência do regime, desde que cumprido o compromisso de exportação, mediante a exportação de produto nacional em substituição àquele importado.
 >

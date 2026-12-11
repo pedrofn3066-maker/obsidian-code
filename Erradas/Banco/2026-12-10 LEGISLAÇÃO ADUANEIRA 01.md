@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "R4"
-situacao: ainda errando
-volta_em: 2026-12-11
+situacao: acertou depois
+volta_em: 2026-12-15
 erros_heading: 2
 ---
 # sinistro com documentos: unidade do domicílio da matriz

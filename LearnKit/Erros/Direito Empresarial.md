@@ -63,16 +63,6 @@ O | (D) I, III e IV. |
 O | (E) III e IV. |
 I | Você marcou D; gabarito C. Causa: chute. Você acertou o II (o prazo é menor: 5 anos), mas aceitou o III. A atividade regular exigida é de mais de 2 anos, não de 5. Os dois números se cruzam: 2 anos de atividade e 5 anos sem outra RJ (inclusive a do plano especial). Fonte: `MATERIAS/P1 - Direito Empresarial.md:259`, `:269` a `:271` (art. 48, Lei 11.101/2005). [[P1 - Direito Empresarial#Recuperação judicial: quem pede, o que se sujeita e meios]] |
 
-^learnkit-842162882
-T | 17/11 10:00 · principal estabelecimento, não sede nem Junta |
-MCQ | O juízo competente para homologar a recuperação extrajudicial, deferir a recuperação judicial ou decretar a falência é o: |
-A | (D) do local do principal estabelecimento do devedor ou da filial de empresa com sede fora do Brasil. |
-O | (A) da sede estatutária do devedor. |
-O | (B) do domicílio do credor que requerer a falência. |
-O | (C) do local onde estiver a maior parte dos credores. |
-O | (E) do local da Junta Comercial em que o devedor estiver inscrito. |
-I | Você marcou E; gabarito D. Causa: chute. Seu raciocínio ia bem (o critério é do **devedor**, não do credor), mas o local é o principal estabelecimento do devedor, onde ele concentra o negócio, e não o endereço formal: nem a sede do contrato **(A)** nem a Junta onde está inscrito **(E)**. Empresa estrangeira: o juízo da filial no Brasil. Fonte: `MATERIAS/P1 - Direito Empresarial.md:33` e `:44` (art. 3º, Lei 11.101/2005). [[P1 - Direito Empresarial#Âmbito e competência]] |
-
 ^learnkit-980924569
 T | 17/11 10:00 · empresa pública e SEM ficam fora |
 MCQ | **Não** se sujeita à Lei 11.101/2005: |
@@ -152,3 +142,25 @@ O | (B) só pode ser revogado se ficarem provados o conluio e o prejuízo. |
 O | (C) é válido, se feito na forma prevista no contrato. |
 O | (D) é nulo de pleno direito, com perdas e danos. |
 I | Você marcou B; gabarito E. Causa: chute. São duas portas diferentes. A ineficácia objetiva pega uma lista fechada de atos, entre eles o pagamento de dívida não vencida dentro do termo legal, tenha ou não o contratante conhecimento da crise e haja ou não intenção de fraudar: não se prova nada além do ato e da data. A revocatória (B) é para os demais atos e exige conluio fraudulento e prejuízo efetivo. Boa-fé do credor (A) não salva; e o ato não é nulo (D), só não produz efeito perante a massa. Fonte: MATERIAS/P1 - Direito Empresarial.md:819-820 (Lei 11.101/2005, arts. 129 e 130). [[P1 - Direito Empresarial#Ineficácia e ação revocatória]] |
+
+T | 11/12 15:40 · SEM e empresa pública fora da Lei 11.101 |
+MCQ | A Companhia Estadual de Saneamento Alfa, sociedade de economia mista, acumula dívidas que não consegue pagar, e seus credores estudam pedir a falência. Diante desse cenário, a Lei 11.101/2005: |
+A | (B) não se aplica, porque a lei exclui expressamente a sociedade de economia mista. |
+O | (A) aplica-se, porque a sociedade de economia mista é sociedade empresária. |
+O | (C) aplica-se somente à recuperação extrajudicial. |
+O | (D) aplica-se, e o pedido deve ser feito no juízo da sede estatutária da companhia. |
+O | (E) não se aplica à empresa pública, mas se aplica à sociedade de economia mista. |
+I | Você marcou A; gabarito B. Causa: chute. A Lei 11.101 trata da recuperação e da falência do empresário e da sociedade empresária, mas exclui expressamente a empresa pública e a sociedade de economia mista (art. 2º, I). Ser sociedade empresária (forma de S/A) não basta: a exclusão é por ser estatal. A alternativa A usa o art. 1º e ignora o art. 2º. Fonte: MATERIAS/P1 - Direito Empresarial.md:40 e 46 · Lei 11.101/2005, art. 2º, I. [[P1 - Direito Empresarial#Âmbito e competência]] |
+
+T | 11/12 16:07 · SEM fora da Lei 11.101; Petrobras sem imunidade |
+MCQ | Sobre as empresas estatais, analise as afirmativas.
+I. A sociedade de economia mista em crise pode pedir recuperação judicial com base na Lei 11.101/2005.
+II. Para a LRF, é estatal dependente a empresa controlada que recebe do ente controlador recursos para despesas com pessoal, custeio em geral ou capital, excluídos, neste último caso, os provenientes de aumento de participação acionária.
+III. A Petrobras, sociedade de economia mista que explora atividade econômica em favor dos acionistas, não goza de imunidade tributária recíproca.
+Está correto o que se afirma em: |
+A | (D) II e III, apenas. |
+O | (A) I, apenas. |
+O | (B) II, apenas. |
+O | (C) I e II, apenas. |
+O | (E) I, II e III. |
+I | Você marcou C; gabarito D. I é falsa: a Lei 11.101 exclui expressamente a empresa pública e a sociedade de economia mista (art. 2º, I); estatal em crise não pede recuperação judicial por ela. II é verdadeira (LRF, art. 2º, III). III é verdadeira: a Petrobras explora atividade econômica em favor dos acionistas e não tem imunidade recíproca (RE 285.716-AgR). Origem: I ← Lei 11.101; II ← LRF; III ← Direito Tributário. Fonte: MATERIAS/P1 - Direito Empresarial.md:40 e 46 · MATERIAS/P1 - Direito Financeiro.md:1280 · MATERIAS/P2 - Direito Tributário.md:1011. [[P1 - Direito Empresarial#Âmbito e competência]] |

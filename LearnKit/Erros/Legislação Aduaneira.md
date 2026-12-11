@@ -112,6 +112,7 @@ O | (D) o regime só se extingue com a exportação do próprio produto importad
 O | (E) o regime suspende apenas o Imposto de Importação, sem alcançar o PIS/PASEP-Importação e a COFINS-Importação. |
 I | Você marcou B; gabarito A. Causa: exceção. O REPEX tem prazo próprio: 90 dias, prorrogável uma única vez por igual período, contado do desembaraço de admissão. A B traz a regra geral dos regimes especiais (até 1 ano, prorrogável até 5), que você acertou na R5 e transportou para cá: o regime específico com prazo próprio afasta a regra geral. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
 
+^learnkit-725272166
 T | 11/12 15:05 · termo inicial do prazo do REPEX |
 MCQ | A Petrol Sul, habilitada pela RFB e autorizada pela ANP, admitiu óleo diesel no REPEX. Sobre o prazo e a extinção do regime, é correto afirmar que: |
 A | (D) o prazo é de 90 dias contados do desembaraço de admissão, prorrogável uma única vez por igual período. |

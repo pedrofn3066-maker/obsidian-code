@@ -1,0 +1,24 @@
+---
+tipo: caderno
+data: 2026-12-11
+materia: "Legislação Aduaneira"
+bloco: "Legislação Aduaneira"
+assuntos:
+  - "Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)"
+  - "REPEX (RA, arts. 463 a 470)"
+slot:
+total: 2
+acertos: 1
+tempo_min:
+erro_tipo: desconhecimento
+banca: FGV
+origem: aula
+tec:
+obs: "Gerado de Questoes/Aula/2026-12-11.md pela /aula. Itens inéditos curtos, sem lastro de prova; contam como questões feitas."
+---
+
+## Erros a revisar
+
+- REPEX (RA, arts. 463 a 470) — 0/1
+
+Log completo: [[2026-12-11]] (`Questoes/Aula/`).

@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/12
+
+> [!question]- 11/12/2026 · P1 - Estatística · potência 1-β × confiança 1-α (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Rejeitar H0 falsa = ==potência (1 − β)==: pega o sonegador. Não rejeitar H0 verdadeira = ==1 − α==: deixa o regular em paz. Primeiro decida se H0 é verdadeira ou falsa no caso; depois escolha a letra grega.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | H0 verdadeira (regular) | H0 falsa (sonegador) |
+> > | --- | --- | --- |
+> > | Autuar (rejeitar H0) | erro tipo I (α) | potência (1 − β) |
+> > | Não autuar | confiança (1 − α) | erro tipo II (β) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Testes de Hipóteses]] — MATERIAS/P1 - Estatística.md:1496 e 1525
+
 ### 06/12
 
 > [!question]- 06/12/2026 · P1 - Estatística · na Poisson, média e variância são ambas iguais a lambda (não 1/lambda) (análise enxuta do lote R2 da /revisao)

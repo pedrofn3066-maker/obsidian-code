@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "intermediário"
 lote: "R4"
 situacao: ainda errando
-volta_em: 2026-12-11
+volta_em: 2026-12-12
 erros_heading: 2
 ---
 # atacadista de joias e metais preciosos é equiparado

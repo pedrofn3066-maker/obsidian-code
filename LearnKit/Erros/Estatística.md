@@ -2,16 +2,6 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
-^learnkit-426662486
-T | 12/11 12:40 · erro tipo I é rejeitar H0 verdadeira |
-MCQ | Em um teste sobre o efeito de uma campanha de cobrança na inadimplência, cometer o **erro do tipo I** significa: |
-A | (B) rejeitar a hipótese nula quando ela é verdadeira, concluindo que a campanha reduziu a inadimplência quando ela não produziu efeito algum. |
-O | (A) não rejeitar a hipótese nula quando ela é falsa, mantendo uma campanha que não funcionou. |
-O | (C) rejeitar a hipótese alternativa quando ela é verdadeira, mantendo a campanha sem efeito. |
-O | (D) fixar o nível de significância depois de observar os dados da amostra. |
-O | (E) calcular o p-valor com o sinal da estatística de teste invertido. |
-I | Você marcou A; gabarito B. O erro tipo I é o **falso positivo**: rejeitar H0 (afirmar que o efeito existe) quando ela é verdadeira. A tabela dos dois erros cruza a **decisão** com o **estado real do mundo**, não com o que se gostaria que fosse: rejeitar H0 verdadeira é tipo I (α); não rejeitar H0 falsa é tipo II (β). A (A) descreve exatamente o tipo II — é o erro do outro lado da tabela. Fonte: `MATERIAS/P1 - Estatística.md:620`; PDF-fonte não localizado, baseado só na nota.. [[P1 - Estatística#Testes de Hipóteses]] |
-
 ^learnkit-419449546
 T | 12/11 12:45 · potência do teste é 1 − β |
 MCQ | Um teste de hipóteses tem potência igual a 0,80. Isso significa que: |
@@ -31,16 +21,6 @@ O | (C) erro do tipo I, porque a hipótese nula era falsa e ele deveria tê-la r
 O | (D) erro do tipo II, porque rejeitou a hipótese nula sendo ela verdadeira. |
 O | (E) nenhum erro, porque "não rejeitar H0" e "aceitar H0" são a mesma coisa. |
 I | Você marcou C; gabarito B. O erro **não é nomeado pelo que "deveria ter sido feito"**, e sim pelo par (decisão tomada + estado real). Decisão: não rejeitar H0. Estado real: H0 é falsa. Esse cruzamento é o **erro tipo II (β)**. A letra C parece certa porque "a hipótese era falsa e ele deveria rejeitar" é verdade em conteúdo, mas o nome do erro continua sendo tipo II — renomear não muda o canto da tabela. Fonte: `MATERIAS/P1 - Estatística.md:621`; PDF-fonte não localizado, baseado só na nota.. [[P1 - Estatística#Testes de Hipóteses]] |
-
-^learnkit-291688823
-T | 15/11 10:04 · falso positivo é erro tipo I, de probabilidade α |
-MCQ | Um teste concluiu que uma política reduziu a inadimplência, quando, na verdade, ela não teve efeito nenhum. Houve: |
-A | (B) erro do tipo I, cuja probabilidade é o nível de significância α. |
-O | (A) erro do tipo II, cuja probabilidade é β. |
-O | (C) erro do tipo I, cuja probabilidade é a potência do teste, 1 − β. |
-O | (D) erro do tipo II, cuja probabilidade é 1 − α. |
-O | (E) nenhum erro, porque a hipótese nula foi rejeitada. |
-I | Você marcou A; gabarito B. H0 é "a política não tem efeito". Concluir que teve efeito é rejeitar H0 verdadeira: erro tipo I, com probabilidade α. **(A)** é o caso oposto: não rejeitar H0 falsa (deixar de ver um efeito que existe). Fonte: `MATERIAS/P1 - Estatística.md:1311-1312`. [[P1 - Estatística#Testes de Hipóteses]] |
 
 ^learnkit-413170740
 T | 19/11 16:11 · excludentes com probabilidade positiva são dependentes |
@@ -81,3 +61,12 @@ O | (B) a distribuição Exponencial prevê o valor total de ICMS mensal, pois a
 O | (D) o intervalo entre R$ 60.000 e R$ 100.000 cobre, pela regra empírica da normal, aproximadamente 68% de todas as operações fiscais. |
 O | (E) a probabilidade de encontrar a primeira declaração irregular após a 10ª tentativa é calculada pela Binomial (n = 10, p = 0,02). |
 I | Você marcou D; gabarito C. Causa: chute. Pela regra empírica da normal, 68% estão em μ ± 1σ (R$ 70.000 a R$ 90.000), 95% em μ ± 2σ (R$ 60.000 a R$ 100.000) e 99,7% em μ ± 3σ (R$ 50.000 a R$ 110.000). A alternativa (D) erra ao atribuir 68% ao intervalo de ±2σ. A correta é (C): com n = 500 grande e p = 0,02 pequeno, a Binomial aproxima-se por Poisson com λ = n·p = 10. Fonte: MATERIAS/P1 - Estatística.md:1137-1141; 108833083:Q104 (FCC 2026 SEFAZ-MT). [[P1 - Estatística#Distribuições Contínuas]] |
+
+T | 11/12 15:40 · potência 1-β × confiança 1-α |
+MCQ | Um auditor-fiscal testa H0: "o contribuinte está regular" contra H1: "o contribuinte sonega". A probabilidade de autuar um contribuinte que de fato sonega corresponde a: |
+A | (A) a potência do teste, 1 − β. |
+O | (B) o nível de significância, α. |
+O | (C) β, a probabilidade do erro tipo II. |
+O | (D) o nível de confiança, 1 − α. |
+O | (E) o p-valor do teste. |
+I | Você marcou D; gabarito A. Causa: chute. Autuar = rejeitar H0. Rejeitar H0 quando ela é falsa (o contribuinte sonega de verdade) é o acerto chamado potência, 1 − β. Já 1 − α é a probabilidade de não rejeitar H0 verdadeira: deixar em paz quem está regular. A pergunta é sempre: H0 é verdadeira ou falsa no caso? Verdadeira → α / 1−α; falsa → β / 1−β. Fonte: MATERIAS/P1 - Estatística.md:1496 e 1525. [[P1 - Estatística#Testes de Hipóteses]] |

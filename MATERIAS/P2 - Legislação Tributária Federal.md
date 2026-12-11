@@ -741,7 +741,7 @@ status: esqueleto
 > [!quote]- Texto literal: RIPI, art. 10 (Planalto, vigente)
 > Art. 10. São equiparados a estabelecimento industrial os estabelecimentos atacadistas que adquirirem os produtos relacionados no Anexo III da Lei nº 7.798, de 10 de julho de 1989, de estabelecimentos industriais ou dos estabelecimentos equiparados a industriais de que tratam os incisos I a V do art. 9º (Lei nº 7.798, de 1989, arts. 7º e 8º).
 >
-> § 1º O disposto neste artigo aplica-se nas hipóteses em que o adquirente e o remetente dos produtos sejam empresas controladoras ou controladas - Lei nº 6.404, de 15 de dezembro de 1976, art. 243, coligadas - Lei nº 10.406, de 10 de janeiro de 2002, art. 1.099, e Lei nº 11.941, de 27 de maio de 2009, art. 46, parágrafo único, interligadas - Decreto-Lei nº 1.950, de 14 de julho de 1982, art. 10, § 2º - ou interdependentes (Lei nº 7.798, de 1989, art. 7º § 1º).
+> § 1º O disposto neste artigo aplica-se nas hipóteses em que <mark style="background:rgba(255,0,0,0.25)">o adquirente e o remetente dos produtos sejam empresas controladoras ou controladas</mark> - Lei nº 6.404, de 15 de dezembro de 1976, art. 243, coligadas - Lei nº 10.406, de 10 de janeiro de 2002, art. 1.099, e Lei nº 11.941, de 27 de maio de 2009, art. 46, parágrafo único, interligadas - Decreto-Lei nº 1.950, de 14 de julho de 1982, art. 10, § 2º - ou interdependentes (Lei nº 7.798, de 1989, art. 7º § 1º).
 >
 > § 2º Da relação de que trata o caput poderão, mediante decreto, ser excluídos produtos ou grupo de produtos cuja permanência se torne irrelevante para arrecadação do imposto, ou incluídos outros cuja alíquota seja igual ou superior a quinze por cento (Lei nº 7.798, de 1989, art. 8º).
 
@@ -792,7 +792,7 @@ status: esqueleto
 >
 > Art. 12. O exercício da opção de que trata o art. 11 será formalizado mediante alteração dos dados cadastrais do estabelecimento, no Cadastro Nacional da Pessoa Jurídica - CNPJ, para sua inclusão como contribuinte do imposto.
 >
-> Parágrafo único. A desistência da condição de contribuinte do imposto será formalizada, também, mediante alteração dos dados cadastrais, conforme definido no caput.
+> Parágrafo único. <mark style="background:rgba(255,0,0,0.25)">A desistência da condição de contribuinte do imposto será formalizada</mark>, também, mediante alteração dos dados cadastrais, conforme definido no caput.
 >
 > Art. 13. Aos estabelecimentos optantes cumprirá, ainda, observar as seguintes normas:
 >

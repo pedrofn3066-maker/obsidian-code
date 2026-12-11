@@ -18,6 +18,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 11/12
+
+> [!calendar]- 📅 11/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 11/12 15:05 · LEGISLAÇÃO ADUANEIRA · Treino de REPEX pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — termo inicial do prazo do REPEX
+> > A Petrol Sul, habilitada pela RFB e autorizada pela ANP, admitiu óleo diesel no REPEX. Sobre o prazo e a extinção do regime, é correto afirmar que:
+> >
+> > (A) o prazo é de 1 ano, prorrogável até o limite de 5 anos.
+> > (B) o prazo é de 90 dias, prorrogável sucessivamente enquanto houver compromisso de exportação.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o prazo é de 90 dias contados do registro da declaração de importação, prorrogável uma vez.</mark>
+> > (D) <mark style="background:#affad1">o prazo é de 90 dias contados do desembaraço de admissão, prorrogável uma única vez por igual período.</mark>
+> > (E) o prazo é de 90 dias, e abastecer embarcação estrangeira em viagem internacional vale como exportação para extinguir o regime.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O REPEX dura ==90 dias, prorrogável uma única vez por igual período==, e o relógio começa no <span class="g-cond">desembaraço aduaneiro de admissão</span>, não no registro da declaração. A C acertou o prazo e a prorrogação, mas trocou o termo inicial. Repare que a regra dos acréscimos no prazo descumprido conta do registro da admissão (art. 468, § 3º): é aí que mora a confusão.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no REPEX (10/12: prazo; hoje: termo inicial). Prazo do regime conta do desembaraço; acréscimos do descumprimento contam do registro.
+> >
+> > > [!quote]- 📜 Texto literal — RA, art. 466
+> > > O prazo de vigência do regime será de noventa dias, prorrogável uma única vez, por igual período, tendo como termo inicial a data do desembaraço aduaneiro de admissão das mercadorias.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466
+
 ### 10/12
 
 > [!calendar]- 📅 10/12/2026 (2 dúvidas · clique para expandir)

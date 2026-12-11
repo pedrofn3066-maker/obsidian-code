@@ -24,6 +24,61 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 11/12
+
+> [!calendar]- 📅 11/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 11/12 15:40 · DIREITO EMPRESARIAL · Treino de âmbito da Lei 11.101 pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — SEM e empresa pública fora da Lei 11.101
+> > A Companhia Estadual de Saneamento Alfa, sociedade de economia mista, acumula dívidas que não consegue pagar, e seus credores estudam pedir a falência. Diante desse cenário, a Lei 11.101/2005:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">aplica-se, porque a sociedade de economia mista é sociedade empresária.</mark>
+> > (B) <mark style="background:#affad1">não se aplica, porque a lei exclui expressamente a sociedade de economia mista.</mark>
+> > (C) aplica-se somente à recuperação extrajudicial.
+> > (D) aplica-se, e o pedido deve ser feito no juízo da sede estatutária da companhia.
+> > (E) não se aplica à empresa pública, mas se aplica à sociedade de economia mista.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A Lei 11.101 trata da recuperação e da falência do empresário e da sociedade empresária, mas ==exclui expressamente== a <span class="g-comp">empresa pública e a sociedade de economia mista</span> (art. 2º, I). Ser sociedade empresária (forma de S/A) não basta: a exclusão é por ser estatal. A alternativa A usa o art. 1º e ignora o art. 2º.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (17/11). A banca usa a regra geral do art. 1º para esconder a exclusão do art. 2º.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 11.101/2005, art. 2º, I
+> > > Esta Lei não se aplica a: I – empresa pública e sociedade de economia mista;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Âmbito e competência]]
+> > > **Fonte:** MATERIAS/P1 - Direito Empresarial.md:40 e 46 · Lei 11.101/2005, art. 2º, I
+>
+> > [!question]- 11/12 16:07 · DIREITO EMPRESARIAL · Treino de estatais na Lei 11.101, na LRF e na imunidade recíproca pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — SEM fora da Lei 11.101; Petrobras sem imunidade
+> > Sobre as empresas estatais, analise as afirmativas.
+> > I. A sociedade de economia mista em crise pode pedir recuperação judicial com base na Lei 11.101/2005.
+> > II. Para a LRF, é estatal dependente a empresa controlada que recebe do ente controlador recursos para despesas com pessoal, custeio em geral ou capital, excluídos, neste último caso, os provenientes de aumento de participação acionária.
+> > III. A Petrobras, sociedade de economia mista que explora atividade econômica em favor dos acionistas, não goza de imunidade tributária recíproca.
+> > Está correto o que se afirma em:
+> >
+> > (A) I, apenas.
+> > (B) II, apenas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">I e II, apenas.</mark>
+> > (D) <mark style="background:#affad1">II e III, apenas.</mark>
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > I é falsa: a Lei 11.101 ==exclui expressamente== a <span class="g-comp">empresa pública e a sociedade de economia mista</span> (art. 2º, I); estatal em crise não pede recuperação judicial por ela. II é verdadeira (LRF, art. 2º, III). III é verdadeira: a Petrobras explora atividade econômica em favor dos acionistas e ==não tem imunidade recíproca== (RE 285.716-AgR). Origem: I ← Lei 11.101; II ← LRF; III ← Direito Tributário.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no mesmo dia (R3 e R4): a SEM ser sociedade empresária não a põe na Lei 11.101.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 11.101/2005, art. 2º, I
+> > > Esta Lei não se aplica a: I – empresa pública e sociedade de economia mista;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Âmbito e competência]]
+> > > **Fonte:** MATERIAS/P1 - Direito Empresarial.md:40 e 46 · MATERIAS/P1 - Direito Financeiro.md:1280 · MATERIAS/P2 - Direito Tributário.md:1011
+
 ### 22/11
 
 > [!calendar]- 📅 22/11/2026 (2 dúvidas · clique para expandir)

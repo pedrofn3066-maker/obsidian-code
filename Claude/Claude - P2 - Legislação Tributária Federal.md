@@ -8,6 +8,29 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/12
+
+> [!question]- 11/12/2026 · P2 - Legislação Tributária Federal · opção pela equiparação não é irretratável (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Equiparação por opção (comerciante de bens de produção e cooperativa de venda em comum) entra e sai pelo ==CNPJ==: a ==desistência é livre==, formalizada por alteração cadastral. Não importe a regra do Simples (opção irretratável no ano) para o IPI.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] — MATERIAS/P2 - Legislação Tributária Federal.md:784 e 794 · RIPI, art. 12
+
+> [!question]- 11/12/2026 · P2 - Legislação Tributária Federal · equiparação do art. 10 exige vínculo entre as empresas (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Art. 10 do RIPI: atacadista de produto do Anexo III vira equiparado ==só se tiver vínculo== com quem vende (controladora/controlada, coligada, interligada, interdependente). ==15%== é o piso para o decreto incluir produto no rol.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: atacadista de empresa interligada (RIPI, art. 10)]] — MATERIAS/P2 - Legislação Tributária Federal.md:737-739 e 744 · RIPI, art. 10, § 1º
+
+> [!question]- 11/12/2026 · P2 - Legislação Tributária Federal · mesmo estabelecimento pode ser industrial e equiparado (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> § 6º do art. 9º do RIPI: industrial que revende insumo de terceiro é ==equiparado só nessas operações==. A qualificação é ==por operação==, então o mesmo estabelecimento é industrial (no que fabrica) e equiparado (no que revende).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: industrial que revende bens de produção e bebidas frias (RIPI, art. 9º, § 6º e XVI a XVIII)]] — MATERIAS/P2 - Legislação Tributária Federal.md:750-751 · RIPI, art. 9º, § 6º
+
 ### 10/12
 
 > [!question]- 10/12/2026 · P2 - Legislação Tributária Federal · doença grave contraída depois da aposentadoria ou pensão também isenta (análise enxuta do lote R2 da /revisao)

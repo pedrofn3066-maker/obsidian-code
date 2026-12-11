@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/12
+
+> [!question]- 11/12/2026 · P1 - Direito Empresarial · SEM e empresa pública fora da Lei 11.101 (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Lei 11.101: vale para empresário e sociedade empresária, ==menos estatais== (empresa pública e SEM) e o rol financeiro do art. 2º, II (bancos, seguradoras, planos de saúde, previdência complementar). Estatal em crise não vai à falência pela 11.101.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Âmbito e competência]] — MATERIAS/P1 - Direito Empresarial.md:40 e 46 · Lei 11.101/2005, art. 2º, I
+
+> [!question]- 11/12/2026 · P1 - Direito Empresarial · SEM fora da Lei 11.101; Petrobras sem imunidade (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Estatal e falência: ==Lei 11.101 não se aplica== a empresa pública nem a SEM. Estatal e imunidade: só a prestadora de serviço público sem concorrência; ==Petrobras não é imune==. Estatal dependente (LRF) é a que recebe do controlador dinheiro para pessoal, custeio ou capital (fora aumento de participação).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Âmbito e competência]] — MATERIAS/P1 - Direito Empresarial.md:40 e 46 · MATERIAS/P1 - Direito Financeiro.md:1280 · MATERIAS/P2 - Direito Tributário.md:1011
+
 ### 22/11
 
 > [!question]- 22/11/2026 · P1 - Direito Empresarial · inabilitação vai da decretação até a sentença de extinção das obrigações, sem prazo fixo (reincidente) (análise enxuta do lote P5 da /slot S4)

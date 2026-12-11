@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "G7"
-situacao: acertou depois
-volta_em: 2026-11-19
+situacao: ainda errando
+volta_em: 2026-12-12
 erros_heading: 18
 ---
 # terceirização que substitui servidor continua sendo despesa de pessoal

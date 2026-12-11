@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/12
+
+> [!question]- 11/12/2026 · P2 - Legislação Aduaneira · termo inicial do prazo do REPEX (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> REPEX: ==90 dias + 1 prorrogação igual==, contados do ==desembaraço de admissão==. Descumpriu: tributos com acréscimos contados do registro da admissão. Abastecer navio ou avião estrangeiro não extingue o regime.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] — MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466
+
 ### 10/12
 
 > [!question]- 10/12/2026 · P2 - Legislação Aduaneira · sinistro com documentos: unidade do domicílio da matriz (análise enxuta do lote R4 da /revisao)

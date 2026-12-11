@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P5"
-situacao: ainda errando
-volta_em: 2026-11-30
+situacao: acertou depois
+volta_em: 2026-12-13
 erros_heading: 7
 ---
 # global = contratual e parcelada (2º erro no dia)

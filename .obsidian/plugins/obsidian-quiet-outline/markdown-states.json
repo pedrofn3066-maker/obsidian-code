@@ -3,14 +3,14 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 3.698447911302376
+    "scroll": 0
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
       "item-1-0",
       "item-2-5"
     ],
-    "scroll": 2.527075812274368
+    "scroll": 0
   },
   "MATERIAS/P1 - Direito Administrativo.md": {
     "expandedKeys": [
@@ -625,7 +625,7 @@
   },
   "Painel/Slots (Grade Semanal).md": {
     "expandedKeys": [],
-    "scroll": 20.03255500367574
+    "scroll": 0
   },
   "Detalhes/Anki/LEIA-ME.md": {
     "expandedKeys": []
@@ -692,7 +692,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 1.332086260226663
   },
   "Detalhes/Questoes/Paineis/Mes por bloco.md": {
     "expandedKeys": []
@@ -740,7 +740,7 @@
     "scroll": 0.1721311475409836
   },
   "Detalhes/Painel/Hoje.md": {
-    "scroll": 0,
+    "scroll": 6.121655915912829,
     "expandedKeys": []
   },
   "MATERIAS/P1 - Direito Constitucional.md": {
@@ -787,7 +787,7 @@
   },
   "Detalhes/Painel/Fila de revisão.md": {
     "expandedKeys": [],
-    "scroll": 67.68879447689856
+    "scroll": 0
   },
   "Detalhes/Painel/Ganho potencial.md": {
     "expandedKeys": [],
@@ -848,7 +848,7 @@
       "item-1-0",
       "item-2-10"
     ],
-    "scroll": 793.2024291497976,
+    "scroll": 725.8366739241803,
     "cursor": {
       "from": {
         "line": 435,
@@ -1290,7 +1290,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 34.577777777777776
+    "scroll": 38.345238095238095
   },
   "RFB/Registro de Decisões.md": {
     "expandedKeys": [
@@ -1386,6 +1386,16 @@
   },
   "LearnKit/Erros/Direito Empresarial.md": {
     "expandedKeys": [],
+    "scroll": 8.770262169471154
+  },
+  "LearnKit/Erros/Direito Previdenciário.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "LearnKit/Erros/Legislação Tributária Federal.md": {
+    "scroll": 2.870701840049342
+  },
+  "Painel/Dia/Leitura 2026-12-11.md": {
     "scroll": 0
   }
 }

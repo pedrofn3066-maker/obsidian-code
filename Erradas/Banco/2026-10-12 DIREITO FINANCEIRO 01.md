@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "G1"
-situacao: acertou depois
-volta_em: 2026-11-14
+situacao: dominado
+volta_em: 2026-12-18
 erros_heading: 18
 ---
 # empresa estatal dependente: aumento de participação acionária fica de fora

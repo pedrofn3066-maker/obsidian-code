@@ -136,6 +136,7 @@ O | (D) só é equiparada a estabelecimento industrial se as vendas por atacado 
 O | (E) só é equiparada a estabelecimento industrial se adquirir os produtos de estabelecimento importador. |
 I | Você marcou A; gabarito C. Causa: chute. Em alguns produtos a lei leva o IPI até o atacado, mesmo sem industrialização: é a equiparação por produto. Joias, pérolas, pedras e metais preciosos (posições 71.01 a 71.16) entram para qualquer atacadista, sem exigir que compre de industrial da mesma firma. A A aplica a regra geral (comerciante não é contribuinte) e ignora a exceção do inciso VI. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:687 · RIPI, art. 9º, VI. [[P2 - Legislação Tributária Federal#IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)]] |
 
+^learnkit-593841751
 T | 11/12 15:05 · opção pela equiparação não é irretratável |
 MCQ | Considere as afirmativas sobre a equiparação a estabelecimento industrial no IPI.
 I. A cooperativa que se dedica à venda em comum de bens de produção recebidos dos associados pode optar pela equiparação.
@@ -149,6 +150,7 @@ O | (D) I e III, apenas. |
 O | (E) II e III, apenas. |
 I | Você marcou D; gabarito B. Causa: exceção. A equiparação **por opção** é uma escolha que o estabelecimento pode desfazer: a desistência se formaliza do mesmo jeito que a opção, por alteração cadastral no CNPJ (RIPI, art. 12, parágrafo único). Não há regra de irretratabilidade nem de permanência pelo ano-calendário. A afirmativa III é falsa; a I é verdadeira (art. 11, II) e a II é falsa (o atacadista de pérolas é equiparado sem a exigência da mesma firma). Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:784 e 794 · RIPI, art. 12. [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] |
 
+^learnkit-982866124
 T | 11/12 15:18 · equiparação do art. 10 exige vínculo entre as empresas |
 MCQ | A Distribuidora Alfa, estabelecimento atacadista, compra da Beta Indústria produtos relacionados no Anexo III da Lei 7.798/1989. Para que Alfa seja equiparada a estabelecimento industrial com base nessa aquisição, é necessário que: |
 A | (D) Alfa e Beta sejam controladora e controlada, coligadas, interligadas ou interdependentes. |
@@ -157,3 +159,16 @@ O | (B) os produtos tenham alíquota igual ou superior a 15%, independentemente 
 O | (C) Alfa e Beta sejam estabelecimentos da mesma firma. |
 O | (E) Alfa faça a opção pela equiparação mediante alteração cadastral no CNPJ. |
 I | Você marcou A; gabarito D. Causa: chute. O atacadista que compra produtos do Anexo III da Lei 7.798/1989 de industrial (ou de equiparado dos incisos I a V do art. 9º) só é equiparado quando adquirente e remetente têm vínculo: controladoras ou controladas, coligadas, interligadas ou interdependentes. A razão é evitar que empresas ligadas joguem o valor para a etapa do atacado e reduzam o IPI. O destino da revenda (consumidor final) não é requisito. Os 15% são a condição para o decreto incluir produto no rol, não para a equiparação. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:737-739 e 744 · RIPI, art. 10, § 1º. [[P2 - Legislação Tributária Federal#IPI: atacadista de empresa interligada (RIPI, art. 10)]] |
+
+T | 11/12 15:40 · mesmo estabelecimento pode ser industrial e equiparado |
+MCQ | Sobre a equiparação a estabelecimento industrial no IPI, analise as afirmativas.
+I. O estabelecimento industrial que dá saída a matéria-prima adquirida de terceiros, para outro estabelecimento industrializar, é obrigatoriamente equiparado a industrial, só em relação a essas operações.
+II. O atacadista que compra de estabelecimento industrial produtos do Anexo III da Lei 7.798/1989 é equiparado, independentemente de vínculo com o remetente.
+III. Um mesmo estabelecimento pode ser, ao mesmo tempo, industrial e equiparado a industrial.
+Está correto o que se afirma em: |
+A | (C) I e III, apenas. |
+O | (A) I, apenas. |
+O | (B) II, apenas. |
+O | (D) II e III, apenas. |
+O | (E) I, II e III. |
+I | Você marcou A; gabarito C. Causa: chute. A equiparação do § 6º é por operação, não por estabelecimento: o industrial é industrial no que fabrica e equiparado no que revende de insumos comprados de terceiros. Por isso um mesmo estabelecimento pode ser industrial e equiparado ao mesmo tempo (III verdadeira), e a I diz justamente que a equiparação vale só em relação a essas operações. A II é falsa: o art. 10 exige vínculo (controladora, controlada, coligada, interligada, interdependente). Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:750-751 · RIPI, art. 9º, § 6º. [[P2 - Legislação Tributária Federal#IPI: industrial que revende bens de produção e bebidas frias (RIPI, art. 9º, § 6º e XVI a XVIII)]] |

@@ -17,6 +17,26 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 11/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** opção pela equiparação não é irretratável (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** equiparação do art. 10 exige vínculo entre as empresas (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** mesmo estabelecimento pode ser industrial e equiparado (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** termo inicial do prazo do REPEX (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Empresarial|P1 - Direito Empresarial]]
+>   * **Assunto:** SEM e empresa pública fora da Lei 11.101 (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+>   * **Assunto:** SEM fora da Lei 11.101; Petrobras sem imunidade (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** potência 1-β × confiança 1-α (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+
 > [!calendar]- 📅 10/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** usuários primários dos RCPG incluem o Legislativo; agência de risco não (lote R1 da /revisao S1).

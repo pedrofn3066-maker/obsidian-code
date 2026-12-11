@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "R2"
-situacao: acertou depois
-volta_em: 2026-11-15
+situacao: dominado
+volta_em: 2026-12-18
 erros_heading: 18
 ---
 # despesa total com pessoal: apurada pelo regime de competência, não de caixa

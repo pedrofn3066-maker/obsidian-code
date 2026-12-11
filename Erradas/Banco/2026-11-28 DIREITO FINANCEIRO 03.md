@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P5"
-situacao: acertou depois
-volta_em: 2026-12-03
+situacao: ainda errando
+volta_em: 2026-12-12
 erros_heading: 7
 ---
 # vedado; admite-se parcela contratual na vigência, com cautelas ou garantias

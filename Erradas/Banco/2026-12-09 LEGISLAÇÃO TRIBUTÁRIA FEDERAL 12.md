@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-11
+volta_em: 2026-12-12
 erros_heading: 2
 ---
 # qualquer atacadista de pérolas, pedras e metais preciosos é equiparado, sem exigir vínculo com o remetente

@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-11
-erros_heading: 2
+volta_em: 2026-12-12
+erros_heading: 3
 ---
 # só optam o comerciante que vende bens de produção a industriais ou revendedores e a cooperativa de venda em comum de bens de produção
 

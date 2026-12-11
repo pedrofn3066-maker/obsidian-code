@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "R1"
-situacao: ainda errando
-volta_em: 2026-11-30
+situacao: acertou depois
+volta_em: 2026-12-13
 erros_heading: 7
 ---
 # valor conhecido e pago em parcelas = empenho global

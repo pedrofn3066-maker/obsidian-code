@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-11-18
-erros_heading: 2
+volta_em: 2026-12-12
+erros_heading: 4
 ---
 # empresa pública e SEM ficam fora
 
