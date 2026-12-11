@@ -5670,6 +5670,302 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - [[P1 - Direito Constitucional#Fundamentos e princípios da ordem econômica (art. 170)]]: o trabalho é fundamento da ordem econômica (art. 170) e base da ordem social (art. 193).
 > - [[P2 - Direito Previdenciário#Seguridade Social: conceito constitucional, tripé e organização (CF, arts. 194 e 195)]], [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]], [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] e [[P2 - Direito Previdenciário#Jurisprudência do STF na seguridade: saúde, previdência e assistência]]: a Seguridade inteira (arts. 194 a 204), com texto literal, jurisprudência e as questões FGV do PDF 21.
 
+### Educação: direito, princípios do ensino e autonomia universitária (arts. 205 a 207)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 205:** a educação é <mark>direito de todos e dever do Estado e da família</mark>, promovida com a **colaboração da sociedade**; visa ao pleno desenvolvimento da pessoa, ao preparo para a cidadania e à qualificação para o trabalho (PDF 21, p. 44).
+- ⚠️ **Ensino domiciliar (STF):** não há direito público subjetivo do aluno ou da família ao *homeschooling*; o *unschooling* (radical ou moderado) e o *homeschooling* puro são inconstitucionais. Uma **lei federal** pode criar o ensino domiciliar, respeitando a obrigatoriedade dos 4 aos 17 anos, a solidariedade família–Estado e a supervisão do Poder Público (PDF 21, p. 44).
+- **Princípios do ensino (art. 206):** igualdade de acesso e permanência; liberdade de aprender e ensinar; pluralismo de ideias e coexistência de instituições públicas e privadas; **gratuidade do ensino público em estabelecimentos oficiais**; valorização dos profissionais (ingresso **só por concurso de provas e títulos** nas redes públicas); gestão democrática do ensino **público**; padrão de qualidade; piso nacional do magistério público; aprendizagem ao longo da vida (PDF 21, p. 44–45).
+- **Gratuidade × cobrança:**
+  - **SV 12:** taxa de matrícula em universidade pública viola o art. 206, IV; vale só para o **ensino**, não para pesquisa e extensão (PDF 21, p. 45);
+  - universidade pública **pode cobrar mensalidade em curso de especialização** (pesquisa e extensão); a mensalidade **não é tributo**, então não precisa de lei e é regulada pela própria universidade (PDF 21, p. 45–46).
+- **Ensino privado (art. 209):** livre, atendidas as normas gerais da educação nacional e com **autorização e avaliação de qualidade** pelo Poder Público (PDF 21, p. 45).
+- **Universidades (art. 207):** autonomia **didático-científica** (atividade-fim), **administrativa** (atividade-meio) e de **gestão financeira e patrimonial**; indissociabilidade entre **ensino, pesquisa e extensão**; podem admitir professores, técnicos e cientistas **estrangeiros**, na forma da lei; o artigo vale também para as instituições de pesquisa científica e tecnológica (PDF 21, p. 46).
+  - ⚠️ O resumo do PDF (p. 56) escreve "ensino, pesquisa e **inovação**"; o art. 207 diz **extensão**.
+- **ADI 3.792 (autonomia universitária):** é inconstitucional a lei estadual que **obriga** a universidade a manter plantão de assistência jurídica a presos em flagrante nos fins de semana; o serviço só pode vir de **convênio** firmado livremente com o Estado (PDF 21, p. 46).
+
+> [!quote]- Texto literal: CF/88, arts. 205, 206, 207 e 209 (Planalto, baixado em 05/12/2026)
+> Art. 205. A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.
+>
+> Art. 206. O ensino será ministrado com base nos seguintes princípios:
+> I - igualdade de condições para o acesso e permanência na escola;
+> II - liberdade de aprender, ensinar, pesquisar e divulgar o pensamento, a arte e o saber;
+> III - pluralismo de idéias e de concepções pedagógicas, e coexistência de instituições públicas e privadas de ensino;
+> IV - gratuidade do ensino público em estabelecimentos oficiais;
+> V - valorização dos profissionais da educação escolar, garantidos, na forma da lei, planos de carreira, com ingresso exclusivamente por concurso público de provas e títulos, aos das redes públicas;
+> VI - gestão democrática do ensino público, na forma da lei;
+> VII - garantia de padrão de qualidade.
+> VIII - piso salarial profissional nacional para os profissionais da educação escolar pública, nos termos de lei federal.
+> IX - garantia do direito à educação e à aprendizagem ao longo da vida.
+> Parágrafo único. A lei disporá sobre as categorias de trabalhadores considerados profissionais da educação básica e sobre a fixação de prazo para a elaboração ou adequação de seus planos de carreira, no âmbito da União, dos Estados, do Distrito Federal e dos Municípios.
+>
+> Art. 207. As universidades gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial, e obedecerão ao princípio de indissociabilidade entre ensino, pesquisa e extensão.
+> § 1º É facultado às universidades admitir professores, técnicos e cientistas estrangeiros, na forma da lei.
+> § 2º O disposto neste artigo aplica-se às instituições de pesquisa científica e tecnológica.
+>
+> Art. 209. O ensino é livre à iniciativa privada, atendidas as seguintes condições:
+> I - cumprimento das normas gerais da educação nacional;
+> II - autorização e avaliação de qualidade pelo Poder Público.
+
+> [!tip]- Lupa: quando a universidade pública pode cobrar
+> **A ideia:** a gratuidade do art. 206, IV, protege o **ensino**; a pesquisa e a extensão podem ter outras fontes (art. 213, § 2º).
+> **Passo a passo:** (1) a cobrança é **taxa de matrícula** da graduação? → proibida (SV 12); (2) o curso é predominantemente **manutenção e desenvolvimento do ensino**? → gratuito; (3) é **pesquisa e extensão**, como a especialização? → pode cobrar mensalidade, sem lei, por regulamento da universidade.
+> **Erro clássico:** "a mensalidade da especialização é taxa e exige lei" (não é tributo) ou "a SV 12 proíbe qualquer cobrança da universidade pública" (só a do ensino) (PDF 21, p. 45–46).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]]: o texto da SV 12.
+> - [[P1 - Direito Constitucional#Financiamento da educação: art. 212, Fundeb, escolas não públicas e PNE (arts. 212 a 214)]]: o art. 213, § 2º (apoio à pesquisa e à extensão), base da cobrança na especialização.
+
+### Dever do Estado com a educação e sistemas de ensino (arts. 208 a 211)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dever do Estado (art. 208):**
+  - <mark>educação básica obrigatória e gratuita dos 4 aos 17 anos</mark>, também para quem não teve acesso na idade própria;
+  - **progressiva universalização** do ensino médio gratuito;
+  - atendimento especializado à pessoa com deficiência, **preferencialmente na rede regular**;
+  - <mark>educação infantil (creche e pré-escola) até 5 anos</mark>;
+  - acesso aos níveis mais elevados **segundo a capacidade de cada um**; ensino noturno regular;
+  - **programas suplementares** (material, transporte, alimentação, saúde) em **todas as etapas** da educação básica (PDF 21, p. 46–47).
+- **Direito público subjetivo (§§ 1º e 2º):** o ensino obrigatório e gratuito é exigível; não oferecê-lo, ou oferecê-lo irregularmente, gera **responsabilidade da autoridade competente** (PDF 21, p. 47).
+- **STF:** a educação básica em todas as fases é direito fundamental de eficácia **plena** e aplicabilidade **imediata**; a vaga em creche (0 a 3 anos) e pré-escola (4 e 5 anos) pode ser exigida **individualmente**. É constitucional lei estadual, de **iniciativa parlamentar**, que reserva vaga na mesma escola para **irmãos** na mesma etapa (PDF 21, p. 47).
+- **Conteúdo (art. 210):** conteúdos mínimos no ensino fundamental; **ensino religioso de matrícula facultativa** nos horários normais das escolas públicas de ensino fundamental, podendo ser **confessional** (STF); ensino fundamental em português, com as línguas maternas asseguradas às comunidades indígenas (PDF 21, p. 47).
+- **Sistemas de ensino (art. 211):** regime de colaboração. A **União** organiza o sistema federal e dos Territórios, financia as instituições federais e exerce função **redistributiva e supletiva**; o padrão mínimo de qualidade tem como referência o **Custo Aluno Qualidade (CAQ)** (EC 108/2020). **Municípios:** prioritariamente ensino **fundamental e infantil**. **Estados e DF:** prioritariamente ensino **fundamental e médio** (PDF 21, p. 47–48).
+
+> [!quote]- Texto literal: CF/88, arts. 208, 210 e 211 (Planalto, baixado em 05/12/2026)
+> Art. 208. O dever do Estado com a educação será efetivado mediante a garantia de:
+> I - educação básica obrigatória e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade, assegurada inclusive sua oferta gratuita para todos os que a ela não tiveram acesso na idade própria;
+> II - progressiva universalização do ensino médio gratuito;
+> III - atendimento educacional especializado aos portadores de deficiência, preferencialmente na rede regular de ensino;
+> IV - educação infantil, em creche e pré-escola, às crianças até 5 (cinco) anos de idade;
+> V - acesso aos níveis mais elevados do ensino, da pesquisa e da criação artística, segundo a capacidade de cada um;
+> VI - oferta de ensino noturno regular, adequado às condições do educando;
+> VII - atendimento ao educando, em todas as etapas da educação básica, por meio de programas suplementares de material didático-escolar, transporte, alimentação e assistência à saúde.
+> § 1º O acesso ao ensino obrigatório e gratuito é direito público subjetivo.
+> § 2º O não-oferecimento do ensino obrigatório pelo Poder Público, ou sua oferta irregular, importa responsabilidade da autoridade competente.
+> § 3º Compete ao Poder Público recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela freqüência à escola.
+>
+> Art. 210. Serão fixados conteúdos mínimos para o ensino fundamental, de maneira a assegurar formação básica comum e respeito aos valores culturais e artísticos, nacionais e regionais.
+> § 1º O ensino religioso, de matrícula facultativa, constituirá disciplina dos horários normais das escolas públicas de ensino fundamental.
+> § 2º O ensino fundamental regular será ministrado em língua portuguesa, assegurada às comunidades indígenas também a utilização de suas línguas maternas e processos próprios de aprendizagem.
+>
+> Art. 211. A União, os Estados, o Distrito Federal e os Municípios organizarão em regime de colaboração seus sistemas de ensino.
+> § 1º A União organizará o sistema federal de ensino e o dos Territórios, financiará as instituições de ensino públicas federais e exercerá, em matéria educacional, função redistributiva e supletiva, de forma a garantir equalização de oportunidades educacionais e padrão mínimo de qualidade do ensino mediante assistência técnica e financeira aos Estados, ao Distrito Federal e aos Municípios;
+> § 2º Os Municípios atuarão prioritariamente no ensino fundamental e na educação infantil.
+> § 3º Os Estados e o Distrito Federal atuarão prioritariamente no ensino fundamental e médio.
+> § 4º Na organização de seus sistemas de ensino, a União, os Estados, o Distrito Federal e os Municípios definirão formas de colaboração, de forma a assegurar a universalização, a qualidade e a equidade do ensino obrigatório.
+> § 5º A educação básica pública atenderá prioritariamente ao ensino regular.
+> § 6º A União, os Estados, o Distrito Federal e os Municípios exercerão ação redistributiva em relação a suas escolas.
+> § 7º O padrão mínimo de qualidade de que trata o § 1º deste artigo considerará as condições adequadas de oferta e terá como referência o Custo Aluno Qualidade (CAQ), pactuados em regime de colaboração na forma disposta em lei complementar, conforme o parágrafo único do art. 23 desta Constituição.
+
+> [!tip]- Lupa: quadro de idades e de quem atua em cada nível
+> **A ideia:** a FGV monta um caso com idade e nível e pergunta se é obrigatório e quem oferece.
+> **Passo a passo:**
+>
+> | Nível | Idade na CF | Obrigatório e gratuito? | Atuação prioritária |
+> | --- | --- | --- | --- |
+> | Creche | até 3 anos | gratuito, exigível (não obrigatório para a família) | Municípios |
+> | Pré-escola | 4 e 5 anos | sim (básica começa aos 4) | Municípios |
+> | Fundamental | — | sim | Municípios **e** Estados/DF |
+> | Médio | até 17 anos | sim até os 17; "progressiva universalização" do médio gratuito | Estados e DF |
+>
+> **Erro clássico:** "obrigatória até os 16 anos", "creche até 6 anos" (era antes da EC 53/2006), "Município atua prioritariamente no médio" ou "programas suplementares são facultativos" (PDF 21, p. 46–48 e 95–97).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF 21)
+> - FGV, PC-RJ 2021 (Oficial) → das 3 informações aos pais, só está certa a da **progressiva universalização do ensino médio gratuito**; erradas: "só infantil e fundamental são obrigatórios" e "programas suplementares são facultativos" (gab. E) (p. 95–96).
+> - FGV, PM-AM 2021 → adolescente de 16 anos no ensino médio: frequência <mark>obrigatória até os 17 anos</mark>, gratuita, com **Estado e DF** atuando prioritariamente (gab. C) (p. 96–97).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)]]: a ADI 4.439 (ensino religioso confessional), pelo lado da liberdade religiosa.
+> - O aprofundamento dos arts. 6º e 7º da mesma nota (`### - Direitos Sociais e dos Trabalhadores`) já trata da creche até 5 anos (art. 7º, XXV).
+
+### Financiamento da educação: art. 212, Fundeb, escolas não públicas e PNE (arts. 212 a 214)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Aplicação mínima (art. 212):** a União, <mark>no mínimo 18%</mark>; Estados, DF e Municípios, <mark>no mínimo 25%</mark> da **receita de impostos, inclusive transferências**, em manutenção e desenvolvimento do ensino (PDF 21, p. 48).
+  - o imposto **transferido** conta para quem **recebe**, não para quem transfere (§ 1º);
+  - prioridade ao ensino obrigatório, nos termos do PNE (§ 3º);
+  - programas de alimentação e saúde do art. 208, VII, pagos com **contribuições sociais** e outros recursos (§ 4º);
+  - extinto ou substituído um imposto, os percentuais são redefinidos para manter aplicações equivalentes (§ 8º) (PDF 21, p. 48–49).
+- **Salário-educação (§§ 5º a 7º):** contribuição social recolhida pelas **empresas**, fonte adicional da educação **básica pública**; as cotas estaduais e municipais são repartidas pelo **número de alunos** matriculados. ⚠️ Nem esse dinheiro nem o mínimo do art. 212 podem pagar **aposentadorias e pensões** (§ 7º) (PDF 21, p. 48).
+- **Fundeb (art. 212-A, EC 108/2020):** tornou-se **permanente** (seria extinto em 2020); um fundo **contábil** por Estado e DF, formado por **20%** de impostos e transferências estaduais e municipais (inclusive a parcela do IBS); repartido pelo **número de matrículas**; a União complementa com **no mínimo 23%**; ao menos **70%** de cada fundo paga os profissionais da educação básica em efetivo exercício (PDF 21, p. 49; percentuais de complementação e de 70% conferidos no art. 212-A, V e XI).
+- **Escolas não públicas (art. 213):** a verba pública vai às escolas públicas, mas pode ir a **comunitárias, confessionais ou filantrópicas** que (I) comprovem **finalidade não lucrativa** e apliquem os excedentes em educação e (II) destinem o patrimônio a outra escola do mesmo tipo ou ao Poder Público se encerrarem as atividades. Bolsas no fundamental e no médio só para quem não tem recursos, **na falta de vaga** na rede pública local (§ 1º); pesquisa, extensão e inovação podem receber apoio público (§ 2º) (PDF 21, p. 49–50).
+- **PNE (art. 214):** lei, **duração decenal**; metas: erradicar o analfabetismo, universalizar o atendimento, melhorar a qualidade, formar para o trabalho, promoção humanística, científica e tecnológica e **meta de gasto público em educação como proporção do PIB** (PDF 21, p. 50).
+
+> [!quote]- Texto literal: CF/88, arts. 212, 212-A (trechos), 213 e 214 (Planalto, baixado em 05/12/2026)
+> Art. 212. A União aplicará, anualmente, nunca menos de dezoito, e os Estados, o Distrito Federal e os Municípios vinte e cinco por cento, no mínimo, da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino.
+> § 1º A parcela da arrecadação de impostos transferida pela União aos Estados, ao Distrito Federal e aos Municípios, ou pelos Estados aos respectivos Municípios, não é considerada, para efeito do cálculo previsto neste artigo, receita do governo que a transferir.
+> § 2º Para efeito do cumprimento do disposto no "caput" deste artigo, serão considerados os sistemas de ensino federal, estadual e municipal e os recursos aplicados na forma do art. 213.
+> § 3º A distribuição dos recursos públicos assegurará prioridade ao atendimento das necessidades do ensino obrigatório, no que se refere a universalização, garantia de padrão de qualidade e equidade, nos termos do plano nacional de educação.
+> § 4º Os programas suplementares de alimentação e assistência à saúde previstos no art. 208, VII, serão financiados com recursos provenientes de contribuições sociais e outros recursos orçamentários.
+> § 5º A educação básica pública terá como fonte adicional de financiamento a contribuição social do salário-educação, recolhida pelas empresas na forma da lei.
+> § 6º As cotas estaduais e municipais da arrecadação da contribuição social do salário-educação serão distribuídas proporcionalmente ao número de alunos matriculados na educação básica nas respectivas redes públicas de ensino.
+> § 7º É vedado o uso dos recursos referidos no caput e nos §§ 5º e 6º deste artigo para pagamento de aposentadorias e de pensões.
+> § 8º Na hipótese de extinção ou de substituição de impostos, serão redefinidos os percentuais referidos no caput deste artigo e no inciso II do caput do art. 212-A, de modo que resultem recursos vinculados à manutenção e ao desenvolvimento do ensino, bem como os recursos subvinculados aos fundos de que trata o art. 212-A desta Constituição, em aplicações equivalentes às anteriormente praticadas.
+> § 9º A lei disporá sobre normas de fiscalização, de avaliação e de controle das despesas com educação nas esferas estadual, distrital e municipal.
+>
+> Art. 212-A. Os Estados, o Distrito Federal e os Municípios destinarão parte dos recursos a que se refere o caput do art. 212 desta Constituição à manutenção e ao desenvolvimento do ensino na educação básica e à remuneração condigna de seus profissionais, respeitadas as seguintes disposições:
+> I - a distribuição dos recursos e de responsabilidades entre o Distrito Federal, os Estados e seus Municípios é assegurada mediante a instituição, no âmbito de cada Estado e do Distrito Federal, de um Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), de natureza contábil;
+> II - os fundos referidos no inciso I do caput deste artigo serão constituídos por 20% (vinte por cento):
+> a) das parcelas dos Estados no imposto de que trata o art. 156-A;
+> b) da parcela do Distrito Federal no imposto de que trata o art. 156-A, relativa ao exercício de sua competência estadual, nos termos do art. 156-A, § 2º; e pela
+> c) dos recursos a que se referem os incisos I, II e III do caput do art. 155, o inciso II do caput do art. 157, os incisos II, III e IV do caput do art. 158 e as alíneas "a" e "b" do inciso I e o inciso II do caput do art. 159 desta Constituição;
+> (...)
+> V - a complementação da União será equivalente a, no mínimo, 23% (vinte e três por cento) do total de recursos a que se refere o inciso II do caput deste artigo, distribuída da seguinte forma:
+> (...)
+> XI - proporção não inferior a 70% (setenta por cento) de cada fundo referido no inciso I do caput deste artigo, excluídos os recursos de que trata a alínea "c" do inciso V do caput deste artigo, será destinada ao pagamento dos profissionais da educação básica em efetivo exercício, observado, em relação aos recursos previstos na alínea "b" do inciso V do caput deste artigo, o percentual mínimo de 15% (quinze por cento) para despesas de capital;
+> (...)
+>
+> Art. 213. Os recursos públicos serão destinados às escolas públicas, podendo ser dirigidos a escolas comunitárias, confessionais ou filantrópicas, definidas em lei, que:
+> I - comprovem finalidade não-lucrativa e apliquem seus excedentes financeiros em educação;
+> II - assegurem a destinação de seu patrimônio a outra escola comunitária, filantrópica ou confessional, ou ao Poder Público, no caso de encerramento de suas atividades.
+> § 1º Os recursos de que trata este artigo poderão ser destinados a bolsas de estudo para o ensino fundamental e médio, na forma da lei, para os que demonstrarem insuficiência de recursos, quando houver falta de vagas e cursos regulares da rede pública na localidade da residência do educando, ficando o Poder Público obrigado a investir prioritariamente na expansão de sua rede na localidade.
+> § 2º As atividades de pesquisa, de extensão e de estímulo e fomento à inovação realizadas por universidades e/ou por instituições de educação profissional e tecnológica poderão receber apoio financeiro do Poder Público.
+>
+> Art. 214. A lei estabelecerá o plano nacional de educação, de duração decenal, com o objetivo de articular o sistema nacional de educação em regime de colaboração e definir diretrizes, objetivos, metas e estratégias de implementação para assegurar a manutenção e desenvolvimento do ensino em seus diversos níveis, etapas e modalidades por meio de ações integradas dos poderes públicos das diferentes esferas federativas que conduzam a:
+> I - erradicação do analfabetismo;
+> II - universalização do atendimento escolar;
+> III - melhoria da qualidade do ensino;
+> IV - formação para o trabalho;
+> V - promoção humanística, científica e tecnológica do País.
+> VI - estabelecimento de meta de aplicação de recursos públicos em educação como proporção do produto interno bruto.
+
+> [!tip]- Lupa: as três vinculações da educação
+> **A ideia:** a educação tem três fontes amarradas pela Constituição: o mínimo de impostos (art. 212), a contribuição do salário-educação (§ 5º) e o Fundeb, que redistribui parte do mínimo dentro de cada Estado (art. 212-A).
+> **Passo a passo:** (1) **mínimo**: 18% (União) / 25% (demais), sobre impostos + transferências recebidas, sem contar o que o ente repassou; (2) **salário-educação**: pago pelas empresas, só para a educação básica pública, repartido por aluno; (3) **Fundeb**: 20% de impostos e transferências de Estados e Municípios num fundo por Estado, mais a complementação da União (≥ 23%). Nenhum desses recursos paga aposentadoria ou pensão.
+> **Erro clássico:** "30% da receita de impostos" (DPE-PI 2022), "o ente que transfere conta o repasse no seu mínimo", "escola confessional nunca recebe verba pública" (recebe, se cumprir os 2 requisitos) (PDF 21, p. 48–52 e 94–95).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF 21)
+> - FGV, MP-GO 2022 → Município repassa recursos a escolas **confessionais**: <mark>permitido, se comprovarem finalidade não lucrativa, aplicarem o excedente em educação e destinarem o patrimônio como a CF manda</mark> (art. 213); os distratores inventam paridade entre religiões, projeto aprovado pelo MEC e cotas (gab. D) (p. 94–95).
+
+> [!info]- Ponte
+> - [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]]: a educação (art. 212) e a saúde (art. 198, § 2º) são exceções à proibição de vincular imposto (art. 167, IV).
+> - [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]]: o piso da saúde (15% da receita corrente líquida da União), para comparar com o da educação.
+> - [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]]: o salário-educação como contribuição social **geral**.
+
+### Cultura e patrimônio cultural (arts. 215 a 216-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Direitos culturais (art. 215):** o Estado garante o pleno exercício dos direitos culturais e protege as culturas **populares, indígenas e afro-brasileiras** (concepção **multiculturalista**); a lei fixa datas comemorativas dos segmentos étnicos e o **Plano Nacional de Cultura, plurianual** (PDF 21, p. 57).
+- **Patrimônio cultural (art. 216):** bens **materiais e imateriais**, isolados ou em conjunto, ligados à identidade, à ação e à memória dos grupos formadores: formas de expressão; modos de criar, fazer e viver; criações científicas, artísticas e tecnológicas; obras e edificações; conjuntos urbanos e sítios de valor histórico, paisagístico, arqueológico, ecológico e científico (PDF 21, p. 57–58).
+- **Proteção (§§ 1º e 4º):** o Poder Público, **com a colaboração da comunidade**, usa inventários, registros, vigilância, **tombamento**, **desapropriação** e outras formas de acautelamento; danos e ameaças são punidos na forma da lei (PDF 21, p. 58).
+- ⚠️ **Quilombos (§ 5º):** <mark>ficam tombados pela própria Constituição</mark> todos os documentos e sítios com reminiscências históricas dos antigos quilombos, sem depender de lei ou ato administrativo (PDF 21, p. 58–59).
+- **Fundo estadual de cultura (§ 6º):** Estados e DF **podem** vincular até **0,5% da receita tributária líquida**; é **vedado** usar o dinheiro em pessoal e encargos, serviço da dívida ou despesa corrente não ligada diretamente aos projetos apoiados (PDF 21, p. 58).
+- **Sistema Nacional de Cultura (art. 216-A, EC 71/2012):** colaboração, descentralizado e participativo, pactuado entre entes e sociedade; regulado por **lei federal**; Estados, DF e Municípios organizam seus sistemas em **leis próprias** (PDF 21, p. 58–59).
+
+> [!quote]- Texto literal: CF/88, arts. 215, 216 e 216-A (caput, § 1º e § 4º) (Planalto, baixado em 05/12/2026)
+> Art. 215. O Estado garantirá a todos o pleno exercício dos direitos culturais e acesso às fontes da cultura nacional, e apoiará e incentivará a valorização e a difusão das manifestações culturais.
+> § 1º O Estado protegerá as manifestações das culturas populares, indígenas e afro-brasileiras, e das de outros grupos participantes do processo civilizatório nacional.
+> § 2º A lei disporá sobre a fixação de datas comemorativas de alta significação para os diferentes segmentos étnicos nacionais.
+> § 3º A lei estabelecerá o Plano Nacional de Cultura, de duração plurianual, visando ao desenvolvimento cultural do País e à integração das ações do poder público que conduzem à:
+> I defesa e valorização do patrimônio cultural brasileiro;
+> II produção, promoção e difusão de bens culturais;
+> III formação de pessoal qualificado para a gestão da cultura em suas múltiplas dimensões;
+> IV democratização do acesso aos bens de cultura;
+> V valorização da diversidade étnica e regional.
+>
+> Art. 216. Constituem patrimônio cultural brasileiro os bens de natureza material e imaterial, tomados individualmente ou em conjunto, portadores de referência à identidade, à ação, à memória dos diferentes grupos formadores da sociedade brasileira, nos quais se incluem:
+> I - as formas de expressão;
+> II - os modos de criar, fazer e viver;
+> III - as criações científicas, artísticas e tecnológicas;
+> IV - as obras, objetos, documentos, edificações e demais espaços destinados às manifestações artístico-culturais;
+> V - os conjuntos urbanos e sítios de valor histórico, paisagístico, artístico, arqueológico, paleontológico, ecológico e científico.
+> § 1º O Poder Público, com a colaboração da comunidade, promoverá e protegerá o patrimônio cultural brasileiro, por meio de inventários, registros, vigilância, tombamento e desapropriação, e de outras formas de acautelamento e preservação.
+> § 2º Cabem à administração pública, na forma da lei, a gestão da documentação governamental e as providências para franquear sua consulta a quantos dela necessitem.
+> § 3º A lei estabelecerá incentivos para a produção e o conhecimento de bens e valores culturais.
+> § 4º Os danos e ameaças ao patrimônio cultural serão punidos, na forma da lei.
+> § 5º Ficam tombados todos os documentos e os sítios detentores de reminiscências históricas dos antigos quilombos.
+> § 6º É facultado aos Estados e ao Distrito Federal vincular a fundo estadual de fomento à cultura até cinco décimos por cento de sua receita tributária líquida, para o financiamento de programas e projetos culturais, vedada a aplicação desses recursos no pagamento de:
+> I - despesas com pessoal e encargos sociais;
+> II - serviço da dívida;
+> III - qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações apoiados.
+>
+> Art. 216-A. O Sistema Nacional de Cultura, organizado em regime de colaboração, de forma descentralizada e participativa, institui um processo de gestão e promoção conjunta de políticas públicas de cultura, democráticas e permanentes, pactuadas entre os entes da Federação e a sociedade, tendo por objetivo promover o desenvolvimento humano, social e econômico com pleno exercício dos direitos culturais.
+> § 1º O Sistema Nacional de Cultura fundamenta-se na política nacional de cultura e nas suas diretrizes, estabelecidas no Plano Nacional de Cultura, e rege-se pelos seguintes princípios:
+> I - diversidade das expressões culturais;
+> II - universalização do acesso aos bens e serviços culturais;
+> III - fomento à produção, difusão e circulação de conhecimento e bens culturais;
+> IV - cooperação entre os entes federados, os agentes públicos e privados atuantes na área cultural;
+> V - integração e interação na execução das políticas, programas, projetos e ações desenvolvidas;
+> VI - complementaridade nos papéis dos agentes culturais;
+> VII - transversalidade das políticas culturais;
+> VIII - autonomia dos entes federados e das instituições da sociedade civil;
+> IX - transparência e compartilhamento das informações;
+> X - democratização dos processos decisórios com participação e controle social;
+> XI - descentralização articulada e pactuada da gestão, dos recursos e das ações;
+> XII - ampliação progressiva dos recursos contidos nos orçamentos públicos para a cultura.
+> (...)
+> § 4º Os Estados, o Distrito Federal e os Municípios organizarão seus respectivos sistemas de cultura em leis próprias.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Intervenção do Estado na propriedade. ]]: o tombamento e a desapropriação como formas de intervenção, que o art. 216, § 1º, põe a serviço do patrimônio cultural.
+> - [[P1 - Direito Constitucional#Ciência, tecnologia e inovação (arts. 218 a 219-B)]]: o fundo de cultura (até 0,5%) e o fomento à ciência (art. 218, § 5º) são as duas vinculações **facultativas** dos Estados e do DF na ordem social.
+
+### Desporto e justiça desportiva (art. 217)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dever do Estado:** fomentar práticas desportivas **formais** (regras preestabelecidas) **e não formais** (regras combinadas entre os participantes), como direito de cada um (PDF 21, p. 60).
+- **Diretrizes (incisos I a IV):** **autonomia** das entidades dirigentes e associações (ex.: a CBF não pede autorização ao Ministério para organizar o campeonato); recursos públicos **prioritariamente para o desporto educacional** e, em casos específicos, para o de alto rendimento; tratamento diferenciado para o profissional e o não profissional; proteção às manifestações de **criação nacional**, como a capoeira; o Poder Público incentiva o **lazer** (§ 3º) (PDF 21, p. 60–61).
+- **Justiça desportiva:**
+  - tem natureza **administrativa**, não integra o Poder Judiciário; o STF entende que **magistrado não pode atuar nela** (acumulação ilegal);
+  - <mark>o Judiciário só admite ação sobre disciplina e competições depois de esgotadas as instâncias da justiça desportiva</mark> (§ 1º): exceção expressa à inafastabilidade (art. 5º, XXXV), conhecida como jurisdição condicionada;
+  - prazo máximo de **60 dias**, contados da instauração do processo, para a decisão final (§ 2º) (PDF 21, p. 61).
+
+> [!quote]- Texto literal: CF/88, art. 217 (Planalto, baixado em 05/12/2026)
+> Art. 217. É dever do Estado fomentar práticas desportivas formais e não-formais, como direito de cada um, observados:
+> I - a autonomia das entidades desportivas dirigentes e associações, quanto a sua organização e funcionamento;
+> II - a destinação de recursos públicos para a promoção prioritária do desporto educacional e, em casos específicos, para a do desporto de alto rendimento;
+> III - o tratamento diferenciado para o desporto profissional e o não- profissional;
+> IV - a proteção e o incentivo às manifestações desportivas de criação nacional.
+> § 1º O Poder Judiciário só admitirá ações relativas à disciplina e às competições desportivas após esgotarem-se as instâncias da justiça desportiva, regulada em lei.
+> § 2º A justiça desportiva terá o prazo máximo de sessenta dias, contados da instauração do processo, para proferir decisão final.
+> § 3º O Poder Público incentivará o lazer, como forma de promoção social.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF 21)
+> - FGV, PC-RJ 2021 (Oficial) → amazona que perdeu o prêmio em dinheiro por pontuação contrária ao regulamento: <mark>só pode ir à justiça comum depois de esgotar a justiça desportiva</mark>; o prêmio em dinheiro não tira o caráter desportivo, e a decisão desportiva não impede o Judiciário (gab. B) (p. 97).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Garantias Constitucionais Processuais e Penais (art. 5º, XXXIV a LXVII)]]: a justiça desportiva como exceção à inafastabilidade, com o que acontece depois dos 60 dias.
+
+### Ciência, tecnologia e inovação (arts. 218 a 219-B)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 218:** o Estado promove e incentiva o desenvolvimento científico, a pesquisa, a capacitação e a **inovação**; a <mark>pesquisa científica básica e tecnológica tem tratamento prioritário</mark> (§ 1º); a pesquisa **tecnológica** volta-se preponderantemente para os **problemas brasileiros** e o sistema produtivo nacional e regional (§ 2º) (PDF 21, p. 63–64).
+- **Normas de apoio:** formação de recursos humanos, com meios e condições especiais de trabalho (§ 3º); lei estimula empresas que invistam em pesquisa e que deem ao empregado participação nos ganhos, **desvinculada do salário** (§ 4º); ⚠️ Estados e DF **podem** (é **facultado**) vincular parcela da receita orçamentária a entidades públicas de fomento (§ 5º); articulação entre entes públicos e privados (§ 6º); o Estado incentiva a atuação das instituições públicas de ciência e tecnologia **no exterior** (§ 7º) (PDF 21, p. 64).
+- **Mercado interno (art. 219):** **integra o patrimônio nacional** e será incentivado para o desenvolvimento cultural e socioeconômico, o bem-estar e a **autonomia tecnológica** do País; o Estado estimula a inovação nas empresas, os parques e polos tecnológicos e os inventores independentes (parágrafo único) (PDF 21, p. 64).
+- **Cooperação (art. 219-A):** os entes podem firmar instrumentos de cooperação com órgãos públicos e entidades privadas, inclusive compartilhando pessoal e capacidade instalada, com **contrapartida financeira ou não financeira** (PDF 21, p. 66).
+- **SNCTI (art. 219-B, EC 85/2015):** organizado em **regime de colaboração entre entes públicos e privados**; normas gerais por **lei federal**; Estados, DF e Municípios legislam **concorrentemente** sobre suas peculiaridades (PDF 21, p. 64–66).
+
+> [!quote]- Texto literal: CF/88, arts. 218 a 219-B (Planalto, baixado em 05/12/2026)
+> Art. 218. O Estado promoverá e incentivará o desenvolvimento científico, a pesquisa, a capacitação científica e tecnológica e a inovação.
+> § 1º A pesquisa científica básica e tecnológica receberá tratamento prioritário do Estado, tendo em vista o bem público e o progresso da ciência, tecnologia e inovação.
+> § 2º A pesquisa tecnológica voltar-se-á preponderantemente para a solução dos problemas brasileiros e para o desenvolvimento do sistema produtivo nacional e regional.
+> § 3º O Estado apoiará a formação de recursos humanos nas áreas de ciência, pesquisa, tecnologia e inovação, inclusive por meio do apoio às atividades de extensão tecnológica, e concederá aos que delas se ocupem meios e condições especiais de trabalho.
+> § 4º A lei apoiará e estimulará as empresas que invistam em pesquisa, criação de tecnologia adequada ao País, formação e aperfeiçoamento de seus recursos humanos e que pratiquem sistemas de remuneração que assegurem ao empregado, desvinculada do salário, participação nos ganhos econômicos resultantes da produtividade de seu trabalho.
+> § 5º É facultado aos Estados e ao Distrito Federal vincular parcela de sua receita orçamentária a entidades públicas de fomento ao ensino e à pesquisa científica e tecnológica.
+> § 6º O Estado, na execução das atividades previstas no caput, estimulará a articulação entre entes, tanto públicos quanto privados, nas diversas esferas de governo.
+> § 7º O Estado promoverá e incentivará a atuação no exterior das instituições públicas de ciência, tecnologia e inovação, com vistas à execução das atividades previstas no caput.
+>
+> Art. 219. O mercado interno integra o patrimônio nacional e será incentivado de modo a viabilizar o desenvolvimento cultural e sócio-econômico, o bem-estar da população e a autonomia tecnológica do País, nos termos de lei federal.
+> Parágrafo único. O Estado estimulará a formação e o fortalecimento da inovação nas empresas, bem como nos demais entes, públicos ou privados, a constituição e a manutenção de parques e polos tecnológicos e de demais ambientes promotores da inovação, a atuação dos inventores independentes e a criação, absorção, difusão e transferência de tecnologia.
+>
+> Art. 219-A. A União, os Estados, o Distrito Federal e os Municípios poderão firmar instrumentos de cooperação com órgãos e entidades públicos e com entidades privadas, inclusive para o compartilhamento de recursos humanos especializados e capacidade instalada, para a execução de projetos de pesquisa, de desenvolvimento científico e tecnológico e de inovação, mediante contrapartida financeira ou não financeira assumida pelo ente beneficiário, na forma da lei.
+>
+> Art. 219-B. O Sistema Nacional de Ciência, Tecnologia e Inovação (SNCTI) será organizado em regime de colaboração entre entes, tanto públicos quanto privados, com vistas a promover o desenvolvimento científico e tecnológico e a inovação.
+> § 1º Lei federal disporá sobre as normas gerais do SNCTI.
+> § 2º Os Estados, o Distrito Federal e os Municípios legislarão concorrentemente sobre suas peculiaridades.
+
+> [!tip]- Lupa: o que é obrigatório e o que é facultativo
+> **A ideia:** a FGV troca "promoverá" por "somente em caráter excepcional" e "é facultado" por "deverá".
+> **Passo a passo:** (1) prioridade da pesquisa **básica e tecnológica**: obrigatória; (2) atuação **no exterior** das instituições públicas: o Estado **promove e incentiva**, sem caráter excepcional; (3) vincular receita ao fomento: **facultado** aos Estados e ao DF, e a uma lei da União não cabe impor isso.
+> **Erro clássico:** "Estados e DF devem vincular receita ao fomento" (PC-RJ 2022) ou "a atuação no exterior é excepcional" (PC-RJ 2021) (PDF 21, p. 64–65 e 97–98).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF 21)
+> - FGV, PC-RJ 2021 (Oficial) → lei da União com 3 comandos: <mark>só o tratamento prioritário da pesquisa básica e tecnológica é constitucional</mark>; restringir a atuação no exterior e tornar obrigatória a vinculação de receita são inconstitucionais (gab. C) (p. 97–98).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Fundamentos e princípios da ordem econômica (art. 170)]]: o mercado interno como patrimônio nacional (art. 219) dialoga com a soberania nacional e o desenvolvimento da ordem econômica.
+> - [[P1 - Direito Constitucional#Educação: direito, princípios do ensino e autonomia universitária (arts. 205 a 207)]]: o art. 207, § 2º, estende a autonomia universitária às instituições de pesquisa científica e tecnológica.
+
 
 # Jurisprudência 
 - #jurisprudencia 
