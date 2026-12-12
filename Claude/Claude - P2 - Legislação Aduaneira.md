@@ -17,6 +17,13 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] — MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466
 
+> [!question]- 11/12/2026 · P2 - Legislação Aduaneira · área aquática só no porto; fronteira e aeroporto só terrestre (análise enxuta do lote P2 da /slot S3 (aquecimento))
+> **Explicação do Tutor:**
+> Zona primária: ==porto = terrestre ou aquática, contínua ou descontínua==; ==aeroporto e fronteira = só terrestre==. Qualquer alternativa que dê água ao aeroporto ou à fronteira está errada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]] — P2 - Legislação Aduaneira.md:215 e :239; PDF Estratégia Aduaneira, p. 34
+
 ### 10/12
 
 > [!question]- 10/12/2026 · P2 - Legislação Aduaneira · sinistro com documentos: unidade do domicílio da matriz (análise enxuta do lote R4 da /revisao)

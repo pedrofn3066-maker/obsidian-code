@@ -2,16 +2,6 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
-^learnkit-254871820
-T | 08/12 09:58 · controle da repartição da jurisdição do local; extensão da zona primária |
-MCQ | Os recintos alfandegados localizados na zona secundária, como os entrepostos aduaneiros, operam |
-A | (B) sob o controle aduaneiro da repartição que tem jurisdição sobre o local, e funcionam juridicamente como extensão da zona primária. |
-O | (A) sob o controle do órgão do local onde a mercadoria entrou no país, como qualquer armazém de zona primária. |
-O | (C) sob o controle da repartição de zona primária pela qual a mercadoria entrou ou vai sair. |
-O | (D) sob a responsabilidade do beneficiário do regime, que emite a declaração quando a alfândega pede. |
-O | (E) só como recintos de zona secundária, sem nenhuma relação com o regime da zona primária. |
-I | Você marcou D; gabarito B. Causa: não sabia. O recinto de zona secundária existe para desafogar a zona primária: funciona como extensão da zona primária, sob controle da repartição com jurisdição sobre o local onde está. **(D)** entrega o controle ao beneficiário do regime; A e C ao órgão de entrada. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:399-401` · FGV 2023 RFB Q60 (gabarito oficial). [[P2 - Legislação Aduaneira#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]] |
-
 ^learnkit-974620908
 T | 08/12 09:58 · ZPE é zona primária para controle; aeroporto só área terrestre |
 MCQ | Sobre o território aduaneiro e suas zonas, é **correto** afirmar que |
@@ -51,16 +41,6 @@ O | (C) basta uma comunicação verbal à alfândega em 24 horas. |
 O | (D) não há dever de comunicar, porque a guarda só vai até o desembaraço. |
 O | (E) a comunicação só é exigida se houver procedimento fiscal em curso. |
 I | Você marcou B; gabarito A. Causa: chute. Os documentos são guardados pelo prazo decadencial; sinistro (incêndio, furto, roubo, extravio) exige comunicação por escrito à RFB em 48 horas. A sua lembrança das 48 horas estava certa: faltou confiar nela. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:464` · RA, art. 18, § 2º. [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]] |
-
-^learnkit-154328537
-T | 08/12 10:25 · uso público; fora da zona primária de portos e aeroportos; pode em ponto de fronteira |
-MCQ | Sobre os portos secos, é **correto** afirmar que |
-A | (C) podem ficar em ponto de fronteira alfandegado, mas não na zona primária de portos e aeroportos alfandegados. |
-O | (A) podem ser instalados na zona primária de portos e aeroportos alfandegados. |
-O | (B) são recintos alfandegados de uso privativo do importador. |
-O | (D) a expressão inclui os terminais portuários e aeroportuários. |
-O | (E) ficam sob o controle da repartição pela qual a mercadoria entrou no país. |
-I | Você marcou E; gabarito C. Causa: chute. Reincidência (P1, questão 12): o recinto fica sob controle da repartição com jurisdição sobre o local onde está, não da repartição de entrada. Porto seco é recinto de uso público, não pode ficar na zona primária de portos e aeroportos, mas pode em ponto de fronteira alfandegado. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:370-371` e `:399-401` · RA, art. 11, § 1º. [[P2 - Legislação Aduaneira#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]] |
 
 ^learnkit-738361756
 T | 08/12 10:25 · porto: terrestre ou aquática, contínua ou descontínua; aeroporto: só terrestre |
@@ -121,3 +101,12 @@ O | (B) o prazo é de 90 dias, prorrogável sucessivamente enquanto houver compr
 O | (C) o prazo é de 90 dias contados do registro da declaração de importação, prorrogável uma vez. |
 O | (E) o prazo é de 90 dias, e abastecer embarcação estrangeira em viagem internacional vale como exportação para extinguir o regime. |
 I | Você marcou C; gabarito D. Causa: não sabia. O REPEX dura 90 dias, prorrogável uma única vez por igual período, e o relógio começa no desembaraço aduaneiro de admissão, não no registro da declaração. A C acertou o prazo e a prorrogação, mas trocou o termo inicial. Repare que a regra dos acréscimos no prazo descumprido conta do registro da admissão (art. 468, § 3º): é aí que mora a confusão. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+
+T | 11/12 17:37 · área aquática só no porto; fronteira e aeroporto só terrestre |
+MCQ | Na demarcação da zona primária pela autoridade aduaneira local, é correto afirmar que |
+A | (C) nos portos alfandegados, a zona primária abrange área terrestre ou aquática, contínua ou descontínua. |
+O | (A) nos aeroportos alfandegados, a zona primária abrange a área terrestre ou aquática. |
+O | (B) as zonas de processamento de exportação integram a zona primária para todos os efeitos. |
+O | (D) nos pontos de fronteira alfandegados, a zona primária abrange área terrestre ou aquática contínua. |
+O | (E) as águas territoriais e o espaço aéreo integram a zona primária. |
+I | Você marcou D; gabarito C. Só o porto tem zona primária terrestre ou aquática, contínua ou descontínua. Aeroporto e ponto de fronteira: só área terrestre. A D estendeu ao ponto de fronteira o "aquática" que é exclusivo do porto. Águas territoriais e espaço aéreo são zona secundária; ZPE é zona primária só para efeito de controle. Fonte: P2 - Legislação Aduaneira.md:215 e :239; PDF Estratégia Aduaneira, p. 34. [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]] |

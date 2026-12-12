@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "L5"
 situacao: dominado
 volta_em: 2026-12-14
-erros_heading: 4
+erros_heading: 5
 ---
 # ADO: ao Legislativo só ciência, sem prazo; órgão administrativo tem 30 dias
 

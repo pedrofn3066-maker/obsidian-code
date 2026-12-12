@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "L2"
-situacao: acertou depois
-volta_em: 2026-12-09
+situacao: ainda errando
+volta_em: 2026-12-12
 erros_heading: 1
 ---
 # representação de inconstitucionalidade: Constituição Estadual não pode dar a ação a um único órgão

@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-11
+situacao: acertou depois
+volta_em: 2026-12-15
 erros_heading: 3
 ---
 # uso público; fora da zona primária de portos e aeroportos; pode em ponto de fronteira

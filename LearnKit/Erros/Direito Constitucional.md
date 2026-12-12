@@ -122,15 +122,32 @@ O | (C) art. 24, § 1º. |
 O | (E) art. 25, § 1º. |
 I | Você marcou A; gabarito D. A competência plena do Estado é o art. 24, § 3º: <u>inexistindo</u> lei federal de normas gerais, o Estado legisla por inteiro, para atender a suas peculiaridades. **(A)** o parágrafo único do art. 22 é a lei complementar que autoriza o Estado em matéria <u>privativa</u> da União, e não tem a ver com a falta de lei federal. **(B)** o parágrafo único do art. 23 é a lei complementar de cooperação. **(C)** o § 1º limita a União a normas gerais. **(E)** o § 1º do art. 25 é a competência remanescente. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1252`, `:1259` (art. 24, § 3º); baseado só na nota. [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] |
 
-^learnkit-967215318
-T | 08/11 18:05 · reserva de plenário dispensada quando o STF ou o Plenário do tribunal já decidiu a questão |
-MCQ | Ao julgar uma apelação, a câmara de um Tribunal de Justiça conclui que uma lei estadual aplicável ao caso é incompatível com a Constituição Federal. O Plenário do STF já havia declarado, em julgamento anterior, a inconstitucionalidade dessa mesma lei. Nesse caso, a câmara |
-A | (B) pode deixar de aplicar a lei sem submeter a questão ao Plenário ou ao órgão especial, porque já há pronunciamento do STF sobre ela. |
-O | (A) deve suspender o julgamento e remeter a questão ao órgão especial do Tribunal, mesmo havendo decisão do STF. |
-O | (C) só pode afastar a lei se declarar expressamente sua inconstitucionalidade, por maioria simples de seus membros. |
-O | (D) pode afastar a incidência da lei no caso concreto, sem declará-la inconstitucional, sem que isso viole a reserva de plenário. |
-O | (E) deve aguardar a resolução do Senado Federal que suspenda a execução da lei. |
-I | Você marcou A; gabarito B. A reserva de plenário existe para que a turma não decida sozinha e pela primeira vez que uma lei é inconstitucional. Se o STF ou o Plenário/órgão especial do próprio tribunal já firmou esse entendimento, a turma só replica a tese e dispensa nova remessa. A remessa obrigatória vale quando a questão é nova no tribunal. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:2993-2996` (CF, art. 97). [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]] |
+T | 08/11 17:45 · reserva de plenário: turma que só afasta a lei também viola (SV 10); juiz singular está livre |
+MCQ | Quanto à cláusula de reserva de plenário, prevista no art. 97 da CF, que exige voto da maioria absoluta dos membros do tribunal (ou do órgão especial) para declarar a inconstitucionalidade de lei, está correto afirmar que |
+A | (E) ela não se aplica ao juiz singular, que pode declarar a inconstitucionalidade no caso concreto, mas impede o órgão fracionário de fazê-lo sozinho. |
+O | (A) o juiz de primeiro grau também se submete a ela e não pode, sozinho, deixar de aplicar lei inconstitucional. |
+O | (B) a turma do tribunal pode afastar a incidência da lei no caso concreto, desde que não declare expressamente sua inconstitucionalidade. |
+O | (C) o quórum exigido é de dois terços dos membros do tribunal. |
+O | (D) ela se aplica também à decisão que confirma a constitucionalidade da lei. |
+I | Você marcou B (chute); gabarito E. Causa: chute. A reserva de plenário amarra só os tribunais: o juiz singular declara a inconstitucionalidade sozinho, no caso concreto. No tribunal, a turma ou câmara (órgão fracionário) precisa levar a questão ao Plenário ou órgão especial, que decide por maioria absoluta. E não adianta "disfarçar": a turma que afasta a incidência da lei sem declarar a inconstitucionalidade também viola a cláusula (Súmula Vinculante 10). Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:2990-2996` (CF, art. 97; SV 10). [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]] |
+
+T | 08/11 18:05 · representação de inconstitucionalidade: Constituição Estadual não pode dar a ação a um único órgão |
+MCQ | A Constituição Federal permite aos Estados instituir a representação de inconstitucionalidade (art. 125, § 2º). Sobre ela, está correto afirmar que |
+A | (A) tem por objeto leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, sendo vedado atribuir a legitimação para agir a um único órgão. |
+O | (B) é julgada pelo Supremo Tribunal Federal, tendo como parâmetro a Constituição Federal. |
+O | (C) a Constituição Estadual pode atribuir a legitimação para propô-la exclusivamente ao Procurador-Geral de Justiça. |
+O | (D) tem por objeto apenas leis estaduais, ficando as municipais sujeitas só à ação direta de inconstitucionalidade no STF. |
+O | (E) só pode ser proposta depois de julgada ação direta de inconstitucionalidade no STF sobre a mesma norma. |
+I | Você marcou C (chute); gabarito A. Causa: chute. Cada Estado tem o seu "ADI estadual": a representação de inconstitucionalidade, julgada pelo TJ, que confronta lei estadual ou municipal com a Constituição Estadual. A CF faz uma exigência expressa: a legitimação tem de ser plural, é vedado entregá-la a um único órgão (como só ao Procurador-Geral de Justiça). Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:3061-3067` (CF, art. 125, § 2º; PDF `CF88_EC139`, pdf-md:3123). [[P1 - Direito Constitucional#Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)]] |
+
+T | 08/11 18:13 · difuso nasce nos EUA (Marbury v. Madison); concentrado é o modelo austríaco de Kelsen |
+MCQ | Sobre as formas e a origem do controle de constitucionalidade, está correto afirmar: |
+A | (A) O caso Marbury v. Madison (1803) consagrou a supremacia da Constituição e o controle judicial de constitucionalidade das leis. |
+O | (B) O caso Marbury v. Madison consagrou o controle concentrado, exercido por tribunal constitucional situado fora do Poder Judiciário. |
+O | (C) O controle preventivo nunca é exercido pelo Judiciário, nem mesmo em mandado de segurança de parlamentar contra vício no próprio processo legislativo. |
+O | (D) No Brasil, o controle repressivo é sempre jurisdicional, sem nenhuma hipótese de controle repressivo político. |
+O | (E) O controle difuso tem origem no modelo austríaco idealizado por Hans Kelsen. |
+I | Você marcou E (chute); gabarito A. Causa: chute. Dois modelos, duas origens. O difuso (qualquer juiz, no caso concreto) nasce nos EUA, com Marbury v. Madison (1803), que firmou a supremacia da Constituição e o poder do juiz de deixar de aplicar a lei contrária a ela. O concentrado (um tribunal só, ação própria) é o modelo europeu/austríaco de Hans Kelsen. O Brasil combina os dois. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:2977-2985`. [[P1 - Direito Constitucional#Classificações Gerais (momento, órgão, via e sistema)]] |
 
 ^learnkit-471371832
 T | 08/11 18:18 · súmula vinculante: 2/3 dos membros do STF, de ofício ou por provocação, após reiteradas decisões |
@@ -185,3 +202,16 @@ O | (B) II e III. |
 O | (C) I e III. |
 O | (E) II. |
 I | Você marcou E; gabarito D. Causa: não sabia. O objeto foi invertido: a ADI alcança lei federal ou estadual, e a ADC só lei federal. Por isso I está certa e II errada. III erra duas vezes: o quórum é maioria absoluta e só é exigido para declarar a inconstitucionalidade. Fonte: `MATERIAS/P1 - Direito Constitucional.md:4044` · CF, art. 102, I, a, e art. 97 (Planalto). [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
+
+T | 11/12 19:29 · Governador precisa de pertinência temática |
+MCQ | Sobre quem pode propor ADI no STF, analise as afirmativas:
+I. O Procurador-Geral de Justiça do Estado pode propor ADI no STF contra lei estadual, porque chefia o Ministério Público local.
+II. O Conselho Federal da OAB é legitimado universal e não precisa demonstrar pertinência temática.
+III. O Governador de Estado precisa demonstrar pertinência temática.
+Está **correto** apenas o que se afirma em: |
+A | (D) II e III. |
+O | (A) I. |
+O | (B) II. |
+O | (C) I e II. |
+O | (E) I, II e III. |
+I | Você marcou B; gabarito D. O art. 103 tem dois grupos. Universais (sem pertinência): Presidente, Mesas do Senado e da Câmara, PGR, Conselho Federal da OAB, partido com representação no Congresso. Especiais (com pertinência temática): Mesa de Assembleia, Governador e confederação sindical ou entidade de classe nacional. A III está certa; **(B)** descartou-a. A I está errada: o PGJ não está no rol. Fonte: `MATERIAS/P1 - Direito Constitucional.md:4430-4431` · CF, art. 103, I a IX (Planalto). [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |

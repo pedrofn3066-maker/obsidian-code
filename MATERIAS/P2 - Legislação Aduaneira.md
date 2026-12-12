@@ -213,7 +213,7 @@ status: esqueleto
 - **Zona primária** (art. 3º, I): áreas <mark>demarcadas pela autoridade aduaneira local</mark>, por onde entram e saem mercadorias, pessoas e veículos (p. 34):
   - <mark style="background:rgba(255,0,0,0.25)">portos alfandegados: área</mark> **terrestre ou aquática, contínua ou descontínua**;
   - <mark style="background:rgba(255,0,0,0.25)">aeroportos alfandegados</mark>: área **terrestre**;
-  - pontos de fronteira alfandegados: área **terrestre**.
+  - <mark style="background:rgba(255,0,0,0.25)">pontos de fronteira alfandegados: área</mark> **terrestre**.
   - Na demarcação, ouve-se o órgão ou empresa que administra o local (§ 2º); a autoridade pode exigir obstáculos contra o acesso indiscriminado de veículos, pessoas ou animais (§ 3º) e restringir a entrada de quem não trabalha ali e de veículos fora de serviço (§ 4º) (p. 35).
 - **Zona secundária** (art. 3º, II): o restante do território aduaneiro, <mark>incluídas as águas territoriais e o espaço aéreo</mark> (p. 35).
 - ⚠️ **ZPE:** <mark style="background:rgba(255,0,0,0.25)">para efeito de controle aduaneiro</mark>, as zonas de processamento de exportação constituem zona primária (§ 1º), mas integram a **zona secundária**. "Para fins de controle, ZPE é zona primária" = certo; "ZPE faz parte da zona primária" = errado (p. 34).

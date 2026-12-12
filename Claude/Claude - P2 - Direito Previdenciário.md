@@ -8,6 +8,79 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/12
+
+> [!question]- 11/12/2026 · P2 - Direito Previdenciário · capital estrangeiro na saúde só nos casos previstos em lei (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Saúde privada é livre, mas ==capital estrangeiro== na assistência à saúde é vedado, <span class="g-cond">salvo nos casos previstos em lei</span>. Convênio com o SUS é outro assunto (participação complementar, com preferência para filantrópicas).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] — `MATERIAS/P2 - Direito Previdenciário.md:68` e `:115` · CF, art. 199, §§ 1º e 3º · FGV TJDFT 2022 (PDF Const. 21, p. 93–94)
+
+> [!question]- 11/12/2026 · P2 - Direito Previdenciário · vinculação de até 0,5% da RTL é facultativa; vedado pagar pessoal (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Estados e DF ==podem== vincular até <span class="g-num">0,5% da RTL</span> à inclusão social (exceção constitucional à não afetação). Vedado gastar com ==pessoal e encargos, dívida e custeio não ligado ao programa==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] — `MATERIAS/P2 - Direito Previdenciário.md:73` e `:158–161` · CF, art. 204, parágrafo único
+
+> [!question]- 11/12/2026 · P2 - Direito Previdenciário · requisitos diferentes para o viúvo ferem a isonomia (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Pensão por morte: ==viúvo e viúva nas mesmas condições==. Lei que exige só do viúvo invalidez ou dependência econômica é inconstitucional (isonomia, RE 659.424).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Jurisprudência do STF na seguridade: saúde, previdência e assistência]] — `MATERIAS/P2 - Direito Previdenciário.md:244` e `:249` · RE 659.424 · FGV TCE-AM 2021 (PDF Const. 21, p. 94)
+
+> [!question]- 11/12/2026 · P2 - Direito Previdenciário · conversão de especial em comum só até a EC 103/2019 (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Conversão de tempo especial em comum: ==só para períodos até a EC 103/2019== (13/11/2019). Depois disso é tempo fictício, vedado. Não anula o passado nem se compra com contribuição adicional.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] — `MATERIAS/P2 - Direito Previdenciário.md:168` e `:143` · CF, art. 201, § 14 · FGV Câmara dos Deputados 2023 (PDF Const. 22, p. 23–24)
+
+> [!question]- 11/12/2026 · P2 - Direito Previdenciário · só deficiência e exposição efetiva a agentes nocivos, por LC (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Critério diferenciado no RGPS: vedado como regra; por ==lei complementar==, só para ==deficiência== e ==exposição efetiva a agentes nocivos==, nunca por categoria ou ocupação.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] — `MATERIAS/P2 - Direito Previdenciário.md:78` e `:124–126` · CF, art. 201, § 1º
+
+> [!question]- 11/12/2026 · P2 - Direito Previdenciário · as duas ressalvas: deficiência e exposição efetiva (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Critério diferenciado no RGPS: só por ==lei complementar== e só para ==D==eficiência e ==E==xposição efetiva a agentes nocivos. Categoria ou ocupação, nunca.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] — `MATERIAS/P2 - Direito Previdenciário.md:78` e `:124–126` · CF, art. 201, § 1º, I e II
+
+> [!question]- 11/12/2026 · P2 - Direito Previdenciário · só Estados e DF podem vincular até 0,5% da RTL (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Vinculação à assistência social: ==Estados e DF==, facultativa, até <span class="g-num">0,5% da RTL</span>. Município fica de fora. Uso vedado: pessoal e encargos, dívida, custeio fora do programa.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] — `MATERIAS/P2 - Direito Previdenciário.md:73` e `:158` · CF, art. 204, parágrafo único
+
+> [!question]- 11/12/2026 · P2 - Direito Previdenciário · vedada subvenção a lucrativas; capital estrangeiro só com lei (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Saúde privada é livre, mas: ==nada de subvenção a lucrativa==, ==capital estrangeiro só nos casos da lei==, ==nada de vender sangue ou órgãos==. No SUS, o privado entra de forma complementar, com preferência para filantrópicas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra |
+> > | --- | --- |
+> > | Participação no SUS | complementar, por contrato de direito público ou convênio; preferência para filantrópicas e sem fins lucrativos |
+> > | Subvenção a lucrativa | vedada |
+> > | Capital estrangeiro | vedado, salvo casos previstos em lei |
+> > | Órgãos, sangue e derivados | vedada qualquer comercialização |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] — `MATERIAS/P2 - Direito Previdenciário.md:68` e `:113–116` · CF, art. 199, §§ 1º a 4º
+
+> [!question]- 11/12/2026 · P2 - Direito Previdenciário · faltou a vedação por categoria ou ocupação (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Critério diferenciado no RGPS: ==D==eficiência e ==E==xposição efetiva, por lei complementar; ==nunca por categoria profissional ou ocupação==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] — `MATERIAS/P2 - Direito Previdenciário.md:78` e `:126` · CF, art. 201, § 1º, II
+
 ### 08/12
 
 > [!question]- 08/12/2026 · P2 - Direito Previdenciário · até 2026: R$ 81 mil e 1 empregado; 2027: R$ 110 mil e 2; 2028: R$ 140 mil (análise enxuta do lote R2 da /revisao S1)

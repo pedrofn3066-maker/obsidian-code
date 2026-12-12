@@ -20,6 +20,229 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 11/12
+
+> [!calendar]- 📅 11/12/2026 (9 dúvidas · clique para expandir)
+> > [!question]- 11/12 17:16 · Direito Previdenciário · Treino de saúde e capital estrangeiro pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — capital estrangeiro na saúde só nos casos previstos em lei
+> > A Klinik GmbH, sociedade sediada na Alemanha, quer abrir um hospital privado em Brasília. Sobre essa pretensão, é **correto** afirmar que
+> >
+> > (A) ela é vedada em qualquer hipótese, porque a assistência à saúde é exclusiva do Estado.
+> > (B) <mark style="background:#affad1">ela só é possível nos casos previstos em lei, porque a participação de capital estrangeiro na assistência à saúde é vedada como regra.</mark>
+> > (C) ela é livre, porque a assistência à saúde é livre à iniciativa privada, nacional ou estrangeira.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">ela é possível se o hospital entrar no SUS por convênio, com preferência sobre as filantrópicas.</mark>
+> > (E) ela é possível com autorização do Ministério da Saúde, mesmo sem previsão em lei.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A saúde é livre à iniciativa privada, mas ==capital estrangeiro na assistência à saúde é vedado como regra==, <span class="g-cond">salvo nos casos previstos em lei</span>. **(D)** mistura a participação complementar no SUS (convênio ou contrato de direito público) com a questão do capital estrangeiro, e a preferência é **das** filantrópicas, não sobre elas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o requisito de lei por convênio com o SUS ou por autorização administrativa.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 199, § 3º
+> > > É vedada a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, salvo nos casos previstos em lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:68` e `:115` · CF, art. 199, §§ 1º e 3º · FGV TJDFT 2022 (PDF Const. 21, p. 93–94)
+>
+> > [!question]- 11/12 17:16 · Direito Previdenciário · Treino de vinculação estadual à assistência social pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — vinculação de até 0,5% da RTL é facultativa; vedado pagar pessoal
+> > O Estado Ômega vinculou 0,5% da sua receita tributária líquida a um programa de apoio à inclusão e promoção social. Agora quer usar parte desse dinheiro para pagar a folha dos servidores do programa. Nesse contexto hipotético, é **correto** afirmar que
+> >
+> > (A) a vinculação é obrigatória para Estados e DF, e o pagamento de pessoal é permitido.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a vinculação é vedada, por ofender a não afetação da receita de impostos.</mark>
+> > (C) <mark style="background:#affad1">a vinculação é facultativa e está dentro do limite constitucional, mas esses recursos não podem pagar despesas com pessoal e encargos sociais.</mark>
+> > (D) a vinculação é facultativa até 0,5%, e os recursos podem pagar o serviço da dívida do Estado.
+> > (E) a vinculação é facultativa, mas só os Municípios podem fazê-la.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A própria CF ==faculta a Estados e DF vincular até 0,5% da receita tributária líquida== a programa de inclusão e promoção social: é exceção constitucional à não afetação, então a vinculação é válida. O que é vedado é o uso: <span class="g-cond">despesas com pessoal e encargos sociais</span>, serviço da dívida e despesa corrente não ligada ao programa. **(B)** ignora que a exceção está na própria CF.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que a vinculação de receita fere a não afetação: aqui a CF autoriza expressamente.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 204, parágrafo único
+> > > É facultado aos Estados e ao Distrito Federal vincular a programa de apoio à inclusão e promoção social até cinco décimos por cento de sua receita tributária líquida, vedada a aplicação desses recursos no pagamento de: I - despesas com pessoal e encargos sociais; II - serviço da dívida; III - qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações apoiados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:73` e `:158–161` · CF, art. 204, parágrafo único
+>
+> > [!question]- 11/12 17:16 · Direito Previdenciário · Treino de pensão por morte do viúvo (STF) pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — requisitos diferentes para o viúvo ferem a isonomia
+> > Uma lei do Estado Sigma exige que o viúvo de servidora falecida prove invalidez e dependência econômica para receber pensão por morte. Da viúva de servidor, nada disso é exigido. Diante desse cenário, é **correto** afirmar que a lei é
+> >
+> > (A) válida, porque cada ente disciplina livremente a pensão do seu regime próprio.
+> > (B) <mark style="background:#affad1">inconstitucional, por violar a isonomia entre homens e mulheres: o viúvo recebe nas mesmas condições da viúva.</mark>
+> > (C) válida quanto à invalidez e inconstitucional quanto à dependência econômica.
+> > (D) inconstitucional só quando o viúvo é segurado do RGPS.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">válida, porque a dependência econômica presumida só se aplica à mulher.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Para o STF, ==exigir do viúvo requisitos que não se exigem da viúva== (invalidez, dependência econômica) <span class="g-cond">é inconstitucional</span>, por ofender a isonomia entre homens e mulheres (art. 5º, I). **(E)** é justamente a tese derrubada: não há presunção de dependência só para a mulher.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tratar a dependência presumida como privilégio da viúva.
+> >
+> > > [!quote]- 📜 Texto literal — RE 659.424 (tese)
+> > > É inconstitucional, por transgressão ao princípio da isonomia entre homens e mulheres (CF, art. 5º, I), a exigência de requisitos legais diferenciados para efeito de outorga de pensão por morte de ex-servidores públicos em relação a seus respectivos cônjuges ou companheiros/companheiras (CF, art. 201, V).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Jurisprudência do STF na seguridade: saúde, previdência e assistência]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:244` e `:249` · RE 659.424 · FGV TCE-AM 2021 (PDF Const. 21, p. 94)
+>
+> > [!question]- 11/12 17:16 · Direito Previdenciário · Treino de tempo fictício e conversão de tempo especial pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — conversão de especial em comum só até a EC 103/2019
+> > Carlos trabalhou exposto a agentes nocivos de 2010 a 2022 e pede a conversão de todo esse tempo especial em tempo comum. Diante da vedação de tempo fictício trazida pela EC 103/2019, é **correto** afirmar que
+> >
+> > (A) a conversão é vedada para todo o período, e as aposentadorias já concedidas com conversão devem ser anuladas.
+> > (B) a conversão vale para todo o período, desde que o empregador pague contribuição adicional.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a conversão vale para todo o período, porque tempo especial não é tempo fictício.</mark>
+> > (D) <mark style="background:#affad1">a conversão vale só para o período trabalhado até a publicação da EC 103/2019.</mark>
+> > (E) a conversão vale para até 50% do tempo, como na conversão de tempo rural em urbano.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Depois da EC 103/2019 é ==vedado contar tempo fictício==, e o acréscimo da conversão de especial em comum é tempo fictício. Por isso a conversão <span class="g-prazo">vale só para períodos até a publicação da emenda</span> (13/11/2019): Carlos converte 2010 a nov./2019; o resto conta como comum puro. **(C)** nega que o acréscimo seja fictício.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que a vedação é retroativa (A) ou que não alcança a conversão (C): ela corta a conversão a partir da emenda.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 201, § 14
+> > > É vedada a contagem de tempo de contribuição fictício para efeito de concessão dos benefícios previdenciários e de contagem recíproca.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:168` e `:143` · CF, art. 201, § 14 · FGV Câmara dos Deputados 2023 (PDF Const. 22, p. 23–24)
+>
+> > [!question]- 11/12 17:16 · Direito Previdenciário · Treino de critérios diferenciados de aposentadoria no RGPS pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — só deficiência e exposição efetiva a agentes nocivos, por LC
+> > Um projeto de lei complementar reduz a idade de aposentadoria no RGPS para todos os motoristas de ônibus, só por causa da ocupação. À luz da CF, é **correto** afirmar que o projeto é
+> >
+> > (A) válido, porque lei complementar pode fixar critérios diferenciados para qualquer categoria profissional.
+> > (B) <mark style="background:#affad1">inválido: a CF só admite idade e tempo distintos para segurados com deficiência e para quem tem efetiva exposição a agentes nocivos, vedada a caracterização por categoria ou ocupação.</mark>
+> > (C) válido se aprovado por lei ordinária, porque o tema não exige lei complementar.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">inválido, porque a CF proíbe qualquer critério diferenciado de aposentadoria no RGPS, sem exceção.</mark>
+> > (E) válido, desde que os motoristas contribuam como segurados facultativos.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A regra é ==vedar critérios diferenciados==, mas a CF ressalva, por **lei complementar**, idade e tempo distintos <span class="g-cond">exclusivamente</span> para segurados **com deficiência** e para quem tem **efetiva exposição a agentes nocivos**, vedada a caracterização por categoria ou ocupação. **(D)** acerta a invalidade, mas pelo motivo errado: há exceções, só que a ocupação não é uma delas. (Fora o § 1º, a CF traz idades próprias para rural, professor e agentes comunitários.)
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Sem exceção": a vedação tem duas ressalvas por LC.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 201, § 1º
+> > > É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios, ressalvada, nos termos de lei complementar, a possibilidade de previsão de idade e tempo de contribuição distintos da regra geral para concessão de aposentadoria exclusivamente em favor dos segurados: I - com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar; II - cujas atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, vedada a caracterização por categoria profissional ou ocupação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:78` e `:124–126` · CF, art. 201, § 1º
+>
+> > [!question]- 11/12 17:29 · Direito Previdenciário · Treino de critérios diferenciados de aposentadoria no RGPS pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — as duas ressalvas: deficiência e exposição efetiva
+> > Sobre os segurados do RGPS que podem ter idade e tempo de contribuição diferentes da regra geral para se aposentar, por lei complementar, avalie as afirmativas.
+> > I. Segurado com deficiência, depois de avaliação biopsicossocial por equipe multiprofissional e interdisciplinar.
+> > II. Vigilante, pelo simples fato de pertencer a essa categoria profissional.
+> > III. Trabalhador que exerce a atividade com efetiva exposição a agentes químicos prejudiciais à saúde.
+> > Está correto apenas o que se afirma em
+> >
+> > (A) I.
+> > (B) II.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">III.</mark>
+> > (D) <mark style="background:#affad1">I e III.</mark>
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A vedação de critérios diferenciados tem ==duas ressalvas==, por lei complementar: o segurado <span class="g-cond">com deficiência</span> (com avaliação biopsicossocial) e o que tem <span class="g-cond">efetiva exposição a agentes nocivos</span>. **(C)** esqueceu a deficiência. A categoria profissional (II) nunca entra.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: na P1 (item 14) você achou que não havia exceção; agora lembrou só de uma.
+> >
+> > > [!tip] 💡 Macete
+> > > DE: Deficiência e Exposição. Nada de categoria.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:78` e `:124–126` · CF, art. 201, § 1º, I e II
+>
+> > [!question]- 11/12 17:29 · Direito Previdenciário · Treino de vinculação de receita à assistência social pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — só Estados e DF podem vincular até 0,5% da RTL
+> > O Município Épsilon aprovou uma lei que vincula 0,5% da sua receita tributária líquida a um programa de apoio à inclusão e promoção social, com base na autorização dada pela CF para a assistência social. Diante desse cenário, é **correto** afirmar que
+> >
+> > (A) <mark style="background:#affad1">a autorização constitucional para essa vinculação alcança Estados e DF, e não Municípios.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a vinculação é válida, porque a autorização alcança todos os entes federativos até 0,5%.</mark>
+> > (C) a vinculação é válida, desde que os recursos paguem os servidores do programa.
+> > (D) a vinculação é obrigatória para os Municípios, no mínimo de 0,5%.
+> > (E) a vinculação é válida, mas limitada a 0,05% da receita tributária líquida.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A CF ==faculta== a vinculação de até <span class="g-num">0,5% da receita tributária líquida</span> à inclusão social só <span class="g-comp">aos Estados e ao Distrito Federal</span>. Município não está na autorização. **(B)** estende a faculdade a todos os entes.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (P1, item 7): o sujeito é Estado e DF, e o uso não pode ser pessoal, dívida nem custeio fora do programa.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 204, parágrafo único
+> > > É facultado aos Estados e ao Distrito Federal vincular a programa de apoio à inclusão e promoção social até cinco décimos por cento de sua receita tributária líquida (...)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:73` e `:158` · CF, art. 204, parágrafo único
+>
+> > [!question]- 11/12 17:29 · Direito Previdenciário · Treino de iniciativa privada na saúde pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — vedada subvenção a lucrativas; capital estrangeiro só com lei
+> > Sobre a participação da iniciativa privada na assistência à saúde, é **correto** afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é permitida a destinação de recursos públicos para subvenções a instituições privadas com fins lucrativos que atendam pelo SUS.</mark>
+> > (B) as instituições privadas participam do SUS de forma substitutiva, com preferência para as que têm fins lucrativos.
+> > (C) a comercialização de sangue e derivados é permitida, nas condições fixadas em lei.
+> > (D) a participação de empresas ou capitais estrangeiros na assistência à saúde é livre, como para qualquer empresa privada.
+> > (E) <mark style="background:#affad1">a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde é vedada, salvo nos casos previstos em lei.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O art. 199 tem ==três vedações==: recurso público para auxílio ou subvenção a instituição privada <span class="g-cond">com fins lucrativos</span>; capital estrangeiro na saúde, <span class="g-cond">salvo nos casos previstos em lei</span>; e qualquer comercialização de órgãos, sangue e derivados. **(A)** é a primeira vedação invertida: atender pelo SUS não libera subvenção à lucrativa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | Participação no SUS | complementar, por contrato de direito público ou convênio; preferência para filantrópicas e sem fins lucrativos |
+> > > | Subvenção a lucrativa | vedada |
+> > > | Capital estrangeiro | vedado, salvo casos previstos em lei |
+> > > | Órgãos, sangue e derivados | vedada qualquer comercialização |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (P1, item 4): as vedações do art. 199 trocam de lugar.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 199, §§ 2º e 3º
+> > > § 2º É vedada a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos.
+> > > § 3º É vedada a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, salvo nos casos previstos em lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:68` e `:113–116` · CF, art. 199, §§ 1º a 4º
+>
+> > [!question]- 11/12 17:52 · Direito Previdenciário · Treino de critérios diferenciados de aposentadoria no RGPS pela /aula (drill, item ilustrativo, sem lastro de prova) — faltou a vedação por categoria ou ocupação
+> > Complete: a CF veda critérios diferenciados para aposentadoria no RGPS, mas permite, por **lei complementar**, idade e tempo de contribuição distintos **exclusivamente** para os segurados ________ e para os que exercem a atividade ________. Não vale caracterizar o direito por ________.
+> >
+> > **Marquei:** 🟥 deficientes / nocivas / (em branco) · **Gabarito:** 🟩 com deficiência / efetiva exposição a agentes nocivos / categoria profissional ou ocupação
+> >
+> > > [!success] ✅ Resposta — com deficiência / efetiva exposição a agentes nocivos / categoria profissional ou ocupação
+> > > As duas ressalvas você acertou (com deficiência e efetiva exposição a agentes nocivos). Ficou em branco o terceiro ponto: ==vedada a caracterização por categoria profissional ou ocupação==. O direito vem da <span class="g-cond">exposição comprovada</span>, não da profissão.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceira vez no ponto hoje (P1 item 14, lote 1 item 1): agora só faltou a vedação por categoria.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:78` e `:126` · CF, art. 201, § 1º, II
+
 ### 08/12
 
 > [!calendar]- 📅 08/12/2026 (7 dúvidas · clique para expandir)

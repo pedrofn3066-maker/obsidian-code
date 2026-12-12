@@ -29,6 +29,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 11/12
+
+> [!calendar]- 📅 11/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 11/12 19:29 · Direito Constitucional · Treino de legitimados da ADI pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — Governador precisa de pertinência temática
+> > Sobre quem pode propor ADI no STF, analise as afirmativas:
+> > I. O Procurador-Geral de Justiça do Estado pode propor ADI no STF contra lei estadual, porque chefia o Ministério Público local.
+> > II. O Conselho Federal da OAB é legitimado universal e não precisa demonstrar pertinência temática.
+> > III. O Governador de Estado precisa demonstrar pertinência temática.
+> > Está **correto** apenas o que se afirma em:
+> >
+> > (A) I.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">II.</mark>
+> > (C) I e II.
+> > (D) <mark style="background:#affad1">II e III.</mark>
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O art. 103 tem dois grupos. ==Universais== (sem pertinência): Presidente, Mesas do Senado e da Câmara, PGR, Conselho Federal da OAB, partido com representação no Congresso. ==Especiais== (com <span class="g-cond">pertinência temática</span>): Mesa de Assembleia, ==Governador== e confederação sindical ou entidade de classe nacional. A III está certa; **(B)** descartou-a. A I está errada: o PGJ não está no rol.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Universais | Especiais (pertinência temática) |
+> > > | --- | --- |
+> > > | Presidente, Mesas do SF e da CD, PGR, CF da OAB, partido no CN | Mesa de AL/CLDF, Governador, confederação sindical, entidade de classe nacional |
+> >
+> > > [!tip] 💡 Macete
+> > > Especiais = 'os de fora de Brasília': Assembleia, Governador e entidades.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:4430-4431` · CF, art. 103, I a IX (Planalto)
+
 ### 07/12
 
 > [!calendar]- 📅 07/12/2026 (7 dúvidas · clique para expandir)

@@ -8,6 +8,20 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/12
+
+> [!question]- 11/12/2026 · P1 - Direito Constitucional · Governador precisa de pertinência temática (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> ADI/ADC: ==universais== (Presidente, Mesas do SF e da CD, PGR, OAB federal, partido) × ==especiais== com <span class="g-cond">pertinência temática</span> (Mesa de AL, ==Governador==, confederação e entidade de classe nacional). PGJ fica de fora.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Universais | Especiais (pertinência temática) |
+> > | --- | --- |
+> > | Presidente, Mesas do SF e da CD, PGR, CF da OAB, partido no CN | Mesa de AL/CLDF, Governador, confederação sindical, entidade de classe nacional |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md:4430-4431` · CF, art. 103, I a IX (Planalto)
+
 ### 07/12
 
 > [!question]- 07/12/2026 · P1 - Direito Constitucional · Município suplementa (art. 30, II); competência plena é dos Estados (art. 24, § 3º) (análise enxuta do lote R3 da /revisao)

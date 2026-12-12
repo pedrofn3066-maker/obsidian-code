@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "7"
 situacao: ainda errando
-volta_em: 2026-12-09
+volta_em: 2026-12-12
 erros_heading: 1
 ---
 # benefício assistencial: só valor nominal garantido

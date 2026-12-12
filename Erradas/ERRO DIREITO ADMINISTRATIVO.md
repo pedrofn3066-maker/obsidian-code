@@ -37,6 +37,89 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 11/12
+
+> [!calendar]- 📅 11/12/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 11/12 19:29 · Direito Administrativo · Treino de formalização dos contratos pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — negociação com remanescentes pode passar do preço do adjudicatário
+> > Terminado o pregão no Município Gama, a sociedade vencedora não assina o contrato no prazo do edital. À luz da Lei nº 14.133/2021, é **correto** afirmar que a Administração:
+> >
+> > (A) deve convocar o segundo colocado, que fica sujeito às mesmas sanções do vencedor se recusar.
+> > (B) pode convocar os remanescentes, na ordem de classificação, para contratar nas condições das propostas de cada um.
+> > (C) deve anular a licitação e fazer novo certame, sem poder convocar os remanescentes.
+> > (D) <mark style="background:#affad1">pode convocar os remanescentes, na ordem, nas condições do vencedor; se nenhum aceitar, pode negociar com eles preço melhor, ainda que acima do adjudicado.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">pode convocar os remanescentes nas condições do vencedor, mas a negociação posterior não pode passar do preço do adjudicatário.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A escada tem dois degraus: 1º) convocar os remanescentes, na ordem, ==nas condições do vencedor== (faculdade); 2º) se nenhum aceitar, ==negociar preço melhor com eles==, <span class="g-cond">mesmo que acima do preço do adjudicatário</span>, respeitado o valor estimado. **(E)** inverte o teto: o limite é o orçamento estimado, não o preço do vencedor.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O teto da negociação é o valor estimado da licitação, não o preço do adjudicatário (é o 'erro clássico' da lupa).
+> >
+> > > [!quote]- 📜 Texto literal — art. 90, § 4º, I, Lei 14.133/2021
+> > > I - convocar os licitantes remanescentes para negociação, na ordem de classificação, com vistas à obtenção de preço melhor, mesmo que acima do preço do adjudicatário;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:4834` e `:4897` · Lei 14.133/2021, art. 90, § 4º, I (PDF p. 3)
+>
+> > [!question]- 11/12 19:29 · Direito Administrativo · Treino de formalização dos contratos pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — entrega imediata sem obrigação futura dispensa o termo em qualquer valor
+> > A autarquia federal Delta compra 300 notebooks por pregão, por R$ 1,2 milhão. A entrega é integral em 10 dias, sem assistência técnica nem outra obrigação futura do fornecedor. À luz da Lei nº 14.133/2021, é **correto** afirmar que:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o termo de contrato é obrigatório, porque a substituição só cabe nas contratações até o valor da dispensa.</mark>
+> > (B) o ajuste pode ser verbal, por se tratar de compra com entrega imediata.
+> > (C) o termo só pode ser substituído por nota de empenho, e apenas se o valor não passar do teto do contrato verbal.
+> > (D) substituir o termo de contrato afasta as cláusulas necessárias do contrato.
+> > (E) <mark style="background:#affad1">o termo de contrato pode ser substituído por outro instrumento hábil, como nota de empenho ou autorização de compra, qualquer que seja o valor.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O termo de contrato é a regra, mas há ==duas portas de saída== independentes: (I) dispensa em razão de valor e (II) compra com ==entrega imediata e integral, sem obrigações futuras==, <span class="g-cond">independentemente de seu valor</span>. **(A)** junta as duas portas numa só, como se o valor da dispensa limitasse também o inciso II. Reincidência: mesmo ponto errado em 30/11.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Hipótese | Limite de valor | Forma |
+> > > | --- | --- | --- |
+> > > | Dispensa por valor (art. 95, I) | o da dispensa | instrumento substituto |
+> > > | Entrega imediata e integral, sem obrigação futura (art. 95, II) | nenhum | instrumento substituto |
+> > > | Contrato verbal (art. 95, § 2º) | pronto pagamento até o teto | verbal |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O inciso II não tem teto: 'independentemente de seu valor'. Reincidente (30/11).
+> >
+> > > [!quote]- 📜 Texto literal — art. 95, I e II, Lei 14.133/2021
+> > > I - dispensa de licitação em razão de valor;
+> > > II - compras com entrega imediata e integral dos bens adquiridos e dos quais não resultem obrigações futuras, inclusive quanto a assistência técnica, independentemente de seu valor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:4840` e `:4961-4964` · Lei 14.133/2021, art. 95 (PDF p. 3)
+>
+> > [!question]- 11/12 19:29 · Direito Administrativo · Treino de divulgação no PNCP pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — 20 dias úteis na licitação, 10 na contratação direta; urgência vale desde a assinatura
+> > Em 2 de março, o Estado Sigma assina um contrato emergencial por dispensa (urgência) e um contrato que resultou de concorrência. Sobre a divulgação no PNCP, é **correto** afirmar que:
+> >
+> > (A) os dois só produzem efeitos depois de divulgados, e a divulgação deve ocorrer em 10 dias úteis da assinatura.
+> > (B) <mark style="background:#affad1">o emergencial vale desde a assinatura, mas tem de ser divulgado em 10 dias úteis, sob pena de nulidade; o da concorrência, em 20 dias úteis, como condição de eficácia.</mark>
+> > (C) o emergencial dispensa a divulgação no PNCP; o da concorrência tem de ser divulgado em 20 dias úteis.
+> > (D) a divulgação no PNCP só dá publicidade e não interfere na eficácia de nenhum dos dois contratos.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">o emergencial vale desde a assinatura e deve ser divulgado em 20 dias úteis; o da concorrência, em 10 dias úteis.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Divulgar no PNCP é ==condição de eficácia==. Prazo maior para o procedimento maior: <span class="g-prazo">20 dias úteis</span> na licitação, <span class="g-prazo">10 dias úteis</span> na contratação direta. Na urgência, a eficácia começa na assinatura, mas a publicação segue os mesmos prazos, sob pena de nulidade. **(E)** acertou a urgência e inverteu 20 e 10.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar 20 por 10: licitação (mais longa) = 20; contratação direta = 10.
+> >
+> > > [!tip] 💡 Macete
+> > > Licitação tem mais gente, leva mais tempo: 20. Direta é direta: 10.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:4839` · Lei 14.133/2021, art. 94, caput e § 1º (PDF p. 3)
+
 ### 04/12
 
 > [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)

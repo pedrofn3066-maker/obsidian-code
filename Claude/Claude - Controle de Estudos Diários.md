@@ -28,6 +28,8 @@ tags:
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
 >   * **Assunto:** termo inicial do prazo do REPEX (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** área aquática só no porto; fronteira e aeroporto só terrestre (lote P2 da /slot S3 (aquecimento)).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
 > * **Matéria:** [[Claude - P1 - Direito Empresarial|P1 - Direito Empresarial]]
 >   * **Assunto:** SEM e empresa pública fora da Lei 11.101 (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta).
@@ -36,6 +38,52 @@ tags:
 > * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
 >   * **Assunto:** potência 1-β × confiança 1-α (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** capital estrangeiro na saúde só nos casos previstos em lei (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** vinculação de até 0,5% da RTL é facultativa; vedado pagar pessoal (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** requisitos diferentes para o viúvo ferem a isonomia (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** conversão de especial em comum só até a EC 103/2019 (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** só deficiência e exposição efetiva a agentes nocivos, por LC (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** as duas ressalvas: deficiência e exposição efetiva (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** só Estados e DF podem vincular até 0,5% da RTL (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** vedada subvenção a lucrativas; capital estrangeiro só com lei (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+>   * **Assunto:** faltou a vedação por categoria ou ocupação (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
+>   * **Assunto:** produtividade é absoluta; custo de oportunidade é comparativa (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** Smith não explica o país melhor em tudo (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** diferença tecnológica é a base de Ricardo (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** H-O assume tecnologia idêntica e ignora escala (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** diferenças + economias de escala (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** escala explica comércio entre iguais, intraindústria (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** mais diversidade e comércio intraindústria (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** Da Balança Comercial é de Hume; Smith é Riqueza das Nações (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** negociação com remanescentes pode passar do preço do adjudicatário (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
+>   * **Assunto:** entrega imediata sem obrigação futura dispensa o termo em qualquer valor (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+>   * **Assunto:** 20 dias úteis na licitação, 10 na contratação direta; urgência vale desde a assinatura (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Governador precisa de pertinência temática (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
 
 > [!calendar]- 📅 10/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]

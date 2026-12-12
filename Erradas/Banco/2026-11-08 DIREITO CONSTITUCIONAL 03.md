@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "L2"
-situacao: ainda errando
-volta_em: 2026-12-08
+situacao: acertou depois
+volta_em: 2026-12-13
 erros_heading: 2
 ---
 # reserva de plenário dispensada quando o STF ou o Plenário do tribunal já decidiu a questão

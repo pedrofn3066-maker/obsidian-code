@@ -20,7 +20,7 @@ tags:
 
 ### 11/12
 
-> [!calendar]- 📅 11/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 11/12/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 11/12 15:05 · LEGISLAÇÃO ADUANEIRA · Treino de REPEX pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — termo inicial do prazo do REPEX
 > > A Petrol Sul, habilitada pela RFB e autorizada pela ANP, admitiu óleo diesel no REPEX. Sobre o prazo e a extinção do regime, é correto afirmar que:
 > >
@@ -44,6 +44,35 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]]
 > > > **Fonte:** MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466
+>
+> > [!question]- 11/12 17:37 · Legislação Aduaneira · Treino de zona primária pela /slot S3 (aquecimento) (estilo FGV, item ilustrativo, sem lastro de prova) — área aquática só no porto; fronteira e aeroporto só terrestre
+> > Na demarcação da zona primária pela autoridade aduaneira local, é correto afirmar que
+> >
+> > (A) nos aeroportos alfandegados, a zona primária abrange a área terrestre ou aquática.
+> > (B) as zonas de processamento de exportação integram a zona primária para todos os efeitos.
+> > (C) <mark style="background:#affad1">nos portos alfandegados, a zona primária abrange área terrestre ou aquática, contínua ou descontínua.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">nos pontos de fronteira alfandegados, a zona primária abrange área terrestre ou aquática contínua.</mark>
+> > (E) as águas territoriais e o espaço aéreo integram a zona primária.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Só o ==porto== tem zona primária ==terrestre ou aquática, contínua ou descontínua==. Aeroporto e ponto de fronteira: só <span class="g-cond">área terrestre</span>. A D estendeu ao ponto de fronteira o "aquática" que é exclusivo do porto. Águas territoriais e espaço aéreo são zona secundária; ZPE é zona primária só para efeito de controle.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (08/12 e 09/12): o adjetivo "aquática" migra do porto para aeroporto ou fronteira.
+> >
+> > > [!tip] 💡 Macete
+> > > Água só onde tem navio: porto.
+> >
+> > > [!quote]- 📜 Texto literal — RA, art. 3º, I
+> > > a) a área terrestre ou aquática, contínua ou descontínua, nos portos alfandegados;
+> > > b) a área terrestre, nos aeroportos alfandegados; e
+> > > c) a área terrestre, que compreende os pontos de fronteira alfandegados
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:215 e :239; PDF Estratégia Aduaneira, p. 34
 
 ### 10/12
 

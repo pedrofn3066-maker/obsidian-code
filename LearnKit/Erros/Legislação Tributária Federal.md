@@ -26,16 +26,6 @@ O | (D) são isentas, por decorrerem de delegação de serviço público. |
 O | (E) são tributadas exclusivamente na fonte, pelo cartório e pelo comitente. |
 I | Você marcou E; gabarito B. Causa: chute. Tabelião e leiloeiro público não remunerados pelo erário têm renda de trabalho não assalariado: vai obrigatoriamente ao IRPF, com carnê-leão e livro-caixa, sem opção por lucro real ou presumido. **(E)** erra: não há tributação exclusiva na fonte; quem recebe de pessoa física recolhe pelo carnê-leão. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1336` e `:1344` · RIR/2018, art. 38, IV e V. [[P2 - Legislação Tributária Federal#IRPF]] |
 
-^learnkit-957575198
-T | 07/12 23:00 · exportação por conta e ordem: prazo de 30 dias da contratação |
-MCQ | A Indústria Sigma contrata a Trading Alfa para exportar seus produtos **por conta e ordem**. Diante desse cenário, para efeitos fiscais, é **correto** afirmar que |
-A | (E) Sigma é considerada exportadora, desde que a exportação ocorra em 30 dias da contratação da trading. |
-O | (A) a trading é sempre a exportadora, e Sigma perde a imunidade. |
-O | (B) a imunidade se comprova com a nota fiscal de saída para a trading. |
-O | (C) Sigma é considerada exportadora, desde que a exportação ocorra em até 90 dias da contratação. |
-O | (D) a data da exportação é a da contratação da trading. |
-I | Você marcou C; gabarito E. Causa: chute. Na exportação por conta e ordem, para efeitos fiscais o exportador é o produtor ou revendedor que contratou a trading, como se o produto saísse imune dele, desde que a exportação ocorra em 30 dias da contratação. A data da exportação é a da declaração de exportação. **(C)** troca o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:209` · RIPI, art. 19-A. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
-
 ^learnkit-801908398
 T | 07/12 23:00 · notário e registrador: pessoa física, carnê-leão e livro-caixa (reincidente) |
 MCQ | Sobre a tributação do notário e do registrador não remunerados pelos cofres públicos, é **correto** afirmar que |

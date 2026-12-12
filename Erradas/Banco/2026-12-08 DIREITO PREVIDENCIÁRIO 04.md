@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
 situacao: acertou depois
-volta_em: 2026-12-11
+volta_em: 2026-12-13
 erros_heading: 1
 ---
 # receitas locais da seguridade ficam no orçamento do ente, não no da União

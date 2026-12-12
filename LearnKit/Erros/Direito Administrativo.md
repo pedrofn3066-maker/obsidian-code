@@ -293,6 +293,15 @@ O | (C) 15 dias úteis. |
 O | (E) 35 dias úteis. |
 I | Você marcou E; gabarito D. Causa: chute. O par do art. 55, II vale para serviços e obras julgados por menor preço ou maior desconto: comum 10 dias úteis; especial 25 dias úteis, inclusive obra especial de engenharia. **(E)** voltou ao 35, que é da semi-integrada e das hipóteses residuais (e da técnica e preço, inciso IV). Maior desconto tem o mesmo prazo do menor preço. Fonte: `MATERIAS/P1 - Direito Administrativo.md:3306-3309` (Lei 14.133/2021, art. 55, II, a, b e d). [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] |
 
+T | 30/11 21:06 · Entrega imediata dispensa termo de contrato qualquer que seja o valor; contrato verbal só vale em pronto pagamento até o teto |
+MCQ | Um órgão estadual adquiriu equipamentos laboratoriais no valor de R$ 280.000,00, por pregão eletrônico, para entrega imediata e integral em 15 dias, sem obrigações futuras nem assistência técnica. Paralelamente, contratou verbalmente serviço de manutenção elétrica de pronto pagamento no valor de R$ 80.000,00 em regime de adiantamento. À luz da Lei nº 14.133/2021 (arts. 95 e ss.), quanto à formalização: |
+A | (B) na compra dos equipamentos, o termo de contrato pode ser substituído por nota de empenho ou ordem de fornecimento, independentemente do valor; já o contrato verbal é nulo e de nenhum efeito. |
+O | (A) ambos os ajustes exigem obrigatoriamente instrumento formal de contrato, pois superam o limite da dispensa em razão do valor. |
+O | (C) na compra dos equipamentos, a substituição do termo de contrato é vedada pelo valor envolvido; o contrato verbal de pronto pagamento é válido por estar em regime de adiantamento. |
+O | (D) apenas a contratação de obras admite substituição do instrumento contratual por carta-contrato ou nota de empenho, sendo válido o contrato verbal até o limite da dispensa de serviços comuns. |
+O | (E) na compra, a substituição só é válida até R$ 100.000,00; o contrato verbal pode ser convalidado por simples apostila após a liquidação da despesa. |
+I | Você marcou C; gabarito B. Causa: chute. Pelo art. 95, II, o termo de contrato pode ser substituído por nota de empenho ou ordem de fornecimento nas compras com entrega imediata e integral (sem obrigações futuras, inclusive assistência técnica), independentemente de seu valor — logo vale para os R$ 280 mil. Já o contrato verbal é nulo e de nenhum efeito (art. 95, § 2º), salvo pequenas compras ou pronto pagamento de até R$ 10.000,00 (R$ 13.098,41 atualizado), nunca R$ 80 mil. A (C) inverteu os dois tetos: inventou teto para a entrega imediata (que não tem teto) e esqueceu o teto do contrato verbal. Fonte: MATERIAS/P1 - Direito Administrativo.md:3943, 4066, 4068. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
+
 ^learnkit-125225913
 T | 30/11 21:06 · Serviços e fornecimentos contínuos (incl. software) têm prazo inicial de até 5 anos |
 MCQ | Determinado órgão público estadual pretende celebrar contrato administrativo para fornecimento de plataforma de segurança cibernética com suporte técnico contínuo e especializado 24x7 pelo prazo inicial de 36 meses. De acordo com a Lei nº 14.133/2021 (art. 106), esse prazo de vigência inicial é |
@@ -302,3 +311,30 @@ O | (B) ilegal, pois a contratação de serviços e fornecimentos contínuos é 
 O | (C) legal apenas se houver investimento permanente do contratado reversível ao patrimônio público, caso em que o limite é de 36 meses. |
 O | (D) legal apenas por dispensa de licitação com fundamento no art. 75, vedado na modalidade pregão ou concorrência. |
 I | Você marcou C; gabarito E. Causa: chute. Nos termos do art. 106 da Lei nº 14.133/2021, a Administração pode celebrar contratos de serviços e fornecimentos contínuos com prazo inicial de até 5 anos (prorrogáveis sucessivamente até 10 anos pelo art. 107), aplicando-se expressamente ao aluguel de equipamentos e à utilização de programas de informática (§ 2º). Logo, 36 meses (3 anos) cabe perfeitamente. A (C) misturou com contrato que gera receita ou de eficiência com investimento (art. 110, II), cujo prazo vai até 35 anos (não 36 meses) e exige benfeitorias permanentes reversíveis. Fonte: MATERIAS/P1 - Direito Administrativo.md:4195, 4250, 4255 · 107462548:Q21. [[P1 - Direito Administrativo#Duração e execução dos contratos (arts. 105 a 123)]] |
+
+T | 11/12 19:29 · negociação com remanescentes pode passar do preço do adjudicatário |
+MCQ | Terminado o pregão no Município Gama, a sociedade vencedora não assina o contrato no prazo do edital. À luz da Lei nº 14.133/2021, é **correto** afirmar que a Administração: |
+A | (D) pode convocar os remanescentes, na ordem, nas condições do vencedor; se nenhum aceitar, pode negociar com eles preço melhor, ainda que acima do adjudicado. |
+O | (A) deve convocar o segundo colocado, que fica sujeito às mesmas sanções do vencedor se recusar. |
+O | (B) pode convocar os remanescentes, na ordem de classificação, para contratar nas condições das propostas de cada um. |
+O | (C) deve anular a licitação e fazer novo certame, sem poder convocar os remanescentes. |
+O | (E) pode convocar os remanescentes nas condições do vencedor, mas a negociação posterior não pode passar do preço do adjudicatário. |
+I | Você marcou E; gabarito D. A escada tem dois degraus: 1º) convocar os remanescentes, na ordem, nas condições do vencedor (faculdade); 2º) se nenhum aceitar, negociar preço melhor com eles, mesmo que acima do preço do adjudicatário, respeitado o valor estimado. **(E)** inverte o teto: o limite é o orçamento estimado, não o preço do vencedor. Fonte: `MATERIAS/P1 - Direito Administrativo.md:4834` e `:4897` · Lei 14.133/2021, art. 90, § 4º, I (PDF p. 3). [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
+
+T | 11/12 19:29 · entrega imediata sem obrigação futura dispensa o termo em qualquer valor |
+MCQ | A autarquia federal Delta compra 300 notebooks por pregão, por R$ 1,2 milhão. A entrega é integral em 10 dias, sem assistência técnica nem outra obrigação futura do fornecedor. À luz da Lei nº 14.133/2021, é **correto** afirmar que: |
+A | (E) o termo de contrato pode ser substituído por outro instrumento hábil, como nota de empenho ou autorização de compra, qualquer que seja o valor. |
+O | (A) o termo de contrato é obrigatório, porque a substituição só cabe nas contratações até o valor da dispensa. |
+O | (B) o ajuste pode ser verbal, por se tratar de compra com entrega imediata. |
+O | (C) o termo só pode ser substituído por nota de empenho, e apenas se o valor não passar do teto do contrato verbal. |
+O | (D) substituir o termo de contrato afasta as cláusulas necessárias do contrato. |
+I | Você marcou A; gabarito E. Causa: chute. O termo de contrato é a regra, mas há duas portas de saída independentes: (I) dispensa em razão de valor e (II) compra com entrega imediata e integral, sem obrigações futuras, independentemente de seu valor. **(A)** junta as duas portas numa só, como se o valor da dispensa limitasse também o inciso II. Reincidência: mesmo ponto errado em 30/11. Fonte: `MATERIAS/P1 - Direito Administrativo.md:4840` e `:4961-4964` · Lei 14.133/2021, art. 95 (PDF p. 3). [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
+
+T | 11/12 19:29 · 20 dias úteis na licitação, 10 na contratação direta; urgência vale desde a assinatura |
+MCQ | Em 2 de março, o Estado Sigma assina um contrato emergencial por dispensa (urgência) e um contrato que resultou de concorrência. Sobre a divulgação no PNCP, é **correto** afirmar que: |
+A | (B) o emergencial vale desde a assinatura, mas tem de ser divulgado em 10 dias úteis, sob pena de nulidade; o da concorrência, em 20 dias úteis, como condição de eficácia. |
+O | (A) os dois só produzem efeitos depois de divulgados, e a divulgação deve ocorrer em 10 dias úteis da assinatura. |
+O | (C) o emergencial dispensa a divulgação no PNCP; o da concorrência tem de ser divulgado em 20 dias úteis. |
+O | (D) a divulgação no PNCP só dá publicidade e não interfere na eficácia de nenhum dos dois contratos. |
+O | (E) o emergencial vale desde a assinatura e deve ser divulgado em 20 dias úteis; o da concorrência, em 10 dias úteis. |
+I | Você marcou E; gabarito B. Divulgar no PNCP é condição de eficácia. Prazo maior para o procedimento maior: 20 dias úteis na licitação, 10 dias úteis na contratação direta. Na urgência, a eficácia começa na assinatura, mas a publicação segue os mesmos prazos, sob pena de nulidade. **(E)** acertou a urgência e inverteu 20 e 10. Fonte: `MATERIAS/P1 - Direito Administrativo.md:4839` · Lei 14.133/2021, art. 94, caput e § 1º (PDF p. 3). [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |

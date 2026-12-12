@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/12
+
+> [!question]- 11/12/2026 · P1 - Direito Administrativo · negociação com remanescentes pode passar do preço do adjudicatário (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Remanescente: 1º degrau nas ==condições do vencedor==; se ninguém topar, 2º degrau = ==negociação==, que pode ficar <span class="g-cond">acima do preço do adjudicatário</span>, limitada ao valor estimado. Quem recusa no 2º degrau não sofre sanção.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] — `MATERIAS/P1 - Direito Administrativo.md:4834` e `:4897` · Lei 14.133/2021, art. 90, § 4º, I (PDF p. 3)
+
+> [!question]- 11/12/2026 · P1 - Direito Administrativo · entrega imediata sem obrigação futura dispensa o termo em qualquer valor (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Art. 95: termo obrigatório, salvo ==dispensa por valor== ou ==entrega imediata e integral sem obrigação futura== (<span class="g-cond">qualquer valor</span>). Verbal é outra coisa: só pronto pagamento até o teto. Valor alto + entrega imediata = nota de empenho basta.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hipótese | Limite de valor | Forma |
+> > | --- | --- | --- |
+> > | Dispensa por valor (art. 95, I) | o da dispensa | instrumento substituto |
+> > | Entrega imediata e integral, sem obrigação futura (art. 95, II) | nenhum | instrumento substituto |
+> > | Contrato verbal (art. 95, § 2º) | pronto pagamento até o teto | verbal |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] — `MATERIAS/P1 - Direito Administrativo.md:4840` e `:4961-4964` · Lei 14.133/2021, art. 95 (PDF p. 3)
+
+> [!question]- 11/12/2026 · P1 - Direito Administrativo · 20 dias úteis na licitação, 10 na contratação direta; urgência vale desde a assinatura (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> PNCP = ==condição de eficácia==: <span class="g-prazo">20 dias úteis</span> (licitação) × <span class="g-prazo">10 dias úteis</span> (contratação direta). Urgência: ==eficaz na assinatura==, publica nos mesmos prazos sob pena de nulidade.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] — `MATERIAS/P1 - Direito Administrativo.md:4839` · Lei 14.133/2021, art. 94, caput e § 1º (PDF p. 3)
+
 ### 04/12
 
 > [!question]- 04/12/2026 · P1 - Direito Administrativo · tributo superveniente altera preços para mais ou para menos, se comprovada repercussão (análise enxuta do lote R3 da /revisao)

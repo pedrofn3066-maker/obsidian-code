@@ -18,9 +18,9 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-12-10
-erros_heading: 4
+situacao: dominado
+volta_em: 2026-12-18
+erros_heading: 5
 ---
 # PGJ não está no art. 103; lei municipal não é objeto de ADI
 

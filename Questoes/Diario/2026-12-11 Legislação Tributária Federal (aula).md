@@ -9,9 +9,11 @@ assuntos:
   - "IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)"
   - "IPI: atacadista de empresa interligada (RIPI, art. 10)"
   - "IPI: industrial que revende bens de produção e bebidas frias (RIPI, art. 9º, § 6º e XVI a XVIII)"
+  - "IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)"
+  - "IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)"
 slot:
-total: 8
-acertos: 5
+total: 10
+acertos: 7
 tempo_min:
 erro_tipo: excecao
 banca: FGV

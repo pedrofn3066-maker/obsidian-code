@@ -40,14 +40,14 @@ status: esqueleto
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Escopo e fundamentos (`1.1`, p. 3–4, `só pelo PDF`):** o comércio internacional compreende toda circulação de **bens e serviços** entre fronteiras (compra e venda, aluguel, *leasing*, doação, financiamento, consignação).
-  - **2 motivos básicos (Paul Krugman):** *(1)* **diferenças entre países** (especialização no que fazem melhor); e *(2)* **economias de escala** (produção em maior escala e mais eficiente pela especialização).
+  - **2 motivos básicos (Paul Krugman):** *(1)* **diferenças entre países** (<mark style="background:rgba(255,0,0,0.25)">especialização no que fazem melhor</mark>); e *(2)* **economias de escala** (produção em maior escala e mais eficiente pela especialização).
   - **Economia política da política comercial (Krugman):** governos enfrentam o dilema entre proteger a indústria nacional e beneficiar consumidores com produtos mais baratos; para Krugman, <mark>conflitos de interesses DENTRO das nações impactam mais a política comercial do que conflitos ENTRE nações</mark> (peso do *lobby* setorial).
 - **Mercantilismo × Livre-Cambismo (`1.2`, p. 6–7):**
   - **Mercantilismo (séc. XV–XVIII):** Estado protecionista e intervencionista; riqueza medida pelo **acúmulo de metais preciosos (ouro e prata)** e por **superávits na balança comercial** (`X > M`).
-  - **Pensamento liberal / livre-cambismo:** inaugurado por **David Hume** (*Da Balança Comercial*, 1758) e **Adam Smith** (*A Riqueza das Nações*, **1776**) — mercados autorregulam-se ("mão invisível"), fonte da riqueza é o **trabalho** e o comércio livre promove divisão internacional do trabalho mais eficiente. Papel do Estado em Smith: preservar justiça, defesa nacional, impedir monopólios e realizar atividades essenciais sem interesse privado.
+  - **Pensamento liberal / livre-cambismo:** <mark style="background:rgba(255,0,0,0.25)">inaugurado por</mark> **David Hume** (*Da Balança Comercial*, 1758) e **Adam Smith** (*A Riqueza das Nações*, **1776**) — mercados autorregulam-se ("mão invisível"), fonte da riqueza é o **trabalho** e o comércio livre promove divisão internacional do trabalho mais eficiente. Papel do Estado em Smith: preservar justiça, defesa nacional, impedir monopólios e realizar atividades essenciais sem interesse privado.
 - **Teoria das Vantagens Absolutas — Adam Smith (p. 7–9):**
   - **Núcleo:** cada país deve se especializar e exportar os bens que produz com <mark>maior eficiência absoluta (menor custo unitário / menor quantidade de trabalho por unidade)</mark>, trocando o excedente e aumentando o bem-estar global.
-  - **2 limites críticos:** *(i)* **não explica** o comércio quando um país possui vantagem absoluta na produção de **todos** os bens; *(ii)* considera o **trabalho** como único fator determinante do custo (ignora capital, matéria-prima, terra).
+  - **2 limites críticos:** *(i)* **não explica** <mark style="background:rgba(255,0,0,0.25)">o comércio quando um país possui vantagem absoluta na produção de</mark> **todos** os bens; *(ii)* considera o **trabalho** como único fator determinante do custo (ignora capital, matéria-prima, terra).
 
 **Acréscimo do PDF de Economia (Estratégia, Economia e Finanças Públicas para Receita Federal, cap. 11 "Eficiência econômica: livre comércio", prof. Celso Natale, p. 6–8):**
 
@@ -66,7 +66,7 @@ status: esqueleto
 - **Teoria das Vantagens Comparativas / Custos Comparados — David Ricardo, 1817 (`1.2`, p. 10–15, `só pelo PDF`):**
   - **Grande mérito:** demonstrou que o comércio internacional é **mutuamente vantajoso mesmo quando um país tem vantagem absoluta na produção de TODOS os bens**.
   - **Critério:** cada país especializa-se e exporta os bens em que possui <mark>menor custo de oportunidade relativo</mark> (maior eficiência relativa) e importa aqueles em que é comparativamente menos eficiente. *(Obs.: vantagem comparativa refere-se a **produtos**, não a fatores de produção — CEBRASPE 2016.)*
-  - **Pressupostos do modelo ricardiano:** **modelo de único fator** (apenas a produtividade do **trabalho** — sem lucro, trabalhador recebe o valor de sua produção), **retornos constantes de escala** e **concorrência perfeita em todos os mercados** (`CNU 2024`).
+  - **Pressupostos do modelo ricardiano:** **modelo de único fator** (apenas a produtividade do **trabalho** — sem lucro, trabalhador recebe o valor de sua produção), **<mark style="background:rgba(255,0,0,0.25)">retornos constantes de escala</mark>** e **concorrência perfeita em todos os mercados** (`CNU 2024`).
 - **Salários relativos × Produtividade relativa (Krugman — p. 13–14):**
   - **Salário relativo:** salário/hora do país A ÷ salário/hora do país B.
   - **Produtividade relativa:** produção/hora do país A ÷ produção/hora do país B.
@@ -124,7 +124,7 @@ status: esqueleto
   - **Tese central:** <mark>cada país especializa-se e exporta bens intensivos no fator de produção RELATIVAMENTE abundante em seu território</mark> (e importa bens intensivos no fator relativamente escasso) — ex.: Brasil exporta soja (intensivo em terra) ou bens intensivos em trabalho; Alemanha/Japão exportam bens de alta tecnologia (intensivos em capital). Ao trocar bens, os países trocam indiretamente fatores de produção.
   - **Abundância relativa (oferta relativa):** existe comércio **mesmo quando um país tem maior dotação absoluta em TODOS os fatores de produção**!
 - **3 críticas ao modelo Heckscher-Ohlin (p. 31):**
-  1. Assume **tecnologia constante** (idêntica entre todos os países — não atribui comércio a diferenças tecnológicas!);
+  1. Assume **tecnologia constante** (<mark style="background:rgba(255,0,0,0.25)">idêntica entre todos os países</mark> — não atribui comércio a diferenças tecnológicas!);
   2. Não considera **economias de escala**;
   3. Ignora a **mobilidade internacional** dos fatores capital e tecnologia (e, por exigir dotações diferentes, não explica o comércio intenso entre países de estruturas produtivas semelhantes).
 
@@ -164,7 +164,7 @@ status: esqueleto
 - **Por que surgiram (`1.4`, p. 40–44, `só pelo PDF`):** explicam o intenso fluxo comercial observado na prática entre **países desenvolvidos / com estruturas produtivas e dotações de fatores semelhantes** (fenômeno inexplicável por Heckscher-Ohlin).
 - **1) Economias de escala via especialização (Paul Krugman — p. 40–41):**
   - **Conceito:** ganhos de escala (retornos crescentes) ocorrem quando o aumento dos fatores gera aumento **mais que proporcional** da produção (custo marginal decrescente → **redução de preços**, aumento da oferta e das possibilidades de comércio).
-  - Permitem comércio **mesmo entre países com dotações idênticas de fatores**, pois cada país especializa-se numa **variedade limitada** de produtos para ganhar escala.
+  - <mark style="background:rgba(255,0,0,0.25)">Permitem comércio</mark> **mesmo entre países com dotações idênticas de fatores**, pois cada país especializa-se numa **variedade limitada** de produtos para ganhar escala.
   - Geram dois padrões típicos:
     - **Comércio intraindústria:** troca de bens similares com diferenciação dentro do **mesmo setor industrial** (ex.: país A produz carros de luxo e importa populares de B; parcela expressiva do comércio mundial);
     - **Comércio intrafirma:** multinacional fragmenta sua própria cadeia produtiva em diversos países (ex.: componentes da Apple produzidos em diferentes países).
