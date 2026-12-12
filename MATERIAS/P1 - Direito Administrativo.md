@@ -86,6 +86,7 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
   - **Autotutela**: poder-dever da Administração de rever seus próprios atos, revogando os inoportunos/inconvenientes e anulando os ilegais (Súmulas 346 e 473 do STF).
   - **Segurança Jurídica / Proteção à Confiança Legítima**: vedação à aplicação retroativa de nova interpretação jurídica da norma pela Administração Pública (Lei 9.784/99, art. 2º, parágrafo único, XIII; LINDB, art. 24).
   - **Proporcionalidade e Razoabilidade**: adequação dos meios aos fins, necessidade da medida adotada e proporcionalidade em sentido estrito (vedação ao excesso de poder).
+- Cada princípio, com a teoria do PDF 1 e as questões FGV, está nos `###` abaixo: regime jurídico-administrativo, noções gerais, legalidade, impessoalidade, moralidade, publicidade e eficiência.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q3 (gab. C · oficial)
 > **Trecho usado:** "transparência como regra; sigilo é exceção estrita"
@@ -107,6 +108,243 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 > - [[P1 - Direito Administrativo#- Fontes do direito administrativo: doutrina e jurisprudência na formação do direito administrativo. Lei formal. Regulamentos administrativos, estatutos e regimentos; instruções; princípios gerais; tratados internacionais; costume.]]: a hierarquia das fontes e o papel das súmulas vinculantes decorrem do princípio da legalidade.
 > - [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]]: a distinção orgânica entre entidades diretas e indiretas concretiza o sentido formal da Administração.
 > - [[P1 - Direito Administrativo#- Ato administrativo e fatos da administração pública.]]: os princípios da autotutela, legalidade e moralidade regem a invalidação e convalidação dos atos.
+
+### Regime jurídico-administrativo: supremacia e indisponibilidade do interesse público
+- **Regime jurídico da Administração × regime jurídico-administrativo** (Di Pietro): o primeiro abrange todas as regras, de direito público **e** de direito privado, a que a Administração se submete; o segundo, só as que a colocam em posição de superioridade (verticalidade) perante o particular (PDF 1, p. 4–5).
+- A Administração pode estar sob regime de direito público ou de direito privado, mas a submissão ao privado **nunca é integral**: a estatal que explora atividade econômica segue o regime das empresas privadas (CF, art. 173, § 1º, II) e, mesmo assim, faz concurso e licita (PDF 1, p. 4–5).
+- **Prerrogativas** (supremacia do interesse público) × **sujeições** (indisponibilidade do interesse público), segundo Bandeira de Mello: de um lado, requisitar bens, alterar e rescindir contrato unilateralmente, aplicar sanções e medidas de polícia; de outro, licitar, fazer concurso e perseguir a finalidade pública. Di Pietro põe a **legalidade** no lugar da indisponibilidade como segundo pilar (PDF 1, p. 5–6).
+- **Supremacia** é implícita: decorre do sistema, não de um artigo. Aparece nos atributos do ato (presunção, imperatividade), nas cláusulas exorbitantes, no poder de polícia e nas intervenções na propriedade. **Não** se invoca quando a Administração age como Estado-empresário, nem em locação ou seguro; e impor restrição ao particular depende de lei (PDF 1, p. 26–28).
+- <mark style="background:#fff88f">Interesse público **primário** (o da coletividade) × **secundário** (o do Estado como pessoa jurídica, por exemplo arrecadar mais)</mark>: só o primário justifica restringir o particular (PDF 1, p. 18).
+- **Indisponibilidade**: a Administração só gere a coisa pública, cujo titular é o povo. Vale em **toda** atuação, inclusive na exploração econômica, onde a supremacia não vale. Desdobra-se no **poder-dever de agir** e na **inalienabilidade** dos direitos ligados ao interesse público: a concessão transfere só o exercício da atividade (PDF 1, p. 28–30).
+- Nenhum princípio é absoluto e **não há hierarquia** entre eles. O STF admite acordo e transação pela Administração quando forem o meio mais eficaz de atender a coletividade (RE 253.885/MG), o que relativiza a indisponibilidade (PDF 1, p. 10 e 29).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
+> - FGV, TJ-MT 2024 (Técnico Judiciário) → os instrumentos consensuais vêm da releitura da **indisponibilidade do interesse público**, princípio implícito (gab. E, p. 88).
+> - FGV, TRF1 2024 (Técnico Judiciário) → o interesse público **primário** é o objetivo finalístico da Administração, inclusive para ponderar com direitos fundamentais; a supremacia não é expressa e o secundário não prevalece sobre direito fundamental (gab. E, p. 100).
+
+### Princípios: noções gerais, expressos e implícitos
+- **Expresso ou implícito depende da norma de referência.** Se a questão não diz qual é, a régua é a CF: expressos são só os do art. 37, caput, o **LIMPE** (legalidade, impessoalidade, moralidade, publicidade e eficiência) (PDF 1, p. 8–9).
+- O LIMPE vale para a Administração **direta e indireta**, de **todos os Poderes e esferas**, inclusive as estatais de direito privado, o Ministério Público e os tribunais de contas (PDF 1, p. 9).
+- Princípio implícito na CF pode ser expresso em lei. A Lei 9.784/1999, art. 2º, traz finalidade, motivação, razoabilidade, proporcionalidade, ampla defesa, contraditório, segurança jurídica e interesse público; a Lei 14.133/2021, art. 5º, traz, entre outros, interesse público, probidade, igualdade, planejamento, transparência, eficácia, segregação de funções, vinculação ao edital, julgamento objetivo, competitividade, celeridade, economicidade e desenvolvimento nacional sustentável (PDF 1, p. 9).
+- Implícito não quer dizer "sem norma". O princípio pode decorrer de um expresso (finalidade, da impessoalidade), ter só a aplicação escrita (segurança jurídica, no art. 5º, XXXVI) ou decorrer do próprio Estado de Direito (supremacia) (PDF 1, p. 10).
+- **Não há hierarquia** entre princípios: o conflito aparente se resolve por ponderação no caso concreto (PDF 1, p. 10–11).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
+> - FGV, ALE-RO 2026 (Assistente Legislativo) e TJ-SC 2026 (Técnico Judiciário) → o princípio expresso na CF entre as opções é a **moralidade** (gab. E, p. 60; gab. E, p. 67).
+> - FGV, NAV Brasil 2026 (Advogado) → um expresso e um implícito, nessa ordem: **eficiência e segurança jurídica** (gab. B, p. 68).
+> - FGV, NAV Brasil 2026 (Operador de torre) → moralidade e publicidade são expressas e valem para a Administração direta **e indireta** (gab. D, p. 70).
+> - FGV, TJ-GO 2025 (Residente Jurídico) → a eficiência é expressa; a supremacia não é expressa nem prevalece sobre os demais, a publicidade não é implícita e a segurança jurídica, embora implícita, se aplica (gab. A, p. 83).
+> - FGV, CFC 2025 → a livre concorrência não está entre os princípios da Administração; legalidade, moralidade e publicidade estão (gab. C, p. 85).
+> - FGV, TRF1 2024 (Analista Judiciário) → fora do art. 37, mas textuais na Lei 9.784 e na Lei 14.133: **proporcionalidade e planejamento** (gab. D, p. 87).
+> - FGV, ALEP 2024 (Assessor Legislativo) → estão no art. 2º da Lei 9.784 e não no art. 37: **motivação e segurança jurídica** (gab. D, p. 107).
+> - FGV, ALEP 2024 (Técnico Legislativo) e Pref. Belo Horizonte 2024 (Auditor de Controle Interno) → associar princípio e definição: moralidade = honestidade, probidade; impessoalidade = não beneficiar nem prejudicar, norte do interesse público; eficiência = mínimo de recursos e tempo, foco da ciência da Administração; legalidade = só o que a lei permite, oposto da autonomia da vontade (gab. D, p. 108; gab. C, p. 109).
+> - FGV, ALE-MA 2023 (Advogado) → implícitos na CF: **supremacia do interesse público e segurança jurídica** (gab. A, p. 122).
+> - FGV, SMPOG Belo Horizonte 2023 (gab. B, p. 116), SEDUC-MG 2023 (gab. B, p. 118), CM Caruaru 2015 (gab. E, p. 173) e Pref. Paulínia 2015 (gab. A, p. 176) → reconhecer os cinco do LIMPE.
+> - FGV, SEPOG-RO 2017 → não é princípio constitucional da Administração: "externalidade" (gab. D, p. 160).
+
+### Legalidade, reserva legal e juridicidade
+- O particular pode fazer tudo o que a lei não proíbe (CF, art. 5º, II: autonomia da vontade). A Administração só faz o que a lei **determina** (vinculação) ou **autoriza** (discricionariedade): é a estrita legalidade do art. 37, caput. Ela atua só *secundum legem*, nunca *contra legem* nem *praeter legem* (PDF 1, p. 12–13).
+- <mark style="background:#fff88f">A falta de proibição não autoriza a Administração</mark>: por simples ato administrativo ela não concede direito, não cria obrigação nem impõe vedação (PDF 1, p. 12–13).
+- A legalidade abrange a lei em sentido amplo: o agente também se vincula a decreto, portaria e instrução normativa, e descumprir só o decreto já torna o ato ilegal. Esses atos secundários, porém, não inovam na ordem jurídica (PDF 1, p. 13).
+- **Reserva legal** é outra coisa: certas matérias só podem ser tratadas por lei formal (PDF 1, p. 13).
+- Restrições excepcionais à legalidade, segundo a doutrina: medida provisória, estado de defesa e estado de sítio (PDF 1, p. 14).
+- **Juridicidade**: a Administração se submete à lei **e ao Direito**, princípios incluídos. O ato que atende à lei mas fere princípio pode ser anulado, até pelo Judiciário (PDF 1, p. 14). Ponte: [[P1 - Direito Administrativo#Âmbito e princípios (arts. 1º e 2º)]].
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
+> - FGV, MP-ES 2026 (Agente de Apoio) → o agente que age porque "nenhuma lei proíbe" não está correto: a Administração precisa de autorização legal (gab. A, p. 72).
+> - FGV, AL-TO 2024 (Técnico Legislativo) → agir só dentro dos parâmetros da lei: legalidade (gab. D, p. 104).
+> - FGV, PC-SC 2024 (Psicólogo) → **juridicidade**: agir conforme a legalidade e os demais princípios, porque a Administração se submete à lei e ao Direito (gab. D, p. 110).
+> - FGV, ALE-MA 2023 (Agente Legislativo) → errada a assertiva de que a legalidade permite à Administração tudo o que a lei formal não veda; certas as de que a eficiência pede presteza e rendimento e de que a moralidade impede nomear o cônjuge para cargo em comissão no próprio órgão (gab. D, p. 124).
+> - FGV, Pref. Niterói 2023 (Agente Administrativo) → ato não autorizado nem proibido por lei, praticado por vontade pessoal, viola a legalidade; as outras alternativas trocam o princípio (gab. B, p. 125).
+
+### Impessoalidade: finalidade, isonomia, promoção pessoal e nepotismo
+- A impessoalidade tem cinco sentidos (PDF 1, p. 15–17):
+  - **finalidade**: o ato serve ao interesse público (sentido amplo) e ao fim específico que a lei lhe deu (sentido estrito); remover servidor para puni-lo é desvio de finalidade e o ato é nulo;
+  - **imputação ao Estado**: o ato é da entidade, não do agente; por isso valem, perante terceiros de boa-fé, os atos do **agente de fato**;
+  - **isonomia**: nem favorecimento, nem perseguição; aparece no concurso (art. 37, II), na licitação (art. 37, XXI, e art. 175) e nos precatórios (art. 100);
+  - **vedação de promoção pessoal** (CF, art. 37, § 1º): a publicidade oficial tem caráter educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridade ou servidor; slogan pessoal e nome de partido também ficam de fora, e a conduta é improbidade (Lei 8.429/1992, art. 11, XII);
+  - **impedimento e suspeição**.
+- A promoção pessoal fere sobretudo a impessoalidade, mas também a legalidade e a **moralidade**. Quando a questão pede dois princípios expressos violados, a FGV marca **impessoalidade e moralidade** (PDF 1, p. 17).
+- **Nepotismo (SV 13)**: veda nomear cônjuge, companheiro ou parente até o 3º grau, em linha reta, colateral ou por afinidade, da autoridade nomeante ou de servidor da mesma pessoa jurídica em direção, chefia ou assessoramento, para cargo em comissão, de confiança ou função gratificada, em qualquer Poder e esfera, **incluídas as designações recíprocas** (nepotismo cruzado). A vedação decorre direto da CF, sem lei; desde a Lei 14.230/2021 é também improbidade (Lei 8.429/1992, art. 11, XI) (PDF 1, p. 20–21). O PDF trata o nepotismo dentro da moralidade, e os gabaritos FGV alternam entre moralidade e impessoalidade.
+- <mark style="background:#fff88f">Cargo de natureza política</mark> (secretário, ministro): a SV 13 não se aplica automaticamente. Só há nepotismo se faltar qualificação técnica ao nomeado ou houver troca de favores ou fraude à lei (Rcl 7.590/PR; Rcl 17.102/SP) (PDF 1, p. 20).
+
+> [!tip]- Lupa: nome do gestor na publicidade oficial
+> - **A ideia em uma frase**: o art. 37, § 1º, veda a **promoção pessoal**, não toda menção ao nome; nas questões de 2025 e 2026 a FGV cobrou exatamente esse limite.
+> - **Passo a passo**: (1) a peça tem caráter educativo, informativo ou de orientação social? (2) nomes, símbolos ou imagens servem para promover a autoridade? Se a resposta a (1) é sim e a (2) é não, a publicidade pode ser feita, mesmo que traga benefício indireto ao gestor.
+> - **O erro clássico**: marcar "não pode constar o nome ou a imagem" sem olhar a finalidade (TJ-SC 2026, gab. D) ou "não pode, porque favorece o pré-candidato" (CNU 2025, gab. C). E o inverso: norma estadual que diz que a divulgação pela autoridade "não caracteriza promoção pessoal" é inconstitucional, porque o § 1º não admite flexibilização (MP-GO 2022).
+> - Fonte: questões FGV do PDF 1 (p. 65, 78 e 139); a leitura do padrão é análise das questões, não texto de lei.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Criação, Transformação e Extinção de Cargos Públicos]]: a SV 13 com mais detalhe, na parte de agentes públicos.
+> - [[P1 - Direito Administrativo#Atentado aos princípios (art. 11)]]: nepotismo (XI) e promoção pessoal (XII) como improbidade.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
+> - FGV, ALE-RJ 2026 (Recursos Humanos) → promoção interna por critérios objetivos (experiência, desempenho, certificações) para afastar favorecimento: impessoalidade (gab. D, p. 59).
+> - FGV, TCE-SC 2026 (Auditor Fiscal de Controle Externo) → servidor que dá preferência à empresa de um familiar na licitação viola a impessoalidade, sem precisar de dolo nem de prejuízo ao erário (gab. B, p. 61).
+> - FGV, TJ-SC 2026 (Oficial de Justiça) → tratamento isonômico e conduta ética, leal e séria: impessoalidade e moralidade, **ambas expressas** (gab. E, p. 64).
+> - FGV, TJ-SC 2026 (Técnico Judiciário) → a publicidade do projeto pode ter fim informativo e **mencionar o nome ou a imagem** do gestor, desde que não seja promoção pessoal (gab. D, p. 65).
+> - FGV, NAV Brasil 2026 (Técnico) → a impessoalidade (ato imputado à entidade, publicidade educativa) vale para **empresa pública e sociedade de economia mista**, embora de direito privado (gab. E, p. 71).
+> - FGV, MP-ES 2026 (Agente de Apoio) → servidor que favorece o vizinho "honesto": impessoalidade (gab. C, p. 73).
+> - FGV, ALE-GO 2026 (Controle Interno) → nomear o irmão, graduado e pós-graduado em pedagogia, Secretário Municipal de Educação não é fundamento válido de reclamação por violação à SV 13; as outras assertivas estão erradas (gab. B, p. 77).
+> - FGV, CNU 2025 (Bloco 4) → campanha informativa sem promoção pessoal **pode** ser feita, ainda que traga benefício indireto ao gestor pré-candidato (gab. C, p. 78).
+> - FGV, TRT-24 2025 (Oficial de Justiça) → impessoalidade: o ato não visa beneficiar nem prejudicar pessoa específica e é atribuído à entidade, não ao agente (gab. D, p. 80).
+> - FGV, Pref. Niterói 2024 (Auditor de Controle Interno; gab. E, p. 91), Pref. Caraguatatuba 2024 (Fiscal de Posturas; gab. C, p. 93), SEPOG-RO 2017 (gab. B, p. 159), CM Caruaru 2015 (gab. D, p. 173) e SUDENE 2013 (gab. B, p. 179) → reconhecer a impessoalidade pela definição.
+> - FGV, CM Fortaleza 2024 (Agente Administrativo) → servidor em chefia que nomeia o irmão para cargo em comissão, mesmo experiente: viola a **moralidade** (gab. C, p. 105).
+> - FGV, Pref. São José dos Campos 2024 (Direito), SEDUC-MG 2023 e TJ-SE 2023 → slogan e nomes para promover os envolvidos, ou parecer baseado no art. 37, § 1º: impessoalidade (gab. C, p. 111; gab. C, p. 119; gab. B, p. 120).
+> - FGV, AGENERSA 2023 → servidor que usa o cargo para lesar um desafeto: impessoalidade (gab. C, p. 127).
+> - FGV, Câmara dos Deputados 2023 (Analista Legislativo) → ação para permitir no SUS acomodação melhor e médico de confiança pagando a diferença, sob o argumento de que nenhuma lei proíbe: inconstitucional, viola a **isonomia** no acesso universal à saúde (gab. D, p. 131).
+> - FGV, SSP-AM 2022 → outdoor informativo do Estado é viável, sem nomes, símbolos ou imagens de promoção pessoal (gab. A, p. 134).
+> - FGV, PC-RJ 2021 (Agente de Polícia Científica) → auxiliar de necropsia que retarda a autópsia para prejudicar a família de um desafeto: impessoalidade (gab. C, p. 138).
+> - FGV, MP-GO 2022 (Analista Jurídico) → emenda à constituição estadual dizendo que a divulgação de obra pela autoridade, inclusive a decorrente de emenda ao orçamento, "não caracteriza promoção pessoal" se seguir norma interna: inconstitucional, o § 1º não admite flexibilização (gab. A, p. 139).
+> - FGV, Pref. Salvador 2019 (Agente de Trânsito) → auto de infração lavrado só por retaliação: moralidade e impessoalidade (gab. D, p. 144).
+> - FGV, Pref. Salvador 2019 (Fiscalização) → "sem favoritismos, perseguições, simpatias ou animosidades": impessoalidade (gab. C, p. 146).
+> - FGV, Pref. Salvador 2019 (Políticas Públicas) → prefeito nomeia a esposa, médica de notório conhecimento, Secretária de Saúde: não se pode afirmar nepotismo, o cargo é político (gab. A, p. 150).
+> - FGV, MP-AL 2018, TJ-AL 2017, ALE-RJ 2016 → publicidade com nome, imagem ou símbolo de campanha da autoridade: fere mais intensamente a impessoalidade (gab. A, p. 152; gab. E, p. 154; gab. D, p. 163).
+> - FGV, CM Salvador 2017 → nepotismo cruzado viola diretamente a impessoalidade (gab. D, p. 157).
+> - FGV, SEPOG-RO 2017 (Políticas Públicas) → informe publicitário do presidente da autarquia, com suas pretensões eleitorais: impessoalidade, controlável por **ação popular** (gab. E, p. 158).
+> - FGV, MP-RJ 2016 e SMF Niterói 2015 (Fiscal de Tributos) → ato oficial usado para pedir voto: impessoalidade e moralidade (gab. D, p. 165; gab. D, p. 167).
+> - FGV, SSP-AM 2015 → policial que solta o amigo de infância preso em flagrante: moralidade e impessoalidade (gab. E, p. 172).
+> - FGV, SMF Niterói 2015 (Contador) → interesse público sem favorecer indivíduos, princípio expresso: impessoalidade (gab. E, p. 174).
+
+### Moralidade e boa-fé
+- Princípio expresso e **autônomo**, não absorvido pela legalidade: ato legal pode ser imoral e ser anulado, inclusive pelo Judiciário. Há ação popular contra ato lesivo à moralidade (CF, art. 5º, LXXIII), e a Lei 9.784/1999 exige atuação segundo padrões de probidade, decoro e boa-fé (art. 2º, parágrafo único, IV) (PDF 1, p. 19–21).
+- Três sentidos, segundo Gustavo Barchet: dever de atuação ética (probidade); concretizar os valores consagrados na lei; e observar os costumes administrativos (PDF 1, p. 21–22).
+- Vale nas relações com o administrado e nas internas, e alcança o particular, como no conluio em licitação (PDF 1, p. 21).
+- A imoralidade está no **conteúdo** do ato, não na intenção do agente (PDF 1, p. 22).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
+> - FGV, MP-ES 2026 (Engenheiro Agrônomo) → desapropriação tecnicamente "legal", feita para favorecer empresa ligada ao próprio agente: a falha é de **moralidade**, que vai além do cumprimento formal da lei (gab. E, p. 74).
+> - FGV, TRT-24 2025 (Oficial de Justiça) → princípio com aspecto objetivo (conduta leal e honesta) e subjetivo (convicção de agir corretamente): **boa-fé** (gab. C, p. 86).
+> - FGV, Pref. Salvador 2019 (Fiscalização) → propina para deixar de agir: moralidade (gab. D, p. 147).
+> - FGV, MP-AL 2018 → lealdade, boa-fé e honestidade: moralidade (gab. B, p. 153).
+> - FGV, SUDENE 2013 → o mais ligado à probidade: moralidade (gab. E, p. 183).
+
+### Publicidade e transparência
+- Dois sentidos (PDF 1, p. 22–23):
+  - **publicação oficial como requisito de eficácia**, não de validade, dos atos de efeitos gerais e externos ou que onerem o patrimônio público (edital, contrato, homologação de concurso);
+  - **transparência**, que deriva da indisponibilidade do interesse público e permite o controle pelo administrado.
+- Instrumentos: direito de petição e de **certidão** (CF, art. 5º, XXXIV, a e b) e divulgação de ofício (PDF 1, p. 23).
+- CF, art. 5º, XXXIII: todos têm direito a receber dos órgãos públicos informações de interesse particular **ou de interesse coletivo ou geral**, no prazo da lei, sob pena de responsabilidade, ressalvadas as de sigilo imprescindível à segurança da sociedade e do Estado (PDF 1, p. 23).
+- A publicidade é regra, mas não é absoluta: ficam de fora os dados pessoais e as informações classificadas. **Transparência ativa** é a divulgação de ofício; **passiva**, a feita a pedido (PDF 1, p. 23–24). A Lei 14.129/2021 (Governo Digital), art. 4º, XI, define a ativa como a disponibilização de dados independentemente de solicitação (PDF 1, p. 102).
+- STF: é legítimo publicar, inclusive em sítio eletrônico, os nomes dos servidores e o valor de seus vencimentos (RE 652.777 AgR); CPF completo e endereço, não (PDF 1, p. 24).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
+> - **FGV, AFRFB 2023 (Q3)** → já está no callout de prova do `##` acima (aparece duas vezes no PDF, p. 113 e 129).
+> - FGV, TRT-24 2025 (Analista Judiciário) → requisito de eficácia dos atos: publicidade (gab. D, p. 82).
+> - FGV, CGE-PB 2024 (Auditor de Contas Públicas) → dados disponibilizados independentemente de solicitação: **transparência ativa** (gab. A, p. 102).
+> - FGV, SMF Niterói 2015 (Agente Fazendário) → completar o art. 5º, XXXIII: "ou de interesse coletivo ou geral", "no prazo da lei", ressalvado o sigilo imprescindível à segurança da sociedade e do Estado; as erradas trocam o prazo por "trinta dias" e o sigilo por "direitos de terceiros" (gab. D, p. 175).
+> - FGV, SUDENE 2013 → o direito de certidão concretiza a publicidade, que é expressa e não absoluta (gab. B, p. 181).
+> - FGV, FBN 2012 → visibilidade e transparência das ações dos agentes: publicidade (gab. D, p. 185).
+
+### Eficiência
+- É o princípio expresso "mais jovem": entrou no art. 37 pela EC 19/1998, com a reforma gerencial iniciada em 1995 (PDRAE) (PDF 1, p. 24).
+- Dois aspectos, segundo Di Pietro (PDF 1, p. 24–25):
+  - **modo de atuação do agente**: o melhor desempenho possível; daí a avaliação especial para a estabilidade e a perda do cargo por avaliação periódica;
+  - **modo de organizar a Administração**: o mais racional possível, na administração gerencial, com controle por resultados e *a posteriori*.
+- CF, art. 37, § 16 (EC 109/2021): os órgãos e entidades avaliam as políticas públicas e divulgam o objeto e os resultados (PDF 1, p. 25).
+- <mark style="background:#fff88f">A eficiência não autoriza afastar os outros princípios</mark>: contratar sem licitação a empresa do amigo porque saiu "mais rápido e mais barato" é ato nulo (PDF 1, p. 25).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
+> - FGV, ALE-RJ 2026 (Administração Geral) → reorganização sem custo adicional que melhora o rendimento funcional: eficiência (gab. A, p. 56).
+> - FGV, TJ-SC 2026 (Analista Administrativo) → manter processos só em papel, tendo sistema eletrônico, com atrasos e custos: viola a eficiência (gab. E, p. 63).
+> - FGV, CFC 2026 → efetivação célere das finalidades públicas: eficiência (gab. D, p. 76).
+> - FGV, TRT-24 2025, MACAEPREV 2024 e AL-TO 2024 → desempenho do agente e organização da Administração para os melhores resultados: eficiência (gab. E, p. 81; gab. E, p. 94; gab. E, p. 103).
+> - FGV, Pref. Nova Iguaçu 2024 (Analista Tributário) → troca do modelo burocrático pelo gerencial, de resultados: eficiência (gab. E, p. 96).
+> - FGV, Pref. Salvador 2019 (dois cargos), Pref. Paulínia 2016, SSP-AM 2015 e INEA-RJ 2013 → melhores resultados, menos desperdício, presteza e rendimento, mais com menos recursos, não basta a legalidade: eficiência (gab. E nas cinco, p. 143, 149, 170, 171 e 185).
+> - FGV, SUDENE 2013 → a eficiência não é facultativa por ter sido a última incluída no art. 37 (gab. A, V-F-V, p. 184).
+
+### Razoabilidade e proporcionalidade
+- Implícitas na CF e expressas na Lei 9.784/1999 (art. 2º). Muitas vezes são tratadas como sinônimos; parte da doutrina vê a proporcionalidade como faceta da razoabilidade (PDF 1, p. 31–32).
+- **Limitam a discricionariedade**, sobretudo ao restringir direitos e aplicar sanções: a medida não pode ir além do estritamente necessário ao interesse público. Exemplo do PDF: suspensão de 90 dias, o máximo, por um segundo atraso sem prejuízo é desarrazoada (PDF 1, p. 31).
+- **Razoabilidade**: critérios aceitáveis para uma pessoa equilibrada; são ilegítimas as condutas "desarrazoadas, bizarras, incoerentes" (Bandeira de Mello). **Proporcionalidade**: equilíbrio entre os meios e os fins, controle do **excesso de poder** (PDF 1, p. 32).
+- <mark style="background:#fff88f">O Judiciário anula o ato desarrazoado ou desproporcional sem invadir o mérito</mark>: o controle é de legalidade e legitimidade, e a medida desarrazoada não cabe na margem de liberdade da lei. Não é revogação, que só a própria Administração faz (PDF 1, p. 32–33).
+- Três elementos da proporcionalidade (PDF 1, p. 33–34):
+  - **adequação** (pertinência, aptidão): o meio serve ao fim;
+  - **necessidade** (exigibilidade): não há meio menos gravoso;
+  - **proporcionalidade em sentido estrito**: as vantagens superam as desvantagens.
+- Na Lei 9.784: adequação entre meios e fins, vedadas obrigações, restrições e sanções além do estritamente necessário (art. 2º, parágrafo único, VI); instrução do modo menos oneroso para o interessado (art. 29, § 2º). Os dois princípios também controlam a lei: o STF pode declarar inconstitucional a lei desproporcional (PDF 1, p. 34).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
+> - FGV, ALE-RJ 2026 (Especialista Legislativo) → o controle judicial da sanção disciplinar não entra no mérito, salvo **manifesta desproporcionalidade** da pena (gab. D, p. 58).
+> - FGV, FHEMIG 2023 → certa só a I: proporcionalidade é meios compatíveis com os fins; símbolos que associam a obra ao agente violam a impessoalidade, não a publicidade, e a eficiência não vale só para as estatais (gab. A, p. 121).
+> - FGV, TJ-BA 2023 (Juiz Leigo) → dano ambiental de uma atividade e interdição de **todos** os estabelecimentos da empresa: fere a proporcionalidade, no subprincípio da **exigibilidade** (necessidade) (gab. E, p. 134).
+> - FGV, Pref. Salvador 2019 (Fiscal de Serviços) → interdição permanente do estabelecimento por um pequeno furo: viola a razoabilidade (gab. A, p. 151).
+> - FGV, Pref. Paulínia 2016 (Agente de Fiscalização) → revisar decisão e não divulgá-la desrespeita um explícito e um implícito: **publicidade e proporcionalidade** (gab. D, p. 168); e, noutra questão, a sequência "sem favorecer ninguém, decisões conhecidas, meios adequados ao fim" é impessoalidade, publicidade e razoabilidade (gab. D, p. 169).
+
+### Autotutela e tutela (controle)
+- **Autotutela**: a Administração anula seus atos ilegais e revoga os inconvenientes ou inoportunos, sem recorrer ao Judiciário (Súmulas 346 e 473 do STF; Lei 9.784, art. 53: "deve anular" e "pode revogar") (PDF 1, p. 35).
+- É mais ampla que o controle judicial em dois pontos: age **de ofício** (o Judiciário só provocado) e **revoga** (o Judiciário só anula ato de outro Poder, embora revogue os próprios atos administrativos) (PDF 1, p. 36).
+- Limites: o prazo de 5 anos do art. 54 da Lei 9.784 (salvo má-fé), a segurança jurídica e o contraditório quando o desfazimento atinge pessoa determinada; ato geral, como anular concurso por vazamento de gabarito, dispensa defesa (PDF 1, p. 37). Para Di Pietro, a autotutela também é zelar pelos próprios bens com medidas de polícia, sem título judicial (PDF 1, p. 37).
+- **Tutela (controle)**: controle **finalístico** da Administração direta sobre as entidades da indireta, para que respeitem a especialidade. Não há subordinação, só vinculação: o controle é exceção e só existe nos limites da lei (PDF 1, p. 35).
+- A teoria completa (anulação, revogação, convalidação, decadência e terceiros de boa-fé) está em [[P1 - Direito Administrativo#- Ato administrativo e fatos da administração pública.]].
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
+> - FGV, CM Fortaleza 2024 (Agente Administrativo) → a autotutela estabelece que a Administração deve anular seus atos ilegais; as outras alternativas descrevem continuidade, razoabilidade, presunção de legitimidade e precaução (gab. A, p. 106).
+> - FGV, SMPOG Belo Horizonte 2023 (gab. A, p. 114), IBGE 2016 (gab. B, p. 163) e CODEMIG 2015 (gab. C, p. 177) → anular os ilegais e revogar os inconvenientes ou inoportunos: autotutela. No IBGE, a errada troca "anular os inconvenientes e revogar os ilegais".
+> - FGV, TJ-BA 2023 (Conciliador), SSP-AM 2022, Pref. Salvador 2019 (Agente de Trânsito), DPE-RJ 2018 e TJ-PI 2015 → revogar ato válido por conveniência e oportunidade (remoção, interrupção de férias, edital de seleção) é autotutela, sem manifestação prévia do Judiciário (gab. C, p. 125; gab. B, p. 135; gab. A, p. 145; gab. B, p. 152; gab. A, p. 178).
+> - FGV, PC-RJ 2021 (Agente de Polícia Científica) e CM Salvador 2017 → anular o abono de permanência concedido ilegalmente: autotutela, **de ofício**, sem provocação (gab. B, p. 136; gab. C, p. 155).
+> - FGV, Pref. Salvador 2019 (Fiscalização) e TJ-AM 2013 → anular ato por vício de legalidade, inclusive o de autoridade incompetente, sem ir ao Judiciário: autotutela (gab. A, p. 148; gab. E, p. 182).
+> - FGV, MP-BA 2017 (Analista Técnico) → exemplo de autotutela: o prefeito **revoga** decreto válido que proibia estacionar numa via, por não ser mais oportuno; reintegrar servidor por ordem judicial não é (gab. D, p. 161).
+> - FGV, Pref. Paulínia 2016 → certa só a II: a autotutela é a capacidade de anular ou rever os próprios atos; não "limita e delega" essa capacidade nem é o poder de punir (gab. B, p. 166).
+
+### Motivação, contraditório e ampla defesa
+- **Motivação**: indicar os fundamentos de fato e de direito da decisão, com a correlação lógica entre o fato e a providência. É implícita na CF e expressa na Lei 9.784 (art. 2º, caput, e parágrafo único, VII) (PDF 1, p. 38–39).
+- A doutrina majoritária e o STJ exigem motivar atos **vinculados e discricionários**; a exceção é a exoneração *ad nutum* de cargo em comissão (PDF 1, p. 38). A Lei 9.784, art. 50, lista os atos que devem ser motivados, e a motivação pode ser *aliunde*, por concordância com parecer anterior (art. 50, § 1º); no PAD, cabe a fundamentação *per relationem* (Súmula 674 do STJ) (PDF 1, p. 39 e 55).
+- **Contraditório e ampla defesa** (CF, art. 5º, LV): valem em processo punitivo e não punitivo. Contraditório é conhecer as alegações contrárias e reagir; ampla defesa é alegar e provar, inclusive defesa prévia à decisão, cópia dos autos, produção de provas e **recurso**, mesmo sem previsão legal. Ligam-se ao devido processo legal (art. 5º, LIV) (PDF 1, p. 43–44).
+- <mark style="background:#fff88f">SV 5: a falta de defesa técnica por advogado no PAD não ofende a Constituição</mark> (PDF 1, p. 44).
+- Ponte: [[P1 - Direito Administrativo#Âmbito e princípios (arts. 1º e 2º)]], onde a Lei 9.784 está detalhada.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
+> - FGV, ALE-MA 2023 (Técnico de Gestão) → decisão administrativa sem as razões de fato e de direito viola a **motivação** (gab. B, p. 123).
+> - FGV, CM Salvador 2017 → corolário da ampla defesa no processo administrativo: o **duplo grau**, o direito ao recurso; não a defesa técnica obrigatória, nem o depósito prévio, nem o contraditório diferido como regra (gab. D, p. 156).
+> - FGV, TCE-BA 2013 → certas a II (recorrer integra a ampla defesa) e a III (defesa antes da decisão); errada a I (advogado indispensável no PAD) (gab. D, p. 180).
+
+### Continuidade e especialidade
+- **Continuidade**: os serviços públicos, e as demais atividades administrativas, não param. Liga-se à supremacia e à eficiência (PDF 1, p. 39–40).
+- Consequências, segundo Di Pietro: greve só nos termos da lei específica (CF, art. 37, VII); suplência, delegação e substituição; a exceção do contrato não cumprido é limitada (a Lei 14.133 obriga o contratado a seguir até 2 meses de atraso: art. 137, § 2º, IV); uso de equipamentos do contratado; encampação; reversão dos bens ao fim da concessão (PDF 1, p. 40).
+- **Greve** (PDF 1, p. 41):
+  - os servidores podem fazer greve pela Lei 7.783/1989 enquanto não vem a lei específica (MI 670, 708 e 712);
+  - militares não podem (CF, art. 142, § 3º, IV), e o STF estendeu a vedação aos policiais civis e a todos os servidores que atuam diretamente na segurança pública (ARE 654.432);
+  - os dias parados são **descontados**, admitida a compensação por acordo, salvo greve causada por conduta ilícita do Poder Público, como atraso de salário (RE 693.456).
+- Não é absoluta: não há descontinuidade na interrupção em emergência ou, após aviso prévio, por razões técnicas ou de segurança e por inadimplemento do usuário (Lei 8.987/1995, art. 6º, § 3º) (PDF 1, p. 42).
+- **Especialidade**: a entidade da indireta só atua nas finalidades da lei que a criou ou autorizou (CF, art. 37, XIX); vale para autarquias, fundações e estatais (PDF 1, p. 45).
+- Pontes: [[P1 - Direito Administrativo#- Serviço Público.]] (concessão, encampação, reversão) e [[P1 - Direito Administrativo#- Agentes públicos.]].
+
+### Segurança jurídica, proteção da confiança e boa-fé
+- **Segurança jurídica** busca a estabilidade das relações consolidadas: fundamenta direito adquirido, ato jurídico perfeito e coisa julgada, prescrição e decadência e as súmulas vinculantes (CF, art. 103-A, § 1º). A LINDB, art. 30 (Lei 13.655/2018), manda as autoridades aumentarem a segurança jurídica com regulamentos, súmulas administrativas e respostas a consultas, vinculantes para o órgão (PDF 1, p. 45–46).
+- <mark style="background:#fff88f">Nova interpretação não retroage</mark>: Lei 9.784, art. 2º, parágrafo único, XIII. A Administração pode mudar de entendimento, mas só para os casos futuros; nem o interesse público justifica a retroação (PDF 1, p. 46 e 50).
+- **Segurança jurídica** é o aspecto objetivo (estabilização); **proteção da confiança**, o subjetivo (a boa-fé de quem confiou na aparência de legalidade do ato). O art. 54 da Lei 9.784 junta os dois: tempo (5 anos) e boa-fé (salvo má-fé) (PDF 1, p. 46–47).
+- Aplicações: o servidor não devolve o que recebeu de boa-fé por interpretação errônea da lei (STJ); preservam-se, perante terceiros de boa-fé, os efeitos dos atos do agente irregularmente investido (PDF 1, p. 47).
+- **Boa-fé**: objetivamente, agir de forma leal e honesta; subjetivamente, crer que se age corretamente. Para Di Pietro, a proteção da confiança protege a boa-fé do **administrado**, e a boa-fé vale para os **dois lados** (Lei 9.784, arts. 2º, parágrafo único, IV, e 4º, II). Sem boa-fé não há confiança legítima a proteger (PDF 1, p. 48–49).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
+> - FGV, TJ-RJ 2024 (Residência em Direito) → princípio fora do art. 37 que a Lei 13.655/2018 especificou na LINDB: **segurança jurídica** (gab. C, p. 130).
+> - FGV, ALE-RJ 2016 (Procurador) → norma que estabiliza relações pela convalidação de atos com vício de legalidade: **segurança jurídica e proteção à confiança** (gab. B, p. 162).
+> - FGV, COMPESA 2016 (Advogado) → regras de transição para quem ainda não tinha os requisitos da aposentadoria e da pensão: **proteção à confiança** (gab. A, p. 170).
+> - FGV, TJ-AM 2013 (Analista Judiciário) → mudar a interpretação e cobrar o tributo de forma retroativa é vedado pela **segurança jurídica** (gab. B, p. 181).
+
+### Intranscendência das sanções e outros princípios
+- **Intranscendência subjetiva das sanções**: a sanção atinge só quem cometeu a falta. O novo prefeito que corrige a gestão anterior não sofre a restrição a recursos federais causada pelo antecessor; e o Executivo estadual não sofre sanção, nem fica impedido de contratar crédito, por descumprimento da LRF por órgão autônomo (MP, tribunal de contas, Legislativo), sobre o qual não tem poder (STF, ACO 3.072, 24/8/2020) (PDF 1, p. 51 e 56).
+- **RE 1.067.086 (Tema 327)**: a inscrição de ente federado em cadastro de inadimplentes exige contraditório, ampla defesa e devido processo legal; só depois do julgamento da tomada de contas especial ou procedimento análogo (convênio descumprido, contas rejeitadas, débito contratual) ou, nos casos de contas não prestadas, de informações não fornecidas e semelhantes, depois da notificação e do prazo dado, independentemente de tomada de contas (PDF 1, p. 55–56).
+- Outros princípios do PDF (p. 51–54):
+  - **hierarquia**: coordenação e subordinação, típica da função administrativa (rever, delegar, avocar, punir);
+  - **precaução**: conduta preventiva diante de risco de dano, com inversão do ônus da prova para o interessado;
+  - **presunção de legitimidade e veracidade**: relativa, inverte o ônus da prova e permite a execução imediata;
+  - **sindicabilidade**: todo ato é controlável, pela autotutela ou pelo Judiciário (CF, art. 5º, XXXV);
+  - **responsividade**: o administrador presta contas e responde pelos atos;
+  - **subsidiariedade**: o Estado faz o que lhe é próprio e atua de forma supletiva no resto;
+  - **consensualidade**: troca a imposição unilateral pelo consenso (TAC, contrato de gestão, consórcios, PPP, audiências públicas, conciliação, mediação e arbitragem).
+- Jurisprudência do compilado do PDF (p. 55–56): é constitucional a regra que veda, no SUS, acomodação superior ou médico diferenciado mediante pagamento da diferença (RE 581.488, 2015), o caso da questão da Câmara dos Deputados 2023 no `###` de impessoalidade; e é inconstitucional lei municipal que dá pensão vitalícia a viúva de ex-prefeito (ADI 975, 2022).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
+> - FGV, CVM 2024 (Analista) → a União não pode negar crédito e transferências ao Executivo estadual por irregularidade da Assembleia Legislativa: viola a **intranscendência** (gab. D, p. 102).
+> - FGV, Câmara dos Deputados 2023 (Analista Legislativo) → o Legislativo municipal estoura o limite da LRF: a União não pode interromper os repasses do convênio ao município (gab. A, p. 132).
+> - FGV, CGU 2021 (Técnico) → Estado punido por pendência do MP e do tribunal de contas: a tese do Estado prospera pela intranscendência (gab. A, p. 140).
+> - FGV, CGU 2021 (Auditor) → inscrição de ente em cadastro de inadimplentes só depois da tomada de contas especial ou da notificação com prazo, conforme o caso (Tema 327) (gab. D, "somente I e II", p. 141).
+> - FGV, TJ-CE 2019 (Técnico Judiciário) → novo gestor que corrige a falha da gestão anterior não sofre a sanção: intranscendência subjetiva (gab. D, p. 142).
+> - FGV, TJ-RR 2024 (Técnico Judiciário) → reduzir gastos sem perder qualidade, fora do art. 37 mas na CF, no controle interno: **economicidade** (gab. C, p. 90); e a **consensualidade** é implícita, decorre do Estado Democrático de Direito (gab. C, p. 97).
+> - FGV, MACAEPREV 2024 (Auditoria) → "quem controla não executa, quem executa não controla": **segregação de funções** (gab. B, p. 98).
+> - FGV, SEJAP-MA 2013 (Agente Penitenciário) → só implícitos: continuidade, supremacia do interesse público e segurança jurídica (gab. B, p. 180).
 
 ## - Fontes do direito administrativo: doutrina e jurisprudência na formação do direito administrativo. Lei formal. Regulamentos administrativos, estatutos e regimentos; instruções; princípios gerais; tratados internacionais; costume.
 - [ ] status [dom:: 2] [peso:: 2]
@@ -1636,6 +1874,113 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 > - [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: a LAI é o principal instrumento normativo do controle social tratado aqui.
 > - [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]]: o julgamento de contas pelo TCU pode, a partir de irregularidades apuradas, subsidiar ação de improbidade — mas são searas autônomas (a Súmula Vinculante 3, já registrada nesta nota, delimita o alcance do TCU quanto ao contraditório).
 
+### Classificação e controle administrativo
+- Quanto à **natureza** da fiscalização (CF, art. 70): contábil, financeira, orçamentária, **operacional** e patrimonial. A operacional, novidade da CF/88, avalia o desempenho dos programas de governo e o cumprimento de objetivos e metas (PDF 12, p. 5–6).
+- **Interno × externo**: interno é o do próprio Poder sobre seus atos; externo é o de um Poder sobre outro, como o Judiciário que anula ato do Executivo ou o Congresso que susta ato normativo (PDF 12, p. 7–9). Os responsáveis pelo controle interno que souberem de irregularidade devem dar ciência ao Tribunal de Contas, **sob pena de responsabilidade solidária** (CF, art. 74, § 1º) (PDF 12, p. 8).
+- **Hierárquico × finalístico**: o hierárquico é amplo e não depende de lei; o **finalístico** é o da Administração direta sobre a indireta, sem hierarquia, por **vinculação**, nos limites da lei. Também se chama **tutela**, **supervisão ministerial** (Decreto-Lei 200/1967) ou controle por vinculação; Meirelles o descreve como controle teleológico, de enquadramento da entidade no programa de governo (PDF 12, p. 11–12).
+- Quanto ao **momento**: prévio, concomitante (acompanha a formação do ato) e posterior ou corretivo (depois de concluído) (PDF 12, p. 12–13).
+- Quanto ao **aspecto**: legalidade e legitimidade, que qualquer Poder exerce, e **mérito**, que em regra só o Poder que editou o ato exerce, por revogação (PDF 12, p. 15).
+- Ao lado dos poderes, o administrador tem o **dever de prestar contas**, internamente e ao Legislativo com o auxílio do Tribunal de Contas (PDF 12, questão IBGE 2016, p. 131).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Controle)
+> - FGV, TCE-RR 2025 → o Judiciário estadual anula ato do Governador: controle **externo** (gab. B, p. 69).
+> - FGV, ALE-SC 2024 → certas as três: o controle cabe à própria Administração, a outros órgãos e ao cidadão; o controle administrativo alcança legalidade e mérito; o controle externo é feito por órgão autônomo e independente (gab. D, p. 87).
+> - FGV, CGE-PB 2024 (Auditor de Contas Públicas) → supervisão do diretor de licitações sobre o servidor subordinado, pelo poder hierárquico: controle **interno** (gab. A, p. 102).
+> - FGV, TJ-CE 2019 e CM Salvador 2017 → quanto à natureza do órgão controlador: o **administrativo** é o da própria Administração, pela autotutela; o **legislativo**, o do Legislativo direto ou com o Tribunal de Contas (gab. C, p. 122; gab. B, p. 128).
+> - FGV, Pref. Salvador 2019 → Secretaria de Meio Ambiente que verifica se a autarquia cumpre a lei de criação: controle por **vinculação**, não subordinação (gab. D, p. 123).
+> - FGV, ALE-MA 2013 → controle da Administração por pessoa jurídica distinta da que praticou o ato: **controle tutelar** (gab. E, p. 149); e as formas de controle se classificam pela origem, pelo momento, pelo aspecto controlado e pela amplitude (gab. C, p. 143).
+> - FGV, IBGE 2016 → dever de **prestar contas**, internamente e ao Legislativo (gab. B, p. 131).
+> - FGV, TJ-RO 2015 → o Judiciário tem controle interno (Corregedoria sobre os serventuários) e externo (Tribunal de Contas) (gab. B, p. 139).
+> - FGV, SEAD-AP 2010 → concomitante acompanha a formação do ato e corretivo vem depois dele; errado dizer que o controle de legalidade é o "teleológico", de enquadramento no programa de governo, que é o finalístico (gab. D, p. 142).
+> - FGV, TJ-AM 2013 e SEFAZ-RJ 2011 → o controle interno comunica irregularidade ao Tribunal de Contas sob pena de **responsabilidade solidária** (gab. A, p. 144; gab. A, p. 148). Na SEFAZ-RJ, errada a afirmativa de que a revogação dispensa a manifestação prévia do beneficiário.
+
+### Controle legislativo: político e financeiro
+- O Legislativo controla de duas maneiras: **político** (parlamentar direto), pelo Congresso, suas Casas, comissões e membros; e **financeiro**, com o auxílio do Tribunal de Contas (PDF 12, p. 25).
+- Controle político (PDF 12, p. 26–28):
+  - **sustar** os atos normativos do Executivo que exorbitem do poder regulamentar ou dos limites da delegação legislativa (CF, art. 49, V), o que alcança qualquer ato normativo, como portaria de ministro;
+  - **julgar as contas do Presidente da República** (art. 49, IX), com parecer prévio do TCU;
+  - **convocar ministro** ou titular subordinado à Presidência para prestar informações pessoalmente, e pedir informações por escrito (art. 50): a ausência sem justificação, a recusa ou o não atendimento em 30 dias e a informação falsa são **crime de responsabilidade**;
+  - **CPI** (art. 58, § 3º): poderes de investigação próprios das autoridades judiciais, criada a requerimento de um terço dos membros, para fato determinado e prazo certo.
+- O controle externo alcança a Administração direta e indireta de **todos** os Poderes, inclusive Judiciário, MP e estatais (CF, art. 70) (PDF 12, p. 27). Ponte: [[P1 - Direito Constitucional]] para CPI e convocação.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Controle)
+> - FGV, Pref. Macaé 2024 → a CCJ da Câmara arquiva projeto por inconstitucionalidade: controle **prévio e político** (gab. C, p. 84).
+> - FGV, CVM 2024 → o ministro que não responde ao pedido escrito de informações e o que falta, sem justificativa, à convocação: **os dois** cometem crime de responsabilidade (gab. E, p. 97).
+> - FGV, CGU 2021 (Técnico) → a CGU, em controle externo, está sujeita a inspeções e auditorias do TCU por iniciativa própria, da Câmara, do Senado ou de comissão técnica ou de inquérito (gab. C, p. 118).
+> - FGV, PC-RN 2020, CM Salvador 2017 e Pref. Niterói 2015 (duas questões) → a fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Executivo cabe ao Legislativo com o auxílio do Tribunal de Contas e ao controle interno de cada Poder (gab. E, p. 112; gab. A, p. 127; gab. C, p. 133; gab. C, p. 139).
+> - FGV, TJ-SC 2018 → o Judiciário se submete a controle do Executivo e do Legislativo pelos freios e contrapesos (gab. D, p. 124).
+> - FGV, MP-AL 2018 → os atos do prefeito estão sujeitos ao controle político e financeiro do Legislativo (gab. D, p. 125).
+> - FGV, TRT 2017 → o Legislativo exerce controle externo financeiro sobre o Judiciário (receita, despesa e gestão) (gab. B, p. 125).
+> - FGV, MP-BA 2017 e CODEMIG 2015 → o MP e as **empresas públicas** estão sujeitos ao controle externo do Legislativo com o Tribunal de Contas (gab. E, p. 129; gab. A, p. 132).
+> - FGV, MP-RJ 2016 → o Legislativo, além de legislar, fiscaliza os atos do Executivo (gab. C, p. 131).
+> - FGV, SEAD-AP 2010 → sustar ato normativo que exorbita do poder regulamentar é controle **político** (gab. B, p. 145).
+> - FGV, TJ-AM 2013 → o controle externo é do Legislativo com o auxílio do Tribunal de Contas (gab. E, p. 146).
+
+### Tribunais de Contas: competências, registro e execução
+- O TCU **aprecia** as contas do Presidente por **parecer prévio** em 60 dias e **julga** as contas dos administradores e de quem der causa a prejuízo (CF, art. 71, I e II). O parecer sobre as contas do prefeito é opinativo; o julgamento é da Câmara, sem julgamento ficto por decurso de prazo (RE 848.826; RE 729.744); mas o TC julga as contas de **gestão** do prefeito ordenador de despesa, para imputar débito e aplicar sanção fora da esfera eleitoral (ADPF 982, 2025). A inércia do TC em dar o parecer não impede o Legislativo de julgar (ADPF 366, 2025). As contas dos demais chefes de Poder e órgão autônomo, como o presidente da Câmara Municipal, o TC **julga**, não só aprecia (ADI 2.238) (PDF 12, p. 26, 31 e 52–59).
+- **Registro de atos de pessoal** (art. 71, III): admissões a qualquer título na direta e na indireta, **exceto cargo em comissão**, e concessões de aposentadoria, reforma e pensão; não se registram melhorias posteriores que não mudem o fundamento legal (PDF 12, p. 31).
+  - O TC tem **5 anos**, contados da **chegada do processo** ao Tribunal, para julgar a legalidade da concessão inicial; depois disso, o ato é considerado registrado (Tema 445, RE 636.553) (PDF 12, p. 55).
+  - Nessa apreciação inicial não há contraditório prévio: a SV 3 assegura contraditório nos processos do TCU que possam anular ou revogar ato que beneficie o interessado, **excetuada** a apreciação inicial de aposentadoria, reforma e pensão (PDF 12, p. 51).
+  - <mark style="background:#fff88f">A negativa de registro é competência técnica e não se subordina à revisão do Legislativo</mark> (RE 576.920, Tema 47) (PDF 12, p. 55).
+- O TC **não anula nem revoga** ato ou contrato: susta ato, comunicando a decisão ao Legislativo; o contrato é sustado pelo Legislativo, e o TC decide se este não o fizer em 90 dias (art. 71, X e §§ 1º e 2º). O STF reconhece-lhe o **poder geral de cautela** (teoria dos poderes implícitos), inclusive a indisponibilidade de bens e a desconsideração da personalidade jurídica (questões TCE-GO 2024 e TRF 2025, p. 70 e 94). Pode apreciar a constitucionalidade de leis no caso concreto (Súmula 347) (PDF 12, p. 51).
+- Decisão que imputa **débito ou multa** é **título executivo extrajudicial** (art. 71, § 3º), mas o TC e o MP de Contas não a executam (RE 223.037). Executa o ente prejudicado o débito e a multa proporcional ao dano; a **multa simples** (descumprir norma de Direito Financeiro ou dever de colaboração), o ente do Tribunal, por exemplo o Estado no caso de TCE (ADPF 1.011; Tema 642) (PDF 12, p. 32–33 e 55–57).
+- É **prescritível** a pretensão de ressarcimento fundada em decisão de Tribunal de Contas, pela Lei de Execução Fiscal (Tema 899): o TC faz julgamento técnico das contas e não apura dolo de improbidade, que é a única hipótese imprescritível (Tema 897) (PDF 12, p. 57–58).
+- Composição e garantias: modelo federal de observância obrigatória (art. 75); conselheiro com mais de 35 e menos de 70 anos; o governador indica primeiro as vagas de auditor e de MP de Contas e só depois a de livre escolha; o MP de Contas não tem autonomia administrativa e orçamentária (ADI 5.254, 2024); os conselheiros têm vitaliciedade e são julgados pelo STJ (PDF 12, p. 52 e 60–62).
+- Inscrição de ente federado em cadastro de inadimplentes: Tema 327, já resumido em [[P1 - Direito Administrativo#Intranscendência das sanções e outros princípios]].
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Controle)
+> - **FGV, Analista Tributário RFB 2023** → a Câmara de Vereadores revê, por metade de seus membros, a negativa de registro de admissão dada pelo TC: não pode, a competência técnica do TC não se subordina ao Legislativo (Tema 47) (gab. C, p. 104; repetida na p. 108).
+> - FGV, TCE-RR 2025 → o TC não revoga ato discricionário do Executivo, porque não exerce a discricionariedade (gab. D, p. 62).
+> - FGV, TRF 2025 → os TCs, auxiliares do Legislativo, julgam atos e contratos e imputam responsabilidade a pessoas naturais e jurídicas por condutas culposas e dolosas (gab. C, p. 63).
+> - FGV, MP-RJ 2025 → fraude na licitação descoberta em inspeção: o TC comunica à Assembleia, que pode **sustar o contrato**; não declara nulidade (gab. C, p. 65).
+> - FGV, MP-RJ 2025 e TJ-GO 2025 → o TC não registra nomeação para **cargo em comissão**; registra as demais admissões (gab. B, p. 66; gab. E, p. 67).
+> - FGV, TRF 2025 (TCE de obra de estatal) → indisponibilidade de bens dos empregados e dos dirigentes e desconsideração da personalidade das empresas do consórcio: cautelares lícitas pelos poderes implícitos, não definitivas, e a indisponibilidade não passa de 1 ano (gab. D, p. 70).
+> - FGV, TCE-GO 2024 → desconsideração da personalidade jurídica para alcançar os sócios, com contraditório: constitucional, pelo poder geral de cautela (gab. E, p. 94).
+> - FGV, MPU 2025 → o TCU registra a aposentadoria da servidora efetiva, não a da ocupante exclusiva de cargo em comissão, em até 5 anos do ingresso do processo (gab. B, p. 72).
+> - FGV, TCE-PI 2025 → aposentadoria expedida em 2018 e ainda não analisada: pode ser considerada registrada pelo decurso do tempo, contado do **ingresso no TC**, não da expedição (gab. E, p. 78).
+> - FGV, Pref. Paulínia 2021 → TC há 6 anos sem decidir: sujeito ao prazo de 5 anos da chegada do processo (gab. D, p. 117).
+> - FGV, MP-RJ 2019, MP-RJ 2016 e TRT 2022 → negar o registro da aposentadoria dispensa contraditório prévio, e o TCU aprecia a concessão inicial sem ele (gab. B, p. 121; gab. A, p. 141; gab. D, p. 114).
+> - FGV, MP-RJ 2016 → a aposentadoria só se torna perfeita depois do registro no Tribunal de Contas (gab. E, p. 142).
+> - FGV, CGM Rio 2023 → a aposentadoria é deferida pelo órgão do município e o ato inicial vai ao TC para registro (gab. E, p. 107).
+> - FGV, SEFAZ-BA 2022 → compete ao TC apreciar, para registro, as admissões a qualquer título na direta e na indireta, exceto cargo em comissão (gab. E, p. 116).
+> - FGV, CAGE-RS 2025 → Constituição estadual que dá à Câmara o julgamento das contas do seu presidente é inconstitucional: julga o TCE (gab. B, p. 74).
+> - FGV, TCE-PI 2025 → certa só a III: o membro do MP de Contas precisa ter menos de 70 anos para a vaga de conselheiro; a escolha não dispensa a aprovação da Assembleia (gab. C, p. 74).
+> - FGV, TCE-PI 2025 → multa simples aplicada pelo TCE a gestor municipal, sem dano: executa o **Estado** (gab. A, p. 76).
+> - FGV, TJ-SC 2024 → multa simples, Estado; débito e multa proporcional, o município prejudicado (gab. A, p. 88).
+> - FGV, TCE-PI 2025 → a decisão que imputa débito é **título executivo extrajudicial** (gab. E, p. 77).
+> - FGV, FHEMIG 2023 → ressarcimento fundado em decisão do TC é **prescritível**, porque o TC julga contas, não pessoas (gab. A, p. 105).
+> - FGV, TCE-PI 2025 → sujeitos ao TCE-PI: fundação e autarquia estaduais e o secretário ordenador de despesas; empresa pública federal responde ao TCU e a OAB não se sujeita (gab. C, p. 80).
+> - FGV, TCE-GO 2024 → compete ao TCU fiscalizar recursos repassados pela União a Estado por convênio (gab. D, p. 92).
+> - FGV, CGE-PB 2024 (três questões) → o controle dos TCs alcança a execução orçamentária e a gestão fiscal; a fiscalização operacional avalia o cumprimento de objetivos e metas da lei orçamentária; os controles subsidiam o julgamento das contas dos responsáveis (gab. D, p. 100; gab. A, p. 101; gab. B, p. 103).
+> - FGV, TCU 2021 → a independência dos TCs vem da extensão das garantias do Judiciário: autogoverno e autonomia administrativa, financeira e orçamentária (gab. D, p. 109).
+> - FGV, ALE-RJ 2016 → agência de fomento deve dar ao TC os dados dos financiamentos: operação com recurso público não tem sigilo bancário (gab. C, p. 129).
+> - FGV, CGU 2021 (Auditor) e SEFAZ-AM 2022 → cadastro de inadimplentes só depois da tomada de contas especial ou da notificação com prazo (Tema 327) (gab. D, p. 119; gab. E, p. 120).
+
+### Controle judicial: limites e instrumentos
+- O Brasil adota a **jurisdição una** (CF, art. 5º, XXXV): o Judiciário revê qualquer lesão ou ameaça, sem exigir esgotamento da via administrativa, salvo exceções como a justiça desportiva. O Judiciário age só **provocado** (PDF 12, p. 38 e 58).
+- Controla **legalidade e legitimidade**, inclusive moralidade, razoabilidade e proporcionalidade, e **anula**; não entra no mérito (conveniência e oportunidade) nem **revoga** ato de outro Poder. Revoga apenas os próprios atos administrativos, na função atípica (PDF 12, p. 15, 19 e 38).
+- PAD: o controle judicial se restringe à regularidade do procedimento e à legalidade, salvo flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção (Súmula 665 do STJ) (PDF 12, p. 51).
+- Políticas públicas: a intervenção judicial na ausência ou deficiência grave do serviço não viola a separação dos Poderes, mas a decisão deve apontar finalidades e pedir um plano, em vez de medidas pontuais (Tema 220, RE 684.612) (PDF 12, p. 58). Concursos: o Judiciário não substitui a banca (Tema 485), mas controla a heteroidentificação para garantir contraditório, sem rever os critérios da comissão (Tema 1.420, 2025) (PDF 12, p. 59).
+- Instrumentos (PDF 12, p. 39–50): mandado de segurança (direito líquido e certo com prova pré-constituída; não cabe contra ato de gestão comercial de estatal e concessionária, Lei 12.016, art. 1º, § 2º), mandado de injunção (falta de norma regulamentadora que inviabiliza direito constitucional), ação popular e ação civil pública.
+- A teoria anterior de controle judicial, os recursos e a Súmula 665 estão neste mesmo `##`, acima.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Controle)
+> - FGV, Pref. Vitória 2024 → certas: Súmula 665, revogação respeitando direitos adquiridos e a terceira; errada a de que o Judiciário controla o mérito se a autoridade autorizar (gab. B, p. 81).
+> - FGV, Pref. Niterói 2024 → o Judiciário não entra no mérito e só age provocado (MS, ação popular, ACP); errada a que lhe atribui a autotutela (gab. D, p. 82).
+> - FGV, TRF1 2024 → o Judiciário só revoga os **próprios** atos discricionários, na função atípica (gab. B, p. 86).
+> - FGV, TCE-PA 2024 → Súmula 665: no PAD, só regularidade e legalidade, salvo flagrante ilegalidade (gab. A, p. 90).
+> - FGV, AL-TO 2024 → a incorreta: dizer que o processo nos tribunais de contas exige esgotar a via administrativa; a exceção à jurisdição una é a justiça desportiva (gab. A, p. 96).
+> - FGV, CVM 2024 → norma regulamentadora ausente que inviabiliza direito constitucional: **mandado de injunção** (gab. B, p. 99).
+> - FGV, TCE-ES 2023 → jurisdição una, sem requerimento administrativo prévio como pressuposto (gab. E, p. 106).
+> - FGV, TJ-RO 2021 → juiz que manda destinar os prédios aos idosos em vez de creches entrou no **mérito** (gab. D, p. 110).
+> - FGV, MP-RJ 2020 → publicação com promoção pessoal no site do município: cabe controle judicial de legalidade (gab. B, p. 113).
+> - FGV, CM Salvador 2017 → o Judiciário controla a legalidade; a atividade política não se submete a controle judicial em abstrato (gab. C, p. 126).
+> - FGV, MP-RJ 2016, TJ-PI 2015 e TJ-AM 2013 → demissão após PAD e atos do Executivo: o Judiciário analisa só a legalidade (gab. A, p. 130; gab. A, p. 133; gab. A, p. 146).
+> - FGV, TCM-SP 2015 → revogação da cessão de servidor é discricionária: o Judiciário controla só a legalidade, e o MS é improcedente (gab. D, p. 134).
+> - FGV, DPE-MT 2014 → interdição do bar por 10 cm de passagem: cabe impugnação administrativa ou judicial pelos limites do poder de polícia (razoabilidade e proporcionalidade) (gab. C, p. 135).
+> - FGV, MP-RJ 2016 → MS sem prova pré-constituída: mantém-se o indeferimento, falta direito líquido e certo (gab. E, p. 136); e concessão de transporte sem licitação: ACP para obrigar o município a licitar em concorrência (gab. C, p. 137).
+> - FGV, Pref. Niterói 2015 → o controle de mérito é da própria Administração e, em regra, não se submete ao Judiciário (gab. A, p. 137).
+
 
 ## - Terceiro Setor (OS, OSCIP, OSC, ...)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -2682,6 +3027,96 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 - “<mark style="background:rgba(240, 167, 216, 0.55)">É objetiva a Responsabilidade Civil do Estado</mark> em **relação à profissional da imprensa ferido por agentes policiais durante cobertura jornalística**, em manifestações em que haja tumulto ou conflitos entre policiais e manifestantes. <mark style="background:#d3f8b6">Cabe a excludente da responsabilidade por culpa exclusiva da vítima, nas hipóteses em que o profissional de imprensa descumprir ostensiva e clara advertência sobre acesso a áreas delimitadas, em que haja grave risco à sua integridade física.”</mark> _  
     STF. Plenário. RE 1209429/SP, Rel. Min. Marco Aurélio, redator do acórdão Min. Alexandre de Moraes, julgado em 10/6/2021 (Repercussão Geral – Tema 1055) (Info 1021).
 - ⚠️ **Reserva do possível não é excludente de responsabilidade civil do Estado**: o dever de ressarcir danos (inclusive morais) efetivamente causados por agentes estatais decorre diretamente do art. 37, § 6º, CF — dispositivo **autoaplicável**, que não depende de intermediação legislativa/administrativa. Ocorrendo o dano e comprovado o nexo causal, nasce a responsabilidade civil do Estado; os recursos para o pagamento são providos na forma do art. 100 da CF (precatórios) — não antes, pela via da reserva do possível ou da insuficiência de recursos (STJ).
+
+### Teorias e fundamento da responsabilidade
+- O art. 37, § 6º, da CF adota o **risco administrativo**: basta conduta, dano e nexo, sem dolo ou culpa, e o Estado se defende provando culpa exclusiva da vítima, caso fortuito ou força maior; a culpa concorrente só atenua. O fundamento é a **repartição dos ônus** sociais, para que alguns não suportem sozinhos o que a atuação estatal causa a todos (PDF 13, p. 6 e 19).
+- O **risco integral** não admite excludente. A doutrina o aceita para o dano **nuclear** (CF, art. 21, XXIII, "d") e para o dano **ambiental**, que obriga qualquer entidade, pública ou privada (PDF 13, p. 8).
+- A responsabilidade nasce de ato **ilícito ou lícito**: obra regular que fecha a rua e arruína um comércio também gera indenização (PDF 13, p. 21; questão ALMT 2013, p. 93).
+- **Atos legislativos**: em regra, a lei geral e abstrata não gera indenização; respondem o Estado pela lei declarada **inconstitucional** e pela lei de **efeitos concretos**, que atinge destinatários certos como se fosse ato administrativo, ainda que válida (PDF 13, p. 40–41).
+- **Atos jurisdicionais típicos**: em regra, irresponsabilidade, salvo erro judiciário e prisão além do tempo fixado (CF, art. 5º, LXXV); a absolvição posterior não torna indenizável, por si, a prisão cautelar regular (PDF 13, p. 41–42). Ato **administrativo** praticado por juiz, como mandar demolir uma casa que supunha do Estado, segue o regime objetivo comum (questão INEA-RJ 2013, p. 101).
+- A teoria geral (evolução histórica, requisitos, omissão, excludentes, regresso e prescrição) está neste mesmo `##`, acima.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Responsabilidade Civil)
+> - FGV, TJ-RR 2024 → lei de efeitos concretos, válida e constitucional, que causa dano anormal e individualizado: responsabilidade por **ato lícito**, fundada na repartição dos ônus sociais (gab. C, p. 56).
+> - FGV, Pref. Vitória 2024 → onde prevalece a irresponsabilidade: edição de normas gerais e abstratas que não sejam inconstitucionais (gab. C, p. 61).
+> - FGV, ALMT 2013 → obra que fecha a rua e zera o faturamento do posto por dois meses: ato lícito, e mesmo assim o Município responde objetivamente (gab. A, p. 93).
+> - FGV, INEA-RJ 2013 → juiz diretor do foro manda demolir casa particular pensando ser do Estado: ato **comissivo** administrativo, sem prova de dolo ou culpa (gab. E, p. 101); e o art. 37, § 6º, em lacunas: pessoas jurídicas de direito **público**, **civilmente**, **agentes**, **dano** (gab. C, p. 100).
+> - FGV, TJDFT 2022 → a teoria adotada é a do **risco administrativo**, e a culpa exclusiva da vítima afasta a responsabilidade por romper o nexo (gab. D, p. 66).
+> - FGV, TJ-MG 2021 (Juiz) → certa só a I (conduta, dano e nexo bastam); errado dizer que qualquer culpa da vítima afasta o dever de indenizar e que, na responsabilidade subjetiva por omissão, não se prova culpa (gab. A, p. 70).
+> - FGV, TJ-AM 2013 (seis questões) → o art. 37, § 6º, consagra o **risco administrativo**, que dispensa culpa e alcança a direta, as pessoas de direito público e as privadas prestadoras de serviço público; no **risco integral** não há excludente (gab. D, p. 104; gab. E, p. 104; gab. C, p. 105; gab. C, p. 106; gab. B, p. 107).
+> - FGV, SEGEP-MA 2013 → no risco administrativo não se exige, em hipótese alguma, prova de culpa ou dolo do agente para responsabilizar o Estado (gab. E, p. 102).
+> - FGV, Pref. Cuiabá 2015, Poder Judiciário da União 2010 (duas questões) → transcrição do art. 37, § 6º: pessoas de direito público e privadas prestadoras respondem objetivamente pelos danos que seus agentes, nessa qualidade, causarem (gab. D, p. 95; gab. E, p. 103; gab. D, p. 108).
+> - FGV, ALE-MA 2013 → F, V, V: falso que só as pessoas de direito público respondem; a responsabilidade é objetiva, bastando o nexo entre ação ou omissão e dano; o agente responde por dolo ou culpa, salvo culpa exclusiva do lesado (gab. B, p. 116).
+
+### Sujeitos, conduta e concessionárias
+- Respondem objetivamente as pessoas jurídicas de **direito público** e as de **direito privado prestadoras de serviço público** (concessionárias, permissionárias, estatais prestadoras); a estatal que explora atividade econômica segue o direito privado (PDF 13, p. 11–12).
+- O agente deve atuar **nessa qualidade** (oficialidade da conduta) (PDF 13, p. 11 e 15). Conta o ato do agente que age como agente público mesmo fora da jornada (questão MACAEPREV 2024, p. 60), e quem responde é o ente, não o órgão sem personalidade, como o TCE (questão TCE-RR 2025, p. 52).
+- A responsabilidade da prestadora privada é objetiva perante **usuários e não usuários** do serviço (RE 591.874) (PDF 13, p. 12 e 47).
+- **Notários e registradores**: o Estado responde objetivamente pelos atos que causem dano no exercício da função, com **dever** de regresso contra o titular por dolo ou culpa, sob pena de improbidade (Tema 777, RE 842.846) (PDF 13, p. 43–44 e 48).
+- **Concurso** organizado por entidade privada e cancelado por fraude: o Estado responde **subsidiariamente** pelos danos materiais dos candidatos (Tema 512, RE 662.405) (PDF 13, p. 46).
+- Operação policial: o Estado responde por morte ou ferimento pelo risco administrativo, cabe-lhe provar a excludente, e perícia inconclusiva sobre a origem do disparo não basta para afastar a responsabilidade (PDF 13, p. 45).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Responsabilidade Civil)
+> - FGV, MPU 2025 → drone pilotado por servidores do ICMBio cai e danifica bens de Maria: responde o **ICMBio** (autarquia), objetivamente (gab. E, p. 49).
+> - FGV, MPU 2025 → odores de estação de esgoto fora das normas: a concessionária responde objetivamente, sem prova de culpa (gab. C, p. 51).
+> - FGV, TCE-RR 2025 → divulgação indevida do nome de beneficiário por servidor do TCE: demanda-se o **Estado**, direta e exclusivamente, porque o TCE é órgão (gab. C, p. 52).
+> - FGV, PC-MG 2025 → F, F, F: o Estado não responde só subsidiariamente; o agente não responde objetivamente perante a vítima; e não se precisa provar a negligência do policial para acionar o Estado (gab. B, p. 53).
+> - FGV, MACAEPREV 2024 → servidor fora da jornada, mas atuando como agente público, atropela ciclista: o ente responde objetivamente (gab. D, p. 60).
+> - FGV, Pref. Abreu e Lima 2024 → motorista da concessionária de lixo atropela Joana: ela demonstra o nexo, não o elemento subjetivo (gab. D, p. 63).
+> - FGV, TJDFT 2022 → servidora causa dano ao carro de quem foi pedir licença: responde o Município, demonstrada ou não a culpa (gab. C, p. 65).
+> - FGV, MP-BA 2022 → servidora danifica carro ao polir monumento sem seguir as normas de segurança: o Município responde mesmo sem prova de culpa (gab. C, p. 69).
+> - FGV, PC-RJ 2021 (duas questões) → arma que cai e dispara em operação; motorista do município que atropela em serviço: responde o ente, sem prova de culpa (gab. D, p. 71; gab. A, p. 72).
+> - FGV, MP-RJ 2019 (duas questões) e MP-RJ 2016 → duto de concessionária que atinge criança, embarcação de concessionária que colide e jato d'água em conserto de bueiro: concessionária objetiva, pelo risco administrativo (gab. A, p. 78; gab. C, p. 79; gab. B, p. 84).
+> - FGV, TJ-CE 2019 → carrinho de processos empurrado por técnico distraído derruba João: o Estado responde objetivamente (gab. B, p. 79).
+> - FGV, Pref. Salvador 2019 → manilha que rompe na estação de esgoto e inunda a casa vizinha: concessionária objetiva (gab. E, p. 81).
+> - FGV, DPE-RJ 2018 (duas questões) → disparo de PM que mata criança; servidor da Defensoria que cai sobre a assistida: o Estado responde objetivamente (gab. D, p. 82; gab. C, p. 83).
+> - FGV, MP-RJ 2016 → viatura do MP que bate no portão do idoso: ação contra o **Estado**, objetiva (gab. C, p. 85).
+> - FGV, TJ-PI 2015 (três questões) → policiais que agridem menor em revista: Estado objetivo; ônibus de concessionária que freia bruscamente: a concessionária responde, não o Estado; merendeira que serve galinha com osso: Estado objetivo (gab. C, p. 89; gab. D, p. 90; gab. D, p. 91).
+> - FGV, Pref. Niterói 2015 → servidor que derruba o notebook do particular no balcão: Município objetivo (gab. B, p. 92).
+> - FGV, PGE-RO 2015 (duas questões) → curto-circuito em conserto da rede que incendeia casa: concessionária objetiva; obra estadual que danifica carro: responsabilidade objetiva pelo dano causado em serviço (gab. B, p. 93; gab. D, p. 94).
+> - FGV, DETRAN-MA 2013 → veículo de autarquia que danifica carro de particular: autarquia responde objetivamente (gab. B, p. 98).
+> - FGV, SEFAZ-RJ 2011 e TJ-AM 2013 → atropelamento por ônibus de concessionária: objetiva, indiferente a vítima ser usuária ou não (gab. C, p. 107; gab. D, p. 110).
+> - FGV, DP-DF 2014 → não usuário atropelado por ônibus de concessionária: objetiva, pela tese do RE 591.874 (gab. A, p. 110).
+
+### Dupla garantia, regresso e prescrição
+- **Dupla garantia**: a vítima aciona o Estado ou a prestadora, sem provar culpa; o agente responde só ao ente, em regresso. O agente é **parte ilegítima** para a ação da vítima (Tema 940, RE 1.027.633) (PDF 13, p. 30 e 47–48).
+- O **regresso** exige dolo ou culpa do agente (responsabilidade subjetiva) e a condenação do ente; a denunciação da lide ao agente não é obrigatória (PDF 13, p. 31–33).
+- Prescrição: a ação da vítima contra a Fazenda prescreve em **5 anos** (Decreto 20.910/1932; Lei 9.494/1997, art. 1º-C), não no prazo trienal do Código Civil (Tema 553 do STJ); a pretensão regressiva por ilícito civil também prescreve, em 5 anos (RE 669.069) (PDF 13, p. 37, 40 e 49).
+- O Estado responde civilmente ainda que o agente esteja amparado por **excludente de ilicitude penal** (PDF 13, p. 49).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Responsabilidade Civil)
+> - FGV, Pref. Niterói 2024 → Maria obtém indenização do Município: responsabilidade objetiva pelo risco administrativo, com regresso contra João por dolo ou culpa (gab. A, p. 54).
+> - FGV, Pref. Vitória 2024 → a pretensão regressiva prescreve em **5 anos** (RE 669.069) (gab. C, p. 61).
+> - FGV, SSP-AM 2022 → ação contra o Estado, objetiva, e o elemento subjetivo de João fica para o regresso (gab. E, p. 68).
+> - FGV, MP-RJ 2016 → agente que espanca cidadão: Administração objetiva, com regresso contra o servidor (gab. E, p. 88).
+> - FGV, CODEMIG 2015 → motorista que avança o sinal ao digitar no celular: o ente responde sem prova de culpa, com regresso contra o agente culpado (gab. D, p. 91).
+> - FGV, SF 2008 (duas questões) → o regresso só cabe se o agente agiu com dolo ou culpa; incorreto dizer que cabe sem dolo nem culpa (gab. E, p. 96; gab. B, p. 97).
+> - FGV, TJ-AM 2013 → funcionário de concessionária agride usuário dolosamente: a concessionária responde e se ressarce do funcionário (gab. C, p. 109).
+
+### Omissão, custódia e excludentes na jurisprudência
+- Omissão **genérica** (imprópria) pede prova de culpa do serviço; omissão **específica**, quando o Estado tinha o dever e a possibilidade concreta de agir, gera responsabilidade como na ação (PDF 13, p. 24). Teses do STF (PDF 13, p. 45–47):
+  - **Fogos de artifício**: o Estado só responde se violou dever **específico**, como licenciar sem as cautelas legais ou conhecer a irregularidade e não agir (Tema 366, RE 136.861).
+  - **Foragido**: não responde pelo crime de foragido sem nexo causal direto entre a fuga e o crime (Tema 362, RE 608.880).
+  - **Detento**: responde pela morte quando descumpre o dever específico de proteção (art. 5º, XLIX; RE 841.526); não responde se não podia impedir o suicídio.
+  - **Presídio**: deve indenizar, inclusive dano moral, pelas condições degradantes, e a reserva do possível não o exime (Tema 365, RE 580.252).
+  - **Imprensa**: responde objetivamente pelo jornalista ferido por policiais em manifestação, salvo culpa exclusiva de quem ignora advertência clara para não entrar em área de risco (Tema 1.055, RE 1.209.429).
+- **Caso fortuito** sem contribuição estatal exclui; **culpa exclusiva** da vítima exclui; **culpa concorrente** só reduz a indenização (PDF 13, p. 21–23). Na concessão, roubo à mão armada é **fortuito externo**, que rompe o nexo (PDF 13, p. 48). A Súmula 387 do STJ admite cumular dano estético e dano moral (PDF 13, p. 45).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Responsabilidade Civil)
+> - FGV, TJ-MT 2024 (Juiz) → buraco na faixa: improcedente se não houver nexo com dano que o Poder Público tinha o dever e a possibilidade de impedir (gab. A, p. 57).
+> - FGV, TJ-SC 2024 → carro roubado por homens armados em rodovia concedida: improcedente contra a concessionária e o Estado, por **fortuito externo** (gab. D, p. 58).
+> - FGV, ADAB 2024 → chuva torrencial sem contribuição do Município: caso fortuito, sem responsabilidade (gab. E, p. 64).
+> - FGV, PC-AM 2021 → morte de detento com causa impeditiva da atuação estatal: rompeu-se o nexo, improcedente (gab. D, p. 67).
+> - FGV, SEFAZ-AM 2022 → jornalista ferido em manifestação que ignorou advertência: objetiva, mas com culpa exclusiva da vítima (gab. B, p. 73); é a Q50 da prova, já no callout *Prova anterior* deste `##`.
+> - FGV, DPE-MS 2021 → manifestante ferido em conflito: objetiva, salvo culpa exclusiva se descumpriu advertência clara sobre área de risco (gab. C, p. 74).
+> - FGV, MP-GO 2022 → crime de foragido: sem nexo direto entre a fuga e o latrocínio, não há responsabilidade (gab. C, p. 73).
+> - FGV, TJ-AP 2021 (Juiz) → explosão em mercearia que vendia fogos irregularmente: improcedente sem violação de dever específico de agir (gab. E, p. 75).
+> - FGV, MP-GO 2021 → condições degradantes do presídio: procedente, inclusive dano moral (gab. A, p. 76).
+> - FGV, SMF Niterói 2015 → infecção hospitalar por omissão **específica** no atendimento: objetiva do Município (gab. A, p. 86).
+> - FGV, TJ-PI 2015 → Estado que não reforça a segurança pedida pelos moradores: omissão genérica, responsabilidade **subjetiva** (gab. D, p. 89).
+> - FGV, TJ-CE 2019 → culpa concorrente da vítima: procedente, com redução da indenização (gab. C, p. 80).
+> - FGV, IBGE 2016 → motociclista na contramão e acima da velocidade bate no carro oficial: culpa exclusiva da vítima afasta a responsabilidade da fundação (gab. B, p. 88).
+> - FGV, MP-RJ 2016 → notificação entregue no portão, sem que os vizinhos ouvissem o teor: improcedente, faltam os elementos da responsabilidade (gab. E, p. 87).
 
 ## - Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
@@ -4009,6 +4444,37 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 2º A obtenção de benefícios a que se refere o caput deste artigo fica limitada às microempresas e às empresas de pequeno porte que, no ano-calendário de realização da licitação, ainda não tenham celebrado contratos com a Administração Pública cujos valores somados extrapolem a receita bruta máxima admitida para fins de enquadramento como empresa de pequeno porte, devendo o órgão ou entidade exigir do licitante declaração de observância desse limite na licitação.
 > § 3º Nas contratações com prazo de vigência superior a 1 (um) ano, será considerado o valor anual do contrato na aplicação dos limites previstos nos §§ 1º e 2º deste artigo.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 1)
+> - FGV, TJ-MT 2024 Técnico → não se subordina à Lei 14.133 o contrato que tenha por objeto **operação de crédito** (art. 3º, I); locação, compra por encomenda, concessão de uso de bem público e serviços técnico-profissionais estão no art. 2º (gab. D, p. 148).
+> - FGV, DNIT 2024 Analista → certos o I (a lei se aplica à alienação e à concessão de direito real de uso de bens, art. 2º, I) e o III (gestão por competências, art. 7º); errado o II, porque a **gestão de dívida pública** fica fora (art. 3º, I) (gab. C, p. 169).
+> - FGV, FUNSAÚDE-CE 2021 → a exceção é o contrato de **operação de crédito, interno ou externo** (art. 3º, I) (gab. B, p. 171).
+
+### Competência para legislar e vedações locais (STF e STJ)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Normas gerais × específicas:** compete privativamente à União legislar sobre <mark style="background:#fff88f">normas gerais de licitação e contratação</mark>, em todas as modalidades (CF, art. 22, XXVII); Estados, DF e Municípios editam as **normas específicas** <mark style="background:#fff88f">sem precisar de delegação</mark> por lei complementar (o art. 22, parágrafo único, não se aplica aqui), observadas as normas gerais. Se a União editar norma específica, ela vale só para a União (Estratégia, Licitações parte 1, p. 6–7).
+- **O que é norma geral:** não há definição precisa; são normas gerais, entre outras, as modalidades, os casos de contratação direta, os critérios de julgamento e as condições de habilitação (p. 7).
+- **Duas normas gerais hoje:** a Lei 14.133/2021 (Administração direta, autárquica e fundacional) e a Lei 13.303/2016 (estatais, CF, art. 173, § 1º, III) (p. 8).
+- **STF: lei local que invade a norma geral (inconstitucional):**
+  - ⚠️ criar hipótese de **dispensa** fora da lei federal (ADI 4.658/PR; RE 1.419.333 AgR) (p. 144 e 169);
+  - exigir **certidão de violação aos direitos do consumidor** na habilitação: só a lei federal, em âmbito geral, cria desequiparações entre concorrentes (ADI 3.735/MS, 2016) (p. 144);
+  - obrigar a comprar o **mínimo de 65%** do que estiver no registro de preços (ADI 4.748) (p. 145);
+  - autorizar os órgãos de segurança pública estaduais a **vender armas de fogo** aos seus integrantes por venda direta (ADI 7.004/AL, 2023) (p. 145).
+- **STF: lei local que pode (Tema 1001):** <mark style="background:#fff88f">é constitucional o ato normativo municipal</mark>, em competência suplementar, que proíba licitar ou contratar com (a) agentes eletivos, (b) ocupantes de cargo em comissão ou função de confiança, (c) cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade até o 3º grau, inclusive, de qualquer destes e (d) os demais servidores municipais (RE 910.552/MG, julgado em 4/7/2023). ⚠️ A vedação de parentes <mark style="background:#fff88f">não alcança o parente de servidor sem cargo em comissão ou função de confiança</mark> (interpretação conforme no mesmo RE) (p. 145).
+- **STJ:** não participa a empresa que tem no quadro servidor ou dirigente do órgão contratante ou responsável pela licitação, <mark style="background:#fff88f">ainda que o servidor esteja de licença</mark> (Jurisprudência em Teses, ed. 97; REsp 254.115/SP) (p. 146).
+
+> [!tip]- Lupa: a lei local pode isso?
+> - **A ideia em uma frase:** a lei local pode apertar a moralidade (afastar parentes de quem decide), mas não pode criar dispensa, requisito de habilitação ou obrigação de compra que a norma geral não prevê.
+> - **Passo a passo:** (1) a regra cria exceção à licitação ou restringe, em âmbito geral, quem pode disputar? → norma geral, só a União; (2) atende a peculiaridade local ou reforça impessoalidade e moralidade? → norma específica, cabe ao ente; (3) parente de servidor comum, sem comissão nem função, fica fora da vedação.
+> - **O erro clássico:** achar que o Estado precisa de lei complementar federal para legislar sobre licitação (não precisa) ou estender o Tema 1001 ao parente de qualquer servidor.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o art. 14, IV, já veda o vínculo e o parentesco até o 3º grau com quem atua na licitação ou no contrato; o Tema 1001 deixa a lei municipal ir além.
+> - [[P1 - Direito Administrativo#Estatais: licitações (Lei 13.303)]]: a outra norma geral, a das estatais.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 1)
+> - FGV, CGE-PB 2024 Auditor → a lei estadual pode **vedar licitar e contratar com cônjuge, companheiro e parente até o 3º grau** do governador, do vice e de comissionados; não pode criar dispensa, exigir mínimo do registro de preços, vender armas diretamente nem exigir certidão de consumidor (gab. E, p. 168). ⚠️ O comentário do PDF atribui a tese ao RE 423.560; na jurisprudência do mesmo PDF (p. 145) ela é do RE 910.552 (Tema 1001).
+> - FGV, MACAEPREV 2024 → esposa de **professor** (sem comissão nem função) sócia da contratada: o contrato é **regular**, porque a vedação não alcança parente de servidor comum (gab. B, p. 166).
+
 ### Definições (art. 6º)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
@@ -4242,6 +4708,14 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!quote]- Texto literal: Art. 6º, LX (Lei 14.133/2021, PDF p.1)
 > LX - agente de contratação: pessoa designada pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 2)
+> - FGV, Caraguatatuba 2024 Fiscal Municipal → execução por preço certo e total: **empreitada por preço global** (art. 6º, XXIX); concorrência é modalidade, e convite não existe mais (gab. D, p. 199).
+> - FGV, Caraguatatuba 2024 Engenheiro → obra para gerar economia, paga em percentual da economia: **contrato de eficiência** (art. 6º, LIII) (gab. C, p. 200).
+> - FGV, Caraguatatuba 2024 Fiscal Municipal → contratado faz projeto **básico e executivo**, executa e entrega: **contratação integrada** (gab. A, p. 207).
+> - FGV, Caraguatatuba 2024 Fiscal de Tributos → contratado faz só o projeto **executivo**: **semi-integrada**; o básico já existe (gab. B, p. 208).
+> - FGV, CGE-PB 2024 → mesma definição, mesma resposta: **semi-integrada**; "empreitada integral" é o empreendimento inteiro entregue em condições de operar (gab. E, p. 212).
+> - FGV, DNIT 2024 → depois de fornecer o objeto, o contratado opera e mantém por prazo determinado: **fornecimento e prestação de serviço associado** (gab. E, p. 218).
+
 ### Objetivos, fases e formalidades (arts. 11 a 17)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -4367,6 +4841,15 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > II - conclusão de fases ou de objetos de contratos;
 > III - material e corpo técnico apresentados por empresa para fins de habilitação.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 1)
+> - FGV, Caraguatatuba 2024 Farmacêutico → é objetivo do processo licitatório **incentivar a inovação e o desenvolvimento nacional sustentável** (art. 11, IV); as outras alternativas (ETP, edital, riscos, condições de pagamento) são itens da fase preparatória do art. 18 (gab. A, p. 154).
+> - FGV, Caraguatatuba 2024 Técnico em Contabilidade → mesmo ponto: inovação e desenvolvimento nacional sustentável; "transparência contábil", "rodízio" e "predomínio de contratações nacionais" não estão no art. 11 (gab. E, p. 155).
+> - FGV, PGM Macaé 2024 Procurador → só o **primo** (colateral de 4º grau) do agente da licitação pode participar, porque o art. 14, IV, vai **até o 3º grau**; ficam de fora os condenados com trânsito em julgado por contratar adolescente e por trabalho infantil nos 5 anos anteriores ao edital (VI), quem tem vínculo comercial com o agente (IV) e as coligadas concorrendo entre si (V) (gab. E, p. 161).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 2)
+> - FGV, Caraguatatuba 2024 Fiscal de Posturas → depois de propostas e lances: **julgamento, habilitação, recursos e homologação** (art. 17, IV a VII) (gab. A, p. 192).
+> - FGV, CGE-PB 2024 → rito comum de concorrência e pregão: preparatória, divulgação do edital, propostas e lances, julgamento, habilitação, recursal e homologação (art. 17) (gab. D, p. 214).
+
 ### Agentes da contratação (arts. 7º a 10)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
@@ -4461,6 +4944,10 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > I - (VETADO);
 > II - provas da prática de atos ilícitos dolosos constarem nos autos do processo administrativo ou judicial.
 > § 2º Aplica-se o disposto no caput deste artigo inclusive na hipótese de o agente público não mais ocupar o cargo, emprego ou função em que foi praticado o ato questionado.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 1)
+> - FGV, Caraguatatuba 2024 Advogado → o agente de contratação Clemente **não** deve ser indicado fiscal do mesmo contrato, pela **segregação de funções** (art. 7º, § 1º), ainda que as duas funções não sejam simultâneas no tempo (gab. A, p. 157).
+> - FGV, DNIT 2024 Analista → item III certo: cabe à autoridade máxima promover **gestão por competências** e designar os agentes das funções essenciais (art. 7º) (gab. C, p. 169).
 
 ### Instrução do processo licitatório (arts. 18 a 27)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -4656,6 +5143,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!quote]- Texto literal: Art. 27 (Lei 14.133/2021, PDF p.1)
 > Art. 27. Será divulgada, em sítio eletrônico oficial, a cada exercício financeiro, a relação de empresas favorecidas em decorrência do disposto no art. 26 desta Lei, com indicação do volume de recursos destinados a cada uma delas.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 2)
+> - **FGV, RFB 2023 (Analista Tributário)** → catálogo eletrônico de padronização no PNCP (água mineral, com termo de referência modelo): se a Administração **não** usar o catálogo, deve **justificar por escrito** e anexar ao processo (art. 19, § 2º); o catálogo e os modelos de minuta estão na lei (art. 19, II e IV), servem ao termo de referência e o federal pode ser adotado por Estados e Municípios (gab. E, p. 220).
+
 ### Modalidades de licitação (arts. 28 a 32)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -4773,6 +5263,17 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > XII - (VETADO).
 > § 2º Os profissionais contratados para os fins do inciso XI do § 1º deste artigo assinarão termo de confidencialidade e abster-se-ão de atividades que possam configurar conflito de interesses.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 1)
+> - FGV, TJ-MT 2024 Analista → rolos de papel higiênico, bem comum, menor preço: **pregão**; credenciamento e pré-qualificação são procedimentos auxiliares, não modalidades (gab. D, p. 148).
+> - FGV, TJ-RR 2024 Técnico → material de escritório (bem comum) e trabalho técnico de arquitetura: **pregão e concurso** (art. 6º, XLI e XXXIX) (gab. D, p. 149).
+> - FGV, TJ-RR 2024 Analista → a modalidade nova da Lei 14.133 é o **diálogo competitivo**; a tomada de preços acabou e a cotação prévia nunca foi modalidade (gab. E, p. 150).
+> - FGV, ENAM 2024 → diálogo competitivo para segurança cibernética com soluções já consolidadas no mercado: certos o II (padrões objetivos → pregão obrigatório, art. 29) e o III (o diálogo não serve a bens e serviços comuns); errado o I (não basta querer discutir condições com os fornecedores) (gab. D, p. 151).
+> - FGV, Caraguatatuba 2024 Controlador → o diálogo competitivo exige objeto com **inovação tecnológica ou técnica** (art. 32, I, "a"); as outras alternativas são casos de inexigibilidade do art. 74 (gab. A, p. 156).
+> - FGV, MACAEPREV 2024 Direito → serviços comuns e especiais de engenharia com maior desconto: **concorrência**; ⚠️ é vedado combinar modalidades (art. 28, § 2º) (gab. E, p. 157).
+> - FGV, MACAEPREV 2024 Administração → a inovação da lei é o **diálogo competitivo**; o pregão eletrônico continua e a contratação direta não virou regra (gab. A, p. 158).
+> - FGV, Vitória 2024 → V/F do pregão: F (admite maior desconto), V (serviço comum de engenharia, art. 29, parágrafo único), F (locação de imóvel não é bem ou serviço comum), F (não cabe a serviço técnico especializado intelectual) (gab. A, p. 160).
+> - FGV, PC-RJ 2021 → computadores com segurança de dados, com inovação, solução a adaptar e especificação imprecisa: **diálogo competitivo**, com proposta final depois dos diálogos (arts. 6º, XLII, e 32) (gab. C, p. 175).
+
 ### Critérios de julgamento (arts. 33 a 39)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -4883,6 +5384,10 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 4º Nos casos em que não for gerada a economia prevista no contrato de eficiência:
 > I - a diferença entre a economia contratada e a efetivamente obtida será descontada da remuneração do contratado;
 > II - se a diferença entre a economia contratada e a efetivamente obtida for superior ao limite máximo estabelecido no contrato, o contratado sujeitar-se-á, ainda, a outras sanções cabíveis.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 1)
+> - FGV, Caraguatatuba 2024 Fiscal de Tributos → fiscalização, supervisão e gerenciamento de obra estimados em R$ 400 mil: serviço técnico intelectual acima do teto do art. 37, § 2º, julgado por **melhor técnica** (ou técnica e preço, com 70% para a técnica); o teto de R$ 300 mil da lei vale R$ 392.952,63 em 2026 (Decreto 12.807/2025) (gab. B, p. 165).
+> - FGV, TCE-AM 2021 MPC → certo: o **maior retorno econômico** é exclusivo do contrato de eficiência, com remuneração em percentual proporcional à economia obtida (art. 39); erros: o maior desconto usa o preço **global** e se estende aos aditivos (art. 34, § 2º); a melhor técnica considera só as propostas dos licitantes; em técnica e preço o limite é de 70% para a técnica (art. 36, § 2º), não preço com o dobro do peso; no menor preço os custos indiretos **podem** entrar (art. 34, § 1º) (gab. C, p. 176).
 
 ### Disposições setoriais (arts. 40 a 52)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -5083,6 +5588,12 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 5º As propostas de todos os licitantes estarão sujeitas às mesmas regras e condições, na forma estabelecida no edital.
 > § 6º Observados os termos desta Lei, o edital não poderá prever condições de habilitação, classificação e julgamento que constituam barreiras de acesso ao licitante estrangeiro, admitida a previsão de margem de preferência para bens produzidos no País e serviços nacionais que atendam às normas técnicas brasileiras, na forma definida no art. 26 desta Lei.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 2)
+> - FGV, Niterói 2024 Controle Interno → o planejamento de compras observa o **registro de preços, quando pertinente** (art. 40, II); as erradas invertem: condições **diferentes** do setor privado, armazenamento que deteriora, "vedação" ao parcelamento, fornecimento contínuo vedado (gab. A, p. 198).
+> - FGV, SEFAZ-AM 2022 Assistente → certa: **condições de aquisição e pagamento semelhantes às do setor privado** (art. 40, I); erradas: registro de preços "sempre", deterioração tolerada, parcelamento vedado (gab. A, p. 233).
+> - FGV, DNIT 2024 → o parcelamento nas compras considera a **viabilidade da divisão do objeto em lotes** (art. 40, § 2º, I); fornecedor exclusivo, economia de escala e sistema único são os casos em que **não** se parcela (gab. B, p. 217).
+> - FGV, PC-AM 2022 Delegado → depósito comum, sem características que tornem necessária a escolha: a locação é **precedida de licitação** e de avaliação do bem, do estado de conservação, das adaptações e do prazo de amortização (art. 51); não há autorização legislativa nem leilão (gab. D, p. 229).
+
 ### Divulgação do edital (arts. 53 e 54)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -5111,6 +5622,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 1º Sem prejuízo do disposto no caput, é obrigatória a publicação de extrato do edital no Diário Oficial da União, do Estado, do Distrito Federal ou do Município, ou, no caso de consórcio público, do ente de maior nível entre eles, bem como em jornal diário de grande circulação.
 > § 2º É facultada a divulgação adicional e a manutenção do inteiro teor do edital e de seus anexos em sítio eletrônico oficial do ente federativo do órgão ou entidade responsável pela licitação ou, no caso de consórcio público, do ente de maior nível entre eles, admitida, ainda, a divulgação direta a interessados devidamente cadastrados para esse fim.
 > § 3º Após a homologação do processo licitatório, serão disponibilizados no Portal Nacional de Contratações Públicas (PNCP) e, se o órgão ou entidade responsável pela licitação entender cabível, também no sítio referido no § 2º deste artigo, os documentos elaborados na fase preparatória que porventura não tenham integrado o edital e seus anexos.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 2)
+> - FGV, Caraguatatuba 2024 Advogado → a advogada que assessora as licitações elabora o parecer **ao fim da fase preparatória**, apreciando o processo por **critérios objetivos prévios de atribuição de prioridade** (art. 53, § 1º, I); erradas: parecer depois do edital e só com pressupostos de direito (o § 1º, II, pede fato e direito), assessoria jurídica como **primeira** linha de defesa (é a segunda, art. 169, II) e modelos padronizados vedados (o art. 19, IV, manda criá-los) (gab. D, p. 200).
 
 ### Julgamento, habilitação e encerramento (arts. 55 a 71)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-02
@@ -5384,6 +5898,14 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 3º Nos casos de anulação e revogação, deverá ser assegurada a prévia manifestação dos interessados.
 > § 4º O disposto neste artigo será aplicado, no que couber, à contratação direta e aos procedimentos auxiliares da licitação.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 2)
+> - FGV, MPU 2025 Atuarial → entre os critérios de desempate do art. 60 está o **programa de integridade** (IV); as distratoras são critérios inexistentes ou de outros dispositivos (reciclados, egressos do sistema prisional, Mercosul, mulheres vítimas de violência) (gab. A, p. 180).
+> - FGV, MP-GO 2021 Promotor → falharam a disputa final (I) e o desempenho contratual prévio (II): o próximo é a **equidade entre homens e mulheres** no trabalho (III); o programa de integridade vem depois (IV) (gab. C, p. 235).
+> - FGV, CAGE-RS 2025 → certo só o II: recusar-se a assinar ou não apresentar os documentos **executa a garantia de proposta pelo valor integral** (art. 58, § 3º); errados: devolução em 5 dias úteis (são **10**, § 2º) e teto de 5% (é **1%**, § 1º) (gab. B, p. 195).
+> - FGV, CGM Cuiabá 2025 → entregues os documentos de habilitação, **não se substituem nem se apresentam novos**, salvo em diligência, por exemplo para atualizar documento vencido após o recebimento das propostas (art. 64); erradas: habilitação "necessariamente" posterior, vedação de sanar falhas que não alteram a substância (o § 1º permite) e conteúdo da habilitação fiscal trocado pelo da jurídica (gab. D, p. 196).
+> - FGV, MACAEPREV 2024 → afirmativa **incorreta**: a conformidade das propostas abrangeria ao menos as três mais bem classificadas; a lei permite verificar **só a mais bem classificada** (art. 59, § 1º) (gab. E, p. 203).
+> - FGV, DNIT 2024 → no modo de disputa **aberto** não cabe **técnica e preço** (art. 56, § 2º) (gab. A, p. 216).
+
 ### Contratação direta (arts. 72 a 75)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-02
 
@@ -5541,10 +6063,34 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 6º Para os fins do inciso VIII do caput deste artigo, considera-se emergencial a contratação por dispensa com objetivo de manter a continuidade do serviço público, e deverão ser observados os valores praticados pelo mercado na forma do art. 23 desta Lei e adotadas as providências necessárias para a conclusão do processo licitatório, sem prejuízo de apuração de responsabilidade dos agentes públicos que deram causa à situação emergencial.
 > § 7º Não se aplica o disposto no § 1º deste artigo às contratações de até R$ 8.000,00 (oito mil reais) de serviços de manutenção de veículos automotores de propriedade do órgão ou entidade contratante, incluído o fornecimento de peças.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 2)
+> - **FGV, RFB 2023 (Analista Tributário)** → sede da Receita no imóvel de Cristiane, cujas instalações e localização tornam necessária a escolha (com estudos): **inexigibilidade** para a locação, instruída nos termos da lei (art. 74, V); não é dispensa, não cabe pregão e a Administração pode ser locatária (gab. A, p. 221).
+> - FGV, SEFAZ-ES 2021 AFRE → mesmo caso (imóvel ao lado da Secretaria): **inexigibilidade**, com certificação de que não há imóvel público vago que atenda e justificativas da singularidade e da vantagem (art. 74, § 5º) (gab. B, p. 228).
+> - FGV, TJ-RR 2024 Técnico → o rol da **inexigibilidade é exemplificativo** ("em especial", art. 74), porque outras situações podem tornar a competição inviável; o da dispensa é taxativo (gab. D, p. 187).
+> - FGV, CGM Cuiabá 2025 → licitação deserta ou fracassada há menos de 1 ano, doenças raras e alta complexidade com defesa nacional, **com competição viável**: **nenhuma** é inexigibilidade, todas são dispensa (gab. E, p. 182).
+> - FGV, TJ-RR 2024 Analista → exemplos certos: inexigível o objeto de **credenciamento** (art. 74, IV); dispensável a associação de **pessoas com deficiência** sem fins lucrativos, com preço de mercado e serviço prestado só por elas (art. 75, XIV) (gab. D, p. 188).
+> - FGV, TJ-AP 2021 Juiz → objeto que deva ou possa ser contratado por credenciamento: licitação **inexigível**, por expressa previsão legal (art. 74, IV) (gab. A, p. 232).
+> - FGV, CGU 2021 AFFC → controle de qualidade, ensaios e monitoramento de obras e meio ambiente, por empresa de **notória especialização**: **inexigibilidade** (art. 74, III) (gab. E, p. 223).
+> - FGV, PC-RJ 2021 → treinamento em inteligência policial por empresa de notória especialização, R$ 800 mil: **inexigibilidade** (art. 74, III, "f"); o valor não muda nada (gab. C, p. 225).
+> - FGV, TJ-RO 2021 Técnico → mesmo ponto, treinamento de R$ 500 mil: **inexigibilidade** (gab. B, p. 226).
+> - FGV, MPU 2025 Direito → profissionais para a comissão de avaliação de critérios de técnica **sem** notória especialização: **licitação**, porque a dispensa do art. 75, XIII, exige a notória especialização (gab. E, p. 179).
+> - FGV, CNU 2025 → entidades sem fins lucrativos para **cisternas** no semiárido: licitação **dispensável** (art. 75, XVII) (gab. D, p. 178).
+> - FGV, Niterói 2024 Ciências Contábeis → medicamentos só para **doenças raras** definidas pelo Ministério da Saúde: **dispensa** (art. 75, IV, "m") (gab. A, p. 186).
+> - FGV, FUNSAÚDE-CE 2021 → mesmo ponto (doenças raras); erradas: transferência de tecnologia com ato de direção "estadual ou municipal" (é só a **nacional**) e efetivos militares em estada "de qualquer duração" (gab. A, p. 227).
+> - FGV, CGU 2021 TFFC → transferência de tecnologia de produtos estratégicos para o SUS, R$ 800 mil: **dispensa** (art. 75, XII), com as cautelas do art. 72 (gab. B, p. 224).
+> - FGV, SSP-AM 2022 → coleta de recicláveis por cooperativas de **catadores** de baixa renda: **dispensa** (art. 75, IV) (gab. C, p. 225).
+> - FGV, Caraguatatuba 2024 Controlador → é dispensável repetir licitação de menos de 1 ano, com as mesmas condições, quando **não surgiram interessados ou propostas válidas** (art. 75, III, "a") (gab. A, p. 190).
+> - FGV, MACAEPREV 2024 → manutenção de veículos por R$ 140 mil: **licita-se**, porque passa do teto do art. 75, I (R$ 100 mil na lei, atualizado por decreto) (gab. D, p. 193).
+> - FGV, Pref. Macaé 2024 → doze contratos de R$ 11 mil de manutenção de veículos no ano: **fracionamento ilegal** da despesa (art. 75, § 1º); "parcelamento" é princípio, não vício, e não há dolo nem erro grosseiro demonstrados. ⚠️ O PDF aponta a falha do enunciado: as unidades gestoras eram diferentes, e o somatório é por unidade gestora (§ 1º, II) (gab. A, p. 210).
+> - FGV, MACAEPREV 2024 Direito → fundação qualificada como **agência executiva**, obra de R$ 150 mil: dispensável, pelo limite **em dobro** (art. 75, § 2º); pagamento preferencialmente por **cartão de pagamento**, com extrato no PNCP (§ 4º); errado o I, porque na fraude o contratado e o agente respondem **solidariamente** (art. 73) (gab. D, p. 209).
+> - FGV, Niterói 2024 Ciências Contábeis → auditoria de contrato emergencial: certos verificar os requisitos da dispensa (art. 72) e a entrega dos insumos; errado comparar com as últimas contratações da própria Secretaria, que não é o parâmetro de preço do art. 23 (gab. C, p. 205).
+
 ### Princípios (art. 5º)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Art. 5º:** na aplicação da lei serão observados <mark style="background:#fff88f">22 princípios</mark>: legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade administrativa, igualdade, planejamento, transparência, eficácia, **segregação de funções**, **motivação**, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável, assim como as disposições da <span class="g-cond">LINDB (Decreto-Lei 4.657/1942)</span>. *(PDF p.1)*
+- **Princípios implícitos (correlatos):** a **adjudicação compulsória** impede atribuir o objeto a terceiro que não seja o vencedor, abrir nova licitação para o mesmo objeto enquanto válida a adjudicação e protelar a contratação sem motivo, mas <mark style="background:#fff88f">não dá direito subjetivo à assinatura do contrato</mark>: por motivo superveniente, a Administração pode deixar de contratar (Estratégia, Licitações parte 1, p. 48).
+- **Formalismo moderado:** o processo é formal (documentos por escrito, com data, local e assinatura, art. 12, I), mas a <mark style="background:#fff88f">falha meramente formal que não compromete a qualificação do licitante nem a compreensão da proposta não o afasta nem invalida o processo</mark> (art. 12, III); só se desclassificam propostas com vícios insanáveis (art. 59, I) e só se anulam atos com vício insanável, aproveitando os demais (art. 71, III e § 1º) (p. 48–49).
 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q22 (gab. C · oficial)
 > **Trecho usado:** "segregação de funções, da motivação"
@@ -5565,6 +6111,14 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!quote]- Texto literal: Art. 5º (Lei 14.133/2021, PDF p.1)
 > Art. 5º Na aplicação desta Lei, serão observados os princípios da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do desenvolvimento nacional sustentável, assim como as disposições do Decreto-Lei nº 4.657, de 4 de setembro de 1942 (Lei de Introdução às Normas do Direito Brasileiro).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 1)
+> - FGV, TCE-PI 2025 Auditor → "quem controla não deve executar, quem executa não deve controlar": **segregação de funções** (art. 5º; art. 7º, § 1º) (gab. D, p. 146).
+> - FGV, Caraguatatuba 2024 Fiscal → **adjudicação compulsória**: não se abre nova licitação nem se contrata outro enquanto válida a anterior; as distratoras descrevem formalismo moderado, julgamento objetivo, vinculação ao edital e o próprio procedimento formal (gab. E, p. 163).
+> - FGV, FHEMIG 2023 → legalidade, publicidade e eficiência; "pessoalidade", "discrição" e "credibilidade" não são princípios (gab. B, p. 170).
+> - FGV, PC-RJ 2021 → segregação de funções e desenvolvimento nacional sustentável; as distratoras invertem o nome (julgamento **subjetivo**, **concentração** de funções, **ausência** de motivação) (gab. E, p. 172).
+> - FGV, FUNSAÚDE-CE 2021 → o princípio que assegura a qualquer interessado participar ou fiscalizar o processo é a **publicidade** (gab. A, p. 173).
+> - FGV, TCE-AM 2021 → certa a segregação de funções; erradas: vinculação ao edital que não obrigaria a Administração, julgamento objetivo que vedaria marca "em qualquer hipótese", publicação imediata das propostas (o conteúdo fica sob sigilo até a abertura, art. 13, parágrafo único, I) e planejamento dependente de autorização prévia dos órgãos de controle (gab. A, p. 174).
 
 ### Alienação de bens (arts. 76 e 77)
 - [x] status [dom:: 2] [peso:: 2] ✅ 2026-10-02
@@ -5644,6 +6198,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!quote]- Texto literal: Art. 77 (Lei 14.133/2021, PDF p.2)
 > Art. 77. Para a venda de bens imóveis, será concedido <span class="g-cond">direito de preferência ao licitante que, submetendo-se a todas as regras do edital, comprove a ocupação do imóvel objeto da licitação</span>.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 2)
+> - FGV, Niterói 2024 Direito → imóvel de **autarquia** municipal: **autorização legislativa e leilão** (art. 76, I, que alcança autarquias e fundações) (gab. A, p. 185).
+> - FGV, TJ-RO 2021 Oficial de Justiça → bloco do fórum sem uso: avaliação, autorização legislativa e **leilão** (gab. D, p. 230).
+> - FGV, TCE-AM 2021 Obras → prédio estadual sem uso: autorização **legislativa** (não do Governador nem do Tribunal de Contas) e **leilão** (não concorrência) (gab. D, p. 230).
 
 ### Instrumentos auxiliares (arts. 78 a 88)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -5848,6 +6407,14 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Como cobrou:** conceito — a certa diz: "procedimento auxiliar das contratações e licitações, utilizado, entre outras hipóteses, quando viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q6]]
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 2)
+> - FGV, TCE-PI 2025 TI → software de IA a desenvolver durante o certame, registro de preços de notebooks e chamamento de profissionais para contratação simultânea e padronizada: **diálogo competitivo, sistema de registro de preços e credenciamento** (gab. E, p. 183).
+> - FGV, MACAEPREV 2024 Auditoria → seleção prévia de licitantes com condições de habilitação para licitação futura: **pré-qualificação** (art. 80, I) (gab. B, p. 194).
+> - FGV, DNIT 2024 → a pré-qualificação vale por **até 1 ano**, podendo ser atualizada a qualquer tempo (art. 80, § 8º) (gab. C, p. 215).
+> - FGV, Caraguatatuba 2024 Controlador → os estudos do **PMI** são remunerados **só pelo vencedor** da licitação, vedada cobrança do poder público; não obrigam a licitar, não dão preferência nem direito a ressarcimento (art. 81, § 2º) (gab. E, p. 191).
+> - FGV, MACAEPREV 2024 Auditoria → primeiro registro de preços do objeto, sem demandas anteriores e sem volume total: **admitido**, desde que indicado o **valor máximo da despesa**; nesse caso é vedada a participação de outro órgão na ata (art. 82, § 3º) (gab. E, p. 201).
+> - FGV, TCU 2021 AUFC → autarquia que adere à ata do Ministério para 10 de 40 carros: **carona**, que exige **anuência do gerenciador** e não obriga o fornecedor a contratar (art. 86) (gab. B, p. 231).
+
 ### Formalização dos contratos (arts. 89 a 95)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -5997,6 +6564,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 1º Às hipóteses de substituição do instrumento de contrato, aplica-se, no que couber, o disposto no art. 92 desta Lei.
 > § 2º É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de prestação de serviços de pronto pagamento, assim entendidos aqueles <mark style="background:rgba(255,0,0,0.25)">de valor não superior a R$ 10.000,00 (dez mil reais)</mark>.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
+> - FGV, Niterói 2024 Direito → contrato verbal de pequena compra de R$ 5 mil: **válido**, porque o verbal é nulo salvo o de pequenas compras ou serviços de pronto pagamento de até R$ 10 mil (art. 95, § 2º; R$ 13.098,41 em 2026, Decreto 12.807/2025) (gab. E, p. 203).
+
 ### Garantias (arts. 96 a 102)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -6057,6 +6627,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Parágrafo único. Na hipótese de inadimplemento do contratado, serão observadas as seguintes disposições:
 > I - caso a seguradora execute e conclua o objeto do contrato, estará isenta da obrigação de pagar a importância segurada indicada na apólice;
 > II - caso a seguradora não assuma a execução do contrato, pagará a integralidade da importância segurada indicada na apólice.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
+> - FGV, MACAEPREV 2024 → contrato de R$ 2 milhões, sem alta complexidade, com R$ 300 mil em bens do Município sob depósito da contratada: garantia de **até R$ 400 mil**, isto é, 5% do valor (R$ 100 mil, art. 98) mais o valor dos bens em depósito (art. 101); erradas: o seguro-garantia **continua** sem o pagamento do prêmio (art. 97, II), a apólice vale **igual ou mais** que o contrato (art. 97, I), na suspensão por culpa da Administração o contratado não renova a garantia (art. 96, § 2º) e a majoração vai até **10%**, não 30% (gab. A, p. 209).
 
 ### Alocação de riscos e prerrogativas (arts. 103 e 104)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
@@ -6122,6 +6695,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Como cobrou:** exceção — a certa é "(C) impõe a revisão do equilíbrio contratual na hipótese de desoneração tributária com comprovada repercussão sobre os preços contratados"; a (D) aplica a renúncia do § 5º ao risco tributário, que o inciso II ressalva
 > **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q27]]
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
+> - FGV, MACAEPREV 2024 → certas II (ocupação provisória de bens, pessoal e serviços quando há risco a serviço essencial) e III (alteração unilateral com revisão das cláusulas econômico-financeiras); errada I, porque essas cláusulas **não mudam sem concordância do contratado** (art. 104, § 1º) (gab. D, p. 190).
+> - FGV, Caraguatatuba 2024 Fiscal → cláusula exorbitante, pela letra da lei: **modificação unilateral** para adequar ao interesse público (art. 104, I); garantia, legislação aplicável, preço e habilitação são cláusulas necessárias do art. 92 (gab. B, p. 200).
+> - FGV, CVM 2024 → a alocação de riscos é **quantificada** para projetar os custos no valor estimado da contratação (art. 103, § 3º); errada a que tirava do reequilíbrio a variação de tributos por lei nova, que é exceção (§ 5º) (gab. D, p. 217).
+
 ### Duração e execução dos contratos (arts. 105 a 123)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -6137,6 +6715,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Art. 115 — execução:** o contrato é executado fielmente, e cada parte responde pela inexecução. § 1º: é proibido à Administração <span class="g-cond">retardar imotivadamente</span> obra ou serviço, inclusive na posse de novo chefe do Poder Executivo ou de novo titular do órgão. § 4º: em engenharia, se o licenciamento ambiental é responsabilidade da Administração, a manifestação ou licença prévia é obtida <mark style="background:#fff88f">antes da divulgação do edital</mark>. § 5º: impedimento, ordem de paralisação ou suspensão prorrogam o cronograma automaticamente, por simples apostila. § 6º: em obras, paralisação por mais de <span class="g-prazo">1 mês</span> exige aviso público no sítio oficial e em placa na obra, com motivo, responsável e data prevista de reinício. § 7º: os textos são elaborados pela Administração. O PDF não traz os §§ 2º e 3º. *(PDF p.3)*
 - **Arts. 116 a 120 — reserva de cargos, fiscal, preposto e responsabilidade:** art. 116: durante toda a execução, o contratado cumpre a reserva de cargos (pessoa com deficiência, reabilitado, aprendiz) e comprova quando solicitado. Art. 117: a execução é acompanhada por 1 ou mais <mark style="background:#fff88f">fiscais do contrato</mark>, designados conforme o art. 7º, com possibilidade de contratar terceiros para assisti-los; § 1º: registro próprio das ocorrências; § 2º: informam aos superiores o que ultrapassar sua competência; § 3º: auxílio do jurídico e do controle interno; § 4º: o terceiro assume <span class="g-cond">responsabilidade civil objetiva</span> pela veracidade e precisão das informações, firma termo de confidencialidade e <span class="g-cond">não exerce atribuição própria e exclusiva de fiscal</span>, e a contratação não exime o fiscal, nos limites das informações recebidas. Art. 118: preposto aceito pela Administração no local da obra ou do serviço. Art. 119: o contratado repara, corrige, remove, reconstrói ou substitui, a suas expensas, o objeto com vícios, defeitos ou incorreções. Art. 120: o contratado responde pelos danos causados à Administração ou a terceiros, e a fiscalização <mark style="background:#fff88f">não exclui nem reduz</mark> essa responsabilidade. *(PDF p.3)*
 - **Art. 121 — encargos e responsabilidade da Administração:** <mark style="background:#fff88f">somente o contratado</mark> responde pelos encargos trabalhistas, previdenciários, fiscais e comerciais. § 1º: a inadimplência não transfere o pagamento à Administração, não onera o objeto nem restringe a regularização e o uso das obras, ressalvado o § 2º. § 2º: <span class="g-cond">exclusivamente</span> na dedicação exclusiva de mão de obra, a Administração responde <mark style="background:#fff88f">solidariamente pelos encargos previdenciários e subsidiariamente pelos trabalhistas</mark>, se comprovada falha na fiscalização. § 3º: nessas contratações, edital ou contrato podem prever, entre outras medidas, (I) caução, fiança ou seguro-garantia com cobertura para verbas rescisórias; (II) pagamento condicionado à quitação trabalhista; (III) depósito em conta vinculada; (IV) pagamento direto das verbas trabalhistas, deduzido do contratado; (V) valores de férias, 13º, ausências legais e verbas rescisórias pagos ao contratado só no fato gerador. § 4º: a conta vinculada é <span class="g-cond">absolutamente impenhorável</span>. § 5º: o recolhimento previdenciário observa o art. 31 da Lei 8.212/1991. *(PDF p.3)*
+- **STF, terceirização (RE 1.298.647, julgado em 13/2/2025):** a Administração <mark style="background:#fff88f">não responde subsidiariamente pelos encargos trabalhistas com base só na inversão do ônus da prova</mark>: quem alega tem de provar a negligência ou o nexo com a conduta do poder público. Há negligência quando a Administração fica inerte depois de notificada formalmente do descumprimento (pelo trabalhador, sindicato, Ministério do Trabalho, MP, Defensoria ou outro meio idôneo). Ela garante segurança, higiene e salubridade quando o trabalho é feito em suas dependências (Lei 6.019/1974, art. 5º-A, § 3º) e deve exigir capital social integralizado compatível com o número de empregados (art. 4º-B) e adotar as medidas do art. 121, § 3º, como condicionar o pagamento à quitação trabalhista do mês anterior (Estratégia, Contratos, p. 182). ⚠️ O PDF identifica o julgado como "Tema 118"; o número de repercussão geral desse RE é o 1.118 (não conferido no STF).
 - **Arts. 122 e 123 — subcontratação e decisão sobre reclamações:** art. 122: o contratado pode subcontratar partes até o limite autorizado pela Administração, sem prejuízo de suas responsabilidades; § 1º: comprova a capacidade técnica do subcontratado; § 2º: regulamento ou edital podem vedar, restringir ou condicionar; § 3º: <span class="g-cond">vedada</span> a subcontratação de quem (ou cujos dirigentes) tenha vínculo ou parentesco até o 3º grau com dirigente ou agente da licitação, da fiscalização ou da gestão, com vedação expressa no edital. Art. 123: a Administração decide <mark style="background:#fff88f">explicitamente</mark> sobre todas as solicitações e reclamações da execução, ressalvadas as manifestamente impertinentes, protelatórias ou sem interesse; salvo prazo específico, decide em <span class="g-prazo">1 mês</span> após a instrução, prorrogável por igual período, motivadamente. *(PDF p.3)*
 
 **Quadro: duração dos contratos (arts. 105 a 114)**
@@ -6275,6 +6854,13 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!quote]- Texto literal: Art. 123 (Lei 14.133/2021, PDF p.3)
 > Art. 123. A Administração terá o dever de explicitamente emitir decisão sobre todas as solicitações e reclamações relacionadas à execução dos contratos regidos por esta Lei, ressalvados os requerimentos manifestamente impertinentes, meramente protelatórios ou de nenhum interesse para a boa execução do contrato.
 > Parágrafo único. Salvo disposição legal ou cláusula contratual que estabeleça prazo específico, concluída a instrução do requerimento, a Administração terá o prazo de 1 (um) mês para decidir, admitida a prorrogação motivada por igual período.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
+> - FGV, MACAEPREV 2024 Auditoria → certas I (duração prevista no edital, com crédito orçamentário a cada exercício e PPA se passar de um, art. 105) e III (prorrogação sucessiva até 10 anos, com previsão no edital e ateste de vantagem, art. 107); errada II: o prazo inicial dos contínuos é de **até 5 anos**, não 6 (art. 106) (gab. C, p. 188).
+> - FGV, MACAEPREV 2024 → contratada de serviço contínuo com dedicação exclusiva descumpre encargos, **sem** falha da fiscalização: responde **só a contratada** (art. 121, caput) (gab. B, p. 193).
+> - FGV, MACAEPREV 2024 → certas II (o fiscal registra as ocorrências e determina a regularização, art. 117, § 1º) e III (o terceiro que assiste o fiscal tem **responsabilidade civil objetiva** pelas informações, art. 117, § 4º, I); errada I: a posse de novo prefeito **não** justifica retardar a execução (art. 115, § 1º) (gab. D, p. 194).
+> - FGV, Pref. Macaé 2024 → dedicação exclusiva, encargos não recolhidos e **sem fiscalização**: certa só a III (solidária nos previdenciários se comprovada a falha); erradas: subsidiária "independentemente de falha" e vedação de pagar diretamente as verbas trabalhistas (o § 3º permite) (gab. C, p. 198).
+> - FGV, SMF Cuiabá 2024 → na dedicação exclusiva de mão de obra, a Administração responde **solidariamente pelos previdenciários e subsidiariamente pelos trabalhistas**, se comprovada falha na fiscalização (art. 121, § 2º) (gab. B, p. 206).
 
 ### Alteração dos contratos e dos preços (arts. 124 a 136)
 - [x] status [dom:: 2.5] [peso:: 2] [prova:: 2] ✅ 2026-10-02
@@ -6415,6 +7001,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **A armadilha:** (D) "a alocação do risco de aumento da carga tributária ao contratado na matriz de riscos implica renúncia ao pedido de restabelecimento do equilíbrio econômico-financeiro"
 > **Como resolver:** o § 5º considera mantido o equilíbrio e afasta o pedido, **exceto** (I) alteração unilateral e (II) aumento ou redução, por lei superveniente, de tributo pago pelo contratado; nesse caso vale o art. 134, para mais ou para menos
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
+> - FGV, CNU 2025 → ruína de povos originários achada no traçado da obra, com impacto financeiro: **concede-se o reequilíbrio**, por fato imprevisível (teoria da imprevisão, art. 124, II, "d"); o fato não podia estar no orçamento nem é risco assumido (gab. B, p. 183).
+> - FGV, MACAEPREV 2024 → lei da União aumenta tributo e onera o contrato municipal: **fato do príncipe**, que autoriza alterar o contrato por acordo (arts. 124, II, "d", e 134); fato da administração é ação do próprio contratante sobre o contrato (gab. B, p. 208).
+> - FGV, CGU 2021 TFFC → reforma de edifício reduzida à metade por decisão unilateral: o contratado só é obrigado a aceitar **supressão de até 25%** (art. 125); os 50% da reforma valem só para acréscimos (gab. A, p. 220).
+
 ### Hipóteses de extinção dos contratos (arts. 137 a 139)
 - [x] status [dom:: 2.5] [peso:: 2] ✅ 2026-10-02
 
@@ -6492,6 +7083,10 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > IV - retenção dos créditos decorrentes do contrato até o limite dos prejuízos causados à Administração Pública e das multas aplicadas.
 > § 1º A aplicação das medidas previstas nos incisos I e II do caput deste artigo ficará a critério da Administração, que poderá dar continuidade à obra ou ao serviço por execução direta ou indireta.
 > § 2º Na hipótese do inciso II do caput deste artigo, o ato deverá ser precedido de autorização expressa do ministro de Estado, do secretário estadual ou do secretário municipal competente, conforme o caso.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
+> - FGV, TJ-RR 2024 Analista → dá ao contratado o direito à extinção: **repetidas suspensões que somem 90 dias úteis** (art. 137, § 2º, III); erradas: atraso de pagamento de 45 dias (são **2 meses**, IV) e "qualquer" alteração unilateral (gab. D, p. 187).
+> - FGV, Pref. Macaé 2024 → extinção judicial por culpa exclusiva da Administração: o contratado tem ressarcimento dos prejuízos comprovados, devolução da garantia, pagamentos pela execução **até a data da extinção** e custo da desmobilização (art. 138, § 2º). ⚠️ A FGV manteve o gabarito E (I, II e III), mas o item II falava em "execução **total**"; o professor marca C (I e III), pela lei (p. 196).
 
 ### Recebimento do objeto do contrato (art. 140)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -6580,6 +7175,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!quote]- Texto literal: Art. 146 (Lei 14.133/2021, PDF p.3)
 > Art. 146. No ato de liquidação da despesa, os serviços de contabilidade comunicarão aos órgãos da administração tributária as características da despesa e os valores pagos, conforme o disposto no art. 63 da Lei nº 4.320, de 17 de março de 1964.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
+> - FGV, PGM Macaé 2024 → **não** autoriza alterar a ordem cronológica o pagamento a ME, EPP, agricultor familiar, produtor rural, MEI e cooperativa **sem** demonstrar o risco de descontinuidade, que o art. 141, § 1º, II, exige; as outras alternativas (patrimônio público, sistemas estruturantes, falência, emergência) são hipóteses do § 1º (gab. C, p. 213).
+
 ### Nulidade dos contratos (arts. 147 a 150)
 - [ ] status [dom:: 1] [peso:: 2]
 
@@ -6630,6 +7228,10 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!quote]- Texto literal: Art. 150 (Lei 14.133/2021, PDF p.3)
 > Art. 150. Nenhuma contratação será feita sem a caracterização adequada de seu objeto e sem a indicação dos créditos orçamentários para pagamento das parcelas contratuais vincendas no exercício em que for realizada a contratação, sob pena de nulidade do ato e de responsabilização de quem lhe tiver dado causa.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
+> - **FGV, RFB 2023 (Analista Tributário)** → nulidade na licitação de um contrato contínuo em execução: preenchidos os requisitos, a Administração pode dar à nulidade **eficácia só no futuro**, pelo tempo de uma nova contratação, **até 6 meses, prorrogável uma vez** (art. 148, § 2º); a nulidade não se sana com a assinatura, e os impactos econômicos e financeiros entram na decisão (art. 147) (gab. D, p. 219).
+> - FGV, TJ-RR 2024 Técnico → anular exige irregularidade **insanável** e avaliação do **interesse público** (art. 147); erradas: qualquer irregularidade anula, defeitos sanados pela assinatura, e nulidade que nunca retroage (gab. E, p. 204).
 
 ### Meios alternativos de resolução de controvérsias (arts. 151 a 154)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -6774,6 +7376,16 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > V - análise jurídica prévia, com posicionamento conclusivo quanto ao cumprimento dos requisitos definidos neste artigo.
 > Parágrafo único. A sanção pelas infrações previstas nos incisos VIII e XII do caput do art. 155 desta Lei exigirá, como condição de reabilitação do licitante ou contratado, a implantação ou aperfeiçoamento de programa de integridade pelo responsável.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
+> - FGV, CGM Cuiabá 2025 → o impedimento admite **reabilitação** com os requisitos cumulativos, entre eles **1 ano** da aplicação (art. 163); a mais grave é a inidoneidade, e o impedimento vale só no ente que o aplicou, por até 3 anos (gab. B, p. 184).
+> - FGV, MACAEPREV 2024 → inidoneidade a contratada da Secretaria de Infraestrutura municipal: aplica o **Secretário Municipal** (art. 156, § 6º, I); não o Prefeito nem o fiscal, e o prazo é de 3 a 6 anos (gab. C, p. 191).
+> - FGV, TJ-PE 2024 Juiz → declarada a inidoneidade, ela vale na Administração direta e indireta de **todos os entes** (art. 156, § 5º); a falha da fiscalização não atenua a responsabilidade do contratado (art. 120) (gab. C, p. 201).
+> - FGV, MACAEPREV 2024 → inexecução parcial com prejuízo significativo: **multa de 10% e impedimento de 30 meses no Município X** (art. 156, § 4º; até 3 anos, no ente que aplicou); a advertência é só para inexecução parcial simples (gab. D, p. 205).
+> - FGV, Pref. Macaé 2024 → R$ 90 mil devidos à contratada, dano de R$ 80 mil, multa de R$ 25 mil e garantia de R$ 25 mil: os R$ 105 mil superam os R$ 90 mil em R$ 15 mil, tirados da garantia, e a contratada recebe **R$ 10 mil** (art. 156, § 8º); multa só não exige comissão (art. 158), a multa vai até 30% e o impedimento não alcança outros entes (gab. B, p. 211).
+> - FGV, MACAEPREV 2024 → impedimento de 3 anos, reabilitação pedida após 2 com débito **parcelado**: **indeferida**, porque a reabilitação exige **reparação integral** do dano, além do prazo mínimo de 1 ano, da multa paga e das condições do ato punitivo (art. 163) (gab. E, p. 214).
+> - FGV, Pref. Macaé 2024 → inexecução total, processo de responsabilização: defesa escrita em **15 dias úteis** (art. 158) (gab. C, p. 216).
+> - FGV, CGU 2021 TFFC → declaração falsa e fraude na execução (art. 155, VIII e IX): **inidoneidade**, de **3 a 6 anos**, em todos os entes (art. 156, § 5º) (gab. C, p. 221).
+
 ### Impugnações, pedidos de esclarecimento e recursos (arts. 164 a 168)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -6835,6 +7447,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!quote]- Texto literal: Art. 168 (Lei 14.133/2021, PDF p.4)
 > Art. 168. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão recorrida até que sobrevenha decisão final da autoridade competente.
 > Parágrafo único. Na elaboração de suas decisões, a autoridade competente será auxiliada pelo órgão de assessoramento jurídico, que deverá dirimir dúvidas e subsidiá-la com as informações necessárias.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
+> - FGV, CGM Cuiabá 2025 → **qualquer licitante, contratado ou pessoa** pode representar ao controle interno ou ao Tribunal de Contas (art. 170, § 4º); erradas: impugnação só por habilitados (qualquer pessoa impugna, art. 164), invalidar até simples impropriedade formal (o art. 169, § 3º, I, manda sanear), resposta depois da abertura (é antes) e Tribunal de Contas proibido de suspender o certame (o art. 171 permite) (gab. E, p. 186).
 
 ### Controle das contratações (arts. 169 a 173)
 - [ ] status [dom:: 1] [peso:: 2]
@@ -6911,6 +7526,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!quote]- Texto literal: Art. 173 (Lei 14.133/2021, PDF p.4)
 > Art. 173. Os tribunais de contas deverão, por meio de suas escolas de contas, promover eventos de capacitação para os servidores efetivos e empregados públicos designados para o desempenho das funções essenciais à execução desta Lei, incluídos cursos presenciais e a distância, redes de aprendizagem, seminários e congressos sobre contratações públicas.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
+> - FGV, Pref. Macaé 2024 → a **primeira linha de defesa** é a dos agentes de licitação (servidores, autoridades e agentes de licitação, art. 169, I); o assessoramento jurídico e o controle interno são a segunda (II) e o Tribunal de Contas, a terceira (III) (gab. D, p. 197).
 
 ### Portal Nacional de Contratações Públicas (arts. 174 e 175)
 - [ ] status [dom:: 2] [peso:: 2]
