@@ -341,6 +341,12 @@ Os créditos adicionais têm vigência **restrita ao exercício** em que forem a
 
 
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia de Contabilidade Pública, créditos adicionais)
+> - FGV, TCE-AM 2021 (Auditor) → crédito para custear nova autarquia: **especial, que não pode ser aberto por medida provisória** (gab. B, PDF 4 p. 111).
+> - FGV, TCE-PI 2021 (Auditor) → pode ser reaberto no exercício seguinte o crédito **especial aberto no último quadrimestre, no limite do saldo não empenhado** (gab. A, PDF 4 p. 114).
+> - FGV, TCE-AM 2021 (Auditor) → afirmativa dada como certa: os créditos **têm vigência até o final do exercício em que foram abertos** (gab. E, PDF 4 p. 114). ⚠️ O PDF corta o início do enunciado; pelas alternativas (não podem ser autorizados na LOA), o assunto é crédito especial.
+> - FGV, TJ-RN 2023 (Analista) → superávit financeiro como fonte de créditos adicionais: **apurado segregado por fonte/destinação de recursos** (gab. C, PDF 4 p. 91).
+
 ## - Fundos na Lei 4.320/54
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -668,6 +674,25 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 > - [[P1 - Direito Financeiro#- Princípios Orçamentários]]: a universalidade (art. 2º, caput) é o princípio que o art. 3º, parágrafo único, excepciona.
 > - [[P1 - Direito Financeiro#- Restos a pagar]]: o mesmo Restos a Pagar aparece ali como despesa empenhada não paga; aqui, como contrapartida na receita extraorçamentária.
     
+
+**Receita efetiva × não efetiva (afetação patrimonial; PDF 3 de Contabilidade Pública do Estratégia RFB, p. 32).** A receita **efetiva** aumenta a situação líquida patrimonial: é fato **modificativo aumentativo**, e em regra é receita corrente (ex.: tributária). A **não efetiva** (receita por mutação patrimonial) não muda a situação líquida: é fato **permutativo**, e em regra é receita de capital (ex.: operação de crédito, alienação de bens).
+
+> [!quote]- Texto literal: receitas efetivas e não efetivas (via PDF 3, p. 32)
+> As receitas efetivas são aquelas que impactam positivamente a situação líquida patrimonial da entidade. Decorrem de um fato modificativo aumentativo. Em regra, as receitas correntes são efetivas como, por exemplo, as receitas tributárias. As receitas não efetivas, por sua vez, são aquelas que não impactam a situação líquida patrimonial da entidade. Decorrem de um fato permutativo. Em regra, são não efetivas as receitas de capital como, por exemplo, as receitas de operações de crédito.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia de Contabilidade Pública, receita: conceitos e afetação patrimonial)
+> - FGV, Pref. São José dos Campos 2024 (Analista) → é receita orçamentária a **decorrente da exploração do patrimônio estatal**; fianças, caução e ARO são extraorçamentárias (gab. D, PDF 3 p. 44).
+> - FGV, TJ-AP 2024 (Analista) → depósito em caução exigido na licitação: reconhecido como ingresso **extraorçamentário** (gab. E, PDF 3 p. 45).
+> - FGV, SMF Cuiabá 2016 (Auditor Fiscal) → classificação pedida no enunciado: **receitas extraorçamentárias** (gab. B, PDF 3 p. 76).
+> - FGV, TCE-AM 2021 (Auditor) → receitas extraorçamentárias do quadro: **R$ 34.750** (gab. A, PDF 3 p. 65).
+> - FGV, CM São Paulo 2024 (Consultor) → restituição de receita: registrada como **dedução da receita orçamentária, sem necessidade de autorização orçamentária** (gab. E, PDF 3 p. 49).
+> - FGV, Pref. Vitória 2024 (Analista) → por afetação patrimonial, as receitas são **efetivas e não efetivas** (gab. A, PDF 3 p. 45).
+> - FGV, DNIT 2024 (Analista) → receita efetiva: ingresso **não precedido de reconhecimento do direito e que não gera obrigação** correspondente (gab. A, PDF 3 p. 47).
+> - FGV, TCE-AM 2021 (Auditor) → exemplo de receita por mutação patrimonial: **alienação de bens imóveis** (gab. E, PDF 3 p. 67).
+> - FGV, TCE-PI 2021 (Assistente) → receitas com impacto financeiro e sem reflexo no patrimônio (não efetivas): **R$ 94.000 mil** (gab. E, PDF 3 p. 68).
+> - FGV, IBGE 2016 (Analista) → receitas que aumentam a situação líquida no reconhecimento (efetivas): **R$ 194.060** (gab. B, PDF 3 p. 74).
+> - FGV, CGU 2021 (Técnico) → receitas correntes e de capital **provocam efeitos diferentes no patrimônio líquido** (gab. C, PDF 3 p. 58).
+
 ### Classificação por Natureza da Receita
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1487?indice=1&materia=1486)
@@ -705,6 +730,30 @@ A receita se classifica em duas <mark>categorias econômicas</mark>: **Receitas 
 >
 > **O erro clássico:** dizer que o superávit corrente não é receita de capital (ele é, por classificação) ou que ele soma normalmente ao total da receita orçamentária (não soma; é o parágrafo seguinte que retira).
     
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia de Contabilidade Pública, classificação da receita)
+> - FGV, AGENERSA 2022 (Assistente) → categorias econômicas da receita orçamentária: **correntes e de capital** (gab. C, PDF 3 p. 54).
+> - FGV, SEFAZ-AM 2022 (Assistente) → categorias da receita orçamentária: **correntes e de capital** (gab. C, PDF 3 p. 58).
+> - FGV, IMBEL 2021 (Analista de Custos) → categorias econômicas: **correntes e de capital** (gab. C, PDF 3 p. 69).
+> - FGV, TCE-ES 2023 (Conselheiro Substituto) → a classificação econômica **especifica receitas correntes e de capital, orçamentárias e intraorçamentárias** (gab. A, PDF 3 p. 53).
+> - FGV, TCE-ES 2023 (Conselheiro Substituto) → são receitas de capital **as provenientes da conversão, em espécie, de bens e direitos** (gab. D, PDF 3 p. 52).
+> - FGV, Pref. São José dos Campos 2024 (Analista) → receita de capital: **realização de operação de crédito** (gab. A, PDF 3 p. 46).
+> - FGV, SEFAZ-ES 2021 (Consultor) → receitas de capital: **alienação de bens e operações de crédito** (gab. B, PDF 3 p. 55).
+> - FGV, SEFAZ-AM 2022 (Auditor) → da lista, são de capital **alienação de bens e operações de crédito (2 e 5)** (gab. B, PDF 3 p. 59).
+> - FGV, IMBEL 2021 (Analista de Orçamento) → somente receitas de capital: **amortização de empréstimos e operações de crédito** (gab. E, PDF 3 p. 66).
+> - FGV, SEFAZ-ES 2021 (Consultor) → receitas de capital = amortização de empréstimos 25.000 + operações de crédito 12.000 + alienação 60.000 = **R$ 97.000** (gab. B, PDF 3 p. 57).
+> - FGV, Pref. Rio de Janeiro 2023 (Analista) → operação de crédito autorizada durante o exercício, fora da LOA: **observar as categorias das receitas orçamentárias** (gab. C, PDF 3 p. 52).
+> - FGV, TCE-RR 2025 (Auditor) → produção (R$ 200.000) e comercialização (R$ 600.000) dos produtos: receita corrente industrial de **R$ 800.000** (gab. E, PDF 3 p. 41).
+> - FGV, Pref. Canaã dos Carajás 2025 (Analista) → receita corrente tributária reconhecida: **R$ 800.000** (gab. E, PDF 3 p. 42).
+> - FGV, TJ-TO 2022 (Contador) → fato gerador na utilização efetiva ou potencial de serviço público: **taxas pela prestação de serviços** (gab. E, PDF 3 p. 60).
+> - FGV, CGE-SC 2023 (Auditor) → receitas de aluguéis e de valores mobiliários e imobiliários: **correntes – patrimoniais** (gab. A, PDF 3 p. 51).
+> - FGV, SEFAZ-ES 2021 (Consultor) → classificação pedida: **corrente – patrimonial** (gab. A, PDF 3 p. 56).
+> - FGV, TJ-RO 2021 → origem da receita corrente pedida no enunciado: **patrimonial** (gab. B, PDF 3 p. 64).
+> - FGV, CGM Rio de Janeiro 2023 (Técnico) → desdobramento de receita corrente patrimonial: **juros e correções monetárias** (indenizações e alienações não são) (gab. E, PDF 3 p. 50).
+> - FGV, IBGE 2016 (Analista) → espécie da origem "Outras Receitas Correntes" pedida: **receitas da dívida ativa** (gab. D, PDF 3 p. 77). ⚠️ O PDF 3 (p. 23) avisa que a dívida ativa saiu desse grupo depois; vale a classificação atual.
+> - FGV, TJ-RO 2021 (Contador) → o tipo da natureza de receita permite distinguir **principal e multa e juros** (gab. C, PDF 3 p. 70).
+> - FGV, IBGE 2016 (Analista) → receitas impositivas (derivadas) sobre a receita total: **92,3%** (gab. D, PDF 3 p. 75).
+
 ### Classificação da Receita por Esfera Orçamentária
 - [x] status [dom:: 2] [peso:: 2] ✅ 2026-09-26
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1466?indice=1&materia=1486)
@@ -805,6 +854,11 @@ A <mark>Classificação da Receita para Apuração do Resultado Primário</mark>
 > **Q78 — como cobrou:** conceito — a certa é "(E) à diferença entre receitas e despesas não financeiras (exclui o pagamento de juros)"; a (A) inclui os juros, que é o resultado nominal (gab. E)
 > **Lastro:** Q74: PDF p. 22 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q74]] · Q78: PDF p. 22 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q78]]
     
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia de Contabilidade Pública, resultado primário)
+> - FGV, TCE-PI 2021 (Auditor) → receita que **não** entra no resultado primário: **emissão de títulos públicos** (gab. D, PDF 3 p. 71).
+> - FGV, TJ-RO 2021 (Analista) → única receita primária da lista: **doações e convênios** (amortização de empréstimos, aplicações e operações de crédito são financeiras) (gab. D, PDF 3 p. 72).
+
 ### Estágios da Receita Pública
 - [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-09-26
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1503?indice=1&materia=1486)
@@ -846,6 +900,15 @@ A receita percorre quatro estágios: <mark>previsão</mark> → <mark>lançament
 > [!info]- Ponte
 > - [[P2 - CASP#1.REGIMES ORÇAMENTÁRIO E PATRIMONIAL]]: no enfoque orçamentário a receita usa regime de **caixa** (reconhecida na arrecadação); no patrimonial, regime de **competência** (reconhecida no lançamento) — mesma dualidade que a nota de CASP já detalha.
     
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia de Contabilidade Pública, estágios da receita)
+> - FGV, DNIT 2024 (Analista) → a descrição das etapas da receita começa na previsão e termina **no recolhimento** (gab. D, PDF 3 p. 48).
+> - FGV, DNIT 2024 (Analista) → receita que não passa pela etapa de **lançamento** (gab. A, PDF 3 p. 48).
+> - FGV, SEFAZ-ES 2021 (Consultor) → etapa que antecede a fixação das despesas e estima as necessidades de financiamento: **previsão** (gab. B, PDF 3 p. 61).
+> - FGV, SEFAZ-AM 2022 (Assistente) → etapa pedida: **arrecadação** (gab. C, PDF 3 p. 62).
+> - FGV, IMBEL 2021 (Analista de Orçamento) → entrega dos valores ao caixa único do Tesouro, vedada a fragmentação: **recolhimento** (gab. D, PDF 3 p. 73).
+> - FGV, TCE-TO 2022 (Analista) → elemento do registro de cada etapa da receita pedido: **destinação do recurso** (gab. B, PDF 3 p. 63).
+
 ### Dívida Ativa
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-09-26
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1491?indice=1&materia=1486)
@@ -887,6 +950,9 @@ A Dívida Ativa da **União** é apurada e inscrita na **Procuradoria da Fazenda
 > - [[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]: a CDA (Certidão de Dívida Ativa) como título executivo — mesma inscrição, vista pelo processo tributário.
 
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia de Contabilidade Pública, dívida ativa)
+> - FGV, TCE-AM 2021 (Auditor) → foro e taxa de ocupação não pagos: inscritos **em Dívida Ativa Não Tributária da União** (gab. A, PDF 3 p. 73).
+
 ## - Despesa: Conceitos, classificações e estágio
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-09-26
 
@@ -926,6 +992,35 @@ A despesa se classifica nas mesmas duas <mark>categorias econômicas</mark> da r
 
 > [!info]- Ponte
 > - [[P1 - Direito Financeiro#Funções de Governo]]: função e subfunção são padronizadas nacionalmente (Portaria 42/1999); já o programa e suas ações são definidos por cada ente no seu próprio PPA/LOA.
+
+**Despesa efetiva × não efetiva (PDF 4 de Contabilidade Pública do Estratégia RFB, p. 30).** A despesa **efetiva** reduz a situação líquida patrimonial no momento da realização (fato **modificativo diminutivo**); a **não efetiva** não reduz (fato **permutativo**). Em geral, efetiva é corrente e não efetiva é de capital, com exceções: **material para estoque e adiantamentos** são despesas correntes **não efetivas**; **transferências de capital** são despesas de capital **efetivas**.
+
+> [!quote]- Texto literal: despesas efetivas e não efetivas (via PDF 4, p. 30)
+> Despesas Efetivas: aquela que, no momento de sua realização, reduz a situação líquida patrimonial da entidade. Constitui fato contábil modificativo diminutivo. Despesas Não Efetivas: aquela que, no momento da sua realização, não reduz a situação líquida patrimonial da entidade. Constitui fato contábil permutativo. O MCASP destaca que, em geral, a despesa orçamentária efetiva é despesa corrente. Entretanto, pode haver despesa corrente não efetiva como, por exemplo, a despesa com a aquisição de materiais para estoque e a despesa com adiantamentos, que representam fatos permutativos. A despesa não efetiva normalmente se enquadra como despesa de capital. Entretanto, há despesa de capital que é efetiva como, por exemplo, as transferências de capital, que causam variação patrimonial diminutiva e, por isso, classificam-se como despesa efetiva.
+
+> [!tip]- Lupa: categoria econômica × afetação patrimonial
+> **A ideia em uma frase:** corrente/capital diz **para que** é o gasto (formar bem de capital ou não); efetiva/não efetiva diz **o que acontece com o PL** no momento do gasto.
+> **Como resolver:** pergunte "o PL caiu agora?". Comprou estoque ou adiantou dinheiro: não caiu (corrente, mas não efetiva). Transferiu recurso de capital a outro ente: caiu (capital, mas efetiva). Amortizou dívida: não caiu, porque sai caixa e sai passivo; por isso a CGU 2021 a dá como despesa orçamentária que diverge do conceito contábil de despesa.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia de Contabilidade Pública, despesa: classificações)
+> - FGV, CGE-SC 2023 (Auditor) → distinção: as correntes **não contribuem diretamente para formar ou adquirir bem de capital**, as de capital contribuem (gab. E, PDF 4 p. 94).
+> - FGV, SEFAZ-AM 2022 (Assistente) → mesma distinção: as de capital **contribuem diretamente para a formação ou aquisição de bem de capital** (gab. B, PDF 4 p. 99).
+> - FGV, Pref. São José dos Campos 2024 (Analista) → despesas de capital correspondem à incorporação de **ativo imobilizado, intangível ou investimento** (gab. C, PDF 4 p. 87).
+> - FGV, SEFAZ-AM 2022 (Técnico) → as efetivas **reduzem a situação líquida patrimonial no momento da realização**; as não efetivas, não (gab. B, PDF 4 p. 100).
+> - FGV, CGU 2021 (Técnico) → despesa orçamentária cujo reconhecimento diverge do conceito contábil de despesa: **amortização da dívida** (gab. A, PDF 4 p. 98).
+> - FGV, MP-GO 2022 (Analista) → efeito patrimonial pedido no enunciado: **aumento no ativo e aumento no passivo** (gab. C, PDF 4 p. 105).
+> - FGV, IMBEL 2021 (Analista de Orçamento) → classificação pedida: **transferências de capital** (gab. A, PDF 4 p. 106).
+> - FGV, IMBEL 2021 (Analista de Orçamento) → manutenção de serviços já criados = **despesas de custeio**; dotação sem contraprestação direta (contribuições, subvenções) = **transferências correntes** (gab. C, PDF 4 p. 108).
+> - FGV, SEFAZ-ES 2021 (Consultor) → aquisição de títulos de capital de empresas já constituídas, sem aumento de capital: **despesa de capital – inversões financeiras** (gab. D, PDF 4 p. 98).
+> - FGV, EBSERH 2025 (Analista) → item pedido no quadro de classificação: **remuneração de servidores efetivos e pagamento de pensionistas** (gab. B, PDF 4 p. 71).
+> - FGV, EBSERH 2025 (Analista) → despesas de capital = inversões 120.000 + investimentos 200.000 = **R$ 320.000** (gab. C, PDF 4 p. 73).
+> - FGV, MPU 2025 (Analista) → gastos da biblioteca do órgão classificados como despesa de capital: **R$ 164.000** (gab. C, PDF 4 p. 74).
+> - FGV, Pref. Canaã dos Carajás 2025 (Analista) → montante de natureza extraorçamentária: **R$ 820.000** (gab. D, PDF 4 p. 68).
+> - FGV, TCE-GO 2024 (Analista) → maior nível de agregação das áreas de atuação do setor público: **função** (gab. A, PDF 4 p. 88).
+> - FGV, TCE-AM 2021 (Auditor) → a classificação funcional **permite a consolidação nacional dos gastos, pois tem aplicação comum e obrigatória** (gab. C, PDF 4 p. 108).
+> - FGV, TJ-RO 2021 (Analista) → subfunção incompatível com a função 02 – Judiciária: **843 – Serviço da Dívida Interna** (gab. E, PDF 4 p. 110).
+> - FGV, TCE-PI 2021 (Auditor) → classificações em que o ente tem liberdade de definir o detalhamento: **institucional e programática** (gab. B, PDF 4 p. 109).
+> - FGV, TJ-RO 2021 (Contador) → ação limitada no tempo para implantar um VLT: **projeto** (gab. A, PDF 4 p. 112).
 
 ### Estágios da despesa
 
@@ -1131,6 +1226,17 @@ O empenho gera **passivo financeiro** (art. 105, § 3º, da Lei 4.320: dívidas 
 > - [[#- Suprimento de fundos]]: o empenho contemporâneo à despesa (Decreto 93.872, art. 24, parágrafo único) e a vedação a quem está em alcance ou tem dois adiantamentos (art. 69).
 > - [[#Conceitos Gerais (Orçamentária e Extraorçamentária, Afetação Patrimonial, Regularidade, Coercitividade)|Conceitos Gerais]]: o lado da receita da distinção orçamentária × extraorçamentária, que no art. 60 decide se há empenho.
 > - [[P2 - CASP#- Variação patrimonial]]: o PDF (p. 12–13) apresenta a fase "em liquidação" do MCASP para evitar a dupla contagem do passivo financeiro; a nota de CASP já traz a conta "crédito empenhado em liquidação".
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia de Contabilidade Pública, estágios da despesa)
+> - FGV, SEFAZ-ES 2021 (Consultor) → estágios da execução da despesa: **empenho, liquidação e pagamento** (gab. D, PDF 4 p. 102).
+> - FGV, SEFAZ-AM 2022 (Assistente) → etapa a que pertencem empenho, liquidação e pagamento: **execução** (gab. B, PDF 4 p. 102).
+> - FGV, Pref. Canaã dos Carajás 2025 (Analista) → etapas da despesa orçamentária: **execução e planejamento (II e IV)**; arrecadação, lançamento e recolhimento são da receita (gab. B, PDF 4 p. 81).
+> - FGV, IMBEL 2021 (Analista de Custos) → ato que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição: **empenho** (gab. B, PDF 4 p. 113).
+> - FGV, TJ-RN 2023 (Analista) → o empenho por estimativa **é permitido para despesa cujo montante não se possa determinar** (gab. D, PDF 4 p. 90).
+> - FGV, CAGE-RS 2025 (Auditor) → empenho feito sem crédito disponível: **anular o empenho e reiniciar o processo com crédito** (gab. E, PDF 4 p. 79).
+> - FGV, IMBEL 2021 (Analista Contábil) → verificar o direito adquirido pelo credor com base nos documentos: **liquidação** (gab. D, PDF 4 p. 113).
+> - FGV, TJ-RN 2023 (Analista) → documentos comprobatórios para a liquidação: **o contrato e a nota de empenho, e os comprovantes da prestação do serviço (I e III)** (gab. A, PDF 4 p. 89).
+
 ## - Despesa de exercícios anteriores
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -1163,6 +1269,13 @@ As <mark>Despesas de Exercícios Encerrados (DEA)</mark> são as despesas para a
 > [!info]- Ponte
 > - [[P1 - Direito Financeiro#- Restos a pagar]]: o lado "já empenhado" dessa mesma distinção.
 > - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: o art. 42 da LRF (vedação de deixar obrigação sem caixa no fim do mandato) trata do mesmo risco que gera DEA.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia de Contabilidade Pública, despesas de exercícios anteriores)
+> - FGV, TCE-TO 2022 (Analista) → serviço do ano anterior com crédito no orçamento mas sem empenho registrado: tratar como **despesa de exercícios anteriores** (gab. E, PDF 4 p. 104).
+> - FGV, MPU 2025 (Técnico) → medições atestadas sem saldo para recompor o empenho, em aberto no encerramento: **pagas no exercício seguinte à conta de DEA** (gab. C, PDF 4 p. 85).
+> - FGV, AGENERSA 2023 (Analista) → são DEA **as não processadas na época própria e os restos a pagar com prescrição interrompida (I e II)** (gab. B, PDF 4 p. 92).
+> - FGV, TRT-24 2025 (Analista) → elemento que **não** precisa constar no reconhecimento da DEA: **identificação do funcionário responsável pelo pagamento** (gab. D, PDF 4 p. 84).
+
 ## - Restos a pagar
 - [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-09-26
 
@@ -1189,6 +1302,11 @@ Se a despesa empenhada for **anulada no próprio exercício**, o valor reverte �
 
 > [!info]- Ponte
 > - [[#Estágios da despesa]]: a questão FCC do TRT-5 (item III) usa exatamente a exceção das transferências; ali também está o empenho que precede tudo isso.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia de Contabilidade Pública, restos a pagar)
+> - FGV, TCE-ES 2022 (Auditor) → requisito para inscrever em restos a pagar: a despesa **ter sido empenhada no exercício** (gab. A, PDF 4 p. 91).
+> - FGV, PGM-Niterói 2023 (Analista) → valor a inscrever em restos a pagar no encerramento: **R$ 260.000** (gab. A, PDF 4 p. 96).
+> - FGV, TRT 2022 (Analista) → empenho de 450.000 e liquidação de 380.000: restos a pagar não processados de **R$ 70.000** (gab. C, PDF 4 p. 103).
 
 ### Dívida fundada e dívida flutuante (Lei 4.320)
 
@@ -1255,6 +1373,11 @@ O regime de <mark>adiantamento</mark> — conhecido como <mark>suprimento de fun
 > [!info]- Ponte
 > - [[P2 - CASP#- Balanço Financeiro]]: no exemplo de suprimento de fundos da nota de CASP, a concessão é uma VPD independente que reduz o ativo, sem afetar o resultado da execução orçamentária.
 > - [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]]: o pagamento "por adiantamento" é uma das formas do estágio de pagamento (art. 65).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia de Contabilidade Pública, suprimento de fundos)
+> - FGV, SEFAZ-ES 2021 (Consultor) → suprimento de fundos serve **para despesas eventuais, inclusive em viagem e com serviços especiais, que exijam pronto pagamento** (gab. A, PDF 4 p. 105).
+> - FGV, MP-RJ 2025 (Analista) → entrega de numerário precedida de empenho; é despesa orçamentária com os três estágios; **não** é despesa pelo enfoque patrimonial na concessão: **V – V – F** (gab. B, PDF 4 p. 86).
+> - FGV, MPU 2025 (Técnico) → servidor completou com recursos próprios o conserto acima do suprimento: restituição por **despesa orçamentária no elemento 93 (Indenizações e Restituições)** (gab. C, PDF 4 p. 79).
 
 # Bloco D:
 

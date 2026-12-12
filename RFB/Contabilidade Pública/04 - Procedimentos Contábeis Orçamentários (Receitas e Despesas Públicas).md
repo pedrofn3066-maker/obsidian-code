@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Pública
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Publica/3. Aula 02 - Procedimentos Contábeis.pdf
   - inbox/RFB/Contabilidade-Publica/md/3. Aula 02 - Procedimentos Contábeis.md
   - inbox/RFB/Contabilidade-Publica/4. Aula 03 - Procedimentos Contábeis.pdf
   - inbox/RFB/Contabilidade-Publica/md/4. Aula 03 - Procedimentos Contábeis.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 04 - Procedimentos Contábeis Orçamentários (Receitas e Despesas Públicas)
@@ -40,3 +40,4 @@ Nota temática prioritária com **130 menções FGV** (78 no PDF 3 e 52 no PDF 4
 ## Pendências de leitura
 
 - Leitura integral das 98 páginas de `3. Aula 02 - Procedimentos Contábeis.md` e das 116 páginas de `4. Aula 03 - Procedimentos Contábeis.md` (214 páginas no total), conferindo eventuais ajustes do MCASP 11ª edição antes de alterar para `fichado`.
+- Fichado em 12/12/2026: 81 questões FGV distintas (41 de receita do PDF 3, 40 de despesa do PDF 4) no Bloco C da `P1 - Direito Financeiro`, mais a classificação por afetação patrimonial (receita e despesa efetiva × não efetiva). Uma questão do TCE-AM 2021 tem o início do enunciado cortado no PDF (registrada com aviso).
