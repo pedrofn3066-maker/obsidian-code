@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Administrativo
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Administrativo/16. 7. Servidores públicos. 7.1. Car.pdf
   - inbox/RFB/Direito-Administrativo/md/16. 7. Servidores públicos. 7.1. Car.md
@@ -46,3 +46,8 @@ Nota temática prioritária porque a Lei 8.112/1990 foi cobrada diretamente na A
 ## Pendências de leitura
 
 - Leitura integral dos PDFs 16 (295 p.), 17 (94 p.), 18 (69 p.) e 19 (105 p.) — 563 páginas no total — antes de alterar o status para `fichado`, priorizando os PDFs 17 a 19 (Lei 8.112/1990).
+
+- [x] **Lote A** (PDF 17, Lei 8.112 Parte 1: provimento a substituição; 37 FGV): gravado em 11/12/2026 em `## - Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).` de `P1 - Direito Administrativo`: 8 `###` novos (disposições preliminares e requisitos; formas de provimento; readaptação; aproveitamento, reintegração e recondução; posse, exercício e jornada; estágio probatório; vacância; redistribuição e substituição) e complementos em reversão e remoção. ⚠️ TJ-SC 2014 anulada; estágio de 36 meses × 24 da lei; reversão até 70 anos.
+- [x] **Lote B** (PDF 18, Lei 8.112 Parte 2: direitos e vantagens; 30 FGV): gravado em 11/12/2026 na mesma seção: 5 `###` novos (vencimento, remuneração e vantagens; retribuição, gratificações e adicionais; afastamentos; concessões e tempo de serviço; direito de petição) e complementos em indenizações, férias e licenças. ⚠️ IBGE 2017 (40 h extras por mês, contra 44 do Decreto 948/1993); remissões erradas do PDF (arts. 51, § 1º, 81, § 2º, e 80) corrigidas pela lei.
+- [x] **Lote C** (PDF 19, Lei 8.112 Parte 3: regime disciplinar e PAD; 41 FGV, duas da prova da RFB de 2023): gravado em 11/12/2026: 5 `###` novos (deveres e proibições; acumulação e responsabilidades; sindicância e afastamento preventivo; rito sumário; controle judicial do PAD e súmulas do STJ), complementos em regime disciplinar e PAD e 5 questões avulsas em `###` existentes (vacância, estágio, afastamentos, disposições preliminares e Lei 9.784). Pendente: a questão de pensão por morte (SES-MT 2024, art. 217) ficou fora, porque a nota não tem heading de pensão.
+- [x] **Lote D** (PDF 16, Agentes Públicos: CF, arts. 37 a 41; 79 FGV, uma da prova de Analista Tributário da RFB de 2023): gravado em 11/12/2026 no `## - Agentes públicos.`: 5 `###` novos (acesso e concurso; greve, sindicalização e temporários; acumulação e mandato eletivo; remuneração e subsídio; estabilidade, vitaliciedade e aposentadoria compulsória), complementos em classificação, funções/cargos/empregos e cargos em comissão, e 6 questões avulsas em `###` da Lei 8.112 (reintegração, estágio, responsabilidades). ⚠️ Senado 2011 desatualizada (RJU, ADI 2.135) e Caraguatatuba 2024 com gabarito contestado, marcadas na nota. Ficha fechada: `status: fichado`.

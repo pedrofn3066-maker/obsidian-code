@@ -518,12 +518,112 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > - [[P1 - Direito Administrativo#- Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.]]: a Lei 13.303/2016 detalha o regime específico das empresas públicas e sociedades de economia mista tratadas aqui.
 > - [[P1 - Direito Administrativo#- Convênios, Consórcios e Instrumentos Congêneres.]]: os consórcios públicos, tratados abaixo, também compõem essa engrenagem de descentralização.
 
+### Centralização, descentralização e desconcentração: espécies e controle
+- [ ] status [dom:: 0] [peso:: 2]
+- **Entidades políticas × administrativas:** as políticas (União, estados, DF e municípios) recebem atribuições **diretamente da Constituição** e têm autonomia plena: autogoverno, auto-organização (capacidade de legislar) e autoadministração. As administrativas (autarquias, fundações públicas, EP e SEM) são criadas pelas políticas, recebem competência **da lei** e só têm <mark>capacidade administrativa específica</mark>. <mark>Somente as entidades políticas possuem autonomia política</mark> (Estratégia, Organização, p. 4–6).
+- **Centralização:** o ente político presta o serviço por seus próprios órgãos e agentes, da Administração direta (ex. do PDF: os serviços da Receita Federal) (p. 6–7).
+- **Descentralização política × administrativa** (Di Pietro): a política é a repartição constitucional que dá origem à federação (estados e municípios prestam serviços **próprios**); a administrativa envolve **duas pessoas**: o ente e quem executa (p. 7). ⚠️ Estado que cria autarquia por lei faz descentralização **administrativa**, não política (DPE-AM 2018, adaptada, p. 8).
+- **Três formas de descentralização administrativa** (p. 8–11):
+  - **Por outorga** (por serviços, técnica ou funcional): o Estado cria entidade e transfere **titularidade e execução**; dá origem à Administração indireta; exige lei que crie ou autorize; tem **presunção de definitividade** e só lei retira ou modifica.
+  - **Por delegação** (por colaboração): transfere só a **execução**, por contrato ou ato unilateral, a pessoa jurídica de direito privado **preexistente**, que presta em nome próprio e por sua conta e risco. Por **ato** (autorização): em regra sem prazo, precária, revogável sem indenização. Por **contrato** (concessão, permissão): prazo determinado.
+  - **Territorial ou geográfica:** a União cria território federal (CF, art. 18, § 2º), pessoa de direito público com <mark>capacidade administrativa genérica</mark> num limite geográfico, sem capacidade política e fora da federação ("autarquia territorial"); hoje não existe nenhum.
+- **Controle:** na outorga não há hierarquia, só **vinculação**: tutela, supervisão ministerial ou **controle finalístico**, limitado e externo, nos termos da lei. Na delegação o controle é **mais amplo** (o Estado continua titular e pode alterar unilateralmente). <mark>Em nenhuma forma de descentralização há relação hierárquica</mark> (p. 9–10).
+- **Desconcentração:** distribuição interna de competências **dentro de uma mesma pessoa jurídica**, técnica de simplificação e aceleração (Hely); dela nascem os órgãos públicos. Há **hierarquia** e controle hierárquico (comando, fiscalização, revisão, punição, delegação, avocação, solução de conflitos de competência). Ocorre na direta **e** na indireta (a autarquia que se divide em departamentos também desconcentra) (p. 12–13).
+  - Três critérios: **matéria** (ministérios da Educação, da Saúde), **hierarquia ou grau** (ministério, superintendência, delegacia) e **território** (superintendências regionais do INSS) (p. 13).
+  - **Concentração** é o inverso: extinguir órgãos e reunir as competências em menos unidades (p. 13).
+- **Combinações:** os pares não se excluem. Delegacia da Receita Federal = serviço **centralizado e desconcentrado**; superintendência regional do INSS = **descentralizado e desconcentrado** (p. 13–14).
+
+> [!quote]- Texto literal: CF, art. 18, § 2º (como transcrito no PDF Organização, p. 10)
+> § 2º - Os Territórios Federais integram a União, e sua criação, transformação em Estado ou reintegração ao Estado de origem serão reguladas em lei complementar.
+
+> [!tip]- Lupa: pessoa nova ou divisão interna?
+> - **A ideia em uma frase:** antes de dar nome à técnica, pergunte se nasceu uma **pessoa jurídica** (descentralização) ou só uma **repartição** dentro da mesma pessoa (desconcentração).
+> - **Passo a passo:** (1) secretaria, ministério, departamento, coordenadoria, núcleo, polícia civil, tribunal = **órgão** → desconcentração, mesmo que a lei lhe dê "autonomia"; (2) autarquia, fundação, EP, SEM criadas ou autorizadas por lei = **entidade** → descentralização por outorga, Administração indireta; (3) concessionária ou permissionária privada = descentralização por **delegação** (só a execução); (4) o caminho de volta: extinguir órgão e aglutinar = **concentração**; extinguir a autarquia e devolver as tarefas ao ente = **centralização**; (5) entre ente e entidade, vínculo é **tutela**; entre órgãos da mesma pessoa, **hierarquia**.
+> - **O erro clássico:** chamar de desconcentração a criação de autarquia "para exercer atribuições antes de um órgão" (é descentralização); dizer que a delegação transfere a **titularidade**; achar que a desconcentração só acontece na direta; ou que a descentralização mantém hierarquia.
+
+> [!info]- Ponte
+> - Lupa "outorga x delegação", no começo deste `##`: o mesmo par em uma tela.
+> - [[P1 - Direito Administrativo#Órgãos públicos: teorias, capacidade processual, criação e classificações]]: o órgão é o produto da desconcentração.
+> - [[P1 - Direito Administrativo#Agências reguladoras: regime especial (Leis 13.848/2019 e 9.986/2000)]]: a agência reguladora nasce por descentralização (MP-AL 2018).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Organização)
+> - **Órgão → desconcentração** (o padrão mais cobrado): PC-PI 2026 Delegado (polícia científica com "autonomia" e sem hierarquia à polícia civil continua órgão da direta, fruto da desconcentração, gab. C, p. 71); PC-PI 2026 Oficial Investigador (polícia civil = órgão público, desconcentração, gab. E, p. 72); TJ-RJ 2026 Técnico (órgão do TJ e Secretaria de Justiça = desconcentração, gab. E, p. 74); ALE-RO 2026 (SEFIN-RO, entre IPERON, CAERD e Banco do Povo, gab. D, p. 76); TJ-SC 2026 (secretaria municipal Fox, gab. C, p. 77); TCE-PE 2026 (órgão criado dentro do TCE, gab. E, p. 78); DPE-RO 2025 (núcleos especializados, gab. C, p. 82); TCE-RR 2025 (órgão municipal de planejamento esportivo, gab. A, p. 91); PC-MG 2025 Investigador (gab. A, p. 93); TJ-MS 2024 (I órgãos despersonalizados, II mais entes da indireta, III novas secretarias = desconcentração, descentralização, desconcentração, gab. B, p. 108); Angra dos Reis 2019 (gab. A, p. 131); TJ-CE 2019 (departamento dividido em dois, gab. D, p. 134); CM Salvador 2017 (gerência dividida: desconcentração, **que decorre do poder hierárquico**, gab. D, p. 140); Salvador 2017 (superintendência e subsecretaria criadas por lei, gab. E, p. 148); TJ-PI 2015 e Niterói 2015 (desmembramento de departamento e de secretaria, gab. B e A, p. 151–152); INEA-RJ 2013 (gab. A, p. 162).
+> - **Distribuição interna na indireta:** Amazul 2026 (na indireta, distribuição interna na mesma pessoa = **desconcentração**, gab. B, p. 73); SEFIN-RO 2017 (certas: a entidade da indireta desconcentra; na centralização o Estado executa por seus órgãos; errada: "na descentralização existe vínculo hierárquico", gab. E, p. 142); Caraguatatuba 2024 Fiscal de Posturas (F: descentralização mantém hierarquia; V: outorga é descentralização; V: desconcentração na direta e na indireta, gab. D, p. 98).
+> - **Entidade → descentralização:** IPHAN 2025 (autarquia federal: indireta, descentralização, gab. B, p. 89); PC-PR 2026 Delegado (distribuir entre órgãos e criar autarquia = desconcentração e descentralização, gab. D, p. 79); DPE-RO 2025 Psicologia (secretaria = desconcentração; autarquia = descentralização, gab. B, p. 84); Nova Iguaçu 2024 (secretaria ampliada = desconcentração; autarquia criada por lei = descentralização, gab. B, p. 100); ADAB-BA 2024 (SEM, fundação de direito público e secretaria = descentralização, descentralização, desconcentração, gab. D, p. 107); Câmara dos Deputados 2023 (Ministério dos Povos Indígenas = desconcentração; ANPD autarquia = descentralização, gab. B, p. 106); TJDFT 2022 ((1) entidades de limpeza urbana e cemitérios = descentralização por serviços; (2) órgãos nas secretarias = desconcentração, gab. C, p. 127); SEGEP-MA 2013 (só a I: entre União e autarquia há controle, não hierarquia; **errado** chamar de desconcentração a criação de autarquia e de concentração a extinção da autarquia, gab. A, p. 158); TJ-AM 2013 Analista (órgão extinto e aglutinado no secretário = concentração; autarquia no lugar da secretaria = descentralização, gab. A, p. 166); TJ-AM 2013 Leiloeiro (concentração = avocação entre órgãos; centralização = aglutinação entre pessoas jurídicas, gab. B, p. 160).
+> - **Outorga × delegação:** ALE-RO 2026 (outorga: só "por meio de lei"; erradas: transferir só a execução e vínculo com particular preexistente, gab. A, p. 75); EPE 2024 (criação da EPE = descentralização por **outorga**, titularidade por prazo **indeterminado**, gab. D, p. 102); Caraguatatuba 2024 Fiscal Municipal (delegação = concessão de telefonia a Vivo ou Claro, gab. B, p. 94); SEPOG-RO 2017 (lei cria entidade e transfere o serviço = outorga, gab. B, p. 144); Salvador 2019 Fiscal (colaboração = contrato ou ato unilateral, execução, pessoa de direito privado, gab. B, p. 136); DPE-RJ 2018 (só a I; erradas: a colaboração "transfere a titularidade" e a desconcentração cria órgão "com personalidade jurídica de direito público", gab. A, p. 138); SUDENE 2013 (I e II: personalidade à entidade e transferência a terceiro; a III é desconcentração, gab. C, p. 157); MP-MS 2013 (todas certas, inclusive "a descentralização para pessoa jurídica de direito público da própria Administração terá que ser sempre por lei", gab. E, p. 159); Niterói 2015 Agente Fazendário (descentralização = transferência da execução a pessoa integrante ou não da Administração, gab. D, p. 151–152).
+> - **Vinculação × subordinação:** ENAM 2025 (exonerar o presidente da autarquia por metas = **vinculação**; coordenadoria criada no ministério = desconcentração; presidente do Detran manda a diretoria auditar = **subordinação**; município cria autarquia = descentralização; gab. A, 3–2–4–1, p. 85–86); SEPOG-RO 2017 (centralização = o Estado executa diretamente por seus órgãos e agentes, gab. C, p. 145).
+
+### Órgãos públicos: teorias, capacidade processual, criação e classificações
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceito:** centros de competência **sem personalidade jurídica**, que atuam por seus agentes em nome da entidade que integram; a atuação é **imputada** à pessoa jurídica. Ministério que contrata contrata em nome da **União**; se descumprir, o réu é a União (Estratégia, Organização, p. 15–17).
+- **Três teorias** (p. 16–17):
+  - **Mandato:** o agente seria mandatário do Estado; falha porque o Estado, ente abstrato, não teria vontade para outorgar o mandato. Não adotada.
+  - **Representação:** o agente seria como tutor ou curador; falha por equiparar o Estado a incapaz e porque, excedidos os poderes, o Estado não responderia. Não adotada.
+  - **Órgão** (Otto Gierke): a vontade do agente é a do próprio Estado; troca a representação pela <mark>imputação volitiva</mark>. **É a adotada no Brasil.** Justifica a validade dos atos do **funcionário de fato** (basta a aparência de legalidade e o exercício pelo órgão).
+- **Capacidade processual:** regra, órgão não é parte em juízo (CPC, art. 70). Exceções: <mark>órgãos independentes, de natureza constitucional, podem impetrar mandado de segurança</mark> na defesa de suas competências (ex.: Câmara Municipal contra o Prefeito para obrigá-lo a prestar contas); e o CDC, art. 82, III, legitima órgãos "ainda que sem personalidade jurídica" destinados à defesa do consumidor (p. 17–18). Súmula 525 do STJ: a Câmara de Vereadores tem só **personalidade judiciária** (p. 64).
+- **Criação e extinção** (p. 18):
+  - **Executivo:** <mark>lei de iniciativa do chefe do Executivo</mark> (CF, art. 61, § 1º, II, "e"); organização e funcionamento sem aumento de despesa nem criação ou extinção de órgão, por **decreto autônomo** (CF, art. 84, VI, "a").
+  - **Legislativo:** atos próprios de cada Casa (CF, arts. 51, IV, e 52, XIII) — exceção.
+  - **Judiciário, MP e Tribunal de Contas:** lei de iniciativa do próprio tribunal ou instituição (CF, arts. 96, II, "c" e "d"; 127, § 2º; 73).
+  - ⚠️ Pergunta genérica ("como se criam órgãos?") → **lei**. Vale também para órgão colegiado (TJ-RR 2024).
+- **Classificações** (Hely, p. 19–23):
+  - **Posição estatal:** **independentes** (originários da CF, ápice, sem subordinação; Presidência, Casas legislativas, tribunais, TCU, MP; também chamados primários; seus membros são agentes políticos), **autônomos** (cúpula, logo abaixo; ampla autonomia administrativa, financeira e técnica; ministérios, secretarias, AGU), **superiores** (direção e comando, mas subordinados e **sem** autonomia administrativa ou financeira; gabinetes, procuradorias, departamentos) e **subalternos** (execução, rotina; portarias, seções de expediente).
+  - **Estrutura:** **simples** ou unitários (um só centro de competência, sem outros órgãos dentro, ainda que com vários cargos) × **compostos** (reúnem órgãos menores).
+  - **Situação funcional:** **singulares** ou unipessoais (decide um só agente; Presidência, governadorias, prefeituras) × **colegiados** ou pluripessoais (vontade conjunta; Congresso, tribunais, TCU).
+  - **Bandeira de Mello (funções):** ativos, de controle e consultivos. **Di Pietro:** estrutura **burocrática** × **colegiada** (Alessi); composição **singular** × **coletiva**.
+
+> [!quote]- Texto literal: CPC, art. 70; Súmula 525 do STJ (como transcritos no PDF Organização, p. 17 e 64)
+> **CPC, art. 70.** Toda pessoa que se encontre no exercício de seus direitos tem capacidade para estar em juízo.
+> **Súmula 525 do STJ.** A Câmara de Vereadores não possui personalidade jurídica, apenas personalidade judiciária, somente podendo demandar em juízo para defender os seus direitos institucionais.
+
+> [!tip]- Lupa: o órgão não tem personalidade, mas às vezes tem processo
+> - **A ideia em uma frase:** personalidade jurídica é **nunca** (órgão é parte do corpo); capacidade processual é **excepcional** (só os de cúpula constitucional, para defender as próprias prerrogativas).
+> - **Passo a passo:** (1) dano causado por agente de um ministério → réu é a União, não o ministério; (2) conflito entre órgãos independentes sobre competência → MS do próprio órgão é admitido; (3) "órgão" + "personalidade" na mesma alternativa → errado; (4) "órgão" + "capacidade processual excepcional" → certo.
+> - **O erro clássico:** "órgãos têm sempre capacidade judiciária" (ENAM 2024), "têm legitimidade passiva para a responsabilidade civil do Estado" (TJ-MT 2024), ou "deixam de existir com a vacância do cargo" (confunde órgão com agente).
+
+> [!info]- Ponte
+> - Bullets "Órgãos públicos" no começo deste `##`: o resumo; aqui, as teorias, o processo e a criação.
+> - [[P1 - Direito Administrativo#Centralização, descentralização e desconcentração: espécies e controle]]: o órgão nasce da desconcentração.
+> - Poder regulamentar (decreto autônomo do art. 84, VI, "a"): o mesmo dispositivo que permite reorganizar órgãos sem lei.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Organização)
+> - FGV, TJ-RJ 2024 Residência → o TJ-RJ é **órgão da Administração direta** (gab. A, p. 95); TCE-PA 2024 Auditor → os Tribunais de Contas são **órgãos da direta sem personalidade** (gab. A, p. 103); TRF1 2024 Analista → atividade da direta: o processamento de **precatórios pelos TJs** (gab. A, p. 115).
+> - FGV, TJ-RR 2024 e TJ-SC 2024 → Tribunais de Justiça são **órgãos independentes** (gab. B e A, p. 109 e 116; erradas: entes federativos, procuradorias, secretarias, autarquias).
+> - FGV, TJ-MT 2024 → órgãos **excepcionalmente** podem ter capacidade processual (gab. A, p. 96); ENAM 2024 → a jurisprudência admite órgãos de cúpula em juízo na defesa de suas prerrogativas; erradas: "pessoas jurídicas", "sempre capacidade judiciária", "dois tipos: supremos ou subalternos", "deixam de existir com a vacância" (gab. E, p. 120); MP-ES 2026 → Presidência da República e Mesa do Senado: sem personalidade, com capacidade processual especial; erradas: concentração como técnica predominante e indireta fora da Administração (gab. E, p. 80).
+> - FGV, Belo Horizonte 2024 Auditor de Controle Interno → prevalece a **teoria da imputação volitiva** (o órgão não tem personalidade) (gab. A, p. 110).
+> - FGV, TJ-RR 2024 → órgão **colegiado**: criação **e** extinção por lei, sem decreto (gab. D, p. 112).
+> - FGV, CVM 2024 Inspetor → decreto sobre organização e funcionamento da CVM sem aumento de despesa nem criação de órgão é **decreto autônomo** válido (com a MP que cria autarquia, gab. B, p. 121–122).
+> - FGV, CM Caruaru 2015 → órgãos da direta: característica é a **ausência de personalidade jurídica própria** (gab. B, p. 154).
+
+
 ### Características comuns às entidades da Administração Indireta
 - **Criação e extinção**: autarquia é criada **diretamente por lei específica** (CF, art. 37, XIX); fundação pública, empresa pública e sociedade de economia mista têm sua criação **autorizada por lei específica**, mas a personalidade só nasce com o **registro dos atos constitutivos** no órgão competente. A extinção segue simetria: exige lei.
 - **Personalidade jurídica e patrimônio próprios**, distintos dos do ente criador.
 - **Especialização das finalidades**: só podem atuar dentro do objeto para o qual foram criadas (princípio da especialidade) — não podem ser desviadas para finalidade diversa sem alteração legal.
 - **Ausência de hierarquia** em relação ao ente criador — existe apenas **controle finalístico** (tutela, supervisão ministerial), nunca subordinação hierárquica. A tutela verifica se a entidade persegue os fins legais, **não substitui o mérito** da decisão da entidade.
 - ⚠️ Não há **hierarquia** entre a Administração Direta e a Indireta, nem entre entidades da Administração Indireta entre si — apenas entre os órgãos internos de cada uma.
+
+- **Composição (DL 200/1967, art. 4º):** direta = serviços da Presidência e dos ministérios; indireta = autarquias, empresas públicas, sociedades de economia mista e fundações públicas. O DL só vale para a União, mas o modelo é seguido por todos os entes; e, pelo art. 37, caput, da CF, pode haver direta e indireta **em qualquer Poder** (Estratégia, Organização, p. 25–27).
+  - Há entidades da indireta que **não** exercem atividade administrativa: as estatais que exploram atividade econômica (CF, art. 173) também a integram (p. 27–28).
+  - Consórcio público de **direito público** (associação pública, espécie de autarquia, CC, art. 41, IV) integra a indireta de todos os consorciados; Di Pietro o conta como quinta espécie, Alexandrino e Paulo não (p. 28).
+- **Objetivos do controle sobre a indireta (DL 200, art. 26):** cumprir os objetivos do ato de criação, harmonizar com a política do Governo, eficiência e assegurar a autonomia administrativa, operacional e financeira. Além do controle finalístico (supervisão ministerial), há controle interno e externo: Tribunal de Contas, MP, Judiciário e controle social (p. 31–32).
+- **Instituição:** direito público (autarquia, fundação de direito público) **nasce com a lei**; direito privado (EP, SEM, fundação de direito privado) precisa de lei autorizadora → decreto com o ato constitutivo → **registro** na Junta Comercial ou no Registro Civil de Pessoas Jurídicas (p. 32). "Lei específica" é lei ordinária que trate da entidade, mesmo junto com outros assuntos; o vedado é a autorização genérica ("fica autorizado a criar empresas públicas") (p. 30–31). A lei complementar das áreas de atuação das fundações (art. 37, XIX, parte final) **não foi editada** (p. 32–33).
+- **Extinção:** autarquia e fundação seguem a **simetria** (lei específica). ⚠️ Para estatais, o STF (ADI 6241) aceita <mark>autorização legislativa genérica</mark> em lei de desestatização (PND, Lei 9.491/1997; PPI, Lei 13.334/2016), desde que a lei fixe política pública e a lei de criação não exija lei específica para extinguir (p. 33–34).
+
+> [!quote]- Texto literal: DL 200/1967, arts. 4º e 26; CF, art. 37, XIX (como transcritos no PDF Organização, p. 27, 30 e 31)
+> **Art. 4°** A Administração Federal compreende:
+> I - A Administração Direta, que se constitui dos serviços integrados na estrutura administrativa da Presidência da República e dos Ministérios.
+> II - A Administração Indireta, que compreende as seguintes categorias de entidades, dotadas de personalidade jurídica própria: a) Autarquias; b) Empresas Públicas; c) Sociedades de Economia Mista. d) fundações públicas.
+> **Art. 26** (objetivos do controle da Administração Indireta): a) assegurar o cumprimento dos objetivos fixados no seu ato de criação; b) harmonizar sua atuação com a política e programação do Governo; c) assegurar a obtenção da eficiência administrativa; d) assegurar a autonomia administrativa, operacional e financeira.
+> **CF, art. 37, XIX** – somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação;
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Organização: direta e indireta)
+> - **Quem é da indireta:** TJ-RJ 2026 Médico (SEM: direito privado, indireta; erradas: TJ na indireta, autarquia na direta, TJ como descentralização, gab. A, p. 65); TCE-SC 2026 (indireta = autarquias, fundações, EP e SEM, sujeitas aos princípios do art. 37, gab. B, p. 67); Angra dos Reis 2019 (só indireta: **Petrobras e CEF**; erradas misturam Ministério, Polícia Militar, Secretaria da Fazenda, TCU, MP, gab. D, p. 130); CODEBA 2015 (autarquia, entre ministério, secretaria, órgão e OS, gab. B, p. 150); FBN 2012, INEA-RJ 2013 e DPE-RJ 2014 (autarquias, fundações públicas, EP e SEM; nunca concessionárias, permissionárias ou secretarias, gab. B, B e E, p. 161 e 163); ALE-MA 2013 Assistente (I e III; errado "indireta, também chamada centralizada", gab. B, p. 163–164); MP-RJ 2016 (indireta = entes com personalidade, que podem até exercer **atividade econômica**, gab. E, p. 150).
+> - **Quem é da direta:** TJ-CE 2019 (Casa Civil, entre FUNAI, INSS, INMETRO e INPI, gab. C, p. 133); TJ-AM 2013 Auxiliar (prefeitura e secretarias, governadoria e secretarias, Presidência e ministérios: todas certas, gab. E, p. 165); TRF1 2024 Técnico (todos os entes da direta se submetem a **precatórios**; erradas: toda a indireta é de direito privado, toda a indireta tem bens públicos, toda a indireta é celetista, nenhum ente da direta tem personalidade, gab. A, p. 114).
+> - **Características comuns:** TJ-RR 2024 (comum a todas: **ausência de hierarquia** em relação ao ente criador, gab. D, p. 97); ALE-MA 2013 Consultor (não é comum: **personalidade de direito público**, gab. D, p. 164); PC-MG 2025 Médico Legista (indireta = entidades criadas por descentralização legal e vinculadas ao ente, gab. E, p. 90); TCM-SP 2015 (a indireta é controlada pela direta, normalmente por meio do ministério, gab. C, p. 153–154); Nova Iguaçu 2024 (entre autarquia, SEM, EP, ministério e fundação de direito público, só o **ministério** tem hierarquia com a Presidência, gab. D, p. 101).
+> - **Criação:** Canaã dos Carajás 2025 (devem ser **criados** por lei: órgãos públicos e autarquias; a EP é só autorizada, gab. D, p. 88); TRE-PA 2010 (literal do art. 37, XIX; erradas: área das fundações por lei ordinária, EP de direito público, autarquia de direito privado, gab. C, p. 166).
+> - **Personalidade:** TJ-SC 2024 (de direito público na indireta: **autarquias e associações públicas**, gab. D, p. 105); TCE-PA 2024 Engenharia (criadas por lei por serem de direito público: as autárquicas, gab. A, p. 104); SSP-AM 2022 (autarquia: indireta, direito público; EP: indireta, direito privado, gab. B, p. 126); MACAEPREV 2024 (EP municipal de trânsito: indireta, direito **privado**, descentralização, gab. B, p. 99).
+
 
 ### As quatro entidades — características comparadas
 
@@ -540,6 +640,8 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 | **Bens** | Públicos (impenhoráveis, imprescritíveis) | Públicos, se de direito público; regime especial se de direito privado | Em regra, privados — mas os afetados à prestação de serviço público recebem proteção especial (impenhorabilidade) pela jurisprudência (continuidade do serviço) | Idem empresa pública |
 | **Responsabilidade civil** | Objetiva (CF, art. 37, § 6º) — presta serviço público | Objetiva, se presta serviço público; subsidiária do ente político | Objetiva se prestadora de serviço público; se exploradora de atividade econômica, regime de direito privado, mas responsabilidade subsidiária do Estado é debatida | Idem empresa pública |
 | **Controle pelo TCU e licitação** | Sujeita à Lei 14.133/2021 integralmente | Sujeita à Lei 14.133/2021 integralmente | Regime próprio e mais flexível da **Lei 13.303/2016** | Regime próprio da **Lei 13.303/2016** |
+
+⚠️ **Regime de pessoal da autarquia:** pelo PDF (Estratégia, Organização, p. 40–41), desde 2024 o STF julgou válida a redação do art. 39 dada pela EC 19/1998 (ADI 2135): o RJU **não é mais obrigatório**, e a lei da carreira pode adotar estatutário ou celetista. A FGV de 2024 (São José dos Campos) ainda deu como certa "deve adotar o regime jurídico único", na linha clássica. Ver [[#Autarquias: conceito, criação, controle e regime jurídico]].
 
 > [!tip]- Lupa: reconhecer a entidade certa na questão
 > **A ideia em uma frase:** três perguntas resolvem 90% das questões de identificação — tem capital social? é S.A.? explora atividade econômica ou é atividade típica de Estado?
@@ -654,6 +756,87 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > - FGV, Senado 2008 (adaptada) → "fundações governamentais não podem ter forma autárquica" está **errado**: as de direito público são autarquias fundacionais (gab. Errado) (p. 104).
 > - Questão adaptada (banca não indicada) → fundação pode prestar assistência hospitalar, mas **não** escapa da lei de licitações (no PDF, a Lei 8.666; hoje, a 14.133) (gab. Errado) (p. 104–105).
 
+### Autarquias: conceito, criação, controle e regime jurídico
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceito:** pessoa jurídica de **direito público**, criada por lei, com capacidade de autoadministração, para serviço público descentralizado ou atividade típica de Estado, sem caráter econômico, sob controle nos limites da lei; o "serviço público personalizado" (Bandeira, Carvalho Filho, Di Pietro; DL 200, art. 5º, I) (Estratégia, Organização, p. 35–37). Características: criação por lei, personalidade pública, autoadministração, especialização dos fins e sujeição a tutela (p. 36).
+- **Criação e extinção:** lei específica (CF, art. 37, XIX); a autarquia nasce com a **vigência da lei**, sem registro. Iniciativa privativa do chefe do Executivo (CF, art. 61, § 1º, II, "e", e simetria); autarquia ligada ao Legislativo ou ao Judiciário: iniciativa do chefe do respectivo Poder (p. 37–38). ⚠️ A FGV (CVM 2024) aceitou **medida provisória** criando autarquia: a MP tem força de lei (p. 121–122).
+- **Atividades:** serviços públicos de natureza social e atividades administrativas, inclusive **poder de polícia**; excluídas as de cunho econômico e mercantil (p. 38).
+- **Controle:** sem hierarquia; **vinculação** ao ministério da área, com controle finalístico (tutela, supervisão ministerial) só nos limites da lei. O hierárquico é presumido e permanente; o finalístico depende de previsão legal (p. 39).
+- **Pessoal** (p. 39–41):
+  - Redação original do art. 39: regime jurídico único (RJU) para direta, autarquias e fundações; prevaleceu o estatutário. A EC 19/1998 tirou a obrigação; em 2007 o STF suspendeu a mudança em cautelar; em 2024, no mérito, julgou válida a nova redação.
+  - ⚠️ <mark>Desde 2024 o RJU não é obrigatório</mark>: a lei de cada carreira pode adotar estatutário ou celetista. A maioria das carreiras segue estatutária até lei nova, e questões antigas (e a FGV de São José dos Campos, 2024) ainda tratam o RJU como obrigatório.
+  - Em qualquer caso: concurso (art. 37, II), vedação de acumulação (XVII), teto (XI), improbidade, funcionário público para fins penais; se estatutários concursados, estabilidade (art. 41) e regime próprio de aposentadoria (art. 40).
+- **Dirigentes** (p. 41–42): nomeação privativa do chefe do Executivo (CF, art. 84, XXV). Aprovação prévia do Senado onde a CF ou a lei mandarem: Banco Central (arts. 84, XIV, e 52, III, "d"), agências reguladoras (art. 52, III, "f"). ⚠️ Lei **estadual** não pode exigir aprovação da Assembleia para dirigente de autarquia ou fundação, **salvo agência reguladora**; e **nunca** se exige autorização legislativa para exonerar, nem o Legislativo exonera (STF).
+- **Patrimônio:** bens **públicos** (CC, art. 98): impenhoráveis (execução por **precatório**, CF, art. 100), imprescritíveis (sem usucapião), alienação condicionada; o patrimônio inicial vem do ente criador e volta a ele na extinção (p. 42).
+- **Prerrogativas** (Carvalho Filho, p. 43–44):
+  - **Imunidade recíproca** sobre patrimônio, renda e serviços vinculados às finalidades essenciais ou delas decorrentes (CF, art. 150, VI, "a", e § 2º). ⚠️ O STF estende à renda de atividade estranha (ex.: aluguel de imóvel) <mark>se integralmente aplicada nas finalidades essenciais</mark>, mas não "em toda e qualquer circunstância" (TRT-MS 2017, adaptada).
+  - Impenhorabilidade de bens e rendas; imprescritibilidade dos bens; **prescrição quinquenal** das dívidas contra ela (Dec. 20.910/1932, art. 1º; DL 4.597/1942, art. 2º); créditos em dívida ativa e **execução fiscal** (Lei 6.830/1980).
+  - Processo: **prazo em dobro** (CPC, art. 183); remessa necessária (duplo grau obrigatório, CPC, art. 496); isenção de custas, salvo reembolso à parte vencedora (Lei 9.289/1996, art. 4º, I); procurador do quadro dispensado de mandato (Lei 9.469/1997, art. 9º; Súmula 644 do STF).
+- **Responsabilidade civil:** objetiva, pelo art. 37, § 6º, da CF (risco administrativo) (p. 45).
+- **Foro** (p. 45–46): autarquia federal → **Justiça Federal**, como autora, ré, assistente ou oponente (CF, art. 109, I), e MS contra seus agentes (art. 109, VIII). Usuário × concessionária: Justiça Estadual, salvo se a agência reguladora federal for litisconsorte passiva necessária, assistente ou oponente (SV 27). Autarquia estadual ou municipal → Justiça Estadual. Relação de trabalho: estatutário federal na Federal, estadual e municipal na Estadual; celetista sempre na **Justiça do Trabalho** (CF, art. 114).
+- **Atos, contratos e licitação:** em regra atos e contratos **administrativos** (com os atributos e cláusulas exorbitantes), às vezes de direito privado; licitam pela Lei 14.133/2021, ressalvadas dispensa e inexigibilidade (CF, art. 22, XXVII; Lei 14.133, art. 1º) (p. 46–47).
+
+> [!quote]- Texto literal: DL 200/1967, art. 5º, I; Súmula Vinculante 27; Súmula 644 do STF (como transcritos no PDF Organização, p. 35, 44 e 46)
+> **DL 200, art. 5º, I** - Autarquia - o serviço autônomo, criado por lei, com personalidade jurídica, patrimônio e receita próprios, para executar atividades típicas da Administração Pública, que requeiram, para seu melhor funcionamento, gestão administrativa e financeira descentralizada.
+> **SV 27.** Compete à justiça estadual julgar causas entre consumidor e concessionária de serviço público de telefonia, quando a Anatel não seja litisconsorte passiva necessária, assistente, nem opoente.
+> **Súmula 644/STF.** Ao titular do cargo de procurador de autarquia não se exige a apresentação de instrumento de mandato para representá-la em juízo.
+
+**Prerrogativas da autarquia** (síntese do PDF, p. 42–46)
+
+| Prerrogativa | Regra | Pegadinha |
+| --- | --- | --- |
+| Imunidade recíproca | Impostos sobre patrimônio, renda e serviços ligados às finalidades essenciais | Renda estranha só se aplicada integralmente na finalidade; "qualquer circunstância" é errado |
+| Bens | Públicos: impenhoráveis, imprescritíveis, alienação condicionada | Execução por precatório |
+| Prescrição | Quinquenal contra a autarquia | — |
+| Créditos | Dívida ativa e execução fiscal | — |
+| Prazos | Em dobro (CPC, art. 183) | "Em quádruplo" é errado |
+| Sentença contra ela | Remessa necessária (CPC, art. 496) | — |
+| Foro (federal) | Justiça Federal (CF, art. 109, I) | Celetista: Justiça do Trabalho |
+
+> [!tip]- Lupa: a autarquia é o Estado de crachá próprio
+> - **A ideia em uma frase:** tudo que vale para o ente político (bens públicos, precatório, imunidade, prazos, execução fiscal) vale para a autarquia, porque ela é pessoa de direito público; o que muda é que ela tem **nome próprio** e **não tem chefe hierárquico**, só tutela.
+> - **Passo a passo:** (1) "criada" ou "autorizada"? autarquia é **criada** por lei, sem registro; (2) "subordinada"? não, **vinculada**; (3) bens? públicos; dívida judicial? precatório; (4) pessoal? concurso sempre; regime: estatutário pela linha clássica, estatutário ou celetista pela leitura de 2024; (5) foro: federal → Justiça Federal.
+> - **O erro clássico:** "autarquia integra a Administração direta", "submetida a controle hierárquico", "patrimônio de bens privados", "personalidade com o registro dos atos constitutivos", "prazo em quádruplo" ou "não exige concurso".
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#As quatro entidades — características comparadas]]: a coluna da autarquia, lado a lado com as outras três.
+> - [[P1 - Direito Administrativo#Fundações públicas (direito público e direito privado)]]: a fundação de direito público tem o regime da autarquia.
+> - Direito Tributário (imunidade recíproca, CF, art. 150, VI, "a", e § 2º) e Responsabilidade civil do Estado (art. 37, § 6º): as duas prerrogativas mais cobradas fora deste `##`.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Organização: autarquias)
+> - **Conceito e criação:** TCE-SC 2026 (saúde, direito público, sem lucro → **autarquia criada diretamente por lei específica**, gab. E, p. 69); CFC 2026 (autarquia que licita: direito público, indireta, criada por lei específica, gab. C, p. 70); DPE-RO 2025 (lei específica, direito público, atividade típica = autarquia, gab. B, p. 83); DNIT 2024 (conceito do DL 200, art. 5º, I = autarquia, gab. D, p. 123); IBGE 2017 (extensão da direta, direito público, vinculada a ministério = autarquia, gab. E, p. 148–149); SEPOG-RO 2017 (criadas por lei, patrimônio próprio e **integralmente** do Poder Público = autarquias, gab. A, p. 146); SES-MT 2024 (autarquia ambiental: direito **público**, criada por lei específica, gab. A, p. 108–109); PC-SC 2024 (servidora de autarquia estadual: indireta, direito público, gab. C, p. 96); Niterói 2015 Agente Fazendário (autarquia municipal: indireta, direito público, lei específica; erradas falam em lei complementar, gab. C, p. 152); SMF Niterói 2015 (fazem parte da indireta; erradas: direito privado, decreto do Prefeito, lucro, fora da vedação de acumular, gab. A, p. 153).
+> - **Controle e características:** SEFIN-RO 2017 (V – F – F – F: criadas por lei; **erradas** "sem personalidade", "subordinadas hierarquicamente" e "parte da direta", gab. C, p. 141); SEPOG-RO 2017 (incorreta: "subordinadas hierarquicamente ao órgão supervisor", gab. C, p. 144); TJ-CE 2019 (não subordinada, mas sujeita a **controle finalístico**; errada: não poder cobrar taxas pelo poder de polícia, gab. B, p. 132–133); CM Caruaru 2015 (sujeitas ao controle ou à **tutela** do ministério; erradas descrevem SEM, consórcio e empresa, gab. E, p. 155).
+> - **Pessoal:** ALE-RO 2026 (Tânia quer estabilidade depois do estágio probatório → **autarquia**, pessoa de direito público, gab. A, p. 66); DPE-RJ 2014 (seus servidores observam a **vedação de acumulação**; erradas: direito privado, sem concurso, criação "autorizada", gab. B, p. 155–156); CM Salvador 2017 (autarquia que decide não fazer concurso: deliberação parcialmente incorreta, **deve** fazer concurso e licitar, gab. C, p. 139–140); São José dos Campos 2024 (autarquia municipal "deve adotar o **regime jurídico único**", gab. B; o comentário reconhece que, depois da ADI 2135, a questão seguiu a linha clássica, p. 111).
+> - **Bens e prerrogativas:** TJ-MS 2024 (direito público, indireta, **bens públicos**, imprescritíveis, impenhoráveis e de alienação restrita, gab. D, p. 119); INEA-RJ 2013, adaptada (não é característica: **prazo em quádruplo**; são: direito público, criação por lei, bens imprescritíveis, créditos em dívida ativa, gab. E, p. 156).
+> - **Autarquia no exercício de poder de polícia:** Vitória 2024 (ANPD, autarquia especial, suspende uso de dados = **poder de polícia**, gab. B, p. 113); Salvador 2017 Direito (Anvisa apreende suplemento **sem autorização judicial prévia**, poder de polícia, gab. A, p. 147).
+> - **Contrato de gestão:** Salvador 2019 Fiscal (autarquias: lei específica, direito público e podem celebrar **contratos de gestão**, gab. A, p. 137).
+> - **Medida provisória:** CVM 2024 (MP que cria autarquia é constitucional, porque tem força de lei, gab. B, p. 121–122).
+
+### Conselhos de fiscalização profissional e a OAB
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conselhos profissionais** (CFM, CRM, Confea, CFN etc.): **autarquias federais** corporativas (STF, MS 22.643/SC; RE 539.224/CE): criados por lei, direito público, fiscalizam exercício profissional (atividade tipicamente pública), <mark>prestam contas ao TCU</mark>, fazem concurso e licitação (Estratégia, Organização, p. 47–48).
+  - ⚠️ São "autarquias **sui generis**", de regime híbrido: o STF admite pessoal **celetista** (empregados públicos, concursados, **sem estabilidade**) e decidiu que seus pagamentos judiciais <mark>não se submetem a precatório</mark> (RE 938.837) (p. 48).
+- **OAB:** **não integra** a Administração; "serviço público independente, categoria ímpar" (ADI 3.026/DF). Por isso não faz concurso, não licita e <mark>não presta contas ao TCU nem a qualquer entidade externa</mark> (RE 1.182.189, Tema 1024, julgado em 24/4/2023) (p. 48 e 64).
+
+| | Conselho profissional | OAB |
+| --- | --- | --- |
+| Natureza | Autarquia federal (regime especial) | Fora da Administração |
+| Concurso | Sim (pode ser CLT) | Não |
+| Licitação | Sim | Não |
+| TCU | Presta contas | Não presta (Tema 1024) |
+| Precatório | Não se submete | — |
+
+> [!quote]- Texto literal: tese do Tema 1024 do STF (como transcrita no PDF Organização, p. 48 e 64)
+> "O Conselho Federal e os Conselhos Seccionais da Ordem dos Advogados do Brasil não estão obrigados a prestar contas ao Tribunal de Contas da União nem a qualquer outra entidade externa".
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Autarquias: conceito, criação, controle e regime jurídico]]: a regra geral de que o conselho se afasta (precatório, estabilidade).
+> - Controle externo pelo TCU: o conselho entra nele; a OAB ficou fora por decisão do STF.
+
+> [!example]- Cobrado em prova (questões do PDF Estratégia, Organização)
+> - Sem questão FGV no PDF. Questão adaptada do TJ-CE 2018 (banca não indicada): **errado** dizer que os conselhos, por terem recursos privados, escapam do TCU; como autarquias, submetem-se ao controle externo (p. 50).
+
+
 ### Agências reguladoras e agências executivas
 
 **Agência reguladora**: <mark class="prova" style="background:rgba(0,170,170,0.28)">natureza jurídica de **autarquia de regime especial**</mark> (não é uma quinta espécie de entidade — é autarquia com atributos reforçados de autonomia), criada para regular e fiscalizar um setor específico (ANEEL, ANATEL, ANP, ANS, ANVISA etc.). O "regime especial" se traduz em: **mandato fixo** dos dirigentes (só perdem o cargo por renúncia, condenação judicial transitada em julgado ou PAD), **quarentena** após o fim do mandato (impedimento temporário de atuar no setor regulado ou para empresas reguladas), maior autonomia financeira e decisória (poder normativo técnico).
@@ -672,6 +855,76 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 
 ⚠️ Pegadinha recorrente: agência reguladora e agência executiva **não são categorias que se excluem** — uma autarquia pode, teoricamente, acumular status regulador **e** qualificação de agência executiva, mas na prática cada rótulo persegue objetivo diferente (regular um setor x ganhar eficiência gerencial via contrato de gestão).
 
+⚠️ A Lei 13.848/2019, art. 3º, diz que a agência reguladora tem **ausência de tutela** (e de subordinação), e a FGV cobra a letra da lei (ENAM 2024, TJ-SE 2023, TCU 2021). Detalhe em [[#Agências reguladoras: regime especial (Leis 13.848/2019 e 9.986/2000)]].
+
+### Agências reguladoras: regime especial (Leis 13.848/2019 e 9.986/2000)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Autarquia sob regime especial:** é a autarquia a que a lei dá características próprias, em geral para ter **mais autonomia**. O exemplo mais comum é a agência reguladora, mas também há universidades, conselhos profissionais e, para parte da doutrina, as associações públicas (Estratégia, Organização, p. 50–51). Pelos autores citados no PDF, o que sobra de "especial" é o **mandato fixo e a estabilidade dos dirigentes**; "independência" é termo impróprio (p. 51).
+  - ⚠️ Autarquia de regime especial ≠ **agência executiva** (qualificação de autarquia ou fundação, inclusive "comum") (p. 51).
+- **Origem:** reforma gerencial (a partir de 1995); as EC 8 e 9/1995 puseram "órgão regulador" na CF para telecomunicações (art. 21, XI) e petróleo (art. 177, § 2º, III). <mark>Só Anatel e ANP têm previsão constitucional</mark>; a primeira agência federal foi a **Aneel** (Lei 9.427/1996) (p. 52–53).
+- **Funções:** assumir os poderes do poder concedente (licitar, contratar, fiscalizar, punir, encampar) e regular em sentido amplo (normas, fiscalização, solução de conflitos); outras agências (Anvisa, ANS, ANA) exercem poder de polícia sem concessão (p. 53–54).
+- **Conceito estrito** (o usado em prova): autarquia com dirigentes de **mandato fixo**, **competência regulatória** num setor e **designação legal** como agência. ⚠️ O <mark>Banco Central não é agência reguladora</mark>, embora regule e tenha mandato fixo (LC 179/2021), porque a lei não o chama assim; Bacen, CVM e Cade só cabem no conceito amplo (p. 54–56). São **11** as federais (Lei 13.848, art. 2º).
+- **Regime especial (Lei 13.848, art. 3º):** <mark>ausência de tutela ou de subordinação hierárquica</mark>, autonomia funcional, decisória, administrativa e financeira, investidura a termo e estabilidade durante os mandatos. ⚠️ A doutrina fala em tutela (vinculação ao ministério), mas para a prova vale a lei: **não há tutela** (p. 58).
+  - **Autonomia administrativa:** solicitar **diretamente ao Ministério da Economia** autorização de concurso, provimento de cargos e mudanças de quadro; conceder diárias e passagens; celebrar e prorrogar contratos de custeio **independentemente do valor** (p. 58–59). ⚠️ Não faz concurso "independentemente de autorização" (TJ-SE 2023).
+- **Dirigentes:** colegiado nomeado pelo Presidente após **aprovação do Senado**, vedada a exoneração *ad nutum*. Mandato de **5 anos, vedada a recondução** (Lei 13.848). Perda do mandato só por renúncia, condenação judicial transitada em julgado, condenação em PAD ou infração às vedações (Lei 9.986, art. 9º) (p. 59).
+  - **Quarentena:** <mark>6 meses</mark> fora do setor regulado após exoneração ou fim do mandato, com remuneração compensatória e vinculado à agência; violar é **advocacia administrativa** (Lei 9.986, art. 8º) (p. 59–60).
+- **Controle:** autonomia relativa, marcante só frente ao Executivo. Há controle do Tribunal de Contas e do Legislativo, controle interno (CGU), supervisão do ministério e controle judicial (CF, art. 5º, XXXV); as decisões têm caráter quase-jurisdicional só na esfera administrativa (p. 57). Parecer **AGU 51/2006**: o Presidente pode avocar e cabe **recurso hierárquico impróprio** excepcional, se a decisão fugir às finalidades da agência ou às políticas do setor (p. 60).
+- **Jurisprudência** (p. 64–65): poder normativo por **delegação** da lei, sem inovar primariamente, sem regular matéria sem *standard* na lei instituidora e sem criar ou aplicar sanção não prevista em lei (ADI 5906, 6/3/2023); processo sancionador contra concessionária é **público** em toda a tramitação, salvo sigilo legal (ADI 5371, 25/2/2022).
+
+> [!quote]- Texto literal: Lei 9.472/1997, art. 8º, § 2º; Lei 13.848/2019, arts. 2º e 3º (como transcritos no PDF Organização, p. 51, 55–56 e 58)
+> **Lei 9.472, art. 8º, § 2º.** A natureza de autarquia especial conferida à Agência é caracterizada por independência administrativa, ausência de subordinação hierárquica, mandato fixo e estabilidade de seus dirigentes e autonomia financeira.
+> **Lei 13.848, art. 2º** (incisos abreviados às siglas; nomes completos no PDF, p. 55–56). Consideram-se agências reguladoras, para os fins desta Lei e para os fins da Lei nº 9.986, de 18 de julho de 2000: I - Aneel; II - ANP; III - Anatel; IV - Anvisa; V - ANS; VI - ANA; VII - Antaq; VIII - ANTT; IX - Ancine; X - Anac; XI - ANM.
+> **Art. 3º.** A natureza especial conferida à agência reguladora é caracterizada pela ausência de tutela ou de subordinação hierárquica, pela autonomia funcional, decisória, administrativa e financeira e pela investidura a termo de seus dirigentes e estabilidade durante os mandatos, bem como pelas demais disposições constantes desta Lei ou de leis específicas voltadas à sua implementação.
+
+> [!tip]- Lupa: o que faz da agência uma agência
+> - **A ideia em uma frase:** a agência é uma autarquia como as outras (criada por lei, direito público, bens públicos, imunidade), mais uma **blindagem do diretor**: mandato fixo, sabatina, sem demissão livre e com quarentena.
+> - **Passo a passo:** (1) natureza? **autarquia sob regime especial**, nunca empresa, fundação ou "nova espécie"; (2) como nasce? por **descentralização**, criada por lei, sem registro; (3) o que tem de especial? mandato fixo e estabilidade (art. 3º); (4) o que **não** tem? competência tributária, subordinação, concurso sem autorização, duodécimo garantido; (5) quem tem base na CF? só Anatel e ANP.
+> - **O erro clássico:** "agências são autarquias ou fundações que celebraram contrato de gestão" (isso é agência executiva); "o controle externo é do TCU com auxílio da CGU" (é do Congresso, com auxílio do TCU); "a ausência de tutela decorre do poder normativo técnico" (decorre da lei).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Agências reguladoras e agências executivas]]: o resumo de uma tela, com as questões IBAM e FCC.
+> - [[P1 - Direito Administrativo#Autarquias: conceito, criação, controle e regime jurídico]]: as prerrogativas comuns valem para a agência.
+> - [[P1 - Direito Administrativo#Agências executivas (Lei 9.649/1998)]]: o par que a banca troca.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Organização: agências reguladoras)
+> - FGV, SEFIN-RO 2017 → são **autarquias sob regime especial**; erradas: empresas públicas, qualquer área, nova espécie, direito privado obrigatório (gab. B, p. 143–144); Angra dos Reis 2019 (entidades que disciplinam e fiscalizam setores após as privatizações = agências reguladoras, gab. C, p. 129); MP-AL 2018 (criadas por **descentralização**, gab. A, p. 139).
+> - FGV, TCE-RR 2025 Auditor → base específica na CF: **ANP e Anatel** (gab. E, p. 92).
+> - FGV, Canaã dos Carajás 2025 → característica específica: **autonomia decisória** técnica num setor; erradas: direito privado, subordinação ao Executivo (gab. B, p. 87); COMPESA 2016 → não é prerrogativa: **competência tributária** (gab. E, p. 149–150).
+> - FGV, TJ-SE 2023 Cartórios → atributo da autonomia reforçada: **investidura a termo e estabilidade** (art. 3º); erradas: ausência de tutela "decorrente do poder normativo", concurso sem autorização ministerial, provimento direto dos cargos, duodécimo até o dia 20 (gab. A, p. 124); TCU 2021 → agência hipotética: autarquia em regime especial, sem tutela nem subordinação, com as autonomias do art. 3º (gab. A, p. 128).
+> - FGV, ENAM 2024 → V: audiência pública prévia para decisões da ANTT e da Antaq (Lei 10.233, art. 68); **F**: "controle externo pelo TCU com auxílio da CGU" (é o Congresso, com auxílio do TCU); V: art. 3º, sem hierarquia entre agência e ministério (gab. D, V – F – V, p. 118–119).
+> - FGV, Rio de Janeiro 2023 → agência reguladora municipal: nasce **com a lei, sem registro**; erradas: sem imunidade, bens privados, celetista obrigatório, sem personalidade (gab. B, p. 125).
+> - FGV, Salvador 2019 Especialista → incorreta: "agências são autarquias ou fundações que celebraram contrato de gestão" (gab. C, p. 135).
+
+### Agências executivas (Lei 9.649/1998)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Origem:** o PDRAE previa transformar autarquias e fundações de atividades exclusivas em "agências autônomas" com contrato de gestão; a Lei 9.649/1998 adotou o nome **agência executiva** (Estratégia, Organização, p. 61).
+- **Natureza:** <mark>qualificação</mark>, não nova entidade; dada a autarquia ou fundação **preexistente**, que pode perdê-la se deixar de cumprir os requisitos (Di Pietro) (p. 61).
+- **Requisitos (art. 51):** plano estratégico de reestruturação e desenvolvimento institucional **em andamento** e **contrato de gestão** com o ministério supervisor (p. 61–62).
+- **Como se qualifica:** por <mark>ato (decreto) do Presidente da República</mark> (art. 51, § 1º), não por lei; é ato **discricionário** ("poderá qualificar"), mesmo com os requisitos cumpridos (p. 62).
+- **Contrato de gestão:** periodicidade **mínima de um ano**, com objetivos, metas, indicadores, recursos e critérios de avaliação (art. 52, § 1º) (p. 62–63).
+- **Vantagem:** mais autonomia; ex.: limite de **dispensa de licitação em dobro** (Lei 14.133, art. 75, § 2º) (p. 63).
+- ⚠️ A Lei 9.649 é **federal**: estados e municípios precisam de norma própria (p. 63).
+
+> [!quote]- Texto literal: Lei 9.649/1998, arts. 51 e 52 (como transcritos no PDF Organização, p. 61–62)
+> **Art. 51.** O Poder Executivo poderá qualificar como Agência Executiva a autarquia ou fundação que tenha cumprido os seguintes requisitos:
+> I - ter um plano estratégico de reestruturação e de desenvolvimento institucional em andamento;
+> II - ter celebrado Contrato de Gestão com o respectivo Ministério supervisor.
+> § 1º A qualificação como Agência Executiva será feita em ato do Presidente da República.
+> § 2º O Poder Executivo editará medidas de organização administrativa específicas para as Agências Executivas, visando assegurar a sua autonomia de gestão, bem como a disponibilidade de recursos orçamentários e financeiros para o cumprimento dos objetivos e metas definidos nos Contratos de Gestão.
+> **Art. 52.** Os planos estratégicos de reestruturação e de desenvolvimento institucional definirão diretrizes, políticas e medidas voltadas para a racionalização de estruturas e do quadro de servidores, a revisão dos processos de trabalho, o desenvolvimento dos recursos humanos e o fortalecimento da identidade institucional da Agência Executiva.
+> § 1º Os Contratos de Gestão das Agências Executivas serão celebrados com periodicidade mínima de um ano e estabelecerão os objetivos, metas e respectivos indicadores de desempenho da entidade, bem como os recursos necessários e os critérios e instrumentos para a avaliação do seu cumprimento.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Organizações sociais (Lei 9.637/1998)]]: o outro contrato de gestão da reforma gerencial, com entidade privada (lote B).
+> - [[P1 - Direito Administrativo#Agências reguladoras: regime especial (Leis 13.848/2019 e 9.986/2000)]]: regime dado pela lei de criação × qualificação dada por decreto.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Organização: agências executivas)
+> - FGV, SEFIN-RO 2017 Contador → podem receber a qualificação: **autarquias e fundações públicas** (gab. A, p. 143).
+> - FGV, Salvador 2019 Fiscal → I (qualificação) e II (mais autonomia) certas; **errado** que altera a natureza jurídica (gab. D, p. 135–136).
+> - FGV, Salvador 2019 Fiscal → autarquias podem celebrar contratos de gestão (gab. A, p. 137); Salvador 2019 Especialista → agência reguladora **não** é "autarquia ou fundação com contrato de gestão" (gab. C, p. 135).
+> - Questão adaptada do TJ-CE 2018 (banca não indicada) → **errado**: a qualificação não vem por lei específica, vem por decreto (p. 63).
+
+
 ### Consórcios públicos (Lei nº 11.107/2005)
 
 Consórcio público é a pessoa jurídica formada por **dois ou mais entes federativos**, mediante **contrato**, precedido de **protocolo de intenções** ratificado por lei em cada ente consorciado, para a **gestão associada** de serviços públicos e objetivos de interesse comum. Pode ter personalidade jurídica de **direito público** (associação pública, que integra a Administração Indireta de **todos** os entes consorciados) ou de **direito privado** (sem fins econômicos — mas neste caso sujeita-se, ainda assim, às normas de direito público quanto à licitação, prestação de contas e admissão de pessoal).
@@ -680,9 +933,11 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 - **Contrato de rateio**: formaliza as obrigações financeiras de cada ente consorciado; sua vigência não pode ser superior à das dotações que o suportam.
 - **Contrato de programa**: constitui e regula as obrigações entre um ente da Federação (ou entidade de sua Administração Indireta) e o consórcio público ou outro ente, no âmbito da gestão associada.
 - A retirada do consorciado só produz efeitos após a assembleia geral aprovar (protege a estabilidade do consórcio).
+  - ⚠️ O PDF (Estratégia, Consórcios, p. 14) diz outra coisa: a retirada se faz por ato formal do representante na assembleia geral, na forma previamente disciplinada por lei (art. 11), e não depende de aprovação da assembleia. Ver [[#Consórcios públicos: retirada, alteração e extinção]].
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Convênios, Consórcios e Instrumentos Congêneres.]]: aqui está o detalhamento distintivo entre consórcio público (personalidade jurídica própria) e convênio (sem personalidade jurídica, mera cooperação).
+> - [[P1 - Direito Administrativo#Consórcios públicos: conceito, entes e formação]] e os três `###` seguintes: formação, personalidade, rateio, programa, controle, retirada e extinção, com as questões FGV (Estratégia, Consórcios).
 ## - Ato administrativo e fatos da administração pública.
 - [ ] status [dom:: 1] [peso:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
@@ -1392,11 +1647,14 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
     - **Áreas de atuação expressas**: ensino, pesquisa científica, desenvolvimento tecnológico, proteção ao meio ambiente, cultura e saúde;
     - **Vínculo formal**: <mark style="background:rgba(240, 167, 216, 0.55)">Contrato de Gestão</mark>;
     - **Governança**: exige Conselho de Administração colegiado composto por 20% a 40% de representantes do Poder Público e da sociedade civil;
+      - ⚠️ Os percentuais acima não estão no PDF do Estratégia (Terceiro Setor, p. 14), que só diz que o conselho reúne representantes do Poder Público, da sociedade e da própria entidade. Conferir no art. 3º da Lei 9.637/1998.
     - **Fomento estatal**: destinação de dotações orçamentárias, cessão especial de bens públicos e cessão de servidores públicos com ônus para a origem;
     - **Dispensa de licitação**: o Poder Público pode celebrar contrato de gestão com OS com dispensa de licitação fundamentada em lei (STF, ADI 1.923).
+      - ⚠️ Atualização (Estratégia, Terceiro Setor, p. 18–19): a dispensa era da Lei 8.666 (art. 24, XXIV), e a Lei 14.133 não a repetiu. Hoje não se licita porque o contrato de gestão é parceria (ADI 1.923), e não por dispensa. Ver [[#Organizações sociais (Lei 9.637/1998)]].
   - <mark style="background:rgba(240, 200, 0, 0.2)">Organizações da Sociedade Civil de Interesse Público (OSCIP — Lei nº 9.790/1999)</mark>:
     - **Qualificação**: ato <mark style="background:rgba(240, 167, 216, 0.55)">vinculado</mark> outorgado pelo Ministério da Justiça (preenchidos os requisitos legais, o administrador é obrigado a conceder a qualificação);
     - **Vedações de qualificação**: entidades sindicais, partidos políticos, cooperativas, instituições financeiras e entidades de assistência social vinculadas a empresas privadas;
+      - ⚠️ O rol do art. 2º no PDF (Terceiro Setor, p. 26–27) não traz "entidades de assistência social vinculadas a empresas privadas" e traz outros itens (sociedades comerciais, instituições religiosas, OS, fundações públicas, hospitais e escolas não gratuitos etc.). Vale o rol de [[#OSCIP (Lei 9.790/1999)]].
     - **Vínculo formal**: <mark style="background:rgba(240, 167, 216, 0.55)">Termo de Parceria</mark>;
     - **Governança**: Conselho Fiscal obrigatório; admite remuneração dos dirigentes estatutários que atuem efetivamente na gestão executiva;
     - **Seleção**: escolha mediante procedimento público prévio (Concurso de Projetos).
@@ -1431,6 +1689,294 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 
 ![[Pasted image 20260815133107.png|489]]
 
+### Terceiro setor e entidades paraestatais
+- [ ] status [dom:: 0] [peso:: 2]
+- **Três setores:** o 1º é o Estado, o 2º é o mercado e o 3º reúne as <mark>entidades privadas da sociedade civil, sem fins lucrativos, que prestam atividade de interesse social</mark>. Não integram a Administração e não exploram atividade econômica (Estratégia, Terceiro Setor, p. 3).
+- **Origem:** a Reforma do Estado de 1995 (PDRAE) propôs privatizar a atividade econômica lucrativa e **publicizar**, isto é, transferir às organizações privadas sem fins lucrativos, a atividade social que não se presta ao lucro (p. 3–4).
+- **Entidade paraestatal:** pessoa jurídica de direito privado, sem fins lucrativos, instituída por particulares, que atua em colaboração com o Estado, recebe fomento (recursos do orçamento, uso de bens públicos) e por isso se sujeita ao controle da Administração e do Tribunal de Contas (p. 4).
+  - ⚠️ O conceito antigo, que chamava de paraestatais a EP, a SEM, a fundação pública de direito privado e o serviço social autônomo, está **superado**: quem integra a indireta não fica "ao lado" do Estado (p. 4–5).
+  - Terceiro setor é conceito **mais amplo**: a entidade só vira paraestatal quando firma vínculo com o Poder Público (contrato de gestão, termo de parceria) (Lucas Rocha Furtado, p. 5).
+- **São paraestatais:** serviços sociais autônomos, OS, OSCIP, entidades de apoio e organizações da sociedade civil (p. 6).
+- Nome popular: ONG; a legislação mais recente fala em "organizações da sociedade civil" (p. 3).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]]: a indireta (autarquia, fundação, EP, SEM) é o contraponto; paraestatal nunca é descentralização.
+> - Caderno de erros, 08/10/2026 (ERRO DIREITO ADMINISTRATIVO): a alternativa errada punha organização social na administração direta.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Terceiro Setor)
+> - FGV, TJ-RR 2024 (Analista Judiciário) → terceiro setor: **não integra a direta nem a indireta**, tem caráter privado e não se confunde com entidade administrativa; errada: "correspondem ao mercado, com fins lucrativos" (gab. D) (p. 65).
+> - FGV, TRF1 2024 (Analista Judiciário) → **pessoas jurídicas de direito privado que não integram a Administração** direta ou indireta (gab. E) (p. 69).
+> - FGV, TCE-PA 2024 (Auxiliar Técnico) → parcerias governo–sociedade: só "a colaboração entre Estado, empresas e terceiro setor fortalece o espírito democrático" está certa; erradas: "só de maneira formal" e "coprodução não é parceria" (gab. A) (p. 73).
+> - FGV, PGE-RO 2015 (Analista) → fica fora do terceiro setor: **instituição com fins lucrativos** (associação de moradores, cooperativa sem fins lucrativos, fundação filantrópica e sociedade científica ficam dentro) (gab. D) (p. 93).
+> - FGV, Pref. Recife 2014 (Analista de Controle Interno) → não é paraestatal: a **ANS** (agência reguladora, autarquia); são: OSCIP, OS, Sesi, Senai (gab. E) (p. 98).
+> - FGV, ALMT 2013 (Procurador) → só a III certa (termo de parceria com OSCIP); erradas: paraestatal "abrange toda a indireta" e Sistema S na Justiça **Federal** (gab. B) (p. 102).
+
+### Serviços sociais autônomos (Sistema S)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceito:** pessoa jurídica de direito privado, sem fins lucrativos, com <mark>criação autorizada em lei</mark>, para dar assistência ou ensino a categorias sociais ou grupos profissionais; mantida por contribuições parafiscais ou dotações orçamentárias (p. 6).
+  - Exemplos: Senai, Sesc, Sesi, Senac, Senar, Sescoop, Sest, Senat, Sebrae (p. 6–7).
+- **Criação:** a lei autoriza, mas a entidade só existe com o registro do ato constitutivo no registro civil, feito por **particulares** (ex.: Sest e Senat criados pela Confederação Nacional do Transporte após a Lei 8.706/1993). ⚠️ Diferença para EP, SEM e fundação de direito privado: essas também têm criação autorizada em lei, mas quem as cria é o próprio Estado (p. 7).
+- **Recursos:** contribuições parafiscais (natureza tributária), recolhidas compulsoriamente e repassadas pela Receita Federal; podem receber também recursos orçamentários. Recurso público gera prestação de contas ao **TCU** (DL 200, art. 183) (p. 7).
+- **Foro:** <mark>Justiça Estadual</mark> (Súm. 516 do STF), porque não integram a Administração (p. 7).
+- **Pessoal:** CLT; **sem concurso**, mas com processo seletivo que respeite os princípios (TCU e STF); empregados equiparados a funcionário público para fins **penais** (CP, art. 327) e de **improbidade** (p. 7–8).
+- **Contratações:** não seguem a Lei de Licitações; seguem regulamento próprio, publicado e pautado nos princípios do art. 37. ⚠️ O regulamento **não pode criar** hipótese de dispensa ou inexigibilidade: a matéria é de lei da União (CF, art. 22, XXVII) (TCU, p. 8).
+- **"Novos" serviços sociais autônomos:** criados pelo próprio Executivo após autorização legal, presidente nomeado pelo Presidente da República, supervisão ministerial, contrato de gestão e dotação no orçamento da União. Exemplos: Apex-Brasil (Lei 10.668/2003), ABDI (Lei 11.080/2004), Anater (Lei 12.897/2013) e a Embratur, autarquia extinta pela MP 907/2019 e recriada como serviço social autônomo (p. 8–9). Em prova, use o **modelo clássico** (p. 9).
+- **ADI 1.956/PR:** é constitucional lei estadual que transformou o instituto de previdência dos servidores em serviço social autônomo; **qualquer ente** pode autorizar a criação; a gestão é delegável e a titularidade fica com o Estado (comentário da questão, p. 68–69).
+
+> [!quote]- Texto literal: Súmula 516 do STF; DL 200/1967, art. 183; ADI 1.956/PR (como transcritos no PDF Terceiro Setor, p. 7 e 68)
+> **Súmula 516:** "O Serviço Social da Indústria (Sesi) está sujeito à jurisdição da justiça estadual".
+> **DL 200, art. 183:** "as entidades e organizações em geral, dotadas de personalidade jurídica de direito privado, que recebem contribuições parafiscais e prestam serviços de interesse público ou social, estão sujeitas à fiscalização do Estado nos termos e condições estabelecidas na legislação pertinente a cada uma".
+> **ADI 1.956/PR (ementa, trecho):** "Longe de significar a “privatização” de uma atividade essencialmente estatal, o modelo adotado pelo Estado do Paraná permite uma nova forma de gestão, mais eficiente, por não se sujeitar às amarras burocráticas e administrativas das pessoas jurídicas de direito público, mas ao mesmo tempo sujeita a amplos meios de controle finalístico que asseguram seu funcionamento regular e o atendimento da sua finalidade institucional."
+
+> [!tip]- Lupa: Sistema S clássico × "novo" serviço social autônomo
+> - **A ideia em uma frase:** no clássico, a lei só autoriza e a categoria econômica cria e dirige; no novo, o Executivo cria, nomeia o presidente e paga pelo orçamento, o que, para a doutrina, serve para fugir de licitação e concurso.
+> - **Passo a passo:** pergunte (1) quem registrou o ato constitutivo (particular × Executivo); (2) de onde vem o dinheiro (contribuição parafiscal × orçamento da União); (3) há contrato de gestão e supervisão ministerial? Três "particular / parafiscal / não" = clássico. Ex. do PDF: Sest e Senat (clássicos) × Embratur de 2019 (novo) (p. 7–9).
+> - **O erro clássico:** dizer que o Sistema S faz concurso, segue a Lei 14.133 ou é julgado na Justiça Federal porque arrecada tributo. Nada disso: processo seletivo, regulamento próprio e Justiça Estadual (Súm. 516).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)]]: a entidade que recebe contribuição parafiscal é sujeito passivo da improbidade.
+> - [[P1 - Direito Administrativo#Fundações públicas (direito público e direito privado)]]: mesma "criação autorizada em lei", mas com o Estado como instituidor.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Terceiro Setor)
+> - FGV, Pref. Vitória 2024 (Procurador) → lei estadual que cria serviço social autônomo para gerir a previdência dos servidores: **constitucional**, nenhum ente está proibido de criar (ADI 1.956/PR); erradas: só a União pode, gestão indelegável, é autarquia, só sem verba pública (gab. D) (p. 68).
+> - FGV, ALMT 2013 (Procurador) → "Sistema S, por arrecadar contribuição parafiscal, está sujeito à Justiça Federal": **errado** (Súm. 516) (gab. B) (p. 102).
+> - OAB, Exame XI 2013 (não FGV) → o Sistema S é questionado por comprar sem licitação porque é **custeado em parte por contribuições compulsórias sobre a folha** (gab. D) (p. 102).
+
+### Organizações sociais (Lei 9.637/1998)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Natureza:** OS é **qualificação**, não nova pessoa jurídica: a associação ou fundação privada nasce como tal e recebe o título do Poder Público, que também pode cassá-lo (Di Pietro, p. 11). Chamadas de "entidades públicas não estatais" (p. 11).
+- **Requisitos:** direito privado, sem fins lucrativos, atuação em <mark>ensino, pesquisa científica, desenvolvimento tecnológico, meio ambiente, cultura ou saúde</mark>, e contrato de gestão com o Poder Público (art. 1º; p. 11). A Lei 9.637 é **federal**: estados e municípios precisam de lei própria (p. 11).
+- Declaradas de **interesse social e utilidade pública** para todos os efeitos legais (art. 11; p. 12).
+- **Qualificação discricionária, em duas etapas:** aprovação do Ministro (ou titular do órgão supervisor ou regulador) da área e do Ministro da Administração Federal e Reforma do Estado (pasta extinta) e, depois, ato do **Presidente da República**. ⚠️ Preencher os requisitos **não** dá direito subjetivo à qualificação (art. 2º, II; p. 12–13).
+- **Conselho de administração × diretoria:** o conselho é deliberativo (aprova o contrato de gestão, o orçamento, a remuneração da diretoria, os regulamentos e os relatórios) e reúne representantes do Poder Público, da sociedade e da própria entidade; <mark>conselheiro não é remunerado</mark> (só ajuda de custo por reunião). A diretoria gerencia e **pode** ser remunerada, com valor fixado pelo conselho (p. 14–15).
+- **Contrato de gestão:** elaborado de comum acordo, discrimina atribuições e obrigações das partes (art. 6º), é aprovado pelo conselho e submetido ao Ministro da área; observa legalidade, impessoalidade, moralidade, publicidade e economicidade, mais programa de trabalho, metas, prazos, critérios objetivos de avaliação e limites de remuneração (art. 7º) (p. 15–16).
+  - ⚠️ Há **dois** contratos de gestão: o da OS (terceiro setor) e o do art. 37, § 8º, da CF, firmado dentro da Administração para ampliar autonomia em troca de metas, que é requisito da **agência executiva** (com o plano estratégico de reestruturação; qualificação por decreto) (p. 16–17).
+- **Fiscalização:** pelo órgão supervisor da área (art. 8º); relatório com comparativo metas × resultados e prestação de contas; comissão de avaliação de especialistas. Quem fiscaliza e souber de irregularidade dá ciência ao **TCU**, <mark>sob pena de responsabilidade solidária</mark> (art. 9º); havendo malversação, representa ao MP, à AGU ou à Procuradoria para pedir indisponibilidade e sequestro de bens, e o Poder Público fica depositário e gestor dos bens até o fim da ação (art. 10) (p. 17).
+- **Fomento:** recursos orçamentários conforme o cronograma do contrato (art. 12, § 1º); bens públicos por **permissão de uso, dispensada licitação** (art. 12, § 3º); permuta de bens móveis por outros de igual ou maior valor, que passam à União, com avaliação e autorização (art. 13); **cessão especial de servidor com ônus para a origem**, sem incorporar vantagem paga pela OS (art. 14) (p. 17–18).
+- **Licitação:** ⚠️ a dispensa da Lei 8.666 (art. 24, XXIV) para "contratar OS" **não foi repetida** na Lei 14.133. Não se licita porque contrato de gestão é **parceria** (ADI 1.923), mas a seleção deve ser impessoal. Quando a OS contrata terceiros com recurso público, segue **regulamento próprio** (publicado em até **90 dias** da assinatura, art. 17), não a Lei 14.133 (p. 18–19).
+- **Desqualificação:** por descumprimento do contrato de gestão, em processo administrativo com ampla defesa; dirigentes respondem individual e solidariamente; **reversão** dos bens permitidos e dos valores (art. 16) (p. 20).
+- **Publicização e ADI 1.923 (2015):** lei constitucional, com interpretação conforme em seis pontos (quadro do texto literal); o PNP (art. 20) cria diretrizes para OS absorverem atividades de órgãos e entidades da União (p. 20–22).
+
+> [!quote]- Texto literal: Lei 9.637/1998, arts. 2º e 7º; CF, art. 37, § 8º; ADI 1.923 (como transcritos no PDF Terceiro Setor, p. 14–16 e 21)
+> **Art. 2º** São requisitos específicos para que as entidades privadas referidas no artigo anterior habilitem-se à qualificação como organização social:
+> I - comprovar o registro de seu ato constitutivo, dispondo sobre:
+> a) natureza social de seus objetivos relativos à respectiva área de atuação;
+> b) finalidade não-lucrativa, com a obrigatoriedade de investimento de seus excedentes financeiros no desenvolvimento das próprias atividades;
+> c) previsão expressa de a entidade ter, como órgãos de deliberação superior e de direção, um conselho de administração e uma diretoria definidos nos termos do estatuto, asseguradas àquele composição e atribuições normativas e de controle básicas previstas nesta Lei;
+> d) previsão de participação, no órgão colegiado de deliberação superior, de representantes do Poder Público e de membros da comunidade, de notória capacidade profissional e idoneidade moral;
+> e) composição e atribuições da diretoria;
+> f) obrigatoriedade de publicação anual, no Diário Oficial da União, dos relatórios financeiros e do relatório de execução do contrato de gestão;
+> g) no caso de associação civil, a aceitação de novos associados, na forma do estatuto;
+> h) proibição de distribuição de bens ou de parcela do patrimônio líquido em qualquer hipótese, inclusive em razão de desligamento, retirada ou falecimento de associado ou membro da entidade;
+> i) previsão de incorporação integral do patrimônio, dos legados ou das doações que lhe foram destinados, bem como dos excedentes financeiros decorrentes de suas atividades, em caso de extinção ou desqualificação, ao patrimônio de outra organização social qualificada no âmbito da União, da mesma área de atuação, ou ao patrimônio da União, dos Estados, do Distrito Federal ou dos Municípios, na proporção dos recursos e bens por estes alocados;
+> II - haver aprovação, quanto à conveniência e oportunidade de sua qualificação como organização social, do Ministro ou titular de órgão supervisor ou regulador da área de atividade correspondente ao seu objeto social e do Ministro de Estado da Administração Federal e Reforma do Estado.
+>
+> **Art. 7º** (preceitos do contrato de gestão, além dos princípios):
+> I - especificação do programa de trabalho proposto pela organização social, a estipulação das metas a serem atingidas e os respectivos prazos de execução, bem como previsão expressa dos critérios objetivos de avaliação de desempenho a serem utilizados, mediante indicadores de qualidade e produtividade;
+> II - a estipulação dos limites e critérios para despesa com remuneração e vantagens de qualquer natureza a serem percebidas pelos dirigentes e empregados das organizações sociais, no exercício de suas funções.
+>
+> **CF, art. 37, § 8º** A autonomia gerencial, orçamentária e financeira dos órgãos e entidades da administração direta e indireta poderá ser ampliada mediante contrato, a ser firmado entre seus administradores e o poder público, que tenha por objeto a fixação de metas de desempenho para o órgão ou entidade, cabendo à lei dispor sobre: I - o prazo de duração do contrato; II - os controles e critérios de avaliação de desempenho, direitos, obrigações e responsabilidade dos dirigentes; III - a remuneração do pessoal.
+>
+> **ADI 1.923 (interpretação conforme, como resumida no PDF):** (i) o procedimento de qualificação seja conduzido de forma pública, objetiva e impessoal, com observância dos princípios do caput do art. 37 da Constituição Federal, e de acordo com parâmetros fixados em abstrato segundo o que prega o art. 20 da Lei nº 9.637/98; (ii) a celebração do contrato de gestão seja conduzida de forma pública, objetiva e impessoal, com observância dos princípios do caput do art. 37 da Constituição Federal; (iii) as hipóteses de dispensa de licitação para contratações (Lei nº 8.666/93, art. 24, XXIV) e outorga de permissão de uso de bem público (Lei nº 9.637/98, art. 12, § 3º) sejam conduzidas de forma pública, objetiva e impessoal, com observância dos princípios do caput do art. 37 da Constituição Federal; (iv) os contratos a serem celebrados pela Organização Social com terceiros, com recursos públicos, sejam conduzidos de forma pública, objetiva e impessoal, com observância dos princípios do caput do art. 37 da Constituição Federal, e nos termos do regulamento próprio a ser editado por cada entidade; (v) a seleção de pessoal pelas Organizações Sociais seja conduzida de forma pública, objetiva e impessoal, com observância dos princípios do caput do art. 37 da CF, e nos termos do regulamento próprio a ser editado por cada entidade; e (vi) para afastar qualquer interpretação que restrinja o controle, pelo Ministério Público e pelo Tribunal de Contas da União, da aplicação de verbas públicas.
+
+> [!tip]- Lupa: os dois "contratos de gestão" e as duas licitações
+> - **A ideia em uma frase:** o mesmo nome serve a duas coisas, e a licitação aparece em dois momentos diferentes; a banca troca um pelo outro.
+> - **Passo a passo:** (1) quem assina? Poder Público + entidade privada qualificada = contrato de gestão da OS (Lei 9.637); Poder Público + autarquia ou fundação = contrato do art. 37, § 8º, que leva à agência executiva. (2) licitação para escolher a OS? Não: é parceria, com seleção impessoal (ADI 1.923). (3) licitação quando a OS compra com dinheiro público? Também não: regulamento próprio, publicado em 90 dias, com os princípios do art. 37. Ex. do PDF: o Ministério da Saúde entrega a gestão de um hospital a uma OS, que usa o prédio por permissão de uso e pode receber os servidores cedidos (p. 12 e 18).
+> - **O erro clássico:** "a OS adquire a qualificação por licitação" ou "a OS segue a Lei 14.133". Outro: chamar de **subsidiária** a responsabilidade de quem fiscaliza e não avisa o TCU; ela é **solidária** (art. 9º).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Agências reguladoras e agências executivas]]: o contrato de gestão do art. 37, § 8º, que qualifica a agência executiva.
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: a Lei 14.133 não tem a dispensa para "contratar OS" que a Lei 8.666 tinha.
+> - [[P1 - Direito Administrativo#Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)]]: OS que recebe recurso público responde pela LIA.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Terceiro Setor)
+> - FGV, TRF5 2025 (Juiz Federal) → fundação de desenvolvimento tecnológico quer ser OS: a qualificação é **discricionária**, mas o indeferimento observa critérios objetivos; erradas: contrato de gestão "sinalagmático de direito público" (é parceria, natureza de convênio, ADI 1.923), vedada a cessão de servidores, "termo de parceria" vinculado (gab. C) (p. 59).
+> - FGV, TCE-PA 2024 (Auditor de Controle Externo) → incorreta: a responsabilidade de quem fiscaliza e não avisa o Tribunal de Contas seria "subsidiária"; é **solidária** (gab. D) (p. 70).
+> - FGV, SES-MT 2024 (Administrador) → a OS se vincula ao Poder Público pelo **contrato de gestão**; erradas: associações públicas nasceram da reforma gerencial, OSCIP com fins lucrativos, entidade de apoio com termos do MROSC (gab. B) (p. 76).
+> - FGV, CVM 2024 (Analista) → município e OS para meio ambiente: **contrato de gestão**, com programa de trabalho, metas, prazos e critérios de avaliação; erradas: termo de parceria, convênio, termo de cooperação técnica (gab. E) (p. 79).
+> - FGV, Pref. Salvador 2019 (Fiscal de Serviços Municipais) → OS presta serviço **não exclusivo** do Estado (ensino, pesquisa, tecnologia, meio ambiente, cultura, saúde); erradas: vedada a participação do Poder Público no conselho, lei específica, indireta, direito público (gab. B) (p. 84).
+> - FGV, TJ-SC 2018 (Analista Administrativo) → OS se vincula pelo **contrato de gestão**; erradas: indireta, qualquer atividade, agência executiva por decreto, forma de SEM (gab. C) (p. 87).
+> - FGV, IBGE 2016 (Analista) → a publicização trouxe, pela Lei 9.637, a **Organização Social** (gab. D) (p. 89).
+> - FGV, SMF Cuiabá 2016 (Auditor Fiscal Tributário) → OS **não integra a Administração**, não tem fins lucrativos e se submete ao controle financeiro, inclusive do Tribunal de Contas; erradas: lei específica, indireta, licitação para qualificar (gab. E) (p. 89).
+> - FGV, SMF Niterói 2015 (Fiscal de Tributos) → característica da OS: **dedicar-se a ensino, pesquisa, tecnologia, meio ambiente, cultura e saúde**; erradas: direito público, fins lucrativos, conselho sem Poder Público, distribuição de patrimônio (gab. C) (p. 92).
+> - FGV, PGE-RO 2015 (Analista) → exceto: "o **convênio** é o mecanismo da parceria com a OS"; o instrumento é o contrato de gestão, com comissão de acompanhamento, relatórios e metas (gab. D) (p. 93).
+> - FGV, Pref. Florianópolis 2014 (Administrador) → diferença: a **OS pode assumir serviços públicos** desempenhados por órgãos da Administração; erradas: OS com lucro, OSCIP distribui excedentes, certificado da OSCIP pelo "Ministério da Ação Social" (gab. E) (p. 99).
+
+### OSCIP (Lei 9.790/1999)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Natureza:** qualificação dada a pessoa jurídica de direito privado sem fins lucrativos, criada por particulares, para serviço social **não exclusivo** do Estado, com vínculo por **termo de parceria** (Di Pietro, p. 25). Lei federal; estados e municípios copiam (p. 25).
+- **Requisitos:** <mark>constituída e em funcionamento regular há, no mínimo, 3 anos</mark> (art. 1º); sem fins lucrativos = não distribui excedentes, dividendos ou patrimônio e aplica tudo no objeto social (art. 1º, parágrafo único) (p. 25).
+- **Áreas (art. 3º):** assistência social; cultura e patrimônio histórico e artístico; educação **gratuita**; saúde **gratuita**; segurança alimentar; meio ambiente e desenvolvimento sustentável; voluntariado; desenvolvimento econômico e social e combate à pobreza; novos modelos sócio-produtivos; direitos e assessoria jurídica gratuita; ética, paz, cidadania e direitos humanos; estudos e pesquisas; mobilidade; e (XIV) microcrédito e microfinanças (p. 25–26).
+- **Não podem ser OSCIP (art. 2º):** sociedades comerciais; sindicatos e associações de classe; instituições religiosas; partidos e suas fundações; entidades de benefício mútuo; planos de saúde; hospitais e escolas privados **não gratuitos**; <mark>organizações sociais</mark>; **cooperativas**; fundações públicas; entidades criadas por órgão público ou fundação pública; organizações creditícias do sistema financeiro (p. 26–27).
+  - ⚠️ Nenhuma entidade é OS e OSCIP ao mesmo tempo (p. 27).
+  - Exceção (Lei 13.999/2020, Pronampe): operações de microcrédito com instituições financeiras **não impedem** a qualificação (art. 2º, parágrafo único) (p. 27–28).
+- **Qualificação vinculada:** requerimento escrito ao **Ministério da Justiça**, que, cumpridos os requisitos, <mark>deve</mark> deferir e expedir o certificado. Documentos: estatuto registrado, ata de eleição da diretoria, balanço e DRE, declaração de isenção do IR e CNPJ. Indeferimento só em três casos: entidade vedada (art. 2º), requisitos dos arts. 3º e 4º não atendidos ou documentação incompleta (p. 28).
+  - Prazos: o Ministério decide em **30 dias** e emite o certificado em **15 dias** da decisão (art. 6º, caput e § 1º; comentário da questão, p. 77).
+- **Organização interna:** **conselho fiscal** obrigatório (com parecer sobre os relatórios de desempenho; questão, p. 96); é permitida a participação de **servidores públicos** no conselho ou na diretoria (art. 4º, parágrafo único; quadro p. 34 e questão p. 71).
+- **Termo de parceria:** vínculo de cooperação para fomento e execução das atividades do art. 3º (art. 9º); também é contratualização de resultados (metas, prazos, avaliação, receitas e despesas) (p. 28).
+  - **Seleção por concurso de projetos**, com edital divulgado na primeira página do sítio oficial e no Portal dos Convênios (Dec. 3.100/1999, art. 23); só é afastado, por decisão fundamentada, nas três hipóteses do § 2º; aberto o concurso, é vedado firmar termo para o mesmo objeto fora dele (p. 29).
+  - ⚠️ Termo de parceria **não é** dispensa de licitação: parceria não se licita (p. 30).
+  - Compras da OSCIP com recurso público: **regulamento próprio em até 30 dias** da assinatura (p. 30). (Na OS, 90 dias.)
+- **Fiscalização:** órgão da área **e** Conselhos de Políticas Públicas; comissão de avaliação composta de **comum acordo** entre o órgão e a OSCIP; controle social (p. 30). Imóvel comprado com recurso do termo fica **inalienável** (art. 15). Prestação de contas pelos 9 documentos do art. 15-B (p. 30–31).
+- **Perda da qualificação:** a pedido ou por decisão em processo administrativo ou judicial, de **iniciativa popular ou do MP**, com ampla defesa; qualquer cidadão pode pedir, **vedado o anonimato** e com fundadas evidências de erro ou fraude (p. 33).
+
+**OS × OSCIP** (quadros do PDF, p. 23, 34 e 36)
+
+| | OS (Lei 9.637) | OSCIP (Lei 9.790) |
+| --- | --- | --- |
+| Qualificação | discricionária; ministros da área + ato do Presidente | **vinculada**; Ministério da Justiça |
+| Instrumento | contrato de gestão | termo de parceria |
+| Áreas | 6 (ensino, pesquisa, tecnologia, meio ambiente, cultura, saúde) | rol amplo do art. 3º |
+| Tempo de existência | não exigido no PDF | 3 anos |
+| Órgão obrigatório | conselho de administração com o Poder Público | conselho fiscal |
+| Cessão de servidor | prevista, com ônus para a origem | não prevista |
+| Regulamento de compras | 90 dias | 30 dias |
+| Serviço (Di Pietro) | recebe delegação de serviço público | atividade privada com ajuda do Estado |
+
+> [!quote]- Texto literal: Lei 9.790/1999, art. 2º; Dec. 3.100/1999, art. 23, § 2º; Lei 9.790, art. 15-B (como transcritos no PDF Terceiro Setor, p. 26–27, 29 e 31)
+> **Art. 2º** (não são passíveis de qualificação, ainda que se dediquem às áreas do art. 3º, na lista do PDF): a) as sociedades comerciais; b) os sindicatos, as associações de classe ou de representação de categoria profissional; c) as instituições religiosas ou voltadas para a disseminação de credos, cultos, práticas e visões devocionais e confessionais; d) as organizações partidárias e assemelhadas, inclusive suas fundações; e) as entidades de benefício mútuo destinadas a proporcionar bens ou serviços a um círculo restrito de associados ou sócios; f) as entidades e empresas que comercializam planos de saúde e assemelhados; g) as instituições hospitalares privadas não gratuitas e suas mantenedoras; h) as escolas privadas dedicadas ao ensino formal não gratuito e suas mantenedoras; i) as organizações sociais; j) as cooperativas; k) as fundações públicas; l) as fundações, sociedades civis ou associações de direito privado criadas por órgão público ou por fundações públicas; m) as organizações creditícias que tenham quaisquer tipo de vinculação com o sistema financeiro nacional a que se refere o art. 192 da Constituição Federal.
+>
+> **Dec. 3.100, art. 23, § 2º** (o concurso de projetos só é afastado):
+> I - nos casos de emergência ou calamidade pública, quando caracterizada situação que demande a realização ou manutenção de Termo de Parceria pelo prazo máximo de cento e oitenta dias consecutivos e ininterruptos, contados da ocorrência da emergência ou calamidade, vedada a prorrogação da vigência do instrumento;
+> II - para a realização de programas de proteção a pessoas ameaçadas ou em situação que possa comprometer sua segurança;
+> III - nos casos em que o projeto, atividade ou serviço objeto do Termo de Parceria já seja realizado adequadamente com a mesma entidade há pelo menos cinco anos e cujas respectivas prestações de contas tenham sido devidamente aprovadas.
+>
+> **Art. 15-B** (documentos da prestação de contas do Termo de Parceria):
+> I - relatório anual de execução de atividades, contendo especificamente relatório sobre a execução do objeto do Termo de Parceria, bem como comparativo entre as metas propostas e os resultados alcançados;
+> II - demonstrativo integral da receita e despesa realizadas na execução;
+> III - extrato da execução física e financeira;
+> IV - demonstração de resultados do exercício;
+> V - balanço patrimonial;
+> VI - demonstração das origens e das aplicações de recursos;
+> VII - demonstração das mutações do patrimônio social;
+> VIII - notas explicativas das demonstrações contábeis, caso necessário;
+> IX - parecer e relatório de auditoria, se for o caso.
+
+> [!tip]- Lupa: separar OS de OSCIP em três perguntas
+> - **A ideia em uma frase:** a OS é a escolhida do governo para gerir um serviço; a OSCIP é a entidade que cumpre a lei e tem direito ao título.
+> - **Passo a passo:** (1) quem qualifica e como? Presidente, por juízo de conveniência = OS; Ministério da Justiça, de forma vinculada = OSCIP. (2) que papel se assina? Contrato de gestão = OS; termo de parceria = OSCIP. (3) qual a lista? 6 áreas = OS; rol longo, com educação e saúde **gratuitas** e a vedação expressa de cooperativa e de OS = OSCIP. Ex. do PDF: associação de voluntariado pode virar OSCIP; cooperativa de trabalhadores rurais, não (p. 76 e 99).
+> - **O erro clássico:** trocar os instrumentos (OSCIP com contrato de gestão), pôr a OSCIP sob ato discricionário, ou trocar o Ministério da Justiça por outro (Casa Civil, Desenvolvimento Social, "Ação Social"). Nas provas de Administração, a FGV também pede "a organização que recebe qualificação do governo" e dá OSCIP como gabarito, mesmo com OS entre as opções (TCE-PA 2024 e Macaé 2024): fique com a resposta da banca.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Convênios, Consórcios e Instrumentos Congêneres.]]: o termo de parceria somou-se ao convênio tradicional.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Terceiro Setor)
+> - FGV, MacaéPrev 2024 (Analista Previdenciário) → organização sem fins lucrativos que recebe qualificação do governo: **OSCIP** (OS também estava entre as opções) (gab. B) (p. 66).
+> - FGV, TCE-PA 2024 (Auditor de Controle Externo) → certas: servidores podem compor conselho ou diretoria de **OSCIP** e o conselho da **OS** tem Poder Público e comunidade; errada: parceria com OSC dirigida por membro do MP (art. 39, III, da Lei 13.019) (gab. C) (p. 71).
+> - FGV, TCE-PA 2024 (Auxiliar Técnico) → entidade sem fins lucrativos qualificada para educação, saúde, meio ambiente e cultura: **OSCIP** (OS também estava entre as opções) (gab. E) (p. 72).
+> - FGV, AL-TO 2024 (Procurador) → perde-se a qualificação **a pedido ou por decisão** administrativa ou judicial, de iniciativa popular ou do MP; erradas: voluntariado vedado, certificado pela Casa Civil, decisão em 15 dias (são 30) (gab. B) (p. 76).
+> - FGV, CM Fortaleza 2024 (Advogado) → pode ser OSCIP: associação que promove **desenvolvimento econômico e social e combate à pobreza**; não podem: benefício mútuo, partido, associação de classe, cooperativa (gab. B) (p. 77).
+> - FGV, Pref. Niterói 2018 (Auditor de Controle Interno) → qualificada, a associação pode firmar **termo de parceria** com o município; erradas: discricionária, só com quem qualificou, 1 ano, contrato de gestão (gab. B) (p. 86).
+> - FGV, CM Caruaru 2015 (Analista Legislativo) → só a I certa: OSCIP é certificada pelo **Ministério da Justiça**; erradas: contrato de gestão para ambas e "substituir o Estado" (gab. A) (p. 91).
+> - FGV, TCM-SP 2015 (Agente de Fiscalização) → OSCIP é qualificada **por portaria do Ministério da Justiça** e se vincula por **termo de parceria** (gab. A) (p. 94).
+> - FGV, TCM-SP 2015 (Agente de Fiscalização, TI) → **OS recebe delegação** de serviço público; **OSCIP exerce atividade privada** com ajuda do Estado; erradas: instrumentos trocados, cooperativa e sindicato como OSCIP (gab. B) (p. 95).
+> - FGV, DPE-RO 2015 (Analista) → requisito para ser OSCIP: **conselho fiscal** que emita parecer sobre os relatórios de desempenho (gab. B) (p. 96).
+> - FGV, TJ-BA 2014 (Analista Judiciário, Apoio Especializado) → a Lei 9.790 fortalece o terceiro setor pela capacidade de **gerar projetos, assumir responsabilidades e mobilizar pessoas e recursos** (gab. D) (p. 96).
+> - FGV, TJ-BA 2014 (Analista Judiciário, Área Administrativa) → finalidade da OSCIP: **atividade social de interesse público, sem fins lucrativos, com a ajuda do poder público**; erradas: "gerir serviço público" e "por delegação" (gab. B) (p. 97).
+> - FGV, Pref. Cuiabá 2014 (Auditor Fiscal Tributário) → incorreta: "**cooperativa** de trabalhadores rurais pode ser OSCIP" (gab. E) (p. 99).
+> - FGV, Pref. Florianópolis 2014 (Administrador) → OSCIP **pode formar vínculos** com o Poder Público; erradas: certificado do MDS, distribuir excedentes, contrato de gestão, 10% do patrimônio aos sócios (gab. C) (p. 100).
+
+### Entidades de apoio
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceito (Di Pietro):** pessoas jurídicas de direito privado sem fins lucrativos, instituídas **por servidores públicos em nome próprio**, como fundação, associação ou cooperativa, para prestar em caráter privado serviço social não exclusivo do Estado, ligadas à Administração <mark>em regra por convênio</mark> (p. 37).
+- Paraestatais; atuam sobretudo em **hospitais e universidades públicas** (p. 37).
+- **Sem lei geral.** Só há regra para as fundações de apoio às IFES e ICTs: Lei 8.958/1994 e Decreto 7.423/2010, para apoiar projetos de ensino, pesquisa, extensão, desenvolvimento institucional, científico e tecnológico e inovação (art. 1º) (p. 37).
+  - Convênios e contratos entre IFES/ICT e a fundação de apoio podem ser feitos **por dispensa de licitação** (p. 37).
+  - Compras: desde a Lei 12.863/2013, **regulamento específico** do Executivo federal (Decreto 8.241/2014), não a lei de licitações (p. 37).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Convênios, Consórcios e Instrumentos Congêneres.]]: o convênio é o vínculo típico da entidade de apoio, e não os termos do MROSC.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Terceiro Setor)
+> - FGV, Pref. Salvador 2019 (Especialista em Políticas Públicas) → organização do terceiro setor: **entidade de apoio**; erradas: agência executiva, S.A., fundação autárquica, associação pública (gab. E) (p. 83).
+> - FGV, SES-MT 2024 (Administrador) → errada: "entidades de apoio se vinculam por termos de fomento, de colaboração ou de cooperação"; o vínculo, em regra, é o **convênio** (gab. B) (p. 76).
+
+### OSC e MROSC (Lei 13.019/2014): conceito, âmbito e instrumentos
+- [ ] status [dom:: 0] [peso:: 2]
+- **O que é:** regime jurídico das parcerias entre a Administração e as organizações da sociedade civil, em **mútua cooperação**, para finalidades de interesse público e recíproco, por plano de trabalho inserido em termo de colaboração, termo de fomento ou acordo de cooperação. Normas **gerais**, para todos os entes, mas há dispositivos só da União (ex.: art. 15, Conselho Nacional de Fomento e Colaboração) (p. 38 e 40).
+- **"Administração pública" na lei (art. 2º, II):** entes, autarquias, fundações e, entre as estatais, só as **prestadoras de serviço público que recebem do ente recursos para pessoal ou custeio** (as dependentes) (p. 38–39).
+- **Não se aplica (art. 3º), entre outros:** contratos de gestão com **OS** e termos de parceria com **OSCIP**, desde que cumpridas as leis próprias (mudança da Lei 13.204/2015); convênios com filantrópicas do art. 199, § 1º, da CF; parcerias com **serviços sociais autônomos**; transferências de tratados aprovados pelo Congresso, no que conflitarem (p. 39–40).
+- **OSC (art. 2º, I), três grupos:** (a) entidade privada sem fins lucrativos que aplica tudo no objeto social, de imediato ou por fundo patrimonial ou de reserva; (b) certas **cooperativas** (Lei 9.867/1999, de pessoas em vulnerabilidade, de combate à pobreza, de trabalhadores rurais, de interesse social); (c) **organizações religiosas** com projetos de interesse público distintos dos fins só religiosos (p. 40–41).
+- **Parceria (art. 2º, III):** conjunto de direitos, responsabilidades e obrigações da relação formal entre Administração e OSC, em mútua cooperação (p. 41).
+- **Atividade × projeto:** atividade é contínua e permanente (art. 2º, III-A); projeto é limitado no tempo (art. 2º, III-B) (p. 41–42).
+
+**Instrumentos** (quadro do PDF, p. 43)
+
+| Instrumento | Iniciativa | Recursos financeiros |
+| --- | --- | --- |
+| Termo de colaboração | Administração | sim |
+| Termo de fomento | OSC | sim |
+| Acordo de cooperação | qualquer das duas | **não** |
+| Termo de parceria | OSCIP (Lei 9.790) | — |
+| Contrato de gestão | OS (Lei 9.637) | — |
+
+> [!quote]- Texto literal: Lei 13.019/2014, art. 2º (definições dos instrumentos, como transcritas no PDF Terceiro Setor, p. 42)
+> a. termo de colaboração: instrumento por meio do qual são formalizadas as parcerias estabelecidas pela administração pública com organizações da sociedade civil para a consecução de finalidades de interesse público e recíproco propostas pela administração pública que envolvam a transferência de recursos financeiros;
+> b. termo de fomento: instrumento por meio do qual são formalizadas as parcerias estabelecidas pela administração pública com organizações da sociedade civil para a consecução de finalidades de interesse público e recíproco propostas pelas organizações da sociedade civil, que envolvam a transferência de recursos financeiros;
+> c. acordo de cooperação: instrumento por meio do qual são formalizadas as parcerias estabelecidas pela administração pública com organizações da sociedade civil para a consecução de finalidades de interesse público e recíproco que não envolvam a transferência de recursos financeiros.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Convênios, Consórcios e Instrumentos Congêneres.]]: com o MROSC, o convênio com entidade privada ficou restrito; ali está o "esvaziamento".
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Terceiro Setor)
+> - FGV, MPU 2025 (Analista, Direito) → o plano de trabalho do termo de colaboração **prevê receitas e despesas** (art. 22); erradas: fomento e colaboração com iniciativas trocadas, cláusula territorial vedada, emenda parlamentar e acordo de cooperação "mediante chamamento" (gab. B) (p. 61).
+> - FGV, TCE-PI 2025 (Auditor, TI) → programa do município, com transferência de recursos, para OSC divulgar pessoas desaparecidas: **termo de colaboração** (gab. A) (p. 63).
+> - FGV, CGM Cuiabá 2025 (Auditor Público Interno) → definição correta: **termo de fomento** (proposta da OSC, com recursos); erradas: termo de parceria sem recursos, colaboração com OSCIP, acordo de cooperação com recursos (gab. D) (p. 64).
+> - FGV, Pref. Niterói 2018 (Auditor de Controle Interno) → "conjunto de direitos, responsabilidades e obrigações... em mútua cooperação" define a **parceria** (gab. C) (p. 86).
+
+### MROSC: chamamento público e celebração
+- [ ] status [dom:: 0] [peso:: 2]
+- **Fundamentos e princípios (art. 5º):** gestão democrática, participação social, fortalecimento da sociedade civil, transparência; princípios <mark>LIMPE + ELE</mark> (legalidade, impessoalidade, moralidade, publicidade, eficiência + economicidade, legitimidade, eficácia) (p. 44–45). Diretrizes no art. 6º, entre elas a **priorização do controle de resultados** (p. 46).
+- **Capacitação (art. 7º):** a União pode instituir programas, mas a participação é **facultativa** e não condiciona o exercício de função (p. 46–47). Antes de celebrar, o administrador considera a capacidade operacional da própria Administração, avalia as propostas, designa gestores e aprecia as contas no prazo (art. 8º) (p. 47).
+- **Transparência:** a Administração mantém no sítio oficial a relação das parcerias e dos planos de trabalho **até 180 dias após o encerramento** (art. 10); a OSC divulga na internet e em local visível das sedes (art. 11); conteúdo mínimo no art. 11, parágrafo único; meios de denúncia (art. 12) (p. 47–49).
+- ⚠️ A publicação do **extrato** no meio oficial é **condição de eficácia** do termo ou acordo (art. 38) (p. 49).
+- **Plano de trabalho (art. 22, só colaboração e fomento):** realidade e nexo, metas e atividades, receitas e despesas, forma de execução e parâmetros de aferição (p. 49).
+- **Chamamento público (art. 2º, XII):** procedimento para escolher a OSC do termo de colaboração ou de fomento. <mark>Não é licitação nem modalidade licitatória</mark> (p. 50).
+  - Acordo de cooperação, em regra, **sem** chamamento; exceção: objeto com **comodato, doação de bens ou outro compartilhamento de recurso patrimonial** (art. 29) (p. 50–51).
+  - Edital com o conteúdo mínimo do art. 24, § 1º (dotação, objeto, prazos, critérios e pesos, valor previsto, recurso, minuta, acessibilidade); divulgado no sítio oficial com **30 dias** de antecedência (art. 26) (p. 51–52).
+  - Vedada cláusula que frustre a competição, **mas são admitidas**: só OSC sediada ou atuante na unidade da Federação da execução, e cláusula que delimite território ou abrangência conforme as políticas setoriais (art. 24, § 2º) (p. 52).
+  - Sem "tipos" de julgamento; é obrigatório o critério de adequação ao programa e, quando houver, ao valor de referência; escolher proposta que não seja a mais adequada ao valor de referência exige justificativa (art. 27, caput e § 5º) (p. 51–52).
+  - **Comissão de seleção:** colegiado com ao menos **um servidor efetivo ou empregado permanente** (art. 2º, X); impedido quem teve relação com participante nos **últimos 5 anos** (art. 27, §§ 2º e 3º) (p. 52–53).
+  - Homologação divulgada no sítio, mas <mark>não gera direito à celebração</mark> (art. 27, §§ 4º e 6º) (p. 53).
+  - **Habilitação depois do julgamento** (art. 28). Inabilitada a primeira, chama-se a seguinte **nos termos da proposta dela** (art. 28, § 1º) (p. 53).
+**Sem chamamento** (arts. 29 a 31)
+
+| Situação | Hipóteses (p. 54) |
+| --- | --- |
+| Não se realiza (art. 29) | recursos de **emenda parlamentar** à LOA |
+| Dispensável (art. 30, faculdade) | urgência por paralisação de atividade de relevante interesse público, até 180 dias; guerra, calamidade, grave perturbação da ordem ou ameaça à paz social; proteção a pessoas ameaçadas; educação, saúde e assistência social por OSC previamente credenciada |
+| Inexigível (art. 31, rol exemplificativo) | inviabilidade de competição (objeto singular ou meta que só uma entidade atinge); compromisso internacional que indique a entidade; lei que identifique a beneficiária, inclusive subvenção social |
+
+- Toda dispensa ou inexigibilidade é **justificada**, com extrato no sítio oficial na mesma data, sob pena de nulidade; **impugnação em 5 dias**, analisada em 5 dias; procedente, revoga-se o ato e abre-se o chamamento (art. 32) (p. 55). As demais regras da lei continuam valendo (p. 55).
+- **PMIS (arts. 18 a 21):** OSC, movimento social ou **cidadão** propõe à Administração um chamamento. A publicação da proposta é obrigatória; instaurar o procedimento é discricionário; o PMIS não obriga nem dispensa o chamamento, e é vedado exigi-lo como condição para a parceria (p. 55).
+- **Requisitos da OSC (art. 33):** objetivos de relevância pública e social; patrimônio líquido para entidade congênere na dissolução; escrituração pelas NBC; <mark>existência mínima de 1, 2 ou 3 anos</mark> para parceria com **município, estado/DF ou União**, reduzível se nenhuma OSC atingir; experiência prévia; capacidade técnica e operacional (p. 56).
+  - Acordo de cooperação: só o primeiro requisito. Organização religiosa: dispensada dos dois primeiros. Cooperativa: lei própria + escrituração, dispensada dos dois primeiros (art. 33, §§ 1º e 2º) (p. 57).
+  - Documentos (art. 34): certidões de regularidade, existência jurídica, ata de eleição, relação dos dirigentes, prova de funcionamento no endereço (p. 57).
+- **Providências da Administração (art. 35):** chamamento (salvo exceções), dotação prévia, avaliação da capacidade da OSC, plano de trabalho aprovado, **parecer técnico** e **parecer jurídico**; parecer com ressalvas obriga sanar ou justificar (art. 35, § 2º) (p. 57–58).
+  - ⚠️ <mark>Contrapartida financeira não pode ser exigida</mark>; em bens e serviços, sim, com expressão monetária no termo (art. 35, § 1º) (p. 58–59).
+  - Gestor e membro da comissão de monitoramento: impedidos se tiveram relação com a OSC nos últimos 5 anos (art. 35, §§ 6º e 7º) (p. 59).
+- **Impedimentos e contas** (só pelos comentários das questões): fica impedida de qualquer parceria a OSC **omissa** na prestação de contas e a que teve contas **rejeitadas nos últimos 5 anos**, salvo recurso com efeito suspensivo pendente (art. 39, II e IV, "c") ou que tenha como dirigente **membro de Poder ou do MP** (art. 39, III) (p. 71 e 78–79). Omissão, descumprimento injustificado de metas e dano ao erário por ato ilegítimo ou antieconômico tornam as contas **irregulares**; regulares com ressalva é só a falta formal sem dano (art. 72) (p. 75).
+
+> [!quote]- Texto literal: Lei 13.019/2014, arts. 39 e 72, II (como transcritos no PDF Terceiro Setor, p. 79 e 75)
+> **Art. 39.** Ficará impedida de celebrar qualquer modalidade de parceria prevista nesta Lei a organização da sociedade civil que: [...] II - esteja omissa no dever de prestar contas de parceria anteriormente celebrada; [...] IV - tenha tido as contas rejeitadas pela administração pública nos últimos cinco anos, exceto se: [...] c) a apreciação das contas estiver pendente de decisão sobre recurso com efeito suspensivo.
+> **Art. 72, II** (regulares com ressalva): "impropriedade ou qualquer outra falta de natureza formal que não resulte em dano ao erário".
+
+> [!warning]- Pendência de fonte
+> O PDF não transcreve o inciso III do art. 39 (dirigente membro de Poder ou do MP) nem o art. 72, III. Os dois aparecem só nos comentários das questões (p. 71 e 75). A teoria do PDF termina no art. 35: execução, monitoramento, prestação de contas e sanções (arts. 36 a 78) ficam para conferir na lei.
+
+> [!tip]- Lupa: chamamento público × licitação
+> - **A ideia em uma frase:** o chamamento escolhe um **parceiro** (que, com a Administração, persegue um interesse comum), enquanto a licitação escolhe um **contratado** (que tem interesse oposto ao dela); por isso a lei imita a licitação, mas muda as peças.
+> - **Passo a passo:** (1) há transferência de recursos? Sem recursos = acordo de cooperação, sem chamamento, salvo comodato ou doação. (2) recurso de emenda parlamentar? Não se faz chamamento. (3) se for o caso, é dispensável (escolha do gestor) ou inexigível (não há competição)? (4) se houver chamamento: edital com 30 dias, julgamento pela comissão, **habilitação depois**, homologação sem direito à assinatura. Exemplo do PDF: "X" pediu R$ 100 mil e foi inabilitada; "Y", segunda colocada, assina por **R$ 110 mil**, que é a proposta dela, e não a de "X" (p. 53).
+> - **O erro clássico:** dizer que a cláusula territorial é vedada (é admitida), que o acordo de cooperação exige chamamento, que a homologação obriga a celebração ou que a segunda colocada assume a proposta da primeira. Também confundir os anos de existência: 1 ano para **município**, 3 anos para a **União** (a OSCIP federal também pede 3).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: as mesmas categorias de dispensa e inexigibilidade, mas o chamamento não é modalidade licitatória.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Terceiro Setor)
+> - FGV, MPU 2025 (Analista, Direito) → erradas: cláusula territorial "vedada" no edital (é admitida, art. 24, § 2º) e emenda parlamentar e acordo de cooperação "mediante chamamento" (gab. B) (p. 61).
+> - FGV, TCE-GO 2024 (Analista de Controle Externo) → omissão nas contas, metas descumpridas sem justificativa e dano ao erário: **nenhum** é "regular com ressalvas"; são contas irregulares (art. 72) (gab. E) (p. 74).
+> - FGV, CGE-PB 2024 (Auditor de Contas Públicas) → só a associação **omissa** na prestação de contas está impedida; a que teve contas rejeitadas com recurso de efeito suspensivo pendente, não (art. 39, II e IV, "c") (gab. C) (p. 78).
+> - FGV, TCE-PA 2024 (Auditor de Controle Externo) → é **vedada** a parceria com OSC que tenha membro do MP como dirigente (art. 39, III) (gab. C) (p. 71).
 
 
 ## - Processo Administrativo Federal (Lei nº 9.784/1999).
@@ -1484,6 +2030,9 @@ Esquema do PDF (p. 9): como o cursinho separa os princípios do processo. É a c
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#- Princípios Fundamentais (art. 1º a 4º);]]: os princípios da CF; a lei federal repete e detalha os do processo.
 > - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: o erro #4099196 (IBAM) foi nos arts. 2º e 3º desta lei.
+> [!example]- Cobrado em prova (FGV, questão do PDF Estratégia, Lei 8.112 Parte 3)
+> - FGV, TRF3 2025 Juiz Federal → certa: interpretar a norma da forma que melhor garanta o fim público, **vedada a aplicação retroativa de nova interpretação**; erradas: a Lei 9.784 como norma geral pelo art. 22, I, da CF; competência indelegável em qualquer caso; consulta pública que dá, por si, a condição de interessado (gab. B, p. 73–74).
+
 
 ### Direitos, deveres, início e interessados (arts. 3º a 10)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2652,7 +3201,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - **Passo a passo / exemplo concreto**: O particular que invade terreno público dominical e constrói casa de alvenaria não adquire posse nem direito a usucapião; quando a Administração ordenar a demolição e desocupação, o invasor não pode reter o imóvel nem pleitear indenização pelo valor construído (Súmula 619 do STJ).
 > - **O erro clássico**: Achar que bem público dominical admite usucapião por não estar afetado a serviço público. A imprescritibilidade atinge **todos** os bens públicos (CF art. 183, § 3º e Súmula 340/STF).
 
-> [!quote]- Texto literal: CC, arts. 99 e 100; STF Súmula 340; STJ Súmula 619 (PDF 13 pp. 5–15)
+> [!quote]- Texto literal: CC, arts. 99 e 100; STF Súmula 340; STJ Súmula 619 (PDF Estratégia RFB, Bens Públicos, p. 5 e 7–9; o PDF não traz a Súmula 619, mas o mesmo entendimento pelo REsp 1.310.458, p. 9)
 > Art. 99 (CC). São bens públicos: I - os de uso comum do povo, tais como os rios, mares, estradas, ruas e praças; II - os de uso especial, tais como edifícios ou terrenos destinados a serviço ou estabelecimento da administração federal, estadual, territorial ou municipal, inclusive os de suas autarquias; III - os dominicais, que constituem o patrimônio das pessoas jurídicas de direito público, como objeto de direito pessoal, ou real, de cada uma dessas entidades.
 > Art. 100 (CC). Os bens públicos de uso comum do povo e os de uso especial são inalienáveis, enquanto conservarem a sua qualificação, na forma que a lei dispuser.
 > Súmula 340/STF: Desde a vigência do Código Civil, os bens dominicais, como os demais bens públicos, não podem ser adquiridos por usucapião.
@@ -2703,6 +3252,71 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: os requisitos de alienação de bens públicos (art. 76 da Lei 14.133/2021) estão detalhados nessa nota.
 
+### Conceito, titularidade e bens das estatais
+- [ ] status [dom:: 0] [peso:: 2]
+- **Quem tem bem público:** pelo CC, art. 98, são públicos só os bens das <mark>pessoas jurídicas de direito público interno</mark> (entes políticos, autarquias e fundações autárquicas), seja qual for a atividade ou a destinação; os das estatais de direito privado (empresas públicas, sociedades de economia mista, fundações de direito privado) são **particulares** (Estratégia, Bens Públicos, p. 3).
+  - ⚠️ **Exceção do serviço público:** bem de pessoa de direito privado, estatal ou mesmo empresa privada (concessionária), que esteja <mark>diretamente ligado à prestação de serviço público</mark> não vira bem público, mas ganha traços do regime, como a **impenhorabilidade**, pela continuidade do serviço (p. 3–4).
+  - Fora disso, bem de estatal que explora atividade econômica é **penhorável, alienável e sujeito a usucapião**, observadas as exigências legais (questões p. 25 e 30).
+- **Uso especial direto e indireto:** direto é o que compõe o aparato estatal (escola pública, viatura oficial); indireto é o que o poder público não usa, mas conserva para proteger um bem jurídico da coletividade, como as **terras indígenas** e as terras de proteção ambiental (p. 4–5).
+- **Quanto à disponibilidade (p. 6):** indisponíveis por natureza (uso comum sem valor patrimonial: mares, rios, estradas); patrimoniais indisponíveis (uso especial e uso comum avaliáveis: escolas, hospitais, sedes); patrimoniais disponíveis (os **dominicais**).
+- **Dominical por exclusão:** tudo o que não é de uso comum nem de uso especial é dominical (p. 5). Salvo lei em contrário, são dominicais os bens de pessoa de direito público a que se deu estrutura de direito privado (CC, art. 99, parágrafo único). O uso comum pode ser **gratuito ou retribuído**, conforme a lei da entidade (CC, art. 103), como o estacionamento rotativo (p. 4–5).
+- **A classe muda com a destinação:** o terreno baldio cercado do Estado é **dominical**; feita a praça, passa a **uso comum** (afetação) (questão p. 25).
+
+> [!tip]- Lupa: de quem é o bem e o que ele pode sofrer
+> - **A ideia em uma frase:** primeiro pergunte quem é o dono (direito público ou privado); depois, se o bem serve a serviço público.
+> - **Passo a passo:** (1) dono é ente, autarquia ou fundação autárquica → **bem público**, impenhorável e imprescritível em qualquer classe; (2) dono é estatal ou particular e o bem está **afetado a serviço público** → bem privado, mas **impenhorável**; (3) dono é estatal ou particular e o bem não serve a serviço público → bem privado comum: **penhorável, alienável, usucapível**.
+> - **O erro clássico:** dizer que todo bem da Administração indireta é público (empresa pública não tem bem público); ou que bem dominical, por estar desafetado, admite usucapião (nenhum bem público admite).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Bens Públicos)
+> - FGV, TJ-AM 2013 Juiz → certa: o uso comum pode ser **gratuito ou retribuído**, conforme a lei da entidade (CC, art. 103); erradas: dominical usucapível, bens da indireta inteira serem públicos (gab. C, p. 16; a mesma questão se repete na p. 21).
+> - FGV, DP-DF 2014 → certas só II e III: bem com destinação pública é **afetado**; bens públicos são **impenhoráveis**; errada: bem de empresa pública ser público (gab. C, p. 22).
+> - FGV, TJ-AM 2013 Analista → bem de **empresa privada** afetado a serviço público **não pode ser penhorado**; erradas: bem de empresa pública sempre público, agência reguladora sem as garantias, penhora de bem do Estado por dívida alimentar (gab. B, p. 23–24).
+> - FGV, OAB 2012 (Exame VII) → bens de empresa pública que explora atividade econômica, não afetados a serviço público, **são usucapíveis** (gab. C, p. 25).
+> - FGV, SSP-AM 2022 → o prédio da Secretaria de Segurança Pública é bem de **uso especial** (gab. B, p. 20).
+> - FGV, TJ-AM 2013 Analista → terreno do Estado sem destinação que vira praça: **dominical / de uso comum** (gab. A, p. 25).
+
+### Bens da União e dos Estados (CF, arts. 20 e 26) e enfiteuse
+- [ ] status [dom:: 0] [peso:: 2]
+- **Terras devolutas:** terras públicas sem uso nem destinação administrativa; são **dominicais**. As indispensáveis à defesa das fronteiras, às fortificações e construções militares, às vias federais de comunicação e à preservação ambiental são da **União** (CF, art. 20, II); <mark>as demais são dos Estados</mark> (art. 26, IV) (Estratégia, Bens Públicos, p. 11).
+- **Terrenos de marinha:** faixa de <mark>33 metros</mark>, medidos horizontalmente para a terra, da linha da preamar média de 1831 (DL 9.760/1946); são da União (CF, art. 20, VII). Os **terrenos acrescidos**, formados em seguimento a eles, também (p. 11).
+- **Terras indígenas:** as habitadas em caráter permanente, usadas nas atividades produtivas, imprescindíveis aos recursos ambientais e necessárias à reprodução física e cultural (CF, art. 231, § 1º); são da União (art. 20, XI) e bens de **uso especial indireto** (p. 12).
+- **Outros:** plataforma continental (União); **faixa de fronteira** de até 150 km, fundamental para a defesa (art. 20, § 2º); ilhas e águas, no quadro abaixo (p. 12–13).
+- **Enfiteuse (aforamento):** o Estado fica com o domínio direto (senhorio) e o particular, com o **domínio útil**, pagando o **foro** anual; para transferir o domínio útil, se o senhorio renunciar à preferência, o enfiteuta paga o **laudêmio**. Caso típico: terrenos de marinha. O CC/2002 **proibiu novas enfiteuses**, mantidas as já constituídas; as Leis 13.240/2015 e 13.465/2017 permitem a **remição do foro**, consolidando o domínio pleno com o foreiro (p. 9–10).
+
+**De quem é cada bem** (síntese do PDF, p. 11–13)
+
+| Bem | União | Estados |
+| --- | --- | --- |
+| Terras devolutas | Fronteiras, fortificações, vias federais, preservação ambiental | As demais |
+| Terrenos de marinha e acrescidos | Sim | — |
+| Ilhas marítimas | Em regra | As áreas sob seu domínio (as que contêm sede de Município saem da União) |
+| Ilhas fluviais e lacustres | Nas zonas de fronteira e nos rios que banham mais de um Estado | Em regra |
+| Águas | Em terreno da União, que banhem mais de um Estado, façam fronteira ou venham do exterior | As demais |
+| Terras indígenas, plataforma continental | Sim | — |
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Bens Públicos)
+> - FGV, AL-MT 2013 Procurador → terras devolutas que não são da União **pertencem aos Estados**; erradas: incluir os Municípios, excluir as devolutas dos bens públicos (gab. D, p. 23).
+
+### Uso de bem público: faixa de domínio e direito real de uso
+- [ ] status [dom:: 0] [peso:: 2]
+- **Regra geral:** qualquer classe de bem (uso comum, especial ou dominical) pode ter o uso privativo outorgado a particular, por instrumento formal e por juízo de conveniência e oportunidade. Autorização, permissão e concessão de uso dão **direito pessoal**; só a concessão de direito real de uso dá **direito real**, transferível *inter vivos* e por sucessão (Estratégia, Bens Públicos, p. 13 e 15).
+- **Autorização × permissão (Alexandrino e Paulo, p. 13–14):** ambas são atos precários, discricionários e, em regra, sem prazo, revogáveis sem indenização (se a autorização tiver prazo, pode caber indenização, excepcionalmente). Na permissão, pesa mais o **interesse público** e o particular é **obrigado** a dar ao bem a destinação; na autorização, o interesse é do particular e o uso é **facultativo**. A permissão exige, em regra, **licitação** (Lei 9.074/1995, art. 31); a autorização, **nunca**. Exemplos: rua fechada para festa (autorização); banca de jornal na praça (permissão).
+- **Concessão de uso:** **contrato** administrativo, com licitação (salvo dispensa ou inexigibilidade), prazo determinado e sem precariedade; só se rescinde nas hipóteses legais (p. 14).
+- **Concessão de direito real de uso (DL 271/1967, art. 7º):** sobre terreno público ou particular, remunerada ou gratuita, por prazo certo ou indeterminado, como **direito real resolúvel**, para fins específicos (regularização fundiária, urbanização, industrialização, edificação, cultivo, várzeas, comunidades tradicionais e outros de interesse social). <mark>Resolve-se se o concessionário der ao imóvel destinação diversa</mark> da do contrato (p. 15).
+- ⚠️ **Faixa de domínio da rodovia concedida (STJ, REsp 1.817.302):** a rodovia é bem de **uso comum do povo** e, mesmo cedida à concessionária, <mark>não se desnatura e continua afetada</mark> à destinação pública; por isso a concessionária **não pode cobrar** da autarquia de saneamento pelo uso da faixa para passar a rede de esgoto (questão da RFB, p. 17–18).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q6 (gab. E · oficial)
+> **Como cobrou:** a concessionária Gama, que mantém a rodovia do ente Delta, exige preço público da autarquia municipal Ômega para a rede coletora de esgoto passar pela faixa de domínio. Gabarito: **cobrança indevida**, porque o bem de uso comum cedido continua afetado à destinação pública. A alternativa D também dizia "indevida", mas chamava a rodovia de bem de uso **especial**.
+> **Lastro:** PDF p. 17–18 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q6]]
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Bens Públicos.]]: a lupa "qual instrumento de uso cabe" e a concessão de uso especial para fins de moradia.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Bens Públicos)
+> - FGV, TJ-AM 2013 Analista → dos títulos de uso privativo, a **concessão de uso** tem natureza de **contrato**; autorização e permissão são atos (gab. A, p. 24).
+> - FGV, TJ-MT 2024 Juiz → a concessionária da rodovia **não pode cobrar** da autarquia de saneamento pelo uso da faixa de domínio (gab. B; PDF Estratégia, Serviços Públicos, p. 72–73).
+
+
 ## - Intervenção do Estado na propriedade. 
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -2733,7 +3347,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - **Passo a passo / exemplo concreto**: O Estado que precisa abrir uma avenida desapropria os imóveis do trajeto (transfere o domínio). Para passar fios de luz sobre uma fazenda, institui servidão administrativa (o fazendeiro continua dono do terreno). Na enchente que ameaça a cidade, o prefeito requisita barcos particulares para resgate (devolve após a crise; só indeniza se o barco avariar).
 > - **O erro clássico**: Confundir Tredestinação Lícita com Ilícita. Se o imóvel desapropriado para construir escola municipal for utilizado para construir hospital público regional, houve tredestinação **lícita** (o interesse público foi plenamente preservado; não cabe retrocessão).
 
-> [!quote]- Texto literal: CF, art. 5º, XXIV e XXV; DL 3.365/41, arts. 2º, 3º e 5º (PDF 14 pp. 4–40)
+> [!quote]- Texto literal: CF, art. 5º, XXIV e XXV; DL 3.365/41, arts. 2º, 3º e 5º (PDF Estratégia RFB, Intervenção na Propriedade, p. 4–7)
 > Art. 5º (CF). XXIV - a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos nesta Constituição;
 > XXV - no caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano;
 > Art. 5º (DL 3.365/41). Consideram-se casos de utilidade pública: a) a segurança nacional e a defesa do Estado; b) a salubridade pública; i) a abertura, conservação e melhoramento de vias ou logradouros públicos; a execução de planos de urbanização; o parcelamento do solo, com ou sem edificação, para sua melhor utilização econômica, higiênica ou estética.
@@ -2742,11 +3356,154 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#- Bens Públicos.]]: a desapropriação converte bem particular em bem público dominical ou de uso especial.
 > - [[P1 - Direito Constitucional#Direitos e Deveres Individuais e Coletivos]]: o regime constitucional da função social da propriedade e garantias fundamentais.
 
+### Requisição administrativa (CF, art. 5º, XXV)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceito:** o Estado usa bens móveis, imóveis ou **serviços** particulares em situação de <mark>perigo público iminente</mark>, para necessidades coletivas urgentes e transitórias; pode ser civil ou militar (Estratégia, Intervenção na Propriedade, p. 40).
+- **Características (Carvalho Filho, p. 41–42):** direito **pessoal** da Administração (a servidão é real); pressuposto é o perigo público iminente; incide sobre móveis, imóveis e serviços; é **transitória**; a indenização é <mark>ulterior e só se houver dano</mark>. É intervenção restritiva (branda), não supressiva, e **autoexecutória**: não depende de autorização nem de comunicação prévia ao Judiciário (p. 43).
+- ⚠️ **Bem de outro ente:** a requisição da Lei do SUS (Lei 8.080/1990) <mark>não recai sobre bens ou serviços públicos de outro ente federativo</mark> (STF, ADI 3.454, 2022). A única exceção é a da **União**, no **estado de defesa** (CF, art. 136, § 1º, II) e no **estado de sítio** (art. 139, VII) (questão da RFB, p. 57–58).
+
+> [!tip]- Lupa: qual intervenção é esta?
+> - **A ideia em uma frase:** seis perguntas resolvem quase toda questão de "qual modalidade" da FGV.
+> - **Passo a passo:** (1) o Estado fica com a propriedade? → **desapropriação**; (2) perigo público iminente, uso transitório, indenização depois e só com dano? → **requisição**; (3) terreno vizinho usado como apoio a obra, devolvido no fim? → **ocupação temporária**; (4) imóvel determinado suportando uso permanente (rede, placa, cabo)? → **servidão**; (5) regra geral para proprietários indeterminados (recuo, gabarito, zona ambiental)? → **limitação**; (6) proteção de valor histórico, artístico ou cultural? → **tombamento**.
+> - **O erro clássico:** pôr indenização **prévia** na requisição; exigir autorização judicial para requisitar; chamar de limitação uma obrigação que recai sobre imóvel determinado (isso é servidão).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q4 (gab. C · oficial)
+> **Como cobrou:** o Estado Beta quer requisitar imóvel da **União** num alagamento, com indenização ulterior se houver dano. Gabarito: **inviável**, porque ofende o princípio federativo; só a União, no estado de defesa e no de sítio, requisita bens de outro ente. A alternativa E também dizia "inviável", mas abria exceção para a requisição de serviço público.
+> **Lastro:** PDF p. 57–58 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q4]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Intervenção na Propriedade)
+> - FGV, PC-PI 2026 Delegado → delegado que se apossa de carro particular para perseguir suspeito armado: **adequado**, requisição sem comunicação prévia ao juízo, com indenização ulterior se houver dano (gab. C, p. 42–43).
+> - FGV, TJ-MG 2021 Juiz → requisição de leitos e insumos na pandemia: ato de império, bastando a necessidade e o perigo público iminente; erradas: indenização prévia, o Judiciário acrescentar medidas, o Judiciário não fixar a indenização (gab. A, p. 58).
+> - FGV, MP-RJ 2019 → Prefeito usa por seis meses o único hospital privado, que ia parar de atender o SUS: **requisição**, sem autorização judicial e com indenização posterior (gab. A, p. 61).
+> - FGV, DPE-RJ 2018 → imóvel usado temporariamente por perigo público iminente, indenizado depois: **requisição** (o outro imóvel, com restrição para proteger o patrimônio histórico, sofreu **tombamento**) (gab. E, p. 63).
+
+### Ocupação temporária e limitação administrativa
+- [ ] status [dom:: 0] [peso:: 2]
+- **Ocupação temporária:** o Poder Público usa transitoriamente **imóvel** privado como apoio à execução de obras e serviços públicos (canteiro, máquinas, alojamento de operários), devolvendo-o no fim (Estratégia, Intervenção na Propriedade, p. 43). Pelas características de Carvalho Filho: direito **não real**; só sobre **imóvel**; **transitória**; pressuposto é a obra ou serviço público normal, não o perigo; indenização conforme o caso (p. 44–45).
+- **Limitação administrativa:** determinação de **caráter geral**, dirigida a proprietários **indeterminados**, que impõe obrigação positiva (fazer), negativa (não fazer) ou permissiva (deixar fazer); deriva do poder de polícia (p. 46). Para situação particular que conflite com o interesse público, o instrumento é a servidão (p. 46). Em regra, <mark>não gera indenização</mark>.
+  - ⚠️ **Exceção (STJ):** cabe indenização quando a limitação reduz o valor econômico do bem e o prejuízo é comprovado. Restrição ambiental, mesmo que esvazie o valor do imóvel, **não é desapropriação indireta** (não há apossamento); o prejuízo se cobra em **ação de direito pessoal**, com prescrição de 5 anos (p. 31 e 47–48).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Intervenção na Propriedade)
+> - FGV, MPU 2025 → terreno não edificado usado pela União para alojar operários e máquinas na pavimentação de estrada, devolvido no fim: **ocupação temporária** (gab. E, p. 44); DP-DF 2014 → imóveis vizinhos à rodovia usados transitoriamente para máquinas e barracões: **ocupação temporária** (gab. D, p. 73).
+> - FGV, TRF2 2026 Juiz Federal → plano diretor cria zona de proteção ambiental sobre lotes herdados: **excepcionalmente** há indenização, se a limitação reduzir o valor econômico e o prejuízo for comprovado; erradas: indenização indevida mesmo com prejuízo, limitação "provisória", indenização só em imóvel rural (gab. E, p. 47–48).
+> - FGV, SEFAZ-RJ 2011 → errada: "a ocupação temporária de terrenos vizinhos às obras depende de decreto e de **prévia indenização**" (gab. A, p. 72).
+
+### Servidão administrativa
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceito:** direito **real** público que autoriza o Poder Público a usar imóvel alheio para permitir a execução de obras e serviços de interesse coletivo (Carvalho Filho) (Estratégia, Intervenção na Propriedade, p. 36). Difere da servidão civil por atender a interesse público e seguir regras de direito público (p. 37).
+- **Princípios (Di Pietro):** **perpetuidade**; a servidão **não se presume**; indivisibilidade; uso moderado. Incide sobre imóvel; pode recair sobre bem público, respeitada a "hierarquia" entre os entes (p. 37).
+- **Instituição:** por **acordo**, em escritura pública, depois da declaração de necessidade, ou por **sentença judicial** quando não há acordo (p. 37–38). Imperativa: o particular a suporta mesmo sem concordar.
+- **Indenização:** não pela perda do imóvel, que continua do dono, mas <mark>pelo prejuízo efetivamente causado</mark> pelo uso; sem dano, não há o que indenizar (p. 40).
+
+**Quatro intervenções restritivas** (síntese do PDF, p. 36–48)
+
+| | Servidão | Requisição | Ocupação temporária | Limitação |
+| --- | --- | --- | --- | --- |
+| Natureza | Direito real | Direito pessoal | Direito pessoal | Poder de polícia, geral |
+| Objeto | Imóvel determinado | Móveis, imóveis e serviços | Imóvel | Proprietários indeterminados |
+| Duração | Perpétua | Transitória | Transitória | Permanente |
+| Pressuposto | Obra ou serviço público | Perigo público iminente | Apoio a obra ou serviço público | Função social, interesse geral |
+| Indenização | Se houver dano | Ulterior, se houver dano | Conforme o caso | Em regra, não |
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Requisição administrativa (CF, art. 5º, XXV)]]: a lupa "qual intervenção é esta?".
+> - [[P1 - Direito Administrativo#Ocupação temporária e limitação administrativa]]: a diferença entre servidão (imóvel determinado) e limitação (geral).
+
+> [!example]- Cobrado em prova (questões de outras bancas no PDF, só como conteúdo)
+> - FCC, DPE-MT 2026 → lei municipal obriga imóveis de certas vias a suportar, de modo permanente, equipamentos de telecomunicações, e o imóvel de José perdeu valor: **servidão**, indenizável pelo dano específico; não é desapropriação indireta, porque não houve apossamento (gab. B, p. 39–40).
+> - FCC, MP-AP 2026 → lei federal manda instalar permanentemente painéis da campanha contra a dengue em terrenos e fachadas privados: **servidão** (gab. E, p. 38).
+> - FCC, DPE-AM 2012 → características da servidão: **imperatividade, perpetuidade e natureza real** (gab. A, p. 79).
+
+### Tombamento (DL 25/1937)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceito:** intervenção **parcial**, que protege o patrimônio cultural (CF, art. 216, § 1º): o dono conserva o bem, mas fica obrigado a manter as suas características (Estratégia, Intervenção na Propriedade, p. 49). Constituem patrimônio histórico e artístico nacional os bens móveis e imóveis cuja conservação seja de interesse público, por vinculação a fatos memoráveis da História ou por excepcional valor arqueológico, etnográfico, bibliográfico ou artístico (DL 25/1937, art. 1º) (questão p. 59).
+- **Instituição e competência:** ato do Poder Executivo, depois de processo administrativo que garanta defesa ao proprietário; competência de **todos os entes**, conforme o interesse nacional, regional ou local; o mesmo bem pode ser tombado por mais de um ente (p. 50–51).
+- **Modalidades (p. 51):** quanto à constituição, **de ofício** (bens públicos, com notificação ao ente dono), **voluntário** ou **compulsório**; quanto à eficácia, **provisório** (processo em andamento) ou **definitivo** (inscrição no Livro do Tombo); quanto aos destinatários, **geral** (todos os bens de uma área, como Ouro Preto) ou **individual**.
+  - ⚠️ Desde a **notificação**, o bem já fica sujeito, provisoriamente, às restrições do tombamento (questão p. 53–54).
+- **Efeitos (DL 25/1937, p. 52):** o bem não pode ser destruído, demolido ou mutilado, nem reparado, pintado ou restaurado sem autorização do Iphan; na **vizinhança**, nenhuma construção que impeça ou reduza a visibilidade, nem anúncio ou cartaz, sem autorização; o proprietário sem recursos para conservar comunica ao Iphan; vigilância permanente. As coisas tombadas não saem do país, salvo intercâmbio cultural (questão p. 59).
+- **Extinção:** de ofício ou a pedido do proprietário, inclusive quando o poder público não faz as obras de conservação que ele não pode custear (art. 19, § 2º), ou pelo desaparecimento do bem (p. 51–52). Em regra, **não há indenização**: só se houver esvaziamento econômico.
+
+> [!quote]- Texto literal: efeitos do tombamento (como transcrito no PDF Intervenção na Propriedade, p. 52)
+> a. as coisas tombadas não poderão, em caso nenhum ser destruídas, demolidas ou mutiladas, nem, sem prévia autorização especial do Serviço do Patrimônio Histórico e Artístico Nacional, ser reparadas, pintadas ou restauradas, sob pena de multa de cinquenta por cento do dano causado. [...]
+> b. não se poderá, na vizinhança da coisa tombada, fazer construção que lhe impeça ou reduza a visibilidade, nem nela colocar anúncios ou cartazes sem prévia autorização do Serviço do Patrimônio Histórico e Artístico Nacional, sob pena de ser mandada destruir a obra ou retirar o objeto, impondo-se neste caso a multa de cinquenta por cento do valor do mesmo objeto;
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Intervenção na Propriedade)
+> - FGV, TJ-BA 2026 Juiz → proprietário notificado começa a demolir antes da inscrição no Livro do Tombo: o bem, **desde a notificação**, já está sujeito provisoriamente às restrições (gab. D, p. 53–54).
+> - FGV, MP-RJ 2026 Promotor → cartazes no imóvel tombado e obra do vizinho que reduz a visibilidade: **nenhum dos dois** sem prévia autorização do Iphan (gab. D, p. 55).
+> - FGV, TJ-MG 2021 Juiz → todas certas: conceito de patrimônio histórico; coisa tombada só sai do país em intercâmbio cultural; tombamento de bem municipal **de ofício**, com notificação do ente (gab. C, p. 59–60).
+> - FGV, MP-RJ 2019 → das objeções do assessor (vigência temporária, renovar a cada venda, sempre indenização prévia, pode ser cancelado), só é verdade que o tombamento **pode ser cancelado** (gab. B, p. 62).
+> - FGV, TCM-RJ 2008 Procurador → errada: dispensar a notificação do proprietário no tombamento (gab. E, p. 78).
+
+### Desapropriação: espécies, bens e competência
+- [ ] status [dom:: 0] [peso:: 2]
+- **Espécies:** por **necessidade ou utilidade pública** e por **interesse social**, com indenização prévia, justa e em dinheiro (CF, art. 5º, XXIV); o DL 3.365/1941 trata tudo como "utilidade pública" (necessidade = emergência; utilidade = conveniência) e lista os casos no art. 5º; o interesse social está na Lei 4.132/1962 (Estratégia, Intervenção na Propriedade, p. 6–8).
+- **Espécies com viés sancionatório:** a **urbanística** (CF, art. 182, § 4º), do Município, depois do parcelamento ou edificação compulsórios e do IPTU progressivo, com pagamento em <mark>títulos da dívida pública aprovados pelo Senado, resgatáveis em até 10 anos</mark>; a **rural para reforma agrária** (art. 184), só da União, em títulos da dívida agrária; e o **confisco** (art. 243): propriedades rurais e urbanas com culturas ilegais de plantas psicotrópicas ou trabalho escravo são expropriadas e destinadas à reforma agrária e à habitação popular, <mark>sem qualquer indenização</mark> (p. 6 e 8–9).
+  - Na urbanística, o Município tem até **5 anos** para dar ao imóvel o aproveitamento adequado (questão p. 76).
+  - No confisco, o STF exige culpa do proprietário, ainda que *in vigilando* ou *in eligendo*, com inversão do ônus da prova; o Município não tem legitimidade para propor a ação (questão p. 60).
+- **Bens desapropriáveis:** em regra, qualquer bem com valor econômico, móvel ou imóvel, corpóreo ou incorpóreo, público ou privado (p. 13). Bens públicos só "de cima para baixo": a União desapropria bens de Estados e Municípios, e o Estado, os dos seus Municípios; nunca o inverso, nem entre entes do mesmo nível. Exige-se **autorização legislativa**, dispensada se houver **acordo** entre os entes (DL 3.365/1941, art. 2º, §§ 2º e 2º-A) (p. 14–17).
+- **Competência (p. 17–19):** **legislar** é da União (CF, art. 22, II); **declarar** é, em regra, de todos os entes (exceções: DNIT e Aneel declaram; urbanística só do Município; rural só da União); **executar** alcança direta, indireta e delegatários: <mark>concessionários (inclusive de PPP), permissionários, autorizatários e arrendatários</mark>, com autorização expressa em lei ou contrato.
+
+**Espécie × competência × pagamento** (síntese do PDF, p. 8–9 e 28)
+
+| Espécie | Quem desapropria | Indenização |
+| --- | --- | --- |
+| Necessidade/utilidade pública e interesse social | Todos os entes | Prévia, justa e em dinheiro |
+| Urbanística (art. 182, § 4º) | Município | Títulos da dívida pública, até 10 anos |
+| Rural para reforma agrária (art. 184) | União | Títulos da dívida agrária (benfeitorias úteis e necessárias em dinheiro) |
+| Confisco (art. 243) | União | Nenhuma |
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Desapropriação: procedimento, imissão e indenização (DL 3.365/1941)]]: o rito depois da declaração.
+> - [[P1 - Direito Administrativo#- Bens Públicos.]]: o bem desapropriado entra no patrimônio público.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Intervenção na Propriedade)
+> - FGV, Abreu e Lima 2025 Procurador → desapropriações com viés **sancionatório**: a de interesse social para **reforma agrária** e a **urbanística** (gab. E, p. 10–11).
+> - FGV, TRF6 2025 Juiz Federal → propriedades com cultura ilegal de psicotrópicos: expropriadas e destinadas à **reforma agrária e habitação popular, sem indenização** (gab. E, p. 12–13).
+> - FGV, TJ-AP 2021 Juiz → confisco do art. 243 pedido pelo **Município**: o dono pode afastá-lo provando ausência de culpa, ainda que *in vigilando* ou *in eligendo* (ônus invertido), mas o processo se extingue por **ilegitimidade** do Município (gab. D, p. 60).
+> - FGV, MP-ES 2025 Promotor → Estado quer desapropriar terreno do Município de Vitória: **pode**, com **autorização legislativa** (gab. C, p. 16–17); SEFAZ-RJ 2011 → Município **não** desapropria imóvel do Estado (gab. E, p. 75).
+> - FGV, ALE-RJ 2026 → podem promover desapropriação, com autorização em lei ou contrato, **concessionários (inclusive de PPP), permissionários, autorizatários e arrendatários** (gab. C, p. 19–20); DPE-RJ 2014 → concessionários podem promover desapropriações com autorização expressa em lei ou contrato (gab. A, p. 67).
+> - FGV, TJ-AM 2013 → indenização prévia em dinheiro: **necessidade pública e utilidade pública** (gab. A, p. 64; a mesma questão se repete na p. 74); TCM-RJ 2008 → a lei fixa o procedimento das desapropriações por necessidade, utilidade e interesse social, com indenização justa, prévia e em dinheiro; errada: Município desapropriar para reforma agrária (gab. E, p. 78).
+> - FGV, DPE-RJ 2014 → terreno urbano não edificado: depois do parcelamento compulsório e do IPTU progressivo, desapropriação paga em **títulos da dívida pública** aprovados pelo Senado, **até 10 anos** (gab. D, p. 68–69); TCM-RJ 2008 → na urbanística, o Município aproveita o imóvel em até **5 anos** (gab. E, p. 76).
+> - FGV, OAB 2014 → o **Município** pode desapropriar por **interesse social**, com indenização prévia, justa e em dinheiro; errada: caducidade de 5 anos no interesse social (são 2) (gab. C, p. 70).
+
+### Desapropriação: procedimento, imissão e indenização (DL 3.365/1941)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Fase declaratória:** por **decreto** do Executivo (art. 6º, a regra) ou por **lei de efeitos concretos** (art. 8º), cabendo ao Executivo executá-la. A declaração descreve o bem, a finalidade e o dispositivo legal que autoriza a desapropriação (Estratégia, Intervenção na Propriedade, p. 22–23).
+- **Caducidade:** o decreto caduca se a desapropriação não se efetivar em <mark>5 anos</mark> da sua expedição (utilidade ou necessidade pública, art. 10); no interesse social, são **2 anos** para efetivar e começar o aproveitamento (Lei 4.132/1962, art. 3º). Depois de 1 ano, o mesmo bem pode ser declarado de novo (p. 36).
+- **Fase executória:** **administrativa**, por acordo sobre o preço, sem homologação judicial; ou **judicial**, pela ação de desapropriação, no foro da situação do bem, com oferta do preço e perícia (p. 23–24). <mark>O Judiciário não decide, no processo, se há utilidade pública</mark> (art. 9º): a contestação só trata de vício do processo ou do preço; o resto vai a ação direta (art. 20) (p. 27).
+- **Imissão provisória na posse:** exige **declaração de urgência** e **depósito prévio**; cumpridos os requisitos, o juiz não pode negá-la; deve ser requerida em até <mark>120 dias</mark> da alegação de urgência, improrrogáveis (p. 27). Pode haver imissão em imóvel comercial (questão p. 66).
+- **Indenização:** justa e prévia; inclui as **benfeitorias necessárias** feitas depois da declaração e as **úteis só se autorizadas** pelo expropriante; as voluptuárias não (art. 26, § 1º) (p. 29). Os ônus reais (hipoteca, penhor) ficam **sub-rogados no preço** (art. 31) (p. 28).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Intervenção na Propriedade)
+> - FGV, MP-RJ 2025 → proprietário nega a utilidade pública: indenização prévia, justa e em dinheiro, e o **Judiciário não decide** se há utilidade pública no processo de desapropriação (gab. D, p. 25–27).
+> - FGV, OAB 2026 → benfeitorias feitas depois do decreto, sem concordância do expropriante: só as **necessárias** são indenizadas; as úteis e as voluptuárias, não (gab. C, p. 28–29).
+> - FGV, CGE-MA 2013 Auditor → desapropriação de restaurante endividado: **ficam sub-rogados no preço** os ônus que recaem sobre o bem; erradas: proibida a imissão em imóvel comercial, declaração só por lei, só a União desapropria (gab. D, p. 66).
+> - FGV, SEFAZ-RJ 2011 → certa só a I: **caducidade de 5 anos** do decreto de utilidade pública; erradas: ocupação temporária com prévia indenização, toda desapropriação da União paga em títulos (gab. A, p. 72).
+
+### Desapropriação indireta, direito de extensão, tredestinação e retrocessão
+- [ ] status [dom:: 0] [peso:: 2]
+- **Desapropriação indireta:** o Estado se apossa do bem sem o processo de desapropriação e o afeta a uso público, tornando a situação irreversível (fato consumado). Bens incorporados à Fazenda <mark>não podem ser reivindicados</mark>, ainda que com base em nulidade da desapropriação: tudo se resolve em **perdas e danos** (DL 3.365/1941, art. 35) (Estratégia, Intervenção na Propriedade, p. 29–30). O STJ exige, juntos, **apossamento**, **afetação** e **irreversibilidade**; restrição ambiental sem apossamento é limitação, não desapropriação indireta (p. 31–32).
+- **Direito de extensão:** na desapropriação parcial que deixa o restante sem valor econômico, o expropriado exige que a desapropriação e a indenização alcancem **o bem todo**; deve ser pedido durante a fase administrativa ou judicial, não depois (p. 33).
+- **Tredestinação:** destinação diversa da prevista no decreto. **Lícita**: outro fim público (escola vira hospital), sem retrocessão. **Ilícita**: transferência a terceiro ou desvio de finalidade, sem interesse público, que torna a desapropriação ilegítima (p. 33–34).
+- **Retrocessão:** se o bem não tiver o destino declarado nem for usado em obra ou serviço público, o expropriado tem **direito de preferência pelo preço atual** (CC, art. 519); também na tredestinação ilícita; se não der para devolver, perdas e danos (p. 34).
+
+> [!tip]- Lupa: o caso do TJ-PE 2026 (dois terrenos, duas saídas)
+> - **A ideia em uma frase:** terreno afetado a uso público não volta; terreno desviado para fim privado volta pela retrocessão.
+> - **Passo a passo:** (1) terreno desapropriado para escola técnica e cedido a estacionamento privado → **tredestinação ilícita** → cabe **retrocessão**; (2) terreno vizinho ocupado sem processo e já usado pela escola → **desapropriação indireta** → não há reintegração, só **indenização** (art. 35) (p. 34–36).
+> - **O erro clássico:** pedir reintegração de posse do bem já afetado; achar que toda destinação diversa gera retrocessão (a lícita não gera).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Intervenção na Propriedade)
+> - FGV, TJ-PE 2026 Juiz → terreno apossado e já afetado: **insuscetível de reintegração**, só indenização; área cedida a estacionamento privado: **tredestinação ilícita**, cabe retrocessão (gab. D, p. 34–36).
+> - FGV, DP-DF 2014 → o uso do bem desapropriado para fim diverso do previsto chama-se **tredestinação** (gab. E, p. 65).
+> - FGV, OAB 2013 (Exame XI) → imóvel desapropriado para escola e repassado ao diretório do partido do governador: ação para declarar a nulidade por **tredestinação ilícita** (gab. C, p. 71).
+> - FGV, OAB 2013 (Exame XII) → desapropriação parcial que deixou parcela inaproveitável: **direito de extensão** (gab. B, p. 70).
+
+
 ## - Serviço Público.
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q46 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** [[P1 - Direito Administrativo#Encargos, intervenção e extinção da concessão (arts. 29 a 39)]] (intervenção, desde 11/12/2026)
 > **Como cobrou:** literalidade — Intervenção na concessão; a certa é "(A) não há ilegalidade, pois, declarada a intervenção, o poder concedente deverá, no prazo de trinta dias, instaurar procedimento administrativo para comprovar as causas determinantes da medida e apurar responsabilidades, assegurado…"
 > **Lastro:** PDF p. 12 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q46]]
 
@@ -2778,7 +3535,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - **Passo a passo / exemplo concreto**: O Estado que resolve reestatizar uma rodovia por motivos de interesse público antes do prazo precisa de lei aprovada na Assembleia Legislativa e depositar previamente a indenização dos investimentos não amortizados (encampação). Já se a concessionária abandona a manutenção da pista e descumpre o contrato, o governador instaura processo administrativo e declara a caducidade do contrato.
 > - **O erro clássico**: Dizer que a concessionária pode rescindir unilateralmente o contrato administrativo e paralisar a rodovia quando o Poder Público atrasar os pagamentos. A rescisão pela concessionária exige **ação judicial** prévia e não autoriza paralisação imediata até decisão judicial transitada em julgado.
 
-> [!quote]- Texto literal: Lei 8.987/95, arts. 6º, 35 a 40; Lei 11.079/04, arts. 2º e 4º (PDF 11 pp. 12–50)
+> [!quote]- Texto literal: Lei 8.987/95, arts. 6º, 35 a 40; Lei 11.079/04, arts. 2º e 4º (PDF Estratégia RFB, Serviços Públicos, p. 15 e 34–49)
 > Art. 6º (Lei 8.987/95). Toda concessão ou permissão pressupõe a prestação de serviço adequado ao pleno atendimento dos usuários, conforme estabelecido nesta Lei, nas normas pertinentes e no respectivo contrato. § 3º Não se caracteriza como descontinuidade do serviço a sua interrupção em situação de emergência ou após prévio aviso, quando: I - motivada por razões de ordem técnica ou de segurança das instalações; e, II - por inadimplemento do usuário, considerado o interesse da coletividade.
 > Art. 36 (Lei 8.987/95). A encampação é a retomada do serviço pelo poder concedente durante o prazo da concessão, por motivo de interesse público, mediante lei autorizativa específica e após prévio pagamento da indenização, na forma do artigo anterior.
 > Art. 38 (Lei 8.987/95). A inexecução total ou parcial do contrato acarretará, a critério do poder concedente, a declaração de caducidade da concessão ou a aplicação das sanções contratuais (...).
@@ -2786,7 +3543,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]]: concessionárias respondem objetivamente inclusive por danos causados a terceiros não usuários (STF, Tema 130).
-> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] e [[P1 - Direito Administrativo#- Parcerias Público-Privadas (Lei nº 11.079/2004).]]: as normas gerais de licitações aplicam-se subsidiariamente às concessões e PPPs (art. 186 da NLLC).
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] e [[P1 - Direito Administrativo#Concessão, permissão e autorização: modalidades e licitação (arts. 2º e 14 a 22)]]: as normas gerais de licitações aplicam-se subsidiariamente às concessões e PPPs (art. 186 da NLLC).
 
 
 **Conceito**: atividade material que a lei atribui ao Estado para que a exerça diretamente ou por meio de seus delegatários, com o objetivo de satisfazer necessidades coletivas, sob regime predominantemente de **direito público**. Três elementos compõem o conceito clássico (Celso Antônio Bandeira de Mello): (i) elemento **material** (a própria atividade prestada); (ii) elemento **subjetivo** (o Estado, por si ou por delegação); (iii) elemento **formal** (regime jurídico de direito público, ainda que parcialmente derrogado por normas de direito privado).
@@ -2798,7 +3555,8 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Mutabilidade (adaptabilidade)**: o serviço deve se adaptar à evolução das necessidades e da técnica — daí a **cláusula exorbitante de alteração unilateral** nos contratos de concessão e o **direito ao reequilíbrio econômico-financeiro** do concessionário quando a alteração onera a prestação.
 - **Generalidade (universalidade)**: o serviço deve ser prestado ao maior número possível de usuários, sem discriminação, dentro das possibilidades técnicas.
 - **Modicidade das tarifas**: a tarifa deve ser acessível — tensiona com o equilíbrio econômico-financeiro do contrato, que assegura a remuneração adequada do concessionário.
-- **Cortesia (atualidade)**: atendimento educado; **atualidade** compreende modernidade das técnicas, instalações e equipamentos, e sua conservação.
+- **Cortesia**: atendimento urbano e respeitoso ao usuário.
+- **Atualidade**: modernidade das técnicas, do equipamento e das instalações e sua conservação, com melhoria e expansão do serviço (Lei 8.987/1995, art. 6º, § 2º). ⚠️ Corrigido em 11/12/2026: o tópico estava rotulado "Cortesia (atualidade)", mas são dois princípios distintos.
 
 **Classificação**
 - Quanto à **essencialidade**: **próprios** (essenciais, prestados diretamente pelo Estado ou por delegação sob intenso controle estatal — segurança, saúde) x **impróprios** (de menor essencialidade, geralmente delegados com mais liberdade — ex.: serviços funerários).
@@ -2840,8 +3598,134 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 **Autorização de serviço público**: ato unilateral, discricionário e precário, para serviços de **menor relevância** ou situações **transitórias/emergenciais**, sem licitação obrigatória — ex.: autorização de táxi, de despachante aduaneiro, de transporte escolar. Não se confunde com "autorização" enquanto ato de polícia (essa é outro instituto, ligado ao poder de polícia, não à prestação de serviço público).
 
 > [!info]- Ponte
-> - [[P1 - Direito Administrativo#- Parcerias Público-Privadas (Lei nº 11.079/2004).]]: a PPP (concessão patrocinada ou administrativa) é uma espécie qualificada de concessão, com contraprestação pecuniária do parceiro público.
+> - [[P1 - Direito Administrativo#Concessão, permissão e autorização: modalidades e licitação (arts. 2º e 14 a 22)]]: a PPP (concessão patrocinada ou administrativa) é uma espécie qualificada de concessão, com contraprestação pecuniária do parceiro público.
 > - [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]]: a responsabilidade objetiva da concessionária, inclusive frente a terceiros não usuários (RE 591874, Tema 130), está detalhada nessa nota.
+
+### Conceito, classificação e titularidade do serviço público
+- [ ] status [dom:: 0] [peso:: 2]
+- **Base constitucional:** incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de concessão ou permissão, <mark>sempre através de licitação</mark>, a prestação de serviços públicos (CF, art. 175); a lei dispõe sobre o regime das delegatárias, os direitos dos usuários, a política tarifária e o serviço adequado. A CF prevê ainda a **autorização** (art. 21, XI e XII) (Estratégia, Serviços Públicos, p. 3).
+- **Três elementos (Di Pietro):** **subjetivo** (a lei cria o serviço e o atribui ao Estado, que o presta direta ou indiretamente), **formal** (regime de direito público, total ou parcial) e **material** (utilidade ou comodidade fruível pela coletividade) (p. 7). O conceito **não é estático**: ampliou-se para incluir atividades comerciais, industriais e sociais; é o Estado, **por lei**, que escolhe o que é serviço público (questão p. 79).
+- **Execução direta e indireta (Di Pietro, p. 13):** direta é a da Administração direta **e indireta** (autarquias, fundações, estatais); indireta é a de particulares por concessão ou permissão.
+- **Classificações (p. 10–11):**
+  - **Gerais (*uti universi*):** usuários indeterminados, sem medida individual (iluminação pública, varrição, conservação de vias); custeados por impostos, <mark>não por taxa nem tarifa</mark>.
+  - **Singulares (*uti singuli*):** uso mensurável por usuário (energia, água, telefonia, gás, coleta domiciliar de lixo, transporte); remunerados por taxa ou tarifa.
+  - **Quanto ao objeto:** administrativos (necessidades internas), **comerciais ou industriais** (produzem renda, como transporte e energia) e sociais (saúde, educação, assistência).
+  - **Próprios × impróprios (Hely):** próprios usam a supremacia do Estado e são **indelegáveis** (defesa nacional, segurança); impróprios ou de **utilidade pública** têm a conveniência reconhecida pelo Estado e podem ser prestados por ele ou por terceiros, remunerados pelos usuários. Na prática, a distinção é entre **delegáveis e indelegáveis**.
+
+**Classificação × remuneração** (síntese do PDF, p. 10–11 e questões p. 59–88)
+
+| Tipo | Exemplo | Remuneração | Delegável? |
+| --- | --- | --- | --- |
+| Geral (*uti universi*) | Iluminação pública, varrição | Impostos (nem taxa nem tarifa) | Por concessão administrativa (PPP) |
+| Singular (*uti singuli*) | Água, energia, transporte | Taxa ou tarifa | Sim |
+| Próprio | Defesa nacional, segurança | Impostos | Não |
+| De utilidade pública | Transporte, telefonia | Tarifa paga pelo usuário | Sim |
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Serviços Públicos)
+> - FGV, ALE-RJ 2026 → certa: incumbe ao Poder Público, diretamente ou por concessão ou permissão, **sempre por licitação**, a prestação de serviços públicos; erradas: só serviço prestado diretamente é público, delegar só à indireta (gab. C, p. 55).
+> - FGV, Pref. Salvador 2019 → concessão de serviço específico e divisível: licitação **obrigatória** e cobrança do usuário (gab. E, p. 88); TJ-AM 2013 → serviço público pode ser prestado pela Administração **ou** por particulares por concessão (gab. A, p. 100).
+> - FGV, MPU 2025 → iluminação pública é ***uti universi*** e **não pode** ser remunerada por taxa (gab. D, p. 59).
+> - FGV, Câmara dos Deputados 2023 → transporte público de passageiros: **singular e industrial** (gab. D, p. 65).
+> - FGV, ALEP 2024 → certa só a I: o conceito de serviço público se ampliou para atividades comerciais, industriais e sociais; erradas: o Estado define por **costumes**, varia "somente no espaço" (gab. A, p. 79).
+> - FGV, Pref. Salvador 2019 → serviços de **utilidade pública**: conveniência reconhecida pelo Estado, prestados diretamente ou por terceiros, remunerados pelos usuários (gab. C, p. 88–89).
+> - FGV, TJ-AM 2013 → indelegável: **defesa nacional** (transporte coletivo, energia, telefonia e serviços financeiros são delegáveis) (gab. D, p. 103).
+> - FGV, DPE-RJ 2018 → transporte municipal pode ser explorado por terceiros (concessão ou permissão) e o usuário **tem o dever** de comunicar os ilícitos da prestadora (Lei 8.987, art. 7º, V) (gab. E, p. 90).
+
+### Concessão, permissão e autorização: modalidades e licitação (arts. 2º e 14 a 22)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Poder concedente:** União, Estado, DF ou **Município**, em cuja competência esteja o serviço; o Município concede e permite sem anuência de Estado ou União (art. 2º, I) (questão p. 56).
+- **Concessão (art. 2º, II):** delegação feita pelo poder concedente, mediante licitação na modalidade <mark>concorrência ou diálogo competitivo</mark>, a **pessoa jurídica ou consórcio de empresas** que demonstre capacidade, por sua conta e risco e **por prazo determinado**; formalizada por **contrato** (art. 4º) (Estratégia, Serviços Públicos, p. 19–22). A Lei 9.074/1995 admite **leilão** na desestatização, e a Lei 9.472/1997 admite inexigibilidade em telecomunicações (p. 16).
+- **Três concessões (p. 15):** a **comum** (Lei 8.987, remunerada por tarifa); a **patrocinada** (Lei 11.079: tarifa mais contraprestação do parceiro público, para o serviço deficitário); a **administrativa** (a Administração é a usuária direta ou indireta, <mark>sem tarifa do usuário</mark>, o que permite delegar serviço *uti universi*).
+- **Permissão (art. 2º, IV, e art. 40):** delegação **a título precário**, mediante licitação, a **pessoa física ou jurídica**, por sua conta e risco, formalizada por **contrato de adesão**, observadas a precariedade e a revogabilidade unilateral (p. 16 e 27–28).
+- **Autorização:** ato unilateral, discricionário e precário, revogável a qualquer tempo sem indenização, para serviço prestado a **grupo restrito** em que o autorizado é o beneficiário principal (radioamador) ou para situações de **emergência ou transitórias** (p. 17).
+- **Licitação (arts. 14 a 22):** toda concessão e permissão é licitada, sem as dispensas da Lei 14.133 (p. 29). Antes do edital, o poder concedente publica ato justificando a conveniência da outorga, com objeto, área e prazo (art. 5º). Há sete critérios de julgamento, entre eles menor tarifa, maior oferta pela outorga e as combinações com técnica (art. 15). No empate, prefere-se a **empresa brasileira**. A outorga **não é exclusiva**, salvo inviabilidade técnica ou econômica (art. 16). A **inversão de fases** só ocorre se o edital previr (p. 30–31).
+
+> [!tip]- Lupa: qual instrumento de delegação
+> - **A ideia em uma frase:** a remuneração e quem recebe a delegação decidem o instrumento.
+> - **Passo a passo:** (1) serviço autossustentável pela tarifa, para PJ ou consórcio → **concessão comum** (concorrência ou diálogo competitivo, prazo determinado); (2) tarifa não basta e o poder público complementa → **concessão patrocinada**; (3) não dá para cobrar tarifa (*uti universi*) → **concessão administrativa**; (4) delegação precária, cabe pessoa física → **permissão** (contrato de adesão); (5) grupo restrito ou emergência → **autorização** (ato, sem licitação).
+> - **O erro clássico:** trocar concessão por permissão na definição (pessoa física e precariedade são da permissão); chamar a permissão de "ato administrativo" (a lei a formaliza por contrato de adesão); achar que a ata de conveniência é publicada "até a assinatura" (é antes do edital).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Serviços Públicos)
+> - FGV, ALE-RO 2026 → **F–F–F**: a definição dada à permissão é a da concessão; a concessão (não a permissão) é formalizada por contrato, e a permissão, por contrato de adesão; o ato de conveniência é publicado **previamente ao edital** (gab. D, p. 54–55).
+> - FGV, ALE-GO 2026 → o Município pode celebrar **concessão ou permissão** dos serviços de sua competência, sem anuência do Estado ou da União (gab. E, p. 56–57).
+> - FGV, Pref. Abreu e Lima 2024 → serviço deficitário, com aporte do poder público além da tarifa: **concessão patrocinada** (gab. E, p. 66–67).
+> - FGV, ALEP 2024 → serviço *uti universi*, sem tarifa: cabe **concessão administrativa** (gab. A, p. 77).
+> - FGV, TJ-AM 2013 → certas todas: o poder concedente é o ente competente; concessão por concorrência a PJ ou consórcio, por prazo determinado; permissão precária a pessoa física ou jurídica (gab. E, p. 95); TJ-RO 2015 → certa a definição de concessão do art. 2º, II; erradas: prazo de 5 dias para informações ao usuário, proibição de arbitragem, concessionária homologar reajustes (gab. B, p. 101).
+> - FGV, ALE-SC 2024 → **não** se prorrogam permissões feitas sem licitação, ainda que anteriores à CF/88 (STF, ADI 7.241, 2024: ofende o art. 175) (gab. A, p. 74).
+
+### Serviço adequado, usuários e política tarifária (arts. 6º a 13)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Serviço adequado (art. 6º, § 1º):** regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas. **Atualidade** = modernidade das técnicas, do equipamento e das instalações e sua conservação, com melhoria e expansão do serviço (§ 2º) (Estratégia, Serviços Públicos, p. 34–36).
+- **Interrupção (art. 6º, § 3º):** não é descontinuidade a interrupção em **emergência** (sem aviso) ou **após prévio aviso**, por razões técnicas ou de segurança ou por **inadimplemento do usuário**, considerado o interesse da coletividade. A interrupção por inadimplência <mark>não pode começar na sexta, no sábado, no domingo, em feriado ou na véspera de feriado</mark> (p. 35).
+- **Usuários (art. 7º, p. 36):** direitos de receber serviço adequado, receber informações do poder concedente e da concessionária e escolher entre prestadores, **quando for o caso**; deveres de levar ao poder público e à concessionária as irregularidades, <mark>comunicar às autoridades os atos ilícitos</mark> da concessionária e contribuir para conservar os bens. A concessionária oferece **no mínimo seis datas** de vencimento no mês (art. 7º-A).
+- **Tarifa (arts. 9º a 13, p. 48–52):** fixada pela proposta vencedora e preservada pelas regras de revisão. Os contratos podem prever **revisão** para manter o equilíbrio (§ 2º). A criação, alteração ou extinção de tributos ou encargos legais depois da proposta, <mark>salvo os impostos sobre a renda</mark>, comprovado o impacto, leva à revisão **para mais ou para menos** (§ 3º). A alteração unilateral que afete o equilíbrio obriga o poder concedente a restabelecê-lo **concomitantemente** (§ 4º).
+  - **Reajuste × revisão:** o reajuste é atualização periódica por índice, que o poder concedente só **homologa**; a revisão recompõe o equilíbrio diante de fato extraordinário, de alteração unilateral ou de imprevisão. Prejuízo por ineficiência do concessionário ou erro de estimativa de clientela não se recompõe (p. 50).
+  - **Receitas alternativas**, complementares, acessórias ou de projetos associados podem favorecer a modicidade (art. 11), como lojas e estacionamentos na área da concessão (p. 48–49). Tarifas **diferenciadas** por características técnicas e custos de segmentos distintos de usuários são permitidas (art. 13) (p. 52).
+  - Gratuidade concedida pelo poder público não afasta o direito da concessionária ao equilíbrio econômico-financeiro (questão p. 70–71).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Serviços Públicos)
+> - FGV, Pref. BH 2024 → redução de tributo que não é imposto sobre a renda, comprovado o impacto: **revisão da tarifa para menos**; errada: gratuidades por decreto ficarem fora do equilíbrio (gab. B, p. 70–71).
+> - FGV, CGE-PB 2024 → certa: **atualidade** = modernidade das técnicas, do equipamento e das instalações, sua conservação, melhoria e expansão (gab. B, p. 80–82); TJ-CE 2019 → modernidade das técnicas e tarifa mais baixa possível: **atualidade e modicidade** (gab. B, p. 86).
+> - FGV, MP-RJ 2016 → concessionária pede reajuste por custos e o concedente o nega pelo poder aquisitivo do usuário: **equilíbrio econômico-financeiro × modicidade** (gab. C, p. 91).
+> - FGV, IBGE 2016 → **continuidade**: o serviço não deve sofrer interrupção; errada: "competitividade" permitir trocar de delegatário a qualquer tempo (gab. E, p. 92); TJ-PI 2015 → continuidade: **em regra**, sem interrupção (gab. B, p. 94).
+> - FGV, PGE-RO 2015 → **modicidade**: remuneração a preços módicos; erradas: generalidade "gratuita", continuidade "em qualquer hipótese" (gab. C, p. 93).
+> - FGV, BADESC 2010 → certas I, II e IV: direitos e deveres dos usuários são cláusula essencial; revisão de tarifa pelo equilíbrio; encampação; errada: concessão por prazo indeterminado (gab. D, p. 97).
+
+### Contrato, terceiros, subconcessão e transferência (arts. 23 a 27)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Cláusulas essenciais (art. 23):** objeto, área e prazo; modo e qualidade do serviço; preço e critérios de reajuste e revisão; **direitos e deveres dos usuários**; direitos e deveres das partes; fiscalização; penalidades; casos de extinção; **bens reversíveis**; indenizações; prestação de contas; foro e modo amigável de solução das divergências. Na concessão precedida de obra, também cronograma físico-financeiro e garantia (parágrafo único) (Estratégia, Serviços Públicos, p. 33–34).
+- **Arbitragem (art. 23-A):** o contrato pode prever mecanismos privados de solução de disputas, inclusive a arbitragem, <mark>realizada no Brasil e em língua portuguesa</mark> (questão p. 52–53).
+- **Responsabilidade e terceiros (art. 25):** a concessionária responde por todos os prejuízos causados ao poder concedente, aos usuários ou a terceiros, e a fiscalização **não exclui nem atenua** essa responsabilidade (p. 37). Pode contratar terceiros para atividades **inerentes**, acessórias ou complementares e para projetos associados (§ 1º); esses contratos são de **direito privado**, sem licitação e <mark>sem relação jurídica entre o terceiro e o poder concedente</mark> (§ 2º) (questão p. 82–83).
+- **Subconcessão (art. 26):** admitida nos termos do contrato, **expressamente autorizada** pelo poder concedente e <mark>sempre precedida de concorrência</mark>; o subconcessionário se sub-roga em todos os direitos e obrigações do subconcedente, dentro dos limites da subconcessão (questão p. 60).
+- **Transferência da concessão ou do controle societário (art. 27):** exige **prévia anuência** do poder concedente; sem ela, a caducidade é **obrigatória**. O pretendente atende às exigências de capacidade técnica, idoneidade financeira e regularidade jurídica e fiscal e se compromete a cumprir todas as cláusulas. <mark>Não exige nova licitação</mark>: o STF julgou o art. 27 constitucional (ADI 2.946, 2022), porque o que importa à Administração é manter as condições da proposta vencedora e a continuidade do serviço, não a pessoa do contratado (questões p. 75–77 e 83–84).
+
+**Subconcessão × transferência × terceiros** (síntese do PDF, p. 37, 43 e questões p. 60, 75–84)
+
+| | Subconcessão (art. 26) | Transferência (art. 27) | Contrato com terceiro (art. 25) |
+| --- | --- | --- | --- |
+| Previsão no contrato | Sim | Não exigida | Não exigida |
+| Ato do poder concedente | Autorização expressa | Prévia anuência | Nenhum |
+| Licitação | Concorrência | Não | Não (direito privado) |
+| Sem o ato | — | Caducidade obrigatória | — |
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Serviços Públicos)
+> - **FGV, Analista Tributário da RFB 2023** → a concessionária Faz Certo pode transferir o controle acionário **sem nova licitação**, com anuência do poder concedente e atendidos os requisitos do art. 27; já a subconcessão exige **concorrência**, mesmo prevista no contrato, e autorização (gab. D, p. 83–84).
+> - FGV, MPU 2025 → subconcessão: **previsão no contrato, autorização do poder concedente e concorrência** (gab. C, p. 60).
+> - FGV, ENAM 2024 → ADI 2.946: o principal para a Administração é manter as condições da licitação e a continuidade do serviço, não o interesse da concessionária vencedora; errada: transferência "sempre por licitação" (gab. C, p. 75–77).
+> - FGV, CGE-PB 2024 → contratar terceiro para atividade **inerente** é viável, sem licitação, porque não há relação entre o terceiro e o poder concedente (gab. D, p. 82–83).
+> - FGV, ALE-RO 2026 → o contrato pode prever arbitragem, **no Brasil e em português**; erradas: "no Brasil ou no exterior", "salvo a arbitragem", vedação (gab. C, p. 52–53).
+
+### Encargos, intervenção e extinção da concessão (arts. 29 a 39)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Encargos do poder concedente (art. 29):** regulamentar e fiscalizar o serviço; aplicar penalidades; intervir; extinguir a concessão; **homologar reajustes e proceder à revisão** das tarifas; zelar pela boa qualidade e receber reclamações dos usuários; declarar de utilidade pública os bens a desapropriar; <mark>estimular o aumento da qualidade, da produtividade, da preservação do meio ambiente e da conservação</mark>; estimular associações de usuários. Podem ser exercidos pela agência reguladora, se a lei previr (Estratégia, Serviços Públicos, p. 39–40).
+- **Encargos da concessionária (art. 31):** prestar serviço adequado; manter o inventário dos bens reversíveis; prestar contas; **permitir livre acesso da fiscalização**; **promover as desapropriações e constituir servidões** autorizadas pelo poder concedente (a declaração de utilidade pública é só do poder público); **zelar pela integridade dos bens** e segurá-los (p. 37).
+- **Intervenção (arts. 32 a 34):** para assegurar a adequação do serviço e o cumprimento das normas, por **decreto** do poder concedente, com o interventor, o prazo, os objetivos e os limites. Declarada a intervenção, o processo administrativo é instaurado em <mark>30 dias</mark> e concluído em até <mark>180 dias</mark>, sob pena de se considerar **inválida** a intervenção; a defesa vem **depois** do decreto, porque a intervenção é investigatória, não punitiva (STJ, RMS 66.794). Cessada sem extinção, o serviço volta à concessionária, com prestação de contas do interventor (p. 40–41 e questão p. 85–86).
+- **Extinção (art. 35):** advento do termo, encampação, caducidade, rescisão, anulação e falência ou extinção da empresa (ou falecimento ou incapacidade do titular, na empresa individual). Extinta a concessão, voltam ao poder concedente os **bens reversíveis**, direitos e privilégios, com assunção imediata do serviço (p. 41).
+  - **Reversão no termo:** com indenização dos investimentos em bens reversíveis <mark>ainda não amortizados ou depreciados</mark> (art. 36) (p. 42).
+  - **Encampação:** interesse público, **lei autorizativa específica** e **prévio** pagamento da indenização (art. 37).
+  - **Caducidade (art. 38):** inexecução total ou parcial. As hipóteses do § 1º são discricionárias: serviço inadequado; descumprimento de cláusulas ou normas; paralisação (salvo caso fortuito ou força maior); perda das condições econômicas, técnicas ou operacionais; penalidades não cumpridas no prazo; não atender à intimação para regularizar o serviço; não apresentar a regularidade fiscal em 180 dias. Antes vem a comunicação dos descumprimentos com prazo para corrigir; depois, processo com ampla defesa; por fim, **decreto**, sem indenização prévia, descontadas multas e danos. Na transferência sem anuência (art. 27), a caducidade é obrigatória (p. 43–44).
+  - **Rescisão (art. 39):** iniciativa da concessionária, por descumprimento do poder concedente, **sempre judicial**; o serviço <mark>não pode ser paralisado até o trânsito em julgado</mark> (p. 44).
+
+**Seis modos de extinção** (síntese do PDF, p. 41–45)
+
+| Modo | Causa | Como | Indenização |
+| --- | --- | --- | --- |
+| Advento do termo | Fim do prazo | Automático | Bens reversíveis não amortizados |
+| Encampação | Interesse público | Lei autorizativa específica | Prévia |
+| Caducidade | Inexecução da concessionária | Processo + decreto | Depois, descontadas multas e danos |
+| Rescisão | Inexecução do poder concedente | Ação judicial da concessionária | Bens reversíveis não amortizados |
+| Anulação | Ilegalidade na licitação ou no contrato | Declaração de nulidade | — |
+| Falência ou extinção | Desaparece a concessionária | De pleno direito | — |
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Serviços Públicos)
+> - FGV, SEFAZ-AM 2022 Auditor Fiscal → intervenção decretada sem processo prévio: **legal**, porque o processo é instaurado em 30 dias depois do decreto (gab. A, p. 85–86).
+> - FGV, Pref. Niterói 2024 → intervenção: cessada sem extinção, o serviço volta à concessionária com prestação de contas do interventor; erradas: processo em 90 dias, intervenção por lei (gab. E, p. 61–62); TJ-AM 2013 → a intervenção serve para garantir a adequada prestação (gab. E, p. 96).
+> - FGV, TJ-RJ 2026 → incumbe ao poder concedente **estimular qualidade, produtividade, meio ambiente e conservação**; livre acesso à fiscalização e zelar pelos bens são encargos da concessionária (gab. C, p. 58).
+> - FGV, Pref. Niterói 2024 → retomada por interesse público: **encampação**, com lei autorizativa e indenização prévia (gab. B, p. 63); SMF Niterói 2015 → idem (gab. A, p. 102); SEFAZ-RJ 2011 → encampação depende de **lei autorizativa específica e prévio pagamento** (gab. C, p. 98); TJ-AM 2013 → encampação ocorre por interesse público (gab. B, p. 104).
+> - FGV, Pref. Niterói 2024 → serviço inadequado, descumprimento de cláusulas e perda das condições econômicas: as três são hipóteses de **caducidade** (gab. E, p. 64); DP-DF 2014 → descumprimento pela concessionária: **caducidade** (gab. B, p. 106); SEGEP-MA 2012 → caducidade quando a concessionária não cumpre as penalidades no prazo (gab. E, p. 99); ALE-MA 2013 → a inexecução total ou parcial pode levar à caducidade (gab. E, p. 103).
+> - FGV, ALE-SC 2024 → extinção só por ação judicial: **rescisão** (gab. A, p. 68).
+> - FGV, ALE-SC 2024 → fim do prazo sem amortizar bens reversíveis: o poder concedente assume o serviço e os bens, e a concessionária é **indenizada** (gab. D, p. 69); Pref. São José dos Campos 2024 → indenização dos investimentos não amortizados no termo: **reversão** (gab. A, p. 71); AL-MT 2013 → certa só a I (reversão com indenização); erradas: retomada por interesse público "caducidade", rescisão "a critério do poder concedente" (gab. A, p. 105).
+
 
 ## - Convênios, Consórcios e Instrumentos Congêneres.
 - [ ] status [dom:: 2] [peso:: 2]
@@ -2883,6 +3767,155 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: limites de valor dobrados para consórcios públicos no art. 75, § 2º da NLLC.
 > - [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]]: o consórcio de direito público integra a Administração Indireta de todos os entes consorciados como autarquia interfederativa.
+
+### Consórcios públicos: conceito, entes e formação
+- [ ] status [dom:: 0] [peso:: 2]
+- **Base:** CF, art. 241 (redação da EC 19/1998). A Lei 11.107/2005 traz **normas gerais** para os quatro entes (Estratégia, Consórcios, p. 3).
+- **Conceito (Dec. 6.017, art. 2º, I):** pessoa jurídica formada <mark>exclusivamente por entes da Federação</mark>, para cooperação federativa, como **associação pública** (direito público, natureza autárquica) ou como pessoa jurídica de direito privado **sem fins econômicos** (p. 3).
+  - O objeto não se limita à gestão associada de serviços: ex. da **APO** (União, estado e município do Rio) para as Olimpíadas de 2016 (p. 4).
+- **Quem pode se consorciar:** entes de mesma espécie ou não. ⚠️ A <mark>União só participa se também participarem todos os estados</mark> em cujo território estejam os municípios consorciados (art. 1º, § 2º). Estado com município de **outro** estado é vedado; DF com municípios é admitido (art. 4º, IV) (p. 4).
+- **"Contrato" impróprio:** a lei fala em contrato, mas os interesses são convergentes, não opostos (p. 4).
+- **Formação:** protocolo de intenções (contrato preliminar) → **ratificação por lei** de cada ente → contrato de consórcio público (art. 5º; Dec. 6.017, art. 2º, III e IV) (p. 4).
+  - O contrato pode valer só para parte dos subscritores, se houver cláusula (art. 5º, § 1º); ratificação **com reserva**, aceita pelos demais, gera consorciamento parcial ou condicional (p. 5).
+  - Ratificação feita **depois de 2 anos** da subscrição depende de homologação da **assembleia geral** (art. 5º, § 3º) (p. 5).
+  - Lei que já discipline a participação **antes** da subscrição dispensa a ratificação (art. 5º, § 4º). Em qualquer caso, o Legislativo de cada ente participa (p. 5).
+- **Protocolo de intenções:** cláusulas necessárias do art. 4º (quadro do texto literal); **um voto** assegurado a cada ente na assembleia; cessão de servidores pelos consorciados ou conveniados; publicação na imprensa oficial antes da aprovação legislativa (p. 5–6).
+  - ⚠️ O representante legal é <mark>obrigatoriamente Chefe do Poder Executivo de ente consorciado</mark> (art. 4º, VIII; comentário da questão, p. 17).
+- **Área de atuação:** consórcio só de municípios, ou de um estado com municípios do seu território, atua na **soma dos territórios dos municípios**, mesmo com a União consorciada (art. 4º; comentário da questão, p. 19).
+
+> [!quote]- Texto literal: CF, art. 241; Dec. 6.017/2007, art. 2º, III e IV; Lei 11.107/2005, art. 4º (como transcritos no PDF Consórcios, p. 3–6)
+> **CF, art. 241.** A União, os Estados, o Distrito Federal e os Municípios disciplinarão por meio de lei os consórcios públicos e os convênios de cooperação entre os entes federados, autorizando a gestão associada de serviços públicos, bem como a transferência total ou parcial de encargos, serviços, pessoal e bens essenciais à continuidade dos serviços transferidos.
+> **Dec. 6.017, art. 2º, III** (protocolo de intenções): "contrato preliminar que, ratificado pelos entes da Federação interessados, converte-se em contrato de consórcio público". **IV** (ratificação): "aprovação pelo ente da Federação, mediante lei, do protocolo de intenções ou do ato de retirada do consórcio público".
+> **Art. 4º** (cláusulas necessárias do protocolo de intenções, na lista do PDF):
+> a) a denominação, a finalidade, o prazo de duração e a sede do consórcio;
+> b) a identificação dos entes da Federação consorciados;
+> c) a indicação da área de atuação do consórcio;
+> d) a previsão de que o consórcio público é associação pública ou pessoa jurídica de direito privado sem fins econômicos;
+> e) os critérios para, em assuntos de interesse comum, autorizar o consórcio público a representar os entes da Federação consorciados perante outras esferas de governo;
+> f) as normas de convocação e funcionamento da assembleia geral, inclusive para a elaboração, aprovação e modificação dos estatutos do consórcio público;
+> g) a previsão de que a assembleia geral é a instância máxima do consórcio público e o número de votos para as suas deliberações;
+> h) a forma de eleição e a duração do mandato do representante legal do consórcio público que, obrigatoriamente, deverá ser Chefe do Poder Executivo de ente da Federação consorciado;
+> i) o número, as formas de provimento e a remuneração dos empregados públicos, bem como os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público;
+> j) as condições para que o consórcio público celebre contrato de gestão ou termo de parceria;
+> k) a autorização para a gestão associada de serviços públicos, explicitando: (i) as competências cujo exercício se transferiu ao consórcio público; (ii) os serviços públicos objeto da gestão associada e a área em que serão prestados; (iii) a autorização para licitar ou outorgar concessão, permissão ou autorização da prestação dos serviços; (iv) as condições a que deve obedecer o contrato de programa, no caso de a gestão associada envolver também a prestação de serviços por órgão ou entidade de um dos entes da Federação consorciados; (v) os critérios técnicos para cálculo do valor das tarifas e de outros preços públicos, bem como para seu reajuste ou revisão; e
+> l) o direito de qualquer dos contratantes, quando adimplente com suas obrigações, de exigir o pleno cumprimento das cláusulas do contrato de consórcio público.
+
+> [!tip]- Lupa: a sequência que cria o consórcio
+> - **A ideia em uma frase:** nenhum consórcio nasce só da assinatura dos chefes do Executivo; o Legislativo de cada ente tem de entrar antes de existir o contrato.
+> - **Passo a passo:** (1) os chefes do Executivo subscrevem o protocolo de intenções, que é publicado; (2) cada ente aprova por **lei** (ou já tinha lei prévia, e aí não há ratificação); (3) o protocolo ratificado vira contrato de consórcio; (4) a personalidade vem com a vigência das leis (direito público) ou com o registro civil (direito privado). Ex. do PDF: União, estado e município do Rio ratificaram o protocolo da APO pela Lei 12.396/2011 (p. 4 e 22).
+> - **O erro clássico:** "ratificado por cada Chefe do Poder Executivo" ou "personalidade a partir da assinatura do protocolo". Também: a União entrando com municípios sem o estado deles, ou um governador como representante de consórcio só de municípios.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]]: o resumo de uma tela dentro da organização administrativa.
+> - [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]]: o consórcio de direito público é descentralização para uma entidade de vários entes.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Consórcios)
+> - FGV, SEFIN-RO 2017 (Auditor Fiscal de Tributos Estaduais) → quatro municípios, defesa civil: errado o representante "Prefeito ou **Governador**" (tem de ser chefe do Executivo de ente **consorciado**) e errado formar "sem intervenção legislativa" (p. 16–17).
+> - FGV, CODEBA 2015 (Analista Portuário, Advogado) → certas: consorciados podem **ceder servidores** e o consórcio de direito público integra a indireta de todos; errada: "a União não pode participar de consórcio com algum estado" (gab. D) (p. 17–18).
+> - FGV, MP-AL 2018 (Analista, Área Jurídica) → União, estado e cinco municípios dele, associação privada, evento esportivo, protocolo, assembleia como instância máxima: corretos; **errado** o protocolo "ratificado por cada Chefe do Poder Executivo" (a ratificação é por lei) (gab. C) (p. 20–21).
+> - FGV, Pref. Niterói 2018 (Auditor de Controle Interno) → certa a 3ª: o consórcio é constituído por contrato que depende da **prévia subscrição de protocolo de intenções** (art. 3º) (gab. B) (p. 19–20).
+> - FGV, Pref. Niterói 2018 (Analista de Políticas Públicas) → errada: "a área de atuação corresponde ao território do Estado Sigma"; é a **soma dos territórios dos municípios** (gab. D) (p. 18–19).
+> - FGV, Pref. Cuiabá 2014 (Auditor Fiscal Tributário) → três municípios querem a União no consórcio do lixo: a União só entra **se o Estado X também entrar**; erradas: direito público obrigatório, personalidade na assinatura do protocolo, direito privado obrigatório (gab. C) (p. 21–22).
+
+### Consórcios públicos: personalidade jurídica e regime
+- [ ] status [dom:: 0] [peso:: 2]
+- **Direito público:** associação pública, com natureza autárquica (CC, art. 41, IV, incluído pela Lei 11.107); personalidade com a <mark>vigência das leis de ratificação</mark>; <mark>integra a administração indireta de todos os entes consorciados</mark> (art. 6º, I e § 1º). Daí o apelido **autarquia interfederativa** (p. 7).
+- **Direito privado:** associação civil sem fins lucrativos; personalidade pelos requisitos da legislação civil, com inscrição no Registro Civil das Pessoas Jurídicas (art. 6º, II) (p. 7).
+  - ⚠️ A lei **não diz** se integra a Administração. Di Pietro sustenta que integra: ente político não cria pessoa administrativa e a deixa fora do Estado (p. 7–8). Na prática, quase todos os consórcios são de direito público (p. 8).
+- **Regime híbrido (art. 6º, § 2º):** nos dois tipos, normas de direito público para <mark>licitação, contratos, prestação de contas e admissão de pessoal</mark> (concurso), com pessoal regido pela **CLT** (emprego público). O CLT para o consórcio de direito público veio da Lei 13.822/2019; antes valia só para o de direito privado (p. 8).
+- **Consórcio × convênio de cooperação (CF, art. 241):** o consórcio **sempre** tem personalidade jurídica (pública ou privada); o convênio de cooperação, pacto só entre entes, ratificado ou previamente disciplinado por lei, **não tem** (Dec. 6.017) (p. 9).
+
+**Direito público × direito privado** (síntese do PDF, p. 7–8)
+
+| | Associação pública | Associação civil |
+| --- | --- | --- |
+| Personalidade | direito público, natureza autárquica | direito privado, sem fins lucrativos |
+| Nasce com | a vigência das leis de ratificação | o registro na forma da lei civil |
+| Integra a indireta | de todos os consorciados (art. 6º, § 1º) | a lei não diz; Di Pietro: sim |
+| Licitação, contratos, contas, concurso | sim | sim |
+| Pessoal | CLT | CLT |
+
+> [!quote]- Texto literal: Lei 11.107/2005, art. 1º, § 1º, e art. 6º (como transcritos no PDF Consórcios, p. 7 e 16)
+> **Art. 1º, § 1º** O consórcio público constituirá associação pública ou pessoa jurídica de direito privado.
+> **Art. 6º** O consórcio público adquirirá personalidade jurídica:
+> I – de direito público, no caso de constituir associação pública, mediante a vigência das leis de ratificação do protocolo de intenções;
+> II – de direito privado, mediante o atendimento dos requisitos da legislação civil.
+> **§ 1º** O consórcio público com personalidade jurídica de direito público integra a administração indireta de todos os entes da Federação consorciados.
+> **§ 2º** O consórcio público, com personalidade jurídica de direito público ou privado, observará as normas de direito público no que concerne à realização de licitação, à celebração de contratos, à prestação de contas e à admissão de pessoal, que será regido pela Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.
+
+> [!tip]- Lupa: o que muda (e o que não muda) com a personalidade
+> - **A ideia em uma frase:** a escolha entre público e privado muda **quando** o consórcio nasce e **se** a lei o põe na indireta, mas não livra nenhum dos dois de licitar, prestar contas e fazer concurso.
+> - **Passo a passo:** diante da afirmativa, pergunte (1) fala de nascimento? Lei de ratificação × registro civil; (2) fala de integrar a indireta? Só o de direito público, por texto expresso; (3) fala de licitação, concurso, contas ou CLT? Vale para os dois.
+> - **O erro clássico:** "por ser de direito privado, não precisa licitar nem fazer concurso" (Niterói 2018). Ou "o consórcio integra a administração **direta**", "constituirá associação pública ou pessoa jurídica de direito **público**", "não pode ser de direito privado quando reúne estado e municípios".
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Fundações públicas (direito público e direito privado)]]: a mesma dupla personalidade, com o mesmo efeito sobre o regime.
+> - [[P1 - Direito Administrativo#- Agentes públicos.]]: o emprego público CLT do consórcio continua dependendo de concurso (CF, art. 37, II).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Consórcios)
+> - FGV, DPE-RJ 2018 (Técnico Superior, Administração) → o consórcio **pode ser de direito público ou de direito privado**; erradas: equivale a órgão da direta, repasse por "convênios especiais" (é o rateio), cargos sem concurso, exoneração sem motivação (gab. D) (p. 15–16).
+> - FGV, Pref. Niterói 2018 (Analista de Políticas Públicas) → consórcio de direito privado **também** licita e faz concurso; também pode firmar convênios; e é válido entre estado e municípios dele (gab. D) (p. 18–19).
+> - FGV, Pref. Niterói 2018 (Auditor de Controle Interno) → falsa: "constituirá associação pública ou pessoa jurídica de direito **público**"; é associação pública ou pessoa jurídica de direito **privado** (art. 1º, § 1º) (gab. B) (p. 19–20).
+> - FGV, Pref. Cuiabá 2014 (Auditor Fiscal Tributário) → erradas: personalidade **necessariamente** pública ou necessariamente privada; consórcio é formado **só** por entes da Federação, sem pessoa privada (gab. C) (p. 21–22).
+
+### Consórcios públicos: rateio, programa, licitação e controle
+- [ ] status [dom:: 0] [peso:: 2]
+- **Objetivos:** fixados pelos entes; o Dec. 6.017, art. 3º, traz rol exemplificativo (gestão associada, serviços e obras para os consorciados, uso comum de equipamentos e de licitações, escolas de governo, meio ambiente, recursos hídricos, previdência dos servidores sem misturar recursos entre entes, desenvolvimento urbano e regional, competências delegadas) (p. 9–10).
+- **Poderes do consórcio (art. 2º):** firmar convênios, contratos e acordos e receber auxílios e subvenções; nos termos do contrato de direito público, **desapropriar e instituir servidões** com base em declaração do Poder Público; ser **contratado pelos consorciados com dispensa de licitação** (art. 2º, III); emitir documentos de cobrança e **arrecadar tarifas** e preços públicos (art. 2º, § 2º); outorgar concessão, permissão ou autorização se o contrato autorizar e indicar o objeto (p. 10–11 e 20).
+  - Participar do consórcio ≠ firmar convênio com ele: a União pode conveniar com consórcio do qual não faz parte. Lei 13.821/2019: no convênio com a União, a <mark>regularidade exigida é a do próprio consórcio</mark>, não a dos entes consorciados (p. 11).
+- **Contrato de rateio (art. 8º):** <mark>única forma</mark> de os consorciados entregarem recursos ao consórcio; formalizado **a cada exercício**, com vigência não superior à das dotações, salvo projetos do PPA (§ 1º); vedado para despesas **genéricas**, inclusive transferências e operações de crédito (§ 2º); consorciados e consórcio podem exigir o cumprimento (§ 3º) (p. 12).
+  - Ente sem dotação suficiente pode ser **excluído**, após prévia suspensão (§ 5º); celebrar rateio sem dotação suficiente e prévia é **improbidade** por lesão ao erário (LIA, art. 10, XV) (p. 12).
+- **Direito financeiro e controle (art. 9º):** normas de direito financeiro das entidades públicas; fiscalização contábil, operacional e patrimonial pelo <mark>Tribunal de Contas que aprecia as contas do Chefe do Executivo representante legal</mark>, sem prejuízo do controle de cada contrato de rateio (p. 12).
+  - Gestores **não respondem pessoalmente** pelas obrigações do consórcio, só pelos atos contrários à lei ou ao estatuto (art. 10, parágrafo único) (p. 12).
+- **Contrato de programa (art. 13):** constitui e regula, <mark>como condição de validade</mark>, as obrigações de um ente com outro ente ou com o consórcio na gestão associada com prestação de serviço público ou transferência de encargos, pessoal ou bens. Para Alexandrino e Paulo, faz as vezes da concessão entre entes (p. 13).
+  - Segue a legislação de concessões e a de regulação, com transparência por serviço e por titular (§ 1º); cláusulas obrigatórias do § 2º, sob pena de nulidade; ⚠️ **nula** a cláusula que dê ao contratado o planejamento, a regulação e a fiscalização do serviço que ele mesmo presta (§ 3º) (p. 13).
+  - Continua vigente mesmo extinto o consórcio ou o convênio de cooperação; pode ser celebrado por entidade da indireta dos consorciados (§§ 4º e 5º) (p. 13–14).
+- **Licitação (Lei 14.133):** o consórcio contratante licita, seja público ou privado; **dispensa por valor em dobro** (art. 75, § 2º: R$ 200 mil para obras, engenharia e manutenção de veículos; R$ 100 mil para outros serviços e compras, valores literais, atualizados por decreto); dispensa para **contrato de programa** (art. 75, XI) (p. 14).
+
+> [!quote]- Texto literal: Lei 11.107/2005, arts. 2º, § 2º, 8º e 13; LIA, art. 10, XV; Lei 14.133/2021, art. 75, § 2º e XI (como transcritos no PDF Consórcios, p. 12–14, 16 e 20)
+> **Art. 2º, § 2º** Os consórcios públicos poderão emitir documentos de cobrança e exercer atividades de arrecadação de tarifas e outros preços públicos pela prestação de serviços ou pelo uso ou outorga de uso de bens públicos por eles administrados ou, mediante autorização específica, pelo ente da Federação consorciado.
+> **Art. 8º** Os entes consorciados somente entregarão recursos ao consórcio público mediante contrato de rateio. **§ 5º** "Poderá ser excluído do consórcio público, após prévia suspensão, o ente consorciado que não consignar, em sua lei orçamentária ou em créditos adicionais, as dotações suficientes para suportar as despesas assumidas por meio de contrato de rateio".
+> **LIA, art. 10, XV:** "celebrar contrato de rateio de consórcio público sem suficiente e prévia dotação orçamentária, ou sem observar as formalidades previstas na lei".
+> **Art. 13, § 2º** (cláusulas do contrato de programa quando há transferência de encargos, serviços, pessoal e bens):
+> I – os encargos transferidos e a responsabilidade subsidiária da entidade que os transferiu;
+> II – as penalidades no caso de inadimplência em relação aos encargos transferidos;
+> III – o momento de transferência dos serviços e os deveres relativos a sua continuidade;
+> IV – a indicação de quem arcará com o ônus e os passivos do pessoal transferido;
+> V – a identificação dos bens que terão apenas a sua gestão e administração transferidas e o preço dos que sejam efetivamente alienados ao contratado;
+> VI – o procedimento para o levantamento, cadastro e avaliação dos bens reversíveis que vierem a ser amortizados mediante receitas de tarifas ou outras emergentes da prestação dos serviços.
+> **§ 3º** "é nula a cláusula de contrato de programa que atribuir ao contratado o exercício dos poderes de planejamento, regulação e fiscalização dos serviços por ele próprio prestados".
+> **Lei 14.133, art. 75, § 2º** (valores em dobro para consórcios): a) para contratação que envolva valores inferiores a R$ 200.000,00 (duzentos mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores; b) para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de outros serviços e compras.
+> **Art. 75, XI:** "para celebração de contrato de programa com ente federativo ou com entidade de sua Administração Pública indireta que envolva prestação de serviços públicos de forma associada nos termos autorizados em contrato de consórcio público ou em convênio de cooperação".
+
+> [!tip]- Lupa: rateio × programa × convênio
+> - **A ideia em uma frase:** o **rateio** põe dinheiro dos sócios no consórcio; o **programa** fixa quem presta o serviço e com quais obrigações; o **convênio** liga o consórcio já pronto a um terceiro, inclusive à União.
+> - **Passo a passo:** (1) é dinheiro de ente consorciado para o consórcio? Só por contrato de rateio, um por exercício. (2) é obrigação de prestar serviço ou transferir encargo, pessoal ou bens? Contrato de programa, com dispensa de licitação (art. 75, XI). (3) é ajuste com quem não é sócio, ou com a União para um programa? Convênio, com a regularidade do próprio consórcio (Lei 13.821). Ex. do PDF: três municípios criam um hospital consorciado, que firma convênio com a União para um programa de saúde; um município inadimplente não trava o convênio (p. 11).
+> - **O erro clássico:** "repasse por convênios especiais", "transferência de servidores por contrato de rateio" (é **cessão**) ou "consórcio de direito privado não pode firmar convênios".
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: os valores em dobro do art. 75, § 2º, e a dispensa do art. 75, XI.
+> - [[P1 - Direito Administrativo#Lesão ao erário (art. 10)]]: o inciso XV, rateio sem dotação.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Consórcios)
+> - FGV, SEFIN-RO 2017 (Auditor Fiscal de Tributos Estaduais) → certa: o consórcio se sujeita à fiscalização contábil pelo **Tribunal de Contas que aprecia as contas do Chefe do Executivo representante legal**; errada: transferência de servidores "por contrato de rateio" (é cessão) (gab. A) (p. 16–17).
+> - ⚠️ O PDF dá "Gabarito: A)", mas o comentário termina com "alternativa D" e troca as letras das explicações. A alternativa A é a da fiscalização pelo Tribunal de Contas.
+> - FGV, Pref. Niterói 2018 (Analista de Políticas Públicas) → estado e municípios **só entregam recursos mediante contrato de rateio** (art. 8º) (gab. D) (p. 18–19).
+> - FGV, Pref. Niterói 2018 (Auditor de Controle Interno) → falsa: "emite documentos de cobrança, mas não arrecada tarifas"; arrecada (art. 2º, § 2º) (gab. B) (p. 19–20).
+> - FGV, DPE-RJ 2018 (Técnico Superior, Administração) → errada: repasse por "convênios especiais"; é o **contrato de rateio** (gab. D) (p. 15–16).
+
+### Consórcios públicos: retirada, alteração e extinção
+- [ ] status [dom:: 0] [peso:: 2]
+- **Retirada (art. 11):** por <mark>ato formal do representante na assembleia geral</mark>, na forma previamente disciplinada por lei. Os bens que o ente destinou ao consórcio só **revertem ou retrocedem** se houver previsão expressa no contrato de consórcio ou no instrumento de transferência ou alienação (§ 1º) (p. 14).
+  - A retirada ou a extinção **não prejudica** as obrigações já constituídas; a extinção dos contratos depende do prévio pagamento das indenizações devidas (§ 2º) (p. 14).
+- **Extinção (art. 12):** instrumento aprovado pela assembleia geral e <mark>ratificado por lei de todos os entes</mark> (p. 15).
+- **Alteração (art. 12-A):** instrumento aprovado pela assembleia geral e ratificado por lei da <mark>maioria</mark> dos entes (p. 15).
+- **Obrigações remanescentes:** até a decisão que indique os responsáveis, os consorciados respondem **solidariamente**, com regresso contra os beneficiados ou causadores (art. 12, § 2º) (p. 15).
+
+> [!tip]- Lupa: quem precisa de lei em cada fase
+> - **A ideia em uma frase:** o consórcio nasce e morre por lei de todos os entes; no meio, para mudar o contrato, basta a maioria.
+> - **Passo a passo:** criar = protocolo + lei de cada ente (ou lei prévia); alterar = assembleia + lei da **maioria**; extinguir = assembleia + lei de **todos**; sair = ato formal na assembleia, na forma da lei, e o Dec. 6.017 chama de ratificação a aprovação por lei do ato de retirada (p. 4 e 14–15).
+> - **O erro clássico:** pedir a unanimidade para alterar, ou dizer que o ente que sai leva de volta os bens que destinou mesmo sem previsão.
+
 
 
 # Bloco C:
@@ -4836,7 +5869,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Art. 92, caput — as 19 cláusulas necessárias:** (I) objeto e elementos característicos; (II) vinculação ao edital e à proposta, ou ao ato da contratação direta; (III) legislação aplicável, inclusive os casos omissos; (IV) regime de execução ou forma de fornecimento; (V) preço, condições de pagamento, critérios, data-base e periodicidade do reajustamento e atualização monetária entre o adimplemento e o pagamento; (VI) critérios e periodicidade da medição, prazo para liquidação e pagamento; (VII) prazos de início, conclusão, entrega, observação e recebimento definitivo; (VIII) crédito da despesa (classificação funcional programática e categoria econômica); (IX) <mark style="background:#fff88f">matriz de risco</mark>, quando for o caso; (X) prazo de resposta ao pedido de repactuação; (XI) prazo de resposta ao pedido de restabelecimento do equilíbrio econômico-financeiro; (XII) garantias, inclusive na antecipação de valores; (XIII) garantia mínima do objeto, manutenção e assistência técnica; (XIV) direitos, responsabilidades, penalidades e multas com suas bases de cálculo; (XV) condições de importação, data e taxa de câmbio; (XVI) <mark style="background:#fff88f">manter, durante toda a execução, as condições de habilitação</mark> (ou de qualificação, na contratação direta); (XVII) reserva de cargos para pessoa com deficiência, reabilitado e aprendiz; (XVIII) modelo de gestão; (XIX) casos de extinção. *(PDF p.3)*
 - **Art. 92, §§ 1º a 7º:** § 1º: cláusula declara competente o <mark style="background:#fff88f">foro da sede da Administração</mark>, inclusive para contratados domiciliados no exterior, ressalvados (I) licitação internacional paga com financiamento de organismo financeiro internacional de que o Brasil faça parte ou de agência estrangeira de cooperação, (II) compra de equipamentos fabricados e entregues no exterior, com autorização do Chefe do Poder Executivo, e (III) aquisição por unidades administrativas com sede no exterior. § 2º: cláusula de período antecedente à ordem de serviço para pendências e liberação de áreas. § 3º: cláusula do <mark style="background:#fff88f">índice de reajustamento</mark>, com data-base vinculada à data do orçamento estimado, <span class="g-cond">independentemente do prazo de duração</span>. § 4º: nos serviços contínuos, com interregno mínimo de <span class="g-prazo">1 ano</span>, (I) reajustamento em sentido estrito, sem dedicação exclusiva ou predominância de mão de obra, e (II) repactuação, com dedicação exclusiva ou predominância, por demonstração analítica dos custos. § 5º: em obras e serviços de engenharia, a medição é mensal, sempre que compatível com o regime. § 6º: na dedicação exclusiva ou predominância de mão de obra, o prazo de resposta ao pedido de repactuação é <span class="g-cond">preferencialmente</span> de <span class="g-prazo">1 mês</span>. § 7º: adimplemento é a prestação do serviço, a obra ou a entrega do bem (ou parcela), ou o evento ao qual esteja vinculada a emissão de documento de cobrança. *(PDF p.3)*
 - **Art. 93 — cessão de direitos:** nas contratações de projetos ou serviços técnicos especializados, inclusive software e documentação técnica, o autor <mark style="background:#fff88f">cede à Administração todos os direitos patrimoniais</mark>, que ela pode usar e alterar livremente, sem nova autorização. § 1º: em obra imaterial de caráter tecnológico insuscetível de privilégio, a cessão inclui os dados, documentos e informações da concepção, do desenvolvimento, da fixação em suporte e da aplicação. § 2º: é facultado <span class="g-cond">deixar de exigir</span> a cessão quando o objeto envolver pesquisa e desenvolvimento científico, tecnológico ou de inovação (Lei 10.973/2004). § 3º: se a Administração alterar o projeto, o autor é comunicado e os registros são promovidos. *(PDF p.3)*
-- **Art. 94 — divulgação no PNCP:** é <mark style="background:#fff88f">condição indispensável para a eficácia</mark> do contrato e dos aditamentos, e ocorre em <span class="g-prazo">20 dias úteis</span> da assinatura na licitação e <span class="g-prazo">10 dias úteis</span> na contratação direta. § 1º: nos contratos de urgência, a eficácia começa na assinatura, e a publicação segue os mesmos prazos, <span class="g-cond">sob pena de nulidade</span>. § 2º: na contratação de profissional do setor artístico por inexigibilidade, a divulgação identifica os custos do cachê, do transporte, da hospedagem, da infraestrutura, da logística e das demais despesas. § 3º: em obras, a Administração divulga em <span class="g-prazo">25 dias úteis</span> da assinatura os quantitativos e os preços unitários e totais contratados e, em <span class="g-prazo">45 dias úteis</span> da conclusão, os quantitativos executados e os preços praticados. *(PDF p.3)*
+- **Art. 94 — divulgação no PNCP:** é <mark style="background:#fff88f">condição indispensável para a eficácia</mark> do contrato e dos aditamentos, e ocorre em <span class="g-prazo">20 dias úteis</span> da assinatura na licitação e <span class="g-prazo">10 dias úteis</span> na contratação direta. § 1º: nos contratos de urgência, <mark style="background:rgba(255,0,0,0.25)">a eficácia começa na assinatura</mark>, e a publicação segue os mesmos prazos, <span class="g-cond">sob pena de nulidade</span>. § 2º: na contratação de profissional do setor artístico por inexigibilidade, a divulgação identifica os custos do cachê, do transporte, da hospedagem, da infraestrutura, da logística e das demais despesas. § 3º: em obras, a Administração divulga em <span class="g-prazo">25 dias úteis</span> da assinatura os quantitativos e os preços unitários e totais contratados e, em <span class="g-prazo">45 dias úteis</span> da conclusão, os quantitativos executados e os preços praticados. *(PDF p.3)*
 - **Art. 95 — instrumento de contrato:** é <mark style="background:#fff88f">obrigatório</mark>, salvo em (I) dispensa em razão de valor e (II) <mark style="background:rgba(255,0,0,0.25)">compras com entrega imediata e integral, sem obrigações futuras (inclusive assistência técnica)</mark>, <span class="g-cond">independentemente do valor</span>, hipóteses em que pode ser substituído por carta-contrato, nota de empenho, autorização de compra ou ordem de execução. § 1º: aplica-se, no que couber, o art. 92. § 2º: o contrato verbal é <mark style="background:#fff88f">nulo e de nenhum efeito</mark>, salvo o de <mark style="background:rgba(255,0,0,0.25)">pequenas compras ou prestação de serviços de pronto pagamento</mark> de valor não superior a <span class="g-num">R$ 10.000,00</span> (valor da lei, atualizado por decreto; ver o callout abaixo). *(PDF p.3)*
 
 > [!tip]- Lupa: convocação do vencedor, remanescentes e recusa (art. 90)
@@ -4894,7 +5927,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 2º <mark style="background:rgba(255,0,0,0.25)">Será facultado à Administração</mark>, quando o convocado não assinar o termo de contrato ou não aceitar ou não retirar o instrumento equivalente no prazo e nas condições estabelecidas, convocar os licitantes remanescentes, na ordem de classificação, para a celebração do contrato <mark style="background:rgba(255,0,0,0.25)">nas condições propostas pelo licitante vencedor</mark>.
 > § 3º Decorrido o prazo de validade da proposta indicado no edital sem convocação para a contratação, ficarão os licitantes liberados dos compromissos assumidos.
 > § 4º Na hipótese de nenhum dos licitantes aceitar a contratação nos termos do § 2º deste artigo, a Administração, observados o valor estimado e sua eventual atualização nos termos do edital, poderá:
-> I - convocar os licitantes remanescentes para negociação, na ordem de classificação, com vistas à obtenção de preço melhor, mesmo que acima do preço do adjudicatário;
+> I - convocar os licitantes remanescentes para negociação, na ordem de classificação, com vistas à obtenção de preço melhor, <mark style="background:rgba(255,0,0,0.25)">mesmo que acima do preço do adjudicatário</mark>;
 > II - adjudicar e celebrar o contrato nas condições ofertadas pelos licitantes remanescentes, atendida a ordem classificatória, quando frustrada a negociação de melhor condição.
 > § 5º A recusa injustificada do adjudicatário em assinar o contrato ou em aceitar ou retirar o instrumento equivalente no prazo estabelecido pela Administração caracterizará o descumprimento total da obrigação assumida e o sujeitará às penalidades legalmente estabelecidas e à imediata perda da garantia de proposta em favor do órgão ou entidade licitante.
 > § 6º A regra do § 5º não se aplicará aos licitantes remanescentes convocados na forma do inciso I do § 4º deste artigo.
@@ -6491,6 +7524,24 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Trecho usado:** "Agentes políticos integram a categoria dos agentes públicos, exercendo funções de direção e orientação estatal"
 > **Como cobrou:** conceito — três afirmativas (gab. A: II e III). A II repete a nota; a I restringe o conceito de agente público aos servidores efetivos concursados (falsa) e a III cobra o servidor estatutário, sem trecho na nota.
 > **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q31]]
+
+- **Agente de direito × agente de fato:** de direito é quem ingressou regularmente (deputado eleito, servidor concursado e empossado). De fato é quem exerce função pública sem investidura regular, em duas espécies: **necessário**, que atua em situação excepcional, como calamidade, colaborando como se fosse agente de direito; **putativo**, que atua na presunção de legitimidade, mas com investidura irregular (Estratégia, Agentes Públicos, p. 13). O putativo tem direito à remuneração do período, sem devolução, para não haver enriquecimento ilícito da Administração (p. 14).
+  - ⚠️ O servidor que completa 75 anos e continua trabalhando vira **agente de fato**, porque a aposentadoria compulsória é de pleno direito (p. 160).
+- **Particulares em colaboração** (honoríficos): mesário, jurado e, nas questões da FGV, o **estagiário** são agentes públicos sem cargo ou emprego (p. 8 e 13). **Notários e registradores** são delegatários de serviço público, aprovados em concurso, e não se aposentam compulsoriamente, porque não ocupam cargo efetivo (CF, art. 236) (p. 9; questões p. 222 e 279).
+
+> [!tip]- Lupa: classificar o agente numa história da FGV
+> - **A ideia em uma frase:** pergunte primeiro se a investidura foi regular (de direito ou de fato) e depois qual é o vínculo (cargo, emprego, função ou colaboração).
+> - **Passo a passo:** (1) concurso anulado depois de seis meses de exercício → agente de fato **putativo**; (2) jurado convocado → particular em colaboração, agente **de direito**; (3) concursado da Petrobras → empregado público **celetista**; (4) analista do MP ou do Judiciário → **estatutário** (órgãos da Administração direta); (5) concursado de autarquia → estatutário; de empresa pública ou SEM → celetista.
+> - **O erro clássico:** chamar o jurado de agente de fato; chamar o estagiário de "não agente"; pôr o concursado de empresa estatal no regime estatutário.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Agentes Públicos)
+> - FGV, Câmara dos Deputados 2023 → jurado = particular em colaboração, agente **de direito**; concurso anulado = agente de fato **putativo**; concursado da Petrobras = celetista, agente de direito (gab. D, p. 247).
+> - FGV, MP-RJ 2025 → analista do MP e servidor do Detran (autarquia) são **estatutários**; o de empresa pública estadual é **celetista** (gab. B, p. 199); DPE-RO 2025 → servidores da Secretaria e da autarquia são estatutários, e o **estagiário é agente público** (gab. E, p. 201); Nova Iguaçu 2024 Auditor Fiscal → estagiário = particular em colaboração; SEM = celetista; autarquia = estatutário (gab. A, p. 242).
+> - FGV, PC-MG 2025 Investigador → inspetor de polícia: estatutário, agente **de direito**, ocupante de **cargo** (gab. C, p. 200); MACAEPREV 2024 → efetivo da Administração direta: estatutário, de direito, **estabilidade** (não vitaliciedade) depois do estágio (gab. C, p. 216).
+> - FGV, CM Fortaleza 2024 → o servidor efetivo é agente **administrativo** (gab. C, p. 241); SEPOG-RO 2017 → os agentes administrativos se dividem em servidores públicos, empregados públicos e servidores temporários (gab. B, p. 262).
+> - FGV, BADESC 2010 → na classificação de Di Pietro, são servidores públicos os **temporários e os empregados públicos** (gab. C, p. 274); SEAD-AP 2010 Fiscal da Receita → **não** são servidores públicos os empregados de concessionárias (gab. C, p. 278).
+> - FGV, OAB 2011 → notários e registradores são **delegatários** de serviço público aprovados em concurso (gab. C, p. 279).
+
     
 ### Funções, Cargos e Empregos Públicos
 - [ ] status [dom:: 2] [peso:: 2]
@@ -6531,10 +7582,60 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!warning]- Numeração da súmula do STJ
 > A apostila (aula 3, p. 24) numera como **Súmula 286 do STJ** o enunciado "O diploma ou habilitação legal para o exercício do cargo deve ser exigido na posse e não na inscrição para o concurso público". Não confirmei a numeração na fonte do STJ; antes de memorizar o número, conferir. O conteúdo está certo.
+> O PDF de Agentes Públicos da RFB (p. 32) traz o mesmo enunciado como **Súmula 266 do STJ**; vale essa numeração.
 
 > [!info]- Ponte
 > - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Disposições preliminares (arts. 1º a 9º)]]: a regra gaúcha de quem ocupa comissão e função, e o nepotismo do Estatuto (2º grau) contra a SV 13 (3º grau).
 > - [[P1 - Direito Constitucional#Jurisprudência: servidores públicos e concurso]]: a SV 13 e a Súmula 14 do STF já estão lá.
+
+- **Cargo, emprego e função (quadro do PDF, p. 21):** cargo → servidor público, regime estatutário (legal), entidades de direito público; emprego → empregado público, CLT (contratual, bilateral), entidades de direito privado e, desde o fim da obrigatoriedade do RJU, também as de direito público; função → conjunto de atribuições sem cargo ou emprego (função de confiança e função temporária) (Estratégia, Agentes Públicos, p. 21).
+- **Estatutário × celetista (p. 26):** o regime estatutário decorre da lei e pode ser alterado por lei sem anuência do servidor; prevê direitos como a estabilidade; é obrigatório para as funções típicas de Estado. Os **temporários** seguem um regime jurídico-administrativo especial (Reda), definido em lei de cada ente, e os litígios vão à **Justiça Comum**, não à do Trabalho (p. 26).
+- **Demissão de empregado de estatal:** não há estabilidade, mas a empresa pública e a SEM, prestadora de serviço ou exploradora de atividade econômica, mesmo em regime concorrencial, têm o <mark>dever de motivar, em ato formal, a demissão de empregado concursado</mark>; não se exige processo administrativo nem enquadramento em justa causa (tese do STF, PDF p. 24–25).
+- **Criar empregos também pede orçamento:** admitir pessoal e criar cargos, empregos ou funções, inclusive na indireta, exige prévia dotação orçamentária e autorização na LDO (CF, art. 169, § 1º) (questão p. 267).
+- ⚠️ **Questão desatualizada:** FGV, Senado 2011 deu como certo que o regime "necessariamente deverá ser estatutário" na direta e nas autarquias (gab. A, p. 276). Isso refletia a liminar na ADI 2.135; com o julgamento de 2024 (bullet acima), o RJU estatutário deixou de ser obrigatório. Não use a questão para treinar o regime atual.
+- ⚠️ **Gabarito contestado:** FGV, Caraguatatuba 2024 Fiscal deu V-V-F, mas o professor aponta que o 1º item ("cargo é sempre provido mediante concurso") contraria o art. 37, II, que ressalva o cargo em comissão (p. 212–213).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Agentes Públicos)
+> - FGV, TJ-AP 2024 Controle Interno → aprovado para analista do TJ: **cargo efetivo, estatutário**, pode alcançar estabilidade; o Judiciário é **órgão** da Administração direta (gab. A, p. 234).
+> - FGV, TJ-MS 2024 → delegação do poder de polícia a estatais: as entidades devem **motivar a dispensa** dos empregados (gab. E, p. 231–232); CVM 2024 Inspetor → há cargos (em comissão) sem garantia contra a exoneração, que decorre da simples quebra de confiança (gab. E, p. 239–240).
+> - FGV, Paulínia 2016 Procurador → criar empregos em empresa pública que recebe repasse para pessoal depende de **prévia dotação orçamentária** (gab. A, p. 267).
+> - FGV, TCE-BA 2013 → todas corretas: constituições estaduais e leis orgânicas regulam o regime dos seus servidores; secretário estadual é agente político; a lei de cada ente define a contratação temporária (gab. E, p. 275).
+
+### Acesso a cargos e concurso público (art. 37, I a IV e VIII)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Quem tem acesso (art. 37, I):** brasileiros que preencham os requisitos da lei (regra de ampla acessibilidade) e estrangeiros **na forma da lei** (norma de eficácia limitada). Não se distingue nato de naturalizado, salvo os cargos privativos de nato do art. 12, § 3º (Estratégia, Agentes Públicos, p. 28–29).
+- **Requisitos só por lei:** a lei pode exigir requisitos diferenciados quando a natureza do cargo exigir (CF, art. 39, § 3º), com razoabilidade; ato administrativo não restringe idade (Súmula 14 do STF); <mark>psicotécnico só por lei</mark> (SV 44), com previsão também no edital, compatibilidade com o cargo, critérios objetivos e explícitos e direito a recurso (p. 30 e 44–46).
+- **Momento de comprovar:** o diploma ou habilitação é exigido **na posse**, não na inscrição (Súmula 266 do STJ); exceção: os 3 anos de atividade jurídica de juiz e membro do MP se comprovam na inscrição (p. 32).
+- **Validade e prioridade:** até 2 anos, prorrogável uma vez por igual período (art. 37, III); durante a validade, o aprovado no concurso anterior tem prioridade sobre os novos (art. 37, IV). A Lei 14.965/2024 só autoriza novo concurso se não houver anterior válido com aprovado não nomeado, salvo insuficiência de aprovados (p. 53–54).
+- **Direito subjetivo à nomeação (p. 54–56):** (i) aprovado **dentro das vagas** do edital (RE 598.099), nomeado quando a Administração quiser, dentro da validade; (ii) **preterição** da ordem de classificação (Súmula 15 do STF); (iii) novas vagas ou novo concurso na validade do anterior **com preterição arbitrária e imotivada**. Situação excepcionalíssima e motivada afasta o dever; a extinção dos cargos por superar o limite prudencial de pessoal, antes do fim da validade e motivada, também mitiga o direito (Tema 1164) (p. 54–55).
+  - Nomeado tarde por decisão judicial: **sem indenização** e sem as promoções que teria tido (p. 69).
+- **Reservas e taxas:** a lei reserva percentual para pessoas com deficiência (art. 37, VIII; na União, até 20%, Lei 8.112) (p. 69–73); a Lei 14.768/2023 passou a contar a surdez unilateral total como deficiência (p. 71). Isentar **servidores** da taxa de inscrição é inconstitucional (ADI 5818); isentar por **renda** é constitucional (ADI 2177) (p. 73–75).
+- **Condenado aprovado (Tema 1190):** a suspensão dos direitos políticos por condenação criminal <mark>não impede a nomeação e a posse</mark>, se a infração não for incompatível com o cargo; o início do exercício depende do regime da pena ou do juízo da execução. Não afasta a exigência geral de gozo dos direitos políticos nem a investigação de vida pregressa (p. 77–78).
+- **Outros julgados cobrados pela FGV:** desempate por tempo de serviço público no ente é **inconstitucional** (ADI 5358) (questão p. 209–210); é inconstitucional negar posse a aprovado com doença grave **sem sintoma incapacitante** (questão p. 214); investidura em cargo efetivo sem concurso é flagrantemente inconstitucional e <mark>não se convalida por prescrição nem decadência</mark> (questão p. 205); emenda estadual que transpõe empregado de estatal para o quadro estatutário viola o concurso (questão p. 232).
+
+> [!quote]- Texto literal: Tema 1190 do STF (como transcrito no PDF Agentes Públicos, p. 77–78)
+> A suspensão dos direitos políticos prevista no artigo 15, III, da Constituição Federal ("condenação criminal transitada em julgado, enquanto durarem seus efeitos") não impede a nomeação e posse de candidato aprovado em concurso público, desde que não incompatível com a infração penal praticada, em respeito aos princípios da dignidade da pessoa humana e do valor social do trabalho (CF, art. 1º, III e IV) e do dever do Estado em proporcionar as condições necessárias para a harmônica integração social do condenado, objetivo principal da execução penal, nos termos do artigo 1º da LEP (Lei nº 7.210/84). O início do efetivo exercício do cargo ficará condicionado ao regime da pena ou à decisão judicial do juízo de execuções, que analisará a compatibilidade de horários.
+
+> [!tip]- Lupa: quando o aprovado tem direito de ser nomeado
+> - **A ideia em uma frase:** dentro das vagas, sempre; fora delas, só se a Administração passar alguém na frente dele.
+> - **Passo a passo:** (1) está dentro das vagas do edital? → tem direito, no momento que a Administração escolher, até o fim da validade; (2) nomearam alguém pior colocado? → tem direito (Súmula 15); (3) surgiram vagas ou abriram concurso novo? → só tem direito se houver preterição arbitrária e imotivada; (4) houve fato excepcional e motivado, ou extinção dos cargos pelo limite prudencial antes do fim da validade? → o direito cede.
+> - **O erro clássico:** "aprovado dentro das vagas tem mera expectativa de direito"; "nova vaga, por si, gera direito ao cadastro de reserva"; "nomeação tardia por decisão judicial gera indenização".
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Agentes Públicos e Concurso Público (art. 37)]]: o texto da CF sobre o concurso.
+> - [[P1 - Direito Administrativo#Disposições preliminares, concurso e requisitos de investidura (arts. 1º a 12)]]: os requisitos da Lei 8.112 (gozo dos direitos políticos, art. 5º, II).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Agentes Públicos)
+> - FGV, CVM 2024 Analista → condenada em livramento condicional, eliminada por falta de direitos políticos: a suspensão **não impede** a nomeação e posse (gab. E, p. 249); MP-GO 2024 Promotor → Jaime pode ser nomeado e empossado; o exercício depende do regime da pena (gab. C, p. 236).
+> - FGV, TJ-CE 2019 → aprovado dentro das vagas não convocado na validade: **direito subjetivo** à nomeação (boa-fé e segurança jurídica) (gab. D, p. 254).
+> - FGV, ENAM 2024 → a **incorreta** era "é constitucional o desempate por tempo de serviço no ente" (ADI 5358); as corretas: psicotécnico só por lei, estrangeiros na forma da lei, subsídio para membros de Poder (gab. A, p. 209–210).
+> - FGV, ENAM 2025 → tese certa: é inconstitucional vedar a posse de aprovado com doença grave **sem sintoma incapacitante**; errada: a não homologação na heteroidentificação elimina também da ampla concorrência (gab. C, p. 214).
+> - FGV, TJ-MT 2024 Juiz → comissionado efetivado sem concurso: **não há prescrição nem decadência** para anular (gab. E, p. 205).
+> - FGV, ALEP 2024 Procurador → emenda estadual que leva empregados concursados de estatal extinta para o quadro estatutário: **inconstitucional** (concurso, isonomia, moralidade, impessoalidade) (gab. B, p. 232).
+> - FGV, TJ-GO 2025 → estabilidade após 3 anos é para os aprovados em concurso para cargo efetivo; erradas: concurso só para cargo efetivo, vedado processo seletivo para temporário, concurso também para comissão (gab. D, p. 207); Abreu e Lima 2024 → só o **cargo efetivo** exige concurso e dá estabilidade (gab. E, p. 226).
+> - FGV, Caruaru 2015 → a investidura depende de concurso de provas ou de provas e títulos, conforme a natureza e a complexidade do cargo (gab. E, p. 266).
+> - FGV, PC-MG 2025 Delegado (princípios) → certa: símbolo religioso em prédio público, como tradição cultural, não viola a laicidade; errada: remarcar o teste físico da candidata grávida viola a isonomia (gab. E, p. 217).
+
     
 ### Criação, Transformação e Extinção de Cargos Públicos
 - [ ] status [dom:: 2] [peso:: 2]
@@ -6551,16 +7652,213 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 >
 > d) as atribuições dos cargos em comissão devem estar descritas, de forma clara e objetiva, na própria lei que os instituir.
 
+- **Livre nomeação e livre exoneração:** o cargo em comissão dispensa concurso (art. 37, II); a exoneração não é pena, independe de processo, contraditório e até de motivação; o vínculo é precário, sem estabilidade (Estratégia, Agentes Públicos, p. 81).
+- **Função de confiança × cargo em comissão (art. 37, V):** a <mark>função de confiança</mark> só pode ser exercida por **servidor ocupante de cargo efetivo**; o cargo em comissão pode ser ocupado por qualquer pessoa, mas a lei fixa um **percentual mínimo** a ser provido por servidores de carreira; ambos só para direção, chefia e assessoramento (p. 86).
+- **Nepotismo (SV 13, p. 87–89):** veda nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade **até o 3º grau** da autoridade nomeante ou de servidor da mesma pessoa jurídica em cargo de direção, chefia ou assessoramento, para cargo em comissão, de confiança ou função gratificada, incluído o **nepotismo cruzado** (designações recíprocas). Alcança só comissão e confiança: parente **aprovado em concurso** para cargo efetivo pode ser nomeado (ADI 524). Em regra não alcança cargos **políticos**, salvo fraude ou falta manifesta de qualificação. Lei sobre nepotismo não é de iniciativa exclusiva do Executivo; a Lei 14.230/2021 tornou o nepotismo ato de improbidade (p. 88–89).
+- **Controle interno:** o chefe do controle interno municipal exerce função técnica e deve ser **servidor efetivo** (RE 1.264.676) (questão p. 219).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Agentes Públicos)
+> - FGV, CNU 2025 → depois da EC 19/1998, o **percentual mínimo** de cargos em comissão ocupados por servidores de carreira é fixado em lei (gab. C, p. 198); TCE-PA 2024 → cargos em comissão não podem superar o número de efetivos do ente (Tema 1010) (gab. D, p. 228).
+> - FGV, MACAEPREV 2024 Auditoria → lei que permite nomear o primo, sem vínculo, chefe da Controladoria: **inconstitucional**, o cargo é de efetivo concursado (gab. D, p. 219).
+> - FGV, TJ-CE 2019 → diretora em **função de confiança** é necessariamente servidora de **cargo efetivo** (gab. A, p. 253); Paulínia 2015 e TJ-RO 2015 → funções de confiança só por ocupantes de cargo efetivo (gab. E, p. 264; gab. C, p. 273).
+> - FGV, ALE-RJ 2016 → sem concurso, só a nomeação direta para **cargo em comissão** (gab. A, p. 263).
+> - FGV, MP-RJ 2016 (adaptada) → efetivo do MP não pode ocupar ao mesmo tempo cargo em comissão no Judiciário, outra estrutura administrativa (gab. B, p. 269).
+
+### Greve, sindicalização e contratação temporária (art. 37, VI, VII e IX)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Sindicalização (art. 37, VI):** garantida ao servidor **civil**; vedada ao militar (art. 142, § 3º, IV). Mandato sindical não é mandato eletivo: cada ente define em lei se o afastamento é com ou sem remuneração, e as duas soluções são constitucionais (Estratégia, Agentes Públicos, p. 94).
+- **Greve (art. 37, VII):** exercida nos termos de lei específica, ainda não editada; o STF manda aplicar a **Lei 7.783/1989** enquanto durar a omissão, com regime mais severo para serviços essenciais (MI 708) (p. 95–96). Servidores civis podem fazer greve; **policiais civis e demais da segurança pública não podem** (STF); militares, pela CF, também não (p. 97).
+- **Desconto dos dias parados (Tema 531):** é um <mark>dever</mark> da Administração, porque o vínculo fica suspenso; admite **compensação por acordo**; é incabível se a greve foi provocada por **conduta ilícita** do poder público, como atraso de salário (p. 97–98).
+- **Temporários (art. 37, IX):** a lei de cada ente define os casos; interpretação restritiva; os cinco requisitos do STF estão no Tema 612 (nota, `### Funções, Cargos e Empregos Públicos`); é vedada lei com hipóteses genéricas ou para serviço ordinário permanente, salvo necessidade em si temporária (licença-maternidade, surto de doença) (p. 104–105). O temporário exerce **função**, sem cargo nem emprego, e é agente público (questão p. 244).
+
+> [!quote]- Texto literal: Tema 531 do STF (como transcrito no PDF Agentes Públicos, p. 97)
+> A administração pública deve proceder ao desconto dos dias de paralisação decorrentes do exercício do direito de greve pelos servidores públicos, em virtude da suspensão do vínculo funcional que dela decorre, permitida a compensação em caso de acordo. O desconto será, contudo, incabível se ficar demonstrado que a greve foi provocada por conduta ilícita do poder público.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Funções, Cargos e Empregos Públicos]]: os Temas 916, 551 e 612 dos temporários.
+> - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: o texto do art. 37, VI, VII e IX.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Agentes Públicos)
+> - FGV, DPE-RJ 2018 → greve sem conduta ilícita do Município: aceitar a compensação, porque o **desconto é devido** e o acordo é permitido (gab. B, p. 256).
+> - FGV, CGM Cuiabá 2025 Auditor → lei estadual que contrata professores sem concurso por até 12 meses, até o novo concurso: **constitucional**, necessidade temporária com prazo determinado (gab. B, p. 197).
+> - FGV, TCE-PA 2024 → enfermeira contratada temporariamente numa epidemia: é **agente público**, sem cargo ou emprego, porque exerce função pública (gab. E, p. 244).
+> - FGV, Florianópolis 2014 (adaptada) → "vedada, em qualquer caso, a contratação temporária": **errado** (p. 277).
+
+### Acumulação e mandato eletivo (arts. 37, XVI e XVII, e 38)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Regra e alcance:** é vedada a acumulação **remunerada**; a vedação abrange cargos, empregos e funções em toda a Administração direta e indireta, inclusive subsidiárias e sociedades controladas (art. 37, XVII). Atividade gratuita, como a de mesário, não conta (Estratégia, Agentes Públicos, p. 114–115).
+- **Exceções (art. 37, XVI):** com **compatibilidade de horários** e no máximo **dois** vínculos: dois de professor; <mark>um de professor com outro técnico ou científico</mark>; dois privativos de profissionais de saúde com profissão regulamentada. O teto incide sobre cada cargo, sem somar (p. 116). Não há hipótese de dois cargos técnicos ou de três cargos (p. 116).
+- **Proventos + remuneração:** aposentado por regime próprio só acumula proventos com cargo que seria acumulável na atividade, com **mandato eletivo** ou com **cargo em comissão**; quem se aposentou pelo RGPS pode ocupar qualquer cargo (p. 119–121); mais de uma aposentadoria de regime próprio só nos cargos acumuláveis (art. 40, § 6º) (p. 121).
+- **Mandato eletivo (art. 38, p. 121–122):**
+  - Federal, estadual ou distrital → **afastado** do cargo, recebe pelo mandato.
+  - **Prefeito** → afastado, mas **pode optar** pela remuneração.
+  - **Vereador** → com compatibilidade de horários, <mark>acumula e recebe as duas</mark>; sem ela, como o prefeito (afastado, com opção).
+  - Afastado, o tempo conta para todos os efeitos, **exceto promoção por merecimento**.
+
+> [!tip]- Lupa: o servidor foi eleito, e agora?
+> - **A ideia em uma frase:** só o vereador pode ficar nos dois; o prefeito escolhe o salário; os demais só recebem o do mandato.
+> - **Passo a passo:** (1) qual mandato? federal, estadual ou distrital → afastado, sem opção; (2) prefeito → afastado, com opção; (3) vereador → olhe o horário: compatível, acumula as duas remunerações; incompatível, afastado com opção; (4) em todo afastamento, o tempo conta, menos para promoção por merecimento.
+> - **O erro clássico:** dar opção de remuneração ao deputado; afastar o vereador com horário compatível; contar o tempo para promoção por merecimento.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)]]: o texto da CF.
+> - [[P1 - Direito Administrativo#Acumulação e responsabilidades (arts. 118 a 126-A)]] e [[P1 - Direito Administrativo#Rito sumário: acumulação, abandono e inassiduidade (arts. 133 e 140)]]: como a Lei 8.112 trata e apura a acumulação.
+> - [[P1 - Direito Administrativo#Remoção e mandato (arts. 36 e 94)]]: o art. 94 da Lei 8.112 repete o art. 38.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Agentes Públicos)
+> - FGV, TJ-RR 2024 → com compatibilidade, cabe acumular **dois cargos de professor**; erradas: professor com dois de médico, três de médico, dois da área de educação, médico com técnico (gab. C, p. 202).
+> - FGV, Salvador 2019 Guarda (engenheiro de radiação), CM Salvador 2017 (engenheira nuclear) e Niterói 2015 (contador) → cargo técnico só acumula com **um de professor** (gab. B, p. 255; gab. C, p. 259; gab. C, p. 265); CM Salvador 2017 → professor acumula com outro de professor ou técnico ou científico (gab. D, p. 258).
+> - FGV, TCE-RR 2025 → empregado de empresa pública com cargo estatutário, e advogado de SEM que é procurador do Município: **ambas irregulares** (gab. A, p. 211); TRF1 2024 → empregado de SEM que não recebe recursos públicos não pode ter outro emprego em SEM: **vedada** (gab. A, p. 224); TRF1 2024 → nem a técnica judiciária nem o advogado de SEM acumulam com outro cargo de **advogado** (gab. B, p. 243).
+> - FGV, PGE-RO 2015 → a acumulação só é possível nas hipóteses **do texto constitucional**, não da lei (gab. C, p. 264).
+> - FGV, MP-RJ 2025 → servidor estadual eleito **prefeito**: afastado, **pode optar** pela remuneração (gab. A, p. 205).
+> - FGV, CM Salvador 2017 → servidor eleito **vereador** com horários compatíveis recebe as vantagens do cargo e a remuneração do mandato (gab. D, p. 257; a mesma questão se repete na p. 260); SMF Niterói 2015 → idem (gab. B, p. 272); CM Salvador 2017 → vereador com horários **incompatíveis** (8h–18h × 8h–12h): afastado, com opção (gab. A, p. 260).
+> - FGV, CM Salvador 2017 → eleita **deputada federal**: afastada do cargo municipal, sem receber a remuneração dele (gab. A, p. 259); MP-RJ 2016 → afastado para o mandato, o tempo conta para tudo, **exceto promoção por merecimento** (gab. D, p. 268).
+
+### Remuneração e subsídio (arts. 37, X a XV e XVIII, e 39)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Espécies (p. 124–125):** remuneração ou vencimentos (vencimento básico + vantagens) para servidores; **subsídio** em parcela única, vedado somar gratificação, adicional, abono, prêmio ou verba de representação, <mark>obrigatório para membros de Poder, mandatários, Ministros e Secretários</mark> (art. 39, § 4º) e facultativo para servidores de carreira (art. 39, § 8º); salário para empregados; proventos para aposentados (Estratégia, Agentes Públicos, p. 125). Os policiais da segurança pública recebem por subsídio (art. 144, § 9º) (p. 130). O subsídio não abrange as parcelas **indenizatórias** (questão p. 238).
+- **Fixação por lei específica (art. 37, X):** cada Poder tem a sua iniciativa; o subsídio de deputados federais, senadores, Presidente, Vice e Ministros é fixado por **decreto legislativo**. Vencimento não se fixa por convenção coletiva (Súmula 679 do STF). Critérios do art. 39, § 1º: natureza, grau de responsabilidade e complexidade dos cargos, requisitos para a investidura e peculiaridades dos cargos (p. 127–128).
+- **Revisão geral anual:** sempre na mesma data e sem distinção de índices; repõe a inflação, não é aumento; projeto de iniciativa do **chefe do Executivo** de cada ente, para todos os Poderes. O Judiciário <mark>não pode</mark> obrigar o envio do projeto, conceder indenização pela falta de revisão nem fixar o índice; basta o Executivo explicar de forma fundamentada por que não propôs (RE 565.089, Tema 19; RE 843.112, Tema 624) (p. 128–129).
+- **Teto (art. 37, XI):** teto geral = subsídio dos Ministros do STF; subtetos: Prefeito nos Municípios; nos Estados e no DF, Governador (Executivo), deputados estaduais e distritais (Legislativo) e desembargadores do TJ (Judiciário, até 90,25% do STF), este também para MP, Procuradores e Defensores (p. 132–133). ⚠️ Procurador municipal tem como teto o subsídio de **desembargador**, não o do Prefeito (Tema 510) (questão p. 220).
+- **Isonomia e vinculação:** os vencimentos do Legislativo e do Judiciário não podem superar os do Executivo (art. 37, XII); é vedada a vinculação ou equiparação de espécies remuneratórias (XIII); acréscimos não se computam para acréscimos ulteriores (XIV); o Judiciário não aumenta vencimentos sob fundamento de isonomia (p. 138–142; questão p. 261).
+- **Irredutibilidade (art. 37, XV):** protege o **total** da remuneração; não há direito adquirido a regime jurídico, e a composição pode mudar se o total for mantido (RE 596.542) (p. 143). É inconstitucional reduzir a remuneração de cargo em comissão ou função de confiança **ocupados** (p. 145).
+- **Precedência do fisco (art. 37, XVIII):** a administração fazendária e seus servidores fiscais têm, dentro de suas áreas de competência e jurisdição, **precedência** sobre os demais setores administrativos (p. 145; questão p. 270).
+
+> [!tip]- Lupa: a revisão geral na prova da RFB de 2023
+> - **A ideia em uma frase:** o Prefeito que não manda o projeto de revisão não gera indenização; ele só tem de explicar por que não mandou.
+> - **Passo a passo:** (1) há omissão na revisão? → sim, mas não gera direito subjetivo a indenização (Tema 19); (2) o juiz fixa o índice para repor a inflação? → não (Tema 624); (3) o que se exige do Executivo? → pronunciamento fundamentado das razões.
+> - **O erro clássico:** tratar a omissão como responsabilidade civil objetiva; deixar o Judiciário fixar o índice; ler a revisão como aumento.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: o texto do art. 39.
+> - [[P1 - Direito Administrativo#Vencimento, remuneração e vantagens (arts. 40 a 50)]]: o vencimento e a remuneração na Lei 8.112.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Agentes Públicos)
+> - **FGV, Analista Tributário da RFB 2023** → sindicato pede indenização por 6 anos sem revisão geral e que o juiz fixe o índice: a omissão **não gera indenização**, mas o Executivo deve se pronunciar fundamentadamente (gab. C, p. 250–251).
+> - FGV, Vitória 2024 Procurador → procuradores da autarquia e da direta: iniciativa da remuneração é do **Prefeito**, que não é obrigado a fixá-la acima do seu subsídio; errada: teto do Prefeito para um deles (o teto é o do desembargador, Tema 510) (gab. D, p. 220–221).
+> - FGV, Vitória 2024 Auditor → acréscimos pecuniários **não se computam** para acréscimos ulteriores; erradas: vedado subsídio a servidor de carreira, equiparação entre Poderes permitida (gab. C, p. 223).
+> - FGV, PC-SC 2024 Delegado → a remuneração dos policiais da segurança pública **deve ser subsídio**; erradas: fixação por decreto, irredutibilidade só de agentes políticos (gab. B, p. 237); TCE-GO 2024 → o subsídio **não abarca as parcelas indenizatórias** (gab. E, p. 238).
+> - FGV, TJ-AL 2017 → o Judiciário **não aumenta** vencimentos por isonomia (gab. E, p. 261); Canaã dos Carajás 2025 → **não** é critério do art. 39, § 1º: "a formação e as experiências anteriores de cada servidor" (gab. D, p. 208).
+> - FGV, Niterói 2015 Fiscal de Tributos → a administração fazendária e seus servidores fiscais têm **precedência** sobre os demais setores, na forma da lei (gab. B, p. 270).
+
+### Estabilidade, vitaliciedade e aposentadoria compulsória (arts. 40 e 41)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Estabilidade (art. 41):** exige (i) **cargo efetivo**, provido por concurso; (ii) **3 anos de efetivo exercício**; (iii) aprovação em **avaliação especial de desempenho** por comissão (art. 41, § 4º) (Estratégia, Agentes Públicos, p. 170). A EC 19/1998 elevou o prazo de 2 para 3 anos; o STF fixou que o art. 41 é autoaplicável e que o estágio probatório passou a 36 meses, embora a Lei 8.112 ainda fale em 24 (p. 171). O estágio vale para **cada cargo**; a estabilidade é adquirida **no serviço público** (p. 171). Comissionado e empregado público não têm estabilidade.
+- **Perda do cargo do estável:** sentença judicial transitada em julgado; processo administrativo com ampla defesa; **avaliação periódica de desempenho, na forma de lei complementar** (art. 41, § 1º); excesso de despesa com pessoal (art. 169, § 4º), só depois de cortar pelo menos **20%** das despesas com comissão e confiança e exonerar os não estáveis (p. 172–173).
+- **Vitaliciedade:** magistrados, membros do MP e ministros e conselheiros dos Tribunais de Contas; o cargo só se perde por <mark>sentença judicial transitada em julgado</mark>; não cabem PAD, avaliação periódica nem excesso de despesa (p. 175).
+- **Aposentadoria compulsória:** aos **75 anos**, em todos os entes (LC 152/2015), com proventos proporcionais ao tempo de contribuição; é de pleno direito (p. 160). Notários e registradores não se submetem a ela (RE 647.827) (questão p. 222).
+- **Mesmo sem estabilidade:** a demissão de servidor em estágio exige processo com contraditório e ampla defesa (questão p. 235).
+
+**Efetividade, estabilidade e vitaliciedade** (síntese do PDF, p. 170–175)
+
+| Garantia | Quem tem | Como se adquire | Como se perde o cargo |
+| --- | --- | --- | --- |
+| Efetividade | Cargo de provimento efetivo | Concurso público | – |
+| Estabilidade | Servidor efetivo | 3 anos de exercício + avaliação especial | Sentença transitada, PAD, avaliação periódica (LC), excesso de despesa |
+| Vitaliciedade | Magistratura, MP, Tribunais de Contas | Na forma da CF para cada carreira | Só sentença transitada em julgado |
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: o texto do art. 41 e o art. 40.
+> - [[P1 - Direito Administrativo#Estágio probatório e estabilidade (arts. 20 a 22)]]: o estágio na Lei 8.112 (24 meses no texto, 36 na prática).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Agentes Públicos)
+> - FGV, TJ-AP 2024 Técnico → com 2 anos de exercício, ainda **não é estável**; a empregada de empresa pública de atividade econômica, nem com 5 anos, por causa do regime (gab. E, p. 233).
+> - FGV, TJ-AP 2024 TI → servidora demitida antes da estabilidade, com contraditório: o contraditório é **indispensável mesmo sem estabilidade** (gab. E, p. 235).
+> - FGV, Câmara dos Deputados 2023 Contador → perder o cargo por avaliação periódica exige **lei complementar** (gab. A, p. 248); Niterói 2015 Fiscal de Posturas e DPE-RJ 2014 → o estável pode perder o cargo por **avaliação periódica, na forma de LC**, com ampla defesa (gab. C, p. 271; gab. C, p. 277).
+> - FGV, MP-AL 2018 → estabilidade após **3 anos** de efetivo exercício e aprovação da comissão de avaliação (gab. B, p. 256–257); TCE-PA 2024 → a estabilidade vem com o concurso para servidor de carreira de **autarquia**, não para emprego em empresa pública nem para serviço social autônomo (gab. C, p. 246).
+> - FGV, Vitória 2024 Procurador → não se aposentam compulsoriamente os **tabeliães e notários** (gab. C, p. 222).
+
+
 
 
 ## - Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).
 - [ ] status [dom:: 2] [peso:: 2]
+
+### Disposições preliminares, concurso e requisitos de investidura (arts. 1º a 12)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Âmbito:** lei federal, só para a União; alcança servidores estatutários da **direta, autarquias e fundações públicas**. Não alcança empresas públicas e SEM (CLT), militares (estatuto próprio) nem temporários (lei própria) (Estratégia, Lei 8.112 Parte 1, p. 3–5).
+- **Vínculo legal, não contratual:** o regime muda quando a lei muda; <mark>não há direito adquirido a regime jurídico</mark> (STF, MS 28.433 AgR/PB: alterar a jornada não viola direito), ressalvado o direito adquirido já incorporado (p. 3–4).
+- **Servidor** é a pessoa legalmente investida em **cargo público** (art. 2º). Cargo: conjunto de atribuições e responsabilidades, criado por lei, com denominação própria e vencimento pago pelos cofres públicos, de provimento efetivo ou em comissão (art. 3º). Comissionado também é estatutário. Vedado o serviço gratuito, salvo previsão legal (art. 4º) (p. 4).
+- **Concurso:** de provas ou de provas e títulos, em até duas etapas; inscrição condicionada ao pagamento, salvo isenções do edital (art. 11). <mark>Validade de até 2 anos, prorrogável uma vez por igual período</mark>; edital no DOU e em jornal de grande circulação; não se abre novo concurso com aprovado de concurso anterior ainda válido (art. 12, §§ 1º e 2º) (p. 5).
+- **Requisitos básicos (art. 5º):** nacionalidade brasileira, gozo dos direitos políticos, quitação militar e eleitoral, escolaridade exigida, **18 anos** e aptidão física e mental. Outros requisitos **só por lei** (§ 1º): Súmula 14 do STF (idade por ato administrativo, não) e SV 44 (psicotécnico só por lei) (p. 6).
+  - **Estrangeiro:** a CF admite "na forma da lei" (art. 37, I, norma de eficácia limitada); a Lei 8.112 só permite em **universidades e instituições de pesquisa** federais (art. 5º, § 3º) (p. 6–8).
+  - **Pessoa com deficiência:** <mark>até 20% das vagas</mark> (p. 7). Provimento por ato da autoridade de cada Poder (art. 6º); investidura com a **posse** (art. 7º).
+
+> [!quote]- Texto literal: Súmula 14 do STF e SV 44 (como transcritas no PDF Lei 8.112 Parte 1, p. 6)
+> **Súmula 14/STF.** Não é admissível, por ato administrativo, restringir, em razão da idade, inscrição em concurso para cargo público.
+> **SV 44.** Só por lei se pode sujeitar a exame psicotécnico a habilitação de candidato a cargo público.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Funções, Cargos e Empregos Públicos]]: cargo, emprego e função no `##` de Agentes públicos.
+> - [[P1 - Direito Administrativo#Criação, Transformação e Extinção de Cargos Públicos]]: o cargo nasce por lei.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 1)
+> - FGV, DNIT 2024 → conceito de servidor: pessoa legalmente investida em **cargo** público (não em função ou emprego) (gab. C, p. 63 e 67).
+> - FGV, DNIT 2024 → requisito básico: **nacionalidade brasileira**; erradas: pós-graduação, 16 anos, "obrigações sociais", inaptidão (gab. A, p. 62 e 68).
+> - FGV, SES-MT 2024 → reserva para pessoas com deficiência: **20%** (gab. D, p. 59).
+> - FGV, CM-SP 2023 Procurador → lei municipal com bônus de 10% ao candidato nascido no município e veto perpétuo ao condenado por improbidade: **ambas inconstitucionais** (isonomia, ADI 7.458; vedação de pena de caráter perpétuo) (gab. E, Lei 8.112 Parte 3, p. 75–76).
+
+### Formas de provimento, nomeação e promoção (arts. 8º a 10 e 17; SV 43)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Sete formas (art. 8º):** nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução (p. 9).
+  - <mark>A nomeação é a única forma de provimento originário</mark> (sem vínculo anterior que a explique; continua originária mesmo para quem já é servidor). As outras seis são **derivadas** (p. 9–12).
+  - Reintegração, aproveitamento e recondução estão na CF (art. 41, §§ 2º e 3º); promoção, readaptação e reversão só na lei (p. 10).
+- **SV 43:** caíram a **ascensão** e a **transferência** (Lei 9.527/1997; ADI 837), e também a transposição e a ascensão funcional, porque levam a cargo fora da carreira sem concurso. A readaptação e o aproveitamento também mudam o servidor de cargo, mas têm justificativa (limitação física, cargo extinto) e base legal ou constitucional, e o STF nunca os derrubou (p. 10–11).
+- **Classificação (Bandeira):** **vertical** (promoção), **horizontal** (readaptação) e **por reingresso** (reversão, aproveitamento, reintegração, recondução) (p. 11).
+- **Nomeação (art. 9º):** em caráter efetivo (cargo isolado ou de carreira, com concurso) ou em comissão, **inclusive interina**, para cargo de confiança vago; o comissionado pode ser nomeado interinamente para outro cargo de confiança, optando por uma remuneração (p. 11 e 24–25). É ato unilateral: gera ao nomeado só o **direito à posse**, sem obrigação de tomá-la (p. 12).
+  - **Direito à nomeação:** aprovado **dentro das vagas** tem direito subjetivo; a Administração só se exime em situação **superveniente, imprevisível, grave e necessária** (p. 12–13). Fora das vagas, não, salvo **preterição da ordem** (Súmula 15 do STF) ou **preterição arbitrária e imotivada** quando surgem vagas ou novo concurso na validade do anterior (p. 13).
+- **Promoção:** provimento derivado **vertical**, dentro da mesma carreira (antiguidade e merecimento). ⚠️ Não confundir com **ascensão** (inconstitucional) nem com **progressão** (só aumento de padrão, sem mudar de cargo, que não é provimento). A lei não a conceitua; ela não interrompe o tempo de exercício, contado no novo posicionamento a partir da publicação do ato (art. 17). Escolas de governo: cursos como requisito de promoção (CF, art. 39, § 2º) (p. 14–15).
+
+> [!quote]- Texto literal: SV 43; Súmula 15 do STF; Lei 8.112, art. 9º (como transcritos no PDF Lei 8.112 Parte 1, p. 10, 13 e 25)
+> **SV 43.** É inconstitucional toda modalidade de provimento que propicie ao servidor investir-se, sem prévia aprovação em concurso público destinado ao seu provimento, em cargo que não integra a carreira na qual anteriormente investido.
+> **Súmula 15/STF.** Dentro do prazo de validade do concurso, o candidato aprovado tem direito à nomeação, quando o cargo for preenchido sem observância da classificação.
+> **Art. 9º** A nomeação far-se-á:
+> I - em caráter efetivo, quando se tratar de cargo isolado de provimento efetivo ou de carreira;
+> II - em comissão, inclusive na condição de interino, para cargos de confiança vagos.
+> Parágrafo único. O servidor ocupante de cargo em comissão ou de natureza especial poderá ser nomeado para ter exercício, interinamente, em outro cargo de confiança, sem prejuízo das atribuições do que atualmente ocupa, hipótese em que deverá optar pela remuneração de um deles durante o período da interinidade.
+
+> [!tip]- Lupa: qual provimento é?
+> - **A ideia em uma frase:** pergunte de onde o servidor vem e por que mudou; cada causa tem um nome só.
+> - **Passo a passo:** sem vínculo que explique → **nomeação**; sobe na mesma carreira → **promoção**; limitação física ou mental → **readaptação**; estava **aposentado** → **reversão**; estava em **disponibilidade** → **aproveitamento**; teve a **demissão invalidada** → **reintegração**; volta ao **cargo anterior** (reprovou ou desistiu do estágio em outro cargo, ou o antigo titular foi reintegrado) → **recondução**.
+> - **O erro clássico:** trocar reversão (aposentado) por reintegração (demitido); chamar de recondução o retorno do disponível (é aproveitamento); listar ascensão, transferência ou cessão como provimento.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Aproveitamento, reintegração e recondução (arts. 28 a 32; CF, art. 41, §§ 2º e 3º)]], [[P1 - Direito Administrativo#Readaptação (art. 24)]] e [[P1 - Direito Administrativo#Provimento: reversão (art. 25)]]: cada forma derivada no seu `###`.
+> - [[P1 - Direito Administrativo#Vacância (arts. 33 a 35)]]: promoção e readaptação também são vacância.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 1)
+> - FGV, TJ-AM 2013 → provimento efetivo que depende de concurso, na ordem e na validade = **nomeação** (gab. E, p. 80); TRE-PA 2010 → são formas de provimento: **nomeação e promoção** (erradas trazem ascensão, transferência, cessão) (gab. A, p. 82).
+> - FGV, IBGE 2017 → certa: a readaptação; erradas: nomeação como derivada, "só a reintegração dispensa concurso", exoneração só judicial ou por sindicância, recondução do aposentado por invalidez (gab. E, p. 72).
+> - FGV, TCE-SE 2015 → certa: provimento por **reingresso do aposentado** quando insubsistentes os motivos da aposentadoria; errada: "transposição de carreira" (gab. D, p. 78).
+> - FGV, TRT-24 2025 Técnico → mudança de **classe** na carreira = **promoção**, não progressão (gab. A, p. 52).
+> - FGV, SES-MT 2024 → definição certa: a da **readaptação**; erradas trocam reversão, reintegração e recondução (gab. A, p. 60).
+> - FGV, OAB 2010 (adaptada) → detetives desviados para funções de delegado não se efetivam: SV 43 (gab. B, p. 87).
+> - FGV, SEAD-AP 2010 Auditor da Receita → retorno do aposentado e retorno do estável ao cargo anterior = **reversão e recondução** (gab. C, p. 81).
+
+### Readaptação (art. 24)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceito:** investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a **limitação** que sofreu na capacidade física ou mental, verificada em **inspeção médica** (art. 24) (p. 15).
+- **Como:** em cargo de **atribuições afins**, respeitados habilitação, nível de escolaridade e <mark>equivalência de vencimentos</mark>; sem cargo vago, exerce **como excedente** até haver vaga (§ 2º). Não sobe nem desce: é provimento **horizontal** (p. 11 e 15).
+- **Limite:** julgado **incapaz** para a readaptação, é **aposentado** (§ 1º) (p. 15).
+- ⚠️ Só se readapta quem **já é servidor**: candidato julgado inapto na inspeção anterior à posse não toma posse nem é readaptado (art. 14) (FUB 2014, p. 22–23). A limitação não precisa ter nexo com o serviço (IBGE 2016).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Formas de provimento, nomeação e promoção (arts. 8º a 10 e 17; SV 43)]]: a readaptação é também forma de vacância.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 1)
+> - FGV, CVM 2024 Analista → servidor com perda de mobilidade, sem invalidez, passa a atividades compatíveis com escolaridade e vencimento equivalentes = **readaptação** (gab. D, p. 56 e 66).
+> - FGV, IBGE 2016 Auditoria → acidente de parapente nas férias: será **readaptado** (cargo compatível, respeitada a habilitação); errado exonerar por falta de nexo com o serviço (gab. D, p. 76).
+> - FGV, CGE-PB 2024 (LC estadual 58/2003, resolvida pela Lei 8.112) → auditora estável com restrições, sem aposentadoria: **readaptação** em cargo afim, com habilitação, escolaridade e vencimentos equivalentes (gab. B, p. 64–65).
+
 
 ### Provimento: reversão (art. 25)
 - [ ] status [dom:: 0] [peso:: 2]
 - **Conceito:** reversão é o <mark style="background:#fff88f">retorno à atividade de servidor aposentado</mark>, em duas hipóteses: (I) **invalidez**, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria; (II) **interesse da administração**, desde que, cumulativamente, o servidor tenha **solicitado**, a aposentadoria tenha sido **voluntária**, ele fosse **estável** na atividade, a aposentadoria tenha ocorrido nos **cinco anos** anteriores ao pedido e haja **cargo vago** (Lei 8.112/1990, art. 25, I e II; Planalto).
 - **Onde e como volta:** no <mark style="background:#fff88f">mesmo cargo ou no cargo resultante de sua transformação</mark> (§ 1º); na invalidez, com o cargo provido, exerce as atribuições **como excedente** até abrir vaga (§ 3º); no interesse da administração, recebe a remuneração do cargo, com as vantagens pessoais que tinha (§ 4º), e só terá proventos pelas regras atuais se ficar **pelo menos cinco anos** no cargo (§ 5º) (Lei 8.112/1990, art. 25, §§ 1º a 5º; Planalto).
 - ⚠️ **Pegadinha (caderno C04 DADM, Q7):** "reversão não pode ser a pedido" (no interesse da administração ela depende do pedido); "precisa do cargo vago na invalidez" (fica como excedente); "dispensa a estabilidade" (é exigida).
+- **De ofício × a pedido** (Estratégia, Lei 8.112 Parte 1, p. 15–16): a reversão por invalidez é **vinculada** para o servidor e para a Administração, não exige estabilidade nem cargo vago; a "no interesse da administração" é a **pedido** e **discricionária**, só para quem era estável, com cargo vago.
+- ⚠️ **Limite de idade:** <mark>não há reversão para quem já tem 70 anos</mark> (art. 27). A compulsória passou a 75 anos (LC 152/2015), mas o PDF entende que o limite da reversão continua em 70 até lei nova (p. 16–17 e 21).
+- A reversão a pedido só recalcula os proventos se o servidor ficar pelo menos 5 anos no cargo (§ 5º); o tempo em exercício conta para a nova aposentadoria (§ 2º) (p. 16).
 
 > [!quote]- Texto literal: art. 25 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
 > Art. 25. Reversão é o retorno à atividade de servidor aposentado:
@@ -6581,11 +7879,122 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!info]- Ponte
 > - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Promoção e provimento derivado (arts. 36 a 55)]]: o provimento derivado no Estatuto do RS (a prova é estadual).
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 1)
+> - FGV, TRT-24 2025 Polícia Judicial → estável, aposentado voluntariamente há 2 anos, pede para voltar, há vaga e interesse = **reversão** (gab. E, p. 53).
+> - FGV, IBGE 2016 PAD → junta declara insubsistentes os motivos da invalidez = **reversão**, no mesmo cargo ou no resultante de transformação (gab. C, p. 75); OAB 2014 → mesmo caso, gab. B (p. 85); TJ-PI 2015 → reversão "pode ocorrer quando insubsistentes os motivos da aposentadoria por invalidez" (gab. D, p. 76).
+> - FGV, TJ-MS 2024 → aposentada por incapacidade recupera-se: **reversão**; erradas: ato jurídico perfeito e definitivo, aproveitamento, readaptação, recondução (gab. C, p. 57).
+> - FGV, AL-TO 2024 Procurador → ⚠️ aposentadoria **declarada ilegal** e servidor de volta ao cargo = **reversão**, segundo a FGV; e quem volta ao cargo de origem pela reintegração do titular = recondução (gab. C, p. 61–62).
+
+### Aproveitamento, reintegração e recondução (arts. 28 a 32; CF, art. 41, §§ 2º e 3º)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Aproveitamento:** retorno do servidor **em disponibilidade** (cargo extinto ou declarado desnecessário, CF, art. 41, § 3º, com remuneração proporcional ao tempo de serviço), em cargo de atribuições e vencimentos **compatíveis** com o anterior (art. 30). Só para o **estável**. É <mark>vinculado para os dois lados</mark>: havendo vaga, a Administração aproveita; se o servidor não entrar em exercício no prazo, o aproveitamento fica sem efeito e a disponibilidade é **cassada**, salvo doença comprovada por junta médica (art. 32), e a cassação é penalidade (art. 127, IV) (Estratégia, Lei 8.112 Parte 1, p. 17).
+- **Reintegração:** quando a **demissão é invalidada**, por decisão **judicial ou administrativa**, o servidor volta ao cargo de origem ou ao resultante de sua transformação, <mark>com ressarcimento de todas as vantagens</mark> (CF, art. 41, § 2º; art. 28) (p. 17).
+  - Cargo **extinto** → fica em **disponibilidade** até o aproveitamento (art. 28, § 1º).
+  - Cargo **ocupado** → o ocupante é reconduzido ao cargo de origem, **sem indenização**, aproveitado em outro cargo ou posto em disponibilidade (art. 28, § 2º; na CF, "se estável") (p. 18).
+  - ⚠️ A lei fala em servidor **estável**, mas o não estável cuja demissão é anulada também volta (efeito *ex tunc*); só não se chama "reintegração" (Alexandrino e Paulo) (p. 18). O ocupante **não estável** do cargo, pela mesma doutrina, é **exonerado** (p. 37).
+- **Recondução:** retorno do **estável** ao cargo anteriormente ocupado (art. 29) em duas hipóteses: (I) **inabilitação em estágio probatório** relativo a outro cargo (só na lei), admitida também a **desistência** do estágio, a recondução a pedido; (II) **reintegração do anterior ocupante** (CF e lei). Se o cargo de origem estiver ocupado, o servidor é **aproveitado** em outro (p. 18–19).
+  - ⚠️ O estável que assume cargo inacumulável pede **vacância** (posse em outro cargo inacumulável), não exoneração: é isso que mantém a porta da recondução aberta, <mark>mesmo que o novo cargo seja de outra esfera</mark> (Analista Tributário da RFB 2023, p. 69).
+
+> [!quote]- Texto literal: CF, art. 41, § 2º (como transcrito no PDF Lei 8.112 Parte 1, p. 19)
+> § 2º Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço.
+
+**Quem volta, por quê e para onde** (síntese do PDF, p. 15–19)
+
+| Forma | Quem estava fora | Por quê | Para onde |
+| --- | --- | --- | --- |
+| Reversão | Aposentado | Invalidez cessou, ou pedido (discricionário) | Mesmo cargo ou o transformado |
+| Aproveitamento | Em disponibilidade | Cargo extinto ou desnecessário | Cargo de atribuições e vencimentos compatíveis |
+| Reintegração | Demitido | Demissão invalidada | Mesmo cargo ou o transformado, com todas as vantagens |
+| Recondução | Estável em outro cargo | Reprovou ou desistiu do estágio; antigo titular reintegrado | Cargo anterior |
+
+> [!tip]- Lupa: a cadeia da reintegração
+> - **A ideia em uma frase:** a reintegração de um puxa a recondução de outro, e se a cadeia trava, entra a disponibilidade.
+> - **Passo a passo:** (1) Gilson tem a demissão anulada → **reintegrado** com todas as vantagens; (2) Pedro, estável, ocupava o cargo → **reconduzido** ao cargo de origem, sem indenização; (3) cargo de origem de Pedro ocupado → **aproveitado** em outro; (4) sem cargo compatível → **disponibilidade** proporcional; (5) se o cargo de Gilson tivesse sido extinto, quem iria para a disponibilidade seria **Gilson**.
+> - **O erro clássico:** dizer que o reintegrado "não pode voltar porque o cargo está ocupado", que o ocupante é **redistribuído** ou **demitido**, ou que a recondução dá **indenização**.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Estágio probatório e estabilidade (arts. 20 a 22)]]: a inabilitação no estágio é a porta da recondução.
+> - [[P1 - Direito Administrativo#Vacância (arts. 33 a 35)]]: o "pedido de vacância" (posse em outro cargo inacumulável).
+> - Constitucional, art. 41: estabilidade, disponibilidade e reintegração na CF.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 1)
+> - **FGV, Analista Tributário da RFB 2023** → servidora federal estável aprovada em cargo **estadual** inacumulável: pode pedir a **declaração de vacância**, com recondução se inabilitada no novo estágio; erradas: "estável não pode ser inabilitada", "deve pedir exoneração", "não pode porque o cargo não é federal", "deve pedir disponibilidade" (gab. D, p. 69–70).
+> - FGV, ALE-SC 2024 → estável inabilitado no estágio de outro cargo volta por **recondução, provimento derivado** (gab. D, p. 58).
+> - FGV, AL-TO 2024 Analista → reintegrado o demitido, o ocupante **se estável** é reconduzido sem indenização, aproveitado ou posto em disponibilidade (gab. D, p. 61).
+> - FGV, IBGE 2017 → demissão invalidada e cargo **extinto**: fica em **disponibilidade** até ser aproveitada (gab. A, p. 71).
+> - FGV, TRE-PA 2010 → retorno quando invalidada a demissão = **reintegração** (gab. C, p. 83); OAB 2011 (adaptada) → reintegrado ao cargo ou ao transformado, com **todas as vantagens** (gab. A, p. 87).
+> - FGV, Niterói 2014 (adaptada) e OAB 2013 → reintegrado o demitido sem defesa, a ocupante concursada é **reconduzida** ao cargo de origem, sem indenização, ou aproveitada (gab. C, p. 79 e 86).
+> - FGV, DPE-RO 2025 → demissão de João invalidada por decisão **administrativa**, Maria nomeada para a vaga: João é **reintegrado** e Maria pode ser posta em disponibilidade (gab. C, Agentes Públicos, p. 204); MP-RJ 2019 → demissão invalidada por sentença: o estável que ocupava a vaga é **reconduzido**, sem indenização, aproveitado ou posto em disponibilidade (gab. C, p. 252).
+> - ⚠️ FGV, TJ-SC 2014 → caso de reintegração com o cargo ocupado por Marcos, nomeado no último concurso: **anulada**, porque o enunciado não diz se Marcos é estável (gabarito preliminar A, disponibilidade proporcional; o sumário do PDF registra C por erro) (p. 77–78).
+
+### Posse, exercício e jornada (arts. 7º e 13 a 19)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Posse:** investidura no cargo (art. 7º); <mark>só há posse na nomeação</mark> (art. 13, § 4º); antes dela o nomeado não é servidor. Ato **bilateral**, mas não contrato: dá-se pela assinatura do termo com atribuições, deveres, responsabilidades e direitos, que não se alteram unilateralmente salvo atos de ofício previstos em lei (art. 13) (Estratégia, Lei 8.112 Parte 1, p. 26–27).
+  - **Prazo:** <mark>30 dias improrrogáveis</mark> da publicação da nomeação (§ 1º). Para quem já é servidor e está em certas licenças ou afastamentos, conta do fim do impedimento (§ 2º: férias, doença em pessoa da família, capacitação, serviço militar, gestante, adotante, paternidade, saúde até 24 meses, acidente em serviço, júri, treinamento, pós-graduação stricto sensu, deslocamento, competição desportiva). ⚠️ A licença por afastamento do cônjuge **não** suspende (p. 27 e 29–30).
+  - Sem posse no prazo → o ato de provimento é **tornado sem efeito** (não é exoneração: não havia vínculo) (§ 6º) (p. 27).
+  - Pode ser por **procuração específica** (§ 3º); no ato, **declaração de bens e valores** e declaração de outro cargo, emprego ou função (§ 5º); depende de **inspeção médica** oficial (art. 14) (p. 27 e 29).
+- **Exercício:** efetivo desempenho das atribuições (art. 15). <mark>15 dias improrrogáveis</mark> da posse; sem exercício → **exoneração** (o vínculo já existia) (§ 1º). Função de confiança: exercício na publicação da designação (ou no 1º dia útil após o impedimento, até 30 dias); se não começar, a designação fica sem efeito (§ 2º) (p. 28).
+  - Mudança de município (remoção, redistribuição, requisição, cessão, exercício provisório): **10 a 30 dias** da publicação, já incluído o deslocamento; conta do fim da licença ou afastamento; o servidor pode declinar do prazo (art. 18) (p. 28).
+  - A promoção não interrompe o exercício (art. 17); início, suspensão, interrupção e reinício vão ao assentamento individual (art. 16) (p. 15 e 28–29).
+- **Jornada:** até **40 horas** semanais, entre 6 e 8 horas diárias, salvo lei especial (art. 19). Cargo em comissão e função de confiança: **integral dedicação**; quem acumula dois cargos efetivos e assume comissão se afasta dos dois, salvo compatibilidade com um deles declarada pelas autoridades máximas (art. 120) (p. 28).
+
+> [!quote]- Texto literal: Lei 8.112, art. 13, caput (como transcrito no PDF Lei 8.112 Parte 1, p. 27)
+> Art. 13. A posse dar-se-á pela assinatura do respectivo termo, no qual deverão constar as atribuições, os deveres, as responsabilidades e os direitos inerentes ao cargo ocupado, que não poderão ser alterados unilateralmente, por qualquer das partes, ressalvados os atos de ofício previstos em lei.
+
+| Etapa | Prazo | Conta de | Se perder o prazo |
+| --- | --- | --- | --- |
+| Posse | 30 dias, improrrogáveis | Publicação da nomeação | Nomeação sem efeito |
+| Exercício (cargo efetivo) | 15 dias, improrrogáveis | Posse | Exoneração |
+| Exercício (função de confiança) | Na publicação (até 30 dias se impedido) | Publicação da designação | Designação sem efeito |
+| Exercício em outro município | 10 a 30 dias | Publicação do ato | — |
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 1)
+> - FGV, IBGE 2016 PAD → certo: **15 dias** da posse para o exercício; erradas: posse em 10 dias, posse sem inspeção médica (gab. C, p. 74).
+> - FGV, ALE-MA 2013 → certas: posse pela **assinatura do termo** e depois de julgado **apto** física e mentalmente; errada: "a posse ocorrerá após a investidura" (a investidura **é** a posse) (gab. D, p. 83–84).
+
+### Estágio probatório e estabilidade (arts. 20 a 22)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Fatores (art. 20):** <mark>assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade</mark> (Estratégia, Lei 8.112 Parte 1, p. 31–32).
+- **Duração:** ⚠️ a lei ainda diz **24 meses** (art. 20, depois da Lei 11.784/2008, que derrubou os 36 meses da MP 431/2008), mas STF e STJ entendem que, com a EC 19/1998 (estabilidade em 3 anos, CF, art. 41), <mark>o estágio é de 36 meses</mark> (p. 32).
+- **Estágio × estabilidade:** o estágio é por **cargo**; a estabilidade se adquire uma vez, no serviço público do **ente**. O estável aprovado em outro cargo do mesmo ente faz novo estágio e, se reprovado, é reconduzido (p. 32).
+- **Avaliação:** submetida à homologação **4 meses antes** do fim do estágio, por comissão (§ 1º). Reprovado → **exonerado** ou, se estável, **reconduzido** (§ 2º), com direito de defesa, embora a exoneração não seja punição (p. 33).
+- **Durante o estágio** (§§ 3º a 5º): pode exercer cargos em comissão e funções de direção, chefia ou assessoramento no próprio órgão; cedido só para Natureza Especial ou DAS 6, 5 e 4 ou equivalentes. Licenças e afastamentos permitidos: doença em pessoa da família, afastamento do cônjuge, serviço militar, atividade política, mandato eletivo, estudo ou missão no exterior, organismo internacional e curso de formação de outro cargo federal. Desses, <mark>suspendem o estágio</mark>: doença em pessoa da família, afastamento do cônjuge, atividade política, organismo internacional e curso de formação (p. 33).
+- **Perda do cargo do estável (art. 22):** sentença transitada em julgado ou PAD com ampla defesa; a CF acrescenta avaliação periódica de desempenho (art. 41, § 1º, III, depende de lei complementar) e excesso de despesa com pessoal (art. 169, § 4º) (p. 34 e 36–37).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Aproveitamento, reintegração e recondução (arts. 28 a 32; CF, art. 41, §§ 2º e 3º)]]: o reprovado estável é reconduzido.
+> - Licenças da Lei 8.112 (lote B da ficha 04): as do § 4º do art. 20.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 1)
+> - FGV, Caraguatatuba 2024 Controlador Interno → não é fator do estágio: "**capacidade de resolver problemas**"; são: disciplina, produtividade, responsabilidade, capacidade de iniciativa (gab. E, p. 55).
+> - FGV, IBGE 2017 RH → inassiduidade e inaptidão na avaliação especial: **exoneração de ofício** com contraditório e ampla defesa; erradas: demissão por justa causa, "contrato de experiência de 90 dias", PAD obrigatório para demitir (gab. A, Lei 8.112 Parte 3, p. 85–86).
+> - FGV, Abreu e Lima 2024 (adaptada) → estágio probatório de **3 anos** (gab. B, Agentes Públicos, p. 226); Cuiabá 2015 → todas corretas: 3 anos; avaliação de idoneidade moral, aptidão e disciplina; iniciativa, responsabilidade e dedicação (gab. E, p. 265).
+
+### Vacância (arts. 33 a 35)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Sete hipóteses (art. 33):** exoneração, demissão, promoção, readaptação, aposentadoria, <mark>posse em outro cargo inacumulável</mark> e falecimento. Rompem o vínculo: exoneração, demissão e falecimento; alteram ou criam outro: promoção, readaptação, aposentadoria e posse em cargo inacumulável (Estratégia, Lei 8.112 Parte 1, p. 35–36).
+  - ⚠️ <mark>Promoção e readaptação são provimento e vacância ao mesmo tempo</mark> (p. 36). Ascensão e transferência não existem mais (p. 38). Remoção e licenças **não** geram vacância.
+- **Demissão** é penalidade (art. 127, III), por PAD; **exoneração** não é punição (p. 36).
+- **Exoneração de ofício** (rol doutrinário citado no PDF): inabilitação no estágio; não entrar em exercício em 15 dias; insuficiência de desempenho na avaliação periódica (CF, art. 41, § 1º, III, eficácia limitada); excesso de despesa (CF, art. 169: primeiro ao menos 20% dos comissionados, depois os não estáveis, por fim os estáveis); cargo em comissão (livre, sem motivação); não estável em cargo extinto ou ocupado por reintegrado (p. 36–37).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 1)
+> - FGV, SEAD-AP 2010 Fiscal da Receita → não gera vacância: posse em outro cargo **acumulável** (gab. D, p. 88).
+> - FGV, TRE-PA 2010 → gera vacância: **falecimento**; erradas: ausência de 3 dias, licença-maternidade, licença temporária, ascensão (gab. D, p. 89).
+> - FGV, OAB 2013 → não gera vacância: **licença para trato de interesse particular** (gab. D, p. 90).
+> - FGV, TRF1 2024 Técnico → exoneração por iniciativa da Administração cabe ao nomeado que **não entra em exercício no prazo**; erradas: acumulação ilícita, infração punível com suspensão, incontinência pública, gerência de sociedade (essas são casos de punição) (gab. A, Lei 8.112 Parte 3, p. 64–65).
+
+
 ### Remoção e mandato (arts. 36 e 94)
 - [ ] status [dom:: 0] [peso:: 2]
 - **Remoção** é o deslocamento do servidor, a pedido ou de ofício, <mark style="background:#fff88f">no âmbito do mesmo quadro</mark>, com ou sem mudança de sede. Modalidades: (I) de ofício, no interesse da Administração; (II) a pedido, a critério da Administração; (III) a pedido, **independentemente do interesse da Administração**, para (a) acompanhar cônjuge ou companheiro, servidor civil ou militar de **qualquer dos Poderes** da União, dos Estados, do DF e dos Municípios, deslocado no interesse da Administração; (b) saúde do servidor, cônjuge, companheiro ou dependente, com junta médica oficial; (c) processo seletivo, quando há mais interessados que vagas (Lei 8.112/1990, art. 36; Planalto).
 - **Mandato:** mandato federal, estadual ou distrital afasta do cargo; Prefeito é afastado e pode optar pela remuneração; Vereador com compatibilidade de horário acumula, sem ela é afastado e opta. ⚠️ O servidor investido em mandato **eletivo ou classista** <mark style="background:#fff88f">não poderá ser removido ou redistribuído de ofício</mark> para localidade diversa daquela onde exerce o mandato (Lei 8.112/1990, art. 94, I a III e § 2º; Planalto).
 - ⚠️ **Pegadinha (C04 DADM, Q8 e Q12):** remoção para acompanhar cônjuge virar "de ofício" ou exigir cônjuge "federal"; e esquecer a proteção do mandato classista contra a remoção de ofício.
+- **Discricionária × vinculada** (Estratégia, Lei 8.112 Parte 1, p. 39): de ofício e a pedido a critério da Administração são discricionárias; as três do inciso III são **vinculadas**: preenchidos os requisitos, o servidor tem **direito subjetivo**. A remoção de ofício é **irrecusável** (poder hierárquico) e, se motivada, sua validade depende da verdade dos motivos (teoria dos motivos determinantes) (p. 46–47).
+- **Jurisprudência do STJ sobre a remoção para acompanhar o cônjuge** (p. 39–41):
+  - ⚠️ A **primeira investidura** não dá direito: quem é nomeado longe do cônjuge sabia das regras do edital (AgRg no AREsp 201.588/CE).
+  - A **coabitação não é requisito** (REsp 1.603.404/PR): o casal pode morar em cidades diferentes.
+  - O servidor pode acompanhar cônjuge **empregado público** de empresa pública federal deslocado no interesse da Administração (MS 14.195/DF); o **inverso não**: o empregado público não pode invocar a Lei 8.112.
+- Remoção **não é** provimento nem vacância: o cargo continua ocupado (p. 38 e 49). Prazo para o exercício na nova sede: 10 a 30 dias (art. 18). Estudante removido de ofício tem matrícula assegurada em instituição congênere na nova sede ou na mais próxima (art. 99, citado no comentário da questão do IBGE 2017).
 
 > [!quote]- Texto literal: arts. 36 e 94 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
 > Art. 36. Remoção é o deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede.
@@ -6610,10 +8019,80 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Vacância, remoção e redistribuição]]: remoção e redistribuição no Estatuto do RS.
 > - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: o art. 38 da CF tem o mesmo desenho do art. 94 para o mandato eletivo.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 1)
+> - FGV, TRT-12 2017 Oficial de Justiça → esposa servidora federal deslocada no interesse da Administração: o marido tem **direito subjetivo** à remoção, ato **vinculado** (gab. B, p. 70).
+> - FGV, IBGE 2017 RH → servidora estudante removida de ofício: tem **matrícula assegurada** em instituição congênere na nova residência ou na mais próxima (art. 99) (gab. B, p. 73).
+> - FGV, TJ-AM 2013 → deslocamento a pedido ou de ofício, no mesmo quadro, com ou sem mudança de sede = **remoção** (gab. A, p. 84).
+
+### Redistribuição e substituição (arts. 37 a 39)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Redistribuição:** deslocamento de **cargo** de provimento efetivo, ocupado ou vago, no âmbito do quadro geral de pessoal, para outro órgão ou entidade <mark>do mesmo Poder</mark>, com prévia apreciação do órgão central do **SIPEC** (art. 37). Não é provimento nem vacância (Estratégia, Lei 8.112 Parte 1, p. 42).
+  - **Preceitos:** interesse da administração; equivalência de vencimentos; manutenção da essência das atribuições; vinculação entre graus de responsabilidade e complexidade; mesmo nível de escolaridade, especialidade ou habilitação; compatibilidade com as finalidades do órgão (p. 44).
+  - <mark>Sempre de ofício</mark>, para ajustar lotação e força de trabalho, inclusive em reorganização, extinção ou criação de órgão (§ 1º); independe de estabilidade. Cargo vago: ato conjunto do SIPEC e dos órgãos envolvidos (§ 2º). Extinto o cargo ou declarado desnecessário, o estável não redistribuído vai para a **disponibilidade** até o aproveitamento, ou fica sob o SIPEC em exercício provisório em outro órgão (§ 3º) (p. 44).
+- **Remoção × redistribuição:** na remoção muda o **servidor** e o quadro fica igual; na redistribuição muda o **cargo** e o quadro dos dois órgãos se altera (se ocupado, o servidor vai junto) (p. 42–43).
+- **Substituição:** os titulares de cargo ou função de direção ou chefia, os de natureza especial (art. 38) e os de unidades de assessoria (art. 39) têm substitutos indicados no regimento interno ou, se omisso, designados pelo dirigente máximo. O substituto assume **automática e cumulativamente**, sem prejuízo do cargo que ocupa, e opta pela remuneração; se o afastamento passar de **30 dias consecutivos**, recebe a retribuição pelos dias que excederem (art. 38, §§ 1º e 2º) (p. 50–51).
+
+**Remoção × redistribuição** (síntese do PDF, p. 38–44)
+
+| | Remoção | Redistribuição |
+| --- | --- | --- |
+| O que se desloca | O servidor | O cargo (com o servidor, se ocupado) |
+| Onde | Mesmo quadro | Outro órgão ou entidade do mesmo Poder |
+| Iniciativa | De ofício ou a pedido | Sempre de ofício |
+| Quadro de pessoal | Não muda | Muda nos dois órgãos |
+
+> [!quote]- Texto literal: Lei 8.112, art. 37, caput (como transcrito no PDF Lei 8.112 Parte 1, p. 42 e 45)
+> Redistribuição é o "deslocamento de cargo de provimento efetivo, ocupado ou vago no âmbito do quadro geral de pessoal, para outro órgão ou entidade do mesmo Poder".
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Remoção e mandato (arts. 36 e 94)]]: o par que a banca troca.
+> - [[P1 - Direito Administrativo#Aproveitamento, reintegração e recondução (arts. 28 a 32; CF, art. 41, §§ 2º e 3º)]]: o estável não redistribuído vai para a disponibilidade.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 1)
+> - FGV, MPU 2025 → deslocamento, de ofício, de **cargo** ocupado para outro órgão do mesmo Poder, com o SIPEC = **redistribuição** (gab. A, p. 51).
+> - FGV, Caraguatatuba 2024 Controlador Interno → preceito da redistribuição: **interesse da administração**; erradas: mais responsabilidade, vencimento mais alto, outra escolaridade, mais complexidade (gab. A, p. 54).
+
+### Vencimento, remuneração e vantagens (arts. 40 a 50)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceitos (arts. 40 e 41):** **vencimento** é a retribuição pelo exercício do cargo, com valor fixado em lei; **remuneração** é o vencimento <mark>acrescido das vantagens pecuniárias permanentes</mark>; **provento** é o que recebe o aposentado. Vantagem transitória (diária, por exemplo) não integra a remuneração (Estratégia, Lei 8.112 Parte 2, p. 3–4).
+- **Só por lei:** vencimento e vantagem não se fixam por convenção ou acordo coletivo (Súmula 679 do STF) (p. 4).
+- **Garantias (art. 41, §§ 3º a 5º):** remuneração **irredutível**; isonomia para cargos de atribuições iguais ou assemelhadas, ressalvadas as vantagens individuais e as de natureza ou local de trabalho; ninguém recebe menos que o salário mínimo, e o mínimo se mede pela <mark>remuneração total</mark> (SV 16), ainda que o vencimento seja menor e completado por abono, sobre o qual não incidem outras vantagens (RE 439.360-AgR) (p. 4–5).
+- **Faltas (art. 44):** falta injustificada → perde a remuneração do dia; atrasos, ausências justificadas e saídas antecipadas → perde a parcela proporcional, salvo compensação até o mês seguinte; falta por caso fortuito ou força maior pode ser compensada a critério da chefia e conta como efetivo exercício (p. 6).
+- **Proteção (arts. 45 e 48):** desconto só por imposição legal ou mandado judicial; consignação a favor de terceiros com autorização do servidor, a critério da administração. Vencimento, remuneração e provento <mark>não sofrem arresto, sequestro nem penhora</mark>, salvo **prestação de alimentos** por decisão judicial (p. 6).
+- **Reposição ao erário (art. 46):** comunicada antes, paga em até **30 dias**, parcelável a pedido com parcela de **pelo menos 10%** da remuneração, provento ou pensão; pagamento indevido no mês anterior ao da folha → reposição imediata em parcela única; valores de liminar, tutela ou sentença revogada são atualizados até a reposição (p. 6).
+- **Débito do servidor que sai (art. 47):** demitido, exonerado ou com aposentadoria ou disponibilidade cassada tem **60 dias** para quitar, senão vai para a dívida ativa (p. 7).
+- **Vantagens (art. 49):** indenizações, gratificações e adicionais. <mark>Indenização não se incorpora para nenhum efeito</mark>; gratificação e adicional se incorporam nos casos e condições da lei. Vantagem não serve de base para outro acréscimo sob o mesmo título ou idêntico fundamento (art. 50) (p. 7–8).
+
+**Devolução de valores recebidos indevidamente** (síntese do PDF, p. 6–7)
+
+| Como o servidor recebeu | Devolve? | Por quê |
+| --- | --- | --- |
+| Decisão administrativa depois revogada (erro de interpretação da lei pela Administração) | Não | Boa-fé, caráter alimentar (STJ; Súmula AGU 34) |
+| Decisão judicial precária (liminar, tutela) depois revogada | Sim | O servidor sabia que a decisão era provisória (STJ) |
+| Decisão transitada em julgado, depois desconstituída por ação rescisória | Não | Boa-fé e caráter alimentar (STJ) |
+
+> [!quote]- Texto literal: SV 16 e Súmula 679 do STF (como transcritas no PDF Lei 8.112 Parte 2, p. 4–5)
+> **SV 16.** Os artigos 7º, IV, e 39, § 3º (redação da EC 19/98), da Constituição, referem-se ao total da remuneração percebida pelo servidor público.
+> **Súmula 679/STF.** A fixação de vencimentos dos servidores públicos não pode ser objeto de convenção coletiva.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Vantagens: indenizações (art. 51)]] e [[P1 - Direito Administrativo#Retribuição, gratificações e adicionais (arts. 61 a 76-A)]]: cada espécie de vantagem.
+> - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: art. 39, § 3º, da CF.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 2)
+> - FGV, Caraguatatuba 2024 Controlador Interno → incorporam-se ao vencimento, nos casos da lei: **gratificações e adicionais** (II e III); indenização não (gab. D, p. 42).
+> - FGV, SES-MT 2024 → diárias são **indenizações**, não se incorporam para nenhum efeito; erradas: vencimento, gratificação, adicional computado em acréscimos ulteriores (gab. D, p. 43).
+
+
+
 ### Vantagens: indenizações (art. 51)
 - [ ] status [dom:: 0] [peso:: 2]
 - **As indenizações são só quatro:** <mark style="background:#fff88f">ajuda de custo, diárias, transporte e auxílio-moradia</mark> (Lei 8.112/1990, art. 51; Planalto).
 - ⚠️ **Pegadinha (C04 DADM, Q9):** a FCC mistura na lista um adicional (serviço extraordinário, noturno, insalubridade) ou uma gratificação (encargo de curso ou concurso). Esses não são indenização.
+- **Ajuda de custo (arts. 53 a 57):** compensa a instalação de quem passa a ter exercício em nova sede, no interesse do serviço, com mudança de domicílio permanente; inclui transporte do servidor e da família; família do servidor falecido na nova sede tem ajuda e transporte de volta em até 1 ano; vedado o duplo pagamento se o cônjuge servidor vier para a mesma sede. Limite de <mark>3 meses de remuneração</mark>. Não cabe na <mark>remoção a pedido</mark> (art. 36, II e III; § 3º, Lei 12.998/2014) nem no afastamento ou retorno por mandato eletivo (art. 55). Cabe a quem, sem ser servidor da União, é nomeado para cargo em comissão com mudança de domicílio; na cessão, paga o cessionário. Não se apresentou na nova sede em **30 dias** sem justificativa → restitui (art. 57) (Estratégia, Lei 8.112 Parte 2, p. 9–11).
+- **Diárias (arts. 58 e 59):** afastamento da sede a serviço, **eventual ou transitório**, para pousada, alimentação e locomoção urbana. Sem pernoite, ou com a União custeando por outro meio → <mark>meia diária</mark> (art. 58, § 1º; o PDF cita por engano "art. 51, § 1º"). Não cabe se o deslocamento é exigência permanente do cargo, nem dentro da mesma região metropolitana, aglomeração urbana ou microrregião, salvo pernoite. Recebeu e não viajou, ou voltou antes → restitui em **5 dias** (p. 10–11).
+- **Transporte (art. 60):** quem usa meio próprio de locomoção em serviço externo, por força das atribuições do cargo (p. 12).
+- **Auxílio-moradia (arts. 60-A a 60-E):** ressarce aluguel ou hotel, pago em até um mês da comprovação; só para quem mudou de residência para ocupar cargo em comissão ou função DAS 4, 5 ou 6, Natureza Especial, Ministro ou equivalente, sem imóvel funcional disponível; não decorre da nomeação para cargo efetivo. Limite de **25%** do cargo em comissão e de 25% da remuneração de Ministro, garantido até R$ 1.800; mantido por um mês após falecimento, exoneração, imóvel funcional ou compra de imóvel (p. 13).
 
 > [!quote]- Texto literal: art. 51 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
 > Art. 51. Constituem indenizações ao servidor:
@@ -6633,12 +8112,54 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Vantagens: indenizações, gratificações e adicionais (arts. 85 a 122)]]: o rol de vantagens do Estatuto do RS.
 > - [[ERRO DIREITO ADMINISTRATIVO#09/11]]: o erro da Q9 (marcou a lista de adicionais).
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 2)
+> - FGV, IBGE 2016 Auditoria → certa: ajuda de custo **não é concedida na remoção a pedido** para outra localidade independentemente do interesse da Administração; erradas: negada ao comissionado de fora, teto de 5 remunerações, concedida no mandato eletivo, restituição se não se apresentar em 5 dias (são 30) (gab. A, p. 63).
+> - FGV, IBGE 2017 RH → transporte, insalubridade e trabalho após as 22 h = **indenização, adicional e adicional** (gab. E, p. 47).
+
+### Retribuição, gratificações e adicionais (arts. 61 a 76-A)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Rol do art. 61 (exemplificativo, inciso VIII):** retribuição pela função de direção, chefia e assessoramento; gratificação natalina; adicional de insalubridade, periculosidade ou penosidade; serviço extraordinário; adicional noturno; adicional de férias; outros relativos ao local ou à natureza do trabalho; gratificação por encargo de curso ou concurso (Estratégia, Lei 8.112 Parte 2, p. 14–15).
+- **Retribuição pela função (arts. 62 e 62-A):** devida ao efetivo investido em função ou cargo em comissão. A incorporação acabou; quem já tinha incorporado recebe como **VPNI** (MP 2.225-45/2001) (p. 15).
+- **Gratificação natalina (arts. 63 a 66):** 1/12 da remuneração de dezembro por mês de exercício; fração de **15 dias** vale mês inteiro; paga até o **dia 20 de dezembro**; o exonerado recebe proporcional, sobre a remuneração do mês da exoneração; não serve de base para outra vantagem (p. 15).
+- **Insalubridade, periculosidade e penosidade (arts. 68 a 72):** sobre o vencimento do cargo efetivo; <mark>insalubridade e periculosidade não se acumulam</mark> (o servidor escolhe); cessam com a eliminação da condição ou do risco. Gestante e lactante vão para local salubre; raio X e radioativos com controle de dose e exame a cada 6 meses. Penosidade: zonas de fronteira ou localidades de condições de vida difíceis, conforme regulamento (p. 15–16).
+- **Serviço extraordinário (arts. 73 e 74):** <mark>acréscimo de 50%</mark> sobre a hora normal; só para situações **excepcionais e temporárias**, no máximo <mark>2 horas por jornada</mark> (p. 16). É adicional, não indenização (IBGE 2017).
+- **Adicional noturno (art. 75):** das **22 h às 5 h**, valor-hora **+25%**, hora de **52min30s**. Se for hora extra noturna, os 25% incidem sobre a hora já acrescida dos 50% (R$ 100 → 150 → 187,50, exemplo do PDF). Devido também em regime de plantão (STJ, REsp 1.292.335; Súmula 213 do STF) (p. 16–17).
+- **Adicional de férias (art. 76):** **1/3** da remuneração do período, pago independentemente de pedido; a vantagem da função ou cargo em comissão entra no cálculo (p. 17).
+- **Gratificação por encargo de curso ou concurso (art. 76-A):** devida a quem, **em caráter eventual**, é instrutor, integra banca examinadora, atua na logística de concurso (quando não for atribuição permanente) ou aplica e fiscaliza provas. Paga em horas, até 120 h por ano (mais 120 em situação excepcional); hora de até 2,2% (instrutor e banca) ou 1,2% (logística e aplicação) do maior vencimento básico federal. Sem prejuízo do cargo, com compensação de horário; <mark>não se incorpora</mark> nem serve de base para outra vantagem, aposentadoria ou pensão (§ 3º) (p. 17–19).
+
+> [!quote]- Texto literal: Lei 8.112, art. 76-A, § 1º (como transcrito no PDF Lei 8.112 Parte 2, p. 18)
+> § 1º Os critérios de concessão e os limites da gratificação de que trata este artigo serão fixados em regulamento, observados os seguintes parâmetros:
+> I - o valor da gratificação será calculado em horas, observadas a natureza e a complexidade da atividade exercida;
+> II - a retribuição não poderá ser superior ao equivalente a 120 (cento e vinte) horas de trabalho anuais, ressalvada situação de excepcionalidade, devidamente justificada e previamente aprovada pela autoridade máxima do órgão ou entidade, que poderá autorizar o acréscimo de até 120 (cento e vinte) horas de trabalho anuais;
+> III - o valor máximo da hora trabalhada corresponderá aos seguintes percentuais, incidentes sobre o maior vencimento básico da administração pública federal:
+> a) 2,2% (dois inteiros e dois décimos por cento), em se tratando de atividades previstas nos incisos I e II do caput deste artigo;
+> b) 1,2% (um inteiro e dois décimos por cento), em se tratando de atividade prevista nos incisos III e IV do caput deste artigo.
+
+> [!tip]- Lupa: os números dos adicionais
+> - **A ideia em uma frase:** cada adicional tem um número que a banca troca; decore o par "percentual + limite".
+> - **Passo a passo:** hora extra = **50%** e **2 h por jornada** (8 h × 5 dias permite no máximo 10 h na semana); noturno = **25%**, **22 h às 5 h**, hora de **52min30s**; férias = **1/3**; natalina = **1/12** por mês, fração de 15 dias, até **20/12**; encargo de curso = **eventual**, até **120 h** por ano; insalubridade e periculosidade = **escolhe uma**.
+> - **O erro clássico:** noturno de 24 h às 6 h com 50%; hora extra "de 25% a 50%" ou 100%; 5 horas extras por jornada; insalubridade somada à periculosidade; gratificação de concurso "permanente" ou "incorporável".
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Vantagens: indenizações (art. 51)]]: a lupa indenização × adicional.
+> - [[P1 - Direito Administrativo#Férias (arts. 77 a 80)]]: o adicional de 1/3 no parcelamento.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 2)
+> - FGV, IBGE 2016 PAD → certa: hora extra com **50%**, só para situações **excepcionais e temporárias**; erradas: insalubridade e periculosidade cumuláveis, noturno das 24 h às 6 h com 50%, encargo de curso "em caráter permanente" (gab. B, p. 59–60).
+> - FGV, CM Salvador 2017 → 25 horas extras em 5 dias **violam o limite de 2 h por jornada** (gab. A, p. 46); IBGE 2016 → 100 horas extras autorizadas pela chefia violam o limite, mesmo com autorização (gab. D, p. 59).
+> - FGV, IBGE 2017 → certa: hora extra com **50%** sobre o valor-hora; erradas: "natureza indenizatória", "só para cargo em comissão", 20 horas extras em 5 dias de 8 h (gab. C, p. 50).
+> - ⚠️ FGV, IBGE 2017 → 25 horas extras no mês com jornada de 8 h: deu como certa "até **40 horas** no mês". O PDF critica: o Decreto 948/1993 fixa 44 horas mensais e 90 anuais; a FGV ficou com a alternativa menos errada (gab. A, p. 54–55).
+> - FGV, IBGE 2017 → servidora que ajuda a preparar o concurso recebe **gratificação por encargo de curso ou concurso**, eventual e não incorporável; erradas: exigir função de confiança, pagar como hora extra, caráter permanente (gab. D, p. 56).
+
+
 ### Férias (arts. 77 a 80)
 - [ ] status [dom:: 0] [peso:: 2]
 - **Regra:** trinta dias, acumuláveis até o <mark style="background:#fff88f">máximo de dois períodos</mark>, por necessidade do serviço; o primeiro período aquisitivo exige <span class="g-prazo">12 meses</span> de exercício; falta ao serviço não se leva à conta de férias; parcelamento em <mark style="background:#fff88f">até três etapas</mark>, se requerido pelo servidor e no interesse da administração (Lei 8.112/1990, art. 77; Planalto).
 - **Exoneração:** o exonerado do cargo efetivo ou em comissão recebe indenização das férias a que tiver direito **e do período incompleto**, à razão de 1/12 por mês de exercício ou fração superior a 14 dias (Lei 8.112/1990, art. 78, § 3º; Planalto).
 - **Interrupção:** só por calamidade pública, comoção interna, convocação para júri, serviço militar ou eleitoral, ou necessidade do serviço declarada pela autoridade máxima; o restante é gozado de uma só vez (Lei 8.112/1990, art. 80; Planalto).
 - ⚠️ **Pegadinha (C04 DADM, Q10):** 24 meses (são 12), três períodos acumulados (são dois), indenização só com 12 meses completos (há a proporcional) e férias "não interrompíveis".
+- **Pagamento e parcelamento** (Estratégia, Lei 8.112 Parte 2, p. 19–20): remuneração das férias paga até **2 dias antes** do início (art. 78); parceladas, o adicional de 1/3 é pago <mark>no primeiro período</mark> (art. 78, § 5º); a indenização do exonerado usa a remuneração do mês da publicação do ato (§ 4º). Primeiro período aquisitivo com 12 meses; os seguintes, a cada 1º de janeiro (p. 19).
+- **Raio X e radioativos (art. 79):** <mark>20 dias consecutivos por semestre</mark>, proibida a acumulação (p. 20).
 
 > [!quote]- Texto literal: arts. 77, 78, § 3º, e 80 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
 > Art. 77. O servidor fará jus a trinta dias de férias, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço, ressalvadas as hipóteses em que haja legislação específica.
@@ -6662,6 +8183,13 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Interesses particulares:** a critério da Administração, ao ocupante de cargo efetivo fora do estágio probatório, até três anos consecutivos, sem remuneração; <mark style="background:#fff88f">pode ser interrompida a qualquer tempo, a pedido do servidor ou no interesse do serviço</mark> (Lei 8.112/1990, art. 91; Planalto).
 - **Mandato classista:** licença sem remuneração; só para eleitos a cargos de direção ou representação em entidade cadastrada; duração igual à do mandato, <mark style="background:#fff88f">podendo ser renovada no caso de reeleição</mark> (Lei 8.112/1990, art. 92, caput e §§ 1º e 2º; Planalto). Conta como efetivo exercício, ⚠️ <mark style="background:#fff88f">exceto para efeito de promoção por merecimento</mark> (Lei 8.112/1990, art. 102, VIII, c; Planalto); a mesma exceção vale para o mandato eletivo (art. 102, V).
 - ⚠️ **Pegadinha (C04 DADM, Q11 e Q12):** triênio no lugar de quinquênio; licença política remunerada desde a convenção; classista "vedada a renovação"; e trocar **merecimento** por **antiguidade** na exceção do tempo de mandato.
+- **Prorrogação (art. 82):** licença da mesma espécie concedida em até **60 dias** do fim da anterior conta como prorrogação (Estratégia, Lei 8.112 Parte 2, p. 21).
+- **Doença em pessoa da família (art. 83):** cônjuge ou companheiro, pais, filhos, padrasto, madrasta, enteado ou dependente a expensas que conste do assentamento, com perícia médica oficial (dispensada abaixo de 15 dias no ano, art. 204); só se a assistência for indispensável e não puder ser prestada junto com o cargo ou com compensação. A cada 12 meses (contados do deferimento da primeira): <mark>até 60 dias com remuneração e até 90 dias sem</mark>, somados com as prorrogações. ⚠️ A lei diz "poderá", mas o PDF a trata como vinculada. O que passar de 30 dias remunerados no período conta só para aposentadoria e disponibilidade (art. 103, II) (p. 21–23).
+- **Afastamento do cônjuge (art. 84):** para acompanhar cônjuge deslocado no país, ao exterior ou para mandato eletivo; prazo **indeterminado**, sem remuneração, não conta para nada. Se o cônjuge também for servidor (civil ou militar, de qualquer ente), cabe **exercício provisório** em órgão federal, em atividade compatível (§ 2º) (p. 24).
+- **Serviço militar (art. 85):** terminado, até **30 dias** sem remuneração para reassumir; conta como efetivo exercício (p. 24).
+- **Atividade política (art. 86):** é direito (vinculada) e depende de pedido; quem quiser pode continuar trabalhando, **salvo** o candidato na localidade onde trabalha que exerça cargo de direção, chefia, assessoramento, <mark>arrecadação ou fiscalização</mark>, afastado do registro até o 10º dia após a eleição; para a doutrina, esse recebe e conta tempo o período todo. Passados os 3 meses remunerados, segue licenciado sem remuneração, contando só para aposentadoria e disponibilidade (art. 103, III) (p. 24–25).
+- **Capacitação:** discricionária; não veda atividade remunerada (a vedação do art. 81, § 3º, é só da licença por doença em pessoa da família; o PDF cita "§ 2º" por engano) (p. 25–26).
+- **Em estágio probatório** só cabem as licenças do art. 81, I a IV (doença em pessoa da família, cônjuge, serviço militar, atividade política) e os afastamentos do art. 20, § 4º; **interesses particulares**, **capacitação** e **mandato classista** ficam para depois (p. 26–27; IBGE 2016 e 2017).
 
 > [!quote]- Texto literal: arts. 81, 86, 87, 91, 92 e 102, V e VIII (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
 > Art. 81. Conceder-se-á ao servidor licença:
@@ -6708,6 +8236,162 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: CF, art. 38, IV, a mesma exceção do merecimento.
 > - [[ERRO DIREITO ADMINISTRATIVO#09/11]]: a ilusão de saber da Q12.
 
+**Licenças do art. 81 num quadro** (síntese do PDF, p. 21–27)
+
+| Licença | Remunerada? | Prazo | Em estágio probatório? |
+| --- | --- | --- | --- |
+| Doença em pessoa da família | Até 60 dias sim; mais 90 não | Por 12 meses | Sim (suspende o estágio) |
+| Afastamento do cônjuge | Não | Indeterminado | Sim (suspende o estágio) |
+| Serviço militar | Conta como exercício | O do serviço + 30 dias para voltar | Sim |
+| Atividade política | Do registro ao 10º dia após a eleição, por até 3 meses | Da convenção ao 10º dia após a eleição | Sim (suspende o estágio) |
+| Capacitação | Sim | Até 3 meses a cada 5 anos, sem acumular | Não |
+| Interesses particulares | Não | Até 3 anos consecutivos | Não |
+| Mandato classista | Não | O do mandato, renovável | Não |
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 2)
+> - FGV, SES-MT 2024 → licença **não** prevista na Lei 8.112: **a título de prêmio** (virou a de capacitação) (gab. D, p. 42–43).
+> - FGV, Cuiabá 2014 → licença sem remuneração: **interesses particulares**; erradas: doença em pessoa da família, capacitação, saúde, gestante (gab. C, p. 65).
+> - FGV, IBGE 2016 PAD → doença em pessoa da família: **60 dias com remuneração e 90 sem**, a cada 12 meses, incluídas as prorrogações; erradas: dependente fora do assentamento, 90 dias remunerados, 60 dias sem remuneração (gab. B, p. 60–61).
+> - FGV, TRE-PA 2010 → licença para acompanhar o **enteado** com leucemia: a licença inclui enteado, padrasto e madrasta; erradas: 90 dias remunerados, 120 sem remuneração, "12 meses = ano civil" (gab. D, p. 66).
+> - FGV, IBGE 2017 → V, V, F, V: classista e interesses particulares só fora do estágio, sem remuneração; 60 dias remunerados na doença em pessoa da família; capacitação a cada **quinquênio**, não triênio; vedada atividade remunerada na licença por doença em pessoa da família (gab. A, p. 48).
+> - FGV, IBGE 2017 → licença remunerada negada porque exige 5 anos de exercício = **capacitação** (gab. C, p. 51).
+> - FGV, IBGE 2017 → eleito para o sindicato com um ano de cargo: só terá a licença classista **depois do estágio** (gab. C, p. 51).
+> - FGV, IBGE 2016 → servidor em estágio com licença deferida: **serviço militar**; erradas: interesses particulares remunerada, classista remunerada, doação de sangue de uma semana, organismo internacional sem suspender o estágio (gab. D, p. 58).
+> - FGV, IBGE 2017 → em estágio, Fábio pode tirar a licença para acompanhar a esposa, com o **estágio suspenso**; chefe candidato a vereador não pode continuar na chefia durante a campanha (gab. B, p. 53).
+> - FGV, IBGE 2016 → F, V, V, F: capacitação dura até 3 meses e é remunerada; classista sem remuneração; interesses particulares sem remuneração (gab. A, p. 62).
+
+### Afastamentos: cessão, estudo e pós-graduação (arts. 93 a 96-A)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Cessão (art. 93):** para outro órgão ou entidade da União, estados, DF ou municípios, para cargo em comissão ou função de confiança, ou nos casos de lei específica. Quem paga: cessão a **estado, DF ou município** → <mark>o cessionário</mark>; a **EP ou SEM**, com opção pela remuneração do cargo efetivo (ou efetivo + percentual do comissionado) → o cessionário **reembolsa** o cedente; aos demais órgãos federais → a União (Estratégia, Lei 8.112 Parte 2, p. 27–28). Cedente é o órgão de origem; cessionário, o de destino.
+- **Mandato eletivo (art. 94):** federal, estadual ou distrital → afastado, com o subsídio do mandato; **prefeito** → afastado, <mark>pode optar</mark> pela remuneração do cargo; **vereador** → com compatibilidade de horário acumula as duas remunerações, sem compatibilidade é afastado e opta. Afastado, contribui como se estivesse em exercício; não pode ser removido ou redistribuído de ofício para fora do local do mandato (§ 2º, vale também para o classista); conta como efetivo exercício, salvo para promoção por merecimento (art. 102, V) (p. 28–29).
+- **Estudo ou missão no exterior (art. 95):** discricionário, com autorização do Presidente da República, do Presidente de órgão do Legislativo ou do Presidente do STF; até **4 anos**, e nova ausência só depois de igual período; antes disso, sem exoneração nem licença para interesses particulares, salvo ressarcimento. Não se aplica à carreira diplomática (p. 29–30).
+- **Organismo internacional (art. 96):** com <mark>perda total da remuneração</mark> (p. 30).
+- **Pós-graduação stricto sensu no país (art. 96-A):** discricionário, só se não der para conciliar com o cargo ou compensar horário; com remuneração e como efetivo exercício. Só para **efetivo** com pelo menos <mark>3 anos (mestrado) e 4 anos (doutorado)</mark> no órgão, **incluído o estágio**, sem licença para interesses particulares, capacitação ou outro afastamento do art. 96-A nos **2 anos** anteriores; pós-doutorado: 4 anos de cargo e sem esses afastamentos nos 4 anos anteriores. Na volta, permanece por **período igual** ao do afastamento; se sair antes ou não obtiver o título, ressarce em 60 dias (salvo força maior ou caso fortuito). As regras valem também para pós-graduação no exterior (§ 7º) (p. 30–31).
+
+> [!quote]- Texto literal: Lei 8.112, art. 96-A, § 2º (como transcrito no PDF Lei 8.112 Parte 2, p. 41)
+> § 2º Os afastamentos para realização de programas de mestrado e doutorado somente serão concedidos aos servidores titulares de cargos efetivos no respectivo órgão ou entidade há pelo menos 3 (três) anos para mestrado e 4 (quatro) anos para doutorado, incluído o período de estágio probatório, que não tenham se afastado por licença para tratar de assuntos particulares para gozo de licença capacitação ou com fundamento neste artigo nos 2 (dois) anos anteriores à data da solicitação de afastamento.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Remoção e mandato (arts. 36 e 94)]]: o literal do art. 94.
+> - [[P1 - Direito Administrativo#Estágio probatório e estabilidade (arts. 20 a 22)]]: organismo internacional suspende o estágio.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 2)
+> - FGV, TRT-24 2025 Analista → certo só o I (programas e critérios definidos por ato do dirigente máximo, com comitê); errados: 4 e 5 anos "excluído o estágio" (são 3 e 4, incluído) e permanência pelo **dobro** do afastamento (é igual) (gab. A, p. 40–41).
+> - FGV, IBGE 2017 → efetiva e temporária que entraram em 2015: mestrado em **2018**, só para a efetiva (gab. C, p. 49).
+> - FGV, IBGE 2016 → 2 anos de cargo para mestrado: falta **1 ano**; 5 anos para doutorado: pode (gab. D, p. 57).
+> - FGV, IBGE 2016 → servidor eleito **prefeito**: afastado, com opção pela remuneração; errada: deputado estadual permanecer no cargo (gab. D, p. 57–58).
+> - FGV, IBGE 2016 PAD → mesmo caso do prefeito: afastado, com **opção** pela remuneração (gab. D, Lei 8.112 Parte 3, p. 86–87).
+
+### Concessões e tempo de serviço (arts. 97 a 103)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Ausências sem prejuízo (art. 97):** <mark>1 dia</mark> para doar sangue; o necessário para alistamento ou recadastramento eleitoral, até **2 dias**; <mark>8 dias consecutivos</mark> por casamento; 8 dias consecutivos por falecimento de cônjuge, companheiro, pais, madrasta, padrasto, filhos, enteados, menor sob guarda ou tutela e irmãos (Estratégia, Lei 8.112 Parte 2, p. 31).
+- **Horário especial (art. 98):** estudante, com incompatibilidade comprovada, **com compensação**; servidor com deficiência e quem tem cônjuge, filho ou dependente com deficiência, comprovado por junta médica, **sem compensação**; instrutor e banca de concurso (art. 76-A, I e II), com compensação em até 1 ano (p. 31). O STF estendeu a redução de jornada sem redução de vencimentos ao servidor estadual e municipal responsável por pessoa com deficiência, mesmo sem lei local, por analogia à norma federal, se não houver ônus desproporcional ao ente (RE 1.237.867, TJ-SC 2024, p. 45).
+- **Matrícula (art. 99):** servidor estudante que muda de sede **no interesse da administração** tem matrícula em instituição **congênere**, na nova sede ou na mais próxima, em qualquer época, independentemente de vaga; estende-se a cônjuge, filhos, enteados e menores sob guarda. Congênere = pública para pública, privada para privada (STF) (p. 32).
+- **Tempo de serviço (arts. 100 a 103):** o serviço público federal, inclusive nas Forças Armadas, conta para todos os efeitos; apuração em dias, ano de 365; vedada a contagem cumulativa de cargos simultâneos; tempo de aposentado só conta para nova aposentadoria; operações de guerra contam em dobro (p. 32).
+
+**Efetivo exercício × só aposentadoria e disponibilidade** (síntese do PDF, p. 32–34)
+
+| Efetivo exercício (art. 102) | Só aposentadoria e disponibilidade (art. 103) |
+| --- | --- |
+| Férias; concessões do art. 97; júri e serviços obrigatórios | Serviço público estadual, municipal ou distrital |
+| Cargo em comissão em qualquer ente; cargo de governo por nomeação do Presidente | Licença remunerada por doença em pessoa da família acima de 30 dias em 12 meses |
+| Treinamento e pós-graduação stricto sensu; estudo no exterior autorizado | Licença para atividade política (os 3 meses do art. 86, § 2º) |
+| Mandato eletivo e classista (salvo promoção por merecimento) | Mandato eletivo anterior ao ingresso no serviço federal |
+| Licenças gestante, adotante, paternidade, acidente em serviço, capacitação, serviço militar e saúde até 24 meses | Atividade privada vinculada à Previdência; tiro de guerra |
+| Deslocamento para nova sede; competição desportiva; organismo internacional | Licença para tratamento da própria saúde além de 24 meses |
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 2)
+> - FGV, IBGE 2016 Auditoria → ausência sem prejuízo: **1 dia para doar sangue**; erradas: 3 dias para alistamento, 15 dias por falecimento, 3 dias de greve, 5 dias por casamento (gab. E, p. 64).
+> - FGV, TJ-SC 2024 Juiz → servidora municipal com filho com deficiência: pedido de redução de 50% da jornada sem redução de remuneração **integralmente deferido**, por analogia à norma federal (RE 1.237.867) (gab. E, p. 45).
+> - FGV, IBGE 2017 → tempo de **atividade privada** vinculada à Previdência conta para aposentadoria e disponibilidade; erradas: férias e pós-graduação só para fins previdenciários, gestante só na primeira gestação, função de confiança interrompe o tempo (gab. D, p. 52); IBGE 2016 → a servidora pode se aposentar somando o tempo privado (gab. C, p. 61).
+
+### Direito de petição (arts. 104 a 115)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Três instrumentos:** **requerimento** (art. 104), dirigido à autoridade competente, mas encaminhado pela chefia imediata (art. 105); **pedido de reconsideração**, à mesma autoridade que expediu o ato, <mark>não podendo ser renovado</mark> (art. 106); **recurso**, do indeferimento da reconsideração e das decisões sobre recursos sucessivos (art. 107), à autoridade imediatamente superior e, em escala, às demais, também pela via hierárquica (Estratégia, Lei 8.112 Parte 2, p. 35–36).
+- **Prazos:** requerimento e reconsideração despachados em **5 dias** e decididos em **30** (art. 106, parágrafo único); <mark>30 dias</mark> para pedir reconsideração ou recorrer, da publicação ou da ciência (art. 108). Só o **recurso** pode ter **efeito suspensivo**, a juízo da autoridade (art. 109); provido, os efeitos retroagem à data do ato (p. 36).
+- **Prescrição (art. 110):** <mark>5 anos</mark> para demissão, cassação de aposentadoria ou disponibilidade e interesse patrimonial ou créditos da relação de trabalho; **120 dias** nos demais casos, salvo outro prazo em lei; conta da publicação ou da ciência; a reconsideração e o recurso **interrompem** a prescrição; é de ordem pública, a Administração não pode relevá-la. Prazos fatais e improrrogáveis, salvo força maior (art. 115) (p. 37–38).
+- **Autotutela e vista:** a Administração revê seus atos ilegais a qualquer tempo (art. 114); o servidor ou procurador tem vista do processo na repartição (art. 113) (p. 38).
+
+> [!tip]- Lupa: a escada do direito de petição
+> - **A ideia em uma frase:** primeiro pede, depois pede de novo à mesma autoridade (uma vez só), depois sobe a escada, sempre passando pela chefia.
+> - **Passo a passo:** (1) **requerimento** ao competente, via chefe imediato; (2) negado → **reconsideração** ao mesmo, uma única vez, em 30 dias; (3) negada → **recurso** ao superior, em 30 dias, com efeito suspensivo só se a autoridade quiser; (4) negado → recursos sucessivos para cima; (5) a via judicial continua aberta o tempo todo.
+> - **O erro clássico:** "só resta o Judiciário" ou "só resta o recurso"; reconsiderações ilimitadas; efeito suspensivo na reconsideração; prescrição de 3 anos para crédito; prazo de 10 dias úteis.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Vencimento, remuneração e vantagens (arts. 40 a 50)]]: descontos na remuneração, o crédito que prescreve em 5 anos.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 2)
+> - FGV, CNU 2025 Bloco 1 → requerimento negado: Pedro pode fazer **um único pedido de reconsideração** e recorrer das decisões nos recursos sucessivos; erradas: "somente o Judiciário", "somente o recurso", recurso só por ilegalidade, reconsiderações ilimitadas (gab. C, p. 38–39).
+> - FGV, TRF1 2024 → descontos na remuneração: indeferida a reconsideração, cabe **recurso, que pode ter efeito suspensivo** a juízo da autoridade; erradas: prescrição em 3 anos (são 5), não caber reconsideração, prazo de 10 dias úteis (são 30) (gab. D, p. 44–45).
+
+### Deveres e proibições (arts. 116 e 117)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Deveres (art. 116):** zelo e dedicação; lealdade; observar as normas; <mark>cumprir as ordens superiores, exceto quando manifestamente ilegais</mark>; presteza ao público, às certidões e às requisições para defesa da Fazenda Pública; levar irregularidades à autoridade superior (ou a outra, se houver suspeita de envolvimento dela); zelar pelo patrimônio; **guardar sigilo** sobre assunto da repartição; moralidade; assiduidade e pontualidade; urbanidade; representar contra ilegalidade, omissão ou abuso de poder (Estratégia, Lei 8.112 Parte 3, p. 3–4).
+  - A representação segue a **via hierárquica**, mas é apreciada pela autoridade superior àquela contra a qual foi feita, com ampla defesa ao representando (art. 116, parágrafo único). Diante da ordem manifestamente ilegal: não cumpre e leva ao conhecimento da autoridade (p. 4).
+- **Proibições (art. 117)**, cada uma com a sua pena (p. 4–6 e 16–21):
+  - ⚠️ Gerência de sociedade privada e comércio são proibidos, <mark>salvo como acionista, cotista ou comanditário</mark>; não alcança os conselhos de administração e fiscal de empresa ou entidade em que a União tenha participação no capital, a cooperativa de servidores nem quem está em licença para interesses particulares (respeitado o conflito de interesses) (p. 6 e 21).
+  - Procurador ou intermediário em repartição é proibido, salvo para benefício previdenciário ou assistencial de parente até o 2º grau, cônjuge ou companheiro (p. 6).
+  - Nepotismo do art. 117, VIII: cônjuge, companheiro ou parente até o **2º grau civil** sob chefia imediata, em cargo ou função de confiança (p. 5).
+
+**Proibição × pena** (síntese do PDF, p. 4–6 e 16–21)
+
+| Pena | Incisos do art. 117 | Exemplos |
+| --- | --- | --- |
+| Advertência (suspensão na reincidência) | I a VIII e XIX | Ausentar-se sem autorização; retirar documento; recusar fé a documento público; manifestação de apreço ou desapreço; coagir subordinado a filiar-se; parente sob chefia imediata; recusar atualizar cadastro |
+| Suspensão | XVII e XVIII | Dar a outro servidor atribuições estranhas ao cargo (salvo emergência transitória); atividade incompatível com o cargo ou o horário |
+| Demissão | X e XII a XVI | Gerência ou comércio; propina; emprego ou pensão de estado estrangeiro; usura; desídia; usar pessoal ou material da repartição em atividade particular |
+| Demissão + 5 anos sem nova investidura federal (art. 137) | IX e XI | Valer-se do cargo para proveito próprio ou de outrem; atuar como procurador ou intermediário em repartição |
+
+> [!quote]- Texto literal: Lei 8.112, art. 116, IV, VI, VIII e XII (como transcrito no PDF Lei 8.112 Parte 3, p. 3–4)
+> Art. 116. São deveres do servidor:
+> IV - cumprir as ordens superiores, exceto quando manifestamente ilegais;
+> VI - levar as irregularidades de que tiver ciência em razão do cargo ao conhecimento da autoridade superior ou, quando houver suspeita de envolvimento desta, ao conhecimento de outra autoridade competente para apuração;
+> VIII - guardar sigilo sobre assunto da repartição;
+> XII - representar contra ilegalidade, omissão ou abuso de poder.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]]: o rol da demissão (art. 132) e a prescrição.
+> - [[P1 - Direito Administrativo#Acumulação e responsabilidades (arts. 118 a 126-A)]]: quem denuncia irregularidade não responde (art. 126-A).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 3)
+> - FGV, ALE-MA 2013 → dever do servidor: **guardar sigilo** sobre assunto da repartição; as outras eram proibições (gab. C, p. 94); SUDENE 2013 → certo só "atender com presteza às requisições para defesa da Fazenda Pública"; erradas: cumprir ordens manifestamente ilegais, conduta "incompatível" com a moralidade (gab. B, p. 95).
+> - FGV, IBGE 2016 PAD → é proibido **cometer a outro servidor atribuições estranhas** ao cargo, salvo emergência transitória; erradas: parente de 3º grau, ser cotista, procurador do cônjuge em benefício previdenciário (gab. C, p. 87–88).
+> - FGV, TRT-24 2025 Técnico → servidora convidada para conselho de administração: pode, se a **União tiver participação no capital** da empresa; erradas: proibido em qualquer caso, só em SEM ou EP, com autorização do chefe, só em cooperativa (gab. E, p. 59–60).
+> - FGV, IBGE 2017 → coagir subordinado a filiar-se a partido e retirar documento sem anuência = **advertência** (1º item V do gab. C, p. 84).
+
+### Acumulação e responsabilidades (arts. 118 a 126-A)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Acumulação (art. 118):** vedada a remunerada, salvo, com compatibilidade de horário, dois cargos de professor, um de professor com outro técnico ou científico, ou dois privativos de profissionais de saúde (rol da CF); a vedação alcança autarquias, fundações, EP e SEM de todos os entes (§ 1º); proventos só se acumulam com vencimento quando os cargos seriam acumuláveis na atividade (Estratégia, Lei 8.112 Parte 3, p. 9). Um só cargo em comissão, salvo interinidade com opção de remuneração (art. 119); quem acumula dois efetivos e assume comissão se afasta dos dois, salvo compatibilidade com um deles declarada pelas autoridades máximas (art. 120) (p. 9–10).
+- **Três esferas (art. 121):** o servidor responde civil, penal e administrativamente pelo exercício irregular das atribuições (p. 10).
+  - **Civil (art. 122):** ato omissivo ou comissivo, <mark>doloso ou culposo</mark>, com prejuízo ao erário ou a terceiros (responsabilidade subjetiva). Dano ao erário: execução dos bens e, faltando bens, cobrança na forma do art. 46. Dano a terceiro: o Estado indeniza e o servidor responde **em regresso** (CF, art. 37, § 6º). A obrigação passa aos **sucessores**, até o limite da herança (p. 10–11).
+  - **Penal (art. 123):** crimes e contravenções imputados ao servidor nessa qualidade (CP, arts. 312 a 326) (p. 11).
+  - **Administrativa (art. 124):** ato omissivo ou comissivo no desempenho do cargo (p. 11).
+- **Quando o penal amarra o administrativo:** a regra é a independência (art. 125), salvo a absolvição que **negue o fato ou a autoria** (art. 126). Falta de provas, atipicidade ou falta de culpabilidade penal não impedem a punição: é a **falta residual** (Súmula 18 do STF) (p. 11–12). ⚠️ O STJ acrescentou uma terceira hipótese: a <mark>absolvição imprópria por inimputabilidade</mark> (CP, art. 26), com medida de segurança, também impede a sanção; a Administração deve avaliar licença para tratamento de saúde ou aposentadoria por invalidez (Informativo 828, 2024) (p. 51–52).
+- **Quem denuncia não responde (art. 126-A):** ninguém responde civil, penal ou administrativamente por levar à autoridade superior (ou a outra, se houver suspeita dela) informação sobre crime ou improbidade de que soube, ainda que no exercício do cargo (p. 12).
+
+> [!quote]- Texto literal: Súmula 18 do STF (como transcrita no PDF Lei 8.112 Parte 3, p. 12)
+> Pela falta residual, não compreendida na absolvição pelo juízo criminal, é admissível a punição administrativa do servidor público.
+
+> [!tip]- Lupa: quando a sentença penal amarra o PAD
+> - **A ideia em uma frase:** só amarra quando o juiz criminal diz algo que o PAD não pode contradizer: que o fato não existiu, que o servidor não foi o autor ou que ele era inimputável.
+> - **Passo a passo:** (1) condenado no penal → pode ser punido no PAD; (2) absolvido por **inexistência do fato** ou **negativa de autoria** → não pode; (3) absolvido por **falta de provas** ou **atipicidade** → pode (falta residual); (4) absolvido **impropriamente** por inimputabilidade, com medida de segurança → não pode, e a Administração avalia licença ou aposentadoria por invalidez (STJ, Info 828).
+> - **O erro clássico:** "a absolvição por falta de provas vincula"; "o PAD espera o trânsito em julgado da ação penal"; "a cumulação de sanções civil e administrativa é *bis in idem*"; "a responsabilidade civil é só da Administração".
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]]: a lupa das duas exceções da lei, agora com a terceira do STJ.
+> - [[P1 - Direito Administrativo#Rito sumário: acumulação, abandono e inassiduidade (arts. 133 e 140)]]: como se apura a acumulação ilegal.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 3)
+> - **FGV, MPU 2025** → servidor que agrediu o chefe absolvido impropriamente por inimputabilidade, com medida de segurança: **descabe sanção**; a Administração deve avaliar licença para tratamento de saúde ou aposentadoria por invalidez (gab. E, p. 55–56).
+> - FGV, SEFAZ-RJ Auditor Fiscal → a responsabilidade é afastada pela absolvição que **negue o fato ou a autoria**; erradas: responsabilidade civil só da Administração, absolvição por falta de provas vincula, cumular sanções é *bis in idem*, prescrição sempre em 2 anos (gab. E, p. 100).
+> - FGV, SEGEP-MA 2013 → mesmo absolvido no penal, o servidor pode ser **condenado no PAD**; erradas: absolvição por falta de provas impede, PAD só depois do trânsito em julgado (gab. C, p. 93–94).
+> - FGV, PC-MA 2012 Delegado → absolvido por falta de provas e sem advogado no PAD: a demissão **não se anula** (sem repercussão penal; SV 5) (gab. D, p. 98–99).
+> - FGV, Abreu e Lima 2024 → V, V, F: responsabilidade civil por ato doloso ou culposo; regresso no dano a terceiro; a obrigação **se estende** aos sucessores (gab. B, p. 63).
+> - FGV, SUDENE 2013 → o servidor que leva à autoridade informação sobre crime ou improbidade **não responde** (art. 126-A); erradas: responsabilidade só por ato comissivo, civil só por dolo (gab. B, p. 97–98); SUDENE 2013 → o servidor responde **civil, penal e administrativamente** (gab. D, p. 97).
+> - FGV, PC-MG 2025 Delegado → servidora em surto psicótico, absolvida impropriamente: **descabe sanção administrativa** (STJ) (gab. E, Agentes Públicos, p. 215); Câmara dos Deputados 2023 → absolvido por falta de provas pode ser demitido; absolvido por **negativa de autoria**, não (gab. A, p. 229–230).
+
+
+
 ### Regime disciplinar (arts. 116 a 142 e 172)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
@@ -6736,6 +8420,16 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Prescrição da ação disciplinar:** 5 anos (demissão, cassação de aposentadoria ou disponibilidade, destituição de comissionado), 2 anos (suspensão), 180 dias (advertência); ⚠️ corre <mark style="background:rgba(255,0,0,0.25)"><mark style="background:#fff88f">da data em que o fato se tornou conhecido</mark></mark>; a abertura de sindicância ou PAD interrompe (Lei 8.112/1990, art. 142; Planalto).
 - **Exoneração durante o PAD:** quem responde a processo disciplinar só pode ser exonerado a pedido, ou aposentado voluntariamente, <mark style="background:#fff88f">após a conclusão do processo e o cumprimento da penalidade</mark> (Lei 8.112/1990, art. 172; Planalto).
 - ⚠️ **Pegadinha (C04 DADM, Q13 a Q15):** advertência no lugar de demissão (segredo, acumulação); suspensão por "primariedade" na propina; absolvição criminal que "sempre" afasta; cancelamento retroativo; prescrição contada "do fato" (na 8.112 conta do conhecimento, ao contrário da improbidade, que conta do fato).
+- **Penalidades (art. 127):** advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função comissionada. Na aplicação pesam a natureza e a gravidade, <mark>os danos ao serviço público</mark>, agravantes e atenuantes e os antecedentes; o ato menciona sempre o fundamento legal e a causa (art. 128). Não há tipicidade fechada: a autoridade enquadra a conduta (Estratégia, Lei 8.112 Parte 3, p. 14–16).
+- **Advertência (art. 129):** <mark>por escrito</mark>, para o art. 117, I a VIII e XIX, e para o descumprimento de dever que não justifique pena maior (p. 16).
+- **Suspensão (art. 130):** até **90 dias**, na reincidência das faltas de advertência e nas proibições que não dão demissão; até **15 dias** a quem recusar sem justificativa a inspeção médica determinada, cessando com o cumprimento (§ 1º); convertível em **multa de 50%** por dia de vencimento, se conveniente ao serviço, com o servidor obrigado a trabalhar (§ 2º) (p. 17–18).
+- **Abandono × inassiduidade:** abandono = ausência **intencional** por <mark>mais de 30 dias consecutivos</mark> (art. 138); inassiduidade habitual = falta sem causa justificada por <mark>60 dias intercalados em 12 meses</mark> (art. 139) (p. 19).
+- **Cassação e destituição:** cassa-se a aposentadoria ou a disponibilidade de quem praticou, na atividade, falta punível com demissão (art. 134); o comissionado sem cargo efetivo é **destituído** nos casos de suspensão e demissão, e a exoneração anterior se converte em destituição (art. 135). Demissão ou destituição por improbidade, aplicação irregular de dinheiros públicos, lesão aos cofres públicos ou corrupção implicam também **indisponibilidade dos bens e ressarcimento** (p. 21–22).
+- **Retorno ao serviço (art. 137):** demissão pelo art. 117, IX e XI → 5 anos sem nova investidura federal. O parágrafo único (nunca mais voltar, nos casos de crime contra a administração, improbidade, dinheiros públicos, lesão aos cofres e corrupção) foi declarado <mark>inconstitucional, por ser pena perpétua</mark>; em embargos, o STF mandou aplicar a esses casos os **5 anos** do caput até lei nova (p. 21–23 e 52–54).
+- **Sem escolha de pena menor:** caracterizada hipótese do art. 132, a autoridade **não tem discricionariedade** para aplicar pena diversa de demissão (Súmula 650 do STJ) (p. 48).
+- **Competência (art. 141):** ver o quadro abaixo; o Presidente da República pode **delegar** a demissão aos Ministros (STF) (p. 29 e 41).
+- **Prescrição, como o STJ conta (Súmula 635):** começa quando a **autoridade competente para instaurar** conhece o fato; interrompe-se no primeiro ato válido de instauração (sindicância punitiva ou PAD); volta a correr **por inteiro** depois de **140 dias** (60 + 60 do inquérito + 20 do julgamento). Infração que também é crime segue o prazo penal, <mark>mesmo sem ação penal instaurada</mark> (MS 20.857) (p. 30–32 e 54).
+- ⚠️ O art. 170 (registrar nos assentamentos o fato prescrito) foi tido por **inconstitucional** pelo STF (MS 23.262), em controle difuso (p. 42 e 55).
 
 > [!quote]- Texto literal: arts. 117, IX e XII, 125, 126, 131, 132, 142 e 172 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
 > Art. 117. Ao servidor é proibido:
@@ -6795,6 +8489,47 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]]: na improbidade o prazo conta do fato; na ação disciplinar da 8.112, do conhecimento.
 > - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Penalidades (arts. 187 a 197)]]: penalidades no Estatuto do RS.
 
+**Quem aplica a pena** (Lei 8.112, art. 141, quadro do PDF, p. 41)
+
+| Penalidade | Autoridade |
+| --- | --- |
+| Demissão; cassação de aposentadoria ou disponibilidade | Presidente da República, Presidentes das Casas do Legislativo e dos Tribunais Federais, PGR, conforme o vínculo |
+| Suspensão acima de 30 dias | Autoridades de hierarquia imediatamente inferior às acima |
+| Advertência ou suspensão até 30 dias | Chefe da repartição e outras autoridades, na forma dos regimentos |
+| Destituição de cargo em comissão | Autoridade que fez a nomeação |
+
+> [!tip]- Lupa: a conta da Súmula 635 (caso da prova da RFB de 2023)
+> - **A ideia em uma frase:** o prazo nasce no conhecimento da autoridade, para na instauração e, 140 dias depois, recomeça do zero.
+> - **Passo a passo:** fato em 21/08/2015 (não importa) → autoridade conhece em **09/10/2016** (começa a correr) → PAD instaurado em **20/07/2017** (interrompe) → +140 dias = **07/12/2017** (volta a correr, inteiro) → 5 anos = **07/12/2022** → demissão aplicada em 31/07/2022: **não prescreveu** (questão do PDF, p. 79–80).
+> - **O erro clássico:** contar da data do fato; achar que o PAD aberto suspende a prescrição para sempre; somar o tempo antes da instauração ao tempo depois dela; usar 8 anos do crime quando a conduta não é crime.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 3)
+> - **FGV, Analista Tributário da RFB 2023** → conduta punível com demissão, não criminosa: **não prescreveu**, pela Súmula 635 (conhecimento, interrupção, 140 dias, 5 anos por inteiro) (gab. A, p. 79–80).
+> - **FGV, AFRFB 2023** → a mesma Q1 da prova já citada acima; o PDF acrescenta o fundamento do caso de Maria: a lacuna da lei estadual sobre aposentadoria durante o PAD é suprida pela **aplicação subsidiária da Lei 8.112** (AgInt no AgInt no RMS 61.130) (gab. C, p. 77–79).
+> - FGV, TRF1 2024 → interrompida a prescrição pela sindicância punitiva ou pelo PAD, o prazo corre **da data em que cessar a interrupção**; erradas: PAD sem prazo, contar do fato, infração grave imprescritível, 5 anos mesmo sendo crime (gab. E, p. 66–67).
+> - FGV, IBGE 2016 PAD → incontinência pública e conduta escandalosa = **demissão, que prescreve em 5 anos** (gab. A, p. 89); SES-MT 2024 → das listadas, dá demissão a **incontinência pública** (gab. C, p. 65–66).
+> - FGV, IBGE 2016 Auditoria → revelar segredo apropriado em razão do cargo = **demissão** (gab. E, p. 89); MRE 2015 → chefe que usa subordinados e material da repartição em atividade particular = **demissão** (gab. D, p. 90); OAB 2015 → idem: a suspensão de 5 dias aplicada é **insubsistente** (gab. B, p. 90–91); TRT-12 2017 → material de informática usado para a empresa da irmã = **demissão, pelo Presidente do TRT** (gab. A, p. 83).
+> - FGV, TRT-24 2025 → recusa injustificada à inspeção médica = **suspensão de até 15 dias** (gab. B, p. 58–59); TRT-24 2025 → reincidência em advertência e proibições sem demissão, até 90 dias = **suspensão** (gab. B, p. 60–61).
+> - FGV, IBGE 2016 PAD → certo: cancelamento do registro após **3 e 5 anos**; erradas: desconsiderar os danos ao serviço, advertência **verbal**, suspensão de 30 dias pela recusa à inspeção (gab. C, p. 88).
+> - FGV, IBGE 2017 → V, V, F, F: acumulação ilegal com má-fé dá **demissão**, não advertência; ⚠️ é falso que a apuração de abandono e inassiduidade do servidor em estágio sirva "exclusivamente" à avaliação de desempenho (gab. C, p. 84–85).
+> - FGV, SUDENE 2013 → incorreta: inassiduidade por "**30 dias** interpolados" (são 60) (gab. D, p. 96–97); TRE-PA 2010 → certa: demissão por **corrupção** implica indisponibilidade e ressarcimento; erradas: advertência por pensão de estado estrangeiro, "30 dias interpolados", suspensão de 30 dias pela inspeção (gab. C, p. 101–102).
+> - FGV, ENAM 2024 → insubordinação grave provada, servidor com bons antecedentes: ação **improcedente**, a autoridade não podia aplicar pena menor (Súmula 650) (gab. E, p. 68–70).
+> - FGV, OAB 2015 → estável pode ser demitido por **PAD com ampla defesa** (gab. C, p. 91–92).
+
+### Sindicância e afastamento preventivo (arts. 143 a 147)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Dever de apurar (art. 143):** a autoridade que souber de irregularidade é <mark>obrigada a apurá-la imediatamente</mark>, por sindicância ou PAD, com ampla defesa (SUDENE 2013, p. 92–93).
+- **Sindicância (art. 145):** para as faltas mais leves. Dela pode resultar: **arquivamento**; **advertência ou suspensão de até 30 dias**; **instauração de PAD**. Prazo de <mark>30 dias, prorrogável por igual período</mark> a critério da autoridade superior (Estratégia, Lei 8.112 Parte 3, p. 33–35).
+  - ⚠️ Não é etapa obrigatória do PAD: qualquer falta pode ir direto ao PAD; mas pena acima de 30 dias de suspensão exige PAD. Os autos da sindicância entram no PAD como peça informativa; se o relatório apontar crime, cópia ao Ministério Público (art. 154) (p. 35).
+  - Se a sindicância aplicar pena, há contraditório e ampla defesa (CF, art. 5º, LV) (p. 35).
+- **Afastamento preventivo (art. 147):** a autoridade instauradora pode afastar o servidor por até <mark>60 dias, prorrogáveis por igual prazo</mark>, para que não interfira na apuração; **sem prejuízo da remuneração**, porque não é pena; findo o prazo, cessam os efeitos mesmo sem o PAD concluído (p. 37).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 3)
+> - FGV, TRT-24 2025 Analista → da sindicância pode resultar **advertência ou suspensão até 30 dias, PAD e arquivamento** (I, II e III) (gab. E, p. 62–63).
+> - FGV, SEAD-AP 2010 Auditor da Receita → da sindicância **não** resulta o **afastamento preventivo** (gab. A, p. 103).
+> - FGV, SUDENE 2013 → a autoridade que souber de irregularidade é **obrigada a apurá-la imediatamente**, por sindicância ou PAD; erradas: PAD para fato da vida privada sem relação com o cargo, denúncia sem identificação do denunciante (gab. B, p. 92–93). ⚠️ O STJ admite PAD a partir de denúncia anônima, desde que com investigação ou sindicância prévia (Súmula 611).
+
+
 ### Processo administrativo disciplinar (arts. 143 a 182)
 - [ ] status [dom:: 0] [peso:: 2]
 - **Comissão:** três servidores **estáveis**, designados pela autoridade competente, que indica o presidente, ocupante de cargo efetivo superior ou de mesmo nível, ou com escolaridade igual ou superior à do indiciado (Lei 8.112/1990, art. 149; Planalto).
@@ -6802,6 +8537,13 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Prazo e dedicação:** conclusão em até <span class="g-prazo">60 dias</span>, prorrogáveis por igual prazo; sempre que necessário, a comissão dedica tempo integral, com os membros <mark style="background:#fff88f">dispensados do ponto</mark>, até o relatório final (Lei 8.112/1990, art. 152; Planalto).
 - **Revisão:** a qualquer tempo, <mark style="background:#fff88f">a pedido ou de ofício</mark>, quando surgirem fatos novos ou circunstâncias que justifiquem a inocência ou a inadequação da pena (Lei 8.112/1990, art. 174; Planalto); procedente, a penalidade fica sem efeito, com o <mark style="background:#fff88f">restabelecimento de todos os direitos</mark>, salvo a destituição de comissionado, que vira exoneração; da revisão não resulta agravamento (Lei 8.112/1990, art. 182; Planalto).
 - ⚠️ **Pegadinha (C04 DADM, Q16 e Q17):** revisão barrada pela segurança jurídica, só judicial ou só a pedido; revisão sem ressarcimento; e pôr o julgamento dentro do inquérito.
+- **Instauração:** com a publicação do ato que constitui a comissão; o presidente indica o secretário, que pode ser membro (art. 149, § 1º); não podem integrar a comissão cônjuge, companheiro ou parente do acusado, consanguíneo ou afim, em linha reta ou colateral, <mark>até o 3º grau</mark> (§ 2º). Prazo de 60 + 60 dias, mais 20 para o julgamento: 140 dias (Estratégia, Lei 8.112 Parte 3, p. 36).
+- **Instrução (arts. 155 a 159):** depoimentos, acareações, diligências e perícias. O servidor acompanha pessoalmente ou por procurador, arrola e reinquire testemunhas e formula quesitos (art. 156); <mark>a falta de advogado não ofende a Constituição</mark> (SV 5), mas a comissão não pode negar o advogado que o servidor quiser. O presidente pode negar pedido impertinente ou protelatório e a perícia desnecessária. Testemunha depõe **oralmente**, reduzido a termo, sem trazer o depoimento escrito; contradições → acareação. Depois, o interrogatório do acusado; o procurador assiste, não interfere e reinquire só por intermédio do presidente (p. 37–38).
+- **Indiciação e defesa (art. 161):** havendo elementos, a comissão indicia (fatos e provas) e cita o **indiciado** para defesa escrita em <mark>10 dias</mark> (**20**, comum, se houver dois ou mais), prorrogável pelo dobro para diligências; recusa do ciente → prazo conta da data declarada por membro da comissão com duas testemunhas; lugar incerto → **edital** no DOU e em jornal, com **15 dias** da última publicação (p. 38–39).
+- **Revelia:** não equivale a confissão (verdade material); a autoridade designa **defensor dativo**, servidor de cargo igual ou superior, ou de escolaridade igual ou superior à do indiciado. Sempre haverá defesa escrita (p. 39).
+- **Relatório (art. 165):** minucioso e sempre **conclusivo** quanto à inocência ou à responsabilidade, indicando o dispositivo violado e as agravantes e atenuantes; vai à autoridade instauradora (art. 166). Não é preciso intimar o servidor do relatório (STF) (p. 39–40).
+- **Julgamento (arts. 167 a 169):** em **20 dias**, prazo **impróprio**: o atraso não anula, só responsabiliza a autoridade se der causa à prescrição. Pena acima da alçada → vai à autoridade competente; vários indiciados com penas diferentes → julga a competente para a mais grave. <mark>O relatório é acatado, salvo se contrário à prova dos autos</mark> (art. 168): a autoridade pode agravar, abrandar ou isentar, motivando. Relatório pela inocência → arquivamento, salvo se flagrantemente contrário à prova. Vício insanável → nulidade e nova comissão (art. 169). Crime → autos ao MP (art. 171) (p. 40–42).
+- **Revisão (arts. 174 a 182):** é **novo processo**, não segunda instância; ônus da prova do requerente; a simples alegação de injustiça não basta, exige elemento novo (art. 176). Falecido, ausente ou desaparecido o servidor, qualquer pessoa da família pode pedir; incapaz, o curador. Sem prazo. Comissão revisora em 60 dias; julgamento em 20 dias pela <mark>mesma autoridade que aplicou a pena</mark> (art. 181) (p. 45–46).
 
 > [!quote]- Texto literal: arts. 149, 151, 152, 174 e 182 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
 > Art. 149. O processo disciplinar será conduzido por comissão composta de três servidores estáveis designados pela autoridade competente, observado o disposto no § 3o do art. 143, que indicará, dentre eles, o seu presidente, que deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do indiciado.
@@ -6821,6 +8563,67 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!info]- Ponte
 > - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Processo administrativo disciplinar: comissão, instrução e julgamento (arts. 205 a 249)]]: o PAD no Estatuto do RS.
+
+**Prazos do PAD** (síntese do PDF, p. 36–46)
+
+| Etapa | Prazo |
+| --- | --- |
+| Sindicância | 30 dias + 30 |
+| Afastamento preventivo | 60 dias + 60, com remuneração |
+| Inquérito (instauração ao relatório) | 60 dias + 60 |
+| Defesa escrita | 10 dias (20, comum, com vários indiciados; dobro para diligências; 15 por edital) |
+| Julgamento | 20 dias (impróprio) |
+| Conclusão total, para a Súmula 635 | 140 dias |
+| Revisão | Comissão em 60 dias; julgamento em 20 |
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 3)
+> - FGV, TRT-24 2025 → suspensão aplicada, o servidor morre antes de pedir a revisão com provas novas: o **filho pode pedir, a qualquer tempo**, trazendo fatos novos; erradas: pedido personalíssimo, prazo de 5 anos (gab. E, p. 57–58).
+> - FGV, MP-AL 2018 → todas incorretas: revisão "unicamente pelo servidor", sobre "os mesmos fatos, vedada a inovação", julgada por "comissão de autoridade superior" (gab. D, p. 81–82).
+> - FGV, TRT-12 (Analista Judiciário) → demissão executada antes do julgamento do recurso administrativo: mandado de segurança **denegado**, pela autoexecutoriedade e porque o recurso, em regra, não tem efeito suspensivo (gab. B, p. 82–83).
+
+### Rito sumário: acumulação, abandono e inassiduidade (arts. 133 e 140)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Acumulação ilegal (art. 133):** a autoridade notifica o servidor, pela chefia imediata, para **optar em 10 dias improrrogáveis**; omisso, segue o rito sumário: comissão de <mark>2 servidores estáveis</mark>, que já indica autoria e materialidade; instrução sumária (indiciação, defesa e relatório); julgamento (Estratégia, Lei 8.112 Parte 3, p. 42–44).
+  - Prazos: conclusão em **30 dias**, prorrogáveis por até **15**; termo de indiciação em até 3 dias da publicação; defesa escrita em **5 dias**; julgamento em **5 dias** (p. 44).
+  - <mark>Optar até o último dia da defesa = boa-fé</mark>, e a opção vira pedido de exoneração do outro cargo. Provada a má-fé → demissão, destituição ou cassação em relação aos cargos acumulados, comunicando os órgãos de vinculação (p. 44–45).
+- **Abandono e inassiduidade (art. 140):** o mesmo rito; a materialidade é a indicação precisa do período de ausência intencional acima de 30 dias (abandono) ou dos dias de falta sem causa, 60 ou mais intercalados em 12 meses (inassiduidade); o relatório opina sobre a **intencionalidade** da ausência no abandono (p. 45).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Acumulação e responsabilidades (arts. 118 a 126-A)]]: as regras da acumulação.
+> - [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]]: abandono (30 dias seguidos) × inassiduidade (60 intercalados).
+
+### Controle judicial do PAD e súmulas do STJ
+- [ ] status [dom:: 0] [peso:: 2]
+- **Controle judicial restrito (Súmula 665 do STJ):** o juiz examina a regularidade do procedimento e a legalidade, à luz do contraditório, da ampla defesa e do devido processo legal; <mark>não entra no mérito</mark>, salvo flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção (Estratégia, Lei 8.112 Parte 3, p. 49).
+- **Prova emprestada (Súmula 591):** permitida, se autorizada pelo juízo competente e respeitados o contraditório e a ampla defesa (p. 48).
+- **Excesso de prazo (Súmula 592):** só anula com <mark>demonstração de prejuízo à defesa</mark> (p. 48).
+- **Denúncia anônima (Súmula 611):** permite instaurar PAD, se motivada e amparada em investigação ou sindicância (p. 48).
+- **Portaria (Súmula 641):** dispensa a exposição detalhada dos fatos (p. 48).
+- **Improbidade (Súmula 651):** a autoridade administrativa aplica a demissão por improbidade **sem prévia condenação judicial** à perda da função (p. 49).
+- **Capitulação e fundamentação (Súmulas 672 e 674):** mudar a capitulação legal, por si só, não anula o PAD; vale a fundamentação *per relationem* (p. 49).
+- **Lei 9.784 nos estados e municípios (Súmula 633):** aplica-se subsidiariamente, inclusive o prazo decadencial, se não houver norma local (p. 48).
+- **Execução imediata da demissão:** o recurso administrativo, em regra, não tem efeito suspensivo (art. 109) e a sanção é autoexecutória; a demissão produz efeitos antes do julgamento do recurso (p. 82–83).
+
+> [!quote]- Texto literal: SV 5 e Súmulas 591, 592, 611, 641, 650, 651 e 665 do STJ (como transcritas no PDF Lei 8.112 Parte 3, p. 48–49)
+> **SV 5.** A falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição.
+> **591.** É permitida a prova emprestada no processo administrativo disciplinar, desde que devidamente autorizada pelo juízo competente e respeitados o contraditório e a ampla defesa.
+> **592.** O excesso de prazo para a conclusão do processo administrativo disciplinar só causa nulidade se houver demonstração de prejuízo à defesa.
+> **611.** Desde que devidamente motivada e com amparo em investigação ou sindicância, é permitida a instauração de processo administrativo disciplinar com base em denúncia anônima, em face do poder-dever de autotutela imposto à Administração.
+> **641.** A portaria de instauração do processo administrativo disciplinar prescinde da exposição detalhada dos fatos a serem apurados.
+> **650.** A autoridade administrativa não dispõe de discricionariedade para aplicar ao servidor pena diversa de demissão quando caraterizadas as hipóteses previstas no art. 132 da Lei n. 8.112/1990.
+> **651.** Compete à autoridade administrativa aplicar a servidor público a pena de demissão em razão da prática de improbidade administrativa, independentemente de prévia condenação, por autoridade judiciária, à perda da função pública.
+> **665.** O controle jurisdicional do processo administrativo disciplinar restringe-se ao exame da regularidade do procedimento e da legalidade do ato, à luz dos princípios do contraditório, da ampla defesa e do devido processo legal, não sendo possível incursão no mérito administrativo, ressalvadas as hipóteses de flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção aplicada.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Independência das instâncias e declaração de bens]]: a Súmula 651 do lado da improbidade.
+> - [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]]: a Súmula 650 e a 635.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 3)
+> - FGV, ALEP 2024 Procurador → súmula certa: demissão por improbidade **sem prévia condenação judicial** (651); erradas: excesso de prazo anula sempre, prova emprestada vedada, controle judicial amplo, prescrição contada do fato (gab. C, p. 70–71).
+> - FGV, BH 2024 Auditor de Controle Interno → excesso de prazo e pedido de pena mais branda: o controle judicial **não entra no mérito** (665), salvo ilegalidade flagrante, teratologia ou desproporção (gab. D, p. 71–73).
+> - FGV, Nova Iguaçu 2024 Analista Tributário → PAD por denúncia anônima, servidor com advogado: certa, a **SV 5**; erradas: denúncia anônima sempre vedada, portaria com fatos detalhados, prejuízo "à acusação e à defesa", prova emprestada vedada (gab. E, p. 74–75).
+> - FGV, TRT-12 2017 Oficial de Justiça → a comissão pode pedir ao juízo criminal a **interceptação telefônica como prova emprestada**, com contraditório (591) (gab. E, p. 83–84).
+
 
 ## - Improbidade administrativa (Lei nº 8.429/1992).
 - [ ] status [dom:: 1] [peso:: 2]

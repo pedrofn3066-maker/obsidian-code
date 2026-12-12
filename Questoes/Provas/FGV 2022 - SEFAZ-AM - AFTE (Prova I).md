@@ -922,8 +922,8 @@
 > > **(A)** a intervenção é decretada sem contraditório prévio; declarada, o poder concedente tem <mark style="background:#fff88f">30 dias</mark> para instaurar o procedimento, com ampla defesa (art. 33). **(C)** e **(D)** exigem processo antes; **(D)** ainda confunde com encampação; **(E)** nega que exista intervenção.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Administrativo#- Serviço Público.]] — marcado (callout `Prova anterior`)
-> > **Fonte:** resolução própria (Lei 8.987/1995, arts. 32 e 33; a nota traz encampação e caducidade, não a intervenção)
+> > [[P1 - Direito Administrativo#Encargos, intervenção e extinção da concessão (arts. 29 a 39)]] — exato · intervenção, prazos de 30 e 180 dias (desde 11/12/2026); o callout `Prova anterior` segue no [[P1 - Direito Administrativo#- Serviço Público.]]
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md`, `### Encargos, intervenção e extinção da concessão (arts. 29 a 39)` · a intervenção entrou na nota em 11/12/2026 (lote C da ficha 05 da RFB, PDF Estratégia de Serviços Públicos, p. 40–41)
 
 ### Q47
 

@@ -77,8 +77,8 @@
 > > **(C)** A requisição não pode recair sobre bem de outro ente federativo: ofende o pacto federativo. A Constituição só admite medida assim à União, no <mark style="background:#fff88f">estado de defesa e no estado de sítio</mark> (arts. 136, § 1º, II, e 139, VII). **(A)**, **(B)** e **(D)** tratam a requisição como viável; **(E)** acerta a inviabilidade, mas abre exceção para serviço público que o enunciado não sustenta.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Administrativo#- Intervenção do Estado na propriedade.]] — vizinho · requisição em geral, sem a vedação entre entes
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:1865` · cofre (requisição em geral) + resolução própria; a vedação entre entes federativos (jurisprudência do STF) não está na nota
+> > [[P1 - Direito Administrativo#Requisição administrativa (CF, art. 5º, XXV)]] — exato · requisição, com a vedação entre entes (ADI 3.454) e a exceção da União no estado de defesa e de sítio (desde 11/12/2026)
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md`, `### Requisição administrativa (CF, art. 5º, XXV)` · a vedação entre entes entrou na nota em 11/12/2026 (lote A da ficha 05, PDF Estratégia de Intervenção na Propriedade, p. 57–58)
 
 ### Q5
 
@@ -117,8 +117,8 @@
 > > **(E)** A rodovia é <mark style="background:#fff88f">bem de uso comum do povo</mark> e continua afetada à destinação pública mesmo cedida à concessionária; por isso o STJ não admite cobrar da prestadora de saneamento pelo uso da faixa de domínio. **(A)**, **(B)** e **(C)** usam as receitas alternativas da Lei 8.987 para justificar uma cobrança indevida; **(D)** acerta a conclusão mas classifica a rodovia como bem de uso especial.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Administrativo#- Intervenção do Estado na propriedade.]] — vizinho · bens públicos; a tese do STJ não está na nota
-> > **Fonte:** resolução própria (jurisprudência do STJ sobre faixa de domínio; não está no cofre)
+> > [[P1 - Direito Administrativo#Uso de bem público: faixa de domínio e direito real de uso]] — exato · a tese do STJ (REsp 1.817.302) sobre a faixa de domínio da rodovia concedida (desde 11/12/2026)
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md`, `### Uso de bem público: faixa de domínio e direito real de uso` · a tese entrou na nota em 11/12/2026 (lote B da ficha 05, PDF Estratégia de Bens Públicos, p. 17–18)
 
 ### Q7
 
