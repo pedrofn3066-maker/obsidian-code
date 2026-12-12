@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Geral
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Geral/32. 26. Políticas Contábeis, Mudança.pdf
   - inbox/RFB/Contabilidade-Geral/md/32. 26. Políticas Contábeis, Mudança.md
@@ -12,7 +12,7 @@ fontes:
   - inbox/RFB/Contabilidade-Geral/md/34. CPC 47 - Receita de Contrato com.md
   - inbox/RFB/Contabilidade-Geral/35. CPC 32 - Tributos sobre o Lucro.pdf
   - inbox/RFB/Contabilidade-Geral/md/35. CPC 32 - Tributos sobre o Lucro.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 04 - Receita de Contrato com Cliente (CPC 47), Políticas e Erros (CPC 23) e Tributos sobre o Lucro (CPC 32)
@@ -50,3 +50,4 @@ Nota temática prioritária reunindo três pronunciamentos com cobertura mais en
 ## Pendências de leitura
 
 - Leitura integral dos PDFs 34 (112 p.), 32 (36 p.) e 35 (29 p.) — 177 páginas no total — antes de alterar o status para `fichado`.
+- Fichado em 12/12/2026: 16 questões FGV do CPC 23 (PDF 32), 19 do CPC 47 (PDF 34, que repete as mesmas três vezes) e 6 do CPC 32 (PDF 35) em `P2 - Contabilidade Avançada e de Custos`, mais o breakage (direitos não exercidos) no CPC 47, com aviso de que falta o texto oficial do item.

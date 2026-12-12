@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Geral
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Geral/29. 23. Mensuração a Valor justo e a.pdf
   - inbox/RFB/Contabilidade-Geral/md/29. 23. Mensuração a Valor justo e a.md
   - inbox/RFB/Contabilidade-Geral/30. 24. Subvenção e Assistência Gove.pdf
   - inbox/RFB/Contabilidade-Geral/md/30. 24. Subvenção e Assistência Gove.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 03 - Mensuração a Valor Justo (CPC 46) e Subvenção Governamental (CPC 07)
@@ -49,3 +49,4 @@ Nota temática prioritária porque fecha a segunda lacuna explícita registrada 
 ## Pendências de leitura
 
 - Leitura integral das 31 páginas de `29. 23. Mensuração a Valor justo e a.md` e das 33 páginas de `30. 24. Subvenção e Assistência Gove.md` (64 páginas no total) antes de alterar o status para `fichado`.
+- Fichado em 12/12/2026: 2 questões FGV do CPC 46 (PDF 29) e 6 do CPC 07 (PDF 30) em `P2 - Contabilidade Avançada e de Custos`. A teoria já estava na nota.

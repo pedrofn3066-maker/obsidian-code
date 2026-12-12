@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Geral
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Geral/37. 27. Análise das Demonstrações. A.pdf
   - inbox/RFB/Contabilidade-Geral/md/37. 27. Análise das Demonstrações. A.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 02 - Análise das Demonstrações Contábeis (Horizontal, Vertical e Índices)
@@ -42,3 +42,4 @@ Nota temática prioritária voltada ao fechamento da lacuna de validação regis
 ## Pendências de leitura
 
 - Leitura integral das 148 páginas de `37. 27. Análise das Demonstrações. A.md` antes de alterar o status para `fichado`, avaliando depois se `inbox/RFB/Analise-Demonstracoes-Contabeis/` acrescenta algo relevante além deste PDF.
+- Fichado em 12/12/2026: 24 questões FGV do PDF 37 (quase todas de 2026; 1 anulada) no fim de `## Análise das demonstrações` da `P1 - Contabilidade Geral`, mais a linha do endividamento geral na tabela de endividamento. Dois gabaritos registrados com aviso (ciclo de 150 dias do CFC 2026; imobilização 0,30 da AMAZUL 2026).

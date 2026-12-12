@@ -2028,6 +2028,10 @@ O valor justo atua como base obrigatória ou facultativa em múltiplos pronuncia
 > - [[#- Ativo Não Circulante Mantido para Venda|ANCMV (CPC 31)]]: mensuração pelo menor valor entre o valor contábil e o VJLV.
 > - [[ERRO CONTABILIDADE GERAL]]: erros recorrentes ao deduzir custos de transação do valor justo ou confundir Nível 1 com Nível 2.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 46)
+> - FGV, ALE 2018 (Analista Legislativo) → sem evidência em contrário, o mercado principal é **aquele em que a entidade normalmente realizaria a transação** (gab. A, PDF 29 p. 27).
+> - FGV, DPE-MT 2015 (Contador) → na ausência de mercado principal, presume-se a transação **no mercado mais vantajoso** (gab. A, PDF 29 p. 30; repetida na p. 15).
+
 ### - Políticas, erros e estimativas contábeis (CPC 23);
 - [x] status [dom:: 2] [peso:: 3] [prova:: 6] ✅ 2026-11-03
 
@@ -2135,6 +2139,24 @@ Quando for impraticável determinar o efeito em períodos anteriores, aplica-se 
 
 > [!info]- Ponte
 > - [[#- Demonstração de Mudança do Patrimônio Líquido (DMPL);]]: onde aparecem os ajustes retrospectivos de política e de erro (o ponto da FGV 2022, SEFAZ-AM, Q9).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 23)
+> - FGV, EPE 2024 (Analista) → novo tratamento exigido por pronunciamento novo: mudança de **política contábil, com aplicação retrospectiva** (gab. E, PDF 32 p. 21).
+> - FGV, Pref. Nova Iguaçu 2024 (Auditor Fiscal) → passar a tratar o arrendamento como direito de uso pela norma nova: **mudança de política contábil** (gab. E, PDF 32 p. 21).
+> - FGV, CGM-RJ 2023 (Contador) → propriedade para investimento do custo para o valor justo: **mudança na política contábil** (gab. C, PDF 32 p. 31).
+> - FGV, TCE 2022 (Auditor) → exige reapresentação retrospectiva: **alterar o método de mensuração das propriedades para investimento**; as demais são estimativas (gab. B, PDF 32 p. 30).
+> - FGV, CM Fortaleza 2024 (Contador) → provisão revista por informação nova dos advogados: **mudança de estimativa, prospectiva** (gab. B, PDF 32 p. 19).
+> - FGV, SMF 2024 (Auditor Fiscal Tributário) → perda estimada de 4% para 6% por nova base de cálculo: **mudança de estimativa**, efeito de R$ 24.000 (gab. B, PDF 32 p. 28).
+> - FGV, Pref. Nova Iguaçu 2024 (Contador) → passar à linha reta por mudança no padrão de consumo: estimativa, aplicada **só em 31/12/2023** (gab. B, PDF 32 p. 22).
+> - FGV, Pref. RJ 2023 (Fiscal de Rendas) → vida útil reestimada no 11º ano: **mudança de estimativa no período atual e nos futuros** (gab. D, PDF 32 p. 32).
+> - FGV, PC-AM 2021 (Perito) → estimativa que afeta o período corrente e os futuros: **vida útil de ativo depreciável** (gab. B, PDF 32 p. 32).
+> - FGV, SEFAZ 2023 (Auditor Fiscal) → terrenos a valor justo e troca do método de depreciação: **política contábil / estimativa** (gab. C, PDF 32 p. 29).
+> - FGV, TCE 2024 (Auditor) → associação dos tratamentos: **2 – 1 – 3** (prospectiva = estimativa; retrospectiva = política; reapresentação = erro) (gab. C, PDF 32 p. 20).
+> - FGV, Pref. São José dos Campos 2024 (Auditor Tributário) → classificação dos fatos: **mudança na política contábil e erro** (gab. C, PDF 32 p. 18).
+> - FGV, TJ 2024 (Analista Judiciário) → imóvel de uso passado a valor justo: **erro**, e só o valor reconhecido em 2023 é retificado (gab. D, PDF 32 p. 27).
+> - FGV, Pref. Macaé 2024 (Auditor Fiscal) → ativos avaliados a valor justo sem base: erro; saldos retificados de **R$ 130.000 e R$ 130.000** (gab. B, PDF 32 p. 23).
+> - FGV, SEFAZ 2022 (Técnico de Arrecadação) → troca de PEPS por custo médio e correção de erro no caixa: as duas aparecem na **DMPL** (gab. D, PDF 32 p. 34).
+> - FGV, TRT 2022 (Analista Judiciário) → mudança de PEPS na DVA: **ajustar o CMV de X1 e de X2** (gab. C, PDF 32 p. 34).
 
 ### - Receita com Contrato com Cliente (CPC 47)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
@@ -2391,6 +2413,32 @@ A apresentação no balanço patrimonial obedece à cronologia entre a execuçã
 > - [[#- Estoques (CPC 16)]]: produtos acabados e em elaboração antes da transferência do controle ao cliente.
 > - [[Questoes/Pontos/2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2266737 e #2448038.
 
+
+**Direitos não exercidos (breakage) no CPC 47 (comentário do PDF 34, p. 23–25).** Quando o cliente paga antes e a entidade espera que parte do direito não seja usada, essa parte vira receita **na proporção do padrão de uso** dos clientes. Nas **milhas** (programa contínuo, uso esperado ao longo do período), parte já é receita no mês da venda. No **cartão-presente** vendido em 30/04 com validade de 30 dias, nada foi usado na data: tudo fica em passivo (receita diferida) e vira receita em maio, pelo uso ou pelo vencimento.
+
+> [!warning]- Sem literal no cofre
+> O PDF 34 explica o breakage no comentário das questões e não transcreve o item da norma (CPC 47, apêndice B, direitos não exercidos). Conferir o texto oficial antes de citar.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 47)
+> - FGV, SEFAZ-BA 2022 → exceção entre os critérios do contrato: entregar o bem **independentemente da capacidade de receber** (a probabilidade de recebimento é critério) (gab. D, PDF 34 p. 35).
+> - FGV, TCE-RR 2025 (Auditor) → geladeira com garantia legal e garantia estendida vendida à parte: na DRE de dezembro, **receita de vendas de R$ 5.000**; a estendida é obrigação separada, diferida (gab. A, PDF 34 p. 18).
+> - FGV, SEFAZ-PR 2025 (Auditor) → consultoria tributária gratuita prometida para abril: a parte do preço alocada a ela é **reconhecida em abril** (gab. C, PDF 34 p. 20).
+> - FGV, Pref. Niterói 2023 (Analista) → pneus com instalação, alinhamento e balanceamento: **alocar o preço a cada obrigação** pela contraprestação (gab. B, PDF 34 p. 31).
+> - FGV, CVM 2024 (Analista) → telefone + plano por R$ 4.200 no ano: alocação pelo preço de venda individual, **R$ 2.625 ao celular e R$ 1.575 ao plano** (gab. C, PDF 34 p. 29).
+> - FGV, TCE-PE 2025 (Auditor) → milhas: **passivo de R$ 420.000 e receita de R$ 180.000** no mês (gab. D, PDF 34 p. 23).
+> - FGV, CAGE-RS 2025 (Auditor) → cartões-presente vendidos em 30/04 com validade de 30 dias: receita de **R$ 2.000 em maio** (gab. E, PDF 34 p. 24).
+> - FGV, Senado 2022 (Analista) → 1.200 pacotes de R$ 100, 10% não usarão: receita mensal de **R$ 9.000** (gab. D, PDF 34 p. 38).
+> - FGV, TCE-TO 2022 (Analista) → 100 produtos com direito de devolução: **passivo de restituição de R$ 3.000** (gab. D, PDF 34 p. 36).
+> - FGV, CVM 2024 (Analista) → desconto retroativo por volume: contraprestação **variável** e receita de **R$ 1.884.000** (gab. A, PDF 34 p. 30).
+> - FGV, TJ-RN 2023 (Analista) → bônus do tipo tudo ou nada: **método do valor mais provável**, preço de R$ 275 milhões (gab. A, PDF 34 p. 33).
+> - FGV, Pref. RJ 2023 (Fiscal) → bônus que cai 10% por semana, por probabilidades: **R$ 147.500** (gab. D, PDF 34 p. 34).
+> - FGV, TCE-TO 2022 (Auditor) → bônus que cai R$ 10.000 por semana, valor esperado: contraprestação de **R$ 995.000** (gab. D, PDF 34 p. 37).
+> - FGV, MPE-GO 2022 (Analista) → preço que deve cair para R$ 20.000, fato provável: mede-se a receita por **R$ 20.000** (gab. D, PDF 34 p. 39).
+> - FGV, SEFAZ-MG 2023 (Auditor Fiscal) → intermediadora sem estoque (agente) × fornecedor (principal): **R$ 20.000 e R$ 80.000** (gab. C, PDF 34 p. 31).
+> - FGV, CFC 2025.2 → galpão sob encomenda no terreno do cliente: receita **ao longo do tempo**, porque cria ativo que o cliente controla (gab. D, PDF 34 p. 26).
+> - FGV, TJ-MS 2024 (Analista) → só as **comissões (R$ 10.000)** são custo incremental de obter o contrato e viram ativo; due diligence e viagem vão para despesa (gab. A, PDF 34 p. 28).
+> - FGV, SEFAZ-PR 2025 (Auditor) → exigências de divulgação: **I, II e III** (gab. E, PDF 34 p. 21).
+> - FGV, SEFAZ-MT 2023 (Auditor Fiscal) → receitas de contratos com clientes divulgadas à parte, a menos que incluídas em outras demonstrações; a resposta é a **demonstração do resultado abrangente** (gab. D, PDF 34 p. 33).
 
 # Bloco B:
 
@@ -3805,6 +3853,14 @@ Casos do PDF:
 
 > [!info]- Ponte
 > - [[#Lucro Presumido (IRPJ, cap. XIII do Perguntas e Respostas da RFB)]]: o adicional de 10% do IRPJ é um caso de alíquota por faixa de lucro.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 32)
+> - FGV, MP-AL 2018 (Contador) → o ativo fiscal diferido é classificado **sempre no realizável a longo prazo** (gab. B, PDF 35 p. 18).
+> - FGV, SMF 2016 (Auditor Fiscal) → gera ativo fiscal diferido **reconhecer perda por redução ao valor recuperável do imobilizado** (indedutível agora, dedutível depois) (gab. E, PDF 35 p. 20).
+> - FGV, ALE 2018 (Analista Legislativo) → depreciação contábil × fiscal e provisão para contingência: tributo de **R$ 11.220** (gab. C, PDF 35 p. 15).
+> - FGV, ALE 2018 (Analista Legislativo) → prejuízo fiscal com perspectiva de lucro e multa indedutível: **R$ 8.160** (gab. D, PDF 35 p. 16).
+> - FGV, MP-AL 2018 (Contador) → lucro líquido com 34% e diferido reconhecido: **R$ 172.800** (gab. D, PDF 35 p. 19).
+> - FGV, DPE 2015 (Contador) → provisão trabalhista (temporária, gera diferido) e multa (permanente): lucro líquido de **R$ 59.000** (gab. B, PDF 35 p. 26).
 
 ### Lucro Presumido (IRPJ, cap. XIII do Perguntas e Respostas da RFB)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -8589,6 +8645,14 @@ A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o 
 > - [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED]]: o art. 195-A da Lei 6.404 e a reserva.
 
 
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 07)
+> - FGV, MP-AL 2018 (Contador) → terreno recebido como subvenção: reconhecido pelo **valor justo** (gab. D, PDF 30 p. 20).
+> - FGV, ALE 2018 → terreno subvencionado de valor justo R$ 500.000: **Ativo Imobilizado por R$ 500.000**, sem atualizar para R$ 700.000 no fim do ano (gab. B, PDF 30 p. 21).
+> - FGV, ALE 2018 (Assistente Legislativo) → subvenção que a entidade não vai distribuir como dividendo: **reserva de lucros** (de incentivos fiscais) (gab. C, PDF 30 p. 20).
+> - FGV, TJ 2014 (Analista Judiciário) → subvenção não monetária a valor justo: no balanço, **em passivo, como receita diferida** (gab. D, PDF 30 p. 26).
+> - FGV, DPE 2014 (Técnico Superior) → recurso recebido com condição a cumprir: **passivo não circulante, ajustado a valor presente** (gab. C, PDF 30 p. 10).
+> - FGV, 2015 (Analista de Desenvolvimento) → terreno de valor justo R$ 8 milhões para fábrica de 25 anos: **receita de R$ 8 milhões ao longo da operação** (gab. C, PDF 30 p. 27).
 
 ## - Estoques (CPC 16)
 - [ ] status [dom:: 4] [peso:: 3] [prova:: 4]

@@ -385,6 +385,7 @@ Medem de onde vem o capital (próprio × terceiros) e o perfil da dívida.
 | Índice | Fórmula | Leitura |
 | --- | --- | --- |
 | Participação de Capital de Terceiros (PCT) | (PC + PNC) / PL | quanto de capital de terceiros para cada R$1 de capital próprio — quanto menor, melhor |
+| Endividamento Geral (EG) | (PC + PNC) / Ativo Total | quanto do ativo é financiado por terceiros; complemento do capital próprio (EG + PL/AT = 100%) (PDF 37 do Estratégia RFB, p. 15–16) |
 | Composição do Endividamento (CE) | PC / (PC + PNC) | fatia da dívida total que vence no curto prazo — quanto menor, melhor (dívida mais alongada) |
 | Imobilização do Patrimônio Líquido (IPL) | (Investimentos + Imobilizado + Intangível) / PL | quanto do capital próprio está aplicado no ativo permanente — quanto menor, melhor (sobra PL para financiar o giro) |
 | Imobilização de Recursos Não Correntes (IRNC) | (Investimentos + Imobilizado + Intangível) / (PL + PNC) | idem, mas contra todo o capital de longo prazo (próprio + terceiros) — quanto menor, melhor |
@@ -489,6 +490,33 @@ Exemplo: LL 120; PL 400; Ativo Total 1.000.
 
 ⚠️ A fórmula LAJIR / LAIR, que aparecia aqui como "equivalente", é outra medida: o grau de alavancagem financeira da administração financeira, que mede a sensibilidade do lucro por ação à variação do LAJIR. Não é o ROE / ROA. Se a questão der LAJIR e LAIR, aplique essa; se der ROE e ROA, aplique a primeira.
 
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, análise das demonstrações)
+> - FGV, AMAZUL 2026 (Técnico) → acompanhar a despesa com juros ao longo dos anos: análise **horizontal da DRE** (gab. B, PDF 37 p. 97).
+> - FGV, PC-PI 2026 (Perito) → análise vertical do ativo: imobilizado de R$ 70.000 sobre ativo de R$ 250.000 = **28%** (gab. B, PDF 37 p. 98).
+> - FGV, PC-PI 2026 (Perito) → análise vertical da DRE depois de fatos de janeiro (aluguel de dezembro pago não é despesa de janeiro): lucro líquido = **41,44%** da receita (gab. C, PDF 37 p. 101).
+> - FGV, NAV Brasil 2026 (Contador) → análise vertical: lucro bruto = **57,14%** da receita líquida; o ganho na venda do imóvel não entra no lucro bruto (gab. D, PDF 37 p. 146).
+> - FGV, TJ-SC 2026 (Analista) → análise vertical: estoque = **46,15%** do ativo total (gab. B, PDF 37 p. 137).
+> - FGV, AMAZUL 2026 (Técnico) → índice de liquidez pedido: **1,33** (gab. D, PDF 37 p. 102).
+> - FGV, NAV Brasil 2026 (Contador) → liquidez imediata = 30.000 / 60.000 = **0,50** (gab. B, PDF 37 p. 145).
+> - FGV, AMAZUL 2026 (Contador) → com realizável a longo prazo zero e passivo não circulante positivo, a liquidez geral **não é igual a nenhum outro índice** (gab. E, PDF 37 p. 105).
+> - FGV, ALE-RO 2026 (Analista) → trocar PEPS por custo médio em país inflacionário muda o estoque e, por isso, a liquidez **corrente e geral** (a seca e a imediata não usam estoque) (gab. D, PDF 37 p. 106).
+> - FGV, DPE 2015 → depois das operações, as liquidezes corrente e geral **reduziram** (gab. B, PDF 37 p. 59).
+> - FGV, PC-PI 2026 (Perito) → CCL com IR diferido (não circulante), dívida de 540 dias e terreno mantido para venda (circulante): **R$ 91.000** (gab. D, PDF 37 p. 108).
+> - FGV, TCE-SC 2026 (Auditor) → terreno que só estará disponível para venda em 2027 não vira mantido para venda; imobilização do PL = **70%** (gab. C, PDF 37 p. 117).
+> - FGV, AMAZUL 2026 (Contador) → imobilização do PL após aumento de capital com dois terrenos: **0,30** (gab. B, PDF 37 p. 126). ⚠️ Gabarito da banca: somando o terreno para valorização (investimento), como na fórmula de Matarazzo da nota, daria 0,50.
+> - FGV, NAV Brasil 2026 (Contador) → endividamento geral = (500.000 − 350.000) / 500.000 = **30%** (gab. A, PDF 37 p. 145).
+> - FGV, AMAZUL 2026 (Técnico) → aumento de capital em dinheiro: o endividamento geral **diminui**, porque cai a parcela do ativo financiada por terceiros (gab. D, PDF 37 p. 115).
+> - FGV, TJ-SC 2026 (Analista) → passar a usar valor residual diferente de zero reduz a depreciação, o ativo fica maior e o endividamento geral **parece menor** (gab. A, PDF 37 p. 142).
+> - FGV, ALE 2014 (Técnico Superior) → política de obtenção de recursos: indicadores de **endividamento** (gab. B, PDF 37 p. 58).
+> - FGV, Cia. de Processamento 2014 (Analista) → decidir onde aplicar recursos: indicadores de **rentabilidade** (gab. D, PDF 37 p. 57).
+> - FGV, ALE-GO 2026 (Analista) → aporte de capital em caixa com o mesmo lucro: **ROA e ROE diminuem** (gab. A, PDF 37 p. 112).
+> - FGV, ALE-RO 2026 (Analista) → margem líquida = (600 − 150 − 200 − 85) / 600 = **27,50%** (gab. A, PDF 37 p. 112).
+> - FGV, ALE-GO 2026 (Analista) → receita subiu, CMV igual e lucro operacional caiu: **as despesas operacionais aumentaram** (gab. B, PDF 37 p. 125).
+> - FGV, PC-PI 2026 (Perito) → grau de alavancagem financeira crescente: maior **dependência de capital de terceiros** (gab. D, PDF 37 p. 120).
+> - FGV, CFC 2026 (Bacharel) → ciclo pedido: **150 dias** (gab. C, PDF 37 p. 119). ⚠️ Com os dados do enunciado (70 dias de estoque, 90 de recebimento, 20 de pagamento), o ciclo operacional seria 160 e o financeiro 140; registrado como gabarito da banca.
+> - FGV, COMPESA 2016 (Analista) → evento único que pode explicar a mudança dos índices: **integralização de capital com estoques** (gab. E, PDF 37 p. 56).
+> - Anulada: CFC 2026 (PL a partir da liquidez seca), PDF 37 p. 104.
 
 ## Noções de contabilidade aplicada ao setor público (CASP) — cobertura preventiva
 - [ ] status [dom:: 2] [peso:: 2]
