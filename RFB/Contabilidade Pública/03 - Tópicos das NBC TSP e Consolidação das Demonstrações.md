@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Pública
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Publica/16. Tópicos das NBC TSP.pdf
   - inbox/RFB/Contabilidade-Publica/md/16. Tópicos das NBC TSP.md
   - inbox/RFB/Contabilidade-Publica/17. Consolidação das Demonstrações C.pdf
   - inbox/RFB/Contabilidade-Publica/md/17. Consolidação das Demonstrações C.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 03 - Tópicos das NBC TSP e Consolidação das Demonstrações
@@ -47,3 +47,4 @@ Nota temática prioritária que aprofunda o bloco de NBC TSPs esparsas com cober
 ## Pendências de leitura
 
 - Leitura integral das 205 páginas de `16. Tópicos das NBC TSP.md` e das 13 páginas de `17. Consolidação das Demonstrações C.md` (218 páginas no total), cruzando vigência com a tabela de [[P2 - CASP]], antes de alterar para `fichado`.
+- Fichado em 12/12/2026: 13 questões FGV de NBC TSP 13 e 13 de outras NBC TSP (PDF 16; duas repetidas na p. 167) na `P2 - CASP`. O PDF 17 (consolidação) não tem questão FGV.

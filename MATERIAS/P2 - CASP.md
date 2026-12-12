@@ -490,10 +490,10 @@ II - empresa controlada: sociedade cuja maioria do capital social com direito a 
 | Fato | Enfoque orçamentário | Enfoque patrimonial |
 | --- | --- | --- |
 | I. Aprovação da LOA em R$ 400 mil (50% corrente, 50% capital) | Previsão da Receita e Fixação da Despesa em R$ 400.000 | Não afeta o patrimônio — é fato orçamentário puro |
-| II. Lançamento de impostos R$ 200 mil, arrecadados 70% | Arrecadação da Receita em R$ 140.000 (200.000 × 0,70) | VPA de R$ 200.000 no lançamento; saldo a arrecadar (crédito tributário) de R$ 60.000 |
+| II. Lançamento de impostos R$ 200 mil, arrecadados 70% | Arrecadação da Receita em R$ 140.000 (200.000 × 0,70) | <mark style="background:rgba(255,0,0,0.25)">VPA de R$ 200.000 no lançamento</mark>; saldo a arrecadar (crédito tributário) de R$ 60.000 |
 | III. Operação de crédito de R$ 200 mil recebida à vista e usada na compra à vista de um imóvel | Arrecadação de receita de capital de R$ 200.000; depois, liquidação de despesa de capital de R$ 200.000 | Dois fatos permutativos: primeiro +Bancos/+Empréstimos; depois +Imobilizado/−Bancos — nenhum altera o PL (o segundo é variação qualitativa) |
 | IV. Empenho, liquidação e pagamento de folha de pessoal de R$ 120 mil | Despesa reconhecida em R$ 120.000 | VPD por causa da liquidação da despesa com pessoal |
-| V. Recebimento de garantia de R$ 20 mil, passível de devolução | Ingresso extraorçamentário de R$ 20.000 | Variação patrimonial qualitativa (não é receita) |
+| V. Recebimento de garantia de R$ 20 mil, passível de devolução | Ingresso extraorçamentário de R$ 20.000 | <mark style="background:rgba(255,0,0,0.25)">Variação patrimonial qualitativa</mark> (não é receita) |
 
 **Caso clássico de prova — Aquisição e consumo de material de expediente (estoque):** no enfoque orçamentário a despesa ocorre no **empenho**; no enfoque patrimonial, a VPD só ocorre no <mark style="background:#fff88f">consumo efetivo (saída do estoque)</mark>, não na licitação, no empenho, na entrega nem na simples requisição (`ERRO CASP`, 06/10, #3385303):
 
@@ -873,6 +873,9 @@ Critérios de avaliação dos elementos patrimoniais:
 
 **Critérios de saída:** itens **não intercambiáveis** e bens/serviços de projetos específicos → **identificação específica**. Regra geral: **PEPS** ou **custo médio ponderado** (base periódica ou a cada lote recebido). ⚠️ **UEPS não é aceito.** Custo-padrão e método de varejo podem ser usados por conveniência **se o resultado se aproximar do custo**. Estoque recebido sem contraprestação (ex.: medicamentos doados após desastre) = **valor justo** na data do recebimento.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 04)
+> - FGV, DPE-RJ 2018 (Técnico Superior) → estoque adquirido sem contraprestação: mensurado pelo **valor justo** (gab. A, PDF 16 p. 137).
+
 ## - Investimento
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
@@ -880,6 +883,9 @@ Critérios de avaliação dos elementos patrimoniais:
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** conceito — CASP: investimento avaliado pelo custo; a certa é "(A) receber as distribuições de lucros, apenas."
 > **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q65]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, MEP no setor público)
+> - FGV, TJ-RN 2023 (Analista) → resultado das investidas no 1º exercício após a aquisição, pela equivalência: **gera VPA e VPD** (gab. E, PDF 16 p. 197).
 
 ## - Imobilizado
 - [ ] status [dom:: 1] [peso:: 3]
@@ -939,6 +945,9 @@ Depreciação: seção própria em [[#- Depreciação\|Depreciação]], logo aba
 
 Quando: (a) alienado; ou (b) **não há mais expectativa** de benefício econômico futuro ou potencial de serviços com uso ou alienação.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 07)
+> - FGV, DPE-RJ 2018 (Técnico Superior) → modelo da reavaliação, regra geral: aumento **na reserva de reavaliação**, redução **no resultado** (gab. B, PDF 16 p. 157).
+
 ## - Intangível
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -962,6 +971,9 @@ Quando: (a) alienado; ou (b) **não há mais expectativa** de benefício econôm
 **Amortização (vida útil definida):** inicia quando o ativo está **disponível para uso**. **Cessa** na primeira de 3 datas: classificado como **mantido para venda**; incluído em **grupo mantido para venda**; **desreconhecido**. Métodos: **linear** (linha reta/cotas constantes), **saldos decrescentes**, **unidades produzidas**; método e período revisados ao menos ao fim de cada exercício.
 
 **Baixa:** na **alienação** (inclusive sem contraprestação) ou quando não há expectativa de benefício econômico/potencial de serviços. Ganho ou perda = **valor líquido da alienação − valor contábil**, no resultado do período do desreconhecimento.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, intangível)
+> - FGV, Pref. Cuiabá 2014 (Auditor Fiscal) → direito de marca de 5 anos, renovável a custo insignificante por mais 15: vida útil de **vinte anos** (gab. D, PDF 16 p. 174).
 
 ## - Depreciação
 - [ ] status [dom:: 1] [peso:: 3]
@@ -1011,6 +1023,10 @@ C 1.2.3.8.x (−) Dep. Acumuladas        100
 ⚠️ Desde 2021, **não é mais admitido** reconhecer aumento/diminuição de reavaliação direto no resultado do exercício (era facultativo até a 7ª edição do MCASP) — precisa passar pela Reserva de Reavaliação.
 
 **Ativos de contrato de concessão** também se sujeitam normalmente a depreciação, reavaliação e redução ao valor recuperável — sem regra especial que os isente.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, depreciação)
+> - FGV, IBGE 2016 (Analista) → depreciação pelas unidades produzidas (custo R$ 360.000, 300.000 unidades): **R$ 24.000** (gab. A, PDF 16 p. 164; repetida na p. 167).
+> - FGV, IBGE 2016 (Analista) → pelo MCASP, **componentes de custo significativo são depreciados separadamente** (gab. D, PDF 16 p. 165; repetida na p. 167).
 
 ## - Redução ao valor recuperável
 - [ ] status [dom:: 1] [peso:: 3]
@@ -1748,6 +1764,10 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 
 > [!quote]- Texto literal: Custos dos empréstimos (MCASP, via `ERRO CASP`, 25/09)
 > Custos dos empréstimos: são os juros e outros custos em que a entidade incorre relacionados com o empréstimo de recursos. Esses custos podem incluir: a. Juros de empréstimos obtidos em curto e longo prazos e de saldo bancário a descoberto; b. Amortização de descontos ou prêmios relacionados com empréstimos obtidos; c. Amortização de custos adicionais relacionados com empréstimos obtidos; d. Encargos financeiros relativos a arrendamentos mercantis financeiros e contratos de concessão de serviços públicos; e. Variações cambiais decorrentes de empréstimos em moeda estrangeira, na extensão em que elas sejam consideradas como ajuste do custo dos juros.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, custos de empréstimos)
+> - FGV, DPE-RJ 2018 (Técnico Superior) → valores capitalizados no edifício do hospital e nos equipamentos de imagem: **R$ 15.720.000 e R$ 2.500.000** (gab. D, PDF 16 p. 195).
+
 ## - Propriedade para investimento
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -1772,6 +1792,9 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 ⚠️ **Pendência no PDF (p. 42–43):** o item 7.5.3 (Modelo do Custo) repete o texto do valor justo ("escolhe o modelo do valor justo") e faz remissão à NBC TSP 07 — trecho aparentemente trocado; não completo, conferir na norma.
 
 **Alienação/desreconhecimento:** na alienação ou quando permanentemente retirada de uso sem benefício esperado. Ganho/perda = **receita líquida de venda − valor contábil**, no resultado (salvo *leaseback*, se outra NBC TSP dispuser).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 06)
+> - FGV, DPE-RJ 2018 (Técnico Superior) → exemplos de propriedade para investimento: **I, III e IV** (o edifício próprio arrendado por arrendamento operacional entre eles) (gab. E, PDF 16 p. 152).
 
 ## - Partes Relacionadas (NBC TSP 22)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -1802,6 +1825,9 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 
 > [!info]- Ponte
 > - [[#- Outras NBC TSPs]]: irmã das demais normas pontuais do Bloco C. Mesmo tema, na norma privada, no CPC 05.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 22)
+> - FGV, PC-AM 2021 (Perito) → são partes relacionadas: **entidade que pertence ao pessoal-chave da administração e membro próximo da família de acionista majoritário** (gab. D, PDF 16 p. 83).
 
 ## - Políticas contábeis, mudança de estimativa e retificação de erro (NBC TSP 23)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -1850,6 +1876,9 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 
 > [!quote]- Texto literal: evento subsequente (NBC TSP 25, via PDF 16 p.106-107)
 > Evento subsequente é aquele evento, seja favorável ou desfavorável, que ocorre entre a data das demonstrações contábeis e a data na qual é autorizada a emissão dessas demonstrações. [...] mesmo se estes eventos ocorrerem após (a) a divulgação do resultado do período, (b) a autorização das demonstrações contábeis da entidade controlada ou (c) a publicação de outra informação relacionada a essas demonstrações contábeis.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 25)
+> - FGV, POLITEC-AP 2022 (Perito) → evento que **não** exige ajuste: decisão, depois da data das DCs, de **distribuir benefícios adicionais** em programa de serviços comunitários (gab. D, PDF 16 p. 108).
 
 ## - Outras NBC TSPs
 - [ ] status [dom:: 1] [peso:: 3]
@@ -1954,6 +1983,9 @@ Quadro: exemplos do item 17.
 **Passivo:** **regra** — sempre que reconhece o ativo da concessão, reconhece **também um passivo**, inicialmente pelo **valor justo**, ajustado por outros valores transferidos entre as partes. ⚠️ **Exceção:** **não** reconhece passivo quando o ativo **preexistente da concedente** é **reclassificado** como ativo da concessão.
 
 **Formas de compensação da concessionária:** (a) pagamentos a ela — **financiamento de passivos**; (b) outros meios — **concessão de direitos à concessionária**; (c) parte por assunção de passivo financeiro e parte por concessão de direito — **modelo bifurcado**. O **encargo financeiro e a tarifa** pelos serviços prestados pela concessionária são contabilizados como **despesa**.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 05)
+> - FGV, DPE-RJ 2018 (Técnico Superior) → o modelo de **financiamento de passivo** se caracteriza pela **obrigação incondicional de pagar à concessionária** pela construção ou melhoria do ativo (gab. C, PDF 16 p. 145).
 
 ## - Procedimentos contábeis específicos
 - [ ] status [dom:: 1] [peso:: 3]
@@ -2095,7 +2127,7 @@ Estados, Distrito Federal e Municípios contribuem para a formação do **FUNDEB
 > **Como cobrou:** conceito — V/F com quatro itens (gab. C: V, F, V, F). O terceiro, tido como verdadeiro, diz que o PCASP "é estruturado em classes, sendo as contas iniciadas pelo número 1 pertencentes ao Ativo e as iniciadas pelo número 2 ao Passivo". Os subsistemas financeiro e de compensação (itens 1 e 2) e o lançamento "em subsistema distinto" (item 4) a nota não trata.
 > **Lastro:** PDF p. 5 · [[IBAM 2025 - Mauá - AFTM#Q24]]
 
-⚠️ É por isso que os passivos e ativos contingentes — [[#- Provisões, passivos e ativos contingentes\|vistos acima]] — entram nas **classes 7 e 8** (controle), nunca nas classes 1/2 (patrimonial): eles não satisfazem os critérios de reconhecimento patrimonial.
+⚠️ É por isso que os passivos e ativos contingentes — [[#- Provisões, passivos e ativos contingentes\|vistos acima]] — entram nas **<mark style="background:rgba(255,0,0,0.25)">classes 7 e 8</mark>** (controle), nunca nas classes 1/2 (patrimonial): eles não satisfazem os critérios de reconhecimento patrimonial.
 
 > [!example]- Prova anterior: IBAM 2025 · Mauá · Q38 (gab. D · preliminar)
 > **Trecho usado:** "passivos e ativos contingentes… entram nas classes 7 e 8 (controle), nunca nas classes 1/2 (patrimonial)"
@@ -2511,6 +2543,9 @@ Escrituração: [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Bal
 
 **Vigência:** a partir de **1º de janeiro de 2021**, salvo normativo nacional com prazo específico — mesma data da NBC TSP 17. (item Vigência, p. 5)
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 16)
+> - FGV, PC-AP 2022 (Perito) → controladas a valor justo nas demonstrações separadas: dividendos reconhecidos **quando se estabelece o direito de recebê-los** (gab. E, PDF 16 p. 200).
+
 # Bloco D:
 
 ## - Introdução às DCs
@@ -2592,6 +2627,21 @@ Escrituração: [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Bal
 > [!info]- Ponte
 > - [[#- Balanço Orçamentário]]: o BO é a materialização, no Brasil, da comparação orçado × realizado que a NBC TSP 13 exige — as "notas explicativas mínimas" do BO (regime, período, entidades) espelham as divulgações desta norma.
 > - [[#- Regimes orçamentário e patrimonial]]: o regime orçamentário misto (Lei 4.320, art. 35) é o que a NBC TSP 13 chama de "regime orçamentário".
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 13)
+> - FGV, IMBEL 2021 (Contador) → orçamento final é o **ajustado por reservas, transferências, alocações, créditos adicionais e outras mudanças autorizadas** (gab. B, PDF 16 p. 118).
+> - FGV, Pref. Nova Iguaçu 2024 (Contador) → o orçamento **final** é o orçamento **original** ajustado (gab. E, PDF 16 p. 117).
+> - FGV, CGM-Niterói 2024 (Auditor) → o orçamento final inclui as alterações aprovadas pelo Legislativo sobre o orçamento **original** (gab. C, PDF 16 p. 118).
+> - FGV, TCE-PI 2025 (Auditor) → entram no orçamento final **reservas e transferências; alocações e créditos adicionais (I e II)**; estimativas para os períodos seguintes não (gab. B, PDF 16 p. 116).
+> - FGV, TCE-PA 2024 (Auditor) → o orçamento aprovado estima as receitas **com base nos planos atuais e nas condições econômicas previstas** (gab. E, PDF 16 p. 119).
+> - FGV, SES-MT 2024 (Contador) → afirmativas sobre por que o orçamento original muda (despesas imprevistas, queda de receita): **V – V – V** (gab. A, PDF 16 p. 121).
+> - FGV, Pref. Macaé 2024 (Contador) → "em muitos casos, orçamento final e realizado são iguais": **correta**, porque o orçamento é revisado ao longo do período (gab. B, PDF 16 p. 123).
+> - FGV, Pref. Vitória 2024 (Contador) → final igual ao realizado porque **a execução é monitorada e o original é revisado progressivamente** (gab. E, PDF 16 p. 124).
+> - FGV, TCE-GO 2024 (Analista) → afirmativas sobre a forma de apresentar a comparação orçado × realizado: **V – F – V** (gab. C, PDF 16 p. 126).
+> - FGV, TJ-MT 2024 (Analista) → basta identificar as diferenças quando o orçamento **é elaborado para o mesmo período, as mesmas entidades e na mesma forma** das DCs (gab. D, PDF 16 p. 135).
+> - FGV, SEFAZ-AM 2022 (Técnico) → orçamento por competência sem base comparável: conciliam-se **receitas totais, despesas totais e fluxos líquidos das três atividades** (gab. E, PDF 16 p. 132).
+> - FGV, CGM-Niterói 2024 (Auditor) → os totais da demonstração orçamentária se conciliam aos fluxos líquidos **operacionais, de investimento e de financiamento** (gab. E, PDF 16 p. 136).
+> - FGV, MACAEPREV 2024 (Analista) → classificação das diferenças entre o realizado em base comparável e o das DCs (regime, temporais, de entidade): **V – V – F – V** (gab. C, PDF 16 p. 134).
 
 ## - Balanço Orçamentário
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-19
@@ -2886,7 +2936,7 @@ Imobilizado · propriedade para investimento · intangível · ativos financeiro
 | **Passivo Permanente** | dívidas fundadas e outras que **dependam** de autorização legislativa para amortização ou resgate |
 | **Contas de Compensação** | bens, valores, obrigações e situações não compreendidas acima e que possam vir a afetar o patrimônio (atos potenciais) |
 
-⚠️ Não confundir: a NBC TSP 11 usa **circulante × não circulante**; a Lei 4.320 usa **financeiro × permanente** (critério orçamentário). Os atos potenciais ficam nas **contas de compensação** (natureza de informação de controle do PCASP), não no ativo/passivo.
+⚠️ Não confundir: a NBC TSP 11 usa **<mark style="background:rgba(255,0,0,0.25)">circulante × não circulante</mark>**; a Lei 4.320 usa **financeiro × permanente** (critério orçamentário). Os atos potenciais ficam nas **contas de compensação** (natureza de informação de controle do PCASP), não no ativo/passivo.
 
 > [!quote]- Texto literal: art. 105, Lei 4.320/64 (PDF 14 p.19)
 > Art. 105. O Balanço Patrimonial demonstrará:
@@ -2914,6 +2964,61 @@ Imobilizado · propriedade para investimento · intangível · ativos financeiro
 Todos os itens de receita e despesa reconhecidos no período entram no resultado, salvo norma que exija outro tratamento. **Conteúdo mínimo:** (a) receita; (b) despesa; (c) parcela do resultado de coligadas, controladas e empreendimento controlado em conjunto pela **equivalência patrimonial**; (d) ganhos ou perdas antes dos tributos na alienação de ativos ou pagamento de passivos de operações em **descontinuidade**; (e) **resultado patrimonial** do período.
 
 Como alocação do resultado, divulga-se o resultado atribuível a **não controladores** e a **controladores**. ⚠️ "Receitas" e "despesas" da norma equivalem a **VPA** e **VPD** — a nomenclatura brasileira não existe nas normas internacionais.
+
+**Estrutura da DVP no MCASP (PDF 12 do Estratégia RFB, p. 5–11).** O modelo do MCASP separa as variações em **quantitativas aumentativas (VPA)** e **quantitativas diminutivas (VPD)**; o resultado patrimonial é o confronto entre elas e vai compor o saldo patrimonial do BP. O modelo da Lei 4.320 (art. 104) separa em **resultantes** e **independentes** da execução orçamentária. A DVP lembra a DRE, mas o resultado patrimonial **não é indicador de desempenho**: mede quanto o serviço público alterou o patrimônio.
+
+| VPA (7 grupos) | VPD (9 grupos) |
+| --- | --- |
+| Impostos, Taxas e Contribuições de Melhoria | Pessoal e Encargos |
+| Contribuições | Benefícios Previdenciários e Assistenciais |
+| Exploração e Venda de Bens, Serviços e Direitos | Uso de Bens, Serviços e Consumo de Capital Fixo |
+| VPA Financeiras (descontos obtidos, juros auferidos, prêmio de resgate de títulos e debêntures) | VPD Financeiras (juros incorridos, descontos concedidos, comissões, despesas bancárias, correções monetárias) |
+| Transferências e Delegações Recebidas | Transferências e Delegações Concedidas |
+| Valorização e Ganhos com Ativos e Desincorporação de Passivos | Desvalorização e Perda de Ativos e Incorporação de Passivos |
+| Outras VPA (resultado positivo da equivalência patrimonial, dividendos) | Tributárias |
+| | Custo das Mercadorias e Produtos Vendidos, e dos Serviços Prestados |
+| | Outras VPD (premiações, incentivos, equalizações, resultado negativo com participações) |
+
+**Natureza × função.** A NBC TSP 11 deixa escolher a análise das VPD por natureza ou por função; como o PCASP detalha as VPD por natureza, o MCASP torna o **método da natureza obrigatório** e o da função **facultativo**, publicado adicionalmente. Os termos "natureza" e "função" aqui **não** são os da execução orçamentária.
+
+**Notas da DVP.** Divulgam separadamente a natureza e o valor dos itens relevantes de VPA e VPD; alguns itens vão para as notas **mesmo sem valor relevante**: redução ao valor recuperável do imobilizado e reversões, baixas de imobilizado, baixas de investimento, reestruturações e reversão de provisões de reestruturação, unidades descontinuadas e constituição ou reversão de provisões.
+
+> [!quote]- Texto literal: método da natureza no MCASP (via PDF 12, p. 12)
+> Como a estrutura do PCASP detalha as VPD conforme a abordagem da natureza, a utilização do método da NATUREZA é OBRIGATÓRIA para todos os entes, sendo facultado publicar, adicionalmente, análise segundo o método da função.
+
+> [!tip]- Lupa: como a FGV pega a DVP
+> **Na prova:** (1) "resultado patrimonial" sai só das variações **quantitativas**; as qualitativas (permutas) não entram; (2) juros **incorridos** e descontos **concedidos** são VPD financeiras, juros **auferidos** e descontos **obtidos** são VPA financeiras; (3) equivalência positiva e dividendos estão em **Outras VPA**; (4) a DVP usa as classes **3 (VPD) e 4 (VPA)** do PCASP; (5) despesas "com saúde e com educação" são método da **função**, e "depreciação, transporte, publicidade" são da **natureza**.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, DVP)
+> - FGV, Pref. Canaã dos Carajás 2025 (Analista) → art. 104 da Lei 4.320: alterações **resultantes ou independentes** da execução orçamentária e resultado **patrimonial** (gab. E, PDF 12 p. 20).
+> - FGV, AGENERSA 2023 (Analista) → demonstração que evidencia as alterações no patrimônio e indica o resultado patrimonial: **DVP** (gab. D, PDF 12 p. 30).
+> - FGV, TCE-PA 2024 (Auxiliar) → resultado patrimonial = confronto das variações quantitativas **aumentativas e diminutivas** (gab. C, PDF 12 p. 26).
+> - FGV, MPE-AL 2018 (Auditor) → resultado pelo confronto das variações **quantitativas aumentativas e diminutivas** (gab. B, PDF 12 p. 36).
+> - FGV, TCE-TO 2022 (Auditor) → as alterações da DVP **possibilitam a apuração do resultado patrimonial do exercício** (gab. D, PDF 12 p. 34).
+> - FGV, TCE-TO 2022 (Analista) → a DVP usa as classes de **VPA e VPD** (gab. D, PDF 12 p. 31).
+> - FGV, CM Salvador 2018 (Analista) → DVP elaborada com as **classes 3 (VPD) e 4 (VPA)** do PCASP (gab. E, PDF 12 p. 36).
+> - FGV, CGU 2022 (Auditor) → para quem vem da DRE: as VPD devem ser apresentadas **pelo método da natureza**; o resultado patrimonial **não** é o principal indicador de desempenho (gab. C, PDF 12 p. 30).
+> - FGV, TJ-TO 2022 (Contador) → a DVP **deve detalhar as VPD pelo método da natureza** (gab. C, PDF 12 p. 33).
+> - FGV, TCE-TO 2022 (Analista) → VPD **apresentadas conforme a natureza, como no PCASP** (gab. A, PDF 12 p. 35).
+> - FGV, STN 2024 (Auditor) → contas da DVP pelo método da função: **despesas com educação e com saúde** (gab. D, PDF 12 p. 25).
+> - FGV, Pref. Vitória 2024 (Contador) → NBC TSP 11, despesas subclassificadas por programa: **serviços públicos gerais, assistência social e assuntos econômicos** (gab. B, PDF 12 p. 27).
+> - FGV, TJ-MT 2024 (Analista) → VPA financeiras: **descontos obtidos, juros auferidos e prêmio de resgate de títulos e debêntures** (gab. B, PDF 12 p. 28).
+> - FGV, TJ-AP 2024 (Contador) → juros incorridos, descontos concedidos, comissões e correções monetárias: **VPD** (financeiras) (gab. C, PDF 12 p. 23).
+> - FGV, ALEP 2024 (Técnico) → conta de Outras VPA: **resultado positivo da equivalência patrimonial** (gab. C, PDF 12 p. 23).
+> - FGV, CVM 2024 (Analista) → recursos aplicados em benefícios previdenciários e assistenciais, dois exercícios: **na DVP** (gab. B, PDF 12 p. 24).
+> - FGV, CGE-PB 2024 (Auditor) → pensões, BPC e benefícios eventuais ao longo de 5 anos: **DVP, subgrupo benefícios previdenciários e assistenciais** (gab. D, PDF 12 p. 29).
+> - FGV, IBGE 2016 (Analista) → exemplo de VPD do grupo transferências e delegações concedidas: **subvenções econômicas** (gab. A, PDF 12 p. 40).
+> - FGV, IBGE 2016 (Analista) → reconhece-se variação patrimonial quantitativa quando a entidade **apropria juros incorridos** (gab. C, PDF 12 p. 41).
+> - FGV, PC-AM 2022 (Perito) → fato orçamentário que entra na DVP como VPA: **receita tributária** (gab. B, PDF 12 p. 32).
+> - FGV, CM Aracaju 2021 (Contador) → estoque de R$ 450.000 com controle patrimonial; o consumo gera **VPD de R$ 300.000** (gab. B, PDF 12 p. 35).
+> - FGV, TJDFT 2022 (Analista) → na DVP, as **contas intraorçamentárias são excluídas para consolidação** no âmbito de cada ente (gab. C, PDF 12 p. 32).
+> - FGV, TRT-24 2025 (Analista) → vão às notas mesmo sem valor relevante: **baixas de imobilizado, baixas de investimento e provisões** (I, II e III) (gab. E, PDF 12 p. 22).
+> - FGV, MPU 2025 (Analista) → leitura de extrato da DVP: **as VPD variaram mais que as VPA** de um ano para o outro (gab. D, PDF 12 p. 21).
+> - FGV, TCE-RJ 2024 (Estagiário) → cálculo de resultado a partir dos grupos da DVP: **R$ 210.000** (gab. A, PDF 12 p. 26).
+> - FGV, ALERJ 2017 (Especialista) → operações que reduzem o PL: **R$ 153.000** (gab. B, PDF 12 p. 37).
+> - FGV, ALERJ 2017 (Especialista) → operações sem impacto no patrimônio (qualitativas): **R$ 1.180.000** (gab. D, PDF 12 p. 38).
+> - FGV, IBGE 2017 (Analista) → resultado das transações com variação aumentativa e diminutiva: **R$ 5.300** (gab. D, PDF 12 p. 39).
+> - FGV, IBGE 2017 (Analista) → transações sem efeito no PL: **R$ 63.300** (gab. C, PDF 12 p. 40).
 
 ## - DFC
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
@@ -2986,6 +3091,57 @@ Ganhos e perdas não realizados de variação cambial **não são fluxos de caix
 **Geração líquida de caixa** = 18.972.320 + 19.200.000 + 10.600.000 = **R$ 48.772.320**
 **Saldo final** = geração líquida + saldo inicial = 48.772.320 + 12.000.000 = **R$ 60.772.320**
 
+**Equivalente de caixa e saque a descoberto (NBC TSP 12, via PDF 13 do Estratégia RFB, p. 32, 41 e 45).** Equivalente de caixa atende compromissos de **curto prazo**, é prontamente conversível em quantia conhecida e tem risco insignificante; normalmente só se qualifica com vencimento de **cerca de três meses ou menos** da aquisição (aplicação "realizável em 12 meses" não entra). Ações de outras entidades ficam fora, salvo se forem, em essência, equivalentes de caixa. O saque a descoberto exigível à vista e que integra a gestão de caixa pode compor caixa e equivalentes na DFC, mas **em regra é passivo circulante** no balanço.
+
+> [!quote]- Texto literal: NBC TSP 12, item 9 (via PDF 13, p. 45)
+> Os equivalentes de caixa são mantidos com a finalidade de atender a compromissos de caixa de curto prazo e, não, para investimento ou outros fins. Para que o investimento seja qualificado como equivalente de caixa, ele deve ser prontamente conversível em quantia conhecida de caixa e estar sujeito a risco insignificante de mudanças de valor. Portanto, o investimento normalmente se qualifica como equivalente de caixa somente quando tiver vencimento de curto prazo de, por exemplo, três meses ou menos a partir da data de aquisição. Os investimentos em ações de outras entidades são excluídos dos equivalentes de caixa, a menos que sejam, essencialmente, equivalentes de caixa.
+
+> [!warning]- Saque a descoberto: DFC × BP
+> A FGV cobrou os dois lados: na PGM-Niterói 2023 a certa é que saldos bancários negativos **são incluídos** em caixa e equivalentes (DFC); na TCE-PA 2024 o saque a descoberto sem recomposição imediata vai para o **passivo circulante** (BP). O comentário do PDF 13 (p. 41) diz que a inclusão no caixa é exceção e "não deve ser aplicada indiscriminadamente".
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, DFC)
+> - FGV, TJ-AP 2024 (Analista) → aplicações de alta liquidez que o MCASP considera equivalentes de caixa: **mensuradas a valor justo, atualizadas até a data das demonstrações** (gab. C, PDF 13 p. 31).
+> - FGV, STN 2024 (Auditor) → ações para venda, ações para dividendos e aplicação realizável em 12 meses: equivalentes de caixa = **zero** (gab. A, PDF 13 p. 32).
+> - FGV, TCE-PA 2024 (Auditor) → requisito que **não** é dos equivalentes de caixa: **serem conversíveis para pagamento de despesas futuras** (gab. C, PDF 13 p. 33).
+> - FGV, TCE-TO 2022 (Analista) → requisito que não ajuda a enquadrar como equivalente: **estar relacionada a fluxos de caixa contratuais** (gab. E, PDF 13 p. 47).
+> - FGV, MPE-SC 2022 (Analista) → classificar a aplicação em **pré ou pós-fixada não é critério** de nível de risco (gab. A, PDF 13 p. 53).
+> - FGV, PGM-Niterói 2023 (Analista) → **saldos bancários negativos são incluídos** como componente de caixa e equivalentes (gab. D, PDF 13 p. 44).
+> - FGV, TCE-PA 2024 (Auditor) → saque a descoberto que só será recomposto em cerca de oito meses: no BP, **passivo circulante** (gab. D, PDF 13 p. 40).
+> - FGV, ALE-TO 2024 (Analista) → seguro contra incêndio pago à vista: atividade **operacional** (gab. A, PDF 13 p. 37).
+> - FGV, IMBEL 2021 (Analista) → recebimento de impostos, taxas, contribuições e multas: **atividade operacional** (gab. B, PDF 13 p. 58).
+> - FGV, CVM 2024 (Analista) → receita que forma os ingressos operacionais do município: **remuneração das disponibilidades** (gab. D, PDF 13 p. 38).
+> - FGV, TCM-SP 2015 (Agente) → só itens operacionais: **receitas derivadas e transferências correntes concedidas** (gab. B, PDF 13 p. 64).
+> - FGV, IBGE 2016 (Analista) → o MCASP recomenda os desembolsos operacionais **por função** (gab. B, PDF 13 p. 62).
+> - FGV, TCE-TO 2022 (Analista) → no detalhamento dos fluxos, os ingressos operacionais seguem **a origem das receitas** (gab. D, PDF 13 p. 48).
+> - FGV, DPE-RO 2015 (Técnico) → na DFC, os restos a pagar são **evidenciados no momento do pagamento** (gab. D, PDF 13 p. 65).
+> - FGV, Câmara dos Deputados 2024 (Analista) → juros recebidos por **instituição financeira pública** sobre empréstimos concedidos: **atividade operacional** (gab. B, PDF 13 p. 35).
+> - FGV, SEAD-SE 2025 (EPPGG) → instituição financeira pública concede R$ 800.000 e recebe R$ 500.000 de amortização: **diminuição de R$ 300.000 na atividade operacional** (gab. A, PDF 13 p. 68).
+> - FGV, TCE-PA 2024 (Auditor) → recebimento de R$ 50.000 por solução de litígio sobre computadores: **atividade operacional** (gab. A, PDF 13 p. 40).
+> - FGV, CM São Paulo 2024 (Consultor) → pagamentos por solução de litígios: **R$ 120.000** nas operacionais (gab. E, PDF 13 p. 33).
+> - FGV, TCE-PA 2024 (Auditor) → associação de recebimentos às atividades: **1 – 3 – 2** (gab. B, PDF 13 p. 39).
+> - FGV, STN 2024 (Auditor) → aumento de caixa pela atividade de financiamento: **emissão de debêntures** (gab. B, PDF 13 p. 38).
+> - FGV, SEFAZ-AM 2022 (Auditor) → geração de caixa no financiamento: **emissão de debêntures, empréstimos contraídos, notas promissórias, hipotecas** (gab. D, PDF 13 p. 50).
+> - FGV, DPE-RO 2015 (Analista) → item do financiamento: **operações de crédito** (gab. D, PDF 13 p. 65).
+> - FGV, IBGE 2017 (Analista) → financiamento no modelo do MCASP: **integralização do capital social de empresas dependentes** (gab. E, PDF 13 p. 61).
+> - FGV, TRT-24 2025 (Analista) → empréstimo de longo prazo da União ao Estado: **investimento para a União e financiamento para o Estado** (gab. B, PDF 13 p. 67).
+> - FGV, TCE-PI 2025 (Auditor) → venda de equipamentos e outras operações: **geração de R$ 23.000 na atividade de investimento** (gab. D, PDF 13 p. 66).
+> - FGV, TCE-RR 2025 (Auditor) → permuta entre escolas (computador por material e R$ 2.000): só o caixa entra, **R$ 2.000** (gab. B, PDF 13 p. 67).
+> - FGV, CM Salvador 2018 (Analista) → transações de investimento e financiamento sem caixa (aquisição financiada, arrendamento): **nas notas explicativas** (gab. A, PDF 13 p. 61).
+> - FGV, DNIT 2024 (Analista) → método indireto: ajustar o resultado pelas **variações em estoques e contas operacionais a receber e a pagar** (gab. A, PDF 13 p. 41).
+> - FGV, DNIT 2024 (Analista) → efeito da variação cambial no caixa: **separado dos fluxos das atividades operacionais, de investimento e de financiamento** (gab. C, PDF 13 p. 42).
+> - FGV, DNIT 2024 (Analista) → fluxo em moeda estrangeira: **na moeda funcional, pela taxa da data do fluxo** (gab. A, PDF 13 p. 34).
+> - FGV, IMBEL 2021 (Contador) → conversão do fluxo em moeda estrangeira: **taxa na data da ocorrência do fluxo** (gab. C, PDF 13 p. 58).
+> - FGV, DNIT 2024 (Analista) → tributos sobre o resultado saem das operacionais quando **identificados especificamente com financiamento e investimento** (gab. E, PDF 13 p. 43).
+> - FGV, CGE-SC 2023 (Auditor) → fluxo pedido a partir de debêntures, royalties, empréstimos e outros recebimentos: **R$ 78.000** (gab. D, PDF 13 p. 43).
+> - FGV, CGU 2022 (Auditor) → fluxo líquido das atividades de investimento: 160.000 − 74.000 = **R$ 86.000** (gab. D, PDF 13 p. 49).
+> - FGV, TJ-TO 2022 (Contador) → hospital: operacional gera 800 + 30 − 60 − 40 = **R$ 730.000**; investimento consome R$ 250.000 (ambulâncias e empréstimo concedido); financiamento consome R$ 100.000 (gab. E, PDF 13 p. 57).
+> - FGV, SEFIN-RO 2018 (Contador) → a atividade de financiamento **gerou R$ 80.000** (gab. E, PDF 13 p. 60).
+> - FGV, TJ-AP 2024 (Analista) → fluxo líquido pedido pelo modelo do MCASP: **R$ 882 mil** (gab. D, PDF 13 p. 35).
+> - FGV, PGM-Niterói 2023 (Analista) → fluxo líquido das atividades operacionais: **R$ 1.053** (gab. D, PDF 13 p. 47).
+> - FGV, TJDFT 2022 (Analista) → fluxo líquido pedido a partir da execução orçamentária: **−R$ 170 milhões** (gab. C, PDF 13 p. 51).
+> - FGV, TJ-TO 2022 (Contador) → saldo final de caixa apurado na DFC: **R$ 1.955** (gab. E, PDF 13 p. 54).
+> - FGV, DPE-RJ 2019 (Técnico Superior) → saldo final de caixa e equivalentes: **R$ 48.560** (gab. B, PDF 13 p. 59).
+
 ## - DMPL
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-24
 
@@ -2994,6 +3150,9 @@ Ganhos e perdas não realizados de variação cambial **não são fluxos de caix
 **Deve demonstrar:** (a) o **resultado patrimonial** do período; (b) cada item de receita e despesa reconhecido **diretamente no PL** (por outras NBCs TSP) e o total; (c) o total de receitas e despesas (a + b), separando o atribuível aos **proprietários da controladora** e à participação de **não controladores**; (d) por componente do PL, os **efeitos de mudanças de política contábil e correção de erros**.
 
 **Na DMPL ou nas notas:** transações com proprietários (distribuições em separado); saldo de resultados acumulados no início e no fim do período e as alterações; conciliação do valor contábil de cada componente do PL no início e no fim, com cada alteração à parte.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, DMPL)
+> - FGV, CGE-SC 2023 (Auditor) → contribuições de detentores de capital próprio que aumentam a participação residual na controlada: **ajuste direto no patrimônio líquido** (gab. A, PDF 16 p. 196).
 
 ## - Notas explicativas
 - [ ] status [dom:: 1] [peso:: 3]

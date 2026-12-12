@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Pública
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Publica/12. Aula 11 - Demonstração das Varia.pdf
   - inbox/RFB/Contabilidade-Publica/md/12. Aula 11 - Demonstração das Varia.md
   - inbox/RFB/Contabilidade-Publica/13. Aula 12 - DCASP-  DFC. DMPL. Not.pdf
   - inbox/RFB/Contabilidade-Publica/md/13. Aula 12 - DCASP-  DFC. DMPL. Not.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 02 - DCASP - DVP, DFC, DMPL e Notas Explicativas
@@ -47,3 +47,4 @@ Nota temática prioritária que fecha três headings muito curtos em [[P2 - CASP
 ## Pendências de leitura
 
 - Leitura integral das 43 páginas de `12. Aula 11 - Demonstração das Varia.md` e das 104 páginas de `13. Aula 12 - DCASP-  DFC. DMPL. Not.md` (147 páginas no total), conferindo eventuais ajustes do MCASP 11ª edição antes de alterar para `fichado`.
+- Fichado em 12/12/2026: 29 questões FGV de DVP (PDF 12) e 41 de DFC (PDF 13, que repete as questões duas vezes) na `P2 - CASP`, mais a estrutura da DVP pelo MCASP (VPA × VPD, natureza obrigatória e função facultativa, notas mesmo sem relevância) e o equivalente de caixa e o saque a descoberto na DFC.

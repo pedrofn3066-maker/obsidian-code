@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Pública
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Publica/19. Aula 19 - Tópicos Selecionados d.pdf
   - inbox/RFB/Contabilidade-Publica/md/19. Aula 19 - Tópicos Selecionados d.md
   - inbox/RFB/Contabilidade-Publica/20. Aula 20 - Tópicos Selecionados d.pdf
   - inbox/RFB/Contabilidade-Publica/md/20. Aula 20 - Tópicos Selecionados d.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 05 - Tópicos Selecionados da LRF (RREO, RGF, Dívida e Endividamento)
@@ -41,3 +41,4 @@ Nota temática prioritária que assegura o recorte contábil da Lei de Responsab
 ## Pendências de leitura
 
 - Leitura integral das 31 páginas de `19. Aula 19 - Tópicos Selecionados d.md` e das 67 páginas de `20. Aula 20 - Tópicos Selecionados d.md` (98 páginas no total) antes de alterar o status para `fichado`.
+- Fichado em 12/12/2026: as 2 questões FGV dos PDFs 19 e 20 (dívida consolidada com precatórios; operação de crédito entre instituição financeira estatal e outro ente) no fim da LRF, Bloco VIII, da `P1 - Direito Financeiro`.

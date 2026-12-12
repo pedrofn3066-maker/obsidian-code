@@ -1770,6 +1770,10 @@ Repartição do limite global (art. 20), em % da RCL:
 > [!info]- Ponte
 > - Em [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: os arts. 9º (limitação de empenho) e 23 (recondução do pessoal) são os que o art. 65 suspende ou dispensa.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, LRF, dívida)
+> - FGV, TCE-ES 2022 (Auditor) → no controle da dívida: **para os limites, há casos em que precatórios judiciais integram a dívida consolidada** (gab. E, PDF 19 de Contabilidade Pública p. 29).
+> - FGV, Pref. Teresina 2020 (Procurador) → a LRF **permite** operação de crédito entre instituição financeira estatal e **outro** ente da Federação que **não** se destine a financiar despesas correntes nem a refinanciar dívida não contraída com a própria instituição (exceção do art. 35, § 1º); com o ente controlador é vedada (gab. B, PDF 20 de Contabilidade Pública p. 39).
+
 ## - Manual de demonstrativos fiscais
 - [ ] status [dom:: 2] [peso:: 2]
 
