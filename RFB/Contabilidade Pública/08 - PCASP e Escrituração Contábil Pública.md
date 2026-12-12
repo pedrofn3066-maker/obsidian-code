@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Pública
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Publica/8. Aula 07 - Plano de Contas Aplicad.pdf
   - inbox/RFB/Contabilidade-Publica/md/8. Aula 07 - Plano de Contas Aplicad.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 08 - PCASP e Escrituração Contábil Pública
@@ -38,3 +38,4 @@ Nota temática de recalibragem FGV (44 menções FGV no arquivo) para o Plano de
 ## Pendências de leitura
 
 - Leitura integral das 98 páginas de `8. Aula 07 - Plano de Contas Aplicad.md` antes de alterar o status para `fichado`.
+- **Fichado em 12/12/2026** (recalibração FGV) em [[P2 - CASP#- PCASP e escrituração contábil pública]]: as 42 questões FGV do PDF 8 em callouts *Cobrado em prova*, distribuídas nos `####` da seção, e quatro pontos novos com literal: definição das três naturezas de informação (p. 25), atualização anual e PCASP Estendido (p. 65–66), consolidação do ente (dígitos 1, 3, 4 e 5 entram; 2 sai) e doação de bem entre entes (p. 81 e 96), e baixa da dívida ativa nas três naturezas, com lupa (p. 76–77). O restante da teoria do PDF já estava na nota.

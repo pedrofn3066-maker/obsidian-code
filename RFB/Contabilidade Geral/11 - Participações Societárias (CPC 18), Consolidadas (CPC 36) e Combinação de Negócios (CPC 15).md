@@ -12,7 +12,7 @@ fontes:
   - inbox/RFB/Contabilidade-Geral/md/27. 8. Tratamento das Participações.md
   - inbox/RFB/Contabilidade-Geral/28. 9. Combinação de negócios- defin.pdf
   - inbox/RFB/Contabilidade-Geral/md/28. 9. Combinação de negócios- defin.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 11 - Participações Societárias (CPC 18), Consolidadas (CPC 36) e Combinação de Negócios (CPC 15)
@@ -42,3 +42,4 @@ Nota temática voltada ao bloco de investimentos societários, segundo maior pes
 ## Pendências de leitura
 
 - Leitura integral dos PDFs 26 (62 p.), 27 (41 p.) e 28 (33 p.) — 136 páginas no total — antes de alterar o status para `fichado`, priorizando os PDFs 26 e 27.
+- **12/12/2026, CPC 18 (PDF 26) recalibrado para a FGV** em [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]]: as 27 questões FGV em callouts *Cobrado em prova* (influência significativa, aplicação do MEP, REP e goodwill) e dois pontos novos com literal (art. 179, III, para o grupo Investimentos; diluição sem perda de controle no PL, CPC 36, item 23). Falta o CPC 36 (PDF 27) e o CPC 15 (PDF 28); a ficha segue `nao-lido`.

@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Geral
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Geral/16. 1. Estrutura Conceitual para Ela.pdf
   - inbox/RFB/Contabilidade-Geral/md/16. 1. Estrutura Conceitual para Ela.md
@@ -12,7 +12,7 @@ fontes:
   - inbox/RFB/Contabilidade-Geral/md/17. Princípios Contábeis.md
   - inbox/RFB/Contabilidade-Geral/18. Tópicos Selecionados da Lei 6.40.pdf
   - inbox/RFB/Contabilidade-Geral/md/18. Tópicos Selecionados da Lei 6.40.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 05 - Estrutura Conceitual (CPC 00 R2), Princípios e Lei 6.404-76
@@ -43,3 +43,4 @@ Nota temática de recalibragem FGV sobre a base normativa estrutural (100 menç�
 ## Pendências de leitura
 
 - Leitura integral dos PDFs 16 (108 p.), 17 (104 p.) e 18 (97 p.) — 309 páginas no total — antes de alterar o status para `fichado`, priorizando as baterias FGV dos PDFs 16 e 17.
+- Fichado em 12/12/2026: 78 questões FGV distintas dos PDFs 16, 17 e 18 (4 do PDF 16 repetem o PDF 2 e ficaram lá) distribuídas em `P2 - Contabilidade Avançada e de Custos` (um callout por capítulo do CPC 00, princípios e regimes, Lei 6.404 no Balanço Patrimonial), mais teoria nova com literal: eficiência econômica, formas dos direitos (item 4.6) e atualização do custo histórico. Avisos na nota: PC-PI 2026 (tempestividade × competência) e CGM-RJ 2023 ("confiabilidade").

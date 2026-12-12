@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Geral
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Geral/1. 1. Aspectos Introdutórios.pdf
   - inbox/RFB/Contabilidade-Geral/md/1. 1. Aspectos Introdutórios.md
@@ -16,7 +16,7 @@ fontes:
   - inbox/RFB/Contabilidade-Geral/md/4. 2. Fatos contábeis e respectivas.md
   - inbox/RFB/Contabilidade-Geral/5. 4.1. Livros Contábeis Obrigatório.pdf
   - inbox/RFB/Contabilidade-Geral/md/5. 4.1. Livros Contábeis Obrigatório.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 01 - Atos e Fatos Contábeis, Escrituração e Contabilidade Básica
@@ -52,3 +52,4 @@ Nota temática prioritária porque fecha a lacuna expressamente sinalizada em [[
 ## Pendências de leitura
 
 - Leitura integral dos PDFs 1 (47 p.), 2 (34 p.), 3 (78 p.), 4 (60 p.) e 5 (89 p.) — 308 páginas no total — antes de alterar o status para `fichado`, começando pelo PDF 4 (lacuna explícita do MOC).
+- Fichado em 12/12/2026: 40 questões FGV dos PDFs 1 a 5 distribuídas em `P2 - Contabilidade Avançada e de Custos` (aspectos introdutórios, patrimônio e equação fundamental, contas e teorias, atos e fatos, lançamentos e livros). A teoria desses PDFs já estava na nota. Uma questão (FUNSAÚDE 2021, equação) ficou com aviso sobre o gabarito.

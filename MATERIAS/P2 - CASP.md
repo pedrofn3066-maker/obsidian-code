@@ -116,6 +116,10 @@ O campo de aplicação passou de **integral × parcial** (NBC T 16.1, revogada) 
 > [!quote]- Texto literal: art. 83, Lei 4.320/64 (PDF 2 p.27)
 > Art. 83. A contabilidade evidenciará perante a Fazenda Pública a situação de todos quantos, de qualquer modo, arrecadem receitas, efetuem despesas, administrem ou guardem bens a ela pertencentes ou confiados.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, campo de aplicação)
+> - FGV, Câmara dos Deputados 2023 (Analista Legislativo, Contador) → a EC é **obrigatória** para as estatais **dependentes**; as **independentes** aplicam de forma facultativa ou por determinação do órgão regulador ou fiscalizador. As erradas invertem os dois grupos ou proíbem a aplicação (gab. D, PDF 2 p. 36).
+> - FGV, CGM Rio de Janeiro 2023 (Contador) → seguir o MCASP nas demonstrações é **facultativo** para os **conselhos profissionais**, na leitura da STN (gab. A, PDF 2 p. 37).
+
 #### Objeto
 
 **Objeto da CASP = <mark style="background:#fff88f">patrimônio público</mark>**, e não o orçamento público. ⚠️ Pegadinha clássica: trocar o objeto por "orçamento público" (ou planejamento, ou qualquer outra coisa). A CASP estuda o orçamento como *meio*, não como objeto.
@@ -168,6 +172,34 @@ Componente central da transparência contábil do setor público. Engloba as dem
 > **A armadilha:** (A) "provedor voluntário de recursos financeiros à entidade": parece usuário primário, mas não é o público para quem o RCPG é feito.
 > **Como resolver:** a nota lista os usuários primários e diz que analistas, mídia, agências de risco e entidades de auditoria usam a informação, mas o RCPG não é feito para eles (CASP:88).
 
+**Múltiplos relatórios e RCPG específico (EC; PDF 15 p. 10, 96–97, 106–107).** O RCPG pode reunir **vários relatórios**, cada um atendendo a uma parte dos objetivos. Um RCPG **específico** cabe quando há necessidade do usuário que nenhum relatório existente atende **e** ele é mais adequado aos objetivos e às características qualitativas do que pôr a informação num relatório já existente. Para decidir **onde** pôr a informação (nas demonstrações ou em outro RCPG), a EC usa três fatores: **natureza**, **especificidade à jurisdição** e **conexão**.
+
+> [!quote]- Texto literal: múltiplos relatórios, RCPG específico e alocação da informação (EC, reproduzida no PDF 15 p. 10, 97, 107)
+> [...] os RCPGs podem compreender múltiplos relatórios, cada qual atendendo a certos aspectos dos objetivos e do alcance da elaboração e divulgação da informação contábil. Os RCPGs abrangem as demonstrações contábeis, incluindo as suas notas explicativas. Os RCPGs abrangem também a apresentação de informações que aprimoram, complementam e suplementam as demonstrações contábeis.
+>
+> Um RCPG específico pode ser necessário quando:
+> (a) necessidades adicionais de informação do usuário, não satisfeitas por relatório existente, são identificadas; e
+> (b) um RCPG específico para satisfazer essas necessidades é mais adequado ao alcance dos objetivos da elaboração e da divulgação da informação contábil e do cumprimento das características qualitativas do que a inclusão da informação em relatório já existente.
+>
+> Os fatores relevantes para as decisões sobre alocar a informação entre as demonstrações contábeis e outros RCPGs incluem:
+> Natureza: se a natureza da informação – por exemplo, histórica versus prospectiva – indica a inclusão da informação no mesmo ou em RCPG diferente em razão das considerações relacionadas a, por exemplo, comparabilidade e/ou compreensibilidade;
+> Especificidade à jurisdição: se os fatores específicos à jurisdição, como, por exemplo, os dispositivos legais vigentes, especificarem regras acerca da localização da informação; e
+> Conexão: se a informação adicional considerada precisa ou não estar conectada de modo estreito com a informação já incluída em relatório existente.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, RCPG e usuários)
+> - FGV, TJ-RS 2023 (Analista Judiciário) → o RCPG **pode compreender múltiplos relatórios**, cada um atendendo a objetivos diferentes (gab. D, PDF 2 p. 38).
+> - FGV, TCE-TO 2022 (Analista Técnico) → exemplo de usuário primário: **usuários dos serviços e seus representantes** (gab. E, PDF 2 p. 39; repetida no PDF 15 p. 118).
+> - FGV, TCE-PI 2021 (Assistente de Administração) → usuários primários: usuários dos serviços, provedores de recursos **e membros do Poder Legislativo** (gab. E, PDF 2 p. 40; repetida no PDF 15 p. 133).
+> - FGV, SEFAZ-ES 2021 (Auditor Fiscal da Receita Estadual) → usuário primário: **os cidadãos que recebem os serviços** (gab. E, PDF 2 p. 40; repetida no PDF 15 p. 133).
+> - FGV, Senado Federal 2022 (Consultor Legislativo) → usuários primários: **os usuários dos serviços e os provedores de recursos** (gab. B, PDF 15 p. 123).
+> - FGV, CFC 2025 (Bacharel em Ciências Contábeis) → F–V–V. A 1ª é falsa: o RCPG é para usuários que **não** têm a prerrogativa de exigir relatório sob medida. Verdadeiras: o Legislativo é usuário primário quando representa usuários de serviços e provedores; há usuários e provedores que **não são cidadãos** (agências bilaterais ou multilaterais) (gab. C, PDF 15 p. 75).
+> - FGV, SEAD-SE 2025 (Especialista em Políticas Públicas) → usuários dos serviços e provedores podem decidir sobre **preferências de voto** e sobre as representações que delegam aos eleitos, com possível efeito na alocação de recursos (gab. E, PDF 15 p. 80).
+> - FGV, DNIT 2024 (Analista Administrativo) → V–F–V: o RCPG não atende a necessidades específicas de grupos; é falso que **nenhum** usuário possa exigir relatório sob medida (alguns podem, mas o RCPG não é feito para eles); o alcance limita o que pode ser reportado (gab. E, PDF 15 p. 105).
+> - FGV, CGE-SP 2025 (Auditor Estadual de Controle) → o objetivo da elaboração do RCPG é o **fornecimento de informação útil** aos seus usuários (gab. D, PDF 15 p. 87).
+> - FGV, TCE-PA 2024 (Auditor de Controle Externo) → os objetivos da elaboração e divulgação são determinados com base **nas necessidades de informação dos usuários** (gab. D, PDF 15 p. 94).
+> - FGV, Câmara dos Deputados 2023 (Consultor de Orçamento) → um relatório específico cabe quando é **mais adequado ao alcance dos objetivos** e das características qualitativas do que incluir a informação em relatório existente; não por exigência da auditoria nem por ter custo menor (gab. E, PDF 15 p. 97).
+> - FGV, DNIT 2024 (Analista Administrativo) → fatores para alocar a informação entre as demonstrações e outros RCPGs: **natureza, especificidade à jurisdição e conexão** (gab. A, PDF 15 p. 107).
+
 **Regime:** os RCPGs devem ser elaborados com base no **regime de competência** (Estrutura Conceitual, item 1.1). O CFC aplica esses conceitos no desenvolvimento das NBCs TSP e das demais disposições sobre elaboração e divulgação dos RCPGs.
 
 ⚠️ Não confundir com o regime **orçamentário**, que seria misto (ver [[#1.REGIMES ORÇAMENTÁRIO E PATRIMONIAL|regimes]]).
@@ -208,6 +240,28 @@ Base da Estrutura Conceitual (Possati, p. 6–14): o objetivo da maioria das ent
 > [!info]- Ponte
 > - [[P2 - CASP#- Introdução às DCs]]: retoma a finalidade das demonstrações contábeis na NBC TSP 11 (fontes, alocações e custos dos serviços).
 
+**Longevidade, estatísticas de finanças públicas e outras fontes (EC; PDF 15 p. 5, 7, 23).** Muitos programas públicos são de **longo prazo**, e a capacidade de cumpri-los depende dos **tributos e contribuições a arrecadar no futuro**. Esses compromissos e a prerrogativa de tributar **não se encaixam** na definição de ativo e passivo, por isso **não são reconhecidos**; daí a necessidade de informação além das demonstrações. As **estatísticas de finanças públicas** (Setor Governo Geral, análise macroeconômica) e as **demonstrações de propósito geral** (prestação de contas e decisão no nível da entidade) são duas informações *ex post* com propósitos diferentes, que podem dar leituras diferentes do mesmo fenômeno.
+
+> [!quote]- Texto literal: longevidade, EFP e outras fontes (EC, reproduzida no PDF 15 p. 5, 7, 23)
+> [...] muitos programas do setor público são de longo prazo, e a capacidade para cumprir os compromissos depende dos tributos e das contribuições a serem arrecadados no futuro. Muitos compromissos decorrentes dos programas do setor público e as prerrogativas para cobrar e arrecadar tributos futuros não se encaixam nas definições de ativo e passivo presentes na Estrutura Conceitual e, portanto, não são reconhecidos nas demonstrações contábeis.
+>
+> (a) Estatísticas de Finanças Públicas (EFP) do Setor Governo Geral (SGG), com o propósito de permitir a análise macroeconômica e a tomada de decisão; e
+> (b) Demonstrações Contábeis de Propósito Geral (Demonstrações Contábeis) para a prestação de contas e responsabilização (accountability) e tomada de decisão ao nível da entidade, incluindo as demonstrações contábeis consolidadas do governo.
+>
+> [...] é improvável que os RCPGs forneçam todas as informações que os usuários necessitem para fins de prestação de contas e responsabilização (accountability) e tomada de decisão. Consequentemente, os usuários dos serviços e os provedores de recursos podem também considerar informação de outras fontes, inclusive os relatórios sobre as condições econômicas atuais e projetadas, orçamentos e conjunturas governamentais, além de informação sobre as iniciativas de políticas governamentais não relatadas nos RCPGs.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, características do setor público e informação dos RCPGs)
+> - FGV, TRT-24 2025 (Analista Judiciário) → o desempenho só é avaliado **em parte** pela situação patrimonial, pelo desempenho e pelos fluxos de caixa porque o objetivo principal é **prestar serviços**, não dar lucro (gab. C, PDF 15 p. 78).
+> - FGV, PC-AM 2021 (Perito Criminal) → objetivo principal dos governos: **prestar os serviços necessários para a sociedade** (gab. C, PDF 15 p. 121).
+> - FGV, CGE-SC 2023 (Auditor do Estado) → a capacidade de cumprir os programas de longo prazo depende **dos tributos e das contribuições a serem arrecadados no futuro** (gab. E, PDF 15 p. 114).
+> - FGV, TCE-PE 2025 (Auditor de Controle Externo) → F–V–V. A 1ª é falsa: compromissos e prerrogativas de tributar não viram ativo e passivo e **não** vão direto para receita e despesa. Verdadeiras: os RCPGs são necessários para cobrir os programas de longo prazo; os Estados soberanos existem por muito tempo, mesmo inadimplentes (gab. D, PDF 15 p. 81).
+> - FGV, TCE-ES 2022 (Auditor de Controle Externo) → estatísticas de finanças públicas e demonstrações de propósito geral **podem gerar interpretações diferentes para o mesmo fenômeno** (gab. E, PDF 15 p. 114).
+> - FGV, CM Fortaleza 2024 (Contador) → é improvável que os RCPGs forneçam tudo; os usuários **podem considerar informações de outras fontes** (gab. C, PDF 15 p. 102).
+> - FGV, AMAZUL 2026 (Analista) → informação necessária aos usuários: **se a entidade prestou serviços de forma eficiente e eficaz** (gab. C, PDF 15 p. 66).
+> - FGV, SEFAZ-AM 2022 (Técnico da Fazenda Estadual) → exceção: avaliar a qualidade do serviço **frente às outras entidades** não está entre as questões que os usuários precisam avaliar (gab. B, PDF 15 p. 124).
+> - FGV, TCE-TO 2022 (Analista Técnico) → informação financeira e não financeira que contextualiza as demonstrações: **resultados das atividades de prestação de serviços** do exercício (gab. D, PDF 15 p. 119).
+> - FGV, IMBEL 2021 (Contador) → a informação sobre a situação patrimonial ajuda a avaliar as três: cumprimento da salvaguarda dos recursos; recursos disponíveis para serviços futuros e demandas sobre eles; montante e cronograma dos fluxos de caixa futuros (gab. E, PDF 15 p. 131).
+
 #### Características qualitativas
 
 | Característica | Conceito |
@@ -225,9 +279,46 @@ Base da Estrutura Conceitual (Possati, p. 6–14): o objetivo da maioria das ent
 
 **Compreensibilidade:** qualidade que permite aos usuários compreender o significado da informação. As demonstrações devem apresentá-la de modo que corresponda às necessidades e à base de conhecimento dos usuários e à natureza da informação apresentada. A compreensão é aprimorada quando a informação é classificada e apresentada de maneira **clara e sucinta**.
 
+**Complexidade, verificação e materialidade (EC; PDF 15 p. 29, 32, 121).** Informação complexa **não se exclui** do RCPG por ser difícil; o usuário pode precisar de ajuda de um assistente. A verificabilidade pode ser **direta** (contar o caixa, conferir a cotação de um título) ou **indireta** (checar os dados e recalcular com o mesmo método). A materialidade depende da **natureza e do montante** do item e é avaliada no contexto **legislativo, institucional e operacional** da entidade; não há percentual fixo.
+
+> [!quote]- Texto literal: complexidade, verificação e materialidade (EC, reproduzida no PDF 15 p. 29, 32, 121)
+> Alguns fenômenos econômicos e de outra natureza são particularmente complexos e difíceis de serem representados nos RCPGs, e alguns usuários podem precisar de ajuda de assistente para auxiliá-los em sua compreensão. [...] Contudo, a informação não deve ser excluída dos RCPGs somente pelo fato de ser muito complexa ou ser difícil para alguns usuários compreenderem sem a devida assistência.
+>
+> Com a verificação direta, o montante ou outra representação podem ser verificados em si mesmos, tais como: pela contagem de caixa; pela observação de títulos negociáveis e suas cotações de preço [...]. Com a verificação indireta, o montante ou outra representação podem ser verificados ao se checar os dados e recalcular os resultados utilizando a mesma convenção ou metodologia contábil.
+>
+> 3.33 As avaliações de materialidade são feitas no contexto do ambiente legislativo, institucional e operacional dentro do qual as entidades funcionam e, em relação às informações financeiras e não financeiras prospectivas, o conhecimento de quem as elabora e as expectativas acerca do futuro.
+
+> [!tip]- Lupa: a característica pelo caso
+> **A ideia em uma frase:** a FGV descreve uma situação e pergunta qual característica ela atende ou viola; o verbo do caso entrega a resposta.
+> **O passo a passo:** chegou tarde → **tempestividade**; perito confere entradas e recalcula → **verificabilidade** (indireta); completa, neutra e sem erro material → **representação fidedigna**; mesmos princípios entre projetado e real → **comparabilidade**; capaz de influenciar o cumprimento dos objetivos → **relevância**; distorção que influencia decisões → **materialidade** (restrição, não característica).
+> **O erro clássico:** tratar a materialidade como característica qualitativa (ela é **restrição**, ao lado de custo-benefício e equilíbrio) ou achar que relevante tem de ser **nova** para o usuário.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, características qualitativas e restrições)
+> - FGV, AMAZUL 2026 (Analista) → informação que chega tarde demais perde utilidade: **tempestividade** (gab. E, PDF 15 p. 67).
+> - FGV, Senado Federal 2022 (Consultor Legislativo) → certa: tempestividade é ter a informação disponível **antes que perca a capacidade de ser útil**. Erradas: compreensível "sem auxílio", neutra "que não influencie comportamento", relevante só se "nova" (gab. C, PDF 15 p. 128).
+> - FGV, PC-PI 2026 (Perito Criminal) → o perito confere as entradas e recalcula o estoque final pelo mesmo método: **verificabilidade** (gab. B, PDF 15 p. 68).
+> - FGV, DNIT 2024 (Analista Administrativo) → informação completa, neutra, livre de erro material e produzida conforme descrito: **representação fidedigna** (gab. A, PDF 15 p. 108).
+> - FGV, CGE-SC 2023 (Auditor do Estado) → informação neutra é a **que não possui vieses** (gab. A, PDF 15 p. 115).
+> - FGV, TJ-TO 2022 (Contador) → a representação fidedigna tem como característica **a primazia da essência sobre a forma** (gab. A, PDF 15 p. 127).
+> - FGV, ALEGO 2026 (Analista Legislativo) → aplicar de forma consistente os mesmos princípios à informação prospectiva aprimora a **comparação entre os resultados projetados e os reais** (gab. A, PDF 15 p. 69).
+> - FGV, Nittrans 2025 (Técnico Contábil) → V–F–V. A 2ª é falsa porque descreve **consistência**, não comparabilidade. Verdadeiras: comparar projetado × real; uniformidade demais reduz a comparabilidade (gab. C, PDF 15 p. 83).
+> - FGV, AGENERSA 2023 (Analista Técnico) → relevante é a informação **capaz de influenciar significativamente o cumprimento dos objetivos**; não basta ter valor confirmatório, nem precisa ser nova (gab. E, PDF 15 p. 111).
+> - FGV, TCE-ES 2022 (Auditor de Controle Externo) → relevância: capaz de exercer influência pelo **valor confirmatório e/ou preditivo** (gab. D, PDF 15 p. 113).
+> - FGV, SEFAZ-AM 2022 (Auditor de Finanças e Controle) → informações capazes de influenciar significativamente o cumprimento dos objetivos são **relevantes** (gab. C, PDF 15 p. 125).
+> - FGV, CGE-PB 2024 (Auditor de Contas Públicas) → a informação **não perde a utilidade** se não alcançar todas as características qualitativas (gab. D, PDF 15 p. 98).
+> - FGV, AGENERSA 2023 (Analista Técnico) → fenômeno complexo deve ser **incluído** nas demonstrações, com ajuda de assistente se o usuário precisar; não vai para nota explicativa nem é ignorado (gab. D, PDF 15 p. 112).
+> - FGV, AGENERSA 2023 (Analista Técnico) → restrição da informação: **materialidade** (gab. C, PDF 15 p. 112).
+> - FGV, SEFAZ-ES 2021 (Consultor do Tesouro) → restrição inerente à informação do RCPG: **materialidade** (gab. A, PDF 15 p. 123).
+> - FGV, ALEGO 2026 (Analista Legislativo) → material é a distorção que **pode influenciar as decisões** dos usuários (gab. E, PDF 15 p. 70).
+> - FGV, MP-SC 2022 (Analista em Contabilidade) → materialidade é avaliada no contexto **legislativo, institucional e operacional**; erradas: só o montante conta, eventos passados não importam, limite fixo de 10% (gab. B, PDF 15 p. 120).
+
 #### Entidade que reporta a informação contábil
 
 Ente governamental ou outra organização, programa ou área identificável de atividade que elabora RCPGs (Possati, p. 17). Duas características-chave, **cumulativas**: (a) **capta recursos** da sociedade (ou em nome dela) e/ou os utiliza em benefício dela; (b) **existem usuários** de serviços ou provedores de recursos **dependentes** dos RCPGs para accountability e decisão. ⚠️ Pode ter personalidade jurídica própria **ou não** (organização, acordo administrativo, programa).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, entidade que reporta)
+> - FGV, CGE-SP 2025 (Auditor Estadual de Controle) → para elaborar as demonstrações, a entidade que reporta deve **captar recursos e/ou utilizá-los em benefício da sociedade** (gab. D, PDF 15 p. 89).
+> - FGV, CGE-SC 2023 (Auditor do Estado) → características-chave: I (capta ou usa recursos para a sociedade) e III (há usuários dependentes do RCPG); a II, "personalidade jurídica definida em contrato", não é exigida (gab. C, PDF 15 p. 116).
 
 #### Elementos das demonstrações contábeis
 
@@ -256,6 +347,22 @@ Ente governamental ou outra organização, programa ou área identificável de a
 
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#- Contabilidade Básica;]]: no CPC 00 o controle também é central para a definição de ativo, sem exigir propriedade legal.
+
+**Controle, não propriedade, e entradas compensatórias (PDF 15 p. 40, 135).** A definição de ativo fala em **controle**, não em propriedade: vale a essência sobre a forma (o exemplo clássico do professor é o arrendamento financeiro, em que o bem é do arrendador e está sob controle do arrendatário). O reconhecimento do ativo **independe** da execução orçamentária; segundo o MCASP, citado no comentário da p. 135, também entram no ativo os **depósitos** que são entradas compensatórias no ativo e no passivo financeiro.
+
+> [!warning]- Sem literal no cofre
+> A frase do MCASP sobre entradas compensatórias vem do comentário do professor (PDF 15 p. 135), não de transcrição do manual. Conferir no MCASP antes de citar como texto literal.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, elementos)
+> - FGV, Nittrans 2025 (Técnico Contábil) → situação patrimonial líquida é a diferença, após outros recursos e outras obrigações, entre **ativos e passivos** (gab. C, PDF 15 p. 82).
+> - FGV, CGE-SP 2025 (Auditor Estadual de Controle) → só a I está certa (passivo: obrigação presente de evento passado, com saída de recursos, legal ou não). A II erra ao falar em diferença só "positiva"; a III, ao dizer que receita e despesa **vêm** de contribuições e distribuições dos proprietários (gab. A, PDF 15 p. 90).
+> - FGV, AGENERSA 2023 (Analista Técnico) → benefícios econômicos podem derivar da **utilização do ativo na produção e na venda de serviços** (gab. D, PDF 15 p. 109).
+> - FGV, AGENERSA 2023 (Analista Técnico) → passivo **deve envolver saída de recursos** para ser extinto; não precisa vir de lei, nem de evento futuro, nem ter contrapartida no ativo (gab. E, PDF 15 p. 110).
+> - FGV, CGE-SC 2023 (Auditor do Estado) → passivo: **envolver saída de recursos** para ser liquidado ou extinto (gab. D, PDF 15 p. 117).
+> - FGV, CGE-SC 2023 (Auditor do Estado) → indicadores de controle: os quatro (propriedade legal; acesso ou capacidade de negar acesso; meios que asseguram o uso; direito legítimo ao potencial de serviços) (gab. E, PDF 15 p. 116).
+> - FGV, TCE-AM 2021 (Auditor Técnico) → **a propriedade legal não é característica essencial** do ativo (gab. C, PDF 15 p. 134).
+> - FGV, TCE-TO 2022 (Auditor de Controle Externo) → no ativo, o recurso deve ter **potencial de serviços ou de fluxos de caixa** (gab. E, PDF 15 p. 129).
+> - FGV, TJ-RO 2021 (Analista Judiciário) → ativo **pode decorrer de depósitos que são entradas compensatórias**; não depende da execução orçamentária nem de despesa de capital, e admite incerteza (gab. C, PDF 15 p. 135).
 
 #### Reconhecimento e mensuração
 
@@ -290,6 +397,31 @@ Leitura: no **ativo**, valor de entrada = custo da compra; valor de saída = ben
 > [!quote]- Texto literal: custo de liberação e preço presumido (EC; PDF 15 p.5)
 > Custo de liberação: é o montante que o credor aceita no cumprimento da sua demanda, ou que terceiros cobrariam para aceitar a transferência do passivo do devedor.
 > Preço presumido: representa o montante que a entidade racionalmente aceitaria na troca pela assunção do passivo existente. As transações com contraprestação realizadas em condições normais fornecem evidência do preço presumido – esse não é o caso das transações sem contraprestação.
+
+**Para que serve a base de mensuração (EC; PDF 15 p. 47–48).** A escolha da base deve permitir avaliar três coisas: o **custo dos serviços** prestados no período (histórico ou atual), a **capacidade operacional** (dar suporte à prestação de serviços futuros por meio de recursos físicos e outros) e a **capacidade financeira** (financiar as próprias atividades). A EC **não** traz "valor justo" como base: usa **valor de mercado**, definido do mesmo modo. Para passivo atrelado a preço cotado em mercado aberto, ativo e organizado (por exemplo, títulos emitidos), o valor de mercado é adequado; em obrigações sem contraprestação, é improvável que esse mercado exista.
+
+> [!quote]- Texto literal: objetivo da mensuração e valor de mercado do passivo (EC, reproduzida no PDF 15 p. 47–48, 104)
+> o custo dos serviços prestados no período, em termos históricos ou atuais;
+> a capacidade operacional – a capacidade da entidade em dar suporte à prestação de serviços no futuro por meio de recursos físicos e outros; e
+> a capacidade financeira – a capacidade da entidade em financiar as suas próprias atividades.
+>
+> Valor de mercado para passivos é o montante pelo qual um passivo pode ser liquidado entre partes cientes e interessadas em transação sob condições normais de mercado. [...] Tal base de mensuração pode ser adequada, por exemplo, quando o passivo for atribuível a mudanças em determinada taxa, preço ou índice cotado em mercado aberto, ativo e organizado. [...] Esse é particularmente o caso dos passivos originados das obrigações nas transações sem contraprestação, dado ser improvável que exista mercado aberto, ativo e organizado para tais passivos.
+
+> [!tip]- Lupa: capacidade operacional × capacidade financeira
+> **A ideia em uma frase:** operacional olha para **servir** amanhã com recursos físicos; financeira olha para **pagar** as próprias atividades.
+> **O passo a passo:** custo de reposição mostra quanto custaria repor o potencial de serviço, então informa a **capacidade operacional** e dificulta avaliar a **capacidade financeira**; valor de saída (preço líquido de venda) informa o que se apuraria vendendo, então serve à **capacidade financeira** e a bens destinados à venda.
+> **O erro clássico:** trocar uma pela outra no enunciado ("capacidade financeira = suporte a serviços futuros por recursos físicos").
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, reconhecimento e mensuração)
+> - FGV, TCE-PI 2025 (Auditor de Controle Externo) → a base de mensuração ajuda a avaliar as três: custo dos serviços, capacidade operacional e capacidade financeira (gab. E, PDF 15 p. 92).
+> - FGV, DNIT 2024 (Analista Administrativo) → a seleção da base deve permitir avaliar **o custo dos serviços, a capacidade operacional e a capacidade financeira** (gab. D, PDF 15 p. 106).
+> - FGV, ALESC 2024 (Analista Legislativo) → capacidade operacional: **dar suporte à prestação de serviços no futuro por meio de recursos físicos e outros** (gab. C, PDF 15 p. 96).
+> - FGV, CGU 2021 (Auditor Federal de Finanças e Controle) → diretriz alinhada à EC para o imobilizado: **o custo de reposição dificulta a avaliação da capacidade financeira** (gab. D, PDF 15 p. 122).
+> - FGV, AMAZUL 2026 (Analista) → base de ativo que dá **valor de saída** observável no mercado: **preço líquido de venda** (gab. D, PDF 15 p. 73).
+> - FGV, TJ-RO 2021 (Analista Judiciário) → imóveis a alienar, com condições de venda divulgadas: **valor líquido de venda** (gab. D, PDF 15 p. 132).
+> - FGV, SEFAZ-AM 2022 (Técnico da Fazenda Estadual) → montante que a entidade racionalmente aceitaria para assumir o passivo: **preço presumido** (gab. C, PDF 15 p. 124).
+> - FGV, CGE-PB 2024 (Auditor de Contas Públicas) → passivo de títulos emitidos, no ano 4: **valor da cotação no mercado no encerramento do exercício** (gab. B, PDF 15 p. 104).
+> - FGV, DNIT 2024 (Analista Administrativo) → para a banca, os ativos são mensurados **pelo valor justo na data de aquisição** (gab. E, PDF 15 p. 107). ⚠️ O gabarito usa "valor justo", termo que a EC não adota como base (ela fala em valor de mercado); leia como resposta da banca, não como regra da norma.
 
 **Desreconhecimento** (item 6.10): processo de avaliar se ocorreram mudanças, desde a data do relatório anterior, que justifiquem a **remoção** de elemento previamente reconhecido nas demonstrações contábeis, e de remover o item se tais mudanças ocorrerem.
 
@@ -1908,6 +2040,20 @@ Estados, Distrito Federal e Municípios contribuem para a formação do **FUNDEB
 >
 > (No bizu o último item aparece como "ei.", erro de digitação do original.)
 
+**Atualização e PCASP Estendido.** O PCASP é atualizado **anualmente**, publicado **exclusivamente na internet** e de uso obrigatório no **exercício seguinte**. A STN também disponibiliza o **PCASP Estendido**, de adoção **facultativa**, como referência para os entes desenvolverem rotinas e sistemas (PDF 8, p. 65–66).
+
+> [!quote]- Texto literal: MCASP, atualização do PCASP e PCASP Estendido (PDF 8, p. 65–66)
+> O PCASP é atualizado anualmente e publicado exclusivamente na Internet para uso obrigatório no exercício seguinte.
+> Adicionalmente, a STN disponibiliza o PCASP Estendido, de adoção facultativa, para os entes que precisem de uma referência para o desenvolvimento de suas rotinas e sistemas
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, PCASP)
+> - FGV, CAGE-RS 2025 (Auditor do Estado) → é objetivo do PCASP **padronizar os registros**; as erradas trocam "distinguir" por "mesclar", "gestão fiscal e controle social" por "gestão federal e controle contábil", e "permitir o detalhamento" por "exigir o máximo detalhamento" (gab. A, p. 61).
+> - FGV, STN 2024 (Auditor Federal de Finanças e Controle) → o PCASP atende à administração direta e indireta, inclusive quanto às peculiaridades das **empresas estatais dependentes** (e dos RPPS) (gab. E, p. 62).
+> - FGV, AL-TO (Analista Legislativo) → incorreta a que diz atender às estatais dependentes e aos RPPS "**exceto** as suas peculiaridades": o objetivo é atender **inclusive** quanto a elas (gab. B, p. 66–67).
+> - FGV, CGE-SC 2023 (Auditor do Estado) → não é objetivo do PCASP "**igualar**" os registros patrimoniais, orçamentários e de controle; o objetivo é **distinguir** (gab. B, p. 81).
+> - FGV, ALE-SC 2024 (Analista Legislativo) → certas as três: relação padronizada de contas que permite a consolidação nacional; atualização anual, só na internet, para o exercício seguinte; PCASP Estendido facultativo (gab. E, p. 65–66).
+> - FGV, CM Fortaleza 2024 (Consultor Legislativo) → inovação do PCASP: a **segregação das informações orçamentárias e patrimoniais**; não é a adoção do regime de caixa (gab. E, p. 66).
+
 **Competência e alcance:** a **STN** é o órgão central que cria, altera, codifica e detalha as contas — atribuição da LRF. Uso **obrigatório** para toda a administração direta e indireta (inclusive empresas estatais **dependentes**); <mark style="background:#fff88f">**facultativo** para as demais</mark>. Atualizado **anualmente**.
 
 #### As 3 naturezas de informação e as 8 classes
@@ -1922,6 +2068,13 @@ Estados, Distrito Federal e Municípios contribuem para a formação do **FUNDEB
 | **Patrimonial** | 1. Ativo · 2. Passivo · 3. VPD · 4. VPA |
 | **Orçamentária** | 5. Controles da Aprovação do Planejamento e Orçamento · 6. Controles da Execução do Planejamento e Orçamento |
 | **Controle** | 7. Controles Devedores · 8. Controles Credores |
+
+**O que cada natureza registra (MCASP, PDF 8, p. 25).** A **orçamentária** registra os atos e fatos do planejamento e da execução orçamentária. A **patrimonial** registra os fatos financeiros e não financeiros ligados às variações qualitativas e quantitativas do patrimônio; por isso abrange tudo o que antes se separava em "financeiro" e "patrimonial" (PDF 8, p. 97). A de **controle** registra os **atos de gestão** cujos efeitos **possam** modificar o patrimônio, e os que têm funções específicas de controle. ⚠️ Restos a pagar e execução do orçamento são da orçamentária (classes 5 e 6), não da de controle (PDF 8, p. 80).
+
+> [!quote]- Texto literal: MCASP, as três naturezas de informação (PDF 8, p. 25)
+> Natureza de Informação Orçamentária: registra, processa e evidencia os atos e os fatos relacionados ao planejamento e à execução orçamentária.
+> Natureza de Informação Patrimonial: registra, processa e evidencia os fatos financeiros e não financeiros relacionados com as variações qualitativas e quantitativas do patrimônio público.
+> Natureza de Informação de Controle: registra, processa e evidencia os atos de gestão cujos efeitos possam produzir modificações no patrimônio da entidade do setor público, bem como aqueles com funções específicas de controle.
 
 > [!quote]- Texto literal: Tabela 2, os grupos (2º nível) de cada classe (Bizu Guruja CASP.4701.128372, §1.4.2, PDF p. 3)
 > | Classe | Grupos |
@@ -1955,6 +2108,24 @@ Estados, Distrito Federal e Municípios contribuem para a formação do **FUNDEB
 > **A ideia em uma frase:** cada natureza tem suas classes (patrimonial = 1–4; orçamentária = 5–6; controle = 7–8), e a banca troca a natureza para mudar o gabarito da mesma operação.
 > **O passo a passo:** (1) leia "quanto à natureza de informação ___" no enunciado; (2) descarte as classes das outras naturezas; (3) veja se entra VPA/VPD (ganho/perda → classe 4/3) ou só orçamento (classe 6). Ex.: arrecadação, natureza orçamentária → só classe 6; venda com ganho, natureza patrimonial → 1 e 4.
 > **O erro clássico:** responder com as classes da natureza patrimonial quando a banca pediu a orçamentária (marcar "1, 3, 5 e 6" ou "5 e 6" na arrecadação, quando o gabarito é só "6").
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, PCASP)
+> - FGV, CM São Paulo 2024 (Técnico Legislativo) → as contas do PCASP se classificam pela **natureza das informações que evidenciam**: orçamentária, patrimonial e de controle (gab. D, p. 78).
+> - FGV, STN 2024 (Auditor Federal) → agrupar as contas por função permite conhecer o patrimônio pela evidenciação de **todos os ativos e passivos** (gab. D, p. 63).
+> - FGV, CVM 2024 (Analista) → natureza orçamentária: classes **5 e 6** (gab. C, p. 69).
+> - FGV, Pref. Caraguatatuba 2024 (Técnico em Contabilidade) → classes 7 e 8: **controles devedores e controles credores** (gab. A, p. 68).
+> - FGV, IBGE 2017 (Analista Censitário) → classe da natureza orçamentária: **controles da execução do planejamento e orçamento**; atos potenciais e custos são de controle, VPD é patrimonial (gab. E, p. 90).
+> - FGV, Câmara dos Deputados 2023 (Analista Legislativo) → par grupo × classe correto: **Transferências e Delegações Recebidas → VPA** (gab. C, p. 63).
+> - FGV, DNIT 2024 (Analista Administrativo) → Transferências e Delegações Concedidas e Riscos Fiscais: **VPD e controles devedores** (gab. B, p. 74).
+> - FGV, TJ-BA 2014 (Analista Judiciário) → grupo de natureza patrimonial: **exploração e venda de bens, serviços e direitos** (classe 4); execução da dívida ativa, de restos a pagar e de riscos fiscais não são (gab. E, p. 92).
+> - FGV, PGM Niterói 2023 (Analista Contábil) → a natureza de controle tem foco nos **atos de gestão cujos efeitos possam alterar o patrimônio**; restos a pagar são da orçamentária (gab. E, p. 80).
+> - FGV, TCE-TO 2022 (Auditor de Controle Externo) → atos de gestão que podem modificar o patrimônio vão para **controles devedores e credores** (gab. B, p. 85).
+> - FGV, TJ-AP 2024 (Analista Judiciário, Contador) → lançamento do IPTU no fato gerador, antes da arrecadação, afeta só a natureza **patrimonial** (`D 1.1.2.1 Créditos Tributários a Receber / C 4.1.1.2`) (gab. B, p. 64–65).
+> - FGV, Pref. Caraguatatuba 2024 (Controlador Interno) → VPA e VPD são reconhecidas pelo **fato gerador**, nos períodos a que se referem, e não pela execução orçamentária (gab. B, p. 68).
+> - FGV, DPE-RO 2015 (Técnico em Contabilidade) → com ênfase no regime de competência, as classes envolvidas são **1, 2, 3 e 4** (gab. E, p. 95).
+> - FGV, ALE-RJ 2016 (Especialista Legislativo) → classes com receitas e despesas por competência são de **natureza patrimonial**; a consolidação não usa o 4º nível e as naturezas não se integram (gab. C, p. 91).
+> - FGV, TCE-ES 2022 (Auditor de Controle Externo) → equipamentos recebidos em doação: `D Imobilizado / C` **VPA, classe 4** (gab. D, p. 82).
+> - FGV, TCE-ES 2022 (Auditor de Controle Externo) → perda por redução ao valor recuperável: débito em **VPD** (`D 3.6.1.5 / C 1.2.3.9 (-) Redução ao Valor Recuperável`) (gab. E, p. 83).
 
 #### Lançamento da fixação da despesa (classes 5 e 6)
 
@@ -2008,6 +2179,10 @@ Exemplo já usado nos lançamentos desta nota: `2.x.7.x.x.xx.xx` (Provisões, cl
 > [!info]- Ponte
 > - [[P2 - CASP#- Redução ao valor recuperável]]: a mecânica do teste de *impairment* (NBC TSP 09 e 10) gera o débito no grupo **3.6** da VPD.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, PCASP)
+> - FGV, CVM 2024 (Analista) → inclusão de contas específicas pelo ente só a partir do **subtítulo** (para o PDF: os entes só detalham nos níveis posteriores ao que o PCASP apresenta) (gab. D, p. 70).
+> - FGV, CGU 2021 (Auditor Federal) → ativos do balancete = contas da classe 1, **com as redutoras** (depreciação, perdas estimadas e redução ao valor recuperável): **176.000** (gab. B, p. 86).
+
 #### 5º nível (subtítulo): consolidação — Intra e Inter OFSS
 
 > [!example]- 🗺️ Mapa mental: 5º nível (consolidação)
@@ -2056,6 +2231,20 @@ O bizu avisa que as questões sobre o 5º nível são **muito frequentes**. É <
 > [!info]- Ponte
 > - [[ERRO CASP]] — 02/10: errou o dígito do 5º nível (marcou A=1, gabarito C=3) e o nível da conta (item × subgrupo); o quadro Intra × Inter OFSS está lá.
 > - [[#NBC TSP 17 — Demonstrações Contábeis Consolidadas]] — não confundir: esta consolidação é do **BSPN** (nacional, por esfera); a NBC TSP 17 consolida controladora e controladas.
+
+**Quem entra em qual consolidação (MCASP, PDF 8, p. 81 e 96).** Na consolidação **do ente** entram as contas com dígito **1, 3, 4 e 5** e sai o **2** (Intra OFSS). Na transferência de um bem entre entes (ex.: doação de imóvel da União a um Estado), a VPA e a VPD **entram na consolidação de cada ente** (são Inter OFSS) e **saem na consolidação nacional**; a conta do **bem** sempre leva o dígito **1**, senão o bem não apareceria em nenhum ente na consolidação nacional.
+
+> [!quote]- Texto literal: MCASP, consolidação do ente e doação de bem entre entes (PDF 8, p. 81 e 96)
+> o processo de consolidação do ente deverá incluir as contas cujo 5º nível apresenta os dígitos 1 (Consolidação), 3, 4 e 5 (Inter OFSS), e excluir as que apresentam o dígito 2 (Intra OFSS).
+> Doação de bem imóvel a um Estado pela União. Trata-se de operação entre entidades pertencentes a OFSS distintos. O bem deve ser baixado pela União e incorporado pelo estado. As contas de bens sempre apresentarão o dígito 1 (Consolidação) no 5º nível. Caso contrário, na consolidação nacional, o bem não estaria registrado em nenhum dos entes. Ele também fará parte da consolidação do ente que tiver recebido o bem. As variações patrimoniais aumentativas (VPA) e diminutivas (VPD) serão incluídas na consolidação de cada ente (operação Inter OFSS) e excluídas na consolidação nacional.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, PCASP)
+> - FGV, MP-SC 2022 (Analista em Contabilidade) → o mecanismo de consolidação usa o **5º nível (subtítulo)** para identificar saldos recíprocos; não é orçamentário, não vale só para a União nem para todas as classes (gab. E, p. 87).
+> - FGV, DPE-RJ 2018 (Técnico Superior) → transações entre entidades do OFSS do **mesmo ente**: dígito **2** (gab. B, p. 89).
+> - FGV, TJ-RN 2023 (Analista Judiciário) → dígito 1 (não excluído): valor a pagar a um **prestador de serviços privado**; INSS, RPPS do próprio Município, transferências da União e direito contra o Estado são Inter ou Intra (gab. B, p. 79).
+> - FGV, CGE-PB 2024 (Auditor de Contas Públicas) → passivo e VPD incluídos na consolidação do ente **e** na nacional: **serviço prestado por fornecedor privado** (gab. C, p. 71).
+> - FGV, PGM Niterói 2023 (Analista Contábil) → bem transferido da União ao Município: VPA e VPD **excluídas na consolidação nacional** (gab. B, p. 80–81).
+> - FGV, DPE-RO 2015 (Analista Contábil) → errado dizer que todas as classes usam o 5º nível; certo que o ente inclui os dígitos 1, 3, 4 e 5 e exclui o 2 (gab. E, p. 96).
 
 #### Atributos da conta contábil
 
@@ -2137,6 +2326,53 @@ O MCASP dispõe de quatro regras de integridade (lançamentos contábeis; pagame
 > D 7.1.2.3.x.xx.xx Obrigações Contratuais · C 8.1.2.3.x.xx.xx Execução de Obrigações Contratuais
 > D 8.1.2.3.x.xx.00 Execução de Obrigações Contratuais · C 8.1.2.3.x.xx.xx Execução de Obrigações Contratuais – Executadas
 
+**Baixa da dívida ativa: um evento, três naturezas (MCASP, PDF 8, p. 76–77).** A dívida ativa é baixada por recebimento (em espécie, bens ou direitos), abatimento ou anistia, cancelamento administrativo ou judicial da inscrição, ou compensação com créditos contra a Fazenda. No recebimento, cada natureza fecha o seu próprio lançamento (Regra 1):
+
+| Natureza | Débito | Crédito |
+| --- | --- | --- |
+| Orçamentária | `6.2.1.1` Receita a Realizar | `6.2.1.2` Receita Realizada |
+| Controle | `7.2.1.1` Controle da Disponibilidade de Recursos | `8.2.1.1.1` Disponibilidade por Destinação de Recursos (DDR) |
+| Patrimonial | `1.1.1.1.1` Caixa e Equivalentes de Caixa em Moeda Nacional (F) | `1.x.x.x.x` Créditos a Receber – Dívida Ativa |
+
+> [!quote]- Texto literal: MCASP, baixa da dívida ativa (PDF 8, p. 76–77)
+> Segundo o MCASP, a baixa da Dívida Ativa pode ocorrer por:
+> Recebimento em espécie, bens ou direitos;
+> Abatimento ou anistia;
+> Cancelamento administrativo ou judicial da inscrição; ou
+> Compensação de créditos inscritos em dívida ativa com créditos contra a Fazenda Pública.
+> Registro da receita orçamentária referente ao recebimento da dívida ativa
+> Natureza da informação: orçamentária
+> D 6.2.1.1.x.xx.xx Receita a Realizar
+> C 6.2.1.2.x.xx.xx Receita Realizada
+> Natureza da informação: controle
+> D 7.2.1.1.x.xx.xx Controle da Disponibilidade de Recursos
+> C 8.2.1.1.1.xx.xx Disponibilidade por Destinação de Recursos (DDR)
+> Registro da baixa do crédito a receber inscrito em dívida ativa
+> Natureza da informação: patrimonial
+> D 1.1.1.1.1.xx.xx Caixa e Equivalentes de Caixa em Moeda Nacional (F)
+> C 1.x.x.x.x.xx.xx Créditos a Receber – Dívida Ativa
+
+> [!tip]- Lupa: receber dívida ativa não é VPA
+> **A ideia em uma frase:** a VPA da dívida ativa já foi reconhecida lá atrás, no fato gerador; no recebimento, o patrimônio só troca um crédito por caixa (fato permutativo).
+> **O passo a passo:** (1) a banca diz qual natureza quer; (2) patrimonial: o lançamento fica todo na classe 1 (caixa entra, crédito sai); (3) orçamentária: a receita passa de "a realizar" para "realizada" (classe 6); (4) controle: a disponibilidade de recursos vai para a DDR (classes 7 e 8).
+> **O erro clássico:** marcar o lançamento da classe 6 ou o da classe 8 quando o enunciado pede a natureza patrimonial, ou procurar uma VPA no recebimento. Na prova do DNIT 2024, só a alternativa com classe 1 era patrimonial (PDF 8, p. 76).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, PCASP)
+> - FGV, TCE-ES 2022 (Auditor de Controle Externo) → regra dos lançamentos: **debitar e creditar contas da mesma natureza de informação**; a patrimonial não fica só nas classes 1 e 2, e a execução do orçamento não é classe 5 (gab. C, p. 82).
+> - FGV, TCE-ES 2022 (Auditor de Controle Externo, Ciências Contábeis) → os totais a débito e a crédito em contas da **mesma natureza** devem ser iguais (gab. A, p. 84).
+> - FGV, CM Salvador 2017 → os lançamentos de natureza patrimonial só movimentam as classes **1, 2, 3 e 4** (gab. A, p. 90).
+> - FGV, DPE-RO 2015 (Analista Contábil) → a natureza patrimonial **abrange os registros antes classificados como financeiro e patrimonial**; contas P não se movimentam livremente contra F, e VPA e VPD não se movimentam só entre si (gab. A, p. 97).
+> - FGV, MP-SC 2022 (Analista em Contabilidade) → conta com atributo P (ex.: dívida ativa tributária) **não** se movimenta contra **disponibilidades (caixa)**; a troca para F só com a execução orçamentária (gab. B, p. 87).
+> - FGV, DNIT 2024 (Analista Administrativo) → baixa da dívida ativa na natureza patrimonial: `D 1.1.1.1.1 Caixa / C Créditos a Receber – Dívida Ativa` (gab. E, p. 76).
+> - FGV, TCE-BA 2023 (Auditor de Controle Externo) → o registro da redução ao valor recuperável envolve **unicamente contas de natureza patrimonial** (gab. E, p. 78).
+> - FGV, TCE-TO 2022 (Auditor de Controle Externo) → na ótica patrimonial, `D VPD / C` **disponibilidades ou fornecedores**; crédito a empenhar, a liquidar, disponível e em liquidação são contas orçamentárias (gab. D, p. 85).
+> - FGV, MP-SC 2022 (Analista em Contabilidade) → empenho de material de consumo para estoque: a contrapartida é orçamentária, **Crédito Empenhado a Liquidar** (gab. E, p. 88).
+> - FGV, SMF Niterói 2015 (Contador) → VPD reconhecida antes da liquidação da despesa orçamentária: `D Classe 3 / C Classe 2` (gab. D, p. 93).
+> - FGV, TCM-SP 2015 (Agente de Fiscalização) → "em liquidação" quer dizer que o **fato gerador da VPD já ocorreu** e a liquidação ainda não; a conta existe para não contar o passivo financeiro em dobro (gab. D, p. 94).
+
+> [!info]- Ponte
+> - [[#As 3 naturezas de informação e as 8 classes]]: os grupos 7.3 e 8.3 (dívida ativa) são o controle da inscrição; aqui está a baixa.
+
 #### PCASP e demonstrações: quais classes alimentam cada uma
 
 Segundo o MCASP 11ª ed., transcrito no bizu (Bizu Guruja CASP.4701.128372, §1.7):
@@ -2152,6 +2388,9 @@ Segundo o MCASP 11ª ed., transcrito no bizu (Bizu Guruja CASP.4701.128372, §1.
 
 > [!info]- Ponte
 > - [[#Itens mínimos do Balanço Patrimonial (NBC TSP 11)]] e [[#- DVP]] — o conteúdo das demonstrações que estas classes alimentam.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, PCASP)
+> - FGV, CGE-PB 2024 (Auditor de Contas Públicas) → série de pensões, benefícios de prestação continuada e eventuais e transferência de renda num mesmo documento: a **DVP**, subgrupo **benefícios previdenciários e assistenciais** (VPD 3.2) (gab. D, p. 73).
 
 Escrituração: [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;\|comparar com a Lei 6.404 privada]] — aqui não se trata de livros comerciais, mas do mesmo princípio de registro padronizado e sistemático.
 
@@ -2661,6 +2900,11 @@ Imobilizado · propriedade para investimento · intangível · ativos financeiro
 > [!info]- Ponte
 > - [[#- Balanço Financeiro]]: o BF usa esse mesmo recorte Financeiro (F) × Permanente (P).
 > - [[#- PCASP e escrituração contábil pública]]: as contas de compensação são as classes 7/8 (natureza de controle) do PCASP.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 4.320, Balanço Patrimonial)
+> - FGV, DPE-RJ 2018 (Técnico Superior Especializado) → a dependência ou não de autorização orçamentária para movimentar os elementos gera as categorias **financeiro e permanente** (gab. B, PDF 14 p. 19).
+> - FGV, Pref. Niterói 2018 (Auditor Municipal de Controle) → bens, valores, obrigações e situações que possam afetar o patrimônio vão **nas contas de compensação** (gab. E, PDF 14 p. 20).
+> - FGV, CM Salvador 2017 (Analista) → bens, créditos e valores cuja mobilização ou alienação depende de autorização legislativa: **Ativo Permanente** (gab. C, PDF 14 p. 20).
 
 ## - DVP
 - [ ] status [dom:: 1] [peso:: 3]

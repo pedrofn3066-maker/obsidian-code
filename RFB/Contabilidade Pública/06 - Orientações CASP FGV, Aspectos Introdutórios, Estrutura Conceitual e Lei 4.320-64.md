@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Pública
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Publica/1. Orientações CASP FGV.pdf
   - inbox/RFB/Contabilidade-Publica/md/1. Orientações CASP FGV.md
@@ -14,7 +14,7 @@ fontes:
   - inbox/RFB/Contabilidade-Publica/md/14. Aula 15 - Lei n. 4.320-64.md
   - inbox/RFB/Contabilidade-Publica/15. Aula 13 - NBC TSP – Estrutura Co.pdf
   - inbox/RFB/Contabilidade-Publica/md/15. Aula 13 - NBC TSP – Estrutura Co.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 06 - Orientações CASP FGV, Aspectos Introdutórios, Estrutura Conceitual e Lei 4.320-64
@@ -46,3 +46,4 @@ Nota temática de recalibragem FGV para a base conceitual da CASP (**134 mençõ
 ## Pendências de leitura
 
 - Leitura integral dos PDFs 1 (9 p.), 2 (64 p.), 14 (35 p.) e 15 (137 p.) — 245 páginas no total — antes de alterar o status para `fichado`, começando pelo PDF 1 (9 p.) e PDF 15 (79 FGV).
+- Fichado em 12/12/2026: 64 questões FGV distintas (PDFs 2, 14 e 15; 3 repetidas entre o 2 e o 15) distribuídas em `P2 - CASP` (campo de aplicação, RCPG e usuários, características do setor público, características qualitativas, entidade que reporta, elementos, mensuração e BP da Lei 4.320), mais teoria nova com literal: múltiplos relatórios, RCPG específico e fatores de alocação, longevidade e EFP, complexidade, verificação direta e indireta, materialidade (3.33), objetivo da mensuração e valor de mercado do passivo. Pendente: conferir no MCASP a frase sobre entradas compensatórias (veio do comentário do professor). A teoria dos PDFs 2 e 14 já estava na nota.

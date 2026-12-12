@@ -170,6 +170,25 @@ As modificações na riqueza própria (PL) da entidade originam-se de duas fonte
    - Se $\text{Receitas} < \text{Despesas} \implies \text{Prejuízo Líquido}$ (decréscimo ao PL).
 - **Período Contábil e Exercício Social:** o resultado exato e definitivo de uma empresa só existiria na sua liquidação final; todavia, pela premissa da continuidade e conveniência dos usuários, o tempo é fatiado em **exercícios sociais** (regra legal: duração ordinária de 1 ano, Lei 6.404/76, art. 175) para apuração periódica da performance.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, patrimônio e equação fundamental)
+> - FGV, CFC 2024 (Bacharel) → passivo é a obrigação **presente** de transferir recurso econômico como resultado de eventos **passados** (gab. D, PDF 2 p. 19; a mesma questão está no PDF 16 p. 67).
+> - FGV, ALEP 2024 → o PL é a participação residual **nos ativos após a dedução de todos os passivos** (gab. A, PDF 2 p. 20; repetida no PDF 16 p. 78).
+> - FGV, TRT-16 2022 (Analista Judiciário) → PL: participação residual nos ativos após a dedução **de todos os seus passivos** (gab. B, PDF 2 p. 30; repetida no PDF 16 p. 101).
+> - FGV, MACAEPREV 2024 (Analista Previdenciário) → V–V–F: ativo e passivo estão certos; o erro é o PL como "participação residual **nas receitas** após as despesas" (gab. A, PDF 2 p. 21; repetida no PDF 16 p. 76).
+> - FGV, MACAEPREV 2024 (Analista Previdenciário) → classificação pedida: **ativo, apenas** (gab. A, PDF 2 p. 22).
+> - FGV, PRODAM 2024 → o conjunto de bens e direitos controlados pela empresa é o **ativo** (gab. D, PDF 2 p. 23).
+> - FGV, FUNSAÚDE-CE 2021 (Técnico em Contabilidade) → resposta: **ativos** (gab. A, PDF 2 p. 33).
+> - FGV, ALEP 2024 (Técnico Legislativo) → cálculo do PL com aluguel antecipado no ativo: **R$ 540.000** (gab. C, PDF 2 p. 24).
+> - FGV, AGENERSA 2023 (Assistente Técnico) → PL = (10.000 + 15.000 + 20.000 + 40.000) − (12.000 + 14.000 + 7.000) = **R$ 52.000** (gab. A, PDF 2 p. 29).
+> - FGV, FUNSAÚDE-CE 2021 (Técnico em Contabilidade) → forma válida da equação: **Passivo = Ativo + PL**; as demais trocam sinais (gab. B, PDF 2 p. 25). ⚠️ Gabarito da banca: na forma usual, Passivo = Ativo − PL; confira o enunciado antes de usar como regra.
+> - FGV, IMBEL 2021 (Analista Contábil) → elementos da **posição financeira**: ativos, passivos e PL, apenas; receitas e despesas são desempenho (gab. A, PDF 2 p. 26).
+> - FGV, BANESTES 2018 → aplicações e origens aparecem como **"Ativo" e "Passivo + PL"** (gab. A, PDF 2 p. 26).
+> - FGV, TCE-PI 2021 (Assistente de Administração) → ativos são **aplicações de recursos** e têm saldo igual a Passivo + PL (gab. A, PDF 2 p. 31).
+> - FGV, MRE 2015 (Oficial de Chancelaria) → a riqueza líquida sai do confronto de **bens, direitos e obrigações** (gab. C, PDF 2 p. 27).
+> - FGV, Pref. Caraguatatuba 2024 (Contador) → o PL é **o valor contábil pertencente aos acionistas ou sócios** (gab. B, PDF 2 p. 28).
+> - FGV, PC-RN 2020 → PL corresponde **ao montante dos ativos deduzido dos passivos** (gab. D, PDF 2 p. 31).
+> - FGV, IMBEL 2021 (Contador) → o PL é o **valor contábil dos ativos reconhecidos menos o dos passivos reconhecidos**, não o valor de mercado nem o de liquidação (gab. C, PDF 2 p. 32).
+
 ---
 
 #### 5. As Quatro Técnicas Contábeis Fundamentais
@@ -229,6 +248,14 @@ A aplicação prática da ciência contábil realiza-se por meio de quatro técn
 > - [[#- Balanço Patrimonial;|Balanço Patrimonial]]: concretização da função administrativa e evidenciação do Ativo, Passivo e PL.
 > - [[#- Demonstração do Resultado do Exercício;|DRE]]: concretização da função econômica na apuração do lucro líquido do exercício.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, aspectos introdutórios)
+> - FGV, TCE-PI 2021 (Assistente de Administração) → o objeto da contabilidade é o **patrimônio das entidades** (gab. D, PDF 1 p. 20).
+> - FGV, ALE-MA 2014 → objeto da contabilidade: **o patrimônio**; ativos, receitas, demonstrações e balanço são distratores (gab. C, PDF 1 p. 21).
+> - FGV, ALE-MA 2013 (Contador) → associação: escrituração = **técnica contábil**; fornecedor = **usuário externo**; entidade = **campo de aplicação**; resultado = **finalidade econômica**; patrimônio = **objeto** (gab. D, 5–4–2–3–1, PDF 1 p. 22).
+> - FGV, Pref. Recife 2014 (Analista de Controle Interno) → exceção: "administrar os recursos escassos, compatibilizando com as necessidades da sociedade" **não** é finalidade da contabilidade (gab. D, PDF 1 p. 23).
+> - FGV, FUNSAÚDE-CE 2021 (Técnico em Contabilidade) → a contabilidade **gerencial** atende aos tomadores de decisão **internos**; as erradas dizem que custos é exclusiva da gerencial, que a fiscal orienta investidores e que a financeira é de uso interno (gab. B, PDF 1 p. 20).
+> - FGV, PC-AM 2021 (Investigador) → os **ativos** mostram a aplicação dos recursos e os **passivos**, a origem (gab. E, PDF 1 p. 18).
+
 ---
 
 ### Estrutura conceitual, princípios e regimes (CPC 00);
@@ -280,6 +307,28 @@ A **Estrutura Conceitual para Relatório Financeiro (CPC 00 R2 / NBC TG Estrutur
 Diferença Competência − Caixa = R$80.000.
 
 <mark style="background:#fff88f">No regime de caixa, a compra tem como contrapartida uma conta de resultado — D Compra de Mercadorias (despesa) / C Caixa — regime que não é usado na prática contábil (usa-se Competência), mas é cobrado em prova.</mark> O pagamento de materiais é despesa no regime de caixa mesmo que o material fique em estoque; no regime de competência, vira custo só na venda.
+
+**Eficiência econômica (CPC 00 R2, via PDF 16 p. 83–84).** A Estrutura Conceitual dá base a pronunciamentos que contribuem para a eficiência econômica: ajudam os investidores a identificar oportunidades e riscos em todo o mundo, o que melhora a alocação de capital. Para os negócios, a linguagem contábil única e confiável reduz o custo do capital e os custos de relatórios internacionais.
+
+> [!quote]- Texto literal: CPC 00 (R2), contribuição para a eficiência econômica (reproduzido no PDF 16 p. 83–84)
+> Esta Estrutura Conceitual estabelece a base para pronunciamentos que: [...] (c) contribuem para a eficiência econômica, ajudando os investidores a identificar oportunidades e riscos em todo o mundo, melhorando assim a alocação de capital. Para os negócios, o uso de uma linguagem de contabilidade única e confiável derivada dos Pronunciamentos com base nesta Estrutura Conceitual diminui o custo do capital e reduz os custos de relatórios internacionais.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 00, objetivo e usuários)
+> - FGV, ALE-RO 2026 (Analista) → o relatório se dirige essencialmente a **investidores e credores**; reguladores e público em geral também podem usá-lo, mas não são o alvo (gab. B, PDF 16 p. 57).
+> - FGV, ALE-RO 2026 (Técnico em Contabilidade) → são usuários principais porque **devem se basear nesses relatórios** para muitas informações (não podem exigi-las diretamente) (gab. D, PDF 16 p. 58).
+> - FGV, Pref. Caraguatatuba 2024 (Contador) → muitos investidores e credores **não podem exigir** que a entidade forneça informações diretamente a eles (gab. E, PDF 16 p. 82).
+> - FGV, MP-SC 2022 (Analista) → mesmo ponto: **não podem exigir** informação direta (gab. E, PDF 16 p. 97).
+> - FGV, CFC 2024.1-RS (Exame de Suficiência) → usuários principais: **investidores, credores por empréstimos e outros credores, existentes e potenciais** (gab. D, PDF 16 p. 68).
+> - FGV, Pref. Nova Iguaçu 2024 → a administração não é usuária principal porque **pode obter internamente** a informação de que precisa (gab. D, PDF 16 p. 86).
+> - FGV, ALE 2023 → mesmo ponto: a administração **obtém internamente** a informação (gab. A, PDF 16 p. 92).
+> - FGV, SEFAZ-AM 2022 → o relatório para fins gerais pode **incluir informações adicionais úteis a um subconjunto** dos usuários; não apresenta o valor da entidade, não é exato nem completo (gab. D, PDF 16 p. 96).
+> - FGV, ALE-GO 2026 (Contador) → objetivo do relatório: fornecer informação **útil aos usuários primários** nas decisões sobre oferecer recursos; não é maximizar resultado nem ser "mais prudente" (gab. E, PDF 16 p. 61).
+> - FGV, TRT-24 2025 (Analista) → decisão dos usuários: **comprar, vender ou manter** instrumento de patrimônio ou de dívida (gab. E, PDF 16 p. 66).
+> - FGV, TRT-16 2022 (Analista Judiciário) → decisão dos usuários: **conceder ou liquidar empréstimos** ou outras formas de crédito (gab. E, PDF 16 p. 99).
+> - FGV, Pref. São José dos Campos 2024 → exceção: "verificar como as estimativas são calculadas" **não** é decisão dos usuários do relatório (gab. B, PDF 16 p. 87).
+> - FGV, TRT-16 2022 (Analista Judiciário) → finalidade da Estrutura Conceitual: **auxiliar o desenvolvimento das normas** para que tenham base em conceitos consistentes (gab. E, PDF 16 p. 99).
+> - FGV, TCE 2024 → a Estrutura Conceitual ajuda os investidores a **identificar oportunidades e riscos em todo o mundo**, melhorando a alocação de capital (gab. B, PDF 16 p. 83).
+> - FGV, SES-MT 2024 (Contador) → para os negócios, o custo do capital cai pelo **uso de linguagem de contabilidade única e confiável** (gab. C, PDF 16 p. 83).
 
 ---
 
@@ -346,6 +395,28 @@ As características qualitativas dividem-se em dois grupos hierárquicos:
 >
 > **O erro clássico:** a banca troca "consistência" por "comparabilidade" na definição dos mesmos métodos para os mesmos itens, diz que as duas são a mesma coisa, ou que comparabilidade exige uniformidade. O PDF registra que os conceitos são cobrados quase na redação literal do pronunciamento (p. 31).
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 00, características qualitativas)
+> - FGV, CFC 2024 (Bacharel) → o investidor só recebeu as demonstrações de 31/12/2023, sem as anteriores: falta **comparabilidade** (gab. C, PDF 16 p. 74).
+> - FGV, TCE 2024 → o usuário não consegue comparar 2023 com 2022: **comparabilidade** (gab. D, PDF 16 p. 85).
+> - FGV, CM Fortaleza 2024 → posicionamento ligado à característica de melhoria **comparabilidade** (gab. D, PDF 16 p. 77).
+> - FGV, Pref. Caraguatatuba 2024 (Contador) → mesmas políticas em cada período e de um período para outro: possibilita a **comparabilidade** (gab. D, PDF 16 p. 81).
+> - FGV, ALE-RO 2026 (Analista) → mudar política contábil sem ganho de relevância fere a exigência do CPC 23 de manter as políticas, que serve à **comparabilidade** (gab. E, PDF 16 p. 59).
+> - FGV, CGM-RJ 2023 (Contador) → deixar de segregar contas a receber de controladas e coligadas afeta a **consistência** da apresentação (gab. C, PDF 16 p. 88).
+> - FGV, CFC 2024 (Bacharel) → divulgação inicial de fato relevante falsa, tratada como crime: falhou a **representação fidedigna** (gab. D, PDF 16 p. 75).
+> - FGV, Pref. Caraguatatuba 2024 (Contador) → a informação útil deve **representar de forma fidedigna a essência** dos fenômenos (gab. E, PDF 16 p. 81).
+> - FGV, PC-AM 2022 (Perito) → representação **completa** inclui todas as descrições e explicações necessárias; as erradas distorcem neutralidade e erro (gab. E, PDF 16 p. 71).
+> - FGV, TJ-RN 2024 → pronunciamentos podem ter **requisitos assimétricos** (provisões × ativos contingentes); neutralidade não é inconsistente com prudência e fidedigna não é "precisa em todos os aspectos" (gab. C, PDF 16 p. 79).
+> - FGV, CGM-RJ 2023 (Contador) → a prudência pesa mais na situação de maior incerteza: **estimativa de provisão judicial** (gab. D, PDF 16 p. 88).
+> - FGV, TCE 2022 → prudência é o **exercício de cautela ao fazer julgamentos sob incerteza** (gab. C, PDF 16 p. 104).
+> - FGV, TCE 2024 → para influenciar decisões, a informação deve **ter valor confirmatório, preditivo ou ambos** (gab. C, PDF 16 p. 85).
+> - FGV, CPRM 2025 (Analista) → pode ser útil a informação **relevante, mas não comparável**; sem as fundamentais ela não serve (gab. C, PDF 16 p. 67).
+> - FGV, PC-PI 2026 (Perito) → a multa (sem recurso, prazo de 30 dias) reconhecida só depois do prazo: o gabarito aponta **tempestividade** (gab. B, PDF 16 p. 60). ⚠️ Pela regra, a despesa é de 2024 (competência); registrado como gabarito da banca.
+> - FGV, Pref. Caraguatatuba 2024 (Contador) → os custos do relatório precisam ser justificados pelos **benefícios de apresentar a informação** (gab. E, PDF 16 p. 80).
+> - FGV, AgSUS 2025 (Analista) → divulgar vendas em tempo real sem que os usuários deem valor: **os custos foram maiores que os benefícios** (gab. D, PDF 16 p. 64).
+> - FGV, DPE-RO 2025 (Analista) → restrição de custo em V/F: **V–V–F** (gab. B, PDF 16 p. 64).
+> - FGV, TJDFT 2022 → **o custo é uma restrição generalizada** sobre a capacidade de fornecer informação útil (gab. C, PDF 16 p. 98).
+> - FGV, POLITEC-AP 2022 (Perito) → considerar custos e benefícios em relação ao relatório financeiro como um todo, **não para cada entidade** (gab. B, PDF 16 p. 106).
+
 ---
 
 #### Capítulo 3: Demonstrações Contábeis e a Entidade que Reporta
@@ -364,6 +435,15 @@ As características qualitativas dividem-se em dois grupos hierárquicos:
   - **Demonstrações Não Consolidadas (Individuais da controladora):** fornecem dados sobre a controladora isoladamente. **Não substituem as demonstrações consolidadas**, mas servem de informação adicional sobre recursos distribuíveis e reivindicações diretas contra a controladora `(item 3.17, p. 47)`.
   - **Demonstrações Combinadas:** compreendem duas ou mais entidades que reportam que não estão todas vinculadas por relação de controladora-controlada `(item 3.12)`.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 00, demonstrações e entidade que reporta)
+> - FGV, ALE-RO 2026 (Analista) → objetivo das demonstrações: fornecer informação sobre ativos, passivos, PL, receitas e despesas; o gabarito marca **reconhecer ativos, passivos e PL** como o que **não** faz parte do enunciado (gab. E, PDF 16 p. 61).
+> - FGV, SES-MT 2024 (Contador) → as demonstrações olham as transações do ponto de vista da **entidade que reporta como um todo** (gab. B, PDF 16 p. 84).
+> - FGV, PC-AM 2021 (Investigador) → mesmo ponto: ponto de vista **da entidade que reporta** (gab. D, PDF 16 p. 95).
+> - FGV, Pref. Canaã dos Carajás 2025 → na continuidade, a entidade não tem intenção nem necessidade de **entrar em liquidação ou deixar de negociar** (gab. B, PDF 16 p. 66).
+> - FGV, CFC 2024.1 (Exame de Suficiência) → mesma premissa: **entrar em liquidação ou deixar de negociar** (gab. C, PDF 16 p. 70).
+> - FGV, CM Fortaleza 2024 → entidade que decidiu liquidar deve elaborar as demonstrações **sem o pressuposto de continuidade** (gab. B, PDF 16 p. 77).
+> - FGV, Nittrans 2025 (Contador) → usar a continuidade estando em liquidação é **incorreto**: as demonstrações podem ter de ser elaboradas em **base diferente** (gab. E, PDF 16 p. 63).
+
 ---
 
 #### Capítulo 4: Elementos das Demonstrações Contábeis
@@ -375,6 +455,7 @@ Os elementos dividem-se em patrimoniais (Balanço Patrimonial) e de desempenho (
 1. **Ativo (item 4.3):**
    > *Recurso econômico presente controlado pela entidade como resultado de eventos passados.*
    - **Recurso Econômico (item 4.4):** *um direito que tem o potencial de produzir benefícios econômicos.*
+   - **Formas dos direitos (item 4.6):** (a) os que **correspondem** à obrigação de outra parte (receber caixa, receber produtos ou serviços, trocar recursos em condições favoráveis, beneficiar-se de obrigação condicionada a evento futuro incerto); (b) os que **não correspondem** (direitos sobre bens corpóreos, como usar o imobilizado ou o valor residual de objeto arrendado, e direito de usar propriedade intelectual). Literal no callout do fim do capítulo.
    - **Potencial de gerar benefícios (item 4.14):** **<mark style="background:rgba(255,0,0,0.25)">não precisa ser certo nem provável</mark>** que o direito produzirá benefícios econômicos futuros; basta que o direito exista e que, em ao menos uma circunstância, tenha o potencial de gerar retornos além dos disponíveis para terceiros `(p. 55)`.
    - **Controle (item 4.19):** capacidade presente de direcionar o uso do recurso e obter seus benefícios, além da capacidade de **impedir outras partes** de fazê-lo.
    - **Independência de Forma e Propriedade:**
@@ -414,6 +495,30 @@ Os elementos dividem-se em patrimoniais (Balanço Patrimonial) e de desempenho (
 > 1. Para Ativo: verifique se há (a) recurso econômico (direito com potencial), (b) sob controle presente, (c) decorrente de evento passado. O gasto não é pré-requisito (doação é ativo) e a expectativa futura de compra não é ativo. Ações em tesouraria não são ativo (são do próprio emissor).
 > 2. Para Passivo: verifique se há (a) dever que a entidade não tem como evitar na prática, (b) com potencial de transferir recurso, (c) gerado por fato passado já ocorrido. Gastos futuros com manutenção preventiva não são passivos presentes.
 > 3. Emprova de auditor/fiscal, a banca adora afirmar que "para ser ativo é indispensável que a entrada de recursos seja provável ou certa" (FALSO no R2: basta o potencial de gerar benefícios) ou que "o passivo exige termo futuro certo" (FALSO: pode ser de valor ou prazo incerto).
+
+> [!quote]- Texto literal: CPC 00 (R2), item 4.6, formas dos direitos (reproduzido no PDF 16 p. 73, 93)
+> Direitos que têm o potencial de produzir benefícios econômicos assumem muitas formas, incluindo:
+> (a) direitos que correspondem à obrigação de outra parte, por exemplo:
+> (i) direitos de receber caixa;
+> (ii) direitos de receber produtos ou serviços;
+> (iii) direitos de trocar recursos econômicos com outra parte em condições favoráveis. [...];
+> (iv) direitos de beneficiar-se de obrigação de outra parte para transferir um recurso econômico se ocorrer evento futuro incerto especificado
+> (b) direitos que não correspondem à obrigação de outra parte, por exemplo:
+> (i) direitos sobre bens corpóreos, tais como imobilizado ou estoques. Exemplos desses direitos são direito de utilizar bens corpóreos ou direito de beneficiar-se do valor residual de objeto arrendado;
+> (ii) direitos de utilizar propriedade intelectual.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 00, elementos)
+> - FGV, ALE-RO 2026 (Técnico em Contabilidade) → a obrigação do passivo resulta de eventos **passados** (gab. A, PDF 16 p. 57).
+> - FGV, TRT-24 2025 (Analista) → um ativo, necessariamente, **tem o potencial de produzir benefícios econômicos**; não precisa ser corpóreo nem vir de transação com terceiros (gab. C, PDF 16 p. 62).
+> - FGV, TRT-16 2022 (Analista Judiciário) → o ativo deve **apresentar o potencial de produzir benefícios econômicos** (gab. D, PDF 16 p. 105).
+> - FGV, Câmara dos Deputados 2023 (Contador) → para existir o potencial basta que, em ao menos uma circunstância, o direito produza benefícios **além dos disponíveis para todas as outras partes**; não precisa ser certo nem provável (gab. E, PDF 16 p. 94).
+> - FGV, ALE 2014 → ativo: a entidade deve ter **expectativa de benefícios futuros**; posse não é exigida (gab. E, PDF 16 p. 23).
+> - FGV, TRT-16 2022 (Analista) → direito que **não** corresponde à obrigação de outra parte: **utilizar propriedade intelectual** (gab. B, PDF 16 p. 72).
+> - FGV, ALE 2023 → exceção entre direitos ligados à obrigação de outra parte: **influenciar decisões estratégicas** (gab. C, PDF 16 p. 93).
+> - FGV, TRT-16 2022 (Analista Judiciário) → obrigação é o **dever que a entidade não tem a capacidade prática de evitar**; não depende de contrato nem de conhecer a contraparte (gab. D, PDF 16 p. 100).
+> - FGV, TRT-16 2022 (Analista Judiciário) → receitas e despesas são os elementos de **desempenho financeiro** (gab. D, PDF 16 p. 102).
+> - FGV, TRT-16 2022 (Analista Judiciário) → receitas excluem os aumentos de PL vindos **de contribuições de detentores de direitos sobre o patrimônio** (gab. E, PDF 16 p. 103).
+> - FGV, CFC 2024.1 (Exame de Suficiência) → são receitas o ganho de aplicação, a transferência de estoques a clientes e o ganho na venda de imobilizado (I, II e III); a emissão de ações não é (gab. D, PDF 16 p. 70).
 
 ---
 
@@ -458,6 +563,21 @@ Os elementos patrimoniais são quantificados em unidades monetárias. O CPC 00 (
 > 
 > **O erro clássico:** a banca afirma que o Valor Justo é ajustado pelos custos de transação incorridos na aquisição (FALSO: é valor líquido sem custos de transação, CPC 46) ou confunde Valor em Uso com Valor Justo.
 
+**Atualização do custo histórico (CPC 00 R2, via PDF 16 p. 38).** O custo histórico do **ativo** é atualizado por consumo (depreciação ou amortização), recebimentos que o extinguem, perda do valor recuperável e juros do componente de financiamento. O do **passivo**, por cumprimento da obrigação, por evento que o torne oneroso e por juros. A variação do poder aquisitivo da moeda **não** está na lista.
+
+> [!quote]- Texto literal: atualização do custo histórico (CPC 00 R2, reproduzido no PDF 16 p. 38)
+> O custo histórico de ativo é atualizado ao longo do tempo para refletir, se aplicável:
+> o consumo da totalidade ou parte do recurso econômico que constitui o ativo (depreciação ou amortização);
+> pagamentos recebidos que extinguem a totalidade ou parte do ativo;
+> o efeito de eventos que fazem com que a totalidade ou parte do custo histórico do ativo não seja mais recuperável (redução ao valor recuperável); e
+> provisão de juros para refletir qualquer componente de financiamento do ativo.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 00, mensuração)
+> - FGV, POLITEC-AP 2022 (Perito) → exceção: a **variação do poder aquisitivo da moeda** não atualiza o custo histórico (gab. D, PDF 16 p. 106).
+> - FGV, Câmara dos Deputados 2023 (Contador) → valores de saída: **valor justo e valor realizável**; custo corrente e custo histórico são de entrada (gab. B, PDF 16 p. 94).
+> - FGV, TRT-16 2022 (Analista Judiciário) → o reconhecimento de ativos e passivos é restringido **pelo custo** (gab. B, PDF 16 p. 103).
+> - FGV, CGM-RJ 2023 → o gabarito diz que o custo histórico tem **menor relevância e maior confiabilidade** que o valor justo (gab. D, PDF 16 p. 91). ⚠️ "Confiabilidade" é termo do CPC 00 antigo; no R2, leia como representação fidedigna.
+
 ---
 
 #### Capítulo 7: Apresentação e Divulgação
@@ -471,6 +591,9 @@ Os elementos patrimoniais são quantificados em unidades monetárias. O CPC 00 (
   - **DRE:** fonte primária da informação de desempenho financeiro. Regra geral: todas as receitas e despesas do período são registradas na DRE.
   - **Outros Resultados Abrangentes (DRA/ORA):** somente itens autorizados excepcionalmente por CPCs específicos transitam direto pelo PL em ORA (ex.: Ajuste de Avaliação Patrimonial em ativos a valor justo no CPC 48 ou reavaliação permitida no exterior).
   - **Princípio da Reciclagem:** os valores acumulados em ORA devem ser reclassificados para a DRE em períodos subsequentes quando essa transferência resultar em informação mais relevante e fidedigna (ressalvadas exceções normativas em que a reciclagem é vedada, como no caso de instrumentos patrimoniais designados ao VJORA).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 00 e CPC 26, apresentação)
+> - FGV, TJ-RN 2023 → a entidade **não precisa** fazer a divulgação exigida por um pronunciamento **se a informação não for material**; não existe limite de 10% (gab. C, PDF 16 p. 89).
 
 ---
 
@@ -519,6 +642,11 @@ A entidade deve selecionar o conceito de capital com base nas necessidades infor
 >    - Resultado sob capital físico: **Prejuízo operacional de R$ 800** (Receita 5.000 − Custo Corrente de Reposição 5.800 = −800). O acréscimo de R$ 1.800 no custo do bem é lançado como Ajuste de Manutenção de Capital no PL `(p. 81–82)`.
 >
 > **O erro clássico:** a banca afirma que o conceito físico de manutenção de capital pressupõe a manutenção dos montantes financeiros em dinheiro dos ativos líquidos (FALSO: esse é o conceito financeiro; o físico pressupõe manutenção da capacidade operacional, FCC TJ-ES).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 00, capital)
+> - FGV, CFC 2024 (Bacharel) → o conceito de capital se escolhe **pelas necessidades dos usuários** das demonstrações (gab. D, PDF 16 p. 73).
+> - FGV, CFC 2024.1-RS (Exame de Suficiência) → no capital financeiro, o lucro exclui **distribuições a sócios e contribuições deles** (gab. B, PDF 16 p. 68).
+> - FGV, CFC 2024.1 (Exame de Suficiência) → manutenção em que o lucro compara ativos líquidos em dinheiro: **capital financeiro** (gab. B, PDF 16 p. 69).
 
 ---
 
@@ -694,6 +822,15 @@ O Princípio da Competência exige que as receitas sejam reconhecidas quando gan
 > - [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)|CPC 03 (DFC)]]: único demonstrativo contábil societário estruturado sob o Regime de Caixa.
 > - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: confronto de receitas e despesas correlatas regido estritamente pelo Princípio da Competência.
 
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, princípios e regimes)
+> - FGV, CFC 2025.1 (Exame de Suficiência) → pacote pago em maio com inserções em junho e julho: despesa de **R$ 10.000 em junho e R$ 10.000 em julho**; o aumento de faturamento depois não importa (gab. B, PDF 17 p. 25).
+> - FGV, CFC 2025.1 (Exame de Suficiência) → materiais comprados em agosto, usados em setembro, pagos em novembro: despesa em **setembro** (gab. B, PDF 17 p. 27).
+> - FGV, Pref. São José dos Campos 2025 → passagens compradas em janeiro para feira em fevereiro: despesa em **fevereiro** (gab. B, PDF 17 p. 33).
+> - FGV, Pref. São José dos Campos 2025 → no regime de caixa (receita recebida no mês seguinte; salário fixo mais 20% variável), maior resultado em **janeiro, com R$ 180.000** (gab. B, PDF 17 p. 31).
+> - FGV, TRT-24 2025 (Analista) → passar do caixa para a competência na reapresentação do balanço: **aumento do ativo e do PL** (gab. C, PDF 17 p. 28).
+> - FGV, DPE-RO 2025 (Técnico) → contratar assinatura que só começa no mês seguinte, paga depois: variação **zero** no ativo circulante (gab. A, PDF 17 p. 30).
+> - FGV, CFC 2025.2 (Exame de Suficiência) → deixar de registrar receita de serviço prestado e não recebido: **lucro subavaliado** (gab. D, PDF 17 p. 35).
 
 ### - Escrituração, Balancete, Atos e Fatos;
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-15
@@ -1274,6 +1411,14 @@ O fato de o balancete de verificação apresentar igualdade absoluta entre a som
 > **Q133 — como cobrou:** exceção — o balancete fechou com débitos iguais a créditos; a certa é "(B) foi preservada a igualdade formal entre débitos e créditos, não sendo possível assegurar, apenas com essa verificação, a inexistência de outros erros." e as erradas afirmam que o PL "está necessariamente correto", que "não existem omissões de lançamentos" e que "não houve erro na classificação das contas contábeis".
 > **Lastro:** Q129: PDF p. 16 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q129]] · Q133: PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q133]]
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, lançamentos e livros)
+> - FGV, TJ-PI 2015 (Analista Judiciário) → só a I está certa (identificação sequencial do lançamento); a II descreve **transferência**, não complementação, e a III descreve a **3ª fórmula**, não a 2ª (gab. A, PDF 5 p. 45).
+> - FGV, PC-RN 2020 → material de expediente lançado em despesa em vez de estoque: retifica-se por **transferência** (gab. E, PDF 5 p. 44).
+> - FGV, PC-RN 2020 → pagamento à vista na assinatura, por serviço a receber: débito em conta de **ativo** (gab. B, PDF 5 p. 43).
+> - FGV, SUDENE 2013 (Contador) → pagamento de duplicata de $50 com desconto de $2: **D Duplicatas a Pagar 50 / C Caixa 48 / C Desconto Obtido 2** (gab. A, PDF 5 p. 46).
+> - FGV, ALE-MA 2013 (Contador) → pagar a dívida depois de adiantamento ao fornecedor: **D Fornecedor / C Adiantamento a Fornecedor / C Caixa** (gab. E, PDF 5 p. 47).
+> - FGV, BADESC 2010 (Contador) → "Bancos a Diversos / a Duplicatas a Receber / a Receitas de Juros" é **recebimento de duplicatas com juros** (gab. B, PDF 5 p. 48).
+
 #### Atos Administrativos e Fatos Contábeis (Permutativos, Modificativos e Mistos)
 
 Os acontecimentos que ocorrem no cotidiano de uma entidade dividem-se em duas categorias essenciais segundo seus reflexos no patrimônio (Lei 6.404/76, art. 176, § 4º c/c LDI Contabilidade Geral Aula 02, p. 20-35):
@@ -1415,6 +1560,14 @@ As variações patrimoniais ativas e passivas decorrentes de eventos extraordin�
 > **Como cobrou:** troca de termo — compra de mercadorias à vista por R$ 150.000,00, "considerando exclusivamente esse fato"; a certa é "(D) permutativo, pois ocorre alteração na composição dos elementos patrimoniais sem alteração do patrimônio líquido." e as erradas trocam por "misto aumentativo", "modificativo diminutivo", "misto diminutivo" e "modificativo aumentativo".
 > **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q132]]
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, atos e fatos)
+> - FGV, TCE-PI 2021 (Assistente de Administração) → empréstimo bancário obtido: fato **permutativo** (gab. E, PDF 4 p. 15).
+> - FGV, PC-RN 2020 → fato **permutativo** (gab. E, PDF 4 p. 16).
+> - FGV, MRE 2015 (Oficial de Chancelaria) → no fato modificativo, uma contrapartida é necessariamente conta **de receita ou de despesa** (gab. C, PDF 4 p. 16).
+> - FGV, TJ-PI 2015 → as operações de 30/06 e 03/08 são **permutativo e misto diminutivo** (gab. B, PDF 4 p. 17).
+> - FGV, ALE-MA 2013 (Contador) → recebimento de cliente com juros: **D Caixa / C Clientes / C Juros Ativos** (fato misto aumentativo) (gab. A, PDF 4 p. 17).
+> - FGV, INEA-RJ 2013 (Contador) → são permutativos os itens **I, IV e V** (gab. D, PDF 4 p. 18).
+
 #### Teorias Patrimoniais e a Personificação das Contas
 
 A doutrina contábil desenvolveu diferentes correntes teóricas para explicar o funcionamento e a classificação das contas contábeis ao longo da história (LDI Aula 03, p. 26-34):
@@ -1463,6 +1616,13 @@ A doutrina contábil desenvolveu diferentes correntes teóricas para explicar o 
 > **Trecho usado:** "Diferenciais vêm de diferenças: PL = ativo − passivo; receitas e despesas refletem no PL"
 > **Como cobrou:** cálculo — ativos de R$ 1.250.000,00 e passivos exigíveis de R$ 780.000,00, pede a "situação líquida" pela "equação fundamental do patrimônio"; a certa é "(C) R$ 470.000,00." (ativo menos passivo) e as erradas somam ou repetem os valores: "(B) R$ 2.030.000,00", "(A) R$ 780.000,00", "(D) R$ 1.250.000,00".
 > **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q135]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, contas e teorias)
+> - FGV, TCE-PI 2021 → conta de saldo devedor: **estoques** (gab. B, PDF 3 p. 48).
+> - FGV, PC-RN 2020 → conta devedora: **estoque** (gab. B, PDF 3 p. 49).
+> - FGV, FUNSAÚDE-CE 2021 (Técnico em Contabilidade) → das opções, só **adiantamento a fornecedores** não é retificadora (é ativo de saldo devedor) (gab. E, PDF 3 p. 47).
+> - FGV, MP-MS 2013 (Analista) → a teoria personalista divide as contas em **proprietários e agentes consignatários e correspondentes** (gab. C, PDF 3 p. 49).
+> - FGV, INEA-RJ 2013 (Contador) → teoria que divide em contas patrimoniais e de resultado: **patrimonialista** (gab. E, PDF 3 p. 50).
 
 ### - Ajuste a Valor Presente (CPC 12); e
 - [x] status [dom:: 2] [peso:: 3] [prova:: 7] ✅ 2026-09-14
@@ -4605,6 +4765,25 @@ Se o efeito do valor do dinheiro no tempo for material, a provisão é o **valor
   - A parte da obrigação que se **espera seja liquidada por terceiros** é tratada como **passivo contingente** (não se registra no balanço; apenas se divulga em Notas Explicativas).
   - A entidade reconhece a **provisão apenas para a parcela da obrigação que lhe cabe**, salvo se houver evidência consistente de que os outros coobrigados não honrarão sua quota-parte (hipótese em que a entidade provisiona o total).
 
+**Provisão × contas a pagar e apropriações por competência (CPC 25, itens 7, 11 e 18).** O CPC 25 só trata do passivo de prazo ou valor incertos: a "provisão" redutora de ativo (depreciação, impairment, créditos de liquidação duvidosa) fica fora dele (item 7). Serviço já recebido e a pagar é **conta a pagar** ou apropriação por competência, não provisão, porque a incerteza é muito menor (item 11). E nenhuma provisão se reconhece para gasto de operar no futuro (item 18) (PDF 23, p. 50–51 e 77).
+
+> [!quote]- Texto literal: CPC 25, itens 7, 11 e 18 (PDF 23, p. 50–51 e 77)
+> 7. Este pronunciamento define provisão como passivo de prazo ou valor incertos. Em alguns países o termo "provisão" é também usado no contexto de itens tais como depreciação, redução ao valor recuperável de ativos e créditos de liquidação duvidosa: estes são ajustes dos valores contábeis de ativos e não são tratados neste Pronunciamento Técnico.
+> 11. As provisões podem ser distintas de outros passivos tais como contas a pagar e passivos derivados de apropriações por competência (accruals) porque há incerteza sobre o prazo ou o valor do desembolso futuro necessário para a sua liquidação. Por contraste:
+> (a) as contas a pagar são passivos a pagar por conta de bens ou serviços fornecidos ou recebidos e que tenham sido faturados ou formalmente acordados com o fornecedor
+> (b) os passivos derivados de apropriações por competência (accruals) são passivos a pagar por bens ou serviços fornecidos ou recebidos, mas que não tenham sido pagos, faturados ou formalmente acordados com o fornecedor, incluindo valores devidos a empregados (por exemplo, valores relacionados com pagamento de férias). Embora algumas vezes seja necessário estimar o valor ou prazo desses passivos, a incerteza é geralmente muito menor do que nas provisões. Os passivos derivados de apropriação por competência (accruals) são frequentemente divulgados como parte das contas a pagar, enquanto as provisões são divulgadas separadamente.
+> 18. As demonstrações contábeis tratam da posição financeira da entidade no fim do seu período de divulgação e não da sua possível posição no futuro. Por isso, nenhuma provisão é reconhecida para despesas que necessitam ser incorridas para operar no futuro. Os únicos passivos reconhecidos no balanço da entidade são os que já existem na data do balanço.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
+> - FGV, AGENERSA 2023 (Assistente Técnico de Regulação) e SEFAZ-AM 2022 (Assistente Administrativo) → provisões têm **prazo ou valor incertos**; as erradas dizem que derivam de eventos futuros, que são redutoras do ativo ou que só se divulgam (gab. A, p. 58; gab. A, p. 77).
+> - FGV, ALE-RO 2026 (Analista Legislativo) → das três condições, só "estimativa confiável" está certa; saída **possível** não basta e o prazo de extinção não é requisito (gab. A, p. 38).
+> - FGV, Pref. Manaus 2021 (Contador) → não é provisão do CPC 25: a **PCLD** (gab. C, p. 70).
+> - FGV, TRT-24 2025 (Analista Judiciário, Contabilidade) → treinamento já feito e a pagar é conta a pagar, e treinamento programado para o ano seguinte não gera provisão: saldo de "Provisão para Treinamento" **zero** (gab. A, p. 50–51).
+> - FGV, TJ-GO 2014 (Contador) → perda provável desde 2013 exige provisão (passivo não circulante) já em **2013**; a esperança de ganhar uma licitação para pagar não muda nada (gab. E, p. 72).
+> - FGV, Nittrans 2025 (Contador) → perda provável de 200.000, com 20% de responsabilidade da companhia aérea: provisão de **40.000** (gab. B, p. 48).
+> - FGV, SEFAZ-BA 2022 (Agente de Tributos) → responsabilidade conjunta e solidária, metade para cada: **provisão de 20.000, apenas** (gab. E, p. 66).
+> - FGV, SEFAZ-PR 2025 (Auditor Fiscal) → garantia solidária loja 40% × fornecedor 60% sobre valor esperado de 24.000: **provisão de 9.600 e passivo contingente de 14.400** (gab. C, p. 52).
+
 #### Provisão × passivo contingente × ativo contingente
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">A única variável que muda entre as três é a **probabilidade**</mark>:
@@ -4630,6 +4809,12 @@ Isso vale tanto para o lado do **passivo** (provisão × passivo contingente) qu
 
 ⚠️ Ativo contingente **nunca** se registra pelo simples fato de ser "provável" — o reconhecimento exige um grau acima: **praticamente certo**. É a assimetria clássica entre ativo e passivo contingente.
 
+**Ativo contingente provável: o que se divulga (CPC 25, itens 35 e 89).** Os ativos contingentes são reavaliados periodicamente; se a entrada ficar praticamente certa, o ativo e o ganho são reconhecidos no período da mudança. Quando a entrada é provável, a nota explicativa traz **breve descrição da natureza** e, quando praticável, estimativa dos efeitos financeiros (PDF 23, p. 33 e 36). Decisão favorável sem mais recurso é o caso de entrada **praticamente certa** (PDF 23, p. 75).
+
+> [!quote]- Texto literal: CPC 25, itens 35 e 89 (PDF 23, p. 21 e 33)
+> 35. Os ativos contingentes são avaliados periodicamente para garantir que os desenvolvimentos sejam apropriadamente refletidos nas demonstrações contábeis. Se for praticamente certo que ocorrerá uma entrada de benefícios econômicos, o ativo e o correspondente ganho são reconhecidos nas demonstrações contábeis do período em que ocorrer a mudança de estimativa. Se a entrada de benefícios econômicos se tornar provável, a entidade divulga o ativo contingente.
+> 89. Quando for provável a entrada de benefícios econômicos, a entidade deve divulgar breve descrição da natureza dos ativos contingentes na data do balanço e, quando praticável, uma estimativa dos seus efeitos financeiros, mensurada usando os princípios estabelecidos para as provisões nos itens 36 a 52.
+
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q128 (gab. D · preliminar)
 > **Trecho usado:** "A única variável que muda entre as três é a probabilidade"
 > **Como cobrou:** literalidade — item III: "Todo passivo contingente deve ser reconhecido no balanço patrimonial pelo seu valor máximo estimado." (falso: passivo contingente possível só se divulga, como diz a tabela acima); o item I repete a definição de provisão ("passivo de prazo ou valor incertos") e o II descreve passivo contingente ("obrigação possível, cuja existência será confirmada apenas pela ocorrência ou não de eventos futuros incertos"). A certa é "(D) I e II, apenas."
@@ -4645,6 +4830,21 @@ Isso vale tanto para o lado do **passivo** (provisão × passivo contingente) qu
 > **Trecho usado:** "Isso vale tanto para o lado do passivo (provisão × passivo contingente) quanto do ativo: ativo contingente só é reconhecido quando praticamente certo; quando apenas"
 > **Como cobrou:** cálculo — a certa diz: "490.000 negativos e 1.790.000."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q69]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
+> - FGV, ALE-RO 2026 (Analista Legislativo) → ganho judicial provável: não reconhece; divulga **breve descrição da natureza do ativo contingente** (item 89). A alternativa "detalhes sobre a transação e os ganhos" é a armadilha (gab. E, p. 33).
+> - FGV, Pref. São José dos Campos 2024 (Auditor Tributário) → ativos contingentes **são avaliados periodicamente**; as erradas dizem que vêm de eventos futuros, de evento planejado, ou que o provável se reconhece (gab. E, p. 36).
+> - FGV, BANESTES 2023 (Analista Econômico Financeiro) → ativo contingente não é reconhecido porque **pode nunca ser realizado**, e não porque o valor não é estimável (gab. E, p. 39).
+> - FGV, DPE-RO 2025 (Analista Contábil) → ativo contingente registrado no ARLP pelo valor estimado: errado, **não deve ser reconhecido** (gab. A, p. 54).
+> - FGV, MPU 2025 (Perito em Contabilidade) → crédito judicial provável, ainda com recurso: **divulga** com a melhor estimativa de 6 milhões, sem reconhecer (gab. B, p. 49).
+> - FGV, SUDENE 2013 (Contador) → decisão favorável sem mais recurso: entrada **praticamente certa** (gab. D, p. 75).
+> - FGV, Nittrans 2025 (Contador) → ativos e passivos contingentes divulgados e não reconhecidos: entrada **provável** e saída **possível** (gab. D, p. 45).
+> - FGV, AMAZUL 2026 (Técnico em Contabilidade) → saída remota: **nem reconhece, nem divulga** (gab. E, p. 37).
+> - FGV, DPE-RO 2025 (Analista Contábil) → três causas, possível 10.000, provável 12.000 e remota 15.000: provisão de **12.000** (gab. B, p. 53).
+> - FGV, Pref. Recife 2014 (Analista de Controle Interno) → perda possível, mesmo com depósito judicial: **não provisiona e divulga** (gab. A, p. 73).
+> - FGV, PC-AM 2021 (Perito Criminal) e TJDFT 2022 (Analista Judiciário) → perda provável sem estimativa confiável: **passivo contingente** (divulga) (gab. A, p. 64; gab. D, p. 68).
+> - FGV, CGM Rio 2023 (Contador) → ação remota sem divulgação, ação provável provisionada pela melhor estimativa (**30 milhões**, não os 50 pedidos) e obrigação não formalizada sem estimativa confiável divulgada (gab. D, p. 57).
+> - FGV, PGM Niterói 2023 (Analista Contábil) → montante a divulgar soma possível (100.000 e 200.000), provável sem confiabilidade (300.000) e provável reconhecida (28.000): **628.000**; o remoto fica fora (gab. D, p. 58–60).
 
 #### Lançamentos
 
@@ -4666,6 +4866,11 @@ As provisões **devem ser reavaliadas em toda data de balanço**.
 > | A3 | 0 | Possível | 50.000 | nada — possível não registra |
 > | A4 | 0 | Provável | 40.000 | **constitui** 40.000 |
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
+> - FGV, MP-GO 2022 (Analista Contábil) → perda provável de 10.000: **D Despesa operacional / C Provisão para contingências 10.000** (gab. B, p. 66).
+> - FGV, ALE-RO 2026 (Técnico em Contabilidade) → causa ganha: a baixa da provisão tem contrapartida em **reversão da despesa, no resultado**; as erradas mandam para ativo contingente, reserva ou ajuste de avaliação patrimonial (gab. A, p. 35).
+> - FGV, DPE-RO 2025 (Técnico em Contabilidade) → garantia provisionada sem gasto no ano seguinte: **reversão da provisão**, e não ajuste de exercícios anteriores (gab. D, p. 55).
+
 #### Métodos de Mensuração da Provisão (itens 36 a 41)
 
 O valor reconhecido como provisão deve ser a **melhor estimativa** do desembolso exigido para liquidar a obrigação presente na data do balanço:
@@ -4678,6 +4883,25 @@ O valor reconhecido como provisão deve ser a **melhor estimativa** do desembols
 2. **Obrigação individual única (Método do Desfecho Mais Provável):**
    - Quando uma única obrigação estiver sendo mensurada (ex.: um grande processo judicial tributário ou ambiental isolado), o desfecho individual **mais provável** é a melhor estimativa do passivo.
    - *Ajuste:* se outros desfechos possíveis forem predominantemente mais altos ou predominantemente mais baixos que o mais provável, a melhor estimativa pode ser um valor superior ou inferior a ele.
+
+**Desconto a valor presente e despesa financeira (CPC 25, itens 46 e 60).** Quando o efeito é material, a provisão é descontada. A cada período o saldo aumenta pela passagem do tempo, e esse aumento é **despesa financeira**, não despesa com provisão nem custo (PDF 23, p. 42). Na prova: provisão de 620 milhões a valor presente, taxa de 10% a.a.; no primeiro ano, `D Despesa financeira / C Provisão para contingências 62.000.000` (PDF 23, p. 42–45).
+
+> [!quote]- Texto literal: CPC 25, itens 46 e 60 (PDF 23, p. 42)
+> 46. Em virtude do valor do dinheiro no tempo, as provisões relacionadas com saídas de caixa que surgem logo após a data do balanço são mais onerosas do que aquelas em que as saídas de caixa de mesmo valor surgem mais tarde. Em função disso, as provisões são descontadas, quando o efeito é material.
+> 60. Quando for utilizado o desconto a valor presente, o valor contábil da provisão aumenta a cada período para refletir a passagem do tempo. Esse aumento deve ser reconhecido como despesa financeira.
+
+> [!tip]- Lupa: a provisão descontada "cresce" sozinha
+> **A ideia em uma frase:** a provisão a valor presente é como uma dívida que vence lá na frente; a cada ano ela se aproxima do valor cheio, e essa aproximação é juro, logo despesa financeira.
+> **Passo a passo (números do PDF, p. 42–45):** (1) constituição: `D Despesa com provisão / C Provisão 620.000.000` (valor presente); (2) fim do ano 1: 620.000.000 × 10% = 62.000.000, lançado como `D Despesa financeira / C Provisão`; (3) o saldo passa a 682.000.000, base do ano seguinte.
+> **O erro clássico:** a banca oferece 68.200.000 (juro do ano 2 aplicado já no ano 1), débito em custo dos serviços ou despesa operacional, crédito em "passivo financeiro", ou "manter 620 milhões sem efeito no resultado". Todas erradas: é o saldo inicial × taxa, em despesa financeira, contra a própria provisão.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
+> - FGV, TJ-RJ 2026 (Analista Judiciário, Contador) → provisão de 620 milhões a valor presente, 10% a.a.: no 1º ano, **D Despesa financeira / C Provisão para contingências 62 milhões** (gab. A, p. 42 e 44).
+> - FGV, DPE-RS 2023 (Analista, Contabilidade) → 70% sem defeito, 25% menores (100.000) e 5% maiores (300.000): valor esperado de **40.000** (gab. B, p. 59–60).
+> - FGV, BANESTES 2023 (Analista Econômico Financeiro) → de 50 bicicletas, 10 com defeitos maiores (180.000 se todas) e 25 com menores (100.000 se todas): 20% × 180.000 + 50% × 100.000 = **86.000** (gab. B, p. 43).
+> - FGV, Pref. Recife 2014 (Auditor do Tesouro) → 30 celulares, 20% com defeito maior (800 cada) e 40% com menor (300 cada): **8.400**; a forma de recebimento da venda é distração (gab. C, p. 74).
+> - FGV, Pref. Manaus 2021 (Contador) → garantia de dois anos sobre vendas de dez/2020: a despesa com provisão vai toda para **2020**, o ano da venda (gab. A, p. 69).
+> - FGV, ALE-RO 2026 (Técnico em Contabilidade) → política de reembolso a cliente insatisfeito, mas sem saída provável no mês: despesa com provisão **zero** (gab. A, p. 34).
 
 ---
 
@@ -4735,6 +4959,43 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 7. **Perdas Operacionais Futuras (item 63):**
    - ⚠️ **NÃO se reconhecem provisões para perdas operacionais futuras**, pois não satisfazem a definição de passivo nem os critérios de reconhecimento. A expectativa de perdas futuras indica necessidade de teste de recuperabilidade dos ativos (impairment - CPC 01).
 
+8. **Garantia coberta pelo fabricante:** a provisão é do fabricante; o **varejista** que só revende não reconhece provisão para garantia (PDF 23, p. 41).
+9. **Exigência legal ainda não cumprida (Exemplo 6, filtros de fumaça):** a lei exige instalar filtros até certa data; antes disso, não há provisão nem para os filtros nem para multas, porque não houve o evento que gera a obrigação (PDF 23, p. 17–18). Descumprido o prazo e com autuação provável, provisiona-se **a multa**, não o custo do equipamento (questão da SEFIN-RO 2017, PDF 23, p. 72).
+10. **Custo de desmontagem e restauração:** a estimativa (no exemplo, 980) é provisionada e somada ao custo do ativo (10.000 + 980 = 10.980), que se deprecia pela vida útil (10.980 ÷ 25 = 439,20); o dano que ainda vai ocorrer com a operação futura não é provisionado agora (PDF 23, p. 61–62).
+11. **Reestruturação: o que é, o que entra e o ganho esperado.**
+   - Exemplos de reestruturação (item 70): venda ou extinção de linha de negócios; fechamento de locais de negócio num país ou região, ou realocação de atividades entre eles; mudança na estrutura da administração (ex.: eliminar um nível de gerência); reorganização fundamental com efeito material na natureza e no foco das operações (PDF 23, p. 69).
+   - Entra na provisão só o desembolso **direto** que seja, ao mesmo tempo, necessariamente causado pela reestruturação e não associado às atividades em andamento: ex.: indenização dos empregados desligados (PDF 23, p. 24 e 75–76). Ficam fora treinamento ou remanejamento da equipe que fica, marketing e investimento em novos sistemas e redes de distribuição (item 81).
+   - ⚠️ Ganho esperado na venda de ativos **não reduz** a provisão, mesmo que a venda faça parte da reestruturação (itens 51, 52 e 83) (PDF 23, p. 47).
+
+> [!quote]- Texto literal: CPC 25, itens 51, 52, 70, 81 e 83 (PDF 23, p. 47, 63 e 69)
+> 51. Os ganhos da alienação esperada de ativos não devem ser levados em consideração ao mensurar a provisão.
+> 52. Os ganhos na alienação esperada de ativos não devem ser levados em consideração ao mensurar a provisão, mesmo se a alienação esperada estiver intimamente ligada ao evento que dá origem à provisão. Em vez disso, a entidade deve reconhecer ganhos nas alienações esperadas de ativos no momento determinado pelo Pronunciamento Técnico que trata dos respectivos ativos.
+> 70. Exemplos de eventos que podem se enquadrar na definição de reestruturação são:
+> (a) venda ou extinção de linha de negócios;
+> (b) fechamento de locais de negócios de um país ou região ou a realocação das atividades de negócios de um país ou região para outro;
+> (c) mudanças na estrutura da administração, por exemplo, eliminação de um nível de gerência; e
+> (d) reorganizações fundamentais que tenham efeito material na natureza e no foco das operações da entidade.
+> 81. A provisão para reestruturação não inclui custos como:
+> (a) novo treinamento ou remanejamento da equipe permanente;
+> (b) marketing; ou
+> (c) investimento em novos sistemas e redes de distribuição.
+> 83. Conforme exigido pelo item 51, os ganhos na alienação esperada de ativos não devem ser levados em consideração ao mensurar uma provisão para reestruturação, mesmo que a venda de ativos seja vista como parte da reestruturação.
+
+> [!quote]- Texto do PDF (paráfrase do item 80, sem o texto da norma): o que entra na provisão de reestruturação (PDF 23, p. 24 e 75)
+> A provisão para reestruturação deve incluir somente os desembolsos diretos decorrentes da reestruturação, que simultaneamente sejam:
+> a) necessariamente ocasionados pela reestruturação; e
+> b) não associados às atividades em andamento da entidade.
+
+> [!quote]- Texto literal: CPC 25, Apêndice, Exemplo 6 (filtros de fumaça), letra (a) (PDF 23, p. 17–18)
+> De acordo com a nova legislação, a entidade é requerida a instalar filtros de fumaça nas suas fábricas até 30 de junho de 20X1. A entidade não fez a instalação dos filtros de fumaça.
+> (a) Em 31 de dezembro de 20X0, na data do balanço.
+> Há obrigação presente como resultado de evento passado que gera obrigação?
+> Não há obrigação porque não há o evento que gera a obrigação mesmo para os custos de instalação dos filtros de fumaça ou para as multas de acordo com a nova legislação.
+> Conclusão: Nenhuma provisão é reconhecida para os custos de instalação dos filtros de fumaça.
+
+> [!warning]- Pendência de fonte
+> O PDF só traz a letra (a) do Exemplo 6. A provisão para a multa depois do prazo vem da questão da SEFIN-RO 2017 e do comentário do professor (p. 72); conferir a letra (b) no texto oficial do CPC 25.
+
 > [!quote]- Resumo (sem conferência literal): CPC 25, itens 10, 14, 27 e 29 (Definições, Reconhecimento e Solidariedade)
 > "10. Provisão é um passivo de prazo ou de valor incertos.
 > Passivo contingente é:
@@ -4775,6 +5036,19 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 > - [[#Demonstração do Resultado do Exercício;|DRE]]: compensação líquida autorizada entre a despesa de provisão e a receita de reembolso de seguros.
 > - [[#- Redução ao Valor Recuperável (CPC 01);|Impairment (CPC 01)]]: aplicação prioritária de desvalorização de ativos antes do reconhecimento de provisão para contratos onerosos e perdas operacionais futuras.
 > - [[#Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: regra cogente da não compensação de contas patrimoniais (ativo de reembolso separado do passivo).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
+> - FGV, ALE-RO 2026 (Consultor Legislativo) → garantia coberta pelo fabricante, do ponto de vista do varejista: **não há provisão** (gab. E, p. 41).
+> - FGV, SEFIN-RO 2017 (Técnico Tributário) → troca de máquinas exigida por lei não feita, multa anual de 100.000 e autuação muito provável: provisão de **100.000** (a multa), não o valor das máquinas (gab. B, p. 72).
+> - FGV, TJ-TO 2022 (Contador) → treinamento exigido por mudança tributária, ainda não realizado: **nenhuma provisão** (Exemplo 7 do apêndice no PDF) (gab. E, p. 71).
+> - FGV, Pref. Rio 2023 (Fiscal de Rendas) → usina: provisão de desmontagem de **980**; a depreciação é 439,20 (10.980 ÷ 25), e o dano contínuo futuro não se provisiona agora (gab. D, p. 61–62).
+> - FGV, Pref. Rio 2023 (Analista de Planejamento e Orçamento) → depois do impairment da frota, o contrato oneroso de 20 milhões vira **provisão no passivo** (gab. C, p. 60).
+> - FGV, DPE-RO 2025 (Técnico em Contabilidade) → extinção de linha de negócios, mudança na estrutura da administração e fechamento de locais numa região: **todos** são exemplos de reestruturação (gab. E, p. 56).
+> - FGV, MP-SC 2022 (Analista em Contabilidade) → não é reestruturação: **intenção de venda** de unidade operacional (gab. C, p. 69).
+> - FGV, ALBA 2014 (Técnico Superior) → entra na provisão de reestruturação a **indenização dos empregados desligados**; remanejamento, novos sistemas, treinamento e marketing ficam fora (gab. B, p. 76).
+> - FGV, TCE-BA 2023 (Auditor de Controle Externo) → plano detalhado e comunicado em dezembro: dos 675 mil estimados, só **300.000** entram na provisão (gab. C, p. 63–64).
+> - FGV, DPE-RO 2015 (Analista Contábil) → plano com fechamento de unidades deficitárias, demissão de executivos, prédio novo e fim do aluguel: provisiona **só a demissão** (gab. C, p. 75).
+> - FGV, ALE-AM 2025 (Contador) → provisão de reestruturação de 50.000 e lucro esperado de 30.000 na venda de ativos: **mantém 50.000** (gab. A, p. 47).
 
 #### Provisão para contingência × Reserva de contingência
 
@@ -5951,6 +6225,11 @@ $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompa
 
 **Classificação (Art. 179, III, Lei 6.404/76)** — participações permanentes em outras sociedades, não classificáveis no ativo circulante e não destinadas à manutenção da atividade da companhia, entram no Ativo Não Circulante – Investimentos, avaliadas por MEP.
 
+- **O que entra em Investimentos e o que não entra:** participação permanente em outras sociedades e imóvel para renda ficam no grupo Investimentos; aplicação financeira de longo prazo é ativo financeiro do **Realizável a Longo Prazo**. Na prova: 20.000 em aplicação de longo prazo, 30.000 em participação permanente e 50.000 em imóvel para aluguel dão Investimentos de **80.000** (PDF 26, p. 32).
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 179, III (PDF 26, p. 32)
+> III – em investimentos: as participações permanentes em outras sociedades e os direitos de qualquer natureza, não classificáveis no ativo circulante, e que não se destinem à manutenção da atividade da companhia ou empresa;
+
 **CPC 18 (R2)** - <mark style="background:#fff88f">Perda de influência significativa e a alienação de investimentos.</mark>
 **Valor do ganho:** **Valor recebido pela venda** +  **valor justo do que sobrou** +/- **Ajustes Acumulados de Conversão.**
 Valor da venda (75%): R$ 4.800.000
@@ -6008,6 +6287,15 @@ R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#4.2. Controle Direto e Indireto|Controle Direto e Indireto]] — fronteira entre influência significativa (coligada) e preponderância permanente (controlada).
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 18)
+> - FGV, ALE-RO 2026 (Técnico em Contabilidade) → grupo Investimentos com participação permanente (30.000) e imóvel para aluguel (50.000), sem a aplicação de longo prazo: **80.000** (gab. D, p. 32).
+> - FGV, RFB 2023 (Analista Tributário) → há influência significativa quando a investidora tem o **poder de participar das decisões financeiras ou operacionais** da investida, sem controlá-la (gab. E, p. 52).
+> - FGV, CFC 2026 (Perito Contábil) → investidor que participa das decisões financeiras e operacionais relevantes: **MEP** (gab. C, p. 33).
+> - FGV, CFC 2026 (Bacharel) → presunção de 20% e representação no conselho como evidência: certas; "abaixo de 20% nunca há influência" está errada (gab. D, p. 36).
+> - FGV, CFC 2025 (Bacharel) e CGE-SC 2023 (Auditor do Estado) → não é evidência de influência significativa: **indicação de funcionários** / **intercâmbio frequente de empregados**; a lista do CPC fala em intercâmbio de **diretores ou gerentes** (gab. A, p. 42; gab. A, p. 49).
+> - FGV, TCE-TO 2022 (Auditor de Controle Externo) → dois membros no conselho de administração e preferência na distribuição dos produtos: **equivalência patrimonial** (gab. C, p. 56).
+> - FGV, Nittrans 2025 (Contador) → controladas com 100% e 80% e coligada com influência: MEP nas **três** (gab. E, p. 44).
+
 ### 4.2. Controle Direto e Indireto
 - [ ] status [dom:: 3] [peso:: 3]
 O controle pode ser exercido direta ou indiretamente:
@@ -6041,6 +6329,13 @@ Considere que a empresa A controle a empresa B e que a empresa B controle a empr
 Se a **participação societária** de entidade em coligada ou em ECC **for reduzida** → O Investimento **continuar a ser classificado como em coligada ou ECC:**
 
 - Investidora deve **reclassificar para DRE** a proporção da **receita ou despesa previamente reconhecida em Outros Resultados Abrangentes** que esteja relacionada com a redução na participação societária, caso referido ganho ou perda tivesse que ser reclassificado para a demonstração do resultado, como receita ou despesa, na eventual baixa e liquidação dos ativos e passivos relacionados.
+
+- **Diluição sem perda de controle vai para o PL, não para o resultado.** Quando a controlada aumenta o capital sem a participação da controladora e o percentual dela cai, mas o controle continua, a variação do investimento é transação de capital (transação entre sócios) e vai **direto ao patrimônio líquido**. Se houvesse perda de controle, o investimento seria baixado, a parte que sobrou remensurada a valor justo e o ganho ou a perda iriam para o resultado (CPC 36, itens 23 e 25) (PDF 26, p. 26).
+
+> [!quote]- Texto literal: CPC 36 (R3), item 23 (PDF 26, p. 26)
+> Mudanças na participação relativa da controladora sobre uma controlada que não resultem em perda de controle devem ser contabilizadas como transações de capital (ou seja, transações com sócios, na qualidade de proprietários).
+
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#CPC 36 - Demonstrações Consolidadas;|CPC 36 - Demonstrações Consolidadas]] — a mesma regra de transação de capital vale para a participação de não controladores no consolidado.
 
 **5.2. Lucro Não Realizado (LÑR)**  
 **Transações Intragrupo:**
@@ -6149,6 +6444,19 @@ A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Provisões (CPC 25);|Provisões (CPC 25)]] — provisão para perdas e passivo a descoberto por garantias e avais assumidos.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 18)
+> - FGV, ALE-GO 2026 (Analista de Controle Interno) → diluição da participação sem perda de controle lançada em "Outros Resultados" na DRE: incorreto, vai **direto ao patrimônio líquido** (gab. E, p. 26).
+> - FGV, CFC 2026 (Bacharel) → 70% de participação e lucro de 1.000.000, com 800.000 para reservas e 200.000 em dividendos: REP de **700.000**; a destinação do lucro não importa (gab. C, p. 35).
+> - FGV, CPRM 2025 (Analista em Geociências) → controlada 100% com lucro de 40.000 e dividendos de 10.000: receita de equivalência de **40.000**; dividendo não é receita (gab. D, p. 45).
+> - FGV, SEFAZ-MG 2023 (Auditor Fiscal) → 80% de participação, lucro de 10.000 e dividendos de 2.000: investimento sobe 8.000 e desce 1.600, saldo de **54.400** (gab. B, p. 48).
+> - FGV, Pref. São José dos Campos 2024 (Auditor Tributário), ALE-MA 2023 (Contador) → dividendos recebidos de investida pelo MEP: **redução em Investimentos** (gab. D, p. 47; gab. B, p. 55).
+> - FGV, AMAZUL 2026 (Contador) → DRE individual da controladora = resultado próprio (50.000) + equivalência (12.000) = **62.000**; somar receitas das duas é consolidar (gab. B, p. 24–25).
+> - FGV, AMAZUL 2026 (Contador) → prejuízo da investida gera resultado de equivalência **negativo**, na DRE (gab. D, p. 23).
+> - FGV, IMBEL 2021 (Analista Contábil) → resultado de equivalência é a **parcela dos resultados das investidas** reconhecida pelo MEP; não é dividendo, ganho na venda nem bonificação (gab. D, p. 58).
+> - FGV, ALE-AM 2025 (Contador) → impairment reconhecido na investida reduz, no balanço individual da investidora, a conta **Investimentos** (gab. A, p. 46).
+> - FGV, TCE-RR 2025 (Auditor de Controle Externo) → controlada 90%, investimento de 18.000 zerado pelos prejuízos e PL da investida negativo em 5.000: **passivo de 5.000** (a banca usou o passivo a descoberto inteiro) (gab. C, p. 37–38).
+> - FGV, SEFAZ-ES 2021 (Consultor do Tesouro) → prejuízo da controlada além do investimento: despesa de equivalência e **provisão para passivo a descoberto de 10.000** (gab. D, p. 57).
+
 ### 6. Resultado da Equivalência Patrimonial (REP)
 - [ ] status [dom:: 3.5] [peso:: 3]
 
@@ -6206,6 +6514,11 @@ LÑR = (Lucro da Operação Intragrupo) × (% de Mercadorias em Estoque)
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e|Tributos sobre Lucro (CPC 32)]] — tributos incidentes sobre lucros não realizados constituem ativos fiscais diferidos.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 18)
+> - FGV, SEFAZ-PR 2025 (Auditor Fiscal) → controlada vende veículo com lucro para a controladora (upstream): o lucro não realizado sai do REP, que fica em **−6.000** (gab. B, p. 39).
+> - FGV, CGE-SC 2023 (Auditor do Estado) → REP da controlada ajustado pela realização da mais-valia (depreciação dos veículos e impairment da marca, ambos a valor justo): **38.000** (gab. B, p. 50).
+> - FGV, SEFAZ-MT 2023 (Fiscal de Tributos) → REP de 80% ajustado pela realização da mais-valia dos estoques e do terreno vendidos: **23.200** (gab. C, p. 54).
+
 ## - Goodwill
 - [ ] status [dom:: 3] [peso:: 3]
 
@@ -6238,6 +6551,12 @@ Ao adquirir participação avaliada por MEP com valor desembolsado superior ao p
 > 24. Devem ser feitos ajustes apropriados na participação do investidor nos lucros ou prejuízos da investida após a aquisição para considerar, por exemplo, a depreciação dos ativos depreciáveis com base em seus valores justos na data da aquisição. Similarmente, devem ser feitos ajustes apropriados na participação do investidor nos lucros ou prejuízos da investida decorrentes de perdas por redução ao valor recuperável reconhecidas pela coligada ou pelo empreendimento controlado em conjunto, como no caso do ágio por expectativa de rentabilidade futura (goodwill) ou do ativo imobilizado.
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Combinação de Negócios (CPC 15);|Combinação de Negócios (CPC 15)]] — alocação do preço de compra e mensuração a valor justo; [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);|Redução ao Valor Recuperável (CPC 01)]] — teste anual obrigatório de impairment sobre o goodwill.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 18)
+> - FGV, ALE-GO 2026 (Contador) → no balanço individual, o investimento entra pelo **custo pago**, com mais-valia e goodwill: 54.000 + 80.000 = **134.000** (gab. D, p. 27).
+> - FGV, Pref. São José dos Campos 2025 (Analista em Gestão Municipal) → 80% pagos por 8.000 sobre PL a valor justo de 10.000, sem ágio: **8.000 em Investimentos** no individual; participação de não controladores é coisa do consolidado (gab. A, p. 40).
+> - FGV, ALE-RO 2026 (Analista Legislativo) → preço pago = PL contábil (30.000) + mais-valia do terreno (2.000) + intangíveis (12.000) + goodwill (8.000) = **52.000** (gab. C, p. 30).
+> - FGV, ALE-GO 2026 (Contador) → despesa de amortização do goodwill: incorreta, **o goodwill não é amortizado**; só o impairment passa pelo resultado (gab. A, p. 29).
 
 ## - Dividendos e Juros sobre Capital Próprio; e
 - [ ] status [dom:: 1] [peso:: 3]
@@ -6970,6 +7289,18 @@ ightarrow$ No Balanço de 31/12/X1, a dívida é **Passivo Circulante**! O perd�
 > - A banca diz que contas a pagar de fornecedores de 14 meses em empresa com ciclo de 18 meses é PNC. **ERRADO: é Passivo Circulante por ser passivo operacional do ciclo.**
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]] — ciclo operacional e conjunto completo; [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e|AVP (CPC 12)]] — desconto a valor presente de obrigações de longo prazo.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 6.404, balanço e demonstrações)
+> - FGV, Pref. Recife 2014 (Auditor do Tesouro) → apartamentos alugados a funcionários de fora do estado (ligados à atividade) vão para o **Ativo Imobilizado** (gab. D, PDF 18 p. 13).
+> - FGV, SEFAZ-MG 2023 (Auditor Fiscal) → intangível: **direitos sobre bens incorpóreos** destinados à manutenção da companhia, inclusive o fundo de comércio adquirido (gab. B, PDF 18 p. 91).
+> - FGV, TCE-PA 2024 (Auditor) → créditos com coligadas, controladas, diretores e acionistas **não** vão para o realizável a longo prazo quando **constituem negócios usuais** da companhia (gab. B, PDF 18 p. 91).
+> - FGV, DPE-RO 2025 (Técnico) → empréstimo de 30/11/2024 a pagar integralmente em 30/04/2025: contrapartida em **passivo circulante** (gab. B, PDF 18 p. 84).
+> - FGV, CFC 2025 (Bacharel) → só componentes do PL: **reservas de capital, reservas de lucros e ações em tesouraria** (gab. C, PDF 18 p. 87).
+> - FGV, DPE-RO 2025 (Técnico) → as notas explicativas indicam os critérios de avaliação dos elementos, a constituição de provisões e os ajustes para perdas prováveis: **I, II e III** (gab. E, PDF 18 p. 86).
+> - FGV, Pref. Caraguatatuba 2024 (Contador) → critérios do art. 183: investimentos = valor líquido de alienação a terceiros; almoxarifado = custo de reposição; bens para venda = preço líquido de realização (gab. D, 3–1–2, PDF 18 p. 92).
+> - FGV, SEFAZ-MG 2023 (Auditor Fiscal) → valor justo de instrumentos financeiros: **o que se obtém em mercado ativo**, em transação não compulsória entre partes independentes (gab. B, PDF 18 p. 93).
+> - FGV, CGE 2025 → demonstração obrigatória para as abertas e dispensada para a fechada com PL abaixo de R$ 2 milhões: **DFC** (gab. C, PDF 18 p. 90).
+> - FGV, SEAD-AP 2010 (Auditor da Receita) → a DVA é **obrigatória para as companhias abertas** (gab. A, PDF 18 p. 52).
 
 ## - Demonstração do Resultado do Exercício;
 - [ ] status [dom:: 4] [peso:: 3] [prova:: 2]
