@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Geral
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Geral/13. 25.5. Demonstração do Fluxo de C.pdf
   - inbox/RFB/Contabilidade-Geral/md/13. 25.5. Demonstração do Fluxo de C.md
   - inbox/RFB/Contabilidade-Geral/14. 25.6. Demonstração do Valor Adic.pdf
   - inbox/RFB/Contabilidade-Geral/md/14. 25.6. Demonstração do Valor Adic.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 07 - DFC (CPC 03) e DVA (CPC 09)
@@ -39,3 +39,4 @@ Nota temática do eixo de demonstrações de fluxo e valor adicionado, ambas cob
 ## Pendências de leitura
 
 - Leitura integral das 92 páginas de `13. 25.5. Demonstração do Fluxo de C.md` e das 54 páginas de `14. 25.6. Demonstração do Valor Adic.md` (146 páginas no total) antes de alterar o status para `fichado`.
+- Fichado em 12/12/2026: 16 questões FGV de DFC (PDF 13) e 30 de DVA (PDF 14, incluindo a da prova da RFB de 2023) na `P2 - Contabilidade Avançada e de Custos`. A teoria já estava na nota.

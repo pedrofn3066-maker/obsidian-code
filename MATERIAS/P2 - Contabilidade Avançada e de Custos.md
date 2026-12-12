@@ -4466,6 +4466,19 @@ Ambas seguem o mesmo mecanismo: a parcela do lucro vinda de **doações/subvenç
 > **Como cobrou:** conceito — a certa diz: "A subvenção governamental deve ser reconhecida como receita no resultado ao longo do período e confrontada com as despesas que pretende compensar, observado o regime …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q75]]
     
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, reservas de lucros)
+> - FGV, PC-AM 2022 (Perito) → reversão da reserva de lucros a realizar quando os lucros se realizam financeiramente: contrapartida em **lucros acumulados** (gab. B, PDF 9 p. 23).
+> - FGV, SEFAZ-AM 2022 (Assistente) → reserva que segrega lucro para prováveis perdas extraordinárias futuras: **para contingências** (gab. C, PDF 9 p. 23).
+> - FGV, MPE-AL 2018 (Auditor) → objetivo da reserva de contingências: **equalizar dividendos diante de queda de lucro ou prejuízo por fatos extraordinários futuros** (gab. A, PDF 9 p. 30).
+> - FGV, AL-RO 2018 (Assistente Legislativo) → lucro só em anos de eleição; separar parte para os anos fracos: **reserva para contingências** (gab. B, PDF 9 p. 28).
+> - FGV, SUSAM 2014 (Contador) → não distribuir dividendos pelo risco de falta de energia: **constituição de reserva para contingências** (gab. B, PDF 9 p. 33).
+> - FGV, MPE-AL 2018 (Auditor) → item que é reserva de lucros: **reserva de incentivos fiscais**; ágio na emissão, ágio na incorporação, bônus de subscrição e partes beneficiárias são de capital (gab. C, PDF 9 p. 29; repetida no PDF 6 p. 41).
+> - FGV, CM Caruaru 2015 (Analista) → exemplo de reserva de lucros: **reserva de incentivos fiscais** (gab. E, PDF 9 p. 30).
+> - FGV, DPE-MT 2015 (Contador) → incentivos fiscais de doações ou subvenções para investimento: evidenciados em **reserva de lucros** (gab. E, PDF 9 p. 31).
+> - FGV, SEDUC-AM 2014 (Contador) → subvenção para investimento de R$ 50.000 em 31/12/2013: **reserva de lucros** (gab. A, PDF 9 p. 32).
+> - FGV, AL-RO 2018 (Assistente) → subvenção de R$ 100.000 que a entidade não vai distribuir: **reserva de lucros** (gab. C, PDF 9 p. 29; também no callout do CPC 07).
+
 ### - Reservas de Capital
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
@@ -4573,6 +4586,13 @@ Venda com prejuízo     D Caixa / C (−) Ações em Tesouraria / D Reserva LVAT
 
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4730?indice=1&materia=4726)
     
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, reservas de capital)
+> - FGV, MP-AL 2018 (Contador) → venda de ações em tesouraria por valor acima do custo: a diferença vai para **reserva de capital** (gab. A, PDF 6 p. 39).
+> - FGV, MP-AL 2018 (Contador) → diferença entre o preço de subscrição e o valor nominal: **reserva de capital** (gab. C, PDF 6 p. 40).
+> - FGV, SEDUC-AM 2014 (Contador) → ágio na subscrição de ações: **reserva de capital** (gab. A, PDF 6 p. 43).
+> - FGV, FunSaúde-CE 2021 (Técnico) → valores recebidos para reforço de capital que não transitam pelo resultado: **reservas de capital** (gab. B, PDF 9 p. 26).
+
 ### - Reserva de Reavaliação (Extinta)
 - [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4731?indice=1&materia=4726)
@@ -6772,6 +6792,12 @@ O montante dos JCP dedutível na apuração do Lucro Real e da base da CSLL não
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)|DFC]] — classificação do JCP pago no fluxo das atividades operacionais ou de financiamento; [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]] — conciliação fiscal e IRPJ/CSLL diferido.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, dividendos)
+> - FGV, PC-AM 2022 (Perito) → dividendos acima do obrigatório declarados em 05/01/X1 sobre X0: a parcela excedente fica no **patrimônio líquido** (gab. C, PDF 9 p. 24).
+> - FGV, SEDUC-AM 2014 (Contador) → dividendos de R$ 55.000, dos quais R$ 40.000 obrigatórios: **R$ 40.000 no passivo circulante e R$ 15.000 no PL** (dividendo adicional proposto) (gab. D, PDF 9 p. 32).
+> - FGV, SEMSA Manaus 2022 (Contador) → 25% do lucro líquido ajustado: dividendos de **R$ 12.500** (gab. B, PDF 9 p. 24).
+> - FGV, SEFIN-RO 2018 (Técnico Tributário) → lucro de R$ 160.000 e dividendo mínimo de 25% do lucro ajustado: dividendos a pagar de **R$ 38.750** (gab. D, PDF 9 p. 27).
+
 ## - Lei 6.404 e suas alterações
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -7099,6 +7125,26 @@ A entidade deve divulgar nas notas explicativas o montante dos dividendos propos
 > - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]]: confronto entre os modelos da Lei 6.404/76 e CPC 26 e a proibição absoluta de rubricas sob a denominação de itens extraordinários.
 > - [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e|Dividendos e JCP]]: tratamento dos dividendos propostos não aprovados antes do encerramento das demonstrações.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 26)
+> - FGV, Pref. Osasco 2014 (Fiscal) → integram o conjunto completo: **notas explicativas, demonstração do resultado abrangente e DMPL** (o relatório dos auditores não) (gab. C, PDF 12 p. 56).
+> - FGV, PGE-RO 2015 (Analista) → afirmativas corretas sobre o CPC 26: **I e III** (a terminologia serve também a outros setores; outros títulos são permitidos se não contrariarem a lei) (gab. B, PDF 12 p. 58).
+> - FGV, SEFAZ-AM 2022 (Técnico) → demonstrações não elaboradas sob o pressuposto da **continuidade** exigem divulgação (gab. A, PDF 12 p. 49).
+> - FGV, Pref. Rio de Janeiro 2023 (Analista) → passivo circulante maior que o ativo circulante, prejuízos e passivo a descoberto: divulgar que **há incerteza relevante sobre a continuidade operacional** (gab. E, PDF 12 p. 45).
+> - FGV, PGE-RO 2015 (Analista) → quando seguir a norma distorceria a informação: **pode deixar de aplicar o critério e divulgar a política adotada em notas** (gab. D, PDF 12 p. 62).
+> - FGV, SEFAZ-MG 2023 (Auditor Fiscal) → item imaterial pode ser **agregado a outros itens, nas demonstrações ou nas notas** (gab. C, PDF 12 p. 43).
+> - FGV, Pref. Caraguatatuba 2024 (Contador) → **não** oculta informação relevante: **apresentar os elementos em comparação com o exercício anterior** (gab. E, PDF 12 p. 42).
+> - FGV, Pref. Caraguatatuba 2024 (Contador) → critério que **não** classifica o passivo como circulante: **liquidação esperada em prazo superior ao ciclo operacional** (gab. D, PDF 12 p. 41).
+> - FGV, TCE-BA 2023 (Auditor) → covenant descumprido que tornou o passivo exigível à vista: **segue circulante mesmo que o credor concorde em não exigir depois da data do balanço** (gab. B, PDF 12 p. 46).
+> - FGV, CODEBA 2015 (Contador) → com circulante e não circulante separados, os tributos diferidos ativos e passivos são **não circulantes** (gab. B, PDF 12 p. 15).
+> - FGV, PGE-RO 2015 (Analista) → item do balanço cuja apresentação foge da regra de conversibilidade e exigibilidade: **impostos diferidos** (gab. C, PDF 12 p. 59).
+> - FGV, CGE-SC 2023 (Auditor) → informações a divulgar se não estiverem em outro lugar (domicílio e forma jurídica etc.): **I, II e III** (gab. E, PDF 12 p. 44).
+> - FGV, DPE-MT 2015 (Contador) → quantidade de ações autorizadas, subscritas e integralizadas por classe: **no balanço patrimonial ou na DMPL** (ou nas notas) (gab. A, PDF 12 p. 59).
+> - FGV, Pref. Belo Horizonte 2023 (Analista) → pode ir tanto na DMPL quanto nas notas: **dividendos reconhecidos como distribuição e o valor por ação** (gab. A, PDF 12 p. 48).
+> - FGV, CODEBA 2015 (Analista) → dividendos distribuídos e dividendos por ação: nas notas ou **na DMPL** (gab. E, PDF 12 p. 58).
+> - FGV, MP-GO 2022 (Analista) → circunstância que **não** dá origem a divulgação separada de receita e despesa: **contraprestações pagas a prestadores de serviços** (gab. E, PDF 12 p. 50).
+> - FGV, TRT-13 2022 (Analista) → também **não** dá origem a divulgação separada: **depreciação do imobilizado e amortização do intangível** (gab. C, PDF 12 p. 52).
+> - FGV, TRT-13 2022 (Analista) → sobre ativos e passivos com risco de ajuste material, as notas trazem **a natureza e o valor contábil (I e II)**, não o valor de liquidação (gab. B, PDF 12 p. 53).
+
 ## - Balanço Patrimonial;
 - [ ] status [dom:: 2] [peso:: 3]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/996)
@@ -7358,6 +7404,23 @@ ightarrow$ No Balanço de 31/12/X1, a dívida é **Passivo Circulante**! O perd�
 > - FGV, CGE 2025 → demonstração obrigatória para as abertas e dispensada para a fechada com PL abaixo de R$ 2 milhões: **DFC** (gab. C, PDF 18 p. 90).
 > - FGV, SEAD-AP 2010 (Auditor da Receita) → a DVA é **obrigatória para as companhias abertas** (gab. A, PDF 18 p. 52).
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, balanço patrimonial)
+> - FGV, MP-AL 2018 (Auditor) → no balanço, as aplicações de recursos representam **o ativo** (gab. A, PDF 6 p. 40).
+> - FGV, TCE-PI 2021 (Assistente) → os ativos são **aplicações de recursos, com total igual ao passivo mais o PL** (gab. A, PDF 6 p. 35).
+> - FGV, FunSaúde-CE 2021 (Técnico) → o ativo não circulante se divide em **realizável a longo prazo, investimentos, imobilizado e intangível** (gab. A, PDF 6 p. 37).
+> - FGV, FunSaúde-CE 2021 (Técnico) → ciclo operacional não identificável: presume-se **12 meses** (gab. C, PDF 6 p. 39).
+> - FGV, IMBEL 2021 (Analista) → critério que **não** leva o ativo ao circulante: **ser utilizado na atividade operacional** (gab. B, PDF 6 p. 38).
+> - FGV, SEDUC-AM 2014 (Contador) → consultoria: é ativo circulante o **valor a receber por consultoria prestada à controlada, para julho de 2014** (negócio usual); adiantamento a acionista não (gab. C, PDF 6 p. 42).
+> - FGV, SEFAZ-AM 2022 (Assistente) → empréstimo a acionista vai ao **realizável a longo prazo** mesmo vencendo em 180 dias: RLP de **R$ 66.000** (gab. B, PDF 6 p. 33).
+> - FGV, SEFAZ-ES 2021 (Auditor Fiscal) → RLP com empréstimo a sócio de 3 meses, crédito fiscal e parte longa do seguro: **R$ 47.000** (gab. C, PDF 6 p. 36).
+> - FGV, PC-AM 2021 (Investigador) → valor pedido do circulante a partir da lista de contas: **R$ 167.000** (gab. B, PDF 6 p. 31).
+> - FGV, MP-AL 2018 (Contador) → é disponibilidade o **numerário em trânsito para filiais** (saldos em bancos em liquidação não) (gab. A, PDF 6 p. 42).
+> - FGV, Pref. Recife 2014 (Auditor do Tesouro) → apartamentos alugados aos funcionários de fora do estado: **ativo imobilizado** (gab. D, PDF 6 p. 12).
+> - FGV, IMBEL 2021 (Engenheiro) → máquinas usadas nos processos produtivos: **bens imobilizados** (gab. B, PDF 6 p. 34).
+> - FGV, IMBEL 2021 (Analista) → carro comprado a prazo (parcela no ano seguinte): **imobilizado +R$ 50.000 e passivo circulante +R$ 50.000** (gab. A, PDF 6 p. 37).
+> - FGV, MP-GO 2022 (Analista) → empréstimo de R$ 6 milhões com só R$ 3 milhões recebidos, pagamento a partir de X2: aumento de **zero no circulante e R$ 3 milhões no não circulante** (gab. B, PDF 6 p. 34).
+> - FGV, ALBA 2014 (Auditor) → patrimônio líquido da Cia. W em 31/12/2013: **R$ 140.000** (gab. B, PDF 6 p. 44).
+
 ## - Demonstração do Resultado do Exercício;
 - [ ] status [dom:: 4] [peso:: 3] [prova:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/998)
@@ -7574,6 +7637,22 @@ O CPC 26 concede à entidade a faculdade de classificar suas despesas operaciona
 > - [[#Debêntures|Debêntures]]: participação estatutária de debenturistas no LADIR.
 > - [[#Tributos sobre Lucro (CPC 32); e|Tributos sobre o Lucro (CPC 32)]]: apuração das provisões correntes e diferidas de IRPJ/CSLL.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, DRE)
+> - FGV, SEFAZ-ES 2021 (Consultor) → tributos deduzidos da receita bruta: **ICMS e ISS** (gab. C, PDF 7 p. 52).
+> - FGV, PC-AM 2021 (Investigador) → juros de empréstimos bancários na DRE: **despesas financeiras** (gab. C, PDF 7 p. 53).
+> - FGV, SEFAZ-AM 2022 (Assistente) → indústria que vende um bem do imobilizado: **outras receitas operacionais** (gab. D, PDF 7 p. 53).
+> - FGV, FunSaúde-CE 2021 (Técnico) → tratamento correto pela Lei 6.404: **venda do imobilizado em "Outras receitas operacionais"** (gab. C, PDF 7 p. 56).
+> - FGV, ALE-RO 2018 (Assistente) → **não** aparece na DRE: **distribuição de dividendos** (gab. E, PDF 7 p. 61).
+> - FGV, SEFIN-RO 2017 (Técnico Tributário) → contas classificadas pelo método da natureza: **despesa de depreciação e consumo de matéria-prima** (gab. C, PDF 7 p. 56).
+> - FGV, CODEBA 2015 (Contador) → quem classifica por função deve divulgar **informação adicional sobre a natureza das despesas** (gab. D, PDF 7 p. 63; repetida no PDF 12 p. 60).
+> - FGV, COMPESA 2018 (Técnico) → o lucro líquido da DRE é **a riqueza gerada pela entidade e pertencente ao acionista** (gab. A, PDF 7 p. 62).
+> - FGV, SEFAZ-AM 2022 (Técnico) → valor pedido da DRE com descontos, abatimentos e receitas financeiras: **R$ 46.000** (gab. D, PDF 7 p. 54).
+> - FGV, MP-GO 2022 (Analista) → resultado pedido com vendas canceladas e venda de veículo: **R$ 25.000** (gab. B, PDF 7 p. 55).
+> - FGV, SEFIN-RO 2017 (Técnico Tributário) → valor pedido com comissão e devolução de vendas: **R$ 138.000** (gab. B, PDF 7 p. 58).
+> - FGV, SEPOG-RO 2017 (Analista) → resultado com abatimentos e descontos financeiros obtidos e concedidos: **R$ 255.000** (gab. D, PDF 7 p. 60).
+> - FGV, ALE-RO 2018 (Assistente) → lucro com venda a prazo, venda de imobilizado e perdas estimadas: **R$ 42.000** (gab. B, PDF 7 p. 61).
+> - FGV, COMPESA 2018 (Técnico) → resultado de 2017 com venda à vista do estoque e despesas gerais: **R$ 37.000** (gab. A, PDF 7 p. 63).
+
 ## - Demonstração do Valor Adicionado (CPC 09);
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3858?indice=1&materia=4726)
@@ -7737,6 +7816,38 @@ A soma da distribuição (item 8) precisa **fechar** com o valor adicionado tota
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]] — confronto entre o modelo bruto da DVA e o líquido da DRE; [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|Ativo Imobilizado]] — construção de ativos próprios (CPC 09, item 19); [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);|MEP]] — receita recebida em transferência.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, DVA)
+> - FGV, RFB 2023 (Auditor Fiscal) → afirmativas corretas sobre a DVA: **impostos, taxas e contribuições de R$ 61.880 e capitais de terceiros de R$ 48.000 (III e V)** (gab. C, PDF 14 p. 32).
+> - FGV, SEAD-AP 2010 (Auditor) → a DVA é **obrigatória para as companhias abertas** (gab. A, PDF 14 p. 4).
+> - FGV, ALEP 2024 (Técnico) → perda e recuperação de valores ativos fica na **primeira parte** (riqueza criada) (gab. B, PDF 14 p. 28).
+> - FGV, PC-AM 2021 (Perito) → item considerado para o valor adicionado bruto: **perda e recuperação de valores ativos** (gab. C, PDF 14 p. 36).
+> - FGV, FunSaúde-CE 2021 (Analista) → item pedido: reconhecido como **insumos adquiridos de terceiros** (gab. B, PDF 14 p. 40).
+> - FGV, IMBEL 2021 (Contador) → tributos sobre vendas: ficam **dentro das receitas de vendas** (a DVA parte da receita bruta) (gab. A, PDF 14 p. 23).
+> - FGV, SEFAZ-ES 2021 (Auditor) → ganho de valor justo do terreno para valorização: **outras receitas** (gab. A, PDF 14 p. 22).
+> - FGV, BANESTES 2018 (Analista) → item pedido no enunciado: **ajustes que aumentam a receita** (gab. A, PDF 14 p. 45).
+> - FGV, IMBEL 2021 (Contador) → máquina construída para uso próprio: **insumos de terceiros R$ 45.000** (materiais e mão de obra terceirizada) e **R$ 48.000 na distribuição** (juros e mão de obra própria) (gab. C, PDF 14 p. 22).
+> - FGV, MP-AL 2018 (Contador) → valor adicionado recebido em transferência: **receita ou despesa de equivalência patrimonial** (gab. B, PDF 14 p. 43).
+> - FGV, CGE-MA 2013 (Auditor) → recebido em transferência: **juros de aplicações e resultado de equivalência patrimonial** (gab. E, PDF 14 p. 47).
+> - FGV, CM Fortaleza 2024 (Contador) → valor adicionado recebido em transferência: **R$ 150.000** (gab. E, PDF 14 p. 27).
+> - FGV, TCE-ES 2022 (Auditor) → valor adicionado recebido em transferência a partir da DRE: **R$ 68.000** (gab. D, PDF 14 p. 31).
+> - FGV, CM São Paulo 2024 (Consultor) → valor pedido da DVA: **R$ 161.000** (gab. B, PDF 14 p. 25).
+> - FGV, IMBEL 2021 (Analista) → valor pedido com serviços, venda de imobilizado, equivalência, financeiras e aluguel: **R$ 100.000** (gab. C, PDF 14 p. 40).
+> - FGV, FunSaúde-CE 2021 (Analista) → valor pedido com venda de mercadorias e de imobilizado: **R$ 50.000** (gab. D, PDF 14 p. 43).
+> - FGV, FunSaúde-CE 2021 (Analista) → dividendos do caso, em 31/12/X1: **não são contabilizados** na DVA do período (gab. E, PDF 14 p. 41).
+> - FGV, SES-MT 2024 (Contador) → trocar professores terceirizados por contratados: muda **a DVA** (de insumos para pessoal) (gab. B, PDF 14 p. 30).
+> - FGV, FHEMIG 2023 (Analista) → distribuição: PLR é pessoal, contribuição sindical patronal é imposto, direitos autorais são capital de terceiros e JCP é capital próprio: **4 – 3 – 1 – 2** (gab. A, PDF 14 p. 34).
+> - FGV, BANESTES 2023 (Analista) → remuneração de capitais de terceiros: **despesas de juros e de aluguel** (gab. A, PDF 14 p. 19).
+> - FGV, DPE-RJ 2014 (Técnico Superior) → itens da distribuição: **remuneração direta dos empregados, FGTS, IPTU, aluguéis e lucros retidos** (gab. A, PDF 14 p. 46).
+> - FGV, SEFAZ-ES 2021 (Consultor) → o conceito econômico e o contábil convergem quando **não há estoques inicial e final** (gab. A, PDF 14 p. 36).
+> - FGV, IMBEL 2021 (Contador) → afirmativa correta: **a remuneração do capital próprio é 41,56% do valor adicionado a distribuir** (gab. E, PDF 14 p. 20).
+> - FGV, SEFAZ-AM 2022 (Técnico) → percentuais da distribuição: **20,41%; 10,29%; 36,73%; 32,57%** (gab. D, PDF 14 p. 38).
+> - FGV, SEFIN-RO 2017 (Auditor Fiscal) → na distribuição, **o governo recebeu R$ 81.464** (gab. A, PDF 14 p. 44).
+> - FGV, ALBA 2014 (Técnico) → valor pedido da DVA: **R$ 165.000** (gab. C, PDF 14 p. 48).
+> - FGV, SEFAZ-AP 2010 (Auditor) → valor pedido da DVA: **R$ 2.000.000** (gab. A, PDF 14 p. 49).
+> - FGV, SEFAZ-AP 2010 (Auditor) → outro valor da mesma DVA: **R$ 2.120.000** (gab. D, PDF 14 p. 50).
+> - FGV, SEFAZ-RJ 2010 (Auditor Fiscal) → valor adicionado a distribuir da Cia Petrópolis: **R$ 760** (gab. E, PDF 14 p. 51).
+> - FGV, SEFAZ-RJ 2009 (Auditor Fiscal) → valor pedido com vendas e materiais de terceiros: **R$ 65.000** (gab. A, PDF 14 p. 52).
+
 ## - Demonstração de Mudança do Patrimônio Líquido (DMPL);
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -7824,6 +7935,11 @@ Demonstração matricial que evidencia todas as alterações ocorridas no Patrim
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Lucro e Prejuízo Acumulado (DLPA);|DLPA]] — detalhamento da coluna de Lucros Acumulados; [[P2 - Contabilidade Avançada e de Custos#- Ações em Tesouraria|Ações em Tesouraria]] — reflexo retificador na coluna correspondente.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, DMPL)
+> - FGV, BADESC 2010 (Contador) → demonstração que evidencia as mutações de todas as contas do PL: **DMPL** (gab. A, PDF 11 p. 45).
+> - FGV, SEDUC-AM 2014 (Contador) → mutação que **não** afeta o PL total: **compensação de prejuízo com reservas** (gab. E, PDF 11 p. 44).
+> - FGV, TCE-GO 2024 (Analista) → valor pedido na DMPL de 2023, com dividendos de 2022 pagos e lucro de R$ 800.000: **R$ 200.000** (gab. C, PDF 14 p. 29).
+
 ## - Demonstração de Lucro e Prejuízo Acumulado (DLPA);
 - [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3859?indice=1&materia=4726)
@@ -7895,6 +8011,11 @@ Demonstração contábil que evidencia a evolução e a destinação da conta **
 > 2. A banca diz que a DLPA indica o lucro por ação. **ERRADO: a DLPA indica o dividendo por ação; quem indica o lucro por ação é a DRE.**
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);|CPC 23]] — critérios de retrospectividade vs prospectividade; [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e|Dividendos]] — apuração da base de cálculo.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, DLPA)
+> - FGV, Pref. Manaus 2021 (Especialista) → demonstração que permite averiguar o montante do enunciado: **DLPA** (gab. E, PDF 10 p. 12).
+> - FGV, FunSaúde 2021 (Analista) → a DLPA pode ser incluída na **DMPL** (Lei 6.404, art. 186, § 2º) (PDF 10 p. 13). ⚠️ O PDF marca gab. C (resultado abrangente), mas o próprio comentário cita o art. 186, § 2º, que leva à D (DMPL); vale a lei.
+> - FGV, IMBEL 2021 (Supervisor) → demonstração que substitui a DLPA: **DMPL** (gab. D, PDF 10 p. 13).
 
 ## - Demonstração do Resultado Abrangente (DRA); e
 - [ ] status [dom:: 1] [peso:: 3]
@@ -7993,6 +8114,10 @@ O CPC 26 classifica os ORA em dois grupos com base na possibilidade de futura tr
 ![[Pasted image 20260827164840.png|941]]
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]] — ponto de partida do resultado abrangente; [[P2 - Contabilidade Avançada e de Custos#- Ajuste de Avaliação Patrimonial|AAP]] — conta do PL que acolhe os outros resultados abrangentes; [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);|DMPL]] — demonstração que evidencia todas as mutações.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, resultado abrangente)
+> - FGV, SEFIN-RO 2017 (Auditor Fiscal) → item da DRA: **ganhos e perdas atuariais em planos de benefício definido** (gab. E, PDF 12 p. 54).
+> - FGV, CGE-MA 2013 (Auditor) → exemplos de resultado abrangente: **efeito cambial sobre investimento no exterior e valor de mercado de instrumentos disponíveis para venda** (gab. A, PDF 12 p. 55).
 
 ## - Demonstrações Consolidadas
 - [ ] status [dom:: 2] [peso:: 3]
@@ -8305,6 +8430,24 @@ $$\text{Saldo Inicial} + \text{Entradas} - \text{Saídas} = \text{Saldo Final}$$
 > **Lastro:** PDF p. 24 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q83]]
 
 A definição de equivalentes de caixa está no parágrafo acima. Relacionado: CMV em [[#- Estoques (CPC 16)\|Estoques]]; MEP em [[#- Investimentos MEP (CPC 18);\|Investimentos]].
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, DFC)
+> - FGV, TJDFT 2022 (Analista) → há circunstâncias em que **saldos bancários a descoberto entram em caixa e equivalentes** (gab. B, PDF 13 p. 29).
+> - FGV, SEAD-AP 2010 (Auditor) → companhia fechada dispensada da DFC: **PL inferior a R$ 2.000.000 na data do balanço** (gab. B, PDF 13 p. 48).
+> - FGV, PC-AM 2021 (Perito) → transação que pode ter fluxos em mais de uma atividade: **pagamento de principal e juros do empréstimo** (gab. D, PDF 13 p. 31).
+> - FGV, CGE-MA 2013 (Auditor) → **juros pagos: operacional ou financiamento; juros recebidos: operacional ou investimento** (gab. B, PDF 13 p. 40).
+> - FGV, PC-AM 2021 (Investigador) → valor recebido do caso, no método direto: **operacional ou de investimento** (gab. E, PDF 13 p. 30).
+> - FGV, PC-AM 2021 (Perito) → imposto pago identificado com atividade de investimento: **atividade de investimento** (gab. D, PDF 13 p. 32).
+> - FGV, TJ-TO 2022 (Contador) → entram nas operacionais **recebimentos e pagamentos de contratos mantidos para negociação imediata** (gab. D, PDF 13 p. 34).
+> - FGV, SEFAZ-ES 2021 (Consultor) → salas usadas para aluguel vendidas por R$ 100.000, metade à vista: **aumento de R$ 50.000 na operacional** (gab. E, PDF 13 p. 30).
+> - FGV, SEFAZ-AM 2022 (Técnico) → empréstimo com juros trimestrais, juros no financiamento: **aumento de R$ 60.000 na atividade de financiamento** (gab. C, PDF 13 p. 33).
+> - FGV, MP-GO 2022 (Analista) → compra de móveis com frete e seguro: consumo de **zero na operacional e R$ 21.300 no investimento** (gab. A, PDF 13 p. 33).
+> - FGV, SEFIN-RO 2017 (Auditor Fiscal) → integralização com imóvel e compra a prazo não passam pelo caixa: **o financiamento consumiu R$ 63.000** (gab. A, PDF 13 p. 35).
+> - FGV, ALBA 2014 (Técnico Superior) → resgate de debênture com juros: **consumido pela atividade de financiamento** (gab. C, PDF 13 p. 39).
+> - FGV, BANESTES 2018 (Analista) → saldo final positivo com fluxo total negativo: **caixa inicial maior que o módulo do fluxo do ano** (gab. C, PDF 13 p. 36).
+> - FGV, SEFIN-RO 2017 (Contador) → fluxo pedido a partir do balanço e da DRE: **R$ 88.000** (gab. B, PDF 13 p. 37).
+> - FGV, ALBA 2014 (Técnico Superior) → valor pedido no primeiro trimestre de 2014: **R$ 6.200** (gab. D, PDF 13 p. 38).
+> - FGV, SEFAZ-RJ 2011 (Analista) → saldo de caixa e equivalentes em 31/12/X9 (inicial de R$ 14.000): **R$ 16.000** (gab. D, PDF 13 p. 49).
 
 ## - Arrendamento (CPC 06);
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]

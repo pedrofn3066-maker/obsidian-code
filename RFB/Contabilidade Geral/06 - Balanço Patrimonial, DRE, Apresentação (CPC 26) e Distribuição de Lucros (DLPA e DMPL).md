@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Geral
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Geral/6. 25.1. Balanço Patrimonial- obriga.pdf
   - inbox/RFB/Contabilidade-Geral/md/6. 25.1. Balanço Patrimonial- obriga.md
@@ -18,7 +18,7 @@ fontes:
   - inbox/RFB/Contabilidade-Geral/md/11. 25.4. Demonstração de Mutações d.md
   - inbox/RFB/Contabilidade-Geral/12. 25. Demonstrações Contábeis, obr.pdf
   - inbox/RFB/Contabilidade-Geral/md/12. 25. Demonstrações Contábeis, obr.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 06 - Balanço Patrimonial, DRE, Apresentação (CPC 26) e Distribuição de Lucros (DLPA e DMPL)
@@ -53,3 +53,4 @@ Nota temática do eixo de demonstrações contábeis societárias e CPC 26 (86 m
 ## Pendências de leitura
 
 - Leitura integral dos PDFs 6 (88 p.), 7 (74 p.), 9 (35 p.), 10 (40 p.), 11 (58 p.) e 12 (63 p.) — 358 páginas no total — antes de alterar o status para `fichado`, priorizando as baterias FGV dos PDFs 6, 7, 9 e 12.
+- Fichado em 12/12/2026: 73 questões FGV dos PDFs 6, 7, 9, 10, 11 e 12 (BP, DRE, reservas, dividendos, CPC 26, DRA, DMPL e DLPA) e a da DMPL do PDF 14 na `P2 - Contabilidade Avançada e de Custos`. A teoria já estava na nota. Gabarito do PDF corrigido pela lei na FunSaúde 2021 (DLPA na DMPL).
