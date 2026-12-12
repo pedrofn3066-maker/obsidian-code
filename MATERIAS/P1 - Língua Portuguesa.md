@@ -134,6 +134,60 @@ Manutenção, não construção. Só questões. É também critério de desempat
 > O significado de palavras e expressões nem sempre é o literal ou o de dicionário. Diante de palavra desconhecida, deduza pelo contexto, observando as palavras ao redor e as ideias em discussão.
 > **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
 
+### Linguagem verbal/não verbal, literária/não literária e Intertextualidade
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Linguagem verbal × não verbal × híbrida:** **verbal** = fala ou escrita; **não verbal** = imagens, gestos, sons, placas, pinturas; **mista/híbrida** = combina palavras e imagens (charges, tirinhas, infográficos) (PDF 15, p. 51–52).
+- **Texto literário × não literário:** o **literário** tem função **estética**, foco no plano da **expressão** (ritmo, figuras, conotação) e **não pode ser resumido/alterado sem perda**; o **não literário** tem finalidade **utilitária** (informar, convencer, documentar), foco no plano do **conteúdo** e pode ser resumido ou reescrito preservando a mensagem (embora textos utilitários, como propagandas, também usem efeitos estilísticos) (PDF 15, p. 53).
+- **Intertextualidade** (diálogo explícito ou implícito entre textos — PDF 15, p. 54–57):
+  - **Citação:** reprodução literal de discurso alheio com indicação de autoria; **Epígrafe:** citação curta que abre obra ou capítulo;
+  - **Paródia:** recriação com finalidade **humorística, irônica ou crítica**; **Pastiche:** colagem/imitação de estilo **sem** intenção de criticar ou ridicularizar;
+  - **Paráfrase:** reescritura com outras palavras **preservando e confirmando** o sentido/ideologia do original;
+  - **Alusão/referência:** menção indireta/vaga que depende do conhecimento de mundo (ex.: *"presente de grego"*); **Tradução:** passagem para outra língua.
+
+> [!info]- Ponte
+> - [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]]: denotação × conotação e figuras de linguagem.
+
+> [!example]- Cobrado em prova (FGV, questão do PDF Estratégia, Intertextualidade)
+> - FGV, IBGE 2021 (Agente Censitário) → frase apoiada em ditado popular (intertextualidade/paródia): *"Em terra de cego, quem tem um olho nunca é visto"* (sobre *"quem tem um olho é rei"*) (gab. B, p. 57).
+
+### Compreensão × Interpretação, pressupostos, subentendidos e os 5 erros de julgamento
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Compreensão (recorrência) × Interpretação (inferência):** **compreender** é localizar informação **explícita** no texto (geralmente em paráfrase); **interpretar** é **depreender/deduzir** informação implícita apoiada em pistas reais do texto (*"depreende-se do texto"*). Deduzir além das pistas é **extrapolar** (PDF 15, p. 62).
+- **Pressuposto × Subentendido (PDF 15, p. 62–64):**
+  - **Pressuposto:** implícito **marcado linguisticamente** nas palavras (decorrência lógica necessária) — ex.: *parou* de fumar (antes fumava), *ainda* não lançaram (expectativa de que já deveria), *primeira* esposa (casou mais de uma vez), *continuou* (havia começado), *nova* democracia (havia uma velha), *se tornarão* (hoje não são), *supõe* (crença não necessariamente verdadeira);
+  - **Subentendido:** insinuação **extralinguística** nas entrelinhas, não marcada literalmente (ex.: *"Você tem relógio?"* → quero saber as horas; leitura literal ignora o subentendido).
+
+Quadro: os 5 erros clássicos de julgamento de assertivas (PDF 15, p. 58–61).
+
+| Erro | Como a banca monta a armadilha |
+| --- | --- |
+| **Extrapolar** | Vai além do limite do texto — a mais perigosa traz **informação verdadeira no mundo real**, mas ausente do texto |
+| **Limitar / restringir** | Suprime parte essencial ou reduz o universo (ex.: texto fala *"no mundo"*, assertiva diz *"no Brasil"*) |
+| **Acrescentar opinião** | Parafraseia o texto mas embute juízo ou senso comum que o autor **não** externou |
+| **Contradizer** | Copia quase todas as palavras do texto, trocando um vocábulo crucial que inverte o sentido (*"alterações"* → *"manutenção"*) |
+| **Tangenciar o tema** | Fala de assunto correlato que o texto não tratou (fuga ao recorte temático) |
+
+> [!tip]- Lupa: pressuposto × subentendido × extrapolação na FGV
+> **A ideia em uma frase:** na FGV, a alternativa certa nunca inventa fato fora do texto — ou parafraseia o que está escrito (recorrência) ou extrai o que uma palavra específica obriga a concluir (pressuposto).
+>
+> **O passo a passo:**
+> 1. Leia o texto marcando a **tese** (introdução/conclusão) e o **tópico frasal** de cada parágrafo (PDF 15, p. 64).
+> 2. Elimine assertivas que trazem "verdade de jornal" fora do texto (**extrapolação**) ou trocam uma palavra-chave da frase original (**contradição**).
+> 3. Se o enunciado pede inferência, aponte o **gatilho linguístico** (verbo de mudança de estado, advérbio *ainda/já*, restritiva) ou o raciocínio direto da cena (ex.: estrelas × vagalumes no IBGE 2021; bilhetes Shaw × Churchill na SEFAZ-AM 2022 Q1).
+>
+> **O erro clássico:** marcar uma alternativa verdadeira na vida real mas que o autor não disse (extrapolação) ou cair em opinião de senso comum embutida na paráfrase.
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q1]]: progressão de parágrafos no texto histórico fiscal.
+> - [[ERRO PORTUGUÊS]]: revisar os erros de interpretação à luz dos 5 erros de julgamento.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Interpretação)
+> - FGV, MP-GO 2022 (Secretário) → recorrência/paráfrase: *"virtual imperfeição"* do alfabeto refere-se à capacidade de adaptar-se a qualquer idioma, embora de forma imperfeita (gab. C, p. 65–66).
+> - FGV, IBGE 2021 (Agente Censitário) → inferência em frase figurada (*vagalumes dizem às estrelas que sua luz se apagará; estrelas nada respondem*): estavam **conscientes da sua superioridade** (gab. D, p. 64–65).
+
+
 
 ## Coesão, coerência
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
@@ -255,6 +309,73 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L88).
 
+### Coesão referencial, sequencial e coerência (interna × externa)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Eixos da coesão (PDF 13, cap. 13.2):**
+  - **Coesão referencial:** evita repetições por **retomada (anáfora)** ou **antecipação (catáfora)**; quando aponta para elemento fora do texto (tempo, espaço, interlocutores como *aqui, amanhã, nós*), é **exofórica / dêitica** (⚠️ *cá* e *lá* na *Canção do Exílio* = exofórica/dêitica, não anafórica).
+  - **Coesão sequencial:** promove **progressão textual** (nexo lógico entre frases/parágrafos via conectivos, ordenadores como *em primeiro lugar* — CM-SP 2024, ou **justaposição** com sinais de pontuação `: ; .` substituíveis por conjunções).
+- **Recursos de coesão referencial além dos pronomes (PDF 13, cap. 13.2):**
+  - **Artigo definido:** retoma termo já introduzido como conhecido (*havia vários policiais... não viram **os** policiais*).
+  - **Numerais coesivos:** *o primeiro / o segundo*, *ambos* (retoma dois referentes — PGM Niterói 2023), *os dois, o dobro, um terço* (TJ-RN 2023).
+  - **Advérbios referenciais:** *aqui* (anafórico de lugar já citado) / *lá* (catafórico de lugar a citar).
+  - **Termos resumitivos/sintéticos:** *tudo isso*, *a rotina*, *esses artigos* — condensam enumerações ou orações inteiras (*isso* em COMPESA 2016 retoma toda a oração *"as pessoas pensam de você"*).
+  - **Substituição lexical:** sinônimo, hiperônimo/hipônimo (*ônibus → veículo* — TJ-RN 2023), **antonomásia** (nome próprio por característica notória), **simbolização** (*Rei → Coroa*), **nominalização** (verbo/adjetivo → substantivo: *recolheram → esse recolhimento*), **redução/ampliação** (*O compositor Paul McCartney → McCartney → Paul*) e **sigla** (sempre após o nome por extenso).
+- **Quadro completo dos demonstrativos (tempo × espaço × texto):**
+
+| Pronome | Tempo | Espaço (dêixis) | Texto (endófora) |
+| --- | --- | --- | --- |
+| **Este(s), esta(s), isto** | presente / período corrente (*neste verão*) | perto do **falante** | **catáfora** (anuncia) — e **anáfora** do termo mais próximo no par *este × aquele* (ou retomada imediata) |
+| **Esse(s), essa(s), isso** | passado recente / futuro próximo | perto do **ouvinte** | **anáfora** (retoma termo, oração ou ideia anterior) |
+| **Aquele(s), aquela(s), aquilo** | passado ou futuro distante | longe de ambos | **anáfora** do termo mais distante no par *este × aquele* |
+
+- **Coerência (PDF 13, cap. 13.3):**
+  - **Coerência interna:** ausência de contradição lógica entre as partes do próprio texto (*"urgente... sem pressa"* = incoerente; *"nossas semelhanças são diferentes"* = incoerente — CAGE-RS 2025).
+  - **Coerência externa:** compatibilidade com a realidade e com o **conhecimento partilhado** entre emissor e receptor (*Itália ↔ Coliseu* — TJ-RN 2023).
+
+> [!tip]- Lupa: pegadinhas recorrentes da FGV em Coesão e Coerência
+> 1. **`que` conjunção integrante NÃO é anafórico:** só o *que* **pronome relativo** retoma antecedente; *que* integrante apenas introduz oração substantiva (TJ-AL 2017, ALERJ 2016).
+> 2. **Verbo vicário (*fazer*) + `o/isso`:** substitui toda uma oração anterior (*"Quem critica a injustiça **o faz**..."* — TJ-CE 2019; *"ouvir à porta"* — CAGE-RS 2025).
+> 3. **Incoerência real × paradoxo coerente:** a FGV mistura frases paradoxais **coerentes** (*"Às vezes ganha-se mais fazendo os trabalhos que pagam menos"*, TJ-RJ 2024; *"A cura da monotonia é a curiosidade"*, Taubaté 2022) com contradições reais (*"Não me lembro do que morreu, só que não era nada sério"*, PBH 2024).
+
+> [!example]- Questões FGV — Coesão e Coerência (PDF 13, caps. 13.2, 13.6 e 13.7 — 31 questões FGV distintas)
+> - **Coesão (24 questões):**
+>   - **CAGE-RS (2025 · ID 4001926752 · Gab E):** correspondência coesiva correta em *"Enquanto o poço não seca, não sabemos dar valor à água"* (na A, *o* com verbo vicário retomava *"ouvir à porta"*).
+>   - **CM-SP (2024 · ID 4001504995 · Gab B):** identificação correta do mecanismo de substituição do segundo termo repetido.
+>   - **CGE-PB (2024 · ID 4001544982 · Gab A):** *"uma história estranha. Essa história..."* = retomada por mesmo nome com determinante demonstrativo.
+>   - **Pref. BH (2024 · ID 4001515648 · Gab D):** identificação correta do tipo de retomada coesiva (diferenciando hiperônimo/termo genérico, sinônimo e pronome).
+>   - **CM-SP (2024 · ID 4001509858 · Gab C):** ordenador textual (*"em primeiro lugar"*).
+>   - **DNIT (2024 · ID 4001571929 · Gab E):** retomada por **grupo nominal** (nas demais: pronome oblíquo, possessivo etc.).
+>   - **TJ-RJ (2024 · ID 4001639111 · Gab C):** *"o"* demonstrativo retomando termo anterior (*"o [livro] que estava sendo recomendado"*).
+>   - **ALESC (2024 · ID 4001621559 · Gab B):** redundância coesiva — *"e também hoje"* já está incluído em *"em todos os tempos"* (gabarito oficial B).
+>   - **TJ-RN (2023 · ID 4001366875 · Gab C):** coesão por classe diferente — *ônibus → veículo* (substantivo/hiperônimo), enquanto as demais usavam numerais (*os dois, o primeiro, o dobro, um terço*).
+>   - **TJ-RN (2023 · ID 4001371353 · Gab A):** exemplo de **catáfora** em *"Todos aqueles que **os** citam são admiradores **dos ministros**"* (*os* antecipa *ministros*).
+>   - **SEFAZ-MT (2023 · ID 4001361230 · Gab E):** análise coesiva e de reformulação (*"para dizê-lo com outras palavras"* = explicação/reformulação).
+>   - **PGM Niterói (2023 · ID 4001418785 · Gab C):** numeral coesivo *ambos* retomando dois antecedentes (*dados* e *conclusões*).
+>   - **CM Taubaté (2022 · ID 4001217543 · Gab C):** identificação correta do modelo de coesão entre dois termos sublinhados.
+>   - **CM Taubaté (2022 · ID 4001221637 · Gab C):** *que* em *"A caridade é a única virtude que precisa da injustiça"* retoma **virtude**, não *caridade*.
+>   - **IBGE (2021 · ID 4001015420 · Gab C):** *"Os animais que o ser humano come"* não retoma *búfalos*, mas sim o conjunto geral dos animais consumidos (ex.: galinhas).
+>   - **CGU (2021 · ID 4000999888 · Gab D):** retomada adequada por pronome (distratores tinham erro de gênero/número/regência: *lhe explicou*).
+>   - **TJ-RS (2020 · ID 554336534 · Gab B):** substituição adequada por pronome pessoal em VTD (*"vou revendê-lo"*); *condenar* é VTD (exige *os*, não *lhes*).
+>   - **TJ-CE (2019 · ID 272750238 · Gab D):** único termo sublinhado que efetivamente retoma referente anterior.
+>   - **BANESTES (2018 · ID 1478724748 · Gab B):** **catáfora** em *"Todo o problema da vida é **este**: como romper a própria solidão"*.
+>   - **TJ-AL (2017 · ID 59191350 · Gab A):** *que* conjunção integrante **não** tem função anafórica (não retoma termo anterior).
+>   - **ALERJ (2016 · ID 1652864889 · Gab E):** referente mal indicado — pronome *a* retomava *minoria*, não *iniciativa popular*.
+>   - **ALERJ (2016 · ID 35717614 · Gab E):** pronome *ela* retoma *cidade* (*que* na A era integrante, sem referente).
+>   - **COMPESA (2016 · ID 230635120 · Gab E):** identificação do referente correto de pronome oblíquo (*resolvê-los* = problemas).
+>   - **COMPESA (2016 · ID 230644994 · Gab C):** pronome *isso* retomando **toda uma oração** (*"as pessoas pensam de você"*).
+> - **Coerência (7 questões):**
+>   - **CAGE-RS (2025 · ID 4001926748 · Gab E):** frase incoerente/contraditória em *"Eu e meu pai, nossas semelhanças são diferentes"*.
+>   - **TJ-RJ (2024 · ID 4001639103 · Gab B):** frase coerente (*"Às vezes ganha-se mais fazendo os trabalhos que pagam menos"* — ganho não financeiro).
+>   - **Pref. BH (2024 · ID 4001515654 · Gab A):** comparação sem explicação (*"A vida é um circo gratuito: basta você prestar atenção"* traz conselho, não explicação).
+>   - **Pref. BH (2024 · ID 4001515653 · Gab C):** única frase coerente (*"Casa, comida e diamantes..."*; distrator A tinha contradição *"morreu... não era nada sério"*).
+>   - **TJ-RN (2023 · ID 4001366882 · Gab B):** coerência dependente de **conhecimento partilhado** entre emissor e receptor (*Itália ↔ Coliseu*).
+>   - **CM Taubaté (2022 · ID 4001221635 · Gab A):** frase integralmente coerente (*"A cura da monotonia é a curiosidade. Não há cura para a curiosidade"*).
+>   - **CM Taubaté (2022 · ID 4001220889 · Gab D):** única sem incoerência (*"Quando você chegar aos 80 já terá aprendido tudo. Você só precisará lembrar disso"*).
+
+> [!info]- Ponte
+> [[P1 - Língua Portuguesa#Morfologia e classes de palavras]] (Conjunções e Preposições) e [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]].
+
 ## Tipologia e gênero textual
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
@@ -292,6 +413,155 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 > - Gêneros: e-mail, bilhete, reportagem, conto, crônica, dissertação escolar, carta formal, edital, propaganda, receita culinária, manual de instruções.
 > - Cada gênero tem uma estrutura padrão que varia conforme a situação. Uma **reportagem** pode misturar trechos narrativos, descritivos e dissertativo-informativos; uma **propaganda** pode combinar descrição com injunção.
 > **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
+### Tipo × Gênero e Funções da Linguagem
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Tipo textual** é a forma de organização interna definida pela **finalidade** predominante (poucos tipos: narração, descrição, injunção, dissertação). **Gênero textual** é o conjunto de características de uso social (inúmeros e dinâmicos: conto, crônica, fábula, notícia, e-mail, receita, edital). As tipologias servem de ferramenta aos gêneros, e um texto quase sempre mescla tipos — classifica-se pelo **predominante** (PDF 15, p. 3–6).
+- **Fábula × Crônica:** fábula é narrativa alegórica curta, com animais personificados e lição de moral no desfecho; **crônica** parte de fatos cotidianos/banais, geralmente em 1ª pessoa e linguagem direta/informal (pode ter lirismo, ironia ou registro formal em clássicos) e transita entre o jornalístico e o literário (PDF 15, p. 4–5).
+
+Quadro: as 6 Funções da Linguagem (PDF 15, p. 40–49).
+
+| Função | Foco (elemento) | Marcas e gêneros típicos |
+| --- | --- | --- |
+| **Emotiva (expressiva)** | **Emissor** ("eu") | 1ª pessoa, subjetividade, exclamações, interjeições, reticências, adjetivos valorativos; poemas líricos, prosa intimista |
+| **Fática** | **Canal** | Testa, abre, mantém ou encerra o contato (*alô? tá ouvindo? bom dia, ok?*) |
+| **Apelativa (conativa)** | **Interlocutor (receptor)** | 2ª pessoa (*tu/você*), imperativo, vocativos; propagandas, sermões, discursos políticos |
+| **Referencial (denotativa)** | **Referente (assunto)** | 3ª pessoa, objetividade, presente/futuro do indicativo; textos jornalísticos, científicos, didáticos |
+| **Poética (conotativa)** | **Mensagem (forma)** | Figuras de linguagem, ritmo, rima, neologismos, polissemia/ambiguidade proposital; poesia, anúncios criativos |
+| **Metalinguística** | **Código** | O código explica o próprio código (dicionários, gramáticas, poemas sobre poesia, filmes sobre filmes) |
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q7]]: tipologia dissertativo expositivo-informativa cobrada na AFRFB 2023.
+
+### Narração, foco narrativo e conversão de discurso
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Essência da narração:** sequência temporal de fatos reais ou imaginários com **relação de antes e depois** e causalidade ("filme" × "foto" da descrição). Tempo verbal predominante: **pretérito perfeito** (ou presente histórico/narrativo para aproximar a cena). Elementos: narrador, enredo (situação inicial → conflito → clímax → desfecho), tempo, espaço e personagens (protagonista × antagonista) (PDF 15, p. 6–8).
+- **Tempo e ritmo:** cronologia pode ser linear, psicológica ou em **flashback** (analepse); **prolepse** = antecipação de fatos futuros; **pausa** = interrupção da ação narrativa (ex.: descrição ou digressão); **elipse** = salto temporal. Ritmo **direto** (piadas, tirinhas) × **indireto** (digressões, rodeios) (PDF 15, p. 8 e 73–74).
+- **Tipos de narrador:** **personagem** (1ª pessoa, participa da história, visão subjetiva), **observador** (3ª pessoa, mera testemunha externa, não conhece pensamentos) e **onisciente** (3ª pessoa, sabe pensamentos, sentimentos, passado e futuro dos personagens) (PDF 15, p. 8–9).
+- **Tipos de discurso:** **direto** (fala literal em 1ª pessoa, verbos *dicendi*, dois-pontos/travessão/aspas — dá veracidade), **indireto** (3ª pessoa, paráfrase com verbo *dicendi* + conjunção integrante *que/se*) e **indireto livre** (híbrido: voz do personagem surge espontaneamente na 3ª pessoa do narrador onisciente, **sem** verbo *dicendi*, pontuação separadora ou conjunção) (PDF 15, p. 9–11).
+
+Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–14).
+
+| Elemento | Discurso Direto | Discurso Indireto |
+| --- | --- | --- |
+| Pessoa / pontuação | 1ª pessoa; `? ! — " "` | 3ª pessoa; frase declarativa |
+| Pronomes | *eu/me/mim/comigo*; *nós/nos*; *meu/nosso* | *ele/ela/se/si/consigo/o/a/lhe*; *eles/os/lhes*; *seu/sua* |
+| Advérbios / demonstrativos | *hoje/agora*; *amanhã*; *ontem*; *aqui/aí/cá*; *este/isto* | *naquele dia/momento*; *no dia seguinte*; *na véspera/dia anterior*; *ali/lá*; *aquele/aquilo* |
+| Presente do indicativo | *faço* | **Pretérito imperfeito do indicativo** (*fazia*) |
+| Pretérito perfeito | *fiz* | **Pretérito mais-que-perfeito** (*fizera / tinha feito*) |
+| Futuro do presente | *farei* | **Futuro do pretérito** (*faria*) |
+| Presente/futuro subjuntivo ou Imperativo | *faça / fizer / fujam* | **Pretérito imperfeito do subjuntivo** (*fizesse / fugissem*) |
+
+> [!tip]- Lupa: conversão de discurso na FGV
+> **A ideia em uma frase:** passar do discurso direto para o indireto é recuar um degrau no tempo verbal e afastar pronomes e advérbios do "aqui e agora" de quem falou.
+>
+> **O passo a passo:**
+> 1. Recue o verbo: *estarei* → *estaria* (TCE-PI 2025); *trouxe* → *trouxera* (CGE-PB 2024); *é* → *era* (SEJUSP-MG 2022). Se já está no futuro do pretérito (*poderia*), mantém.
+> 2. Afaste o tempo e o lugar: *amanhã* → *no dia seguinte*; *ontem* → *na véspera*; *daqui* → *de lá*.
+> 3. Ajuste o pronome: *minha* → *sua*; *V. Exª* → *S. Exª*. ⚠️ **Exceção cruel da FGV (CGE-PB 2024):** *consigo* é pronome reflexivo (refere-se ao próprio sujeito da oração) e **não** se troca por *com ele*!
+>
+> **O erro clássico:** manter *amanhã*, *ontem* ou *hoje* intactos no discurso indireto, ou errar a tabela de recuo verbal.
+
+> [!info]- Ponte
+> - [[P1 - Língua Portuguesa#Reescrita de frases e equivalência de sentido]]: correlação verbal e reescrita na FGV.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Narração)
+> - FGV, TCE-PI 2025 (Auditor, Q1) → modo narrativo: sequência cronológica de ações no pretérito perfeito (*dobrei, dirigi-me, sentei-me*); as demais eram cenas estáticas (descrição) ou opinião (dissertação) (gab. E, p. 68–69).
+> - FGV, MPU 2025 (Analista) → termo de ligação referente à estrutura textual (e não a fatos reais): *"Logo após o relato de sua doença, o personagem interrompeu a narrativa..."* (gab. C, p. 69–70).
+> - FGV, MP-RJ 2025 (Analista) → notícia sobre computador óptico: texto jornalístico com informações e explicações para leitor não especialista (não é didático nem narrativo) (gab. C, p. 70–71).
+> - FGV, TCE-PI 2025 (Auditor, Q2) → discurso direto → indireto: *"Amanhã estarei saindo daqui com minha irmã"* → *"no dia seguinte estaria saindo de lá com sua irmã"* (gab. D, p. 71–72).
+> - FGV, CM São Paulo 2023 (Procurador) → *"Jorge enrolou um cigarro, e muito repousado, na sua camisa... pôs-se a pensar"*: texto **narrativo com interrupção descritiva** (gab. B, p. 72–73).
+> - FGV, CGE-PB 2024 (Auditor, Q1) → tempo narrativo em *Dom Casmurro*: trecho mostra uma **pausa** (interrupção da ação narrativa; não há evolução contínua, prolepse nem elipse) (gab. C, p. 73–74).
+> - FGV, CGE-PB 2024 (Auditor, Q2) → discurso direto → indireto (*V. Exª trouxe consigo... ontem?*): única troca **não cabível** é *"com ele"* no lugar de *"consigo"* (pronome reflexivo) (gab. B, p. 75–76).
+> - FGV, TJ-RN 2023 (Técnico) → segmento de romance: apesar de inserido em romance (narrativo), o trecho destacado é **integralmente descritivo** (gab. B, p. 77).
+> - FGV, PGM Niterói 2023 (Analista, Q1) → **narrador onisciente** (3ª pessoa que conhece o íntimo: *"a raposa... sabendo que não iria alcançá-las..."*) (gab. B, p. 78).
+> - FGV, PGM Niterói 2023 (Analista, Q2) → *"mas, Deus me livre, não era a intenção dele"*: exemplo de **discurso indireto livre** (gab. E, p. 79).
+> - FGV, SEJUSP-MG 2022 (Agente) → *"Qual é o seu nome?"* → *"Ele perguntou qual era o nome dela"* (discurso indireto correto) (gab. A, p. 80).
+> - FGV, CM Taubaté 2022 (Contador, Q1) → texto **narrativo interrompido por segmento descritivo** (gab. A, p. 81).
+> - FGV, CM Taubaté 2022 (Contador, Q2) → narrador em 3ª pessoa, **mero observador** dos fatos (gab. C, p. 82).
+> - FGV, CM Taubaté 2022 (Apresentador) → discurso direto → indireto adequado: *"Teremos muito trabalho hoje"* → *teria naquele dia* (erradas mantinham *amanhã* ou *ontem*) (gab. D, p. 82–83).
+> - FGV, PM-SP 2022 (Soldado) → correspondência inadequada entre duas paisagens na crônica: *Clarão na mata / a dama de ferro imponente* (gab. E, p. 83–84).
+> - FGV, MP-RJ 2019 (Técnico) → parágrafo mescla **narrativo / dissertativo-expositivo** (gab. A, p. 84–85).
+> - FGV, Pref. Salvador 2019 (Professor) → sequência narrativa de ações nos verbos *foi interpelado / está levando* (gab. C, p. 85–86).
+
+### Descrição e Injunção
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Descrição:** caracterização estática ("foto"), sem progressão temporal, com ações simultâneas ou habituais. Marcas: **pretérito imperfeito** (*era, estava, parecia*), verbos de ligação, adjetivos e locuções adjetivas. **Adjetivos relacionais/objetivos** (não aceitam gradação: *carro preto, homem japonês*) = descrição objetiva; **adjetivos qualificativos/subjetivos** (graduáveis, opinativos: *bonito, extravagante*) = descrição subjetiva (PDF 15, p. 19–20).
+- <mark style="background:#fff88f">Jurisprudência própria da FGV:</mark> para a FGV, **definições** (*"A felicidade é..."*, *"Fazer bons negócios é..."*, definição de *radar*) são classificadas como texto **descritivo** — diferentemente de outras bancas que as chamam de expositivo/explicativo (PDF 15, p. 89, 91–92).
+- **Estratégias espaciais da descrição cobradas pela FGV:** do geral para o particular / do todo para as partes (CGU 2021, CAGE-RS 2025, MP-RJ 2019), de longe para perto ("zoom", CM Taubaté 2022), de fora para dentro (TJ-RN 2023) e limitação da posição do observador (MP-RJ 2019).
+- **Injunção (instrucional/prescritivo):** orienta, aconselha, instrui ou obriga o leitor a agir. Marcas: verbos no **imperativo** e **infinitivo impessoal** (neutralidade). Gêneros: receitas, manuais, tutoriais, leis, regulamentos, placas de trânsito (PDF 15, p. 22 e 86–87).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Descrição e Injunção)
+> - FGV, CAGE-RS 2025 (Auditor) → descrição de Tiradentes: parte **do geral para o particular** (cidade como um todo → casas/praça) (gab. D, p. 88).
+> - FGV, Pref. SJC 2024 (Analista) → *"roupão de manhã..."*: segmento descritivo permite a **localização temporal do momento do dia** (gab. D, p. 88–89).
+> - FGV, CGE-PB 2024 (Injunção #1) → correspondência correta tipo/marca/exemplo: **injuntivo – indicação de ordens ou conselhos / receitas** (gab. A, p. 86).
+> - FGV, TJ-RN 2023 (Injunção #2) → lista de comandos a motoristas (*Revise, Use, Respeite, Mantenha*): texto **injuntivo** (gab. A, p. 86).
+> - FGV, MP-SP 2023 (Oficial) → **definição** (*"Fazer bons negócios é ver primeiro"*) = texto **descritivo** na FGV (gab. B, p. 89).
+> - FGV, TJ-RN 2023 (Técnico, Q1) → descrição com finalidade de **localizar** a cidade (*ao pé da Serra da Mantiqueira*) (gab. C, p. 90).
+> - FGV, TJ-RN 2023 (Técnico, Q2) → estratégia descritiva (de fora para dentro) inclui aspectos que **implicitamente mostram a situação econômica** do narrador (gab. C, p. 90–91).
+> - FGV, SEFAZ-MT 2023 (Fiscal) → **definição** (*"A felicidade é a satisfação ulterior de um desejo pré-histórico"*) = texto **descritivo** na FGV (gab. C, p. 91).
+> - FGV, TCE-TO 2022 (Assistente) → definição de *radar* + explicação da sigla inglesa: **descritivo, com explicações metalinguísticas** (gab. C, p. 92).
+> - FGV, CM Taubaté 2022 (Injunção #3) → receita de cozido com conselhos (*eu aconselho...*): **injuntivo**, por centralizar sua estruturação em ordens ou conselhos (gab. A, p. 87).
+> - FGV, DEPEN-MG 2022 (Injunção #4) → frase injuntiva (pedido disfarçado de pergunta): *"Você pode dizer-me as horas?"* (gab. A, p. 87).
+> - FGV, CM Taubaté 2022 (Contador, Q1) → descrição em "zoom": **de longe para perto** da focalização descritiva (gab. A, p. 92–93).
+> - FGV, CM Taubaté 2022 (Contador, Q2) → texto **expositivo** (não cria imagem sensorial descritiva) (gab. E, p. 93).
+> - FGV, CM Taubaté 2022 (Apresentador) → paisagem *"análoga à minha idade e à minha sorte"*: função de estabelecer **analogia simbólica** (gab. A, p. 94).
+> - FGV, CGU 2021 (Técnico) → descrição de personagem: estratégia de **dar uma ideia do todo e mostrar detalhes desse todo** (gab. C, p. 20–21).
+> - FGV, TJ-RJ 2020 (Oficial) → frase de valor descritivo dentro de narrativa: *"havia uma grande caverna, cercada de vegetação"* (gab. C, p. 94–95).
+> - FGV, MP-RJ 2019 (Analista Processual) → descrição da casa: estratégia parte **do todo para as partes** (gab. E, p. 95).
+> - FGV, MP-RJ 2019 (Analista Adm.) → *"No programa 'O Brasil visto do alto' só se observam as belezas"*: marca da **limitação da posição do observador** (gab. D, p. 95–96).
+
+### Dissertação: expositiva × argumentativa, estrutura e estratégias
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Subtipos da dissertação** (presente do indicativo atemporal, relações lógicas, sem necessária progressão temporal) (PDF 15, p. 23–25 e 40):
+  - **Expositiva pura (explicativa):** apresenta conceitos/ideias de forma neutra e impessoal, sem defesa de tese;
+  - **Expositivo-informativa:** subtipo que visa trazer **informação nova** ao leitor (pode conter relatos ou estatísticas, mas a finalidade é informar — ex.: Q7 da AFRFB 2023);
+  - **Argumentativa (opinativa):** defende uma **tese** com modalizadores e operadores argumentativos para convencer o leitor;
+  - **Polêmica:** traz pelo menos **dois pontos de vista** e os contrabalanceia.
+- **Macroestrutura e parágrafo:** **Introdução** (tese branda; 7 fórmulas: *divisão*, *definição*, *citação*, *indagação*, *frases nominais*, *alusão histórica/literária*, *narração* e *declaração*) → **Desenvolvimento** (1 argumento por parágrafo: *tópico frasal* → *ampliação* → *conclusão/transição*) → **Conclusão** (retoma e reforça a tese) (PDF 15, p. 26–31).
+- **Estratégias argumentativas de desenvolvimento (PDF 15, p. 34–39):** exemplificação (comprova afirmação anterior — MP-GO 2022), fato histórico, enumeração/detalhamento, contraste/paralelo, dados estatísticos, explicação/esclarecimento, testemunho de autoridade e causa-efeito.
+- **Raciocínios e modalizadores:** **dedutivo** (silogismo: geral → particular), **indutivo** (particular → generalização, conclusão não necessária) e **dialético** (tese → antítese → síntese). **Modalizadores** (advérbios como *infelizmente, ainda, já*, verbos como *devia/poderia*, adjetivos valorativos) revelam a opinião do autor — mesmo quando ele tenta disfarçá-la como fato geral (PDF 15, p. 15–16 e 37–38). **Operadores argumentativos** são conjunções, advérbios e palavras denotativas que somam, opõem ou hierarquizam argumentos (p. 33–34).
+
+> [!tip]- Lupa: como a FGV testa a Dissertação (AFRFB 2023 Q2, Q4 e Q7)
+> **A ideia em uma frase:** na FGV, não basta saber se o texto é dissertativo — a banca pergunta **qual estratégia** o autor usou em cada parágrafo e **onde** a opinião se esconde atrás de aparência neutra.
+>
+> **O passo a passo:**
+> 1. **Tem defesa de tese?** Não → expositivo (se traz fato novo: expositivo-informativo, AFRFB 2023 Q7). Sim → argumentativo (se pesa dois lados: polêmico).
+> 2. **Olhe os modalizadores:** expressões como *"pelo que se pode ver"* ou *"creio"* denunciam opinião pessoal travestida de consenso (AFRFB 2023 Q2; CM Taubaté 2022).
+> 3. **Identifique o papel do exemplo/citação/dado:** exemplos **comprovam uma afirmação anterior** (MP-GO 2022); dois-pontos após *"duas forças"* = **divisão de elementos** (CAGE-RS 2025); repetir com mais detalhe = **reformulação explicativa** (MPU 2025).
+>
+> **O erro clássico:** confundir enumeração sequencial com confrontação (AFRFB 2023 Q4) ou achar que qualquer texto com relato de fato vira narrativo (manda a **finalidade predominante**).
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q2]] e [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q4]]: opinião travestida de consenso e organização de expressões em enumeração × confrontação.
+> - [[P1 - Língua Portuguesa#Coesão, coerência]]: operadores argumentativos e conectivos.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Dissertação)
+> - FGV, MPU 2025 (Analista) → tornar conteúdo difícil mais claro para leitor comum: estratégia de **reformular as informações já dadas** (reescritura explicativa) (gab. C, p. 97–98).
+> - FGV, CAGE-RS 2025 (Auditor) → introdução anunciando duas forças políticas seguidas de dois-pontos: esquema estrutural de **divisão de elementos** (gab. C, p. 99).
+> - FGV, DNIT 2024 (Analista) → *"se muitas pessoas dizem uma besteira, continua sendo besteira"*: contraria a falácia do **pensamento idêntico de muitas pessoas** (*ad populum*) (gab. E, p. 100).
+> - FGV, MP-GO 2022 (Secretário) → exemplos de alfabetos (Ogham, rúnico, etíope) têm a finalidade de **comprovar uma afirmação anterior** (gab. D, p. 31–32).
+> - FGV, SEAD-AP 2022 (Pedagogo) → **dissertativo-argumentativo**, pois defende tese sobre o ensino apoiada em argumentos (gab. D, p. 101).
+> - FGV, CM Taubaté 2022 (Contador, Q1) → encadeamento entre parágrafos: **esclarecer afirmação anterior** com afirmações de caráter semelhante (tese + justificativa) (gab. C, p. 102).
+> - FGV, CM Taubaté 2022 (Contador, Q2) → verbo *"creio"* repetido sem dados externos: **as opiniões do enunciador servem de único argumento** (gab. C, p. 103).
+> - FGV, CM Taubaté 2022 (Cerimonialista, Q1) → introdução iniciada por fala entre aspas de terceiro: fórmula de **citação** (gab. C, p. 104).
+> - FGV, CM Taubaté 2022 (Cerimonialista, Q2) → pergunta inicial na introdução **já é respondida pelo próprio texto** (gab. B, p. 104–105).
+> - FGV, CM Taubaté 2022 (Cerimonialista, Q3) → título jornalístico com economia de espaço e clareza: *"Eleições preocupam brasileiros"* (sem artigos dispensáveis) (gab. D, p. 105).
+> - FGV, CM Taubaté 2022 (Recepcionista) → definição de **argumento de autoridade** (especialista reconhecido a serviço da tese) (gab. D, p. 106).
+> - FGV, SEJUSP-MG 2022 (Agente, Q1) → texto **argumentativo, apontando causas do problema** (relação causa-efeito) (gab. E, p. 106–107).
+> - FGV, SEJUSP-MG 2022 (Agente, Q2) → alusão histórica no início serve de **tema analógico a algo no presente** (gab. C, p. 107).
+> - FGV, MP-RJ 2019 (Analista) → identificar segmento predominantemente **dissertativo-argumentativo** (gab. A, p. 108).
+> - FGV, Pref. Salvador 2019 (Agente) → *"como mostram as pesquisas de opinião"*: argumento de tipo **autoritário** (autoridade) (gab. A, p. 108–109).
+> - FGV, TJ-CE 2019 (Técnico) → diálogo *"Não há justiça na terra / Por acaso existe no céu?"*: segundo argumentador **foge do assunto apresentando uma pergunta** (gab. C, p. 110).
+> - FGV, TJ-SC 2018 (Enfermeiro) → marca característica de texto resumido (chamada de capa): **seleção de temas de destaque** (gab. D, p. 109–110).
+> - FGV, Pref. Niterói 2018 (Analista) → crônica jornalística: **organização lógica dos parágrafos** (gab. A, p. 112).
+> - FGV, CM Salvador 2017 (Financeira) → **dissertativo-expositivo** (relações de causa e consequência: *"pois... Com isso..."*) (gab. B, p. 96).
+> - FGV, CM Salvador 2017 (Licitação) → distinção entre texto instrucional, normativo e **didático** (ensino metódico) (gab. C, p. 111).
+
 
 ## Semântica; sentido próprio e figurado
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
@@ -373,9 +643,234 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 > [!quote]- Resumo da aula: Expressões Problemáticas (LDI Ortografia e Acentuação, p. 109–114)
 > Porque: Conjunção explicativa ou causal. Por que: É usado em frases interrogativas, diretas ou indiretas, ou pode ser Por (preposição) + Que (pronome relativo), equivalente a "pelo qual", "pela qual". Por quê: É o mesmo caso acima, quando ocorre em final de período ou antes de pausa. Porquê: É substantivo, equivale a "motivo", "razão"; vem com artigo. Onde: Usado para verbos que pedem a preposição "em". Aonde: Usado para verbos que pedem a preposição "a". Mal: oposto de bem. Advérbio ou conjunção temporal ("logo que"). Mau: oposto de bom. Adjetivo. Há: Verbo impessoal haver, tempo passado, distância transcorrida. A: preposição, sentido de limite, distância ou tempo futuro. A fim de: sentido de propósito, para. Afim: semelhante, correlato. A par: informado. Ao par: equivalente em valor.
 
+- **Classificação normativa (PDF 14, cap. 14.6):**
+  - **Homônimos perfeitos:** mesma grafia e mesma pronúncia, sentidos distintos (*são* [verbo/sadio/santo], *cedo* [advérbio/verbo], *livre* [adjetivo/verbo]).
+  - **Homônimos homógrafos (heterófonos):** mesma grafia, pronúncia diferente (*colher* [verbo] × *colher* [substantivo]; *sede* [vontade de beber] × *sede* [matriz]; *gosto* [substantivo] × *gosto* [verbo]).
+  - **Homônimos homófonos (heterógrafos):** mesma pronúncia, grafia diferente (*cessão* / *seção* / *sessão*; *acento* / *assento*; *concertar* / *consertar*; *coser* / *cozer*; *tacha* / *taxa*).
+  - **Parônimos:** grafia e pronúncia semelhantes, mas não idênticas, com sentidos distintos (*ratificar* × *retificar*; *infringir* × *infligir*).
+
+| Parônimo / Homófono | Sentido 1 | Sentido 2 (e 3) |
+| --- | --- | --- |
+| **Absolver × Absorver** | inocentar, perdoar | sugar, assimilar, incorporar |
+| **Acender × Ascender** | pôr fogo, ligar | subir, elevar-se |
+| **Caçar × Cassar** | perseguir animais | anular, revogar direitos/mandato |
+| **Cessão × Seção × Sessão** | ato de ceder | **seção** = setor, divisão, corte; **sessão** = reunião, tempo de duração |
+| **Comprimento × Cumprimento** | extensão, medida | saudação; execução de dever |
+| **Consertar × Concertar** | reparar, corrigir | harmonizar, ajustar, combinar |
+| **Deferir × Diferir** | conceder, aprovar | adiar; divergir, distinguir-se |
+| **Delatar × Dilatar** | denunciar | alargar, ampliar, adiar |
+| **Descrição × Discrição** | ato de descrever | reserva, prudência, modéstia |
+| **Descriminar × Discriminar** | inocentar, tirar o caráter criminoso | distinguir, diferenciar, segregar |
+| **Despensa × Dispensa** | cômodo de mantimentos | ato de dispensar, isenção |
+| **Emergir × Imergir** | vir à tona, sair | mergulhar, afundar |
+| **Emigrar × Imigrar** | sair do país de origem | entrar em país estrangeiro |
+| **Eminente × Iminente** | elevado, ilustre, notável | prestes a acontecer, imediato |
+| **Flagrante × Fragrante** | evidente, no ato | perfumado, aromático |
+| **Infligir × Infringir** | aplicar pena/castigo | violar, transgredir norma |
+| **Mandado × Mandato** | ordem judicial (*mandado de segurança*) | procuração, período de cargo eletivo |
+| **Prescrever × Proscrever** | receitar; caducar/extinguir-se | banir, proibir, expulsar |
+| **Ratificar × Retificar** | confirmar, validar | corrigir, emendar |
+| **Tacha × Taxa** | prego pequeno; defeito (*tachar* = rotular) | tributo, tarifa (*taxar* = fixar tributo/preço) |
+| **Tampouco × Tão pouco** | também não (advérbio de negação) | muito pouco (intensidade) |
+| **Tráfego × Tráfico** | trânsito, circulação | comércio ilegal |
+
+> [!tip]- Lupa: pares jurídicos/fiscais campeões na FGV
+> - **Infringe-se** a lei; **inflige-se** a pena (TJ-RS 2020).
+> - **Deferimento** = aprovação; **diferimento** = adiamento (CM Salvador 2017).
+> - **Mandado** = ordem (com **D** de **d**ecisão judicial); **mandato** = tempo de exercício (com **T** de **t**empo).
+> - **Tampouco** = "também não"; **tão pouco** = "muito pouco" (TJ-RN 2023).
+> - **Infarte / infarto** são variantes ortográficas da mesma palavra — não mudam de sentido (DPE-RJ 2018).
+
+> [!example]- Questões FGV — Parônimos e Homônimos (PDF 14, 6 questões)
+> - **TJ-RN (2023 · ID 4001366865 · Gab D):** troca indevida entre *tampouco* ("também não") e *tão pouco* ("muito pouco").
+> - **IBGE (2021 · ID 4001015433 · Gab D):** *"Não estou feliz aqui; vou imigrar"* — erro de parônimo; quem sai do local **emigra** (quem entra **imigra**).
+> - **TJ-RS (2020 · ID 553923675 · Gab E):** único uso adequado em *"Os cumprimentos devem ser dados na entrada da festa"*; demais trocavam *infringir/infligir* e outros pares clássicos.
+> - **DPE-RJ (2018 · ID 62122976 · Gab B):** único par cuja troca vocálica **não** muda o sentido é *infarte / infarto* (variantes); *deferir/diferir*, *emergir/imergir* etc. mudam o sentido.
+> - **BANESTES (2018 · ID 1478565200 · Gab E):** troca indevida entre parônimos/homônimos em contexto frasal (questão com formulação criticada pelo professor, gabarito oficial E).
+> - **CM Salvador (2017 · ID 232714563 · Gab E):** *"organizações procedentes"* correto; distratores trocavam *deferimento/diferimento* e *flagrante/fragrante*.
+>
+> **Ponte para erros:** [[ERRO PORTUGUÊS#08/12]] (treino de parônimos × homófonos na `/slot S5`).
+
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L78) e [[P1 - Língua Portuguesa#Regência e crase]] (L256).
 
+
+### Campo semântico, hiperonímia, polissemia e ambiguidade
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Campo semântico (PDF 14, cap. 14.2):** conjunto de palavras que compartilham um mesmo núcleo de significado / área temática (*computador, programas, aplicativo, janelas* — TJ-RS 2020; *esculpe-se* e *talhado* no campo da escultura/carpintaria — Canaã dos Carajás 2025).
+- **Denotação × Conotação (PDF 14, cap. 14.3):**
+  - **Denotação (linguagem lógica / sentido próprio):** sentido literal, dicionarizado, objetivo (FGV chama de **"linguagem lógica"** em TCE-PI 2025 e TCE-RR 2025).
+  - **Conotação (linguagem figurada):** sentido simbólico, contextual, ampliado; inclui reformulação de expressões cristalizadas (*"em flagrante delícia"* — PC-AM 2022).
+- **Sinonímia × Antonímia (PDF 14, cap. 14.4):**
+  - **Sinônimos:** equivalência de sentido dependente do contexto (raramente perfeita); a FGV cobra substituição de verbos "universais" (*ter, fazer, dar, pôr*) por verbos precisos (SJC 2024, TJ-RS 2020), substituição de locuções adjetivas/adverbiais por um único vocábulo (*dia após dia* = *paulatinamente*, SEJUSP-MG 2022; *sem limites* = *ilimitada*, TCE-TO 2022), e **progressão ascendente / gradação** (*talentoso → genial*, MPU 2025; *ruim → péssimo* :: *amado → adorado*, Paulínia 2016).
+  - **Antônimos:** oposição semântica direta/binária (*comum × extraordinário*, TCE-PI 2025; *todos × ninguém*, DNIT 2024; *certeza × dúvida*, IBGE 2019).
+- **Hiperônimo × Hipônimo (PDF 14, cap. 14.5):** relação **gênero (geral) > espécie (específico)**, usada na coesão para evitar repetições (*tambor → instrumento*, MPU 2025; *coragem e determinação → qualidades*, MP-RJ 2025; *frutas → produtos*, TJ-RJ 2024; *quarto → cômodo*, TJ-RS 2020) e em definições dicionarizadas (PC-AM 2022). ⚠️ Diferencie **hiperônimo** (classe mais abrangente) de **sinônimo** (mesmo nível semântico).
+- **Polissemia × Homonímia × Ambiguidade (PDF 14, caps. 14.7–14.9):**
+
+| Fenômeno | Natureza | Critério decisivo | Exemplo clássico |
+| --- | --- | --- | --- |
+| **Polissemia** | Lexical (mesma palavra) | **Mesma etimologia** e núcleo comum de sentido; vários significados conforme o contexto | *raiz* (de árvore / de palavra — base, origem); *dobrar* (amassar / multiplicar por 2); *compreender* (abranger / entender) |
+| **Homonímia** | Lexical (palavras distintas) | **Etimologias diferentes** que coincidiram na grafia e/ou pronúncia (podem ter classes distintas) | *manga* (fruta × parte da camisa); *são* (verbo × adjetivo × substantivo) |
+| **Ambiguidade** | Frasal / enunciativa | O **enunciado inteiro** admite ≥ 2 leituras (vício de clareza, salvo se intencional no humor/ironia) | *"A criação da instituição demorou"* (agente ou paciente?) |
+
+> [!tip]- Lupa: os 4 gatilhos de ambiguidade estrutural favoritos da FGV
+> 1. **Termo preposicionado agente × paciente (AA × CN):** *"A nomeação do Ministro"* (TJ-RS 2020) e *"A criação da instituição"* (TJ-RN 2023) — quem pratica ou quem sofre a ação?
+> 2. **Posição de advérbios restritivos (*só, somente*):** *"deve comprar somente carne fresca"* (CM Taubaté 2022) e *"só receba informações de funcionários"* (CM Taubaté 2022) — o escopo da restrição muda conforme o termo atingido.
+> 3. **Adjunto adverbial / adnominal mal posicionado:** *"resgate impossível na Tailândia"* (DPE-RJ 2018), *"grãos triturados com pedras"* (CGE-PB 2024) — instrumento ou ingrediente?
+> 4. **Pronome/sujeito elíptico com dois referentes:** *"O pai disse que podia decidir"* (CGU 2021) — o pai ou o menino?
+
+> [!example]- Questões FGV — Campo semântico, denotação/conotação, hiperonímia, polissemia e ambiguidade (PDF 14, 56 questões)
+> - **Campo semântico, sinonímia e antonímia (28 questões):**
+>   - **MPU (2025 · ID 4002106151 · Gab A):** progressão ascendente de significação em *talentoso → genial*.
+>   - **MPU (2025 · ID 4002106150 · Gab B):** substituição inadequada de oração adjetiva (*"risada que se comunica facilmente"* ≠ *estridente*, que é som agudo/áspero).
+>   - **MPU (2025 · ID 4002106159 · Gab D):** verbo *assistir* no mesmo sentido de presenciar/ver (*"assistir parado a uma agressão"*).
+>   - **MP-RJ (2025 · ID 4002130677 · Gab A):** substituição de *porque* que altera o sentido (*"porque assim quis a torcida"* ≠ *"por protesto da torcida"*).
+>   - **TCE-PI (2025 · ID 4001924813 · Gab D):** presença de antônimos diretos em *comum × extraordinário*.
+>   - **CGE-PB (2024 · ID 4001544985 · Gab A):** sentido oposto indicado para a locução *"arrepiar caminho"* (significa voltar/retroceder, e não *afastar-se* no sentido dado pela alternativa).
+>   - **TJ-RJ (2024 · ID 4001639102 · Gab A):** vocábulos idênticos com sentidos/classes diferentes em *"Quando faço o bem [substantivo], sinto-me bem [advérbio]"*.
+>   - **TJ-RJ (2024 · ID 4001639095 · Gab B):** identificação correta do sentido de expressão popular em contexto.
+>   - **Pref. SJC (2024 · ID 4001507571 · Gab D):** valor semântico de locução prepositiva com *a* (*"a partir da jaula"* = lugar de origem).
+>   - **Pref. SJC (2024 · ID 4001505527 · Gab C):** substituição adequada do verbo universal *fazer* por verbo de sentido preciso.
+>   - **DNIT (2024 · ID 4001571927 · Gab B):** mesmo vocábulo com sentidos diferentes (*"jogo de damas"* [literal] × *"jogo de interesses"* [figurado]).
+>   - **DNIT (2024 · ID 4001571912 · Gab B):** antônimos binários em *todos × ninguém*.
+>   - **SEJUSP-MG (2022 · ID 4001215238 · Gab D):** equivalência lexical *dia após dia = paulatinamente*.
+>   - **TCE-TO (2022 · ID 4001215296 · Gab B):** par de adjetivos sinônimos na ordem raro → comum (*colérico, raivoso*).
+>   - **TCE-TO (2022 · ID 4001215532 · Gab D):** equivalência entre locução com *sem* e adjetivo (*pessoa sem audição / deficiente* — gabarito oficial D; demais tinham *insípida, ininterrupta, insossa* mal pareados).
+>   - **TJ-RS (2020 · ID 554080866 · Gab A):** mesmo campo semântico de informática (*computador, programas, aplicativo, janelas*).
+>   - **TJ-RS (2020 · ID 555614895 · Gab B):** polissemia gerando duplo entendimento (*"perdeu os óculos"*).
+>   - **TJ-RS (2020 · ID 555821720 · Gab E):** substituição de *ter + substantivo* (*"não teve intenção de fugir"* = *pretendeu*).
+>   - **TJ-RS (2020 · ID 554319690 · Gab C):** sinônimos reais em *greve / paralisação* (não hiperônimo/hipônimo como *batata/cereal*).
+>   - **Pref. Salvador (2019 · ID 329873212 · Gab E):** único trecho fora do campo semântico da religiosidade (*"nada na natureza foi feito para alguma coisa"*).
+>   - **IBGE (2019 · ID 274255294 · Gab C):** relação de antonímia (*certeza × dúvida*).
+>   - **TJ-CE (2019 · ID 272916502 · Gab D):** única frase sem oposição semântica (*"Nenhuma lei se adapta igualmente bem a todos"*).
+>   - **MP-RJ (2019 · ID 62128819 · Gab B):** *diversas* (= várias) ≠ *diferentes* (não são sinônimas no contexto).
+>   - **BANESTES (2018 · ID 1478645292 · Gab E):** sinonímia *discrição = reserva*.
+>   - **COMPESA (2016 · ID 232244052 · Gab E):** *desrespeitoso* = falta de respeito (distrator confundia *paulistano* × *paulista*).
+>   - **Pref. Paulínia (2016 · ID 1455285357 · Gab C):** mesma relação de gradação de *ruim → péssimo* em *amado → adorado*.
+>   - **MP-RJ (2016 · ID 566432864 · Gab B):** *sobretudo* indica preponderância/prioridade; só não equivale a *geralmente*.
+>   - **Senado Federal (2008 · ID 4001357059 · Gab C):** correspondência incorreta em *corte máxima – STJ* (refere-se ao STF).
+> - **Denotação e Conotação (8 questões):**
+>   - **TCE-PI (2025 · ID 4001924831 · Gab E):** única frase inteiramente em linguagem lógica (denotativa).
+>   - **TCE-RR (2025 · ID 4001987373 · Gab D):** única frase em linguagem lógica (*"Mais perto do autor de uma boa frase está quem a citou primeiro"*).
+>   - **CGM-RJ (2023 · ID 4001373052 · Gab A):** sentido denotativo/literal em *"analisaram as placentas"*.
+>   - **Câmara dos Deputados (2023 · ID 4001484631 · Gab A):** exemplo correto de **sinestesia** em *"pálido ruído"* (visão + audição).
+>   - **PGM Niterói (2023 · ID 4001373018 · Gab C):** jogo de sentidos distintos de *compreender* (abranger × entender) na frase de Millôr Fernandes.
+>   - **CGM-RJ (2023 · ID 4001373046 · Gab A):** aspas em *"muito abundantes"* marcando citação literal do estudo (não ironia/conotação).
+>   - **PGM Niterói (2023 · ID 4001373053 · Gab C):** humor construído pelos dois sentidos do verbo *dobrar* (físico × financeiro).
+>   - **PC-AM (2022 · ID 4001012247 · Gab A):** reformulação criativa de imagem cristalizada em *"em flagrante delícia"*.
+> - **Hiperônimos e Hipônimos (7 questões):**
+>   - **MPU (2025 · ID 4002106148 · Gab B):** retomada por hiperônimo em *tambor → instrumento*.
+>   - **MP-RJ (2025 · ID 4002130665 · Gab E):** *coragem e determinação* retomados pelo hiperônimo *qualidades*.
+>   - **TJ-RJ (2024 · ID 4001639110 · Gab C):** retomada por hiperônimo (e não sinônimo) em *frutas → produtos*.
+>   - **TJ-RN (2023 · ID 4001371352 · Gab D):** única frase sem substituição hiperonímica (repetiu *alunos* e *homenagear/homenagem*).
+>   - **MP-SP (2023 · ID 4001334644 · Gab D):** substituição por hiperônimo amplo (*coisa* retomando a oração anterior).
+>   - **PC-AM (2022 · ID 4001012249 · Gab B):** definição de verbete iniciada por hiperônimo (*jogador → personagem*).
+>   - **TJ-RS (2020 · ID 554302858 · Gab E):** ordem específico → geral (hipônimo → hiperônimo) em *quarto / cômodo*.
+> - **Polissemia (2 questões):**
+>   - **CM Taubaté (2022 · ID 4001216763 · Gab A):** polissemia com base comum de sentido em *raízes* (botânica e etimológica = base/origem).
+>   - **CGU (2021 · ID 4000999942 · Gab D):** única frase sem polissemia (*"aldeias portuguesas estão quase desabitadas"*); demais exploravam *refletir, espaço, prova*.
+> - **Ambiguidade (11 questões):**
+>   - **PC-SC (2024 · ID 4001521621 · Gab C):** jogo intencional com dupla leitura de *perdido* (desperdiçado × sem rumo).
+>   - **CGE-PB (2024 · ID 4001544976 · Gab A):** ambiguidade em *"triturados com pedras"* (meio/instrumento × companhia/ingrediente).
+>   - **TJ-RN (2023 · ID 4001371354 · Gab B):** ambiguidade agente × paciente em *"A criação da instituição"*.
+>   - **TJ-RN (2023 · ID 4001366867 · Gab D):** única frase sem ambiguidade (*"A viagem para a Europa é muito cara"*).
+>   - **CM Taubaté (2022 · ID 4001216703 · Gab B):** ambiguidade de escopo em *"deve comprar somente carne fresca"*.
+>   - **CM Taubaté (2022 · ID 4001217650 · Gab C):** única frase isenta de ambiguidade (*"A História esclarece somente fatos passados"*).
+>   - **CM Taubaté (2022 · ID 4001221630 · Gab B):** ambiguidade estrutural do advérbio *só* em *"só receba informações de funcionários"*.
+>   - **CGU (2021 · ID 4000999929 · Gab D):** única frase sem ambiguidade sintática (*"Os meninos escolheram brinquedos que eram muito divertidos"*).
+>   - **Pref. Manaus (2021 · ID 4001046697 · Gab C):** ambiguidade entre sentido informativo e irônico em *"raio X da minha cabeça e não encontrou nada"* (= sem inteligência).
+>   - **TJ-RS (2020 · ID 555639490 · Gab C):** ambiguidade agente × paciente em *"A nomeação do Ministro"*.
+>   - **DPE-RJ (2018 · ID 62126995 · Gab B):** ambiguidade de escopo do adjunto *"impossível na Tailândia"*.
+
+> [!info]- Ponte
+> [[P1 - Língua Portuguesa#Coesão, coerência]], [[P1 - Língua Portuguesa#Reescrita de frases e equivalência de sentido]] e callouts `SEFAZ-MG 2023 Q1/Q6/Q8` no topo deste `##`.
+
+### Figuras de Linguagem (Palavra, Pensamento, Sintaxe e Som)
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Família | Figura | Conceito-chave (PDF 14, caps. 14.18–14.21) | Exemplo típico |
+| --- | --- | --- | --- |
+| **Palavra** | **Metáfora** | Comparação implícita (sem conectivo comparativo); transferência por semelhança | *"Meu coração é um balde despejado"* |
+| **Palavra** | **Comparação (símile)** | Comparação **explícita** com conectivo (*como, qual, tal qual, parece*) | *"Seu olhar era frio como o gelo"* |
+| **Palavra** | **Metonímia / Sinédoque** | Substituição por **contiguidade/relação lógica** (autor pela obra, parte pelo todo, marca pelo produto, continente pelo conteúdo, instrumento pela pessoa) | *"Ler Machado de Assis"*; *"barra de saia"* (= mulher, SEFAZ-RJ 2021) |
+| **Palavra** | **Catacrese** | Metáfora desgastada pelo uso, por falta de termo próprio na língua | *pé da mesa, braço da cadeira, dente de alho, embarcar no trem* |
+| **Palavra** | **Sinestesia** | Cruzamento de **sentidos humanos diferentes** (visão, audição, olfato, paladar, tato) | *"pálido ruído"* (visão + audição — Câmara 2023); *"voz doce"* |
+| **Palavra** | **Perífrase / Antonomásia** | Substituição de um nome por atributo/expressão notória (*perífrase* = lugares/coisas; *antonomásia* = pessoas) | *Cidade Maravilhosa* (Rio); *O Poeta dos Escravos* (Castro Alves) |
+| **Pensamento** | **Antítese** | Aproximação de palavras/ideias **opostas**, sem contradição lógica | *"Príncipe veste hoje o homem de amanhã"* (DPE-RJ 2018) |
+| **Pensamento** | **Paradoxo / Oxímoro** | **Contradição lógica** simultânea no mesmo referente | *"É ferida que dói e não se sente"* (Camões); *"silêncio ensurdecedor"* |
+| **Pensamento** | **Eufemismo** | Suavização de expressão desagradável ou chocante | *"faltar com a verdade"* (= mentir); *"partir desta para melhor"* |
+| **Pensamento** | **Hipérbole** | Exagero intencional para ênfase | *"nosso mundo interno ficou a oceanos de nós"* |
+| **Pensamento** | **Ironia** | Dizer o contrário do que se pensa, com intenção crítica/satírica | *"Que excelente ideia chegar duas horas atrasado"* |
+| **Pensamento** | **Gradação (clímax/anticlímax)** | Encadeamento progressivo ascendente ou descendente de ideias | *"Trabalha, luta, sofre, vence"* |
+| **Pensamento** | **Prosopopeia (personificação)** | Atribuição de ações/sentimentos humanos a seres inanimados ou irracionais | *"Ouviram do Ipiranga as margens plácidas"* |
+| **Pensamento** | **Apóstrofe** | Invocação/chamamento enfático (vocativo estilístico) | *"Ó Deus, onde estás que não respondes?"* |
+| **Sintaxe** | **Elipse** | Omissão de termo **facilmente subentendido** (sem menção prévia obrigatória) | *"Na sala, apenas silêncio"* (omissão de *havia*) |
+| **Sintaxe** | **Zeugma** | Omissão de termo **já expresso anteriormente** na frase (espécie de elipse) | *"Ele prefere café; eu, chá"* (omissão de *prefiro*) |
+| **Sintaxe** | **Hipérbato** | Inversão da ordem direta (SVC) de termos ou orações | *"Ouviram do Ipiranga as margens plácidas..."* |
+| **Sintaxe** | **Anacoluto** | Quebra sintática que deixa termo solto sem função na oração | *"Essas carabinas, a gente brincava com elas"* |
+| **Sintaxe** | **Assíndeto** | Ausência de conjunção entre termos/orações coordenadas (efeito de rapidez) | *"Cheguei, tomei banho, almocei, dormi"* |
+| **Sintaxe** | **Polissíndeto** | Repetição enfática de conectivos (efeito de movimento/intensidade) | *"...e planta, e colhe, e vive, e morre, e come"* |
+| **Sintaxe** | **Silepse** | Concordância com a **ideia** (semântica), não com a forma gramatical: **número** (*O pessoal gostaram*), **gênero** (*Vossa Excelência está cansado*), **pessoa** (*Todos queremos*) | *"O pessoal ouviu; gostaram muito"* |
+| **Sintaxe** | **Pleonasmo estilístico** | Repetição proposital de ideia/termo para ênfase poética/retórica | *"Os problemas, já os resolvi"*; *"chorar lágrimas de sangue"* |
+| **Sintaxe** | **Anáfora / Quiasmo / Epizeuxe** | **Anáfora:** repetição no início de versos/membros; **Quiasmo:** inversão simétrica em X (*A-B / B-A*); **Epizeuxe:** repetição imediata sem inversão (*pobre, pobre, pobre*) | *"E zumbia, e voava, e voava, e zumbia"* (quiasmo) |
+| **Som** | **Aliteração** | Repetição sistemática de **consoantes** | *"O rato roeu a roupa do rei de Roma"* (/r/) |
+| **Som** | **Assonância** | Repetição sistemática de **vogais** | *"Sou Ana, da cama, da cana, fulana, bacana"* (/a/) |
+| **Som** | **Onomatopeia** | Palavra que imita sons/ruídos reais | *"o plic-plic-plic da agulha"* |
+
+> [!tip]- Lupa: 4 pares que mais derrubam em prova
+> 1. **Metáfora × Metonímia × Catacrese:** metáfora = **semelhança**; metonímia = **contiguidade/relação real**; catacrese = metáfora **já cristalizada** por falta de nome próprio.
+> 2. **Antítese × Paradoxo:** antítese aproxima opostos compatíveis (*dia/noite*, *hoje/amanhã*); paradoxo gera **contradição lógica impossível** no mesmo ser (*dor indolor*).
+> 3. **Elipse × Zeugma:** toda zeugma é uma elipse, mas na **zeugma** o termo omitido **já apareceu antes** no período.
+> 4. **Pleonasmo estilístico × vicioso:** com finalidade enfática/literária é figura de sintaxe; sem propósito (pobreza vocabular) é vício de linguagem (ver heading seguinte).
+
+> [!example]- Questões FGV — Figuras de Linguagem (PDF 14, 2 questões; ver também Câmara 2023 sobre sinestesia acima)
+> - **DPE-RJ (2018 · ID 62122645 · Gab B):** única frase **sem** repetição/semelhança fônica (aliteração) é *"Príncipe veste hoje o homem de amanhã"* (**antítese**: hoje × amanhã); demais tinham aliteração em /t/-/v/, /r/, /v/ e /f/.
+> - **ALERJ (2016 · ID 1649392862 · Gab E):** exemplo de **antítese** em *"eminentes ou desprestigiados"* (antônimos diretos).
+
+> [!info]- Ponte
+> [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] e `SEFAZ-AM 2022 Q5` no topo deste `##`.
+
+### Redundância, pleonasmo vicioso e Tautologias de Identidade (FGV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Pleonasmo vicioso (redundância desnecessária — PDF 14, cap. 14.22):** repetição de ideia já contida no núcleo do vocábulo, sem ganho expressivo. Alvos recorrentes da FGV (inclusive bateria 2025):
+  - *obra póstuma após a morte* (PGM-RJ 2025); *empréstimo temporário* (MPE-RJ 2025); *cada candidato, individualmente* (MPE-RJ 2025); *eliminar completamente* / *exterminadores de insetos* (MPU 2025); *sair para fora, entrar para dentro, subir para cima, monopólio exclusivo, principal protagonista, encarar de frente, voltar para trás, avançar para frente, prever antecipadamente, criar novos, acabamento final, consenso geral*.
+  - ⚠️ **Armadilha FGV de concisão (AL-PR 2025):** nem toda retirada de termo preserva o sentido — retirar *"determinada"* em *"uma determinada história"* apaga o valor indefinido/especificador; e em *"eliminar completamente as pulgas"* (MPU 2025), tirar apenas *"de insetos"* de *"exterminadores de insetos"* não resolve o pleonasmo de *"eliminar completamente"*.
+- **Tautologias de Identidade na FGV (`X é X` — modelo de Wierzbicka, PDF 14, cap. 14.22):**
+  - **Regra-mestra da FGV (SEAD-AP 2022):** numa tautologia nominal (*"Afinal, a democracia é a democracia"*), o **1º termo** designa a coisa em si (conceito literal) e o **2º termo** é tomado **adjetivamente**, acrescentando qualidades, propriedades típicas, estereótipos compartilhados e **força ilocucionária** (ato de fala). **NUNCA** marque que "o segundo termo nada acrescenta ao primeiro".
+
+| Subconstrução (Wierzbicka) | Exemplo clássico | Estrutura / Pressuposto | Força ilocucionária (efeito argumentativo) |
+| --- | --- | --- | --- |
+| **1. Natureza inevitável / resignação** | *Guerra é guerra* / *Negócios são negócios* | Nome abstrato/atividade com consequências duras | **Justificação / naturalização** de consequências ruins inevitáveis; encerra discussão |
+| **2. Indulgência por natureza humana** | *Crianças são crianças* / *Meninos são meninos* | Plural de seres humanos; comportamento imaturo/impulsivo | **Tolerância, indulgência** (ou reclamar proteção legal especial, ex.: UNICEF) |
+| **3. Evento cultural (especial ou corriqueiro)** | *Uma festa é uma festa* / *Um feriado é um feriado* / *Segunda é segunda* | Singular com artigo (evento especial) ou sem artigo (normalidade) | **Permissão/relativização** de excessos no evento especial, ou **contraposição a estereótipo** (*Na Bahia, segunda é segunda*) |
+| **4. Limite esgotado (metadiscursiva)** | *Chega é chega* / *Não é não* | Interjeição/negação enunciada; pressupõe tolerância prévia esgotada | **Interrupção, encerramento definitivo**, limite inquestionável |
+| **5. Estereótipo de papel social humano** | *Um homem é um homem* / *Uma mãe é uma mãe* / *Um padre é um padre* | Artigo indefinido + nome humano singular + *é* (atemporal) | **Reafirmação de estereótipo cultural** (cuidado, confiança, desconfiança, fraqueza) |
+| **6. Tautologias coordenadas (separação binária)** | *Esquerda é esquerda e direita é direita* / *Homem é homem e moleque é moleque* | Duas tautologias coordenadas; pressupõe que alguém mistura X e Y | **Demarcação categórica / justificativa**, frequentemente supervalorizando o 1º termo |
+| **7. Tautologia de valor** | *Dinheiro é dinheiro* / *Um beijo é um beijo* / *Uma mulher é apenas uma mulher* | Com ou sem partícula depreciativa (*apenas*) ou modificador temporal (*naqueles tempos*) | **Aprovação / valorização** (uso publicitário) ou **depreciação** (com *apenas*) |
+| **Especial: Tautologia de obrigação** | *Regra é regra* / *Um acordo é um acordo* / *A lei é a lei* | Contrato implícito ou regra de conduta (singular = obrigação; plural pode ser vazio, ex.: *promessas são promessas*) | **Cumprimento inegociável**, mesmo com consequências desagradáveis (ex.: *"mas a lei é a lei"*) |
+
+> [!tip]- Lupa: Pleonasmo estilístico × Pleonasmo vicioso × Tautologia argumentativa
+> - **Pleonasmo estilístico:** repetição consciente para ênfase estética/retórica (*"Vi claramente visto"*).
+> - **Pleonasmo vicioso:** redundância acidental por desconhecimento do sentido (*"empréstimo temporário"*, *"obra póstuma após a morte"*).
+> - **Tautologia de identidade (`X é X`):** aparentemente redundante na forma, mas **semanticamente produtiva** — o 2º termo funciona **adjetivamente** e carrega força ilocucionária (tolerância, limite, obrigação, valor ou estereótipo).
+
+> [!example]- Questões FGV — Redundância, Tautologias e Semântica (PDF 14, cap. 14.22 — 11 questões)
+> - **PGM-RJ (2025 · Gab A):** pleonasmo vicioso em obra *póstuma* + *após a morte* (*póstumo* já significa após a morte).
+> - **SEEC-RN (2025 · Gab B):** frase de Tito Lívio (*"Não sentimos as calamidades públicas senão quando..."*): *não... senão* equivale a *somente / exceto quando* (valor de exceção); questão cobrava a afirmação incorreta sobre significação/estruturação.
+> - **AGESAN-RS (2025 · Gab C):** *"O modo mais correto de esconder dos outros os limites do próprio saber é não os ultrapassar jamais"* — texto **injuntivo** (instrução/conselho); *os* retoma *limites* e *próprio* = *seu/individual*.
+> - **AL-PR (2025 · Gab A):** retirada de *"determinada"* em *"uma determinada história"* **modifica o sentido original** (não é redundância descartável).
+> - **MPU (2025 · Gab D):** reescritura que **não** elimina o pleonasmo — cortar *"de insetos"* em *"exterminadores de insetos eliminaram completamente as pulgas"* mantém a redundância de *"eliminar completamente"*.
+> - **MPE-RJ (2025 · Gab E):** única frase **sem** redundância (*"Alguns candidatos saem da sala de prova somente para beber água"*); distrator tinha *"Cada candidato, individualmente..."*.
+> - **MPE-RJ (2025 · Gab C):** redundância desnecessária em *"empréstimo temporário"* (todo empréstimo é temporário; se definitivo, é doação).
+> - **SEAD-AP (2022 · Gab B):** tautologia *"Afinal, a democracia é a democracia"* — o **segundo termo é tomado adjetivamente** (indica qualidades/propriedades da democracia; ambos são literais e o 2º acrescenta sentido).
+> - **Pref. Canaã dos Carajás (2025 · Gab A):** *"esculpe-se"* e *"talhado"* pertencem ao mesmo **campo semântico** (escultura/carpintaria); *marginal* mantém o mesmo sentido nas duas ocorrências.
+> - **SEFAZ-RJ (2021 · Gab C):** jogo de sentidos diferentes do mesmo termo em *"barra de ouro [lingote] e barra de saia [bainha/metonímia de mulher]"*.
+> - **Pref. Macaé (2024 · Gab oficial D):** mesma palavra com sentidos diferentes em *"Quem dorme como bebê [sono tranquilo/figurado], não tem bebê [recém-nascido/literal] em casa"* (professor anotou ressalva sobre a A, *"velho"*).
+
+> [!info]- Ponte
+> [[P1 - Língua Portuguesa#Reescrita de frases e equivalência de sentido]] (`AFRFB 2023 Q6`) e [[Detalhes/RFB/Inteligência FGV]].
 ## Ortografia e acentuação gráfica
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -454,6 +949,333 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 > **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q3]]
 
 
+
+### Conjunções coordenativas, subordinativas e polissemia de conectivos
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conjunções coordenativas (PDF 3, caps. 3.2 e 3.4):** ligam termos ou orações sintaticamente independentes. ⚠️ **`mas` não pode ser deslocado** — inicia obrigatoriamente a oração adversativa (ao contrário de *porém, contudo, todavia, entretanto*).
+
+| Tipo coordenativo | Conectivos principais | Relação lógico-semântica |
+| --- | --- | --- |
+| **Aditivas** | *e, nem, não só... mas também, não só... como, bem como* | soma, acréscimo |
+| **Adversativas** | *mas, porém, contudo, todavia, entretanto, no entanto, não obstante* | oposição, contraste, quebra de expectativa |
+| **Alternativas** | *ou, ou... ou, ora... ora, quer... quer, seja... seja, senão* | alternância, exclusão |
+| **Conclusivas** | *logo, portanto, por isso, por conseguinte, assim, então, pois (deslocado)* | consequência lógica, conclusão |
+| **Explicativas** | *porque, pois (início), que, porquanto* | justificativa, explicação de enunciado/ordem anterior |
+
+- **Conjunções subordinativas (PDF 3, caps. 3.2 e 3.4):**
+  - **Integrantes:** *que, se* — introduzem orações subordinadas substantivas (substituíveis por *isso*).
+  - **Adverbiais (9 tipos):**
+
+| Tipo subordinativo adverbial | Conectivos principais | Observação FGV |
+| --- | --- | --- |
+| **Causais** | *porque, pois, como (início), visto que, já que, uma vez que, na medida em que* | causa precede o efeito; *na medida em que* = causal (≠ *à medida que*, proporcional) |
+| **Consecutivas** | *tão/tanto/tal/tamanho... que, de modo que, de forma que* | efeito/consequência de uma intensidade (SEFAZ-MT 2023) |
+| **Concessivas** | *embora, ainda que, mesmo que, apesar de (que), conquanto, se bem que, posto que, por mais que, em que pese* | oposição que **não impede** o fato principal; ⚠️ *mesmo quando* (concessão + tempo) ≠ *ainda que* (só concessão — SEFAZ-MT 2023) |
+| **Condicionais** | *se, caso, contanto que, desde que (+ subjuntivo), a menos que, a não ser que, sem que* | hipótese; trocar fato causal (*porque*) por *se* altera o sentido (MPU 2025) |
+| **Conformativas** | *conforme, segundo, como, consoante* | acordo/conformidade; *segundo* pode expressar alegação, opinião ou norma (TJ-RN 2023) |
+| **Comparativas** | *como, (mais/menos/melhor)... (do) que, tal qual, tanto quanto, assim como* | paralelo entre termos/ações |
+| **Finais** | *para (que), a fim de (que), porque (+ subjuntivo)* | propósito/objetivo; ⚠️ em narrativa, *para* pode valer consequência (*até que*, SJC 2026) |
+| **Proporcionais** | *à medida que, à proporção que, ao passo que, quanto mais... mais* | simultaneidade gradual |
+| **Temporais** | *quando, enquanto, antes que, depois que, logo que, assim que, desde que (+ indicativo), mal, sempre que, até que* | *enquanto* = **simultaneidade** (*no momento em que*, IBGE 2026, TJ-RJ 2024) |
+
+- **Polissemia de conectivos (PDF 3, cap. 3.4):**
+
+| Conectivo | Valores possíveis na prova | Exemplo-chave |
+| --- | --- | --- |
+| **E** | aditivo / **adversativo (= mas)** / conclusivo | *"Ele procurava e [= mas] não via"* (AMAZUL 2026); *"Cheguei cansado e [= mas] feliz"* (Manaus 2021) |
+| **POIS** | causal ou explicativo (início da oração) / **conclusivo (deslocado após verbo, entre vírgulas)** | *"Estudou muito; passou, pois, rápido"* (= portanto) |
+| **PORQUE** | causal / explicativo / **final (= para que, + subjuntivo)** | *"Oro porque não haja guerra"* (= para que) |
+| **SENÃO** | alternativo (= caso contrário) / adversativo (= mas sim) / aditivo (*não só... senão*) / exceção | *"Saia, senão chamo a polícia"* |
+| **QUANDO** | temporal / condicional / concessivo (*mesmo quando*) | *"Só envio quando pagar"* (condição) |
+| **SEM QUE** | modo / concessão / condição | *"Sem que estudasse, passou"* (concessão) |
+| **DESDE QUE** | temporal (+ indicativo) / condicional (+ subjuntivo) | *"Desde que casei..."* (tempo) × *"desde que estude"* (condição) |
+| **COMO** | causal (início) / conformativo / comparativo / preposição acidental (= *na função de*) | *"Como Miss América..."* (preposição — SEAD-AP 2022) |
+
+> [!tip]- Lupa: jurisprudência própria da FGV em relações lógicas
+> - **Causação × Motivação (doutrina FGV — MP-SP 2023 e BANESTES 2023):** legitimamente, para a FGV, **causa e efeito** ocorre apenas entre **fatos/fenômenos físicos** (*"Choveu durante a noite e as ruas ficaram alagadas"*). Quando envolve **seres humanos ou animados** agindo diante de um estímulo, a FGV classifica como **motivação / ação** (*"As flores apareceram na terra, e os pássaros começaram a cantar"*).
+> - **Assindética × Sindética (AMAZUL 2026):** assindética = sem conjunção; sindética = com conjunção (*e, pois*).
+
+> [!example]- Questões FGV — Conjunções e Conectivos (PDF 3, cap. 3.5 — 34 questões FGV distintas, incl. 11 de 2026)
+> - **TJ-RS (2026 · Gab B):** oposição entre segmentos marcada pela adversativa *mas* (*"grande nas grandes coisas, mas grandiosa nas pequenas"*).
+> - **AMAZUL (2026 · Gab B):** diferenciação de coordenadas sindéticas (*e* aditiva + *pois* explicativa) × assindéticas (Clarice Lispector).
+> - **IBGE (2026 · Gab D):** *enquanto* expressa simultaneidade/concomitância (*no momento em que*).
+> - **Pref. SJC (2026 · Gab C):** locução conjuntiva *para que* indica **finalidade** (e não "direção").
+> - **AMAZUL (2026 · Gab C):** em *"Ele procurava e não via"*, o conectivo *e* tem valor **adversativo** (*mas/porém*).
+> - **IBGE (2026 · Gab E):** em *"Antes ela fora surda: não as teria ouvido"*, os dois-pontos equivalem a conectivo conclusivo (*logo / por isso*).
+> - **Pref. SJC (2026 · Gab A):** reescritura de adversativa (*mas*) por concessiva (*embora*) preservando o sentido de oposição.
+> - **Pref. SJC (2026 · Gab E):** preposição/conjunção *para* com valor de **consequência/resultado** (*"até que finalmente morreu de fome"*), não finalidade.
+> - **IBGE (2026 · Gab prel. C):** *apesar do cansaço* veicula ideia de **concessão** (*embora/mesmo que*).
+> - **AL-RO (2026 · Gab A):** erro de classificação gramatical em *cansado* (adjetivo/predicativo do sujeito, não advérbio).
+> - **TJ-RS (2026 · Gab A):** concisão — substituir *"com o objetivo de"* por *para* (4 palavras → 1 preposição final).
+> - **MPU (2025 · ID 4002106147 · Gab A):** trocar causa (*porque correu muito*) por condição (*se correu muito*) altera fato para hipótese e muda o sentido.
+> - **CGM Cuiabá (2025 · ID 4001926819 · Gab B):** desenvolvimento de reduzida *"eleger os melhores"* → *"que se elejam os melhores"* (conjunção integrante + subjuntivo).
+> - **PC-MG (2025 · ID 4001943680 · Gab A):** identificação de oração concessiva (*"ainda que a arte os tenha"*).
+> - **Pref. SJC (2024 · ID 4001505550 · Gab E):** única frase em que *e* tem valor de **adição** pura (*"A vida se vive e se escreve"*); nas demais tinha valor de oposição.
+> - **TJ-RJ (2024 · ID 4001906303 · Gab A):** único conectivo de **simultaneidade temporal** é *enquanto* (*assim que, após, em seguida* = posterioridade).
+> - **Pref. SJC (2024 · ID 4001505536 · Gab B):** relação lógica de **comparação** em *"mais trabalhadora que a rápida clava"*.
+> - **TJ-RN (2023 · ID 4001366848 · Gab A):** estruturação lógica — duas primeiras frases informam fatos (premissas) e a terceira traz conclusão individual.
+> - **TJ-RN (2023 · ID 4001371373 · Gab A):** *segundo* (conformidade) desdobrado conforme sentido subjacente (alegação do réu × opinião × norma legal).
+> - **SEFAZ-MT (2023 · ID 4001361246 · Gab B):** oração consecutiva clássica em *"tão alta, que ninguém conseguiu dormir"*.
+> - **SEFAZ-MT (2023 · ID 4001361226 · Gab A):** estrutura comparativa entre os dois períodos paralelos de Confúcio.
+> - **MP-SP (2023 · ID 4001334626 · Gab E):** relação lógica de **motivação / ação** (*"As flores apareceram... e os pássaros começaram a cantar"* — doutrina FGV).
+> - **BANESTES (2023 · ID 4001333409 · Gab B):** relação de **causa e consequência** física (*"Choveu durante a noite e as ruas ficaram alagadas"*).
+> - **BANESTES (2023 · ID 4001333402 · Gab A):** oposição a ideia anterior marcada por *"e não"* (*"investimentos e não desperdício"*).
+> - **CM Taubaté (2022 · ID 4001221631 · Gab B):** *embora* = concessão (correto); *enquanto* = tempo; *por isso* = conclusão/consequência.
+> - **SEJUSP-MG (2022 · ID 4001215213 · Gab A):** preenchimento com adversativa *mas* (*"O apetite vem enquanto se come, mas a sede se vai..."*).
+> - **SEJUSP-MG (2022 · ID 4001215226 · Gab D):** única frase sem estrutura comparativa (*"As baratas são insetos de má aparência"*).
+> - **PM-SP (2022 · ID 4001173620 · Gab D):** relação causa / consequência (falta de educação dos turistas → irritação dos japoneses).
+> - **SEAD-AP (2022 · ID 4001240287 · Gab E):** *como* sem valor comparativo — preposição acidental (*"Como [= na função de] Miss América"*).
+> - **MP-GO (2022 · ID 4001032803 · Gab A):** relação explicativa entre tese e justificativa (*pois*).
+> - **PC-AM (2022 · ID 4001012251 · Gab B):** substituição de pontuação por *enquanto* (simultaneidade) e *e* (adição) sem alterar sentido.
+> - **Pref. Manaus (2021 · ID 4001046675 · Gab E):** *e* com valor de **oposição** em *"Cheguei cansado e feliz"*.
+> - **TJ-RS (2020 · ID 554066149 · Gab E):** substituição de *mas* por *contudo* (erro no distrator *"no entretanto"*).
+> - **Pref. Salvador (2019 · ID 329737130 · Gab A):** *quando* + *também* marcando **simultaneidade temporal**.
+
+> [!info]- Ponte
+> [[P1 - Língua Portuguesa#Coesão, coerência]] (`SEFAZ-MG 2023 Q5`), [[P1 - Língua Portuguesa#Sintaxe]] e [[P1 - Língua Portuguesa#Reescrita de frases e equivalência de sentido]].
+
+### Preposições: essenciais × acidentais e valor relacional × nocional (FGV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Essenciais × Acidentais (PDF 3, cap. 3.3):**
+  - **Essenciais (puras):** *a, ante, após, até, com, contra, de, desde, em, entre, para, per, perante, por, sem, sob, sobre, trás*. Exigem pronomes **oblíquos** (*para ti, até mim*).
+  - **Acidentais:** palavras de outras classes atuando como preposição (*consoante, conforme, segundo, como, que [= de], durante, mediante, salvo, exceto, menos, fora, senão*). Exigem pronomes **retos (`eu, tu`)**: *"Fora tu, todos erraram"*; *"Até tu, Brutus!"* (palavra denotativa).
+- **Preposição Relacional (gramatical) × Preposição Nocional (semântica) — assinatura da FGV (PDF 3, caps. 3.3 e 3.6):**
+
+| Tipo | Natureza | Função sintática que introduz | Exemplo clássico |
+| --- | --- | --- | --- |
+| **Relacional (gramatical)** | **Obrigatória**, exigida pela regência de verbo, substantivo, adjetivo ou advérbio (anterior ou **posterior**, em relativa!) | **Complemento** (OI, CN, agente da passiva) | *"Discordo **de** argumentos"* (OI); *"indicadoras **de** direção"* (CN — SEFAZ-RO 2017); *"construção **de** moradias"* (CN — SEPOG-RO 2017); *"da qual são capazes"* (exigida por *capazes*, posterior — Angra 2019) |
+| **Nocional (semântica)** | **Não exigida** por regência; traz uma noção/circunstância própria | **Termo acessório** (adjunto adverbial ou adjunto adnominal) | *"argumentos **de** direita"* (AA); *"governou **a** ferro e fogo"* (modo — SJC 2024); *"bananas **a** \$10"* (preço — CM-SP 2024); *"passear **com** as árvores"* (companhia — CM-SP 2024) |
+
+- **Principais valores nocionais e locuções prepositivas (PDF 3, cap. 3.3):**
+  - **Valores nocionais:** instrumento (*a lápis, com a faca*), matéria (*de mogno*), companhia (*com ela*), causa (*chocado com, morrer de frio*), assunto (*falar de/sobre*), direção (*para* = definitivo × *a* = provisório), finalidade (*para passar, roupão de manhã* — SJC 2024), conformidade (*para Freud*), posse (*livro do aluno*), meio (*viver de aluguéis*), modo (*com gana*), origem (*de Campinas*).
+  - **Locuções prepositivas (terminam em preposição, exceto *não obstante*):** *embaixo de* (= sob), *a fim de* (= para), *de encontro a* (= contra, oposição; ≠ *ao encontro de* = a favor), *acerca de / a respeito de* (= sobre), *devido a / em virtude de* (= causa), *por meio de* (= meio).
+  - **Alertas normativos de prova:**
+    - **Nunca** usar preposição *a* após **`ante`** ou **`perante`** (*ante uma mudança*, jamais *ante a uma mudança*).
+    - **`através de`** = ideia de atravessar (norma culta prefere **`por meio de`** para "meio"; mas atenção ao comando: na PM-SP 2022 a FGV admitiu *através de* com ideia de meio no contexto do texto).
+    - **`ao invés de` × `em vez de` (SJC 2024):** para a FGV, *ao invés de* exige **oposição/antônimos**; *em vez de* = substituição (*no lugar de*).
+    - **`ao pé` × `a pé` × `de pé` × `em pé` (PC-MG 2025):** *ao pé de* = próximo/base (*ao pé da imagem*, jamais *a pé da imagem*); *a pé* = caminhando; *de pé / em pé* = ereto.
+    - **`de` expletivo (de realce, dispensável):** (1) comparativas (*mais [do] que*); (2) apostos especificativos (*bairro [das] Laranjeiras*); (3) predicativas (*a sensação foi [de] que*); (4) predicativo de *chamar/denominar* (*chamou-me [de] estúpido*); (5) *o maldito [do] gato*.
+
+> [!example]- Questões FGV — Preposições (PDF 3, cap. 3.6 — 19 questões FGV distintas)
+> - **MP-RJ (2025 · ID 4002130664 · Gab D):** preposição *de* com valor de **assunto** em *"falar dos mortos"* = *"falar do cemitério"* (na A, *rir de* é relacional/OI).
+> - **PC-MG (2025 · ID 4001943658 · Gab E):** erro em *"Ajoelhou-se a pé da imagem"* — o correto é **ao pé da** imagem (proximidade/base).
+> - **CGM Cuiabá (2025 · ID 4001926823 · Gab B):** única preposição com valor **semântico/nocional** (não exigida por regência anterior).
+> - **CM-SP (2024 · ID 4001504990 · Gab A):** preposição *a* **nocional** (preço/medida) em *"vendiam bananas a \$10 a dúzia"*.
+> - **Pref. SJC (2024 · ID 4001507573 · Gab A):** preposição *a* **nocional** (modo) em *"governou Cuba a ferro e fogo"*.
+> - **CM-SP (2024 · ID 4001509851 · Gab D):** preposição *com* no valor de **companhia** em *"Fui passear com as árvores"*.
+> - **Pref. SJC (2024 · ID 4001507569 · Gab B):** distinção FGV entre *ao invés de* (oposição/antônimos) e *em vez de* (substituição).
+> - **Pref. SJC (2024 · ID 4001507571 · Gab D):** locução *a partir da jaula* com valor semântico correto de **lugar de origem**.
+> - **Pref. SJC (2024 · ID 4001507565 · Gab E):** erro de concordância em *"por si só"* (com sujeito plural *convidados*, *só* adjetivo varia: *"por si sós"*; advérbio = *somente* é invariável).
+> - **Pref. SJC (2024 · ID 4001507563 · Gab A):** em *"roupão de manhã"*, *de* indica **finalidade/tipo** (nas demais, matéria).
+> - **SEFAZ-MT (2023 · ID 4001361229 · Gab D):** trocar *"mesmo quando os salários são elevados"* (concessão + tempo) por *"ainda que fossem"* (só concessão) **altera o sentido**.
+> - **PM-SP (2022 · ID 4001170926 · Gab E):** reconhecimento de *através de* com ideia de meio no texto (*além de* = adição; *para* = finalidade; *até* = direção).
+> - **SEAD-AP (2022 · ID 4001240278 · Gab C):** preposição *com* nocional indicando **estado** em *"estou com a bola"*.
+> - **CM Taubaté (2022 · ID 4001220896 · Gab C):** preposição *de* **gramatical/relacional** exigida pelo verbo *precisar* (*"não preciso de mau exemplo"*).
+> - **IBGE (2019 · ID 274218981 · Gab B):** preposição *de* **nocional** (tempo) em *"eleições municipais do ano que vem"* (diferente de *dificuldade de*, relacional).
+> - **Angra dos Reis (2019 · ID 261873759 · Gab D):** preposição *de* exigida por termo **posterior** em *"prática esportiva de que todos necessitam"* (*necessitar de*).
+> - **Angra dos Reis (2019 · ID 261173140 · Gab C):** preposição *de* exigida por termo **posterior** em *"cana de açúcar, de que vem a cachaça"* (*vir de*).
+> - **SEFAZ-RO (2017 · ID 51114220 · Gab C):** preposição *de* **gramatical/relacional** em *"luzes indicadoras de direção"* (complemento nominal de *indicadoras*).
+> - **SEPOG-RO (2017 · ID 938950169 · Gab A):** preposição *de* **gramatical/relacional** em *"construção de moradias"* (complemento nominal).
+
+> [!info]- Ponte
+> [[P1 - Língua Portuguesa#Regência e crase]] e [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]].
+
+### Pronomes: classificação, emprego e armadilhas FGV
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **As 6 classes de pronomes e regras normativas essenciais (PDF 4, cap. 4.2):**
+
+| Classe | Núcleo normativo | Armadilha FGV de prova |
+| --- | --- | --- |
+| **Pessoais (retos × oblíquos)** | Retos (*eu, tu, ele...*) = sujeito; oblíquos átonos (*o/a/os/as* = OD; *lhe/lhes* = OI ou **posse**); oblíquos tônicos (*mim, ti, si, comigo, consigo*) exigem preposição | **Para eu fazer** (sujeito de infinitivo) × **para mim** (IBGE 2021); **oblíquo com valor possessivo** (*"nos estraga a saúde"* = nossa saúde — AL-RO 2018); *ele/ela/nós/vós* preposicionados podem ser OD/OI (AL-RO 2026) |
+| **Tratamento** | Concordam **sempre na 3ª pessoa** (*Vossa Excelência está...*, pronome possessivo *seu/sua*, nunca *vosso*); *Vossa* (com quem se fala) × *Sua* (de quem se fala) | *Vossa Santidade* = só Papa; *Vossa Excelência* = altas autoridades (PC-MG 2025); *a gente* é informal para a FGV (DPE-RJ 2018) |
+| **Possessivos** | *meu, teu, seu, nosso, vosso* | **Jurisprudência FGV (AL-RO 2026):** *"valor real de posse"* exige **propriedade literal/patrimonial/tangível** (*meus bens*), não relação afetiva/abstrata (*meu pai, minha dor*) |
+| **Demonstrativos** | *este/esta/isto* (catáfora / presente / perto do falante); *esse/essa/isso* (anáfora / passado recente / perto do ouvinte); *aquele* (distância temporal/espacial/textual); **`o/a/os/as` antes de `que/de`** = pronome demonstrativo (*= aquele/aquilo*) | Distinguir **`o` demonstrativo** (*"o que faz o verso"* — SJC 2026; *"o que requer tempo"* — AL-RO 2026) de **`o` pessoal oblíquo** (*"os velhacos o empregam"* — TJ-RJ 2026) |
+| **Indefinidos** | *algum, nenhum, todo, outro, muito, pouco, certo, vários, qualquer, alguém, ninguém, tudo, nada*; **`mais` e `menos` antes de substantivo são pronomes indefinidos** (*mais dinheiro*, *menos disposição* — MP-SP 2023, BANESTES 2023) | *todo o* (= inteiro) × *todo* (= qualquer); *algum* posposto = sentido negativo (*pessoa alguma*); **entendimento FGV (PBH 2024):** *ele* não deve retomar *alguém* (referente vago) |
+| **Relativos** | *que, quem, o qual, cujo, onde, quanto*; **preposição exigida pelo termo posterior vem ANTES do relativo** (*"o artista a quem se entregou"* — TJ-RJ 2026) | *cujo* indica posse, concorda com o **possuído** e **nunca** admite artigo após (CAGE-RS 2025, TJ-RS 2020); *onde* só para **lugar físico** (*conversa onde* ❌ — Manaus 2021); *quem* absoluto sem antecedente (BANESTES 2023) |
+| **Interrogativos** | *que, quem, qual, quanto* em perguntas diretas ou **indiretas** (sem `?`, com intenção interrogativa — TJ-RN 2023, PGM Niterói 2023) | Diferenciar perguntas fechadas (sim/não) × abertas (explicação) e conversão direta → indireta |
+
+> [!tip]- Lupa: 5 assinaturas da FGV em Pronomes (incl. bateria 2026)
+> 1. **`o` demonstrativo × `o` pessoal oblíquo (TJ-RJ 2026, SJC 2026, AL-RO 2026):** se puder trocar por *aquele(a)/aquilo*, é **demonstrativo** (*"o que faz..."*); se substituir objeto direto de verbo sem relativo seguinte, é **pessoal oblíquo** (*"os velhacos o empregam"*).
+> 2. **Infinitivo com palavra negativa aceita ênclise (ALERJ 2026):** *"Não pode **chamar-se** realmente de língua..."* está correto (com infinitivo, a ênclise continua facultativa mesmo havendo *não*).
+> 3. **Pronome possessivo com "valor real de posse" (AL-RO 2026):** procure propriedade jurídica/patrimonial concreta, não posse figurada.
+> 4. **`mais` / `menos` antes de substantivo (MP-SP 2023, BANESTES 2023):** classe diferente de advérbio → são **pronomes indefinidos**.
+> 5. **Preposição antes do relativo (AL-RO 2026, TJ-RJ 2026):** confira a regência do verbo/nome da oração adjetiva (*entregar-se a* → *a quem*).
+
+> [!example]- Questões FGV — Pronomes (PDF 4, caps. 4.2 e 4.3 — 42 questões FGV distintas, incl. 15 de 2026)
+> - **Bateria 2026 (15 questões inline deduplicadas):**
+>   - **AL-RO (2026 · Gab C):** retomada por pronome relativo *que* em *"A vida que a gente vive..."* (nas demais, por pronome pessoal).
+>   - **AL-RO (2026 · Gab B):** emprego correto do pronome relativo com preposição exigida (e sem preposição indevida).
+>   - **TJ-RJ (2026 · Gab E):** único *"o"* que **não** é demonstrativo — em *"os velhacos o empregam"*, é pronome pessoal oblíquo átono (OD).
+>   - **Pref. SJC (2026 · Gab C):** *"o"* demonstrativo (= *aquele*) em *"O maior suspiro é o que faz o verso mais belo"*.
+>   - **AL-RO (2026 · Gab E):** retomada de *"outros"* envolvendo pronome **do caso reto** (*eles*), não apenas oblíquos (*lhes/deles*).
+>   - **AL-RO (2026 · Gab A):** em *"todo adulador vive à custa de quem o escuta"*, *adulador* é retomado pelo oblíquo *o* (não pelo relativo *quem*).
+>   - **AL-RO (2026 · Gab E):** pronome possessivo com **valor real de posse** (propriedade tangível/concreta — jurisprudência FGV).
+>   - **AL-RO (2026 · Gab A):** retomada por pronome **indefinido** (*"Os acessórios eletrônicos... todos"*).
+>   - **AL-RO (2026 · Gab C):** emprego de *aquele* em *"aquele voluntarioso autodidata"* motivado pela **distância temporal**.
+>   - **AL-RO (2026 · Gab D):** erro na indicação do referente de *aquela* (entre oficina e loja, *esta* = loja [mais próximo], *aquela* = oficina [mais distante]).
+>   - **AL-RO (2026 · Gab C):** retomada por pronome **demonstrativo** (*"o molho de carne, o [= aquilo] que requer..."*), não pessoal.
+>   - **TJ-RJ (2026 · Gab E):** emprego correto do relativo com regência em *"O artista a quem se entregou o prêmio"*.
+>   - **TJ-RJ (2026 · Gab C):** substituição adequada de *"isso"* por *"Essa opção"* retomando a escolha de não se casar.
+>   - **ALERJ (2026 · Gab B):** colocação pronominal correta em *"Não pode chamar-se..."* (verbo no infinitivo admite ênclise mesmo com *não*).
+>   - **AL-RO (2026 · Gab C):** substituição adequada por pronome pessoal reto preposicionado em posição correta.
+> - **Bateria 2017–2025 (27 questões comentadas):**
+>   - **CAGE-RS (2025 · ID 4001926772 · Gab A):** união de frases com *cujo* sem artigo (*"Comprei um casaco... cujo preço foi alto"*).
+>   - **TCE-PI (2025 · ID 4001924804 · Gab C):** advérbio *lá* sem antecedente textual (referência exofórica/dêitica).
+>   - **PC-MG (2025 · ID 4001943665 · Gab E):** *Vossa Excelência* = altas autoridades (*Vossa Santidade* = só Papa).
+>   - **TJ-RJ (2024 · ID 4001639107 · Gab D):** em *"tudo o que ganho"*, *que* é relativo retomando *o* demonstrativo (não pronome pessoal).
+>   - **Pref. BH (2024 · ID 4001515652 · Gab D):** entendimento FGV de que *ele* (*dele*) é inadequado para retomar o indefinido *alguém*.
+>   - **DNIT (2024 · ID 4001571918 · Gab E):** retomada por advérbio (*aí* retomando *fundo das gavetas*), não por pronome.
+>   - **TJ-RN (2023 · ID 4001371355 · Gab C):** interrogativa indireta (*"...ainda não sabem quando vão instalar..."*).
+>   - **PGM Niterói (2023 · ID 4001418810 · Gab C):** conversão adequada de pergunta direta em pergunta indireta.
+>   - **TJ-RN (2023 · ID 4001366849 · Gab C):** interpretação pragmática de interrogativa fechada (*"Você tem aí A Gazeta?"* = intenção de compra).
+>   - **TJ-RN (2023 · ID 4001371364 · Gab C):** marca modernista exemplificada corretamente — pronome oblíquo solto entre verbos (*"foi se pentear"*).
+>   - **BANESTES (2023 · ID 4001333411 · Gab A):** *menos* como pronome indefinido antes de substantivo (*"menos disposição"*), diferente de advérbio.
+>   - **MP-SP (2023 · ID 4001334642 · Gab B):** *mais* como pronome indefinido antes de substantivo (*"mais dinheiro"*).
+>   - **BANESTES (2023 · ID 4001333977 · Gab D):** *quem* relativo absoluto em *"Quem compra e mente em seu bolso sente"*.
+>   - **MP-SP (2023 · ID 4001334630 · Gab A):** uso catafórico clássico de *este* (*"O melhor sinal de ser bom é este: ..."*).
+>   - **TCE-TO (2022 · ID 4001215452 · Gab A):** uso catafórico adequado de *esta* (*"Esta é a verdade: ..."*).
+>   - **MP-GO (2022 · ID 4001032797 · Gab E):** *neste momento* indica o momento em que o leitor lê o texto (não o da escrita).
+>   - **IBGE (2021 · ID 4001015416 · Gab A):** *todos* em *"Medo todos têm"* refere-se tanto aos covardes quanto aos corajosos.
+>   - **Pref. Manaus (2021 · ID 4001046679 · Gab C):** erro no uso de *onde* sem lugar físico (*"a conversa onde você se aborreceu"*).
+>   - **Pref. Manaus (2021 · ID 4001050256 · Gab D):** *esta* catafórico anunciando *"má alimentação"*.
+>   - **IBGE (2021 · ID 4001015438 · Gab E):** frase correta *"foi de encontro ao muro"* (colisão); erro na A: *"para mim sair"* ❌ (*para eu sair*).
+>   - **TJ-RS (2020 · ID 554419349 · Gab C):** união com *cujo* (*"calças de lã na Europa, cujo preço foi baixo"*).
+>   - **TJ-RS (2020 · ID 554355503 · Gab B):** demonstrativo adequado (*"esse que você está comprando"* = perto do ouvinte; erro na A invertendo *este/aquele*).
+>   - **TJ-RS (2020 · ID 554336534 · Gab B):** substituição por oblíquo com alteração fonética (*"vou revendê-lo"*).
+>   - **Angra dos Reis (2019 · ID 260547189 · Gab A):** *-las* retomando *"as coisas"*.
+>   - **DPE-RJ (2018 · ID 62126859 · Gab E):** afirmação incorreta — *"a gente"* não equivale perfeitamente a *"nós"* em registro/concordância.
+>   - **AL-RO (2018 · ID 64864631 · Gab C):** pronome pessoal oblíquo com valor possessivo (*"nos estraga a saúde"*).
+>   - **CM Salvador (2017 · ID 264330276 · Gab E):** *isso* e *dessa* ligam-se anaforicamente a elementos já citados.
+
+> [!info]- Ponte
+> [[P1 - Língua Portuguesa#Colocação pronominal]], [[P1 - Língua Portuguesa#O Pronome "o" como Demonstrativo Anafórico e Pronomes Substantivos]] e [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]].
+
+### Verbos: tempos, modos, valores semânticos e imperativo (FGV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Valores semânticos do Modo Indicativo (PDF 5, caps. 5.3 e 5.9):**
+
+| Tempo verbal | Núcleo semântico | Usos cobrados pela FGV |
+| --- | --- | --- |
+| **Presente** | Fato no momento da fala | Verdade atemporal (*"A água ferve a 100 °C"*), hábito/rotina, futuro próximo, **presente histórico** (*"Em 1908, nasce o mito"* — atualidade) |
+| **Pretérito perfeito simples** | Ação concluída no passado | Sucessão de ações pontuais acabadas (*observei / verifiquei / abandonei* — MP-RJ 2019) |
+| **Pretérito perfeito composto** | `ter/haver (pres.) + particípio` | Ação iniciada no passado que **se prolonga/repete até o presente** (*"tem provocado"* — CM Caruaru 2015) |
+| **Pretérito imperfeito** | Passado contínuo / inacabado | Ação **habitual/repetida e duradoura** no passado (Florianópolis 2014); ação durativa interrompida por pontual; ação planejada não realizada (*"eu pretendia..."*) |
+| **Pretérito mais-que-perfeito** | Terminação `-ra` ou `tinha/havia + particípio` | Fato **anterior a outro fato passado** (*"Ela já terminara quando os pais chegaram"* — TJ-RN 2023) |
+| **Futuro do presente** | Fato posterior à fala | Certeza futura ou dúvida/hipótese no presente |
+| **Futuro do pretérito (`-ria`)** | Futuro em relação a marco passado | Ação passada vista como futura (*"o conflito que abalaria..."* — DPE-RJ 2018); **hipótese/possibilidade/incerteza** (IBGE 2026, AMAZUL 2026); **polidez** (*Poderia me ajudar?*); jamais equivale a futuro do presente (*dariam* ≠ *aliviarão* — Salvador 2019) |
+
+- **Modo Subjuntivo (dúvida, hipótese, desejo — PDF 5, caps. 5.4 e 5.9):**
+  - **Presente:** *que eu faça / estude* (possibilidade presente/futura; contrasta com certeza do indicativo: *alunos que estudam* × *alunos que estudem*).
+  - **Pretérito imperfeito (`-sse`):** *se eu pudesse / fizesse* (condição/desejo correlacionado ao futuro do pretérito `-ria`).
+  - **Futuro (`-r`):** *quando eu fizer / vir / vier / puser / tiver* (ação eventual futura, correlacionada ao futuro do presente `-rá` — IBGE 2026). ⚠️ **Teste Futuro do Subjuntivo × Infinitivo (Cuiabá 2015, DPE-MT 2014):** troque pelo verbo **fazer** — se couber **fizer**, é **futuro do subjuntivo** (*quando chegar = quando fizer*); se couber **fazer**, é **infinitivo** (*para chegar = para fazer*).
+- **Modo Imperativo e Uniformidade de Tratamento (PDF 5, caps. 5.5 e 5.9):**
+  - **Imperativo negativo:** 100% copiado do **presente do subjuntivo** (*não fales tu, não fale você, não falemos nós, não faleis vós, não falem vocês*).
+  - **Imperativo afirmativo:** `tu` e `vós` vêm do **presente do indicativo SEM `-s`** (*bebes → bebe tu*; *bebeis → bebei vós*; exceções: **`sê tu / sede vós`** — jamais *sejai*!, TJ-PI 2015; *faze/faz tu*, *conduze/conduz tu*); demais pessoas (`você, nós, vocês`) vêm do **presente do subjuntivo**.
+  - **Uniformidade de tratamento:** não misturar 2ª pessoa (*tu / te / teu / -s*) com 3ª pessoa (*você / se / seu / lhe*): *"Participe e traga teus amigos"* ❌ (CM Caruaru 2015); *"Não pretendas... do que lhe convém"* ❌ (MP-RJ 2019); *"Sê feliz com os teus"* → *"Seja feliz com os seus"* ✅ (SEFAZ-MT 2023).
+- **Verbos de ligação (verbos de estado / relacionais — IBGE 2026):** 5 matizes de estado — permanente (*ser*), continuado (*continuar, permanecer*), transitório (*estar, andar*), mudança (*ficar, tornar-se, virar*), aparente (*parecer*). ⚠️ *Ser* no passado não vira estado temporário.
+
+> [!example]- Questões FGV — Emprego de Tempos, Modos e Imperativo (PDF 5, cap. 5.10 — 23 questões)
+> - **MPU (2025 · ID 4002106157 · Gab E):** erro de futuro do subjuntivo em *"Se você dizer"* (correto: **disser**; distrator trazia *requerer*, jamais *requiser*).
+> - **MP-RJ (2025 · ID 4002130666 · Gab A):** explicação incorreta sobre gerúndio *"chegou falando grosso"* — indica ação **simultânea**, não posterior.
+> - **MP-RJ (2025 · ID 4002130663 · Gab E):** emprego **não recomendável** do gerúndio por expressar ação posterior (*"votam nas eleições examinando o desempenho dos votados"*).
+> - **CGE-PB (2024 · ID 4001544977 · Gab C):** erro em *"se entretessem"* (correto: **entretivessem**, derivado de *ter*) e regência de *auxiliar* (*lhes* em vez de *os*); *intervindo* é particípio correto de *intervir*.
+> - **TJ-RJ (2024 · ID 4001639105 · Gab B):** frase injuntiva que denota **ordem** direta (*"Chega de homenagens. Eu quero o dinheiro"*).
+> - **TJ-RN (2023 · ID 4001366872 · Gab E):** substituição adequada do verbo genérico *dizer* (*"disse a origem"* = *explicou*).
+> - **TJ-RN (2023 · ID 4001366870 · Gab A):** substituição adequada de *haver* (*"Sobre o banco havia três meninas"* = *aboletavam-se*).
+> - **TJ-RN (2023 · ID 4001371351 · Gab D):** problema argumentativo de apresentar uma possibilidade (*seria controlado / poderia ser entregue*) como certeza.
+> - **PGM Niterói (2023 · ID 4001418804 · Gab E):** único uso preciso do verbo *fazer* (*"Os carpinteiros fizeram um banco"*); demais pediam verbos específicos (*cumpriram, interpretaram*).
+> - **PGM Niterói (2023 · ID 4001418779 · Gab C):** verbo vicário *fazer* + *isso* substituindo verbo/oração anterior.
+> - **TJ-RN (2023 · ID 4001371356 · Gab B):** mais-que-perfeito indicando anterioridade no passado (*"Ela já terminara os exercícios quando os pais chegaram"*).
+> - **PGM Niterói (2023 · ID 4001418736 · Gab B):** conversão de 2ª para 3ª pessoa no imperativo (*"Nunca roubes... Procura"* → *"Nunca roube... Procure"*).
+> - **Pref. Salvador (2019 · ID 329088222 · Gab D):** incorreto igualar futuro do pretérito (*dariam alívio* = hipótese) a futuro do presente (*aliviarão* = certeza).
+> - **Angra dos Reis (2019 · ID 256836210 · Gab C):** conversão 2ª → 3ª pessoa (*"Sê... não o sejas contigo"* → *"Seja... seja... com você"*).
+> - **MP-RJ (2019 · ID 62123071 · Gab E):** sequência de ações pontuais acabadas no pretérito perfeito (*observei / verifiquei / abandonei*).
+> - **MP-RJ (2019 · ID 62129511 · Gab C):** falha de uniformidade de tratamento em *"Não pretendas [2ª]... do que lhe [3ª] convém"*.
+> - **DPE-RJ (2018 · ID 62123219 · Gab A):** futuro do pretérito (*abalaria*) expressando ação passada vista como futura em relação a marco anterior.
+> - **BANESTES (2018 · ID 1476914861 · Gab E):** forma inexistente *reavejo* (*reaver* é defectivo — não tem 1ª pessoa do sing. do pres. do ind.).
+> - **Pref. Cuiabá (2015 · ID 1490623115 · Gab E):** distinção futuro do subjuntivo (*"quando chegar"* = *quando fizer*) × infinitivo.
+> - **CM Caruaru (2015 · ID 1196788771 · Gab C):** erro de mistura de tratamento em *"Participe [3ª] e traga teus [2ª] amigos!"*.
+> - **CM Caruaru (2015 · ID 1169555278 · Gab C):** pretérito perfeito composto (*"tem provocado"*) = ação iniciada no passado que continua no presente.
+> - **TJ-RJ (2014 · ID 1709469656 · Gab C):** substituição precisa de verbo + advérbio (*"distinguir claramente"* = *identificar*).
+> - **Pref. Florianópolis (2014 · ID 1484186021 · Gab A):** pretérito imperfeito indicando ação **repetida e duradoura** no passado.
+
+> [!info]- Ponte
+> `SEFAZ-MG 2023 Q3` (no topo de `## Morfologia e classes de palavras`) e [[P1 - Língua Portuguesa#Correlação dos Tempos e Modos Verbais]].
+
+### Formas nominais, particípios abundantes e verbos irregulares
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Formas nominais (PDF 5, caps. 5.6 e 5.9):**
+  - **Infinitivo pessoal × impessoal:** pessoal tem sujeito (⚠️ **estar no singular não torna o infinitivo impessoal**: *"É importante **ele** estudar"* é **pessoal**!); impessoal não tem sujeito determinado e deixa a ação vaga/não personalizada (DPE-MT 2014). Em locuções verbais, só o auxiliar flexiona.
+  - **Gerúndio:** expressa ação contínua/simultânea (IBGE 2019) e 4 circunstâncias adverbiais — **tempo** (*Chegando ao banco...*), **condição** (*Lavando a louça, deixo...*), **modo/meio** (*utilizando os recursos* — IBGE 2016) e **causa** (*Estudando por anos, passou*). ⚠️ **Evitar na FGV:** gerúndio de **posterioridade** (MP-RJ 2025, AL-GO 2026) e **gerundismo** (*"vamos estar fazendo"* — CAGE-RS 2025).
+  - **Particípio abundante (`TER/HAVER` = regular `-do` × `SER/ESTAR` = irregular — PDF 5, cap. 5.9):** ⚠️ **`vindo`** é simultaneamente gerúndio e particípio de *vir* (*"tinham vindo"* = particípio, SEDUC-PE 2015).
+
+| Infinitivo | Regular (`ter / haver`) | Irregular (`ser / estar`) | Infinitivo | Regular (`ter / haver`) | Irregular (`ser / estar`) |
+| --- | --- | --- | --- | --- | --- |
+| **Aceitar** | aceitado | aceito | **Fritar** | fritado | frito |
+| **Acender** | acendido | aceso | **Imprimir** | imprimido | impresso |
+| **Afligir** | afligido | aflito | **Limpar** | limpado | limpo |
+| **Assentar** | assentado | assento | **Misturar** | misturado | misto |
+| **Corrigir** | corrigido | correto | **Morrer** | morrido | morto |
+| **Encher** | enchido | cheio | **Pagar** | pagado | pago |
+| **Entregar** | entregado | entregue | **Submeter** | submetido | submisso |
+| **Expressar** | expressado | expresso | **Suspender** | suspendido | suspenso |
+| **Extinguir** | extinguido | extinto | **Tingir** | tingido | tinto |
+| **Fixar** | fixado | fixo | **Vagar** | vagado | vago |
+
+- **Verbos irregulares, derivados e defectivos campeões (PDF 5, caps. 5.8 e 5.9):**
+  - **`-IAR` × `-EAR`:** `-IAR` são regulares (*criar → crio*), **exceto MARIO** (*Mediar, Ansiar, Remediar, Incendiar, Odiar* → *medeio, anseio, odeio*); `-EAR` são irregulares (*passear → passeio, passeie*).
+  - **As 7 bases do subjuntivo/perfeito que mais derrubam:**
+    1. **Ter e derivados** (*manter, reter, deter, conter, entreter* — ⚠️ *abater* NÃO é derivado de *ter*!): `tive-` → *se entretivessem, quando tiver* (CGE-PB 2024).
+    2. **Pôr e derivados** (*compor, impor, supor, propor*): `puse-` → *se puser, quando supuséssemos*.
+    3. **Ver e derivados** (*prever, rever, antever*): `vi-` → *quando eu vir, se eu visse*.
+    4. **Vir e derivados** (*intervir, convir, advir, provir*): `vie-` → *quando eu vier, se eu viesse*; particípio/gerúndio = **intervindo**.
+    5. **Prover × Provir:** **prover** (providenciar) segue *ver* só no presente (*provejo, provê*) e é **regular** nos demais (*proveu, se provesse*); **provir** (originar-se) segue *vir* em tudo (*proveio, se proviesse*).
+    6. **Requerer:** *requeiro* (pres.), *requereu* (perf.), *se requeresse / quando requerer* (subj. — jamais *requiser*!).
+    7. **Precaver / Reaver (defectivos):** *precaver* só tem `nós/vós` no pres. ind. e **não tem pres. subj.** (*precaveu, se precavesse*); *reaver* segue *haver* só nas formas com **`v`** (*reavemos, reouve, se reouvesse* — jamais *reavejo*!).
+  - **Verbos pronominais** (*queixar-se, arrepender-se, suicidar-se*): o `se` é parte integrante (PIV), **não** voz passiva (*"O sol nunca se põe"* ≠ voz passiva pronominal — TJ-RJ 2024).
+
+> [!example]- Questões FGV — Formas Nominais, Verbos Irregulares e Vozes (PDF 5, caps. 5.8, 5.12 e 5.13 — 30 questões, incl. 10 de 2026)
+> - **Bateria 2026 (10 questões inline em `5.13`):**
+>   - **IBGE (2026 · Gab A):** futuro do pretérito *"haveriam de ter / haveria de ser"* indicando possibilidade/hipótese desejada.
+>   - **TJ-RJ (2026 · Gab Errado):** em Epicuro (*"quando somos... quando a morte vem, já não somos"*), *vem* (presente) é correto e não precisa virar *vier*.
+>   - **IBGE (2026 · Gab E):** conversão correta da ativa para passiva analítica (*"apresentaram"* → *"foram apresentadas pelos estados..."*).
+>   - **TJ-RS (2026 · Gab B):** conversão correta ativa → passiva (*"A mais bela conquista que o homem já fez é o cavalo"* → *"O cavalo é a mais bela conquista já feita pelo homem"*).
+>   - **IBGE (2026 · Gab D):** identificação de **verbo de estado** (verbo de ligação).
+>   - **IBGE (2026 · Gab B):** correlação verbal clássica *"Quando a distância **for** menor, eu **irei** a pé"*.
+>   - **AL-GO (2026 · Gab B):** substituição precisa do verbo universal *pôr* (*"se pôs debaixo da mesa"* = *se enfiou*).
+>   - **AL-GO (2026 · Gab D):** gerúndio empregado inadequadamente por indicar posterioridade (antes/depois) em vez de simultaneidade.
+>   - **AMAZUL (2026 · Gab A):** futuro do pretérito (*"ninguém me perdoaria o vício"*) reforçando possibilidade/hipótese.
+>   - **TJ-RS (2026 · Gab A):** par com dois tipos diferentes de voz passiva (passiva sintética VTD + *se* × passiva analítica *ser* + particípio).
+> - **Formas Nominais (`5.12`, 9 questões):**
+>   - **PGM Niterói (2023 · ID 4001418765 · Gab E):** único par válido de particípio abundante — *abstrair: abstraído / abstrato* (*escrevido* não existe; *progresso* é substantivo).
+>   - **TJ-RS (2020 · ID 555851880 · Gab B):** substituição por particípio adequado (*"que está sobre duas rochas"* → *construído*).
+>   - **IBGE (2019 · ID 4001347795 · Gab C):** gerúndio adequado indicando continuidade/simultaneidade (*"Repreendeu a torcida, condenando as ofensas"*).
+>   - **MP-RJ (2016 · ID 572405217 · Gab B):** identificação correta do valor semântico do gerúndio em contexto.
+>   - **IBGE (2016 · ID 1454359035 · Gab A):** gerúndio *"utilizando os recursos de informática"* = **meio/instrumento**.
+>   - **SEDUC-PE (2015 · ID 1018280703 · Gab C):** *"Os professores tinham vindo"* — **particípio** (tempo composto), não gerúndio.
+>   - **TJ-PI (2015 · ID 1634578955 · Gab E):** erro crasso no imperativo de *ser* (*"sejai vós"* ❌; correto: **sede vós**).
+>   - **DPE-MT (2014 · ID 4001347862 · Gab B):** *"se unir forças"* = **futuro do subjuntivo** (teste: *se fizer*), não infinitivo.
+>   - **DPE-MT (2014 · ID 4001347873 · Gab A):** infinitivo impessoal (*"usar água da chuva..."*) serve para **não personalizar as ações**.
+> - **Classificação e Vozes (`5.8` + `5.13`, 11 questões):**
+>   - **MPU (2025 · ID 4002106154 · Gab B):** apassivação sintética de *"Dá-lhes o dinheiro necessário!"* → *"Dá-se-lhes o dinheiro necessário"*.
+>   - **CAGE-RS (2025 · ID 4001926776 · Gab D):** eliminação do vício do **gerundismo** (*"vamos estar fazendo"*).
+>   - **TJ-RJ (2024 · ID 4001639104 · Gab E):** *"O sol nunca se põe no mesmo lugar"* **não** é voz passiva pronominal (sem agente/sentido passivo).
+>   - **SEFAZ-MT (2023 · ID 4001361243 · Gab E):** conversão correta 2ª → 3ª pessoa (*"Sê feliz com os teus"* → *"Seja feliz com os seus"*; *entreter* → *entreteve*).
+>   - **CM Taubaté (2022 · ID 4001216775 · Gab B):** conversão correta para passiva analítica em frase de Machado de Assis.
+>   - **CGU (2021 · ID 4000999903 · Gab D):** única frase em que *fazer* **não** é verbo vicário (*"fazer a redação"* = verbo pleno).
+>   - **IBGE (2019 · ID 4001349095 · Gab E):** passiva analítica sem agente (*"Foi observada a criação..."*) → ativa com sujeito indeterminado na 3ª p. pl. (*"Observaram a criação..."*).
+>   - **DPE-RJ (2018 · ID 62126821 · Gab C):** única voz passiva com **agente da passiva expresso** (*"pelas crianças"*).
+>   - **DPE-RJ (2018 · ID 62127067 · Gab A):** erro ao apassivar verbo intransitivo (*"acorda"* → *"é acordado"* ❌).
+>   - **DPE-RJ (2018 · ID 62127166 · Gab A):** erro na passiva sintética por incluir agente da passiva (*"Far-se-ão as inscrições pelos candidatos"* ❌).
+>   - **TJ-SC (2018 · ID 1659361281 · Gab B):** identificação de estrutura passiva / particípio (*"estão destinados"*).
+
+> [!info]- Ponte
+> [[P1 - Língua Portuguesa#Concordância nominal e verbal]] (`### Acentos Diferenciais Vigentes e Extintos`: *tem/têm, vem/vêm, mantém/mantêm*) e [[P1 - Língua Portuguesa#Transposição de Vozes Verbais na Reescrita]].
 
 ## Concordância nominal e verbal
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -765,6 +1587,19 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
   1. <mark>Impedimento sintático:</mark> verbos sem objeto direto (intransitivos, ligação e transitivos indiretos) não admitem conversão passiva (*"Gosto de café"* ❌ não vira passiva).
   2. <mark>Impedimento semântico:</mark> verbos que indicam posse (*ter*), existência (*haver* impessoal), medida de massa (*pesar*) ou semântica passiva (*levar um soco, tomar um susto, sofrer*) rejeitam transposição passiva (*"Tive um cão"* ❌ não vira *"um cão foi tido por mim"*).
 
+- **Locução Verbal × Tempo Composto (PDF 6, cap. 6.3):**
+  - **Tempo composto = `TER / HAVER` + particípio:** na **voz ativa**, o particípio **não flexiona** (*"Elas têm estudado"*); na **voz passiva analítica**, o particípio **concorda em gênero e número** com o sujeito paciente (*"A missão havia sido realizada"* — o tempo composto se mantém na transposição).
+  - **Quadro dos tempos compostos:** **Indicativo** — *tenho feito* (pret. perf. composto: ação que se repete até o presente), *tinha/havia feito* (mais-que-perfeito composto = *fizera* — TJ-BA 2014), *terei feito* (fut. pres. composto), *teria feito* (fut. pret. composto — Cuiabá 2015); **Subjuntivo** — *que eu tenha feito*, *se eu tivesse feito*, *quando eu tiver feito*.
+  - **Contagem de orações e pegadinhas:** locução verbal e tempo composto valem por **1 só verbo / 1 oração** (mesmo sujeito!). ⚠️ **Exceções que formam 2 orações ou não são tempo composto:** (1) verbos causativos/sensitivos com **sujeitos distintos** (*"Deixe entrar a vida"* — *você* deixa / *a vida* entra = **2 orações**, SEDUC-PE 2015); (2) `ter` (= possuir) + particípio-adjetivo/predicativo (*"tem pendurado na parede diversos diplomas"*).
+
+> [!example]- Questões FGV — Locução Verbal, Tempo Composto e Correlação (PDF 6, caps. 6.5–6.6 — 6 questões)
+> - **PC-AM (2021 · ID 4001011943 · Gab E):** **simultaneidade** de ações expressa pelo gerúndio em *"Sorrindo, João guardou as fotos na gaveta"* (demais indicavam sucessividade).
+> - **DPE-RJ (2018 · ID 62127120 · Gab E):** única frase inteiramente formal (*"Sempre que podemos, nós os visitamos"*; *"a gente"* é informal para a FGV).
+> - **TJ-SC (2018 · ID 1662189099 · Gab prel. A · anulada):** conversão de discurso indireto para discurso direto (*"todo mundo vai rir de mim..."*).
+> - **SEDUC-PE (2015 · ID 1018107894 · Gab E):** *"Deixe entrar a vida..."* **não** é locução verbal (são 2 orações com sujeitos diferentes: *você* e *a vida*).
+> - **Pref. Cuiabá (2015 · ID 1491910406 · Gab D):** correlação de tempos compostos — *se tivesse dado* (mais-que-perfeito do subjuntivo) → *teria ficado* (futuro do pretérito composto).
+> - **TJ-BA (2014 · ID 1458210593 · Gab B):** equivalência do mais-que-perfeito simples *houvera* = *tinha havido / havia havido*.
+
 > [!quote]- Resumo da aula: Correlações essenciais e conversão de vozes (LDI Correlação Verbal e Vozes Verbais, p. 8, 21–22, 24)
 > Para resolver as questões de reescrita, o que importa é a dupla: conjunção + tempo da subordinada -> tempo da principal. Se você estudasse, passaria. Nunca "se estudasse, passará" nem "se estudar, passaria". Caso você estude, passará; com "caso", a prova espera o presente do subjuntivo, não o futuro: "caso você estudar" é a forma que a banca aponta como erro. Pedi que viesse (errado: "pediu que sejam revistos"). Na conversão, o verbo SER assume o tempo e o modo do verbo original, que vai para o particípio: atira -> é atirado; atirou -> foi atirado; atirava -> era atirado; tem atirado -> tem sido atirado. A voz passiva pressupõe um paciente recebendo efeitos; verbos de posse (ter), existência (haver) ou semântica passiva (levar, sofrer) não aceitam transposição: "tive um cachorro" não vira "um cachorro foi tido".
 
@@ -775,3 +1610,38 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Concordância nominal e verbal]] (L332) e [[P1 - Língua Portuguesa#Sintaxe]] (L426).
+
+
+### Critérios FGV de reescritura: correção gramatical × sentido × coerência
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra operacional (PDF 13, cap. 13.4):** **Sentido ≠ Coerência ≠ Correção gramatical.**
+  - Mudança de sentido **não** gera necessariamente incoerência nem erro gramatical: trocar *"estudaram **e** não jogaram"* por *"estudaram, **mas** não jogaram"*, ou trocar oração adjetiva **restritiva** por **explicativa**, altera o sentido mantendo coerência e gramática.
+  - Quebra de **coerência** exige contradição lógica interna ou contra a realidade (*"Comprei um carro caro porque estava com pouco dinheiro"*).
+- **Checklist FGV de 2 eixos:**
+  - **Para avaliar manutenção de SENTIDO (4 alvos):** (1) sinonímia/precisão lexical (substituição de *ter + substantivo*, locução por advérbio/adjetivo/particípio, negativa por positiva equivalente); (2) valor lógico dos conectivos (preposições e conjunções); (3) tempo e modo verbais; (4) orações adjetivas (restritiva × explicativa) e ordem de termos com mudança de escopo.
+  - **Para avaliar CORREÇÃO GRAMATICAL (6 alvos):** (1) ortografia/acentuação; (2) correlação verbal; (3) concordância verbal e nominal; (4) regência verbal e nominal (atenção à preposição antes de pronome relativo — CGM-RJ 2023); (5) crase; (6) pontuação.
+
+> [!tip]- Lupa: operações de reescritura favoritas da FGV (inclusive AFRFB 2023 Q6)
+> 1. **Nominalização de oração reduzida:** *"para enriquecer os objetos"* → *"para o enriquecimento dos objetos"* (AFRFB 2023 Q6).
+> 2. **Redução de oração adjetiva para adjetivo/particípio:** *"sentimentos que duram pouco"* → *passageiros* (DPE-RJ 2018); *"que está sobre duas rochas"* → *construído* (TJ-RS 2020).
+> 3. **Negativa → positiva equivalente:** *"não aceitou o convite"* → *declinou do convite* (TJ-RS 2020; *não avançar* ≠ *recuar*).
+> 4. **Verbo universal (`ter/fazer`) → verbo preciso:** *"não teve intenção de fugir"* → *pretendeu* (TJ-RS 2020); verbo vicário *fazer* retomando oração (TJ-CE 2019).
+
+> [!example]- Questões FGV — Reescritura (PDF 13, cap. 13.8 — 13 questões FGV distintas, incl. AFRFB 2023 Q6)
+> - **ALESC (2024 · ID 4001621568 · Gab B):** modificação estrutural inadequada em frase adversativa (*"Há sempre tempo para se dizer alguma coisa, mas não para se ficar em silêncio"*).
+> - **CGM-RJ (2023 · ID 4001371467 · Gab A):** reescritura exigindo preposição regida por termo posterior antes do pronome relativo.
+> - **AFRFB (2023 · ID 4001335866 · Q6 · Gab D):** identificação correta da operação de reescritura (em A, *"para enriquecer"* → *"para o enriquecimento"* era transformação de oração reduzida em substantivo/nominalização).
+> - **PGM Niterói (2023 · ID 4001371480 · Gab A):** segunda frase funciona para **reformular o enunciado** anterior (paráfrase: *"acabar com as guerras"* = *"fazer desaparecer os conflitos armados"*).
+> - **IBGE (2021 · ID 4001015418 · Gab B):** única reescritura que **altera o sentido** — trocar *"melhores"* por *"menos bons"* inverte a comparação para o antônimo.
+> - **TJ-RS (2020 · ID 555851880 · Gab B):** substituição de oração adjetiva por particípio adequado (*"que está sobre duas rochas"* → *construído*; em A, *embaixo das águas* = *submerso*).
+> - **TJ-RS (2020 · ID 555821720 · Gab E):** *ter + substantivo* → verbo preciso (*"não teve intenção de fugir"* → *pretendeu*; também aparece no PDF 14).
+> - **TJ-RS (2020 · ID 555773168 · Gab E):** negativa → positiva equivalente (*"não aceitou o convite"* → *declinou do convite*).
+> - **TJ-RS (2020 · ID 555740910 · Gab D):** substituição de segmento por advérbio adequado (*"Mesmo sem estudo realizou a tarefa a contento"* → *intuitivamente*).
+> - **Pref. Salvador (2019 · ID 328797139 · Gab B):** equivalência semântica *"No final de cada livro"* = *"após a leitura de cada livro"*.
+> - **TJ-CE (2019 · ID 272787855 · Gab C):** verbo vicário *fazer* + *isso* substituindo oração anterior (*"Decidiu viajar e fez isso rapidamente"*).
+> - **DPE-RJ (2018 · ID 62123065 · Gab D):** oração adjetiva → adjetivo preciso (*"que duram pouco"* → *passageiros*; *que sempre dure* ≠ *efêmero*).
+> - **COMPESA (2016 · ID 230600289 · Gab B):** única inversão de termos que **preserva o sentido** — *"Entender tudo é perdoar tudo"* ↔ *"Perdoar tudo é entender tudo"* (equivalência simétrica).
+
+> [!info]- Ponte
+> [[P1 - Língua Portuguesa#Coesão, coerência]], [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]] e [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q6]].

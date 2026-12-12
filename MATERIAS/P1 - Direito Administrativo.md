@@ -2338,6 +2338,11 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 - Aplica-se <span class="g-comp">também aos Poderes Legislativo e Judiciário da União</span>, <span class="g-cond">quando no desempenho de função administrativa</span> (art. 1º, § 1º).
 - **Órgão** é a unidade de atuação que integra a estrutura da Administração (direta ou indireta); **entidade** é a unidade de atuação **dotada de personalidade jurídica**; **autoridade** é o servidor ou agente com **poder de decisão** (art. 1º, § 2º, I a III).
 - O art. 2º lista 11 princípios (legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência). O parágrafo único traz 13 critérios do processo. Destaques do parágrafo único: <span class="g-cond">vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei</span> (II); <span class="g-cond">vedada a promoção pessoal</span> de agentes ou autoridades (III); <span class="g-cond">vedadas obrigações, restrições e sanções além do estritamente necessário</span> (VI); <span class="g-cond">proibição de cobrança de despesas processuais, ressalvadas as previstas em lei</span> (XI); <mark style="background:#fff88f">impulsão de ofício</mark> (XII); <span class="g-cond">vedada a aplicação retroativa de nova interpretação</span> (XIII).
+- **Aplicação subsidiária a Estados e Municípios (Súmula 633/STJ):** embora a Lei 9.784/1999 seja federal, aplica-se **subsidiariamente** aos Estados e Municípios — inclusive quanto ao prazo decadencial de 5 anos — quando inexistir norma local específica; no DF, aplica-se por lei distrital própria (Lei 2.834/2001). Também alcança TCU e MPU no exercício de função administrativa (PDF 20, p. 4–5).
+- **Verdade material e instrumentalidade das formas:** pela **verdade material**, a Administração tem o poder-dever de produzir provas (inclusive após a fase instrutória, se relevantes) sem ficar restrita ao que as partes alegarem; pela **instrumentalidade das formas**, o vício de forma que não causa prejuízo e atinge a finalidade é sanável (PDF 20, p. 11, 21 e 76–77).
+
+> [!quote]- Texto literal: Súmula 633 do STJ (PDF 20, p. 5 e 47)
+> **Súmula 633 (STJ):** "A Lei n. 9.784/1999, especialmente no que diz respeito ao prazo decadencial para a revisão de atos administrativos no âmbito da Administração Pública federal, pode ser aplicada, de forma subsidiária, aos estados e municípios, se inexistente norma local e específica que regule a matéria."
 
 Esquema do PDF (p. 9): como o cursinho separa os princípios do processo. É a classificação do professor, não texto de lei.
 
@@ -2375,8 +2380,24 @@ Esquema do PDF (p. 9): como o cursinho separa os princípios do processo. É a c
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#- Princípios Fundamentais (art. 1º a 4º);]]: os princípios da CF; a lei federal repete e detalha os do processo.
 > - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: o erro #4099196 (IBAM) foi nos arts. 2º e 3º desta lei.
+> - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: processo específico (art. 69), em que a Lei 9.784 se aplica apenas subsidiariamente.
+> - [[P2 - Legislação Aduaneira#Exigência do crédito no processo aduaneiro: remessa ao PAF (RA, arts. 768 e 769)]]: ponte com o PAF federal (Decreto 70.235/1972).
 > [!example]- Cobrado em prova (FGV, questão do PDF Estratégia, Lei 8.112 Parte 3)
 > - FGV, TRF3 2025 Juiz Federal → certa: interpretar a norma da forma que melhor garanta o fim público, **vedada a aplicação retroativa de nova interpretação**; erradas: a Lei 9.784 como norma geral pelo art. 22, I, da CF; competência indelegável em qualquer caso; consulta pública que dá, por si, a condição de interessado (gab. B, p. 73–74).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Processo Administrativo)
+> - FGV, TJ-MS 2024 (Analista Judiciário) → princípio que distingue o processo administrativo do judicial (instaurar, impulsionar e rever de ofício, em oposição à inércia): **oficialidade** (gab. B, p. 59–60).
+> - FGV, TJ-CE 2019 (Técnico Judiciário) → certa: proibição de cobrança de despesas processuais, ressalvadas as previstas em lei (art. 2º, p.u., XI); erradas: permitir renúncia de competência, vedar qualquer sigilo, vedar impulsão de ofício e permitir retroatividade de nova interpretação (gab. A, p. 72–73).
+> - FGV, MP-AL 2018 (Técnico) → formulário padronizado por **entidade** administrativa (art. 1º, § 2º, II): unidade da administração direta ou indireta **dotada de personalidade jurídica** (gab. E, p. 74).
+> - FGV, TJ-AL 2017 (Técnico Judiciário) → certa: gratuidade ressalvadas despesas em lei (art. 2º, p.u., XI); erradas: obrigatoriedade de advogado no PAD (SV 5), retroatividade de nova interpretação, vedação de impulsão de ofício e vedação absoluta de sigilo (gab. E, p. 74–76).
+> - FGV, CM Salvador 2017 (Legislativo) → servidor lavra certidão em vez de termo de informação sem prejuízo e atingindo a finalidade: **instrumentalidade das formas** (vício sanável) (gab. D, p. 76–77).
+> - FGV, INEA-RJ 2013 (Administrador) → critérios do art. 2º, p.u.: objetividade/vedação à promoção pessoal (III), adequação meios-fins (VI) e impulsão de ofício (XII) — todos corretos (gab. E, p. 83–84).
+> - FGV, MP-MS 2013 (Analista) → definições do art. 1º, § 2º: órgão e entidade corretos; **autoridade** exige **poder de decisão**, não basta ser "qualificado para a função administrativa" (gab. C, p. 84).
+> - FGV, TJ-AM 2013 (Analista Judiciário) → critérios do art. 2º, p.u. (III e V) + boa-fé/urbanidade estendidas pela banca ao administrador via princípio da moralidade (gab. E, p. 84–85).
+> - FGV, SEFAZ-RJ 2011 (Analista de Controle Interno) → adequação entre meios e fins, vedada medida superior à estritamente necessária (art. 2º, p.u., VI): **proporcionalidade** (gab. C, p. 87–88).
+> - FGV, ALE-MA 2013 (Técnico) → identificar critérios do art. 2º, p.u. (V e II) × dado do requerimento inicial do art. 6º, II (identificação do interessado não é critério do art. 2º) (gab. A, p. 89–90).
+> - FGV, ALMT 2013 (Técnico Legislativo) → apenas princípios aplicáveis ao processo administrativo: **verdade material, oficialidade e informalismo procedimental** (afasta verdade formal, inércia e formalismo rígido) (gab. B, p. 91–92).
+> - FGV, SEFAZ-RJ 2011 (Analista de Controle Interno) → vedação à aplicação retroativa de nova interpretação pela assessoria jurídica (art. 2º, p.u., XIII): **segurança jurídica** (gab. B, p. 92–93).
 
 
 ### Direitos, deveres, início e interessados (arts. 3º a 10)
@@ -2386,6 +2407,7 @@ Esquema do PDF (p. 9): como o cursinho separa os princípios do processo. É a c
 - <span class="g-cond">É vedada a recusa imotivada de recebimento de documentos</span>; o servidor deve **orientar** o interessado a suprir falhas (art. 6º, p.u.). Os órgãos devem ter **modelos padronizados** para pretensões equivalentes (art. 7º). Pedidos de vários interessados com conteúdo e fundamentos idênticos podem ir em **um só requerimento**, salvo preceito legal em contrário (art. 8º).
 - São **interessados** (art. 9º, p. 15): quem inicia o processo como titular de direitos ou interesses individuais, ou por representação; quem não o iniciou mas pode ser **afetado** pela decisão; as organizações e associações representativas (direitos e interesses **coletivos**); as pessoas ou associações legalmente constituídas (direitos ou interesses **difusos**).
 - São **capazes** os maiores de <span class="g-num">dezoito anos</span>, salvo previsão especial em ato normativo próprio (art. 10).
+- **Exceção à Súmula Vinculante 5 (STF):** embora a falta de advogado no PAD não ofenda a CF, a SV 5 **não se aplica** aos procedimentos disciplinares para apurar **falta grave de preso** em estabelecimento prisional — como está em jogo o direito de liberdade (progressão de regime), exige-se advogado constituído ou defensor público (PDF 20, p. 15).
 
 Quadro: direitos do administrado (art. 3º) × deveres (art. 4º), item a item.
 
@@ -2431,6 +2453,9 @@ Quadro: direitos do administrado (art. 3º) × deveres (art. 4º), item a item.
 >
 > Art. 10. São capazes, para fins de processo administrativo, os maiores de dezoito anos, ressalvada previsão especial em ato normativo próprio.
 
+> [!quote]- Texto literal: Súmula Vinculante 5 do STF (PDF 20, p. 15 e 46)
+> **Súmula Vinculante 5:** "A falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição."
+
 > [!tip]- Lupa: direitos do administrado e quem é interessado
 > **A ideia em uma frase:** a lei garante ao administrado ser ouvido **antes** de a Administração decidir, e define quem tem o direito de participar do processo.
 >
@@ -2446,6 +2471,11 @@ Quadro: direitos do administrado (art. 3º) × deveres (art. 4º), item a item.
 > - [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]]: a SV 5 (falta de defesa técnica por advogado no PAD não ofende a Constituição) combina com o advogado facultativo do art. 3º, IV.
 > - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: erros #4099196 e #2502984 (IBAM), nos arts. 3º, 6º p.u. e 9º.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Processo Administrativo)
+> - FGV, TRF1 2024 (Técnico Judiciário) → certa: vedada a recusa imotivada de recebimento de documentos, devendo o servidor orientar o interessado a suprir falhas (art. 6º, p.u.); erradas: vedar início de ofício, vedar requerimento oral, proibir formulários padronizados e exigir requerimento individual em pedidos idênticos (gab. E, p. 52–53).
+> - FGV, Câmara dos Deputados 2024 (Analista Legislativo — Direito Tributário) → legitimados como interessados mesmo se quem iniciou desistir: quem pode ser afetado pela decisão (art. 9º, II) e as organizações/associações representativas de interesses coletivos (art. 9º, III) (gab. D, p. 58–59).
+> - FGV, CM Caruaru 2015 (Analista Legislativo) → deveres do administrado (art. 4º): expor os fatos conforme a verdade e proceder com lealdade, urbanidade e boa-fé; o item III tirou o "não" de "não agir de modo temerário" (gab. B, p. 79–80).
+
 ### Competência, delegação e avocação (arts. 11 a 17)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
@@ -2460,6 +2490,8 @@ Quadro: direitos do administrado (art. 3º) × deveres (art. 4º), item a item.
 - O ato de delegação e sua revogação são **publicados no meio oficial**. Deve especificar matérias e poderes, limites, duração, objetivos e recurso cabível, podendo ressalvar o exercício da atribuição. É <mark style="background:#fff88f">revogável a qualquer tempo</mark>. A decisão por delegação diz que é delegada e <span class="g-comp">considera-se editada pelo delegado</span> (art. 14).
 - **Avocação** (art. 15): <span class="g-cond">excepcional</span>, por motivos relevantes justificados, **temporária**, de competência de órgão **hierarquicamente inferior**.
 - Os órgãos divulgam publicamente a localização das sedes (art. 16). Sem competência legal específica, o processo começa perante a autoridade de **menor grau hierárquico** com competência para decidir (art. 17).
+- **Avocação de competência exclusiva é ilegal:** mesmo havendo subordinação hierárquica, não se admite avocação quando a lei atribuiu competência **exclusiva** ao órgão inferior (PDF 20, p. 69–70).
+- **Características gerais da competência:** **imprescritível** (não se perde pela inércia), **irrenunciável** (art. 11) e **improrrogável** (a prática reiterada por quem não é competente não a transfere) (PDF 20, p. 73–74).
 
 Quadro: delegação × avocação.
 
@@ -2509,6 +2541,13 @@ Quadro: delegação × avocação.
 > - [[P1 - Direito Administrativo#- Poderes da Administração.]]: delegação e avocação decorrem da hierarquia administrativa.
 > - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: o erro #3337899 (IBAM) envolveu o art. 13 desta lei, que veda a delegação de atos normativos, decisão de recursos e competência exclusiva.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Processo Administrativo)
+> - FGV, PGM Macaé 2024 (Procurador) → delegação horizontal (mesmo nível hierárquico) é lícita (art. 12); o ato de delegação especifica matérias, limites, duração, objetivos e recurso cabível (art. 14, § 1º); erradas: revogação pelo delegado, delegar decisão de recurso (art. 13, II) e atribuir a decisão ao delegante (art. 14, § 3º) (gab. A, p. 51–52).
+> - FGV, SES-MT 2024 (Administrador Hospitalar) → todas vedam a delegação (art. 13, **CE-NO-RA**): competência exclusiva, decisão de recursos administrativos e atos normativos (gab. D, p. 66–67).
+> - FGV, CGU 2021 (Técnico Federal) → ministro avocando matéria de **competência exclusiva** de superintendente: **ilegal**, pois mesmo havendo hierarquia não cabe avocação de competência exclusiva do subordinado (gab. E, p. 69–70).
+> - FGV, TJ-SC 2018 (Analista Administrativo) → características gerais da competência: **imprescritibilidade, irrenunciabilidade e improrrogabilidade** (gab. C, p. 73–74).
+> - FGV, FIOCRUZ 2010 (Assistente Técnico) → requisitos da avocação (art. 15): excepcionalidade, relevância, motivação e transitoriedade; **não** inclui **perenidade** (gab. A, p. 87).
+
 ### Impedimento e suspeição (arts. 18 a 21)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -2516,6 +2555,7 @@ Quadro: delegação × avocação.
 - Quem incorre em impedimento <span class="g-cond">deve comunicar o fato e abster-se de atuar</span>; a **omissão** do dever de comunicar é <mark style="background:#fff88f">falta grave</mark> para fins disciplinares (art. 19).
 - <mark style="background:#fff88f">Suspeição</mark> (art. 20): **amizade íntima** ou **inimizade notória** com algum dos interessados ou com seus cônjuges, companheiros, parentes e afins até o terceiro grau. É **arguida** (não é automática).
 - O **indeferimento** da alegação de suspeição cabe recurso, **sem efeito suspensivo** (art. 21).
+- **Natureza da presunção:** o impedimento gera **presunção absoluta** de incapacidade (dever de declarar-se impedido); a suspeição gera **presunção relativa** (sanável se não for arguida oportunamente) (PDF 20, p. 19).
 
 Quadro: impedimento × suspeição.
 
@@ -2552,6 +2592,12 @@ Quadro: impedimento × suspeição.
 > [!info]- Ponte
 > - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: o erro #2926827 (IBAM) incluía o art. 18, I.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Processo Administrativo)
+> - FGV, ALESC 2024 (Analista Legislativo) → cônjuge que atuou como perito gera **impedimento** (art. 18, II); inimizade notória com interessado gera **suspeição** (art. 20) (gab. C, p. 60–61).
+> - FGV, SES-MT 2024 (Administrador Hospitalar) → servidor que atuou como perito em etapa anterior está **impedido**: deve comunicar o fato à autoridade competente e abster-se de atuar (art. 18, II, e art. 19) (gab. B, p. 64–65).
+> - FGV, TCE-BA 2013 (Agente Público) → reconhecer as três hipóteses de impedimento do art. 18 (interesse direto/indireto; perito/testemunha/representante até 3º grau; litígio judicial ou administrativo) (gab. E, p. 80–81).
+> - FGV, TJ-AM 2013 (Analista Judiciário) → impedimento (art. 18, II: perito/testemunha/representante até 3º grau); as demais alternativas descreviam os legitimados do art. 9º e a capacidade do art. 10 (gab. A, p. 85–87).
+
 ### Atos, intimação e instrução (arts. 22 a 47)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -2563,6 +2609,7 @@ Quadro: impedimento × suspeição.
 - A intimação traz seis itens: identificação do intimado e do órgão; finalidade; data, hora e local; se deve comparecer pessoalmente ou por representante; <span class="g-cond">informação de que o processo continua independentemente do comparecimento</span>; fatos e fundamentos legais (§ 1º).
 - Antecedência mínima de <span class="g-prazo">três dias úteis</span> (§ 2º). Pode ser por ciência no processo, via postal com aviso de recebimento, telegrama ou outro meio que dê certeza da ciência; para interessados **indeterminados, desconhecidos ou de domicílio indefinido**, <span class="g-cond">publicação oficial</span> (§§ 3º e 4º).
 - A intimação feita sem observar a lei é **nula**, mas <mark style="background:#fff88f">o comparecimento do administrado supre a falta ou irregularidade</mark> (§ 5º). O desatendimento **não** importa reconhecimento da verdade dos fatos, **nem** renúncia a direito (art. 27). São objeto de intimação os atos que imponham deveres, ônus, sanções ou restrição a direitos e atividades (art. 28).
+- **Intimação por edital é excepcional (STJ, MS 27.227/DF, 27/10/2021):** frustrada a tentativa de entrega postal, a Administração deve buscar outro meio idôneo que assegure a certeza da ciência, reservando a publicação oficial **somente** para interessado indeterminado, desconhecido ou com domicílio indefinido (PDF 20, p. 70–71).
 
 **Instrução (arts. 29 a 47, p. 32 a 43)**
 - A instrução ocorre de ofício ou por impulsão do órgão, sem prejuízo de o interessado propor provas (art. 29). Os atos que exijam a atuação dos interessados fazem-se do modo **menos oneroso** para eles (§ 2º). São <span class="g-cond">inadmissíveis as provas obtidas por meios ilícitos</span> (art. 30).
@@ -2677,6 +2724,9 @@ Quadro: prazos da lei, do início à decisão do recurso (confira cada dispositi
 >
 > Art. 47. O órgão de instrução que não for competente para emitir a decisão final elaborará relatório indicando o pedido inicial, o conteúdo das fases do procedimento e formulará proposta de decisão, objetivamente justificada, encaminhando o processo à autoridade competente.
 
+> [!quote]- Texto literal: STJ, MS 27.227/DF (27/10/2021, como transcrito no PDF 20, p. 71)
+> "5. Nas hipóteses em que a tentativa de entrega da notificação pelos Correios é frustrada, cabe à Administração buscar outro meio idôneo para provar, nos autos, 'a certeza da ciência do interessado', reservando-se a publicação oficial, nos termos da lei, tão somente às hipóteses de: a) interessado indeterminado; b) interessado desconhecido; ou c) interessado com domicílio indefinido."
+
 > [!tip]- Lupa: os prazos da lei e a linha do tempo do processo
 > **A ideia em uma frase:** a lei tem muitos números parecidos (3, 5, 10, 15, 30), e a banca troca um pelo outro; o jeito de não errar é seguir a **linha do tempo** do processo.
 >
@@ -2694,12 +2744,22 @@ Quadro: prazos da lei, do início à decisão do recurso (confira cada dispositi
 > - [[ERRO DIREITO ADMINISTRATIVO#24/10]]: o erro #3364447 (art. 29 da LINDB, consulta pública facultativa para atos normativos) é outra norma, mas o mesmo tema de participação.
 > - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: erro #2926827 (art. 49: 30 dias, e não 40).
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Processo Administrativo)
+> - FGV, TJ-RR 2024 (Analista Judiciário) → certa: devem ser objeto de intimação os atos que imponham deveres, ônus, sanções ou restrição a direitos/atividades (art. 28); erradas: coisa julgada material administrativa, extinção obrigatória pela desistência (art. 51, § 2º), irrecorribilidade/efeito suspensivo como regra e diferimento da ampla defesa para o Judiciário (gab. E, p. 49–51).
+> - FGV, SES-MT 2024 (Administrador Hospitalar) → certa: interessados desconhecidos ou com domicílio indefinido são intimados por publicação oficial (art. 26, § 4º); erradas: antecedência de 10 dias (são 3 dias úteis), desatendimento importar verdade dos fatos (art. 27) e comparecimento não suprir nulidade (art. 26, § 5º) (gab. B, p. 61–62).
+> - FGV, CVM 2024 (Analista) → certa: atraso de laudo técnico obrigatório leva a solicitar laudo a outro órgão de capacidade equivalente (art. 43); erradas: multa pelo não atendimento do art. 40 (é arquivamento), parecer em 10 dias (são 15, art. 42), intimação de prova com 5 dias úteis (são 3, art. 41) e manifestação final em 15 dias (são 10, art. 44) (gab. A, p. 67–68).
+> - FGV, CGU 2021 (Auditor Federal) → jurisprudência do STJ (MS 27.227/DF): frustrada a entrega postal, a Administração busca outro meio idôneo para provar certeza da ciência, reservando a publicação oficial somente a interessado indeterminado, desconhecido ou de domicílio indefinido (gab. D, p. 70–71).
+> - FGV, MP-RJ 2019 (Oficial) → certa: art. 28 (atos que impõem deveres, ônus, sanções ou restrição); erradas: antecedência de 15 dias úteis, revelia no desatendimento, comparecimento não suprir nulidade e intimação pessoal como regra (gab. E, p. 71–72).
+> - FGV, ALERJ 2016 (Procurador) → certa: consulta pública motivada em assunto de interesse geral, antes da decisão e sem prejuízo à parte (art. 31); erradas: comparecimento dar condição de interessado, audiência pública taxativa e consulta obrigatória a pedido (gab. E, p. 78–79).
+> - FGV, Senado Federal 2011 (Técnico Legislativo) → pede a incorreta: "o desatendimento da intimação importa o reconhecimento da verdade dos fatos e a renúncia a direito" — o art. 27 diz exatamente o contrário (gab. B, p. 93–94).
+
 ### Decisão e motivação (arts. 48 a 50)
 - [ ] status [dom:: 0] [peso:: 2]
 
 - A Administração tem o <mark style="background:#fff88f">dever de explicitamente emitir decisão</mark> nos processos e sobre solicitações ou reclamações, em matéria de sua competência (art. 48, PDF p. 43). Concluída a instrução, decide em até <span class="g-prazo">30 dias</span>, prorrogáveis por **igual período**, expressamente motivados (art. 49).
 - Devem ser **motivados**, com os fatos e fundamentos jurídicos (art. 50, p. 44), os atos que: neguem, limitem ou afetem direitos ou interesses; imponham ou agravem deveres, encargos ou sanções; decidam concurso ou seleção pública; dispensem ou declarem a inexigibilidade de licitação; decidam recursos; decorram de reexame de ofício; deixem de aplicar jurisprudência firmada ou discrepem de pareceres, laudos, propostas e relatórios oficiais; ou importem anulação, revogação, suspensão ou convalidação de ato.
 - A motivação deve ser <span class="g-cond">explícita, clara e congruente</span> e **pode consistir em declaração de concordância com fundamentos de pareceres anteriores**, que passam a integrar o ato (§ 1º). Em assuntos da mesma natureza, pode-se usar meio mecânico que reproduza os fundamentos, se não prejudicar direito ou garantia (§ 2º). Decisões de órgãos colegiados, comissões ou orais têm a motivação em **ata** ou termo escrito (§ 3º).
+- A concordância com fundamentos de pareceres, informações, decisões ou propostas anteriores (art. 50, § 1º) é chamada pela doutrina de **motivação *aliunde*** (PDF 20, p. 32).
 
 > [!quote]- Texto literal: arts. 48 a 50 (Lei 9.784/1999, PDF p. 43 e 44)
 > Art. 48. A Administração tem o dever de explicitamente emitir decisão nos processos administrativos e sobre solicitações ou reclamações, em matéria de sua competência.
@@ -2722,6 +2782,60 @@ Quadro: prazos da lei, do início à decisão do recurso (confira cada dispositi
 > [!info]- Ponte
 > - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: o art. 49 foi o erro de prazo de 29/09 (#2926827).
 
+### Decisão coordenada (arts. 49-A a 49-G)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Instituída pela **Lei 14.210/2021** no âmbito da Administração Pública **federal**, a **decisão coordenada** é a instância interinstitucional ou intersetorial que atua de forma compartilhada para simplificar o processo mediante participação concomitante das autoridades decisórias e dos responsáveis pela instrução técnico-jurídica (art. 49-A, § 1º; PDF 20, p. 25–26).
+- **Requisitos cumulativos (art. 49-A, caput):** decisão que exija a participação de <mark style="background:#fff88f">3 (três) ou mais setores, órgãos ou entidades</mark>, sempre que: (I) for justificável pela **relevância da matéria**; e (II) houver **discordância que prejudique a celeridade** do processo decisório (PDF 20, p. 26).
+- **Vedações (art. 49-A, § 6º):** <span class="g-cond">não se aplica</span> aos processos administrativos de **licitação**, relacionados ao **poder sancionador**, ou em que estejam envolvidas **autoridades de Poderes distintos** (PDF 20, p. 27).
+- **Princípios e responsabilidade:** obedece à **legalidade, eficiência e transparência**, com simplificação do procedimento e **concentração das instâncias decisórias** (art. 49-A, § 5º); **não exclui a responsabilidade originária** de cada órgão ou autoridade envolvida (art. 49-A, § 4º) (PDF 20, p. 28–29).
+- **Ouvintes (art. 49-B):** os legitimados do art. 9º podem habilitar-se como **ouvintes**; a participação (que pode incluir **direito a voz**) é deferida por <mark style="background:#fff88f">decisão irrecorrível</mark> da autoridade responsável pela convocação (PDF 20, p. 29). ⚠️ Pegadinha: a decisão é **irrecorrível**, não recorrível.
+- **Procedimento (arts. 49-D a 49-G):** participantes intimados na forma da Lei 9.784 (art. 49-D); cada órgão/entidade elabora documento específico sobre sua competência e precedentes (art. 49-E); **dissenso** deve ser manifestado **durante as reuniões**, de forma fundamentada e com propostas de solução/alteração, vedada matéria estranha à convocação (art. 49-F); conclusão consolidada em **ata** (6 itens do art. 49-G, incluindo a decisão de cada órgão em sua competência; fundamentação complementável até a assinatura da ata, § 1º), publicada **por extrato no DOU** com indicação do local do inteiro teor (PDF 20, p. 28–30).
+
+Quadro: decisão coordenada — quando cabe × quando é vedada.
+
+| Cabe (art. 49-A, caput) | Vedada (art. 49-A, § 6º) |
+| --- | --- |
+| **3 ou mais** setores, órgãos ou entidades federais | Processos administrativos de **licitação** |
+| Relevância da matéria **e** discordância prejudicial à celeridade | Processos relacionados ao **poder sancionador** |
+| Mantém a responsabilidade originária de cada órgão (§ 4º) | Envolvendo **autoridades de Poderes distintos** |
+
+> [!quote]- Texto literal: art. 49-A (Lei 9.784/1999, como transcrito no PDF 20, p. 26, 28, 56, 64 e 69)
+> Art. 49-A. No âmbito da Administração Pública federal, as decisões administrativas que exijam a participação de 3 (três) ou mais setores, órgãos ou entidades poderão ser tomadas mediante decisão coordenada, sempre que:
+> I - for justificável pela relevância da matéria; e
+> II - houver discordância que prejudique a celeridade do processo administrativo decisório.
+> § 1º Para os fins desta Lei, considera-se decisão coordenada a instância de natureza interinstitucional ou intersetorial que atua de forma compartilhada com a finalidade de simplificar o processo administrativo mediante participação concomitante de todas as autoridades e agentes decisórios e dos responsáveis pela instrução técnico-jurídica, observada a natureza do objeto e a compatibilidade do procedimento e de sua formalização com a legislação pertinente.
+> [...]
+> § 4º A decisão coordenada não exclui a responsabilidade originária de cada órgão ou autoridade envolvida.
+> § 5º A decisão coordenada obedecerá aos princípios da legalidade, da eficiência e da transparência, com utilização, sempre que necessário, da simplificação do procedimento e da concentração das instâncias decisórias.
+> § 6º Não se aplica a decisão coordenada aos processos administrativos:
+> I - de licitação;
+> II - relacionados ao poder sancionador; ou
+> III - em que estejam envolvidas autoridades de Poderes distintos.
+
+> [!warning]- Pendência de conferência no Planalto (arts. 49-B a 49-G)
+> O PDF 20 parafraseia os arts. 49-B a 49-G (e indica "art. 49-G, § 13" na p. 30), sem transcrever a redação literal integral deles. Conferir o texto oficial consolidado da Lei 9.784/1999 no Planalto antes de fechar a literalidade desses artigos.
+
+> [!tip]- Lupa: decisão coordenada (erro #3544438)
+> **A ideia em uma frase:** quando **3 ou mais** órgãos federais precisam decidir juntos um tema relevante e há impasse travando o processo, a lei cria uma mesa conjunta para destravar sem apagar a responsabilidade de cada órgão.
+>
+> **O passo a passo:**
+> 1. Conte os órgãos/setores/entidades: **3 ou mais** (2 não basta).
+> 2. Elimine as 3 proibições (**Li-San-Po**): **li**citação, poder **san**cionador e **Po**deres distintos.
+> 3. Interessados do art. 9º podem entrar como **ouvintes** (com possível direito a voz), por decisão **irrecorrível** de quem convocou.
+> 4. Ao final, lavra-se **ata** (publicada por extrato no DOU), mas cada órgão continua respondendo pela decisão da sua competência.
+>
+> **O erro clássico:** trocar **3 ou mais** por "2 ou mais" (FGV EPE 2024), dizer que a decisão que defere o ouvinte é **recorrível** (erro #3544438 de 24/10 — é **irrecorrível**), dizer que cabe em qualquer processo ou que exclui a responsabilidade originária.
+
+> [!info]- Ponte
+> - [[ERRO DIREITO ADMINISTRATIVO#24/10]]: erro #3544438 (FCC TRF4 2025) — decisão coordenada, habilitação de ouvintes por decisão **irrecorrível** (art. 49-B).
+> - [[P1 - Direito Administrativo#Direitos, deveres, início e interessados (arts. 3º a 10)]]: rol dos legitimados do art. 9º que podem habilitar-se como ouvintes.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Processo Administrativo)
+> - FGV, EPE 2024 (Advogado) → erro no item I: exigiu "dois ou mais" setores/órgãos/entidades (são **três ou mais**, art. 49-A, caput); certos os princípios (§ 5º) e as três vedações (§ 6º) (gab. D, p. 55–56).
+> - FGV, SES-MT 2024 (Administrador Hospitalar) → certa: decisão coordenada quando houver discordância prejudicial à celeridade; as demais alternativas eram as três vedações do § 6º (Poderes distintos, licitação, poder sancionador) (gab. D, p. 63–64).
+> - FGV, TJDFT 2022 (Técnico Judiciário) → atuação compartilhada de três órgãos federais: **decisão coordenada**, não aplicável a certos processos (art. 49-A, § 6º); não exclui responsabilidade originária (§ 4º) (gab. B, p. 68–69).
+
 ### Desistência e extinção (arts. 51 e 52)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -2741,6 +2855,7 @@ Quadro: prazos da lei, do início à decisão do recurso (confira cada dispositi
 - [ ] status [dom:: 0] [peso:: 2]
 
 O art. 54 (decadência de 5 anos) e a lupa de prazos já estão em [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]. Aqui fica o texto literal dos três artigos, para consulta.
+- **Prescrição de fundo de direito em trato sucessivo (Tema 1410/STJ, REsp 2.228.837-MA, 07/05/2026; Súmula 85/STJ):** <mark style="background:#fff88f">a prescrição do fundo de direito depende de negativa expressa do direito reclamado</mark>, em **ato normativo de efeito concreto** ou **ato administrativo formalizado com ciência ao servidor**; a simples omissão/inércia em implantar vantagem em folha não inicia a prescrição do fundo de direito, atingindo apenas as parcelas vencidas antes do quinquênio anterior à ação (PDF 20, p. 47–48).
 
 > [!quote]- Texto literal: arts. 53 a 55 (Lei 9.784/1999, PDF p. 49 a 51)
 > Art. 53. A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.
@@ -2751,9 +2866,28 @@ O art. 54 (decadência de 5 anos) e a lupa de prazos já estão em [[P1 - Direit
 >
 > Art. 55. Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração.
 
+> [!quote]- Texto literal: Tema 1410/STJ (07/05/2026) e Súmula 85/STJ (PDF 20, p. 47)
+> **REsp 2.228.837-MA (STJ, 1ª Seção, Tema 1410, 07/05/2026):** "1. Nas relações jurídicas de trato sucessivo em que a Fazenda Pública figure como devedora, a prescrição do fundo de direito depende da negativa expressa do direito reclamado, em ato normativo de efeito concreto ou ato administrativo formalizado e com ciência ao servidor. 2. A inércia do Município de Estreito-MA em implantar adicional por tempo de serviço, na forma do art. 288 da Lei Municipal n. 7/1990, em folha de pagamento, não deu início ao prazo de prescrição do fundo de direito."
+>
+> **Súmula 85 (STJ):** "Nas relações jurídicas de trato sucessivo em que a Fazenda Pública figure como devedora, quando não tiver sido negado o próprio direito reclamado, a prescrição atinge apenas as prestações vencidas antes do qüinqüênio anterior à propositura da ação."
+
+> [!tip]- Lupa: prescrição das parcelas × prescrição do fundo de direito (Tema 1410/STJ)
+> **A ideia em uma frase:** se a Administração apenas **se omite** em pagar um benefício mensal previsto em lei, o servidor perde só as parcelas anteriores aos últimos 5 anos; o direito em si (fundo de direito) só começa a prescrever depois de uma **negativa formal**.
+>
+> **O passo a passo:**
+> 1. Pergunte se a Administração **negou expressamente** o benefício (por ato normativo de efeito concreto ou ato administrativo formalizado com ciência ao servidor).
+> 2. **Não negou (mera omissão/inércia):** aplica-se a Súmula 85 e o Tema 1410/STJ — o fundo de direito **não** prescreveu; prescrevem apenas as parcelas vencidas há mais de 5 anos.
+> 3. **Negou expressamente:** a partir da ciência da negativa (ou publicação do ato normativo concreto) correm 5 anos; passados 5 anos, prescreve o **fundo de direito** (perde tudo, inclusive parcelas futuras). *(Exemplo do PDF 20, p. 48: lei de março/2025 cria benefício; sem negativa formal, ação em 2033 cobra os últimos 5 anos, sem prescrição do fundo de direito.)*
+>
+> **O erro clássico:** contar o prazo de 5 anos do fundo de direito a partir da vigência da lei ou da simples omissão em implantar o pagamento em folha.
+
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: art. 54 (5 anos, salvo má-fé), autotutela e Súmula 473 do STF.
 > - [[P1 - Direito Administrativo#- Ato administrativo e fatos da administração pública.]]: a anulação e a revogação como formas de extinção do ato.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Processo Administrativo)
+> - FGV, TJ-SC 2024 (Analista Administrativo) → servidor pagou R$ 30 mil por certidão falsa para incorporar vantagem: comprovada a **má-fé**, não se consuma a decadência quinquenal do art. 54, ainda que passados mais de 5 anos do primeiro pagamento (gab. A, p. 57).
+> - FGV, TRT-12 2017 (Técnico Judiciário) → ato praticado por supervisor em matéria de competência do diretor (vício sanável de competência): pode ser **convalidado por ratificação**, com efeitos *ex tunc*, se não houver lesão ao interesse público nem prejuízo a terceiros (art. 55) (gab. D, p. 77–78).
 
 ### Recurso administrativo e revisão (arts. 56 a 65)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2766,6 +2900,9 @@ O art. 54 (decadência de 5 anos) e a lupa de prazos já estão em [[P1 - Direit
 - **Decisão do recurso** (art. 64): o órgão pode confirmar, modificar, anular ou revogar, total ou parcialmente, a decisão, se a matéria for de sua competência. Se puder decorrer **gravame** para o recorrente, ele é **cientificado** para alegar antes da decisão.
 - Se o STF **acolhe reclamação por violação de súmula vinculante**, a autoridade prolatora e o órgão do recurso são cientificados e devem **adequar as futuras decisões** em casos semelhantes, sob pena de responsabilização pessoal cível, administrativa e penal (art. 64-B).
 - **Revisão do processo com sanção** (art. 65): a qualquer tempo, a pedido ou de ofício, com **fatos novos ou circunstâncias relevantes** que justifiquem a inadequação da sanção. <mark style="background:#fff88f">Da revisão não pode resultar agravamento da sanção</mark> (p.u.).
+- A ressalva "salvo exigência legal" do art. 56, § 2º, perdeu aplicação prática com a **Súmula Vinculante 21**: é inconstitucional exigir depósito ou arrolamento prévios de dinheiro ou bens para admissibilidade de recurso administrativo (PDF 20, p. 34).
+- **Prazo próprio × impróprio:** o prazo de <span class="g-prazo">10 dias</span> para recorrer é **próprio (preclusivo)** — fora do prazo o recurso não é conhecido; o prazo de <span class="g-prazo">30 dias</span> para decidir o recurso é **impróprio** — decidir fora do prazo não anula a decisão, sujeitando o agente apenas a eventual responsabilização funcional (PDF 20, p. 35).
+- A reclamação ao STF por violação de súmula vinculante em ato administrativo exige o **esgotamento das vias administrativas** (Lei 11.417/2006, art. 7º, § 1º) (PDF 20, p. 35).
 
 Esquema do PDF (p. 67): no recurso (art. 64) admite-se a *reformatio in pejus*, ou seja, a decisão que **piora** a situação do recorrente, desde que ele seja cientificado para alegar; na revisão da sanção (art. 65, p.u.) **não** se admite agravamento.
 
@@ -2826,6 +2963,9 @@ Quadro: recurso administrativo, o que a banca troca.
 > Art. 65. Os processos administrativos de que resultem sanções poderão ser revistos, a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos ou circunstâncias relevantes suscetíveis de justificar a inadequação da sanção aplicada.
 > Parágrafo único. Da revisão do processo não poderá resultar agravamento da sanção.
 
+> [!quote]- Texto literal: Súmula Vinculante 21 do STF (PDF 20, p. 34)
+> **Súmula Vinculante 21:** "É inconstitucional a exigência de depósito ou arrolamento prévios de dinheiro ou bens para admissibilidade de recurso administrativo."
+
 > [!tip]- Lupa: o caminho do recurso administrativo
 > **A ideia em uma frase:** o recurso sobe por etapas curtas, com prazos curtos, e em regra **não paralisa** a decisão.
 >
@@ -2842,6 +2982,10 @@ Quadro: recurso administrativo, o que a banca troca.
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]]: a SV 21 (inconstitucional exigir depósito ou arrolamento prévios para admitir recurso administrativo) combina com o art. 56, § 2º (independe de caução, salvo exigência legal).
 > - [[ERRO DIREITO CONSTITUCIONAL#23/10]]: o erro #1768924 (PGE GO 2021) foi a reclamação ao STF contra decisão que viola a SV 56; o art. 64-B trata do efeito dessa reclamação sobre a decisão administrativa.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Processo Administrativo)
+> - FGV, TCE-BA 2013 (Agente Público) → certa: recursos hierárquicos são recebidos em regra sem efeito suspensivo (art. 61); erradas: limite de 2 instâncias (são 3), exigência de caução (SV 21), dirigir direto à autoridade superior (dirige-se à prolatora, 5 dias para reconsiderar) e não conhecimento impedir revisão de ofício (gab. A, p. 81–82).
+> - FGV, Senado Federal 2008 (Analista Legislativo) → certa: o órgão julgador pode agravar a situação do recorrente (*reformatio in pejus*), desde que o cientifique antes para alegações (art. 64, p.u.); erradas: inconstitucionalidade de lei que cobre despesas processuais, inversão da subsidiariedade do art. 69, decadência irrestrita em 5 anos sem ressalvar má-fé e intimação por publicação oficial no rol do art. 50 (gab. C, p. 82).
 
 ### Prazos, sanções e prioridade (arts. 66 a 70)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2888,8 +3032,10 @@ Quadro: art. 69-A, quem tem prioridade.
 > [!info]- Ponte
 > - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: o erro #2926827 também envolvia o art. 69-A, I (60 anos).
 
-> [!warning]- Pendência: decisão coordenada (arts. 49-A a 49-G)
-> O PDF não traz os arts. 49-A a 49-G, incluídos pela Lei 14.210/2021 (decisão coordenada, ligada ao erro #3544438 de 24/10). Falta o texto consolidado oficial; não complete por fora do PDF. Ver [[ERRO DIREITO ADMINISTRATIVO#24/10]].
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Processo Administrativo)
+> - FGV, Polícia Penal-BA 2024 (Agente Penitenciário) → prioridade na tramitação (art. 69-A): têm direito a pessoa com 60 anos (mesmo saudável), a pessoa com deficiência física e a portadora de tuberculose ativa; pessoa saudável com filho de 4 anos não entra no rol da Lei 9.784 (gab. B, p. 54–55).
+> - FGV, SES-MT 2024 (Administrador Hospitalar) → prioridade (art. 69-A): pessoa com idade igual ou superior a 60 anos; hipossuficiente, organização em defesa de direitos difusos e gestante não constam expressamente no rol da Lei 9.784 (gab. A, p. 62–63).
+
 
 ## - Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
@@ -3170,6 +3316,191 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 > [!info]- Ponte
 > Conceitos, abrangência, transparência ativa × passiva, hipóteses e graus de sigilo, informação pessoal e sanções da LAI, pelo lado da gestão, em [[P1 - Administração e Governança Pública#LAI: conceitos, abrangência e diretrizes]], [[P1 - Administração e Governança Pública#Transparência ativa × passiva, SIC e e-SIC]], [[P1 - Administração e Governança Pública#Restrição de acesso: hipóteses, graus e prazos de sigilo]] e [[P1 - Administração e Governança Pública#Informação pessoal e responsabilidades]].
 
+
+### Abrangência, diretrizes, alcance e transparência ativa (arts. 1º a 8º-B)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Lei nacional (art. 1º):** regulamenta o art. 5º, XXXIII, o art. 37, § 3º, II, e o art. 216, § 2º, da CF; aplica-se à administração direta e indireta de **todos os Poderes e esferas** (inclusive Tribunais de Contas, Ministério Público e **estatais em regime concorrencial** — empresas públicas, sociedades de economia mista e entidades controladas) (PDF 22, p. 4–5 e 8).
+- **Entidades privadas sem fins lucrativos (art. 2º):** sujeitam-se à LAI no que couber quando recebem recursos públicos (orçamento, subvenções, contrato de gestão, termo de parceria, convênios etc.) para ações de interesse público, mas a publicidade restringe-se à **parcela dos recursos públicos recebidos e à sua destinação** (PDF 22, p. 4–5). ⚠️ Concessionária de serviço público com fins lucrativos não é sujeito passivo direto do pedido de LAI (p. 135).
+- **Diretrizes (art. 3º) e transparência (art. 5º):** publicidade como preceito geral e sigilo como exceção; divulgação independente de solicitação; uso de TIC; fomento à cultura de transparência; controle social. **Publicidade** = tornar público; **transparência** (art. 5º) = franqueamento objetivo, ágil, claro e em linguagem de fácil compreensão (PDF 22, p. 8–10).
+- **Definições mais cobradas (art. 4º):** **informação** (dados, processados ou não — diferente de TI); **documento** (unidade de registro, qualquer suporte/formato); **disponibilidade** (conhecida/utilizada por autorizados); **autenticidade** (produzida, expedida, recebida ou **modificada** por determinado indivíduo/sistema — única que aceita "modificada"); **integridade** (não modificada); **primariedade** (coletada na fonte, máximo detalhamento, sem modificações) (PDF 22, p. 14–17).
+- **Alcance e limites do art. 7º (§§ 1º a 6º):**
+  - <span class="g-cond">não abrange</span> projetos de pesquisa e desenvolvimento científicos ou tecnológicos cujo sigilo seja imprescindível à segurança da sociedade e do Estado (§ 1º);
+  - informação **parcialmente sigilosa:** assegura-se a parte não sigilosa por **certidão, extrato ou cópia com ocultação** (§ 2º);
+  - **documentos preparatórios** (ex.: parecer jurídico fundamento de decisão): acesso assegurado <mark style="background:#fff88f">com a edição do ato decisório respectivo</mark> (§ 3º);
+  - negativa de acesso **sem fundamentação** sujeita o responsável às medidas disciplinares do art. 32 (§ 4º);
+  - **extravio da informação:** o interessado pode requerer à autoridade competente a **imediata abertura de sindicância** (§ 5º); o responsável pela guarda tem <span class="g-prazo">10 dias</span> para justificar e indicar testemunhas (§ 6º) (PDF 22, p. 22–23).
+- **Municípios de até 10.000 habitantes (art. 8º, § 4º):** dispensados da divulgação obrigatória na internet, mas <mark style="background:#fff88f">mantida a divulgação em tempo real da execução orçamentária e financeira</mark> (LRF, art. 73-B) (PDF 22, p. 27).
+- **Remuneração nominal de servidores (STF, ARE 652.777, Tema 483, 23/04/2015):** é legítima a publicação, inclusive em sítio eletrônico, dos nomes dos servidores e do valor dos vencimentos e vantagens pecuniárias — sem expor CPF, RG ou endereço residencial (PDF 22, p. 28).
+- **Sistema S e Conselhos Profissionais (arts. 8º-A e 8º-B):** Serviços Sociais Autônomos destinatários de contribuições ou recursos federais de contrato de gestão devem divulgar plano de cargos/salários, quantitativo por cargo e faixa **com nome do empregado e cargo**, parcelas remuneratórias/indenizatórias (inclusive jetons) e funções gratificadas (art. 8º-A); Conselhos de Fiscalização Profissional divulgam, de forma nominal e individualizada, as parcelas remuneratórias e indenizatórias dos empregados (art. 8º-B) (PDF 22, p. 28–29).
+
+> [!quote]- Texto literal: CF art. 5º, XXXIII; LAI arts. 2º, 3º, 4º (VI–IX), 6º, 7º, 8º (§ 1º), 8º-A e STF Tema 483 (PDF 22, p. 4, 8, 16, 21–22, 25 e 28)
+> **CF, art. 5º, XXXIII:** "todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado;"
+>
+> **LAI, art. 2º:** "Aplicam-se as disposições desta Lei, no que couber, às entidades privadas sem fins lucrativos que recebam, para realização de ações de interesse público, recursos públicos diretamente do orçamento ou mediante subvenções sociais, contrato de gestão, termo de parceria, convênios, acordo, ajustes ou outros instrumentos congêneres. Parágrafo único. A publicidade a que estão submetidas as entidades citadas no caput refere-se à parcela dos recursos públicos recebidos e à sua destinação, sem prejuízo das prestações de contas a que estejam legalmente obrigadas."
+>
+> **LAI, art. 4º:** "VI - disponibilidade: qualidade da informação que pode ser conhecida e utilizada por indivíduos, equipamentos ou sistemas autorizados; VII - autenticidade: qualidade da informação que tenha sido produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema; VIII - integridade: qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino; IX - primariedade: qualidade da informação coletada na fonte, com o máximo de detalhamento possível, sem modificações."
+>
+> **STF, ARE 652.777 (Tema 483, 23/04/2015):** "É legítima a publicação, inclusive em sítio eletrônico mantido pela Administração Pública, dos nomes dos seus servidores e do valor dos correspondentes vencimentos e vantagens pecuniárias."
+
+> [!info]- Ponte
+> - [[P1 - Administração e Governança Pública#LAI: conceitos, abrangência e diretrizes]]: tabela completa dos 9 conceitos do art. 4º e lupa integridade × autenticidade × primariedade.
+> - [[P1 - Administração e Governança Pública#Transparência ativa × passiva, SIC e e-SIC]]: quadro ativa × passiva e rol do Decreto 7.724/2012.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, LAI — arts. 1º a 8º-B)
+> - FGV, NAV Brasil 2026 (Analista) → divulgação espontânea no portal da transparência: diretriz de divulgação de informações de interesse público independentemente de solicitações (art. 3º, II) (gab. E, p. 12–13).
+> - FGV, ALE-RO 2026 (Analista — Relações Públicas) → requisitos dos sites (art. 8º, § 3º), à exceção de: "fornecer lista de exigências relativas aos motivos aceitáveis" (vedado pelo art. 10, § 3º) (gab. D, p. 30–31).
+> - FGV, ALE-RO 2026 (Consultor Legislativo) → projeto de pesquisa e desenvolvimento tecnológico: não pode ser acessado se o sigilo for imprescindível à segurança da sociedade e do Estado (art. 7º, § 1º) (gab. B, p. 49–50).
+> - FGV, TCE-RR 2025 (Auditor) → coletada na fonte sem modificações (**primariedade**) e não modificada em origem, trânsito e destino (**integridade**) (art. 4º, IX e VIII) (gab. A, p. 87).
+> - FGV, TCE-RR 2025 (Técnico) → coletada na fonte com máximo detalhamento: **primariedade** (art. 4º, IX) (gab. C, p. 91).
+> - FGV, TRF3 2025 (Juiz Federal) → diretrizes do art. 3º (publicidade como regra, divulgação independente de solicitação, TIC, cultura de transparência, controle social) (gab. A, p. 92).
+> - FGV, CAGE-RS 2025 (Auditor, Q1) → parcial sigilo não autoriza denegar tudo (art. 7º, § 2º); apenas item III certo (gab. A, p. 95–96).
+> - FGV, CAGE-RS 2025 (Auditor, Q2) → LAI aplica-se a estatais em regime de concorrência (art. 1º, p.u., II); apenas item III certo (gab. C, p. 96).
+> - [adaptada FGV] Pref. Niterói 2024 → divulgação independente de requerimento no site: transparência **ativa**, incluindo procedimentos licitatórios e contratos (art. 8º, § 1º, IV) (gab. B, p. 99).
+> - FGV, TJ-RR 2024 (Analista — Contabilidade) → diretriz do art. 3º, I: **publicidade** como preceito geral (gab. B, p. 100).
+> - FGV, Pref. Niterói 2024 (Analista de Políticas Públicas) → diretriz do art. 3º, I: observância da publicidade como preceito geral e do sigilo como exceção (gab. A, p. 102).
+> - FGV, Pref. Vitória 2024 (Auditor) → dever de publicação independente de requerimento na internet: transparência **ativa** (gab. A, p. 118).
+> - FGV, TCE-PA 2024 (Auditor) → associar definições do art. 4º: I. integridade; II. disponibilidade; III. autenticidade (gab. A, p. 122).
+> - FGV, DNIT 2024 (Analista, Q1) → diretriz do art. 3º, V: desenvolvimento do controle social da administração pública (gab. E, p. 128).
+> - FGV, DNIT 2024 (Analista, Q3) → definições do art. 4º (disponibilidade, autenticidade, integridade): apenas item II correto (gab. D, p. 130).
+> - FGV, DPE-RJ 2018 (Técnico Superior) → definição de **autenticidade** (art. 4º, VII: produzida, expedida, recebida ou modificada por determinado indivíduo/equipamento/sistema) (gab. B, p. 131).
+> - FGV, TRT-12 2017 (Técnico Judiciário) → avanço da LAI: definição de sigilo como exceção às regras de transparência (gab. A, p. 134).
+> - FGV, Pref. Paulínia 2016 (Procurador) → pedido de LAI dirigido diretamente a concessionária de serviço público (privada com fins lucrativos): não houve irregularidade, pois não é sujeito passivo direto do art. 1º/2º (gab. E, p. 135).
+> - FGV, IBGE 2016 (Analista, Q1) → seções de acesso à informação nos sites governamentais: **transparência ativa** (gab. D, p. 136).
+> - FGV, IBGE 2016 (Analista, Q2) → dispensados da divulgação obrigatória na internet (exceto execução orçamentária/financeira): **municípios com população de até 10.000 habitantes** (art. 8º, § 4º) (gab. D, p. 137).
+> - FGV, PGE-RO 2015 (Analista) → requisitos dos sites no art. 8º, § 3º: ferramenta de pesquisa e detalhes da estruturação das informações (gab. E, p. 137).
+> - FGV, CGE-MA 2013 (Auditor) → alcance do art. 7º, VI e VII (patrimônio, licitações, contratos, resultados de auditorias e prestações de contas) (gab. A, p. 138).
+> - FGV, Hemocentro-SP 2013 (Técnico) → correlacionar disponibilidade, integridade, primariedade e autenticidade (art. 4º, VI–IX) (gab. E, p. 139).
+> - FGV, FBN 2012 (Assistente, Q2) → diretriz do art. 3º, V: desenvolver o controle social da Administração Pública (gab. D, p. 140).
+
+### Pedido de acesso, prazos, custos e recursos (arts. 9º a 20)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **SIC e pedido (arts. 9º e 10):** o SIC atende/orienta, informa tramitação e protocoliza requerimentos (art. 9º, I). A identificação do requerente **não pode conter exigências que inviabilizem** a solicitação (art. 10, § 1º); os órgãos devem viabilizar encaminhamento de pedidos **pelos sites oficiais** (art. 10, § 2º); vedada exigência de **motivos determinantes** (art. 10, § 3º) (PDF 22, p. 33–34).
+- **Resposta, formato e desoneração (art. 11, §§ 3º a 6º):** o órgão pode oferecer meios para o próprio requerente pesquisar (§ 3º). Se negar por sigilo total ou parcial, deve informar **possibilidade de recurso, prazos, condições e autoridade competente** (§ 4º). Havendo anuência do interessado, informação digital é fornecida em formato digital (§ 5º). Se já estiver disponível em meio de **acesso universal**, informar por escrito o lugar e a forma **desonera** o órgão do fornecimento direto, **salvo** se o requerente declarar não dispor de meios (§ 6º) (PDF 22, p. 36).
+- **Gratuidade e documento frágil (arts. 12 a 14):** busca e fornecimento são **gratuitos**; cobra-se só o ressarcimento dos custos de reprodução, com isenção para quem declarar não poder pagar sem prejuízo do sustento próprio ou da família (Lei 7.115/1983) (art. 12). Se a manipulação puder prejudicar a integridade do documento, oferece-se **cópia certificada**; se impossível, o interessado pode requerer reprodução por outro meio **às suas expensas e sob supervisão de servidor** (art. 13). Direito ao **inteiro teor** da decisão de negativa por certidão ou cópia (art. 14) (PDF 22, p. 34 e 36).
+- **Recursos — confronto LAI × Lei 9.784/99 e regulamentação própria (arts. 15 a 20 e 45):**
+  - na **LAI** (art. 15, p.u.), o recurso (prazo de <span class="g-prazo">10 dias</span>) é dirigido **diretamente à autoridade hierarquicamente superior** à prolatora, que se manifesta em <span class="g-prazo">5 dias</span> — diferentemente da Lei 9.784/99, que dirige à própria prolatora para reconsiderar em 5 dias (PDF 22, p. 40–41);
+  - **Legislativo, Judiciário e MP** têm regulamentação própria para revisão de negativas e classificação (art. 18), assegurado ao solicitante saber o andamento; **Estados, DF e Municípios** definem regras próprias de SIC e recursos em lei local (art. 45); **Lei 9.784/99** aplica-se **subsidiariamente** aos recursos da LAI (art. 20) (PDF 22, p. 43–44 e 79).
+
+> [!warning]- Pendência de conferência no Planalto (arts. 9º a 20)
+> O PDF 22 parafraseia os arts. 9º a 20 sem transcrever o texto literal integral de todos os incisos e parágrafos. Conferir no texto consolidado do Planalto se precisar da redação exata de algum dispositivo.
+
+> [!tip]- Lupa: fluxo de recursos na LAI × Lei 9.784/99 (Executivo Federal)
+> **A ideia em uma frase:** na LAI o recurso sobe **direto** ao superior (sem passar por reconsideração da prolatora) e, no Executivo federal, se divide em duas trilhas conforme o problema: **descumprimento da LAI → CGU → CMRI**; **negativa de desclassificação → Ministro de Estado → CMRI**.
+>
+> **O passo a passo:**
+> 1. Negativa de acesso ou das razões da negativa → **10 dias** para recorrer **direto ao superior** (decide em **5 dias**).
+> 2. Mantida a negativa no Executivo federal (depois de passar por pelo menos 1 autoridade superior):
+>    - **Trilha CGU (art. 16, 5 dias):** negativa de informação *não sigilosa*, falta de indicação da autoridade classificadora/superior, vício de procedimento de classificação ou descumprimento de prazo → se a CGU negar, cabe recurso à **CMRI**.
+>    - **Trilha Desclassificação (art. 17):** indeferimento de pedido de desclassificação → **Ministro de Estado** da área (ou Comando nas Forças Armadas) → se indeferido e a informação for **secreta ou ultrassecreta**, cabe recurso à **CMRI**.
+>
+> **O erro clássico:** aplicar a regra da Lei 9.784 (dirigir à própria autoridade prolatora para reconsiderar), recorrer direto à CGU sem passar antes por 1 autoridade superior, ou inverter os prazos (10 dias p/ recorrer × 5 dias p/ decidir).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Recurso administrativo e revisão (arts. 56 a 65)]]: confronto com o recurso da Lei 9.784/99 (aplicação subsidiária, art. 20 da LAI).
+> - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: erros de LAI no caderno de 29/09.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, LAI — arts. 9º a 20)
+> - FGV, ALE-RO 2026 (Assistente — Arquivo) → pedido de acesso pode ser feito por **qualquer interessado**, com identificação e especificação da informação requerida (art. 10, caput; vedado anonimato e vedado exigir motivo) (gab. B, p. 38–39).
+> - FGV, ALE-GO 2026 (Analista — Controle Externo) → recurso à CGU (5 dias) cabe quando estiverem sendo **descumpridos prazos ou outros procedimentos** previstos na LAI (art. 16, IV) (gab. B, p. 46–47).
+> - FGV, MPU 2025 (Técnico) → dever dos órgãos viabilizar alternativa de encaminhamento de pedidos pelos **sítios oficiais na internet** (art. 10, § 2º) (gab. A, p. 82).
+> - FGV, TRT-24 2025 (Analista, Q1) → se a CGU constatar a procedência do recurso, determina ao órgão/entidade que adote as providências necessárias para cumprir a LAI (art. 16, § 2º) (gab. D, p. 83).
+> - FGV, CGM Cuiabá 2025 (Auditor) → recurso contra indeferimento de pedido de **desclassificação** no Executivo federal vai ao **Ministro de Estado** da área após apreciação de pelo menos uma autoridade superior (art. 17, caput e § 1º); só depois à CMRI (gab. B, p. 93).
+> - FGV, DATAPREV 2024 (Auxiliar) → pedido de acesso: proibido exigir motivos determinantes da solicitação (art. 10, § 3º) (gab. D, p. 103).
+> - FGV, MACAEPREV 2024 (Analista — Direito, Q2) → pedido de Caio: na negativa por sigilo, informar recurso, prazos, condições e autoridade competente (art. 11, § 4º) (gab. B, p. 116).
+> - FGV, Pref. Macaé 2024 (Analista de Auditoria) → indeferimento por não expor motivos: cabe recurso dirigido à **autoridade hierarquicamente superior** (art. 15, p.u.) (gab. C, p. 117).
+> - FGV, TRF1 2024 (Técnico) → informação em arquivo físico sem acesso imediato: prazo de 20 dias prorrogável por mais 10 mediante justificativa expressa com ciência do requerente (art. 11, §§ 1º e 2º) (gab. E, p. 119).
+> - FGV, CGE-PB 2024 (Auditor) → pedido em forma de questionário acadêmico: deve ser respondido após o processamento da informação no prazo regulamentar (art. 11) (gab. B, p. 127–128).
+> - FGV, DNIT 2024 (Analista, Q2) → regras do art. 10 (identificação sem inviabilizar, meio eletrônico no site, vedação de motivos determinantes): todos corretos (gab. A, p. 129).
+> - FGV, CM Salvador 2017 (Financeira, Q1) → transparência passiva: qualquer interessado pode apresentar pedido de acesso por qualquer meio legítimo (art. 10) (gab. A, p. 132).
+> - FGV, TRT-12 2017 (Analista) → pedido em 1º de julho com prorrogação máxima (20 + 10 = 30 dias): vence em **30 de julho** (art. 11, §§ 1º e 2º) (gab. D, p. 134).
+> - FGV, FBN 2012 (Assistente, Q1) → condições do SIC (art. 9º, I: atender/orientar, informar tramitação, protocolizar requerimentos) (gab. A, p. 140).
+> - FGV, FBN 2012 (Assistente, Q3) → não sendo possível acesso imediato, indicar as razões de fato ou de direito da recusa (art. 11, § 1º, II) (gab. C, p. 141).
+
+### Restrições, classificação, autoridades competentes e CMRI (arts. 21 a 30 e 35 a 45)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Limites absolutos e outros sigilos (arts. 21 e 22):** não se nega acesso à informação necessária à tutela judicial ou administrativa de direitos fundamentais; <mark style="background:#fff88f">não sofrem restrição</mark> documentos sobre **violação de direitos humanos** por agentes públicos ou a mando de autoridades (art. 21, p.u.). A LAI **não exclui** outras hipóteses legais de sigilo, segredo de justiça nem **segredo industrial** de atividade econômica explorada pelo Estado ou particular vinculado (ex.: Petrobras) (art. 22) (PDF 22, p. 48).
+- **Graus, prazos e acesso automático (arts. 23 e 24):** somente informações imprescindíveis à segurança da sociedade ou do Estado (8 hipóteses do art. 23) são classificáveis — **ultrassecreta (25 anos), secreta (15 anos) e reservada (5 anos)**, da data da **produção** (art. 24, § 1º). Segurança do Presidente, Vice e cônjuges/filhos: **reservada** até o fim do mandato ou último mandato em caso de reeleição (§ 2º). Admite-se **evento** como termo final, se anterior ao prazo máximo (§ 3º). Vencido o prazo ou ocorrido o evento, torna-se **automaticamente de acesso público** (§ 4º), usando-se sempre o critério **menos restritivo possível** (§ 5º) (PDF 22, p. 52–54).
+- **Proteção e controle (arts. 25 e 26):** acesso, divulgação e tratamento de informação sigilosa restringem-se a quem tem **necessidade de conhecê-la** e **credenciamento** (sem prejuízo de agentes autorizados por lei) (art. 25, § 1º); quem obtém acesso fica obrigado a **resguardar o sigilo** (§ 2º). Autoridades orientam subordinados, e **pessoa física ou entidade privada vinculada** que trate informação sigilosa deve orientar seus empregados, prepostos e representantes (art. 26) (PDF 22, p. 58–59).
+- **Autoridades competentes no Executivo Federal (art. 27):** delegação admitida para **ultrassecreto e secreto** (inclusive em missão no exterior), <span class="g-cond">vedada a subdelegação</span> (§ 1º). Classificação **ultrassecreta** por Comandantes das Forças ou Chefes de Missões Diplomáticas/Consulares exige **ratificação pelo respectivo Ministro de Estado** (§ 2º). Toda classificação **ultrassecreta** é encaminhada à **CMRI** (§ 3º) (PDF 22, p. 60–61). ⚠️ **Presidente do Banco Central** é titular de autarquia → classifica só até **secreto**, não ultrassecreto (p. 101).
+
+Quadro: autoridades competentes para classificar sigilo na Administração Federal (art. 27, PDF 22, p. 60–61 e 63).
+
+| Grau | Autoridades competentes | Regras extras (art. 27, §§ 1º–3º) |
+| --- | --- | --- |
+| **Ultrassecreto (25 anos)** | Presidente, Vice-Presidente, Ministros de Estado (e equivalentes), Comandantes da Marinha/Exército/Aeronáutica, Chefes de Missões Diplomáticas e Consulares permanentes no exterior | Delegável (vedada subdelegação); Comandantes e Chefes de Missões exigem **ratificação do Ministro**; decisão vai à **CMRI** |
+| **Secreto (15 anos)** | As de cima + **titulares de autarquias, fundações, empresas públicas e sociedades de economia mista** | Delegável (vedada subdelegação) |
+| **Reservado (5 anos)** | As de cima + funções de direção, comando ou chefia **DAS 101.5 ou superior** (ou hierarquia equivalente) | — |
+
+- **Decisão de classificação, reavaliação e publicação anual (arts. 28 a 30):** decisão formal com 4 elementos mínimos — assunto, fundamento (art. 24), prazo (anos/meses/dias) ou evento e identificação da autoridade — mantida no **mesmo grau de sigilo** da informação (art. 28). Reavaliação de ofício ou provocada para desclassificar ou reduzir prazo (redução mantém termo inicial na **produção**, art. 29). Autoridade máxima publica **anualmente** na internet (e mantém exemplar na sede): rol de desclassificadas (últimos 12 meses), rol de classificadas por grau e relatório estatístico de pedidos (art. 30) (PDF 22, p. 61–63).
+- **CMRI e Disposições Finais (arts. 35 a 44):**
+  - **CMRI (art. 35):** requisita esclarecimento/conteúdo de ultrassecretas e secretas; revisa de ofício no máximo a cada <span class="g-prazo">4 anos</span> (não deliberação = **desclassificação automática**, §§ 3º–4º); **prorroga ultrassecreta uma única vez**, por prazo determinado, em caso de ameaça externa à soberania, integridade territorial ou grave risco às relações internacionais (§ 1º, III, e § 2º); mandato de <span class="g-prazo">2 anos</span> (§ 5º) (PDF 22, p. 77);
+  - **NSC no GSI (art. 37):** promove regulamentação do credenciamento e garante a segurança de informações sigilosas (inclusive de tratados internacionais); **Lei 9.507/97 (*habeas data*)** aplica-se no que couber (art. 38); **autoridade de monitoramento interna** subordinada diretamente ao dirigente máximo (art. 40) × **órgão central federal** (art. 41); **proteção ao servidor denunciante** na Lei 8.112 (arts. 43–44 alteraram o art. 116, VI e incluíram o art. 126-A: se houver suspeita contra o chefe, comunica outra autoridade sem responsabilização civil, penal ou administrativa) (PDF 22, p. 78–79).
+
+> [!quote]- Texto literal: art. 23, art. 27 (quadro) e Lei 8.112 art. 126-A (incluído pela LAI art. 44) (PDF 22, p. 52–53 e 79)
+> **LAI, art. 23:** "São consideradas imprescindíveis à segurança da sociedade ou do Estado e portanto passíveis de classificação as informações cuja divulgação ou acesso irrestrito possam: I - pôr em risco a defesa e a soberania nacionais ou a integridade do território nacional; II - prejudicar ou pôr em risco a condução de negociações ou as relações internacionais do País, ou as que tenham sido fornecidas em caráter sigiloso por outros Estados e organismos internacionais; III - pôr em risco a vida, a segurança ou a saúde da população; IV - oferecer elevado risco à estabilidade financeira, econômica ou monetária do País; V - prejudicar ou causar risco a planos ou operações estratégicos das Forças Armadas; VI - prejudicar ou causar risco a projetos de pesquisa e desenvolvimento científico ou tecnológico, assim como a sistemas, bens, instalações ou áreas de interesse estratégico nacional; VII - pôr em risco a segurança de instituições ou de altas autoridades nacionais ou estrangeiras e seus familiares; ou VIII - comprometer atividades de inteligência, bem como de investigação ou fiscalização em andamento, relacionadas com a prevenção ou repressão de infrações."
+>
+> **Lei 8.112/1990, art. 126-A (LAI, art. 44):** "Nenhum servidor poderá ser responsabilizado civil, penal ou administrativamente por dar ciência à autoridade superior ou, quando houver suspeita de envolvimento desta, a outra autoridade competente para apuração de informação concernente à prática de crimes ou improbidade de que tenha conhecimento, ainda que em decorrência do exercício de cargo, emprego ou função pública."
+
+> [!tip]- Lupa: autoridades do art. 27 + prorrogação única na CMRI
+> **A ideia em uma frase:** quanto maior o sigilo, mais alta a escada de quem classifica — e só a **ultrassecreta** pode ser prorrogada, **uma única vez**, pela CMRI.
+>
+> **O passo a passo:**
+> 1. **Degrau 1 — Ultrassecreta (25 anos):** só cúpula da Administração Direta + Comandantes das Forças + Embaixadores/Cônsules (estes dois últimos precisam de **ratificação do Ministro**). Titular de autarquia/estatal (inclusive Presidente do Bacen) **não entra**.
+> 2. **Degrau 2 — Secreta (15 anos):** acrescenta titulares de autarquias, fundações, empresas públicas e SEM.
+> 3. **Degrau 3 — Reservada (5 anos):** acrescenta **DAS 101.5 ou superior**.
+> 4. **Delegação:** só ultrassecreta e secreta (vedada subdelegação). **Prorrogação:** só ultrassecreta, **1 única vez**, pela CMRI (ameaça externa à soberania, território ou relações internacionais).
+>
+> **O erro clássico:** colocar titular de autarquia/empresa pública (ou Presidente do Bacen) no ultrassecreto, permitir subdelegação, dizer que a ultrassecreta vira secreta ao fim dos 25 anos (ela vira **pública automaticamente**), ou permitir prorrogações sucessivas.
+
+> [!info]- Ponte
+> - [[P1 - Administração e Governança Pública#Restrição de acesso: hipóteses, graus e prazos de sigilo]]: lupa de contagem do prazo da data de produção e vínculo com SEFAZ-MG 2023 Q19.
+> - [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]]: dever do art. 116, VI e proteção do art. 126-A na Lei 8.112/90.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, LAI — arts. 21 a 30 e 35 a 45)
+> - FGV, TJ-RJ 2026 (Analista — Segurança da Informação) → mestranda tem direito a obter informações sobre **violação de direitos humanos** por agentes públicos ou a mando de autoridades (art. 21, p.u.) (gab. C, p. 51–52).
+> - FGV, ALE-RO 2026 (Assistente — Arquivo) → graus e prazos máximos: ultrassecreta 25 anos, secreta 15 anos, reservada 5 anos (art. 24, § 1º; não existe grau "confidencial") (gab. B, p. 56–57).
+> - FGV, ALE-RO 2026 (Assistente — Desenho) → classificação como reservada por risco a P&D (art. 23, VI): decisão deve indicar prazo (anos/meses/dias) ou evento de termo final (art. 28, III) (gab. C, p. 64–65).
+> - FGV, TRT-24 2025 (Analista, Q2) → elementos obrigatórios da decisão de classificação (art. 28): prazo de sigilo e identificação da autoridade classificadora (gab. C, p. 84–85).
+> - FGV, TCE-RR 2025 (Técnico) → **secretas**, até 15 anos, podendo ser classificadas por **titular de autarquia federal** (art. 24, § 1º, II, e art. 27, II) (gab. C, p. 89–90).
+> - FGV, Pref. Niterói 2024 (Auditor) → graus de classificação da LAI: **reservada, secreta ou ultrassecreta** (art. 24) (gab. D, p. 97).
+> - FGV, TJ-RR 2024 (Analista — Contabilidade) → **não** tem competência para classificar como ultrassecreta: **Presidente do Banco Central do Brasil** (titular de autarquia, art. 27, I × II) (gab. A, p. 101).
+> - FGV, DATAPREV 2024 (Analista TI, Q2) → não pode sofrer restrição de acesso a informação sobre **violação de direitos humanos** por agentes públicos ou a mando de autoridades (art. 21, p.u.) (gab. D, p. 106).
+> - FGV, PGM Macaé 2024 (Procurador) → classificação ultrassecreta (25 anos) e autoridades competentes do art. 27, I (gab. B, p. 107).
+> - FGV, MACAEPREV 2024 (Analista — Ouvidoria, Q2) → titulares de autarquias, fundações, EP e SEM classificam nos graus **secreto e reservado, apenas** (art. 27, II e III) (gab. D, p. 110).
+> - FGV, Pref. Macaé 2024 (Analista — Ouvidoria) → vencido o prazo da ultrassecreta, tornou-se **automaticamente de acesso público** (não vira secreta, art. 24, § 4º) (gab. C, p. 111).
+> - FGV, MACAEPREV 2024 (Analista — Ouvidoria, Q3) → hipótese passível de classificação no art. 23: **atividades de inteligência** (inciso VIII; controle da inflação não entra) (gab. B, p. 113).
+> - FGV, CVM 2024 (Analista, Q1) → autoridades competentes para o grau ultrassecreto (art. 27, I: Presidente, Vice, Ministros, Comandantes das Forças e Chefes de Missões Diplomáticas/Consulares) (gab. B, p. 122).
+> - FGV, CVM 2024 (Analista, Q2) → ato restritivo de publicidade não pode ser editado de modo genérico por 1 ano: deve ser motivado objetiva, específica e formalmente (arts. 24 e 28) (gab. B, p. 124).
+> - FGV, TJ-SC 2018 (Analista) → pedido 1 atendido em prazo curto (não sigilosa) e pedido 2 com restrição de 5 anos (**reservada**) (gab. A, p. 132).
+> - FGV, CM Salvador 2017 (Financeira, Q2) → prazo máximo da informação **secreta**: **15 anos** da data de produção (art. 24, § 1º, II) (gab. C, p. 133).
+
+### Informações pessoais e responsabilidades (arts. 31 a 34)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Informações pessoais (art. 31):** as relativas à **intimidade, vida privada, honra e imagem** têm acesso restrito, **independentemente de classificação de sigilo**, por até <span class="g-prazo">100 anos</span> da produção, a agentes públicos legalmente autorizados e ao titular (§ 1º, I). Divulgação a terceiros exige **previsão legal ou consentimento expresso** (§ 1º, II), com responsabilidade por uso indevido (§ 2º). **5 dispensas de consentimento** (§ 3º): prevenção/diagnóstico médico de incapaz (exclusivo p/ tratamento), estatística/pesquisa científica prevista em lei (vedada identificação), ordem judicial, defesa de direitos humanos e interesse público geral preponderante. <mark style="background:#fff88f">Não se invoca a restrição</mark> para prejudicar **apuração de irregularidades** em que o titular esteja envolvido nem **recuperação de fatos históricos de maior relevância** (§ 4º) (PDF 22, p. 67–68).
+- **Ilícitos de agentes públicos ou militares (art. 32):** 7 condutas (recusar/retardar deliberadamente ou fornecer intencionalmente incorreta; usar indevidamente/subtrair/destruir/ocultar; agir com dolo ou má-fé na análise; divulgar ou permitir acesso indevido a sigilosa/pessoal; impor sigilo para proveito ou ocultar ato ilegal; ocultar sigilosa da revisão superior; destruir/subtrair documentos sobre violação de DH). Consequências (§§ 1º–2º): **militares** = transgressão **média ou grave** (se não for crime/contravenção); **Lei 8.112** = apenada **no mínimo com suspensão**; além de **improbidade administrativa** (Leis 1.079/50 e 8.429/92) (PDF 22, p. 72–73).
+- **Sanções a pessoa física ou entidade privada com vínculo (art. 33):** (I) advertência; (II) multa; (III) rescisão do vínculo; (IV) suspensão de licitar e impedimento de contratar por **até 2 anos**; (V) declaração de inidoneidade até reabilitação **perante a própria autoridade que aplicou** (exige ressarcimento + decurso da suspensão, § 2º). **Multa** é cumulável com advertência, rescisão ou suspensão; prazo de defesa = <span class="g-prazo">10 dias</span> (§ 1º). **Inidoneidade** é de competência **exclusiva da autoridade máxima** do órgão/entidade, com defesa em <span class="g-prazo">10 dias</span> da abertura de vista (§ 3º) (PDF 22, p. 73).
+- **Responsabilidade civil objetiva (art. 34):** os órgãos e entidades públicas respondem **diretamente** (objetivamente) pelos danos causados por divulgação não autorizada ou utilização indevida de informações sigilosas ou pessoais, apurando-se responsabilidade funcional em caso de **dolo ou culpa**, com **direito de regresso**. A mesma regra aplica-se à **pessoa física ou entidade privada vinculada** que submeter a informação a tratamento indevido (parágrafo único) (PDF 22, p. 74).
+
+> [!quote]- Texto literal: art. 33 (sanções a particulares) (PDF 22, p. 73)
+> **LAI, art. 33:** "A pessoa física ou entidade privada que detiver informações em virtude de vínculo de qualquer natureza com o poder público e deixar de observar o disposto nesta Lei estará sujeita às seguintes sanções: I - advertência; II - multa; III - rescisão do vínculo com o poder público; IV - suspensão temporária de participar em licitação e impedimento de contratar com a administração pública por prazo não superior a 2 (dois) anos; e V - declaração de inidoneidade para licitar ou contratar com a administração pública, até que seja promovida a reabilitação perante a própria autoridade que aplicou a penalidade."
+
+> [!info]- Ponte
+> - [[P1 - Administração e Governança Pública#Informação pessoal e responsabilidades]]: lupa "100 anos não é grau de sigilo".
+> - [[P1 - Direito Administrativo#- Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).]]: regime da LGPD para dados pessoais no poder público.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, LAI — arts. 31 a 34)
+> - FGV, ALE-RO 2026 (Analista — Jornalismo) → art. 31: divulgação a terceiros mediante previsão legal ou consentimento expresso (§ 1º, II); erradas: invocar restrição para evitar apuração de irregularidades ou fatos históricos (§ 4º) e prazo de 25 anos (é 100 anos) (gab. C, p. 69–70).
+> - FGV, PGE-AC 2026 (Procurador) → empresa vinculada descumpre LAI: sujeita a **rescisão do vínculo e multa** (art. 33, II, III e § 1º); erradas: reabilitação perante autoridade superior (é perante a própria autoridade) e suspensão de até 4 anos (é até 2 anos) (gab. E, p. 76–77).
+> - FGV, TCE-RR 2025 (Técnico) → única penalidade cumulável com advertência, rescisão ou suspensão no art. 33, § 1º: **multa** (gab. A, p. 88).
+> - FGV, DATAPREV 2024 (Analista TI, Q1) → conduta ilícita de agente público no art. 32, I: **fornecer informações de forma intencionalmente incorreta** (gab. A, p. 104).
+> - FGV, MACAEPREV 2024 (Analista — Ouvidoria, Q1) → única sanção de competência exclusiva da autoridade máxima (art. 33, § 3º): **declaração de inidoneidade** (gab. E, p. 109).
+> - FGV, MACAEPREV 2024 (Analista — Direito, Q1) → entidade privada vinculada sujeita às sanções do art. 33 (advertência, multa, rescisão, suspensão até 2 anos, inidoneidade) (gab. C, p. 114).
+> - FGV, TCE-PA 2024 (Auditor) → informações pessoais relativas à intimidade, vida privada, honra e imagem têm acesso restrito independentemente de classificação por até 100 anos da produção (art. 31, § 1º, I) (gab. A, p. 120).
+
 ## - Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).
 - [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-09-22
 
@@ -3269,6 +3600,18 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > **A armadilha:** (A) "envio dos dados pessoais coletados a parentes do administrado, sem comunicação ao titular"; (B) "divulgação dos dados pessoais obtidos a terceiros estranhos ao processo de fiscalização"; (C) "dispensa qualquer finalidade definida"; (D) "comercialização dos dados pessoais coletados".
 > **Como resolver:** a nota traz a finalidade como o primeiro princípio do art. 6º (propósitos legítimos, específicos, explícitos e informados) e a necessidade (mínimo necessário); desconfie de alternativa que dispense a finalidade ou abra o dado a quem não participa do processo. Você já errou finalidade × adequação em [[ERRO DIREITO ADMINISTRATIVO]] (29/09).
 
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados SGE-C#- Lei Geral de Proteção de Dados Pessoais — LGPD]]: visão da LGPD em segurança da informação e governança de dados.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, LGPD — Conceitos, alcance e princípios)
+> - FGV, TJ-SC 2025 (Juiz Substituto) → dados genômicos usados pelo MP em **investigação criminal**: o tratamento para fins exclusivos de investigação e repressão de infrações penais **não é disciplinado pela LGPD** (art. 4º, III, "d") (gab. B, p. 113–114).
+> - FGV, TRT-24 2025 (Técnico Judiciário) → hipóteses de **não aplicação** da LGPD (art. 4º: fins particulares não econômicos, jornalísticos/artísticos/acadêmicos, segurança pública/defesa/investigação penal): todas corretas (gab. E, p. 116–117).
+> - FGV, TCE-RR 2025 (Analista TI) → princípio da **responsabilização e prestação de contas** (art. 6º, X): exige demonstrar a adoção de medidas eficazes e capazes de comprovar a observância da LGPD; adequação é compatibilidade com finalidades informadas ao titular (gab. B, p. 127).
+> - FGV, TCE-PA 2024 (Auditor) → utilização de meios técnicos razoáveis e disponíveis pelos quais um dado perde a possibilidade de associação direta ou indireta a um indivíduo: **anonimização** (art. 5º, XI) (gab. C, p. 36).
+> - FGV, ALE-PR 2024 (Técnico Legislativo) → definição de **encarregado** (art. 5º, VIII): pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre controlador, titulares e ANPD (gab. C, p. 39).
+> - FGV, MinC 2024 (Técnico) → garantia de informações claras, precisas e facilmente acessíveis, resguardados segredos comercial e industrial: princípio da **transparência** (art. 6º, VI) (gab. D, p. 126).
+> - FGV, TJ-TO 2022 (Técnico) → pessoa natural a quem se referem os dados pessoais objeto de tratamento: **titular** (art. 5º, V) (gab. A, p. 33).
+
 ## LGPD — Requisitos do tratamento (arts. 7º a 16)
 - [x] status [dom:: 3] [peso:: 2] [prova:: 1] ✅ 2026-09-22
 
@@ -3333,6 +3676,16 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 **Término e eliminação (arts. 15 e 16)** (LGPD, p. 18):
 - **Término (art. 15):** (I) finalidade alcançada ou dados desnecessários ou impertinentes; (II) fim do período de tratamento; (III) comunicação do titular, inclusive revogação do consentimento (art. 8º, § 5º), **resguardado o interesse público**; (IV) **determinação da ANPD** por violação da Lei.
 - **Eliminação (art. 16):** os dados são **eliminados** após o término, no âmbito e nos limites técnicos das atividades, **autorizada a conservação** para: (I) obrigação legal ou regulatória do controlador; (II) estudo por órgão de pesquisa, com anonimização sempre que possível; (III) transferência a terceiro, respeitados os requisitos da Lei; (IV) uso **exclusivo** do controlador, sem acesso de terceiro e com dados **anonimizados**.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, LGPD — Bases legais e dados sensíveis)
+> - FGV, EBSERH 2025 (Advogado) → dados pessoais de saúde são **sensíveis** (art. 5º, II), mas podem ser tratados sem consentimento quando indispensáveis para a **tutela da saúde**, exclusivamente em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária (art. 11, II, "f") (gab. A, p. 132).
+> - FGV, TCE-RR 2025 (Auditor, Q1) → tratamento de dados sensíveis sem consentimento nas hipóteses do art. 11, II; uso compartilhado entre controladores para vantagem econômica pode ser vedado ou regulamentado pela ANPD (art. 11, § 3º) (gab. D, p. 118).
+> - FGV, TCE-RR 2025 (Auditor, Q2) → dados sensíveis sem consentimento (art. 11, II, "g"): indispensável para a **garantia da prevenção à fraude e à segurança do titular** nos processos de identificação e autenticação em sistemas eletrônicos (gab. E, p. 119–120).
+> - FGV, TCE-RR 2025 (Técnico) → bases legais do art. 7º: realização de estudos por órgão de pesquisa, garantida sempre que possível a anonimização (IV) (gab. D, p. 121–122).
+> - FGV, TCE-RR 2025 (Analista TI) → dados sensíveis sem consentimento (art. 11, II, "d"): indispensável para o **exercício regular de direitos, inclusive em contrato** e em processo judicial, administrativo e arbitral (gab. C, p. 123–124).
+> - FGV, SEFAZ Cuiabá 2024 (Auditor Fiscal) → dados sensíveis sem consentimento (art. 11, II, "b"): **tratamento compartilhado de dados necessários à execução, pela administração pública, de políticas públicas** previstas em leis ou regulamentos (gab. D, p. 128).
+> - FGV, DATAPREV 2024 (Analista TI) → dados sensíveis sem consentimento (art. 11, II, "c"): **realização de estudos por órgão de pesquisa**, garantida sempre que possível a anonimização (gab. C, p. 130–131).
+> - FGV, Pref. Niterói 2024 (Analista de Políticas Públicas) → pede a exceção nas hipóteses do art. 7º: o inciso VI abrange processo **judicial, administrativo e arbitral** (a errada restringia a processo judicial) (gab. C, p. 47 e 131).
 
 ## LGPD — Direitos do titular (arts. 17 a 22)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -3422,6 +3775,9 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > - [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]]: o § 3º do art. 23 remete a essa lei os prazos e procedimentos do titular perante o Poder Público.
 > - [[P1 - Direito Administrativo#- Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.]]: o art. 24 aplica o critério do **art. 173 da CF** (atuação em regime de concorrência) a empresas públicas e sociedades de economia mista.
 
+> [!example]- Cobrado em prova (FGV, questão do PDF Estratégia, LGPD — Poder Público)
+> - FGV, CGU 2021 (Técnico Federal) → comunicação ou uso compartilhado de dados pessoais de PJ de direito público a pessoa de direito privado (art. 27): será **informado à ANPD e dependerá de consentimento do titular**, exceto nas hipóteses legais de dispensa (gab. D, p. 80).
+
 ## LGPD — Transferência internacional (arts. 33 a 36)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -3493,6 +3849,12 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > [!info]- Ponte
 > - A regra do art. 44, parágrafo único, liga a responsabilidade ao dever de segurança do **art. 46**, tratado no heading "LGPD — Segurança e governança".
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, LGPD — Agentes e RIPD)
+> - FGV, CAGE-RS 2025 (Auditor) → atividades do **encarregado** (art. 41, § 2º: aceitar reclamações/comunicações dos titulares, receber comunicações da ANPD e orientar funcionários/contratados) (gab. E, p. 125).
+> - FGV, TJ-RR 2024 (Analista — Gestão, Q1) → conteúdo mínimo obrigatório do **RIPD** (art. 38, p.u.): descrição dos tipos de dados coletados, metodologia de coleta e garantia de segurança, e análise do controlador sobre medidas/salvaguardas/mitigação de riscos (gab. A, p. 129–130).
+> - FGV, TJ-RR 2024 (Analista — Gestão, Q2) → papéis: **controlador** decide finalidades e meios; **operador** realiza o tratamento em nome do controlador; **encarregado (DPO)** atua como canal de comunicação com titulares e ANPD (art. 5º, VI–VIII) (gab. D, p. 133).
+> - FGV, PC-AM 2021 (Perito Criminal) → nome do documento que avalia riscos e medidas de mitigação no tratamento de dados: **relatório de impacto à proteção de dados pessoais** (art. 5º, XVII, e art. 38) (gab. C, p. 86).
+
 ## LGPD — Segurança e governança (arts. 46 a 51)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -3511,6 +3873,9 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > - [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.]]: a governança de dados de Fluência de Dados (papéis, políticas, *accountability*) é o pano de fundo do programa de governança em privacidade do art. 50.
 > - [[P2 - Fluência de Dados CD#Governança de dados não se resume à criptografia]]: a nota já registra que governança não se resume à criptografia, e o art. 46 pede medidas **técnicas e administrativas**.
 > - [[P2 - Fluência de Dados BD#- Segurança em Banco de Dados]]: o dever de segurança do art. 46 aplicado a bancos de dados.
+
+> [!example]- Cobrado em prova (FGV, questão do PDF Estratégia, LGPD — Governança)
+> - FGV, TCE-RR 2025 (Analista TI) → programa de governança em privacidade (art. 50, § 2º, I): adaptado à estrutura, à escala e ao volume das operações e à sensibilidade dos dados, **independentemente do modo como se realizou a coleta** (gab. D, p. 122).
 
 ## LGPD — Sanções administrativas (arts. 52 a 54)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -3558,6 +3923,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]]: o mesmo § 3º ressalva a **Lei 8.112/1990**.
 > - [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: e a **LAI**, também ressalvada.
 
+> [!example]- Cobrado em prova (FGV, questão do PDF Estratégia, LGPD — Sanções)
+> - FGV, Pref. Canaã dos Carajás 2025 (Procurador) → sanções do art. 52: advertência (I) e publicização da infração (IV) certas; item I errou a multa simples, que é de **até 2%** do faturamento da PJ de direito privado (art. 52, II) (gab. D, p. 115).
+
 ## LGPD — ANPD e CNPD (arts. 55-A a 59, 61 e 65)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -3570,6 +3938,8 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > **Art. 55-D** O Conselho Diretor da ANPD será composto de 5 (cinco) diretores, incluído o Diretor-Presidente.  
 > § 3º O mandato dos membros do Conselho Diretor será de 4 (quatro) anos. (LGPD, art. 55-D, p. 37)
+
+- ⚠️ **Conflito de mandato (PDF 23, p. 109–110):** a Lei das Agências Reguladoras (Lei 13.848/2019) prevê mandato de 5 anos para diretores, mas a LGPD (art. 55-D, § 3º) manteve **4 anos** — em prova sobre a LGPD, seguir os **4 anos**.
 
 - **Conselho Diretor:** escolhidos pelo **Presidente da República** e nomeados após **aprovação do Senado** (CF, art. 52, III, "f"); cargo em comissão DAS, no mínimo nível 5; brasileiros de **reputação ilibada**, **nível superior** e elevado conceito no campo de especialidade (§§ 1º e 2º). Os primeiros mandatos foram de 2, 3, 4, 5 e 6 anos (§ 4º). **Vacância:** o sucessor completa o prazo (§ 5º). (LGPD, p. 37-38)
 - **Perda do cargo (art. 55-E):** **somente** por renúncia, condenação judicial transitada em julgado ou pena de demissão decorrente de PAD. O PAD é instaurado pelo **Ministro-Chefe da Casa Civil** e conduzido por comissão especial de **servidores federais estáveis**; o **Presidente da República** determina o afastamento preventivo, **somente se recomendado** pela comissão, e profere o julgamento. (LGPD, p. 38)
@@ -3610,6 +3980,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]]: o art. 55-F, parágrafo único, faz da infração ao art. 6º da Lei 12.813/2013 (conflito de interesses após o cargo) **ato de improbidade**.
+
+> [!example]- Cobrado em prova (FGV, questão do PDF Estratégia, LGPD — ANPD)
+> - FGV, TCE-RR 2025 (Auditor) → modificação introduzida exclusivamente pela Lei 13.853/2019 na LGPD: **criar a Autoridade Nacional de Proteção de Dados (ANPD)** (gab. D, p. 117–118).
 
 
 ## - Bens Públicos.

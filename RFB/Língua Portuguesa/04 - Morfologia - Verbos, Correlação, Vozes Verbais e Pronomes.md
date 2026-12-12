@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Língua Portuguesa
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Portugues-Luccas/4. Classes gramaticais- pronomes. (r.pdf
   - inbox/RFB/Portugues-Luccas/md/4. Classes gramaticais- pronomes. (r.md
@@ -12,7 +12,7 @@ fontes:
   - inbox/RFB/Portugues-Luccas/md/5. Classes gramaticais- verbos (reco.md
   - inbox/RFB/Portugues-Luccas/6. Correlação e vozes verbais.pdf
   - inbox/RFB/Portugues-Luccas/md/6. Correlação e vozes verbais.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 04 - Morfologia - Verbos, Correlação, Vozes Verbais e Pronomes
@@ -39,6 +39,13 @@ Nota temática prioritária porque fecha o núcleo verbal/pronominal do heading 
 
 - Voz verbal foi cobrada diretamente na AFRFB 2023. Além da transposição ativa/passiva, a FGV explora intensamente valores semânticos de tempos verbais (especialmente pretérito imperfeito, mais-que-perfeito e futuro do pretérito) e referência pronominal (este/esse/aquele e pronomes relativos).
 
-## Pendências de leitura
+## Registro de absorção (12/12/2026)
 
-- Leitura integral dos PDFs 4 (116 p.), 5 (166 p.) e 6 (34 p.) — 316 páginas no total — antes de alterar o status para `fichado`, começando pelo PDF 6 (34 p., tema cobrado em 2023).
+- Leitura e distribuição concluídas em 2 lotes para os PDFs 4 (116 p.), 5 (166 p.) e 6 (34 p.) — 316 páginas.
+- **101 questões FGV distintas** absorvidas em callouts em [[P1 - Língua Portuguesa]] (sendo **25 de 2026**):
+  - **Lote A (PDF 4 — 42 FGV distintas, descontada 1 duplicata AL-RO 2026 + PDF 6 — 6 FGV):**
+    - [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] (6 classes, jurisprudência FGV "valor real de posse", `o` demonstrativo × `o` oblíquo, infinitivo com *não* aceitando ênclise, *mais/menos* indefinido e 42 FGV).
+    - Complemento em [[P1 - Língua Portuguesa#Transposição de Vozes Verbais na Reescrita]] com **Locução Verbal × Tempo Composto** e 6 FGV do PDF 6.
+  - **Lote B (PDF 5 — 53 FGV distintas, incl. 10 de 2026):**
+    - [[P1 - Língua Portuguesa#Verbos: tempos, modos, valores semânticos e imperativo (FGV)]] (valores do Indicativo/Subjuntivo, Imperativo + uniformidade de tratamento, 5 estados de ligação e 23 FGV).
+    - [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] (infinitivo pessoal × impessoal, gerúndio simultâneo × posterioridade/gerundismo, 20 particípios abundantes, 7 bases irregulares/defectivos e 30 FGV).

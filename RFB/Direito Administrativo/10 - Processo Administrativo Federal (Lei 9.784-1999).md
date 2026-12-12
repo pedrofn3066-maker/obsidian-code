@@ -4,16 +4,16 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Administrativo
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Administrativo/20. 9. Processo administrativo (Lei.pdf
   - inbox/RFB/Direito-Administrativo/md/20. 9. Processo administrativo (Lei.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 10 - Processo Administrativo Federal (Lei 9.784-1999)
 
-Nota temática de recalibragem FGV para a Lei 9.784/1999 (44 menções FGV no arquivo). [[P1 - Direito Administrativo]] já possui 559 linhas sobre o tema; esta ficha organiza o treino de casos concretos no estilo FGV e a ponte com o Processo Administrativo Fiscal Federal (Decreto 70.235/1972). Status mantido como `nao-lido`.
+Nota temática de recalibragem FGV para a Lei 9.784/1999 (41 questões FGV na seção 20.4, 40 novas). [[P1 - Direito Administrativo]] já possuía os 10 `###` da lei; esta ficha fecha a lacuna de decisão coordenada (arts. 49-A a 49-G), traz a jurisprudência nova (Tema 1410/STJ de 07/05/2026, Súmula 633/STJ, MS 27.227/DF, exceção à SV 5) e organiza as 40 questões FGV novas em callouts. Ficha `fichado` desde 12/12/2026 (lote único).
 
 ## Pontes no cofre
 
@@ -38,4 +38,8 @@ Nota temática de recalibragem FGV para a Lei 9.784/1999 (44 menções FGV no ar
 
 ## Pendências de leitura
 
-- Leitura integral das 99 páginas de `20. 9. Processo administrativo (Lei.md` antes de alterar o status para `fichado`.
+- Leitura integral das 99 páginas de `20. 9. Processo administrativo (Lei.md` concluída em 12/12/2026. Pendente conferir no Planalto o texto literal integral dos arts. 49-B a 49-G (o PDF 20 os parafraseia).
+
+## Lotes
+
+- [x] **Lote único** (PDF 20, Processo Administrativo Federal — Lei 9.784/1999; 41 questões FGV na seção 20.4, 40 novas; a TRF3 2025 já estava na nota): gravado em 12/12/2026 em [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]] — 1 `###` novo (`Decisão coordenada (arts. 49-A a 49-G)`, fechando a pendência da Lei 14.210/2021 e o erro `#3544438`), 9 `###` complementados (Tema 1410/STJ de 07/05/2026 + Súmula 85/STJ, Súmula 633/STJ, MS 27.227/DF, exceção à SV 5, SV 21, motivação *aliunde*, prazo próprio × impróprio, vedação de avocação de competência exclusiva e características da competência) e as 40 questões FGV novas distribuídas em callouts.

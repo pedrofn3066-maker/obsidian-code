@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Língua Portuguesa
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Portugues-Luccas/3. Classes gramaticais- preposição e.pdf
   - inbox/RFB/Portugues-Luccas/md/3. Classes gramaticais- preposição e.md
   - inbox/RFB/Portugues-Luccas/13. Mecanismos de coesão textual.pdf
   - inbox/RFB/Portugues-Luccas/md/13. Mecanismos de coesão textual.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 03 - Coesão Textual, Preposições e Conjunções (Conectivos)
@@ -37,6 +37,13 @@ Nota temática prioritária que fecha parte do heading quase vazio `Morfologia e
 
 - A FGV tem preferência notória por cobrar o **valor semântico das preposições** (ex.: diferenciar quando "de", "por", "em" ou "com" tem valor nocional vs. mera exigência sintática/regência) e a substituição de conectivos e elementos anafóricos sem quebra de coesão.
 
-## Pendências de leitura
+## Registro de absorção (12/12/2026)
 
-- Leitura integral das 177 páginas de `3. Classes gramaticais- preposição e.md` e das 83 páginas de `13. Mecanismos de coesão textual.md` (260 páginas no total) antes de alterar o status para `fichado`.
+- Leitura e distribuição concluídas em 2 lotes para `3. Classes gramaticais- preposição e.md` (177 p.) e `13. Mecanismos de coesão textual.md` (83 p.).
+- **97 questões FGV distintas** absorvidas em callouts em [[P1 - Língua Portuguesa]]:
+  - **Lote A (PDF 3 — 53 FGV distintas, após descontar 14 duplicatas entre `3.5` e `3.6`; inclui 11 de 2026):**
+    - [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] (34 FGV, doutrina FGV **Causação × Motivação**, polissemia de *e/pois/porque/senão/quando/sem que/desde que/como*).
+    - [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] (19 FGV, tabela **Relacional × Nocional**, alertas *ante/perante*, *ao invés de × em vez de*, *ao pé × a pé*, *de* expletivo).
+  - **Lote B (PDF 13 — 44 FGV distintas, incl. AFRFB 2023 Q6):**
+    - [[P1 - Língua Portuguesa#Coesão referencial, sequencial e coerência (interna × externa)]] (31 FGV: 24 Coesão + 7 Coerência).
+    - [[P1 - Língua Portuguesa#Critérios FGV de reescritura: correção gramatical × sentido × coerência]] (13 FGV, incl. `AFRFB 2023 Q6`, separação operacional **Sentido ≠ Coerência ≠ Gramática**).
