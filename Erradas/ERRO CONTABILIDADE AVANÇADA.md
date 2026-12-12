@@ -32,6 +32,203 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/12
+
+> [!calendar]- 📅 12/12/2026 (8 dúvidas · clique para expandir)
+> > [!question]- 12/12 19:18 · Contabilidade Avançada · Treino de PECLD pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — Clientes líquido = saldo a receber − PECLD
+> > A Cia. Gama vendeu a prazo R$ 500 mil no ano e recebeu metade. A perda esperada é de 4% sobre o saldo a receber. No balanço, Clientes (líquido) aparece por:
+> >
+> > (A) R$ 250.000.
+> > (B) <mark style="background:#affad1">R$ 240.000.</mark>
+> > (C) R$ 230.000.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 480.000.</mark>
+> > (E) R$ 500.000.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Clientes só guarda o que **ainda falta receber**: metade de 500 mil = <span class="g-num">R$ 250.000</span>. Sobre esse saldo, a PECLD de 4% = R$ 10.000 é ==retificadora do ativo==, então Clientes líquido = 250.000 − 10.000 = **R$ 240.000**. **(D)** aplicou os 4% sobre as vendas inteiras (500 mil − 20 mil), esquecendo que a metade recebida já virou caixa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A perda esperada incide sobre o saldo a receber, não sobre a venda total. Reincide no erro da Q26 (12/12).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2527`
+>
+> > [!question]- 12/12 19:18 · Contabilidade Avançada · Treino de CPC 00, relatório para fins gerais pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — não mostra o valor da entidade
+> > Sobre os relatórios financeiros para fins gerais, é correto afirmar que:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">apresentam o valor de mercado da entidade.</mark>
+> > (B) suprem todas as informações de que os investidores precisam.
+> > (C) baseiam-se em representações exatas.
+> > (D) <mark style="background:#affad1">não mostram o valor da entidade, mas ajudam os usuários a estimá-lo.</mark>
+> > (E) destinam-se prioritariamente aos órgãos reguladores e ao fisco.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O relatório para fins gerais ==não mede o valor da entidade==: dá dados para o **usuário estimar** esse valor com as expectativas dele. Também não é completo (o investidor busca outras fontes) nem exato (usa estimativas e julgamentos). **(A)** é justamente o que a norma nega.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Três negações que a FGV transforma em afirmação: valor, completude e exatidão. Reincide no ponto da Q19.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Capítulo 1: Objetivo do Relatório Financeiro para Fins Gerais]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:291-293`
+>
+> > [!question]- 12/12 19:18 · Contabilidade Avançada · Treino de CPC 00, características qualitativas pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — pode faltar melhoria, nunca fundamental
+> > Em determinadas circunstâncias, pode ser útil uma informação que é:
+> >
+> > (A) <mark style="background:#affad1">relevante e fidedigna, mas não verificável.</mark>
+> > (B) verificável, mas não relevante.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">comparável, mas não fidedigna.</mark>
+> > (D) tempestiva, mas não completa.
+> > (E) compreensível, mas não neutra.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > As **fundamentais** (relevância e representação fidedigna) decidem **se** a informação entra: sem as duas, ==a informação é inútil==. As **de melhoria** (comparabilidade, verificabilidade, tempestividade, compreensibilidade) só aumentam a utilidade. Logo pode faltar uma de melhoria (A), nunca uma fundamental. **(C)** tira a fidedignidade; **(D)** e **(E)** também, porque completa e neutra são atributos dela.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Grupo | Características | Pode faltar? |
+> > > | --- | --- | --- |
+> > > | Fundamentais | relevância, representação fidedigna (completa, neutra, isenta de erro) | não |
+> > > | De melhoria | comparabilidade, verificabilidade, tempestividade, compreensibilidade | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ser comparável não salva uma informação não fidedigna. Reincide no ponto da Q14 (de 08/12).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Capítulo 2: Características Qualitativas de Informações Financeiras Úteis]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:341`
+>
+> > [!question]- 12/12 19:18 · Contabilidade Avançada · Treino de ARLP e competência pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — juros da aplicação são receita todo mês
+> > Em 01/03/X1, a Cia. Épsilon aplicou R$ 50 mil, com resgate em 31/12/X3 e juros incorporados todo mês. Em 31/12/X1, a aplicação e os juros ficam:
+> >
+> > (A) no ativo circulante, com receita operacional.
+> > (B) em investimentos, com receita financeira.
+> > (C) <mark style="background:#affad1">no realizável a longo prazo, com receita financeira todo mês.</mark>
+> > (D) em investimentos, sem receita até o resgate.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">no realizável a longo prazo, com receita só no resgate.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O grupo você acertou: resgate depois do fim do exercício seguinte vai para o **ARLP**. O erro foi o momento: pela competência, a receita é reconhecida ==no fato gerador, independentemente do recebimento==. Como os juros incorporam todo mês, a receita financeira também entra todo mês. **(E)** usa a régua de caixa (receita no resgate).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Acertar o grupo e errar o momento: na Q21 foi o inverso (momento certo, grupo errado).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Ativo Realizável a Longo Prazo - ARLP;]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2466, 6304, 731`
+>
+> > [!question]- 12/12 19:18 · Contabilidade Avançada · Treino de Reserva de lucros a realizar pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — constitui pelo excesso do dividendo sobre o realizado
+> > O lucro líquido da Cia. Zeta foi R$ 1.000, dos quais R$ 600 vieram de equivalência patrimonial positiva. O dividendo obrigatório é de R$ 500. A reserva de lucros a realizar pode ser constituída em:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">zero.</mark>
+> > (B) R$ 600.
+> > (C) <mark style="background:#affad1">R$ 100.</mark>
+> > (D) R$ 500.
+> > (E) R$ 400.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A RLR existe para não pagar dividendo com lucro que ainda não virou caixa. Lucro realizado = 1.000 − 600 (equivalência) = <span class="g-num">R$ 400</span>. O dividendo obrigatório (500) passa do realizado (400): a reserva ==constitui pelo excesso==, 500 − 400 = **R$ 100**. **(A)** valeria se o realizado cobrisse o dividendo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Valor |
+> > > | --- | --- |
+> > > | Lucro líquido | 1.000 |
+> > > | (−) equivalência positiva | 600 |
+> > > | Lucro realizado | 400 |
+> > > | Dividendo obrigatório | 500 |
+> > > | RLR (excesso) | 100 |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Reserva de Lucros a Realizar (RLR)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4408-4420`
+>
+> > [!question]- 12/12 19:49 · Contabilidade Avançada · Treino de PECLD, lançamentos pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — constituição debita despesa; baixa debita PECLD
+> > Na constituição da perda estimada com créditos de liquidação duvidosa, a entidade registra:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">D PECLD / C Clientes.</mark>
+> > (B) <mark style="background:#affad1">D Despesa com PECLD (resultado) / C PECLD (retificadora do ativo).</mark>
+> > (C) D Despesa com PECLD / C Provisão no passivo.
+> > (D) D Clientes / C PECLD.
+> > (E) nenhum lançamento até a inadimplência acontecer.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > São três momentos. **Constituição:** a perda estimada entra no resultado, ==D Despesa / C PECLD==. **Baixa** do título incobrável: D PECLD / C Clientes, que é o lançamento da (A). **Reversão** do saldo que sobrou: D PECLD / C outras receitas. Você marcou a baixa no lugar da constituição: a despesa ==já foi reconhecida na constituição==, e a baixa só usa a PECLD.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | Lançamento |
+> > > | --- | --- |
+> > > | Constituição | D Despesa com PECLD / C PECLD |
+> > > | Baixa do incobrável | D PECLD / C Clientes |
+> > > | Reversão do saldo | D PECLD / C Outras receitas |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (A) é o lançamento da baixa, não o da constituição. Terceiro erro seguido em PECLD hoje (Q26, CD1 e CD2).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2513-2522`
+>
+> > [!question]- 12/12 19:49 · Contabilidade Avançada · Treino de tributos na compra de mercadorias pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — no comércio, ICMS recupera e IPI vai ao custo
+> > A Cia. Delta, comerciante, compra mercadorias por R$ 5.000, com ICMS de 10% incluso no preço e IPI de 10% cobrado por fora. No registro dessa compra, aparece:
+> >
+> > (A) nota fiscal no valor de R$ 6.000.
+> > (B) IPI a recuperar de R$ 500.
+> > (C) crédito em Fornecedores de R$ 5.000.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">estoque de R$ 4.500.</mark>
+> > (E) <mark style="background:#affad1">débito em ICMS a Recuperar de R$ 500.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No **comércio**, o ICMS (por dentro) é ==recuperável==: D ICMS a Recuperar <span class="g-num">R$ 500</span>. O IPI (por fora, R$ 500) ==não é recuperável== no comércio e entra no custo. Nota fiscal = 5.000 + 500 = 5.500 (crédito em Fornecedores). Estoque = 5.000 − 500 (ICMS) + 500 (IPI) = **R$ 5.000**. **(D)** tirou o ICMS e esqueceu de somar o IPI.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conta | Valor |
+> > > | --- | --- |
+> > > | D ICMS a Recuperar | 500 |
+> > > | D Estoque (5.000 − 500 + 500) | 5.000 |
+> > > | C Fornecedores (NF) | 5.500 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > IPI só é recuperável na indústria; no comércio, soma ao estoque.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Mecânica dos Tributos sobre Compras e Vendas]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:9017-9030`
+>
+> > [!question]- 12/12 19:49 · Contabilidade Avançada · Treino de caixa × competência, despesa antecipada pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — corrigir para competência devolve o aluguel futuro ao ativo
+> > Em 01/01/X1, a Cia. Teta pagou à vista o aluguel de 3 anos. No regime de caixa, lançou tudo como despesa. Ao corrigir o balanço de 31/12/X1 para o regime de competência:
+> >
+> > (A) <mark style="background:#affad1">o ativo e o PL aumentam.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o ativo e o passivo aumentam.</mark>
+> > (C) o ativo e o PL diminuem.
+> > (D) o passivo aumenta e o PL diminui.
+> > (E) nada muda no balanço.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Pela competência, só 1 dos 3 anos é despesa de X1; os outros 2 anos são ==despesa paga antecipadamente==, um **ativo**. Corrigir tira despesa do resultado (o lucro sobe, então o **PL** aumenta) e cria o ativo. Nenhum passivo aparece: o aluguel ==já foi pago==. **(B)** inventa um passivo onde só houve pagamento.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pagamento antecipado não gera passivo; recebimento antecipado é que gera.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#1. Ajustes de Encerramento por Competência (*Pro Rata Tempore*)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1198`
+
 ### 08/12
 
 > [!calendar]- 📅 08/12/2026 (4 dúvidas · clique para expandir)

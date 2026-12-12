@@ -19,7 +19,7 @@ causa: ""
 nivel: "avançado"
 lote: "R2"
 situacao: acertou depois
-volta_em: 2026-12-05
+volta_em: 2026-12-14
 erros_heading: 1
 ---
 # materialidade é aspecto da relevância; ativo basta o potencial

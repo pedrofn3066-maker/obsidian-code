@@ -288,7 +288,7 @@ A **Estrutura Conceitual para Relatório Financeiro (CPC 00 R2 / NBC TG Estrutur
 - **Usuários Primários / Principais:** investidores, credores por empréstimos e outros credores (existentes e potenciais).
 - **Usuários Internos (Administração):** têm interesse nas informações, mas **não dependem primariamente dos relatórios para fins gerais**, pois têm acesso interno direto aos dados contábeis e operacionais via contabilidade gerencial `(item 1.9, p. 14)`.
 - **Órgãos Reguladores e Autoridades Tributárias (Fisco):** utilizam relatórios para fins gerais, mas eles **não são direcionados prioritariamente a esses órgãos**, uma vez que reguladores têm poder legal de exigir as informações de que necessitam diretamente da entidade `(item 1.10, p. 14)`.
-- ⚠️ **Relatórios para fins gerais NÃO apresentam o valor da entidade (item 1.7):** relatórios financeiros não têm o objetivo de mensurar o valor de mercado (*valuation*) da entidade, mas fornecem dados e métricas para **auxiliar os usuários a estimar** esse valor com base em suas próprias expectativas `(CPC 00, p. 13)`.
+- ⚠️ **Relatórios para fins gerais <mark style="background:rgba(255,0,0,0.25)">NÃO apresentam o valor da entidade</mark> (item 1.7):** relatórios financeiros não têm o objetivo de mensurar o valor de mercado (*valuation*) da entidade, mas fornecem dados e métricas para **auxiliar os usuários a estimar** esse valor com base em suas próprias expectativas `(CPC 00, p. 13)`.
 - **Relatórios não suprem todas as necessidades:** investidores e credores precisam buscar dados complementares em outras fontes (conjuntura macroeconômica, política, ambiente concorrencial e regulatório) `(item 1.6)`.
 - **Natureza das informações:** baseiam-se em estimativas, julgamentos e modelos contábeis, e **não em representações exatas** `(item 1.11, p. 14)`.
 - **Desempenho refletido pela Competência vs. Fluxo de Caixa (itens 1.17 a 1.20):**
@@ -338,7 +338,7 @@ As características qualitativas dividem-se em dois grupos hierárquicos:
 
 | Grupo | Características | Papel e Função |
 | :--- | :--- | :--- |
-| **Fundamentais** ("RE RE") | <mark>Relevância</mark> e <mark>Representação Fidedigna</mark> | Determinam **se** a informação entra no relatório; sem ambas, a informação é inútil e **não deve ser divulgada** `(itens 2.4 e 2.20)` |
+| **Fundamentais** ("RE RE") | <mark>Relevância</mark> e <mark>Representação Fidedigna</mark> | Determinam **se** a informação entra no relatório; <mark style="background:rgba(255,0,0,0.25)">sem ambas, a informação é inútil</mark> e **não deve ser divulgada** `(itens 2.4 e 2.20)` |
 | **De Melhoria** ("COCO TV") | <mark>Comparabilidade</mark>, <mark>Capacidade de Verificação</mark>, <mark>Tempestividade</mark> e <mark>Compreensibilidade</mark> | Aumentam e maximizam a utilidade de informações relevantes e fidedignas; **não tornam útil** uma informação irrelevante ou não fidedigna `(itens 2.23 e 2.37)` |
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q67 (gab. D · preliminar)
@@ -728,7 +728,7 @@ A evolução dos princípios fundamentais no Brasil divide-se em três marcos cr
 | **Continuidade** | Art. 5º | Pressupõe que a entidade continuará operando em um **futuro previsível** (mínimo de 12 meses). Condiciona a mensuração: sob continuidade, mede-se pelos **preços de entrada** (custo histórico, custo amortizado); sob descontinuidade ou liquidação, passa-se a uma contabilidade a **preços de saída / liquidação forçada** (valor realizável líquido, valor de desmanche). Se houver incerteza material quanto à continuidade, ela **deve ser expressamente divulgada** em Notas Explicativas. |
 | **Oportunidade** | Art. 6º | Exige mensuração e apresentação de informações **íntegras e tempestivas**. A *integridade* exige registro contábil sem omissões nem excessos (completude fidedigna); a *tempestividade* exige disponibilização a tempo de influenciar a decisão dos usuários. Há tensão dialética: quanto mais rápida a informação, mais subjetiva pode se tornar; porém, a falta de tempestividade destrói sua utilidade e relevância. |
 | **Registro pelo Valor Original** | Art. 7º | Componentes patrimoniais são **inicialmente registrados pelos valores originais das transações**, expressos em moeda nacional. Uma vez integrado ao patrimônio, o valor original pode variar segundo 6 bases subsequentes: (1) **Custo histórico** (caixa pago ou valor justo entregue); (2) **Custo corrente / reposição** (quanto custaria adquirir o mesmo ativo hoje); (3) **Valor realizável líquido** (preço estimado de venda em curso normal menos despesas de alienação); (4) **Valor presente** (fluxos de caixa futuros descontados); (5) **Valor justo** (preço de saída entre partes independentes no mercado principal); e (6) **Atualização monetária** (correção pela perda do poder de compra da moeda). |
-| **Competência** | Art. 9º | Receitas e despesas são reconhecidas no momento do seu **fato gerador**, independentemente do efetivo recebimento ou pagamento. Parágrafo único: pressupõe a **simultaneidade da confrontação de receitas e despesas correlatas** (*matching principle*). É o regime contábil oficial obrigatório para a apuração do resultado e elaboração das demonstrações (BP, DRE, DRA, DMPL, DVA). |
+| **Competência** | Art. 9º | Receitas e despesas são reconhecidas no momento do seu **fato gerador**, <mark style="background:rgba(255,0,0,0.25)">independentemente do efetivo recebimento</mark> ou pagamento. Parágrafo único: pressupõe a **simultaneidade da confrontação de receitas e despesas correlatas** (*matching principle*). É o regime contábil oficial obrigatório para a apuração do resultado e elaboração das demonstrações (BP, DRE, DRA, DMPL, DVA). |
 | **Prudência** | Art. 10 | Emprego de precaução e cautela nos julgamentos sob incerteza. Regra canônica: <mark style="background:#fff88f">entre alternativas igualmente válidas, optar pelo MENOR valor para Ativo e Receita, e pelo MAIOR valor para Passivo e Despesa</mark>. Evita superavaliação patrimonial (ex.: constituição de PECLD, provisões para passivos contingentes prováveis e redução de estoques ao VRL). No CPC 00, foi resgatada como atributo da neutralidade (cautela sem criar reservas ocultas nem subavaliações voluntárias). |
 
 > [!quote]- Texto literal: Resolução CFC nº 750/93 com redação da Resolução CFC nº 1.282/10 (arts. 3º a 10) (LDI CPC 21, p. 6-23)
@@ -1195,7 +1195,7 @@ Antes do encerramento das contas, a escrituração deve ser ajustada para que o 
 
 | Natureza do Ajuste | Situação Factual | Lançamento Inicial (Fato Histórico) | Lançamento de Ajuste de Competência no Encerramento | Conta de Balanço Residual |
 | :--- | :--- | :--- | :--- | :--- |
-| **Despesas Pagas Antecipadamente (Despesas a Vencer)** | A empresa pagou antecipadamente por serviço/cobertura cujo benefício econômico ocorrerá ao longo do tempo (ex.: prêmio de seguro anual pago à vista). | `D Seguros a Vencer (Ativo Circulante)`<br>`C Bancos Conta Movimento (Ativo)` | Apropriação mensal da parcela consumida *pro rata tempore*:<br>`D Despesa de Seguros (DRE)`<br>`C Seguros a Vencer (Ativo Circulante)` | A parcela ainda não decorrida permanece no **Ativo Circulante** (ou ARLP). |
+| **<mark style="background:rgba(255,0,0,0.25)">Despesas Pagas Antecipadamente (Despesas a Vencer)</mark>** | A empresa pagou antecipadamente por serviço/cobertura cujo benefício econômico ocorrerá ao longo do tempo (ex.: prêmio de seguro anual pago à vista). | `D Seguros a Vencer (Ativo Circulante)`<br>`C Bancos Conta Movimento (Ativo)` | Apropriação mensal da parcela consumida *pro rata tempore*:<br>`D Despesa de Seguros (DRE)`<br>`C Seguros a Vencer (Ativo Circulante)` | A parcela ainda não decorrida permanece no **Ativo Circulante** (ou ARLP). |
 | **Despesas Incorridas e Ainda Não Pagas (Despesas a Pagar)** | O fato gerador ocorreu (mão-de-obra consumida, juros do período fluídos), mas o desembolso financeiro ocorrerá no mês seguinte (ex.: salários de dezembro). | Inexistente em data anterior à apropriação. | Reconhecimento do encargo pelo fato gerador:<br>`D Despesa de Salários (DRE)`<br>`C Salários a Pagar (Passivo Circulante)` | A dívida líquida figura no **Passivo Circulante**. |
 | **Receitas Recebidas Antecipadamente (Receitas a Apropriar)** | A empresa recebeu dinheiro de clientes por serviços ou produtos que serão prestados/entregues no futuro (ex.: adiantamento de clientes, assinatura anual). | `D Bancos Conta Movimento (Ativo)`<br>`C Adiantamento de Clientes (Passivo Circulante)` | À medida que o serviço é executado ou o bem entregue:<br>`D Adiantamento de Clientes (Passivo)`<br>`C Receita de Serviços / Vendas (DRE)` | A obrigação residual figura no **Passivo Circulante**. |
 | **Receitas Ganhas e Ainda Não Recebidas (Receitas a Receber)** | O serviço foi prestado ou o rendimento financeiro fluiu no período, mas o recebimento financeiro ocorrerá em data futura (ex.: juros ativos auferidos). | Inexistente em data anterior à apropriação. | Reconhecimento do direito no período de fruição:<br>`D Juros a Receber (Ativo Circulante)`<br>`C Receitas Financeiras (DRE)` | O crédito a receber figura no **Ativo Circulante**. |
@@ -2519,12 +2519,12 @@ Reversão do saldo       D PECLD (saldo não utilizado) / C Outras Receitas Oper
   remanescente
 ```
 
-⚠️ Na **baixa** de um título considerado incobrável, quem sai é a **PECLD** (a provisão já reconhecida), <mark style="background:rgba(255,0,0,0.25)">não uma despesa nova</mark> — a despesa já tinha sido reconhecida no momento da **constituição**.
+⚠️ Na **baixa** de um título considerado incobrável, quem sai é a **PECLD** (a provisão já reconhecida), <mark style="background:rgba(255,0,0,0.25)">não uma despesa nova</mark> — <mark style="background:rgba(255,0,0,0.25)">a despesa já tinha sido reconhecida no momento da</mark> **constituição**.
 
 **Conceito, natureza e nomenclatura** *(TEC · PCLD, p. 8–10, 23)*
 
 - <mark>PECLD</mark> = conta **retificadora do Ativo** que reconhece a parcela de Clientes com recuperação improvável; é a **estimativa do valor que provavelmente não será recebido**. Decorre do regime de competência: a perda é reconhecida no período das receitas, e não só quando a inadimplência se confirma.
-- <mark>Clientes líquido = Clientes − PECLD</mark>. A PECLD **não elimina** o crédito: só evidencia o risco de não realização. Exemplo do PDF: Clientes R$ 100.000, (−) PECLD R$ 4.000, Clientes líquido R$ 96.000. No balanço, a PECLD aparece logo abaixo de Clientes, com sinal negativo (p. 10, 16).
+- <mark><mark style="background:rgba(255,0,0,0.25)">Clientes líquido = Clientes − PECLD</mark></mark>. A PECLD **não elimina** o crédito: só evidencia o risco de não realização. Exemplo do PDF: Clientes R$ 100.000, (−) PECLD R$ 4.000, Clientes líquido R$ 96.000. No balanço, a PECLD aparece logo abaixo de Clientes, com sinal negativo (p. 10, 16).
 - **Nomenclatura:** antes, "Provisão para Devedores Duvidosos" (**PDD**) e "Provisão para Créditos de Liquidação Duvidosa" (**PCLD**). Com o **CPC 25**, "provisão" passou a ser só para obrigações do **Passivo** com incerteza de valor ou prazo; a antiga PCLD, que era do Ativo, virou **PECLD**. As três siglas podem aparecer em prova, mas a atual é PECLD. <mark>Não existem mais provisões no Ativo.</mark>
 
 > [!tip]- Lupa: provisão × PECLD
@@ -4410,7 +4410,7 @@ Assembleia retém parcela do LL prevista em **orçamento de capital** previament
 Existe porque **lucro é valor econômico, não financeiro** — parte dele pode ainda não ter virado caixa.
 
 - **Resultado Financeiro ≥ Dividendos** → **não constitui**.
-- **Resultado Financeiro < Dividendos** → constitui pelo **excesso**, para não destinar lucro ainda não realizado.
+- **Resultado Financeiro < Dividendos** → <mark style="background:rgba(255,0,0,0.25)">constitui pelo</mark> **excesso**, para não destinar lucro ainda não realizado.
 
 ```
 Lucro NÃO Realizado = (+) Equivalência Patrimonial positiva + (+) ganhos a valor de mercado com realização financeira após o fim do exercício seguinte
@@ -9014,7 +9014,7 @@ A correta mensuração do estoque depende da distinção entre **tributos por de
 
 | Tributo | Mecânica de Cálculo | Destinação na Compra Comercial | Destinação na Compra Fabril |
 | --- | --- | --- | --- |
-| **ICMS** | **Por dentro** (incluso no preço da mercadoria). | **Recuperável** (crédito no Ativo), deduzido do custo do estoque. | **Recuperável** para matéria-prima; não recuperável se for uso/consumo. |
+| **ICMS** | **Por dentro** (incluso no preço da mercadoria). | **Recuperável** (crédito no Ativo), <mark style="background:rgba(255,0,0,0.25)">deduzido do custo do estoque</mark>. | **Recuperável** para matéria-prima; não recuperável se for uso/consumo. |
 | **IPI** | **Por fora** (adicionado ao valor da nota fiscal). | **Não recuperável** $\rightarrow$ integra o custo de aquisição do estoque! | **Recuperável** para indústria adquirente de matéria-prima. |
 | **PIS e COFINS** | **Por dentro** (regime cumulativo ou não cumulativo). | Não cumulativo: **recuperável** (crédito). Cumulativo: **custo do estoque**. | Não cumulativo: **recuperável** (crédito). Cumulativo: **custo do estoque**. |
 | **CBS e IBS (Reforma Tributária)** | **Por fora** (modelo IVA dual com não cumulatividade plena). | **Recuperável** $\rightarrow$ crédito no ativo circulante; não integra o custo. | **Recuperável** em todas as operações de insumos e bens; não integra o custo. |

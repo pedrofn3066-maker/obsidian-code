@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-12
+situacao: dominado
+volta_em: 2026-12-19
 erros_heading: 1
 ---
 # remessa para outro estabelecimento da mesma empresa já é fato gerador

@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-12-11
+atualizado: 2026-12-12
 ---
 
 # Agenda
@@ -592,3 +592,13 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 > [!info]- Desempenho (08/12, /aula lotes 8 a 11)
 > **8 de 12 (67%)**: lote 8 2/3, lote 9 1/3, lote 10 3/3 (drill com pista no enunciado: não confirma), lote 11 2/3. Antes, na bateria `/slot S3` P3, 12 de 15 (erros: conciliação, usuários primários do RCPG e empréstimo a diretor). Certos: ARLP de partes relacionadas fora do negócio usual, mútuo usual (chute), ciclo operacional maior que o exercício (FCC SEFAZ-GO 2026), covenant quebrado com waiver posterior (corrigiu a ilusão de saber de 21/11). Padrões: **inverter os lados da conciliação** (3×) e **generalizar o caso do lote anterior** (depósito judicial "sempre" ARLP; depósito à vista "sempre" disponível). Sem ilusão de saber na sessão.
+
+## Língua Inglesa
+
+**Treinado:** 12/12 (/slot S4, baterias P4 e P5; /aula lotes 1 a 4): [[P1 - Língua Inglesa#Cognatos verdadeiros, falsos cognatos (false friends) e vocabulário fiscal-econômico de base]], [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]], [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] e 1 questão em Não verbais, Conjunções e Idioms · **Caderno:** [[ERRO LÍNGUA INGLESA]] (criado em 12/12) · **Aula:** [[Claude - P1 - Língua Inglesa]]
+
+> [!todo] Próxima sessão
+> **13/12, `/revisao`** nos conceitos de Cognatos que voltam, com `!` ou `?` em toda resposta: **duty = imposto aduaneiro** (reincidente: lido 2× como dívida; âncora *duty-free*), *enroll* = inscrever-se, *resume* = retomar e *taxing* = exaustivo (os dois últimos, chutes certos). Depois, `/aula` no quadro de **vocabulário-base fiscal-econômico** do mesmo heading (*allow*, *assessment*, *budget*, *bill*, *surveillance*, *sluggish*, *turmoil*, *boost*). Ainda sem treino: os outros falsos amigos do quadro (*alms*, *anthem*, *costume*, *notorious*, *prejudice*, *several*), Fatores pragmáticos e o Glossário de TI. Os pares *bond*, *cartoon*, *diversion*, *enroll*, *gratuity*, *idiom* e *resume* estão só no PDF 1 (p. 12–13), não na nota: entram pelo `/triar-inbox`.
+
+> [!info]- Desempenho (12/12, /slot S4 e /aula)
+> **21 de 30** (70%): S4 P4 6/11 e P5 4/6 (Interpretação 7/9, Cognatos 3/8); aula 2/3, 4/4, 2/3 e 3/3 (11/13). Padrão: **marcar a tradução "parecida" com o português** (duty → dívida, sensible → sensível, comprehensive → compreensivo, return → restituição, policy → lawsuit, taxing → rewarding, enroll → enrolar): 9 erros, 8 por desconhecimento e 1 por desatenção (*scolding* no objetivo do Text II). O que funcionou: o contraste duty imposto × duty dever e o quadro "a isca é o sentido do português" fecharam os lotes 2 a 4. Sem ilusão de saber; muitas respostas sem marca de confiança. As 6 questões de interpretação e vocabulário da FGV RFB 2023 (Q11, Q14 a Q17) já foram usadas; sobram Q12, Q13 e Q18.

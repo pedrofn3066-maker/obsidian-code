@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P5"
-situacao: ainda errando
-volta_em: 2026-12-08
+situacao: acertou depois
+volta_em: 2026-12-14
 erros_heading: 2
 ---
 # notário e registrador: pessoa física, carnê-leão e livro-caixa (reincidente)

@@ -21,6 +21,14 @@ tags:
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
 >   * **Assunto:** desistência da opção é só alteração cadastral no CNPJ (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** alíquota maior para o supérfluo é seletividade, não progressividade; saldo credor não se perde (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** IPI da indústria optante vai no DAS, pela alíquota efetiva do Anexo II (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** FII: rendimento distribuído isento; ganho na venda das cotas tributado (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** representante comercial sem comércio próprio: IRPF obrigatório, mesmo com CNPJ (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
 >   * **Assunto:** vantagem absoluta nos dois bens não dá vantagem comparativa nos dois (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
@@ -30,6 +38,51 @@ tags:
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
 >   * **Assunto:** PNCP é condição de eficácia; 20 dias úteis licitação, 10 contratação direta (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** VPA nasce no lançamento; receita orçamentária na arrecadação (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** contingente vai às classes 7 e 8, não ao BP (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+>   * **Assunto:** Quadro Principal é circulante × não circulante (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+>   * **Assunto:** caução é ingresso extraorçamentário e permutativo (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Língua Inglesa|P1 - Língua Inglesa]]
+>   * **Assunto:** duty é imposto aduaneiro, não dívida; fine é multa (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta, com quadro).
+>   * **Assunto:** offensive é cognato verdadeiro; sensible é sensato (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta, com quadro).
+>   * **Assunto:** as duas metades de both X and Y têm de bater com o texto (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta).
+>   * **Assunto:** comprehensive é abrangente, não compreensivo (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta).
+>   * **Assunto:** return no contexto tributário é declaração, não restituição (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta).
+>   * **Assunto:** policy é política, linha de ação (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta).
+>   * **Assunto:** taxing é exaustivo, não rewarding nem tributar (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta).
+>   * **Assunto:** customs duties são impostos aduaneiros (levies), não dívidas (reincidente) (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta, com quadro).
+>   * **Assunto:** enroll é inscrever-se, não enrolar (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** Clientes líquido = saldo a receber − PECLD (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** não mostra o valor da entidade (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** pode faltar melhoria, nunca fundamental (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** juros da aplicação são receita todo mês (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** constitui pelo excesso do dividendo sobre o realizado (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** constituição debita despesa; baixa debita PECLD (lote CD2 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** no comércio, ICMS recupera e IPI vai ao custo (lote CD2 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** corrigir para competência devolve o aluguel futuro ao ativo (lote CD2 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
 
 > [!calendar]- 📅 11/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]

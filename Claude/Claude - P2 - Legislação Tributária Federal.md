@@ -17,6 +17,46 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] — MATERIAS/P2 - Legislação Tributária Federal.md:784 e 795 · RIPI, art. 12, parágrafo único
 
+> [!question]- 12/12/2026 · P2 - Legislação Tributária Federal · alíquota maior para o supérfluo é seletividade, não progressividade; saldo credor não se perde (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Seletividade gradua pela ==essencialidade do produto==; progressividade gradua pelo ==tamanho da base==. No IPI a seletividade é obrigatória ("será") e o saldo credor ==passa para os períodos seguintes==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Princípio | O que gradua a alíquota | Exemplo |
+> > | --- | --- | --- |
+> > | Seletividade | essencialidade do produto | IPI (obrigatória), ICMS (facultativa) |
+> > | Progressividade | tamanho da base de cálculo | IR, ITR, IPTU |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: seletividade e não cumulatividade]] — MATERIAS/P2 - Legislação Tributária Federal.md:120 e 122 · CF, art. 153, § 3º, I e II; CTN, arts. 48 e 49, p. u. (PDF IPI Parte 1, p. 8–11)
+
+> [!question]- 12/12/2026 · P2 - Legislação Tributária Federal · IPI da indústria optante vai no DAS, pela alíquota efetiva do Anexo II (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> No Simples, o IPI da indústria entra no ==DAS==, pela ==alíquota efetiva da faixa== e pela repartição do ==Anexo II==; ficam fora do DAS os tributos ligados a comércio exterior e crédito (II, IE, IOF) e o ITR.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: cálculo, alíquota ad valorem e específica (RIPI, art. 189)]] — MATERIAS/P2 - Legislação Tributária Federal.md:1007 · RIPI, art. 189, p. u.; LC 123/2006, art. 13 (PDF IPI Parte 1, p. 19–20)
+
+> [!question]- 12/12/2026 · P2 - Legislação Tributária Federal · FII: rendimento distribuído isento; ganho na venda das cotas tributado (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> FII: o ==rendimento distribuído== é isento para a PF (cotas só em bolsa, ≥ 100 cotistas, cotista < 10%); o ==ganho na venda das cotas== é tributado a 20%.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | FII (PF, cotas só em bolsa) | Tratamento |
+> > | --- | --- |
+> > | Rendimento distribuído | isento (≥ 100 cotistas; cotista < 10%) |
+> > | Ganho na alienação das cotas | tributado a 20% |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] — MATERIAS/P2 - Legislação Tributária Federal.md:1944 · Lei 11.033/2004, art. 3º, III e § 1º; RIR/2018, art. 35, V, d (PDF 7, p. 20–21)
+
+> [!question]- 12/12/2026 · P2 - Legislação Tributária Federal · representante comercial sem comércio próprio: IRPF obrigatório, mesmo com CNPJ (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Representante comercial que ==não pratica comércio por conta própria== é tributado no ==IRPF==, mesmo com CNPJ e registro na Junta; não há opção pelo IRPJ.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)]] — MATERIAS/P2 - Legislação Tributária Federal.md:2180 · RIR/2018, art. 38, III (PDF 7, p. 44)
+
 ### 11/12
 
 > [!question]- 11/12/2026 · P2 - Legislação Tributária Federal · opção pela equiparação não é irretratável (análise enxuta do lote R1 da /revisao S1)

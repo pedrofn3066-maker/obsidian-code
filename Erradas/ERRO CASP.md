@@ -37,6 +37,105 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/12
+
+> [!calendar]- 📅 12/12/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 12/12 15:46 · CASP · Treino de regimes orçamentário e patrimonial pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — VPA nasce no lançamento; receita orçamentária na arrecadação
+> > O Município Alfa lançou R$ 200 mil de IPTU e arrecadou 70% no exercício. Diante desse cenário, assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:#affad1">Receita orçamentária de R$ 140 mil e VPA de R$ 200 mil, reconhecida no lançamento.</mark>
+> > (B) Receita orçamentária de R$ 200 mil e VPA de R$ 140 mil.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Receita orçamentária e VPA de R$ 140 mil, ambas reconhecidas na arrecadação.</mark>
+> > (D) Receita orçamentária de R$ 200 mil no lançamento, sem VPA.
+> > (E) VPA de R$ 140 mil e crédito a receber de R$ 60 mil, sem VPA correspondente.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Dois relógios: o **orçamentário** reconhece a receita na ==arrecadação== (R$ 140 mil); o **patrimonial** reconhece a VPA no ==lançamento==, pelo valor lançado (<span class="g-num">R$ 200 mil</span>), e os R$ 60 mil ficam como crédito tributário a receber. **(C)** aplica o relógio orçamentário aos dois enfoques: é o regime de caixa contaminando a VPA, que segue a competência.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Enfoque | Momento | Valor |
+> > > | --- | --- | --- |
+> > > | Orçamentário (receita) | arrecadação | R$ 140 mil |
+> > > | Patrimonial (VPA) | lançamento (fato gerador) | R$ 200 mil |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Arrecadar só troca crédito a receber por caixa: é fato permutativo, não cria VPA.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Exemplo — enfoque orçamentário × patrimonial]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:493` (exemplo II) · quadro Registros Contábeis do MCASP na mesma nota
+>
+> > [!question]- 12/12 15:46 · CASP · Treino de PCASP e passivo contingente pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — contingente vai às classes 7 e 8, não ao BP
+> > Um passivo contingente traz uma obrigação possível, mas que provavelmente não exigirá saída de recursos. Pelo MCASP, ele deve ser:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">exposto no Quadro Principal do BP e evidenciado em notas explicativas.</mark>
+> > (B) omitido das notas explicativas, dada a improvável saída de recursos.
+> > (C) registrado em contas das classes 2 e 3 do PCASP.
+> > (D) somado ao saldo do passivo permanente.
+> > (E) <mark style="background:#affad1">registrado em contas das classes 7 e 8 do PCASP.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Passivo contingente ==não satisfaz os critérios de reconhecimento== patrimonial: não entra nas classes 1/2 nem no Quadro Principal do BP. Ele é registrado na natureza de **controle**, nas <span class="g-num">classes 7 e 8</span>, e divulgado em nota. **(A)** põe o contingente no Quadro Principal, que só mostra ativos e passivos reconhecidos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Divulgar em nota, sim; expor no Quadro Principal, não.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#As 3 naturezas de informação e as 8 classes]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2098` · caderno 108125502:Q7 (FCC TRF-4 2025)
+>
+> > [!question]- 12/12 15:46 · CASP · Treino de Quadro Principal do BP pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — Quadro Principal é circulante × não circulante
+> > Pelo MCASP, o Quadro Principal do Balanço Patrimonial expõe como:
+> >
+> > (A) passivo circulante as dívidas fundadas que dependem de autorização legislativa para amortização.
+> > (B) ativo permanente os bens móveis destinados à manutenção das atividades.
+> > (C) <mark style="background:#affad1">ativo circulante os ativos não circulantes cuja recuperação se dará pela venda, e não pelo uso, em menos de 12 meses.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">ativo financeiro o caixa e os bancos de livre movimentação.</mark>
+> > (E) passivo circulante as dívidas cujo pagamento independe de autorização orçamentária.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O Quadro Principal segue a NBC TSP 11: ==circulante × não circulante==. Ativo financeiro, ativo permanente e a dependência de autorização são da **Lei 4.320**, que vai para o quadro dos ativos e passivos financeiros e permanentes. **(D)** é verdade na Lei 4.320, mas não é a linguagem do Quadro Principal; **(C)** usa o critério de circulante (realização em até <span class="g-num">12 meses</span>) para o ativo mantido para venda.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quadro | Critério | Grupos |
+> > > | --- | --- | --- |
+> > > | Principal (NBC TSP 11) | prazo e ciclo | circulante × não circulante |
+> > > | Lei 4.320 (art. 105) | autorização orçamentária ou legislativa | financeiro × permanente |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa traz uma definição verdadeira da Lei 4.320 e a põe no quadro errado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#A estrutura da Lei 4.320/64 — financeiro × permanente]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:2889` e `:2861` · caderno 108125502:Q6 (FCC TRF-4 2025)
+>
+> > [!question]- 12/12 15:46 · CASP · Treino de ingresso extraorçamentário pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — caução é ingresso extraorçamentário e permutativo
+> > Uma secretaria recebe de um licitante R$ 20 mil em dinheiro, como caução a devolver. Diante desse cenário, é correto afirmar que há:
+> >
+> > (A) <mark style="background:#affad1">ingresso extraorçamentário e variação patrimonial qualitativa, sem VPA.</mark>
+> > (B) receita orçamentária de capital e VPA.
+> > (C) receita orçamentária corrente, sem efeito patrimonial.
+> > (D) VPA no recebimento e receita orçamentária na devolução.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">registro apenas nas classes 7 e 8.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Caução entra no caixa, mas ==tem de ser devolvida==: nasce junto um passivo de igual valor. Por isso não é receita (é **ingresso extraorçamentário**) e não muda o PL (é **variação qualitativa**, permutativa: +caixa/+obrigação). **(E)** trata a caução como ato potencial; o dinheiro já entrou, então o registro é patrimonial (classes 1 e 2), não só de controle.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ato potencial (classes 7/8) é o que ainda pode afetar o patrimônio; caução em dinheiro já afetou o caixa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Exemplo — enfoque orçamentário × patrimonial]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:496` (exemplo V)
+
 ### 10/12
 
 > [!calendar]- 📅 10/12/2026 (1 dúvida · clique para expandir)

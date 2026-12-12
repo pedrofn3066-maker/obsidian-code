@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "R2"
-situacao: acertou depois
-volta_em: 2026-12-13
+situacao: dominado
+volta_em: 2026-12-19
 erros_heading: 3
 ---
 # doença grave contraída depois da aposentadoria ou pensão também isenta

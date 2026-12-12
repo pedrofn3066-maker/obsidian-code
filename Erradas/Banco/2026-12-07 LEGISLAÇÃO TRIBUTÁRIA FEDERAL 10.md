@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-12-13
+situacao: dominado
+volta_em: 2026-12-19
 erros_heading: 3
 ---
 # pensão por moléstia profissional não é isenta; AVC fora do rol

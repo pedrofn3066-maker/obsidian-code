@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P8"
-situacao: acertou depois
-volta_em: 2026-11-17
+situacao: dominado
+volta_em: 2026-12-19
 erros_heading: 1
 ---
 # intenção de liquidar muda a base das demonstrações

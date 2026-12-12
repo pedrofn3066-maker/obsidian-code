@@ -2,39 +2,32 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 12/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
-^learnkit-497133067
-T | 07/12 11:28 · consumidor final é contribuinte de fato, não de direito |
-MCQ | Analise as afirmativas:
-I. O IPI é extrafiscal por vocação, com alíquotas próprias por produto na TIPI.
-II. No IPI, o contribuinte de direito é o consumidor final, que suporta o ônus.
-III. A redução a zero do IPI prevista na LC 214/2025 para produtos ligados à ZFM não alcança os bens de tecnologia da informação e comunicação.
-Está correto apenas o que se afirma em: |
-A | (D) I e III. |
-O | (A) I. |
-O | (B) II. |
-O | (C) I e II. |
-O | (E) II e III. |
-I | Você marcou B; gabarito D. Causa: não sabia. O IPI é tributo indireto: quem recolhe (contribuinte de direito, o industrial) não é quem suporta o ônus (o consumidor final, contribuinte de fato). Por isso II é falsa. I é verdadeira (extrafiscal, TIPI) e III também (LC 214/2025, art. 454, § 2º: a redução não alcança bens de TIC). **(B)** marcou só a afirmativa falsa. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:37` · PDF (2. IPI – Parte 1, p. 3–4). [[P2 - Legislação Tributária Federal#IPI: características e a Reforma Tributária (ADCT, art. 126, III)]] |
+T | 07/12 11:28 · oficina = até 5 operários e até 5 kW; 60% é do inciso V |
+MCQ | Uma confecção que trabalha por encomenda direta do consumidor tem 8 operários e máquinas de 4 kW. Assinale a afirmativa **correta**. |
+A | (B) Há industrialização, porque o estabelecimento, com mais de 5 operários, não é oficina para o RIPI. |
+O | (A) Não há industrialização, porque o trabalho é por encomenda direta. |
+O | (C) Não há industrialização, porque a força motriz não passa de 5 kW. |
+O | (D) Há industrialização apenas se a mão de obra passar de 60% do valor do produto. |
+O | (E) Não há industrialização, porque confecção de vestuário nunca é industrialização. |
+I | Você marcou D; gabarito B. Causa: não sabia. A confecção de vestuário por encomenda direta só fica fora do IPI se feita em oficina: no máximo 5 operários e, com força motriz, até 5 kW, as duas condições juntas. Com 8 operários não é oficina, logo industrializa. **(D)** trouxe os 60% do trabalho profissional preponderante, que é requisito do inciso V (preparo de qualquer produto), não do IV (vestuário). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:381` · PDF (2. IPI – Parte 1, p. 24). [[P2 - Legislação Tributária Federal#IPI: exclusões do conceito de industrialização (RIPI, arts. 5º e 7º)]] |
 
-^learnkit-344177038
-T | 07/12 21:44 · tabelião e leiloeiro: IRPF obrigatório como trabalho não assalariado |
-MCQ | Ana, tabeliã, e Bruno, leiloeiro público, não são remunerados pelos cofres públicos. Diante desse cenário, é **correto** afirmar que suas rendas |
-A | (B) são tributadas obrigatoriamente pelo IRPF, como trabalho não assalariado. |
-O | (A) podem ser tributadas pelo IRPJ, por opção pelo lucro presumido. |
-O | (C) seguem regimes diferentes: a de Ana vai ao IRPJ, e a de Bruno, ao IRPF. |
-O | (D) são isentas, por decorrerem de delegação de serviço público. |
-O | (E) são tributadas exclusivamente na fonte, pelo cartório e pelo comitente. |
-I | Você marcou E; gabarito B. Causa: chute. Tabelião e leiloeiro público não remunerados pelo erário têm renda de trabalho não assalariado: vai obrigatoriamente ao IRPF, com carnê-leão e livro-caixa, sem opção por lucro real ou presumido. **(E)** erra: não há tributação exclusiva na fonte; quem recebe de pessoa física recolhe pelo carnê-leão. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1336` e `:1344` · RIR/2018, art. 38, IV e V. [[P2 - Legislação Tributária Federal#IRPF]] |
+T | 07/12 11:55 · qualquer produto por encomenda: além da oficina, mão de obra de pelo menos 60% |
+MCQ | Uma marcenaria faz móveis por encomenda direta do consumidor, com 3 operários e máquinas de 3 kW. A mão de obra corresponde a 40% do valor do produto. Assinale a afirmativa **correta**. |
+A | (D) Há industrialização, porque falta o trabalho profissional preponderante (60% do valor). |
+O | (A) Não há industrialização, porque o estabelecimento é oficina. |
+O | (B) Não há industrialização, porque o trabalho é por encomenda direta. |
+O | (C) Há industrialização, porque marcenaria nunca é oficina para o RIPI. |
+O | (E) Não há industrialização, porque a força motriz não passa de 5 kW. |
+I | Você marcou A; gabarito D. Causa: não sabia. Móvel não é vestuário: cai no inciso do preparo de qualquer produto, que exige oficina **e** trabalho profissional preponderante, mão de obra de pelo menos 60% do valor. Com 40%, industrializa. **(A)** parou na oficina. É o espelho do erro da P1: lá o 60% foi para o vestuário, que não exige; aqui faltou no qualquer produto, que exige. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:369` e `:381` · PDF (2. IPI – Parte 1, p. 23–24). [[P2 - Legislação Tributária Federal#IPI: exclusões do conceito de industrialização (RIPI, arts. 5º e 7º)]] |
 
-^learnkit-801908398
-T | 07/12 23:00 · notário e registrador: pessoa física, carnê-leão e livro-caixa (reincidente) |
-MCQ | Sobre a tributação do notário e do registrador não remunerados pelos cofres públicos, é **correto** afirmar que |
-A | (D) são tributados na pessoa física, com carnê-leão e livro-caixa, sem opção por lucro real ou presumido. |
-O | (A) podem optar pelo lucro presumido se a serventia faturar acima de certo limite. |
-O | (B) são tributados pelo IRPJ, por exercerem atividade econômica organizada. |
-O | (C) a renda é tributada exclusivamente na fonte, retida pelos usuários do serviço. |
-O | (E) são isentos, por exercerem função pública delegada. |
-I | Você marcou C; gabarito D. Renda de trabalho não assalariado recebida de pessoa física não tem retenção: o próprio profissional recolhe pelo carnê-leão, com livro-caixa, na pessoa física e sem opção pelo IRPJ. **(C)** repete o erro da P4: tributação exclusiva na fonte é regime de outros rendimentos (13º, PLR, prêmios). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1344` e `:1336` · RIR/2018, art. 38. [[P2 - Legislação Tributária Federal#IRPF]] |
+T | 07/12 11:55 · venda de R$ 30 mil no mês fica abaixo do limite de R$ 35 mil |
+MCQ | José comprou criptomoedas por R$ 5.000,00 e as vendeu por R$ 30.000,00. Foi a única alienação de bens ou direitos dele no mês. Assinale a afirmativa **correta**. |
+A | (D) O ganho de capital é isento. |
+O | (A) O ganho ultrapassa em R$ 10.000,00 o limite de isenção. |
+O | (B) O ganho se calcula sobre o valor da alienação acrescido de 50%, menos o custo. |
+O | (C) A alienação de criptomoedas não é fato gerador do IR, por falta de previsão legal. |
+O | (E) O ganho se calcula sobre o valor da alienação acrescido de 25%, menos o custo. |
+I | Você marcou A; gabarito D. Causa: não sabia. O limite de isenção olha o valor total alienado no mês, não o ganho: até R$ 35.000,00 nos bens e direitos em geral (cripto incluída); R$ 20.000,00 só para ações em balcão. José vendeu R$ 30.000,00 → isento. **(A)** comparou o ganho (R$ 25 mil) com um limite inventado de R$ 15 mil. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1952` · PDF (7. IRPF – Parte 2). [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |
 
 ^learnkit-499072610
 T | 07/12 23:00 · álcool é fato gerador na venda interna; exportação não incide |
@@ -55,6 +48,15 @@ O | (B) nascem no embarque, sob condição suspensiva. |
 O | (C) nascem na entrega do produto ao comprador, de forma definitiva. |
 O | (E) nascem na contratação, sob condição suspensiva, e se aperfeiçoam com a entrega. |
 I | Você marcou E; gabarito D. Causa: não sabia. Os efeitos já nascem na contratação e caem se o pagamento não vier: é condição resolutória (desfaz o que já valia), não suspensiva (que impediria de valer). Aperfeiçoam-se com o recebimento integral, não com a entrega. **(E)** troca as duas coisas. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:208` · RIPI, art. 19, § 2º. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
+
+T | 09/12 12:33 · FII: rendimentos distribuídos isentos para a pessoa física; ganho na venda das cotas tributado |
+MCQ | Carla, pessoa física, tem cotas de FII negociadas exclusivamente em bolsa e atende aos requisitos legais de cotista. No ano, recebeu rendimentos do fundo e vendeu parte das cotas com lucro. Sobre o imposto de renda, é correto afirmar que |
+A | (A) os rendimentos distribuídos são isentos, mas o ganho na venda das cotas é tributado. |
+O | (B) os rendimentos e o ganho na venda são isentos. |
+O | (C) os rendimentos são tributados, e o ganho na venda é isento até R$ 20.000,00 no mês. |
+O | (D) os rendimentos e o ganho na venda são isentos, se o fundo tiver ao menos 50 cotistas. |
+O | (E) só os rendimentos acima de R$ 35.000,00 no mês são tributados. |
+I | Você marcou C; gabarito A. No FII é o contrário do que **(C)** diz: os rendimentos distribuídos são isentos para a pessoa física (Lei 11.033/2004, art. 3º, III), e o ganho na alienação das cotas continua tributado. Os R$ 20 mil mensais valem para ações à vista em bolsa e ouro, não para cotas de FII. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1944` · Lei 11.033/2004, art. 3º, III. [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |
 
 ^learnkit-130253026
 T | 09/12 16:54 · só optam o comerciante que vende bens de produção a industriais ou revendedores e a cooperativa de venda em comum de bens de produção |
@@ -152,3 +154,43 @@ O | (C) Só pode desistir depois de cinco anos contados da opção. |
 O | (D) A desistência depende de requerimento deferido pelo Delegado da RFB, com efeitos retroativos à data do pedido. |
 O | (E) A desistência é automática se ela ficar um ano-calendário sem vender bens de produção. |
 I | Você marcou D; gabarito A. Causa: chute. A equiparação por opção entra e sai pelo mesmo caminho: alteração dos dados cadastrais no CNPJ. Não há pedido a deferir, prazo de carência nem efeito retroativo: a opção não é irretratável, e enquanto a desistência não for formalizada o optante segue com as obrigações principal e acessórias. A D inventa um requerimento com deferimento e retroação que o RIPI não prevê. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:784 e 795 · RIPI, art. 12, parágrafo único. [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] |
+
+T | 12/12 11:58 · IPI da indústria optante vai no DAS, pela alíquota efetiva do Anexo II |
+MCQ | A Indústria Gama fabrica móveis e é optante pelo Simples Nacional. Quanto ao IPI, ela: |
+A | (E) recolhe o IPI no documento único, pela alíquota efetiva da faixa de receita bruta, com a repartição do Anexo II da LC 123/2006. |
+O | (A) fica dispensada do imposto por ser optante. |
+O | (B) recolhe o IPI em guia própria, pela alíquota da TIPI, fora do documento único. |
+O | (C) recolhe no DAS o IPI junto com o IRPJ, o II e o IOF. |
+O | (D) recolhe o IPI pelo Anexo I da LC 123/2006, como as empresas do comércio. |
+I | Você marcou B; gabarito E. O IPI é um dos tributos unificados no DAS do Simples Nacional: a indústria optante não aplica a alíquota da TIPI, paga pela alíquota efetiva da faixa de receita bruta, e a parcela do IPI sai da repartição do Anexo II (indústria). É uma das "outras modalidades de cálculo" que o parágrafo único do art. 189 admite. A B descreve o regime normal; o recolhimento à parte, fora do DAS, vale para II, IE, IOF e ITR, não para o IPI. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:1007 · RIPI, art. 189, p. u.; LC 123/2006, art. 13 (PDF IPI Parte 1, p. 19–20). [[P2 - Legislação Tributária Federal#IPI: cálculo, alíquota ad valorem e específica (RIPI, art. 189)]] |
+
+T | 12/12 11:58 · alíquota maior para o supérfluo é seletividade, não progressividade; saldo credor não se perde |
+MCQ | Analise as afirmativas.
+I. O IPI será seletivo em função da essencialidade do produto.
+II. O IPI será não cumulativo, e o saldo credor que não for aproveitado no período se perde.
+III. Alíquotas maiores para produtos supérfluos expressam a progressividade do IPI.
+Está correto o que se afirma em |
+A | (C) I, apenas. |
+O | (A) I, II e III. |
+O | (B) I e II, apenas. |
+O | (D) II e III, apenas. |
+O | (E) III, apenas. |
+I | Você marcou E; gabarito C. Graduar a alíquota pela essencialidade do produto (mais para o supérfluo, menos para o essencial) é a **seletividade**, e para o IPI ela é obrigatória (será seletivo). Progressividade é alíquota que sobe com a base de cálculo (IR, por exemplo), por isso a III está errada e a I está certa. A II erra porque o saldo credor de um período transfere-se para os períodos seguintes. Você marcou E (só a III): trocou seletividade por progressividade e desconfiou da I, que é a cópia do texto. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:120 e 122 · CF, art. 153, § 3º, I e II; CTN, arts. 48 e 49, p. u. (PDF IPI Parte 1, p. 8–11). [[P2 - Legislação Tributária Federal#IPI: seletividade e não cumulatividade]] |
+
+T | 12/12 12:15 · representante comercial sem comércio próprio: IRPF obrigatório, mesmo com CNPJ |
+MCQ | Tiago é representante comercial autônomo, sem vínculo empregatício, com firma individual registrada e CNPJ, e não pratica atos de comércio por conta própria. Os rendimentos dele: |
+A | (D) são tributados no IRPF, como trabalho não assalariado, mesmo com CNPJ e registro na Junta Comercial. |
+O | (A) são tributados no IRPJ, porque ele tem CNPJ. |
+O | (B) podem ser tributados no IRPJ ou no IRPF, à escolha dele. |
+O | (C) são isentos até o limite da 1ª faixa da tabela. |
+O | (E) são tributados exclusivamente na fonte. |
+I | Você marcou B; gabarito D. Causa: chute. Quem só intermedeia (representante, agente) e não pratica comércio por conta própria tem rendimento de trabalho não assalariado, tributado na pessoa física; o CNPJ e o registro na Junta não mudam isso, e não há opção pelo IRPJ. Só se praticasse comércio por conta própria seria equiparado a PJ. É a mesma lógica do tabelião e do leiloeiro (item 1): não existe escolha entre IRPF e IRPJ. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:2180 · RIR/2018, art. 38, III (PDF 7, p. 44). [[P2 - Legislação Tributária Federal#IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)]] |
+
+T | 12/12 12:15 · FII: rendimento distribuído isento; ganho na venda das cotas tributado |
+MCQ | Uma pessoa física é cotista de um FII cujas cotas são negociadas exclusivamente em bolsa, e os requisitos legais estão cumpridos. Assinale a afirmativa correta. |
+A | (E) Os rendimentos distribuídos são isentos, mas o ganho na alienação das cotas é tributado. |
+O | (A) Os rendimentos distribuídos e o ganho na venda das cotas são isentos. |
+O | (B) Os rendimentos distribuídos são tributados a 20%, e o ganho na venda das cotas é isento. |
+O | (C) Os rendimentos e o ganho são tributados a 15%. |
+O | (D) A isenção dos rendimentos não exige número mínimo de cotistas. |
+I | Você marcou C; gabarito E. Causa: chute. No FII são dois fluxos com tratamentos diferentes: o rendimento distribuído (o "aluguel" que o fundo repassa) é isento para a pessoa física, desde que as cotas sejam negociadas só em bolsa ou balcão organizado e haja pelo menos 100 cotistas; o ganho na venda das cotas continua tributado (20%). A C tributa os dois. É a segunda vez que esse conceito cai (09/12). Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:1944 · Lei 11.033/2004, art. 3º, III e § 1º; RIR/2018, art. 35, V, d (PDF 7, p. 20–21). [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |

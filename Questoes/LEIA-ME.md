@@ -72,6 +72,9 @@ disciplina cobre duas matérias (136 e 189, por exemplo). A nota leva `tec: <idC
 rodar de novo atualiza os números em vez de duplicar, e a nota do `/importar-tec` do
 mesmo dia e matéria recebe os campos do QuestFlow se o total bater (se não bater, o
 script para). `PY/qf-marcas.py` só mostra os contadores, sem gravar.
+**Turnos (desde 12/12/2026):** bloco resolvido em mais de um dia (o plano diz "turno 1/2")
+vira uma nota por turno: `--questoes 16-35` conta só essas questões, grava `questoes: "16-35"`
+e não toca a nota do turno anterior. O plano soma as notas do mesmo `bloco_qf`.
 
 **Decisões do QuestFlow (01/12/2026):** errada com `!` vai para `erros_confianca`
 (conta como lacuna e como falta de teoria no painel); certa com `!` é acerto seguro;

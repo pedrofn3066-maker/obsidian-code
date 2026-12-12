@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P1"
-situacao: dominado
-volta_em: 2026-11-29
+situacao: acertou depois
+volta_em: 2026-12-16
 erros_heading: 2
 ---
 # mesmos métodos = consistência, não comparabilidade

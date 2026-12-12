@@ -72,6 +72,24 @@ O | (D) É revertida pela simples passagem do tempo, porque o valor presente do 
 O | (E) É reconhecida diretamente no patrimônio líquido, sem passar pelo resultado. |
 I | Você marcou C; gabarito B. Causa: chute. No setor público a perda pode ser revertida, mas só se houve mudança nas estimativas desde a última perda; a reversão é VPA e tem teto: o valor contábil que existiria, líquido de depreciação, sem a perda. **(C)** nega a reversão. A passagem do tempo sozinha não reverte (D), e a perda não substitui a depreciação (A): esta continua, recalculada sobre o valor revisado. Fonte: `MATERIAS/P2 - CASP.md:907-908` · caderno CASP Bloco III, Q15 (formato). [[P2 - CASP#Reversão]] |
 
+T | 21/11 17:53 · valor contábil já líquido da perda anterior |
+MCQ | Um imobilizado não gerador de caixa tem custo bruto de R$ 200.000, depreciação acumulada de R$ 50.000 e perda por redução ao valor recuperável já registrada de R$ 20.000. No teste atual: valor justo R$ 140.000, valor justo líquido de despesas de venda R$ 118.000 e valor em uso R$ 125.000. Pela NBC TSP 09, a entidade deve: |
+A | (C) reconhecer perda de R$ 5.000. |
+O | (A) reconhecer perda de R$ 25.000. |
+O | (B) não reconhecer perda, porque o valor justo supera o valor contábil. |
+O | (D) reconhecer perda de R$ 12.000. |
+O | (E) reconhecer perda de R$ 10.000. |
+I | Você marcou A; gabarito C. Causa: chute. O valor contábil é o que está no balanço hoje: custo − depreciação − perdas já registradas = 200 − 50 − 20 = 130 mil. O recuperável é o maior entre líquido de venda (118) e valor em uso (125) = 125 mil. Perda = 130 − 125 = 5 mil. **(A)** esqueceu a perda anterior (150 − 125 = 25). Fonte: `MATERIAS/P2 - CASP.md:893` (mecânica do teste) · caderno CASP Bloco III, Q10 e Q11 (formato). [[P2 - CASP#Mecânica do teste — igual nas duas normas]] |
+
+T | 21/11 17:59 · valor contábil já líquido da perda anterior (ilusão de saber) |
+MCQ | Antes do teste de redução ao valor recuperável, um imóvel público tem custo de R$ 500.000, depreciação acumulada de R$ 120.000 e perda por redução ao valor recuperável já registrada de R$ 30.000. O valor contábil a comparar com o valor recuperável é de: |
+A | (B) R$ 350.000. |
+O | (A) R$ 380.000. |
+O | (C) R$ 500.000. |
+O | (D) R$ 470.000. |
+O | (E) R$ 410.000. |
+I | Você marcou A; gabarito B. Causa: ilusão de saber. A perda registrada antes já saiu do ativo pela conta redutora (classe 1, saldo credor). Então o valor contábil de hoje é custo − depreciação − perda anterior = 500 − 120 − 30 = 350 mil. **(A)** parou na depreciação (380) e esqueceu a redutora da perda: o mesmo erro do lote 4, agora com certeza. Fonte: `MATERIAS/P2 - CASP.md:893-897` (lançamento na redutora do ativo) · caderno CASP Bloco III, Q10 e Q11 (formato). [[P2 - CASP#Mecânica do teste — igual nas duas normas]] |
+
 ^learnkit-617735606
 T | 28/11 18:37 · absorção integral compara objeto final; baixa maturidade usa custeio direto |
 MCQ | Quanto aos métodos de custeio, a NBC TSP 34 **recomenda** a |
@@ -82,6 +100,15 @@ O | (D) utilização do custeio pleno por entidades com menor maturidade do mode
 O | (E) utilização do ABC para rastrear custos diretos até os objetos de custo final. |
 I | Você marcou D; gabarito C. Causa: chute. A norma manda o método crescer com a maturidade: começa no custeio direto (estágio inicial) e só passa à absorção quando os indiretos ficam relevantes. Para comparar o objeto de custo final entre entidades, recomenda-se a absorção integral (pleno), para não subestimar insumos. **(D)** inverte: pleno não é para quem tem menor maturidade. Fonte: `MATERIAS/P2 - CASP.md:1520` e `:1526` · NBC TSP 34 (CFC, 2021). [[P2 - CASP#Obrigatoriedade e método de custeio]] |
 
+T | 28/11 18:37 · débito e crédito na mesma natureza de informação |
+MCQ | Pela regra de integridade dos lançamentos do PCASP, |
+A | (E) débito e crédito ficam na mesma natureza de informação: fecham dentro das classes 1 a 4, ou 5 e 6, ou 7 e 8. |
+O | (A) todo lançamento debita conta patrimonial e credita conta orçamentária. |
+O | (B) os lançamentos de controle (classes 7 e 8) fecham contra a classe 2. |
+O | (C) a classe 5 só se movimenta em contrapartida à classe 1. |
+O | (D) pode-se debitar a classe 6 e creditar a classe 4, desde que os totais sejam iguais. |
+I | Você marcou D; gabarito E. Causa: chute. O PCASP existe para separar as naturezas: o lançamento debita e credita contas da mesma natureza de informação, então fecha dentro de 1 a 4 (patrimonial), 5 e 6 (orçamentária) ou 7 e 8 (controle). **(D)** cruza a classe 6 (orçamentária) com a 4 (patrimonial); totais iguais não salvam. Fonte: `MATERIAS/P2 - CASP.md:2061` · MCASP (Bizu Guruja CASP.4701.128372, §1.6). [[P2 - CASP#Regras de integridade do PCASP]] |
+
 ^learnkit-750317699
 T | 28/11 18:37 · dígito 2 = Intra OFSS |
 MCQ | O 5º nível (subtítulo) das contas patrimoniais do PCASP serve à consolidação. Um saldo com o **dígito 2** nesse nível é |
@@ -91,16 +118,6 @@ O | (B) Inter OFSS – União. |
 O | (C) Inter OFSS – Estado. |
 O | (D) Inter OFSS – Município. |
 I | Você marcou B; gabarito E. Causa: chute. O 5º dígito diz com quem foi a operação. O 1 não sai da consolidação; o 2 é Intra OFSS (operação dentro do mesmo ente, excluída nos consolidados dele); 3, 4 e 5 são Inter OFSS com União, Estado e Município, nessa ordem. **(B)** é o 3. Fonte: `MATERIAS/P2 - CASP.md:2001` · MCASP (Bizu Guruja CASP.4701.128372, §1.4.4). [[P2 - CASP#5º nível (subtítulo): consolidação — Intra e Inter OFSS]] |
-
-^learnkit-983566136
-T | 28/11 18:37 · arrecadação, natureza orçamentária: só classe 6 |
-MCQ | Considerada **apenas a natureza de informação orçamentária**, a arrecadação de receita tributária movimenta, no PCASP, |
-A | (B) apenas a classe 6. |
-O | (A) as classes 1 e 4. |
-O | (C) as classes 5 e 6. |
-O | (D) as classes 1, 4, 5 e 6. |
-O | (E) as classes 7 e 8. |
-I | Você marcou C; gabarito B. A classe 5 registra a aprovação do orçamento (previsão da receita, dotação inicial); a classe 6, a execução. A previsão já foi lançada na LOA (D 5 / C 6 Receita a Realizar); na arrecadação o lançamento fica todo dentro da classe 6: D 6.2.1.1 Receita a Realizar / C 6.2.1.2 Receita Realizada. **(C)** puxa a classe 5, que é do lançamento da previsão, não da arrecadação. Fonte: `MATERIAS/P2 - CASP.md:1935` e `:1949` · MCASP 11ª ed., Parte IV. [[P2 - CASP#As 3 naturezas de informação e as 8 classes]] |
 
 ^learnkit-630045451
 T | 28/11 19:06 · relatório de custos: periodicidade mínima anual, com notas explicativas |
@@ -121,16 +138,6 @@ O | (B) provisões. |
 O | (C) investimentos por equivalência patrimonial. |
 O | (D) estoques. |
 I | Você marcou A; gabarito E. Causa: chute. A R1 (2026) acrescentou ao conteúdo mínimo itens ligados a normas que não existiam em 2018: ativos mantidos para venda e passivos em grupos de alienação (NBC TSP 36) e passivos de benefícios sociais. Caixa, provisões, equivalência e estoques (**A** a **D**) já eram da lista antiga. Fonte: `MATERIAS/P2 - CASP.md:2605` · NBC TSP 11 (R1, 2026). [[P2 - CASP#Itens mínimos do Balanço Patrimonial (NBC TSP 11)]] |
-
-^learnkit-184442405
-T | 29/11 07:06 · arrecadação tributária, natureza orçamentária = só classe 6 |
-MCQ | Na arrecadação de receita tributária por um ente público, considerando o PCASP, é correto afirmar: |
-A | (B) na natureza orçamentária, o registro usa apenas a classe 6, e o lançamento fecha dentro da mesma natureza de informação. |
-O | (A) na natureza de informação orçamentária, o registro usa as classes 5 e 6. |
-O | (C) o lançamento pode debitar conta da classe 1 e creditar conta da classe 6, por se tratar da mesma operação. |
-O | (D) na natureza orçamentária, o registro usa as classes 1 e 4. |
-O | (E) os lançamentos fecham dentro das classes 1 a 4 ou dentro das classes 5 a 8. |
-I | Você marcou A; gabarito B. A natureza orçamentária tem duas classes: 5 (controles da aprovação: previsão e fixação) e 6 (controles da execução). A arrecadação é execução da receita, então o registro fica só na classe 6: D 6.2.1.1 Receita a Realizar / C 6.2.1.2 Receita Realizada. A classe 5 foi usada antes, na previsão da LOA, não na arrecadação. A marcada (A) junta aprovação e execução. Fonte: MATERIAS/P2 - CASP.md:1941 e :2073 · FCC Pref. SP 2012. [[P2 - CASP#As 3 naturezas de informação e as 8 classes]] |
 
 ^learnkit-196694379
 T | 29/11 19:36 · transferências recebidas são fluxo operacional |
@@ -159,3 +166,39 @@ O | (C) II e III. |
 O | (D) I, II e IV. |
 O | (E) I, II, III e IV. |
 I | Você marcou C; gabarito A. Causa: não sabia. O RCPG é feito para quem não pode exigir relatório sob medida: os **usuários de serviços** (cidadão, associação de moradores) e os **provedores de recursos**, mais os seus **representantes** (o Legislativo). Quem tem força para pedir informação específica (banco credor, agência de risco, analistas, mídia) usa o RCPG, mas não é para ele que o RCPG é feito. **(C)** escolheu justamente os dois técnicos, que ficam de fora. Fonte: `MATERIAS/P2 - CASP.md:159` · FCC 2026 SEFAZ-CE Q69. [[P2 - CASP#- NBC TSP - Estrutura Conceitual]] |
+
+T | 12/12 15:46 · caução é ingresso extraorçamentário e permutativo |
+MCQ | Uma secretaria recebe de um licitante R$ 20 mil em dinheiro, como caução a devolver. Diante desse cenário, é correto afirmar que há: |
+A | (A) ingresso extraorçamentário e variação patrimonial qualitativa, sem VPA. |
+O | (B) receita orçamentária de capital e VPA. |
+O | (C) receita orçamentária corrente, sem efeito patrimonial. |
+O | (D) VPA no recebimento e receita orçamentária na devolução. |
+O | (E) registro apenas nas classes 7 e 8. |
+I | Você marcou E; gabarito A. Causa: não sabia. Caução entra no caixa, mas tem de ser devolvida: nasce junto um passivo de igual valor. Por isso não é receita (é **ingresso extraorçamentário**) e não muda o PL (é **variação qualitativa**, permutativa: +caixa/+obrigação). **(E)** trata a caução como ato potencial; o dinheiro já entrou, então o registro é patrimonial (classes 1 e 2), não só de controle. Fonte: `MATERIAS/P2 - CASP.md:496` (exemplo V). [[P2 - CASP#Exemplo — enfoque orçamentário × patrimonial]] |
+
+T | 12/12 15:46 · VPA nasce no lançamento; receita orçamentária na arrecadação |
+MCQ | O Município Alfa lançou R$ 200 mil de IPTU e arrecadou 70% no exercício. Diante desse cenário, assinale a afirmativa correta. |
+A | (A) Receita orçamentária de R$ 140 mil e VPA de R$ 200 mil, reconhecida no lançamento. |
+O | (B) Receita orçamentária de R$ 200 mil e VPA de R$ 140 mil. |
+O | (C) Receita orçamentária e VPA de R$ 140 mil, ambas reconhecidas na arrecadação. |
+O | (D) Receita orçamentária de R$ 200 mil no lançamento, sem VPA. |
+O | (E) VPA de R$ 140 mil e crédito a receber de R$ 60 mil, sem VPA correspondente. |
+I | Você marcou C; gabarito A. Causa: não sabia. Dois relógios: o **orçamentário** reconhece a receita na arrecadação (R$ 140 mil); o **patrimonial** reconhece a VPA no lançamento, pelo valor lançado (R$ 200 mil), e os R$ 60 mil ficam como crédito tributário a receber. **(C)** aplica o relógio orçamentário aos dois enfoques: é o regime de caixa contaminando a VPA, que segue a competência. Fonte: `MATERIAS/P2 - CASP.md:493` (exemplo II) · quadro Registros Contábeis do MCASP na mesma nota. [[P2 - CASP#Exemplo — enfoque orçamentário × patrimonial]] |
+
+T | 12/12 15:46 · contingente vai às classes 7 e 8, não ao BP |
+MCQ | Um passivo contingente traz uma obrigação possível, mas que provavelmente não exigirá saída de recursos. Pelo MCASP, ele deve ser: |
+A | (E) registrado em contas das classes 7 e 8 do PCASP. |
+O | (A) exposto no Quadro Principal do BP e evidenciado em notas explicativas. |
+O | (B) omitido das notas explicativas, dada a improvável saída de recursos. |
+O | (C) registrado em contas das classes 2 e 3 do PCASP. |
+O | (D) somado ao saldo do passivo permanente. |
+I | Você marcou A; gabarito E. Causa: não sabia. Passivo contingente não satisfaz os critérios de reconhecimento patrimonial: não entra nas classes 1/2 nem no Quadro Principal do BP. Ele é registrado na natureza de **controle**, nas classes 7 e 8, e divulgado em nota. **(A)** põe o contingente no Quadro Principal, que só mostra ativos e passivos reconhecidos. Fonte: `MATERIAS/P2 - CASP.md:2098` · caderno 108125502:Q7 (FCC TRF-4 2025). [[P2 - CASP#As 3 naturezas de informação e as 8 classes]] |
+
+T | 12/12 15:46 · Quadro Principal é circulante × não circulante |
+MCQ | Pelo MCASP, o Quadro Principal do Balanço Patrimonial expõe como: |
+A | (C) ativo circulante os ativos não circulantes cuja recuperação se dará pela venda, e não pelo uso, em menos de 12 meses. |
+O | (A) passivo circulante as dívidas fundadas que dependem de autorização legislativa para amortização. |
+O | (B) ativo permanente os bens móveis destinados à manutenção das atividades. |
+O | (D) ativo financeiro o caixa e os bancos de livre movimentação. |
+O | (E) passivo circulante as dívidas cujo pagamento independe de autorização orçamentária. |
+I | Você marcou D; gabarito C. Causa: desatenção. O Quadro Principal segue a NBC TSP 11: circulante × não circulante. Ativo financeiro, ativo permanente e a dependência de autorização são da **Lei 4.320**, que vai para o quadro dos ativos e passivos financeiros e permanentes. **(D)** é verdade na Lei 4.320, mas não é a linguagem do Quadro Principal; **(C)** usa o critério de circulante (realização em até 12 meses) para o ativo mantido para venda. Fonte: `MATERIAS/P2 - CASP.md:2889` e `:2861` · caderno 108125502:Q6 (FCC TRF-4 2025). [[P2 - CASP#A estrutura da Lei 4.320/64 — financeiro × permanente]] |

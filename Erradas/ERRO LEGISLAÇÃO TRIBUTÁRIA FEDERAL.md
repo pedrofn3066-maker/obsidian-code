@@ -20,7 +20,7 @@ tags:
 
 ### 12/12
 
-> [!calendar]- 📅 12/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 12/12/2026 (5 dúvidas · clique para expandir)
 > > [!question]- 12/12 11:08 · Legislação Tributária Federal · Treino de IPI: equiparação por opção pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — desistência da opção é só alteração cadastral no CNPJ
 > > A Comercial Beta Ltda. vende máquinas industriais a fábricas e, para que os clientes aproveitem o crédito de IPI, optou pela equiparação a estabelecimento industrial. Dois anos depois, quer deixar de ser contribuinte do imposto. Diante desse cenário, assinale a afirmativa correta.
 > >
@@ -44,6 +44,113 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]]
 > > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:784 e 795 · RIPI, art. 12, parágrafo único
+>
+> > [!question]- 12/12 11:58 · Legislação Tributária Federal · Treino de IPI: seletividade e não cumulatividade pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — alíquota maior para o supérfluo é seletividade, não progressividade; saldo credor não se perde
+> > Analise as afirmativas.
+> > I. O IPI será seletivo em função da essencialidade do produto.
+> > II. O IPI será não cumulativo, e o saldo credor que não for aproveitado no período se perde.
+> > III. Alíquotas maiores para produtos supérfluos expressam a progressividade do IPI.
+> > Está correto o que se afirma em
+> >
+> > (A) I, II e III.
+> > (B) I e II, apenas.
+> > (C) <mark style="background:#affad1">I, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">III, apenas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Graduar a alíquota pela ==essencialidade do produto== (mais para o supérfluo, menos para o essencial) é a **seletividade**, e para o IPI ela é obrigatória (<span class="g-cond">será</span> seletivo). Progressividade é alíquota que sobe com a base de cálculo (IR, por exemplo), por isso a III está errada e a I está certa. A II erra porque o saldo credor de um período ==transfere-se para os períodos seguintes==. Você marcou E (só a III): trocou seletividade por progressividade e desconfiou da I, que é a cópia do texto.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Princípio | O que gradua a alíquota | Exemplo |
+> > > | --- | --- | --- |
+> > > | Seletividade | essencialidade do produto | IPI (obrigatória), ICMS (facultativa) |
+> > > | Progressividade | tamanho da base de cálculo | IR, ITR, IPTU |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar seletividade por progressividade; dizer que o saldo credor se perde no período.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, arts. 48 e 49, p. u.
+> > > Art. 48. O imposto é seletivo em função da essencialidade dos produtos.
+> > > Art. 49 (...) Parágrafo único. O saldo verificado, em determinado período, em favor do contribuinte transfere-se para o período ou períodos seguintes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: seletividade e não cumulatividade]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:120 e 122 · CF, art. 153, § 3º, I e II; CTN, arts. 48 e 49, p. u. (PDF IPI Parte 1, p. 8–11)
+>
+> > [!question]- 12/12 11:58 · Legislação Tributária Federal · Treino de IPI: cálculo no Simples Nacional pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — IPI da indústria optante vai no DAS, pela alíquota efetiva do Anexo II
+> > A Indústria Gama fabrica móveis e é optante pelo Simples Nacional. Quanto ao IPI, ela:
+> >
+> > (A) fica dispensada do imposto por ser optante.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">recolhe o IPI em guia própria, pela alíquota da TIPI, fora do documento único.</mark>
+> > (C) recolhe no DAS o IPI junto com o IRPJ, o II e o IOF.
+> > (D) recolhe o IPI pelo Anexo I da LC 123/2006, como as empresas do comércio.
+> > (E) <mark style="background:#affad1">recolhe o IPI no documento único, pela alíquota efetiva da faixa de receita bruta, com a repartição do Anexo II da LC 123/2006.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O IPI é um dos tributos ==unificados no DAS== do Simples Nacional: a indústria optante não aplica a alíquota da TIPI, paga <span class="g-cond">pela alíquota efetiva da faixa de receita bruta</span>, e a parcela do IPI sai da repartição do <span class="g-num">Anexo II</span> (indústria). É uma das "outras modalidades de cálculo" que o parágrafo único do art. 189 admite. A B descreve o regime normal; o recolhimento à parte, fora do DAS, vale para II, IE, IOF e ITR, não para o IPI.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que o IPI fica fora do DAS como o II e o IOF.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: cálculo, alíquota ad valorem e específica (RIPI, art. 189)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:1007 · RIPI, art. 189, p. u.; LC 123/2006, art. 13 (PDF IPI Parte 1, p. 19–20)
+>
+> > [!question]- 12/12 12:15 · Legislação Tributária Federal · Treino de IRPF: FII pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — FII: rendimento distribuído isento; ganho na venda das cotas tributado
+> > Uma pessoa física é cotista de um FII cujas cotas são negociadas exclusivamente em bolsa, e os requisitos legais estão cumpridos. Assinale a afirmativa correta.
+> >
+> > (A) Os rendimentos distribuídos e o ganho na venda das cotas são isentos.
+> > (B) Os rendimentos distribuídos são tributados a 20%, e o ganho na venda das cotas é isento.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Os rendimentos e o ganho são tributados a 15%.</mark>
+> > (D) A isenção dos rendimentos não exige número mínimo de cotistas.
+> > (E) <mark style="background:#affad1">Os rendimentos distribuídos são isentos, mas o ganho na alienação das cotas é tributado.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No FII são dois fluxos com tratamentos diferentes: o ==rendimento distribuído== (o "aluguel" que o fundo repassa) é <span class="g-cond">isento</span> para a pessoa física, desde que as cotas sejam negociadas só em bolsa ou balcão organizado e haja pelo menos 100 cotistas; o ==ganho na venda das cotas== <span class="g-cond">continua tributado</span> (20%). A C tributa os dois. É a segunda vez que esse conceito cai (09/12).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | FII (PF, cotas só em bolsa) | Tratamento |
+> > > | --- | --- |
+> > > | Rendimento distribuído | isento (≥ 100 cotistas; cotista < 10%) |
+> > > | Ganho na alienação das cotas | tributado a 20% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Estender a isenção ao ganho na venda das cotas, ou tributar o rendimento distribuído.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:1944 · Lei 11.033/2004, art. 3º, III e § 1º; RIR/2018, art. 35, V, d (PDF 7, p. 20–21)
+>
+> > [!question]- 12/12 12:15 · Legislação Tributária Federal · Treino de IRPF: trabalho não assalariado pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — representante comercial sem comércio próprio: IRPF obrigatório, mesmo com CNPJ
+> > Tiago é representante comercial autônomo, sem vínculo empregatício, com firma individual registrada e CNPJ, e não pratica atos de comércio por conta própria. Os rendimentos dele:
+> >
+> > (A) são tributados no IRPJ, porque ele tem CNPJ.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">podem ser tributados no IRPJ ou no IRPF, à escolha dele.</mark>
+> > (C) são isentos até o limite da 1ª faixa da tabela.
+> > (D) <mark style="background:#affad1">são tributados no IRPF, como trabalho não assalariado, mesmo com CNPJ e registro na Junta Comercial.</mark>
+> > (E) são tributados exclusivamente na fonte.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Quem só intermedeia (representante, agente) e ==não pratica comércio por conta própria== tem rendimento de ==trabalho não assalariado==, tributado na pessoa física; o CNPJ e o registro na Junta <span class="g-cond">não mudam isso</span>, e não há opção pelo IRPJ. Só se praticasse comércio por conta própria seria equiparado a PJ. É a mesma lógica do tabelião e do leiloeiro (item 1): não existe escolha entre IRPF e IRPJ.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que o CNPJ ou a firma individual abrem a opção pelo IRPJ.
+> >
+> > > [!quote]- 📜 Texto literal — RIR/2018, art. 38, III
+> > > III - remuneração dos agentes, dos representantes e outras pessoas sem vínculo empregatício que, ao tomar parte em atos de comércio, não os pratiquem por conta própria;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:2180 · RIR/2018, art. 38, III (PDF 7, p. 44)
 
 ### 11/12
 

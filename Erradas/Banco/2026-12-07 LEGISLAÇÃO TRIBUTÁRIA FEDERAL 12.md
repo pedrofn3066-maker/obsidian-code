@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P2"
 situacao: acertou depois
 volta_em: 2026-12-15
-erros_heading: 1
+erros_heading: 2
 ---
 # tabelião e leiloeiro: ambos no IRPF, sem opção pelo IRPJ
 

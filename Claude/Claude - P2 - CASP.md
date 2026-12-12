@@ -8,6 +8,48 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 12/12
+
+> [!question]- 12/12/2026 · P2 - CASP · VPA nasce no lançamento; receita orçamentária na arrecadação (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Receita tem ==dois momentos==: orçamentária na **arrecadação**, VPA no **lançamento**. No caso do IPTU lançado de 200 e arrecadado 140: receita orçamentária 140, VPA 200 e crédito a receber 60. A arrecadação depois do lançamento é permutativa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Enfoque | Momento | Valor |
+> > | --- | --- | --- |
+> > | Orçamentário (receita) | arrecadação | R$ 140 mil |
+> > | Patrimonial (VPA) | lançamento (fato gerador) | R$ 200 mil |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Exemplo — enfoque orçamentário × patrimonial]] — `MATERIAS/P2 - CASP.md:493` (exemplo II) · quadro Registros Contábeis do MCASP na mesma nota
+
+> [!question]- 12/12/2026 · P2 - CASP · contingente vai às classes 7 e 8, não ao BP (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Contingente = ==controle, classes 7 e 8==, mais nota explicativa. Nunca classes 1/2, nunca Quadro Principal do BP, nunca passivo permanente.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#As 3 naturezas de informação e as 8 classes]] — `MATERIAS/P2 - CASP.md:2098` · caderno 108125502:Q7 (FCC TRF-4 2025)
+
+> [!question]- 12/12/2026 · P2 - CASP · Quadro Principal é circulante × não circulante (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Primeiro pergunte ==qual quadro==. No Principal: circulante × não circulante. Financeiro × permanente só no quadro da Lei 4.320. Ativo mantido para venda que se realiza em menos de 12 meses vai para o circulante.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quadro | Critério | Grupos |
+> > | --- | --- | --- |
+> > | Principal (NBC TSP 11) | prazo e ciclo | circulante × não circulante |
+> > | Lei 4.320 (art. 105) | autorização orçamentária ou legislativa | financeiro × permanente |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#A estrutura da Lei 4.320/64 — financeiro × permanente]] — `MATERIAS/P2 - CASP.md:2889` e `:2861` · caderno 108125502:Q6 (FCC TRF-4 2025)
+
+> [!question]- 12/12/2026 · P2 - CASP · caução é ingresso extraorçamentário e permutativo (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Dinheiro que entra para ser devolvido (==caução, depósito de terceiros==) é ingresso extraorçamentário e fato permutativo: +caixa / +passivo, sem VPA e sem receita orçamentária.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#Exemplo — enfoque orçamentário × patrimonial]] — `MATERIAS/P2 - CASP.md:496` (exemplo V)
+
 ### 10/12
 
 > [!question]- 10/12/2026 · P2 - CASP · usuários primários dos RCPG incluem o Legislativo; agência de risco não (análise enxuta do lote R1 da /revisao S1)

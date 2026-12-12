@@ -117,7 +117,7 @@ status: esqueleto
 ### IPI: seletividade e não cumulatividade
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Seletividade** (CF, art. 153, § 3º, I; CTN, art. 48): o IPI <mark>será</mark> seletivo em função da **essencialidade** do produto. Como imposto real ignora a pessoa do contribuinte, a seletividade corrige a distorção, tributando mais o supérfluo e menos o essencial, e liga-se à **capacidade contributiva**; é também o canal da extrafiscalidade (ex. do PDF: cigarros chegam a 300%) (p. 8–9).
+- **Seletividade** (CF, art. 153, § 3º, I; CTN, art. 48): o IPI <mark>será</mark> <mark style="background:rgba(255,0,0,0.25)">seletivo em função da</mark> **essencialidade** do produto. Como imposto real ignora a pessoa do contribuinte, a seletividade corrige a distorção, tributando mais o supérfluo e menos o essencial, e liga-se à **capacidade contributiva**; é também o canal da extrafiscalidade (ex. do PDF: cigarros chegam a 300%) (p. 8–9).
 - **Não cumulatividade** (CF, art. 153, § 3º, II): compensa-se o que é devido em cada operação com o montante cobrado nas anteriores, evitando o **efeito cascata** (p. 10).
 - Mecânica: a aquisição de produto tributado gera **crédito** no livro fiscal; a saída do produto industrializado gera **débito**; no fim do período, confrontam-se os dois e recolhe-se o saldo devedor. <mark>Saldo credor passa para os períodos seguintes</mark> (CTN, art. 49, parágrafo único) (p. 11).
 - Seletividade e não cumulatividade já existiam antes da CF/88 (EC 18/1965 e Lei 4.502/1964) (p. 9–10). Isonomia, não confisco e irretroatividade valem para o IPI como para qualquer tributo (p. 12).
@@ -125,7 +125,7 @@ status: esqueleto
 > [!quote]- Texto literal: CTN, arts. 48 e 49, parágrafo único; CF, art. 153, § 3º, II (PDF, p. 9–11)
 > Art. 48. O imposto é seletivo em função da essencialidade dos produtos.
 >
-> Art. 49: (...) Parágrafo único. O saldo verificado, em determinado período, em favor do contribuinte transfere-se para o período ou períodos seguintes.
+> Art. 49: (...) Parágrafo único. O saldo verificado, em determinado período, em favor do contribuinte <mark style="background:rgba(255,0,0,0.25)">transfere-se para o período ou períodos seguintes</mark>.
 >
 > CF, art. 153, § 3º - O imposto previsto no inciso IV (IPI): (...) II - será não-cumulativo, compensando-se o que for devido em cada operação com o montante cobrado nas anteriores;
 
@@ -1004,7 +1004,7 @@ status: esqueleto
 - O imposto se calcula aplicando a **alíquota da TIPI** sobre o **valor tributável** (art. 189): a regra é a alíquota <mark>ad valorem</mark>, um percentual sobre o valor (ex. do PDF: 10% sobre R$ 500) (p. 19).
 - O parágrafo único admite **outras modalidades** em legislação específica (p. 19–20):
   - **alíquota específica (ad rem)**: valor por unidade de medida (ex. do PDF: R$ 1,00 por maço de cigarro), e a base passa a ser a unidade (kg, por exemplo);
-  - **Simples Nacional**: o IPI da indústria optante entra no recolhimento unificado, pela alíquota efetiva da faixa de receita bruta e pela repartição do **Anexo II** da LC 123/2006.
+  - **Simples Nacional**: o IPI da indústria optante entra no recolhimento unificado, <mark style="background:rgba(255,0,0,0.25)">pela alíquota efetiva da faixa de receita bruta</mark> e pela repartição do **Anexo II** da LC 123/2006.
 - "Valor tributável" no RIPI = <mark>base de cálculo</mark> (p. 20–21).
 
 > [!quote]- Texto literal: RIPI, art. 189 (Planalto, vigente)
@@ -1941,7 +1941,7 @@ Regime dos lucros e dividendos a partir da Lei 15.270/2025 (p. 17–19):
 
 - **Mercado financeiro e agronegócio isentos na PF (RIR/2018, art. 35, V; Lei 11.033/2004, art. 3º, p. 19–21):**
   - Caderneta de **poupança** (`a`); resgate de **PAIT** na parcela das contribuições do próprio participante (`b`); remuneração de **LH, CRI e LCI** (`c`), de **CDA, WA, CDCA, LCA e CRA** (`f`) e de **CPR com liquidação financeira** negociada no mercado financeiro (`g`); variação cambial de **depósitos não remunerados em instituições financeiras no exterior** convertidos pelo câmbio de compra de 31/12 (`i`).
-  - **FII e Fiagro (`d`; Lei 11.033/2004, art. 3º, III e § 1º):** rendimentos distribuídos por FII (e Fiagro) cujas cotas sejam admitidas à negociação **exclusivamente em bolsa ou balcão organizado** (os ganhos na **alienação** das cotas continuam tributados!).
+  - **FII e Fiagro (`d`; Lei 11.033/2004, art. 3º, III e § 1º):** rendimentos distribuídos por FII (e Fiagro) cujas cotas sejam admitidas à negociação **exclusivamente em bolsa ou balcão organizado** (os ganhos na **alienação** das cotas <mark style="background:rgba(255,0,0,0.25)">continuam tributados</mark>!).
   - **Mercado à vista de ações em bolsa e ouro ativo financeiro (`e`):** ganhos líquidos isentos quando o **valor das alienações no mês** for <mark>igual ou inferior a R$ 20.000,00</mark> para o conjunto de ações e para o ouro, **respectivamente** (p. 20).
 - **Isenções de ganho de capital na alienação de bens e imóveis (RIR/2018, art. 35, VI; IN SRF 599/2005, p. 21–25):**
 
@@ -2177,7 +2177,7 @@ Comparativo PGBL / Previdência Fechada / FAPI × VGBL (p. 39–41):
 ### IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Trabalho não assalariado — tributado na PF (RIR/2018, art. 38, p. 43–44 e 70–71):** honorários de profissionais liberais (`I`); ocupações não comerciais (`II`); agentes e **representantes comerciais** sem vínculo que **não pratiquem atos de comércio por conta própria** (`III` — ⚠️ tributados no **IRPF mesmo que tenham firma individual com CNPJ e registro na Junta**; se praticarem comércio por conta própria, equiparam-se a PJ, p. 44); **emolumentos e custas de tabeliães, notários e serventuários** não remunerados exclusivamente pelos cofres públicos (`IV`) e **corretagens/comissões de corretores, leiloeiros e despachantes** (`V` — ambos obrigatoriamente no **IRPF**, FGV ATRFB 2023, p. 70–71); empreitada **unicamente de lavor** (`VI`); **direitos autorais explorados diretamente pelo autor/criador** (`VII` — se explorados por terceiros, viram *royalties*, art. 44, IV); serviços em processo judicial (`VIII`, peritos, síndicos etc.).
+- **Trabalho não assalariado — tributado na PF (RIR/2018, art. 38, p. 43–44 e 70–71):** honorários de profissionais liberais (`I`); ocupações não comerciais (`II`); agentes e **representantes comerciais** sem vínculo que **não pratiquem atos de comércio por conta própria** (`III` — ⚠️ tributados no **IRPF <mark style="background:rgba(255,0,0,0.25)">mesmo que tenham firma individual com CNPJ e registro na Junta</mark>**; se praticarem comércio por conta própria, equiparam-se a PJ, p. 44); **emolumentos e custas de tabeliães, notários e serventuários** não remunerados exclusivamente pelos cofres públicos (`IV`) e **corretagens/comissões de corretores, leiloeiros e despachantes** (`V` — ambos obrigatoriamente no **IRPF**, FGV ATRFB 2023, p. 70–71); empreitada **unicamente de lavor** (`VI`); **direitos autorais explorados diretamente pelo autor/criador** (`VII` — se explorados por terceiros, viram *royalties*, art. 44, IV); serviços em processo judicial (`VIII`, peritos, síndicos etc.).
 - **Bases reduzidas para transporte e garimpagem (RIR/2018, arts. 39 e 40; Lei 7.713/1988, arts. 9º e 10, p. 44–47):**
 
 Percentuais tributáveis mínimos no transporte e na garimpagem (p. 45–47):

@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-10
+situacao: ainda errando
+volta_em: 2026-12-13
 erros_heading: 2
 ---
 # oficina = até 5 operários e até 5 kW; 60% é do inciso V

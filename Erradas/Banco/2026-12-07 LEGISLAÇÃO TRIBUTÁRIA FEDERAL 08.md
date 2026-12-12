@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
 situacao: acertou depois
-volta_em: 2026-12-12
+volta_em: 2026-12-14
 erros_heading: 1
 ---
 # renda do exterior de residente = universalidade, não generalidade

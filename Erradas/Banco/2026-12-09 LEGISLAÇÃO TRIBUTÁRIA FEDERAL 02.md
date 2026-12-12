@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-13
+situacao: dominado
+volta_em: 2026-12-19
 erros_heading: 3
 ---
 # pensão é isenta nas doenças graves do rol, exceto moléstia profissional, mesmo se a doença vier depois (reincidente)

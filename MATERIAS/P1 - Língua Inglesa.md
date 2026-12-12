@@ -46,7 +46,7 @@ status: esqueleto
 | `collar` | colarinho, coleira | ≠ colar (*necklace*) |
 | `college` | faculdade | ≠ colégio (*high school*) |
 | `compliment` | elogio | ≠ complemento (*complement*) |
-| `comprehensive` | <mark>amplo, extenso, abrangente</mark> | ≠ compreensivo (*understanding*) |
+| `comprehensive` | <mark><mark style="background:rgba(255,0,0,0.25)">amplo, extenso, abrangente</mark></mark> | ≠ compreensivo (*understanding*) |
 | `confident` | confiante | ≠ confidente (*confidant, confider*) — IBFC 2022 |
 | `costume` | fantasia, traje; vestir a caráter | ≠ costume/hábito (*custom/habit*) |
 | `data` | <mark>dados</mark> (números, informações) | ≠ data do calendário (*date*) |
@@ -59,7 +59,7 @@ status: esqueleto
 | `fabric` | tecido | ≠ fábrica (*factory/plant*) |
 | `grip` | agarrar firme | ≠ gripe (*flu*) |
 | `hazard` | <mark>perigo, arriscar</mark> | ≠ azar (*bad luck*) |
-| `income tax return` | <mark>declaração de imposto de renda</mark> | ⚠️ `return` = "declaração" **apenas no contexto tributário** (p. 11) |
+| `income tax return` | <mark><mark style="background:rgba(255,0,0,0.25)">declaração de imposto de renda</mark></mark> | ⚠️ `return` = "declaração" **apenas no contexto tributário** (p. 11) |
 | `interest` | <mark>juros</mark> (ou interesse) | ⚠️ Em finanças/tributação, costuma ser **juros** |
 | `journal` | periódico, revista especializada | ≠ jornal diário (*newspaper*) |
 | `legend` | lenda | ≠ legenda (*subtitle/caption*) |
@@ -71,7 +71,7 @@ status: esqueleto
 | `parents` | pais (pai e mãe) | ≠ parentes (*relatives*) |
 | `particular` | específico | ≠ privado (*private*) |
 | `plant` | planta, **fábrica/usina** | Em economia/indústria = fábrica |
-| `policy` | <mark>política (diretrizes)</mark> / apólice | ≠ polícia (*police*) |
+| `policy` | <mark><mark style="background:rgba(255,0,0,0.25)">política (diretrizes)</mark></mark> / apólice | ≠ polícia (*police*) |
 | `prejudice` | <mark>preconceito</mark> (ou prejuízo jurídico em *without prejudice*) | ≠ prejuízo financeiro comum (*loss/damage*) |
 | `pretend` | <mark>fingir</mark> | ≠ pretender (*intend*) — IBFC 2022 |
 | `pull` | puxar | ≠ pular (*jump*) |
@@ -80,7 +80,7 @@ status: esqueleto
 | `realize` | <mark>estar ciente de, perceber, dar-se conta de</mark> | ≠ realizar no sentido geral (*accomplish*; em contabilidade pode ser realizar lucro) |
 | `recipient` | destinatário, recebedor, premiado | ≠ recipiente (*container*) |
 | `relative` | parente | ≠ apenas "relativo" |
-| `sensible` | <mark>sensato(a)</mark> | ≠ sensível (*sensitive*) |
+| `sensible` | <mark><mark style="background:rgba(255,0,0,0.25)">sensato(a)</mark></mark> | ≠ sensível (*sensitive*) |
 | `several` | <mark>vários(as)</mark> | ≠ severo (*severe*) |
 | `tax` | <mark>imposto / tributo</mark> | ⚠️ ≠ taxa (*fee/rate*) |
 | `temper` | estado de humor | ≠ tempero (*seasoning/spice*) |
@@ -99,7 +99,7 @@ status: esqueleto
 | `choose` | `pick` | escolher |
 | `clean` | `wash`, `organize` | limpar, limpo, arrumar |
 | `decrease` | `fall`, `drop`, `slow`, `slash`, `slump`, `tumble`, `dwindle` | diminuir, cair, declinar, definhar, decrescer; queda, baixa |
-| `duty` | `tax`, `levy` | dever, obrigação, **imposto / direito aduaneiro** |
+| `duty` | `tax`, `levy` | dever, obrigação, **<mark style="background:rgba(255,0,0,0.25)">imposto / direito aduaneiro</mark>** |
 | `fee` | `rate` | **taxa** |
 | `fine` | `financial penalty`; `well` | **multa**, multar; bem |
 | `goods` | `merchandise` | **mercadorias**, produtos |
@@ -243,7 +243,7 @@ status: esqueleto
 | `between the proverbial rock and hard place` | `thorny position` (posição espinhosa) | Câmara 2023 (Consultor) |
 | `clutched bloodwood truncheons` | `grabbed their cudgels` | Câmara 2023 (Consultor) |
 | `harbor` (*harbor negative feelings*) | <mark>`hold`</mark> (nutrir/guardar) | Senado Federal 2022 |
-| `taxing` (situação desgastante) | <mark>árduo, exaustivo, exigente</mark> (⚠️ ≠ tributar) | EPE 2024 |
+| `taxing` (situação desgastante) | <mark><mark style="background:rgba(255,0,0,0.25)">árduo, exaustivo, exigente</mark></mark> (⚠️ ≠ tributar) | EPE 2024 |
 | `feign` (Resumo `1.10`, p. 120) | `pretend` (fingir) | Resumo FGV `1.10` |
 
 - **Destaques gramaticais-lexicais do Resumo FGV (`1.10`, p. 119–120):**

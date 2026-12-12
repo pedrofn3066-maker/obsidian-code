@@ -8,6 +8,93 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 12/12
+
+> [!question]- 12/12/2026 · P2 - Contabilidade Avançada e de Custos · Clientes líquido = saldo a receber − PECLD (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Clientes líquido = ==saldo a receber − PECLD==. Primeiro tire o que já foi recebido; o percentual de perda incide só sobre o que sobrou a receber.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2527`
+
+> [!question]- 12/12/2026 · P2 - Contabilidade Avançada e de Custos · não mostra o valor da entidade (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Relatório para fins gerais: ==não mostra o valor==, não é completo, não é exato. Serve para o usuário estimar o valor e decidir sobre recursos.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Capítulo 1: Objetivo do Relatório Financeiro para Fins Gerais]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:291-293`
+
+> [!question]- 12/12/2026 · P2 - Contabilidade Avançada e de Custos · pode faltar melhoria, nunca fundamental (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Pode faltar ==melhoria== (COCO TV), nunca ==fundamental== (RE RE). Completa, neutra e isenta de erro são a própria fidedignidade.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Grupo | Características | Pode faltar? |
+> > | --- | --- | --- |
+> > | Fundamentais | relevância, representação fidedigna (completa, neutra, isenta de erro) | não |
+> > | De melhoria | comparabilidade, verificabilidade, tempestividade, compreensibilidade | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Capítulo 2: Características Qualitativas de Informações Financeiras Úteis]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:341`
+
+> [!question]- 12/12/2026 · P2 - Contabilidade Avançada e de Custos · juros da aplicação são receita todo mês (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Aplicação de longo prazo: ==ARLP==; juros: ==receita financeira mês a mês== (competência), não no resgate.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Ativo Realizável a Longo Prazo - ARLP;]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2466, 6304, 731`
+
+> [!question]- 12/12/2026 · P2 - Contabilidade Avançada e de Custos · constitui pelo excesso do dividendo sobre o realizado (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> RLR: realizado = lucro − ==equivalência positiva== (− ganhos a valor justo de realização futura). Dividendo > realizado → constitui pelo ==excesso==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Passo | Valor |
+> > | --- | --- |
+> > | Lucro líquido | 1.000 |
+> > | (−) equivalência positiva | 600 |
+> > | Lucro realizado | 400 |
+> > | Dividendo obrigatório | 500 |
+> > | RLR (excesso) | 100 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Reserva de Lucros a Realizar (RLR)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4408-4420`
+
+> [!question]- 12/12/2026 · P2 - Contabilidade Avançada e de Custos · constituição debita despesa; baixa debita PECLD (análise enxuta do lote CD2 da /caderno)
+> **Explicação do Tutor:**
+> PECLD em três tempos: ==constitui== (D despesa / C PECLD), ==baixa== (D PECLD / C Clientes), ==reverte== (D PECLD / C receita). A despesa nasce só na constituição.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | Lançamento |
+> > | --- | --- |
+> > | Constituição | D Despesa com PECLD / C PECLD |
+> > | Baixa do incobrável | D PECLD / C Clientes |
+> > | Reversão do saldo | D PECLD / C Outras receitas |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2513-2522`
+
+> [!question]- 12/12/2026 · P2 - Contabilidade Avançada e de Custos · no comércio, ICMS recupera e IPI vai ao custo (análise enxuta do lote CD2 da /caderno)
+> **Explicação do Tutor:**
+> Compra no comércio: ==ICMS recupera== (sai do custo), ==IPI soma ao custo== (não recupera). Indústria: os dois recuperam.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conta | Valor |
+> > | --- | --- |
+> > | D ICMS a Recuperar | 500 |
+> > | D Estoque (5.000 − 500 + 500) | 5.000 |
+> > | C Fornecedores (NF) | 5.500 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Mecânica dos Tributos sobre Compras e Vendas]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:9017-9030`
+
+> [!question]- 12/12/2026 · P2 - Contabilidade Avançada e de Custos · corrigir para competência devolve o aluguel futuro ao ativo (análise enxuta do lote CD2 da /caderno)
+> **Explicação do Tutor:**
+> Pago adiantado = ==ativo== (despesa a vencer), apropriado mês a mês. Corrigir do caixa para a competência: ativo sobe e PL sobe.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#1. Ajustes de Encerramento por Competência (*Pro Rata Tempore*)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1198`
+
 ### 08/12
 
 > [!question]- 08/12/2026 · P2 - Contabilidade Avançada e de Custos · depósito não creditado soma ao extrato (análise enxuta do lote P3 da /slot S3)

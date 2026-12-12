@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P4"
-situacao: ainda errando
-volta_em: 2026-12-08
+situacao: acertou depois
+volta_em: 2026-12-14
 erros_heading: 2
 ---
 # tabelião e leiloeiro: IRPF obrigatório como trabalho não assalariado

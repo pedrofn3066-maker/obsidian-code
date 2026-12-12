@@ -16,7 +16,7 @@ pontos: "[[Questoes/Pontos/2026-11-08 CONTABILIDADADE GERAL E AVANÇADA - Bloco 
 
 Texto do TEC, gravado por `PY/tec-caderno-nota.py` para a `/absorver-caderno` montar itens combinados. Não edite à mão: regerar sobrescreve. O ponto cobrado de cada questão fica na nota de [[Questoes/Pontos/2026-11-08 CONTABILIDADADE GERAL E AVANÇADA - Bloco I - FGV (Fiscal 4.0) VINTEUM|pontos]].
 
-Status: sem resposta 20, acertou 12, errou 3. Bancas: FGV 35.
+Status: acertou 25, errou 10. Bancas: FGV 35.
 
 ## Estrutura Conceitual Básica da Contabilidade (CPC 00) (17)
 
@@ -624,13 +624,13 @@ Gabarito: **E**
 >
 > **Gabarito: Letra E**
 
-### Q16 · #2942825 · FGV Auditor de Controle Externo (TCE-GO) 2024 · sem resposta
+### Q16 · #2942825 · FGV Auditor de Controle Externo (TCE-GO) 2024 · errou
 
 De acordo com o Pronunciamento Técnico CPC 00 (R2)- Estrutura Conceitual para Relatório Financeiro, a Estrutura Conceitual estabelece a base para pronunciamentos que contribuem para a eficiência econômica, ajudando os investidores a
 
 - **A)** conhecer talentos globalmente, aprimorando a qualidade de mão de obra.
 - **B)** identificar oportunidades e riscos em todo o mundo, melhorando a alocação de capital. ✅
-- **C)** aumentar o conhecimento em relação a seus investimentos, diminuindo o risco de oportunidade.
+- **C)** aumentar o conhecimento em relação a seus investimentos, diminuindo o risco de oportunidade. ← marcou
 - **D)** receber informações e relatórios com maior velocidade, aumentando a agilidade em suas escolhas.
 - **E)** melhorar a comunicação com as suas investidas, desenvolvendo um relacionamento mais vantajoso.
 
@@ -671,7 +671,7 @@ Gabarito: **B**
 >
 > **Gabarito: Letra B**
 
-### Q17 · #3043667 · FGV Auditor de Controle Externo (TCE-PA) 2024 · sem resposta
+### Q17 · #3043667 · FGV Auditor de Controle Externo (TCE-PA) 2024 · acertou
 
 Uma entidade do setor público elabora anualmente informações sobre a sua situação patrimonial e o seu desempenho.
 
@@ -682,7 +682,7 @@ Assinale a opção que indica a característica qualitativa que não foi diretam
 - **A)** Materialidade.
 - **B)** Tempestividade.
 - **C)** Verificabilidade.
-- **D)** Comparabilidade. ✅
+- **D)** Comparabilidade. ✅ ← marcou
 - **E)** Compreensibilidade.
 
 Gabarito: **D**
@@ -726,7 +726,10 @@ Gabarito: **D**
 >
 > **Gabarito: Letra D**
 
-### Q18 · #3048115 · FGV Auditor de Controle Externo (TCE-PA) 2024 · sem resposta
+> [!note]- Anotação do Pedro
+> eu sempre confundo mas acho que seria pela impossibilidade de comparar similaridades
+
+### Q18 · #3048115 · FGV Auditor de Controle Externo (TCE-PA) 2024 · acertou
 
 De acordo com a característica qualitativa da relevância, as informações financeiras e não financeiras são relevantes caso sejam capazes de influenciar significativamente o cumprimento dos objetivos da elaboração e da divulgação da informação contábil.
 
@@ -734,7 +737,7 @@ Para que a informação exerça essa influência, deve
 
 - **A)** ser inédita aos usuários.
 - **B)** ser apresentada de maneira clara e sucinta.
-- **C)** ter valor confirmatório, preditivo ou ambos. ✅
+- **C)** ter valor confirmatório, preditivo ou ambos. ✅ ← marcou
 - **D)** estar disponível no momento em que acontece.
 - **E)** ser considerada pelos usuários na tomada de decisão.
 
@@ -777,7 +780,7 @@ Gabarito: **C**
 >
 > **Gabarito: Letra C**
 
-### Q19 · #1990587 · FGV Auditor de Finanças e Controle do Tesouro Estadual (Sefaz AM) 2022 · sem resposta
+### Q19 · #1990587 · FGV Auditor de Finanças e Controle do Tesouro Estadual (Sefaz AM) 2022 · errou
 
 De acordo com o Pronunciamento Técnico CPC 00 (R2) - Estrutura Conceitual para Relatório Financeiro, muitos investidores, credores por empréstimos e outros credores, existentes e potenciais, não podem exigir que as entidades forneçam informações diretamente a eles, sendo, portanto, os principais usuários aos quais se destinam relatórios financeiros para fins gerais.
 
@@ -787,7 +790,7 @@ Nesse sentido, em relação aos relatórios financeiros para fins gerais, de aco
 - **B)** Baseiam -se em representações exatas e precisas do que se propõem a apresentar.
 - **C)** São completos, de modo que os usuários não precisam considerar informações de outras fontes.
 - **D)** Incluem informações adicionais que são úteis a um subconjunto específico de principais usuários. ✅
-- **E)** Não são do interesse da administração da entidade que reporta, uma vez que esta obtém, internamente, as informações financeiras de que precisa.
+- **E)** Não são do interesse da administração da entidade que reporta, uma vez que esta obtém, internamente, as informações financeiras de que precisa. ← marcou
 
 Gabarito: **D**
 
@@ -828,7 +831,7 @@ Gabarito: **D**
 >
 > **Gabarito: Letra D.**
 
-### Q20 · #1703874 · FGV Auditor Fiscal da Receita Estadual (SEFAZ ES) 2021 · sem resposta
+### Q20 · #1703874 · FGV Auditor Fiscal da Receita Estadual (SEFAZ ES) 2021 · acertou
 
 Relacione as características qualitativas de melhoria de informações financeiras úteis às suas respectivas explicações.
 
@@ -853,7 +856,7 @@ Assinale a opção que apresenta, segundo a ordem apresentada, a relação corre
 - **A)** 4 – 2 – 3 – 1.
 - **B)** 4 – 3 – 2 – 1.
 - **C)** 1 – 2 – 3 – 4.
-- **D)** 1 – 4 – 3 – 2. ✅
+- **D)** 1 – 4 – 3 – 2. ✅ ← marcou
 - **E)** 2 – 4 – 1 – 3.
 
 Gabarito: **D**
@@ -911,7 +914,7 @@ Gabarito: **D**
 
 ## Escrituração: Normas, Livros Contábeis, Lançamentos, Método das Partidas Dobradas (10)
 
-### Q21 · #3806431 · FGV Perito Oficial Criminal (PC PI) 2026 · sem resposta
+### Q21 · #3806431 · FGV Perito Oficial Criminal (PC PI) 2026 · errou
 
 Em 01/01/2025, uma sociedade empresária investiu R$90.000 em uma aplicação financeira de longo prazo. Os juros são reconhecidos mensalmente e adicionados ao principal, para resgate no final do período da aplicação.
 
@@ -919,7 +922,7 @@ Ao analisar as movimentações nas demonstrações contábeis, o perito contábi
 
 - **A)** reconhecimento de receita financeira e aumento no ativo circulante.
 - **B)** reconhecimento de receita financeira e aumento no ativo realizável a longo prazo. ✅
-- **C)** reconhecimento de receita financeira e aumento em investimentos.
+- **C)** reconhecimento de receita financeira e aumento em investimentos. ← marcou
 - **D)** reconhecimento de receita operacional e aumento no ativo realizável a longo prazo.
 - **E)** reconhecimento de receita operacional e aumento em investimentos.
 
@@ -958,7 +961,10 @@ Gabarito: **B**
 >
 > **Gabarito: Letra B**
 
-### Q22 · #3231466 · FGV Auditor Público Interno (CGM Cuiabá) 2025 · sem resposta
+> [!note]- Anotação do Pedro
+> ? eu acho que seria financeira e por estar atrelado a algo que nao se tem data seria investimento
+
+### Q22 · #3231466 · FGV Auditor Público Interno (CGM Cuiabá) 2025 · acertou
 
 Em 01/09/2024, uma sociedade empresária concedeu um empréstimo de R$ 10.000 a um empregado. O salário mensal do empregado é de R$ 40.000. Foi acordado que o valor do empréstimo seria integralmente descontado do salário de outubro, pago em novembro.
 
@@ -967,7 +973,7 @@ No momento da concessão do empréstimo, a sociedade empresária deve reconhecer
 - **A)** despesa, no resultado.
 - **B)** despesa a pagar, no passivo.
 - **C)** despesa antecipada, no ativo.
-- **D)** empréstimos a funcionários, no ativo. ✅
+- **D)** empréstimos a funcionários, no ativo. ✅ ← marcou
 - **E)** empréstimos a funcionários, no passivo.
 
 Gabarito: **D**
@@ -1017,61 +1023,239 @@ Gabarito: **D**
 >
 > Os valores a receber por empréstimos feitos pela empresa a seus funcionários são registrados nessa conta quando da concessão do empréstimo. A conta é baixada pelos recebimentos efetuados diretamente do funcionário ou por meio de desconto em folha de pagamento ou, ainda, na rescisão contratual, nos casos de desligamento.
 
-### Q23 · #3363524 · FGV Analista de Controle Interno (Pref Canaã Carajás) 2025 · sem resposta
+### Q23 · #3363524 · FGV Analista de Controle Interno (Pref Canaã Carajás) 2025 · errou
 
 Em 10/11/2024, uma loja vendeu uma joia por R$10.000 a um cliente, para recebimento em 30 dias. O cliente não pagou o montante na data acordada e teve que pagar R$11.000 em 20/12/2024.
 
 Na apuração do resultado mensal da loja, referente a dezembro, em 31/12/2024, deve-se reconhecer a receita
 
-- **A)** financeira de R$1.000
+- **A)** financeira de R$1.000 ✅
 - **B)** de vendas de R$1.000
 - **C)** financeira de R$11.000
 - **D)** de vendas de R$11.000
-- **E)** de vendas de R$10.000 e a de juros de R$1.000
+- **E)** de vendas de R$10.000 e a de juros de R$1.000 ← marcou
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
-### Q24 · #3401296 · FGV Auditor Fiscal (SEFAZ PR) 2025 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: Letra A**
+>
+> Pessoal, esta questão testa o entendimento sobre o regime de competência e como reconhecer adequadamente receitas de vendas versus receitas financeiras. O ponto central é compreender que vendas e juros tem naturezas diferentes e devem ser reconhecidos nos períodos corretos.
+>
+> Vamos analisar a situação cronologicamente com os respectivos lançamentos:
+>
+> **Em 10/11/2024 (reconhecimento da venda):**
+>
+> A loja vendeu uma joia por R$ 10.000 para recebimento em 30 dias. Pelo regime de competência, a receita de vendas deve ser reconhecida no momento da venda:
+>
+> - D - Clientes (Ativo Circulante) .................. R$ 10.000
+>
+> - C - Receita de Vendas (Resultado) .......... R$ 10.000
+>
+> **Em 20/12/2024 (recebimento com juros):**
+>
+> O cliente pagou R$ 11.000, sendo R$ 10.000 do valor original e R$ 1.000 de juros pelo atraso:
+>
+> - D - Caixa/Bancos (Ativo Circulante) ........ R$ 11.000
+>
+> - C - Clientes (Ativo Circulante) ................. R$ 10.000
+>
+> - C - Receita Financeira (Resultado) ........... R$ 1.000
+>
+> **Para a apuração do resultado de dezembro/2024:**
+>
+> - A receita de vendas de R$ 10.000 já foi reconhecida em novembro
+>
+> - Os R$ 1.000 adicionais representam receita financeira (juros) decorrente do atraso, sendo reconhecidos em dezembro
+>
+> Portanto, em dezembro deve ser reconhecida apenas a receita financeira de R$ 1.000.
+>
+> Espero ter ajudado! Se precisar, estou à disposição.
+>
+> **Gabarito: Letra A**
+
+### Q24 · #3401296 · FGV Auditor Fiscal (SEFAZ PR) 2025 · acertou
 
 A sociedade empresária Delta realizou a compra de mercadorias ao preço total de R$ 5.000,00, com incidência de ICMS e IPI, ambos com alíquota de 10%.
 
 Ao analisar os registros dessa operação, a auditoria fiscal deverá evidenciar
 
 - **A)** Emissão de nota fiscal, no valor de R$ 6.000,00.
-- **B)** Débito na conta “ICMS a Recuperar”, no valor de R$ 500,00.
+- **B)** Débito na conta “ICMS a Recuperar”, no valor de R$ 500,00. ✅ ← marcou
 - **C)** Crédito na conta “IPI a recuperar”, no montante de R$ 1.000,00.
 - **D)** Crédito na conta “Fornecedores”, no valor de R$ 5.000,00.
 - **E)** Débito na conta “IPI” a recuperar, no valor de R$ 50,00.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
-### Q25 · #3442239 · FGV Analista da Defensoria Pública (DPE RO) 2025 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: Letra B**
+>
+> Pessoal, esta questão envolve a contabilização de compra de mercadorias com incidência de ICMS e IPI, vamos analisar a operação passo a passo para entender os lançamentos corretos.
+>
+> Dados da operação:
+>
+> - Compra de mercadorias: R$ 5.000,00
+>
+> - ICMS: 10%
+>
+> - IPI: 10%
+>
+> Primeiro, é essencial compreender a natureza desses tributos:
+>
+> - **ICMS**: tributo "por dentro", já incluído no valor da operação
+>
+> - **IPI**: tributo "por fora", acrescido ao valor da operação
+>
+> **Cálculos:**
+>
+> - ICMS = 10% × R$ 5.000,00 = R$ 500,00
+>
+> - IPI = 10% × R$ 5.000,00 = R$ 500,00
+>
+> - Total da nota fiscal = R$ 5.000,00 + R$ 500,00 (IPI) = R$ 5.500,00
+>
+> **O lançamento contábil adequado seria:**
+>
+> - D – Mercadorias: R$ 4.500,00 (R$ 5.000,00 - R$ 500,00 ICMS)
+>
+> - D – ICMS a Recuperar: R$ 500,00
+>
+> - D – IPI a Recuperar: R$ 500,00
+>
+> - C – Fornecedores: R$ 5.500,00
+>
+> **Análise das alternativas:**
+>
+> **a)** Emissão de nota fiscal, no valor de R$ 6.000,00.
+>
+> **INCORRETA.** O valor correto da nota fiscal seria R$ 5.500,00 (R$ 5.000,00 da operação + R$ 500,00 de IPI).
+>
+> **b)** Débito na conta "ICMS a Recuperar", no valor de R$ 500,00.
+>
+> **CORRETA.** O ICMS de 10% sobre R$ 5.000,00 resulta em R$ 500,00, que deve ser registrado a débito na conta "ICMS a Recuperar", representando um direito da empresa de compensação tributária.
+>
+> **c)** Crédito na conta "IPI a recuperar", no montante de R$ 1.000,00.
+>
+> **INCORRETA.** Há dois erros: primeiro, o IPI a recuperar deve ser registrado a débito (representando um direito), não a crédito; segundo, o valor correto seria R$ 500,00, não R$ 1.000,00.
+>
+> **d)** Crédito na conta "Fornecedores", no valor de R$ 5.000,00.
+>
+> **INCORRETA.** O valor a creditar em fornecedores deve incluir o IPI, totalizando R$ 5.500,00, não R$ 5.000,00.
+>
+> **e)** Débito na conta "IPI" a recuperar, no valor de R$ 50,00.
+>
+> **INCORRETA.** Embora o débito esteja correto, o valor está equivocado. O IPI de 10% sobre R$ 5.000,00 corresponde a R$ 500,00, não R$ 50,00.
+>
+> Espero ter ajudado! Se precisar, estou à disposição.
+>
+> **Gabarito: Letra B**
+
+### Q25 · #3442239 · FGV Analista da Defensoria Pública (DPE RO) 2025 · errou
 
 Uma conta que é apresentada na Demonstração das Mutações do Patrimônio Líquido e que afeta o total do patrimônio líquido: é o(a)
 
 - **A)** aumento de capital social com a utilização de reservas.
 - **B)** reversão de reserva patrimonial para a conta de prejuízos acumulados.
-- **C)** reversão da reserva de lucros a realizar para a conta de dividendos a pagar.
-- **D)** transferência de valores de outros resultados abrangentes para o resultado do exercício.
+- **C)** reversão da reserva de lucros a realizar para a conta de dividendos a pagar. ✅
+- **D)** transferência de valores de outros resultados abrangentes para o resultado do exercício. ← marcou
 - **E)** apuração do lucro do período, antes do reconhecimento do imposto sobre a renda e contribuição social.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
-### Q26 · #3584445 · FGV Analista em Gestão Municipal (Pref SJC) 2025 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: Letra C**
+>
+> Pessoal, esta questão trata da Demonstração das Mutações do Patrimônio Líquido (DMPL) e exige identificar qual operação realmente **AFETA **o valor total do PL. É importante distinguir as operações que apenas reclassificam contas dentro do PL (permutações internas) daquelas que efetivamente alteram o seu montante total.
+>
+> **Vamos analisar cada alternativa:**
+>
+> **a) **aumento de capital social com a utilização de reservas.
+>
+> **INCORRETA.** Esta é uma operação de permutação dentro do próprio PL: aumenta o capital social e diminui as reservas no mesmo valor. O total do patrimônio líquido permanece inalterado.
+>
+> **b) **reversão de reserva patrimonial para a conta de prejuízos acumulados.
+>
+> **INCORRETA.** Novamente, trata-se de permutação interna no PL. A reserva diminui e os prejuízos acumulados são compensados (diminuem), mas o total do PL não se altera.
+>
+> **c) **reversão da reserva de lucros a realizar para a conta de dividendos a pagar.
+>
+> **CORRETA.** Esta operação **afeta **o total do patrimônio líquido porque há uma saída efetiva de recursos. A reserva de lucros a realizar (que está no PL) diminui, e é criada uma obrigação no passivo circulante (dividendos a pagar). O lançamento contábil seria o seguinte:
+>
+> - D: Reserva de Lucros a Realizar (PL)
+>
+> - C: Dividendos a Pagar (Passivo)
+>
+> **d)** transferência de valores de outros resultados abrangentes para o resultado do exercício.
+>
+> **INCORRETA.** Esta é uma reclassificação dentro do próprio PL. Os outros resultados abrangentes (ajustes de avaliação patrimonial) e o resultado do exercício são ambos componentes do PL. A transferência não altera o total.
+>
+> **e) **apuração do lucro do período, antes do reconhecimento do imposto sobre a renda e contribuição social.
+>
+> **INCORRETA.** O lucro que efetivamente afeta e é apresentado na DMPL é o lucro líquido do exercício, após todos os tributos. A apuração antes do IR e CS não representa o valor final que integra o PL.
+>
+> Espero ter ajudado! Se precisar, estou à disposição.
+>
+> **Gabarito: Letra C**
+
+> [!note]- Anotação do Pedro
+> ? (fiquei em dúvida na C tambem)
+
+### Q26 · #3584445 · FGV Analista em Gestão Municipal (Pref SJC) 2025 · errou
 
 No ano de 2024, uma sociedade empresária realizou R$ 900.000,00 em vendas. Do valor, 60% foi recebido no próprio ano, enquanto o restante tem prazo de recebimento em 2025. A sociedade empresária estima inadimplência de 2%.
 
 O saldo líquido da conta “Clientes” em 31/12/2024, apresentado no balanço patrimonial, foi de
 
-- **A)** R$ 352.800,00.
-- **B)** R$ 360.000,00.
+- **A)** R$ 352.800,00. ✅
+- **B)** R$ 360.000,00. ← marcou
 - **C)** R$ 540.000,00.
 - **D)** R$ 882.000,00.
 - **E)** R$ 900.000,00.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
-### Q27 · #3730364 · FGV Analista em Geociências (CPRM) 2025 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: Letra A**
+>
+> Pessoal, esta questão trata da mensuração da conta "Clientes" (ou Duplicatas a Receber) no balanço patrimonial, considerando a provisão para perdas esperadas com créditos de liquidação duvidosa (PECLD). A base normativa está no CPC 48 - Instrumentos Financeiros, que estabelece que os ativos financeiros devem ser apresentados pelo valor líquido de realização.
+>
+> Vamos resolver passo a passo:
+>
+> **1. Valor total de vendas:**
+>
+> - Vendas realizadas em 2024 = R$ 900.000,00
+>
+> **2. Quanto foi recebido e quanto ficou a receber:**
+>
+> - Recebido em 2024: 60% × 900.000 = R$ 540.000,00
+>
+> - A receber em 2025: 40% × 900.000 = R$ 360.000,00
+>
+> **3.Provisão para perdas (PECLD):**
+>
+> - A empresa estima inadimplência de 2% sobre o saldo a receber
+>
+> - PECLD = 2% × 360.000 = R$ 7.200,00
+>
+> **4. Saldo líquido da conta "Clientes":**
+>
+> - Saldo bruto: R$ 360.000,00
+>
+> - (-) PECLD: (R$ 7.200,00)
+>
+> - Saldo líquido:** R$ 352.800,00**
+>
+> O valor recebido em 2024 (R$ 540.000,00) não aparece na conta Clientes em 31/12/2024, pois já foi convertido em caixa/bancos. Apenas o valor ainda a receber (R$ 360.000,00) permanece registrado, mas deve ser apresentado líquido da provisão para perdas esperadas.
+>
+> Espero ter ajudado! Se precisar, estou à disposição.
+>
+> **Gabarito: Letra A**
+
+> [!note]- Anotação do Pedro
+> acretito que seja essa pois a perda provavel é uma conta retificadora de ativo chamada perdas estimadas com crédito de liquidaçao duvidosa o que retifica a conta clientes mas nao sei se pode diminuir ja e chamar isso conta clientes liquida
+
+### Q27 · #3730364 · FGV Analista em Geociências (CPRM) 2025 · acertou
 
 Em 01/01/2021, ao assumir a diretoria de uma sociedade empresária, o diretor solicitou que fosse encomendado um quadro com a pintura de sua família para a sua sala. Os gastos com a elaboração do quadro foram de R$12.000, pagos à vista pela sociedade empresária. Como foi considerado uma obra de arte, o quadro não foi depreciado.
 
@@ -1084,12 +1268,56 @@ Assinale a opção que indica o procedimento contábil **correto **da sociedade 
 - **A)** baixar o ativo em R$3.000, com contra partida no passivo.
 - **B)** baixar o ativo em R$3.000, com contra partida em despesas.
 - **C)** baixar o ativo em R$12.000, com contra partida no passivo.
-- **D)** baixar o ativo em R$12.000, com contra partida em despesas.
+- **D)** baixar o ativo em R$12.000, com contra partida em despesas. ✅ ← marcou
 - **E)** aumentar o passivo em R$3.000, com contrapartida em despesas.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
-### Q28 · #2942840 · FGV Auditor de Controle Externo (TCE-GO) 2024 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: Letra D**
+>
+> Pessoal, esta questão trata da baixa de um ativo imobilizado por doação. Vamos entender o que aconteceu e qual o procedimento contábil correto.
+>
+> **Contexto da operação:**
+>
+> - Em 01/01/2021: quadro adquirido por R$ 12.000 (reconhecido no ativo imobilizado)
+>
+> - Considerado obra de arte, portanto NÃO foi depreciado (vida útil indefinida)
+>
+> - Em 01/01/2025: quadro será doado (sem possibilidade de venda)
+>
+> **Tratamento contábil da baixa:**
+>
+> Quando um ativo é baixado do patrimônio (seja por venda, doação, perecimento ou descarte), devemos:
+>
+> - Dar baixa no valor contábil do ativo
+>
+> - Reconhecer o resultado da operação (ganho ou perda)
+>
+> No caso de doação:
+>
+> - Não há receita de venda (valor de venda = zero)
+>
+> - O valor contábil do ativo representa integralmente uma perda
+>
+> - A contrapartida é uma despesa/perda
+>
+> Como o quadro **não foi depreciado**, seu valor contábil permanece em R$ 12.000. Portanto, o lançamento da baixa é:
+>
+> - D - Despesa com baixa de ativo (ou Perda na baixa) ........... R$ 12.000
+>
+> - C - Ativo Imobilizado - Quadro ............................................... R$ 12.000
+>
+> A sociedade empresária deve **baixar o ativo em R$ 12.000, com contrapartida em despesas**.
+>
+> Espero ter ajudado! Se precisar, estou à disposição.
+>
+> **Gabarito: Letra D**
+
+> [!note]- Anotação do Pedro
+> essa eu nao sei bem o porquê mas é a menos estranha
+
+### Q28 · #2942840 · FGV Auditor de Controle Externo (TCE-GO) 2024 · acertou
 
 Camila havia programado uma viagem internacional de 01 a 20 de março.
 
@@ -1103,25 +1331,91 @@ Assinale a opção que indica o reconhecimento da despesa relacionada à habilit
 - **B)** R$120 em janeiro.
 - **C)** R$120 em março.
 - **D)** R$10 de janeiro a dezembro.
-- **E)** R$12 de março a dezembro.
+- **E)** R$12 de março a dezembro. ✅ ← marcou
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
-### Q29 · #3048177 · FGV Auditor de Controle Externo (TCE-PA) 2024 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: Letra E**
+>
+> **Mais uma pra conta!**
+>
+> Para resolver esta questão, vamos analisar a situação e aplicar o **princípio contábil da competência**. Este princípio estabelece que as receitas e despesas devem ser reconhecidas no período em que ocorrem, independentemente do recebimento ou pagamento.
+>
+> **Vamos analisar os fatos:**
+>
+> - Camila optou por habilitar o chip até o final de 2023, pagando R$120.
+>
+> - A viagem ocorre de 01 a 20 de março.
+>
+> - O serviço contratado cobre de março a dezembro de 2023 (10 meses).
+>
+> O **reconhecimento correto da despesa** deve ser feito mensalmente, distribuindo o valor total pelo período de uso do serviço. Vamos calcular:
+>
+> - Valor total pago: R$120
+>
+> - **Período de uso**: 10 meses (março a dezembro)
+>
+> - **Valor mensal**: R$120 / 10 meses = R$12 por mês
+>
+> Portanto, a despesa deve ser reconhecida da seguinte forma:
+>
+> **e) R$12 de março a dezembro.**
+>
+> **​​​​​​​**
+>
+> Se gostou, deixe sua **avaliação**! Ficarei feliz com o feedback.
+>
+> Qualquer dúvida ou sugestão, estou à disposição.
+>
+> **Gabarito: Letra E**
+
+### Q29 · #3048177 · FGV Auditor de Controle Externo (TCE-PA) 2024 · errou
 
 Uma sociedade empresária precisa aumentar o seu saldo em caixa, para pagar as suas despesas operacionais. No entanto, a sociedade empresária não deseja aumentar as suas despesas, que já estão comprometidas, e nem o seu nível de endividamento.
 
 Assinale a opção que indica uma estratégia que atende aos objetivos da sociedade empresária.
 
 - **A)** Pagamento das despesas antecipadas.
-- **B)** Aumento do capital social em dinheiro.
-- **C)** Desconto de duplicadas em instituição bancária.
+- **B)** Aumento do capital social em dinheiro. ✅
+- **C)** Desconto de duplicadas em instituição bancária. ← marcou
 - **D)** Solicitação de empréstimo bancário de curto prazo.
 - **E)** Solicitação de empréstimo bancário de longo prazo.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
-### Q30 · #3179048 · FGV Auditor de Controle Interno (Pref Vitória) 2024 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: Letra B**
+>
+> Pessoal, essa questão testa a compreensão sobre fontes de recursos e seus impactos no patrimônio da empresa. A sociedade empresária tem três restrições claras: precisa aumentar o caixa, mas sem aumentar despesas e sem aumentar o endividamento. Vamos analisar cada alternativa para identificar qual estratégia atende a essas condições.
+>
+> **Análise das alternativas:**
+>
+> **a)** Pagamento das despesas antecipadas.
+>
+> **INCORRETA.** Pagar despesas antecipadas significa desembolsar dinheiro agora, o que reduz o caixa em vez de aumentá-lo. Essa alternativa vai na direção completamente oposta ao objetivo da empresa.
+>
+> **b)** Aumento do capital social em dinheiro.
+>
+> **CORRETA.** Quando os sócios ou acionistas integralizam capital em dinheiro, há entrada de recursos no caixa da empresa. Essa operação aumenta o patrimônio líquido (capital social), e não o passivo exigível, portanto não configura endividamento. Além disso, não gera despesas financeiras como juros ou encargos. É exatamente o que a empresa precisa: mais caixa sem comprometer despesas ou endividamento.
+>
+> **c)** Desconto de duplicatas em instituição bancária.
+>
+> **INCORRETA.** Embora o desconto de duplicatas aumente o caixa imediatamente (a empresa recebe antecipadamente), essa operação gera duas consequências que violam as restrições impostas. Primeiro, cria-se um passivo chamado "Duplicatas Descontadas", aumentando o endividamento da empresa. Segundo, os juros cobrados pela instituição financeira representam despesa financeira, aumentando as despesas. Portanto, essa alternativa não atende aos objetivos.
+>
+> **d)** Solicitação de empréstimo bancário de curto prazo.
+>
+> **INCORRETA.** Empréstimos bancários, independentemente do prazo, aumentam o endividamento da empresa (passivo circulante neste caso). A questão é clara ao afirmar que a empresa não deseja aumentar seu nível de endividamento, o que elimina essa opção.
+>
+> **e)** Solicitação de empréstimo bancário de longo prazo.
+>
+> **INCORRETA.** Assim como a alternativa anterior, empréstimos de longo prazo também representam aumento de endividamento (passivo não circulante). Além disso, geram despesas financeiras com juros. Essa alternativa viola ambas as restrições impostas pela questão.
+>
+> Espero ter ajudado! Se precisar, estou à disposição.
+>
+> **Gabarito: Letra B**
+
+### Q30 · #3179048 · FGV Auditor de Controle Interno (Pref Vitória) 2024 · acertou
 
 Uma sociedade empresária apresentava os seguintes saldos em seu balanço patrimonial em 31/12/2023: Disponibilidades: R$50.000; Clientes: R$30.000; Estoque: R$20.000; Capital Social: R$100.000.
 
@@ -1129,17 +1423,75 @@ Em janeiro de 2024, os clientes pagaram a sua dívida. A sociedade empresária r
 
 Assinale a opção que indica o efeito no resultado de janeiro de 2024.
 
-- **A)** Não há modificação.
+- **A)** Não há modificação. ✅ ← marcou
 - **B)** As receitas estão subavaliadas.
 - **C)** As despesas estão subavaliadas.
 - **D)** As receitas estão superavaliadas.
 - **E)** As despesas estão superavaliadas.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
+
+> [!quote]- Comentário do TEC
+> **Gabarito: Letra A**
+>
+> Pessoal, esta questão aborda os efeitos de erros de escrituração contábil no resultado do exercício. É importante entendermos que nem todo erro contábil afeta necessariamente a Demonstração do Resultado do Exercício (DRE).
+>
+> Vamos analisar a situação apresentada:
+>
+> - **Situação inicial:** A empresa possuía R$ 30.000 em clientes no balanço.
+>
+> - **Transação ocorrida:** Os clientes pagaram suas dívidas em janeiro de 2024.
+>
+> - **Lançamento correto que deveria ter sido feito:**
+>
+> - D - Caixa (Ativo) R$ 30.000
+>
+> - C - Clientes (Ativo) R$ 30.000
+>
+> Este é um fato contábil permutativo, que representa apenas a transformação de um direito a receber (clientes) em disponibilidades (caixa), sem qualquer impacto no resultado do período.
+>
+> **O que a empresa efetivamente fez:**
+>
+> - Reconheceu corretamente o aumento no caixa
+>
+> - Falhou em baixar o saldo de clientes
+>
+> O erro cometido pela empresa** afeta exclusivamente a composição do ativo** circulante no balanço patrimonial. O recebimento de valores de clientes não gera receita, pois essa receita já havia sido reconhecida anteriormente, no momento da venda original, conforme o regime de competência estabelecido no art. 177 da Lei 6.404/76.
+>
+> O equívoco representa uma falha na baixa contábil adequada, mas não altera o resultado do exercício, uma vez que não foram movimentadas contas de receita ou despesa. Trata-se de uma questão de classificação patrimonial dentro do próprio ativo circulante.
+>
+> **Análise das alternativas:**
+>
+> **a)** Não há modificação.
+>
+> **CORRETA.** O erro afeta apenas o balanço patrimonial, não impactando a DRE de janeiro de 2024.
+>
+> **b)** As receitas estão subavaliadas.
+>
+> **INCORRETA.** Não houve impacto nas receitas, pois o recebimento de clientes não gera receita.
+>
+> **c)** As despesas estão subavaliadas.
+>
+> **INCORRETA.** Não há relação com despesas nesta transação.
+>
+> **d)** As receitas estão superavaliadas.
+>
+> **INCORRETA.** Não houve reconhecimento indevido de receitas.
+>
+> **e)** As despesas estão superavaliadas.
+>
+> **INCORRETA.** Também não há relação com despesas nesta transação.
+>
+> Espero ter ajudado! Se precisar, **estou à disposição.**
+>
+> **Gabarito: Letra A**
+
+> [!note]- Anotação do Pedro
+> seria apenas erros no patrimonio? porque teria ativo superavaliado e nao receita ou despesa.
 
 ## Regimes Contábeis (Competência, Caixa e Misto) (5)
 
-### Q31 · #3798924 · FGV Analista em Desenvolvimento de Tecnologia Nuclear e Defesa (AMAZUL) 2026 · sem resposta
+### Q31 · #3798924 · FGV Analista em Desenvolvimento de Tecnologia Nuclear e Defesa (AMAZUL) 2026 · acertou
 
 O regime de caixa é um método simplificado de apuração contábil adotado por algumas entidades, que registra receitas e despesas conforme a movimentação financeira efetiva. Esse instrumento é especialmente utilizado por microempresas e organizações sem fins lucrativos, dada sua simplicidade operacional.
 
@@ -1147,41 +1499,50 @@ Considerando as características do regime de caixa, assinale a opção que o de
 
 - **A)** Reconhece receitas no momento da emissão do documento fiscal e despesas quando são incorridas.
 - **B)** Registra receitas e despesas no período a que pertencem, ainda que não haja movimentação financeira.
-- **C)** Reconhece as receitas somente quando recebidas e as despesas apenas quando pagas.
+- **C)** Reconhece as receitas somente quando recebidas e as despesas apenas quando pagas. ✅ ← marcou
 - **D)** Registra receitas com base no valor de venda contratado e despesas conforme o consumo dos insumos.
 - **E)** Calcula o lucro com base em compromissos futuros assumidos pela entidade.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
-### Q32 · #3806429 · FGV Perito Oficial Criminal (PC PI) 2026 · sem resposta
+> [!note]- Anotação do Pedro
+> !
+
+### Q32 · #3806429 · FGV Perito Oficial Criminal (PC PI) 2026 · acertou
 
 Uma sociedade empresária paga o salário de seus empregados no décimo dia útil do mês seguinte ao trabalhado e reconhece a despesa correspondente de acordo com o regime de competência.
 
 Ao verificar os lançamentos contábeis realizados em relação à despesa de salários, um perito contábil concluiu que
 
 - **A)** o reconhecimento da despesa é feito após a saída de caixa.
-- **B)** o reconhecimento da despesa é feito antes da saída de caixa.
+- **B)** o reconhecimento da despesa é feito antes da saída de caixa. ✅ ← marcou
 - **C)** o reconhecimento da despesa é feito de modo simultâneo à saída de caixa.
 - **D)** o reconhecimento da despesa é feito de modo simultâneo ao reconhecimento do ativo correspondente.
 - **E)** o reconhecimento da despesa é feito após o reconhecimento do ativo correspondente.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
-### Q33 · #3814600 · FGV Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa (AMAZUL) 2026 · sem resposta
+> [!note]- Anotação do Pedro
+> !
+
+### Q33 · #3814600 · FGV Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa (AMAZUL) 2026 · acertou
 
 Em dezembro de 2025, uma loja reconheceu receita de vendas de R$900.000. Do valor, 30% foi recebido à vista. O restante dos clientes comprou com cartão de crédito. O recebimento será feito em três parcelas de igual valor, em janeiro, fevereiro e março de 2026.
 
 De acordo com o Regime de Competência, a loja reconheceu a seguinte receita relacionada às vendas
 
-- **A)** zero em março.
+- **A)** zero em março. ✅ ← marcou
 - **B)** R$210.000 em fevereiro.
 - **C)** R$270.000 em dezembro.
 - **D)** R$630.000 em janeiro.
 - **E)** R$900.000 em abril.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
-### Q34 · #3395875 · FGV Analista Judiciário (TRT 24ª Região) 2025 · sem resposta
+> [!note]- Anotação do Pedro
+> seria 900.000 em dezembro nao? momento da venda com a entrega que foi o que da para entender nessa questao bem preguiçosa com falta de dados
+
+### Q34 · #3395875 · FGV Analista Judiciário (TRT 24ª Região) 2025 · acertou
 
 Em 31/12/2022, uma sociedade empresária apresentava os seguintes saldos em seu balanço patrimonial:
 
@@ -1197,13 +1558,13 @@ Ao reapresentar o balanço patrimonial corrigido de 31/12/2023, assinale a opç�
 
 - **A)** Aumento do ativo e do passivo.
 - **B)** Diminuição do ativo e do passivo.
-- **C)** Aumento do ativo e do patrimônio líquido.
+- **C)** Aumento do ativo e do patrimônio líquido. ✅ ← marcou
 - **D)** Diminuição do passivo e aumento no patrimônio líquido.
 - **E)** Aumento do passivo e diminuição no patrimônio líquido.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
-### Q35 · #2771977 · FGV Auditor Tributário Municipal (Pref SJC) 2024 · sem resposta
+### Q35 · #2771977 · FGV Auditor Tributário Municipal (Pref SJC) 2024 · acertou
 
 Uma entidade apresentava em 01/01/2023 saldo de R$200.000 em caixa. Os seguintes fatos aconteceram em dezembro de 2023:
 
@@ -1217,13 +1578,13 @@ Em 31/12/2023, o auditor constatou que a entidade seguiu, em dezembro de 2023, o
 
 Na data, o resultado do exercício, de acordo com o Regime de Competência, deveria estar
 
-- **A)** maior em R$80.000.
+- **A)** maior em R$80.000. ✅ ← marcou
 - **B)** maior em R$50.000.
 - **C)** menor em R$80.000.
 - **D)** menor em R$50.000.
 - **E)** menor em R$30.000.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 ## Conceito, Objeto, Finalidade, Técnicas Contábeis, Equação Patrimonial (2)
 

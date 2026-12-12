@@ -12,6 +12,11 @@ BANCA_ALVO (PY/banca_alvo.py; desde 07/12/2026, FGV). A `banca` da nota sai do n
 Nota que já existe: a que tem `tec: <idCaderno>` é atualizada (rodar de novo com outras marcas só troca os
 números); a do /importar-tec do mesmo dia e matéria (origem TEC, sem `tec`) recebe os campos do QuestFlow se
 o total bater; se não bater, o script para e pergunta. Corpo e `obs` de nota existente não são tocados.
+
+Turnos (desde 12/12/2026): bloco resolvido em mais de um dia vira uma nota por turno. `--questoes 16-35`
+(ou `16-20,25`) conta só essas questões do JSON e grava `questoes: "16-35"` na nota; a nota de um turno é
+achada pelo `tec` e pelo mesmo `questoes`, e a nota sem `questoes` (turno único ou o primeiro) não é tocada.
+O plano soma o `total` das notas do mesmo `bloco_qf`, então os turnos se somam sem contar duas vezes.
 """
 import argparse
 import difflib
@@ -110,10 +115,29 @@ def definir(linhas, k, v, antes="tempo_min"):
     linhas.insert(pos, f"{k}: {v}")
 
 
-def nota_existente(id_cad, data_iso, materia, total):
+def ler_faixa(txt):
+    """'16-35' ou '16-20,25' -> {16, …, 35}; vazio -> None (todas as questões)."""
+    if not txt:
+        return None
+    nums = set()
+    for parte in re.split(r"\s*,\s*", txt.strip()):
+        m = re.fullmatch(r"(\d+)(?:\s*-\s*(\d+))?", parte)
+        if not m:
+            raise SystemExit(f"erro: --questoes {txt!r} (use 16-35 ou 16-20,25)")
+        ini, fim = int(m.group(1)), int(m.group(2) or m.group(1))
+        if fim < ini:
+            raise SystemExit(f"erro: --questoes {txt!r}: {ini} > {fim}")
+        nums.update(range(ini, fim + 1))
+    return nums
+
+
+def nota_existente(id_cad, data_iso, materia, total, faixa_txt=""):
     for f in sorted(DIARIO.glob("*.md")):
-        if re.search(rf"^tec:\s*\"?{id_cad}\"?\s*$", f.read_text(encoding="utf-8")[:3000], re.M):
-            return f, "tec"
+        cab = f.read_text(encoding="utf-8")[:3000]
+        if re.search(rf"^tec:\s*\"?{id_cad}\"?\s*$", cab, re.M):
+            m = re.search(r"^questoes:\s*\"?([^\"\n]*)\"?\s*$", cab, re.M)
+            if (m.group(1).strip() if m else "") == faixa_txt:
+                return f, "tec"
     for f in sorted(DIARIO.glob(f"{data_iso}*.md")):
         if f.stem.endswith("(aula)"):
             continue
@@ -138,13 +162,21 @@ def main():
     ap.add_argument("--disciplina")
     ap.add_argument("--bloco")
     ap.add_argument("--materia")
+    ap.add_argument("--questoes", help="turno: só estas questões do JSON (16-35 ou 16-20,25)")
     ap.add_argument("--gravar", action="store_true")
     a = ap.parse_args()
 
+    faixa = ler_faixa(a.questoes)
+    faixa_txt = re.sub(r"\s+", "", a.questoes or "")
     try:
         dados = qm.carregar(a.json)
-        r = qm.contar(dados["questoes"], qm.ler_marcas(a.marcas))
         marcas = qm.ler_marcas(a.marcas)
+        if faixa:
+            fora = sorted(n for n in marcas if n not in faixa)
+            if fora:
+                raise ValueError(f"marca fora de --questoes {faixa_txt}: {', '.join(f'Q{n}' for n in fora)}")
+            dados["questoes"] = [x for x in dados["questoes"] if int(x["numero"]) in faixa]
+        r = qm.contar(dados["questoes"], marcas)
     except (ValueError, OSError) as e:
         raise SystemExit(f"erro: {e}")
     if not r["total"]:
@@ -172,7 +204,7 @@ def main():
 
     contadores = {k: r[k] for k in qm.CONTADORES}
     avisos = list(r["avisos"]) + ([] if ref else [f"Bloco {rom} não está nos blocos de {d['nome']} (Painel/Lacunas)"])
-    destino, como = nota_existente(id_cad, data_iso, materia, r["total"])
+    destino, como = nota_existente(id_cad, data_iso, materia, r["total"], faixa_txt)
 
     if destino:
         texto = destino.read_text(encoding="utf-8")
@@ -207,7 +239,8 @@ def main():
         tempo = [x.get("tempo_segundos") for x in por_num.values() if x.get("status") in ("acertou", "errou")]
         tempo_min = (round(sum(tempo) / 60) or "") if tempo and all(isinstance(t, (int, float)) for t in tempo) else ""
         excecoes = ", ".join(f"Q{n} {NOME_MARCA[mk]}" for n, mk in sorted(marcas.items()))
-        obs = (f"Bloco {rom} do QuestFlow ({tema or 'tema fora do painel'}, {pri or 's/ prioridade'}): "
+        obs = (f"Bloco {rom} do QuestFlow ({tema or 'tema fora do painel'}, {pri or 's/ prioridade'})"
+               + (f", turno Q{faixa_txt.replace('-', '–Q')}" if faixa_txt else "") + ": "
                f"{r['acertos']}/{r['total']}. Exceções do chat: {excecoes or 'nenhuma'}."
                + (f" Sem resposta: {', '.join(f'Q{n}' for n in r['sem_resposta'])}." if r["sem_resposta"] else ""))
         fm = ["tipo: caderno", f"data: {data_iso}", f"materia: {materia}", f"bloco: {q(bloco)}",
@@ -216,7 +249,7 @@ def main():
         fm += [f"slot: {a.slot or ''}", f"total: {r['total']}", f"acertos: {r['acertos']}"]
         fm += [f"{k}: {v}" for k, v in contadores.items()]
         fm += [f"tempo_min: {tempo_min}", "erro_tipo:", f"banca: {banca_do_caderno(nome)}", "origem: TEC",
-               f"obs: {q(obs)}", f"tec: {id_cad}"]
+               f"obs: {q(obs)}"] + ([f"questoes: {q(faixa_txt)}"] if faixa_txt else []) + [f"tec: {id_cad}"]
         corpo = ["## Erros a revisar", ""]
         corpo += [f"- {s} — {v['a']}/{v['t']}. {', '.join(v['erros'])}." for s, v in por_assunto.items() if v["erros"]]
         corpo += ["- nenhum"] if not any(v["erros"] for v in por_assunto.values()) else []
