@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "1"
 situacao: ainda errando
-volta_em: 2026-12-12
+volta_em: 2026-12-13
 erros_heading: 8
 ---
 # só Estados e DF podem vincular até 0,5% da RTL

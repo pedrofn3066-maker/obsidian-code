@@ -37,6 +37,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/12
+
+> [!calendar]- 📅 12/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 12/12 11:19 · Direito Administrativo · Treino de formalização dos contratos (PNCP) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — PNCP é condição de eficácia; 20 dias úteis licitação, 10 contratação direta
+> > Segundo a Lei 14.133/2021, a divulgação do contrato no Portal Nacional de Contratações Públicas (PNCP):
+> >
+> > (A) <mark style="background:#affad1">é condição indispensável para a eficácia do contrato e dos aditamentos e deve ocorrer em 20 dias úteis da assinatura, na licitação, e em 10 dias úteis, na contratação direta.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">é condição de validade do contrato e deve ocorrer em 10 dias úteis, na licitação, e em 20 dias úteis, na contratação direta.</mark>
+> > (C) é mera formalidade de publicidade, sem efeito sobre a eficácia, a ser feita em até 30 dias corridos.
+> > (D) é dispensada na contratação direta, que se publica apenas no Diário Oficial.
+> > (E) nos contratos de obras, só produz efeitos a partir da conclusão do objeto.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A divulgação no PNCP é ==condição de eficácia==, não de validade: o contrato existe e é válido, mas só produz efeitos depois de divulgado. Os prazos contam da assinatura e são <span class="g-prazo">20 dias úteis</span> na licitação (procedimento mais longo, prazo maior) e <span class="g-prazo">10 dias úteis</span> na contratação direta. A B troca dois eixos ao mesmo tempo: eficácia por validade e a ordem dos prazos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (11/12 e 12/12): prazos invertidos entre licitação e contratação direta.
+> >
+> > > [!tip] 💡 Macete
+> > > Licitação = procedimento maior = prazo maior (20); direta = 10.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 14.133/2021, art. 94, caput
+> > > A divulgação no Portal Nacional de Contratações Públicas (PNCP) é condição indispensável para a eficácia do contrato e de seus aditamentos e deverá ocorrer nos seguintes prazos, contados da data de sua assinatura: I - 20 (vinte) dias úteis, no caso de licitação; II - 10 (dez) dias úteis, no caso de contratação direta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
+> > > **Fonte:** MATERIAS/P1 - Direito Administrativo.md:6770 e 6884 · Lei 14.133/2021, art. 94
+
 ### 11/12
 
 > [!calendar]- 📅 11/12/2026 (3 dúvidas · clique para expandir)

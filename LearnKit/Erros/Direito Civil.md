@@ -1,6 +1,6 @@
 # Erros · Direito Civil
 
-Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 12/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-729598777
 T | 25/10 · LINDB: compromisso só produz efeitos a partir da publicação oficial (art. 26) |

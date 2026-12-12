@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "R1"
-situacao: ainda errando
-volta_em: 2026-12-12
+situacao: acertou depois
+volta_em: 2026-12-14
 erros_heading: 3
 ---
 # termo inicial do prazo do REPEX

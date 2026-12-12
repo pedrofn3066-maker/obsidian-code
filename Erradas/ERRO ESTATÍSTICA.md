@@ -26,6 +26,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/12
+
+> [!calendar]- 📅 12/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 12/12 11:19 · Estatística · Treino de potência do teste pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — potência = 1-β, não β
+> > Para testar se uma moeda é honesta (H0: p = 1/2 contra H1: p ≠ 1/2), um auditor a lança 3 vezes e rejeita H0 se saírem 3 caras ou 3 coroas. Se, na verdade, p = 2/3, a potência do teste é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">2/3</mark>
+> > (B) 1/6
+> > (C) 5/6
+> > (D) <mark style="background:#affad1">1/3</mark>
+> > (E) 2/5
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A ==potência é a chance de rejeitar H0 quando ela é falsa==, ou seja, 1-β. Com p = 2/3, rejeita-se com 3 caras ou 3 coroas: (2/3)³ + (1/3)³ = 8/27 + 1/27 = <span class="g-num">1/3</span>. O 2/3 que você marcou é o β (não rejeitar H0 falsa), o complemento. Na prova original (FCC SEFAZ-GO 2026, Q16) a pergunta era o β e o gabarito era 2/3: aqui foi trocada para a potência.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Decisão | H0 verdadeira | H0 falsa |
+> > > | --- | --- | --- |
+> > > | Rejeitar H0 | erro tipo I (α) | acerto: potência (1-β) |
+> > > | Não rejeitar H0 | acerto | erro tipo II (β) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (11/12 e 12/12): a banca põe o β entre as alternativas para quem calcula a probabilidade de não rejeitar.
+> >
+> > > [!tip] 💡 Macete
+> > > Potência = P(rejeitar | H0 falsa): calcule direto a região de rejeição com o p verdadeiro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Testes de Hipóteses]]
+> > > **Fonte:** MATERIAS/P1 - Estatística.md:1496 e 1561 · FCC 2026 SEFAZ-GO Q16
+
 ### 11/12
 
 > [!calendar]- 📅 11/12/2026 (1 dúvida · clique para expandir)

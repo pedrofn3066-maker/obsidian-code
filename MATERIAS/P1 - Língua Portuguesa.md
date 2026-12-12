@@ -1487,6 +1487,82 @@ Note que isolamos por parêntesis a vírgula após "modificados". Isso signific
 I) "Começava a cair uma aragenzinha leve, **tão** leve **que** apenas atenuava a força cáustica do sol (...)" (ADOLFO CAMINHA) [sem vírgula separando a oração subordinada adverbial consecutiva "que apenas atenuava a força cáustica do sol"]  
 II) "A segunda é que varria com os olhos uma linha **tão** vasta de cousas**, que** mal poderia fixar-se em qualquer delas." (MACHADO DE ASSIS) [com vírgula separando a oração subordinada adverbial consecutiva "que mal poderia fixar-se em qualquer delas"]  
 Em resumo: a inserção da vírgula após "modificados" é absolutamente correta e coerente, ficando ao gosto do escritor fazê-lo ou não.
+### Uso da vírgula: proibida, obrigatória, facultativa e efeitos de sentido
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro-resumo normativo da vírgula (PDF 10, cap. 10.3):**
+
+| Regime | Regra objetiva | Exemplos / Alertas de prova |
+| --- | --- | --- |
+| **Proibida (erro gramatical)** | Entre **sujeito e verbo**, **verbo e complemento** (OD/OI/predicativo/oração substantiva), **nome e complemento/adjunto**; antes de **oração adjetiva restritiva**; antes de `e` com mesmo sujeito/função (regra geral); **retirar só uma vírgula** de um par de isolamento | *"Será eliminado..., o candidato"* ❌ (DPE-RJ 2018); nunca quebrar a ordem direta `S – V – C` com vírgula simples |
+| **Obrigatória** | **Vocativo** (DETRAN-RN 2010); **aposto explicativo**; **oração adjetiva explicativa**; **adjunto adverbial longo deslocado** (≥ 3 palavras) e **orações adverbiais antepostas/intercaladas** (CM-SP 2024, Salvador 2017); **conjunção coordenativa deslocada**; expressões explicativas (*isto é, ou seja, aliás*); **enumeração**; coordenadas assindéticas e sindéticas (adversativas, explicativas, conclusivas, alternativas); **objeto pleonástico**; **orações interferentes**; **vírgula vicária (elipse/zeugma)** | *"Deus fez o campo, e o homem, a cidade"* (CM-SP 2024); *"Eu prefiro médicos, mas ela, videntes"* (ALESC 2024 — omitir a vírgula da elipse é erro!) |
+| **Facultativa** | **Adjunto adverbial curto deslocado** (≤ 2 palavras — MP-AL 2018, Niterói 2015); **oração adverbial posposta** na ordem direta (Salvador 2017); conjunção conclusiva no início do período (*Logo (,) evito...*); **antes de `e` com sujeitos diferentes** (Salvador 2019); oração consecutiva (ver nota acima) e correlação *não só... mas também*; antes de *etc.* | *"Os alunos iam à frente, e os professores seguiam atrás"* ✅ (sujeitos distintos — Salvador 2019) |
+
+- **Vírgula vicária (elipse/zeugma — PDF 10, cap. 10.3):** marca a omissão de verbo já expresso (zeugma) ou subentendido (elipse): *"A pintura transforma o espaço em tempo; a música, o tempo em espaço"* (AL-RO 2018).
+- **Efeitos de sentido:**
+  - **Adjetiva restritiva (sem vírgula) × explicativa (com vírgula):** restringe um subconjunto × generaliza para todo o conjunto.
+  - **Vocativo × aposto especificativo:** *"A jornalista, Patrícia, perdeu 22 kg"* (vocativo: falando com Patrícia) × *"A jornalista Patrícia perdeu 22 kg"* (aposto especificativo).
+
+> [!tip]- Lupa: macete de 2 testes da FGV para questões de vírgula
+> 1. **A banca pediu para RETIRAR uma vírgula?** Verifique se ela abre/fecha um **par** (nunca pode sair sozinha!) e se a retirada apenas reaproxima termos da ordem direta (mantém sentido) ou transforma explicativa em restritiva (altera sentido).
+> 2. **A banca pediu para INSERIR uma vírgula?** Verifique se ela separa `sujeito / verbo / complemento` (erro!) ou se isola termo deslocado/intercalado/elipse (correto).
+
+> [!example]- Questões FGV — Vírgula (PDF 10, cap. 10.11 — 17 questões FGV distintas)
+> - **CM-SP (2024 · ID 4001509850 · Gab E):** em *"Deus fez o campo, e o homem, a cidade"*, a 2ª vírgula marca **elipse do verbo** (*fez*) e a 1ª evita ambiguidade (*sujeitos distintos*).
+> - **CM-SP (2024 · ID 4001504978 · Gab C):** justificativa correta — *"Em toda revolução, há..."* isola **adjunto adverbial deslocado**.
+> - **ALESC (2024 · ID 4001621569 · Gab D):** erro em *"Os médicos acusam a natureza, os enfermos aos médicos"* — faltou a vírgula da elipse (*os enfermos, os médicos*) e *acusar* é VTD.
+> - **ALESC (2024 · ID 4001621570 · Gab E):** erro de pontuação em *"Eu prefiro consultar médicos, mas ela videntes"* — faltou a vírgula vicária (*mas ela, videntes*).
+> - **SEFAZ-MT (2023 · ID 4001361241 · Gab E):** único segmento bem pontuado (*"Assim, não há mais nenhuma amizade sincera, nenhuma estima, nenhuma confiança segura"*).
+> - **PGM Niterói (2023 · ID 4001417215 · Gab D):** única frase **sem elipse** (*"As memórias de amanhã dependem de sua atitude hoje"*).
+> - **SEJUSP-MG (2022 · ID 4001215197 · Gab B):** reconstituição correta da pontuação de texto contínuo de contracapa.
+> - **Pref. Salvador (2019 · ID 4000162708 · Gab C):** vírgula adequada antes de *e* em *"Os alunos iam à frente..., e os professores seguiam atrás"* porque os **sujeitos são diferentes**.
+> - **DPE-RJ (2018 · ID 62126909 · Gab D):** eliminação da vírgula que separava indevidamente verbo e sujeito posposto (*"Será eliminado... o candidato que:"*).
+> - **DPE-RJ (2018 · ID 62126970 · Gab E):** vírgulas obrigatórias nas 4 posições isolando dois termos intercalados (*"não menos que na dos indivíduos"* e *"no que está nascendo"*).
+> - **MP-AL (2018 · ID 62093632 · Gab A):** única vírgula **facultativa** — após adjunto adverbial curto anteposto (*"Numa democracia,"*).
+> - **AL-RO (2018 · ID 64698755 · Gab E):** mesma justificativa de *"a música, o tempo em espaço"* (zeugma/vírgula vicária) em *"Todos pintam com talento e ele, com arte"*.
+> - **Pref. Salvador (2017 · ID 1549488583 · Gab A):** adjunto adverbial longo anteposto (vírgula obrigatória) + oração causal posposta (vírgula facultativa).
+> - **CM Salvador (2017 · ID 264359837 · Gab E):** identificação da única reescrita com emprego inadequado de vírgula.
+> - **Pref. Niterói (2015 · ID 2345513522 · Gab B):** vírgula isolando adjunto adverbial deslocado em *"Hoje, tudo se reduz a uma questão de marketing"*.
+> - **DPE-RO (2015 · ID 963334696 · Gab B):** relação lógica de **adversidade** (*porém*) entre segmentos separados por pontuação.
+> - **DETRAN-RN (2010 · ID 4001356073 · Gab D):** vírgula obrigatória para separar **vocativo** (*"leitor amigo"*).
+
+> [!info]- Ponte
+> [[P1 - Língua Portuguesa#Sintaxe]], [[P1 - Língua Portuguesa#Coesão, coerência]] e [[P1 - Língua Portuguesa#Reescrita de frases e equivalência de sentido]].
+
+### Ponto e vírgula, dois-pontos, travessão, parênteses, reticências e aspas
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Sinal | Usos principais (PDF 10, caps. 10.4–10.10) | Proibições e detalhes de prova |
+| --- | --- | --- |
+| **Ponto e vírgula (`;`)** | "Supervírgula": separa orações coordenadas (especialmente antes de adversativas/conclusivas ou assindéticas em contraste/paralelismo) e **hierarquiza enumerações** com vírgulas internas ou subgrupos | **Nunca** separa orações ou termos **subordinados** (*Se eu pudesse; viajaria* ❌) nem forma par de isolamento (*João; o médico; era jovem* ❌); após `;`, letra **minúscula** |
+| **Dois-pontos (`:`)** | Introduz **esclarecimento** em sentido amplo (explicação/causa — substituível por *pois/porque*, Manaus 2021; conclusão/síntese), **aposto explicativo / oração apositiva**, **enumeração** e **citação / discurso direto** | **Nunca** separa verbo ou nome do seu complemento (*Comprei: pão* ❌; exige termo anunciador: *Comprei três coisas: pão...*); letra minúscula após `:`, salvo nome próprio ou citação/fala |
+| **Parênteses `( )`** | Isolam esclarecimentos acessórios, siglas, datas, fontes e comentários (análogos a vírgula dupla e travessão duplo) | Pontuação do período fica **fora** dos parênteses (`... (10/11/2018), tomou-se...`), salvo `?`/`!` do trecho interno ou frase inteira independente (`(Nunca me contou isso.)`) |
+| **Travessão (`—`)** | (1) Mudança de interlocutor no diálogo; (2) **travessão duplo** isola termos/orações intercaladas explicativas (equivalente a vírgula dupla / parênteses — AL-RO 2018, IBGE 2017); (3) **travessão simples final** destaca explicação/síntese no fim do período (equivalente a `:`; o ponto final dispensa o 2º travessão) | Pares de isolamento devem ser **simétricos** (não abrir com `,` e fechar com `—`); não confundir travessão (`—`) com hífen (`-`) |
+| **Reticências (`...`)** | Interrupção/suspensão do pensamento, **hesitação**, **suspense**, **ironia/subentendido** (muito usado em charges), enumeração em aberto (= *etc.*); entre `(...)` ou `[...]`, **supressão** de trecho | **Absorvem o ponto final** (`...`, jamais `....`), mas combinam-se com `?` e `!` (`?...`, `!...`) |
+| **Aspas (`" "`)** | (1) **Citação literal / discurso direto** (inclusive dando autoridade — Salvador 2017, SEPOG-RO 2017, PGE-RO 2015); (2) **ironia / distanciamento crítico** (PGE-RO 2015); (3) **uso especial**: gíria, estrangeirismo, neologismo, arcaísmo, sentido figurado, crítica (SME-SP 2016) ou títulos | Itálico pode substituir aspas em estrangeirismos/títulos, **exceto em citação textual**; citação dentro de citação usa **aspas simples** (`' '`); frase inteira entre aspas leva ponto **dentro**, citação parcial leva ponto **fora** |
+| **Ponto final (`.`)** | Encerra período declarativo (ponto simples/continuativo × ponto-parágrafo); pode ser usado estilisticamente antes de coordenada (*A vida não é justa. Mas...*) | **Não** separar oração subordinada com ponto final (vira fragmento); abreviatura no fim da frase **não** dobra o ponto (*etc.*) |
+
+> [!tip]- Lupa: equivalência de sinais e filtro de Aspas na FGV
+> - **Equivalências seguras (mantêm correção e sentido):** `vírgula dupla ↔ travessão duplo ↔ parênteses` (para aposto/intercalada explicativa); `dois-pontos ↔ travessão simples final` (para explicação/síntese no encerramento).
+> - **Filtro de Aspas (3 perguntas):** há verbo de dizer ou fonte? → **citação literal** (ou argumento de autoridade); o autor questiona ou inverte o sentido da palavra (*"preservar"*, *"catequizar"*)? → **ironia / distanciamento**; destaca jogo de palavras ou sentido não literal (*"falada"*)? → **uso especial / crítica**.
+
+> [!example]- Questões FGV — Dois-Pontos, Travessão e Aspas (PDF 10, caps. 10.12–10.14 — 9 questões FGV distintas)
+> - **Dois-Pontos (`10.12`, 1 questão):**
+>   - **Pref. Manaus (2021 · ID 4001046664 · Gab E):** em *"Eu tive uma grande vantagem...: eu nasci pobre"*, os dois-pontos introduzem explicação e equivalem à conjunção **pois**.
+> - **Travessão (`10.13`, 2 questões):**
+>   - **AL-RO (2018 · ID 191058503 · Gab C):** trecho entre travessões traz **exemplificação de tradições sociais** (não retificação).
+>   - **IBGE (2017 · ID 1537984866 · Gab C):** travessões isolam **exemplificação** de alguns problemas do Estado (evidenciada por *"entre outros"*, não enumeração exaustiva).
+> - **Aspas (`10.14`, 6 questões):**
+>   - **COMPESA (2018 · ID 1011588565 · Gab C):** uso contextual das aspas para indicar uma realidade já conhecida dos leitores.
+>   - **Pref. Salvador (2017 · ID 1553095515 · Gab D):** aspas indicam **reprodução de fala alheia** (citação literal de pesquisadora da UNIFESP).
+>   - **SEPOG-RO (2017 · ID 911904854 · Gab C):** aspas isolam **transcrição de palavras que não pertencem ao autor** (fala do cardiologista).
+>   - **SME-SP (2016 · ID 1707157953 · Gab C):** em *"Oralidade e ensino de língua: uma questão pouco 'falada'"* (Marcuschi), aspas marcam uso especial/crítica à ausência de discussão sobre oralidade.
+>   - **PGE-RO (2015 · ID 1715300886 · Gab D):** citação entre aspas usada para **dar autoridade à opinião expressa**.
+>   - **PGE-RO (2015 · ID 1716007999 · Gab B):** aspas em *"preservar"* e *"catequizar"* usadas para **ironizar as intenções** de quem as emprega.
+
+> [!info]- Ponte
+> [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]] (`CGM-RJ 2023` sobre aspas literais) e [[P1 - Língua Portuguesa#Narração, foco narrativo e conversão de discurso]].
+
 ## Reescrita de frases e equivalência de sentido
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 3]
 

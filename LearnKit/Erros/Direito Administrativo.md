@@ -1,6 +1,6 @@
 # Erros · Direito Administrativo
 
-Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 12/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-671232335
 T | 21/09 19:14 · Aplicação da lei (art. 3º) |
@@ -312,6 +312,7 @@ O | (C) legal apenas se houver investimento permanente do contratado reversível
 O | (D) legal apenas por dispensa de licitação com fundamento no art. 75, vedado na modalidade pregão ou concorrência. |
 I | Você marcou C; gabarito E. Causa: chute. Nos termos do art. 106 da Lei nº 14.133/2021, a Administração pode celebrar contratos de serviços e fornecimentos contínuos com prazo inicial de até 5 anos (prorrogáveis sucessivamente até 10 anos pelo art. 107), aplicando-se expressamente ao aluguel de equipamentos e à utilização de programas de informática (§ 2º). Logo, 36 meses (3 anos) cabe perfeitamente. A (C) misturou com contrato que gera receita ou de eficiência com investimento (art. 110, II), cujo prazo vai até 35 anos (não 36 meses) e exige benfeitorias permanentes reversíveis. Fonte: MATERIAS/P1 - Direito Administrativo.md:4195, 4250, 4255 · 107462548:Q21. [[P1 - Direito Administrativo#Duração e execução dos contratos (arts. 105 a 123)]] |
 
+^learnkit-776128670
 T | 11/12 19:29 · negociação com remanescentes pode passar do preço do adjudicatário |
 MCQ | Terminado o pregão no Município Gama, a sociedade vencedora não assina o contrato no prazo do edital. À luz da Lei nº 14.133/2021, é **correto** afirmar que a Administração: |
 A | (D) pode convocar os remanescentes, na ordem, nas condições do vencedor; se nenhum aceitar, pode negociar com eles preço melhor, ainda que acima do adjudicado. |
@@ -321,6 +322,7 @@ O | (C) deve anular a licitação e fazer novo certame, sem poder convocar os re
 O | (E) pode convocar os remanescentes nas condições do vencedor, mas a negociação posterior não pode passar do preço do adjudicatário. |
 I | Você marcou E; gabarito D. A escada tem dois degraus: 1º) convocar os remanescentes, na ordem, nas condições do vencedor (faculdade); 2º) se nenhum aceitar, negociar preço melhor com eles, mesmo que acima do preço do adjudicatário, respeitado o valor estimado. **(E)** inverte o teto: o limite é o orçamento estimado, não o preço do vencedor. Fonte: `MATERIAS/P1 - Direito Administrativo.md:4834` e `:4897` · Lei 14.133/2021, art. 90, § 4º, I (PDF p. 3). [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
 
+^learnkit-625268862
 T | 11/12 19:29 · entrega imediata sem obrigação futura dispensa o termo em qualquer valor |
 MCQ | A autarquia federal Delta compra 300 notebooks por pregão, por R$ 1,2 milhão. A entrega é integral em 10 dias, sem assistência técnica nem outra obrigação futura do fornecedor. À luz da Lei nº 14.133/2021, é **correto** afirmar que: |
 A | (E) o termo de contrato pode ser substituído por outro instrumento hábil, como nota de empenho ou autorização de compra, qualquer que seja o valor. |
@@ -330,6 +332,7 @@ O | (C) o termo só pode ser substituído por nota de empenho, e apenas se o val
 O | (D) substituir o termo de contrato afasta as cláusulas necessárias do contrato. |
 I | Você marcou A; gabarito E. Causa: chute. O termo de contrato é a regra, mas há duas portas de saída independentes: (I) dispensa em razão de valor e (II) compra com entrega imediata e integral, sem obrigações futuras, independentemente de seu valor. **(A)** junta as duas portas numa só, como se o valor da dispensa limitasse também o inciso II. Reincidência: mesmo ponto errado em 30/11. Fonte: `MATERIAS/P1 - Direito Administrativo.md:4840` e `:4961-4964` · Lei 14.133/2021, art. 95 (PDF p. 3). [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
 
+^learnkit-187193724
 T | 11/12 19:29 · 20 dias úteis na licitação, 10 na contratação direta; urgência vale desde a assinatura |
 MCQ | Em 2 de março, o Estado Sigma assina um contrato emergencial por dispensa (urgência) e um contrato que resultou de concorrência. Sobre a divulgação no PNCP, é **correto** afirmar que: |
 A | (B) o emergencial vale desde a assinatura, mas tem de ser divulgado em 10 dias úteis, sob pena de nulidade; o da concorrência, em 20 dias úteis, como condição de eficácia. |
@@ -338,3 +341,12 @@ O | (C) o emergencial dispensa a divulgação no PNCP; o da concorrência tem de
 O | (D) a divulgação no PNCP só dá publicidade e não interfere na eficácia de nenhum dos dois contratos. |
 O | (E) o emergencial vale desde a assinatura e deve ser divulgado em 20 dias úteis; o da concorrência, em 10 dias úteis. |
 I | Você marcou E; gabarito B. Divulgar no PNCP é condição de eficácia. Prazo maior para o procedimento maior: 20 dias úteis na licitação, 10 dias úteis na contratação direta. Na urgência, a eficácia começa na assinatura, mas a publicação segue os mesmos prazos, sob pena de nulidade. **(E)** acertou a urgência e inverteu 20 e 10. Fonte: `MATERIAS/P1 - Direito Administrativo.md:4839` · Lei 14.133/2021, art. 94, caput e § 1º (PDF p. 3). [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
+
+T | 12/12 11:19 · PNCP é condição de eficácia; 20 dias úteis licitação, 10 contratação direta |
+MCQ | Segundo a Lei 14.133/2021, a divulgação do contrato no Portal Nacional de Contratações Públicas (PNCP): |
+A | (A) é condição indispensável para a eficácia do contrato e dos aditamentos e deve ocorrer em 20 dias úteis da assinatura, na licitação, e em 10 dias úteis, na contratação direta. |
+O | (B) é condição de validade do contrato e deve ocorrer em 10 dias úteis, na licitação, e em 20 dias úteis, na contratação direta. |
+O | (C) é mera formalidade de publicidade, sem efeito sobre a eficácia, a ser feita em até 30 dias corridos. |
+O | (D) é dispensada na contratação direta, que se publica apenas no Diário Oficial. |
+O | (E) nos contratos de obras, só produz efeitos a partir da conclusão do objeto. |
+I | Você marcou B; gabarito A. Causa: chute. A divulgação no PNCP é condição de eficácia, não de validade: o contrato existe e é válido, mas só produz efeitos depois de divulgado. Os prazos contam da assinatura e são 20 dias úteis na licitação (procedimento mais longo, prazo maior) e 10 dias úteis na contratação direta. A B troca dois eixos ao mesmo tempo: eficácia por validade e a ordem dos prazos. Fonte: MATERIAS/P1 - Direito Administrativo.md:6770 e 6884 · Lei 14.133/2021, art. 94. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |

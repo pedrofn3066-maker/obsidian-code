@@ -1,6 +1,6 @@
 # Erros · Legislação Tributária Federal
 
-Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 12/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-497133067
 T | 07/12 11:28 · consumidor final é contribuinte de fato, não de direito |
@@ -96,16 +96,6 @@ O | (D) só é equiparada se a bebida for importada. |
 O | (E) é equiparada só se optar pela equiparação. |
 I | Você marcou E; gabarito C. Causa: chute. No inciso V (bebidas do Capítulo 22) a equiparação é por lei, sem exigir remessa de insumos, e a marca pode ser do encomendante, de terceiro ou do próprio executor. **(E)** confundiu com a equiparação por opção do art. 11, que é só de quem vende bens de produção. A remessa de insumos é exigência do inciso IV (encomenda de outros produtos). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:605` · RIPI, art. 9º, V. [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] |
 
-^learnkit-307405230
-T | 09/12 16:54 · art. 10 exige vínculo (controladora, controlada, coligada, interligada, interdependente); o rol do Anexo III muda por decreto |
-MCQ | Sobre a equiparação a industrial dos atacadistas que adquirem produtos relacionados no Anexo III da Lei 7.798/1989, é correto afirmar que ela |
-A | (D) depende de o adquirente e o remetente serem controladora e controlada, coligadas, interligadas ou interdependentes. |
-O | (A) alcança qualquer atacadista desses produtos, haja ou não vínculo com o remetente. |
-O | (B) só vale se o remetente for estabelecimento importador. |
-O | (C) tem rol fixo, que só pode ser alterado por lei. |
-O | (E) permite incluir no rol, por decreto, produtos de qualquer alíquota. |
-I | Você marcou C; gabarito D. Causa: chute. A equiparação do art. 10 só existe quando há vínculo entre adquirente e remetente (controladoras, controladas, coligadas, interligadas ou interdependentes): o vínculo é o que permite a manobra para reduzir a arrecadação. **(C)** erra porque o rol muda **por decreto**, que pode excluir produtos ou incluir os de alíquota igual ou superior a 15% (daí a E também errar). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:738` · RIPI, art. 10. [[P2 - Legislação Tributária Federal#IPI: atacadista de empresa interligada (RIPI, art. 10)]] |
-
 ^learnkit-157817843
 T | 10/12 06:12 · só optam o comerciante de bens de produção e a cooperativa de venda em comum |
 MCQ | Segundo o RIPI, podem optar pela equiparação a estabelecimento industrial: |
@@ -140,16 +130,7 @@ O | (D) I e III, apenas. |
 O | (E) II e III, apenas. |
 I | Você marcou D; gabarito B. Causa: exceção. A equiparação **por opção** é uma escolha que o estabelecimento pode desfazer: a desistência se formaliza do mesmo jeito que a opção, por alteração cadastral no CNPJ (RIPI, art. 12, parágrafo único). Não há regra de irretratabilidade nem de permanência pelo ano-calendário. A afirmativa III é falsa; a I é verdadeira (art. 11, II) e a II é falsa (o atacadista de pérolas é equiparado sem a exigência da mesma firma). Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:784 e 794 · RIPI, art. 12. [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] |
 
-^learnkit-982866124
-T | 11/12 15:18 · equiparação do art. 10 exige vínculo entre as empresas |
-MCQ | A Distribuidora Alfa, estabelecimento atacadista, compra da Beta Indústria produtos relacionados no Anexo III da Lei 7.798/1989. Para que Alfa seja equiparada a estabelecimento industrial com base nessa aquisição, é necessário que: |
-A | (D) Alfa e Beta sejam controladora e controlada, coligadas, interligadas ou interdependentes. |
-O | (A) Alfa revenda os produtos exclusivamente a consumidor final. |
-O | (B) os produtos tenham alíquota igual ou superior a 15%, independentemente de vínculo entre as empresas. |
-O | (C) Alfa e Beta sejam estabelecimentos da mesma firma. |
-O | (E) Alfa faça a opção pela equiparação mediante alteração cadastral no CNPJ. |
-I | Você marcou A; gabarito D. Causa: chute. O atacadista que compra produtos do Anexo III da Lei 7.798/1989 de industrial (ou de equiparado dos incisos I a V do art. 9º) só é equiparado quando adquirente e remetente têm vínculo: controladoras ou controladas, coligadas, interligadas ou interdependentes. A razão é evitar que empresas ligadas joguem o valor para a etapa do atacado e reduzam o IPI. O destino da revenda (consumidor final) não é requisito. Os 15% são a condição para o decreto incluir produto no rol, não para a equiparação. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:737-739 e 744 · RIPI, art. 10, § 1º. [[P2 - Legislação Tributária Federal#IPI: atacadista de empresa interligada (RIPI, art. 10)]] |
-
+^learnkit-896058907
 T | 11/12 15:40 · mesmo estabelecimento pode ser industrial e equiparado |
 MCQ | Sobre a equiparação a estabelecimento industrial no IPI, analise as afirmativas.
 I. O estabelecimento industrial que dá saída a matéria-prima adquirida de terceiros, para outro estabelecimento industrializar, é obrigatoriamente equiparado a industrial, só em relação a essas operações.
@@ -162,3 +143,12 @@ O | (B) II, apenas. |
 O | (D) II e III, apenas. |
 O | (E) I, II e III. |
 I | Você marcou A; gabarito C. Causa: chute. A equiparação do § 6º é por operação, não por estabelecimento: o industrial é industrial no que fabrica e equiparado no que revende de insumos comprados de terceiros. Por isso um mesmo estabelecimento pode ser industrial e equiparado ao mesmo tempo (III verdadeira), e a I diz justamente que a equiparação vale só em relação a essas operações. A II é falsa: o art. 10 exige vínculo (controladora, controlada, coligada, interligada, interdependente). Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:750-751 · RIPI, art. 9º, § 6º. [[P2 - Legislação Tributária Federal#IPI: industrial que revende bens de produção e bebidas frias (RIPI, art. 9º, § 6º e XVI a XVIII)]] |
+
+T | 12/12 11:08 · desistência da opção é só alteração cadastral no CNPJ |
+MCQ | A Comercial Beta Ltda. vende máquinas industriais a fábricas e, para que os clientes aproveitem o crédito de IPI, optou pela equiparação a estabelecimento industrial. Dois anos depois, quer deixar de ser contribuinte do imposto. Diante desse cenário, assinale a afirmativa correta. |
+A | (A) Pode desistir, formalizando a desistência por alteração dos dados cadastrais no CNPJ; enquanto não a formalizar, cumpre as obrigações principal e acessórias. |
+O | (B) Não pode desistir, porque a opção pela equiparação é irretratável. |
+O | (C) Só pode desistir depois de cinco anos contados da opção. |
+O | (D) A desistência depende de requerimento deferido pelo Delegado da RFB, com efeitos retroativos à data do pedido. |
+O | (E) A desistência é automática se ela ficar um ano-calendário sem vender bens de produção. |
+I | Você marcou D; gabarito A. Causa: chute. A equiparação por opção entra e sai pelo mesmo caminho: alteração dos dados cadastrais no CNPJ. Não há pedido a deferir, prazo de carência nem efeito retroativo: a opção não é irretratável, e enquanto a desistência não for formalizada o optante segue com as obrigações principal e acessórias. A D inventa um requerimento com deferimento e retroação que o RIPI não prevê. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:784 e 795 · RIPI, art. 12, parágrafo único. [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] |

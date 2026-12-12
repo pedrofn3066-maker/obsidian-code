@@ -1,6 +1,6 @@
 # Erros · Estatística
 
-Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 12/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-419449546
 T | 12/11 12:45 · potência do teste é 1 − β |
@@ -62,6 +62,7 @@ O | (D) o intervalo entre R$ 60.000 e R$ 100.000 cobre, pela regra empírica da 
 O | (E) a probabilidade de encontrar a primeira declaração irregular após a 10ª tentativa é calculada pela Binomial (n = 10, p = 0,02). |
 I | Você marcou D; gabarito C. Causa: chute. Pela regra empírica da normal, 68% estão em μ ± 1σ (R$ 70.000 a R$ 90.000), 95% em μ ± 2σ (R$ 60.000 a R$ 100.000) e 99,7% em μ ± 3σ (R$ 50.000 a R$ 110.000). A alternativa (D) erra ao atribuir 68% ao intervalo de ±2σ. A correta é (C): com n = 500 grande e p = 0,02 pequeno, a Binomial aproxima-se por Poisson com λ = n·p = 10. Fonte: MATERIAS/P1 - Estatística.md:1137-1141; 108833083:Q104 (FCC 2026 SEFAZ-MT). [[P1 - Estatística#Distribuições Contínuas]] |
 
+^learnkit-927900601
 T | 11/12 15:40 · potência 1-β × confiança 1-α |
 MCQ | Um auditor-fiscal testa H0: "o contribuinte está regular" contra H1: "o contribuinte sonega". A probabilidade de autuar um contribuinte que de fato sonega corresponde a: |
 A | (A) a potência do teste, 1 − β. |
@@ -70,3 +71,12 @@ O | (C) β, a probabilidade do erro tipo II. |
 O | (D) o nível de confiança, 1 − α. |
 O | (E) o p-valor do teste. |
 I | Você marcou D; gabarito A. Causa: chute. Autuar = rejeitar H0. Rejeitar H0 quando ela é falsa (o contribuinte sonega de verdade) é o acerto chamado potência, 1 − β. Já 1 − α é a probabilidade de não rejeitar H0 verdadeira: deixar em paz quem está regular. A pergunta é sempre: H0 é verdadeira ou falsa no caso? Verdadeira → α / 1−α; falsa → β / 1−β. Fonte: MATERIAS/P1 - Estatística.md:1496 e 1525. [[P1 - Estatística#Testes de Hipóteses]] |
+
+T | 12/12 11:19 · potência = 1-β, não β |
+MCQ | Para testar se uma moeda é honesta (H0: p = 1/2 contra H1: p ≠ 1/2), um auditor a lança 3 vezes e rejeita H0 se saírem 3 caras ou 3 coroas. Se, na verdade, p = 2/3, a potência do teste é: |
+A | (D) 1/3 |
+O | (A) 2/3 |
+O | (B) 1/6 |
+O | (C) 5/6 |
+O | (E) 2/5 |
+I | Você marcou A; gabarito D. A potência é a chance de rejeitar H0 quando ela é falsa, ou seja, 1-β. Com p = 2/3, rejeita-se com 3 caras ou 3 coroas: (2/3)³ + (1/3)³ = 8/27 + 1/27 = 1/3. O 2/3 que você marcou é o β (não rejeitar H0 falsa), o complemento. Na prova original (FCC SEFAZ-GO 2026, Q16) a pergunta era o β e o gabarito era 2/3: aqui foi trocada para a potência. Fonte: MATERIAS/P1 - Estatística.md:1496 e 1561 · FCC 2026 SEFAZ-GO Q16. [[P1 - Estatística#Testes de Hipóteses]] |

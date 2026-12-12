@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-12
+situacao: acertou depois
+volta_em: 2026-12-14
 erros_heading: 4
 ---
 # empresa pública e SEM ficam fora

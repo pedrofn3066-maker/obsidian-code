@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 12/12
+
+> [!question]- 12/12/2026 · P2 - Legislação Tributária Federal · desistência da opção é só alteração cadastral no CNPJ (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Opção pela equiparação no IPI (comercial de bens de produção, cooperativa de venda em comum): ==entra e sai por alteração cadastral no CNPJ==. Não é irretratável, não tem carência, não depende de deferimento. Até formalizar a saída, cumpre as obrigações.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] — MATERIAS/P2 - Legislação Tributária Federal.md:784 e 795 · RIPI, art. 12, parágrafo único
+
 ### 11/12
 
 > [!question]- 11/12/2026 · P2 - Legislação Tributária Federal · opção pela equiparação não é irretratável (análise enxuta do lote R1 da /revisao S1)

@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 12/12
+
+> [!question]- 12/12/2026 · P1 - Estatística · potência = 1-β, não β (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> ==Potência = 1-β = P(rejeitar H0 | H0 falsa)==. Calcule a probabilidade da região de rejeição usando o parâmetro verdadeiro; o complemento é o β. Moeda 3 lançamentos, rejeita em 3 iguais, p = 2/3: potência 1/3, β 2/3.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Decisão | H0 verdadeira | H0 falsa |
+> > | --- | --- | --- |
+> > | Rejeitar H0 | erro tipo I (α) | acerto: potência (1-β) |
+> > | Não rejeitar H0 | acerto | erro tipo II (β) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Testes de Hipóteses]] — MATERIAS/P1 - Estatística.md:1496 e 1561 · FCC 2026 SEFAZ-GO Q16
+
 ### 11/12
 
 > [!question]- 11/12/2026 · P1 - Estatística · potência 1-β × confiança 1-α (análise enxuta do lote R3 da /revisao)

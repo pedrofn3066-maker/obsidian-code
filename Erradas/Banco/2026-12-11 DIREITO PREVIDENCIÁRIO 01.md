@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-12
+situacao: acertou depois
+volta_em: 2026-12-16
 erros_heading: 8
 ---
 # capital estrangeiro na saúde só nos casos previstos em lei

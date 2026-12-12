@@ -1,16 +1,6 @@
 # Erros · Legislação Aduaneira
 
-Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
-
-^learnkit-974620908
-T | 08/12 09:58 · ZPE é zona primária para controle; aeroporto só área terrestre |
-MCQ | Sobre o território aduaneiro e suas zonas, é **correto** afirmar que |
-A | (C) para efeito de controle aduaneiro, as zonas de processamento de exportação constituem zona primária. |
-O | (A) as águas territoriais e o espaço aéreo ficam fora do território aduaneiro. |
-O | (B) a zona primária abrange todo o território nacional, inclusive o espaço aéreo. |
-O | (D) nos aeroportos alfandegados, a zona primária compreende área terrestre ou aquática, contínua ou descontínua. |
-O | (E) a zona primária é demarcada por ato do Ministro da Fazenda. |
-I | Você marcou D; gabarito C. Para efeito de controle aduaneiro, a ZPE constitui zona primária (embora integre a zona secundária). **(D)** dá ao aeroporto a área do porto: terrestre ou aquática, contínua ou descontínua é só dos **portos**; nos aeroportos a zona primária é área terrestre. **(E)**: quem demarca a zona primária é a autoridade aduaneira local. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:215` e `:219` · RA, art. 3º. [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]] |
+Gerado por `python3 PY/learnkit-erros.py` em 12/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-912392155
 T | 08/12 09:58 · é zona secundária e abrange o Município inteiro |
@@ -72,16 +62,6 @@ O | (D) o porto seco pode ser declarado na zona primária de um aeroporto alfand
 O | (E) o recinto de zona secundária fica sob o controle do beneficiário do regime aduaneiro. |
 I | Você marcou E; gabarito C. Causa: chute. Reincidência (P1, questão 12, mesma alternativa do beneficiário). O controle é sempre aduaneiro, da unidade da RFB com jurisdição sobre o local; o beneficiário só cumpre obrigações. Recintos podem ser declarados na zona primária ou na zona secundária, e lojas francas são alfandegadas em zona primária. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:368-369` e `:399` · RA, art. 9º. [[P2 - Legislação Aduaneira#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]] |
 
-^learnkit-629020779
-T | 09/12 10:57 · área aquática só no porto; aeroporto e fronteira só terrestre |
-MCQ | Sobre o território aduaneiro, assinale a afirmativa **correta**. |
-A | (C) A zona secundária compreende o restante do território aduaneiro, incluídas as águas territoriais e o espaço aéreo. |
-O | (A) Nos aeroportos alfandegados, a zona primária abrange área terrestre ou aquática, contínua ou descontínua. |
-O | (B) As zonas de processamento de exportação integram a zona primária. |
-O | (D) A zona primária é demarcada por ato do Ministro da Fazenda, na orla marítima ou na faixa de fronteira. |
-O | (E) O território aduaneiro compreende apenas as áreas alfandegadas, por onde entram e saem mercadorias. |
-I | Você marcou A; gabarito C. Causa: chute. A zona primária muda de forma conforme o lugar: no **porto** é área terrestre ou aquática, contínua ou descontínua; no **aeroporto** e no ponto de fronteira, só terrestre. **(A)** levou o desenho do porto para o aeroporto. (B) erra porque a ZPE é zona primária só **para efeito de controle** e integra a secundária; (D) descreve a zona de vigilância; (E) esquece que o território aduaneiro é todo o território nacional. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md` (Território aduaneiro, art. 3º, I e II, §1º) · RA, art. 3º. [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]] |
-
 ^learnkit-493822764
 T | 10/12 12:12 · prazo do REPEX: 90 dias, uma prorrogação |
 MCQ | A Petro Sul Ltda., habilitada pela RFB e autorizada pela ANP, admitiu petróleo bruto no REPEX. Sobre esse regime, é correto afirmar que |
@@ -91,22 +71,3 @@ O | (C) o abastecimento de embarcações estrangeiras em viagem internacional co
 O | (D) o regime só se extingue com a exportação do próprio produto importado; produto nacional equivalente não serve. |
 O | (E) o regime suspende apenas o Imposto de Importação, sem alcançar o PIS/PASEP-Importação e a COFINS-Importação. |
 I | Você marcou B; gabarito A. Causa: exceção. O REPEX tem prazo próprio: 90 dias, prorrogável uma única vez por igual período, contado do desembaraço de admissão. A B traz a regra geral dos regimes especiais (até 1 ano, prorrogável até 5), que você acertou na R5 e transportou para cá: o regime específico com prazo próprio afasta a regra geral. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
-
-^learnkit-725272166
-T | 11/12 15:05 · termo inicial do prazo do REPEX |
-MCQ | A Petrol Sul, habilitada pela RFB e autorizada pela ANP, admitiu óleo diesel no REPEX. Sobre o prazo e a extinção do regime, é correto afirmar que: |
-A | (D) o prazo é de 90 dias contados do desembaraço de admissão, prorrogável uma única vez por igual período. |
-O | (A) o prazo é de 1 ano, prorrogável até o limite de 5 anos. |
-O | (B) o prazo é de 90 dias, prorrogável sucessivamente enquanto houver compromisso de exportação. |
-O | (C) o prazo é de 90 dias contados do registro da declaração de importação, prorrogável uma vez. |
-O | (E) o prazo é de 90 dias, e abastecer embarcação estrangeira em viagem internacional vale como exportação para extinguir o regime. |
-I | Você marcou C; gabarito D. Causa: não sabia. O REPEX dura 90 dias, prorrogável uma única vez por igual período, e o relógio começa no desembaraço aduaneiro de admissão, não no registro da declaração. A C acertou o prazo e a prorrogação, mas trocou o termo inicial. Repare que a regra dos acréscimos no prazo descumprido conta do registro da admissão (art. 468, § 3º): é aí que mora a confusão. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
-
-T | 11/12 17:37 · área aquática só no porto; fronteira e aeroporto só terrestre |
-MCQ | Na demarcação da zona primária pela autoridade aduaneira local, é correto afirmar que |
-A | (C) nos portos alfandegados, a zona primária abrange área terrestre ou aquática, contínua ou descontínua. |
-O | (A) nos aeroportos alfandegados, a zona primária abrange a área terrestre ou aquática. |
-O | (B) as zonas de processamento de exportação integram a zona primária para todos os efeitos. |
-O | (D) nos pontos de fronteira alfandegados, a zona primária abrange área terrestre ou aquática contínua. |
-O | (E) as águas territoriais e o espaço aéreo integram a zona primária. |
-I | Você marcou D; gabarito C. Só o porto tem zona primária terrestre ou aquática, contínua ou descontínua. Aeroporto e ponto de fronteira: só área terrestre. A D estendeu ao ponto de fronteira o "aquática" que é exclusivo do porto. Águas territoriais e espaço aéreo são zona secundária; ZPE é zona primária só para efeito de controle. Fonte: P2 - Legislação Aduaneira.md:215 e :239; PDF Estratégia Aduaneira, p. 34. [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]] |

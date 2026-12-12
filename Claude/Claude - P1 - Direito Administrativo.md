@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 12/12
+
+> [!question]- 12/12/2026 · P1 - Direito Administrativo · PNCP é condição de eficácia; 20 dias úteis licitação, 10 contratação direta (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Divulgação no PNCP = ==condição de eficácia== do contrato e dos aditamentos. Prazo da assinatura: ==20 dias úteis na licitação, 10 na contratação direta==. Urgência: eficácia desde a assinatura, mas publica nos mesmos prazos, sob pena de nulidade.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] — MATERIAS/P1 - Direito Administrativo.md:6770 e 6884 · Lei 14.133/2021, art. 94
+
 ### 11/12
 
 > [!question]- 11/12/2026 · P1 - Direito Administrativo · negociação com remanescentes pode passar do preço do adjudicatário (análise enxuta do lote P1 da /slot S4)

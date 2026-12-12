@@ -17,6 +17,20 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 12/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** desistência da opção é só alteração cadastral no CNPJ (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
+>   * **Assunto:** vantagem absoluta nos dois bens não dá vantagem comparativa nos dois (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** potência = 1-β, não β (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** PNCP é condição de eficácia; 20 dias úteis licitação, 10 contratação direta (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
+
 > [!calendar]- 📅 11/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
 >   * **Assunto:** opção pela equiparação não é irretratável (lote R1 da /revisao S1).

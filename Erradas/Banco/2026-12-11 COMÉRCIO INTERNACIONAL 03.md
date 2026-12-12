@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P3"
 situacao: ainda errando
 volta_em: 2026-12-12
-erros_heading: 2
+erros_heading: 3
 ---
 # diferença tecnológica é a base de Ricardo
 

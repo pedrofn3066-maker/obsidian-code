@@ -18,6 +18,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/12
+
+> [!calendar]- 📅 12/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 12/12 11:08 · Comércio Internacional · Treino de vantagem absoluta × comparativa pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — vantagem absoluta nos dois bens não dá vantagem comparativa nos dois
+> > Horas de trabalho por unidade (exemplo ilustrativo, sem lastro): Brasil, vinho 2 h e tecido 1 h; Chile, vinho 3 h e tecido 6 h. Pelo modelo ricardiano, assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O Brasil tem vantagem absoluta e comparativa nos dois bens, logo não há ganho com o comércio.</mark>
+> > (B) <mark style="background:#affad1">O Brasil tem vantagem absoluta nos dois bens, mas vantagem comparativa só no tecido; o Chile tem vantagem comparativa no vinho.</mark>
+> > (C) O Chile tem vantagem comparativa no tecido, por ter nele o menor custo de oportunidade.
+> > (D) A vantagem comparativa do Brasil no vinho decorre de sua maior produtividade nesse bem.
+> > (E) Como o Chile não tem vantagem absoluta em nenhum bem, pela teoria de Ricardo ele não deve exportar.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Vantagem absoluta é ==produzir com menos horas== (produtividade); vantagem comparativa é ==ter o menor custo de oportunidade==. Um país pode ter a absoluta nos dois bens, mas a comparativa é sempre relativa: ninguém tem comparativa em tudo. Vinho custa ao Brasil 2 tecidos e ao Chile 0,5 tecido, logo o Chile tem comparativa no vinho e o Brasil no tecido, e há ganho com o comércio. A A é exatamente o limite de Smith que Ricardo superou.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Bem | Custo de oportunidade Brasil | Custo de oportunidade Chile | Comparativa |
+> > > | --- | --- | --- | --- |
+> > > | Vinho | 2 tecidos | 0,5 tecido | Chile |
+> > > | Tecido | 0,5 vinho | 2 vinhos | Brasil |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (11/12 e 12/12): confundir 'mais produtivo em tudo' com 'vantagem comparativa em tudo'.
+> >
+> > > [!tip] 💡 Macete
+> > > Custo de oportunidade de X = horas de X ÷ horas de Y; o menor ganha a comparativa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Teoria das Vantagens Comparativas (David Ricardo): custo de oportunidade, produtividade relativa × salário relativo e limites]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:68 e 82 · nota:35 (Ricardo demonstra ganho mesmo com vantagem absoluta em todos os bens)
+
 ### 11/12
 
 > [!calendar]- 📅 11/12/2026 (8 dúvidas · clique para expandir)

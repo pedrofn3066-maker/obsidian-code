@@ -10,15 +10,14 @@
   "obsidian-excalidraw-plugin",
   "obsidian-file-color",
   "obsidian-git",
-  "obsidian-hover-editor",
   "monk-mode",
   "url-into-selection",
-  "obsidian-quiet-outline",
   "obsidian-style-settings",
   "obsidian-tasks-plugin",
   "templater-obsidian",
   "obsidian-shellcommands",
   "omnisearch",
   "realclaudian",
-  "learnkit"
+  "learnkit",
+  "obsidian-quiet-outline"
 ]

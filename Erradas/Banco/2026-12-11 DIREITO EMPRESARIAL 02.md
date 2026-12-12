@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "avançado"
 lote: "R4"
-situacao: ainda errando
-volta_em: 2026-12-12
+situacao: acertou depois
+volta_em: 2026-12-14
 erros_heading: 4
 ---
 # SEM fora da Lei 11.101; Petrobras sem imunidade

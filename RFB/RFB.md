@@ -42,7 +42,7 @@ Questões da prova de 2023 por disciplina e a nota do cofre que cobre cada uma. 
 
 | Disciplina | Questões | Nota principal | Situação |
 | --- | ---: | --- | --- |
-| Língua Portuguesa | 10 | [[P1 - Língua Portuguesa]] (+ `RFB/Língua Portuguesa/`) | existe (base FCC em recalibração FGV); **4/10 fichas fichadas** (ficha 01, PDF 15, 58 FGV; ficha 02, PDF 14, 75 FGV; ficha 03, PDFs 3 e 13, 97 FGV; ficha 04, PDFs 4, 5 e 6, Pronomes, Verbos, Formas Nominais e Tempo Composto/Vozes, 3 `###` novos + complemento, 101 FGV distintas incl. 25 de 2026, em 12/12/2026) |
+| Língua Portuguesa | 10 | [[P1 - Língua Portuguesa]] (+ `RFB/Língua Portuguesa/`) | existe (base FCC em recalibração FGV); **5/10 fichas fichadas** (fichas 01 a 05 em 12/12/2026: Interpretação/Tipologia 58 FGV, Semântica/Figuras/Tautologias 75 FGV, Conectivos/Coesão/Reescritura 97 FGV, Pronomes/Verbos/Vozes 101 FGV e Pontuação 26 FGV) |
 | Língua Inglesa | 8 | [[P1 - Língua Inglesa]] (+ `RFB/Língua Inglesa/`) | ✅ **escrita**: 7/7 fichas fichadas (53 `###`); 8/8 questões de 2023 vinculadas |
 | Raciocínio Lógico-Matemático | 8 | [[P1 - Raciocínio Lógico]] | existe |
 | Estatística | 6 | [[P1 - Estatística]] (+ [[P2 - Estatística Aplicada]]) | existe |

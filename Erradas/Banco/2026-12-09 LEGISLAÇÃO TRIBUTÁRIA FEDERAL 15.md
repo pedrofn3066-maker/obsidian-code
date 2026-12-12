@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-12
+situacao: acertou depois
+volta_em: 2026-12-16
 erros_heading: 2
 ---
 # art. 10 exige vínculo (controladora, controlada, coligada, interligada, interdependente); o rol do Anexo III muda por decreto

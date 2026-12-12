@@ -1,6 +1,6 @@
 # Erros · Direito Constitucional
 
-Gerado por `python3 PY/learnkit-erros.py` em 11/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 12/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-930092051
 T | 23/10 · Mutação constitucional |
@@ -122,6 +122,7 @@ O | (C) art. 24, § 1º. |
 O | (E) art. 25, § 1º. |
 I | Você marcou A; gabarito D. A competência plena do Estado é o art. 24, § 3º: <u>inexistindo</u> lei federal de normas gerais, o Estado legisla por inteiro, para atender a suas peculiaridades. **(A)** o parágrafo único do art. 22 é a lei complementar que autoriza o Estado em matéria <u>privativa</u> da União, e não tem a ver com a falta de lei federal. **(B)** o parágrafo único do art. 23 é a lei complementar de cooperação. **(C)** o § 1º limita a União a normas gerais. **(E)** o § 1º do art. 25 é a competência remanescente. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1252`, `:1259` (art. 24, § 3º); baseado só na nota. [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] |
 
+^learnkit-364958716
 T | 08/11 17:45 · reserva de plenário: turma que só afasta a lei também viola (SV 10); juiz singular está livre |
 MCQ | Quanto à cláusula de reserva de plenário, prevista no art. 97 da CF, que exige voto da maioria absoluta dos membros do tribunal (ou do órgão especial) para declarar a inconstitucionalidade de lei, está correto afirmar que |
 A | (E) ela não se aplica ao juiz singular, que pode declarar a inconstitucionalidade no caso concreto, mas impede o órgão fracionário de fazê-lo sozinho. |
@@ -131,6 +132,7 @@ O | (C) o quórum exigido é de dois terços dos membros do tribunal. |
 O | (D) ela se aplica também à decisão que confirma a constitucionalidade da lei. |
 I | Você marcou B (chute); gabarito E. Causa: chute. A reserva de plenário amarra só os tribunais: o juiz singular declara a inconstitucionalidade sozinho, no caso concreto. No tribunal, a turma ou câmara (órgão fracionário) precisa levar a questão ao Plenário ou órgão especial, que decide por maioria absoluta. E não adianta "disfarçar": a turma que afasta a incidência da lei sem declarar a inconstitucionalidade também viola a cláusula (Súmula Vinculante 10). Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:2990-2996` (CF, art. 97; SV 10). [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]] |
 
+^learnkit-344101172
 T | 08/11 18:05 · representação de inconstitucionalidade: Constituição Estadual não pode dar a ação a um único órgão |
 MCQ | A Constituição Federal permite aos Estados instituir a representação de inconstitucionalidade (art. 125, § 2º). Sobre ela, está correto afirmar que |
 A | (A) tem por objeto leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, sendo vedado atribuir a legitimação para agir a um único órgão. |
@@ -202,16 +204,3 @@ O | (B) II e III. |
 O | (C) I e III. |
 O | (E) II. |
 I | Você marcou E; gabarito D. Causa: não sabia. O objeto foi invertido: a ADI alcança lei federal ou estadual, e a ADC só lei federal. Por isso I está certa e II errada. III erra duas vezes: o quórum é maioria absoluta e só é exigido para declarar a inconstitucionalidade. Fonte: `MATERIAS/P1 - Direito Constitucional.md:4044` · CF, art. 102, I, a, e art. 97 (Planalto). [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
-
-T | 11/12 19:29 · Governador precisa de pertinência temática |
-MCQ | Sobre quem pode propor ADI no STF, analise as afirmativas:
-I. O Procurador-Geral de Justiça do Estado pode propor ADI no STF contra lei estadual, porque chefia o Ministério Público local.
-II. O Conselho Federal da OAB é legitimado universal e não precisa demonstrar pertinência temática.
-III. O Governador de Estado precisa demonstrar pertinência temática.
-Está **correto** apenas o que se afirma em: |
-A | (D) II e III. |
-O | (A) I. |
-O | (B) II. |
-O | (C) I e II. |
-O | (E) I, II e III. |
-I | Você marcou B; gabarito D. O art. 103 tem dois grupos. Universais (sem pertinência): Presidente, Mesas do Senado e da Câmara, PGR, Conselho Federal da OAB, partido com representação no Congresso. Especiais (com pertinência temática): Mesa de Assembleia, Governador e confederação sindical ou entidade de classe nacional. A III está certa; **(B)** descartou-a. A I está errada: o PGJ não está no rol. Fonte: `MATERIAS/P1 - Direito Constitucional.md:4430-4431` · CF, art. 103, I a IX (Planalto). [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |

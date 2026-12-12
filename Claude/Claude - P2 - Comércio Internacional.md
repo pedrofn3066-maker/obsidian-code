@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 12/12
+
+> [!question]- 12/12/2026 · P2 - Comércio Internacional · vantagem absoluta nos dois bens não dá vantagem comparativa nos dois (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Absoluta = ==menos horas por unidade==; comparativa = ==menor custo de oportunidade== (horas de X ÷ horas de Y). Vantagem absoluta em tudo é possível; comparativa em tudo, nunca. Por isso Ricardo mostra ganho de comércio onde Smith não mostra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Bem | Custo de oportunidade Brasil | Custo de oportunidade Chile | Comparativa |
+> > | --- | --- | --- | --- |
+> > | Vinho | 2 tecidos | 0,5 tecido | Chile |
+> > | Tecido | 0,5 vinho | 2 vinhos | Brasil |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Teoria das Vantagens Comparativas (David Ricardo): custo de oportunidade, produtividade relativa × salário relativo e limites]] — MATERIAS/P2 - Comércio Internacional.md:68 e 82 · nota:35 (Ricardo demonstra ganho mesmo com vantagem absoluta em todos os bens)
+
 ### 11/12
 
 > [!question]- 11/12/2026 · P2 - Comércio Internacional · produtividade é absoluta; custo de oportunidade é comparativa (análise enxuta do lote P3 da /slot S3)

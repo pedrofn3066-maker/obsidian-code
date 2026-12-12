@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Língua Portuguesa
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Portugues-Luccas/10. Pontuação.pdf
   - inbox/RFB/Portugues-Luccas/md/10. Pontuação.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 05 - Pontuação (FGV)
@@ -34,6 +34,9 @@ Nota temática prioritária voltada ao fechamento de lacuna quase absoluta em [[
 
 - A FGV costuma cobrar a diferença semântica causada pela inserção ou retirada de vírgula (especialmente em orações adjetivas explicativas vs. restritivas e predicativos), bem como o motivo exato do uso de dois-pontos, aspas ou travessões no texto.
 
-## Pendências de leitura
+## Registro de absorção (12/12/2026)
 
-- Leitura integral das 124 páginas de `10. Pontuação.md` antes de alterar o status para `fichado`.
+- Leitura e distribuição concluídas de `10. Pontuação.md` (124 p., 4.925 linhas) em lote único sob [[P1 - Língua Portuguesa#Pontuação]].
+- **26 questões FGV distintas** absorvidas em callouts (descontadas 1 duplicata de MP-AL 2018 e 2 repetições de Salvador 2017):
+  - [[P1 - Língua Portuguesa#Uso da vírgula: proibida, obrigatória, facultativa e efeitos de sentido]] (quadro Proibida × Obrigatória × Facultativa, vírgula vicária/elipse, efeitos de sentido, macete de 2 testes FGV e 17 FGV).
+  - [[P1 - Língua Portuguesa#Ponto e vírgula, dois-pontos, travessão, parênteses, reticências e aspas]] (tabela dos 7 sinais, equivalências de isolamento, filtro de aspas e 9 FGV: 1 Dois-Pontos + 2 Travessão + 6 Aspas).

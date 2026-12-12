@@ -18,6 +18,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/12
+
+> [!calendar]- 📅 12/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 12/12 11:08 · Legislação Tributária Federal · Treino de IPI: equiparação por opção pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — desistência da opção é só alteração cadastral no CNPJ
+> > A Comercial Beta Ltda. vende máquinas industriais a fábricas e, para que os clientes aproveitem o crédito de IPI, optou pela equiparação a estabelecimento industrial. Dois anos depois, quer deixar de ser contribuinte do imposto. Diante desse cenário, assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:#affad1">Pode desistir, formalizando a desistência por alteração dos dados cadastrais no CNPJ; enquanto não a formalizar, cumpre as obrigações principal e acessórias.</mark>
+> > (B) Não pode desistir, porque a opção pela equiparação é irretratável.
+> > (C) Só pode desistir depois de cinco anos contados da opção.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">A desistência depende de requerimento deferido pelo Delegado da RFB, com efeitos retroativos à data do pedido.</mark>
+> > (E) A desistência é automática se ela ficar um ano-calendário sem vender bens de produção.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A equiparação por opção entra e sai pelo ==mesmo caminho: alteração dos dados cadastrais no CNPJ==. Não há pedido a deferir, prazo de carência nem efeito retroativo: a opção <span class="g-cond">não é irretratável</span>, e enquanto a desistência não for formalizada o optante segue com as obrigações principal e acessórias. A D inventa um requerimento com deferimento e retroação que o RIPI não prevê.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (11/12 e 12/12): a banca troca o ato cadastral simples por um procedimento formal com deferimento.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 12, parágrafo único
+> > > A desistência da condição de contribuinte do imposto será formalizada, também, mediante alteração dos dados cadastrais, conforme definido no caput.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:784 e 795 · RIPI, art. 12, parágrafo único
+
 ### 11/12
 
 > [!calendar]- 📅 11/12/2026 (3 dúvidas · clique para expandir)
