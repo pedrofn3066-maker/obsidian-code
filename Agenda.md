@@ -102,12 +102,13 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 ## Direito Administrativo (Bloco B: LAI, LGPD, bens públicos e serviço público)
 
-**Caderno:** [[ERRO DIREITO ADMINISTRATIVO]] · **Pontos do caderno C02:** [[Questoes/Pontos/2026-11-01 C02 DADM (Ninja - FCC) - Guruja]]
+**Absorvido (11/12, sem treino ainda):** ficha 05 da RFB, com 15 `###` novos e 87 questões FGV: [[P1 - Direito Administrativo#- Intervenção do Estado na propriedade.]] (requisição, ocupação e limitação, servidão, tombamento e desapropriação em 3 `###`), [[P1 - Direito Administrativo#- Bens Públicos.]] (estatais, bens da União e dos Estados, faixa de domínio) e [[P1 - Direito Administrativo#- Serviço Público.]] (Lei 8.987: modalidades, tarifa, subconcessão e transferência, intervenção e extinção) · **Plano:** [[Plano de ação RFB]] (103/161; Administrativo 5/12) · **Caderno:** [[ERRO DIREITO ADMINISTRATIVO]] · **Pontos do caderno C02:** [[Questoes/Pontos/2026-11-01 C02 DADM (Ninja - FCC) - Guruja]]
 
 > [!todo] Próxima sessão
-> 1. **Trazer o texto oficial da Lei 13.019/2014** (parcerias com o terceiro setor) com `/absorver-pdf`: o heading "Terceiro Setor" tem só uma imagem e o caderno C02 teve 5 questões dela. Depois, treinar.
-> 2. Também fora do cofre, em ordem de custo: transparência ativa e informação restrita na LAI (5 questões), desapropriação (heading "Intervenção do Estado na propriedade" vazio), Lei 8.625 (MP) e a regra do nexo causal na fuga de preso (RE 608.880).
-> 3. A fila devolve a **troca fundamento × princípio da LGPD** (chute certo) em outro ângulo, e a tarifa e a dupla garantia (acertos sem marca). O ponto 12 (dado anonimizado) ficou sem item porque o art. 12 da LGPD não está na nota.
+> 1. **Primeiro treino da ficha 05** (`/aula`), pelo que a RFB cobrou: [[P1 - Direito Administrativo#Requisição administrativa (CF, art. 5º, XXV)]] (Q4 de 2023: Estado não requisita bem da União; só a União, no estado de defesa e no de sítio), [[P1 - Direito Administrativo#Uso de bem público: faixa de domínio e direito real de uso]] (Q6 de 2023: a concessionária não cobra da autarquia de saneamento) e [[P1 - Direito Administrativo#Contrato, terceiros, subconcessão e transferência (arts. 23 a 27)]] (ATRFB 2023: subconcessão exige concorrência; transferência de controle só anuência). Depois, [[P1 - Direito Administrativo#Encargos, intervenção e extinção da concessão (arts. 29 a 39)]] (16 questões FGV: 30 × 180 dias, decreto × lei, indenização prévia × posterior).
+> 2. **Pendência na nota:** o parágrafo antigo de continuidade no `## - Serviço Público.` fala em paralisação após decisão "judicial ou arbitral" e inadimplência "superior a 90 dias"; pela Lei 8.987 (art. 39, parágrafo único), o serviço não para até o trânsito em julgado. Corrigir antes de treinar.
+> 3. **Absorção que segue:** ficha 06 (Licitações, Lei 14.133, partes 1 e 2), com proposta antes de gravar (`/absorver-pdf`).
+> 4. Seguem do C02: transparência ativa e informação restrita na LAI, a troca fundamento × princípio da LGPD (chute certo) e o art. 12 da LGPD (dado anonimizado), que não está na nota.
 
 > [!info]- Desempenho (01/11)
 > Sessão da `/absorver-caderno` com 3 lotes: **13 de 13**. Certeza 10 de 10, sem marca 2 de 2 e chute 1 de 1 (fundamento × princípio da LGPD, acerto frágil). Sem erro, então não há padrão de erro; o padrão da FCC no caderno (rótulo trocado em instituto vizinho, absolutização) não pegou. Funcionou: nomear o instituto e o que ele nega antes de ler as alternativas.
