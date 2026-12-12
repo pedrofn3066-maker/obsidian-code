@@ -37,3 +37,7 @@ MATERIAL/**/*.pdf
 
 # Leitura do dia: nota temporária (PY/leitura-dia.py), desde 11/12/2026
 Painel/Dia/Leitura *.md
+
+# LearnKit: bancos locais do plugin (fora do git desde 11/12/2026)
+LearnKit/*.db
+.obsidian/plugins/learnkit/**/*.db
