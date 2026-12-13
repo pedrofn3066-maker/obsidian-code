@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Constitucional
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Constitucional/23. Controle de Constitucionalidade.pdf
   - inbox/RFB/Direito-Constitucional/md/23. Controle de Constitucionalidade.md
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 05 - Controle de Constitucionalidade (FGV)
@@ -38,4 +38,14 @@ Nota temática prioritária porque o tópico possui apenas 114 linhas em [[P1 - 
 
 ## Pendências de leitura
 
-- Leitura integral das 166 páginas de `23. Controle de Constitucionalidade.md` antes de alterar o status para `fichado`.
+- ~~Leitura integral das 166 páginas~~ feita em 13/12/2026.
+
+## Registro de absorção (13/12/2026)
+
+- Leitura e distribuição concluídas de `23. Controle de Constitucionalidade.md` (166 p.) em [[P1 - Direito Constitucional#- Controle de Constitucionalidade;]]; **51 questões FGV novas** (5 repetidas no próprio PDF ficaram fora; nenhuma já estava na nota).
+  - [[P1 - Direito Constitucional#Parâmetro, espécies de inconstitucionalidade e recepção]] (novo; 6 FGV).
+  - [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]] (Senado, art. 52, X, com literal; 5 FGV).
+  - [[P1 - Direito Constitucional#Súmula vinculante e reclamação (art. 103-A)]] (novo; 6 FGV).
+  - [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] (quadro FGV; 18 FGV).
+  - [[P1 - Direito Constitucional#ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)]] (subsidiariedade, literal; 9 FGV).
+  - [[P1 - Direito Constitucional#Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)]] (quadro FGV; 7 FGV).

@@ -4400,6 +4400,23 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > [!tip]- Lupa: o Brasil é um sistema híbrido — e o que isso muda na prática
 > **A ideia em uma frase:** o Brasil **não escolheu um dos dois modelos — combinou os dois** (sistema misto/combinado): qualquer juiz pode deixar de aplicar uma lei inconstitucional no caso concreto (difuso, herdado dos EUA desde 1891) **e**, paralelamente, existem ações que vão direto ao STF ou ao TJ pedindo a invalidação em abstrato (concentrado, à moda europeia, fortalecido a partir de 1965 e da CF/88). Isso explica por que a mesma lei pode estar sendo discutida **ao mesmo tempo** num processo trabalhista qualquer (via difusa) e numa ADI no STF (via concentrada) — são trilhos paralelos, não excludentes.
 
+### Parâmetro, espécies de inconstitucionalidade e recepção
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Parâmetro (bloco de constitucionalidade):** corpo permanente da CF, ADCT e emendas constitucionais; o **preâmbulo não** é parâmetro (não tem força normativa).
+- **Natureza da norma inconstitucional:** no Brasil prevalece a tese da **nulidade** (ato nulo, decisão declaratória, efeito em regra *ex tunc*), herdada do modelo americano.
+- **Direito anterior à CF:** não há **inconstitucionalidade superveniente**; o caso é de **recepção** ou **não recepção** (revogação). Por isso não há inconstitucionalidade **formal** superveniente: lei ordinária anterior que trate de matéria hoje reservada a lei complementar é recepcionada com *status* de lei complementar. O instrumento no controle concentrado é a ADPF, não a ADI.
+- **Objeto:** PEC não pode ser impugnada por ADPF (o controle preventivo cabe ao parlamentar, por mandado de segurança); o efeito vinculante do controle abstrato **não alcança o Poder Legislativo** na função de legislar (evita a "fossilização da Constituição").
+- **Senado (art. 52, X) só no controle difuso de inconstitucionalidade:** não se aplica à declaração de não recepção.
+
+> [!example]- Questões FGV — Parâmetro, espécies e recepção (PDF 23, cap. 23.18 — 6 questões FGV)
+> - **MP-MS (2013 · ID 1594711072 · Gab E · p. 101):** parâmetros: corpo permanente, ADCT e texto das emendas (preâmbulo fora).
+> - **MP-MS (2013 · ID 2029164468 · Gab D · p. 103):** só a III está correta: o efeito vinculante do controle abstrato **não alcança o Legislativo** (perder a representação depois de proposta a ADI não tira a legitimidade do partido; decreto autônomo pode ser objeto).
+> - **ALE-MA (2013 · ID 951650695 · Gab C · p. 117):** no Brasil prevalece que a norma inconstitucional é **nula**.
+> - **TCE-RJ (2015 · Auditor · ID 48321310 · Gab C · p. 147):** a PEC, ainda que contrária a cláusula pétrea, **não** pode ser impugnada por ADPF.
+> - **TJ-AM (2013 · ID 1716260348 · Gab A · p. 148):** não há inconstitucionalidade formal superveniente; leis ordinárias anteriores sobre matéria hoje de lei complementar são recepcionadas.
+> - **ALE-MT (2013 · Procurador · ID 934984793 · Gab C · p. 160):** incorreta: a suspensão pelo Senado se aplicar à **não recepção** de lei anterior à CF.
+
 ### Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -4412,6 +4429,43 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **O que dispensa o Plenário:** decisão que **confirma a constitucionalidade** da lei (não precisa de quórum especial — a presunção de constitucionalidade já milita a favor da norma) e casos em que o próprio **STF ou o Plenário/Órgão Especial daquele tribunal já tem entendimento firmado** sobre a mesma questão (o órgão fracionário só replica a tese, não decide de novo).
 
 **Efeitos do controle difuso** — regra: **inter partes** (só vale para as partes daquele processo) e **ex tunc** (retroage à edição da norma, porque ela nunca foi válida). **Papel do Senado (art. 52, X):** depois de decisão **definitiva** do STF em controle difuso, o Senado pode suspender a execução da lei — mas a jurisprudência atual do STF (RE 955.227, tese da **"abstrativização/objetivação do controle difuso"**, também chamada de mutação constitucional do art. 52, X) entende que essa suspensão tem hoje efeito apenas de **publicidade**: a decisão do STF em controle difuso, uma vez consolidada, já produz efeitos **gerais** por si mesma, independentemente do ato do Senado.
+
+- **Senado Federal (art. 52, X) — detalhes que a FGV cobra (PDF 23, p. 92):** ato político e discricionário, sem prazo; vale para lei federal, estadual, distrital ou municipal declarada inconstitucional pelo STF em decisão definitiva; é irretratável; o Senado não pode ampliar, restringir ou interpretar a decisão do STF (se suspender além do decidido, o próprio ato do Senado pode ir ao controle concentrado).
+
+> [!quote]- Texto literal (PDF 23, p. 92)
+> "O ato de suspensão da execução de lei é de natureza política e, portanto, discricionário. Não há prazo para atuação do Senado Federal."
+> "O Senado Federal, ao suspender a execução de lei, não poderá ampliar, restringir ou interpretar a decisão do STF."
+
+> [!example]- Questões FGV — Controle difuso, reserva de plenário e Senado (PDF 23, cap. 23.18 — 5 questões FGV)
+> - **TCU (2021 · Auditor Federal de Controle Externo · ID 4000990961 · Gab D · p. 104):** o Senado suspendeu a íntegra das leis, além do que o STF declarou: atuação **irregular**, e o ato do Senado pode ir ao controle concentrado.
+> - **TJ-SC (2018 · ID 1656517231 · Gab D · p. 110):** para reformar decisão de última instância contrária à CF: **recurso extraordinário**.
+> - **MP-RJ (2016 · ID 574369973 · Gab A · p. 111):** pedir ao juiz que deixe de aplicar a norma no caso concreto é controle **difuso**, feito pelo juiz de direito.
+> - **DPE-RJ (2014 · ID 1497045316 · Gab A · p. 114):** reserva de plenário: maioria absoluta dos membros ou do órgão especial (art. 97).
+> - **OAB (2012 · adaptada · ID 4001382870 · Gab C · p. 116):** em apelação, o órgão colegiado **não** pode declarar a inconstitucionalidade: submete a questão ao Pleno ou ao órgão especial.
+
+
+### Súmula vinculante e reclamação (art. 103-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Edição (PDF 23, p. 92):** o STF, de ofício ou por provocação, por **2/3** dos membros, depois de reiteradas decisões sobre matéria constitucional. Vincula os demais órgãos do Judiciário e a Administração direta e indireta de todas as esferas, **não o Legislativo** na função de legislar (o parlamentar pode apresentar e aprovar projeto contrário à súmula).
+- **Quem propõe:** os legitimados da ADI e, pela Lei 11.417/2006, o **Município**, só **incidentalmente**, no curso de processo em que seja parte, **sem suspender** o processo.
+- **Reclamação:** ato administrativo ou decisão que contrarie a súmula ou a aplique indevidamente → reclamação ao STF (contra ato administrativo, depois de esgotada a via administrativa).
+- **Transcendência dos motivos determinantes:** dar efeito vinculante à fundamentação (*ratio decidendi*), não só ao dispositivo. O STF **não** a adota (literal da p. 58); a FGV pede o nome da teoria quando o STF admite reclamação contra lei de outro Estado de igual teor.
+
+> [!quote]- Texto literal (PDF 23, p. 58 e 92)
+> "Não é aceita, portanto, a “teoria da transcendência dos motivos determinantes”."
+> "O STF poderá, de ofício ou por provocação, mediante decisão de 2/3 (dois terços) dos seus membros, após reiteradas decisões sobre matéria constitucional, aprovar súmula vinculante."
+
+> [!info]- Ponte
+> [[P1 - Direito Constitucional#- Poder Judiciário (arts. 92 a 126);]] (art. 103-A).
+
+> [!example]- Questões FGV — Súmula vinculante e reclamação (PDF 23, cap. 23.18 — 6 questões FGV)
+> - **MP-MS (2013 · ID 1594799422 · Gab C · p. 102):** STF admitir reclamação contra lei de outro Estado de teor idêntico à já declarada inconstitucional = teoria da **eficácia transcendente dos motivos determinantes**.
+> - **PC-AM (2022 · Delegado · ID 4001006373 · Gab B · p. 106):** para levar a tese ao STF, o Município usa o **requerimento de edição de súmula vinculante**.
+> - **TCE-AM (2021 · ID 4000816428 · Gab E · p. 107):** o Município tem legitimidade, de modo **incidental**, no processo em que é parte, que **não** será suspenso.
+> - **PC-RJ (2021 · ID 4000949717 · Gab B · p. 108):** o Município pode propor a súmula, e isso não suspende o processo.
+> - **PM-RJ (2021 · ID 4000836597 · Gab D · p. 110):** o parlamentar pode apresentar projeto contrário a súmula vinculante e o Legislativo pode aprová-lo.
+> - **DPE-RJ (2014 · ID 1500820979 · Gab A · p. 113):** nomeação do irmão do Prefeito (nepotismo, SV 13): **reclamação** diretamente no STF, esgotada a via administrativa.
 
 ### Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -4446,6 +4500,26 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 **ADI por omissão (§ 2º):** quando o vício não é uma lei que existe e contraria a CF, e sim a **falta** de lei que a CF exige — a decisão **não pode obrigar o Legislativo a legislar** (não há prazo para o Congresso, sob pena de violar a separação de poderes), mas, se a omissão for de **órgão administrativo**, o STF fixa **30 dias** para saná-la.
 
+> [!example]- Questões FGV — ADI e ADC (PDF 23, cap. 23.18 — 18 questões FGV)
+> - **Pref. Niterói (2015 · Fiscal de Tributos · ID 2379469319 · Gab E · p. 101):** o STF conhece ADI contra lei de efeitos concretos: a exigência de generalidade não prevalece contra **lei em sentido formal**.
+> - **SEFAZ-ES (2021 · Auditor Fiscal · ID 4000823730 · Gab E · p. 109):** confederação sindical ajuizou ADC de **lei estadual** com cautelar de suspensão dos processos: a única irregularidade é o **objeto** (ADC só de lei federal).
+> - **TJDFT (2022 · ID 4001070718 · Gab E · p. 118):** o sindicato **não** tem legitimidade para o controle concentrado no STF (legitimado é a confederação sindical); em tese caberia ADPF contra a lei distrital.
+> - **CM Salvador (2017 · Advogado Legislativo · ID 255929949 · Gab A · p. 120):** é **inadmissível a desistência** da ADI.
+> - **TJ-AL (2017 · ID 59312058 · Gab C · p. 121):** Governador contra leis de outros Estados: deve demonstrar a **relevância para o seu Estado** (pertinência temática).
+> - **TJ-AL (2017 · ID 4001385085 · Gab A · p. 121):** ADI no STF contra lei do **Município** não deve ser conhecida.
+> - **MP-AL (2018 · ID 62050484 · Gab A · p. 123):** partido com um deputado tem legitimidade, mas a ADI **não cabe** contra lei distrital de natureza municipal (horário do comércio).
+> - **ALERJ (2016 · Procurador · ID 35970318 · Gab A · p. 123):** o STF recusou a preliminar de ilegitimidade: há pertinência temática entre o objeto e as finalidades da associação.
+> - **DPE-RO (2015 · ID 967207754 · Gab E · p. 125):** havendo controvérsia constitucional em abstrato, a lei pode ser objeto de ADI **independentemente** de ser genérica ou concreta.
+> - **SEGEP-MA (2012 · Delegado · ID 1825643063 · Gab D · p. 130):** associação de entidades heterogêneas contra aumento do IPI: falta **homogeneidade** para ser legitimada.
+> - **SEGEP-MA (2012 · Delegado · ID 1501842776 · Gab A · p. 131):** ADI contra lei revogadora: o autor deve pedir expressamente a apreciação da lei revogada que voltaria a viger (**efeito repristinatório**).
+> - **SEGEP-MA (2012 · Delegado · ID 1840020212 · Gab D · p. 132):** alterações que não mudam o conteúdo do dispositivo impugnado (ou meramente formais) não afetam a ADI.
+> - **SEGEP-MA (2013 · ID 1812960555 · Gab A · p. 134):** polo passivo da ADI contra lei de iniciativa de deputado, sancionada: **somente o Congresso Nacional** (gabarito da banca).
+> - **CONDER (2013 · Advogado · ID 1457242011 · Gab E · p. 135):** corretas I (decreto legislativo que susta ato do Executivo pode ser objeto de ADI) e III (não se admite desistência); errada II (lei revogada não cabe em ADI).
+> - **TJ-AL (2017 · ID 59267523 · Gab C · p. 136):** a assessoria acertou em (I) ADC não pode ter objeto estadual e (III) não havia controvérsia judicial relevante; errou em (II), porque o Governador tem legitimidade.
+> - **TCE-BA (2013 · ID 55263730 · Gab E · p. 137):** incorreta: a segurança jurídica impor efeito *ex nunc* como regra na ADI (a regra é *ex tunc*).
+> - **SEGEP-MA (2012 · Delegado · ID 1825587763 · Gab B · p. 139):** a cautelar em ADI tem efeito *ex nunc*, salvo se o STF der efeito retroativo.
+> - **ALE-MA (2013 · ID 4001385086 · Gab C · p. 140):** a controvérsia judicial é requisito da **ADC**, não da ADI.
+
 ### ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -4454,6 +4528,20 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 **Legitimados:** os mesmos do art. 103 (rol da ADI/ADC).
 
 **Duas modalidades:** ADPF **autônoma** (ataca diretamente o ato lesivo) e ADPF **incidental** (por equivalência — discute controvérsia constitucional relevante gerada em processos concretos, funcionando como uma "avocatória" que centraliza no STF uma questão que estaria pulverizada em múltiplos processos difusos).
+
+> [!quote]- Texto literal (PDF 23, p. 77)
+> "A ADPF tem caráter subsidiário, ou seja, não será admitida arguição de descumprimento de preceito fundamental quando houver qualquer outro meio eficaz para sanar a lesividade."
+
+> [!example]- Questões FGV — ADPF (PDF 23, cap. 23.18 — 9 questões FGV)
+> - **TCE-AM (2021 · Auditor Técnico · ID 4000816424 · Gab A · p. 119):** lei estadual de **1987** contrária à CF/88: controle concentrado por **ADPF** (direito pré-constitucional).
+> - **TJ-AL (2017 · ID 59261274 · Gab C · p. 142):** ADPF contra lei com vício formal e risco à saúde não podia ser usada: falta **subsidiariedade** (cabia ADI).
+> - **MP-RJ (2018 · ID 4001385087 · Gab A · p. 143):** lei estadual de agosto de 1987: o único instrumento é a **ADPF**.
+> - **TJ-SC (2018 · ID 1603625475 · Gab B · p. 144):** ADPF de servidor para recompor perdas: **incabível** (sem subsidiariedade e voltada a situação individual e concreta).
+> - **CM Salvador (2017 · Advogado Legislativo · ID 1867827101 · Gab A · p. 145):** lei **municipal** de 1987 contra direitos individuais: **ADPF**.
+> - **TJ-PI (2015 · ID 1687995298 · Gab D · p. 146):** lei estadual de setembro de 1988, suspeita de não recepção: **ADPF**.
+> - **SUDENE (2013 · ID 1156696825 · Gab C · p. 150):** órgão julgador da ADPF: **STF** (e o particular não tem legitimidade).
+> - **INEA-RJ (2013 · ID 1531800203 · Gab C · p. 150):** STF não acolheu a ADPF porque havia outra via: princípio da **subsidiariedade**.
+> - **Pref. Paulínia (2016 · Procurador · ID 1506740036 · Gab E · p. 153):** lei municipal promulgada com a derrubada do veto, contrária aos alicerces da CF: pode ir ao STF por **ADPF**.
 
 ### Efeitos das Decisões e Modulação Temporal
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -4486,6 +4574,15 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]: lei municipal também pode ser objeto da representação de inconstitucionalidade estadual (nunca de ADI federal).
+
+> [!example]- Questões FGV — Controle estadual (PDF 23, cap. 23.18 — 7 questões FGV)
+> - **TJ-MS (2022 · ID 4001072243 · Gab E · p. 105):** ato normativo municipal pode ser cotejado com a CF pelo STF (ADPF) ou pelo TJ, neste caso se a norma for de **reprodução obrigatória**.
+> - **SEFIN-RO (2017 · Auditor Fiscal de Tributos Estaduais · ID 50634292 · Gab D · p. 151):** a ação contra lei municipal pode ser conhecida pelos dois fundamentos: o TJ usa como parâmetro a Constituição Estadual e as normas da CF de reprodução obrigatória.
+> - **TJ-SC (2018 · ID 1628045677 · Gab E · p. 152):** o TJ que declarou inconstitucional lei municipal em face da Constituição Estadual agiu nos limites da sua competência (art. 125, § 2º).
+> - **TJ-AL (2017 · ID 59111265 · Gab E · p. 153):** lei municipal contrária à Constituição Estadual: ação julgada originariamente no **TJ**.
+> - **MP-RJ (2016 · ID 569548739 · Gab D · p. 155):** lei estadual pode ser submetida, pelo legitimado, ao controle concentrado no **TJ**.
+> - **MP-RJ (2016 · ID 568189510 · Gab B · p. 156):** norma estadual que reproduz a CF **não impede** o controle concentrado pelo TJ.
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1533359364 · Gab C · p. 157):** a decisão do TJ não impede que a matéria seja rediscutida no STF (recurso extraordinário).
 
 ## Sistema Tributário Nacional (arts. 145 a 162 da CF/1988)
 
