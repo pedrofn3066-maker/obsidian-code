@@ -6,11 +6,23 @@ tipo: indice
 
 Simulados FCC da 7 Fontes (ISS Manaus 2026 e SEFAZ-CE 2026), com enunciado, espelho e questão modelo, salvos em 19/11/2026. Treino da **Fase 4** do [[Plano de ação SEFAZ RS]].
 
-**Como usar:** o treino é feito no Claude Code, com `/redacao`: ela escolhe o nível, corrige pelo espelho e repete os [[Pontos fracos]]. As notas guardam só enunciado, espelho e questão modelo; a forma das peças práticas está em [[00 Estrutura das peças (parecer e decisão)]].
+**Como usar:** o treino é feito no Claude Code, com `/redacao`: ela escolhe o nível, corrige pelo espelho e repete os [[Pontos fracos]]. As notas guardam só enunciado, espelho e questão modelo; a forma das peças práticas está em [[00 Estrutura das peças (parecer e decisão)]] e o guia de técnica discursiva da RFB/FGV (edital, macroestrutura, apresentação e microestrutura) está em [[00 Técnica Discursiva RFB-FGV]].
 
 Formato da discursiva no simulado da SEFAZ-CE (edital do CE, cap. 11, citado no PDF): 1 questão discursiva de **no máximo 20 linhas** e 2 estudos de caso de **no máximo 45 linhas**. Avaliam domínio técnico, correção gramatical e adequação vocabular. A nota zero vem de abordagem incorreta, texto não articulado, assinatura fora do lugar, identificação do candidato, prova em branco ou letra ilegível.
 
 ⭐ = comece por estas (Direito Tributário, maior peso no RS).
+
+## Banco RFB-FGV (7 rodadas · 84 temas)
+
+Estudos de caso atualizados para a Receita Federal (banca FGV, 25–30 linhas), com enunciado + abordagem teórica e proposta de solução colapsadas, prontos para treino no `/redacao` junto com [[00 Técnica Discursiva RFB-FGV]]:
+
+- [[RFB-01 Contabilidade Geral e Avançada (12 temas)|RFB-01]]: Contabilidade Geral e Avançada — 1ª Rodada (12 temas)
+- [[RFB-02 Auditoria (12 temas)|RFB-02]]: Auditoria — 2ª Rodada (12 temas)
+- [[RFB-03 Direito Tributário (12 temas)|RFB-03]]: Direito Tributário — 3ª Rodada (12 temas)
+- [[RFB-04 Direito Previdenciário (12 temas)|RFB-04]]: Direito Previdenciário — 4ª Rodada (12 temas)
+- [[RFB-05 Legislação Tributária Federal (12 temas)|RFB-05]]: Legislação Tributária Federal — 5ª Rodada (12 temas)
+- [[RFB-06 Comércio Internacional (12 temas)|RFB-06]]: Comércio Internacional — 6ª Rodada (12 temas)
+- [[RFB-07 Legislação Aduaneira (12 temas)|RFB-07]]: Legislação Aduaneira — 7ª Rodada (12 temas)
 
 ## Pendentes e feitas
 

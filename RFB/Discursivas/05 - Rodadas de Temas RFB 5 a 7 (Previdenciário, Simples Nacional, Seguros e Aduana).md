@@ -4,12 +4,12 @@ concurso: RFB
 banca: FGV
 disciplina: Discursivas
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Discursivas/6. Aula 5 - Rodada de Temas.pdf
   - inbox/RFB/Discursivas/md/6. Aula 5 - Rodada de Temas.md
 trecho: p. 108 a 189 (5ª a 7ª Rodada)
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 05 - Rodadas de Temas RFB 5 a 7 (Previdenciário, Simples Nacional, Seguros e Aduana)
@@ -43,4 +43,12 @@ Nota temática cobrindo as rodadas 5 a 7 de estudos de caso atualizados para a R
 
 ## Pendências de leitura
 
-- Leitura integral das páginas 108 a 189 de `6. Aula 5 - Rodada de Temas.md` antes de alterar o status para `fichado`.
+- Concluída em 13/12/2026.
+
+## Registro de absorção (13/12/2026)
+
+- **Destino:** 3 notas de rodada em `Questoes/Discursivas/` (36 estudos de caso RFB-FGV com abordagem teórica e proposta de solução colapsadas) + índice em [[Discursivas]]:
+  - [[RFB-05 Legislação Tributária Federal (12 temas)]] (5ª Rodada · p. 108–133)
+  - [[RFB-06 Comércio Internacional (12 temas)]] (6ª Rodada · p. 134–160)
+  - [[RFB-07 Legislação Aduaneira (12 temas)]] (7ª Rodada · p. 161–189)
+- **Marco:** **Discursivas 5/5 concluída — 161/161 fichas RFB fichadas (100%).**

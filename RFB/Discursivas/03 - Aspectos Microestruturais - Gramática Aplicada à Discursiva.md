@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Discursivas
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Discursivas/4. Aula 3 - Aspectos Microestruturai.pdf
   - inbox/RFB/Discursivas/md/4. Aula 3 - Aspectos Microestruturai.md
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 03 - Aspectos Microestruturais - Gramática Aplicada à Discursiva
@@ -36,4 +36,8 @@ Nota temática focada na correção gramatical aplicada à escrita em provas dis
 
 ## Pendências de leitura
 
-- Leitura integral das 25 páginas de `4. Aula 3 - Aspectos Microestruturai.md` antes de alterar o status para `fichado`.
+- Concluída em 13/12/2026.
+
+## Registro de absorção (13/12/2026)
+
+- **Destino:** [[00 Técnica Discursiva RFB-FGV]] (seção 3: checklist de 8 passos de revisão microestrutural — vírgula, concordância, regência/crase, colocação pronominal, paralelismo, coesão/relativos, clareza e palavras que confundem — com pontes para [[P1 - Língua Portuguesa]]).

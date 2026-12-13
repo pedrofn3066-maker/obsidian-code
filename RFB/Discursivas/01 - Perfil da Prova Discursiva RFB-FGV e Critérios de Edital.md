@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Discursivas
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Discursivas/1. Aula 0 - Apresentação do Curso.pdf
   - inbox/RFB/Discursivas/md/1. Aula 0 - Apresentação do Curso.md
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 01 - Perfil da Prova Discursiva RFB-FGV e Critérios de Edital
@@ -37,4 +37,8 @@ Nota temática voltada ao modelo discursivo da Receita Federal (banca FGV: 2 que
 
 ## Pendências de leitura
 
-- Leitura integral das 32 páginas de `1. Aula 0 - Apresentação do Curso.md` antes de alterar o status para `fichado`.
+- Concluída em 13/12/2026.
+
+## Registro de absorção (13/12/2026)
+
+- **Destino:** [[00 Técnica Discursiva RFB-FGV]] (seção 1: 7 mitos, protocolo dos 8 elementos do edital e Escada da Excelência em 5 degraus) + link em [[Discursivas]].

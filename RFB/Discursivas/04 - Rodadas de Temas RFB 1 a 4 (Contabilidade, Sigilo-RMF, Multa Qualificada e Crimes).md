@@ -4,12 +4,12 @@ concurso: RFB
 banca: FGV
 disciplina: Discursivas
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Discursivas/6. Aula 5 - Rodada de Temas.pdf
   - inbox/RFB/Discursivas/md/6. Aula 5 - Rodada de Temas.md
 trecho: p. 3 a 107 (1ª a 4ª Rodada)
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 04 - Rodadas de Temas RFB 1 a 4 (Contabilidade, Sigilo-RMF, Multa Qualificada e Crimes)
@@ -44,4 +44,12 @@ Nota temática cobrindo as rodadas 1 a 4 de estudos de caso atualizados para a R
 
 ## Pendências de leitura
 
-- Leitura integral das páginas 3 a 107 de `6. Aula 5 - Rodada de Temas.md` antes de alterar o status para `fichado`.
+- Concluída em 13/12/2026.
+
+## Registro de absorção (13/12/2026)
+
+- **Destino:** 4 notas de rodada em `Questoes/Discursivas/` (48 estudos de caso RFB-FGV com abordagem teórica e proposta de solução colapsadas) + índice em [[Discursivas]]:
+  - [[RFB-01 Contabilidade Geral e Avançada (12 temas)]] (1ª Rodada · p. 3–26)
+  - [[RFB-02 Auditoria (12 temas)]] (2ª Rodada · p. 27–52)
+  - [[RFB-03 Direito Tributário (12 temas)]] (3ª Rodada · p. 53–80)
+  - [[RFB-04 Direito Previdenciário (12 temas)]] (4ª Rodada · p. 81–107)
