@@ -694,6 +694,20 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L78) e [[P1 - Língua Portuguesa#Regência e crase]] (L256).
 
+> [!example]- Questões FGV — Expressões problemáticas (PDF 1, cap. 1.12.1 — 12 questões FGV)
+> - **Pref. São José dos Campos (2024 · Técnico Tributário · ID 4001505542 · Gab A · p. 124):** porquê correto: *"Você certamente sabe por que acreditar num deus"* (interrogativa indireta).
+> - **TJ-RJ (2024 · ID 4001639106 · Gab C · p. 125):** troca indevida: *"para aonde elas nunca estiveram"* (*estar* pede *onde*).
+> - **CM São Paulo (2024 · ID 4001509853 · Gab E · p. 125):** troca indevida: *"Não tenho aonde esconder-me"* → *onde*.
+> - **MP-SP (2023 · ID 4001334636 · Gab E · p. 126):** erro: *"Fiquei a baixo dela"* → *abaixo* (advérbio; *a baixo* só em *de cima a baixo*).
+> - **CM Taubaté (2022 · ID 4001216787 · Gab C · p. 127):** troca indevida: *"está aonde não lhe pertence"* → *onde*.
+> - **CM Taubaté (2022 · ID 4001220886 · Gab E · p. 127):** erro: *"Quem não sabe porque perde"* → *por que* (interrogativa indireta).
+> - **TJ-CE (2019 · ID 272851221 · Gab C · p. 128):** deveria ser *mal*: *"O crime é sempre mau feito"* (advérbio).
+> - **DPE-RJ (2018 · ID 62126835 · Gab D · p. 129):** deveria ser *em vez de*: *"imagens ao invés de textos"* (não há oposição).
+> - **DPE-RJ (2018 · ID 62127015 · Gab E · p. 129):** inteiramente correta: *"A mim ninguém me engana", disse o delegado* (nas outras, *ao par* por *a par* etc.).
+> - **TJ-AL (2018 · adaptada · Gab Errado · p. 130):** em *"Até porque, nessa toada"*, *porque* é conjunção e está bem grafado.
+> - **Pref. Salvador (2017 · ID 1446499660 · Gab B · p. 131):** equivocada: *"A razão porque sentimos calafrios"* → *por que* (= pela qual).
+> - **CODEBA (2015 · ID 1914965271 · Gab D · p. 132):** correta: *"se não espera pelo amanhã"* (*se* condicional + *não*).
+
 
 ### Campo semântico, hiperonímia, polissemia e ambiguidade
 - [ ] status [dom:: 0] [peso:: 2]
@@ -899,6 +913,32 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > [!info]- Ponte
 > [[ERRO PORTUGUÊS#08/10]] (Q1 IBAM Mauá #2575731: troca de proparoxítona por "polissílabo tônico") e [[ERRO PORTUGUÊS#03/10]] (Q1 IBAM Guarujá #2833003: paroxítona com ditongo aberto "ei").
 
+- **Palavra que só existe com acento (FGV):** sem o acento ela vira outra palavra (*conferência* × *conferencia*, do verbo *conferenciar*); com acento obrigatório e sem par sem acento: *única, físico, econômico, humanitárias*. A pergunta testa o vocabulário, não a regra.
+- **Separação silábica:** paroxítona terminada em ditongo crescente (*im-por-tân-cia*) admite também a separação em hiato (*im-por-tân-ci-a*); *gratuito* não tem acento (tônica em *tui*, ditongo).
+
+> [!example]- Questões FGV — Sons, letras e regras gerais de acentuação (PDF 1, cap. 1.2.1 e 1.4.1 — 21 questões FGV)
+> - **MP-GO (2022 · ID 4001033154 · Gab D · p. 7):** a falta de correspondência entre som e letra **não** aparece na dupla grafia *alevantar/levantar*.
+> - **Pref. Salvador (2017 · ID 1433369219 · Gab D · p. 8):** separação silábica errada: *des-es-pe-ra-da-men-te* (o certo é *de-ses-pe-ra-da-men-te*).
+> - **Pref. Canaã dos Carajás (2025 · ID 4002057361 · Gab A · p. 25):** única palavra corretamente acentuada: *lâmpada*.
+> - **Pref. Canaã dos Carajás (2025 · ID 4002065482 · Gab E · p. 26):** os dois proparoxítonos sem acento: *etíope / aeródromo*.
+> - **TJ-AL (2017 · ID 59072950 · Gab E · p. 27):** mesma regra: *calúnia / plágio* (paroxítonas terminadas em ditongo).
+> - **CM Salvador (2018 · adaptada · Gab Errado · p. 28):** não há erro de acentuação em *gratuito* (tônica em *tui*, sem acento).
+> - **ALERJ (2016 · ID 1652614495 · Gab E · p. 28):** só existe com acento: *humanitárias*.
+> - **Pref. Salvador (2017 · ID 1433287065 · Gab B · p. 29):** *década* tem acento pela mesma razão que *trágica* (proparoxítonas).
+> - **Pref. Salvador (2017 · ID 1442160985 · Gab C · p. 30):** sem acento pela mesma regra de *sucuri*: *caju* (oxítona terminada em *i/u*).
+> - **Pref. Salvador (2017 · ID 1446280616 · Gab A · p. 30):** mesma regra: *cóclea / células* (proparoxítonas).
+> - **SEE-PE (2015 · ID 1017375544 · Gab C · p. 31):** *im-por-tân-cia* é gabarito correto, mas incompleto: outra separação é possível.
+> - **Pref. Paulínia (2015 · ID 61079585 · Gab E · p. 32):** acentuadas por razões diferentes: *está / é* (oxítona × monossílabo tônico).
+> - **SSP-AM (2015 · ID 1055470730 · Gab C · p. 33):** em *"Os bebés têm"*, o circunflexo de *têm* marca o plural.
+> - **Pref. Osasco (2014 · Agente Fiscal · ID 2379526292 · Gab B · p. 33):** acento que pode deixar de existir porque há a palavra sem acento: *conferência* (*conferencia*, verbo).
+> - **Pref. Osasco (2014 · ID 2379556352 · Gab C · p. 34):** mesma regra: *público / rápido*.
+> - **Pref. João Pessoa (2013 · ID 2341075771 · Gab D · p. 35):** monossílabo átono: *que* em *"Mais vale um cachorro amigo que um amigo cachorro"*.
+> - **ALE-MT (2013 · ID 4001342901 · Gab E · p. 35):** obrigatoriamente com acento por não ter par sem acento: *única*.
+> - **ALE-MT (2013 · ID 4001342909 · Gab D · p. 35):** só pode ser empregada com acento: *físico*.
+> - **ALE-MT (2013 · ID 4001342917 · Gab B · p. 36):** só pode ser grafado com acento: *econômico*.
+> - **SUDENE (2013 · ID 1115443600 · Gab E · p. 37):** a exceção (regras diferentes): *médio / saúde* (paroxítona em ditongo × hiato).
+> - **SUDENE (2013 · ID 1128144260 · Gab E · p. 38):** proparoxítonas como *édito*: *antítese / séquito*.
+
 ### Regra do Hiato
 - **Regra geral do hiato:** acentuam-se o <mark>I e U tônicos</mark> em hiato com vogal ou ditongo anterior, quando formam sílaba <mark>sozinhos ou com S</mark> (*sa-ú-de, ca-í, fa-ís-ca, e-go-ís-ta, pa-ra-í-so, ba-la-ús-tre*). Se estiverem acompanhados de qualquer outra letra na sílaba, NÃO levam acento (*ju-iz, ru-im, ca-ir, a-in-da*) (LDI Ortografia e Acentuação, p. 43).
 - ⚠️ **Exceções obrigatórias:**
@@ -916,6 +956,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]] (L180).
+
+> [!example]- Questões FGV — Hiato e acento diferencial (PDF 1, cap. 1.5.1 e 1.6.1 — 3 questões FGV)
+> - **TJ-RJ (2014 · ID 1627256223 · Gab B · p. 46):** acentuado por razão distinta das demais: *país* (hiato).
+> - **CM Recife (2014 · ID 1439741081 · Gab A · p. 46):** justificativa correta: *concluíram* — hiato em que a segunda vogal é *i*, sozinha na sílaba.
+> - **TJ-PI (2015 · ID 1635695790 · Gab B · p. 55):** *"cidadãos cujas ações tem reflexo"*: *têm*, porque o sujeito está no plural.
 
 ### Emprego do Hífen com Prefixos
 - **Regra geral:** <mark>os iguais se repelem (com hífen) e os diferentes se atraem (sem hífen)</mark> (LDI Ortografia e Acentuação, p. 63–64).
@@ -939,6 +984,34 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L78).
+
+- **Compostos (PDF 1, p. 63 e 70):** o hífen une radicais em palavra composta (*segunda-feira, guarda-roupa*) e adjetivos compostos (*político-econômico*, *agrícola-ambiental*); *bem* com hífen forma composto com sentido próprio (*bem-feito* = benfeito, bem executado), e solto é advérbio comum (*o texto foi bem feito*). Compostos com elemento de ligação perdem o hífen (*pé de moleque*), salvo nomes de espécies (*bem-te-vi, pimenta-do-reino*).
+- **Depois do Acordo:** *microrganismo* (o *o* final do prefixo cai diante de *o*: forma registrada pelo VOLP; *micro-organismo* também é aceita), *corréu* (*co-* aglutina e o *r* dobra).
+
+> [!quote]- Texto literal (PDF 1, p. 63)
+> "O hífen é usado para formar palavras compostas (união de radicais: homem-bomba)"
+
+> [!example]- Questões FGV — Hífen (PDF 1, cap. 1.7.1 — 4 questões FGV)
+> - **TCE-TO (2022 · ID 4001215431 · Gab E · p. 80):** só pode ser escrito sem hífen: *"Todos consideraram o texto bem feito"* (advérbio + particípio).
+> - **CM Salvador (2017 · ID 264088761 · Gab E · p. 81):** mesma razão semântica de *agrícola-ambiental*: *político-econômico* (dois adjetivos).
+> - **IBGE (2017 · ID 1509390674 · Gab A · p. 82):** erro de grafia segundo as novas regras: *microorganismos*.
+> - **ALERJ (2016 · Procurador · ID 35733353 · Gab C · p. 82):** contraria as novas regras: *co-réu* (o certo é *corréu*).
+
+
+### Emprego de letras: G/J, S/Z, -esa/-eza, -isar/-izar
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **-eza × -esa:** *-eza* forma substantivo abstrato a partir de adjetivo (*frio → frieza, avaro → avareza*); *-esa* forma feminino e gentílico (*barão → baronesa, francês → francesa*).
+- **-izar × -isar:** *-izar* é sufixo verbal (*batizar, democratizar, catequizar, concretizar*); *-isar* aparece quando o radical já tem *s* (*análise → analisar, pesquisa → pesquisar*).
+- **S × Z no radical:** mantém a letra da palavra primitiva (*deslizar → deslizamento*).
+- **G × J:** *-agem, -igem, -ugem* com G (*página, garagem, vertigem*); derivados de palavra com J mantêm J (*laranja → laranjeira*).
+
+> [!example]- Questões FGV — Emprego de letras (PDF 1, cap. 1.8.1 — 5 questões FGV)
+> - **Pref. Canaã dos Carajás (2025 · ID 4002057360 · Gab C · p. 104):** deveria ser com G: *pájina* → *página*.
+> - **EBSERH (2025 · ID 4002028418 · Gab C · p. 105):** grafia correta: *concretizar*.
+> - **CM Taubaté (2022 · ID 4001217551 · Gab B · p. 106):** todos corretos em *-izar*: *batizar / democratizar / catequizar*.
+> - **CM Taubaté (2022 · ID 4001221644 · Gab A · p. 106):** todos corretos: *baronesa / frieza / avareza* (*-esa* não derivado de adjetivo × *-eza* derivado).
+> - **IBGE (2019 · ID 274336724 · Gab C · p. 107):** INCORRETO afirmar que *deslizamentos* deveria ter S (vem de *deslizar*).
 
 ## Morfologia e classes de palavras
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
