@@ -1959,6 +1959,58 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/374?indic
 >
 > **O erro clássico:** esquecer que a assistência gratuita em creches e pré-escolas (art. 7º, XXV, c/c art. 208, IV) vai **até 5 (cinco) anos de idade** (antes da EC 53/2006 era até 6 anos — as bancas adoram colocar "até 6 anos"!), ou trocar as idades do art. 7º, XXXIII (**14 anos** = aprendiz; **16 anos** = trabalho comum; **18 anos** = noturno, perigoso ou insalubre).
 
+- **Atualização EC 141/2026 (publicada em 16/10/2026) e julgados complementares do STF** *(PDF 6, pp. 19, 22–25 e 35)*:
+  - **Jornada semanal reduzida de 44h para 40h (art. 7º, XIII — EC 141/2026):** mantidas 8 horas diárias, o limite semanal passa a **40 horas**, com <mark>regra de transição progressiva</mark>: **(I)** a partir de **16/12/2026** (2 meses após 16/10/2026), máximo de **42 horas semanais**; **(II)** a partir de **16/12/2027** (1 ano após 16/12/2026), máximo de **40 horas semanais**. Nesse prazo de 1 ano, convenção ou acordo coletivo podem ampliar a duração diária para distribuir as 42h, respeitado o repouso de 2 dias. Aplica-se aos contratos em vigor **sem redução salarial** (inclusive pisos salariais) e não reduz proporcionalmente jornadas já ≤ 40h.
+  - **Repouso semanal remunerado de 2 dias (art. 7º, XV — EC 141/2026):** passa a vigorar em **16/12/2026** (2 meses após a publicação), sendo **um dos dias preferencialmente aos domingos**.
+  - **Renumeração e novos parágrafos do art. 7º (EC 141/2026):** o antigo parágrafo único (domésticos) passou a **§ 1º**; o **§ 2º** admite compensação por acordo ou convenção coletiva desde que o empregado usufrua de **ao menos 1 dia de repouso por período máximo de uma semana** e a **média do mês-calendário atinja 2 dias remunerados por semana**; o **§ 3º** autoriza **lei ordinária** a dispor sobre regimes diferenciados de duração e repouso, respeitados 8h/40h, turnos de 6h (salvo negociação) e o limite de repouso semanal.
+  - **Hipersuficientes e MEI/ME/EPP (EC 141/2026):** empregados com diploma de nível superior e remuneração mensal ≥ **2,5 vezes o teto do RGPS** deixam de se sujeitar às regras rígidas de duração de jornada (salvo previsão contratual, decisão do empregador ou negociação coletiva) — ⚠️ **não se aplica a empregados públicos** da administração direta e indireta de quaisquer Poderes da União, Estados, DF e Municípios. **Lei complementar** poderá prever medidas transitórias para MEI, ME e EPP condicionadas à manutenção de níveis de emprego.
+  - **Julgados complementares do STF (PDF 6, pp. 19, 25 e 27):** **Súmula 213/STF** (adicional noturno devido mesmo em regime de revezamento); **RE 778.889/PE** (prazos da licença-gestante não podem ser superiores aos da licença-adotante, inclusive prorrogações); **RE 1.348.854/DF** (licença-maternidade estendida ao pai genitor monoparental / "pai solo"); **Tema 1.241 / RE 1.400.787** (adicional de 1/3 incide sobre todo o período de férias, mesmo quando superior a 30 dias); **Tema 548 / RE 1.008.166** (efetividade integral do acesso à creche e pré-escola); **Tema 996 / RE 968.414** e **ADI 4.726** (remuneração do servidor não pode ficar abaixo do salário-mínimo mesmo em jornada reduzida; referência ao salário-mínimo como valor unitário na data da lei não viola a vedação à indexação futura).
+
+> [!quote]- Texto literal: Súmula 213 do STF *(PDF 6, p. 19)*
+> **Súmula 213:** "É devido o adicional de serviço noturno, ainda que sujeito o empregado ao regime de revezamento."
+
+> [!warning]- Texto literal pendente (EC 141/2026)
+> O PDF 6 (pp. 22–24 e 35) comenta as alterações da **EC 141/2026** no art. 7º, XIII, XV e §§ 1º a 3º em prosa, sem transcrever a redação literal promulgada dos dispositivos. Conferir no Planalto antes de cobrar literalidade exata.
+
+> [!tip]- Lupa: Regra de transição da EC 141/2026 (44h → 42h → 40h e 2 dias de repouso)
+> **A ideia em uma frase:** a EC 141/2026 cortou a jornada semanal máxima de 44h para 40h em dois degraus e dobrou o repouso semanal remunerado para 2 dias, sem corte de salário.
+>
+> **O passo a passo (datas de corte a partir da publicação em 16/10/2026):**
+> 1. **16/12/2026 (+2 meses):** entram em vigor a jornada máxima de **42h semanais** e o **repouso semanal remunerado de 2 dias** (um preferencialmente aos domingos).
+> 2. **16/12/2027 (+1 ano sobre 16/12/2026):** cai o teto definitivo para **40h semanais**.
+> 3. **Compensação (§ 2º):** acordo/convenção coletiva pode flexibilizar o repouso desde que haja **pelo menos 1 dia por semana** e **média de 2 dias/semana no mês-calendário**.
+>
+> **O erro clássico:** achar que as 40h entram imediatamente na publicação da EC 141/2026, que o empregado público com salário ≥ 2,5× teto RGPS perde o controle de jornada (ele fica **fora** da exceção!), ou que o antigo parágrafo único dos domésticos continua sendo "parágrafo único" (virou **§ 1º**).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: o art. 39, § 3º remete aos incisos do art. 7º aplicáveis aos servidores públicos (e a exceção dos hipersuficientes da EC 141/2026 não alcança empregados públicos).
+
+> [!example]- Questões FGV — Direitos sociais e dos trabalhadores, arts. 6º e 7º (PDF 6, cap. 6.5 — 24 questões FGV)
+> - **DNIT (2024 · Analista Adm · ID 4001571970 · Gab D · p. 56):** V–V–F: renda básica familiar permanente (art. 6º, p.ú.) e direitos sociais do caput corretos; terceiro item falso.
+> - **ENAM (2024 · Magistratura · ID 4002105856 · Gab B · p. 58):** direito do art. 7º ainda não regulamentado em lei: **adicional de remuneração para atividades penosas** (aviso prévio e seguro-acidente já têm lei).
+> - **Câmara dos Deputados (2024 · Analista · ID 4002051354 · Gab B · p. 59):** PL ordinário fixando prescrição de 30 anos para FGTS: **inconstitucional**, pois afronta o prazo prescricional de estatura constitucional (art. 7º, XXIX — 5 anos, até 2 anos após extinção).
+> - **ENAM (2024 · Magistratura · ID 4002108223 · Gab A · p. 61):** direito constitucional do art. 7º: **igualdade de direitos entre trabalhador permanente e trabalhador avulso** (XXXIV); irredutibilidade só cede a acordo/convenção **coletiva**, não individual.
+> - **SES-MT (2024 · Odontólogo · ID 4001599267 · Gab D · p. 62):** exemplo de direitos sociais (art. 6º): **saúde e moradia** (vida, liberdade e propriedade são individuais).
+> - **SES-MT (2024 · Adm Hospitalar · ID 4001628269 · Gab A · p. 63):** apenas direitos sociais expressos no art. 6º: **trabalho, lazer e transporte** (EC 90/2015); família, meio ambiente e esporte não estão no rol do art. 6º.
+> - **PGM Niterói (2023 · Técnico · ID 4001420580 · Gab B · p. 65):** funcionalidade dos direitos sociais (2ª dimensão): em regra, **assegurar a fruição de prestações estatais** (obrigações de fazer).
+> - **DNIT (2024 · adaptada · ID 4001847665 · Gab Certo · p. 67):** todo brasileiro em situação de vulnerabilidade social tem direito a renda básica familiar em programa permanente (art. 6º, p.ú., EC 114/2021).
+> - **Pref. Caraguatatuba (2024 · Professor · ID 4001850020 · Gab A · p. 68):** o **lazer** é um **direito social** (art. 6º).
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001726159 · Gab E · p. 68):** fator de QVT garantido constitucionalmente: **respeito aos direitos trabalhistas**.
+> - **TJ-AP (2024 · Técnico · ID 4001566394 · Gab C · p. 70):** só a conclusão 2 é certa: direitos sociais **podem ser fruídos individualmente** (não são exclusivos da coletividade).
+> - **PC-RJ (2021 · Perito Criminal · ID 4000913037 · Gab A · p. 73):** ordem social (art. 193): base no **primado do trabalho** e objetivo o **bem-estar e a justiça sociais** — conteúdos 1, 2 e 3 do enunciado destoavam da CF.
+> - **DPE-RJ (2018 · Técnico · ID 62123617 · Gab A · p. 74):** ação para fornecimento de medicamento indispensável à sobrevivência tutela **direito social** (saúde, art. 6º).
+> - **TJ-SC (2018 · Oficial · ID 1627798701 · Gab E · p. 75):** direito à moradia como norma programática sujeita à **reserva do possível** impede fruição administrativa imediata de entrega de casa.
+> - **PGE-RO (2015 · Analista · ID 1687890167 · Gab C · p. 76):** direitos sociais costumam ter exigibilidade condicionada à **prévia integração infraconstitucional** (direitos individuais são direitos de defesa).
+> - **PGE-RO (2015 · Técnico · ID 1733726466 · Gab A · p. 77):** direitos sociais podem exigir, para efetividade, o **oferecimento de prestações pelo Estado**.
+> - **TJ-BA (2014 · Analista · ID 1460629609 · Gab D · p. 78):** direitos sociais (2ª dimensão, liberdades positivas) podem exigir o **oferecimento de prestações específicas** e dependem de recursos.
+> - **TJ-PI (2015 · Analista · ID 1645261770 · Gab C · p. 78):** normas de direitos sociais normalmente dependem de **integração infraconstitucional** (eficácia limitada).
+> - **Pref. Paulínia (2015 · Guarda · ID 61159814 · Gab A · p. 79):** liberdade de ir e vir é **direito individual** (e direitos sociais também são titularizados por indivíduos).
+> - **TJ-SC (2014 · Técnico · ID 2120428887 · Gab D · p. 80):** corretas II e III: o direito de greve é direito social sem exigir prestação estatal específica; direitos individuais não se transmudam em sociais.
+> - **PROCEMPA (2014 · Advogado · ID 1467333825 · Gab D · p. 81):** corretas I e II (rol do art. 6º e jornada dos domésticos); errada III (prescrição trabalhista de rurais e urbanos foi equiparada em 5/2 anos pela EC 28/2000).
+> - **TJ-AM (2013 · Assistente · ID 1687251138 · Gab D · p. 82):** corretas II e III (hora extra ≥ 50%); errada I (salário-mínimo é **nacionalmente unificado**, não por regiões geoeconômicas).
+> - **TJ-AM (2013 · Analista · ID 1568551191 · Gab B · p. 83):** questão pré-EC 141/2026: à época, o gabarito marcou "40 horas semanais" como não incluído (pois a CF previa 44h) — ⚠️ **superada pela EC 141/2026**, que reduziu para 40h semanais (transição 42h→40h).
+> - **PC-RJ (2008 · Oficial · ID 844090318 · Gab A · p. 84):** **estabilidade** não consta do rol geral do art. 7º (que prevê proteção contra despedida arbitrária com indenização compensatória).
+
 ### Direitos Coletivos dos Trabalhadores (arts. 8º a 11 da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2]
 
@@ -2002,6 +2054,12 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/375?indic
 > **Art. 11.** Nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores.
 >
 > **Súmula Vinculante 40:** "A contribuição confederativa de que trata o art. 8º, IV, da Constituição Federal, só é exigível dos filiados ao sindicato respectivo."
+
+> [!example]- Questões FGV — Direitos coletivos e sindicais, arts. 8º a 11 (PDF 6, cap. 6.5 — 4 questões FGV)
+> - **SES-MT (2024 · Adm Hospitalar · ID 4001628283 · Gab A · p. 64):** restrição constitucional à organização sindical: vedada a criação de **mais de uma organização sindical** da mesma categoria na mesma base territorial, **não inferior à área de um Município** (unicidade sindical, art. 8º, II).
+> - **PM-SP (2024 · Soldado · ID 4001698545 · Gab B · p. 69):** associação sindical por servidores públicos civis ocupantes de cargo efetivo: **pode ser livremente realizada** (art. 8º c/c art. 37, VI).
+> - **Pref. Recife (2014 · Auditor do Tesouro · ID 430286284 · Gab E · p. 81):** correta a literalidade do art. 8º, I: lei **não pode exigir autorização** do Estado para fundação de sindicato, **ressalvado o registro** no órgão competente, vedadas interferência e intervenção (aposentado filiado vota e pode ser votado).
+> - **TJ-AM (2013 · Analista · ID 1672076705 · Gab A · p. 84):** incorreta: a estabilidade do dirigente sindical (do registro da candidatura até 1 ano após o mandato, inclusive suplente) só cede por **falta grave**, nunca por "redução justificada do número de empregados" (art. 8º, VIII).
 
 ### - Da Nacionalidade (arts. 12 e 13 da CF/1988)
 
@@ -2049,6 +2107,40 @@ Brasileiro naturalizado (nacionalidade secundária/derivada):
 > II – naturalizados: a) os que, na forma da lei, adquiram a nacionalidade brasileira, exigidas aos originários de países de língua portuguesa apenas residência por um ano ininterrupto e idoneidade moral; b) os estrangeiros de qualquer nacionalidade, residentes na República Federativa do Brasil há mais de quinze anos ininterruptos e sem condenação penal, desde que requeiram a nacionalidade brasileira.
 > § 1º Aos portugueses com residência permanente no País, se houver reciprocidade em favor de brasileiros, serão atribuídos os direitos inerentes ao brasileiro, salvo os casos previstos nesta Constituição.
 
+> [!example]- Questões FGV — Espécies de nacionalidade: natos e naturalizados (PDF 7, cap. 7.2 — 32 questões FGV)
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001719279 · Gab A · p. 22):** filha de estrangeiros nascida no Brasil enquanto pais trabalhavam em **multinacional privada**: **brasileira nata** (*jus soli*, art. 12, I, *a*).
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001726014 · Gab B · p. 24):** cidadão de **Timor-Leste** (língua portuguesa) com 1 ano de residência no Brasil: para naturalização ordinária precisa também de **idoneidade moral** (art. 12, II, *a*).
+> - **TRF-1 (2024 · Analista · ID 4001787894 · Gab D · p. 26):** filho de estrangeiros **naturalizados brasileiros**, nascido na Bélgica a serviço da embaixada da França (não do Brasil): **pode optar pela nacionalidade brasileira a qualquer tempo** após a maioridade, desde que **venha a residir no Brasil** (art. 12, I, *c*).
+> - **DNIT (2024 · Analista Adm · ID 4001571971 · Gab C · p. 30):** corretos I e III: *jus soli* (art. 12, I, *a*) e hipótese de naturalização; errado II (nascido no exterior sem serviço do Brasil, registro ou residência+opção não é nato).
+> - **TCE-PA (2024 · Auxiliar Técnico · ID 4001716636 · Gab C · p. 31):** filha de francês naturalizado brasileiro nascida na Rep. Dominicana a serviço da Espanha (mesmo se o pai perder a naturalização depois do nascimento): é **estrangeira**, mas **pode optar a qualquer tempo** após maioridade se residir no Brasil (art. 12, I, *c*).
+> - **TJ-AP (2024 · Técnico · ID 4001566390 · Gab E · p. 32):** nascida no Brasil filha de espanhóis a serviço da **embaixada da Espanha**: é **estrangeira**, podendo obter **naturalização extraordinária** com > 15 anos ininterruptos de residência, sem condenação penal, mediante requerimento (art. 12, II, *b*).
+> - **CVM (2024 · Inspetor · ID 4001669787 · Gab E · p. 34):** filho de alemães naturalizados brasileiros nascido na Bélgica a serviço da embaixada argentina: será **brasileiro nato** se **vier residir no Brasil e optar**, a qualquer tempo após a maioridade (art. 12, I, *c*).
+> - **TJ-SC (2024 · Analista Adm · ID 4001652213 · Gab A · p. 38):** filha de suíços nascida no Brasil quando pais atuavam como representantes de **indústria privada alemã**: **brasileira nata** (art. 12, I, *a*).
+> - **TJ-SC (2024 · Analista Jurídico · ID 4001652398 · Gab B · p. 39):** nascida no Brasil de pais espanhóis a serviço da embaixada da Espanha (estrangeira): **caso se naturalize**, pode alistar-se e concorrer a cargos eletivos não privativos de nato, **incluindo Senadora**.
+> - **PGM Niterói (2023 · Técnico · ID 4001420570 · Gab E · p. 40):** nacionalidade ≠ cidadania: quem tem nacionalidade brasileira **pode se tornar cidadão** (com o alistamento), momento em que adquire direitos políticos.
+> - **TJ-SE (2023 · Analista · ID 4001423455 · Gab B · p. 41):** espanhola com > 15 anos ininterruptos no Brasil e sem condenação penal: **brasileira naturalizada desde que o requeira**, com **capacidade eleitoral ativa idêntica** à dos natos (art. 12, II, *b*).
+> - **TJ-SE (2023 · Técnico · ID 4001427715 · Gab A · p. 44):** filha de holandês e espanhola nascida no Brasil enquanto trabalhavam em **empresa privada americana**: **brasileira nata** (art. 12, I, *a*).
+> - **ALE-MA (2023 · Consultor · ID 4001384606 · Gab D · p. 45):** nascida na Turquia, filha de alemão e francesa (nenhum brasileiro) que trabalhavam na embaixada do Brasil: é **estrangeira**, mas pode se naturalizar preenchidos os requisitos de lei ordinária.
+> - **TCE-ES (2023 · Conselheiro Substituto · ID 4001334258 · Gab E · p. 47):** nascida na Itália, filha de mãe brasileira naturalizada a serviço da embaixada da Tunísia, 30 anos e nunca morou no Brasil: será **brasileira nata** se vier residir e optar, mas **não tem idade mínima (35 anos) para Senadora**.
+> - **MP-GO (2022 · Analista · ID 4001032635 · Gab B · p. 48):** nascido no Brasil de pais franceses a serviço do governo francês é **estrangeiro**; porém, a **sucessão de bens de estrangeiro no Brasil** é regulada pela lei brasileira em benefício do cônjuge/filhos brasileiros se mais favorável (art. 5º, XXXI).
+> - **PC-AM (2022 · Delegado · ID 4001006380 · Gab B · p. 49):** nascido no Brasil de francesa e inglês empregados de **laboratório privado**: **brasileiro nato**, preenchendo condição de elegibilidade para Deputado Federal (21 anos).
+> - **ALE-RO (2018 · Consultor · ID 62121791 · Gab B · p. 51):** nascido na Áustria, filho de mãe brasileira a serviço da **embaixada brasileira**: **brasileiro nato** (art. 12, I, *b*), podendo concorrer inclusive a cargos privativos de nato.
+> - **TJ-SC (2018 · Arquiteto · ID 1660209056 · Gab C · p. 51):** nascido no Brasil de pais franceses em **licença de fábrica privada**: **brasileiro nato, independentemente de requerimento** (art. 12, I, *a*).
+> - **MP-AL (2018 · Técnico · ID 461092967 · Gab C · p. 52):** nascido no Brasil de pais norte-americanos em **férias**: **brasileiro nato** (art. 12, I, *a*).
+> - **SEFIN-RO (2017 · Contador · ID 50803082 · Gab B · p. 52):** nascido no Brasil de pais italianos a serviço de **indústria privada**: **brasileiro nato**, podendo candidatar-se a qualquer cargo eletivo.
+> - **TRT-12 (2017 · Analista · ID 4000495495 · Gab A · p. 53):** nascido no Brasil de pais franceses em **férias**, retornando 30 anos depois: **brasileiro nato** (art. 12, I, *a*).
+> - **MRE (2015 · Oficial de Chancelaria · ID 1540397571 · Gab A · p. 54):** nascido no exterior sem serviço do Brasil, sem registro consular e sem residência/opção no Brasil **não é brasileiro nato** (art. 12, I, *c*).
+> - **TJ-SC (2014 · Técnico · ID 2120290292 · Gab A · p. 54):** nascido em Florianópolis de pai sueco e mãe francesa em **férias**: **brasileiro nato** (*jus soli*, art. 12, I, *a*).
+> - **TJ-PI (2015 · Analista · ID 1645127539 · Gab C · p. 56):** nascido no exterior de pai brasileiro e mãe estrangeira, 35 anos, nunca veio ao Brasil: só será **brasileiro nato** se o pai estivesse **a serviço da RFB** (art. 12, I, *b*) ou houvesse registro consular.
+> - **DPE-RO (2015 · Técnico · ID 1001316750 · Gab A · p. 57):** nascido no Paraguai de pais brasileiros, veio residir no Brasil ao atingir a maioridade: **pode optar, a qualquer tempo**, pela nacionalidade brasileira (art. 12, I, *c*).
+> - **SSP-AM (2015 · Técnico · ID 1055692649 · Gab D · p. 57):** nascido no Brasil de casal austríaco a serviço da **Embaixada da Áustria**: **não é brasileiro nato** (exceção do art. 12, I, *a*).
+> - **CM Caruaru (2015 · Analista · ID 1224674065 · Gab D · p. 58):** nascido na Argentina de brasileiros na indústria privada: será **brasileiro nato** se vier residir no Brasil e **optar a qualquer tempo após a maioridade** (art. 12, I, *c*).
+> - **TJ-RJ (2014 · Analista · ID 1640226229 · Gab D · p. 58):** ganês residente há 19 anos ininterruptos sem condenação penal: cumpridos os requisitos do art. 12, II, *b*, o reconhecimento é **declaratório** e retroage à data do requerimento.
+> - **SUDENE-PE (2013 · Analista · ID 1135909276 · Gab C · p. 59):** condição de brasileiro nato: nascido no estrangeiro de pai ou mãe brasileira, **desde que um deles esteja a serviço da RFB** (art. 12, I, *b*).
+> - **TJ-AM (2013 · Analista · ID 1568646956 · Gab B · p. 60):** brasileiro nato: nascido no estrangeiro, filho de pai ou mãe brasileiros, **desde que registrado em repartição brasileira competente** (art. 12, I, *c*).
+> - **TJ-AM (2013 · Oficial de Justiça · ID 1671921383 · Gab B · p. 61):** atribuição de nacionalidade nata: nascido no Japão de pais brasileiros em empresa privada que veio residir no Brasil e opta após maioridade (não o nascido no Brasil de canadenses a serviço do Canadá).
+> - **OAB V (2011 · Exame · ID 4000700727 · Gab B · p. 63):** filho de pais alemães no Brasil a serviço de **empresa privada alemã** que nasce no Brasil é **brasileiro nato** (art. 12, I, *a*).
+
 #### Distinções Constitucionais entre Brasileiros Natos e Naturalizados
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3248?indice=1&materia=370)
@@ -2069,6 +2161,14 @@ Privativos de brasileiro nato: Presidente e Vice-Presidente da República; Presi
 >
 > Art. 222. A propriedade de empresa jornalística e de radiodifusão sonora e de sons e imagens é privativa de brasileiros natos ou naturalizados há mais de dez anos, ou de pessoas jurídicas constituídas sob as leis brasileiras e que tenham sede no País.
 
+> [!example]- Questões FGV — Distinções entre natos e naturalizados e cargos privativos (PDF 7, cap. 7.2 — 6 questões FGV)
+> - **PC-MG (2025 · Médico Legista · ID 4001946946 · Gab D · p. 20):** estrangeira residente temporariamente no Brasil possui os **direitos fundamentais não privativos** de brasileiros natos ou naturalizados.
+> - **MP-SP (2023 · Oficial de Promotoria · ID 4001334678 · Gab E · p. 46):** a **lei não pode estabelecer distinção** entre brasileiros natos e naturalizados, **salvo nos casos previstos na CF** (art. 12, § 2º).
+> - **TJ-RO (2015 · Oficial de Justiça · ID 1712321549 · Gab A · p. 55):** a **suspensão dos direitos políticos** do brasileiro nato (afeta ativa e passiva) não se confunde com **inelegibilidade** (restringe só a capacidade eleitoral passiva).
+> - **TJ-AM (2013 · Auxiliar Judiciário · ID 1664923022 · Gab D · p. 62):** cargo que **pode ser ocupado por brasileiro naturalizado**: **Governador de Estado** (não está no rol taxativo do art. 12, § 3º).
+> - **TRE-PA (2010 · Analista · ID 4000438032 · Gab E · p. 63):** **Ministro do STJ** não é privativo de nato; é nato o nascido no exterior de pai/mãe brasileiro a serviço da RFB.
+> - **PC-AP (2010 · adaptada · ID 4001341369 · Gab C · p. 64):** cargo que **não é privativo de brasileiro nato**: **Ministro do STJ** (privativos: MP3.COM).
+
 #### Perda da Nacionalidade
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3260?indice=1&materia=370)
@@ -2082,6 +2182,13 @@ Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalizaçã
 - § 5º: a renúncia não impede readquirir a nacionalidade originária, nos termos da lei.
 - Reaquisição da nacionalidade por brasileiro nato que a perdeu: doutrina majoritária diz que volta como naturalizado; STF (desde 1986) entende que volta como nato.
         
+> [!example]- Questões FGV — Perda e reaquisição da nacionalidade (PDF 7, cap. 7.2 — 5 questões FGV)
+> - **PM-RJ (2024 · Oficial · ID 4001691944 · Gab C · p. 27):** brasileira nata sem outra nacionalidade pede renúncia expressa: **não é possível**, pois a CF ressalva situações que acarretem **apatridia** (art. 12, § 4º, II, EC 131/2023).
+> - **TRF-1 (2024 · Técnico · ID 4001782773 · Gab B · p. 28):** pedido de perda da nacionalidade por brasileiro nato que **só tem a nacionalidade brasileira**: **não pode ser acolhido** (vedação à apatridia, art. 12, § 4º, II).
+> - **TJ-AP (2024 · Analista · ID 4001571313 · Gab D · p. 33):** brasileira nata que **renunciou à nacionalidade brasileira** pode ser extraditada, mas a **reaquisição da nacionalidade originária é possível**, nos termos da lei (art. 12, § 5º, EC 131/2023).
+> - **TCE-GO (2024 · Analista de Controle Externo · ID 4001662766 · Gab E · p. 36):** brasileira que se naturalizou voluntariamente austríaca após casamento **não perdeu** a nacionalidade brasileira; para perdê-la, precisa fazer **pedido expresso à autoridade brasileira** (EC 131/2023).
+> - **Câmara dos Deputados (2023 · Consultor · ID 4001480613 · Gab B · p. 41):** perda da nacionalidade (EC 131/2023): cancelamento da naturalização **por sentença judicial** em virtude de fraude no processo de naturalização ou **atentado contra a ordem constitucional e o Estado Democrático** (art. 12, § 4º, I).
+
 #### Extradição, Deportação, Expulsão e Banimento (da Nacionalidade)
 - [ ] status [dom:: 1] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1949?indice=1&materia=370)
@@ -2116,6 +2223,12 @@ Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalizaçã
 > **A ideia em uma frase:** desde a **EC 131/2023**, adquirir outra nacionalidade por naturalização voluntária no exterior **NÃO causa mais perda da nacionalidade brasileira**; o brasileiro nato só perde a nacionalidade se fizer **pedido expresso de renúncia** perante autoridade brasileira (e desde que isso **não gere apatridia**), podendo **readquirir sua nacionalidade originária** depois (§ 5º).
 >
 > **O erro clássico:** cair em alternativa que repete a redação antiga do art. 12, § 4º (falando em *"atividade nociva ao interesse nacional"* ou em *"aquisição de outra nacionalidade, salvo reconhecimento de nacionalidade originária ou imposição para exercício de direitos civis"*), ou esquecer que os cargos de **Ministro do STJ/TST/TSE (advogados)**, **Senador**, **Deputado Federal**, **Governador** e **Prefeito** **NÃO são privativos de brasileiro nato** (só os **Presidentes** da Câmara e do Senado, os Ministros do **STF** e o Ministro de Estado da **Defesa** o são!).
+
+> [!example]- Questões FGV — Extradição e nacionalidade (PDF 7, cap. 7.2 — 4 questões FGV)
+> - **PC-MG (2025 · Delegado · ID 4001946082 · Gab C · p. 21):** nascido no Brasil de pai italiano e mãe espanhola a serviço da embaixada da Espanha, condenado por tráfico na Itália: a FGV deu gabarito **C** (indeferida a extradição por ser nato pelo *jus soli*) — ⚠️ **pegadinha/polêmica de banca** anotada no PDF: a mãe estava a serviço de seu país de origem, mas o gabarito definitivo considerou a imunidade de extradição do nato.
+> - **EPE (2024 · Advogado · ID 4001756951 · Gab C · p. 25):** filha de franceses naturalizados brasileiros (que depois perderam a naturalização), nascida na Bélgica a serviço de fábrica chinesa: **caso opte pela nacionalidade brasileira** (nata, art. 12, I, *c*), **não poderá ser extraditada**.
+> - **TRF-1 (2024 · Analista · ID 4001786969 · Gab A · p. 29):** nascida no Brasil de espanhóis a serviço da **embaixada espanhola**: é **estrangeira**, sendo **possível o deferimento da extradição** (art. 5º, LI).
+> - **TJ-MS (2024 · Analista · ID 4001629181 · Gab A · p. 37):** nascida no Brasil de pais paraguaio e argentino em férias, naturalizou-se mexicana na maioridade: **não perdeu a nacionalidade nata** (EC 131/2023) e **não pode ser extraditada**.
 
 #### Dos Símbolos e Idioma da República (art. 13 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -2175,6 +2288,24 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indi
 > § 2º Não podem alistar-se como eleitores os estrangeiros e, durante o período do serviço militar obrigatório, os conscritos.
 > § 3º São condições de elegibilidade, na forma da lei: I – a nacionalidade brasileira; II – o pleno exercício dos direitos políticos; III – o alistamento eleitoral; IV – o domicílio eleitoral na circunscrição; V – a filiação partidária; VI – a idade mínima de: a) trinta e cinco anos para Presidente e Vice-Presidente da República e Senador; b) trinta anos para Governador e Vice-Governador de Estado e do Distrito Federal; c) vinte e um anos para Deputado Federal, Deputado Estadual ou Distrital, Prefeito, Vice-Prefeito e juiz de paz; d) dezoito anos para Vereador.
 > § 4º São inelegíveis os inalistáveis e os analfabetos.
+
+> [!example]- Questões FGV — Soberania popular, alistamento, voto e elegibilidade (PDF 8, cap. 8.3 — 16 questões FGV)
+> - **ADAB-BA (2024 · Técnico Fiscalização · ID 4002226054 · Gab C · p. 32):** correta: **não podem alistar-se** estrangeiros e, durante o serviço militar obrigatório, os **conscritos** (art. 14, § 2º); idade mínima de Vice-Prefeito e Juiz de Paz é **21 anos**.
+> - **SEAP-BA (2024 · Policial Penal · ID 4001763918 · Gab D · p. 34):** com **18 anos** completos, o único cargo eletivo compatível com a idade mínima constitucional é **Vereador** (art. 14, § 3º, VI, *d*).
+> - **TRF-1 (2024 · Técnico · ID 4001782366 · Gab E · p. 36):** jovem de 19 anos em **serviço militar obrigatório (conscrito)**: como **não pode alistar-se**, não tem direitos políticos e **não pode votar nem concorrer** a Vereador.
+> - **TJ-RR (2024 · Técnico · ID 4001848356 · Gab B · p. 39):** condições de elegibilidade (corretos I, III e IV): filiação partidária, pleno exercício dos direitos políticos e alistamento; errado II (Vereador exige **18 anos**, não 21).
+> - **PC-SC (2024 · Delegado · ID 4001521651 · Gab D · p. 42):** consultas populares municipais concomitantes às eleições (EC 111/2021, art. 14, §§ 12 e 13): **proibida** a utilização de **propaganda gratuita no rádio e TV** para manifestações favoráveis e contrárias às questões locais.
+> - **TCE-GO (2024 · Analista de Controle Externo · ID 4001662765 · Gab E · p. 48):** nata, naturalizada e estrangeiro residente: nata e naturalizada **não possuem exatamente os mesmos direitos fundamentais** (ex.: cargos privativos), e o estrangeiro **não pode usufruir de direitos políticos**.
+> - **PC-RJ (2021 · Oficial · ID 4000963440 · Gab D · p. 58):** brasileira nata × alemão residente no Brasil: **somente a brasileira pode ter direitos políticos**, embora **ambos possuam direitos fundamentais**.
+> - **TJ-SC (2018 · Oficial · ID 1627866364 · Gab C · p. 61):** aquisição dos direitos políticos (condição de cidadão): ocorre com a realização do **alistamento eleitoral**.
+> - **TJ-SC (2018 · Técnico · ID 1657461244 · Gab B · p. 61):** brasileiro naturalizado pode concorrer a **Governador e Senador**, mas **não** a Vice-Presidente da República (privativo de nato).
+> - **CM Salvador (2017 · Legislativa · ID 1779860562 · Gab C · p. 63):** candidato a Vereador com domicílio eleitoral em **Município limítrofe**: **não preenche** a condição de elegibilidade do **domicílio eleitoral na circunscrição** (art. 14, § 3º, IV).
+> - **TRT-12 (2017 · Analista · ID 4000498485 · Gab D · p. 64):** **nacionalidade e cidadania são institutos distintos**: só o cidadão (alistado), e não qualquer nacional, possui direitos políticos.
+> - **TJ-RO (2015 · Técnico · ID 1499172758 · Gab D · p. 65):** ordem correta: a **nacionalidade brasileira** é requisito ao **alistamento eleitoral**, que faz surgir a **cidadania** e o exercício dos direitos políticos.
+> - **DPE-RJ (2014 · Técnico Superior · ID 1507649878 · Gab C · p. 67):** voto **facultativo** para **analfabetos, maiores de 70 anos e maiores de 16 e menores de 18** (art. 14, § 1º, II).
+> - **OAB XII (2013 · Exame · ID 4000701465 · Gab C · p. 69):** brasileiro naturalizado de 29 anos **pode ser eleito Deputado Federal** (21 anos), mas **não pode presidir a Câmara dos Deputados** (privativo de nato).
+> - **TJ-AM (2013 · Assistente · ID 1687366926 · Gab D · p. 71):** idade mínima constitucional correta: **18 anos para Vereador** (Deputado e Prefeito = 21).
+> - **SUDENE-PE (2013 · Analista · ID 1135925727 · Gab B · p. 74):** têm voto **facultativo** os **maiores de 70 anos** (art. 14, § 1º, II, *b*).
 
 #### Inelegibilidades (Direitos Políticos)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-25
@@ -2276,6 +2407,23 @@ Em resumo, considerando a substituição ou sucessão para o cargo de titular do
 >
 > **Súmula Vinculante 18:** "A dissolução da sociedade ou do vínculo conjugal, no curso do mandato, não afasta a inelegibilidade prevista no § 7º do artigo 14 da Constituição Federal."
 
+> [!example]- Questões FGV — Inelegibilidades, reeleição, militares e AIME (PDF 8, cap. 8.3 — 15 questões FGV)
+> - **TCE-RR (2025 · Auditor de Controle Externo · ID 4001987401 · Gab D · p. 31):** Governador em 1º mandato: pode se reeleger sem renunciar, mas **para concorrer a outro cargo eletivo deve se desincompatibilizar** (renunciar até 6 meses antes do pleito, art. 14, § 6º).
+> - **AL-TO (2024 · Policial Legislativo · ID 4001598852 · Gab B · p. 35):** condenado tornado **inelegível** **continua podendo votar** (inelegibilidade restringe só a capacidade eleitoral passiva).
+> - **TJ-MT (2024 · Técnico · ID 4001889016 · Gab D · p. 40):** filha da Governadora quer iniciar vida pública: está **inelegível para qualquer cargo eletivo no território de jurisdição de sua mãe** (inelegibilidade reflexa, art. 14, § 7º).
+> - **Pref. São José dos Campos (2024 · Auditor Tributário · ID 4001506244 · Gab E · p. 41):** quem sofre causa constitucional de inelegibilidade **preserva os direitos políticos** (pode votar), havendo restrição apenas à candidatura.
+> - **TJ-AP (2024 · Técnico · ID 4001566391 · Gab A · p. 45):** oficial do Exército há **5 anos** (< 10 anos) quer concorrer a Vereador: **é elegível, desde que se afaste da atividade** (art. 14, § 8º, I).
+> - **TJ-AP (2024 · Analista · ID 4001566656 · Gab C · p. 46):** após cumprir pena criminal (cessada a suspensão do art. 15, III), analisando só a CF: **pode ser considerado inelegível por lei complementar** (art. 14, § 9º — LC 64/1990).
+> - **ALE-MA (2023 · Consultor · ID 4001384607 · Gab C · p. 54):** marido de Governadora que **falece** no ano da eleição: só está inelegível caso o falecimento tenha ocorrido **nos 6 meses anteriores à eleição** (fora desse prazo, a morte afasta a inelegibilidade reflexa — STF/TSE).
+> - **MP-SP (2023 · Oficial de Promotoria · ID 4001334679 · Gab B · p. 55):** filha da Governadora do Estado Alfa quer concorrer em eleição municipal: **só está inelegível para cargos de Municípios situados no território do Estado Alfa** (pode concorrer em outro Estado).
+> - **PC-RJ (2021 · Oficial · ID 4000949701 · Gab E · p. 59):** causa constitucional de inelegibilidade pode alcançar **todos os cargos** (absoluta), **um cargo específico** ou **os cargos vinculados a um ente federativo** (relativa).
+> - **PM-RJ (2021 · Oficial · ID 4000836574 · Gab C · p. 60):** policial militar há **20 anos** (> 10 anos) quer concorrer a Deputado Estadual: é elegível, será **agregado** pela autoridade superior e, se eleito, passa **automaticamente na diplomação para a inatividade** (art. 14, § 8º, II).
+> - **TCE-RJ (2015 · Auditor · ID 48307824 · Gab A · p. 66):** vice-governador sucedeu titular (4 meses antes) e depois se elegeu Governador: o filho **não pode concorrer a qualquer cargo no território de jurisdição do pai** (art. 14, § 7º).
+> - **OAB (2012 · adaptada · ID 4001376527 · Gab D · p. 70):** **sobrinho** de Prefeito (parente de **3º grau**) **pode concorrer** a Vereador no mesmo Município mesmo sem desincompatibilização do tio (art. 14, § 7º vai só até o **2º grau**).
+> - **TJ-AM (2013 · Juiz Substituto · ID 4001376524 · Gab A · p. 71):** incorreta: o STF **veda o "prefeito itinerante"** (prefeito reeleito não pode concorrer a 3º mandato seguido de Prefeito em **outro Município**).
+> - **TJ-AM (2013 · Analista · ID 1568841052 · Gab B · p. 73):** corretas I e II: basta documento oficial com foto para votar (sem portar o título) e **SV 18** (dissolução conjugal no curso do mandato não afasta inelegibilidade reflexa).
+> - **Senado Federal (2011 · Técnico · ID 4000656906 · Gab C · p. 75):** incorreta: o prazo de 15 dias da **AIME** conta-se da **diplomação**, e não da posse (art. 14, § 10).
+
 #### Perda e Suspensão dos Direitos Políticos
 - [ ] status [dom:: 2] [peso:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1882?indice=1&materia=370)
@@ -2302,6 +2450,20 @@ Ou seja, **ao cumprir sua pena, João recuperou seus direitos políticos**, o q
 > Art. 15. É vedada a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos de: I – cancelamento da naturalização por sentença transitada em julgado; II – incapacidade civil absoluta; III – condenação criminal transitada em julgado, enquanto durarem seus efeitos; IV – recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5º, VIII; V – improbidade administrativa, nos termos do art. 37, § 4º.
 >
 > Art. 16. A lei que alterar o processo eleitoral entrará em vigor na data de sua publicação, não se aplicando à eleição que ocorra até um ano da data de sua vigência.
+
+> [!example]- Questões FGV — Perda, suspensão e anterioridade eleitoral, arts. 15 e 16 (PDF 8, cap. 8.3 — 12 questões FGV)
+> - **PM-RJ (2024 · Oficial · ID 4001691953 · Gab A · p. 37):** condenado em sentença penal transitada em julgado à **pena restritiva de direitos**: tem a **cidadania suspensa** (art. 15, III — Tema 370/STF) e **não pode ajuizar ação popular**.
+> - **TRF-1 (2024 · Analista · ID 4001787885 · Gab A · p. 38):** servidora condenada em definitivo cumprindo pena em **regime aberto**: direitos políticos continuam **suspensos** — **não pode votar nem concorrer** enquanto durarem os efeitos da condenação (art. 15, III).
+> - **TJ-RR (2024 · Técnico · ID 4001848367 · Gab C · p. 43):** perda ou suspensão (corretos I, II e IV): recusa de obrigação/prestação alternativa, cancelamento de naturalização e improbidade; errado III (exige incapacidade civil **absoluta**, não "provisória").
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001715752 · Gab A · p. 44):** João inelegível, Maria inabilitada para função pública, Isabel com direitos políticos suspensos: **apenas João e Maria poderão votar** (só a suspensão atinge a capacidade eleitoral ativa).
+> - **CVM (2024 · Analista · ID 4001675486 · Gab E · p. 47):** condenada em definitivo em **livramento condicional** aprovada em concurso público (STF, Tema 1.190): a suspensão dos direitos políticos do art. 15, III **não impede nomeação e posse** em cargo público, desde que não incompatível com a infração, condicionado o exercício ao regime da pena ou decisão do juízo de execuções.
+> - **TJ-MS (2024 · Técnico · ID 4001621827 · Gab D · p. 49):** três casos (sem condição de elegibilidade, inelegível e com suspensão de direitos políticos): só no 3º caso (suspensão) a cidadania foi afetada **tanto na acepção ativa quanto na passiva**.
+> - **TJ-SC (2024 · Técnico · ID 4001651503 · Gab E · p. 51):** condenado em definitivo antes de se alistar, mesmo após progressão de regime: **direitos políticos suspensos enquanto cumprir a pena**, só podendo alistar-se depois.
+> - **MRE (2015 · Oficial de Chancelaria · ID 1540616290 · Gab E · p. 64):** inelegibilidade × suspensão × inabilitação: quem sofreu **inelegibilidade ou inabilitação pode votar**, mas não ser votado; quem sofreu **suspensão** não vota nem é votado.
+> - **TJ-PI (2015 · Analista · ID 1688030193 · Gab E · p. 66):** a **inabilitação** (afasta qualquer função pública) produz **efeitos mais amplos** que as causas de **inelegibilidade** (restritas a mandatos eletivos).
+> - **DPE-RJ (2014 · Técnico · ID 1496780808 · Gab D · p. 68):** hipótese constitucional de perda/suspensão (art. 15, IV): **recusa de cumprir obrigação a todos imposta ou prestação alternativa** (incapacidade relativa não suspende).
+> - **TJ-AM (2013 · Analista · ID 1570078470 · Gab A · p. 72):** hipótese de **suspensão** dos direitos políticos: **incapacidade civil absoluta** (art. 15, II); prisão cautelar e ação popular não suspendem.
+> - **TJ-AM (2013 · Analista · ID 1671587902 · Gab C · p. 74):** incorreta (art. 16 — anterioridade eleitoral): lei que altera processo eleitoral entra em vigor na publicação, mas **não se aplica à eleição que ocorra até 1 ano de sua vigência** (e não "somente às já em curso").
 
 #### Partidos Políticos (art. 17 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -2357,6 +2519,16 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 >
 > **O erro clássico:** marcar que a improbidade administrativa causa "perda" dos direitos políticos (causa **suspensão**, enquanto causa **perda** da função pública — art. 37, § 4º!), ou dizer que o partido político adquire personalidade jurídica com o registro no TSE (ele adquire personalidade jurídica de direito privado **no cartório civil** e **depois** registra o estatuto no TSE — art. 17, § 2º).
 
+- **Incorporação de partidos (EC 111/2021, art. 3º) e prazo mínimo para fusão/incorporação (STF)** *(PDF 9, p. 3)*:
+  - **EC 111/2021, art. 3º:** nos processos de **incorporação de partidos políticos**, as sanções eventualmente aplicadas aos órgãos partidários regionais e municipais do partido incorporado (inclusive decorrentes de prestações de contas) e a responsabilização de seus antigos dirigentes **não serão aplicadas ao partido incorporador nem a seus novos dirigentes**, **exceto** aos que já integravam o partido incorporado.
+  - **Restrição temporal (STF):** é constitucional norma legal que exige **prazo mínimo de 5 anos de existência** dos partidos para que haja fusão ou incorporação partidária.
+
+> [!example]- Questões FGV — Partidos políticos, art. 17 (PDF 9, cap. 9.3 — 4 questões FGV)
+> - **PC-RJ (2021 · Oficial · ID 4000963441 · Gab B · p. 17):** cláusula de barreira para fundo partidário (art. 17, § 3º, II): eleger, nas eleições para a **Câmara dos Deputados**, pelo menos **15 deputados federais** (distribuídos em ao menos 1/3 das UFs).
+> - **TJDFT (2022 · Oficial de Justiça · ID 4001070717 · Gab C · p. 19):** deputado federal eleito por partido que **não atingiu a cláusula de barreira**: tem a **faculdade de se filiar, sem perda do mandato**, a partido que a tenha atingido, **sem computar** a migração para fundo partidário nem rádio/TV (art. 17, § 5º).
+> - **PM-RJ (2021 · Oficial · ID 4000836648 · Gab C · p. 21):** coligações partidárias (art. 17, § 1º, EC 97/2017): permitidas nas eleições majoritárias (**Governador e Prefeito**), **sem obrigatoriedade de vinculação** entre esferas (vedadas nas proporcionais, como Vereador).
+> - **ALE-RJ (2016 · Especialista · ID 1653074074 · Gab C · p. 21):** recebimento de recursos financeiros de **governantes estrangeiros** por partido político: **inadmissível em hipótese alguma** (art. 17, II).
+
 # Bloco B:
 ## - Organização do Estado (arts. 18 a 33);
 - [ ] status [dom:: 1] [peso:: 2]
@@ -2405,6 +2577,28 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 > [!info]- Ponte
 > - [[ERRO DIREITO CONSTITUCIONAL#CEBRASPE]]: seu erro registrado, em que o estudo de viabilidade foi posto como requisito do desmembramento de Estado (§ 3º × § 4º).
 > - [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]]: a autonomia do art. 18, caput, é o que a intervenção limita temporariamente, e em Município de Estado quem intervém é o Estado.
+
+> [!example]- Questões FGV — Organização político-administrativa, arts. 18 e 19 (PDF 10, cap. 10.14 — 20 questões FGV)
+> - **CAGE-RS (2025 · Auditor do Estado · ID 4001928529 · Gab A · p. 58):** desmembramento de Estado para formar **Território Federal**: embora Territórios **não integrem a Federação** (integram a União, art. 18, § 2º), não há óbice constitucional (plebiscito + LC federal).
+> - **PC-MG (2025 · Médico Legista · ID 4001946949 · Gab E · p. 60):** incorporação de Municípios (art. 18, § 4º): exige **lei estadual**, **consulta prévia (plebiscito)** às populações envolvidas, no período de **LC federal**, após EVM.
+> - **Pref. São José dos Campos (2024 · Procurador · ID 4001753252 · Gab B · p. 61):** lei estadual obrigando escolas e bibliotecas públicas a manter exemplar da Bíblia: **inconstitucional** (ofende **laicidade**, art. 19, I, liberdade religiosa e isonomia).
+> - **Pref. São José dos Campos (2024 · Analista · ID 4001725461 · Gab B · p. 62):** lei municipal dando preferência a moradores locais em vagas de turismo: **inconstitucional** (vedação de **preferências entre brasileiros**, art. 19, III).
+> - **CM Fortaleza (2024 · Consultor · ID 4001589439 · Gab D · p. 65):** desmembramento para criar Município: exige consulta prévia, EVM e **diplomas normativos da União (LC) e do Estado (lei estadual)** (art. 18, § 4º).
+> - **TJ-SC (2024 · Analista Adm · ID 4001652217 · Gab B · p. 66):** autonomia federativa: o ente maior **não pode editar** normas básicas de organização política do ente menor, mas este deve observar os **princípios** das normas básicas do ente maior.
+> - **Pref. Vitória (2024 · Guarda Civil · ID 4002311947 · Gab C · p. 69):** literalidade do art. 18, § 4º: criação/fusão/desmembramento de Municípios por **lei estadual**, dentro do período de **LC federal**, com **plebiscito** às populações envolvidas após **EVM**.
+> - **Pref. Rio de Janeiro (2023 · Fiscal de Rendas · ID 4001396108 · Gab D · p. 73):** MP regulando criação de Territórios Federais sem sanção: irregular na **matéria** (art. 18, § 2º exige **LC**, vedada a MP) e no não encaminhamento à sanção.
+> - **Câmara dos Deputados (2023 · Analista · ID 4001485974 · Gab A · p. 74):** MP dispondo sobre criação de Territórios Federais: **vício quanto ao objeto** (reserva de **lei complementar**, art. 18, § 2º c/c art. 62, § 1º, III).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486275 · Gab E · p. 76):** Município criado em 2007 sem plebiscito: **não convalidado pela EC 57/2008** (que só alcançou atos publicados até 31/12/2006 com requisitos da lei estadual).
+> - **TJ-SE (2023 · Técnico · ID 4001427719 · Gab B · p. 77):** lei municipal restringindo contratação em turismo a residentes locais: **inconstitucional** (vedado criar **preferências entre brasileiros**, art. 19, III).
+> - **ALE-MA (2023 · Técnico Contador · ID 4001386539 · Gab B · p. 78):** desmembramento de Estado para formar novo Estado (art. 18, § 3º): possível mediante **plebiscito** da população diretamente interessada e **LC do Congresso Nacional**.
+> - **Pref. Niterói (2018 · Analista · ID 1996221289 · Gab E · p. 86):** desmembramento/anexação de Estado: exige plebiscito e aprovação do **Congresso Nacional por LC** (não dos Governadores).
+> - **ALE-RO (2018 · Analista · ID 62123539 · Gab D · p. 87):** **não são entes federativos** autônomos: os **Territórios Federais** (integram a União, art. 18, § 2º).
+> - **DPE-RJ (2014 · Técnico Superior · ID 1500650979 · Gab E · p. 90):** desmembramento de Município em 2013: **inconstitucional** por ausência da **LC federal** exigida pelo art. 18, § 4º (EC 15/1996).
+> - **DPE-RJ (2014 · Técnico Superior · ID 1500754727 · Gab E · p. 92):** laicidade (art. 19, I): vedado estabelecer/subvencionar cultos ou manter aliança, **ressalvada, na forma da lei, a colaboração de interesse público**.
+> - **TJ-AM (2013 · Assistente · ID 1688506720 · Gab D · p. 93):** literalidade do art. 18, § 3º: Estados podem incorporar-se, subdividir-se ou desmembrar-se mediante **plebiscito** da população diretamente interessada e **LC do Congresso**.
+> - **MP-MS (2013 · Técnico · ID 2029310047 · Gab D · p. 93):** correta a literalidade do art. 19, III: vedado a União, Estados, DF e Municípios **criar distinções entre brasileiros ou preferências entre si**.
+> - **BADESC (2010 · Advogado · ID 984596753 · Gab B · p. 97):** exceção às características da Federação: Municípios **não** têm Poder Judiciário nem Constituições regionais.
+> - **PC-AP (2010 · Delegado · ID 4001376842 · Gab B · p. 98):** incorreta: a autonomia federativa **não** autoriza Estados, DF e Municípios a estabelecer, subvencionar ou proibir cultos religiosos (art. 19, I).
 
 ### União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-23
@@ -2521,6 +2715,70 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > - [[P1 - Direito Constitucional#Sistema Tributário Nacional (arts. 145 a 162 da CF/1988)]]: lá está a competência para **instituir** tributos. Legislar sobre direito tributário é outra coisa: competência **concorrente** (art. 24, I).
 > - [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]: o Município não está no art. 24, mas suplementa a legislação federal e estadual pelo art. 30, II.
 
+> [!example]- Questões FGV — Bens da União e competências exclusiva, privativa, comum e concorrente, arts. 20 a 24 (PDF 10, caps. 10.14 e 10.22 — 62 questões FGV)
+> - **ALE-MA (2023 · Consultor · ID 4001384608 · Gab A · p. 79):** faixa de terra devoluta indispensável à defesa/fronteiras/preservação ambiental: **bem da União** (art. 20, II), não do Estado.
+> - **MP-MS (2013 · Analista · ID 1250868571 · Gab B · p. 95):** são bens da União os **recursos minerais, inclusive os do subsolo** (art. 20, IX).
+> - **TJ-AM (2013 · Analista · ID 1568932910 · Gab A · p. 96):** exceção aos bens da União: **"todas as terras devolutas"** (à União cabem só as indispensáveis do art. 20, II; as demais são dos Estados, art. 26, IV).
+> - **TCE-RR (2025 · Analista · ID 4001945075 · Gab B · p. 141):** lei municipal sobre exploração de **recursos minerais**: **inconstitucional**, competência **privativa da União** (art. 22, XII).
+> - **PC-MG (2025 · Perito Criminal · ID 4001944402 · Gab B · p. 144):** competência concorrente (deficiência, art. 24, XIV): superveniência de lei federal **suspende a eficácia** da lei estadual no que lhe for contrário (art. 24, § 4º — não revoga).
+> - **SES-MT (2024 · Advogado · ID 4001631760 · Gab C · p. 146):** saúde (I e III corretos): aspecto individual e transindividual + competência comum/concorrente; errado II (é de **2ª geração**, não 1ª).
+> - **PM-RJ (2024 · Oficial · ID 4001691955 · Gab C · p. 147):** revogada a lei federal geral que suspendera a eficácia de lei estadual concorrente: a lei estadual **voltou a produzir efeitos** (pois nunca foi revogada, só suspensa).
+> - **STN (2024 · Auditor Federal · ID 4001684340 · Gab C · p. 148):** competência concorrente (ciência/tecnologia, art. 24, IX): superveniência de norma geral federal **suspende a eficácia** da lei estadual, mas esta **continua válida**.
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001724972 · Gab A · p. 149):** matéria de competência privativa da União: Estado só pode legislar se houver **autorização da União por lei complementar** (art. 22, p.ú.).
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001726018 · Gab D · p. 150):** competência concorrente sem lei federal: Estado tem competência plena, mas norma geral superveniente da União **suspende a eficácia** no que colidir.
+> - **TRF-1 (2024 · Analista · ID 4001786975 · Gab D · p. 152):** lei federal posterior oposta à lei estadual: **suspende a eficácia** da estadual se veicular **normas gerais** em matéria de **competência concorrente**.
+> - **TRF-1 (2024 · Técnico · ID 4001782370 · Gab C · p. 153):** **direito civil** é competência **privativa da União** (art. 22, I): Estados/DF não podem legislar, salvo delegação por LC federal.
+> - **TJ-AP (2024 · Técnico · ID 4001566395 · Gab C · p. 158):** ausência de norma geral da União em competência concorrente: Estado exerce **competência plena**, com eficácia suspensa se sobrevier norma geral contrária.
+> - **TJ-AP (2024 · Analista Pedagogo · ID 4001581117 · Gab D · p. 160):** competência **comum** (art. 23, V — acesso à cultura, educação, ciência e tecnologia): inclui atuação de **Municípios** (bibliotecas, eventos, tecnologia escolar).
+> - **CVM (2024 · Inspetor · ID 4001669784 · Gab C · p. 161):** lei estadual sobre **sorteios**: competência **privativa da União** (art. 22, XX; SV 2) — só constitucional com **LC federal delegando**.
+> - **TCE-GO (2024 · Analista de Controle Externo · ID 4001661890 · Gab C · p. 163):** lei municipal criando nova **modalidade de licitação**: inconstitucional (normas gerais de licitação são privativas da União, art. 22, XXVII), cabendo ao TC sustar editais.
+> - **TCE-GO (2024 · Analista de Controle Externo · ID 4001662768 · Gab C · p. 164):** lei estadual editada na omissão federal (art. 24, §§ 3º e 4º): se colidir com norma geral superveniente, **continua válida, mas torna-se ineficaz**.
+> - **TJ-RJ (2024 · Residência · ID 4001644268 · Gab C · p. 166):** lei estadual sobre **telecomunicações** (identificação prévia de funcionários): privativa da União (art. 22, IV) — só válida com **LC federal delegando**.
+> - **TJ-MS (2024 · Técnico · ID 4001621829 · Gab D · p. 167):** na competência concorrente, norma geral superveniente da União **não revoga** a lei estadual, **apenas suspende sua eficácia**.
+> - **TJ-MS (2024 · Analista · ID 4001629183 · Gab A · p. 169):** LC estadual dando à Defensoria poder de requisitar inquérito policial: inconstitucional — **processo penal** é competência **privativa da União** (art. 22, I).
+> - **TJ-SC (2024 · Técnico · ID 4001651505 · Gab D · p. 170):** omissão da União no art. 24: Estado legisla livremente e, sobrevindo norma geral federal, a estadual tem **eficácia suspensa** na colidência.
+> - **TJ-SC (2024 · Oficial de Justiça · ID 4001652275 · Gab B · p. 172):** lei estadual proibindo produto nocivo à saúde contrária à lei federal geral: pode ser aplicada **caso se reconheça a inconstitucionalidade** da lei federal.
+> - **TJ-SC (2024 · Analista Jurídico · ID 4001652402 · Gab D · p. 173):** gratuidade em estacionamentos: Estado só pode legislar para **estacionamentos públicos**; **privados** invadem **direito civil** (privativa da União, art. 22, I).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001484899 · Gab E · p. 177):** lei estadual suspendendo **consignações voluntárias** de servidores: invade competência **privativa da União** (direito civil/política de crédito, salvo LC delegatória).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001485985 · Gab E · p. 180):** lei estadual exigindo **depósito prévio de 100%** para recurso: inconstitucional (direito processual — **privativa da União**, art. 22, I).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486006 · Gab B · p. 182):** lei estadual regulando matéria de competência **privativa da União**: formalmente **inconstitucional**.
+> - **Câmara dos Deputados (2023 · Analista · ID 4001492385 · Gab A · p. 194):** lei estadual sobre investigação/inquérito pela Defensoria: invade **processo penal** (privativa da União, art. 22, I).
+> - **TJ-SE (2023 · Analista · ID 4001423457 · Gab B · p. 198):** lei estadual regulando preços/contratos sob pretexto consumerista: inconstitucional — competência **privativa da União**.
+> - **TCE-BA (2023 · Auditor de Controle Externo · ID 4001480380 · Gab E · p. 200):** taxa estadual incidindo sobre atividade econômica explorada pela União: **inconstitucional** por intervenção indevida em atividade da União.
+> - **TCE-ES (2022 · Auditor de Controle Externo · ID 4001328416 · Gab C · p. 208):** lei estadual sobre endividamento/consignado de servidores: inconstitucional — **política de crédito** é **privativa da União** (art. 22, VII).
+> - **SEFAZ-BA (2022 · Agente de Tributos · ID 4001072386 · Gab B · p. 213):** lei municipal disciplinando **contratos de compra e venda** de banana: inconstitucional (**direito civil**, privativa da União, art. 22, I).
+> - **PC-AM (2022 · Delegado · ID 4001006388 · Gab A · p. 213):** lei estadual regulando profissão de **despachante** (STF, ADI 4.387): inconstitucional (condições para exercício de profissões — **privativa da União**, art. 22, XVI).
+> - **PM-RJ (2021 · Oficial · ID 4000836654 · Gab A · p. 214):** propaganda comercial de bebidas alcoólicas: **propaganda comercial** é privativa da União (**lei ordinária federal**, art. 22, XXIX).
+> - **PC-MG (2024 · Investigador · ID 4001883422 · Gab D · p. 215):** art. 24 sem lei federal: Estado exerce competência plena e norma geral superveniente **suspende a eficácia** no que for contrário.
+> - **DPE-RJ (2018 · Técnico · ID 62123661 · Gab A · p. 216):** União limitada a normas gerais e Estados/DF suplementando: competência legislativa **concorrente** (art. 24).
+> - **Pref. Niterói (2018 · Analista · ID 2095729399 · Gab C · p. 216):** lei estadual sobre **contratos de transporte**: direito civil (privativa da União) — só válida com **LC federal autorizando**.
+> - **ALE-RO (2018 · Advogado · ID 199851445 · Gab B · p. 218):** lei estadual obrigando concessionária a remover postes gratuitamente: inconstitucional — **energia elétrica** é privativa/exclusiva da União (arts. 21, XII, *b* e 22, IV).
+> - **TJ-SC (2018 · Analista Jurídico · ID 1603501465 · Gab D · p. 218):** lei municipal sobre **bingos**: inconstitucional — sistemas de **consórcios e sorteios** são privativos da União (art. 22, XX; SV 2).
+> - **TJ-SC (2018 · Técnico · ID 1657502515 · Gab B · p. 219):** direito financeiro (art. 24, I): enquanto a União não edita normas gerais, o Estado tem **competência plena**.
+> - **MP-AL (2018 · Técnico · ID 62087622 · Gab E · p. 221):** lei estadual sobre conversão de **união estável em casamento**: inconstitucional — **direito civil** (privativa da União, art. 22, I).
+> - **TJ-AL (2017 · Técnico · ID 59148721 · Gab D · p. 221):** direito financeiro (concorrente): a União deve limitar-se à edição de **normas gerais** (art. 24, § 1º).
+> - **SEFIN-RO (2017 · Contador · ID 50849945 · Gab C · p. 222):** competência concorrente sem norma federal: Estado legisla plenamente, com **eficácia suspensa** se sobrevier norma geral federal contrária.
+> - **SEPOG-RO (2017 · Analista · ID 951350063 · Gab A · p. 223):** lei estadual sobre **direito agrário**: inconstitucional — privativa da União (art. 22, I).
+> - **Pref. Paulínia (2016 · Agente · ID 1458769487 · Gab E · p. 224):** competência **comum** (art. 23, I e III corretos): saúde, assistência pública e proteção de pessoas com deficiência.
+> - **MRE (2015 · Oficial de Chancelaria · ID 1540813946 · Gab D · p. 225):** na competência concorrente, Estados têm **competência plena** enquanto a União não editar normas gerais.
+> - **TJ-PI (2015 · Analista · ID 1645225677 · Gab B · p. 226):** lei estadual exigindo depósito prévio de 100% em JEC: inconstitucional (**direito processual**, art. 22, I).
+> - **SSP-AM (2015 · Técnico · ID 1055695064 · Gab A · p. 227):** literalidade do art. 24, § 3º: inexistindo lei federal de normas gerais, Estados/DF exercem **competência legislativa plena**.
+> - **TJ-BA (2014 · Analista · ID 1468059607 · Gab A · p. 228):** CE criando usucapião especial de terras estaduais: inválida (**direito civil**, privativa da União, art. 22, I).
+> - **DPE-RO (2015 · Analista · ID 967125789 · Gab A · p. 229):** CE definindo **crimes de responsabilidade** de Governador: inconstitucional (**direito penal/processual**, privativa da União — SV 46).
+> - **OAB X (2013 · Exame · ID 4000701081 · Gab B · p. 231):** proteção de ecossistemas (art. 24): Estado legisla plenamente na omissão federal; superveniência de lei geral **suspende eficácia** no que contrariar.
+> - **TJ-AM (2013 · Analista · ID 1570270880 · Gab C · p. 232):** relação 1–1–2: portos marítimos/fluviais/lacustres = União (art. 21, XII, *f*); demais da lista conforme União/Estados.
+> - **OAB XII (2013 · Exame · ID 4000701459 · Gab A · p. 233):** proteger o meio ambiente e combater a poluição é competência **comum** (art. 23, VI), com **LC** fixando normas de cooperação (art. 23, p.ú.).
+> - **TJ-AM (2013 · Analista · ID 1569285018 · Gab E · p. 234):** exceção às competências da União: **ordenamento territorial e ocupação do solo urbano** (é do **Município**, art. 30, VIII).
+> - **TJ-AM (2013 · Analista · ID 1568731950 · Gab C · p. 235):** competência concorrente na inexistência de norma federal: Estados legislam **de forma plena** (interesse local é municipal, não estadual).
+> - **MP-MS (2013 · Técnico · ID 1740368038 · Gab B · p. 235):** **direito processual civil**: competência **privativa da União** (art. 22, I).
+> - **DETRAN-MA (2013 · Analista · ID 4001376864 · Gab A · p. 236):** competência concorrente: **Direito Tributário e Direito Financeiro** (art. 24, I — ⚠️ enunciado da banca incluiu "municípios" por erro, mas o gabarito ficou em A).
+> - **AL-MT (2013 · Procurador · ID 934148985 · Gab B · p. 237):** lei estadual concedendo **porte de arma** a Procurador da AL: inconstitucional (material bélico é competência da União, art. 21, VI).
+> - **SEGEP-MA (2012 · Delegado · ID 1501958703 · Gab E · p. 237):** só III correta: LC de cooperação é na competência **comum** (art. 23, p.ú.), e Municípios **não** estão no art. 24.
+> - **OAB (2012 · adaptada · ID 4001376863 · Gab A · p. 238):** **desapropriação** para reforma agrária por Estado: competência **privativa da União** (art. 22, II).
+> - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 32905139 · Gab B · p. 239):** só II correta: **lei estadual sobre política de crédito é inconstitucional** (privativa da União, art. 22, VII); direito tributário é concorrente, não privativo.
+> - **Fiocruz (2010 · Assistente · ID 4001385474 · Gab A · p. 240):** previdência social, proteção e defesa da saúde: competência **concorrente** entre União, Estados e DF (art. 24, XII).
+> - **Fiocruz (2010 · Assistente · ID 4001385473 · Gab D · p. 240):** princípio geral da repartição constitucional de competências: **preponderância do interesse**.
+
 ### Estados Federados - Organização, Competências, Bens (arts. 25 a 28 da CF/1988)
 - [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-23
 
@@ -2558,6 +2816,23 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#- Poder Executivo (arts. 76 a 91);]]: o art. 28 remete ao **art. 77** (eleição do Presidente) para o resto das regras de eleição do Governador.
 > - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]: o conceito de regiões metropolitanas, aglomerações urbanas e microrregiões formadas por Municípios limítrofes (art. 25, § 3º) reaparece na exceção do Simples para transporte intermunicipal.
+
+> [!example]- Questões FGV — Estados Federados e DF: organização, bens e competências, arts. 25 a 28 e 32 (PDF 10, caps. 10.14 e 10.22 — 15 questões FGV)
+> - **TCE-PI (2021 · Auditor de Controle Externo · ID 4000819077 · Gab B · p. 82):** participação estadual na exploração de petróleo/gás (royalties, art. 20, § 1º): são **receitas originárias do Estado**, fiscalizadas pelo **respectivo TCE** (STF).
+> - **CGE-MA (2013 · Auditor do Estado · ID 1097403593 · Gab B · p. 91):** número de Deputados Estaduais (art. 27): **triplo da representação do Estado na Câmara dos Deputados** (atingido 36, acrescido de tantos quantos forem os Deputados Federais acima de 12).
+> - **SUDENE-PE (2013 · Analista · ID 1143633375 · Gab A · p. 96):** instituição de regiões metropolitanas, aglomerações urbanas e microrregiões (art. 25, § 3º): mediante **lei complementar** estadual.
+> - **PC-MG (2025 · Delegado · ID 4001946080 · Gab E · p. 138):** saneamento básico em região metropolitana (STF, ADI 1.842): **LC estadual** pode impor adesão de municípios limítrofes a estrutura colegiada, na qual o Estado pode participar **sem contar com a maioria absoluta dos votos**.
+> - **Câmara dos Deputados (2023 · Analista · ID 4001485262 · Gab D · p. 175):** lei estadual criando programa de financiamento com favorecimento a transportadores com sede no Estado: afronta **livre concorrência** e vedações federativas.
+> - **TCE-ES (2022 · Auditor de Controle Externo · ID 4001328268 · Gab B · p. 176):** competência concorrente estadual: observa normas gerais da União e, à falta destas, tem **competência legislativa plena** (art. 24, § 3º).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001485260 · Gab A · p. 178):** lei estadual concedendo **meia-entrada** a professores da educação básica: constitucional — **competência concorrente** (direito econômico/educação, art. 24, I e IX).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486117 · Gab B · p. 183):** lei distrital criando gratificação para PM/BM do DF vinculados ao gabinete do Governador, **custeada pelo próprio DF**: **constitucional** (não viola art. 21, XIV, da União).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486270 · Gab E · p. 187):** lei estadual regulando transporte por táxi em **região metropolitana** (transporte intermunicipal): **constitucional**, pois ultrapassa o interesse local de um Município.
+> - **Câmara dos Deputados (2023 · Técnico · ID 4001492531 · Gab B · p. 195):** lei estadual autorizando **sacrifício de animais em rituais religiosos** (STF, RE 494.601): **constitucional** (proteção à fauna é concorrente e harmoniza igualdade com liberdade religiosa).
+> - **ALE-MA (2023 · Consultor · ID 4001384600 · Gab E · p. 202):** lei estadual impondo sigilo em boletim de ocorrência/inquérito para proteção de vítimas/testemunhas: **constitucional** — **procedimentos em matéria processual** (concorrente, art. 24, XI).
+> - **ALE-MA (2023 · Consultor · ID 4001384602 · Gab E · p. 203):** lei estadual determinando mensagens de incentivo à doação/saúde nas faturas de telefonia: **constitucional** — competência concorrente em **proteção à saúde** (art. 24, XII).
+> - **ALE-MA (2023 · Consultor · ID 4001384653 · Gab A · p. 205):** lei estadual sobre medidas de **segurança pública**: **constitucional** (competência estadual em matéria de segurança pública).
+> - **TJDFT (2022 · Analista · ID 4001069875 · Gab C · p. 210):** lei estadual autorizando farmácias a vender **artigos de conveniência** (STF, ADI 4.954): **constitucional**, observadas as normas gerais federais (consumo/saúde, art. 24).
+> - **ALE-RJ (2016 · Especialista · ID 1653217142 · Gab D · p. 224):** literalidade do art. 25, § 1º: **são reservadas aos Estados as competências que não lhes sejam vedadas** pela CF (competência residual/remanescente).
 
 ### Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-23
@@ -2838,6 +3113,36 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 > - [[ERRO DIREITO CONSTITUCIONAL#22/09]]: errou em 22/09 (IBAM, Câmara de Paraíba do Sul) a iniciativa da lei de subsídios de Prefeito, Vice e Secretários (art. 29, V).
 > - [[P2 - Direito Tributário#Competência Tributária;]]: o art. 30, III (instituir e arrecadar os tributos do Município) pelo lado tributário.
 > - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: a base do teto do art. 29-A (receita tributária e transferências dos arts. 153, § 5º, 158 e 159) pelo lado da repartição.
+> [!example]- Questões FGV — Municípios: Lei Orgânica, Vereadores, interesse local e contas, arts. 29 a 31 (PDF 10, caps. 10.14 e 10.22 — 28 questões FGV)
+> - **TJ-AP (2024 · Analista · ID 4001566653 · Gab D · p. 67):** Lei Orgânica Municipal (art. 29): certas 1 e 2 (**dois turnos**, interstício mínimo de 10 dias, aprovação por **2/3**); errada 3 (é promulgada pela **própria Câmara**, sem sanção do Prefeito).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486265 · Gab A · p. 70):** organização das funções legislativas e fiscalizadoras da Câmara Municipal: deve constar da **Lei Orgânica**, e não do Regimento Interno (art. 29, XI).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486259 · Gab C · p. 71):** regime remuneratório de Vereadores (art. 29, VI e VII): apenas conclusão IV correta (subsídio em parcela única, limites percentuais sobre Deputado Estadual conforme população).
+> - **TCE-PI (2021 · Assistente · ID 4000818799 · Gab C · p. 81):** contas de governo do Prefeito (art. 31): apreciadas pelo **TCE (parecer prévio)** e **julgadas pela Câmara Municipal**.
+> - **PM-RJ (2021 · Oficial · ID 4000836604 · Gab B · p. 83):** Constituição Estadual fixando faixas de subsídios de Vereadores: **inconstitucional** — a matéria já é disciplinada diretamente pela **CF/88** (art. 29, VI).
+> - **DPE-RJ (2018 · Técnico · ID 62123683 · Gab D · p. 84):** teto do subsídio dos Vereadores: depende da **população do Município** e do **subsídio dos Deputados Estaduais** (20% a 75%, art. 29, VI).
+> - **DPE-RJ (2018 · Técnico · ID 62123711 · Gab B · p. 85):** diploma aprovado em dois turnos, interstício de 10 dias, por 2/3 da Câmara: **Lei Orgânica Municipal** (art. 29).
+> - **TJ-SC (2018 · Oficial · ID 1656642416 · Gab E · p. 85):** lei municipal fixando **horário de funcionamento do comércio local**: **constitucional** (interesse local — **SV 38**).
+> - **CM Salvador (2017 · Legislativo · ID 1515238354 · Gab D · p. 87):** Município com 2.675.000 habitantes (entre 2,4M e 3M): limite de **43 Vereadores** (art. 29, IV, *r*).
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1638998243 · Gab B · p. 89):** a **Lei Orgânica Municipal** disciplina a organização municipal segundo a **CF/88**, não podendo a Constituição Estadual invadir essa autonomia.
+> - **TCE-PI (2025 · Auditor de Controle Externo · ID 4001926252 · Gab E · p. 140):** lei municipal concedendo **meia-entrada** a jovens até 21 anos: **constitucional** — Município pode **suplementar** legislação federal e estadual em direito econômico (art. 30, II).
+> - **TCE-RR (2025 · Auditor Substituto · ID 4001947452 · Gab E · p. 143):** lei municipal exigindo estudo prévio de impacto ambiental para obra no bioma local: **constitucional** (Município suplementa legislação federal/estadual no interesse local, art. 30, I e II).
+> - **CM Fortaleza (2024 · Consultor · ID 4001589416 · Gab A · p. 154):** aumento de subsídio de Vereadores: sujeito a **critérios demográficos** (faixas populacionais do art. 29, VI) e à regra da anterioridade de legislatura.
+> - **Pref. Caraguatatuba (2024 · Procurador · ID 4001895519 · Gab C · p. 155):** subsídio de Vereadores (corretos II e IV): fixado **em uma legislatura para viger na subsequente** pela Câmara Municipal (resolução/ato da Câmara, respeitados os limites do art. 29, VI).
+> - **TCE-GO (2024 · Analista de Controle Externo · ID 4001661864 · Gab B · p. 157):** controle externo municipal (art. 31, § 1º): exercido pela Câmara Municipal com auxílio do **Tribunal de Contas do Estado** (ou do Município, onde houver).
+> - **TJ-RJ (2024 · Residência · ID 4001644264 · Gab D · p. 165):** TCE rejeitando diretamente contas de governo de Prefeito e aplicando sanções: errado — o TC emite apenas **parecer prévio**, que só deixa de prevalecer por **2/3 da Câmara Municipal** (art. 31, § 2º).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001485981 · Gab C · p. 179):** lei municipal de proteção ambiental/qualidade de vida: **constitucional** na ausência de norma federal/estadual obstativa (interesse local + suplementação, art. 30, I e II).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486127 · Gab E · p. 184):** três PLs municipais: constitucionais **X** (hidrômetros individuais em condomínios — interesse local) e **Z**; inconstitucional Y.
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486273 · Gab A · p. 185):** contas de Prefeito (governo e gestão) no TCE: gabarito oficial marcou A (mas atenção ao STF Temas 157 e 835: tanto contas de governo quanto de gestão do Prefeito são julgadas pela Câmara).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486267 · Gab C · p. 188):** criação de **distritos** (divisões administrativas municipais, art. 30, IV): competência do Município, **observada a legislação estadual**.
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486263 · Gab D · p. 190):** lei municipal impondo prazos a concessionárias de serviço federal/estadual: **inconstitucional**, pois afeta o juízo de valor do ente federativo concedente.
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486276 · Gab E · p. 193):** transporte individual remunerado por aplicativo (STF, Tema 967): Município pode **regular e fiscalizar**, mas **adstrito às normas federais** (não pode proibir nem contrariar lei federal).
+> - **Pref. Rio de Janeiro (2023 · Fiscal de Rendas · ID 4001396102 · Gab B · p. 201):** lei municipal exigindo **hidrômetros individuais** em condomínios novos: **constitucional** (preponderante **interesse local**, art. 30, I).
+> - **ALE-MA (2023 · Consultor · ID 4001384651 · Gab B · p. 204):** emenda à CE dando à Câmara Municipal julgamento das contas dos chefes de todos os poderes municipais: **inconstitucional** — a Câmara julga apenas as contas do **Chefe do Executivo** (as da Mesa da Câmara são julgadas pelo TC).
+> - **ALE-RO (2018 · Consultor · ID 62121753 · Gab B · p. 217):** EC estadual fixando **tempo máximo de espera em fila de banco**: **inconstitucional** por usurpar competência dos **Municípios** (interesse local — STF).
+> - **CM Salvador (2017 · Tramitação · ID 234143429 · Gab A · p. 223):** lei municipal fixando **tempo máximo em fila de banco**: **constitucional** (assunto de **interesse local**, não se confunde com atividade-fim bancária).
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1535628968 · Gab E · p. 228):** indeferimento de licença de funcionamento com base em lei de zoneamento municipal: regular exercício do **poder de polícia** (art. 30, VIII); Judiciário controla só legalidade.
+> - **Pref. Cuiabá (2014 · Auditor Fiscal · ID 4000314045 · Gab D · p. 230):** corretas II e III (Municípios suplementam legislação federal/estadual no que couber, art. 30, II); errada I (**não há hierarquia** entre entes federativos).
+
 ## - Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);
 - [ ] status [dom:: 2] [peso:: 2]
 Resumo tec:
@@ -2902,6 +3207,29 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 - ⚠️ A **União** só intervém diretamente em Município se este estiver situado em **Território Federal**; em Município de Estado, quem intervém é o **próprio Estado** (art. 35, caput, CF) — a União nunca intervém diretamente em Município de Estado.
 
 
+
+> [!example]- Questões FGV — Intervenção Federal e Estadual, arts. 34 a 36 (PDF 10, cap. 10.27 — 21 questões FGV)
+> - **PC-MG (2025 · Investigador · ID 4001943043 · Gab B · p. 249):** crise política em Município situado em Estado: a **União não pode intervir** em Município de Estado (só em Município de **Território Federal**, art. 35).
+> - **TCE-RR (2025 · Analista · ID 4001945077 · Gab A · p. 250):** Estado que não repassa receitas tributárias aos Municípios (art. 34, V, *b*): **intervenção espontânea** da União, com **apreciação posterior do Congresso Nacional** (24h, art. 36, § 1º).
+> - **PC-SC (2024 · Delegado · ID 4001521694 · Gab B · p. 252):** Município que não aplica mínimo constitucional em ensino e saúde (art. 35, III): intervenção estadual **espontânea (*ex officio*)** pelo Governador (sem provimento do TJ).
+> - **CM Fortaleza (2024 · Advogado · ID 4001583925 · Gab A · p. 255):** Município descumprindo princípios da Constituição Estadual (art. 35, IV): **intervenção provocada**, exige **provimento de representação pelo TJ**.
+> - **ALE-SC (2024 · Analista · ID 4001622655 · Gab B · p. 256):** Município que não presta contas devidas na forma da lei (art. 35, II): hipótese de **intervenção estadual espontânea**.
+> - **TJ-SC (2024 · Analista Jurídico · ID 4001652396 · Gab D · p. 257):** Município sem prestar contas há 3 exercícios (art. 35, II): Governador pode decretar intervenção **independentemente de provimento do TJ**.
+> - **PM-RJ (2024 · Oficial · ID 4001691956 · Gab A · p. 259):** Município que deixa de pagar dívida fundada por mais de 2 anos consecutivos (art. 35, I): intervenção estadual **voluntária/espontânea** pelo Governador.
+> - **TRF-1 (2024 · Analista · ID 4001787046 · Gab D · p. 260):** Governador recusa execução de lei federal (art. 34, VI): intervenção federal **provocada**, condicionada ao **provimento de representação interventiva pelo STF** (art. 36, III).
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001715751 · Gab B · p. 261):** descumprimento reiterado de leis federais por Estado: intervenção **provocada**, com **um único legitimado** para a representação interventiva (**PGR**, art. 36, III).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001485975 · Gab D · p. 264):** não aplicação do mínimo em saúde/educação: na **União em Estado** (art. 34, VII, *e*) é **provocada** (PGR→STF); no **Estado em Município** (art. 35, III) é **espontânea**.
+> - **Câmara dos Deputados (2023 · Técnico · ID 4001492388 · Gab A · p. 265):** grave comprometimento da ordem pública e comoção grave: podem ensejar **intervenção federal ou estado de defesa** (e durante intervenção federal **não** se pode emendar a CF — art. 60, § 1º — mas o processo legislativo ordinário não para).
+> - **ALE-MA (2023 · Advogado · ID 4001385084 · Gab A · p. 266):** representação interventiva do PGR no STF por descumprimento de mínimo em saúde: a procedência pelo STF **vincula o Presidente da República** a decretar a intervenção (ou suspender o ato, art. 36, § 3º).
+> - **TCE-ES (2023 · Conselheiro Substituto · ID 4001334261 · Gab C · p. 267):** intervenção estadual espontânea em Município: apenas o 3º fundamento (não aplicação do mínimo em ensino/saúde, art. 35, III) cabe de forma espontânea.
+> - **Câmara dos Deputados (2023 · Consultor · ID 4001480578 · Gab E · p. 268):** V–V–F sobre intervenção como mecanismo excepcional de preservação do pacto federativo.
+> - **Senado Federal (2022 · Consultor · ID 4001250331 · Gab A · p. 271):** descumprimento do mínimo em educação/saúde: intervenção da **União em Estados/DF é provocada** (princípio sensível, art. 34, VII, *e*); do **Estado em Município é espontânea** (art. 35, III).
+> - **TCE-AM (2021 · Auditor · ID 4000816432 · Gab C · p. 272):** Município descumprindo reiteradamente ordens judiciais (art. 35, IV): exige **provimento de representação pelo TJ** e edição do decreto de intervenção pelo Governador.
+> - **Pref. Niterói (2018 · Auditor · ID 1793850480 · Gab C · p. 273):** grave comprometimento da ordem pública em Município de Estado: **União pode intervir no Estado** (art. 34, III), mas **Estado não pode intervir no Município** por esse motivo (rol taxativo do art. 35 não inclui ordem pública!).
+> - **MP-RJ (2016 · Analista · ID 569605059 · Gab B · p. 274):** descumprimento de decisão da **Justiça Estadual** pelo Estado: o interessado representa ao **TJ local**, que solicita ao **STF**, a quem compete **requisitar** a intervenção ao Presidente (art. 36, II).
+> - **DPE-RJ (2014 · Técnico · ID 1496981204 · Gab C · p. 275):** hipótese constitucional de intervenção estadual em Município: **não aplicação do mínimo da receita municipal na manutenção e desenvolvimento do ensino** (art. 35, III).
+> - **TJ-AM (2013 · adaptada · ID 4001345708 · Gab Certo · p. 276):** representação interventiva por descumprimento de ordem judicial (arts. 34, VI e 35, IV) tem natureza **político-administrativa** (STF).
+> - **Senado Federal (2008 · Advogado · ID 4000120979 · Gab C · p. 277):** corretas II e IV; errada I (decreto de intervenção é submetido ao **Congresso Nacional**, não ao Senado, em 24h — art. 36, § 1º).
 
 ## - Administração Pública (arts. 37 a 43);
 - [ ] status [dom:: 1] [peso:: 2]
@@ -3127,6 +3455,55 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > **Tema 897 (RE 852.475):** "São imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso tipificado na Lei de Improbidade Administrativa."
 > **Tema 899 (RE 636.886):** "É prescritível a pretensão de ressarcimento ao erário fundada em decisão de Tribunal de Contas."
 
+> [!example]- Questões FGV — Disposições gerais, princípios, teto e mandato eletivo, arts. 37 e 38 (PDF 11, cap. 11.10 — 47 questões FGV)
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001726208 · Gab D · p. 98):** corretos II e III (sindicalização e greve, art. 37, VI e VII); errado I (art. 39, § 9º veda incorporação de vantagens temporárias).
+> - **TRF-1 (2024 · Analista · ID 4001786976 · Gab B · p. 101):** lei estadual vinculando reajuste de cargos X/Y ao dos cargos W/Z: **inconstitucional** (vedada vinculação/equiparação remuneratória, art. 37, XIII).
+> - **TJ-MT (2024 · Técnico · ID 4001889083 · Gab E · p. 105):** princípio **implícito** (não expresso no art. 37, caput): **indisponibilidade do interesse público**.
+> - **TJ-AP (2024 · Analista · ID 4001566657 · Gab C · p. 105):** servidora efetiva eleita **Vereadora** com compatibilidade de horários: pode acumular e **recebe ambas as remunerações** (art. 38, III).
+> - **TJ-AP (2024 · Técnico · ID 4001566405 · Gab B · p. 113):** atuação com presteza e rendimento funcional com resultados satisfatórios: princípio da **eficiência**.
+> - **TJ-RJ (2024 · Residência · ID 4001592855 · Gab C · p. 118):** princípio não expresso no art. 37, caput, mas detalhado na LINDB (Lei 13.655/2018): **segurança jurídica**.
+> - **TJ-MS (2024 · Analista · ID 4001629185 · Gab E · p. 120):** verbas de deputados estaduais: **inconstitucionais** a "indenização de representação de gabinete" e pagamentos por **sessão extraordinária** (art. 57, § 7º).
+> - **TJ-SC (2024 · Técnico · ID 4001651495 · Gab C · p. 123):** princípios **implícitos** da Administração: **supremacia do interesse público e tutela da confiança**.
+> - **TJ-SC (2024 · Analista Adm · ID 4001652220 · Gab C · p. 124):** publicidade institucional (art. 37, § 1º): caráter informativo/educativo, **vedados nomes, símbolos ou imagens** que caracterizem promoção pessoal.
+> - **TJ-SC (2024 · Analista Adm · ID 4001653567 · Gab B · p. 126):** controle de estoque reduzindo compras e gasto financeiro: princípio da **eficiência**.
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486135 · Gab B · p. 131):** consultor efetivo eleito **Deputado Federal**: afasta-se do cargo efetivo, contando tempo de serviço para todos os efeitos, **exceto promoção por merecimento** (art. 38, I e IV).
+> - **Senado Federal (2008 · Advogado · ID 4000121060 · Gab E · p. 136):** **SV 13 (nepotismo)**: proíbe nomeação de cônjuge, companheiro ou parente até 3º grau da autoridade nomeante ou de servidor em direção/chefia/assessoramento na mesma pessoa jurídica.
+> - **SUDENE-PE (2013 · Analista · ID 1135967935 · Gab A · p. 137):** V–F–V sobre princípios do art. 37 (LIMPE; eficiência é obrigatória).
+> - **MEC (2009 · Analista · ID 4001458086 · Gab C · p. 138):** rol expresso do art. 37, caput: **legalidade, impessoalidade, moralidade, publicidade e eficiência**.
+> - **Senado Federal (2008 · Advogado · ID 4000121081 · Gab D · p. 140):** não integra os princípios expressos do art. 37: **irrevogabilidade**.
+> - **Simulado Fiscal FGV (2024 · Auditor Fiscal · ID 4001802936 · Gab D · p. 143):** servidor efetivo eleito Vereador que se afasta: tempo de serviço contado para todos os efeitos, **exceto promoção por merecimento** (art. 38, IV).
+> - **MP-RJ (2016 · Analista · ID 568155692 · Gab C · p. 144):** servidor do MP (não membro) eleito Vereador: **pode filiar-se e exercer**, recebendo ambas as remunerações se houver compatibilidade de horários.
+> - **DPE-RO (2015 · Analista · ID 966878105 · Gab C · p. 145):** servidor estadual eleito **Deputado Estadual**: afasta-se do cargo efetivo e aufere **apenas a remuneração do cargo eletivo** (art. 38, I).
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1639063995 · Gab A · p. 145):** literalidade do art. 38, IV: afastamento para mandato eletivo conta tempo para todos os efeitos, **exceto promoção por merecimento**.
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1642665825 · Gab E · p. 147):** fraude em licitação para favorecer amigo íntimo: violação à **impessoalidade**.
+> - **PC-RJ (2021 · Oficial · ID 4000949714 · Gab E · p. 149):** EC estadual fixando **subteto único** no subsídio dos Desembargadores do TJ (art. 37, § 12): **constitucional**, desde que **não alcance deputados estaduais**.
+> - **FUNARTE (2014 · Cenógrafo · ID 1029868357 · Gab C · p. 150):** princípios expressos do art. 37, caput: **LIMPE**.
+> - **Pref. Cuiabá (2014 · Auditor Fiscal · ID 4000314171 · Gab A · p. 151):** V–F–F: vedada vinculação remuneratória (art. 37, XIII); greve de servidor pode ser exercida (MI 670/708/712).
+> - **CGE-MA (2013 · Auditor do Estado · ID 1097744253 · Gab B · p. 154):** revisão geral anual (art. 37, X): por **lei geral**, sempre na mesma data e **sem distinção de índices**.
+> - **TCE-BA (2013 · Analista · ID 55285645 · Gab D · p. 156):** F–F–V sobre mandato eletivo (Vereador com compatibilidade não precisa se afastar).
+> - **SUDENE-PE (2013 · Analista · ID 1135938320 · Gab E · p. 161):** princípio mais diretamente vinculado à probidade administrativa: **moralidade**.
+> - **CM Salvador (2017 · Mesa Diretora · ID 231716585 · Gab D · p. 162):** servidor eleito Vereador com compatibilidade de horários: percebe vantagens do cargo efetivo **sem prejuízo da remuneração eletiva** (art. 38, III).
+> - **Simulado Fiscal FGV (2024 · Auditor Fiscal · ID 4001883437 · Gab C · p. 163):** servidor estadual eleito Deputado Estadual: exige apenas **afastamento**, nunca exoneração (art. 38, I).
+> - **ALE-RJ (2016 · Procurador · ID 35930262 · Gab A · p. 164):** CE usando montante de tributos pagos ao Estado como critério de proposta mais vantajosa em licitação: **inconstitucional** (viola isonomia e art. 37, XXI).
+> - **ALE-RJ (2016 · Procurador · ID 35978692 · Gab B · p. 165):** fixação de subteto único no Estado: exige **Emenda à Constituição Estadual** (não lei ordinária — art. 37, § 12).
+> - **TJ-SC (2018 · Oficial · ID 1656611744 · Gab A · p. 171):** lei estadual vinculando reajuste estadual a cargos federais similares: **inconstitucional** (art. 37, XIII).
+> - **CM Salvador (2017 · Legislativa · ID 232498236 · Gab A · p. 173):** servidora municipal eleita Deputada Federal: **afasta-se** do cargo municipal, sem receber sua remuneração (art. 38, I).
+> - **CM Salvador (2017 · Legislativa · ID 228856059 · Gab E · p. 174):** literalidade do art. 37, XVIII: a **administração fazendária e seus servidores fiscais** têm precedência sobre os demais setores, na forma da lei.
+> - **TCE-AM (2021 · Auditor · ID 4000816700 · Gab D · p. 176):** omissão na revisão geral anual (STF, Tema 19): Chefe do Executivo **deve justificar fundamentadamente** por que não propôs, afastando direito à indenização.
+> - **TCE-AM (2021 · Auditor · ID 4000816703 · Gab B · p. 177):** vencimento-base abaixo do mínimo fixado por decreto, mas remuneração total ≥ mínimo: **apenas vício de forma** (exige lei; SV 16 garante o **total da remuneração**).
+> - **TCE-AM (2021 · Auditor · ID 4000838342 · Gab C · p. 179):** carros de som com nome, foto e símbolo de campanha do Prefeito em inauguração: viola **impessoalidade** (art. 37, § 1º).
+> - **CGU (2021 · Auditor Federal · ID 4000998291 · Gab C · p. 182):** iniciativa da revisão geral anual é do **Governador**, sem gerar indenização, mas com dever de **declinar as razões** da não proposição (STF, Tema 19).
+> - **PC-RJ (2021 · Oficial · ID 4000963471 · Gab C · p. 183):** art. 37, § 16 (EC 109/2021): órgãos e entidades devem realizar **avaliação das políticas públicas**, com divulgação do objeto e dos resultados.
+> - **MP-GO (2022 · Analista · ID 4001032621 · Gab A · p. 185):** EC estadual permitindo promoção pessoal em divulgação de emendas parlamentares: **inconstitucional** (viola art. 37, § 1º).
+> - **TJ-SE (2023 · Técnico · ID 4001427723 · Gab B · p. 187):** ampliação da autonomia gerencial, orçamentária e financeira de órgão da Administração Direta: mediante **contrato de gestão** (art. 37, § 8º).
+> - **ALE-MA (2023 · Técnico RH · ID 4001385073 · Gab A · p. 193):** Administração só pode fazer o que a lei permite: **princípio da legalidade**.
+> - **ALE-MA (2023 · Advogado · ID 4001385112 · Gab A · p. 194):** princípios implícitos: **supremacia do interesse público e segurança jurídica**.
+> - **ALE-MA (2023 · Controlador · ID 4001386508 · Gab C · p. 195):** empresa pública pode ter autonomia gerencial, orçamentária e financeira ampliada mediante **contrato com metas de desempenho** (art. 37, § 8º).
+> - **TCE-ES (2023 · Conselheiro Substituto · ID 4001334262 · Gab A · p. 197):** revisão geral anual (STF, Tema 19): iniciativa do **Chefe do Executivo**, sem direito à indenização, mas com dever de fundamentação.
+> - **TCE-ES (2023 · Conselheiro Substituto · ID 4001334270 · Gab D · p. 198):** nomeação de marido de procuradora efetiva do TC para assessor de Conselheiro: **não é nepotismo** (SV 13), pois a esposa é servidora efetiva **sem poder de nomeação** nem cargo de chefia/direção/assessoramento.
+> - **TCE-ES (2023 · Conselheiro Substituto · ID 4001334273 · Gab E · p. 200):** Procurador do Estado eleito **Prefeito**: afasta-se do cargo e **pode optar pela remuneração** de Procurador (art. 38, II).
+> - **Pref. Niterói (2018 · Analista · ID 2096035330 · Gab E · p. 202):** EC estadual impondo subteto único do TJ também a **deputados estaduais e agentes municipais**: **parcialmente inconstitucional** (art. 37, § 12 exclui deputados estaduais e alcança só o Estado/DF).
+
 ### Dos Servidores Públicos (arts. 39 a 41 da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
 Resumo tec:
@@ -3267,6 +3644,23 @@ Resumo tec:
 > Em 2007, o STF havia deferido medida cautelar na **ADI 2.135** para suspender, por aparente vício formal, a redação dada pela **EC 19/1998** ao *caput* do **art. 39 da CF/88** (que extinguia a obrigatoriedade do Regime Jurídico Único — RJU — e criava os conselhos de política de administração e remuneração de pessoal). Contudo, no **julgamento definitivo de mérito da ADI 2.135 (concluído em novembro de 2024)**, o Plenário do STF **julgou IMPROCEDENTE a ação (revogando a liminar de 2007)** e declarou **CONSTITUCIONAL a redação dada pela EC 19/1998 ao art. 39, *caput*, da CF/88** (modulando os efeitos para preservar os vínculos anteriores)!
 > - **Como responder na prova:** **(1) Redação constitucional vigente do art. 39, *caput* (EC 19/1998, validada pelo mérito da ADI 2.135):** *"A União, os Estados, o Distrito Federal e os Municípios instituirão conselho de política de administração e remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes"* — **não há mais obrigatoriedade constitucional de Regime Jurídico Único (RJU)** para novas contratações na Administração direta, autárquica e fundacional (desde que previsto em lei do ente e respeitado o concurso público); **(2) Se a questão cobrar expressamente o texto originário de 1988 ou a antiga cautelar da ADI 2.135:** mencionava a instituição de *"regime jurídico único e planos de carreira para os servidores da administração pública direta, das autarquias e das fundações públicas"*. *(10. Aula 05 - Administração Pública, pp. 29–31)*
 
+> [!example]- Questões FGV — Servidores públicos: regime, subsídio, incorporação e estabilidade, arts. 39 e 41 (PDF 11, cap. 11.10 — 15 questões FGV)
+> - **TRF-1 (2024 · Técnico · ID 4001782374 · Gab D · p. 103):** incorporação de função de confiança ou cargo em comissão à remuneração permanente: **vedada** tanto para efetivos quanto para comissionados (art. 39, § 9º, EC 103/2019).
+> - **TCE-GO (2024 · Analista de Controle Externo · ID 4001662769 · Gab E · p. 109):** extensão de **subsídio** a servidores organizados em carreira (art. 39, § 8º): possível, mas **veda adicional por tempo de serviço** (parcela única, § 4º).
+> - **TCE-GO (2024 · Analista de Controle Externo · ID 4001662781 · Gab E · p. 110):** o subsídio em parcela única **não abarca parcelas indenizatórias** previstas em lei (art. 37, § 11).
+> - **TJ-AP (2024 · Técnico · ID 4001566404 · Gab E · p. 111):** servidor efetivo com 2 anos de exercício **ainda não é estável** (exige **3 anos** + avaliação especial, art. 41); empregado de EP econômica não adquire estabilidade do art. 41.
+> - **TJ-AP (2024 · Analista · ID 4001566665 · Gab E · p. 114):** servidor em estágio probatório (ainda não estável) demitido: **contraditório e ampla defesa são indispensáveis** mesmo antes da estabilidade.
+> - **TJ-SC (2024 · Técnico · ID 4001651493 · Gab A · p. 122):** 3 anos de efetivo exercício + avaliação especial por comissão em cargo efetivo concursado: **estabilidade** (art. 41).
+> - **RFB (2023 · Analista Tributário · ID 4001335595 · Gab A · p. 138):** incorporação de vantagem de cargo em comissão exercido por 10 anos à remuneração do cargo efetivo: **expressamente vedada** (art. 39, § 9º, EC 103/2019).
+> - **MEC (2009 · Analista · ID 4001419382 · Gab D · p. 139):** incorreta: a avaliação especial de desempenho por comissão é **obrigatória** (não facultativa) para adquirir estabilidade (art. 41, § 4º).
+> - **Senado Federal (2008 · Técnico · ID 4000651813 · Gab B · p. 141):** não consta do rol estendido aos servidores pelo art. 39, § 3º: **adicional de atividades penosas, insalubres ou perigosas** (inciso XXIII).
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1640059854 · Gab A · p. 147):** extinção de cargo de servidor estável: fica em **disponibilidade**, com remuneração **proporcional ao tempo de serviço**, até adequado aproveitamento (art. 41, § 3º).
+> - **TCE-ES (2022 · Auditor de Controle Externo · ID 4001328415 · Gab C · p. 151):** regime jurídico estatutário (art. 39): compatível com a Administração **direta e indireta (autarquias e fundações públicas)**.
+> - **SUDENE-PE (2013 · Analista · ID 1158183655 · Gab A · p. 161):** requisito constitucional para promoção na carreira (art. 39, § 2º): participação em **cursos de aperfeiçoamento em escolas de governo**.
+> - **TJDFT (2022 · Oficial de Justiça · ID 4001070716 · Gab C · p. 184):** alteração de gratificações de servidores: não há direito adquirido a regime jurídico, mas a lei é **parcialmente inconstitucional** na parte que reduz o **total dos vencimentos** (irredutibilidade, art. 37, XV).
+> - **TJDFT (2022 · Analista · ID 4001064080 · Gab A · p. 185):** lei estadual autorizando incorporação de função de confiança/cargo em comissão ao cargo efetivo: **inconstitucional** (art. 39, § 9º).
+> - **ALE-MA (2023 · Consultor · ID 4001384623 · Gab C · p. 192):** subsídio estendido a servidores de carreira (art. 39, § 8º): **constitucional**, vedado acréscimo de outra parcela remuneratória à parcela única.
+
 #### Art. 40 da CF/1988 (regime próprio de previdência social, RPPS)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -3381,10 +3775,31 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 > - Atuário de entidade fechada de previdência complementar que toma posse no TCE-ES em 2022, aos 50 anos: <mark>pode se aposentar voluntariamente aos 65</mark>, cumpridos os demais requisitos (gab. A). Distratores: continuar no RGPS por ser atividade técnica (vai para o regime próprio); contar o tempo na entidade fechada como serviço público (é atividade privada); exigir que ele prove os recolhimentos do ex-empregador (a obrigação é do empregador); inconstitucionalidade automática de ajuste local sem a lei complementar federal.
 
 
+> [!example]- Questões FGV — RPPS e aposentadoria do servidor, art. 40 (PDF 11, cap. 11.10 — 9 questões FGV)
+> - **PC-MG (2025 · Delegado · ID 4001946056 · Gab E · p. 86):** literalidade do art. 40, § 22 (EC 103/2019): **vedada a instituição de novos RPPS**; LC federal estabelecerá normas gerais para os já existentes.
+> - **Câmara dos Deputados (2023 · Técnico · ID 4001492389 · Gab B · p. 132):** agente socioeducativa estadual: embora não integre a segurança pública do art. 144, pode ter aposentadoria especial por **LC do próprio Estado** (art. 40, § 4º-C — risco/agentes químicos, físicos ou biológicos).
+> - **CGE-SC (2023 · Auditor do Estado · ID 4001321380 · Gab E · p. 134):** idade mínima de aposentadoria voluntária no RPPS (art. 40, § 1º, III, EC 103/2019): na **União, 62 anos (mulher) e 65 anos (homem)**; nos Estados/DF/Municípios, conforme **emenda às respectivas CE/LOM**.
+> - **ALE-RJ (2016 · Procurador · ID 36411965 · Gab D · p. 165):** **paridade** entre ativos e inativos: prevista apenas em **regras de transição** (EC 41/2003 e EC 47/2005), passível de alteração por emenda constitucional.
+> - **ALE-RJ (2016 · Procurador · ID 36438739 · Gab B · p. 166):** servidor que completa requisitos para aposentadoria voluntária e permanece na ativa faz jus ao **abono de permanência** (art. 40, § 19).
+> - **CGU (2021 · Técnico Federal · ID 4001000063 · Gab C · p. 175):** aposentadoria por **incapacidade permanente** (art. 40, § 1º, I, EC 103/2019): concedida no cargo em que estiver investido, **desde que insuscetível de readaptação**.
+> - **SEFAZ-AM (2022 · Auditor Fiscal · ID 4001040592 · Gab A · p. 181):** acumulação de **remuneração de ativa + pensão por morte** de cônjuge servidor: o teto constitucional incide sobre o **somatório** de ambas (STF — ⚠️ atenção: na EC 103/2019 e Tema 359/STF, pensão por morte + remuneração sofre redutor/teto conforme a tese cobrada na prova).
+> - **PC-AM (2022 · Delegado · ID 4001007115 · Gab E · p. 186):** LC estadual de 2021 garantindo **paridade e integralidade** a policiais civis: **inconstitucional** — a CF atual assegura apenas o **reajustamento para preservar o valor real** (art. 40, § 8º).
+> - **TJ-SE (2023 · Técnico · ID 4001427726 · Gab B · p. 188):** aposentadoria especial de servidor **pessoa com deficiência** (art. 40, § 4º-A): estabelecida em **lei complementar do respectivo ente** federativo.
+
 ### Organização da Administração Pública (Direta e Indireta)
 - [ ] status [dom:: 2] [peso:: 2]
 - Administração Direta: órgãos públicos, sem personalidade jurídica, atuando junto aos entes políticos — centralização.
 - Administração Indireta: entidades administrativas, com personalidade jurídica — descentralização. Autarquias e fundações públicas de direito público, criadas por lei, pessoas jurídicas de direito público; fundações públicas também podem ter personalidade de direito privado, quando autorizadas por lei. Empresas públicas: pessoas jurídicas de direito privado, autorizadas por lei, capital 100% público, exercem atividade econômica (algumas prestam serviço público). Sociedades de economia mista: pessoas jurídicas de direito privado, autorizadas por lei, capital majoritariamente público, exercem atividade econômica.
+
+> [!example]- Questões FGV — Organização da Administração Direta e Indireta (PDF 11, cap. 11.10 — 8 questões FGV)
+> - **TCE-RR (2025 · Auditor Substituto · ID 4001947440 · Gab B · p. 83):** SEM estatal, subsidiária integral e controlada: **todas** sujeitam-se à **fiscalização do TC** e à exigência de **concurso público** (art. 37, II).
+> - **CAGE-RS (2025 · Auditor do Estado · ID 4001928537 · Gab E · p. 84):** Fundação estatal: pode ter personalidade de **direito público ou de direito privado**, conforme a lei de criação ou autorização (art. 37, XIX).
+> - **PC-MG (2025 · Investigador · ID 4001942947 · Gab A · p. 87):** Polícia Civil: **órgão público** integrante da **Administração Direta**, fruto de **desconcentração**.
+> - **STN (2024 · Auditor Federal · ID 4001684339 · Gab B · p. 93):** criação de subsidiária integral dispensa autorização legislativa? **Inconstitucional** — art. 37, XX exige **autorização legislativa** para criação de subsidiárias.
+> - **TCU (2021 · Auditor Federal · ID 4000990950 · Gab C · p. 115):** teto constitucional em estatais (art. 37, § 9º): aplica-se **somente** às EP/SEM que **recebem recursos públicos para pagamento de despesas de pessoal ou de custeio em geral** (itens III e IV).
+> - **Pref. Rio de Janeiro (2023 · Fiscal de Rendas · ID 4001395744 · Gab C · p. 128):** EP e SEM nas quais o ente detém maioria do capital votante integram a **Administração Indireta** (órgãos da Direta não têm personalidade jurídica).
+> - **RFB (2023 · Auditor Fiscal · ID 4001336321 · Gab E · p. 130):** SEM municipal prestadora de **serviço público típico em regime não concorrencial**: **constitucional** a extensão de prerrogativas de regime de direito público (STF).
+> - **TJ-AL (2017 · Técnico · ID 59150746 · Gab A · p. 169):** entidades da Administração Indireta com personalidade de **direito público**: **autarquias** (EP e SEM são de direito privado).
 
 ### Agentes Públicos e Concurso Público (art. 37)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
@@ -3409,6 +3824,26 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 > **Como cobrou:** jurisprudência — Promoção na carreira × ascensão a outra carreira; a certa é "(C) A promoção de Antônio foi regular, enquanto a de Maria foi irregular."
 > **Lastro:** PDF p. 7 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q29]]
 
+> [!example]- Questões FGV — Agentes públicos, concurso, cargos em comissão e funções de confiança (PDF 11, cap. 11.10 — 18 questões FGV)
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001726032 · Gab D · p. 90):** cargos em comissão (STF, Tema 1.010): **não podem ser em número superior** (desproporcional) ao dos cargos efetivos do ente.
+> - **PM-SP (2024 · Soldado · ID 4001698542 · Gab A · p. 92):** servidora efetiva pode ocupar **função de confiança ou cargo em comissão** (já servidor aposentado ou particular sem vínculo não pode ocupar função de confiança, art. 37, V).
+> - **TCE-GO (2024 · Analista de Controle Externo · ID 4001661949 · Gab E · p. 107):** pedido de remarcação de prova de concurso por **motivo religioso** (STF, Tema 386): pode ser acolhido se preservada a **igualdade** entre candidatos e **sem ônus desproporcional** à Administração.
+> - **OAB IV (2011 · Exame · ID 4000488559 · Gab A · p. 129):** funções de confiança e cargos em comissão destinam-se **apenas às atribuições de direção, chefia e assessoramento** (art. 37, V).
+> - **IBGE (2016 · Analista · ID 1691489648 · Gab D · p. 142):** literalidade do art. 37, V: **funções de confiança** são exercidas **exclusivamente por servidores ocupantes de cargo efetivo**.
+> - **MRE (2015 · Oficial de Chancelaria · ID 1540505888 · Gab B · p. 142):** criação de cargos em comissão para atividades **típicas de engenheiro** (técnicas/burocráticas): **inconstitucional** (art. 37, V).
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1533949332 · Gab A · p. 148):** **SV 44**: **somente a lei** (não apenas o edital) pode exigir **exame psicotécnico** em concurso público.
+> - **DPE-RJ (2014 · Técnico Superior · ID 1507675246 · Gab B · p. 154):** exceção ao concurso público: nomeação para **cargo em comissão** declarado em lei de livre nomeação e exoneração (art. 37, II).
+> - **MP-MS (2013 · Analista · ID 1595139002 · Gab E · p. 160):** só II correta (art. 37, II); errada I (cargos públicos são acessíveis também a **estrangeiros, na forma da lei**, art. 37, I).
+> - **SEFIN-RO (2017 · Contador · ID 50845438 · Gab A · p. 163):** nomeação de amigo sem vínculo efetivo para **função de confiança**: **incorreta**, pois função de confiança é privativa de servidor efetivo (art. 37, V).
+> - **COMPESA-PE (2016 · Advogado · ID 230816663 · Gab C · p. 166):** cláusulas de edital de concurso (inclusive psicotécnico sem lei — **SV 44**): todas as três cláusulas inconstitucionais.
+> - **Pref. Paulínia (2016 · Procurador · ID 1507265070 · Gab B · p. 167):** transposição/reestruturação para cargo de escolaridade diversa sem concurso: **inconstitucional** (afronta art. 37, II e **SV 43**).
+> - **IBGE (2016 · Analista · ID 1691095464 · Gab E · p. 168):** literalidade do art. 37, IV: durante o prazo improrrogável do edital, o aprovado tem **prioridade de convocação sobre novos concursados**.
+> - **TJ-SC (2018 · Oficial · ID 1628202706 · Gab B · p. 172):** ocupante de função de confiança no TJ é **necessariamente servidor ocupante de cargo efetivo** (art. 37, V).
+> - **MP-AL (2018 · Técnico · ID 62088746 · Gab E · p. 173):** Prefeito nomeando particulares para **funções de confiança**: **irregular** (privativas de servidores efetivos, art. 37, V).
+> - **PM-RJ (2021 · Oficial · ID 4000836570 · Gab E · p. 178):** eliminação de candidato por **tatuagem** (STF, Tema 838): ilegal — editais **não podem restringir tatuagens**, salvo conteúdo que viole valores constitucionais.
+> - **Pref. Rio de Janeiro (2023 · Fiscal de Rendas · ID 4001395760 · Gab D · p. 190):** transposição de agentes fiscais para carreira unificada com **requisitos distintos do provimento originário**: **inconstitucional** (SV 43 / art. 37, II).
+> - **DPE-RJ (2018 · Técnico Superior · ID 4000754228 · Gab B · p. 200):** empresário sem vínculo efetivo convidado por Prefeito para chefiar repartição: **somente pode ocupar cargo em comissão** (não função de confiança).
+
 ### Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 - A vedação de acumulação remunerada estende-se a toda a Administração Direta e Indireta (autarquias, fundações, empresas públicas, sociedades de economia mista), abrangendo cargos, empregos e funções.
@@ -3427,6 +3862,18 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 > **O padrão:** a FCC cobrou a redação nova do art. 37, XVI, "b", e cruzou com o subteto municipal (padrão de 1 prova, não confirmado)
 > **A armadilha:** (C) "lícita, desde que o outro cargo seja de natureza técnico-científica" e (D) "observados… o subsídio dos Ministros do Supremo"
 > **Como resolver:** EC 138/2025: professor + outro de qualquer natureza; teto no Município = subsídio do Prefeito (art. 37, XI)
+
+> [!example]- Questões FGV — Acumulação remunerada de cargos, empregos e funções, art. 37, XVI e XVII (PDF 11, cap. 11.10 — 10 questões FGV)
+> - **TRF-1 (2024 · Analista · ID 4001787887 · Gab A · p. 99):** emprego em SEM econômica não dependente + outro cargo técnico: **vedada a acumulação** de dois cargos técnicos (a vedação alcança SEM mesmo não dependente, art. 37, XVII).
+> - **TRF-1 (2024 · Técnico · ID 4001782762 · Gab B · p. 102):** técnico judiciário ou empregado público + cargo/emprego de advogado público: **vedada a acumulação** (não se enquadra nas exceções do art. 37, XVI).
+> - **TJ-SC (2024 · Analista Jurídico · ID 4001652263 · Gab D · p. 125):** **vedada** acumulação de cargo efetivo burocrático/administrativo com emprego público semelhante (art. 37, XVI e XVII).
+> - **Senado Federal (2008 · Técnico · ID 4001378995 · Gab C · p. 135):** exceção aos direitos dos servidores: **não** existe acumulação livre de "quaisquer cargos" só por compatibilidade de horários.
+> - **PC-RJ (2008 · Oficial · ID 844257265 · Gab E · p. 141):** acumulação lícita de **1 cargo de professor + 1 técnico/científico** (hoje ampliado pela EC 138/2025 para **outro de qualquer natureza**), com teto estadual do Governador (Executivo).
+> - **MP-RJ (2016 · Técnico · ID 574393189 · Gab B · p. 144):** servidor efetivo do MP + cargo em comissão em outro Poder (Judiciário) simultaneamente: **vedada a acumulação remunerada**.
+> - **Pref. Recife (2014 · Auditor do Tesouro · ID 430234357 · Gab B · p. 153):** acumulação lícita: **professor universitário federal + pesquisador estadual**, com compatibilidade de horários (art. 37, XVI, *b*).
+> - **TJ-SC (2018 · Arquiteto · ID 1660250808 · Gab D · p. 170):** **vedada** a acumulação de **dois cargos públicos de natureza técnica** (art. 37, XVI).
+> - **ALE-MA (2023 · Consultor · ID 4001384626 · Gab D · p. 171):** oficial médica da PM + médica municipal (EC 101/2019, art. 42, § 3º): **pode acumular**, com **prevalência da atividade militar**, e o teto incide **isoladamente** sobre cada cargo (STF, Temas 377 e 384).
+> - **DPE-RJ (2018 · Técnico Superior · ID 62128949 · Gab C · p. 201):** técnica de nível superior (Psicologia) pode acumular seu cargo com **outro de professor**, havendo compatibilidade de horários (art. 37, XVI, *b*).
 
 ### Responsabilidade Civil do Estado (art. 37, § 6º)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -3456,6 +3903,18 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 > **A ideia em uma frase:** **(1)** na responsabilidade civil do art. 37, § 6º, a vítima **NÃO pode processar diretamente o servidor público** (nem em litisconsórcio com o Estado), devendo processar **apenas o Estado ou a concessionária** (**Teoria da Dupla Garantia — Tema 940**); **(2)** no art. 37, § 5º, **só é imprescritível** o ressarcimento ao erário decorrente de **ato DOLOSO tipificado na Lei de Improbidade Administrativa (Tema 897)** — ilícito civil (Tema 666) e acórdão de Tribunal de Contas (Tema 899) **prescrevem**!; e **(3)** no art. 37, XVI, *b* (**EC 138/2025**), o cargo de professor acumula com **outro de QUALQUER NATUREZA** (não precisa mais ser técnico ou científico!), incidindo o teto remuneratório sobre **cada vínculo isoladamente** (Temas 377 e 384).
 >
 > **O erro clássico:** afirmar que a vítima pode escolher entre processar o Estado (objetivamente) ou o agente público causador do dano (subjetivamente) — o STF vedou a ação direta contra o agente público no **Tema 940** —, ou dizer que a concessionária de serviço público responde subjetivamente perante terceiros não usuários (ela responde **objetivamente** tanto perante usuários quanto perante não usuários — **Tema 130**).
+
+> [!example]- Questões FGV — Responsabilidade civil do Estado, art. 37, § 6º (PDF 11, cap. 11.10 — 10 questões FGV)
+> - **PC-MG (2025 · Delegado · ID 4001946029 · Gab E · p. 88):** vítima baleada em operação policial com **perícia inconclusiva** sobre a origem do disparo (STF, Tema 1.237): **Estado responde objetivamente** (teoria do risco administrativo).
+> - **TRF-1 (2024 · Analista · ID 4001786960 · Gab D · p. 89):** **STF, Tema 940**: o **agente causador do dano não tem legitimidade** para figurar no polo passivo da ação indenizatória (tese da dupla garantia — ação só contra o Estado).
+> - **PM-RJ (2024 · Oficial · ID 4001691957 · Gab D · p. 91):** crime praticado por **preso foragido** meses depois da fuga (STF, Tema 362): **não cabe** responsabilização do Estado por **ausência de nexo causal direto e imediato**.
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001719290 · Gab C · p. 95):** teoria do risco administrativo: **excludente** = fato exclusivo de terceiro; **atenuante** = culpa concorrente da vítima.
+> - **TJ-SE (2023 · Analista · ID 4001423459 · Gab B · p. 100):** concessionária de energia elétrica causando dano a terceiro: responde **objetivamente** (sem provar culpa do motorista), admitindo-se **culpa exclusiva da vítima** como excludente.
+> - **TJ-AP (2024 · Analista · ID 4001566666 · Gab D · p. 116):** teoria adotada no art. 37, § 6º: **risco administrativo** (responsabilidade objetiva que admite excludentes do nexo causal).
+> - **TJ-RJ (2024 · Residência · ID 4001644253 · Gab B · p. 119):** dano doloso causado por servidor nessa qualidade: Estado responde sob a **teoria do risco administrativo** (com regresso contra o servidor).
+> - **TCE-ES (2023 · Conselheiro Substituto · ID 4001334305 · Gab A · p. 155):** agente de fiscalização de TCE agride moralmente servidor municipal em auditoria: ação **corretamente ajuizada em face do Estado** (TCE é órgão estadual, art. 37, § 6º).
+> - **PM-RJ (2021 · Oficial · ID 4000836605 · Gab D · p. 178):** agressão por servidor no exercício da função (STF, Tema 940): ação **somente contra o Estado**, sendo o servidor **parte ilegítima** no polo passivo.
+> - **TJ-SE (2023 · Técnico · ID 4001427741 · Gab D · p. 189):** agente conduzindo viatura em excesso de velocidade colide com particular: Estado responde **civil e objetivamente** (teoria do risco administrativo).
 
 # Bloco C:
 
@@ -3611,6 +4070,17 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 - Avaliar a funcionalidade do Sistema Tributário Nacional.
 #dica/vespera
     
+> [!example]- Questões FGV — Congresso Nacional, atribuições, Câmara e Senado, arts. 44 a 52 (PDF 12 — 9 questões FGV)
+> - **PC-AP (2010 · Delegado · ID 4001379116 · Gab B · p. 84):** incorreta: deliberações das Casas e Comissões exigem maioria de votos, **presente a maioria absoluta de seus membros** (art. 47 — e não "qualquer quantidade").
+> - **TJ-SC (2018 · Analista Jurídico · ID 1603815423 · Gab D · p. 77):** comissão parlamentar convocando Governador e Secretário de Estado (art. 50): **só válida quanto ao Secretário** (não pode convocar o Chefe do Executivo).
+> - **SEGEP-MA (2013 · Agente Penitenciário · ID 1812834124 · Gab B · p. 90):** exceção às atribuições do Congresso (art. 49): **decretar o estado de sítio** é privativo do Presidente da República (ao Congresso cabe **autorizar**, art. 49, IV).
+> - **Senado Federal (2008 · Advogado · ID 4000120887 · Gab B · p. 90):** dispensa sanção presidencial (art. 49, I — decreto legislativo): resolver definitivamente sobre **tratados, acordos ou atos internacionais que acarretem encargos ou compromissos gravosos**.
+> - **MP-MS (2013 · Analista · ID 1251026839 · Gab B · p. 93):** competência exclusiva do Congresso (art. 49, III): autorizar ausência do Presidente e Vice do País quando exceder **15 dias**.
+> - **Senado Federal (2011 · Técnico · ID 4000656909 · Gab D · p. 95):** **não** compete à Câmara (é privativo do **Senado**, art. 52, XI): aprovar por maioria absoluta e voto secreto a exoneração de ofício do PGR.
+> - **PM-RJ (2021 · Oficial · ID 4000836664 · Gab A · p. 75):** condenação do Presidente no Senado por crime de responsabilidade (art. 52, p.ú.): perda do cargo com **inabilitação** por 8 anos para o exercício de função pública.
+> - **Senado Federal (2011 · Técnico · ID 4000656873 · Gab B · p. 89):** competência privativa do Senado (art. 52, VII): dispor sobre **limites globais e condições para operações de crédito externo e interno** da União, Estados, DF e Municípios.
+> - **Senado Federal (2008 · Advogado · ID 4000121241 · Gab E · p. 92):** todas corretas sobre composição e competência privativa do Senado Federal (art. 52, I — crimes de responsabilidade do Presidente, Vice, Ministros e Comandantes).
+
 ### - Dos Deputados e Senadores (arts. 53 a 56 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/400?indice=1&materia=1951)
@@ -3646,6 +4116,19 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > **Renúncia sob suspeita (§ 4º):** se o parlamentar renuncia depois de já estar em processo que pode levar à perda do mandato, a renúncia **não produz efeito imediato** — fica suspensa até a Casa concluir o julgamento (evita "renunciar pra escapar" da sanção formal, embora o mandato já se perca de todo jeito).
 
 **Não perde o mandato (art. 56):** o Deputado/Senador investido em **<mark style="background:rgba(255,0,0,0.25)">Ministro de Estado</mark>, Governador de Território, Secretário de Estado/DF/Território/Prefeitura de Capital ou chefe de missão diplomática temporária**, nem quem estiver **licenciado por doença ou para tratar de interesse particular sem remuneração, até 120 dias por sessão legislativa** — nesses casos o suplente é convocado (§ 1º), e havendo vaga sem suplente com mais de 15 meses até o fim do mandato, faz-se **nova eleição** (§ 2º).
+
+> [!example]- Questões FGV — Estatuto dos congressistas e imunidades parlamentares, arts. 53 a 56 (PDF 12 — 11 questões FGV)
+> - **TJDFT (2022 · Oficial de Justiça · ID 4001070719 · Gab B · p. 72):** deputado estadual entrevistado sobre organização criminosa: **não é obrigado a testemunhar** sobre informações recebidas/prestadas em razão do mandato nem sobre **quem as confiou** (art. 53, § 6º).
+> - **PC-AM (2022 · Delegado · ID 4001006394 · Gab D · p. 72):** deputado federal em flagrante: **só pode ser preso em flagrante de crime inafiançável** (autos remetidos em 24h à Casa); o processo penal **independe de autorização prévia** da Casa (art. 53, §§ 2º e 3º).
+> - **TCE-AM (2021 · Auditor · ID 4000816458 · Gab E · p. 73):** vereadora ofendendo Prefeito em visita a Brasília: **pode ser responsabilizada**, pois a imunidade material do vereador vale **apenas na circunscrição do Município** (art. 29, VIII).
+> - **PC-RJ (2021 · Oficial · ID 4000949707 · Gab B · p. 75):** denúncia contra deputado federal no STF por crime após diplomação: **dispensa autorização** da Câmara para recebimento, mas esta pode **sustar o andamento** da ação (art. 53, § 3º).
+> - **MP-AL (2018 · Técnico · ID 62087577 · Gab E · p. 77):** vereador ofendendo Promotor em rádio da capital (fora do Município, retaliação pessoal): **não tem imunidade material** (falta nexo com o mandato e circunscrição municipal).
+> - **CM Salvador (2017 · Legislativa · ID 2024969826 · Gab D · p. 78):** dois vereadores criticam Prefeito — um no Município e outro fora: **só quem atuou fora da circunscrição** pode ser responsabilizado (art. 29, VIII).
+> - **ALE-RJ (2016 · Especialista · ID 1640301988 · Gab A · p. 78):** deputado estadual em discurso na Assembleia (art. 27, § 1º c/c art. 53): **inviolável civil e penalmente** por opiniões, palavras e votos ligados ao mandato.
+> - **Senado Federal (2008 · Advogado · ID 4000121212 · Gab B · p. 91):** imunidade material (art. 53, caput): cobre opiniões, palavras e votos **dentro ou fora do parlamento**, desde que haja **conexão com o exercício do mandato**.
+> - **OAB XII (2013 · Exame · ID 4000701455 · Gab C · p. 93):** recebida denúncia contra deputado por crime após a diplomação, o STF dá ciência à Câmara, que pode **sustar o andamento** pelo voto da maioria de seus membros (art. 53, § 3º).
+> - **SEGEP-MA (2012 · Delegado · ID 1501443927 · Gab C · p. 94):** deputado escrevendo crítica literária em jornal: **não há imunidade parlamentar** (sem nexo com o mandato), mas incabível dano moral pela **livre manifestação do pensamento**.
+> - **SEFAZ-RJ (2011 · Analista · ID 34253148 · Gab E · p. 95):** deputado federal preso em flagrante de crime inafiançável: autos remetidos em 24h à **Câmara dos Deputados** (art. 53, § 2º).
 
 ### - Das Reuniões (art. 57 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -3693,6 +4176,270 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: a Comissão Mista do art. 166, § 1º (que aparece no art. 72 fiscalizando despesa não autorizada) é distinta das comissões do art. 58 — vale reler os dois em conjunto para não confundir "Comissão Mista Permanente de Orçamento" com "comissão parlamentar" genérica.
 > - [[P1 - Direito Constitucional#- Poder Executivo (arts. 76 a 91);]]: a convocação extraordinária do § 6º, II, e a MP que entra automaticamente na pauta (§ 8º) se conectam com o regime de Medidas Provisórias tratado no Poder Executivo.
+
+> [!example]- Questões FGV — Comissões parlamentares e CPIs, art. 58 (PDF 12 — 12 questões FGV)
+> - **TJDFT (2022 · Analista · ID 4001069879 · Gab A · p. 69):** comissão permanente de orçamento (art. 58, § 2º): apenas o item 3 compatível com suas atribuições constitucionais.
+> - **CGU (2021 · Auditor Federal · ID 4000998288 · Gab D · p. 71):** preenchidos os 3 requisitos do art. 58, § 3º (1/3, fato determinado, prazo certo), a **CPI é direito da minoria** e não pode ser obstada pela maioria ou pela Mesa (STF).
+> - **TCE-RJ (2015 · Auditor · ID 48326966 · Gab A · p. 79):** CPI tem poderes de investigação próprios de autoridade judicial, podendo determinar, fundamentadamente, a **quebra de sigilo telefônico** (registros de ligações — não interceptação).
+> - **Pref. Niterói (2015 · Fiscal de Tributos · ID 2379468669 · Gab A · p. 80):** poderes da CPI (itens 2 e 5 corretos): pode quebrar sigilo bancário/fiscal/telefônico fundamentadamente, mas **não pode convocar o Presidente da República** nem decretar busca domiciliar/interceptação.
+> - **TJ-PI (2015 · Oficial de Justiça · ID 1619833717 · Gab B · p. 81):** CPI **não pode investigar atos tipicamente jurisdicionais** de juízes (separação dos Poderes — STF).
+> - **Senado Federal (2008 · Advogado · ID 4000121179 · Gab A · p. 81):** CPI pode ordenar quebra de **sigilo bancário, fiscal e telefônico**, desde que por **decisão fundamentada**.
+> - **SEGEP-MA (2012 · Delegado · ID 1501543526 · Gab B · p. 82):** CPI criada regularmente **não pode levantar segredo de justiça** decretado por autoridade judicial (reserva de jurisdição).
+> - **TJ-AM (2013 · Juiz Substituto · ID 4001379115 · Gab Errado · p. 83):** errado: CPI quebra sigilo fiscal/bancário/telefônico, mas **não pode decretar busca e apreensão domiciliar** (reserva de jurisdição).
+> - **DPE-RJ (2014 · Técnico Superior · ID 1500615151 · Gab D · p. 86):** CPI pode quebrar sigilo fiscal e bancário, mas **interceptação telefônica** depende de **ordem judicial** (art. 5º, XII).
+> - **INEA-RJ (2013 · Advogado · ID 1531934382 · Gab D · p. 86):** o **dever de comparecer** perante CPI decorre naturalmente do seu poder investigativo (podendo convocar testemunhas e investigados).
+> - **AL-MT (2013 · Procurador · ID 934036647 · Gab D · p. 87):** quebra de sigilo bancário por CPI exige **aprovação da maioria absoluta** dos membros da comissão (STF) e fundamentação; criação de CPI não se submete a recurso ao Plenário.
+> - **CONDER-BA (2013 · Advogado · ID 1457279332 · Gab D · p. 88):** F–F–F: CPI **não** pode convocar magistrado para explicar ato jurisdicional nem violar o direito ao silêncio do investigado.
+
+### Processo Legislativo Ordinário, Leis Complementares, Iniciativa e Veto (arts. 59, 61 e 63 a 69)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Espécies normativas (art. 59):** emendas à Constituição, leis complementares, leis ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções *(PDF 13, pp. 3–6)*. **Não há hierarquia** entre lei complementar e lei ordinária (diferença de campo material reservado pela CF e de quórum: **LC = maioria absoluta**, art. 69; **LO = maioria simples/relativa**, art. 47).
+- **Iniciativa legislativa (art. 61):**
+  - **Geral/comum:** qualquer membro ou Comissão da Câmara, do Senado ou do Congresso, Presidente da República, STF, Tribunais Superiores, PGR e cidadãos (inclusive **matéria tributária**, que **não** é privativa do Executivo — STF).
+  - **Privativa do Presidente da República (art. 61, § 1º):** efetivo das Forças Armadas; criação de cargos/funções/empregos na Administração direta e autárquica ou aumento de remuneração; servidores públicos da União e Territórios (regime jurídico, provimento, estabilidade, aposentadoria); organização do MP/DPU e normas gerais de MP/DPE; criação e extinção de Ministérios e órgãos da Administração Pública (observado art. 84, VI); militares das Forças Armadas. ⚠️ **Sanção NÃO convalida vício de iniciativa** (STF).
+  - **Iniciativa popular (art. 61, § 2º):** apresentada à **Câmara dos Deputados**, subscrita por no mínimo **1% do eleitorado nacional**, distribuído em pelo menos **5 Estados**, com não menos de **0,3%** dos eleitores em cada um (nos Municípios: **5% do eleitorado**, art. 29, XIII).
+- **Emendas parlamentares em projetos de iniciativa reservada (art. 63):** **não é admitido aumento da despesa prevista** nos projetos de iniciativa exclusiva do Presidente (ressalvadas leis orçamentárias, art. 166, §§ 3º e 4º) e nos de organização administrativa da Câmara, do Senado e dos Tribunais federais; além disso, o STF exige **pertinência temática** *(PDF 13, pp. 18–22)*.
+- **Casa iniciadora e regime de urgência (arts. 64 e 65):** projetos do Presidente, STF e Tribunais Superiores **iniciam na Câmara dos Deputados** (art. 64). O Presidente pode pedir **urgência** apenas nos projetos de **sua iniciativa** (45 dias na Câmara + 45 dias no Senado + 10 dias para emendas do Senado, sob pena de sobrestamento das demais deliberações, exceto as com prazo constitucional). Projeto emendado pela Casa revisora **volta à Casa iniciadora**, que decide sobre as emendas (rejeitando-as ou aprovando-as) e envia à sanção; rejeitado, só pode ser reapresentado na **mesma sessão legislativa** mediante proposta da **maioria absoluta** dos membros de qualquer das Casas (art. 67).
+- **Sanção, veto e promulgação (art. 66):** prazo de **15 dias úteis** para o Presidente sancionar ou vetar (silêncio = **sanção tácita**). O veto pode ser jurídico (inconstitucionalidade) ou político (contrariedade ao interesse público), **total ou parcial** (abrangendo texto integral de artigo, parágrafo, inciso ou alínea); motivos comunicados em **48 horas** ao Presidente do Senado. Apreciado em **sessão conjunta** do Congresso em **30 dias**, só é rejeitado pelo voto da **maioria absoluta** dos Deputados e Senadores (votação aberta — EC 76/2013). Promulgação em **48 horas** pelo Presidente da República; se não o fizer, pelo Presidente do Senado (48h) e, na omissão deste, pelo Vice-Presidente do Senado. **Parte não vetada** pode ser promulgada de imediato, sem aguardar apreciação dos vetos (STF).
+
+> [!quote]- Texto literal: CF/88, arts. 59, 61, 63 a 67 e 69 (Planalto, 05/12/2026)
+> Art. 59. O processo legislativo compreende a elaboração de:
+> I - emendas à Constituição;
+> II - leis complementares;
+> III - leis ordinárias;
+> IV - leis delegadas;
+> V - medidas provisórias;
+> VI - decretos legislativos;
+> VII - resoluções.
+> Parágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis.
+>
+> Art. 61. A iniciativa das leis complementares e ordinárias cabe a qualquer membro ou Comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional, ao Presidente da República, ao Supremo Tribunal Federal, aos Tribunais Superiores, ao Procurador-Geral da República e aos cidadãos, na forma e nos casos previstos nesta Constituição.
+> § 1º São de iniciativa privativa do Presidente da República as leis que:
+> I - fixem ou modifiquem os efetivos das Forças Armadas;
+> II - disponham sobre:
+> a) criação de cargos, funções ou empregos públicos na administração direta e autárquica ou aumento de sua remuneração;
+> b) organização administrativa e judiciária, matéria tributária e orçamentária, serviços públicos e pessoal da administração dos Territórios;
+> c) servidores públicos da União e Territórios, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria; (Redação dada pela Emenda Constitucional nº 18, de 1998)
+> d) organização do Ministério Público e da Defensoria Pública da União, bem como normas gerais para a organização do Ministério Público e da Defensoria Pública dos Estados, do Distrito Federal e dos Territórios;
+> e) criação e extinção de Ministérios e órgãos da administração pública, observado o disposto no art. 84, VI; (Redação dada pela Emenda Constitucional nº 32, de 2001)
+> f) militares das Forças Armadas, seu regime jurídico, provimento de cargos, promoções, estabilidade, remuneração, reforma e transferência para a reserva. (Incluída pela Emenda Constitucional nº 18, de 1998)
+> § 2º A iniciativa popular pode ser exercida pela apresentação à Câmara dos Deputados de projeto de lei subscrito por, no mínimo, um por cento do eleitorado nacional, distribuído pelo menos por cinco Estados, com não menos de três décimos por cento dos eleitores de cada um deles.
+>
+> Art. 63. Não será admitido aumento da despesa prevista:
+> I - nos projetos de iniciativa exclusiva do Presidente da República, ressalvado o disposto no art. 166, § 3º e § 4º;
+> II - nos projetos sobre organização dos serviços administrativos da Câmara dos Deputados, do Senado Federal, dos Tribunais Federais e do Ministério Público.
+> Art. 64. A discussão e votação dos projetos de lei de iniciativa do Presidente da República, do Supremo Tribunal Federal e dos Tribunais Superiores terão início na Câmara dos Deputados.
+> § 1º - O Presidente da República poderá solicitar urgência para apreciação de projetos de sua iniciativa.
+> § 2º Se, no caso do § 1º, a Câmara dos Deputados e o Senado Federal não se manifestarem sobre a proposição, cada qual sucessivamente, em até quarenta e cinco dias, sobrestar-se-ão todas as demais deliberações legislativas da respectiva Casa, com exceção das que tenham prazo constitucional determinado, até que se ultime a votação. (Redação dada pela Emenda Constitucional nº 32, de 2001)
+> § 3º A apreciação das emendas do Senado Federal pela Câmara dos Deputados far-se-á no prazo de dez dias, observado quanto ao mais o disposto no parágrafo anterior.
+> § 4º Os prazos do § 2º não correm nos períodos de recesso do Congresso Nacional, nem se aplicam aos projetos de código.
+> Art. 65. O projeto de lei aprovado por uma Casa será revisto pela outra, em um só turno de discussão e votação, e enviado à sanção ou promulgação, se a Casa revisora o aprovar, ou arquivado, se o rejeitar.
+> Parágrafo único. Sendo o projeto emendado, voltará à Casa iniciadora.
+> Art. 66. A Casa na qual tenha sido concluída a votação enviará o projeto de lei ao Presidente da República, que, aquiescendo, o sancionará.
+> § 1º Se o Presidente da República considerar o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público, vetá-lo-á total ou parcialmente, no prazo de quinze dias úteis, contados da data do recebimento, e comunicará, dentro de quarenta e oito horas, ao Presidente do Senado Federal os motivos do veto.
+> § 2º O veto parcial somente abrangerá texto integral de artigo, de parágrafo, de inciso ou de alínea.
+> § 3º Decorrido o prazo de quinze dias, o silêncio do Presidente da República importará sanção.
+> § 4º O veto será apreciado em sessão conjunta, dentro de trinta dias a contar de seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos Deputados e Senadores. (Redação dada pela Emenda Constitucional nº 76, de 2013)
+> § 5º Se o veto não for mantido, será o projeto enviado, para promulgação, ao Presidente da República.
+> § 6º Esgotado sem deliberação o prazo estabelecido no § 4º, o veto será colocado na ordem do dia da sessão imediata, sobrestadas as demais proposições, até sua votação final. (Redação dada pela Emenda Constitucional nº 32, de 2001)
+> § 7º Se a lei não for promulgada dentro de quarenta e oito horas pelo Presidente da República, nos casos dos § 3º e § 5º, o Presidente do Senado a promulgará, e, se este não o fizer em igual prazo, caberá ao Vice-Presidente do Senado fazê-lo.
+> Art. 67. A matéria constante de projeto de lei rejeitado somente poderá constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros de qualquer das Casas do Congresso Nacional.
+>
+> Art. 69. As leis complementares serão aprovadas por maioria absoluta.
+> Seção IX DA FISCALIZAÇÃO CONTÁBIL, FINANCEIRA E ORÇAMENTÁRIA
+
+> [!tip]- Lupa: Vício de iniciativa, emenda parlamentar e veto (onde a FGV mais derruba)
+> **A ideia em uma frase:** se o projeto trata de servidor, cargo ou órgão do Executivo (art. 61, § 1º), só o Chefe do Executivo pode propor — e nem a sanção posterior salva o vício; já criar **tributo ou programa social sem mexer na estrutura de órgãos** é iniciativa comum (parlamentar pode!).
+>
+> **O passo a passo para checar um caso FGV:**
+> 1. **Matéria reservada (servidor/remuneração/estrutura de órgão)?** Parlamentar propôs → **inconstitucional** (mesmo sancionado; não pode contornar via Lei Orgânica/Constituição Estadual).
+> 2. **Emenda parlamentar em projeto do Executivo/MP/Judiciário?** Só vale se tiver **pertinência temática** E **não aumentar despesa** (art. 63, I).
+> 3. **Veto:** 15 dias úteis para vetar → 48h para comunicar motivos → 30 dias em sessão conjunta → derrubada por **maioria absoluta** (voto aberto) → 48h para promulgar.
+>
+> **O erro clássico:** achar que **matéria tributária** (criar taxa, imposto ou reduzir alíquota) é de iniciativa privativa do Executivo (é **comum**!), ou que o Presidente pode pedir **urgência** em projeto de iniciativa de deputado (só nos de **sua própria iniciativa**, art. 64, § 1º).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]]: consolida os julgados do STF sobre iniciativa reservada, emendas parlamentares e processo legislativo.
+
+> [!example]- Questões FGV — Processo legislativo ordinário, iniciativa, emendas e veto, arts. 59, 61 e 63 a 69 (PDF 13 — 35 questões FGV)
+> - **PC-MG (2025 · Delegado · ID 4001946088 · Gab E · p. 63):** emenda parlamentar em PL do Governador que cria taxa: **constitucional** — matéria tributária **não é de iniciativa privativa** do Executivo.
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001726015 · Gab E · p. 65):** PL de iniciativa exclusiva do Presidente (fora do orçamento): irregulares a **emenda parlamentar que aumenta despesa** (art. 63, I) e a promulgação pelo Presidente do Senado sem omissão do Presidente da República.
+> - **TJ-SC (2024 · Analista Jurídico · ID 4001652400 · Gab A · p. 69):** lei estadual de iniciativa parlamentar reajustando remuneração de servidores, ainda que sancionada pelo Governador: **inconstitucional** (vício de iniciativa não convalidado) e **não cabe ADC** de lei estadual.
+> - **ALE-SC (2024 · Analista · ID 4001625630 · Gab E · p. 70):** emenda parlamentar em PL do PGJ que inova em relação ao objeto: **inconstitucional** por falta de **pertinência temática** (mesmo sem aumento de despesa).
+> - **CM Fortaleza (2024 · adaptada · ID 4002416083 · Gab Errado · p. 72):** errado afirmar que a promulgação da parte não vetada deve aguardar a apreciação dos vetos pelo Legislativo (STF: parte incontroversa é promulgada de imediato).
+> - **Pref. Caraguatatuba (2024 · Fiscal Municipal · ID 4001890613 · Gab C · p. 74):** prazo para o Presidente sancionar ou vetar projeto de lei: **15 dias úteis** (art. 66, § 1º).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001486278 · Gab B · p. 80):** vereadores inserindo regime de servidores municipais via alteração da Lei Orgânica: **inconstitucional** — não se pode burlar iniciativa privativa do Prefeito pela Lei Orgânica.
+> - **Pref. Rio de Janeiro (2023 · Fiscal de Rendas · ID 4001396105 · Gab C · p. 81):** emendas parlamentares em PL do Executivo de política assistencial: apenas a 1ª constitucional (manteve **pertinência temática** e **não aumentou despesa** — STF).
+> - **ALE-MA (2023 · Advogado · ID 4001385081 · Gab C · p. 83):** PL parlamentar instituindo programa social de saúde: **constitucional** — gerar despesa por si só não configura vício de iniciativa se não cria/altera estrutura de órgãos ou regime de servidores (STF, Tema 917).
+> - **TCU (2021 · Auditor Federal · ID 4000990930 · Gab D · p. 86):** PL de deputados estaduais criando programa educacional nas escolas: **constitucional** — apesar de gerar despesa, não incursiona na estrutura de órgãos do Executivo (Tema 917/STF).
+> - **CGU (2021 · Auditor Federal · ID 4000998290 · Gab D · p. 88):** PL de vereadores instituindo imposto municipal: **constitucional** (iniciativa em matéria tributária é concorrente/comum).
+> - **TJ-MS (2022 · Analista · ID 4001072240 · Gab C · p. 89):** PL parlamentar sancionado sobre regime disciplinar de servidores com pena ilimitada: **inconstitucional** por vício de iniciativa e ofensa a direito fundamental.
+> - **TCE-AM (2021 · Auditor · ID 4000816733 · Gab C · p. 90):** veto parcial expresso + silêncio na parte restante: **sanção tácita** da parte não vetada (promulgada), e a parte do veto derrubado vai à promulgação do Chefe do Executivo (art. 66, §§ 3º e 7º).
+> - **CM Salvador (2017 · Mesa Diretora · ID 239660446 · Gab D · p. 92):** PL de deputada aumentando vencimentos de servidores federais + derrubada de veto por maioria simples: **dois vícios** (iniciativa privativa do Presidente e veto só cai por **maioria absoluta**).
+> - **CM Salvador (2017 · Legislativa · ID 232679277 · Gab E · p. 93):** PL do Presidente iniciado no Senado e promulgado pela Mesa do Congresso: dois vícios — deveria iniciar na **Câmara** (art. 64) e ir ao **Presidente da República** para sanção/veto.
+> - **TJ-AL (2017 · Oficial de Justiça · ID 59264772 · Gab A · p. 94):** PL de deputados concedendo aumento de 5% a servidores do Executivo: **inconstitucional** por vício de iniciativa privativa do Governador.
+> - **OAB XXVI (2018 · Exame · ID 4000702860 · Gab C · p. 95):** Presidente requerendo **urgência constitucional** em PL de autoria de deputado federal: viola a CF — urgência só cabe em projetos de **iniciativa do próprio Presidente** (art. 64, § 1º).
+> - **ALE-RO (2018 · Consultor · ID 62120411 · Gab B · p. 96):** PL parlamentar criando gratificação de produtividade para servidores do Executivo: **inconstitucional** (vício de iniciativa, art. 61, § 1º, II, *a*).
+> - **COMPESA-PE (2016 · Advogado · ID 230828129 · Gab E · p. 97):** PL de deputados estendendo vantagens estatutárias a empregados de EP econômica: **inconstitucional** (vício de iniciativa + regime CLT).
+> - **Pref. Paulínia (2016 · Procurador · ID 1507001297 · Gab D · p. 98):** emenda aditiva de vereadores estendendo reajuste do Prefeito a outra categoria: **inconstitucional** por **aumento de despesa** (art. 63, I).
+> - **MP-RJ (2016 · Analista · ID 568129471 · Gab B · p. 99):** reajuste de servidores do MP: iniciativa privativa do **próprio Ministério Público** (art. 127, § 2º), não do Executivo nem por emenda parlamentar.
+> - **SMF Cuiabá (2016 · Auditor Fiscal · ID 62023604 · Gab A · p. 99):** PL de deputados federais reduzindo alíquota de tributo: **constitucional** — iniciativa em matéria tributária é comum (não privativa do Executivo).
+> - **TJ-BA (2014 · Técnico · ID 1559353943 · Gab E · p. 100):** iniciativa popular federal (art. 61, § 2º): à **Câmara dos Deputados**, **1%** do eleitorado nacional, em ≥ **5 Estados**, com ≥ **0,3%** em cada um.
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1533580578 · Gab D · p. 101):** Lei Orgânica disciplinando cargos em comissão e condicionando contratos do Executivo à Câmara: **ambos inconstitucionais** (burla à iniciativa do Executivo e separação dos Poderes).
+> - **DPE-RO (2015 · Analista · ID 967278545 · Gab B · p. 102):** PL de deputado estadual dando aumento a servidores, sancionado pelo Governador: **inconstitucional** — sanção **não sana** vício de iniciativa.
+> - **TJ-PI (2015 · Oficial de Justiça · ID 1619934437 · Gab D · p. 102):** a **promulgação não é ato privativo** do Presidente da República (pode ser feita pelo Presidente/Vice do Senado no art. 66, § 7º, e pelas Mesas nas ECs).
+> - **Senado Federal (2008 · Técnico · ID 4000656476 · Gab D · p. 105):** integram o rol do art. 59: **decretos legislativos e resoluções**.
+> - **Senado Federal (2008 · Técnico · ID 4000656485 · Gab A · p. 106):** requisitos da iniciativa popular federal: **1% / 5 Estados / 0,3%**.
+> - **OAB VIII (2012 · Exame · ID 4000701211 · Gab A · p. 106):** PL da Assembleia regulamentando aposentadoria especial de servidores: **vício de iniciativa** (privativa do Governador).
+> - **Senado Federal (2008 · Técnico · ID 4000656487 · Gab A · p. 107):** PL iniciado no Senado e emendado pela Câmara: ao retornar ao Senado (Casa iniciadora), pode sofrer **rejeição total das emendas** e seguir à sanção presidencial (art. 65, p.ú.).
+> - **FGV (2023 · adaptada · ID 4001379216 · Gab Certo · p. 107):** iniciativa popular federal: 1% do eleitorado nacional, 5 Estados, 0,3% em cada um (art. 61, § 2º).
+> - **Senado Federal (2008 · adaptada · ID 4001379217 · Gab Certo · p. 108):** iniciativa privativa dos Tribunais para propor criação de varas e do STF/Tribunais Superiores/TJs para criação/extinção de tribunais inferiores e alteração de membros (art. 96, I, *d* e II).
+> - **OAB VIII (2012 · Exame · ID 4000701202 · Gab B · p. 108):** PL do Presidente encaminhado inicialmente ao Senado: **vício formal** — discussão e votação devem iniciar na **Câmara dos Deputados** (art. 64).
+> - **DPE-RJ (2014 · Técnico · ID 1496882816 · Gab E · p. 113):** iniciativa popular **municipal** (art. 29, XIII): projetos de interesse específico do Município, cidade ou bairros, com pelo menos **5% do eleitorado**.
+> - **Hemocentro-SP (2013 · Advogado · ID 1547474839 · Gab C · p. 115):** PL de lei ordinária sobre Direito Civil: iniciativa comum de **qualquer parlamentar** do Congresso Nacional.
+
+### Medidas Provisórias e Leis Delegadas (arts. 62 e 68)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Medidas Provisórias (art. 62):** adotadas pelo Presidente da República em caso de **relevância e urgência**, com força de lei e submissão imediata ao Congresso Nacional *(PDF 13, pp. 30–50)*.
+  - **Vedações materiais absolutas (art. 62, § 1º):** **(I)** nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral; direito penal, processual penal e processual civil; organização do Judiciário e do MP (carreira e garantia); planos plurianuais, diretrizes orçamentárias, orçamento e **créditos adicionais e suplementares** (**ressalvado crédito extraordinário**, art. 167, § 3º); **(II)** detenção ou sequestro de bens, poupança popular ou ativo financeiro; **(III)** matéria reservada a **lei complementar**; **(IV)** matéria já disciplinada em **projeto de lei aprovado pelo Congresso** e pendente de sanção ou veto do Presidente.
+  - **MP em matéria tributária (art. 62, § 2º):** pode instituir ou majorar impostos (exceto os de LC), mas só produz efeitos no exercício financeiro seguinte se **convertida em lei até o último dia do exercício em que editada** (ressalvados II, IE, IPI, IOF e IEG).
+  - **Prazo, prorrogação e trancamento de pauta (art. 62, §§ 3º, 6º, 7º, 10 e 11):** vigência de **60 dias**, prorrogável **uma única vez por igual período** (total 120 dias; prazo suspenso no recesso). Se não apreciada em **45 dias**, entra em regime de urgência (trancamento de pauta na Casa em que estiver, ficando sobrestadas apenas as demais deliberações legislativas daquela Casa — STF: só projetos de lei ordinária). **Vedada a reedição na mesma sessão legislativa** de MP rejeitada ou que perdeu eficácia por decurso de prazo (§ 10). Se não for editado decreto legislativo em **60 dias** após rejeição/perda de eficácia, as relações jurídicas constituídas durante sua vigência conservam-se por ela regidas (§ 11).
+  - **MP e Súmula Vinculante (STF):** o Presidente pode editar MP contrária à Súmula Vinculante, pois exerce função **legislativa** (e a SV não vincula o legislador).
+- **Leis Delegadas (art. 68):** elaboradas pelo Presidente da República mediante solicitação de delegação ao Congresso Nacional, que a concede por **resolução** especificando conteúdo e termos *(PDF 13, pp. 50–55)*. **Vedações (art. 68, § 1º):** atos de competência exclusiva do Congresso, privativa da Câmara/Senado, matéria reservada a **lei complementar**, organização do Judiciário/MP, nacionalidade/cidadania/direitos individuais, políticos e eleitorais, e **PPA, LDO e orçamentos**.
+
+> [!quote]- Texto literal: CF/88, arts. 62 e 68 (Planalto, 05/12/2026)
+> Art. 62. Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional. (Redação dada pela Emenda Constitucional nº 32, de 2001)
+> § 1º É vedada a edição de medidas provisórias sobre matéria: (Incluído pela Emenda Constitucional nº 32, de 2001)
+> I - relativa a: (Incluído pela Emenda Constitucional nº 32, de 2001)
+> a) nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral; (Incluído pela Emenda Constitucional nº 32, de 2001)
+> b) direito penal, processual penal e processual civil; (Incluído pela Emenda Constitucional nº 32, de 2001)
+> c) organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros; (Incluído pela Emenda Constitucional nº 32, de 2001)
+> d) planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicionais e suplementares, ressalvado o previsto no art. 167, § 3º; (Incluído pela Emenda Constitucional nº 32, de 2001)
+> II - que vise a detenção ou seqüestro de bens, de poupança popular ou qualquer outro ativo financeiro; (Incluído pela Emenda Constitucional nº 32, de 2001)
+> III - reservada a lei complementar; (Incluído pela Emenda Constitucional nº 32, de 2001)
+> IV - já disciplinada em projeto de lei aprovado pelo Congresso Nacional e pendente de sanção ou veto do Presidente da República. (Incluído pela Emenda Constitucional nº 32, de 2001)
+> § 2º Medida provisória que implique instituição ou majoração de impostos, exceto os previstos nos arts. 153, I, II, IV, V, e 154, II, só produzirá efeitos no exercício financeiro seguinte se houver sido convertida em lei até o último dia daquele em que foi editada. (Incluído pela Emenda Constitucional nº 32, de 2001)
+> § 3º As medidas provisórias, ressalvado o disposto nos §§ 11 e 12 perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de sessenta dias, prorrogável, nos termos do § 7º, uma vez por igual período, devendo o Congresso Nacional disciplinar, por decreto legislativo, as relações jurídicas delas decorrentes. (Incluído pela Emenda Constitucional nº 32, de 2001)
+> § 4º O prazo a que se refere o § 3º contar-se-á da publicação da medida provisória, suspendendo-se durante os períodos de recesso do Congresso Nacional. (Incluído pela Emenda Constitucional nº 32, de 2001)
+> § 5º A deliberação de cada uma das Casas do Congresso Nacional sobre o mérito das medidas provisórias dependerá de juízo prévio sobre o atendimento de seus pressupostos constitucionais. (Incluído pela Emenda Constitucional nº 32, de 2001)
+> § 6º Se a medida provisória não for apreciada em até quarenta e cinco dias contados de sua publicação, entrará em regime de urgência, subseqüentemente, em cada uma das Casas do Congresso Nacional, ficando sobrestadas, até que se ultime a votação, todas as demais deliberações legislativas da Casa em que estiver tramitando. (Incluído pela Emenda Constitucional nº 32, de 2001)
+> § 7º Prorrogar-se-á uma única vez por igual período a vigência de medida provisória que, no prazo de sessenta dias, contado de sua publicação, não tiver a sua votação encerrada nas duas Casas do Congresso Nacional. (Incluído pela Emenda Constitucional nº 32, de 2001)
+> § 8º As medidas provisórias terão sua votação iniciada na Câmara dos Deputados. (Incluído pela Emenda Constitucional nº 32, de 2001)
+> § 9º Caberá à comissão mista de Deputados e Senadores examinar as medidas provisórias e sobre elas emitir parecer, antes de serem apreciadas, em sessão separada, pelo plenário de cada uma das Casas do Congresso Nacional. (Incluído pela Emenda Constitucional nº 32, de 2001)
+> § 10. É vedada a reedição, na mesma sessão legislativa, de medida provisória que tenha sido rejeitada ou que tenha perdido sua eficácia por decurso de prazo. (Incluído pela Emenda Constitucional nº 32, de 2001)
+> § 11. Não editado o decreto legislativo a que se refere o § 3º até sessenta dias após a rejeição ou perda de eficácia de medida provisória, as relações jurídicas constituídas e decorrentes de atos praticados durante sua vigência conservar-se-ão por ela regidas. (Incluído pela Emenda Constitucional nº 32, de 2001)
+> § 12. Aprovado projeto de lei de conversão alterando o texto original da medida provisória, esta manter-se-á integralmente em vigor até que seja sancionado ou vetado o projeto. (Incluído pela Emenda Constitucional nº 32, de 2001)
+>
+> Art. 68. As leis delegadas serão elaboradas pelo Presidente da República, que deverá solicitar a delegação ao Congresso Nacional.
+> § 1º Não serão objeto de delegação os atos de competência exclusiva do Congresso Nacional, os de competência privativa da Câmara dos Deputados ou do Senado Federal, a matéria reservada à lei complementar, nem a legislação sobre:
+> I - organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros;
+> II - nacionalidade, cidadania, direitos individuais, políticos e eleitorais;
+> III - planos plurianuais, diretrizes orçamentárias e orçamentos.
+> § 2º A delegação ao Presidente da República terá a forma de resolução do Congresso Nacional, que especificará seu conteúdo e os termos de seu exercício.
+> § 3º Se a resolução determinar a apreciação do projeto pelo Congresso Nacional, este a fará em votação única, vedada qualquer emenda.
+
+> [!tip]- Lupa: O que PODE e o que NÃO PODE em Medida Provisória (art. 62) × Lei Delegada (art. 68)
+> **A ideia em uma frase:** tanto a MP quanto a Lei Delegada ficam barradas em **lei complementar**, **orçamento comum**, **Judiciário/MP** e **nacionalidade/cidadania/direitos políticos/eleitoral** — mas a **MP abre crédito extraordinário** (art. 167, § 3º) e **cria/majora tributo**, enquanto a **Lei Delegada nasce de resolução do Congresso** (nunca decreto legislativo!).
+>
+> **O passo a passo para matar qualquer questão FGV de MP:**
+> 1. **Cheque as 4 vedações do § 1º:** crédito **especial ou suplementar**? PROIBIDO (só **extraordinário** pode!). Matéria de **LC** (ex.: normas gerais tributárias, conflito de competência, Territórios)? PROIBIDO! PL já aprovado aguardando sanção/veto? PROIBIDO! Sequestro de bens? PROIBIDO!
+> 2. **Cheque tributo (§ 2º):** imposto majorado por MP em 2010 só vale em 2011 se **convertida em lei ainda em 2010** (salvo II, IE, IPI, IOF, IEG).
+> 3. **Cheque prazos:** 60 + 60 dias; tranca pauta em **45 dias**; decreto legislativo em **60 dias** se caducar; proibida reedição na **mesma sessão legislativa**.
+>
+> **O erro clássico:** confundir crédito **especial** (proibido por MP — caiu na ALE-MA 2023 e CD 2023!) com crédito **extraordinário** (permitido por MP — caiu na CAGE-RS 2025!), ou dizer que delegação de Lei Delegada se faz por **decreto legislativo** (é por **resolução**, art. 68, § 2º).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]]: traz a jurisprudência do STF sobre trancamento de pauta, contrabando legislativo e reedição de MP.
+
+> [!example]- Questões FGV — Medidas Provisórias e Leis Delegadas, arts. 62 e 68 (PDF 13 — 16 questões FGV)
+> - **CAGE-RS (2025 · Auditor do Estado · ID 4001928524 · Gab B · p. 61):** três matérias sugeridas para MP: só cabe na 1ª (**crédito extraordinário**, art. 62, § 1º, I, *d* c/c art. 167, § 3º); vedada em conflitos tributários (reserva de LC, art. 146).
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001715754 · Gab A · p. 66):** MP sobre matéria já disciplinada em PL aprovado pelo Congresso e pendente de sanção/veto: **não poderia ter sido editada** (art. 62, § 1º, IV).
+> - **ALE-MA (2023 · Consultor · ID 4001384631 · Gab B · p. 75):** MP abrindo **créditos especiais**: **inconstitucional** — art. 62, § 1º, I, *d* só ressalva créditos **extraordinários**.
+> - **TCE-BA (2023 · Auditor de Controle Externo · ID 4001480385 · Gab B · p. 76):** MP sobre matéria vedada (dívida/reserva de LC ou orçamento): **não poderia ser veiculada em MP**.
+> - **Câmara dos Deputados (2023 · Analista · ID 4001484892 · Gab A · p. 78):** MP abrindo crédito adicional para despesa omitida na LOA (sem imprevisibilidade/urgência de crédito extraordinário): **vedada** e sujeita a **controle concentrado** no STF.
+> - **CGE-SC (2023 · Auditor do Estado · ID 4001321354 · Gab A · p. 85):** 4 MPs: inconstitucional a 1ª (delegação de competência privativa da União exige **LC**, vedada a MP); constitucionais a 2ª, 3ª e 4ª (inclusive majoração de alíquota de imposto).
+> - **TCE-AM (2021 · Auditor · ID 4000838323 · Gab C · p. 91):** literalidade do art. 62, § 3º: MP perde eficácia se não convertida em lei em **60 dias, prorrogáveis uma vez por igual período**.
+> - **OAB XXVIII (2019 · Exame · ID 4000702769 · Gab A · p. 91):** MP prevendo **detenção ou sequestro de bens**: **inconstitucional** (art. 62, § 1º, II).
+> - **TJ-SC (2018 · Analista Jurídico · ID 1603551537 · Gab A · p. 97):** Congresso usando **decreto legislativo** para delegar elaboração da **LOA** ao Presidente: dois vícios — delegação exige **resolução** e **orçamento é vedado** (art. 68, § 1º, III e § 2º).
+> - **OAB X (2013 · Exame · ID 4000701080 · Gab D · p. 109):** MP não convertida no prazo perde eficácia, devendo o Congresso disciplinar por **decreto legislativo** as relações jurídicas dela decorrentes (art. 62, § 3º).
+> - **OAB VIII (2012 · Exame · ID 4000701214 · Gab D · p. 110):** Presidente pode editar MP contrária à **Súmula Vinculante**: **sim**, pois exerce **função legislativa** (SV não vincula o legislador).
+> - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 32907991 · Gab A · p. 110):** MP de setembro/2010 majorando imposto: **constitucional**, mas só produz efeitos em 2011 se **convertida em lei ainda em 2010** (art. 62, § 2º).
+> - **OAB IV (2011 · Exame · ID 4000488622 · Gab D · p. 111):** matéria vedada à MP: **partidos políticos e direito eleitoral** (art. 62, § 1º, I, *a*).
+> - **TJ-PA (2009 · Juiz · ID 1248013518 · Gab B · p. 111):** incorreta: MP para instituir/majorar tributos **não** se restringe a despesas imprevisíveis e urgentes (essa exigência é dos créditos extraordinários).
+> - **Senado Federal (2008 · Analista · ID 4000652639 · Gab E · p. 112):** exceção às vedações de MP: MP que **institua ou majore tributos** é admitida.
+> - **TCE-BA (2013 · Analista · ID 55289751 · Gab D · p. 114):** **vedada a reedição, na mesma sessão legislativa**, de MP após veto presidencial ao projeto de lei de conversão modificado (STF / art. 62, § 10).
+
+### Reforma Constitucional e Emendas (art. 60)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Legitimidade (limites formais subjetivos — art. 60, I a III):** **(I)** **1/3**, no mínimo, dos membros da Câmara (171) ou do Senado (27); **(II)** Presidente da República; **(III)** **mais da metade das Assembleias Legislativas** (mínimo 14), manifestando-se cada uma pela **maioria relativa** de seus membros. ⚠️ **Não existe iniciativa popular** para PEC federal *(PDF 13, pp. 116–131)*.
+- **Procedimento e promulgação (limites formais objetivos — art. 60, §§ 2º, 3º e 5º):** discutida e votada em **cada Casa**, em **dois turnos**, aprovada se obtiver em ambos **3/5** dos votos dos respectivos membros (308 deputados / 49 senadores). **Promulgada pelas Mesas da Câmara e do Senado** (sem sanção ou veto presidencial!). Emenda de redação na Casa revisora só exige retorno à Casa iniciadora se **alterar o sentido normativo** (STF). Matéria de PEC **rejeitada ou havida por prejudicada** não pode ser objeto de nova proposta na **mesma sessão legislativa** (§ 5º — vedação absoluta, diferente do art. 67 para leis).
+- **Limites circunstanciais (art. 60, § 1º):** a CF **não pode ser emendada** na vigência de **intervenção federal**, **estado de defesa** ou **estado de sítio** (não há limite temporal na CF/88).
+- **Limites materiais — cláusulas pétreas (art. 60, § 4º):** vedada proposta **tendente a abolir** **(I)** forma federativa de Estado; **(II)** voto direto, secreto, universal e periódico; **(III)** separação dos Poderes; **(IV)** direitos e garantias individuais (inclusive garantias tributárias como a anterioridade e o art. 16 — STF). ⚠️ **Forma de governo (República)** e **sistema de governo (Presidencialismo)** não constam expressamente no § 4º. **Cláusulas pétreas implícitas:** titularidade do poder constituinte originário, titularidade do poder reformador e o próprio procedimento de reforma (STF: não cabe EC convocando nova revisão constitucional).
+- **Mutação constitucional:** alteração informal do **significado/interpretação** da norma constitucional sem modificação do texto escrito *(PDF 13, pp. 128–131)*.
+
+> [!quote]- Texto literal: CF/88, art. 60 (Planalto, 05/12/2026)
+> Art. 60. A Constituição poderá ser emendada mediante proposta:
+> I - de um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal;
+> II - do Presidente da República;
+> III - de mais da metade das Assembléias Legislativas das unidades da Federação, manifestando-se, cada uma delas, pela maioria relativa de seus membros.
+> § 1º A Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio.
+> § 2º A proposta será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros.
+> § 3º A emenda à Constituição será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem.
+> § 4º Não será objeto de deliberação a proposta de emenda tendente a abolir:
+> I - a forma federativa de Estado;
+> II - o voto direto, secreto, universal e periódico;
+> III - a separação dos Poderes;
+> IV - os direitos e garantias individuais.
+> § 5º A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa.
+
+> [!tip]- Lupa: O checklist dos 4 limites do art. 60 (e a pegadinha da promulgação)
+> **A ideia em uma frase:** toda questão FGV de PEC testa um de quatro freios — **quem propõe** (1/3 = 171 dep. ou 27 sen.), **quando** (nunca em intervenção/defesa/sítio), **como aprova e promulga** (2 turnos, 3/5, **Mesas da Câmara e do Senado**, sem Presidente) e **o que não pode abolir** (Fo-Vo-Se-Di + implícitas).
+>
+> **O passo a passo para conferir uma PEC na prova:**
+> 1. **Iniciativa:** 171 deputados (1/3 de 513) ou 27 senadores (1/3 de 81) ou Presidente ou ≥ 14 Assembleias. *(Se a banca der 170 deputados ou iniciativa popular → vício de iniciativa!)*
+> 2. **Circunstância:** há intervenção federal, estado de defesa ou estado de sítio decretado? *(Calamidade ou crise sem decretação formal **não** bloqueia PEC!)*
+> 3. **Tramitação:** 2 turnos × 3/5 em cada Casa → promulgação pelas **Mesas** (Presidente **nunca** sanciona, veta ou promulga PEC!).
+> 4. **Conteúdo:** fere cláusula pétrea (inclusive anterioridade tributária — CAGE-RS 2025)? **Inconstitucional.**
+>
+> **O erro clássico:** achar que o Presidente participa da sanção/promulgação da EC (ele só tem **iniciativa** — TJ-BA 2023, CM Salvador 2017!), ou esquecer que a rejeição de PEC na mesma sessão legislativa é **irreversível** (§ 5º — sem a exceção de maioria absoluta do art. 67).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]]: precedentes do STF sobre limites ao poder de reforma e emendas de redação.
+
+> [!example]- Questões FGV — Reforma constitucional, emendas e mutação, art. 60 (PDF 13 — 30 questões FGV)
+> - **CAGE-RS (2025 · Auditor do Estado · ID 4001928527 · Gab C · p. 64):** PEC de 175 deputados afastando anterioridade tributária de imposto: iniciativa regular (≥ 171), mas **afronta limite material** (anterioridade é garantia individual — cláusula pétrea, STF).
+> - **PM-RJ (2024 · Oficial · ID 4001691940 · Gab E · p. 68):** PEC proposta por **28 senadores** (≥ 1/3 de 81 = 27) sem intervenção/defesa/sítio decretados: **atende aos requisitos constitucionais**.
+> - **CM Fortaleza (2024 · Consultor · ID 4001589445 · Gab D · p. 72):** PEC de 171 deputados (1/3 exato) durante instabilidade sem decretação formal, mas aprovada abaixo de 3/5: **afrontou o quórum de aprovação** (art. 60, § 2º).
+> - **RFB (2023 · Analista Tributário · ID 4001335598 · Gab E · p. 74):** **emenda constitucional × revisão constitucional** (ADCT, art. 3º): apenas grupos Beta e Gama corretos (revisão ocorreu uma única vez em sessão unicameral por maioria absoluta, sujeita às cláusulas pétreas; não pode ser reaberta por EC).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001484904 · Gab B · p. 77):** PEC de 172 deputados aprovada regularmente, mas promulgada por autoridade errada: **irregularidade apenas na promulgação** (compete às Mesas da Câmara e do Senado, art. 60, § 3º).
+> - **TJ-BA (2023 · Conciliador · ID 4001377737 · Gab B · p. 84):** papel do Presidente da República na EC: **apenas tem poder de iniciativa legislativa** (não sanciona, não veta e não promulga).
+> - **TJ-BA (2014 · Analista · ID 1468027316 · Gab E · p. 103):** emenda de redação aprovada pelo Senado em PEC só exige retorno à Câmara quando **alterar o sentido normativo** (STF).
+> - **DPE-RJ (2014 · Técnico Superior · ID 1507622728 · Gab A · p. 104):** literalidade do art. 60, § 2º: PEC discutida e votada em cada Casa, em **dois turnos**, aprovada por **3/5** em ambos.
+> - **Hemocentro-SP (2013 · Advogado · ID 1547372537 · Gab C · p. 115):** iniciativa de PEC na Câmara exige no mínimo **1/3 dos membros da Câmara dos Deputados** (art. 60, I).
+> - **PC-MG (2025 · Delegado · ID 4001946076 · Gab D · p. 132):** limites ao poder constituinte decorrente reformador (CE): presentes em normas do originário **mesmo quando não reproduzidos expressamente** na Constituição Estadual.
+> - **ALE-SC (2024 · Analista · ID 4001622635 · Gab B · p. 133):** PEC estadual durante agressão estrangeira sem decretação formal de estado de sítio: **incorreção apenas na promulgação** (promulgada pela Mesa, sem sanção do Governador).
+> - **SEAP-BA (2024 · Policial Penal · ID 4001763925 · Gab E · p. 134):** literalidade do art. 60, § 1º: a CF **não poderá ser emendada na vigência de intervenção federal** (ainda que a intervenção ocorra em um único Estado).
+> - **TJ-RJ (2024 · Residência · ID 4001644270 · Gab D · p. 138):** PEC de 172 deputados reapresentada na **segunda sessão legislativa** (ano seguinte): **sem incompatibilidade** com a CF (art. 60, § 5º só veda na *mesma* sessão legislativa).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001485987 · Gab B · p. 141):** a **forma de governo** (República) **não está inserida** expressamente entre os limites materiais do art. 60, § 4º (e não há iniciativa popular para PEC).
+> - **TCE-AM (2021 · Auditor · ID 4000816463 · Gab B · p. 143):** **mutação constitucional**: texto e norma não se sobrepõem — a norma muda de significado na interação entre o texto e a realidade sem reforma formal.
+> - **PM-RJ (2021 · Oficial · ID 4000836598 · Gab E · p. 144):** **mutação constitucional** embasa-se na atividade argumentativa e decisória do intérprete, que não fica preso a significados preexistentes.
+> - **ALE-RO (2018 · Advogado · ID 199825050 · Gab E · p. 145):** corretos III e IV (calamidade sem estado de defesa/sítio não impede PEC); errados I (120 deputados < 1/3) e II (Estado unitário viola forma federativa).
+> - **CM Salvador (2017 · Licitação · ID 1827976282 · Gab E · p. 146):** Presidente sancionando e promulgando PEC parcialmente: **inconstitucional** — EC é promulgada pelas **Mesas da Câmara e do Senado**, sem participação do Presidente.
+> - **MRE (2015 · Oficial de Chancelaria · ID 1540914714 · Gab B · p. 147):** literalidade do art. 60, § 1º: **não é possível aprovar EC na vigência de estado de defesa**.
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1533220113 · Gab A · p. 148):** F–V–F: alteração de redação no Senado sem mudança de sentido **não** exige retorno à Câmara.
+> - **TCE-BA (2013 · adaptada · ID 4001376879 · Gab Certo · p. 149):** **mutação constitucional**: alteração do significado da norma sem emenda formal e sem modificação do texto.
+> - **OAB X (2013 · Exame · ID 4000701077 · Gab D · p. 150):** limites circunstanciais (art. 60, § 1º): **estado de defesa, estado de sítio e intervenção federal**.
+> - **SEGEP-MA (2012 · Delegado · ID 1840135706 · Gab C · p. 150):** além dos limites expressos, existem **limites implícitos** ao poder reformador (como o próprio art. 60, § 4º).
+> - **SEFAZ-RJ (2011 · Analista · ID 34229140 · Gab D · p. 152):** cláusula pétrea expressa (art. 60, § 4º, I): EC **não pode abolir a forma federativa de Estado**.
+> - **TJ-AM (2013 · Analista · ID 1567931438 · Gab C · p. 153):** só III correta (existem limites implícitos ao poder derivado: procedimento de reforma e titularidade).
+> - **TJ-AM (2013 · Analista · ID 1715311430 · Gab E · p. 153):** literalidade do art. 60, § 4º, II e IV: não será objeto de deliberação PEC tendente a abolir **voto direto, secreto, universal e periódico** e **direitos e garantias individuais**.
+> - **INEA-RJ (2013 · Advogado · ID 1531869985 · Gab B · p. 154):** viola cláusula pétrea (periodicidade do voto, art. 60, § 4º, II): **estabelecimento de mandato vitalício para o Presidente**.
+> - **FGV (2023 · adaptada · ID 4001376880 · Gab Certo · p. 155):** conceito de **mutação constitucional** (processo informal de mudança do sentido da norma).
+> - **FGV (2023 · adaptada · ID 4001376881 · Gab Certo · p. 156):** **cláusulas pétreas implícitas**: titularidade do poder constituinte originário, do poder reformador e o procedimento de emenda.
+> - **FGV (2023 · adaptada · ID 4001376882 · Gab Errado · p. 156):** errado: segundo o STF, **não é possível** EC convocando nova assembleia constituinte revisora (procedimento de reforma é cláusula pétrea implícita).
 
 ## Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-10-02
@@ -3770,6 +4517,32 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 
 **9 Ministros** (⚠️ não confundir com o **STJ**, que tem 33; nem com o TCE, que tem 7). Escolha: **1/3 pelo Presidente** (com aprovação do Senado — 2 desse terço alternam entre auditores e membros do MP junto ao Tribunal, em lista tríplice; o terceiro é de livre escolha do Presidente) e **2/3 pelo Congresso Nacional** diretamente. Garantias equiparadas às de Ministro do STJ.
 
+> [!example]- Questões FGV — Fiscalização contábil, financeira e orçamentária e TCU, arts. 70 a 73 (PDF 12 — 24 questões FGV)
+> - **Senado Federal (2008 · Consultor · ID 4001379120 · Gab C · p. 85):** incorreta: o TCU **não** integra o Poder Judiciário (auxilia o Legislativo), e a idade dos Ministros é **> 35 e < 70 anos** (EC 122/2022; antes < 65, nunca < 60).
+> - **TCU (2021 · Auditor Federal · ID 4000990872 · Gab C · p. 96):** art. 71, II: o julgamento de contas pelo TCU alcança **inclusive particulares** que derem causa a perda, extravio ou prejuízo ao erário (STF).
+> - **CGU (2021 · Auditor Federal · ID 4000998289 · Gab C · p. 98):** **STF, Tema 445**: o TCU tem prazo decadencial de **5 anos** para apreciar legalidade de concessão inicial de aposentadoria/reforma/pensão, contados da **chegada do processo ao TC**.
+> - **PC-RJ (2021 · Oficial · ID 4000963487 · Gab A · p. 99):** art. 71, III: compete ao TC apreciar, para fins de registro, admissões de pessoal, **excetuadas nomeações para cargos em comissão**.
+> - **PC-AM (2022 · Delegado · ID 4001007100 · Gab E · p. 99):** **Tema 445/STF**: prazo de **5 anos** para o TCE julgar legalidade da aposentadoria inicial, contados da **chegada do processo ao TCE** (segurança jurídica).
+> - **TCE-AM (2021 · Auditor · ID 4000816191 · Gab B · p. 100):** no registro de aposentadoria, o TC pode **registrar ou negar registro**, mas **não pode alterar/retificar** diretamente o título de aposentadoria.
+> - **TCE-AM (2021 · Auditor · ID 4000816425 · Gab C · p. 101):** contas de gestão de **Presidente de TJ**: o TC tem competência para **julgar** (não só parecer prévio) e imputar débito e multa (art. 71, II e VIII).
+> - **TCE-AM (2021 · Auditor · ID 4000816657 · Gab E · p. 102):** decisão do TC sobre ilegalidade de admissão de pessoal tem **natureza mandamental**, não podendo ser afastada pela Câmara Municipal.
+> - **TCE-AM (2021 · Auditor · ID 4000816668 · Gab B · p. 103):** art. 72 (despesa não autorizada): a Comissão Mista de Orçamento **solicita previamente esclarecimentos** à autoridade governamental (prazo de 5 dias) antes de pedir pronunciamento ao TCU.
+> - **TCE-PI (2021 · Assistente · ID 4000818759 · Gab E · p. 103):** **SV 3**: contraditório e ampla defesa são obrigatórios no TCU, **excetuada a apreciação da legalidade do ato de concessão inicial de aposentadoria, reforma e pensão** (dentro dos 5 anos).
+> - **TCE-PI (2021 · Assistente · ID 4000818795 · Gab E · p. 104):** concessão inicial de aposentadoria (ato complexo): **produz efeitos imediatos**, mas fica sujeita a **registro** pelo TC.
+> - **TCE-PI (2021 · Auditor de Controle Externo · ID 4000819082 · Gab A · p. 106):** decisão do TCE que imputa débito ou multa tem eficácia de **título executivo extrajudicial** (art. 71, § 3º), executada pelo **ente beneficiário** (Estado, não pelo próprio TC — STF).
+> - **TCE-PI (2021 · Auditor de Controle Externo · ID 4000819106 · Gab E · p. 106):** EP econômica e SEM concessionária: **todos os entes da Administração Indireta**, qualquer que seja a atividade, sujeitam-se à fiscalização do TC (art. 70).
+> - **TCE-AM (2021 · Auditor · ID 4000838324 · Gab B · p. 108):** registro de admissões no TC (art. 71, III): alcança **apenas cargos efetivos** (excluídas nomeações para cargos em comissão).
+> - **DPE-RJ (2018 · Técnico · ID 62123842 · Gab B · p. 109):** fiscalização da Defensoria Pública (art. 70): exercida pelo **Legislativo com auxílio do TC** (controle externo) e pelo **sistema de controle interno**.
+> - **ALE-RO (2018 · Analista · ID 64201570 · Gab C · p. 111):** assinar prazo para regularização e sustar ato administrativo irregular inserem-se na competência do TC (art. 71, IX e X).
+> - **CM Salvador (2017 · Tramitação · ID 232485782 · Gab C · p. 112):** literalidade do art. 71, VI: compete ao TCU fiscalizar aplicação de **recursos repassados pela União mediante convênio, acordo ou ajuste** a Estados, DF e Municípios.
+> - **TRT-12 (2017 · Analista · ID 4000498392 · Gab C · p. 113):** contas do Chefe do Executivo → **parecer prévio** do TC (art. 71, I); contas de servidor tesoureiro/administrador → **julgamento** pelo TC (art. 71, II).
+> - **ALE-RJ (2016 · Procurador · ID 35808975 · Gab B · p. 114):** literalidade do art. 71, X: compete ao TCU **sustar, se não atendido, a execução de ato impugnado**, comunicando à Câmara e ao Senado.
+> - **CODEBA (2015 · Advogado · ID 1918310680 · Gab B · p. 117):** **SV 3**: na apreciação da legalidade da concessão inicial de pensão antes de 5 anos, é **dispensável o contraditório**.
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1639157953 · Gab C · p. 118):** F–F–F: EP e SEM econômicas **estão sujeitas** à fiscalização do TCU.
+> - **MP-MS (2013 · Analista · ID 1248448831 · Gab D · p. 120):** literalidade do art. 71, § 3º: decisões do TC de que resulte imputação de débito ou multa têm **eficácia de título executivo**.
+> - **SUDENE-PE (2013 · Analista · ID 1156177792 · Gab A · p. 121):** TC pode **imputar multa** com eficácia de **título executivo extrajudicial** (art. 71, VIII e § 3º).
+> - **INEA-RJ (2013 · Advogado · ID 1531986237 · Gab B · p. 122):** sustação de **contrato administrativo** (art. 71, § 1º): competência do **Congresso Nacional** (não diretamente do TCU, que só susta se o Congresso/Executivo ficarem inertes por 90 dias).
+
 ### - Sistema de Controle Interno (art. 74 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2635?indice=1&materia=1951)
@@ -3788,6 +4561,10 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > **O ponto mais cobrado:** o § 1º cria uma armadilha silenciosa — o agente do controle interno que **detecta** irregularidade e **não comunica** ao TCU responde **solidariamente** por ela, ainda que não tenha sido ele quem a cometeu. Omissão de comunicação gera corresponsabilidade.
 > **Legitimidade para denunciar (§ 2º):** qualquer **cidadão**, **partido político**, **associação** ou **sindicato** — rol taxativo e literal, cobrado ao pé da letra; não inclui "qualquer pessoa jurídica" genericamente, nem o Ministério Público (que fiscaliza por vias próprias).
 
+> [!example]- Questões FGV — Sistema de Controle Interno, art. 74 (PDF 12 — 2 questões FGV)
+> - **PM-RJ (2021 · Oficial · ID 4000836585 · Gab A · p. 107):** controle interno ao tomar conhecimento de irregularidade/ilegalidade (art. 74, § 1º): deve dar ciência ao **Tribunal de Contas**, **sob pena de responsabilidade solidária**.
+> - **Hemocentro-SP (2013 · Auditor · ID 1572700812 · Gab E · p. 123):** finalidade do controle interno (art. 74, II): **comprovar a legalidade e avaliar resultados, quanto à eficácia e eficiência**, da gestão orçamentária, financeira e patrimonial.
+
 ### - Tribunais de Contas Estaduais, Distrital e Municipais
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-02
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/404?indice=1&materia=1951)
@@ -3804,6 +4581,16 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]: o art. 31 (auxílio dos tribunais de contas à Câmara Municipal, parecer prévio que só deixa de prevalecer por 2/3 dos vereadores, e a vedação de criar novos Tribunais de Contas do Município) está no heading de Municípios.
 > - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o TCU calcula os coeficientes dos Fundos de Participação (art. 161, parágrafo único) — mesma lógica de controle técnico do TCU sobre repasses, aqui aplicada à fiscalização de convênios (art. 71, VI).
+
+> [!example]- Questões FGV — Tribunais de Contas Estaduais, Distrital e Municipais, art. 75 e art. 31 (PDF 12 — 8 questões FGV)
+> - **DPE-RJ (2018 · Técnico Superior · ID 62127783 · Gab E · p. 108):** parecer prévio do TCE pela rejeição das contas de Prefeito: apreciado pela **Câmara Municipal**, que só o rejeita por **2/3 dos membros** (art. 31, § 2º).
+> - **TJ-SC (2018 · Técnico · ID 1657701420 · Gab C · p. 110):** contas de Governador com parecer do TCE pela rejeição aprovadas pela Assembleia: **certo** — TCE emite parecer prévio e o **Legislativo julga**.
+> - **Pref. Niterói (2018 · Analista · ID 1996995663 · Gab E · p. 111):** **contas de gestão** de Prefeito ordenador de despesa (STF, Tema 835): recebem **parecer prévio** do TC, que só deixa de prevalecer por **2/3 da Câmara Municipal**.
+> - **CM Salvador (2017 · Tramitação · ID 234157033 · Gab E · p. 112):** parecer do TC pela rejeição das contas do Prefeito só deixa de prevalecer por **2/3 da Câmara Municipal** (art. 31, § 2º).
+> - **Pref. Paulínia (2016 · Procurador · ID 1507117022 · Gab A · p. 115):** as **contas de governo do Prefeito** são **sempre julgadas pelo Poder Legislativo** (Câmara Municipal).
+> - **SMF Cuiabá (2016 · Auditor Fiscal · ID 62023612 · Gab D · p. 115):** incorreta: o TCE **não julga** anualmente as contas do Prefeito (emite **parecer prévio**; quem julga é a Câmara Municipal).
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1638309857 · Gab D · p. 116):** Município **não pode criar** novo Tribunal/Conselho de Contas municipal — **vedado** pelo art. 31, § 4º (só permanecem os já existentes em SP e RJ).
+> - **TCE-RJ (2015 · Auditor · ID 48303253 · Gab E · p. 119):** fiscalização de **royalties** repassados pela União a Município: compete ao **TCE** (receitas originárias do ente beneficiário — STF).
 
 ## - Poder Executivo (arts. 76 a 91);
 - [ ] status [dom:: 2] [peso:: 2]
@@ -4213,6 +5000,267 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** jurisprudência — Ações contra atos do CNJ; a certa é "(D) o Supremo Tribunal Federal, qualquer que seja a ação ajuizada por Maria, incluindo eventual ação declaratória de nulidade ajuizada em face da União."
 > **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q38]]
+
+### Órgãos do Judiciário, Garantias/Vedações da Magistratura, Quinto Constitucional e CNJ (arts. 92 a 99 e 103-B)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Órgãos do Poder Judiciário (art. 92 — rol taxativo):** STF, **CNJ**, STJ, TST, TRFs e Juízes Federais, Tribunais e Juízes do Trabalho, Tribunais e Juízes Eleitorais, Tribunais e Juízes Militares, Tribunais e Juízes dos Estados e do DF e Territórios *(PDF 15, pp. 3–7)*. ⚠️ **Não são órgãos do Judiciário:** Ministério Público, Defensoria Pública, Advocacia Pública e Tribunais de Contas.
+- **Estatuto da Magistratura (art. 93 — LC de iniciativa do STF):**
+  - **Ingresso:** concurso público de provas e títulos com participação da OAB em todas as fases, exigidos **3 anos de atividade jurídica** ao bacharel em Direito.
+  - **Promoção de entrância para entrância:** alternadamente por **antiguidade** e **merecimento**; obrigatória a promoção do juiz que figure por **3 vezes consecutivas ou 5 alternadas** em lista de merecimento; na antiguidade, o tribunal só pode recusar o mais antigo pelo voto fundamentado de **2/3** de seus membros (art. 93, II, *a* e *d*).
+  - **Residência:** o juiz titular residirá na respectiva comarca, **salvo autorização do tribunal** (art. 93, VII).
+  - **Remoção ou disponibilidade por interesse público (art. 93, VIII):** ato de **maioria absoluta** do respectivo tribunal ou do **CNJ**, assegurada ampla defesa (na disponibilidade, o juiz fica afastado e não pode exercer outra função pública, salvo uma de magistério).
+  - **Quinto constitucional (art. 94):** **1/5** dos lugares dos **TRFs, TJs e TRTs** (e TST, art. 111-A) é composto de membros do **MP** (> 10 anos de carreira) e **advogados** (> 10 anos de efetiva atividade profissional), indicados em **lista sêxtupla** pelos órgãos de classe → tribunal forma **lista tríplice** → Chefe do Executivo nomeia em 20 dias.
+- **Garantias e vedações dos magistrados (art. 95):**
+  - **Garantias:** **vitaliciedade** (no 1º grau, após **2 anos** de exercício; depois só perde o cargo por **sentença judicial transitada em julgado** — nunca por decisão administrativa do TJ ou do CNJ!), **inamovibilidade** (salvo interesse público, art. 93, VIII) e **irredutibilidade de subsídio**.
+  - **Vedações (parágrafo único):** exercer, ainda que em disponibilidade, outro cargo ou função, **salvo uma de magistério**; receber custas/participação em processo; **dedicar-se à atividade político-partidária**; receber auxílios/contribuições; exercer advocacia no juízo ou tribunal do qual se afastou **antes de decorridos 3 anos** do afastamento por aposentadoria ou exoneração (**quarentena de saída**).
+- **Reserva de plenário (art. 97 e SV 10):** somente pelo voto da **maioria absoluta** de seus membros ou dos membros do respectivo órgão especial podem os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.
+- **Conselho Nacional de Justiça — CNJ (art. 103-B):** órgão de **controle interno** do Poder Judiciário (sem função jurisdicional!), composto por **15 membros** (mandato de **2 anos**, admitida **1 recondução**), presidido pelo **Presidente do STF**. Compete-lhe o controle da atuação **administrativa e financeira** do Judiciário e do cumprimento dos deveres funcionais dos juízes (pode rever processos disciplinares julgados há menos de **1 ano**, avocar ou instaurar originariamente, e aplicar remoção/disponibilidade — mas **não pode reformar sentença** nem aplicar **demissão** a juiz vitalício, nem fiscalizar MP/Defensoria).
+
+> [!quote]- Texto literal: CF/88, arts. 92, 94, 95, 97 e 103-B, caput e §§ 1º a 4º (Planalto, 05/12/2026)
+> Art. 92. São órgãos do Poder Judiciário:
+> I - o Supremo Tribunal Federal;
+> I-A o Conselho Nacional de Justiça; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> II - o Superior Tribunal de Justiça;
+> II-A - o Tribunal Superior do Trabalho; (Incluído pela Emenda Constitucional nº 92, de 2016)
+> III - os Tribunais Regionais Federais e Juízes Federais;
+> IV - os Tribunais e Juízes do Trabalho;
+> V - os Tribunais e Juízes Eleitorais;
+> VI - os Tribunais e Juízes Militares;
+> VII - os Tribunais e Juízes dos Estados e do Distrito Federal e Territórios.
+> § 1º O Supremo Tribunal Federal, o Conselho Nacional de Justiça e os Tribunais Superiores têm sede na Capital Federal. (Incluído pela Emenda Constitucional nº 45, de 2004) (Vide ADIN 3392)
+> § 2º O Supremo Tribunal Federal e os Tribunais Superiores têm jurisdição em todo o território nacional. (Incluído pela Emenda Constitucional nº 45, de 2004)
+>
+> Art. 94. Um quinto dos lugares dos Tribunais Regionais Federais, dos Tribunais dos Estados, e do Distrito Federal e Territórios será composto de membros, do Ministério Público, com mais de dez anos de carreira, e de advogados de notório saber jurídico e de reputação ilibada, com mais de dez anos de efetiva atividade profissional, indicados em lista sêxtupla pelos órgãos de representação das respectivas classes.
+> Parágrafo único. Recebidas as indicações, o tribunal formará lista tríplice, enviando-a ao Poder Executivo, que, nos vinte dias subseqüentes, escolherá um de seus integrantes para nomeação.
+> Art. 95. Os juízes gozam das seguintes garantias:
+> I - vitaliciedade, que, no primeiro grau, só será adquirida após dois anos de exercício, dependendo a perda do cargo, nesse período, de deliberação do tribunal a que o juiz estiver vinculado, e, nos demais casos, de sentença judicial transitada em julgado;
+> II - inamovibilidade, salvo por motivo de interesse público, na forma do art. 93, VIII;
+> III - irredutibilidade de subsídio, ressalvado o disposto nos arts. 37, X e XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I. (Redação dada pela Emenda Constitucional nº 19, de 1998)
+> Parágrafo único. Aos juízes é vedado:
+> I - exercer, ainda que em disponibilidade, outro cargo ou função, salvo uma de magistério;
+> II - receber, a qualquer título ou pretexto, custas ou participação em processo;
+> III - dedicar-se à atividade político-partidária.
+> IV - receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> V - exercer a advocacia no juízo ou tribunal do qual se afastou, antes de decorridos três anos do afastamento do cargo por aposentadoria ou exoneração. (Incluído pela Emenda Constitucional nº 45, de 2004)
+>
+> Art. 97. Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público. (Vide Lei nº 13.105, de 2015) (Vigência)
+>
+> Art. 103-B. O Conselho Nacional de Justiça compõe-se de 15 (quinze) membros com mandato de 2 (dois) anos, admitida 1 (uma) recondução, sendo: (Redação dada pela Emenda Constitucional nº 61, de 2009)
+> I - o Presidente do Supremo Tribunal Federal; (Redação dada pela Emenda Constitucional nº 61, de 2009)
+> II - um Ministro do Superior Tribunal de Justiça, indicado pelo respectivo tribunal; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> III - um Ministro do Tribunal Superior do Trabalho, indicado pelo respectivo tribunal; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> IV - um desembargador de Tribunal de Justiça, indicado pelo Supremo Tribunal Federal; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> V - um juiz estadual, indicado pelo Supremo Tribunal Federal; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> VI - um juiz de Tribunal Regional Federal, indicado pelo Superior Tribunal de Justiça; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> VII - um juiz federal, indicado pelo Superior Tribunal de Justiça; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> VIII - um juiz de Tribunal Regional do Trabalho, indicado pelo Tribunal Superior do Trabalho; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> IX - um juiz do trabalho, indicado pelo Tribunal Superior do Trabalho; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> X - um membro do Ministério Público da União, indicado pelo Procurador-Geral da República; (Incluído pela Emenda Constitucional nº 45, de 2004) XI um membro do Ministério Público estadual, escolhido pelo Procurador-Geral da República dentre os nomes indicados pelo órgão competente de cada instituição estadual; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> XII - dois advogados, indicados pelo Conselho Federal da Ordem dos Advogados do Brasil; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> XIII - dois cidadãos, de notável saber jurídico e reputação ilibada, indicados um pela Câmara dos Deputados e outro pelo Senado Federal. (Incluído pela Emenda Constitucional nº 45, de 2004)
+> § 1º O Conselho será presidido pelo Presidente do Supremo Tribunal Federal e, nas suas ausências e impedimentos, pelo Vice-Presidente do Supremo Tribunal Federal. (Redação dada pela Emenda Constitucional nº 61, de 2009)
+> § 2º Os demais membros do Conselho serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal. (Redação dada pela Emenda Constitucional nº 61, de 2009)
+> § 3º Não efetuadas, no prazo legal, as indicações previstas neste artigo, caberá a escolha ao Supremo Tribunal Federal. (Incluído pela Emenda Constitucional nº 45, de 2004)
+> § 4º Compete ao Conselho o controle da atuação administrativa e financeira do Poder Judiciário e do cumprimento dos deveres funcionais dos juízes, cabendo-lhe, além de outras atribuições que lhe forem conferidas pelo Estatuto da Magistratura: (Incluído pela Emenda Constitucional nº 45, de 2004)
+> I - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional; (Redação dada pela Emenda Constitucional nº 142, de 2026)
+> II - zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Poder Judiciário, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência do Tribunal de Contas da União; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> III - receber e conhecer das reclamações contra membros ou órgãos do Poder Judiciário, inclusive contra seus serviços auxiliares, serventias e órgãos prestadores de serviços notariais e de registro que atuem por delegação do poder público ou oficializados, sem prejuízo da competência disciplinar e correicional dos tribunais, podendo avocar processos disciplinares em curso, determinar a remoção ou a disponibilidade e aplicar outras sanções administrativas, assegurada ampla defesa; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> IV - representar ao Ministério Público, no caso de crime contra a administração pública ou de abuso de autoridade; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> V - rever, de ofício ou mediante provocação, os processos disciplinares de juízes e membros de tribunais julgados há menos de um ano; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> VI - elaborar semestralmente relatório estatístico sobre processos e sentenças prolatadas, por unidade da Federação, nos diferentes órgãos do Poder Judiciário; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> VII - elaborar relatório anual, propondo as providências que julgar necessárias, sobre a situação do Poder Judiciário no País e as atividades do Conselho, o qual deve integrar mensagem do Presidente do Supremo Tribunal Federal a ser remetida ao Congresso Nacional, por ocasião da abertura da sessão legislativa. (Incluído pela Emenda Constitucional nº 45, de 2004)
+
+> [!tip]- Lupa: Garantias da magistratura, Quinto Constitucional e limites do CNJ
+> **A ideia em uma frase:** o juiz vitalício (2 anos no 1º grau) **só perde o cargo por sentença judicial transitada em julgado**; o **CNJ é controle interno administrativo-financeiro** (15 membros, presidido pelo Presidente do STF) que **não reforma decisão judicial** e **não demite juiz vitalício**.
+>
+> **O passo a passo para não trocar os quóruns do art. 93:**
+> 1. **Recusa do juiz mais antigo na promoção por antiguidade:** **2/3** dos membros do tribunal (voto fundamentado).
+> 2. **Remoção ou disponibilidade por interesse público:** **maioria absoluta** do tribunal ou do **CNJ**.
+> 3. **Promoção obrigatória por merecimento:** **3 vezes consecutivas** ou **5 alternadas** em lista tríplice.
+> 4. **Quarentena do juiz aposentado/exonerado:** **3 anos** sem advogar no juízo/tribunal de onde saiu.
+>
+> **O erro clássico:** chamar o CNJ de órgão de controle *externo* (é **interno** do Judiciário — TRT-12 2017!), dizer que o CNJ pode reformar sentença absurda ou demitir juiz vitalício (só remove ou põe em disponibilidade), ou esquecer que o juiz pode exercer **uma função de magistério** (mas **não** pode se filiar a partido político).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: Executivo, Judiciário e Funções Essenciais]]: reúne os julgados do STF sobre CNJ, foro de juízes e vitaliciedade.
+> - [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]]: aprofunda a cláusula de reserva de plenário e a SV 10.
+
+> [!example]- Questões FGV — Órgãos do Judiciário, garantias, vedações e CNJ, arts. 92 a 99 e 103-B (PDF 15 — 25 questões FGV)
+> - **CGU (2021 · Auditor Federal · ID 4000998286 · Gab B · p. 93):** juíza federal na lista tríplice de merecimento pela **5ª vez alternada**: **deve ser obrigatoriamente promovida** (art. 93, II, *a* — 3 consecutivas ou 5 alternadas).
+> - **PM-RJ (2021 · Oficial · ID 4000836627 · Gab E · p. 95):** sanção de **disponibilidade** a juiz: depende de **maioria absoluta** do Tribunal (ou CNJ), afasta do cargo e impede exercer outra função pública enquanto produzir efeitos (salvo magistério).
+> - **TCE-AM (2021 · Auditor · ID 4000838309 · Gab E · p. 96):** remoção/disponibilidade por baixa produtividade: **podem ser compulsórias** por interesse público, por **maioria absoluta** do órgão colegiado competente (art. 93, VIII).
+> - **DPE-RJ (2018 · Técnico Superior · ID 62127822 · Gab E · p. 97):** remoção compulsória de juiz por demora reiterada: possível por interesse público, por decisão do **CNJ ou do tribunal** a que vinculado (art. 93, VIII).
+> - **DPE-RJ (2018 · Técnico · ID 62123704 · Gab B · p. 97):** Prefeito pedindo ao TJ para "demitir" administrativamente juiz com 10 anos de carreira: incompatível com a **vitaliciedade** (art. 95, I — só por sentença transitada em julgado).
+> - **TJ-SC (2018 · Engenheiro · ID 1660323904 · Gab A · p. 98):** remoção compulsória de juiz: pode ser deferida por interesse público pelo **respectivo tribunal ou pelo CNJ** (art. 93, VIII).
+> - **TJ-SC (2018 · Analista Jurídico · ID 1603702831 · Gab A · p. 98):** promoção por antiguidade: o tribunal pode recusar o mais antigo pelo voto fundamentado de **2/3 dos seus membros** (art. 93, II, *d*).
+> - **TJ-SC (2018 · Técnico · ID 1657652795 · Gab B · p. 99):** juiz quer se filiar a partido político e dar aulas na universidade: **apenas não pode filiar-se a partido político** (art. 95, p.ú., I e III — magistério é permitido).
+> - **TJ-AL (2017 · Técnico · ID 59147943 · Gab B · p. 99):** juiz titular quer morar em comarca vizinha: pedido **pode ser deferido pelo TJ**, que não é obrigado a autorizar (regra: residir na comarca, salvo autorização do tribunal, art. 93, VII).
+> - **DPE-RO (2015 · Técnico · ID 1001398679 · Gab E · p. 100):** promoção de juízes para o TJ segue, alternadamente, **antiguidade e merecimento** (art. 93, III).
+> - **TJ-RO (2015 · Técnico · ID 1499136930 · Gab A · p. 101):** **inamovibilidade** impede remoção compulsória do órgão jurisdicional, **salvo por motivo de interesse público** (art. 95, II).
+> - **DPE-RO (2015 · Técnico · ID 991166224 · Gab D · p. 102):** TJ pode **remover juiz** por interesse público pela **maioria absoluta**, assegurada ampla defesa (não pode reduzir subsídio).
+> - **TJ-BA (2014 · Analista · ID 1540297009 · Gab A · p. 102):** vedação constitucional aos magistrados (art. 95, p.ú., I): exercer, ainda que em disponibilidade, outro cargo ou função, **salvo uma de magistério**.
+> - **TJ-SC (2014 · Técnico · ID 2120661143 · Gab C · p. 103):** desembargador telefonando para juiz mandar mudar decisões: injurídico por violar a **independência funcional** dos magistrados.
+> - **TJ-BA (2014 · Analista · ID 1460655247 · Gab C · p. 104):** promoção por antiguidade admite recusa do mais antigo pelo tribunal (2/3, voto fundamentado, ampla defesa).
+> - **DPE-RJ (2014 · Técnico Superior · ID 1507566245 · Gab D · p. 105):** integram o Poder Judiciário (art. 92): **CNJ e Tribunais e Juízos do Trabalho** (MP, Defensoria e Procuradorias não).
+> - **TJ-SC (2018 · Oficial · ID 1627924158 · Gab B · p. 106):** pedido ao CNJ para reformar sentença e demitir juiz vitalício: CNJ é **incompetente para ambas** (sem função jurisdicional; vitalício só perde cargo por sentença transitada em julgado).
+> - **MP-AL (2018 · Técnico · ID 62087667 · Gab D · p. 106):** representação ao CNJ contra despesas irregulares de TJ: CNJ é **competente**, independentemente da atuação do Tribunal de Contas (controle administrativo e financeiro, art. 103-B, § 4º).
+> - **MP-AL (2018 · Analista Jurídico · ID 62050496 · Gab D · p. 107):** PAD originário no CNJ contra juiz com 3 anos (já vitalício): CNJ **pode conhecer originariamente**, mas **não pode aplicar demissão**.
+> - **TJ-AL (2017 · Analista · ID 59311751 · Gab B · p. 108):** petição ao CNJ contra Defensor Público: não deve receber, pois a **Defensoria Pública não está sujeita à fiscalização do CNJ**.
+> - **CM Salvador (2017 · Advogado · ID 243094157 · Gab E · p. 108):** CNJ diante de sentença absurda e demora do juiz: **não pode reformar a sentença**, mas pode adotar providências sobre **infrações éticas e demora** dos processos.
+> - **TRT-12 (2017 · Analista · ID 4000498688 · Gab A · p. 109):** afirmar que CNJ é órgão externo e composto só por magistrados é **totalmente incorreto** (é interno e tem 15 membros de composição plural).
+> - **TRT-12 (2017 · Oficial de Justiça · ID 4000502109 · Gab E · p. 110):** CNJ é órgão de **controle interno do Poder Judiciário** (atuação administrativa/financeira e deveres funcionais dos juízes).
+> - **TJ-BA (2014 · Técnico · ID 1559313356 · Gab D · p. 111):** literalidade do art. 103-B, § 4º: compete ao CNJ o controle da atuação administrativa e financeira do Judiciário e dos deveres funcionais dos juízes.
+> - **DPE-RJ (2018 · Técnico · ID 4001381417 · Gab A · p. 122):** promoções de juízes de entrância para entrância observam, **alternadamente, antiguidade e merecimento** (art. 93, II).
+
+
+### Competências do STF, STJ, Justiça Federal e Demais Justiças (arts. 101 a 126)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Supremo Tribunal Federal — STF (arts. 101 e 102):** **11 Ministros**, brasileiros **natos**, entre **35 e 70 anos** (EC 122/2022), notável saber jurídico e reputação ilibada; **escolhidos e nomeados pelo Presidente da República** após aprovação por **maioria absoluta do Senado Federal**. Competências previstas em *numerus clausus* na CF *(PDF 15, pp. 42–65)*.
+  - **Originária (art. 102, I):** ADI/ADC/ADPF; infrações penais comuns do Presidente, Vice, congressistas, Ministros do STF e PGR; crimes comuns e de responsabilidade de Ministros de Estado e Comandantes (ressalvado conexo com Presidente → Senado), membros de Tribunais Superiores, TCU e chefes de missão diplomática; litígios entre **Estado estrangeiro/organismo internacional e a União, Estado, DF ou Território** (⚠️ contra **Município** ou residente no País vai para **Juiz Federal**, art. 109, II!); conflitos de competência envolvendo **Tribunal Superior** (art. 102, I, *o*); **ações contra o CNJ e o CNMP** (art. 102, I, *r* — STF: qualquer ação contra deliberação positiva; **deliberação negativa** que mantém ato do TJ local vai à **Justiça Estadual**); extradição; reclamação por descumprimento de **Súmula Vinculante** (art. 103-A, § 3º).
+  - **Recurso Ordinário (art. 102, II):** HC/MS/HD/MI decididos em única instância por Tribunais Superiores se **denegatória** a decisão; **crime político**.
+  - **Recurso Extraordinário (art. 102, III):** decisão de única ou última instância que contrariar a CF, declarar inconstitucional tratado/lei federal, julgar válida lei/ato de governo local contestado em face da CF, ou **julgar válida lei local contestada em face de lei federal** (alínea *d* — pegadinha clássica com REsp!). Exige **repercussão geral** (recusa só por **2/3**).
+- **Superior Tribunal de Justiça — STJ (arts. 104 e 105):** no mínimo **33 Ministros** (1/3 juízes dos TRFs, 1/3 desembargadores dos TJs, 1/3 alternadamente advogados e MP), brasileiros (natos ou naturalizados), > 35 e < 70 anos.
+  - **Originária (art. 105, I):** crimes comuns de **Governadores**, crimes comuns/responsabilidade de Desembargadores, Conselheiros de TC, TRF/TRE/TRT e MPU; **MS e HD contra ato de Ministro de Estado, Comandantes das Forças Armadas ou do próprio STJ**; **homologação de sentenças estrangeiras** e *exequatur* a cartas rogatórias; **conflitos de competência entre quaisquer tribunais** (salvo Tribunal Superior → STF) ou entre tribunal e juízes a ele não vinculados (ex.: TJ × TRF).
+  - **Recurso Ordinário (art. 105, II):** HC (única/última instância) e **MS decididos em única instância pelos TRFs ou TJs quando denegatória a decisão**; causas entre **Estado estrangeiro/organismo internacional e Município ou pessoa residente no Brasil** (julgadas em 1º grau por Juiz Federal, art. 109, II → ROC direto para o STJ!).
+  - **Recurso Especial (art. 105, III):** contrariar tratado ou lei federal; **julgar válido ato de governo local contestado em face de lei federal** (alínea *b* — ⚠️ *ato* vai pro STJ; *lei* local em face de lei federal vai pro STF!); divergência jurisprudencial entre tribunais na interpretação de lei federal (alínea *c*).
+- **Justiça Federal (arts. 106 a 110):** causas com interesse da União, autarquias ou empresas públicas federais (exceto falência, acidente de trabalho, Eleitoral e Trabalho — SEM federal vai à Justiça Estadual!); causas entre Estado estrangeiro/organismo internacional e Município/residente; **Incidente de Deslocamento de Competência — IDC (art. 109, § 5º):** em grave violação de direitos humanos, o **PGR** pode suscitar perante o **STJ** o deslocamento para a Justiça Federal, para assegurar obrigações de tratados internacionais de direitos humanos.
+- **Justiça Estadual e Militar Estadual (arts. 125 e 126):** competência **residual** (inclui previdência complementar fechada — STF); a competência dos Tribunais de Justiça é definida na **Constituição Estadual** (não em lei ordinária — art. 125, § 1º); foro de juiz de direito é no TJ enquanto na ativa (se aposenta no curso do processo, cessa a prerrogativa → 1º grau — STF). Justiça Militar Estadual julga militares dos Estados em crimes militares e ações contra atos disciplinares militares (ressalvado o Tribunal do Júri quando a vítima for civil).
+
+> [!quote]- Texto literal: CF/88, arts. 101, 102, 105 e 109 (Planalto, 05/12/2026)
+> Art. 101. O Supremo Tribunal Federal compõe-se de onze Ministros, escolhidos dentre cidadãos com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada. (Redação dada pela Emenda Constitucional nº 122, de 2022)
+> Parágrafo único. Os Ministros do Supremo Tribunal Federal serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal.
+>
+> Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe:
+> I - processar e julgar, originariamente:
+> a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal; (Redação dada pela Emenda Constitucional nº 3, de 1993)
+> b) nas infrações penais comuns, o Presidente da República, o Vice-Presidente, os membros do Congresso Nacional, seus próprios Ministros e o Procurador-Geral da República; ;
+> c) nas infrações penais comuns e nos crimes de responsabilidade, os Ministros de Estado e os Comandantes da Marinha, do Exército e da Aeronáutica, ressalvado o disposto no art. 52, I, os membros dos Tribunais Superiores, os do Tribunal de Contas da União e os chefes de missão diplomática de caráter permanente; (Redação dada pela Emenda Constitucional nº 23, de 1999)
+> d) o habeas corpus , sendo paciente qualquer das pessoas referidas nas alíneas anteriores; o mandado de segurança e o habeas data contra atos do Presidente da República, das Mesas da Câmara dos Deputados e do Senado Federal, do Tribunal de Contas da União, do Procurador-Geral da República e do próprio Supremo Tribunal Federal;
+> e) o litígio entre Estado estrangeiro ou organismo internacional e a União, o Estado, o Distrito Federal ou o Território;
+> f) as causas e os conflitos entre a União e os Estados, a União e o Distrito Federal, ou entre uns e outros, inclusive as respectivas entidades da administração indireta;
+> g) a extradição solicitada por Estado estrangeiro; (Revogado pela Emenda Constitucional nº 45, de 2004)
+> i) o habeas corpus , quando o coator for Tribunal Superior ou quando o coator ou o paciente for autoridade ou funcionário cujos atos estejam sujeitos diretamente à jurisdição do Supremo Tribunal Federal, ou se trate de crime sujeito à mesma jurisdição em uma única instância; (Redação dada pela Emenda Constitucional nº 22, de 1999)
+> j) a revisão criminal e a ação rescisória de seus julgados;
+> l) a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões;
+> m) a execução de sentença nas causas de sua competência originária, facultada a delegação de atribuições para a prática de atos processuais;
+> n) a ação em que todos os membros da magistratura sejam direta ou indiretamente interessados, e aquela em que mais da metade dos membros do tribunal de origem estejam impedidos ou sejam direta ou indiretamente interessados;
+> o) os conflitos de competência entre o Superior Tribunal de Justiça e quaisquer tribunais, entre Tribunais Superiores, ou entre estes e qualquer outro tribunal;
+> p) o pedido de medida cautelar das ações diretas de inconstitucionalidade;
+> q) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição do Presidente da República, do Congresso Nacional, da Câmara dos Deputados, do Senado Federal, das Mesas de uma dessas Casas Legislativas, do Tribunal de Contas da União, de um dos Tribunais Superiores, ou do próprio Supremo Tribunal Federal;
+> r) as ações contra o Conselho Nacional de Justiça e contra o Conselho Nacional do Ministério Público; (Incluída pela Emenda Constitucional nº 45, de 2004)
+> II - julgar, em recurso ordinário:
+> a) o habeas corpus , o mandado de segurança, o habeas data e o mandado de injunção decididos em única instância pelos Tribunais Superiores, se denegatória a decisão;
+> b) o crime político;
+> III - julgar, mediante recurso extraordinário, as causas decididas em única ou última instância, quando a decisão recorrida:
+> a) contrariar dispositivo desta Constituição;
+> b) declarar a inconstitucionalidade de tratado ou lei federal;
+> c) julgar válida lei ou ato de governo local contestado em face desta Constituição.
+> d) julgar válida lei local contestada em face de lei federal. (Incluída pela Emenda Constitucional nº 45, de 2004)
+> § 1º A argüição de descumprimento de preceito fundamental, decorrente desta Constituição, será apreciada pelo Supremo Tribunal Federal, na forma da lei. (Transformado em § 1º pela Emenda Constitucional nº 3, de 17/03/93)
+> § 2º As decisões definitivas de mérito, proferidas pelo Supremo Tribunal Federal, nas ações diretas de inconstitucionalidade e nas ações declaratórias de constitucionalidade produzirão eficácia contra todos e efeito vinculante, relativamente aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal. (Redação dada pela Emenda Constitucional nº 45, de 2004) (Vide ADIN 3392)
+> § 3º No recurso extraordinário o recorrente deverá demonstrar a repercussão geral das questões constitucionais discutidas no caso, nos termos da lei, a fim de que o Tribunal examine a admissão do recurso, somente podendo recusá-lo pela manifestação de dois terços de seus membros. (Incluída pela Emenda Constitucional nº 45, de 2004)
+>
+> Art. 105. Compete ao Superior Tribunal de Justiça:
+> I - processar e julgar, originariamente:
+> a) nos crimes comuns, os Governadores dos Estados e do Distrito Federal, e, nestes e nos de responsabilidade, os desembargadores dos Tribunais de Justiça dos Estados e do Distrito Federal, os membros dos Tribunais de Contas dos Estados e do Distrito Federal, os dos Tribunais Regionais Federais, dos Tribunais Regionais Eleitorais e do Trabalho, os membros dos Conselhos ou Tribunais de Contas dos Municípios e os do Ministério Público da União que oficiem perante tribunais;
+> b) os mandados de segurança e os habeas data contra ato de Ministro de Estado, dos Comandantes da Marinha, do Exército e da Aeronáutica ou do próprio Tribunal; (Redação dada pela Emenda Constitucional nº 23, de 1999)
+> c) os habeas corpus, quando o coator ou paciente for qualquer das pessoas mencionadas na alínea a, ou quando o coator for tribunal sujeito à sua jurisdição, Ministro de Estado ou Comandante da Marinha, do Exército ou da Aeronáutica, ressalvada a competência da Justiça Eleitoral; (Redação dada pela Emenda Constitucional nº 23, de 1999)
+> d) os conflitos de competência entre quaisquer tribunais, ressalvado o disposto no art. 102, I, "o", bem como entre tribunal e juízes a ele não vinculados e entre juízes vinculados a tribunais diversos;
+> e) as revisões criminais e as ações rescisórias de seus julgados;
+> f) a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões;
+> g) os conflitos de atribuições entre autoridades administrativas e judiciárias da União, ou entre autoridades judiciárias de um Estado e administrativas de outro ou do Distrito Federal, ou entre as deste e da União;
+> h) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição de órgão, entidade ou autoridade federal, da administração direta ou indireta, excetuados os casos de competência do Supremo Tribunal Federal e dos órgãos da Justiça Militar, da Justiça Eleitoral, da Justiça do Trabalho e da Justiça Federal;
+> i) a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias; (Incluída pela Emenda Constitucional nº 45, de 2004)
+> j) os conflitos entre entes federativos, ou entre estes e o Comitê Gestor do Imposto sobre Bens e Serviços, relacionados aos tributos previstos nos arts. 156-A e 195, V; (Incluído pela Emenda Constitucional nº 132, de 2023)
+> II - julgar, em recurso ordinário:
+> a) os habeas corpus decididos em única ou última instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando a decisão for denegatória;
+> b) os mandados de segurança decididos em única instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando denegatória a decisão;
+> c) as causas em que forem partes Estado estrangeiro ou organismo internacional, de um lado, e, do outro, Município ou pessoa residente ou domiciliada no País;
+> III - julgar, em recurso especial, as causas decididas, em única ou última instância, pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando a decisão recorrida:
+> a) contrariar tratado ou lei federal, ou negar-lhes vigência;
+> b) julgar válido ato de governo local contestado em face de lei federal; (Redação dada pela Emenda Constitucional nº 45, de 2004)
+> c) der a lei federal interpretação divergente da que lhe haja atribuído outro tribunal.
+> § 1º  Funcionarão junto ao Superior Tribunal de Justiça:
+> I - a Escola Nacional de Formação e Aperfeiçoamento de Magistrados, cabendo-lhe, dentre outras funções, regulamentar os cursos oficiais para o ingresso e promoção na carreira; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> II - o Conselho da Justiça Federal, cabendo-lhe exercer, na forma da lei, a supervisão administrativa e orçamentária da Justiça Federal de primeiro e segundo graus, como órgão central do sistema e com poderes correicionais, cujas decisões terão caráter vinculante. (Incluído pela Emenda Constitucional nº 45, de 2004)
+> § 2º No recurso especial, o recorrente deve demonstrar a relevância das questões de direito federal infraconstitucional discutidas no caso, nos termos da lei, a fim de que a admissão do recurso seja examinada pelo Tribunal, o qual somente pode dele não conhecer com base nesse motivo pela manifestação de 2/3 (dois terços) dos membros do órgão competente para o julgamento. (Incluído pela Emenda Constitucional nº 125, de 2022) (Regulamento) Vigência
+> § 3º Haverá a relevância de que trata o § 2º deste artigo nos seguintes casos:   (Incluído pela Emenda Constitucional nº 125, de 2022)
+> I - ações penais; (Incluído pela Emenda Constitucional nº 125, de 2022)
+> II - ações de improbidade administrativa; (Incluído pela Emenda Constitucional nº 125, de 2022)
+> III - ações cujo valor da causa ultrapasse 500 (quinhentos) salários mínimos;   (Incluído pela Emenda Constitucional nº 125, de 2022)
+> IV - ações que possam gerar inelegibilidade; (Incluído pela Emenda Constitucional nº 125, de 2022)
+> V - hipóteses em que o acórdão recorrido contrariar jurisprudência dominante do Superior Tribunal de Justiça; (Incluído pela Emenda Constitucional nº 125, de 2022)
+> VI - outras hipóteses previstas em lei. (Incluído pela Emenda Constitucional nº 125, de 2022)
+>
+> Art. 109. Aos juízes federais compete processar e julgar:
+> I - as causas em que a União, entidade autárquica ou empresa pública federal forem interessadas na condição de autoras, rés, assistentes ou oponentes, exceto as de falência, as de acidentes de trabalho e as sujeitas à Justiça Eleitoral e à Justiça do Trabalho;
+> II - as causas entre Estado estrangeiro ou organismo internacional e Município ou pessoa domiciliada ou residente no País;
+> III - as causas fundadas em tratado ou contrato da União com Estado estrangeiro ou organismo internacional;
+> IV - os crimes políticos e as infrações penais praticadas em detrimento de bens, serviços ou interesse da União ou de suas entidades autárquicas ou empresas públicas, excluídas as contravenções e ressalvada a competência da Justiça Militar e da Justiça Eleitoral;
+> V - os crimes previstos em tratado ou convenção internacional, quando, iniciada a execução no País, o resultado tenha ou devesse ter ocorrido no estrangeiro, ou reciprocamente;
+> V-A as causas relativas a direitos humanos a que se refere o § 5º deste artigo; (Incluído pela Emenda Constitucional nº 45, de 2004)
+> VI - os crimes contra a organização do trabalho e, nos casos determinados por lei, contra o sistema financeiro e a ordem econômico-financeira;
+> VII - os habeas corpus , em matéria criminal de sua competência ou quando o constrangimento provier de autoridade cujos atos não estejam diretamente sujeitos a outra jurisdição;
+> VIII - os mandados de segurança e os habeas data contra ato de autoridade federal, excetuados os casos de competência dos tribunais federais;
+> IX - os crimes cometidos a bordo de navios ou aeronaves, ressalvada a competência da Justiça Militar;
+> X - os crimes de ingresso ou permanência irregular de estrangeiro, a execução de carta rogatória, após o "exequatur", e de sentença estrangeira, após a homologação, as causas referentes à nacionalidade, inclusive a respectiva opção, e à naturalização;
+> XI - a disputa sobre direitos indígenas.
+> § 1º As causas em que a União for autora serão aforadas na seção judiciária onde tiver domicílio a outra parte.
+> § 2º As causas intentadas contra a União poderão ser aforadas na seção judiciária em que for domiciliado o autor, naquela onde houver ocorrido o ato ou fato que deu origem à demanda ou onde esteja situada a coisa, ou, ainda, no Distrito Federal.
+> § 3º Lei poderá autorizar que as causas de competência da Justiça Federal em que forem parte instituição de previdência social e segurado possam ser processadas e julgadas na justiça estadual quando a comarca do domicílio do segurado não for sede de vara federal. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 4º Na hipótese do parágrafo anterior, o recurso cabível será sempre para o Tribunal Regional Federal na área de jurisdição do juiz de primeiro grau.
+> § 5º Nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República, com a finalidade de assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos dos quais o Brasil seja parte, poderá suscitar, perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou processo, incidente de deslocamento de competência para a Justiça Federal. (Incluído pela Emenda Constitucional nº 45, de 2004)
+
+> [!tip]- Lupa: Como não trocar STF × STJ × Justiça Federal nas pegadinhas clássicas da FGV
+> **A ideia em uma frase:** a FGV repete quatro trocas cirúrgicas — **lei local × ato local** face a lei federal, **Estado estrangeiro × Município**, **MS denegado em TJ/TRF** e **conflito de competência com ou sem Tribunal Superior**.
+>
+> **O passo a passo dos 4 pares campeões:**
+> 1. **Contestado em face de lei federal:** julgou válida **LEI** local → **RE ao STF** (art. 102, III, *d*); julgou válido **ATO de governo** local → **REsp ao STJ** (art. 105, III, *b*).
+> 2. **Estado estrangeiro / organismo internacional:** contra União/Estado/DF → **STF originário**; contra **Município ou residente** → **Juiz Federal** (1º grau) com **ROC direto ao STJ** (não passa pelo TRF! — caiu na CGU 2021).
+> 3. **MS decidido em única instância por TJ ou TRF:** se **denegado** → **ROC ao STJ** (caiu 5 vezes no PDF 15!); se **concedido** → REsp/RE.
+> 4. **Conflito de competência:** envolve **Tribunal Superior** (ex.: TST × TRF) → **STF**; entre **TJ × TRF** (sem Tribunal Superior) → **STJ**.
+>
+> **O erro clássico:** mandar ação contra **deliberação negativa do CNJ** (que apenas manteve sanção aplicada pelo TJ) para o STF (vai para a **Justiça Estadual** — PC-AM 2022, TJ-PI 2015!), ou achar que o STF homologa sentença estrangeira (desde a EC 45/2004 é o **STJ**!).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: Executivo, Judiciário e Funções Essenciais]]: consolida a jurisprudência do STF sobre foro por prerrogativa, CNJ e competências recursais.
+
+> [!example]- Questões FGV — Competências do STF, STJ, Justiça Federal e Estadual, arts. 101 a 126 (PDF 15 — 33 questões FGV)
+> - **PC-AM (2022 · Delegado · ID 4001006396 · Gab B · p. 94):** CNJ indefere pedido de juíza para anular sanção disciplinar aplicada pelo TJ (**deliberação negativa**): ação anulatória tramita na **Justiça Estadual** (não no STF).
+> - **TJDFT (2022 · Analista · ID 4001069883 · Gab B · p. 111):** apenas as competências do **STF e do STJ** estão previstas em *numerus clausus* (rol taxativo) na CF.
+> - **ALE-RO (2018 · Consultor · ID 62121806 · Gab A · p. 114):** acórdão de TJ que julga válida **lei local contestada em face de lei federal**: cabe **RE ao STF** (art. 102, III, *d*).
+> - **ALE-RO (2018 · Analista · ID 64205498 · Gab C · p. 114):** Ministro de Estado em **crime de responsabilidade** (autônomo, não conexo com Presidente): julgado originariamente pelo **STF** (art. 102, I, *c*).
+> - **MP-AL (2018 · Técnico · ID 461249277 · Gab A · p. 115):** nomeação de Ministro do STF (art. 101, p.ú.): **escolha e nomeação pelo Presidente da República**, após **aprovação pelo Senado Federal** (maioria absoluta).
+> - **TJ-AL (2017 · Técnico · ID 59152289 · Gab C · p. 115):** acórdão de TJ em apelação frontalmente contrário à CF/88: recurso ao **STF** (RE, art. 102, III, *a*).
+> - **TRT-12 (2017 · Técnico · ID 4000490697 · Gab A · p. 116):** decisão recursal do TST que afronta diretamente a CF: cabe **RE endereçado ao STF** (art. 102, III, *a*).
+> - **COMPESA-PE (2016 · Advogado · ID 230820902 · Gab B · p. 117):** sentença de juiz que contraria **Súmula Vinculante**: instrumento adequado é a **reclamação ao STF** (art. 103-A, § 3º).
+> - **TJ-PI (2015 · Analista · ID 1506499941 · Gab A · p. 117):** conflito de competência entre **TST (Tribunal Superior) e TRF**: julgado originariamente pelo **STF** (art. 102, I, *o*).
+> - **TJ-PI (2015 · Oficial de Justiça · ID 1619897133 · Gab C · p. 118):** CNJ profere **deliberação negativa** (mantendo sanção do TJ): **STF não tem competência originária** (art. 102, I, *r* não alcança deliberação negativa).
+> - **TJ-BA (2014 · Analista · ID 1460677454 · Gab E · p. 119):** competência do STF (art. 102, II, *b*): julgar **recursos ordinários em causas sobre crime político** (Governador em crime comum é STJ).
+> - **OAB X (2013 · Exame · ID 4000701079 · Gab B · p. 119):** exceção à competência originária do STF (art. 102, I, *e*): litígio entre **Estado estrangeiro e Município** (é do **Juiz Federal**, art. 109, II).
+> - **TJ-AM (2013 · Analista · ID 1715801120 · Gab B · p. 120):** cabe **RE ao STF** quando decisão julga válida **lei local contestada em face de lei federal** (art. 102, III, *d*; homologação de sentença estrangeira é do STJ).
+> - **CGU (2021 · Auditor Federal · ID 4000998287 · Gab A · p. 121):** ação de **organização internacional contra Município**: julgada em 1º grau por **Juiz Federal** (art. 109, II), com **recurso ordinário para o STJ** (art. 105, II, *c*).
+> - **DPE-RJ (2018 · Técnico Superior · ID 4001381418 · Gab D · p. 122):** MS originário **indeferido pelo TJ** em única instância: cabe **recurso ordinário ao STJ** (art. 105, II, *b*).
+> - **PC-AP (2010 · Delegado · ID 4001381062 · Gab A · p. 123):** só I correta (art. 125, § 4º): Justiça Militar estadual julga militares dos Estados em crimes militares e ações contra atos disciplinares militares, **ressalvada a competência do júri** quando a vítima for civil.
+> - **MP-AL (2018 · Técnico · ID 62087661 · Gab C · p. 123):** acórdão de TJ em ACP contrariando lei federal: cabe **recurso especial ao STJ** (art. 105, III, *a*).
+> - **MP-AL (2018 · Analista Jurídico · ID 62050491 · Gab C · p. 124):** MS originário no TJ contra ato de Desembargador **indeferido** (mesmo com argumento constitucional): cabe **recurso ordinário ao STJ** (art. 105, II, *b*).
+> - **MP-RJ (2016 · Analista · ID 569565147 · Gab B · p. 125):** MS originário no TJ **denegado**: cabe **recurso ordinário ao STJ** (art. 105, II, *b*).
+> - **SMF Cuiabá (2016 · Auditor Fiscal · ID 62023603 · Gab D · p. 125):** MS contra ato de órgão colegiado administrativo (não listado na competência originária do TJ): julgado por **Juiz de Direito** (1º grau).
+> - **SMF Cuiabá (2016 · Auditor Fiscal · ID 62023606 · Gab B · p. 126):** acórdão em ação ordinária afrontando a CF → **RE ao STF**; acórdão denegatório de MS originário no TJ → **ROC ao STJ**.
+> - **CODEBA (2015 · Advogado · ID 1918361324 · Gab D · p. 127):** MS originário julgado improcedente pelo TJ: cabe **recurso ordinário ao STJ** (art. 105, II, *b*).
+> - **TJ-PI (2015 · Analista · ID 1645563123 · Gab A · p. 128):** MS originário denegado pelo TJ: cabe **recurso ordinário ao STJ** (art. 105, II, *b*).
+> - **SSP-AM (2015 · Técnico · ID 1055700988 · Gab C · p. 128):** conflito de competência entre **TJ e TRF**: dirimido pelo **STJ** (art. 105, I, *d*).
+> - **DPE-RO (2015 · Técnico · ID 1001374968 · Gab C · p. 129):** hipótese de **REsp ao STJ** (art. 105, III, *b*): julgar válido **ato de governo local** contestado em face de lei federal.
+> - **OAB XII (2013 · Exame · ID 4000701462 · Gab A · p. 130):** competência originária do STJ (art. 105, I, *b*): **MS contra ato de Comandante da Marinha** (CNMP é STF).
+> - **SUDENE-PE (2013 · Analista · ID 1155877432 · Gab C · p. 131):** TJs de Estados diferentes dando interpretação divergente à mesma lei federal: **REsp ao STJ** (art. 105, III, *c*).
+> - **MP-MS (2013 · Técnico · ID 1739749166 · Gab A · p. 131):** competência originária do STJ (art. 105, I, *a*): processar e julgar, nos **crimes comuns, os Governadores de Estado**.
+> - **CONDER-BA (2013 · Advogado · ID 1457154743 · Gab B · p. 132):** incorreta: causas entre entidades da administração indireta de Estados diversos **não** são julgadas originariamente pelo STJ (HD contra Mesa da Câmara é STF).
+> - **DPE-RJ (2018 · Técnico Superior · ID 62128081 · Gab E · p. 132):** **IDC (art. 109, § 5º)**: deslocamento para a Justiça Federal tem por finalidade **assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos**.
+> - **TCE-AM (2021 · Auditor · ID 4000838320 · Gab C · p. 133):** lei estadual alterando competências do TJ: **vício formal** — a competência do TJ deve ser definida na **Constituição Estadual** (art. 125, § 1º).
+> - **TJ-SC (2018 · Técnico · ID 1657601997 · Gab E · p. 134):** competência do Tribunal de Justiça deve ser disciplinada na **Constituição Estadual** (art. 125, § 1º).
+> - **TJ-AM (2013 · Analista · ID 1715398163 · Gab A · p. 135):** litígio entre particular e entidade de **previdência complementar fechada** (STF, Tema 190): competência da **Justiça Comum Estadual**.
 
 ### Dos Precatórios (art. 100 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-09-27
@@ -4627,6 +5675,32 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: onde está o Tribunal de Contas ao qual o Ministério Público de Contas (art. 130) está vinculado.
 > - [[P1 - Direito Constitucional#Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)]]: o regime híbrido do Distrito Federal que explica por que seu MP e seu Judiciário são organizados pela União.
 
+> [!example]- Questões FGV — Ministério Público e CNMP, arts. 127 a 130-A (PDF 16 — 24 questões FGV)
+> - **TJDFT (2022 · Analista · ID 4001064147 · Gab A · p. 38):** atribuição do MP (art. 127): defender a **ordem jurídica, o regime democrático e os interesses sociais e individuais indisponíveis**, independentemente de provocação.
+> - **MP-GO (2022 · Assistente · ID 4001033220 · Gab A · p. 40):** na organização administrativa, o Ministério Público é **órgão público** (sem personalidade jurídica própria, embora autônomo).
+> - **MP-GO (2022 · Analista Jurídico · ID 4001032655 · Gab C · p. 40):** alteração da Lei Orgânica do MP estadual: **só o PGJ** tem iniciativa de **LC estadual**, em harmonia com a lei ordinária nacional de normas gerais (art. 128, § 5º).
+> - **MP-RJ (2014 · Estágio · ID 4001383170 · Gab D · p. 41):** incorreta: é **vedada** ao MP a **representação judicial e consultoria jurídica de entidades públicas** (art. 129, IX).
+> - **TJ-AM (2013 · adaptada · ID 4001383171 · Gab Errado · p. 42):** errado: o MP junto ao TCU **integra a estrutura do TCU** (não tem fisionomia institucional própria nem se submete ao PGR — STF).
+> - **TJ-AM (2013 · adaptada · ID 4001383172 · Gab Errado · p. 43):** errado: o CNMP revê processos disciplinares de **membros do MP** julgados há menos de 1 ano (não de servidores gerais de outros órgãos).
+> - **PGM Niterói (2014 · adaptada · ID 4001383173 · Gab Errado · p. 43):** errado: o MP **pode** usar ação civil pública para controle/efetivação de políticas públicas ligadas a direitos fundamentais.
+> - **TCE-AM (2021 · Auditor · ID 4000838318 · Gab B · p. 44):** MP encaminhando projeto de lei orçamentária direto à Assembleia: rejeição **correta** — o MP elabora sua proposta dentro dos limites da LDO, mas a iniciativa do PL orçamentário é **privativa do Executivo** (art. 127, § 3º).
+> - **DPE-RJ (2018 · Técnico · ID 62123669 · Gab A · p. 45):** instituição com atribuição privativa para promover a **ação penal pública**: **Ministério Público** (art. 129, I).
+> - **ALE-RO (2018 · Consultor · ID 62121799 · Gab D · p. 45):** juiz ordenando ao Promotor que adite denúncia em sentido diverso: viola o princípio da **independência funcional** do MP (art. 127, § 1º).
+> - **ALE-RJ (2016 · Procurador · ID 35982389 · Gab A · p. 46):** remoção compulsória de Promotor (art. 128, § 5º, I, *b*): só pelo **órgão colegiado competente** (maioria absoluta), por **motivo de interesse público**, assegurada ampla defesa.
+> - **MP-RJ (2016 · Analista · ID 568113799 · Gab A · p. 46):** membro do MP pode ser removido por decisão do **colegiado competente**, se presentes os requisitos constitucionais (interesse público + maioria absoluta + ampla defesa).
+> - **SMF Cuiabá (2016 · Auditor Fiscal · ID 62023607 · Gab B · p. 48):** MP pode investigar fatos II e III por configurarem **interesses difusos e coletivos** (não interesse individual disponível).
+> - **Pref. Cuiabá (2015 · Técnico · ID 1620479576 · Gab D · p. 48):** o MP apenas pode defender interesses individuais de natureza **indisponível** (art. 127, caput).
+> - **TJ-RJ (2014 · Analista · ID 1702142435 · Gab B · p. 49):** as Funções Essenciais à Justiça **são autônomas em relação ao Poder Judiciário** (sem subordinação funcional ou administrativa).
+> - **PROCEMPA (2014 · Advogado · ID 1466475988 · Gab B · p. 50):** proposta orçamentária do MP tem como limite a **Lei de Diretrizes Orçamentárias — LDO** (art. 127, § 3º).
+> - **SUDENE-PE (2013 · Analista · ID 1156581328 · Gab E · p. 50):** Chefe do MPU (PGR): escolhido dentre integrantes da carreira (> 35 anos) e nomeado pelo **Presidente da República, após aprovação do Senado Federal** (art. 128, § 1º).
+> - **SEFAZ-RJ (2011 · Analista · ID 34232166 · Gab A · p. 51):** cargo que **não** pertence ao Ministério Público: **Procurador do Estado** (Advocacia Pública).
+> - **BADESC (2010 · Advogado · ID 983964932 · Gab D · p. 51):** corretas II e III; errada I (vitaliciedade do membro do MP é após 2 anos, mas não há perda por decisão administrativa — só sentença transitada em julgado).
+> - **TJ-AM (2013 · Auxiliar · ID 1664831830 · Gab C · p. 52):** princípios institucionais expressos do MP (art. 127, § 1º): **unidade, indivisibilidade e independência funcional**.
+> - **OAB (2012 · adaptada · ID 4001379708 · Gab A · p. 53):** incorreta: o **PGJ do DF** (MPDFT integra o MPU!) **não** é destituído pela Câmara Legislativa, mas por **maioria absoluta do Senado Federal** (art. 128, § 4º).
+> - **TJ-PA (2009 · Juiz · ID 1248962695 · Gab A · p. 53):** exceção às funções do MP: exerce controle externo da atividade policial, mas **não pode avocar a presidência de inquérito policial** (art. 129, VII).
+> - **TJ-BA (2014 · Analista · ID 1540401452 · Gab E · p. 56):** garantias dos membros do MP (art. 128, § 5º, I): **vitaliciedade, inamovibilidade e irredutibilidade de subsídio**.
+> - **TJ-AM (2013 · Analista · ID 1569576448 · Gab C · p. 67):** **não** pode ser objeto de ação civil pública (art. 1º, p.ú., Lei 7.347/1985): pretensão que envolva **contribuições previdenciárias** (nem tributos, FGTS ou outros fundos de beneficiários determináveis).
+
 ### - Da Advocacia Pública (arts. 131 e 132 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/454?indice=1&materia=1951)
@@ -4644,6 +5718,14 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **PGFN — por que tem destaque próprio (§ 3º):** é o órgão da AGU especializado em **dívida ativa tributária** — a razão prática é que a cobrança de tributos exige conhecimento técnico específico (execução fiscal, parcelamento, prescrição/decadência tributária), então a CF já reserva essa fatia à PGFN dentro da estrutura da AGU.
 > - **Procuradores estaduais/distritais (art. 132):** mesma lógica da AGU, em escala estadual — representação judicial **e** consultoria jurídica do Estado/DF; estabilidade **diferenciada**: **3 anos** (não os 2 da vitaliciedade do MP/Magistratura), com avaliação de desempenho da corregedoria.
 > ⚠️ **O que falta na CF:** não há um artigo equivalente para **Procuradores Municipais** — a advocacia pública municipal (PGM) não tem section própria na Constituição; organiza-se por lei municipal, com base no regime geral de servidores públicos.
+
+> [!example]- Questões FGV — Advocacia Pública (AGU, PGFN e PGEs), arts. 131 e 132 (PDF 16 — 6 questões FGV)
+> - **CM Caruaru (2015 · Analista · ID 1225310116 · Gab A · p. 54):** F–F–V sobre a AGU: AGU **não** tem autonomia funcional/administrativa/financeira (vinculada ao Executivo), e o Advogado-Geral da União é de **livre nomeação** pelo Presidente (não precisa ser da carreira).
+> - **SSP-AM (2015 · Técnico · ID 1055706698 · Gab E · p. 55):** **Procurador-Geral do Estado** pode ser escolhido dentre **não integrantes da carreira** (STF); vedada a divisão da PGE em procuradorias paralelas.
+> - **TJ-RJ (2014 · Analista · ID 1718876725 · Gab E · p. 57):** lei estadual transferindo execuções fiscais para procuradoria autônoma fora da PGE: **inconstitucional** — unicidade da representação judicial/consultoria estadual na **PGE** (art. 132; PGFN separada existe só na União, art. 131, § 3º).
+> - **AL-MT (2013 · adaptada · ID 4001379713 · Gab Errado · p. 58):** errado: Procuradores de Estado têm **estabilidade** após 3 anos (art. 132, p.ú.), **não vitaliciedade**.
+> - **AL-MT (2013 · adaptada · ID 4001379716 · Gab Errado · p. 58):** errado: o Advogado-Geral da União é de **livre nomeação** pelo Presidente da República, **sem aprovação prévia do Senado** (art. 131, § 1º).
+> - **PGE-RO (2015 · Analista · ID 1687940586 · Gab D · p. 64):** ingresso na carreira de Procurador de Estado: **concurso público de provas e títulos com participação da OAB em todas as fases** (art. 132; estabilidade, não vitaliciedade).
 
 ### - Advocacia Privada e Defensoria Pública (arts. 133 a 135 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -4671,6 +5753,14 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
         
 
 
+
+> [!example]- Questões FGV — Advocacia Privada e Defensoria Pública, arts. 133 a 135 (PDF 16 — 6 questões FGV)
+> - **DPE-RJ (2018 · Técnico · ID 62123633 · Gab D · p. 58):** atuação gratuita da Defensoria Pública aos necessitados estende-se tanto ao plano **judicial quanto ao extrajudicial** (orientação jurídica, art. 134).
+> - **DPE-RJ (2018 · Técnico Superior · ID 62128901 · Gab C · p. 59):** princípios institucionais da Defensoria Pública (art. 134, § 4º, EC 80/2014): **unidade, indivisibilidade e independência funcional**.
+> - **DPE-RJ (2018 · Técnico Superior · ID 62127619 · Gab C · p. 60):** Governador suspendendo licitação da Defensoria Estadual: **ilícito** por violar a **autonomia administrativa** da Defensoria Pública (art. 134, § 2º).
+> - **PGE-RO (2015 · Técnico · ID 1733887358 · Gab A · p. 61):** Defensoria Pública Estadual pode **elaborar sua própria proposta orçamentária** dentro dos limites da LDO (art. 134, § 2º).
+> - **AL-MT (2013 · adaptada · ID 4001379718 · Gab Errado · p. 66):** errado: autonomia funcional, administrativa e iniciativa orçamentária alcançam **também a DPU e a DPDF** (art. 134, § 3º, EC 74/2013), não só as Estaduais.
+> - **DPE-RJ (2014 · Técnico Superior · ID 1500856534 · Gab C · p. 66):** literalidade do art. 133: o **advogado é indispensável à administração da justiça**, inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei.
 
 # Bloco D:
 

@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Constitucional
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Constitucional/15. Poder Judiciário.pdf
   - inbox/RFB/Direito-Constitucional/md/15. Poder Judiciário.md
   - inbox/RFB/Direito-Constitucional/16. 15. Funções essenciais à Justiça.pdf
   - inbox/RFB/Direito-Constitucional/md/16. 15. Funções essenciais à Justiça.md
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 12 - Poder Judiciário e Funções Essenciais à Justiça (Arts. 92 a 135)
@@ -38,4 +38,11 @@ Nota temática de recalibragem FGV para o Poder Judiciário e as Funções Essen
 
 ## Pendências de leitura
 
-- Leitura integral das 139 páginas de `15. Poder Judiciário.md` e das 79 páginas de `16. 15. Funções essenciais à Justiça.md` (218 páginas no total) antes de alterar o status para `fichado`.
+- ~~Leitura integral das 139 páginas de `15. Poder Judiciário.md` e das 79 páginas de `16. 15. Funções essenciais à Justiça.md` (218 páginas no total) antes de alterar o status para `fichado`.~~ feita em 13/12/2026.
+
+## Registro de absorção (13/12/2026)
+
+- Leitura e distribuição concluídas de `15. Poder Judiciário.md` (**2 `###` novos** fechando a lacuna do Poder Judiciário no Bloco C, com literal da CF/88 arts. 92, 94–95, 97, 101–102, 103-B, 105 e 109 do Planalto 05/12/2026, 2 lupas e **58 questões FGV novas**; 3 já na nota — `59153390`, `4001040467` SEFAZ-AM Q37 e `4001040473` SEFAZ-AM Q38 — e 1 repetida interna fora) e `16. 15. Funções essenciais à Justiça.md` (**36 questões FGV novas** nos headings existentes; 1 já na nota e 1 repetida interna fora) em [[P1 - Direito Constitucional]]; total **94 questões FGV novas**. **Direito Constitucional 12/12 concluído.**
+  - [[P1 - Direito Constitucional#Órgãos do Judiciário, Garantias/Vedações da Magistratura, Quinto Constitucional e CNJ (arts. 92 a 99 e 103-B)]] (novo; 25).
+  - [[P1 - Direito Constitucional#Competências do STF, STJ, Justiça Federal e Demais Justiças (arts. 101 a 126)]] (novo; 33).
+  - [[P1 - Direito Constitucional#- Ministério Público (arts. 127 a 130 da CF/1988)]] (24), [[P1 - Direito Constitucional#- Da Advocacia Pública (arts. 131 e 132 da CF/1988)]] (6) e [[P1 - Direito Constitucional#- Advocacia Privada e Defensoria Pública (arts. 133 a 135 da CF/1988)]] (6).

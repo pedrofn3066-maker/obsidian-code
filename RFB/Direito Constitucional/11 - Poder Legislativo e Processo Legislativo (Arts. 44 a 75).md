@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Constitucional
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Constitucional/12. Poder Legislativo.pdf
   - inbox/RFB/Direito-Constitucional/md/12. Poder Legislativo.md
   - inbox/RFB/Direito-Constitucional/13. Processo Legislativo.pdf
   - inbox/RFB/Direito-Constitucional/md/13. Processo Legislativo.md
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 11 - Poder Legislativo e Processo Legislativo (Arts. 44 a 75)
@@ -38,4 +38,10 @@ Nota temática de recalibragem FGV para o Poder Legislativo, fiscalização cont
 
 ## Pendências de leitura
 
-- Leitura integral das 135 páginas de `12. Poder Legislativo.md` e das 169 páginas de `13. Processo Legislativo.md` (304 páginas no total) antes de alterar o status para `fichado`.
+- ~~Leitura integral das 135 páginas de `12. Poder Legislativo.md` e das 169 páginas de `13. Processo Legislativo.md` (304 páginas no total) antes de alterar o status para `fichado`.~~ feita em 13/12/2026 (em 2 lotes).
+
+## Registro de absorção (13/12/2026)
+
+- Leitura e distribuição concluídas de `12. Poder Legislativo.md` (**Lote A**, 66 questões FGV novas; 3 já na nota — `4000836597`, `4000818799` e `4001040463` SEFAZ-AM Q36 — fora) e `13. Processo Legislativo.md` (**Lote B**, **3 `###` novos** fechando a lacuna de Processo Legislativo no Bloco C, com literal da CF/88 arts. 59–69 do Planalto 05/12/2026, 3 lupas e **81 questões FGV novas**; 5 CESPE, 2 já na nota e 4 repetidas internas fora) em [[P1 - Direito Constitucional]]; total **147 questões FGV novas**.
+  - **Lote A (arts. 44–58 e 70–75 — 66 FGV):** [[P1 - Direito Constitucional#- Do Senado Federal (art. 52 da CF/1988)]] / Congresso–Câmara–Senado (9), [[P1 - Direito Constitucional#- Dos Deputados e Senadores (arts. 53 a 56 da CF/1988)]] (11), [[P1 - Direito Constitucional#- Das Comissões Parlamentares - Permanentes e Temporárias (art. 58 da CF/1988)]] (12), [[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)]] (24), [[P1 - Direito Constitucional#- Sistema de Controle Interno (art. 74 da CF/1988)]] (2) e [[P1 - Direito Constitucional#- Tribunais de Contas Estaduais, Distrital e Municipais]] (8).
+  - **Lote B (arts. 59–69 — 3 `###` novos + 81 FGV):** [[P1 - Direito Constitucional#Processo Legislativo Ordinário, Leis Complementares, Iniciativa e Veto (arts. 59, 61 e 63 a 69)]] (35), [[P1 - Direito Constitucional#Medidas Provisórias e Leis Delegadas (arts. 62 e 68)]] (16) e [[P1 - Direito Constitucional#Reforma Constitucional e Emendas (art. 60)]] (30, incl. RFB 2023 Analista Tributário).
