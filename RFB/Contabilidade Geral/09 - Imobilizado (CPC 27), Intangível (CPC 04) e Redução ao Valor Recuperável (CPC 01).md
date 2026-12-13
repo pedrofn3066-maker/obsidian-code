@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Geral
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Geral/20. 11. Tratamento das Depreciações,.pdf
   - inbox/RFB/Contabilidade-Geral/md/20. 11. Tratamento das Depreciações,.md
@@ -12,7 +12,7 @@ fontes:
   - inbox/RFB/Contabilidade-Geral/md/21. 21. Ativos Intangíveis, conceito.md
   - inbox/RFB/Contabilidade-Geral/22. 10. Redução ao valor recuperável.pdf
   - inbox/RFB/Contabilidade-Geral/md/22. 10. Redução ao valor recuperável.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 09 - Imobilizado (CPC 27), Intangível (CPC 04) e Redução ao Valor Recuperável (CPC 01)
@@ -44,3 +44,4 @@ Nota temática do bloco de ativos não circulantes operacionais e teste de recup
 ## Pendências de leitura
 
 - Leitura integral dos PDFs 20 (40 p.), 21 (80 p.) e 22 (54 p.) — 174 páginas no total — antes de alterar o status para `fichado`, priorizando o PDF 22 (CPC 01).
+- Fichado em 12/12/2026: 63 questões FGV dos PDFs 20, 21 e 22 na `P2 - Contabilidade Avançada e de Custos` (12 em Imobilizado, 4 em Depreciação, 20 em Intangível e 27 em Redução ao Valor Recuperável) e dois literais: CPC 27, item 11 (segurança e exigência ambiental) e a renovação do direito no CPC 04. A de móveis a prazo da SEFAZ-MG 2023 já estava na nota.

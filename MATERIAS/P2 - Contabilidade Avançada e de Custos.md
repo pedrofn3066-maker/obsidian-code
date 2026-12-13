@@ -2794,6 +2794,35 @@ Quando não for possível estimar o valor recuperável para um ativo individualm
 > - [[#Demonstração do Resultado do Exercício;|DRE]]: evidenciação das perdas e reversões nas outras receitas e despesas operacionais.
 
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 01)
+> - FGV, DPE-RO 2025 (Técnico) → avaliar se há indicação de desvalorização **ao fim de cada período de reporte** (gab. A, PDF 22 p. 33).
+> - FGV, SEFAZ-ES 2021 (Auditor) → queda de valor acima do esperado e mudança adversa no ambiente são **fontes externas (I e II)**; o relatório da controladoria é fonte interna (gab. C, PDF 22 p. 44).
+> - FGV, CFC 2025 (Perito) → goodwill e marca de vida útil indefinida: **testar anualmente, haja ou não indício de perda** (gab. C, PDF 22 p. 31).
+> - FGV, MPE-SC 2022 (Analista) → **o goodwill de combinação de negócios é testado anualmente** (gab. B, PDF 22 p. 42).
+> - FGV, TJ-GO 2014 (Técnico) → UGC com valor acima do de mercado: antes de reconhecer perda, **verificar o valor em uso** (gab. C, PDF 22 p. 52).
+> - FGV, CFC 2025 (Perito) → valor líquido de venda R$ 65.000 e valor em uso R$ 68.000: valor recuperável de **R$ 68.000** (o maior) (gab. B, PDF 22 p. 36).
+> - FGV, CFC 2025 (Perito) → UGC com valor contábil de R$ 12 milhões, valor justo líquido de R$ 8,5 milhões e valor em uso de R$ 9,2 milhões: **perda de R$ 2,8 milhões**, porque o recuperável é o maior dos dois (gab. E, PDF 22 p. 36).
+> - FGV, CFC 2025.2 (Exame) → terreno de R$ 80.000 com valor em uso de R$ 75.000: sem perda só se o valor justo líquido for **maior que R$ 79.999,99** (gab. B, PDF 22 p. 35).
+> - FGV, IMBEL 2021 (Contador) → não é preciso estimar o valor justo líquido quando **o valor em uso já supera o valor contábil** (gab. A, PDF 22 p. 46).
+> - FGV, AMAZUL 2026 (Contador) → máquina sem valor justo mensurável: **o valor em uso é o recuperável e a perda é de R$ 2.000** (gab. A, PDF 22 p. 30).
+> - FGV, AMAZUL 2026 (Técnico) → terreno de R$ 250.000 com valor justo líquido de R$ 258.000: perda **zero** (gab. A, PDF 22 p. 31).
+> - FGV, DPE-RO 2025 (Analista) → terreno de R$ 150.000, valor em uso R$ 140.000 e valor justo líquido R$ 155.000: fica em **R$ 150.000** (gab. B, PDF 22 p. 32).
+> - FGV, SEFAZ-AM 2022 (Assistente) → terreno de R$ 100.000 com valor em uso de R$ 110.000: **não há impacto** (gab. E, PDF 22 p. 41).
+> - FGV, Pref. São José dos Campos 2024 (Auditor) → terreno de R$ 120.000, valor justo líquido R$ 100.000 e valor em uso R$ 90.000: **perda por desvalorização de R$ 20.000** (gab. D, PDF 22 p. 38).
+> - FGV, ALE-GO 2026 (Contador) → câmeras sem valor em uso, valor contábil R$ 4.000 e valor justo líquido R$ 3.500: **reconhecer a perda contra o resultado** (gab. D, PDF 22 p. 28).
+> - FGV, ALE-RO 2026 (Analista) → computadores de R$ 48.000 com valor em uso de R$ 50.000 (licença gratuita e antivírus fora): ficam em **R$ 48.000**, sem perda (gab. C, PDF 22 p. 27).
+> - FGV, TCM-SP 2015 (Agente) → lançamento da perda de R$ 12.000: **D Perda por desvalorização (resultado) e C Perdas estimadas por valor não recuperável (redutora do ativo)** (gab. A, PDF 22 p. 47).
+> - FGV, TCM-SP 2015 (Agente) → instalação com valor contábil de R$ 46 milhões, valor justo de R$ 47 milhões menos R$ 3 milhões de venda e valor em uso de R$ 40 milhões: apresentada por **R$ 44.000.000** (gab. C, PDF 22 p. 48).
+> - FGV, TJ-RJ 2026 → usina com valor contábil de R$ 250.000 reduzida a R$ 210.000 (valor justo acima do valor em uso de R$ 200.000), 4 anos restantes: nova depreciação de **R$ 52.500** (gab. C, PDF 22 p. 26). ⚠️ O enunciado traz valor justo de R$ 210.000.000; a resolução usa R$ 210.000.
+> - FGV, SEFAZ-ES 2021 (Auditor) → máquina de R$ 400.000 em 10 anos com teste anual: depreciação acumulada em 31/12/X5 de **R$ 180.000** (gab. D, PDF 22 p. 43). ⚠️ A tabela do teste não veio no texto do PDF.
+> - FGV, CGE-SC 2023 (Auditor) → goodwill de R$ 20.000 reduzido a R$ 18.000 e depois recuperável de R$ 22.000: **não há reconhecimento** (a perda do goodwill não se reverte) (gab. E, PDF 22 p. 38).
+> - FGV, PGM Niterói 2023 (Analista) → com indício de perda num ativo da UGC que tem goodwill: **testar primeiro o ativo e só depois a UGC** (gab. E, PDF 22 p. 39).
+> - FGV, CFC 2025.2 (Exame) → o valor em uso reflete **as variações esperadas dos fluxos, as estimativas de fluxos e o valor do dinheiro no tempo (II, III e IV)**, não o valor pago na aquisição (gab. D, PDF 22 p. 34).
+> - FGV, Pref. Paulínia 2021 (Auditor Fiscal) → os fluxos incluem **entradas do uso contínuo e saídas necessárias para gerá-las (I e IV)** (gab. C, PDF 22 p. 45).
+> - FGV, DPE-MT 2015 (Analista) → os fluxos incluem **as saídas necessariamente incorridas para gerar as entradas do uso contínuo** (tributos sobre a renda, financiamento e passivos já reconhecidos ficam fora) (gab. E, PDF 22 p. 51).
+> - FGV, Pref. Rio de Janeiro 2023 (Auditor) → sem taxa específica do ativo no mercado, **usam-se substitutos para estimar a taxa de desconto** (gab. C, PDF 22 p. 40).
+> - FGV, DPE-RO 2015 (Analista) → concessão com balsas em três rios, todas com valor contábil abaixo do recuperável: perda **zero** (gab. A, PDF 22 p. 49).
+
 ### - Instrumentos Financeiros (CPC 48);
 - [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-11-11
 
@@ -3086,6 +3115,9 @@ Cada linha abaixo já foi o enunciado inteiro de uma questão:
 
 ⚠️ Para sobressalente virar ativo imobilizado, a questão precisa dizer **expressamente** "uso por mais de um período" ou destinação a peças estratégicas de reposição.
 
+> [!quote]- Literal: itens por segurança ou exigência ambiental (CPC 27, item 11; PDF 20 p. 23)
+> "Itens do ativo imobilizado podem ser adquiridos por razões de segurança ou ambientais. A aquisição de tal ativo imobilizado, embora não aumentando diretamente os futuros benefícios econômicos de qualquer item específico já existente do ativo imobilizado, pode ser necessária para que a entidade obtenha os benefícios econômicos futuros dos seus outros ativos. Esses itens do ativo imobilizado qualificam-se para o reconhecimento como ativo porque permitem à entidade obter benefícios econômicos futuros dos ativos relacionados acima dos benefícios que obteria caso não tivesse adquirido esses itens."
+
 #### Reconhecimento e avaliação inicial
 
 Reconhece quando for **provável** que os benefícios econômicos futuros fluirão para a entidade **e** o custo puder ser mensurado confiavelmente. Duas subcontas: **bens em operação** (já em uso) e **imobilizado em andamento** (ainda não operando).
@@ -3209,6 +3241,20 @@ Na Lei 6.404/1976 com as alterações da Lei 11.638/2007, a **reavaliação espo
 > **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q62]]
 
 Depreciação do imobilizado: [[#- Depreciação, Amortização e Exaustão;|seção própria]]. Impairment: [[#- Redução ao Valor Recuperável (CPC 01);|CPC 01]]. Custos de empréstimos: CPC 20.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 27)
+> - FGV, SEFAZ-BA 2022 (Agente) → filtro exigido para a fábrica continuar: **imobilizado, porque cria condições para obter os benefícios dos outros ativos** (CPC 27, item 11) (gab. E, PDF 20 p. 30).
+> - FGV, CM São Paulo 2024 (Consultor) → grades que não aumentam o benefício do terreno, mas são necessárias ao atendimento: **ativo imobilizado** (gab. A, PDF 20 p. 22).
+> - FGV, TJ-RN 2023 (Analista) → custo ativável: nota com impostos, entrega, preparação do local, consultores e desmontagem (sem custos administrativos e perdas operacionais): **R$ 4.300.000** (gab. C, PDF 20 p. 28).
+> - FGV, TCE-TO 2022 (Analista) → caminhão sem seguro anual e IPVA: custo de **R$ 365.000** (gab. B, PDF 20 p. 31).
+> - FGV, CM Aracaju 2021 (Contador) → equipamento pago em parcelas: os R$ 60.000 de juros ficam fora do custo, que é **R$ 522.800** (gab. C, PDF 20 p. 35).
+> - FGV, PC-AM 2021 (Perito) → juros da compra parcelada da máquina, na aquisição: **retificadora do passivo** (gab. E, PDF 20 p. 29).
+> - FGV, SEFAZ-ES 2021 (Auditor) → computadores de R$ 30.000 a prazo pagos à vista por R$ 28.000: **D Computadores R$ 28.000, C Caixa R$ 28.000** (gab. A, PDF 20 p. 31).
+> - FGV, SEFAZ-ES 2021 (Auditor) → computadores e peças de reposição para a vida útil deles: **imobilizado / imobilizado** (gab. E, PDF 20 p. 33).
+> - FGV, FunSaúde-CE 2021 (Técnico) → vagas da garagem do prédio próprio alugadas aos funcionários: **ativo imobilizado** (gab. D, PDF 20 p. 34).
+> - FGV, SEFAZ-MG 2023 (Auditor) → material de construção para a expansão do escritório: **R$ 40.000 no ativo imobilizado** (imobilizado em andamento) (gab. D, PDF 20 p. 26).
+> - FGV, Pref. São José dos Campos 2024 (Auditor) → é imobilizado em andamento: **bens em uso na fase pré-operacional, ligados ao desenvolvimento de um projeto** (gab. E, PDF 20 p. 20).
+> - FGV, RFB 2023 (Analista Tributário) → divulgação obrigatória pela NBC TG 27: **gastos reconhecidos no valor contábil do item durante a construção** (os demais itens são divulgação incentivada) (gab. B, PDF 20 p. 27).
 
 ### - Intangível (CPC 04);
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
@@ -3351,6 +3397,33 @@ A entidade avalia se a vida útil do ativo intangível é definida ou indefinida
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|Imobilizado (CPC 27)]] — distinção entre software integrado (hardware) e software autônomo (intangível); [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);|Impairment (CPC 01)]] — teste anual obrigatório para intangíveis com vida útil indefinida e goodwill; [[P2 - Contabilidade Avançada e de Custos#- Combinação de Negócios (CPC 15);|CPC 15]] — ágio por rentabilidade futura (goodwill).
 
+> [!quote]- Literal: renovação do direito sem custo significativo (CPC 04; PDF 21 p. 32)
+> "Segundo o CPC 04, a existência dos seguintes fatores, entre outros, indica que a entidade está apta a renovar os direitos contratuais ou outros direitos legais sem custo significativo: a) existem evidências, possivelmente com base na experiência, de que os direitos contratuais ou outros direitos legais serão renovados. Se a renovação depender de autorização de terceiros, devem ser incluídas evidências de que essa autorização será concedida; b) existem evidências de que quaisquer condições necessárias para obter a renovação serão cumpridas; e c) o custo de renovação para a entidade não é significativo se comparado aos benefícios econômicos futuros que se espera fluam para a entidade a partir dessa renovação. Caso esse custo seja significativo, quando comparado aos benefícios econômicos futuros esperados, o custo de 'renovação' deve representar, em essência, o custo de aquisição de um novo ativo intangível na data da renovação."
+>
+> Com renovação a custo insignificante, o período renovado entra na vida útil (ver Pref. Cuiabá 2014 no callout abaixo: 5 + 15 = 20 anos).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 04)
+> - FGV, SUDENE 2013 (Contador) → o intangível é reconhecido quando **o custo pode ser mensurado com confiabilidade** (com o benefício provável para a entidade) (gab. B, PDF 21 p. 11).
+> - FGV, PC-AM 2021 (Perito) → o que separa o intangível do goodwill: **o intangível é identificável** (gab. A, PDF 21 p. 66).
+> - FGV, SEFAZ-ES 2021 (Auditor) → entre os gerados internamente, costumam ir ao intangível **os softwares** (marcas, títulos e listas de clientes gerados internamente, não) (gab. B, PDF 21 p. 69).
+> - FGV, TJ-TO 2022 (Contador) → valor amortizável: **custo, ou valor que o substitua, menos o valor residual** (gab. B, PDF 21 p. 69).
+> - FGV, AMAZUL 2026 (Técnico) → R$ 60.000, 6 anos, amortização anual de R$ 8.000: valor residual de **R$ 12.000** (gab. E, PDF 22 p. 29).
+> - FGV, Pref. São José dos Campos 2024 (Analista) → a amortização entra no valor de outro ativo quando o intangível é usado na produção: **faz parte do custo dos estoques** (gab. D, PDF 21 p. 62).
+> - FGV, Pref. Caraguatatuba 2024 (Técnico) → marca de vida útil indefinida: **não é depreciada, exaurida nem amortizada** (gab. E, PDF 21 p. 63).
+> - FGV, Pref. Cuiabá 2014 (Auditor Fiscal) → direito de 5 anos renovável a custo insignificante, com intenção de renovar por mais 15: vida útil de **20 anos** (gab. D, PDF 21 p. 32).
+> - FGV, CGM Rio de Janeiro 2023 (Contador) → exemplo da fase de pesquisa: **avaliação de alternativas para possíveis materiais do produto** (gab. A, PDF 21 p. 64).
+> - FGV, IMBEL 2021 (Supervisor) → atividade de pesquisa: **projeto, avaliação e seleção final de alternativas** (protótipo e fábrica-piloto são desenvolvimento) (gab. C, PDF 21 p. 71).
+> - FGV, Pref. Paulínia 2021 (Auditor Fiscal) → requisito que **não** existe para ativar o desenvolvimento: **estimar os gastos da fase de pesquisa** (gab. B, PDF 21 p. 70).
+> - FGV, Pref. Rio de Janeiro 2023 (Analista) → pesquisa só terminou em 30/10; lançamento e treinamento ficam fora do custo: **todos os gastos são despesa** (gab. A, PDF 21 p. 65).
+> - FGV, SMF Niterói 2015 (Contador) → medicamento: entra no intangível só o gasto da fase de desenvolvimento, **R$ 350.000** (gab. B, PDF 21 p. 73).
+> - FGV, TJ-GO 2014 (Analista) → **R$ 120.000 de intangível e R$ 65.000 de despesa** (pesquisa e treinamento), com divulgação da pesquisa em notas (gab. A, PDF 21 p. 79).
+> - FGV, TJ-RO 2015 (Analista) → treinamento não é ativo porque **a entidade não controla o desligamento dos funcionários** (gab. E, PDF 21 p. 75).
+> - FGV, DPE-RO 2015 (Analista) → sistemas comprados separadamente por $ 7.600.000 (valor justo de $ 6.100.000): **$ 7.600.000 de intangível**, pelo custo (gab. E, PDF 21 p. 77).
+> - FGV, Pref. Niterói 2015 (Fiscal) → direitos de operação aeroportuária da adquirida, numa combinação de negócios: **intangível pelo valor justo na data da aquisição** (gab. A, PDF 21 p. 72).
+> - FGV, Pref. Recife 2014 (Auditor do Tesouro) → software (publicidade fora) com retorno de R$ 150.000 em 31/12/2012: valor contábil em 31/12/2013 de **R$ 112.500** (gab. A, PDF 21 p. 37; repetida na p. 47).
+> - FGV, MP-GO 2022 (Analista) → direito sobre a folha de pagamento (publicidade fora) com perda e recuperação: **R$ 160.000 e R$ 100.000** (gab. B, PDF 21 p. 66).
+> - FGV, CM Caruaru 2015 (Analista) → direito sobre a folha com dois estudos de retorno: valor contábil em 31/12/2014 de **R$ 53.333,00** (gab. B, PDF 21 p. 76).
+
 ### - Depreciação, Amortização e Exaustão;
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
@@ -3472,6 +3545,12 @@ Quota de Exaustão = Custo Contábil da Jazida/Reserva × Taxa de Exaustão
 > - Confundir "Valor Justo de Mercado aumentou" com "Valor Residual aumentou": se o examinador disser "o valor justo da máquina subiu para R$ 120.000 no mercado de usados", a depreciação **continua normalmente** sobre o custo original. Somente a elevação do valor residual esperado ao final da vida útil zera a depreciação.
 > - Lançar exaustão diretamente como despesa do exercício: se a empresa extraiu minério e guardou no pátio para venda futura, a exaustão compõe o **custo dos estoques** produzidos, só transitando para a DRE quando o minério for vendido (CPV).
 
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, depreciação)
+> - FGV, CGE-PB 2024 (Auditor) → jato, motor e pneus com vidas úteis diferentes: **5 anos para o motor, 2 para os pneus e 7 para o jato** (gab. B, PDF 20 p. 23).
+> - FGV, Pref. Caraguatatuba 2024 (Controlador) → informação nova permite rever **vida útil, valor residual e método de depreciação** (gab. E, PDF 20 p. 24).
+> - FGV, SEFIN-RO 2017 (Técnico Tributário) → veículo com nova vida útil e sem valor residual a partir de 31/12/2015 (a taxa fiscal de 20% não vale): valor em 31/12/2016 de **R$ 25.750** (gab. B, PDF 20 p. 36).
+> - FGV, DPE-RJ 2014 (Técnico Superior) → depreciação começa quando a máquina fica **pronta para uso (12/05)** e para quando é **classificada como mantida para venda (15/08)** (gab. C, PDF 20 p. 38).
 
 # Bloco C:
 
@@ -8983,6 +9062,29 @@ O CPC 16 disciplina os métodos de atribuição de custos a serem seguidos de fo
 > - [[#- Demonstração de Fluxo de Caixa (CPC 03)|DFC]]: variação de estoques no fluxo operacional pelo método indireto.
 
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 16)
+> - FGV, Pref. Niterói 2018 (Auditor) → estoque com preço de venda abaixo do custo: **D despesa operacional e C conta redutora do ativo** (gab. A, PDF 19 p. 26).
+> - FGV, AMAZUL 2026 (Auditor) → valor de mercado abaixo do custo: **reconhecer provisão para perdas e ajustar o estoque ao valor recuperável** (gab. C, PDF 19 p. 19).
+> - FGV, TJ-SE 2023 (Analista) → custo R$ 100.000 e VRL R$ 90.000 (custo de reposição e valor justo não servem): estoque de **R$ 90.000** (gab. C, PDF 19 p. 30).
+> - FGV, ALE-GO 2026 (Contador) → estoque em elaboração: VRL = 100 × (R$ 500 − R$ 100) − R$ 8.000 de custo para concluir = **R$ 32.000** (gab. C, PDF 19 p. 19).
+> - FGV, Pref. Rio de Janeiro 2023 (Analista) → custo R$ 50, venda R$ 40 e conserto de R$ 15: **VRL R$ 25 e perda R$ 25** (gab. E, PDF 19 p. 38).
+> - FGV, CM Caruaru 2015 (Analista) → bonecas com preço reduzido depois do lançamento de um concorrente: estoque final de **R$ 480,00** (gab. B, PDF 19 p. 11; repetida no PDF 8 p. 6).
+> - FGV, IMBEL 2021 (Comprador) → bolsas em promoção abaixo do custo: estoque final de **R$ 1.350,00** (gab. C, PDF 19 p. 29).
+> - FGV, IMBEL 2021 (Analista) → caixas a R$ 25 de custo (com frete) e venda a R$ 22: estoque de **R$ 110** (gab. B, PDF 19 p. 23).
+> - FGV, SMF Cuiabá 2016 (Auditor Fiscal) → custo unitário R$ 21 (MP, MOD, CIF e depreciação ÷ 200) e venda a R$ 22: valor unitário de **R$ 21,00** (gab. B, PDF 19 p. 30).
+> - FGV, MP-GO 2022 (Analista) → estoque com transporte e seguro (móvel e comissão fora) e queda de preço: **R$ 5.400** (gab. A, PDF 19 p. 40).
+> - FGV, Pref. Caraguatatuba 2024 (Contador) → aluguel do veículo, motorista e gasolina do trajeto entram no custo: **R$ 105,00 por relógio** (gab. E, PDF 19 p. 21).
+> - FGV, IMBEL 2021 (Contador) → entra no custo do estoque: **imposto de importação e tributos não recuperáveis** (gab. A, PDF 19 p. 21).
+> - FGV, IMBEL 2021 (Supervisor) → das opções, a única que **não** é despesa do período: **imposto de importação e tributos não recuperáveis** (gab. B, PDF 19 p. 28).
+> - FGV, MP-GO 2022 (Analista) → **não** entra no custo: **valor anormal de desperdício de materiais** (gab. D, PDF 19 p. 44).
+> - FGV, RFB 2023 (Analista Tributário) → armazenagem incluída no estoque da indústria só se **necessária ao processo produtivo entre uma fase e outra** (gab. D, PDF 19 p. 32).
+> - FGV, TCE-BA 2023 (Auditor) → transferência entre armazéns internos entra no custo; entre lojas, não: **custo +R$ 100.000 e despesa +R$ 20.000** (gab. E, PDF 19 p. 39).
+> - FGV, IMBEL 2021 (Analista de Custos) → metade das 200 camisetas saiu com defeito: **estoque R$ 1.600 e despesa R$ 1.600** (gab. C, PDF 19 p. 24).
+> - FGV, IMBEL 2021 (Comprador) → estoque destruído em incêndio: **despesa na DRE** (gab. C, PDF 19 p. 25).
+> - FGV, RFB 2023 (Analista Tributário) → bens produzidos e segregados para projetos específicos: **identificação específica dos custos individuais** (gab. E, PDF 19 p. 35).
+> - FGV, IMBEL 2021 (Analista) → custo pela redução do preço de venda na margem bruta: **método do varejo** (gab. D, PDF 19 p. 22).
+> - FGV, PC-RN 2020 (Agente) → estoque adquirido para venda: **ativo circulante** (gab. A, PDF 19 p. 45).
+
 ## Operações com Mercadoria(CMV, RCM, Tributos, Frete, etc.)
 - [ ] status [dom:: 4] [peso:: 3] [prova:: 2]
 
@@ -9097,6 +9199,12 @@ A correta contabilização desses eventos exige confronto sistemático:
 > **3. Onde o candidato erra e como a banca cobra:**
 > - Deduzir o desconto financeiro da base de cálculo do ICMS ou da receita bruta de vendas (a banca tenta somar os dois descontos no início da DRE).
 > - Na devolução de vendas: esquecer que deve haver estorno proporcional do ICMS sobre vendas (`D – ICMS a Recolher / C – Despesa de ICMS`) e reversão do CMV contra o estoque (`D – Estoque / C – CMV`).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, operações com mercadorias)
+> - FGV, SEFAZ-AM 2022 (Técnico) → compra à vista de R$ 50.000 com ICMS de 18%: **D Estoque R$ 41.000, D ICMS a recuperar R$ 9.000, C Caixa R$ 50.000** (gab. D, PDF 19 p. 43).
+> - FGV, PC-PI 2026 (Perito) → compra de R$ 80.000 com ICMS de 12%: estoque de **R$ 70.400** (gab. C, PDF 19 p. 20).
+> - FGV, IMBEL 2021 (Comprador) → desconto de 10% à vista, frete pago pelo fornecedor, seguro pago pela empresa e armário fora: custo de **R$ 59.000** (gab. A, PDF 19 p. 25).
+> - FGV, CGE-SC 2023 (Auditor) → compra à vista de R$ 5.000 paga por R$ 4.800: **estoques R$ 4.800**, sem conta de desconto (gab. A, PDF 19 p. 33).
 
 ## - Eventos Subsequentes (CPC 24)
 - [ ] status [dom:: 2] [peso:: 3]

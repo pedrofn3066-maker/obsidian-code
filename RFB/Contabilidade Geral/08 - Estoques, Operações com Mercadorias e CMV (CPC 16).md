@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Geral
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Geral/8. 18. Operações com mercadorias, fa.pdf
   - inbox/RFB/Contabilidade-Geral/md/8. 18. Operações com mercadorias, fa.md
@@ -12,7 +12,7 @@ fontes:
   - inbox/RFB/Contabilidade-Geral/md/15. Controle de Estoque.md
   - inbox/RFB/Contabilidade-Geral/19. 18. Operações com mercadorias, f.pdf
   - inbox/RFB/Contabilidade-Geral/md/19. 18. Operações com mercadorias, f.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 08 - Estoques, Operações com Mercadorias e CMV (CPC 16)
@@ -42,3 +42,4 @@ Nota temática focada em operações com mercadorias, apuração de CMV e CPC 16
 ## Pendências de leitura
 
 - Leitura integral dos PDFs 8 (38 p.), 15 (47 p.) e 19 (47 p.) — 132 páginas no total — antes de alterar o status para `fichado`, priorizando o PDF 19 (CPC 16 com questões FGV).
+- Fichado em 12/12/2026: 25 questões FGV do PDF 19 (a do PDF 8 repete; o PDF 15 só tem FCC) na `P2 - Contabilidade Avançada e de Custos`, 21 em Estoques (CPC 16) e 4 em Operações com Mercadoria. Ficaram de fora a de canetas da RFB 2023 e a de calculadoras da SEFAZ-MG 2023, que já estavam na nota pelas provas resolvidas.
