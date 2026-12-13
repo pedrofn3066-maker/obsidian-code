@@ -1295,6 +1295,10 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **A armadilha:** C: ""vem" recebe acento diferencial quando empregado com sujeito no singular"; D: ""vem" não recebe acento por ser monossílabo tônico terminado em -em"; B: ""vem" fica sem acento por integrar uma locução verbal" (motivo trocado; o certo é a concordância com sujeito singular).
 > **Como resolver:** a nota diz que o acento diferencial que indica plural ocorre com "ter", "vir" e derivados (eles vêm, eles têm), então o singular "vem" fica sem acento. As regras de proparoxítona e oxítona não estão na nota; esta lupa não as cobre.
 
+> [!example]- Questões FGV — Concordância (PDF 12, cap. 12.5 — 2 questões FGV)
+> - **PC-AM (2022 · Gab C · p. 59):** erro gramatical em *"Era meio-dia e meio"*: *meia* (hora) concorda com o substantivo feminino subentendido.
+> - **MP-GO (2022 · ID 4001033150 · Gab E · p. 59):** reescrita errada *"para que se examine essas questões"*: na passiva sintética, o verbo concorda com o sujeito (*examinem essas questões*). Ponte: [[P1 - Língua Portuguesa#Concordância em Locuções Verbais na Voz Passiva Sintética]].
+
 ### Acentos Diferenciais Vigentes e Extintos
 - **Acentos diferenciais obrigatórios mantidos pelo Acordo Ortográfico (LDI Ortografia e Acentuação, p. 52–53):**
   1. <mark>Pôde</mark> (3ª pessoa do singular do pretérito perfeito do indicativo) × <mark>Pode</mark> (3ª pessoa do singular do presente do indicativo) do verbo *poder*.
@@ -1369,6 +1373,74 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **A armadilha:** Quatro alternativas com regência ('esquecer-se de', 'necessidade de', 'a seu respeito') e uma só com valor semântico ('um pouco de loucura').
 > **Como resolver:** Apague o termo anterior: se a preposição continua fazendo falta pelo sentido, ela é semântica; se cai junto, era regência.
 
+### Regência verbal: verbos de regência variável e complemento comum
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Transitividade (PDF 12, p. 5):** VTI pede preposição (*gostar de, obedecer a, acreditar em*); VTD não pede (*comprar, ter, fazer*); VI não pede complemento (*morrer, nascer, viver, sair*).
+- **Verbos que mudam de sentido conforme a regência (PDF 12, p. 9–22):**
+
+| Verbo | Sem preposição (VTD) | Com preposição (VTI) |
+| --- | --- | --- |
+| **Assistir** | ajudar, dar assistência (*a enfermeira assiste o idoso*; aceita também *a*) | **a** = ver, presenciar (*assisti ao filme*); **a** = caber, pertencer (*assiste razão ao réu*); VI arcaico = residir (*assiste em outro bairro*) |
+| **Aspirar** | sugar, inalar (*aspira a poeira*) | **a** = desejar, almejar (*aspiro ao cargo*) |
+| **Visar** | dar visto (*vise o cheque*); mirar (*visou o alvo*) | **a** = ter como objetivo (*visando ao primeiro lugar*); diante de verbo, parte dos gramáticos aceita sem preposição (*visando estudar*) |
+| **Agradar** | acariciar (*agradei o gatinho*) | **a** = satisfazer, contentar (*agradei aos patrões*) |
+| **Implicar** | acarretar (*estudar implica sacrifícios*) | **com** = provocar; **em** = envolver-se (*foi implicado em um esquema*) |
+| **Precisar** | indicar com exatidão (*não sei precisar quantas*) | **de** = necessitar (*preciso de você*) |
+| **Proceder** | — | **a** = executar (*procedam à citação*); VI = ter fundamento, agir, ter origem |
+| **Querer** | desejar (*quero tudo*) | **a** = estimar (*quer bem aos filhos*) |
+
+- **Regência fixa que a banca troca:** *preferir* uma coisa **a** outra (nunca *mais... do que*, nem *antes*); *chegar* e *ir* **a** um lugar (não *em*); *obedecer/desobedecer* **a** (VTI que aceita passiva); *referir-se, aludir, concernir* **a**; *simpatizar/antipatizar* **com** (não pronominal); *prescindir* **de**; *responder* **a** (dar resposta).
+- **Lembrar e esquecer:** <mark>opera-se em par</mark>: *lembrei a fórmula* (VTD) ou *lembrei-me da fórmula* (pronome + *de*); nunca só um dos dois.
+- **Bitransitivos (informar, avisar, notificar, certificar, cientificar, prevenir, perguntar):** um objeto direto e um indireto, coisa ou pessoa em qualquer dos dois; nunca dois preposicionados (*informar ao Tribunal sobre os atos* está errado).
+- **"Lhe" é só objeto indireto:** não substitui objeto direto (*quero lhe ver* ❌) nem complemento de *assistir* (ver), *aspirar* (almejar), *proceder, presidir, recorrer, aludir, anuir*, que pedem *a ele*.
+
+> [!quote]- Texto literal (PDF 12, p. 4, 18 e 21)
+> "Verbos com regências diferentes não devem dividir o mesmo complemento."
+> "Entrei e saí de casa (Entrei em casa e dela saí)"
+> "Nesse caso, opera-se em par: OU é VTI pronominal e traz as duas partes –SE + DE ou é só VTD."
+> "Esses verbos admitem as preposições a/de/sobre. Os complementos devem ser diferentes, um OD e um OI, não pode haver dois do mesmo tipo."
+
+> [!tip]- Lupa: regência em 3 perguntas
+> **A ideia em uma frase:** a preposição vem do verbo, não do complemento; descubra o sentido do verbo na frase antes de julgar a preposição.
+> **O passo a passo:** 1. Qual o sentido do verbo aqui (ver × ajudar; almejar × sugar)? 2. Esse sentido pede preposição, e qual? 3. Se há dois verbos com um complemento só, os dois pedem a mesma coisa? Se não, cada um precisa do seu (*gostei de sua atitude, aprovei-a e com ela concordei*).
+> **O erro clássico:** a FGV põe a regência da fala na alternativa (*implicar em, ir em, preferir mais do que, esquecer que*) e pede a frase "rigorosamente de acordo com a norma culta".
+
+> [!example]- Questões FGV — Regência verbal (PDF 12, cap. 12.5 — 13 questões FGV)
+> - **TJ-RS (2026 · Gab E · p. 48):** frase de acordo com a norma culta: *"Os turistas assistiram ao jogo..."* (assistir = ver pede *a*).
+> - **MPU (2025 · ID 4002106159 · Gab D · p. 52):** *assistir o início do show* está no sentido de **ver**; mesmo sentido em *"Não se pode assistir parado a uma agressão dessas"*.
+> - **TJ-RJ (2026 · Certo/Errado · Gab Errado · p. 49):** em Epicuro (*"quando somos, a morte ainda não veio"*), o verbo de ligação *ser* não reduz a qualidade do texto.
+> - **AL-GO (2026 · Certo/Errado · Gab Errado · p. 50):** *"Gosto de ir aos cemitérios"* está certo; a norma culta não recomenda *nos cemitérios* (ir pede *a*).
+> - **AL-GO (2026 · Gab E · p. 50):** regência diferente da usual (coisa como OD, pessoa como OI) em *"Os feirantes agradeceram os fregueses por todas as compras"* (pessoa como OD).
+> - **AL-RO (2026 · Gab E · p. 51):** forma incorreta em *"Leva-me onde te aprouver"*: com verbo de movimento, *aonde*.
+> - **MP-AL (2018 · ID 62087350 · Gab A · p. 72):** reescrita incorreta *"Avisou à clientela de que havia conseguido verduras"* (dois complementos preposicionados).
+> - **CM Salvador (2017 · ID 1781304283 · Gab A · p. 73):** dois complementos (direto e indireto) em *"garantir aos cidadãos o acesso pleno"*.
+> - **MP-RJ (2016 · ID 566213651 · Gab C · p. 74):** entre aspirar, assistir, chamar, precisar e **carecer**, só *carecer* não tem dupla regência com duplo sentido.
+> - **TJ-PI (2015 · ID 1634805631 · Gab D · p. 78):** desvio em *"não nos podemos esquecer que..."*: com o pronome, entra a preposição (*esquecer-se de que*).
+> - **Pref. Florianópolis (2014 · ID 1434716224 · Gab B · p. 81):** frase mal construída por complemento comum de regências distintas: *"para necessitar e gastar dinheiro"* (necessitar **de**, gastar VTD).
+> - **Agente de Trânsito (2014 · ID 4001343885 · Certo/Errado · Gab Certo · p. 81):** *"isso implica em definição clara"* tem regência desaconselhável: implicar (acarretar) é VTD.
+> - **AL-MT (2014 · ID 4001343898 · Certo/Errado · Gab Errado · p. 82):** em *"a obra que tanto eu sonhava ter"*, não cabe *com* antes do relativo; com infinitivo, sonhar pede **em** (*sonhava em ter*).
+
+
+### Regência nominal e preposição exigida × preposição de adjunto
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regência nominal (PDF 12, p. 24):** substantivos, adjetivos e advérbios também pedem complemento, o **complemento nominal**, sempre preposicionado (salvo pronome oblíquo átono): *medo **de** morrer*, *repleta **de** cerveja*, *obediente **a***, *contrariamente **a***. Com *a* + artigo feminino, há crase (*semelhante à casa*).
+- **A preposição exigida não cai por iniciar oração:** *"estão convencidos **de** que as desigualdades..."*, *"o princípio **de** que os direitos..."* (oração completiva nominal); sem ela, erro.
+- **Exigida × de adjunto:** regência é exigência de complemento (verbal ou nominal). Preposição que introduz **adjunto** (adverbial ou adnominal) não é regencial: tem valor semântico próprio (assunto, lugar, matéria, posse).
+
+> [!quote]- Texto literal (PDF 12, p. 24)
+> "Os nomes (substantivos, adjetivos e advérbios) também podem ter transitividade e demandar um complemento preposicionado."
+
+> [!info]- Ponte
+> O teste de apagar o termo anterior está na lupa "Preposição exigida × preposição com sentido", em [[P1 - Língua Portuguesa#Regência e crase]].
+
+> [!example]- Questões FGV — Preposição exigida × semântica (PDF 12, cap. 12.5 — 4 questões FGV)
+> - **AL-RO (2018 · ID 64981143 · Gab C · p. 71):** elemento de relação obrigatório pela regência de termo anterior: *"Precisamos **de** mais férias"*.
+> - **AL-RO (2018 · ID 64852296 · Gab D · p. 72):** *de* exigido por termo anterior em *"Não gosto **de** Deus..."*.
+> - **CM Salvador (2018 · Gab A · p. 73):** preposição de exigência semântica, não regencial: *"discussões **sobre** a cultura"* (adjunto adnominal de assunto); nas outras, complemento nominal.
+> - **TJ-RJ (2014 · Gab A · p. 82):** preposição de adjunto, não pedida por termo anterior: *"Estamos **no** trânsito de São Paulo"*; *salvo de, em sincronia com, assistindo ao, informar ao* são regência.
+
 ### Regência com Pronomes Relativos
 - **Deslocamento obrigatório da preposição:** <mark style="background:rgba(255,0,0,0.25)">quando o verbo da oração subordinada adjetiva rege preposição</mark>, esta <mark>desloca-se obrigatoriamente para antes do pronome relativo</mark> (*que, quem, cujo, o qual, onde*) (LDI Pronomes, p. 21–22):
   - *"Este é o cargo **a** que aspiro."* (aspirar a = pretender)
@@ -1387,6 +1459,13 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L81) e [[P1 - Língua Portuguesa#Regência e crase]] (L256).
 
+> [!example]- Questões FGV — Preposição antes do relativo (PDF 12, cap. 12.5 — 5 questões FGV)
+> - **TJ-RJ (2026 · Gab C · p. 47):** preposição correta em *"aquelas **em** que se enfrentavam Vasco e Flamengo"*.
+> - **AL-RO (2018 · Gab D · p. 71):** erro de regência em *"Culpamos as pessoas que não gostamos..."* (gostar **de** → *de que*).
+> - **SMF Niterói (2015 · Fiscal de Tributos · ID 996921939 · Gab C · p. 78):** em *"comprar o que você não precisa... pessoas que você não gosta"*, o desvio é a **ausência de preposição** (*de que*).
+> - **CM Caruaru (2015 · ID 1196733824 · Gab D · p. 79):** erro na ausência de *em* antes do relativo, exigida por *trafegar*.
+> - **Pref. Florianópolis (2014 · ID 1434339777 · Gab E · p. 80):** mesma estrutura de *"o sofrimento a que nossos atos possam levá-lo"* em *"contra que nossos atos possam chocar-se"*.
+
 ### Forma nominal não perde transitividade
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -1401,6 +1480,46 @@ Infinitivo, gerúndio e particípio chamam-se **formas nominais** porque podem e
 Em "de afastar usuários das complexidades", há oração subordinada reduzida de infinitivo: *afastar* é o núcleo verbal, *usuários* o complemento direto.
 
 ⚠️ **Pegadinha CEBRASPE:** sugerir que o verbo, por estar em forma nominal, deixaria de ter complementos verbais. A subordinação entre verbo e objeto permanece.
+
+### Crase: obrigatória, proibida e facultativa
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Condição única:** crase = preposição *a* (exigida por verbo ou nome) + artigo feminino *a(s)* ou o *a* inicial de *aquele(a/s), aquilo, a qual, a que*. Faltou uma das duas, não há crase.
+- **Teste do artigo:** ponha o termo como sujeito (*as crianças morreram* → aceita artigo). Para lugar: *quem vai **a** e volta **da**, crase há; quem vai **a** e volta **de**, crase para quê?* (*à Bahia*; *a Brasília*; *à Recife que amei*, especificada).
+
+| Regime | Casos (PDF 12, p. 31–47) |
+| --- | --- |
+| **Obrigatória** | *a* + artigo feminino (*agradei à plateia*); *àquele, àquilo, à qual* (*dar fé àquilo*); *a* demonstrativo = aquela (*obedeci à de maior experiência*); termo elíptico (*anterior à dos dinossauros*); **locuções femininas** (*à noite, às duas horas, à toa, à espera de, à medida que, à procura de, à disposição*); **à moda de**, mesmo implícita (*bacalhau à Gomes da Costa*); hora exata (*à uma hora*) |
+| **Proibida** | palavra masculina ou verbo (*a prazo, a nosso dispor, a respeito, chegou a duvidar*); formas de tratamento e pronomes pessoais (*a Vossa Excelência, a vocês, a ela*); substantivo genérico (*nunca doei a entidade filantrópica*); *casa* e *terra* não especificadas (*vou a casa*); entre palavras repetidas (*dia a dia, face a face*); depois de preposição (*mediante a, contra a*), salvo *até*; antes de artigo indefinido (*a uma paleta*) |
+| **Facultativa** | antes de possessivo adjetivo feminino (*levei flores a/à sua mãe*); antes de nome próprio feminino de pessoa (*a/à Cecília*); depois de *até* (*até a/à porta*); locuções de meio ou instrumento (*a/à mão, a/à caneta, a/à vista*) |
+
+- **Paralelismo na enumeração:** se o primeiro item tem crase, os seguintes repetem a estrutura (*dão lugar à flexibilidade, à análise... e à inclusão*); ou a preposição só no primeiro e artigo nos demais.
+- **Pronome indefinido ou demonstrativo** que aceita artigo pode ter crase: *outra(s), demais, várias, mesma(s), própria(s), aquele*. Possessivo **substantivo** torna a crase obrigatória (*referi-me à minha mãe, não à sua*).
+
+> [!quote]- Texto literal (PDF 12, p. 34, 40 e 46)
+> "Não posso deixar de reproduzir aqui o lendário macete: quem vai “a” e volta “da”, crase haverá. Mas quem vai “a” e volta “de”, crase para quê?"
+> "Para haver crase, temos duas condições simultâneas. Se não houver preposição “a” ou não houver artigo “a” ou um “a” inicial dos pronomes vistos acima, não há como haver crase."
+> "Em essência, a crase é facultativa quando o artigo for facultativo."
+
+> [!tip]- Lupa: crase em dois testes
+> **A ideia em uma frase:** a crase é soma; procure as duas parcelas separadamente.
+> **O passo a passo:** 1. Troque o termo feminino por um masculino: se virar **ao**, há crase (*refiro-me ao livro* → *à apostila*); se virar **o** ou **a**, não. 2. Se o termo não admite artigo (masculino, verbo, *uma*, pronome pessoal, nome genérico), a crase cai antes de qualquer outra análise.
+> **O erro clássico:** a FGV põe crase antes de palavra masculina ou de pronome que não aceita artigo (*à curto prazo, à táxi, à ninguém, à alguns homens*) e pede a frase errada; ou pede a única crase **optativa** (possessivo adjetivo).
+
+> [!example]- Questões FGV — Crase (PDF 12, cap. 12.5 — 13 questões FGV)
+> - **DNIT (2024 · Gab C · p. 53):** crase equivocada antes de demonstrativo em *"àquele gosto de descobrir papéis... fazia-o risonho"*: *aquele gosto* é sujeito, não há preposição.
+> - **Pref. São José dos Campos (2024 · Gab C · p. 54):** crase correta em *"Os homens dão mais fé àquilo que não entendem"*.
+> - **TJ-RJ (2024 · Gab B · p. 55):** mau emprego em *"O futuro não pertence à ninguém"* (pronome que não aceita artigo).
+> - **PC-SP (2024 · Gab E · p. 56):** problema em *"Dinheiro é igual à táxi"* (palavra masculina).
+> - **PC-SP (2024 · Gab E · p. 56):** crase optativa em *"prestamos à nossa felicidade"* (possessivo adjetivo).
+> - **CM São Paulo (2024 · Gab D · p. 57):** emprego correto em *"volta ao silêncio e à quietude de mil anos atrás"*.
+> - **CM Taubaté (2022 · Gab E · p. 58):** troca indevida em *"carta de recomendação à curto prazo"* (masculino).
+> - **FUNSAÚDE-CE (2021 · Gab D · p. 60):** acento incorreto em *"útil à alguns homens"*.
+> - **IMBEL (2021 · Gab B · p. 61):** acento correto em *"Carta aberta à doce senhora... chegar à avenida Dakabay"*; erradas *à 700 milhas, quanto à mais bonita, para à América, ir à Paris*.
+> - **PC-RN (2021 · Gab E · p. 62):** emprego adequado em *"saíram à mesma hora"* (locução adverbial de tempo).
+> - **TJ-AL (2018 · Gab D · p. 68):** *"colocarão à disposição"* tem a mesma causa de *"Saiu à procura da namorada"*: locução prepositiva feminina.
+> - **Agente de Trânsito (2014 · Gab D · p. 82):** em *"dando ênfase àquelas"*, o acento é a junção da preposição *a* com a 1ª vogal de *aquelas*.
+> - **Agente Educacional (2014 · Gab B · p. 83):** pedem a preposição em *"mandavam... à farmácia"*, *"associados ao ódio e à improdutividade"* e *"associados... à sensualidade"*: **mandavam / associados / associados**.
 
 ## Sintaxe
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
@@ -1562,6 +1681,87 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]] (`CGM-RJ 2023` sobre aspas literais) e [[P1 - Língua Portuguesa#Narração, foco narrativo e conversão de discurso]].
+
+## Variação linguística e norma culta
+- [ ] status [dom:: 0] [peso:: 2]
+
+### Tipos e níveis de variação, adequação e fala × escrita
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Variação é inerente a toda língua** (PDF 16, p. 4–5): nenhuma língua é imutável; mesmo num só lugar há variantes geográficas, sociais e individuais; a variação não quebra a unidade da língua. Não decorre só de desconhecimento: as sociedades se dividem em grupos (idade, região, profissão, classe) e as situações pedem graus diferentes de formalidade.
+- **Preconceito linguístico:** julgamento social das variantes; as que se desviam da gramática normativa são desprestigiadas e geram estigma.
+- **Tipos de variação (PDF 16, p. 14):**
+
+| Tipo | Outro nome | Exemplo |
+| --- | --- | --- |
+| **Histórica** | diacrônica | arcaísmos e neologismos |
+| **Regional** | diatópica | *mexerica × tangerina*, pronúncia de cada região |
+| **Social** | diastrática | jargão profissional, gíria, fala de grupo escolarizado × pouco escolarizado |
+| **Situacional** | diafásica | ajuste de formalidade (autoridade × amigos) |
+
+- **Níveis em que a variação aparece:** fonético (pronúncia, troca de letras), léxico (nomes diferentes), morfológico (conjugação: *se ele vir* × *vier*) e sintático (gerundismo *vou estar fazendo*, *ele* como objeto, falta de concordância *os amigo*).
+- **Adequação:** o texto é adequado quando se ajusta à situação comunicativa (interlocutores, canal, intenção); registro formal em documento oficial, peça, prova; opinião pessoal em notícia é inadequação.
+- **Culto × inculto, formal × informal:** o culto segue a norma; o informal pode ser culto (carta pessoal com *te*, sem desvio, é **culto informal**).
+- **Fala × escrita (PDF 16, p. 33):** a fala é espontânea, fragmentada, com interlocutor presente que interrompe e permite refinar, com marcadores (*entendeu?, né*), redundância, mistura de tratamento, contrações (*pra, tá, cê*) e dependência do contexto (*aqui, lá fora*); a escrita recria o contexto só com palavras, daí a exigência de pontuação, concordância e período completo.
+
+> [!quote]- Texto literal (PDF 16, p. 14 e 33)
+> "A variação histórica, também chamada de diacrônica, reflete a evolução da língua ao longo do tempo."
+> "A variação regional, também chamada de diatópica, é aquela decorrente da diversidade geográfica."
+> "A variação social, também chamada de diastrática, deriva do uso particular da língua por grupos específicos de pessoas."
+> "A variação situacional, ou diafásica, ocorre pela dinamicidade das relações humanas, pois a língua se adapta para se adequar à situação comunicativa em que os usuários se encontram."
+> "O texto oral é não planejado, é espontâneo, vai sendo construído e decodificado enquanto se fala."
+
+> [!example]- Questões FGV — Variação e adequação (PDF 16 — 8 questões FGV)
+> - **SEFAZ-PR (2025 · Auditor Fiscal · ID 4002131344 · Gab B · p. 52):** carta de Mário de Andrade: *apesar de escrito, mostra marcas da língua falada* (*pro caso, a gente escreve, pra atrair*).
+> - **CM São Paulo (2024 · ID 4001509838 · Gab B · p. 24):** carta pessoal sem desvio, com *te*: nível **culto informal**.
+> - **CGU (2021 · ID 4000999897 · Gab B · p. 30):** inadequado *expressar opiniões pessoais em uma notícia de jornal*.
+> - **TJ-RS (2020 · Oficial de Justiça · ID 553857924 · Gab A · p. 59):** registro predominantemente **formal**, de acordo com a gramática normativa (questão adaptada; a banca vem do banco de questões).
+> - **DPE-RO (2015 · ID 971579368 · Gab A · p. 39):** a charge ilustra o item *variação linguística*.
+> - **TJ-PI (2015 · ID 1495058740 · Gab B · p. 42):** a linguagem da charge mostra **traços de regionalismo**.
+> - **TJ-PI (2015 · Contador · ID 1498777910 · Gab C · p. 71):** *"Vou estar anotando... para estar agendando"*: marca típica, **o mau uso do gerúndio**.
+> - **SEDUC-AM (2014 · ID 4001367170 · Gab A · p. 77):** característica da escrita: **o receptor está ausente**, o que impede o refinamento do enunciado diante de dificuldades.
+
+### Registro formal × informal: marcas de oralidade (FGV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Formal (PDF 16, p. 17):** norma culta rigorosa, vocabulário rico, períodos completos, pouca linguagem figurada e ditos populares; usado sem familiaridade entre os interlocutores ou em situação séria (trabalho, superiores, documentos, prova).
+- **Informal ou coloquial:** familiaridade, despreocupação com a norma, gíria, expressão popular, onomatopeia, palavras abreviadas ou contraídas (*cê, pra, tá*).
+- **Marcas que a FGV pede para achar:** *a gente* = nós (mas *a gente que passa* = as pessoas, e *gente* = pessoas, não é marca); próclise em início de frase (*me dá*, *me irritou*); *ele/ela* como objeto (*encontrou elas*); *ter* = existir; *mim* como sujeito (*para mim fazer*); *aí* como marcador ou conjunção; gíria e expressão figurada popular (*de olho, dar aquela chamada, barra pesada, agarrou-nos pela perna, dor de cabeça*); reduções (*dica* = indicação); *conhece tudo* × *conhece de tudo* não é marca de variedade popular.
+
+> [!quote]- Texto literal (PDF 16, p. 17)
+> "Também chamada de registro formal, é pautada pela “forma”, ou seja, por “regras formais prescritas”, sem desvios ou “erros” gramaticais."
+> "Também chamada de registro informal ou coloquial. Ocorre comumente quando há familiaridade entre os interlocutores da comunicação ou em situações mais descontraídas, cotidianas, em que não se demanda rigor no uso da língua, pois não se pressupõe julgamento desse uso."
+
+> [!tip]- Lupa: "integralmente formal" é eliminação
+> **A ideia em uma frase:** a FGV dá quatro frases com uma marca de fala escondida e uma limpa; quem acha a marca nas quatro acha o gabarito.
+> **O passo a passo:** 1. Procure *a gente*, próclise inicial, *ter* = haver, pronome reto como objeto, *mim* sujeito, *aí*. 2. Procure gíria ou expressão figurada popular. 3. Desconfie de *gente*: só é marca quando substitui *nós*.
+> **O erro clássico:** confundir formal com rebuscado: frase curta e simples (*Lidere, siga ou saia do caminho*) pode ser integralmente formal.
+
+> [!example]- Questões FGV — Formal × informal (PDF 16, cap. 16.5.1 e seguintes — 24 questões FGV)
+> - **MPU (2025 · ID 4002106158 · Gab A · p. 18):** *"Me dá aquela caixa"* em relação a *"Dê-me aquela caixa"*: **atenuação do valor de formalidade** (próclise inicial).
+> - **TCE-RR (2025 · ID 4001987078 · Gab C · p. 19):** integralmente formal: *"A raça humana não suporta muita realidade."*
+> - **TJ-RJ (2024 · ID 4001639096 · Gab C · p. 20):** integralmente formal: *"Lidere, siga ou saia do caminho."*
+> - **CGE-PB (2024 · Auditor de Contas · ID 4001544972 · Gab E · p. 21):** registro informal em *"Por mais que **a gente** combata a corrupção..."*.
+> - **ALESC (2024 · ID 4001621573 · Gab B · p. 21):** sem marca informal: *"A mesa mata mais gente do que a guerra"* (*gente* = pessoas).
+> - **CM São Paulo (2023 · Procurador · ID 4001511244 · Gab D · p. 23):** Machado integralmente formal: *"Interrompeu-as uma mulher de quarenta e quatro a quarenta e cinco anos..."*.
+> - **Pref. São Paulo (2022 · ID 4001313915 · Gab D · p. 25):** modificação inadequada para o informal: *"ela mesma a mim pediria..."* (não introduz marca informal).
+> - **Pref. São Paulo (2022 · ID 4001313914 · Gab E · p. 26):** marca de oralidade: *"**Aí**, seduzida pela beleza dos jardins..."* (marcador discursivo).
+> - **Pref. São Paulo (2022 · ID 4001311798 · Gab E · p. 27):** linguagem coloquial em *"**De olho** em novos negócios..."*.
+> - **MP-GO (2022 · ID 4001031548 · Gab D · p. 28):** integralmente culta: *"E o coronel fique na sua varanda, cheia de gaiolas..."* (o comentário do PDF diz "letra A" por engano; o gabarito é D).
+> - **Senado (2022 · ID 4001244747 · Gab A · p. 29):** informalidade em *"dar **aquela chamada** nos institutos de pesquisa"*.
+> - **CM Taubaté (2022 · ID 4001217537 · Gab A · p. 29):** substituição adequada do informal pelo formal: *fofocas → intrigas*.
+> - **MP-RJ (2016 · ID 566450654 · Gab D · p. 41):** fala da moradora da Rocinha: **não** se comprova a *mistura de tratamento* em *"se eu te conheço ou se eu não te conheço"*.
+> - **DPE-RO (2015 · ID 971834017 · Gab E · p. 44):** apreciação inadequada: *"conhece tudo"* em lugar de *"conhece de tudo"* não é marca popular.
+> - **TJ-CE (2019 · ID 271393020 · Gab E · p. 67):** exclusivamente formal: *"Somente o que perdi é meu para sempre."*
+> - **MP-RJ (2016 · ID 572658674 · Gab C · p. 70):** coloquial em *"**Dicas** e aconselhamentos em saúde..."* (*dica* é redução de *indicação*).
+> - **SMF Niterói (2015 · Agente Fazendário · ID 942135742 · Gab A · p. 72):** charge em linguagem **formal**, pois não apresenta desvios.
+> - **SMF Niterói (2015 · Fiscal de Posturas · ID 982542667 · Gab E · p. 73):** coloquialismo da charge no emprego de **"aí" como conjunção**.
+> - **Pref. Cuiabá (2015 · ID 1517992831 · Gab C · p. 75):** palavra informal ou popular: *"bobagem"*.
+> - **DPE-RO (2015 · ID 971801417 · Gab B · p. 76):** pronome típico da linguagem coloquial: *"Encontrou **elas** na saída do shopping"*.
+> - **TJ-RJ (2014 · ID 1710004421 · Gab E · p. 77):** variação culta sem traço de oralidade: *"assistindo ao seu seriado preferido"* (*lá fora, ninguém liga* são marcas).
+> - **FUNARTE (2014 · ID 1029594987 · Gab C · p. 80):** coloquial em *"este francês astuto **agarrou-nos pela perna**"*.
+> - **Hemocentro SP (2013 · ID 1467334892 · Gab B · p. 82):** *"É um quadro barra pesada"*: linguagem **coloquial**.
+> - **COMPESA (2016 · ID 230608153 · Gab B · p. 86):** *a gente* não é coloquial em *"**a gente que passa** por lá fica impressionada"* (= as pessoas).
 
 ## Reescrita de frases e equivalência de sentido
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 3]
