@@ -378,6 +378,29 @@ O Estratégia também apresenta o KDD em **cinco fases**: <mark>seleção → pr
 
 *(p. 81-82)*
 
+**Definição e tarefas** *(Estratégia RFB · Mineração de Dados, p. 74 e 85–95)*: mineração é o conjunto de processos e técnicas para explorar de forma **automática ou semiautomática** grandes volumes de dados brutos e descobrir informações implícitas, padrões e regras de forma **não trivial**.
+
+| Tarefa | Supervisão | O que faz |
+| --- | --- | --- |
+| **Classificação** | supervisionada | atribui categorias predefinidas a partir de dados rotulados |
+| **Regressão (estimação)** | supervisionada | prevê valores numéricos contínuos |
+| **Agrupamento (clusterização, segmentação)** | não supervisionada | junta os semelhantes e separa os diferentes |
+| **Regras de associação** | não supervisionada | relações frequentes entre itens (antecedente → consequente) |
+| **Detecção de anomalias** | — | instâncias que se desviam do esperado (fraude, erro) |
+
+⚠️ Nas listas da FGV, **tarefa** (classificação, associação, agrupamento, regressão) não é o mesmo que **algoritmo** (árvore de decisão, k-NN, k-médias, redes neurais); seleção, limpeza, codificação e enriquecimento são **pré-processamento**, não mineração.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 18)
+> - **FGV, Nova Iguaçu 2024 (Analista Tributário) → agrupamento divide elementos similares num grupo e distintos em grupos diferentes; erradas: classificação não supervisionada; confiança = % de transações com R ∪ S (isso é suporte) (gab. D) (p. 108).**
+> - FGV, STN 2024 → só técnicas de mineração: associação, agrupamento e regressão (gab. A) (p. 112).
+> - FGV, TJ-RR 2024 → só tarefas: classificação e análise de associação (gab. B) (p. 106).
+> - FGV, TCE-PA 2024 → tarefa da etapa de mineração: descoberta de associações; seleção, limpeza, codificação e enriquecimento são pré-processamento (gab. D) (p. 110).
+> - FGV, TCE-PI 2025 → certas II (consumidores similares = segmentação) e III (classificação é supervisionada); errada I (coocorrência de colunas não é detecção de discrepantes) (gab. D) (p. 101).
+> - FGV, TCE-PI 2025 → navegar automaticamente por páginas web e extrair informações = raspagem de dados (gab. C) (p. 102).
+> - FGV, CVM 2024 → gerar vetores (word2vec) a partir dos textos é a fase de transformação do KDD (gab. D) (p. 104).
+> - FGV, TCE-SP 2023 → identificar anomalias e fraudes nos dados já preparados = fase de mineração de dados do KDD (gab. B) (p. 115).
+> - FGV, TRF-1 2024 → descobrir padrões para estimar eventos futuros = data mining (gab. A) (p. 109).
+
 ## CRISP-DM: as seis fases
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
@@ -419,6 +442,46 @@ Mnemônico do bizu: <mark style="background:#fff88f">NEGÓCIO → DADOS → PREP
 > **Trecho usado:** "O CRISP-DM é um modelo de referência para projetos de mineração de dados. O ciclo é iterativo: o resultado de uma fase pode exigir voltar…"
 > **Como cobrou:** rol/lista fechada — Fases do CRISP-DM; a certa é "(D) compreensão dos dados – preparação dos dados – avaliação."
 > **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q29]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 18)
+> - **FGV, SEFAZ-AM 2022 → a 3ª fase do CRISP-DM é a preparação de dados (gab. E) (p. 117).**
+> - **FGV, SEFAZ-AM 2022 → lacunas: compreensão dos dados – preparação dos dados – avaliação (gab. D) (p. 120); é a Q29 da Prova II já citada acima.**
+> - FGV, TCE-PI 2025 → agregar as tabelas num único banco para a ferramenta de mineração = preparação dos dados (gab. E) (p. 97).
+> - FGV, TCE-PA 2024 → só a III certa: na preparação pode haver construção de novos atributos; erradas: compreensão vem **antes** da preparação; não há fase "Mineração de Dados" (gab. B) (p. 111).
+> - FGV, Câmara dos Deputados 2023 → a definição do problema ocorre no *business understanding* (gab. E) (p. 114).
+
+## Ciência de dados: análises, processo e papéis
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Ciência de dados** é o campo interdisciplinar que usa métodos científicos, processos, algoritmos e sistemas para extrair conhecimento de dados **estruturados e não estruturados**, com técnicas da matemática, da estatística e da ciência da computação. O termo apareceu pela primeira vez em <mark>1962, num estudo de Peter Naur</mark>, e ganhou força com o Big Data *(Estratégia RFB · Ciência de Dados, p. 3)*. O PDF marca incidência baixa em prova.
+
+Desafios listados: dados ausentes ou incompletos, erros e inconsistências, volume (Big Data), velocidade, seleção de modelos, **interpretabilidade** (redes profundas são difíceis de explicar), viés nos dados e justiça e ética (p. 6).
+
+| Análise | Pergunta | Técnicas do PDF |
+| --- | --- | --- |
+| **Descritiva** | o que aconteceu ou está acontecendo | gráficos, tabelas, narrativas |
+| **Diagnóstica** | <mark>por que</mark> aconteceu | drill-down, descoberta de dados, mineração, correlações |
+| **Preditiva** | o que provavelmente vai acontecer | machine learning, previsão, modelagem preditiva |
+| **Prescritiva** | <mark>o que fazer</mark>: recomenda o melhor plano de ação | simulação, processamento de eventos complexos, redes neurais, recomendação |
+
+*(p. 9–10)*
+
+**Processo de ciência de dados** (começa por um problema de negócio): **coleta** → **limpeza** (padronizar formatos, tratar ausentes, corrigir erros, remover atípicos) → **exploração** (estatística descritiva e visualização) → **modelagem** (machine learning: associação, classificação, clustering; testar e ajustar) → **interpretação dos resultados** (diagramas e tabelas para as partes interessadas) (p. 11).
+
+| Papel | O que faz |
+| --- | --- |
+| **Analista de dados** | dá sentido aos dados existentes; análises de rotina e relatórios |
+| **Cientista de dados** | cria métodos e ferramentas para processar dados; treina modelos preditivos |
+| **Analista de negócios** | concilia negócio e TI; usa a saída do cientista para contar a história à empresa |
+| **Engenheiro de dados** | constrói e mantém os sistemas, os pipelines e o ETL que dão acesso aos dados |
+| **Engenheiro de machine learning** | especialista em computação, algoritmos e código de ML |
+
+*(p. 15–16)* A análise de dados é um **subconjunto** da ciência de dados (p. 15).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#CRISP-DM: as seis fases]]: outro modelo de processo para o mesmo ciclo, do entendimento do negócio à implantação.
+> - [[P2 - Fluência de Dados CD#Engenheiro de dados × cientista de dados]]: a mesma divisão de papéis, vista pela governança.
+
 
 ## Mineração de Texto (Text Mining)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -515,6 +578,10 @@ Três subtipos, por escopo (podem ser intencionais ou não intencionais):
 - **Contextuais** — não são outliers isolados, mas destoam dentro de um contexto específico (hora do dia, local). Ex.: pico de consumo de energia ao meio-dia, quando a casa costuma estar vazia.
 - **Coletivas** — um conjunto de instâncias que, juntas, destoam da norma, mesmo com cada instância parecendo normal isoladamente. Ex.: aumento simultâneo de tráfego de rede vindo de vários IPs.
 
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, AgSUS 2025 → pontuais = valores discrepantes individuais; coletivas = grupos de dados; não intencionais = erro ou ruído; contextuais = dependem do contexto (gab. B, 2–4–1–3) (ML, p. 177–178).
+
+
 
 ### Outliers: identificação e tratamento
 - [ ] status [dom:: 1] [peso:: 3]
@@ -555,6 +622,9 @@ Três subtipos, por escopo (podem ser intencionais ou não intencionais):
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — as anomalias pontuais, contextuais e coletivas; aqui entram as técnicas e a regra de decidir pela causa. O quadro de transformação do Bloco A tem a linha "Remoção de Outliers".
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 18)
+> - FGV, TJ-SE 2023 → para verificar anomalias que impediam resultados compreensíveis, a técnica é a detecção de outlier (gab. B) (p. 116).
 
 ## Espaço Latente
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-12
@@ -615,6 +685,37 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 > **Trecho usado:** "Mnemônico do bizu: TEM RÓTULO → supervisionado. NÃO TEM RÓTULO → não supervisionado. RECOMPENSA/PENALIDADE → reforço (p. 4)."
 > **Como cobrou:** conceito — Aprendizado sem rótulos; a certa é "(E) não supervisionado."
 > **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q30]]
+
+**Complementos do curso RFB** *(Estratégia RFB · ML, p. 147–155)*
+
+- Machine learning é o subcampo da IA que dá ao computador a habilidade de **aprender sem ser explicitamente programado**. Difere da programação tradicional porque <mark>parte do resultado para chegar às regras</mark>, e não o contrário (p. 147).
+- <mark>A etapa de treinamento é mais custosa; a de inferência, menos custosa</mark> (p. 147).
+- Termos que a banca troca (p. 147):
+
+| Termo | O que é | Exemplo do PDF |
+| --- | --- | --- |
+| **Tarefa** | o que se quer produzir | classificar um documento em três categorias |
+| **Técnica** | procedimento que melhora o resultado | regularização (contra overfitting); hold-out (medir generalização) |
+| **Algoritmo** | a "fórmula" que relaciona as variáveis independentes à dependente | regressão linear, árvores de decisão |
+| **Modelo (treinado)** | o algoritmo instanciado e treinado, que transforma uma observação em previsão | — |
+
+- **Regressão linear** prevê valor contínuo ajustando uma reta (ou hiperplano) e minimizando o erro quadrático médio. A <mark>**regressão logística** é de classificação</mark>: aplica a sigmoide e devolve a probabilidade, entre 0 e 1, de a observação ser de uma classe (p. 155).
+- No **por reforço**, o agente aprende uma **política** que maximiza o retorno acumulado, por tentativa e erro, sem rótulo indicando a ação certa (p. 149).
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, TCE-PE 2025 → não supervisionado identifica padrões e estruturas **sem rótulos**; árvore de decisão e regressão logística são supervisionadas (gab. C) (IA, p. 197).
+> - FGV, TCE-PE 2025 → supervisionado treina com entradas e **saídas esperadas** e prevê rótulos para dados novos (gab. B) (ML, p. 179–180).
+> - FGV, Pref. Belo Horizonte 2024 → V–V–F: o por reforço não "prevê o resultado" a partir de rótulos (gab. D) (ML, p. 180–181).
+> - FGV, TCE-GO 2024 → modelos supervisionados **requerem dados rotulados** (gab. C) (ML, p. 183).
+> - FGV, SES-MT 2024 → classificação (categorias predefinidas), regressão linear (reta), gradient boosting (combina modelos fracos) e clustering (similaridade) (gab. C) (ML, p. 184).
+> - FGV, SEDUC-SP 2024 → I, II e III corretas sobre os três tipos (gab. B) (ML, p. 188).
+> - FGV, DPE-RO 2025 → só o III: o supervisionado aprende a partir de pares entrada–saída rotulados (gab. C) (ML, p. 189).
+> - FGV, TCE-RR 2025 → V–V–V: classificação e regressão usam rótulos; o não supervisionado não tem variável-alvo (gab. A) (ML, p. 190).
+> - FGV, DATAPREV 2024 → segmentar clientes sem rótulo é não supervisionado; o supervisionado aprende a função a partir de pares (gab. D) (ML, p. 193).
+> - FGV, Pref. Vitória 2024 → **agrupamento** junta dados por similaridade sem classes prévias; **classificação** atribui classes já conhecidas (gab. A) (ML, p. 196).
+> - **FGV, SEFAZ-AM 2022 (Técnico da Fazenda)** → dados sem rótulo e padrões ocultos por semelhança: **não supervisionado** (gab. E) (ML, p. 216).
+> - FGV, TJ-RO 2021 → a área que melhora com a experiência a partir de dados de treinamento é o **machine learning**; motor de inferência de sistema especialista não aprende (gab. E) (ML, p. 215).
+
 
 ## Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
@@ -731,6 +832,13 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 > **Passo a passo:** k-médias e k-medoides exigem **k**; o hierárquico e o DBSCAN não. Diante de um outlier, a média do k-médias se desloca; o medoide, que é um ponto real, resiste; o DBSCAN marca o ponto como ruído. Se o enunciado fala em dendrograma, é hierárquico; em ε e MinPts, DBSCAN; em probabilidade de pertencer a cada grupo, GMM ou fuzzy.
 > **Erro clássico:** dizer que o k-médias é robusto a outliers ou que o DBSCAN exige definir o número de clusters.
 
+**Coeficiente Silhouette:** avalia a **coesão** (quão perto cada ponto está do próprio grupo) e a **separação** (quão longe está dos outros grupos) dos agrupamentos *(questão FGV, Câmara dos Deputados 2023, p. 113; o PDF não tem teoria própria)*.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 18)
+> - **FGV, SEFAZ-ES 2021 (Auditor Fiscal) → estabelecer faixas de faturamento para agrupar empresas por porte = algoritmos de clusterização (gab. B) (p. 122).**
+> - FGV, Câmara dos Deputados 2023 → o Silhouette examina separação e coesão dos agrupamentos (gab. A) (p. 113).
+> - FGV, Nova Iguaçu 2024 → agrupamento: similares no mesmo grupo, distintos em grupos diferentes (gab. D) (p. 108); detalhe em Data Mining.
+
 ## Regras de Associação: Apriori e FP-Growth
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -762,6 +870,18 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]]: associação é uma das tarefas da fase de mineração.
 > - [[ERRO P2 - Fluência de Dados CD]]: os erros de 07/10 (técnicas de mineração, árvore, bootstrap) são da mesma família de tarefas.
+
+**Fórmula formal** *(Estratégia RFB · Mineração de Dados, p. 94; questão FGV, SEFAZ-AM 2022, p. 118)*: para X → Y, com X ∩ Y = Ø, **sup(X → Y) = sup(X ∪ Y)** (fração das transações com X e Y) e <mark>conf(X → Y) = sup(X ∪ Y) / sup(X)</mark>.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 18)
+> - **FGV, SEFAZ-AM 2022 → definição formal da confiança: conf(X → Y) = sup(X ∪ Y) / sup(X) (gab. D) (p. 118).**
+> - **FGV, SMF Cuiabá 2024 (Auditor Fiscal) → o Apriori é algoritmo iterativo de descoberta de regras de associação (gab. E) (p. 105).**
+> - **FGV, Rio de Janeiro 2023 (Fiscal de Rendas) → padrões "MEI, nível A → 1 sócio, regular" com suporte e confiança = regras de associação (gab. D) (p. 117).**
+> - FGV, MPU 2025 → {Roubo, Antecedentes, RJ, 2024} → {Pena > 5 anos} [suporte 50%, confiança 80%] = regras de associação (gab. E) (p. 103).
+> - FGV, Macaé 2024 → descobrir padrões em dados categóricos sem rótulo de classe = Apriori (gab. D) (p. 107).
+> - FGV, Manaus 2021 → algoritmo de regras de associação = Apriori (gab. A) (p. 119).
+> - FGV, TJDFT 2022 → Cacau ⇒ Chia, suporte 50%, confiança 66,7% = regra de associação (gab. C) (p. 121).
+> - FGV, Niterói 2018 → confiança de {cerveja → gelo} na amostra de dez compras = 0,5 (gab. C) (p. 123); a tabela está em imagem no PDF, conta não refeita.
 
 ## Overfitting e underfitting
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
@@ -828,11 +948,38 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — base de IA, com cadernos marcados como erro.
 
+**Complementos do curso RFB** *(Estratégia RFB · ML, p. 164–169)*
+
+- **Fontes de erro** de um modelo preditivo: limitações intrínsecas (variável relevante indisponível ou impossível de medir; padrões verdadeiramente aleatórios) e imperfeições externas (ruído, erro de medida, arredondamento, falha de registro, inconsistência) (p. 164).
+- **Viés** = diferença entre a previsão média e o valor correto, por suposições imprecisas; **variância** = sensibilidade do modelo a conjuntos de dados diferentes (p. 165).
+
+| Combinação | Leitura do PDF |
+| --- | --- |
+| Baixo viés, baixa variância | ótima precisão e pouca variação em dados novos (o ideal) |
+| Baixo viés, alta variância | bom no treino, varia muito em dados novos: <mark>overfitting</mark> |
+| Alto viés, baixa variância | ruim no treino, varia pouco: <mark>underfitting</mark> |
+| Alto viés, alta variância | ruim e instável |
+
+*(p. 166)*
+- A **validação cruzada** é a resposta técnica ao overfitting: o resultado é a **média** das métricas de todas as rodadas, uma estimativa mais estável, útil com poucos dados. O **holdout** é rápido, mas instável em base pequena ou pouco representativa (p. 168–169).
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, DATAPREV 2024 → overfitting = bom desempenho no treino e baixo no teste (gab. A) (ML, p. 119).
+> - FGV, CGE-PB 2024 (Auditor) → acerta no treino e erra muito no teste: **overfitting** (gab. B) (ML, p. 182).
+> - FGV, EPE 2024 → alta precisão no treino e baixa em dados novos: overfitting, modelo excessivamente ajustado (gab. B) (ML, p. 187).
+> - FGV, TCE-PI 2025 → I, II e III: underfitting é baixa capacidade já no treino; overfitting perde generalização (gab. E) (ML, p. 192).
+> - FGV, TJ-MT 2024 → o modelo se ajusta excessivamente ao treino e piora em dados novos (gab. B) (ML, p. 198).
+> - FGV, INPE 2024 → o modelo "decora" o treino e falha em dados novos: overfitting (gab. C) (ML, p. 211).
+> - FGV, CGU 2021 (Auditor) → treino ótimo e teste péssimo: overfitting (gab. D) (ML, p. 217).
+> - FGV, EPE 2024 → dividir em k partes, testar em uma e treinar nas k−1, repetir e tirar a média: **validação cruzada** (gab. C; k-NN é distrator) (ML, p. 212).
+> - FGV, Câmara dos Deputados 2023 → o modelo de capacete associou calvície a capacete porque o treino **não tinha calvos sem capacete** em quantidade balanceada (gab. D) (ML, p. 213).
+
+
 ## Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q72 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** "Sensibilidade (revocação, recall): dos realmente positivos, quantos achou? VP ÷ (VP + FN)" (Estratégia RFB · ML, p. 153; tabela de métricas abaixo)
 > **Como cobrou:** conceito — Métricas: recall quando o falso negativo é crítico; a certa é "(A) I e III, apenas."
 > **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
 
@@ -865,6 +1012,46 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Dimensões de qualidade de dados]] — lá, "acurácia" é uma dimensão de qualidade do **dado** (descreve a realidade); aqui é métrica de **modelo** de classificação. Você errou essa troca em 29/09.
 
+**Métricas de classificação** *(Estratégia RFB · ML, p. 153; o PDF marca incidência média)*
+
+| Métrica | Pergunta que responde | Fórmula |
+| --- | --- | --- |
+| **Acurácia** | de todas as previsões, quantas acertou? | (VP + VN) ÷ (VP + FP + VN + FN) |
+| <mark>**Sensibilidade** (revocação, *recall*)</mark> | dos **realmente positivos**, quantos achou? | VP ÷ (VP + FN) |
+| **Especificidade** | dos **realmente negativos**, quantos acertou? | VN ÷ (VN + FP) |
+| <mark>**Precisão**</mark> | dos **previstos como positivos**, quantos eram? | VP ÷ (VP + FP) |
+| **F1-score** | média harmônica de precisão e sensibilidade | 2 × (precisão × recall) ÷ (precisão + recall) |
+
+- **Curva ROC**: relação entre a taxa de verdadeiros positivos e a de falsos positivos em diferentes limiares; quanto mais perto do canto superior esquerdo, melhor. A **AUC** (área sob a curva) resume o quanto o modelo separa as classes (p. 171).
+
+**Métricas de regressão** *(Estratégia RFB · ML, p. 142–144; incidência baixíssima, segundo o PDF)*: o erro é e = y − ŷ (real menos previsto).
+
+| Métrica | Como calcula | Detalhe |
+| --- | --- | --- |
+| **MAE** | média dos erros em módulo | quanto menor, melhor |
+| **MSE** | média dos erros ao quadrado | <mark>penaliza muito os desvios grandes</mark> (real 5, previsto 35: MAE 30, MSE 900); a unidade fica ao quadrado (m → m²) |
+| **RMSE** | raiz do MSE | volta à unidade original; penaliza menos os outliers que o MSE |
+| **R²** | proporção da variância explicada pelo modelo | de 0 a 1; R² = 0,8234 explica 82,34% da variância |
+
+> [!tip]- Lupa: recall ou precisão?
+> **A ideia em uma frase:** escolha a métrica pelo erro que custa mais caro: o recall pune o falso negativo; a precisão pune o falso positivo.
+>
+> **O passo a passo:**
+> 1. Monte a matriz: VP, FP, VN e FN.
+> 2. Pergunte qual erro é grave. Deixar passar o caso positivo (câncer não detectado, fraude não pega, auditoria complexa não examinada) é **FN**: maximize o <mark>recall</mark>, VP ÷ (VP + FN).
+> 3. Alarme falso caro (bloquear cliente honesto, examinar à toa) é **FP**: maximize a precisão, VP ÷ (VP + FP).
+> 4. Quer equilibrar os dois: **F1**.
+> 5. Conta de acurácia do PDF (FGV SEFAZ-MT 2023, p. 214): 50 maçãs e 98 laranjas certas em 160 fotos → 148 ÷ 160 = **0,925**.
+>
+> **O erro clássico:** trocar os denominadores (recall divide pelos **reais** positivos; precisão, pelos **previstos** positivos) ou escolher a acurácia num problema desbalanceado.
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - **FGV, SEFAZ-MT 2023 (Fiscal de Tributos Estaduais)** → matriz de confusão de 160 fotos com 148 acertos: acurácia **0,925** (gab. D) (ML, p. 214).
+> - FGV, CVM 2024 → deixar de examinar um caso complexo custa caro (falso negativo): **revocação** (gab. B) (ML, p. 185).
+> - FGV, CGE-PB 2024 (Auditor) → equilibrar precisão e recall na detecção de fraude: **F1-score** (gab. B) (ML, p. 182).
+> - FGV, INPE 2024 → MAE de cinco previsões: soma dos erros absolutos ÷ 5 = **0,3** (gab. E) (ML, p. 186).
+
+
 ## Transfer learning
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -874,6 +1061,63 @@ Mnemônico do bizu: <mark style="background:#fff88f">TRANSFER LEARNING → não 
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Espaço Latente]] e [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] — outras peças do mesmo bloco de redes neurais.
+
+## Redes neurais e deep learning
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Rede neural artificial**: neurônios artificiais ligados por **pesos ajustáveis**, que aprendem ajustando esses pesos a partir de exemplos *(Estratégia RFB · ML, p. 156)*.
+
+- **Perceptron** (Frank Rosenblatt): o neurônio mais simples. Multiplica cada entrada por um peso, soma, aplica a função de ativação e dá **saída binária**; separa duas classes **linearmente separáveis**. Partes: entradas, pesos, somatório, *bias*, função de ativação e saída (p. 156–157). O PDF marca incidência baixíssima.
+- **Função de ativação**: introduz <mark>não linearidade</mark>; sem ela, uma rede de várias camadas se comportaria como um modelo linear. Exemplos: ReLU, sigmoide e tanh (p. 157).
+- **Deep learning**: redes com **muitas camadas**, que aprendem representações **hierárquicas** (as primeiras camadas pegam padrões simples; as profundas os combinam em conceitos complexos), direto de dados brutos (p. 158).
+- **Feed-forward (MLP)**: a informação vai só da entrada para a saída, **sem ciclos**; camada de entrada, uma ou mais ocultas e camada de saída (p. 159).
+- <mark>**Backpropagation**</mark>: calcula o gradiente do erro em relação aos pesos, propagando-o da **saída para as camadas anteriores**. O **gradiente descendente** ajusta os parâmetros na direção oposta ao gradiente, com uma taxa de aprendizado, "descendo a ladeira" do erro (p. 161).
+
+| Arquitetura | Ideia | Uso típico |
+| --- | --- | --- |
+| **Feed-forward (MLP)** | fluxo único, camadas totalmente conectadas, retropropagação | classificação, regressão, padrões simples |
+| **Convolucional (CNN)** | <mark>filtros de convolução e pooling</mark> extraem padrões visuais locais | visão computacional, imagens, detecção de objetos |
+| **Recorrente (RNN)** | conexões recorrentes dão **memória** de estados anteriores; variantes LSTM e GRU | texto, áudio, séries temporais, tradução |
+| **Transformer** | <mark>elimina a recorrência</mark>; mecanismo de **atenção** processa a sequência **em paralelo** | PLN, tradução, geração de texto (GPT, BERT) |
+| **GAN** | duas redes (geradora × discriminadora) competem | imagens, deepfakes |
+
+*(Estratégia RFB · IA, p. 138–139; ML, p. 162–163)*
+
+> [!tip]- Lupa: o neurônio com limiar e qual rede escolher
+> **A ideia em uma frase:** o neurônio soma as entradas pesadas e "dispara" (saída 1) se a soma alcança o limiar; o tipo de rede se escolhe pelo formato do dado.
+>
+> **O passo a passo:**
+> 1. Neurônio com limiar T: y = 1 se w1·x1 + w2·x2 ≥ T; senão, y = 0.
+> 2. Operação "E" (FGV SMF Cuiabá 2024, ML p. 206): com w1 = w2 = 1, a soma vale 0, 1, 1 e 2 nos quatro casos. Só (1, 1) deve dar 1, então T tem de ficar entre 1 e 2: **T = 1,5** (gab. D, "1, 1 e 1,5").
+> 3. Formato do dado: imagem → **CNN**; sequência ou tempo → **RNN/LSTM**; texto em larga escala, com atenção → **Transformer**; gerar dado novo → **GAN**.
+>
+> **O erro clássico:** dizer que a rede profunda tem uma só camada oculta, que a CNN é a rede de sequência, ou que uma transformação afim (linear) serve de função de ativação.
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - **FGV, SEFAZ-AM 2022 (Analista de TI da Fazenda)** → deep learning é uma família de métodos baseada em redes neurais com **múltiplas camadas**; não se limita a classificação binária nem a poucos parâmetros (gab. C) (ML, p. 69).
+> - FGV, TCE-PE 2025 → redes profundas aprendem representações **hierárquicas** por múltiplas camadas e extraem características de alto nível sozinhas (gab. C) (ML, p. 174–176).
+> - FGV, TCE-PE 2025 → LLMs usam arquiteturas profundas, como Transformers, para capturar dependências em texto; rede profunda não tem "uma camada oculta" (gab. D) (IA, p. 200).
+> - FGV, Câmara dos Deputados 2023 → sequências de tamanho variável, treino eficiente com muitos dados e **mecanismo de atenção**: **Transformer** (gab. A) (ML, p. 92).
+> - FGV, PGM Rio 2025 → reconhecimento de imagens e visão computacional: redes **convolucionais** (gab. B) (ML, p. 176–177).
+> - FGV, TCE-PA 2024 → camadas convolucionais que filtram características: CNN (gab. C) (ML, p. 200).
+> - FGV, EPE 2024 → o que torna a CNN eficaz em imagens são as **camadas convolucionais** que exploram a estrutura espacial; função não linear existe em várias redes (gab. B) (ML, p. 204).
+> - FGV, AgSUS 2025 → V–V–F: visão computacional usa câmeras, sensores e algoritmos; CNN para imagens, RNN para vídeo; ela **não altera** a imagem para dar sentido (gab. B) (ML, p. 178–179).
+> - FGV, MPU 2025 → quantidade de vezes que o modelo percorre todo o conjunto de treino: **época** (TPU e NPU são hardware) (gab. C) (ML, p. 172–173).
+> - FGV, MP-RJ 2025 → sigmoide: σ(x) = 1 / (1 + exp(−ax)), com *a* = inclinação (gab. E) (ML, p. 173–174).
+> - FGV, Pref. Niterói 2024 → I e III: ReLU devolve 0 para negativo e o próprio valor para não negativo; MLP tem entrada, ocultas e saída (gab. C) (ML, p. 194).
+> - FGV, INPE 2024 → a que menos serve de função de ativação: **transformação afim**, que é linear (softmax, sigmoide, tanh e ReLU servem) (gab. C) (ML, p. 203).
+> - FGV, SMF Cuiabá 2024 (Auditor Fiscal) → minimizar a diferença entre saída desejada e saída da rede: **aprendizagem por correção de erro** (gab. A) (ML, p. 197).
+> - FGV, SMF Cuiabá 2024 (Auditor Fiscal) → neurônio "E" com limiar: w1 = 1, w2 = 1, T = 1,5 (gab. D) (ML, p. 206).
+> - FGV, SMF Cuiabá 2024 (Auditor Fiscal) → neurônio de três entradas com pesos e limiar dados: soma abaixo de T, **y = 0** (gab. B; tabela em imagem) (ML, p. 207).
+> - FGV, MACAEPREV 2024 → algoritmo que calcula os gradientes da perda e ajusta os pesos: **backpropagation** (gab. D) (ML, p. 209).
+> - FGV, CVM 2024 → a camada de saída mapeia as características aprendidas para os **rótulos de classe** (gab. C) (ML, p. 198).
+> - FGV, DATAPREV 2024 → o conceito que aprende ajustando parâmetros a partir de dados: **redes neurais artificiais** (gab. B) (ML, p. 205).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]]: a variante de RNN para dependências longas.
+> - [[P2 - Fluência de Dados CD#Transfer learning]]: reaproveitar uma rede pré-treinada.
+> - [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]]: a rede neural como um dos classificadores.
+
 
 # Bloco D: PLN, IA e LLMs
 
@@ -885,6 +1129,47 @@ Mnemônico do bizu: <mark style="background:#fff88f">TRANSFER LEARNING → não 
 > A captura original citava "8 exemplos práticos de IA fraca/estreita" mas só trouxe o primeiro (assistentes de voz). Completar com os outros 7 se for revisar o material de origem.
 
 <mark style="background:#fff88f">IA deve seguir as leis de proteção de dados do país onde for utilizada e comercializada</mark>, independentemente de onde foi desenvolvida ou fabricada — a legislação aplicável é a do local de uso, não a de origem.
+
+**Complementos do curso RFB** *(Estratégia RFB · IA, p. 8–10, 124–125)*
+
+- **Linha do tempo:** lógica simbólica de Boole e Frege (séc. XIX) → **Máquina de Turing** (1936) e o <mark>**Teste de Turing**</mark>, que avalia se a máquina imita o humano numa conversa a ponto de não se distinguir → o termo "Inteligência Artificial" nasce na **Conferência de Dartmouth (1956)** → Logic Theorist (1956) e ELIZA (1966) → <mark>primeiro **"Inverno da IA"** nos anos 1970</mark> (computadores lentos e caros, **corte de investimento** e desânimo) → sistemas especialistas nos anos 1980 (MYCIN) → ascensão do **machine learning** nos anos 1990 e 2000 → Deep Blue vence Kasparov (1997) (p. 8–9). A AlexNet (2012) e o GPT-3 aparecem como marcos nas questões da STN (p. 212).
+
+| | IA fraca | IA forte |
+| --- | --- | --- |
+| Definição | tarefa específica, sem compreensão ou consciência | raciocínio geral e autoconsciência |
+| Exemplos | ChatGPT, Alexa, Siri, tradutor, reconhecimento facial, filtro de spam | hipotética (AGI); HAL 9000 na ficção |
+| Aprendizado | não transfere para contextos novos | generaliza entre domínios |
+| Status | <mark>é a que existe hoje</mark> | ainda teórica |
+
+*(p. 124)*
+
+| Sigla | Ideia |
+| --- | --- |
+| **ANI** (estreita) | um único domínio, sem generalização ampla |
+| **AGI** (geral) | capacidade cognitiva comparável à humana, transfere conhecimento entre domínios |
+| **ASI** (superinteligência) | hipotética; ultrapassaria amplamente o humano, com debate sobre controle |
+
+*(p. 125)*
+
+> [!tip]- Lupa: fraca, forte, ANI, AGI, ASI
+> **A ideia em uma frase:** só existe hoje a IA fraca (ANI); a AGI e a ASI são hipóteses.
+>
+> **O passo a passo:**
+> 1. Faz uma tarefa só, por mais impressionante que seja (inclusive o ChatGPT)? **Fraca, ANI**.
+> 2. Faria qualquer tarefa cognitiva humana, com generalização? **Forte, AGI**, ainda não alcançada.
+> 3. Superaria o humano em quase tudo? **ASI**, hipotética.
+>
+> **O erro clássico:** afirmar que a ANI evolui sozinha para AGI (falso, STN 2024), chamar o "Inverno da IA" de fase de investimento maciço, ou dizer que o ML foi abandonado nos anos 1990 e 2000.
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, CGM-BH 2024 → uma tarefa = IA fraca; gera conteúdo novo = IA generativa; qualquer tarefa com eficácia humana = IA forte; passar por humano numa conversa de texto = **Teste de Turing** (gab. A) (IA, p. 206).
+> - FGV, STN 2024 → F–V–F–V: os Invernos da IA foram de ceticismo e corte; AlexNet (2012) marcou o deep learning; o ML não foi abandonado; o GPT-3 avançou a geração de texto (gab. D) (IA, p. 212).
+> - FGV, STN 2024 → F–V–V: a ANI **não** transita sozinha para AGI; a AGI ainda não foi alcançada; a ASI levanta preocupações de controle (gab. A) (IA, p. 213).
+> - FGV, SEDUC-SP 2024 → assistentes são IA fraca porque não evoluem sozinhos após o treino, apenas simulam inteligência e generalizam mal (I, IV e V; gab. A) (IA, p. 216).
+> - FGV, TJ-MT 2024 → IA forte envolve compreensão geral e consciência (gab. C) (IA, p. 217).
+> - FGV, Pref. Caraguatatuba 2024 → V–V–F: a IA tem riscos éticos, não é "neutra" (gab. E) (IA, p. 205).
+> - FGV, DPE-RS 2023 → programa que simula conversa humana por bate-papo: **chatbot** (gab. E) (IA, p. 218).
+
 
 #### Discriminação algorítmica e viés
 
@@ -915,10 +1200,104 @@ O erro veio de tomar o enunciado por genérico demais e supor que a banca o acei
 > **Como cobrou:** conceito — a certa diz: "Viés algorítmico, pois o modelo reproduz desproporções presentes nos dados de treinamento, gerando discriminação sistemática contra determinados grupos sem justificativa técnica objetiva."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q78]]
 
+**Tipos de viés** *(Estratégia RFB · IA, p. 127–128)*
+
+| Viés | O que é | Exemplo do PDF |
+| --- | --- | --- |
+| **De dados** | o treino não representa a realidade | crédito treinado só com homens urbanos |
+| **De amostragem** | amostra desproporcional entre grupos | reconhecimento facial com 90% de pessoas brancas |
+| **De rotulagem** | erro ou preconceito na rotulagem manual | pessoas negras rotuladas como "suspeitos" |
+| **Histórico** | reproduz a discriminação dos dados passados | recrutamento que penaliza mulheres |
+| **Algorítmico** | a estrutura ou a ponderação do modelo amplifica distorções | peso alto num atributo irrelevante |
+| **De exclusão** | grupos ou contextos omitidos | modelo que não reconhece dialetos regionais |
+| **De resposta** | responde de forma "aceitável", genérica | chatbot que evita temas sensíveis |
+| **De confirmação** | reforça crenças já existentes | recomendação que forma bolha |
+| **De seleção** | critério de escolha dos dados enviesado | IA médica treinada só com hospital privado |
+| **De interpretação** | o humano aceita o resultado sem crítica ("overtrust") | auditor aceita previsão sem checar a metodologia |
+
+Ferramentas: painéis de explicabilidade (XAI: SHAP, LIME), alertas de confiabilidade, **logs de auditoria**, validação colaborativa e políticas de uso responsável (p. 128).
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, Câmara dos Deputados 2024 → a IA pode **inadvertidamente** discriminar com base nos dados de treino; não depende de intenção do programador (gab. C) (IA, p. 207).
+> - FGV, SEDUC-SP 2023 → "biased AI" é a tendência de gerar saídas tendenciosas quando o treino contém vieses (gab. B) (IA, p. 219).
+
+
 #### Agentes de IA
 
 - **Agente reativo simples (de reflexo simples):** realiza tarefas que **não exigem aprendizado**, previamente projetadas. Exemplos: redefinição de senhas; acionar o ar condicionado quando a temperatura ultrapassa a pré-programada.
 - **Agente baseado em aprendizado:** o agente de IA que utiliza dados anteriores.
+
+**Complementos do curso RFB** *(Estratégia RFB · IA, p. 141–142)*
+
+- **Agente** percebe o ambiente por **sensores** e age por **atuadores**. O <mark>**agente racional**</mark> escolhe, em cada situação, a ação que **maximiza o desempenho esperado**, com o conhecimento disponível (p. 141).
+
+| Agente | Como decide |
+| --- | --- |
+| **Reativo** | só a percepção atual, regras "se–então"; <mark>sem memória nem modelo interno</mark>; ambientes simples e totalmente observáveis |
+| **Baseado em modelo** | mantém um modelo interno (estados passados e atuais); lida com ambiente **parcialmente** observável |
+| **Baseado em objetivo** | avalia se a ação o aproxima de uma meta; analisa estados futuros |
+| **Baseado em utilidade** | compara alternativas por uma **função de utilidade** e escolhe a que maximiza o benefício |
+| **De aprendizado** | melhora com experiência, feedback ou recompensas |
+
+O PDF cita ainda o deliberativo (planejamento simbólico), o híbrido (reativo + deliberativo) e o multiagente (p. 142).
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, TCE-PE 2025 → agentes baseados em **utilidade** comparam alternativas e escolhem a ação que maximiza uma função numérica; o reativo simples não guarda histórico (gab. C) (IA, p. 198).
+
+## IA responsável e explicável
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Responsible AI** é a abordagem que leva em conta os impactos éticos, sociais e ambientais da IA para que ela seja **justa, transparente, confiável e segura** *(Estratégia RFB · IA, p. 39)*. Objetivos: desenvolvimento ético e **legalmente** responsável; transparência e explicabilidade (para entender e **contestar** decisões); equidade e inclusão; segurança e confiabilidade (p. 40).
+
+⚠️ <mark>IA Responsável não é sinônimo de IA Explicável.</mark> A responsável cuida da ética e da lei em **todo o ciclo de vida**, da concepção à **desativação**; a explicável é a capacidade de mostrar **como** o modelo chegou à decisão. <mark>Uma IA pode ser responsável e ainda ser opaca</mark> (p. 40).
+
+| Princípio | O que garante |
+| --- | --- |
+| **Transparência** | processos, dados, propósito, limitações e riscos compreensíveis; o humano sabe que fala com uma IA |
+| **Explicabilidade / interpretabilidade** | entender como e por que a decisão foi tomada; achar erros e vieses (muitos tratam os termos como sinônimos) |
+| **Privacidade / segurança** | dados pessoais coletados e usados de forma ética |
+| **Responsabilidade / accountability** | alguém responde pelos danos e pela conformidade |
+| **Inclusividade / diversidade** | acessível a todos, sem perpetuar preconceitos |
+| **Justiça / equidade** | não discriminar por características protegidas |
+| **Confiabilidade / uso seguro** | desempenho consistente em condições diferentes |
+
+*(p. 41, 131)*
+
+- **FAT**: *Fairness* (justiça), *Accountability* (responsabilidade) e *Transparency* (transparência) (p. 129).
+- **Supervisão humana**: *human-in-the-loop* (o humano dá a decisão final) e *human-on-the-loop* (vigilância constante) (p. 130).
+- A **LGPD** exige consentimento claro, transparência de finalidade e prestação de contas em decisões automatizadas (p. 130).
+
+> [!tip]- Lupa: responsável × explicável
+> **A ideia em uma frase:** "responsável" é o guarda-chuva (ética, lei, ciclo de vida); "explicável" é uma das peças embaixo dele.
+>
+> **O passo a passo:**
+> 1. Fala de ética, lei, impacto social, ciclo de vida até a desativação? **IA Responsável**.
+> 2. Fala de mostrar entradas, saídas e o peso de cada parte no resultado? **Explicabilidade (XAI)**.
+> 3. "Sinônimos" ou "uma implica a outra"? Falso: um modelo caixa-preta pode cumprir a lei e a ética e continuar inexplicável.
+>
+> **O erro clássico:** marcar como certa a frase que iguala os dois conceitos (foi a incorreta da RFB 2023) ou achar que a autonomia da IA dispensa a supervisão humana.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q73 (gab. C · definitivo)
+> **Trecho usado:** "IA Responsável não é sinônimo de IA Explicável. [...] Uma IA pode ser responsável e ainda ser opaca."
+> **Como cobrou:** assinalar a incorreta sobre Responsible AI; a incorreta é "(C) A Responsible AI é sinônimo de IA Explicável"; (D) e (E) estão certas
+> **Lastro:** PDF IA, p. 40 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q73]]
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - **FGV, RFB 2023** → a incorreta: Responsible AI "é sinônimo" de IA Explicável (gab. C) (IA, p. 218).
+> - FGV, CNU 2025 → informar entradas, saídas e funcionamento do algoritmo e como cada parte contribui: **explicabilidade** (gab. A) (IA, p. 199).
+> - FGV, Câmara dos Deputados 2024 → XAI reúne técnicas para que humanos compreendam, confiem e gerenciem a IA (gab. C) (IA, p. 211).
+> - FGV, TCE-PA 2024 → diretriz ética da IA generativa: **FAT** (justiça, responsabilidade, transparência) (gab. C) (IA, p. 215).
+> - FGV, CNU 2025 → I e II: cumprir a regulação e proteger a privacidade; III errada, a autonomia da IA não se sobrepõe à supervisão humana (gab. B) (IA, p. 196).
+> - FGV, Câmara dos Deputados 2024 → regulação: padrões internacionais e marcos jurídicos (gab. A) (IA, p. 208).
+> - FGV, Câmara dos Deputados 2024 → a autonomia jurídica da IA não é reconhecida; a responsabilidade recai sobre humanos (gab. C) (IA, p. 208).
+> - FGV, Câmara dos Deputados 2024 → réplica de pessoa por IA: Código Civil (personalidade) e LGPD se aplicam, no que couber (gab. C) (IA, p. 209).
+> - FGV, Câmara dos Deputados 2024 → a IA segue a lei de dados do país onde é **usada e ofertada** (gab. B) (IA, p. 210).
+> - FGV, Câmara dos Deputados 2024 → nos tribunais, IA como **ferramenta auxiliar**, com transparência como regra (gab. B) (IA, p. 211).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Discriminação algorítmica e viés]]: a justiça e a equidade dos princípios, vistas pelo lado do viés.
+> - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]]: a regra do país onde a IA é usada, já na nota.
+
 
 ## IA Generativa: modelos de difusão
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
@@ -927,6 +1306,45 @@ Modelos generativos profundos: adicionam ruído gaussiano aos dados de treinamen
 ⚠️ Modelos de difusão não fazem classificação (tarefa tradicional de ML que atribui uma classe a um conjunto de dados) — pertencem ao âmbito da <mark style="background:#fff88f">IA generativa</mark>, focada em gerar dados novos a partir de ruído.
 > [!warning]- Pendência de autoria
 > A captura original termina cortada em "É um processo mais complexo, portanto" — sem concluir a frase.
+
+**Complementos do curso RFB** *(Estratégia RFB · IA, p. 129–140)*
+
+IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de padrões estatísticos do treino; não copia, gera saídas probabilísticas conforme o prompt. Apoia-se em pré-treinamento não supervisionado e em reforço para alinhamento; usa **modelos de base** ajustáveis a várias tarefas; é **multimodal** (p. 132–134).
+
+| | Generativo | Discriminativo |
+| --- | --- | --- |
+| Objetivo | aprender a **distribuição** dos dados e gerar amostras novas | separar ou classificar: aprender a **fronteira** entre classes |
+| Exemplos | GAN, VAE, mistura gaussiana (GMM) | regressão logística, SVM, redes neurais tradicionais |
+| Dados | pode ser eficiente com poucos dados | costuma exigir mais dados |
+
+*(p. 136)*
+
+| Modelo | Ideia |
+| --- | --- |
+| **GAN** | geradora cria dados sintéticos; discriminadora julga se são reais; jogo **min–max**. Problema: <mark>**colapso de modo**</mark> (a geradora produz poucos tipos de dado) |
+| **VAE** | encoder e decoder com **espaço latente probabilístico**; mais estável, imagem menos nítida |
+| **Difusão** | reverte, passo a passo, a adição de ruído; estável e de alta qualidade, porém mais lenta |
+
+*(p. 140)*
+
+**Riscos** (p. 129–130): desinformação e **deepfakes**; violação de **direitos autorais** (modelos treinados com obras protegidas); **alucinação** (o modelo prevê a palavra mais provável e inventa com aparência convincente); dados sensíveis (LGPD).
+
+> [!tip]- Lupa: generativo × discriminativo
+> **A ideia em uma frase:** o generativo aprende **como o dado é feito** e por isso consegue fabricar outro; o discriminativo só aprende **onde fica a fronteira** entre as classes.
+>
+> **O passo a passo:**
+> 1. A tarefa é criar amostra nova (imagem, texto)? Generativo: GAN, VAE, difusão.
+> 2. A tarefa é rotular (spam ou não)? Discriminativo: regressão logística, SVM.
+> 3. Na GAN, gerador e discriminador estão **dentro** de um modelo generativo; o "discriminador" da GAN não faz do modelo um discriminativo.
+>
+> **O erro clássico:** dizer que a IA generativa se baseia principalmente em aprendizado supervisionado, que ela elimina problemas de direito autoral, ou confundir colapso de modo com overfitting.
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, TCE-PA 2024 → a geradora produz poucos tipos de dado e engana a discriminadora: **colapso de modo** (gab. C) (IA, p. 203).
+> - FGV, EPE 2024 → gerador × discriminador em jogo min–max: **GAN** (gab. A) (IA, p. 205).
+> - FGV, TCE-PA 2024 → I e III: reprodução de vieses e deepfakes; a IA generativa **não elimina** a propriedade intelectual (gab. E) (IA, p. 204).
+> - FGV, CNU 2025 → a supervisão humana, com ajuste e captura de padrões nos dados, ocorre na fase de **treinamento** (gab. E) (IA, p. 196).
+
 
 ## Processamento de Linguagem Natural e LLMs
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-12
@@ -941,6 +1359,56 @@ GPT-3 (OpenAI, 2020): 175 bilhões de parâmetros — ficou famoso por gerar tex
 Aplicações: responder perguntas, redigir textos, traduzir, resumir documentos, gerar código, chatbots e assistentes digitais — qualquer tarefa de geração ou compreensão de texto.
 
 **Incorporações de palavras (word embeddings):** os LLMs representam as palavras por <mark style="background:#fff88f">vetores multidimensionais</mark>, de modo que palavras com significados contextuais semelhantes ou com outras relações fiquem **próximas entre si no espaço vetorial**. Com isso, os transformadores pré-processam o texto como representações numéricas por meio do **codificador** e entendem o contexto de palavras e frases de significado semelhante, bem como outras relações entre palavras, como partes do discurso. Os LLMs aplicam esse conhecimento da linguagem por meio do **decodificador** para produzir um resultado exclusivo. Item que descreve isso foi dado como CORRETO.
+
+**Complementos do curso RFB** *(Estratégia RFB · IA, p. 138; ML, p. 163)*
+
+- O **Transformer** é a base dos LLMs: <mark>dispensa recorrência e convolução</mark>, usa **atenção** (multi-head) e processa a sequência **em paralelo**, com codificação de posição dos tokens. É o que permite manter o contexto em diálogos longos.
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, TCE-PE 2025 → V–V–V: LLMs fazem inferências, traduzem, resumem e geram código; exemplos GPT, Llama, BERT e RoBERTa; servem à IA generativa (gab. C) (IA, p. 199).
+> - FGV, TCE-PE 2025 → LLMs usam **vetores multidimensionais** (incorporações de palavras), não uma tabela numérica fixa nem processamento sequencial (gab. D) (IA, p. 202).
+> - FGV, MACAEPREV 2024 → coerência em conversas longas: **mecanismo de atenção** (mais parâmetros, BPE e fine-tuning não rotulado são distratores) (gab. C) (IA, p. 202).
+
+## Engenharia de prompt
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Engenharia de prompt**: criar instruções otimizadas (perguntas, contexto, exemplos) para orientar um modelo generativo; pequenos ajustes no comando mudam muito o resultado *(Estratégia RFB · IA, p. 149)*.
+
+| Técnica | Como funciona |
+| --- | --- |
+| <mark>**Zero-shot**</mark> | só a instrução, **sem exemplos**; depende do pré-treino |
+| <mark>**Few-shot**</mark> | **poucos exemplos resolvidos** no próprio prompt mostram o padrão (2+2=4, 3+3=6… 7+7=?) |
+| **Chain of Thought (CoT)** | pede o raciocínio em **etapas** antes da resposta; ajuda em lógica e cálculo |
+| **Zero-shot CoT** | sem exemplos, mas pede explicitamente "passo a passo" |
+| **Self-consistency** | gera várias cadeias de raciocínio e fica com a resposta **mais recorrente** |
+| **Árvore de pensamentos** | explora caminhos alternativos e escolhe o mais promissor, como uma árvore de decisão |
+| **Role prompting** | o modelo assume um papel ("você é um professor de banco de dados") |
+| **Instruction prompting** | instruções explícitas de formato, estilo e limite |
+| **ReAct** | raciocina, age (consulta ferramenta ou base), observa e refina |
+| **Decomposition** | divide o problema em subtarefas e depois integra |
+
+*(p. 150–151)*
+
+> [!tip]- Lupa: quantos exemplos o prompt traz?
+> **A ideia em uma frase:** o número de exemplos separa zero-shot de few-shot; o pedido de raciocínio em passos é o que faz o CoT.
+>
+> **O passo a passo:**
+> 1. Nenhum exemplo → **zero-shot**.
+> 2. Alguns exemplos certos e errados antes do caso novo → **few-shot** (TCE-PE 2025, cláusulas de contrato).
+> 3. "Explique passo a passo" → **CoT**; sem exemplos e com esse pedido → **zero-shot CoT**.
+> 4. Várias respostas e votação → **self-consistency**.
+>
+> **O erro clássico:** dizer que o zero-shot exige "grande conjunto de exemplos" (STN 2024, falso), confundir o *soft prompt* (ajuste de embeddings) com few-shot, ou achar que prompt precisa ser escrito em Python ou SQL.
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, TCE-PE 2025 → exemplos de cláusulas corretas e incorretas antes de analisar as novas: **few-shot prompt** (gab. E) (IA, p. 195).
+> - FGV, STN 2024 → F–V–V–V: o zero-shot **não** exige exemplos; CoT decompõe o raciocínio; few-shot usa poucos exemplos; zero-shot CoT combina os dois (gab. E) (IA, p. 214).
+> - FGV, TCE-PE 2025 → instruções explícitas, exemplos e delimitação da tarefa aumentam a chance de resposta adequada; o prompt afeta a segurança (gab. C) (IA, p. 201).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]]: os modelos que o prompt orienta.
+> - [[P2 - Fluência de Dados CD#IA Generativa: modelos de difusão]]: a alucinação, risco que o prompt bem feito reduz mas não elimina.
+
 
 
 ## Índice de Jaccard (similaridade entre conjuntos)
@@ -986,6 +1454,9 @@ Uma <mark style="background:#fff88f">API (Application Programming Interface)</ma
 | **Reutilização** | Serviços podem ser consumidos por diferentes aplicações autorizadas. |
 
 ⚠️ **Pegadinha:** integração **não** significa simplesmente colocar todos os dados em um único banco. Sistemas podem permanecer independentes e interoperar por APIs, serviços, eventos ou outros mecanismos.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 6)
+> - FGV, TCE-SE 2015 → em API RESTful, o método HTTP que cria uma nova entrada na coleção é o `POST`; `PUT` substitui ou atualiza um recurso de URI conhecida; `CREATE` e `GENERATE` não existem (gab. C) (p. 121).
 
 #### ETL × API
 

@@ -144,6 +144,28 @@ Antes dos SGBDs, cada setor mantinha seus próprios **arquivos esparsos**, com d
 | Padronização | <mark style="background:rgba(255,0,0,0.25)">estruturas, formatos e linguagens padronizadas (SQL)</mark> |
 | Conciliação de conflitos | harmoniza necessidades de acesso de vários usuários e departamentos |
 
+**Complementos do curso RFB: termos básicos** *(Estratégia RFB · Bancos de dados, p. 83 e 86)*
+
+- **Dados** são fatos brutos, que muitas vezes não fazem sentido sozinhos; **informação** é o agrupamento organizado dos dados, que gera conhecimento.
+
+| Termo | O que é | Muda com frequência? |
+| --- | --- | --- |
+| **Esquema** | a estrutura lógica do banco (o "molde"): <mark>estático</mark> | não |
+| **Instância** | o <mark>conjunto atual de dados</mark> armazenados num dado instante: dinâmica | sim |
+| **Modelo de dados** | coleção de conceitos para descrever a estrutura do banco; é o meio de alcançar a abstração | — |
+| **Abstração de dados** | suprimir detalhes de organização e armazenamento, destacando o essencial | — |
+
+> [!tip]- Lupa: esquema, instância e abstração
+> **A ideia em uma frase:** o esquema é a planta da casa; a instância é quem está morando nela hoje.
+> **O passo a passo:** 1) "estrutura", "descrição", "definição", "intensão" → **esquema**; 2) "dados em determinado instante", "conjunto de tuplas agora", "estado" → **instância**; 3) "suprimir detalhes de armazenamento" → **abstração**; 4) "coleção de conceitos para descrever a estrutura" → **modelo de dados**.
+> **O erro clássico:** a FGV troca as definições: "instância = supressão de detalhes" (é abstração) e "esquema = conjunto de tuplas num instante" (é instância).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
+> - **FGV, SEFAZ-BA 2022 → só a II certa: modelo de dados é a coleção de conceitos para descrever a estrutura do banco; a I descreve abstração com o nome de instância, e a III descreve instância com o nome de abstração (gab. B) (p. 104–105).**
+> - FGV, MPE-AL 2018 → conjunto de programas que gerencia a base, oferece linguagem de consulta, relatórios e interface = SGBD (gab. E) (p. 106).
+> - FGV, AL-MT 2013 → **não** distingue o banco de dados do processamento de arquivos: "dados armazenados e tratados só como cadeias de caracteres" (gab. D) (p. 111).
+> - FGV, AL-PR 2024 → alterar a estrutura dos arquivos sem modificar os programas = independência de dados (gab. C) (p. 94).
+
 
 ## - Arquitetura ANSI/SPARC (três esquemas)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -189,6 +211,14 @@ Antes dos SGBDs, cada setor mantinha seus próprios **arquivos esparsos**, com d
 > - [[P2 - Fluência de Dados BD#1.6 AS REGRAS DE CODD|Regras de Codd]]: a #8 (independência de dados físicos) e a #9 (independência lógica de dados) cobrem o mesmo par.
 > - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices|Visão (View), Triggers, Índices]]: índices (nível interno) e visões (nível externo), heading ainda sem corpo.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
+> - FGV, DNIT 2024 → F (não há independência "semântica"; são só duas), V (lógica = alterar o conceitual sem mexer nos externos), F (na física, os externos **não** precisam mudar) (gab. B) (p. 91).
+> - FGV, ALE-TO 2024 → alterar o esquema conceitual sem repercutir nos externos = independência lógica (gab. D) (p. 94).
+> - FGV, AL-MT 2013 → alterar o conceitual sem alterar externos e programas = independência lógica de dados (gab. A) (p. 110).
+> - FGV, DATAPREV 2024 → independência de dados = modificar o esquema de um nível sem alterar o do nível mais alto adjacente; erradas: "esquema = tuplas num instante", nível lógico "de usuário" (gab. A) (p. 95).
+> - FGV, INPE 2024 → F (o nível lógico não descreve estruturas complexas de baixo nível), V (o nível de visão dá segurança, ocultando partes), F (o físico não descreve quais dados e relações), V (o lógico descreve o banco inteiro com poucas estruturas simples) (gab. A) (p. 97).
+> - FGV, BADESC 2010 → a descrição de como armazenar e os dados de fato armazenados = esquema físico e nível físico (gab. A) (p. 112–113).
+
 ## - Conceitos e Fases de Projeto e Modelagem de Dados
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -212,6 +242,14 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- Arquitetura ANSI/SPARC (três esquemas)]]: os três esquemas e a independência física e lógica.
 > - [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]: o DER é a ferramenta do modelo conceitual.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
+> - FGV, TCE-RR 2025 → dependente do SGBD = física; foco em entidades e relacionamentos = lógica; tipos de dados genéricos = lógica: 2–1–1–2 (gab. C) (p. 88).
+> - FGV, Cuiabá 2024 → certas I (levantar necessidades dos usuários), II (conceitual traduz para esquema conceitual, como o MER) e IV (físico especifica os recursos físicos); errada a III (o lógico não mapeia para "modelo físico") (gab. D) (p. 90).
+> - FGV, MF 2024 → ordem dos níveis de abstração: conceitual, lógico, físico (gab. B) (p. 92).
+> - FGV, TJ-RJ 2024 → V (conceitual em DER, sem implementação), V (lógico traduz para o modelo do SGBD), F (o item sobre o projeto físico: ele acrescenta detalhes de desempenho sem mudar as funcionalidades) (gab. B) (p. 99).
+> - FGV, Banco do Brasil 2023 → o modelo conceitual descreve a visão geral dos principais dados e relações, independente das restrições de implementação (gab. C) (p. 101).
+> - FGV, AL-MT 2013 → modelo abstrato independente de SGBD = conceitual (gab. B) (p. 112).
 
 ## - Organização de Arquivos e Métodos de Acesso
 - [ ] status [dom:: 2] [peso:: 3]
@@ -293,6 +331,37 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 > - [[P2 - Fluência de Dados BD#1.6 AS REGRAS DE CODD|Regras de Codd]]: a #5 inclui, entre os itens da sublinguagem de dados, os limites da transação (início, confirmação e reversão).
 > - [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados|Conceitos Iniciais de Banco de Dados]]: compartilhamento de dados e transação multiusuário.
 
+**Complementos do curso RFB: transações** *(Estratégia RFB · Bancos de dados, questões comentadas)*
+
+- **Escala serializável:** execução intercalada que produz o mesmo resultado de alguma execução serial das transações; liga-se diretamente ao <mark>Isolamento</mark> (p. 96).
+- **Durabilidade:** obtida por <mark>redundância</mark> (replicação em memória estável, log); não por *triggers*, *timestamp* ou *two-phase locking*, que são de concorrência (p. 100 e 108–109).
+- **Controle de concorrência** previne a **exposição de dados transitórios** (dado ainda não confirmado lido por outra transação), não falhas de sistema nem de mídia (p. 104).
+
+> [!tip]- Lupa: qual letra do ACID o cenário viola
+> **A ideia em uma frase:** pergunte o que deu errado: ficou pela metade, outro viu o que não devia, sumiu depois do commit ou quebrou uma regra.
+> **O passo a passo:** 1) uma parte foi feita e a outra não → **atomicidade**; 2) outra transação leu o resultado parcial → **isolamento**; 3) completou e depois a falha apagou → **durabilidade**; 4) o dado final fere restrição de integridade → **consistência**.
+> **O erro clássico:** trocar isolamento por consistência quando outra transação lê dado provisório; no caso da CGU 2022 a ordem é atomicidade, isolamento, durabilidade.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
+> - **FGV, SEFAZ-RJ 2008 → dois usuários alterando ao mesmo tempo o mesmo registro (o mesmo boleto), um recebe falha = deadlock (gab. E) (p. 115–116).** ⚠️ O cenário descreve mais um conflito de bloqueio do que um impasse circular; vale o gabarito oficial.
+> - FGV, CGU 2022 → retirada sem depósito; T2 lê saldo depois revertido; T1 completada e perdida na falha = atomicidade, isolamento, durabilidade (gab. B) (p. 105).
+> - FGV, AL-PR 2024 → escalas concorrentes serializáveis = isolamento (gab. E) (p. 96).
+> - FGV, TJ-MS 2024 → o resultado parcial não deve ser acessado por outra transação até a efetivação = isolamento (gab. C) (p. 93).
+> - FGV, SEAD-AP 2022 → a letra I garante o isolamento das transações executadas por processos concomitantes (gab. C) (p. 103).
+> - FGV, TCE-PA 2024 → inserção fora da lista de valores permitidos faz a transação não completar = atomicidade e consistência (gab. A) (p. 98).
+> - FGV, TJ-RN 2023 → transação percebida como operação lógica única = atomicidade (gab. A) (p. 102).
+> - FGV, PROCEMPA 2014 → erro no meio da transferência de A para B: desfazer tudo = atomicidade (gab. A) (p. 109).
+> - FGV, TCE-SP 2023 → a durabilidade se obtém com replicação e redundância em memória estável (gab. E) (p. 100).
+> - FGV, TJ-PI 2015 → técnica que garante a durabilidade = redundância de dados (gab. D) (p. 108–109).
+> - FGV, Manaus 2022 → o controle de concorrência previne a exposição de dados transitórios (gab. D) (p. 104).
+> - FGV, BADESC 2010 → incorreta: "as transações controlam melhor apenas a concorrência" (gab. A) (p. 115).
+> - FGV, DNIT 2024 → o C e o D do ACID = consistência e durabilidade (gab. E) (p. 92).
+> - FGV, Câmara dos Deputados 2023 → ACID = atomicidade, consistência, isolamento e durabilidade (gab. A) (p. 100).
+> - FGV, TJ-RO 2021 → as quatro propriedades ACID (gab. B) (p. 106).
+> - FGV, Banestes 2018 → as quatro propriedades ACID; erradas as listas com assincronia, concorrência, integridade ou distribuição (gab. E) (p. 107).
+> - FGV, Paulínia 2016 → atomicidade, durabilidade, consistência e isolamento (gab. D) (p. 108).
+> - FGV, BADESC 2010 → ACID = atomicidade, consistência, isolamento e durabilidade (gab. B) (p. 114).
+
 ## - Visão (View), Triggers, Índices
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -307,9 +376,59 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 | **Primário (clusterizado)** | <mark style="background:#fff88f">organiza **fisicamente** os dados da tabela</mark>, em geral pela chave primária: os dados ficam ordenados pelo índice |
 | **Secundário (não clusterizado)** | criado em outras colunas muito usadas em buscas; <mark>não muda a ordem física</mark>, mantém um mapa dos valores para as posições |
 
+**Complementos do curso RFB: view** *(Estratégia RFB · SQL, p. 200–206)*
+
+- View = <mark>consulta salva</mark>, usada como tabela; não armazena dados e **sempre mostra dado atualizado**, porque o SGBD refaz a visão a cada consulta (p. 202–204). Serve para segurança (mostrar só algumas colunas ou linhas) e para simplificar consultas. **Algumas** views são atualizáveis (aceitam INSERT, UPDATE e DELETE), conforme a complexidade da consulta e o SGBD (p. 203).
+- `CREATE VIEW nome AS SELECT ...`; `CREATE OR REPLACE VIEW` cria ou substitui sem apagar antes, mantendo nome e permissões; `DROP VIEW` remove a definição e <mark>não afeta os dados</mark> das tabelas (p. 204–206). Manipular views é DDL; alguns chamam de VDL (*View Definition Language*) (p. 206).
+- `CREATE DATABASE` e `DROP DATABASE` também são DDL; o DROP remove o banco com todos os objetos, e os dois exigem permissão administrativa (p. 200–201).
+
+**Triggers** *(Estratégia RFB · SQL, p. 207–211)*: rotina executada **automaticamente** quando ocorre um evento numa tabela ou visão. É mais comum em DML (INSERT, UPDATE, DELETE), mas, segundo o PDF, <mark>também pode disparar em DDL</mark> (CREATE, ALTER) (p. 208).
+
+| Quando | Uso indicado pelo PDF |
+| --- | --- |
+| `BEFORE` | antes do evento: verificar violação de restrição |
+| `AFTER` | depois do evento: manter dados derivados, monitorar eventos |
+| `INSTEAD OF` | <mark>no lugar do evento</mark>: aplicar nas tabelas-base a atualização feita numa **view** |
+
+| Nível | Dispara |
+| --- | --- |
+| De **linha** (`FOR EACH ROW`), o mais comum | uma vez **para cada linha** afetada |
+| De **instrução** (*statement-level*) | **uma vez por evento**, quantas linhas forem |
+
+Sintaxe: `CREATE TRIGGER nome (BEFORE|AFTER|INSTEAD OF) (INSERT|UPDATE|DELETE) ON tabela FOR EACH ROW WHEN condição DECLARE ... BEGIN ... END;`. O `WHEN` é opcional: sem ele, a ação roda sempre que o evento ocorre (p. 209–210).
+
+```sql
+CREATE TRIGGER ATUALIZA_SALDO AFTER INSERT ON MOVIMENTOS
+FOR EACH ROW
+BEGIN
+  UPDATE CONTAS SET SALDO_TOTAL = SALDO_TOTAL + NEW.VALOR WHERE CONTA_ID = NEW.CONTA_id;
+END;
+```
+
+Usos: <mark>auditar mudanças</mark> (quem alterou e quando), atualizar outras tabelas, impedir ações e validar dados. ⚠️ Mal projetadas, pesam no desempenho e podem entrar em **loop** (uma trigger ativa outra, que ativa a primeira de novo) (p. 211).
+
+> [!tip]- Lupa: trigger × procedure × view
+> **A ideia em uma frase:** a trigger **reage sozinha** a um evento; a procedure **precisa ser chamada**; a view **é consultada**.
+>
+> **O passo a passo** (questão da RFB 2023, p. 321–322): monitorar e anotar todo insert e update de uma tabela usada por muitas aplicações e usuários.
+> 1. Tem de rodar sem depender de quem fez a operação? Só a trigger dispara no próprio evento.
+> 2. A procedure exigiria uma chamada explícita em cada aplicação.
+> 3. View, cursor e utilitário de exportação não reagem a evento.
+>
+> **O erro clássico:** trocar BEFORE por INSTEAD OF (este substitui o evento; é o das views), dizer que trigger só dispara em DML, ou que a trigger de linha roda uma vez por comando.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - **FGV, RFB 2023 (Analista Tributário)** → monitorar e anotar insert e update de uma tabela usada por várias aplicações e muitos usuários, para auditoria: **triggers** (procedures pedem chamada explícita; cursores, views e exportação não monitoram) (gab. C) (p. 321–322).
+> - FGV, MPU 2025 → acessar várias vezes, como tabela, o resultado de uma consulta: **VIEW** (TRIGGER reage a evento; DOMAIN é tipo de dado) (gab. A) (p. 307–308).
+> - FGV, TCE-SP 2023 → o que **não** impede a view de ser atualizável: **ORDER BY**; GROUP BY, DISTINCT, UNION e a falta de fonte atualizável no FROM impedem (gab. C) (p. 328–329).
+
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- Otimização (Tuning) em Banco de Dados]]: tipos de índice (B-tree, hash, bitmap, full-text) por tipo de consulta.
 > - [[P2 - Fluência de Dados BD#- Arquitetura ANSI/SPARC (três esquemas)]]: visões são do nível externo; índices, do interno.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 14)
+> - **FGV, SEFAZ-AM 2022 → índice clusterizado: só a II certa (ganho em consultas que acessam registros de um mesmo valor, como os itens de uma ordem de compra); erradas: "separa as chaves dos registros" e "raramente usados por ocuparem espaço" (gab. E) (p. 126).**
+> - FGV, TJ-SE 2023 → para melhorar as consultas: índices adequados nas colunas de filtro e de junção (gab. D) (p. 120).
 
 ## - Administração de Banco de Dados (DBA) e do Administrador de Dados (DA)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -342,6 +461,18 @@ As tarefas do DA ocorrem principalmente **antes da construção** do banco, porq
 > - [[P2 - Fluência de Dados BD#- Segurança em Banco de Dados|Segurança em Banco de Dados]]: controle de acesso e segurança são tarefas do DBA; heading ainda sem corpo.
 > - [[ERRO Fluência de Dados BD]]: a entrada de 22/10 sobre SGBD federado cita "esquema, armazenamento e DBA próprios" em cada sistema membro.
 
+**Complementos do curso RFB: AD × DBA** *(Estratégia RFB · Bancos de dados, p. 85)*
+
+| | AD | DBA |
+| --- | --- | --- |
+| Perspectiva | conceitual e lógica (semântica dos dados) | física e operacional (técnica) |
+| Atua | na análise e na modelagem | na implementação, administração e manutenção do SGBD |
+| Exemplo de tarefa | definir que o CPF tem 11 dígitos e é único por cliente | criar índice para melhorar uma consulta SQL |
+| Governança de dados | define políticas e regras corporativas | implementa e reforça as políticas no ambiente físico |
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
+> - FGV, DPE-RJ 2014 → DBA = responsável pela administração, instalação, configuração e monitoramento de instalações de bancos de dados (gab. A) (p. 110).
+
 ## - Segurança em Banco de Dados
 - [ ] status [dom:: 2] [peso:: 3]
 ## - Outros Tipos e Modelos de Bancos de Dados
@@ -368,6 +499,38 @@ As tarefas do DA ocorrem principalmente **antes da construção** do banco, porq
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#NoSQL]]: os modelos não relacionais em detalhe.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
+> - FGV, TJ-RN 2023 → registro-pai com vários filhos (1:N), navegação da raiz às folhas = hierárquico (gab. D) (p. 102).
+> - FGV, FIOCRUZ 2010 → orientado a objeto: dados guardados como propriedades de objetos, definidos por classes ou tipos complexos (gab. A) (p. 114).
+
+### Principais SGBDs: Oracle, PostgreSQL, MongoDB e Cassandra
+- [ ] status [dom:: 0] [peso:: 1]
+
+Incidência baixa em todos, segundo o próprio PDF *(Estratégia RFB · Principais SGBDs, p. 56–71)*.
+
+| SGBD | Tipo | Estrutura que a banca cobra |
+| --- | --- | --- |
+| **Oracle** | objeto-relacional (SGBDOR) | **banco** = arquivos em disco; **instância** = memória (SGA compartilhada, PGA por sessão) e processos; arquivos físicos: *data files*, *control files* (metadados da estrutura física), *online redo log* (registra todas as alterações); lógica: bloco → extensão → segmento → **tablespace** (o SYSTEM guarda o dicionário de dados) |
+| **PostgreSQL** | objeto-relacional, código aberto | tipos próprios (`serial` = inteiro autoincrementável, `json`, `jsonb`, `uuid`...); o gerenciador de conexões é o `postmaster` |
+| **MongoDB** | NoSQL de **documentos** | database → <mark>collection</mark> (o equivalente da tabela) → document (BSON, pares campo-valor); replicação e *sharding* |
+| **Cassandra** | NoSQL de **família de colunas**, distribuído | **keyspace** (contêiner externo, define a replicação) → column family (tabela) → partition (menor unidade, num só nó) → row → column (nome, valor e *timestamp*); sem ponto único de falha, consistência ajustável, linguagem CQL |
+
+*(p. 56–71; `postmaster`: questão comentada, p. 87)*
+
+- **SYNONYM** (Oracle): <mark>apelido</mark> (*alias*) para tabela, view, sequência, procedure e outros objetos; não ocupa armazenamento além da definição no dicionário de dados (p. 83).
+- **MongoDB:** o esquema é flexível (documentos da mesma collection podem ter campos e tipos diferentes), mas há **validação de esquema** opcional na inserção e na atualização (p. 75).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Os quatro modelos e quando usar cada um]]: documento (MongoDB) e família de colunas (Cassandra) no quadro dos modelos NoSQL.
+> - [[P2 - Fluência de Dados BD#- Catálogo e Dicionário de Dados]]: no Oracle, o dicionário fica no tablespace SYSTEM.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 16)
+> - **FGV, SEFAZ-MT 2023 → no MongoDB, o elemento que mais se assemelha à tabela relacional é a collection (gab. B) (p. 73).**
+> - FGV, CGU 2022 → MongoDB 5.0: certas II (o mesmo campo pode ter tipos diferentes entre documentos) e III (validação de esquema na inserção e na atualização); errada I (todos os documentos com o mesmo número de campos) (gab. D) (p. 75).
+> - FGV, IBGE 2017 → documentos BSON compostos por pares campo-valor = MongoDB (gab. D) (p. 84); o comentário do PDF marca a D como "Errado" por erro de digitação.
+> - FGV, BANESTES 2018 → SYNONYM no Oracle estabelece um nome alternativo para tabela ou view (gab. A) (p. 83).
+> - FGV, PGE-RO 2015 → SYNONYM é usualmente aplicado a tabelas (gab. C) (p. 87).
+
 ## - Catálogo e Dicionário de Dados
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -383,6 +546,9 @@ O **catálogo de dados** (ou **dicionário de dados**) é a estrutura do SGBD qu
 > - [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados|Conceitos Iniciais de Banco de Dados]]: a natureza autodescritiva é uma das características do SGBD.
 > - [[P2 - Fluência de Dados BD#- Administração de Banco de Dados (DBA) e do Administrador de Dados (DA)|DBA e DA]]: o DA cria o dicionário de dados.
 > - [[P2 - Fluência de Dados BD#- Consultas e Comandos em SQL|Consultas e Comandos em SQL]]: CREATE TABLE e DROP são os comandos que o SGBD registra no catálogo.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
+> - FGV, FIOCRUZ 2010 → metadados = informações estruturadas que descrevem os dados, facilitando o gerenciamento (gab. A) (p. 113).
 
 
 # Bloco B:
@@ -447,6 +613,34 @@ O modelo relacional representa os dados por linguagem matemática (teoria dos co
 | **Definida pelo usuário** | regras de negócio não cobertas pelas anteriores | — |
 
 Ao excluir um registro referenciado, o SGBD pode ser configurado para **proibir** a exclusão, **excluir em cascata** os dependentes, **pôr nulo** ou **pôr um valor padrão** na chave estrangeira. *(p. 65)*
+
+**Complementos do curso RFB: a relação formal** *(Estratégia RFB · Bancos de dados relacionais, p. 99–103 e questões comentadas)*
+
+- O modelo relacional representa os dados por **teoria dos conjuntos** e lógica de predicados de primeira ordem: o banco é uma coleção de **relações** (tabelas) (p. 99).
+- O **domínio** de cada atributo é um conjunto de <mark>valores atômicos</mark>: é o princípio da 1FN, base do modelo (p. 109 e 114).
+- A relação é um **conjunto**: <mark>as tuplas não têm ordem</mark>, nem pela chave primária (p. 109 e 114).
+- **NULL** é ausência de valor, nunca zero (p. 114). O **estado** da relação são as tuplas de agora (a instância). O **grau** (aridade) é o número de colunas (p. 100).
+- **Restrições semânticas** (ou de regra de negócio): as que <mark>o modelo não consegue expressar</mark> e por isso são impostas pelos programas de aplicação (p. 122); correspondem à linha "definida pelo usuário" do quadro acima.
+
+> [!tip]- Lupa: qual restrição de integridade
+> **A ideia em uma frase:** cada restrição protege uma coisa diferente: o identificador, a ligação, o valor ou a regra de negócio.
+> **O passo a passo:** 1) chave primária não pode ser nula nem repetir → **integridade de entidade**; 2) chave estrangeira não pode apontar para registro inexistente (sem registro órfão) → **integridade referencial**; 3) tipo, formato e valores válidos → **domínio** (CHECK); 4) regra que o esquema não expressa e a aplicação impõe → **semântica** (definida pelo usuário).
+> **O erro clássico:** dizer que a integridade referencial impede chave primária nula (é a de entidade), ou que trata da "coesão entre o modelo conceitual e o lógico".
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 14)
+> - **FGV, SEFAZ-BA 2022 → restrições que não podem ser expressas no modelo e são impostas pelos programas de aplicação = semânticas (gab. D) (p. 122).**
+> - FGV, DPE-RO 2025 → a restrição de integridade de entidade proíbe chave primária nula; erradas: referencial como "coesão entre conceitual e lógico", unicidade "de chaves secundárias" (gab. A) (p. 50).
+> - FGV, CVM 2024 → na relação COLABORADOR, o domínio de cada atributo é um conjunto de valores atômicos; erradas: ordem das tuplas faz parte da relação, integridade referencial impede PK nula (gab. D) (p. 109).
+> - FGV, DPE-RO 2025 → o modelo relacional se sustenta na 1FN (cada valor da tupla é atômico); erradas: NULL = zero, tuplas ordenadas pela chave primária (gab. D) (p. 114).
+> - FGV, AgSUS 2025 → as chaves são a espinha dorsal do modelo: unicidade e ligação entre tabelas; erradas: tabelas multidimensionais, estrutura lógica não separada da física (gab. A) (p. 110).
+> - FGV, TCE-PE 2025 → o relacional exige esquema e vinculação de tabelas, com foco em dados estruturados e transacionais (gab. C) (p. 111).
+> - FGV, TJ-MS 2024 → as tabelas se relacionam por meio de chaves (gab. A) (p. 115).
+> - FGV, DATAPREV 2024 → a integridade referencial mantém os relacionamentos consistentes, sem registros órfãos (gab. C) (p. 116).
+> - FGV, DATAPREV 2024 → prática essencial: chaves estrangeiras que referenciam chaves primárias de outras tabelas (gab. C) (p. 116).
+> - FGV, INPE 2024 → certas I (tabelas são o componente básico), II (relacionadas por chaves estrangeiras) e V (chave primária identifica a linha); erradas: só relacionamentos 1:1, SQL não manipula dados (gab. D) (p. 117).
+> - FGV, INPE 2024 → erradas: só relacionamentos 1:1 e "I" do ACID = Insert, "D" = Delete (gab. D) (p. 119).
+> - FGV, TJ-SE 2023 → para os dados de processos, autores e advogados: esquema lógico de tabelas relacionadas, mantendo a integridade referencial (gab. E) (p. 120).
+> - FGV, Manaus 2021 → tabelas de associação (bar × cerveja, cliente × preferência): em cada tabela, as duas colunas juntas formam a chave primária (gab. B) (p. 123).
 
 ### 1.6 AS REGRAS DE CODD
 - [ ] status [dom:: 2] [peso:: 3]
@@ -595,6 +789,28 @@ Uma restrição **não substitui** a outra; as combinações são disjunção to
 > - [[P2 - Fluência de Dados BD#- Consultas e Comandos em SQL|Consultas e Comandos em SQL]]: a chave primária composta da tabela LIVRO usa o mesmo par (CPF_AUTOR, TITULO) da entidade fraca.
 > - [[P2 - Fluência de Dados BD#NoSQL|NoSQL]]: atributo composto também aparece como atributo aninhado em documentos.
 
+**Complementos do curso RFB: Chen e especialização** *(Estratégia RFB · Modelagem de dados, questões comentadas)*
+
+- Na notação de **Chen**: entidade = retângulo; relacionamento = losango; atributo = elipse. A **entidade associativa** (relacionamento tratado como entidade) é a do gab. B da questão de São José dos Campos, que o comentário do PDF descreve como losango ligando entidades (p. 36). ⚠️ A figura é imagem no PDF; não conferida.
+- Especialização **incondicional** (total): toda ocorrência da genérica tem correspondente numa especializada; **condicional** (parcial): nem toda tem. As especializadas **herdam** atributos e relacionamentos (p. 121).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 13)
+> - **FGV, São José dos Campos 2024 (Auditor Tributário) → símbolo da entidade associativa na notação de Chen (gab. B, descrito pelo PDF como losango) (p. 36).**
+> - **FGV, SEFIN-RO 2017 → cada disciplina tem um só professor e aceita vários alunos: certas I (alunos × professores N:M) e II (professores × disciplinas 1:N); errada III (o professor não ministra "necessariamente uma só") (gab. D) (p. 136).**
+> - FGV, MPU 2025 → juiz tem nenhum, um ou vários processos; processo tem um e só um juiz: o diagrama 1:N da alternativa C (p. 122); a figura é imagem.
+> - FGV, MP-RJ 2025 → generalização/especialização: só a II certa (herança de propriedades); erradas: símbolo de elipse e a definição trocada de incondicional (gab. E) (p. 121).
+> - FGV, CVM 2024 → no modelo da figura, I e J podem se relacionar com B (gab. A) (p. 124).
+> - FGV, CM São Paulo 2024 → certas II (cardinalidade na forma (mínima, máxima)) e III (atributos em entidades e em relacionamentos) (gab. B) (p. 125).
+> - FGV, TRF-1 2024 → processo judicial com nenhum ou vários réus, em pé de galinha: a notação "círculo + garra" da alternativa D (p. 127).
+> - FGV, TRF-1 2024 → a entidade A pode se relacionar com B nenhuma ou muitas vezes (gab. E) (p. 128).
+> - FGV, EPE 2024 → certas II (relacionamentos 1:1, 1:n ou n:n) e III (elipses são atributos); errada I (DER "em projetos sem banco") (gab. D) (p. 129).
+> - FGV, DPE-RS 2023 → dependentes (filhos, pai, mãe) como propriedade de Pessoa = atributo multivalorado (gab. D) (p. 132).
+> - FGV, DPE-RS 2023 → no contexto da imobiliária, o objeto básico que é entidade = Cliente (gab. B) (p. 134).
+> - FGV, TJ-RN 2023 → o modelo da figura impõe que, para ser cliente, é preciso pelo menos uma compra (gab. C) (p. 135).
+> - FGV, IBGE 2017 → pessoa física ou jurídica = superclasse Pessoa com subclasses PF e PJ (gab. B) (p. 137).
+> - FGV, TJ-AM 2013 → F (entidade não é losango), F (relacionamento não é retângulo), V (definição de cardinalidade) (gab. E) (p. 141).
+> - FGV, AL-MT 2013 → no pé de galinha da figura, I e II = (1,1) e (0,N) (gab. E) (p. 142).
+
 
 
 
@@ -630,8 +846,53 @@ A **cardinalidade** indica quantas ocorrências de uma entidade podem ou devem a
 > - [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]: as cardinalidades vêm do diagrama ER.
 > - [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;]]: chaves estrangeiras e integridade referencial.
 
+**Complemento do curso RFB: mapeamento 1:1 pela cardinalidade mínima** *(Estratégia RFB · Bancos de dados relacionais, p. 104)*
+
+| Cardinalidades | Solução ideal |
+| --- | --- |
+| (0,1) e (0,1) | **nova tabela** |
+| (0,1) e (1,1) | **chave estrangeira** |
+| (1,1) e (1,1) | **fusão** das tabelas |
+| 1:N | chave estrangeira do lado N |
+| N:N | nova tabela |
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 14)
+> - FGV, MP-SC 2022 → em T2, a coluna A é UNIQUE, não nula e chave estrangeira para a chave primária de T1: o relacionamento é 1:1 (gab. A) (p. 125).
+> - FGV, IMBEL 2021 → o relacionamento M:N se implementa com tabela (gab. D) (p. 127).
+> - FGV, DPE-RS 2023 → vantagem do modelo E-R: identificar de imediato as chaves estrangeiras a estabelecer (gab. A) (p. 121).
+
+### Notação IDEF1X
+- [ ] status [dom:: 0] [peso:: 2]
+
+IDEF1X (*Integration Definition for Information Modeling*) é um método de modelagem de dados com três estruturas: entidades, atributos e relacionamentos *(Estratégia RFB · Bancos de dados relacionais, p. 90–94)*.
+
+- **Entidade:** retângulo com linha divisória; cantos **retos** = independente; cantos **arredondados** = dependente (fraca). A chave primária fica **acima** da linha; os atributos levam (PK), (FK), (AK) ou (O, opcional) (p. 90–91).
+- **Relacionamento identificador** (E1 → E2): a filha E2 <mark>não se identifica sem a pai E1</mark>; a FK entra na chave primária (acima da linha) e o relacionamento é sempre obrigatório (p. 91–92).
+- **Não identificador:** E2 se identifica sozinha; a FK fica abaixo da linha e pode ser **obrigatória** (o negócio exige o pai) ou **opcional** (a FK pode ser nula; o lado pai leva um losango) (p. 91–94).
+
+| Marca junto à filha | Cardinalidade | Exemplo do PDF |
+| --- | --- | --- |
+| (sem letra) | 0, 1 ou mais | funcionário possui filhos |
+| **P** (positivo) | 1 ou mais | grupo tem pessoas |
+| **Z** (zero) | 0 ou 1 | estudante tem bolsa |
+| **N** (número) | exatamente N | navio tem 6 turbinas |
+
+*(p. 93 e 108)* O PDF avisa que as questões misturam DER, IDEF1X e pé de galinha no mesmo diagrama (p. 94).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]: entidade fraca e notação pé de galinha.
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 13 e 14)
+> - FGV, ALE-RO 2018 → diagrama IDEF1X em que E2 tem a FK de E1: a cada elemento de E2 está associado um e somente um elemento de E1 (gab. C) (PDF 14, p. 128).
+> - FGV, TJ-RO 2015 → ligação de A e B pelo relacionamento IDEF1X da figura = 1:1 (gab. A) (PDF 13, p. 140); a figura é imagem no PDF.
+
 ## - Álgebra Relacional
 - [ ] status [dom:: 2] [peso:: 3]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15 · SQL)
+> - FGV, MPU 2025 → a **seleção** da álgebra relacional corresponde ao **WHERE** do SQL (o SELECT do SQL escolhe colunas) (gab. A) (p. 308–309).
+> - FGV, DPE-RO 2025 → **aridade** = número de atributos: `tb_armazem` (cod_a, localizacao, ramal) tem aridade **3** (gab. A) (p. 309–310).
+
 ## - Normalização
 - [ ] status [dom:: 2] [peso:: 3]
 - #tec/resumo 
@@ -826,6 +1087,9 @@ A pergunta pede que se identifique, entre as opções, o tipo de aplicação que
 > Figura ilustrativa (sem lastro). Visualiza as operações do cubo multidimensional e o contraste estrutural OLTP × OLAP.
 > ![[Grafico - cubo olap e oltp.svg]]
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 17)
+> - FGV, EPE 2024 → tecnologias de função analítica para grandes volumes e relatórios analíticos = OLAP (gab. D) (p. 145).
+
 
 
 ## - Otimização (Tuning) em Banco de Dados
@@ -868,6 +1132,125 @@ Portanto, a afirmação de que uma zona de disponibilidade é composta por um co
 > [!example] 📊 Figura: Cloud Computing — matriz de responsabilidade (IaaS × PaaS × SaaS) e Zonas de Disponibilidade
 > Figura ilustrativa (sem lastro). Destaca a linha divisória do **Sistema Operacional (SO)**: cliente administra SO e VMs = **IaaS**; cliente fica só com Aplicações e Dados = **PaaS**; provedor cuida de tudo = **SaaS**.
 > ![[Grafico - cloud iaas paas saas e az.svg]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 21)
+> - FGV, STN 2024 → usar juntas várias nuvens públicas (AWS, Azure, GCP) para aproveitar o melhor de cada uma = multicloud; híbrida mistura pública com privada (gab. B) (p. 44).
+> - FGV, DATAPREV 2024 → Grupo de Recursos do Azure = contêiner lógico que reúne recursos para gerenciá-los como uma entidade (ciclo de vida e segurança) (gab. B) (p. 45).
+
+### Definição NIST e características essenciais
+- [ ] status [dom:: 0] [peso:: 2]
+
+A definição que as bancas usam é a do **NIST** (SP 800-145): modelo que permite acesso via rede, **onipresente, conveniente e sob demanda**, a um conjunto compartilhado de recursos configuráveis (redes, servidores, armazenamento, aplicações e serviços), com preço conforme o uso *(Estratégia RFB · Computação em nuvem, p. 4–9 e 61)*.
+
+| Característica essencial | O que a descreve |
+| --- | --- |
+| **Autosserviço sob demanda** | o usuário obtém recursos de forma automática, <mark>sem interagir com o provedor</mark> |
+| **Amplo acesso à rede** | tudo disponível pela rede, para plataformas heterogêneas (celular, notebook, tablet) |
+| **Agrupamento de recursos** (*pooling*) | recursos físicos e virtuais servem a vários consumidores e são rearranjados conforme a demanda |
+| **Elasticidade rápida** | o sistema se adapta à variação de carga quase instantaneamente, de forma automática e transparente |
+| **Serviço mensurável** | o uso é monitorado e medido, com transparência para provedor e consumidor |
+
+*(p. 10–19 e 62)* O que tornou a nuvem possível: **virtualização, internet e computação escalável** (p. 70, na questão comentada).
+
+> [!tip]- Lupa: qual característica o cenário descreve
+> **A ideia em uma frase:** cada característica responde a uma pergunta; ache a palavra do cenário que aponta para ela.
+> **O passo a passo:** 1) "sem falar com o provedor", "sozinho, pelo portal" → **autosserviço sob demanda**; 2) "de qualquer dispositivo" → **amplo acesso à rede**; 3) "vários clientes compartilham" → **agrupamento de recursos**; 4) "cresce e encolhe com a carga" → **elasticidade rápida**; 5) "paga pelo que usa, uso medido" → **serviço mensurável**.
+> **O erro clássico:** confundir elasticidade (automática, nos dois sentidos) com escalabilidade (capacidade de crescer), ou pôr o "paga pelo uso" no autosserviço.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Definições, tipos de dados e os Vs]]: a nuvem como infraestrutura do Big Data.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 5)
+> - **FGV, SEFAZ-AM 2022 → o que tornou possível a evolução dos serviços em nuvem: virtualização, internet e computação escalável; erradas as que trazem bancos de dados, IoT ou ERP (gab. A) (p. 70).**
+> - FGV, Osasco 2014 → a única errada sobre aplicativos em nuvem: "não requer o uso de senhas de acesso" (gab. E) (p. 78).
+
+### Modelos de serviço: quem gerencia o quê
+- [ ] status [dom:: 0] [peso:: 2]
+
+Pilha do mais baixo ao mais alto: rede, armazenamento, servidores, virtualização, **sistema operacional**, middleware, *runtime*, dados, aplicações *(Estratégia RFB · Computação em nuvem, p. 63)*.
+
+| Modelo | O cliente gerencia | O provedor gerencia |
+| --- | --- | --- |
+| *On-premises* | tudo | nada |
+| **IaaS** | SO, middleware, *runtime*, dados, aplicações | virtualização, servidores, armazenamento, rede |
+| **PaaS** | <mark>só dados e aplicações</mark> | do *runtime* para baixo, inclusive SO e atualizações |
+| **SaaS** | nada (só usa, pelo navegador) | tudo |
+
+*(p. 20–30 e 63)* Quanto mais baixo o modelo, **mais autonomia** para o cliente: IaaS é o de maior controle.
+
+| Outros "como serviço" | O que entrega |
+| --- | --- |
+| **DaaS** (*Data*) | dados sob demanda, independentes de localização e plataforma |
+| **FaaS** (*Function*) | executa trechos de código em resposta a eventos, sem provisionar servidor |
+| **CaaS** (*Container*) | ambiente gerenciado para implantar e orquestrar contêineres |
+| **CaaS** (*Communication*) | comunicação corporativa alugada: VoIP, mensagens, videoconferência |
+| **TaaS** (*Testing*) | atividades de teste feitas por um provedor |
+| **BDaaS** (*Big Data*) | ferramentas de análise de grandes volumes por fornecedor externo |
+| **EaaS** (*Enterprise*) | software, infraestrutura e plataforma com gestão de processos de negócio |
+| **DevaaS** (*Development*) | ferramentas de desenvolvimento compartilhadas |
+
+*(p. 64)*
+
+> [!tip]- Lupa: quem administra o sistema operacional
+> **A ideia em uma frase:** a linha do sistema operacional separa IaaS de PaaS, e o navegador separa PaaS de SaaS.
+> **O passo a passo:** 1) o cliente instala SO, aplica patch, configura firewall → **IaaS**; 2) o cliente só sobe código e dados, sem cuidar de SO nem servidor de aplicação → **PaaS**; 3) o usuário final só usa o software pronto → **SaaS**; 4) numa cadeia, separe o que a empresa **recebe** do provedor do que ela **entrega** ao cliente dela.
+> **O erro clássico:** no streaming por assinatura, dizer que a empresa "recebe SaaS"; ela recebe a plataforma (PaaS) e entrega o software (SaaS).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]]: a figura da linha do SO e o texto de IaaS, PaaS e SaaS, acima.
+> - [[P2 - Fluência de Dados BD#Serviços de Big Data na nuvem]]: serviços gerenciados de AWS e Azure (PaaS de dados).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 5)
+> - **FGV, SEFAZ-AM 2022 → plataforma de streaming por assinatura recebe PaaS do provedor e entrega SaaS ao usuário final (gab. C) (p. 69).**
+> - **FGV, SEFAZ-AM 2022 → maior autonomia de gerenciamento ao cliente: IaaS, porque ele gerencia SO, dados e aplicação (gab. C) (p. 71).**
+> - FGV, BANESTES 2018 → provedor disponibiliza o ambiente e a contratante cuida de configuração, instalação e manutenção = IaaS (gab. A) (p. 22).
+> - FGV, MP-BA 2017 → livrar-se de instalar servidor de aplicação, SO, certificados e firewalls = PaaS (gab. B) (p. 24).
+> - FGV, Senado 2022 → provedor gerencia servidores, SO e atualizações; acesso pelo navegador; equipes colaboram no ciclo de vida do aplicativo = PaaS (gab. E) (p. 68).
+> - FGV, TJDFT 2022 → órgão oferece ambientes onde os clientes instalam SO e aplicações = *infrastructure as a service*, pela NIST SP 800-145 (gab. A) (p. 72).
+> - FGV, TJ-RO 2021 → Big Data na nuvem, com escalabilidade e elasticidade para armazenar e recuperar informações = DaaS (gab. D) (p. 74).
+
+### Modelos de implantação
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Critério | Pública | Privada | Híbrida | Comunitária |
+| --- | --- | --- | --- | --- |
+| Acesso | aberto ao público, mediante pagamento | uma única organização | combina pública e privada | organizações com interesses comuns |
+| Infraestrutura | compartilhada entre muitos clientes | exclusiva | parte compartilhada, parte dedicada | compartilhada no mesmo setor |
+| Custo | baixo custo inicial, sob demanda | <mark>alto custo inicial e de manutenção</mark> | intermediário | dividido entre os membros |
+| Segurança | boa, com menos controle | alta, controle total | variável | alta, regras entre as partes |
+| Escalabilidade | alta | limitada à capacidade interna | alta, pela parte pública | moderada |
+| Exemplos | aplicações web, *startups*, testes | instituições financeiras, dados sigilosos | escalar com controle | universidades, órgãos públicos, consórcios de saúde |
+
+*(Estratégia RFB · Computação em nuvem, p. 31–39 e 65)*
+
+- **Híbrida:** duas ou mais nuvens distintas (privada, comunitária ou pública) que continuam entidades únicas, unidas por tecnologia que permite a <mark>portabilidade de dados e aplicações</mark>; uso típico é o *cloud bursting*, transbordar picos de carga da privada para a pública (p. 32 e 37).
+- **Multicloud** (várias nuvens públicas juntas) não é o mesmo que híbrida: ver o callout do PDF 21 acima.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 5)
+> - **FGV, SEFAZ-AM 2022 → benefício da nuvem privada: melhor controle e estabilidade, contra o compartilhamento da pública; erradas: "menor custo de administração" e "melhor contingenciamento" (vantagens da pública) (gab. B) (p. 71).**
+
+### Armazenamento em nuvem e ferramentas colaborativas
+- [ ] status [dom:: 0] [peso:: 2]
+
+Armazenamento em nuvem é **armazenamento virtualizado**, um *backup online*: guardar arquivos em servidores acessados pela internet, de qualquer lugar, sistema operacional ou dispositivo *(Estratégia RFB · Computação em nuvem, p. 40–41 e 66)*.
+
+- **Vantagens:** acesso de qualquer dispositivo, escalabilidade (plano grátis que cresce para pago) e **redundância** (cópias em vários servidores), com criptografia, autenticação em duas etapas e controle de acesso (p. 41).
+- **Limites:** depende de conexão com a internet e exige atenção à privacidade e à LGPD e ao GDPR (p. 42).
+
+| Serviço | Empresa | Integração nativa |
+| --- | --- | --- |
+| Google Drive | Google | Docs, Gmail, Android |
+| Dropbox | Dropbox, Inc. | sincronização e compartilhamento simples |
+| OneDrive (antigo SkyDrive) | Microsoft | Windows e Microsoft 365 |
+| iCloud | Apple | iOS, macOS, apps da Apple |
+
+*(p. 66)* **Ferramentas colaborativas**, em geral na nuvem, põem a comunicação no centro (chat, arquivos, videochamada, tarefas): Google Workspace, Microsoft 365, Teams, Zoom, Trello (Kanban), Asana, Slack (p. 53–55 e 67).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 5)
+> - FGV, MP-GO 2022 → compartilhar arquivos do trabalho em grupo pela internet = Dropbox; erradas: pendrive, Thunderbird, Windows Explorer e IaaS (gab. A) (p. 73).
+> - FGV, CM Caruaru 2015 → serviços de armazenamento de dados em nuvem = iCloud e Dropbox (gab. C) (p. 75).
+> - FGV, SEDUC-AM 2014 → três exemplos de serviços em nuvem = SkyDrive, Dropbox e iCloud (gab. D) (p. 77).
+> - FGV, DPE-MT 2015 → armazenamento na nuvem: certas a II (conexão robusta é essencial) e a III ("nuvem descartável" para projeto único); errada a I (a função principal não é armazenar) (gab. E) (p. 77). ⚠️ O professor contesta a III; vale o gabarito oficial.
 
 # Bloco D:
 
@@ -943,6 +1326,211 @@ Um **broker** Kafka é o servidor que gerencia armazenamento e recuperação de 
 
 ⚠️ **Cada broker gerencia múltiplas partições**, não uma só. Garante replicação para tolerância a falhas, atende leitura e escrita, e distribui a carga pelo cluster — é essa distribuição que mantém alta taxa de transferência e baixa latência.
 
+### Definições, tipos de dados e os Vs
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Big Data** é o grande volume de dados (estruturados, semiestruturados e não estruturados) gerados continuamente e em alta velocidade, por redes sociais, dispositivos móveis, sensores e sistemas transacionais, tão volumosos e complexos que as ferramentas tradicionais não dão conta; o objetivo é transformar essa massa em informação para decisão *(Estratégia RFB · Big Data, p. 49)*.
+
+| Fonte | Definição |
+| --- | --- |
+| Oxford English Dictionary | dado de grande tamanho, a ponto de a manipulação e o gerenciamento trazerem desafios logísticos |
+| Dumbill | dado que <mark>excede a capacidade de processamento convencional</mark> dos bancos de dados |
+| Mayer-Schönberger e Cukier | habilidade da sociedade de aproveitar a informação de novas maneiras para produzir *insights* ou bens e serviços de valor |
+| IDC | nova geração de tecnologias e arquiteturas para extrair valor de volumes muito grandes, com alta velocidade de captura, descoberta e análise |
+
+*(p. 50)*
+
+| Tipo de dado | O que é | Exemplos |
+| --- | --- | --- |
+| **Estruturado** | formato fixo e padronizado (linhas e colunas) | planilhas, bancos relacionais |
+| **Semiestruturado** | não segue tabelas, mas tem **marcadores** que separam elementos e impõem hierarquia | e-mail, XML, JSON, bancos NoSQL |
+| **Não estruturado** | formato desconhecido; não se extraem valores de forma simples | documentos, imagens, vídeos, textos, posts |
+
+*(p. 51)*
+
+**Os Vs.** A definição clássica tem <mark>3 Vs: volume, velocidade e variedade</mark>; veracidade e valor completam os 5 Vs da tabela acima (p. 51). Outras premissas citadas pelo PDF (p. 53):
+
+| V | O que mede |
+| --- | --- |
+| **Variabilidade** | mudanças imprevisíveis nos dados ao longo do tempo (estrutura, picos e vales no fluxo) |
+| **Visualização** | necessidade de ferramentas gráficas (dashboards, mapas) para interpretar |
+| **Viabilidade** | se o projeto se sustenta em custo, infraestrutura e retorno |
+| **Validade** | qualidade e precisão dos dados coletados; exige validação e limpeza |
+| **Vulnerabilidade** | riscos de segurança, privacidade e manipulação (LGPD, GDPR) |
+| **Volatilidade** | velocidade com que os dados ficam obsoletos |
+| **Viscosidade** | resistência dos dados a fluir pela arquitetura (difíceis de mover e integrar) |
+
+Segundo o **DAMA-DMBOK**, os 3 Vs a mais são <mark>veracidade, volatilidade e viscosidade</mark> (questão FGV, TCE-PA 2024, p. 77).
+
+**Características do banco Big Data** cobradas pela FGV: esquema **dinâmico** ou *schemaless*, **infraestrutura escalável**, dados heterogêneos de alto volume e alta velocidade; **não** exige ACID, SQL, tabelas relacionais nem esquema pré-definido (p. 78–84, nas questões comentadas).
+
+> [!tip]- Lupa: qual V o cenário descreve
+> **A ideia em uma frase:** a FGV descreve um problema e pede o V; a palavra-chave do cenário aponta a resposta.
+> **O passo a passo:** 1) "tipos de dados", "formatos", "fontes heterogêneas" → **variedade**; 2) "ruído", "limpeza", "confiabilidade", "precisão", "conformidade" → **veracidade**; 3) "petabytes", "quantidade" → **volume**; 4) "tempo real", "rapidez de geração e tratamento" → **velocidade**; 5) "utilidade", "extrair informação útil", "benefício" → **valor**; 6) em "os 3 Vs clássicos", a resposta é volume, velocidade e variedade.
+> **O erro clássico:** pôr veracidade nos 3 Vs originais, ou ler "volume" como diversidade de fontes (isso é variedade).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Conceitos e características]]: o NoSQL é o banco que atende ao esquema dinâmico e à escala horizontal.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 19)
+> - **FGV, SEFAZ-AM 2022 → os 3 Vs clássicos são variedade, velocidade e volume (gab. D) (p. 85).**
+> - FGV, TCE-RR 2025 → veracidade = confiabilidade dos dados, que afeta a precisão da análise (gab. D) (p. 67).
+> - FGV, TCE-RR 2025 → certa: "valor" é a capacidade de extrair informação útil; erradas: volume = diversidade de fontes; 5 Vs com validade e verificação (gab. E) (p. 68).
+> - FGV, EBSERH 2024 → associar: múltiplos formatos = variedade; ruído e limpeza = veracidade; petabytes = volume; fluxo em tempo real = velocidade (gab. B, 2–4–1–3) (p. 74).
+> - FGV, Nova Iguaçu 2024 → Big Data na auditoria permite análises abrangentes e preditivas, pela variedade de fontes (gab. A) (p. 76). ⚠️ O comentário diz que volatilidade "não é um dos Vs", mas o próprio PDF (p. 53) e a TCE-PA 2024 a listam; a alternativa B erra pela definição, não pelo nome.
+> - FGV, TCE-PA 2024 → pelo DAMA-DMBOK, os 3 Vs acrescentados são veracidade, volatilidade e viscosidade (gab. D) (p. 77).
+> - FGV, São José dos Campos 2024 → veracidade (termo da IBM, 4º V) = conformidade e precisão; velocidade; volume; variedade (gab. D, 3–4–1–2) (p. 80).
+> - FGV, CGM-BH 2024 → são características do Big Data veracidade e valor; validade não entrou (gab. B, I e II) (p. 81).
+> - FGV, TJ-SE 2023 → tipos de dados e heterogeneidade das fontes (processos, e-mail, log de rede) = variedade (gab. C) (p. 82).
+> - FGV, TJ-RN 2023 → minimizar ruído, eliminar o irrelevante e apoiar a limpeza = veracidade (gab. D) (p. 85).
+> - FGV, TJ-SC 2015 → os 3 Vs: variedade, velocidade e volume (gab. C) (p. 87).
+> - FGV, ALBA 2014 → as três afirmativas sobre volume, velocidade e variedade estão certas (gab. E) (p. 87).
+> - FGV, CVM 2024 → soluções de Big Data processam dados heterogêneos, de alto volume e alta velocidade (gab. A) (p. 78).
+> - FGV, TJ-MS 2024 → para implementar banco massivo é necessária infraestrutura computacional escalável; não esquema pré-definido nem transações atômicas (gab. D) (p. 79).
+> - FGV, TJ-SE 2023 → característica do banco Big Data: esquema dinâmico ou *schemaless*; não ACID, SQL nem tabelas (gab. E) (p. 82).
+> - FGV, SMF-RJ 2023 → petabytes heterogêneos pedem banco com esquema de dados dinâmico (gab. C) (p. 83).
+> - FGV, DPE-RS 2023 → bancos Big Data têm esquema não rígido, definido e alterado dinamicamente (gab. C) (p. 84).
+
+### Pipeline de dados
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Pipeline de dados** é o fluxo estruturado e automatizado que leva os dados das fontes até o destino, transformando dados brutos e dispersos em informação consistente para decisão *(Estratégia RFB · Big Data, p. 53)*.
+
+| Etapa | O que faz |
+| --- | --- |
+| **Ingestão** | captura dados de bancos, APIs, arquivos, sensores e *streams*; define formato, frequência e protocolo |
+| **Armazenamento temporário (*staging*)** | área intermediária com dados brutos; desacopla a ingestão do resto e permite reprocessar |
+| **Limpeza e preparação** | tira inconsistências e duplicados, trata ausentes, padroniza, normaliza, enriquece |
+| **Transformação (ETL/ELT)** | agrega, junta, deriva atributos, aplica regras; antes da carga (ETL) ou depois (ELT) |
+| **Armazenamento final** | DW, data mart ou data lake analítico |
+| **Orquestração e automação** | coordena dependências, agenda, monitora, trata falhas (Airflow, Prefect, Dagster) |
+| **Consumo** | dashboards, relatórios, APIs, notebooks, BI |
+
+*(p. 54)*
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- ETL (Extração, Transformação e Carga)]]: a etapa de transformação em detalhe.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 19)
+> - FGV, CGM-BH 2024 → V: o pipeline move, transforma e armazena os dados até ficarem prontos para consumo; F: normalização numérica não é método de tratar valores ausentes (gab. B, V–F–V) (p. 79). ⚠️ O comentário do PDF também julga falso o item III (criptografia de ponta a ponta tornaria a deduplicação menos relevante), o que daria V–F–F, alternativa que não existe; vale o gabarito oficial.
+
+### Componentes da arquitetura de Big Data
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Arquitetura de Big Data** é o conjunto de componentes, tecnologias e práticas para ingerir, armazenar, processar e analisar grandes volumes, integrando processamento em lote e em fluxo *(Estratégia RFB · Big Data, p. 55)*.
+
+| Componente | Função |
+| --- | --- |
+| **Fontes de dados** | bancos transacionais, arquivos estáticos (logs), fontes em tempo real (sensores, IoT) |
+| **Armazenamento (*data storage*)** | sistema de arquivos distribuído para dados brutos: o **data lake** |
+| **Processamento em lote** | tarefas longas sobre dados acumulados; prioriza **precisão e completude** |
+| **Ingestão de mensagens em tempo real** | captura eventos à medida que surgem; <mark>buffer que desacopla produtores e consumidores</mark> |
+| **Processamento em fluxo (*stream processing*)** | filtra, agrega e transforma dados **em movimento**, quase no instante em que são gerados; baixa latência, em janelas temporais |
+| **Armazenamento analítico** | DW relacional ou NoSQL de baixa latência, para consulta |
+| **Análise e relatórios** | BI, dashboards, OLAP, ciência de dados |
+| **Orquestração** | ordem de execução, dependências, falhas |
+
+*(p. 57–58)*
+
+- **Lambda** tem três camadas: **lote** (armazenamento imutável, *append-only*, de todos os dados), **velocidade** (tempo real, reduz a latência em detrimento da precisão) e **serviço** (<mark>somente leitura</mark>, entrega as visões pré-processadas com baixa latência, com índices de busca, caches distribuídos e bancos em memória) (p. 58–59).
+- **Kappa** trata tudo como *stream* de eventos num único caminho, sobre **logs imutáveis**; o reprocessamento se faz pelo **replay** do fluxo (p. 60).
+- **Arquitetura IoT:** orientada a eventos, com dispositivos de borda, gateways, ingestão e processamento em tempo real (p. 61).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Arquiteturas de processamento — Lambda × Kappa]]: o caminho quente e o frio, já na nota.
+> - [[P2 - Fluência de Dados BD#Kafka]]: exemplo de ingestão de mensagens em tempo real.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 19)
+> - **FGV, SEFAZ-AM 2022 → só a I certa (as arquiteturas suportam lote, tempo real, exploração interativa e ML); a II descreve a Lambda chamando-a de Kappa; a III inverte as duas (gab. A) (p. 86).**
+> - FGV, CVM 2024 → processar negociações como sequência de eventos no tempo, agrupando e filtrando à medida que chegam = *Streaming Processor* (gab. D) (p. 71).
+> - FGV, TCE-PA 2024 → fluxo produz visão aproximada e o lote a corrige depois = Lambda (gab. B) (p. 72).
+> - FGV, TJ-MT 2024 → a camada de processamento transforma e analisa os dados com algoritmos para as outras camadas (gab. C) (p. 73).
+
+### Evolução do armazenamento
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Período | Repositório | Característica | Objetivo |
+| --- | --- | --- | --- |
+| 1960–1980 | arquivos planos | sem padronização nem metadados | registro operacional |
+| 1970–1990 | SGBD relacional | SQL e ACID | OLTP |
+| 1990–2005 | Data Warehouse | integrado, limpo, historizado, via ETL | BI corporativo |
+| 1995–2005 | Data Mart | subconjunto temático do DW | análise departamental |
+| 2000–2010 | ODS | integrado, atualização frequente, <mark>pouca história</mark> | visão operacional quase em tempo real |
+| 2010–2018 | Data Lake | dados brutos de todo tipo; Hadoop/HDFS; *schema-on-read* | Big Data e ML |
+| 2018+ | Data Lakehouse | governança do DW + flexibilidade do lake; tabelas ACID e versionamento | BI e ML no mesmo ambiente |
+| 2019+ | Data Mesh | descentralizado: cada domínio trata dados como produto | escala organizacional |
+
+*(Estratégia RFB · Big Data, p. 62–63)*
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Definições e Funções de Data Warehouse e Data Mart]]: DW, DM e Data Lake comparados.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 19)
+> - FGV, TCE-PA 2024 → a arquitetura que mais se assemelha ao Big Data é o data lake (gab. E) (p. 72).
+
+### Big Data Analytics, BI e perfis
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Big Data Analytics** examina grandes volumes de dados estruturados e não estruturados para achar padrões, tendências e correlações, com estatística, machine learning e mineração; vai além do BI tradicional ao prever comportamentos e detectar anomalias *(Estratégia RFB · Big Data, p. 63)*. Os quatro tipos de análise (descritiva, diagnóstica, preditiva, prescritiva) estão na nota CD; o PDF dá como exemplo de **prescritiva** prever as **consequências** de um acontecimento, não só o acontecimento (p. 64).
+
+| Critério | BI | Big Data Analytics | Data Mining |
+| --- | --- | --- | --- |
+| Objetivo | decisão com dados históricos consolidados | explorar grandes volumes diversos | descobrir padrões ocultos |
+| Dado | em geral estruturado | estruturado, semi e não estruturado | principalmente estruturado |
+| Foco | descritivo e diagnóstico | <mark>preditivo e prescritivo</mark> | exploratório e preditivo |
+| Ferramentas | Power BI, Tableau, Excel | Hadoop, Spark, NoSQL, Python, R, nuvem | Weka, RapidMiner, Python, R |
+| Usuário | gestores e analistas de negócio | cientistas e engenheiros de dados | cientistas e analistas especializados |
+
+*(p. 65)*
+
+| Perfil | Faz |
+| --- | --- |
+| **Cientista de dados** | modelos preditivos, ML, estatística |
+| **Engenheiro de dados** | pipelines, armazenamento, ETL (Hadoop, Spark, Redshift, BigQuery) |
+| **Arquiteto de soluções** | <mark>define infraestrutura, padrões e frameworks</mark> do projeto |
+| **Analista de dados** | relatórios e dashboards |
+| **Minerador de dados** | padrões ocultos com estatística e ML |
+| **DBA** | gerencia bancos, otimiza consultas, segurança e disponibilidade |
+| **Analista de negócios** | traduz dados em estratégia |
+
+*(p. 66)*
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Ciência de dados: análises, processo e papéis]]: os quatro tipos de análise e os papéis vistos pela ciência de dados.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 19)
+> - **FGV, SEFAZ-RS 2025 → quem define padrões, frameworks e protocolos e dimensiona CPU, storage e licenças é o arquiteto de soluções (gab. B) (p. 70).**
+> - FGV, CNU 2025 → usar padrões já identificados para planejar postagens futuras e sugerir ações = análise prescritiva (gab. A) (p. 69).
+
+### Serviços de Big Data na nuvem
+- [ ] status [dom:: 0] [peso:: 2]
+
+Os provedores de nuvem oferecem serviços gerenciados para cada etapa do Big Data *(Estratégia RFB · Plataformas de nuvem para Big Data, p. 39–41)*:
+
+| Etapa | AWS | Azure |
+| --- | --- | --- |
+| Armazenamento / data lake | **S3** (objetos), Lake Formation | **Blob Storage** (objetos), **Data Lake Storage (ADLS)** |
+| Processamento distribuído | **EMR** (Hadoop, Spark, Hive, Presto) | **HDInsight** (Hadoop, Spark, Hive, HBase, Kafka), Databricks |
+| ETL / integração | Glue (*serverless*), Glue Data Catalog | Data Factory |
+| Consulta e DW analítico | **Athena** (SQL *serverless* direto no S3), Redshift (DW MPP) | Synapse Analytics (DW MPP + Spark + SQL) |
+| Streaming | **Kinesis**, MSK (Kafka gerenciado) | Event Hubs, IoT Hub |
+| Outros | — | Cosmos DB (multimodelo, 5 níveis de consistência), Machine Learning, Power BI, Purview (governança) |
+
+O Google Cloud não tem seção no PDF; os serviços dele aparecem só na questão da RFB: Cloud Storage, DataProc, BigQuery e Pub/Sub.
+
+> [!tip]- Lupa: a exceção nos serviços de nuvem
+> **A ideia em uma frase:** serviço de Big Data trabalha o dado (guardar, processar, consultar, transmitir); serviço de hospedar aplicação não é de Big Data.
+> **O passo a passo:** 1) classifique cada trio pela etapa: armazenamento (S3, Blob, Cloud Storage), processamento (EMR, HDInsight, DataProc), análise (Athena, BigQuery), streaming (Kinesis, Pub/Sub); 2) o trio que só **implanta e executa aplicações** (Elastic Beanstalk, App Service, App Engine) é PaaS de uso geral e é a exceção.
+> **O erro clássico:** marcar o streaming como exceção por achar que tempo real não é Big Data; a velocidade é um dos Vs.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]]: IaaS, PaaS e SaaS; App Engine e congêneres são PaaS.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q74 (gab. E · definitivo)
+> **Trecho usado:** a tabela "Etapa | AWS | Azure" (S3/Blob, EMR/HDInsight, Athena, Kinesis) e a lupa "o trio que só implanta e executa aplicações (Elastic Beanstalk, App Service, App Engine) é PaaS de uso geral"
+> **Como cobrou:** exceção — quatro trios eram serviços de Big Data (armazenamento, processamento, análise, streaming); a certa é "(E) Aplicações: AWS Elastic Beanstalk, Azure App Service e Google App Engine".
+> **Lastro:** Estratégia RFB · Plataformas de nuvem para Big Data, p. 39–41 e 48 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q74]]
+
 ## - Business Intelligence e Analytics
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
@@ -975,6 +1563,47 @@ Via ferramentas como **OLAP**, transforma dados em relatórios, dashboards e an�
 
 O Gartner define Data and Analytics (D&A) como a forma como as organizações gerenciam e analisam dados para melhorar a tomada de decisão, otimizar processos e identificar novos desafios e oportunidades de negócio. Ferramentas como Qlik e Alteryx transformam dados brutos em informação estratégica para essa tomada de decisão.
 
+### Componentes, capacidades e práticas de BI
+- [ ] status [dom:: 0] [peso:: 2]
+
+O PDF reúne várias definições de BI com as mesmas palavras-chave: **processo** de coleta, organização, análise e monitoração de dados; **cruzar informações de diferentes bancos**; técnicas e ferramentas para **subsidiar a decisão** *(Estratégia RFB · BI e DW, p. 87–88)*.
+
+**Capacidades (Sabherwal e Becerra-Fernandez):** a jornada vai da **memória organizacional** (dados históricos internos) à **integração** (padronizar, limpar, cruzar), à **criação de insights** (padrões, causa e efeito, previsão) e à **apresentação** (dashboards, relatórios, alertas); o ciclo é **cíclico**, porque o usuário devolve perguntas ao sistema (p. 18–19).
+
+| Componente (Turban) | O que é |
+| --- | --- |
+| **Data Warehouse** | repositório com os dados-fonte, preparado para apoiar a decisão |
+| **Análise de negócios** | ferramentas para manipular, minerar e analisar os dados, relatórios e consultas sob demanda |
+| **BPM** (*business performance management*) | liga métricas ao desempenho real e compara com as metas |
+| **Interface de usuário** | dashboards, painéis, portais, *cockpits*: visão rápida da saúde da organização |
+
+*(p. 90)*
+
+- **Fontes:** CRM/ERP, sistemas legados, bancos de dados, dados web (XML/JSON), planilhas, dados externos (p. 92).
+- **Ferramentas de consumo:** data mining, text mining, OLAP (*slice*, *dice*, *drill-down*), dashboards interativos, planilhas, relatórios gerenciais (p. 94–95).
+- **Metadados** descrevem os dados e facilitam entender, localizar e usar; **KPIs** definidos para o projeto são prática fundamental; no mapeamento de fontes, <mark>coletar tudo sem filtro de qualidade e relevância é prática não recomendada</mark> (p. 149–154, nas questões comentadas).
+- **Análise exploratória** é o 5º tipo do PDF: exploração detalhada para achar padrões, tendências e relações ocultas, com histogramas e *scatter plots* (p. 89).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Big Data Analytics, BI e perfis]]: BI × Big Data Analytics × Data Mining.
+> - [[P2 - Fluência de Dados BD#- OLAP e suas diferenças com OLTP]]: a ferramenta de análise multidimensional do BI.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 17)
+> - **FGV, RFB 2023 (Analista-Tributário) → a análise prescritiva usa modelos matemáticos e estatísticos para identificar a melhor solução para um problema (gab. B) (p. 158).**
+> - **FGV, SEFAZ-AM 2022 → componentes do BI: data warehouse, análise de negócio, BPM e interfaces do usuário (gab. D) (p. 23).**
+> - **FGV, SEFAZ-PR 2025 (Auditor Fiscal) → BI: V gera consultas que alimentam relatórios; F "local central para dados brutos" (é data lake); V acesso interativo aos dados; F criptografia de dados confidenciais (gab. C, V–F–V–F) (p. 119).**
+> - **FGV, SMF Cuiabá 2024 (Auditor Fiscal) → V dashboards agrupam informações numa tela; F "DW não pode ser hospedado por terceiro"; V BI transforma dados em informação para decisão (gab. D, V–F–V) (p. 152).**
+> - FGV, EPE 2024 → preditiva, prescritiva, descritiva e diagnóstica (*drill-down*, correlações) na ordem dada (gab. D, 3–4–1–2) (p. 132).
+> - FGV, TCE-RR 2025 → BI para visualizações em tempo real, SQL para consultas em grandes bancos e Excel para análises locais: as três certas (gab. E) (p. 117).
+> - FGV, TCE-PA 2024 → certas I (BI acha tendências e anomalias para auditoria) e III (dashboards e DW centralizado); errada II (DW permite "modificação de dados") (gab. C) (p. 153).
+> - FGV, São José dos Campos 2024 (Analista) → DW e BI: as três afirmativas certas (fornecer dados integrados; apoiar a decisão; contexto histórico com metadados) (gab. E) (p. 154).
+> - FGV, DATAPREV 2024 → metadados descrevem os dados e facilitam compreensão, localização e uso (gab. B) (p. 154).
+> - FGV, DATAPREV 2024 → prática fundamental: metas e KPIs específicos para o projeto de BI (gab. A) (p. 149).
+> - FGV, DATAPREV 2024 → não recomendado: coletar de todas as fontes sem discriminação, mesmo inconsistentes ou irrelevantes (gab. C) (p. 150).
+> - FGV, DATAPREV 2024 → vantagem do dashboard interativo: visualizar e interpretar grandes volumes em tempo real (gab. A) (p. 156).
+> - FGV, TRF-1 2024 → painéis com métricas, indicadores e séries temporais = dashboard (gab. B) (p. 148).
+> - FGV, TRT-13 2022 → 1 BI, 2 DW (repositório central), 3 OLAP (interface, não armazenamento) (gab. E) (p. 169).
+
 ## - Definições e Funções de Data Warehouse e Data Mart
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -996,6 +1625,119 @@ O Gartner define Data and Analytics (D&A) como a forma como as organizações ge
 | **Fluxo típico** | ETL | ETL (ou derivado do DW) | ELT |
 
 ⚠️ Não é necessário usar plataformas diferentes para cada tipo de dado — um dos principais benefícios do Data Lake é justamente centralizar volumes variados (logs de servidor, vídeos, CSV, dados de sensores) para processamento e análise posteriores. Tecnologias típicas: Hadoop, Amazon S3, Azure Data Lake.
+
+### Tipos de DW e Data Mart, Kimball × Inmon
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Autor | Definição de DW |
+| --- | --- |
+| **Inmon** | coleção de dados <mark>orientados por assunto, integrados, variáveis com o tempo e não voláteis</mark>, para apoiar a decisão |
+| **Kimball** | conjunto de ferramentas e técnicas de projeto que permite planejar e construir um DW |
+| **Arun Sen** | banco para suporte à decisão, com dados históricos sumarizados e consolidados |
+| **Laudon** | banco com ferramentas de consulta e relatório que guarda dados atuais e históricos de vários sistemas |
+
+*(Estratégia RFB · BI e DW, p. 99)*
+
+- **Não volátil:** o dado inserido **não é apagado nem atualizado**; cargas periódicas acrescentam, sem mudar o que já estava. **Variante no tempo:** o dado é posicionado no tempo e guarda histórico (p. 47–52).
+
+| Critério | OLTP (transacional) | OLAP / DW (informacional) |
+| --- | --- | --- |
+| Finalidade | operação do dia a dia | análise e decisão |
+| Organização | por **aplicação** ou processo | por **assunto** do negócio |
+| Dados | atuais, detalhados, dinâmicos | históricos, sumarizados, integrados |
+| Modelo | relacional normalizado (3FN) | dimensional desnormalizado |
+| Atualização | CRUD frequente | carga em lote (ETL/ELT), sem UPDATE direto |
+| Acesso | transações curtas e repetitivas | consultas complexas e agregações |
+| Usuários | operadores e sistemas | gestores e analistas |
+
+*(p. 98)*
+
+**Ecossistema do DW (p. 53–57):**
+- **EDW** (*Enterprise Data Warehouse*): repositório central de toda a empresa, "fonte única da verdade".
+- **ODS** (*Operational Data Store*): ponte entre o OLTP e o DW; dados operacionais integrados, atualizados com frequência (quase tempo real), <mark>pouco histórico</mark>; apoio tático e operacional.
+- **Data Mart**: subconjunto focado num departamento ou área.
+
+| Data Mart | Origem | Abordagem |
+| --- | --- | --- |
+| **Dependente** | extraído do EDW (dados já integrados) | top-down (Inmon) |
+| **Independente** | direto dos sistemas OLTP; risco de "ilhas de informação" | bottom-up (Kimball) |
+| **Híbrido** | do DW e de outras fontes | intermediário |
+
+*(p. 101)*
+
+| Critério | Kimball (bottom-up) | Inmon (top-down) |
+| --- | --- | --- |
+| Começa por | Data Marts, depois integra | EDW corporativo |
+| Modelagem | dimensional, desnormalizada | relacional normalizada (3FN) |
+| Investimento inicial | menor, resultado mais rápido | maior, resultado mais lento |
+| Consultas | nos Data Marts | no EDW ou nos DMs dependentes |
+
+*(p. 103)* Para os Data Marts de Kimball não virarem ilhas, ele propõe o **barramento** (*bus architecture*): <mark>dimensões conformadas</mark>, padronizadas e compartilhadas entre os DMs (p. 59–60).
+
+> [!tip]- Lupa: qual propriedade do Inmon
+> **A ideia em uma frase:** cada uma das quatro propriedades responde a uma pergunta diferente, e a FGV dá a descrição para você achar o nome.
+> **O passo a passo:** 1) "organizado por temas de análise, não por aplicação" → **orientado por assunto**; 2) "formato consistente, resolve conflitos de nomes e unidades" → **integrado**; 3) "foco na mudança ao longo do tempo, histórico, posicionado no tempo" → **variante no tempo**; 4) "uma vez inserido, não muda, não é apagado nem atualizado" → **não volátil**.
+> **O erro clássico:** pôr "posicionar no tempo" na não volatilidade, ou dizer que o DW é mais volátil que o banco transacional.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- OLAP e suas diferenças com OLTP]]: OLTP × OLAP e as operações no cubo.
+> - [[P2 - Fluência de Dados BD#Evolução do armazenamento]]: ODS, DW e DM na linha do tempo.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 17)
+> - **FGV, São José dos Campos 2024 (Auditor Tributário) → variante no tempo, integrado, não volátil e orientado por assunto, na ordem dada (gab. C, 4–2–3–1) (p. 126).**
+> - FGV, TCE-RR 2025 → não volatilidade: o dado inserido não será apagado nem atualizado (gab. D) (p. 48).
+> - FGV, CGE-SC 2023 → transacional é orientado à aplicação de negócio; DW, ao assunto de análise (gab. A) (p. 46).
+> - FGV, CGE-SC 2023 → redundância não é problema no modelo dimensional (estrela), pois a normalização não é relevante entre fatos e dimensões (gab. C) (p. 164).
+> - FGV, MP-AL 2018 → tabelas do DW não plenamente normalizadas são admitidas porque simplificam as consultas e melhoram o tempo de resposta (gab. E) (p. 172).
+> - FGV, MPU 2025 → esquema estrela desnormalizado alimentando cubo OLAP = Data Mart (gab. C) (p. 124).
+> - FGV, CVM 2024 → padronizar e compartilhar dimensões comuns entre Data Marts = arquitetura e matriz de barramento (gab. E) (p. 157).
+> - FGV, ALE-MA 2023 → só a II certa: Data Mart é focado num subconjunto de setores (gab. B) (p. 161).
+> - FGV, EBSERH 2025 → F: o DW não usa "algoritmos de associação" (isso é mineração); V: DW agregado torna a mineração mais eficiente; V: em bases muito grandes, a mineração depende antes de um DW (gab. B, F–V–V) (p. 128).
+> - FGV, CM Fortaleza 2024 → função do DW: integrar e armazenar grandes volumes de diversas fontes para a decisão (gab. B) (p. 129).
+> - FGV, ALEP 2024 → o que diferencia o DW do OLTP: dimensões e níveis de agregação ilimitados (gab. A) (p. 130).
+> - FGV, AL-TO 2024 → o DW tem a dimensão temporal (gab. B) (p. 131).
+> - FGV, TJ-MS 2024 → componente orientado a assunto, integrado, variante no tempo e não volátil = data warehouse (gab. C) (p. 133).
+> - FGV, EPE 2024 → DWs são otimizados para relatórios de dados estruturados de diversas fontes (gab. E) (p. 135).
+> - FGV, TRF-1 2024 → banco centralizado, orientado a assunto, não volátil e histórico = Data Warehouse (gab. D) (p. 136).
+> - FGV, MACAEPREV 2024 → consistência ao longo do tempo: versionamento e controle de alterações (*historical versioning*) (gab. E) (p. 137).
+> - FGV, CGE-SC 2023 → componentes do DW: sistemas de origem, ETL, o próprio DW e aplicações de *front-end* (gab. E, todos) (p. 160).
+> - FGV, TJ-RN 2023 → banco analítico orientado a assunto, não volátil e histórico = Data Warehouse (gab. E) (p. 165).
+> - FGV, COMPESA 2018 → só a I certa (facilita a decisão); erradas: "mais voláteis que o transacional" e "modelo QBE" (gab. A) (p. 171).
+
+### Data Lake, Lakehouse e Data Mesh
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Critério | Data Warehouse | Data Lake | Data Lakehouse |
+| --- | --- | --- | --- |
+| Dados | estruturados | todos os tipos | todos os tipos |
+| Esquema | *schema-on-write* | *schema-on-read* | na leitura ou na escrita |
+| Transações ACID | sim | não | <mark>sim</mark> |
+| Governança | alta | baixa sem controle | alta |
+| ML/IA | limitado | excelente | excelente |
+| BI | excelente | limitado | excelente |
+| Custo | alto | baixo | médio |
+
+*(Estratégia RFB · BI e DW, p. 108–110)*
+
+- **Data Lake:** repositório central de dados **brutos**, no formato original, sem modelagem prévia; ingestão rápida (ELT); usuários típicos são cientistas e engenheiros de dados (p. 106–108).
+- **Data Lakehouse:** une a flexibilidade do lake com a governança e o desempenho do DW numa plataforma só: menos redundância (o dado não é copiado do lake para o DW), SQL de alto desempenho sobre dados brutos, BI e ML no mesmo lugar, formatos como Parquet, JSON, Avro (p. 108–109).
+- **Data Mesh:** gestão **descentralizada**; cada domínio de negócio é produtor e trata os dados como **produto** (*data products*); governança **federada** (p. 111–112).
+
+> [!tip]- Lupa: DW, Lake ou Lakehouse
+> **A ideia em uma frase:** DW é dado tratado e estruturado; lake é dado bruto de qualquer tipo; lakehouse é o lake com ACID e governança.
+> **O passo a passo:** 1) "formato original", "sem esquema pré-definido", "estruturado, semi e não estruturado" → **data lake**; 2) "armazenamento de objetos + atualizações incrementais, exclusões, histórico de tabelas, *rollback*" → **lakehouse**; 3) "orientado a assunto, histórico, relatórios" → **DW**; 4) "domínios, dados como produto, descentralizado" → **data mesh**.
+> **O erro clássico:** dizer que o lakehouse é anterior ao DW ou que não tem ACID; ou dar ao data lake o *schema-on-write*.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Evolução do armazenamento]]: a linha do tempo até o data mesh.
+> - [[P2 - Fluência de Dados BD#Componentes da arquitetura de Big Data]]: o data lake como armazenamento da arquitetura de Big Data.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 17)
+> - FGV, TCE-PA 2024 → Lakehouse guarda em armazenamento de objetos e também gerencia atualizações incrementais e exclusões, com histórico de tabelas e *rollback* (gab. D) (p. 79).
+> - FGV, TCE-PE 2025 → vantagem do data lake: guardar dados brutos no formato original sem esquema rígido (gab. A) (p. 118).
+> - FGV, TCE-PA 2024 → 1 data lake (alternativa aos DWs, dado bruto), 2 data mart (relatórios, camada de apresentação): 1–2–2–1 (gab. A) (p. 134).
+> - FGV, CVM 2024 → dados estruturados, semi e não estruturados no formato original = data lake (gab. B) (p. 146).
+> - FGV, DATAPREV 2024 → vantagem de IA e ML com data lake: usar todos os tipos de dados, mesmo os crus (gab. D) (p. 147).
 
 ## - ETL (Extração, Transformação e Carga)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1035,6 +1777,62 @@ Insere os dados extraídos e transformados no destino final — geralmente um Da
 
 - **Gerenciamento de índices:** índices aceleram leitura, mas degradam escrita — precisam ser atualizados a cada registro inserido. Prática comum: desabilitar ou remover índices antes do *bulk load* e recriá-los depois.
 - **Particionamento:** particionar a tabela de fato (ex.: por data) permite carregar só a partição específica, ou usar *partition switching* — reduz bloqueio (*locking*) e facilita manutenção sem afetar toda a tabela histórica.
+
+### ETL × ELT e staging area
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Etapa | O que faz |
+| --- | --- |
+| **Seleção** | define o que trazer (tabelas, colunas, período) e sob quais critérios |
+| **Extração** | coleta nas fontes: completa, **incremental**, CDC, em lote ou quase em tempo real |
+| **Transformação** | limpeza, padronização ("SP" × "São Paulo"), deduplicação, enriquecimento, cálculos, conformidade de chaves |
+| **Integração** | consolida as origens num modelo comum (dimensões, códigos, calendários) |
+| **Carga** | grava no DW ou no ODS |
+
+*(Estratégia RFB · BI e DW, p. 92)* Depois da carga inicial (todo o histórico), o comum é a **carga incremental**, só do que mudou, identificado por *timestamp*, log de transações ou **CDC** (*Change Data Capture*).
+
+A **staging area** é a <mark>zona de trabalho temporária</mark>, acessível só à equipe técnica, onde os dados ficam durante a extração e a transformação; ali se limpa, consolida e agrega (p. 92). **Latência**, no ETL, é o tempo entre o dado ser gerado na origem e estar disponível no destino (p. 161, na questão comentada).
+
+| Critério | ETL | ELT |
+| --- | --- | --- |
+| Ordem | extrai → transforma → carrega | extrai → <mark>carrega → transforma</mark> |
+| Onde transforma | fora do destino (staging) | dentro do DW ou data lake, com MPP na nuvem |
+| Dados guardados | só os escolhidos; o resto é descartado | tudo, bruto (*schema-on-read*) |
+| Destino típico | data warehouse | data lake ou lakehouse |
+| Origem pensada | bancos relacionais e legados | grandes volumes na nuvem, estruturados ou não |
+| Dados sensíveis | mais seguro: anonimiza antes de carregar | exige cuidado: carrega bruto |
+| Custo | mais caro e menos escalável | mais econômico em escala |
+
+*(p. 105–106)*
+
+> [!tip]- Lupa: ETL × ELT, o que a banca troca
+> **A ideia em uma frase:** a diferença é **onde** e **quando** se transforma: no ETL, antes de carregar; no ELT, depois, dentro do destino.
+> **O passo a passo:** 1) "transforma no trânsito", "área de preparação" → **ETL**; 2) "carrega bruto direto no destino e transforma conforme necessário" → **ELT**; 3) destino data lake, grandes volumes na nuvem → **ELT**; 4) "ELT é mais eficiente com pouco volume e processamento fora do destino" é **falso**.
+> **O erro clássico:** trocar as descrições (a FGV pôs a definição do ELT com o nome ETL e vice-versa) ou dizer que a staging area é usada na carga.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Pipeline de dados]]: ETL/ELT como uma das etapas do pipeline.
+> - [[P2 - Fluência de Dados BD#Data Lake, Lakehouse e Data Mesh]]: o destino típico do ELT.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 17)
+> - **FGV, SEFAZ-PR 2025 (Auditor Fiscal) → objetivo da transformação: converter dados de um formato ou estrutura para outro, para análise ou uso em outros sistemas (gab. B) (p. 116).**
+> - FGV, São José dos Campos 2024 (Analista) → F–F–V: o 1º item descreve o ETL como ELT; o 2º descreve o ELT como ETL; certo que no ELT o destino costuma ser data lake (gab. B) (p. 138).
+> - FGV, DATAPREV 2024 → incorreta: "ELT é mais eficiente com pouco volume e processamento fora do destino" (gab. D) (p. 144).
+> - FGV, SEDUC-SP 2025 → ETL serve para mover, padronizar e integrar dados de várias fontes antes de carregar no repositório analítico (gab. C) (p. 29).
+> - FGV, TJ-AP 2024 → componente que guarda os dados temporariamente durante a transformação = stage area (gab. C) (p. 32).
+> - FGV, TJ-MS 2024 → armazenamento temporário para transformar dados de diversas fontes = staging area (gab. C) (p. 139).
+> - FGV, TJ-SE 2023 → área acessível só aos desenvolvedores, temporária, entre extração e carga = stage area (gab. C) (p. 163).
+> - FGV, Manaus 2021 → certas I (staging para limpeza, consolidação, agregação) e II (CSV, planilhas, XML, JSON como fontes); errada III (gab. A) (p. 168).
+> - FGV, DPE-RO 2025 → o ETL agrega valor com limpeza e conformidade, alterando e aprimorando os dados (gab. B) (p. 122).
+> - FGV, TCE-PE 2025 → ETL integra dados de várias fontes, aplica regras de negócio e carrega num repositório central (gab. D) (p. 125).
+> - FGV, TCE-GO 2024 → transformação: dados limpos, filtrados, agregados ou modificados conforme o negócio (gab. E) (p. 140).
+> - FGV, EPE 2024 → cópia, transformação e carga em lote para sincronizar DW e OLTP = ETL (gab. D) (p. 141).
+> - FGV, DATAPREV 2024 → objetivo do ETL: extrair de diversas fontes, padronizar e carregar no DW (gab. D) (p. 143).
+> - FGV, BBTS 2023 → tempo entre gerar o dado na origem e tê-lo no destino = latência (gab. A) (p. 161).
+> - FGV, Câmara dos Deputados 2023 → ETL = extração, transformação e carga (gab. B) (p. 162).
+> - FGV, TRT-13 2022 → ETL = processos de extração, transformação e carga (gab. D) (p. 170).
+> - FGV, TJ-SE 2023 → limpeza e integração para carregar num banco analítico = ETL (gab. A) (p. 166).
+> - FGV, TJDFT 2022 → limpeza, formato, brancos e atributos derivados antes de minerar = ferramenta ETL (gab. A) (p. 167).
 
 
 # Bloco E:
@@ -1129,6 +1927,36 @@ CPF_DONO CHAR(11) REFERENCES PESSOA(CPF) ON DELETE CASCADE ON UPDATE CASCADE
 >
 > **O erro clássico:** a banca troca o efeito de uma ação pelo de outra (ex.: SET NULL "exclui as linhas dependentes"), diz que CASCADE só vale para exclusão (vale para `ON DELETE` e `ON UPDATE`), ou que sem cláusula a ação é CASCADE (o PDF diz RESTRICT).
 
+**Complementos do curso RFB** *(Estratégia RFB · SQL, p. 259–271)*
+
+| Tipo | Regra |
+| --- | --- |
+| `TEXT` / `CLOB` | grandes blocos de texto (CLOB = *Character Large Object*) |
+| `BLOB` | dados binários grandes: arquivos, imagens, vídeos, áudios |
+| `SMALLINT` / `INT` / `BIGINT` | inteiros de cerca de 2, 4 e 8 bytes |
+| `FLOAT` / `REAL` | ponto flutuante, cerca de 4 bytes, valor **aproximado** |
+| `DOUBLE` | ponto flutuante com mais precisão, cerca de 8 bytes |
+| `DECIMAL(P,S)` / `NUMERIC(P,S)` | precisão <mark>exata</mark>: indicado para valores monetários e contábeis |
+| `DATETIME` / `TIMESTAMP` | data e hora no mesmo campo |
+| `YEAR` | só o ano, com quatro dígitos |
+
+- <mark>`PRIMARY KEY` = `NOT NULL` + `UNIQUE`</mark>: a coluna `UNIQUE` não se repete, mas **pode ser nula**; a `NOT NULL` não é nula, mas **pode se repetir** (p. 269). Ao definir a chave primária, o banco **cria um índice automaticamente** (p. 269).
+- Outros comandos DDL: `ALTER TABLE` (manipula colunas ou restrições) e `RENAME TABLE` (renomeia a tabela) (p. 266).
+- `CHECK` aceita qualquer expressão booleana e vale para uma coluna ou para a tabela inteira (combinação de colunas); `DEFAULT` aceita constante ou expressão, como `CURRENT_DATE` (p. 270–271).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, TJ-SE 2023 → restrição que identifica cada registro de forma única **sem aceitar nulo**: `PRIMARY KEY` (UNIQUE aceita nulo; NOT NULL não garante unicidade) (gab. E) (p. 58–59).
+> - FGV, TJ-SE 2023 → campo `NUM_PROCESSO, INTEGER, NOT NULL, PRIMARY KEY`: identificador único do registro na tabela (gab. E) (p. 325–326).
+> - FGV, TJ-RN 2023 → todo brasileiro tem um CPF; alguns têm passaporte e CNH: `CPF ... not null UNIQUE`, `CNH ... UNIQUE`, `Passaporte ... UNIQUE` (gab. B) (p. 323–325).
+> - FGV, TRF-1 2024 → implementar os relacionamentos para que nenhuma transação os destrua: `FOREIGN KEY` (gab. E) (p. 61–62).
+> - FGV, TCE-PA 2024 → validar a cronologia das etapas no valor inserido: `CHECK` (gab. A) (p. 65–66).
+> - FGV, DATAPREV 2024 → acrescentar coluna em tabela que já existe: `ALTER TABLE` (gab. B) (p. 43).
+> - FGV, CM Taubaté 2022 → a coluna referenciada pela chave estrangeira tem de ser chave primária ou ter restrição `UNIQUE` (só o item I certo, gab. A) (p. 332–333).
+> - FGV, TCE-TO 2022 → `T2.B2` aceita nulo e referencia `T1.A1`, que é `UNIQUE`: cada linha de T2 se relaciona a **0 ou 1** linha de T1 (gab. D) (p. 330–331).
+> - FGV, BANESTES 2021 → duas tabelas referenciadas pedem duas cláusulas: `foreign key (A) references T1(A), foreign key (C) references T2(C)`; uma chave estrangeira não aponta para duas tabelas (gab. A) (p. 335–337).
+> - FGV, TRT-16 2022 → esquema em imagem (não veio no texto); gab. D, "a tabela Y não pode ter mais linhas que a tabela X" (p. 329–330).
+
+
 ### Remover, limpar, inserir e atualizar
 
 | Comando | Efeito | A tabela continua? |
@@ -1166,6 +1994,14 @@ UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17
 
 > [!warning]- Vírgula decimal no exemplo do PDF
 > O PDF escreve `valor * 1,2` (p. 12). Em SQL o separador decimal costuma ser o ponto (`1.2`); conferir antes de reproduzir em prova ou prática.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, MPU 2025 → remover uma **tabela** do banco: `DROP` (ALTER modifica a estrutura; DELETE tira linhas) (gab. A) (p. 295–296).
+> - FGV, SEDUC-SP 2024 → F–V–V: o UPDATE **não insere** registros, atualiza os existentes (gab. C) (p. 303–304).
+> - FGV, TJ-SE 2023 → DELETE cuja condição é verdadeira em todas as linhas remove **todas** (gab. E) (p. 322–323).
+> - FGV, TCE-AM 2021 → `delete from T where b + d = c`: conferir linha por linha; só **uma** satisfaz (gab. B) (p. 338–340).
+> - **FGV, RFB 2023 (Analista Tributário)** → linhas apagadas por três DELETEs numa tabela de strings: **6, 5 e 6**; o II compara strings em ordem lexicográfica (gab. D) (p. 326–327). ⚠️ Os comandos estão em imagem e não vieram no texto extraído.
+
 
 ### Consultas (SELECT)
 
@@ -1206,6 +2042,208 @@ UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17
 > **Como cobrou:** conceito — lacunas I, II e III; a certa é "(E) WHERE; AND; ORDER BY"; a (B) põe HAVING no filtro de linhas
 > **Lastro:** PDF p. 2 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q1]]
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, PC-MG 2025 → igualdade exata: `SELECT * FROM clientes WHERE cidade = 'São Paulo';` (LIKE é para padrão; IN pede parênteses) (gab. B) (p. 289–290).
+> - FGV, CM Fortaleza 2024 → "Smart" em qualquer posição do tipo: `Tipo LIKE '%Smart%'` (gab. C) (p. 301–303).
+> - FGV, MPU 2025 → o valor gravado é 'Trabalhista', com T maiúsculo: `descricao = 'trabalhista'` falha; `descricao ilike 'trabalhista'` compara sem distinguir maiúsculas (gab. B) (p. 296–297).
+> - FGV, TCE-PI 2025 → eliminar registros redundantes: `DISTINCT` (INTERSECT e UNION combinam consultas) (gab. B) (p. 290–291).
+> - FGV, TCE-PI 2025 → vendedores sem repetição com venda acima de 10.000: `SELECT DISTINCT VendedorID FROM Vendas WHERE ValorVenda > 10000;` (gab. D) (p. 291–292).
+> - FGV, SEAD-AP 2022 → `SELECT DISTINCT A, C` em 4 linhas com uma combinação repetida: **3** linhas (gab. B) (p. 331–332).
+> - FGV, MP-AL 2018 → tabela com 1, 2, 3, 3, 4, 4, 5: os quatro comandos, executados em bloco, dão o mesmo resultado; o primeiro é um `DISTINCT` (gab. E) (p. 359–364).
+> - FGV, DETRAN-RN 2010 → `SELECT * FROM tabela;` seleciona **todas as colunas** (gab. C) (p. 91).
+> - FGV, TRT-24 2025 → script com CREATE, INSERT e um SELECT de soma: gab. A (370). ⚠️ O comentário do PDF soma 1.056 e não bate com o gabarito; a tabela não veio no texto (p. 305–307).
+
+### NULL e lógica de três valores
+- [ ] status [dom:: 0] [peso:: 2]
+
+**O que o NULL representa** *(Estratégia RFB · SQL, p. 262)*:
+
+| Interpretação | Exemplo do PDF |
+| --- | --- |
+| Valor **desconhecido** | existe, mas não se sabe (data de nascimento não conhecida) |
+| Valor **ausente** (retido) | existe, mas foi retido de propósito (telefone que a pessoa não quer listar) |
+| Valor **indefinido** | o atributo não se aplica à tupla (CONJUGE de quem não é casado) |
+
+**Comparar com NULL** *(p. 140)*: o NULL não é considerado um valor válido, e <mark>`NULL = NULL` não é verdadeiro</mark>. Comparação com `=`, `!=` ou outro operador relacional dá um terceiro valor, <mark>UNKNOWN</mark>. Para testar nulo, só <mark>`IS NULL` / `IS NOT NULL`</mark>.
+
+**Lógica de três valores** *(p. 263)*:
+
+| Expressão | Resultado |
+| --- | --- |
+| `TRUE AND NULL` | UNKNOWN |
+| `FALSE AND NULL` | <mark>FALSE</mark> (o FALSE domina o AND) |
+| `TRUE OR NULL` | <mark>TRUE</mark> (o TRUE domina o OR) |
+| `FALSE OR NULL` | UNKNOWN |
+| `NOT NULL` | UNKNOWN |
+
+O AND e o OR são simétricos: `NULL AND TRUE` dá o mesmo que `TRUE AND NULL` (p. 263).
+
+**Tratar faltantes e duplicados** *(p. 227–228)*:
+
+- `COALESCE(a, b, ...)`: devolve o **primeiro argumento não nulo**, da esquerda para a direita; se todos forem nulos, devolve NULL. Ex.: `SELECT COALESCE(ENDERECO, 'ENDEREÇO NÃO INFORMADO') FROM CLIENTES;`
+- `IFNULL(a, b)`: função do **MySQL**, com dois argumentos: se `a` é nulo, devolve `b`.
+- Excluir os nulos: `DELETE FROM CLIENTES WHERE ENDERECO IS NULL;`
+- Achar duplicados: `DISTINCT` ou `SELECT NOME FROM CLIENTES GROUP BY NOME HAVING COUNT(*) > 1;`. Tirar nulos e duplicados antes de processar é boa prática do ETL (p. 228).
+
+> [!tip]- Lupa: o WHERE só deixa passar TRUE
+> **A ideia em uma frase:** o WHERE mantém só a linha cuja condição dá **TRUE**; o UNKNOWN cai fora junto com o FALSE.
+>
+> **O passo a passo:**
+> 1. Troque cada comparação que envolve NULL por `?` (UNKNOWN): `nota <> null`, `Z = null` e `Z < X` com Z nulo, tudo vira `?`.
+> 2. Resolva AND e OR pela tabela: o `?` só desaparece diante de quem domina (FALSE no AND, TRUE no OR).
+> 3. `NOT ?` continua `?`.
+> 4. Exemplo do PDF (FGV STN 2024, p. 140–141): X = 10, Y = 20, Z = null. `Z is null or Z = null` → TRUE OR ? = **TRUE**, a linha volta. `not Z is null or Z = null` → FALSE OR ? = ?, a linha não volta.
+>
+> **O erro clássico:** achar que `nota <> null` traz as linhas preenchidas (traz **zero**) ou que `NOT (E = NULL)` equivale a `NOT (E IS NULL)` (não equivale).
+
+> [!warning]- Comentário do PDF: "resulta em false"
+> No comentário da questão do MP-AL 2018 (p. 359), o professor diz que qualquer comparação com null "resulta em false". A tabela do próprio PDF (p. 263) e a questão do STN (p. 140–141) tratam o resultado como UNKNOWN. No WHERE o efeito é o mesmo (a linha não passa), mas `NOT` de UNKNOWN continua UNKNOWN.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q80 (gab. D · definitivo)
+> **Trecho usado:** "FALSE AND NULL → FALSE; TRUE OR NULL → TRUE; NOT NULL → UNKNOWN"
+> **Como cobrou:** cálculo — com T, F e ? (unknown), quais expressões dão unknown: I `(T OR F) AND (? OR T)` = T; II `T AND ((? OR F) OR ?)` = ?; III `NOT (? AND (? AND ?))` = ?; a certa é "(D) II e III, apenas" (a mesma questão está no PDF, p. 19)
+> **Lastro:** PDF p. 263 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q80]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, STN 2024 → linha com Z nulo: só `(Z is null or Z = null)` devolve 1, porque TRUE OR UNKNOWN = TRUE (gab. A) (p. 140–141).
+> - FGV, BANESTES 2021 → `E <> NULL` e `not (E = NULL)` dão o mesmo resultado (nenhuma linha); `not (E is NULL)` é o que traz os preenchidos (gab. B) (p. 333–334).
+> - FGV, MP-AL 2018 → 100 registros, 15 com nota nula: `nota <> null` retorna **zero** linhas, sem erro (gab. B) (p. 359).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Consultas (SELECT)]]: `IS NULL` / `IS NOT NULL` na tabela de operadores.
+> - [[P2 - Fluência de Dados BD#- ETL (Extração, Transformação e Carga)]]: limpeza de nulos e duplicados antes da carga.
+> - [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]]: a mesma tabela-verdade do AND e do OR, aqui com um terceiro valor.
+
+### Subconsultas: IN, EXISTS e anti-junção
+- [ ] status [dom:: 0] [peso:: 2]
+
+**IN** *(Estratégia RFB · SQL, p. 141–143)*: testa se o valor pertence a uma lista; abrevia vários `OR`; aceita `NOT IN` e **subconsulta**: `WHERE CIDADE IN (SELECT CAPITAL FROM CAPITAIS)`.
+
+**Dois tipos de subconsulta** *(p. 144–147)*:
+
+| | Não correlacionada | Correlacionada |
+| --- | --- | --- |
+| Depende da consulta externa? | não: roda sozinha | <mark>sim: referencia coluna da externa</mark> (rodada sozinha, dá erro) |
+| Quantas vezes roda | uma: primeiro a interna, depois a externa | <mark>uma vez para cada linha candidata da externa</mark> |
+| Exemplo do PDF | `IN (SELECT CAPITAL FROM CAPITAIS)` | `EXISTS (SELECT 1 FROM PEDIDOS P WHERE P.ID_CLIENTE = C.ID_CLIENTE)` |
+
+**EXISTS / NOT EXISTS** *(p. 146–148)*: devolve TRUE se a subconsulta retorna **pelo menos uma linha** e FALSE se não retorna nenhuma. O conteúdo não importa (por isso `SELECT 1` ou `SELECT *` lá dentro). Para assim que acha a primeira linha; segundo o PDF, é mais eficiente que o IN quando a subconsulta devolve muitos registros. O PDF chama a correlacionada de "o assunto mais difícil de SQL" (p. 152).
+
+**Anti-junção: linhas de R1 sem par em R2** *(questões FGV do PDF, p. 310–314 e 357–359)*:
+
+| Forma | Funciona? |
+| --- | --- |
+| `WHERE NOT EXISTS (SELECT * FROM R2 WHERE R2.A = R1.A)` | sim |
+| `LEFT JOIN R2 ON ... WHERE R2.<coluna> IS NULL` | sim |
+| `WHERE (SELECT COUNT(*) FROM R2 WHERE R2.A = R1.A) = 0` | sim |
+| `WHERE R1.A NOT IN (SELECT A FROM R2)` | ⚠️ <mark>falha se R2.A tiver NULL</mark>: nenhuma linha volta |
+| `INNER JOIN R2 ON R1.A <> R2.A` | **não**: casa com qualquer linha diferente, inclusive nas linhas que têm par |
+
+**"Para todos" (divisão)** *(FGV TCE-RR 2025, p. 299–301)*: a consulta com `NOT EXISTS` e `EXCEPT` devolve os velejadores que reservaram **todos** os barcos, porque não sobra barco sem reserva daquele velejador.
+
+> [!tip]- Lupa: como ler uma subconsulta correlacionada
+> **A ideia em uma frase:** a subconsulta é uma pergunta de sim ou não feita **para cada linha** de fora, com os valores daquela linha.
+>
+> **O passo a passo** (exemplo do PDF, p. 149–152): ARVORE_GENEALOGICA (ASCENDENTE, DESCENDENTE) com (ALICE, LAURA), (BRUNO, ELIS), (BRUNO, HUGO), (ELIS, CAIO), (GABI, ALICE), (HUGO, GABI) e (JUDITH, LAURA). A linha externa volta se `EXISTS (SELECT * FROM ARVORE_GENEALOGICA AG WHERE AG.ASCENDENTE = 'BRUNO' AND AG.DESCENDENTE = ARVORE_GENEALOGICA.ASCENDENTE)`.
+> 1. Comece pelo filtro fixo da interna: `AG.ASCENDENTE = 'BRUNO'` só em (BRUNO, ELIS) e (BRUNO, HUGO).
+> 2. Logo, a interna devolve alguma linha quando o ASCENDENTE da linha externa é ELIS ou HUGO.
+> 3. Linhas externas com esse ascendente: (ELIS, CAIO) e (HUGO, GABI). Resultado: **2 linhas**, os registros cujo ascendente é descendente de Bruno.
+> 4. O atalho evita as 7 × 7 = 49 avaliações (p. 151).
+>
+> **O erro clássico:** achar que o EXISTS compara valores (ele só testa se há linha) ou contar as linhas da subconsulta em vez das linhas de fora que passam.
+
+> [!tip]- Lupa: "todos" com dois NOT EXISTS
+> **A ideia em uma frase:** o SQL não tem "para todo"; escreve-se "não existe um que falte".
+>
+> **O passo a passo:**
+> 1. Traduza: "tenista que venceu **todos** os torneios" = "tenista para quem **não existe** torneio que ele **não** tenha vencido".
+> 2. Cada "não existe" vira um `NOT EXISTS`: o de fora percorre os torneios (v2); o de dentro procura a vitória daquele tenista naquele torneio (v3).
+> 3. Forma da Q77 da RFB 2023: `select distinct Tenista from Vencedores v1 where not exists (select * from Vencedores v2 where not exists (select * from Vencedores v3 where v2.Torneio = v3.Torneio and v1.Tenista = v3.Tenista))`.
+> 4. A TCE-RR 2025 (p. 299–301) faz o mesmo com `NOT EXISTS` + `EXCEPT`: tira dos barcos os que o velejador reservou; se não sobra nenhum, ele reservou todos.
+>
+> **O erro clássico:** marcar o `exists` com `v1.Torneio = v1.Torneio` (a linha comparada com ela mesma, sempre verdadeiro) ou um `for all`, como nas alternativas erradas da Q77.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q77 (gab. E · definitivo)
+> **Trecho usado:** "a consulta com NOT EXISTS e EXCEPT devolve os velejadores que reservaram todos os barcos"
+> **Como cobrou:** consulta — tenistas que venceram todos os torneios da tabela Vencedores; a certa é "(E)", com dois `not exists` aninhados; (B) e (C) usam `exists` com `v1.Torneio = v1.Torneio`; (D) usa `for all`
+> **Lastro:** PDF p. 299–301 (questão análoga, TCE-RR 2025) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q77]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, TCE-AM 2021 → `update T set a = a + 32 where exists (select * from T t2 where T.c > t2.D)`: toda linha tem algum D menor que seu C; **quatro** linhas alteradas (gab. E) (p. 154–155 e 340–341).
+> - FGV, IMBEL 2021 → `select distinct A from R1 where exists (select * from R1 x where x.B > r1.A)`: o maior B é 3, então só A = 1 e A = 2 passam (gab. B). ⚠️ O comentário do PDF fala em NOT IN, que não está no comando; a conta acima segue o enunciado (p. 343–345).
+> - FGV, TJ-SE 2023 → TAB com 100 linhas, A chave primária e B = 10 em todas: o comando com subconsulta correlacionada devolve **1** linha (gab. B). ⚠️ O comando está em imagem, e o comentário se contradiz sobre maior ou menor A (p. 327–328).
+> - FGV, ALE-RO 2018 → DELETE com EXISTS correlacionado apaga as linhas cuja pessoa é descendente direta de João: **duas** (gab. C) (p. 351–353).
+> - FGV, ALEP 2024 → `left join alocacao a on a.id_recurso = r.id where a.id_projeto is null`: recursos alocados a **nenhum** projeto (gab. A) (p. 310–312).
+> - FGV, AL-TO 2024 → produtos sem fornecedor: LEFT JOIN com `IS NULL`; o `!=` e o `> all` não servem, e o INNER JOIN traz os fornecidos (gab. D) (p. 312–314).
+> - FGV, MP-AL 2018 → R1 sem par em R2: NOT EXISTS, COUNT(*) = 0 e NOT IN sobre INTERSECT funcionam; o `INNER JOIN ... ON r1.A <> r2.A` **não** (gab. C, o terceiro); o NOT IN puro falha se R2.A tiver NULL (p. 357–359).
+> - FGV, TCE-RR 2025 → NOT EXISTS com EXCEPT: velejadores com reserva para **todos** os barcos (gab. A) (p. 299–301).
+> - FGV, BANESTES 2021 → DELETE com subconsulta (contagem maior que 1 e menor valor): remove (2, 120, 10) e (2, 110, 10) (gab. D). Comando em imagem (p. 334–335).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]]: LEFT JOIN, base da anti-junção com `IS NULL`.
+> - [[P2 - Fluência de Dados BD#NULL e lógica de três valores]]: por que o `NOT IN` falha com NULL (a comparação dá UNKNOWN).
+> - [[P2 - Fluência de Dados BD#- Álgebra Relacional]]: a divisão relacional é o "para todos" da álgebra.
+
+### Funções de texto, data e número
+- [ ] status [dom:: 0] [peso:: 2]
+
+Incidência baixíssima, segundo o PDF *(Estratégia RFB · SQL, p. 217–226)*.
+
+| Grupo | Função | O que faz |
+| --- | --- | --- |
+| texto | `CONCAT()` | concatena: `CONCAT('Olá,', ' ', 'Mundo')` → 'Olá, Mundo' |
+| texto | `LENGTH()` / `LEN()` | número de caracteres: `LENGTH('Olá')` → 3 |
+| texto | `SUBSTRING()` / `SUBSTR()` | extrai um trecho: `SUBSTRING('Olá, Mundo', 1, 3)` → 'Olá' |
+| texto | `UPPER()` / `LOWER()` | maiúsculas / minúsculas |
+| texto | `TRIM()` | tira espaços do início e do fim |
+| texto | `REPLACE()` | troca um trecho por outro |
+| texto | `INSTR()` | posição do trecho, contada a partir de 1; 0 se não achar: `INSTR('Olá, Mundo', 'Mundo')` → 6 |
+| data | `CURRENT_DATE()` | data atual (YYYY-MM-DD, sem hora) |
+| data | `NOW()` | data e hora atuais |
+| data | `EXTRACT()`, `YEAR()`, `MONTH()`, `DAY()` | extraem parte da data |
+| data | `DATE_FORMAT()` | formata a data |
+| número | `ABS()`, `ROUND()`, `POWER()`, `SQRT()`, `PI()` | absoluto, arredonda, potência, raiz, π |
+| número | `CEILING()` / `FLOOR()` | menor inteiro ≥ x / maior inteiro ≤ x |
+| número | `MOD()` | resto da divisão |
+| número | `RAND()` | aleatório entre 0 e 1 |
+
+### CTE (WITH) e window functions
+- [ ] status [dom:: 0] [peso:: 2]
+
+**CTE (*Common Table Expression*)** *(Estratégia RFB · SQL, p. 234–237)*: resultado **temporário com nome**, definido no início da instrução pela cláusula <mark>`WITH`</mark> e usado como tabela na consulta principal (SELECT, INSERT, UPDATE ou DELETE). Não fica salvo no banco: só existe enquanto a consulta roda. Faz o mesmo que uma subconsulta, com mais legibilidade e organização.
+
+```sql
+WITH vendas_altas AS (SELECT * FROM vendas WHERE valor > 10000)
+SELECT cliente, valor FROM vendas_altas;
+```
+
+**CTE recursiva** (`WITH RECURSIVE`, ou só `WITH` em alguns SGBDs): referencia a si mesma para percorrer hierarquias (organograma, árvore de categorias). Tem um **caso base** (o topo) e uma **parte recursiva** (liga um nível ao próximo) (p. 237).
+
+**Window functions (funções analíticas)** *(p. 238–241)*: calculam sobre um conjunto de linhas relacionadas à linha atual <mark>sem agrupar nem eliminar linhas</mark>, ao contrário do GROUP BY. Exemplo do PDF: vendas de Ana (100 e 200) e de Bruno (150 e 50). O GROUP BY devolve 2 linhas (Ana 300, Bruno 200); a função analítica mantém as 4 e põe o total do vendedor ao lado de cada uma.
+
+| Elemento | O que faz |
+| --- | --- |
+| `OVER()` | torna a função analítica: define a janela e mantém todas as linhas |
+| `PARTITION BY` | divide a janela em grupos independentes; o cálculo reinicia em cada um |
+| `ROW_NUMBER()` | número sequencial **único**, sem empate |
+| `RANK()` | ranking com empate que **pula** posições: 1, 2, 2, 4 |
+| `DENSE_RANK()` | ranking com empate **sem pular**: 1, 2, 2, 3 |
+| `LEAD()` / `LAG()` | valor da linha **seguinte** / **anterior** na ordem da janela |
+
+> [!tip]- Lupa: ROW_NUMBER × RANK × DENSE_RANK
+> **A ideia em uma frase:** os três numeram na ordem do `ORDER BY` da janela; a diferença aparece só no empate.
+>
+> **O passo a passo** (exemplo ilustrativo, sem lastro): notas 9, 8, 8 e 7.
+> 1. `ROW_NUMBER()` → 1, 2, 3, 4 (desempata de qualquer jeito).
+> 2. `RANK()` → 1, 2, 2, 4 (o empate consome duas posições).
+> 3. `DENSE_RANK()` → 1, 2, 2, 3 (o empate não abre lacuna).
+>
+> **O erro clássico:** trocar RANK e DENSE_RANK (quem pula é o RANK) ou dizer que a window function reduz as linhas como o GROUP BY.
+
+> [!example]- Cobrado em prova (questão do PDF Flu. 15)
+> - SEFAZ-RJ, Auditor Fiscal (banca não indicada no PDF) → a principal função do `WITH` é definir blocos de consulta nomeados que podem ser referenciados várias vezes (gab. E) (p. 236).
+
+
 
 
 ## - Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)
@@ -1218,7 +2256,45 @@ UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17
 | **DQL** | *Data Query Language* | `SELECT` | Consulta/recupera dados (alguns autores incluem dentro de DML) |
 | **DCL** | *Data Control Language* | `GRANT`, `REVOKE` | Controla **permissões e acesso** de usuários |
 | **DTL / TCL** | *Data/Transaction Control Language* | `BEGIN`, `COMMIT`, `ROLLBACK`, `SAVEPOINT` | Controla **transações** (confirmar ou desfazer blocos de operações) |
+
+**TCL e DCL** *(Estratégia RFB · SQL, p. 183–199)*
+
+- **Transação**: várias operações tratadas como **uma unidade, tudo ou nada**: atômica, consistente, isolada e persistente (p. 183–184).
+- <mark>`COMMIT`</mark>: grava a transação **de forma permanente**; até ele, INSERT, UPDATE e DELETE ficam num estado intermediário (p. 185–187).
+- <mark>`ROLLBACK`</mark>: desfaz as alterações desde o último `COMMIT` ou `ROLLBACK`, ou até um `SAVEPOINT`; trabalha com o **log de transações**, não com backup (p. 190).
+- `SAVEPOINT` e `SET TRANSACTION` também existem; o PDF não os detalha (p. 184).
+- <mark>`GRANT privilégios ON objeto TO usuários;`</mark> concede e <mark>`REVOKE privilégios ON objeto FROM usuários;`</mark> retira (p. 195–198). Os nove privilégios: SELECT, INSERT, UPDATE, DELETE, REFERENCES, USAGE, UNDER, TRIGGER e EXECUTE (p. 194–195).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, TCE-RR 2025 → só DDL: **ALTER, CREATE e DROP** (INSERT é DML) (gab. B) (p. 288).
+> - FGV, TCE-PE 2025 → só DDL: **ALTER, CREATE, DROP e TRUNCATE** (GRANT e REVOKE são DCL; BACKUP e RESTORE não são DDL) (gab. E) (p. 298).
+> - FGV, TCE-PE 2025 → V–V–F–F: DELETE é DML e não apaga a estrutura; REVOKE é DCL, UPDATE é DML e TRUNCATE é DDL; **SAVEPOINT é TCL, não DCL** (gab. A) (p. 297).
+> - FGV, CM Fortaleza 2024 → GRANT → DCL; TRANSACTION → DTL; SELECT → DQL; INSERT → DML; DROP → DDL (gab. E, 5–4–3–2–1) (p. 320).
+> - FGV, INPE 2024 → só DML: **SELECT, INSERT, DELETE e UPDATE** (DROP, CREATE, ALTER e TRUNCATE são DDL) (gab. C) (p. 72).
+> - FGV, TCE-ES 2022 → cancelar permissão de alteração já concedida: **REVOKE** (gab. B) (p. 198–199).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Transações (Locks, ACID, etc.)]]: as propriedades ACID que o COMMIT e o ROLLBACK garantem.
+> - [[P2 - Fluência de Dados BD#- Segurança em Banco de Dados]]: GRANT e REVOKE como controle de acesso.
+
 ## - Procedimentos Armazenados (Stored Procedures)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Stored procedure** *(Estratégia RFB · SQL, p. 212–214)*: bloco de código SQL **guardado no servidor** do banco, pronto para ser chamado. Pode ter variáveis, parâmetros de **entrada e saída**, condicionais (`IF`), laços (`WHILE`, `LOOP`) e `CASE`.
+
+| Característica | O que dá |
+| --- | --- |
+| Reutilização | chamada várias vezes sem reescrever o SQL |
+| Execução no servidor | <mark>menos tráfego de rede</mark>: a consulta não precisa ser enviada a cada vez |
+| Parâmetros | recebe dados e devolve resultados ou valores |
+| Segurança | o usuário executa a procedure **sem permissão direta** nas tabelas |
+| Desempenho | o código fica **pré-compilado** no servidor |
+
+Sintaxe no PDF (estilo SQL Server): `CREATE PROCEDURE nome @parametro tipo AS <comandos> GO;` e chamada com `EXEC nome ...` (p. 213–214). View × procedure: a view é **tabela virtual**; a procedure usa **parâmetros** para executar uma atividade (p. 214).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices]]: a view é consultada; a trigger dispara sozinha no evento; a procedure precisa ser chamada.
+
 
 ### SGBD
 
@@ -1285,6 +2361,55 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 > Figura ilustrativa (sem lastro). Visualiza exatamente o que cada JOIN retorna e por que `WHERE` e `HAVING` atuam em etapas diferentes do `SELECT`.
 > ![[Grafico - sql joins e ordem execucao.svg]]
 
+**Complementos do curso RFB** *(Estratégia RFB · SQL, p. 104–233)*
+
+- **Produto cartesiano**: tabelas no `FROM` separadas por vírgula, sem condição de junção, combinam **cada linha de uma com todas as da outra**: <mark>linhas = produto das quantidades</mark> (3 × 2 = 6) (p. 104–105). O `CROSS JOIN` é o mesmo produto (p. 108). Colunas de mesmo nome pedem apelido (`P.CODIGO`, `E.CODIGO`) (p. 105–106).
+- **Os cinco JOINs do padrão ANSI**: INNER, LEFT, RIGHT, FULL OUTER e CROSS. O **SELF JOIN** (a tabela com ela mesma, como funcionário e gerente) não faz parte da padronização oficial (p. 108–109). `OUTER JOIN` sozinho é termo genérico: vem com LEFT, RIGHT ou FULL (p. 113).
+- **HAVING**: a coluna usada tem de estar no `SELECT` **ou dentro de uma função de agregação** (`HAVING MAX(VALOR_PAGO) > 100` vale mesmo sem VALOR_PAGO no SELECT) (p. 166). O `WHERE` não aceita função de agregação **nem apelido** definido no SELECT; o HAVING aceita os dois (p. 164–165).
+- Função de agregação sem `GROUP BY` resume a tabela inteira (`SELECT MAX(VALOR_PAGO) FROM ALUNO_ESTRATEGIA`); todas aceitam `DISTINCT` (p. 159–162).
+- **ORDER BY**: ASC é o padrão; aceita várias colunas (a segunda desempata) e o **número da coluna** (`ORDER BY 6,1`) (p. 172–173).
+- **LIMIT** (incidência baixíssima): não é do SQL padrão; no SQL Server é `TOP`, no Oracle `ROWNUM`; se houver menos resultados que o limite, devolve o que há, sem erro (p. 177). O valor é número, não string: `LIMIT '10'` dá erro (p. 233).
+- **UNION**: junta o resultado de dois SELECTs com <mark>o mesmo número de colunas, tipos semelhantes e a mesma ordem</mark>, e **elimina as duplicatas**; `UNION ALL` mantém as repetidas (p. 178–179).
+- **Ordem das cláusulas** (p. 179): FROM, JOIN, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT.
+- **Erros comuns** (p. 232–233): coluna no SELECT que não está no `GROUP BY` nem numa agregação (`SELECT CIDADE, NOME, SUM(VALOR_COMPRA) FROM CLIENTES GROUP BY CIDADE`); subconsulta com `=` que devolve mais de um valor; subconsulta sem parênteses.
+- **Precedência dos operadores** (p. 217): 1 parênteses; 2 `*`, `/`, `%`; 3 `+`, `-`; 4 `||`; 5 comparação (`=`, `>`, `<`, `>=`, `<=`); 6 `IS [NOT] NULL`, `[NOT] LIKE`, `[NOT] IN`, `[NOT] BETWEEN`; 7 `NOT`; 8 <mark>`AND`</mark>; 9 `OR`. O AND é avaliado antes do OR.
+
+> [!warning]- Conferir: frases do PDF sem fonte normativa
+> O PDF afirma que "a única cláusula obrigatória do SELECT é o FROM" e que, "se houver um HAVING, antes deve existir um GROUP BY" (p. 179). Conferir na documentação do SGBD antes de tratar como regra de prova. A lista de precedência do mapa mental (p. 257) também difere da do texto (p. 217): põe IS NULL, IS NOT NULL, LIKE, IN, NOT IN, BETWEEN e NOT BETWEEN em níveis separados.
+
+> [!tip]- Lupa: contar as linhas de um JOIN
+> **A ideia em uma frase:** comece pelo INNER (os pares que casam) e some o que cada lado acrescenta sem par.
+>
+> **O passo a passo** (FGV TJ-MS 2024, p. 304–305): A tem 10 registros, B tem 12, e 9 casam pela chave.
+> 1. `INNER JOIN` = os pares: **9**.
+> 2. `LEFT JOIN` = INNER + as linhas de A sem par (10 − 9 = 1): **10**.
+> 3. `RIGHT JOIN` = INNER + as linhas de B sem par (12 − 9 = 3): **12**.
+> 4. `FULL OUTER JOIN` = INNER + os sem par dos dois lados: 9 + 1 + 3 = **13**.
+> 5. `CROSS JOIN` = produto: 10 × 12 = **120**.
+> 6. Sem saber quantos casam, mas com chave primária nos dois lados (FGV SEFAZ-AM 2022, p. 122–123: T1 com 20 linhas e T2 com 30): o FULL OUTER fica **entre 30** (todas as 20 casam) **e 50** (nenhuma casa).
+>
+> **O erro clássico:** somar as duas tabelas no FULL (22), esquecendo que cada par conta uma vez; ou achar que o `DISTINCT *` encolhe um produto cartesiano de tabelas sem linhas repetidas.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, TJ-MS 2024 → INNER, RIGHT, FULL OUTER, CROSS e LEFT entre A (10) e B (12): **9, 12, 13, 120 e 10** (gab. C) (p. 304–305).
+> - FGV, SEFAZ-AM 2022 (Analista de TI) → FULL OUTER JOIN entre T1 (20 linhas) e T2 (30), A chave primária nas duas: **entre 30 e 50** linhas (gab. E) (p. 122–123).
+> - FGV, TCE-AM 2021 → `select distinct * from T t1, T t2, T t3` com 4 linhas: **64** (gab. D) (p. 341–343).
+> - FGV, IMBEL 2021 → `SELECT DISTINCT * FROM A, B`: o produto das quantidades, **10.000.000** (gab. E) (p. 345–346).
+> - FGV, DPE-RJ 2018 → autojunção `f1.pessoa2 = f2.pessoa1` na tabela FAMILIA (duas gerações): **5** linhas (gab. E) (p. 347–350).
+> - FGV, DPE-RJ 2018 → GROUP BY pela relação com `HAVING COUNT(*) > 1`: só os grupos com mais de uma linha (gab. D) (p. 346–347).
+> - FGV, ALE-RO 2018 → autorrelacionamento de T (A chave primária, 10 registros): **10** linhas (gab. C) (p. 355–357).
+> - FGV, ALE-RO 2018 → INSERT a partir da junção da tabela com ela mesma (ancestral indireto), executado duas vezes: gab. D (três); tabela em imagem (p. 353–355).
+> - FGV, Niterói 2018 → `C > 5` UNION `C <= 5`: a linha com C nulo não entra em nenhum dos dois; **3** linhas (gab. A) (p. 350–351).
+> - FGV, TCE-RR 2025 → **HAVING** não é função de agregação (SUM, MIN, AVG e COUNT são) (gab. E) (p. 287–288).
+> - FGV, TJ-MS 2024 → `SELECT COUNT(*) AS [Quantidade], Tipo_Processo FROM Processo GROUP BY Tipo_Processo;`: a quantidade de processos **por tipo** (gab. B) (p. 162–164).
+> - **FGV, SEFAZ-PR 2025 (Auditor Fiscal)** → V–V–V: o WHERE filtra antes da agregação; o HAVING filtra os grupos; SUM e AVG não entram no WHERE (gab. E) (p. 294–295).
+> - **FGV, SEFAZ-PR 2025 (Auditor Fiscal)** → departamentos com salário médio acima de um valor: `SELECT departamento, AVG(salario) FROM funcionarios GROUP BY departamento HAVING AVG(salario) > ...` (gab. D) (p. 337–338).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Subconsultas: IN, EXISTS e anti-junção]]: o LEFT JOIN com `IS NULL` é uma das formas de anti-junção.
+> - [[P2 - Fluência de Dados BD#- Álgebra Relacional]]: produto cartesiano e junção são operações da álgebra.
+
+
 
 ## NoSQL
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
@@ -1322,13 +2447,416 @@ Isso significa que não oferecem consultas complexas. Essas consultas simples n�
 > **Como cobrou:** conceito — a certa diz: "Suporte para recuperação de valores por chave com latência muito baixa, adequado a leituras repetitivas."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q75]]
 
+### Conceitos e características
+- [ ] status [dom:: 0] [peso:: 2]
+
+**NoSQL** (*Not Only SQL*) é o conjunto de SGBDs **não relacionais**, que não seguem o modelo de tabelas e SQL e foram feitos para grandes volumes, alta escalabilidade, estruturas flexíveis ou semiestruturadas e alta disponibilidade em ambiente distribuído. <mark>Não substitui o relacional: é alternativa complementar</mark> e pode ser usado junto com ele *(Estratégia RFB · NoSQL, p. 4 e 55)*. O PDF marca incidência **altíssima** neste tópico.
+
+| Critério | NoSQL | SQL (relacional) |
+| --- | --- | --- |
+| Modelo | não relacional | relacional |
+| Armazenamento | diversificado (chave-valor, documentos, colunas, grafos) | tabelas (linhas e colunas) |
+| Esquema | flexível ou ausente (*schemaless*) | fixo e predefinido |
+| Dados mais adequados | semiestruturados ou não estruturados | estruturados |
+| Escalabilidade | em geral <mark>horizontal</mark> | em geral vertical |
+| Exemplos | MongoDB, Cassandra, HBase, Neo4j, Redis, DynamoDB | Oracle, MySQL, PostgreSQL, SQL Server |
+
+*(p. 56)*
+
+- **Escalabilidade vertical:** aumentar os recursos de **um** servidor (RAM, processador, disco); tem limite físico e encarece rápido. **Horizontal:** acrescentar servidores e distribuir a carga entre eles (p. 58).
+- Em geral **não impõem integridade referencial** nem esquema rígido: a validação e a consistência passam para a **aplicação** (p. 57–58).
+- **Não há linguagem de consulta padrão** entre os NoSQL; cada tipo tem a sua (p. 57). Joins entre conjuntos são o ponto fraco.
+- Em geral **não garantem ACID pleno**: privilegiam disponibilidade e desempenho (ver ACID × BASE abaixo).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Big Data]]: volume, velocidade e variedade são o motivo de o NoSQL existir.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
+> - FGV, DATAPREV 2024 → NoSQL é adequado a alta disponibilidade e escalabilidade horizontal; erradas: "segue estritamente ACID", "usa sempre o modelo relacional", "sempre grafos" (gab. C) (p. 88).
+> - FGV, TJ-MS 2024 → o banco que guarda grafos, documentos e chave-valor é o NoSQL (gab. B) (p. 90).
+> - FGV, IBGE 2016 → das características "modelo conhecido a priori e estável", "integridade rigorosa" e "velocidade e escalabilidade preponderantes", só a última favorece NoSQL (gab. E) (p. 99).
+> - FGV, TJ-BA 2015 → só uma afirmativa certa: privilegiam rapidez e disponibilidade em detrimento da consistência; erradas: esquema previamente definido, proibição de linguagem tipo SQL, garantia ACID (gab. A) (p. 99).
+> - FGV, Recife 2014 → certas: em geral não garantem ACID; não exigem esquema prévio; errada: "suportam tabelas relacionais" (gab. C, I e III) (p. 100).
+
+### Distribuição e níveis de consistência
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Recurso | O que faz |
+| --- | --- |
+| **Replicação** | cópias idênticas em vários servidores, para disponibilidade e tolerância a falhas; **síncrona** (atualiza tudo junto) ou **assíncrona** (em segundo plano) |
+| **Particionamento (fragmentação)** | divide os dados em partes menores por algum critério (faixa, categoria) |
+| **Sharding** | <mark>particionamento horizontal</mark>: cada *shard* (servidor) guarda só uma parte dos dados; o conjunto forma o banco |
+| **Hashing consistente** | dados e nós num anel de hash: acrescentar ou retirar nó redistribui pouco |
+| **View materializada** | consulta pré-computada guardada fisicamente, para leitura rápida |
+| **Indexação** | estrutura que acelera busca em campos (documentos JSON, colunas, propriedades de grafo) |
+| **Cache** | dados mais acessados em memória rápida (interno, como no Redis, ou externo) |
+
+*(Estratégia RFB · NoSQL, p. 60)*
+
+**Níveis de consistência:** a **forte** garante que toda leitura receba o valor gravado mais recentemente no sistema (<mark>ou um erro</mark>, se não puder); a **fraca** ou **eventual** tolera atraso na replicação e inconsistência de curto prazo, que converge depois *(p. 79 e 96, nas questões comentadas)*.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices]]: view materializada e índice são os mesmos conceitos do relacional.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
+> - FGV, DATAPREV 2024 → sharding é o particionamento horizontal que distribui os dados entre nós; erradas: timestamps, conciliação de escrita, ausência de esquema (gab. E) (p. 89).
+> - FGV, Câmara dos Deputados 2023 → premissa da coerência forte: toda leitura recebe o valor mais recentemente gravado **no network**, ou um erro; erradas: "no nó de origem", "no nó central" (gab. A) (p. 96).
+> - FGV, São José dos Campos 2024 → só a III certa (consistência forte × fraca); erradas: "estruturas tabulares" e "relacional" como tipo de NoSQL (gab. D) (p. 79).
+
+### ACID × BASE e teorema CAP
+- [ ] status [dom:: 0] [peso:: 2]
+
+| ACID (relacional) | BASE (NoSQL) |
+| --- | --- |
+| **Atomicidade**: tudo ou nada | **Basically Available**: o sistema sempre aceita a requisição, mesmo sem processá-la na hora |
+| **Consistência**: de um estado válido a outro válido | **Soft state**: o estado não precisa ser constante e pode convergir depois |
+| **Isolamento**: transações simultâneas não interferem | **Eventual consistency**: as réplicas <mark>convergem com o tempo</mark> para o mesmo estado |
+| **Durabilidade**: o confirmado persiste mesmo com falha | |
+
+*(Estratégia RFB · NoSQL, p. 63)*
+
+**Teorema CAP** (ou **teorema de Brewer**): num sistema **distribuído** é impossível garantir ao mesmo tempo as três propriedades; <mark>só duas por vez</mark> *(p. 29 e 64)*.
+
+| Letra | Propriedade | Significado |
+| --- | --- | --- |
+| **C** | *Consistency* (consistência) | todos os clientes veem o mesmo dado, o mais recente, em qualquer nó; a gravação só é "bem-sucedida" depois de replicada |
+| **A** | *Availability* (disponibilidade) | toda requisição recebe resposta, mesmo com nós fora do ar (pode não ser a mais atual) |
+| **P** | *Partition tolerance* (tolerância a partição) | o sistema continua funcionando mesmo com falha de comunicação entre nós |
+
+*(p. 65)*
+
+| Tipo | Garante | Sacrifica | Exemplos do PDF |
+| --- | --- | --- | --- |
+| **CP** | consistência + partição | disponibilidade: o nó inconsistente fica fora até a partição acabar | MongoDB (em certas configurações), Redis |
+| **AP** | disponibilidade + partição | consistência: nós isolados podem devolver dado velho; ressincroniza depois | Cassandra, DynamoDB |
+| **CA** | consistência + disponibilidade | tolerância a partição; <mark>não é viável em ambiente distribuído real</mark> | — |
+
+*(p. 30–32)* Como a partição de rede não se evita, na prática a escolha é **entre C e A quando P acontece**. Em geral os NoSQL <mark>enfraquecem a consistência</mark> (consistência eventual) para manter disponibilidade e tolerância a partição (p. 32–33). O PDF marca incidência **baixa**, mas a RFB cobrou em 2023.
+
+> [!tip]- Lupa: o que a banca troca no CAP
+> **A ideia em uma frase:** CAP = Consistency, Availability, Partition tolerance; com a rede partida, escolhe-se entre C e A.
+> **O passo a passo:** 1) confira as três palavras da sigla; 2) se aparecer atomicidade, durabilidade, persistência, completude, concorrência, cache ou performance, a alternativa é falsa, porque isso é ACID ou outra coisa; 3) confira a definição de cada letra: P é **continuar operando** apesar da falha de comunicação, não "parar de operar com consistência"; 4) em "o NoSQL costuma abrir mão de...", a resposta é consistência.
+> **O erro clássico:** ler o "A" do CAP como Atomicidade. O "A" do ACID é atomicidade; o "A" do CAP é disponibilidade (*availability*).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Transações (Locks, ACID, etc.)]]: o ACID das transações relacionais, que o BASE relaxa.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q79 (gab. C · definitivo)
+> **Trecho usado:** "**Teorema CAP** (ou **teorema de Brewer**): num sistema **distribuído** é impossível garantir ao mesmo tempo as três propriedades" + a tabela C (*Consistency*), A (*Availability*), P (*Partition tolerance*)
+> **Como cobrou:** conceito — pediu os três requerimentos; a certa é "(C) Consistency, Availability e Partition Tolerance"; as erradas trocam termos por *Atomic transactions*, *Persistency*, *Concurrency* e *Caching*.
+> **Lastro:** Estratégia RFB · NoSQL, p. 29 e 64–65 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q79]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
+> - **FGV, RFB 2023 (AFRFB) → CAP = Consistency, Availability e Partition Tolerance (gab. C) (p. 93).**
+> - **FGV, SEFAZ-AM 2022 → só a I certa (consistência = dados mais atualizados); erradas: "atomicidade" e "performance" como propriedades do CAP (gab. A) (p. 97).**
+> - FGV, ALESC 2024 → muitos NoSQL relaxam a consistência; as outras duas propriedades são disponibilidade e tolerância a partições (gab. A) (p. 87).
+> - FGV, TRF-1 2024 → a propriedade presente em bancos para grandes volumes é ser eventualmente consistente (gab. E) (p. 88).
+> - FGV, TJ-RJ 2024 → F–F–F: a sigla não é Completeness/Atomicity; atomicidade não é propriedade do CAP; tolerância a partição é **continuar** operando (gab. E) (p. 90).
+> - FGV, PROCEMPA 2014 → CAP = Consistency, Availability, Partition tolerance (gab. C) (p. 101).
+
+### Os quatro modelos e quando usar cada um
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Modelo | Como guarda | Forte em | Fraco em | Exemplos |
+| --- | --- | --- | --- | --- |
+| **Chave-valor** | pares chave → valor, como uma **tabela hash**; o valor pode ser qualquer coisa | acesso muito rápido pela chave exata: cache, sessão, carrinho | consulta por valor, filtro, relacionamento; sem ACID e sem integridade referencial | Redis, Voldemort, BerkeleyDB |
+| **Colunar** (família de colunas) | dados guardados <mark>por atributo</mark>, não por registro | ler um subconjunto (todos os valores de uma coluna); Big Data, análise | recuperar o registro inteiro, que exige ir a várias colunas | Cassandra, HBase, BigTable |
+| **Documento** | documentos autocontidos em **JSON, BSON ou XML**, com identificador único, agrupados em coleções | <mark>schemaless</mark>: documentos da mesma coleção podem ter campos diferentes; aninhamento e listas; aplicações web, APIs, consultas dinâmicas | relacionamentos complexos entre documentos | MongoDB, CouchDB, Riak |
+| **Grafo** | **nós** (instâncias), **arestas** (relacionamentos) e **propriedades** em ambos, com rótulos | percorrer relacionamentos: redes sociais, recomendação, fraude, genealogia | — (é o que mais se distancia dos outros) | Neo4j, AllegroGraph, Virtuoso |
+
+*(Estratégia RFB · NoSQL, p. 35–50 e 66–71)*
+
+- **Chave-valor:** é o modelo mais simples; não há linguagem padrão, só inserir, ler e remover pela chave; o relacionamento fica na aplicação (p. 35–37).
+- **Documento:** o JSON permite campo multivalorado (lista) e documento aninhado; o **JSONPath** seleciona e extrai dados de um JSON (p. 44–45).
+- **Grafo:** os nós correspondem às **linhas** (tuplas) do relacional, não às colunas; as chaves de acesso aos nós são geradas pelo sistema; há dois modelos principais, o **RDF** (triplas sujeito–predicado–objeto, Web Semântica) e o **LPG** (*Labeled Property Graph*, nós e arestas com rótulos e propriedades) (p. 48–50).
+
+> [!tip]- Lupa: o cenário decide o modelo
+> **A ideia em uma frase:** a FGV descreve um sistema e pergunta o modelo; a palavra-chave do cenário aponta a resposta.
+> **O passo a passo:** 1) "relações", "conexões", "caminhos", "rede", "muitos-para-muitos", "rastreabilidade entre..." → **grafo**; 2) "JSON", "perfil com campos variados", "estrutura hierárquica", "registro autocontido" → **documento**; 3) "acesso pela chave", "cache", "sessão", "velocidade de leitura e escrita" → **chave-valor**; 4) "análise de grandes volumes por atributo", "Big Data analítico" → **colunar**; 5) nos nomes: Cassandra é colunar, MongoDB é documento, Neo4j é grafo, Redis é chave-valor.
+> **O erro clássico:** trocar os SGBDs de modelo (Cassandra "orientado a grafos", Neo4j "família de colunas") ou dizer que documentos escalam "verticalmente".
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#JSON]] e [[P2 - Fluência de Dados CD#XML]]: os formatos do modelo de documentos.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
+> - **FGV, RFB 2023 (cargo não indicado no PDF) → o *store* que privilegia velocidade de leitura e escrita, sem esquema prévio, é o *Key Value* (gab. B) (p. 92).**
+> - **FGV, SEFAZ-RS 2025 → F–F–V: Cassandra não é grafo nem ACID pleno; Neo4j não é colunar; MongoDB guarda documentos (gab. E) (p. 77). ⚠️ O PDF discorda do item III (MongoDB não armazena XML nativamente) e acha que cabia recurso; vale o gabarito oficial.**
+> - FGV, TCE-RR 2025 → o modelo que guarda JSON e XML sem esquema rígido é o de documentos (gab. A) (p. 73).
+> - FGV, TCE-RR 2025 → Cassandra (colunas) e MongoDB (documentos) (gab. B) (p. 76).
+> - FGV, TCE-PE 2025 → grafo para relações entre servidores, empresas e licitações: eficiência em **travessias e consultas de caminhos**; errada: "ACID completo em escrita distribuída" (gab. E) (p. 73).
+> - FGV, TCE-PE 2025 → perfis de servidores = documento; análise de relacionamentos = grafo (gab. E) (p. 74).
+> - FGV, TCE-PE 2025 → relações numerosas e complexas, muitos-para-muitos = grafos (gab. B) (p. 75).
+> - FGV, DPE-RO 2025 → documentos são autoexplicativos, com atributos e tipos diferentes (gab. C) (p. 77).
+> - FGV, MPU 2025 → rede de promotores, juízes, réus e advogados = grafo (gab. D) (p. 78).
+> - FGV, TCE-PA 2024 → F–F–F: nós correspondem às linhas, não às colunas; grafo não usa chave estrangeira; grafo aguenta grande volume (gab. E) (p. 80).
+> - FGV, TJ-MT 2024 → banco de documentos guarda JSON, BSON ou XML com estrutura flexível (gab. E) (p. 81).
+> - FGV, TCE-PA 2024 → V–F–F: documentos usam JSON/BSON; escalam **horizontalmente**; não usam normalização para evitar redundância (gab. C) (p. 81).
+> - FGV, Macaé 2024 → documental para dados hierárquicos e complexos (gab. D) (p. 83).
+> - FGV, TRF-1 2024 → esquema definido *a posteriori*, conforme o dado chega: orientado a grafo (gab. E) (p. 84). ⚠️ Documento também seria natural; vale o gabarito oficial.
+> - FGV, CVM 2024 → rastreabilidade entre documentos: modelo sem esquema que guarda as associações direta e explicitamente (grafo) (gab. E) (p. 85).
+> - FGV, Belo Horizonte 2024 → grafos: V–F–F; manipulação por caminhos e adjacência é V; "não suporta restrição de integridade" e "não precisa de índice" são F (gab. B) (p. 85).
+> - FGV, Belo Horizonte 2024 → documentos: certas II (livres de esquema, validação na aplicação) e III (pares atributo-valor aninhados, sem integridade referencial); errada I ("não podem ser multimídia") (gab. D) (p. 86).
+> - FGV, TJ-SE 2023 → schemaless com entidades em nós e relacionamentos em arestas = grafo (gab. A) (p. 91).
+> - FGV, TJ-RN 2023 → figura com nós, arestas e propriedades = grafo (gab. B) (p. 93).
+> - FGV, TJ-RN 2023 → dataset ilustrado com nós e arestas rotuladas = grafo (gab. A) (p. 94).
+> - FGV, BBTS 2023 → `{titulo, corpo, categoria, vistas, assuntos: [...]}` é um documento (gab. A) (p. 95).
+> - FGV, IBGE 2017 → vértices e arestas com propriedades = grafo (gab. C) (p. 98).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
+> - FGV, MPU 2025 → descobrir padrões nas relações entre promotores, juízes, réus e advogados (uma "rede social") = NoSQL orientado a grafos, com nós e arestas (gab. D) (p. 89).
+> - FGV, INPE 2024 → relação certa entre SGBD e tipo: Neo4j, grafos; erradas: Cassandra de documentos, HBase chave-valor, MongoDB colunar, Redis de documentos (gab. D) (p. 97–98).
+
+### Orientação a agregados
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Agregado** é a unidade lógica de dados <mark>lida e gravada como um todo</mark> (ex.: o pedido com cliente, itens e endereço num único documento). A classificação, popularizada por **Martin Fowler**, não é um quinto tipo: agrupa os modelos que trabalham assim *(Estratégia RFB · NoSQL, p. 53–54)*.
+
+- **São orientados a agregados:** chave-valor (o agregado é o valor), documento (o documento inteiro) e colunar (a linha ou família de colunas).
+- **Não é:** o **grafo**, porque o valor dele está em atravessar relacionamentos, sem fronteira rígida de agregado.
+- Vantagens: menos joins, leitura em bloco, particionamento fácil entre servidores (escala horizontal), modelagem flexível. O PDF marca incidência **baixíssima**.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]]: o join que o agregado evita, porque guarda junto o que o relacional espalha em tabelas.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
+> - FGV, Macaé 2024 → orientação a agregados = guardar juntos os dados relacionados, em documentos ou coleções; errada: "normalizar em várias tabelas" e "exclusivo do relacional" (gab. C) (p. 82).
+
+
 
 ## Python
 
+### Características, sintaxe e operadores
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Lógica de programação:** algoritmo é um conjunto predeterminado e bem definido de passos, em número **finito**, para resolver um problema; pode ser representado em linguagem natural, pseudocódigo, fluxograma ou linguagem de programação. Etapas do programa: entender o problema (entrada, processamento, saída), descrever a solução (fluxograma ou português estruturado) e codificar *(Estratégia RFB · Python, p. 4–17 e 106)*.
+
+| Característica | O que significa |
+| --- | --- |
+| **Alto nível** | perto da linguagem humana, longe do código de máquina |
+| **Interpretada** | o interpretador executa o código-fonte linha a linha; pode compilar para *bytecode* portável |
+| **Multiparadigma** | imperativo, procedural, funcional e orientado a objetos (tudo é objeto) |
+| **Case-sensitive** | `nome`, `Nome` e `NOME` são variáveis diferentes |
+| **Tipagem dinâmica** | o tipo é inferido do valor (*duck typing*) |
+
+*(p. 18–20, 107–108 e 122)* O bloco é delimitado pela **indentação**; o ponto e vírgula é opcional (p. 108).
+
+| Grupo | Operadores |
+| --- | --- |
+| Aritméticos | `+ - * /`, `//` (divisão com piso: `25 // 4` = 6), `**` (potência), `%` (resto: `30 % 7` = 2) |
+| Atribuição | `=`, `+=`, `-=`, `*=`, `/=` |
+| Comparação | `== != > < >= <=`; <mark>diferente é `!=`, nunca `<>`</mark> |
+| Lógicos | `and`, `or`, `not` |
+| Associação | `in`, `not in` |
+
+*(p. 109–110)*
+
+- **Nomes de variável:** começam com letra ou `_`, nunca com número; só letras, números e `_` (`nome-variavel`, `nome variavel` e `nome#variavel` são inválidos) (p. 112).
+- **Comentários:** `#` numa linha; três aspas simples ou três aspas duplas em várias (p. 40 e 111).
+
+> [!tip]- Lupa: os operadores que a banca troca entre Python e R
+> **A ideia em uma frase:** as duas linguagens usam símbolos parecidos para coisas diferentes, e a FGV põe o símbolo da outra na alternativa errada.
+> **O passo a passo:** 1) potência: Python `**`; R `^` ou `**`; 2) resto: Python `%`; R `%%`; 3) divisão inteira: Python `//`; R `%/%`; 4) atribuição: Python só `=`; R `<-`, `=` ou `->`; 5) índice: Python começa em 0; R em 1.
+> **O erro clássico:** marcar `^` ou `mod` como operador do Python, ou `<>` como "diferente".
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Fundamentos: atribuição, operadores e variáveis]]: os mesmos operadores no R.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 6)
+> - FGV, MP-AL 2018 → exponenciação, comparação de igualdade e resto no Python: `**`, `==` e `%` (gab. B) (p. 27).
+> - FGV, TJ-RJ 2024 → as três etapas estão certas: estudar o enunciado (entrada, processamento, saída), descrever a solução em fluxograma ou português estruturado e codificar o algoritmo (gab. A) (p. 17).
+
+### Tipos e coleções: lista, tupla, set e dicionário
+- [ ] status [dom:: 0] [peso:: 2]
+
+Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia RFB · Python, p. 113)*.
+
+| Critério | Lista `list` | Tupla `tuple` | Conjunto `set` | Dicionário `dict` |
+| --- | --- | --- | --- | --- |
+| Delimitador | `[ ]` | `( )` | `{ }` | `{chave: valor}` |
+| Ordenada | sim | sim | <mark>não</mark> | sim (desde o Python 3.7) |
+| Mutável | sim | <mark>não</mark> | sim | sim |
+| Duplicatas | permite | permite | não | não (chaves únicas) |
+| Indexação | por inteiro | por inteiro | não indexada | pela chave |
+
+*(p. 53–70, 114 e 122)*
+
+- **Índice começa em 0**; o negativo conta do fim (`S[-1]` é o último). **Fatiamento** `S[início:fim:passo]`: `S[::-1]` devolve a sequência invertida (p. 53–62; questão TCU 2022, p. 120).
+- **Matriz** em Python é lista de listas: `[[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]` é bidimensional, 3 × 4 = 12 elementos (p. 119).
+- `len()` dá o tamanho (p. 63).
+
+> [!tip]- Lupa: qual coleção o enunciado descreve
+> **A ideia em uma frase:** três perguntas resolvem: muda? tem ordem? aceita repetido?
+> **O passo a passo:** 1) imutável → **tupla**; 2) sem ordem e sem repetição → **set**; 3) acesso por chave → **dicionário**; 4) ordenada, mutável, com repetição → **lista**.
+> **O erro clássico:** dizer que o set é indexável ou que a tupla aceita `append`; ou pôr a ordem do dicionário como "não garantida" (era assim antes da versão 3.7).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Vetores, c() e indexação]]: no R o vetor é homogêneo e o índice começa em 1.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 6)
+> - FGV, SEDUC-SP 2024 → `mat = [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]` é matriz bidimensional de 12 elementos (gab. D) (p. 119).
+
+### Funções, lambda, controle de fluxo e iteradores
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Função:** `def nome(argumentos):` e bloco indentado; `return` devolve o valor (p. 111).
+- **`lambda`:** função **anônima** de uma linha, sem `def` e sem `return` (o retorno é implícito): `s = lambda x, y: x + y`; aplicada direto, `(lambda x: x + 1)(5)` dá 6 *(Estratégia RFB · Python, p. 37–38)*.
+- **Decisão:** `if` / `elif` / `else`. **Repetição:** `while condição:` e `for variável in coleção:`, com `range(início, fim)` (o fim fica de fora) (p. 60 e 115–116).
+- **`break`** encerra o laço; **`continue`** interrompe só a iteração atual e volta ao teste (p. 116).
+- **Exceções:** `try:` / `except ZeroDivisionError:` captura a divisão por zero (p. 35).
+- **Gerador:** a função com `yield` devolve uma série de valores, um por vez, a cada pedido do `for` (questão TCU 2022, p. 120).
+- **Protocolo de iteração:** o objeto iterável tem `__iter__()`, chamado por `iter(obj)`, que devolve o iterador; cada `next(iterador)` chama `__next__()` e devolve o próximo valor *(documentação oficial do Python, glossário "iterator" e tipos iteradores; o PDF não trata do tema)*.
+
+> [!tip]- Lupa: como rastrear um iterador ou gerador
+> **A ideia em uma frase:** faça uma tabela com o estado antes e depois de cada `next`, e anote o que é **devolvido**, não o que foi guardado.
+> **O passo a passo:** 1) veja o que `__iter__` (ou o início da função) inicializa; 2) a cada `next`, guarde o valor a devolver, depois atualize o estado; 3) conte as chamadas (`range(5)` = 5 `next`); 4) responda a posição pedida (o "quarto número").
+> **O erro clássico:** devolver o valor já atualizado. Na Q78, `__next__` devolve `y` (o valor antigo) e só depois reduz `x` à metade: sai 128, 64, 32, 16, 8.
+
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q78 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Python: iterador com __iter__/__next__; a certa é "(C) 16"
-> **Lastro:** PDF p. 19 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q78]]
+> **Trecho usado:** `iter()` chama `__iter__` (que põe `x = 128`); cada `next()` chama `__next__`, que devolve o valor atual e depois aplica `x - int(x/2)`.
+> **Como cobrou:** quarto número exibido por `for k in range(5): print(next(xpto))`; a sequência é 128, 64, 32, 16, 8, e a certa é a C (16).
+> **Lastro:** documentação oficial do Python (protocolo de iteração); PDF p. 37–38 (`lambda`) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q78]]
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Funções, laços e recursão]]: a mesma técnica de rastrear chamadas, no R.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 6)
+> - FGV, TCU 2022 → `xpto(S)` faz `yield` dos elementos de índice par; chamado com `S[::-1]` (lista invertida 6, 5, 4, 3, 2, 1) imprime 6, 4, 2 (gab. C) (p. 120).
+
+### Arquivos e f-string
+- [ ] status [dom:: 0] [peso:: 2]
+
+`open(nome, modo)` abre ou cria o arquivo; `write()` grava; `close()` fecha *(Estratégia RFB · Python, p. 83–92 e 117)*.
+
+| Modo | Faz | Se o arquivo não existe |
+| --- | --- | --- |
+| `'r'` (padrão) | lê do início, sem truncar | erro |
+| `'w'` | <mark>trunca</mark> e escreve do início | cria |
+| `'a'` | acrescenta no fim, sem truncar | cria |
+| `'x'` | cria o arquivo | se **existir**, dá erro |
+| `'r+'` | lê e escreve do início, sem truncar | erro |
+| `'w+'` | trunca, escreve e lê | cria |
+| `'a+'` | acrescenta no fim e lê | cria |
+
+*(p. 117)*
+
+- **f-string:** a string com prefixo `f` interpola expressões entre chaves: `print(f"Nome: {nome}")` (p. 94–95).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 6)
+> - FGV, ALE-RO 2018 → cria um arquivo novo com uma linha: `f = open("teste.txt", "w")`, `f.write("Linha de teste\n")`, `f.close()` (gab. A) (p. 91–92).
+
+## Linguagem R
+
+Linguagem especializada em **estatística** e gráficos (criada em 1993 para isso), diferente das de propósito geral como o Python *(Estratégia RFB · Linguagem R, p. 3 e 184)*. Diferencia maiúsculas de minúsculas e comenta com `#`.
+
+### Fundamentos: atribuição, operadores e variáveis
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Grupo | Operadores | Detalhe que a banca troca |
+| --- | --- | --- |
+| Atribuição | `x <- 5`, `x = 5`, `5 -> x` | `=` atribui; <mark>`==` compara</mark> |
+| Aritméticos | `+ - * /`, `^` ou `**`, `%%` (resto), `%/%` (divisão inteira) | `10 %% 3` = 1; `10 %/% 3` = 3 |
+| Relacionais | `> < >= <= == !=` | devolvem `TRUE` ou `FALSE` |
+| Lógicos | `&`, `\|`, `!`, `&&`, `\|\|` | `&` e `\|` avaliam elemento a elemento; `&&` e `\|\|`, só o primeiro elemento |
+
+*(p. 169–170)*
+
+- **Nomes de variável:** letras, números, ponto e sublinhado; começam com letra ou com ponto seguido de letra, nunca com número (`1nota` é inválido); palavras reservadas (`if`, `else`, `TRUE`, `FALSE`, `for`) não servem (p. 170–171).
+- **Escopo:** a variável **global** é definida fora de qualquer função e vale em todo o código; a **local** nasce dentro da função e deixa de existir quando ela termina (p. 171).
+- **Funções genéricas:** `print()` exibe; `ls()` lista os objetos do ambiente; `class()` dá a classe (`"numeric"`, `"character"`, `"logical"`...); `xor()` é o OU exclusivo (p. 172).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Python]]: a outra linguagem cobrada; em Python a atribuição é só `=` e o índice começa em 0.
+
+### Vetores, c() e indexação
+- [ ] status [dom:: 0] [peso:: 2]
+
+O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos faz o R <mark>converter tudo para o tipo mais inclusivo</mark> (por exemplo, caractere) *(Estratégia RFB · Linguagem R, p. 27)*.
+
+- **Criação:** `c()` (de *concatenar*): `notas <- c(7, 8, 6, 10)`; `c()` sozinho cria o vetor vazio (p. 28–29). `5:8` gera a sequência 5, 6, 7, 8; `seq()` controla passo (`by`) ou tamanho (`length.out`); `rep()` repete; `rev()` inverte; `sort()` ordena (p. 173).
+- **Indexação:** entre colchetes e <mark>a partir de 1</mark> (não de 0): `notas[1]` é 7 (p. 29). Dentro dos colchetes pode ir um vetor de posições: `x[c(1, 3)]` devolve o 1º e o 3º elementos.
+- **Operações vetorizadas:** `x + y` soma elemento a elemento; `sum()` e `mean()` operam sobre o vetor inteiro (p. 27–29).
+- **NA** (*Not Available*): valor ausente ou indefinido; reatribuir a variável descarta o vetor anterior (p. 36).
+- **`grep(padrão, x)`** devolve as **posições** dos elementos de `x` que contêm o padrão; por isso `x[grep(padrão, x)]` devolve os próprios elementos *(documentação oficial do R, `?grep`; o PDF não trata do `grep`)*.
+
+> [!tip]- Lupa: ler código R como a FGV cobra
+> **A ideia em uma frase:** as alternativas erradas misturam sintaxe de Python ou de outra linguagem num código que se diz R; quem conhece quatro marcas do R elimina quase tudo.
+> **O passo a passo:** 1) função se define com `nome <- function(args) { }`, nunca com `def`; 2) vetor se cria com `c(...)`, não com `[...]` nem com `a(...)`; 3) argumento não leva tipo (`lista:list` é Python com anotação, não R); 4) colchetes servem para **indexar**, a partir de 1, e aceitam um vetor de posições, como o que o `grep` devolve.
+> **O erro clássico:** ver `function` e `return` e aceitar a alternativa sem conferir como o vetor foi criado; na Q76 de 2023, a C só difere da certa no `["manga", ...]`.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q76 (gab. D · definitivo)
+> **Trecho usado:** vetor com `c(...)`, função com `function`, `lista[grep(palavra, lista)]` filtra os elementos que contêm a palavra.
+> **Como cobrou:** qual código exibe "manga" "banana" "laranja"; a certa é a D: `search_string <- function(lista, palavra){ return(lista[grep(palavra, lista)]) }` e `palavras <- c("manga", "banana", "pera", "laranja")`; a C erra só no `[...]`, a A, a B e a E misturam `def`, tipos e `list of`.
+> **Lastro:** PDF p. 28–29; `?grep` · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q76]]
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Python]]: a Q78 da mesma prova cobrou leitura de código Python.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 8)
+> - FGV, TCE-ES 2022 → `x <- c(4, NA)`, depois `x <- 2`, depois `x^2`: a saída é `[1] 4`, porque a reatribuição descarta o vetor (gab. B) (p. 36).
+
+### Matrizes, arrays e data frames
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Estrutura | Dimensões | Tipos | Acesso |
+| --- | --- | --- | --- |
+| Vetor | 1 | homogêneo | `x[i]` |
+| **Matriz** | 2 (linhas × colunas) | homogêneo | `m[linha, coluna]` |
+| **Array** | n (ex.: linhas, colunas, camadas) | homogêneo | `a[l, c, camada]` |
+| **Data frame** | 2 | <mark>cada coluna com seu tipo</mark> | `df[linha, coluna]` ou `df$coluna` |
+
+*(Estratégia RFB · Linguagem R, p. 54, 88–92)*
+
+- `matrix(vetor, nrow, ncol)` <mark>preenche por coluna</mark> por padrão; `array(1:24, dim = c(4, 3, 2))` também preenche coluna a coluna, camada a camada (p. 88–89).
+- `dim()` dá ou define as dimensões; `as.matrix()` transforma o vetor numa matriz de **uma coluna**; `is.matrix()` testa; `t()` transpõe; `diag()` cria matriz diagonal ou extrai a diagonal; `det()` dá o determinante; `cbind()` junta por colunas e `rbind()` por linhas (p. 174, 187).
+- `data.frame()` cria a tabela; `order()` devolve os **índices** da ordenação, não os valores; `aggregate(x, by, FUN)` aplica uma função por grupo (p. 175).
+
+> [!tip]- Lupa: matriz se preenche por coluna
+> **A ideia em uma frase:** o vetor desce pela 1ª coluna, depois pela 2ª, e assim por diante, salvo `byrow = TRUE`.
+> **O passo a passo:** 1) escreva o vetor em ordem; 2) encha a coluna 1 de cima para baixo com os primeiros `nrow` valores; 3) siga para a próxima coluna; 4) só então leia o índice pedido (`m[l, c]` ou `diag()`).
+> **O erro clássico:** preencher por linha; em `matrix(16:1, 4, 4)` a diagonal é 16, 11, 6, 1, e não 16, 15, 14, 13.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 8)
+> - FGV, TCE-ES 2022 → `mat <- matrix(c(16:1), ncol = 4, nrow = 4)` e `diag(mat)[1:3]`: saída `[1] 16 11 6` (gab. A) (p. 81).
+> - FGV, MP-SC 2022 → `array(c(1:24), dim = c(4, 3, 2))`, elemento da 3ª linha, 2ª coluna, 1ª camada = 7 (gab. B) (p. 88–89).
+> - FGV, AL-PR 2024 → `a.x <- c(1,2,5:8)`, `as.matrix`, `dim` e `is.matrix`: saída `[1] 6 1` e `[1] TRUE` (gab. D) (p. 187–188).
+
+### Funções, laços e recursão
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Função:** `nome_funcao <- function(argumentos) { bloco; retorno }`; o `return` é opcional (p. 19–20).
+- **`for (variável in sequência) { }`:** percorre a sequência, como `for (i in 1:100)` (p. 154).
+- **`while (condição) { }`:** repete enquanto a condição for verdadeira e <mark>pode não executar nenhuma vez</mark> (p. 158).
+- **`repeat { }`:** executa ao menos uma vez e só para com `break`; sem ele, laço infinito (p. 156–157).
+- **`break`** encerra o laço; **`next`** pula para a próxima iteração (p. 155–157).
+- **Recursão:** a função chama a si mesma com um argumento menor até a condição de parada.
+
+> [!tip]- Lupa: em que ordem a recursão imprime
+> **A ideia em uma frase:** se o `print` vem **depois** da chamada recursiva, nada sai na descida; tudo sai na volta, do caso mais simples para o mais complexo.
+> **O passo a passo:** 1) desça as chamadas até a condição de parada e anote o valor que ela devolve; 2) suba calculando cada nível com o valor que veio de baixo; 3) a ordem dos `print` é a da subida.
+> **O erro clássico:** listar na ordem da descida (do maior para o menor) ou esquecer o nível da primeira chamada.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 8)
+> - **FGV, Receita Federal 2023 → função recursiva `lista(param)` que devolve 0 quando `param <= -3`, senão soma `param` ao retorno de `lista(param - 3)` e imprime; `lista(15)` exibe 0, 3, 9, 18, 30, 45 (gab. D) (p. 198–199). O código é imagem no PDF, descrito pelo comentário; não está nas provas de AFRFB do cofre, então o cargo não foi conferido.**
+> - FGV, SMPOG Belo Horizonte 2023 → `xpto(k)` soma `k` ao retorno de `xpto(k - 2)` e imprime; `xpto(7)` exibe 1 4 9 16 (gab. B) (p. 190–191).
+
+### Gráficos, estatística e pacotes
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Gráficos do R base** (sem pacote): `barplot` (barras), `pie` (pizza), `plot` (dispersão, genérica), `boxplot` (mediana, quartis, outliers), `hist` (frequência por intervalo), além de `coplot`, `curve`, `dotplot`, `mosaicplot`, `pairs`, `qqnorm`, `stem` *(Estratégia RFB · Linguagem R, p. 109, 177)*.
+- **Argumentos do `plot`:** `type = "l"` liga por linha; `type = "b"` mostra pontos e linhas; `pch` escolhe o símbolo; `cex` o tamanho; `col` a cor; `main` o título (p. 117–120).
+- **`ggplot2`:** pacote com as funções `geom_` (`geom_boxplot()`, `geom_histogram()`...), mais personalizável que o R base (p. 109–110).
+- **Estatística:** `sum`, `mean`, `median`, `min`, `max`, `var` (variância amostral), `sd` (desvio padrão); `cor()` dá a correlação de −1 a +1 (Pearson, Kendall ou Spearman); `lm()` ajusta a regressão linear e `predict()` prevê com ela (p. 176, 179–180).
+- **Pacote × biblioteca:** o **pacote** é a coleção de funções, dados e documentação que estende o R; a **biblioteca** é o local onde os pacotes ficam instalados. `install.packages()` baixa do CRAN; `library()` carrega o pacote já instalado (p. 178, 180).
+- **Diretório e arquivos:** `getwd()` e `setwd()`; `write.csv()` (vírgula) × `write.csv2()` (ponto e vírgula, para países com vírgula decimal); `head()` mostra as 6 primeiras linhas (p. 178).
+- **Python × R** (questão EPE): o Python tem estilo mais padronizado e se integra a aplicações web e à produção; o R é forte em análise estatística isolada (*standalone*); só o R nasceu para análise de dados (p. 184).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#- Ferramentas de BI e Visualização de Dados]]: escolha do gráfico conforme a pergunta.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 8)
+> - FGV, TCE-ES 2023 → gráfico com triângulos em (1,3), (2,2), (3,3) = `plot(c(1, 2, 3), c(3, 2, 3), cex=2, pch=24)` (gab. E) (p. 117).
+> - FGV, TJ-SE 2023 → correlação linear entre dois atributos se vê no *scatter plot* (gab. E) (p. 120).
+> - FGV, EPE 2024 → Python × R: certas a I (Python mais padronizado) e a II (Python em web e produção, R *standalone*); errada a III, porque o Python não nasceu para análise de dados (gab. B) (p. 184).
 
 
 

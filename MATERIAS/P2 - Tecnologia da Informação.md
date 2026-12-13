@@ -171,6 +171,18 @@ Os pilares fundamentais da Segurança da Informação são frequentemente lembra
 
 ⚠️ Na FCC TRF-4 2014, a garantia de que os remetentes ou autores identificados numa comunicação são exatamente os mencionados era **autenticidade**. Na FCC TCE-RS 2014, criptografar para proteger contra acesso não autorizado garante **confidencialidade**, não confiabilidade nem irretratabilidade. *(p. 11-12, 17)*
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 1: princípios)
+> - **FGV, SEFAZ-RJ 2011 → permitir que alguns usuários acessem a informação e impedir que outros, não autorizados, a vejam = confidencialidade (gab. C) (p. 139).**
+> - FGV, Câmara dos Deputados 2023 → estratégia para preservar a confidencialidade dos dados que trafegam na internet = criptografia; backup e redundância são disponibilidade (gab. E) (p. 98).
+> - FGV, TCE-TO 2022 → conferir se o arquivo recebido confere com o transmitido pelo emissor = integridade (gab. A) (p. 100).
+> - FGV, TJDFT 2022 → a corretora prova, por registros de auditoria e garantia de identidade, que foi o cliente quem operou = irretratabilidade (não repúdio) (gab. E) (p. 105).
+> - FGV, SUS-AM 2014 → certificado digital que impede o autor de recusar a autoria = não repúdio (gab. B) (p. 130).
+> - FGV, Senado 2011 → fatores garantidos pela certificação digital: só o titular pode ter feito (não repúdio) e a mensagem não foi alterada (integridade) (gab. B) (p. 139).
+> - FGV, Niterói 2015 → na lista de atributos, o que não é atributo básico da segurança = presteza (gab. A) (p. 118).
+> - FGV, DPE-RO 2015 → só a III certa: segurança envolve aspectos tecnológicos, físicos e humanos; erradas: confidencialidade é "a dimensão mais importante" e contratação e demissão não afetam a segurança (gab. C) (p. 126).
+> - FGV, CGE-MA 2013 → só a I certa (autenticidade); erradas as definições trocadas, como a "confidencialidade" que impede alteração (é integridade) (gab. A) (p. 128).
+> - FGV, TJ-AM 2013 → V (integridade: informação correta e não corrompida), V (autenticação: o usuário é quem alega ser), F (aderência à legislação é conformidade, não confidencialidade) (gab. D) (p. 136).
+
 #### 2. Principais Temas Cobrados em Concursos
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
 
@@ -296,6 +308,23 @@ Boas práticas de senha: <mark class="prova" style="background:rgba(0,170,170,0.
 > **Passo a passo:** digitar o CPF no site do banco é identificação; digitar a senha ou o código do celular é autenticação; poder consultar o saldo, mas não aprovar empréstimo, é autorização. Exemplo ilustrativo (sem lastro).
 > **Erro clássico:** tratar autorização como sinônimo de autenticação, ou dar à autorização a definição de outro princípio (FCC, MP-MA 2013).
 
+**Complementos do curso RFB: autenticação** *(Estratégia RFB · Segurança da informação aplicada, p. 103, 108, 112 e 140–141)*
+
+- **Verificação em duas etapas:** depois da senha, um segundo passo. O **código de verificação** gerado por aplicativo autenticador no celular é diferente do **token gerador de senhas** (dispositivo físico), do cartão de segurança e do dispositivo confiável (p. 103 e 111).
+- O **controle de acesso físico** é a primeira barreira; biometria é procedimento típico dele (p. 108 e 134).
+- Biometria por **minúcias** (características de Galton) = reconhecimento da **impressão digital** (p. 112).
+- Ordem do acesso a um recurso: **identificação → autenticação → autorização → auditoria**; autenticação = validação do usuário (p. 140–141).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 1: autenticação e controle de acesso)
+> - FGV, MP-GO 2022 → aplicativo autenticador instalado no celular = verificação em duas etapas por código de verificação (gab. A) (p. 103).
+> - FGV, IBGE 2017 → além da senha, um dispositivo ou método aprovado para liberar o acesso = verificação em duas etapas (gab. C) (p. 111).
+> - FGV, ALE-RO 2018 → a primeira barreira de segurança é o controle de acesso físico (gab. B) (p. 108).
+> - FGV, DPE-RJ 2014 → procedimento normalmente usado no controle de acesso físico = biometria (gab. C) (p. 134).
+> - FGV, SEPOG-RO 2017 → posição das minúcias (características de Galton) = impressão digital (gab. A) (p. 112).
+> - FGV, DPE-RJ 2014 → fortalece a senha: letras, números e símbolos do teclado (gab. C) (p. 135).
+> - FGV, FIOCRUZ 2010 → ordem dos procedimentos lógicos: identificação, autenticação, autorização e auditoria (gab. B) (p. 140).
+> - FGV, FIOCRUZ 2010 → autenticação consiste em validação de usuário (gab. C) (p. 141).
+
 ##### Classificação de Dados
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -311,6 +340,16 @@ A **classificação de dados** identifica, categoriza e rotula informações con
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.|CD: Governança de Dados]]: a classificação é instrumento de governança da informação, com os papéis de dono e de custodiante.
 > - [[P2 - Tecnologia da Informação#Conceitos de Governança de TI]]: o "proprietário do ativo" define a classificação e a criticidade dos ativos.
+
+**Complemento do curso RFB: classificação da informação** *(Estratégia RFB · Classificação da informação, p. 3–10)*
+
+- Classificar = categorizar a informação por **sensibilidade** (dano da divulgação indevida) e **criticidade** (papel nos processos: a indisponibilidade paralisa a operação), para aplicar controles proporcionais e cumprir normas como a LGPD e a ISO/IEC 27001 (p. 3–4).
+- A ISO/IEC 27002 não fixa os nomes dos níveis; cada organização define o seu esquema (p. 8).
+- ⚠️ **A ordem dos níveis muda conforme a fonte.** No esquema que a FGV cobrou, do mais alto ao mais baixo: <mark>confidencial → restrita → uso interno → pública</mark>; a restrita é o nível **médio**, para grupos restritos de colaboradores (p. 8–10). A tabela acima (e a p. 5 do PDF) põe o restrito ou secreto no topo; o próprio PDF avisa que há abordagens que invertem confidencial e restrita (p. 10, nota 1). Na prova, ancore no que o enunciado descreve.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 4)
+> - FGV, TCE-SP 2023 → informações para grupos restritos de colaboradores, com confidencialidade média = restritas (gab. C) (p. 7–8).
+> - FGV, Câmara de Salvador 2018 → níveis de classificação: pública, interna, confidencial e restrita; "privada" e "externa" não são níveis (gab. C) (p. 7).
 
 #### 4. Estratégias de Resolução de Questões
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
@@ -340,6 +379,97 @@ Nesse tipo de questão, cada detalhe importa. Se uma afirmativa diz que "A dispo
 **Dica de Ouro: Múltiplas Violações**
 Um único incidente pode violar múltiplos princípios. Por exemplo, um invasor acessa dados confidenciais (Confidencialidade), altera esses dados (Integridade) e depois apaga os logs para esconder seus rastros (afetando a Responsabilização e dificultando a análise da Autenticidade das ações).
 
+
+
+#### Malwares, ataques e engenharia social
+- [ ] status [dom:: 0] [peso:: 2]
+
+*(Estratégia RFB · Riscos humanos e engenharia social, resumo p. 109–117)*
+
+**Malware** (*malicious software*) = programa feito para executar ações danosas num computador. Infecta por: vulnerabilidade de programa ou autoexecução de mídia removível; página maliciosa em navegador vulnerável; invasor que insere o código; execução de arquivo infectado (anexo, mídia, página, outro computador) (p. 109).
+
+| Malware | Marca que a banca cobra |
+| --- | --- |
+| **Vírus** | <mark>infecta arquivos ou programas</mark>, inserindo cópias de si; depende da **execução** do hospedeiro. Tipos: de script, de **macro** (arquivos do Office), de **boot** (carrega antes do sistema), de arquivo (executáveis), **polimórfico** (muda de forma a cada infecção), **metamórfico** (se reescreve por inteiro), *stealth* (se esconde do antivírus), *time bomb* (latente até uma data) (p. 110–111) |
+| **Worm** | <mark>se replica sozinho pela rede</mark>, explorando vulnerabilidades, **sem** se anexar a arquivos nem precisar ser executado (p. 112) |
+| **Bot** e **botnet** | bot = worm com canal de comando do invasor (controle remoto); botnet = rede de "zumbis" usada em DDoS, spam, mineração (p. 112) |
+| **Cavalo de Troia** | parece programa útil ("presente de grego") e esconde funções maliciosas; costuma abrir portas para invasão (p. 112) |
+| **Ransomware** | torna os dados inacessíveis, em geral por **criptografia**, e cobra **resgate** (p. 112) |
+| **Spyware** | espião que coleta dados e os envia a terceiros; subtipos: **keylogger** (teclas digitadas), **screenlogger** (imagens da tela: pega a senha do teclado virtual), **adware** (propaganda) (p. 112–113) |
+| **Sniffer** | captura pacotes do tráfego de rede em busca de senhas e dados (p. 113) |
+| **Backdoor** | "porta dos fundos": acesso remoto que <mark>contorna a autenticação</mark> e permite o retorno do invasor (p. 113) |
+| **Rootkit** | conjunto de técnicas para se **esconder** no sistema e manter acesso privilegiado (p. 113) |
+| **Bomba lógica**, **exploit**, **hijacker** | dano programado para um evento (instalado por usuário autorizado); ferramenta que explora vulnerabilidade conhecida; sequestra o navegador (página inicial, *pop-ups*) (p. 113) |
+
+**Ataques e golpes** *(p. 7 e 114–116)*
+
+| Ataque | O que é |
+| --- | --- |
+| **Engenharia social** | explora ingenuidade, confiança, ganância ou boa-fé para obter informação (base de quase todos os golpes abaixo) |
+| **Força bruta** | adivinhar usuário e senha por tentativa e erro |
+| **DoS / DDoS** | tirar de operação um serviço sobrecarregando-o; DDoS = vários equipamentos coordenados (botnet) |
+| **IP spoofing / e-mail spoofing** | forjar o IP de origem / os campos do cabeçalho do e-mail (falha do SMTP) |
+| **Phishing** | mensagem ou página falsa que imita instituição conhecida para obter dados; **smishing** (SMS), **vishing** (voz), **spear phishing** (alvo específico, personalizado), **whaling** (alto escalão) |
+| **Pharming** | phishing por **DNS corrompido**: digita-se o endereço certo e cai na página falsa |
+| **Baiting** | isca física ou digital (pen drive "folha de pagamento") |
+| **Hoax / spam** | boato alarmante atribuído a órgão importante / mensagem não solicitada, em geral comercial |
+| **Man in the middle** | intercepta e pode alterar a comunicação entre duas partes |
+| **Defacement** | altera o conteúdo de página web |
+| **SQL injection** | injeta comandos SQL por campo de formulário; a defesa é <mark>validar os dados de entrada</mark> |
+| **Phreaking / warez** | hacking de sistemas telefônicos / software pirata |
+
+> [!tip]- Lupa: qual malware
+> **A ideia em uma frase:** pergunte como ele chega e se espalha e o que ele faz depois de instalado.
+> **O passo a passo:** 1) precisa de hospedeiro e de execução → **vírus**; se espalha sozinho pela rede → **worm**; 2) controle remoto pelo invasor → **bot** (se propaga) ou **backdoor** (só a porta); 3) parece útil → **cavalo de Troia**; 4) se esconde com privilégio → **rootkit**; 5) cifra e cobra → **ransomware**; 6) espiona → **spyware** (teclas = keylogger; tela = screenlogger).
+> **O erro clássico:** dizer que o vírus se replica "sem execução" (é o worm) ou chamar de vírus o adware e o backdoor.
+
+> [!tip]- Lupa: phishing × pharming × spear phishing × whaling
+> **A ideia em uma frase:** todos enganam para obter dados; muda o canal e o alvo.
+> **O passo a passo:** 1) e-mail ou página falsa em massa → **phishing**; 2) a pessoa digitou o endereço certo e foi redirecionada → **pharming** (DNS); 3) mensagem personalizada para uma pessoa ou grupo → **spear phishing**; 4) alvo é diretor ou CEO → **whaling**; 5) por SMS → **smishing**; por telefone → **vishing**.
+> **O erro clássico:** confundir pharming com phishing (no pharming não há link clicado) ou phishing com malware (phishing é golpe, não programa).
+
+> [!info]- Ponte
+> - [[P2 - Tecnologia da Informação#BACKUP]]: o backup é a garantia contra o ransomware.
+> - [[P2 - Tecnologia da Informação#Princípios Básicos (Pilares da Segurança da Informação)]]: DoS e DDoS atacam a disponibilidade.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 3: malwares)
+> - FGV, TCE-TO 2022 → senha digitada em teclado virtual e mesmo assim capturada = screenlogger (gab. E) (p. 121).
+> - FGV, TCE-RR 2025 → I (CoolWebSearch é spyware), II (keylogger) e III (ransomware) certas (gab. E) (p. 118).
+> - FGV, MP-GO 2022 → mensagem de arquivos cifrados com pedido de resgate: proteger-se de ransomware (gab. C) (p. 122); a mensagem é figura no PDF.
+> - FGV, IBGE 2019 → torna os dados inacessíveis por criptografia e exige resgate = ransomware (gab. C) (p. 127).
+> - FGV, TJDFT 2022 → keylogger e screenlogger: proteger a rede de spyware (gab. B) (p. 123).
+> - FGV, TJDFT 2022 → e-mail que parecia do banco instalou software que deu ao criminoso o controle do computador = rootkit; erradas: phishing (golpe), DoS (ataque), sandbox (gab. D) (p. 125).
+> - FGV, COMPESA 2018 → código que se instala para permitir conexões remotas, como controle remoto = backdoor (gab. E) (p. 39).
+> - FGV, IBGE 2017 → falso jogo que passou a permitir o controle remoto do computador = backdoor (gab. E) (p. 39).
+> - FGV, IBGE 2017 → programa que abriu portas para controlar os sistemas sem que os usuários percebam = backdoor (gab. A) (p. 130).
+> - FGV, Niterói 2018 → falhas que permitem acesso não autorizado e instalação de controle remoto = backdoor (gab. C) (p. 127).
+> - FGV, ALE-RO 2018 → cavalos de Troia escondem funcionalidades maliciosas e alteram o sistema para ataques posteriores; erradas: adware "vírus pacífico", backdoor que "cobra resgate" (gab. B) (p. 128).
+> - FGV, MP-AL 2018 → programa aparentemente útil com código oculto que apagou arquivos = cavalo de Troia (gab. D) (p. 129).
+> - FGV, ALE-RJ 2016 → bot tem mecanismos de comunicação com o invasor que permitem controlá-lo remotamente; erradas: backdoor "se propaga pela rede" (é o worm), spyware "permite o retorno do invasor" (é o backdoor) (gab. C) (p. 129).
+> - FGV, AGENERSA 2023 → certas I (worms não precisam se alojar em programas) e III (vírus e worms se replicam); errada II (enganar por e-mail e site falso é phishing) (gab. C) (p. 120).
+> - FGV, DPE-MT 2014 → só a III certa (cavalo de Troia se disfarça de aplicação útil); erradas: vírus "sem execução" e worm "que se conecta a arquivo" (gab. C) (p. 135).
+> - FGV, SUS-AM 2014 → não se anexa a programas, não precisa ser executado e se propaga por vulnerabilidades = worm (gab. C) (p. 136).
+> - FGV, CGE-MA 2013 → precisa de interação do usuário (anexo executável) = vírus; entra sem interação, por aplicação de rede frágil = worm (gab. B) (p. 136).
+> - FGV, SEPOG-RO 2017 → anexo "fotos.exe" que, aberto, nada mostra: só a II certa (provavelmente um vírus infectou a máquina) (gab. B) (p. 130).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 3: ataques e golpes)
+> - **FGV, SEFAZ-BA 2022 → fraude que usa pretextos falsos, em geral por e-mail e página falsa, para obter informações sensíveis = phishing (gab. D) (p. 126).**
+> - **FGV, SEFAZ-BA 2022 → políticas de segurança: certas I (política de senhas: troca, tamanho, composição) e II (política de backup: mídias, frequência) (gab. B) (p. 123).**
+> - FGV, TJDFT 2022 → falso funcionário obteve dados de Marina por telefone = engenharia social (gab. C) (p. 124).
+> - FGV, MP-BA 2017 → e-mail que se passa por instituição e pede clicar no link para regularizar cadastro = phishing (gab. A) (p. 132).
+> - FGV, ALE-RJ 2016 → e-mail para atualizar dados do internet banking e página réplica = phishing (gab. D) (p. 131).
+> - FGV, SEPOG-RO 2017 → se passa por entidade de confiança para obter conta ou senha, usadas em roubo de identidade = phishing (gab. A) (p. 133).
+> - FGV, FBN 2012 → obter senha de banco e cartão para operar em nome da vítima = phishing (gab. A) (p. 137).
+> - FGV, TJDFT 2022 → software automático que descobre senhas fracas = brute force (gab. B) (p. 126).
+> - FGV, CODEBA 2015 → descobrir usuário e senha por tentativa e erro (cert.br) = força bruta (gab. C) (p. 67).
+> - FGV, Senado 2022 → DoS e DDoS sobrecarregam servidores para impedir o funcionamento normal (gab. D) (p. 121).
+> - FGV, IBGE 2017 → forma frequente de DDoS = botnets (gab. B) (p. 132).
+> - FGV, DPE-RJ 2014 → IP spoofing gera pacotes com o IP de origem forjado (gab. B) (p. 72).
+> - FGV, MP-AL 2018 → e-mails com origem falsa e redirecionamento de sites: falsificação de IP, e-mail e DNS = spoofing (gab. A) (p. 128).
+> - FGV, MP-AL 2018 → mitigar SQL injection = validação dos dados de entrada (gab. E) (p. 100).
+> - FGV, CODEBA 2015 → mensagem comercial não solicitada = spam (gab. E) (p. 133).
+> - FGV, COMPESA 2016 → e-mail indesejado que os gerenciadores filtram = spam (gab. D) (p. 134).
+> - FGV, SEAD-AP 2010 → hacking de sistemas telefônicos e software pirata = phreaking e warez (gab. B) (p. 7).
 
 
 #### BACKUP
@@ -483,6 +613,50 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 > - [[ERRO TECNOLOGIA DA INFORMAÇÃO#14/10]]: os três itens de 14/10 (simétrica com a mesma chave; simétrica × assimétrica × híbrida; assinatura sem confidencialidade) são resolvidos por este quadro.
 > - [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]]: autenticidade e não repúdio, as garantias que separam a simétrica da assimétrica.
 
+**Complementos do curso RFB: criptologia** *(Estratégia RFB · Segurança da informação aplicada, p. 22–24 e 121)*
+
+- **Criptologia** é a ciência que reúne a **criptografia** (tornar a mensagem ininteligível), a **criptoanálise** (quebrar a cifra sem a chave) e, para o PDF, a **esteganografia** (p. 22).
+- **Esteganografia:** <mark>esconde a existência</mark> da mensagem dentro de outra (imagem, áudio, a tinta de limão), sem necessariamente cifrá-la (p. 24).
+- As cifras clássicas fazem dois tipos de transformação: **substituição** (troca letras por outras) e **transposição** (muda a ordem). A cifra de César é de <mark>substituição</mark> (p. 22 e 121).
+- Algoritmos cobrados pela FGV: simétricos = DES, 3DES, AES (chave de 128, 192 ou 256 bits), IDEA, RC4, Blowfish; assimétricos = RSA (força na fatoração de inteiros grandes), ElGamal. SSL/HTTPS combina os dois (questões, p. 99, 108, 114, 122, 124).
+
+> [!tip]- Lupa: esconder × embaralhar × quebrar
+> **A ideia em uma frase:** a esteganografia esconde que há mensagem; a criptografia deixa ver a mensagem, mas ilegível; a criptoanálise tenta lê-la sem a chave.
+> **O passo a passo:** 1) "ocultar dentro de outra", "imagem com mensagem escondida", "não percebida por terceiros" → **esteganografia**; 2) "cifrar", "chave", "texto ininteligível" → **criptografia**; 3) "quebrar", "decifrar sem a chave", "força bruta" → **criptoanálise**; 4) as três juntas → **criptologia**.
+> **O erro clássico:** chamar a cifra de César de transposição (é substituição: cada letra vira outra) ou tratar esteganografia como sinônimo de criptografia.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 1: criptografia)
+> - **FGV, SEFAZ-MT 2023 → Blowfish é cifra simétrica de blocos; erradas: 3DES "função unidirecional", ElGamal "de chave privada", AES "assimétrico de chave fixa", SHA "de chave pública" (gab. D) (p. 99).**
+> - **FGV, SEFAZ-BA 2022 → exemplo de método de chaves assimétricas = RSA (gab. B) (p. 106).**
+> - **FGV, SEFAZ-RJ 2008 → site com chave pública e privada (a informação só se extrai com a privada do destinatário) = criptografia assimétrica (gab. C) (p. 141).**
+> - FGV, SEAD-AP 2022 → só a I certa (cada participante tem um par de chaves); erradas: decifrar com a própria privada o que não foi cifrado com a própria pública, e P2 conhecer a privada de P1 (gab. A) (p. 99).
+> - FGV, TCE-TO 2022 → antes de trocar documentos sigilosos: gerar o par, publicar a chave pública, guardar a privada e cifrar com a pública do destinatário (gab. A) (p. 101).
+> - FGV, TRT-16 2022 → só a I certa (cifrar com a pública do destinatário); errada: assinar com a própria chave pública (gab. A) (p. 102).
+> - FGV, TJDFT 2022 → enviar a chave secreta K e a assinatura AD(M) a Bráulio com sigilo: cifrar K e AD(M) com a chave pública de Bráulio (gab. D) (p. 104).
+> - FGV, COMPESA 2018 → U1 assina a chave K e cifra K e a assinatura com a chave pública de U2 (gab. D) (p. 110).
+> - FGV, ALE-RO 2018 → só Maria deve ler: chave pública de Maria para cifrar (gab. A) (p. 110).
+> - FGV, TCM-SP 2015 → sigilo para Maria e garantia de que foi Pedro: dois pares de chaves públicas e privadas (gab. C) (p. 123).
+> - FGV, Niterói 2018 → AES, RSA e RC4 = simétrica, assimétrica e simétrica (gab. B) (p. 108).
+> - FGV, MP-BA 2017 → certas II (dispersão criptográfica verifica integridade) e III (AES e IDEA simétricos); errada I (chave pública "usa a mesma chave") (gab. D) (p. 112).
+> - FGV, IBGE 2017 → SSL combina criptografia assimétrica e simétrica (gab. B) (p. 113).
+> - FGV, ALE-RJ 2016 → no SSL, assimétrico e simétrico: RSA e IDEA (gab. E) (p. 114).
+> - FGV, Niterói 2015 → chave secreta na origem e pública no destino = chave assimétrica (gab. B) (p. 119).
+> - FGV, PGE-RO 2015 → algoritmo de chave simétrica = DES (gab. E) (p. 121).
+> - ⚠️ FGV, PGE-RO 2015 → só a I certa (assimétrica tem baixo desempenho); erradas: não repúdio por criptografia simétrica e César "de transposição". O professor discorda do gabarito; vale o oficial (gab. A) (p. 121).
+> - FGV, DPE-RO 2015 → só a I certa: a força do RSA está na fatoração de inteiros grandes (gab. A) (p. 122).
+> - FGV, TJ-PI 2015 → certas II (SSL mistura simétrica e assimétrica) e III (simétrica é mais rápida); errada I (simétrica "ideal para autenticação") (gab. E) (p. 124).
+> - FGV, TJ-PI 2015 → HTTPS: chave pública disponível para os usuários do site e privada só do destinatário das requisições (gab. A) (p. 125).
+> - FGV, TJ-BA 2014 → característica exclusiva da assimétrica: chaves distintas para cifrar e decifrar (gab. A) (p. 127).
+> - FGV, CM Recife 2014 → chave pública e privada = modo assimétrico (gab. E) (p. 129).
+> - FGV, TJ-GO 2014 → algoritmos simétricos exigem chave secreta compartilhada (gab. C) (p. 129).
+> - FGV, SUS-AM 2014 → certas I (simétrica exige acordo de chave) e II (assimétrica cria chave pública e privada); errada III (acordo prévio na assimétrica) (gab. D) (p. 131).
+> - FGV, DPE-RJ 2014 → na simétrica, a chave secreta codifica e decodifica (gab. B) (p. 131).
+> - FGV, DPE-RJ 2014 → na assimétrica, a chave pública pode ser divulgada livremente (gab. A) (p. 133).
+> - FGV, DPE-RJ 2014 → algoritmo de chave pública e privada = RSA (gab. E) (p. 133).
+> - FGV, ALE-MA 2013 → DES é algoritmo de chave única (gab. A) (p. 135).
+> - ⚠️ FGV, Senado 2011 → certas II (chave pública pode ser quebrada por força bruta) e III (publicar a chave de decifrar serve para verificar assinaturas); a I foi dada como errada, e o professor não vê erro nela (gab. D) (p. 138).
+> - FGV, BADESC 2010 → emissor e receptor com a mesma chave = chave simétrica (gab. C) (p. 140).
+
 #### Hash, certificado digital e ICP-Brasil: complementos
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -527,6 +701,26 @@ Série **A** (assinatura): confirmação de identidade na web, em e-mails, VPNs 
 > **A ideia:** a cadeia é hierárquica. Cada nível assina o certificado do nível de baixo, e a raiz assina o próprio.
 > **Passo a passo:** ITI (AC-Raiz) → certifica as ACs de primeiro nível → as ACs certificam pessoas, empresas e equipamentos. A AR só atende o usuário: confere documentos, valida o pedido e o encaminha à AC.
 > **Erro clássico:** dizer que a AC-Raiz emite certificado para o usuário final ou que a AR emite certificado (Consulplan, TRF-2 2016, p. 79-80), além da pegadinha já registrada acima, de pôr a AR no topo.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 1: hash, assinatura e certificado)
+> - FGV, TCE-TO 2022 → hash forte: difícil achar duas entradas com o mesmo hash; erradas: mesma entrada com saídas diferentes, reverter a entrada, pequena mudança com pequena mudança no hash, tamanhos diferentes de saída (gab. B) (p. 101).
+> - FGV, DPE-MT 2015 → hash deve ter o menor número possível de colisões; saída de tamanho fixo (gab. E) (p. 128).
+> - FGV, CONDER 2013 → característica dos hashes criptográficos: baixo número de colisões (gab. C) (p. 137).
+> - FGV, ALE-RO 2018 → exemplos de hash criptográfico: MD5 e SHA1 (gab. E) (p. 109).
+> - FGV, TCE-SE 2015 → assinatura digital e hashing: RSA e MD5 (gab. C) (p. 126).
+> - FGV, SEPOG-RO 2017 → para integridade e autenticidade, o cliente calcula o resumo e o cifra com a sua chave privada (gab. B) (p. 115).
+> - FGV, TJ-BA 2014 → código que comprova autenticidade e integridade = assinatura digital (gab. B) (p. 119).
+> - FGV, PGE-RO 2015 → só a III certa: o *message digest* mostra se a mensagem mudou, mas não o que nem quanto (gab. C) (p. 120).
+> - FGV, TJ-PI 2015 → a assinatura digital garante a integridade do conteúdo; erradas: série A "de sigilo", certificação com "a mesma finalidade da criptografia" (gab. B) (p. 114).
+> - FGV, MP-BA 2017 → I, II e III certas: a assinatura não garante sigilo, o certificado identifica o autor, a assinatura revela alterações (gab. E) (p. 117).
+> - FGV, IBGE 2017 → mecanismo de autenticação baseado em chaves públicas e privadas = certificado digital (gab. B) (p. 117).
+> - FGV, SEPOG-RO 2017 → no certificado do servidor, além do número de série e da validade, vai a chave pública do servidor (gab. C) (p. 116).
+> - FGV, TJ-RS 2020 → certificados eletrônicos no Brasil são emitidos por autoridades certificadoras (gab. A) (p. 107).
+> - FGV, DPE-RO 2015 → a autenticidade do certificado é garantida pela assinatura digital da certificadora que o gerou; errada: a AR assina o certificado (gab. A) (p. 123).
+> - FGV, IBGE 2017 → certas I (cadeia desatualizada torna o certificado não confiável) e II (revogados na lista da AC, por ponto de distribuição); errada III (autoassinado não pode estar na cadeia) (gab. A) (p. 113).
+> - FGV, DPE-RJ 2014 → revogado, o certificado entra na lista de certificados revogados (LCR/CRL) (gab. E) (p. 132).
+> - FGV, DPE-RJ 2014 → certificado A3 é armazenado em hardware criptográfico (gab. B) (p. 134).
+> - FGV, CONDER 2013 → incorreta: "o número serial é globalmente único entre as ACs" (é único só na AC emissora) (gab. B) (p. 137).
 
 ### Gestão de Continuidade de Negócio (PCN)
 - [ ] status [dom:: 2] [peso:: 3]

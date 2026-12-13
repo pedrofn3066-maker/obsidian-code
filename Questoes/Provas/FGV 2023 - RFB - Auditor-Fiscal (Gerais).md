@@ -1483,8 +1483,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria; heading sem o ponto exato
+> > **Fonte:** Estratégia RFB · ML, p. 153 (tabela de métricas: sensibilidade = VP ÷ (VP + FN))
 
 ### Q73
 
@@ -1503,8 +1502,8 @@
 > > **(C)** é a incorreta: IA responsável <mark style="background:#fff88f">não é sinônimo</mark> de IA explicável. (D) confirma: dá para ser responsável e ainda opaca.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (conceito não está no cofre)
+> > [[P2 - Fluência de Dados CD#IA responsável e explicável]] — marcado (callout `Prova anterior`)
+> > **Fonte:** Estratégia RFB · IA, p. 40 (a mesma questão está no PDF, p. 218)
 
 ### Q74
 
@@ -1523,9 +1522,9 @@
 > > **(E)** Elastic Beanstalk, App Service e App Engine são <mark style="background:#fff88f">plataformas para hospedar aplicações</mark> (PaaS), não serviços de Big Data. As outras quatro linhas trazem armazenamento, processamento, análise e streaming de dados.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Fluência de Dados BD#- Big Data]] — vizinho · lacuna: a nota não traz o ponto
+> > [[P2 - Fluência de Dados BD#Serviços de Big Data na nuvem]] — marcado (callout `Prova anterior`)
 > > [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]] — vizinho
-> > **Fonte:** resolução própria (serviços de nuvem não estão no cofre)
+> > **Fonte:** Estratégia RFB · Plataformas de nuvem para Big Data, p. 39–41 (serviços AWS e Azure) e p. 48 (esta questão comentada)
 
 ### Q75
 
@@ -1565,8 +1564,8 @@
 > > **(D)**, pelo gabarito: o código certo usa <mark style="background:#fff88f">c(...)</mark> para o vetor e lista[grep(palavra, lista)] para filtrar as que têm "n".
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Fluência de Dados BD#Python]] — vizinho
-> > **Fonte:** resolução própria (linguagem R não está no cofre)
+> > [[P2 - Fluência de Dados BD#Vetores, c() e indexação]] — marcado (callout `Prova anterior`)
+> > **Fonte:** Estratégia RFB · Linguagem R, p. 28–29; documentação oficial do R (`?grep`)
 
 ### Q77
 
@@ -1585,9 +1584,9 @@
 > > **(E)** "Todos" em SQL se escreve com <mark style="background:#fff88f">dois NOT EXISTS aninhados</mark>: não há torneio (v2) para o qual não exista vitória do tenista (v3).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Fluência de Dados BD#- Consultas e Comandos em SQL]] — vizinho · lacuna: a nota não traz o ponto
+> > [[P2 - Fluência de Dados BD#Subconsultas: IN, EXISTS e anti-junção]] — marcado (callout `Prova anterior`)
 > > [[P2 - Fluência de Dados BD#- Álgebra Relacional]] — vizinho
-> > **Fonte:** resolução própria (divisão relacional não está no cofre)
+> > **Fonte:** Estratégia RFB · SQL, p. 299–301 (divisão com NOT EXISTS e EXCEPT, FGV TCE-RR 2025) · resolução própria
 
 ### Q78
 
@@ -1606,9 +1605,8 @@
 > > **(C)** Sequência impressa: 128, 64, 32, <mark style="background:#fff88f">16</mark>, 8 (cada passo tira a metade inteira). Conferido em Python.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Fluência de Dados BD#Python]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria (execução conferida em Python)
+> > [[P2 - Fluência de Dados BD#Funções, lambda, controle de fluxo e iteradores]] — marcado (callout `Prova anterior`)
+> > **Fonte:** documentação oficial do Python (protocolo de iteração); execução conferida em Python
 
 ### Q79
 
@@ -1627,8 +1625,8 @@
 > > **(C)** CAP = <mark style="background:#fff88f">Consistency, Availability e Partition tolerance</mark>. As demais trocam algum termo por atomicidade, persistência, concorrência ou cache.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Fluência de Dados BD#NoSQL]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (o teorema CAP não está no cofre)
+> > [[P2 - Fluência de Dados BD#ACID × BASE e teorema CAP]] — marcado (callout `Prova anterior`)
+> > **Fonte:** Estratégia RFB · NoSQL, p. 29 e 64–65 (teorema CAP e as três propriedades)
 
 ### Q80
 
@@ -1647,5 +1645,5 @@
 > > **(D)** II e III dão unknown. Em I, <mark style="background:#fff88f">? OR T = T</mark>, e T AND T = T. Em II, (? OR F) OR ? = ?; T AND ? = ?. Em III, ? AND ? = ?, e NOT ? = ?.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Fluência de Dados BD#- Consultas e Comandos em SQL]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (lógica de três valores não está no cofre)
+> > [[P2 - Fluência de Dados BD#NULL e lógica de três valores]] — marcado (callout `Prova anterior`)
+> > **Fonte:** Estratégia RFB · SQL, p. 262–263 (tabela da lógica de três valores)

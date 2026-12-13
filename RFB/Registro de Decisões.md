@@ -113,3 +113,10 @@ Log das decisões estruturais aprovadas para a organização do cofre na prepara
 3. **Escolhas pragmáticas:** 193 e 194 entraram na lista FGV (o painel FCC mantém a 193 fora desde 05/12 e a 194 fora); Bloco VII da 193 ficou "(sem tema)". Reforma Tributária (135) e Adm Geral (1687) não têm grupo FGV.
 4. **Backup e diff:** `.vault-meta/Lacunas.md.bak-fgv-20261207` e `.vault-meta/Lacunas.md.diff-fgv-20261207`.
 5. **Bloco VII da 193:** confirmado sem tema e sem prioridade no QuestFlow; mantido "(sem tema)" e registrado em "Pendências do levantamento" do `Painel/Lacunas.md`. Item do QuestFlow marcado como concluído no [[Plano de ação RFB]].
+
+## 2026-12-13 — Fichas de RLM, Estatística e Fluência de Dados
+
+1. **Lacuna da contagem:** o "161/161" deixava de fora três disciplinas do Módulo I sem pasta em `RFB/`: Raciocínio Lógico-Matemático (8 questões em 2023), Estatística (6) e Fluência de Dados (10), 24 das 140 questões. O total passou a 192 fichas.
+2. **Conversão:** PDFs de `inbox/RFB/Estatistica/` (17) e `inbox/RFB/Fluencia-Dados/` (24; os PDFs 2, 7, 9 e 20 não vieram no pacote) convertidos em `md/` pelo `inbox/RFB/_ferramentas/pdf_para_md.py`. O `inbox/` não foi alterado além da pasta `md/` nova.
+3. **Fichas:** 10 de RLM, 10 de Estatística e 11 de Fluência, criadas por script com sumário e contagem estimada de FGV tirados do texto do PDF e pontes conferidas pelo `PY/checar-pontes.py`. Todas `nao-lido`, menos a 02 de RLM (`parcial`: PDF 4 já gravado em 09/12/2026). Nada foi escrito em `MATERIAS/`.
+4. **Sobreposição:** combinatória e probabilidade aparecem nos dois cursos (RLM 23–24 e Estatística 7–8): absorver uma vez, pela ficha 09 de RLM, e registrar na 04 de Estatística só o que faltar.
