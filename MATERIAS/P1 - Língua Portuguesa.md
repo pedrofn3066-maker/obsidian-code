@@ -948,6 +948,238 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Como cobrou:** troca de termo — Uniformidade de tratamento no imperativo; a certa é "(A) Sempre que ensinares, ensine também a duvidar do que se ensina."
 > **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q3]]
 
+### Substantivo: classificação, flexão, grau e nominalização
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Classes variáveis × invariáveis (PDF 2, p. 4):** variam substantivo, adjetivo, pronome, numeral, verbo e artigo; não variam advérbio, preposição, conjunção e interjeição.
+- **Classificação depende do contexto:** *Judas foi um apóstolo* (próprio) × *revelou-se um judas* (comum); *a saída é o estudo* (abstrato) × *a saída de incêndio* (concreto). Gênero: **epiceno** (*a cobra macho*), **sobrecomum** (*a criança, o cônjuge, a vítima*), **comum de dois** (*o/a chefe*).
+- **Plural em -ão:** -ãos (*mãos, cidadãos*), -ões (*leões, opiniões*), -ães (*capitães, tabeliães*); vários admitem duas ou três formas: *ancião: anciãos, anciões, anciães*; *vilão, aldeão, vulcão* (três); *anão, corrimão, refrão, charlatão, sacristão* (duas). *Casarão* só faz *casarões*.
+- **Plural dos compostos:** "quem varia varia" (substantivo, adjetivo, numeral, pronome); verbo, advérbio e prefixo não variam (*beija-flores, alto-falantes, guarda-chuvas*, mas *guardas-civis*); com preposição, só o primeiro (*pés de moleque*); segundo termo que especifica tipo pode ficar no singular (*pombos-correio(s), salários-família(s)*). Substantivo **usado como adjetivo** não varia (*saias-creme, festas surpresa*); expressão sem hífen não é composto (*gravidez de risco*).
+- **Grau que perde o valor de tamanho:** aumentativo e diminutivo podem designar outra realidade (*portão, cartão, papelão, palavrão, folhinha* = calendário) ou ter valor afetivo, irônico ou pejorativo (*nosso avozinho, tão bonzinho*).
+- **Nominalização:** trocar verbo pelo substantivo cognato sem mudar a regência nem o sentido (*corrigir a natureza → a correção da natureza*; *por ocupar o corpo → pela ocupação do corpo*). Erro típico: cognato de outro verbo (*prover → proveniência, provir*; *consumir → consumição*).
+- **Derivação imprópria:** o artigo substantiva qualquer classe (*o fazer, o porém, o oh dos passageiros*).
+
+> [!quote]- Texto literal (PDF 2, p. 7 e 8)
+> "Esse processo se chama “derivação imprópria”, pois utiliza uma palavra de uma classe em outra classe, da qual não é “própria”, à qual não pertence."
+> "A regra geral é “quem varia varia; quem não varia não varia”."
+
+> [!info]- Ponte
+> Nominalização como operação de reescrita: [[P1 - Língua Portuguesa#Reescrita de frases e equivalência de sentido]] (Q6 da AFRFB 2023).
+
+> [!example]- Questões FGV — Substantivo (PDF 2, cap. 2.3.1 e 2.11 — 23 questões FGV)
+> - **RFB (2023 · Analista Tributário · ID 4001335292 · Gab E · p. 22):** *"consulta", "restituição", "compensação" e "reconhecimento"* documentam o processo de **nominalização**.
+> - **TCE-RR (2025 · Certo/Errado · Gab Certo · p. 17):** *anciãos* pode virar *anciões* (ancião tem três plurais).
+> - **Pref. Canaã dos Carajás (2025 · ID 4002057288 · Gab E · p. 18):** plural equivocado *casarão → casarãos* (o certo é *casarões*).
+> - **MP-RJ (2025 · ID 4002130656 · Gab D · p. 19):** erro na reescrita *"conveniente provir a dispensa / a provisão da dispensa"*: *prover* (abastecer) não é *provir* (vir de).
+> - **MPU (2025 · ID 4002106152 · Gab E · p. 20):** definição que respeita a classe do vocábulo: *correto: aquele que age com correção* (adjetivo definido como qualidade de alguém).
+> - **PC-SC (2024 · Delegado · ID 4001521634 · Gab E · p. 21):** passagem adequada para forma nominal: *corrigir a natureza → a correção da natureza*.
+> - **SEJUSP-MG (2022 · ID 4001215282 · Gab E · p. 23):** nominalização inadequada: *proverem o agronegócio → darem proveniência ao agronegócio*.
+> - **PM-SP (2022 · ID 4001170928 · Gab C · p. 24):** *"A curva do ohhhh"* e *"escutar o ohhhhhh"*: a interjeição virou **substantivo / substantivo**.
+> - **PM-SP (2022 · ID 4001173632 · Gab C · p. 25):** substituição inadequada por cognato: *para consumir → para consumição*.
+> - **SEAD-AP (2022 · ID 4001240279 · Gab A · p. 25):** aumentativo que designa outra realidade: *portão* (não é porta grande).
+> - **TCE-TO (2022 · ID 4001215399 · Gab D · p. 26):** diminutivo irônico como em *"nosso avozinho, tão bonzinho"*: *"O gato fez a gracinha de sujar toda a sala"*.
+> - **Pref. Manaus (2021 · ID 4001046643 · Gab B · p. 27):** plural errado *cidadão → cidadões* (o certo é *cidadãos*).
+> - **Pref. Manaus (2022 · ID 4001340744 · Gab C · p. 27):** *por ocupar o corpo* = *pela ocupação do corpo*.
+> - **TJ-RS (2020 · ID 555529771 · Gab C · p. 28):** mesma substituição de verbo por substantivo de *aprender → o aprendizado*: *enfrentar → o enfrentamento das dificuldades*.
+> - **DPE-RJ (2018 · ID 62123434 · Gab C · p. 28):** diminutivo que mudou de realidade: *folhinha* (calendário).
+> - **TJ-CE (2019 · ID 271348833 · Gab C · p. 29):** nominalização inadequada: *afligir um ser sensível → aflição de um ser sensível* (inverte quem sofre).
+> - **DPE-RJ (2018 · ID 62123040 · Gab E · p. 30):** sem mudança de sentido do singular para o plural: *motivo / motivos* (≠ *custa × custas*).
+> - **MP-AL (2018 · ID 62087358 · Gab D · p. 30):** elipse que muda o gênero aparente, como *o caixa*: *o Palmeiras* (= o time do Palmeiras).
+> - **CM Salvador (2017 · ID 232797179 · Gab E · p. 31):** nominalização incorreta: *proporcionar uma atuação → proporção de uma atuação*.
+> - **Pref. Boa Vista (2018 · ID 1453556947 · Gab E · p. 31):** não é diminutivo: *carinho*.
+> - **Pref. Boa Vista (2018 · ID 1453476248 · Gab A · p. 32):** todas com novo significado no aumentativo: *cartão, papelão, portão*.
+> - **ALERJ (2016 · ID 1652581199 · Gab C · p. 32):** plurais em *-ãos* e *-ões* como *cidadãos* e *opiniões*: *anão / corrimão* (as duas formas existem; *escrivãos, chorãos* não).
+> - **TJ-RS (2026 · Gab A · p. 132):** correta *"duas ou três situações de gravidez de risco"* (não é composto); erradas *saias cremes* (saias-creme), *nortes-americanos*, *verde-abacates*, *abaixos-assinados*.
+
+### Adjetivo: estado, qualidade, característica e relação
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Os quatro valores que a FGV pede:** **estado** = condição física ou psicológica, em geral passageira (*mesa arranhada, pão velho*); **qualidade ou defeito** = avaliação do observador (*valioso, corajosa, desprezível*); **característica** = traço objetivo, predominante em descrições (*casaco preto*); **relação** = vínculo com outro ser, quase sempre de locução (*frutas brasileiras, pagamento mensal*).
+- **Objetivo × subjetivo (PDF 2, p. 34):** o objetivo informa; o subjetivo avalia e é **modalizador** (marca do enunciador): *perigoso delinquente* contamina o texto informativo; *pena que custasse tão caro* marca opinião.
+- **Locução adjetiva:** preposição + substantivo com valor de adjetivo (*coragem de herói = heroica*; *do próximo = alheios*; *sem efeito = ineficiente*). Não vira adjetivo quando o substantivo é agente ou paciente da ação (*criação do homem, poluição do rio, construção do muro*) nem quando a troca muda o sentido (*tamanhos das letras ≠ literais*).
+- **Grau:** comparativo (*menos agradáveis* = inferioridade); superlativo absoluto sintético (*-íssimo*, prefixo *ultra-*), analítico (*bem preciosa*), relativo (*a coisa mais preciosa*); *extrema pobreza* não é grau.
+- **Plural dos adjetivos compostos (PDF 2, p. 35):** só o último varia (*político-sociais, econômico-sociais*), salvo *surdos-mudos*; com substantivo na composição, nada varia (*camisas amarelo-ouro*); sempre invariáveis *azul-marinho, cor-de-rosa*.
+- **Ordem de dois adjetivos:** o mais específico vem primeiro (*perigo nuclear iraniano*).
+
+> [!quote]- Texto literal (PDF 2, p. 34)
+> "Objetivo: É neutro, isento, imparcial. Seu uso é basicamente informativo e vai trazer caracterização não opinativa."
+> "Subjetivo: É carregado de visão pessoal, indica avaliação subjetiva do falante, insere uma opinião, um julgamento."
+
+> [!tip]- Lupa: estado × qualidade × característica × relação
+> **A ideia em uma frase:** pergunte se o adjetivo muda com o tempo (estado), se é opinião (qualidade), se é traço visível e objetivo (característica) ou se liga o ser a outro (relação).
+> **O passo a passo:** 1. Troque por "está": *a mesa está arranhada* (estado). 2. Alguém poderia discordar? Então é qualidade (*valioso*). 3. Dá para virar "de + substantivo"? Então é relação (*brasileiras = do Brasil*).
+> **O erro clássico:** confundir característica com qualidade; para a FGV, *velho* aplicado ao pão é estado, e *grandes obras* (antes do substantivo) é opinião.
+
+> [!example]- Questões FGV — Adjetivo (PDF 2, cap. 2.4.1 e 2.11 — 35 questões FGV)
+> - **PC-MG (2025 · ID 4001942702 · Gab C · p. 40):** adjetivo de estado: *mesa arranhada*.
+> - **TCE-RR (2025 · ID 4002642180 · Certo/Errado · Gab Certo · p. 41):** *bons conselhos* e *maus exemplos* podem virar *conselhos bons* e *exemplos maus*.
+> - **Pref. São José dos Campos (2024 · Técnico Tributário · ID 4001505528 · Gab E · p. 42):** qualidade em *"Nada é mais valioso do que este dia"*.
+> - **CAGE-RS (2025 · Auditor do Estado · ID 4001926770 · Gab C · p. 43):** locução adjetiva bem trocada: *por um fio = iminente*.
+> - **DNIT (2024 · ID 4001571913 · Gab A · p. 44):** estado em *"Um pão velho em paz..."* (condição física do pão; os demais são qualidades).
+> - **Pref. São José dos Campos (2024 · ID 4001507568 · Gab C · p. 45):** tipo diferente dos demais: *"A mãe corajosa..."* (qualidade).
+> - **Pref. São José dos Campos (2024 · ID 4001507566 · Gab C · p. 46):** oração adjetiva trocada por adjetivo: *que duram muito pouco tempo = efêmeros*.
+> - **MP-SP (2023 · ID 4001334634 · Gab D · p. 46):** valor de qualificação em *"o nosso maior patrimônio"*.
+> - **MP-SP (2023 · ID 4001334640 · Gab A · p. 47):** a troca de posição muda o sentido em *"certas coisas"* (× *coisas certas*).
+> - **TRT-13 (2022 · ID 4001272607 · Gab A · p. 48):** sinônimo inadequado de *bom*: *boa risada = barulhenta*.
+> - **MP-SC (2022 · ID 4001079875 · Gab C · p. 49):** marca do enunciador em *"O fogão era moderno, pena que custasse tão caro"*.
+> - **MP-SP (2023 · ID 4001334638 · Gab D · p. 49):** *bom* com valor objetivo: *"dias de bom tempo"*.
+> - **PGM Niterói (2023 · ID 4001371008 · Gab E · p. 50):** o erro do funcionário: *"curtir junto"* em lugar de *"curtir juntos"* (adjetivo concorda com o sujeito).
+> - **CM Taubaté (2022 · ID 4001216779 · Gab B · p. 51):** texto informativo contaminado pelo enunciador: *"o perigoso delinquente"*.
+> - **CM Taubaté (2022 · ID 4001221634 · Gab D · p. 52):** adjetivo que virou substantivo: *"o pão dos pobres... o divertimento dos abastados"*.
+> - **CM Taubaté (2022 · ID 4001220880 · Gab D · p. 52):** *"importados"* é adjetivo de relação (origem no conhecimento sobre o objeto).
+> - **SEAD-AP (2022 · ID 4001240281 · Gab B · p. 53):** a troca muda o sentido em *"novas ideias... das velhas"*.
+> - **TCE-TO (2022 · ID 4001215443 · Gab C · p. 54):** sem superlativo: *"nem rico, nem pobre, mas remediado"*.
+> - **Pref. Manaus (2021 · ID 4001049799 · Gab A · p. 54):** valor de opinião: *saudável* e *dignas*.
+> - **Pref. Manaus (2022 · ID 4001340506 · Gab C · p. 55):** *"menos agradáveis"* tem valor de inferioridade.
+> - **TJ-RS (2020 · ID 555675467 · Gab A · p. 56):** troca adequada: *remédio sem efeito = ineficiente*.
+> - **TJ-RS (2020 · ID 554215415 · Gab C · p. 56):** não é par substantivo + adjetivo: *pedidos / interessados* (dois substantivos).
+> - **IBGE (2019 · ID 4001344274 · Gab B · p. 57):** opinião do autor em *"As grandes obras podem não ser obras grandes"*.
+> - **Pref. Salvador (2019 · ID 4000163028 · Gab B · p. 57):** adjetivo de relação: *"frutas brasileiras"*.
+> - **Pref. Angra dos Reis (2019 · ID 257660256 · Gab A · p. 58):** outra forma de superlativo: *"uma coisa bem preciosa"* (absoluto analítico).
+> - **AL-RO (2018 · ID 64960231 · Gab E · p. 58):** *"perigo nuclear iraniano"*, *"revista mensal carioca"*: adjetivos mais específicos precedem os demais.
+> - **AL-RO (2018 · ID 62122684 · Gab D · p. 59):** em descrições, predominam os adjetivos de **característica**.
+> - **BANESTES (2018 · ID 1477281653 · Gab B · p. 60):** não pode virar adjetivo: *"A criação do homem é ideia de Deus"* (homem é paciente).
+> - **BANESTES (2018 · ID 4000444832 · Gab E · p. 61):** sem superlativação: *"cheguei à extrema pobreza"*.
+> - **BANESTES (2018 · ID 1489188265 · Gab A · p. 62):** não pode virar adjetivo: *"a poluição do rio"*.
+> - **BANESTES (2018 · ID 1476536813 · Gab D · p. 62):** troca adequada: *os defeitos do próximo = alheios*.
+> - **CM Salvador (2017 · ID 1780533878 · Gab C · p. 63):** só um adjetivo: *"diversas organizações internacionais"* (*diversas* é pronome indefinido).
+> - **AL-RO (2018 · ID 64834488 · Gab C · p. 64):** qualidade ou defeito: *"sujeito desprezível"*.
+> - **Pref. São José dos Campos (2024 · ID 4001507567 · Gab E · p. 21):** *de* + substantivo que não deve virar adjetivo: *tamanhos das letras ≠ literais*.
+> - **IBGE (2026 · Gab A · p. 137):** não atua como adjetivo: *só* em *"só servem para a dor"* (advérbio = somente).
+
+### Posição do adjetivo e troca de classe no grupo nominal
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Três resultados da inversão substantivo + adjetivo (PDF 2, p. 65–66):** (1) nada muda (*cão bom × bom cão*); (2) muda o sentido, não a classe (*candidato pobre* = sem dinheiro × *pobre candidato* = coitado); (3) muda a classe e, por isso, o sentido (*alemão comunista × comunista alemão*).
+- **Pares clássicos:** *simples questão × questão simples*; *grande homem × homem grande*; *novas roupas × roupas novas*; *velho amigo × amigo velho*; *único sabor × sabor único*; *alto funcionário × funcionário alto*; *falso médico × médico falso*; *certa idade × idade certa*; *próprias asas × asas próprias*.
+- **Na dúvida sobre quem é o substantivo**, o primeiro termo é o substantivo e o segundo o adjetivo (*sábio religioso*).
+- **"Melhor":** adjetivo (comparativo de *bom*, varia: *os moradores... são melhores*) ou advérbio (de *bem*, invariável).
+- **Composto em que os dois variam:** substantivo + substantivo ou substantivo + adjetivo (*funcionários-responsáveis*).
+
+> [!quote]- Texto literal (PDF 2, p. 66)
+> "Sempre que houver essa alteração morfológica, ou seja, troca de classes, haverá mudança de sentido, porque muda o foco, ainda que pareça coincidir bastante o sentido."
+> "“não sou propriamente um autor defunto, mas um defunto autor”."
+
+> [!tip]- Lupa: quando a inversão muda o sentido
+> **A ideia em uma frase:** antes do substantivo, o adjetivo tende a ser subjetivo ou figurado; depois, objetivo e literal.
+> **O passo a passo:** 1. Leia as duas ordens e parafraseie cada uma. 2. Se a paráfrase muda (*coitado × sem dinheiro*), há mudança de sentido. 3. Se a palavra de trás passou a ser o núcleo, mudou a classe, e o sentido muda sempre.
+> **O erro clássico:** marcar como "sem mudança" um par de adjetivo de relação, que não se antepõe sem virar outra coisa (*revolucionária ideia* aceita; *carioca revista* não).
+
+> [!example]- Questões FGV — Posição e locuções no grupo nominal (PDF 2, cap. 2.5.1 — 14 questões FGV)
+> - **Pref. Caraguatatuba (2024 · Gab C · p. 75):** substituição adequada da locução: *deuses do campo = camponeses*.
+> - **Pref. Caraguatatuba (2024 · Gab B · p. 77):** impropriedade de *graças a* (causa favorável): *"O caminhão bateu no poste graças ao óleo derramado"*.
+> - **Pref. Caraguatatuba (2024 · Gab D · p. 77):** mesmo valor de *de* (autoria): *obra de Eugène Benet / de D. João VI*.
+> - **CGM Belo Horizonte (2024 · Auditor de Controle Interno · ID 4001515651 · Gab B · p. 78):** a troca muda o sentido em *"com as próprias asas"*.
+> - **PC-SC (2024 · ID 4001523648 · Gab D · p. 79):** troca correta da locução: *situações de crise = críticas*.
+> - **CM São Paulo (2024 · ID 4001509855 · Gab A · p. 79):** forma da classe dos adjetivos: *feliz* em *"consiste em ser feliz"*.
+> - **CM São Paulo (2024 · ID 4001509846 · Gab D · p. 80):** *melhor* de classe distinta: *"O morador do campo é melhor que o da cidade"* (adjetivo).
+> - **CM São Paulo (2024 · ID 4001505015 · Gab D · p. 81):** os dois vocábulos se flexionam: *funcionário-responsável*.
+> - **CM São Paulo (2024 · ID 4001505011 · Gab C · p. 82):** não pode virar adjetivo: *teclado do computador ≠ computacional*.
+> - **DPE-RJ (2018 · ID 62128714 · Gab A · p. 83):** inversão sem troca de classe, como *revolucionária ideia*: *nova escultura*.
+> - **Pref. Angra dos Reis (2019 · ID 257504634 · Gab E · p. 83):** correspondência adjetivo/substantivo incorreta: *indiferente / indiferência* (o certo é *indiferença*).
+> - **CM Salvador (2017 · ID 1483305651 · Gab B · p. 84):** relação substantivo/adjetivo correta: *complexidade / complexa*.
+> - **Pref. Boa Vista (2018 · ID 1428777855 · Gab E · p. 85):** muda o sentido como *certa idade × idade certa*: *população pobre × pobre população*.
+> - **IBGE (2017 · ID 4001088894 · Gab D · p. 85):** *questões econômicas e sociais* em adjetivo composto: *econômico-sociais*.
+
+### Advérbio, locução adverbial e palavras especiais
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Definição (PDF 2, p. 86):** invariável; junto ao verbo dá a circunstância; junto a adjetivo ou advérbio intensifica; junto à oração inteira opina (*infelizmente*). Exceção de variação: *todo* (*chegou todo sujo, toda paciente*).
+- **Advérbio, locução e oração adverbial** expressam a mesma circunstância: *estudo sempre / a todo momento / sempre que posso*. A FGV troca locução por advérbio (*de antemão = antecipadamente*; *antes da hora = prematuramente*) e pede a troca errada (*tão curto ≠ abreviadamente*).
+- **-mente não é sempre de modo:** *realmente* (afirmação), *eternamente* (tempo), *extremamente* (intensidade).
+- **Adjetivo com valor de advérbio** (invariável): *fazer mais rápido, falar claro, prosperar forte*.
+- **Palavras de valor variável:** *mais* = intensidade, pronome indefinido (*há mais do que se supõe*) ou **tempo/cessação** em *não... mais* (*não é mais a moda*); *ainda* = tempo, intensificação, adição ou concessão; *já* = tempo ou **contraste** entre segmentos; *só* = somente (advérbio) × sozinho (adjetivo); *é que* expletivo, de realce, retirável (*Quando é que é...?*); *sob* (embaixo) × *sobre* (em cima).
+- **Pronome adverbial:** advérbio que retoma lugar ou tempo antes citados (*De 2010 para cá*; *lá*, *onde*).
+
+> [!quote]- Texto literal (PDF 2, p. 86)
+> "O advérbio é classe invariável que se refere essencialmente ao verbo, indicando a circunstância em que uma ação foi praticada, como “tempo, lugar, modo...”"
+
+> [!tip]- Lupa: o valor de "mais", "ainda" e "já"
+> **A ideia em uma frase:** o valor sai da troca: se cabe "não... a partir de agora", é tempo; se cabe "muito", intensidade; se cabe "também", adição; se cabe "por outro lado", contraste.
+> **O passo a passo:** 1. Isole a palavra. 2. Teste as paráfrases acima. 3. Se ela modifica substantivo (*mais coisas*), é pronome, não advérbio.
+> **O erro clássico:** classificar todo -mente como modo e todo *mais* como intensidade.
+
+> [!example]- Questões FGV — Advérbio e palavras especiais (PDF 2, cap. 2.6.1, 2.10.1 e 2.11 — 25 questões FGV)
+> - **TCE-PI (2025 · Auditor de Controle Externo · ID 4001924809 · Gab D · p. 99):** *é que* enfático em *"Quando é que é o dia da Independência?"*.
+> - **TCE-RR (2025 · Certo/Errado · Gab Certo · p. 98):** *"não mais"* traz ideia de tempo.
+> - **CM São Paulo (2024 · ID 4001509848 · Gab A · p. 100):** classificação correta: *realmente* = advérbio de afirmação (= de fato).
+> - **Pref. São José dos Campos (2024 · ID 4001507575 · Gab E · p. 102):** -mente que não é de modo: *eternamente* (tempo).
+> - **Pref. São José dos Campos (2024 · Técnico Tributário · ID 4001505533 · Gab B · p. 103):** advérbio com forma de adjetivo: *"fazer isso mais rápido"*.
+> - **Pref. São José dos Campos (2024 · ID 4001507574 · Gab B · p. 104):** *mais* de classe diferente: *"há mais do que se supõe"* (pronome indefinido).
+> - **CM São Paulo (2024 · ID 4001509845 · Gab B · p. 105):** *mais* de tempo: *"não tenho mais de sair"*.
+> - **PGM Niterói (2023 · ID 4001370449 · Gab B · p. 106):** *de antemão = antecipadamente*.
+> - **BANESTES (2023 · ID 4001333993 · Gab D · p. 107):** reescrita correta deslocando *só*: *"Um problema surge só quando..."*.
+> - **MP-SP (2023 · ID 4001334629 · Gab C · p. 108):** -mente de modo: *"esquece mais facilmente"*.
+> - **TJ-RS (2020 · ID 555740910 · Gab D · p. 108):** *mesmo sem estudo = intuitivamente*.
+> - **DPE-RJ (2018 · ID 62123250 · Gab A · p. 109):** *mais* no mesmo sentido de *"não conheceria mais a liberdade"*: *"não mais existirá"*.
+> - **AL-RO (2018 · ID 191084956 · Gab D · p. 110):** substituição inadequada: *tão curto → abreviadamente*.
+> - **Pref. Boa Vista (2018 · ID 1453718403 · Gab A · p. 110):** *antes da hora = prematuramente*.
+> - **Pref. Caraguatatuba (2024 · Gab C · p. 127):** *mais* de cessação: *"não é mais a moda"*.
+> - **Pref. Caraguatatuba (2024 · Gab E · p. 128):** *ainda* de tempo em *"ainda agora com todos"*; nas demais, intensifica, adiciona ou concede.
+> - **Pref. São José dos Campos (2024 · Técnico Tributário · ID 4001505548 · Gab A · p. 129):** troca indevida: *"repousar o olhar sob a verdura"* (sobre).
+> - **PC-SC (2024 · ID 4001523569 · Gab D · p. 129):** retomada por classe diferente: *"melhores que os das cidades"* (*os* demonstrativo).
+> - **AMAZUL (2026 · Gab E · p. 133):** *"um pouco mais seca de admiração"*: locução de valor de **causa**.
+> - **IBGE (2026 · Gab D · p. 136):** em *"De 2010 para cá"*, *cá* faz referência ao ano em que o texto foi publicado.
+> - **TJ-RJ (2026 · Certo/Errado · Gab Errado · p. 137):** em Epicuro, *ainda* e *já* não são, respectivamente, passado e futuro.
+> - **AL-GO (2026 · Gab B · p. 138):** adjetivo com função de advérbio, como *claro*: *"prosperava forte"*.
+> - **PC-PI (2026 · Gab B · p. 139):** *"Já as mortes a esclarecer..."*: *já* expressa **contraste**.
+> - **AMAZUL (2026 · Gab D · p. 140):** valor mal explicado: *"toque súbito que sobressalta" – explicação* (é oração adjetiva restritiva).
+> - **Pref. São José dos Campos (2026 · Gab C · p. 140):** sem retomada por advérbio: *"O mar é só este conselho..."*.
+
+### Artigo, substantivação e "todo × todo o"
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Definido:** ser conhecido, já mencionado ou de conhecimento comum (*havia um policial... o policial sacou a arma*); também o que se infere do contexto (*um carro... os faróis, os pneus*). **Indefinido:** ser novo no texto, vago; ou intensidade (*ela tem uma força!*) e aproximação (*uns 57 anos*).
+- **Sem artigo, sentido genérico:** *não dou ouvidos a político* (qualquer) × *ao político* (específico). Com artigo e substantivo no singular, universaliza (*o homem é criativo*).
+- **Todo × todo o (PDF 2, p. 111):** *toda casa* = qualquer casa; *toda a casa* = a casa inteira; no plural, sempre *todos os*.
+- **Substantivação:** o artigo transforma qualquer classe em substantivo (*o óbvio, o porém, o olhar*): derivação imprópria.
+
+> [!quote]- Texto literal (PDF 2, p. 111)
+> "Após o pronome indefinido “todo”, o artigo definido indica “completude”, “inteireza”:"
+
+> [!example]- Questões FGV — Artigo (PDF 2, cap. 2.7 e 2.11 — 6 questões FGV)
+> - **MP-RJ (2025 · ID 4002130667 · Gab B · p. 113):** a omissão do artigo muda o sentido em *"Apanhou os livros que caíram de sua estante"*.
+> - **IBGE (2019 · ID 274320105 · Gab B · p. 114):** artigo após *todo*, correto: *"em todas as páginas dos jornais"*.
+> - **Pref. Salvador (2019 · ID 4000163467 · Gab E · p. 115):** artigo de ser já mencionado: o corvo de Esopo (*"um pedaço de carne... o alimento"*).
+> - **Pref. Salvador (2019 · ID 4000163421 · Gab E · p. 116):** *os faróis* e *os pneus* são conhecidos a partir de *um carro*.
+> - **AL-GO (2026 · Certo/Errado · Gab Errado · p. 135):** em *"admirar os túmulos dos que venceram"*, o artigo não se deve a menção anterior.
+> - **TJ-RJ (2026 · Gab E · p. 130):** sem substantivação: *"Raimundo parecia feito expressamente para servir Luís Garcia"*.
+
+### Formação de palavras: derivação, composição, radicais e afixos
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Estrutura (PDF 7, p. 4–7):** radical (sentido: *pedr-*), afixos (prefixo e sufixo, morfemas derivacionais), desinências (gênero, número, modo-tempo, número-pessoa; morfemas flexionais) e vogal temática (*cant-a-r*). Palavras do mesmo radical são **cognatas**.
+
+| Processo | Como reconhecer | Exemplos |
+| --- | --- | --- |
+| **Prefixal** | prefixo + palavra | *infeliz, desonesto, recompor* |
+| **Sufixal** | palavra + sufixo | *felicidade, pedreiro, gentilmente* |
+| **Prefixal e sufixal** | os dois, independentes (tirando um, a palavra existe) | *deslealdade, infelicidade* |
+| **Parassintética** | os dois ao mesmo tempo (tirando um, não existe) | *emagrecer, entristecer, ensolarado* |
+| **Regressiva** | substantivo de ação encurtado do verbo | *venda, atraso, defesa, pesca* |
+| **Imprópria (conversão)** | muda a classe sem mudar a forma | *o olhar, um porém, o não, falar difícil* |
+| **Composição** | justaposição (sem perda: *guarda-chuva*) × aglutinação (com perda: *planalto, aguardente*) | |
+| **Outros** | abreviação (*foto, pneu*), sigla (*ONGs*, sem apóstrofo), hibridismo (*automóvel*), estrangeirismo (*site → sítio*), onomatopeia | |
+
+- **Valores de afixo que a FGV pede:** *des-* = negação (*desobedecer*) × ação contrária ou separação (*desmontar, desfazer*); *in-* = negação (*infeliz*) × movimento para dentro (*infiltrar*); *-vel* = possibilidade de sofrer a ação (*auditável* = pode sofrer auditoria); *-logia* = estudo (*arqueologia, dermatologia*); *-íssimo* em substantivo é expressivo (*coisíssima*).
+
+> [!quote]- Texto literal (PDF 7, p. 12)
+> "A derivação imprópria, ou conversão, consiste na simples mudança na classificação morfológica da palavra, que não sobre nenhuma alteração, mas muda de classe."
+
+> [!example]- Questões FGV — Formação de palavras (PDF 7, cap. 7.6, e PDF 2, cap. 2.11 — 12 questões FGV)
+> - **TCE-PI (2025 · Auditor de Controle Externo · ID 4001924797 · Gab B · p. 44):** mesma família e mesmas classes de *honesto – honestamente – honestidade*: *correto – corretamente – correção*.
+> - **IBGE (2026 · Gab C · PDF 2 p. 133 e PDF 7 p. 41):** sobre o trecho com *inverso*, o prefixo de valor diferente dos demais está em *infiltrado* (movimento para dentro).
+> - **AL-GO (2026 · Certo/Errado · Gab Errado · p. 41):** em *cemitérios*, *-tério* não significa "morte" como em *necrotério*.
+> - **AL-RO (2026 · Gab E · p. 41):** *"no saboreio do último barbarismo"*: formação por **conversão**.
+> - **AMAZUL (2026 · Gab D · p. 42):** em *"tudo se transformou em não"*, é incorreto dizer que *não* mantém a função de modificador do verbo (virou substantivo).
+> - **TJ-RN (2023 · Gab C · p. 45):** troca adequada por palavra com afixo: *analisar-se a si mesmo → autoanalisar-se*.
+> - **PGM Niterói (2023 · Gab A · p. 45):** *coisíssima*: o sufixo *-íssima* aparece ligado a substantivo, não a adjetivo.
+> - **DEPEN-MG (2022 · Gab D · p. 46):** significado correto: *dermatologia – estudo médico da pele*.
+> - **TCE-TO (2022 · Gab D · p. 47):** campo de estudo correto: *arqueologia – estudo de realidades antigas*.
+> - **CM Taubaté (2022 · Gab E · p. 47):** explicação correta do sufixo *-vel*: *auditáveis = podem sofrer auditoria*.
+> - **PC-AM (2022 · ID 4001012250 · Gab E · p. 17):** estrangeirismo bem substituído: *site → sítio*.
+> - **Pref. Manaus (2021 · ID 4001049814 · gabarito oficial C, contestado · p. 19 e 48):** *des-* de negação como em *desobedecer*: a FGV deu *desfizesse*; o professor contesta (desfazer = ação contrária) e o banco de questões traz *desaprovaram*.
+
 
 
 ### Conjunções coordenativas, subordinativas e polissemia de conectivos

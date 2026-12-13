@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Língua Portuguesa
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Portugues-Luccas/2. Classes gramaticais- substantivo,.pdf
   - inbox/RFB/Portugues-Luccas/md/2. Classes gramaticais- substantivo,.md
   - inbox/RFB/Portugues-Luccas/7. Processos de formação de palavras.pdf
   - inbox/RFB/Portugues-Luccas/md/7. Processos de formação de palavras.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 07 - Morfologia - Classes Nominais, Advérbios e Formação de Palavras
@@ -38,3 +38,14 @@ Nota temática prioritária que completa o fechamento do heading quase vazio `Mo
 ## Pendências de leitura
 
 - Leitura integral das 168 páginas de `2. Classes gramaticais- substantivo,.md` e das 51 páginas de `7. Processos de formação de palavras.md` (219 páginas no total) antes de alterar o status para `fichado`.
+
+## Registro de absorção (12/12/2026)
+
+- Leitura e distribuição concluídas de `2. Classes gramaticais- substantivo,.md` (168 p.) e `7. Processos de formação de palavras.md` (51 p.) em 6 `###` novos de [[P1 - Língua Portuguesa#Morfologia e classes de palavras]]; **115 questões FGV distintas** (104 do PDF 2 e 11 do PDF 7). Fora: 18 repetições da lista final do PDF 2, 2 do PDF 7 e a TJ-RJ 2026 (Vasco × Flamengo), já gravada na ficha 06.
+  - [[P1 - Língua Portuguesa#Substantivo: classificação, flexão, grau e nominalização]] (23 FGV, entre elas a de Analista Tributário da RFB 2023 sobre nominalização).
+  - [[P1 - Língua Portuguesa#Adjetivo: estado, qualidade, característica e relação]] (35 FGV).
+  - [[P1 - Língua Portuguesa#Posição do adjetivo e troca de classe no grupo nominal]] (14 FGV).
+  - [[P1 - Língua Portuguesa#Advérbio, locução adverbial e palavras especiais]] (25 FGV).
+  - [[P1 - Língua Portuguesa#Artigo, substantivação e "todo × todo o"]] (6 FGV).
+  - [[P1 - Língua Portuguesa#Formação de palavras: derivação, composição, radicais e afixos]] (12 FGV).
+- Atenção: Pref. Manaus 2021 (prefixo des-) gravada com o gabarito oficial C, contestado pelo professor; o banco de questões traz B.
