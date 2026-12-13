@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 176.79306078206807
+    "scroll": 217
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -23,7 +23,7 @@
       "item-2-45",
       "item-2-85"
     ],
-    "scroll": 18.102236668481904
+    "scroll": 72.91884584780092
   },
   "Questoes/Provas/IBAM 2026 - Guarulhos - Agente de Fiscalização G.md": {
     "expandedKeys": [],
@@ -330,7 +330,7 @@
       "item-1-0",
       "item-2-1"
     ],
-    "scroll": 57.590773562167556
+    "scroll": 7.982322836821934
   },
   "MATERIAS/P2 - CASP.md": {
     "expandedKeys": [
@@ -692,7 +692,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 1.332086260226663
+    "scroll": 0
   },
   "Detalhes/Questoes/Paineis/Mes por bloco.md": {
     "expandedKeys": []
@@ -740,7 +740,7 @@
     "scroll": 0.1721311475409836
   },
   "Detalhes/Painel/Hoje.md": {
-    "scroll": 6.121655915912829,
+    "scroll": 0,
     "expandedKeys": []
   },
   "MATERIAS/P1 - Direito Constitucional.md": {
@@ -1290,7 +1290,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 16.308359855555697
+    "scroll": 0
   },
   "RFB/Registro de Decisões.md": {
     "expandedKeys": [
@@ -1402,6 +1402,12 @@
     "scroll": 0
   },
   "Painel/Dia/Leitura 2026-12-12.md": {
-    "scroll": 16.38711859255421
+    "scroll": 21.661066261844194
+  },
+  "Claude/Claude - P1 - Direito Administrativo.md": {
+    "scroll": 10.0665283203125
+  },
+  "Painel/Dia/Leitura 2026-12-13.md": {
+    "scroll": 0
   }
 }
