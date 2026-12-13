@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Geral
 prioridade: baixa
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Geral/31. 19. Tratamento de operações de a.pdf
   - inbox/RFB/Contabilidade-Geral/md/31. 19. Tratamento de operações de a.md
@@ -12,7 +12,7 @@ fontes:
   - inbox/RFB/Contabilidade-Geral/md/33. 6. Instrumentos financeiros- def.md
   - inbox/RFB/Contabilidade-Geral/36. 15. Operações financeiras ativas.pdf
   - inbox/RFB/Contabilidade-Geral/md/36. 15. Operações financeiras ativas.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 12 - Arrendamentos (CPC 06), Instrumentos Financeiros (CPC 48) e Operações Financeiras
@@ -43,3 +43,4 @@ Nota temática de apoio e consolidação para temas já bem cobertos em [[P2 - C
 ## Pendências de leitura
 
 - Leitura integral dos PDFs 31 (36 p.), 33 (51 p.) e 36 (93 p.) — 180 páginas no total — antes de alterar o status para `fichado`, priorizando o PDF 31 (bateria FGV).
+- Fichado em 12/12/2026: 9 questões FGV do PDF 31 (CPC 06) na `P2 - Contabilidade Avançada e de Custos`; a do galpão da SEFAZ-AM 2022 já estava na nota (Q14 da prova de AFTE). Os PDFs 33 e 36 não têm questão FGV. A teoria já estava na nota.

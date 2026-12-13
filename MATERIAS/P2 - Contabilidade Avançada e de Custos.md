@@ -8836,6 +8836,18 @@ A definição de equivalentes de caixa está no parágrafo acima. Relacionado: C
 > [!info]- Ponte
 > - [[#- Instrumentos Financeiros (CPC 48);]]: quando não há venda, a operação vira passivo e ativo financeiros pelo CPC 48.
 > - [[#- Receita com Contrato com Cliente (CPC 47)]]: o teste de "é venda?" é o da transferência de controle do CPC 47.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 06)
+> - FGV, PGM Niterói 2023 (Analista Contábil) → para o arrendatário, o modelo é **único**: arrendamento operacional e financeiro têm o mesmo tratamento contábil (gab. C, PDF 31 p. 26).
+> - FGV, TCE-TO 2022 (Auditor) → ser arrendamento financeiro ou operacional **depende da essência da transação, não da forma do contrato** (gab. B, PDF 31 p. 28).
+> - FGV, MP-SC 2022 (Analista) → a entidade avalia se o contrato **transmite o direito de controlar o uso de ativo identificado por um período, em troca de contraprestação** (gab. A, PDF 31 p. 32).
+> - FGV, TJ-RO 2021 (Analista) → o único critério irrelevante para saber se há arrendamento: **o cliente ser parte relacionada do fornecedor** (gab. A, PDF 31 p. 33).
+> - FGV, CM Recife 2014 (Gestor) → registrar no ativo o bem de arrendamento financeiro se baseia na **primazia da essência sobre a forma** (gab. A, PDF 31 p. 35).
+> - FGV, SEFAZ-ES 2021 (Consultor) → imóvel alugado por 24 parcelas de R$ 3.000 com R$ 5.000 de encargos: **aumento de R$ 67.000 no ativo e no passivo** (gab. B, PDF 31 p. 29).
+> - FGV, ALE-RO 2018 (Analista) → caminhão com valor justo de R$ 180.000 e parcelas com valor presente de R$ 165.000: reconhece **R$ 165.000** (gab. C, PDF 31 p. 34).
+> - FGV, SEFAZ-ES 2021 (Consultor) → custo de reconfigurar a aeronave para devolução entra no direito de uso a valor presente, **R$ 10.000**; a manutenção anual não (gab. B, PDF 31 p. 30).
+> - FGV, Pref. Rio de Janeiro 2023 (Fiscal de Rendas) → com a taxa implícita conhecida (4%), não a incremental (5%): o direito de uso é **depreciado pelo prazo do arrendamento de cinco anos (R$ 95.890,35 ÷ 5)** (gab. D, PDF 31 p. 27).
+
 ## - Partes Relacionadas (CPC 05);
 - [ ] status [dom:: 2] [peso:: 3]
 
