@@ -1440,6 +1440,78 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 >
 > **O erro clássico:** afirmar que CPI pode decretar interceptação telefônica ou busca e apreensão domiciliar (ambas exigem ordem judicial!), ou confundir a **dissolução compulsória** de associação (que exige **decisão judicial transitada em julgado** — inciso XIX) com a **suspensão de atividades** (que exige apenas **decisão judicial**, sem necessidade de trânsito em julgado).
 
+> [!example]- Questões FGV — Direitos individuais e coletivos, art. 5º, I a XXXIII (PDF 4, cap. 4.3 — 70 questões FGV)
+> - **CAGE-RS (2025 · Auditor do Estado · ID 4001928520 · Gab C · p. 63):** uso de imóvel particular em iminente perigo público: **requisição administrativa**, com indenização ulterior se houver dano.
+> - **CAGE-RS (2025 · Auditor do Estado · ID 4001926792 · Gab B · p. 64):** assistência religiosa em hospital público a praticante de religião de matriz africana: **direito subjetivo** do paciente que a quiser.
+> - **PC-MG (2025 · Investigador · ID 4001943017 · Gab C · p. 65):** convocado para atividade gratuita e recusa por convicção política: fica em harmonia com a ordem jurídica se cumprir a **prestação alternativa** fixada em lei.
+> - **Pref. São José dos Campos (2024 · Procurador · ID 4001753232 · Gab C · p. 66):** lei estadual que fixa limite máximo de vagas para mulheres no concurso da PM: **inconstitucional** (isonomia).
+> - **Pref. São José dos Campos (2024 · Procurador · ID 4002661269 · Gab E · p. 68):** condenação com prova da abertura de encomenda nos Correios, sem ordem judicial, diante de fortes suspeitas: para a banca, **válida** (STF, Tema 1041: encomenda só pode ser aberta com fundados indícios de ilícito).
+> - **Pref. São José dos Campos (2024 · Analista · ID 4001725475 · Gab C · p. 70):** restrições legais a direito individual podem ser compatíveis com a CF se **adequadas, necessárias** e com benefício maior que a restrição (proporcionalidade).
+> - **Pref. Belo Horizonte (2024 · Auditor de Controle Interno · ID 4001516483 · Gab C · p. 71):** ação afirmativa: só III (sujeita à reserva do possível); errados I (busca a igualdade **material**, não a formal) e II (é **temporária**).
+> - **DNIT (2024 · Analista · ID 4001571965 · Gab B · p. 72):** entre os direitos do art. 5º: ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de **lei** (legalidade).
+> - **DNIT (2024 · Analista · ID 4001571967 · Gab A · p. 73):** corretas I, II e III: direito autoral transmissível aos herdeiros pelo tempo que a lei fixar, proteção às participações em obras coletivas e à imagem e voz, direito de herança.
+> - **ENAM (2024 · Magistratura · ID 4002105851 · Gab E · p. 75):** corretas I, II e III: matrizes vida, liberdade, igualdade, segurança e propriedade; reserva mínima de justiça; colisão resolvida por **ponderação**, não subsunção.
+> - **Câmara dos Deputados (2023 · Analista · ID 4002042355 · Gab C · p. 77):** é inviolável a liberdade de consciência e de crença, assegurado o livre exercício dos cultos e garantida, **na forma da lei**, a proteção aos locais de culto.
+> - **PM-SP (2024 · Soldado · ID 4001698539 · Gab B · p. 80):** profissão sem lei regulamentadora: o exercício é **livre**.
+> - **TJ-AP (2024 · Técnico · ID 4001566393 · Gab C · p. 81):** pequena propriedade rural trabalhada pela família, sem empregados, por dívida da atividade produtiva: **não pode ser penhorada**, ainda que venda o excedente.
+> - **TJ-RJ (2024 · Residência · ID 4001644273 · Gab A · p. 82):** associação para fins lícitos: a autorização **nem deveria ter sido pedida** (é dispensada).
+> - **TJ-SE (2023 · Técnico · ID 4001427714 · Gab C · p. 83):** exerceu a profissão licitamente antes da lei; depois que a lei passa a exigir qualificações que ela não tem, **não pode continuar**.
+> - **DPE-RS (2023 · Técnico · ID 4001380398 · Gab C · p. 84):** ingresso em casa após desabamento para socorrer: pode ocorrer **sem consentimento** do morador.
+> - **Receita Federal (2023 · Analista Tributário · ID 4001335596 · Gab A · p. 86):** policiais entram em casa, sem ordem judicial, só pela aparência de quem a frequenta: ingresso **ilícito** (sem fundadas razões de flagrante).
+> - **MP-SP (2023 · Oficial de Promotoria · ID 4001334676 · Gab A · p. 87):** estrangeiro pode sair do território nacional **com seus bens**, nos termos da lei (art. 5º, XV).
+> - **TCE-ES (2023 · Conselheiro Substituto · ID 4001334256 · Gab B · p. 88):** lei que permite o sacrifício ritual de animais em cultos de matriz africana: **constitucional** (liberdade religiosa).
+> - **SEFAZ-BA (2022 · Agente de Tributos Estaduais · ID 4001072384 · Gab A · p. 89):** monarquista que se recusa a cumprir obrigação legal: recusa **lícita**, mas deve cumprir a prestação alternativa fixada em lei.
+> - **TCU (2021 · Auditor Federal de Controle Externo · ID 4000990946 · Gab B · p. 90):** biografia de político: **não depende de autorização** do biografado nem da família (liberdade de informação prepondera).
+> - **CGU (2021 · Auditor Federal de Finanças e Controle · ID 4000998293 · Gab A · p. 91):** recusa por convicção filosófica: lícita, mas deve cumprir a prestação alternativa, sob pena de **suspensão dos direitos políticos**.
+> - **PC-RJ (2021 · Oficial · ID 4000949797 · Gab B · p. 92):** suspensão das atividades de associação: só por **decisão judicial**, sem exigir trânsito em julgado (este é para a dissolução).
+> - **TJDFT (2022 · Analista · ID 4001064076 · Gab C · p. 93):** recusa por convicção política: cumpre a prestação alternativa; se recusar também, perde os direitos políticos, ativos e passivos.
+> - **PC-AM (2022 · Delegado · ID 4001006402 · Gab B · p. 95):** lei municipal que exige licença e controle prévio de moralidade para impressos: **ambos inconstitucionais** (licença e censura prévia).
+> - **TCE-AM (2021 · Auditor Técnico de Controle Externo · ID 4000816707 · Gab D · p. 95):** suspensão da habilitação por homicídio culposo no trânsito: **constitucional** (nenhum direito é absoluto; individualização da pena).
+> - **TCE-PI (2021 · Assistente · ID 4000818805 · Gab D · p. 96):** dissolução compulsória de associação por decisão do Secretário Municipal: inválida, exige **decisão judicial transitada em julgado**.
+> - **PC-RJ (2021 · Perito · ID 4000913036 · Gab D · p. 97):** reunião pacífica em local aberto: independe de autorização, exige só **prévio aviso** à autoridade.
+> - **TJ-CE (2019 · Técnico · ID 273536710 · Gab A · p. 98):** associação cujos membros andam armados e uniformizados: não pode funcionar (caráter **paramilitar**).
+> - **TJ-CE (2019 · Técnico · ID 273421464 · Gab B · p. 98):** lei que assegura assistência religiosa em entidades de internação coletiva, sem custo ao poder público: **compatível** com a CF.
+> - **DPE-RJ (2018 · Técnico Superior · ID 62127612 · Gab D · p. 99):** agentes entram em casa, contra a vontade do morador, para procurar criminoso, sem ordem judicial: conduta **ilícita**.
+> - **DPE-RJ (2018 · Técnico Superior · ID 62127794 · Gab B · p. 100):** pedido de desligamento negado pela associação: indeferimento equivocado, ninguém é obrigado a **permanecer** associado.
+> - **SASDH-RJ (2018 · Pedagogo · ID 1029553425 · Gab C · p. 100):** é livre a expressão intelectual, artística, científica e de comunicação, **independentemente de censura ou licença**.
+> - **Pref. Salvador (2019 · Analista · ID 4000069451 · Gab B · p. 101):** policial que vê crime em curso dentro de casa, à noite: **pode entrar** contra a vontade do morador e prender (flagrante).
+> - **TJ-SC (2018 · Técnico · ID 1657377794 · Gab B · p. 101):** críticas publicadas sem nenhuma identificação do autor: **contrárias à CF** (vedado o anonimato).
+> - **TJ-AL (2017 · Técnico · ID 59149437 · Gab C · p. 102):** notificação para se inscrever na associação sob pena de multa e inscrição tácita: Pedro **pode ignorar** (ninguém é obrigado a associar-se).
+> - **TJ-PI (2015 · Analista · ID 1619497924 · Gab A · p. 103):** ingresso em casa alheia sem permissão para prestar socorro: possível **em qualquer horário**.
+> - **TJ-RO (2015 · Analista · ID 1712392452 · Gab A · p. 104):** a inviolabilidade do domicílio não impede o ingresso, **mesmo à noite**, em flagrante delito.
+> - **CM Caruaru (2015 · Técnico Legislativo · ID 1176433694 · Gab C · p. 105):** fiscalização dos gastos públicos sem se identificar: exceção ao direito, por ser **vedado o anonimato**.
+> - **DPE-MT (2014 · Advogado · ID 4001375055 · Gab D · p. 105):** condução coercitiva para extrair sangue para perícia: decisão incorreta, viola a **intimidade** (ninguém é obrigado a fornecer material do próprio corpo).
+> - **TJ-BA (2014 · Analista · ID 1468114436 · Gab D · p. 106):** reserva de vagas por critério étnico-racial no ensino superior: **constitucional** (tratamento diferenciado justificado).
+> - **SSP-AM (2015 · Técnico · ID 1055708232 · Gab D · p. 107):** a inviolabilidade do domicílio **estende-se aos escritórios profissionais**.
+> - **FUNARTE (2014 · ID 4001344985 · adaptada · Gab Errado · p. 107):** "é livre a expressão..., ressalvado o direito de censura ou licença": errado, é **independentemente** de censura ou licença.
+> - **DPE-RJ (2014 · ID 4001375056 · adaptada · Gab Errado · p. 108):** liberdade de crença "desde que exercida no interior dos locais de culto": errado, a liberdade não tem essa restrição.
+> - **DPE-RJ (2014 · ID 4001375058 · adaptada · Gab Errado · p. 108):** crença religiosa como justificativa para recusar obrigação legal **e** a prestação alternativa: errado, aí há privação de direitos.
+> - **DPE-RJ (2014 · ID 4001375059 · adaptada · Gab Errado · p. 108):** "é vedada a assistência religiosa em entidades de internação coletiva": errado, ela é **assegurada**, nos termos da lei (art. 5º, VII).
+> - **DPE-RJ (2014 · Técnico Superior · ID 1500710627 · Gab D · p. 109):** exceção à inviolabilidade da casa: **determinação judicial, apenas durante o dia**.
+> - **FUNARTE (2014 · ID 4001375062 · adaptada · Gab Errado · p. 109):** quebra do sigilo telefônico por ordem judicial, **administrativa ou legislativa**: errado, só ordem judicial, para investigação criminal ou instrução penal.
+> - **FUNARTE (2014 · ID 4001389146 · adaptada · Gab Certo · p. 110):** direito autoral exclusivo, transmissível aos herdeiros pelo tempo que a lei fixar: certo (art. 5º, XXVII).
+> - **FUNARTE (2014 · ID 4001389147 · adaptada · Gab Errado · p. 110):** requisição com **prévia** indenização e autorização do proprietário: errado, a indenização é **ulterior**, se houver dano, e não há autorização.
+> - **TJ-AM (2013 · Analista · ID 1715703524 · Gab B · p. 111):** correta: impenhorabilidade da pequena propriedade rural trabalhada pela família, por débitos da atividade produtiva.
+> - **TJ-AM (2013 · Analista · ID 1569881897 · Gab E · p. 112):** correta: a reunião comunicada depois não pode frustrar outra **anteriormente convocada** para o mesmo local, ainda que maior.
+> - **SEGEP-MA (2013 · ID 4001375063 · adaptada · Gab Errado · p. 112):** "qualquer ofício está condicionado a condições legais": errado, só quando a lei estabelecer qualificações.
+> - **TJ-AM (2013 · ID 4001375064 · adaptada · Gab Certo · p. 113):** a liberdade profissional está sob **reserva legal qualificada**: as restrições devem se limitar às qualificações profissionais.
+> - **SEGEP-MA (2013 · ID 4001389141 · adaptada · Gab Errado · p. 113):** "a CF proscreveu qualquer discriminação, positiva ou negativa": errado, a discriminação **positiva** é admitida.
+> - **TJ-AM (2013 · ID 4001344986 · adaptada · Gab Certo · p. 114):** distinções razoáveis entre homens e mulheres são admitidas, como critérios diferentes de promoção na carreira militar: certo.
+> - **MP-MS (2013 · Técnico · ID 2029095299 · Gab E · p. 115):** só I correta (direitos do art. 5º valem para brasileiros e estrangeiros); errados II (direitos sociais têm força normativa e são judicializáveis) e III (o rol **não é taxativo**).
+> - **MPE-MS (2013 · ID 4001375069 · adaptada · Gab Certo · p. 116):** a exigência de diploma de jornalista não foi recepcionada pela CF/88: certo.
+> - **MPE-MS (2013 · ID 4001375070 · adaptada · Gab Certo · p. 116):** criar ordem ou conselho para fiscalizar o jornalismo configura controle prévio e censura: certo.
+> - **Senado (2012 · ID 4001385468 · adaptada · Gab Errado · p. 117):** o Judiciário pode determinar a revelação da fonte de jornalista para apurar crime: errado, o **sigilo da fonte** é resguardado.
+> - **OAB (2012 · Exame · ID 4001375065 · Gab A · p. 118):** o conceito de "casa" é abrangente e inclui **quarto de hotel** ocupado.
+> - **SEGEP-MA (2012 · Delegado · ID 1501106073 · Gab D · p. 119):** agentes entram em escritório de contabilidade de empresa investigada por sonegação para apreender livros: atuação incorreta, o escritório é **domicílio** e exige ordem judicial.
+> - **Fiocruz (2010 · Assistente · ID 4001389143 · Gab A · p. 120):** a livre manifestação do pensamento impõe ao manifestante a **vedação ao anonimato**.
+> - **PC-AP (2010 · ID 4001344988 · adaptada · Gab Certo · p. 120):** ninguém será privado de direitos por crença ou convicção, salvo se as invocar para fugir de obrigação a todos imposta e recusar a prestação alternativa: certo (art. 5º, VIII).
+> - **PC-AP (2010 · ID 4001375061 · adaptada · Gab Certo · p. 121):** é livre a expressão, independentemente de censura ou licença: certo (art. 5º, IX).
+> - **BADESC (2010 · Advogado · ID 984451514 · Gab E · p. 121):** correta a literalidade do art. 5º, XI: flagrante, desastre, socorro, ou, **durante o dia**, por determinação judicial.
+> - **PC-AP (2010 · ID 4001375066 · adaptada · Gab Certo · p. 122):** acesso à informação e sigilo da fonte quando necessário ao exercício profissional: certo (art. 5º, XIV).
+> - **PC-AP (2010 · ID 4001375067 · adaptada · Gab Errado · p. 122):** associações e cooperativas "sujeitas à prévia autorização estatal": errado, **independem** de autorização (art. 5º, XVIII).
+> - **Senado (2008 · ID 4001375068 · adaptada · Gab Errado · p. 123):** ingresso na casa, de dia, por ordem do **Presidente de CPI**: errado, é reserva de jurisdição (só o juiz).
+> - **Senado (2008 · ID 4001389145 · adaptada · Gab Certo · p. 124):** assegurado o acesso à informação e resguardado o sigilo da fonte: certo.
+
 ### Garantias Constitucionais Processuais e Penais (art. 5º, XXXIV a LXVII)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
@@ -1525,6 +1597,58 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 >
 > **O erro clássico:** marcar que tortura, terrorismo, tráfico ou crimes hediondos são imprescritíveis (eles prescrevem!), ou afirmar que o arquivamento do inquérito policial a pedido do MP autoriza a vítima a ajuizar ação penal privada subsidiária da pública (inciso LIX — só cabe em caso de **inércia** do MP).
 
+> [!example]- Questões FGV — Garantias processuais e penais e tratados, art. 5º, XXXIV a LXVII e §§ (PDF 4 e 5, cap. 4.3 e 5.3 — 50 questões FGV)
+> - **AL-TO (2024 · Procurador · ID 4001588670 · Gab E · p. 79):** corretas I, II e III: aprovação legislativa prévia como pressuposto (exceto 1824); o Congresso resolve definitivamente sobre tratados gravosos ao patrimônio nacional; assinatura já obriga a não frustrar o objeto do tratado (Convenção de Viena).
+> - **PC-MG (2025 · Médico Legista · ID 4001946947 · Gab D · p. 59):** devedor em alienação fiduciária ameaçado de prisão: **não pode ser preso** (só cabe prisão civil por alimentos; Súmula Vinculante 25).
+> - **PC-MG (2025 · Perito · ID 4001944406 · Gab A · p. 60):** taxa para certidão de interesse pessoal: exigência **inconstitucional**, é gratuita (art. 5º, XXXIV, b).
+> - **PC-MG (2025 · Investigador · ID 4001943058 · Gab A · p. 61):** lei que interpreta o silêncio do preso contra ele: afronta o **direito ao silêncio**, e a prova assim obtida é ilícita.
+> - **PC-MG (2025 · Médico Legista · ID 4001946960 · Gab C · p. 63):** V-F-F: a lei punirá a discriminação (V); "a lei penal não retroagirá nas hipóteses previstas na CF" (F, retroage para beneficiar o réu); tortura "salvo estado de necessidade" (F).
+> - **Pref. Caraguatatuba (2024 · Fiscal de Posturas · ID 4001899043 · Gab D · p. 64):** corretas I (sem pena de morte, salvo guerra declarada) e III (liberdade de expressão); errada II (há desapropriação).
+> - **ADAB (2024 · Técnico · ID 4002226059 · Gab B · p. 65):** os direitos expressos na CF **não excluem** outros decorrentes do regime, dos princípios e dos tratados (art. 5º, § 2º).
+> - **Câmara dos Deputados (2023 · Analista · ID 4002034079 · Gab C · p. 67):** corretas I (promover a dignidade) e III (presunção de inocência até o trânsito); erradas II (aplicação imediata, sem regulamento) e IV (tortura nunca é tolerada).
+> - **Câmara dos Deputados (2023 · Analista · ID 4002034081 · Gab E · p. 69):** o § 3º do art. 5º prevê a equiparação à emenda dos tratados de direitos humanos aprovados por quórum qualificado.
+> - **PM-RJ (2024 · Soldado · ID 4001579408 · Gab B · p. 70):** prisão em flagrante só por portar mochila preta: ilegal, deve ser **imediatamente relaxada** pelo juiz.
+> - **TJ-AP (2024 · Analista · ID 4001566654 · Gab D · p. 71):** civilmente identificado obrigado à identificação datiloscópica: **vedada**, ressalvadas as hipóteses previstas em lei.
+> - **CM Fortaleza (2024 · Analista · ID 4001586585 · Gab A · p. 73):** correta: tortura, tráfico, terrorismo e hediondos são **inafiançáveis e insuscetíveis de graça ou anistia** (art. 5º, XLIII).
+> - **ALESC (2024 · Analista · ID 4001625620 · Gab C · p. 74):** o Estado indeniza o condenado por **erro judiciário** e quem fica preso além do tempo da sentença (art. 5º, LXXV).
+> - **TJ-MS (2024 · Técnico · ID 4001621826 · Gab D · p. 75):** condenado morre sem deixar patrimônio: os filhos **não cumprem a pena nem ressarcem** o dano (a reparação só vai até o patrimônio transferido).
+> - **TJ-AP (2024 · Analista · ID 4001570132 · Gab A · p. 78):** preso em flagrante que se atribui falsa identidade: a **autodefesa não legitima** a conduta (é crime).
+> - **TJ-SC (2024 · Técnico · ID 4001651500 · Gab D · p. 81):** criar tribunal só para julgar terroristas já presos: **vedado**, seria tribunal de exceção.
+> - **TJ-SC (2024 · Técnico · ID 4001651557 · Gab E · p. 83):** o **racismo** é crime inafiançável e imprescritível, sujeito a reclusão.
+> - **SEFAZ-MG (2023 · Auditor Fiscal · ID 4001301271 · Gab E · p. 85):** tratado de direitos humanos só assinado: terá status de emenda **se** aprovado em cada Casa, em dois turnos, por 3/5.
+> - **SEE-MG (2023 · Professor · ID 4001440594 · Gab D · p. 87):** tratado de direitos humanos mais benéfico que a CF: incorporado como emenda se aprovado em cada Casa, em dois turnos, por 3/5.
+> - **Receita Federal (2023 · Auditor Fiscal · ID 4001336319 · Gab C · p. 88):** três tratados (3/5 em dois turnos; maioria absoluta; maioria simples) que colidem com artigo da CF e com lei: gabarito "apenas o primeiro tratado revogou o Art. X da Constituição, mas não recepcionou o Art. Y da Lei nº 123" (só o aprovado pelo rito do § 3º tem força de emenda).
+> - **TJ-SE (2023 · Analista · ID 4001423454 · Gab C · p. 89):** lei penal posterior que agrava em uns pontos e abranda em outros: só incide nos aspectos **mais benéficos**.
+> - **Câmara dos Deputados (2023 · Analista · ID 4001485971 · Gab D · p. 91):** tratado de extradição posterior ao crime pode ser aplicado, mas violar segredo de Estado é **crime político**: não há extradição.
+> - **Pref. Rio de Janeiro (2023 · Fiscal de Rendas · ID 4001396121 · Gab B · p. 92):** vereador que pede dados de gastos ao Prefeito sem passar pela Mesa: MS **procedente**, ele não deixa de ser cidadão (direito à informação).
+> - **SEFAZ-AM (2022 · Auditor Fiscal · ID 4001040484 · Gab D · p. 94):** lei que exige **depósito prévio** para recurso administrativo: inconstitucional, afronta o direito de petição (Súmula Vinculante 21).
+> - **TJDFT (2022 · Analista · ID 4001069871 · Gab C · p. 95):** estrangeiro condenado por crime comum: pode ser extraditado, aplicando-se o tratado celebrado **depois** do crime.
+> - **PC-RJ (2021 · Oficial · ID 4000963470 · Gab A · p. 96):** taxa para protocolar petição ao poder público: **não pode ser exigida**.
+> - **PM-RJ (2021 · Oficial · ID 4000836888 · Gab A · p. 96):** equivalência a emenda: aprovação em cada Casa, em dois turnos, por **3/5**.
+> - **TCE-AM (2021 · Auditor Técnico de Controle Externo · ID 4000838329 · Gab A · p. 97):** convenção aprovada em dois turnos por 3/5: equivalente a **emenda constitucional**.
+> - **PC-RJ (2021 · Oficial · ID 4000949690 · Gab B · p. 98):** requisitos do benefício cumpridos antes da lei que o suprimiu: protegido pelo **direito adquirido**.
+> - **SEFAZ-ES (2021 · Auditor Fiscal · ID 4000823768 · Gab B · p. 99):** parlamentar que pede ao Prefeito documentos não sigilosos de gastos: pedido **deferido**, como cidadão.
+> - **PM-RJ (2021 · Oficial · ID 4000836643 · Gab A · p. 100):** pedido ao MP de dados sobre gastos com terceirizadas: **deferido** (órgão público e informação de interesse coletivo).
+> - **TJ-CE (2019 · Técnico · ID 271742388 · Gab E · p. 101):** tratado aprovado em cada Casa, em dois turnos, por unanimidade: natureza de **emenda constitucional** (supera os 3/5).
+> - **TJ-SC (2018 · Analista Jurídico · ID 1603658502 · Gab A · p. 103):** processo administrativo disciplinar sem advogado: não afronta a CF se assegurados contraditório e ampla defesa (Súmula Vinculante 5).
+> - **TJ-AL (2017 · Técnico · ID 59156206 · Gab E · p. 103):** lei nova que daria a João bem já decidido em favor de Pedro: o bem fica com Pedro (**coisa julgada**).
+> - **COMPESA (2016 · Analista · ID 230796828 · Gab E · p. 104):** art. 5º, XLV (reparação do dano estendida aos sucessores, nos termos da lei): eficácia **contida**, aplicabilidade direta.
+> - **TJ-PI (2015 · Analista · ID 1687959440 · Gab C · p. 105):** art. 5º, LXI (prisão só em flagrante ou por ordem judicial, salvo crimes militares definidos em lei): eficácia **contida**.
+> - **DPE-RO (2015 · Analista · ID 967167667 · Gab D · p. 106):** cumpridos os requisitos da aposentadoria, há **direito adquirido**, ainda que o pedido venha depois da lei nova.
+> - **DPE-RO (2015 · Técnico · ID 1001453912 · Gab A · p. 107):** a lei penal **só retroage para beneficiar** o réu.
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1533463861 · Gab B · p. 107):** não há direito adquirido a **regime jurídico** (FGTS, que não tem natureza contratual).
+> - **DPE-RJ (2014 · Técnico Médio · ID 1497014743 · Gab A · p. 110):** exceção à inafastabilidade: ações sobre disciplina e competições desportivas só depois de esgotada a **justiça desportiva**.
+> - **TJ-AM (2013 · Juiz · ID 4001375904 · Gab B · p. 110):** penas previstas no art. 5º, XLVI: entre outras, **multa, prestação social alternativa e interdição de direitos**.
+> - **Hemocentro-SP (2013 · Advogado · ID 1546605813 · Gab B · p. 111):** pena de morte por traição em guerra declarada: **admitida** na guerra externa.
+> - **Fiocruz (2010 · Assistente · ID 4001385417 · Gab B · p. 112):** só II correta (certidão para interesse pessoal sem taxa); erradas I (defesa do consumidor está no art. 5º, XXXII) e III (informações de interesse coletivo também são prestadas).
+> - **TJ-AM (2013 · Analista · ID 1568395628 · Gab C · p. 113):** correta: gravação ambiental de circuito interno de TV pode ser **prova** de crime no processo penal.
+> - **Senado (2011 · Técnico Legislativo · ID 4000656904 · Gab B · p. 113):** incorreta: "a lei só restringe a publicidade em crimes contra a família" (restringe para defesa da intimidade ou interesse social).
+> - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 32913146 · Gab B · p. 114):** a prisão civil está restrita à dívida de **alimentos**.
+> - **PC-AP (2010 · ID 4001345225 · adaptada · Gab Certo · p. 115):** brasileiro não é extraditado, salvo o **naturalizado**, por crime comum anterior à naturalização ou tráfico de drogas: certo.
+> - **Senado (2008 · Advogado · ID 4000120773 · Gab C · p. 115):** correta: pela presunção de inocência, a prisão decretada antes do trânsito em julgado tem **natureza cautelar**.
+> - **Senado (2008 · ID 4001375906 · adaptada · Gab Errado · p. 116):** "nenhum brasileiro será extraditado, exceto por tráfico e terrorismo": errado, a exceção é só do naturalizado e não inclui terrorismo.
+> - **SEFAZ-RJ (2011 · Analista de Controle Interno · ID 34239684 · Gab D · p. 117):** processo previdenciário sem solução após dez anos: viola a **duração razoável do processo**.
+
 ## Remédios Constitucionais (art. 5º, LXVIII a LXXIII e LXXVII da CF/1988)
 
 ### - Habeas Corpus
@@ -1558,6 +1682,11 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > **Súmula 693/STF:** "Não cabe habeas corpus contra decisão condenatória a pena de multa, ou relativo a processo em curso por infração penal a que a pena pecuniária seja a única cominada."
 > **Súmula 694/STF:** "Não cabe habeas corpus contra a imposição da pena de exclusão de militar ou de perda de patente ou de função pública."
 > **Súmula 695/STF:** "Não cabe habeas corpus quando já extinta a pena privativa de liberdade."
+
+> [!example]- Questões FGV — Habeas corpus (PDF 5, cap. 5.11 — 3 questões FGV)
+> - **PM-RJ (2024 · Oficial · ID 4001692079 · Gab D · p. 155):** prisão ilegal por delegado: **habeas corpus**, julgado pelo juiz de primeira instância.
+> - **Polícia Penal-BA (2024 · Agente · ID 4001763932 · Gab D · p. 161):** corretas I (ação popular) e III (mandado de segurança); errada II (informação e retificação de dados pessoais é **habeas data**, não habeas corpus).
+> - **TJ-AM (2013 · Analista · ID 1569771080 · Gab D · p. 195):** correta: não cabe habeas corpus como **substitutivo** de recurso com efeito suspensivo em matéria penal.
 
 ### -Mandado de Segurança
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
@@ -1608,6 +1737,20 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > **Súmula 630/STF:** "A entidade de classe tem legitimação para o mandado de segurança ainda quando a pretensão veiculada interesse apenas a uma parte da respectiva categoria."
 > **Súmula 632/STF:** "É constitucional lei que fixa o prazo de decadência para a impetração de mandado de segurança."
 
+> [!example]- Questões FGV — Mandado de segurança (PDF 5, cap. 5.11 — 12 questões FGV)
+> - **PC-SC (2024 · Delegado · ID 4001521790 · Gab A · p. 158):** empresa à qual se negou arbitrariamente acesso a dados de licitação: **mandado de segurança individual** (não é dado pessoal, então não é habeas data).
+> - **ALE-PR (2024 · Analista · ID 4001580296 · Gab B · p. 160):** correta: MS protege direito líquido e certo não amparado por habeas corpus ou habeas data, contra ilegalidade de autoridade pública.
+> - **ISS-RJ (2023 · Fiscal de Rendas · ID 4001739429 · adaptada · Gab Errado · p. 163):** vereador que pede dados de programa social: MS improcedente porque o certo seria habeas data, errado (a informação não é pessoal; ele age como cidadão).
+> - **CAGE-RS (2025 · Auditor do Estado · ID 4001927008 · Gab C · p. 164):** recurso administrativo com efeito suspensivo **não impede** MS contra **omissão** da autoridade.
+> - **TCE-ES (2023 · Conselheiro Substituto · ID 4001334301 · Gab B · p. 173):** MS contra ato do TCE, com informações prestadas pelo Secretário de Educação: a **teoria da encampação** é inaplicável na hipótese.
+> - **DPE-RJ (2018 · Técnico Médio · ID 62123627 · Gab D · p. 183):** matrícula negada por escrito, de forma arbitrária: **mandado de segurança** (direito líquido e certo à educação).
+> - **SEFIN-RO (2017 · Contador · ID 50816466 · Gab D · p. 186):** pedido com todos os documentos indeferido sem fundamentação: **mandado de segurança** (prova documental pré-constituída).
+> - **IBGE (2016 · Analista · ID 1691941722 · Gab A · p. 188):** MS protege direito líquido e certo contra ato do poder público ou de **agente privado no exercício de função delegada**.
+> - **DPE-RJ (2014 · Técnico Médio · ID 1496724580 · Gab B · p. 189):** cabe MS contra ato de órgãos de partidos políticos, administradores de autarquias e particulares no exercício de atribuições do poder público (Lei 12.016/2009).
+> - **TJ-AM (2013 · Analista · ID 1569987415 · Gab B · p. 192):** correta: o MS não pode ter por objeto o pagamento de **remunerações atrasadas** a servidor (não substitui ação de cobrança).
+> - **SEGEP-MA (2013 · Agente Penitenciário · ID 1016966652 · Gab D · p. 193):** correta: partido político com representação no Congresso tem legitimidade para o **MS coletivo**.
+> - **TJ-AM (2013 · Analista · ID 1569193638 · Gab D · p. 194):** correta: se o direito depende de fatos não comprovados já na impetração, **não se concede** a segurança.
+
 ### -Mandado de Injunção
 - [ ] status [dom:: 1] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/379?indice=1&materia=370)
@@ -1640,6 +1783,13 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 >
 > **Lei 13.300/2016, art. 8º:** "Reconhecido o estado de mora legislativa, será deferida a injunção para: I – determinar prazo razoável para que o impetrado promova a edição da norma regulamentadora; II – estabelecer as condições em que se dará o exercício dos direitos, das liberdades ou das prerrogativas reclamados ou, se for o caso, as condições em que poderá o interessado promover ação própria visando a exercê-los, caso não seja suprida a mora legislativa no prazo determinado. Parágrafo único. Será dispensada a determinação a que se refere o inciso I do caput quando comprovado que o impetrado deixou de atender, em mandado de injunção anterior, ao prazo estabelecido para a edição da norma."
 > **Art. 9º:** "A decisão terá eficácia subjetiva limitada às partes e produzirá efeitos até o advento da norma regulamentadora. § 1º Poderá ser conferida eficácia ultra partes ou erga omnes à decisão, quando isso for inerente ou indispensável ao exercício do direito, da liberdade ou da prerrogativa objeto da impetração."
+
+> [!example]- Questões FGV — Mandado de injunção (PDF 5, cap. 5.11 — 5 questões FGV)
+> - **CVM (2024 · Analista · ID 4001673810 · Gab B · p. 168):** falta de norma que torna inviável exercício de direitos e prerrogativas da cidadania: **mandado de injunção**.
+> - **Câmara dos Deputados (2023 · Analista · ID 4001485859 · Gab D · p. 171):** MI 284 (1992, só declara a mora) e MI 712 (2007, greve dos servidores, norma para todos): teoria **não concretista** e **concretista direta geral**.
+> - **TJ-MS (2022 · Analista · ID 4001072245 · Gab C · p. 176):** associação de pessoas com deficiência tem legitimidade para o **MI coletivo**, ainda que o direito também pertença a outros e sem autorização especial.
+> - **MP-GO (2022 · Analista Jurídico · ID 4001032626 · Gab A · p. 177):** **nenhuma** conclusão certa; uma delas: a norma regulamentadora superveniente **mais favorável** retroage aos beneficiados pelo MI (Lei 13.300/2016, art. 11).
+> - **MP-AL (2018 · Técnico · ID 460877812 · Gab B · p. 186):** direito constitucional inviabilizado por falta de norma regulamentadora: **mandado de injunção**.
 
 ### -Habeas Data
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
@@ -1679,6 +1829,19 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > **Súmula 2/STJ:** "Não cabe o habeas data (CF, art. 5º, LXXII, letra 'a') se não houve recusa de informações por parte da autoridade administrativa."
 > **Tema 290/STF (RE 673.707):** "O Habeas Data é a garantia constitucional adequada para a obtenção, pelo próprio contribuinte, dos dados concernentes ao pagamento de tributos constantes de sistemas informatizados de apoio à arrecadação dos órgãos da administração fazendária dos entes estatais."
 
+> [!example]- Questões FGV — Habeas data (PDF 5, cap. 5.11 — 11 questões FGV)
+> - **TRF1 (2024 · Analista · ID 4001786972 · Gab C · p. 157):** servidora que pede dados do próprio assentamento funcional, com justificativa só "pessoal": as informações deviam ser fornecidas; cabe **habeas data**, que é gratuito.
+> - **TJ-AP (2024 · Analista · ID 4001571312 · Gab A · p. 166):** anotar no banco de dados a explicação sobre informação verdadeira, mas sob discussão judicial: o **habeas data** serve a essa finalidade (Lei 9.507/1997).
+> - **Câmara dos Deputados (2023 · Analista · ID 4001484876 · Gab C · p. 170):** habeas data instruído com prova da **recusa** administrativa ou do decurso de mais de 10 dias sem decisão.
+> - **TJ-BA (2023 · Conciliador · ID 4001377734 · Gab E · p. 172):** retificar dado cadastral municipal incorreto: **habeas data**.
+> - **SEFAZ-AM (2022 · Auditor Fiscal · ID 4001040442 · Gab D · p. 176):** dados incorretos sobre a deficiência em cadastro público e retificação negada: **habeas data**.
+> - **PM-RJ (2021 · Oficial · ID 4000836639 · Gab B · p. 178):** habeas data sem pedido prévio de retificação na via administrativa: **não deve ser conhecido** (Súmula 2 do STJ).
+> - **ALE-RO (2018 · Consultor Legislativo · ID 62121784 · Gab D · p. 185):** contribuinte a quem o Município nega, por sigilo, informações sobre ele mesmo: **habeas data**.
+> - **COMPESA (2016 · Analista · ID 230824543 · Gab D · p. 187):** dados incorretos em empresa pública estadual: habeas data, que exige prova do **indeferimento** administrativo.
+> - **DPE-RO (2015 · Técnico · ID 992574500 · Gab B · p. 188):** o habeas data pode ser usado para **retificar dados**.
+> - **DPE-RJ (2014 · Técnico Superior · ID 1507595963 · Gab D · p. 190):** remédio para conhecer informações pessoais em bancos de dados públicos: **habeas data**.
+> - **SUDENE (2013 · Analista · ID 1153361625 · Gab B · p. 195):** acesso negado por ato do **Ministro da Justiça**: habeas data de competência do **STJ**.
+
 ### -Ação Popular
 - [ ] status [dom:: 1] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2080?indice=1&materia=370)
@@ -1717,6 +1880,20 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > **A ideia em uma frase:** se o pedido é para **conhecer, retificar ou anotar dados sobre a PRÓPRIA pessoa do impetrante** em banco de dados público/governamental (ex.: SINCOR da Receita Federal — Tema 290) após **recusa administrativa**, o remédio é **Habeas Data**; se o pedido é para obter **certidão** (art. 5º, XXXIV, *b*) ou acessar **informações sobre terceiros ou de interesse coletivo/geral** (ex.: gastos de gabinete parlamentar, licitações — art. 5º, XXXIII), o remédio é **Mandado de Segurança**; e se o pedido é feito por um **cidadão (eleitor)** para **anular ato lesivo** ao patrimônio público, moralidade administrativa, meio ambiente ou patrimônio histórico-cultural, é **Ação Popular** (julgada sempre em **1ª instância**).
 >
 > **O erro clássico:** afirmar que todos os remédios constitucionais são gratuitos (só **HC** e **HD** são incondicionalmente gratuitos, e a **Ação Popular** é gratuita salvo comprovada má-fé; **MS** e **MI** têm custas!), ou esquecer que no **MI Coletivo** (Lei 13.300/2016) o **Ministério Público** e a **Defensoria Pública** também são legitimados ativos expressos.
+
+> [!example]- Questões FGV — Ação popular e gratuidade (PDF 5, cap. 5.11 — 12 questões FGV)
+> - **Pref. Caraguatatuba (2024 · Fiscal Municipal · ID 4001739599 · adaptada · Gab Certo · p. 162):** ação popular cabe a qualquer cidadão, nato ou naturalizado, no gozo dos direitos políticos, contra ato lesivo ao patrimônio público, à moralidade, ao meio ambiente e ao patrimônio histórico: certo.
+> - **Pref. São José dos Campos (2024 · ID 4001739603 · adaptada · Gab Certo · p. 163):** cidadão não pode usar ação popular para **direitos individuais homogêneos** de usuários de concessionária; o MP pode, por ação civil pública: certo.
+> - **IPHAN (2025 · Antropologia · ID 4002029970 · Gab D · p. 166):** anular ato ilegal lesivo ao patrimônio histórico e cultural: **ação popular**.
+> - **TJ-BA (2023 · Conciliador · ID 4001377739 · Gab A · p. 169):** dano ambiental a rio que atravessa vários Municípios: interesses **difusos**.
+> - **TCE-ES (2022 · Auditor de Controle Externo · ID 4001328264 · Gab E · p. 175):** espanhola residente no Brasil que quer o ressarcimento de desvios: **não pode ajuizar** nenhuma ação constitucional (não é cidadã).
+> - **Pref. Salvador (2019 · Fiscal de Serviços Municipais · ID 316779610 · Gab D · p. 182):** a condição de **eleitor** é imprescindível para a **ação popular**.
+> - **DPE-RJ (2018 · Técnico Médio · ID 62123643 · Gab B · p. 183):** cidadã quer o ressarcimento de danos ao patrimônio público: **ação popular**.
+> - **TJ-SC (2018 · Oficial · ID 1627734110 · Gab E · p. 184):** anular atos lesivos ao patrimônio público: Pedro poderia ajuizar **ação popular**.
+> - **CM Salvador (2017 · Legislativa · ID 1778907251 · Gab E · p. 184):** anular atos lesivos ao patrimônio público: ação popular, que exige **prévio alistamento eleitoral**.
+> - **FUNARTE (2014 · Cenógrafo · ID 1029872304 · Gab D · p. 190):** obra ilegal que descaracteriza bem tombado: **ação popular**.
+> - **TJ-AM (2013 · Leiloeiro · ID 1671693403 · Gab E · p. 191):** **não** tem gratuidade expressa na CF o **mandado de segurança** (ação popular, HC e HD têm).
+> - **TJ-AM (2013 · Assistente · ID 1687130348 · Gab C · p. 196):** prefeito que frauda documentos para permitir construção em parque estadual: **ação popular**.
 
 ## - Direitos e Garantias Fundamentais (art. 6º a 17);
 
