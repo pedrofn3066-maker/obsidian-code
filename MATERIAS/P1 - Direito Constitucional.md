@@ -460,6 +460,20 @@ QUANTO À EXTENSÃO:
 |**Estabilidade**|**Rígida** _(para alguns, Super-rígida)_|Modificável apenas por **Emendas Constitucionais**; possui **cláusulas pétreas**.|
 |**Extensão**|**Analítica (Prolixa, Longa)**|Texto **detalhado e abrangente**, trata de diversos temas além da organização estatal.|
 |**Finalidade**|**Dirigente (Programática)**|Traça **objetivos e diretrizes para a ação do Estado** com **normas programáticas**.|
+
+> [!example]- Questões FGV — Classificação das Constituições (PDF 1, cap. 1.6 e 1.8 — 12 questões FGV)
+> - **TRT-MT (2025 · ID 4002120138 · Gab D · p. 35):** Constituição que fixa valores do momento da promulgação e traça os programas de governo: **dogmática e dirigente**.
+> - **SEGEP-MA (2012 · Delegado · ID 1839880134 · Gab D · p. 42):** na CF/88 **coexistem** normas materialmente constitucionais e normas apenas formalmente constitucionais.
+> - **TJ-CE (2019 · ID 271777557 · Gab D · p. 44):** outorgada e depois submetida a plebiscito, com uma parte de reforma qualificada e outra por lei ordinária: **cesarista e semirrígida**.
+> - **ALE-RO (2018 · Advogado · ID 199833934 · Gab B · p. 45):** mesma estrutura, com livre iniciativa e função social da propriedade juntas: **cesarista, semirrígida e compromissória**.
+> - **TJ-AL (2017 · ID 59309594 · Gab B · p. 46):** Constituição do País Delta: **cesarista, formal e semirrígida**.
+> - **MP-RJ (2016 · ID 574246462 · Gab D · p. 47):** **rígida** é a Constituição que só pode ser reformada por processo qualificado, mais complexo que o comum.
+> - **SMF Cuiabá (2016 · Auditor Fiscal · ID 62023609 · Gab C · p. 47):** uma parte imutável, outra com reforma qualificada e a terceira pelo processo da lei comum: **semirrígida**.
+> - **TJ-PI (2015 · ID 1645036458 · Gab E · p. 48):** normas imutáveis, normas alteráveis pelo processo ordinário e normas de reforma qualificada: **semirrígida**.
+> - **TJ-RO (2015 · ID 1712289620 · Gab E · p. 49):** plebiscito do texto imposto, poucas normas alteráveis como lei ordinária e cláusulas pétreas: **cesarista e semiflexível**.
+> - **BADESC (2010 · ID 984486479 · Gab C · p. 49):** a CF/88 é **promulgada, rígida e analítica**.
+> - **TRE-PA (2010 · ID 4000409976 · Gab E · p. 50):** quanto à estabilidade, a CF/88 é **rígida** (reforma mais rigorosa que a da lei comum).
+> - **TJ-PA (2007 · Juiz · ID 1220362686 · Gab E · p. 50):** CF/88: **formal** (conteúdo), **escrita** (forma), **dogmática** (elaboração), **promulgada** (origem), **rígida** (estabilidade).
 #### Complemento Doutrinário: Novas Concepções, Estrutura e Classificações Avançadas *(2. Aula 01 - Teoria geral da Constit, pp. 3–34)*
 
 - **Concepções contemporâneas sobre o conceito de Constituição (além de Lassalle, Schmitt, Kelsen e Hesse):**
@@ -499,6 +513,29 @@ QUANTO À EXTENSÃO:
 > **A ideia em uma frase:** **Loewenstein** classifica a Constituição pelo critério **ontológico** (correspondência entre o texto e a realidade do poder) usando a metáfora do **vestuário**: **Normativa** (*roupa sob medida* — efetiva), **Nominal/Nominalista** (*roupa folgada guardada no armário* — bem-intencionada/educativa, mas ainda ineficaz por falta de maturidade social) e **Semântica** (*disfarce/fantasia* — fachada para legitimar ditaduras, como as Cartas de 1937 e 1967/69).
 >
 > **O erro clássico:** confundir a **Constituição Semântica** de Loewenstein (instrumento de dominação autoritária) com a **Constituição Nominalista** (que busca sinceramente limitar o poder, mas esbarra no descompasso socioeconômico) ou trocar os autores, atribuindo a **Constituição Dirigente** (Canotilho) ou a **Constituição Dúctil** (Zagrebelsky) a Loewenstein.
+
+### Hierarquia das normas, tratados de direitos humanos e elementos da Constituição
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Entre normas constitucionais originárias não há hierarquia** (PDF 1, p. 91): não cabe declarar uma inconstitucional em face de outra (tese das "normas constitucionais inconstitucionais" rejeitada); as emendas, ao contrário, podem ser controladas.
+- **Tratados de direitos humanos:** aprovados pelo rito do art. 5º, § 3º (cada Casa, dois turnos, 3/5) → equivalentes a **emenda**; aprovados pelo rito comum → **supralegais** (abaixo da CF, acima das leis). Demais tratados → status de lei ordinária.
+- **Mesma hierarquia (atos primários do art. 59):** lei complementar, lei ordinária, lei delegada, medida provisória, decreto legislativo, resolução; o **decreto regulamentar** é ato secundário, abaixo da lei.
+- **Elementos da Constituição:** orgânicos (estrutura do Estado e do poder: divisão dos Poderes, sistema de governo), limitativos (direitos fundamentais), socioideológicos, de estabilização constitucional e formais de aplicabilidade.
+
+> [!quote]- Texto literal (PDF 1, p. 91)
+> "Não existe hierarquia entre normas constitucionais originárias. Assim, não importa qual é o conteúdo da norma. Todas as normas constitucionais originárias têm o mesmo status hierárquico."
+> "Os demais tratados internacionais sobre direitos humanos, aprovados pelo rito ordinário, têm, segundo o STF, status supralegal. Isso significa que se situam logo abaixo da Constituição e acima das demais normas do ordenamento jurídico."
+
+> [!info]- Ponte
+> Tratados e o art. 5º, §§ 2º a 4º: [[P1 - Direito Constitucional#Teoria Geral dos Direitos Fundamentais e Tratados Internacionais de Direitos Humanos (art. 5º, §§ 1º a 4º)]].
+
+> [!example]- Questões FGV — Hierarquia e elementos (PDF 1, cap. 1.14 — 6 questões FGV)
+> - **ALE-TO (2024 · ID 4001591108 · Gab C · p. 95):** corretas I e III (na interpretação conforme, a lei é lida a partir da Constituição e atribui-se sentido à própria norma constitucional).
+> - **PM-RJ (2024 · ID 4001579405 · Gab E · p. 96):** pós-EC 45/2004, tratados de direitos humanos têm natureza **supralegal**, salvo se aprovados com equivalência às emendas.
+> - **TCE-RJ (2015 · Auditor · ID 48318219 · Gab D · p. 98):** tratados de direitos humanos podem ter natureza **supralegal ou constitucional**.
+> - **AL-MT (2013 · adaptada · ID 4001340893 · Gab Certo · p. 98):** hierarquia entre normas constitucionais originárias é **incompatível** com o sistema de Constituição rígida.
+> - **SEFAZ-RJ (2011 · Analista · ID 34227635 · Gab D · p. 98):** **não** tem a mesma hierarquia das espécies do art. 59 o **decreto**.
+> - **SEFAZ-RJ (2008 · Auditor Fiscal · ID 4000789518 · Gab B · p. 99):** elementos **orgânicos**: a divisão dos Poderes e o sistema de governo.
 
 ## - Eficácia, Aplicação e Interpretação das normas constitucionais;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
@@ -555,6 +592,33 @@ A pirâmide representa bem como funciona a hierarquia das normas.
     - **3ª Normas infraconstitucionais:** leis, medidas provisórias, decretos legislativos, resoluções legislativas, tratados internacionais não referente a direitos humanos, decretos autônomos (geram direitos ou deveres).
     - **4ª Normas infralegais:** instruções normativas, decretos regulamentares (não geram direitos ou deveres).
 
+> [!example]- Questões FGV — Eficácia e aplicabilidade (PDF 1, cap. 1.9 e 1.11 — 25 questões FGV)
+> - **FGV (2021 · adaptada · ID 4001379734 · Gab Certo · p. 58):** art. 26, I (águas, ressalvadas *na forma da lei* as decorrentes de obras da União): eficácia **contida** e aplicabilidade imediata.
+> - **Pref. São José dos Campos (2024 · Auditor Tributário · ID 4001506243 · Gab D · p. 66):** art. 224 (Congresso instituirá o Conselho de Comunicação Social, *na forma da lei*): **limitada, de princípio institutivo**.
+> - **Pref. Caraguatatuba (2024 · Procurador · ID 4001895512 · Gab C · p. 67):** art. 19, I (vedação de aliança com cultos, ressalvada *na forma da lei* a colaboração de interesse público): **contida** e de aplicabilidade imediata.
+> - **ALE-TO (2024 · ID 4001598847 · Gab C · p. 68):** art. 31, § 3º, parte final (o contribuinte questionará as contas *nos termos da lei*): **limitada**.
+> - **PM-RJ (2024 · Oficial · ID 4001691939 · Gab B · p. 70):** a norma de eficácia limitada já **revoga** a legislação anterior incompatível.
+> - **TRF1 (2024 · ID 4001787883 · Gab C · p. 71):** emenda que determina a criação de conselho por lei complementar: **limitada, de princípio institutivo**.
+> - **TRF1 (2024 · ID 4001786967 · Gab B · p. 72):** norma que dá benefício aos servidores mas permite que a lei afaste sua incidência: **contida**.
+> - **Pref. Rio de Janeiro (2023 · ID 4001535612 · Gab B · p. 73):** norma programática depende de integração, mas, mesmo sem ela, já **revogou** a legislação incompatível.
+> - **TJ-BA (2023 · ID 4001377736 · Gab D · p. 74):** art. 5º, LXXVI (gratuidade do registro e da certidão para os pobres, *na forma da lei*): para a banca, **limitada e programática**.
+> - **TCE-ES (2022 · ID 4001328263 · Gab C · p. 76):** art. 75, parágrafo único (Constituições estaduais disporão sobre os Tribunais de Contas, com 7 Conselheiros): **limitada, de princípio institutivo**.
+> - **SEFAZ-MG (2023 · Auditor Fiscal · ID 4001301256 · Gab B · p. 77):** Ernesto estudou norma **limitada de princípio institutivo**; Antônio, norma **contida** (direito fruível que a lei pode restringir).
+> - **SEFAZ-AM (2022 · Auditor Fiscal · ID 4001040434 · Gab E · p. 78):** normas programáticas **têm eficácia**, limitada: orientam a interpretação e revogam as normas anteriores incompatíveis.
+> - **TCU (2021 · Auditor Federal de Controle Externo · ID 4000990937 · Gab A · p. 79):** o GEXX erra só ao dizer que o conflito entre direitos de primeira dimensão se resolve no **plano da validade** (colisão de princípios se resolve por ponderação).
+> - **PC-RJ (2021 · ID 4000949692 · Gab D · p. 80):** art. 26, I (*ressalvadas, na forma da lei, as decorrentes de obras da União*): **contida** e aplicabilidade imediata.
+> - **CM Salvador (2017 · ID 228443110 · Gab B · p. 83):** art. 144, § 8º (Municípios poderão constituir guardas, *conforme dispuser a lei*): **limitada** e aplicabilidade mediata.
+> - **ALE-RO (2018 · Consultor · ID 62121746 · Gab C · p. 84):** art. 121, caput (lei complementar disporá sobre a Justiça Eleitoral): **limitada, de princípio institutivo**.
+> - **AL-RO (2018 · adaptada · ID 4001340615 · Gab A · p. 85):** direitos sociais que dependem de lei para detalhar prestações, beneficiários e custeio: **limitada, de princípio programático**.
+> - **CM Salvador (2017 · ID 234140291 · Gab D · p. 85):** direito que a lei pode restringir, e restringiu, sem lesão: **contida**.
+> - **TJ-AL (2017 · ID 59310295 · Gab A · p. 86):** art. 5º, LVIII (identificação criminal *salvo nas hipóteses previstas em lei*): **contida** e aplicabilidade imediata.
+> - **TJ-AL (2018 · adaptada · ID 4001340616 · Gab A · p. 87):** art. 40, § 8º (reajuste dos benefícios *conforme critérios estabelecidos em lei*): **limitada** e aplicabilidade indireta.
+> - **TJ-SC (2018 · ID 1660075997 · Gab C · p. 87):** art. 5º, XXXII (o Estado promoverá, *na forma da lei*, a defesa do consumidor): **natureza programática**.
+> - **DPE-MT (2014 · ID 4001373426 · Gab A · p. 88):** norma de eficácia contida: *"É livre o exercício de qualquer profissão, atendidas as qualificações que a lei venha a estabelecer"*.
+> - **CGE-MA (2013 · Auditor do Estado · ID 1097938694 · Gab C · p. 89):** art. 5º, XIII (livre exercício de profissão, atendidas as qualificações da lei): **contida**.
+> - **TCE-BA (2013 · adaptada · ID 4001340885 · Gab Errado · p. 89):** produzir efeitos essenciais só depois do desenvolvimento normativo é a **limitada**, não a contida.
+> - **AL-MT (2013 · adaptada · ID 4001340617 · Gab Certo · p. 90):** a classificação tricotômica (José Afonso da Silva): plena, contida e limitada.
+
 #### Complemento: Efeitos Mínimos das Normas de Eficácia Limitada, Exemplos Clássicos do STF e Maria Helena Diniz *(2. Aula 01 - Teoria geral da Constit, pp. 35–44)*
 
 - **Todas as normas constitucionais possuem eficácia jurídica (não há norma constitucional destituída de eficácia):** mesmo as **normas de eficácia limitada** (sejam de *princípio institutivo/organizativo*, sejam de *princípio programático*), antes da edição da lei integradora, já produzem imediatamente **dois efeitos jurídicos mínimos** (eficácia mínima):
@@ -595,6 +659,26 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 >
 > **O erro clássico:** classificar o art. 37, VII (greve do servidor) como eficácia contida por conter a expressão *"nos limites definidos em lei específica"*, ou esquecer que em **Maria Helena Diniz** as cláusulas pétreas formam uma categoria autônoma chamada **eficácia absoluta (supereficazes)**.
 
+### Métodos e princípios de interpretação constitucional
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Método hermenêutico-concretizador (Konrad Hesse, PDF 1, p. 131):** parte da pré-compreensão do intérprete e aplica a norma ao caso concreto, num movimento de ir e vir entre texto e realidade (círculo hermenêutico); difere do **tópico-problemático**, que dá primazia ao problema, porque aqui prevalece o texto. **Científico-espiritual (Smend):** a Constituição lida como sistema de valores.
+- **Princípios (PDF 1, p. 133–136):** **unidade da Constituição** (sem conflito real entre normas originárias); **concordância prática** ou harmonização (no conflito, nenhum bem é sacrificado por inteiro, o que só é possível porque os direitos fundamentais são **princípios**); **efeito integrador** (preferir a solução que favoreça a integração política e social); **máxima efetividade** (atribuir à norma o sentido que mais eficácia lhe dê); **justeza ou conformidade funcional** (o intérprete não pode subverter a repartição de funções); **interpretação conforme** (entre vários sentidos da lei, ficar com o compatível com a CF; com ou sem redução de texto).
+- **Proporcionalidade:** três etapas, **adequação**, **necessidade** e **proporcionalidade em sentido estrito** (a FGV dá como incorreto dizer que ela se esgota em duas).
+
+> [!quote]- Texto literal (PDF 1, p. 131 e 135)
+> "Esse método foi criado por Konrad Hesse, segundo o qual a leitura da Constituição inicia-se pela pré-compreensão do seu sentido pelo intérprete, a quem cabe aplicar a norma para a resolução de uma situação concreta."
+> "A interpretação conforme pode ser de dois tipos: com ou sem redução do texto."
+
+> [!example]- Questões FGV — Interpretação constitucional (PDF 1, cap. 1.21 — 7 questões FGV)
+> - **Pref. Salvador (2019 · ID 4000121987 · Gab D · p. 138):** a norma resulta de processo intelectivo do intérprete, sensível ao caso concreto e ao texto: **método concretizador**.
+> - **TJ-SC (2018 · ID 1656554880 · Gab B · p. 138):** um direito fundamental se retrai diante de outro, e a solução muda conforme o caso, porque estão em normas de natureza de **princípios**.
+> - **ALE-RO (2018 · Advogado · ID 199857888 · Gab D · p. 139):** método que parte do texto e considera o contexto e o caso particular: **concretizador**.
+> - **Pref. Cuiabá (2014 · Auditor Fiscal Tributário · ID 4000314147 · Gab B · p. 139):** escolher, entre vários significados, o que melhor realiza a Constituição: **interpretação conforme**.
+> - **TCE-BA (2013 · ID 55260847 · Gab D · p. 140):** corretas I e III (máxima efetividade: dar à norma o sentido de maior eficácia).
+> - **TJ-AM (2013 · Juiz · ID 4001373495 · Gab D · p. 141):** incorreta: a proporcionalidade se esgotar em **duas** etapas (são três).
+> - **CODESP (2010 · Advogado · ID 4001373498 · Gab A · p. 142):** incorreta a afirmativa sobre o princípio da **eficácia integradora**.
+
 ## - Poder Constituinte; 
 - [ ] status [dom:: 1] [peso:: 2]
 - #dominio/baixo [cad:: 3d] [prox:: 2026-08-24]
@@ -613,6 +697,14 @@ A pirâmide representa bem como funciona a hierarquia das normas.
     - **Correspondência Biunívoca:** considera que existe uma relação direta e única entre o texto e o significado da norma. O intérprete busca descobrir o **sentido literal da norma**, sem considerar fatores externos, como princípios e valores constitucionais.
     - **Mutação Constitucional:** o **significado e o alcance de uma norma constitucional são alterados sem que haja uma modificação formal do texto**. Esse processo é resultado da evolução das interpretações e das mudanças nas circunstâncias sociais, políticas e econômicas. A mutação constitucional pode ser compatível com diferentes métodos de interpretação, desde que permitam adaptações na aplicação das normas.
     - **Controle Concentrado de Constitucionalidade**: a análise da constitucionalidade das normas é atribuída a um órgão específico, geralmente um tribunal ou uma corte constitucional. Nesse sistema, o i**ntérprete último da Constituição é responsável por garantir a compatibilidade das normas com os princípios e valores constitucionais**. O controle concentrado de constitucionalidade pode ser aplicado em conjunto com diferentes métodos de interpretação, dependendo das características do sistema jurídico em questão.
+
+> [!example]- Questões FGV — Poder constituinte (PDF 1, cap. 1.17 — 6 questões FGV)
+> - **Pref. Niterói (2024 · Auditor Municipal de Controle Interno · ID 4001878857 · Gab E · p. 116):** para a banca, Alfa (o originário não tem limites, mas é poder de **fato**, não de direito) e Beta (o derivado também tem limites **materiais**) estão parcialmente certos, e Gama totalmente certo.
+> - **Câmara dos Deputados (2023 · Consultor Legislativo · ID 4001717604 · Gab Certo · p. 118):** a CF/88 está sujeita à **mutação constitucional** (mudança informal de sentido).
+> - **TCE-PA (2024 · ID 4001715749 · Gab A · p. 118):** país recém-independente que convoca Assembleia Constituinte: o poder constituinte é um poder **de fato**.
+> - **Câmara dos Deputados (2023 · Analista Legislativo · ID 4001492529 · Gab E · p. 119):** só Luiz acertou: a nova ordem revoga a anterior, mas pode prever expressamente a **desconstitucionalização** de normas antigas.
+> - **ALE-MA (2023 · Consultor · ID 4001384590 · Gab C · p. 120):** Alfa parcialmente certo; Beta totalmente certo: o originário é **inicial** e formalmente **incondicionado**, podendo constitucionalizar direito pré-constitucional.
+> - **TJ-AM (2013 · adaptada · ID 4001340956 · Gab Certo · p. 122):** os Estados editam suas constituições pelo poder constituinte **derivado decorrente**.
  
 #### Aprofundamento: Poder Constituinte Originário, Derivado, Difuso e Direito Constitucional Intertemporal *(3. Aula 02 - Poder Constituinte, pp. 3–55)*
 
@@ -699,6 +791,31 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **Art. 2º — como o poder se organiza:** três Poderes, **independentes** (nenhum subordinado ao outro) e **harmônicos** (sistema de freios e contrapesos, cada um fiscalizando o outro) — cláusula pétrea (art. 60, § 4º, III).
 > - **Art. 3º — para onde o Estado caminha (objetivos, não fundamentos):** são **metas a atingir**, não características já existentes — por isso o verbo é sempre no infinitivo (construir, garantir, erradicar, promover). ⚠️ Trocar "objetivo" por "fundamento" é a pegadinha mais comum entre os arts. 1º e 3º.
 > - **Art. 4º — como o Brasil se comporta lá fora:** só se aplica às **relações internacionais** — não é princípio de ordem interna. **Inciso II — prevalência dos direitos humanos:** é o fundamento constitucional da abertura do Brasil a tratados internacionais de direitos humanos (base do art. 5º, § 3º, sobre equivalência a emenda constitucional).
+
+> [!example]- Questões FGV — Princípios fundamentais (PDF 2, cap. 2.3 — 23 questões FGV)
+> - **SEFAZ-ES (2021 · Auditor Fiscal · ID 4000823760 · Gab A · p. 25):** lei municipal que obriga supermercado a ter empacotadores: **inconstitucional**, por violar a **livre iniciativa**.
+> - **MEC (2008 · ID 4001389116 · Gab E · p. 26):** fundamentos: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político (art. 1º).
+> - **MEC (2008 · ID 4001389118 · Gab A · p. 26):** incorreta: "união **dissolúvel**" (a união é indissolúvel).
+> - **SEFIN-RO (2017 · ID 51648507 · Gab C · p. 27):** forma de Estado: **federativa**, união indissolúvel dos Estados, DF e Municípios.
+> - **MP-RJ (2018 · ID 4001374312 · Gab C · p. 28):** a forma de Estado prevista nos Princípios Fundamentais e protegida como cláusula pétrea é a **federação**.
+> - **MP-AL (2018 · ID 62061867 · Gab D · p. 28):** no federalismo de 3º grau, entre União, Estados, DF e Municípios há relação de **autonomia**.
+> - **ALE-RO (2018 · ID 62123520 · Gab A · p. 28):** a divisão em Executivo, Legislativo e Judiciário visa **especializar** as funções do Estado.
+> - **Secretaria Municipal de Assistência Social (2018 · ID 1029538910 · Gab C · p. 29):** toda política pública se pauta pela **dignidade da pessoa humana**, núcleo do constitucionalismo moderno.
+> - **ALERJ (2016 · ID 1653038389 · Gab B · p. 30):** a federação é formada por União, Estados, DF e Municípios e é **indissolúvel**.
+> - **Secretaria Estadual de Planejamento (2017 · ID 913720393 · Gab E · p. 31):** V-F-V-F: passe livre compatível com a dignidade (V); ordem judicial ilegal não obriga (F); cidadania e processo eleitoral (V); livre iniciativa não prevalece sobre a defesa do consumidor (F).
+> - **COMPESA (2016 · ID 230811846 · Gab C · p. 32):** a **concordância prática** é possível porque os direitos fundamentais têm natureza de **princípios**.
+> - **Pref. Paulínia (2016 · Procurador · ID 1506545246 · Gab C · p. 33):** ações afirmativas excepcionam a igualdade **formal** em favor da **material**; não são sempre incompatíveis com a isonomia.
+> - **TJ-RO (2015 · ID 1499105907 · Gab B · p. 33):** a República é formada pela união **indissolúvel** dos Estados, do DF e dos Municípios.
+> - **TJ-PI (2015 · ID 1687768981 · Gab A · p. 34):** a forma de Estado adotada é a **composta** (federação).
+> - **Pref. Recife (2014 · Auditor do Tesouro Municipal · ID 429669069 · Gab E · p. 34):** corretas II (autodeterminação e não intervenção) e III (livre iniciativa como princípio fundamental); errada I (a propriedade privada **não** é fundamento do art. 1º).
+> - **DPDF (2014 · ID 1528408921 · Gab C · p. 35):** incorreta: o povo exerce o poder **unicamente** por representantes (também o exerce diretamente).
+> - **CGE-MA (2013 · Auditor do Estado · ID 1097196789 · Gab B · p. 36):** projetos ratificados pela vontade popular (referendo) realizam o princípio da **democracia**.
+> - **TJ-AM (2013 · ID 1570175044 · Gab D · p. 36):** a **erradicação da pobreza** é objetivo fundamental (art. 3º, III).
+> - **TRE-PA (2010 · ID 4000411494 · Gab B · p. 37):** fundamentos: cidadania, soberania e dignidade da pessoa humana.
+> - **Senado (2008 · ID 4000651815 · Gab D · p. 37):** **não** é fundamento: a divisão dos Poderes (está no art. 2º).
+> - **MEC (2009 · ID 4001385226 · Gab D · p. 38):** **não** é objetivo fundamental: priorizar o desenvolvimento das regiões rurais.
+> - **Senado (2008 · ID 4000654274 · Gab B · p. 39):** corretas I e III; erradas II ("socializar a propriedade dos meios de produção") e IV ("hegemonia política na América Latina").
+> - **TJ-AM (2013 · ID 1688638359 · Gab B · p. 39):** só previsões dos arts. 1º e 3º: dignidade, cidadania, erradicar a pobreza e reduzir desigualdades.
 
 
 #### Aprofundamento: Estrutura Eficacial, Jurisprudência do STF e Detalhamento dos Arts. 1º a 4º *(1. Aula 00 - Princípios Fundamentais, pp. 21–44)*
@@ -1213,6 +1330,13 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Jurisprudência: Direitos e Garantias Fundamentais]]: reúne a tabela consolidada dos julgados do STF sobre o art. 5º.
+
+- **Teoria interna × externa das restrições:** na **interna**, o direito já nasce com seus limites (posição definitiva, sem restrição externa); na **externa**, prevalente no Brasil, o direito é **prima facie** e a restrição é algo distinto, que precisa ser justificada (proporcionalidade). Direitos fundamentais são inalienáveis, indisponíveis e aplicam-se também entre particulares (eficácia horizontal).
+
+> [!example]- Questões FGV — Teoria geral dos direitos fundamentais (PDF 3, cap. 3.5 — 3 questões FGV)
+> - **TCE-PI (2021 · Auditor de Controle Externo · ID 4000819016 · Gab A · p. 20):** Maria está certa: prevalece a **teoria externa**, porque direito e restrição são individualidades distintas.
+> - **Pref. Cuiabá (2014 · Auditor Fiscal Tributário · ID 4000313880 · Gab D · p. 20):** os direitos e garantias fundamentais são **inalienáveis e indisponíveis**.
+> - **TJ-AM (2013 · adaptada · ID 4001374914 · Gab Certo · p. 21):** eficácia **horizontal**: o devido processo legal vale na exclusão de associado de associação privada.
 
 ### Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)
 - [ ] status [dom:: 0] [peso:: 2]
