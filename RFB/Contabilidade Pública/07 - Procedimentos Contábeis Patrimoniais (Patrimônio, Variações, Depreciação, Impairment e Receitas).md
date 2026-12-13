@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Pública
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Publica/5. Aula 04 - Procedimentos Contábeis.pdf
   - inbox/RFB/Contabilidade-Publica/md/5. Aula 04 - Procedimentos Contábeis.md
@@ -12,7 +12,7 @@ fontes:
   - inbox/RFB/Contabilidade-Publica/md/6. Aula 05 - Procedimentos Contábeis.md
   - inbox/RFB/Contabilidade-Publica/7. Aula 06 - Procedimentos Contábeis.pdf
   - inbox/RFB/Contabilidade-Publica/md/7. Aula 06 - Procedimentos Contábeis.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 07 - Procedimentos Contábeis Patrimoniais (Patrimônio, Variações, Depreciação, Impairment e Receitas)
@@ -46,3 +46,4 @@ Nota temática com **140 menções FGV** nos três arquivos (32 no PDF 5, 67 no 
 ## Pendências de leitura
 
 - Leitura integral dos PDFs 5 (45 p.), 6 (105 p.) e 7 (95 p.) — 245 páginas no total — conferindo a edição do MCASP (11ª) antes de alterar o status para `fichado`.
+- Fichado em 12/12/2026: 114 questões FGV novas (PDFs 5, 6 e 7) na `P2 - CASP`: elementos 4, variações patrimoniais 13 (quadro novo), estoque 13, imobilizado 23, intangível 15, depreciação 5, redução ao valor recuperável 9 (quadro novo), receitas NBC TSP 01 e 02 20 (quadro novo), propriedade para investimento 11 e câmbio 1 (quadro novo). Fora: 10 já na nota (PDFs 12 e 15) e 2 repetidas.

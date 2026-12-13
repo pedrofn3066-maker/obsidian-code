@@ -367,6 +367,10 @@ Ente governamental ou outra organização, programa ou área identificável de a
 > - FGV, TCE-AM 2021 (Auditor Técnico) → **a propriedade legal não é característica essencial** do ativo (gab. C, PDF 15 p. 134).
 > - FGV, TCE-TO 2022 (Auditor de Controle Externo) → no ativo, o recurso deve ter **potencial de serviços ou de fluxos de caixa** (gab. E, PDF 15 p. 129).
 > - FGV, TJ-RO 2021 (Analista Judiciário) → ativo **pode decorrer de depósitos que são entradas compensatórias**; não depende da execução orçamentária nem de despesa de capital, e admite incerteza (gab. C, PDF 15 p. 135).
+> - FGV, Pref. Osasco 2014 (Fiscal Tributário) → ativo só se reconhece quando **for provável que gere benefício (caixa) e o custo for mensurável**; posse, documento fiscal ou parte independente não são o critério (gab. D, PDF 5 p. 8).
+> - FGV, STN 2024 (Auditor Federal) → entre os benefícios que um recurso dá à entidade **não** está "contabilizar o resultado esperado com o recurso" (gab. C, PDF 5 p. 34).
+> - FGV, CM Fortaleza 2024 (Contador) → ônibus doado a escola pública: **ativo**, porque tem potencial de serviços (gab. D, PDF 5 p. 35).
+> - FGV, CM Salvador 2017 → indicador de controle de um recurso: **propriedade legal** (gab. B, PDF 5 p. 44).
 
 #### Reconhecimento e mensuração
 
@@ -643,6 +647,21 @@ Vejamos quatro conceitos importantes que devemos diferenciá-los:
     - Ativa (do ativo) - **Surgimentos** aleatórios que acarretam **aumentos no Patrimônio Líquido.**
     - Passiva (do passivo) - **Surgimentos** aleatórios que acarretam **diminuições no Patrimônio Líquido.**
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, variações patrimoniais)
+> - FGV, DNIT 2024 (Analista) → VPD: **surgimento de um passivo sem o correspondente ativo**; recebimento de doações e geração natural de ativos são VPA (gab. B, PDF 5 p. 24).
+> - FGV, DPE-RJ 2018 (Técnico Superior) → transferir ativo a terceiro, reduzir o valor econômico de ativo e surgir passivo sem ativo: **VPD** (gab. E, PDF 5 p. 43).
+> - FGV, Pref. Abreu e Lima 2024 (Técnico) → VPD realizada no surgimento de passivo sem ativo e na diminuição de valor de ativo (**II e III**); doação recebida é VPA (gab. D, PDF 5 p. 26).
+> - FGV, STN 2024 (Auditor) → VPA: geração natural de ativos R$ 30.000 + extinção de passivo R$ 50.000 + subvenções R$ 60.000 = **R$ 140.000**; a diminuição de valor de ativo é VPD (gab. D, PDF 5 p. 25).
+> - FGV, TCE-PA 2024 (Auditor) → VPA e VPD mudam a situação patrimonial líquida e **não decorrem de contribuições e distribuições aos proprietários** (gab. E, PDF 5 p. 26).
+> - FGV, ALE-TO 2024 (Analista) → VPA e VPD reconhecidas nos períodos a que se referem, segundo **o fato gerador** (gab. C, PDF 5 p. 27).
+> - FGV, TCE-ES 2023 (Auditor) → pelo MCASP, a despesa sob o enfoque patrimonial se reconhece **na ocorrência do fato gerador** (gab. A, PDF 5 p. 28).
+> - FGV, CM São Paulo 2024 (Analista) → empréstimo da União cancelado: **aumento** da situação patrimonial líquida, porque o passivo foi extinto (gab. A, PDF 5 p. 27).
+> - FGV, TRT-16 2022 (Analista) → viagem de pesquisadores ao exterior (R$ 30.000): **despesa**, não intangível nem investimento (gab. A, PDF 5 p. 28).
+> - FGV, TJ-RO 2021 (Contador) → **não** dá suporte a VPA: **assinatura de contrato de longo prazo** de prestação de serviços (ainda não há fato gerador) (gab. B, PDF 5 p. 29).
+> - FGV, CM Salvador 2018 (Analista) → 13º salário: VPD **a cada mês trabalhado** (competência), não no mês do pagamento (gab. D, PDF 5 p. 29).
+> - FGV, CGM-Niterói 2018 (Auditor) → as variações patrimoniais se classificam em **qualitativas e quantitativas** (gab. A, PDF 5 p. 30).
+> - FGV, IBGE 2016 (Analista) → variação qualitativa: `D Caixa / C Créditos Tributários a Receber` (troca de ativo por ativo, PL intacto) (gab. A, PDF 5 p. 33).
+
 
 ## - Base de mensuração
 - [ ] status [dom:: 1] [peso:: 3]
@@ -879,6 +898,19 @@ Critérios de avaliação dos elementos patrimoniais:
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 04)
 > - FGV, DPE-RJ 2018 (Técnico Superior) → estoque adquirido sem contraprestação: mensurado pelo **valor justo** (gab. A, PDF 16 p. 137).
+> - FGV, TCE-PE 2025 (Auditor) → biscoitos para festa: R$ 5.000 + frete R$ 800 + seguro do transporte R$ 500 = **R$ 6.300**; armazenagem posterior (R$ 900) fica fora (gab. D, PDF 6 p. 57).
+> - FGV, TCE-PE 2025 (Analista) → xarope vendido a valor irrisório: menor entre custo (R$ 3.500) e custo corrente de reposição (R$ 3.000); vendida a metade, saldo **R$ 1.500** (gab. C, PDF 6 p. 58).
+> - FGV, Câmara dos Deputados 2024 (Consultor) → vacinas aplicadas de graça: custo R$ 800.000 + frete R$ 10.000 = **R$ 810.000**; o gasto futuro com aplicação domiciliar e o preço das clínicas não entram (gab. B, PDF 6 p. 71).
+> - FGV, TJ-AP 2024 (Analista) → cartilhas para distribuição gratuita: **custo histórico ou custo corrente de reposição, dos dois o menor** (gab. E, PDF 6 p. 72).
+> - FGV, MP-SC 2022 → estoque de distribuição gratuita: **custo histórico ou custo corrente de reposição, dos dois o menor** (gab. A, PDF 6 p. 101).
+> - FGV, STN 2024 (Auditor) → cestas vendidas a valor simbólico: menor entre custo e reposição **item a item** (6,00 + 4,50 + 6,00 + 3,70) × 100 = **R$ 2.020** (gab. B, PDF 6 p. 75).
+> - FGV, TCE-AM 2021 (Auditor) → o valor realizável líquido **deduz os custos estimados de venda, troca ou distribuição** (gab. D, PDF 6 p. 103).
+> - FGV, TJ-MS 2024 (Analista) → material de expediente recebido sem contraprestação: **valor justo na data da aquisição** (gab. E, PDF 6 p. 73).
+> - FGV, TCE-PA 2024 (Auditor) → equipamentos sobressalentes que são ativo mas não imobilizado: **estoques** (gab. A, PDF 6 p. 70).
+> - FGV, ALESC 2024 (Analista) → reservas estratégicas de petróleo: **estoque** (gab. A, PDF 6 p. 72).
+> - FGV, SES-MT 2024 (Contador) → PEPS para seringas de vacina e custo médio para as de exame: **aceitável**, porque os usos são diferentes (gab. A, PDF 6 p. 74).
+> - FGV, AGENERSA 2023 (Analista) → desperdício anormal de papel e aluguel do depósito depois de pronto: **despesa e despesa** (gab. A, PDF 6 p. 91).
+> - FGV, CGU 2021 (Auditor Federal) → habitações construídas para venda a preço subsidiado em 24 meses: **estoque no realizável a longo prazo** (gab. C, PDF 7 p. 90).
 
 ## - Investimento
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
@@ -951,6 +983,29 @@ Quando: (a) alienado; ou (b) **não há mais expectativa** de benefício econôm
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 07)
 > - FGV, DPE-RJ 2018 (Técnico Superior) → modelo da reavaliação, regra geral: aumento **na reserva de reavaliação**, redução **no resultado** (gab. B, PDF 16 p. 157).
+> - FGV, Exame CFC 2025.2 → computadores R$ 50.000 + transporte R$ 5.000 + preparação do local R$ 10.000 = **R$ 65.000**; o treinamento (R$ 8.000) é despesa (gab. C, PDF 6 p. 61).
+> - FGV, SES-MT 2024 (Contador) → equipamentos de praça: preparação R$ 15.000 + equipamentos R$ 70.000 + instalação R$ 5.000 + montagem R$ 2.000 = **R$ 92.000** (gab. D, PDF 6 p. 67).
+> - FGV, CGE-SC 2023 (Auditor) → ar condicionado: R$ 20.000 + frete R$ 400 + material R$ 600 + honorários R$ 3.000 + remoção futura a valor presente R$ 2.000 = **R$ 26.000**; o valor justo (R$ 28.000) não entra (gab. D, PDF 6 p. 96).
+> - FGV, CGU 2022 (Auditor) → compra a prazo acima do prazo normal: `D Computadores 100.000 / D Encargos financeiros a apropriar 20.000 / C Contas a pagar 120.000` (gab. D, PDF 6 p. 100).
+> - FGV, CVM 2024 (Analista) → imóvel recebido em doação para sede: **valor justo** (gab. D, PDF 6 p. 68).
+> - FGV, PGM-Niterói 2023 (Analista) → móveis doados por entidade privada: **valor justo na data da aquisição** (gab. E, PDF 6 p. 88).
+> - FGV, TCE-PA 2024 (Auditor) → terreno doado para o parque da creche dos empregados: **ativo imobilizado** (gab. A, PDF 6 p. 70).
+> - FGV, AGENERSA 2023 (Analista) → terreno obtido por confisco para moradias populares: **imobilizado, a valor justo** (gab. A, PDF 6 p. 92).
+> - FGV, ALEP 2024 (Analista) → benfeitorias que ampliam o potencial de imóvel alugado de terceiros por 20 anos: **ativo imobilizado** (gab. D, PDF 6 p. 65).
+> - FGV, DNIT 2024 (Analista) → só bens móveis: **materiais culturais e bens de informática** (gab. C, PDF 6 p. 64).
+> - FGV, CGE-SC 2023 (Auditor) → software sem o qual o computador específico não funciona: **imobilizado e imobilizado** (gab. C, PDF 6 p. 98).
+> - FGV, STN 2024 (Auditor) → TVs instaladas de graça por empresa de mídia, que as repõe e fica com a receita: ativo **zero** (gab. A, PDF 6 p. 69).
+> - FGV, SES-MT 2024 (Contador) → habitações populares com aluguel abaixo do mercado: **ativo imobilizado**, não propriedade para investimento (gab. A, PDF 6 p. 66).
+> - FGV, TRT-24 2025 (Analista) → habitações sociais (R$ 600.000) e imóvel alugado aos empregados a preço de mercado (R$ 100.000): **imobilizado de R$ 700.000** (gab. A, PDF 6 p. 63).
+> - FGV, STN 2024 (Auditor) → prédio com 2 andares administrativos e 8 de alojamento de alunos a valor simbólico: **R$ 800.000 em imobilizado** (gab. A, PDF 6 p. 68).
+> - FGV, TRT-24 2025 (Analista) → ônibus postos à venda com venda altamente provável: **imobilizado antes, ativo circulante depois** (gab. A, PDF 6 p. 62).
+> - FGV, AGENERSA 2023 (Analista) → manutenção preventiva mensal (R$ 2.000 de material + R$ 5.000 de técnicos): **R$ 7.000 em despesas** (gab. A, PDF 6 p. 92).
+> - FGV, TJ-RN 2023 (Analista) → locação de tendas para feira em praça pública: **serviço de terceiros**, porque não amplia os benefícios do equipamento público (gab. D, PDF 5 p. 40).
+> - FGV, CGE-SC 2023 (Auditor) → prédio histórico usado como escritório: reconhecido e mensurado como os outros **ativos imobilizados** (gab. C, PDF 6 p. 96).
+> - FGV, TJ-RO 2021 (Contador) → bens do patrimônio cultural: **o valor pode aumentar com o tempo mesmo que a condição física se deteriore** (gab. E, PDF 6 p. 102).
+> - FGV, TJ-MS 2024 (Analista) → na reavaliação, **a depreciação acumulada é eliminada contra o valor contábil bruto** do ativo (gab. A, PDF 6 p. 65).
+> - FGV, TJ-RO 2021 (Analista) → **o valor de reposição de um imóvel pode servir de parâmetro do valor justo** na reavaliação (gab. B, PDF 6 p. 103).
+> - FGV, MP-SC 2022 → depreciação do bem reavaliado (R$ 3.200) maior que a do custo histórico (R$ 2.800): a diferença é **debitada na reserva de reavaliação** (realização da reserva) (gab. C, PDF 6 p. 101).
 
 ## - Intangível
 - [ ] status [dom:: 1] [peso:: 3]
@@ -978,6 +1033,21 @@ Quando: (a) alienado; ou (b) **não há mais expectativa** de benefício econôm
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, intangível)
 > - FGV, Pref. Cuiabá 2014 (Auditor Fiscal) → direito de marca de 5 anos, renovável a custo insignificante por mais 15: vida útil de **vinte anos** (gab. D, PDF 16 p. 174).
+> - FGV, TCE-RR 2025 (Auditor) → formulação, projeto e seleção de alternativas: fase de **pesquisa, despesa** (gab. A, PDF 6 p. 59).
+> - FGV, DNIT 2024 (Analista) → gasto da fase de pesquisa: **despesa quando incorrido** (gab. A, PDF 6 p. 75).
+> - FGV, MPU 2025 (Analista) → software gerado internamente que atende aos critérios: mensurado inicialmente **pelo custo** (gab. C, PDF 6 p. 60).
+> - FGV, ALE-TO 2024 (Analista) → intangível se reconhece por geração interna, aquisição separada e transação sem contraprestação (**I, II e III**) (gab. E, PDF 6 p. 79).
+> - FGV, DNIT 2024 (Analista) → identificável: **separável** (independe da intenção de uso) **ou resultar de compromissos obrigatórios** (gab. E, PDF 6 p. 77).
+> - FGV, ALESC 2024 (Analista) → software R$ 50.000 − 10% de desconto + testes R$ 10.000 = **R$ 55.000**; evento de divulgação (R$ 7.000) fica fora (gab. C, PDF 6 p. 78).
+> - FGV, STN 2024 (Auditor) → patente R$ 100.000 + testes R$ 10.000: **intangível de R$ 110.000** (gab. D, PDF 6 p. 81).
+> - FGV, CVM 2024 (Analista) → atendidas a definição e as características fundamentais (as de melhoria em parte, no melhor equilíbrio): os intangíveis **são reconhecidos integralmente** (gab. C, PDF 6 p. 80).
+> - FGV, CGM-Niterói 2024 (Auditor) → intangível em desenvolvimento sem mercado nem utilidade interna: **baixa de R$ 110.000 com efeito no resultado** (gab. B, PDF 6 p. 82).
+> - FGV, DNIT 2024 (Analista) → vida útil do intangível depende da **manutenção futura exigida e da capacidade e intenção de atingi-la** (gab. B, PDF 6 p. 76).
+> - FGV, PGM-Niterói 2023 (Analista) → **o método de amortização de intangível com vida definida é revisado ao menos ao fim de cada exercício** (gab. D, PDF 6 p. 88).
+> - FGV, AGENERSA 2023 (Analista) → amortização não vai ao resultado quando **os benefícios são absorvidos na produção de outros ativos** (gab. E, PDF 6 p. 95).
+> - FGV, CGE-SC 2023 (Auditor) → direitos autorais recebidos sem contraprestação (R$ 30.000); VRL R$ 28.000 e valor em uso R$ 32.000: recuperável acima do contábil, fica **R$ 30.000** (gab. D, PDF 6 p. 99).
+> - FGV, TCE-PA 2024 (Auditor) → patrimônio cultural intangível (gravações históricas): a exceção é **"não existe mercado interessado"** (gab. C, PDF 6 p. 81).
+> - FGV, AGENERSA 2023 (Analista) → patrimônio cultural intangível: a exceção é **"devem ser reavaliados periodicamente"** (gab. B, PDF 6 p. 95).
 
 ## - Depreciação
 - [ ] status [dom:: 1] [peso:: 3]
@@ -1031,6 +1101,11 @@ C 1.2.3.8.x (−) Dep. Acumuladas        100
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, depreciação)
 > - FGV, IBGE 2016 (Analista) → depreciação pelas unidades produzidas (custo R$ 360.000, 300.000 unidades): **R$ 24.000** (gab. A, PDF 16 p. 164; repetida na p. 167).
 > - FGV, IBGE 2016 (Analista) → pelo MCASP, **componentes de custo significativo são depreciados separadamente** (gab. D, PDF 16 p. 165; repetida na p. 167).
+> - FGV, AGENERSA 2023 (Analista) → ar condicionado R$ 50.000 + instalação R$ 10.000, residual 20%: base depreciável **R$ 48.000** (gab. B, PDF 6 p. 93).
+> - FGV, AGENERSA 2023 (Analista) → depreciação **começa quando o ativo está disponível para uso e cessa quando é desreconhecido** (gab. C, PDF 6 p. 94).
+> - FGV, TJ-RN 2023 (Analista) → custo R$ 248.000 (preço + transporte e instalação) − residual R$ 8.000 = R$ 240.000 em 120 meses; de 01/10 (entrada em operação) a 31/12: **R$ 6.000** (gab. B, PDF 6 p. 87).
+> - FGV, TCE-TO 2022 (Analista) → (R$ 300.000 − residual R$ 15.000) ÷ 12 anos = **R$ 23.750** (gab. A, PDF 6 p. 99).
+> - FGV, CGE-SC 2023 (Auditor) → ambulância R$ 50.000, residual revisto de R$ 20.000 para R$ 40.000 depois de um ano (contábil R$ 40.000): depreciação de X1 = **zero** (gab. A, PDF 6 p. 97).
 
 ## - Redução ao valor recuperável
 - [ ] status [dom:: 1] [peso:: 3]
@@ -1076,6 +1151,17 @@ O valor contábil após a reversão não pode exceder o que teria sido apurado �
 Na unidade geradora de caixa, a reversão se **aloca proporcionalmente** ao <mark style="background:rgba(255,0,0,0.25)">valor contábil dos ativos da unidade</mark>.
 
 **Reclassificação** entre gerador × não gerador de caixa: só com **clara evidência** de que é adequada. A reclassificação em si **não** obriga a refazer o teste de impairment.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, redução ao valor recuperável)
+> - FGV, Exame CFC 2024.1 → incêndio com perda permanente que supera a depreciação: **redução ao valor recuperável** (gab. D, PDF 6 p. 83).
+> - FGV, CVM 2024 (Analista) → laudo com declínio permanente da utilidade do imóvel: **redução ao valor recuperável** (gab. D, PDF 6 p. 85).
+> - FGV, DNIT 2024 (Analista) → redução ao valor recuperável é **perda de benefícios econômicos futuros** (além da depreciação) (gab. D, PDF 6 p. 84).
+> - FGV, DNIT 2024 (Analista) → a perda se reconhece **imediatamente no resultado** (gab. E, PDF 6 p. 83).
+> - FGV, DNIT 2024 (Analista) → perda em unidade geradora de caixa só se o recuperável for **menor que o valor contábil** (gab. C, PDF 6 p. 84).
+> - FGV, CAGE-RS 2025 (Auditor) → lançamento: `D 3.6.1.5 VPD com Redução ao Valor Recuperável de Imobilizado / C 1.2.3.9 (−) Redução ao Valor Recuperável de Imobilizado` (gab. C, PDF 6 p. 61).
+> - FGV, TCE-PA 2024 (Auditor) → outras universidades usando equipamentos mais novos por avanço tecnológico: **fonte externa** de indício de perda (gab. A, PDF 6 p. 86).
+> - FGV, STN 2024 (Auditor) → terreno de R$ 550.000, recuperável R$ 520.000 (perda de 30.000) e depois R$ 590.000, sem reavaliação: reversão limitada ao custo, crédito em **VPA de R$ 30.000** (gab. B, PDF 6 p. 85).
+> - FGV, PGM-Niterói 2023 (Analista) → soma das perdas de dois imobilizados com indício de perda e sem reserva de reavaliação: **R$ 6.000** (gab. A, PDF 6 p. 90).
 
 ## - Provisões, passivos e ativos contingentes
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-10-24
@@ -1823,6 +1909,28 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 
 **Mensuração:** valor justo da contraprestação recebida ou a receber, considerando descontos comerciais e bonificações. **Permuta** de bens/serviços de **natureza e valor similar** **não** gera VPA; por bens/serviços **não similares**, gera (Possati, p. 28).
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, receitas, NBC TSP 01 e 02)
+> - FGV, PC-AM 2021 (Perito) → doação em dinheiro sem condição: **aumento do ativo e da receita** (gab. B, PDF 7 p. 72).
+> - FGV, DPE-RJ 2018 (Técnico Superior) → recurso de transação sem contraprestação, sem exceção: ativo em contrapartida a **receita** (gab. C, PDF 7 p. 75).
+> - FGV, SEFAZ-ES 2021 (Consultor do Tesouro) → terreno recebido sem contraprestação para estradas: **valor justo** (gab. C, PDF 7 p. 71).
+> - FGV, FUNSAÚDE 2021 (Analista) → ativo recebido sem contraprestação: inicialmente pelo **valor justo na data de aquisição** (gab. B, PDF 7 p. 74).
+> - FGV, TCE-TO 2022 (Auditor) → transações sem contraprestação: a contrapartida pode ser **valor irrisório ou nenhum valor** (gab. E, PDF 7 p. 71).
+> - FGV, IMBEL 2021 (Analista) → só sem contraprestação: **subsídios e multas** (gab. A, PDF 7 p. 73).
+> - FGV, DNIT 2024 (Analista) → tributos: V (benefício compulsório para gerar receita), F (não há contraprestação direta), F (tributo não inclui multa), V (definição do CTN): **V–F–F–V** (gab. A, PDF 7 p. 66).
+> - FGV, CM São Paulo 2024 (Consultor) → venda de bens é sem contraprestação quando **o preço é subsidiado** (não se aproxima do valor justo) (gab. D, PDF 7 p. 65).
+> - FGV, Câmara dos Deputados 2023 (Analista) → enfermeiros voluntários: a entidade **pode, mas não é obrigada a, reconhecer** os serviços em espécie, e é incentivada a divulgá-los (gab. E, PDF 7 p. 68).
+> - FGV, PC-AM 2021 (Perito) → serviços em espécie materiais: **a norma não exige o reconhecimento, mas incentiva a divulgação** (gab. C, PDF 7 p. 72).
+> - FGV, Câmara dos Deputados 2023 (Analista) → empréstimo subsidiado com condição que gera obrigação presente: reconhecer **passivo** (gab. B, PDF 7 p. 69).
+> - FGV, FHEMIG 2023 (Analista) → mesma regra da NBC TSP 01: a condição que gera obrigação presente vira **passivo** (gab. B, PDF 7 p. 70).
+> - FGV, TRT-16 2022 (Analista) → só com contraprestação: **juros e royalties** (gab. A, PDF 7 p. 80).
+> - FGV, CM Salvador 2017 → royalties pelo uso de ativos da entidade: receita **com contraprestação** (gab. D, PDF 7 p. 83).
+> - FGV, IMBEL 2021 (Supervisor) → juros pro rata pela taxa efetiva, royalties conforme a essência do acordo, dividendos quando nasce o direito de receber: **V–V–V** (gab. A, PDF 7 p. 83).
+> - FGV, CM São Paulo 2024 (Consultor) → material didático de R$ 300.000 com 11 visitas de R$ 10.000: **R$ 190.000 em janeiro e R$ 10.000 por mês de fevereiro a dezembro** (gab. C, PDF 7 p. 77).
+> - FGV, Câmara dos Deputados 2023 (Analista) → valor identificável de serviço posterior embutido no preço: **diferido e reconhecido quando o serviço for executado** (gab. E, PDF 7 p. 77).
+> - FGV, Câmara dos Deputados 2023 (Analista) → a exceção (não retém riscos): **vendedor que só mantém a titularidade legal para garantir o recebimento** (gab. E, PDF 7 p. 78).
+> - FGV, FUNSAÚDE 2021 (Analista) → reconhece-se a receita quando a entidade **transferiu riscos e benefícios e só retém a titularidade legal para garantir o recebimento** (gab. A, PDF 7 p. 81).
+> - FGV, PC-AM 2021 (Perito) → não impede a receita: **reembolso oferecido se o comprador não ficar satisfeito** (gab. B, PDF 7 p. 79).
+
 ## - Custos de empréstimos
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -1868,6 +1976,17 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 06)
 > - FGV, DPE-RJ 2018 (Técnico Superior) → exemplos de propriedade para investimento: **I, III e IV** (o edifício próprio arrendado por arrendamento operacional entre eles) (gab. E, PDF 16 p. 152).
+> - FGV, CGU 2021 (Auditor Federal) → valorização de capital R$ 300.000 + uso futuro indefinido R$ 150.000 = **R$ 450.000**; ocupada e em construção para venda ficam fora (gab. B, PDF 7 p. 89).
+> - FGV, CGE-PB 2024 (Auditor) → imóvel desocupado e posto para locação: **transferido do imobilizado para propriedade para investimento** (gab. B, PDF 7 p. 84).
+> - FGV, TCE-TO 2022 (Auditor) → imóvel administrativo desocupado e destinado a aluguel: **adotar um dos modelos de propriedade para investimento** (gab. A, PDF 7 p. 90).
+> - FGV, TCE-AM 2021 (Auditor) → imóvel de órgão extinto que será alugado, com modelo do custo: **reclassificado para propriedade para investimento pelo valor contábil** (R$ 480.000) (gab. E, PDF 7 p. 92).
+> - FGV, TJ-AP 2024 (Analista) → imóvel recebido sem contraprestação para aluguel: **propriedade para investimento** (gab. C, PDF 7 p. 85).
+> - FGV, IMBEL 2021 (Analista) → imóvel transferido sem ônus pela União para ser alugado a preço de mercado: **propriedade para investimento, a valor justo** (gab. A, PDF 7 p. 93).
+> - FGV, TJ-MS 2024 (Analista) → prédio de 13 andares, entidade ocupa só parte do térreo e aluga o resto: **propriedade para investimento** (gab. E, PDF 7 p. 86).
+> - FGV, DPE-RS 2023 (Analista) → sede da Defensoria com espaços alugados para restaurante e copiadora: **propriedade ocupada pelo proprietário** (gab. D, PDF 7 p. 88).
+> - FGV, TCE-PA 2024 (Auditor) → terreno mantido para valorização e usado como estacionamento, modelo do valor justo: **R$ 500.000** em 31/12 (gab. D, PDF 7 p. 87).
+> - FGV, TCE-PA 2024 (Auditor) → terreno para uso futuro indefinido no modelo do custo, valor justo acima do custo: **sem reconhecimento** (gab. E, PDF 7 p. 87).
+> - FGV, Senado Federal 2022 (Consultor Legislativo) → permuta de terrenos sem natureza comercial: novo terreno pelo **valor contábil do cedido, R$ 100.000** (gab. A, PDF 7 p. 91).
 
 ## - Partes Relacionadas (NBC TSP 22)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -2039,6 +2158,9 @@ Quadro: exemplos do item 17.
 > - [[P2 - CASP#Efeitos de variação cambial (NBC TSP 12, item 39)]]: a DFC mostra o efeito cambial sobre caixa e equivalentes separadamente das atividades operacionais, de investimento e de financiamento; o item 26 da NBC TSP 24 (p. 7) remete a essa apresentação (NBC TSP 12).
 > - [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]]: o mesmo tema na norma privada (CPC 02, 2,2% e dom 0 naquela nota).
 > - [[ERRO CASP]]: a #3735545 (título em dólar, errada em 06/10) é a questão deste item 27; a #3799022 (aluguel pago antecipadamente) usa o grupo de "valores pagos antecipadamente por bens e serviços" que o item 17 lista como não monetário.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 24)
+> - FGV, TCE-PE 2025 (Auditor) → doações em euro (43.000) ainda em caixa em 31/12: item monetário pela **taxa de fechamento** (R$ 6,40) = **R$ 275.200** (gab. C, PDF 6 p. 58).
 
 ## - Concessão de serviços públicos (NBC TSP 05)
 - [ ] status [dom:: 1] [peso:: 3]
