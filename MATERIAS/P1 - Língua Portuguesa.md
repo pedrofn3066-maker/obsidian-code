@@ -1575,6 +1575,97 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | Sentido de "muito"<br><br>Impessoal - não se flexiona (sempre no singular)<br><br>Ex: Estamos bastante cansadas.<br><br>Ex: João acordou bastante tarde.                                                                                                                                       | Sentido de “numeroso” ou “suficiente”<br><br>Flexiona-se de acordo com o termo a que se refere<br><br>Ex: Existem bastantes pássaros no jardim. (pronome indefinido)<br><br>Ex: Haverá horas bastantes para a fazermos a prova? (adjetivo) |
 | **Dica 1:** substitua "bastante" por "muito" e observe se você precisará empregar o plural. Se sim, o "bastante" também deverá ser flexionado. <br><br>**Dica 2:** se o termo “bastante” puder ser substituído por “suficiente”, será adjetivo e deverá concordar com o termo a que se refere. |                                                                                                                                                                                                                                            |
 
+### Concordância verbal com sujeito simples: partitivos, porcentagens, relativo e infinitivo
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Partitivo + determinante** (*a maioria de, grande parte de, o grupo de* + plural): o verbo fica no singular (com o núcleo) ou vai ao plural (com o determinante): *a maioria das transações é/são realizada(s)*. Sem determinante plural (*a maioria do funcionalismo*), só o singular.
+- **Porcentagem (PDF 11, p. 15):** com determinante, o verbo concorda com o número ou com o determinante (*30% da imprensa mostrou/mostraram*); sem determinante, só com o número; abaixo de 2 é singular (*1% tem*, *1,5 milhão foi gasto*); artigo antes do número manda (*os 80% mais velhos viverão*).
+- **Relativo *que*:** o verbo concorda com o antecedente (*descargas... que costumam*; *médicos... que receitem*). **Quem:** verbo na 3ª do singular (*quem deseja*).
+- **Passiva sintética:** VTD + *se* concorda com o sujeito paciente (*críticas que se ouvem*); ver [[P1 - Língua Portuguesa#As Funções Sintáticas da Partícula "SE"]].
+- **Infinitivo:** com sujeito próprio expresso, a FGV tende a exigir a flexão (*leva as pessoas a pensarem*; *é possível existirem redes*), mas o ponto é controverso entre os gramáticos.
+- **Sujeito posposto e distante:** o verbo continua concordando com o núcleo (*Dores na coluna têm*; *passam insetos*; *a frequência... vem*).
+
+> [!quote]- Texto literal (PDF 11, p. 15)
+> "Se o termo numérico vier precedido por um determinante, o verbo concordará em número e pessoa com esse determinante (geralmente o artigo ou pronome)."
+> "Se o numeral for decimal não determinado, teremos a concordância obrigatória no plural somente a partir do número dois."
+
+> [!tip]- Lupa: porcentagem sem susto
+> **A ideia em uma frase:** primeiro veja se há artigo antes do número; depois, se há determinante depois dele.
+> **O passo a passo:** 1. Artigo antes (*os 10%*) → concorda com o artigo. 2. Determinante depois (*30% da imprensa*) → número ou determinante, à escolha. 3. Nada depois (*apenas 1% tem*) → só o número, e abaixo de 2 é singular.
+> **O erro clássico:** a FGV põe *1% têm* ou *1,7% do povo aceitam* como corretas; abaixo de dois não há plural, e sem determinante não há opção.
+
+> [!example]- Questões FGV — Sujeito simples (PDF 11, cap. 11.7 e 11.8 — 21 questões FGV)
+> - **TCE-PI (2025 · Certo/Errado · Gab Certo · p. 88):** a banca exigiu *"leva as pessoas a pensarem"*; o professor registra que a flexão do infinitivo é controversa (gabarito controverso).
+> - **PC-AM (2021 · ID 4001011938 · Gab E · p. 90):** agente identificado: *"Vieram todos os funcionários na hora marcada"* (nas outras, sujeito indeterminado ou passiva sem agente).
+> - **TJ-RJ (2014 · ID 1626510459 · Gab E · p. 109):** erro em *"descargas embutidas na parede, que costuma"* → *costumam* (o relativo concorda com o antecedente).
+> - **CGE-PB (2024 · Auditor de Contas Públicas · ID 4001544988 · Gab D · p. 91):** concordância inadequada: *"Deve estar passando dois minutos"* → *devem estar passando*.
+> - **TJ-RS (2023 · ID 4001366852 · Gab C · p. 92):** redação corrigida: *"A maioria do funcionalismo tenta investir... conhecimentos que lhes permita"*.
+> - **CGE-SC (2023 · Auditor do Estado · ID 4001321259 · Gab C · p. 93):** *"a maioria das transações bancárias"* pode levar o verbo também ao plural.
+> - **Pref. Salvador (2019 · ID 4000068475 · Gab A · p. 94):** erro em porcentagem: *"No Brasil, apenas 1% têm tudo"* (sem determinante, *tem*).
+> - **IBGE (2019 · adaptada · Gab Errado · p. 95):** *houve* (impessoal, = ocorreu) não está empregado incorretamente.
+> - **Pref. Angra dos Reis (2019 · ID 261895329 · Gab D · p. 95):** modificação inadequada: *enferrujar → enferrujarem* (o sujeito de *enferrujar* é *o mecanismo*).
+> - **DPE-RJ (2018 · ID 62122932 · Gab C · p. 96):** o problema está em *"Dores na coluna tem"* → *têm*.
+> - **SEFIN-RO (2017 · Contador · ID 50716967 · Gab D · p. 101):** incorreção: *"É possível existir"* deveria ser *"É possível existirem"*.
+> - **ALE-RO (2018 · ID 199721203 · Gab C · p. 100):** porcentagem incorreta: *"1,7% do jornal se ocuparam"*.
+> - **MPE-RJ (2016 · adaptada · Gab B · p. 101):** afirmação inadequada: trocar *interessados* por *interessadas*.
+> - **Pref. Paulínia (2016 · ID 1527181069 · Gab E · p. 102):** correção do erro: *receite → receitem* (sujeito: os médicos).
+> - **IBGE (2016 · ID 1450838585 · Gab C · p. 104):** erro de digitação: *"a frequência escolar como um todo vêm aumentando"* → *vem*.
+> - **SMF Cuiabá (2016 · Auditor Fiscal Tributário · ID 1601751827 · Gab B · p. 105):** erro de concordância em *"críticas que se ouve"* → *se ouvem* (passiva sintética).
+> - **CODEBA (2015 · ID 4001351747 · Gab A · p. 105):** segmento correto: *"O lixo eletrônico contém"* (singular sem circunflexo).
+> - **TCP-SP (2015 · adaptada · Gab Errado · p. 106):** *equivale* não deveria ir para *equivalem*.
+> - **DPE-MT (2014 · Contador · ID 4001351767 · Gab D · p. 108):** erro em *"local por onde passa insetos"* → *passam*.
+> - **SEDUC-AM (2014 · ID 4001351945 · Gab A · p. 110):** *"eram nascidos"* concorda com *90 milhões* ou com *brasileiros*.
+> - **ALBA (2014 · Auditor Legislativo · ID 1521726008 · Gab D · p. 112):** concordância incorreta: *"1,7% do povo aceitam"*.
+
+
+### Sujeito composto e verbos impessoais (haver, fazer)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral:** sujeito composto anteposto → plural (*A aviação e o rádio nos aproximaram*); posposto → plural ou concordância com o núcleo mais próximo (PDF 11, p. 50).
+- **Pessoas diferentes:** a 1ª prevalece sobre a 2ª e a 3ª (*Eu e o computador seríamos*); 2ª + 3ª → 3ª do plural na norma corrente (*Vocês e ele seriam*, não *sereis*).
+- **Ou / nem:** *ou* de exclusão → singular; de inclusão → plural; *nem... nem* → em regra plural (*nem os registros nem as pesquisas medem*).
+- **Haver = existir e fazer/haver de tempo** são impessoais e contaminam o auxiliar: *deve haver relatos*, *pode fazer dez anos*; *existir* é pessoal (*existem relatos*).
+
+> [!quote]- Texto literal (PDF 11, p. 26 e 50)
+> "Porém, se o verbo "haver" impessoal aparecer numa locução, como verbo principal, a locução inteira fica invariável."
+> "Caso tenhamos o sujeito posposto ao verbo, em geral, é facultativa a concordância com o núcleo mais próximo (atrativa) ou com o total (plural)."
+
+> [!example]- Questões FGV — Sujeito composto e impessoais (PDF 11, cap. 11.8 e 11.9 — 6 questões FGV)
+> - **COMPESA (2014 · adaptada · Gab D · p. 113):** fora da norma culta: *"Vocês e ele jamais sereis íntimos"*.
+> - **PROCEMPA (2014 · ID 1011362643 · Gab A · p. 110):** mesmo erro de *"A aviação e o rádio nos aproximou"* (sujeito e verbo em números diferentes): *"A própria natureza dessas coisas são..."*.
+> - **TJ-AL (2017 · ID 59089425 · Gab E · p. 115):** plural de *"Um jornal ou revista é processado se publicar"*: *"Jornais e revistas são processados se publicarem"*.
+> - **Pref. Cuiabá (2014 · Contador · ID 4001353584 · Gab E · p. 116):** reescrita inadequada: *"Devem haver... relatos e vestígios"* (o certo é *deve haver*).
+> - **SUSAM (2014 · ID 4001351947 · Gab C · p. 111):** em *"Faz hoje exatos 50 anos"* e *"há 29 anos"*, as duas formas não podem ir ao plural (impessoais).
+> - **IBGE (2016 · ID 1452928710 · Gab C · p. 123):** caso idêntico a *"Água e luz avançam"* (sujeito composto anteposto): *"Norte e Nordeste registraram o menor tempo médio"*.
+
+
+### Concordância nominal: adjetivo com vários substantivos, meio, mesmo, anexo e particípio
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Adjetivo e vários substantivos:** anteposto concorda com o mais próximo (*contaminadas mães e pais*, nunca *contaminados mães*); posposto concorda com o mais próximo ou vai ao plural (*clima e terras diferentes* refere-se aos dois).
+- **Palavras variáveis × invariáveis:** *meio* advérbio (= um pouco) não varia (*meio caras*), numeral/adjetivo varia (*meio-dia e meia*); *mesmo* e *próprio* concordam (*elas mesmas, de si mesmas*); *anexo* concorda (*anexos os documentos*), *em anexo* não varia; particípio concorda com o sujeito (*fica confirmada a autoria*); *é proibido/é necessário* sem artigo não varia, com artigo concorda (*é proibida a entrada*).
+- **Adjetivo composto:** só o último elemento varia (*políticas social-democratas*).
+- **Haver relação de concordância:** só há concordância entre termos que se flexionam juntos (substantivo e adjetivo, sujeito e verbo); advérbio (*mais cedo*), verbo e objeto (*agregar aliados*) e termo preposicionado (*milhares de anos*) não concordam.
+
+> [!quote]- Texto literal (PDF 11, p. 85)
+> "“Anexo” é adjetivo e concorda com o substantivo a que se refere (a forma “em anexo” é que é invariável)"
+
+> [!example]- Questões FGV — Concordância nominal (PDF 11, cap. 11.8 e 11.10 — 14 questões FGV)
+> - **SEDUC-AM (2014 · ID 4001351946 · Gab D · p. 111):** a única concordância correta é *"políticas públicas social-democratas"*.
+> - **DPE-RJ (2018 · ID 62123138 · Gab C · p. 114):** relação errada: dizer que *diferentes* se refere só a *terras* (refere-se a *clima e terras*).
+> - **EBSERH (2025 · ID 4002028415 · Gab C · p. 118):** emprego correto: *"As frutas estavam meio caras"* (advérbio).
+> - **Pref. São José dos Campos (2024 · Técnico Tributário · ID 4001505525 · Gab E · p. 118):** erro com *mesmo*: *"as pernas... valem de si mesmo"* → *mesmas*.
+> - **PC-SC (2024 · ID 4001523544 · Gab E · p. 119):** única frase correta: *"Toda a vida é sonho e os sonhos, sonhos são"*.
+> - **CM São Paulo (2024 · ID 4001505017 · Gab A · p. 120):** particípio errado: *"Fica confirmado... a autoria da carta"* → *confirmada*.
+> - **MP-SP (2023 · ID 4001334616 · Gab A · p. 121):** em desacordo com a norma: *"Anexo lhe envio os documentos e as fotos"* (*anexos*).
+> - **ALE-RO (2018 · Analista Legislativo · ID 64828854 · Gab E · p. 122):** referência correta: *"Há quem esteja disposto"* (*disposto* concorda com *quem*).
+> - **TJ-AL (2018 · adaptada · Gab Errado · p. 122):** não há plural indevido em *"os usos"*.
+> - **PGE-RO (2015 · adaptada · Gab E · p. 124):** reescrita com desvio: *"contaminados mães e pais"* (anteposto concorda com o mais próximo: *contaminadas*).
+> - **SSP-AM (2015 · ID 1055031309 · Gab E · p. 107):** sem relação de concordância: *"mais cedo"* (advérbios).
+> - **DPE-MT (2014 · ID 4001351754 · Gab D · p. 107):** sem relação de concordância: *"Agregar aliados"* (verbo e objeto).
+> - **Pref. Osasco (2014 · ID 2379556416 · Gab B · p. 125):** em relação de concordância: *"centros urbanos"*.
+> - **Pref. Osasco (2014 · ID 2258090822 · Gab E · p. 125):** sem relação de concordância: *"milhares de anos"*.
+
 ## Regência e crase
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 

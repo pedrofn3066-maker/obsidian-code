@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Língua Portuguesa
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Portugues-Luccas/11. Concordância nominal e verbal.pdf
   - inbox/RFB/Portugues-Luccas/md/11. Concordância nominal e verbal.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 09 - Concordância Nominal e Verbal
@@ -35,4 +35,11 @@ Nota temática de recalibragem FGV (59 menções FGV no arquivo), complementando
 
 ## Pendências de leitura
 
-- Leitura integral das 127 páginas de `11. Concordância nominal e verbal.md` antes de alterar o status para `fichado`.
+- ~~Leitura integral das 127 páginas~~ feita em 12/12/2026.
+
+## Registro de absorção (12/12/2026)
+
+- Leitura e distribuição concluídas de `11. Concordância nominal e verbal.md` (127 p.) em [[P1 - Língua Portuguesa#Concordância nominal e verbal]]; **41 questões FGV novas**. Fora: 3 repetidas no próprio PDF (TJ-RJ 2014, DPE-RJ 2019, SEFIN-RO 2018). TCE-PI 2025 registrado como gabarito controverso (flexão do infinitivo).
+  - [[P1 - Língua Portuguesa#Concordância verbal com sujeito simples: partitivos, porcentagens, relativo e infinitivo]] (novo; 21 FGV).
+  - [[P1 - Língua Portuguesa#Sujeito composto e verbos impessoais (haver, fazer)]] (novo; 6 FGV).
+  - [[P1 - Língua Portuguesa#Concordância nominal: adjetivo com vários substantivos, meio, mesmo, anexo e particípio]] (novo; 14 FGV).
