@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Raciocínio Lógico-Matemático
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Raciocinio-Logico-Matematico/5. Diagramas Lógicos.pdf
   - inbox/RFB/Raciocinio-Logico-Matematico/md/5. Diagramas Lógicos.md
@@ -15,11 +15,12 @@ atualizado: 2026-12-13
 
 # 03 - Diagramas Lógicos e Lógica de Primeira Ordem
 
-Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (2 PDFs, 114 p.). Leitura integral e distribuição pelo `/absorver-pdf`, com tabela aprovada antes de gravar.
+Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (2 PDFs, 114 p.). Leitura integral e distribuição concluída em **13/12/2026** pelo `/absorver-pdf`.
 
 ## Pontes no cofre
 
-- [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]]
+- [[P1 - Raciocínio Lógico#Diagramas Lógicos e Lógica de Primeira Ordem]] (predicados, tradução das 4 categóricas em LPO, De Morgan com quantificadores, quantificadores aninhados, lupa didática e 42 FGV únicas)
+- [[P1 - Raciocínio Lógico#- Teoria dos Conjuntos;]] (diagramas de Venn das 4 categóricas e teste de validade de argumentos)
 
 ## Tópicos centrais (sumário da fonte)
 
@@ -29,14 +30,14 @@ Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (2 PDFs, 114
 ## Padrão de cobrança da FGV
 
 - RFB 2023: nenhuma.
-- Quantificadores (todo, algum, nenhum) e sua negação; diagramas de Euler-Venn para validar argumento.
+- Quantificadores (todo, algum, nenhum) e sua negação (40 FGV no PDF 5); tradução simbólica em 1ª ordem e quantificadores aninhados (2 FGV no PDF 6).
 
 ## Questões
 
-- PDF 5: 40 questões FGV numeradas no texto (contagem automática por `(FGV/` e pelo bloco `Questão/<id>/<ano>/FGV`, sem repetir; conferir na leitura)
-- PDF 6: 2 questões FGV numeradas no texto (contagem automática por `(FGV/` e pelo bloco `Questão/<id>/<ano>/FGV`, sem repetir; conferir na leitura)
-- Total estimado: **42 FGV**. Na leitura, levar as FGV para o callout *Cobrado em prova* do heading de destino, como nas outras disciplinas.
+- **42 questões FGV únicas** registradas em 13/12/2026 no callout *Cobrado em prova* de `#### Diagramas Lógicos e Lógica de Primeira Ordem`:
+  - PDF 5: **40** FGV únicas
+  - PDF 6: **2** FGV únicas
 
 ## Pendências
 
-- Leitura integral e conferência dos trechos literais (com página) antes de virar `fichado`.
+- Sem texto literal: conteúdo técnico/lógico-matemático, sem dispositivo legal.

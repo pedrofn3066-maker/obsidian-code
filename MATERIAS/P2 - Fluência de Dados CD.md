@@ -2229,6 +2229,55 @@ Ferramentas de mercado citadas como exemplo de BI: **<mark style="background:rgb
 > [!info]- Ponte
 > A dúvida #3116008, em `Erradas/ERRO P2 - Fluência de Dados CD.md` (heading Dúvidas respondidas), erra justamente ao confundir OLAP (componente técnico) com QlikView (ferramenta) — a pegadinha central deste heading. Ver também [[#- Business Intelligence e Analytics|Business Intelligence e Analytics]], que já cita as mesmas ferramentas.
 
+## Microsoft Fabric
+- [ ] status [dom:: 0] [peso:: 2]
+
+Plataforma de dados **unificada e 100% SaaS** da Microsoft que converge engenharia de dados, integração, ciência de dados, data warehousing, análise em tempo real, governança e visualização em um único ambiente, eliminando a fragmentação de ferramentas separadas *(Estratégia RFB · PDF 27, p. 3–4, 14)*. Não descarta nem substitui isoladamente o **Azure Synapse Analytics** nem o **Azure Data Factory**: <mark>incorpora suas capacidades</mark> de processamento analítico em larga escala e pipelines ETL/ELT dentro do mesmo ecossistema, com o **Power BI** como camada oficial de visualização (p. 3–5, 14–15).
+
+### Arquitetura, OneLake e comparação com DW, Data Lake e Lakehouse
+
+- **DW × Data Lake × Lakehouse × Fabric:** o Data Warehouse armazena dados estruturados e limpos (ETL pesado, pouca flexibilidade para não estruturados); o Data Lake armazena dados brutos de todos os formatos em baixo custo (risco de virar *data swamp* sem governança); o Lakehouse combina flexibilidade do lake com estrutura/desempenho do DW; o **Microsoft Fabric** leva o conceito além ao fazer <mark>Data Warehouse, Data Lake e Lakehouse conviverem nativamente</mark> sobre um único repositório central (p. 4–5, 11).
+- **OneLake ("OneDrive dos dados"):** repositório único e centralizado no coração do Fabric (p. 3, 5–6). Armazena dados **estruturados, semiestruturados e não estruturados** (planilhas, JSON, Parquet, logs, imagens, vídeos) usando o formato **<mark>Delta Lake</mark>** como padrão (p. 5, 11, 16). Permite acesso direto por todas as experiências e perfis <mark>sem cópias redundantes</mark>, com isolamento lógico, controle de versões e colaboração multiusuário (p. 5–6).
+- **Convivência Lakehouse × Data Warehouse:** o Lakehouse guarda dados brutos/semiestruturados acessíveis por notebooks Spark e pipelines; o Data Warehouse atende consultas SQL de alto desempenho com tabelas estruturadas. Ambos compartilham o mesmo **OneLake** sem duplicar ou mover dados (p. 11, 17, 20).
+
+Experiências integradas no Microsoft Fabric *(Estratégia RFB · PDF 27, p. 6–7, 14)*:
+
+| Experiência integrada | Função principal no Fabric | Herança / recursos destacados no PDF |
+| --- | --- | --- |
+| **Data Engineering** | Ingestão, transformação e preparação de dados (pipelines ETL/ELT) | Herança do Azure Data Factory + notebooks com Apache Spark (p. 6, 9) |
+| **Data Science** | Análise avançada, modelagem preditiva e machine learning | Notebooks interativos (Python, R, SQL e bibliotecas de IA) direto sobre o OneLake (p. 6, 9, 13) |
+| **Data Warehouse** | Consultas SQL escaláveis para relatórios corporativos | Evolução do Azure Synapse; compartilha armazenamento do Lakehouse sem duplicação (p. 6–7, 11) |
+| **Real-Time Analytics** | Ingestão e análise contínua de fluxos em tempo quase real | Logs, telemetria e IoT; painéis dinâmicos e alertas imediatos (p. 7, 12–13) |
+| **Power BI** | Camada oficial de visualização, exploração e storytelling | Conexão nativa ao OneLake (Lakehouse, DW e pipelines), sem conectores externos nem extrações manuais (p. 7, 11–12) |
+
+### Governança, pipelines ETL/ELT e camada semântica
+
+- **Governança e segurança nativas:** integradas desde o início (não são opcionais nem dependem de ferramenta externa como Defender ou Security Center) (p. 7–8, 16–17):
+  - **Microsoft Purview:** catalogação, classificação de dados sensíveis e políticas automáticas de conformidade (LGPD, GDPR), evitando *data swamp* (p. 6–7, 13).
+  - **RBAC (*Role-Based Access Control*):** controle de acesso baseado em papéis (engenheiro, cientista, analista), evitando permissões manuais por usuário e propagado automaticamente ao Power BI (p. 7, 12).
+  - **Data Lineage (linhagem de dados):** rastreia o caminho ponta a ponta — da fonte transacional, passando pelos pipelines, até os dashboards do Power BI (análise de impacto e auditoria) (p. 7, 17).
+- **ETL × ELT no Fabric:** a plataforma é flexível e suporta ambos (p. 8, 18–19). Usa-se **ETL** (pipelines visuais/scripts herdados do Azure Data Factory) quando a prioridade é rigor, limpeza e padronização antes de gravar no OneLake; usa-se **ELT** (carga bruta no OneLake + transformação posterior com SQL, Spark ou Synapse) quando o foco é agilidade, experimentação e grandes volumes em Lakehouse (p. 8).
+- **Fontes de dados e integrações:** conecta-se a fontes **internas** (SQL Server, Oracle, PostgreSQL, ERP, CRM, SharePoint, OneDrive, recursos Azure) e **externas** (Salesforce, SAP, Google Analytics, Amazon S3, APIs REST, fluxos IoT), com autenticação forte e criptografia em trânsito (p. 8–9). O **Apache Spark** vem pré-configurado, e os pipelines podem acionar diretamente notebooks (Python, R, SQL) e tarefas Spark (p. 9–10, 18).
+- **Modelos analíticos e camada semântica:** organiza dados brutos em **tabelas de fato** (métricas quantitativas) e **tabelas de dimensão** (contexto), construídas com SQL no DW ou notebooks Spark no Lakehouse; centraliza regras de negócio e métricas (fonte única da verdade), com suporte a particionamento e views otimizadas (p. 10, 19–20).
+- **Cenários práticos e benefícios:** BI corporativo, análise em tempo real (fraudes em e-commerce/bancos, monitoramento industrial) e ML integrado (ex.: modelo de churn treinado no OneLake e exibido no Power BI); reduz licenças fragmentadas, armazenamento duplicado e esforço operacional (p. 12–14).
+
+> [!tip]- Lupa: OneLake e a convivência Lakehouse × Data Warehouse sem duplicação
+> **A ideia em uma frase:** no Microsoft Fabric, todas as ferramentas olham para a mesma pasta central (OneLake em formato Delta Lake), mudando apenas o motor de leitura (Spark, SQL ou Power BI) em vez de copiar dados de um sistema para outro.
+> **O passo a passo:** 1) os pipelines ingerem dados de fontes internas ou externas para o OneLake (via ETL se já tratados, ou ELT se brutos); 2) engenheiros e cientistas manipulam esses arquivos no Lakehouse com notebooks Spark/Python/R; 3) analistas consultam os mesmos dados via SQL no Data Warehouse ou constroem a camada semântica (fatos e dimensões); 4) o Power BI lê direto do OneLake herdando automaticamente as políticas de RBAC e Purview.
+> **O erro clássico:** afirmar que o Fabric substitui/descarta o Synapse e o Data Factory (ele **incorpora** suas capacidades), que o OneLake só armazena dados estruturados (aceita estruturados, semiestruturados e não estruturados) ou que o Power BI exige conectores externos/extrações manuais para ler o OneLake.
+
+> [!warning]- Pendência de lastro e questões
+> - **Questões FGV no PDF 27:** **0 questões FGV** (o PDF traz apenas 20 questões inéditas do Prof. Diego, 2025, p. 14–21; incidência marcada como *baixíssima*).
+> - **Escopo do PDF-fonte:** o PDF 27 (22 p.) apresenta 5 experiências integradas (Data Engineering, Data Science, Data Warehouse, Real-Time Analytics e Power BI) e o formato padrão Delta Lake, sem detalhar termos adicionais da documentação oficial do Fabric (como *shortcuts/atalhos*, *Direct Lake* ou *Data Activator*).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#- Ferramentas de BI e Visualização de Dados]]: Power BI como ferramenta de BI, agora camada oficial de consumo no Fabric.
+> - [[P2 - Fluência de Dados CD#- ETL (Extração, Transformação e Carga)]]: distinção ETL × ELT aplicada aos pipelines do Fabric.
+> - [[P2 - Fluência de Dados CD#Metadados, Linhagem, Arquitetura e demais áreas do DMBOK]]: linhagem de dados (*data lineage*) e catalogação presentes no Purview.
+> - [[P2 - Fluência de Dados BD#- Definições e Funções de Data Warehouse e Data Mart]] e [[P2 - Fluência de Dados BD#Evolução do armazenamento]]: confronto DW × Data Lake × Lakehouse.
+> - [[P2 - Fluência de Dados BD#- Modelagem Dimensional]]: tabelas de fato e dimensão usadas na camada semântica do Fabric.
+> - [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]]: modelo SaaS em que o Fabric opera.
+
 ## - Mapa de Fixação
 - [ ] status [dom:: 2] [peso:: 3]
 

@@ -2858,6 +2858,152 @@ O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos 
 > - FGV, TJ-SE 2023 → correlação linear entre dois atributos se vê no *scatter plot* (gab. E) (p. 120).
 > - FGV, EPE 2024 → Python × R: certas a I (Python mais padronizado) e a II (Python em web e produção, R *standalone*); errada a III, porque o Python não nasceu para análise de dados (gab. B) (p. 184).
 
+## Versionamento de Código: Git e GitLab
+
+Controle de versão distribuído com **Git**, estratégias de ramificação (**GitFlow** e **Trunk-Based Development**), hospedagem no **GitHub** e automação de pipelines CI/CD no **GitLab** *(Estratégia RFB · PDF 28, 86 p.)*.
+
+### Git: estados, comandos, branches e reversão
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito e arquitetura:** sistema de controle de versão (VCS) **open source e distribuído**, criado em 2005 para o kernel do Linux *(Estratégia RFB · PDF 28, p. 3, 20)*. Diferente da maioria dos VCS (que guardam listas de diferenças), o Git trata os dados como uma <mark>série de snapshots</mark> (fotografias do estado do sistema) (p. 3).
+- **Working tree e os 3 estados dos arquivos:** a árvore de trabalho (*working tree*) é o diretório local de edição; a *staging area* (índice) é a área intermediária antes da confirmação (p. 3–4). Os três estados são:
+  1. **`modified`** — arquivo alterado localmente, ainda fora da *staging area*;
+  2. **`staged`** — arquivo marcado na *staging area* (`git add`) para o próximo snapshot;
+  3. **`commited`** — alterações confirmadas e gravadas no repositório (`git commit`) (p. 3, 39–40).
+- **Branches e `HEAD`:** cada commit gera um ponteiro (identificado por hash, ex. SHA-1) ligado aos ancestrais; um **branch** é uma ramificação independente (principal: `main`/`master`) que inclui o commit atual e seus ancestrais (p. 6–7, 14). **`HEAD`** é o ponteiro simbólico para a posição atual de trabalho (em geral o commit mais recente do branch ativo, mas pode ser solto via `checkout <hash>`); posicionamento relativo: `HEAD^` = commit pai e `HEAD~n` = n-ésimo ancestral (p. 13–14).
+- **Unindo branches (`merge` × `rebase`):** `git merge <branch>` é executado **a partir do branch de destino** (ex.: estando na `main`, puxa `novoBotao`) e cria um novo commit combinando ambos os ramos; `git rebase <branch>` é executado **a partir do branch que será unido** e <mark>reescreve o histórico de commits de forma linear</mark>, como se fossem sequenciais (p. 10–12).
+- **Revertendo mudanças (`reset` × `revert`):**
+  - **`git reset [modo] [posição]`:** move `HEAD` para trás e <mark>remove commits locais</mark> posteriores (ideal para descartar commits feitos apenas localmente e voltar ao último `push`) (p. 15–17). Modos: `--soft` (mantém alterações na *staging area* e no diretório de trabalho), `--mixed` (desfaz staging, mantém no diretório de trabalho) e `--hard` (descarta tudo no índice e no diretório de trabalho) (p. 15).
+  - **`git revert <commit>`:** abordagem segura para histórico compartilhado; <mark>cria um novo commit</mark> que desfaz as alterações do commit problemático sem apagar o histórico (p. 16).
+- **Repositórios remotos (`clone` × `fetch` × `pull` × `push`):** ⚠️ `git clone` **não sincroniza** — baixa o repositório remoto e o recria localmente (p. 20). `git fetch` baixa commits/branches/metadados do remoto **sem mesclar** nos arquivos locais (`-p`/`--prune` remove referências locais obsoletas); `git pull` equivale a **`fetch` + `merge`** (`-r`/`--rebase` faz rebase em vez de merge); `git push` envia commits locais para o remoto (`-u`/`--set-upstream` define o remoto padrão) (p. 19–20).
+
+Principais comandos do Git cobrados em prova *(Estratégia RFB · PDF 28, p. 4–29, 36–49)*:
+
+| Grupo | Comando | O que faz / pegadinha de banca |
+| --- | --- | --- |
+| Início e fluxo | `git init` / `git clone <url>` | Cria repositório local novo / clona repositório remoto (não sincroniza) (p. 4–6, 20) |
+| Início e fluxo | `git add <arq>` (`-A`, `-u`, `-i`, `-v`) | Move para a *staging area*; `-A` inclui tudo (inclusive novos); `-u` ignora novos (p. 4, 44–45) |
+| Início e fluxo | `git commit -m "msg"` / `--amend` | Grava snapshot no repositório; `--amend` modifica o commit mais recente (p. 5, 45) |
+| Branches | `git branch <nome>` / `-m` / `-d` / `-f` | Cria branch; `-m <novo>` <mark>renomeia o branch atual</mark>; `-d` remove; `-f` força ponteiro (p. 7, 14, 27, 39) |
+| Branches | `git checkout <branch>` / `-b <nome>` | Alterna de branch; `-b` <mark>cria e alterna em um único comando</mark> (p. 7–9, 48) |
+| União e cópia | `git merge` / `git rebase` / `git cherry-pick <hash>` | Mescla criando commit / reescreve linearmente / aplica commit específico em outra branch (pode duplicar commits; não edita hash) (p. 10–12, 17–19) |
+| Reversão | `git reset` (`--soft`, `--mixed`, `--hard`) / `git revert` | Apaga commits locais voltando `HEAD` / cria novo commit desfazendo outro (p. 15–17) |
+| Remotos | `git fetch` / `git pull` / `git push` | Baixa sem mesclar / baixa e mescla / envia commits e cria branch no remoto (`push origin <branch>`) (p. 19–20, 47–48) |
+| Monitoramento | `git status` / `git log` / `git diff` | Lista arquivos alterados e pendentes no diretório local / histórico (`--oneline`, `--graph`, `--follow`) / diferenças (`--cached`/`--staged`, `--name-only`, `--stat`) (p. 21, 25, 40) |
+| Depuração | `git bisect` (`start`, `bad`, `good`, `reset`) | <mark>Busca binária</mark> no histórico para achar o commit que introduziu um bug (p. 22–23) |
+| Depuração | `git blame <arq>` / `git grep <padrão>` | Exibe <mark>quem modificou cada linha</mark> (último commit e autor) / pesquisa texto em arquivos rastreados (p. 23, 27, 29) |
+| Arquivamento | `git stash` (`list`, `show`, `apply`, `pop`, `drop`, `clear`) | Arquiva localmente alterações não commitadas para limpar a área de trabalho; `apply` mantém na lista, `pop` aplica e remove, `clear` apaga todas (não por ordem de pilha) (p. 24–25, 37–38) |
+| Outros | `git tag` / `git clean` / `git reflog` / `.gitignore` | Marca versão em commit / remove não rastreados / histórico de referências / arquivo de padrões ignorados (p. 27–28, 42) |
+
+> [!tip]- Lupa: merge × rebase, reset × revert e fetch × pull
+> **A ideia em uma frase:** quase toda pegadinha de Git na FGV troca um comando de uma dupla parecida pelo seu par.
+> **O passo a passo:** 1) **Sincronização:** `fetch` só traz metadados/commits sem tocar nos seus arquivos; `pull` traz e já mescla (`fetch + merge`); `push` empurra para o remoto; `clone` só cria a cópia inicial. 2) **Integração:** `merge` preserva bifurcação criando commit de junção (rodado no destino); `rebase` lineariza reescrevendo histórico (rodado na origem). 3) **Desfazer:** `reset` volta `HEAD` e descarta commits locais; `revert` preserva o histórico criando um commit inverso. 4) **Investigar:** `bisect` faz busca binária por commit com bug; `blame` aponta autor/commit linha a linha; `stash` guarda rascunho não commitado.
+> **O erro clássico:** marcar `git revert` quando o enunciado pede para descartar commits **apenas locais** voltando ao último push (é `git reset`), ou confundir `git log` com `git blame` quando a questão pede o autor de **cada linha** do arquivo.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Python]] e [[P2 - Fluência de Dados BD#Linguagem R]]: linguagens cujos scripts e notebooks são versionados com Git no fluxo de dados.
+
+> [!question]- Cobrado em prova (FGV · PDF 28 — 9 questões)
+> - **FGV, SEFAZ-MG (AFR-TI) 2023 (Q4001301594):** comando para descartar commits feitos apenas localmente e trazer o repositório local ao estado do último push remoto → `git reset` (gab. A) *(p. 16–17)*.
+> - **FGV, TRT-16 (MA) 2022 (Q4001245803):** comando para exibir a lista dos arquivos alterados no diretório de trabalho local → `git status` (gab. C) *(p. 21–22)*.
+> - **FGV, Câmara dos Deputados 2023 (Q4001888337):** comando que faz pesquisa binária no histórico para descobrir qual commit introduziu comportamento errático → `bisect` (gab. A) *(p. 22–23)*.
+> - **FGV, TJ-RN 2023 (Q4001368168):** comando que arquiva localmente alterações não commitadas para trocar de branch sem perder o progresso → `stash` (gab. C) *(p. 24–25)*.
+> - **FGV, TJ-SE 2023 (Q4001424555):** comando capaz de exibir cada linha de um arquivo junto ao último commit e autor que a modificou → `blame` (gab. E) *(p. 29)*.
+> - **FGV, TJ-AP 2024 (Q4001574578):** renomear o branch de trabalho atual (`tarefa10` → `t10_concluida`) com um único comando → `branch -m t10_concluida` (gab. D) *(p. 39)*.
+> - **FGV, BB Tecnologia e Serviços 2023 (Q4001379328):** três possíveis estados dos arquivos no Git → `commited, modified e staged` (gab. B) *(p. 39–40)*.
+> - **FGV, TJ-TO 2022 (Q4001094088):** replicar commits locais e criar o branch `pluginConnector` no repositório remoto `origin` em um único comando → `push origin pluginConnector` (gab. D) *(p. 47–48)*.
+> - **FGV, TRT-16 (MA) 2022 (Q4001247769):** criar o branch `feature_n` (e alternar para ele) → `git checkout -b feature_n` (gab. B) *(p. 48)*.
+
+### GitFlow, Trunk-Based Development e GitHub
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **GitFlow (2010):** modelo de ramificação recomendado para projetos com versionamento semântico e ciclos de release planejados *(Estratégia RFB · PDF 28, p. 30–33)*. Classifica as branches em **2 de linha contínua** e **3 de suporte**:
+  - **`master`** (contínua): código-fonte em produção atual (p. 30).
+  - **`develop`** (contínua): ramificação de integração onde funcionalidades são mescladas e testadas antes da `master` (p. 30).
+  - **`feature`** (suporte): criada a partir de `develop` para cada nova funcionalidade e mesclada de volta em `develop` (p. 30).
+  - **`release`** (suporte): criada a partir de `develop` quando estável para ajustes finais antes do merge na `master` (p. 30).
+  - **`hotfix`** (suporte): criada a partir de `master` para corrigir problema crítico em produção e mesclada **tanto na `master` quanto na `develop`** (p. 30).
+- **Trunk-Based Development (TBD):** estratégia oposta ao GitFlow — todos os desenvolvedores trabalham em uma **única branch principal** (`trunk`/`main`/`master`), com commits pequenos e frequentes ou branches de curtíssima duração (horas a 1–2 dias) (p. 32). O código do trunk permanece sempre implantável (*deployable*), apoiado em **CI/CD obrigatório** com testes automatizados e **<mark>feature flags</mark>** (*feature toggles*), que mantêm funcionalidades incompletas integradas no trunk porém desativadas até ficarem prontas (p. 32–33). Usado por equipes com deploys contínuos várias vezes ao dia (ex.: Google, Facebook, Netflix) (p. 33).
+
+Confronto GitFlow × Trunk-Based Development *(Estratégia RFB · PDF 28, p. 33)*:
+
+| Aspecto | GitFlow | Trunk-Based Development (TBD) |
+| --- | --- | --- |
+| Número de branches | Múltiplas (`master`, `develop`, `feature`, `release`, `hotfix`) | Uma principal (`trunk`/`main`) |
+| Duração das branches | Longa (semanas a meses) | Curtíssima (horas a dias) |
+| Frequência de integração | Baixa (ao concluir features) | Alta (várias vezes ao dia) |
+| Releases | Via branch `release` dedicada | Diretamente da branch principal |
+| Complexidade | Alta (muitas branches e regras) | Baixa (fluxo linear e direto) |
+| Ideal para | Releases planejadas, ciclos longos, múltiplas versões | Equipes ágeis com entrega contínua (CI/CD) |
+
+- **GitHub:** serviço baseado em nuvem que funciona como repositório centralizado para versionamento com Git (p. 34). Três recursos adicionais cobrados em prova:
+  - **GitHub Actions:** permite criar fluxos de trabalho personalizados de **CI/CD** diretamente no repositório (p. 34, 36).
+  - **GitHub Pages:** hospedagem de sites diretamente do repositório, no padrão **`https://nomeDoUsuario.github.io`** (p. 34–35).
+  - **Fork:** cria uma cópia **independente** de um repositório no Hub; <mark>alterações no fork não atualizam o repositório original</mark> (p. 35–36).
+
+> [!tip]- Lupa: GitFlow × Trunk-Based Development na hora da prova
+> **A ideia em uma frase:** GitFlow isola o trabalho em 5 tipos de branches de longa duração; Trunk-Based integra tudo cedo no tronco único e esconde o que está incompleto atrás de *feature flags*.
+> **O passo a passo:** 1) no GitFlow, lembre a divisão **2 contínuas** (`master` + `develop`) e **3 de suporte** (`feature`, `release`, `hotfix`); 2) cheque sempre a origem e o destino: `feature` e `release` nascem de `develop`, mas `hotfix` nasce de `master` e fecha em **ambas** (`master` e `develop`); 3) no TBD, não há `feature branch` longa — o isolamento ocorre por *feature flag* + testes automatizados em CI/CD.
+> **O erro clássico:** trocar `hotfix` por `fix` ou `test` na lista de branches de suporte do GitFlow, ou afirmar que o TBD usa branches de longa duração para isolar funcionalidades incompletas.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Git: estados, comandos, branches e reversão]]: comandos de branch e merge que operacionalizam GitFlow e TBD.
+> - [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]]: GitHub como serviço SaaS em nuvem.
+
+> [!question]- Cobrado em prova (FGV · PDF 28 — 1 questão)
+> - **FGV, Senado Federal 2022 (Q4001243988):** no GitFlow, além dos branches `master` e `develop` para linha contínua do projeto, os branches de suporte são do tipo → `feature, hotfix ou release` (gab. A) *(p. 31–32)*.
+
+### GitLab CI/CD: pipeline, executores, artifacts × cache e merge
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **GitLab (visão geral):** plataforma unificada para todo o ciclo de vida de software (planejamento, criação, verificação, segurança, release e monitoramento), baseada em Git (não é fork do GitHub nem substitui o Git), disponível em **SaaS (nuvem) e on-premises (self-hosted)** *(Estratégia RFB · PDF 28, p. 50–53)*. Inclui CI/CD nativo (tanto CI quanto CD sem depender de terceiros), segurança embutida (**SAST**, **DAST**, verificação de dependências e **Container Scanning** para imagens Docker), gestão de projetos (Kanban, issues, milestones, wikis) e **snippets** (trechos reutilizáveis pessoais, de projeto ou de grupo) (p. 51, 73–74, 82). Permissões: nível mínimo de **desenvolvedor** para criar branch (convidado só vê interface; relator vê/comenta sem push); tamanho máximo padrão do payload de webhook: **25 MB** (p. 72–73).
+- **Arquivo `.gitlab-ci.yml`:** arquivo em formato **YAML** na **raiz do repositório** que define o pipeline CI/CD (p. 53, 80, 84–85).
+  - **Pipeline, Stages e Jobs:** o pipeline roda em resposta a eventos (commits, merges). **`stages`** define a sequência das etapas; jobs do mesmo estágio rodam **em paralelo** (havendo runners), e o próximo estágio só inicia se todos os jobs do atual tiverem sucesso — falha interrompe o pipeline (salvo `allow_failure`) (p. 54–55, 59). Cada **job** tem nome, `stage` e `script` (comandos de terminal) (p. 55, 59).
+  - **Diretivas e palavras-chave globais:** `workflow: rules:` controla quando o pipeline inteiro é criado (ex.: `$CI_PIPELINE_SOURCE == "web"` → botão *Run Pipeline* na interface; `"push"` → push de **branches ou tags**) (p. 57–58); `default` define padrões globais (ex.: `interruptible`, `timeout`); `include` importa configurações externas (`local`, `remote`) (p. 83–84); `variables` declara variáveis globais (além das pré-definidas: `$CI_COMMIT_SHA`, `$CI_COMMIT_BRANCH`, `$CI_PIPELINE_ID`, `$CI_JOB_ID`, `$CI_PROJECT_NAME`, `$CI_COMMIT_TAG`) (p. 62).
+  - **Diretivas de job:** `parallel` (limite de instâncias simultâneas), `only` / `except` (legado: quando rodar / não rodar), `rules` (substitui `only`/`except` com condicionais flexíveis), `needs` (dependências entre jobs fora da ordem do estágio), `retry` (reexecuções em falha), `allow_failure` (permite falhar sem parar o pipeline), `when` (`on_success`, `on_failure`, `always`, `manual`) (p. 56–59).
+- **Runners e Executores:** **Runners** são agentes independentes que executam os jobs do `.gitlab-ci.yml` (⚠️ não fazem versionamento automático do código — isso é papel do Git) (p. 59–60, 76). Três tipos: **Shared** (compartilhados na instância), **Specific** (dedicados a um projeto/grupo) e **Group Runners** (compartilhados em um grupo) (p. 60).
+
+Executores do GitLab Runner *(Estratégia RFB · PDF 28, p. 60–62)*:
+
+| Executor | Como executa os jobs | Quando usar / pegadinha |
+| --- | --- | --- |
+| **Shell** | Diretamente no SO do host, <mark>sem isolamento</mark> | Mais simples; acesso pleno a dispositivos físicos conectados ao host e mínima customização (p. 60–61) |
+| **Docker** | Cada job em um container isolado | Muito usado; exige `image` (container principal) e suporta `services` (p. 60, 81) |
+| **Docker+Machine** | Cria e destrói VMs automaticamente via Docker Machine | Escalonamento automático de ambientes Docker (p. 60) |
+| **Kubernetes** | Cada job em um pod Kubernetes | Escalabilidade em clusters (p. 60) |
+| **VirtualBox** | Cria VM e roda os jobs dentro dela | Isolamento em VM (dificulta acesso a hardware externo) (p. 60, 62) |
+| **SSH** | Roda jobs em servidor remoto via SSH | Dispensa instalar runner no servidor remoto (p. 60) |
+
+- **`artifacts` × `cache` × `services`:**
+  - **`artifacts`:** arquivos gerados por um job (binários, logs, relatórios) salvos temporariamente (`expire_in`, baixáveis na web) para compartilhamento entre jobs **<mark>do mesmo pipeline</mark>**; duas categorias: `paths` (arquivos de build) e `reports` (testes/segurança) (p. 63).
+  - **`cache`:** armazena dependências e arquivos intermediários **<mark>entre diferentes execuções de pipeline</mark>** para acelerar builds e evitar downloads repetitivos (p. 63–64).
+  - **`services`:** contêineres auxiliares **efêmeros** (sobem antes do job e desligam ao final — ex.: PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, Kafka) usados com o executor Docker junto da seção **`image`** (que define o container principal do build) (p. 64, 81).
+- **Merge Requests (MR) e estratégias de Merge:** o principal objetivo da MR é iniciar a **revisão de código** antes da integração ao branch principal (com testes CI/CD, aprovações e rastreabilidade) (p. 65, 79–80).
+
+Estratégias de merge no GitLab *(Estratégia RFB · PDF 28, p. 65–67)*:
+
+| Estratégia | Comportamento no histórico | Detalhe cobrado pela FGV |
+| --- | --- | --- |
+| **Merge Commit (padrão)** | Cria um commit extra de merge preservando o histórico completo | Não mantém histórico linear (p. 65, 67) |
+| **Fast-Forward Merge** | Move o ponteiro do destino para o commit de origem, <mark>sem commit de merge</mark> | Hash final do destino fica idêntico ao de origem; preserva quantidade e linearidade; exige origem atualizada (p. 65–67) |
+| **Squash and Merge** | Junta todos os commits da origem em um único commit antes do merge | Simplifica o histórico, mas não preserva a quantidade original de commits (p. 65–67) |
+| **Rebase and Merge** | Reaplica os commits da origem um a um sobre o destino | Evita commits de merge mantendo linearidade (p. 65–66) |
+
+> [!tip]- Lupa: Artifacts × Cache, Image × Services e Fast-Forward no GitLab
+> **A ideia em uma frase:** no GitLab CI/CD, a FGV testa quatro pares conceituais onde uma única palavra define a resposta.
+> **O passo a passo:** 1) **Mesmo pipeline** → `artifacts`; **entre pipelines diferentes** → `cache`. 2) **Container principal do build** → `image`; **container auxiliar efêmero** (como banco de dados) → `services`. 3) **Acesso físico ao host sem isolamento e mínima customização** → executor `shell`; **isolamento em container** → `docker`. 4) **Mesmo hash final, linearidade e mesma quantidade de commits** → `fast-forward merge` (exige branch de origem atualizada).
+> **O erro clássico:** marcar `artifacts` no lugar de `services` para subir um container de banco de dados no build Docker, ou marcar `merge commit`/`squash` quando o enunciado diz que o hash do destino ficou idêntico ao da origem.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Git: estados, comandos, branches e reversão]]: comandos locais (`merge`, `rebase`, `push`) integrados ao fluxo de Merge Requests e pipelines.
+> - [[P2 - Fluência de Dados BD#GitFlow, Trunk-Based Development e GitHub]]: comparação com GitHub Actions e uso de CI/CD obrigatório no Trunk-Based Development.
+
+> [!question]- Cobrado em prova (FGV · PDF 28 — 4 questões únicas)
+> - **FGV, TRF-1 (Téc. TI) 2024 (Q4001784099):** `.gitlab-ci.yml` com `workflow: rules:` (`$CI_PIPELINE_SOURCE == "web"` e `"push"`) → executa apenas no clique em *Run Pipeline* na interface e em push de branches ou tags (gab. C) *(p. 57–58; repetida p. 69–71)*.
+> - **FGV, TRF-1 (Anal. TI) 2024 (Q4001789969):** runner com interação plena com dispositivo físico conectado ao host, escalonamento fixo e mínima customização → executor `shell` (gab. A) *(p. 61–62; repetida p. 68–69)*.
+> - **FGV, TCE-SP (Agente Fiscalização TI) 2023 (Q4001469805):** estratégia de merge em que o hash do último commit do destino fica idêntico ao de origem, preservando quantidade e linearidade (exigindo origem atualizada) → `fast-forward merge` (gab. D) *(p. 66–67; repetida p. 74–75)*.
+> - **FGV, PGM Niterói 2023 (Q4001417545):** no `.gitlab-ci.yml` com Docker, subseções para imagem principal do build e imagem do banco de dados auxiliar, respectivamente → `image e services` (gab. A) *(p. 81)*.
+
 
 
 

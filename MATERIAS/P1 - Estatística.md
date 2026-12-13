@@ -105,6 +105,20 @@ Vale notar duas outras importantes relações:
 > - **Série mista:** vários fatores variam ao mesmo tempo.
 > **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
 
+
+**Complementos do curso RFB e recalibração FGV — Conceitos Iniciais, Variáveis e Escalas** *(Estratégia RFB · Estatística, PDF 2 — Apresentação de Dados, p. 3–31)*
+
+- **Escalas de mensuração** *(p. 15–25)*:
+  - **Nominal** (qualitativa): apenas classifica/rotula, sem ordem (ex.: UF, estado civil).
+  - **Ordinal** (qualitativa): classifica com **hierarquia/ordem**, mas sem distância métrica definida entre categorias (ex.: grau de satisfação, escolaridade).
+  - **Intervalar** (quantitativa): diferenças fazem sentido, mas o **zero é arbitrário** (não indica ausência absoluta; razões não valem — ex.: temperatura em °C, ano calendário).
+  - **Razão** (quantitativa): possui **zero absoluto** (ausência da grandeza; razões fazem sentido — ex.: altura, renda, temperatura em Kelvin) (PC-PI 2026; TJ-MS 2024).
+- **Séries estatísticas — nomenclatura clássica** *(p. 27–31)*: **Histórica/Temporal/Cronológica** (varia o tempo), **Geográfica/Espacial/Territorial** (varia o local), **Específica/Categórica** (varia o fenômeno/espécie) e **Conjugada/Mista** (tabela de dupla entrada com dois ou mais fatores variando).
+
+> [!question]- Cobrado em prova (FGV, 6 questões do PDF Est. 02 — Conceitos Iniciais e Variáveis)
+> - **Conceitos Iniciais (1):** TJ-AP 2024 (população, amostra e parâmetro no tempo de espera em fila, gab. C, p. 11).
+> - **Variáveis e Escalas (5):** PC-PI 2026 (temperatura em °C — quantitativa contínua/intervalar, gab. B, p. 22) · TJ-MS 2024 (relações entre variáveis quantitativas e qualitativas, gab. A, p. 23) · TJ-MS 2024 (identificação de variável qualitativa, gab. B, p. 24) · TJ-MS 2024 (classificação de altura — quantitativa contínua, gab. B, p. 25) · COMPESA 2018 (pesquisa de satisfação — qualitativa ordinal, gab. B, p. 25).
+
 ## Distribuição de frequências
 
 > [!tip]- Bizu do Guruja: tipos de frequência
@@ -155,6 +169,32 @@ Vale notar duas outras importantes relações:
 >
 > > [!example]- 📊 Gráfico: ogiva × polígono de frequências (exemplo ilustrativo, sem lastro)
 > > ![[Grafico - ogiva x poligono.excalidraw]]
+
+
+**Complementos do curso RFB e recalibração FGV — Distribuição de Frequências e Gráficos** *(Estratégia RFB · Estatística, PDF 2 — Apresentação de Dados, p. 32–120)*
+
+- **Histograma com classes de amplitudes diferentes** *(p. 65–76)*: a <mark>**área** do retângulo representa a frequência</mark> (absoluta ou relativa) e a **altura** representa a **densidade de frequência** ($d_i = \frac{f_i}{h_i}$ ou $\frac{f_{r,i}}{h_i}$). Com amplitudes iguais, a altura é diretamente proporcional à frequência (TCU 2021).
+- **Escolha do gráfico por tipo de variável** *(p. 77–120)*:
+  - **Quantitativa contínua:** histograma, polígono de frequências, ogiva, ramo-e-folhas, *box plot*, dispersão. ⚠️ Gráfico de setores (pizza) ou barras separadas **não** são próprios para contínuas sem discretização/agrupamento (Senado 2008).
+  - **Qualitativa / Discreta:** colunas/barras (separadas), setores (pizza — partes de um todo, soma 100%), gráfico de bastões/hastes (discreta), diagrama de Pareto (barras em ordem decrescente + linha de frequência acumulada).
+
+> [!tip]- Lupa FGV: leitura de histograma com classes desiguais e ogiva
+> **A ideia em uma frase:** no histograma, quem guarda a frequência é a **área** (base × altura), e na ogiva o eixo horizontal usa os **limites das classes** (não o ponto médio).
+>
+> **O passo a passo:**
+> 1. **Verifique se as amplitudes $h_i$ são iguais:** se forem desiguais, converta altura em área: $f_i = d_i \cdot h_i$ (e $\sum d_i h_i = 1$ se for densidade relativa).
+> 2. **Intervalo `a ⊢ b`:** o valor $a$ entra na classe; o valor $b$ só entra na classe seguinte.
+> 3. **Gráfico de setores (CODEBA 2010):** ângulo do setor = $f_{r,i} \times 360^\circ$.
+>
+> **O erro clássico:** ler a altura da barra como frequência quando as classes têm larguras diferentes, ou usar o ponto médio na ogiva (ponto médio é no **polígono de frequências**).
+
+> [!info]- Ponte
+> Liga-se a [[P2 - Estatística Aplicada#Estatística descritiva aplicada a dados fiscais]], [[#Médias]] (média para dados agrupados via ponto médio $PM_i$) e [[#Mediana e Separatrizes]] (interpolação linear na classe mediana e *box plot*).
+
+> [!question]- Cobrado em prova (FGV, 8 questões do PDF Est. 02 — Frequências, Histograma e Gráficos)
+> - **Distribuição de Frequências (3):** PC-PI 2026 (tabela de frequências / proficiência em inglês, gab. B, p. 56) · TRT-13 PB 2022 (distribuição do módulo da diferença de dois dados, gab. B, p. 58) · **ALBA 2014** (saldos de 200 contas-correntes em classes, gab. D, p. 59).
+> - **Histograma (1):** **TCU 2021** (histograma de faixas de preço de refeições, gab. D, p. 76).
+> - **Outros Gráficos e Representações (4):** IBGE 2017 (crítica de dados / representação gráfica, gab. E, p. 110) · **CGE-MA 2013** (auditoria de ligações — tabela/gráfico de frequências, gab. D, p. 113) · CODEBA 2010 (gráfico de setores/pizza com 20 mulheres, gab. C, p. 115) · Senado 2008 (representação gráfica incompatível com variável contínua, gab. C, p. 119).
 
 ## Medidas de Posição
 
@@ -280,6 +320,27 @@ Vale notar duas outras importantes relações:
 >   *A média geométrica entre dois números é a média geométrica entre a média aritmética e a média harmônica desses mesmos números.*
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 370–381.
 
+
+**Complementos do curso RFB e recalibração FGV — Médias** *(Estratégia RFB · Estatística, PDF 3 — Médias, p. 3–125)*
+
+- **Padrão FGV em Médias** *(p. 34–108)*: a banca privilegia **média combinada de subgrupos** ($\bar{x}_{\text{global}} = \frac{n_1\bar{x}_1 + n_2\bar{x}_2}{n_1+n_2}$), **impacto de entrada/saída de elemento** ($\sum x_i = n\bar{x}$), **dados agrupados em classes** via ponto médio $PM_i$ (AMAZUL 2026; CGE-MA 2013) e **média geométrica** para taxas compostas (Câmara 2023; TCE-GO 2024; TCE-TO 2022).
+
+> [!tip]- Lupa FGV: atalho da soma total e armadilha da média das médias
+> **A ideia em uma frase:** sempre converta médias em **somas totais** ($S = n \cdot \bar{x}$) antes de juntar grupos, retirar outliers ou alterar elementos.
+>
+> **O passo a passo:**
+> 1. **Grupo 1 + Grupo 2:** $S_{\text{total}} = n_1 \bar{x}_1 + n_2 \bar{x}_2 \implies \bar{x}_{\text{global}} = \frac{S_{\text{total}}}{n_1 + n_2}$.
+> 2. **Novo elemento $x$ altera a média de $\bar{x}$ para $\bar{x}'$:** $x = (n+1)\bar{x}' - n\bar{x}$.
+> 3. **Desigualdade das médias ($x_i > 0$):** $\bar{x} \ge G \ge H$ (igualdade só se todos os valores forem iguais).
+>
+> **O erro clássico:** tirar média aritmética simples das médias de dois subgrupos de tamanhos diferentes ($n_1 \ne n_2$), ou usar média aritmética em vez de geométrica para taxas percentuais acumuladas.
+
+> [!question]- Cobrado em prova (FGV, 35 questões únicas do PDF Est. 03 — Médias)
+> - **Média Aritmética Simples (23):** AMAZUL 2026 (gab. C, p. 34) · **TCE-GO 2024** (gab. C, p. 34) · Câmara 2023 (gab. B, p. 35) · FUNSAÚDE-CE 2021 (gab. A, p. 36) · Pref. Paulínia 2021 (gab. E, p. 38) · IMBEL 2021 (gab. E, p. 39) · Pref. Angra dos Reis 2019 (gab. B, p. 40) · Pref. Salvador 2019 (gab. B, p. 40) · ALE-RO 2018 (gab. C, p. 41) · BANESTES 2018 (gab. A, p. 42) · COMPESA 2018 (gab. A, p. 44) · Pref. Niterói 2018 (gab. D, p. 45) · Pref. Boa Vista 2018 (gab. D, p. 46) · Pref. Salvador 2017 (gab. C, p. 46) · COMPESA 2016 (gab. D, p. 47) · Pref. Paulínia 2016 (gab. E, p. 48) · Pref. Paulínia 2016 (gab. B, p. 49) · SSP-AM 2015 (gab. A, p. 51) · SSP-AM 2015 (gab. D, p. 52) · **TCE-SE 2015** (gab. E, p. 53) · TJ-RO 2015 (gab. C, p. 54) · Pref. Osasco 2014 (gab. B, p. 55) · ALE-MA 2013 (gab. E, p. 56).
+> - **Média Ponderada e Combinada (7):** **TCE-TO 2022** (gab. C, p. 63) · IMBEL 2021 (gab. B, p. 64) · BANESTES 2018 (gab. D, p. 65) · TJ-SC 2018 (gab. E, p. 66) · SEDUC-PE 2015 (gab. C, p. 67) · BNB 2014 (gab. D, p. 68) · Pref. Osasco 2014 (gab. E, p. 69).
+> - **Média para Dados Agrupados (3):** AMAZUL 2026 (gab. A, p. 87) · BANESTES 2018 (gab. B, p. 89) · **CGE-MA 2013** (gab. D, p. 90).
+> - **Média Geométrica e Desigualdade (2):** Secretaria de Estado da Fazenda do Rio de Janeiro 2011 (gab. C, p. 98) · Câmara 2023 (gab. B, p. 108).
+
 ### Moda
 
 > [!tip]- Moda: definição, classificação e dados sem intervalo de classe
@@ -341,6 +402,15 @@ Vale notar duas outras importantes relações:
 > - A regra de **densidade de frequência** ($d_i = f_i / h_i$) para classes de largura desigual é a mesma que rege a altura dos retângulos no **Histograma** em [[MATERIAS/P1 - Estatística#Apresentação de Dados]].
 > - A relação empírica de Pearson ($M_o = 3 M_d - 2 \bar{x}$) é a base para classificar a **Assimetria** de uma distribuição (positiva: $\bar{x} > M_d > M_o$; negativa: $\bar{x} < M_d < M_o$) em [[MATERIAS/P1 - Estatística#Assimetria e Curtose]].
 
+
+**Complementos do curso RFB e recalibração FGV — Moda** *(Estratégia RFB · Estatística, PDF 5 — Moda, p. 3–61)*
+
+- **Padrão FGV em Moda** *(p. 8–55)*: cobrança direta em conjuntos discretos combinada com média/mediana (**SEFAZ-MG 2023**, **SEFAZ-AM 2022 Q23** — [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q23]]) e aplicação de **Czuber/King** em tabelas com classes (AMAZUL 2026; IBGE 2017; MP-BA 2017; DPE-RJ 2014).
+
+> [!question]- Cobrado em prova (FGV, 9 questões inéditas do PDF Est. 05 — Moda; +2 compartilhadas com PDF 04)
+> - **Moda — Dados Não Agrupados e Agrupados em Classes (9):** **SEFAZ-MG 2023** (gab. E, p. 8) · MP-GO 2022 (gab. C, p. 9) · CBM-AM 2021 (gab. E, p. 10) · **SEFAZ-AM 2022** (gab. C, p. 11) · IMBEL 2021 (gab. E, p. 13) · AMAZUL 2026 (gab. B, p. 51) · IBGE 2017 (gab. D, p. 52) · MPE-BA 2017 (gab. B, p. 53) · DPE-RJ 2014 (gab. A, p. 54).
+> - *Nota de deduplicação:* ALE-RO 2018 (p. 14), IBGE 2016 (p. 19) também constam no PDF 04 (contabilizadas em [[#Mediana e Separatrizes]]).
+
 ### Mediana e Separatrizes
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q9 (gab. D · oficial)
@@ -385,6 +455,25 @@ Vale notar duas outras importantes relações:
 > [!warning]- Lupa: 2 armadilhas de prova em Separatrizes e Box Plot
 > 1. **Esquecer de ordenar o rol:** calcular mediana ou quartis diretamente na ordem em que os números vêm no enunciado invalida o resultado.
 > 2. **$DIQ \times D_q$:** a cerca de *outliers* usa $1{,}5 \times \mathbf{DIQ}$ ($Q_3 - Q_1$), e **não** $D_q$ ($rac{Q_3 - Q_1}{2}$)!
+
+
+**Complementos do curso RFB e recalibração FGV — Mediana, Separatrizes e Box Plot** *(Estratégia RFB · Estatística, PDF 4 — Medidas Separatrizes ou Quantis, p. 3–140)*
+
+- **Padrão FGV em Separatrizes e Box Plot** *(p. 45–138)*: a FGV testa com alta recorrência (i) **mediana em listas ordenadas e com frequências acumuladas** (SEFAZ-MG 2023 Q9 — [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q9]]; TCE-TO 2022; CGE-MA 2013), (ii) **interpolação linear de mediana/quartis em classes** (IBGE 2016; DPE-RJ 2014) e (iii) **leitura de Box Plot e detecção de *outliers*** via cercas $Q_1 - 1{,}5\cdot DIQ$ e $Q_3 + 1{,}5\cdot DIQ$ (**CGE-SP 2025**, **CVM 2024**, Câmara 2023, TRT-13 PB 2022).
+
+> [!tip]- Lupa FGV: Box Plot, assimetria visual e cercas de outliers
+> **A ideia em uma frase:** no Box Plot, a caixa vai de $Q_1$ a $Q_3$ (largura $= DIQ = Q_3 - Q_1$), a linha interna é a **mediana ($Q_2$)** e os *outliers* ficam fora de $[Q_1 - 1{,}5\,DIQ;\; Q_3 + 1{,}5\,DIQ]$.
+>
+> **O passo a passo:**
+> 1. **Assimetria no Box Plot:** mediana mais próxima de $Q_1$ (cauda direita mais longa) $\implies$ **assimetria positiva** (à direita); mediana mais próxima de $Q_3$ $\implies$ **assimetria negativa** (à esquerda).
+> 2. **Cerca de *outliers* (CGE-SP 2025, Câmara 2023):** calcule $DIQ = Q_3 - Q_1$; qualquer ponto $< Q_1 - 1{,}5\,DIQ$ ou $> Q_3 + 1{,}5\,DIQ$ é *outlier*.
+>
+> **O erro clássico:** achar que a linha no meio da caixa é a **média** (é a **mediana**), ou multiplicar $1{,}5$ pelo desvio quartílico ($DIQ/2$) em vez do $DIQ$ inteiro.
+
+> [!question]- Cobrado em prova (FGV, 30 questões únicas do PDF Est. 04 — Mediana, Separatrizes e Box Plot)
+> - **Mediana (22):** AMAZUL 2026 (gab. D, p. 45) · Tribunal de Contas do Estado do Pará 2024 (gab. C, p. 46) · TJ-AP 2024 (gab. D, p. 48) · Receita Federal do Brasil 2023 (gab. C, p. 48) · **SEFAZ-MG 2023** (gab. D, p. 49) · Tribunal de Contas do Estado do Espírito Santo 2022 (gab. B, p. 51) · CBM-AM 2021 (gab. B, p. 53) · Secretaria de Estado da Fazenda do Espírito Santo 2021 (gab. C, p. 53) · **TCE-TO 2022** (gab. B, p. 54) · TRT-16 MA 2022 (gab. ver PDF, p. 54) · TRT-13 PB 2022 (gab. B, p. 60) · TRT-13 PB 2022 (gab. B, p. 61) · IMBEL 2021 (gab. B, p. 62) · FUNSAÚDE-CE 2021 (gab. C, p. 63) · FUNSAÚDE-CE 2021 (gab. E, p. 64) · ALE-RO 2018 (gab. E, p. 65) · ALE-RO 2018 (gab. A, p. 66) · CODEBA 2015 (gab. B, p. 68) · IBGE 2016 (gab. E, p. 68) · **ALBA 2014** (gab. B, p. 69) · **CGE-MA 2013** (gab. B, p. 70) · Pref. Recife 2014 (gab. B, p. 71).
+> - **Quartis, Decis e Percentis (3):** DPE-RJ 2014 (gab. A, p. 105) · TJ-AL 2017 (gab. D, p. 107) · IBGE 2016 (gab. B, p. 109).
+> - **Box Plot e Outliers (5):** MP-BA 2017 (gab. E, p. 121) · **CGE-SP 2025** (gab. E, p. 131) · **CVM 2024** (gab. ver PDF, p. 132) · Câmara 2023 (gab. A, p. 137) · TRT-13 PB 2022 (gab. D, p. 138).
 
 ## Medidas de Dispersão
 - [x] status [dom:: 1] [peso:: 0] [prova:: 2] ✅ 2026-09-26
@@ -632,6 +721,15 @@ $$r_{XY,Z} = \frac{r_{XY} - r_{XZ} \cdot r_{YZ}}{\sqrt{(1 - r_{XZ}^2)(1 - r_{YZ}
 > Figura ilustrativa (sem lastro). Destaque para o 4º quadro: relação quadrática forte (parábola) com $r = 0$ — $r = 0$ significa ausência de relação **linear**, nunca independência.
 > ![[Grafico - correlacao dispersao.svg]]
 
+
+**Complementos do curso RFB e recalibração FGV — Correlação Linear** *(Estratégia RFB · Estatística, PDF 15 — Correlação e Regressão Linear Simples, p. 3–40)*
+
+- **Invariância afim e sinal** *(p. 35–37)*: se $Y = aX + b$ com $a > 0$, então <mark>$r(X, Y) = +1$</mark> (e se $a < 0$, $r(X, Y) = -1$); somar constante não altera $r$ e multiplicar por constante positiva não altera $r$ (CGE-SP 2025).
+- **Cálculo via momentos populacionais** *(p. 36–40)*: $\text{Cov}(X, Y) = E[XY] - E[X]E[Y]$ e $\rho_{XY} = \frac{\text{Cov}(X, Y)}{\sqrt{\text{Var}(X)\,\text{Var}(Y)}}$ (STN 2024; SEFAZ-MG 2023; TRT-13 PB 2022).
+
+> [!question]- Cobrado em prova (FGV, 5 questões do PDF Est. 15 — Correlação Linear)
+> - **CGE-SP 2025** ($Y = 2X + 3 \implies r = 1$, gab. D, p. 35) · **STN 2024** ($\rho$ via $E[XY] - E[X]E[Y]$, gab. B, p. 36) · **Câmara dos Deputados 2023** (propriedades do coeficiente de correlação linear, gab. D, p. 37) · **SEFAZ-MG 2023** (tabela de probabilidade conjunta e $\rho$, gab. A, p. 38) · **TRT-13 PB 2022** ($\rho$ via $E[X], E[Y], \text{Var}(X), \text{Var}(Y)$, gab. A, p. 40).
+
 ### Coeficiente de Correlação Ordinal de Spearman
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/1969?indice=1&materia=982)
@@ -748,6 +846,99 @@ Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições 
 > [!tip] Ponte com o cofre
 > A estatística $F = QMM/QMR$ da tabela ANOVA usa diretamente [[#Distribuição F (Snedecor)]] em [[#Distribuições Contínuas]].
 
+
+**Complementos do curso RFB e recalibração FGV — Regressão Linear Simples e ANOVA** *(Estratégia RFB · Estatística, PDF 15 — Correlação e Regressão Linear Simples, p. 41–105)*
+
+- **Propriedades algébricas dos resíduos no MQO com intercepto** *(p. 64–72)*: <mark>$\sum e_i = 0$</mark>, $\sum X_i e_i = 0$, $\sum \hat{Y}_i e_i = 0$ e $\bar{\hat{Y}} = \bar{Y}$ (a reta ajustada passa obrigatoriamente por $(\bar{X}, \bar{Y})$).
+- **Relação entre $r$, $\hat{\beta}$ e $R^2$ (padrão AFRFB/ATRFB 2023)** *(p. 66–68, 100–105)*: na regressão simples, $\hat{\beta} = r \cdot \frac{s_Y}{s_X}$ e <mark>$R^2 = r^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$</mark>. Em **AFRFB 2023 Q32** ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]]), dado $r$ ou as somas de quadrados, calcula-se diretamente $R^2 = 0{,}57$; em **ATRFB 2023** (p. 67), $r = 0{,}9 \implies R^2 = 0{,}81 > 60\%$ (e o intercepto $a = 3{,}4$ não mede associação positiva — quem mede é o sinal de $b$).
+- **Consistência entre MQO e EMV** *(p. 60–61)*: sob $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores de $\alpha$ e $\beta$ por EMV coincidem com MQO, mas $\hat{\sigma}^2_{\text{EMV}} = \frac{SQR}{n}$ é viesado, enquanto $QMR = \frac{SQR}{n-2}$ é não viesado (TJ-MS 2024).
+
+> [!tip]- Lupa FGV: fechando Q32/AFRFB 2023 e pegadinhas clássicas de Regressão Simples
+> **A ideia em uma frase:** na FGV, quase toda questão de regressão simples gira em torno de três identidades: $\hat{\beta} = r \cdot \frac{s_Y}{s_X}$, $\hat{\alpha} = \bar{Y} - \hat{\beta}\bar{X}$ e $R^2 = r^2 = \frac{SQM}{SQT}$.
+>
+> **O passo a passo:**
+> 1. **Achar $\text{Cov}(X, Y)$ a partir de $r$ (CGE-SC 2023, p. 65–66):** $\text{Cov}(X, Y) = r \cdot s_X \cdot s_Y$; depois $\hat{\beta} = \frac{\text{Cov}(X, Y)}{s_X^2}$ e $\hat{\alpha} = \bar{Y} - \hat{\beta}\bar{X}$.
+> 2. **Achar $R^2$ na ANOVA (TJ-AP 2024, AFRFB 2023 Q32):** $SQT = SQM + SQR \implies R^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$.
+> 3. **Checar sinal de $r$:** $r = \pm \sqrt{R^2}$, sempre com o **mesmo sinal de $\hat{\beta}$**.
+>
+> **O erro clássico:** confundir o intercepto $\hat{\alpha}$ com inclinação $\hat{\beta}$ (ATRFB 2023), esquecer de elevar $r$ ao quadrado para obter $R^2$, ou dividir $\text{Cov}(X,Y)$ por $s_Y^2$ em vez de $s_X^2$.
+
+> [!question]- Cobrado em prova (FGV, 23 questões do PDF Est. 15 — Regressão Linear Simples e ANOVA)
+> - **Regressão Linear Simples (16):** TJ-MS 2024 (EMV na regressão simples, gab. E, p. 61) · TJ-AP 2024 (cilindrada × potência, gab. C, p. 62) · TJ-AP 2024 (propriedades MQO/resíduos, gab. A, p. 64) · BANESTES 2023 (interpretação RLS, gab. E, p. 65) · **CGE-SC 2023** ($a=10, b=1$ via $r, s_X, s_Y$, gab. D, p. 65) · **ATRFB 2023** ($r=0{,}9 \implies R^2=81\%$, intercepto × inclinação, gab. B, p. 66) · **AFRFB 2023 (Q32)** (coeficiente de determinação $R^2 = 0{,}57$, gab. D, p. 68) · **TCE-ES 2022** ($n=30$, RLS, gab. C, p. 68) · EPE 2022 (RLS, gab. B, p. 70) · ALE-RO 2018 (estimativas MQO, gab. D, p. 71) · ALE-RO 2018 (propriedades dos resíduos, gab. E, p. 72) · MP-BA 2017 (projeção linear, gab. C, p. 74) · DPE-RJ 2014 (equação de regressão, gab. B, p. 75) · Senado 2011 (modelo linear 1ª ordem, gab. B, p. 77) · **SEFAZ-RJ 2011** (cálculo reta MQO, gab. C, p. 77) · Senado 2008 (diagrama de dispersão e reta, gab. B, p. 79).
+> - **Análise de Variância da Regressão e $R^2$ (7):** TJ-AP 2024 ($SQT, SQM, SQR$, gab. B, p. 100) · EPE 2022 (propriedades de $R^2$, gab. E, p. 101) · MP-SC 2022 (regressão e $R^2$, gab. C, p. 102) · FUNSAÚDE-CE 2021 (afirmativas sobre $R^2$, gab. D, p. 102) · IBGE 2017 (ANOVA da regressão, gab. A, p. 103) · Pref. Recife 2014 ($r \implies R^2$, gab. D, p. 104) · **SEAD-AP 2010** (ajuste RLS e $R^2$, gab. E, p. 105).
+
+### Regressão Linear Múltipla, Variáveis Dummy e Regressão Logística
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: Estratégia RFB · Estatística, PDF 16 — Regressão Linear Múltipla e Regressão Logística (p. 3–75).*
+
+- **Regressão Linear Múltipla (RLM)** *(p. 3–29)*: modela $Y$ em função de $k$ variáveis explicativas ($p = k + 1$ parâmetros contando o intercepto):
+
+$$Y_i = \beta_0 + \beta_1 X_{1i} + \beta_2 X_{2i} + \dots + \beta_k X_{ki} + \varepsilon_i$$
+
+  - **Interpretação *ceteris paribus*:** $\beta_j$ mede a variação média de $Y$ para $+1$ unidade em $X_j$, **mantendo todas as demais explicativas constantes**.
+  - **Graus de liberdade e variância dos resíduos** *(p. 14–16)*: $GL_{\text{modelo}} = k$, $GL_{\text{resíduo}} = n - k - 1$ (ou $n - p$), $GL_{\text{total}} = n - 1$; $QMR = \frac{SQR}{n - k - 1}$ é estimador não viesado de $\sigma^2$, enquanto $\hat{\sigma}^2_{\text{EMV}} = \frac{SQR}{n}$ é viesado.
+  - **Coeficiente de Determinação Ajustado ($R^2_{\text{aj}}$):** penaliza a inclusão de variáveis irrelevantes:
+
+$$R^2_{\text{aj}} = 1 - \frac{SQR/(n - k - 1)}{SQT/(n - 1)} = 1 - \frac{n - 1}{n - k - 1}(1 - R^2)$$
+
+  - **Teste $F$ global × Teste $t$ individual** *(p. 21–25)*: o **Teste $F$** testa a significância **conjunta** ($H_0: \beta_1 = \beta_2 = \dots = \beta_k = 0$) com $F \sim F_{k,\, n-k-1}$; o **Teste $t$** testa a significância **individual** de cada $\beta_j$ ($H_0: \beta_j = 0$) com $t \sim t_{n-k-1}$ (TJ-AP 2024).
+  - **Multicolinearidade** *(p. 4–6, 24, 52)*: alta correlação linear entre variáveis explicativas ($X_i$ e $X_j$). **Não** causa viés nos estimadores de MQO, mas **infla as variâncias e erros padrão** dos coeficientes $\hat{\beta}_j$, tornando testes $t$ individualmente não significativos mesmo com $R^2$ alto e Teste $F$ significativo (BANESTES 2023). ⚠️ Se houver multicolinearidade **perfeita**, a matriz $(X'X)$ torna-se singular (não invertível) e o MQO não tem solução única.
+
+- **Variáveis Binárias (Dummy) e Armadilha das Dummies** *(p. 30–41)*:
+  - Variável **dummy** assume valores $0$ (categoria de referência/base) ou $1$ (presença do atributo qualitativo), evitando ponderação numérica arbitrária de categorias.
+  - <mark>**Regra $m - 1$ (armadilha da variável dummy)**</mark> *(p. 36–37)*: se um atributo qualitativo possui **$m$ categorias** e o modelo tem **intercepto $\beta_0$**, incluem-se no máximo **$m - 1$ variáveis dummy**. Incluir todas as $m$ dummies junto com o intercepto gera **multicolinearidade perfeita** ($\sum_{j=1}^m D_j = 1$). A categoria omitida é a **categoria de referência**, absorvida no intercepto $\beta_0$.
+  - **Dummy aditiva** ($\beta_0 + \delta D_i + \beta_1 X_i$): desloca o **intercepto** (retas paralelas). **Dummy interativa** ($\gamma D_i X_i$): altera a **inclinação** (coeficiente angular) entre os grupos.
+
+- **Problema da Especificação e Elasticidade Log-Log** *(p. 42–48)*: escolha da forma funcional adequada entre $Y$ e $X$.
+
+| Modelo | Equação | Interpretação de $\beta$ |
+|---|---|---|
+| **Linear (Lin-Lin)** | $Y = \alpha + \beta X$ | $\Delta Y = \beta\,\Delta X$ (variação absoluta em $Y$ por $+1$ unidade de $X$) |
+| **Log-Log (Potência)** | $\ln Y = \alpha + \beta \ln X$ (de $Y = e^\alpha X^\beta$) | <mark>**Elasticidade constante**</mark>: $+1\%$ em $X \implies +\beta\%$ em $Y$ |
+| **Log-Lin (Exponencial)** | $\ln Y = \alpha + \beta X$ | Taxa de crescimento relativa: $+1$ unidade em $X \implies \approx (100\beta)\%$ em $Y$ |
+| **Lin-Log** | $Y = \alpha + \beta \ln X$ | $+1\%$ em $X \implies \Delta Y \approx \beta / 100$ unidades |
+
+- **Transformação de Box-Cox** *(p. 49–55)*: família de transformações de potência aplicada à variável resposta $Y > 0$ para corrigir **heterocedasticidade**, **não normalidade** e **linearizar** relações não lineares:
+
+$$Y^{(\lambda)} = \begin{cases} \dfrac{Y^\lambda - 1}{\lambda}, & \text{se } \lambda \ne 0 \\ \ln(Y), & \text{se } \lambda = 0 \end{cases}$$
+
+  - Casos particulares cobrados: $\lambda = 1$ (sem transformação, linear), $\lambda = 0{,}5$ (raiz quadrada), <mark>$\lambda = 0$ (logaritmo natural $\ln Y$)</mark>, $\lambda = -1$ (inverso $1/Y$) (IBGE 2017, p. 50).
+
+- **Regressão Logística** *(p. 55–75)*: usada quando a variável dependente $Y$ é **qualitativa binária** ($Y \in \{0, 1\}$, ex.: inadimplência, fraude fiscal, doença), modelando a probabilidade de sucesso $p = P(Y = 1 \mid X) \in (0, 1)$.
+  - **Função logística (sigmoide):** garante previsão sempre entre $0$ e $1$:
+
+$$p(X) = \frac{1}{1 + e^{-Z}} = \frac{e^Z}{1 + e^Z}, \qquad Z = \beta_0 + \beta_1 X_1 + \dots + \beta_k X_k$$
+
+  - **Chance (*Odds*):** razão entre a probabilidade de ocorrência e a de não ocorrência:
+
+$$\text{Odds} = c = \frac{p}{1 - p} = e^Z \iff p = \frac{c}{1 + c}$$
+
+  - **Logito (*Logit*):** logaritmo natural da chance — é a transformação que **lineariza** o modelo nos parâmetros:
+
+$$\text{logit}(p) = \ln\!\left(\frac{p}{1 - p}\right) = \beta_0 + \beta_1 X_1 + \dots + \beta_k X_k$$
+
+  - **Razão de Chances (*Odds Ratio*, $OR$):** aumento de $+1$ unidade em $X_j$ (mantendo demais constantes) **multiplica a chance** por <mark>$OR_j = e^{\beta_j}$</mark> (se $\beta_j > 0 \implies OR > 1$, aumenta a chance; se $\beta_j < 0 \implies OR < 1$, reduz a chance; se $\beta_j = 0 \implies OR = 1$, sem efeito).
+  - **Estimação:** feita por <mark>**Máxima Verossimilhança (EMV)**</mark> — **não** por MQO (pois os erros são binomiais/heterocedásticos e o modelo linear direto poderia prever $p < 0$ ou $p > 1$).
+
+> [!tip]- Lupa FGV: armadilha das dummies, Box-Cox e Logit/Odds Ratio
+> **A ideia em uma frase:** em RLM e Logística, a FGV testa quatro pontos secos — $m-1$ dummies, efeito da multicolinearidade, $\lambda = 0$ no Box-Cox ($\ln Y$) e a conversão entre probabilidade $p$, chance $c = \frac{p}{1-p}$ e $OR = e^{\beta}$.
+>
+> **O passo a passo:**
+> 1. **Dummies (TJ-MS 2024):** $3$ tratamentos + intercepto $\implies 3 - 1 = 2$ dummies; nunca $3$.
+> 2. **Box-Cox (IBGE 2017):** perguntou $\lambda = 0$? É **$\ln(Y)$**; perguntou para que serve? Corrigir **heterocedasticidade** e **falta de normalidade** (e linearizar).
+> 3. **Logística (TJDFT 2022, CGE-SC 2023, TJ-AP 2024):** $c = \frac{p}{1-p} \implies p = \frac{c}{1+c}$; o coeficiente $\beta_j$ atua linearmente sobre o **logito** $\ln(c)$ e multiplicativamente ($e^{\beta_j}$) sobre a **chance** $c$; estimação por **EMV**.
+>
+> **O erro clássico:** achar que multicolinearidade torna o MQO **viesado** (não torna — só infla a variância dos estimadores), usar $m$ dummies com intercepto, ou dizer que a regressão logística é estimada por MQO.
+
+> [!info]- Ponte
+> Liga-se a [[P2 - Estatística Aplicada#Correlação e regressão]], [[#Estimação Pontual: Propriedades e Métodos]] (EMV e propriedades dos estimadores), [[#Análise de Variância (ANOVA — 1 Fator)]] (teste $F$ global) e [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]].
+
+> [!question]- Cobrado em prova (FGV, 12 questões do PDF Est. 16 — Regressão Múltipla, Box-Cox e Logística)
+> - **Regressão Linear Múltipla e Dummies (8):** TJ-AP 2024 (Teste $F$ para significância conjunta de parâmetros, gab. D, p. 21) · TJ-MS 2024 (RLM: interpretação de parâmetros/ajuste, gab. D, p. 22) · TJ-MS 2024 (três tratamentos / variáveis dummy $m-1$, gab. A, p. 23) · BANESTES 2023 (pressupostos e multicolinearidade na RLM, gab. B, p. 24) · BANESTES 2023 (termo de erro na RLM, gab. E, p. 25) · MP-BA 2017 (RLM pós-estimação, gab. E, p. 25) · IBGE 2016 (RLM por MQO, gab. E, p. 27) · SEDUC-AM 2014 ($SQT, SQM, SQR$ em RLM, gab. D, p. 29).
+> - **Transformação de Box-Cox (1):** IBGE 2017 (forma funcional / transformação Box-Cox com $\lambda = 0 \implies \ln$, gab. C, p. 50).
+> - **Regressão Logística (3):** TJ-AP 2024 (probabilidade em estudo de RH / regressão logística, gab. E, p. 73) · **CGE-SC 2023** (modelo estimado com dummy/logística, gab. B, p. 74) · TJDFT 2022 (definição de chance $c = p/(1-p)$ e logito, gab. A, p. 75).
+
 ### Análise Bidimensional: Outros Temas
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/5956?indice=1&materia=982)
@@ -816,6 +1007,59 @@ O índice de **preços** de Fischer fica:
 
 
 
+
+## Séries Temporais
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: Estratégia RFB · Estatística, PDF 17 — Séries Temporais (p. 3–109).*
+
+- **Modelo Clássico de Decomposição** *(p. 6–16)*: uma série temporal $Z_t$ combina 4 componentes: **Tendência ($T_t$)** (movimento de longo prazo), **Ciclo ($C_t$)** (oscilações plurianuais de médio/longo prazo sem período fixo), **Sazonalidade ($S_t$)** (flutuações periódicas regulares de curto prazo, ex.: meses/trimestres) e **Componente Irregular / Ruído ($a_t$)**.
+  - **Modelo Aditivo:** $Z_t = T_t + C_t + S_t + a_t$ — adequado quando a amplitude sazonal é **constante** ao longo do tempo.
+  - **Modelo Multiplicativo:** $Z_t = T_t \cdot C_t \cdot S_t \cdot a_t$ — adequado quando a amplitude sazonal cresce/decresce **proporcionalmente ao nível** da série (linearizável via $\ln Z_t$) (IBGE 2016).
+- **Tendência e Suavização** *(p. 17–38)*:
+  - **Médias Móveis (MM):** substituem cada observação pela média de uma janela de $k$ períodos (reduzem ruído e eliminam sazonalidade de período $k$; perdem observações nas extremidades; **ATRFB 2023**, **TCU 2021**).
+  - **Suavização Exponencial Simples (SES):** pondera observações com pesos que decaem exponencialmente no passado:
+
+$$\hat{Z}_{t+1} = \alpha Z_t + (1 - \alpha)\hat{Z}_t, \qquad 0 < \alpha < 1$$
+
+    - Quanto maior $\alpha$ (próximo de $1$), maior o peso do dado mais recente (reage rápido a mudanças); quanto menor $\alpha$ (próximo de $0$), maior a suavização. Extensões: **Holt** (adiciona tendência) e **Holt-Winters** (adiciona tendência + sazonalidade).
+- **Operadores de Defasagem ($B$) e Diferença ($\Delta$)** *(p. 39–41)*:
+  - **Retardo/Defasagem ($B$ ou $L$):** $B Z_t = Z_{t-1}$ e $B^k Z_t = Z_{t-k}$.
+  - **Diferença ($\Delta = 1 - B$):** $\Delta Z_t = Z_t - Z_{t-1}$. A 1ª diferença remove tendência linear; $\Delta^d = (1-B)^d$ remove tendência polinomial de grau $d$; a diferença sazonal $\Delta_s = 1 - B^s$ remove sazonalidade de período $s$.
+- **Estacionariedade (Fraca / de 2ª Ordem) e Ruído Branco** *(p. 42–47)*:
+  - Uma série $Z_t$ é **fracamente estacionária** se satisfaz simultaneamente: (1) <mark>$E[Z_t] = \mu$ constante</mark>, (2) <mark>$\text{Var}(Z_t) = \sigma^2 < \infty$ constante</mark>, e (3) <mark>$\text{Cov}(Z_t, Z_{t+k}) = \gamma_k$ depende apenas da defasagem $k$</mark> (e não do tempo $t$).
+  - **Ruído Branco ($\varepsilon_t$):** $E[\varepsilon_t] = 0$, $\text{Var}(\varepsilon_t) = \sigma^2$ constante e $\gamma_k = 0$ para todo $k \ne 0$ (sem autocorrelação).
+  - **Passeio Aleatório (*Random Walk*, $Z_t = Z_{t-1} + \varepsilon_t$):** **não estacionário** ($\text{Var}(Z_t) = t\sigma^2$ cresce com o tempo; possui raiz unitária), mas sua 1ª diferença $\Delta Z_t = \varepsilon_t$ é ruído branco estacionário $\implies$ série integrada de ordem 1, $I(1)$ (TRT-16 MA 2022; CGE-SC 2023).
+- **Autocovariância ($\gamma_k$), Autocorrelação (FAC, $\rho_k = \gamma_k/\gamma_0$) e Modelos $ARIMA(p, d, q)$** *(p. 48–106)*:
+  - $p$: ordem **Autorregressiva ($AR$)** — dependência em $p$ valores passados $Z_{t-1}, \dots, Z_{t-p}$ (estacionariedade do $AR(1)$: $|\phi_1| < 1$).
+  - $d$: ordem de **Integração ($I$)** — número de diferenciações $\Delta^d$ para tornar a série estacionária.
+  - $q$: ordem de **Médias Móveis ($MA$)** — dependência em $q$ choques passados $\varepsilon_{t-1}, \dots, \varepsilon_{t-q}$ (invertibilidade do $MA(1)$: $|\theta_1| < 1$; todo $MA(q)$ finito é sempre estacionário).
+
+Identificação Box-Jenkins pela FAC e FACP:
+
+| Modelo | Comportamento da FAC ($\rho_k$) | Comportamento da FACP ($\phi_{kk}$) |
+|---|---|---|
+| **$AR(p)$** | Decai exponencialmente ou em ondas senoidais | <mark>**Corta (zera) após a defasagem $p$**</mark> |
+| **$MA(q)$** | <mark>**Corta (zera) após a defasagem $q$**</mark> | Decai exponencialmente ou em ondas senoidais |
+| **$ARMA(p, q)$** | Decai gradualmente (infinita) | Decai gradualmente (infinita) |
+
+> [!tip]- Lupa FGV: quadro FAC × FACP e pegadinha do Passeio Aleatório
+> **A ideia em uma frase:** para identificar $AR(p)$ vs $MA(q)$ na FGV, decore a simetria — **FAC corta no $MA(q)$** e **FACP corta no $AR(p)$** — e lembre que $MA(q)$ é sempre estacionário, enquanto $AR(1)$ exige $|\phi_1| < 1$.
+>
+> **O passo a passo:**
+> 1. **Olhou o correlograma (CVM 2024, TJDFT 2022, DPE-RJ 2018):** pico significativo só até o lag $q$ na FAC + decaimento na FACP $\implies MA(q)$; pico só até o lag $p$ na FACP + decaimento na FAC $\implies AR(p)$.
+> 2. **Checou estacionariedade de $Z_t = c + \phi Z_{t-1} + \varepsilon_t$ (CGE-SC 2023):** $|\phi| < 1 \implies$ estacionário com média $\mu = \frac{c}{1 - \phi}$ e $\text{Var}(Z_t) = \frac{\sigma^2}{1 - \phi^2}$; $|\phi| = 1 \implies$ passeio aleatório (**não estacionário**, precisa de $d = 1$).
+>
+> **O erro clássico:** inverter FAC e FACP (achar que FAC corta em $AR(p)$), ou achar que passeio aleatório é estacionário só porque tem média constante (sua variância explode com $t$).
+
+> [!info]- Ponte
+> Liga-se a [[P2 - Estatística Aplicada#Números-índice e séries temporais]], [[#Números Índices]] e [[#Coeficiente de Correlação Linear entre Dois Conjuntos de Dados]] (autocorrelação serial nos resíduos).
+
+> [!question]- Cobrado em prova (FGV, 15 questões únicas do PDF Est. 17 — Séries Temporais)
+> - **Modelo Clássico e Tendência / Médias Móveis (3):** IBGE 2016 (componentes da série temporal, gab. E, p. 16) · **ATRFB 2023** (tendência / médias móveis, gab. B, p. 29) · **TCU 2021** (médias móveis / tendência, gab. A, p. 30).
+> - **Autocovariância e Autocorrelação (1):** TRT-16 MA 2022 (FAC / estacionariedade, gab. A, p. 46).
+> - **Modelos ARIMA, FAC × FACP e Estacionariedade (11):** DPE-RJ 2018 (ARIMA / correlograma, gab. E, p. 64) · **CVM 2024** (ARIMA — estudo de caso 1, gab. B, p. 83) · **CVM 2024** (ARIMA — estudo de caso 2, gab. E, p. 85) · **CVM 2024** (ARIMA — estudo de caso 3, gab. E, p. 88) · **CGE-SC 2023** (estacionariedade / $AR(1)$, gab. A, p. 90) · TJDFT 2022 (ARIMA — bloco 1, gab. B, p. 92) · TJDFT 2022 (ARIMA — bloco 2, gab. D, p. 95) · TJDFT 2022 (ARIMA — bloco 3, gab. A, p. 99) · EPE 2022 (modelos ARIMA, gab. C, p. 102) · FEMPAR 2021 (média móvel de 7 dias / série temporal, gab. D, p. 103) · MP-BA 2017 (ARIMA, gab. D, p. 106).
+
 # Probabilidade
 - [ ] status [dom:: 2] [peso:: 20.1]
 ## Eventos e Espaço Amostral
@@ -863,6 +1107,16 @@ $$f = \frac{n}{N}$$
   - Pela aproximação empírica (ligada à **Lei dos Grandes Números**), quanto maior o número de repetições $N$, mais a frequência relativa se aproxima da probabilidade teórica:
 
 $$P(A) = \lim_{N \to \infty} \frac{n}{N}$$
+
+**Complementos do curso RFB e recalibração FGV — Definições, Combinações de Eventos e Axiomas** *(Estratégia RFB · Estatística, PDF 8 — Probabilidade, p. 3–74)*
+
+- **Três definições de probabilidade** *(p. 8–24)*: **Clássica (Laplace)** (espaço finito e equiprovável: $P(A) = n(A)/n(\Omega)$), **Frequentista (Estatística)** (limite da frequência relativa quando $n \to \infty$) e **Subjetiva** (grau de crença pessoal).
+- **Identidades de união e complementar mais cobradas pela FGV** *(p. 39–74)*: $P(A \cup B) = P(A) + P(B) - P(A \cap B)$; inclusão-exclusão para 3 eventos $P(A \cup B \cup C) = P(A)+P(B)+P(C) - P(A\cap B) - P(A\cap C) - P(B\cap C) + P(A\cap B\cap C)$; e Leis de De Morgan $P(\bar{A} \cap \bar{B}) = 1 - P(A \cup B)$.
+
+> [!question]- Cobrado em prova (FGV, 27 questões únicas do PDF Est. 08 — Conceitos, Definições, Combinações e Axiomas)
+> - **Conceitos e Definições de Probabilidade (18):** Pref. São Paulo 2022 (gab. D, p. 8) · Pref. Angra dos Reis 2019 (gab. D, p. 11) · PC-RJ 2021 (gab. C, p. 13) · Pref. Salvador 2019 (gab. D, p. 17) · **TCE-RR 2025** (gab. E, p. 24) · TRT-24 MS 2025 (gab. C, p. 25) · Pref. São José dos Campos 2024 (gab. C, p. 26) · TJ-SE 2023 (gab. D, p. 28) · **AFRFB 2023** (gab. B, p. 29) · MP-SC 2022 (gab. B, p. 30) · Pref. Manaus 2021 (gab. C, p. 30) · TRT-16 MA 2022 (gab. C, p. 31) · TRT-13 PB 2022 (gab. D, p. 33) · CBM-RJ 2022 (gab. A, p. 34) · CM Taubaté 2022 (gab. C, p. 35) · CM Taubaté 2022 (gab. B, p. 36) · **TCE-TO 2022** (gab. A, p. 37) · TRT-13 PB 2022 (gab. A, p. 38).
+> - **Combinações de Eventos e Axiomas (9):** ALE-RO 2018 (gab. B, p. 43) · SEPOG-RO 2017 (gab. D, p. 56) · Pref. São Paulo 2022 (gab. C, p. 60) · AGENERSA-RJ 2023 (gab. E, p. 61) · Polícia Civil do Estado do Amazonas 2021 (gab. C, p. 62) · Secretaria de Segurança Pública do Estado do Amazonas 2022 (gab. C, p. 63) · Pref. Manaus 2021 (gab. B, p. 64) · TRT-13 PB 2022 (gab. A, p. 65) · Secretaria de Estado de Educação do Rio Grande do Norte 2025 (gab. E, p. 73).
+
 ## Probabilidade Condicional
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/886?indice=1&materia=882)
 
@@ -1048,6 +1302,26 @@ $$P(A_i \mid B) = \frac{P(B \mid A_i) \cdot P(A_i)}{\sum_{j=1}^{n} P(B \mid A_j)
 > [!example] 📊 Figura: árvore de probabilidade — Probabilidade Total × Teorema de Bayes (cenário fiscal)
 > Exemplo ilustrativo (sem lastro). Mostra a diferença visual entre avançar e somar os ramos (Probabilidade Total) e voltar dividindo o ramo específico pela soma total (Bayes).
 > ![[Grafico - arvore probabilidade total e bayes.svg]]
+
+**Complementos do curso RFB e recalibração FGV — Condicional, Probabilidade Total, Bayes e Independência** *(Estratégia RFB · Estatística, PDF 8 — Probabilidade, p. 75–183)*
+
+- **Padrão FGV em Probabilidade Condicional e Bayes** *(p. 114–144)*: maior concentração de questões da prova fiscal e de controle (**AFRFB 2023**, **ATRFB 2023**, **TCE-RR 2025** ×5, **CGM Cuiabá 2025**, **TCE-ES 2022**, **TCE-TO 2022**). A banca usa tabelas de contingência ($2\times 2$), testes diagnósticos (sensibilidade/especificidade/falso positivo) e urnas/extrações sem reposição.
+- **Independência × Exclusão Mútua** *(p. 145–175)*: dois eventos $A$ e $B$ com $P(A) > 0$ e $P(B) > 0$ são **independentes** se $P(A \cap B) = P(A)\cdot P(B)$ (equivalente a $P(A \mid B) = P(A)$), e **mutuamente excludentes** se $P(A \cap B) = 0$. Logo, dois eventos possíveis **nunca** podem ser simultaneamente independentes e mutuamente excludentes.
+
+> [!tip]- Lupa FGV: árvore de Bayes, teste diagnóstico e a pegadinha da independência
+> **A ideia em uma frase:** se o enunciado já restringe o universo ("sabendo que deu positivo...", "dado que foi sorteado..."), o denominador vira a soma apenas dos ramos que satisfazem a condição (Bayes).
+>
+> **O passo a passo:**
+> 1. **Monte a tabela $2\times 2$ com base $1000$ (ou $100$):** evita erro de fração composta em problemas de falso positivo/auditoria fiscal (AFRFB 2023, TCE-RR 2025).
+> 2. **Independência em série/paralelo:** para $k$ eventos independentes, $P(\text{pelo menos 1 ocorrer}) = 1 - P(\text{nenhum ocorrer}) = 1 - \prod (1 - p_i)$.
+>
+> **O erro clássico:** confundir $P(A \mid B)$ com $P(B \mid A)$ (falácia da transposição da condicional) ou afirmar que eventos mutuamente excludentes são independentes.
+
+> [!question]- Cobrado em prova (FGV, 36 questões únicas do PDF Est. 08 — Condicional, Bayes e Independência)
+> - **Probabilidade Condicional, Total e Bayes (31):** Secretaria de Estado da Fazenda do Espírito Santo 2021 (gab. D, p. 82) · ALE-RO 2018 (gab. C, p. 87) · Pref. Angra dos Reis/RJ 2019 (gab. C, p. 92) · DPE RJ Adaptada 2019 (gab. B, p. 94) · FEMPAR 2021 (gab. C, p. 98) · TJ-AL 2017 (gab. D, p. 101) · ALE-RO 2018 (gab. D, p. 105) · DPE-RJ 2018 (gab. A, p. 108) · PC-MG 2025 (gab. D, p. 114) · **CGM Cuiabá 2025** (gab. C, p. 115) · **TCE-RR 2025** (gab. E, p. 116) · **TCE-RR 2025** (gab. B, p. 118) · **TCE-RR 2025** (gab. A, p. 119) · PC-MG 2025 (gab. B, p. 121) · **TCE-RR 2025** (gab. A, p. 123) · **TCE-RR 2025** (gab. D, p. 124) · Pref. São José dos Campos 2024 (gab. C, p. 125) · Pref. São José dos Campos 2024 (gab. C, p. 126) · Pref. São José dos Campos 2024 (gab. B, p. 127) · TJ-SE 2023 (gab. C, p. 128) · Pref. São Paulo 2022 (gab. A, p. 129) · **ATRFB 2023** (gab. D, p. 130) · BANESTES 2023 (gab. B, p. 130) · BANESTES 2023 (gab. D, p. 132) · BANESTES 2023 (gab. B, p. 133) · **AFRFB 2023** (gab. E, p. 134) · **TCE-ES 2022** (gab. C, p. 134) · BANESTES 2023 (gab. A, p. 137) · Pref. Manaus 2021 (gab. C, p. 138) · **TCE-TO 2022** (gab. A, p. 139) · Pref. Manaus 2021 (gab. E, p. 140).
+> - **Eventos Independentes (5):** MP-SC 2022 (gab. E, p. 163) · CBM-AM 2021 (gab. D, p. 164) · FUNSAÚDE-CE 2021 (gab. C, p. 174) · FUNSAÚDE-CE 2021 (gab. A, p. 174) · FUNSAÚDE-CE 2021 (gab. A, p. 175).
+> - **Complemento de IDs distintos com enunciado compartilhado (2):** TRT-16 MA 2022 (gab. A, p. 141) · TRT-16 MA 2022 (gab. E, p. 143) *(total PDF Est. 08 = 65 FGV únicas)*.
+
 ## Cálculo de Probabilidades Usando Análise Combinatória
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q28 (gab. B · oficial)
@@ -1066,6 +1340,10 @@ $$P(A_i \mid B) = \frac{P(B \mid A_i) \cdot P(A_i)}{\sum_{j=1}^{n} P(B \mid A_j)
 
 Exemplo: urna com 2 bolas vermelhas e 3 pretas; sorteiam-se 2 de uma vez. P(as duas pretas) = C(3,2) / C(5,2) = 3 / 10. Confere com o cálculo em cascata da [[#Probabilidade da Intersecção]]: 3/5 × 2/4 = 3/10.
     
+
+> [!info]- Ponte (Análise Combinatória — PDF 7 centralizado em RLM)
+> Para evitar duplicação entre as fichas de Estatística (Ficha 04, PDF 7 — 55 FGV) e RLM (Ficha 09), a teoria completa de contagem (PFC, permutações, arranjos, combinações e combinações completas) e as respectivas questões FGV ficam concentradas em [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]]. Aqui em Estatística fica o uso aplicado ao cálculo de probabilidades (como [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q28]]).
+
 ## Cálculo de Probabilidade a Partir de Áreas
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/9328?indice=1&materia=882)
 
@@ -1238,7 +1516,7 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 > - **V.A. Discreta (1):** ATRFB 2023 (distribuição de probabilidade, gab. B = 20%, p. 18).
 > - **Esperança / Tendência Central (12):** ATRFB 2023 ($E = 30$ reais, gab. C, p. 45) · PC-AM 2022 (gab. E, p. 46) · SEFAZ-BA 2022 ($E = 6{,}2$, gab. D, p. 47) · **SEFAZ-AM 2022 (Q24)** ($E = 0{,}0$, gab. D, p. 48) · TCE-TO 2022 ($0{,}3$, gab. C, p. 49) · TRT-16 MA 2022 ($8{,}1$ e $10$, gab. A, p. 50) · TRT-13 PB 2022 (I e II, gab. B, p. 55) · Senado 2022 ($13$ reais, gab. B, p. 56) · TJDFT 2022 (decisão de produção por esperança, gab. C, p. 57) · ALE-RO 2018 ($0$, gab. D, p. 58) · COMPESA 2018 ($86{,}12$ L, gab. B, p. 59) · MP-BA 2017 (indiferente se $p=0{,}70$, gab. D, p. 60).
 > - **Variância e Desvio-Padrão (13):** TCE-PI 2025 ($4{,}2$, gab. E, p. 100) · Pref. SJC 2024 (momentos, gab. A, p. 101) · TJ-SE 2023 ($0$ e $100$, gab. C, p. 102) · Câmara 2023 (f.p. discreta, gab. A, p. 103) · Câmara 2023 ($3{,}2$, gab. C, p. 104) · **SEFAZ-AM 2022 (Q25)** ($1{,}8$, gab. A, p. 105) · TRT-16 MA 2022 ($8{,}8$, gab. E, p. 106) · TRT-13 PB 2022 ($45{,}8$, gab. D, p. 107) · TRT-13 PB 2022 ($150$, gab. A, p. 108) · FUNSAÚDE-CE 2021 ($3{,}2$, gab. D, p. 109) · IMBEL 2021 ($0{,}65$ e $0{,}1525$, gab. C, p. 110) · FUNSAÚDE-CE 2021 ($10$ e $98$, gab. D, p. 112) · ALE-RO 2018 ($1$, gab. C, p. 113).
-> - **Covariância e Correlação (3):** Câmara 2023 (afirmativas sobre correlação, gab. D, p. 137) · TCU 2021 ($	ext{Cov} = 0$, gab. D, p. 139) · TJ-AL 2018 (variáveis $X, Y, W$, gab. B, p. 140).
+> - **Covariância e Correlação (3):** Câmara 2023 (afirmativas sobre correlação, gab. D, p. 137) · TCU 2021 ($\text{Cov} = 0$, gab. D, p. 139) · TJ-AL 2018 (variáveis $X, Y, W$, gab. B, p. 140).
 > - **Variância da Soma e Diferença (6):** TJ-SE 2023 ($5$, gab. D, p. 148) · MPE-SC 2022 ($12$, gab. E, p. 148) · IBGE 2017 ($X$ e $Y$ negativamente correlacionadas, gab. E, p. 149) · MP-BA 2017 ($306$, gab. C, p. 150) · IBGE 2016 (gab. B, p. 152) · TJ-BA 2014 ($\rho(X,Z)=0{,}75$ e $\text{Var}(Z+Y)=53$, gab. A, p. 154).
 > - **CV e Variância Relativa (1):** TJ-SE 2023 (coeficiente de variação, gab. C, p. 159).
 
@@ -1332,6 +1610,39 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 > [!info]- Ponte do cofre: TCL, Binomial e Inferência
 > - A aproximação da Binomial pela Normal e o uso da tabela $t_{n-1}$ em amostras pequenas ($n < 30$, $\sigma$ desconhecido) conectam-se diretamente a [[MATERIAS/P1 - Estatística#Amostragem e Intervalos de Confiança]].
 > - A distribuição $F$ e a $\chi^2$ fundamentam os testes de variância e ANOVA em [[MATERIAS/P1 - Estatística#Testes de Hipóteses]].
+
+**Complementos do curso RFB e recalibração FGV** *(Estratégia RFB · Estatística, PDF 11 — Distribuições Contínuas, p. 15–144)*
+
+- **Teorema de Fisher-Cochran (amostra aleatória de população Normal — base da AFRFB 2023 Q30)** *(p. 116–123)*: se $X_1, \dots, X_n \stackrel{\text{i.i.d.}}{\sim} N(\mu, \sigma^2)$ e $Q = \sum_{i=1}^n (X_i - \bar{X})^2 = (n - 1)S^2$, então:
+  1. $\bar{X} \sim N\!\left(\mu,\, \frac{\sigma^2}{n}\right)$;
+  2. $\frac{Q}{\sigma^2} = \frac{(n - 1)S^2}{\sigma^2} \sim \chi^2_{n-1}$;
+  3. <mark>$\bar{X}$ e $Q$ (logo, $\bar{X}$ e $S^2$) são **independentes**</mark>.
+- **Teorema Central do Limite (TCL)** *(p. 103–109)*: para $X_1, \dots, X_n$ i.i.d. com média $\mu$ e variância $\sigma^2$ finitas (qualquer que seja a distribuição original) e $n$ suficientemente grande, $\bar{X} \approx N(\mu, \sigma^2/n)$ e $\sum X_i \approx N(n\mu, n\sigma^2)$.
+- **Relações cobradas pela FGV** *(p. 54, 88, 141)*:
+  - **Soma de $n$ Exponenciais independentes** $\text{Exp}(\lambda)$ segue **Gama($n, \lambda$)** (TRT-13 PB 2022).
+  - **Lognormal:** se $\ln(X) \sim N(\mu, \sigma^2)$, padroniza-se $\ln(X)$ para consultar a tabela Normal $\Phi$ (CGU 2021).
+  - **Álgebra da $F$ de Snedecor:** se $X \sim \chi^2_n$ e $Y \sim \chi^2_m$ são independentes, então $F = \frac{X/n}{Y/m} = \frac{mX}{nY} \sim F_{n, m}$ (⚠️ atenção à inversão de $m$ e $n$ na simplificação — TRT-16 MA 2022).
+
+> [!tip]- Lupa FGV: Fisher-Cochran (Q30), padronização e álgebra de $\chi^2 / t / F$
+> **A ideia em uma frase:** na FGV, população Normal dá três resultados simultâneos (Fisher-Cochran), padronização usa $\sigma$ (não $\sigma^2$) e a razão de duas $\chi^2$ inverte os graus de liberdade na fração ($mX / nY$).
+>
+> **O passo a passo:**
+> 1. **Amostra Normal ($\bar{X}$ e $Q$ — Q30/RFB 2023):** $\bar{X} \sim N(\mu, \sigma^2/n)$; $Q/\sigma^2 \sim \chi^2_{n-1}$ (nunca $n$ g.l.); e $\bar{X} \perp Q$ (independentes).
+> 2. **Padronização (SEFAZ-PR 2025, Câmara 2023):** $Z = (X - \mu)/\sigma$; se derem **variância** $\sigma^2$, tire $\sqrt{\sigma^2}$ antes.
+> 3. **Combinação de Normais independentes (TJ-AL 2017):** em $3X_5 - 2X_2$ com $X_i \sim N(0,1)$, a variância é $3^2(1) + (-2)^2(1) = 9 + 4 = \mathbf{13}$ (soma sempre!).
+> 4. **Razão de Qui-Quadrados (TRT-16 MA 2022):** $(X/n) \div (Y/m) = (mX)/(nY) \sim F_{n,m}$.
+>
+> **O erro clássico:** dizer que $\bar{X}$ e $S^2$ são dependentes na Normal (Q30, falso), usar $n$ graus de liberdade em $Q/\sigma^2$ (o certo é $n-1$), ou esquecer de inverter $m/n$ ao simplificar $F$.
+
+> [!example]- Cobrado em prova (FGV, 53 questões do PDF Est. 11 — Distribuições Contínuas)
+> - **Uniforme Contínua (9):** CGE-SC 2023 ($E=1/2$, $V=1/12$, gab. C, p. 15) · BANESTES 2023 ($1$, gab. A, p. 15) · TCE-ES 2022 (gab. A, p. 16) · EPE 2022 ($3{,}0$, gab. B, p. 17) · Pref. Manaus 2021 (I, II e III, gab. C, p. 18) · ALE-RO 2018 (I, II e III, gab. D, p. 19) · ALE-RO 2018 (uniforme em $(0,1)$, gab. A, p. 19) · FUNSAÚDE-CE 2021 (exponencial $\lambda=2$, gab. D, p. 33) · IBGE 2016 (gab. A, p. 36).
+> - **Exponencial (12):** TRT-24 MS 2025 (gab. C, p. 46) · TRT-24 MS 2025 (eventos em $t$ horas, gab. A, p. 47) · BANESTES 2023 ($29$ meses, gab. C, p. 49) · TJ-SE 2023 Adaptada (Errado, p. 50) · TCE-TO 2022 ($4$, gab. D, p. 50) · Pref. Manaus 2021 (I e II, gab. B, p. 51) · TCE-TO 2022 (Exponencial, gab. E, p. 52) · TRT-16 MA 2022 ($V = 1/\lambda^2$, gab. C, p. 52) · TRT-13 PB 2022 (V, V, V, gab. E, p. 53) · TRT-13 PB 2022 (soma de $n$ exponenciais $\sim$ **Gama($n, \lambda$)**, gab. B, p. 54) · AMAZUL 2026 ($0{,}162$, gab. A, p. 77) · EPE 2022 ($4960{,}00$, gab. C, p. 78).
+> - **Normal (16):** SEFAZ-PR 2025 ($Z = (X-100)/10$, gab. E, p. 79) · Pref. SJC 2025 (V–V–V, gab. A, p. 80) · TRT-24 MS 2025 ($93\%$, gab. E, p. 81) · CPRM 2025 (gab. A, p. 82) · Câmara 2023 ($Z=(X-50)/10$, gab. A, p. 83) · TCE-ES 2022 ($P(-2\le Y\le 2)=68\%$, gab. D, p. 84) · MPE-SC 2022 ($50\%$, gab. D, p. 85) · MPE-SC 2022 (média 12 e variância 16, gab. D, p. 85) · EPE 2022 (I e III, gab. C, p. 86) · TCE-TO 2022 ($Z=(X-\mu)/\sigma$, gab. A, p. 87) · CGU 2021 (Lognormal: $\Phi(2\log 2 + 0{,}2)$, gab. B, p. 88) · FUNSAÚDE-CE 2021 ($0{,}6\%$, gab. B, p. 89) · FUNSAÚDE-CE 2021 (I apenas, gab. A, p. 90) · AMAZUL 2026 ($2$ e $8$, gab. A, p. 93) · IBGE 2017 ($0{,}106$, gab. D, p. 97) · TRT-24 MS 2025 ($7{,}8\%$, gab. B, p. 103).
+> - **Soma de Variáveis e TCL (5):** TCE-ES 2022 ($99{,}7\%$, gab. B, p. 106) · PC-AM 2021 (V–V–F, gab. B, p. 107) · TRT-13 PB 2022 ($0{,}42$, gab. C, p. 107) · SEFAZ-ES 2021 (ordenação $y > x > z$, gab. A, p. 109) · FUNSAÚDE-CE 2021 ($\chi^2_n$, gab. B, p. 116).
+> - **Qui-Quadrado (4):** TRT-16 MA 2022 ($\chi^2_n$, gab. D, p. 119) · TRT-13 PB 2022 ($\chi^2_{10}$, gab. D, p. 121) · Pref. Manaus 2022 (gab. E, p. 122) · TJ-AL 2018 Adaptada (Errado, p. 123).
+> - **t de Student (4):** TJ-SE 2023 (gab. B, p. 131) · ALE-RO 2018 (gab. C, p. 132) · TJ-AL 2018 Adaptada (Errado, p. 133) · MPE-BA 2017 Adaptada (Errado, p. 134).
+> - **F de Snedecor (3):** TRT-16 MA 2022 ($mX/nY \sim F_{n,m}$, gab. D, p. 141) · TJ-AL 2017 ($3X_5 - 2X_2 \sim N(0, 13)$, gab. D, p. 143) · MPE-BA 2017 (gab. D, p. 144).
+
 
 ## Variáveis Aleatórias Contínuas e Desigualdade de Chebyshev
 
@@ -1461,6 +1772,32 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 >
 > **O erro clássico:** achar que 95% de confiança significa "95% de chance de o parâmetro estar dentro **deste** intervalo calculado". Tecnicamente errado: o parâmetro populacional é **fixo** (não é aleatório); o que varia é o intervalo, que muda a cada amostra nova. A leitura correta (frequentista): se o processo de amostragem fosse repetido muitas vezes, **95% dos intervalos construídos** conteriam o verdadeiro parâmetro. É sutil, mas é exatamente esse tipo de frase que a banca usa para testar (V/F) se o candidato decorou a fórmula sem entender o conceito.
 
+
+**Complementos do curso RFB e recalibração FGV — Amostragem e Lei dos Grandes Números** *(Estratégia RFB · Estatística, PDF 12 — Amostragem e Lei dos Grandes Números, p. 3–76)*
+
+- **Alocação na Amostragem Estratificada** *(p. 20–30)*:
+  - **Uniforme:** $n_i = n / L$ (mesmo tamanho em todos os $L$ estratos).
+  - **Proporcional:** $n_i = n \cdot \frac{N_i}{N}$ (proporcional ao tamanho do estrato; amostra autoponderada).
+  - **Ótima de Neyman:** minimiza a variância de $\bar{x}_{\text{est}}$ para $n$ fixo alocando mais unidades nos estratos **maiores e mais heterogêneos**: $n_i = n \cdot \frac{N_i S_i}{\sum_{j=1}^L N_j S_j}$ (com custos distintos $c_i$, divide-se por $\sqrt{c_i}$).
+- **Lei dos Grandes Números (LGN)** *(p. 3–13)*: para variáveis aleatórias i.i.d. com média $\mu$, à medida que $n \to \infty$, a média amostral $\bar{X}_n$ converge para $\mu$ — **em probabilidade** (LGN Fraca: $\lim_{n\to\infty} P(|\bar{X}_n - \mu| > \varepsilon) = 0$) e **quase certamente** (LGN Forte). ⚠️ Não confundir **LGN** (diz que $\bar{X}_n$ converge para o **valor** $\mu$) com **TCL** (diz que a **distribuição** padronizada de $\bar{X}_n$ converge para a **Normal**).
+
+> [!tip]- Lupa FGV: Estratificada × Conglomerados × Cotas e LGN × TCL
+> **A ideia em uma frase:** a FGV ama cobrar o contraste entre **estratificada** (homogênea por dentro, sorteia de todos), **conglomerados** (heterogênea por dentro, sorteia alguns grupos inteiros) e **cotas** (proporções fixadas, mas seleção **não probabilística**).
+>
+> **O passo a passo:**
+> 1. **Cheque se há sorteio aleatório com $p_i > 0$ conhecido:** se não há (conveniência, julgamento, cotas, bola de neve), é **não probabilística** (EPE 2024; TJ-AL 2018; IBGE 2017).
+> 2. **Amostragem sistemática ($R = N/n$):** sorteia-se o 1º elemento em $[1, R]$ e somam-se múltiplos de $R$; cuidado se a lista tiver **periodicidade** (viés sistemático).
+> 3. **LGN × TCL:** LGN garante convergência da média amostral para $\mu$; TCL garante forma Normal para a distribuição de $\bar{X}$ com $n$ grande.
+>
+> **O erro clássico:** classificar **cotas** como probabilística ou inverter a homogeneidade interna/externa de estratos e conglomerados.
+
+> [!info]- Ponte
+> Liga-se a [[P2 - Estatística Aplicada#Amostragem aplicada à seleção de contribuintes]], [[#Estimação Pontual: Propriedades e Métodos]] (consistência via LGN) e [[#Dimensionamento da Amostra e ICs Complementares]] (cálculo de $n$ mínimo).
+
+> [!question]- Cobrado em prova (FGV, 31 questões únicas do PDF Est. 12 — Amostragem)
+> - **Amostragem Probabilística (25):** DPE-RJ Adaptada 2019 (gab. B, p. 22) · TJDFT 2022 (gab. C, p. 27) · IBGE 2017 (gab. A, p. 43) · **TCE-RR 2025** (gab. A, p. 44) · TJ-AP 2024 (gab. B, p. 45) · EPE 2024 (gab. A, p. 46) · SES-MT 2024 (gab. C, p. 47) · **CVM 2024** (gab. E, p. 48) · TJ-SE 2023 (gab. E, p. 50) · TJ-SE 2023 (gab. B, p. 50) · TRT-13 PB 2022 (gab. D, p. 51) · TRT-16 MA 2022 (gab. C, p. 52) · MP-SC 2022 (gab. B, p. 54) · FUNSAÚDE-CE 2021 (gab. E, p. 54) · DPE-RJ 2018 (gab. B, p. 55) · ALE-RO 2018 (gab. A, p. 56) · ALE-RO 2018 (gab. D, p. 56) · TJ-AL 2017 (gab. B, p. 57) · TJ-AL 2017 (gab. E, p. 58) · MP-BA 2017 (gab. D, p. 59) · IBGE 2016 (gab. E, p. 60) · TJ-RO 2015 (gab. A, p. 61) · TJ-BA 2014 (gab. D, p. 61) · DPE-RJ 2014 (gab. B, p. 62) · DPE-RJ 2014 (gab. D, p. 63).
+> - **Amostragem Não Probabilística (6):** IBGE 2017 (gab. A, p. 69) · EPE 2024 (gab. B, p. 70) · TJ-AL 2018 (gab. C, p. 71) · MP-BA 2017 (gab. B, p. 72) · IBGE 2017 (gab. D, p. 73) · IBGE 2016 (gab. C, p. 74).
+
 ## Distribuições Amostrais: Fator de Correção e Variância
 
 - **Fator de correção para população finita (amostragem sem reposição):** quando a população tem tamanho $N$ finito (regra prática: $n/N > 5\%$), multiplica-se a variância da média (ou proporção) amostral por $\frac{N - n}{N - 1}$:
@@ -1529,6 +1866,27 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 
 > [!tip] Ponte com o cofre
 > O pivô $\frac{(n-1)S^2}{\sigma^2} \sim \chi^2_{n-1}$ usa [[#Distribuições Contínuas]] e fundamenta o teste qui-quadrado de variância em [[#Testes de Hipóteses]].
+
+**Complementos do curso RFB e recalibração FGV — Estimação** *(Estratégia RFB · Estatística, PDF 13 — Estimação Pontual e Intervalar, p. 36–191)*
+
+- **Propriedades extras do EMV (Máxima Verossimilhança)** *(p. 108, 116)*: possui <mark>**invariância**</mark> (se $\hat{\theta}$ é EMV de $\theta$, então $g(\hat{\theta})$ é EMV de $g(\theta)$) e **distribuição assintoticamente normal** (INPE 2024). Na Normal, o EMV de $(\mu, \sigma^2)$ é $\left(\bar{X},\; \frac{(n-1)s^2}{n}\right)$ (SES-MT 2024).
+- **Dualidade IC × Teste Bilateral (padrão AFRFB 2023 Q31)** *(p. 171–191)*: dado um IC de confiança $1 - \alpha$ (ex.: $95\% \implies \alpha = 5\%$), qualquer valor hipotético $\theta_0$ **dentro** do IC **não é rejeitado** no teste bilateral a $\alpha$; qualquer $\theta_0$ **fora** do IC **é rejeitado** a $\alpha$ ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q31]]).
+
+> [!tip]- Lupa FGV: EMV, dimensionamento de $n$ e dualidade IC × Teste (Q31)
+> **A ideia em uma frase:** na FGV, o EMV da variância divide por $n$ (escreve-se $\frac{n-1}{n}s^2$), o dimensionamento de proporção sem $p$ prévio usa $p=0{,}5$ com arredondamento **para cima**, e o IC decide o teste bilateral sem conta.
+>
+> **O passo a passo:**
+> 1. **Q31/AFRFB 2023 (IC 95% = $(0{,}18;\, 0{,}22)$):** $p_0$ dentro do intervalo $\rightarrow$ **não rejeita** $H_0$ a $5\%$; fora $\rightarrow$ **rejeita** $H_0$ a $5\%$.
+> 2. **Dimensionamento de $n$ (SEFAZ-MG 2023, CGU 2021, TJ-SE 2023):** $n = \frac{z^2 \cdot p(1-p)}{e^2}$; sem $p$, use $p(1-p)=0{,}25$ e arredonde **sempre para cima** (ex.: $1536{,}6 \rightarrow 1537$).
+> 3. **Estimador "bom" (TCE-PI 2025):** **não tendencioso** ($E(\hat{\theta}) = \theta$) e **variância pequena** (eficiente).
+>
+> **O erro clássico:** arredondar $n$ para baixo, usar $\hat{p}$ no denominador do teste de proporção (no IC é $\hat{p}$, no teste é $p_0$), ou esquecer que o EMV tem **invariância**.
+
+> [!example]- Cobrado em prova (FGV, 50 questões do PDF Est. 13 — Estimação Pontual e Intervalar)
+> - **Distribuição Amostral (7):** EPE 2024 (I e II, gab. D, p. 36) · TCE-PA 2024 ($8{,}91$, gab. A, p. 38) · TCE-ES 2022 ($E(\bar{X})=t$, $P \approx 2{,}5\%$, gab. E, p. 39) · SEFAZ-BA 2022 ($\mu$ e $\sigma^2/4$, gab. D, p. 40) · TRT-13 PB 2022 (V–V–V, gab. E, p. 41) · TRT-16 MA 2022 ($0{,}995$, gab. A, p. 42) · TRT-16 MA 2022 ($0$, gab. A, p. 44).
+> - **Estimação Pontual (23):** TCE-PI 2025 (não tendencioso e variância pequena, gab. C, p. 102) · SES-MT 2024 ($T_1, T_2, T_3$, gab. C, p. 102) · INPE 2024 (mínimos quadrados, gab. E, p. 104) · Pref. Vitória 2024 (V–F–F, gab. D, p. 104) · TCE-GO 2024 (II, gab. B, p. 105) · STN 2024 (I, II e III, gab. E, p. 106) · TJ-RR 2024 (V–F–V–V, gab. B, p. 107) · SES-MT 2024 (EMV: $\bar{X}$ e $(n-1)s^2/n$, gab. D, p. 108) · CVM 2024 ($0{,}91$, gab. D, p. 108) · TJ-RR 2024 ($0{,}48$, gab. D, p. 111) · Pref. Vitória 2024 (gab. E, p. 112) · INPE 2024 ($0{,}05$, gab. C, p. 113) · CVM 2024 ($1/200$, gab. D, p. 114) · INPE 2024 (EMV: **invariância** e **assintoticamente normal**, gab. B, p. 116) · TJ-AP 2024 ($5$, gab. E, p. 117) · TJ-AP 2024 (propriedades dos estimadores, gab. D, p. 118) · TJ-RR 2024 (I, II e III, gab. E, p. 119) · TJ-SE 2023 (gab. A, p. 120) · Câmara 2023 (I e II, gab. B, p. 121) · CGE-SC 2023 ($3$ e $4/3$, gab. B, p. 122) · TRT-16 MA 2022 ($(2X_3+3X_4)/5$, gab. C, p. 123) · PC-AM 2021 (gab. D, p. 125) · TRT-16 MA 2022 (gab. B, p. 127).
+> - **Estimação Intervalar e Dimensionamento (20):** TCE-PI 2025 ($\bar{x} \pm zs/\sqrt{n}$, gab. D, p. 171) · SES-MT 2024 ($(16{,}9;\, 24{,}7)$, gab. A, p. 172) · Pref. Vitória 2024 ($(4{,}70;\, 6{,}26)$, gab. A, p. 173) · Pref. Vitória 2024 ($(56{,}08;\, 63{,}92)$, gab. C, p. 174) · TJ-RR 2024 ($(5{,}7;\, 6{,}3)$, gab. C, p. 175) · TJ-MS 2024 ($n=666$, gab. E, p. 176) · SES-MT 2024 ($(0{,}51;\, 0{,}59)$, gab. B, p. 177) · Pref. Vitória 2024 ($(0{,}266;\, 0{,}454)$, gab. B, p. 178) · INPE 2024 ($2\%$, gab. B, p. 179) · SES-MT 2024 ($n=1067$, gab. C, p. 180) · CVM 2024 ($50$, gab. D, p. 180) · CVM 2024 ($28$, gab. D, p. 182) · TJ-SE 2023 ($n=1.537$, gab. E, p. 184) · TJ-SE 2023 (erro menor com $n$ maior, gab. D, p. 185) · **SEFAZ-MG 2023** ($n=16.642$, gab. D, p. 186) · TRT-13 PB 2022 ($n=4.160$, gab. E, p. 187) · **CGU 2021** ($n=1.537$, gab. E, p. 188) · **SEFAZ-ES 2021** ($(27{,}94;\, 28{,}46)$, gab. A, p. 188) · TRT-13 PB 2022 ($(19{,}43;\, 21{,}57)$, gab. A, p. 190) · **SEFAZ-AM 2022 (Q26)** ($(0{,}475;\, 0{,}525)$, gab. E, p. 191).
+
 
 ---
 
@@ -1678,6 +2036,28 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 > - **Teste de Mann-Whitney (soma de postos / $U$):** alternativa não paramétrica ao **teste $t$ para amostras independentes** (2 grupos não pareados, escala pelo menos ordinal). Ordena todos os valores juntos em postos e calcula $U_1, U_2$ a partir das somas dos postos $R_1, R_2$.
 > - **Lupa de prova:** **W**ilcoxon = **pareado**; **M**ann-Whitney = **independente**!
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 16 (Testes de Hipóteses), p. 177–192.
+
+> [!tip]- Lupa FGV: Testes de Hipóteses — $\alpha$ discreto, p-valor e g.l. em $t$ e $\chi^2$ (ERRO 12/11)
+> **A ideia em uma frase:** na FGV, $\alpha = P(\text{cair na região crítica} \mid H_0)$ vale até para Poisson/Binomial; não rejeitar a $5\%$ implica $\text{p-valor} > 5\%$; e os graus de liberdade decidem a alternativa em $t$ ($n-1$ ou $n_1+n_2-2$) e $\chi^2$ ($(L-1)(C-1)$).
+>
+> **O passo a passo:**
+> 1. **Erro Tipo I em distribuição discreta (Nova Iguaçu AFTM 2024):** se a regra rejeita $H_0: \lambda=20$ quando $X \ge 27$, então $\alpha = P(X \ge 27 \mid \lambda = 20)$.
+> 2. **Decisão pelo p-valor (CGE-SC 2023, TCE-RR 2025):** rejeitou a $5\%$ $\iff$ $\text{p-valor} < 5\%$; **não rejeitou** a $5\%$ $\iff$ $\text{p-valor} > 5\%$.
+> 3. **Graus de liberdade:** em 2 médias independentes com $\sigma$ igual desconhecido, $g.l. = n_1 + n_2 - 2$ (SEFAZ-AM 2022: $15$ g.l.); em tabela de contingência $L \times C$, $g.l. = (L-1)(C-1)$ (SEFAZ-AM 2022 / TJ-SE 2023: $20$ g.l.).
+>
+> **O erro clássico:** chamar p-valor de "probabilidade de $H_0$ ser verdadeira", confundir $\alpha$ com $\beta$, ou usar $L \times C$ em vez de $(L-1)(C-1)$ no Qui-Quadrado.
+
+> [!example]- Cobrado em prova (FGV, 46 questões do PDF Est. 14 — Testes de Hipóteses)
+> - **Conceitos Fundamentais (3):** TCE-RR 2025 Adaptada 1 (Errado, p. 13) · TCE-RR 2025 Adaptada 2 (Errado, p. 14) · EPE 2024 ($H_a: \mu < 720$, gab. A, p. 14).
+> - **Tipos de Erros (6):** Pref. Nova Iguaçu AFTM 2024 ($\alpha = P(X \ge 27 \mid \lambda=20)$, gab. D, p. 29) · TJ-RR 2024 ($0{,}64$, gab. C, p. 30) · TJ-SE 2023 (potência = rejeitar $H_0$ falsa, gab. A, p. 30) · TRT-13 PB 2022 ($0{,}02$ e $0{,}79$, gab. A, p. 31) · TRT-13 PB 2022 (I e II, gab. B, p. 32) · IMBEL 2021 (I somente, gab. A, p. 33).
+> - **Testes para a Média (10):** SES-MT 2024 ($\alpha = P(Z > 2) \approx 0{,}023$, gab. A, p. 73) · SES-MT 2024 ($37{,}968$, gab. B, p. 73) · Pref. Vitória 2024 ($31{,}312$, gab. C, p. 74) · CVM 2024 ($2{,}4$, gab. C, p. 75) · CVM 2024 (gab. D, p. 78) · TJ-RR 2024 ($t = 3{,}0 > 1{,}711 \rightarrow$ rejeita $H_0$, gab. D, p. 80) · **SEFAZ-AM 2022** ($t$-Student com $15$ g.l., gab. B, p. 81) · TRT-16 MA 2022 ($n=144$, gab. D, p. 82) · TJDFT 2022 ($19$, gab. E, p. 83) · FUNSAÚDE-CE 2021 ($0{,}067$ e não rejeitar $H_0$, gab. C, p. 86).
+> - **Testes para Proporções (6):** EPE 2024 (não rejeita $H_0$, gab. A, p. 94) · TJ-SE 2023 (provavelmente falsa, gab. A, p. 96) · TJ-SE 2023 (acima do normal, gab. E, p. 97) · TRT-16 MA 2022 ($0{,}09$, gab. D, p. 98) · EPE 2022 ($Z=3{,}0$, rejeita, gab. B, p. 99) · FUNSAÚDE-CE 2021 ($0{,}01$, gab. A, p. 100).
+> - **Testes para Binomial (3):** SES-MT 2024 ($0{,}41$, gab. B, p. 106) · Pref. Vitória 2024 ($P(Z > 2{,}8) = 0{,}0026$, gab. B, p. 107) · TRT-13 PB 2022 ($0{,}05$, gab. C, p. 108).
+> - **Testes para Variância (2):** Pref. Manaus 2021 ($1{,}52$, gab. A, p. 121) · TJ-AL 2018 (duas populações normais, gab. B, p. 122).
+> - **p-Valor (6):** TCE-RR 2025 (I, II e III, gab. D, p. 131) · TCE-RR 2025 (F–V–F, gab. D, p. 132) · TCE-RR 2025 (F–F–F, gab. E, p. 133) · TJ-SE 2023 (gab. B, p. 134) · TRT-13 PB 2022 ($0{,}12$, gab. D, p. 134) · **CGE-SC 2023** (não rejeita a 5% $\implies$ **p-valor > 5%**, gab. D, p. 135).
+> - **Testes Qui-Quadrado (9):** TJ-MS 2024 (seleção aleatória dos elementos, gab. C, p. 158) · TJ-RR 2024 ($10$, gab. C, p. 158) · SES-MT 2024 ($4$, gab. D, p. 159) · TJ-SE 2023 ($\chi^2$ com $20$ g.l., gab. A, p. 160) · **SEFAZ-AM 2022** ($\chi^2$ com $20$ g.l., gab. B, p. 161) · TJDFT 2022 (gab. E, p. 162) · TRT-16 MA 2022 ($1{,}07$, gab. A, p. 165) · TRT-13 PB 2022 ($44{,}4$, gab. D, p. 167) · FUNSAÚDE-CE 2021 ($20$, gab. C, p. 169).
+> - **Testes Não Paramétricos (1):** TJ-RR 2024 ($20$, gab. C, p. 190).
+
 
 ## Análise de Variância (ANOVA — 1 Fator)
 

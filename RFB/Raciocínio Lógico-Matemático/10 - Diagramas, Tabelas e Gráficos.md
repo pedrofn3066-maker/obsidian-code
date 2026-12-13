@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Raciocínio Lógico-Matemático
 prioridade: baixa
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Raciocinio-Logico-Matematico/25. Diagramas, Tabelas e Gráficos.pdf
   - inbox/RFB/Raciocinio-Logico-Matematico/md/25. Diagramas, Tabelas e Gráficos.md
@@ -13,10 +13,11 @@ atualizado: 2026-12-13
 
 # 10 - Diagramas, Tabelas e Gráficos
 
-Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (1 PDF, 38 p.). Leitura integral e distribuição pelo `/absorver-pdf`, com tabela aprovada antes de gravar.
+Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (1 PDF, 38 p.). Leitura integral e distribuição concluída em **13/12/2026** pelo `/absorver-pdf`.
 
 ## Pontes no cofre
 
+- [[P1 - Raciocínio Lógico#Diagramas, Tabelas e Gráficos]] (leitura de tabelas de dupla entrada, barras/linhas/setores $3{,}6^\circ/\text{\%}$, variação absoluta × relativa e 20 FGV únicas)
 - [[P1 - Raciocínio Lógico#- Problemas Aritméticos;]]
 - [[P1 - Estatística#Distribuição de frequências]]
 
@@ -26,14 +27,13 @@ Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (1 PDF, 38 p
 
 ## Padrão de cobrança da FGV
 
-- RFB 2023: nenhuma direta (a Q19 traz tabela).
-- Leitura de tabela e gráfico com conta curta.
+- RFB 2023: nenhuma direta (a Q19 traz tabela de apoio).
+- Leitura rápida de tabelas e gráficos com cálculo de razão, média, variação percentual e ângulo de setor.
 
 ## Questões
 
-- PDF 25: 20 questões FGV numeradas no texto (contagem automática por `(FGV/` e pelo bloco `Questão/<id>/<ano>/FGV`, sem repetir; conferir na leitura)
-- Total estimado: **20 FGV**. Na leitura, levar as FGV para o callout *Cobrado em prova* do heading de destino, como nas outras disciplinas.
+- **20 questões FGV únicas** (PDF 25) registradas em 13/12/2026 no callout *Cobrado em prova* de `#### Diagramas, Tabelas e Gráficos`.
 
 ## Pendências
 
-- Leitura integral e conferência dos trechos literais (com página) antes de virar `fichado`.
+- Sem texto literal: conteúdo técnico/matemático, sem dispositivo legal.

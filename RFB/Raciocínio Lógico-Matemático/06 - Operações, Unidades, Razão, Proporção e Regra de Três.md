@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Raciocínio Lógico-Matemático
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Raciocinio-Logico-Matematico/13. Operações Básicas.pdf
   - inbox/RFB/Raciocinio-Logico-Matematico/md/13. Operações Básicas.md
@@ -19,14 +19,14 @@ atualizado: 2026-12-13
 
 # 06 - Operações, Unidades, Razão, Proporção e Regra de Três
 
-Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (4 PDFs, 398 p.). Leitura integral e distribuição pelo `/absorver-pdf`, com tabela aprovada antes de gravar.
+Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (4 PDFs, 398 p.). Leitura integral e distribuição concluída em **13/12/2026** pelo `/absorver-pdf`.
 
 ## Pontes no cofre
 
-- [[P1 - Raciocínio Lógico#- Problemas Aritméticos;]]
-- [[P1 - Raciocínio Lógico#- Proporcionalidade.]]
-- [[P1 - Raciocínio Lógico#- Regra de 3;]]
-- [[P1 - Raciocínio Lógico#- Equações e Sistemas Lineares;]]
+- [[P1 - Raciocínio Lógico#- Problemas Aritméticos;]] (expressões numéricas/algébricas, produtos notáveis + 43 FGV do PDF 13)
+- [[P1 - Raciocínio Lógico#Unidades de Medida]] (sistema métrico, $1\text{ dm}^3 = 1\text{ L}$, $1\text{ ha} = 10.000\text{ m}^2$, tempo sexagesimal, lupa + 47 FGV do PDF 14)
+- [[P1 - Raciocínio Lógico#- Proporcionalidade.]] (frações do restante, divisão direta/inversa, regra de sociedade, torneiras, lupa + 47 FGV únicas do PDF 15)
+- [[P1 - Raciocínio Lógico#- Regra de 3;]] (30 FGV do PDF 16)
 
 ## Tópicos centrais (sumário da fonte)
 
@@ -38,16 +38,16 @@ Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (4 PDFs, 398
 ## Padrão de cobrança da FGV
 
 - RFB 2023: Q21 (entrada máxima, anulada) ficou em Problemas Aritméticos.
-- Problemas aritméticos contextualizados; proporções (5,1%).
+- Problemas aritméticos contextualizados, conversões de área/volume/tempo, divisão proporcional (5,1% VINTEUM) e regra de três composta.
 
 ## Questões
 
-- PDF 13: 40 questões FGV numeradas no texto (contagem automática por `(FGV/` e pelo bloco `Questão/<id>/<ano>/FGV`, sem repetir; conferir na leitura)
-- PDF 14: 47 questões FGV numeradas no texto (contagem automática por `(FGV/` e pelo bloco `Questão/<id>/<ano>/FGV`, sem repetir; conferir na leitura)
-- PDF 15: 48 questões FGV numeradas no texto (contagem automática por `(FGV/` e pelo bloco `Questão/<id>/<ano>/FGV`, sem repetir; conferir na leitura)
-- PDF 16: 30 questões FGV numeradas no texto (contagem automática por `(FGV/` e pelo bloco `Questão/<id>/<ano>/FGV`, sem repetir; conferir na leitura)
-- Total estimado: **165 FGV**. Na leitura, levar as FGV para o callout *Cobrado em prova* do heading de destino, como nas outras disciplinas.
+- **167 questões FGV únicas** (deduplicadas por ID/enunciado; 1 sobreposição removida entre PDFs) distribuídas em 13/12/2026 nos callouts *Cobrado em prova*:
+  - PDF 13: **43** FGV únicas → `### - Problemas Aritméticos;`
+  - PDF 14: **47** FGV únicas → `#### Unidades de Medida`
+  - PDF 15: **47** FGV únicas (48 brutas, 1 duplicada em PDF anterior) → `### - Proporcionalidade.`
+  - PDF 16: **30** FGV únicas → `### - Regra de 3;`
 
 ## Pendências
 
-- Leitura integral e conferência dos trechos literais (com página) antes de virar `fichado`.
+- Sem texto literal: conteúdo técnico/matemático, sem dispositivo legal.

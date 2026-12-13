@@ -154,3 +154,6 @@ Some com os 14 pontos de Estatística na Prova I: **29 pontos** para o mesmo cor
 ### Números-índice e séries temporais
 - [ ] status [dom:: 2] [peso:: 3]
 
+
+> [!info]- Ponte (conteúdo completo centralizado em P1 - Estatística)
+> A teoria completa de decomposição clássica, suavização exponencial, operadores $B$/$\Delta$, estacionariedade, FAC × FACP, modelos $ARIMA(p, d, q)$ e as 15 questões FGV únicas do PDF Est. 17 estão em [[P1 - Estatística#Séries Temporais]]; números-índice em [[P1 - Estatística#Números Índices]].
