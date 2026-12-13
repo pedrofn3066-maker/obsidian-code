@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/12
+
+> [!question]- 13/12/2026 · P2 - Fluência de Dados CD · estratificado preserva a proporção das classes (análise enxuta do lote SM2 da /simulado)
+> **Explicação do Tutor:**
+> ==Holdout== = uma divisão p/(1−p). ==K-fold== = k dobras disjuntas, cada uma valida uma vez. ==Estratificado== = cada dobra com a mesma proporção de classes. ==Bootstrap== = sorteio com reposição.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] — `MATERIAS/P2 - Fluência de Dados CD.md:1191` (a nota não traz a versão estratificada) · TEC 102398442 Q20 (FGV DATAPREV 2024, adaptada)
+
 ### 06/12
 
 > [!question]- 06/12/2026 · P2 - Fluência de Dados CD · Naive Bayes calcula P(atributo|classe) para cada atributo isoladamente (independência condicional) e escolhe a classe mais provável (análise enxuta do lote R4 da /revisao)

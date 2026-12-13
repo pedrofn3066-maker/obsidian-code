@@ -25,6 +25,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/12
+
+> [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/12 18:31 · Fluência de Dados CD · Treino de validação cruzada k-fold pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — estratificado preserva a proporção das classes
+> > Uma equipe de ciência de dados da Receita vai avaliar um modelo de classificação de contribuintes de alto risco usando validação cruzada com *k* conjuntos (*k-fold*). Uma característica desse método é que ele
+> >
+> > (A) <mark style="background:#affad1">em sua versão estratificada, mantém em cada subconjunto, mutuamente exclusivo, a proporção de exemplos de cada classe.</mark>
+> > (B) divide os registros, uma única vez e ao acaso, em treino e teste nas proporções p e (1 − p).
+> > (C) gera subconjuntos com interseção não vazia, usados a cada rodada ao mesmo tempo como treino e teste.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">penaliza o conjunto de treino com *k* sorteios aleatórios para equilibrá-lo frente ao conjunto de teste.</mark>
+> > (E) monta o conjunto de treino a partir de N sorteios com reposição sobre os dados originais.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O k-fold divide os dados em ==k dobras mutuamente exclusivas==; em cada rodada, uma valida e as outras treinam. Na versão ==estratificada==, cada dobra mantém a <span class="g-cond">proporção de cada classe</span> da base inteira (útil em base desbalanceada, como contribuinte de alto risco). **(D)** não existe: o k-fold não "penaliza" nem sorteia o treino. **(B)** é o holdout; **(E)** é o bootstrap; **(C)** erra porque as dobras não se sobrepõem. Reincidência: você marcou D nesta mesma questão no TEC.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Distrator com jargão ("penaliza", "k sorteios") que soa técnico e não descreve método nenhum.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados CD.md:1191` (a nota não traz a versão estratificada) · TEC 102398442 Q20 (FGV DATAPREV 2024, adaptada)
+
 ### 06/12
 
 > [!calendar]- 📅 06/12/2026 (1 dúvida · clique para expandir)

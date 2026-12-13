@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 5
+erros_heading: 6
 ---
 # RMSE = raiz da média dos erros ao quadrado
 

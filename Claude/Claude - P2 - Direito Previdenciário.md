@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/12
+
+> [!question]- 13/12/2026 · P2 - Direito Previdenciário · segurado obrigatório; recolhimento pode ser da fonte pagadora, sem teto obrigatório (análise enxuta do lote SM1 da /simulado)
+> **Explicação do Tutor:**
+> Empresário = ==contribuinte individual== = segurado obrigatório. Base = remuneração auferida, ==limitada== ao teto (não fixada nele). Serviço a empresa: a ==contratante desconta e recolhe== até o dia 20 do mês seguinte (Lei 10.666, art. 4º).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] — `MATERIAS/P2 - Direito Previdenciário.md:1215-1216` · Lei 8.212/91, art. 12, V, "f"; Lei 10.666/03, art. 4º
+
 ### 11/12
 
 > [!question]- 11/12/2026 · P2 - Direito Previdenciário · capital estrangeiro na saúde só nos casos previstos em lei (análise enxuta do lote P1 da /slot S2)

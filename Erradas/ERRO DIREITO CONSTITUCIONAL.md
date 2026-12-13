@@ -29,6 +29,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/12
+
+> [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/12 18:31 · Direito Constitucional · Treino de controle interno (art. 74) pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — ciência da irregularidade vai ao Tribunal de Contas, não ao Judiciário
+> > Numa auditoria interna sobre a execução de emendas parlamentares individuais destinadas à saúde, a controladoria do Estado Alfa encontrou falhas nos controles da liquidação da despesa e recomendações antigas que não tinham sido atendidas. À luz da Constituição Federal, o sistema de controle interno
+> >
+> > (A) deve atuar só de modo preventivo, sendo-lhe vedado manifestar-se sobre atos já consumados.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">apoia o controle externo e, ao tomar conhecimento de irregularidade, deve dar ciência dela ao Poder Judiciário, sob pena de responsabilidade solidária.</mark>
+> > (C) julga as contas dos responsáveis por bens e valores públicos e aplica as sanções cabíveis.
+> > (D) <mark style="background:#affad1">tem entre suas finalidades avaliar o cumprimento das metas do plano plurianual e a execução dos programas de governo, comprovar a legalidade e avaliar os resultados da gestão.</mark>
+> > (E) substitui o controle externo na análise técnica das prestações de contas das emendas de execução obrigatória.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O controle interno ==apoia o controle externo==, e quem toma conhecimento de irregularidade dá ciência ao <span class="g-comp">Tribunal de Contas</span>, sob pena de responsabilidade solidária. **(B)** começa certa (apoiar o controle externo) e troca o destinatário: Tribunal de Contas → Poder Judiciário. **(D)** repete as finalidades do art. 74: metas do PPA, execução dos programas, legalidade e resultados da gestão.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Alternativa certa na primeira metade e com o órgão trocado na segunda.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 74, § 1º
+> > > Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas da União, sob pena de responsabilidade solidária.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Sistema de Controle Interno (art. 74 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:4552` e `:4556` · CF, art. 74, I, II, IV e § 1º
+
 ### 11/12
 
 > [!calendar]- 📅 11/12/2026 (1 dúvida · clique para expandir)

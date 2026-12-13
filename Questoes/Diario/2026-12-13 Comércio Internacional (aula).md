@@ -5,9 +5,10 @@ materia: "Comércio Internacional"
 bloco: "Comércio Internacional"
 assuntos:
   - "Teoria das Vantagens Comparativas (David Ricardo): custo de oportunidade, produtividade relativa × salário relativo e limites"
+  - "Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos"
 slot:
-total: 1
-acertos: 1
+total: 2
+acertos: 2
 tempo_min:
 erro_tipo:
 banca: FGV

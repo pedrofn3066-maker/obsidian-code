@@ -26,6 +26,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/12
+
+> [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/12 18:02 · Estatística · Treino de probabilidade com combinação pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — pelo menos 2 = exatamente 2 + exatamente 3
+> > Uma equipe de fiscalização é formada por cinco auditores e três auditoras. Para uma diligência, serão sorteadas três pessoas dessa equipe. A probabilidade de o grupo sorteado ter **pelo menos duas auditoras** é igual a
+> >
+> > (A) 15/56
+> > (B) 3/8
+> > (C) 1/2
+> > (D) <mark style="background:#affad1">2/7</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">5/14</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > "Pelo menos duas" = ==exatamente 2 + exatamente 3==, cada caso contado por combinação. Total: C(8,3) = <span class="g-num">56</span>. Duas auditoras e um auditor: C(3,2)·C(5,1) = 3·5 = 15. Três auditoras: C(3,3) = 1. Favoráveis = 16 → 16/56 = **2/7**. **(A)** 15/56 esquece o caso das 3 auditoras.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Pelo menos" soma todos os casos a partir do mínimo; 15/56 é só o "exatamente 2".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Cálculo de Probabilidades Usando Análise Combinatória]]
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:1271` · TEC 108013227 Q10 (FCC Pref SP 2025, adaptada)
+
 ### 12/12
 
 > [!calendar]- 📅 12/12/2026 (1 dúvida · clique para expandir)

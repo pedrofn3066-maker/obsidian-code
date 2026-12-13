@@ -6,9 +6,10 @@ bloco: "Cont. Avançada e de Custos"
 assuntos:
   - "- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);"
   - "Mecânica dos Tributos sobre Compras e Vendas"
+  - "- Escrituração, Balancete, Atos e Fatos;"
 slot:
-total: 2
-acertos: 2
+total: 3
+acertos: 3
 tempo_min:
 erro_tipo:
 banca: FGV

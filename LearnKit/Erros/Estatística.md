@@ -12,6 +12,15 @@ O | (D) erro do tipo II, porque rejeitou a hipótese nula sendo ela verdadeira. 
 O | (E) nenhum erro, porque "não rejeitar H0" e "aceitar H0" são a mesma coisa. |
 I | Você marcou C; gabarito B. O erro **não é nomeado pelo que "deveria ter sido feito"**, e sim pelo par (decisão tomada + estado real). Decisão: não rejeitar H0. Estado real: H0 é falsa. Esse cruzamento é o **erro tipo II (β)**. A letra C parece certa porque "a hipótese era falsa e ele deveria rejeitar" é verdade em conteúdo, mas o nome do erro continua sendo tipo II — renomear não muda o canto da tabela. Fonte: `MATERIAS/P1 - Estatística.md:621`; PDF-fonte não localizado, baseado só na nota.. [[P1 - Estatística#Testes de Hipóteses]] |
 
+T | 19/11 16:11 · favoráveis e possíveis contados do mesmo jeito |
+MCQ | Uma urna tem 4 bolas brancas e 2 pretas, e retiram-se 2 bolas de uma só vez. A probabilidade de as duas serem brancas é dada por |
+A | (A) C(4,2) / C(6,2) |
+O | (B) A(4,2) / C(6,2) |
+O | (C) (4/6) × (4/6) |
+O | (D) C(4,2) / A(6,2) |
+O | (E) 4/6 + 3/5 |
+I | Você marcou B; gabarito A. Numerador e denominador têm de ser contados do mesmo jeito. Tirar "de uma vez" não tem ordem, então os dois vão por combinação: C(4,2) / C(6,2) = 6/15 = 2/5. A marcada põe arranjo (com ordem, 12) em cima e combinação (sem ordem, 15) embaixo: dá 12/15, mais que o dobro do certo. Conferência em cascata: 4/6 × 3/5 = 2/5. Fonte: P1 - Estatística:906. [[P1 - Estatística#Cálculo de Probabilidades Usando Análise Combinatória]] |
+
 ^learnkit-413170740
 T | 19/11 16:11 · excludentes com probabilidade positiva são dependentes |
 MCQ | A e B são mutuamente excludentes, com P(A) = 0,2 e P(B) = 0,5. Então |
@@ -51,3 +60,12 @@ O | (B) a distribuição Exponencial prevê o valor total de ICMS mensal, pois a
 O | (D) o intervalo entre R$ 60.000 e R$ 100.000 cobre, pela regra empírica da normal, aproximadamente 68% de todas as operações fiscais. |
 O | (E) a probabilidade de encontrar a primeira declaração irregular após a 10ª tentativa é calculada pela Binomial (n = 10, p = 0,02). |
 I | Você marcou D; gabarito C. Causa: chute. Pela regra empírica da normal, 68% estão em μ ± 1σ (R$ 70.000 a R$ 90.000), 95% em μ ± 2σ (R$ 60.000 a R$ 100.000) e 99,7% em μ ± 3σ (R$ 50.000 a R$ 110.000). A alternativa (D) erra ao atribuir 68% ao intervalo de ±2σ. A correta é (C): com n = 500 grande e p = 0,02 pequeno, a Binomial aproxima-se por Poisson com λ = n·p = 10. Fonte: MATERIAS/P1 - Estatística.md:1137-1141; 108833083:Q104 (FCC 2026 SEFAZ-MT). [[P1 - Estatística#Distribuições Contínuas]] |
+
+T | 13/12 18:02 · pelo menos 2 = exatamente 2 + exatamente 3 |
+MCQ | Uma equipe de fiscalização é formada por cinco auditores e três auditoras. Para uma diligência, serão sorteadas três pessoas dessa equipe. A probabilidade de o grupo sorteado ter **pelo menos duas auditoras** é igual a |
+A | (D) 2/7 |
+O | (A) 15/56 |
+O | (B) 3/8 |
+O | (C) 1/2 |
+O | (E) 5/14 |
+I | Você marcou E; gabarito D. Causa: chute. "Pelo menos duas" = exatamente 2 + exatamente 3, cada caso contado por combinação. Total: C(8,3) = 56. Duas auditoras e um auditor: C(3,2)·C(5,1) = 3·5 = 15. Três auditoras: C(3,3) = 1. Favoráveis = 16 → 16/56 = **2/7**. **(A)** 15/56 esquece o caso das 3 auditoras. Fonte: `MATERIAS/P1 - Estatística.md:1271` · TEC 108013227 Q10 (FCC Pref SP 2025, adaptada). [[P1 - Estatística#Cálculo de Probabilidades Usando Análise Combinatória]] |

@@ -20,6 +20,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/12
+
+> [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/12 18:02 · Direito Previdenciário · Treino de empresário como contribuinte individual pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — segurado obrigatório; recolhimento pode ser da fonte pagadora, sem teto obrigatório
+> > Larissa é empresária, titular de uma rede de escolas de idiomas, e às vezes presta consultoria pedagógica a outras empresas. Ela procura orientação para regularizar seus recolhimentos previdenciários. Diante dessa situação hipotética, assinale a afirmativa **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Por ser empresária, Larissa é contribuinte individual e deve recolher todo mês, necessariamente, sobre o limite máximo do salário de contribuição.</mark>
+> > (B) <mark style="background:#affad1">Como exerce atividade remunerada, Larissa é segurada obrigatória do RGPS e, conforme a forma de atuação, o recolhimento das suas contribuições pode caber à fonte pagadora.</mark>
+> > (C) Sem vínculo empregatício, Larissa é segurada facultativa e pode recolher sobre qualquer valor entre os limites mínimo e máximo do salário de contribuição.
+> > (D) Larissa é trabalhadora autônoma na modalidade empresária, e sua contribuição é opcional, salvo se ela se formalizar como microempreendedora individual.
+> > (E) Larissa é trabalhadora avulsa, e o recolhimento mensal cabe a ela própria, variando conforme a remuneração obtida no mês.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem exerce atividade remunerada é ==segurado obrigatório==; o empresário é contribuinte individual. Quando presta serviço a empresa, a <span class="g-comp">empresa contratante</span> desconta e recolhe a contribuição dele (Lei 10.666, art. 4º). **(A)** acerta a classificação, mas inventa a base: o CI contribui sobre a remuneração auferida, até o teto, e não <span class="g-cond">necessariamente sobre o teto</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa começa certa (contribuinte individual) e erra no advérbio "necessariamente" sobre o teto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:1215-1216` · Lei 8.212/91, art. 12, V, "f"; Lei 10.666/03, art. 4º
+
 ### 11/12
 
 > [!calendar]- 📅 11/12/2026 (9 dúvidas · clique para expandir)

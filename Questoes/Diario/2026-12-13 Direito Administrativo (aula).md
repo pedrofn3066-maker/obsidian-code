@@ -6,9 +6,11 @@ bloco: "Const./Adm./Civil/Penal"
 assuntos:
   - "Formalização dos contratos (arts. 89 a 95)"
   - "Contratação direta (arts. 72 a 75)"
+  - "LGPD - Poder Público (arts. 23 a 32)"
+  - "Definições (art. 6º)"
 slot:
-total: 2
-acertos: 1
+total: 4
+acertos: 3
 tempo_min:
 erro_tipo: desconhecimento
 banca: FGV

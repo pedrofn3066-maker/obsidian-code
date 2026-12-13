@@ -30,6 +30,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/12
+
+> [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/12 18:02 · Auditoria · Treino de objetivos da auditoria das contas de resultado pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — empréstimos e estoques são contas patrimoniais
+> > A equipe que audita as demonstrações da Cia. Gama está montando o programa de trabalho para as **contas de resultado**. Foram propostos os objetivos: I. Verificar se as obrigações de empréstimos e financiamentos foram autorizadas e se estão classificadas e descritas adequadamente. II. Buscar indícios de fraudes, desvios, sonegação, apropriações ou outros delitos contra o patrimônio da entidade, de propósito ou por falha nos controles. III. Determinar a forma correta de apresentação dos estoques. IV. Determinar se todas as receitas, custos e despesas atribuídos ao período estão devidamente comprovados e contabilizados. São objetivos próprios da auditoria das contas de resultado **apenas**
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I e II.</mark>
+> > (B) I, III e IV.
+> > (C) II e III.
+> > (D) <mark style="background:#affad1">II e IV.</mark>
+> > (E) III e IV.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Separe pela ==conta==, não pelo verbo: empréstimos e financiamentos (I) e estoques (III) são <span class="g-cond">contas patrimoniais</span>, com testes próprios. Nas contas de resultado o objetivo é ver se receitas, custos e despesas do período estão comprovados e contabilizados (IV), e o objetivo maior é a busca de indícios de fraude contra o patrimônio (II). **(A)** trocou o IV pelo I: o verbo "verificar" × "determinar" não decide nada.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Filtrar pelo verbo do item; a banca muda o verbo à vontade, o que decide é a conta testada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Auditoria das contas de resultado — objetivos]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:2537` · TEC 108373792 Q7 (FCC Pref J. Guararapes 2024, adaptada)
+
 ### 09/12
 
 > [!calendar]- 📅 09/12/2026 (1 dúvida · clique para expandir)

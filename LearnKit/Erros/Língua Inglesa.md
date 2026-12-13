@@ -74,3 +74,12 @@ O | (C) tributável · política · abrangente |
 O | (D) desgastante · apólice · compreensiva |
 O | (E) cansativo · polícia · abrangente |
 I | Você marcou C; gabarito B. Causa: não sabia. Em contexto de esforço (seca, estação difícil), taxing é adjetivo: árduo, exaustivo, desgastante. Não tem nada a ver com tributo. Você acertou policy (política) e comprehensive (abrangente), mas caiu no cognato de tax. A C troca só a primeira palavra. Fonte: MATERIAS/P1 - Língua Inglesa.md:246 (EPE 2024). [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] |
+
+T | 13/12 18:02 · garner = celeiro, armazenar grãos |
+MCQ | In the sentence "Evolutionary moral psychologists point the way to *garnering* broader support for fiscal policies", the word "garnering" originally comes from the notion of |
+A | (B) storing grain. |
+O | (A) making garlands. |
+O | (C) renting garrets. |
+O | (D) cutting garnets. |
+O | (E) stationing garrisons. |
+I | Você marcou A; gabarito B. Causa: chute. *Garner* é celeiro: o verbo nasce de armazenar grãos e daí passa a juntar, obter (*garnering support* = angariar apoio). **(A)** *garland* é guirlanda: só a grafia parecida. A FGV montou todas as alternativas com palavras em *gar-* para testar léxico real, não semelhança visual. Fonte: `MATERIAS/P1 - Língua Inglesa.md:828` e `:832` · FGV 2023 RFB (Gerais) Q12. [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] |

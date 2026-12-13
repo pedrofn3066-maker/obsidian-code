@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/12
+
+> [!question]- 13/12/2026 · P1 - Auditoria · empréstimos e estoques são contas patrimoniais (análise enxuta do lote SM1 da /simulado)
+> **Explicação do Tutor:**
+> Contas de ==resultado== (receitas, custos, despesas): comprovação e contabilização no período, diferimento correto, confronto com a receita, uniformidade, classificação e notas; objetivo maior = ==detectar fraudes== contra o patrimônio. Empréstimos e estoques são ==patrimoniais==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Auditoria das contas de resultado — objetivos]] — `MATERIAS/P1 - Auditoria.md:2537` · TEC 108373792 Q7 (FCC Pref J. Guararapes 2024, adaptada)
+
 ### 09/12
 
 > [!question]- 09/12/2026 · P1 - Auditoria · independente não busca achar todas as fraudes (análise enxuta do lote P3 da /slot S4)

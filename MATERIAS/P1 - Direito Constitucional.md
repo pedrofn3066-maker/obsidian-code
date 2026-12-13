@@ -4553,7 +4553,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > II - comprovar a legalidade e avaliar os resultados, quanto à eficácia e eficiência, da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da administração federal, bem como da aplicação de recursos públicos por entidades de direito privado;
 > III - exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres da União;
 > IV - apoiar o controle externo no exercício de sua missão institucional.
-> § 1º Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas da União, sob pena de responsabilidade solidária.
+> § 1º Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, <mark style="background:rgba(255,0,0,0.25)">dela darão ciência ao Tribunal de Contas da União</mark>, sob pena de responsabilidade solidária.
 > § 2º Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas da União.
 
 > [!tip]- Lupa: por que "de forma integrada" e a responsabilidade solidária do § 1º

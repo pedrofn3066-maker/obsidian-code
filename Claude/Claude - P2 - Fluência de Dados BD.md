@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/12
+
+> [!question]- 13/12/2026 · P2 - Fluência de Dados BD · cliente instala VM e SO = IaaS, não PaaS (análise enxuta do lote SM2 da /simulado)
+> **Explicação do Tutor:**
+> Pergunta-chave: ==quem instala o sistema operacional?== Cliente → ==IaaS==. Provedor (cliente só sobe o código) → ==PaaS==. Provedor entrega o programa pronto → ==SaaS==. DaaS e CaaS do jeito da questão são distratores.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Modelo | O provedor cuida | O cliente cuida |
+> > | --- | --- | --- |
+> > | IaaS | hardware, rede, energia, virtualização | VM, SO, middleware, aplicação, dados |
+> > | PaaS | tudo do IaaS + SO e runtime | aplicação e dados |
+> > | SaaS | tudo | só uso e configuração de usuários |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]] — `MATERIAS/P2 - Fluência de Dados BD.md:1113` · TEC 102392047 Q23 (FGV TCE-PA 2024, adaptada)
+
 ### 07/12
 
 > [!question]- 07/12/2026 · P2 - Fluência de Dados BD · no arquivo tradicional a estrutura fica embutida no programa; controle de concorrência é do SGBD (análise enxuta do lote R4 da /revisao)

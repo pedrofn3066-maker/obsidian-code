@@ -134,3 +134,12 @@ O | (B) regras de associação, para prever a probabilidade de improcedência. |
 O | (C) classificação, para agrupar processos por conteúdo sem categorias predefinidas. |
 O | (D) regras de associação, para achar crimes cometidos em conjunto, com o objetivo de prever o resultado de um julgamento. |
 I | Você marcou D; gabarito E. Causa: desatenção. Regras de associação descobrem relações frequentes entre itens (crimes que andam juntos) e são tarefa não supervisionada: não preveem o resultado de um caso. **(D)** começa certa e estraga no fim, com o objetivo de **prever** o julgamento. **(E)** é a certa: clusterização forma grupos por similaridade, sem rótulos prévios, e revela relações novas. (C) erra porque classificação exige categorias predefinidas (rótulo). Fonte: `MATERIAS/P2 - Fluência de Dados CD.md:697` e `:565` · Questoes/Cadernos 108835908:Q146 (FCC MPE-PI 2025). [[P2 - Fluência de Dados CD#Regras de Associação: Apriori e FP-Growth]] |
+
+T | 13/12 18:31 · estratificado preserva a proporção das classes |
+MCQ | Uma equipe de ciência de dados da Receita vai avaliar um modelo de classificação de contribuintes de alto risco usando validação cruzada com *k* conjuntos (*k-fold*). Uma característica desse método é que ele |
+A | (A) em sua versão estratificada, mantém em cada subconjunto, mutuamente exclusivo, a proporção de exemplos de cada classe. |
+O | (B) divide os registros, uma única vez e ao acaso, em treino e teste nas proporções p e (1 − p). |
+O | (C) gera subconjuntos com interseção não vazia, usados a cada rodada ao mesmo tempo como treino e teste. |
+O | (D) penaliza o conjunto de treino com *k* sorteios aleatórios para equilibrá-lo frente ao conjunto de teste. |
+O | (E) monta o conjunto de treino a partir de N sorteios com reposição sobre os dados originais. |
+I | Você marcou D; gabarito A. Causa: chute. O k-fold divide os dados em k dobras mutuamente exclusivas; em cada rodada, uma valida e as outras treinam. Na versão estratificada, cada dobra mantém a proporção de cada classe da base inteira (útil em base desbalanceada, como contribuinte de alto risco). **(D)** não existe: o k-fold não "penaliza" nem sorteia o treino. **(B)** é o holdout; **(E)** é o bootstrap; **(C)** erra porque as dobras não se sobrepõem. Reincidência: você marcou D nesta mesma questão no TEC. Fonte: `MATERIAS/P2 - Fluência de Dados CD.md:1191` (a nota não traz a versão estratificada) · TEC 102398442 Q20 (FGV DATAPREV 2024, adaptada). [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] |

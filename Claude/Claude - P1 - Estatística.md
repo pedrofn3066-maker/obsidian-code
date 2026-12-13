@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/12
+
+> [!question]- 13/12/2026 · P1 - Estatística · pelo menos 2 = exatamente 2 + exatamente 3 (análise enxuta do lote SM1 da /simulado)
+> **Explicação do Tutor:**
+> Probabilidade sem reposição = ==C(favoráveis)/C(total)==. "Pelo menos k" = soma de exatamente k, k+1… até o máximo (ou 1 − complementar). Aqui: (C(3,2)·5 + 1)/C(8,3) = 16/56 = 2/7.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Cálculo de Probabilidades Usando Análise Combinatória]] — `MATERIAS/P1 - Estatística.md:1271` · TEC 108013227 Q10 (FCC Pref SP 2025, adaptada)
+
 ### 12/12
 
 > [!question]- 12/12/2026 · P1 - Estatística · potência = 1-β, não β (análise enxuta do lote R2 da /revisao)

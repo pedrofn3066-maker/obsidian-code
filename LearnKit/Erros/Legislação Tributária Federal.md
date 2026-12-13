@@ -147,3 +147,12 @@ O | (B) Rendimentos e ganho na venda das cotas são tributados. |
 O | (C) Os rendimentos são tributados; o ganho na venda é isento até R$ 20.000,00 de alienações no mês. |
 O | (E) Os rendimentos são isentos mesmo que as cotas não sejam negociadas em bolsa ou balcão organizado. |
 I | Você marcou C; gabarito D. Causa: desatenção. No FII a isenção é só do rendimento distribuído (cotas negociadas exclusivamente em bolsa ou balcão organizado, com os requisitos de cotistas). O ganho na alienação das cotas continua tributado. A C inverteu os dois lados e trouxe o limite de R$ 20 mil, que é das ações no mercado à vista e do ouro, não do FII. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:1944 (Lei 11.033/2004, art. 3º, III; RIR/2018, art. 35, V, d). [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |
+
+T | 13/12 18:02 · sindicato e condomínio não pagam PIS-faturamento |
+MCQ | Avalie se os entes abaixo são (S) ou não são (N) contribuintes da Contribuição para o PIS/Pasep **incidente sobre a receita ou o faturamento**, ao exercerem suas atividades típicas: 1. Serviço Social do Comércio (Sesc). 2. Sindicato dos Trabalhadores Metalúrgicos do Município Ômega. 3. Condomínio de um edifício residencial. A classificação correta é |
+A | (E) 1 – N; 2 – N; 3 – N. |
+O | (A) 1 – S; 2 – S; 3 – S. |
+O | (B) 1 – N; 2 – S; 3 – N. |
+O | (C) 1 – S; 2 – N; 3 – S. |
+O | (D) 1 – N; 2 – S; 3 – S. |
+I | Você marcou D; gabarito E. Causa: chute. As 10 entidades da lista da MP 2.158-35 não pagam PIS sobre a receita: pagam sobre a folha (1%). Estão na lista os sindicatos, federações e confederações, os serviços sociais autônomos (Sistema S) e os condomínios de proprietários de imóveis residenciais ou comerciais. **(D)** acertou o Sesc, mas tratou sindicato e condomínio como contribuintes do PIS-faturamento. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:8027` · MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, art. 8º. [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |

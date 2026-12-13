@@ -20,7 +20,7 @@ tags:
 
 ### 13/12
 
-> [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 13/12/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 13/12 16:30 · Legislação Tributária Federal · Treino de isenções do IRPF no mercado financeiro pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — FII: rendimento isento, ganho na venda das cotas tributado
 > > (estilo FGV) Joana, pessoa física, detém cotas de um FII negociadas exclusivamente em bolsa e cumpre os requisitos legais da isenção. No ano, recebeu rendimentos mensais distribuídos pelo fundo e vendeu parte das cotas com lucro. Assinale a afirmativa correta.
 > >
@@ -41,6 +41,27 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]
 > > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:1944 (Lei 11.033/2004, art. 3º, III; RIR/2018, art. 35, V, d)
+>
+> > [!question]- 13/12 18:02 · Legislação Tributária Federal · Treino de PIS sobre a folha pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — sindicato e condomínio não pagam PIS-faturamento
+> > Avalie se os entes abaixo são (S) ou não são (N) contribuintes da Contribuição para o PIS/Pasep **incidente sobre a receita ou o faturamento**, ao exercerem suas atividades típicas: 1. Serviço Social do Comércio (Sesc). 2. Sindicato dos Trabalhadores Metalúrgicos do Município Ômega. 3. Condomínio de um edifício residencial. A classificação correta é
+> >
+> > (A) 1 – S; 2 – S; 3 – S.
+> > (B) 1 – N; 2 – S; 3 – N.
+> > (C) 1 – S; 2 – N; 3 – S.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">1 – N; 2 – S; 3 – S.</mark>
+> > (E) <mark style="background:#affad1">1 – N; 2 – N; 3 – N.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > As 10 entidades da lista da MP 2.158-35 ==não pagam PIS sobre a receita: pagam sobre a folha== (<span class="g-num">1%</span>). Estão na lista os <span class="g-cond">sindicatos, federações e confederações</span>, os serviços sociais autônomos (Sistema S) e os condomínios de proprietários de imóveis residenciais ou comerciais. **(D)** acertou o Sesc, mas tratou sindicato e condomínio como contribuintes do PIS-faturamento.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Sindicato e condomínio têm receita, mas a lei os põe no PIS-folha; é a Q39 da AFRFB 2023.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:8027` · MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, art. 8º
 
 ### 12/12
 

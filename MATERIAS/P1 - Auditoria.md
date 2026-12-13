@@ -2534,7 +2534,7 @@ Além disso, a companhia deve analisar **periodicamente** a recuperação dos va
 
 ### Auditoria das contas de resultado — objetivos
 
-- determinar se todas as receitas, custos e despesas atribuídos ao período estão devidamente comprovados e contabilizados;
+- determinar se todas as receitas, custos e despesas <mark style="background:rgba(255,0,0,0.25)">atribuídos ao período estão devidamente comprovados e contabilizados</mark>;
 - determinar se as que não são do período, ou que beneficiem exercícios futuros, estão corretamente diferidas;
 - determinar se custos e despesas estão corretamente contrapostos às receitas devidas *(TEC, p. 12)*;
 - determinar se estão contabilizadas de acordo com os princípios de contabilidade, em bases uniformes;

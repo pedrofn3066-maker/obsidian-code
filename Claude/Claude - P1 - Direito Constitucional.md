@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/12
+
+> [!question]- 13/12/2026 · P1 - Direito Constitucional · ciência da irregularidade vai ao Tribunal de Contas, não ao Judiciário (análise enxuta do lote SM2 da /simulado)
+> **Explicação do Tutor:**
+> Controle interno (art. 74): avalia ==metas do PPA== e execução de programas e orçamentos, comprova legalidade e avalia resultados, controla operações de crédito e ==apoia o controle externo==. Irregularidade → ciência ao ==Tribunal de Contas==, sob responsabilidade solidária. Quem julga contas é o TC (art. 71), não o controle interno.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#- Sistema de Controle Interno (art. 74 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md:4552` e `:4556` · CF, art. 74, I, II, IV e § 1º
+
 ### 11/12
 
 > [!question]- 11/12/2026 · P1 - Direito Constitucional · Governador precisa de pertinência temática (análise enxuta do lote P1 da /slot S4)

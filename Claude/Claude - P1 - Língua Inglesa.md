@@ -17,6 +17,13 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] — MATERIAS/P1 - Língua Inglesa.md:246 (EPE 2024)
 
+> [!question]- 13/12/2026 · P1 - Língua Inglesa · garner = celeiro, armazenar grãos (análise enxuta do lote SM1 da /simulado)
+> **Explicação do Tutor:**
+> *Garner* = ==celeiro== → armazenar grãos → juntar, obter. Em *garnering broader support*, é ==angariar apoio==. Distratores em *gar-*: garland (guirlanda), garret (sótão), garnet (granada, a pedra), garrison (guarnição militar).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] — `MATERIAS/P1 - Língua Inglesa.md:828` e `:832` · FGV 2023 RFB (Gerais) Q12
+
 ### 12/12
 
 > [!question]- 12/12/2026 · P1 - Língua Inglesa · duty é imposto aduaneiro, não dívida; fine é multa (análise enxuta do lote P4 da /slot S4)

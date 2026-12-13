@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: sem retreino
 volta_em: 
-erros_heading: 3
+erros_heading: 4
 ---
 # Zona de disponibilidade: datacenters próprios, não compartilhados com outras AZs
 

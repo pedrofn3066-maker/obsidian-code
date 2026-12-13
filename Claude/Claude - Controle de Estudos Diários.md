@@ -24,9 +24,31 @@ tags:
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
 >   * **Assunto:** FII: rendimento isento, ganho na venda das cotas tributado (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** sindicato e condomínio não pagam PIS-faturamento (lote SM1 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
 > * **Matéria:** [[Claude - P1 - Língua Inglesa|P1 - Língua Inglesa]]
 >   * **Assunto:** taxing = desgastante, não tributável (lote R2 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta).
+>   * **Assunto:** garner = celeiro, armazenar grãos (lote SM1 da /simulado).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** pelo menos 2 = exatamente 2 + exatamente 3 (lote SM1 da /simulado).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** segurado obrigatório; recolhimento pode ser da fonte pagadora, sem teto obrigatório (lote SM1 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** empréstimos e estoques são contas patrimoniais (lote SM1 da /simulado).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados BD|P2 - Fluência de Dados BD]]
+>   * **Assunto:** cliente instala VM e SO = IaaS, não PaaS (lote SM2 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
+>   * **Assunto:** estratificado preserva a proporção das classes (lote SM2 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** ciência da irregularidade vai ao Tribunal de Contas, não ao Judiciário (lote SM2 da /simulado).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta).
 
 > [!calendar]- 📅 12/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]

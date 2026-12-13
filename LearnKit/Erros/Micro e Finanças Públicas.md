@@ -11,16 +11,6 @@ O | (D) somente os gastos da esfera federal, em visão macro. |
 O | (E) as despesas de cada programa de governo, de forma individualizada. |
 I | Você marcou A (chute `?`); gabarito B. Causa: chute. Os gastos têm **três graus de detalhe**. O **agregado** é a visão de longe (pessoal, transferências, juros) e mostra só o peso na renda do país. A **categoria econômica** (despesas correntes × de capital) já abre a composição e deixa ver se o governo consegue **poupar**, **investir** e o quanto os gastos são **rígidos**. A **função** mostra para onde vai o dinheiro (saúde, educação). A alternativa A descreve o grau agregado, e a C, a função. Fonte: `MATERIAS/P2 - Finanças Públicas.md:158`; PDF `.vault-meta/pdf-md/19. Déficit orçamentário e dívida p.md` (p. 4).. [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] |
 
-^learnkit-258832135
-T | 06/11 · Preço do próprio bem move ao longo da curva; não a desloca |
-MCQ | Sobre a curva de demanda, é correto afirmar: |
-A | (A) A mudança no preço das bicicletas não levará a um deslocamento da curva de demanda por bicicletas. |
-O | (B) O aumento do preço dos carros levará a um queda na demanda por motocicleta. |
-O | (C) A mudança na demanda é equivalente a um movimento ao longo da curva de demanda. |
-O | (D) Quando o preço cai, a quantidade demandada também cai. |
-O | (E) Quando a curva de demanda se desloca para a direita, a curva de oferta também se desloca para a direita. |
-I | Você marcou C; gabarito A. Mudança no preço do próprio bem altera a **quantidade demandada**: movimento ao longo da curva, sem deslocá-la. Deslocamento da curva (mudança na **demanda**) vem de renda, preço de substitutos e complementares, gostos. **(C)** troca "mudança na demanda" (deslocamento) por movimento ao longo da curva. **(B)** carro e moto são substitutos: carro mais caro **aumenta** a demanda por moto. **(D)** a relação é inversa. **(E)** demanda e oferta se deslocam por causas independentes. Fonte: cofre `MATERIAS/P1 - Micro e Finanças Públicas.md:106-133`. |
-
 ^learnkit-100336074
 T | 18/11 17:15 · limite não incentiva reduzir abaixo do padrão; com boa informação, prefere-se a taxa |
 MCQ | Ao escolher entre fixar um limite de emissão e cobrar uma taxa sobre cada unidade de poluente, assinale a **correta**. |

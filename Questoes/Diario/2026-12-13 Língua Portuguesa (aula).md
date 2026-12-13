@@ -5,9 +5,11 @@ materia: "Língua Portuguesa"
 bloco: "Língua Portuguesa"
 assuntos:
   - "Crase: obrigatória, proibida e facultativa"
+  - "Semântica; sentido próprio e figurado"
+  - "Interpretação e compreensão de texto"
 slot:
-total: 1
-acertos: 1
+total: 3
+acertos: 3
 tempo_min:
 erro_tipo:
 banca: FGV

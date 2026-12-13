@@ -21,7 +21,7 @@ tags:
 
 ### 13/12
 
-> [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 13/12/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 13/12 17:01 · Língua Inglesa · Treino de falsos cognatos pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — taxing = desgastante, não tributável
 > > (estilo FGV) Leia o trecho: "Drought conditions made the season particularly taxing for river communities, and the government's new water policy offered a comprehensive response." No contexto, as palavras em destaque significam, respectivamente:
 > >
@@ -42,6 +42,27 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]]
 > > > **Fonte:** MATERIAS/P1 - Língua Inglesa.md:246 (EPE 2024)
+>
+> > [!question]- 13/12 18:02 · Língua Inglesa · Treino de vocabulário (garnering) pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — garner = celeiro, armazenar grãos
+> > In the sentence "Evolutionary moral psychologists point the way to *garnering* broader support for fiscal policies", the word "garnering" originally comes from the notion of
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">making garlands.</mark>
+> > (B) <mark style="background:#affad1">storing grain.</mark>
+> > (C) renting garrets.
+> > (D) cutting garnets.
+> > (E) stationing garrisons.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > *Garner* é ==celeiro==: o verbo nasce de <span class="g-cond">armazenar grãos</span> e daí passa a juntar, obter (*garnering support* = angariar apoio). **(A)** *garland* é guirlanda: só a grafia parecida. A FGV montou todas as alternativas com palavras em *gar-* para testar léxico real, não semelhança visual.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Todas as alternativas começam por gar-: escolher pela forma, não pelo sentido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]]
+> > > **Fonte:** `MATERIAS/P1 - Língua Inglesa.md:828` e `:832` · FGV 2023 RFB (Gerais) Q12
 
 ### 12/12
 

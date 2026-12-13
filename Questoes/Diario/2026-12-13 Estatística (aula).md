@@ -5,8 +5,9 @@ materia: "Estatística"
 bloco: "Mat. Fin./Estat./RLM"
 assuntos:
   - "Testes de Hipóteses"
+  - "Cálculo de Probabilidades Usando Análise Combinatória"
 slot:
-total: 1
+total: 2
 acertos: 1
 tempo_min:
 erro_tipo:
@@ -18,6 +19,6 @@ obs: "Gerado de Questoes/Aula/2026-12-13.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Nenhum.
+- Cálculo de Probabilidades Usando Análise Combinatória — 0/1
 
 Log completo: [[2026-12-13]] (`Questoes/Aula/`).

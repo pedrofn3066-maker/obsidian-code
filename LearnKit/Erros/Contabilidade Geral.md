@@ -58,15 +58,6 @@ O | (D) por meio de transação sem contraprestação. |
 O | (E) em transação classificada como compra vantajosa. |
 I | Você marcou A; gabarito C. O **CPC 31, item 32**, define operação descontinuada como um componente da entidade baixado ou classificado como mantido para venda que (a) representa uma importante linha separada de negócios ou área geográfica, (b) é parte de um único plano coordenado para vendê-la, ou (c) é uma controlada adquirida exclusivamente com o objetivo da revenda. Como a Cia Amarela é **controlada** e é tratada como operação descontinuada, a hipótese que cabe é a **(c)**: foi adquirida exclusivamente para revenda. **(A)**, **(D)** e **(E)** (deságio, transação sem contraprestação, compra vantajosa) não estão entre as hipóteses do item 32. **(B)** vantagem competitiva também não é critério. Fonte: gabarito do TEC (#3869497, sem comentário) · CPC 31, item 32 (texto colado pelo Pedro) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1675-1892`, `:2619`.. [[P2 - Contabilidade Avançada e de Custos#- Ativo Não Circulante Mantido para Venda]] |
 
-T | 21/10 · Atos e fatos contábeis: permutativo × modificativo |
-MCQ | A contabilidade envolve um processo de coleta de dados e informações, seu processamento e a elaboração de relatórios contábeis. Portanto, |
-A | (D) no registro contábil, em qualquer transação, ao menos duas contas serão afetadas. |
-O | (A) o recebimento de contas a receber de clientes é um fato contábil modificativo. |
-O | (B) o aumento de capital da empresa é considerado um fato contábil permutativo. |
-O | (C) os fatos contábeis modificativos se dão entre o Ativo Circulante e o Passivo Circulante. |
-O | (E) a distribuição de lucros aos acionistas é considerada um fato contábil permutativo. |
-I | Você marcou B; gabarito D. Partidas dobradas: todo débito tem um crédito de igual valor, então toda transação afeta no mínimo duas contas. **(A)** recebimento de cliente é **permutativo** (D Caixa / C Contas a Receber; PL não muda). **(B)** aumento de capital com ativo (D Caixa / C Capital Social) sobe Ativo **e** PL: modificativo aumentativo, não permutativo. **(C)** modificativo é o que altera o **PL**, não o que liga Ativo Circulante a Passivo Circulante. **(E)** distribuição de lucros reduz o PL: não é permutativo. Fonte: TEC #3204706 · comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md` (seção Atos e fatos). [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]] |
-
 ^learnkit-698219698
 T | 26/10 · Destinação do resultado e cálculo do Patrimônio Líquido final |
 MCQ | TEC #3553917. Para responder à questão abaixo, utilize as informações a seguir:

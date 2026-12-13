@@ -25,6 +25,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/12
+
+> [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/12 18:31 · Fluência de Dados BD · Treino de modelos de serviço em nuvem pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — cliente instala VM e SO = IaaS, não PaaS
+> > A Secretaria de Fazenda do Estado Alfa migrou seu sistema de processos administrativos do datacenter próprio para um provedor de nuvem. Depois da migração, a equipe de TI deixou de cuidar de servidores físicos, armazenamento, rede, energia e refrigeração. Continuou responsável, porém, por criar as máquinas virtuais, instalar e atualizar os sistemas operacionais, configurar o software e gerenciar as permissões de usuários. O modelo de serviço contratado foi
+> >
+> > (A) SaaS (Software as a Service).
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">PaaS (Platform as a Service).</mark>
+> > (C) DaaS (Datacenter as a Service).
+> > (D) <mark style="background:#affad1">IaaS (Infrastructure as a Service).</mark>
+> > (E) CaaS (Computer as a Service).
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Quem decide é ==a linha da responsabilidade==: se o cliente ainda <span class="g-comp">cria as máquinas virtuais e instala o sistema operacional</span>, o provedor só entrega infraestrutura → **IaaS**. No **PaaS** o provedor já entrega o SO e o ambiente de execução; o cliente cuida só da aplicação e dos dados. **(B)** subiu um degrau a mais do que o caso permite. Reincidência: você marcou PaaS nesta mesma questão no TEC.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Modelo | O provedor cuida | O cliente cuida |
+> > > | --- | --- | --- |
+> > > | IaaS | hardware, rede, energia, virtualização | VM, SO, middleware, aplicação, dados |
+> > > | PaaS | tudo do IaaS + SO e runtime | aplicação e dados |
+> > > | SaaS | tudo | só uso e configuração de usuários |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ver "software" e "configuração" e pular para PaaS; o que define é quem instala o SO.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados BD.md:1113` · TEC 102392047 Q23 (FGV TCE-PA 2024, adaptada)
+
 ### 07/12
 
 > [!calendar]- 📅 07/12/2026 (1 dúvida · clique para expandir)
