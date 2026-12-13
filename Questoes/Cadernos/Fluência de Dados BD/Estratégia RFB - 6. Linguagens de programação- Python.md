@@ -1,0 +1,222 @@
+---
+tipo: caderno-estrategia
+data: 2026-12-13
+idCaderno: 967661763
+caderno: "Estratégia RFB · 6. Linguagens de programação- Python"
+materia: Fluência de Dados BD
+questoes: 3
+banca: "FGV"
+bancas: {"FGV": 3}
+ano_min: 2018
+ano_max: 2024
+fiscal_pct: 0
+fonte: "inbox/RFB/Fluencia-Dados/md/6. Linguagens de programação- Python.md"
+pontos: "[[Questoes/Cadernos/Fluência de Dados BD/Estratégia RFB - 6. Linguagens de programação- Python]]"
+---
+# Caderno — Estratégia RFB · 6. Linguagens de programação- Python
+
+Questões FGV do PDF do curso (`inbox/RFB/Fluencia-Dados/md/6. Linguagens de programação- Python.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
+
+Questões: 3. No mapa de headings: 2.
+
+## Características, sintaxe e operadores (2)
+
+### Q1 · #4001640634 · FGV Programa de Residência - Tecnologia da Informação (TJ RJ) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado do Rio de Janeiro* · p. 17
+
+Avalie se, no contexto da lógica de programação, as etapas para o desenvolvimento de um programa a seguir estão
+corretamente descritas:
+
+(  ) Estuda-se o enunciado do problema para definir os dados de entrada, o processamento e os dados de saída.
+
+(  ) Usa-se fluxogramas ou português estruturado para descrever o problema com suas soluções.
+
+(  ) O algoritmo é transformado em códigos da linguagem de programação escolhida para se trabalhar.
+
+Está correto o que se afirma em
+
+- **A)** I, II e III. ✅
+- **B)** I e III, apenas.
+- **C)** II e III, apenas.
+- **D)** I e II, apenas.
+- **E)** I, apenas.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (I) Correto. Compreender o problema e identificar as entradas, o processamento e as saídas é a primeira etapa na
+> construção de um programa;
+>
+> (II) Correto. A utilização de representações como fluxogramas ou pseudocódigo (como o português estruturado) é
+> comum na fase de elaboração do algoritmo;
+>
+> (III) Correto. Após a definição do algoritmo, ele é codificado na linguagem de programação escolhida para ser
+> executado pelo computador
+> 
+> Para assistir ao vídeo correspondente, acesse o LDI.
+> 
+> Para assistir ao vídeo correspondente, acesse o LDI.
+> 6. Linguagens de programação Python
+>
+>
+> (Letra A).
+> #VamosPraticar#
+> (IBADE / Prefeitura de Jaru-RO – 2024 – Item II)
+> Fluxogramas
+> são
+> representações
+> gráficas
+> de
+> algoritmos,
+> utilizando
+> símbolos
+> padronizados para denotar diferentes tipos de instruções ou operações (como processos,
+> decisões, entrada/saída de dados, entre outros).
+> Comentários: fluxogramas utilizam símbolos gráficos padronizados para representar
+> visualmente a sequência de ações de um algoritmo, facilitando a compreensão de
+> processos como decisões, entradas/saídas e operações (Correto).
+> #VamosPraticar#
+> Cada uma dessas formas tem seu lugar no aprendizado. E, com o tempo, você vai transitar
+> entre todas elas com naturalidade. Fechado? Então agora já podemos estudar o Python...
+> 6.2 Python - Conceitos Básicos
+> Noções de Python
+> Conceitos Básicos
+> INCIDÊNCIA EM PROVA: ALTA
+> 6. Linguagens de programação Python
+>
+> Antes de iniciar a aula, é importante mencionar que vários exemplos dessa aula foram retirados
+> ou inspirados em exemplos do W3Tutorials (www.w3schools.com/python). Não fizemos isso
+> porque somos preguiçosos, mas por dois motivos: (1) os exemplos são excelentes; (2) essa é
+> uma das fontes de inspiração das bancas. Além disso, eu sugiro que vocês tenham sempre
+> aberta uma janela com um interpretador online para que vocês possam testar o que veremos.
+> Recomendo esse:
+> HTTPS://WWW.PROGRAMIZ.COM/PYTHON-PROGRAMMING/ONLINE-COMPILER/
+> BASTA ESCREVER O CÓDIGO NA ESQUERDA, CLICAR EM RUN E VISUALIZAR O
+> RESULTADO NA DIREITA
+> O que é Python? Python é uma linguagem de programação de alto nível, interpretada,
+> multiparadigma e case-sensitive sendo bastante utilizada para desenvolvimento web, criação de
+> fluxos de trabalho, conexão com bancos de dados, resolução de problemas matemáticos,
+> prototipação de software, entre outros. Eu sei, eu sei que você tomou aquele susto, mas relaxa
+> que nós vamos entender cada um desses conceitos. Não é tão difícil quanto parece...
+> […]
+
+### Q2 · #61985368 · FGV Analista - Administrador de Redes (MP AL) 2018 · sem resposta
+
+*Ministério Público do Estado de Alagoas* · p. 27
+
+Considere os seguintes operadores:
+
+ Exponenciação
+ Comparação de igualdade
+ Módulo (resto da divisão)
+
+Assinale a lista dos símbolos que, respectivamente, representam esses operadores no Python.
+
+- **A)** ^ == mod
+- **B)** ** == % ✅
+- **C)** ** = %
+- **D)** ** = mod
+- **E)** ^ = mod
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Exponenciação é representado por **; Comparação de Igualdade é representado por == e Módulo (Resto da Divisão) é
+> representado por % (Letra B).
+> SÍMBOLO
+> OPERADORES DE ASSOCIAÇÃO
+> EXEMPLO
+> IN
+> Retorna Verdadeiro se o conjunto de valores
+> estiver presente no objeto
+> x = [“Flamengo”, “Vasco”]
+> y = “Botafogo” in x
+> print(y)
+> retornará
+> Falso
+> porque
+> Botafogo não está na lista.
+> NOT IN
+> Retorna Verdadeiro se o conjunto de valores
+> não estiver presente no objeto
+> x = [“Flamengo”, “Vasco”]
+> y = “Flamengo” not in x
+> print(y)
+> retornará
+> Falso
+> porque
+> Flamengo está na lista.
+> 6. Linguagens de programação Python
+
+## (sem heading) (1)
+
+### Q3 · #188109322 · FGV Analista Legislativo - Especialidade: Tecnologia da Informação - Análise e Desenvolvimento de Sistemas (ALE-RO) 2018 · sem resposta ⚠️ fórmula
+
+*Assembleia Legislativa do Estado de Rondônia* · p. 91
+
+Assinale o código Python que cria um novo arquivo, contendo uma linha.
+
+- **A)**  ✅
+- **B)** 6. Linguagens de programação Python
+- **C)** 
+- **D)** 
+- **E)** 
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Essa foi a única questão que eu já encontrei sobre o tema de manipulação de arquivos na linguagem Python! Parabéns
+> para FGV! Nem precisamos perder muito tempo, não é? A única alternativa que traz corretamente a sintaxe utilizada
+> pelo Python é a primeira. Abre um arquivo chamado “teste.txt” para escrita (“w”) e atribui à variável f. Em seguida,
+> escreve por meio da função write() na variável f o conteúdo “Linha de teste” – lembrando que o \n indica uma
+> quebra de linha. E, para finalizar, fecha o arquivo – como mandam as boas práticas (Letra A).
+>
+> 6. Linguagens de programação Python
+>
+> E agora vamos adicionar mais seis linhas:
+> x.write(‘É o meu maior prazer\nVê-lo brilhar\nSeja na terra\nSeja no mar\nVencer, Vencer,
+> Vencer\nUma vez Flamengo, Flamengo até morrer\n’)
+> Agora podemos fechar nosso arquivo para evitar de dar problemas futuros. Alguém se lembra
+> como era o comando? Vejamos...
+> x.close()
+> Nós vimos como escrever, agora falta ver como ler o conteúdo de um arquivo. Para tal, existem
+> três opções de métodos: read(), readline() e readlines(). Vejamos...
+> O código seguinte utiliza o método read() para leitura do arquivo. Note que ele retornou todo o
+> conteúdo como uma única string:
+> MÉTODO
+> DESCRIÇÃO
+> read()
+> Retorna o conteúdo do arquivo como uma única string.
+> readline()
+> Retorna uma linha do texto a cada chamada na ordem em que aparecem no arquivo.
+> readlines()
+> Retorna uma lista de valores de string do arquivo, sendo que cada string
+> corresponde a uma linha do texto.
+> 6. Linguagens de programação Python
+>
+> y = open(‘Flamengo.txt’, ‘r’)
+> print(y.read())
+> y.close()
+> 6.4 Python - f-string
+> INCIDÊNCIA EM PROVA: BAIXÍSSIMA
+> Uma f-string (ou formatted string literal) é uma forma moderna e eficiente de interpolar
+> variáveis dentro de strings em Python. Introduzida na versão 3.6 da linguagem, ela permite que
+> expressões sejam avaliadas diretamente dentro da string, usando uma sintaxe clara e concisa.
+> Para criar uma f-string, basta colocar um prefixo f ou F antes das aspas e incluir as variáveis ou
+> expressões entre chaves {}.
+> O grande diferencial das f-strings é que elas são mais rápidas e legíveis do que métodos
+> anteriores como str.format() ou concatenação com +. Além de variáveis simples, é possível
+> incluir expressões completas, chamadas de funções, operações matemáticas e até formatação
+> de números e datas diretamente dentro das chaves. Por exemplo: f"O valor é {preco:.2f}" gera
+> uma string com o valor formatado com duas casas decimais.
+> […]
+
+## Mapa de headings
+
+Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
+
+| # | Heading | Ref. TEC | Como |
+| --- | --- | --- | --- |
+| 1 | [[P2 - Fluência de Dados BD#Características, sintaxe e operadores]] | #4001640634 | página |
+| 2 | [[P2 - Fluência de Dados BD#Características, sintaxe e operadores]] | #61985368 | página |

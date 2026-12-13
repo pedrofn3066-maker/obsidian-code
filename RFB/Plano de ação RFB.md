@@ -55,6 +55,8 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **192 
 - [ ] Tema 1174: a página do STF (repercussão geral) devolveu 403; a tese veio do Informativo 1155/2024. A regra de "exclusiva na fonte, sem deduções e sem a parcela isenta 65+" segue só pelo PDF.
 - [ ] IN 1.500, art. 80: o § 1º (IN 2.141/2023) ainda põe a reciclagem (inciso XIII) nos 6%, e o § 1º-B (IN 2.299/2025) não; ver se a RFB resolve o conflito.
 
+**Banco FGV dos PDFs (desde 13/12/2026):** `PY/estrategia-caderno.py` grava as questões FGV de cada PDF do Estratégia em `Questoes/Cadernos/<Matéria>/Estratégia RFB - <PDF>.md`, com heading pelo callout *Cobrado em prova*, para o `/simulado` e o `/caderno` sortearem. Feito em 13/12/2026 nas 18 pastas: **6.764 questões FGV em 271 notas, 5.027 sorteáveis** (com heading e sem ⚠️). Heading por ID na nota, callout "PDF n … p. N", órgão+ano+página com palavra em comum, PDF de um tema só, ou questão entre duas casadas no mesmo heading (coluna *Como* da tabela). Amostra de 14 casamentos sem ID: 12 certos. Pendências: **Administração Geral** (509, só 1 com heading: a nota não registrou as questões FGV nos headings), Administração Pública (39 de 191), Língua Inglesa (76 de 291), Auditoria (127 de 183); layouts ainda não lidos (Economia "(ano/FGV/órgão)", parte de Estatística, Português e Inglês); 84 questões repetidas entre pastas (ex.: Probabilidade em RLM e Estatística) entram duas vezes no banco.
+
 **Fora da absorção:** provas FGV fiscais anteriores para o banco (Fase 2). A repartição do `/simulado` já segue a prova da RFB de 2023 (07/12/2026); troca pelo edital quando ele sair.
 
 ## Fase 1: estrutura (05/12/2026)
