@@ -1866,6 +1866,42 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 - **Modelo de gerenciamento de custos** (item 63) — sistemático e gradual; considera a estrutura e os objetivos organizacionais, os processos decisórios dos diferentes grupos de usuários da informação, e os critérios de transparência e controle social.
 - **Sistema de informação de custos** (item 64) — baseia-se no detalhamento da definição dos sistemas/bases de dados a integrar, da viabilidade prática de compilação e processamento dos dados, da disponibilidade de ferramentas de tratamento, e da estimativa do custo de instalação, treinamento, operação e manutenção.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, NBC TSP 34)
+> - FGV, ALEP 2024 (Analista) → principais usuários da informação de custos: **os gestores**, que gerenciam os recursos e justificam os resultados (gab. D, PDF 21 p. 53).
+> - FGV, MP-GO 2022 (Analista) → principais usuários: **gestores** (gab. A, PDF 21 p. 60).
+> - FGV, CM Fortaleza 2024 (Contador) → gestão de custos: insumos com ênfase na **melhoria da alocação dos recursos**, entregas com ênfase na **avaliação de desempenho** (gab. A, PDF 21 p. 56).
+> - FGV, CVM 2024 (Analista) → o custo do período se apura **por competência, independentemente da execução orçamentária** (gab. D, PDF 21 p. 50).
+> - FGV, STN 2024 (Auditor Federal) → bem de baixo valor apropriado direto como custo: **relevância, com as restrições de materialidade e custo-benefício** (gab. C, PDF 21 p. 45).
+> - FGV, ALE-AM 2025 (Analista) → trocar o custeio variável pelo de absorção compromete a **comparabilidade** (gab. D, PDF 21 p. 41).
+> - FGV, TCE-RR 2025 (Auditor Substituto) → na comparação entre entidades ou unidades, adota-se **custeio por absorção integral**, para não subestimar insumos (gab. E, PDF 21 p. 35).
+> - FGV, CGM Cuiabá 2025 (Auditor) → se a tempestividade custar mais que o benefício, a informação **não deve ser gerada** (gab. A, PDF 21 p. 34).
+> - FGV, TCE-GO 2024 (Analista) → a informação de custos deve evitar **exatidão e refinamentos desnecessários** (gab. A, PDF 21 p. 49).
+> - FGV, SEAD-SE 2025 (Especialista) → certas **I e II** (métodos e bases conforme o uso; rastreável até a fonte); errada a III, porque resultados e forma de obtê-los são mapeados e documentados (gab. B, PDF 21 p. 39).
+> - FGV, CPRM 2025 (Analista) → a implantação se baseia em viabilidade da compilação, ferramentas de dados e estimativa de custo de instalação, treinamento e operação: **I, II e III** (gab. E, PDF 21 p. 40).
+> - FGV, MPU 2025 (Analista) → unidade que conduz atividades e entrega bens ou serviços com recursos e resultados distinguíveis: **centro de responsabilidade** (gab. B, PDF 21 p. 38).
+> - FGV, TCE-RR 2025 (Auditor) → fator predominante para definir centros de responsabilidade: **a estrutura organizacional e suas unidades responsáveis** (gab. D, PDF 21 p. 37).
+> - FGV, TJ-SE 2023 (Analista) → os centros de responsabilidade se baseiam na **estrutura organizacional** (gab. C, PDF 21 p. 58).
+> - FGV, ALEP 2024 (Analista) → o que **não** é requisito para estabelecer centros de responsabilidade: **o regime contábil de reconhecimento** (gab. D, PDF 21 p. 52).
+> - FGV, TRF-1 2024 (Analista) → incorreta: centro de responsabilidade serviria para apurar mas **não** para acumular custos; ele serve aos dois (gab. D, PDF 21 p. 44).
+> - FGV, STN 2024 (Auditor Federal) → etapas: usar a informação → **utilização**; identificar e segregar custos → **estruturação**; mensurar, evidenciar e verificar → **implantação** (3 – 1 – 2) (gab. D, PDF 21 p. 46).
+> - FGV, TCE-PA 2024 (Auditor) → etapa de identificar e segregar os custos a mensurar: **estruturação** (gab. B, PDF 21 p. 47).
+> - FGV, ALEP 2024 (Analista) → **não** é perda (e sim custo): **depreciação do imobilizado**; catástrofe e redução ao valor recuperável são perdas (gab. A, PDF 21 p. 54).
+> - FGV, CGM Cuiabá 2025 (Auditor) → prédio cedido (aluguel estimado R$ 30.000), voluntários (R$ 18.000) e material doado (R$ 5.000): atribuem-se aos objetos de custo **R$ 53.000** (gab. E, PDF 21 p. 35).
+> - FGV, ALE-AM 2025 (Analista) → gastos fixos da escola: depreciação 96.000 + administração 180.000 + aluguel 240.000 + professores 600.000 = **R$ 1.116.000**; monitores e material variam com os alunos (gab. B, PDF 21 p. 42).
+> - FGV, TJ-MS 2024 (Analista) → custo direto de cada curso de engenharia: **salários dos professores dos cursos específicos** (gab. E, PDF 21 p. 48).
+> - FGV, CGE-PB 2024 (Auditor) → terceirização de manutenção, segurança e limpeza: **custos de suporte** (gab. D, PDF 21 p. 55).
+> - FGV, TCE-ES 2022 (Auditor) → no custeio por absorção, custos indiretos como aluguel **podem ser alocados por critérios de rateio** (gab. C, PDF 21 p. 60).
+> - FGV, TCE-TO 2022 (Analista) → custos não identificáveis diretamente **podem ser apropriados por direcionadores de custos** (gab. D, PDF 21 p. 64).
+> - FGV, TJ-TO 2022 (Contador) → custo alocável ao centro sem rateio, na absorção: **consumo de embalagens** (gab. B, PDF 21 p. 63).
+> - FGV, TCE-TO 2022 (Auditor) → serviço com especificações predeterminadas pelo demandante: sistema de acumulação **por ordem de serviço ou produção** (gab. E, PDF 21 p. 65).
+> - FGV, ALE-RO 2018 (Analista) → sistema de acumulação ligado a especificações do serviço: **ordem de serviço ou produção** (NBC T 16.11) (gab. A, PDF 21 p. 66).
+> - FGV, AL-TO 2024 (Analista) → atributo valor social: **transparência e evidenciação do uso dos recursos públicos** (gab. B, PDF 21 p. 51).
+> - FGV, CM Taubaté 2022 (Contador) → transparência do uso dos recursos: atributo **valor social** (NBC T 16.11) (gab. C, PDF 21 p. 63).
+> - FGV, CGE-SC 2023 (Auditor) → finalidade específica → especificidade; transparência → valor social; níveis de detalhe → granularidade; necessidades de cada unidade → adaptabilidade (**3, 1, 2, 4**) (gab. C, PDF 21 p. 56).
+> - FGV, SEFAZ-ES 2021 (Consultor do Tesouro) → detalhar conforme as necessidades das unidades e usuários: **adaptabilidade** (NBC T 16.11) (gab. A, PDF 21 p. 61).
+> - FGV, ALE-RO 2018 (Analista) → **granularidade**: produzir informações em diferentes níveis de detalhe sem perder a comparabilidade (NBC T 16.11) (gab. D, PDF 21 p. 67).
+> - FGV, TJ-TO 2022 (Contador) → atributo que a NBC T 16.11 **não** lista: **verificabilidade** (gab. E, PDF 21 p. 62).
+
 
 # Bloco C:
 
@@ -3020,6 +3056,36 @@ Regime orçamentário e critério de classificação; período do orçamento; en
 
 **Exemplo 2:** receitas arrecadadas de R$ 300 mil (impostos R$ 180 mil + operação de crédito R$ 120 mil) e despesas empenhadas de R$ 300 mil (imóvel R$ 200 mil, metade à vista e metade em restos a pagar + pessoal R$ 100 mil) → 300 − 300 = **resultado nulo**.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Balanço Orçamentário)
+> - FGV, ALEP 2024 (Técnico) → receitas e despesas previstas em confronto com as realizadas: **quadro principal** do BO (gab. A, PDF 9 p. 32).
+> - FGV, IMBEL 2021 (Supervisor) → o BO **demonstra as receitas e as despesas previstas, em confronto com as realizadas** (gab. B, PDF 9 p. 42).
+> - FGV, ALEP 2024 (Analista) → no BO, as receitas se detalham por **categoria econômica e origem** (gab. C, PDF 9 p. 31).
+> - FGV, MP-AL 2018 (Auditor) → o BO evidencia **a integração entre o planejamento e a execução orçamentária** (gab. E, PDF 9 p. 45).
+> - FGV, CM Salvador 2017 → itens de receita que mais explicam a frustração de arrecadação: buscar no **balanço orçamentário** (gab. C, PDF 9 p. 45).
+> - FGV, MP-SC 2022 (Analista) → detalhamento que o MCASP acrescentou ao BO da Lei 4.320: **previsão atualizada da receita** (gab. B, PDF 9 p. 40).
+> - FGV, TCE-TO 2022 (Auditor) → a receita que o BO **não** detalha: **receita lançada** (gab. D, PDF 9 p. 39).
+> - FGV, CGU 2021 (Auditor Federal) → lacuna que o BO ainda tem: **receitas lançadas a partir do fato gerador** (o BO segue o regime orçamentário) (gab. B, PDF 9 p. 39).
+> - FGV, CGE-SC 2023 (Auditor) → **a dotação inicial fica inalterada o exercício todo**; liquidadas não incluem RPNP, empenhadas incluem as em liquidação, pagas não incluem restos a pagar, atualizada inclui os reabertos (gab. E, PDF 9 p. 37).
+> - FGV, TJ-RN 2023 (Analista) → saldo a executar de cada grupo de despesa: **dotação atualizada menos despesas empenhadas** (gab. D, PDF 9 p. 37).
+> - FGV, CGE-PB 2024 (Auditor) → saldos de exercícios anteriores aparecem **no BO, depois do detalhamento das receitas arrecadadas** (gab. C, PDF 9 p. 33).
+> - FGV, CGM Cuiabá 2025 (Auditor) → saldo de exercícios anteriores: créditos reabertos R$ 10.000 + superávit financeiro R$ 25.000 + recursos arrecadados em exercícios anteriores R$ 30.000 = **R$ 65.000**; a reserva de contingência fica fora (gab. D, PDF 9 p. 27).
+> - FGV, DNIT 2024 (Analista) → déficit no BO não consolidado de órgão **não é irregularidade** e se explica em nota com o montante da movimentação financeira (gab. D, PDF 9 p. 36).
+> - FGV, TCE-RR 2025 (Auditor Substituto) → dotação atualizada = inicial 102.653.300,00 + suplementares + especiais − anulações = 132.902.396,20, contra 133.435.355,33 no Anexo 12: **divergência negativa de 532.959,13** (gab. B, PDF 9 p. 29).
+> - FGV, Pref. Canaã dos Carajás 2025 (Analista) → saldo da receita = realizada R$ 32.000 − previsão atualizada R$ 25.000 = **R$ 7.000** (excesso de arrecadação) (gab. B, PDF 9 p. 30).
+> - FGV, Pref. Caraguatatuba 2024 (Controlador) → empenhadas = dotação atualizada R$ 80.000 − saldo da dotação R$ 15.000 = **R$ 65.000** (gab. C, PDF 9 p. 32).
+> - FGV, PC-AM 2021 (Perito) → superávit de capital R$ 8.000 dá despesa de capital de R$ 22.000; superávit total R$ 15.000 sobre receita de R$ 50.000 dá despesa corrente de **R$ 13.000** (gab. C, PDF 9 p. 41).
+> - FGV, ALERJ 2016 (Especialista) → receita prevista 80 milhões, créditos adicionais de 6 milhões e nenhuma economia: despesa executada **86 milhões**; os restos a pagar (9,5) já estão dentro (gab. B, PDF 9 p. 48).
+> - FGV, IBGE 2016 (Analista) → dotação 280 milhões + créditos de 14 milhões por superávit (a outra metade é anulação) = 294; empenhado 90% = **264,6 milhões**, a despesa executada (gab. D, PDF 9 p. 51).
+> - FGV, IBGE 2016 (Analista) → mesmo caso: RPNP = empenhado 264,6 − liquidado (85%) 224,91 = **39,69 milhões**, mínimo de disponibilidade não comprometida (gab. C, PDF 9 p. 50).
+> - FGV, IBGE 2017 (Analista) → resultado orçamentário = arrecadado 309.600 − empenhado 261.250 = **48.350** (gab. B, PDF 9 p. 47).
+> - FGV, TJ-BA 2014 (Analista) → arrecadado 191.050 − empenhado 186.800 = **4.250**; saldos do exercício anterior não entram (gab. B, PDF 9 p. 51).
+> - FGV, Pref. Niterói 2018 (Auditor) → resultado orçamentário pelo confronto arrecadação × empenho: **superávit de R$ 24.000** (gab. C, PDF 9 p. 44).
+> - FGV, CM Salvador 2017 → despesa fixada igual à receita prevista (5.657), empenho de 90% (5.091,30) contra arrecadação de 5.138 sem as cauções: **46,70** (gab. B, PDF 9 p. 46).
+> - FGV, TJ-SC 2014 (Analista) → arrecadou 16 milhões e empenhou 15,2: **resultado orçamentário superavitário**; sem a previsão não se fala em excesso de arrecadação (gab. C, PDF 9 p. 54).
+> - FGV, TJ-RO 2015 (Analista) → receita realizada 104,3% da previsão e despesa 97,5% da dotação inicial: **houve superávit na execução orçamentária** (gab. D, PDF 9 p. 53).
+> - FGV, IBGE 2016 (Analista) → empenhado sobre dotação atualizada ≈ 86%: **economia orçamentária superior a 10%** (gab. A, PDF 9 p. 48).
+> - FGV, DPE-RJ 2018 (Técnico Superior) → leitura de BO: **a execução revela redução das despesas planejadas** (alteração de dotação bem abaixo de 10%, RP de 9,7% do empenhado) (gab. E, PDF 9 p. 43).
+
 ## - Balanço Financeiro
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -3075,6 +3141,22 @@ Regime orçamentário e critério de classificação; período do orçamento; en
 **Resultado Financeiro = 4.459.200 + 1.480.000 − 3.600.000 = R$ 2.339.200**
 
 ⚠️ O item IV admite duas leituras: se só o **desembolso financeiro** (pagamento) contasse, ele não entraria em despesas orçamentárias — e a fórmula usaria receitas arrecadadas e despesas **pagas**. O padrão do MCASP usa despesas **empenhadas**: receitas arrecadadas + ingressos extraorçamentários + transferências recebidas − despesas empenhadas − dispêndios extraorçamentários − transferências concedidas.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Balanço Financeiro)
+> - FGV, MP-AL 2018 (Auditor) → o BF evidencia receitas e despesas orçamentárias, **ingressos e dispêndios extraorçamentários**, com os saldos de caixa do exercício anterior e os que passam ao seguinte (gab. C, PDF 10 p. 29).
+> - FGV, SEFIN-RO 2018 (Contador) → mesmo conceito do BF, art. 103 da Lei 4.320 (gab. D, PDF 10 p. 26).
+> - FGV, MP-AL 2018 (Contador) → a demonstração descrita pelo art. 103: **Balanço Financeiro** (gab. B, PDF 10 p. 30).
+> - FGV, ALE-RO 2018 (Consultor) → mesma definição: **Balanço Financeiro** (gab. C, PDF 10 p. 30).
+> - FGV, ISS-Recife 2014 (Auditor) → mesma definição, com "saldos em espécie": **balanço financeiro** (gab. C, PDF 10 p. 32).
+> - FGV, TCE-TO 2022 (Analista) → valores atípicos de transações extraorçamentárias se analisam no **balanço financeiro** (gab. A, PDF 10 p. 22).
+> - FGV, SEFAZ-BA 2022 (Auditor) → restos a pagar de exercícios anteriores pagos no exercício: **pagamentos extraorçamentários** no BF (gab. B, PDF 10 p. 23).
+> - FGV, TJDFT 2022 (Analista) → **resultado financeiro negativo pode decorrer de redução do endividamento** (gab. A, PDF 10 p. 23).
+> - FGV, IBGE 2017 (Analista) → no BF, **variação positiva da disponibilidade não indica, por si, boa gestão financeira** (gab. D, PDF 10 p. 31).
+> - FGV, MP-SC 2022 (Analista) → no BF, as despesas orçamentárias executadas se discriminam **por fonte/destinação de recursos** (gab. E, PDF 10 p. 24).
+> - FGV, CM Salvador 2018 (Analista) → vinculações detalhadas no mínimo no BF: **educação, saúde, previdência social e seguridade social** (gab. E, PDF 10 p. 27).
+> - FGV, TCE-TO 2022 (Assistente) → o BF permite apurar o resultado financeiro **de duas formas** (gab. D, PDF 10 p. 25).
+> - FGV, CGM-Niterói 2018 (Auditor) → receitas realizadas 500.000 − despesas pagas (400.000 empenhadas − 100.000 inscritas em RP) − RPNP pagos 60.000 = resultado financeiro de **R$ 140.000** (gab. C, PDF 10 p. 28; repetida na p. 30).
+> - FGV, ALEMA 2013 (Contador) → recebimentos extraorçamentários do BF a partir do BO (inscrição de restos a pagar): **R$ 8.700** (gab. E, PDF 10 p. 32).
 ## - BP
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -3150,6 +3232,35 @@ Imobilizado · propriedade para investimento · intangível · ativos financeiro
 > - FGV, DPE-RJ 2018 (Técnico Superior Especializado) → a dependência ou não de autorização orçamentária para movimentar os elementos gera as categorias **financeiro e permanente** (gab. B, PDF 14 p. 19).
 > - FGV, Pref. Niterói 2018 (Auditor Municipal de Controle) → bens, valores, obrigações e situações que possam afetar o patrimônio vão **nas contas de compensação** (gab. E, PDF 14 p. 20).
 > - FGV, CM Salvador 2017 (Analista) → bens, créditos e valores cuja mobilização ou alienação depende de autorização legislativa: **Ativo Permanente** (gab. C, PDF 14 p. 20).
+> - FGV, ALE-TO 2024 (Analista) → separar ativo e passivo em financeiro e permanente pela autorização legislativa dá ao BP um viés **orçamentário** (gab. C, PDF 11 p. 37).
+> - FGV, PC-AM 2022 (Perito) → crédito do ativo financeiro **independe de autorização orçamentária**; o do permanente **depende de autorização legislativa** (gab. C, PDF 11 p. 52).
+> - FGV, SES-MT 2024 (Contador) → ativo permanente: **bens, créditos e valores cuja mobilização ou alienação depende de autorização legislativa** (gab. C, PDF 11 p. 39).
+> - FGV, IMBEL 2021 (Contador) → mesma definição de ativo permanente (gab. C, PDF 11 p. 53).
+> - FGV, TJ-RO 2021 (Analista) → a autorização legislativa para movimentar caracteriza a classificação em **financeiro e não financeiro** (gab. C, PDF 11 p. 54).
+> - FGV, CVM 2024 (Analista) → o passivo permanente **compreende as dívidas fundadas e outras que dependem de autorização legislativa** para amortização ou resgate (gab. A, PDF 11 p. 39).
+> - FGV, CVM 2024 (Analista) → a estrutura original da Lei 4.320 inclui **ativo e passivo financeiros** (gab. B, PDF 11 p. 40).
+> - FGV, Pref. Caraguatatuba 2024 (Auditor) → pela Lei 4.320, o BP demonstra **o saldo patrimonial e as contas de compensação** (gab. D, PDF 11 p. 38).
+> - FGV, MP-SC 2022 (Analista) → para trazer o financeiro/permanente e as compensações, o MCASP **inseriu quadros complementares** ao principal (gab. D, PDF 11 p. 52).
+> - FGV, MP-SC 2022 (Analista) → o superávit financeiro que abre crédito suplementar se apura no **balanço patrimonial** (gab. C, PDF 11 p. 50).
+> - FGV, CGE-PB 2024 (Auditor) → **o ativo financeiro tende a ser menor que o ativo circulante** (gab. B, PDF 11 p. 32).
+> - FGV, ALEP 2024 (Técnico) → saldo patrimonial = (AF 600.000 + AP 500.000) − (PP 350.000 + PF 300.000) = **R$ 450.000** (gab. E, PDF 11 p. 36).
+> - FGV, TJ-RR 2024 (Analista) → saldo patrimonial = (200.000 + 600.000) − (150.000 + 350.000) = **R$ 300.000** (gab. C, PDF 11 p. 46).
+> - FGV, TCE-PI 2025 (Auditor) → contas de compensação: atos potenciais ativos e passivos = **direitos contratuais e obrigações contratuais** (gab. B, PDF 11 p. 29).
+> - FGV, Câmara dos Deputados 2024 (Analista) → garantias e contragarantias recebidas: **atos potenciais ativos, no quadro das contas de compensação** (gab. C, PDF 11 p. 35).
+> - FGV, TCE-PA 2024 (Auditor) → ato potencial ativo: **garantias e contragarantias recebidas** (gab. A, PDF 11 p. 41).
+> - FGV, Exame CFC 2024.2 → assinatura de contrato de metrô de R$ 800 milhões: impacto no BP **nenhum** (só controle) (gab. A, PDF 11 p. 31).
+> - FGV, TCE-TO 2022 (Auditor) → item que tem saldo no quadro principal do BP: **investimentos** (gab. E, PDF 11 p. 49).
+> - FGV, TCE-RJ 2024 (Estagiário) → ativos que não se destinam à manutenção da atividade: **investimentos** (gab. C, PDF 11 p. 46).
+> - FGV, CAGE-RS 2025 (Auditor) → conta cujo detalhamento é recomendado no BP ou em nota: **imobilizado** (gab. B, PDF 11 p. 30).
+> - FGV, TRF-1 2024 (Analista) → apresentar ativos e passivos por liquidez **só quando a informação for mais relevante** (gab. B, PDF 11 p. 44).
+> - FGV, ALEP 2024 (Analista) → valores acrescidos ao patrimônio sem passar pelo resultado: **reservas de capital** (gab. B, PDF 11 p. 35).
+> - FGV, MP-SC 2022 (Analista) → evento que aumenta o saldo patrimonial: **reversão de perda por desvalorização do exercício anterior** (gab. E, PDF 11 p. 51).
+> - FGV, DNIT 2024 (Analista) → ativo circulante: caixa 30.000 + transferências fiscais a curto prazo 42.000 + aplicações temporárias 55.000 + ANCMV 80.000 = **R$ 207.000**; provisões ficam no passivo (gab. D, PDF 11 p. 33).
+> - FGV, PGM-Niterói 2023 (Analista) → ativo circulante pelo quadro principal do MCASP: **R$ 3.592** (gab. B, PDF 11 p. 49).
+> - FGV, Pref. Abreu e Lima 2024 (Técnico) → passivo circulante: mantido para negociação 20.000 + ciclo operacional de 12 meses 30.000 + sem direito de diferir por 12 meses 40.000 = **R$ 90.000** (gab. E, PDF 11 p. 43).
+> - FGV, MACAEPREV 2024 (Analista) → aluguel antecipado de R$ 240.000 por 24 meses desde 01/07/2023: em 31/12/2023, **R$ 120.000 no circulante e R$ 60.000 no realizável a longo prazo** (gab. D, PDF 11 p. 45).
+> - FGV, TCE-PA 2024 (Auxiliar) → terreno em ativo não circulante mantido para venda: espera-se que **seja vendido em até doze meses** (gab. B, PDF 11 p. 42).
+> - FGV, TJ-MS 2024 (Analista) → veículos retirados de uso e destinados a leilão: **ativo circulante, subgrupo ativo não circulante mantido para venda** (gab. C, PDF 11 p. 37).
 
 ## - DVP
 - [ ] status [dom:: 1] [peso:: 3]

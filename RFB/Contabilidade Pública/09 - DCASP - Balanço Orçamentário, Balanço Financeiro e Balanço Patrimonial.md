@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Pública
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Publica/9. Aula 08 - Balanço Orçamentário.pdf
   - inbox/RFB/Contabilidade-Publica/md/9. Aula 08 - Balanço Orçamentário.md
@@ -12,7 +12,7 @@ fontes:
   - inbox/RFB/Contabilidade-Publica/md/10. Aula 09 - Balanço Financeiro.md
   - inbox/RFB/Contabilidade-Publica/11. Aula 10 - DCASP- Balanço Patrimo.pdf
   - inbox/RFB/Contabilidade-Publica/md/11. Aula 10 - DCASP- Balanço Patrimo.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 09 - DCASP - Balanço Orçamentário, Balanço Financeiro e Balanço Patrimonial
@@ -43,3 +43,4 @@ Nota temática voltada à bateria FGV (82 menções FGV nos três arquivos: 31 e
 ## Pendências de leitura
 
 - Leitura integral dos PDFs 9 (55 p.), 10 (71 p.) e 11 (55 p.) — 181 páginas no total — antes de alterar o status para `fichado`.
+- Fichado em 12/12/2026: 71 questões FGV novas (PDFs 9, 10 e 11) na `P2 - CASP`: Balanço Orçamentário 28 e Balanço Financeiro 14 (quadros novos) e BP 29 (no quadro da Lei 4.320). Fora: TCE-PI 2025 (orçamento final) e TCE-PA 2024 (saque a descoberto), já na nota, e a CGM-Niterói 2018 repetida no PDF 10.
