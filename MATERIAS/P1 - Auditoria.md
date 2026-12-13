@@ -2841,6 +2841,13 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 > - [[ERRO AUDITORIA]]: o item do bloco CEBRASPE sobre a definição de evento subsequente (marcado errado).
 > - [[P2 - Contabilidade Avançada e de Custos#- Eventos Subsequentes (CPC 24)]]: o lado contábil do mesmo assunto (CPC 24: eventos subsequentes); o heading ainda está sem conteúdo.
 
+> [!example]- Cobrado pela FGV — Eventos Subsequentes (NBC TA 560 R1, 5 questões novas — PDF Aud. 14)
+> - **FGV · IMBEL 2021** → associação das 4 datas da NBC TA 560 (R1): (3) data do relatório do auditor; (2) data de aprovação das DCs (todos os quadros elaborados e autoridade assume responsabilidade); (4) data de divulgação (DCs + relatório disponibilizados a terceiros); (1) data das DCs (encerramento do último período coberto) (gab. C: 3, 2, 4 e 1) (p. 21–22).
+> - **FGV · IMBEL 2021 (2ª)** → fato conhecido **após a data do relatório e antes da divulgação** que alteraria o relatório e altera as DCs: aplicar o **D.D.I.** — **discutir o assunto com a administração**, determinar se as DCs precisam ser alteradas e **indagar como a administração pretende tratá-lo nas DCs** (gab. E) (p. 33).
+> - **FGV · FUNSAÚDE-CE 2021** → se a administração alterar as DCs em função de evento subsequente (após a divulgação), o auditor deve mencionar o fato no relatório novo/reemitido, com referência à nota explicativa, em **parágrafo de ênfase ou outros assuntos** (gab. B) (p. 33–34).
+> - **FGV · ISS Cuiabá 2016** → após divulgação das DCs (05/03), auditor descobre em 10/03 concordata de cliente em dezembro; administração altera as DCs → no relatório reemitido, o auditor deve **adicionar um parágrafo de ênfase** (item 16) referenciando a NE que explica a alteração (gab. B) (p. 22–23).
+> - **FGV · TCM-SP 2015** → DCs findas em 31/12/2014, aprovadas em 27/02/2015, relatório emitido em **09/03/2015**, divulgadas em 22/03/2015 e aprovadas pelos acionistas em 04/04/2015: a data limite até a qual o auditor tem dever ativo de executar procedimentos sobre eventos subsequentes é a **data do relatório do auditor (09/03/2015)** (gab. C) (p. 34–35).
+
 # Bloco D:
 
 ## - Auditoria Fiscal;
@@ -2943,6 +2950,9 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 > **Trecho usado:** "Escrituração Contábil Fiscal | ECF | Apuração do IRPJ e da CSLL; substituiu a antiga DIPJ"
 > **Como cobrou:** conceito — associação de colunas: 4 (NFS-e, "serve de base à apuração do imposto municipal sobre ela incidente"), 1 (SPED, "unifica a recepção, a validação e a guarda de livros e documentos fiscais e contábeis"), 2 (ECD, "substitui os livros mercantis mantidos em papel, como o livro diário e o livro razão") e 3 (ECF, "substituiu a antiga declaração anual de informações da pessoa jurídica"); a certa é "(B) 4, 1, 2, 3". A NFS-e não consta na tabela.
 > **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q33]]
+
+> [!example]- Cobrado pela FGV — SPED (1 questão nova — PDF Aud. 21)
+> - **FGV · EPE 2024** → exceção aos benefícios do SPED: **"eliminação dos casos de sonegação, pela digitalização de documentos"** (o SPED reduz custos, uniformiza informações, permite cruzamento contábil-fiscal e disponibiliza cópias autênticas, mas não *elimina* a sonegação) (gab. B) (p. 63–64).
 
 ### 2. AJUSTE SINIEF Nº 02/2009 — EFD
 - [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-15
@@ -3182,6 +3192,9 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > **Como cobrou:** conceito — a certa diz: "II e III."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q80]]
 
+> [!example]- Cobrado pela FGV — EFD-ICMS/IPI (1 questão nova — PDF Aud. 21)
+> - **FGV · Pref. São José dos Campos 2024** → assinatura da EFD-ICMS/IPI com certificado digital A1 ou A3: **no caso de sucessão, pode ser assinada com o certificado da sucessora** se o CNPJ da sucedida estiver extinto por incorporação, fusão ou cisão total e referir-se a período anterior à sucessão (pegadinhas: e-CNPJ exige os **8** primeiros caracteres, não 9; e-PF é de produtor rural ou representante legal, não MEI) (gab. C) (p. 61–62).
+
 ### 3. AJUSTE SINIEF Nº 07/2005 — NF-e
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
@@ -3266,6 +3279,11 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
 - ✏️ **Carta de Correção Eletrônica (CC-e):** depois da Autorização de Uso, corrige erros em campos específicos — mas **NÃO pode alterar**: (I) variáveis que determinam o valor do imposto (base de cálculo, alíquota, quantidade, valor da operação); (II) dados cadastrais que impliquem mudança do remetente/destinatário; (III) data de emissão ou de saída. Havendo mais de uma CC-e pra mesma NF-e, a última consolida todas as retificações anteriores.
 
+> [!example]- Cobrado pela FGV — NF-e e DANFE (3 questões novas — PDF Aud. 21)
+> - **FGV · SEFAZ-RJ 2011** → Ajuste SINIEF 07/05: corretas I (venda fora do estabelecimento admite **DANFE Simplificado** em qualquer papel exceto jornal, tamanho inferior ao A4) e II (identificação de mercadorias com código **NCM** por industrial ou equiparado); errada III quanto à data de dispensa do Protocolo ICMS (1º/12/2010, não 1º/07/2011) (gab. A) (p. 64–65).
+> - **FGV · SEFAZ-RJ 2010** → corretas II (**validade jurídica** da NF-e garantida pela **assinatura digital do emitente + autorização de uso** pela administração tributária da UF **antes** da ocorrência do fato gerador) e III (obrigatoriedade a partir de 1º/12/2010 para operações destinadas à administração pública); atenção: incisos III e IV da cláusula 1ª (NF mod. 2 e ECF) foram posteriormente revogados, restando substituição da NF mod. 1/1-A e Produtor mod. 4 (gab. C) (p. 65–66).
+> - **FGV · SEFAZ-RJ 2008 (adaptada)** → certos os três itens: DANFE acompanha o trânsito da mercadoria (não substitui a NF-e); NF-e é documento de existência exclusivamente digital (XML); validade jurídica garantida pela assinatura digital do emitente e autorização de uso pelo Fisco estadual (gab. Certo) (p. 66–67).
+
 ### 4. ECD e ECF (outros módulos do SPED)
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-13
 
@@ -3295,6 +3313,40 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > [!info]- Ponte
 > - [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos|Conceitos de SPED e seus Módulos]] — tabela com todos os módulos do SPED, incluindo ECD e ECF.
 > - [[P1 - Auditoria#1. DECRETO Nº 6.022/2007]] — a regra de que o SPED "não dispensa a guarda" dos livros e documentos vale também para a ECD.
+
+### 5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Recomposição contábil do fluxo de caixa e presunções legais de omissão de receita (PDF Aud. 22, p. 3–11):**
+- **Efeito da presunção legal:** **inverte o ônus da prova** — é **presunção relativa** (*juris tantum*), cabendo ao contribuinte provar a improcedência.
+- **Recomposição do fluxo de caixa:** recalcula o saldo diário/periódico da conta Caixa (saldo inicial + entradas comprovadas − saídas comprovadas). A receita omitida será, **no mínimo, igual ao maior saldo credor apurado no período** (ex.: se o caixa bateu `−3.000` em 03/01 e `−7.000` em 05/01, a omissão mínima é `7.000`).
+- **Suprimento de caixa sem comprovação (simulado):** tentativa de "injetar" numerário no caixa para evitar o estouro (empréstimo simulado, aumento fictício de capital social, alienação fictícia de imobilizado/investimentos, recebimentos sem origem). A autoridade tributária pode arbitrar a receita omitida se **não forem comprovadas cumulativamente (i) a efetividade da entrega E (ii) a origem dos recursos** fornecidos por administradores, sócios, titular de empresa individual ou acionista controlador.
+- **Demais artifícios ligados ao caixa dois:** falta de escrituração de pagamentos efetuados (**ativo oculto**, ex.: estoque físico > estoque contábil), manutenção no passivo de obrigações já pagas ou sem exigibilidade comprovada (**passivo fictício**), déficit financeiro e diferenças entre registros contábeis e fiscais.
+
+**Sigilo bancário na fiscalização tributária (LC 105/2001; PDF Aud. 22, p. 11–18):**
+- **Abrangência (art. 1º, §§ 1º–2º):** bancos, distribuidoras/corretoras, administradoras de cartões de crédito, cooperativas de crédito, bolsas, entidades de liquidação e **empresas de *factoring*** (obedecem às mesmas normas).
+- **Não constitui violação de sigilo (art. 1º, § 3º):** troca cadastral entre instituições financeiras, cadastro de cheques sem fundo/inadimplentes (SERASA/SPC), comunicação de ilícitos penais/administrativos às autoridades competentes, consentimento expresso do interessado, cadastro positivo e prestação de informações nos termos dos arts. 2º a 7º e 9º da LC 105.
+- **Informes periódicos à RFB (art. 5º):** instituições financeiras informam à administração tributária da União apenas **identificação dos titulares e montantes globais mensalmente movimentados**, **vedada** a inserção de elemento que identifique a **origem ou natureza dos gastos** (excluídas as operações da Administração direta e indireta da União, Estados, DF e Municípios).
+- **Exame direto pelo Fisco — RMF (art. 6º):** autoridades e agentes fiscais tributários da **União, Estados, DF e Municípios** somente podem examinar documentos, livros e registros de instituições financeiras (inclusive contas de depósito e aplicações) quando houver **dois requisitos cumulativos**: (1) **processo administrativo instaurado ou procedimento fiscal em curso**; E (2) **exames considerados indispensáveis pela autoridade administrativa competente**, mantido o sigilo fiscal.
+- **Outros órgãos e penalidades (arts. 3º, 4º, 9º, 10 e 11):** comissão de inquérito administrativo contra servidor público depende de **prévia autorização judicial** (independe de processo judicial em curso); **CPIs** obtêm diretamente mediante aprovação do Plenário da Casa ou da própria CPI; BACEN/CVM comunicam crime de ação pública ao MP em **até 15 dias** (art. 9º); quebra ilegal de sigilo (ou omissão/retardo/falsidade nas informações) = **crime de reclusão de 1 a 4 anos e multa** (art. 10); servidor que usar indevidamente responde **pessoal e diretamente** pelos danos, sem prejuízo da responsabilidade objetiva da entidade pública se agiu sob orientação oficial (art. 11).
+
+> [!quote]- Texto literal: LC 105/2001, arts. 6º, 10 e 11 (PDF Aud. 22, p. 16–18)
+> Art. 6º As autoridades e os agentes fiscais tributários da União, dos Estados, do Distrito Federal e dos Municípios somente poderão examinar documentos, livros e registros de instituições financeiras, inclusive os referentes a contas de depósitos e aplicações financeiras, quando houver processo administrativo instaurado ou procedimento fiscal em curso e tais exames sejam considerados indispensáveis pela autoridade administrativa competente.
+>
+> Art. 10. A quebra de sigilo, fora das hipóteses autorizadas na Lei Complementar, constitui crime e sujeita os responsáveis à pena de reclusão, de um a quatro anos, e multa, aplicando-se, no que couber, o Código Penal, sem prejuízo de outras sanções cabíveis. Incorre nas mesmas penas quem omitir, retardar injustificadamente ou prestar falsamente as informações requeridas nos termos desta Lei Complementar.
+>
+> Art. 11. O servidor público que utilizar ou viabilizar a utilização de qualquer informação obtida em decorrência da quebra de sigilo de que trata esta Lei Complementar responde pessoal e diretamente pelos danos decorrentes, sem prejuízo da responsabilidade objetiva da entidade pública, quando comprovado que o servidor agiu de acordo com orientação oficial.
+
+> [!tip]- Lupa: requisitos do art. 6º (LC 105) e o maior saldo credor na recomposição
+> **Na recomposição do caixa:** nunca some os saldos credores de dias diferentes — o valor mínimo da receita omitida é o **maior saldo credor isolado** apurado no período. Nos suprimentos de caixa, o contribuinte precisa provar **duas coisas juntas**: **efetividade da entrega** + **origem dos recursos**.
+> **Na LC 105/2001:** diferencie **art. 5º** (informes globais mensais periódicos à RFB, **sem** origem nem natureza dos gastos) do **art. 6º** (exame de extratos/documentos pelo Fisco dos 4 entes, exigindo **processo administrativo instaurado ou procedimento fiscal em curso** + **indispensabilidade**).
+
+> [!example]- Cobrado pela FGV — Recomposição de Caixa (1 questão nova — PDF Aud. 22; TCM-RJ 2008 já está em `Presunção de omissão de receitas`)
+> - **FGV · TCM-PA 2008** → causa do **"estouro de caixa"** (saldo credor da conta caixa): **prestação de serviços à vista (com entrada de recursos) não contabilizada** (entrada de mercadorias sem nota é *consequência*, não causa do saldo credor) (gab. A) (p. 20–21).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]: quadro completo de ativo oculto, passivo fictício e `kiting`.
+> - [[P2 - Legislação Aduaneira]]: a auditoria em operações de importação (PDF Aud. 22, p. 18–19) remete diretamente à legislação aduaneira e tributária (Ajuste SINIEF 07/05 transmite NF-e de importação à RFB e à UF de desembaraço/destino).
 
 ## - Perícia Contábil;
 - [ ] status [dom:: 2] [peso:: 2]
@@ -3602,6 +3654,51 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > [!info]- Ponte
 > - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: o relatório do auditor traz a seção de continuidade operacional "quando aplicável" (NBC TA 570, itens 21 a 23, citados no item 29 da NBC TA 700).
 > - [[ERRO AUDITORIA]]: a #1806342 está na entrada de 29/09 e foi errada de novo em 06/10 (ponto cego "Listas de norma que a banca cobra ao pé da letra").
+### Avaliação, Prazo (12 Meses), Outros Indicadores e Impacto no Relatório (NBC TA 570)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Responsabilidades e período mínimo de avaliação (NBC TA 570; PDF Aud. 12, p. 3–8):**
+- **Base contábil de continuidade operacional:** DCs para fins gerais são elaboradas sob o pressuposto de que a entidade continuará operando em futuro previsível, salvo se a administração pretender liquidá-la/cessar operações ou não tiver alternativa realista.
+- **Responsabilidade do auditor:** obter evidência apropriada e suficiente e concluir sobre (a) a adequação do uso da base contábil de continuidade pela administração e (b) se existe **incerteza relevante** — mesmo que a estrutura de relatório financeiro não exija explicitamente avaliação pela administração. **Atenção:** o auditor **não pode prever eventos futuros**, logo a ausência de referência à incerteza no relatório **não é garantia** de continuidade.
+- **Período mínimo de 12 meses:** ao revisar a avaliação da administração, o auditor cobre o mesmo período usado por ela; se cobrir **menos de 12 meses a partir da data das DCs**, deve solicitar que a administração **estenda o período para pelo menos 12 meses** a partir daquela data, além de indagar sobre eventos posteriores a esse período.
+- **Procedimentos adicionais quando há eventos/condições de dúvida (p. 7):** (a) se ainda não avaliou, solicitar avaliação à administração; (b) **avaliar os planos da administração** para ações futuras (probabilidade de melhora e viabilidade); (c) se houver previsão de fluxo de caixa significativa, avaliar confiabilidade dos dados e suporte das premissas (quem elabora a projeção é a administração, não o auditor); (d) verificar fatos/informações adicionais desde a avaliação; (e) solicitar **representações formais** sobre os planos futuros e sua viabilidade.
+
+**3ª categoria de eventos ou condições — *Outros* (NBC TA 570, item A3; fecha a pendência da captura acima; PDF Aud. 12, p. 10–11):**
+- O item exato é o **A3** (lista exemplificativa; a existência de um ou mais itens nem sempre significa incerteza relevante, pois pode ser atenuada por planos da administração). Além de *Financeiro* e *Operacional*, traz a categoria **Outros**:
+  - descumprimento de exigências de capital ou outros requisitos legais ou regulatórios (ex.: solvência/liquidez de instituições financeiras);
+  - processos legais ou regulatórios pendentes contra a entidade que, em caso de perda, resultem em indenização que provavelmente não poderá saldar;
+  - mudanças em leis, regulamentos ou política governamental com efeito adverso;
+  - catástrofe não segurada ou segurada por valor inferior quando de sua ocorrência.
+
+**Matriz de impacto no relatório do auditor (NBC TA 570; PDF Aud. 12, p. 8–9):**
+
+| Cenário concluído pelo auditor | Opinião / Seção no relatório |
+|---|---|
+| Uso **inapropriado** da base contábil de continuidade | **Opinião adversa** |
+| Uso **apropriado** + incerteza relevante **adequadamente divulgada** nas DCs | **Opinião não modificada (sem ressalva)** + seção separada **"Incerteza relevante relacionada com a continuidade operacional"** *(antes da revisão de 2016: parágrafo de ênfase)* |
+| Uso **apropriado** + incerteza relevante **NÃO divulgada adequadamente** | **Opinião com ressalva ou adversa** (declarando na `Base para opinião` a incerteza e a falta de divulgação adequada) |
+
+> [!quote]- Texto literal: NBC TA 570, item A3 — categoria Outros (PDF Aud. 12, p. 10–11)
+> A3. Seguem exemplos de eventos ou condições que, individual ou coletivamente, podem levantar dúvida significativa quanto à capacidade da entidade de manter sua continuidade operacional. Essa relação não inclui todos os eventos e condições e a existência de um ou mais itens nem sempre significa que existe incerteza relevante.
+> (...)
+> Outros
+> • Descumprimento de exigências de capital ou outros requisitos legais ou regulatórios, tais como exigências de solvência ou de liquidez para as instituições financeiras;
+> • Processos legais ou regulatórios pendentes contra a entidade que podem, no caso de perda, resultar em indenização que a entidade provavelmente não terá capacidade de saldar;
+> • Mudanças em leis e regulamentos ou política governamental que podem afetar a entidade de maneira adversa;
+> • Catástrofe não segurada ou segurada por valor inferior quando de sua ocorrência.
+
+> [!tip]- Lupa: a regra dos 3 desfechos na NBC TA 570
+> **A ideia:** pergunte primeiro se o uso da base de continuidade é **inapropriado** (entidade vai fechar/sem alternativa) → **opinião adversa** direto. Se o uso é **apropriado**, mas há incerteza relevante, tudo depende da **divulgação nas DCs**: **divulgou bem** = opinião **sem ressalva** + seção separada *"Incerteza relevante relacionada com a continuidade operacional"* (nunca ressalva!); **não divulgou bem** = **ressalva ou adversa**.
+> **Pegadinha clássica:** na lista A3, *descumprimento de exigências de capital/regulatórias* e *processos judiciais* são **Outros** (não Financeiro!), e *perda de fornecedor/licença/diretor* é **Operacional** (não Financeiro!).
+
+> [!example]- Cobrado pela FGV — Continuidade Operacional (NBC TA 570 — PDF Aud. 12)
+> - **FGV · FUNSAÚDE-CE 2021** *(corresponde à #1806342 acima)* → condição **operacional** de dúvida sobre continuidade: **intenções da administração de liquidar a entidade** (as outras 4 — retirada de suporte por credores, FCO negativo, mudança de pagamento a fornecedores de prazo para à vista e incapacidade de financiar novos produtos — são **financeiras**) (gab. C) (p. 18–19).
+> - **FGV · Pref. Salvador 2017** *(já registrada no bloco NBC TA 706)* → uso apropriado + incerteza significativa **adequadamente divulgada** = **opinião sem ressalva** + destaque (seção separada na norma atual / ênfase na redação anterior) (gab. B) (p. 25).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: seção separada de continuidade (NBC TA 700, item 29) e opinião adversa/ressalva (NBC TA 705).
+> - [[P1 - Auditoria#- Representações Formais/Carta de Responsabilidade.]]: representação formal sobre planos futuros e viabilidade (NBC TA 580).
+
 ## - Utilização do Trabalho de Outros Profissionais.
 - [ ] status [dom:: 2] [peso:: 2]
 

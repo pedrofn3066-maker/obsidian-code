@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Auditoria
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Auditoria/21. Auditoria na escrita fiscal digi.pdf
   - inbox/RFB/Auditoria/md/21. Auditoria na escrita fiscal digi.md
   - inbox/RFB/Auditoria/22. Recomposição contábil do fluxo d.pdf
   - inbox/RFB/Auditoria/md/22. Recomposição contábil do fluxo d.md
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 10 - Auditoria Fiscal Digital (EFD, NF-e), Fluxo de Caixa e Importação
@@ -48,4 +48,13 @@ Nota temática que reúne auditoria fiscal digital (EFD e NF-e, já coberta exte
 
 ## Pendências de leitura
 
-- Leitura integral das 89 páginas de `21. Auditoria na escrita fiscal digi.md` e das 27 páginas de `22. Recomposição contábil do fluxo d.md` (116 páginas no total) antes de alterar o status para `fichado`, priorizando o PDF 22.
+- Concluída em 13/12/2026.
+
+## Registro de absorção (13/12/2026)
+
+- **Destino:** [[P1 - Auditoria]] (`+45` linhas em `## - Auditoria Fiscal;`):
+  - `### 1. DECRETO Nº 6.022/2007`: 1 FGV nova (EPE 2024 — benefícios do SPED).
+  - `### 2. AJUSTE SINIEF Nº 02/2009 — EFD`: 1 FGV nova (Pref. SJC 2024 — assinatura com certificado digital A1/A3 na sucessão).
+  - `### 3. AJUSTE SINIEF Nº 07/2005 — NF-e`: 3 FGV novas (SEFAZ-RJ 2011, 2010 e 2008 — DANFE simplificado, NCM, validade jurídica).
+  - Novo `### 5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001`: teoria do PDF 22 (maior saldo credor na recomposição, suprimento simulado = efetividade + origem, LC 105/2001 arts. 1º, 5º, 6º, 9º, 10 e 11 com literais, Lupa, pontes para `Presunção de omissão de receitas` e `P2 - Legislação Aduaneira`) + 1 FGV nova (TCM-PA 2008).
+- **Questões FGV absorvidas:** 6 novas e distintas (7 no total nos 2 PDFs − 1 já absorvida na Ficha 08: `TCM-RJ 2008`).

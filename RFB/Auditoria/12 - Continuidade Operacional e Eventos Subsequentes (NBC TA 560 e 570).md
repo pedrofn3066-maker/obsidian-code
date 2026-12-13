@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Auditoria
 prioridade: baixa
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Auditoria/12. Continuidade normal dos negócios.pdf
   - inbox/RFB/Auditoria/md/12. Continuidade normal dos negócios.md
   - inbox/RFB/Auditoria/14. Transações e eventos subsequente.pdf
   - inbox/RFB/Auditoria/md/14. Transações e eventos subsequente.md
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 12 - Continuidade Operacional e Eventos Subsequentes (NBC TA 560 e 570)
@@ -39,4 +39,12 @@ Nota temática de revisão rápida e treino FGV para dois temas já bem cobertos
 
 ## Pendências de leitura
 
-- Leitura integral das 29 páginas de `12. Continuidade normal dos negócios.md` e das 48 páginas de `14. Transações e eventos subsequente.md` (77 páginas no total) antes de alterar o status para `fichado`.
+- Concluída em 13/12/2026.
+
+## Registro de absorção (13/12/2026)
+
+- **Destino:** [[P1 - Auditoria]] (`+52` linhas):
+  - `## - Transações e Eventos Subsequentes.`: quadro FGV com **5 FGV novas** (IMBEL 2021 ×2, FUNSAÚDE-CE 2021, ISS Cuiabá 2016, TCM-SP 2015).
+  - Novo `### Avaliação, Prazo (12 Meses), Outros Indicadores e Impacto no Relatório (NBC TA 570)` em `## - Continuidade Normal das Atividades da Entidade;`: prazo mínimo de 12 meses, procedimentos adicionais, 3ª categoria *Outros* fechando a pendência do item **A3**, matriz de impacto no relatório, Lupa, pontes e quadro FGV (`FUNSAÚDE-CE 2021` vinculada à `#1806342` + referência à `Pref. Salvador 2017`).
+- **Questões FGV absorvidas:** 5 novas em Eventos Subsequentes + vínculo de 1 em Continuidade (13 ocorrências brutas − 6 duplicadas internas = 7 únicas; `Pref. Salvador 2017` já registrada na Ficha 09).
+- **Marco:** **Auditoria 12/12 concluída.**
