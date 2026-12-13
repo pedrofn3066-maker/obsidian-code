@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Auditoria
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Auditoria/5. Procedimentos de auditoria. Teste.pdf
   - inbox/RFB/Auditoria/md/5. Procedimentos de auditoria. Teste.md
   - inbox/RFB/Auditoria/6. Amostragem em Auditoria. (NBC TA.pdf
   - inbox/RFB/Auditoria/md/6. Amostragem em Auditoria. (NBC TA.md
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 06 - Procedimentos, Evidências, Circularização e Amostragem (NBC TA 500, 505 e 530)
@@ -42,4 +42,12 @@ Nota temática do núcleo de alta incidência na FGV (amostragem, evidência, co
 
 ## Pendências de leitura
 
-- Leitura integral das 173 páginas de `5. Procedimentos de auditoria. Teste.md` e das 129 páginas de `6. Amostragem em Auditoria. (NBC TA.md` (302 páginas no total) antes de alterar o status para `fichado`.
+- ~~Leitura integral das 173 páginas de `5. Procedimentos de auditoria. Teste.md` e das 129 páginas de `6. Amostragem em Auditoria. (NBC TA.md` (302 páginas no total) antes de alterar o status para `fichado`.~~ feita em 13/12/2026.
+
+## Registro de absorção (13/12/2026)
+
+- Leitura e distribuição concluídas de `5. Procedimentos de auditoria. Teste.md` (22 questões FGV novas e distintas; 2 já na nota — SEFAZ-AM 2022 Q38 e Q39 — e repetições entre teoria e cap. 5.7 fora) e `6. Amostragem em Auditoria. (NBC TA.md` (28 questões FGV novas e distintas; 2 já na nota — RFB 2023 Q55 e SEFAZ-AM 2022 Q35 — e repetições internas fora) em [[P1 - Auditoria]]; **4 `###` novos** fechando as lacunas da AFRFB 2023 (Q55, Q57 e Q70) e **50 questões FGV novas**.
+  - [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] (novo; regras A31, 7 procedimentos, especialista da administração + lupa + 18 FGV).
+  - [[P1 - Auditoria#Confirmações Externas / Circularização (NBC TA 505)]] (novo; positiva × negativa, em preto × em branco, recusa e resposta não recebida + lupa + 4 FGV).
+  - [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] (novo; tabela direta/inversa/negligenciável da amostra + lupa + 16 FGV).
+  - [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] (novo; 5 métodos, estratificação, anomalia e projeção + lupa + 12 FGV).

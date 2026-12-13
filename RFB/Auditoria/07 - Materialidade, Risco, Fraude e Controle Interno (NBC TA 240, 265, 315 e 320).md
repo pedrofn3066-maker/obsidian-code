@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Auditoria
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Auditoria/7. Materialidade, relevância e risco.pdf
   - inbox/RFB/Auditoria/md/7. Materialidade, relevância e risco.md
@@ -14,7 +14,7 @@ fontes:
   - inbox/RFB/Auditoria/md/9. Materialidade, relevância e risco.md
   - inbox/RFB/Auditoria/11. Controle interno (NBC TA 315, 26.pdf
   - inbox/RFB/Auditoria/md/11. Controle interno (NBC TA 315, 26.md
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 07 - Materialidade, Risco, Fraude e Controle Interno (NBC TA 240, 265, 315 e 320)
@@ -45,4 +45,12 @@ Nota temática do segundo eixo central da FGV na AFRFB 2023 (risco de distorçã
 
 ## Pendências de leitura
 
-- Leitura integral dos PDFs 7 (90 p.), 8 (59 p.), 9 (39 p.) e 11 (79 p.) — 267 páginas no total — antes de alterar o status para `fichado`, priorizando o PDF 11 (Controle Interno e NBC TA 315 R2).
+- Concluída em 13/12/2026.
+
+## Registro de absorção (13/12/2026)
+
+- **Destino:** [[P1 - Auditoria]] (`+210` linhas):
+  - Complementos em `#### 1. MATERIALIDADE E RELEVÂNCIA DE AUDITORIA` (NBC TA 320: materialidade de desempenho, risco de agregação, escolha do referencial/*benchmark*, setor público, revisão obrigatória A14 + 5 FGV do PDF 9) e `#### 2. RISCO DE AUDITORIA` (NBC TA 315 R2: RDR abrange erro e fraude — fecha lacuna da **AFRFB 2023 Q62** —, risco significativo, procedimentos de avaliação de riscos e limitações inerentes + 4 FGV do PDF 8).
+  - 2 `###` novos em `## - Fraude e Erro;`: `Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)` e `Comunicação de Fraude e Retirada do Trabalho (NBC TA 240)` (13 FGV do PDF 7, incl. 6 de 2024).
+  - 2 `###` novos em `## - Controle Interno da Entidade Auditada;`: `Conceito, Categorias (COSO), Limitações e 5 Componentes (NBC TA 315 R2)` (10 FGV do PDF 11) e `Comunicação de Deficiências de Controle Interno (NBC TA 265)` (fecha a lista integral dos indicadores do item A7 + confronto A6 × A7 + 2 FGV do PDF 11).
+- **Questões FGV absorvidas:** 34 novas e distintas (54 ocorrências brutas nos 4 PDFs − 20 duplicadas internas).

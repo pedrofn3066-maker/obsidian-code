@@ -899,6 +899,33 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 Na auditoria de demonstrações contábeis, o gabarito está correto porque **a materialidade é, na sua essência, a aplicação prática da relevância para uma entidade específica**. É por isso que o item fala corretamente em "**importância relativa**" (que remete à relevância do erro ou item examinado).
 
 
+**Revisão, materialidade de desempenho, risco de agregação e referencial (*benchmark*) (NBC TA 320, itens 9–11, A3–A4, A13–A14; PDF Aud. 9, p. 11–13):**
+- **Materialidade global × específica × de desempenho:** ao estabelecer a estratégia global, o auditor fixa a materialidade para as DCs como um todo e, quando aplicável, níveis menores para classes específicas de transações, saldos ou divulgações (item 10). A **materialidade de desempenho** (ou para execução) é fixada em valor **inferior** à global (e às específicas) para reduzir a um nível adequadamente baixo o **risco de agregação** (probabilidade de que o agregado de distorções não corrigidas e não detectadas exceda a materialidade global).
+- **Escolha do referencial (*benchmark*, item A4):** aplica-se frequentemente um percentual a um referencial (lucro antes dos impostos, receita total, ativo total, PL etc.), sem percentual fixo *a priori* — é **julgamento profissional**, considerando elementos das DCs, foco dos usuários, natureza/ciclo de vida/setor, estrutura de financiamento (dívida × capital próprio) e volatilidade do referencial. No **setor público (item A3)**, legisladores e reguladores são os principais usuários e a materialidade é influenciada por lei, regulamentação e necessidades do público.
+- **Revisão obrigatória durante a auditoria (item A14):** a materialidade do planejamento **não é imutável** — deve ser revisada se ocorrer mudança nas circunstâncias, novas informações ou mudança no entendimento do auditor que o levariam a fixar valor diferente inicialmente.
+
+> [!quote]- Texto literal: NBC TA 320, itens 9, 10, 11 e A14 (PDF Aud. 9, p. 11 e 13)
+> 9. Para fins das normas de auditoria, os seguintes termos têm os significados atribuídos a seguir:
+> (a) materialidade de desempenho o valor ou valores definidos pelo auditor como menor do que a materialidade das demonstrações contábeis como um todo a fim de reduzir o risco de agregação a um nível adequado. Se aplicável, a materialidade de desempenho também se refere ao valor ou valores definidos pelo auditor em um nível inferior ao nível ou níveis de materialidade de classes específicas de transações, saldos contábeis ou divulgações.
+> (b) Risco de agregação – A probabilidade de que o agregado de distorções não corrigidas e não detectadas exceda a materialidade das demonstrações contábeis como um todo.
+>
+> 10. Ao estabelecer a estratégia global de auditoria, o auditor deve determinar a materialidade para as demonstrações contábeis como um todo. (...)
+> 11. O auditor deve determinar a materialidade para execução da auditoria com o objetivo de avaliar os riscos de distorções relevantes e determinar a natureza, a época e a extensão de procedimentos adicionais de auditoria.
+>
+> A14. A materialidade das demonstrações contábeis como um todo (...) pode precisar ser revista em decorrência de mudança nas circunstâncias que ocorreram durante a auditoria (...), novas informações, ou mudança no entendimento do auditor sobre a entidade e suas operações em decorrência da execução de procedimentos adicionais de auditoria.
+
+> [!tip]- Lupa: materialidade global × execução × revisão
+> **A ideia:** a materialidade global é o teto para as DCs como um todo; a de execução (desempenho) é uma margem de segurança **abaixo** dela para evitar que várias pequenas distorções somadas ultrapassem o teto (**risco de agregação**).
+> **Relação com os testes:** quanto **maior** o risco/expectativa de distorções → **menor** a materialidade → **mais** testes substantivos.
+> **Erro clássico FGV:** dizer que materialidade é "apuração científica" ou "critério objetivo sem julgamento" (é julgamento profissional); dizer que "uma vez definida no planejamento não pode ser modificada" (deve ser revisada se mudarem as circunstâncias); ou que distorções relevantes são aquelas em que "é certo" que influenciarão decisões (a norma fala em **razoavelmente esperado**).
+
+> [!example]- Cobrado pela FGV (5 questões — PDF Aud. 9)
+> - **FGV · CGU 2022** → o auditor deve **revisar a materialidade** caso ocorra mudança nas circunstâncias durante a execução; errado fixar materialidade superior se espera mais distorções ou buscar consenso com a administração (gab. B) (p. 17–18).
+> - **FGV · FUNSAÚDE-CE 2021** → é razoável que o auditor assuma que os usuários **reconhecem as incertezas inerentes à mensuração de valores baseados no uso de estimativas** (gab. D) (p. 18–19).
+> - **FGV · IMBEL 2021** → julgamentos sobre materialidade são feitos à luz das circunstâncias e afetados pela **magnitude e natureza** das distorções, ou combinação de ambas; errado falar em "é certo", "usuários primários" ou "não deve ser modificada" (gab. B) (p. 32).
+> - **FGV · SMF Cuiabá 2016** → valores fixados pelo auditor para reduzir a um nível baixo a probabilidade de distorções não corrigidas e não detectadas em conjunto excederem a materialidade global = **materialidade para execução da auditoria** (gab. A) (p. 23).
+> - **FGV · Pref. Recife 2014** → incorreta: dizer que a determinação da materialidade é questão de **"apuração científica"** (é julgamento profissional) (gab. A) (p. 24).
+
 #### 2. RISCO DE AUDITORIA
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
@@ -956,6 +983,30 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - - Estes procedimentos, por si só, **NÃO fornecem evidências de auditoria apropriada e suficiente** para suportar a opinião de auditoria.
 
 ![[Pasted image 20260817083040.png|999]]
+
+**Risco de distorção relevante (erro e fraude), risco significativo e limitações inerentes (NBC TA 315 R2, itens 4, 13–14, 28; NBC TA 200, A39–A47; PDF Aud. 8, p. 7–11):**
+- **Risco de distorção relevante (RDR) abrange erro e fraude:** os procedimentos de avaliação de riscos visam identificar e avaliar os riscos de distorção relevante **independentemente se causados por fraude ou erro**, nos dois níveis (geral das DCs e da afirmação) — ponto decisivo da **FGV 2023 · RFB (Gerais) · Q62**.
+- **Risco inerente e risco de controle são riscos da entidade** (existem independentemente da auditoria); o auditor **só controla o risco de detecção (RD)**, que tem relação **inversa** com o RDR. **Nenhum risco é eliminado a zero** (nem RC, nem RD, nem RA), por força das limitações inerentes da auditoria e do controle interno — **sempre existe risco de controle e sempre existe risco de detecção** (A41 e A46).
+- **Procedimentos de avaliação de riscos (item 14):** (a) indagações à administração e a outros (inclusive auditoria interna); (b) procedimentos analíticos; (c) observação e inspeção.
+- **Risco significativo (NBC TA 315 R2, item 4(l)):** risco identificado de distorção relevante (i) cuja avaliação do risco inerente está próxima ao limite superior do **spectrum de risco inerente** (combinação de probabilidade e magnitude pelos fatores de risco inerente), ou (ii) que deve ser tratado como significativo por outras normas (ex.: risco de burla de controles na NBC TA 240). Na NBC TA 315 (R1) — ainda cobrada em provas —, os fatores para julgar risco significativo incluíam: risco de fraude, eventos econômicos/contábeis recentes significativos, complexidade das transações, partes relacionadas significativas, alto grau de subjetividade/incerteza de mensuração e transações significativas fora do curso normal dos negócios.
+
+> [!quote]- Texto literal: NBC TA 315 (R2), itens 4(j), 4(l), 13 e 14 (PDF Aud. 8, p. 9–10)
+> 4. (...) (j) Procedimentos de avaliação de riscos são procedimentos de auditoria planejados e realizados para identificar e avaliar os riscos de distorção relevante independentemente se causados por fraude ou erro nos níveis das demonstrações contábeis e da afirmação.
+> (l) Risco significativo é o risco identificado de distorção relevante: (i) para o qual a avaliação do risco inerente está próxima ao limite superior do spectrum de risco inerente devido à extensão na qual os fatores de risco inerentes afetam a combinação de probabilidade de ocorrência da distorção e a magnitude da distorção potencial caso ocorra a distorção; ou (ii) ele deve ser tratado como risco significativo de acordo com os requisitos de outras normas de auditoria.
+>
+> 13. O auditor deve planejar e realizar procedimentos de avaliação de riscos para obter evidência de auditoria que forneça uma base adequada para: (a) a identificação e a avaliação dos riscos de distorção relevante, independentemente se causados por fraude ou erro, nos níveis das demonstrações contábeis e da afirmação; e (b) o planejamento de procedimentos adicionais de auditoria de acordo com a NBC TA 330.
+> 14. Os procedimentos de avaliação de riscos devem incluir: (a) indagações junto à administração e a outros indivíduos apropriados da entidade, incluindo indivíduos da função de auditoria interna (caso essa função exista); (b) procedimentos analíticos; (c) observação e inspeção.
+
+> [!tip]- Lupa: quem controla qual risco e a pegadinha do "sempre"
+> **A ideia:** $RA = RI \times RC \times RD$. Os dois primeiros ($RI$ e $RC$) compõem o **RDR** e pertencem à **entidade**; o auditor só mexe no **$RD$** (mais testes, mais persuasivos → menor $RD$).
+> **Exceção à regra do "sempre":** em auditoria, afirmações com "sempre" costumam ser falsas, mas a NBC TA 200 (A41 e A46) crava literalmente que **algum risco de controle sempre existe** e **sempre existe risco de detecção** — nunca são eliminados a zero.
+> **Erro clássico FGV:** dizer que controles internos eficazes *eliminam* o risco de controle (só reduzem), que procedimentos de auditoria reduzem o *risco inerente* (só reduzem o de detecção), ou confundir a definição de risco inerente ("antes de considerar controles") com risco de controle ("não prevenido/detectado pelo controle interno").
+
+> [!example]- Cobrado pela FGV (4 questões — PDF Aud. 8)
+> - **FGV · CGU 2022** → quanto **maiores** os riscos de distorção relevante, **menor** o risco de detecção aceitável; errado dizer que controle eficaz elimina RC ou que procedimento de auditoria reduz RI (gab. C) (p. 20–21).
+> - **FGV · SEFAZ-AM 2022** → definição literal de **risco de controle**: distorção relevante em uma afirmação que não seja prevenida, detectada e corrigida tempestivamente pelo controle interno da entidade (gab. E) (p. 29).
+> - **FGV · ALBA 2014** → aspectos para julgar risco significativo (NBC TA 315): fraude, complexidade, partes relacionadas e subjetividade na mensuração; **exceção**: "nível de controle da distorção relevante" (gab. E) (p. 29–30).
+> - **FGV · Hemocentro-SP 2013** → corretas I (conceito de risco de auditoria) e III (avaliar ambiente de controle, políticas de pessoal e segregação); errada II por atribuir ao risco de controle o conceito de **risco inerente** ("antes de conhecer a eficácia dos controles") (gab. E) (p. 21–22).
 
 ### Avaliação das distorções identificadas (NBC TA 450 R1)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1165,6 +1216,99 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > **Como cobrou:** conceito — Confiabilidade da evidência (asseguração); a certa é "(B) A evidência que é gerada internamente é mais confiável quando os controles relacionados são efetivos."
 > **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q70]]
 
+### Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Natureza e alcance da evidência (NBC TA 500, A1–A2):** tem natureza **cumulativa**; abrange informações que corroboram **e que contradizem** as afirmações da administração; inclusive a **ausência de informações** (ex.: recusa da administração em fornecer representação solicitada) constitui evidência de auditoria *(PDF 5, pp. 6–8)*.
+- **Hierarquia de confiabilidade da evidência (NBC TA 500, A31 — regra de ouro da FGV):**
+  1. Evidência obtida de **fontes independentes externas** à entidade é mais confiável que a interna;
+  2. Evidência gerada **internamente** é mais confiável quando os **controles relacionados são efetivos** *(cobrado na RFB 2023 Q70)*;
+  3. Evidência obtida **diretamente pelo auditor** (ex.: observação da aplicação de controle) é mais confiável que a obtida indiretamente ou por inferência (ex.: indagação);
+  4. Evidência em **forma documental** (papel, eletrônica ou outra mídia) é mais confiável que a obtida **verbalmente**;
+  5. Evidência fornecida por **documentos originais** é mais confiável que a obtida por fotocópias ou fac-símiles.
+- **Os 7 procedimentos de auditoria (NBC TA 500, A14–A25):**
+  1. **Inspeção:** exame de registros ou documentos (internos ou externos, em papel ou mídia eletrônica) ou **exame físico de ativo tangível**;
+  2. **Observação:** exame de processo ou procedimento **executado por outros** (ex.: acompanhar funcionários contando estoque) — fornece evidência apenas quanto ao **momento** em que ocorre;
+  3. **Confirmação externa (circularização):** evidência obtida diretamente de **terceiro** em resposta escrita/eletrônica ao auditor;
+  4. **Recálculo:** verificação da **exatidão matemática** de documentos ou registros;
+  5. **Reexecução:** execução **independente pelo auditor** de procedimentos ou controles originalmente realizados como parte do controle interno da entidade;
+  6. **Procedimentos analíticos (revisão analítica — NBC TA 520):** avaliações de informações contábeis por análise de relações plausíveis entre dados financeiros e não financeiros (aplicável no planejamento, na execução como substantivo e na revisão final; se identificar flutuações inconsistentes → **indagação à administração** + evidência apropriada para as respostas);
+  7. **Indagação:** busca de informações junto a pessoas com conhecimento **financeiro ou não financeiro**, dentro ou fora da entidade (formal escrita ou informal oral); **sozinha, não fornece evidência suficiente** de ausência de distorção relevante nem da efetividade operacional dos controles; a avaliação das respostas é parte integral da indagação *(SEFAZ-AM 2022 Q39)*.
+- **Testes de observância (controles) × testes substantivos:** testes de observância avaliam com razoável segurança se os controles internos estão em efetivo funcionamento; testes substantivos (de detalhes e analíticos substantivos) buscam evidência quanto à **suficiência, exatidão e validade** dos saldos e transações *(PDF 5, pp. 38–43)*.
+- **Especialista da administração × fonte de informações externa (NBC TA 500, item 8):** quando a informação é preparada com o trabalho de especialista da administração, o auditor deve avaliar **competência, habilidades e objetividade** desse especialista, obter entendimento do trabalho e avaliar sua adequação como evidência *(CGU 2022)*.
+
+> [!quote]- Texto literal: NBC TA 500 — ausência de informações e objetivo *(PDF 5, pp. 6–8 e 85)*
+> "O auditor deve definir e executar procedimentos de auditoria que sejam apropriados às circunstâncias com o objetivo de obter evidência de auditoria apropriada e suficiente." (NBC TA 500, item 6)
+>
+> "A evidência de auditoria abrange informações que suportam e corroboram as afirmações da administração e qualquer informação que contradiga tais afirmações. Em alguns casos, a ausência de informações (por exemplo, a recusa da administração em fornecer uma representação solicitada) é utilizada pelo auditor e, portanto, também constitui evidência de auditoria." *(PDF 5, p. 7)*
+
+> [!tip]- Lupa: Hierarquia de confiabilidade (A31) × troca entre Observação, Inspeção e Reexecução
+> **A ideia em uma frase:** evidência **externa, direta, documental e original** vence interna, indireta, verbal e cópia — e a evidência interna ganha força quando os **controles relacionados são efetivos**.
+>
+> **O passo a passo para não errar os 3 procedimentos que a FGV mais mistura:**
+> 1. **Acompanha funcionário fazendo** (ex.: contagem de estoque) → **Observação** (vale só para aquele instante).
+> 2. **O próprio auditor examina documento ou conta o ativo** → **Inspeção**.
+> 3. **O próprio auditor refaz um controle interno da empresa** → **Reexecução** (se só refaz a conta matemática → **Recálculo**).
+>
+> **O erro clássico:** confundir **observação** (outros fazem) com **reexecução** (auditor refaz controle) ou **inspeção** (auditor examina documento/ativo); ou afirmar que a ausência de informação não é evidência (ela **constitui evidência**, TJ-PI 2015!).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Tipos de evidências]]: complementa suficiência × adequação e a tabela terminologia clássica × NBC TA 500.
+> - [[P1 - Auditoria#Testes de controle: quando, como e reaproveitamento (NBC TA 330 R1)]]: detalha quando executar testes de controle e testes substantivos.
+
+> [!example]- Questões FGV — Evidência e procedimentos de auditoria, NBC TA 500 e 520 (PDF 5 — 18 questões FGV)
+> - **CFC (2024 · Contador · ID 4001794658 · Gab E · p. 7):** I, II e III corretos sobre NBC TA 500: natureza cumulativa, obtida principalmente dos procedimentos durante o trabalho, incluindo fontes internas/externas e ausência de informações.
+> - **SEFAZ-MG (2023 · Auditor Fiscal · ID 4001301441 · Gab A · p. 84):** procedimento que busca informações junto a pessoas com conhecimento financeiro e não financeiro, dentro ou fora da entidade: **indagação**.
+> - **SEFAZ-AM (2022 · Auditor Fiscal · ID 4001161660 · Gab A · p. 85):** NBC TA 520 — flutuações inconsistentes em procedimentos analíticos: examinar por meio de **indagação à administração** e obtenção de evidência apropriada para as respostas.
+> - **SEFAZ-AM (2022 · Auditor Fiscal · PDF 5, p. 52 · Gab C):** adequação da evidência (medida da qualidade) corresponde a ser **relevante e confiável**.
+> - **CGU (2022 · Auditor Federal · PDF 5, p. 53 · Gab D):** empresa contratada para avaliar imóveis (especialista da administração) × empresa de publicações setoriais (fonte de informações externa): aplica-se o item 8 da NBC TA 500 à primeira (competência, habilidades e objetividade).
+> - **TCE-PI (2021 · Auditor de Controle Externo · ID 4000819066 · Gab C · p. 87):** finalidade do procedimento técnico de **inspeção**: **examinar o conteúdo de documentos** (e exame físico de ativos).
+> - **TCE-PI (2021 · Auditor · PDF 5, p. 54 · Gab C):** avaliar se a recepção e conferência de estoques era feita por funcionário adequado: **teste de observância** (controle).
+> - **TCE-AM (2021 · Auditor · ID 4000838413 · Gab C · p. 87):** característica da **revisão analítica**: pode ser aplicada no **planejamento, execução e revisão** do trabalho de auditoria.
+> - **DPE-RJ (2018 · Contador · ID 62130706 · Gab B · p. 18):** na Auditoria Interna, evidência **relevante** é a que **dá suporte às conclusões e recomendações**.
+> - **DPE-RJ (2018 · Contador · ID 62130717 · Gab D · p. 30):** acompanhar funcionários contando estoques + examinar por amostragem a condição dos itens: **observação e inspeção**.
+> - **MP-AL (2018 · Auditor · ID 62075476 · Gab E · p. 94):** **teste substantivo** busca comprovar a **validade e propriedade material** do tratamento de eventos e transações.
+> - **ALERJ (2017 · Especialista · PDF 5, p. 55 · Gab C):** evidências relacionadas à natureza × finalidade para validar registros contábeis.
+> - **TJ-RO (2015 · Contador · ID 1588325636 · Gab E · p. 90):** verificar se atividades são executadas conforme padrões (observação direta no momento): técnica do **teste flagrante** (observação in loco).
+> - **TJ-PI (2015 · Auditor · ID 1673607699 · Gab C · p. 95):** evidência apropriada e suficiente **pode decorrer de ausência de informações** (NBC TA 500, A1).
+> - **SUDENE-PE (2013 · Controlador Interno · ID 1200942392 · Gab A · p. 41):** **testes de observância** avaliam com razoável segurança se os procedimentos de controle interno estão em efetivo funcionamento e cumprimento.
+> - **CGE-MA (2013 · Auditor do Estado · ID 1136714879 · Gab A · p. 96):** incorreta: a confiabilidade da evidência **não** é maior quando obtida de fontes internas (é maior de fontes **independentes externas**).
+> - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 33045741 · Gab C · p. 13):** julgamento profissional e evidência de auditoria conforme normas do CFC.
+> - **SEFAZ-RJ (2011 · Analista · ID 34852563 · Gab E · p. 91):** auditoria de desempenho operacional/informações requeridas e classificação da auditoria especial.
+
+
+### Confirmações Externas / Circularização (NBC TA 505)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito e espécies (NBC TA 505, item 6):** evidência de auditoria obtida como resposta por escrito direta para o auditor de terceiro (parte que confirma), em papel, formato eletrônico ou outro meio *(PDF 5, pp. 43–49)*:
+  - **Solicitação de confirmação positiva:** a parte que confirma deve responder **diretamente ao auditor** indicando se **concorda ou discorda** das informações, ou fornecendo as informações solicitadas (**em preto / fechada** = informa o saldo para confirmar; **em branco / aberta** = pede que o terceiro informe o saldo, dando maior segurança contra subavaliação).
+  - **Solicitação de confirmação negativa:** a parte que confirma deve responder **somente se discordar** das informações fornecidas — fornece evidência **menos persuasiva** e **não** deve ser usada como único procedimento substantivo, salvo quando presentes **4 condições cumulativas** (risco de distorção relevante avaliado como **baixo** + população com **grande número de saldos pequenos e homogêneos** + **taxa de exceção esperada muito baixa** + o auditor desconhece circunstâncias que levem os destinatários a desconsiderar a solicitação).
+- **Resposta não recebida e exceção:** **resposta não recebida** = ausência de resposta ou resposta incompleta a confirmação positiva, ou devolução sem entrega → exige **procedimentos alternativos** de auditoria. **Exceção** = resposta que indica diferença entre a informação solicitada/constante nos registros da entidade e a informada pela parte que confirma.
+- **Recusa da administração (NBC TA 505, item 8):** o auditor deve **(a)** indagar sobre os motivos e buscar evidência de sua validade/razoabilidade; **(b)** avaliar implicações na avaliação dos riscos (inclusive risco de fraude); e **(c)** executar procedimentos alternativos. Se a recusa for **não razoável** ou não obtiver evidência alternativa suficiente → comunicar aos responsáveis pela governança e avaliar efeito na opinião (NBC TA 705).
+- **Classificação dos resultados (NBC TA 505, A24):** respostas apropriadas; respostas consideradas não confiáveis; respostas não recebidas; e exceções *(SUDENE-PE 2013)*.
+
+> [!quote]- Texto literal: NBC TA 505 — resposta não recebida *(PDF 5, p. 13)*
+> "Resposta não recebida é quando a parte que confirma não responde ou não responde de maneira completa a uma solicitação de confirmação positiva, ou a devolução de uma solicitação de confirmação não entregue (devolução pelo correio, por exemplo, para um destinatário não localizado)." *(SEFAZ-RJ 2011 / NBC TA 505, item 6)*
+
+> [!tip]- Lupa: Positiva × Negativa e "Em Preto" × "Em Branco" (circularização na FGV)
+> **A ideia em uma frase:** a **positiva** exige resposta sempre (concordando ou discordando); a **negativa** só pede resposta se discordar — e por isso só entra sozinha quando risco e taxa de exceção são **baixos** e há muitos saldos pequenos e homogêneos.
+>
+> **O passo a passo:**
+> 1. **Positiva em preto (fechada):** leva o valor/saldo já preenchido para o terceiro confirmar ou contestar (PGE-RO 2015).
+> 2. **Positiva em branco (aberta):** não informa o valor — o terceiro preenche; mais forte contra omissão/subavaliação, mas tem menor taxa de resposta.
+> 3. **Não respondeu à positiva?** Não presume concordância! É **resposta não recebida** → aplicar **procedimentos alternativos**.
+>
+> **O erro clássico:** achar que o silêncio numa confirmação **positiva** equivale a concordância (só na negativa o silêncio é tratado como ausência de objeção — e ainda assim com força probatória bem menor!).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Tipos de evidências]]: traz a RFB 2023 Q57 (confirmação positiva para existência de contas a receber).
+
+> [!example]- Questões FGV — Confirmações externas / circularização, NBC TA 505 (PDF 5 — 4 questões FGV)
+> - **TCE-PI (2021 · Auditor · PDF 5, p. 55 · Gab D):** solicitação a fornecedor exigindo resposta em concordância ou não com o conteúdo informado: **solicitação de confirmação positiva**.
+> - **PGE-RO (2015 · Contador · ID 1687477891 · Gab B · p. 89):** técnica em que o auditor requer informações de terceiros **com a indicação de quantitativos ou valores** (Res. CNJ 171/2013): **circularização positiva em preto** (fechada).
+> - **SUDENE-PE (2013 · Controlador Interno · ID 1200763199 · Gab E · p. 46):** classificação dos resultados das confirmações externas individuais (todos corretos): respostas apropriadas, respostas não confiáveis, respostas não recebidas e exceções.
+> - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 33043658 · Gab C · p. 13):** literalidade de **resposta não recebida** na NBC TA 505 (não responde, responde incompletamente à positiva, ou devolução sem entrega).
+
 ## Tipos de evidências 
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 5]
 ![[Pasted image 20260817090428.png|751]]
@@ -1257,6 +1401,82 @@ _Representação_:
 
 
 
+
+### Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Responsabilidades (NBC TA 240 R1, itens 4–7 e 10; PDF Aud. 7, p. 7–8 e 74–80):**
+- **Prevenção e detecção da fraude:** a **principal responsabilidade** é dos **responsáveis pela governança da entidade e da sua administração** (criar cultura de honestidade/ética, prevenção e dissuasão). O auditor **não** tem essa responsabilidade principal e **não** estabelece juridicamente se houve fraude.
+- **Responsabilidade e objetivos do auditor (itens 5 e 10):** obter **segurança razoável** (nunca garantia/absoluta, devido às limitações inerentes) de que as DCs como um todo não contêm distorções relevantes causadas por fraude ou erro. Seus 3 objetivos (item 10): (a) identificar e avaliar os riscos de distorção relevante decorrente de fraude; (b) obter evidência suficiente e apropriada sobre esses riscos por meio de respostas apropriadas; (c) responder adequadamente face à fraude ou suspeita de fraude identificada.
+- **Hierarquia do risco de não detecção (itens 6 e 7):**
+  - Risco de não detectar distorção relevante por **fraude** > por **erro** (esquemas sofisticados de ocultação: falsificação, omissão deliberada, falsas representações, **conluio**).
+  - Risco de não detectar fraude da **administração** > fraude de **empregados** (posição privilegiada para manipular registros direta ou indiretamente e **burlar controles**).
+
+**Dois tipos de distorções intencionais pertinentes ao auditor (NBC TA 240 R1, itens 3 e A4; PDF Aud. 7, p. 7 e 77–78):**
+1. **Informações contábeis fraudulentas:** manipulação/falsificação/alteração de registros ou documentos; omissão, antecipação ou atraso intencional no reconhecimento de eventos/operações do período; aplicação intencionalmente incorreta de princípios contábeis; ajustes indevidos em premissas de estimativas; lançamentos fictícios no diário (especialmente no fim do período).
+2. **Apropriação indevida de ativos:** furto de ativos físicos ou propriedade intelectual; desvio de recebimentos (contas já baixadas); pagamentos a fornecedores fictícios por bens/serviços não recebidos; uso de ativos da entidade para uso pessoal ou garantia pessoal.
+
+**Ceticismo, respostas globais e burla de controles (itens 12–14, 30, 32–33; PDF Aud. 7, p. 8–10):**
+- **Ceticismo profissional:** manter durante toda a auditoria, **não obstante a experiência passada** sobre honestidade da administração; se houver indício de documento inautêntico ou resposta inconsistente, **investigar**.
+- **Respostas globais (item 30):** (a) alocar e supervisionar pessoal conforme conhecimento, aptidão, capacidade e risco; (b) avaliar políticas contábeis subjetivas/complexas; (c) incorporar **elemento de imprevisibilidade** na natureza, época e extensão dos procedimentos (nunca com anúncio prévio rotineiro).
+- **Risco de burla de controles pela administração (itens 32–33):** está **presente em todas as entidades** e é sempre tratado como **risco significativo**. Independentemente da avaliação, o auditor **deve**: (a) testar lançamentos no livro diário/razão e ajustes (especialmente de fim de período); (b) revisar estimativas contábeis em busca de vícios/tendenciosidade; (c) avaliar a justificativa de negócio de **operações significativas fora do curso normal** (indicadores de alerta: forma excessivamente complexa, falta de discussão com governança e documentação inadequada, mais ênfase no tratamento contábil que na razão econômica, partes relacionadas não consolidadas sem revisão/aprovação).
+
+> [!quote]- Texto literal: NBC TA 240 (R1), itens 4, 5, 6, 7, 10, 30 e 32 (PDF Aud. 7, p. 8–10 e 75–79)
+> 4. A principal responsabilidade pela prevenção e detecção da fraude é dos responsáveis pela governança da entidade e da sua administração. (...)
+> 5. O auditor que realiza auditoria de acordo com as normas de auditoria é responsável por obter segurança razoável de que as demonstrações contábeis, como um todo, não contêm distorções relevantes, causadas por fraude ou erro. (...)
+> 6. (...) O risco de não ser detectada uma distorção relevante decorrente de fraude é mais alto do que o risco de não ser detectada uma fraude decorrente de erro. Isso porque a fraude pode envolver esquemas sofisticados e cuidadosamente organizados, destinados a ocultá-la, tais como falsificação, omissão deliberada no registro de operações ou prestação intencional de falsas representações ao auditor. (...)
+> 7. Além disso, o risco do auditor não detectar uma distorção relevante decorrente de fraude da administração é maior do que no caso de fraude cometida por empregados, porque a administração frequentemente tem condições de manipular, direta ou indiretamente, os registros contábeis, apresentar informações contábeis fraudulentas ou burlar procedimentos de controle destinados a prevenir fraudes semelhantes, cometidas por outros empregados.
+> 10. Os objetivos do auditor são: (a) identificar e avaliar os riscos de distorção relevante nas demonstrações contábeis decorrente de fraude; (b) obter evidências de auditoria suficientes e apropriadas sobre os riscos identificados de distorção relevante decorrente de fraude, por meio da definição e implantação de respostas apropriadas; e (c) responder adequadamente face à fraude ou à suspeita de fraudes identificada durante a auditoria.
+> 30. Ao determinar respostas globais para enfrentar os riscos avaliados de distorção relevante nas demonstrações contábeis, o auditor deve: (a) alocar e supervisionar o pessoal (...); (b) avaliar se a seleção e a aplicação de políticas contábeis (...) podem ser indicadores de informação financeira fraudulenta (...); e (c) incorporar elemento de imprevisibilidade na seleção da natureza, época e extensão dos procedimentos de auditoria.
+> 32. (...) Embora o nível do risco de burlar controles pela administração varie de entidade para entidade, o risco, não obstante, está presente em todas as entidades. Como tal burla pode ocorrer de maneira imprevisível, ela é um risco de distorção relevante decorrente de fraude e, portanto, um risco significativo.
+
+> [!tip]- Lupa: fraude × erro e administração × empregados (campeãs da FGV 2023–2024)
+> **A ideia:** a FGV repete à exaustão dois pares de comparação: (1) **fraude > erro** (motivo: ocultação sofisticada e conluio); (2) **administração > empregados** (motivo: capacidade de manipular registros e burlar controles).
+> **Pegadinha sutil (SJC 2024):** a banca mistura o *motivo* do item 6 ("esquemas sofisticados destinados a ocultá-la") na alternativa sobre fraude da *administração* (item 7) — para administração, o motivo literal é a capacidade de **manipular registros contábeis e burlar controles**.
+> **Separando os 2 tipos:** mexeu no **registro/reconhecimento** (omitir, antecipar, atrasar, estimativa enviesada) = **informação contábil fraudulenta**; mexeu no **bem/dinheiro** (furtar estoque, desviar recebimento, fornecedor fictício, uso pessoal) = **apropriação indevida de ativos**.
+
+> [!example]- Cobrado pela FGV (13 questões — PDF Aud. 7)
+> - **FGV · Pref. São José dos Campos 2024** → principal responsabilidade pela prevenção e detecção de fraude: **responsáveis pela governança da entidade e sua administração** (gab. E) (p. 74–75).
+> - **FGV · Pref. São José dos Campos 2024 (2ª)** → risco de não detectar fraude é maior na fraude da **administração**, pois tem condições de **manipular os registros contábeis**, direta ou indiretamente (pegadinha na E: trouxe motivo do item 6) (gab. D) (p. 76).
+> - **FGV · Pref. Nova Iguaçu 2024 (AFMT)** → entre os objetivos do auditor está **identificar e avaliar os riscos de distorção relevante decorrente de fraude** (não prevenir, dissuadir ou punir) (gab. D) (p. 75–76).
+> - **FGV · Pref. Nova Iguaçu 2024 (AFMT, 2ª)** → exceção à apropriação indevida de ativos: **omitir, antecipar ou atrasar o reconhecimento de eventos/operações** (isso é informação contábil fraudulenta) (gab. A) (p. 77–78).
+> - **FGV · Pref. Nova Iguaçu 2024 (Contador)** → lacunas: risco de não detectar fraude é mais **alto** que erro; e na fraude da administração é mais **alto** que na de empregados (gab. E) (p. 78–79).
+> - **FGV · Pref. Vitória 2024** → F-F-V: (F) principal responsabilidade não é do auditor; (F) quem obtém segurança razoável é o auditor, não a governança/administração; (V) há risco inevitável de não detecção pelas limitações inerentes (gab. D) (p. 79–80).
+> - **FGV · SEFAZ-MG 2023** → risco de não detecção é maior na **fraude**, por envolver conluio, falsificação, omissões intencionais, falsas declarações ou transgressão de controles (gab. E) (p. 36).
+> - **FGV · SEFAZ-ES 2021** → exceção aos indicadores de transações significativas fora do curso normal para fraude: **"a administração realiza apenas operações à vista"** (gab. B) (p. 38).
+> - **FGV · IMBEL 2021** → fator que distingue fraude de erro: **a fraude é intencional, enquanto o erro não é** (gab. A) (p. 37).
+> - **FGV · IMBEL 2021 (2ª)** → entre os principais responsáveis pela prevenção e detecção de fraude estão **os responsáveis pela governança** (gab. D) (p. 37).
+> - **FGV · Pref. Cuiabá 2016** → principais responsáveis pela detecção da fraude: **responsáveis pela governança da entidade e sua administração** (gab. D) (p. 39).
+> - **FGV · Pref. Recife 2014** → auditor não *garante* ausência de distorções (obtém segurança razoável); risco de fraude é mais *alto* que de erro; responsabilidade principal é da governança e administração (gab. oficial A no PDF, com comentário apontando erro nos itens I e II e acerto no III) (p. 39–40).
+> - **FGV · SEFAZ-RJ 2011** → literalidade do item 6: risco de não detectar distorção relevante por fraude é **mais alto** que por erro; erradas: anúncio prévio de testes (deve ser imprevisível) e independência da capacidade do auditor em relação à manipulação (gab. A) (p. 41–42).
+
+### Comunicação de Fraude e Retirada do Trabalho (NBC TA 240)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Comunicação de fraude ou suspeita de fraude (NBC TA 240 R1, itens 41, 42 e 44; PDF Aud. 7, p. 12–13):**
+- **À administração (item 41):** tempestivamente, à pessoa de **nível apropriado** (um nível acima dos suspeitos), **mesmo que o assunto pareça inconsequente/não relevante** (ex.: pequeno furto de funcionário de baixo escalão), salvo proibição legal.
+- **Aos responsáveis pela governança (item 42):** tempestivamente (**verbalmente ou por escrito**), salvo se todos os responsáveis pela governança estiverem envolvidos na administração ou houver proibição legal, quando envolver: (a) a **administração**; (b) **empregados com funções significativas no controle interno**; ou (c) **outros** cuja fraude gere distorção relevante nas DCs. Se suspeitar da administração, discutir com a governança a natureza, época e extensão dos procedimentos necessários para concluir a auditoria.
+- **Às autoridades reguladoras e de controle (item 44):** o dever de confidencialidade **não é absoluto** — quando lei, regulamento ou norma ética exigir (no Brasil: apenas quando a legislação previr expressamente, como BCB, CVM e Lei 9.613/98 — lavagem de dinheiro / Res. CFC 1.530/2017), o auditor deve comunicar à autoridade externa competente.
+- **Representação formal específica sobre fraude (item 40):** administração (e governança, quando apropriado) declara que: (a) reconhece responsabilidade pelo controle interno antifraude; (b) revelou os resultados da sua avaliação de risco de fraude; (c) revelou conhecimento de fraude/suspeita envolvendo administração, empregados-chave ou outros com efeito relevante; (d) revelou suspeitas/indícios comunicados por empregados, ex-empregados, analistas, reguladores ou outros.
+
+**Impossibilidade de continuar e retirada do trabalho (itens 39 e A55; PDF Aud. 7, p. 11):**
+- Em **circunstâncias excepcionais** que coloquem em dúvida a capacidade de continuar (exemplos A55: entidade não toma ação apropriada mesmo em fraude não relevante; risco significativo de fraude relevante e generalizada; preocupação significativa com competência ou integridade da administração/governança), o auditor deve: (a) determinar responsabilidades profissionais e legais (inclusive reporte a quem aprovou a contratação ou reguladores); (b) considerar **retirar-se do trabalho**, quando permitido por lei/regulamento; (c) se retirar-se, discutir a saída e as razões com o nível apropriado da administração e governança e verificar exigência legal/profissional de comunicar a terceiros.
+
+> [!quote]- Texto literal: NBC TA 240 (R1), itens 39, 41, 42 e 44 (PDF Aud. 7, p. 11–13)
+> 39. Se, como resultado de uma distorção decorrente de fraude ou suspeita de fraude, o auditor encontrar circunstâncias excepcionais que coloquem em dúvida sua capacidade de continuar a realizar a auditoria, este deve: (a) determinar as responsabilidades profissionais e legais aplicáveis à situação (...); (b) considerar se seria apropriado o auditor retirar-se do trabalho, quando essa saída for possível conforme a lei ou regulamentação aplicável; e (c) caso o auditor se retire: (i) discutir com pessoa no nível apropriado da administração e com os responsáveis pela governança a saída do auditor do trabalho e as razões para a interrupção; e (ii) determinar se existe exigência profissional ou legal de comunicar a retirada do auditor do trabalho e as razões da saída à pessoa ou pessoas que contrataram a auditoria ou, em alguns casos, às autoridades reguladoras.
+>
+> 41. Caso o auditor tenha identificado uma fraude ou obtido informações que indiquem a possibilidade de fraude, o auditor deve comunicar estes assuntos tempestivamente, salvo se proibido por lei ou regulamento, à pessoa de nível apropriado da administração que têm a responsabilidade primordial de prevenir e detectar fraude em assuntos relevantes no âmbito de suas responsabilidades.
+> 42. A menos que todos os responsáveis pela governança estejam envolvidos na administração da entidade, se o auditor tiver identificado ou suspeitar de fraude envolvendo: (a) a administração; (b) empregados com funções significativas no controle interno; ou (c) outros, cujas fraudes gerem distorção relevante nas demonstrações contábeis, o auditor deve comunicar tempestivamente esses assuntos aos responsáveis pela governança. (...)
+> 44. Caso o auditor tenha identificado ou suspeite de fraude, ele deve determinar se leis, regulamentos ou requisitos éticos relevantes: (a) exigem que o auditor comunique à autoridade competente externa à entidade; (b) estabelecem responsabilidades segundo as quais a comunicação à autoridade competente externa à entidade pode ser apropriada nas circunstâncias.
+
+> [!tip]- Lupa: escada de comunicação na fraude (NBC TA 240)
+> **A ideia:** **Administração** (qualquer fraude/suspeita, ainda que pequena) → **Governança** (verbal ou escrito, se envolver administração, empregado-chave no controle ou gerar distorção relevante) → **Autoridade externa** (só quando lei/regulamento exigir — quebra lícita do sigilo).
+> **Pegadinha clássica:** confundir o formato da NBC TA 240 (comunicação à governança pode ser **verbal ou por escrito**) com a NBC TA 265 (deficiência significativa de controle interno à governança é **sempre por escrito**). E lembrar que na **retirada**, ela só ocorre em circunstâncias **excepcionais** e quando **permitida por lei/regulamento**.
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#- Representações Formais/Carta de Responsabilidade.]]: a representação formal do item 40 da NBC TA 240 soma-se às da NBC TA 580.
+> - [[P1 - Auditoria#Comunicação de Deficiências de Controle Interno (NBC TA 265)]]: fraude da administração (relevante ou não) não prevenida pelo controle é indicador de deficiência significativa (A7).
+> - [[P1 - Auditoria#Gestão de risco de fraude e corrupção (Referencial TCU)]]: visão de prevenção e combate no setor público.
 
 ## - Representações Formais/Carta de Responsabilidade.
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -1372,6 +1592,113 @@ Resumo tec:
 > **O padrão:** Afirmativas sobre a NBC TA 530 em que só uma acerta a relação entre risco aceito e tamanho da amostra. (padrão de 1 prova FGV estadual, não confirmado)
 > **A armadilha:** 'eliminar o risco de amostragem', 'orçamento planejado' como critério e seleção que favorece as unidades 'mais representativas'.
 > **Como resolver:** Menor risco aceito = amostra maior; o risco de amostragem nunca é eliminado; toda unidade da população deve ter chance de ser selecionada.
+
+### Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Objetivo e definição (NBC TA 530, itens 4 e 5):** aplicar procedimentos de auditoria em **menos de 100%** dos itens de população relevante, de maneira que **todas as unidades de amostragem tenham a mesma chance de serem selecionadas**, para proporcionar **base razoável** para o auditor concluir quanto à população *(PDF 6, pp. 3–18)*.
+- **Amostragem estatística × não estatística:** a **estatística** reúne cumulativamente (i) seleção **aleatória** dos itens da amostra e (ii) uso da **teoria das probabilidades** para avaliar os resultados, incluindo a **mensuração do risco de amostragem**. A escolha entre estatística e não estatística é questão de **julgamento do auditor** — ⚠️ **o tamanho da amostra NÃO é critério válido** para distinguir uma da outra *(ALE-RO 2018)*. Na não probabilística/não estatística, **não** é possível estimar matematicamente o erro amostral *(TRF-1 2024)*.
+- **Risco de amostragem × risco não resultante de amostragem:**
+  - **Risco de amostragem:** risco de a conclusão baseada na amostra diferir da conclusão se toda a população fosse testada. **Nunca pode ser eliminado** (só reduzido a nível aceitavelmente baixo aumentando a amostra). Leva a dois tipos de erro: **(1) Efetividade** (mais grave — leva a opinião inadequada: controles parecem mais efetivos do que são, ou distorção relevante não parece existir); **(2) Eficiência** (leva a **trabalho adicional** para provar que as conclusões iniciais estavam incorretas — *SEFAZ-MG 2023*).
+  - **Risco não resultante de amostragem:** conclusão errônea por qualquer outra razão (uso de procedimentos inapropriados, interpretação errônea da evidência, não reconhecimento de distorção ou desvio — *Pref. São José dos Campos 2024*).
+- **Fatores que afetam o tamanho da amostra (NBC TA 530, Apêndices 2 e 3 — campeão da FGV e cobrado na RFB 2023 Q55):**
+
+| Fator (quando AUMENTA) | Efeito no tamanho da amostra | Relação |
+| --- | --- | --- |
+| Avaliação do **risco de distorção relevante** (ou extensão em que o risco considera controles) | **Aumenta** | Direta |
+| **Taxa esperada de desvio** (controles) ou **distorção esperada** (detalhes) | **Aumenta** | Direta |
+| **Nível de segurança desejado** pelo auditor | **Aumenta** | Direta |
+| **Taxa tolerável de desvio** (controles) ou **distorção tolerável** (detalhes) | **Diminui** | Inversa |
+| **Risco de amostragem que o auditor aceita** | **Diminui** | Inversa |
+| Uso de **outros procedimentos substantivos** direcionados à mesma afirmação (detalhes) | **Diminui** | Inversa |
+| **Estratificação** da população (quando apropriada — detalhes) | **Diminui** | Inversa |
+| **Quantidade de unidades de amostragem na população** (populações grandes) | **Efeito negligenciável** (pouco ou nenhum) | Neutra |
+
+- **Item selecionado sem possibilidade de aplicar o procedimento (item 11):** se não puder aplicar o procedimento nem procedimento alternativo adequado, o auditor deve tratar o item como **desvio do controle** (testes de controles) ou **distorção** (testes de detalhes) *(SMF Cuiabá 2024)*.
+
+> [!quote]- Texto literal: NBC TA 530 — definição de amostragem e distorção tolerável *(PDF 6, pp. 3 e 11)*
+> "Amostragem em auditoria é a aplicação de procedimentos de auditoria em menos de 100% dos itens de população relevante para fins de auditoria, de maneira que todas as unidades de amostragem tenham a mesma chance de serem selecionadas para proporcionar uma base razoável que possibilite o auditor concluir sobre toda a população." (NBC TA 530, item 5, *a*)
+>
+> "Distorção tolerável é um valor monetário definido pelo auditor para obter um nível apropriado de segurança de que esse valor monetário não seja excedido pela distorção real na população." (NBC TA 530, item 5, *i*)
+
+> [!tip]- Lupa: Macete da tabela do tamanho da amostra (NBC TA 530, Apêndices 2 e 3)
+> **A ideia em uma frase:** tudo o que deixa o auditor **mais desconfiado ou exigente** (maior risco, maior erro esperado, maior segurança desejada) **AUMENTA** a amostra; tudo o que deixa o auditor **mais folgado ou ajudado** (maior tolerância, mais outros testes, estratificação) **DIMINUI** a amostra; e o **tamanho da população** (em populações grandes) tem efeito **negligenciável**.
+>
+> **O passo a passo para resolver em 10 segundos (padrão RFB 2023 Q55 e CVM 2024):**
+> 1. Pergunte: *"Isso me deixa mais alerta ou mais relaxado?"*
+> 2. **Mais alerta → aumenta amostra:** risco de distorção ↑, erro/desvio esperado ↑, segurança desejada ↑.
+> 3. **Mais relaxado → diminui amostra:** distorção/desvio **tolerável** ↑, risco de amostragem aceito ↑, outros testes substantivos na mesma afirmação ↑, estratificação.
+> 4. **Armadilha clássica:** número de itens da população ↑ → efeito **negligenciável** (SEFAZ-MG 2023!).
+>
+> **O erro clássico:** confundir **distorção esperada** (aumenta a amostra) com **distorção tolerável** (diminui a amostra — Pref. Nova Iguaçu 2024 e CVM 2024!).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Avaliação das distorções identificadas (NBC TA 450 R1)]]: conecta a distorção projetada da amostra com a avaliação global de distorções.
+
+> [!example]- Questões FGV — Conceitos, risco de amostragem e tamanho da amostra, NBC TA 530 (PDF 6 — 16 questões FGV)
+> - **SMF Cuiabá (2024 · Auditor Fiscal · ID 4001892696 · Gab C · p. 16):** impossibilidade de aplicar procedimento definido ou alternativo em item selecionado: tratar como **desvio** (testes de controles) ou **distorção** (testes de detalhes) (item 11).
+> - **Pref. São José dos Campos (2024 · Auditor Tributário · ID 4001507214 · Gab E · p. 95):** objetivo da amostragem (item 4): **proporcionar base razoável para o auditor concluir quanto à população** da qual a amostra é selecionada.
+> - **Pref. São José dos Campos (2024 · Auditor Tributário · ID 4001507494 · Gab E · p. 95):** exemplos de **risco não resultante de amostragem** (I, II e III corretos): procedimentos inapropriados, interpretação errônea da evidência e não reconhecimento de distorção/desvio.
+> - **CVM (2024 · Inspetor · ID 4001670695 · Gab E · p. 98):** sequência direta/inversa: distorção tolerável ↑ (**diminui**), risco/esperada ↑ (**aumenta**, **aumenta**), outros procedimentos ↑ (**diminui**).
+> - **Pref. Nova Iguaçu (2024 · Auditor Fiscal · ID 4001921526 · Gab B · p. 100):** V–F–F sobre testes de detalhes: quanto maior a **distorção tolerável**, **menor** a amostra (inversa); maior risco = maior amostra.
+> - **Pref. Nova Iguaçu (2024 · Contador · ID 4001926637 · Gab A · p. 101):** só I correta: definir amostra considerando finalidade do procedimento e características da população; errado II (**nunca se elimina** o risco de amostragem).
+> - **TRF-1 (2024 · Analista Contabilidade · ID 4001790412 · Gab D · p. 102):** amostragem **não probabilística** (não estatística): **impossibilita a estimação matemática do erro amostral**.
+> - **Pref. Macaé (2024 · Auditor Fiscal · ID 4001834480 · Gab E · p. 103):** I, II e III corretos sobre seleção de itens com mesma chance de serem selecionados (NBC TA 530, item 8).
+> - **SEFAZ-MG (2023 · Auditor Fiscal · ID 4001301438 · Gab C · p. 105):** risco de amostragem ligado à **eficiência**: pode levar a **trabalho adicional** para estabelecer que as conclusões iniciais estavam incorretas.
+> - **SEFAZ-MG (2023 · Auditor Fiscal · ID 4001301440 · Gab A · p. 106):** fator de **efeito negligenciável** no tamanho da amostra: **aumento na quantidade de unidades de amostragem na população**.
+> - **SEFAZ-AM (2022 · Técnico Arrecadação · ID 4001163276 · Gab D · p. 50):** fator que provoca **aumento** do tamanho da amostra: **aumento no valor da distorção esperada** na população.
+> - **SEFAZ-ES (2021 · Auditor Fiscal · ID 4000825012 · Gab E · p. 52):** par fator/efeito correto em testes de controle: **aumento na taxa esperada de desvio → aumento** da amostra.
+> - **TCE-AM (2021 · Auditor · ID 4000816420 · Gab A · p. 51):** aumento na taxa esperada de desvio provoca **aumento do tamanho da amostra para testes de controles**.
+> - **TCU (2021 · Auditor Federal · ID 4000991298 · Gab B · p. 108):** cálculo estatístico de tamanho de amostra em população finita (> 500 elementos): **158**.
+> - **ALE-RO (2018 · Consultor · ID 62120793 · Gab A · p. 115):** critério para decidir entre amostragem estatística e não estatística: **julgamento do auditor** (tamanho da amostra não é critério).
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1636052411 · Gab A · p. 54):** I e II corretos: menor risco de amostragem aceito exige amostra maior.
+
+
+### Métodos de Seleção, Estratificação, Projeção e NBC T 11
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Os 5 principais métodos de seleção da amostra (NBC TA 530, Apêndice 4):**
+  1. **Seleção aleatória:** geradores de números aleatórios (ex.: tabelas de números aleatórios);
+  2. **Seleção sistemática:** divide a quantidade de unidades de amostragem na população pelo tamanho da amostra para obter o **intervalo de amostragem** (fixo), escolhendo um ponto de partida aleatório *(campeão na FGV: CGE-PB 2024, IMBEL 2021, CM Salvador 2017, ALBA 2014)*;
+  3. **Amostragem de unidade monetária (AUM):** seleção ponderada por valor na qual tamanho, seleção e avaliação geram conclusão em valores monetários;
+  4. **Seleção ao acaso:** auditor seleciona a amostra sem seguir técnica estruturada (evitando viés ou previsibilidade; **não é apropriada** na amostragem estatística);
+  5. **Seleção de bloco:** seleção de um ou mais blocos de itens contíguos na população (em geral **não pode ser usada** em amostragem de auditoria porque a maioria das populações tem itens sequenciais com características semelhantes entre si).
+- **Estratificação (NBC TA 530, item 5, *h* e Apêndice 1):** processo de dividir uma população em subpopulações (**estratos**), cada qual sendo um grupo de unidades de amostragem com **características semelhantes/homogêneas** (frequentemente valor monetário). Reduz a variabilidade dentro de cada estrato e permite **reduzir o tamanho da amostra** sem aumentar o risco; os resultados de um estrato **só podem ser projetados para os itens daquele mesmo estrato**, combinando-se as estimativas dos estratos para a população total *(TJ-AP 2024, CVM 2024, IMBEL 2021)*.
+- **Anomalia e projeção de distorções (NBC TA 530, itens 5, *e*, 13 e 14):**
+  - **Anomalia:** distorção ou desvio que é **comprovadamente não representativo** da população (evento extremamente raro — exige elevado grau de certeza mediante procedimentos adicionais).
+  - **Projeção:** para **testes de detalhes**, o auditor **deve projetar** as distorções encontradas na amostra para a população (excluindo anomalias comprovadas); para **testes de controles**, **não é necessária projeção explícita** dos desvios porque a taxa de desvio da amostra já é a taxa projetada de desvio para a população.
+- **Meios de seleção de itens para teste (NBC TA 500, A52):** (a) seleção de todos os itens (exame de 100%); (b) seleção de itens específicos; (c) amostragem de auditoria *(DPE-RJ 2014)*.
+
+> [!quote]- Texto literal: NBC TA 530 — estratificação e seleção sistemática *(PDF 6, pp. 11, 57 e 113)*
+> "Seleção sistemática é aquela em que a quantidade de unidades de amostragem na população é dividida pelo tamanho da amostra para dar um intervalo de amostragem." (NBC TA 530, Apêndice 4)
+>
+> "A eficiência da auditoria pode ser melhorada se o auditor estratificar a população, dividindo-a em subpopulações distintas que tenham características de identificação (homogêneas)." *(PDF 6, pp. 38 e 112)*
+
+> [!tip]- Lupa: Projeção em Testes de Detalhes × Testes de Controles (e os 5 métodos da NBC TA 530)
+> **A ideia em uma frase:** em **testes de detalhes** o auditor **projeta** a distorção para a população (mas nunca projeta um estrato para outro estrato!); em **testes de controles**, a taxa de desvio da amostra já é a taxa projetada (não faz projeção separada).
+>
+> **O passo a passo dos 5 métodos (mnemônico *AS-UAB*):**
+> - **A**leatória · **S**istemática (intervalo fixo) · **U**nidade monetária · **A**o acaso (não serve p/ estatística) · **B**loco (em geral inadequada).
+> - ⚠️ **"Seleção por intervalo"** não é nome oficial na NBC TA 530 (CGE-MA 2013 — o nome correto é **seleção sistemática**!).
+>
+> **O erro clássico:** dizer que estratificação divide em grupos *heterogêneos* dentro do estrato (é **homogêneos** dentro do estrato!) ou projetar resultado de um estrato para toda a população (projeta-se para o **próprio estrato** e depois combinam-se as estimativas).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Avaliação das distorções identificadas (NBC TA 450 R1)]]: distorções projetadas entram no quadro de distorções identificadas (reais, de julgamento e projetadas).
+
+> [!example]- Questões FGV — Métodos de seleção, estratificação e projeção, NBC TA 530 (PDF 6 — 12 questões FGV)
+> - **CGE-PB (2024 · Auditor de Contas Públicas · ID 4001545733 · Gab B · p. 96):** seleção com **intervalo fixo de seleção**: amostragem **sistemática**.
+> - **TJ-AP (2024 · Analista Controle Interno · ID 4001582869 · Gab E · p. 97):** amostragem estratificada: **a combinação das estimativas de cada estrato resulta em uma estimação para toda a população**.
+> - **CVM (2024 · Analista · ID 4001675786 · Gab D · p. 99):** população de contratos dividida em subgrupos homogêneos (1º ano × demais anos): amostragem **aleatória estratificada**.
+> - **IMBEL (2021 · Auditor · ID 4000762443 · Gab B · p. 112):** estratificação (só II correta): subpopulações com características **homogêneas** (e não heterogêneas), sem projetar resultados de um estrato para outros estratos.
+> - **IMBEL (2021 · Auditor · ID 4000762440 · Gab D · p. 113):** divisão da quantidade de unidades na população pelo tamanho da amostra para obter intervalo de amostragem: seleção **sistemática**.
+> - **CM Salvador (2017 · Controladoria · ID 236657684 · Gab E · p. 53):** seleção com **intervalo constante** entre cada item selecionado: **sistemática**.
+> - **DPE-RJ (2014 · Contador · ID 1576119652 · Gab B · p. 56):** I e II corretos: amostragem pode ser estatística ou não estatística; três meios de seleção (100%, itens específicos e amostragem).
+> - **ALBA (2014 · Auditor Legislativo · ID 1531937976 · Gab C · p. 57):** quantidade de unidades da população dividida pelo tamanho da amostra = intervalo de amostragem: seleção **sistemática**.
+> - **Pref. Recife (2014 · Auditor do Tesouro · ID 421125096 · Gab E · p. 58):** todas corretas sobre definição da amostra (finalidade do procedimento e características da população, NBC TA 530).
+> - **Pref. Recife (2014 · Analista Controle Interno · ID 497551147 · Gab C · p. 58):** I, III e IV corretos: nível de risco de amostragem aceito afeta o tamanho exigido da amostra (A10).
+> - **PROCEMPA (2014 · Contador · ID 1479242331 · Gab A · p. 59):** amostragem **estatística** usa **teoria das probabilidades** para avaliar resultados, incluindo a mensuração do risco de amostragem.
+> - **CGE-MA (2013 · Auditor do Estado · ID 1136196394 · Gab A · p. 55):** não consta entre os 5 métodos da NBC TA 530: **"Seleção por intervalo"** (os 5 são aleatória, sistemática, unidade monetária, ao acaso e bloco).
 
 ## - Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
@@ -1525,6 +1852,16 @@ Quadro: onde a NBC TA 700 trata de cada elemento do relatório
 > - [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]]: o item 38 repete o conceito de segurança razoável (alto nível, mas não garantia) da NBC TA 200 (R1), item 11.
 > - [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q80]]: cobrou a opinião não modificada da NBC TA 700.
 
+> [!example]- Cobrado pela FGV — NBC TA 700 e PAA (8 questões novas — PDF Aud. 10)
+> - **FGV · Senado Federal 2022** → opinião **não modificada** é expressa quando o auditor conclui que as DCs são elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável (gab. E) (p. 62–63).
+> - **FGV · Senado Federal 2022 (2ª)** → a 1ª seção (`Opinião`) deve **fazer referência às notas explicativas, incluindo o resumo das principais políticas contábeis** (declarar conformidade com normas de auditoria e evidência suficiente é da `Base para opinião`) (gab. C) (p. 63–64).
+> - **FGV · Pref. Manaus 2021** → seção onde o auditor declara que a auditoria foi conduzida conforme as normas de auditoria e referencia a seção de responsabilidades do auditor = **`Base para opinião`** (gab. C) (p. 64).
+> - **FGV · TCE-AM 2021** → na seção `Opinião` (item 24), é **dispensável** **identificar a moeda de apresentação** das DCs auditadas (obrigatório: entidade, que foram auditadas, título de cada DC, referência às NEs e data/período) (gab. E) (p. 66).
+> - **FGV · IMBEL 2021** → na seção `Base para Opinião`, deve constar a declaração de que o trabalho foi conduzido em conformidade com as normas de auditoria (os outros itens eram da seção `Opinião`) (gab. A) (p. 52).
+> - **FGV · IMBEL 2021 (2ª)** → na seção `Responsabilidades do auditor`, o objetivo a declarar é **emitir um relatório que inclua a opinião do auditor** (nunca *garantir* ausência de distorções) (gab. C) (p. 66–67).
+> - **FGV · FUNSAÚDE-CE 2021** → redação "Em nossa opinião, as DCs apresentam adequadamente, em todos os aspectos relevantes, (...) de acordo com a estrutura aplicável" = opinião **não modificada** (gab. A) (p. 123–124).
+> - **FGV · SEPOG-RO 2017** → na seção `Principais Assuntos de Auditoria (PAA)`, a **ordem de apresentação** de cada assunto é determinada conforme **o julgamento do auditor** (gab. B) (p. 72).
+
 **NBC TA 705(R1): modificações na opinião do auditor (pp. 19–35)**
 
 - **Objetivo** *(pp. 20–21)*: expressar claramente uma opinião modificada, necessária quando (a) o auditor conclui, com base em evidência obtida, que as demonstrações como um todo apresentam <span class="g-cond">distorções relevantes</span>; ou (b) <span class="g-cond">não consegue obter evidência</span> apropriada e suficiente para concluir que não apresentam. Modificar a opinião é emitir um relatório diferente do "limpo".
@@ -1660,6 +1997,20 @@ Quadro: título, frase-chave e o que muda no relatório, por tipo (itens 16 a 29
 > - [[P1 - Auditoria#- Evidência em Auditoria;]]: "evidência apropriada e suficiente" é o gatilho de toda a matriz da NBC TA 705.
 > - [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]]: a NBC TA 200 (R1), item 12, é a mesma saída (renunciar ou abster-se) que o comentário do TEC cita na entrada de #3976540.
 
+> [!example]- Cobrado pela FGV — NBC TA 705 (12 questões novas — PDF Aud. 10)
+> - **FGV · CFC 2024** → evidência apropriada e suficiente obtida + distorções relevantes e **generalizadas** = **opinião adversa** (gab. B) (p. 118).
+> - **FGV · CFC 2024 (2ª)** → impossibilidade de obter evidência apropriada e suficiente + possíveis efeitos relevantes, **mas não generalizados** = **opinião com ressalva** (gab. C) (p. 118–119).
+> - **FGV · SEFAZ-AM 2022 (TATE)** → opinião **adversa**: evidência apropriada e suficiente obtida + distorções relevantes e **generalizadas** (gab. B) (p. 64–65).
+> - **FGV · TCE-PI 2021** → incapaz de obter evidência + possíveis efeitos relevantes mas **não generalizados** = **opinião modificada qualificada (exceto por)** (gab. C) (p. 68).
+> - **FGV · TCE-AM 2021** → não obtenção de evidência apropriada e suficiente implica **opinião com ressalva** se os possíveis efeitos forem relevantes, mas não generalizados (ou abstenção se generalizados) (gab. C) (p. 130).
+> - **FGV · FUNSAÚDE-CE 2021** → relatório com opinião modificada compreende opinião **com ressalva, adversa ou abstenção de opinião** (gab. E) (p. 52–53).
+> - **FGV · FUNSAÚDE-CE 2021 (2ª)** → caso especial do item 10: mesmo obtendo evidência sobre cada incerteza isolada, devido à **interação das incertezas e seu efeito cumulativo**, o auditor deve emitir **abstenção de opinião** (gab. D) (p. 53).
+> - **FGV · FUNSAÚDE-CE 2021 (3ª)** → modificação por impossibilidade de obter evidência: incluir as razões na seção **`Base para opinião`** (gab. A) (p. 53–54).
+> - **FGV · IMBEL 2021** → impossibilidade de obter evidência + possíveis efeitos relevantes mas não generalizados = **opinião com ressalva** (gab. B) (p. 54–55).
+> - **FGV · SEFIN-RO 2017** → estoques superavaliados, distorção relevante **mas não generalizada** = **opinião com ressalva** (gab. A) (p. 69–70).
+> - **FGV · Pref. Cuiabá 2014** → empresa considerando falência, financiamentos vencidos > PL sem renegociação e **sem divulgação nas DCs/NEs** (uso inapropriado da continuidade / efeitos relevantes e generalizados) = **opinião adversa** (gab. B) (p. 74–75).
+> - **FGV · ALE-MA 2013** → classificação imprecisa de recebíveis sem distorcer de forma generalizada os resultados = parecer **com ressalva** (gab. D) (p. 75).
+
 **NBC TA 706(R1): parágrafos de ênfase e de outros assuntos (pp. 36–44)**
 
 - **Alcance e objetivo** *(pp. 36–37)*: trata de comunicações adicionais no relatório para chamar a atenção dos usuários para (a) um assunto apresentado ou divulgado nas demonstrações, de tal relevância que é fundamental para o entendimento delas, ou (b) assuntos que não os apresentados ou divulgados e que sejam relevantes para entender a auditoria, a responsabilidade do auditor ou o relatório. O objetivo é fazê-lo, depois de formada a opinião, por comunicação adicional clara.
@@ -1746,6 +2097,17 @@ Quadro: parágrafo de ênfase × parágrafo de outros assuntos (NBC TA 706)
 > [!info]- Ponte
 > - [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]]: o "segurança razoável é um alto nível de segurança" que o artigo destaca é o conceito da NBC TA 200 (R1) desse heading.
 
+**DVA no Parágrafo de Outros Assuntos (CTA 02, item 17; fecha a lacuna da FGV 2022 · SEFAZ-AM Q43; PDF Aud. 10, p. 65):**
+- A **Demonstração do Valor Adicionado (DVA)** é obrigatória no Brasil pela legislação societária para companhias abertas, mas **não é obrigatória de acordo com as normas internacionais (IFRS)** (onde é tratada como informação suplementar). Por isso, o CTA 02 determina que a DVA seja tratada em **parágrafo de Outros Assuntos** (após o parágrafo da opinião), e não na seção de Opinião.
+
+> [!example]- Cobrado pela FGV — NBC TA 706 (6 questões novas — PDF Aud. 10; SEFAZ-AM 2022 Q43 DVA já está no topo da seção)
+> - **FGV · SEMSA Manaus 2022** → comunicação prévia à governança sobre expectativa e redação de parágrafo de ênfase ou outros assuntos possibilita que **tomem ciência da natureza dos assuntos que o auditor pretende destacar e tenham oportunidade de obter esclarecimento adicional** (gab. C) (p. 51–52).
+> - **FGV · IMBEL 2021** → parágrafo que trata de assunto **não apresentado nem divulgado** nas DCs, relevante para o entendimento dos usuários sobre a auditoria/responsabilidades = parágrafo de **Outros assuntos** (gab. D) (p. 55).
+> - **FGV · ALE-RO 2018** → controlada auditada por outra firma de auditoria (NBC T 11, 11.3.9.2): o relatório da **controladora** deve destacar o fato em **parágrafo de ênfase** (gab. C) (p. 70).
+> - **FGV · ALE-RO 2018 (2ª)** → circunstância que exige **ressalva** (e não parágrafo de ênfase): **constituição de PECLD com saldo julgado insuficiente** (os outros 4 — ação regulatória, catástrofe, evento subsequente significativo, aplicação antecipada de norma — são exemplos de ênfase no A5) (gab. C) (p. 71).
+> - **FGV · SEPOG-RO 2017** → **exceção** aos exemplos de parágrafo de ênfase (A5): **descumprimento de norma contábil com efeito relevante no resultado** (gera modificação de opinião, nunca ênfase) (gab. E) (p. 72–73).
+> - **FGV · Pref. Salvador 2017** → uso da continuidade operacional apropriado, mas com incerteza significativa **adequadamente divulgada** nas DCs: **opinião sem ressalva** com destaque (na questão de 2017, *parágrafo de ênfase*; na NBC TA 570 vigente, item 22, seção separada *"Incerteza significativa relacionada com a continuidade operacional"*) (gab. B) (p. 36).
+
 ## - Testes em Áreas Específicas das Demonstrações Contábeis;
 - [ ] status [dom:: 1] [peso:: 2]
 
@@ -1804,6 +2166,17 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** caso concreto — Reavaliação indevida e venda do imobilizado; a certa é "(A) Patrimônio Líquido."
 > **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q41]]
+
+> [!tip]- Lupa: regra de ouro (Marcelo Cavalcanti Almeida) e teste principal × secundário
+> **Direção do teste:** **Superavaliação (*vouching*)** parte do **razão geral → registro final → registro intermediário → registro inicial → documento-suporte** (confere soma do registro inicial e compara parcela com o documento). **Subavaliação (rastreamento)** faz o caminho inverso: **documento → razão geral**.
+> **Principal × secundário:** pela prudência, o **teste principal** busca **superavaliação** em contas **devedoras** (ativo e despesa) e **subavaliação** em contas **credoras** (passivo e receita). Como toda operação tem contrapartida, o erro na conta testada revela o efeito na contrapartida (**teste secundário**) — ex.: notas de serviços provisionadas a maior superavaliam **tanto** despesa (principal) **quanto** passivo (secundário) (SEFAZ-MT 2023); compra a prazo não registrada subavalia passivo (principal) e estoque (secundário) (TCM-SP 2015).
+
+> [!example]- Cobrado pela FGV (5 questões novas — PDF Aud. 18; RFB 2023 Q56 e SEFAZ-AM 2022 Q41 já estão acima)
+> - **FGV · SMF Cuiabá 2024** → no teste para **superavaliação** (Marcelo Cavalcanti Almeida), o auditor parte do razão geral para o documento: corretos I (selecionar débito e conferir com o registro final) e III (conferir a soma do registro inicial); errado II dizer que *não inclui* conferência do registro inicial com a documentação comprobatória (gab. A) (p. 86–87).
+> - **FGV · SEFAZ-MT 2023** → notas fiscais de serviços logísticos **provisionadas a maior** no razão: **tanto o teste principal (despesa) como o secundário (passivo) indicam superavaliação** (gab. E) (p. 81).
+> - **FGV · SEFAZ-MT 2023 (2ª)** → análise de contratos de empréstimos quanto a autenticidade, normalidade, legitimidade da aprovação e regularidade dos registros: procedimento mais adequado = **exame de documentos originais e da escrituração** (gab. B) (p. 78–79).
+> - **FGV · SEFAZ-ES 2021** → erro constatado na auditoria do passivo e efeito: **reconhecimento de empréstimo fictício / superavaliação das despesas financeiras** (não reconhecer passivo contingente não é erro — CPC 25) (gab. A) (p. 89–90).
+> - **FGV · TCM-SP 2015** → aquisição de mercadorias a prazo em dez/2012 registrada só no pagamento em 2013: **teste principal para subavaliação de passivo (fornecedores) e teste secundário para subavaliação de ativo (mercadorias)** (gab. D) (p. 56–57).
 
 ### Que teste vai com qual conta
 
@@ -1999,6 +2372,15 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > - [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e|Contabilidade Avançada › Tributos sobre Lucro]] — a mesma presunção pelo art. 293 do RIR.
 > - [[ERRO AUDITORIA]] — quadro de 27/09 (FCC SEFAZ SP) sobre efeitos de fraudes e erros em disponibilidades, o mesmo mecanismo de partidas dobradas.
 
+**Lógica do estouro de caixa → ativo oculto e passivo fictício (PDF Aud. 18, p. 26–28):**
+- Quando a empresa omite receitas recebidas à vista mas contabiliza pagamentos, o caixa fica com **saldo credor ("estouro de caixa")**. Para não agravar o saldo credor, ela deixa de creditar o caixa ao comprar bens (**ativo oculto** — falta de escrituração de pagamentos) ou ao quitar dívidas (**passivo fictício** — manutenção no passivo de obrigações já pagas ou de exigibilidade não comprovada, ou registro de compra à vista a crédito de Fornecedores).
+- Na legislação do IR (presunção **relativa**, admite prova em contrário), caracterizam omissão de receita: (I) saldo credor de caixa; (II) falta de escrituração de pagamentos efetuados; (III) manutenção no passivo de obrigações já pagas ou sem exigibilidade comprovada.
+
+> [!example]- Cobrado pela FGV (3 questões novas — PDF Aud. 18; RFB 2023 Q58 já está acima)
+> - **FGV · SMF Cuiabá 2024** → compra de mercadoria **à vista** lançada como `D. Mercadorias / C. Fornecedores a pagar` configura **passivo fictício**, sujeitando o contribuinte às sanções legais (gab. A) (p. 84–85).
+> - **FGV · TCM-SP 2015** → encobrir falta de dinheiro no banco X depositando em 31/12 cheque do banco Y só registrado como desembolso em janeiro (aproveitando o tempo de compensação) = **`kiting`** (desfalque não encoberto de caixa; *lapping* envolve desvio de cobranças de contas a receber) (gab. D) (p. 91–92).
+> - **FGV · TCM-RJ 2008** → conta caixa com saldo contábil credor = **"estouro de caixa"**, decorrente de receitas recebidas mas não contabilizadas (presunção legal de omissão de receitas) (gab. C) (p. 99–100).
+
 ### Auditoria dos estoques: contagem física (NBC TA 501)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -2065,6 +2447,9 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > - [[P1 - Auditoria#Especialista do auditor e especialista da administração (NBC TA 620)]]: especialista na contagem.
 
 
+> [!example]- Cobrado pela FGV (1 questão nova — PDF Aud. 18; SEFAZ-ES 2021 contagem impraticável já está acima)
+> - **FGV · SMF Cuiabá 2016** → procedimentos contra risco de fraude na quantidade de estoques (NBC TA 240, Apêndice 1): **exceção** = realizar contagens em **datas pré-agendadas e cronograma escalonado** (o correto é **sem anúncio prévio** ou em todos os locais **na mesma data**, perto do fim do período) (gab. B) (p. 90–91).
+
 ### Auditoria do imobilizado
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q59 (gab. D · oficial)
@@ -2092,6 +2477,12 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 - **Confirmação:** cartórios (escrituras), fornecedores (bens adquiridos a prazo) e advogados (processos em andamento);
 - **Documentos originais:** exame documental das compras e das vendas de imobilizado.
 - **Cálculo:** recálculo da depreciação *(TEC, p. 11)*.
+
+> [!example]- Cobrado pela FGV (4 questões novas — PDF Aud. 18; RFB 2023 Q59 e SEFAZ-AM 2022 Q42 já estão acima)
+> - **FGV · FUNSAÚDE-CE 2021** → contabilizar gastos com pesquisa e desenvolvimento (que deveriam ir a despesa) como ativo intangível faz com que **o ativo não circulante no BP fique superavaliado** (e o resultado também superavaliado) (gab. C) (p. 89).
+> - **FGV · TCM-SP 2015** → objetivo **dissociado** da auditoria do imobilizado: **especificação do custo de reposição dos bens** (associado a estoques; no imobilizado verifica-se existência/propriedade/posse, ônus, depreciação e avaliação) (gab. B) (p. 93–94).
+> - **FGV · TJ-GO 2014** → objetivo específico da **inspeção física** do ativo imobilizado: verificar **a existência de bens obsoletos ou deteriorados** (gab. A) (p. 54).
+> - **FGV · PRODEPA 2014** → terreno desvalorizado de R\$ 1.000 para R\$ 600 sem reconhecimento da perda gera **superavaliação do ativo**, indicando valor superior à atual capacidade de realização (gab. D) (p. 92–93).
 
 ### Perda de valor do imobilizado e do intangível (Lei 6.404/76)
 
@@ -2151,6 +2542,10 @@ Além disso, a companhia deve analisar **periodicamente** a recuperação dos va
 
 **Exemplos de procedimentos** *(TEC, p. 12)*: exame das contas correlatas ao balanço patrimonial; estudo e avaliação dos controles internos e testes de procedimentos; estudo, análise e exame das contas de resultado.
 
+> [!example]- Cobrado pela FGV (2 questões novas — PDF Aud. 18)
+> - **FGV · SEFAZ-ES 2021** → causa de **superavaliação do resultado**: **não reconhecer a perda de recuperabilidade de ativos intangíveis** (deixa de lançar despesa → lucro maior; não reconhecer valor residual aumenta depreciação e subavalia o resultado) (gab. A) (p. 88).
+> - **FGV · SEFAZ-AP 2010** → objetivo específico da auditoria do resultado: **verificar se as despesas correspondentes às receitas realizadas foram apropriadas no período** (regime de competência, nunca caixa) (gab. C) (p. 71–72).
+
 ### Objetivos de auditoria por conta do balanço
 
 Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade aplicados em bases uniformes** e **classificação correta nas demonstrações, com divulgação em notas explicativas** *(TEC, pp. 7–12)*. O que muda é o objetivo específico. Os procedimentos variam conforme o auditor; os do quadro são exemplos do PDF *(p. 7)*. Imobilizado, investimentos e resultado estão acima.
@@ -2178,6 +2573,14 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 > - [[P1 - Auditoria#Passivo — principais erros]]: os erros e as intenções de quem distorce o passivo; o quadro acima dá o que o auditor quer determinar.
 > - [[ERRO AUDITORIA]]: o quadro de 27/09 sobre efeitos de fraudes e erros em disponibilidades (a mesma matéria, vista pelo lado do lançamento).
 
+> [!example]- Cobrado pela FGV (6 questões novas — PDF Aud. 18)
+> - **FGV · SMF Cuiabá 2024** → Provisão para Devedores Duvidosos (atual PECLD) deve ser classificada como conta **redutora do ativo circulante** (gab. B) (p. 85–86).
+> - **FGV · SEFAZ-MG 2023** → recebimento em X2 de contas a receber de X1 debitando Caixa **sem baixar Contas a Receber**: **o ativo circulante estava superavaliado apenas em X2** (gab. D) (p. 83–84).
+> - **FGV · Câmara Recife 2014** → conhecimento das áreas da empresa (Crepaldi): contas de clientes em atraso → área **financeira**; limites de aprovação de compras → área **de suprimentos** (gab. E) (p. 95–96).
+> - **FGV · SEFAZ-AP 2010** → procedimentos aplicáveis à Provisão para Devedores Duvidosos (PECLD): **revisão de cálculos** (exatidão aritmética) e **inspeção** dos documentos-base dos critérios de cálculo (gab. B) (p. 72–73).
+> - **FGV · SAD-PE 2009** → objetivo comum no exame de qualquer ativo (exatidão dos valores representados) liga-se diretamente à **determinação da existência quantitativa do bem** (gab. D) (p. 98).
+> - **FGV · SEFAZ-RJ 2008** → fraude de **"notas fiscais calçadas"**: o procedimento que **menos** contribui para detectar é **somar atentamente as notas fiscais emitidas** (não confronta duas fontes; o mais eficaz é confrontar via do comprador × vendedor) (gab. B) (p. 73–75).
+
 ### Passivo — principais erros
 
 | Erro | Objetivo da distorção | Efeito |
@@ -2192,6 +2595,9 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 > - [[P1 - Auditoria#- Evidência em Auditoria;|Evidência em Auditoria]] — a confirmação de cartórios, fornecedores e advogados usada no imobilizado é a **confirmação externa** (antes "circularização"); o quadro de terminologia está ali.
 > - [[P1 - Auditoria#- Fraude e Erro;|Fraude e Erro]] — lapping, kiting e desfalques de caixa são fraude; o triângulo de Cressey explica o motivo.
 
+
+> [!example]- Cobrado pela FGV (1 questão nova — PDF Aud. 18)
+> - **FGV · SEFAZ-MT 2023** → sequência lógica do **teste das provisões** (Marcelo Cavalcanti Almeida): (III) conferir saldo inicial com papéis de trabalho do ano anterior → (IV) inspecionar documentação comprobatória das baixas/pagamentos no exercício → (I) conferir cálculos e natureza das provisões constituídas no ano → (II) conferir saldo final com o livro razão geral (gab. C: III, IV, I e II) (p. 79–80).
 
 ## - Transações com Partes Relacionadas;
 - [ ] status [dom:: 3] [peso:: 2]
@@ -2929,6 +3335,89 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > [!info]- Ponte
 > - [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]]: a NBC TA 330, item 4, define teste de controle como o procedimento que avalia a efetividade operacional dos controles; aqui entra a NBC TA 265, que diz quando a deficiência desses controles é significativa.
 > - [[ERRO AUDITORIA]]: a #2893655 está na entrada de 29/09 e foi errada de novo em 06/10.
+
+### Conceito, Categorias (COSO), Limitações e 5 Componentes (NBC TA 315 R2)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Conceito, categorias e limitações inerentes (COSO I; NBC TA 315 R2, item 12; NBC T 16.8; PDF Aud. 11, p. 3–4, 14–16, 31–38):**
+- **Sistema de controle interno (NBC TA 315 R2, item 12(m)):** planejado, implementado e mantido pelos **responsáveis pela governança, administração e outros empregados** para fornecer **segurança razoável** (nunca absoluta) quanto ao alcance de 3 categorias de objetivos: (1) **confiabilidade dos relatórios financeiros** (divulgação); (2) **efetividade e eficiência das operações** (operacional); e (3) **conformidade com leis e regulamentos** (*compliance*).
+- **Categorias na revogada NBC T 16.8 (ainda cobrada pela FGV):** **operacional** (ações que propiciam o alcance dos objetivos), **contábil** (veracidade e fidedignidade dos registros e DCs) e **normativo** (observância da regulamentação pertinente).
+- **Limitações inerentes:** julgamento humano falho, erro humano, **conluio** entre duas ou mais pessoas, **burla pela administração** e **relação custo-benefício** (o custo do controle não deve superar o benefício esperado). Por isso, mesmo com controle interno excelente, **o auditor sempre executa um volume mínimo de procedimentos** (relação **inversa** entre qualidade/eficiência do controle interno e amplitude dos testes substantivos, nunca zero).
+- **Princípios norteadores cobrados pela FGV:** **segregação de funções / oposição de interesses** (separar autorização/aprovação, execução/custódia, controle e contabilização/registro — quem opera não registra; quem compra não autoriza pagamento), **relação custo-benefício**, atribuição de responsabilidades, definição de rotinas, limitação de acesso aos ativos, confronto de ativos com registros. *(Doutrina Crepaldi, cobrada na FGV: **desfalque temporário** = apossa-se do bem sem alterar o registro contábil; **desfalque permanente** = desvia o bem e **modifica os registros contábeis** para conciliar com o inventário.)*
+
+**Os 5 componentes inter-relacionados do sistema de controle interno (NBC TA 315 R2, itens 12(m) e 21–27; PDF Aud. 11, p. 15–20):**
+1. **Ambiente de controle (item 21):** dá o **tom** da organização e serve de base para os demais componentes (cultura de integridade e ética, supervisão e independência da governança, atribuição de autoridade/responsabilidade, atração/retenção de competência, responsabilização). *Elementos clássicos do A78 (R1, ainda cobrados):* integridade e ética; compromisso com competência; participação da governança; filosofia e estilo operacional da administração; estrutura organizacional; atribuição de autoridade e responsabilidade; políticas e práticas de RH. *(Atividades de controle sobre TI **não** são elemento do ambiente de controle — são do componente Atividades de Controle!)*
+2. **Processo de avaliação de riscos da entidade (itens 22–23):** como a entidade identifica, avalia (importância e probabilidade) e endereça riscos de negócio relevantes para os relatórios financeiros.
+3. **Processo da entidade para monitorar o sistema de controles internos (item 24):** avaliações contínuas e separadas para monitorar a efetividade dos controles e corrigir deficiências (inclui a função de auditoria interna, se houver).
+4. **Sistema de informação e comunicação (item 25):** atividades de processamento de informações (fluxo das transações até as DCs, registros contábeis, ambiente de TI) e comunicação interna (papéis, governança) e externa (reguladores).
+5. **Atividades de controle (item 26):** políticas e procedimentos que tratam dos riscos de distorção relevante no nível da afirmação — controles sobre riscos significativos, lançamentos no diário (inclusive não rotineiros), controles a testar efetividade operacional e **controles gerais de TI** (suportam operação contínua do ambiente de TI) × **controles de processamento de informações** (abordam diretamente integridade, precisão e validade das transações).
+
+> [!quote]- Texto literal: NBC TA 315 (R2), item 12(c), (d), (e) e (m) (PDF Aud. 11, p. 14–15)
+> 12. Para fins das normas de auditoria, os termos abaixo têm os seguintes significados:
+> (c) Controles – políticas ou procedimentos que uma entidade estabelece para alcançar os objetivos de controle da administração ou dos responsáveis pela governança. (...)
+> (d) Controles gerais de tecnologia da informação (TI) são os controles sobre os processos de TI da entidade que suportam a operação adequada contínua do ambiente de TI, incluindo o funcionamento efetivo continuado dos controles de processamento de informações e a integridade das informações (ou seja, a integridade, a precisão e a validade das informações) no sistema de informações da entidade.
+> (e) Controles de processamento de informações são os controles relacionados com o processamento das informações em aplicativos de TI ou processos manuais de informações no sistema de informação da entidade que abordam diretamente os riscos à integridade das informações (...).
+> (m) Sistema de controle interno é o sistema planejado, implementado e mantido pelos responsáveis pela governança, pela administração e por outros empregados para fornecer segurança razoável quanto ao alcance dos objetivos da entidade no que se refere à confiabilidade dos relatórios financeiros, à efetividade e eficiência das operações e à conformidade com leis e regulamentos aplicáveis. Para fins das normas de auditoria, o sistema de controles internos consiste de cinco componentes interrelacionados:
+> (i) ambiente de controle; (ii) processo de avaliação de riscos da entidade; (iii) processo da entidade para monitorar o sistema de controles internos; (iv) sistema de informação e comunicação; e (v) atividades de controle.
+
+> [!tip]- Lupa: os 5 componentes e a relação inversa com os testes substantivos
+> **A ideia:** memorize os 5 componentes como **A-A-M-I-A** (Ambiente, Avaliação de riscos, Monitoramento, Informação/comunicação, Atividades de controle). O **Ambiente de controle** é o alicerce ("dá o tom") — deficiências nele enfraquecem todos os outros.
+> **Relação inversa:** melhor controle interno → menor risco de controle → **menor** extensão de testes substantivos — mas **nunca zero** (sempre há volume mínimo de procedimentos).
+> **Erro clássico FGV:** jogar "atividades de controle sobre TI" dentro do *ambiente de controle*; afirmar que controle interno bom elimina limitações ou zera os testes; ou inverter a relação dizendo que melhor controle exige *mais* testes substantivos.
+
+> [!example]- Cobrado pela FGV (10 questões — PDF Aud. 11)
+> - **FGV · TCE-PI 2021** → princípio da **oposição de interesse** (= segregação de funções): a pessoa que realiza uma operação **não pode ser a mesma envolvida na função de registro** (gab. C) (p. 31).
+> - **FGV · ALERJ 2016** → não instalar controle que onera o projeto com menor relevância aplica o princípio da **relação custo-benefício** (gab. E) (p. 33).
+> - **FGV · TJ-PI 2015 (Auditor)** → relação inversa entre eficiência do controle interno e amplitude dos testes: quando a eficiência for alta, deve-se executar **ao menos um volume mínimo de testes** (nunca zerar) (gab. E) (p. 36).
+> - **FGV · TJ-PI 2015 (Contador)** → exceção aos elementos do ambiente de controle: **atividades de controle sobre a tecnologia** (pertence a atividades de controle) (gab. A) (p. 36–37).
+> - **FGV · ALBA 2014** → controle relacionado às ações que propiciam o alcance dos objetivos da entidade = **operacional** (NBC T 16.8) (gab. C) (p. 32–33).
+> - **FGV · DPE-RJ 2014** → chefe com competência para efetuar compras e autorizar o pagamento gera **risco de segregação de função** que precisa ser documentado e reportado pelo auditor (gab. D) (p. 34–35).
+> - **FGV · SEDUC-AM 2014** → categorias de classificação do controle interno segundo o CFC (NBC T 16.8): **operacional, contábil e normativo** (gab. C) (p. 37–38).
+> - **FGV · SUDENE-PE 2013** → item I errado (controle interno tem limitações inerentes); item II certo (mesmo com excelente controle, o auditor executa procedimentos mínimos) (gab. B/Errado na junção do PDF) (p. 31–32).
+> - **FGV · Hemocentro-SP 2013** → funcionário desvia estoque e **modifica os registros contábeis** para conciliar com inventário = desfalque **permanente** (temporário não altera registro) (gab. A) (p. 38).
+> - **FGV · SEFAZ-RJ 2011** → **errado** afirmar que quanto melhor o controle interno, *maior* a quantidade de testes substantivos (a relação é inversa) (gab. B/Errado) (p. 38–39).
+
+### Comunicação de Deficiências de Controle Interno (NBC TA 265)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Deficiência × deficiência significativa e quem recebe o quê (NBC TA 265, itens 5–11, A6–A7; PDF Aud. 11, p. 20–23):**
+- **Deficiência de controle interno (item 6):** ocorre quando (i) um controle é planejado, implementado ou operado de forma que não consegue prevenir, ou detectar e corrigir tempestivamente, distorções nas DCs; ou (ii) falta um controle necessário para isso.
+- **Comunicação à governança (item 9):** o auditor deve comunicar **tempestivamente e por escrito** as **deficiências significativas** identificadas durante a auditoria.
+- **Comunicação à administração (item 10):** tempestivamente, no nível apropriado: (a) **por escrito**, as **deficiências significativas** comunicadas (ou a comunicar) à governança, salvo se inapropriado comunicar diretamente à administração; e (b) **outras deficiências** (não significativas, mas que mereçam atenção da administração — não precisam ser por escrito).
+- **Conteúdo obrigatório da comunicação escrita (item 11):** (a) descrição das deficiências e explicação dos possíveis efeitos; (b) contexto da comunicação, explicando expressamente que: (i) o objetivo da auditoria era expressar opinião sobre as DCs; (ii) o controle interno foi considerado para planejar procedimentos, **não para expressar opinião sobre a eficácia do controle interno**; e (iii) os assuntos comunicados limitam-se às deficiências identificadas durante a auditoria consideradas importantes o suficiente para comunicar à governança.
+- **Lista completa dos indicadores de deficiência significativa (item A7 — fecha a pendência acima) × fatores de avaliação (item A6):**
+  - **Indicadores (A7):** (1) aspectos ineficazes do ambiente de controle (transações de interesse financeiro da administração não analisadas pela governança; **fraude da administração, relevante ou não**, não prevenida pelo controle; falha em corrigir deficiências significativas comunicadas antes); (2) ausência de processo de avaliação de risco quando normalmente esperado; (3) processo de avaliação de risco ineficaz; (4) resposta ineficaz a riscos significativos; (5) distorção detectada pelo auditor que o controle não preveniu/detectou e corrigiu; (6) reapresentação de DCs anteriores para corrigir distorção relevante por erro ou fraude; (7) incapacidade da administração de supervisionar a elaboração das DCs.
+  - **Assuntos de ponderação (A6 — NÃO são indicadores do A7):** probabilidade de distorção futura; suscetibilidade a perda/fraude; **subjetividade e complexidade na determinação de valores estimados** (ex.: valor de mercado); valores expostos; volume de atividade; importância dos controles; causa/frequência das exceções; interação com outras deficiências.
+
+> [!quote]- Texto literal: NBC TA 265, itens 6, 9, 10, 11 e A7 (PDF Aud. 11, p. 21–23)
+> Deficiência de controle interno existe quando: (i) o controle é planejado, implementado ou operado de tal forma que não consegue prevenir, ou detectar e corrigir tempestivamente, distorções nas demonstrações contábeis; ou (ii) falta um controle necessário para prevenir, ou detectar e corrigir tempestivamente, distorções nas demonstrações contábeis.
+>
+> 9. O auditor deve comunicar tempestivamente por escrito as deficiências significativas de controle interno identificadas durante a auditoria aos responsáveis pela governança.
+> 10. O auditor também deve comunicar tempestivamente à administração no nível apropriado de responsabilidade:
+> (a) por escrito, as deficiências significativas de controle interno que o auditor comunicou ou pretende comunicar aos responsáveis pela governança, a menos que não seja apropriado nas circunstâncias comunicar diretamente à administração; e
+> (b) outras deficiências de controle interno identificadas durante a auditoria que não foram comunicadas à administração ou a outras partes e que, no julgamento profissional do auditor, são de importância suficiente para merecer a atenção da administração.
+> 11. O auditor deve incluir na comunicação por escrito das deficiências significativas de controle interno: (a) descrição das deficiências e explicação de seus possíveis efeitos; e (b) informações suficientes para permitir que os responsáveis pela governança e a administração entendam o contexto da comunicação. O auditor deve especificamente explicar que: (i) o objetivo da auditoria era o de expressar uma opinião sobre as demonstrações contábeis; (ii) a auditoria incluiu a consideração do controle interno relevante para a elaboração das demonstrações contábeis com a finalidade de planejar procedimentos de auditoria que são apropriados nas circunstâncias, mas não para fins de expressar uma opinião sobre a eficácia do controle interno; (iii) os assuntos comunicados estão limitados às deficiências que o auditor identificou durante a auditoria e concluiu serem de importância suficiente para comunicar aos responsáveis pela governança.
+>
+> A7. Os indicadores de deficiência significativa do controle interno incluem, por exemplo:
+> • Evidência de aspectos ineficazes do ambiente de controle, como: indicações de que transações significativas, nas quais a administração está financeiramente interessada, não estão sendo apropriadamente analisadas pelos responsáveis pela governança; identificação de fraude da administração, relevante ou não, que não foi prevenida pelo controle interno da entidade; falha da administração ao não implementar medidas corretivas apropriadas para as deficiências significativas anteriormente comunicadas;
+> • Ausência de processo de avaliação de risco na entidade em que a existência desse processo seria normalmente esperada;
+> • Evidência de processo de avaliação de risco ineficaz (...);
+> • Evidência de resposta ineficaz a riscos significativos identificados (por exemplo, ausência de controle sobre esses riscos);
+> • Distorção detectada pelos procedimentos do auditor que não foi prevenida ou detectada e corrigida, pelo controle interno da entidade;
+> • Reapresentação de demonstrações contábeis emitidas anteriormente para refletir a correção de distorção relevante devido a erro ou a fraude;
+> • Evidência da incapacidade da administração de supervisionar a elaboração das demonstrações contábeis.
+
+> [!tip]- Lupa: A6 × A7 e a regra do "por escrito" na NBC TA 265
+> **A ideia:** **deficiência significativa** vai **tempestivamente e por escrito** à governança (item 9) e à administração (item 10a, salvo se inapropriado); **outras deficiências** vão só à administração (item 10b, sem exigir forma escrita).
+> **Pegadinha cirúrgica FGV (TCM-SP 2015):** a banca coloca um item do **A6** (*subjetividade na determinação de valores estimados, como valor de mercado*) no meio de 4 indicadores do **A7** e pede a exceção — A6 são *fatores de ponderação* (ter estimativa subjetiva não é defeito de controle), enquanto A7 são *sinais concretos de falha* (indicadores de deficiência significativa).
+
+> [!example]- Cobrado pela FGV (2 questões — PDF Aud. 11)
+> - **FGV · CFC 2024** → ao constatar deficiências significativas de controle interno, o auditor deve **reportar por escrito as deficiências encontradas tempestivamente à administração** (e à governança) (gab. C) (p. 32).
+> - **FGV · TCM-SP 2015** → exceção aos indicadores de deficiência significativa (A7): **evidência de subjetividade na determinação de valores estimados** (item do A6, não indicador do A7); os outros 4 (ausência de avaliação de risco, distorção não prevenida, incapacidade de supervisão e reapresentação de DCs) são indicadores do A7 (gab. D) (p. 35).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Comunicação de Fraude e Retirada do Trabalho (NBC TA 240)]]: na fraude (NBC TA 240), a comunicação à governança pode ser verbal ou escrita; na deficiência significativa de controle (NBC TA 265), é **obrigatoriamente por escrito**.
+> - [[P1 - Auditoria#Testes de controle: quando, como e reaproveitamento (NBC TA 330 R1)]]: testes de controle avaliam a efetividade operacional dos controles aqui entendidos pela NBC TA 315 (R2).
 
 ## - Gestão de Riscos de Fraude e Corrupção no Setor Público e Compliance
 - [ ] status [dom:: 0] [peso:: 2]

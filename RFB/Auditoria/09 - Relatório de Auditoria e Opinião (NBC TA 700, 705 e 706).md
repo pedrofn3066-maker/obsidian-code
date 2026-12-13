@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Auditoria
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Auditoria/10. Relatório de Auditoria (NBC TA 7.pdf
   - inbox/RFB/Auditoria/md/10. Relatório de Auditoria (NBC TA 7.md
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 09 - Relatório de Auditoria e Opinião (NBC TA 700, 705 e 706)
@@ -38,4 +38,12 @@ Nota temática voltada à bateria FGV (54 menções FGV no arquivo) e revisão d
 
 ## Pendências de leitura
 
-- Leitura integral das 145 páginas de `10. Relatório de Auditoria (NBC TA 7.md` (priorizando novidades e bateria FGV) antes de alterar o status para `fichado`.
+- Concluída em 13/12/2026.
+
+## Registro de absorção (13/12/2026)
+
+- **Destino:** [[P1 - Auditoria]] (`+35` linhas em `## - Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;`):
+  - Bloco **NBC TA 700(R1)**: 8 FGV novas (Senado 2022 ×2, Pref. Manaus 2021, TCE-AM 2021, IMBEL 2021 ×2, FUNSAÚDE 2021, SEPOG-RO 2017 PAA).
+  - Bloco **NBC TA 705(R1)**: 12 FGV novas (CFC 2024 ×2, SEFAZ-AM 2022 TATE, TCE-PI 2021, TCE-AM 2021, FUNSAÚDE 2021 ×3, IMBEL 2021, SEFIN-RO 2017, Pref. Cuiabá 2014, ALE-MA 2013).
+  - Bloco **NBC TA 706(R1)**: nota da **DVA no parágrafo de Outros Assuntos (CTA 02, item 17)** fechando a lacuna da **SEFAZ-AM 2022 Q43** + 6 FGV novas (SEMSA Manaus 2022, IMBEL 2021, ALE-RO 2018 ×2, SEPOG-RO 2017, Pref. Salvador 2017).
+- **Questões FGV absorvidas:** 26 novas e distintas (51 ocorrências brutas − 24 duplicatas internas = 27 únicas − 1 já presente na nota: `SEFAZ-AM 2022 Q43`).
