@@ -258,6 +258,92 @@ Na maioria dos casos, as atividades se concentram em alguns, senão todos, deste
 Erro que cometi: não percebi o reducionismo do enunciado.
 
 
+### Fluência em Dados: tipos de dados, atributos e métricas
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dado × Informação (Pirâmide DIKW)** *(Estratégia RFB · Fluência em Dados, p. 3–4)*: <mark>dados são fatos brutos, discretos e sem significado isolado</mark> (matéria-prima); ao receberem contexto, processamento e propósito, tornam-se **informação**. Cada linha de um *dataset* é uma **instância/tupla/observação**; cada coluna é um **atributo** (*feature*, variável, dimensão). Análise com 1 atributo = **univariada**; 2 = **bivariada**; ≥ 3 = **multivariada** (p. 12–13).
+
+Classificação dos dados quanto à estrutura *(Estratégia RFB · Fluência em Dados, p. 5–11, 33–39)*:
+
+| Tipo | Esquema / Descrição | Exemplos e observações |
+| --- | --- | --- |
+| **Estruturados** | esquema rígido e fixo (linhas e colunas); estrutura descrita de forma **explícita** | tabelas de BDs relacionais, planilhas, Data Warehouses |
+| **Semiestruturados** | marcações/tags flexíveis sem ordem ou esquema fixo; estrutura descrita **implicitamente** | **XML**, **JSON**, **CSV**, HTML, logs de sistemas, NoSQL de documentos |
+| **Não estruturados** | sem esquema predefinido (não descrita implícita nem explicitamente); **maior parte** dos dados corporativos | textos livres, e-mails, PDFs, áudios, vídeos, imagens, redes sociais |
+
+Tipos de atributos *(Estratégia RFB · Fluência em Dados, p. 13–17)*:
+
+| Tipo | Ordem? | Numérico? | Operações matemáticas? | Observação e exemplos |
+| --- | --- | --- | --- | --- |
+| **Nominal (categórico)** | não | não | não | rótulos sem hierarquia (cor dos olhos, estado civil); usa **one-hot encoding** em ML |
+| **Binário (booleano)** | não | não (conceitualmente) | não | caso especial do nominal com 2 estados (`0/1`, sim/não); `1` indica presença, não grandeza |
+| **Ordinal** | sim | não (conceitualmente) | limitadas | há progressão sem distância uniforme entre graus (escolaridade; ruim/regular/bom/excelente) |
+| **Numérico discreto** | sim | sim | sim | valores contáveis/separados (nº de filhos, calçado 8,0/8,5/9,0 — pode ter decimal se enumerável) |
+| **Numérico contínuo** | sim | sim | sim | medições em intervalo real com granularidade potencialmente infinita (altura, peso, temperatura) |
+
+- **Atributos de fluência de dados (conjunto enxuto)** *(p. 20)*: precisão, pontualidade, confiabilidade, relevância, escalabilidade, custo/benefício, qualidade, validade, segurança e robustez. (Os 8 atributos centrais de um *dataset* — relevância, cobertura, profundidade, custo, história, frequência, processamento e custo de aquisição — já constam no item 1.6; o PDF lista ainda amplitude, tempo de publicação, estruturação, qualidade, tendência/viés, disponibilidade, originalidade, tecnologia, *trial*, legalidade/ética, portfólio/ortogonalidade, tipo/frequência de investimento e custo de análise, p. 18–19.)
+- **Boas métricas organizacionais** *(p. 23–26)*: baseadas em dados confiáveis, transparentes (número/percentual + unidade de medida), interpretação comum e acionáveis. Princípios: escolher **poucas métricas-chave** (3 a 5), alinhar à missão/visão, conectar à contribuição individual, usar tendências/comparações/benchmarks, aplicar o **teste de responsabilidade** (permite responsabilizar objetivamente), evitar **silos** e **métricas de autopromoção**, analisar outliers sem comprometer a utilidade prática e praticar o **descarte consciente** de indicadores obsoletos.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#-  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.]]: item 1.6 traz a tabela de atributos de dados e item 1.4 traz transformação/codificação (*one-hot encoding*).
+> - [[P2 - Fluência de Dados CD#- Análise Exploratória de Dados (AED) — variáveis qualitativas e quantitativas]]: classifica as variáveis em qualitativas e quantitativas na análise exploratória.
+
+### Governança × Gestão, papéis, documentos e modelos operacionais
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Governança de Dados × Gestão de Dados** *(Estratégia RFB · Governança de Dados, p. 5–8, 22)*:
+  - <mark>**Governança de Dados**</mark> (DAMA-DMBOK2): exercício de **autoridade e controle** (planejamento, monitoramento e execução) sobre o gerenciamento de ativos de dados — **direciona, supervisiona e avalia** (define políticas, diretrizes, padrões e direitos de decisão). **Não é um projeto temporário**, mas um **programa contínuo** de gestão estratégica que exige **patrocínio constante** da alta administração e atua de forma análoga a um governo: função **legislativa** (políticas, padrões, arquitetura), **judiciária** (gestão e escalonamento de conflitos) e **executiva** (proteção e serviços administrativos) *(p. 12, 22)*.
+  - <mark>**Gestão de Dados**</mark>: **executa** os processos e práticas definidos pela Governança ao longo do ciclo de vida.
+  - **Governança Corporativa** (interesses de acionistas/partes interessadas) × **Governança de TI** (investimentos tecnológicos e portfólio de aplicações) × **Governança de Dados** (foco exclusivo em ativos de dados) *(p. 6, 22)*.
+  - **Administração Pública Federal (Cartilha de GD)** *(p. 7)*: o **Agente de Governança de Dados** é a pessoa natural formalmente designada para atuar como ponto focal e articulador, gerenciar o inventário de ativos de dados e ligar TI às áreas de negócio.
+- **Visão regulatória × Visão executiva e instâncias** *(p. 22–23)*:
+  - **CDO (*Chief Data Officer*)** — visão **regulatória** ("fazer as coisas certas"): políticas, padrões, arquitetura e resolução de conflitos → **Comitê Diretor (*Steering Committee*)** (nível estratégico, autoridade máxima e financiamento) → **Conselho de Governança de Dados (DGC)** (nível tático/divisões, políticas, métricas e escalonamento) → **Escritório de Governança de Dados (EGD/DGO)** (motor operacional que mantém definições/padrões e coordena *Data Stewards*).
+  - **CIO (*Chief Information Officer*)** — visão **executiva** ("fazer as coisas do jeito certo"): implementação técnica e infraestrutura → **Serviços de Gerenciamento de Dados (DMS)** (arquitetos, analistas e gestores técnicos) e **PMO** (projetos de TI).
+- **Documentos da Governança de Dados** *(p. 13, 52, 146)*: **Princípios** (filosóficos) → **Políticas** (diretrizes normativas/regulatórias do "o quê" e "quem" — não são necessariamente conhecidas em detalhe por todos sem treinamento) → **Normas** (⚠️ **obrigatórias**, não meras recomendações) → **Procedimentos** (orientam o **"como fazer"** tarefas específicas) → **Instruções de Trabalho** → **Registros** (evidência auditável de conformidade).
+
+Papéis clássicos do DAMA-DMBOK *(Estratégia RFB · Governança de Dados, p. 18–21)*:
+
+| Papel | Função central |
+| --- | --- |
+| <mark>**Data Owner**</mark> (Dono / *Business Data Steward* com autoridade) | possui **autoridade de aprovação** para decisões sobre dados no seu domínio; responde formalmente (*accountability*) pela qualidade, uso ético e definição de quem acessa/usa os dados |
+| <mark>**Data Steward**</mark> (Curador / Custodiante / Mordomo de Dados) | gerencia ativos de dados **em nome de outros** dentro da **área de negócios** (controle, uso, glossário, regras de qualidade e resolução de problemas) |
+| **Technical Data Steward** | profissional de TI (ex.: **DBA**) responsável pela implementação técnica, segurança, armazenamento, disponibilidade e integridade conforme as regras definidas |
+| **Data Producers** | criam ou capturam os dados; ponto crítico para prevenir entrada de dados de má qualidade |
+| **Data Consumers** | usam os dados para suas funções e **definem as expectativas e requisitos de qualidade** |
+
+Três modelos operacionais de Governança de Dados no DAMA-DMBOK2 *(Estratégia RFB · Governança de Dados, p. 24–29, 132, 138, 152)*:
+
+| Modelo oficial (DMBOK2) | Como funciona | Prós e contras |
+| --- | --- | --- |
+| <mark>**Centralizado**</mark> | uma **única** organização/departamento (frequentemente TI ou escritório central) supervisiona todas as atividades em todas as áreas temáticas | alta padronização; risco de pouca autonomia local e gargalo central |
+| <mark>**Replicado**</mark> *(às vezes chamado "colegiado")* | o mesmo modelo operacional e padrões são **adotados (replicados) individualmente** por cada unidade de negócio, sem autoridade central única no dia a dia | alta autonomia; risco de divergência de padrões entre unidades |
+| <mark>**Federado**</mark> *(às vezes chamado "compartilhado")* | organização central coordena múltiplas unidades de negócio para manter definições/padrões globais consistentes, preservando autonomia local para regras específicas | equilibra consistência corporativa e flexibilidade local |
+
+⚠️ **Pegadinha de nomenclatura na FGV:** no DMBOK2 os nomes oficiais são **Centralizado, Replicado e Federado** ("simplificado" e "híbrido" são distratores falsos — CGM-BH 2024). Quando a FGV cobra **modelo colegiado** isoladamente (TJ-MT 2024), define-o como **múltiplas áreas compartilhando a responsabilidade sob liderança de um comitê interdepartamental**.
+
+> [!tip]- Lupa: Governança × Gestão, modelos operacionais e papéis (erro 17/11)
+> **A ideia em uma frase:** Governança **manda e fiscaliza** (CDO / políticas / direitos de decisão); Gestão **executa** (CIO / TI / processos); os 3 modelos do DMBOK2 são **Centralizado, Replicado e Federado**.
+>
+> **O passo a passo:**
+> 1. O enunciado fala em *exercício de autoridade e controle de estratégias* → **Governança de Dados** (SEFAZ-MG 2023). Fala em *manter dados no ciclo de vida* → **Armazenamento e Operações**; *Golden Record* → **MDM**.
+> 2. O enunciado cita os tipos do **DAMA-DMBOK2**? Busque exatamente o trio **Centralizado, Replicado e Federado** (descarte "simplificado", "híbrido", "startup", "ad hoc").
+> 3. **Data Steward** atua *dentro da área de negócios* (não é etapa de teste nem usuário consumidor); **Data Owner** tem autoridade formal de aprovação (*accountability*); **Normas** são **obrigatórias** e **Procedimentos** dizem o **"como fazer"**.
+>
+> **O erro clássico:** confundir modelo **federado** com "híbrido" quando a FGV testa a nomenclatura literal do DMBOK2 (CGM-BH 2024), ou achar que *normas* são recomendações facultativas (TCE-PA 2024).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 11)
+> - FGV, CAGE-RS 2025 → governança **centralizada**: um único departamento (geralmente TI) é responsável pela gestão e controle dos dados (gab. A) (GD, p. 132–133).
+> - FGV, TCE-PE 2025 → I e II corretas (gestão de metadados dá contexto/linhagem/sensibilidade; *data ownership* atribui responsabilidade formal a áreas de negócio); III falsa (exclusão de dados não estruturados exige revisão contextual) (gab. D) (GD, p. 136).
+> - FGV, Pref. SJC 2024 → modelos operacionais de governança no DAMA-DMBOK2: **centralizado, replicado e federado** (gab. D) (GD, p. 138).
+> - FGV, CGM-BH 2024 → F–V–F: não existe modelo "simplificado" (é centralizado) nem "híbrido" (é federado); **replicado** adota o mesmo modelo e padrões em cada unidade (gab. A) (GD, p. 28–29).
+> - FGV, TCE-PA 2024 → documentos de GD: só III correta (**procedimentos** indicam o "como fazer"); normas são **obrigatórias** (II falsa) e políticas não são automaticamente conhecidas por todos sem capacitação (I falsa) (gab. C) (GD, p. 146).
+> - FGV, TJ-MT 2024 → modelo **colegiado**: múltiplas áreas compartilham a responsabilidade pelas decisões sob liderança de um comitê interdepartamental (gab. B) (GD, p. 152).
+> - FGV, SEFAZ-MG 2023 → Governança de Dados (DAMA): função central da Gestão que representa o **exercício da autoridade e do controle** de estratégias (gab. A) (GD, p. 153).
+> - FGV, CGU 2021 → **Data Stewards**: responsáveis, **dentro da área de negócios**, pelo controle e uso dos dados (gab. D) (GD, p. 155–156).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#- 6 DMBOK: áreas de conhecimento, governança, arquitetura de dados, metadados, qualidade, segurança e master data.]]: tabela das 11 áreas do DAMA Wheel governadas a partir do centro.
+
 ## - 5 Qualidade de Dados: completude, consistência, acurácia, unicidade, atualidade e integridade.
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -293,6 +379,58 @@ Item CORRETO: a qualidade de dados é tratada como <mark style="background:#fff8
 
 <mark style="background:#fff88f">Data profiling</mark> é o processo de criação de perfis de dados para descobrir, entender e classificar os dados, identificando suas características e avaliando a qualidade. Revela se os dados são completos ou exclusivos, detecta erros e padrões atípicos e determina a usabilidade. Com isso, a empresa obtém análises precisas, decisões mais eficazes e economia de recursos.
 
+
+**Complementos do curso RFB — 11 Dimensões do DAMA-DMBOK2 e Práticas de DQ** *(Estratégia RFB · Governança de Dados, p. 64–69, 133–151)*
+
+A qualidade de um dado depende do **contexto** e de atender às necessidades e expectativas de seus **consumidores** (adequação ao uso) *(p. 64, 150)*.
+
+Onze dimensões de Qualidade de Dados no DAMA-DMBOK2 *(p. 66–67)*:
+
+| Dimensão | O que mede / pegadinha FGV |
+| --- | --- |
+| <mark>**Acurácia** (*Accuracy*)</mark> | grau em que o dado representa corretamente a **"vida real"** (ex.: erro de digitação de volume viola acurácia) |
+| **Completude** (*Completeness*) | se todos os dados necessários/obrigatórios estão presentes |
+| <mark>**Consistência** (*Consistency*)</mark> | uniformidade dos valores dentro de um registro, entre registros/bancos diferentes ou no tempo (ex.: mesmo CPF para 2 clientes distintos entre bancos viola consistência) |
+| **Atualidade** (*Currency*) | subdimensão da tempestividade: corresponde à versão mais recente ("concorrente com o mundo") |
+| **Integridade** (*Data Integrity*) | coerência referencial entre objetos (ausência de registros órfãos ou chaves inválidas) |
+| **Razoabilidade** (*Reasonableness*) | se o padrão dos dados faz sentido lógico frente a benchmarks ou histórico |
+| **Tempo Adequado** (*Timeliness*) | disponibilidade do dado no momento necessário ao uso (considera volatilidade e latência; ⚠️ TCE-RR 2025 rotulou tempo de resposta e acesso como **performance**) |
+| <mark>**Unicidade / Singularidade** (*Uniqueness*)</mark> | nenhuma entidade existe mais de uma vez (sem duplicatas; ex.: `matricula` única entre BDs) |
+| <mark>**Validade** (*Validity*)</mark> | conformidade com a **sintaxe/formato/domínio** definido (ex.: separador decimal americano × brasileiro). ⚠️ Um dado pode ser **válido** (formato certo) e **não acurado** (valor falso) |
+| **Acessibilidade** | facilidade de obtenção segura pelos usuários autorizados |
+| **Privacidade** (*Privacy*) | adesão a controles legais/regulatórios de proteção de dados sensíveis |
+
+- **Perfilagem de Dados (*Data Profiling*)** *(p. 68, 139, 142, 150)*: usa estatística para **inspecionar e diagnosticar** estrutura, conteúdo, nulos, min/máx, outliers, formatos e restrições. ⚠️ **Não corrige** dados (isso é *data cleansing*), **não** identifica causas raiz sozinha e **não** adiciona atributos (isso é *enhancement*).
+- **Enriquecimento (*Data Enhancement*)** *(p. 68, 150–151)*: adiciona atributos (temporais, auditoria, geocodificação, demográficos, psicográficos) para elevar qualidade e usabilidade, usando fontes **internas e externas** (⚠️ falso dizer "exclusivamente internas").
+- **Ciclo de Melhoria (Shewhart/Deming — PDCA)** *(p. 68)*: *Plan* (escopo, prioridade, causa raiz) → *Do* (corrigir causas raiz e defeitos) → *Check* (monitorar contra padrões) → *Act* (tratar novos problemas, melhoria contínua).
+- **Análise de Causa Raiz** *(p. 69)*: previne o erro na origem (design/processo) em vez de apenas limpar sintomas; usa **Pareto**, **espinha de peixe (Ishikawa)** e **Cinco Porquês**.
+- **Regras de Negócio de DQ** *(p. 69)*: traduzem expectativas de negócio em restrições mensuráveis (formato, domínio, completude, consistência lógica) vinculadas a SLAs.
+
+> [!tip]- Lupa: Validade × Acurácia × Consistência × Unicidade e Profiling × Cleansing × Enhancement
+> **A ideia em uma frase:** **Validade** checa a forma (domínio/formato), **Acurácia** checa a realidade, **Consistência** checa contradições entre fontes e **Unicidade** checa duplicatas; **Profiling** só diagnostica, nunca corrige.
+>
+> **O passo a passo:**
+> 1. Valor fora do domínio ou formato errado (ponto vs. vírgula) → **Validade**.
+> 2. Erro de digitação que diverge da realidade → **Acurácia**.
+> 3. Mesmo CPF ligado a 2 clientes em bancos diferentes → **Consistência**.
+> 4. Identificador único sem duplicidade → **Unicidade (singularidade)**.
+> 5. Levantar nº de tabelas, nulos, espaços em branco, formatos → **Profiling** (diagnóstico). Corrigir → **Cleansing**. Somar dados internos **ou externos** → **Enhancement**.
+>
+> **O erro clássico:** dizer que *Data Profiling* remove outliers/duplicatas e adiciona timestamps (TJ-RR 2024, falso) ou que *Data Enhancement* usa apenas fontes internas (TJ-RR 2024, falso).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 11)
+> - FGV, TCE-RR 2025 → tempo de resposta e acesso satisfatório aos requisitos de uso: **performance** (observação do PDF: corresponde à ideia de Tempo Adequado) (gab. A) (GD, p. 133–134).
+> - FGV, Pref. SJC 2024 → grau em que os dados representam corretamente entidades da "vida real": **accuracy** (gab. B) (GD, p. 137).
+> - FGV, CGE-PB 2024 → diagnosticar 30% de espaços em branco e 200 linhas órfãs sem detalhes: **profiling** (não *cleansing* nem *matching*) (gab. A) (GD, p. 139–140).
+> - FGV, TJ-MS 2024 → levantar nº de tabelas, registros, valores válidos, formatos e restrições de integridade: **profiling** (gab. C) (GD, p. 142–143).
+> - FGV, TCE-PA 2024 → incidentes I (erro de digitação de volume), II (separador decimal americano × brasileiro) e III (mesmo CPF em 2 clientes em BDs distintos): **acurácia, validade e consistência** (gab. A) (GD, p. 144–145).
+> - FGV, TRF-1 2024 → `matricula` como identificador único em BD relacional e semiestruturado: **uniqueness (singularidade)** (gab. E) (GD, p. 147–149).
+> - FGV, TJ-RR 2024 → valores não condizentes com o domínio definido: **Validity** (gab. B) (GD, p. 149–150).
+> - FGV, TJ-RR 2024 → V–F–F: qualidade depende do contexto/consumidor (V); Profiling **não** corrige/remove outliers nem adiciona timestamps (F); Enhancement **não** se restringe a fontes internas (F) (gab. B) (GD, p. 150–151).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.]]: a Governança define os padrões de qualidade e o *Data Steward* gerencia os problemas de DQ.
+
 ## - 6 DMBOK: áreas de conhecimento, governança, arquitetura de dados, metadados, qualidade, segurança e master data.
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -314,6 +452,68 @@ As **áreas de conhecimento** descrevem o escopo e o contexto de conjuntos de at
 
 ⚠️ **Erro que cometi:** não sabia que o *Armazenamento de Dados e Operações* responde pelo suporte ao ciclo de vida dos dados; eu associava isso à governança de dados.
 
+
+### Dados Mestres, de Referência e Transacionais (MDM/RDM)
+- [ ] status [dom:: 0] [peso:: 2]
+
+Comparativo entre os três tipos de dados corporativos no DMBOK *(Estratégia RFB · Governança de Dados, p. 53–56)*:
+
+| Tipo | Papel no negócio | Estrutura e volatilidade | Exemplos |
+| --- | --- | --- | --- |
+| <mark>**Dados Mestres** (*Master Data*)</mark> | **"substantivos"** (entidades centrais compartilhadas entre sistemas) | **muitas linhas, muitas colunas, poucas tabelas**; muda mais rápido que referência; muito compartilhado **dentro** da empresa | clientes, produtos, fornecedores, funcionários, promotores, juízes, alunos |
+| <mark>**Dados de Referência** (*Reference Data*)</mark> | **domínios/códigos** para classificar/categorizar outros dados ou ligar a padrões externos | **poucas linhas, poucas colunas, muitas tabelas**; **menos volátil** (muda lentamente); compartilhado **dentro e entre** empresas | UF/Estados, ISO 3166 (países), status de pedido, tipos de processo, CNAE/NAICS |
+| **Dados Transacionais** | **"verbos"** (eventos/atividades em um instante) | altíssimo volume; volátil na criação e **histórico/não volátil** após concluído; depende de mestres e referência | vendas, depósitos, entregas, chamadas telefônicas, faturas |
+
+- **Resolução de Entidades (MDM)** *(p. 56)*: identifica se registros de sistemas distintos representam a mesma entidade do mundo real via **matching** (**determinístico** = regras exatas; **probabilístico** = pesos/similaridade estatística), consolida por **merging** em um registro único — o <mark>**Golden Record** (*Trusted Source*)</mark> — e mantém histórico para **unmerge** em caso de falso positivo.
+- **System of Record (SOR) × System of Reference** *(p. 57)*:
+  - **System of Record (SOR):** sistema autoritativo onde o dado **nasce** (é criado, capturado e mantido operacionalmente — ex.: ERP para funcionários, CRM para clientes).
+  - **System of Reference:** sistema autoritativo onde os consumidores **consultam** dados consolidados e confiáveis, mesmo sem originá-los (ex.: plataformas MDM, Data Warehouses, hubs de dados).
+- **Gestão de Hierarquias (Afiliação) e Stewardship em MDM** *(p. 57–58)*: afiliações são mais flexíveis que pai-filho rígido; **Data Stewards** atuam manualmente em falsos positivos/negativos da resolução de entidades e reconciliam definições corporativas.
+
+> [!tip]- Lupa: Dados Mestres × Dados de Referência × Metadados e SOR × System of Reference
+> **A ideia em uma frase:** **Mestres** são os cadastros centrais (*quem/o quê*), **Referência** são as tabelas de domínio/códigos que classificam os mestres, e **Metadados** descrevem a estrutura/contexto (nunca são o dado de cliente).
+>
+> **O passo a passo:**
+> 1. Vários sistemas têm tabelas duplicadas de *promotor, juiz, funcionário, aluno, UF, tipo de processo* → área de **Dados Mestres e de Referência** (MPU 2025, TJ-MS 2024, TCE-PA 2024).
+> 2. Onde o dado é **criado/mantido** na operação = **System of Record (SOR)**; onde é **consolidado para consulta** = **System of Reference** (MDM/DW).
+> 3. **Golden Record** nasce da **resolução de entidades** (matching + merging), com possibilidade de **unmerge**.
+>
+> **O erro clássico:** chamar cadastro de *clientes* de "dado de referência" (é **Dado Mestre**) ou atribuir a criação de visão única de entidades cadastrais à área de *Metadados* ou *Integração*.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 11)
+> - FGV, MPU 2025 → unificar cadastros repetidos entre sistemas (`PROMOTOR, JUIZ, ESTADO, FUNCIONÁRIO`) com versão mais precisa e oportuna: **Dados Mestres e de Referência** (gab. D) (GD, p. 134–135).
+> - FGV, TJ-MS 2024 → integrar sistemas começando por dados comuns (`Analistas Judiciários, Estados da Federação, Tipos de Processos`): **dados mestre e referência** (gab. D) (GD, p. 141–142).
+> - FGV, TCE-PA 2024 → área do DMBOK que faz reconciliação e manutenção contínuas de dados críticos compartilhados: **Referência e Dados Mestres** (gab. C) (GD, p. 143–144).
+> - FGV, TCU 2021 → resolver aluno repetido em 6 sistemas com erros de digitação via plataforma de **gestão de dados mestre (MDM)** (⚠️ **divergência no PDF**, p. 154–155: gabarito do sistema marca **C** [atualizar sistemas de origem], mas comentário do professor marca **A** [nova fonte para BI]; conferir gabarito definitivo se revisar).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.]]: o *Data Steward* faz a mediação manual de falsos positivos/negativos no MDM.
+
+### Metadados, Linhagem, Arquitetura e demais áreas do DMBOK
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **DAMA Wheel** *(Estratégia RFB · Governança de Dados, p. 29–33)*: coloca a **Governança de Dados** no centro, orientando as **10 áreas** especializadas ao redor (total: 11 áreas de conhecimento do DMBOK2).
+- **Gestão de Metadados** *(p. 60–64, 146–147)*: "dados sobre dados".
+  - **Três tipos:** **Negócio** (definições, regras de negócio/qualidade, glossários, stewardship), **Técnicos** (nomes de tabelas/colunas, modelos físicos, permissões, mapeamentos ETL) e **Operacionais** (logs de execução, histórico de cargas, erros, backups, padrões de acesso). ⚠️ **Pegadinha:** um valor de evento (ex.: *duração de uma chamada telefônica*) é **dado transacional**, **não** metadado (TCE-PA 2024).
+  - **Repositórios:** **Centralizado** (alta disponibilidade, mas exige sincronização), **Distribuído** (sempre atualizado direto na fonte, mas depende da disponibilidade dela e não guarda anotações manuais) e **Híbrido** (críticos/manuais no central + operacionais dinâmicos direto da fonte).
+  - <mark>**Linhagem de Dados (*Data Lineage*)**</mark>: rastreia o caminho do dado da origem (*SOR*), passando pelas transformações, até o destino (conexão entre ferramentas = *stitching*); útil na **elucidação de erros, mudanças de processos e migrações de sistemas** (CGE-PB 2024). Dois focos: **negócio** (do relatório de volta à fonte) e **técnico** (da fonte para frente → **análise de impacto**).
+  - **Glossário de Negócios × Dicionário de Dados:** glossário alinha terminologia/conceitos de negócio; dicionário é técnico. Padrão de registro de metadados: **ISO/IEC 11179**.
+- **Arquitetura de Dados** *(p. 33–36, 151)*: define e planeja a gestão de ativos de dados alinhada à estratégia organizacional (TJ-RR 2024). Componentes: **Framework de Zachman** (matriz 6×6: *O quê, Como, Onde, Quem, Quando, Porquê* × 6 perspectivas), **EDM** (*Enterprise Data Model* — *blueprint* conceitual/lógico corporativo), **Fluxos de Dados** (matrizes CRUD e diagramas), **Cadeia de Valor** (estabilizar mestres independentes antes de transacionais dependentes) e **Roadmap** (horizonte de **3 a 5 anos**, *As-Is* → *To-Be*).
+- **Complementos das demais áreas de conhecimento (baixa incidência)** *(p. 36–52)*:
+  - **Modelagem:** **Engenharia Reversa** parte do banco físico (`PDM → LDM → CDM`) para documentar legados; controle de qualidade exige **revisão por pares (*peer review*)** (p. 39).
+  - **Armazenamento e Operações:** **DBA** é o custodiante técnico das alterações; **Arquivamento** move dados inativos para mídia mais barata (restaurável) × **Expurgo (*Purging*)** é remoção completa e irrecuperável após o prazo legal (p. 40–42).
+  - **Segurança de Dados:** **4 A's** (*Acesso, Autenticação, Autorização, Auditoria*); **5 níveis de confidencialidade** (*Público, Uso Interno, Confidencial, Confidencial Restrito, Confidencial Registrado*) + categorias regulatórias (**PII**, **PHI**, PCI-DSS — cumulativas); **Mascaramento persistente** (altera permanentemente para teste) × **dinâmico** (ofusca em tempo real na tela); **Anonimização de identificadores** (remove/hash de nome/CPF) × **de atributos** (generaliza/perturba *quasi-identificadores* contra cruzamento indireto) (p. 43–45).
+  - **Integração e Interoperabilidade** *(nova no DMBOK2, 2017)*: latência **Batch** (alta), **Near-Real-Time/Eventos** (assíncrona via ESB) e **Tempo Real** (síncrona); interação **Ponto-a-Ponto** (interfaces crescem quadraticamente `n²`) × **Hub-and-Spoke / ESB**; **Orquestração**; **CDC (*Change Data Capture*)** move apenas *deltas* (baseado em dados/timestamps ou baseado em **logs**, menos invasivo e captura exclusões) (p. 46–48).
+  - **Gestão de Conteúdo e Documento:** registros provam ações e não podem ser alterados no prazo legal; **Taxonomias** e vocabulários controlados; **E-Discovery** (busca de ESI em litígios via modelo **EDRM**, *Legal Hold* e *Data Map*); metadados de conteúdo (**descritivos, estruturais e administrativos**); **Pirâmide Documental** (Leis/Regulamentos → Políticas/Padrões → Processos/Procedimentos → Instruções de Trabalho → Registros) (p. 48–52).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 11)
+> - FGV, CGE-PB 2024 → aspecto da GD útil na elucidação de erros, mudanças nos processos e migrações de sistemas: **Linhagem de dados** (gab. B) (GD, p. 62–63, 140).
+> - FGV, TCE-PA 2024 → **não** é metadado (é dado transacional): **duração de uma chamada telefônica** (regras, conexões, logs de execução e estruturas lógicas/físicas são metadados) (gab. C) (GD, p. 146–147).
+> - FGV, TJ-RR 2024 → área do DMBOK que aborda definição e planejamento para gestão dos ativos de dados alinhados à estratégia organizacional: **Arquitetura de Dados** (gab. C) (GD, p. 151).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#-  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.]]: retenção, arquivamento e descarte (ILM) complementados por Armazenamento e Operações.
+> - [[P2 - Fluência de Dados BD#NoSQL]]: detalha ACID, BASE e Teorema CAP (citados em Armazenamento e Operações, p. 41).
 
 # Bloco B: Data mining, CSV, XML, JSON, CRISP-DM
  **Ténicas de Pré-Processamento:**
@@ -1369,6 +1569,236 @@ Aplicações: responder perguntas, redigir textos, traduzir, resumir documentos,
 > - FGV, TCE-PE 2025 → LLMs usam **vetores multidimensionais** (incorporações de palavras), não uma tabela numérica fixa nem processamento sequencial (gab. D) (IA, p. 202).
 > - FGV, MACAEPREV 2024 → coerência em conversas longas: **mecanismo de atenção** (mais parâmetros, BPE e fine-tuning não rotulado são distratores) (gab. C) (IA, p. 202).
 
+### Conceitos básicos, níveis de análise e sumarização
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Processamento de Linguagem Natural (PLN)** é a área da inteligência artificial que combina linguística, estatística, aprendizado de máquina e ciência da computação para permitir que computadores <mark>compreendam, interpretem, analisem e gerem linguagem humana</mark> de forma automática — em **texto e fala** (incluindo sistemas de recuperação de informações, assistentes virtuais, tradução, sumarização, classificação e reconhecimento de voz) *(Estratégia RFB · PLN, p. 6, 17, 110–111)*.
+
+- **Paradigmas de PLN:** <mark>Simbólico</mark> (regras, gramáticas e conhecimento explícito) e <mark>Neural</mark> (redes neurais e aprendizado profundo) *(p. 100)*.
+- **Conceitos de IA Clássica cobrados junto a PLN** *(p. 7)*:
+  - **Motor de Inferência:** núcleo dos Sistemas Especialistas; aplica regras lógicas à base de conhecimento (fatos) para deduzir novas informações.
+  - **Lógica Nebulosa (Fuzzy Logic):** admite <mark>graus de pertinência contínuos entre 0 e 1</mark> (não apenas 0 ou 1 como a booleana), lidando com incerteza e conceitos vagos.
+- **Recursos clássicos:** **Árvore de Análise Sintática (*Parse Tree*)** marca classes gramaticais e estrutura da frase para reduzir ambiguidade (p. 10); **Grafo do Conhecimento (*Knowledge Graph*)** armazena fatos e relacionamentos entre entidades para gerar respostas factuais (p. 12–13); **ELIZA** (1964, Joseph Weizenbaum) foi o primeiro chatbot, baseado em regras e palavras-chave (p. 14).
+
+Cinco aspectos da linguagem natural e suas três camadas *(Estratégia RFB · PLN, p. 15)*:
+
+| Camada | Aspecto | Foco |
+| --- | --- | --- |
+| **Som** | **Fonologia** | reconhecimento dos sons que compõem as palavras |
+| **Estrutura** | **Morfologia** | unidades primitivas que compõem as palavras (**morfema** = menor unidade dotada de significado, p. 105–106) |
+| **Estrutura** | **Sintaxe** | estrutura da frase e relação entre palavras segundo regras gramaticais |
+| **Significado** | **Semântica** | significado associado à estrutura sintática; <mark>resolução de ambiguidades</mark> |
+| **Significado** | **Pragmática** | significado mais apropriado ao **contexto** externo (intenção do falante e situação comunicativa) |
+
+Cinco etapas de análise linguística *(p. 16)*: **Pré-processamento** (tokenização) → **Análise Léxica** (morfologia, decomposição morfológica, classes, radicais e flexões — usada para mitigar termos técnicos fora do vocabulário, p. 115–116) → **Análise Sintática** (*parsing*, estrutura formal da sentença) → **Análise Semântica** (sentido e redução de ambiguidades) → **Análise Pragmática** (contexto e significados implícitos).
+
+Cinco etapas da interação humano-máquina por voz *(p. 18)*: **Captação da voz** (microfone converte ondas sonoras em sinais elétricos) → **Reconhecimento de fala** (fala → texto) → **Entendimento de Linguagem Natural (NLU)** (interpreta significado e intenções) → **Geração de Linguagem Natural (NLG)** (gera texto a partir de dados estruturados) → **Síntese de fala (*Text-To-Speech* / TTS)** (converte texto em áudio falado).
+
+Sumarização (geração de resumos) *(p. 17–18)*:
+
+| Tipo | Como opera |
+| --- | --- |
+| <mark>**Sumarização Extrativa**</mark> | seleciona e copia frases ou trechos mais importantes do texto original sem reescrever (subconjunto do texto) |
+| <mark>**Sumarização Abstrativa**</mark> | interpreta o texto e **reescreve** com novas palavras, mantendo coesão e podendo alterar o tom (ex.: linguagem jurídica para coloquial) |
+
+> [!tip]- Lupa: níveis de análise linguística e sumarização
+> **A ideia em uma frase:** cada camada sobe um degrau — do som/forma da palavra (léxica) para a estrutura da frase (sintática), o sentido (semântica) e o contexto externo (pragmática).
+>
+> **O passo a passo:**
+> 1. Quebra em morfemas/radicais ou termos técnicos fora do vocabulário → **Análise Léxica** (decomposição morfológica).
+> 2. Estrutura gramatical da frase (*parsing*) → **Análise Sintática**.
+> 3. Resolver ambiguidade de sentido em prompts ou frases → **Análise Semântica**.
+> 4. Intenção implícita e situação comunicativa → **Análise Pragmática**.
+> 5. Resumo que só recorta frases originais = **extrativa**; resumo que reescreve em outro estilo = **abstrativa**.
+>
+> **O erro clássico:** dizer que tradução é "a tarefa principal" do PLN, que PLN não atua em processamento de voz (AFRFB 2023), ou confundir análise sintática com decomposição morfológica (CGU 2022).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
+> - FGV, AFRFB 2023 (Q75) → I e IV certas: PLN envolve compreensão e geração e é aplicado em recuperação de informações e assistentes virtuais; tradução não é "a tarefa principal" e PLN atua em voz (gab. A) (PLN, p. 110–111).
+> - FGV, ATRFB 2023 → resolver ambiguidades em chatbots baseados em prompts textuais: **Análise Semântica** (gab. D) (PLN, p. 110).
+> - FGV, TCE-GO 2024 → paradigmas de PLN: **Neural e Simbólico** (gab. A) (PLN, p. 100).
+> - FGV, TRF-1 2024 → gerar resumos de sentenças em linguagem coloquial mantendo coerência e coesão: **sumarização abstrativa** (gab. D) (PLN, p. 106–107).
+> - FGV, TRF-1 2024 → menor unidade dotada de significado em uma língua: **morfema** (gab. C) (PLN, p. 105–106).
+> - FGV, CGU 2022 → mitigar termos técnicos fora do vocabulário (OOV) em busca biomédica: **decomposição morfológica** no estágio de **análise léxica** (gab. C) (PLN, p. 115–116).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]]: a IA simbólica (regras/sistemas especialistas) e a IA moderna que fundamentam os paradigmas de PLN.
+
+### Pré-processamento, POS Tagging e NER
+- [ ] status [dom:: 0] [peso:: 2]
+
+O **pré-processamento** abstrai e normaliza texto bruto (estrutura e vocabulário) para remover ruídos e gerar uma representação estruturada e manipulável *(Estratégia RFB · PLN, p. 19–21)*.
+
+- **Técnicas de normalização e limpeza** *(p. 21)*: remoção de espaços/pontuação duplicados, acentuação, caracteres especiais/emojis, contrações e tags HTML/CSS/JS/URLs; transformação em minúsculas (⚠️ **exceto** quando se pretende extrair nomes e locais); numerais por extenso → números; substituição de valores pelo tipo (`R$50 → Dinheiro`); padronização de siglas, abreviações, datas e CPF; correção ortográfica; remoção de variações de gênero/tempo/grau/número; substituição de palavras raras por sinônimos comuns.
+- **Análise lexical (tokenização)** *(p. 22, 100–101, 107–108)*: separa o texto em unidades linguísticas mínimas (**tokens** — palavras, subpalavras ou sinais), eliminando pontuação/caracteres desnecessários; diferente de **sentenciação** (que separa frases). Idiomas sem espaço entre palavras (ex.: tailandês) exigem regras léxicas e morfológicas adicionais.
+- **Erros clássicos do Stemming** *(p. 23–24)*: como aplica corte heurístico de terminações sem analisar contexto ou morfologia completa, sofre dois erros opostos:
+  - <mark>**Over-stemming** (excesso de corte)</mark>: corta demais e reduz palavras de significados distintos ao mesmo radical (**Falso-Positivo**; ex.: *Universidade* e *Universo* → *Univers*).
+  - <mark>**Under-stemming** (falta de corte)</mark>: corta de menos e mantém flexões da mesma palavra em radicais separados (**Falso-Negativo**; ex.: *aluno* e *alunos*).
+- **Lematização** *(p. 24, 103–104)*: **deflexiona** a palavra retirando inflexões até a forma canônica (**lema** — verbos no infinitivo, substantivos/adjetivos no masculino singular) e agrupa sinônimos/formas relacionadas (ex.: *bom*, *melhor*, *ótimo* → *bom*), preservando o significado original.
+
+Etapas de rotulação e extração pós-normalização *(Estratégia RFB · PLN, p. 24–26)*:
+
+| Técnica | O que faz |
+| --- | --- |
+| <mark>**POS Tagging**</mark> (*Part-of-Speech*) | atribui a **classe gramatical** a cada token (ex.: `Cheguei/V ontem/ADV`) |
+| <mark>**NER**</mark> (*Named Entity Recognition*) | identifica e classifica **entidades nomeadas** (pessoas, datas, organizações, locais); apoia a criação de Grafos do Conhecimento |
+| **Resolução de Correferência** | vincula expressões distintas à mesma entidade do mundo real (ex.: pronome *"ele"* → *"João"*) |
+| **Extração de Eventos** | identifica ações/ocorrências específicas (*quem fez o quê com quem*; ex.: aquisição corporativa) |
+| **Extração de Relacionamentos** | identifica vínculos semânticos entre entidades (ex.: *trabalha para*, *localizado em*) |
+
+> [!tip]- Lupa: over/under-stemming e o quinteto de pré-processamento da FGV
+> **A ideia em uma frase:** no stemming, cortar demais mistura sentidos diferentes (over = FP) e cortar de menos separa o que era igual (under = FN); no pipeline, cada etapa tem um verbo-chave fixo.
+>
+> **O passo a passo:**
+> 1. Divide texto em unidades mínimas (palavras/subpalavras) → **Tokenização / Análise lexical**.
+> 2. Corta sufixos até radical aproximado → **Stemming** (radicalização); deflexiona até forma de dicionário preservando sentido → **Lematização**.
+> 3. Atribui classe gramatical → **POS Tagging** (etiquetagem).
+> 4. Localiza pessoas, locais, organizações, datas → **NER**.
+> 5. Analisa estrutura sintática da frase → **Parsing**.
+>
+> **O erro clássico:** trocar **sentenciação** (frases) por **tokenização** (unidades mínimas), marcar **estemização** quando o enunciado fala em *deflexionar retirando inflexões* (TRF-1 2024: **lematização**), ou confundir análise lexical com eliminação de stopwords (Cuiabá 2024).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
+> - FGV, SEDUC-SP 2025 → sequência de lacunas: **Tokenization**, **Stemming**, **POS Tagging**, **NER**, **Parsing** (gab. D) (PLN, p. 99–100).
+> - FGV, CVM 2024 → separar o texto em unidades linguísticas mínimas (14 unidades): **tokenização** (não sentenciação) (gab. B) (PLN, p. 100–101).
+> - FGV, TRF-1 2024 → ferramenta que deflexiona palavras retirando suas inflexões: **lematização** (gab. E) (PLN, p. 103–104).
+> - FGV, Pref. Cuiabá 2024 → **análise lexical** = gerar lista de termos eliminando pontuação e caracteres desnecessários (antes de stopwords e radicalização) (gab. A) (PLN, p. 107–108).
+> - FGV, TJ-MT 2024 → **tokenização** divide o texto em unidades menores (palavras ou subpalavras) (gab. B) (PLN, p. 108–109).
+> - FGV, SEDUC-SP 2023 → stemização reduz ao radical eliminando afixos/sufixos; **lematização preserva o significado original** da palavra (gab. A) (PLN, p. 111–112).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Mineração de Texto (Text Mining)]]: traz a tabela base de tokenização, stopwords, stemming e lematização e a lupa de stemming × lematização.
+
+### Representação de texto: Semântica Vetorial, BoW, TF-IDF e N-Gramas
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Representação de texto (vetorização)** transforma linguagem natural em vetores numéricos para que algoritmos de ML operem sobre eles *(Estratégia RFB · PLN, p. 27)*.
+
+- **Semântica Vetorial e Hipótese Distributiva** *(p. 27–37)*: <mark>palavras que ocorrem em contextos linguísticos semelhantes tendem a ter significados semelhantes</mark> (e documentos com palavras semelhantes têm vetores semelhantes).
+  - **Matriz Termo-Documento:** linhas = termos do vocabulário, colunas = documentos (espaço `|V|`-dimensional).
+  - **Matriz Termo-Termo (Palavra-Contexto):** dimensão `|V| × |V|`; conta coocorrências em uma janela curta (ex.: `±4` palavras ao redor da palavra-alvo).
+  - **Similaridade de Cosseno:** mede quão semelhantes são dois vetores pelo **ângulo** entre eles, resultando em valor de `0` (díspares) a `1` (alinhados/semelhantes).
+- **Bag of Words (BoW)** *(p. 38–41)*: modela o documento como conjunto **não ordenado** de palavras usando apenas a **frequência** de ocorrência. ⚠️ Ignora gramática, ordem das palavras, contexto e relações sinonímicas; gera vetores **esparsos** e sofre com termos muito frequentes (stopwords).
+- **TF-IDF (*Term Frequency – Inverse Document Frequency*)** *(p. 42–43)*: pondera a importância de um termo valorizando sua frequência no documento (`TF`) e **penalizando** termos que aparecem em muitos documentos do corpus (`IDF`):
+  - `TF(t, d) = qtd. de ocorrências do termo t no documento d ÷ total de termos no documento d`
+  - `IDF(N, n) = log(N ÷ n)`, onde `N` = total de documentos e `n` = nº de documentos que contêm o termo `t`
+  - `TF-IDF = TF × IDF` (quanto maior / mais próximo de 1 no exemplo do texto, mais relevante; se o termo aparece em **todos** os documentos, `N/n = 1` → `log(1) = 0` → `TF-IDF = 0`).
+- **N-Gramas** *(p. 45–52, 97–98, 118–119)*: sequências contíguas de `n` palavras ou caracteres (unigrama `n=1`, bigrama `n=2`, trigrama `n=3`). Diferente do BoW, captura **parcialmente a ordem e o contexto local** e permite representar <mark>termos compostos</mark> como unidade única (ex.: *"Ministério Público"*), porém torna a matriz ainda **mais esparsa** (maior dimensionalidade).
+  - **Propriedade e Ordem de Markov** *(p. 50)*: aproxima a probabilidade da próxima palavra olhando apenas as `N−1` palavras anteriores. Regra geral: <mark>um N-grama é um modelo de Markov de ordem `N−1`</mark> (Bigrama `N=2` → 1ª ordem; Trigrama `N=3` → 2ª ordem).
+  - **Underflow numérico** *(p. 50)*: multiplicar muitas probabilidades pequenas entre `0` e `1` pode arredondar para zero; evita-se usando a <mark>soma dos logaritmos</mark> das probabilidades.
+  - **Avaliação de modelos de linguagem** *(p. 50–51)*: **extrínseca** (roda na aplicação real; cara e demorada) × **intrínseca** (independente da aplicação, no conjunto de teste, usando a métrica **perplexidade** — probabilidade inversa normalizada pelo nº de palavras).
+
+> [!tip]- Lupa: cálculo do TF-IDF e pegadinha da ordem de Markov
+> **A ideia em uma frase:** no TF-IDF, termo presente em todos os documentos zera (`log 1 = 0`); nos N-gramas, a ordem de Markov é sempre `N−1` (nunca `N`).
+>
+> **O passo a passo:**
+> 1. **TF-IDF (padrão TCU 2022):** conte o total de palavras de cada documento (`11`) → calcule `TF = ocorrências / 11` → conte em quantos documentos (`n`) o termo aparece de um total `N = 2` → `IDF = log(N/n)` → multiplique `TF × IDF`. Se o termo aparece nos 2 documentos (`Rosas`), `IDF = log(2/2) = 0`, logo a coluna inteira zera.
+> 2. **Ordem de Markov:** Bigrama (`N=2`) olha `1` palavra anterior → **1ª ordem**; Trigrama (`N=3`) olha `2` palavras anteriores → **2ª ordem**.
+> 3. **Underflow:** troque produto de probabilidades por **soma de logaritmos**.
+>
+> **O erro clássico:** marcar que o trigrama é modelo de Markov de **terceira** ordem (TCE-PI 2025, falso — é de **segunda** ordem) ou confundir *n-gramas* com *NER* para representar termos compostos como "Ministério Público" (MPE-SC 2022).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
+> - FGV, TCE-PI 2025 → V–F–V: bigrama usa só a palavra anterior (V); trigrama **não** é Markov de 3ª ordem, é de 2ª (F); logaritmos evitam **underflow numérico** (V) (gab. E) (PLN, p. 97–98).
+> - FGV, TCU 2022 → submatriz TF-IDF de 2 documentos de 11 palavras para *Rosas*, *Choram* e *Sorriem*: *Rosas* zera nos dois (`log 2/2 = 0`); *Choram* (doc A) e *Sorriem* (doc B) valem `(log 2)/11` (gab. C) (PLN, p. 113–114).
+> - FGV, MPE-SC 2022 → tratar termos compostos por mais de um token (ex.: *"Ministério Público"*) como unidade linguística distinta: **representação por n-gramas** (gab. D) (PLN, p. 118–119).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Índice de Jaccard (similaridade entre conjuntos)]]: métrica complementar à similaridade de cosseno para comparar conjuntos de palavras ou caracteres.
+
+### Embeddings (Word2Vec, GloVe, BERT), RAG e Dimensionalidade
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Word Embeddings** mapeiam palavras para **vetores densos de baixa dimensionalidade**, preservando relações semânticas e sintáticas e <mark>mitigando a maldição da dimensionalidade</mark> típica das matrizes esparsas (BoW/TF-IDF) *(Estratégia RFB · PLN, p. 53–63, 97, 109–110)*.
+
+Comparativo dos principais modelos de representação vetorial *(Estratégia RFB · PLN, p. 53–61, 104–105, 114–115)*:
+
+| Modelo | Natureza do vetor | Como aprende | Cache por vocábulo? |
+| --- | --- | --- | --- |
+| **Word2Vec** (CBOW / Skip-Gram) | **denso e estático** (1 vetor fixo por palavra) | rede neural **rasa/linear** (não profunda) sobre janela de contexto local | **sim** |
+| **GloVe** | **denso e estático** | combina **estatísticas globais** (matriz de coocorrência de todo o corpus) com aprendizado vetorial | **sim** |
+| **Doc2Vec (PV-DM)** | vetor por **parágrafo/documento** | adiciona `Paragraph ID` às palavras de contexto; **considera a ordem das palavras** (ao contrário da média de vetores), mas tem **maior custo computacional** | — |
+| **BERT** | **denso e contextual/dinâmico** (muda conforme a frase) | **Transformer bidirecional** (olha antes e depois); pré-treino em **MLM** (linguagem mascarada) e **NSP** (próxima sentença) + *fine-tuning* | **não** (depende da sentença) |
+
+- **CBOW × Skip-Gram (Word2Vec)** *(p. 53–54)*:
+  - **CBOW** (*Continuous Bag-of-Words*): prevê a **palavra central** a partir do contexto; treino mais rápido, levemente melhor para palavras frequentes.
+  - **Skip-Gram**: prevê as **palavras de contexto** a partir da palavra central; funciona bem com poucos dados e palavras raras (janela típica ~10 palavras).
+  - ⚠️ **Pegadinha:** Word2Vec **não** ignora o contexto (ele usa o contexto local para aprender), mas gera vetor **estático** após o treino (ex.: *"banco"* fica com o mesmo vetor médio em qualquer frase).
+- **RNN × Transformer** *(p. 56)*:
+  - **RNN (Redes Neurais Recorrentes):** processa sequencialmente mantendo estado oculto (memória), capturando ordem e dependência contextual melhor que Word2Vec/BoW/TF-IDF sem usar Transformers; porém o processamento sequencial dificulta paralelização e perde contexto em textos longos.
+  - **Transformer:** usa **autoatenção (*self-attention*)** e processa a sequência **em paralelo**, capturando dependências de longo alcance (base dos *foundation models* e tarefas *Seq2Seq*). ⚠️ O custo computacional e de memória da atenção cresce **quadraticamente** com o tamanho da sequência (não tem menor custo em absoluto para sequências muito longas).
+- **RAG (*Retrieval-Augmented Generation*)** *(p. 58–59, 102–103, 107)*: combina **recuperação de informação** em bases externas confiáveis (via embeddings em *vectorstores*) com **geração** em LLM na hora da consulta (*inferência*). <mark>Mitiga alucinações e desatualização</mark>, permite **atualizar conhecimento sem retreinar** a rede neural e dá **rastreabilidade** (citar a fonte).
+- **Matrizes esparsas e Redução de Dimensionalidade** *(p. 61–63)*: matrizes de coocorrência/BoW em vocabulários reais (~50.000 palavras) têm quase todas as células zeradas (**esparsas**), gerando a **Maldição da Dimensionalidade** (mais difícil achar similaridades e maior custo). Resolve-se com **embeddings densos de baixa dimensão** ou técnicas de redução como **PCA** e **t-SNE**.
+
+> [!tip]- Lupa: embeddings estáticos × contextuais × RNN/Transformer (erro 10/11)
+> **A ideia em uma frase:** Word2Vec e GloVe congelam um vetor por palavra (estáticos → vão para cache); RNN e BERT/GPT adaptam o vetor à frase (contextuais → não vão para cache fixo).
+>
+> **O passo a passo:**
+> 1. Quer **cachear um vetor por palavra do vocabulário**? Só os **estáticos**: `Word2Vec` e `GloVe` (nunca BERT, GPT-2 ou TF-IDF).
+> 2. Quer diferenciar **Word2Vec × GloVe**? Word2Vec = rede neural **rasa** + janela local (CBOW: contexto→palavra; Skip-Gram: palavra→contexto); GloVe = **coocorrência global** no corpus inteiro.
+> 3. Quer capturar **dependência contextual na frase** sem Transformer na lista? **RNN** (vence BoW, TF-IDF e Word2Vec).
+> 4. Quer reduzir **alucinação** buscando em base externa no momento da consulta? **RAG**.
+>
+> **O erro clássico:** dizer que Word2Vec usa rede neural **profunda** (TRF-1 2024, falso — é rasa), inverter CBOW com Skip-Gram, achar que BERT/GPT permitem cache de vetor único por palavra (TCU 2022), ou dizer que RAG reduz dados de treinamento ou usa aprendizado por reforço (STN 2024).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
+> - FGV, CAGE-RS 2025 → **word embeddings**: representação vetorial de palavras em espaço de baixa dimensão que preserva relações semânticas (gab. A) (PLN, p. 97).
+> - FGV, CVM 2024 → vetores reais de baixa dimensionalidade obtidos via `word2vec`: **word embeddings** (gab. E) (PLN, p. 101–102).
+> - FGV, TCE-PA 2024 → técnicas de representação numérica vetorial de palavras em NLP: **word2vec e GloVe** (gab. A) (PLN, p. 59–60).
+> - FGV, TRF-1 2024 → **GloVe** captura correlações globais além das locais (Word2Vec não usa rede profunda; CBOW não é fatoração; Skip-Gram prevê contexto, não palavra central) (gab. B) (PLN, p. 104–105).
+> - FGV, Pref. Macaé 2024 → técnica para capturar dependência contextual de palavras na frase: **Redes Neurais Recorrentes (RNN)** (vence BoW, TF-IDF e Word2Vec estático) (gab. D) (PLN, p. 105).
+> - FGV, TCU 2022 → modelos compatíveis com **caching** de vetores de todo o vocabulário: **Word2Vec e GloVe** (estáticos; BERT e GPT-2 são contextuais) (gab. D) (PLN, p. 114–115).
+> - FGV, TCE-ES 2023 → `word embeddings` resolve a **maldição da dimensionalidade** ao representar palavras em vetores de baixa dimensão (gab. C) (PLN, p. 109–110).
+> - FGV, TJDFT 2022 → **Paragraph Vector (PV-DM)** vs. média de vetores: razão = **considera a ordem das palavras**; contrapartida = **maior custo computacional** (gab. A) (PLN, p. 116–117).
+> - FGV, STN 2024 → **RAG** enriquece modelos generativos com bases externas no momento da geração, elevando precisão e riqueza (gab. E) (PLN, p. 102).
+> - FGV, TCE-PA 2024 → **RAG**: I e II corretas (combina recuperação + geração e busca em bases confiáveis durante a consulta); III incorreta pelo gabarito (gab. D) (PLN, p. 102–103).
+> - FGV, TJ-RR 2024 → técnica para mitigar alucinações combinando modelos generativos com recuperação em bases confiáveis: **RAG** (gab. D) (PLN, p. 107).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#IA Generativa: modelos de difusão]]: risco de alucinação mitigado pela arquitetura RAG.
+> - [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] e [[P2 - Fluência de Dados CD#Redes neurais e deep learning]]: arquitetura recorrente comparada aos Transformers.
+
+### Tarefas clássicas: Classificação, Análise de Sentimentos e Modelagem de Tópicos
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Classificação de Textos** *(Estratégia RFB · PLN, p. 64–67)*: tarefa de aprendizado **supervisionado** que atribui rótulos/categorias predefinidos a documentos (ex.: filtragem de **SPAM**, categorização de notícias, **análise de sentimentos**). Três abordagens: **baseada em regras** (manual, sofre com polissemia), **baseada em ML** (extração/treino + teste; gargalo na rotulagem manual; usa modelos simples com BoW/TF-IDF ou Deep Learning para ironia/nuances) e **híbrida**.
+- **Análise de Sentimentos (Mineração de Opinião)** *(p. 68–72, 98–99)*: caso particular de classificação de texto que identifica polaridade emocional (positivo, negativo, neutro; pontuação típica de `-1,0` a `+1,0`).
+  - **Sentenças objetivas** (fatos) × **subjetivas** (opiniões — foco principal).
+  - **Duas abordagens:** **baseada em léxico/regras** (não supervisionada/híbrida: dicionário de polaridades, extração de frases, indicador de orientação e média) × **supervisionada (ML)** (treino rotulado com Naive Bayes, SVM, Redes Neurais).
+  - **Granularidade** (quanto menor, mais específica): documento → sentença → palavra/dicionário → aspecto.
+  - **Desafios:** dupla negação, ironia, gírias/estrangeirismos, polissemia e **dificuldade de rotulagem manual** (ex.: avaliações falsas em e-commerce).
+- **Modelagem de Tópicos Latentes** *(p. 73–79)*: conjunto de técnicas **não supervisionadas** para descobrir temas ocultos (*latentes*, não *patentes*) por coocorrência de palavras. **Nuvem de Palavras (*Word Cloud*)** visualiza a frequência de termos de forma proporcional ao tamanho da fonte (p. 74).
+  - ⚠️ **Classificação de tópicos × Modelagem de tópicos** *(p. 75)*: classificação é **supervisionada** e normalmente **mutuamente exclusiva** (1 classe por documento); modelagem de tópicos é **não supervisionada** e **não mutuamente exclusiva** (um documento mistura vários tópicos).
+
+Comparativo dos modelos de tópicos latentes *(Estratégia RFB · PLN, p. 77–79, 112–113, 117–118)*:
+
+| Técnica | Base matemática | Característica decisiva em prova |
+| --- | --- | --- |
+| **LSA** (*Latent Semantic Analysis*) | decomposição em valores singulares (**SVD**) | gera pesos positivos e **negativos**; sem pressuposto probabilístico; **pouco interpretável** |
+| <mark>**LDA**</mark> (*Latent Dirichlet Allocation*) | modelo **estatístico generativo** (distribuição de **Dirichlet**) | cada documento = **distribuição de probabilidade sobre tópicos**; cada tópico = **distribuição de probabilidade sobre todas as palavras** do corpus (não gera títulos automáticos; palavra pode estar em vários tópicos) |
+| <mark>**NMF**</mark> (*Non-Negative Matrix Factorization*) | decomposição matricial **estritamente não negativa** (`≥ 0`) | combinação aditiva, representação **esparsa** e de alta **interpretabilidade / inspeção humana** |
+
+> [!tip]- Lupa: classificação × sentimentos × tópicos (LSA × LDA × NMF)
+> **A ideia em uma frase:** classificação exige rótulos (supervisionada); modelagem de tópicos descobre misturas de assuntos sem rótulos (não supervisionada); e entre os modelos de tópicos, LDA é probabilidade dupla e NMF é não negatividade interpretável.
+>
+> **O passo a passo:**
+> 1. Pergunta pede exemplos de **classificação de documentos**? Só tarefas que rotulam o documento inteiro: **SPAM** e **análise de sentimento** (tokenização, stopwords, POS e NER são pré-processamento ou rotulação de token).
+> 2. Pergunta descreve *extrair frases com padrões + indicador de orientação + média*? Isso é **léxico/regras**, não algoritmo **supervisionado** (TCE-PI 2025).
+> 3. Pergunta pede resultado do **LDA**? Distribuição de probabilidade de **documentos sobre tópicos** + distribuição de probabilidade de **tópicos sobre palavras** (TCU 2022).
+> 4. Pergunta pede **interpretabilidade / inspeção** com representação **esparsa e estritamente não negativa**? **NMF** (TJDFT 2022).
+>
+> **O erro clássico:** dizer que no LDA cada documento pertence a **um único tópico** ou cada palavra pertence a **um único tópico**, ou chamar o fluxo lexical de análise de sentimentos de "supervisionado".
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
+> - FGV, TCE-PI 2025 → Análise de sentimentos: I e II corretas (separar objetivo/subjetivo; difícil rotular reviews falsas); III falsa (padrões + indicador + média é abordagem lexical/heurística, não supervisionada) (gab. B) (PLN, p. 98–99).
+> - FGV, TCU 2022 (Q22 e Q31) → resultado do **LDA**: cada documento tem distribuição de probabilidade sobre tópicos e cada tópico tem distribuição de probabilidade sobre todas as palavras do corpus (gab. E) (PLN, p. 112–113, 119–120).
+> - FGV, TJDFT 2022 → modelo de tópicos com foco em interpretabilidade e inspeção: **Non-Negative Matrix Factorization (NMF)**, pela representação esparsa e estritamente não negativa (gab. C) (PLN, p. 117–118).
+> - FGV, MPE-SC 2022 → exemplos de **classificação de documentos**: **filtragem de SPAM e análise de sentimento** (gab. C) (PLN, p. 118).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]]: separação entre tarefas supervisionadas (classificação) e não supervisionadas (modelagem de tópicos).
+> - [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]]: classificadores usados na abordagem supervisionada de classificação de textos e análise de sentimentos.
+
 ## Engenharia de prompt
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1418,6 +1848,12 @@ O **Índice de Jaccard** mede a similaridade entre dois conjuntos: **J(A,B) = |A
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]] — o bizu coloca o Jaccard dentro de PLN, como medida de similaridade.
+
+Também pode comparar caracteres dentro de palavras (interseção ÷ união das letras únicas) e apoiar correspondência aproximada (*fuzzy matching*) *(Estratégia RFB · PLN, p. 37 — nota: a p. 37 traz gralha no denominador da fórmula; a forma correta é `|A ∩ B| / |A ∪ B|`, confirmada na p. 116)*.
+
+> [!example]- Cobrado em prova (FGV, questão do PDF Flu. 26)
+> - FGV, SEFAZ-AM 2022 → `A = {bolo, vela, faca, aniversário}` e `B = {crime, vela, faca, polícia}`: interseção `2` (*vela, faca*) ÷ união `6` = **1/3** (gab. C) (PLN, p. 116).
+
 
 # Bloco E: Power BI, AED, Ferramentas de BI e Visualização de Dados, Ferramentas de análise de dados e observabilidade
 

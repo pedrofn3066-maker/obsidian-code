@@ -482,6 +482,35 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 > - A **Amplitude Interquartílica ($A_{IQ} = Q_3 - Q_1$)** define a altura da caixa do **Boxplot** e a regra de detecção de *outliers* ($Q_1 - 1,5\cdot A_{IQ}$ e $Q_3 + 1,5\cdot A_{IQ}$) em [[MATERIAS/P1 - Estatística#Mediana e Separatrizes]].
 > - A soma dos desvios em relação à média ser nula ($\sum (x_i - \bar{x}) = 0$) e a minimização da soma dos desvios quadráticos na média são demonstradas em [[MATERIAS/P1 - Estatística#Médias]].
 
+**Complementos do curso RFB e recalibração FGV** *(Estratégia RFB · Estatística, PDF 6 — Medidas de Dispersão, p. 11, 28–38, 68–117)*
+
+- **Amplitude Total em dados agrupados em classes (duas convenções)** *(p. 11)*: pode ser calculada como $A_T = L_{\text{sup (última)}} - l_{\text{inf (primeira)}}$ ou como a diferença entre os pontos médios das classes extremas, $A_T = PM_{\text{última}} - PM_{\text{primeira}}$.
+- **As três propriedades dos desvios (Média × Mediana)** *(p. 28–38)*:
+  1. $\sum (x_i - \bar{x}) = 0$ — a soma algébrica dos desvios em relação à **média aritmética** é sempre zero (⚠️ **não** vale em geral para a mediana).
+  2. $\sum (x_i - a)^2$ é **mínima** quando $a = \bar{x}$ (média aritmética).
+  3. <mark>$\sum |x_i - a|$ (soma dos módulos dos desvios) é **mínima** quando $a = \text{Mediana}$</mark>; se $n$ é **par**, o mínimo é atingido em **qualquer valor no intervalo entre os dois termos centrais** (p. 33–35).
+- **Comparação de desvio-padrão sem conta (padrão AFRFB 2023 Q27)** *(p. 99)*: o desvio-padrão depende apenas do **espaçamento entre os termos** (nunca da ordem de grandeza ou do deslocamento por constante). Em amostras de mesmo tamanho, a que tiver passos menores/valores mais concentrados tem menor desvio-padrão, ainda que centrada em números muito maiores (ex.: $\{100, 101, 102, 103\}$ tem menor $\sigma$ que $\{1, 3, 5, 7\}$).
+
+> [!tip]- Lupa FGV: comparação sem conta (Q27), desvios mínimos e denominador `N` × `n − 1`
+> **A ideia em uma frase:** na FGV, antes de abrir conta de desvio-padrão, teste as propriedades (passo/constante); e antes de dividir a variância, leia se o enunciado diz *"variância amostral"* ($n - 1$) ou *"média dos quadrados dos desvios"* ($N$).
+>
+> **O passo a passo:**
+> 1. **Amostras para comparar $\sigma$ (Q27/RFB 2023, BANESTES, AMAZUL):** subtraia o menor elemento de cada amostra (somar/subtrair constante não altera $\sigma$) e compare só os espaçamentos.
+> 2. **Propriedade de mínimo (SEFAZ-MS):** pediu mínimo dos desvios **quadráticos** $\rightarrow$ **Média**; pediu mínimo dos desvios **absolutos (módulos)** $\rightarrow$ **Mediana**.
+> 3. **Denominador na FGV:** pediu *"variância amostral"* (AMAZUL 2026, CGE-SP 2025, TCE-GO 2024, SEFAZ-MG 2023) $\rightarrow$ divida por **$n - 1$**; escreveu *"variância entendida como a média dos quadrados dos desvios"* (Câmara 2023) $\rightarrow$ divida por **$N$**.
+> 4. **CV com aumento linear (TJ-AP 2024):** somar $+b$ mantém $\sigma$ igual e desloca a média para $\mu + b$; use $CV_{\text{novo}} = \sigma / (\mu + b)$ para achar $\mu$ e depois $CV_{\text{antigo}} = \sigma / \mu$.
+>
+> **O erro clássico:** fazer conta braçal na Q27/RFB 2023, trocar soma dos módulos (Mediana) por soma dos quadrados (Média), ou esquecer que multiplicar por $k$ não altera o CV enquanto somar $b$ altera.
+
+> [!example]- Cobrado em prova (FGV, 28 questões do PDF Est. 6)
+> - **Amplitude Total (2):** Pref. SJC 2024 (IPCA mensal: mediana e amplitude, gab. C, p. 15) · DPE-RJ 2014 (amplitude e classificação de variáveis, gab. E, p. 16).
+> - **Amplitude Interquartílica / Boxplot (3):** STN 2024 (amostra ordenada de 52 idades, $A_{IQ} = 5$, gab. D, p. 22) · TRT-13 PB 2022 (turma mais homogênea pelo boxplot: turma 3, gab. C, p. 23) · IBGE 2017 (estratos de renda e mediana/quartis, gab. B, p. 25).
+> - **Desvios em relação à Média e Mediana (2):** SEFAZ-MS 2006 (média: I soma = 0 e III soma dos quadrados mínima; II módulos é falsa, gab. C, p. 37) · SEFAZ-MS 2006 (mediana: só II correta — soma dos valores absolutos dos resíduos é mínima, gab. A, p. 38).
+> - **Variância (9):** AMAZUL 2026 (tabela de frequências, $n=15$, variância amostral = $1{,}495$, gab. B, p. 68) · CGE-SP 2025 (amostra de 5 salários, $s^2 = 0{,}78$, gab. B, p. 70) · TCE-GO 2024 (idades 20, 21, 19, 20, 20, $s^2 = 0{,}50$, gab. A, p. 72) · BANESTES 2023 (média, mediana e variância: só III, gab. B, p. 73) · Câmara dos Deputados 2023 ("média dos quadrados dos desvios" = denominador $N$: $3{,}2$, gab. C, p. 75) · SEFAZ-MG 2023 (amostra aleatória simples, variância = $5{,}1$, gab. B, p. 75) · TCE-ES 2022 (80 observações, variância = $0{,}75$, gab. B, p. 76) · CGU 2021 (ativo A tem menor média e menor variância, gab. D, p. 79) · TRT-16 MA 2022 (V.A. discreta, $Var = 8{,}8$, gab. E, p. 80).
+> - **Desvio-Padrão (8):** PC-PI 2026 (30 notas com média $M$ e desvio-padrão $D$, gab. A = 0, p. 95) · AMAZUL 2026 (comparação de 4 turmas, I, II e III corretas, gab. E, p. 96) · Pref. SJC 2024 (V.A. com momentos: $\sigma = \sqrt{E(X^2) - [E(X)]^2}$, gab. A, p. 98) · **AFRFB 2023 (Q27)** (menor desvio-padrão entre 5 amostras sem conta: amostra 3, gab. C, p. 99) · BANESTES 2023 (4 grupos de 4 crianças: II e III, gab. D, p. 101) · TRT-13 PB 2022 (amostra de idades, $s = 4$, gab. C, p. 102) · Pref. Paulínia 2021 (10 notas, $\sigma \approx 1{,}1$, gab. C, p. 104) · IMBEL 2021 (desvio-padrão $\approx 2{,}6$, gab. C, p. 105).
+> - **Coeficiente de Variação (4):** PC-PI 2026 (álcool na gasolina: $s = 0{,}79$ e $CV = 2{,}7\%$, gab. E, p. 113) · TJ-MS 2024 (amostra de pesos: média coincide com mediana, gab. C, p. 114) · TJ-AP 2024 (salários com $\sigma = 1$ mil + aumento linear de $2{,}5$ mil $\rightarrow$ CV anterior = $25\%$, gab. E, p. 116) · PC-AM 2021 ($\bar{x}=5$, $s^2=25$ $\rightarrow$ $CV = 1$, gab. A, p. 117).
+
+
 
 ## Assimetria e Curtose
 
@@ -1087,7 +1116,7 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 | **Bernoulli** | um único ensaio, sucesso/fracasso | P(1)=p, P(0)=q | p | p·q |
 | **Binomial** | n ensaios **independentes**, **com reposição**, mesma probabilidade p | C(n,k)·pᵏ·<mark style="background:rgba(255,0,0,0.25)">q^(n-k)</mark> | n·p | n·p·q |
 | **Geométrica** | nº de ensaios **até o 1º sucesso** | q^(k-1)·p | 1/p | q/p² |
-| **Hipergeométrica** | seleção **sem reposição** de população **finita** (N itens, S "sucessos") | [C(S,k)·C(N-S,n-k)] / C(N,n) | n·S/N | — |
+| **Hipergeométrica** | seleção **sem reposição** de população **finita** (N itens, S "sucessos") | [C(S,k)·C(N-S,n-k)] / C(N,n) | n·S/N | n·p·q·(N−n)/(N−1) |
 | **Poisson** | nº de eventos **num intervalo fixo** (tempo/espaço), taxa média λ conhecida, sem n definido | e^(-λ)·λᵏ/k! | λ | λ |
 | **Uniforme discreta** | todos os valores de a a b <mark style="background:rgba(255,0,0,0.25)">**igualmente prováveis**</mark> | 1/(b-a+1) | (a+b)/2 | [(b-a+1)²-1]/12 |
 
@@ -1174,6 +1203,52 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 > - **Atalho do complementar ("pelo menos um"):**
 >   $$P(X \ge 1) = 1 - P(X = 0) = 1 - q^n$$
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 10 (Distribuições Discretas), p. 14–25.
+
+**Complementos do curso RFB e recalibração FGV** *(Estratégia RFB · Estatística, PDFs 9 e 10 — Variáveis e Distribuições Discretas)*
+
+- **Combinação linear de V.A.s e Covariância** *(PDF 9, p. 137–154)*:
+  - $\text{Var}(aX \pm bY) = a^2\text{Var}(X) + b^2\text{Var}(Y) \pm 2ab\,\text{Cov}(X, Y)$ e $\text{Cov}(aX + b,\, cY + d) = a \cdot c \cdot \text{Cov}(X, Y)$.
+  - **Teste do sinal da correlação:** se $\text{Var}(X + Y) < \text{Var}(X) + \text{Var}(Y)$, então $\text{Cov}(X, Y) < 0$ (variáveis **negativamente correlacionadas** — IBGE).
+- **Variância da Hipergeométrica (fator de correção para população finita)** *(PDF 10, p. 79–82)*: sendo $p = S/N$ e $q = 1 - p$, a variância é a da Binomial multiplicada pelo fator de correção $(N - n)/(N - 1) < 1$:
+  $$\text{Var}(X) = n \cdot p \cdot q \cdot \frac{N - n}{N - 1}$$
+  Quando $N \gg n$, o fator tende a $1$ e a Hipergeométrica se aproxima da Binomial. Limites do suporte: $\max\{0,\, n - (N - S)\} \le k \le \min\{n, S\}$.
+- **Geométrica — falta de memória e parametrização alternativa** *(PDF 10, p. 68–74)*:
+  - **Falta de memória:** $P(X = m + k \mid X > m) = P(X = k)$ e $P(X \ge k) = q^{k-1}$ (DPE-RJ 2018: já havendo 18 pessoas na fila, a chance de atingir 20 é igual a $P(X = 2) = q \cdot p$).
+  - **Parametrização alternativa (nº de fracassos antes do 1º sucesso):** $P(X = k) = q^k \cdot p$ ($k = 0, 1, 2, \dots$), com $E(X) = q/p$.
+- **Poisson — propriedade aditiva, mudança de escala e sobredispersão** *(PDF 10, p. 107–117)*:
+  - Se $X \sim \text{Poisson}(\lambda_1)$ e $Y \sim \text{Poisson}(\lambda_2)$ são **independentes**, então $X + Y \sim \text{Poisson}(\lambda_1 + \lambda_2)$. Mudando o tamanho do intervalo por um fator $c$, a taxa vira $c \cdot \lambda$ (SEFAZ-AM 2022 Q28).
+  - <mark>**Sobredispersão**</mark> (TCE-ES 2022): na Poisson, $\text{Var}(X) = E(X) = \lambda$; quando a variância observada é muito maior que a média (razão $R = s^2 / \bar{x} > 1$, na questão $R > 2$), há **sobredispersão** e os dados não se ajustam bem à Poisson.
+- **Distribuição Binomial Negativa (ou de Pascal)** *(PDF 10, p. 118–124)*: modela o **número total de ensaios $X$ até obter o $k$-ésimo sucesso** (generaliza a Geométrica, que é o caso $k = 1$; na Binomial fixa-se $n$ e conta-se $k$, na Binomial Negativa fixa-se $k$ e conta-se $n$):
+  $$P(X = x) = \binom{x - 1}{k - 1} p^k q^{x - k} \quad (x = k, k+1, \dots), \qquad E(X) = \frac{k}{p}, \qquad \text{Var}(X) = \frac{k \cdot q}{p^2}$$
+- **Binomial pelo complementar ("mais de um sucesso" — padrão AFRFB 2023 Q29)** *(PDF 10, p. 44)*:
+  $$P(X > 1) = 1 - P(X = 0) - P(X = 1) = 1 - q^n - n \cdot p \cdot q^{n-1}$$
+
+> [!tip]- Lupa FGV: atalhos de cálculo em Discretas (Q29/RFB 2023 + ERRO 06/12)
+> **A ideia em uma frase:** na FGV, "mais de um sucesso" resolve-se pelo **complementar** ($1 - P(0) - P(1)$), soma/diferença de V.A.s exige checar o sinal de $\pm 2ab\,\text{Cov}(X,Y)$, e Poisson com variância maior que a média é **sobredispersão**.
+>
+> **O passo a passo:**
+> 1. **Binomial "mais de 1" (AFRFB 2023 Q29):** $n = 4, p = 0{,}5 \implies P(X > 1) = 1 - (1/16) - (4/16) = 11/16 = 0{,}6875$.
+> 2. **Geométrica com condição ("já ocorreram $m$..."):** aplique **falta de memória** e reinicie a contagem do zero (DPE-RJ 2018).
+> 3. **Poisson em intervalo diferente:** faça regra de três no $\lambda$ antes de jogar em $e^{-\lambda}\lambda^k / k!$; se a questão der $s^2$ e pedir adequação à Poisson, calcule $R = s^2 / \bar{x}$ (TCE-ES 2022).
+> 4. **Combinação linear:** $\text{Var}(aX - bY)$ **soma** $a^2\text{Var}(X) + b^2\text{Var}(Y)$ e **subtrai** $2ab\,\text{Cov}(X,Y)$.
+>
+> **O erro clássico:** esquecer de elevar $a$ e $b$ ao quadrado em $\text{Var}(aX \pm bY)$, confundir Binomial ($n$ fixo) com Binomial Negativa ($k$ sucessos fixos), ou esquecer o fator $(N-n)/(N-1)$ na variância da Hipergeométrica.
+
+> [!example]- Cobrado em prova (FGV, 36 questões do PDF Est. 9 — Variáveis Discretas)
+> - **V.A. Discreta (1):** ATRFB 2023 (distribuição de probabilidade, gab. B = 20%, p. 18).
+> - **Esperança / Tendência Central (12):** ATRFB 2023 ($E = 30$ reais, gab. C, p. 45) · PC-AM 2022 (gab. E, p. 46) · SEFAZ-BA 2022 ($E = 6{,}2$, gab. D, p. 47) · **SEFAZ-AM 2022 (Q24)** ($E = 0{,}0$, gab. D, p. 48) · TCE-TO 2022 ($0{,}3$, gab. C, p. 49) · TRT-16 MA 2022 ($8{,}1$ e $10$, gab. A, p. 50) · TRT-13 PB 2022 (I e II, gab. B, p. 55) · Senado 2022 ($13$ reais, gab. B, p. 56) · TJDFT 2022 (decisão de produção por esperança, gab. C, p. 57) · ALE-RO 2018 ($0$, gab. D, p. 58) · COMPESA 2018 ($86{,}12$ L, gab. B, p. 59) · MP-BA 2017 (indiferente se $p=0{,}70$, gab. D, p. 60).
+> - **Variância e Desvio-Padrão (13):** TCE-PI 2025 ($4{,}2$, gab. E, p. 100) · Pref. SJC 2024 (momentos, gab. A, p. 101) · TJ-SE 2023 ($0$ e $100$, gab. C, p. 102) · Câmara 2023 (f.p. discreta, gab. A, p. 103) · Câmara 2023 ($3{,}2$, gab. C, p. 104) · **SEFAZ-AM 2022 (Q25)** ($1{,}8$, gab. A, p. 105) · TRT-16 MA 2022 ($8{,}8$, gab. E, p. 106) · TRT-13 PB 2022 ($45{,}8$, gab. D, p. 107) · TRT-13 PB 2022 ($150$, gab. A, p. 108) · FUNSAÚDE-CE 2021 ($3{,}2$, gab. D, p. 109) · IMBEL 2021 ($0{,}65$ e $0{,}1525$, gab. C, p. 110) · FUNSAÚDE-CE 2021 ($10$ e $98$, gab. D, p. 112) · ALE-RO 2018 ($1$, gab. C, p. 113).
+> - **Covariância e Correlação (3):** Câmara 2023 (afirmativas sobre correlação, gab. D, p. 137) · TCU 2021 ($	ext{Cov} = 0$, gab. D, p. 139) · TJ-AL 2018 (variáveis $X, Y, W$, gab. B, p. 140).
+> - **Variância da Soma e Diferença (6):** TJ-SE 2023 ($5$, gab. D, p. 148) · MPE-SC 2022 ($12$, gab. E, p. 148) · IBGE 2017 ($X$ e $Y$ negativamente correlacionadas, gab. E, p. 149) · MP-BA 2017 ($306$, gab. C, p. 150) · IBGE 2016 (gab. B, p. 152) · TJ-BA 2014 ($\rho(X,Z)=0{,}75$ e $\text{Var}(Z+Y)=53$, gab. A, p. 154).
+> - **CV e Variância Relativa (1):** TJ-SE 2023 (coeficiente de variação, gab. C, p. 159).
+
+> [!example]- Cobrado em prova (FGV, 37 questões do PDF Est. 10 — Distribuições Discretas)
+> - **Uniforme Discreta (1):** FUNSAÚDE-CE 2021 (identificação da Uniforme, gab. B, p. 7).
+> - **Binomial (21):** TCE-PE 2025 ($4{,}9\%$, gab. C, p. 33) · CGE-SP 2025 ($0{,}25$, gab. C, p. 34) · TRT-24 MS 2025 ($18\%$, gab. B, p. 35) · CNU 2025 ($91/243$, gab. D, p. 37) · TCE-PI 2025 ($0{,}35$, gab. C, p. 39) · Pref. SJC 2024 (gab. C, p. 40) · TJ-SE 2023 ($25$, gab. B, p. 41) · TJ-SE 2023 Adaptada (Certo, p. 42) · Câmara 2023 ($0{,}20$, gab. E, p. 42) · BANESTES 2023 ($0{,}751$ e $0{,}839$, gab. C, p. 43) · **AFRFB 2023 (Q29)** ($P(X > 1) = 11/16 = 0{,}6875$, gab. D, p. 44) · SEFAZ-MG 2023 ($14\%$, gab. A, p. 45) · TRT-16 MA 2022 ($2{,}5$, gab. D, p. 46) · SEFAZ-ES 2021 ($0{,}34$, gab. A, p. 47) · EPE 2022 ($0{,}98$, gab. E, p. 48) · EPE 2022 ($14{,}5\%$, gab. A, p. 49) · TCU 2021 ($25$, gab. C, p. 50) · TJDFT 2022 (gab. A, p. 51) · FUNSAÚDE-CE 2021 ($np$ e $np(1-p)$, gab. A, p. 54) · ALE-RO 2018 ($18{,}75\%$, gab. D, p. 55) · TJ-AL 2018 (8 pessoas, gab. A, p. 56).
+> - **Geométrica (4):** DPE-RJ 2018 (falta de memória: $P(X=20 \mid X>18) = 0{,}16$, gab. D, p. 70) · SEFAZ-MT 2023 ($45\%$ e $50\%$, gab. D, p. 71) · TRT-16 MA 2022 (I, II e III, gab. E, p. 72) · FUNSAÚDE-CE 2021 (identificação da geométrica, gab. C, p. 74).
+> - **Hipergeométrica (1):** TJ-AL 2017 ($14/22$, gab. C, p. 89).
+> - **Poisson (10):** TRT-24 MS 2025 ($0{,}012$, gab. A, p. 107) · TCE-ES 2023 (anulada, p. 108) · TCE-ES 2022 ($1 - 5e^{-2}$, gab. A, p. 109) · TCE-ES 2022 (**sobredispersão** $R > 2$, gab. A, p. 110) · MPE-SC 2022 ($8{,}5e^{-3}$, gab. D, p. 111) · EPE 2022 (média igual à variância e modelo para eventos raros, gab. C, p. 112) · TRT-16 MA 2022 (identificação de Poisson, gab. E, p. 113) · TRT-16 MA 2022 ($0{,}195$, gab. B, p. 115) · Pref. Paulínia AFT 2021 ($30e^{-0{,}6}$, gab. E, p. 117) · MP-BA 2017 (gab. D, p. 117).
+
 
 ---
 

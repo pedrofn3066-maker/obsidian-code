@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Estatística
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Estatistica/9. Variáveis Discretas.pdf
   - inbox/RFB/Estatistica/md/9. Variáveis Discretas.md
@@ -15,11 +15,15 @@ atualizado: 2026-12-13
 
 # 05 - Variáveis Aleatórias e Distribuições Discretas
 
-Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (2 PDFs, 292 p.). Leitura integral e distribuição pelo `/absorver-pdf`, com tabela aprovada antes de gravar.
+Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (2 PDFs, 292 p.). Leitura e recalibração FGV pelo `/absorver-pdf`, com tabela aprovada antes de gravar.
 
 ## Pontes no cofre
 
-- [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]]
+- [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] (preenchida variância da Hipergeométrica, Binomial Negativa, falta de memória da Geométrica, sobredispersão na Poisson, combinação linear $\text{Var}(aX \pm bY)$, lupa FGV fechando lastro da Q29/AFRFB 2023 e 73 FGV)
+- [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q29]]
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q24]]
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q25]]
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q28]]
 
 ## Tópicos centrais (sumário da fonte)
 
@@ -28,15 +32,16 @@ Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (2 PDFs, 292
 
 ## Padrão de cobrança da FGV
 
-- RFB 2023: Q29 (binomial, mais de um sucesso).
-- Binomial (P(X>1) pelo complementar), Poisson, geométrica, hipergeométrica.
+- RFB 2023: **Q29** (Binomial pelo complementar: $P(X > 1) = 1 - P(0) - P(1) = 11/16 = 0{,}6875$), fechada em 13/12/2026.
+- Maior volume FGV: **Binomial (21)**, **Variância/DP de V.A. (13)**, **Esperança (12)** e **Poisson (10)** — com destaque para **sobredispersão** na Poisson (TCE-ES 2022), **falta de memória** na Geométrica (DPE-RJ 2018) e **sinal da covariância** em $\text{Var}(aX \pm bY)$.
+- Fiscais e controle: AFRFB 2023 (Q29), ATRFB 2023 (2), SEFAZ-AM 2022 (Q24, Q25), SEFAZ-BA 2022, SEFAZ-MG 2023, SEFAZ-MT 2023, SEFAZ-ES 2021, CGE-SP 2025, TCU 2021 (2), TCE-PE 2025, TCE-PI 2025 (2), TCE-TO 2022, TCE-ES 2022 (2) e 2023 (anulada).
 
 ## Questões
 
-- PDF 9: 41 questões FGV numeradas no texto (contagem automática por `(FGV/` e pelo bloco `Questão/<id>/<ano>/FGV`, sem repetir; conferir na leitura)
-- PDF 10: 41 questões FGV numeradas no texto (contagem automática por `(FGV/` e pelo bloco `Questão/<id>/<ano>/FGV`, sem repetir; conferir na leitura)
-- Total estimado: **82 FGV**. Na leitura, levar as FGV para o callout *Cobrado em prova* do heading de destino, como nas outras disciplinas.
+- PDF 9: **36 questões FGV únicas** (1 V.A., 12 Esperança, 13 Variância/DP, 3 Covariância/Correlação, 6 Variância Soma/Diferença, 1 CV).
+- PDF 10: **37 questões FGV únicas** (1 Uniforme, 21 Binomial, 4 Geométrica incl. DPE-RJ 2018 no corpo, 1 Hipergeométrica, 10 Poisson; descontada a duplicata `TJ-SE 2023 Adaptada`).
+- **73 FGV únicas** distribuídas em 13/12/2026 nos callouts *Cobrado em prova* de `## Variáveis Aleatórias Discretas: Esperança, Variância e Covariância`.
 
 ## Pendências
 
-- Leitura integral e conferência dos trechos literais (com página) antes de virar `fichado`.
+- Sem texto literal: conteúdo matemático/estatístico, sem dispositivo legal.
