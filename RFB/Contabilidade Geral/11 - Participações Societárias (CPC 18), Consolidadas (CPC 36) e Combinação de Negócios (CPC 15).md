@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Geral
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Geral/26. 8. Tratamento das Participações.pdf
   - inbox/RFB/Contabilidade-Geral/md/26. 8. Tratamento das Participações.md
@@ -43,3 +43,4 @@ Nota temática voltada ao bloco de investimentos societários, segundo maior pes
 
 - Leitura integral dos PDFs 26 (62 p.), 27 (41 p.) e 28 (33 p.) — 136 páginas no total — antes de alterar o status para `fichado`, priorizando os PDFs 26 e 27.
 - **12/12/2026, CPC 18 (PDF 26) recalibrado para a FGV** em [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]]: as 27 questões FGV em callouts *Cobrado em prova* (influência significativa, aplicação do MEP, REP e goodwill) e dois pontos novos com literal (art. 179, III, para o grupo Investimentos; diluição sem perda de controle no PL, CPC 36, item 23). Falta o CPC 36 (PDF 27) e o CPC 15 (PDF 28); a ficha segue `nao-lido`.
+- Fichado em 12/12/2026: o PDF 26 (CPC 18) entrou no primeiro lote do dia (commit 0252cc8), menos a do CFC 2025 (18% com influência significativa), acrescentada agora. Entraram 20 questões FGV do PDF 27 (CPC 36) e 1 do PDF 28 (incorporação reversa) na `P2 - Contabilidade Avançada e de Custos`. A teoria já estava na nota.

@@ -4,7 +4,7 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Geral
 prioridade: media
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Geral/23. 7. Provisões, Passivos Contingen.pdf
   - inbox/RFB/Contabilidade-Geral/md/23. 7. Provisões, Passivos Contingen.md
@@ -43,3 +43,4 @@ Nota temática com a maior densidade de questões FGV da pasta (107 menções FG
 
 - Leitura integral dos PDFs 23 (79 p.), 24 (42 p.) e 25 (41 p.) — 162 páginas no total — antes de alterar o status para `fichado`.
 - **12/12/2026, CPC 25 (PDF 23) recalibrado para a FGV** em [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]]: 43 das 44 questões FGV em callouts *Cobrado em prova* (uma repete) e pontos novos com literal (itens 7, 11, 18, 35, 46, 51, 52, 60, 70, 81, 83 e 89; garantia do fabricante; filtros de fumaça; desmontagem; o que entra na reestruturação). Falta o CPC 28 (PDF 24) e o CPC 31 (PDF 25); por isso a ficha segue `nao-lido`. Pendência: conferir no texto oficial a letra (b) do Exemplo 6 do CPC 25 (multa depois do prazo).
+- Fichado em 12/12/2026: o PDF 23 (CPC 25) entrou no primeiro lote do dia (commit 0252cc8), menos a de Pref. Cuiabá 2014, acrescentada agora. Do PDF 24 entraram 20 questões FGV (PPI; a de Recife 2014 já estava no BP) e do PDF 25, 17 (ANCMV; a Q63 da RFB 2023 já tinha callout), na `P2 - Contabilidade Avançada e de Custos`. A teoria já estava na nota.

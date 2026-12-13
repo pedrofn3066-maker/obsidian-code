@@ -5204,6 +5204,7 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 > - FGV, TCE-BA 2023 (Auditor de Controle Externo) → plano detalhado e comunicado em dezembro: dos 675 mil estimados, só **300.000** entram na provisão (gab. C, p. 63–64).
 > - FGV, DPE-RO 2015 (Analista Contábil) → plano com fechamento de unidades deficitárias, demissão de executivos, prédio novo e fim do aluguel: provisiona **só a demissão** (gab. C, p. 75).
 > - FGV, ALE-AM 2025 (Contador) → provisão de reestruturação de 50.000 e lucro esperado de 30.000 na venda de ativos: **mantém 50.000** (gab. A, p. 47).
+> - FGV, Pref. Cuiabá 2014 (Auditor Fiscal) → encerramento de unidade decidido em dezembro e mantido em sigilo (só diretores e contador sabiam): **não contabilizar a provisão**, porque não há expectativa válida criada nos afetados (gab. E, PDF 23 p. 24).
 
 #### Provisão para contingência × Reserva de contingência
 
@@ -5392,6 +5393,28 @@ A transferência de ou para a categoria de Propriedade para Investimento só dev
 > - [[#- Imobilizado (CPC 27);|CPC 27 - Ativo Imobilizado]]: regras de reconhecimento inicial, custos diretamente atribuíveis e cessação de capitalização.
 > - [[#- Estoques (CPC 16)|CPC 16 - Estoques]]: confronto do custo com o valor realizável líquido (VRL).
 > - [[#- Ativo Não Circulante Mantido para Venda|CPC 31 - Ativo Não Circulante Mantido para Venda]]: classificação e cessação da depreciação quando a PPI ou Imobilizado for destinado à venda imediata altamente provável.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 28)
+> - FGV, PC-AM 2021 (Investigador) → terreno sem uso definido: **propriedade para investimento** (gab. D, PDF 24 p. 33).
+> - FGV, TJ-AP 2024 (Analista) → terreno sem decisão entre uso próprio e venda no curso normal: **propriedade para investimento** (gab. D, PDF 24 p. 27).
+> - FGV, CODEBA 2015 (Analista Portuário) → terreno mantido para valorização e venda futura: **propriedade para investimento** (gab. C, PDF 24 p. 40).
+> - FGV, CM Caruaru 2015 (Analista) → afirmativa correta: **imóveis destinados à locação são propriedades para investimento** (gab. D, PDF 24 p. 40).
+> - FGV, CM Aracaju 2021 (Contador) → no BP, a propriedade para investimento fica no subgrupo **investimentos** (gab. D, PDF 24 p. 37).
+> - FGV, CM Fortaleza 2024 (Contador) → terreno e prédio em construção para alugar a terceiros: **PPI e PPI** (gab. E, PDF 24 p. 23).
+> - FGV, RFB 2023 (Analista Tributário) → somam na conta PPI o edifício arrendado, o desocupado para arrendar e a propriedade em construção para PPI: **R$ 480.000** (gab. E, PDF 24 p. 29).
+> - FGV, Pref. Rio de Janeiro 2023 (Fiscal de Rendas) → estacionamento com vaga exclusiva e identificada para cada cliente, manutenção pouco significativa: **propriedade para investimento** (gab. B, PDF 24 p. 31).
+> - FGV, MP-GO 2022 (Analista) → imóvel alugado a uma escola com serviços de administração, material didático e alimentação: **ativo imobilizado** (serviços significativos) (gab. D, PDF 24 p. 35).
+> - FGV, CGE-PB 2024 (Auditor) → a entidade escolhe **valor justo ou custo** e aplica a política a **todas** as PPI (gab. B, PDF 24 p. 26).
+> - FGV, SEFAZ-AM 2022 (Técnico) → terreno para valorização de capital: **escolher entre o método do valor justo e o do custo** (gab. D, PDF 24 p. 34).
+> - FGV, STN 2024 (Auditor Federal) → terreno a valor justo: ganho de 2023 vai ao **resultado, R$ 30.000** (gab. B, PDF 24 p. 25).
+> - FGV, Senado 2022 (Analista) → ganho e perda de valor justo dos terrenos: **DRE e DRE** (gab. A, PDF 24 p. 36).
+> - FGV, RFB 2023 (Analista Tributário) → terrenos retirados da venda (estoque) e mantidos para valorização a valor justo: **+R$ 30.000 na DRE** (gab. A, PDF 24 p. 28).
+> - FGV, ALBA 2014 (Técnico Superior) → terrenos transferidos para PPI a valor justo: o do estoque vai ao **resultado**; o do imobilizado com ganho, a **ajustes de avaliação patrimonial**; o do imobilizado com perda, ao **resultado** (gab. E, PDF 24 p. 15).
+> - FGV, MP-AL 2018 (Auditor) → dois terrenos do imobilizado transferidos para PPI a R$ 700.000 cada: **+R$ 100.000 em AAP e −R$ 150.000 no resultado** (gab. D, PDF 24 p. 37).
+> - FGV, ALE-RO 2018 (Consultor) → PPI a valor justo transferida para imobilizado e para estoque: entram pelo valor justo da data, **R$ 180.000 e R$ 210.000** (gab. C, PDF 24 p. 39).
+> - FGV, Câmara dos Deputados 2023 (Analista) → PPI a valor justo que passa a ser usada pela própria entidade: imobilizado por **R$ 130.000**, o valor justo da data (gab. A, PDF 24 p. 33).
+> - FGV, CVM 2024 (Inspetor) → PPI que vira sede: a reclassificação vale desde o **início da reforma para uso próprio, 31/12/2024**, não da decisão nem do fim da obra (gab. B, PDF 24 p. 24).
+> - FGV, Pref. Rio de Janeiro 2023 (Analista) → ativo que é PPI a valor justo no balanço individual e imobilizado a valor justo no consolidado: gab. oficial: **pela paridade entre o PL individual e o consolidado, o critério de custo deveria ter sido usado nos dois** (gab. E, PDF 24 p. 30).
 
 ## - Ativo Não Circulante Mantido para Venda
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
@@ -5615,6 +5638,25 @@ Novo valor = menor (Valor Contábil Ajustado ; Montante Recuperável)
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;]]: a linha do "Resultado das Operações Descontinuadas (CPC 31), em linha única" e o exemplo didático.
 > - [[ERRO CONTABILIDADE GERAL#09/10]]: a #3869497 (controlada adquirida exclusivamente para revenda), que marcou a alternativa (A).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 31)
+> - FGV, DPE-RO 2025 (Técnico) → para classificar como mantido para venda, a gestão deve **estar comprometida com o plano de venda** (gab. D, PDF 25 p. 21).
+> - FGV, Nittrans 2025 (Contador) → venda altamente provável: **preço razoável, conclusão esperada em até um ano e gestão comprometida com programa firme (I, II e III)** (gab. E, PDF 25 p. 26).
+> - FGV, CFC 2025 (Exame) → afirmativas corretas: **I e II** (o ANCMV vai para o ativo circulante; a regra vale também para o ativo destinado à distribuição aos sócios) (gab. B, PDF 25 p. 20).
+> - FGV, TCM-SP 2015 (Agente) → investimento adquirido para revender ser operação descontinuada: **a gestão deve se comprometer com o plano de venda logo após a aquisição** (em geral em 3 meses) (gab. B, PDF 25 p. 8).
+> - FGV, ALE-RO 2026 (Analista) → controlada tratada como operação descontinuada: foi adquirida **exclusivamente com o objetivo de revenda** (gab. C, PDF 25 p. 17).
+> - FGV, SEFAZ-ES 2022 (Consultor) → prédio à venda por preço razoável, venda provável e uso continuado até achar comprador: **ativo não circulante mantido para venda** (gab. A, PDF 25 p. 32).
+> - FGV, ALE-GO 2026 (Analista) → terreno à venda, com a venda só depois de os funcionários irem para o remoto: **R$ 98.000 em ativo não circulante mantido para venda** (o menor valor) (gab. C, PDF 25 p. 15).
+> - FGV, Pref. Salvador 2017 (Especialista) → carro à venda por preço que ficou acima do mercado: continua no **ativo imobilizado** (preço não razoável) (gab. D, PDF 25 p. 7).
+> - FGV, Pref. Niterói 2023 (Analista) → venda atrasada por fato fora do controle e gestão ainda comprometida: **pode estender o prazo além de um ano e manter a classificação** (gab. D, PDF 25 p. 30).
+> - FGV, SEFAZ-ES 2022 (Consultor) → comprador impõe condição que atrasa a venda em mais doze meses, com as providências tomadas: segue **ativo não circulante mantido para venda** (gab. E, PDF 25 p. 33).
+> - FGV, CFC 2025 (Exame) → a depreciação **é interrompida** quando o ativo é reclassificado como mantido para venda (gab. C, PDF 25 p. 22).
+> - FGV, ALE-AM 2025 (Analista) → aumento do valor presente das despesas de venda pela passagem do tempo: **despesa financeira** (gab. D, PDF 25 p. 27).
+> - FGV, AgSUS 2025 (Analista) → computadores com valor contábil de R$ 12.300 e valor justo líquido de R$ 12.500: ficam por **R$ 12.300** (gab. A, PDF 25 p. 24).
+> - FGV, STN 2024 (Auditor Federal) → forno classificado como mantido para venda: mensurado por **R$ 85.000** (gab. C, PDF 25 p. 27).
+> - FGV, TJ-RN 2023 (Analista) → grupo para alienação reavaliado para R$ 22 milhões com R$ 2 milhões de custo de venda: **R$ 20 milhões** (gab. E, PDF 25 p. 31).
+> - FGV, CFC 2025 (Exame) → equipamentos retirados de operação, com venda altamente provável: mensurados pelo menor valor, **R$ 500.000 e R$ 1.250.000** (gab. A, PDF 25 p. 23).
+> - FGV, CFC 2026 (Exame) → prédio que deixa de ser mantido para venda: volta ao imobilizado pelo menor entre o valor sem a classificação (ajustado pela depreciação) e o recuperável, **R$ 380.000** (gab. A, PDF 25 p. 18).
 
 ## - Ativos Biológicos e Produtos Agrícolas (CPC 29)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -6132,6 +6174,9 @@ As operações de reorganização societária são instrumentos jurídicos que f
 > - [[#- Intangível (CPC 04);|CPC 04 - Ativo Intangível]] e [[#- Redução ao Valor Recuperável (CPC 01);|CPC 01 - Impairment]]: proibição de amortização e teste anual de impairment do Goodwill.
 > - [[#- Reservas de Capital|CPC 08 - Custos de Transação]]: custos de emissão de ações em conta redutora do PL, de forma destacada, líquidos de efeitos fiscais.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 15 e reorganização)
+> - FGV, SEFAZ-RJ 2011 (Analista) → incorporação reversa: **X incorpora Y, sendo X investida de Y** (a controlada incorpora a controladora) (gab. A, PDF 28 p. 20).
+
 ## CPC 36 - Demonstrações Consolidadas;
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
@@ -6312,6 +6357,28 @@ $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompa
 > - [[#- Investimentos MEP (CPC 18);|Investimentos MEP (CPC 18)]]: apuração do cálculo de equivalência patrimonial em coligadas e controladas e eliminação de lucros não realizados.
 > - [[#- Combinação de Negócios (CPC 15);|Combinação de Negócios (CPC 15)]]: mensuração do valor justo dos ativos líquidos adquiridos, mais-valia e goodwill na data da aquisição do controle.
 
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 36)
+> - FGV, BANESTES 2018 (Analista) → direitos sobre retornos variáveis e capacidade de afetá-los: o investidor **tem controle** (gab. D, PDF 27 p. 34).
+> - FGV, CFC 2024 (Bacharel) → o controle exige **poder, exposição a retornos variáveis e capacidade de usar o poder para afetá-los (I, II e III)**; mais da metade das ações com voto não é requisito (gab. D, PDF 27 p. 15).
+> - FGV, Câmara dos Deputados 2024 (Analista) → **não** é atributo do controle: **deter mais de 50% das ações preferenciais** (gab. B, PDF 27 p. 18).
+> - FGV, CGM Rio de Janeiro 2023 (Contador) → direito que pode dar poder ao investidor: **nomear membros do pessoal-chave da administração da investida** (gab. B, PDF 27 p. 27).
+> - FGV, TCE-ES 2022 (Auditor) → das investidas da empresa Brasil, consolidar só as controladas: **C e F** (gab. B, PDF 27 p. 24).
+> - FGV, Câmara dos Deputados 2023 (Analista) → controladora em 30/11 e controlada em 31/01: **a controlada elabora informações adicionais na data da controladora** (gab. D, PDF 27 p. 28).
+> - FGV, CM São Paulo 2024 (Consultor) → deve ser incluída na consolidação: **a participação dos acionistas não controladores** (saldos intragrupo, investimento e lucro não realizado saem) (gab. C, PDF 27 p. 20).
+> - FGV, Pref. Belo Horizonte 2023 (Analista) → incluir: **a participação dos não controladores no PL e no lucro do exercício** (gab. D, PDF 27 p. 28).
+> - FGV, TJ-RR 2024 (Analista) → empréstimo da controladora à controlada fora do consolidado: **são contas intragrupo** (gab. A, PDF 27 p. 22).
+> - FGV, CFC 2024 (Exame) → participação dos não controladores: **no patrimônio líquido do balanço consolidado** (gab. D, PDF 27 p. 17).
+> - FGV, CFC 2025 (Bacharel) → participação dos não controladores no consolidado da Alfa: **R$ 310.000** (gab. B, PDF 27 p. 14).
+> - FGV, ALEP 2024 (Analista) → no consolidado de A e B, contas a receber, investimentos e contas a pagar intragrupo somem: **zero, zero, zero e capital de R$ 180.000** (gab. A, PDF 27 p. 20).
+> - FGV, Pref. São José dos Campos 2024 (Analista) → compra de 100% da Cia Vermelho por R$ 50.000: PL consolidado de **R$ 130.000** (o da controladora) (gab. A, PDF 27 p. 21).
+> - FGV, CODEBA 2015 (Contador) → participação de 80%: PL consolidado de **R$ 70.000** (gab. B, PDF 27 p. 34).
+> - FGV, BANESTES 2023 (Analista) → depois da aquisição, no consolidado: **terreno de R$ 25.000 (valor justo) e goodwill de R$ 5.000 (III e IV)** (gab. B, PDF 27 p. 26).
+> - FGV, SEFAZ-AM 2022 (Técnico de Arrecadação) → controlada vendeu estoque à controladora, que revendeu 60%: investimentos de **R$ 19.200** (lucro não realizado excluído) (gab. B, PDF 27 p. 29).
+> - FGV, SEFAZ-AM 2022 (Técnico de Arrecadação) → terreno vendido pela X à Y: resultado na DRE da **compradora Y é zero** (gab. A, PDF 27 p. 30).
+> - FGV, TJDFT 2022 (Analista) → depois das eliminações, estoque consolidado de **R$ 1.320,00** (gab. C, PDF 27 p. 33).
+> - FGV, CFC 2024 (Exame) → Beta compra por R$ 280.000 o terreno da Alfa, do mesmo grupo: **R$ 280.000 no individual da compradora e R$ 250.000 no consolidado** (gab. C, PDF 27 p. 16).
+> - FGV, COMPESA 2016 (Analista) → controlada vende terreno à controladora com lucro: PL consolidado de **R$ 1.400,00** (gab. C, PDF 27 p. 35).
+
 ## - Negócios em Conjunto (CPC 19);
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -6450,6 +6517,7 @@ R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
 > - FGV, CFC 2025 (Bacharel) e CGE-SC 2023 (Auditor do Estado) → não é evidência de influência significativa: **indicação de funcionários** / **intercâmbio frequente de empregados**; a lista do CPC fala em intercâmbio de **diretores ou gerentes** (gab. A, p. 42; gab. A, p. 49).
 > - FGV, TCE-TO 2022 (Auditor de Controle Externo) → dois membros no conselho de administração e preferência na distribuição dos produtos: **equivalência patrimonial** (gab. C, p. 56).
 > - FGV, Nittrans 2025 (Contador) → controladas com 100% e 80% e coligada com influência: MEP nas **três** (gab. E, p. 44).
+> - FGV, CFC 2025 (Perito) → 18% do capital votante, com conselheiro indicado, participação nas decisões estratégicas e tecnologia exclusiva: **há influência significativa** (os 20% são presunção relativa) (gab. C, PDF 26 p. 42).
 
 ### 4.2. Controle Direto e Indireto
 - [ ] status [dom:: 3] [peso:: 3]
