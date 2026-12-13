@@ -76,6 +76,10 @@ foco: RFB 2023 (FGV) · desde 2026-12-05
 | NBC TSP 23 (R1) | Políticas Contábeis, Mudança de Estimativa e Retificação de Erro | — | vigente — não conferida (DOU a confirmar) |
 | NBC TSP 24 (R1) | Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis | 11/12/2025 (data da norma) | **aplica-se a exercícios iniciados a partir de 1º/1/2027** e revoga a NBC TSP 24 de 26/11/2019; conferida contra o PDF do CFC (itens 10, 17, 24 a 27, 32, 33 e 35) |
 | NBC TSP 25 (R1) | Evento Subsequente | — | vigente — não conferida (DOU a confirmar) |
+| NBC TSP 30 | Instrumentos Financeiros: Apresentação (convergente à IPSAS 28) | — | numeração conferida no CFC (12/12/2026); versão R1 em consulta pública de 26/09 a 27/10/2025; **vigência a confirmar** |
+| NBC TSP 31 | Instrumentos Financeiros: Reconhecimento e Mensuração (IPSAS 41) | — | numeração conferida no CFC (12/12/2026); versão R1 em consulta pública de 26/09 a 27/10/2025; **vigência a confirmar** |
+| NBC TSP 32 | Instrumentos Financeiros: Contabilidade de Hedge, aplicação residual (IPSAS 29) | — | numeração conferida no CFC (12/12/2026); versão R1 em consulta pública de 26/09 a 27/10/2025; **vigência a confirmar** |
+| NBC TSP 33 | Instrumentos Financeiros: Divulgações (IPSAS 30) | — | numeração conferida no CFC (12/12/2026); versão R1 em consulta pública de 26/09 a 27/10/2025; **vigência a confirmar** |
 | NBC TSP 34 | Custos no Setor Público | 10/12/2021 | vigente, não revisada |
 | NBC TSP 37 | Ativo Imobilizado | 11/12/2025 | **só entra em vigor em 1º/1/2027** — até lá, NBC TSP 07 é a norma correta |
 
@@ -1616,6 +1620,75 @@ Registra provisão quando for provável a saída de recursos. Obrigação **não
 
 > [!info]- Ponte
 > - [[#Passivo contingente × Ativo contingente]]: a tabela provável/possível/remota e as contas de controle do PCASP; a lupa de prova FCC SEFAZ-CE Q70 usa o mesmo degrau do ativo contingente.
+
+## - Instrumentos financeiros (NBC TSP 30 a 33)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Fonte:** PDF Estratégia `18. Instrumentos Financeiros (NBC TSP 30, 31, 32 e 33)` (Contabilidade Pública para a RFB). Numeração conferida no CFC em 12/12/2026: NBC TSP 30 = apresentação (IPSAS 28), NBC TSP 31 = reconhecimento e mensuração (IPSAS 41), NBC TSP 32 = contabilidade de hedge, aplicação residual (IPSAS 29), NBC TSP 33 = divulgações (IPSAS 30). ⚠️ O PDF chama a seção de divulgações de "NBC TSP 32" (p. 11); o número certo é **33**. Vigência das versões R1: ver a [[#Tabela de vigência — NBC TSP citadas nesta nota|tabela de vigência]].
+
+#### NBC TSP 30 — Apresentação
+
+> [!quote]- Literal: instrumento financeiro (PDF 18 p. 3)
+> "Um instrumento financeiro é qualquer contrato que dê origem a um ativo financeiro para uma entidade e, simultaneamente, a um passivo financeiro ou instrumento patrimonial para outra entidade."
+
+- **Instrumento patrimonial (PL):** participação residual nos ativos depois de deduzidos todos os passivos; **não há obrigação contratual** de entregar caixa ou outro ativo (p. 3).
+- **Passivo financeiro:** obrigação contratual de entregar caixa ou outro ativo financeiro, ou de trocar ativos ou passivos em condições desfavoráveis (p. 3).
+- **Essência sobre a forma:** ação preferencial com **resgate obrigatório** por quantia fixa em data futura é **passivo financeiro**, não PL (p. 3–4).
+- **Regra do "fixo por fixo":** derivativo liquidado em ações da própria entidade só é PL se trocar **número fixo de ações por quantia fixa de caixa**; com caixa variável, é ativo ou passivo financeiro (p. 4).
+- **Instrumento composto** (ex.: título de dívida conversível em ações): separa-se na emissão; calcula-se **primeiro o passivo** e o **residual vai ao PL**, sem ganho nem perda nessa separação (p. 4).
+- **Compensação** (apresentar pelo líquido): só com as duas condições cumulativas, **direito legalmente executável** de compensar **e intenção** de liquidar pelo líquido ou simultaneamente; direito sem intenção não basta (p. 5).
+
+#### NBC TSP 31 — Reconhecimento e mensuração
+
+A classificação do ativo financeiro depende de dois testes cumulativos: o **modelo de negócios** e as **características do fluxo de caixa contratual** (p. 5).
+
+> [!quote]- Literal: as três categorias de ativo financeiro (NBC TSP 31, itens 40 a 42; PDF 18 p. 5–6)
+> "40. O ativo financeiro deve ser mensurado ao custo amortizado se ambas as seguintes condições forem atendidas: a) for mantido dentro do modelo de negócios, cujo objetivo seja manter ativos financeiros com o fim de receber fluxos de caixa contratuais; e b) os termos contratuais do ativo financeiro derem origem, em datas especificadas, a fluxos de caixa que constituam exclusivamente pagamentos de principal e juros sobre o valor do principal em aberto."
+>
+> "41. O ativo financeiro deve ser mensurado ao valor justo reconhecido diretamente no patrimônio líquido se ambas as seguintes condições forem atendidas: a) for mantido dentro de modelo de negócios cujo objetivo seja atingido tanto pelo recebimento de fluxos de caixa contratuais quanto pela venda de ativos financeiros; e b) os termos contratuais do ativo financeiro derem origem, em datas especificadas, a fluxos de caixa que constituam exclusivamente pagamentos de principal e juros sobre o valor do principal em aberto."
+>
+> "42. O ativo financeiro deve ser mensurado ao valor justo por meio do resultado, a menos que seja mensurado ao custo amortizado, conforme o item 40, ou ao valor justo reconhecido diretamente no patrimônio líquido, conforme o item 41. Entretanto, a entidade pode efetuar a escolha irrevogável no reconhecimento inicial para investimentos específicos em instrumentos patrimoniais, que, de outro modo, seriam mensurados ao valor justo por meio do resultado, de apresentar mudanças subsequentes no valor justo reconhecido diretamente no patrimônio líquido."
+
+| Categoria | Modelo de negócios | Fluxo só de principal e juros? | Exemplo do PDF |
+| --- | --- | --- | --- |
+| **Custo amortizado** (juros efetivos; oscilação de mercado irrelevante) | só receber os fluxos contratuais | sim | título mantido até o vencimento |
+| **Valor justo reconhecido no PL** | receber os fluxos **e** vender | sim | títulos públicos vendidos se faltar caixa para obra emergencial |
+| **Valor justo por meio do resultado** | residual (ex.: negociação) | não precisa | fundo de renda variável (falha no teste de principal e juros) |
+
+- **Reclassificação:** mudou o modelo de negócios, reclassificam-se os **ativos** afetados; **passivo financeiro nunca se reclassifica** (p. 7).
+- **Descasamento contábil:** no reconhecimento inicial, a entidade pode designar **irrevogavelmente** o ativo ao valor justo por meio do resultado, se isso eliminar ou reduzir muito uma inconsistência de mensuração com passivo ligado a ele (p. 7).
+
+> [!quote]- Literal: passivos financeiros (NBC TSP 31, item 45; PDF 18 p. 8)
+> "45. A entidade deve classificar todos os passivos financeiros como mensurados subsequentemente ao custo amortizado, exceto por: a) passivos financeiros ao valor justo por meio do resultado. Esses passivos, incluindo derivativos que sejam passivos, devem ser mensurados subsequentemente ao valor justo; b) passivos financeiros que surjam quando a transferência do ativo financeiro não se qualificar para desreconhecimento ou quando a abordagem do envolvimento contínuo for aplicável. c) contratos de garantia financeira. [...] d) compromissos de conceder empréstimo com a taxa de juros abaixo do mercado. [...] e e) a contraprestação contingente reconhecida por adquirente em combinação de negócios do setor público à qual se aplica a NBC TSP 21. Essa contraprestação contingente deve ser subsequentemente mensurada ao valor justo com as mudanças reconhecidas no resultado."
+>
+> Garantia financeira e compromisso de empréstimo abaixo do mercado: depois do reconhecimento inicial, mensurados pelo **maior** entre o ajuste para perdas e o valor inicialmente reconhecido menos a amortização acumulada (itens 45 c e d, no PDF).
+
+- **Reconhecimento inicial:** quando, e apenas quando, a entidade **se torna parte** das disposições contratuais. A melhor evidência do valor justo inicial é o **preço da transação** (p. 8).
+- **Custos de transação:** só os **incrementais diretamente atribuíveis** (corretagem, emolumentos, tarifas de transferência); custos internos, como salário do departamento financeiro, **não entram** (p. 8).
+- **Desreconhecimento do ativo** (p. 9): transferiu substancialmente riscos e benefícios → baixa; reteve substancialmente (ex.: venda de recebível com recompra garantida) → continua reconhecendo; nem um nem outro → decide o **controle** (perdeu, baixa; manteve, reconhece na medida do envolvimento contínuo). A diferença entre valor contábil e contraprestação vai ao **resultado**.
+- **Desreconhecimento do passivo:** só quando **extinto** (liberado, dispensado, cancelado ou vencido); diferença ao resultado (p. 9).
+- **Impairment — perdas de crédito esperadas** (p. 9–10): não espera o calote acontecer. Aplica-se **só** ao custo amortizado e ao valor justo no PL (o valor justo por meio do resultado já leva a perda ao resultado). Indicadores: dificuldade financeira do devedor, quebra de contrato, provável falência, fim do mercado ativo, compra com desconto que reflete perda já incorrida. **Presunção refutável:** atraso de **mais de 30 dias** indica aumento significativo do risco, e a provisão passa das perdas de 12 meses para as da **vida inteira** do instrumento.
+
+#### NBC TSP 32 — Contabilidade de hedge
+
+- **Instrumento de hedge:** o derivativo (ou ativo ou passivo não derivativo, para risco cambial) que compensa a variação; **item protegido:** ativo, passivo, compromisso firme ou transação prevista exposto ao risco (p. 10).
+- **Eficácia:** grau em que as variações do item protegido, atribuíveis ao risco coberto, são compensadas pelo instrumento; na sistemática tradicional, **80% a 125%** para ser altamente eficaz (p. 10–11).
+- **Três tipos** (p. 11): **valor justo** (preço de ativo, passivo ou compromisso firme já existente; ex. do PDF: dívida prefixada de estatal), **fluxo de caixa** (variabilidade de fluxos futuros; ex.: dívida atrelada à Selic) e **investimento líquido em operação no exterior** (risco cambial).
+
+#### NBC TSP 33 — Divulgações
+
+- Objetivo: permitir avaliar a relevância dos instrumentos e a natureza e extensão dos riscos (p. 11).
+- **Três riscos** (p. 12): **crédito** (a outra parte não cumpre), **liquidez** (o ente não ter caixa; divulga **análise de vencimentos** dos passivos) e **mercado** (juros, câmbio e outros preços; divulga **análise de sensibilidade**).
+- **Empréstimos subsidiados** (crédito educativo, Plano Safra, habitação popular, nos exemplos do PDF): conciliação detalhada em notas, com novos empréstimos, ajuste ao valor justo no reconhecimento inicial, amortizações, perdas estimadas e **objetivo e natureza do subsídio** (p. 12).
+- **Hierarquia do valor justo** (p. 12–13): **nível 1** preço cotado em mercado ativo (o mais confiável); **nível 2** outros dados observáveis; **nível 3** dados não observáveis, com mais divulgação (inclusive conciliação de saldos).
+
+> [!tip]- Lupa: NBC TSP 31 × CPC 48
+> A lógica é a mesma do setor privado (dois testes, três categorias, perda esperada). A diferença de nome é o que a banca troca: no setor público, a categoria intermediária é **"valor justo reconhecido diretamente no patrimônio líquido"**; no CPC 48, **"valor justo por meio de outros resultados abrangentes"** (o próprio PDF aponta a semelhança, p. 6). Pegadinhas que o PDF destaca: fundo de renda variável não fica no custo amortizado; passivo financeiro não se reclassifica; impairment não se aplica ao valor justo por meio do resultado; compensação exige direito **e** intenção.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);]]: a versão do setor privado, com a mecânica de lançamentos e os razonetes.
+> - [[#- Investimento]]: onde a nota trata dos investimentos do ente.
+> - [[#- Provisões, passivos e ativos contingentes]]: a NBC TSP 03 exclui do seu alcance os instrumentos financeiros, inclusive garantias, que estão na NBC TSP 31.
 
 ## - NBC TSP 34
 - [ ] status [dom:: 1] [peso:: 3]

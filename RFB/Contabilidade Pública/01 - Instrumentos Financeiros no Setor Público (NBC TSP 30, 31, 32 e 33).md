@@ -4,11 +4,11 @@ concurso: RFB
 banca: FGV
 disciplina: Contabilidade Pública
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Contabilidade-Publica/18. Instrumentos Financeiros (NBC TS.pdf
   - inbox/RFB/Contabilidade-Publica/md/18. Instrumentos Financeiros (NBC TS.md
-atualizado: 2026-12-05
+atualizado: 2026-12-12
 ---
 
 # 01 - Instrumentos Financeiros no Setor Público (NBC TSP 30, 31, 32 e 33)
@@ -25,7 +25,7 @@ Nota temática prioritária voltada ao fechamento de lacuna absoluta em [[P2 - C
 
 - NBC TSP 30 — Instrumentos Financeiros: Apresentação (conceito de instrumento financeiro, ativo financeiro, passivo financeiro e instrumento patrimonial)
 - NBC TSP 31 — Reconhecimento e Mensuração (classificação, custo amortizado, valor justo por meio do resultado e do PL)
-- NBC TSP 32 — Transição e disposições correlatas
+- NBC TSP 32 — Contabilidade de hedge, aplicação residual (IPSAS 29; corrigido em 12/12/2026, conferido no CFC)
 - NBC TSP 33 — Divulgação de instrumentos financeiros e riscos associados
 
 ## Trechos literais conferidos
@@ -40,3 +40,4 @@ Nota temática prioritária voltada ao fechamento de lacuna absoluta em [[P2 - C
 ## Pendências de leitura
 
 - Leitura integral das 32 páginas de `18. Instrumentos Financeiros (NBC TS.md` antes de alterar o status para `fichado`.
+- Fichado em 12/12/2026: o PDF 18 não tem questão FGV. Entrou a teoria na `P2 - CASP`, seção `## - Instrumentos financeiros (NBC TSP 30 a 33)`, com os literais da definição e dos itens 40, 41, 42 e 45 da NBC TSP 31, e quatro linhas na tabela de vigência (numeração conferida no CFC; vigência das versões R1 a confirmar). O PDF chama a seção de divulgações de NBC TSP 32; o número certo é 33.
