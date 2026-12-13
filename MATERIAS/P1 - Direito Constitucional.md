@@ -4651,6 +4651,15 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: texto literal do art. 149 (caput e §§ 1º a 4º) e do art. 195, com lupa.
 > - [[P2 - Direito Tributário#Competência Tributária;]]: quadro "quem institui o quê" e o art. 24, I, com o texto literal.
 
+> [!example]- Questões FGV — Princípios gerais e competência (PDF 18, cap. 18.15 — 7 questões FGV)
+> - **ALE-MA (2013 · ID 4001383961 · Gab C · p. 86):** Município não cria empréstimo compulsório: é da competência da **União** (art. 148).
+> - **SEAD-AP (2010 · Auditor da Receita · ID 4001383962 · Gab C · p. 87):** lei complementar pode instituir **regime único de arrecadação** de impostos e contribuições dos quatro entes (art. 146, parágrafo único).
+> - **SEFAZ-RJ (2010 · Auditor Fiscal · ID 4000776512 · Gab C · p. 97):** regime único: **opcional** para o contribuinte (I) e arrecadação, fiscalização e cobrança **compartilhadas**, com cadastro único (III); errada a II (admite enquadramento diferenciado por Estado).
+> - **SEFAZ-RJ (2010 · Auditor Fiscal · ID 4000776484 · Gab E · p. 96):** corretas II (o **DF** pode instituir a contribuição de iluminação pública) e III (taxa nunca terá base de cálculo própria de imposto); errada a I (a União pode, na guerra, instituir imposto extraordinário com fato gerador estadual).
+> - **SMF Niterói (2015 · Fiscal de Tributos · ID 999645983 · Gab B · p. 90):** lei municipal sobre prescrição tributária é **inconstitucional**: prescrição e decadência são matéria de **lei complementar** (art. 146, III, *b*).
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1533746415 · Gab E · p. 91):** única proposta compatível: o serviço de **iluminação pública não pode ser remunerado por taxa** (SV 41; cabe a contribuição do art. 149-A).
+> - **TCE-AM (2021 · Auditor Técnico · ID 4000816746 · Gab C · p. 88):** taxa municipal de polícia sobre instalações de energia elétrica: **inconstitucional**, porque explorar e legislar sobre energia é da União.
+
     
 ### Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
@@ -4735,6 +4744,17 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - Art. 150, VI, "b": templos e entidades religiosas, **inclusive suas organizações assistenciais e beneficentes**.
 > - Art. 150, § 2º: a imunidade recíproca vale também para a **empresa pública prestadora de serviço postal**.
 > Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
+
+> [!example]- Questões FGV — Limitações do poder de tributar (PDF 18, cap. 18.15 — 9 questões FGV)
+> - **TJDFT (2022 · ID 4001069887 · Gab C · p. 82):** IPTU repassado por contrato à organização religiosa locatária: para a banca, **inconstitucional**, porque, embora contribuinte de fato, ela é imune.
+> - **MP-GO (2022 · ID 4001032763 · Gab E · p. 84):** lei de 31/12 que majora a base do IPVA e decreto que só **atualiza monetariamente** a base do IPTU, ambos com efeito em 1º/1: nenhum violou a **noventena** (fixação de base de IPVA e IPTU é exceção) e o decreto não violou a **legalidade** (atualização monetária não é majoração).
+> - **SEFAZ-RJ (2009 · ID 4001383964 · Gab D · p. 87):** lei federal que isenta o ICMS de remédios é **inconstitucional**: vedação da **isenção heterônoma** (art. 151, III).
+> - **Hemocentro-SP (2013 · ID 1547696161 · Gab B · p. 93):** majorar tributo por decreto do Governador afronta a **legalidade**.
+> - **Hemocentro-SP (2013 · ID 1547884614 · Gab E · p. 94):** o pedágio é exceção ao princípio da **ilimitabilidade do tráfego de bens** (art. 150, V).
+> - **Hemocentro-SP (2013 · ID 1548109588 · Gab E · p. 94):** não pode incidir tributação federal sobre o patrimônio das **fundações vinculadas a partidos políticos** (art. 150, VI, *c*).
+> - **INEA-RJ (2013 · ID 1532088726 · Gab B · p. 95):** IPTU sobre a igreja e a habitação anexa do religioso: caso de **imunidade**.
+> - **OAB (2013 · adaptada · ID 4001381120 · Gab B · p. 95):** ICMS sobre **álbum de figurinhas** é inconstitucional: imunidade do art. 150, VI, *d*.
+> - **SEFAZ-RJ (2009 · Auditor Fiscal · ID 4000795433 · Gab B · p. 97):** emenda que autoriza tributo cobrado logo após a lei é **inconstitucional**: a anterioridade é **cláusula pétrea** (garantia individual do contribuinte).
 
     
 ### Dos Impostos da União (arts. 153 e 154 da CF/1988)
@@ -4909,6 +4929,10 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - Art. 159, II: 10% de IPI e Imposto Seletivo aos Estados e DF, por exportações. Art. 159-A: FNDR, 30% população e 70% coeficiente do FPE, calculado pelo TCU.
 > Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
 
+> [!example]- Questões FGV — Repartição de receitas (PDF 18, cap. 18.15 — 2 questões FGV)
+> - **SEFAZ-ES (2021 · Auditor Fiscal · ID 4000823914 · Gab E · p. 89):** imposto residual sobre movimentações financeiras: **20%** do produto pertence aos Estados e ao DF (art. 157, II).
+> - **TCE-AM (2021 · Auditor Técnico · ID 4000816736 · Gab D · p. 85):** IOF-ouro: o Município de origem recebe **70%** (art. 153, § 5º, II), e o valor integra a base de cálculo do limite de despesa do Legislativo municipal.
+
 
 
 ## - Finanças Públicas (arts. 163 a 169)
@@ -4929,6 +4953,16 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > [!tip]- Lupa: o Banco Central não financia o Tesouro — o "artigo antifinanciamento inflacionário"
 > **A ideia em uma frase:** o art. 164, § 1º, é a trava constitucional contra a monetização de dívida — o BC **não pode** emprestar ao Tesouro (nem a nenhum órgão que não seja instituição financeira), sob pena de o governo financiar gasto público simplesmente "imprimindo dinheiro". O que o BC **pode** fazer é comprar/vender títulos **já emitidos** pelo Tesouro em operações de mercado aberto (§ 2º), para controlar juros/moeda — isso não é financiar o governo, é política monetária.
 > **Regra do caixa único (§ 3º):** a caixa da **União** vai para o próprio Banco Central; a de **Estados, DF, Municípios** (e suas empresas controladas) vai para **instituições financeiras oficiais** — não é livre escolha de banco privado, salvo exceção legal.
+
+> [!example]- Questões FGV — Normas gerais de finanças públicas (PDF 19, cap. 19.5 — 8 questões FGV)
+> - **CAGE-RS (2025 · Auditor do Estado · ID 4001928539 · Gab D · p. 45):** trajetória de convergência da dívida com medidas de ajuste e vedações de pessoal: **constitucional**; todos os entes conduzem a política fiscal para manter a dívida sustentável (art. 164-A).
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001719634 · Gab A · p. 47):** **não** veio da EC 109/2021 a obrigação de disponibilizar dados contábeis, orçamentários e fiscais (art. 163-A, que é da EC 108/2020).
+> - **TCE-BA (2023 · Auditor de Controle Externo · ID 4001480381 · Gab B · p. 64):** só **Joana** acertou: pode ser vedada a majoração de benefícios dos servidores para sustentar a dívida; as normas dependem de lei complementar (Ana errou) e a alienação de ativos é instrumento de redução da dívida, não vedação (Maria errou).
+> - **TCE-AM (2021 · Auditor Técnico · ID 4000816749 · Gab C · p. 72):** o formato dos dados divulgados segue **padrão definido pela União** (art. 163-A).
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1639110861 · Gab E · p. 76):** disponibilidades de caixa vão para instituição oficial, mas **não** têm o tratamento do crédito da folha de pagamento, que pode ser depositado em banco privado.
+> - **CGE-MA (2013 · Auditor do Estado · ID 1097813087 · Gab E · p. 78):** a emissão de moeda cabe exclusivamente ao **Banco Central**.
+> - **SEAD-AP (2010 · Auditor da Receita · ID 4001384750 · Gab A · p. 79):** corretas II (lei complementar sobre operações de câmbio de órgãos públicos) e III (caixa da União no BC; dos demais em instituição oficial); errada a I (o BC **não** pode emprestar ao Tesouro).
+> - **Senado (2008 · ID 4000656483 · Gab B · p. 84):** a Lei de Responsabilidade Fiscal tem natureza de lei **complementar**.
 
 ### Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2]
@@ -4974,6 +5008,59 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - [[P1 - Direito Financeiro#- Lei orçamentárias (LDO, PPA e LOA)]] e [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]] / [[P1 - Direito Financeiro#- Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)]]: mesmos artigos pelo filtro de Direito Financeiro, já preenchidos, com ponte de volta de cada um pra esta seção.
 > - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: os limites concretos de despesa com pessoal (art. 169) e a regra de ouro (art. 167, III) ganham números e prazos na LRF.
 > - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: quem fiscaliza o cumprimento de tudo isso é o TCU (art. 71) e o controle interno (art. 74) — os dois blocos se leem em conjunto.
+
+> [!example]- Questões FGV — Orçamentos (PDF 19, cap. 19.5 — 13 questões FGV)
+> - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001719295 · Gab D · p. 49):** o projeto de LOA vem com **demonstrativo regionalizado** do efeito de isenções, anistias, remissões, subsídios e benefícios (art. 165, § 6º).
+> - **TJ-MT (2024 · ID 4001889056 · Gab A · p. 50):** a proposta orçamentária do Judiciário estadual deve ser **encaminhada ao Poder Executivo**.
+> - **CVM (2024 · ID 4001675508 · Gab B · p. 52):** a LDO deve trazer os **limites para as propostas orçamentárias** do Judiciário e do MP.
+> - **TJ-SC (2024 · ID 4001653613 · Gab B · p. 57):** vinculação inadequada pelo princípio da **não afetação**: receita de impostos a programas de saneamento básico.
+> - **TJ-SC (2024 · ID 4001653615 · Gab C · p. 58):** a LOA pode autorizar a **contratação de operações de crédito** (exceção à exclusividade).
+> - **Pref. Rio de Janeiro (2023 · Fiscal de Rendas · ID 4001395682 · Gab D · p. 68):** o saldo do crédito adicional só é reaberto no exercício seguinte se o crédito for **especial ou extraordinário** e aberto nos **últimos quatro meses** (art. 167, § 2º).
+> - **PC-AM (2022 · Delegado · ID 4001007160 · Gab E · p. 71):** só a III: é permitido vincular o **ICMS** para pagar débitos com a União e dar-lhe garantia (art. 167, § 4º); erradas a I (PPA e LDO também são de iniciativa privativa do Executivo) e a II (a LOA pode autorizar operação de crédito, inclusive por antecipação de receita).
+> - **TJ-AL (2017 · ID 59153390 · Gab A · p. 74):** o Executivo errou: o Judiciário, por sua autonomia, elabora a própria proposta e a **encaminha ao Executivo**.
+> - **PGE-RO (2015 · ID 1687698014 · Gab D · p. 75):** empréstimo com metade para despesa corrente: lei **inconstitucional**, porque a operação de crédito excede as despesas de capital (**regra de ouro**).
+> - **TJ-AM (2013 · ID 1569486652 · Gab B · p. 81):** vedação constitucional: vincular **receita de impostos** a órgão, fundo ou despesa, salvo as exceções da própria CF.
+> - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 32913958 · Gab A · p. 82):** o projeto do PPA da União é apreciado **pelas duas Casas** (sessão conjunta, art. 166).
+> - **Senado (2008 · Consultor de Orçamentos · ID 4001371506 · Gab E · p. 82):** incorreta: o orçamento fiscal **excluir** entidades da administração indireta (ele abrange administração direta e indireta).
+> - **TCM-RJ (2008 · Auditor · ID 4000398051 · Gab C · p. 83):** crédito extraordinário para comoção interna: por **medida provisória** (art. 167, § 3º).
+
+
+### Emendas parlamentares impositivas e transferências especiais (art. 166, §§ 9º a 20, e art. 166-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Individuais impositivas:** aprovadas até **2% da RCL do exercício anterior** ao do encaminhamento do projeto; **metade** para ações e serviços públicos de **saúde**. **De bancada** (estadual): execução obrigatória até 1% da RCL. As duas garantem a destinação a bases eleitorais.
+- **Emendas a Estados, DF e Municípios (art. 166-A):** **transferência especial** (repasse direto ao ente, **sem convênio**, aplicado em programações finalísticas do Executivo beneficiado, vedado pessoal e dívida) × **transferência com finalidade definida** (vinculada à programação, em áreas de competência constitucional da União).
+- **O que a emenda pode anular (art. 166, § 3º):** só dotações que não sejam de pessoal e encargos, **serviço da dívida** e transferências tributárias constitucionais; também pode corrigir erros ou omissões e tratar do texto do projeto.
+- **Modificação pelo Executivo:** o Presidente pode propor modificação enquanto não iniciada a votação, na comissão mista, da parte que quer alterar (art. 166, § 5º).
+
+> [!info]- Ponte
+> A regra geral das emendas já está em [[P1 - Direito Constitucional#Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)]] ("Emendas parlamentares (art. 166, §§ 9º a 12)").
+
+> [!example]- Questões FGV — Emendas e transferências especiais (PDF 19, cap. 19.5 — 10 questões FGV)
+> - **CVM (2024 · ID 4001675514 · Gab A · p. 53):** o limite de 2% é calculado sobre a **RCL do exercício anterior** ao do encaminhamento do projeto.
+> - **TJ-MT (2024 · ID 4001626739 · Gab B · p. 55):** a transferência especial impõe aplicação em **programações finalísticas** do Executivo do ente beneficiado.
+> - **RFB (2023 · Analista Tributário · ID 4001335568 · Gab A · p. 59):** o objetivo de Maria pode ser alcançado pela **transferência especial**, que **não depende de convênio**.
+> - **TJ-SE (2023 · ID 4001424811 · Gab B · p. 61):** emendas de execução obrigatória para atender as bases: **individuais e de bancada**.
+> - **ALE-MA (2023 · ID 4001386523 · Gab B · p. 63):** metade dos 2% vai para **ações e serviços públicos de saúde**.
+> - **TCE-BA (2023 · Auditor de Controle Externo · ID 4001480400 · Gab E · p. 66):** recursos ao Estado de origem aplicados em área de competência da União: emenda **com finalidade definida**.
+> - **TCE-PI (2021 · Auditor de Controle Externo · ID 4000819003 · Gab B · p. 73):** a única irregularidade é anular dotação de **amortização de empréstimos** (serviço da dívida); a modificação proposta pelo Governador durante a discussão na comissão é válida.
+> - **MRE (2015 · Oficial de Chancelaria · ID 1540724510 · Gab C · p. 74):** a emenda pode anular despesa de **programa de direito social** (não é pessoal, dívida nem transferência tributária).
+> - **TCM-SP (2015 · Agente de Fiscalização · ID 1642550520 · Gab B · p. 77):** emendas não podem indicar como fonte a anulação de despesa com o **serviço da dívida**.
+> - **TJ-AM (2013 · ID 1569380646 · Gab D · p. 80):** as emendas podem tratar da **correção de erros ou omissões**.
+
+
+### Calamidade pública nacional e regime extraordinário fiscal (arts. 167-B a 167-G)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Decretação:** pelo **Congresso Nacional**, por iniciativa privativa do Presidente da República (art. 49, XVIII). Durante a calamidade, a **União** adota regime extraordinário fiscal, financeiro e de contratações para atender às necessidades dela decorrentes (art. 167-B), não todos os entes.
+- **O que o regime permite:** processos simplificados de contratação de pessoal temporário e emergencial (art. 167-C); dispensa da **regra de ouro** durante a integralidade do exercício financeiro em que vigore a calamidade (art. 167-E). **Não** permite criar despesa obrigatória de caráter continuado (as dispensas do art. 167-D valem para despesas sem esse caráter).
+
+> [!info]- Ponte
+> A regra de ouro (art. 167, III) está em [[P1 - Direito Constitucional#Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)]].
+
+> [!example]- Questões FGV — Calamidade e regime extraordinário (PDF 19, cap. 19.5 — 2 questões FGV)
+> - **RFB (2023 · Analista Tributário · ID 4001335576 · Gab E · p. 60):** só a assertiva 3 está certa (operações de crédito acima das despesas de capital durante todo o exercício); erradas a 1 (quem decreta é o Congresso) e a 2 (o regime extraordinário é da União, não de todos os entes).
+> - **TCU (2021 · Auditor Federal de Controle Externo · ID 4000990956 · Gab D · p. 70):** corretas 1 (competência do Congresso), 2 (contratação temporária simplificada) e 4 (crédito acima das despesas de capital); errada a 3 (aumento de despesa obrigatória de caráter continuado).
 
 # Bloco E:
 

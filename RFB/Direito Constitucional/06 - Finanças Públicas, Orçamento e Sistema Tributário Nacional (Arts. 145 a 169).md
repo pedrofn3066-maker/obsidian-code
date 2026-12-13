@@ -4,13 +4,13 @@ concurso: RFB
 banca: FGV
 disciplina: Direito Constitucional
 prioridade: alta
-status: nao-lido
+status: fichado
 fontes:
   - inbox/RFB/Direito-Constitucional/18. 17.1. Sistema Tributário Naciona.pdf
   - inbox/RFB/Direito-Constitucional/md/18. 17.1. Sistema Tributário Naciona.md
   - inbox/RFB/Direito-Constitucional/19. 17.2. Das finanças públicas. 17.pdf
   - inbox/RFB/Direito-Constitucional/md/19. 17.2. Das finanças públicas. 17.md
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 ---
 
 # 06 - Finanças Públicas, Orçamento e Sistema Tributário Nacional (Arts. 145 a 169)
@@ -43,4 +43,15 @@ Nota temática prioritária porque `Finanças Públicas (arts. 163 a 169)` possu
 
 ## Pendências de leitura
 
-- Leitura integral das 85 páginas de `19. 17.2. Das finanças públicas. 17.md` e das 100 páginas de `18. 17.1. Sistema Tributário Naciona.md` (185 páginas no total) antes de alterar o status para `fichado`, priorizando o PDF 19.
+- ~~Leitura integral dos PDFs 18 e 19~~ feita em 13/12/2026.
+
+## Registro de absorção (13/12/2026)
+
+- Leitura e distribuição concluídas de `18. 17.1. Sistema Tributário Naciona.md` (18 questões FGV) e `19. 17.2. Das finanças públicas. 17.md` (33 questões FGV) em [[P1 - Direito Constitucional]]; **51 questões FGV novas**, nenhuma já no cofre. A teoria dos arts. 145 a 169 já estava na nota (literais e lupas).
+  - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]] (7 FGV).
+  - [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] (9 FGV).
+  - [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] (2 FGV).
+  - [[P1 - Direito Constitucional#Normas Gerais (Finanças Públicas, arts. 163 e 164-A da CF/1988)]] (8 FGV).
+  - [[P1 - Direito Constitucional#Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)]] (13 FGV).
+  - [[P1 - Direito Constitucional#Emendas parlamentares impositivas e transferências especiais (art. 166, §§ 9º a 20, e art. 166-A)]] (novo; 10 FGV).
+  - [[P1 - Direito Constitucional#Calamidade pública nacional e regime extraordinário fiscal (arts. 167-B a 167-G)]] (novo; 2 FGV, ambas de concurso federal: Analista Tributário RFB 2023 e TCU 2021).
