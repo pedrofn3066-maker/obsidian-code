@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "E4"
-situacao: ainda errando
-volta_em: 2026-12-04
+situacao: acertou depois
+volta_em: 2026-12-15
 erros_heading: 2
 ---
 # o que o balancete não detecta (lacuna)

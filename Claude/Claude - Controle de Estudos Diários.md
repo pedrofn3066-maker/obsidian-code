@@ -17,6 +17,17 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 13/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** PNCP é condição de eficácia; 10 dias úteis na contratação direta (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** FII: rendimento isento, ganho na venda das cotas tributado (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Língua Inglesa|P1 - Língua Inglesa]]
+>   * **Assunto:** taxing = desgastante, não tributável (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta).
+
 > [!calendar]- 📅 12/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
 >   * **Assunto:** desistência da opção é só alteração cadastral no CNPJ (lote R1 da /revisao S1).

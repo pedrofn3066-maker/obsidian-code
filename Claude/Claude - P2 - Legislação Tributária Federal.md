@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/12
+
+> [!question]- 13/12/2026 · P2 - Legislação Tributária Federal · FII: rendimento isento, ganho na venda das cotas tributado (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> FII em bolsa: ==rendimento isento, ganho de venda tributado==. O limite de R$ 20.000/mês é de ações à vista e ouro, não de FII.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] — MATERIAS/P2 - Legislação Tributária Federal.md:1944 (Lei 11.033/2004, art. 3º, III; RIR/2018, art. 35, V, d)
+
 ### 12/12
 
 > [!question]- 12/12/2026 · P2 - Legislação Tributária Federal · desistência da opção é só alteração cadastral no CNPJ (análise enxuta do lote R1 da /revisao S1)

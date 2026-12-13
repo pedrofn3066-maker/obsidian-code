@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-13
-erros_heading: 3
+volta_em: 2026-12-14
+erros_heading: 4
 ---
 # FII: rendimento distribuído isento; ganho na venda das cotas tributado
 

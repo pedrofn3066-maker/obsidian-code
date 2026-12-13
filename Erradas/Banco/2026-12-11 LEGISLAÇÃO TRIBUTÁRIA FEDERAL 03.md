@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "avançado"
 lote: "R3"
-situacao: ainda errando
-volta_em: 2026-12-12
+situacao: acertou depois
+volta_em: 2026-12-15
 erros_heading: 2
 ---
 # mesmo estabelecimento pode ser industrial e equiparado

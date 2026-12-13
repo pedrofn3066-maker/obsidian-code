@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-13
+situacao: acertou depois
+volta_em: 2026-12-15
 erros_heading: 3
 ---
 # produtividade é absoluta; custo de oportunidade é comparativa

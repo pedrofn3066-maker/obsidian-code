@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-13
-erros_heading: 6
+volta_em: 2026-12-14
+erros_heading: 7
 ---
 # entrega imediata sem obrigação futura dispensa o termo em qualquer valor
 

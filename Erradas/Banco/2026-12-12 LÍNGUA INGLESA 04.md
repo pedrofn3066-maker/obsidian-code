@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P4"
-situacao: ainda errando
-volta_em: 2026-12-13
+situacao: acertou depois
+volta_em: 2026-12-15
 erros_heading: 7
 ---
 # comprehensive é abrangente, não compreensivo

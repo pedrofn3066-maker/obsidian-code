@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/12
+
+> [!question]- 13/12/2026 · P1 - Direito Administrativo · PNCP é condição de eficácia; 10 dias úteis na contratação direta (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Divulgação no PNCP = ==condição de eficácia== (art. 94). Licitação 20 dias úteis; contratação direta 10 dias úteis. Só na urgência a eficácia começa na assinatura, e a publicação fora do prazo gera nulidade.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Forma | Prazo no PNCP | Efeito |
+> > | --- | --- | --- |
+> > | Licitação | 20 dias úteis | eficácia após divulgação |
+> > | Contratação direta | 10 dias úteis | eficácia após divulgação |
+> > | Urgência | mesmos prazos | eficácia desde a assinatura; atraso = nulidade |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] — MATERIAS/P1 - Direito Administrativo.md:6812 (Lei 14.133/2021, art. 94)
+
 ### 12/12
 
 > [!question]- 12/12/2026 · P1 - Direito Administrativo · PNCP é condição de eficácia; 20 dias úteis licitação, 10 contratação direta (análise enxuta do lote R2 da /revisao)

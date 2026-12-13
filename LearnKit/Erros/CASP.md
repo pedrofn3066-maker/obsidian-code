@@ -1,6 +1,6 @@
 # Erros · CASP
 
-Gerado por `python3 PY/learnkit-erros.py` em 12/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-634058921
 T | 24/10 · contrato oneroso: o contrato a executar só entra se for oneroso, e o impairment vem antes da provisão |
@@ -71,24 +71,6 @@ O | (C) Não pode ser revertida em períodos futuros. |
 O | (D) É revertida pela simples passagem do tempo, porque o valor presente do potencial de serviços aumenta. |
 O | (E) É reconhecida diretamente no patrimônio líquido, sem passar pelo resultado. |
 I | Você marcou C; gabarito B. Causa: chute. No setor público a perda pode ser revertida, mas só se houve mudança nas estimativas desde a última perda; a reversão é VPA e tem teto: o valor contábil que existiria, líquido de depreciação, sem a perda. **(C)** nega a reversão. A passagem do tempo sozinha não reverte (D), e a perda não substitui a depreciação (A): esta continua, recalculada sobre o valor revisado. Fonte: `MATERIAS/P2 - CASP.md:907-908` · caderno CASP Bloco III, Q15 (formato). [[P2 - CASP#Reversão]] |
-
-T | 21/11 17:53 · valor contábil já líquido da perda anterior |
-MCQ | Um imobilizado não gerador de caixa tem custo bruto de R$ 200.000, depreciação acumulada de R$ 50.000 e perda por redução ao valor recuperável já registrada de R$ 20.000. No teste atual: valor justo R$ 140.000, valor justo líquido de despesas de venda R$ 118.000 e valor em uso R$ 125.000. Pela NBC TSP 09, a entidade deve: |
-A | (C) reconhecer perda de R$ 5.000. |
-O | (A) reconhecer perda de R$ 25.000. |
-O | (B) não reconhecer perda, porque o valor justo supera o valor contábil. |
-O | (D) reconhecer perda de R$ 12.000. |
-O | (E) reconhecer perda de R$ 10.000. |
-I | Você marcou A; gabarito C. Causa: chute. O valor contábil é o que está no balanço hoje: custo − depreciação − perdas já registradas = 200 − 50 − 20 = 130 mil. O recuperável é o maior entre líquido de venda (118) e valor em uso (125) = 125 mil. Perda = 130 − 125 = 5 mil. **(A)** esqueceu a perda anterior (150 − 125 = 25). Fonte: `MATERIAS/P2 - CASP.md:893` (mecânica do teste) · caderno CASP Bloco III, Q10 e Q11 (formato). [[P2 - CASP#Mecânica do teste — igual nas duas normas]] |
-
-T | 21/11 17:59 · valor contábil já líquido da perda anterior (ilusão de saber) |
-MCQ | Antes do teste de redução ao valor recuperável, um imóvel público tem custo de R$ 500.000, depreciação acumulada de R$ 120.000 e perda por redução ao valor recuperável já registrada de R$ 30.000. O valor contábil a comparar com o valor recuperável é de: |
-A | (B) R$ 350.000. |
-O | (A) R$ 380.000. |
-O | (C) R$ 500.000. |
-O | (D) R$ 470.000. |
-O | (E) R$ 410.000. |
-I | Você marcou A; gabarito B. Causa: ilusão de saber. A perda registrada antes já saiu do ativo pela conta redutora (classe 1, saldo credor). Então o valor contábil de hoje é custo − depreciação − perda anterior = 500 − 120 − 30 = 350 mil. **(A)** parou na depreciação (380) e esqueceu a redutora da perda: o mesmo erro do lote 4, agora com certeza. Fonte: `MATERIAS/P2 - CASP.md:893-897` (lançamento na redutora do ativo) · caderno CASP Bloco III, Q10 e Q11 (formato). [[P2 - CASP#Mecânica do teste — igual nas duas normas]] |
 
 ^learnkit-617735606
 T | 28/11 18:37 · absorção integral compara objeto final; baixa maturidade usa custeio direto |
@@ -166,33 +148,6 @@ O | (C) II e III. |
 O | (D) I, II e IV. |
 O | (E) I, II, III e IV. |
 I | Você marcou C; gabarito A. Causa: não sabia. O RCPG é feito para quem não pode exigir relatório sob medida: os **usuários de serviços** (cidadão, associação de moradores) e os **provedores de recursos**, mais os seus **representantes** (o Legislativo). Quem tem força para pedir informação específica (banco credor, agência de risco, analistas, mídia) usa o RCPG, mas não é para ele que o RCPG é feito. **(C)** escolheu justamente os dois técnicos, que ficam de fora. Fonte: `MATERIAS/P2 - CASP.md:159` · FCC 2026 SEFAZ-CE Q69. [[P2 - CASP#- NBC TSP - Estrutura Conceitual]] |
-
-T | 12/12 15:46 · caução é ingresso extraorçamentário e permutativo |
-MCQ | Uma secretaria recebe de um licitante R$ 20 mil em dinheiro, como caução a devolver. Diante desse cenário, é correto afirmar que há: |
-A | (A) ingresso extraorçamentário e variação patrimonial qualitativa, sem VPA. |
-O | (B) receita orçamentária de capital e VPA. |
-O | (C) receita orçamentária corrente, sem efeito patrimonial. |
-O | (D) VPA no recebimento e receita orçamentária na devolução. |
-O | (E) registro apenas nas classes 7 e 8. |
-I | Você marcou E; gabarito A. Causa: não sabia. Caução entra no caixa, mas tem de ser devolvida: nasce junto um passivo de igual valor. Por isso não é receita (é **ingresso extraorçamentário**) e não muda o PL (é **variação qualitativa**, permutativa: +caixa/+obrigação). **(E)** trata a caução como ato potencial; o dinheiro já entrou, então o registro é patrimonial (classes 1 e 2), não só de controle. Fonte: `MATERIAS/P2 - CASP.md:496` (exemplo V). [[P2 - CASP#Exemplo — enfoque orçamentário × patrimonial]] |
-
-T | 12/12 15:46 · VPA nasce no lançamento; receita orçamentária na arrecadação |
-MCQ | O Município Alfa lançou R$ 200 mil de IPTU e arrecadou 70% no exercício. Diante desse cenário, assinale a afirmativa correta. |
-A | (A) Receita orçamentária de R$ 140 mil e VPA de R$ 200 mil, reconhecida no lançamento. |
-O | (B) Receita orçamentária de R$ 200 mil e VPA de R$ 140 mil. |
-O | (C) Receita orçamentária e VPA de R$ 140 mil, ambas reconhecidas na arrecadação. |
-O | (D) Receita orçamentária de R$ 200 mil no lançamento, sem VPA. |
-O | (E) VPA de R$ 140 mil e crédito a receber de R$ 60 mil, sem VPA correspondente. |
-I | Você marcou C; gabarito A. Causa: não sabia. Dois relógios: o **orçamentário** reconhece a receita na arrecadação (R$ 140 mil); o **patrimonial** reconhece a VPA no lançamento, pelo valor lançado (R$ 200 mil), e os R$ 60 mil ficam como crédito tributário a receber. **(C)** aplica o relógio orçamentário aos dois enfoques: é o regime de caixa contaminando a VPA, que segue a competência. Fonte: `MATERIAS/P2 - CASP.md:493` (exemplo II) · quadro Registros Contábeis do MCASP na mesma nota. [[P2 - CASP#Exemplo — enfoque orçamentário × patrimonial]] |
-
-T | 12/12 15:46 · contingente vai às classes 7 e 8, não ao BP |
-MCQ | Um passivo contingente traz uma obrigação possível, mas que provavelmente não exigirá saída de recursos. Pelo MCASP, ele deve ser: |
-A | (E) registrado em contas das classes 7 e 8 do PCASP. |
-O | (A) exposto no Quadro Principal do BP e evidenciado em notas explicativas. |
-O | (B) omitido das notas explicativas, dada a improvável saída de recursos. |
-O | (C) registrado em contas das classes 2 e 3 do PCASP. |
-O | (D) somado ao saldo do passivo permanente. |
-I | Você marcou A; gabarito E. Causa: não sabia. Passivo contingente não satisfaz os critérios de reconhecimento patrimonial: não entra nas classes 1/2 nem no Quadro Principal do BP. Ele é registrado na natureza de **controle**, nas classes 7 e 8, e divulgado em nota. **(A)** põe o contingente no Quadro Principal, que só mostra ativos e passivos reconhecidos. Fonte: `MATERIAS/P2 - CASP.md:2098` · caderno 108125502:Q7 (FCC TRF-4 2025). [[P2 - CASP#As 3 naturezas de informação e as 8 classes]] |
 
 T | 12/12 15:46 · Quadro Principal é circulante × não circulante |
 MCQ | Pelo MCASP, o Quadro Principal do Balanço Patrimonial expõe como: |

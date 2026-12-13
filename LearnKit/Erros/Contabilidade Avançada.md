@@ -1,6 +1,6 @@
 # Erros · Contabilidade Avançada
 
-Gerado por `python3 PY/learnkit-erros.py` em 12/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-181197321
 T | 12/11 08:35 · dividendo de participação avaliada pelo custo: até seis meses da compra, abate o investimento |
@@ -346,15 +346,6 @@ O | (B) suprem todas as informações de que os investidores precisam. |
 O | (C) baseiam-se em representações exatas. |
 O | (E) destinam-se prioritariamente aos órgãos reguladores e ao fisco. |
 I | Você marcou A; gabarito D. Causa: não sabia. O relatório para fins gerais não mede o valor da entidade: dá dados para o **usuário estimar** esse valor com as expectativas dele. Também não é completo (o investidor busca outras fontes) nem exato (usa estimativas e julgamentos). **(A)** é justamente o que a norma nega. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:291-293`. [[P2 - Contabilidade Avançada e de Custos#Capítulo 1: Objetivo do Relatório Financeiro para Fins Gerais]] |
-
-T | 12/12 19:49 · no comércio, ICMS recupera e IPI vai ao custo |
-MCQ | A Cia. Delta, comerciante, compra mercadorias por R$ 5.000, com ICMS de 10% incluso no preço e IPI de 10% cobrado por fora. No registro dessa compra, aparece: |
-A | (E) débito em ICMS a Recuperar de R$ 500. |
-O | (A) nota fiscal no valor de R$ 6.000. |
-O | (B) IPI a recuperar de R$ 500. |
-O | (C) crédito em Fornecedores de R$ 5.000. |
-O | (D) estoque de R$ 4.500. |
-I | Você marcou D; gabarito E. Causa: não sabia. No **comércio**, o ICMS (por dentro) é recuperável: D ICMS a Recuperar R$ 500. O IPI (por fora, R$ 500) não é recuperável no comércio e entra no custo. Nota fiscal = 5.000 + 500 = 5.500 (crédito em Fornecedores). Estoque = 5.000 − 500 (ICMS) + 500 (IPI) = **R$ 5.000**. **(D)** tirou o ICMS e esqueceu de somar o IPI. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:9017-9030`. [[P2 - Contabilidade Avançada e de Custos#Mecânica dos Tributos sobre Compras e Vendas]] |
 
 T | 12/12 19:49 · constituição debita despesa; baixa debita PECLD |
 MCQ | Na constituição da perda estimada com créditos de liquidação duvidosa, a entidade registra: |

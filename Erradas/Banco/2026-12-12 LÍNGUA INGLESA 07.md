@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P5"
 situacao: ainda errando
-volta_em: 2026-12-13
-erros_heading: 1
+volta_em: 2026-12-14
+erros_heading: 2
 ---
 # taxing é exaustivo, não rewarding nem tributar
 

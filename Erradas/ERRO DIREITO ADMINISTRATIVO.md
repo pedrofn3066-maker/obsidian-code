@@ -37,6 +37,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/12
+
+> [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/12 16:30 · Direito Administrativo · Treino de formalização dos contratos pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — PNCP é condição de eficácia; 10 dias úteis na contratação direta
+> > (estilo FGV) O Município Beta firmou, por dispensa de licitação e sem urgência, contrato de manutenção predial assinado em 2 de março. Pela Lei 14.133/2021, assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:#affad1">O contrato só produz efeitos depois de divulgado no PNCP, o que deve ocorrer em até 10 dias úteis da assinatura.</mark>
+> > (B) Por ser contratação direta, o prazo de divulgação no PNCP é de 20 dias úteis da assinatura.
+> > (C) O contrato é eficaz desde a assinatura, e a divulgação no PNCP é mera publicidade.
+> > (D) A divulgação no PNCP deve ocorrer em até 10 dias corridos, sob pena de nulidade.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">A divulgação no PNCP é condição de validade, não de eficácia, e deve ocorrer em 20 dias úteis.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O contrato existe e vale desde a assinatura, mas só ==produz efeitos== depois de divulgado no PNCP: a divulgação é <span class="g-cond">condição de eficácia</span>, não de validade. Prazo: <span class="g-prazo">20 dias úteis</span> na licitação e <span class="g-prazo">10 dias úteis</span> na contratação direta. A E troca eficácia por validade e usa o prazo da licitação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Forma | Prazo no PNCP | Efeito |
+> > > | --- | --- | --- |
+> > > | Licitação | 20 dias úteis | eficácia após divulgação |
+> > > | Contratação direta | 10 dias úteis | eficácia após divulgação |
+> > > | Urgência | mesmos prazos | eficácia desde a assinatura; atraso = nulidade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Validade × eficácia: a FGV troca a palavra. Reincidente: já errou o prazo ontem (marcou 20 para a direta).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
+> > > **Fonte:** MATERIAS/P1 - Direito Administrativo.md:6812 (Lei 14.133/2021, art. 94)
+
 ### 12/12
 
 > [!calendar]- 📅 12/12/2026 (1 dúvida · clique para expandir)

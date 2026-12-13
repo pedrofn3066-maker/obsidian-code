@@ -19,8 +19,8 @@ causa: ""
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-13
-erros_heading: 3
+volta_em: 2026-12-14
+erros_heading: 4
 ---
 # FII: rendimentos distribuídos isentos para a pessoa física; ganho na venda das cotas tributado
 

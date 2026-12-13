@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-13
+situacao: acertou depois
+volta_em: 2026-12-15
 erros_heading: 2
 ---
 # representante comercial sem comércio próprio: IRPF obrigatório, mesmo com CNPJ

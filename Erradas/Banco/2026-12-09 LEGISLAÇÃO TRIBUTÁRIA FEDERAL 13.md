@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-12
+situacao: acertou depois
+volta_em: 2026-12-15
 erros_heading: 2
 ---
 # o mesmo estabelecimento é industrial no que fabrica e equiparado (obrigatoriamente) só nas revendas de insumos de terceiros

@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 13/12
+
+> [!question]- 13/12/2026 · P1 - Língua Inglesa · taxing = desgastante, não tributável (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> ==taxing== (adj.) = árduo, exaustivo, desgastante. O contexto de esforço manda; em prova fiscal, a tentação de ler tributo é a pegadinha.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] — MATERIAS/P1 - Língua Inglesa.md:246 (EPE 2024)
+
 ### 12/12
 
 > [!question]- 12/12/2026 · P1 - Língua Inglesa · duty é imposto aduaneiro, não dívida; fine é multa (análise enxuta do lote P4 da /slot S4)

@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "R8"
-situacao: ainda errando
-volta_em: 2026-11-28
+situacao: acertou depois
+volta_em: 2026-12-15
 erros_heading: 7
 ---
 # emergência: vedadas a prorrogação e a recontratação da mesma empresa

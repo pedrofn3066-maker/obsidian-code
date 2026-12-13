@@ -19,6 +19,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/12
+
+> [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/12 17:01 · Língua Inglesa · Treino de falsos cognatos pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — taxing = desgastante, não tributável
+> > (estilo FGV) Leia o trecho: "Drought conditions made the season particularly taxing for river communities, and the government's new water policy offered a comprehensive response." No contexto, as palavras em destaque significam, respectivamente:
+> >
+> > (A) tributável · polícia · compreensiva
+> > (B) <mark style="background:#affad1">desgastante · política · abrangente</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">tributável · política · abrangente</mark>
+> > (D) desgastante · apólice · compreensiva
+> > (E) cansativo · polícia · abrangente
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Em contexto de esforço (seca, estação difícil), ==taxing== é adjetivo: árduo, exaustivo, desgastante. Não tem nada a ver com tributo. Você acertou policy (política) e comprehensive (abrangente), mas caiu no cognato de tax. A C troca só a primeira palavra.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Em prova fiscal, a FGV aposta que o candidato lê tax como tributo. Reincidente: errou taxing ontem também.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]]
+> > > **Fonte:** MATERIAS/P1 - Língua Inglesa.md:246 (EPE 2024)
+
 ### 12/12
 
 > [!calendar]- 📅 12/12/2026 (9 dúvidas · clique para expandir)

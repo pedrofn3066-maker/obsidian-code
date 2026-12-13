@@ -18,6 +18,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/12
+
+> [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/12 16:30 · Legislação Tributária Federal · Treino de isenções do IRPF no mercado financeiro pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — FII: rendimento isento, ganho na venda das cotas tributado
+> > (estilo FGV) Joana, pessoa física, detém cotas de um FII negociadas exclusivamente em bolsa e cumpre os requisitos legais da isenção. No ano, recebeu rendimentos mensais distribuídos pelo fundo e vendeu parte das cotas com lucro. Assinale a afirmativa correta.
+> >
+> > (A) Rendimentos e ganho na venda das cotas são isentos.
+> > (B) Rendimentos e ganho na venda das cotas são tributados.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Os rendimentos são tributados; o ganho na venda é isento até R$ 20.000,00 de alienações no mês.</mark>
+> > (D) <mark style="background:#affad1">Os rendimentos distribuídos são isentos; o ganho na alienação das cotas continua tributado.</mark>
+> > (E) Os rendimentos são isentos mesmo que as cotas não sejam negociadas em bolsa ou balcão organizado.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No FII a isenção é só do ==rendimento distribuído== (cotas negociadas exclusivamente em bolsa ou balcão organizado, com os requisitos de cotistas). O <span class="g-cond">ganho na alienação das cotas</span> continua tributado. A C inverteu os dois lados e trouxe o limite de R$ 20 mil, que é das ações no mercado à vista e do ouro, não do FII.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O R$ 20 mil/mês é das ações à vista e do ouro; contaminação de outra alínea. Reincidente: segundo erro seguido no FII.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:1944 (Lei 11.033/2004, art. 3º, III; RIR/2018, art. 35, V, d)
+
 ### 12/12
 
 > [!calendar]- 📅 12/12/2026 (5 dúvidas · clique para expandir)

@@ -1,6 +1,6 @@
 # Erros · Direito Administrativo
 
-Gerado por `python3 PY/learnkit-erros.py` em 12/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-671232335
 T | 21/09 19:14 · Aplicação da lei (art. 3º) |
@@ -243,16 +243,6 @@ O | (D) o cancelamento da penalidade pelo decurso do tempo retroage. |
 O | (E) a prescrição para abrir o processo começa na data do cometimento da conduta. |
 I | Você marcou E (chute); gabarito C. Causa: chute. Quem está respondendo a PAD não escapa pedindo exoneração: só depois de concluído o processo e cumprida a penalidade. E a prescrição da ação disciplinar corre da data em que o fato se tornou conhecido, não da data do fato (a E troca isso). Absolvição criminal só afasta se negar o fato ou a autoria; o cancelamento não retroage; e o comissionado pode sofrer destituição. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:5028` e `:5063` (Lei 8.112/1990, arts. 142, § 1º, e 172). [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]] |
 
-^learnkit-559227524
-T | 10/11 10:35 · emergência: vedadas a prorrogação e a recontratação da mesma empresa |
-MCQ | Na contratação direta por emergência ou calamidade pública (Lei 14.133/2021), é correto afirmar: |
-A | (B) a dispensa alcança só os bens necessários e as parcelas de obras e serviços que possam ser concluídas em até 1 ano da ocorrência, vedadas a prorrogação do contrato e a recontratação da empresa já contratada com base nessa hipótese. |
-O | (A) o contrato pode ser prorrogado enquanto durar a situação emergencial. |
-O | (C) o prazo máximo do contrato é de 180 dias, prorrogável uma única vez. |
-O | (D) a empresa contratada pode ser recontratada com base na mesma emergência, se o prazo se mostrar insuficiente. |
-O | (E) a empresa contratada fica impedida de participar da licitação posterior para o mesmo objeto. |
-I | Você marcou D; gabarito B. A dispensa emergencial é remédio de curto prazo: só o necessário para a emergência, com obras e serviços concluíveis em até 1 ano da ocorrência, e são vedadas a prorrogação e a recontratação da mesma empresa com base na mesma hipótese (o STF julgou constitucional essa vedação). Prazo insuficiente não abre exceção: a saída é licitar. O que a lei não proíbe é a empresa participar da licitação substitutiva (por isso a E está errada). Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:3109`, `:3203` e `:1691` (Lei 14.133/2021, art. 75, VIII; STF). [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]] |
-
 ^learnkit-888757820
 T | 15/11 10:04 · prazos mínimos de propostas em dias úteis |
 MCQ | Sobre os prazos mínimos para apresentar propostas, contados da divulgação do edital, é **correto** afirmar: |
@@ -350,3 +340,12 @@ O | (C) é mera formalidade de publicidade, sem efeito sobre a eficácia, a ser 
 O | (D) é dispensada na contratação direta, que se publica apenas no Diário Oficial. |
 O | (E) nos contratos de obras, só produz efeitos a partir da conclusão do objeto. |
 I | Você marcou B; gabarito A. Causa: chute. A divulgação no PNCP é condição de eficácia, não de validade: o contrato existe e é válido, mas só produz efeitos depois de divulgado. Os prazos contam da assinatura e são 20 dias úteis na licitação (procedimento mais longo, prazo maior) e 10 dias úteis na contratação direta. A B troca dois eixos ao mesmo tempo: eficácia por validade e a ordem dos prazos. Fonte: MATERIAS/P1 - Direito Administrativo.md:6770 e 6884 · Lei 14.133/2021, art. 94. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
+
+T | 13/12 16:30 · PNCP é condição de eficácia; 10 dias úteis na contratação direta |
+MCQ | (estilo FGV) O Município Beta firmou, por dispensa de licitação e sem urgência, contrato de manutenção predial assinado em 2 de março. Pela Lei 14.133/2021, assinale a afirmativa correta. |
+A | (A) O contrato só produz efeitos depois de divulgado no PNCP, o que deve ocorrer em até 10 dias úteis da assinatura. |
+O | (B) Por ser contratação direta, o prazo de divulgação no PNCP é de 20 dias úteis da assinatura. |
+O | (C) O contrato é eficaz desde a assinatura, e a divulgação no PNCP é mera publicidade. |
+O | (D) A divulgação no PNCP deve ocorrer em até 10 dias corridos, sob pena de nulidade. |
+O | (E) A divulgação no PNCP é condição de validade, não de eficácia, e deve ocorrer em 20 dias úteis. |
+I | Você marcou E; gabarito A. Causa: não sabia. O contrato existe e vale desde a assinatura, mas só produz efeitos depois de divulgado no PNCP: a divulgação é condição de eficácia, não de validade. Prazo: 20 dias úteis na licitação e 10 dias úteis na contratação direta. A E troca eficácia por validade e usa o prazo da licitação. Fonte: MATERIAS/P1 - Direito Administrativo.md:6812 (Lei 14.133/2021, art. 94). [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |

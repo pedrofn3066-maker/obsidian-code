@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "D5"
-situacao: ainda errando
-volta_em: 2026-11-28
+situacao: acertou depois
+volta_em: 2026-12-15
 erros_heading: 7
 ---
 # emergência (art. 75, VIII): vedada a recontratação

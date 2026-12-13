@@ -1,16 +1,6 @@
 # Erros · Comércio Internacional
 
-Gerado por `python3 PY/learnkit-erros.py` em 12/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
-
-^learnkit-919424015
-T | 11/12 17:49 · produtividade é absoluta; custo de oportunidade é comparativa |
-MCQ | Uma indústria chinesa de calçados tem mão de obra mais produtiva que a das concorrentes e menor custo de oportunidade na produção de calçados. Ela tem, respectivamente, |
-A | (D) vantagem absoluta e vantagem comparativa. |
-O | (A) vantagem comparativa e vantagem absoluta. |
-O | (B) vantagem comparativa nas duas situações. |
-O | (C) vantagem de escala e vantagem comparativa. |
-O | (E) vantagem absoluta nas duas situações. |
-I | Você marcou A; gabarito D. Vantagem absoluta olha a produtividade: quem produz mais por hora, com menor custo unitário (Smith). Vantagem comparativa olha o menor custo de oportunidade, o quanto do outro bem se deixa de produzir (Ricardo). A A inverteu os pares, e é exatamente esse o distrator da FGV de 2014. Fonte: P2 - Comércio Internacional.md:34 e :89; PDF Estratégia CI aula 1, p. 7–14. [[P2 - Comércio Internacional#Teoria das Vantagens Comparativas (David Ricardo): custo de oportunidade, produtividade relativa × salário relativo e limites]] |
+Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-746524850
 T | 11/12 17:49 · diferenças + economias de escala |
@@ -71,12 +61,3 @@ O | (C) Smith defendia superávits permanentes para acumular ouro. |
 O | (D) a teoria de Smith considera capital, terra e trabalho na formação do custo. |
 O | (E) para Smith, o Estado deve conduzir a política comercial para proteger os monopólios nacionais. |
 I | Você marcou A; gabarito B. Causa: chute. *Da Balança Comercial* (1758) é de David Hume; Smith escreveu *A Riqueza das Nações* (1776). Os dois inauguram o livre-cambismo. Para Smith, a fonte da riqueza é o trabalho, e cada país exporta o que produz com menor custo unitário absoluto. Fonte: P2 - Comércio Internacional.md:47 e :49; PDF Estratégia CI aula 1, p. 6–9. [[P2 - Comércio Internacional#Fundamentos do comércio internacional, Mercantilismo e Teoria das Vantagens Absolutas (Adam Smith)]] |
-
-T | 12/12 11:08 · vantagem absoluta nos dois bens não dá vantagem comparativa nos dois |
-MCQ | Horas de trabalho por unidade (exemplo ilustrativo, sem lastro): Brasil, vinho 2 h e tecido 1 h; Chile, vinho 3 h e tecido 6 h. Pelo modelo ricardiano, assinale a afirmativa correta. |
-A | (B) O Brasil tem vantagem absoluta nos dois bens, mas vantagem comparativa só no tecido; o Chile tem vantagem comparativa no vinho. |
-O | (A) O Brasil tem vantagem absoluta e comparativa nos dois bens, logo não há ganho com o comércio. |
-O | (C) O Chile tem vantagem comparativa no tecido, por ter nele o menor custo de oportunidade. |
-O | (D) A vantagem comparativa do Brasil no vinho decorre de sua maior produtividade nesse bem. |
-O | (E) Como o Chile não tem vantagem absoluta em nenhum bem, pela teoria de Ricardo ele não deve exportar. |
-I | Você marcou A; gabarito B. Causa: chute. Vantagem absoluta é produzir com menos horas (produtividade); vantagem comparativa é ter o menor custo de oportunidade. Um país pode ter a absoluta nos dois bens, mas a comparativa é sempre relativa: ninguém tem comparativa em tudo. Vinho custa ao Brasil 2 tecidos e ao Chile 0,5 tecido, logo o Chile tem comparativa no vinho e o Brasil no tecido, e há ganho com o comércio. A A é exatamente o limite de Smith que Ricardo superou. Fonte: MATERIAS/P2 - Comércio Internacional.md:68 e 82 · nota:35 (Ricardo demonstra ganho mesmo com vantagem absoluta em todos os bens). [[P2 - Comércio Internacional#Teoria das Vantagens Comparativas (David Ricardo): custo de oportunidade, produtividade relativa × salário relativo e limites]] |

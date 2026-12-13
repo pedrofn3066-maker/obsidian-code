@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "CD2"
-situacao: ainda errando
-volta_em: 2026-12-13
+situacao: acertou depois
+volta_em: 2026-12-15
 erros_heading: 1
 ---
 # no comércio, ICMS recupera e IPI vai ao custo

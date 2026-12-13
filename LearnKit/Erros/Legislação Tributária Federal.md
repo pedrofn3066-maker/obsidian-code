@@ -1,6 +1,6 @@
 # Erros · Legislação Tributária Federal
 
-Gerado por `python3 PY/learnkit-erros.py` em 12/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 T | 07/12 11:28 · oficina = até 5 operários e até 5 kW; 60% é do inciso V |
 MCQ | Uma confecção que trabalha por encomenda direta do consumidor tem 8 operários e máquinas de 4 kW. Assinale a afirmativa **correta**. |
@@ -78,16 +78,6 @@ O | (D) bens de produção adquiridos de industrial não interligado. |
 O | (E) automóveis, desde que não seja também fabricante de veículos. |
 I | Você marcou D; gabarito B. O art. 9º, VI equipara qualquer atacadista de pérolas, pedras e metais preciosos (posições 71.01 a 71.16), sem exigir que seja da mesma firma. **(D)** descreve o comerciante de bens de produção, que só se equipara **por opção** (art. 11). Nas iscas: beleza só se equipara se for **importada** (VIII), vinho só em recipiente **acima de 1 litro** (VII), e o atacadista de automóveis é equiparado **inclusive** o fabricante (X). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:686` · RIPI, art. 9º, VI. [[P2 - Legislação Tributária Federal#IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)]] |
 
-^learnkit-444874392
-T | 09/12 16:54 · o mesmo estabelecimento é industrial no que fabrica e equiparado (obrigatoriamente) só nas revendas de insumos de terceiros |
-MCQ | A Indústria Pi fabrica tintas. Ela também compra resinas de terceiros e as revende a outras indústrias, sem industrializá-las. Para o IPI, é correto afirmar que Pi |
-A | (A) é industrial quanto às tintas e equiparada a industrial quanto às revendas de resina. |
-O | (B) perde a condição de industrial, porque passa a exercer atividade comercial. |
-O | (C) não recolhe IPI na revenda das resinas, que é operação comercial. |
-O | (D) pode optar pela equiparação quanto às resinas, por alteração no CNPJ. |
-O | (E) é equiparada a industrial em todas as suas operações, inclusive nas saídas de tintas. |
-I | Você marcou E; gabarito A. Causa: chute. A equiparação do § 6º é por operação, não pela natureza da empresa: o industrial que revende insumos comprados de terceiros é obrigatoriamente equiparado só em relação a essas operações. Nas tintas ele continua industrial. ⚠️ O mesmo estabelecimento pode ser industrial e equiparado. **(E)** estendeu a equiparação a tudo; **(D)** trocou obrigatória por opção. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:750` · RIPI, art. 9º, § 6º. [[P2 - Legislação Tributária Federal#IPI: industrial que revende bens de produção e bebidas frias (RIPI, art. 9º, § 6º e XVI a XVIII)]] |
-
 ^learnkit-148461218
 T | 09/12 16:54 · bebida do Cap. 22 por encomenda: encomendante equiparado por lei, sem remessa de insumos e com marca do encomendante, de terceiro ou do executor |
 MCQ | A Comercial Sigma encomenda a uma indústria a produção de um licor da posição 22.08 da TIPI, que será vendido com a marca da própria indústria. Sigma não remete à indústria matérias-primas, embalagens nem outros insumos. Para o IPI, Sigma |
@@ -118,43 +108,6 @@ O | (D) só é equiparada a estabelecimento industrial se as vendas por atacado 
 O | (E) só é equiparada a estabelecimento industrial se adquirir os produtos de estabelecimento importador. |
 I | Você marcou A; gabarito C. Causa: chute. Em alguns produtos a lei leva o IPI até o atacado, mesmo sem industrialização: é a equiparação por produto. Joias, pérolas, pedras e metais preciosos (posições 71.01 a 71.16) entram para qualquer atacadista, sem exigir que compre de industrial da mesma firma. A A aplica a regra geral (comerciante não é contribuinte) e ignora a exceção do inciso VI. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:687 · RIPI, art. 9º, VI. [[P2 - Legislação Tributária Federal#IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)]] |
 
-^learnkit-593841751
-T | 11/12 15:05 · opção pela equiparação não é irretratável |
-MCQ | Considere as afirmativas sobre a equiparação a estabelecimento industrial no IPI.
-I. A cooperativa que se dedica à venda em comum de bens de produção recebidos dos associados pode optar pela equiparação.
-II. O atacadista de pérolas, pedras e metais preciosos só é equiparado a industrial quando adquire os produtos de estabelecimento da mesma firma.
-III. Feita a opção pela equiparação, ela é irretratável.
-Está correto o que se afirma em: |
-A | (B) I, apenas. |
-O | (A) I, II e III. |
-O | (C) II, apenas. |
-O | (D) I e III, apenas. |
-O | (E) II e III, apenas. |
-I | Você marcou D; gabarito B. Causa: exceção. A equiparação **por opção** é uma escolha que o estabelecimento pode desfazer: a desistência se formaliza do mesmo jeito que a opção, por alteração cadastral no CNPJ (RIPI, art. 12, parágrafo único). Não há regra de irretratabilidade nem de permanência pelo ano-calendário. A afirmativa III é falsa; a I é verdadeira (art. 11, II) e a II é falsa (o atacadista de pérolas é equiparado sem a exigência da mesma firma). Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:784 e 794 · RIPI, art. 12. [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] |
-
-^learnkit-896058907
-T | 11/12 15:40 · mesmo estabelecimento pode ser industrial e equiparado |
-MCQ | Sobre a equiparação a estabelecimento industrial no IPI, analise as afirmativas.
-I. O estabelecimento industrial que dá saída a matéria-prima adquirida de terceiros, para outro estabelecimento industrializar, é obrigatoriamente equiparado a industrial, só em relação a essas operações.
-II. O atacadista que compra de estabelecimento industrial produtos do Anexo III da Lei 7.798/1989 é equiparado, independentemente de vínculo com o remetente.
-III. Um mesmo estabelecimento pode ser, ao mesmo tempo, industrial e equiparado a industrial.
-Está correto o que se afirma em: |
-A | (C) I e III, apenas. |
-O | (A) I, apenas. |
-O | (B) II, apenas. |
-O | (D) II e III, apenas. |
-O | (E) I, II e III. |
-I | Você marcou A; gabarito C. Causa: chute. A equiparação do § 6º é por operação, não por estabelecimento: o industrial é industrial no que fabrica e equiparado no que revende de insumos comprados de terceiros. Por isso um mesmo estabelecimento pode ser industrial e equiparado ao mesmo tempo (III verdadeira), e a I diz justamente que a equiparação vale só em relação a essas operações. A II é falsa: o art. 10 exige vínculo (controladora, controlada, coligada, interligada, interdependente). Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:750-751 · RIPI, art. 9º, § 6º. [[P2 - Legislação Tributária Federal#IPI: industrial que revende bens de produção e bebidas frias (RIPI, art. 9º, § 6º e XVI a XVIII)]] |
-
-T | 12/12 11:08 · desistência da opção é só alteração cadastral no CNPJ |
-MCQ | A Comercial Beta Ltda. vende máquinas industriais a fábricas e, para que os clientes aproveitem o crédito de IPI, optou pela equiparação a estabelecimento industrial. Dois anos depois, quer deixar de ser contribuinte do imposto. Diante desse cenário, assinale a afirmativa correta. |
-A | (A) Pode desistir, formalizando a desistência por alteração dos dados cadastrais no CNPJ; enquanto não a formalizar, cumpre as obrigações principal e acessórias. |
-O | (B) Não pode desistir, porque a opção pela equiparação é irretratável. |
-O | (C) Só pode desistir depois de cinco anos contados da opção. |
-O | (D) A desistência depende de requerimento deferido pelo Delegado da RFB, com efeitos retroativos à data do pedido. |
-O | (E) A desistência é automática se ela ficar um ano-calendário sem vender bens de produção. |
-I | Você marcou D; gabarito A. Causa: chute. A equiparação por opção entra e sai pelo mesmo caminho: alteração dos dados cadastrais no CNPJ. Não há pedido a deferir, prazo de carência nem efeito retroativo: a opção não é irretratável, e enquanto a desistência não for formalizada o optante segue com as obrigações principal e acessórias. A D inventa um requerimento com deferimento e retroação que o RIPI não prevê. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:784 e 795 · RIPI, art. 12, parágrafo único. [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] |
-
 T | 12/12 11:58 · IPI da indústria optante vai no DAS, pela alíquota efetiva do Anexo II |
 MCQ | A Indústria Gama fabrica móveis e é optante pelo Simples Nacional. Quanto ao IPI, ela: |
 A | (E) recolhe o IPI no documento único, pela alíquota efetiva da faixa de receita bruta, com a repartição do Anexo II da LC 123/2006. |
@@ -177,15 +130,6 @@ O | (D) II e III, apenas. |
 O | (E) III, apenas. |
 I | Você marcou E; gabarito C. Graduar a alíquota pela essencialidade do produto (mais para o supérfluo, menos para o essencial) é a **seletividade**, e para o IPI ela é obrigatória (será seletivo). Progressividade é alíquota que sobe com a base de cálculo (IR, por exemplo), por isso a III está errada e a I está certa. A II erra porque o saldo credor de um período transfere-se para os períodos seguintes. Você marcou E (só a III): trocou seletividade por progressividade e desconfiou da I, que é a cópia do texto. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:120 e 122 · CF, art. 153, § 3º, I e II; CTN, arts. 48 e 49, p. u. (PDF IPI Parte 1, p. 8–11). [[P2 - Legislação Tributária Federal#IPI: seletividade e não cumulatividade]] |
 
-T | 12/12 12:15 · representante comercial sem comércio próprio: IRPF obrigatório, mesmo com CNPJ |
-MCQ | Tiago é representante comercial autônomo, sem vínculo empregatício, com firma individual registrada e CNPJ, e não pratica atos de comércio por conta própria. Os rendimentos dele: |
-A | (D) são tributados no IRPF, como trabalho não assalariado, mesmo com CNPJ e registro na Junta Comercial. |
-O | (A) são tributados no IRPJ, porque ele tem CNPJ. |
-O | (B) podem ser tributados no IRPJ ou no IRPF, à escolha dele. |
-O | (C) são isentos até o limite da 1ª faixa da tabela. |
-O | (E) são tributados exclusivamente na fonte. |
-I | Você marcou B; gabarito D. Causa: chute. Quem só intermedeia (representante, agente) e não pratica comércio por conta própria tem rendimento de trabalho não assalariado, tributado na pessoa física; o CNPJ e o registro na Junta não mudam isso, e não há opção pelo IRPJ. Só se praticasse comércio por conta própria seria equiparado a PJ. É a mesma lógica do tabelião e do leiloeiro (item 1): não existe escolha entre IRPF e IRPJ. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:2180 · RIR/2018, art. 38, III (PDF 7, p. 44). [[P2 - Legislação Tributária Federal#IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)]] |
-
 T | 12/12 12:15 · FII: rendimento distribuído isento; ganho na venda das cotas tributado |
 MCQ | Uma pessoa física é cotista de um FII cujas cotas são negociadas exclusivamente em bolsa, e os requisitos legais estão cumpridos. Assinale a afirmativa correta. |
 A | (E) Os rendimentos distribuídos são isentos, mas o ganho na alienação das cotas é tributado. |
@@ -194,3 +138,12 @@ O | (B) Os rendimentos distribuídos são tributados a 20%, e o ganho na venda d
 O | (C) Os rendimentos e o ganho são tributados a 15%. |
 O | (D) A isenção dos rendimentos não exige número mínimo de cotistas. |
 I | Você marcou C; gabarito E. Causa: chute. No FII são dois fluxos com tratamentos diferentes: o rendimento distribuído (o "aluguel" que o fundo repassa) é isento para a pessoa física, desde que as cotas sejam negociadas só em bolsa ou balcão organizado e haja pelo menos 100 cotistas; o ganho na venda das cotas continua tributado (20%). A C tributa os dois. É a segunda vez que esse conceito cai (09/12). Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:1944 · Lei 11.033/2004, art. 3º, III e § 1º; RIR/2018, art. 35, V, d (PDF 7, p. 20–21). [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |
+
+T | 13/12 16:30 · FII: rendimento isento, ganho na venda das cotas tributado |
+MCQ | (estilo FGV) Joana, pessoa física, detém cotas de um FII negociadas exclusivamente em bolsa e cumpre os requisitos legais da isenção. No ano, recebeu rendimentos mensais distribuídos pelo fundo e vendeu parte das cotas com lucro. Assinale a afirmativa correta. |
+A | (D) Os rendimentos distribuídos são isentos; o ganho na alienação das cotas continua tributado. |
+O | (A) Rendimentos e ganho na venda das cotas são isentos. |
+O | (B) Rendimentos e ganho na venda das cotas são tributados. |
+O | (C) Os rendimentos são tributados; o ganho na venda é isento até R$ 20.000,00 de alienações no mês. |
+O | (E) Os rendimentos são isentos mesmo que as cotas não sejam negociadas em bolsa ou balcão organizado. |
+I | Você marcou C; gabarito D. Causa: desatenção. No FII a isenção é só do rendimento distribuído (cotas negociadas exclusivamente em bolsa ou balcão organizado, com os requisitos de cotistas). O ganho na alienação das cotas continua tributado. A C inverteu os dois lados e trouxe o limite de R$ 20 mil, que é das ações no mercado à vista e do ouro, não do FII. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:1944 (Lei 11.033/2004, art. 3º, III; RIR/2018, art. 35, V, d). [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |
