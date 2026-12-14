@@ -1328,7 +1328,7 @@ status: esqueleto
 > [!info]- Fonte do bloco
 > **Lastro:** *IRPF – Parte 1* (`6. IRPF – Parte 1.pdf`, 43 págs.), *IRPF – Parte 2* (`7. IRPF – Parte 2.pdf`, 89 págs.) e *IRPF – Parte 3* (`8. IRPF – Parte 3.pdf`, 103 págs., lotes A e B em 06/12/2026), Estratégia, Prof. Fábio Dutra, páginas citadas. Nos headings do PDF 8, as páginas citadas são as dele.
 > **Texto literal:** **RIR/2018 (Decreto 9.580/2018)** (arts. 1º a 63, 684, 702 a 705 e 918), **Lei 9.249/1995** (arts. 10, na redação da **Lei 15.270/2025**, e 22), **Lei 11.033/2004** (art. 3º, c/ Leis 14.130/2021 e 14.754/2023) e **Lei 11.053/2004** (art. 1º, c/ **Lei 14.803/2024**), conferidos na redação vigente do Planalto em 06/12/2026 (cópias em `.vault-meta/leis/`). Conferidos depois no site de normas da RFB em 07/12/2026 (cópias em `inbox/RFB/fontes-oficiais/`): **IN RFB 1.500/2014** (arts. 3º, 5º, 11, 20 a 22, 28, 52, 53, 62, 72, 80, 92, 104 e 105, inclusive os limites de 6%/7%/3%) e **PN Cosit 1/2002**. Do PDF 8: **Lei 9.250/1995** (arts. 3º-A, 4º, 6º-A, 8º, 9º, 10, 11-A, 12 a 14, 16-A e 16-B) e **RIR/2018** (arts. 66 a 80, 115, 118 a 121, 153, 902, 909, 910 e 917), também do Planalto.
-> **Só pelo PDF (sem conferência direta na fonte oficial):** do PDF 8, **tabelas progressivas de 2026** (Lei 11.482/2007, art. 1º, não baixada), **IN RFB 1.585/2015**, **INs RFB 2.043/2021, 2.181/2024 e 2.060/2021** (fim da DIRF), **IN SRF 208/2002** (arts. 35 e 36) e a IN anual da **obrigatoriedade da DIRPF** (exercício de 2025); dos PDFs 6 e 7, **IN SRF 208/2002** (PDF 6, p. 5, 7 e 9–11), **IN SRF 81/2001** (PDF 6, p. 17–19), **IN SRF 599/2005** (PDF 7, p. 22 e 24), **IN RFB 1.645/2016** (PDF 7, p. 10, 13, 28–30 e 34–35), **MP 2.158-35/2001** (arts. 63, § 2º, e 65, PDF 7, p. 38–39), *Perguntas e Respostas* da RFB sobre dividendos no Simples (PDF 7, p. 19), pareceres PGFN/Cosit e ementas/súmulas do STJ citados.
+> **Só pelo PDF (sem conferência direta na fonte oficial)** (as tabelas progressivas de 2026 foram conferidas no Planalto em 13/12/2026): do PDF 8, **IN RFB 1.585/2015**, **INs RFB 2.043/2021, 2.181/2024 e 2.060/2021** (fim da DIRF), **IN SRF 208/2002** (arts. 35 e 36) e a IN anual da **obrigatoriedade da DIRPF** (exercício de 2025); dos PDFs 6 e 7, **IN SRF 208/2002** (PDF 6, p. 5, 7 e 9–11), **IN SRF 81/2001** (PDF 6, p. 17–19), **IN SRF 599/2005** (PDF 7, p. 22 e 24), **IN RFB 1.645/2016** (PDF 7, p. 10, 13, 28–30 e 34–35; o art. 4º foi conferido em 13/12/2026, só pela compilação da LegisWeb), **MP 2.158-35/2001** (arts. 63, § 2º, e 65, PDF 7, p. 38–39), *Perguntas e Respostas* da RFB sobre dividendos no Simples (PDF 7, p. 19), pareceres PGFN/Cosit e ementas/súmulas do STJ citados.
 
 > [!example]- Cobrado em prova
 > - **FGV 2023, RFB — Auditor-Fiscal (Q35):** alienação de criptomoedas por R$ 30.000,00 no mês, abaixo do limite mensal de R$ 35.000,00 para bens e direitos de pequeno valor → ganho de capital **isento** (certa, A; erradas somam errado o limite ou negam o FG) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q35]], lupa em [[#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]].
@@ -2551,8 +2551,17 @@ Tabela anual (p. 4 e 38):
 | 45.012,61 a 55.976,16 | 22,5% | 8.105,85 |
 | acima de 55.976,16 | 27,5% | 10.904,66 |
 
-> [!warning]- Pendência: tabelas só pelo PDF
-> As faixas acima são as do PDF (p. 3–4). A tabela vigente fica na Lei 11.482/2007, art. 1º (o RIR/2018, art. 122, só traz as tabelas até 2015 e a Lei 9.250, art. 3º, a original de 1996). A Lei 11.482 não foi baixada do Planalto: conferir antes de usar os números como lastro. O próprio PDF avisa que não é preciso decorar os valores (p. 4).
+> [!quote]- Texto literal: Lei 11.482/2007, art. 1º, XII e parágrafo único (redação da Lei 15.191/2025; Planalto, 13/12/2026)
+> Art. 1º (...) XII - a partir do mês de maio do ano-calendário de 2025: (Redação dada pela Lei nº 15.191, de 2025)
+> Tabela Progressiva Mensal — Base de cálculo (R$) | Alíquota (%) | Parcela a deduzir do IR (R$):
+> Até 2.428,80 | 0 | 0
+> De 2.428,81 até 2.826,65 | 7,5 | 182,16
+> De 2.826,66 até 3.751,05 | 15 | 394,16
+> De 3.751,06 até 4.664,68 | 22,5 | 675,49
+> Acima de 4.664,68 | 27,5 | 908,73
+> Parágrafo único. O imposto de renda anual devido incidente sobre os rendimentos de que trata o caput deste artigo será calculado de acordo com tabela progressiva anual correspondente à soma das tabelas progressivas mensais vigentes nos meses de cada ano-calendário.
+>
+> A mesma tabela mensal está no Anexo II da IN RFB 1.500/2014, inciso X, na redação da IN RFB 2.299/2025 (DOU de 18/12/2025). A **tabela anual** não tem números na lei: sai do parágrafo único. Como a tabela mensal é a mesma nos 12 meses de 2026, as faixas anuais são 12 × as mensais (29.145,60; 33.919,80; 45.012,60; 55.976,16) e as parcelas a deduzir, recalculadas por elas, dão 2.185,92; 4.729,91; 8.105,85 e 10.904,66, como na tabela acima (conta conferida em 13/12/2026).
 
 - **O que sofre retenção por antecipação (p. 12–14):** em síntese, os rendimentos do **trabalho assalariado pagos por PF ou PJ** e os **demais rendimentos pagos por PJ a PF** (rol do art. 22 da IN RFB 1.500/2014: trabalho sem vínculo, aposentadorias, aluguéis e *royalties* pagos por PJ, pró-labore, multas por rescisão, salário-educação, 10% do transporte de carga e 60% do de passageiros, 10% dos garimpeiros etc.). A fonte pagadora é a PF ou PJ que paga ou credita. O imposto mensal é calculado sobre os rendimentos **efetivamente recebidos no mês** (IN 1.500, art. 65, § 1º). ⚠️ Auxílio-creche e pré-escolar até **5 anos** e reembolso-babá: retenção dispensada (IN 1.500, art. 62, p. 15).
 - **Deduções da base mensal (Lei 9.250, art. 4º, p. 15–17):** pensão alimentícia judicial ou por escritura; **R$ 189,59 por dependente** (desde abril/2015); previdência oficial; previdência privada e FAPI de quem tem vínculo empregatício ou é administrador; previdência complementar do servidor (CF, art. 40, § 15, ex.: Funpresp); **parcela isenta de R$ 1.903,98** dos aposentados e pensionistas a partir do mês em que completam **65 anos**.
@@ -2925,6 +2934,19 @@ Tabelas de redução (Lei 9.250, arts. 3º-A e 11-A; p. 44 e 46):
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: isenções indenizatórias e lucros e dividendos pós-Lei 15.270/2025 (RIR/2018, art. 35, III e § 8º; Lei 9.249/1995, art. 10)]]: a outra metade da Lei 15.270/2025, que compensa esta redução tributando dividendos e altas rendas.
+
+> [!quote]- Texto literal: Lei 9.250/1995, arts. 3º-A e 11-A (incluídos pela Lei 15.270/2025; Planalto, 13/12/2026)
+> Art. 3º-A. A partir do mês de janeiro do ano-calendário de 2026, será concedida redução do imposto sobre os rendimentos tributáveis sujeitos à incidência mensal do Imposto sobre a Renda das Pessoas Físicas, de acordo com a seguinte tabela:
+> Tabela de redução do imposto mensal — até R$ 5.000,00: até R$ 312,89 (de modo que o imposto devido seja zero); de R$ 5.000,01 até R$ 7.350,00: R$ 978,62 - (0,133145 x rendimentos tributáveis sujeitos à incidência mensal) (de modo que a redução do imposto seja decrescente linearmente até zerar para rendimentos a partir de R$ 7.350,00).
+> § 1º O valor da redução de que trata o caput deste artigo fica limitado ao valor do imposto determinado de acordo com a tabela progressiva mensal e com o disposto no art. 4º desta Lei.
+> § 2º Os contribuintes que tiverem rendimentos tributáveis sujeitos à incidência mensal superior a R$ 7.350,00 (sete mil, trezentos e cinquenta reais) não terão redução no imposto devido.
+> § 3º A redução do imposto de que trata este artigo também será aplicada no cálculo do imposto cobrado exclusivamente na fonte no pagamento do décimo terceiro salário a que se refere o inciso VIII do caput do art. 7º da Constituição Federal.
+>
+> Art. 11-A. A partir do exercício de 2027, ano-calendário de 2026, será concedida redução do Imposto sobre a Renda das Pessoas Físicas anual, apurado sobre os rendimentos tributáveis sujeitos ao ajuste anual, de acordo com a seguinte tabela:
+> Tabela de redução do ajuste anual — até R$ 60.000,00: até R$ 2.694,15 (de modo que o imposto devido seja zero); de R$ 60.000,01 até R$ 88.200,00: R$ 8.429,73 - (0,095575 x rendimentos tributáveis sujeitos ao ajuste anual) (de modo que a redução do imposto seja decrescente linearmente até zerar para rendimentos a partir de R$ 88.200,00).
+> § 1º O valor da redução de que trata o caput deste artigo fica limitado ao valor do imposto de renda anual calculado de acordo com a tabela progressiva anual vigente no ano-calendário.
+> § 2º Os contribuintes que tiverem rendimentos tributáveis sujeitos ao ajuste anual superiores a R$ 88.200,00 (oitenta e oito mil e duzentos reais) não terão redução no imposto devido.
+
 
 ### IRPF: tributação exclusiva na fonte — 13º, PLR, aplicações, prêmios, JCP e não residentes (Lei 9.250/1995, art. 3º-A, § 3º; IN SRF 208/2002, arts. 35 e 36)
 - [ ] status [dom:: 0] [peso:: 2]
