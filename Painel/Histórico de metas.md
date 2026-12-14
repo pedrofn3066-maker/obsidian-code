@@ -1,6 +1,6 @@
 ---
 tipo: historico-metas
-gerado_em: 2026-12-04
+gerado_em: 2026-12-13
 ---
 # Histórico de metas
 
@@ -8,8 +8,9 @@ Uma linha por semana: a meta que o [[Fechamento da semana]] gravou e o que foi f
 
 | Semana | Situação | Meta de questões | Feitas | % da meta | Acerto | Meta de headings novos | Headings de 1º treino | Dias com estudo | Simulado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 30/11 a 06/12 | em andamento | 960 | 479 | 50% | 84% | 31 | 20 | 5 | — |
+| 30/11 a 06/12 | fechada | 960 | 643 | 67% | 83% | 31 | 31 | 7 | — |
 | 23/11 a 29/11 | fechada | 855 | 1092 | 128% | 80% | 38 | 101 | 7 | 63 |
+| 16/11 a 22/11 | fechada | 645 | 1159 | 180% | 77% | 42 | 174 | 7 | — |
 
 > [!info]- De onde vêm os números
 > - **Meta**: `meta_semana` do fechamento daquela semana (existe desde 14/11/2026).
@@ -25,8 +26,29 @@ Metas guardadas (lidas na próxima regeração; o fechamento só guarda a semana
 ```json
 {
  "versao": 1,
- "gerado_em": "2026-12-04",
+ "gerado_em": "2026-12-13",
  "metas": [
+  {
+   "semana": "2026-11-16",
+   "gerado_em": "2026-11-15",
+   "questoes": 645,
+   "novos": 42,
+   "blocos": {
+    "Cont. Avançada e de Custos": 125,
+    "Direito Tributário": 125,
+    "Legislação Tributária": 185,
+    "Finanças Públicas": 5,
+    "Fluência de Dados": 60,
+    "Mat. Fin./Estat./RLM": 20,
+    "Const./Adm./Civil/Penal": 40,
+    "Língua Portuguesa": 5,
+    "Adm. e Governança": 15,
+    "Economia": 15,
+    "Cont. Geral e Pública": 10,
+    "Direito Financeiro": 10,
+    "Auditoria": 30
+   }
+  },
   {
    "semana": "2026-11-23",
    "gerado_em": "2026-11-22",
@@ -67,6 +89,31 @@ Metas guardadas (lidas na próxima regeração; o fechamento só guarda a semana
     "Cont. Geral e Pública": 15,
     "Direito Financeiro": 15,
     "Auditoria": 45
+   }
+  },
+  {
+   "semana": "2026-12-14",
+   "gerado_em": "2026-12-13",
+   "questoes": 900,
+   "novos": 41,
+   "blocos": {
+    "Adm. e Governança": 45,
+    "Auditoria": 30,
+    "Cont. Geral e Pública": 85,
+    "Const./Adm./Civil/Penal": 55,
+    "Direito Financeiro": 0,
+    "Mat. Fin./Estat./RLM": 45,
+    "Língua Inglesa": 50,
+    "Língua Portuguesa": 20,
+    "Economia": 10,
+    "Finanças Públicas": 20,
+    "Comércio Internacional": 85,
+    "Cont. Avançada e de Custos": 0,
+    "Direito Previdenciário": 70,
+    "Direito Tributário": 85,
+    "Fluência de Dados": 85,
+    "Legislação Aduaneira": 85,
+    "Legislação Tributária Federal": 130
    }
   }
  ]
