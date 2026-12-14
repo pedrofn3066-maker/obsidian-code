@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-14
+situacao: acertou depois
+volta_em: 2026-12-16
 erros_heading: 7
 ---
 # entrega imediata sem obrigação futura dispensa o termo em qualquer valor

@@ -17,6 +17,11 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 14/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** IPVA compete ao Estado do domicílio do proprietário (herdeira), não do falecido (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+
 > [!calendar]- 📅 13/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
 >   * **Assunto:** PNCP é condição de eficácia; 10 dias úteis na contratação direta (lote R1 da /revisao S1).

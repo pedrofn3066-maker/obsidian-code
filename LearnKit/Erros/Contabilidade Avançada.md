@@ -1,6 +1,6 @@
 # Erros · Contabilidade Avançada
 
-Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-181197321
 T | 12/11 08:35 · dividendo de participação avaliada pelo custo: até seis meses da compra, abate o investimento |
@@ -302,6 +302,7 @@ O | (C) compensado com a provisão da ação no passivo, porque os dois se refer
 O | (D) no grupo de investimentos, porque o valor está aplicado em conta judicial remunerada. |
 I | Você marcou A; gabarito E. Causa: exceção. Depósito judicial **não é sempre longo prazo**: segue a pergunta quando o dinheiro volta?. Com previsão fundamentada de levantamento em até 12 meses (sentença definitiva, levantamento em março), é **ativo circulante**; sem prazo ou com prazo maior (regra das ações em curso), é **ARLP**. **(A)** transformou o caso típico (ação sem fim previsto, do lote anterior) em regra absoluta. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6516` e 6517. [[P2 - Contabilidade Avançada e de Custos#Depósitos Judiciais e Bloqueios Judiciais (BACENJUD)]] |
 
+^learnkit-551576472
 T | 12/12 19:18 · constitui pelo excesso do dividendo sobre o realizado |
 MCQ | O lucro líquido da Cia. Zeta foi R$ 1.000, dos quais R$ 600 vieram de equivalência patrimonial positiva. O dividendo obrigatório é de R$ 500. A reserva de lucros a realizar pode ser constituída em: |
 A | (C) R$ 100. |
@@ -311,6 +312,7 @@ O | (D) R$ 500. |
 O | (E) R$ 400. |
 I | Você marcou A; gabarito C. Causa: não sabia. A RLR existe para não pagar dividendo com lucro que ainda não virou caixa. Lucro realizado = 1.000 − 600 (equivalência) = R$ 400. O dividendo obrigatório (500) passa do realizado (400): a reserva constitui pelo excesso, 500 − 400 = **R$ 100**. **(A)** valeria se o realizado cobrisse o dividendo. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4408-4420`. [[P2 - Contabilidade Avançada e de Custos#Reserva de Lucros a Realizar (RLR)]] |
 
+^learnkit-433263370
 T | 12/12 19:18 · Clientes líquido = saldo a receber − PECLD |
 MCQ | A Cia. Gama vendeu a prazo R$ 500 mil no ano e recebeu metade. A perda esperada é de 4% sobre o saldo a receber. No balanço, Clientes (líquido) aparece por: |
 A | (B) R$ 240.000. |
@@ -320,6 +322,7 @@ O | (D) R$ 480.000. |
 O | (E) R$ 500.000. |
 I | Você marcou D; gabarito B. Causa: não sabia. Clientes só guarda o que **ainda falta receber**: metade de 500 mil = R$ 250.000. Sobre esse saldo, a PECLD de 4% = R$ 10.000 é retificadora do ativo, então Clientes líquido = 250.000 − 10.000 = **R$ 240.000**. **(D)** aplicou os 4% sobre as vendas inteiras (500 mil − 20 mil), esquecendo que a metade recebida já virou caixa. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2527`. [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] |
 
+^learnkit-966197648
 T | 12/12 19:18 · juros da aplicação são receita todo mês |
 MCQ | Em 01/03/X1, a Cia. Épsilon aplicou R$ 50 mil, com resgate em 31/12/X3 e juros incorporados todo mês. Em 31/12/X1, a aplicação e os juros ficam: |
 A | (C) no realizável a longo prazo, com receita financeira todo mês. |
@@ -329,6 +332,7 @@ O | (D) em investimentos, sem receita até o resgate. |
 O | (E) no realizável a longo prazo, com receita só no resgate. |
 I | Você marcou E; gabarito C. Causa: desatenção. O grupo você acertou: resgate depois do fim do exercício seguinte vai para o **ARLP**. O erro foi o momento: pela competência, a receita é reconhecida no fato gerador, independentemente do recebimento. Como os juros incorporam todo mês, a receita financeira também entra todo mês. **(E)** usa a régua de caixa (receita no resgate). Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2466, 6304, 731`. [[P2 - Contabilidade Avançada e de Custos#- Ativo Realizável a Longo Prazo - ARLP;]] |
 
+^learnkit-812501750
 T | 12/12 19:18 · pode faltar melhoria, nunca fundamental |
 MCQ | Em determinadas circunstâncias, pode ser útil uma informação que é: |
 A | (A) relevante e fidedigna, mas não verificável. |
@@ -338,6 +342,7 @@ O | (D) tempestiva, mas não completa. |
 O | (E) compreensível, mas não neutra. |
 I | Você marcou C; gabarito A. Causa: não sabia. As **fundamentais** (relevância e representação fidedigna) decidem **se** a informação entra: sem as duas, a informação é inútil. As **de melhoria** (comparabilidade, verificabilidade, tempestividade, compreensibilidade) só aumentam a utilidade. Logo pode faltar uma de melhoria (A), nunca uma fundamental. **(C)** tira a fidedignidade; **(D)** e **(E)** também, porque completa e neutra são atributos dela. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:341`. [[P2 - Contabilidade Avançada e de Custos#Capítulo 2: Características Qualitativas de Informações Financeiras Úteis]] |
 
+^learnkit-402391895
 T | 12/12 19:18 · não mostra o valor da entidade |
 MCQ | Sobre os relatórios financeiros para fins gerais, é correto afirmar que: |
 A | (D) não mostram o valor da entidade, mas ajudam os usuários a estimá-lo. |
@@ -347,6 +352,7 @@ O | (C) baseiam-se em representações exatas. |
 O | (E) destinam-se prioritariamente aos órgãos reguladores e ao fisco. |
 I | Você marcou A; gabarito D. Causa: não sabia. O relatório para fins gerais não mede o valor da entidade: dá dados para o **usuário estimar** esse valor com as expectativas dele. Também não é completo (o investidor busca outras fontes) nem exato (usa estimativas e julgamentos). **(A)** é justamente o que a norma nega. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:291-293`. [[P2 - Contabilidade Avançada e de Custos#Capítulo 1: Objetivo do Relatório Financeiro para Fins Gerais]] |
 
+^learnkit-661474774
 T | 12/12 19:49 · constituição debita despesa; baixa debita PECLD |
 MCQ | Na constituição da perda estimada com créditos de liquidação duvidosa, a entidade registra: |
 A | (B) D Despesa com PECLD (resultado) / C PECLD (retificadora do ativo). |
@@ -356,6 +362,7 @@ O | (D) D Clientes / C PECLD. |
 O | (E) nenhum lançamento até a inadimplência acontecer. |
 I | Você marcou A; gabarito B. Causa: não sabia. São três momentos. **Constituição:** a perda estimada entra no resultado, D Despesa / C PECLD. **Baixa** do título incobrável: D PECLD / C Clientes, que é o lançamento da (A). **Reversão** do saldo que sobrou: D PECLD / C outras receitas. Você marcou a baixa no lugar da constituição: a despesa já foi reconhecida na constituição, e a baixa só usa a PECLD. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2513-2522`. [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] |
 
+^learnkit-222346897
 T | 12/12 19:49 · corrigir para competência devolve o aluguel futuro ao ativo |
 MCQ | Em 01/01/X1, a Cia. Teta pagou à vista o aluguel de 3 anos. No regime de caixa, lançou tudo como despesa. Ao corrigir o balanço de 31/12/X1 para o regime de competência: |
 A | (A) o ativo e o PL aumentam. |

@@ -1,6 +1,6 @@
 # Erros · Fluência de Dados CD
 
-Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-673469134
 T | 21/09 22:12 · Ferramenta de BI para análise em tempo real |
@@ -135,6 +135,7 @@ O | (C) classificação, para agrupar processos por conteúdo sem categorias pre
 O | (D) regras de associação, para achar crimes cometidos em conjunto, com o objetivo de prever o resultado de um julgamento. |
 I | Você marcou D; gabarito E. Causa: desatenção. Regras de associação descobrem relações frequentes entre itens (crimes que andam juntos) e são tarefa não supervisionada: não preveem o resultado de um caso. **(D)** começa certa e estraga no fim, com o objetivo de **prever** o julgamento. **(E)** é a certa: clusterização forma grupos por similaridade, sem rótulos prévios, e revela relações novas. (C) erra porque classificação exige categorias predefinidas (rótulo). Fonte: `MATERIAS/P2 - Fluência de Dados CD.md:697` e `:565` · Questoes/Cadernos 108835908:Q146 (FCC MPE-PI 2025). [[P2 - Fluência de Dados CD#Regras de Associação: Apriori e FP-Growth]] |
 
+^learnkit-575047219
 T | 13/12 18:31 · estratificado preserva a proporção das classes |
 MCQ | Uma equipe de ciência de dados da Receita vai avaliar um modelo de classificação de contribuintes de alto risco usando validação cruzada com *k* conjuntos (*k-fold*). Uma característica desse método é que ele |
 A | (A) em sua versão estratificada, mantém em cada subconjunto, mutuamente exclusivo, a proporção de exemplos de cada classe. |

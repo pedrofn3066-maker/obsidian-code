@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "R2"
-situacao: ainda errando
-volta_em: 2026-12-14
+situacao: acertou depois
+volta_em: 2026-12-16
 erros_heading: 7
 ---
 # PNCP é condição de eficácia; 20 dias úteis licitação, 10 contratação direta

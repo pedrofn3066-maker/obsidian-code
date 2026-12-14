@@ -1,7 +1,8 @@
 # Erros · Legislação Tributária Federal
 
-Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
+^learnkit-481244953
 T | 07/12 11:28 · oficina = até 5 operários e até 5 kW; 60% é do inciso V |
 MCQ | Uma confecção que trabalha por encomenda direta do consumidor tem 8 operários e máquinas de 4 kW. Assinale a afirmativa **correta**. |
 A | (B) Há industrialização, porque o estabelecimento, com mais de 5 operários, não é oficina para o RIPI. |
@@ -11,6 +12,7 @@ O | (D) Há industrialização apenas se a mão de obra passar de 60% do valor d
 O | (E) Não há industrialização, porque confecção de vestuário nunca é industrialização. |
 I | Você marcou D; gabarito B. Causa: não sabia. A confecção de vestuário por encomenda direta só fica fora do IPI se feita em oficina: no máximo 5 operários e, com força motriz, até 5 kW, as duas condições juntas. Com 8 operários não é oficina, logo industrializa. **(D)** trouxe os 60% do trabalho profissional preponderante, que é requisito do inciso V (preparo de qualquer produto), não do IV (vestuário). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:381` · PDF (2. IPI – Parte 1, p. 24). [[P2 - Legislação Tributária Federal#IPI: exclusões do conceito de industrialização (RIPI, arts. 5º e 7º)]] |
 
+^learnkit-896213432
 T | 07/12 11:55 · qualquer produto por encomenda: além da oficina, mão de obra de pelo menos 60% |
 MCQ | Uma marcenaria faz móveis por encomenda direta do consumidor, com 3 operários e máquinas de 3 kW. A mão de obra corresponde a 40% do valor do produto. Assinale a afirmativa **correta**. |
 A | (D) Há industrialização, porque falta o trabalho profissional preponderante (60% do valor). |
@@ -48,15 +50,6 @@ O | (B) nascem no embarque, sob condição suspensiva. |
 O | (C) nascem na entrega do produto ao comprador, de forma definitiva. |
 O | (E) nascem na contratação, sob condição suspensiva, e se aperfeiçoam com a entrega. |
 I | Você marcou E; gabarito D. Causa: não sabia. Os efeitos já nascem na contratação e caem se o pagamento não vier: é condição resolutória (desfaz o que já valia), não suspensiva (que impediria de valer). Aperfeiçoam-se com o recebimento integral, não com a entrega. **(E)** troca as duas coisas. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:208` · RIPI, art. 19, § 2º. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
-
-T | 09/12 12:33 · FII: rendimentos distribuídos isentos para a pessoa física; ganho na venda das cotas tributado |
-MCQ | Carla, pessoa física, tem cotas de FII negociadas exclusivamente em bolsa e atende aos requisitos legais de cotista. No ano, recebeu rendimentos do fundo e vendeu parte das cotas com lucro. Sobre o imposto de renda, é correto afirmar que |
-A | (A) os rendimentos distribuídos são isentos, mas o ganho na venda das cotas é tributado. |
-O | (B) os rendimentos e o ganho na venda são isentos. |
-O | (C) os rendimentos são tributados, e o ganho na venda é isento até R$ 20.000,00 no mês. |
-O | (D) os rendimentos e o ganho na venda são isentos, se o fundo tiver ao menos 50 cotistas. |
-O | (E) só os rendimentos acima de R$ 35.000,00 no mês são tributados. |
-I | Você marcou C; gabarito A. No FII é o contrário do que **(C)** diz: os rendimentos distribuídos são isentos para a pessoa física (Lei 11.033/2004, art. 3º, III), e o ganho na alienação das cotas continua tributado. Os R$ 20 mil mensais valem para ações à vista em bolsa e ouro, não para cotas de FII. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1944` · Lei 11.033/2004, art. 3º, III. [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |
 
 ^learnkit-130253026
 T | 09/12 16:54 · só optam o comerciante que vende bens de produção a industriais ou revendedores e a cooperativa de venda em comum de bens de produção |
@@ -108,6 +101,7 @@ O | (D) só é equiparada a estabelecimento industrial se as vendas por atacado 
 O | (E) só é equiparada a estabelecimento industrial se adquirir os produtos de estabelecimento importador. |
 I | Você marcou A; gabarito C. Causa: chute. Em alguns produtos a lei leva o IPI até o atacado, mesmo sem industrialização: é a equiparação por produto. Joias, pérolas, pedras e metais preciosos (posições 71.01 a 71.16) entram para qualquer atacadista, sem exigir que compre de industrial da mesma firma. A A aplica a regra geral (comerciante não é contribuinte) e ignora a exceção do inciso VI. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:687 · RIPI, art. 9º, VI. [[P2 - Legislação Tributária Federal#IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)]] |
 
+^learnkit-338832085
 T | 12/12 11:58 · IPI da indústria optante vai no DAS, pela alíquota efetiva do Anexo II |
 MCQ | A Indústria Gama fabrica móveis e é optante pelo Simples Nacional. Quanto ao IPI, ela: |
 A | (E) recolhe o IPI no documento único, pela alíquota efetiva da faixa de receita bruta, com a repartição do Anexo II da LC 123/2006. |
@@ -117,6 +111,7 @@ O | (C) recolhe no DAS o IPI junto com o IRPJ, o II e o IOF. |
 O | (D) recolhe o IPI pelo Anexo I da LC 123/2006, como as empresas do comércio. |
 I | Você marcou B; gabarito E. O IPI é um dos tributos unificados no DAS do Simples Nacional: a indústria optante não aplica a alíquota da TIPI, paga pela alíquota efetiva da faixa de receita bruta, e a parcela do IPI sai da repartição do Anexo II (indústria). É uma das "outras modalidades de cálculo" que o parágrafo único do art. 189 admite. A B descreve o regime normal; o recolhimento à parte, fora do DAS, vale para II, IE, IOF e ITR, não para o IPI. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:1007 · RIPI, art. 189, p. u.; LC 123/2006, art. 13 (PDF IPI Parte 1, p. 19–20). [[P2 - Legislação Tributária Federal#IPI: cálculo, alíquota ad valorem e específica (RIPI, art. 189)]] |
 
+^learnkit-340674064
 T | 12/12 11:58 · alíquota maior para o supérfluo é seletividade, não progressividade; saldo credor não se perde |
 MCQ | Analise as afirmativas.
 I. O IPI será seletivo em função da essencialidade do produto.
@@ -130,24 +125,7 @@ O | (D) II e III, apenas. |
 O | (E) III, apenas. |
 I | Você marcou E; gabarito C. Graduar a alíquota pela essencialidade do produto (mais para o supérfluo, menos para o essencial) é a **seletividade**, e para o IPI ela é obrigatória (será seletivo). Progressividade é alíquota que sobe com a base de cálculo (IR, por exemplo), por isso a III está errada e a I está certa. A II erra porque o saldo credor de um período transfere-se para os períodos seguintes. Você marcou E (só a III): trocou seletividade por progressividade e desconfiou da I, que é a cópia do texto. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:120 e 122 · CF, art. 153, § 3º, I e II; CTN, arts. 48 e 49, p. u. (PDF IPI Parte 1, p. 8–11). [[P2 - Legislação Tributária Federal#IPI: seletividade e não cumulatividade]] |
 
-T | 12/12 12:15 · FII: rendimento distribuído isento; ganho na venda das cotas tributado |
-MCQ | Uma pessoa física é cotista de um FII cujas cotas são negociadas exclusivamente em bolsa, e os requisitos legais estão cumpridos. Assinale a afirmativa correta. |
-A | (E) Os rendimentos distribuídos são isentos, mas o ganho na alienação das cotas é tributado. |
-O | (A) Os rendimentos distribuídos e o ganho na venda das cotas são isentos. |
-O | (B) Os rendimentos distribuídos são tributados a 20%, e o ganho na venda das cotas é isento. |
-O | (C) Os rendimentos e o ganho são tributados a 15%. |
-O | (D) A isenção dos rendimentos não exige número mínimo de cotistas. |
-I | Você marcou C; gabarito E. Causa: chute. No FII são dois fluxos com tratamentos diferentes: o rendimento distribuído (o "aluguel" que o fundo repassa) é isento para a pessoa física, desde que as cotas sejam negociadas só em bolsa ou balcão organizado e haja pelo menos 100 cotistas; o ganho na venda das cotas continua tributado (20%). A C tributa os dois. É a segunda vez que esse conceito cai (09/12). Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:1944 · Lei 11.033/2004, art. 3º, III e § 1º; RIR/2018, art. 35, V, d (PDF 7, p. 20–21). [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |
-
-T | 13/12 16:30 · FII: rendimento isento, ganho na venda das cotas tributado |
-MCQ | (estilo FGV) Joana, pessoa física, detém cotas de um FII negociadas exclusivamente em bolsa e cumpre os requisitos legais da isenção. No ano, recebeu rendimentos mensais distribuídos pelo fundo e vendeu parte das cotas com lucro. Assinale a afirmativa correta. |
-A | (D) Os rendimentos distribuídos são isentos; o ganho na alienação das cotas continua tributado. |
-O | (A) Rendimentos e ganho na venda das cotas são isentos. |
-O | (B) Rendimentos e ganho na venda das cotas são tributados. |
-O | (C) Os rendimentos são tributados; o ganho na venda é isento até R$ 20.000,00 de alienações no mês. |
-O | (E) Os rendimentos são isentos mesmo que as cotas não sejam negociadas em bolsa ou balcão organizado. |
-I | Você marcou C; gabarito D. Causa: desatenção. No FII a isenção é só do rendimento distribuído (cotas negociadas exclusivamente em bolsa ou balcão organizado, com os requisitos de cotistas). O ganho na alienação das cotas continua tributado. A C inverteu os dois lados e trouxe o limite de R$ 20 mil, que é das ações no mercado à vista e do ouro, não do FII. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:1944 (Lei 11.033/2004, art. 3º, III; RIR/2018, art. 35, V, d). [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |
-
+^learnkit-856192933
 T | 13/12 18:02 · sindicato e condomínio não pagam PIS-faturamento |
 MCQ | Avalie se os entes abaixo são (S) ou não são (N) contribuintes da Contribuição para o PIS/Pasep **incidente sobre a receita ou o faturamento**, ao exercerem suas atividades típicas: 1. Serviço Social do Comércio (Sesc). 2. Sindicato dos Trabalhadores Metalúrgicos do Município Ômega. 3. Condomínio de um edifício residencial. A classificação correta é |
 A | (E) 1 – N; 2 – N; 3 – N. |

@@ -1,6 +1,6 @@
 # Erros · Direito Constitucional
 
-Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-930092051
 T | 23/10 · Mutação constitucional |
@@ -204,12 +204,3 @@ O | (B) II e III. |
 O | (C) I e III. |
 O | (E) II. |
 I | Você marcou E; gabarito D. Causa: não sabia. O objeto foi invertido: a ADI alcança lei federal ou estadual, e a ADC só lei federal. Por isso I está certa e II errada. III erra duas vezes: o quórum é maioria absoluta e só é exigido para declarar a inconstitucionalidade. Fonte: `MATERIAS/P1 - Direito Constitucional.md:4044` · CF, art. 102, I, a, e art. 97 (Planalto). [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
-
-T | 13/12 18:31 · ciência da irregularidade vai ao Tribunal de Contas, não ao Judiciário |
-MCQ | Numa auditoria interna sobre a execução de emendas parlamentares individuais destinadas à saúde, a controladoria do Estado Alfa encontrou falhas nos controles da liquidação da despesa e recomendações antigas que não tinham sido atendidas. À luz da Constituição Federal, o sistema de controle interno |
-A | (D) tem entre suas finalidades avaliar o cumprimento das metas do plano plurianual e a execução dos programas de governo, comprovar a legalidade e avaliar os resultados da gestão. |
-O | (A) deve atuar só de modo preventivo, sendo-lhe vedado manifestar-se sobre atos já consumados. |
-O | (B) apoia o controle externo e, ao tomar conhecimento de irregularidade, deve dar ciência dela ao Poder Judiciário, sob pena de responsabilidade solidária. |
-O | (C) julga as contas dos responsáveis por bens e valores públicos e aplica as sanções cabíveis. |
-O | (E) substitui o controle externo na análise técnica das prestações de contas das emendas de execução obrigatória. |
-I | Você marcou B; gabarito D. Causa: chute. O controle interno apoia o controle externo, e quem toma conhecimento de irregularidade dá ciência ao Tribunal de Contas, sob pena de responsabilidade solidária. **(B)** começa certa (apoiar o controle externo) e troca o destinatário: Tribunal de Contas → Poder Judiciário. **(D)** repete as finalidades do art. 74: metas do PPA, execução dos programas, legalidade e resultados da gestão. Fonte: `MATERIAS/P1 - Direito Constitucional.md:4552` e `:4556` · CF, art. 74, I, II, IV e § 1º. [[P1 - Direito Constitucional#- Sistema de Controle Interno (art. 74 da CF/1988)]] |

@@ -1,6 +1,6 @@
 # Erros · Fluência de Dados BD
 
-Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-301736010
 T | 22/10 · Recuperação: paginação de sombra |
@@ -95,6 +95,7 @@ O | (C) a abstração de dados esconde dos programas os detalhes de armazenament
 O | (E) as transações funcionam como unidades lógicas de trabalho que preservam a consistência no acesso multiusuário. |
 I | Você marcou B; gabarito D. Causa: chute. O enunciado pede o que é próprio do processamento de arquivos: lá a estrutura fica embutida nos programas, e incluir um campo no arquivo obriga a alterar a aplicação. A B descreve o banco de dados: quem garante o controle de concorrência é o SGBD, que nem existe no processamento de arquivos. A, C e E também são características do banco de dados (independência, abstração, transações). Fonte: MATERIAS/P2 - Fluência de Dados BD.md:89-91 e 99. [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] |
 
+^learnkit-881041852
 T | 13/12 18:31 · cliente instala VM e SO = IaaS, não PaaS |
 MCQ | A Secretaria de Fazenda do Estado Alfa migrou seu sistema de processos administrativos do datacenter próprio para um provedor de nuvem. Depois da migração, a equipe de TI deixou de cuidar de servidores físicos, armazenamento, rede, energia e refrigeração. Continuou responsável, porém, por criar as máquinas virtuais, instalar e atualizar os sistemas operacionais, configurar o software e gerenciar as permissões de usuários. O modelo de serviço contratado foi |
 A | (D) IaaS (Infrastructure as a Service). |

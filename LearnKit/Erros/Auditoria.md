@@ -1,6 +1,6 @@
 # Erros · Auditoria
 
-Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-702666846
 T | 29/09 · Não obteve evidência, efeitos generalizados e sem renúncia: abstenção (NBC TA 705, item 13) |
@@ -90,16 +90,3 @@ O | (C) Na reconstituição do saldo da conta Caixa, excluem-se os valores de ch
 O | (D) Se, após a reconstituição do saldo da conta Caixa, ainda resultar saldo credor, presume-se que o valor tem origem em receitas omitidas e não tributadas. |
 O | (E) A manutenção de passivo fictício e a existência de ativo oculto podem decorrer de um saldo credor de caixa que a empresa tenta evitar ou encobrir. |
 I | Você marcou C; gabarito B. O saldo credor de caixa decorre da omissão de recebimentos (vendas à vista não escrituradas), enquanto os pagamentos continuam sendo lançados. Omitir o registro de pagamentos a fornecedores deixa de creditar o Caixa, mantendo o saldo devedor/superavaliado — nunca credor (por isso a B é a incorreta). A C está correta: na reconstituição do Caixa, excluem-se valores de cheques destinados a suprir a conta que foram compensados por depósitos bancários. Fonte: MATERIAS/P1 - Auditoria.md:909,932,940. [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] |
-
-T | 13/12 18:02 · empréstimos e estoques são contas patrimoniais |
-MCQ | A equipe que audita as demonstrações da Cia. Gama está montando o programa de trabalho para as **contas de resultado**. Foram propostos os objetivos:
-I. Verificar se as obrigações de empréstimos e financiamentos foram autorizadas e se estão classificadas e descritas adequadamente.
-II. Buscar indícios de fraudes, desvios, sonegação, apropriações ou outros delitos contra o patrimônio da entidade, de propósito ou por falha nos controles.
-III. Determinar a forma correta de apresentação dos estoques.
-IV. Determinar se todas as receitas, custos e despesas atribuídos ao período estão devidamente comprovados e contabilizados. São objetivos próprios da auditoria das contas de resultado **apenas** |
-A | (D) II e IV. |
-O | (A) I e II. |
-O | (B) I, III e IV. |
-O | (C) II e III. |
-O | (E) III e IV. |
-I | Você marcou A; gabarito D. Separe pela conta, não pelo verbo: empréstimos e financiamentos (I) e estoques (III) são contas patrimoniais, com testes próprios. Nas contas de resultado o objetivo é ver se receitas, custos e despesas do período estão comprovados e contabilizados (IV), e o objetivo maior é a busca de indícios de fraude contra o patrimônio (II). **(A)** trocou o IV pelo I: o verbo "verificar" × "determinar" não decide nada. Fonte: `MATERIAS/P1 - Auditoria.md:2537` · TEC 108373792 Q7 (FCC Pref J. Guararapes 2024, adaptada). [[P1 - Auditoria#Auditoria das contas de resultado — objetivos]] |

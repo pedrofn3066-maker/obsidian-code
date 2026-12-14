@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/12
+
+> [!question]- 14/12/2026 · P2 - Direito Tributário · IPVA compete ao Estado do domicílio do proprietário (herdeira), não do falecido (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Separe ==ITCMD== de ==IPVA==: imóvel no ITCMD = Estado da ==situação do bem== (Bahia); ==IPVA== = Estado do ==domicílio do proprietário== atual (Tema 708 do STF — Minas Gerais, onde mora a herdeira), não o domicílio do falecido nem o local onde o carro estava estacionado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Imposto | Objeto | Estado competente |
+> > | --- | --- | --- |
+> > | ITCMD | Imóvel | Situação do bem (Bahia) |
+> > | ITCMD | Móvel (pós-EC 132) | Domicílio do de cujus / doador |
+> > | IPVA | Veículo automotor | Domicílio do proprietário (Tema 708 — MG) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]] — MATERIAS/P2 - Direito Tributário.md:8108-8116 · Questoes/Provas/FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais).md:1189
+
 ### 05/12
 
 > [!question]- 05/12/2026 · P2 - Direito Tributário · FPE é transferência livre e recebe 21,5% do IR e IPI; condicionada corrige spillover (análise enxuta do lote R3 da /revisao)

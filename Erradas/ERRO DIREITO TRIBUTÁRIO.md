@@ -66,6 +66,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/12
+
+> [!calendar]- 📅 14/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 14/12 04:53 · Direito Tributário · Treino de ITCMD e IPVA (competência territorial) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — IPVA compete ao Estado do domicílio do proprietário (herdeira), não do falecido
+> > Marilda Ferraz é herdeira de seu pai, João Pedro, e lhe coube, após a partilha, uma casa no litoral da Bahia e o automóvel que estava neste local. O inventário extrajudicial tramitou em Belo Horizonte, onde Marilda é residente e domiciliada. Já seu pai morava em São Paulo, quando faleceu. Assinale a opção que indica os tributos devidos e em quais Estados.
+> >
+> > (A) <mark style="background:#affad1">Imposto sobre transmissão causa mortis e doação sobre a casa, a ser recolhido na Bahia, e IPVA sobre o automóvel, a ser recolhido em Minas Gerais.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Imposto sobre transmissão causa mortis e doação sobre a casa, a ser recolhido na Bahia, e IPVA sobre o automóvel, a ser recolhido em São Paulo.</mark>
+> > (C) Imposto sobre transmissão causa mortis e doação, tanto para a casa como para o automóvel, a ser recolhido na Bahia.
+> > (D) Imposto sobre transmissão causa mortis e doação, tanto para a casa como para o automóvel, a ser recolhido em São Paulo.
+> > (E) Imposto sobre transmissão causa mortis e doação, tanto para a casa como para o automóvel, a ser recolhido em Minas Gerais.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O sujeito ativo do ==IPVA== é o Estado do <span class="g-comp">domicílio do proprietário</span> (STF, Tema 708 — RE 1.016.605). Após a partilha, a proprietária do veículo é Marilda (domiciliada em Minas Gerais), e não mais o pai falecido (que morava em São Paulo). Já o ==ITCMD== sobre imóvel pertence ao Estado da <span class="g-comp">situação do bem</span> (Bahia, CF, art. 155, § 1º, I). A letra B erra ao atribuir o IPVA a São Paulo (domicílio do de cujus, regra do ITCMD de móveis após a EC 132/2023, não do IPVA).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Imposto | Objeto | Estado competente |
+> > > | --- | --- | --- |
+> > > | ITCMD | Imóvel | Situação do bem (Bahia) |
+> > > | ITCMD | Móvel (pós-EC 132) | Domicílio do de cujus / doador |
+> > > | IPVA | Veículo automotor | Domicílio do proprietário (Tema 708 — MG) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar a regra do ITCMD de bens móveis (domicílio do de cujus — SP) com a do IPVA (domicílio da nova proprietária — MG).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:8108-8116 · Questoes/Provas/FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais).md:1189
+
 ### 05/12
 
 > [!calendar]- 📅 05/12/2026 (1 dúvida · clique para expandir)

@@ -1,17 +1,17 @@
 ---
 tipo: painel
-gerado: 14/12/2026 04:29
+gerado: 14/12/2026 04:44
 ---
 
 # Fila de revisão por tópico
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar a fila</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a></div>
 
-Gerado por `python3 PY/revisao-fila.py` em 14/12/2026 04:29. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
+Gerado por `python3 PY/revisao-fila.py` em 14/12/2026 04:44. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.
 
-**Hoje (14/12/2026):** 1 ilusão(ões) de saber · 2 tópico(s) para reler · 16 para refazer · 52 por esquecimento · 571 conceito(s) voltam hoje · 186 dominado(s) vencem.
+**Hoje (14/12/2026):** 1 ilusão(ões) de saber · 2 tópico(s) para reler · 12 para refazer · 52 por esquecimento · 566 conceito(s) voltam hoje · 186 dominado(s) vencem.
 
 ## 🎯 Ilusão de saber (errou com certeza) — vão primeiro
 
@@ -30,16 +30,12 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
-| [[P1 - Auditoria#- Testes em Áreas Específicas das Demonstrações Contábeis;]] | errou em 13/12 (0%) · correção já escrita em 13/12 — refaça questões do tópico | 21.7% | 2 |
 | [[P1 - Estatística#Probabilidade]] | errou em 13/12 (0%) · correção já escrita em 13/12 — refaça questões do tópico | 20.1% | 0 |
-| [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] | errou em 13/12 (0%) · correção já escrita em 13/12 — refaça questões do tópico | 17.4% | 4 |
 | [[P2 - Contabilidade Avançada e de Custos#- Contabilidade Básica;]] | errou em 12/12 (50%) · correção já escrita em 12/12 — refaça questões do tópico | 4.1% | 4 |
 | [[P2 - CASP#- BP]] | errou em 12/12 (50%) · correção já escrita em 12/12 — refaça questões do tópico | 4.0% | 1 |
 | [[P2 - Contabilidade Avançada e de Custos#- Contas do Patrimônio Líquido (Capital Social; Ações; Reservas...)]] | errou em 12/12 (50%) · correção já escrita em 12/12 — refaça questões do tópico | 3.6% | 3 |
 | [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] | errou em 13/12 (0%) · correção já escrita em 13/12 — refaça questões do tópico | 1.7% | — |
-| [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] | errou em 13/12 (0%) · correção já escrita em 13/12 — refaça questões do tópico | 1.5% | — |
 | [[P2 - Comércio Internacional#Novas teorias do comércio internacional: economias de escala (Krugman), comércio intraindústria/intrafirma, hipótese de Linder e concorrência monopolística]] | errou em 11/12 (33%) · correção já escrita em 11/12 — refaça questões do tópico | 0.9% | — |
-| [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] | errou em 13/12 (0%) · correção já escrita em 13/12 — refaça questões do tópico | 0.5% | — |
 | [[P2 - Direito Previdenciário#Jurisprudência do STF na seguridade: saúde, previdência e assistência]] | errou em 11/12 (67%) · correção já escrita em 11/12 — refaça questões do tópico | 1.5% | — |
 | [[P1 - Direito Empresarial#Sociedades (Código Civil, arts. 981 a 1.122)]] | errou em 17/11 (67%) · correção já escrita em 07/12 — refaça questões do tópico | 1.4% | — |
 | [[P2 - Comércio Internacional#Fundamentos do comércio internacional, Mercantilismo e Teoria das Vantagens Absolutas (Adam Smith)]] | errou em 11/12 (57%) · correção já escrita em 11/12 — refaça questões do tópico | 0.9% | — |
@@ -183,12 +179,6 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - contratação direta indevida com dolo: contratado e agente respondem solidariamente — ❌ 12/10 (drill) · ângulo sugerido: **definição**
 - dispensa por valor: obras e serviços de engenharia até R$ 100.000, demais até R$ 50.000 — ❌ 12/10 (drill) → ✅ 15/11 (FCC, definição) → ✅ 06/12 (FGV, caso prático) · ângulo sugerido: **exceção**
 
-### [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] (4)
-- contrato verbal nulo salvo pronto pagamento até o teto; instrumento dispensado em entrega imediata até 30 dias — ❌ 30/11 (FCC, exceção) → ✅ 01/12 (FCC, definição) → ❌ 11/12 (FGV, caso prático) · ângulo sugerido: **comparação**
-- nenhum remanescente aceita: negociar preço melhor, mesmo acima do adjudicatário — ❌ 11/12 (FGV, exceção) · ângulo sugerido: **definição**
-- divulgação no PNCP é condição de eficácia: 20 dias úteis licitação, 10 contratação direta — ✅ 09/11 (FCC, definição) → ❌ 11/12 (FGV, exceção) → ❌ 12/12 (FGV, definição) → ❌ 13/12 (FGV, caso prático) · ângulo sugerido: **comparação**
-- vencedor não assina: facultado convocar remanescentes, na ordem, nas condições do vencedor — ❌ 09/11 (FCC, caso prático) → ✅ 10/11 (FCC, definição) · ângulo sugerido: **exceção**
-
 ### [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] (4)
 - compra a prazo em US$: estoque pela taxa do dia; queda do câmbio reduz a dívida e gera receita — ❌ 17/11 (FCC, caso prático) → ✅ 17/11 (FCC, comparação) → ❌ 18/11 (FCC, caso prático) → ✅ 19/11 (FCC, comparação) · ângulo sugerido: **definição**
 - fornecedor em moeda estrangeira: taxa do contrato na compra, fechamento no balanço; alta gera despesa — ⚠️ 26/11 (FCC, caso prático) · ângulo sugerido: **definição**
@@ -241,7 +231,12 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - cancelados reduzem o saldo a pagar nos dois quadros de RP — ❌ 12/10 (drill) · ângulo sugerido: **definição**
 - saldo a pagar dos não processados: inscritos menos pagos e cancelados — ✅ 10/11 (FCC, caso prático) → ❌ 15/11 (FCC, definição) → ❌ 16/11 (FCC, caso prático) → ❌ 17/11 (FCC, caso prático) → ✅ 18/11 (FCC, definição) → ✅ 22/11 (FCC, caso prático) · ângulo sugerido: **exceção**
 
-_(+317 heading(s); rode com `--max N`)_
+### [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] (3)
+- requisitar (§4º) é diferente de compartilhar bases, que dispensa requisição — ❌ 13/10 (drill, comparação) → ✅ 13/10 (drill, exceção) → ✅ 13/10 (IBAM, caso prático) → ✅ 10/12 (FGV, caso prático) · ângulo sugerido: **definição**
+- requisição do §4º convive com o art. 197 e o compartilhamento não exige convênio — ❌ 13/10 (FCC, comparação) → ✅ 10/12 (FGV, caso prático) · ângulo sugerido: **definição**
+- termo de início vai no livro fiscal exibido, senão cópia autenticada — ❌ 13/10 (drill, sequência) → ✅ 13/10 (IBAM, comparação) → ✅ 07/12 (FGV, caso prático) · ângulo sugerido: **definição**
+
+_(+313 heading(s); rode com `--max N`)_
 
 ## 5. Dominados que vencem hoje (manutenção, no máximo 1 item em cada 5)
 
@@ -282,9 +277,9 @@ _(+317 heading(s); rode com `--max N`)_
 - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]] — 6 erros, o último em 03/12
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]] — 6 erros, o último em 18/11
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]] — 6 erros, o último em 18/11
-- [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]] — 5 erros, o último em 01/12
-- [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]] — 5 erros, o último em 01/12
 - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]] — 5 erros, o último em 01/12
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]] — 5 erros, o último em 01/12
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]] — 5 erros, o último em 01/12
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q40]] — 5 erros, o último em 26/11
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q70]] — 5 erros, o último em 17/11
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q44]] — 5 erros, o último em 28/10
@@ -296,5 +291,5 @@ _(+317 heading(s); rode com `--max N`)_
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q4]] — 4 erros, o último em 08/11
 - [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]] — 4 erros, o último em 03/11
 - [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]] — 4 erros, o último em 25/10
-- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q24]] — 4 erros, o último em 25/10
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q31]] — 4 erros, o último em 25/10
+- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q24]] — 4 erros, o último em 25/10

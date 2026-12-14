@@ -8113,7 +8113,7 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 - **Tema 825 do STF e RE 851.108:** os Estados não podem instituir ITCMD nas hipóteses do art. 155, § 1º, III (doador ou falecido com vínculo com o **exterior**) **sem a lei complementar** exigida. *(p. 56 e 74)*
 - **Súmula 331 do STF:** incide ITCMD no inventário por **morte presumida**. *(p. 62)*
 - **RE 213.266 do STF:** é inconstitucional lei que vincula automaticamente a alíquota do ITCMD ao **teto** da resolução do Senado. *(p. 69)*
-- **RE 1.016.605 do STF (Tema 708):** o IPVA é do Estado do **domicílio do proprietário**, onde o veículo é licenciado e registrado. *(p. 76)*
+- **RE 1.016.605 do STF (Tema 708):** o IPVA é do Estado do **<mark style="background:rgba(255,0,0,0.25)">domicílio do proprietário</mark>**, onde o veículo é licenciado e registrado. *(p. 76)*
 
 > [!example]- Cobrado em prova (PDF 16, ITCMD e IPVA): 10 questões, 10 FGV (curadoria de 10/12/2026)
 > *Uma linha por questão, em palavras próprias. Página do PDF 16 entre parênteses.*

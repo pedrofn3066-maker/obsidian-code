@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: ""
 lote: "6"
-situacao: acertou depois
-volta_em: 2026-11-14
+situacao: dominado
+volta_em: 2026-12-21
 erros_heading: 7
 ---
 # ajuste de conversão vai ao PL, não ao resultado de equivalência

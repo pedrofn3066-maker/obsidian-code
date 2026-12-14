@@ -1,6 +1,6 @@
 # Erros · CASP
 
-Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-634058921
 T | 24/10 · contrato oneroso: o contrato a executar só entra se for oneroso, e o impairment vem antes da provisão |
@@ -149,6 +149,7 @@ O | (D) I, II e IV. |
 O | (E) I, II, III e IV. |
 I | Você marcou C; gabarito A. Causa: não sabia. O RCPG é feito para quem não pode exigir relatório sob medida: os **usuários de serviços** (cidadão, associação de moradores) e os **provedores de recursos**, mais os seus **representantes** (o Legislativo). Quem tem força para pedir informação específica (banco credor, agência de risco, analistas, mídia) usa o RCPG, mas não é para ele que o RCPG é feito. **(C)** escolheu justamente os dois técnicos, que ficam de fora. Fonte: `MATERIAS/P2 - CASP.md:159` · FCC 2026 SEFAZ-CE Q69. [[P2 - CASP#- NBC TSP - Estrutura Conceitual]] |
 
+^learnkit-215727131
 T | 12/12 15:46 · Quadro Principal é circulante × não circulante |
 MCQ | Pelo MCASP, o Quadro Principal do Balanço Patrimonial expõe como: |
 A | (C) ativo circulante os ativos não circulantes cuja recuperação se dará pela venda, e não pelo uso, em menos de 12 meses. |

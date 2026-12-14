@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "SM1"
 situacao: ainda errando
-volta_em: 2026-12-14
+volta_em: 2026-12-15
 erros_heading: 1
 ---
 # sindicato e condomínio não pagam PIS-faturamento

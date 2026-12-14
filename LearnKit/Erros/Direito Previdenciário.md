@@ -1,6 +1,6 @@
 # Erros · Direito Previdenciário
 
-Gerado por `python3 PY/learnkit-erros.py` em 13/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-187791046
 T | 08/12 05:52 · até 2026: R$ 81 mil e 1 empregado; 2027: R$ 110 mil e 2; 2028: R$ 140 mil |
@@ -99,12 +99,3 @@ O | (C) a vinculação é válida, desde que os recursos paguem os servidores do
 O | (D) a vinculação é obrigatória para os Municípios, no mínimo de 0,5%. |
 O | (E) a vinculação é válida, mas limitada a 0,05% da receita tributária líquida. |
 I | Você marcou B; gabarito A. Causa: não sabia. A CF faculta a vinculação de até 0,5% da receita tributária líquida à inclusão social só aos Estados e ao Distrito Federal. Município não está na autorização. **(B)** estende a faculdade a todos os entes. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:73` e `:158` · CF, art. 204, parágrafo único. [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] |
-
-T | 13/12 18:02 · segurado obrigatório; recolhimento pode ser da fonte pagadora, sem teto obrigatório |
-MCQ | Larissa é empresária, titular de uma rede de escolas de idiomas, e às vezes presta consultoria pedagógica a outras empresas. Ela procura orientação para regularizar seus recolhimentos previdenciários. Diante dessa situação hipotética, assinale a afirmativa **correta**. |
-A | (B) Como exerce atividade remunerada, Larissa é segurada obrigatória do RGPS e, conforme a forma de atuação, o recolhimento das suas contribuições pode caber à fonte pagadora. |
-O | (A) Por ser empresária, Larissa é contribuinte individual e deve recolher todo mês, necessariamente, sobre o limite máximo do salário de contribuição. |
-O | (C) Sem vínculo empregatício, Larissa é segurada facultativa e pode recolher sobre qualquer valor entre os limites mínimo e máximo do salário de contribuição. |
-O | (D) Larissa é trabalhadora autônoma na modalidade empresária, e sua contribuição é opcional, salvo se ela se formalizar como microempreendedora individual. |
-O | (E) Larissa é trabalhadora avulsa, e o recolhimento mensal cabe a ela própria, variando conforme a remuneração obtida no mês. |
-I | Você marcou A; gabarito B. Causa: chute. Quem exerce atividade remunerada é segurado obrigatório; o empresário é contribuinte individual. Quando presta serviço a empresa, a empresa contratante desconta e recolhe a contribuição dele (Lei 10.666, art. 4º). **(A)** acerta a classificação, mas inventa a base: o CI contribui sobre a remuneração auferida, até o teto, e não necessariamente sobre o teto. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1215-1216` · Lei 8.212/91, art. 12, V, "f"; Lei 10.666/03, art. 4º. [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
