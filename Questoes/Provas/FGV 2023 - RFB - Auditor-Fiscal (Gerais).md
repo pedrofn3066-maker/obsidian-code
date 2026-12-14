@@ -941,8 +941,8 @@
 > > **(B) 3 – 1 – 4 – 5 – 2.** Conformidade e satisfação do cliente são o nível de <mark style="background:#fff88f">produto</mark>; ferramentas, o de processo; ROI, o de negócio; vantagem competitiva, o estratégico; escopo, tempo e custo, o de projeto.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração Geral#- Gestão de Projetos e PMBOK]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (doutrina de administração); heading sem o ponto
+> > [[P1 - Administração Geral#Sucesso do projeto (níveis de Bannerman)]] — exato (lastro parcial: nomes dos níveis)
+> > **Fonte:** cofre · Bannerman (PMI, 2008), nomes dos níveis por resumos; descrições pelo gabarito oficial (13/12/2026)
 
 ### Q47
 

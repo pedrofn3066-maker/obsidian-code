@@ -4715,3 +4715,92 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 ## - Gestão de Projetos e PMBOK
 - [ ] status [dom:: 2] [peso:: 2]
 
+> [!warning]- Fonte externa e edição do PMBOK
+> Nenhum PDF do Estratégia RFB tem aula de projetos. A base aqui é a *Metodologia de Gerenciamento de Projetos do SISP* (MGP-SISP), versão 1.0 (MGP-SISP v1.0, Ministério do Planejamento, 2011, gov.br), feita a partir do **PMBOK 4ª edição** (p. 16). As edições seguintes do PMBOK mudaram a contagem de áreas e a estrutura do guia: sem fonte no cofre, não use o número de áreas da 4ª edição em prova sem conferir.
+
+### Conceitos: projeto, operação, programa e portfólio
+- [ ] status [dom:: 0] [peso:: 2]
+
+*(MGP-SISP v1.0, Ministério do Planejamento, 2011)*
+
+- **Projeto** (PMBOK): <mark style="background:rgba(255,0,0,0.25)">esforço temporário empreendido para criar um produto, serviço ou resultado exclusivo</mark>. ⚠️ Temporário **não** quer dizer curto, e as entregas costumam ser **duradouras**; elementos repetitivos não tiram a singularidade (p. 16). Características: tem início, meio e fim; resultado único; conduzido por pessoas; objetivos claros (p. 17).
+- **Gerenciamento de projetos:** aplicação de <mark style="background:rgba(255,0,0,0.25)">conhecimento, habilidades, ferramentas e técnicas</mark> às atividades do projeto para atender aos seus requisitos (p. 19).
+- **Escritório de projetos** (EGP, PMO): estrutura que centraliza e coordena o gerenciamento dos projetos sob seu domínio; pode ir de apoio a responsável por gerenciar os projetos; olha todos os projetos com perspectiva **estratégica** (p. 19–20).
+
+| | **Operações** | **Projetos** |
+| --- | --- | --- |
+| Diferenças | evento **contínuo**; resultados **repetitivos**; gerenciamento de processos de negócio | evento **temporário**; resultados **únicos**; gerenciamento de projetos |
+| Semelhanças | realizados por pessoas; limitados aos recursos; planejados, executados e controlados; voltados a objetivos da organização | (as mesmas) |
+
+*(Tabela 1 do guia, p. 18.)*
+
+- **Programa:** conjunto de projetos relacionados, gerenciados de modo coordenado para obter <mark style="background:rgba(255,0,0,0.25)">benefícios que não se obteriam gerenciando-os isoladamente</mark>; é **orientado a benefícios** (impactos e resultados), não a entregas (p. 20).
+- **Portfólio:** coleção de projetos, programas e outros trabalhos, <mark style="background:rgba(255,0,0,0.25)">relacionados entre si ou não</mark>, agrupados para atender objetivos estratégicos. Projetos e programas são temporários; o portfólio é <mark style="background:rgba(255,0,0,0.25)">contínuo</mark>. Seu gerenciamento identifica, prioriza, autoriza e controla, alinhando à estratégia (p. 20–21).
+
+> [!tip]- Lupa: projeto × programa × portfólio
+> **A ideia em uma frase:** projeto entrega, programa colhe benefício, portfólio escolhe onde investir.
+>
+> **O passo a passo** (exemplo ilustrativo, sem lastro): um órgão tem o projeto de um novo portal e o de migrar servidores.
+> 1. Cada um, sozinho, é um **projeto**: temporário, com entrega única.
+> 2. Se os dois forem coordenados para um benefício comum (atendimento digital melhor), formam um **programa**.
+> 3. Todos os projetos, programas e demais trabalhos do órgão, mesmo sem relação entre si, priorizados pela estratégia, são o **portfólio**, que não acaba.
+>
+> **O erro clássico:** dizer que o portfólio só reúne projetos relacionados (isso é o programa) ou que ele é temporário.
+
+### Partes interessadas, áreas de conhecimento e grupos de processos
+- [ ] status [dom:: 0] [peso:: 2]
+
+*(MGP-SISP v1.0, Ministério do Planejamento, 2011)*
+
+- **Partes interessadas:** pessoas ou organizações envolvidas no projeto ou cujos interesses podem ser afetados, positiva ou negativamente, pela execução ou pelo término; podem influenciar objetivos e resultados (p. 21).
+
+| Papel | O que faz (p. 23–24) |
+| --- | --- |
+| Requisitante | pede o produto; informa necessidades e requisitos; aprova as entregas |
+| Cliente e usuários | quem usa o produto (às vezes cliente = quem adquire, usuário = quem usa) |
+| **Patrocinador** | dá apoio político e/ou recursos financeiros, defende o projeto junto à alta administração |
+| Coordenador funcional | apoio gerencial; corresponsável pelo sucesso; responde à alta administração |
+| Líder (gerente) do projeto | responsável por atingir os objetivos; comunica-se com todas as partes |
+| Equipe do projeto | executa as atividades |
+| Comitê de mudanças | revisa, avalia, aprova ou rejeita mudanças |
+
+**Áreas de conhecimento no PMBOK 4ª edição** (Tabela 3, p. 25): <mark style="background:rgba(255,0,0,0.25)">9</mark> áreas.
+
+| Área | Processos que |
+| --- | --- |
+| Integração | identificam, combinam, unificam e coordenam os elementos do gerenciamento |
+| Escopo | garantem **todo o trabalho necessário, e apenas ele** |
+| Tempo | levam ao término no prazo |
+| Custos | planejam, estimam, orçam e controlam para terminar no orçamento |
+| Qualidade | garantem que o projeto satisfaça os objetivos para os quais foi feito |
+| Recursos humanos | organizam e gerenciam a equipe |
+| Comunicação | geram, coletam, disseminam, armazenam e destinam as informações |
+| Riscos | gerenciam os riscos do projeto |
+| Aquisições | compram ou adquirem produtos e serviços e gerenciam contratos |
+
+- **Grupos de processos:** <mark style="background:rgba(255,0,0,0.25)">iniciação, planejamento, execução, monitoramento e controle, encerramento</mark>. ⚠️ Apesar de desenhados como etapas, <mark style="background:rgba(255,0,0,0.25)">se sobrepõem e interagem</mark>; a aplicação é iterativa, e o monitoramento e controle interage com todos os outros (p. 26).
+
+### Sucesso do projeto (níveis de Bannerman)
+- [ ] status [dom:: 0] [peso:: 2]
+
+> [!warning]- Lastro parcial
+> O modelo é de Paul Bannerman, *Defining project success: a multilevel framework* (PMI Research Conference, 2008). Os nomes dos cinco níveis estão confirmados por resumos do artigo; o texto original não pôde ser lido (o site do PMI recusou o acesso em 13/12/2026). **As descrições da tabela vêm do gabarito oficial da Q46**, não do artigo.
+
+| Nível (Bannerman) | O que avalia, pela Q46 |
+| --- | --- |
+| **Processo** | uso adequado das ferramentas e processos de gestão de projetos |
+| **Projeto** (gerenciamento do projeto) | <mark style="background:rgba(255,0,0,0.25)">escopo, tempo e custo</mark> previstos |
+| **Produto ou serviço** | conformidade com as especificações e satisfação do cliente |
+| **Negócio** | <mark style="background:rgba(255,0,0,0.25)">retorno sobre o investimento</mark> |
+| **Estratégico** | <mark style="background:rgba(255,0,0,0.25)">vantagens competitivas</mark> decorrentes do projeto |
+
+- Pelos resumos, o sucesso geral do projeto é o **nível mais alto** que ele alcança no momento da avaliação.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q46 (gab. B · oficial)
+> **Trecho usado:** a tabela acima.
+> **Como cobrou:** relacionar cada nível à descrição; a certa é "(B) 3 – 1 – 4 – 5 – 2" (produto, processo, negócio, estratégico, projeto).
+> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q46]] · Bannerman (PMI, 2008), só os nomes dos níveis.
+
+> [!info]- Ponte
+> - [[#- Gestão de processos]]: operações usam gestão de processos; projetos, gestão de projetos.
+
