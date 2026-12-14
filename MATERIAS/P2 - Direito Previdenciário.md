@@ -2100,7 +2100,7 @@ status: esqueleto
 
 - **O rol é fechado:** o § 9º diz "**exclusivamente**". O RPS repete a lista no `art. 214, § 9º`. A ideia comum às alíneas é que a verba **indeniza** (repara um dano) ou **ressarce** (devolve um gasto feito no interesse do empregador) (`só pelo PDF`, p. 36).
 - **"a" — Benefícios da previdência social, nos termos e limites legais, salvo o salário-maternidade:** aposentadoria e pensão do RGPS não sofrem contribuição (`CF, art. 195, II`). No **RPPS** é diferente: os proventos contribuem no que passam do teto do RGPS (`só pelo PDF`, questão Cespe TCE-RO 2013). Sobre o salário-maternidade (cota patronal afastada pelo Tema 72/STF), ver o lote B.
-- **"b" — Aeronauta:** a **ajuda de custo** e o **adicional mensal** da Lei 5.929/1973 não integram. Pelo PDF (`só pelo PDF`): a ajuda de custo é devida na transferência **permanente** (mais de 120 dias), de no mínimo 4 salários; o adicional, na **provisória** (até 120 dias), de no mínimo 25%.
+- **"b" — Aeronauta:** a **ajuda de custo** e o **adicional mensal** da Lei 5.929/1973 não integram. Pela Lei 5.929/1973, que deu nova redação ao art. 27 do Decreto-Lei 18/1966 (§§ 1º a 3º e 5º, conferido no Planalto em 14/12/2026): a **ajuda de custo** é devida na transferência **permanente** (mais de 120 dias, com mudança de domicílio), <mark>nunca inferior a 4 meses de salário</mark>; o **adicional mensal**, na **provisória** (até 120 dias, sem mudança de domicílio), <mark>nunca inferior a 25%</mark> do salário recebido na base. Nenhum dos dois se incorpora à remuneração (§ 5º).
 - **"c" — Alimentação in natura do PAT** (programa aprovado pelo Ministério do Trabalho, `Lei 6.321/1976`): não integra.
   - **Fornecida in natura fora do PAT:** o PDF diz que também não integra (jurisprudência do STJ e Parecer PGFN 2.117/2011, `só pelo PDF`).
   - **Paga em dinheiro:** <mark>integra</mark>. TNU, Súmula 67 (`citada no PDF`). Fora do PDF: o STJ fixou no **Tema 1.164** (REsp 1.995.437/CE, repetitivo) que incide a contribuição **a cargo do empregador** sobre o auxílio-alimentação pago **em pecúnia**.
@@ -2110,7 +2110,7 @@ status: esqueleto
 
 | Item | Verba | Observação |
 | --- | --- | --- |
-| 1 | indenização do `ADCT, art. 10, I` | a multa de **40%** do FGTS na dispensa sem justa causa (20% na culpa recíproca ou força maior, `só pelo PDF`) |
+| 1 | indenização do `ADCT, art. 10, I` | a multa de **40%** do FGTS na dispensa sem justa causa (**20%** na culpa recíproca ou força maior **reconhecida pela Justiça do Trabalho**; `Lei 8.036/1990`, art. 18, §§ 1º e 2º, conferido no Planalto em 14/12/2026) |
 | 2 | indenização por tempo de serviço **anterior a 5/10/1988** do não optante pelo FGTS | |
 | 3 | indenização do `CLT, art. 479` | dispensa sem justa causa no contrato **a prazo**: metade do que receberia até o termo |
 | 4 | indenização do `Lei 5.889/1973, art. 14` | **safrista** ao fim normal do contrato: 1/12 do salário por mês ou fração acima de 14 dias |
