@@ -1953,7 +1953,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 > [!info] Fonte e data do texto
 > **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 8 (Estratégia, PDF de 57 págs: `inbox/RFB/Comercio-Internacional/8. Classificação Fiscal de Mercadori.pdf`). **Lote único (06/12/2026):** `8.1` Sistema Harmonizado (`SH`, p. 3–25), `8.2` Nomenclatura Comum do Mercosul (`NCM`, p. 37–43) e 50 questões comentadas (`8.1` teoria: 3; `8.1.1`: 25; `8.2` teoria: 3; `8.2.1`: 19; 0 FGV).
-> **Fontes oficiais pendentes:** `Decreto 97.409/1988` (Convenção do SH), `Decreto 435/1992` (NESH), `IN RFB 2.169/2023` (NESH vigente), `IN RFB 2.171/2024` (Pareceres CSH), `Decreto 1.343/1994` (TEC) e `Decreto 1.767/1995` (NCM) não constam em `.vault-meta/leis/`; todos os dispositivos e regras abaixo constam **só pelo PDF** até conferência nas fontes oficiais.
+> **Conferidos no Planalto em 14/12/2026:** `Decreto 97.409/1988` (só a promulgação: Convenção de Bruxelas de 14/6/1983, ratificação notificada em 8/11/1988; o texto da Convenção é anexo e não está na página), `Decreto 435/1992`, art. 1º (NESH), `Decreto 1.343/1994`, art. 1º (TEC, **revogado** pelo Decreto 1.767/1995) e `Decreto 1.767/1995`, arts. 5º e 8º (NCM, **revogado** pelo Decreto 2.376/1997). **Fontes oficiais pendentes:** o texto da Convenção do SH (6 dígitos, CSH), `IN RFB 2.169/2023` (NESH vigente) e `IN RFB 2.171/2024` (Pareceres CSH), que seguem **só pelo PDF**.
 
 > [!example]- Cobrado em prova
 > - **Cobertura no PDF (50 questões: SH = 28, NCM = 22 — inclui ESAF/AFRFB/ADA, CEBRASPE 2024, CONSULPAN 2025, ACCESS 2024, FIOCRUZ 2024, UFPR 2023, Petrobras, CODESP, VUNESP e Inéditas; 0 FGV):** tema recorrente em provas fiscais/aduaneiras, com interface direta com a consulta de classificação fiscal (instância única na RFB — `Decreto 70.235/1972`, art. 54, III) e a multa de 1% por erro de classificação (`RA`, art. 711).
@@ -2006,7 +2006,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **RGI 6 (subposições — 5º e 6º dígitos):** classificação nas subposições de uma mesma posição é determinada pelos **textos das subposições e Notas de subposição** e, *mutatis mutandis*, pelas RGIs precedentes, <mark>comparando-se apenas subposições do mesmo nível</mark> (aplicando-se também Notas de Seção e Capítulo, salvo disposição em contrário).
 - **CSH, NESH e Pareceres do CSH (p. 22–24, `só pelo PDF`):**
   - **Comitê do Sistema Harmonizado (CSH / OMA):** formado por representantes de cada signatário; reúne-se **pelo menos 2 vezes por ano**; propõe emendas ao SH e redige as **NESH** e os **pareceres de classificação**.
-  - **NESH (Notas Explicativas do SH):** compreendem a **interpretação oficial do SH** em nível internacional, mas têm caráter **subsidiário** (`Decreto 435/1992`, art. 1º, parágrafo único; última versão aprovada no Brasil pela `IN RFB 2.169/2023`). ⚠️ **Não** são invariáveis, **não** são exaustivas e **não** esclarecem itens/subitens (7º e 8º dígitos) da NCM.
+  - **NESH (Notas Explicativas do SH):** compreendem a **interpretação oficial do SH** em nível internacional, mas têm caráter **subsidiário**: <mark>"elemento subsidiário de caráter fundamental"</mark> para interpretar posições, subposições e Notas (`Decreto 435/1992`, art. 1º, parágrafo único, conferido no Planalto em 14/12/2026; última versão aprovada no Brasil pela `IN RFB 2.169/2023`). ⚠️ **Não** são invariáveis, **não** são exaustivas e **não** esclarecem itens/subitens (7º e 8º dígitos) da NCM.
   - **Pareceres de Classificação do CSH (`IN RFB 2.171/2024`):** elemento subsidiário fundamental; após tradução e aprovação pela RFB, têm <mark>caráter vinculativo</mark> para a RFB e demais intervenientes no comércio exterior.
 
 > [!tip] Lupa — Árvore de decisão das 6 RGIs + tabela das 3 embalagens
@@ -2028,9 +2028,9 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 - **Conceito, idiomas e vigência (`8.2`, p. 37–38, `só pelo PDF`):**
   - Sistema regional baseado no SH que estrutura a **Tarifa Externa Comum (TEC)** (alíquotas do II no Mercosul) e a **TIPI** (IPI no Brasil).
-  - **Idiomas oficiais:** **português e espanhol** (`Protocolo de Ouro Preto`, art. 46 — `Decreto 1.901/1996`; **não** inclui inglês!).
+  - **Idiomas oficiais:** **português e espanhol** (`Protocolo de Ouro Preto`, art. 46 — `Decreto 1.901/1996`, conferido no Planalto em 14/12/2026; **não** inclui inglês!).
   - **Substituição no Brasil:** substituiu a **NBM** (Nomenclatura Brasileira de Mercadorias — **não** a NALADI!).
-  - **Vigência (atenção à pegadinha de datas):** adotada formalmente como nomenclatura única no Brasil em **01/01/1996** (`Decreto 1.767/1995`, arts. 5º e 8º), mas as alíquotas da **TEC** (baseada na NCM) vigoraram desde **01/01/1995** (`Decreto 1.343/1994`, art. 1º) — por isso bancas já aceitaram "utilizada desde 1995" (`ACCESS 2024`), mas rejeitam "1991" (`INB 2018`).
+  - **Vigência (atenção à pegadinha de datas):** adotada formalmente como nomenclatura única no Brasil em **01/01/1996** (`Decreto 1.767/1995`, arts. 5º e 8º), mas as alíquotas da **TEC** (baseada na NCM) vigoraram desde **01/01/1995** (`Decreto 1.343/1994`, art. 1º) — por isso bancas já aceitaram "utilizada desde 1995" (`ACCESS 2024`), mas rejeitam "1991" (`INB 2018`). ⚠️ Os dois decretos estão **revogados** (o 1.343 pelo 1.767/1995, art. 9º; o 1.767 pelo 2.376/1997): as datas valem como **histórico**.
 - **Estrutura de 8 dígitos (`XXXX.XX.XX`) e a regra dos zeros (p. 38–39):**
   - **1º ao 6º dígitos:** idênticos ao SH (`capítulo` + `posição` + `subposições 1º e 2º nível`);
   - **7º dígito:** **Item** (desdobramento regional do Mercosul);
@@ -2056,6 +2056,12 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 >   2. **Qual regra citar na questão prática (`ADA 2018`):** posição = **RGI 1**; subposição (5º/6º) = **RGI 6**; item/subitem (7º/8º) = **RGC 1** (se termina em `.00`, **não** se aplica RGC 1!).
 >   3. **Botijão de gás × Contêiner:** botijão em **exportação temporária** → classificação **própria** (`RGC 2`); botijão em importação definitiva → segue o gás (`RGC 2`); **contêiner** trazendo tecidos → **não se classifica** na DI da carga!
 > - **Erro clássico:** inverter a RGC 2 (dizer que embalagem repetida tem classificação autônoma *exceto* em admissão/exportação temporária — é exatamente o **contrário**!).
+
+> [!quote]- Texto literal: Decreto 435/1992, art. 1º; Decreto 1.343/1994, art. 1º; Decreto 1.767/1995, arts. 5º e 8º; Protocolo de Ouro Preto, art. 46 (Planalto, 14/12/2026)
+> **Decreto 435/1992**, Art. 1° São aprovadas as Notas Explicativas do Sistema Harmonizado de Designação e de Codificação de Mercadorias, do Conselho de Cooperação Aduaneira, com sede em Bruxelas, Bélgica, na versão luso-brasileira, efetuada pelo Grupo Binacional Brasil/Portugal, anexas a este Decreto. Parágrafo único. As Notas Explicativas do Sistema Harmonizado constituem elemento subsidiário de caráter fundamental para a correta interpretação do conteúdo das posições e subposições, bem como das Notas de Seção, Capítulo, posições e subposições da Nomenclatura do Sistema Harmonizado, anexas à Convenção Internacional de mesmo nome.
+> **Decreto 1.343/1994** (revogado), Art 1º Ficam alteradas a patir [sic] de 1º de janeiro de 1995 as alíquotas do Imposto de Importação, bem assim a nomenclatura da Tarifa Aduaneira do Brasil (TAB) /Sistema Harmonizado, a qual passará a ser designada Tarefa [sic] Externa Comum (TEC), respectiva Lista de Exceção, conforme os anexos a este decreto.
+> **Decreto 1.767/1995** (revogado), Art. 5º A Nomenclatura Comum do MERCOSUL - NCM será adotada como nomenclatura única nas operações de comércio exterior. (...) Art. 8º Este Decreto entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 1º de janeiro de 1996.
+> **Protocolo de Ouro Preto**, Artigo 46. Os idiomas oficiais do Mercosul são o espanhol e o português. (...)
 
 > [!abstract] Pontes
 > - [[P2 - Legislação Aduaneira#Admissão temporária: conceito, requisitos, prazo e garantia (RA, arts. 353 a 366)]] e [[P2 - Legislação Aduaneira#Exportação temporária: conceito, bens e concessão (RA, arts. 431 a 441)]]: regimes aduaneiros especiais que acionam a classificação autônoma da RGC 2 e o ingresso automático de contêineres.
