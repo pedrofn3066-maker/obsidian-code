@@ -3696,11 +3696,6 @@ Como a empresa mantém substancialmente todos os riscos de inadimplência dos re
 ## - Debêntures
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q64 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Prêmio na emissão de debêntures; a certa é "(A) Despesa Financeira."
-> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q64]]
-
 Debêntures são títulos de dívida de médio e longo prazo emitidos privativamente por **sociedades por ações (S/A abertas ou fechadas)** para captar recursos diretamente junto a investidores no mercado de capitais (Lei 6.404/76, arts. 52 a 74 c/c CPC 08 R1) (CPC 14 LDI SEFAZ-RS, p. 21-27, 39, 41-46, 65-66).
 
 ### 1. Características e Debêntures Perpétuas
@@ -3729,9 +3724,19 @@ Historicamente, o ágio na emissão de debêntures era creditado diretamente no 
 > "Art. 55, § 4º A companhia poderá emitir debêntures cujo vencimento somente ocorra nos casos de inadimplência da obrigação de pagar juros e dissolução da companhia, ou de outras condições previstas no título. (Incluído pela Lei nº 12.431, de 2011)"
 > ⚠️ Corrigido na auditoria de 27/11: a versão anterior ("A debênture poderá ser emitida sem vencimento fixado, caso em que o seu resgate só se tornará exigível…") não era o texto da lei, e as outras condições estão "previstas no **título**", não "na escritura de emissão".
 
-> [!quote]- Resumo (sem conferência literal): CPC 08 (R1), item 14 (LDI CPC 14, p. 22-26)
-> "CPC 08, item 14: Os prêmios recebidos na emissão de debêntures e de outros instrumentos de dívida (...) devem ser incorporados ao passivo como acréscimo ao valor do instrumento ou em conta de prêmio a apropriar, e apropriados ao resultado ao longo do prazo de vigência do título com base no método da taxa efetiva de juros."
-> ⚠️ Auditoria de 27/11: o cofre não tem o CPC 08 oficial; a substância confere com a aula 14.
+> [!quote]- CPC 08 (R1), definição e itens 12 e 14 (literal, CVM, consolidado)
+> "Encargos financeiros são a soma das despesas financeiras, dos custos de transação, prêmios, descontos, ágios, deságios e assemelhados, a qual representa a diferença entre os valores recebidos e os valores pagos (ou a pagar) a terceiros. Prêmio na emissão de debêntures ou de outros títulos e valores mobiliários é o valor recebido que supera o de resgate desses títulos na data do próprio recebimento ou o valor formalmente atribuído aos valores mobiliários."
+>
+> "12. Os encargos financeiros incorridos na captação de recursos junto a terceiros devem ser apropriados ao resultado em função da fluência do prazo, pelo custo amortizado usando o método dos juros efetivos. (...) incluem-se neles os juros e os custos de transação da captação, bem como prêmios recebidos, ágios, deságios, descontos, atualização monetária e outros."
+>
+> "14. Os prêmios na emissão de debêntures devem ser acrescidos ao valor justo inicialmente reconhecido na emissão desse instrumento financeiro para o mesmo fim a que se refere o item anterior, apropriando-se ao resultado conforme dispõe o item 12."
+>
+> ⚠️ O CPC 08 (R1) foi **revogado pela Resolução CVM 188/2023** (Revisão de Pronunciamentos Técnicos 22), porque o tema ficou redundante com o CPC 48 e o CPC 39; a regra de mérito (custo amortizado, juros efetivos) continua. A data de início da revogação não foi conferida. Texto acima baixado do site da CVM em 13/12/2026; substitui o resumo da aula 14 que estava aqui.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q64 (gab. A · oficial)
+> **Trecho usado:** CPC 08, itens 12 e 14: o prêmio integra os encargos financeiros e é apropriado ao resultado pelos juros efetivos; a apropriação **reduz a despesa financeira** (lupa acima).
+> **Como cobrou:** conceito — onde a apropriação do prêmio aparece na DRE; a certa é "(A) Despesa Financeira". Receita financeira e "outras receitas operacionais" são os distratores.
+> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q64]] · CPC 08 (R1), itens 12 e 14.
 
 > [!tip]- Lupa: Prêmio na Emissão de Debêntures no Passivo vs Reserva de Capital Histórica
 > **A ideia em uma frase:** Quando os investidores pagam mais caro pela debênture do que o valor nominal dela, eles estão adiantando juros que aceitam receber a menos no futuro; logo, o ágio é um ajuste da taxa de captação que reduz o custo da dívida no passivo, e não um presente de capital dos sócios.

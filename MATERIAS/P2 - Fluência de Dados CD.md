@@ -1550,7 +1550,7 @@ IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de 
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-12
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q75 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** o PLN permite que computadores "compreendam, interpretem, analisem e gerem linguagem humana", em **texto e fala**, inclusive em recuperação de informações e assistentes virtuais (I e IV certas; II reduz a tradução; III exclui a voz).
 > **Como cobrou:** conceito — Processamento de linguagem natural; a certa é "(A) I e IV, apenas."
 > **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q75]]
 

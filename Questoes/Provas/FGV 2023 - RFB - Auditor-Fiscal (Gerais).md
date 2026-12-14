@@ -758,9 +758,8 @@
 > > **(C)** é a incorreta: a NFSP nominal é financiada pela <mark style="background:#fff88f">variação da dívida mais a emissão monetária</mark>, não menos. Em (D), [(1+r)(1+π) − 1] = i, e sobra G − T, o primário.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria (conceitos de NFSP; a nota não traz a identidade de financiamento)
+> > [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre (tabelas de NFSP e de financiamento do déficit; a soma das fontes é dedução) (13/12/2026)
 
 ### Q38
 
@@ -1307,9 +1306,8 @@
 > > **(A)** A apropriação do prêmio entra na DRE no grupo da <mark style="background:#fff88f">despesa financeira</mark> (reduz o custo da captação). As demais a tratam como receita ou deixam no passivo.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Contabilidade Avançada e de Custos#- Debêntures]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria (norma citada); heading sem o ponto exato
+> > [[P2 - Contabilidade Avançada e de Custos#- Debêntures]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre · CPC 08 (R1), itens 12 e 14, revogado pela Res. CVM 188/2023 (regra mantida no CPC 48) (13/12/2026)
 
 ### Q65
 
@@ -1328,9 +1326,8 @@
 > > **(A)** Pelo custo, o rendimento surge <mark style="background:#fff88f">quando a distribuição é recebida</mark> (ou declarada). Reconhecer o lucro da investida é próprio da equivalência patrimonial.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - CASP#- Investimento]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria (norma citada); heading sem o ponto exato
+> > [[P2 - CASP#- Investimento]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre · MCASP pelo PDF 6 de Contabilidade Pública, p. 54–55 (13/12/2026)
 
 ### Q66
 
@@ -1349,9 +1346,8 @@
 > > **(E)** A variação cambial não é fluxo de caixa: aparece <mark style="background:#fff88f">separadamente dos fluxos das três atividades</mark>, para conciliar o saldo inicial com o final.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - CASP#- DFC]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria (norma citada); heading sem o ponto exato
+> > [[P2 - CASP#- DFC]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre · NBC TSP 12, item 39 (literal) (13/12/2026)
 
 ### Q67
 
@@ -1539,9 +1535,8 @@
 > > **(A)** I e IV: o PLN <mark style="background:#fff88f">compreende e gera linguagem</mark> e está em buscadores e assistentes. II reduz o PLN à tradução; III exclui a voz.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria; heading sem o ponto exato
+> > [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre (definição e aplicações do PLN) (13/12/2026)
 
 ### Q76
 

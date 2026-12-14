@@ -916,9 +916,21 @@ Critérios de avaliação dos elementos patrimoniais:
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q65 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** "Pelo método do custo (...) a entidade investidora somente reconhece o rendimento na medida em que receber as distribuições de lucros" (MCASP, pelo PDF 6 de Contabilidade Pública).
 > **Como cobrou:** conceito — CASP: investimento avaliado pelo custo; a certa é "(A) receber as distribuições de lucros, apenas."
 > **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q65]]
+
+**Equivalência patrimonial × custo** *(MCASP, transcrito no PDF 6 de Contabilidade Pública do Estratégia RFB, p. 54–55; texto oficial do MCASP não conferido)*
+
+- Participações em empresas e consórcios em que a administração tenha **influência significativa** (coligadas, controladas, mesmo grupo ou controle comum): **método da equivalência patrimonial**.
+- As **demais** participações: **custo de aquisição**. O investimento fica no ativo a preço de custo, e a investidora <mark style="background:rgba(255,0,0,0.25)">somente reconhece o rendimento na medida em que receber as distribuições de lucros</mark>; essas distribuições são **receita patrimonial**.
+
+> [!tip]- Lupa: quando nasce o rendimento
+> **A ideia em uma frase:** na equivalência, o lucro da investida já é seu; no custo, só o que ela distribui.
+>
+> **O passo a passo:** influência significativa? → equivalência (o resultado da investida gera VPA ou VPD na investidora). Sem influência → custo (nada muda com o lucro da investida; o rendimento nasce com a distribuição).
+>
+> **O erro clássico:** reconhecer rendimento no custo "quando a investida reconhece lucro": isso é equivalência.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, MEP no setor público)
 > - FGV, TJ-RN 2023 (Analista) → resultado das investidas no 1º exercício após a aquisição, pela equivalência: **gera VPA e VPD** (gab. E, PDF 16 p. 197).
@@ -3330,11 +3342,24 @@ Como alocação do resultado, divulga-se o resultado atribuível a **não contro
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q66 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** NBC TSP 12, item 39: o efeito cambial sobre caixa e equivalentes é apresentado "separadamente dos fluxos de caixa das atividades operacionais, de investimento e de financiamento".
 > **Como cobrou:** literalidade — DFC: efeito da variação cambial no caixa; a certa é "(E) separadamente dos fluxos de caixa das três atividades."
 > **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q66]]
 
 **Fonte:** NBC TSP 12 — Demonstração dos Fluxos de Caixa, via [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Possati, 2018).
+
+- **Variação cambial na DFC** (NBC TSP 12, item 39): ganhos e perdas cambiais não realizados <mark style="background:rgba(255,0,0,0.25)">não são fluxos de caixa</mark>; o efeito das mudanças nas taxas de câmbio sobre caixa e equivalentes em moeda estrangeira é apresentado na DFC para conciliar o saldo inicial e o final, <mark style="background:rgba(255,0,0,0.25)">separadamente dos fluxos das três atividades</mark>.
+
+> [!quote]- NBC TSP 12, item 39 (literal, conforme texto aprovado em 18/10/2018)
+> "Ganhos e perdas não realizados resultantes de mudanças nas taxas de câmbio de moedas estrangeiras não são fluxos de caixa. Todavia, o efeito das mudanças nas taxas cambiais sobre o caixa e equivalentes de caixa, mantidos ou devidos em moeda estrangeira, deve ser apresentado na demonstração dos fluxos de caixa, a fim de conciliar o caixa e equivalentes de caixa no começo e no fim do período. Esse valor deve ser apresentado separadamente dos fluxos de caixa das atividades operacionais, de investimento e de financiamento e inclui as diferenças, se existirem, caso tais fluxos de caixa tenham sido convertidos e registrados com base nas taxas de câmbio do fim do período."
+> ⚠️ Há minuta da NBC TSP 12 (R1) em consulta pública do CFC (set.–out. 2025); a versão final não foi conferida.
+
+> [!tip]- Lupa: câmbio na DFC
+> **A ideia em uma frase:** câmbio mexe no saldo em reais, mas não entra nem sai dinheiro; por isso fica numa linha à parte.
+>
+> **O passo a passo:** some operacional + investimento + financiamento → some a linha do efeito cambial → chega à variação do caixa entre o início e o fim.
+>
+> **O erro clássico:** pôr a variação cambial em uma das três atividades ou dentro de "caixa e equivalentes".
 
 > [!info]- Correção de uma suposição anterior
 > O callout de lacuna que existia aqui apostava que a DFC pública seria classificada por "natureza orçamentária" (corrente/capital). **Errado** — conferido contra a NBC TSP 12: a estrutura é a **mesma** da privada, <mark style="background:rgba(255,0,0,0.25)">três atividades (operacional/investimento/financiamento)</mark>. O que muda são os itens de linha, típicos do setor público (impostos, transferências, dotações).

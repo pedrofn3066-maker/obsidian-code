@@ -1865,7 +1865,7 @@ A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **d
 - [ ] status [dom:: 3] [peso:: 12.7] [prova:: 1]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q37 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** a tabela de primário, operacional e nominal (A, B e E) e a das formas de financiar o déficit, emitir moeda **ou** vender títulos. Por dedução (sem lastro de fórmula no PDF), as duas fontes **somam**: NFSP nominal = ΔB + emissão monetária; a C, com o sinal de menos, é a incorreta.
 > **Como cobrou:** conceito — NFSP: conceitos (incorreta); a certa é "(C) NFSP nominal = Variação de B – Emissão Monetária."
 > **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q37]]
 
