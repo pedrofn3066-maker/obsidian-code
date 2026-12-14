@@ -522,7 +522,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q61 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** NBC TA 300, literal (d): "a capacidade e a competência dos membros individuais da equipe que realiza o trabalho de auditoria".
 > **Como cobrou:** literalidade — NBC TA 300: direcionamento, supervisão e revisão; a certa é "(E) varia conforme a capacidade e a competência dos membros individuais da equipe que realiza o trabalho."
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q61]]
 
@@ -852,7 +852,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 ## - Materialidade, Relevância e Risco em Auditoria Independente;
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q62 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** "Risco de distorção relevante (RDR) abrange erro e fraude": riscos avaliados "independentemente se causados por fraude ou erro" (bloco da NBC TA 315 R2).
 > **Como cobrou:** conceito — NBC TA 315: risco de distorção relevante; a certa é "(C) inclui tanto aqueles causados por erro como aqueles causados por fraude."
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q62]]
 
@@ -1212,7 +1212,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q70 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** "Evidência gerada **internamente** é mais confiável quando os **controles relacionados são efetivos**" (generalizações sobre a confiabilidade da evidência).
 > **Como cobrou:** conceito — Confiabilidade da evidência (asseguração); a certa é "(B) A evidência que é gerada internamente é mais confiável quando os controles relacionados são efetivos."
 > **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q70]]
 
@@ -1562,7 +1562,7 @@ _Representação_:
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q55 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** tabela dos fatores da NBC TA 530: risco de distorção relevante e distorção esperada **aumentam** a amostra (I e III); outros procedimentos substantivos na mesma afirmação **diminuem** (II); a quantidade de unidades em população grande tem efeito **negligenciável** (IV).
 > **Como cobrou:** conceito — NBC TA 530: fatores que aumentam a amostra; a certa é "(B) I e III, apenas."
 > **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q55]]
 
@@ -2248,7 +2248,7 @@ O PDF segue Crepaldi: cada conta recebe o teste cabível, e as do **Ativo** entr
 ### Testes de corte (cut-off)
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q60 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** vizinho — o corte verifica a competência (receitas e despesas no período a que pertencem) e se aplica a estoques; procedimentos analíticos (NBC TA 520) como substantivo. ⚠️ O corte do **custo de produção** para testar integridade não tem lastro de norma no cofre.
 > **Como cobrou:** conceito — Estoque de produtos acabados: integridade do custo; a certa é "(A) I e IV."
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q60]]
 
@@ -2453,7 +2453,7 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 ### Auditoria do imobilizado
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q59 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** vizinho — procedimentos analíticos (NBC TA 520) como procedimento substantivo, pela análise de relações plausíveis entre dados. ⚠️ O termo "teste preditivo" (recalcular a despesa esperada e comparar com a registrada) não tem lastro de norma no cofre.
 > **Como cobrou:** conceito — Depreciação: teste preditivo; a certa é "(D) realizar testes preditivos da despesa de depreciação no período de referência."
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q59]]
 

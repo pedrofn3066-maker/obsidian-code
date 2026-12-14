@@ -1124,9 +1124,8 @@
 > > **(B)** I e III: <mark style="background:#fff88f">mais risco avaliado e mais distorção esperada</mark> pedem amostra maior. II reduz a amostra (outros procedimentos já cobrem a afirmação); IV quase não influi em população grande.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Amostragem em Auditoria;]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria (norma citada); heading sem o ponto exato
+> > [[P1 - Auditoria#- Amostragem em Auditoria;]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre (tabela dos fatores da NBC TA 530 em `#- Amostragem em Auditoria;`) (13/12/2026)
 
 ### Q56
 
@@ -1208,7 +1207,7 @@
 > > [!info] 🔗 Na matéria
 > > [[P1 - Auditoria#Auditoria do imobilizado]] — marcado (callout `Prova anterior`)
 > > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria (norma citada); heading sem o ponto exato
+> > **Fonte:** cofre (procedimentos analíticos, NBC TA 520) + resolução própria: "teste preditivo" sem lastro de norma (13/12/2026)
 
 ### Q60
 
@@ -1229,7 +1228,7 @@
 > > [!info] 🔗 Na matéria
 > > [[P1 - Auditoria#Testes de corte (cut-off)]] — marcado (callout `Prova anterior`)
 > > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria (norma citada); heading sem o ponto exato
+> > **Fonte:** cofre (teste de corte e procedimentos analíticos) + resolução própria: corte do custo de produção sem lastro de norma (13/12/2026)
 
 ### Q61
 
@@ -1248,9 +1247,8 @@
 > > **(E)** O planejamento da supervisão varia com a <mark style="background:#fff88f">capacidade e a competência de cada membro da equipe</mark>. **(A)** quando o sócio faz tudo sozinho, não há supervisão a planejar; **(B)** e **(C)** negam a influência do porte e da área; **(D)** inverte a relação com o risco.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Planejamento de Auditoria Independente;]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria (norma citada); heading sem o ponto exato
+> > [[P1 - Auditoria#- Planejamento de Auditoria Independente;]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre (NBC TA 300, literal da alínea d) (13/12/2026)
 
 ### Q62
 
@@ -1269,9 +1267,8 @@
 > > **(C)** O risco de distorção relevante abrange <mark style="background:#fff88f">erro e fraude</mark>. **(A)** reduz ao risco de controle; **(B)** fixa a ordem dos testes; **(D)** nega a influência do ambiente; **(E)** limita o ceticismo ao início.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Materialidade, Relevância e Risco em Auditoria Independente;]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria (norma citada); heading sem o ponto exato
+> > [[P1 - Auditoria#- Materialidade, Relevância e Risco em Auditoria Independente;]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre (NBC TA 315 R2: RDR abrange erro e fraude) (13/12/2026)
 
 ### Q63
 
@@ -1441,9 +1438,8 @@
 > > **(B)** A evidência gerada internamente <mark style="background:#fff88f">ganha confiabilidade quando os controles são efetivos</mark>. As demais invertem as generalizações (interna × externa, oral × documental, indireta × direta).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Evidência em Auditoria;]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria (norma citada); heading sem o ponto exato
+> > [[P1 - Auditoria#- Evidência em Auditoria;]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre (generalizações sobre a confiabilidade da evidência) (13/12/2026)
 
 ### Q71
 
