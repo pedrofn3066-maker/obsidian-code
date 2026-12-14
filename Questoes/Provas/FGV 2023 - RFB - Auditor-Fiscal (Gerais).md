@@ -902,7 +902,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P1 - Administração Geral#Teorias de conteúdo]] — exato (Maslow); equidade em [[P1 - Administração Geral#Teorias de processo]]
-> > **Fonte:** resolução própria (doutrina de administração); conferida com `inbox/RFB/Administracao-Geral/8. Motivação.pdf`, p. 17–20 e 36–38; a teoria dos quatro impulsos não está no PDF
+> > **Fonte:** resolução própria (doutrina de administração); conferida com `inbox/RFB/Administracao-Geral/8. Motivação.pdf`, p. 17–20 e 36–38; a teoria dos quatro impulsos não está no PDF, só em fonte externa (Lawrence e Nohria, HBS Working Knowledge, 2001; Harvard Magazine, 2011), gravada em [[P1 - Administração Geral#Teorias de conteúdo]] em 13/12/2026
 
 ### Q45
 
@@ -922,7 +922,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P1 - Administração Geral#Métodos de avaliação de desempenho]] — exato (360°); quem avalia em [[P1 - Administração Geral#Avaliação de desempenho: objetivos, critérios e quem avalia]]
-> > **Fonte:** resolução própria (doutrina de administração); conferida com `inbox/RFB/Administracao-Geral/15. Gestão do Desempenho.pdf`, p. 29 e 57–59
+> > **Fonte:** resolução própria (doutrina de administração); conferida com `inbox/RFB/Administracao-Geral/15. Gestão do Desempenho.pdf`, p. 29 e 57–59; o 1º item (PDI) é sustentado pela p. 58 (diferentes perspectivas, facilita o autodesenvolvimento)
 
 ### Q46
 
@@ -961,8 +961,8 @@
 > > **(B)** Pela <mark style="background:#fff88f">subsidiariedade</mark>, o Estado cede à sociedade o que não lhe é essencial. As demais falam de transparência, modernização, implementação de cima para baixo e remuneração.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração e Governança Pública#- Descentralização e democracia; Participação, atores sociais e controle social; Gestão local, cidadania e equidade social.]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (doutrina de administração); heading sem o ponto
+> > [[P1 - Administração e Governança Pública#- Descentralização e democracia; Participação, atores sociais e controle social; Gestão local, cidadania e equidade social.]] — exato (Estado-rede, Castells)
+> > **Fonte:** cofre · slides da ENAP sobre Castells, "Para o Estado-rede" (gravado em 13/12/2026)
 
 ### Q48
 
@@ -1024,8 +1024,8 @@
 > > **V, F, V — (A).** O novo serviço público vai <mark style="background:#fff88f">além da eficiência</mark> e pede liderança compartilhada; a segunda afirmativa, falsa, traz uma ideia de mercado incompatível com o modelo.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração e Governança Pública#- Administração Pública do modelo racional-legal ao paradigma pós burocrático;]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (doutrina de administração); heading sem o ponto
+> > [[P1 - Administração e Governança Pública#Nova Governança Pública e Estado Neoweberiano]] — exato (Novo Serviço Público, Denhardt)
+> > **Fonte:** cofre · relatório da Comissão do Serviço Público da Nova Zelândia (2019), sobre Denhardt e Denhardt (gravado em 13/12/2026)
 
 ### Q51
 

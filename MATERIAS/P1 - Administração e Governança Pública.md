@@ -240,8 +240,32 @@ Exemplo do PDF (p. 34): campanha para recolher 1.000 armas com 100 servidores e 
 
 **Estado Neoweberiano** (NWS) (só pelo comentário de questão, PDF Reformas, p. 43–44): conceito de **Pollitt e Bouckaert (2004)**, depois do declínio da NPM. É uma <mark>adaptação do paradigma weberiano que incorpora elementos da NPM</mark>: reafirma a autoridade do Estado, revaloriza os princípios burocráticos (impessoalidade, mérito) e adota seletivamente ferramentas gerenciais (foco em resultados), com o cidadão visto como membro de uma coletividade.
 
+**Novo Serviço Público** (NSP, Janet e Robert Denhardt) *(fonte externa: Scott, *Service, citizenship, and the public interest: New Public Service and our public service reforms*, Te Kawa Mataaho / Comissão do Serviço Público da Nova Zelândia, 28/11/2019, CC BY 4.0, que segue Denhardt e Denhardt, *The New Public Service: Serving, not Steering*, Routledge, 2015, p. 43)*: sucessor proposto da administração tradicional e da NPM. Contra o *steer, not row* da NPM, o lema é <mark style="background:rgba(255,0,0,0.25)">servir, não dirigir</mark> (*serving, not steering*). Sete princípios:
+1. **Servir cidadãos, não clientes:** o interesse público vem do <mark style="background:rgba(255,0,0,0.25)">diálogo sobre valores compartilhados</mark>, não da soma de interesses individuais; o servidor constrói confiança e colaboração com os cidadãos e entre eles.
+2. **Buscar o interesse público:** construir uma noção coletiva de interesse público, com interesses e responsabilidade compartilhados, em vez de soluções rápidas guiadas por escolhas individuais.
+3. **Valorizar a cidadania acima do empreendedorismo:** o interesse público avança mais com servidores e cidadãos comprometidos com a sociedade do que com <mark style="background:rgba(255,0,0,0.25)">gestores empreendedores que agem como se o dinheiro público fosse seu</mark>.
+4. **Pensar estrategicamente, agir democraticamente:** necessidades públicas atendidas por esforços coletivos e processos colaborativos.
+5. **A accountability não é simples:** olhar além do mercado: lei e Constituição, valores da comunidade, normas políticas, padrões profissionais e interesses dos cidadãos.
+6. **Servir em vez de dirigir:** <mark style="background:rgba(255,0,0,0.25)">liderança compartilhada</mark> e baseada em valores, que ajuda os cidadãos a articular e atender seus interesses comuns, em vez de controlar a sociedade.
+7. **Valorizar as pessoas, não só a produtividade:** colaboração e liderança compartilhada, com respeito a todos.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q50 (gab. A · oficial)
+> **Trecho usado:** os sete princípios do NSP acima.
+> **Como cobrou:** V/F de coerência com o NSP; a certa é "(A) V, F e V." 1º (eficiência não basta, legitimidade, liderança compartilhada): V. 2º (mercado e empreendedorismo no cerne da reforma): F. 3º (cidadão não é cliente, engajamento, colaboração e coprodução): V.
+> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q50]] · relatório da Comissão do Serviço Público da Nova Zelândia (fonte acima).
+
+> [!tip]- Lupa: os três itens da Q50
+> **A ideia em uma frase:** o NSP é a resposta democrática à NPM; tudo que puser mercado, cliente ou empreendedor no centro é NPM, não NSP.
+>
+> **O passo a passo:**
+> 1. 1º item: "eficiência não encerra os objetivos" e "liderança compartilhada" = princípios 6 e 7 → **V**.
+> 2. 2º item: "mecanismos de mercado", "empreendedorismo", "práticas do setor privado" = NPM, contra o princípio 3 → **F**.
+> 3. 3º item: "não como mero usuário ou cliente", engajamento e colaboração = princípios 1 e 4 → **V**.
+>
+> **O erro clássico:** confundir NSP com NPM porque os dois são pós-burocráticos. A palavra "cliente" é da NPM; o NSP fala em **cidadão**.
+
 > [!warning]- Lastro só em comentário de questão
-> O Estado Neoweberiano não tem seção de teoria nos PDFs; o que está acima vem dos comentários das questões FGV do TCE-RR 2025. O **novo serviço público** (Denhardt), cobrado na RFB 2023 (Q50), não aparece em nenhum dos dois PDFs.
+> O Estado Neoweberiano não tem seção de teoria nos PDFs; o que está acima vem dos comentários das questões FGV do TCE-RR 2025. O **novo serviço público** (Denhardt), cobrado na RFB 2023 (Q50), também não aparece nos PDFs: o bloco acima vem de fonte externa.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - TCE-RR 2025: paradigma pós-burocrático que incorpora lições da NPM com foco em valor e coordenação → **Nova Governança Pública** (p. 46).
@@ -252,7 +276,9 @@ Exemplo do PDF (p. 34): campanha para recolher 1.000 armas com 100 servidores e 
 > [!info]- Ponte
 > - [[#Objetivos da GPR e valor público]]: valor público pelo lado da gestão para resultados.
 > - [[#Processos participativos: conceito e níveis de participação]]: a participação que a NPG valoriza.
-> - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q50]]: o novo serviço público, outro paradigma pós-burocrático, ainda sem fonte no cofre.
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q50]]: o novo serviço público, outro paradigma pós-burocrático (bloco acima).
+> - Coprodução (acima, nesta seção): o 3º item da Q50 descreve o serviço público como coprodução.
+> - [[#- Descentralização e democracia; Participação, atores sociais e controle social; Gestão local, cidadania e equidade social.]]: o Estado-rede de Castells (Q47), outra leitura de Estado que compartilha a gestão com a sociedade.
 
 ## - Evolução da administração pública no Brasil;
 ### 1. REFORMAS ADMINISTRATIVAS
@@ -1079,6 +1105,12 @@ As três previnem o abuso de poder: obrigam a transparência, forçam a justific
 
 > [!warning]- Pendência
 > A RFB 2023 (Q48) cobrou a **dimensão dialógica** da accountability (dialética e argumentação crítica nos conselhos de políticas públicas). O PDF não traz essa classificação; falta fonte para tratar das dimensões tecnicistas e não tecnicistas.
+>
+> **Busca de 13/12/2026, sem fonte primária:** "dimensão dialógica", "accountability dialógica" e "tecnicistas e não tecnicistas" só aparecem em bancos de questões com a própria Q48. Artigos sobre conselhos gestores (Gonçalves e outros, *Revista de Contabilidade e Organizações*, USP, 2021; Mucci e Mafra, RAP, 2016, sobre mediação dialógica) não trazem essa tipologia. Provável origem: artigo acadêmico não localizado.
+>
+> **Ponte (sem lastro para o termo):** a **justificação** de Schedler, na tabela acima, é o lado argumentativo da accountability (explicar e responder pelas decisões). Resumos de Schedler (1999) dividem a *answerability* em informação e argumentação, mas nenhuma fonte lida chama isso de "dialógica".
+>
+> **Regra de prova (exemplo ilustrativo, sem lastro):** enunciado com "dialética", "argumentação crítica" ou "contraposição de ideias", indo além do controle → **dimensão dialógica**; "tecnocrática" e "burocrática" são o lado tecnicista que a questão quer superar.
 
 ### Tipos de accountability: horizontal, vertical e societal
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1596,8 +1628,39 @@ Outros que costumam aparecer: plataforma única (II); linguagem clara (VII); int
 ### - Descentralização e democracia; Participação, atores sociais e controle social; Gestão local, cidadania e equidade social.
 - [ ] status [dom:: 2] [peso:: 2]
 
+**Estado-rede (Castells)** *(fonte externa: ENAP, slides do Curso de Formação Inicial para EPPGG 2010 (repositório ENAP, item 1/1015), resumo de Castells, "Para o Estado-rede", em *Sociedade e Estado em Transformação* (org. Bresser-Pereira, Wilheim e Sola, 1999))*:
+
+- **Conceito:** instituições que <mark style="background:rgba(255,0,0,0.25)">compartilham a autoridade</mark> entre os níveis local, estadual, regional, nacional e supranacional, inclusive ONGs; articula o local e o global numa rede. As intervenções mais eficazes são as feitas <mark style="background:rgba(255,0,0,0.25)">em rede, de forma coordenada</mark>: cada nível de Estado vira um nó.
+- **Os oito princípios para construir o Estado-rede:**
+  1. **Subsidiariedade:** a gestão ocorre <mark style="background:rgba(255,0,0,0.25)">no nível mais próximo possível dos cidadãos</mark> e dos problemas, onde possa ser eficaz; <mark style="background:rgba(255,0,0,0.25)">em tudo que o Estado não seja necessário, deve ser substituído pela sociedade</mark>; e cabe ao Estado redistribuir riqueza para corrigir desigualdades estruturais.
+  2. **Flexibilidade** na organização e na atuação: o Estado não pode mais só decretar e controlar; negocia e intervém caso a caso.
+  3. **Coordenação**: cooperação permanente entre as administrações locais, regionais, nacionais e supranacionais.
+  4. **Participação cidadã.**
+  5. **Transparência administrativa.**
+  6. **Modernização tecnológica.**
+  7. **Transformação dos agentes da administração**: profissionalização, boa remuneração, redução de pessoal administrativo, contratação pelo regime trabalhista privado e controle de produtividade.
+  8. **Retroação na gestão**: administradores com autonomia para mudar suas regras a partir da autoavaliação dos resultados.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q47 (gab. B · oficial)
+> **Trecho usado:** a subsidiariedade acima.
+> **Como cobrou:** pediu a opção que explica a subsidiariedade; a certa é "(B) O Estado deve ser substituído pela sociedade em tudo que não seja essencial."
+> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q47]] · slides da ENAP sobre Castells (fonte acima).
+
+> [!tip]- Lupa: as erradas da Q47 são outros princípios da lista
+> **A ideia em uma frase:** a FGV pegou a lista dos oito princípios e trocou o rótulo; só a (B) descreve a subsidiariedade.
+>
+> **O passo a passo:**
+> 1. (A) decisões públicas contra a corrupção: é a **transparência administrativa** (5).
+> 2. (C) equipamentos, softwares e capacitação: é a **modernização tecnológica** (6), com um pedaço da transformação dos agentes (7).
+> 3. (E) boa remuneração para atrair os melhores: é a **transformação dos agentes** (7). O "subsidia" está lá para confundir com subsidiariedade.
+> 4. (D) implementação "de cima para baixo": contraria a **flexibilidade** (2) e a **coordenação** em rede (3).
+>
+> **O erro clássico:** ligar "subsidiariedade" a "subsídio" (dinheiro, remuneração). Aqui o sentido é o Estado sair do que a sociedade (ou o nível mais próximo) faz bem.
+
 > [!info]- Ponte
-> Participação e controle social: [[#Processos participativos: conceito e níveis de participação]], [[#Conselhos de gestão: conceito e natureza]], [[#Orçamento participativo]], [[#Conferências de políticas públicas]] e [[#Audiências públicas]]. Estado-rede e subsidiariedade (RFB 2023, Q47) ainda sem fonte no cofre.
+> Participação e controle social: [[#Processos participativos: conceito e níveis de participação]], [[#Conselhos de gestão: conceito e natureza]], [[#Orçamento participativo]], [[#Conferências de políticas públicas]] e [[#Audiências públicas]].
+> - [[#Nova Governança Pública e Estado Neoweberiano]]: redes interorganizacionais e **coprodução** (Estado e sociedade produzem o serviço juntos), parentes do Estado-rede.
+> - [[P1 - Direito Administrativo#Intranscendência das sanções e outros princípios]]: ⚠️ lá a subsidiariedade é o Estado fazer o que lhe é próprio e atuar de forma **supletiva** no resto; em Castells ela também diz que a gestão fica **no nível mais próximo do cidadão**.
 
 ### - Corrupção e políticas públicas: fatores que influenciam a incidência de corrupção e fatores que promovem a qualidade das políticas públicas. 
 - [ ] status [dom:: 2] [peso:: 2]

@@ -45,4 +45,4 @@ Nota temática prioritária voltada ao fechamento de duas lacunas absolutas no B
 
 - [x] Teoria dos PDFs 7 e 8 lida e gravada em 07/12/2026; as questões comentadas serviram só para medir a incidência.
 - [ ] O quadro dos 4 sistemas de Likert (PDF 7, p. 24–26) é imagem: a nota só traz os nomes e a gradação; conferir no PDF.
-- [ ] Achar fonte para a teoria dos quatro impulsos (Lawrence e Nohria), cobrada na Q44 da RFB 2023 e ausente do PDF 8.
+- [x] Achar fonte para a teoria dos quatro impulsos (Lawrence e Nohria), cobrada na Q44 da RFB 2023 e ausente do PDF 8: gravada em 13/12/2026 em [[P1 - Administração Geral#Teorias de conteúdo]] (HBS Working Knowledge, Harvard Magazine e HBR). "Proativo/reativo" continua sem lastro.

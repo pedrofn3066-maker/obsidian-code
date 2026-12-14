@@ -9048,6 +9048,22 @@ O art. 2º da Lei 8.397/92 apresenta um rol exemplificativo de situações que j
 - Tem inscrição cadastral declarada inapta
     
 - Pratica outros atos que dificultem ou impeçam a satisfação do crédito
+
+⚠️ A lista acima resume. No texto da lei, o inciso I também alcança quem <mark style="background:rgba(255,0,0,0.25)">deixa de pagar a obrigação no prazo fixado</mark> e o inciso V, "a", ressalva o crédito <mark style="background:rgba(255,0,0,0.25)">com exigibilidade suspensa</mark>. *(Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)*
+
+> [!quote]- Texto literal: art. 2º da Lei 8.397/92 (redação da Lei 9.532/97; Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
+> Art. 2º A medida cautelar fiscal poderá ser requerida contra o sujeito passivo de crédito tributário ou não tributário, quando o devedor:
+> I - sem domicílio certo, intenta ausentar-se ou alienar bens que possui ou deixa de pagar a obrigação no prazo fixado;
+> II - tendo domicílio certo, ausenta-se ou tenta se ausentar, visando a elidir o adimplemento da obrigação;
+> III - caindo em insolvência, aliena ou tenta alienar bens;
+> IV - contrai ou tenta contrair dívidas que comprometam a liquidez do seu patrimônio;
+> V - notificado pela Fazenda Pública para que proceda ao recolhimento do crédito fiscal:
+> a) deixa de pagá-lo no prazo legal, salvo se suspensa sua exigibilidade;
+> b) põe ou tenta por seus bens em nome de terceiros;
+> VI - possui débitos, inscritos ou não em Dívida Ativa, que somados ultrapassem trinta por cento do seu patrimônio conhecido;
+> VII - aliena bens ou direitos sem proceder à devida comunicação ao órgão da Fazenda Pública competente, quando exigível em virtude de lei;
+> VIII - tem sua inscrição no cadastro de contribuintes declarada inapta, pelo órgão fazendário;
+> IX - pratica outros atos que dificultem ou impeçam a satisfação do crédito.
     
 
 ### 5.2. Requisitos para Concessão
@@ -9075,6 +9091,13 @@ Para a concessão da medida cautelar fiscal, são essenciais **dois requisitos**
     - Notificado para recolhimento, **põe bens em nome de terceiros**
         
     - **Aliena bens sem comunicar ao órgão fazendário** quando exigível
+
+As duas exceções são os incisos <mark style="background:rgba(255,0,0,0.25)">V, "b", e VII</mark> do art. 2º (art. 1º, parágrafo único). *(Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)*
+
+> [!quote]- Texto literal: art. 1º da Lei 8.397/92 (redação da Lei 9.532/97; Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
+> Art. 1º O procedimento cautelar fiscal poderá ser instaurado após a constituição do crédito, inclusive no curso da execução judicial da Dívida Ativa da União, dos Estados, do Distrito Federal, dos Municípios e respectivas autarquias.
+>
+> Parágrafo único. O requerimento da medida cautelar, na hipótese dos incisos V, alínea "b", e VII, do art. 2º, independe da prévia constituição do crédito tributário.
         
 
 ### 5.4. Efeitos da Medida Cautelar Fiscal
@@ -9100,6 +9123,23 @@ Quando proposta contra pessoa jurídica, a indisponibilidade recai **<mark style
     
 
 ⚠️ O STJ entende que, <mark style="background:rgba(255,0,0,0.25)">nos casos de fraude, a indisponibilidade não se limita ao ativo permanente</mark>, podendo atingir quaisquer bens da pessoa jurídica.
+
+🚨 **Detalhes do art. 4º** *(Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)*:
+
+- **Momento da extensão (§ 1º):** a extensão aos bens do controlador e de quem tem poderes para fazer a empresa cumprir as obrigações fiscais olha quem ocupava a posição <mark style="background:rgba(255,0,0,0.25)">ao tempo do fato gerador</mark>, no lançamento de ofício, ou <mark style="background:rgba(255,0,0,0.25)">ao tempo do inadimplemento</mark>, nos demais casos.
+- **Bens adquiridos depois (§ 2º):** a indisponibilidade pode alcançar bens adquiridos <mark style="background:rgba(255,0,0,0.25)">a qualquer título</mark> pelo requerido ou pelos administradores do § 1º, desde que capaz de frustrar a pretensão da Fazenda.
+- **Comunicação (§ 3º):** decretada a medida, comunica-se <mark style="background:rgba(255,0,0,0.25)">imediatamente</mark> ao registro de imóveis, ao Banco Central, à CVM e às demais repartições que registram transferência de bens.
+
+> [!quote]- Texto literal: art. 4º da Lei 8.397/92 (Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
+> Art. 4º A decretação da medida cautelar fiscal produzirá, de imediato, a indisponibilidade dos bens do requerido, até o limite da satisfação da obrigação.
+>
+> § 1º Na hipótese de pessoa jurídica, a indisponibilidade recairá somente sobre os bens do ativo permanente, podendo, ainda, ser estendida aos bens do acionista controlador e aos dos que em razão do contrato social ou estatuto tenham poderes para fazer a empresa cumprir suas obrigações fiscais, ao tempo:
+> a) do fato gerador, nos casos de lançamento de ofício;
+> b) do inadimplemento da obrigação fiscal, nos demais casos.
+>
+> § 2º A indisponibilidade patrimonial poderá ser estendida em relação aos bens adquiridos a qualquer título do requerido ou daqueles que estejam ou tenham estado na função de administrador (§ 1º), desde que seja capaz de frustrar a pretensão da Fazenda Pública.
+>
+> § 3º Decretada a medida cautelar fiscal, será comunicada imediatamente ao registro público de imóveis, ao Banco Central do Brasil, à Comissão de Valores Mobiliários e às demais repartições que processem registros de transferência de bens, a fim de que, no âmbito de suas atribuições, façam cumprir a constrição judicial.
 
 ### 5.5. Procedimento
 - [ ] status [dom:: 3] [peso:: 3]
@@ -9128,6 +9168,23 @@ Quando proposta contra pessoa jurídica, a indisponibilidade recai **<mark style
 >
 > Art. 17 - Da sentença que decretar a medida cautelar fiscal caberá apelação, sem efeito suspensivo, salvo se o requerido oferecer garantia.
 
+🚨 **Competência, prazo e autos** *(Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)*:
+
+- **Juiz (art. 5º):** o competente para a execução da Dívida Ativa; se a execução estiver no Tribunal, <mark style="background:rgba(255,0,0,0.25)">o relator do recurso</mark>.
+- **Prazo de contestação (art. 8º):** 15 dias, contados da <mark style="background:rgba(255,0,0,0.25)">juntada aos autos do mandado</mark> de citação cumprido ou, se a liminar foi concedida, do mandado de execução da medida.
+- **Autos (art. 14):** os do procedimento cautelar são <mark style="background:rgba(255,0,0,0.25)">apensados</mark> aos da execução fiscal.
+
+> [!quote]- Texto literal: arts. 5º, 8º e 14 da Lei 8.397/92 (Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
+> Art. 5º A medida cautelar fiscal será requerida ao Juiz competente para a execução judicial da Dívida Ativa da Fazenda Pública.
+> Parágrafo único. Se a execução judicial estiver em Tribunal, será competente o relator do recurso.
+>
+> Art. 8º O requerido será citado para, no prazo de quinze dias, contestar o pedido, indicando as provas que pretenda produzir.
+> Parágrafo único. Conta-se o prazo da juntada aos autos do mandado:
+> a) de citação, devidamente cumprido;
+> b) da execução da medida cautelar fiscal, quando concedida liminarmente.
+>
+> Art. 14. Os autos do procedimento cautelar fiscal serão apensados aos do processo de execução judicial da Dívida Ativa da Fazenda Pública.
+
     
 
 ### 5.6. Eficácia da Medida Cautelar Fiscal
@@ -9135,9 +9192,16 @@ Quando proposta contra pessoa jurídica, a indisponibilidade recai **<mark style
 
 A medida cautelar fiscal **conserva sua eficácia**:
 
-- No prazo de 60 dias, quando em procedimento preparatório
+- No prazo de 60 dias, quando em procedimento preparatório: a Fazenda tem 60 dias para propor a execução, <mark style="background:rgba(255,0,0,0.25)">contados da data em que a exigência se tornar irrecorrível na esfera administrativa</mark> (art. 11)
     
 - Na pendência do processo de execução judicial da Dívida Ativa
+
+Mesmo eficaz, a medida <mark style="background:rgba(255,0,0,0.25)">pode, a qualquer tempo, ser revogada ou modificada</mark> (art. 12, caput). *(Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)*
+
+> [!quote]- Texto literal: arts. 11 e 12, caput, da Lei 8.397/92 (Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
+> Art. 11. Quando a medida cautelar fiscal for concedida em procedimento preparatório, deverá a Fazenda Pública propor a execução judicial da Dívida Ativa no prazo de sessenta dias, contados da data em que a exigência se tornar irrecorrível na esfera administrativa.
+>
+> Art. 12. A medida cautelar fiscal conserva a sua eficácia no prazo do artigo antecedente e na pendência do processo de execução judicial da Dívida Ativa, mas pode, a qualquer tempo, ser revogada ou modificada.
 
 🚨 **Eficácia na suspensão do crédito:** <mark style="background:rgba(255,0,0,0.25)">salvo decisão em contrário</mark>, a medida cautelar fiscal conserva sua eficácia durante o período de <mark style="background:rgba(255,0,0,0.25)">suspensão do crédito tributário ou não tributário</mark> (art. 12, parágrafo único). *(Resumo Execução Fiscal, p. 64–65)*
 
@@ -9159,6 +9223,55 @@ A **eficácia** da medida cautelar fiscal **cessa** (art. 13):
     
 - Se o requerido promover a **quitação do débito em execução**
 
+⚠️ Cessada a eficácia por qualquer motivo, <mark style="background:rgba(255,0,0,0.25)">é defeso à Fazenda repetir o pedido pelo mesmo fundamento</mark> (art. 13, parágrafo único). *(Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)*
+
+> [!quote]- Texto literal: art. 13 da Lei 8.397/92 (Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
+> Art. 13. Cessa a eficácia da medida cautelar fiscal:
+> I - se a Fazenda Pública não propuser a execução judicial da Dívida Ativa no prazo fixado no art. 11 desta lei;
+> II - se não for executada dentro de trinta dias;
+> III - se for julgada extinta a execução judicial da Dívida Ativa da Fazenda Pública;
+> IV - se o requerido promover a quitação do débito que está sendo executado.
+> Parágrafo único. Se, por qualquer motivo, cessar a eficácia da medida, é defeso à Fazenda Pública repetir o pedido pelo mesmo fundamento.
+
+
+
+### 5.8. Substituição por garantia, indeferimento e coisa julgada
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q34 (gab. B · oficial)
+> **Trecho usado:** "poderá ser substituída, a qualquer tempo, pela prestação de garantia" (2º item, V) e "não obsta a que a Fazenda Pública intente a execução" (3º item, F)
+> **Como cobrou:** literalidade, em V/F; a certa é "(B) V, V e F." O 1º item (ativo permanente) está em [[#5.4. Efeitos da Medida Cautelar Fiscal]].
+> **Lastro:** arts. 4º, § 1º, 10 e 15 da Lei 8.397/92 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q34]]
+
+*(Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)*
+
+- **Substituição (art. 10):** a medida decretada pode ser substituída <mark style="background:rgba(255,0,0,0.25)">a qualquer tempo</mark> pela prestação de garantia no valor da pretensão da Fazenda, <mark style="background:rgba(255,0,0,0.25)">na forma do art. 9º da LEF</mark> (depósito, fiança bancária, seguro garantia, penhora).
+- **Oitiva da Fazenda (art. 10, parágrafo único):** a Fazenda é ouvida <mark style="background:rgba(255,0,0,0.25)">necessariamente</mark> sobre o pedido, em <mark style="background:rgba(255,0,0,0.25)">5 dias</mark>; se ficar calada, presume-se que concorda.
+- **Indeferimento (art. 15):** <mark style="background:rgba(255,0,0,0.25)">não obsta</mark> a execução fiscal nem influi no julgamento dela, <mark style="background:rgba(255,0,0,0.25)">salvo</mark> se o juiz, na cautelar, acolher pagamento, compensação, transação, remissão, prescrição ou decadência, conversão do depósito em renda ou outra modalidade de extinção.
+- **Coisa julgada (art. 16):** fora a ressalva do art. 15, a sentença da cautelar <mark style="background:rgba(255,0,0,0.25)">não faz coisa julgada</mark> em relação à execução fiscal.
+
+> [!tip]- Lupa: os três itens da Q34 (RFB 2023)
+> **A ideia em uma frase:** a cautelar é acessória da execução. Pode ser trocada por garantia, e perder a cautelar não tira da Fazenda o direito de executar.
+>
+> **O passo a passo:**
+> 1. "Indisponibilidade de PJ só no ativo permanente": **V**, é o literal do art. 4º, § 1º.
+> 2. "Substituível a qualquer tempo por seguro garantia, ouvida necessariamente a Fazenda": **V**. O art. 10 manda para o art. 9º da LEF, que inclui o seguro garantia, e o parágrafo único diz "ouvida necessariamente".
+> 3. "O indeferimento obsta a execução": **F**. O art. 15 diz o contrário; a única exceção é o juiz reconhecer, já na cautelar, a extinção do crédito (pagamento, prescrição, decadência etc.).
+>
+> **O erro clássico:** ler a exceção do art. 15 como regra e achar que perder a cautelar impede a execução; ou achar que a substituição depende de concordância expressa da Fazenda (o silêncio em 5 dias vale como aceite).
+
+> [!quote]- Texto literal: arts. 10, 15 e 16 da Lei 8.397/92 (Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
+> Art. 10. A medida cautelar fiscal decretada poderá ser substituída, a qualquer tempo, pela prestação de garantia correspondente ao valor da prestação da Fazenda Pública, na forma do art. 9º da Lei nº 6.830, de 22 de setembro de 1980.
+> Parágrafo único. A Fazenda Pública será ouvida necessariamente sobre o pedido de substituição, no prazo de cinco dias, presumindo-se da omissão a sua aquiescência.
+>
+> Art. 15. O indeferimento da medida cautelar fiscal não obsta a que a Fazenda Pública intente a execução judicial da Dívida Ativa, nem influi no julgamento desta, salvo se o Juiz, no procedimento cautelar fiscal, acolher alegação de pagamento, de compensação, de transação, de remissão, de prescrição ou decadência, de conversão do depósito em renda, ou qualquer outra modalidade de extinção da pretensão deduzida.
+>
+> Art. 16. Ressalvado o disposto no art. 15, a sentença proferida na medida cautelar fiscal não faz coisa julgada, relativamente à execução judicial da Dívida Ativa da Fazenda Pública.
+
+> [!info]- Ponte
+> - [[#2.5.3. Garantia da Execução]]: o art. 9º da LEF, para onde o art. 10 remete (depósito, fiança bancária, seguro garantia, penhora).
+> - [[#Suspensão do Crédito tributário]]: o seguro garantia aceito pelo credor suspende a exigibilidade (CTN, art. 151, X).
+> - [[#Decadência e prescrição (arts. 173 e 174)]]: prescrição e decadência reconhecidas na cautelar são a exceção do art. 15.
 
 
 ## Ricardo Alexandre

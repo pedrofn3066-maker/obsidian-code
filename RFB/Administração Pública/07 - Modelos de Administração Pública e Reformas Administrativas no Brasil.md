@@ -42,11 +42,11 @@ Nota temática de recalibragem FGV para o Bloco A de [[P1 - Administração e Go
 
 ## Incidência
 
-- RFB 2023, Q50 (novo serviço público, Denhardt): **sem fonte** nos dois PDFs; ponte no ### da Nova Governança Pública.
+- RFB 2023, Q50 (novo serviço público, Denhardt): **sem fonte** nos dois PDFs; ponte no ### da Nova Governança Pública. ✅ 13/12/2026: os sete princípios entraram em [[P1 - Administração e Governança Pública#Nova Governança Pública e Estado Neoweberiano]], com fonte externa (Comissão do Serviço Público da Nova Zelândia, 2019).
 - Nenhuma questão de modelos ou reformas nas provas FGV de SEFAZ-MG 2023 e SEFAZ-AM 2022 do cofre.
 
 ## Pendências
 
 - DL 200/67: conferir o art. 6º (o PDF só parafraseia) e a redação vigente dos arts. 7º a 14 no Planalto (a página recusou a conexão em 08/12/2026).
-- Novo serviço público (Denhardt), cobrado na RFB 2023 Q50, e Estado Neoweberiano (só em comentário de questão): buscar fonte.
+- ~~Novo serviço público (Denhardt), cobrado na RFB 2023 Q50~~ (feito em 13/12/2026) e Estado Neoweberiano (só em comentário de questão): buscar fonte.
 - Reforma da previdência de 1998 (PDF 3, p. 27–29) não distribuída: regras superadas pela EC 103/2019.

@@ -688,9 +688,8 @@
 > > **V, V, F — (B).** A indisponibilidade de PJ recai <mark style="background:#fff88f">somente sobre o ativo permanente</mark>; a cautelar pode ser substituída por seguro garantia, ouvida a Fazenda; e o indeferimento **não** impede a execução (art. 15), salvo se o juiz reconhecer decadência ou prescrição.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#5. Medida Cautelar Fiscal]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:7587` · cofre (art. 4º) + resolução própria (arts. 10 e 15 da Lei 8.397/92)
+> > [[P2 - Direito Tributário#5.4. Efeitos da Medida Cautelar Fiscal]] (1º item) e [[P2 - Direito Tributário#5.8. Substituição por garantia, indeferimento e coisa julgada]] (2º e 3º itens) — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre · arts. 4º, § 1º, 10 e 15 da Lei 8.397/92 (Planalto, conferido em 13/12/2026)
 
 ### Q35
 

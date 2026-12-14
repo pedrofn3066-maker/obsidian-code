@@ -46,4 +46,4 @@ Nota temática prioritária voltada ao fechamento de duas lacunas absolutas no B
 
 - [x] Teoria dos PDFs 15 e 16 lida e gravada em 07/12/2026; as questões comentadas serviram só para medir a incidência.
 - [ ] Os quadros gestão tradicional × por competências (PDF 16, p. 12) e recrutamento e seleção tradicional × por competências (p. 38–39) são imagem: não foram transcritos; conferir no PDF.
-- [ ] O "plano de desenvolvimento individual" do 1º item da Q45 não aparece com esse nome no PDF 15.
+- [x] O "plano de desenvolvimento individual" do 1º item da Q45 não aparece com esse nome no PDF 15: resolvido em 13/12/2026, o item se sustenta na p. 58 (diferentes perspectivas, facilita o autodesenvolvimento), gravada em [[P1 - Administração Geral#Métodos de avaliação de desempenho]].

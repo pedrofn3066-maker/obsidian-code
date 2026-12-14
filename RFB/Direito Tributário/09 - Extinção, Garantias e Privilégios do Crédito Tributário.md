@@ -52,4 +52,4 @@ Ficha temática voltada à calibragem FGV sem duplicar a teoria extensa de [[P2 
 ## Pendências
 
 - REsp 646.328/RS (restituição de crédito prescrito pago) só pelo comentário do PDF.
-- A Q34 da AFRFB 2023 (cautelar fiscal) não está nesses PDFs.
+- ✅ A Q34 da AFRFB 2023 (cautelar fiscal) não está nesses PDFs: resolvida em 13/12/2026 pela fonte oficial (Lei 8.397/1992, Planalto), em [[P2 - Direito Tributário#5.8. Substituição por garantia, indeferimento e coisa julgada]] e nos complementos dos `###` 5.1 a 5.7.

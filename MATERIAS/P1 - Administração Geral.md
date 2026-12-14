@@ -2647,7 +2647,7 @@ A gestão do desempenho mantém e melhora o desempenho e estimula o desenvolvime
 - **Mistos**: combinação de métodos sob medida para a organização.
 
 **Modernos** (p. 57–64):
-- **360°**: avaliação circular, que **permite o anonimato** dos avaliadores. Tem informação rica, reduz o halo, enfatiza o espírito de equipe e considera clientes internos e externos. ⚠️ Por outro lado, é complexa e cara, pode gerar avaliações conflitivas, pode intimidar o avaliado, **exige treinar os avaliadores** e é suscetível a **conluio** e parcialidade.
+- **360°**: avaliação circular, que **permite o anonimato** dos avaliadores. Tem informação rica, reduz o halo, enfatiza o espírito de equipe e considera clientes internos e externos. O avaliado recebe feedback sobre <mark style="background:rgba(255,0,0,0.25)">todas as funções e papéis</mark> que desempenha, com avaliações de <mark style="background:rgba(255,0,0,0.25)">diferentes perspectivas</mark>, e o método <mark style="background:rgba(255,0,0,0.25)">facilita o autodesenvolvimento</mark> (p. 57–58). ⚠️ O nome "plano de desenvolvimento individual" (PDI) não está no PDF: é da prática de RH, e a FGV o usou como consequência natural de reunir as perspectivas (Q45). ⚠️ Por outro lado, é complexa e cara, pode gerar avaliações conflitivas, pode intimidar o avaliado, **exige treinar os avaliadores** e é suscetível a **conluio** e parcialidade.
 - **APPO** (avaliação participativa por objetivos): o desempenho é **negociado**, não imposto. As 6 etapas de Chiavenato:
   1. objetivos consensuais;
   2. comprometimento pessoal;
@@ -2670,7 +2670,7 @@ A gestão do desempenho mantém e melhora o desempenho e estimula o desenvolvime
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q45 (gab. A · oficial)
 > **Trecho usado:** a 360° acima (quem avalia, vantagens e desvantagens) e a linha da 360° em [[#Avaliação de desempenho: objetivos, critérios e quem avalia]].
 > **Como cobrou:** V/F em 3 itens; a certa é "(A) V, F e V". 1º (com todas as avaliações reunidas, monta-se um plano de desenvolvimento individual a partir das diferentes perspectivas): verdadeiro. 2º (só colaboradores internos, evitando pessoas de fora): **falso**, porque a 360° inclui clientes externos, fornecedores e parceiros. 3º (informação diversificada, mas de sistematização complexa, dependente de treinar os avaliadores e sujeita a conluio): verdadeiro.
-> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q45]] · PDF p. 29 e 57–59. O "plano de desenvolvimento individual" do 1º item não aparece com esse nome no PDF, que fala em facilitar o autodesenvolvimento.
+> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q45]] · PDF p. 29 e 57–59. O 1º item é sustentado pela p. 58 (avaliações de diferentes perspectivas, que facilitam o autodesenvolvimento); o nome "plano de desenvolvimento individual" é da prática de RH, não do PDF.
 
 > [!tip]- Lupa: como separar os métodos que se parecem
 > - **Escolha forçada × frases descritivas**: blocos e escolha obrigatória × lista solta e escolha livre.
@@ -3836,10 +3836,28 @@ Diferenças: as necessidades podem ser buscadas **ao mesmo tempo** (sem pré-req
 - **Y** (visão positiva e moderna): as pessoas gostam de trabalhar, aceitam responsabilidade e se autocontrolam; gestor participativo, que delega e descentraliza. Combina com ambiente dinâmico.
 - ⚠️ "O homem médio não gosta do trabalho e o evita" é pressuposto da **Teoria X**.
 
+**Lawrence e Nohria, teoria dos quatro impulsos** (*Driven: How Human Nature Shapes Our Choices*, 2002; fora do PDF do curso, fonte externa abaixo):
+- Todo ser humano tem **quatro impulsos inatos e independentes**: <mark style="background:rgba(255,0,0,0.25)">adquirir</mark> (bens, status; leva à competição), <mark style="background:rgba(255,0,0,0.25)">vincular-se</mark> (laços de cuidado mútuo), <mark style="background:rgba(255,0,0,0.25)">aprender ou compreender</mark> (curiosidade, resolver o que não se entende) e <mark style="background:rgba(255,0,0,0.25)">defender</mark> (proteger o que se tem e o grupo). *(Lawrence e Nohria, trecho de *Driven* no HBS Working Knowledge, 09/10/2001; Harvard Magazine, ago. 2011)*
+- O HBR os chama de "impulsos **emocionais** básicos". *(Nohria, Groysberg e Lee, HBR, jul./ago. 2008 (resumo))*
+- O comportamento é <mark style="background:rgba(255,0,0,0.25)">a tentativa do cérebro de manter o equilíbrio</mark> entre os quatro; a pessoa busca esse equilíbrio na vida, muitas vezes com ajuda das instituições. *(Harvard Magazine, ago. 2011; Lawrence e Nohria, trecho de *Driven* no HBS Working Knowledge, 09/10/2001)*
+- No trabalho: <mark style="background:rgba(255,0,0,0.25)">todo cargo deve permitir atender os quatro</mark>, em grau razoável; organizações tendem a exagerar um só, e isso frustra os outros. *(Lawrence e Nohria, trecho de *Driven* no HBS Working Knowledge, 09/10/2001)*
+- Pesquisa de Nohria e colegas (2008): o melhor resultado veio com os <mark style="background:rgba(255,0,0,0.25)">quatro atendidos ao mesmo tempo</mark>; quando um falha, a satisfação cai nos outros. Alavancas: sistema de recompensa, cultura, sistemas de gestão e desenho de cargos. *(Harvard Magazine, ago. 2011)*
+- ⚠️ As fontes acima **não** chamam impulso algum de "proativo" ou "reativo", e "teoria de conteúdo" é classificação didática (os impulsos dizem *o que* move a pessoa): **sem lastro** nas fontes, cuidado se a banca usar esses rótulos.
+
+> [!tip]- Lupa: o 1º item da Q44 (RFB 2023)
+> **A ideia em uma frase:** os impulsos são emocionais, mas a teoria diz que o cérebro **equilibra** os quatro; nada nela diz que as emoções ficam fora do alcance da razão.
+>
+> **O passo a passo:**
+> 1. Ache o verbo forte: "definem nossas emoções e **impedem** que elas sejam racionalmente trabalhadas".
+> 2. Compare com a teoria: o comportamento é a tentativa de **equilibrar** os impulsos, e a gestão pode atendê-los pelo cargo, pela recompensa e pela cultura.
+> 3. Se a emoção não pudesse ser trabalhada, a teoria não teria aplicação na gestão: o item é **F**.
+>
+> **O erro clássico:** marcar V porque "impulso" soa como algo incontrolável. A FGV pôs o absoluto ("impedem") para pegar essa leitura.
+
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q44 (gab. B · oficial)
 > **Trecho usado:** Maslow acima (a próxima necessidade não satisfeita é a que motiva) e a equidade em [[#Teorias de processo]].
 > **Como cobrou:** V/F em 3 itens; a certa é "(B) F, V e V". 1º item (teoria dos **quatro impulsos**): falso, porque diz que os impulsos "impedem" que as emoções sejam trabalhadas racionalmente. 2º (equidade, comparação esforço × recompensa): verdadeiro. 3º (Maslow, da fisiológica à autorrealização): verdadeiro.
-> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q44]] · a teoria dos quatro impulsos (Lawrence e Nohria) **não está no PDF**: sem lastro no cofre além do gabarito.
+> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q44]] · a teoria dos quatro impulsos (Lawrence e Nohria) não está no PDF; está no bloco *Lawrence e Nohria* acima, com fonte externa (HBS Working Knowledge, Harvard Magazine, HBR).
 
 > [!tip]- Lupa: Maslow × Alderfer × Herzberg
 > - Maslow: **5** degraus, **um de cada vez**, sobe ao satisfazer.

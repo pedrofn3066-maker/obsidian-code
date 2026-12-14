@@ -47,6 +47,7 @@ Nota temática prioritária voltada ao fechamento de lacunas em [[P1 - Administr
 
 - [x] Teoria do PDF 4 (p. 3–54) lida e gravada em 08/12/2026. As questões comentadas serviram só para medir a incidência.
 - [ ] RFB 2023: a Q51 (três linhas de defesa) está coberta; a Q48 (accountability **dialógica**, dimensões tecnicistas e não tecnicistas) não está no PDF e precisa de fonte.
+  - 13/12/2026: busca sem fonte primária (só bancos de questões e artigos sem o termo); pendência e ponte com a justificação de Schedler gravadas no callout `Pendência` de [[P1 - Administração e Governança Pública#Conceito e dimensões da accountability]]. Fica aberta.
 - [ ] Decreto 9.203/2017: princípios, diretrizes e mecanismos vêm da transcrição do PDF; o texto do decreto não está no cofre para conferir.
 - [ ] Figuras em imagem fora da nota: sistema de governança (p. 22), princípios corporativos × Banco Mundial (p. 34), sistema de governança corporativa do IBGC (p. 35), três linhas (p. 48) e componentes das práticas (p. 48).
 - [ ] O texto solto antigo sobre governabilidade × governança, as três linhas e o risco estratégico (dentro do `### 3. INTERMEDIAÇÃO DE INTERESSES`) ficou como estava.
