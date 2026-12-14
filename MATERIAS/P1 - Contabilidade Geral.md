@@ -376,7 +376,7 @@ Prova da primeira linha: LC = 200/100 = 2,0; paga 50 com caixa → 150/50 = 3,0 
 ### Índices de Endividamento (Estrutura de Capital)
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q39 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** o endividamento geral mede a "solvência de longo prazo da empresa e sua alavancagem financeira" (linha abaixo da tabela). ⚠️ A cobertura de caixa como índice de solvência de longo prazo não tem fonte no cofre.
 > **Como cobrou:** rol/lista fechada — Indicadores de solvência de longo prazo; a certa é "(C) Índice de Endividamento Total e Cobertura de Caixa."
 > **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q39]]
 
@@ -389,6 +389,8 @@ Medem de onde vem o capital (próprio × terceiros) e o perfil da dívida.
 | Composição do Endividamento (CE) | PC / (PC + PNC) | fatia da dívida total que vence no curto prazo — quanto menor, melhor (dívida mais alongada) |
 | Imobilização do Patrimônio Líquido (IPL) | (Investimentos + Imobilizado + Intangível) / PL | quanto do capital próprio está aplicado no ativo permanente — quanto menor, melhor (sobra PL para financiar o giro) |
 | Imobilização de Recursos Não Correntes (IRNC) | (Investimentos + Imobilizado + Intangível) / (PL + PNC) | idem, mas contra todo o capital de longo prazo (próprio + terceiros) — quanto menor, melhor |
+
+- O endividamento geral está ligado à <mark style="background:rgba(255,0,0,0.25)">solvência de longo prazo</mark> (capacidade de saldar as dívidas de longo prazo) e à **alavancagem financeira**: quanto maior o índice, maior a alavancagem (PDF 37 do Estratégia RFB, p. 47, comentário de questão FGV do MPC-PA).
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q63 (gab. C · preliminar)
 > **Trecho usado:** "Participação de Capital de Terceiros (PCT) (PC + PNC) / PL"

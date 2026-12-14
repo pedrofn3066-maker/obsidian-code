@@ -134,7 +134,7 @@ Some com os 14 pontos de Estatística na Prova I: **29 pontos** para o mesmo cor
 - [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-18
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q31 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** dualidade IC × teste bilateral em [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]]: p0 dentro do IC de 95% não é rejeitado a 5%; fora, é rejeitado (PDF 13 de Estatística, p. 171–191).
 > **Como cobrou:** conceito — Teste de hipótese pelo intervalo de confiança; a certa é "(E) F, F e F."
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q31]]
 

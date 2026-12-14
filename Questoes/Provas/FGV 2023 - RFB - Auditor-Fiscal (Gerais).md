@@ -617,7 +617,7 @@
 > > [!info] 🔗 Na matéria
 > > [[P1 - Estatística#Distribuições Contínuas]] — marcado (callout `Prova anterior`)
 > > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre `MATERIAS/P1 - Estatística.md:1182` · cofre (qui-quadrado) + resolução própria (teorema de Fisher-Cochran)
+> > **Fonte:** cofre (qui-quadrado, item III) + resolução própria: independência entre a média amostral e Q sem lastro (13/12/2026)
 
 ### Q31
 
@@ -637,9 +637,8 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Estatística Aplicada#Testes de hipóteses]] — marcado (callout `Prova anterior`)
-> > [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] — vizinho
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** resolução própria (dualidade IC × teste); nota de Estatística Aplicada sem o ponto
+> > [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] — exato (dualidade IC × teste)
+> > **Fonte:** cofre (dualidade IC × teste bilateral em `P1 - Estatística`, PDF 13, p. 171–191) (13/12/2026)
 
 ### Q32
 
@@ -801,7 +800,7 @@
 > > [[P1 - Administração Geral#- Indicadores de desempenho]] — vizinho
 > > [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)]] — marcado (callout `Prova anterior`)
 > > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre (índices de endividamento) + resolução própria
+> > **Fonte:** cofre (endividamento geral e solvência de longo prazo, PDF 37, p. 47) + resolução própria: cobertura de caixa sem fonte (13/12/2026)
 
 ### Q40
 

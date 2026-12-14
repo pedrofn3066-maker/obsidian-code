@@ -1598,7 +1598,7 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 12 (Distribuições Contínuas), p. 121–125, 134–141 e 145–147.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q30 (gab. C · oficial)
-> **Trecho usado:** "Qui-Quadrado"
+> **Trecho usado:** o pivô (n−1)S²/σ² ~ qui-quadrado com n−1 g.l. (item III) e a média amostral normal com variância σ²/n (item I). ⚠️ A independência entre a média amostral e Q na população normal, que derruba o item II, não tem lastro no cofre.
 > **Como cobrou:** conceito — Distribuição da média e da variância amostral (normal); a certa é "(C) I e III, apenas."
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
 
