@@ -2848,6 +2848,7 @@ Incentivos e vigência para o ano-calendário de 2026 (p. 39–41):
 
 > [!warning]- Limite de 6% × 7%: conferido na IN 1.500 (normas RFB, 07/12/2026)
 > Os **7%** para os incisos I a V (com o desporto) estão no **§ 1º-A** do art. 80 da IN RFB 1.500/2014, na redação da IN 2.299/2025; os incisos I a IV ficam nos **6%** (§ 1º-B, incluído pela mesma IN). O RIR/2018, art. 80, § 1º, ainda soma os incisos I a V nos 6%, e a Lei 9.250, art. 12, § 1º, no Planalto, ainda fala em 12% (valor reduzido depois pela Lei 9.532/1997, art. 22): nem o RIR nem o texto compilado da lei acompanharam. ⚠️ A IN manteve, sem revogar, o § 1º na redação da IN 2.141/2023, que põe o inciso XIII (reciclagem) nos 6%; o § 1º-B não o menciona.
+> ⚠️ **Conferido no DOU (13/12/2026):** o art. 10 da IN 2.299/2025 (DOU de 18/12/2025), que lista o que ela revogou na IN 1.500, não inclui o § 1º do art. 80; o conflito está no próprio texto oficial, não é falha da compilação da Receita.
 >
 > **Texto literal (IN RFB 1.500/2014, art. 80):**
 > § 1º A soma das deduções referidas nos incisos I a IV e XIII do caput não pode reduzir o imposto apurado na DAA em mais de 6% (seis por cento), não sendo aplicável limite específico individualmente. [Redação dada pela IN RFB nº 2.141, de 22 de maio de 2023]
@@ -8290,7 +8291,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 | **Serviços técnicos, assistência técnica, administrativa e semelhantes** (art. 765) | <mark>15%</mark> | Retenção obrigatória na data do pagamento, crédito, entrega, emprego ou remessa (ver também Lei 10.168, art. 2º-A) |
 | **Trabalho (com ou sem vínculo) e serviços em geral** (art. 746) | <mark>25%</mark> | Exclui os serviços técnicos/assistência do art. 765 |
 | **Beneficiário em país ou dependência com tributação favorecida** (art. 744, § 1º) | <mark>25%</mark> | Regra geral (salvo disciplina específica ou tratado) |
-| **Aposentadoria e pensão previdenciária** (STF, **Tema 1174** — p. 24) | <mark>Tabela progressiva mensal</mark> (com redução 2026) | A **tese** só declara **inconstitucional** o IRRF de 25% do art. 7º da Lei 9.779; a tabela progressiva vem do julgado de origem (Turma Recursal da 4ª Região) e do PDF; "exclusiva na fonte, sem deduções e **sem** parcela isenta 65+" é **só pelo PDF** |
+| **Aposentadoria e pensão previdenciária** (STF, **Tema 1174** — p. 24) | <mark>Tabela progressiva mensal</mark> (com redução 2026) | A **tese** só declara **inconstitucional** o IRRF de 25% do art. 7º da Lei 9.779; a regra que a substitui é oficial: IRRF **exclusivo na fonte** pela tabela progressiva (IN 1.500, art. 19, parágrafo único, II, redação da IN 2.299/2025) e **sem deduções nem ajuste anual** (Parecer SEI 3.465/2025/MF, da PGFN); só o "**sem** parcela isenta 65+" segue **só pelo PDF** |
 | **Pensão alimentícia** (direito de família — STF, **ADI 5.422**) | **Não incide** | Vale inclusive para beneficiário não residente (supera o art. 744, I, quanto a alimentos de família) |
 | **Ganho de capital** de bens no Brasil (art. 745) | <mark>15% a 22,5%</mark> (ou **25%** em paraíso fiscal) | Progressiva: 15% até R$ 5M; 17,5% de 5M a 10M; 20% de 10M a 30M; 22,5% acima de 30M; apurado em reais; retido pelo **adquirente** no Brasil ou pelo **procurador** se o adquirente também estiver no exterior |
 
@@ -8311,6 +8312,13 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!quote]- Texto literal: STF, Tema 1.174 da repercussão geral (ARE 1.327.491/SC), tese fixada (Informativo STF 1155/2024, baixado em 07/12/2026)
 > É inconstitucional a sujeição, na forma do art. 7º da Lei nº 9.779/99, com a redação conferida pela Lei nº 13.315/16, dos rendimentos de aposentadoria e de pensão pagos, creditados, entregues, empregados ou remetidos a residentes ou domiciliados no exterior à incidência do imposto de renda na fonte à alíquota de 25% (vinte e cinco por cento).
+
+> [!quote]- Texto literal: IN RFB 1.500/2014, art. 19, parágrafo único (redação da IN RFB 2.299/2025, normas RFB, 07/12/2026); Parecer SEI 3.465/2025/MF (PGFN, site da Receita, 13/12/2026)
+> **IN 1.500**, Art. 19, Parágrafo único. Os rendimentos pagos, creditados, entregues, empregados ou remetidos a residentes no exterior se submetem à incidência do IRRF de forma exclusiva:
+> I - à alíquota de 25% (vinte e cinco por cento), se oriundos do trabalho, com ou sem vínculo empregatício, e os da prestação de serviços; e
+> II - com a aplicação das tabelas progressivas constantes do Anexo II, observada a tabela de redução constante do Anexo X, se oriundos de aposentadoria e de pensão (Parecer SEI 453/2025/MF e Parecer SEI 3465/2025/MF).
+>
+> **Parecer SEI 3.465/2025/MF**, ementa: A tabela progressiva deverá ser aplicada somente em relação aos rendimentos de aposentadoria e de pensão do residente no exterior. (...) A tributação das aposentadorias e pensões dos residentes no exterior, mediante a utilização da tabela progressiva, deverá ser realizada de forma exclusiva na fonte e sem a possibilidade de deduções e de ajuste anual.
 
 > [!tip]- Lupa: 15% × 25% nas remessas ao exterior
 > **A ideia em uma frase:** para o exterior, **serviço comum / trabalho / paraíso fiscal = 25%**; **serviço técnico / assistência técnica ou administrativa / regra geral = 15%**; **aposentadoria = tabela progressiva** (Tema 1174).
