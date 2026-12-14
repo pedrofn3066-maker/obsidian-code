@@ -2317,6 +2317,48 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 > - [[P1 - Direito Administrativo#Controle das contratações (arts. 169 a 173)]]: as três linhas de defesa nas contratações da Lei 14.133/2021.
 > - [[#Sistema e instâncias de governança (TCU)]]: a auditoria interna como instância interna de apoio à governança.
 
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q51 (gab. E · oficial)
+> **Trecho usado:** a tabela das três linhas e a lupa acima.
+> **Como cobrou:** "um modelo que, sem ser um referencial completo", define papéis e responsabilidades; a certa é "(E) três linhas de defesa". COSO-ERM, COSO 2017, EFQM e ISO 31010 são distratores.
+> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q51]] · IIA, no PDF 4 de Administração Pública, p. 47–48.
+
+**Nível de risco inerente e residual** *(TCU, *Referencial básico de gestão de riscos*, 2018, p. 28–31)*
+
+- **Nível de risco inerente (NRI)** = probabilidade × impacto, cada um numa escala de 1 a 10 (muito baixa 1, baixa 2, média 5, alta 8, muito alta 10).
+
+| Classe | Faixa (Quadro 3, exemplo) |
+| --- | --- |
+| RB, risco baixo | 0 – 9,99 |
+| RM, risco médio | 10 – 39,99 |
+| RA, risco alto | 40 – 79,99 |
+| RE, risco extremo | <mark style="background:rgba(255,0,0,0.25)">80 – 100</mark> |
+
+- **Risco residual:** o que ainda permanece depois de considerado o efeito das respostas da gestão (controles internos e outras ações). Respostas: **aceitar, reduzir, evitar ou compartilhar** (p. 29).
+- **Nível de confiança (NC)** do controle, pelo desenho e pela implementação (Quadro 6, exemplo):
+
+| NC | Controle | Risco de controle (RC) |
+| --- | --- | --- |
+| Inexistente, 0% | inexistente, mal desenhado ou mal implementado | 1,0 |
+| Fraco, 20% | ad hoc, caso a caso, depende das pessoas | 0,8 |
+| Mediano, 40% | mitiga alguns aspectos, com deficiências | 0,6 |
+| <mark style="background:rgba(255,0,0,0.25)">Satisfatório, 60%</mark> | sustentado por ferramentas adequadas, mitiga satisfatoriamente | <mark style="background:rgba(255,0,0,0.25)">0,4</mark> |
+| Forte, 80% | "melhor prática", mitiga todos os aspectos relevantes | 0,2 |
+
+- ⚠️ O máximo é <mark style="background:rgba(255,0,0,0.25)">80%</mark>: nenhum controle recebe 100%, porque só dá segurança **razoável**, nunca absoluta (conluio, contorno pela própria administração, erro humano) (p. 30).
+- <mark style="background:rgba(255,0,0,0.25)">Risco de controle = 1 − nível de confiança</mark>; <mark style="background:rgba(255,0,0,0.25)">nível de risco residual = nível de risco inerente × risco de controle</mark> (p. 31).
+
+> [!tip]- Lupa: a conta do risco residual
+> **A ideia em uma frase:** o controle tira do risco inerente a porcentagem de confiança que merece.
+>
+> **O passo a passo** (com os dados da Q49): probabilidade alta (8) × impacto muito alto (10) = **80**, risco inerente **extremo**. Controles satisfatórios: NC 60%, RC = 1 − 0,6 = 0,4. Residual = 80 × 0,4 = **32**, faixa de 10 a 39,99: **médio**.
+>
+> **O erro clássico:** multiplicar pelo NC em vez do RC (80 × 0,6 = 48, alto) ou achar que o controle forte zera o risco.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q49 (gab. C · oficial)
+> **Trecho usado:** a escala de classes, o Quadro 6 e a fórmula do risco residual.
+> **Como cobrou:** cálculo — a certa é "(C) Extremo e Médio" (80 inerente; 32 residual).
+> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q49]] · TCU, *Referencial básico de gestão de riscos*, 2018, p. 28–31.
+
 > [!info]- Ponte (gestão de risco de fraude)
 > - [[P1 - Auditoria#- Gestão de Riscos de Fraude e Corrupção no Setor Público e Compliance]]: o Referencial de Combate à Fraude e à Corrupção do TCU (integração, ISO 31000, custo-benefício, 5 mecanismos) e o compliance.
 

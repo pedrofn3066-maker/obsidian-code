@@ -881,8 +881,8 @@
 > > **(E) 5 – 2 – 1 – 3 – 4.** Limites mínimo e máximo de variabilidade são o <mark style="background:#fff88f">gráfico de controle</mark>; o mapeamento é o fluxograma; as causas hierarquizadas, o Ishikawa; a priorização, o Pareto; a relação entre dois fatores, a dispersão.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração Geral#- Gestão de Qualidade,]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (doutrina de administração); heading sem o ponto
+> > [[P1 - Administração Geral#Ferramentas da qualidade]] — exato
+> > **Fonte:** cofre (tabela das ferramentas da qualidade)
 
 ### Q44
 
@@ -1004,8 +1004,8 @@
 > > Na extração, a matriz de riscos saiu em linha corrida; confira o layout no PDF, p. 12.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração e Governança Pública#Gestão de riscos e controles internos]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (doutrina de administração); heading sem o ponto
+> > [[P1 - Administração e Governança Pública#Gestão de riscos e controles internos]] — exato (nível de risco inerente e residual)
+> > **Fonte:** TCU, *Referencial básico de gestão de riscos*, 2018, p. 28–31 (13/12/2026)
 
 ### Q50
 
@@ -1044,8 +1044,8 @@
 > > **(E)** Um modelo que só define <mark style="background:#fff88f">papéis e responsabilidades</mark>, sem ser referencial completo, é o das três linhas. COSO, EFQM e ISO são referenciais completos.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração e Governança Pública#Gestão de riscos e controles internos]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (doutrina de administração); heading sem o ponto
+> > [[P1 - Administração e Governança Pública#Gestão de riscos e controles internos]] — exato (três linhas de defesa)
+> > **Fonte:** cofre · IIA no PDF 4 de Administração Pública, p. 47–48
 
 ### Q52
 
@@ -1104,8 +1104,8 @@
 > > **(A)** Relatórios formais, sigilo e preservação de evidências são práticas de <mark style="background:#fff88f">auditoria e apuração interna</mark> do referencial do TCU.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração e Governança Pública#Ética e integridade pública]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (doutrina de administração); heading sem o ponto
+> > [[P1 - Auditoria#Mecanismos de combate: prevenção, detecção, investigação, correção e monitoramento]] — exato (Prática D3.4)
+> > **Fonte:** TCU, *Referencial de combate a fraude e corrupção*, 2ª ed., 2018, p. 76 (13/12/2026)
 
 ### Q55
 

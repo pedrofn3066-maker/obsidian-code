@@ -59,6 +59,8 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **192 
 
 **Lacunas da prova de 2023 (13/12/2026):** Q34 (cautelar fiscal, Lei 8.397/92), Q44 (Lawrence e Nohria), Q45 (360° e PDI), Q47 (Estado-rede), Q50 (Denhardt) e Q52 (Kingdon) ganharam lastro, com a fonte citada em cada bloco; a Q48 (accountability dialógica) segue sem fonte primária. **Lacuna de pacote (fechada em 13/12/2026):** o `## - Políticas públicas no Estado brasileiro contemporâneo` de `P1 - Administração e Governança Pública` ganhou conceito, ciclo (3 estágios e 9 fases), modelos de decisão, cadeia de indicadores, tipos de avaliação e governança de políticas pelo *Referencial de Controle de Políticas Públicas* do TCU (2020), e Kingdon por Capella (ENAP, 2018). Seguem sem fonte: papel das instituições e tipologia de Lowi.
 
+**Lacunas restantes de 2023 (13/12/2026):** Q43 e Q51 já estavam na nota (links corrigidos); Q49 ganhou o risco inerente e residual pelo *Referencial básico de gestão de riscos* do TCU (2018) em `P1 - Administração e Governança Pública`; Q54, a Prática D3.4 do *Referencial de combate a fraude e corrupção* do TCU (2ª ed., 2018) em `P1 - Auditoria`. Da prova de 2023 só a Q48 (accountability dialógica) segue sem fonte.
+
 **Fora da absorção:** provas FGV fiscais anteriores para o banco (Fase 2). A repartição do `/simulado` já segue a prova da RFB de 2023 (07/12/2026); troca pelo edital quando ele sair.
 
 ## Fase 1: estrutura (05/12/2026)

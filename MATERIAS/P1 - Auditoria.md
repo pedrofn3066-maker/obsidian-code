@@ -3516,6 +3516,24 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
   - na prevenção as medidas são **aparentes**; na detecção, <mark>**ocultas**</mark>; saber que há detecção tem efeito **dissuasório**;
   - as **denúncias** estão entre as medidas mais efetivas de detecção;
   - a **auditoria interna** é a **terceira linha**, reportando-se à alta administração e à governança.
+  - **Componentes da detecção** (TCU, *Referencial de combate a fraude e corrupção*, 2ª ed., 2018, p. 64–76): **D1 controles detectivos** (D1.1 reativos, D1.2 proativos, D1.3 documentar as técnicas); **D2 canal de denúncias** (estabelecer, gerenciar, analisar a admissibilidade); **D3 auditoria interna**.
+  - **D3, auditoria interna:** a responsabilidade **primária** por identificar fraude é da **gestão**; a auditoria avalia se os controles do gestor mitigam os riscos de fraude. Práticas: D3.1 avaliar política, plano, gestão de risco e controles; D3.2 avaliar a cultura e a gestão da ética; D3.3 planejar e realizar auditorias e investigações (o propósito da auditoria **não** é achar fraude, e é preferível que a função antifraude faça as investigações); <mark style="background:rgba(255,0,0,0.25)">D3.4 sistemática formal de divulgação de relatórios</mark> sobre fraude e corrupção (p. 72–76).
+
+> [!quote]- Prática D3.4 (literal)
+> "Deve-se definir uma sistemática formal para divulgação de relatórios que tratam de assuntos sensíveis como a fraude e corrupção, com o objetivo de que as informações apuradas sejam adequadamente ajustadas e orientadas para os destinatários apropriados, como a polícia judiciária, o Ministério Público, os Tribunais de Contas e as Controladorias Gerais. As devidas cautelas devem ser adotadas na elaboração e encaminhamento desses relatórios, a fim de preservar a integridade das evidências obtidas, garantir a confidencialidade dos dados e evitar expor os auditores, investigadores e investigados a uma situação de fragilidade." (TCU, *Referencial de combate a fraude e corrupção*, 2ª ed., 2018, p. 76)
+
+> [!tip]- Lupa: relatório sigiloso é da auditoria interna
+> **A ideia em uma frase:** quem divulga o que foi apurado, com cautela, é a **auditoria interna** (D3.4), não o canal de denúncias nem os controles detectivos.
+>
+> **O passo a passo:** a denúncia **entra** pelo canal (D2); o controle reativo **reage** a um sinal (D1.1); a auditoria **apura e relata** aos destinatários apropriados, preservando evidências e sigilo (D3.4).
+>
+> **O erro clássico:** marcar "termo circunstanciado administrativo", que é da **correção** (C2.3, ilícitos administrativos), não da detecção.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q54 (gab. A · oficial)
+> **Trecho usado:** a Prática D3.4 acima.
+> **Como cobrou:** o enunciado parafraseia a D3.4; a certa é "(A) auditoria e apuração interna". "Gestão de canal de denúncia" (D2) e "controles reativos de detecção" (D1.1) são componentes vizinhos; "termo circunstanciado administrativo" é da correção.
+> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q54]] · TCU, *Referencial de combate a fraude e corrupção*, 2ª ed., 2018, p. 76.
+
 - **Investigação** (p. 23–24): atividade **administrativa** da própria organização (não é a da polícia nem do MP); procedimento preliminar sumário, <mark>**sigiloso, investigativo, não punitivo e sem contraditório e ampla defesa**</mark>.
   - **sindicância investigativa** (preparatória ou inquisitorial): base do PAD, sem rito rígido, instaurada por qualquer autoridade;
   - **sindicância patrimonial**: evolução patrimonial do agente (enriquecimento ilícito); consulta a cartórios, Detran, juntas comerciais; afastamento de sigilo fiscal e bancário **pedido ao Judiciário** pela AGU;
