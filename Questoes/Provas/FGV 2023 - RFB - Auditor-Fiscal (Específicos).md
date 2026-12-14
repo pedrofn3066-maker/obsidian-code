@@ -15,9 +15,8 @@
 > > **(C)** O art. 172 da Lei 8.112/90 vale para **qualquer** PAD, não só o que apura demissão: João só se aposenta <mark style="background:#fff88f">após a conclusão do processo e o cumprimento da penalidade, acaso aplicada</mark>. Para Maria, o STJ admite suprir a lacuna da lei estadual com a 8.112 por analogia. **(A)** e **(B)** restringem a vedação à pena de demissão; **(D)** condiciona ao arquivamento sem sanção; **(E)** dispensa o cumprimento da pena.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:5555` · cofre + jurisprudência do STJ (aplicação analógica da 8.112 a servidor estadual) não registrada na nota
+> > [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre · art. 172 da Lei 8.112 + STJ, AgInt no AgInt no RMS 61.130-PR (PDF 19 de Dir. Adm., p. 77–78) (13/12/2026)
 
 ### Q2
 
@@ -56,9 +55,8 @@
 > > **(C)** <mark style="background:#fff88f">A publicidade é a regra e o sigilo, a exceção</mark>; dado sobre nomeação e vacância de cargos efetivos não é sigiloso. **(A)** erra ao dizer que nunca cabe sigilo (a CF ressalva a segurança da sociedade e do Estado); **(B)**, **(D)** e **(E)** presumem sigilo onde a regra é a divulgação.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Administrativo#- Conceito de administração pública sob os aspectos orgânico, formal e material.]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:83` · cofre (regra) + resolução própria (a expressão 'máxima divulgação' do STJ não está na nota)
+> > [[P1 - Direito Administrativo#- Conceito de administração pública sob os aspectos orgânico, formal e material.]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre · STJ, REsp 1.857.098/MS, máxima divulgação (PDF 1 de Dir. Adm., p. 113–114) (13/12/2026)
 
 ### Q4
 
@@ -200,7 +198,7 @@
 > > [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]] — marcado (callout `Prova anterior`)
 > > [[P1 - Direito Constitucional#Classificações Gerais (momento, órgão, via e sistema)]] — vizinho · controle repressivo político do art. 49, V
 > > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:3298` · cofre (art. 49, V) + resolução própria (jurisprudência do STF sobre convênios e recurso ao Legislativo não está na nota)
+> > **Fonte:** cofre (art. 49, V; STF sobre convênios, PDF 13 de Dir. Constitucional, p. 101) + resolução própria (recurso hierárquico ao Legislativo sem fonte) (13/12/2026)
 
 ### Q11
 
@@ -303,7 +301,7 @@
 > > [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]] — vizinho · medida provisória e controle
 > > [[P1 - Direito Constitucional#Complemento: Prazo Decadencial, Direitos Protegidos no MS Coletivo e Súmulas do STF *(6. Garantias Fundamentais e Ações Co, pp. 39–46)*]] — vizinho · 'basta 1 Deputado Federal ou 1 Senador' para o partido
 > > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1434` · cofre (representação partidária) + resolução própria (jurisprudência do STF sobre conversão da MP sem aditamento)
+> > **Fonte:** cofre (representação partidária) + resolução própria: o PDF 23 de Dir. Constitucional (p. 47) exige aditamento; o gabarito o dispensa sem alteração substancial (julgado do STF fora do cofre) (13/12/2026)
 
 ### Q16
 
@@ -563,9 +561,8 @@
 > > **(D)** Desacatados, os auditores podem <mark style="background:#fff88f">requisitar o auxílio da força pública federal, estadual ou municipal</mark> (art. 200 do CTN), o que inclui a guarda municipal. **(A)** e **(C)** excluem o foreiro, que é contribuinte do ITR; **(B)** ignora o critério da destinação; **(E)** dá a fiscalização ao município.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre (heading da fiscalização) + resolução própria (art. 200 do CTN, não transcrito na nota)
+> > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre · CTN, art. 200, literal (PDF Passo Estratégico de Dir. Tributário 5, p. 8) (13/12/2026)
 
 ### Q29
 
@@ -627,7 +624,7 @@
 > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]] — marcado (callout `Prova anterior`)
 > > [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]] — vizinho · limite de R$ 20 mil
 > > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre `MATERIAS/P1 - Penal.md:2527` · cofre (SV 24, insignificância) + resolução própria (contumácia do RHC 163.334 e art. 3º, III)
+> > **Fonte:** cofre (SV 24, insignificância, STJ HC 399.109) + resolução própria (RHC 163.334 do STF, contumácia e dolo de apropriação, fora do cofre) (13/12/2026)
 
 ### Q32
 
@@ -646,9 +643,8 @@
 > > **(D)** Ajuizar a anulatória <mark style="background:#fff88f">importa renúncia ao poder de recorrer na esfera administrativa</mark> (art. 38, parágrafo único, da LEF), e o processo administrativo se extingue. **(A)** faz as vias correrem juntas; **(B)** nega que IN crie obrigação acessória (o art. 113, § 2º, fala em legislação); **(C)** e **(E)** ignoram o art. 106, II, a: a nova IN retroage, porque o ato não está definitivamente julgado.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);]] — marcado (callout `Prova anterior`)
-> > — parcial: o ponto que decide veio de fora do cofre (ver Fonte)
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1324` · cofre (art. 106) + resolução própria (art. 38, parágrafo único, da Lei 6.830/80, não achado na nota)
+> > [[P2 - Direito Tributário#VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);]] — exato (callout `Prova anterior`)
+> > **Fonte:** cofre · CTN, art. 106, II, a + LEF, art. 38, parágrafo único (Planalto) (13/12/2026)
 
 ### Q33
 

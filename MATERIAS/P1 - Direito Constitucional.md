@@ -4468,6 +4468,8 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > **Como cobrou:** jurisprudência — Controle externo estadual: limites da Assembleia sobre o Executivo; a certa é "(B) apenas as situações 1 e 2 são inconstitucionais."
 > **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q10]]
 
+- **Convênios e separação de Poderes (STF):** "É inconstitucional, por ofensa ao princípio da independência e harmonia entre os Poderes, norma que <mark style="background:rgba(255,0,0,0.25)">subordina acordos, convênios, contratos e atos de Secretários de Estado à aprovação da Assembleia Legislativa</mark>." (precedente do STF citado no PDF 13 de Direito Constitucional do Estratégia RFB, p. 101; o número do julgado não aparece no PDF). É a situação 1 da Q10. ⚠️ A situação 2 (recurso hierárquico do Executivo para o Legislativo) segue sem fonte no cofre.
+
 > [!tip]- Lupa de prova: Controle externo estadual: limites da Assembleia sobre o Executivo
 > **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
 > **A armadilha:** Exigir autorização da Assembleia para cada convênio (1) e criar recurso hierárquico do Executivo para o Legislativo (2) violam a separação de Poderes. Já a situação 3 reproduz, por simetria, o art. 49, V, da CF: o Legislativo pode sustar os atos normativos do Executivo que exorbitem do poder regulamentar. As demais alternativas incluem a 3 ou deixam de fora a 1 ou a 2.
@@ -5883,6 +5885,9 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - **ADI**: objeto é lei ou ato normativo **federal ou estadual** (nunca municipal — para isso existe a ADPF); cabível mesmo **sem** controvérsia judicial prévia.
 - **ADC**: objeto é **só** lei ou ato normativo **federal** (<mark style="background:rgba(255,0,0,0.25)">não alcança lei estadual</mark>); pressupõe **controvérsia judicial relevante** sobre sua validade (não cabe "no vácuo").
 - Ambas têm natureza **dúplice/ambivalente**: julgar procedente uma ADI equivale, em espelho, a julgar improcedente uma ADC sobre o mesmo objeto, e vice-versa.
+
+> [!warning]- Medida provisória convertida em lei: aditamento da ADI (conflito de fontes)
+> O PDF 23 de Direito Constitucional do Estratégia RFB (p. 47) diz que a ADI contra medida provisória "precisa ser aditada caso a medida provisória seja convertida em lei", e que fica prejudicada se a MP for rejeitada ou não apreciada. O gabarito oficial da [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q15]] (A) aceitou o julgamento do mérito **sem aditamento** quando a conversão se deu **sem alteração substancial**. O julgado do STF que sustenta essa ressalva não está no cofre. Em prova FGV, siga o gabarito de 2023; confira o precedente antes de usar.
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q33 (gab. C · preliminar)
 > **Trecho usado:** "ADI: objeto é lei ou ato normativo federal ou estadual (nunca municipal — para isso existe a ADPF); cabível mesmo sem controvérsia judicial prévia."

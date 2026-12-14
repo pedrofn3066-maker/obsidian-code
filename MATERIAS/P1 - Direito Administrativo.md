@@ -91,7 +91,9 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q3 (gab. C · oficial)
 > **Trecho usado:** "transparência como regra; sigilo é exceção estrita"
 > **Como cobrou:** jurisprudência — Publicidade e sigilo: informação sobre pessoal de autarquia; a certa é "(C) incorreta, pois se aplica o princípio da publicidade da Administração Pública, de maneira que, no regime de transparência brasileiro, vige o princípio da máxima divulgação sendo que a publicidade é regra, e o sigilo, …"
-> **Lastro:** PDF p. 2 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q3]]
+> **Lastro:** PDF p. 2 · STJ, REsp 1.857.098/MS · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q3]]
+
+- **Máxima divulgação (STJ):** no regime de transparência brasileiro <mark style="background:rgba(255,0,0,0.25)">"vige o princípio da máxima divulgação"</mark>: a publicidade é regra e o sigilo, exceção; "é dever do Estado demonstrar razões consistentes para negar a publicidade ativa e ainda mais fortes para rejeitar o atendimento ao dever de transparência passiva" (STJ, REsp 1.857.098/MS; transcrito no PDF 1 de Direito Administrativo do Estratégia RFB, p. 113–114). O sigilo não se presume: depende de classificação e justificativa.
 
 > [!tip]- Lupa: Critério Formal vs. Material no Brasil
 > - **A ideia em uma frase**: No Brasil adota-se o critério **formal** para definir Administração Pública: é Administração quem a Constituição diz que é (órgãos e entidades diretas e indiretas), mesmo que exerça atividade privada; e não é Administração o particular que presta serviço público.
@@ -9463,7 +9465,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q1 (gab. C · oficial)
 > **Trecho usado:** "quem responde a processo disciplinar só pode ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo"
 > **Como cobrou:** jurisprudência — PAD e aposentadoria voluntária (art. 172 da Lei 8.112/90); a certa é "(C) não assiste razão a ambos os servidores: a João, pois a Lei nº 8.112/90 indica que só pode ser aposentado após a conclusão do processo e o cumprimento da penalidade acaso aplicada; a Maria, pois é possível que a lacun…"
-> **Lastro:** PDF p. 2 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q1]]
+> **Lastro:** PDF p. 2 · STJ, AgInt no AgInt no RMS 61.130-PR · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q1]]
+
+- **Estatuto estadual omisso (STJ):** "A lacuna em Lei Complementar Estadual acerca da possibilidade de suspender processo de concessão de aposentadoria enquanto tramita processo administrativo disciplinar deve ser suprida com a aplicação <mark style="background:rgba(255,0,0,0.25)">subsidiária da Lei nº 8.112/90</mark>." (STJ, 2ª Turma, AgInt no AgInt no RMS 61.130-PR, rel. Min. Mauro Campbell Marques, j. 27/09/2022, Info 751; transcrito no PDF 19 de Direito Administrativo do Estratégia RFB, p. 77–78). Foi o caso da servidora estadual da Q1.
 
 > [!tip]- Lupa de prova: PAD e aposentadoria voluntária (art. 172 da Lei 8.112/90)
 > **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 2 entrada(s) suas no caderno de erros.

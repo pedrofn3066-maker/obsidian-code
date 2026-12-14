@@ -2632,7 +2632,8 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > **Como resolver:** Dolo = quis ou assumiu o risco (art. 18, I, do CP); crime material do art. 1º só depois do lançamento definitivo (SV 24).
 
 > [!warning]- Pendência: jurisprudência fora do cofre
-> - **STJ HC 399.109/SC (ICMS declarado próprio / ST):** a versão anterior registrava que não recolher ICMS declarado próprio ou em substituição tributária tipifica o art. 2º, II, desde que comprovado o dolo. O acórdão não está no cofre; confirmar antes de citar.
+> - ✅ **STJ HC 399.109/SC** (conferido em 13/12/2026 no PDF 24 de Direito Tributário do Estratégia RFB, p. 5): "A conduta de não recolher ICMS em operações próprias ou em substituição tributária enquadra-se formalmente no tipo previsto no art. 2º, II, da Lei n. 8.137/1990 (apropriação indébita tributária), desde que comprovado o dolo." (3ª Seção, rel. Min. Rogerio Schietti Cruz, j. 22/08/2018).
+> - **STF RHC 163.334/SC (contumácia e dolo de apropriação):** a tese que a Q31 da RFB 2023 cobrou não está em fonte do cofre; o site do STF recusou o acesso automático em 13/12/2026.
 > - **Absorção do falso pelo crime tributário:** a tese de que o recibo médico ou documento falso usado unicamente para a fraude fiscal é absorvido pelo crime tributário depende de jurisprudência dos Tribunais Superiores fora do cofre.
 > Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
 

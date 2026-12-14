@@ -1637,7 +1637,7 @@ tec resumo:
 > Art. 106. A lei aplica-se a ato ou fato pretérito: [...] II - tratando-se de ato não definitivamente julgado: a) quando deixe de defini-lo como infração.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q32 (gab. D · oficial)
-> **Trecho usado:** "II - tratando-se de ato não definitivamente julgado: a) quando deixe de defini-lo como infração."
+> **Trecho usado:** "II - tratando-se de ato não definitivamente julgado: a) quando deixe de defini-lo como infração." · renúncia à via administrativa: [[#2. Noções Gerais Sobre Execução Fiscal]] (LEF, art. 38, parágrafo único).
 > **Como cobrou:** literalidade — Ação judicial e renúncia à via administrativa; retroatividade benigna; a certa é "(D) O ingresso com ação judicial anulatória deverá conduzir à extinção do processo na via administrativa."
 > **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q32]]
 
@@ -3885,9 +3885,14 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 - [x] status [dom:: 3.5] [peso:: 3] [prova:: 4] ✅ 2026-10-13
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q28 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** CTN, art. 200: requisição da força pública "federal, estadual ou municipal" quando vítimas de embaraço ou desacato (a guarda municipal entra).
 > **Como cobrou:** literalidade — Fiscalização: requisição de força pública (art. 200 do CTN); a certa é "(D) Os auditores-fiscais da SERFB poderiam requisitar o auxílio da guarda municipal do local em que está situado o imóvel."
 > **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]
+
+- **Requisição de força pública (CTN, art. 200):** a autoridade administrativa **federal** pode requisitar a força pública <mark style="background:rgba(255,0,0,0.25)">federal, estadual ou municipal</mark>, e reciprocamente, quando vítima de **embaraço ou desacato** ou quando necessário para efetivar medida da legislação tributária, <mark style="background:rgba(255,0,0,0.25)">ainda que não haja crime ou contravenção</mark>.
+
+> [!quote]- CTN, art. 200 (literal, conforme transcrito no PDF Passo Estratégico de Direito Tributário 5, p. 8; Planalto não acessado)
+> "Art. 200. As autoridades administrativas federais poderão requisitar o auxílio da força pública federal, estadual ou municipal, e reciprocamente, quando vítimas de embaraço ou desacato no exercício de suas funções, ou quando necessário à efetivação de medida prevista na legislação tributária, ainda que não se configure fato definido em lei como crime ou contravenção."
 
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/603?indice=1&materia=602)
 
@@ -8503,6 +8508,19 @@ O art. 2º, § 3º, da LEF estabelece que a inscrição do crédito em Dívida A
 - [ ] status [dom:: 3] [peso:: 3]
 
 A execução fiscal é regida pela **Lei 6.830/1980 (LEF)** e, **subsidiariamente**, pelo **Código de Processo Civil (CPC).**
+
+- **Discussão judicial da dívida ativa (LEF, art. 38):** só na execução, salvo mandado de segurança, repetição do indébito ou **ação anulatória** (esta com depósito preparatório). Ajuizar a ação <mark style="background:rgba(255,0,0,0.25)">importa renúncia ao poder de recorrer na esfera administrativa e desistência do recurso acaso interposto</mark> (parágrafo único).
+
+> [!quote]- Lei 6.830/1980, art. 38 (literal, Planalto)
+> "Art. 38 - A discussão judicial da Dívida Ativa da Fazenda Pública só é admissível em execução, na forma desta Lei, salvo as hipóteses de mandado de segurança, ação de repetição do indébito ou ação anulatória do ato declarativo da dívida, esta precedida do depósito preparatório do valor do débito, monetariamente corrigido e acrescido dos juros e multa de mora e demais encargos.
+> Parágrafo Único - A propositura, pelo contribuinte, da ação prevista neste artigo importa em renúncia ao poder de recorrer na esfera administrativa e desistência do recurso acaso interposto."
+
+> [!tip]- Lupa: foi ao Judiciário, largou o recurso
+> **A ideia em uma frase:** as duas vias não correm juntas; quem escolhe a judicial renuncia à administrativa.
+>
+> **O passo a passo:** auto de infração → recurso administrativo pendente → contribuinte ajuíza anulatória → o recurso é tido por desistido e o processo administrativo se extingue.
+>
+> **O erro clássico:** dizer que a esfera administrativa continua em paralelo ou que só a execução fiscal produz esse efeito.
 
 ### Execução fiscal: jurisprudência nova (SERASAJUD, falência, penhora)
 
