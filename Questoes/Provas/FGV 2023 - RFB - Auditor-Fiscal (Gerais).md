@@ -1064,8 +1064,8 @@
 > > **(C)** O acidente abriu a <mark style="background:#fff88f">janela de oportunidade</mark> que levou a política à agenda (Kingdon). As demais são conceitos de implementação, avaliação e tipologia de políticas.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Administração e Governança Pública#- O ciclo das políticas públicas (construção de agenda, formulação da política, processo decisório, implementação e avaliação);]] — vizinho · lacuna: a nota não traz o ponto
-> > **Fonte:** resolução própria (doutrina de administração); heading sem o ponto
+> > [[P1 - Administração e Governança Pública#- O ciclo das políticas públicas (construção de agenda, formulação da política, processo decisório, implementação e avaliação);]] — exato (Kingdon, múltiplos fluxos)
+> > **Fonte:** cofre · Capella, *Formulação de Políticas Públicas*, ENAP, 2018, p. 40 e 43 (gravado em 13/12/2026)
 
 ### Q53
 

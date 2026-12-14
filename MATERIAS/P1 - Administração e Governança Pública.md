@@ -1619,6 +1619,44 @@ Outros que costumam aparecer: plataforma única (II); linguagem clara (VII); int
     
 ### - O ciclo das políticas públicas (construção de agenda, formulação da política, processo decisório, implementação e avaliação);
 - [ ] status [dom:: 2] [peso:: 2]
+
+> [!warning]- Lastro parcial
+> Nenhum PDF do Estratégia RFB trata do bloco de Políticas Públicas. Por ora, só a **formação da agenda (Kingdon)** tem fonte, externa: Capella, *Formulação de Políticas Públicas*, ENAP, 2018, cap. 2 (repositório da ENAP, item 1/3332; reprodução permitida com citação). Formulação, decisão, implementação, avaliação e os outros três `###` deste `##` seguem sem fonte.
+
+**Formação da agenda: modelo de múltiplos fluxos (Kingdon)** *(Capella, *Formulação de Políticas Públicas*, ENAP, 2018, cap. 2, p. 39–45)*:
+
+- **Base:** o governo como "anarquia organizada" (origem no modelo da lata do lixo, de Cohen, March e Olsen), com <mark style="background:rgba(255,0,0,0.25)">três fluxos relativamente independentes</mark>. A agenda muda quando eles convergem, numa janela de oportunidade, pela ação dos empreendedores (p. 39).
+- **Condição × problema:** condição é situação percebida que não desperta ação; vira <mark style="background:rgba(255,0,0,0.25)">problema quando os formuladores acham que devem agir</mark>. Problemas são construções sociais, com interpretação (p. 40).
+
+| Fluxo | O que tem |
+| --- | --- |
+| **Problemas** (*problem stream*) | o que chama a atenção: <mark style="background:rgba(255,0,0,0.25)">indicadores</mark>; <mark style="background:rgba(255,0,0,0.25)">eventos focais, crises e símbolos</mark>; <mark style="background:rgba(255,0,0,0.25)">feedback</mark> das ações do governo (p. 40) |
+| **Soluções ou alternativas** (*policy stream*) | ideias geradas nas **comunidades de políticas** (pesquisadores, assessores, servidores, analistas); muitas vezes a solução procura o problema. Sobrevivem as com viabilidade técnica, aceitação pela comunidade, custos toleráveis, aceitação do público e receptividade dos decisores (p. 41) |
+| **Política** (*political stream*) | <mark style="background:rgba(255,0,0,0.25)">humor nacional</mark>, forças políticas organizadas (grupos de pressão) e mudanças no governo (*turnover*, Congresso, chefias, disputa de competência). Humor nacional e *turnover* são os maiores propulsores (p. 42–43) |
+
+- **Janela de oportunidade** (*policy window*): os três fluxos convergem (*coupling*): problema reconhecido, solução disponível, momento político propício. Quem <mark style="background:rgba(255,0,0,0.25)">abre a janela é o fluxo de problemas ou o político</mark>; o de soluções não influencia a agenda diretamente, mas é decisivo para passar da agenda à **agenda decisória** (p. 43).
+- A janela pode abrir de forma <mark style="background:rgba(255,0,0,0.25)">previsível</mark> (troca de governo, ciclo orçamentário) ou <mark style="background:rgba(255,0,0,0.25)">imprevisível</mark>; é <mark style="background:rgba(255,0,0,0.25)">transitória</mark> e fecha quando um fluxo se desarticula (problema dado como resolvido, reorganização ministerial, solução sem efeito) (p. 43–44).
+- **Empreendedores de políticas** (*policy entrepreneurs*): dentro ou fora do governo (Executivo, Congresso, grupos de interesse, academia, mídia), investem recursos numa ideia e <mark style="background:rgba(255,0,0,0.25)">"amarram" os três fluxos</mark> quando a janela abre. Sem eles, para Kingdon, a agenda não muda (p. 44–45).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q52 (gab. C · oficial)
+> **Trecho usado:** janela de oportunidade e eventos focais acima.
+> **Como cobrou:** caso de acidente aéreo de grande repercussão que, em semanas, pôs na agenda e aprovou uma política de segurança aérea; a certa é "(C) janela de oportunidade."
+> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q52]] · Capella, ENAP, 2018, p. 40 e 43.
+
+> [!tip]- Lupa: a Q52 em três passos
+> **A ideia em uma frase:** um evento chocante põe o problema no centro, e o governo aproveita o momento: é a janela que abre pelo fluxo de problemas.
+>
+> **O passo a passo:**
+> 1. O acidente com grande repercussão é um **evento focal** (fluxo de problemas).
+> 2. O governante "percebeu que era chegado o momento" e a ideia "ganhou espaço na agenda" em pouco tempo: convergência dos fluxos, **janela de oportunidade**.
+> 3. As erradas são de outras partes da matéria: agentes de nível de rua (implementação), avaliação formativa e monitoramento (avaliação), política redistributiva (tipologia de políticas). Nenhuma explica a entrada súbita na agenda.
+>
+> **O erro clássico:** achar que a janela depende de haver solução pronta. Quem abre a janela é o problema ou a política; a solução é o que se "amarra" depois, pelo empreendedor.
+> *(As fases das erradas ainda não têm fonte no cofre: rótulos da resolução, sem lastro.)*
+
+> [!info]- Ponte
+> - [[#- Descentralização e democracia; Participação, atores sociais e controle social; Gestão local, cidadania e equidade social.]]: grupos de pressão e participação, que pesam no fluxo político.
+> - [[#- Avaliação de Políticas públicas;]]: o feedback das ações do governo, um dos mecanismos do fluxo de problemas.
 ### - Papel das instituições nas políticas públicas; Indicadores de políticas públicas;
 - [ ] status [dom:: 2] [peso:: 2]
 ### - Avaliação de Políticas públicas;
