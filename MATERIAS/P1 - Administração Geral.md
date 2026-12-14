@@ -2089,6 +2089,58 @@ A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em 
 
 ## - Gestão de conhecimento
 - [ ] status [dom:: 2] [peso:: 2]
+
+> [!warning]- Fonte externa e lacunas
+> Nenhum PDF do Estratégia RFB tem aula de gestão do conhecimento. A base é Batista, *Modelo de gestão do conhecimento para a administração pública brasileira*, IPEA, 2012 (reprodução permitida com citação; páginas impressas). Seguem **sem fonte no cofre**: o modelo SECI de Nonaka e Takeuchi (socialização, externalização, combinação, internalização) e a distinção dado × informação × conhecimento.
+
+### Conceito, modelo do IPEA e tácito × explícito
+- [ ] status [dom:: 0] [peso:: 2]
+
+*(Batista, *Modelo de gestão do conhecimento para a administração pública brasileira*, IPEA, 2012)*
+
+- **GC na administração pública** (definição do IPEA, p. 49): <mark style="background:rgba(255,0,0,0.25)">"um método integrado de criar, compartilhar e aplicar o conhecimento"</mark> para aumentar a eficiência; melhorar a qualidade e a efetividade social; e contribuir para a legalidade, impessoalidade, moralidade e publicidade e para o desenvolvimento brasileiro.
+- Na definição da KPMG, citada no livro: abordagem sistemática e organizada para melhorar a capacidade da organização de mobilizar conhecimento para aumentar o desempenho (apresentação da UFSC, no início do livro).
+
+**Os seis componentes do modelo** (p. 70):
+
+| # | Componente | O que é |
+| --- | --- | --- |
+| 1 | Direcionadores estratégicos | visão, missão, objetivos estratégicos, estratégias e metas |
+| 2 | **Viabilizadores** | <mark style="background:rgba(255,0,0,0.25)">liderança, tecnologia, pessoas e processos</mark> |
+| 3 | **Processo de GC** | <mark style="background:rgba(255,0,0,0.25)">identificar, criar, armazenar, compartilhar e aplicar</mark> |
+| 4 | **Ciclo KDCA** | onde as atividades do processo de GC são executadas |
+| 5 | Resultados | imediatos: aprendizagem e inovação, mais capacidade de realização; finais: eficiência, qualidade, efetividade social, princípios da administração, desenvolvimento |
+| 6 | Partes interessadas | **cidadão-usuário** e **sociedade** |
+
+- **Conhecimento tácito** (glossário, p. 78): <mark style="background:rgba(255,0,0,0.25)">o mais valioso</mark>; interno e pessoal, está na mente das pessoas e se atualiza pela aprendizagem.
+- **Conhecimento explícito** (p. 78): o que precisa ser externalizado (livros, artigos etc.); a organização deve externalizar o conhecimento **crítico**. <mark style="background:rgba(255,0,0,0.25)">É impossível externalizar todo o conhecimento tácito</mark>.
+
+### Processo de GC e ciclo KDCA
+- [ ] status [dom:: 0] [peso:: 2]
+
+*(Batista, *Modelo de gestão do conhecimento para a administração pública brasileira*, IPEA, 2012, p. 62–65)*
+
+| Atividade | O que é | Práticas citadas (exemplos) |
+| --- | --- | --- |
+| **Identificar** | achar as competências essenciais e as **lacunas** de conhecimento, para definir a estratégia e o plano de GC | mapeamento do conhecimento; comunidades de prática; páginas amarelas (banco de talentos) |
+| **Criar** | eliminar lacunas pela conversão e criação de conhecimento, nos níveis individual, da equipe e organizacional | brainstorming; café do conhecimento; revisão pós-ação |
+| **Armazenar** | preservar o conhecimento, de forma fácil de recuperar; nem sempre é possível: experiência e especialização são **tácitas**, e aí se põem as pessoas em contato (p. 63) | repositórios; taxonomia; blogs |
+| **Compartilhar** | intercâmbio sistemático; depende de **confiança** e benefício mútuo. Pelo método de **armazenamento** (repositórios) ou de **fluxo** (direto entre pessoas), <mark style="background:rgba(255,0,0,0.25)">o fluxo é o mais eficaz</mark> (p. 63) | revisão pós-ação; comunidades de prática; narrativas; ambientes colaborativos |
+| **Aplicar** | <mark style="background:rgba(255,0,0,0.25)">transformar o conhecimento em ação ou em decisão</mark>; só agrega valor quando aplicado nos processos | café do conhecimento; repositórios; ambientes colaborativos |
+
+- As atividades devem estar **integradas aos processos de apoio e finalísticos** e ser planejadas conforme cada processo; o conhecimento é insumo e resultado dos processos (p. 62 e 64).
+- **Ciclo KDCA** (p. 64–65): baseado no PDCA, com o <mark style="background:rgba(255,0,0,0.25)">P (plan) trocado pelo K (knowledge)</mark>. Na fase K, a organização identifica o conhecimento relevante para melhorar o processo, produto ou serviço, define indicador e meta, o método para captar ou criar o conhecimento e o plano para captá-lo, criá-lo e compartilhá-lo. Usa-se na gestão de processos e de projetos, programas e políticas públicas.
+
+> [!tip]- Lupa: KDCA × PDCA
+> **A ideia em uma frase:** o KDCA é o PDCA em que o planejamento começa pela pergunta "que conhecimento eu preciso para melhorar?".
+>
+> **O passo a passo:** D (executar), C (verificar) e A (agir) seguem o PDCA; só a primeira fase muda. Em vez de só definir meta e método (P), a fase K identifica o conhecimento relevante, define indicador e meta e planeja captar, criar e compartilhar esse conhecimento.
+>
+> **O erro clássico:** achar que o K substitui o ciclo inteiro ou que vem depois do A. É a troca da **primeira** letra.
+
+> [!info]- Ponte
+> - [[#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]]: o PDCA de que o KDCA deriva.
+> - [[#- Gestão de processos]]: o processo de GC deve correr dentro dos processos de apoio e finalísticos.
 ## - Gestão de pessoas. 
 - [ ] status [dom:: 2] [peso:: 2]
 *Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/14. Objetivos, características, desa.pdf` (doutrina citada lá: Chiavenato, Gil, Dutra, Fischer, Tose, Robbins e DeCenzo, Borges e Mourão, Sobral e Peci, Marras, Werther e Davis, Ulrich, Atkinson, Albuquerque, Bresser Pereira, Schikmann). Redação própria; a página do PDF vai em cada ###.
@@ -4394,6 +4446,9 @@ A comunicação vertical é típica de organizações com mais **formalização*
 
 ## - Processo decisório
 - [ ] status [dom:: 2] [peso:: 2]
+
+> [!warning]- Lastro parcial
+> Nenhum PDF do Estratégia RFB tem aula de processo decisório. Os **quatro modelos de decisão** (racionalidade absoluta, racionalidade limitada, incremental e fluxos múltiplos: condição cognitiva, análise, escolha e critério de cada um) estão em [[P1 - Administração e Governança Pública#- O ciclo das políticas públicas (construção de agenda, formulação da política, processo decisório, implementação e avaliação);]], pelo *Referencial de Controle de Políticas Públicas* do TCU (2020, Quadro 2, p. 39). Seguem **sem fonte no cofre**: decisões programadas × não programadas, níveis de decisão (estratégico, tático, operacional) e as etapas do processo decisório.
 ## - Gestão de processos 
 - [ ] status [dom:: 2] [peso:: 2]
 *Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/12. Gestão de Processos.pdf` (doutrina citada lá: Guia BPM CBOK 2.0, 3.0 e 4.0, Davenport, Gonçalves, Cury, Sordi, Hammer e Champy, SDPS, Guia de Gestão de Processos de Governo, Chinelato Filho, Shostack, Fitzsimmons, ISO 9000). Redação própria; a página do PDF vai em cada ###.
