@@ -35,7 +35,7 @@ status: esqueleto
 - **Orçamento da Seguridade Social:**
   - As receitas dos **Estados, DF e Municípios** destinadas à seguridade social constam de seus **respectivos orçamentos** — <mark><mark style="background:rgba(255,0,0,0.25)">não integram o orçamento da União</mark></mark> (CF, art. 195, § 1º).
   - A proposta de orçamento da seguridade social é elaborada de forma **integrada** pelos órgãos responsáveis pela saúde, previdência social e assistência social, observadas as metas e prioridades da **LDO**, <mark>assegurada a cada área a gestão de seus recursos</mark> (CF, art. 195, § 2º).
-  - Segundo a **Lei 8.212/1991, art. 8º** (`só pelo PDF`), as propostas orçamentárias anuais ou plurianuais da seguridade social são elaboradas por **comissão integrada por representantes das áreas da saúde, da previdência social e da assistência social**.
+  - Segundo a **Lei 8.212/1991, art. 8º** (literal no callout do Tripé, Planalto), as propostas orçamentárias anuais ou plurianuais da seguridade social são elaboradas por **comissão integrada por 3 representantes**, **1 de cada área**: saúde, previdência social e assistência social.
 - **Ponte:** [[P1 - Direito Constitucional#- Ordem Social (art. 193 a 232);]] · [[P1 - Direito Financeiro#- Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)]]
 
 > [!quote]- Texto literal — CF/1988, arts. 194 e 195, §§ 1º e 2º (Planalto local, 2026-12-05)
@@ -61,17 +61,17 @@ status: esqueleto
 | **Assistência Social** | **Quem dela necessitar** (hipossuficientes) | **Não** (independe de contribuição) | Proteção básica, BPC (1 SM ao idoso e à pessoa com deficiência sem meios) e redução da vulnerabilidade socioeconômica | CF, arts. 203 e 204 |
 | **Previdência Social** | **Segurados e seus dependentes** | **Sim** (<mark>caráter contributivo</mark>) | **Filiação obrigatória** (regra), sob a forma do RGPS, preservado o <mark>equilíbrio financeiro e atuarial</mark> | CF, art. 201 |
 
-- **Saúde (CF, arts. 196 a 200; Lei 8.212/1991, art. 2º, parágrafo único `só pelo PDF`):**
+- **Saúde (CF, arts. 196 a 200; Lei 8.212/1991, art. 2º, parágrafo único, literal no callout abaixo):**
   - Ações e serviços de saúde são de **relevância pública**; execução direta ou por terceiros (inclusive pessoa física ou jurídica de direito privado — CF, art. 197).
   - **Diretrizes do SUS (CF, art. 198):** (I) **descentralização**, com **direção única** em cada esfera de governo; (II) **atendimento integral**, com **prioridade para as atividades preventivas**, sem prejuízo dos serviços assistenciais; (III) **participação da comunidade**; (IV) atuação obrigatória e permanente de agentes comunitários de saúde e de combate às endemias, atividade essencial ao SUS e exclusiva de Estado (*EC 140/2026*).
   - **Iniciativa privada (CF, art. 199):** a assistência à saúde é **livre à iniciativa privada**; instituições privadas podem participar do SUS de forma **complementar**, mediante **contrato de direito público ou convênio**, com **preferência para entidades filantrópicas e sem fins lucrativos** (§ 1º).
   - ⚠️ **Vedações literais (CF, art. 199, §§ 2º–4º):** (a) vedada a destinação de recursos públicos para auxílios ou <mark style="background:rgba(255,0,0,0.25)">subvenções a instituições privadas</mark> **com fins lucrativos**; (b) vedada a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde, **<mark style="background:rgba(255,0,0,0.25)">salvo nos casos previstos em lei</mark>**; (c) vedado todo tipo de comercialização de órgãos, tecidos, substâncias humanas, sangue e derivados.
-- **Assistência Social (CF, arts. 203 e 204; Lei 8.212/1991, art. 4º `só pelo PDF`):**
+- **Assistência Social (CF, arts. 203 e 204; Lei 8.212/1991, art. 4º, literal no callout abaixo):**
   - Prestada a **quem dela necessitar**, **independentemente de contribuição** à seguridade social.
   - **Objetivos (CF, art. 203):** (I) proteção à família, maternidade, infância, adolescência e velhice; (II) amparo às crianças e adolescentes carentes; (III) promoção da integração ao mercado de trabalho; (IV) habilitação/reabilitação das pessoas com deficiência e integração à vida comunitária; (V) **BPC** — garantia de **1 salário mínimo** de benefício mensal à pessoa com deficiência e ao idoso que comprovem não possuir meios de prover a própria manutenção nem de tê-la provida pela família; (VI) redução da vulnerabilidade socioeconômica de famílias em pobreza ou extrema pobreza (*EC 114/2021*).
   - **Diretrizes (CF, art. 204):** (I) **descentralização político-administrativa** — coordenação e **normas gerais** à **esfera federal**; coordenação e **execução** dos programas às esferas **estadual e municipal**, bem como a entidades beneficentes e de assistência social; (II) **participação da população**, por organizações representativas, na formulação das políticas e controle das ações em todos os níveis.
   - **Vinculação facultativa estadual/DF (CF, art. 204, parágrafo único):** <mark style="background:rgba(255,0,0,0.25)">Estados e DF</mark> **podem** (faculdade) vincular até **0,5% (cinco décimos por cento)** da **receita tributária líquida** a programa de apoio à inclusão e promoção social — **vedada** aplicação em: (I) <mark style="background:rgba(255,0,0,0.25)">despesas com pessoal e encargos sociais</mark>; (II) serviço da dívida; (III) qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações apoiados.
-- **Previdência Social (CF, art. 201; Lei 8.212/1991, art. 3º e Lei 8.213/1991, arts. 1º–2º `só pelo PDF`):**
+- **Previdência Social (CF, art. 201; Lei 8.212/1991, art. 3º, literal no callout abaixo, e Lei 8.213/1991, arts. 1º–2º, [[P2 - Direito Previdenciário#Regimes previdenciários: RGPS, RPPS e previdência complementar, repartição × capitalização, dupla filiação e beneficiários (CF, arts. 40, 149, § 1º, 201 e 202; Lei 8.213/1991, arts. 1º, 2º e 12; LC 108 e 109/2001; Lei 11.457/2007, art. 2º)|literal da Lei 8.213 em Regimes previdenciários]]):**
   - Organizada sob a forma do **RGPS**, de **caráter contributivo** e **filiação obrigatória**, preservado o <mark>equilíbrio financeiro e atuarial</mark>.
   - **Eventos cobertos (CF, art. 201, I–V):** (I) incapacidade temporária ou permanente para o trabalho e idade avançada (*EC 103/2019*); (II) proteção à maternidade, especialmente à gestante; (III) proteção ao trabalhador em **desemprego involuntário** (⚠️ pegadinha clássica: nunca desemprego *voluntário*); (IV) salário-família e auxílio-reclusão para dependentes de segurados de **baixa renda**; (V) pensão por morte do segurado, homem ou mulher, ao cônjuge ou companheiro e dependentes.
   - **Regras constitucionais de alto giro (CF, art. 201 e art. 195, §§ 10, 11 e 14):**
@@ -166,6 +166,31 @@ status: esqueleto
 
 > [!example]- Cobrado em prova: FGV, Câmara dos Deputados 2023 (questão do PDF Const. 22, p. 23–24)
 > - Tempo fictício depois da EC 103/2019: <mark>a conversão de tempo especial em comum <mark style="background:rgba(255,0,0,0.25)">vale só para períodos até a publicação da emenda</mark></mark> (13/11/2019) (gab. B). Distratores: vedação retroativa que anula aposentadorias já concedidas; tempo fictício admitido com contribuição adicional do empregador; conversão de até 50% do tempo rural em urbano.
+
+> [!quote]- Texto literal: Lei 8.212/1991, arts. 2º, 3º, 4º e 8º (Planalto, 13/12/2026)
+> Art. 2º A Saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação.
+> Parágrafo único. As atividades de saúde são de relevância pública e sua organização obedecerá aos seguintes princípios e diretrizes:
+> a) acesso universal e igualitário;
+> b) provimento das ações e serviços através de rede regionalizada e hierarquizada, integrados em sistema único;
+> c) descentralização, com direção única em cada esfera de governo;
+> d) atendimento integral, com prioridade para as atividades preventivas;
+> e) participação da comunidade na gestão, fiscalização e acompanhamento das ações e serviços de saúde;
+> f) participação da iniciativa privada na assistência à saúde, obedecidos os preceitos constitucionais.
+>
+> Art. 3º A Previdência Social tem por fim assegurar aos seus beneficiários meios indispensáveis de manutenção, por motivo de incapacidade, idade avançada, tempo de serviço, desemprego involuntário, encargos de família e reclusão ou morte daqueles de quem dependiam economicamente.
+> Parágrafo único. A organização da Previdência Social obedecerá aos seguintes princípios e diretrizes:
+> a) universalidade de participação nos planos previdenciários, mediante contribuição;
+> b) valor da renda mensal dos benefícios, substitutos do salário-de-contribuição ou do rendimento do trabalho do segurado, não inferior ao do salário mínimo;
+> c) cálculo dos benefícios considerando-se os salários-de-contribuição, corrigidos monetariamente;
+> d) preservação do valor real dos benefícios;
+> e) previdência complementar facultativa, custeada por contribuição adicional.
+>
+> Art. 4º A Assistência Social é a política social que provê o atendimento das necessidades básicas, traduzidas em proteção à família, à maternidade, à infância, à adolescência, à velhice e à pessoa portadora de deficiência, independentemente de contribuição à Seguridade Social.
+> Parágrafo único. A organização da Assistência Social obedecerá às seguintes diretrizes:
+> a) descentralização político-administrativa;
+> b) participação da população na formulação e controle das ações em todos os níveis.
+>
+> Art. 8º As propostas orçamentárias anuais ou plurianuais da Seguridade Social serão elaboradas por Comissão integrada por 3 (três) representantes, sendo 1 (um) da área da saúde, 1 (um) da área da previdência social e 1 (um) da área de assistência social.
 
 ### SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -382,7 +407,7 @@ status: esqueleto
 - **Complementos pontuais do `1.3` Resumo e da bateria `1.4`:**
   - **Regra da contrapartida** (denominação cobrada em CESPE 2018 PGM Manaus): é o **art. 195, § 5º, da CF/88** — nenhum benefício ou serviço pode ser criado, majorado ou estendido sem a correspondente fonte de custeio total.
   - **Universalidade do atendimento (`1.3` Resumo):** busca alcançar todas as pessoas, **nacionais ou estrangeiras**.
-  - **Princípios específicos da Previdência Social (`Lei 8.212/1991, art. 3º, parágrafo único`, e `Lei 8.213/1991, art. 2º`, `só pelo PDF` — FCC 2017 SEGEP-MA):** incluem *universalidade de participação nos planos previdenciários, mediante contribuição* (não confundir com diretrizes da Saúde, como acesso universal e igualitário ou direção única do SUS).
+  - **Princípios específicos da Previdência Social (`Lei 8.212/1991, art. 3º, parágrafo único`, e `Lei 8.213/1991, art. 2º`, literais no Planalto conferidos em 13/12/2026 — FCC 2017 SEGEP-MA):** incluem *universalidade de participação nos planos previdenciários, mediante contribuição* (não confundir com diretrizes da Saúde, como acesso universal e igualitário ou direção única do SUS).
 - **Evolução histórica — Lei Eloy Chaves (Q20 AFRFB 2023 FGV — ⚠️ lacuna dos 8 PDFs da inbox):**
   - ⚠️ **Alerta de cobertura:** nenhum dos 8 PDFs de `inbox/RFB/Direito-Previdenciario/md/` aborda evolução histórica da previdência. Os pontos abaixo têm **lastro direto na Q20** de [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]:
     - A **Lei Eloy Chaves (Decreto Legislativo 4.682, de 24/01/1923)** é celebrada como o marco histórico da Previdência Social brasileira (centenário em 24/01/2023), mas <mark>não foi o primeiro instrumento normativo a produzir algum tipo de amparo a trabalhadores nacionais</mark> (item I — **CORRETO**).
