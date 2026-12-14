@@ -536,8 +536,25 @@ A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a m
 - ⚠️ A <mark>ARO</mark> liquidada no prazo não entra no cálculo da Regra de Ouro (LRF, art. 38, § 1º) (p. 35).
 - ⚠️ A Regra de Ouro limita o **destino** do endividamento (só investimento), <mark>não o tamanho da dívida</mark>; para isso existem os limites legais (p. 35).
 
-> [!warning]- Texto literal pendente (fonte oficial fora do alcance da nuvem)
-> LRF (LC 101/2000), art. 29, I, II e § 3º, art. 34 e art. 38, § 1º, e Lei 4.320/1964, art. 92: o resumo acima segue o PDF (p. 34–35). O literal precisa ser baixado do Planalto no Mac. O texto da CF, art. 167, III, já está no cofre, transcrito do Planalto em [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]] (art. 167, caput, I a IX).
+> [!quote]- Texto literal: LRF (LC 101/2000), arts. 29, I, II e § 3º, 34 e 38, § 1º; Lei 4.320/1964, art. 92 (Planalto, 13/12/2026)
+> **LRF**, Art. 29. Para os efeitos desta Lei Complementar, são adotadas as seguintes definições:
+> I - dívida pública consolidada ou fundada: montante total, apurado sem duplicidade, das obrigações financeiras do ente da Federação, assumidas em virtude de leis, contratos, convênios ou tratados e da realização de operações de crédito, para amortização em prazo superior a doze meses;
+> II - dívida pública mobiliária: dívida pública representada por títulos emitidos pela União, inclusive os do Banco Central do Brasil, Estados e Municípios;
+> (...)
+> § 3º Também integram a dívida pública consolidada as operações de crédito de prazo inferior a doze meses cujas receitas tenham constado do orçamento.
+>
+> Art. 34. O Banco Central do Brasil não emitirá títulos da dívida pública a partir de dois anos após a publicação desta Lei Complementar.
+>
+> Art. 38. (...) § 1º As operações de que trata este artigo não serão computadas para efeito do que dispõe o inciso III do art. 167 da Constituição, desde que liquidadas no prazo definido no inciso II do caput.
+>
+> **Lei 4.320/1964**, Art. 92. A dívida flutuante compreende:
+> I - os restos a pagar, excluídos os serviços da dívida;
+> II - os serviços da dívida a pagar;
+> III - os depósitos;
+> IV - os débitos de tesouraria.
+> Parágrafo único. O registro dos restos a pagar far-se-á por exercício e por credor distinguindo-se as despesas processadas das não processadas.
+>
+> O texto da CF, art. 167, III, está em [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]] (art. 167, caput, I a IX).
 
 > [!info]- Ponte
 > - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: limites, recondução e operações de crédito (arts. 29 a 40); o conteúdo completo da LRF está no Direito Financeiro.
@@ -561,7 +578,7 @@ A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a m
 | | saldo de garantias concedidas | até 22% (até 32% se cumpridas certas condições) |
 | | saldo de operações de ARO | até 7% |
 
-**Estouro do limite da dívida consolidada (LRF, art. 31; p. 36).** O ente tem <mark>três quadrimestres</mark> para voltar ao limite, eliminando <mark>pelo menos 25% do excesso no primeiro</mark>. Enquanto estiver acima, não pode realizar operações de crédito (ressalvado o refinanciamento do principal atualizado da dívida mobiliária) e deve buscar o resultado primário necessário à recondução. Vencido o prazo sem ajuste, fica impedido de receber <mark>transferências voluntárias</mark>.
+**Estouro do limite da dívida consolidada (LRF, art. 31; p. 36).** O ente tem <mark>três quadrimestres</mark> para voltar ao limite, eliminando <mark>pelo menos 25% do excesso no primeiro</mark>. Enquanto estiver acima, não pode realizar operações de crédito, inclusive por antecipação de receita (<mark>ressalvadas as para pagamento de dívidas mobiliárias</mark>, redação da LC 178/2021; ⚠️ o PDF traz a ressalva antiga, do refinanciamento do principal atualizado da dívida mobiliária) e deve buscar o resultado primário necessário à recondução. Vencido o prazo sem ajuste, fica impedido de receber <mark>transferências voluntárias</mark>.
 
 ⚠️ Apesar da previsão constitucional, o Senado <mark>nunca fixou o limite da dívida consolidada da União</mark>; o tema voltou com o PRS 8/2025 (p. 36), que está no quadro de instrumentos de [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]].
 
@@ -572,8 +589,32 @@ A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a m
 >
 > **O erro clássico.** Trocar o 2 (Estados e DF) pelo 1,2 (Municípios); atribuir ao Congresso os limites globais da dívida consolidada (são do Senado; o Congresso trata do montante da dívida mobiliária federal); e achar que a Regra de Ouro limita o tamanho da dívida (ela só limita o destino).
 
-> [!warning]- Texto literal pendente (fonte oficial fora do alcance da nuvem)
-> CF, art. 48, XIV, e art. 52, VI a IX; Resoluções do Senado 40/2001 e 43/2001; LRF, art. 31 (o cofre tem o caput do art. 31 em [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]], transcrito do material Guruja, não do Planalto). Os números acima seguem o PDF (p. 35–36) até a conferência no Mac.
+> [!quote]- Texto literal: CF, arts. 48, XIV, e 52, VI a IX; LRF, art. 31 (Planalto, 13/12/2026); Res. SF 40/2001, art. 3º, e 43/2001, arts. 7º, 9º e 10 (texto atualizado, Câmara dos Deputados, 13/12/2026)
+> **CF**, Art. 48. Cabe ao Congresso Nacional, com a sanção do Presidente da República, (...) dispor sobre todas as matérias de competência da União, especialmente sobre: (...) XIV - moeda, seus limites de emissão, e montante da dívida mobiliária federal.
+> Art. 52. Compete privativamente ao Senado Federal: (...)
+> VI - fixar, por proposta do Presidente da República, limites globais para o montante da dívida consolidada da União, dos Estados, do Distrito Federal e dos Municípios;
+> VII - dispor sobre limites globais e condições para as operações de crédito externo e interno da União, dos Estados, do Distrito Federal e dos Municípios, de suas autarquias e demais entidades controladas pelo Poder Público federal;
+> VIII - dispor sobre limites e condições para a concessão de garantia da União em operações de crédito externo e interno;
+> IX - estabelecer limites globais e condições para o montante da dívida mobiliária dos Estados, do Distrito Federal e dos Municípios;
+>
+> **LRF**, Art. 31. Se a dívida consolidada de um ente da Federação ultrapassar o respectivo limite ao final de um quadrimestre, deverá ser a ele reconduzida até o término dos três subseqüentes, reduzindo o excedente em pelo menos 25% (vinte e cinco por cento) no primeiro.
+> § 1º Enquanto perdurar o excesso, o ente que nele houver incorrido:
+> I - estará proibido de realizar operação de crédito interna ou externa, inclusive por antecipação de receita, ressalvadas as para pagamento de dívidas mobiliárias; (Redação dada pela Lei Complementar nº 178, de 2021)
+> II - obterá resultado primário necessário à recondução da dívida ao limite, promovendo, entre outras medidas, limitação de empenho, na forma do art. 9º.
+> § 2º Vencido o prazo para retorno da dívida ao limite, e enquanto perdurar o excesso, o ente ficará também impedido de receber transferências voluntárias da União ou do Estado.
+> § 3º As restrições do § 1º aplicam-se imediatamente se o montante da dívida exceder o limite no primeiro quadrimestre do último ano do mandato do Chefe do Poder Executivo.
+>
+> **Res. SF 40/2001**, Art. 3º A dívida consolidada líquida dos Estados, do Distrito Federal e dos Municípios, ao final do décimo quinto exercício financeiro contado a partir do encerramento do ano de publicação desta Resolução, não poderá exceder, respectivamente, a:
+> I - no caso dos Estados e do Distrito Federal: 2 (duas) vezes a receita corrente líquida, definida na forma do art. 2; e
+> II - no caso dos Municípios: a 1,2 (um inteiro e dois décimos) vezes a receita corrente líquida, definida na forma do art. 2.
+>
+> **Res. SF 43/2001**, Art. 7º As operações de crédito interno e externo dos Estados, do Distrito Federal, dos Municípios observarão, ainda, os seguintes limites:
+> I - o montante global das operações realizadas em um exercício financeiro não poderá ser superior a 16% (dezesseis por cento) da receita corrente líquida, definida no art. 4º;
+> II - o comprometimento anual com amortizações, juros e demais encargos da dívida consolidada, inclusive relativos a valores a desembolsar de operações de crédito já contratadas e a contratar, não poderá exceder a 11,5% (onze inteiros e cinco décimos por cento) da receita corrente líquida;
+> (...)
+> Art. 9º O saldo global das garantias concedidas pelos Estados, pelo Distrito Federal e pelos Municípios não poderá exceder a 22% (vinte e dois por cento) da receita corrente líquida, calculada na forma do art. 4º.
+> Parágrafo único. O limite de que trata o caput poderá ser elevado para 32% (trinta e dois por cento) da receita corrente líquida, desde que, cumulativamente, quando aplicável, o garantidor: (...)
+> Art. 10 O saldo devedor das operações de crédito por antecipação de receita orçamentária não poderá exceder, no exercício em que estiver sendo apurado, a 7% (sete por cento) da receita corrente líquida, definida no art. 4º, observado o disposto nos arts. 14 e 15.
 
 > [!example]- Cobrado em prova — FGV
 > - **FGV 2024 · Câmara dos Deputados · Consultor Legislativo (gab. B):** a aferição do endividamento dos governos subnacionais aparece no <mark>indicador de solvência da CAPAG-STN</mark>. Distratores: limite de pessoal (mede gasto, não dívida), Regra de Ouro (composição, não nível), arcabouço (regra de despesa da União), meta de primário (fluxo) (PDF, p. 119–120).
