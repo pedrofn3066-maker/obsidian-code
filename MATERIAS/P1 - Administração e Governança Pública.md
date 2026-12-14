@@ -1620,8 +1620,50 @@ Outros que costumam aparecer: plataforma única (II); linguagem clara (VII); int
 ### - O ciclo das políticas públicas (construção de agenda, formulação da política, processo decisório, implementação e avaliação);
 - [ ] status [dom:: 2] [peso:: 2]
 
-> [!warning]- Lastro parcial
-> Nenhum PDF do Estratégia RFB trata do bloco de Políticas Públicas. Por ora, só a **formação da agenda (Kingdon)** tem fonte, externa: Capella, *Formulação de Políticas Públicas*, ENAP, 2018, cap. 2 (repositório da ENAP, item 1/3332; reprodução permitida com citação). Formulação, decisão, implementação, avaliação e os outros três `###` deste `##` seguem sem fonte.
+> [!warning]- Lastro externo
+> Nenhum PDF do Estratégia RFB trata do bloco de Políticas Públicas. As fontes deste `##` são externas: TCU, *Referencial de Controle de Políticas Públicas*, 2020 (Portaria-TCU 188/2020), para conceito, ciclo, decisão, indicadores, avaliação e governança; e Capella, *Formulação de Políticas Públicas*, ENAP, 2018, cap. 2 (repositório da ENAP, item 1/3332; reprodução permitida com citação), para Kingdon. Sem fonte: o **papel das instituições** e a tipologia de políticas (Lowi: distributiva, redistributiva, regulatória, constitutiva).
+
+**Conceito** *(TCU, *Referencial de Controle de Políticas Públicas*, 2020, p. 14–16)*:
+
+- Thomas Dye: política pública é <mark style="background:rgba(255,0,0,0.25)">"tudo aquilo que os governos escolhem fazer ou deixar de fazer"</mark>; Heidemann também conta a **omissão deliberada** como política. Guy Peters: a soma das ações do governo, diretas ou por agentes, que influenciam a vida dos cidadãos (p. 14).
+- Definição do TCU: conjunto de intervenções e diretrizes de atores governamentais que visam tratar, ou não, problemas públicos e que requerem, usam ou afetam recursos públicos; abordagem **estatista** (estadocêntrica). Vale também a política não escrita em ato normativo (p. 14).
+- **Origem do campo:** Lasswell (1951, processo decisório); Simon (racionalidade limitada); Lindblom, anos 60 (**incrementalismo**: pequenos ciclos ajustados continuamente); Cohen, March e Olsen (1972, **lata do lixo**); Pressman e Wildavsky (1973: a implementação transforma a política) (p. 15).
+- **Top-down × nível de rua:** para Lipsky (1980), a decisão <mark style="background:rgba(255,0,0,0.25)">não se restringe à formulação</mark>, como na visão tradicional **top-down**: os **burocratas de nível de rua**, que implementam, adaptam a política com discricionariedade em situações concretas e imprevisíveis (p. 15–16).
+
+**Ciclo de políticas públicas** *(TCU, *Referencial de Controle de Políticas Públicas*, 2020, p. 25–27)*: é um **modelo**, simplificação da realidade, com estágios e fases <mark style="background:rgba(255,0,0,0.25)">não necessariamente sequenciais</mark>. O do TCU tem <mark style="background:rgba(255,0,0,0.25)">3 estágios e 9 fases</mark>:
+
+| Estágio | Fases |
+| --- | --- |
+| **Formulação** | diagnóstico do problema; formação da agenda; análise de alternativas; tomada de decisão; desenho e institucionalização (modelo lógico: objetivos, produtos, atividades, resultados, impactos) |
+| **Implementação** | estruturação da governança e gestão; alocação e gestão de recursos orçamentários e financeiros; operação e monitoramento |
+| **Avaliação** | avaliação (pode anteceder, correr em paralelo ou vir depois dos demais); extinção |
+
+- **Extinção:** quando o problema é visto como resolvido, quando programas e leis são vistos como ineficazes ou quando o problema, mesmo sem solução, sai da agenda (p. 27).
+- **Ciclo clássico** (Baptista, 2012, nota 19): identificação do problema → agenda → formulação de propostas → legitimação (muitas vezes, a proposta vira lei) → implementação → avaliação (p. 25).
+
+**Análise de alternativas e tomada de decisão** *(TCU, *Referencial de Controle de Políticas Públicas*, 2020, p. 37–40)*: pelo modelo britânico, desenha-se a lógica de intervenção, levanta-se uma **lista longa** de alternativas, filtra-se a **lista curta** das viáveis e escolhe-se por critérios ponderados (**custo-benefício**, **custo-efetividade**), sempre comparando com a <mark style="background:rgba(255,0,0,0.25)">opção de não intervir (contrafactual)</mark>. A decisão ocorre numa arena com grupos de pressão; a racionalidade é muitas vezes limitada, com ajustes sucessivos (incremental) e restrições de contexto (fluxos múltiplos) (p. 38).
+
+Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
+
+| Modelo | Condição cognitiva | Análise das alternativas | Modalidade de escolha | Critério |
+| --- | --- | --- | --- | --- |
+| **Racionalidade absoluta** | certeza | análise completa e cálculo das consequências | cálculo | **otimização** |
+| **Racionalidade limitada** | incerteza | pesquisa sequencial | comparação com as expectativas | **satisfação** |
+| **Incremental** | parcialidade (interesses) | comparações sucessivas limitadas | ajuste mútuo de interesses | **acordo** |
+| **Fluxos múltiplos** | ambiguidade | nenhuma | encontro de soluções com problemas | **casual** |
+
+- O incrementalismo é o estilo típico, sobretudo no orçamento (Lindblom; Wildavsky); por isso o processo deve ser ao menos <mark style="background:rgba(255,0,0,0.25)">aberto: motivado, transparente, participativo e accountable</mark> (p. 39–40).
+
+> [!tip]- Lupa: os quatro modelos de decisão
+> **A ideia em uma frase:** cada modelo é uma resposta a quanto o decisor sabe e a quantos interesses disputam a escolha.
+>
+> **O passo a passo:** leia a pista do enunciado e ache a linha do quadro.
+> 1. "Todas as alternativas e consequências conhecidas", "a melhor": racionalidade **absoluta**, otimização.
+> 2. "Incerteza", "a primeira que atende ao mínimo": racionalidade **limitada** (Simon), satisfação.
+> 3. "Pequenos ajustes na política existente", "negociação entre interesses": **incremental** (Lindblom), acordo.
+> 4. "Solução procurando problema", "janela", "ambiguidade": **fluxos múltiplos** (Kingdon), casual.
+>
+> **O erro clássico:** trocar "satisfação" (limitada) por "acordo" (incremental). Racionalidade limitada é limite de informação de quem decide; incrementalismo é negociação entre vários atores.
 
 **Formação da agenda: modelo de múltiplos fluxos (Kingdon)** *(Capella, *Formulação de Políticas Públicas*, ENAP, 2018, cap. 2, p. 39–45)*:
 
@@ -1652,17 +1694,71 @@ Outros que costumam aparecer: plataforma única (II); linguagem clara (VII); int
 > 3. As erradas são de outras partes da matéria: agentes de nível de rua (implementação), avaliação formativa e monitoramento (avaliação), política redistributiva (tipologia de políticas). Nenhuma explica a entrada súbita na agenda.
 >
 > **O erro clássico:** achar que a janela depende de haver solução pronta. Quem abre a janela é o problema ou a política; a solução é o que se "amarra" depois, pelo empreendedor.
-> *(As fases das erradas ainda não têm fonte no cofre: rótulos da resolução, sem lastro.)*
+> *(Nível de rua e monitoramento têm lastro acima e no `###` de avaliação; "avaliação formativa" (≈ in itinere) e "política redistributiva" (Lowi) são rótulos da resolução, sem lastro no cofre.)*
 
 > [!info]- Ponte
 > - [[#- Descentralização e democracia; Participação, atores sociais e controle social; Gestão local, cidadania e equidade social.]]: grupos de pressão e participação, que pesam no fluxo político.
 > - [[#- Avaliação de Políticas públicas;]]: o feedback das ações do governo, um dos mecanismos do fluxo de problemas.
 ### - Papel das instituições nas políticas públicas; Indicadores de políticas públicas;
 - [ ] status [dom:: 2] [peso:: 2]
+
+**Cadeia de indicadores** *(TCU, *Referencial de Controle de Políticas Públicas*, 2020, p. 86, com base no Manual de Indicadores do PPA)*: <mark style="background:rgba(255,0,0,0.25)">insumo → processo → produto → resultado (intermediário e final) → impacto</mark>.
+
+| Indicador | Quando | O que mede | Exemplos do TCU |
+| --- | --- | --- | --- |
+| **Insumo** | antes | recursos alocados (pessoal, material, dinheiro) | médicos por mil habitantes; gasto per capita em educação |
+| **Processo** | durante | como o trabalho é feito para produzir bens e serviços | dias de um processo de compra; % de liberação dos recursos |
+| **Produto** | depois | entregas ao público-alvo | km de estrada entregues; crianças vacinadas; leitos de UTI criados |
+| **Resultado** | depois | o fim último junto ao público-alvo; sucesso ou fracasso da política | taxa de morbidade; reprovação escolar; taxa de homicídios; desemprego |
+| **Impacto** | depois | efeitos amplos, intencionais ou não, de médio e longo prazo | Índice de Gini; PIB per capita |
+
+- No monitoramento, olha-se insumo, processo e produto **sem perder de vista** resultado e impacto (p. 86).
+- ⚠️ O papel das instituições nas políticas públicas segue sem fonte no cofre.
+
+> [!info]- Ponte
+> - [[#Nova Governança Pública e Estado Neoweberiano]]: a cadeia de valor público (insumos → atividades → produtos → resultados → impactos), mesma sequência pelo PDF do curso.
+> - [[#- Avaliação de Políticas públicas;]]: eficácia mira produto e meta; efetividade e impacto miram resultado e impacto.
 ### - Avaliação de Políticas públicas;
 - [ ] status [dom:: 2] [peso:: 2]
+
+*(TCU, *Referencial de Controle de Políticas Públicas*, 2020, p. 27 e 97–99)*
+
+- **Conceito:** análises periódicas e objetivas da concepção, da implementação ou do resultado de políticas planejadas, em andamento ou concluídas (Banco Mundial). Pode levar a continuar, revisar, mudar a implementação ou <mark style="background:rgba(255,0,0,0.25)">extinguir</mark> a política (p. 27 e 97).
+- **Momento** (p. 27, nota 20, e p. 97):
+  - <mark style="background:rgba(255,0,0,0.25)">ex ante</mark> (diagnóstica): na concepção; dimensiona demandas, legitima a entrada do tema na agenda e subsidia o desenho;
+  - <mark style="background:rgba(255,0,0,0.25)">in itinere</mark> (de implementação): durante; gerencia problemas e riscos, otimiza operações e custos;
+  - <mark style="background:rgba(255,0,0,0.25)">ex post</mark>: depois; mede efeitos concretos (relevância, utilidade, resultados, impactos, sustentabilidade) e orienta continuar, otimizar ou extinguir.
+- **Tipos** (p. 98): <mark style="background:rgba(255,0,0,0.25)">7 comuns</mark>: eficiência, eficácia, efetividade, economicidade, impacto, sustentabilidade e meta-avaliação; o GUID 9020 da Intosai acrescenta **relevância** e **utilidade**. A OCDE (1991) propôs 5 dimensões: eficácia, efetividade, eficiência, relevância e sustentabilidade.
+- **Relevância × utilidade** (p. 99): relevância = objetivos adequados às necessidades que a política quis enfrentar; utilidade = se a política **valeu a pena**, com todos os efeitos, inclusive os não previstos; liga-se ao **valor público**.
+- **Efetividade e impacto** (p. 99): efetividade = resultados atribuíveis à intervenção (impactos observados) × objetivos (impactos esperados): a alteração da realidade. Vai além da **eficácia** (metas de produção e atendimento). Exige mostrar <mark style="background:rgba(255,0,0,0.25)">causalidade, comparando com o que aconteceria sem o programa (contrafactual)</mark>; esse é o selo da **avaliação de impacto**.
+
+> [!tip]- Lupa: eficácia, efetividade, impacto e utilidade
+> **A ideia em uma frase:** cada tipo de avaliação olha um elo diferente da cadeia, do produto entregue ao valor para a sociedade.
+>
+> **O passo a passo** (exemplo ilustrativo, sem lastro): programa de vacinação.
+> 1. **Eficácia:** vacinou as crianças previstas na meta? (produto × meta)
+> 2. **Efetividade:** a doença caiu na população-alvo? (resultado × objetivo)
+> 3. **Impacto:** a queda foi **causada** pelo programa, e não por outro fator? (contrafactual)
+> 4. **Utilidade:** somando tudo, inclusive efeitos não previstos, a política atendeu à necessidade social, valeu a pena?
+>
+> **O erro clássico:** chamar de efetividade o cumprimento de meta de entrega. Meta de produção é **eficácia**; efetividade é mudança na realidade.
+
+> [!info]- Ponte
+> - [[#- O ciclo das políticas públicas (construção de agenda, formulação da política, processo decisório, implementação e avaliação);]]: o feedback das ações do governo é um dos mecanismos do fluxo de problemas (Kingdon).
+> - [[#- Papel das instituições nas políticas públicas; Indicadores de políticas públicas;]]: a cadeia de indicadores que cada avaliação usa.
 ### - Governança de Políticas Públicas;
 - [ ] status [dom:: 2] [peso:: 2]
+
+*(TCU, *Referencial de Controle de Políticas Públicas*, 2020, p. 57–58)*
+
+- **Governança em políticas públicas** (Referencial para Avaliação de Governança em Políticas Públicas do TCU, 2014): <mark style="background:rgba(255,0,0,0.25)">os arranjos institucionais que condicionam a forma pela qual as políticas são formuladas, implementadas e avaliadas</mark>: estruturas, processos, mecanismos, princípios, regras e normas (p. 58).
+- A fase de **estruturação da governança e gestão** (implementação) define os arranjos institucionais e a estratégia de implementação: papéis e responsabilidades em documento público, estruturas decisórias e consultivas (p. 57–58).
+- **Sistema de monitoramento e avaliação:** estruturas, processos, tecnologias e recursos que apresentam evidência quantificável do problema, de sua evolução e dos resultados e impactos (p. 58).
+- **Plano de implementação** (*business case*): sintetiza a estratégia, com objetivos, indicadores, metas, custos e recursos (p. 58).
+- **Boas práticas:** institucionalizar coordenação e coerência, gestão operacional, gestão de risco e controle interno, M&A e accountability; e elaborar o plano de implementação (escopo, dados, tempo, recursos, contratações, custos, qualidade, riscos, partes interessadas, comunicação, integração) (p. 58).
+
+> [!info]- Ponte
+> - [[#Governança: conceito e aspectos]] e [[#Sistema e instâncias de governança (TCU)]]: governança pública em geral, pelo PDF do curso.
 ### - Descentralização e democracia; Participação, atores sociais e controle social; Gestão local, cidadania e equidade social.
 - [ ] status [dom:: 2] [peso:: 2]
 
