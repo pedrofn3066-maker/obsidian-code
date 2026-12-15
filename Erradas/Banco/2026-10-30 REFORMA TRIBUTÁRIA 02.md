@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: ""
 lote: "1"
-situacao: acertou depois
-volta_em: 2026-12-06
-erros_heading: 12
+situacao: dominado
+volta_em: 2027-01-13
+erros_heading: 14
 ---
 # a opção é só do adquirente contribuinte do regime regular
 

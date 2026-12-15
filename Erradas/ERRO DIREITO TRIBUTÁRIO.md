@@ -68,7 +68,7 @@ tags:
 
 ### 14/12
 
-> [!calendar]- 📅 14/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 14/12/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 14/12 04:53 · Direito Tributário · Treino de ITCMD e IPVA (competência territorial) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — IPVA compete ao Estado do domicílio do proprietário (herdeira), não do falecido
 > > Marilda Ferraz é herdeira de seu pai, João Pedro, e lhe coube, após a partilha, uma casa no litoral da Bahia e o automóvel que estava neste local. O inventário extrajudicial tramitou em Belo Horizonte, onde Marilda é residente e domiciliada. Já seu pai morava em São Paulo, quando faleceu. Assinale a opção que indica os tributos devidos e em quais Estados.
 > >
@@ -96,6 +96,30 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]]
 > > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:8108-8116 · Questoes/Provas/FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais).md:1189
+>
+> > [!question]- 14/12 16:09 · Direito Tributário · Treino de LC 105: operações financeiras do art. 5º pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — aquisição de ações próprias por companhia aberta não é operação financeira do art. 5º; arrendamento mercantil é
+> > Para o informe periódico das instituições financeiras à administração tributária da União, previsto na LC 105/2001, não se considera operação financeira
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o arrendamento mercantil.</mark>
+> > (B) <mark style="background:#affad1">a aquisição, por companhia aberta, de suas próprias ações.</mark>
+> > (C) a aquisição e a venda de títulos de renda fixa ou variável.
+> > (D) a transferência de moeda e outros valores para o exterior.
+> > (E) o desconto de duplicatas, notas promissórias e outros títulos de crédito.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O art. 5º, § 1º, lista as operações financeiras do informe: depósitos, pagamentos, resgates, mútuo, ==desconto de títulos==, renda fixa ou variável, fundos, câmbio, ==remessas ao exterior==, ouro, cartão de crédito, ==arrendamento mercantil== e outras semelhantes autorizadas. A **aquisição de ações próprias** por companhia aberta é operação societária, fora do rol. **(A)** está expressamente nele.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que arrendamento mercantil não é operação financeira.
+> >
+> > > [!tip] 💡 Macete
+> > > Leasing passa pelo banco: entra no informe.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:4174` · LC 105/2001, art. 5º, § 1º · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q44]]
 
 ### 05/12
 

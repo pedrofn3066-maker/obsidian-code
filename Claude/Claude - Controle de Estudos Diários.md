@@ -21,6 +21,63 @@ tags:
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** IPVA compete ao Estado do domicílio do proprietário (herdeira), não do falecido (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** aquisição de ações próprias por companhia aberta não é operação financeira do art. 5º; arrendamento mercantil é (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** taxa de desconto do AVP é antes dos tributos sobre os lucros (não tributos diretos) (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** formulador da CIDE é só PJ; BP na NBC TSP 11 pronto em até 6 meses (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** renda em bens fora da base fere a universalidade, não a generalidade (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** IR fica fora da noventena: lei de outubro vale em 1º de janeiro (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** isento está dentro do campo; só NT e operação excluída ficam fora (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** condição suspensiva impede a disponibilidade jurídica; financeira não é exigida (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** compra interna sem imunidade (contribuinte de fato); importação com imunidade (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** por conta e ordem: prazo é de 30 dias, não 180; data = declaração de exportação (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** comercial exportadora que não exporta: FG retroage à data da nota do industrial (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** confisco: carga total perante a mesma pessoa política, nem soma de entes nem IR isolado (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** mudança de endereço do estabelecimento não é FG do IPI (RIPI, art. 38, IV) (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** exportação sem saída existe (RIPI, art. 19): moeda nacional vale e uso por terceiro no País não descaracteriza (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** exportação sem saída exige comprador no exterior (ou governo estrangeiro/organismo de que o Brasil é membro); empresa sediada no Brasil não serve (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** plataforma só entra se contratada por empresa sediada no exterior; reposição de exportado defeituoso entra (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** a opção do adquirente se exerce exclusivamente pelo recolhimento, sem comunicação prévia (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** o simplificado não gera crédito ao adquirente regular; é opcional, mas ato conjunto pode impô-lo nas vendas a não contribuintes (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** 2027–2028: IBS 0,05% + 0,05% e CBS menos 0,1 p.p.; 0,1% e 0,9% é só 2026 (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** o percentual do simplificado não guarda relação com o débito efetivo da operação (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** valor do adquirente só paga as respectivas operações; simplificado não dá crédito ao adquirente regular (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** adquirente do regime regular não se credita do valor segregado no simplificado (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** instrumento de contrato substituível na entrega imediata sem obrigações futuras, independentemente do valor; verbal só no pronto pagamento até o teto (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Governador é legitimado (especial) para ADC; ADC só de lei federal e exige controvérsia judicial relevante (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta).
+>   * **Assunto:** recusa à execução de lei federal: intervenção provocada, representação só do PGR ao STF (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta).
+>   * **Assunto:** Mesa de Assembleia é legitimada especial e precisa de pertinência temática, mesmo contra lei federal (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta).
+>   * **Assunto:** União só intervém em Município situado em Território Federal; em Município de Estado, só o Estado (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta).
 
 > [!calendar]- 📅 13/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]

@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P3"
-situacao: acertou depois
-volta_em: 2026-12-10
-erros_heading: 10
+situacao: dominado
+volta_em: 2026-12-21
+erros_heading: 13
 ---
 # simplificado paga débitos pela ordem do documento fiscal, não da liquidação
 

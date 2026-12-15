@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 10
+erros_heading: 13
 ---
 # Split payment simplificado: falta de identificação implica opção automática (§2º-A)
 

@@ -46,6 +46,183 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/12
+
+> [!calendar]- 📅 14/12/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 14/12 16:09 · Reforma Tributária · Treino de LC 214: recolhimento pelo adquirente pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — a opção do adquirente se exerce exclusivamente pelo recolhimento, sem comunicação prévia
+> > Quando o pagamento ao fornecedor é feito por instrumento que não permite o split payment, o adquirente contribuinte do regime regular pode pagar o IBS e a CBS da operação. Essa opção
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é exercida por comunicação prévia ao Comitê Gestor do IBS e à RFB.</mark>
+> > (B) é exercida por declaração na nota fiscal emitida pelo fornecedor.
+> > (C) <mark style="background:#affad1">é exercida exclusivamente pelo recolhimento, pelo adquirente, do IBS e da CBS incidentes sobre a operação.</mark>
+> > (D) depende de autorização do fornecedor, que passa a responder solidariamente.
+> > (E) é exercida por termo anual, irretratável no ano-calendário.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A LC 214 não pede formalidade nenhuma: a opção ==se exerce exclusivamente pelo recolhimento==, pelo adquirente, do IBS e da CBS da operação. **(A)** inventa uma comunicação prévia ao CGIBS e à RFB; o que os dois fazem é criar mecanismo para o **fornecedor acompanhar** o recolhimento (§ 4º).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inventar uma formalidade (comunicação, termo) para a opção.
+> >
+> > > [!tip] 💡 Macete
+> > > Optar = pagar: o recolhimento é a própria opção.
+> >
+> > > [!quote]- 📜 Texto literal — LC 214/2025, art. 36, § 1º
+> > > A opção de que trata o caput deste artigo será exercida exclusivamente mediante o recolhimento, pelo adquirente, do IBS e da CBS incidentes sobre a operação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:2442` · LC 214/2025, art. 36, § 1º
+>
+> > [!question]- 14/12 16:09 · Reforma Tributária · Treino de LC 214: split payment simplificado pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — o simplificado não gera crédito ao adquirente regular; é opcional, mas ato conjunto pode impô-lo nas vendas a não contribuintes
+> > Sobre o procedimento simplificado do split payment, é correto afirmar que
+> >
+> > (A) é obrigatório para todos os contribuintes do regime regular.
+> > (B) <mark style="background:#affad1">é opcional, mas ato conjunto do CGIBS e da RFB pode determiná-lo nas operações com adquirentes que não são contribuintes do regime regular, enquanto o procedimento padrão não funcionar adequadamente.</mark>
+> > (C) é opcional, e a falta de identificação dos valores do IBS e da CBS na transação bloqueia a liquidação.
+> > (D) pode ser aplicado só ao IBS, mantendo a CBS no procedimento padrão.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">gera crédito ao adquirente contribuinte do regime regular pelo valor segregado.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O simplificado é ==opcional==, e ato conjunto do CGIBS e da RFB pode impô-lo nas operações com adquirente **não contribuinte do regime regular**, enquanto o padrão não funcionar bem (§ 6º). **(E)** inverte o § 7º, II: o valor segregado e recolhido no simplificado ==não gera crédito== ao adquirente do regime regular. Isso faz sentido porque o percentual é estimado e **não guarda relação** com o débito real.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Simplificado |
+> > > | --- | --- |
+> > > | natureza | opcional (ato conjunto pode impor para adquirente não regular) |
+> > > | base | percentual preestabelecido, sem relação com o débito |
+> > > | crédito ao adquirente regular | não gera |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que todo IBS segregado vira crédito do adquirente.
+> >
+> > > [!tip] 💡 Macete
+> > > Simplificado = estimativa; estimativa não dá crédito.
+> >
+> > > [!quote]- 📜 Texto literal — LC 214/2025, art. 33, § 7º, II
+> > > II - não gera direito ao adquirente contribuinte do IBS e da CBS no regime regular à apropriação de crédito pelo valor segregado e recolhido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:2344-2345` · LC 214/2025, art. 33, §§ 6º e 7º
+>
+> > [!question]- 14/12 16:09 · Reforma Tributária · Treino de EC 132: transição do IBS e da CBS pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — 2027–2028: IBS 0,05% + 0,05% e CBS menos 0,1 p.p.; 0,1% e 0,9% é só 2026
+> > Uma operação ocorrida em março de 2028 se sujeita, quanto ao IBS e à CBS, ao seguinte regime:
+> >
+> > (A) <mark style="background:#affad1">IBS de 0,05% estadual e 0,05% municipal, e CBS reduzida em 0,1 ponto percentual.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">IBS estadual de 0,1% e CBS de 0,9%, compensáveis com PIS e COFINS.</mark>
+> > (C) IBS de 0,1% estadual e 0,1% municipal, e CBS reduzida em 0,2 ponto percentual.
+> > (D) IBS integral, já que o ICMS e o ISS foram extintos em 2027.
+> > (E) só CBS, porque o IBS começa em 2029.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > São três degraus. ==2026== é o ano-teste: IBS estadual de **0,1%** e CBS de **0,9%**, compensáveis com PIS e COFINS (art. 125). Em ==2027 e 2028==, o IBS fica em **0,05% estadual + 0,05% municipal**, e a CBS, já cobrada de verdade, é **reduzida em 0,1 ponto percentual** (art. 127). **(B)** pegou o regime de 2026 e o levou para 2028.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ano | IBS | CBS |
+> > > | --- | --- | --- |
+> > > | 2026 | 0,1% estadual | 0,9% (compensável) |
+> > > | 2027–2028 | 0,05% estadual + 0,05% municipal | cobrada, reduzida em 0,1 p.p. |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o ano-teste (2026) pelo biênio 2027–2028.
+> >
+> > > [!tip] 💡 Macete
+> > > 2026 = um e nove; 2027-28 = meio e meio, CBS menos um décimo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:4765-4766` · ADCT, arts. 125 e 127
+>
+> > [!question]- 14/12 16:09 · Reforma Tributária · Treino de LC 214: percentual do split simplificado pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — o percentual do simplificado não guarda relação com o débito efetivo da operação
+> > Sobre o percentual usado no procedimento simplificado do split payment, analise: I. É fixado pelo CGIBS, para o IBS, e pela RFB, para a CBS, vedada a aplicação do simplificado a apenas um dos tributos. II. Pode variar por setor econômico ou por contribuinte, a partir de metodologia uniforme previamente divulgada. III. Deve corresponder ao valor dos débitos efetivamente incidentes sobre a operação. Está correto apenas o que se afirma em
+> >
+> > (A) I.
+> > (B) II.
+> > (C) <mark style="background:#affad1">I e II.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">I e III.</mark>
+> > (E) II e III.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > I e II reproduzem o § 2º, I e II. **III é falsa**: o percentual ==não guardará relação com o valor dos débitos efetivamente incidentes== (§ 2º, III). É uma **estimativa** por setor ou contribuinte, e por isso o simplificado não dá crédito ao adquirente e o saldo volta ao fornecedor em até 3 dias úteis.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que o percentual tem de bater com o débito real.
+> >
+> > > [!tip] 💡 Macete
+> > > Percentual = média, não a conta da nota.
+> >
+> > > [!quote]- 📜 Texto literal — LC 214/2025, art. 33, § 2º, III
+> > > III - não guardará relação com o valor dos débitos do IBS e da CBS efetivamente incidentes sobre a operação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:2344` · LC 214/2025, art. 33, § 2º
+>
+> > [!question]- 14/12 16:09 · Reforma Tributária · Treino de LC 214: recolhimento pelo adquirente × split simplificado pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — valor do adquirente só paga as respectivas operações; simplificado não dá crédito ao adquirente regular
+> > A Distribuidora Ômega, contribuinte do regime regular, faz duas compras. Na primeira, paga por instrumento que não permite o split e opta por recolher ela mesma o IBS e a CBS. Na segunda, o pagamento é liquidado pelo procedimento simplificado do split. Diante desse cenário, é correto afirmar que
+> >
+> > (A) nas duas compras, a Ômega se apropria de crédito pelo valor recolhido.
+> > (B) na primeira compra, a opção se exerce por termo prévio; na segunda, o crédito é integral.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">na primeira compra, o valor recolhido pode quitar quaisquer débitos do fornecedor; na segunda, o percentual é o débito efetivo.</mark>
+> > (D) <mark style="background:#affad1">na primeira compra, a opção se exerce pelo próprio recolhimento; na segunda, o valor segregado e recolhido no simplificado não gera direito a crédito para a Ômega.</mark>
+> > (E) na segunda compra, o prestador de serviço de pagamento passa a ser responsável tributário pelo IBS e pela CBS.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Primeira compra (art. 36): a opção ==se exerce pelo próprio recolhimento==, e o valor paga **só os débitos das respectivas operações** (§ 3º, I). **(C)** erra aqui ao dizer "quaisquer débitos". Segunda compra (art. 33, § 7º, II): o simplificado ==não gera crédito== ao adquirente regular, e o percentual **não guarda relação** com o débito efetivo, o segundo erro da (C). Origem: D ← Recolhimento pelo adquirente; D ← Split simplificado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Estender o valor do adquirente a quaisquer débitos do fornecedor.
+> >
+> > > [!tip] 💡 Macete
+> > > Adquirente paga a nota dele; simplificado paga média e não dá crédito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:2344-2345, 2442` · LC 214/2025, arts. 33, §§ 2º e 7º, e 36
+>
+> > [!question]- 14/12 17:07 · Reforma Tributária · Treino de LC 214: split payment simplificado pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — adquirente do regime regular não se credita do valor segregado no simplificado
+> > O Restaurante Gama, contribuinte do IBS e da CBS pelo regime regular, compra insumos de um fornecedor que optou pelo procedimento simplificado do split payment. Quanto ao valor segregado e recolhido nessa compra, é correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">não gera direito ao Gama de se apropriar de crédito pelo valor segregado e recolhido.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">gera crédito integral ao Gama, como no procedimento padrão.</mark>
+> > (C) gera crédito ao Gama apenas na proporção do percentual aplicado.
+> > (D) gera crédito ao Gama só depois de 3 dias úteis da apuração.
+> > (E) não gera crédito, porque o prestador de serviço de pagamento passa a ser o responsável tributário pela operação.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No simplificado, o valor segregado é uma **estimativa** (percentual sem relação com o débito real), então a LC 214 diz que ele ==não gera direito ao adquirente contribuinte do regime regular à apropriação de crédito==. **(B)** aplica ao simplificado a lógica do procedimento padrão. **(E)** chega ao "não" pelo motivo errado: o prestador de pagamento segrega e recolhe, mas **não é responsável tributário** (art. 34, V). Reincidente: é o mesmo ponto do item 15 da P3.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Valor segregado | Crédito ao adquirente regular? |
+> > > | --- | --- |
+> > > | procedimento simplificado (estimativa) | não (art. 33, § 7º, II) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar ao simplificado o crédito que existe no procedimento padrão.
+> >
+> > > [!tip] 💡 Macete
+> > > Palpite não vira crédito.
+> >
+> > > [!quote]- 📜 Texto literal — LC 214/2025, art. 33, § 7º, II
+> > > II - não gera direito ao adquirente contribuinte do IBS e da CBS no regime regular à apropriação de crédito pelo valor segregado e recolhido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:2345, 2408` · LC 214/2025, art. 33, § 7º, II
+
 ### 07/12
 
 > [!calendar]- 📅 07/12/2026 (2 dúvidas · clique para expandir)

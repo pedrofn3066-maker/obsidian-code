@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P4"
-situacao: acertou depois
-volta_em: 2026-12-05
-erros_heading: 2
+situacao: ainda errando
+volta_em: 2026-12-15
+erros_heading: 3
 ---
 # 2027–2028: IBS divide 0,1% em 0,05% estadual + 0,05% municipal e CBS cai 0,1 p.p.
 

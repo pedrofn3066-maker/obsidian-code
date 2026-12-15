@@ -234,3 +234,12 @@ O | (C) Imposto sobre transmissão causa mortis e doação, tanto para a casa co
 O | (D) Imposto sobre transmissão causa mortis e doação, tanto para a casa como para o automóvel, a ser recolhido em São Paulo. |
 O | (E) Imposto sobre transmissão causa mortis e doação, tanto para a casa como para o automóvel, a ser recolhido em Minas Gerais. |
 I | Você marcou B; gabarito A. Causa: desatenção. O sujeito ativo do IPVA é o Estado do domicílio do proprietário (STF, Tema 708 — RE 1.016.605). Após a partilha, a proprietária do veículo é Marilda (domiciliada em Minas Gerais), e não mais o pai falecido (que morava em São Paulo). Já o ITCMD sobre imóvel pertence ao Estado da situação do bem (Bahia, CF, art. 155, § 1º, I). A letra B erra ao atribuir o IPVA a São Paulo (domicílio do de cujus, regra do ITCMD de móveis após a EC 132/2023, não do IPVA). Fonte: MATERIAS/P2 - Direito Tributário.md:8108-8116 · Questoes/Provas/FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais).md:1189. [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]] |
+
+T | 14/12 16:09 · aquisição de ações próprias por companhia aberta não é operação financeira do art. 5º; arrendamento mercantil é |
+MCQ | Para o informe periódico das instituições financeiras à administração tributária da União, previsto na LC 105/2001, não se considera operação financeira |
+A | (B) a aquisição, por companhia aberta, de suas próprias ações. |
+O | (A) o arrendamento mercantil. |
+O | (C) a aquisição e a venda de títulos de renda fixa ou variável. |
+O | (D) a transferência de moeda e outros valores para o exterior. |
+O | (E) o desconto de duplicatas, notas promissórias e outros títulos de crédito. |
+I | Você marcou A; gabarito B. Causa: chute. O art. 5º, § 1º, lista as operações financeiras do informe: depósitos, pagamentos, resgates, mútuo, desconto de títulos, renda fixa ou variável, fundos, câmbio, remessas ao exterior, ouro, cartão de crédito, arrendamento mercantil e outras semelhantes autorizadas. A **aquisição de ações próprias** por companhia aberta é operação societária, fora do rol. **(A)** está expressamente nele. Fonte: `MATERIAS/P2 - Direito Tributário.md:4174` · LC 105/2001, art. 5º, § 1º · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q44]]. [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] |

@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/12
+
+> [!question]- 14/12/2026 · P2 - Contabilidade Avançada e de Custos · taxa de desconto do AVP é antes dos tributos sobre os lucros (não tributos diretos) (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> No ==CPC 12 (AVP)==, a taxa de desconto é sempre ==bruta==: calculada ==antes dos tributos sobre os lucros== (nunca líquida de efeitos fiscais, nem 'tributos diretos').
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1667 · Questoes/Provas/FGV 2022 - SEFAZ-AM - AFTE (Prova II).md:262
+
 ### 12/12
 
 > [!question]- 12/12/2026 · P2 - Contabilidade Avançada e de Custos · Clientes líquido = saldo a receber − PECLD (análise enxuta do lote CD1 da /caderno)

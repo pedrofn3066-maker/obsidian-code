@@ -5,11 +5,12 @@ materia: "Contabilidade Avançada e de Custos"
 bloco: "Cont. Avançada e de Custos"
 assuntos:
   - "5. Aplicação do MEP"
+  - "- Ajuste a Valor Presente (CPC 12); e"
 slot:
-total: 1
-acertos: 1
+total: 3
+acertos: 2
 tempo_min:
-erro_tipo:
+erro_tipo: desconhecimento
 banca: FGV
 origem: aula
 tec:
@@ -18,6 +19,6 @@ obs: "Gerado de Questoes/Aula/2026-12-14.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Nenhum.
+- - Ajuste a Valor Presente (CPC 12); e — 1/2
 
 Log completo: [[2026-12-14]] (`Questoes/Aula/`).

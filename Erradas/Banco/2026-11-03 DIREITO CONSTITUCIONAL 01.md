@@ -20,7 +20,7 @@ nivel: ""
 lote: "R1"
 situacao: dominado
 volta_em: 2026-12-02
-erros_heading: 6
+erros_heading: 8
 ---
 # TJ dá provimento a representação: intervenção do Estado no Município, dispensada a Assembleia
 

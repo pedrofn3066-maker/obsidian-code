@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P1"
 situacao: dominado
 volta_em: 2026-12-19
-erros_heading: 1
+erros_heading: 2
 ---
 # produto parado no estabelecimento: 4º dia da emissão da nota fiscal
 

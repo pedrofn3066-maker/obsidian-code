@@ -19,8 +19,8 @@ causa: ""
 nivel: ""
 lote: "B6"
 situacao: ainda errando
-volta_em: 2026-12-08
-erros_heading: 10
+volta_em: 2026-12-15
+erros_heading: 13
 ---
 # split simplificado: pagamento em ordem cronológica do documento fiscal (art. 33, § 3º, I)
 

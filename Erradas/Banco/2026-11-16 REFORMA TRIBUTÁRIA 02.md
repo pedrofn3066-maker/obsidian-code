@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "P4"
 situacao: dominado
 volta_em: 2026-12-19
-erros_heading: 12
+erros_heading: 14
 ---
 # excedente vai ao contribuinte em até 3 dias úteis
 

@@ -20,7 +20,7 @@ nivel: ""
 lote: "R4"
 situacao: dominado
 volta_em: 2026-12-02
-erros_heading: 6
+erros_heading: 8
 ---
 # intervenção estadual em Município por ordem judicial: TJ provoca, sem Assembleia; STF é da federal
 

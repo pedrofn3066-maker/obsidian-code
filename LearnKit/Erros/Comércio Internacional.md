@@ -32,16 +32,6 @@ O | (D) Retornos constantes de escala. |
 O | (E) Cada país exporta o bem em que tem menor custo de oportunidade. |
 I | Você marcou D; gabarito C. Causa: chute. No modelo ricardiano, o comércio nasce da diferença de produtividade do trabalho, isto é, de diferenças tecnológicas relativas. Dizer que elas não existem nega a base do modelo. A D é pressuposto, junto com o fator único e a concorrência perfeita: retornos constantes de escala. Tecnologia igual entre os países é do H-O. Fonte: P2 - Comércio Internacional.md:69 e :109; PDF Estratégia CI aula 1, p. 10–15. [[P2 - Comércio Internacional#Teoria das Vantagens Comparativas (David Ricardo): custo de oportunidade, produtividade relativa × salário relativo e limites]] |
 
-^learnkit-296280835
-T | 11/12 18:59 · escala explica comércio entre iguais, intraindústria |
-MCQ | Na explicação de Krugman, as economias de escala permitem |
-A | (A) o comércio mesmo entre países com dotações idênticas de fatores, cada um especializado numa variedade limitada de produtos. |
-O | (B) o comércio apenas entre países com dotações de fatores muito diferentes. |
-O | (C) a predominância do comércio interindústria entre países desenvolvidos. |
-O | (D) a elevação dos preços pela especialização. |
-O | (E) o comércio de bens primários conforme a abundância de terra. |
-I | Você marcou C; gabarito A. As Novas teorias explicam o que o H-O não explica: o comércio entre países semelhantes. Com economias de escala, cada país se especializa numa variedade limitada e há comércio mesmo com dotações idênticas de fatores. Disso sai o comércio intraindústria (bens parecidos do mesmo setor), e não o interindústria. Fonte: P2 - Comércio Internacional.md:167 e :169; PDF Estratégia CI aula 1, p. 40–41. [[P2 - Comércio Internacional#Novas teorias do comércio internacional: economias de escala (Krugman), comércio intraindústria/intrafirma, hipótese de Linder e concorrência monopolística]] |
-
 ^learnkit-241452089
 T | 11/12 18:59 · mais diversidade e comércio intraindústria |
 MCQ | No modelo de concorrência monopolística aplicado ao comércio internacional, |

@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 12
+erros_heading: 14
 ---
 # Recolhimento pelo adquirente quando o instrumento de pagamento não permite split (art. 36)
 

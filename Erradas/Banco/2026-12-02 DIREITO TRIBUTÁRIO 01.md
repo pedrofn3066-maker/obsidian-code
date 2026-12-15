@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-07
-erros_heading: 4
+erros_heading: 5
 ---
 # quebra em qualquer fase; cadastro só a proteção ao crédito
 

@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "R1"
-situacao: acertou depois
-volta_em: 2026-11-24
-erros_heading: 6
+situacao: dominado
+volta_em: 2026-12-21
+erros_heading: 8
 ---
 # sem controle da Assembleia; decreto só suspende o ato
 

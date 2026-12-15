@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-13
+situacao: acertou depois
+volta_em: 2026-12-16
 erros_heading: 1
 ---
 # alíquota maior para o supérfluo é seletividade, não progressividade; saldo credor não se perde

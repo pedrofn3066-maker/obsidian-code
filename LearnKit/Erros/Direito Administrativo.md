@@ -302,16 +302,6 @@ O | (C) legal apenas se houver investimento permanente do contratado reversível
 O | (D) legal apenas por dispensa de licitação com fundamento no art. 75, vedado na modalidade pregão ou concorrência. |
 I | Você marcou C; gabarito E. Causa: chute. Nos termos do art. 106 da Lei nº 14.133/2021, a Administração pode celebrar contratos de serviços e fornecimentos contínuos com prazo inicial de até 5 anos (prorrogáveis sucessivamente até 10 anos pelo art. 107), aplicando-se expressamente ao aluguel de equipamentos e à utilização de programas de informática (§ 2º). Logo, 36 meses (3 anos) cabe perfeitamente. A (C) misturou com contrato que gera receita ou de eficiência com investimento (art. 110, II), cujo prazo vai até 35 anos (não 36 meses) e exige benfeitorias permanentes reversíveis. Fonte: MATERIAS/P1 - Direito Administrativo.md:4195, 4250, 4255 · 107462548:Q21. [[P1 - Direito Administrativo#Duração e execução dos contratos (arts. 105 a 123)]] |
 
-^learnkit-776128670
-T | 11/12 19:29 · negociação com remanescentes pode passar do preço do adjudicatário |
-MCQ | Terminado o pregão no Município Gama, a sociedade vencedora não assina o contrato no prazo do edital. À luz da Lei nº 14.133/2021, é **correto** afirmar que a Administração: |
-A | (D) pode convocar os remanescentes, na ordem, nas condições do vencedor; se nenhum aceitar, pode negociar com eles preço melhor, ainda que acima do adjudicado. |
-O | (A) deve convocar o segundo colocado, que fica sujeito às mesmas sanções do vencedor se recusar. |
-O | (B) pode convocar os remanescentes, na ordem de classificação, para contratar nas condições das propostas de cada um. |
-O | (C) deve anular a licitação e fazer novo certame, sem poder convocar os remanescentes. |
-O | (E) pode convocar os remanescentes nas condições do vencedor, mas a negociação posterior não pode passar do preço do adjudicatário. |
-I | Você marcou E; gabarito D. A escada tem dois degraus: 1º) convocar os remanescentes, na ordem, nas condições do vencedor (faculdade); 2º) se nenhum aceitar, negociar preço melhor com eles, mesmo que acima do preço do adjudicatário, respeitado o valor estimado. **(E)** inverte o teto: o limite é o orçamento estimado, não o preço do vencedor. Fonte: `MATERIAS/P1 - Direito Administrativo.md:4834` e `:4897` · Lei 14.133/2021, art. 90, § 4º, I (PDF p. 3). [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
-
 ^learnkit-187193724
 T | 11/12 19:29 · 20 dias úteis na licitação, 10 na contratação direta; urgência vale desde a assinatura |
 MCQ | Em 2 de março, o Estado Sigma assina um contrato emergencial por dispensa (urgência) e um contrato que resultou de concorrência. Sobre a divulgação no PNCP, é **correto** afirmar que: |
@@ -321,3 +311,12 @@ O | (C) o emergencial dispensa a divulgação no PNCP; o da concorrência tem de
 O | (D) a divulgação no PNCP só dá publicidade e não interfere na eficácia de nenhum dos dois contratos. |
 O | (E) o emergencial vale desde a assinatura e deve ser divulgado em 20 dias úteis; o da concorrência, em 10 dias úteis. |
 I | Você marcou E; gabarito B. Divulgar no PNCP é condição de eficácia. Prazo maior para o procedimento maior: 20 dias úteis na licitação, 10 dias úteis na contratação direta. Na urgência, a eficácia começa na assinatura, mas a publicação segue os mesmos prazos, sob pena de nulidade. **(E)** acertou a urgência e inverteu 20 e 10. Fonte: `MATERIAS/P1 - Direito Administrativo.md:4839` · Lei 14.133/2021, art. 94, caput e § 1º (PDF p. 3). [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
+
+T | 14/12 19:44 · instrumento de contrato substituível na entrega imediata sem obrigações futuras, independentemente do valor; verbal só no pronto pagamento até o teto |
+MCQ | Duas contratações: (i) compra de pronto pagamento de R$ 8 mil, em regime de adiantamento, feita verbalmente; (ii) compra de R$ 500 mil com entrega imediata e integral, sem obrigações futuras, formalizada por nota de empenho. É correto afirmar que |
+A | (A) as duas são válidas: o verbal é admitido em pequenas compras de pronto pagamento até o teto legal, e o instrumento pode ser substituído na entrega imediata sem obrigações futuras, independentemente do valor. |
+O | (B) só (i) é válida, porque a substituição do instrumento de contrato só cabe nas dispensas por valor. |
+O | (C) só (ii) é válida, porque o contrato verbal é sempre nulo. |
+O | (D) nenhuma é válida, porque os contratos administrativos têm forma escrita obrigatória. |
+O | (E) (ii) só é válida se houver assistência técnica futura prevista na nota de empenho. |
+I | Você marcou B; gabarito A. Causa: chute. O art. 95 tem **duas** portas para dispensar o termo de contrato: a dispensa por valor **e** a compra com entrega imediata e integral sem obrigações futuras, independentemente do valor. **(B)** fecha a segunda porta. O verbal de R$ 8 mil em adiantamento está abaixo do teto (R$ 13.098,41), então (i) também vale. Fonte: `MATERIAS/P1 - Direito Administrativo.md:6798-6799` · Lei 14.133/2021, art. 95, I e II e § 2º. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |

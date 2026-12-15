@@ -3180,7 +3180,7 @@ Regime orçamentário e critério de classificação; período do orçamento; en
 
 **Fonte:** NBC TSP 11 — Apresentação das Demonstrações Contábeis, via [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Possati, 2018). ⚠️ **Revisada (R1)**, DOU 17/03/2026 — conteúdo abaixo conferido contra o texto revisado (ver itens novos na lista de conteúdo mínimo).
 
-**Tempestividade:** a entidade deve estar **pronta para divulgar em até 6 meses** da data-base. Complexidade das operações **não justifica** atraso além do prazo — <mark style="background:rgba(255,0,0,0.25)">só legislação específica pode dilatar</mark>.
+**Tempestividade:** a entidade deve estar **<mark style="background:rgba(255,0,0,0.25)">pronta para divulgar em até 6 meses</mark>** da data-base. Complexidade das operações **não justifica** atraso além do prazo — <mark style="background:rgba(255,0,0,0.25)">só legislação específica pode dilatar</mark>.
 
 #### Três bases de apresentação de ativos e passivos
 

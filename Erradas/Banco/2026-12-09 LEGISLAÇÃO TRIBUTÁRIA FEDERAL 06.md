@@ -18,9 +18,9 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-10
-erros_heading: 2
+situacao: acertou depois
+volta_em: 2026-12-16
+erros_heading: 6
 ---
 # pagamento a prazo: efeitos desde a contratação, sob condição resolutória, aperfeiçoados com o recebimento integral
 

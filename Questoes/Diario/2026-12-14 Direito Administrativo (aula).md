@@ -6,8 +6,8 @@ bloco: "Const./Adm./Civil/Penal"
 assuntos:
   - "Formalização dos contratos (arts. 89 a 95)"
 slot:
-total: 1
-acertos: 1
+total: 5
+acertos: 4
 tempo_min:
 erro_tipo:
 banca: FGV
@@ -18,6 +18,6 @@ obs: "Gerado de Questoes/Aula/2026-12-14.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Nenhum.
+- Formalização dos contratos (arts. 89 a 95) — 4/5
 
 Log completo: [[2026-12-14]] (`Questoes/Aula/`).

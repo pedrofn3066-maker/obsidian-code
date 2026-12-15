@@ -191,16 +191,51 @@ O | (D) só por concurso, porque implica nomeação para cargo efetivo. |
 O | (E) só com vínculo efetivo anterior, porque a chefia é privativa de titular de cargo efetivo. |
 I | Você marcou A; gabarito B. Chefia, direção e assessoramento são o único destino de cargos em comissão e funções de confiança (art. 37, V). Por isso a chefia se remunera pelo cargo em comissão que tenha essa atribuição em lei. A A erra no fim: chefiar não cria um segundo vínculo acumulável, nem permite somar tetos separados. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1736` e `:1749` (CF, art. 37, V). [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]] |
 
-^learnkit-752854614
-T | 07/12 18:18 · ADI: lei federal ou estadual; ADC: só federal |
-MCQ | Considere as afirmativas:
-I. O STF julga originariamente a ADI de lei federal ou estadual, que pode ser proposta pela Mesa de Assembleia Legislativa.
-II. O STF julga originariamente a ADC de lei federal ou estadual, que pode ser proposta pelo Presidente da República.
-III. Os tribunais declaram a constitucionalidade ou a inconstitucionalidade de lei pelo voto da maioria relativa de seus membros.
-Está **correto** apenas o que se afirma em |
-A | (D) I. |
-O | (A) I e II. |
-O | (B) II e III. |
-O | (C) I e III. |
-O | (E) II. |
-I | Você marcou E; gabarito D. Causa: não sabia. O objeto foi invertido: a ADI alcança lei federal ou estadual, e a ADC só lei federal. Por isso I está certa e II errada. III erra duas vezes: o quórum é maioria absoluta e só é exigido para declarar a inconstitucionalidade. Fonte: `MATERIAS/P1 - Direito Constitucional.md:4044` · CF, art. 102, I, a, e art. 97 (Planalto). [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
+T | 11/12 19:29 · Governador precisa de pertinência temática |
+MCQ | Sobre quem pode propor ADI no STF, analise as afirmativas:
+I. O Procurador-Geral de Justiça do Estado pode propor ADI no STF contra lei estadual, porque chefia o Ministério Público local.
+II. O Conselho Federal da OAB é legitimado universal e não precisa demonstrar pertinência temática.
+III. O Governador de Estado precisa demonstrar pertinência temática.
+Está **correto** apenas o que se afirma em: |
+A | (D) II e III. |
+O | (A) I. |
+O | (B) II. |
+O | (C) I e II. |
+O | (E) I, II e III. |
+I | Você marcou B; gabarito D. O art. 103 tem dois grupos. Universais (sem pertinência): Presidente, Mesas do Senado e da Câmara, PGR, Conselho Federal da OAB, partido com representação no Congresso. Especiais (com pertinência temática): Mesa de Assembleia, Governador e confederação sindical ou entidade de classe nacional. A III está certa; **(B)** descartou-a. A I está errada: o PGJ não está no rol. Fonte: `MATERIAS/P1 - Direito Constitucional.md:4430-4431` · CF, art. 103, I a IX (Planalto). [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
+
+T | 14/12 19:44 · Mesa de Assembleia é legitimada especial e precisa de pertinência temática, mesmo contra lei federal |
+MCQ | A Mesa da Assembleia Legislativa do Estado Alfa ajuíza ADI contra lei federal que regula só o transporte aéreo internacional, sem reflexo no Estado. É correto afirmar que |
+A | (E) a Mesa é legitimada especial e precisa demonstrar pertinência temática, que falta no caso. |
+O | (A) a Mesa tem legitimidade universal, e a ADI deve ser conhecida. |
+O | (B) só a Mesa do Senado ou da Câmara poderia propor ADI contra lei federal. |
+O | (C) a ADI não cabe contra lei federal. |
+O | (D) a Mesa precisaria de autorização do Governador. |
+I | Você marcou B; gabarito E. Causa: chute. A Mesa de Assembleia **pode** atacar lei federal: o filtro não é a esfera da lei, é a pertinência temática. **(B)** inventa uma reserva às Mesas do Congresso. Sem reflexo no Estado, falta a pertinência e a ADI não é conhecida. Fonte: `MATERIAS/P1 - Direito Constitucional.md:5902` · CF, art. 103, IV. [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
+
+T | 14/12 19:44 · recusa à execução de lei federal: intervenção provocada, representação só do PGR ao STF |
+MCQ | O Poder Executivo do Estado Alfa descumpre reiteradamente leis federais. Sobre a intervenção federal, é correto afirmar que |
+A | (B) cabe a intervenção provocada, e há um único legitimado para a representação. |
+O | (A) cabe a intervenção, decretada pelo Presidente da República após provocação do Congresso Nacional. |
+O | (C) a hipótese não está entre as que autorizam a intervenção federal. |
+O | (D) cabe a intervenção espontânea, com posterior manifestação do Congresso Nacional. |
+O | (E) cabe a intervenção após o provimento de representação pelo TJ ou pelo Tribunal de Contas. |
+I | Você marcou A; gabarito B. Causa: chute. Prover a execução de lei federal é hipótese **provocada**: representação do PGR ao STF, que, provida, requisita ao Presidente. O Congresso não provoca nada e, aqui, nem aprecia o decreto (art. 36, § 3º). **(A)** põe o Congresso no lugar do PGR. Fonte: `MATERIAS/P1 - Direito Constitucional.md:3188` · CF, art. 34, VI, e art. 36, III e § 3º; FGV TCE-PA 2024 (#4001715751). [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] |
+
+T | 14/12 19:44 · Governador é legitimado (especial) para ADC; ADC só de lei federal e exige controvérsia judicial relevante |
+MCQ | Após uma única sentença afastar a Lei Estadual ZZ por inconstitucionalidade, o Governador quer ajuizar ADC no STF. A assessoria diz: (I) a ADC não pode ter por objeto ato normativo estadual; (II) o Governador nunca tem legitimidade para essa ação; (III) não há controvérsia judicial relevante. A assessoria está |
+A | (E) certa apenas nos argumentos (I) e (III). |
+O | (A) errada em todos os argumentos. |
+O | (B) certa apenas no argumento (I). |
+O | (C) certa apenas no argumento (III). |
+O | (D) certa em todos os argumentos. |
+I | Você marcou B; gabarito E. (I) certo: ADC só alcança lei federal. (II) errado: o Governador está no rol do art. 103 (legitimado especial). (III) certo: uma sentença isolada não é controvérsia judicial relevante, requisito próprio da ADC. Você deixou passar o (III). Fonte: `MATERIAS/P1 - Direito Constitucional.md:5910` · CF, art. 103; FGV TJ-AL 2017 (#59267523). [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
+
+T | 14/12 19:44 · União só intervém em Município situado em Território Federal; em Município de Estado, só o Estado |
+MCQ | Grave crise política no Município Delta, situado no Estado Alfa. É correto afirmar que |
+A | (B) a União não pode intervir diretamente no Município, porque só intervém em Município situado em Território Federal. |
+O | (A) a União pode intervir diretamente no Município, para manter a integridade nacional. |
+O | (C) a União pode intervir no Município, se o Estado pedir. |
+O | (D) a União pode intervir no Município por requisição do STF. |
+O | (E) o Senado pode decretar a intervenção no Município. |
+I | Você marcou A; gabarito B. Causa: chute. A União intervém em **Estado** (art. 34) ou em Município de **Território Federal** (art. 35). Em Município de Estado, a União nunca intervém diretamente. **(A)** puxa a hipótese de "integridade nacional", que é da União contra **Estado**. Fonte: `MATERIAS/P1 - Direito Constitucional.md:3231` · CF, art. 35, caput; FGV PC-MG 2025. [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] |

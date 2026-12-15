@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-14
-erros_heading: 5
+situacao: ainda errando
+volta_em: 2026-12-15
+erros_heading: 7
 ---
 # Governador precisa de pertinência temática
 

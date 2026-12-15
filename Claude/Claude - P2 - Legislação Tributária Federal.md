@@ -8,6 +8,185 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/12
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · formulador da CIDE é só PJ; BP na NBC TSP 11 pronto em até 6 meses (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Na ==CIDE-Combustíveis==: ==importador== pode ser PF ou PJ, mas ==formulador== é sempre ==pessoa jurídica== autorizada pela ANP (art. 2º, p. u.), e o álcool etílico é fato gerador (alíquota zero ≠ não incidência). No ==BP (NBC TSP 11)==: tempestividade = pronta em até ==6 meses==; complexidade nunca justifica atraso (só lei).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] — MATERIAS/P2 - Legislação Tributária Federal.md:7151-7157 · MATERIAS/P2 - CASP.md:3183
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · renda em bens fora da base fere a universalidade, não a generalidade (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> No IR, ==generalidade== = todas as **pessoas** que auferem renda; ==universalidade== = todas as **espécies de renda**, de qualquer origem ou forma, inclusive do exterior. Lei que recorta um tipo de rendimento fere a universalidade; lei que poupa uma categoria de contribuintes fere a generalidade.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Critério | Pergunta | Exemplo de ofensa |
+> > | --- | --- | --- |
+> > | generalidade | quem paga? | isentar só uma profissão |
+> > | universalidade | o que é tributado? | excluir renda em bens |
+> > | progressividade | quanto se paga? | alíquota única para todas as faixas |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IR: capacidade contributiva, pessoalidade, generalidade, universalidade e progressividade (CF, arts. 145, § 1º, e 153, § 2º, I)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:1133-1134` · PDF (02 - IR Noções Gerais, p. 7–8)
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · IR fica fora da noventena: lei de outubro vale em 1º de janeiro (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> IR: ==irretroatividade sim, anterioridade anual sim, nonagesimal não==. Lei majoradora publicada em qualquer mês vale para os rendimentos a partir de 1º de janeiro do ano seguinte, sem esperar 90 dias.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Garantia | IR |
+> > | --- | --- |
+> > | irretroatividade | sim |
+> > | anterioridade anual | sim |
+> > | nonagesimal | **não** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IR: irretroatividade e anterioridade (anual sim, nonagesimal não; CF, art. 150, III e § 1º; CTN, art. 104)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:1182` e `:1194` · PDF (02 - IR Noções Gerais, p. 10)
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · isento está dentro do campo; só NT e operação excluída ficam fora (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> No IPI, ==isento, alíquota zero e alíquota positiva estão dentro do campo de incidência==; fora ficam o **NT** e o produto de operação excluída da industrialização. Isenção pressupõe fato gerador ocorrido: ela exclui o crédito, não a incidência.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dentro do campo | Fora do campo |
+> > | --- | --- |
+> > | alíquota positiva | NT na TIPI |
+> > | alíquota zero | operação excluída da industrialização |
+> > | isento | |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: campo de incidência, NT, alíquota zero e isenção (RIPI, art. 2º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:457-458` · PDF (IPI – Parte 1, p. 27)
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · condição suspensiva impede a disponibilidade jurídica; financeira não é exigida (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> FG do IR: disponibilidade ==econômica **ou** jurídica==; a **financeira** (caixa) não é exigida (STJ, REsp 983.134). Disponibilidade jurídica = crédito já garantido por lei ou contrato; ==sob condição suspensiva, ainda não há==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Disponibilidade | O que é | Basta para o FG? |
+> > | --- | --- | --- |
+> > | econômica | patrimônio que cresceu | sim |
+> > | jurídica | crédito já seu, sem condição suspensiva | sim |
+> > | financeira | dinheiro em mãos | não é exigida |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:1253-1254` · PDF (02 - IR Noções Gerais, p. 16–17)
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · compra interna sem imunidade (contribuinte de fato); importação com imunidade (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Imunidade subjetiva (CF, art. 150, VI) no IPI: na ==compra interna não há== (a entidade é só contribuinte de fato); na ==importação há== (ela é contribuinte de direito e de fato). Tema 336: entidade religiosa que é de assistência social também tem imunidade na importação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação | Contribuinte de direito | Imunidade? |
+> > | --- | --- | --- |
+> > | compra no mercado interno | a fábrica | não |
+> > | importação | a própria entidade | sim (IPI e II) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: imunidades subjetivas e contribuinte de fato]] — `MATERIAS/P2 - Legislação Tributária Federal.md:273-274` · PDF (IPI – Parte 1, p. 17–18)
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · por conta e ordem: prazo é de 30 dias, não 180; data = declaração de exportação (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Por conta e ordem: a trading só presta o serviço; o exportador é o ==produtor contratante==, se a exportação sair em ==30 dias== da contratação. Os 180 dias são da comercial exportadora que compra com fim específico (art. 25, VII).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Figura | Prazo | Consequência |
+> > | --- | --- | --- |
+> > | exportação por conta e ordem (art. 19-A) | 30 dias da contratação | contratante é o exportador |
+> > | comercial exportadora com fim específico (art. 25, VII) | 180 dias da nota | não exportou: responde pelo IPI suspenso |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:209` · PDF (p. 15)
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · comercial exportadora que não exporta: FG retroage à data da nota do industrial (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Comercial exportadora que compra com fim específico e não exporta em 180 dias responde pelo IPI suspenso, e o fato gerador ==retroage à data da nota do industrial== (RIPI, art. 36, X).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta | Resposta |
+> > | --- | --- |
+> > | o que dispara? | 180 dias sem exportar, revenda interna, destruição, furto ou roubo |
+> > | quando é o FG? | data da nota fiscal do industrial |
+> > | quem paga? | a comercial exportadora |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: momento de ocorrência do fato gerador (RIPI, art. 36)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:877, 880` · PDF (p. 12–13)
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · confisco: carga total perante a mesma pessoa política, nem soma de entes nem IR isolado (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Efeito de confisco é conceito indeterminado; o STF mede pela ==totalidade da carga== perante ==a mesma pessoa política==. Para o IR, tudo o que o contribuinte paga à União, e não a soma com Estado e Município.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Leitura | Vale? |
+> > | --- | --- |
+> > | soma de todos os entes | não |
+> > | IR isolado | não |
+> > | tudo o que se paga à União | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IR: vedação ao confisco (CF, art. 150, IV)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:1169-1170` · PDF (02 - IR Noções Gerais, p. 7)
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · mudança de endereço do estabelecimento não é FG do IPI (RIPI, art. 38, IV) (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Não constituem FG do IPI (RIPI, art. 38): retornos de exportado (I), saídas **seguintes** à primeira na locação e no ativo para serviços (II), ativo após ==5 anos== (III) e ==mudança de endereço== (IV).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Saída | FG? | Base |
+> > | --- | --- | --- |
+> > | ativo permanente após 5 anos | não | art. 38, III |
+> > | mudança de endereço | não | art. 38, IV |
+> > | 1ª saída para locação | sim | art. 38, II, a (só as seguintes não) |
+> > | 2ª saída em diante para locação | não | art. 38, II, a |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:957-963, 990-991` · PDF (p. 16–17)
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · exportação sem saída existe (RIPI, art. 19): moeda nacional vale e uso por terceiro no País não descaracteriza (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> A regra é comprovar a exportação pela ==saída do território== (art. 18, § 2º), mas o art. 19 admite a ==exportação sem saída== quando o pagamento é em moeda nacional ou estrangeira conversível e a venda é para empresa no exterior (petróleo e gás, ainda que usado por terceiro no País; ou incorporação a produto final exportado ao Brasil) ou governo estrangeiro/organismo internacional.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Requisito | Regra |
+> > | --- | --- |
+> > | moeda | nacional ou estrangeira de livre conversibilidade |
+> > | comprador (caput) | empresa no exterior (petróleo e gás; produto final exportado ao Brasil) ou governo estrangeiro/organismo internacional |
+> > | uso por terceiro no País | não descaracteriza (petróleo e gás) |
+> > | pagamento a prazo | efeitos na contratação, sob condição resolutória |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:203-204` · PDF (p. 16)
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · exportação sem saída exige comprador no exterior (ou governo estrangeiro/organismo de que o Brasil é membro); empresa sediada no Brasil não serve (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Exportação sem saída (RIPI, art. 19): o produto fica no País, mas o ==comprador é de fora==: empresa sediada no exterior (petróleo e gás; incorporação a produto final exportado ao Brasil) ou governo estrangeiro/organismo internacional de que o Brasil seja membro. O terceiro que usa o bem pode estar no País; o comprador, não.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Elemento | Pode estar no Brasil? |
+> > | --- | --- |
+> > | comprador | não: sediado no exterior, governo estrangeiro ou organismo de que o Brasil é membro |
+> > | entrega do produto | sim (por isso é sem saída) |
+> > | terceiro que usa o bem (petróleo e gás) | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:203-206` · PDF (p. 16)
+
+> [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · plataforma só entra se contratada por empresa sediada no exterior; reposição de exportado defeituoso entra (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> No § 3º do art. 19, todo destino no País carrega ==um pé no exterior==: plataforma contratada por empresa sediada no exterior, brinde de subsidiária ou coligada, integrante estrangeiro de missão diplomática, loja franca em consignação e reposição de produto já exportado. A banca mantém o destino e troca o elemento estrangeiro por um nacional.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Destino (§ 3º) | Elemento estrangeiro |
+> > | --- | --- |
+> > | plataforma de petróleo e gás | contratada por empresa sediada no exterior |
+> > | subsidiária ou coligada | só brinde a fornecedores e clientes |
+> > | missão diplomática | integrante estrangeiro |
+> > | loja franca | empresa autorizada, em consignação |
+> > | reposição de defeituoso | substitui produto já exportado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:207` · PDF (p. 16–17)
+
 ### 13/12
 
 > [!question]- 13/12/2026 · P2 - Legislação Tributária Federal · FII: rendimento isento, ganho na venda das cotas tributado (análise enxuta do lote R1 da /revisao S1)

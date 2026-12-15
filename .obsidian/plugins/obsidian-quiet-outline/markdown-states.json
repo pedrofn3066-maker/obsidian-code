@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 3.1629907104083923
+    "scroll": 0
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -280,7 +280,7 @@
     "scroll": 39.531213191990574
   },
   "MATERIAS/P1 - Estatística.md": {
-    "scroll": 862.5949435763889,
+    "scroll": 1202.3833865814697,
     "expandedKeys": [
       "item-1-0",
       "item-1-3",
@@ -474,15 +474,15 @@
     "scroll": 5580.923157294833
   },
   "MATERIAS/P2 - Reforma Tributária.md": {
-    "scroll": 2593.007662835249,
+    "scroll": 2159.0417820411394,
     "cursor": {
       "from": {
-        "line": 1556,
-        "ch": 0
+        "line": 2438,
+        "ch": 66
       },
       "to": {
-        "line": 1556,
-        "ch": 0
+        "line": 2438,
+        "ch": 66
       }
     },
     "expandedKeys": [
@@ -740,7 +740,7 @@
     "scroll": 0.1721311475409836
   },
   "Detalhes/Painel/Hoje.md": {
-    "scroll": 0,
+    "scroll": 0.3134320631559315,
     "expandedKeys": []
   },
   "MATERIAS/P1 - Direito Constitucional.md": {
@@ -1290,7 +1290,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 49.42151162790697
+    "scroll": 16.661338892749594
   },
   "RFB/Registro de Decisões.md": {
     "expandedKeys": [
@@ -1408,6 +1408,9 @@
     "scroll": 4.527839660644531
   },
   "Painel/Dia/Leitura 2026-12-13.md": {
+    "scroll": 0
+  },
+  "Painel/Dia/Leitura 2026-12-14.md": {
     "scroll": 0
   }
 }

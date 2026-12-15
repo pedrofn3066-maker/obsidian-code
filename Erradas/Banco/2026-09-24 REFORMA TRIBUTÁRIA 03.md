@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 10
+erros_heading: 13
 ---
 # Split payment: prestadores de pagamento não são responsáveis tributários (art. 34, V, "b")
 

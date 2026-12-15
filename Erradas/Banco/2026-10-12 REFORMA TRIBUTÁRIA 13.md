@@ -20,7 +20,7 @@ nivel: ""
 lote: "B4"
 situacao: dominado
 volta_em: 2026-12-19
-erros_heading: 12
+erros_heading: 14
 ---
 # só o adquirente contribuinte do regime regular pode recolher (art. 36, caput)
 

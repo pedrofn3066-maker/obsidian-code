@@ -20,7 +20,7 @@ nivel: ""
 lote: "T1"
 situacao: dominado
 volta_em: 2026-12-02
-erros_heading: 6
+erros_heading: 8
 ---
 # intervenção em Município: dívida fundada é de dois anos consecutivos e o TJ pode provocar a intervenção estadual
 

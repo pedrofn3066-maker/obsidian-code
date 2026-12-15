@@ -32,6 +32,24 @@ O | (D) variação quantitativa aumentativa (VPA). |
 O | (E) fato permutativo, sem efeito no patrimônio líquido. |
 I | Você marcou E; gabarito C. Na apropriação mensal nasce uma **obrigação (passivo) sem que entre nenhum bem (ativo)**: o patrimônio líquido diminui. Por isso é **VPD, variação quantitativa diminutiva** (`D 3.1.1 Remuneração a Pessoal - 13º / C 2.1.1.1 Pessoal a Pagar - 13º`). **(E)** chama de permutativo (que troca ativo por ativo, ou passivo por passivo, sem mexer no PL) o que muda o PL. **(A)** repete a confusão clássica: achar que sem saída de caixa é qualitativa. **(B)** ignora o lançamento patrimonial por competência. **(D)** inverte o sinal. Fonte: nota `MATERIAS/P2 - CASP.md:350` (MCASP 11ª ed., segundo a nota).. [[P2 - CASP#- Variação patrimonial]] |
 
+T | 14/11 16:30 · complexidade não justifica atraso; só lei dilata |
+MCQ | Sobre a tempestividade das demonstrações contábeis do setor público (NBC TSP 11), é **correto** afirmar que a entidade deve estar pronta para divulgá-las em até |
+A | (C) 6 meses da data-base; a complexidade das operações não justifica atraso, e só legislação específica pode dilatar o prazo. |
+O | (A) 12 meses da data-base, e a complexidade das operações não justifica atraso. |
+O | (B) 6 meses da data-base, admitida a prorrogação por complexidade das operações, desde que explicada em nota. |
+O | (D) 3 meses da data-base, prorrogáveis por legislação específica. |
+O | (E) 6 meses da data-base, prazo que o dirigente da entidade pode dilatar por ato próprio. |
+I | Você marcou B; gabarito C. Causa: chute. O prazo é de 6 meses da data-base, e ele é rígido: a complexidade das operações não justifica atraso. Quem pode dilatar é só a legislação específica, nunca a entidade. **(B)** inventa uma prorrogação por complexidade com nota explicativa. Fonte: `MATERIAS/P2 - CASP.md:2162` · NBC TSP 11. [[P2 - CASP#- BP]] |
+
+T | 14/11 17:43 · dívida fundada é passivo permanente |
+MCQ | No Quadro dos Ativos e Passivos Financeiros e Permanentes, uma dívida fundada contratada por operação de crédito de longo prazo é classificada como passivo |
+A | (C) permanente, por depender de autorização legislativa para amortização ou resgate. |
+O | (A) financeiro, por ser obrigação de pagamento em dinheiro. |
+O | (B) financeiro, por ter sido contratada mediante operação de crédito. |
+O | (D) permanente, por ter prazo de vencimento superior a 12 meses. |
+O | (E) compensado, por ser ato potencial passivo. |
+I | Você marcou B; gabarito C. O critério da Lei 4.320 não é dinheiro, prazo nem origem: é depender ou não de autorização legislativa ou orçamentária. A dívida fundada depende de autorização legislativa para amortização ou resgate, então é passivo permanente. **(B)** usou a origem (operação de crédito), que não decide nada; **(D)** chega ao resultado certo pelo motivo errado (prazo de 12 meses é critério do circulante, não do permanente). Fonte: Lei 4.320/1964, art. 105, §4º, transcrito no MCASP 11ª ed. (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5511`); MCASP Parte V, 4.1 (`:5818`, p. 571).. [[P2 - CASP#- BP]] |
+
 ^learnkit-915635648
 T | 15/11 10:04 · saldo a pagar dos RP não processados |
 MCQ | No quadro de execução dos restos a pagar não processados, o **Saldo a Pagar** é: |

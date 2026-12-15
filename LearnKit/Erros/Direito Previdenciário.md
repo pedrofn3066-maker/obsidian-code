@@ -80,16 +80,6 @@ O | (D) a vinculação é facultativa até 0,5%, e os recursos podem pagar o ser
 O | (E) a vinculação é facultativa, mas só os Municípios podem fazê-la. |
 I | Você marcou B; gabarito C. Causa: não sabia. A própria CF faculta a Estados e DF vincular até 0,5% da receita tributária líquida a programa de inclusão e promoção social: é exceção constitucional à não afetação, então a vinculação é válida. O que é vedado é o uso: despesas com pessoal e encargos sociais, serviço da dívida e despesa corrente não ligada ao programa. **(B)** ignora que a exceção está na própria CF. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:73` e `:158–161` · CF, art. 204, parágrafo único. [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] |
 
-^learnkit-529071962
-T | 11/12 17:16 · requisitos diferentes para o viúvo ferem a isonomia |
-MCQ | Uma lei do Estado Sigma exige que o viúvo de servidora falecida prove invalidez e dependência econômica para receber pensão por morte. Da viúva de servidor, nada disso é exigido. Diante desse cenário, é **correto** afirmar que a lei é |
-A | (B) inconstitucional, por violar a isonomia entre homens e mulheres: o viúvo recebe nas mesmas condições da viúva. |
-O | (A) válida, porque cada ente disciplina livremente a pensão do seu regime próprio. |
-O | (C) válida quanto à invalidez e inconstitucional quanto à dependência econômica. |
-O | (D) inconstitucional só quando o viúvo é segurado do RGPS. |
-O | (E) válida, porque a dependência econômica presumida só se aplica à mulher. |
-I | Você marcou E; gabarito B. Causa: não sabia. Para o STF, exigir do viúvo requisitos que não se exigem da viúva (invalidez, dependência econômica) é inconstitucional, por ofender a isonomia entre homens e mulheres (art. 5º, I). **(E)** é justamente a tese derrubada: não há presunção de dependência só para a mulher. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:244` e `:249` · RE 659.424 · FGV TCE-AM 2021 (PDF Const. 21, p. 94). [[P2 - Direito Previdenciário#Jurisprudência do STF na seguridade: saúde, previdência e assistência]] |
-
 ^learnkit-874723413
 T | 11/12 17:29 · só Estados e DF podem vincular até 0,5% da RTL |
 MCQ | O Município Épsilon aprovou uma lei que vincula 0,5% da sua receita tributária líquida a um programa de apoio à inclusão e promoção social, com base na autorização dada pela CF para a assistência social. Diante desse cenário, é **correto** afirmar que |

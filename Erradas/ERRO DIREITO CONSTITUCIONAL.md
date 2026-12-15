@@ -29,6 +29,117 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/12
+
+> [!calendar]- 📅 14/12/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 14/12 19:44 · Direito Constitucional · Treino de ADC: objeto, legitimidade e controvérsia judicial pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — Governador é legitimado (especial) para ADC; ADC só de lei federal e exige controvérsia judicial relevante
+> > Após uma única sentença afastar a Lei Estadual ZZ por inconstitucionalidade, o Governador quer ajuizar ADC no STF. A assessoria diz: (I) a ADC não pode ter por objeto ato normativo estadual; (II) o Governador nunca tem legitimidade para essa ação; (III) não há controvérsia judicial relevante. A assessoria está
+> >
+> > (A) errada em todos os argumentos.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">certa apenas no argumento (I).</mark>
+> > (C) certa apenas no argumento (III).
+> > (D) certa em todos os argumentos.
+> > (E) <mark style="background:#affad1">certa apenas nos argumentos (I) e (III).</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > (I) certo: ADC só alcança lei federal. (II) errado: o Governador está no rol do art. 103 (legitimado especial). (III) certo: uma sentença isolada não é ==controvérsia judicial relevante==, requisito próprio da ADC. Você deixou passar o (III).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ver só o erro do objeto e esquecer o requisito da controvérsia.
+> >
+> > > [!tip] 💡 Macete
+> > > ADC não nasce no vácuo: precisa de briga judicial séria.
+> >
+> > > [!quote]- 📜 Texto literal — CF/1988, art. 103, V
+> > > Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade: [...] V - o Governador de Estado ou do Distrito Federal;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:5910` · CF, art. 103; FGV TJ-AL 2017 (#59267523)
+>
+> > [!question]- 14/12 19:44 · Direito Constitucional · Treino de Intervenção federal por descumprimento de lei federal pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — recusa à execução de lei federal: intervenção provocada, representação só do PGR ao STF
+> > O Poder Executivo do Estado Alfa descumpre reiteradamente leis federais. Sobre a intervenção federal, é correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">cabe a intervenção, decretada pelo Presidente da República após provocação do Congresso Nacional.</mark>
+> > (B) <mark style="background:#affad1">cabe a intervenção provocada, e há um único legitimado para a representação.</mark>
+> > (C) a hipótese não está entre as que autorizam a intervenção federal.
+> > (D) cabe a intervenção espontânea, com posterior manifestação do Congresso Nacional.
+> > (E) cabe a intervenção após o provimento de representação pelo TJ ou pelo Tribunal de Contas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Prover a execução de lei federal é hipótese **provocada**: ==representação do PGR ao STF==, que, provida, requisita ao Presidente. O Congresso não provoca nada e, aqui, nem aprecia o decreto (art. 36, § 3º). **(A)** põe o Congresso no lugar do PGR.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o PGR pelo Congresso como quem provoca.
+> >
+> > > [!tip] 💡 Macete
+> > > Lei federal descumprida: PGR → STF → Presidente.
+> >
+> > > [!quote]- 📜 Texto literal — CF/1988, art. 36, III
+> > > de provimento, pelo Supremo Tribunal Federal, de representação do Procurador-Geral da República, na hipótese do art. 34, VII, e no caso de recusa à execução de lei federal.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:3188` · CF, art. 34, VI, e art. 36, III e § 3º; FGV TCE-PA 2024 (#4001715751)
+>
+> > [!question]- 14/12 19:44 · Direito Constitucional · Treino de Legitimados especiais: pertinência temática pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — Mesa de Assembleia é legitimada especial e precisa de pertinência temática, mesmo contra lei federal
+> > A Mesa da Assembleia Legislativa do Estado Alfa ajuíza ADI contra lei federal que regula só o transporte aéreo internacional, sem reflexo no Estado. É correto afirmar que
+> >
+> > (A) a Mesa tem legitimidade universal, e a ADI deve ser conhecida.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">só a Mesa do Senado ou da Câmara poderia propor ADI contra lei federal.</mark>
+> > (C) a ADI não cabe contra lei federal.
+> > (D) a Mesa precisaria de autorização do Governador.
+> > (E) <mark style="background:#affad1">a Mesa é legitimada especial e precisa demonstrar pertinência temática, que falta no caso.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A Mesa de Assembleia **pode** atacar lei federal: o filtro não é a esfera da lei, é a ==pertinência temática==. **(B)** inventa uma reserva às Mesas do Congresso. Sem reflexo no Estado, falta a pertinência e a ADI não é conhecida.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir o limite do legitimado (pertinência) com limite de esfera da lei.
+> >
+> > > [!tip] 💡 Macete
+> > > Especial pode tudo o que lhe diz respeito.
+> >
+> > > [!quote]- 📜 Texto literal — CF/1988, art. 103, IV
+> > > a Mesa de Assembléia Legislativa ou da Câmara Legislativa do Distrito Federal;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:5902` · CF, art. 103, IV
+>
+> > [!question]- 14/12 19:44 · Direito Constitucional · Treino de Intervenção da União em Município pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — União só intervém em Município situado em Território Federal; em Município de Estado, só o Estado
+> > Grave crise política no Município Delta, situado no Estado Alfa. É correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a União pode intervir diretamente no Município, para manter a integridade nacional.</mark>
+> > (B) <mark style="background:#affad1">a União não pode intervir diretamente no Município, porque só intervém em Município situado em Território Federal.</mark>
+> > (C) a União pode intervir no Município, se o Estado pedir.
+> > (D) a União pode intervir no Município por requisição do STF.
+> > (E) o Senado pode decretar a intervenção no Município.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A União intervém em **Estado** (art. 34) ou em Município de **Território Federal** (art. 35). ==Em Município de Estado, a União nunca intervém diretamente==. **(A)** puxa a hipótese de "integridade nacional", que é da União contra **Estado**.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar uma hipótese do art. 34 (contra Estado) para Município.
+> >
+> > > [!tip] 💡 Macete
+> > > A União não pula o Estado.
+> >
+> > > [!quote]- 📜 Texto literal — CF/1988, art. 35, caput
+> > > O Estado não intervirá em seus Municípios, nem a União nos Municípios localizados em Território Federal, exceto quando:
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:3231` · CF, art. 35, caput; FGV PC-MG 2025
+
 ### 13/12
 
 > [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)

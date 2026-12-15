@@ -8,6 +8,68 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/12
+
+> [!question]- 14/12/2026 · P2 - Reforma Tributária · a opção do adquirente se exerce exclusivamente pelo recolhimento, sem comunicação prévia (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Recolhimento pelo adquirente (LC 214, art. 36): o contribuinte do regime regular que paga por instrumento sem split **pode** recolher o IBS e a CBS da operação, e a opção ==se exerce pelo próprio recolhimento==. O CGIBS e a RFB só dão ao fornecedor um meio de acompanhar.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — `MATERIAS/P2 - Reforma Tributária.md:2442` · LC 214/2025, art. 36, § 1º
+
+> [!question]- 14/12/2026 · P2 - Reforma Tributária · o simplificado não gera crédito ao adquirente regular; é opcional, mas ato conjunto pode impô-lo nas vendas a não contribuintes (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Split simplificado (LC 214, art. 33): opcional; percentual fixado por CGIBS e RFB, sem relação com o débito efetivo; ato conjunto pode impô-lo nas vendas a não contribuintes; extingue débitos só na ordem do § 3º e ==não gera crédito== ao adquirente do regime regular.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Simplificado |
+> > | --- | --- |
+> > | natureza | opcional (ato conjunto pode impor para adquirente não regular) |
+> > | base | percentual preestabelecido, sem relação com o débito |
+> > | crédito ao adquirente regular | não gera |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] — `MATERIAS/P2 - Reforma Tributária.md:2344-2345` · LC 214/2025, art. 33, §§ 6º e 7º
+
+> [!question]- 14/12/2026 · P2 - Reforma Tributária · 2027–2028: IBS 0,05% + 0,05% e CBS menos 0,1 p.p.; 0,1% e 0,9% é só 2026 (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Transição (ADCT): ==2026==, IBS 0,1% (estadual) e CBS 0,9%, compensáveis; ==2027–2028==, IBS 0,05% + 0,05% e CBS reduzida em 0,1 p.p.; ==2029–2032==, ICMS e ISS a 9/10, 8/10, 7/10 e 6/10; ==2033==, extintos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ano | IBS | CBS |
+> > | --- | --- | --- |
+> > | 2026 | 0,1% estadual | 0,9% (compensável) |
+> > | 2027–2028 | 0,05% estadual + 0,05% municipal | cobrada, reduzida em 0,1 p.p. |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] — `MATERIAS/P2 - Reforma Tributária.md:4765-4766` · ADCT, arts. 125 e 127
+
+> [!question]- 14/12/2026 · P2 - Reforma Tributária · o percentual do simplificado não guarda relação com o débito efetivo da operação (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> O percentual do split simplificado (LC 214, art. 33, § 2º) é fixado por CGIBS (IBS) e RFB (CBS), sem poder simplificar só um tributo; pode variar por setor ou contribuinte, por metodologia uniforme; e ==não guarda relação com o débito efetivo==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] — `MATERIAS/P2 - Reforma Tributária.md:2344` · LC 214/2025, art. 33, § 2º
+
+> [!question]- 14/12/2026 · P2 - Reforma Tributária · valor do adquirente só paga as respectivas operações; simplificado não dá crédito ao adquirente regular (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Duas saídas quando não há split padrão: ==o adquirente recolhe== (art. 36; o valor paga só as operações dele, e o excedente volta em 3 dias úteis) ou o ==simplificado== (art. 33; percentual estimado, sem crédito ao adquirente regular).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — `MATERIAS/P2 - Reforma Tributária.md:2344-2345, 2442` · LC 214/2025, arts. 33, §§ 2º e 7º, e 36
+
+> [!question]- 14/12/2026 · P2 - Reforma Tributária · adquirente do regime regular não se credita do valor segregado no simplificado (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> Split simplificado: o valor retido é ==percentual estimado==, sem relação com o débito da nota; por isso ==não gera crédito== ao adquirente do regime regular, extingue débitos do fornecedor só na ordem do § 3º e a sobra volta ao fornecedor em 3 dias úteis.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Valor segregado | Crédito ao adquirente regular? |
+> > | --- | --- |
+> > | procedimento simplificado (estimativa) | não (art. 33, § 7º, II) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] — `MATERIAS/P2 - Reforma Tributária.md:2345, 2408` · LC 214/2025, art. 33, § 7º, II
+
 ### 07/12
 
 > [!question]- 07/12/2026 · P2 - Reforma Tributária · simplificado paga débitos pela ordem do documento fiscal, não da liquidação (análise enxuta do lote P3 da /slot S3)

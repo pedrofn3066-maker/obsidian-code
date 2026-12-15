@@ -371,3 +371,12 @@ O | (C) o ativo e o PL diminuem. |
 O | (D) o passivo aumenta e o PL diminui. |
 O | (E) nada muda no balanço. |
 I | Você marcou B; gabarito A. Causa: desatenção. Pela competência, só 1 dos 3 anos é despesa de X1; os outros 2 anos são despesa paga antecipadamente, um **ativo**. Corrigir tira despesa do resultado (o lucro sobe, então o **PL** aumenta) e cria o ativo. Nenhum passivo aparece: o aluguel já foi pago. **(B)** inventa um passivo onde só houve pagamento. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1198`. [[P2 - Contabilidade Avançada e de Custos#1. Ajustes de Encerramento por Competência (*Pro Rata Tempore*)]] |
+
+T | 14/12 05:12 · taxa de desconto do AVP é antes dos tributos sobre os lucros (não tributos diretos) |
+MCQ | Em relação à taxa aplicada para fins de desconto a valor presente de ativos e passivos, de acordo com o Pronunciamento Técnico CPC 12 - Ajuste a Valor Presente, assinale a afirmativa correta. |
+A | (C) É calculada antes dos tributos sobre os lucros. |
+O | (A) Deve ser líquida de efeitos fiscais. |
+O | (B) É calculada antes dos tributos diretos. |
+O | (D) É calculada com base na taxa dos empréstimos subsidiados. |
+O | (E) Deve seguir a mesma diretriz da taxa de desconto do valor justo. |
+I | Você marcou B; gabarito C. Causa: não sabia. No Ajuste a Valor Presente (CPC 12), a taxa de desconto é bruta, calculada antes dos tributos sobre os lucros (item 26). A letra B erra ao trocar a expressão normativa 'tributos sobre os lucros' por 'tributos diretos' (termo mais amplo que não corresponde ao CPC 12); a letra A erra ao dizer 'líquida de efeitos fiscais'. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1667 · Questoes/Provas/FGV 2022 - SEFAZ-AM - AFTE (Prova II).md:262. [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]] |

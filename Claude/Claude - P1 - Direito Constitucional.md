@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/12
+
+> [!question]- 14/12/2026 · P1 - Direito Constitucional · Governador é legitimado (especial) para ADC; ADC só de lei federal e exige controvérsia judicial relevante (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> ADC tem dois filtros que a ADI não tem: objeto ==só federal== e ==controvérsia judicial relevante== sobre a validade da lei. Legitimados: o mesmo rol do art. 103 da ADI desde a EC 45/2004, Governador incluído.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md:5910` · CF, art. 103; FGV TJ-AL 2017 (#59267523)
+
+> [!question]- 14/12/2026 · P1 - Direito Constitucional · recusa à execução de lei federal: intervenção provocada, representação só do PGR ao STF (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Executoriedade de lei federal (art. 34, VI, 1ª parte): intervenção ==provocada por requisição do STF==, após ==representação do PGR== (único legitimado). Decreto vinculado, sem controle do Congresso, limitado a suspender o ato se bastar.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] — `MATERIAS/P1 - Direito Constitucional.md:3188` · CF, art. 34, VI, e art. 36, III e § 3º; FGV TCE-PA 2024 (#4001715751)
+
+> [!question]- 14/12/2026 · P1 - Direito Constitucional · Mesa de Assembleia é legitimada especial e precisa de pertinência temática, mesmo contra lei federal (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Legitimados especiais (Mesa de Assembleia ou da Câmara Legislativa, Governador, confederação sindical, entidade de classe nacional) propõem ADI contra lei federal ou estadual, mas precisam de ==pertinência temática==. Universais (Presidente, Mesas do Senado e da Câmara, PGR, CFOAB, partido) não.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md:5902` · CF, art. 103, IV
+
+> [!question]- 14/12/2026 · P1 - Direito Constitucional · União só intervém em Município situado em Território Federal; em Município de Estado, só o Estado (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Quem intervém em quem: ==União → Estado/DF== (art. 34) e ==União → Município de Território==; ==Estado → seus Municípios== (art. 35). A União nunca pula o Estado.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] — `MATERIAS/P1 - Direito Constitucional.md:3231` · CF, art. 35, caput; FGV PC-MG 2025
+
 ### 13/12
 
 > [!question]- 13/12/2026 · P1 - Direito Constitucional · ciência da irregularidade vai ao Tribunal de Contas, não ao Judiciário (análise enxuta do lote SM2 da /simulado)

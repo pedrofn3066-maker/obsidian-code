@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "intermediário"
 lote: "SM2"
 situacao: ainda errando
-volta_em: 2026-12-14
+volta_em: 2026-12-15
 erros_heading: 6
 ---
 # estratificado preserva a proporção das classes

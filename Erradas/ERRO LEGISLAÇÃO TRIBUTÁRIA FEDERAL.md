@@ -18,6 +18,435 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/12
+
+> [!calendar]- 📅 14/12/2026 (13 dúvidas · clique para expandir)
+> > [!question]- 14/12 05:19 · Legislação Tributária Federal · Treino de CIDE-Combustíveis (formulador) + CASP BP (tempestividade) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — formulador da CIDE é só PJ; BP na NBC TSP 11 pronto em até 6 meses
+> > Analise as afirmativas a seguir sobre a CIDE-Combustíveis (Lei nº 10.336/2001) e a apresentação do Balanço Patrimonial no setor público (NBC TSP 11):
+> > I. O álcool etílico combustível consta entre os fatos geradores da CIDE-Combustíveis na importação e na comercialização no mercado interno, mas a contribuição não incide sobre as receitas de exportação dos produtos relacionados em lei.
+> > II. Na CIDE-Combustíveis, o formulador pode ser tanto pessoa física quanto pessoa jurídica autorizada pela ANP.
+> > III. Pela NBC TSP 11, a entidade do setor público deve estar pronta para divulgar suas demonstrações contábeis em até 6 meses da data-base, não podendo a complexidade das operações justificar atraso além desse prazo (salvo dilatação por legislação específica).
+> > Está correto apenas o que se afirma em:
+> >
+> > (A) I.
+> > (B) <mark style="background:#affad1">I e III.</mark>
+> > (C) II e III.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">I e II.</mark>
+> > (E) III.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na ==CIDE-Combustíveis== (Lei 10.336/2001, art. 2º, parágrafo único), o ==formulador== é sempre <span class="g-comp">pessoa jurídica</span> autorizada pela ANP (diferente do importador, que pode ser PF ou PJ — daí o erro da afirmativa II). Já na ==NBC TSP 11== (tempestividade do BP), a entidade deve estar pronta para divulgar as DCs em até <span class="g-prazo">6 meses</span> da data-base, e a complexidade não justifica atraso — só legislação específica dilata (afirmativa III correta).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar a regra geral do caput do art. 2º (produtor/importador PF ou PJ) com a do parágrafo único (formulador é só PJ).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 10.336/2001, art. 2º, parágrafo único
+> > > Para efeitos deste artigo, considera-se formulador de combustível líquido, derivados de petróleo e derivados de gás natural, a pessoa jurídica, conforme definido pela Agência Nacional do Petróleo (ANP) autorizada a exercer, em Plantas de Formulação de Combustíveis, as seguintes atividades: (...)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:7151-7157 · MATERIAS/P2 - CASP.md:3183
+>
+> > [!question]- 14/12 06:20 · Legislação Tributária Federal · Treino de critérios constitucionais do IR pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — renda em bens fora da base fere a universalidade, não a generalidade
+> > Projeto de lei federal exclui da base do IRPF os rendimentos recebidos em bens, tributando só os recebidos em dinheiro. O critério constitucional do IR mais diretamente atingido é a
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">generalidade.</mark>
+> > (B) progressividade.
+> > (C) pessoalidade.
+> > (D) <mark style="background:#affad1">universalidade.</mark>
+> > (E) vedação ao confisco.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Generalidade olha **quem** paga (todas as pessoas); ==universalidade== olha **o que** é tributado (todas as espécies de renda, <span class="g-cond">de qualquer origem, forma ou denominação</span>). Deixar de fora a renda recebida em bens recorta o **tipo de rendimento**, então fere a universalidade. **(A)** seria o caso de uma lei que poupasse uma categoria de pessoas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Critério | Pergunta | Exemplo de ofensa |
+> > > | --- | --- | --- |
+> > > | generalidade | quem paga? | isentar só uma profissão |
+> > > | universalidade | o que é tributado? | excluir renda em bens |
+> > > | progressividade | quanto se paga? | alíquota única para todas as faixas |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar generalidade (pessoas) por universalidade (rendas).
+> >
+> > > [!tip] 💡 Macete
+> > > Generalidade = Gente; Universalidade = tUdo que é renda.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 153, § 2º, I
+> > > O imposto previsto no inciso III: I - será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IR: capacidade contributiva, pessoalidade, generalidade, universalidade e progressividade (CF, arts. 145, § 1º, e 153, § 2º, I)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1133-1134` · PDF (02 - IR Noções Gerais, p. 7–8)
+>
+> > [!question]- 14/12 06:20 · Legislação Tributária Federal · Treino de anterioridade do IR pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — IR fica fora da noventena: lei de outubro vale em 1º de janeiro
+> > Lei federal publicada em 10/10/2026 aumenta as alíquotas do IRPF. A majoração pode alcançar os rendimentos
+> >
+> > (A) recebidos desde a data da publicação, 10/10/2026.
+> > (B) <mark style="background:#affad1">recebidos a partir de 1º/1/2027, sem esperar 90 dias da publicação.</mark>
+> > (C) de todo o ano-calendário de 2026, porque o fato gerador só ocorre em 31/12/2026.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">recebidos a partir de 8/1/2027, quando se completam 90 dias da publicação.</mark>
+> > (E) recebidos só a partir de 2028, porque se somam a anterioridade anual e a nonagesimal.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No IR conta só o ==ano da publicação==: vale a anterioridade **anual**, mas o IR está entre as exceções da <span class="g-cond">noventena</span>. Lei publicada em outubro alcança os rendimentos desde 1º/1/2027, sem contar 90 dias. **(D)** aplicou ao IR a nonagesimal, que ele não observa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Garantia | IR |
+> > > | --- | --- |
+> > > | irretroatividade | sim |
+> > > | anterioridade anual | sim |
+> > > | nonagesimal | **não** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aplicar a noventena ao IR (só a anual vale).
+> >
+> > > [!tip] 💡 Macete
+> > > IR: Irretroatividade e anual, sem noventena.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 150, § 1º
+> > > A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IR: irretroatividade e anterioridade (anual sim, nonagesimal não; CF, art. 150, III e § 1º; CTN, art. 104)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1182` e `:1194` · PDF (02 - IR Noções Gerais, p. 10)
+>
+> > [!question]- 14/12 06:20 · Legislação Tributária Federal · Treino de campo de incidência do IPI pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — isento está dentro do campo; só NT e operação excluída ficam fora
+> > Sobre o campo de incidência do IPI, é **correto** afirmar que
+> >
+> > (A) os produtos com alíquota zero na TIPI ficam fora do campo de incidência.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o produto isento fica fora do campo de incidência, como o produto com notação NT.</mark>
+> > (C) <mark style="background:#affad1">o produto isento fica dentro do campo de incidência: o fato gerador ocorre, e o crédito é excluído.</mark>
+> > (D) a notação NT na TIPI indica só produtos imunes.
+> > (E) o produto com alíquota positiva na TIPI está sempre no campo de incidência, mesmo quando resulta de operação excluída do conceito de industrialização.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Isenção é ==exclusão do crédito==: o fato gerador acontece, então o produto isento está **dentro** do campo de incidência, junto com o de alíquota positiva e o de alíquota zero. Fora ficam só o produto com notação <span class="g-cond">NT</span> e o que resulta de operação excluída da industrialização. **(B)** pôs o isento junto com o NT.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dentro do campo | Fora do campo |
+> > > | --- | --- |
+> > > | alíquota positiva | NT na TIPI |
+> > > | alíquota zero | operação excluída da industrialização |
+> > > | isento | |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tratar isenção como não incidência.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: campo de incidência, NT, alíquota zero e isenção (RIPI, art. 2º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:457-458` · PDF (IPI – Parte 1, p. 27)
+>
+> > [!question]- 14/12 06:20 · Legislação Tributária Federal · Treino de disponibilidade da renda pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — condição suspensiva impede a disponibilidade jurídica; financeira não é exigida
+> > A Controladora Brasil S.A. registra, no balanço, o lucro da controlada no exterior, ainda não distribuído nem remetido. Pela jurisprudência do STJ sobre o fato gerador do IR, é **correto** afirmar que
+> >
+> > (A) o fato gerador só ocorre quando os lucros entram no caixa da controladora.
+> > (B) disponibilidade econômica e disponibilidade financeira são a mesma coisa.
+> > (C) o fato gerador exige, ao mesmo tempo, disponibilidade econômica e disponibilidade jurídica.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">há disponibilidade jurídica mesmo quando o direito ao crédito depende de condição suspensiva.</mark>
+> > (E) <mark style="background:#affad1">basta o acréscimo patrimonial (disponibilidade econômica), sem precisar da disponibilidade financeira.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Para o STJ, ==basta o acréscimo patrimonial== (disponibilidade econômica); o dinheiro em caixa (financeira) **não é necessário**. O lucro da controlada no exterior já aumenta, na proporção, o patrimônio da controladora. **(D)** erra porque, se o direito depende de <span class="g-cond">condição suspensiva</span>, ainda **não há** disponibilidade jurídica.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Disponibilidade | O que é | Basta para o FG? |
+> > > | --- | --- | --- |
+> > > | econômica | patrimônio que cresceu | sim |
+> > > | jurídica | crédito já seu, sem condição suspensiva | sim |
+> > > | financeira | dinheiro em mãos | não é exigida |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Direito sob condição suspensiva ainda não é disponibilidade jurídica.
+> >
+> > > [!quote]- 📜 Texto literal — STJ, REsp 983.134/RS, item 5 da ementa
+> > > Não é necessário que a renda se torne efetivamente disponível (disponibilidade financeira) para que se considere ocorrido o fato gerador do imposto de renda, limitando-se a lei a exigir a verificação do acréscimo patrimonial (disponibilidade econômica).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1253-1254` · PDF (02 - IR Noções Gerais, p. 16–17)
+>
+> > [!question]- 14/12 06:20 · Legislação Tributária Federal · Treino de imunidade subjetiva no IPI pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — compra interna sem imunidade (contribuinte de fato); importação com imunidade
+> > A Instituição Beta, de assistência social e sem fins lucrativos, compra equipamentos de uma fábrica nacional e importa outros para usar nos seus objetivos. Pela posição atual do STF, é **correto** afirmar que
+> >
+> > (A) há imunidade de IPI nas duas operações.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">há imunidade de IPI só na compra no mercado interno.</mark>
+> > (C) <mark style="background:#affad1">não há imunidade na compra interna, em que Beta é só contribuinte de fato, mas há imunidade de IPI na importação.</mark>
+> > (D) não há imunidade em nenhuma das operações, porque a imunidade alcança só patrimônio, renda e serviços.
+> > (E) há imunidade na compra interna só se a fábrica também for entidade sem fins lucrativos.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A imunidade protege quem é ==contribuinte de direito==. Na **compra interna**, o contribuinte de direito é a fábrica; a entidade só suporta o ônus (contribuinte de fato), então <span class="g-cond">não há imunidade</span>. Na **importação**, a entidade é ao mesmo tempo contribuinte de direito e de fato, e o STF reconhece a imunidade de IPI e II. **(B)** inverteu as duas operações.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação | Contribuinte de direito | Imunidade? |
+> > > | --- | --- | --- |
+> > > | compra no mercado interno | a fábrica | não |
+> > > | importação | a própria entidade | sim (IPI e II) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter compra interna e importação.
+> >
+> > > [!tip] 💡 Macete
+> > > Imunidade segue o contribuinte de direito: importou, é ela; comprou aqui, é a fábrica.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: imunidades subjetivas e contribuinte de fato]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:273-274` · PDF (IPI – Parte 1, p. 17–18)
+>
+> > [!question]- 14/12 10:45 · Legislação Tributária Federal · Treino de IPI: exportação por conta e ordem pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — por conta e ordem: prazo é de 30 dias, não 180; data = declaração de exportação
+> > Em 5/3, a Indústria Ômega contrata a Trading Sigma para exportar seus produtos por conta e ordem. A Sigma apresenta a declaração de exportação em 25/3. Para efeitos fiscais, é correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">a exportadora é a Ômega, como se a mercadoria saísse imune do seu estabelecimento, e a data da exportação é a da declaração de exportação apresentada pela Sigma.</mark>
+> > (B) a exportadora é a Sigma, e a Ômega fica com o IPI da venda no mercado interno.
+> > (C) a exportadora é a Ômega, e a data da exportação é a da contratação da Sigma.
+> > (D) a Ômega só é exportadora se a exportação ocorrer em até 10 dias da contratação.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a Ômega é exportadora desde que a exportação ocorra em até 180 dias da contratação.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na exportação **por conta e ordem**, o exportador, para efeitos fiscais, é o **produtor contratante** (Ômega), como se a mercadoria saísse dele imune, desde que a exportação ocorra em ==30 dias da contratação==; a data da exportação é a da **declaração de exportação** apresentada pela Sigma. Aqui foram 20 dias, então vale (A). **(E)** troca o prazo pelos **180 dias**, que são da **comercial exportadora** com fim específico (RIPI, art. 25, VII), outro instituto.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Figura | Prazo | Consequência |
+> > > | --- | --- | --- |
+> > > | exportação por conta e ordem (art. 19-A) | 30 dias da contratação | contratante é o exportador |
+> > > | comercial exportadora com fim específico (art. 25, VII) | 180 dias da nota | não exportou: responde pelo IPI suspenso |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar os 30 dias da conta e ordem pelos 180 dias da comercial exportadora.
+> >
+> > > [!tip] 💡 Macete
+> > > Conta e ordem = um mês (30); comercial exportadora = meio ano (180).
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 19-A
+> > > Na hipótese de exportação por conta e ordem, considera-se, para efeitos fiscais, que a mercadoria foi exportada pelo produtor ou revendedor contratante da exportação por conta e ordem.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:209` · PDF (p. 15)
+>
+> > [!question]- 14/12 10:45 · Legislação Tributária Federal · Treino de IPI: momento do fato gerador pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — comercial exportadora que não exporta: FG retroage à data da nota do industrial
+> > A Comercial Exportadora Delta comprou produtos da Indústria Gama com o fim específico de exportação, com o IPI suspenso. Passados 180 dias da nota fiscal de venda, a Delta não exportou. Nesse contexto hipotético, o fato gerador considera-se ocorrido
+> >
+> > (A) na data em que se completaram os 180 dias.
+> > (B) só na data em que a Delta revender os produtos no mercado interno.
+> > (C) <mark style="background:#affad1">na data da emissão da nota fiscal pela Gama, e a Delta responde pelo IPI que ficou suspenso.</mark>
+> > (D) em momento nenhum, porque a suspensão se converte em isenção.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">na data da saída dos produtos do estabelecimento da Delta.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Pelo RIPI, art. 36, X, quando a comercial exportadora não exporta em 180 dias (art. 25, VII), o fato gerador ocorre ==na data da emissão da nota fiscal pelo estabelecimento industrial==: ele **retroage** à venda da Gama, e quem responde pelo imposto suspenso é a Delta. **(E)** põe o fato gerador numa saída da Delta, que nem é industrial; **(A)** confunde o prazo que dispara a cobrança com a data do fato gerador.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | Resposta |
+> > > | --- | --- |
+> > > | o que dispara? | 180 dias sem exportar, revenda interna, destruição, furto ou roubo |
+> > > | quando é o FG? | data da nota fiscal do industrial |
+> > > | quem paga? | a comercial exportadora |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir o gatilho (180 dias) com a data do fato gerador (nota do industrial).
+> >
+> > > [!tip] 💡 Macete
+> > > O FG volta no tempo: nasce na nota da indústria.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 36, X
+> > > X - na data da emissão da nota fiscal pelo estabelecimento industrial, quando da ocorrência de qualquer das hipóteses enumeradas no inciso VII do art. 25 (Lei nº 9.532, de 1997, art. 39, § 4º);
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: momento de ocorrência do fato gerador (RIPI, art. 36)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:877, 880` · PDF (p. 12–13)
+>
+> > [!question]- 14/12 10:45 · Legislação Tributária Federal · Treino de IR: vedação ao confisco pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — confisco: carga total perante a mesma pessoa política, nem soma de entes nem IR isolado
+> > Ao impugnar o lançamento, Lúcio alega efeito confiscatório somando o IRPF, o ICMS e o IPTU que pagou no ano. À luz do entendimento do STF, é correto afirmar que
+> >
+> > (A) o critério é a soma dos tributos de todos os entes no período.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">analisa-se só o IR, isolado dos demais tributos federais.</mark>
+> > (C) <mark style="background:#affad1">o efeito confiscatório se mede pela carga total do contribuinte num período, perante a mesma pessoa política; no caso do IR, todo o ônus que ele suporta perante a União.</mark>
+> > (D) a CF fixa o limite de 50% da renda para que não haja confisco.
+> > (E) a vedação ao confisco não se aplica aos impostos pessoais.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O STF afere o efeito confiscatório pela ==totalidade da carga tributária== do contribuinte num período, ==perante a mesma pessoa política==. No IR, soma-se todo o ônus perante a **União** (IR, contribuições federais etc.). Erram os dois extremos: **(A)** soma entes diferentes (ICMS e IPTU não entram) e **(B)** olha o IR isolado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Leitura | Vale? |
+> > > | --- | --- |
+> > > | soma de todos os entes | não |
+> > > | IR isolado | não |
+> > > | tudo o que se paga à União | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os dois extremos: somar todos os entes ou olhar o tributo sozinho.
+> >
+> > > [!tip] 💡 Macete
+> > > Confisco se mede por credor: um ente, todos os tributos dele.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 150, IV
+> > > Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios: (...) IV - utilizar tributo com efeito de confisco;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IR: vedação ao confisco (CF, art. 150, IV)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1169-1170` · PDF (02 - IR Noções Gerais, p. 7)
+>
+> > [!question]- 14/12 10:45 · Legislação Tributária Federal · Treino de IPI: hipóteses que não constituem FG pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — mudança de endereço do estabelecimento não é FG do IPI (RIPI, art. 38, IV)
+> > A Indústria Beta pratica três saídas: I. saída de máquina do seu ativo permanente, 6 anos depois de incorporá-la; II. primeira saída, para locação, de copiadora que fabricou; III. saída de produtos por mudança de endereço do estabelecimento. Não constitui(em) fato gerador do IPI o que se afirma em
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I, apenas.</mark>
+> > (B) II, apenas.
+> > (C) I e II, apenas.
+> > (D) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O RIPI, art. 38, lista o que **não** é fato gerador: (III) saída do ativo permanente **após 5 anos** da incorporação (I: 6 anos, fora) e (IV) saída ==por motivo de mudança de endereço do estabelecimento== (III: fora). Já a **primeira** saída para locação **é** fato gerador; só as **seguintes** não são (art. 38, II, a). Por isso (D). **(A)** esquece o inciso IV.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Saída | FG? | Base |
+> > > | --- | --- | --- |
+> > > | ativo permanente após 5 anos | não | art. 38, III |
+> > > | mudança de endereço | não | art. 38, IV |
+> > > | 1ª saída para locação | sim | art. 38, II, a (só as seguintes não) |
+> > > | 2ª saída em diante para locação | não | art. 38, II, a |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Esquecer a mudança de endereço, a hipótese mais curta da lista.
+> >
+> > > [!tip] 💡 Macete
+> > > Mudar de casa não é vender: sem IPI na mudança.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 38, III e IV
+> > > III - a saída de produtos incorporados ao ativo permanente, após cinco anos de sua incorporação, pelo estabelecimento industrial, ou equiparado a industrial, que os tenha industrializado ou importado; ou IV - a saída de produtos por motivo de mudança de endereço do estabelecimento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:957-963, 990-991` · PDF (p. 16–17)
+>
+> > [!question]- 14/12 10:54 · Legislação Tributária Federal · Treino de IPI: exportação sem saída do território pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — exportação sem saída existe (RIPI, art. 19): moeda nacional vale e uso por terceiro no País não descaracteriza
+> > A Indústria Kappa vende equipamentos a empresa sediada na Noruega, para uso exclusivo na lavra de jazidas de petróleo. Os equipamentos são entregues no Brasil e operados por empresa brasileira contratada pela norueguesa, e o pagamento é feito em reais. Diante desse cenário, é correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">não há exportação, porque o produto não saiu do território nacional.</mark>
+> > (B) a exportação só seria admitida se o pagamento fosse em moeda estrangeira.
+> > (C) não há exportação, porque o uso é feito por terceiro sediado no País.
+> > (D) há exportação, mas, se o pagamento for a prazo, os efeitos só nascem com o recebimento integral, sob condição suspensiva.
+> > (E) <mark style="background:#affad1">a exportação sem saída é admitida, com todos os efeitos fiscais, porque o pagamento pode ser em moeda nacional e o uso por terceiro sediado no País não a descaracteriza.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O RIPI admite a ==exportação sem saída do território== com todos os efeitos fiscais e cambiais quando o pagamento é em **moeda nacional ou estrangeira de livre conversibilidade** e a venda é para um dos destinos do rol; o primeiro é empresa sediada no exterior, para uso exclusivo em pesquisa ou lavra de petróleo e gás, <span class="g-cond">ainda que a utilização se faça por terceiro sediado no País</span>. **(A)** aplica a regra geral (comprovação pela saída, art. 18, § 2º) a um caso que a lei excepciona.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Requisito | Regra |
+> > > | --- | --- |
+> > > | moeda | nacional ou estrangeira de livre conversibilidade |
+> > > | comprador (caput) | empresa no exterior (petróleo e gás; produto final exportado ao Brasil) ou governo estrangeiro/organismo internacional |
+> > > | uso por terceiro no País | não descaracteriza (petróleo e gás) |
+> > > | pagamento a prazo | efeitos na contratação, sob condição resolutória |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que sem cruzar a fronteira nunca há exportação.
+> >
+> > > [!tip] 💡 Macete
+> > > Sem saída, mas com pé no exterior: comprador ou contrato estrangeiro.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 19, caput e I
+> > > A exportação de produtos nacionais sem que tenha ocorrido a sua saída do território brasileiro somente será admitida, com a produção de todos os efeitos fiscais e cambiais, quando o pagamento for efetivado em moeda nacional ou estrangeira de livre conversibilidade e a venda for realizada para: I - empresa sediada no exterior, para ser utilizado exclusivamente nas atividades de pesquisa ou lavra de jazidas de petróleo e de gás natural, conforme definidas na Lei nº 9.478, de 1997, ainda que a utilização se faça por terceiro sediado no País;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:203-204` · PDF (p. 16)
+>
+> > [!question]- 14/12 11:10 · Legislação Tributária Federal · Treino de IPI: exportação sem saída do território pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — exportação sem saída exige comprador no exterior (ou governo estrangeiro/organismo de que o Brasil é membro); empresa sediada no Brasil não serve
+> > O RIPI admite a exportação sem saída do produto do território nacional, com todos os efeitos fiscais e cambiais, quando o pagamento é feito em moeda nacional ou estrangeira de livre conversibilidade e a venda é feita para
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">empresa sediada no Brasil e controlada por grupo estrangeiro, para uso na lavra de petróleo.</mark>
+> > (B) <mark style="background:#affad1">órgão ou entidade de governo estrangeiro ou organismo internacional de que o Brasil seja membro, para entrega no País à ordem do comprador.</mark>
+> > (C) pessoa física estrangeira residente no Brasil, para uso próprio.
+> > (D) empresa sediada no exterior, para revenda do produto no mercado brasileiro.
+> > (E) organismo internacional, ainda que o Brasil não seja membro, para entrega no País.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na exportação sem saída, o **comprador** precisa estar lá fora: ==empresa sediada no exterior== (para pesquisa ou lavra de petróleo e gás, ou para incorporar a produto final exportado ao Brasil) ou ==governo estrangeiro ou organismo internacional de que o Brasil seja membro==, para entrega no País à ordem do comprador. **(A)** troca o comprador: empresa **sediada no Brasil**, ainda que controlada por estrangeiro, não serve. O que pode ficar no País é o **usuário** (terceiro que opera o bem na lavra), não o comprador.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Elemento | Pode estar no Brasil? |
+> > > | --- | --- |
+> > > | comprador | não: sediado no exterior, governo estrangeiro ou organismo de que o Brasil é membro |
+> > > | entrega do produto | sim (por isso é sem saída) |
+> > > | terceiro que usa o bem (petróleo e gás) | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o terceiro usuário no País pelo comprador no País.
+> >
+> > > [!tip] 💡 Macete
+> > > Sem saída: o produto fica, o comprador é de fora.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 19, caput, I a III
+> > > ... quando o pagamento for efetivado em moeda nacional ou estrangeira de livre conversibilidade e a venda for realizada para: I - empresa sediada no exterior, para ser utilizado exclusivamente nas atividades de pesquisa ou lavra de jazidas de petróleo e de gás natural (...), ainda que a utilização se faça por terceiro sediado no País; II - empresa sediada no exterior, para ser totalmente incorporado a produto final exportado para o Brasil; e III - órgão ou entidade de governo estrangeiro ou organismo internacional de que o Brasil seja membro, para ser entregue, no País, à ordem do comprador.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:203-206` · PDF (p. 16)
+>
+> > [!question]- 14/12 15:31 · Legislação Tributária Federal · Treino de IPI: exportação sem saída (art. 19, § 3º) pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — plataforma só entra se contratada por empresa sediada no exterior; reposição de exportado defeituoso entra
+> > O regime do pagamento a prazo da exportação sem saída, com efeitos desde a contratação e sob condição resolutória, aplica-se também ao produto entregue no País
+> >
+> > (A) a qualquer empresa nacional, para revenda em lojas de shopping a turistas estrangeiros.
+> > (B) a subsidiária ou coligada, para revenda no mercado interno.
+> > (C) a integrante brasileiro de missão diplomática estrangeira.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">para incorporação a plataforma de petróleo contratada por empresa sediada no Brasil.</mark>
+> > (E) <mark style="background:#affad1">a terceiro, em substituição de produto anteriormente exportado que se mostrou defeituoso ou imprestável após o despacho aduaneiro de importação.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Todo destino do § 3º tem um ==elemento estrangeiro==. A **plataforma** só entra se a construção ou conversão for contratada por ==empresa sediada no exterior==; **(D)** troca por empresa sediada no Brasil. Os outros distratores trocam o mesmo eixo: loja franca é só a **autorizada**, e em consignação (A); para a subsidiária ou coligada, só a **brinde** a fornecedores e clientes (B); na missão diplomática, só o integrante **estrangeiro** (C). A reposição de produto exportado que se mostrou defeituoso (E) está no rol.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Destino (§ 3º) | Elemento estrangeiro |
+> > > | --- | --- |
+> > > | plataforma de petróleo e gás | contratada por empresa sediada no exterior |
+> > > | subsidiária ou coligada | só brinde a fornecedores e clientes |
+> > > | missão diplomática | integrante estrangeiro |
+> > > | loja franca | empresa autorizada, em consignação |
+> > > | reposição de defeituoso | substitui produto já exportado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Manter o destino e trocar o elemento estrangeiro por um nacional.
+> >
+> > > [!tip] 💡 Macete
+> > > No § 3º, procure o pé lá fora: quem contrata, quem recebe ou o que se substitui.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 19, § 3º, IV, b e d
+> > > IV - entregue no País: (...) b) a terceiro, em substituição de produto anteriormente exportado e que tenha se mostrado, após o despacho aduaneiro de importação, defeituoso ou imprestável para o fim a que se destinava; (...) d) para ser incorporado a plataforma destinada à pesquisa e à lavra de jazidas de petróleo e gás natural em construção ou conversão contratada por empresa sediada no exterior, ou a seus módulos;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:207` · PDF (p. 16–17)
+
 ### 13/12
 
 > [!calendar]- 📅 13/12/2026 (2 dúvidas · clique para expandir)

@@ -19,8 +19,8 @@ causa: ""
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-12
-erros_heading: 7
+volta_em: 2026-12-15
+erros_heading: 8
 ---
 # 20 dias úteis na licitação, 10 na contratação direta; urgência vale desde a assinatura
 

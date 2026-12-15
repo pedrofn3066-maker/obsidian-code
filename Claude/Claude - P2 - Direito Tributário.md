@@ -24,6 +24,13 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]] — MATERIAS/P2 - Direito Tributário.md:8108-8116 · Questoes/Provas/FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais).md:1189
 
+> [!question]- 14/12/2026 · P2 - Direito Tributário · aquisição de ações próprias por companhia aberta não é operação financeira do art. 5º; arrendamento mercantil é (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Informe do art. 5º da LC 105: as instituições financeiras mandam à União só ==titular e montante global mensal== das operações financeiras (depósitos, títulos, câmbio, remessas, cartão, ==arrendamento mercantil==). Ação própria comprada por companhia aberta não entra.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] — `MATERIAS/P2 - Direito Tributário.md:4174` · LC 105/2001, art. 5º, § 1º · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q44]]
+
 ### 05/12
 
 > [!question]- 05/12/2026 · P2 - Direito Tributário · FPE é transferência livre e recebe 21,5% do IR e IPI; condicionada corrige spillover (análise enxuta do lote R3 da /revisao)

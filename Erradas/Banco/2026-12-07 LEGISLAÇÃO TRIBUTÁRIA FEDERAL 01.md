@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
 situacao: dominado
-volta_em: 2026-12-19
+volta_em: 2026-12-29
 erros_heading: 1
 ---
 # são 30 pontos somados, não 30% da alíquota

@@ -94,13 +94,3 @@ O | (B) o SGBD garante o controle de concorrência entre os usuários. |
 O | (C) a abstração de dados esconde dos programas os detalhes de armazenamento. |
 O | (E) as transações funcionam como unidades lógicas de trabalho que preservam a consistência no acesso multiusuário. |
 I | Você marcou B; gabarito D. Causa: chute. O enunciado pede o que é próprio do processamento de arquivos: lá a estrutura fica embutida nos programas, e incluir um campo no arquivo obriga a alterar a aplicação. A B descreve o banco de dados: quem garante o controle de concorrência é o SGBD, que nem existe no processamento de arquivos. A, C e E também são características do banco de dados (independência, abstração, transações). Fonte: MATERIAS/P2 - Fluência de Dados BD.md:89-91 e 99. [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] |
-
-^learnkit-881041852
-T | 13/12 18:31 · cliente instala VM e SO = IaaS, não PaaS |
-MCQ | A Secretaria de Fazenda do Estado Alfa migrou seu sistema de processos administrativos do datacenter próprio para um provedor de nuvem. Depois da migração, a equipe de TI deixou de cuidar de servidores físicos, armazenamento, rede, energia e refrigeração. Continuou responsável, porém, por criar as máquinas virtuais, instalar e atualizar os sistemas operacionais, configurar o software e gerenciar as permissões de usuários. O modelo de serviço contratado foi |
-A | (D) IaaS (Infrastructure as a Service). |
-O | (A) SaaS (Software as a Service). |
-O | (B) PaaS (Platform as a Service). |
-O | (C) DaaS (Datacenter as a Service). |
-O | (E) CaaS (Computer as a Service). |
-I | Você marcou B; gabarito D. Quem decide é a linha da responsabilidade: se o cliente ainda cria as máquinas virtuais e instala o sistema operacional, o provedor só entrega infraestrutura → **IaaS**. No **PaaS** o provedor já entrega o SO e o ambiente de execução; o cliente cuida só da aplicação e dos dados. **(B)** subiu um degrau a mais do que o caso permite. Reincidência: você marcou PaaS nesta mesma questão no TEC. Fonte: `MATERIAS/P2 - Fluência de Dados BD.md:1113` · TEC 102392047 Q23 (FGV TCE-PA 2024, adaptada). [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]] |

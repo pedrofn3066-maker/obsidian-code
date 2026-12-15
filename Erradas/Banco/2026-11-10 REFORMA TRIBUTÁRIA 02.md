@@ -19,8 +19,8 @@ causa: ""
 nivel: "intermediário"
 lote: "R8"
 situacao: ainda errando
-volta_em: 2026-12-08
-erros_heading: 10
+volta_em: 2026-12-15
+erros_heading: 13
 ---
 # o simplificado é opcional (3ª vez como "obrigatório")
 

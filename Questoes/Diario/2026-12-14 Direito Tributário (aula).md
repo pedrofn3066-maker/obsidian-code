@@ -5,9 +5,11 @@ materia: "Direito Tributário"
 bloco: "Direito Tributário"
 assuntos:
   - "10. ITCMD e IPVA (art. 155, I e III, CF)"
+  - "Imposto, competências especiais e a não afetação"
+  - "Sigilo bancário e acesso do Fisco (LC 105/2001)"
 slot:
-total: 1
-acertos: 0
+total: 6
+acertos: 4
 tempo_min:
 erro_tipo: desatencao
 banca: FGV
@@ -18,6 +20,7 @@ obs: "Gerado de Questoes/Aula/2026-12-14.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- 10. ITCMD e IPVA (art. 155, I e III, CF) — 0/1
+- 10. ITCMD e IPVA (art. 155, I e III, CF) — 1/2
+- Sigilo bancário e acesso do Fisco (LC 105/2001) — 2/3
 
 Log completo: [[2026-12-14]] (`Questoes/Aula/`).

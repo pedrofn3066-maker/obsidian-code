@@ -201,12 +201,12 @@ status: esqueleto
 
 - A imunidade dos produtos destinados ao exterior (CF, art. 153, § 3º, III) quer estimular a exportação. Para evitar que o produto saia imune e fique no País, a destinação ao exterior se <mark>comprova com a saída do território nacional</mark> (art. 18, § 2º), e a RFB pode fixar obrigações acessórias, inclusive sobre o **trânsito interno** do produto a exportar (§ 1º) (p. 15).
 - **Exportação sem saída (art. 19):** produz todos os efeitos fiscais e cambiais só se o pagamento for em **moeda nacional ou estrangeira de livre conversibilidade** e a venda for para (p. 16):
-  1. empresa sediada no exterior, para uso **exclusivo em pesquisa ou lavra de petróleo e gás natural**, ainda que usado por terceiro sediado no País;
+  1. empresa sediada no exterior, para uso **exclusivo em pesquisa ou lavra de petróleo e gás natural**, <mark style="background:rgba(255,0,0,0.25)">ainda que usado por terceiro sediado no País</mark>;
   2. empresa sediada no exterior, para ser **totalmente incorporado a produto final exportado para o Brasil**;
-  3. **governo estrangeiro ou organismo internacional** de que o Brasil seja membro, para entrega no País à ordem do comprador.
-- **Outras exportações sem saída (art. 19, § 3º)**, às quais se aplica o regime do pagamento a prazo do § 2º (p. 16–17): produto (I) totalmente incorporado a **bem no País de propriedade do comprador estrangeiro**, inclusive em admissão temporária sob responsabilidade de terceiro; (II) entregue a **órgão público** (direta, autárquica ou fundacional, de qualquer ente) por **licitação internacional**; (III) entregue em consignação a empresa de **loja franca**; (IV) entregue no País: (a) a **subsidiária ou coligada**, como **brinde** a fornecedores e clientes; (b) a terceiro, em **substituição de produto exportado defeituoso**; (c) a **missão diplomática**, repartição consular permanente ou organismo internacional, ou a integrante estrangeiro; (d) para incorporação a **plataforma de petróleo e gás** contratada por empresa do exterior; (e) para incorporação a produto **aeronáutico** industrializado no País por encomenda de empresa estrangeira; (f) em **admissão temporária de aeronaves**, por conta do comprador estrangeiro; (g) ao **Ministério da Defesa**, para produto de defesa nacional decorrente de acordo internacional. Fio comum: sempre há um elemento estrangeiro (p. 17).
+  3. **governo estrangeiro ou organismo internacional** <mark style="background:rgba(255,0,0,0.25)">de que o Brasil seja membro</mark>, para entrega no País à ordem do comprador.
+- **Outras exportações sem saída (art. 19, § 3º)**, às quais se aplica o regime do pagamento a prazo do § 2º (p. 16–17): produto (I) totalmente incorporado a **bem no País de propriedade do comprador estrangeiro**, inclusive em admissão temporária sob responsabilidade de terceiro; (II) entregue a **órgão público** (direta, autárquica ou fundacional, de qualquer ente) por **licitação internacional**; (III) entregue em consignação a empresa de **loja franca**; (IV) entregue no País: (a) a **subsidiária ou coligada**, como **brinde** a fornecedores e clientes; (b) a terceiro, em **substituição de produto exportado defeituoso**; (c) a **missão diplomática**, repartição consular permanente ou organismo internacional, ou a integrante estrangeiro; (d) para incorporação a **plataforma de petróleo e gás** <mark style="background:rgba(255,0,0,0.25)">contratada por empresa do exterior</mark>; (e) para incorporação a produto **aeronáutico** industrializado no País por encomenda de empresa estrangeira; (f) em **admissão temporária de aeronaves**, por conta do comprador estrangeiro; (g) ao **Ministério da Defesa**, para produto de defesa nacional decorrente de acordo internacional. Fio comum: sempre há um elemento estrangeiro (p. 17).
 - **Pagamento a prazo** (art. 19, § 2º): os efeitos fiscais e cambiais nascem na **contratação**, <mark>sob condição resolutória</mark>, e se aperfeiçoam com o recebimento integral; sem pagamento, os efeitos se desfazem desde a origem (p. 17).
-- **Por conta e ordem (art. 19-A):** para efeitos fiscais, considera-se exportador o **<mark style="background:rgba(255,0,0,0.25)">produtor ou revendedor contratante</mark>**, como se a mercadoria saísse dele imune, desde que a exportação ocorra em <mark>30 dias da contratação</mark> da exportadora por conta e ordem. Data da exportação = data da **declaração de exportação** apresentada pela exportadora (p. 15).
+- **Por conta e ordem (art. 19-A):** para efeitos fiscais, considera-se exportador o **<mark style="background:rgba(255,0,0,0.25)">produtor ou revendedor contratante</mark>**, como se a mercadoria saísse dele imune, desde que a exportação ocorra em <mark><mark style="background:rgba(255,0,0,0.25)">30 dias da contratação</mark></mark> da exportadora por conta e ordem. Data da exportação = data da **declaração de exportação** apresentada pela exportadora (p. 15).
 
 > [!quote]- Texto literal: RIPI, arts. 19 e 19-A (Planalto, vigente)
 > Art. 19. A exportação de produtos nacionais sem que tenha ocorrido a sua saída do território brasileiro somente será admitida, com a produção de todos os efeitos fiscais e cambiais, quando o pagamento for efetivado em moeda nacional ou estrangeira de livre conversibilidade e a venda for realizada para (Lei nº 9.826, de 23 de agosto de 1999, art. 6º): (Redação dada pelo Decreto nº 10.668, de 2021)
@@ -271,7 +271,7 @@ status: esqueleto
 
 - A CF, art. 150, VI, "a", "b" e "c", imuniza os entes políticos (com autarquias e fundações públicas: **recíproca**), os **templos** e os partidos, sindicatos de trabalhadores e instituições de educação e assistência social sem fins lucrativos, mas só quanto a **patrimônio, renda e serviços** (p. 17).
 - Na **compra no mercado interno**, <mark>não há imunidade</mark>: a entidade é só **contribuinte de fato**, sem relação jurídica com a União; o contribuinte de direito é o industrial (p. 17–18).
-- Na **importação**, <mark>há imunidade de IPI e II</mark> para os entes, autarquias e fundações, partidos, sindicatos e instituições de educação e assistência social (posição atual do STF): quem importa é ao mesmo tempo contribuinte de direito e de fato (p. 18).
+- Na **importação**, <mark>há imunidade de IPI e II</mark> para os entes, autarquias e fundações, partidos, sindicatos e instituições de educação e assistência social (posição atual do STF): <mark style="background:rgba(255,0,0,0.25)">quem importa é ao mesmo tempo contribuinte de direito e de fato</mark> (p. 18).
 - **Tema 336 do STF:** entidade religiosa pode ser caracterizada como instituição de assistência social e, assim, ter imunidade também sobre os impostos na **importação** de bens usados em seus objetivos estatutários (p. 18).
 
 > [!quote]- Texto literal: Tema 336 do STF (PDF, p. 18)
@@ -455,7 +455,7 @@ status: esqueleto
 - [ ] status [dom:: 0] [peso:: 2]
 
 - O IPI incide sobre produtos industrializados **nacionais e estrangeiros**, observada a **TIPI** (RIPI, art. 2º). O campo de incidência abrange <mark>todos os produtos com alíquota, ainda que zero</mark>, relacionados na TIPI, **excluídos os com notação "NT"** (não tributado) (parágrafo único) (p. 27).
-- ⚠️ Produto **isento** <mark>está dentro</mark> do campo de incidência: o fato gerador ocorre e o crédito é excluído (p. 27).
+- ⚠️ Produto **isento** <mark>está dentro</mark> do campo de incidência: <mark style="background:rgba(255,0,0,0.25)">o fato gerador ocorre e o crédito é excluído</mark> (p. 27).
 - **NT** marca os produtos nos três modos de não incidência (p. 27–28): a União não exerceu toda a competência (moedas), o produto não é industrializado (ex. do PDF: orquídeas) ou é imune (livros, jornais, periódicos). A TIPI se baseia na **NCM** e não foi feita só para o IPI, por isso traz até produtos não industrializados.
 - Também ficam **fora** do campo os produtos resultantes de **operações excluídas da industrialização** (art. 5º), mesmo com alíquota positiva na TIPI. Ex. do PDF: refrigerante tem alíquota positiva, mas o preparo em *post mix* em restaurante não é industrialização, logo não há IPI (p. 28).
 
@@ -877,7 +877,7 @@ status: esqueleto
 | XII | **álcool** das usinas para as cooperativas equiparadas por opção | na <mark>saída simbólica</mark> | 13–14 |
 | XIII | importado **abandonado** por decurso do prazo em recinto alfandegado, despachado antes do perdimento | no **vencimento do prazo de permanência** | 14 |
 
-- **Comercial exportadora** (art. 25, VII): responde pelo IPI que ficou suspenso na saída do industrial quando (a) passarem **180 dias** da nota de venda sem exportação, (b) revender no mercado interno ou (c) houver destruição, furto ou roubo; o fato gerador retroage à data da nota do industrial (p. 12–13).
+- **Comercial exportadora** (art. 25, VII): responde pelo IPI que ficou suspenso na saída do industrial quando (a) passarem **180 dias** da nota de venda sem exportação, (b) revender no mercado interno ou (c) houver destruição, furto ou roubo; <mark style="background:rgba(255,0,0,0.25)">o fato gerador retroage à data da nota do industrial</mark> (p. 12–13).
 - **Ambulante**, para o RIPI: comerciante autônomo, pessoa física, que pratica habitualmente atos de comércio com fim de lucro, em nome próprio, revendendo direto a consumidor por oferta domiciliar, com mostruário ou catálogo (p. 6).
 - Nem todo álcool é combustível; o que não é pode sofrer IPI (p. 14).
 
@@ -957,7 +957,7 @@ status: esqueleto
 | retorno de produto nacional enviado em **consignação** e não vendido nos prazos | **2ª saída em diante** na **locação ou arrendamento**, salvo nova industrialização |
 | retorno por **defeito técnico**, para reparo ou substituição | **2ª saída em diante** de bem do **ativo permanente** industrializado ou importado pela própria firma, para **execução de serviços** por ela |
 | retorno por **mudança na sistemática de importação** do país importador | saída de produto do ativo permanente **após 5 anos** da incorporação, pelo estabelecimento que o industrializou ou importou |
-| retorno por **guerra ou calamidade pública** | saída por **mudança de endereço** do estabelecimento |
+| retorno por **guerra ou calamidade pública** | saída por **<mark style="background:rgba(255,0,0,0.25)">mudança de endereço</mark>** do estabelecimento |
 | retorno por **outros fatores alheios à vontade do exportador** | — |
 
 - Exemplo do PDF (p. 17): a empresa que fabrica ou importa copiadoras para alugar paga IPI na **primeira** saída para locação (e, se importou, também no desembaraço); quando a máquina volta e é alugada de novo, <mark>não há novo IPI</mark>, salvo se tiver sido reindustrializada (p. 16–17).
@@ -1131,7 +1131,7 @@ status: esqueleto
 - **Caráter pessoal:** o IRPF considera a situação de cada um (dependentes, despesas médicas deduzidas da base), por isso é <mark>imposto pessoal</mark> (CF, art. 145, § 1º). Na PJ, a isonomia aparece no **adicional** do IRPJ conforme o lucro (p. 6).
 - **CF, art. 153, § 2º, I:** o IR será informado pelos critérios da <mark>generalidade, universalidade e progressividade, na forma da lei</mark>; a doutrina os trata como princípios (p. 7).
   - **Generalidade** → <mark>todas as pessoas</mark> que auferem renda, sem privilégio por classe, profissão ou status; brasileiros e estrangeiros, PF e PJ, residentes e não residentes (p. 7). Concretiza o art. 150, II.
-  - **Universalidade** → <mark>todas as espécies de renda</mark>, de qualquer origem, forma ou denominação, inclusive do exterior (*worldwide income* para residentes) (p. 8).
+  - **Universalidade** → <mark>todas as espécies de renda</mark>, <mark style="background:rgba(255,0,0,0.25)">de qualquer origem, forma ou denominação</mark>, inclusive do exterior (*worldwide income* para residentes) (p. 8).
   - **Progressividade** → alíquota maior para base maior; viabiliza tratar os desiguais na medida da desigualdade (p. 9).
 - <mark style="background:rgba(255,0,0,0.25)">⚠️ Generalidade e universalidade <b>não impedem isenções</b> nem reduções</mark>, nem critérios distintos para PF e PJ, desde que gerais (p. 8).
 - O RIR/2018 segue a mesma linha: PF contribuinte **sem distinção de nacionalidade, sexo, idade, estado civil ou profissão** (art. 1º); tributação **independe da denominação** e basta o **benefício do contribuinte por qualquer forma e a qualquer título** (art. 34); PJ contribuinte **mesmo não regularmente constituída**, bastando configurar unidade econômica ou profissional (art. 158, § 1º) (p. 8–9).
@@ -1166,7 +1166,7 @@ status: esqueleto
 
 - O que a CF veda é a tributação **com efeito de confisco**: carga tão pesada que pareça punição ou que tire o mínimo necessário à sobrevivência. Confisco propriamente dito é pena (perdimento, CF, art. 5º, XLVI, b), e tributo não é sanção de ato ilícito (CTN, art. 3º) (p. 6).
 - "Efeito confiscatório" é **conceito indeterminado**: a CF não fixa limite (p. 7).
-- **STF:** afere-se pela <mark>totalidade da carga tributária</mark> do contribuinte, num período, <mark>perante a mesma pessoa política</mark>. Para o IR: todo o ônus que o contribuinte suporta **perante a União** (p. 7).
+- **STF:** afere-se pela <mark>totalidade da carga tributária</mark> do contribuinte, num período, <mark><mark style="background:rgba(255,0,0,0.25)">perante a mesma pessoa política</mark></mark>. Para o IR: todo o ônus que o contribuinte suporta **perante a União** (p. 7).
 - <mark style="background:rgba(255,0,0,0.25)">⚠️ Não se somam tributos de entes diferentes, nem se olha o IR isolado</mark> (p. 7).
 
 > [!quote]- Texto literal: CF, art. 150, IV (Planalto, vigente)
@@ -1191,7 +1191,7 @@ status: esqueleto
 > [!quote]- Texto literal: CF, art. 150, III e § 1º; CTN, art. 104 (Planalto, vigente)
 > Art. 150. (...) III - cobrar tributos: a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado; b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b;
 >
-> § 1º A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I.
+> § 1º A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, <mark style="background:rgba(255,0,0,0.25)">153, I, II, III e V</mark>; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I.
 >
 > CTN, Art. 104. Entram em vigor no primeiro dia do exercício seguinte àquele em que ocorra a sua publicação os dispositivos de lei, referentes a impostos sobre o patrimônio ou a renda: I - que instituem ou majoram tais impostos; II - que definem novas hipóteses de incidência; III - que extinguem ou reduzem isenções, salvo se a lei dispuser de maneira mais favorável ao contribuinte, e observado o disposto no artigo 178.
 
@@ -1251,7 +1251,7 @@ status: esqueleto
 - O CTN diz "econômica **ou** jurídica": são coisas distintas e **qualquer uma** basta para o FG (p. 16).
 - **Econômica:** obtém-se dinheiro ou bens nele conversíveis (pode-se tomar, usar e alienar) (p. 16).
 - **Jurídica:** tem-se **direito a um crédito**, com uso ou proveito garantido por lei ou contrato, **sem recebê-lo fisicamente**. <mark style="background:rgba(255,0,0,0.25)">⚠️ Não há disponibilidade jurídica se o direito depende de condição suspensiva</mark> (p. 16).
-- **Financeira:** a imediata "utilidade" da renda (dinheiro em mãos ou na conta). Para o **STJ**, <mark>não se confunde com a econômica</mark>, e <mark>não é necessária</mark> para o FG: basta o acréscimo patrimonial (disponibilidade econômica). Caso: lucro de controlada ou coligada no exterior aumenta proporcionalmente o patrimônio da controladora no Brasil (p. 16–17).
+- **Financeira:** a imediata "utilidade" da renda (dinheiro em mãos ou na conta). Para o **STJ**, <mark>não se confunde com a econômica</mark>, e <mark>não é necessária</mark> para o FG: <mark style="background:rgba(255,0,0,0.25)">basta o acréscimo patrimonial (disponibilidade econômica)</mark>. Caso: lucro de controlada ou coligada no exterior aumenta proporcionalmente o patrimônio da controladora no Brasil (p. 16–17).
 - A financeira está contida na econômica, que é mais ampla (p. 17).
 
 > [!quote]- Texto literal: STJ, REsp 983.134/RS, itens 4 e 5 da ementa (PDF, p. 17)
@@ -7149,7 +7149,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Contribuintes (art. 2º, p. 5):** o <mark>produtor, o formulador e o importador, pessoa física ou jurídica</mark>, dos combustíveis líquidos do art. 3º.
-- **Formulador (art. 2º, p. u.):** é sempre <mark>pessoa jurídica</mark> autorizada pela **ANP** a operar Plantas de Formulação: adquire e mistura correntes de hidrocarbonetos para obter gasolinas e diesel, armazena e comercializa.
+- **Formulador (art. 2º, p. u.):** é sempre <mark><mark style="background:rgba(255,0,0,0.25)">pessoa jurídica</mark></mark> autorizada pela **ANP** a operar Plantas de Formulação: adquire e mistura correntes de hidrocarbonetos para obter gasolinas e diesel, armazena e comercializa.
 - **Fatos geradores (art. 3º, p. 5):** **importação** e **comercialização no mercado interno** de (I) gasolinas e suas correntes; (II) diesel e suas correntes; (III) querosene de aviação e outros querosenes; (IV) óleos combustíveis (*fuel-oil*); (V) GLP, inclusive o derivado de gás natural e de nafta; (VI) <mark>álcool etílico combustível</mark>.
 - **Correntes (art. 3º, § 1º):** hidrocarbonetos líquidos derivados de petróleo ou de gás natural usados em mistura mecânica para produzir gasolina ou diesel.
 - **Exportação (art. 3º, § 2º):** a CIDE <mark>não incide sobre as receitas de exportação</mark> dos produtos do caput (o gabarito da Q41: inclusive o álcool).

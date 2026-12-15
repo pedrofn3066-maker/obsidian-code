@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-12
-erros_heading: 7
+situacao: acertou depois
+volta_em: 2026-12-18
+erros_heading: 8
 ---
 # negociação com remanescentes pode passar do preço do adjudicatário
 

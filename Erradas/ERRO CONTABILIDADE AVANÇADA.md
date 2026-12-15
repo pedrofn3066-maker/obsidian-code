@@ -32,6 +32,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/12
+
+> [!calendar]- 📅 14/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 14/12 05:12 · Contabilidade Avançada e de Custos · Treino de Ajuste a Valor Presente (CPC 12) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — taxa de desconto do AVP é antes dos tributos sobre os lucros (não tributos diretos)
+> > Em relação à taxa aplicada para fins de desconto a valor presente de ativos e passivos, de acordo com o Pronunciamento Técnico CPC 12 - Ajuste a Valor Presente, assinale a afirmativa correta.
+> >
+> > (A) Deve ser líquida de efeitos fiscais.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">É calculada antes dos tributos diretos.</mark>
+> > (C) <mark style="background:#affad1">É calculada antes dos tributos sobre os lucros.</mark>
+> > (D) É calculada com base na taxa dos empréstimos subsidiados.
+> > (E) Deve seguir a mesma diretriz da taxa de desconto do valor justo.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > No ==Ajuste a Valor Presente (CPC 12)==, a taxa de desconto é ==bruta==, calculada <span class="g-cond">antes dos tributos sobre os lucros</span> (item 26). A letra B erra ao trocar a expressão normativa 'tributos sobre os lucros' por 'tributos diretos' (termo mais amplo que não corresponde ao CPC 12); a letra A erra ao dizer 'líquida de efeitos fiscais'.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar 'antes dos tributos sobre os lucros' (literal do CPC 12) por 'antes dos tributos diretos'.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1667 · Questoes/Provas/FGV 2022 - SEFAZ-AM - AFTE (Prova II).md:262
+
 ### 12/12
 
 > [!calendar]- 📅 12/12/2026 (8 dúvidas · clique para expandir)

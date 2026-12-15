@@ -37,6 +37,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/12
+
+> [!calendar]- 📅 14/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 14/12 19:44 · Direito Administrativo · Treino de Lei 14.133: formalização dos contratos (art. 95) pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — instrumento de contrato substituível na entrega imediata sem obrigações futuras, independentemente do valor; verbal só no pronto pagamento até o teto
+> > Duas contratações: (i) compra de pronto pagamento de R$ 8 mil, em regime de adiantamento, feita verbalmente; (ii) compra de R$ 500 mil com entrega imediata e integral, sem obrigações futuras, formalizada por nota de empenho. É correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">as duas são válidas: o verbal é admitido em pequenas compras de pronto pagamento até o teto legal, e o instrumento pode ser substituído na entrega imediata sem obrigações futuras, independentemente do valor.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">só (i) é válida, porque a substituição do instrumento de contrato só cabe nas dispensas por valor.</mark>
+> > (C) só (ii) é válida, porque o contrato verbal é sempre nulo.
+> > (D) nenhuma é válida, porque os contratos administrativos têm forma escrita obrigatória.
+> > (E) (ii) só é válida se houver assistência técnica futura prevista na nota de empenho.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O art. 95 tem **duas** portas para dispensar o termo de contrato: a dispensa por valor **e** a compra com entrega imediata e integral sem obrigações futuras, ==independentemente do valor==. **(B)** fecha a segunda porta. O verbal de R$ 8 mil em adiantamento está abaixo do teto (R$ 13.098,41), então (i) também vale.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Prender a substituição do instrumento ao valor da contratação.
+> >
+> > > [!tip] 💡 Macete
+> > > Entrega na hora e nada depois: o empenho basta, seja qual for o valor.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 14.133/2021, art. 95, II
+> > > compras com entrega imediata e integral dos bens adquiridos e dos quais não resultem obrigações futuras, inclusive quanto a assistência técnica, independentemente de seu valor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:6798-6799` · Lei 14.133/2021, art. 95, I e II e § 2º
+
 ### 13/12
 
 > [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)

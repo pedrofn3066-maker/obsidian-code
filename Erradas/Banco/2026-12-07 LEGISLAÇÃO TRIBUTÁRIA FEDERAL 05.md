@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-14
+situacao: dominado
+volta_em: 2026-12-21
 erros_heading: 1
 ---
 # consumidor final é contribuinte de fato, não de direito

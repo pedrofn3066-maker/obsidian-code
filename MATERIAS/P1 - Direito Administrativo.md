@@ -6796,7 +6796,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Solenidades e Instrumento Contratual (pdf10_p55.png)**:
   - A formalização escrita é regra geral; escritura pública em tabelião de notas é obrigatória para direitos reais sobre imóveis (art. 89, § 2º);
   - **Contrato Verbal**: é **nulo e sem eficácia**, salvo para pequenas compras ou prestação de serviços de pronto pagamento com valor até R$ 10.000,00 (atualizado para **R$ 13.098,41** pelo Decreto nº 12.807/2025) feitas em regime de adiantamento (art. 95, § 2º);
-  - **Dispensa do Termo de Contrato (art. 95)**: admite-se a substituição do instrumento de contrato por carta-contrato, nota de empenho ou ordem de serviço: (1) nas dispensas por valor (art. 75, I e II); ou (2) nas compras com entrega imediata e integral (em até 30 dias) sem obrigações futuras, **independentemente do valor da contratação**!
+  - **Dispensa do Termo de Contrato (art. 95)**: admite-se a substituição do instrumento de contrato por carta-contrato, nota de empenho ou ordem de serviço: (1) nas dispensas por valor (art. 75, I e II); ou (2) nas compras com entrega imediata e integral (em até 30 dias) sem obrigações futuras, **<mark style="background:rgba(255,0,0,0.25)">independentemente do valor da contratação</mark>**!
 - **Escada de Convocação dos Remanescentes (art. 90, §§ 2º e 4º)**:
   - Se o licitante vencedor não assinar o contrato ou não comprovar condições de habilitação no prazo fixado:
     - 1º: A Administração convoca os licitantes remanescentes na ordem de classificação para assinar o contrato **nas mesmas condições propostas pelo licitante vencedor** (mesmo preço e vantagens);

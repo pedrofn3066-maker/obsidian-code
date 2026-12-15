@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/12
+
+> [!question]- 14/12/2026 · P1 - Direito Administrativo · instrumento de contrato substituível na entrega imediata sem obrigações futuras, independentemente do valor; verbal só no pronto pagamento até o teto (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Instrumento de contrato (art. 95): obrigatório, salvo (I) dispensa por valor e (II) compra com entrega imediata e integral, sem obrigações futuras, ==independentemente do valor==: aí basta nota de empenho, carta-contrato, autorização de compra ou ordem de execução. Contrato verbal: nulo, salvo pequenas compras de pronto pagamento até R$ 10 mil (R$ 13.098,41 atualizado).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] — `MATERIAS/P1 - Direito Administrativo.md:6798-6799` · Lei 14.133/2021, art. 95, I e II e § 2º
+
 ### 13/12
 
 > [!question]- 13/12/2026 · P1 - Direito Administrativo · PNCP é condição de eficácia; 10 dias úteis na contratação direta (análise enxuta do lote R1 da /revisao S1)

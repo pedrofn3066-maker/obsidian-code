@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "B10"
-situacao: dominado
-volta_em: 2026-12-12
-erros_heading: 12
+situacao: ainda errando
+volta_em: 2026-12-15
+erros_heading: 14
 ---
 # o valor recolhido pelo adquirente só paga débitos ainda não extintos das respectivas operações (art. 36, § 3º, I)
 

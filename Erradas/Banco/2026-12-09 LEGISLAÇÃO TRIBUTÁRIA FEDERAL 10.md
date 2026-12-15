@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-12
-erros_heading: 1
+erros_heading: 2
 ---
 # da 2ª saída em diante na locação ou arrendamento não há fato gerador, salvo nova industrialização
 

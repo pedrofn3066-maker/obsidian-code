@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "2"
-situacao: acertou depois
-volta_em: 2026-12-06
-erros_heading: 12
+situacao: dominado
+volta_em: 2027-01-13
+erros_heading: 14
 ---
 # o recolhimento pelo adquirente é faculdade e só do regime regular (lote 2)
 
