@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/12
+
+> [!question]- 16/12/2026 · P2 - Direito Previdenciário · 30/6 não é prazo fatal; a vedação só vem 5 anos depois (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Perder 30/6 só deixa o cadastro ==atrasado==: ainda há 5 anos, contados dessa data, para atualizar. Passados os 5 anos, a atualização é ==vedada==, e o período só conta se houve comercialização e recolhimento em época própria. Três fases: no prazo, atrasado, fechado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Fase (ano-base 2024) | O que Marta pode fazer |
+> > | --- | --- |
+> > | até 30/6/2025 | atualizar no prazo |
+> > | de 1º/7/2025 a 30/6/2030 | atualizar com atraso |
+> > | depois de 30/6/2030 | não atualiza; conta só com comercialização e recolhimento em época própria |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] — `MATERIAS/P2 - Direito Previdenciário.md:1322`, `:1324` e `:1357` a `:1359`
+
 ### 15/12
 
 > [!question]- 15/12/2026 · P2 - Direito Previdenciário · depois de 30/6 ainda há 5 anos para atualizar (análise enxuta do lote R2 da /revisao)

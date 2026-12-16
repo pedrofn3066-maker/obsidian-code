@@ -1,6 +1,6 @@
 # Erros · Legislação Aduaneira
 
-Gerado por `python3 PY/learnkit-erros.py` em 15/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-912392155
 T | 08/12 09:58 · é zona secundária e abrange o Município inteiro |
@@ -81,24 +81,6 @@ O | (D) a COFINS sobre a receita de exportação. |
 O | (E) a CBS. |
 I | Você marcou D; gabarito B. O Brasil evita exportar tributo: na saída, só cabe o IE, feito para regular a exportação. O resto é **imunidade**. **(D)** esquece que as contribuições sociais não incidem sobre receitas de exportação (CF, art. 149, § 2º, I). Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:743`. [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] |
 
-T | 15/12 11:19 · a comunicação da busca pode ser verbal |
-MCQ | Um navio procedente do exterior acaba de atracar, e o transportador ainda não prestou as informações sobre a carga. Quanto às buscas no navio, a autoridade aduaneira |
-A | (C) pode realizá-las desde já, mediante comunicação prévia, verbal ou escrita, ao responsável pelo veículo. |
-O | (A) só pode realizá-las depois de prestadas as informações sobre a carga. |
-O | (B) só pode realizá-las com autorização judicial. |
-O | (D) pode realizá-las desde já, mediante comunicação prévia necessariamente escrita ao responsável pelo veículo. |
-O | (E) só pode realizá-las depois de emitido o termo de entrada. |
-I | Você marcou D; gabarito C. Causa: chute. A busca serve para **prevenir e reprimir** infração, por isso não espera as informações do transportador. Basta avisar antes o responsável, de forma verbal ou escrita. **(D)** acerta o momento, mas exige forma escrita. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:567`, `:616` e `:618`. [[P2 - Legislação Aduaneira#Controle aduaneiro de veículos (RA, arts. 26 a 36 e 64)]] |
-
-T | 15/12 11:19 · a fiscalização não precisa ser sempre ininterrupta |
-MCQ | Nos portos, aeroportos, pontos de fronteira e recintos alfandegados, a fiscalização aduaneira |
-A | (C) pode ser ininterrupta, em horários determinados ou eventual. |
-O | (A) deve ser sempre ininterrupta. |
-O | (B) só pode ser exercida em horários determinados. |
-O | (D) não alcança pessoas imunes ou isentas. |
-O | (E) alcança apenas os contribuintes de tributos sobre o comércio exterior. |
-I | Você marcou A; gabarito C. A lei dá **três formatos**, e a administração aduaneira escolhe conforme o local e a operação: ininterrupta, em horários determinados ou eventual. **(A)** transforma uma das opções em regra obrigatória. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:408` e `:419`. [[P2 - Legislação Aduaneira#Administração aduaneira (CF, art. 237; RA, arts. 15, 16 e 25)]] |
-
 T | 15/12 11:19 · fato gerador é o desembaraço; a entrada é do II |
 MCQ | Sobre o IPI vinculado à importação, assinale a afirmativa **correta**. |
 A | (E) Tem como fato gerador o desembaraço aduaneiro. |
@@ -162,15 +144,6 @@ O | (C) não incide II, nem cabe multa. |
 O | (D) incide II, dispensada a multa. |
 I | Você marcou A; gabarito E. A saída temporária **não desnacionaliza** o bem. Ele volta como nacional, e o atraso se pune com multa, não com II. **(A)** trata o descumprimento como se fosse exportação definitiva. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:950`. [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] |
 
-T | 15/12 13:38 · sem manifesto, presume-se declaração negativa de carga |
-MCQ | O responsável por um veículo procedente do exterior não apresenta o manifesto nem documento equivalente. Essa omissão |
-A | (B) equivale a declaração negativa de carga. |
-O | (A) é suprida de ofício pela autoridade aduaneira. |
-O | (C) equivale a manifesto complementar. |
-O | (D) é suprida por carta de correção do importador. |
-O | (E) transfere a responsabilidade ao depositário. |
-I | Você marcou D; gabarito B. Quem não apresenta manifesto está dizendo, para a aduana, que não traz carga. **(D)** usa a carta de correção, que conserta erro de documento existente, não a falta dele. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:635` e `:656`. [[P2 - Legislação Aduaneira#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]] |
-
 T | 15/12 13:38 · base do IE é o preço normal (FOB), não o CIF |
 MCQ | A base de cálculo do Imposto de Exportação é |
 A | (C) o preço normal da mercadoria em livre concorrência no mercado internacional, do qual o preço FOB é indicativo. |
@@ -179,15 +152,6 @@ O | (B) o preço pago pelo importador, acrescido de frete e seguro internacionai
 O | (D) o preço no mercado interno, acrescido de IPI e ICMS. |
 O | (E) o custo de aquisição no mercado interno, sem margem de lucro. |
 I | Você marcou A; gabarito C. O IE mira o preço normal da mercadoria no mercado internacional; o preço **FOB** serve de indicativo. **(A)** usa o CIF, que soma frete e seguro internacionais e lembra o valor aduaneiro, base do II. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1482`. [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] |
-
-T | 15/12 13:38 · documentos são guardados pelo prazo decadencial |
-MCQ | O importador deve manter em boa guarda os documentos relativos às suas transações |
-A | (A) pelo prazo decadencial. |
-O | (B) por 48 horas após o desembaraço. |
-O | (C) por 1 ano, prorrogável por igual período. |
-O | (D) até o pagamento dos tributos. |
-O | (E) por prazo indeterminado. |
-I | Você marcou C; gabarito A. Enquanto o Fisco pode lançar, precisa poder conferir. Por isso a guarda dura o prazo decadencial. **(C)** traz 1 ano prorrogável, prazo que o art. 18 não prevê. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:463` e `:473`. [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]] |
 
 T | 15/12 13:38 · crédito de II compensa outros tributos da RFB |
 MCQ | Um importador apurou crédito de II, passível de restituição. Ele pode usar esse crédito para compensar |
@@ -246,3 +210,21 @@ O | (C) R$ 20.000 e R$ 12.000. |
 O | (D) R$ 25.000 e R$ 6.250. |
 O | (E) R$ 25.000 e R$ 12.500. |
 I | Você marcou A; gabarito B. O IPI incide sobre o valor aduaneiro mais o II. II: 100.000 × 20% = 20.000. IPI: (100.000 + 20.000) × 5% = R$ 6.000. **(A)** escolheu as alíquotas certas, mas calculou o IPI só sobre o valor aduaneiro. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1523` e `:1550` (art. 239); alíquotas: `:866` e `:1518`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
+
+T | 16/12 10:01 · o próprio II entra na base do IPI |
+MCQ | Uma importação tem valor aduaneiro de R$ 200.000, II de 10%, encargos cambiais de R$ 4.000 pagos pelo importador e IPI de 10%. O IPI devido no desembaraço é de |
+A | (E) R$ 22.400. |
+O | (A) R$ 20.000. |
+O | (B) R$ 24.889. |
+O | (C) R$ 20.400. |
+O | (D) R$ 22.000. |
+I | Você marcou C; gabarito E. Causa: chute. A base do IPI é uma soma de três parcelas: valor aduaneiro + II + encargos cambiais. São 200.000 + 20.000 + 4.000 = 224.000; com 10%, R$ 22.400. **(C)** somou os encargos e deixou o II de fora: 204.000 × 10%. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1550`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
+
+T | 16/12 10:01 · receita de exportação é imune à COFINS; só o IE pode incidir |
+MCQ | Uma indústria exporta diretamente máquinas de sua fabricação. Quanto aos tributos sobre essa operação e a receita dela, é correto afirmar que |
+A | (B) o IE pode incidir, e a COFINS não. |
+O | (A) a COFINS incide, e o IPI não. |
+O | (C) o ICMS incide, e o IE não. |
+O | (D) o IBS e a CBS incidem, e o ICMS não. |
+O | (E) o IE e a COFINS são afastados por imunidade. |
+I | Você marcou A; gabarito B. O país não exporta tributo: na saída, só o Imposto de Exportação pode incidir. As contribuições sociais sobre a receita de exportação são imunes, e a COFINS é uma delas. **(A)** acerta o IPI e esquece que a imunidade também alcança a COFINS. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:743`. [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] |

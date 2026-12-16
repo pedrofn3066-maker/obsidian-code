@@ -8,6 +8,29 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/12
+
+> [!question]- 16/12/2026 · P2 - Legislação Aduaneira · o próprio II entra na base do IPI (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Base do IPI na importação = valor aduaneiro + ==II== + encargos cambiais. Calcule o II antes e some-o à base. O IPI não entra na própria base.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] — `MATERIAS/P2 - Legislação Aduaneira.md:1550`
+
+> [!question]- 16/12/2026 · P2 - Legislação Aduaneira · receita de exportação é imune à COFINS; só o IE pode incidir (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Na exportação só pode incidir o ==IE==. IPI, ICMS, IBS, CBS e as contribuições sociais sobre a receita, como PIS e COFINS, são imunes. Se a alternativa cobra COFINS sobre receita de exportação, está errada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Na exportação | Situação |
+> > | --- | --- |
+> > | IE | pode incidir |
+> > | IPI, ICMS, IBS, CBS e IS | imunes |
+> > | Contribuições sociais e CIDE sobre a receita | imunes |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] — `MATERIAS/P2 - Legislação Aduaneira.md:743`
+
 ### 15/12
 
 > [!question]- 15/12/2026 · P2 - Legislação Aduaneira · a comunicação da busca pode ser verbal (análise enxuta do lote P1 da /slot S2)

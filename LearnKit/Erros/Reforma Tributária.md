@@ -1,6 +1,6 @@
 # Erros · Reforma Tributária
 
-Gerado por `python3 PY/learnkit-erros.py` em 15/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-514598742
 T | 21/09 16:59 · Regras gerais do PAT do IBS |
@@ -138,3 +138,12 @@ O | (B) o IPVA dos exercícios seguintes ao registro compete a Minas Gerais, Est
 O | (C) o IBS será cobrado em 2027 à alíquota estadual de 0,1%, e a CBS, à alíquota de 0,9%. |
 O | (E) a alíquota máxima do ITCMD é fixada por lei complementar aprovada pelo Congresso Nacional. |
 I | Você marcou C; gabarito D. 2026 é o ano de teste: IBS de 0,1% e CBS de 0,9%. Em 2027 e 2028, o IBS se divide em 0,05% estadual + 0,05% municipal, e a CBS é cobrada com redução de 0,1 ponto percentual. **(C)** leva as alíquotas de 2026 para 2027. Fonte: `MATERIAS/P2 - Reforma Tributária.md:4764`, `:4766` e `:4825`. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |
+
+T | 16/12 10:01 · em 2027 e 2028 a CBS cai 0,1 ponto percentual |
+MCQ | Em 2028, a sociedade empresária Gama realiza operação sujeita ao IBS e à CBS, com base de cálculo de R$ 100.000. Suponha que a alíquota de referência da CBS seja de 9%. Nesse contexto hipotético, é correto afirmar que serão devidos |
+A | (C) IBS de R$ 50 ao Estado e R$ 50 ao Município, e CBS de R$ 8.900. |
+O | (A) IBS de R$ 100, todo estadual, e CBS de R$ 900. |
+O | (B) IBS de R$ 50 ao Estado e R$ 50 ao Município, e CBS de R$ 9.000. |
+O | (D) IBS de R$ 100 ao Estado e R$ 100 ao Município, e CBS de R$ 8.900. |
+O | (E) IBS de R$ 100, todo estadual, e CBS de R$ 8.900. |
+I | Você marcou B; gabarito C. Em 2027 e 2028, o IBS soma 0,1% (metade estadual, metade municipal) e a CBS cede o mesmo 0,1 ponto. Com 9%, a CBS vai a 8,9%: R$ 8.900. **(B)** acerta a divisão do IBS, mas cobra a CBS cheia. Fonte: `MATERIAS/P2 - Reforma Tributária.md:4766` e `:4825`. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |

@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P4"
-situacao: ainda errando
-volta_em: 2026-12-16
+situacao: acertou depois
+volta_em: 2026-12-18
 erros_heading: 8
 ---
 # Mesa de Assembleia é legitimada especial e precisa de pertinência temática, mesmo contra lei federal

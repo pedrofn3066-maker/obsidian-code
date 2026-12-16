@@ -46,6 +46,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/12
+
+> [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 16/12 10:01 · Reforma Tributária · Treino de transição do IBS e da CBS pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — em 2027 e 2028 a CBS cai 0,1 ponto percentual
+> > Em 2028, a sociedade empresária Gama realiza operação sujeita ao IBS e à CBS, com base de cálculo de R$ 100.000. Suponha que a alíquota de referência da CBS seja de 9%. Nesse contexto hipotético, é correto afirmar que serão devidos
+> >
+> > (A) IBS de R$ 100, todo estadual, e CBS de R$ 900.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">IBS de R$ 50 ao Estado e R$ 50 ao Município, e CBS de R$ 9.000.</mark>
+> > (C) <mark style="background:#affad1">IBS de R$ 50 ao Estado e R$ 50 ao Município, e CBS de R$ 8.900.</mark>
+> > (D) IBS de R$ 100 ao Estado e R$ 100 ao Município, e CBS de R$ 8.900.
+> > (E) IBS de R$ 100, todo estadual, e CBS de R$ 8.900.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Em <span class="g-prazo">2027 e 2028</span>, o IBS soma 0,1% (metade estadual, metade municipal) e a CBS ==cede o mesmo 0,1 ponto==. Com 9%, a CBS vai a <span class="g-num">8,9%</span>: R$ 8.900.
+> > > **(B)** acerta a divisão do IBS, mas cobra a CBS cheia.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A divisão do IBS já fixou; o que faltou foi a redução da CBS. Terceiro erro no ponto (14/12, 15/12 e 16/12).
+> >
+> > > [!tip] 💡 Macete
+> > > O que o IBS ganha, a CBS perde: 0,1.
+> >
+> > > [!quote]- 📜 Texto literal — ADCT, art. 127
+> > > Em 2027 e 2028, o IBS será cobrado à alíquota estadual de 0,05% e à alíquota municipal de 0,05%. Parágrafo único. No período referido no caput, a alíquota da CBS será reduzida em 0,1 ponto percentual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:4766` e `:4825`
+
 ### 15/12
 
 > [!calendar]- 📅 15/12/2026 (1 dúvida · clique para expandir)

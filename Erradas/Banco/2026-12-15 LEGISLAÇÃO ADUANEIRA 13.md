@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-16
+situacao: acertou depois
+volta_em: 2026-12-18
 erros_heading: 3
 ---
 # documentos são guardados pelo prazo decadencial

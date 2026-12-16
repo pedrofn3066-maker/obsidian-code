@@ -37,6 +37,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/12
+
+> [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 16/12 10:01 · Direito Administrativo · Treino de extinção do ato administrativo pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — caducidade vem da lei nova; cassação vem da falta do beneficiário
+> > No Município Alfa ocorreram três situações: (1) uma lei nova proibiu quiosques na orla, onde Rui mantinha o seu com permissão de uso; (2) um restaurante licenciado deixou de cumprir as normas de segurança exigidas; (3) um servidor nomeado para cargo em comissão foi exonerado. Os atos de permissão, licença e nomeação foram extintos, respectivamente, por
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">cassação, caducidade e contraposição.</mark>
+> > (B) <mark style="background:#affad1">caducidade, cassação e contraposição.</mark>
+> > (C) revogação, cassação e anulação.
+> > (D) caducidade, anulação e revogação.
+> > (E) revogação, caducidade e contraposição.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Pergunte **quem causou** o fim do ato. Foi a lei, que mudou e proibiu a situação: ==caducidade==. Foi o beneficiário, que <span class="g-cond">descumpriu as condições</span>: ==cassação==, com caráter de sanção.
+> > > **(A)** inverte as duas: Rui não descumpriu nada, e nenhuma lei nova atingiu o restaurante.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Causa | Extinção |
+> > > | --- | --- |
+> > > | Lei nova proíbe | caducidade |
+> > > | Beneficiário descumpre | cassação |
+> > > | Novo ato de efeito oposto | contraposição |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: em 15/12 a caducidade foi trocada por revogação; agora, por cassação.
+> >
+> > > [!tip] 💡 Macete
+> > > CaSSação = Sanção ao beneficiário.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:1557` a `:1559`
+
 ### 15/12
 
 > [!calendar]- 📅 15/12/2026 (1 dúvida · clique para expandir)

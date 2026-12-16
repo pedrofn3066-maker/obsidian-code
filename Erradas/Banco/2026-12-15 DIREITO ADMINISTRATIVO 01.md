@@ -19,8 +19,8 @@ causa: ""
 nivel: "intermediário"
 lote: "R1"
 situacao: ainda errando
-volta_em: 2026-12-16
-erros_heading: 1
+volta_em: 2026-12-17
+erros_heading: 2
 ---
 # lei nova que proíbe a situação é caducidade, não revogação
 

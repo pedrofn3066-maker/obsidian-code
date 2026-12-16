@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-16
+volta_em: 2026-12-17
 erros_heading: 1
 ---
 # o RA não introduz normas primárias

@@ -17,6 +17,22 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 16/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** caducidade vem da lei nova; cassação vem da falta do beneficiário (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** em 2027 e 2028 a CBS cai 0,1 ponto percentual (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** o próprio II entra na base do IPI (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** receita de exportação é imune à COFINS; só o IE pode incidir (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** 30/6 não é prazo fatal; a vedação só vem 5 anos depois (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+
 > [!calendar]- 📅 15/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
 >   * **Assunto:** Mesa de Assembleia é legitimada especial (lote R1 da /revisao S1).

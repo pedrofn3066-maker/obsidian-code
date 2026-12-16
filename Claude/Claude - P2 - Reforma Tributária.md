@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/12
+
+> [!question]- 16/12/2026 · P2 - Reforma Tributária · em 2027 e 2028 a CBS cai 0,1 ponto percentual (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Em 2027 e 2028, o IBS é 0,05% estadual + 0,05% municipal, e a CBS é ==reduzida em 0,1 ponto percentual==. A conta se compensa: o 0,1% que o IBS cobra sai da CBS. Alíquota de 9% vira 8,9%.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] — `MATERIAS/P2 - Reforma Tributária.md:4766` e `:4825`
+
 ### 15/12
 
 > [!question]- 15/12/2026 · P2 - Reforma Tributária · 0,1% e 0,9% é 2026; em 2027 e 2028 o IBS é 0,05% + 0,05% (análise enxuta do lote R2 da /revisao)

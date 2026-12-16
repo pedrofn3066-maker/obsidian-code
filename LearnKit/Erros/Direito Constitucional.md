@@ -1,6 +1,6 @@
 # Erros · Direito Constitucional
 
-Gerado por `python3 PY/learnkit-erros.py` em 15/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-930092051
 T | 23/10 · Mutação constitucional |
@@ -191,30 +191,6 @@ O | (D) só por concurso, porque implica nomeação para cargo efetivo. |
 O | (E) só com vínculo efetivo anterior, porque a chefia é privativa de titular de cargo efetivo. |
 I | Você marcou A; gabarito B. Chefia, direção e assessoramento são o único destino de cargos em comissão e funções de confiança (art. 37, V). Por isso a chefia se remunera pelo cargo em comissão que tenha essa atribuição em lei. A A erra no fim: chefiar não cria um segundo vínculo acumulável, nem permite somar tetos separados. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1736` e `:1749` (CF, art. 37, V). [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]] |
 
-^learnkit-827817455
-T | 11/12 19:29 · Governador precisa de pertinência temática |
-MCQ | Sobre quem pode propor ADI no STF, analise as afirmativas:
-I. O Procurador-Geral de Justiça do Estado pode propor ADI no STF contra lei estadual, porque chefia o Ministério Público local.
-II. O Conselho Federal da OAB é legitimado universal e não precisa demonstrar pertinência temática.
-III. O Governador de Estado precisa demonstrar pertinência temática.
-Está **correto** apenas o que se afirma em: |
-A | (D) II e III. |
-O | (A) I. |
-O | (B) II. |
-O | (C) I e II. |
-O | (E) I, II e III. |
-I | Você marcou B; gabarito D. O art. 103 tem dois grupos. Universais (sem pertinência): Presidente, Mesas do Senado e da Câmara, PGR, Conselho Federal da OAB, partido com representação no Congresso. Especiais (com pertinência temática): Mesa de Assembleia, Governador e confederação sindical ou entidade de classe nacional. A III está certa; **(B)** descartou-a. A I está errada: o PGJ não está no rol. Fonte: `MATERIAS/P1 - Direito Constitucional.md:4430-4431` · CF, art. 103, I a IX (Planalto). [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
-
-^learnkit-198130977
-T | 14/12 19:44 · Mesa de Assembleia é legitimada especial e precisa de pertinência temática, mesmo contra lei federal |
-MCQ | A Mesa da Assembleia Legislativa do Estado Alfa ajuíza ADI contra lei federal que regula só o transporte aéreo internacional, sem reflexo no Estado. É correto afirmar que |
-A | (E) a Mesa é legitimada especial e precisa demonstrar pertinência temática, que falta no caso. |
-O | (A) a Mesa tem legitimidade universal, e a ADI deve ser conhecida. |
-O | (B) só a Mesa do Senado ou da Câmara poderia propor ADI contra lei federal. |
-O | (C) a ADI não cabe contra lei federal. |
-O | (D) a Mesa precisaria de autorização do Governador. |
-I | Você marcou B; gabarito E. Causa: chute. A Mesa de Assembleia **pode** atacar lei federal: o filtro não é a esfera da lei, é a pertinência temática. **(B)** inventa uma reserva às Mesas do Congresso. Sem reflexo no Estado, falta a pertinência e a ADI não é conhecida. Fonte: `MATERIAS/P1 - Direito Constitucional.md:5902` · CF, art. 103, IV. [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
-
 ^learnkit-501352651
 T | 14/12 19:44 · Governador é legitimado (especial) para ADC; ADC só de lei federal e exige controvérsia judicial relevante |
 MCQ | Após uma única sentença afastar a Lei Estadual ZZ por inconstitucionalidade, o Governador quer ajuizar ADC no STF. A assessoria diz: (I) a ADC não pode ter por objeto ato normativo estadual; (II) o Governador nunca tem legitimidade para essa ação; (III) não há controvérsia judicial relevante. A assessoria está |
@@ -224,12 +200,3 @@ O | (B) certa apenas no argumento (I). |
 O | (C) certa apenas no argumento (III). |
 O | (D) certa em todos os argumentos. |
 I | Você marcou B; gabarito E. (I) certo: ADC só alcança lei federal. (II) errado: o Governador está no rol do art. 103 (legitimado especial). (III) certo: uma sentença isolada não é controvérsia judicial relevante, requisito próprio da ADC. Você deixou passar o (III). Fonte: `MATERIAS/P1 - Direito Constitucional.md:5910` · CF, art. 103; FGV TJ-AL 2017 (#59267523). [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
-
-T | 15/12 09:37 · Mesa de Assembleia é legitimada especial |
-MCQ | Juízes de vários Estados vêm proferindo decisões conflitantes sobre a validade de uma lei federal que impõe deveres aos Estados. A Mesa da Assembleia Legislativa do Estado Beta quer que o STF declare a lei constitucional, com efeitos gerais. Nesse contexto hipotético, é **correto** afirmar que a Mesa |
-A | (C) pode propor ADC, desde que demonstre a pertinência temática. |
-O | (A) não pode propor ADC, reservada ao Presidente da República, às Mesas do Congresso e ao Procurador-Geral da República. |
-O | (B) pode propor ADC, sem demonstrar pertinência temática, por ser legitimada universal. |
-O | (D) não pode propor ADC, porque essa ação só tem por objeto lei estadual. |
-O | (E) pode propor ADC, ação que dispensa a demonstração de controvérsia judicial relevante. |
-I | Você marcou B; gabarito C. Quem representa interesse **local ou de categoria** precisa mostrar que a norma o afeta: é a pertinência temática. A Mesa de Assembleia pode propor ADC, mas é legitimada especial. **(B)** acerta a legitimidade e erra o grupo: universais são as Mesas do Senado e da Câmara dos Deputados. Fonte: `MATERIAS/P1 - Direito Constitucional.md:5894` e `:5902`. [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |

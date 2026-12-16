@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-16
+volta_em: 2026-12-17
 erros_heading: 1
 ---
 # S.A. aberta é Expressa, sem limite

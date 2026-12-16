@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/12
+
+> [!question]- 16/12/2026 · P1 - Direito Administrativo · caducidade vem da lei nova; cassação vem da falta do beneficiário (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Lei nova que proíbe a situação gera ==caducidade==. Beneficiário que descumpre as condições sofre ==cassação==, que é sanção. Antes de olhar as alternativas, diga quem causou o fim do ato: a lei ou a pessoa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Causa | Extinção |
+> > | --- | --- |
+> > | Lei nova proíbe | caducidade |
+> > | Beneficiário descumpre | cassação |
+> > | Novo ato de efeito oposto | contraposição |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] — `MATERIAS/P1 - Direito Administrativo.md:1557` a `:1559`
+
 ### 15/12
 
 > [!question]- 15/12/2026 · P1 - Direito Administrativo · lei nova que proíbe a situação é caducidade, não revogação (análise enxuta do lote R1 da /revisao S1)

@@ -20,6 +20,44 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/12
+
+> [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 16/12 10:17 · Direito Previdenciário · Treino de cadastro do segurado especial pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — 30/6 não é prazo fatal; a vedação só vem 5 anos depois
+> > Marta, segurada especial, não fez a atualização anual do seu cadastro relativa ao ano de 2024. À luz da Lei nº 8.213/1991, é correto afirmar que Marta
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">perdeu, em 1º/7/2025, o direito de atualizar o cadastro quanto a 2024.</mark>
+> > (B) pode atualizar o cadastro quanto a 2024 somente até 31/12/2029.
+> > (C) pode atualizar o cadastro quanto a 2024 a qualquer tempo, com prova documental.
+> > (D) <mark style="background:#affad1">poderá, em 2031, computar 2024 se a comercialização e o recolhimento da contribuição tiverem ocorrido em época própria.</mark>
+> > (E) não poderá, em 2031, computar 2024 em nenhuma hipótese.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O cadastro tem <span class="g-cond">três fases</span>. Até <span class="g-prazo">30/6/2025</span>, Marta atualiza no prazo. De 1º/7/2025 a <span class="g-prazo">30/6/2030</span>, está atrasada, mas ==ainda pode atualizar==. Depois, a atualização é vedada, e 2024 só conta com ==comercialização e recolhimento em época própria==.
+> > > **(A)** trata o fim do prazo normal como perda do direito.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fase (ano-base 2024) | O que Marta pode fazer |
+> > > | --- | --- |
+> > > | até 30/6/2025 | atualizar no prazo |
+> > > | de 1º/7/2025 a 30/6/2030 | atualizar com atraso |
+> > > | depois de 30/6/2030 | não atualiza; conta só com comercialização e recolhimento em época própria |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: em 15/12 também marcou a vedação logo depois de 30/6. Os 5 anos contam de 30/6, não de 31/12.
+> >
+> > > [!tip] 💡 Macete
+> > > 30/6 atrasa; 30/6 + 5 anos fecha.
+> >
+> > > [!quote]- 📜 Texto literal — art. 38-A, §§ 5º e 6º, Lei 8.213/1991
+> > > § 5º É vedada a atualização de que trata o § 1º deste artigo após o prazo de 5 (cinco) anos, contado da data estabelecida no § 4º deste artigo. § 6º Decorrido o prazo de 5 (cinco) anos de que trata o § 5º deste artigo, o segurado especial só poderá computar o período de trabalho rural se efetuados em época própria a comercialização da produção e o recolhimento da contribuição prevista no art. 25 da Lei nº 8.212, de 24 de julho de 1991.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:1322`, `:1324` e `:1357` a `:1359`
+
 ### 15/12
 
 > [!calendar]- 📅 15/12/2026 (1 dúvida · clique para expandir)

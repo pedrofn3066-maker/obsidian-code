@@ -1,6 +1,6 @@
 # Erros · Direito Administrativo
 
-Gerado por `python3 PY/learnkit-erros.py` em 15/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-671232335
 T | 21/09 19:14 · Aplicação da lei (art. 3º) |
@@ -330,3 +330,12 @@ O | (C) revogação, pois o interesse público superveniente tornou a licença i
 O | (D) contraposição, pois foi editado ato com efeitos opostos aos da licença. |
 O | (E) anulação, pois a licença passou a contrariar a lei. |
 I | Você marcou C; gabarito A. Pergunte **por que** o ato morre. Aqui foi uma lei superveniente que proibiu a situação: caducidade. **(C)** troca a causa: revogação é juízo de conveniência e oportunidade da Administração, e licença é ato vinculado, que não se revoga. Fonte: `MATERIAS/P1 - Direito Administrativo.md:1557` e o rol dos atos que não se revogam, em *Revogação e convalidação*. [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] |
+
+T | 16/12 10:01 · caducidade vem da lei nova; cassação vem da falta do beneficiário |
+MCQ | No Município Alfa ocorreram três situações: (1) uma lei nova proibiu quiosques na orla, onde Rui mantinha o seu com permissão de uso; (2) um restaurante licenciado deixou de cumprir as normas de segurança exigidas; (3) um servidor nomeado para cargo em comissão foi exonerado. Os atos de permissão, licença e nomeação foram extintos, respectivamente, por |
+A | (B) caducidade, cassação e contraposição. |
+O | (A) cassação, caducidade e contraposição. |
+O | (C) revogação, cassação e anulação. |
+O | (D) caducidade, anulação e revogação. |
+O | (E) revogação, caducidade e contraposição. |
+I | Você marcou A; gabarito B. Causa: chute. Pergunte **quem causou** o fim do ato. Foi a lei, que mudou e proibiu a situação: caducidade. Foi o beneficiário, que descumpriu as condições: cassação, com caráter de sanção. **(A)** inverte as duas: Rui não descumpriu nada, e nenhuma lei nova atingiu o restaurante. Fonte: `MATERIAS/P1 - Direito Administrativo.md:1557` a `:1559`. [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] |

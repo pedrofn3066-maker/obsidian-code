@@ -18,6 +18,69 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/12
+
+> [!calendar]- 📅 16/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 16/12 10:01 · Legislação Aduaneira · Treino de base de cálculo do IPI na importação pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — o próprio II entra na base do IPI
+> > Uma importação tem valor aduaneiro de R$ 200.000, II de 10%, encargos cambiais de R$ 4.000 pagos pelo importador e IPI de 10%. O IPI devido no desembaraço é de
+> >
+> > (A) R$ 20.000.
+> > (B) R$ 24.889.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 20.400.</mark>
+> > (D) R$ 22.000.
+> > (E) <mark style="background:#affad1">R$ 22.400.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A base do IPI é uma soma de <span class="g-num">três parcelas</span>: valor aduaneiro + ==II== + encargos cambiais. São 200.000 + 20.000 + 4.000 = 224.000; com 10%, R$ 22.400.
+> > > **(C)** somou os encargos e deixou o II de fora: 204.000 × 10%.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: em 15/12 o II também ficou de fora da base do IPI.
+> >
+> > > [!tip] 💡 Macete
+> > > Calcule o II primeiro e já o some à base do IPI.
+> >
+> > > [!quote]- 📜 Texto literal — RA, art. 239, caput
+> > > A base de cálculo do imposto, na importação, é o valor que servir ou que serviria de base para cálculo do imposto de importação, por ocasião do despacho aduaneiro, acrescido do montante desse imposto e dos encargos cambiais efetivamente pagos pelo importador ou dele exigíveis
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1550`
+>
+> > [!question]- 16/12 10:01 · Legislação Aduaneira · Treino de tributação na exportação pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — receita de exportação é imune à COFINS; só o IE pode incidir
+> > Uma indústria exporta diretamente máquinas de sua fabricação. Quanto aos tributos sobre essa operação e a receita dela, é correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a COFINS incide, e o IPI não.</mark>
+> > (B) <mark style="background:#affad1">o IE pode incidir, e a COFINS não.</mark>
+> > (C) o ICMS incide, e o IE não.
+> > (D) o IBS e a CBS incidem, e o ICMS não.
+> > (E) o IE e a COFINS são afastados por imunidade.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O país não exporta tributo: na saída, só o ==Imposto de Exportação== pode incidir. As contribuições sociais sobre a <span class="g-cond">receita de exportação</span> são ==imunes==, e a COFINS é uma delas.
+> > > **(A)** acerta o IPI e esquece que a imunidade também alcança a COFINS.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Na exportação | Situação |
+> > > | --- | --- |
+> > > | IE | pode incidir |
+> > > | IPI, ICMS, IBS, CBS e IS | imunes |
+> > > | Contribuições sociais e CIDE sobre a receita | imunes |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: mesmo ponto errado em 15/12.
+> >
+> > > [!tip] 💡 Macete
+> > > Na exportação, só o imposto que tem exportação no nome.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:743`
+
 ### 15/12
 
 > [!calendar]- 📅 15/12/2026 (19 dúvidas · clique para expandir)

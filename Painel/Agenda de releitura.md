@@ -5,7 +5,7 @@ gerado-por: PY/agenda-releitura.py
 
 # Agenda de releitura
 
-Diz **quando** reler cada nota e **em que ordem**. Gerada por `PY/agenda-releitura.py` em 15/12/2026 09:38; **não edite à mão** (rode o script de novo).
+Diz **quando** reler cada nota e **em que ordem**. Gerada por `PY/agenda-releitura.py` em 16/12/2026 09:49; **não edite à mão** (rode o script de novo).
 
 - **Intervalo:** pelo acerto da nota nos últimos 30 dias (suavizado para a média do bloco, o mesmo número do [[Fechamento da semana]]), na escada única de `PY/espacamento.py`, a mesma do [[Plano do dia]] e da fila da `/aula`.
 - **Contagem:** a partir de `revisado:` no frontmatter (a última releitura de verdade). Nota sem `revisado` conta do **último treino** (/aula ou caderno), e a coluna Desde mostra isso.
@@ -13,38 +13,38 @@ Diz **quando** reler cada nota e **em que ordem**. Gerada por `PY/agenda-releitu
 
 | Nota | Bloco | Acerto (30d) | Reler a cada | Desde | Situação | Ganho do bloco |
 | --- | --- | --- | --- | --- | --- | --- |
-| [[P1 - Penal]] | Const./Adm./Civil/Penal | 69% (80q da nota) | 7d | 05/12 (treino) | vencida há 3d | 1,9 |
-| [[P2 - Matemática Financeira]] | Mat. Fin./Estat./RLM | 80% (15q da nota) | 15d | 29/11 (treino) | vencida há 1d | 1,3 |
-| [[P2 - CASP]] | Cont. Geral e Pública | 73% (139q da nota) | 7d | 24/09 (releitura) | vencida há 75d | 0,8 |
-| [[P1 - Direito Empresarial]] | Const./Adm./Civil/Penal | 70% (89q da nota) | 7d | 12/12 (treino) | em dia | 1,9 |
-| [[P1 - Estatística]] | Mat. Fin./Estat./RLM | 73% (80q da nota) | 7d | 14/12 (treino) | em dia | 1,3 |
+| [[P1 - Penal]] | Const./Adm./Civil/Penal | 69% (80q da nota) | 7d | 05/12 (treino) | vencida há 4d | 1,8 |
+| [[P2 - Matemática Financeira]] | Mat. Fin./Estat./RLM | 80% (15q da nota) | 15d | 29/11 (treino) | vencida há 2d | 1,3 |
+| [[P2 - CASP]] | Cont. Geral e Pública | 72% (116q da nota) | 7d | 24/09 (releitura) | vencida há 76d | 0,8 |
+| [[P1 - Direito Empresarial]] | Const./Adm./Civil/Penal | 69% (87q da nota) | 7d | 12/12 (treino) | em dia | 1,8 |
+| [[P2 - Legislação Aduaneira]] | Legislação Aduaneira | 64% (111q da nota) | 4d | 15/12 (treino) | em dia | 1,7 |
+| [[P1 - Estatística]] | Mat. Fin./Estat./RLM | 73% (77q da nota) | 7d | 14/12 (treino) | em dia | 1,3 |
 | [[P1 - Língua Inglesa]] | Língua Inglesa | 73% (38q da nota) | 7d | 14/12 (treino) | em dia | 0,8 |
-| [[P1 - Macro Economia]] | Economia | 73% (41q da nota) | 7d | 14/12 (treino) | em dia | 0,0 |
-| [[P2 - Comércio Internacional]] | Comércio Internacional | 70% (26q da nota) | 7d | 14/12 (treino) | em dia | 0,8 |
-| [[P2 - Direito Previdenciário]] | Direito Previdenciário | 74% (66q da nota) | 7d | 14/12 (treino) | em dia | 0,8 |
-| [[P2 - Estatística Aplicada]] | Mat. Fin./Estat./RLM | 73% (80q da nota) | 7d | 14/12 (treino) | em dia | 1,3 |
+| [[P1 - Macro Economia]] | Economia | 75% (38q da nota) | 7d | 14/12 (treino) | em dia | 0,0 |
+| [[P2 - Comércio Internacional]] | Comércio Internacional | 70% (26q da nota) | 7d | 14/12 (treino) | em dia | 0,9 |
+| [[P2 - Estatística Aplicada]] | Mat. Fin./Estat./RLM | 73% (77q da nota) | 7d | 14/12 (treino) | em dia | 1,3 |
 | [[P2 - Finanças Públicas]] | Finanças Públicas | 80% (78q da nota) | 15d | 06/12 (treino) | em dia | 0,3 |
-| [[P2 - Legislação Aduaneira]] | Legislação Aduaneira | 68% (64q da nota) | 7d | 14/12 (treino) | em dia | 1,3 |
-| [[P1 - Direito Administrativo]] | Const./Adm./Civil/Penal | 71% (92q da nota) | 7d | 15/12 (treino) | em dia | 1,9 |
+| [[P1 - Direito Administrativo]] | Const./Adm./Civil/Penal | 70% (87q da nota) | 7d | 15/12 (treino) | em dia | 1,8 |
+| [[P2 - Direito Previdenciário]] | Direito Previdenciário | 73% (67q da nota) | 7d | 15/12 (treino) | em dia | 0,8 |
 | [[P2 - Legislação Tributária Federal]] | Legislação Tributária Federal | 68% (203q da nota) | 7d | 15/12 (treino) | em dia | 1,2 |
-| [[P1 - Direito Civil]] | Const./Adm./Civil/Penal | 76% (36q da nota) | 15d | 10/12 (treino) | em dia | 1,9 |
-| [[P2 - Tecnologia da Informação]] | Fluência de Dados | 78% (124q da nota) | 15d | 10/12 (treino) | em dia | 0,4 |
+| [[P1 - Direito Civil]] | Const./Adm./Civil/Penal | 78% (32q da nota) | 15d | 10/12 (treino) | em dia | 1,8 |
+| [[P2 - Tecnologia da Informação]] | Fluência de Dados | 77% (118q da nota) | 15d | 10/12 (treino) | em dia | 0,4 |
 | [[P1 - Administração e Governança Pública]] | Adm. e Governança | 82% (média do bloco) | 15d | 13/12 (treino) | em dia | 0,5 |
 | [[P1 - Administração Geral]] | Adm. e Governança | 84% (16q da nota) | 15d | 13/12 (treino) | em dia | 0,5 |
-| [[P1 - Contabilidade Geral]] | Cont. Geral e Pública | 78% (67q da nota) | 15d | 13/12 (treino) | em dia | 0,8 |
-| [[P1 - Direito Financeiro]] | Direito Financeiro | 81% (69q da nota) | 15d | 13/12 (treino) | em dia | 0,0 |
+| [[P1 - Contabilidade Geral]] | Cont. Geral e Pública | 77% (65q da nota) | 15d | 13/12 (treino) | em dia | 0,8 |
 | [[P1 - Língua Portuguesa]] | Língua Portuguesa | 81% (61q da nota) | 15d | 13/12 (treino) | em dia | 0,5 |
 | [[P1 - Micro e Finanças Públicas]] | Finanças Públicas | 84% (26q da nota) | 15d | 13/12 (treino) | em dia | 0,3 |
 | [[P1 - Raciocínio Lógico]] | Mat. Fin./Estat./RLM | 78% (3q da nota) | 15d | 13/12 (treino) | em dia | 1,3 |
-| [[P2 - Contabilidade Avançada e de Custos]] | Cont. Avançada e de Custos | 76% (533q da nota) | 15d | 14/12 (treino) | em dia | 0,0 |
-| [[P2 - Fluência de Dados BD]] | Fluência de Dados | 84% (218q da nota) | 15d | 14/12 (treino) | em dia | 0,4 |
-| [[P2 - Fluência de Dados CD]] | Fluência de Dados | 84% (218q da nota) | 15d | 14/12 (treino) | em dia | 0,4 |
-| [[P2 - Fluência de Dados SGE-C]] | Fluência de Dados | 84% (218q da nota) | 15d | 14/12 (treino) | em dia | 0,4 |
-| [[P2 - Fluência de Dados SGE]] | Fluência de Dados | 84% (218q da nota) | 15d | 14/12 (treino) | em dia | 0,4 |
-| [[P1 - Direito Constitucional]] | Const./Adm./Civil/Penal | 79% (114q da nota) | 15d | 15/12 (treino) | em dia | 1,9 |
-| [[P1 - Auditoria]] | Auditoria | 86% (171q da nota) | 30d | 14/12 (treino) | em dia | 0,1 |
-| [[P2 - Direito Tributário]] | Direito Tributário | 86% (312q da nota) | 30d | 15/12 (treino) | em dia | 0,0 |
-| [[P2 - Reforma Tributária]] | Direito Tributário | 86% (321q da nota) | 30d | 15/12 (treino) | em dia | 0,0 |
+| [[P2 - Fluência de Dados BD]] | Fluência de Dados | 84% (216q da nota) | 15d | 14/12 (treino) | em dia | 0,4 |
+| [[P2 - Fluência de Dados CD]] | Fluência de Dados | 84% (216q da nota) | 15d | 14/12 (treino) | em dia | 0,4 |
+| [[P2 - Fluência de Dados SGE-C]] | Fluência de Dados | 84% (216q da nota) | 15d | 14/12 (treino) | em dia | 0,4 |
+| [[P2 - Fluência de Dados SGE]] | Fluência de Dados | 84% (216q da nota) | 15d | 14/12 (treino) | em dia | 0,4 |
+| [[P1 - Direito Constitucional]] | Const./Adm./Civil/Penal | 80% (111q da nota) | 15d | 15/12 (treino) | em dia | 1,8 |
+| [[P1 - Direito Financeiro]] | Direito Financeiro | 80% (65q da nota) | 15d | 15/12 (treino) | em dia | 0,0 |
+| [[P2 - Contabilidade Avançada e de Custos]] | Cont. Avançada e de Custos | 76% (523q da nota) | 15d | 15/12 (treino) | em dia | 0,0 |
+| [[P1 - Auditoria]] | Auditoria | 88% (158q da nota) | 30d | 14/12 (treino) | em dia | 0,0 |
+| [[P2 - Direito Tributário]] | Direito Tributário | 86% (304q da nota) | 30d | 15/12 (treino) | em dia | 0,0 |
+| [[P2 - Reforma Tributária]] | Direito Tributário | 86% (313q da nota) | 30d | 15/12 (treino) | em dia | 0,0 |
 
 ## A escada de intervalos
 

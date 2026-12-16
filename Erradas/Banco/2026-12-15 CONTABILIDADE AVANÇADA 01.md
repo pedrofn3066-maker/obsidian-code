@@ -19,7 +19,7 @@ causa: ""
 nivel: "intermediário"
 lote: "R2"
 situacao: ainda errando
-volta_em: 2026-12-16
+volta_em: 2026-12-17
 erros_heading: 2
 ---
 # taxa de mercado prevalece sobre a contratual favorecida

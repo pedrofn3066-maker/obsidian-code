@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
 volta_em: 2026-12-16
-erros_heading: 2
+erros_heading: 3
 ---
 # fato gerador é o desembaraço; a entrada é do II
 

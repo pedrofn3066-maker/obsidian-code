@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P5"
 situacao: dominado
 volta_em: 2026-12-07
-erros_heading: 4
+erros_heading: 5
 ---
 # 2026: IBS 0,1% estadual e CBS 0,9%
 

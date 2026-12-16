@@ -19,8 +19,8 @@ causa: ""
 nivel: "avançado"
 lote: "R2"
 situacao: ainda errando
-volta_em: 2026-12-16
-erros_heading: 4
+volta_em: 2026-12-17
+erros_heading: 5
 ---
 # 0,1% e 0,9% é 2026; em 2027 e 2028 o IBS é 0,05% + 0,05%
 
