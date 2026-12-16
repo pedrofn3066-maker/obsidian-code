@@ -8,7 +8,7 @@ assuntos:
 slot:
 total: 2
 acertos: 0
-tempo_min:
+tempo_min: 4
 erro_tipo: desconhecimento
 banca: FGV
 origem: aula

@@ -8,7 +8,7 @@ assuntos:
 slot:
 total: 1
 acertos: 0
-tempo_min:
+tempo_min: 2
 erro_tipo: desatencao
 banca: FGV
 origem: aula

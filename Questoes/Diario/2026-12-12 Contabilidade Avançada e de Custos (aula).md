@@ -21,7 +21,7 @@ assuntos:
 slot:
 total: 29
 acertos: 21
-tempo_min:
+tempo_min: 53
 erro_tipo: desconhecimento
 banca: FGV
 origem: aula

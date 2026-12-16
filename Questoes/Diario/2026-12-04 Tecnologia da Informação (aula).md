@@ -10,7 +10,7 @@ assuntos:
 slot:
 total: 28
 acertos: 22
-tempo_min:
+tempo_min: 25
 erro_tipo: desconhecimento
 banca: FCC
 origem: aula

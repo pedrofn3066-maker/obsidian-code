@@ -24,7 +24,7 @@ assuntos:
 slot:
 total: 31
 acertos: 15
-tempo_min:
+tempo_min: 4
 erro_tipo: desconhecimento
 banca: mista
 origem: aula

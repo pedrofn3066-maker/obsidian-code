@@ -12,7 +12,7 @@ assuntos:
 slot:
 total: 5
 acertos: 5
-tempo_min:
+tempo_min: 6
 erro_tipo:
 banca: FGV
 origem: aula

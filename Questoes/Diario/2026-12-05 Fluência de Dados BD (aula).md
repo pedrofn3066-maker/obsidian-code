@@ -8,7 +8,7 @@ assuntos:
 slot:
 total: 4
 acertos: 4
-tempo_min:
+tempo_min: 6
 erro_tipo:
 banca: FCC
 origem: aula

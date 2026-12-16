@@ -12,7 +12,7 @@ assuntos:
 slot:
 total: 13
 acertos: 11
-tempo_min:
+tempo_min: 4
 erro_tipo: desatencao
 banca: FCC
 origem: aula

@@ -14,7 +14,7 @@ assuntos:
 slot:
 total: 10
 acertos: 7
-tempo_min:
+tempo_min: 17
 erro_tipo: excecao
 banca: FGV
 origem: aula

@@ -481,7 +481,7 @@ def main():
     if seg_lote and linhas_log:
         por_item = max(1, round(seg_lote / len(linhas_log)))
         for ln in linhas_log:
-            ln[-1] = str(por_item)
+            ln[COLUNAS.index("Seg")] = str(por_item)
 
     # ---------- 2. log ----------
     log = VAULT / "Questoes" / "Aula" / f"{data_iso}.md"
