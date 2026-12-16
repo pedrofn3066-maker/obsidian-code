@@ -270,6 +270,15 @@ O | (C) separar custos de despesas; apropriar os custos indiretos; apropriar os 
 O | (E) apropriar os custos diretos e indiretos juntos; depois separar custos de despesas. |
 I | Você marcou B; gabarito D. A primeira pergunta da absorção é o que é custo e o que é despesa: só o custo vai para o produto, a despesa vai direto ao resultado. Depois vem o fácil, o custo direto (vai sem rateio), e por último o indireto, que precisa de rateio. A marcada (B) apropria diretos antes de separar: você estaria jogando no produto algo que talvez fosse despesa. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24). [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] |
 
+T | 29/11 11:34 · AAC reflexo também aumenta o investimento |
+MCQ | A Ponte S.A. comprou 30% da coligada Nordic AB (moeda funcional: coroa sueca) em 31/12/2024 por R$ 30.000.000. Lucro da Nordic em 2025, convertido: R$ 20.000.000. PL da Nordic em 31/12/2025, convertido: Capital 80.000.000; Reservas de Lucros 40.000.000; Ajustes acumulados de conversão 10.000.000; Total 130.000.000. Nas demonstrações de 2025, a Ponte S.A. deve apresentar |
+A | (A) investimento de R$ 39.000.000 no ativo, REP de R$ 6.000.000 na DRE e ajustes acumulados de conversão de R$ 3.000.000 no PL. |
+O | (B) investimento de R$ 36.000.000 no ativo e REP de R$ 6.000.000 na DRE, apenas. |
+O | (C) investimento de R$ 39.000.000 no ativo e REP de R$ 9.000.000 na DRE, apenas. |
+O | (D) investimento de R$ 36.000.000 no ativo, apenas. |
+O | (E) investimento de R$ 36.000.000 no ativo, REP de R$ 6.000.000 na DRE e ajustes acumulados de conversão de R$ 3.000.000 no PL. |
+I | Você marcou E; gabarito A. Causa: chute. Pelo MEP o investimento acompanha todo o PL da investida, não só o lucro. O lucro entra pela DRE (30% × 20 mi = 6 mi de REP); o ajuste de conversão entra pelo PL (30% × 10 mi = 3 mi em AAC), e os dois somam ao investimento: 30 + 6 + 3 = 39 mi = 30% × 130 mi. A (E) põe os 3 mi no PL da investidora mas esquece a contrapartida no ativo: 36 mi é só custo + REP. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5664 e :5677 (CPC 18, item 10) · :5089 (CPC 02). [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] |
+
 ^learnkit-450986948
 T | 29/11 15:22 · no direto aparecem recebimentos e pagamentos, não ajustes do lucro |
 MCQ | Wave Comércio S.A. (valores da FCC ISS Manaus 2026 Q83 multiplicados por 2). Clientes 860.000 → 1.180.000; estoques 300.000 → 414.000; imobilizado 0 → 690.000; fornecedores 280.000 → 867.000; IR a pagar 0 → 241.400. DRE: vendas líquidas 2.350.000; CMV (1.260.000); despesas comerciais (30.000); pessoal (240.000); depreciação (110.000); IR (241.400); LL 468.600. Pelo método direto, a DFC apresentará |
@@ -408,3 +417,12 @@ O | (C) R$ 540 mil e receita de R$ 32 mil. |
 O | (D) R$ 540 mil e despesa de R$ 48 mil. |
 O | (E) R$ 500 mil e efeito nulo. |
 I | Você marcou B; gabarito A. Saldo em dólar vai ao balanço pela taxa do fechamento: 100 mil × 5,40 = R$ 540 mil. A dívida subiu 40 (despesa) e o depósito subiu 20 mil × 0,40 = 8 (receita). Líquido: despesa de R$ 32 mil. **(B)** manteve a dívida pelo dólar da contratação e esqueceu a receita do depósito. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3598`. [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] |
+
+T | 16/12 17:08 · o AAC entra no investimento, mas não no resultado |
+MCQ | A companhia Alfa detém 40% da coligada Beta, sediada no exterior, e avalia o investimento pelo método da equivalência patrimonial. O saldo inicial do investimento era de R$ 400 mil. No exercício, Beta apurou lucro líquido de R$ 100 mil, ajuste acumulado de conversão credor de R$ 50 mil e dividendos declarados de R$ 30 mil. O saldo final do investimento e o resultado de equivalência patrimonial de Alfa são, respectivamente, |
+A | (E) R$ 448 mil e R$ 40 mil. |
+O | (A) R$ 460 mil e R$ 60 mil. |
+O | (B) R$ 448 mil e R$ 60 mil. |
+O | (C) R$ 460 mil e R$ 40 mil. |
+O | (D) R$ 428 mil e R$ 40 mil. |
+I | Você marcou B; gabarito E. Causa: chute. Resultado de equivalência é só a parte do lucro: 40% × 100 = 40. O ajuste de conversão (40% × 50 = 20) aumenta o investimento, mas vai direto ao PL. Saldo: 400 + 40 + 20 − 12 = 448. **(B)** acertou o saldo e somou os 20 do ajuste ao resultado. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6611`. [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] |

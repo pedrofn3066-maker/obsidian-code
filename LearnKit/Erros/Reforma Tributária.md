@@ -149,3 +149,12 @@ O | (B) IBS de R$ 50 ao Estado e R$ 50 ao Município, e CBS de R$ 9.000. |
 O | (D) IBS de R$ 100 ao Estado e R$ 100 ao Município, e CBS de R$ 8.900. |
 O | (E) IBS de R$ 100, todo estadual, e CBS de R$ 8.900. |
 I | Você marcou B; gabarito C. Em 2027 e 2028, o IBS soma 0,1% (metade estadual, metade municipal) e a CBS cede o mesmo 0,1 ponto. Com 9%, a CBS vai a 8,9%: R$ 8.900. **(B)** acerta a divisão do IBS, mas cobra a CBS cheia. Fonte: `MATERIAS/P2 - Reforma Tributária.md:4766` e `:4825`. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |
+
+T | 16/12 17:08 · é opção da empresa, sem autorização do Comitê Gestor |
+MCQ | Uma empresa optante pelo Simples Nacional quer apurar e recolher o IBS e a CBS pelo regime regular. De acordo com a LC 214/2025, essa empresa |
+A | (D) pode fazê-lo, por opção exercida nos termos da LC 123/2006. |
+O | (A) não pode fazê-lo, pois deve recolher todos os tributos pelo regime unificado. |
+O | (B) pode fazê-lo apenas em relação à CBS. |
+O | (C) pode fazê-lo, desde que haja autorização prévia do Comitê Gestor do IBS. |
+O | (E) já está sujeita ao regime regular, independentemente de opção. |
+I | Você marcou C; gabarito D. Causa: chute. O optante pelo Simples pode escolher apurar IBS e CBS pelo regime regular, e a opção é exercida nos termos da LC 123/2006 (LC 214/2025, art. 41, §§ 3º e 4º). **(C)** inventou uma autorização prévia que a lei não exige. Fonte: `MATERIAS/P2 - Reforma Tributária.md:2600`. [[P2 - Reforma Tributária#Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)]] |

@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "avançado"
 lote: "SM3"
-situacao: acertou depois
-volta_em: 2026-12-02
-erros_heading: 7
+situacao: ainda errando
+volta_em: 2026-12-17
+erros_heading: 8
 ---
 # AAC reflexo também aumenta o investimento
 

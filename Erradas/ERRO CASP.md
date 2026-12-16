@@ -37,6 +37,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/12
+
+> [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 16/12 17:08 · CASP · Treino de Balanço Orçamentário: saldo da dotação pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — desconta o empenhado, não o pago
+> > Um ente apresentou no exercício, em milhares de reais: dotação inicial 800; créditos adicionais abertos 100; despesas empenhadas 750; despesas liquidadas 600; despesas pagas 500. No Balanço Orçamentário, o saldo da dotação é de
+> >
+> > (A) 50.
+> > (B) 100.
+> > (C) <mark style="background:#affad1">150.</mark>
+> > (D) 300.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">400.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Saldo da dotação = ==dotação atualizada − despesas empenhadas==: (800 + 100) − 750 = ==150==. O empenho já reserva a dotação, mesmo que a despesa ainda não tenha sido paga.
+> > > **(E)** 400 é 900 − 500: descontou as despesas pagas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conta | Resultado | O que mede |
+> > > | --- | --- | --- |
+> > > | 900 − 750 | **150** | saldo da dotação |
+> > > | 750 − 600 | 150 | empenhado e não liquidado |
+> > > | 600 − 500 | 100 | liquidado e não pago |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: mesmo conceito errado em 27/11, 30/11 e 01/12. A banca oferece o saldo contra o liquidado (300) e contra o pago (400).
+> >
+> > > [!tip] 💡 Macete
+> > > Empenhou, gastou a dotação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]]
+> > > **Fonte:** `MATERIAS/P2 - CASP.md:3081`
+
 ### 12/12
 
 > [!calendar]- 📅 12/12/2026 (4 dúvidas · clique para expandir)

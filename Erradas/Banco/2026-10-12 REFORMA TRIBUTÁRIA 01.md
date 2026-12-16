@@ -19,8 +19,8 @@ causa: ""
 nivel: ""
 lote: "B13"
 situacao: ainda errando
-volta_em: 2026-10-13
-erros_heading: 1
+volta_em: 2026-12-17
+erros_heading: 2
 ---
 # a opção do Simples pelo regime regular é exercida nos termos da LC 123/2006 (art. 41, § 4º)
 

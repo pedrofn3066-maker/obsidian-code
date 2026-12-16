@@ -48,7 +48,7 @@ tags:
 
 ### 16/12
 
-> [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 16/12/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 16/12 10:01 · Reforma Tributária · Treino de transição do IBS e da CBS pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — em 2027 e 2028 a CBS cai 0,1 ponto percentual
 > > Em 2028, a sociedade empresária Gama realiza operação sujeita ao IBS e à CBS, com base de cálculo de R$ 100.000. Suponha que a alíquota de referência da CBS seja de 9%. Nesse contexto hipotético, é correto afirmar que serão devidos
 > >
@@ -76,6 +76,38 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]]
 > > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:4766` e `:4825`
+>
+> > [!question]- 16/12 17:08 · Reforma Tributária · Treino de Simples Nacional e opção pelo regime regular pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — é opção da empresa, sem autorização do Comitê Gestor
+> > Uma empresa optante pelo Simples Nacional quer apurar e recolher o IBS e a CBS pelo regime regular. De acordo com a LC 214/2025, essa empresa
+> >
+> > (A) não pode fazê-lo, pois deve recolher todos os tributos pelo regime unificado.
+> > (B) pode fazê-lo apenas em relação à CBS.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">pode fazê-lo, desde que haja autorização prévia do Comitê Gestor do IBS.</mark>
+> > (D) <mark style="background:#affad1">pode fazê-lo, por opção exercida nos termos da LC 123/2006.</mark>
+> > (E) já está sujeita ao regime regular, independentemente de opção.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O optante pelo Simples ==pode escolher== apurar IBS e CBS pelo regime regular, e a opção é exercida ==nos termos da LC 123/2006== (LC 214/2025, art. 41, §§ 3º e 4º).
+> > > **(C)** inventou uma autorização prévia que a lei não exige.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação da empresa | IBS e CBS |
+> > > | --- | --- |
+> > > | não optou pelo Simples nem pelo MEI | regime regular |
+> > > | optou pelo Simples | regras do Simples |
+> > > | optou pelo Simples e escolheu o regime regular para IBS e CBS | regime regular |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar opção do contribuinte por autorização do Fisco.
+> >
+> > > [!tip] 💡 Macete
+> > > Opção é da empresa; não se pede licença.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:2600`
 
 ### 15/12
 

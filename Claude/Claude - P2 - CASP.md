@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/12
+
+> [!question]- 16/12/2026 · P2 - CASP · desconta o empenhado, não o pago (análise enxuta do lote R8 da /revisao)
+> **Explicação do Tutor:**
+> Saldo da dotação é ==dotação atualizada menos empenhada==: 900 − 750 = 150. O pago mede caixa; quem consome a dotação é o empenho.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conta | Resultado | O que mede |
+> > | --- | --- | --- |
+> > | 900 − 750 | **150** | saldo da dotação |
+> > | 750 − 600 | 150 | empenhado e não liquidado |
+> > | 600 − 500 | 100 | liquidado e não pago |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - CASP#- Balanço Orçamentário]] — `MATERIAS/P2 - CASP.md:3081`
+
 ### 12/12
 
 > [!question]- 12/12/2026 · P2 - CASP · VPA nasce no lançamento; receita orçamentária na arrecadação (análise enxuta do lote P3 da /slot S3)

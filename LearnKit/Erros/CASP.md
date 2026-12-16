@@ -61,6 +61,15 @@ O | (D) É revertida pela simples passagem do tempo, porque o valor presente do 
 O | (E) É reconhecida diretamente no patrimônio líquido, sem passar pelo resultado. |
 I | Você marcou C; gabarito B. Causa: chute. No setor público a perda pode ser revertida, mas só se houve mudança nas estimativas desde a última perda; a reversão é VPA e tem teto: o valor contábil que existiria, líquido de depreciação, sem a perda. **(C)** nega a reversão. A passagem do tempo sozinha não reverte (D), e a perda não substitui a depreciação (A): esta continua, recalculada sobre o valor revisado. Fonte: `MATERIAS/P2 - CASP.md:907-908` · caderno CASP Bloco III, Q15 (formato). [[P2 - CASP#Reversão]] |
 
+T | 27/11 05:46 · saldo da dotação = dotação atualizada − empenhada |
+MCQ | No Balanço Orçamentário (MCASP), o Saldo da Dotação corresponde a: |
+A | (B) dotação atualizada menos despesas empenhadas. |
+O | (A) dotação inicial menos despesas empenhadas. |
+O | (C) dotação atualizada menos despesas liquidadas. |
+O | (D) dotação atualizada menos despesas pagas. |
+O | (E) receitas realizadas menos previsão atualizada. |
+I | Você marcou E; gabarito B. Causa: chute. O Saldo da Dotação é a dotação ainda não empenhada: dotação atualizada (f) menos despesas empenhadas (g). Usa o empenho porque, no orçamento, despesa executada é a empenhada. A E é o saldo do lado da receita (realizada − previsão atualizada), outra coluna do mesmo quadro. Fonte: MATERIAS/P2 - CASP.md:2390 e 2403 (MCASP 11ª ed., PDF pp. 559–560 e 562). [[P2 - CASP#- Balanço Orçamentário]] |
+
 ^learnkit-617735606
 T | 28/11 18:37 · absorção integral compara objeto final; baixa maturidade usa custeio direto |
 MCQ | Quanto aos métodos de custeio, a NBC TSP 34 **recomenda** a |
@@ -124,6 +133,24 @@ O | (D) investimento, investimento, financiamento e financiamento. |
 O | (E) operacional, operacional, investimento e operacional. |
 I | Você marcou C; gabarito A. Causa: chute. No setor público, transferências recebidas entram nas atividades operacionais, ao lado de impostos, taxas e concessões: são a receita do dia a dia do ente, não dinheiro emprestado. Financiamento é só tomar ou amortizar empréstimo (e o arrendamento financeiro). No pagamento do empréstimo, os juros vão para operacional e o principal, para financiamento. A (C) tratou a transferência como financiamento. Fonte: MATERIAS/P2 - CASP.md:2677 e 2683. [[P2 - CASP#- DFC]] |
 
+T | 30/11 19:14 · saldo da dotação = dotação atualizada menos empenhadas; refinanciamento separado na LOA |
+MCQ | Sobre as regras orçamentárias da **Lei de Responsabilidade Fiscal** e a apuração de saldos no **Balanço Orçamentário (MCASP)**, assinale a alternativa **correta**. |
+A | (C) Na LRF, o refinanciamento da dívida pública deve constar separadamente na lei orçamentária anual e nas leis de créditos adicionais. |
+O | (A) Na LRF, a receita corrente líquida é apurada somando as receitas arrecadadas no mês em referência e nos doze anteriores, incluídas as duplicidades. |
+O | (B) No Quadro Principal do Balanço Orçamentário, o saldo da dotação é calculado pela diferença entre a dotação atualizada e as despesas pagas no exercício. |
+O | (D) No Balanço Orçamentário, o superávit financeiro de exercícios anteriores usado em créditos adicionais integra a receita orçamentária e o cálculo do resultado orçamentário. |
+O | (E) No Quadro Principal do Balanço Orçamentário, a coluna de despesas pagas engloba os pagamentos de restos a pagar processados e não processados do exercício anterior. |
+I | Você marcou B; gabarito C. No Balanço Orçamentário, o saldo da dotação (coluna j) é a **dotação atualizada menos as despesas empenhadas** (f − g), e não menos as despesas pagas (como afirmou a **(B)** — o que já está empenhado comprometeu a dotação). O gabarito **(C)** reproduz o art. 5º, § 2º, da LRF: o refinanciamento da dívida deve constar separadamente na LOA e nos créditos adicionais. Fonte: `MATERIAS/P2 - CASP.md:2410, 2423` · `MATERIAS/P1 - Direito Financeiro.md:1333`. [[P2 - CASP#- Balanço Orçamentário]] |
+
+T | 01/12 05:17 · saldo da dotação |
+MCQ | No Balanço Orçamentário de um ente, a dotação inicial de determinado programa era de R$ 800.000; no exercício, foram abertos créditos adicionais de R$ 200.000 e anulados R$ 50.000; as despesas empenhadas somaram R$ 700.000. O saldo da dotação do programa é de |
+A | (E) R$ 250.000. |
+O | (A) R$ 50.000. |
+O | (B) R$ 100.000. |
+O | (C) R$ 300.000. |
+O | (D) R$ 200.000. |
+I | Você marcou A; gabarito E. Causa: chute. **Sim, o crédito adicional entra.** O saldo da dotação é a dotação atualizada menos as despesas empenhadas, e a dotação atualizada é a inicial mais os créditos adicionais abertos ou reabertos e as atualizações monetárias, **menos** as anulações e cancelamentos. Conta: 800 + 200 − 50 = 950; 950 − 700 = **250**. A **(A)** somou apenas as anulações. Fonte: `MATERIAS/P2 - CASP.md:2410`, `:2419` e `:2423` · MCASP 11ª ed., PDF pp. 559-560, 562. [[P2 - CASP#- Balanço Orçamentário]] |
+
 ^learnkit-832812746
 T | 08/12 16:24 · banco e agência de risco não são usuários primários |
 MCQ | A prestação de contas do Estado Épsilon recebe pedidos de:
@@ -147,3 +174,12 @@ O | (B) ativo permanente os bens móveis destinados à manutenção das atividad
 O | (D) ativo financeiro o caixa e os bancos de livre movimentação. |
 O | (E) passivo circulante as dívidas cujo pagamento independe de autorização orçamentária. |
 I | Você marcou D; gabarito C. Causa: desatenção. O Quadro Principal segue a NBC TSP 11: circulante × não circulante. Ativo financeiro, ativo permanente e a dependência de autorização são da **Lei 4.320**, que vai para o quadro dos ativos e passivos financeiros e permanentes. **(D)** é verdade na Lei 4.320, mas não é a linguagem do Quadro Principal; **(C)** usa o critério de circulante (realização em até 12 meses) para o ativo mantido para venda. Fonte: `MATERIAS/P2 - CASP.md:2889` e `:2861` · caderno 108125502:Q6 (FCC TRF-4 2025). [[P2 - CASP#A estrutura da Lei 4.320/64 — financeiro × permanente]] |
+
+T | 16/12 17:08 · desconta o empenhado, não o pago |
+MCQ | Um ente apresentou no exercício, em milhares de reais: dotação inicial 800; créditos adicionais abertos 100; despesas empenhadas 750; despesas liquidadas 600; despesas pagas 500. No Balanço Orçamentário, o saldo da dotação é de |
+A | (C) 150. |
+O | (A) 50. |
+O | (B) 100. |
+O | (D) 300. |
+O | (E) 400. |
+I | Você marcou E; gabarito C. Saldo da dotação = dotação atualizada − despesas empenhadas: (800 + 100) − 750 = 150. O empenho já reserva a dotação, mesmo que a despesa ainda não tenha sido paga. **(E)** 400 é 900 − 500: descontou as despesas pagas. Fonte: `MATERIAS/P2 - CASP.md:3081`. [[P2 - CASP#- Balanço Orçamentário]] |

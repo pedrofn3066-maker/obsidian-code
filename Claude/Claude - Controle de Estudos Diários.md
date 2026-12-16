@@ -24,6 +24,8 @@ tags:
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** em 2027 e 2028 a CBS cai 0,1 ponto percentual (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** é opção da empresa, sem autorização do Comitê Gestor (lote R8 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
 >   * **Assunto:** o próprio II entra na base do IPI (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
@@ -86,6 +88,11 @@ tags:
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** a dívida vai ao balanço pelo dólar do fechamento, e o depósito em dólar gera receita (lote R7 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** o AAC entra no investimento, mas não no resultado (lote R8 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** desconta o empenhado, não o pago (lote R8 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
 
 > [!calendar]- 📅 15/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]

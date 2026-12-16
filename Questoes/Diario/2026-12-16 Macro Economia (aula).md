@@ -5,10 +5,11 @@ materia: "Macro Economia"
 bloco: "Economia"
 assuntos:
   - "- Balanço de Pagamentos;"
+  - "- Oferta e Demanda Agregada."
 slot:
-total: 1
-acertos: 0
-tempo_min: 1
+total: 2
+acertos: 1
+tempo_min: 3
 erro_tipo:
 banca: FGV
 origem: aula

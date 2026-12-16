@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "P3"
 situacao: ainda errando
 volta_em: 2026-11-24
-erros_heading: 7
+erros_heading: 8
 ---
 # controlada reconhece todo o prejuízo, com provisão
 

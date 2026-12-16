@@ -17,6 +17,20 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] — `MATERIAS/P2 - Reforma Tributária.md:4766` e `:4825`
 
+> [!question]- 16/12/2026 · P2 - Reforma Tributária · é opção da empresa, sem autorização do Comitê Gestor (análise enxuta do lote R8 da /revisao)
+> **Explicação do Tutor:**
+> A empresa do Simples ==pode optar== por apurar IBS e CBS no regime regular, nos termos da LC 123/2006. Não há autorização prévia do Comitê Gestor.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação da empresa | IBS e CBS |
+> > | --- | --- |
+> > | não optou pelo Simples nem pelo MEI | regime regular |
+> > | optou pelo Simples | regras do Simples |
+> > | optou pelo Simples e escolheu o regime regular para IBS e CBS | regime regular |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)]] — `MATERIAS/P2 - Reforma Tributária.md:2600`
+
 ### 15/12
 
 > [!question]- 15/12/2026 · P2 - Reforma Tributária · 0,1% e 0,9% é 2026; em 2027 e 2028 o IBS é 0,05% + 0,05% (análise enxuta do lote R2 da /revisao)

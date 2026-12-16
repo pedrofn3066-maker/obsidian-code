@@ -2597,7 +2597,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 ## Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)
 - [ ] status [dom:: 1] [peso:: 3]
 
-- ⚠️ **§3º (IMPORTANTE):** os optantes pelo **Simples Nacional podem apurar e recolher IBS e CBS pelo regime regular**, na forma da LC 123/2006 (§4º). *(Resumo LC 214 Tít. I, p. 55)*
+- ⚠️ **§3º (IMPORTANTE):** os optantes pelo **<mark style="background:rgba(255,0,0,0.25)">Simples Nacional podem apurar e recolher IBS e CBS pelo regime regular</mark>**, na forma da LC 123/2006 (§4º). *(Resumo LC 214 Tít. I, p. 55)*
 - **§5º:** é <mark>vedado</mark> ao contribuinte do Simples (ou que venha a optar por ele) **retirar-se do regime regular** se recebeu **ressarcimento** de créditos no ano-calendário corrente ou no anterior. §6º: a mesma vedação vale para as demais hipóteses de **opção facultativa** pelo regime regular. *(Resumo LC 214 Tít. I, p. 55–56)*
 
 

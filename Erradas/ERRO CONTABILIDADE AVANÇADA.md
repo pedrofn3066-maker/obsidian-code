@@ -34,7 +34,7 @@ tags:
 
 ### 16/12
 
-> [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 16/12/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 16/12 16:50 · Contabilidade Avançada · Treino de variação cambial de ativo e passivo em dólar pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — a dívida vai ao balanço pelo dólar do fechamento, e o depósito em dólar gera receita
 > > Em 1º de dezembro, com o dólar a R$ 5,00, uma empresa tomou um empréstimo de US$ 100 mil. Na mesma data, depositou US$ 20 mil desse valor em conta no exterior e converteu o restante em reais. Em 31 de dezembro, o dólar estava a R$ 5,40, e os dois saldos em dólar permaneciam inalterados. Desconsiderando os juros, o valor do empréstimo no balanço e o efeito cambial líquido no resultado foram, respectivamente,
 > >
@@ -66,6 +66,39 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3598`
+>
+> > [!question]- 16/12 17:08 · Contabilidade Avançada · Treino de MEP: ajuste de conversão × resultado de equivalência pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — o AAC entra no investimento, mas não no resultado
+> > A companhia Alfa detém 40% da coligada Beta, sediada no exterior, e avalia o investimento pelo método da equivalência patrimonial. O saldo inicial do investimento era de R$ 400 mil. No exercício, Beta apurou lucro líquido de R$ 100 mil, ajuste acumulado de conversão credor de R$ 50 mil e dividendos declarados de R$ 30 mil. O saldo final do investimento e o resultado de equivalência patrimonial de Alfa são, respectivamente,
+> >
+> > (A) R$ 460 mil e R$ 60 mil.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 448 mil e R$ 60 mil.</mark>
+> > (C) R$ 460 mil e R$ 40 mil.
+> > (D) R$ 428 mil e R$ 40 mil.
+> > (E) <mark style="background:#affad1">R$ 448 mil e R$ 40 mil.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Resultado de equivalência é ==só a parte do lucro==: 40% × 100 = ==40==. O ajuste de conversão (40% × 50 = 20) aumenta o investimento, mas vai ==direto ao PL==. Saldo: 400 + 40 + 20 − 12 = 448.
+> > > **(B)** acertou o saldo e somou os 20 do ajuste ao resultado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Evento em Beta | Parte de Alfa | Investimento | Resultado |
+> > > | --- | --- | --- | --- |
+> > > | lucro 100 | 40 | + 40 | 40 |
+> > > | ajuste de conversão 50 | 20 | + 20 | vai ao PL |
+> > > | dividendos 30 | 12 | − 12 | não entra |
+> > > | **total** | | **448** | **40** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tudo o que muda o PL da investida mexe no investimento, mas só o lucro passa pelo resultado.
+> >
+> > > [!tip] 💡 Macete
+> > > Lucro vira resultado; ajuste vira PL; dividendo só baixa o investimento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6611`
 
 ### 15/12
 

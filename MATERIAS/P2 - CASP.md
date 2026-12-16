@@ -3078,7 +3078,7 @@ Regime orçamentário e critério de classificação; período do orçamento; en
 > - FGV, TCE-TO 2022 (Auditor) → a receita que o BO **não** detalha: **receita lançada** (gab. D, PDF 9 p. 39).
 > - FGV, CGU 2021 (Auditor Federal) → lacuna que o BO ainda tem: **receitas lançadas a partir do fato gerador** (o BO segue o regime orçamentário) (gab. B, PDF 9 p. 39).
 > - FGV, CGE-SC 2023 (Auditor) → **a dotação inicial fica inalterada o exercício todo**; liquidadas não incluem RPNP, empenhadas incluem as em liquidação, pagas não incluem restos a pagar, atualizada inclui os reabertos (gab. E, PDF 9 p. 37).
-> - FGV, TJ-RN 2023 (Analista) → saldo a executar de cada grupo de despesa: **dotação atualizada menos despesas empenhadas** (gab. D, PDF 9 p. 37).
+> - FGV, TJ-RN 2023 (Analista) → saldo a executar de cada grupo de despesa: **<mark style="background:rgba(255,0,0,0.25)">dotação atualizada menos despesas empenhadas</mark>** (gab. D, PDF 9 p. 37).
 > - FGV, CGE-PB 2024 (Auditor) → saldos de exercícios anteriores aparecem **no BO, depois do detalhamento das receitas arrecadadas** (gab. C, PDF 9 p. 33).
 > - FGV, CGM Cuiabá 2025 (Auditor) → saldo de exercícios anteriores: créditos reabertos R$ 10.000 + superávit financeiro R$ 25.000 + recursos arrecadados em exercícios anteriores R$ 30.000 = **R$ 65.000**; a reserva de contingência fica fora (gab. D, PDF 9 p. 27).
 > - FGV, DNIT 2024 (Analista) → déficit no BO não consolidado de órgão **não é irregularidade** e se explica em nota com o montante da movimentação financeira (gab. D, PDF 9 p. 36).

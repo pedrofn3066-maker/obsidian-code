@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "R3"
 situacao: ainda errando
 volta_em: 2026-11-26
-erros_heading: 7
+erros_heading: 8
 ---
 # ORA reflexo aumenta ou reduz o investimento contra o PL; não é baixa como dividendo (reincidente)
 

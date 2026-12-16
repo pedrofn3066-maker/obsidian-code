@@ -109,6 +109,15 @@ O | (D) retido na forma de Retenção de Lucros foi R$ 166.250. |
 O | (E) distribuído como Dividendos Mínimos Obrigatórios foi R$ 85.500. |
 I | Você marcou D; gabarito B. A parcela destinada à Reserva de Incentivos Fiscais pode ser excluída da base de cálculo do dividendo obrigatório (**Lei 6.404/76, art. 195-A c/c art. 202, I**). Reserva Legal: 5% × 300.000 = **15.000** (abaixo do teto de 20% do Capital de 1.000.000, que seria 200.000). Base dos dividendos = 300.000 − 15.000 (RL) − 50.000 (RIF) = **235.000**. Dividendos mínimos = 30% × 235.000 = **70.500**. Retenção de lucros (saldo remanescente) = 300.000 − 15.000 − 50.000 − 70.500 = **164.500**. - **(A)** e **(D)** trazem valores incorretos para a Retenção de Lucros (o saldo real remanescente é R$ 164.500; na D errei o valor ao calcular a retenção residual). - **(C)** calcula a Reserva Legal como 5% sobre 250.000 (12.500), mas a RL incide sobre o lucro líquido total do exercício (5% × 300.000 = 15.000). - **(E)** aplica 30% sobre 285.000 (300.000 − 15.000), esquecendo de abater os R$ 50.000 da Reserva de Incentivos Fiscais da base de cálculo. Fonte: TEC #3846744 · Lei 6.404/1976 (arts. 193, 195-A e 202) · cofre `MATERIAS/P1 - Contabilidade Geral.md:252-256` e `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1845-1855`. [[P1 - Contabilidade Geral#Dividendos]] |
 
+T | 28/10 09:35 · ajuste de conversão vai ao PL, não ao resultado de equivalência |
+MCQ | No método da equivalência patrimonial, a parcela da investidora no ajuste acumulado de conversão de uma investida no exterior é reconhecida: |
+A | (B) no Investimento, em contrapartida a ajuste acumulado de conversão no patrimônio líquido da investidora, sem passar pela DRE. |
+O | (A) no resultado de equivalência patrimonial, na DRE da investidora. |
+O | (C) como receita financeira, na DRE da investidora. |
+O | (D) apenas nas demonstrações consolidadas, sem efeito no balanço individual. |
+O | (E) como dividendo a receber. |
+I | Você marcou A (chute); gabarito B. Causa: chute. O investimento acompanha **todas** as mutações do PL da investida, mas a DRE da investidora só recebe o **lucro**. O ajuste de conversão da investida, na proporção da participação, mexe no Investimento em contrapartida ao AAC no PL da investidora (credor: D Investimento / C AAC; devedor: D AAC / C Investimento). Não passa pelo resultado de equivalência. **Reincidência:** é a 3ª vez no mesmo ponto (09/10, 27/10 e hoje). **(C)** não é receita financeira. **(D)** tem efeito no balanço individual, no Investimento. **(E)** dividendo é outra mutação. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2852-2857` (resumo de curso; não achei o CPC 18 em .vault-meta/pdf-md). Erros anteriores: [[ERRO CONTABILIDADE GERAL#27/10]], [[ERRO CONTABILIDADE GERAL#09/10]].. [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] |
+
 ^learnkit-491887010
 T | 29/10 17:29 · lei tributária que prescreve método diferente vai só em livros ou registros auxiliares |
 MCQ | Segundo a Lei das Sociedades por Ações, as disposições da lei tributária que prescrevam métodos ou critérios contábeis diferentes devem ser observadas pela companhia: |

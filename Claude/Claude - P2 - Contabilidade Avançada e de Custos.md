@@ -24,6 +24,21 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3598`
 
+> [!question]- 16/12/2026 · P2 - Contabilidade Avançada e de Custos · o AAC entra no investimento, mas não no resultado (análise enxuta do lote R8 da /revisao)
+> **Explicação do Tutor:**
+> No MEP, só o ==lucro da investida== vira resultado de equivalência (40). O ajuste de conversão aumenta o investimento em 20, mas a contrapartida é o PL. Dividendos baixam 12. Saldo: 448.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento em Beta | Parte de Alfa | Investimento | Resultado |
+> > | --- | --- | --- | --- |
+> > | lucro 100 | 40 | + 40 | 40 |
+> > | ajuste de conversão 50 | 20 | + 20 | vai ao PL |
+> > | dividendos 30 | 12 | − 12 | não entra |
+> > | **total** | | **448** | **40** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6611`
+
 ### 15/12
 
 > [!question]- 15/12/2026 · P2 - Contabilidade Avançada e de Custos · taxa de mercado prevalece sobre a contratual favorecida (análise enxuta do lote R2 da /revisao)
