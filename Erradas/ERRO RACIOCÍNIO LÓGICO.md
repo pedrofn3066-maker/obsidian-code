@@ -20,6 +20,73 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/12
+
+> [!calendar]- 📅 16/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 16/12 16:01 · Raciocínio Lógico · Treino de Condicional verdadeira com "ou" no antecedente pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — negar "Bruno não trabalhou" é "Bruno trabalhou"
+> > Considere verdadeira a proposição: "Se Ana viajou ou Bruno não trabalhou, então Carla foi promovida e Davi foi transferido". Sabe-se que Davi não foi transferido. É correto concluir que
+> >
+> > (A) Ana viajou e Bruno trabalhou.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Ana não viajou e Bruno não trabalhou.</mark>
+> > (C) Ana viajou e Bruno não trabalhou.
+> > (D) Ana não viajou e Carla não foi promovida.
+> > (E) <mark style="background:#affad1">Ana não viajou e Bruno trabalhou.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Com Davi não transferido, o "então" é falso; como a condicional é verdadeira, o "se" também é falso. Um "ou" falso tem ==as duas partes falsas==. A segunda parte é "Bruno **não** trabalhou": se ela é falsa, ==Bruno trabalhou==.
+> > > **(B)** acertou Ana, mas repetiu a frase do Bruno em vez de negá-la.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Parte do "se" | Valor | Conclusão |
+> > > | --- | --- | --- |
+> > > | Ana viajou | F | Ana não viajou |
+> > > | Bruno não trabalhou | F | Bruno trabalhou |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A parte que já traz "não" perde o "não" quando é falsa.
+> >
+> > > [!tip] 💡 Macete
+> > > Falso + "não" = tira o "não".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Raciocínio Lógico#Equivalências Lógicas]]
+> > > **Fonte:** `MATERIAS/P1 - Raciocínio Lógico.md:429`
+>
+> > [!question]- 16/12 16:01 · Raciocínio Lógico · Treino de Equivalência com antecedente composto pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — uma condição fica no "se", a outra passa negada com "ou"
+> > Considere a sentença: "Se o contribuinte é reincidente e não pagou a dívida, então ele perde o benefício". Uma sentença logicamente equivalente a essa é
+> >
+> > (A) Se o contribuinte é reincidente, então ele não pagou a dívida e perde o benefício.
+> > (B) Se o contribuinte é reincidente, então ele não pagou a dívida ou perde o benefício.
+> > (C) Se o contribuinte não é reincidente, então ele pagou a dívida ou não perde o benefício.
+> > (D) <mark style="background:#affad1">Se o contribuinte é reincidente, então ele pagou a dívida ou perde o benefício.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Se o contribuinte não perde o benefício, então ele não é reincidente e pagou a dívida.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Uma condição fica no "se"; a outra passa para o "então", ==negada e ligada por "ou"==. "Não pagou" negado vira "pagou": se é reincidente, então pagou **ou** perde o benefício.
+> > > **(E)** é a contrapositiva com o conectivo errado: deveria ser "não é reincidente **ou** pagou a dívida".
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Forma |
+> > > | --- | --- |
+> > > | original | (p ∧ q) → r |
+> > > | →∨ | ~(p ∧ q) ∨ r |
+> > > | De Morgan | ~p ∨ ~q ∨ r |
+> > > | ∨→ | p → (~q ∨ r) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Na contrapositiva, manter o "e" ao negar o "se" composto. Mesmo erro da Q11 do caderno TEC 111748079 (16/12).
+> >
+> > > [!tip] 💡 Macete
+> > > Negou o "e", virou "ou".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Raciocínio Lógico#Equivalências Lógicas]]
+> > > **Fonte:** `MATERIAS/P1 - Raciocínio Lógico.md:424`
+
 ### 01/10
 
 > [!calendar]- 📅 01/10/2026 (4 dúvidas · clique para expandir)

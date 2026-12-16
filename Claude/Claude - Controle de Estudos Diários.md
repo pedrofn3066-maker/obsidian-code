@@ -65,6 +65,11 @@ tags:
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
 >   * **Assunto:** omissão mínima é o maior saldo credor, não a soma (lote P4 da /slot S4).
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Raciocínio Lógico|P1 - Raciocínio Lógico]]
+>   * **Assunto:** negar "Bruno não trabalhou" é "Bruno trabalhou" (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Raciocínio Lógico (análise enxuta, com quadro).
+>   * **Assunto:** uma condição fica no "se", a outra passa negada com "ou" (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Raciocínio Lógico (análise enxuta, com quadro).
 
 > [!calendar]- 📅 15/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]

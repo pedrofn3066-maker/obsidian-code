@@ -421,12 +421,12 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 | Contrapositiva p→q ≡ ~q→~p | inverte as posições **e** nega os dois termos |
 | p→q ≡ ~p∨q | nega o 1º, troca → por ∨, mantém o 2º |
 | p∨q ≡ ~p→q | nega o 1º, troca ∨ por →, mantém o 2º |
-| ~(p∧q) ≡ ~p∨~q | nega as duas, troca "e" por "ou" |
+| ~(p∧q) ≡ ~p∨~q | <mark style="background:rgba(255,0,0,0.25)">nega as duas, troca "e" por "ou"</mark> |
 | ~(p∨q) ≡ ~p∧~q | nega as duas, troca "ou" por "e" |
 | ~(p→q) ≡ p∧~q | **mantém** o 1º, troca → por "e", **nega** o 2º |
 
 - <mark>Não confundir a **equivalência** da condicional (~p∨q) com a sua **negação** (p∧~q)</mark> (p. 38–39).
-- Termo que já vem negado: aplique a regra e **elimine a dupla negação**. Ex. do PDF: p→~a ≡ ~(~a)→~p ≡ a→~p, "Se Antônio for aprovado, então a prova não está difícil" (p. 14).
+- Termo que já vem negado: aplique a regra e <mark style="background:rgba(255,0,0,0.25)">**elimine a dupla negação**</mark>. Ex. do PDF: p→~a ≡ ~(~a)→~p ≡ a→~p, "Se Antônio for aprovado, então a prova não está difícil" (p. 14).
 
 > [!tip]- Lupa: escolher a regra pelo formato das alternativas
 > **A ideia:** a questão de equivalência é resolvida olhando primeiro **o conectivo das alternativas**, não o enunciado.
