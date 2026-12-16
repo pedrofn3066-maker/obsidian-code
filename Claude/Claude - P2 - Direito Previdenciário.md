@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/12
+
+> [!question]- 15/12/2026 · P2 - Direito Previdenciário · depois de 30/6 ainda há 5 anos para atualizar (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> O cadastro do segurado especial tem prazo normal (30/6 do ano seguinte) e janela de ==5 anos contados de 30/6==. Só depois dela a atualização é vedada, e o período rural passa a depender de comercialização e recolhimento em época própria.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | Situação |
+> > | --- | --- |
+> > | até 30/6 do ano seguinte | atualização no prazo |
+> > | nos 5 anos seguintes | ainda pode atualizar |
+> > | depois dos 5 anos | vedada; o período só conta com comercialização e recolhimento em época própria |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] — `MATERIAS/P2 - Direito Previdenciário.md:1324`, `:1358` e `:1666`
+
 ### 13/12
 
 > [!question]- 13/12/2026 · P2 - Direito Previdenciário · segurado obrigatório; recolhimento pode ser da fonte pagadora, sem teto obrigatório (análise enxuta do lote SM1 da /simulado)

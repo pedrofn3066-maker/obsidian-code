@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R4"
 situacao: acertou depois
 volta_em: 2026-12-15
-erros_heading: 2
+erros_heading: 3
 ---
 # sinistro com documentos: unidade do domicílio da matriz
 

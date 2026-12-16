@@ -1,6 +1,6 @@
 # Erros · Direito Tributário
 
-Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 15/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-610781836
 T | 20/09 15:52 · Responsabilidade tributária |
@@ -226,15 +226,7 @@ O | (D) pelo teorema de Oates, a função distributiva ganha eficiência quando 
 O | (E) da arrecadação do IR e do IPI, o FPM recebe 21,5% e o FPE recebe 22,5%. |
 I | Você marcou B; gabarito C. Causa: chute. Dois pontos, cada um de uma matéria. **Finanças Públicas:** as transferências livres (FPE, FPM) corrigem desequilíbrios verticais e horizontais e preservam a autonomia; as condicionadas (*matching grants*) corrigem externalidades entre jurisdições (*spillovers*). **Tributário (art. 159, I, CF):** do IR e do IPI, 21,5% vão ao FPE e 22,5% ao FPM. A (B) trocou as duas coisas: deu às condicionadas a função das livres e deu ao FPE o percentual do FPM. Fonte: MATERIAS/P2 - Finanças Públicas.md:146-148 · MATERIAS/P2 - Direito Tributário.md:3460 · CF/88, art. 159, I, a e b. [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]] |
 
-T | 14/12 04:53 · IPVA compete ao Estado do domicílio do proprietário (herdeira), não do falecido |
-MCQ | Marilda Ferraz é herdeira de seu pai, João Pedro, e lhe coube, após a partilha, uma casa no litoral da Bahia e o automóvel que estava neste local. O inventário extrajudicial tramitou em Belo Horizonte, onde Marilda é residente e domiciliada. Já seu pai morava em São Paulo, quando faleceu. Assinale a opção que indica os tributos devidos e em quais Estados. |
-A | (A) Imposto sobre transmissão causa mortis e doação sobre a casa, a ser recolhido na Bahia, e IPVA sobre o automóvel, a ser recolhido em Minas Gerais. |
-O | (B) Imposto sobre transmissão causa mortis e doação sobre a casa, a ser recolhido na Bahia, e IPVA sobre o automóvel, a ser recolhido em São Paulo. |
-O | (C) Imposto sobre transmissão causa mortis e doação, tanto para a casa como para o automóvel, a ser recolhido na Bahia. |
-O | (D) Imposto sobre transmissão causa mortis e doação, tanto para a casa como para o automóvel, a ser recolhido em São Paulo. |
-O | (E) Imposto sobre transmissão causa mortis e doação, tanto para a casa como para o automóvel, a ser recolhido em Minas Gerais. |
-I | Você marcou B; gabarito A. Causa: desatenção. O sujeito ativo do IPVA é o Estado do domicílio do proprietário (STF, Tema 708 — RE 1.016.605). Após a partilha, a proprietária do veículo é Marilda (domiciliada em Minas Gerais), e não mais o pai falecido (que morava em São Paulo). Já o ITCMD sobre imóvel pertence ao Estado da situação do bem (Bahia, CF, art. 155, § 1º, I). A letra B erra ao atribuir o IPVA a São Paulo (domicílio do de cujus, regra do ITCMD de móveis após a EC 132/2023, não do IPVA). Fonte: MATERIAS/P2 - Direito Tributário.md:8108-8116 · Questoes/Provas/FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais).md:1189. [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]] |
-
+^learnkit-123726395
 T | 14/12 16:09 · aquisição de ações próprias por companhia aberta não é operação financeira do art. 5º; arrendamento mercantil é |
 MCQ | Para o informe periódico das instituições financeiras à administração tributária da União, previsto na LC 105/2001, não se considera operação financeira |
 A | (B) a aquisição, por companhia aberta, de suas próprias ações. |

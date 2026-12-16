@@ -1355,7 +1355,7 @@ status: esqueleto
 >
 > **Lei 8.213/1991**
 > Art. 38-A, § 4º A atualização anual de que trata o § 1º deste artigo será feita até 30 de junho do ano subsequente. (Incluído pela Lei nº 13.846, de 2019)
-> § 5º É vedada a atualização de que trata o § 1º deste artigo após o prazo de 5 (cinco) anos, contado da data estabelecida no § 4º deste artigo. (Incluído pela Lei nº 13.846, de 2019)
+> § 5º É vedada a atualização de que trata o § 1º deste artigo <mark style="background:rgba(255,0,0,0.25)">após o prazo de 5 (cinco) anos</mark>, contado da data estabelecida no § 4º deste artigo. (Incluído pela Lei nº 13.846, de 2019)
 > § 6º Decorrido o prazo de 5 (cinco) anos de que trata o § 5º deste artigo, o segurado especial só poderá computar o período de trabalho rural se efetuados em época própria a comercialização da produção e o recolhimento da contribuição prevista no art. 25 da Lei nº 8.212, de 24 de julho de 1991. (Incluído pela Lei nº 13.846, de 2019)
 > Art. 38-B, § 1º A partir de 1º de janeiro de 2023, a comprovação da condição e do exercício da atividade rural do segurado especial ocorrerá, exclusivamente, pelas informações constantes do cadastro a que se refere o art. 38-A desta Lei. (Incluído pela Lei nº 13.846, de 2019)
 > § 2º Para o período anterior a 1º de janeiro de 2023, o segurado especial comprovará o tempo de exercício da atividade rural por meio de autodeclaração ratificada por entidades públicas credenciadas, nos termos do art. 13 da Lei nº 12.188, de 11 de janeiro de 2010, e por outros órgãos públicos, na forma prevista no regulamento. (Incluído pela Lei nº 13.846, de 2019)

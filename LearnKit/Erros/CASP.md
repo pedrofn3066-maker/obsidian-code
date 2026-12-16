@@ -1,6 +1,6 @@
 # Erros · CASP
 
-Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 15/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-634058921
 T | 24/10 · contrato oneroso: o contrato a executar só entra se for oneroso, e o impairment vem antes da provisão |
@@ -32,6 +32,7 @@ O | (D) variação quantitativa aumentativa (VPA). |
 O | (E) fato permutativo, sem efeito no patrimônio líquido. |
 I | Você marcou E; gabarito C. Na apropriação mensal nasce uma **obrigação (passivo) sem que entre nenhum bem (ativo)**: o patrimônio líquido diminui. Por isso é **VPD, variação quantitativa diminutiva** (`D 3.1.1 Remuneração a Pessoal - 13º / C 2.1.1.1 Pessoal a Pagar - 13º`). **(E)** chama de permutativo (que troca ativo por ativo, ou passivo por passivo, sem mexer no PL) o que muda o PL. **(A)** repete a confusão clássica: achar que sem saída de caixa é qualitativa. **(B)** ignora o lançamento patrimonial por competência. **(D)** inverte o sinal. Fonte: nota `MATERIAS/P2 - CASP.md:350` (MCASP 11ª ed., segundo a nota).. [[P2 - CASP#- Variação patrimonial]] |
 
+^learnkit-890870609
 T | 14/11 16:30 · complexidade não justifica atraso; só lei dilata |
 MCQ | Sobre a tempestividade das demonstrações contábeis do setor público (NBC TSP 11), é **correto** afirmar que a entidade deve estar pronta para divulgá-las em até |
 A | (C) 6 meses da data-base; a complexidade das operações não justifica atraso, e só legislação específica pode dilatar o prazo. |

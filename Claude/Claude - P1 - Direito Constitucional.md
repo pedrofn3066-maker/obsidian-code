@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/12
+
+> [!question]- 15/12/2026 · P1 - Direito Constitucional · Mesa de Assembleia é legitimada especial (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> O mesmo rol propõe ADI e ADC, mas há dois grupos. Os três legitimados ligados a Estado ou categoria (Mesa de Assembleia, Governador, confederação sindical ou entidade de classe nacional) precisam provar ==pertinência temática==. Os demais são universais. Na prova, pergunte se a Mesa é do Congresso ou do Estado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Universais (sem pertinência) | Especiais (com pertinência) |
+> > | --- | --- |
+> > | Presidente da República | Governador de Estado ou do DF |
+> > | Mesas do Senado e da Câmara | Mesa de Assembleia ou da Câmara Legislativa do DF |
+> > | PGR, Conselho Federal da OAB, partido com representação no Congresso | Confederação sindical ou entidade de classe nacional |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md:5894` e `:5902`
+
 ### 14/12
 
 > [!question]- 14/12/2026 · P1 - Direito Constitucional · Governador é legitimado (especial) para ADC; ADC só de lei federal e exige controvérsia judicial relevante (análise enxuta do lote P4 da /slot S4)

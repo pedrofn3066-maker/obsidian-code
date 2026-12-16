@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P4"
-situacao: ainda errando
-volta_em: 2026-12-15
+situacao: acertou depois
+volta_em: 2026-12-17
 erros_heading: 8
 ---
 # União só intervém em Município situado em Território Federal; em Município de Estado, só o Estado

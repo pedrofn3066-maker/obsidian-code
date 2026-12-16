@@ -32,6 +32,42 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/12
+
+> [!calendar]- 📅 15/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 15/12 10:00 · Contabilidade Avançada · Treino de Ajuste a Valor Presente (CPC 12) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — taxa de mercado prevalece sobre a contratual favorecida
+> > Uma companhia vendeu mercadorias para recebimento em 24 meses, cobrando de um cliente especial 0,5% ao mês. Na data da venda, a taxa de mercado para operação equivalente era de 1,0% ao mês; um ano depois, passou a 1,3%. Não houve renegociação. No ajuste a valor presente do recebível, a companhia deve usar a taxa de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">0,5%, apurada antes dos tributos sobre os lucros e mantida até a liquidação.</mark>
+> > (B) 1,0%, apurada líquida dos tributos sobre os lucros e mantida até a liquidação.
+> > (C) 1,0%, apurada líquida dos tributos sobre os lucros e substituída por 1,3% no segundo ano.
+> > (D) 1,0%, apurada antes dos tributos sobre os lucros e substituída por 1,3% no segundo ano.
+> > (E) <mark style="background:#affad1">1,0%, apurada antes dos tributos sobre os lucros e mantida até a liquidação.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O AVP mede quanto o recebível vale **no mercado**, não o favor dado ao cliente. Por isso se usa a ==taxa de mercado na data da operação== (<span class="g-num">1,0%</span>), antes dos tributos e mantida até a liquidação.
+> > > **(A)** acerta a taxa bruta e a manutenção, mas usa a taxa <span class="g-cond">contratual favorecida</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | Regra |
+> > > | --- | --- |
+> > > | Qual taxa? | a de mercado, não a favorecida |
+> > > | De que data? | a da operação original |
+> > > | Bruta ou líquida? | antes dos tributos sobre os lucros |
+> > > | Muda depois? | não, salvo novação ou renegociação substantiva |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cliente especial ou parte relacionada no enunciado sinaliza que a taxa contratual não serve.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 12, item 21 (transcrição da aula 31)
+> > > [...] devem ser ajustados a valor presente com base em taxas de desconto que reflitam as melhores avaliações do mercado quanto ao valor do dinheiro no tempo e os riscos específicos do ativo e do passivo em suas datas originais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1668`
+
 ### 14/12
 
 > [!calendar]- 📅 14/12/2026 (1 dúvida · clique para expandir)

@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/12
+
+> [!question]- 15/12/2026 · P1 - Direito Administrativo · lei nova que proíbe a situação é caducidade, não revogação (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Identifique a causa da extinção: lei nova que proíbe é ==caducidade==; falta do beneficiário é cassação; mérito é revogação; ilegalidade de origem é anulação. Licença é ato vinculado e não se revoga. No caderno FGV de 14/12 você também errou este grupo (cassação × caducidade e atos irrevogáveis).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Extinção | Causa |
+> > | --- | --- |
+> > | Caducidade | lei superveniente proíbe a situação |
+> > | Cassação | beneficiário descumpre as condições |
+> > | Revogação | conveniência e oportunidade; só ato discricionário |
+> > | Contraposição | novo ato com efeitos opostos |
+> > | Anulação | ilegalidade de origem |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] — `MATERIAS/P1 - Direito Administrativo.md:1557` e o rol dos atos que não se revogam, em *Revogação e convalidação*
+
 ### 14/12
 
 > [!question]- 14/12/2026 · P1 - Direito Administrativo · instrumento de contrato substituível na entrega imediata sem obrigações futuras, independentemente do valor; verbal só no pronto pagamento até o teto (análise enxuta do lote P4 da /slot S4)

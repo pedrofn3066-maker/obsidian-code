@@ -1,6 +1,6 @@
 # Erros · Reforma Tributária
 
-Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 15/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-514598742
 T | 21/09 16:59 · Regras gerais do PAT do IBS |
@@ -91,15 +91,6 @@ O | (D) regime de transição do ICMS |
 O | (E) devolução ao turista estrangeiro |
 I | Você marcou B; gabarito A. As regras gerais de importação e exportação (arts. 63 a 83) estão no Bloco 4, junto de operacionalização, cashback e Cesta Básica Nacional. Os regimes aduaneiros especiais, a ZPE e a ZFM (B) são outro bloco (7): são exceções às regras gerais, não as regras gerais. Fonte: P2 - Reforma Tributária.md:59 e 62. [[P2 - Reforma Tributária#📚Os Blocos são:]] |
 
-T | 27/11 12:49 · opção do adquirente se exerce só pelo recolhimento |
-MCQ | Segundo a LC 214/2025, a opção do adquirente de pagar o IBS e a CBS da operação se exerce, de acordo com a alternativa **correta**: |
-A | (E) exclusivamente mediante o recolhimento do IBS e da CBS incidentes sobre a operação. |
-O | (A) mediante comunicação prévia ao fornecedor, feita antes da emissão do documento fiscal da operação. |
-O | (B) mediante declaração anual, com efeitos para todas as operações do período seguinte. |
-O | (C) mediante requerimento ao Comitê Gestor, deferido caso a caso após análise da operação. |
-O | (D) pela indicação da opção no documento fiscal emitido pelo fornecedor ao adquirente. |
-I | Você marcou D; gabarito E. Causa: chute. O adquirente que usa um instrumento de pagamento sem split não precisa pedir autorização nem avisar ninguém. Ele exerce a opção pagando o IBS e a CBS da operação: o ato de recolher é a própria opção (art. 36, §1º). Por isso a D erra: criar formalidade no documento fiscal não está na lei. As outras (comunicação prévia, declaração anual, requerimento ao Comitê Gestor) também são formalidades inventadas. Fonte: MATERIAS/P2 - Reforma Tributária.md:1559 e :1564. [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] |
-
 T | 30/11 20:38 · 2027–2028: IBS divide 0,1% em 0,05% estadual + 0,05% municipal e CBS cai 0,1 p.p. |
 MCQ | Comparando as alíquotas da fase inicial do período de transição entre 2026 e 2027–2028 no ADCT (arts. 125 e 127), assinale a alternativa correta. |
 A | (E) Em 2027 e 2028, o IBS é cobrado à alíquota estadual de 0,05% e municipal de 0,05%, e a alíquota da CBS é reduzida em 0,1 ponto percentual. |
@@ -129,46 +120,7 @@ O | (D) não pode passar de 0,2%, e só é rejeitado se todos os Legislativos do
 O | (E) não pode passar de 0,2%, e o silêncio desses Legislativos no prazo de 30 dias equivale à rejeição. |
 I | Você marcou B; gabarito C. Causa: desatenção. Há dois tetos: o que **financia o CGIBS** é de 0,2% da arrecadação do IBS de cada ente; o de 0,05% é só a fatia, dentro disso, que pode custear programas de cidadania fiscal. **(B)** trocou um pelo outro. A data (até 31 de julho) estava certa. Fonte: `MATERIAS/P2 - Reforma Tributária.md:2866` e `:2873` · PDF (LC 227/2026, p. 67). [[P2 - Reforma Tributária#Orçamento do CGIBS: receitas, proposta e financiamento (arts. 45 a 48)]] |
 
-T | 14/12 16:09 · o percentual do simplificado não guarda relação com o débito efetivo da operação |
-MCQ | Sobre o percentual usado no procedimento simplificado do split payment, analise:
-I. É fixado pelo CGIBS, para o IBS, e pela RFB, para a CBS, vedada a aplicação do simplificado a apenas um dos tributos.
-II. Pode variar por setor econômico ou por contribuinte, a partir de metodologia uniforme previamente divulgada.
-III. Deve corresponder ao valor dos débitos efetivamente incidentes sobre a operação.
-Está correto apenas o que se afirma em |
-A | (C) I e II. |
-O | (A) I. |
-O | (B) II. |
-O | (D) I e III. |
-O | (E) II e III. |
-I | Você marcou D; gabarito C. I e II reproduzem o § 2º, I e II. **III é falsa**: o percentual não guardará relação com o valor dos débitos efetivamente incidentes (§ 2º, III). É uma **estimativa** por setor ou contribuinte, e por isso o simplificado não dá crédito ao adquirente e o saldo volta ao fornecedor em até 3 dias úteis. Fonte: `MATERIAS/P2 - Reforma Tributária.md:2344` · LC 214/2025, art. 33, § 2º. [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] |
-
-T | 14/12 16:09 · valor do adquirente só paga as respectivas operações; simplificado não dá crédito ao adquirente regular |
-MCQ | A Distribuidora Ômega, contribuinte do regime regular, faz duas compras. Na primeira, paga por instrumento que não permite o split e opta por recolher ela mesma o IBS e a CBS. Na segunda, o pagamento é liquidado pelo procedimento simplificado do split. Diante desse cenário, é correto afirmar que |
-A | (D) na primeira compra, a opção se exerce pelo próprio recolhimento; na segunda, o valor segregado e recolhido no simplificado não gera direito a crédito para a Ômega. |
-O | (A) nas duas compras, a Ômega se apropria de crédito pelo valor recolhido. |
-O | (B) na primeira compra, a opção se exerce por termo prévio; na segunda, o crédito é integral. |
-O | (C) na primeira compra, o valor recolhido pode quitar quaisquer débitos do fornecedor; na segunda, o percentual é o débito efetivo. |
-O | (E) na segunda compra, o prestador de serviço de pagamento passa a ser responsável tributário pelo IBS e pela CBS. |
-I | Você marcou C; gabarito D. Causa: chute. Primeira compra (art. 36): a opção se exerce pelo próprio recolhimento, e o valor paga **só os débitos das respectivas operações** (§ 3º, I). **(C)** erra aqui ao dizer "quaisquer débitos". Segunda compra (art. 33, § 7º, II): o simplificado não gera crédito ao adquirente regular, e o percentual **não guarda relação** com o débito efetivo, o segundo erro da (C). Origem: D ← Recolhimento pelo adquirente; D ← Split simplificado. Fonte: `MATERIAS/P2 - Reforma Tributária.md:2344-2345, 2442` · LC 214/2025, arts. 33, §§ 2º e 7º, e 36. [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] |
-
-T | 14/12 16:09 · a opção do adquirente se exerce exclusivamente pelo recolhimento, sem comunicação prévia |
-MCQ | Quando o pagamento ao fornecedor é feito por instrumento que não permite o split payment, o adquirente contribuinte do regime regular pode pagar o IBS e a CBS da operação. Essa opção |
-A | (C) é exercida exclusivamente pelo recolhimento, pelo adquirente, do IBS e da CBS incidentes sobre a operação. |
-O | (A) é exercida por comunicação prévia ao Comitê Gestor do IBS e à RFB. |
-O | (B) é exercida por declaração na nota fiscal emitida pelo fornecedor. |
-O | (D) depende de autorização do fornecedor, que passa a responder solidariamente. |
-O | (E) é exercida por termo anual, irretratável no ano-calendário. |
-I | Você marcou A; gabarito C. A LC 214 não pede formalidade nenhuma: a opção se exerce exclusivamente pelo recolhimento, pelo adquirente, do IBS e da CBS da operação. **(A)** inventa uma comunicação prévia ao CGIBS e à RFB; o que os dois fazem é criar mecanismo para o **fornecedor acompanhar** o recolhimento (§ 4º). Fonte: `MATERIAS/P2 - Reforma Tributária.md:2442` · LC 214/2025, art. 36, § 1º. [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] |
-
-T | 14/12 16:09 · o simplificado não gera crédito ao adquirente regular; é opcional, mas ato conjunto pode impô-lo nas vendas a não contribuintes |
-MCQ | Sobre o procedimento simplificado do split payment, é correto afirmar que |
-A | (B) é opcional, mas ato conjunto do CGIBS e da RFB pode determiná-lo nas operações com adquirentes que não são contribuintes do regime regular, enquanto o procedimento padrão não funcionar adequadamente. |
-O | (A) é obrigatório para todos os contribuintes do regime regular. |
-O | (C) é opcional, e a falta de identificação dos valores do IBS e da CBS na transação bloqueia a liquidação. |
-O | (D) pode ser aplicado só ao IBS, mantendo a CBS no procedimento padrão. |
-O | (E) gera crédito ao adquirente contribuinte do regime regular pelo valor segregado. |
-I | Você marcou E; gabarito B. Causa: chute. O simplificado é opcional, e ato conjunto do CGIBS e da RFB pode impô-lo nas operações com adquirente **não contribuinte do regime regular**, enquanto o padrão não funcionar bem (§ 6º). **(E)** inverte o § 7º, II: o valor segregado e recolhido no simplificado não gera crédito ao adquirente do regime regular. Isso faz sentido porque o percentual é estimado e **não guarda relação** com o débito real. Fonte: `MATERIAS/P2 - Reforma Tributária.md:2344-2345` · LC 214/2025, art. 33, §§ 6º e 7º. [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] |
-
+^learnkit-734197446
 T | 14/12 16:09 · 2027–2028: IBS 0,05% + 0,05% e CBS menos 0,1 p.p.; 0,1% e 0,9% é só 2026 |
 MCQ | Uma operação ocorrida em março de 2028 se sujeita, quanto ao IBS e à CBS, ao seguinte regime: |
 A | (A) IBS de 0,05% estadual e 0,05% municipal, e CBS reduzida em 0,1 ponto percentual. |
@@ -178,11 +130,11 @@ O | (D) IBS integral, já que o ICMS e o ISS foram extintos em 2027. |
 O | (E) só CBS, porque o IBS começa em 2029. |
 I | Você marcou B; gabarito A. São três degraus. 2026 é o ano-teste: IBS estadual de **0,1%** e CBS de **0,9%**, compensáveis com PIS e COFINS (art. 125). Em 2027 e 2028, o IBS fica em **0,05% estadual + 0,05% municipal**, e a CBS, já cobrada de verdade, é **reduzida em 0,1 ponto percentual** (art. 127). **(B)** pegou o regime de 2026 e o levou para 2028. Fonte: `MATERIAS/P2 - Reforma Tributária.md:4765-4766` · ADCT, arts. 125 e 127. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |
 
-T | 14/12 17:07 · adquirente do regime regular não se credita do valor segregado no simplificado |
-MCQ | O Restaurante Gama, contribuinte do IBS e da CBS pelo regime regular, compra insumos de um fornecedor que optou pelo procedimento simplificado do split payment. Quanto ao valor segregado e recolhido nessa compra, é correto afirmar que |
-A | (A) não gera direito ao Gama de se apropriar de crédito pelo valor segregado e recolhido. |
-O | (B) gera crédito integral ao Gama, como no procedimento padrão. |
-O | (C) gera crédito ao Gama apenas na proporção do percentual aplicado. |
-O | (D) gera crédito ao Gama só depois de 3 dias úteis da apuração. |
-O | (E) não gera crédito, porque o prestador de serviço de pagamento passa a ser o responsável tributário pela operação. |
-I | Você marcou B; gabarito A. Causa: chute. No simplificado, o valor segregado é uma **estimativa** (percentual sem relação com o débito real), então a LC 214 diz que ele não gera direito ao adquirente contribuinte do regime regular à apropriação de crédito. **(B)** aplica ao simplificado a lógica do procedimento padrão. **(E)** chega ao "não" pelo motivo errado: o prestador de pagamento segrega e recolhe, mas **não é responsável tributário** (art. 34, V). Reincidente: é o mesmo ponto do item 15 da P3. Fonte: `MATERIAS/P2 - Reforma Tributária.md:2345, 2408` · LC 214/2025, art. 33, § 7º, II. [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] |
+T | 15/12 10:00 · 0,1% e 0,9% é 2026; em 2027 e 2028 o IBS é 0,05% + 0,05% |
+MCQ | Em 2027, morre Paulo, domiciliado em Minas Gerais. Ele deixa para Lia, domiciliada em São Paulo, uma casa na Bahia e um automóvel, depois registrado em nome dela. No mesmo ano, Lia abre uma loja sujeita ao regime regular do IBS e da CBS. Nesse contexto hipotético, é **correto** afirmar que |
+A | (D) o IBS será cobrado em 2027 às alíquotas de 0,05% estadual e 0,05% municipal, com a CBS reduzida em 0,1 ponto percentual. |
+O | (A) o ITCMD sobre a casa compete a Minas Gerais, Estado do domicílio do falecido. |
+O | (B) o IPVA dos exercícios seguintes ao registro compete a Minas Gerais, Estado do domicílio do falecido. |
+O | (C) o IBS será cobrado em 2027 à alíquota estadual de 0,1%, e a CBS, à alíquota de 0,9%. |
+O | (E) a alíquota máxima do ITCMD é fixada por lei complementar aprovada pelo Congresso Nacional. |
+I | Você marcou C; gabarito D. 2026 é o ano de teste: IBS de 0,1% e CBS de 0,9%. Em 2027 e 2028, o IBS se divide em 0,05% estadual + 0,05% municipal, e a CBS é cobrada com redução de 0,1 ponto percentual. **(C)** leva as alíquotas de 2026 para 2027. Fonte: `MATERIAS/P2 - Reforma Tributária.md:4764`, `:4766` e `:4825`. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |

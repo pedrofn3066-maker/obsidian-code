@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P4"
-situacao: ainda errando
-volta_em: 2026-12-15
+situacao: acertou depois
+volta_em: 2026-12-17
 erros_heading: 8
 ---
 # recusa à execução de lei federal: intervenção provocada, representação só do PGR ao STF

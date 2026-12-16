@@ -17,6 +17,62 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 15/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Mesa de Assembleia é legitimada especial (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** lei nova que proíbe a situação é caducidade, não revogação (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** taxa de mercado prevalece sobre a contratual favorecida (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** depois de 30/6 ainda há 5 anos para atualizar (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** 0,1% e 0,9% é 2026; em 2027 e 2028 o IBS é 0,05% + 0,05% (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** a comunicação da busca pode ser verbal (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** a anuência é exigida para o desembaraço, não para o registro da DUIMP (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** fato gerador é o desembaraço; a entrada é do II (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** a fiscalização não precisa ser sempre ininterrupta (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** receita de exportação é imune à COFINS (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** S.A. aberta é Expressa, sem limite (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** a Receita não tem discricionariedade sobre imunidade (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** base do IE é o preço normal (FOB), não o CIF (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** sem manifesto, presume-se declaração negativa de carga (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** o RA não introduz normas primárias (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** loja franca fica na zona primária, não em porto seco (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** crédito de II compensa outros tributos da RFB (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** documentos são guardados pelo prazo decadencial (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** descumprir a exportação temporária gera multa, não II (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** no extravio, o II se calcula pela data do lançamento (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** a entrada no território aduaneiro é o fato gerador do II (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** o piso da base inclui margem de 15% sobre custo mais tributos (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** o crédito não paga tributo devido no registro da declaração (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** o II entra na base do IPI (lote 6 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+
 > [!calendar]- 📅 14/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** IPVA compete ao Estado do domicílio do proprietário (herdeira), não do falecido (lote R2 da /revisao).

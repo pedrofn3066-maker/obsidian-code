@@ -29,6 +29,44 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/12
+
+> [!calendar]- 📅 15/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 15/12 09:37 · Direito Constitucional · Treino de legitimados da ADC pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — Mesa de Assembleia é legitimada especial
+> > Juízes de vários Estados vêm proferindo decisões conflitantes sobre a validade de uma lei federal que impõe deveres aos Estados. A Mesa da Assembleia Legislativa do Estado Beta quer que o STF declare a lei constitucional, com efeitos gerais. Nesse contexto hipotético, é **correto** afirmar que a Mesa
+> >
+> > (A) não pode propor ADC, reservada ao Presidente da República, às Mesas do Congresso e ao Procurador-Geral da República.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">pode propor ADC, sem demonstrar pertinência temática, por ser legitimada universal.</mark>
+> > (C) <mark style="background:#affad1">pode propor ADC, desde que demonstre a pertinência temática.</mark>
+> > (D) não pode propor ADC, porque essa ação só tem por objeto lei estadual.
+> > (E) pode propor ADC, ação que dispensa a demonstração de controvérsia judicial relevante.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem representa interesse **local ou de categoria** precisa mostrar que a norma o afeta: é a ==pertinência temática==. A Mesa de Assembleia pode propor ADC, mas é legitimada <span class="g-cond">especial</span>.
+> > > **(B)** acerta a legitimidade e erra o grupo: universais são as Mesas do <span class="g-comp">Senado e da Câmara dos Deputados</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Universais (sem pertinência) | Especiais (com pertinência) |
+> > > | --- | --- |
+> > > | Presidente da República | Governador de Estado ou do DF |
+> > > | Mesas do Senado e da Câmara | Mesa de Assembleia ou da Câmara Legislativa do DF |
+> > > | PGR, Conselho Federal da OAB, partido com representação no Congresso | Confederação sindical ou entidade de classe nacional |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mesa do Congresso é universal; Mesa de Assembleia é especial. Reincidência: mesmo ponto errado em 14/12.
+> >
+> > > [!tip] 💡 Macete
+> > > Estado e categoria explicam por que vieram ao STF; os demais, não.
+> >
+> > > [!quote]- 📜 Texto literal — art. 103, caput e IV, CF
+> > > Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade: [...] IV - a Mesa de Assembleia Legislativa ou da Câmara Legislativa do Distrito Federal;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:5894` e `:5902`
+
 ### 14/12
 
 > [!calendar]- 📅 14/12/2026 (4 dúvidas · clique para expandir)

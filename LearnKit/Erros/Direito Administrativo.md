@@ -1,6 +1,6 @@
 # Erros · Direito Administrativo
 
-Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 15/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-671232335
 T | 21/09 19:14 · Aplicação da lei (art. 3º) |
@@ -312,6 +312,7 @@ O | (D) a divulgação no PNCP só dá publicidade e não interfere na eficácia
 O | (E) o emergencial vale desde a assinatura e deve ser divulgado em 20 dias úteis; o da concorrência, em 10 dias úteis. |
 I | Você marcou E; gabarito B. Divulgar no PNCP é condição de eficácia. Prazo maior para o procedimento maior: 20 dias úteis na licitação, 10 dias úteis na contratação direta. Na urgência, a eficácia começa na assinatura, mas a publicação segue os mesmos prazos, sob pena de nulidade. **(E)** acertou a urgência e inverteu 20 e 10. Fonte: `MATERIAS/P1 - Direito Administrativo.md:4839` · Lei 14.133/2021, art. 94, caput e § 1º (PDF p. 3). [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
 
+^learnkit-764301057
 T | 14/12 19:44 · instrumento de contrato substituível na entrega imediata sem obrigações futuras, independentemente do valor; verbal só no pronto pagamento até o teto |
 MCQ | Duas contratações: (i) compra de pronto pagamento de R$ 8 mil, em regime de adiantamento, feita verbalmente; (ii) compra de R$ 500 mil com entrega imediata e integral, sem obrigações futuras, formalizada por nota de empenho. É correto afirmar que |
 A | (A) as duas são válidas: o verbal é admitido em pequenas compras de pronto pagamento até o teto legal, e o instrumento pode ser substituído na entrega imediata sem obrigações futuras, independentemente do valor. |
@@ -320,3 +321,12 @@ O | (C) só (ii) é válida, porque o contrato verbal é sempre nulo. |
 O | (D) nenhuma é válida, porque os contratos administrativos têm forma escrita obrigatória. |
 O | (E) (ii) só é válida se houver assistência técnica futura prevista na nota de empenho. |
 I | Você marcou B; gabarito A. Causa: chute. O art. 95 tem **duas** portas para dispensar o termo de contrato: a dispensa por valor **e** a compra com entrega imediata e integral sem obrigações futuras, independentemente do valor. **(B)** fecha a segunda porta. O verbal de R$ 8 mil em adiantamento está abaixo do teto (R$ 13.098,41), então (i) também vale. Fonte: `MATERIAS/P1 - Direito Administrativo.md:6798-6799` · Lei 14.133/2021, art. 95, I e II e § 2º. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
+
+T | 15/12 09:37 · lei nova que proíbe a situação é caducidade, não revogação |
+MCQ | O Município Alfa concedeu a Carla, regularmente, licença para manter um bar. Dois anos depois, lei municipal proibiu essa atividade naquela zona da cidade, e a Administração extinguiu a licença. A extinção se deu por |
+A | (A) caducidade, pois norma posterior tornou inadmissível a situação antes consentida. |
+O | (B) cassação, pois a beneficiária deixou de atender às condições de manutenção da licença. |
+O | (C) revogação, pois o interesse público superveniente tornou a licença inconveniente. |
+O | (D) contraposição, pois foi editado ato com efeitos opostos aos da licença. |
+O | (E) anulação, pois a licença passou a contrariar a lei. |
+I | Você marcou C; gabarito A. Pergunte **por que** o ato morre. Aqui foi uma lei superveniente que proibiu a situação: caducidade. **(C)** troca a causa: revogação é juízo de conveniência e oportunidade da Administração, e licença é ato vinculado, que não se revoga. Fonte: `MATERIAS/P1 - Direito Administrativo.md:1557` e o rol dos atos que não se revogam, em *Revogação e convalidação*. [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] |

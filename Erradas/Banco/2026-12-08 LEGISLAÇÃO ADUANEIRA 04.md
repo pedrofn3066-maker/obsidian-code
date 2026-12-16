@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-15
-erros_heading: 3
+erros_heading: 4
 ---
 # controle da repartição da jurisdição do local; extensão da zona primária
 

@@ -18,6 +18,484 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/12
+
+> [!calendar]- 📅 15/12/2026 (19 dúvidas · clique para expandir)
+> > [!question]- 15/12 11:19 · Legislação Aduaneira · Treino de controle aduaneiro de veículos pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — a comunicação da busca pode ser verbal
+> > Um navio procedente do exterior acaba de atracar, e o transportador ainda não prestou as informações sobre a carga. Quanto às buscas no navio, a autoridade aduaneira
+> >
+> > (A) só pode realizá-las depois de prestadas as informações sobre a carga.
+> > (B) só pode realizá-las com autorização judicial.
+> > (C) <mark style="background:#affad1">pode realizá-las desde já, mediante comunicação prévia, verbal ou escrita, ao responsável pelo veículo.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">pode realizá-las desde já, mediante comunicação prévia necessariamente escrita ao responsável pelo veículo.</mark>
+> > (E) só pode realizá-las depois de emitido o termo de entrada.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A busca serve para **prevenir e reprimir** infração, por isso não espera as informações do transportador. Basta avisar antes o responsável, de forma ==verbal ou escrita==.
+> > > **(D)** acerta o momento, mas <span class="g-cond">exige forma escrita</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar 'verbal ou escrita' por 'necessariamente escrita'.
+> >
+> > > [!quote]- 📜 Texto literal — art. 34, § 1º, RA
+> > > A busca a que se refere o caput será precedida de comunicação, verbal ou por escrito, ao responsável pelo veículo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Controle aduaneiro de veículos (RA, arts. 26 a 36 e 64)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:567`, `:616` e `:618`
+>
+> > [!question]- 15/12 11:19 · Legislação Aduaneira · Treino de Novo Processo de Importação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — a anuência é exigida para o desembaraço, não para o registro da DUIMP
+> > No Novo Processo de Importação, a anuência do órgão competente, tratada no LPCO, deve estar deferida
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">antes do registro da DUIMP.</mark>
+> > (B) <mark style="background:#affad1">para o desembaraço aduaneiro da mercadoria.</mark>
+> > (C) antes do embarque da mercadoria no exterior, em qualquer caso.
+> > (D) antes da habilitação do importador.
+> > (E) apenas depois da entrega da mercadoria ao importador.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No processo novo, licença e despacho correm **em paralelo**: a DUIMP pode ser registrada antes do deferimento do LPCO. A anuência só precisa estar pronta ==para o desembaraço==.
+> > > **(A)** impõe a ordem <span class="g-cond">licença primeiro, declaração depois</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: mesmo ponto errado em 08/12.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:78`
+>
+> > [!question]- 15/12 11:19 · Legislação Aduaneira · Treino de IPI na importação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — fato gerador é o desembaraço; a entrada é do II
+> > Sobre o IPI vinculado à importação, assinale a afirmativa **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Tem como fato gerador a entrada da mercadoria no território nacional.</mark>
+> > (B) Não se sujeita à vedação ao confisco.
+> > (C) Incide também, como exceção, sobre petróleo bruto.
+> > (D) É cobrado somente na entrega da mercadoria ao importador.
+> > (E) <mark style="background:#affad1">Tem como fato gerador o desembaraço aduaneiro.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O IPI na importação nasce com o ==desembaraço aduaneiro==, ato que registra a conclusão da conferência.
+> > > **(A)** traz o fato gerador do **II**, que é a <span class="g-cond">entrada no território aduaneiro</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Imposto | Fato gerador | Pagamento |
+> > > | --- | --- | --- |
+> > > | II | entrada no território aduaneiro (para o cálculo, registro da declaração) | registro da declaração |
+> > > | IPI | desembaraço aduaneiro | registro da declaração |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O IPI é pago no registro da declaração, mas o fato gerador é o desembaraço.
+> >
+> > > [!quote]- 📜 Texto literal — art. 238, RA
+> > > O fato gerador do imposto, na importação, é o desembaraço aduaneiro de produto de procedência estrangeira
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1518` e `:1536`
+>
+> > [!question]- 15/12 11:19 · Legislação Aduaneira · Treino de administração aduaneira pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — a fiscalização não precisa ser sempre ininterrupta
+> > Nos portos, aeroportos, pontos de fronteira e recintos alfandegados, a fiscalização aduaneira
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">deve ser sempre ininterrupta.</mark>
+> > (B) só pode ser exercida em horários determinados.
+> > (C) <mark style="background:#affad1">pode ser ininterrupta, em horários determinados ou eventual.</mark>
+> > (D) não alcança pessoas imunes ou isentas.
+> > (E) alcança apenas os contribuintes de tributos sobre o comércio exterior.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A lei dá **três formatos**, e a administração aduaneira escolhe conforme o local e a operação: ==ininterrupta, em horários determinados ou eventual==.
+> > > **(A)** transforma uma das opções em <span class="g-cond">regra obrigatória</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 'Sempre' e 'só' numa lista de opções.
+> >
+> > > [!quote]- 📜 Texto literal — art. 16, RA
+> > > A fiscalização aduaneira poderá ser ininterrupta, em horários determinados, ou eventual, nos portos, aeroportos, pontos de fronteira e recintos alfandegados
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Administração aduaneira (CF, art. 237; RA, arts. 15, 16 e 25)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:408` e `:419`
+>
+> > [!question]- 15/12 11:19 · Legislação Aduaneira · Treino de tributação da exportação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — receita de exportação é imune à COFINS
+> > Empresa brasileira exporta máquinas industriais e recebe a respectiva receita. Entre os tributos abaixo, pode incidir sobre a operação
+> >
+> > (A) o IPI.
+> > (B) <mark style="background:#affad1">o IE.</mark>
+> > (C) o ICMS.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a COFINS sobre a receita de exportação.</mark>
+> > (E) a CBS.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O Brasil evita exportar tributo: na saída, só cabe o ==IE==, feito para regular a exportação. O resto é **imunidade**.
+> > > **(D)** esquece que as contribuições sociais não incidem sobre <span class="g-cond">receitas de exportação</span> (CF, art. 149, § 2º, I).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Na exportação | Situação |
+> > > | --- | --- |
+> > > | IE | pode incidir |
+> > > | IPI, ICMS, IS | imunes |
+> > > | Contribuições sociais e CIDE sobre a receita | imunes |
+> > > | IBS e CBS | imunes, com manutenção dos créditos |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:743`
+>
+> > [!question]- 15/12 11:19 · Legislação Aduaneira · Treino de habilitação no Siscomex (RADAR) pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — S.A. aberta é Expressa, sem limite
+> > Uma sociedade anônima de capital aberto, com ações negociadas em bolsa, quer se habilitar no Siscomex. A modalidade própria para ela é a
+> >
+> > (A) Limitada, com teto de US$ 50 mil por semestre.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Limitada, com teto de US$ 150 mil por semestre.</mark>
+> > (C) Expressa, com teto de US$ 150 mil por semestre.
+> > (D) <mark style="background:#affad1">Expressa, sem limite de operações.</mark>
+> > (E) Ilimitada, reservada às companhias abertas e empresas públicas.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Primeiro olhe a **forma da empresa**, depois a capacidade financeira. S.A. aberta, subsidiária integral, empresa pública e sociedade de economia mista têm a modalidade ==Expressa, sem limite==.
+> > > **(B)** aplica a regra da <span class="g-cond">capacidade financeira</span>, que só vale para quem não se enquadra na Expressa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Modalidade | Critério | Limite em 6 meses |
+> > > | --- | --- | --- |
+> > > | Expressa | forma: S.A. aberta, subsidiária integral, empresa pública, SEM | sem limite |
+> > > | Limitada | capacidade até US$ 150 mil | US$ 50 mil ou US$ 150 mil |
+> > > | Ilimitada | capacidade acima de US$ 150 mil | sem limite |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Expressa não se define por valor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:128` e `:165`
+>
+> > [!question]- 15/12 11:19 · Legislação Aduaneira · Treino de imunidade de livros e papel pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — a Receita não tem discricionariedade sobre imunidade
+> > Sobre a imunidade de livros, jornais, periódicos e do papel destinado à sua impressão, é **correto** afirmar que
+> >
+> > (A) <mark style="background:#affad1">alcança componentes eletrônicos destinados exclusivamente a integrar unidade didática com fascículos impressos.</mark>
+> > (B) não alcança livros que não sejam impressos em papel.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">depende de reconhecimento discricionário da Receita Federal.</mark>
+> > (D) alcança CDs e suportes semelhantes importados sem gravação.
+> > (E) dispensa de registro especial o importador do papel.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Imunidade vem da **Constituição**: o Fisco reconhece, não escolhe. Ela alcança o livro eletrônico (SV 57) e os ==componentes eletrônicos que integram a unidade didática== com fascículos.
+> > > **(C)** troca reconhecimento vinculado por <span class="g-cond">discricionariedade</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O registro especial do papel é controle; não torna a imunidade discricionária.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: imunidades e exame de similaridade]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1301` e `:1303`
+>
+> > [!question]- 15/12 13:38 · Legislação Aduaneira · Treino de Imposto de Exportação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — base do IE é o preço normal (FOB), não o CIF
+> > A base de cálculo do Imposto de Exportação é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o valor CIF declarado pelo exportador.</mark>
+> > (B) o preço pago pelo importador, acrescido de frete e seguro internacionais.
+> > (C) <mark style="background:#affad1">o preço normal da mercadoria em livre concorrência no mercado internacional, do qual o preço FOB é indicativo.</mark>
+> > (D) o preço no mercado interno, acrescido de IPI e ICMS.
+> > (E) o custo de aquisição no mercado interno, sem margem de lucro.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O IE mira o ==preço normal== da mercadoria no mercado internacional; o preço **FOB** serve de indicativo.
+> > > **(A)** usa o <span class="g-cond">CIF</span>, que soma frete e seguro internacionais e lembra o valor aduaneiro, base do II.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar FOB por CIF.
+> >
+> > > [!quote]- 📜 Texto literal — art. 214, RA
+> > > A base de cálculo do imposto é o preço normal que a mercadoria, ou sua similar, alcançaria, ao tempo da exportação, em uma venda em condições de livre concorrência no mercado internacional
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1482`
+>
+> > [!question]- 15/12 13:38 · Legislação Aduaneira · Treino de manifesto de carga pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — sem manifesto, presume-se declaração negativa de carga
+> > O responsável por um veículo procedente do exterior não apresenta o manifesto nem documento equivalente. Essa omissão
+> >
+> > (A) é suprida de ofício pela autoridade aduaneira.
+> > (B) <mark style="background:#affad1">equivale a declaração negativa de carga.</mark>
+> > (C) equivale a manifesto complementar.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">é suprida por carta de correção do importador.</mark>
+> > (E) transfere a responsabilidade ao depositário.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem não apresenta manifesto está dizendo, para a aduana, que ==não traz carga==.
+> > > **(D)** usa a <span class="g-cond">carta de correção</span>, que conserta erro de documento existente, não a falta dele.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Carta de correção corrige; não substitui o manifesto que faltou.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:635` e `:656`
+>
+> > [!question]- 15/12 13:38 · Legislação Aduaneira · Treino de fontes do Direito Aduaneiro pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — o RA não introduz normas primárias
+> > O Regulamento Aduaneiro (Decreto 6.759/2009)
+> >
+> > (A) <mark style="background:#affad1">é norma infralegal, que consolida e disciplina leis esparsas.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">introduz as normas primárias do sistema aduaneiro.</mark>
+> > (C) esgota a legislação aduaneira brasileira.
+> > (D) tem status de lei complementar.
+> > (E) pode ser substituído por leis estaduais sobre comércio exterior.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O RA é **decreto**: organiza o que as leis já criaram. Norma primária, que inova no direito, vem de ==lei==.
+> > > **(B)** dá ao decreto a <span class="g-cond">função da lei</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Importância prática do RA não muda a hierarquia: continua decreto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:199`
+>
+> > [!question]- 15/12 13:38 · Legislação Aduaneira · Treino de recintos alfandegados pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — loja franca fica na zona primária, não em porto seco
+> > Segundo o RA, os recintos destinados à instalação de lojas francas podem ser alfandegados
+> >
+> > (A) em qualquer ponto do território aduaneiro.
+> > (B) apenas na zona secundária.
+> > (C) <mark style="background:#affad1">na zona primária.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">apenas em portos secos.</mark>
+> > (E) apenas em zonas de processamento de exportação.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O recinto alfandegado comum pode ficar nas duas zonas, mas o das lojas francas tem regra própria: ==zona primária==.
+> > > **(D)** leva a loja franca para o <span class="g-cond">porto seco</span>, que é terminal de carga e bagagem.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: mesmo ponto errado em 08/12.
+> >
+> > > [!quote]- 📜 Texto literal — art. 9º, parágrafo único, RA
+> > > Poderão ainda ser alfandegados, em zona primária, recintos destinados à instalação de lojas francas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:369` e `:384`
+>
+> > [!question]- 15/12 13:38 · Legislação Aduaneira · Treino de compensação do II pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — crédito de II compensa outros tributos da RFB
+> > Um importador apurou crédito de II, passível de restituição. Ele pode usar esse crédito para compensar
+> >
+> > (A) os tributos devidos no registro de nova declaração de importação.
+> > (B) apenas débitos de tributos sobre o comércio exterior.
+> > (C) débitos de terceiros administrados pela Receita Federal.
+> > (D) <mark style="background:#affad1">débitos próprios de quaisquer tributos administrados pela Receita Federal, salvo os devidos no registro da declaração.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">apenas débitos próprios do mesmo imposto.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O crédito circula entre os tributos da Receita: basta o débito ser ==próprio== e de tributo ==administrado pela RFB==. Fica fora o que é devido no registro da declaração.
+> > > **(E)** restringe ao <span class="g-cond">mesmo imposto</span>, limite que o art. 113 não traz.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 'Apenas' do mesmo imposto ou 'apenas' do comércio exterior: os dois restringem demais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: restituição e compensação]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1378` e `:1407`
+>
+> > [!question]- 15/12 13:38 · Legislação Aduaneira · Treino de guarda de documentos pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — documentos são guardados pelo prazo decadencial
+> > O importador deve manter em boa guarda os documentos relativos às suas transações
+> >
+> > (A) <mark style="background:#affad1">pelo prazo decadencial.</mark>
+> > (B) por 48 horas após o desembaraço.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">por 1 ano, prorrogável por igual período.</mark>
+> > (D) até o pagamento dos tributos.
+> > (E) por prazo indeterminado.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Enquanto o Fisco pode lançar, precisa poder conferir. Por isso a guarda dura o ==prazo decadencial==.
+> > > **(C)** traz <span class="g-cond">1 ano prorrogável</span>, prazo que o art. 18 não prevê.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 48 horas é o prazo de comunicação do sinistro, não o de guarda.
+> >
+> > > [!quote]- 📜 Texto literal — art. 18, RA
+> > > têm a obrigação de manter, em boa guarda e ordem, os documentos relativos às transações que realizarem, pelo prazo decadencial estabelecido na legislação tributária a que estão submetidos
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:463` e `:473`
+>
+> > [!question]- 15/12 13:38 · Legislação Aduaneira · Treino de não ocorrência do fato gerador do II pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — descumprir a exportação temporária gera multa, não II
+> > Uma empresa exportou temporariamente um equipamento nacional e descumpriu o prazo do regime. Depois, o equipamento retornou ao País. Sobre o retorno, é correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">incide II, pois o descumprimento torna o bem estrangeiro.</mark>
+> > (B) incide II, com redução proporcional à depreciação.
+> > (C) não incide II, nem cabe multa.
+> > (D) incide II, dispensada a multa.
+> > (E) <mark style="background:#affad1">não incide II, mas cabe multa pelo descumprimento.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A saída temporária **não desnacionaliza** o bem. Ele volta como nacional, e o atraso se pune com ==multa, não com II==.
+> > > **(A)** trata o <span class="g-cond">descumprimento</span> como se fosse exportação definitiva.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Exportação definitiva que retorna, em regra, paga II; a temporária, não.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:950`
+>
+> > [!question]- 15/12 13:47 · Legislação Aduaneira · Treino de fato gerador do II pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — no extravio, o II se calcula pela data do lançamento
+> > A autoridade aduaneira verificou o extravio de mercadoria que constava do manifesto de carga, sem que houvesse declaração de importação. Para efeito de cálculo do II, considera-se ocorrido o fato gerador
+> >
+> > (A) na data de chegada do veículo transportador.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">na data de emissão do manifesto de carga.</mark>
+> > (C) na data em que a mercadoria seria desembaraçada.
+> > (D) <mark style="background:#affad1">no dia do lançamento do crédito tributário.</mark>
+> > (E) na data do embarque no exterior.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Sem declaração, não há registro para servir de data. O RA usa então o ato da autoridade que cobra o imposto: o ==lançamento==.
+> > > **(B)** usa o <span class="g-cond">manifesto</span>, que só prova que a mercadoria constava como importada.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O manifesto aparece na própria regra do extravio, mas como prova, não como data.
+> >
+> > > [!quote]- 📜 Texto literal — art. 73, II, c, RA
+> > > no dia do lançamento do correspondente crédito tributário, quando se tratar de: (...) mercadoria constante de manifesto ou de outras declarações de efeito equivalente, cujo extravio tenha sido verificado pela autoridade aduaneira
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:862` e `:887` (art. 73, II, "c")
+>
+> > [!question]- 15/12 13:47 · Legislação Aduaneira · Treino de fato gerador do II pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — a entrada no território aduaneiro é o fato gerador do II
+> > Sobre o II e o IPI na importação, analise as afirmativas a seguir.
+> >
+> > I. O fato gerador do II é a entrada de mercadoria estrangeira no território aduaneiro.
+> > II. O fato gerador do IPI é o registro da declaração, momento em que o imposto é recolhido.
+> > III. O retorno de mercadoria em exportação temporária, ainda que descumprido o regime, não é fato gerador do II nem do IPI.
+> >
+> > Está correto o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) II, apenas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">III, apenas.</mark>
+> > (D) I e II, apenas.
+> > (E) <mark style="background:#affad1">I e III, apenas.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O II tem dois planos: o **fato gerador** é a ==entrada no território aduaneiro==; o **registro** só fixa a data para o cálculo.
+> > > **(C)** rejeitou a afirmativa I, que é a <span class="g-cond">cópia do art. 72</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 'Fato gerador' pede a entrada; 'para efeito de cálculo' pede o registro.
+> >
+> > > [!quote]- 📜 Texto literal — art. 72, RA
+> > > O fato gerador do imposto de importação é a entrada de mercadoria estrangeira no território aduaneiro
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:860` e `:875` (arts. 72, 73, 74, II, e 238)
+>
+> > [!question]- 15/12 13:58 · Legislação Aduaneira · Treino de base de cálculo do IE pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — o piso da base inclui margem de 15% sobre custo mais tributos
+> > Um exportador declarou preço de venda de R$ 860 por unidade. O custo de produção é de R$ 700, e os tributos incidentes somam R$ 100. Para a base de cálculo do IE, o preço de venda não pode ser inferior a
+> >
+> > (A) R$ 860.
+> > (B) <mark style="background:#affad1">R$ 920.</mark>
+> > (C) R$ 805.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 800.</mark>
+> > (E) R$ 905.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O piso impede exportar por preço artificialmente baixo. Soma-se custo e tributos (700 + 100 = 800) e aplica-se a margem de 15% **sobre a soma**: 800 × 1,15 = ==R$ 920==.
+> > > **(D)** parou em <span class="g-num">R$ 800</span>, sem a margem.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A margem incide sobre custo mais tributos, não só sobre o custo.
+> >
+> > > [!quote]- 📜 Texto literal — art. 214, § 2º, RA
+> > > o preço de venda das mercadorias exportadas não poderá ser inferior ao seu custo de aquisição ou de produção, acrescido dos impostos e das contribuições incidentes e da margem de lucro de quinze por cento sobre a soma dos custos, mais impostos e contribuições
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1486` (art. 214, § 2º)
+>
+> > [!question]- 15/12 14:12 · Legislação Aduaneira · Treino de compensação do II pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — o crédito não paga tributo devido no registro da declaração
+> > A importadora Gama apurou crédito de II passível de restituição e quer aproveitá-lo por compensação. Ela pode usar o crédito para quitar
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o II devido no registro de uma nova declaração de importação.</mark>
+> > (B) a COFINS devida por outra empresa do mesmo grupo econômico.
+> > (C) <mark style="background:#affad1">o IRPJ que ela própria deve, administrado pela Receita Federal.</mark>
+> > (D) o ICMS que ela própria deve sobre a importação.
+> > (E) apenas o II que ela própria deve, lançado de ofício.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O crédito serve para débito ==próprio== de ==qualquer tributo administrado pela RFB==, e o IRPJ é um deles.
+> > > **(A)** cai na exceção: o que é devido <span class="g-cond">no registro da declaração</span> não pode ser compensado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Parece natural pagar II com crédito de II, mas no registro da declaração é vedado.
+> >
+> > > [!quote]- 📜 Texto literal — art. 113, § 1º, RA
+> > > O crédito apurado pelo importador, nos termos do caput, não poderá ser utilizado para compensar crédito tributário, relativo a tributos ou contribuições, devido no momento do registro da declaração de importação
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: restituição e compensação]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1378`, `:1407` e `:1409` (art. 113, § 1º)
+>
+> > [!question]- 15/12 14:27 · Legislação Aduaneira · Treino de base de cálculo do IPI na importação pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — o II entra na base do IPI
+> > Uma empresa importou mercadoria industrializada com valor aduaneiro de R$ 100.000. Na data do registro da declaração para consumo, as alíquotas eram de 20% para o II e de 10% para o IPI. Na data do desembaraço, passaram a ser de 25% para o II e de 5% para o IPI. Desconsiderando encargos cambiais, os valores devidos de II e de IPI são, respectivamente,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 20.000 e R$ 5.000.</mark>
+> > (B) <mark style="background:#affad1">R$ 20.000 e R$ 6.000.</mark>
+> > (C) R$ 20.000 e R$ 12.000.
+> > (D) R$ 25.000 e R$ 6.250.
+> > (E) R$ 25.000 e R$ 12.500.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O IPI incide sobre o valor aduaneiro ==mais o II==. II: 100.000 × 20% = 20.000. IPI: (100.000 + 20.000) × 5% = ==R$ 6.000==.
+> > > **(A)** escolheu as alíquotas certas, mas calculou o IPI <span class="g-cond">só sobre o valor aduaneiro</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Acertar as datas e esquecer o II na base do IPI.
+> >
+> > > [!quote]- 📜 Texto literal — art. 239, RA
+> > > A base de cálculo do imposto, na importação, é o valor que servir ou que serviria de base para cálculo do imposto de importação, por ocasião do despacho aduaneiro, acrescido do montante desse imposto e dos encargos cambiais efetivamente pagos pelo importador ou dele exigíveis
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1523` e `:1550` (art. 239); alíquotas: `:866` e `:1518`
+
 ### 11/12
 
 > [!calendar]- 📅 11/12/2026 (2 dúvidas · clique para expandir)

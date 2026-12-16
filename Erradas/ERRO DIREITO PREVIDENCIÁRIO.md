@@ -20,6 +20,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/12
+
+> [!calendar]- 📅 15/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 15/12 10:00 · Direito Previdenciário · Treino de cadastro do segurado especial pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — depois de 30/6 ainda há 5 anos para atualizar
+> > José, segurado especial, não fez até 30/6/2026 a atualização anual do seu cadastro relativa a 2025. Em 2028, ele procura regularizar a situação. Com base na Lei nº 8.213/1991, é **correto** afirmar que a atualização
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">está vedada desde 1º/7/2026.</mark>
+> > (B) <mark style="background:#affad1">pode ser feita até 30/6/2031.</mark>
+> > (C) pode ser feita até 31/12/2030.
+> > (D) pode ser feita a qualquer tempo.
+> > (E) só pode ser feita se a contribuição sobre a comercialização tiver sido recolhida em época própria.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > São dois prazos: o normal, até <span class="g-prazo">30 de junho do ano seguinte</span>, e o limite, de ==5 anos contados dessa data==. Para 2025: 30/6/2026 + 5 anos = 30/6/2031.
+> > > **(A)** trata o prazo normal como fatal. O recolhimento em época própria só vira exigência <span class="g-cond">depois dos 5 anos</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | Situação |
+> > > | --- | --- |
+> > > | até 30/6 do ano seguinte | atualização no prazo |
+> > > | nos 5 anos seguintes | ainda pode atualizar |
+> > > | depois dos 5 anos | vedada; o período só conta com comercialização e recolhimento em época própria |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os 5 anos contam de 30/6, não do fim do ano-base.
+> >
+> > > [!quote]- 📜 Texto literal — art. 38-A, § 5º, Lei 8.213/1991
+> > > É vedada a atualização de que trata o § 1º deste artigo após o prazo de 5 (cinco) anos, contado da data estabelecida no § 4º deste artigo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:1324`, `:1358` e `:1666`
+
 ### 13/12
 
 > [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)

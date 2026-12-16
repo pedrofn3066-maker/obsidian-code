@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-18
-erros_heading: 7
+erros_heading: 8
 ---
 # ADI: lei federal ou estadual; ADC: só federal
 

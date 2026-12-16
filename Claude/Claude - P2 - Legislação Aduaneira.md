@@ -8,6 +8,162 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/12
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · a comunicação da busca pode ser verbal (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> A busca em veículo pode ocorrer antes das informações do transportador. A comunicação prévia é obrigatória, mas a forma é livre: ==verbal ou por escrito==. Desconfie de 'necessariamente escrita'.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Controle aduaneiro de veículos (RA, arts. 26 a 36 e 64)]] — `MATERIAS/P2 - Legislação Aduaneira.md:567`, `:616` e `:618`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · a anuência é exigida para o desembaraço, não para o registro da DUIMP (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Novo Processo de Importação = paralelismo. A DUIMP pode vir antes do LPCO deferido; o que trava sem anuência é o ==desembaraço==. Reincidência: mesmo ponto errado em 08/12.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] — `MATERIAS/P2 - Legislação Aduaneira.md:78`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · fato gerador é o desembaraço; a entrada é do II (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Dois impostos, dois fatos geradores: II = entrada da mercadoria; IPI = ==desembaraço==. Os dois são pagos no registro da declaração, e é isso que confunde.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Imposto | Fato gerador | Pagamento |
+> > | --- | --- | --- |
+> > | II | entrada no território aduaneiro (para o cálculo, registro da declaração) | registro da declaração |
+> > | IPI | desembaraço aduaneiro | registro da declaração |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] — `MATERIAS/P2 - Legislação Aduaneira.md:1518` e `:1536`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · a fiscalização não precisa ser sempre ininterrupta (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Fiscalização aduaneira: ==ininterrupta, em horários determinados ou eventual==. Exemplos da nota: bagagem em voo internacional é ininterrupta; mercadorias importadas e exportadas, em regra, em horários determinados.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Administração aduaneira (CF, art. 237; RA, arts. 15, 16 e 25)]] — `MATERIAS/P2 - Legislação Aduaneira.md:408` e `:419`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · receita de exportação é imune à COFINS (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Na exportação, ==só o IE==. IPI, ICMS, contribuições sociais e CIDE sobre a receita, IBS, CBS e IS são imunes por regra da CF. Viu outro tributo na exportação, desconfie.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Na exportação | Situação |
+> > | --- | --- |
+> > | IE | pode incidir |
+> > | IPI, ICMS, IS | imunes |
+> > | Contribuições sociais e CIDE sobre a receita | imunes |
+> > | IBS e CBS | imunes, com manutenção dos créditos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] — `MATERIAS/P2 - Legislação Aduaneira.md:743`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · S.A. aberta é Expressa, sem limite (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Expressa depende de ==quem é== a empresa; Limitada e Ilimitada, de ==quanto== ela pode pagar (até US$ 150 mil ou acima, por 6 meses). S.A. aberta e estatais: Expressa, sem limite.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Modalidade | Critério | Limite em 6 meses |
+> > | --- | --- | --- |
+> > | Expressa | forma: S.A. aberta, subsidiária integral, empresa pública, SEM | sem limite |
+> > | Limitada | capacidade até US$ 150 mil | US$ 50 mil ou US$ 150 mil |
+> > | Ilimitada | capacidade acima de US$ 150 mil | sem limite |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] — `MATERIAS/P2 - Legislação Aduaneira.md:128` e `:165`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · a Receita não tem discricionariedade sobre imunidade (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Imunidade não depende de conveniência da Receita. Alcança livro em papel ou eletrônico e os ==componentes da unidade didática==. O registro especial do papel é controle, e continua exigido.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: imunidades e exame de similaridade]] — `MATERIAS/P2 - Legislação Aduaneira.md:1301` e `:1303`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · base do IE é o preço normal (FOB), não o CIF (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Na exportação, o preço é o da mercadoria na saída: ==FOB==, sem frete e seguro internacionais. Valor aduaneiro é conversa do II.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] — `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1482`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · sem manifesto, presume-se declaração negativa de carga (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Silêncio vale como resposta: sem manifesto, há ==declaração negativa de carga==. Se depois aparecer carga, ela está sem cobertura documental.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]] — `MATERIAS/P2 - Legislação Aduaneira.md:635` e `:656`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · o RA não introduz normas primárias (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> O RA é o grande índice das leis aduaneiras: ==consolida, não cria==. Por isso cada artigo cita entre parênteses a lei de origem.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] — `MATERIAS/P2 - Legislação Aduaneira.md:199`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · loja franca fica na zona primária, não em porto seco (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Pense no *free shop* do aeroporto: fica na ==zona primária==. Porto seco é armazenagem e despacho. Reincidência: mesmo ponto errado em 08/12.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]] — `MATERIAS/P2 - Legislação Aduaneira.md:369` e `:384`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · crédito de II compensa outros tributos da RFB (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Compensação do II: ==débito próprio + qualquer tributo da RFB==. Duas barreiras: tributo devido no registro da declaração e crédito de terceiro.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: restituição e compensação]] — `MATERIAS/P2 - Legislação Aduaneira.md:1378` e `:1407`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · documentos são guardados pelo prazo decadencial (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Guarda de documentos acompanha o poder de lançar: ==prazo decadencial==. As 48 horas são outra coisa: prazo para comunicar sinistro com os documentos.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]] — `MATERIAS/P2 - Legislação Aduaneira.md:463` e `:473`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · descumprir a exportação temporária gera multa, não II (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Tributo não é castigo: o descumprimento da exportação temporária rende ==multa==; o retorno segue fora do II. Só a exportação **definitiva** desnacionaliza.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] — `MATERIAS/P2 - Legislação Aduaneira.md:950`
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · no extravio, o II se calcula pela data do lançamento (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Há declaração para consumo? Vale o **registro**. Não há declaração? Vale o ==dia do lançamento==. O manifesto revela o extravio, mas não fixa a data do cálculo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] — `MATERIAS/P2 - Legislação Aduaneira.md:862` e `:887` (art. 73, II, "c")
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · a entrada no território aduaneiro é o fato gerador do II (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Leia o comando: 'fato gerador do II' = ==entrada==; 'para efeito de cálculo' = **registro** da declaração. As duas frases são verdadeiras ao mesmo tempo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] — `MATERIAS/P2 - Legislação Aduaneira.md:860` e `:875` (arts. 72, 73, 74, II, e 238)
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · o piso da base inclui margem de 15% sobre custo mais tributos (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> Piso do IE em dois passos: (1) custo + tributos; (2) ==mais 15% sobre a soma==. R$ 805 seria 15% só sobre o custo, sem os tributos.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] — `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1486` (art. 214, § 2º)
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · o crédito não paga tributo devido no registro da declaração (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> Três perguntas: o débito é próprio? É de tributo da RFB? Nasceu ==fora do registro da declaração==? Três 'sim', pode compensar. Reincidência: mesmo ponto errado na bateria P2 de 15/12.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: restituição e compensação]] — `MATERIAS/P2 - Legislação Aduaneira.md:1378`, `:1407` e `:1409` (art. 113, § 1º)
+
+> [!question]- 15/12/2026 · P2 - Legislação Aduaneira · o II entra na base do IPI (análise enxuta do lote 6 da /aula)
+> **Explicação do Tutor:**
+> Calcule em escada: primeiro o II; depois some o II ao valor aduaneiro; só então aplique o IPI. Base do IPI = ==valor aduaneiro + II + encargos cambiais==. O IPI não entra na própria base.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] — `MATERIAS/P2 - Legislação Aduaneira.md:1523` e `:1550` (art. 239); alíquotas: `:866` e `:1518`
+
 ### 11/12
 
 > [!question]- 11/12/2026 · P2 - Legislação Aduaneira · termo inicial do prazo do REPEX (análise enxuta do lote R1 da /revisao S1)

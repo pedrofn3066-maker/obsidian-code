@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "avançado"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-15
+situacao: acertou depois
+volta_em: 2026-12-17
 erros_heading: 14
 ---
 # valor do adquirente só paga as respectivas operações; simplificado não dá crédito ao adquirente regular

@@ -1554,7 +1554,7 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
   - **renúncia:** o beneficiário abre mão da vantagem;
   - **retirada** pelo Estado: caducidade, contraposição, cassação, anulação e revogação.
 - **As três retiradas "menores"** (p. 118):
-  - **caducidade:** **lei superveniente** impede a situação antes consentida, uma "ilegalidade posterior" (lei proíbe o uso privativo do bem dado em permissão);
+  - **caducidade:** **lei superveniente** <mark style="background:rgba(255,0,0,0.25)">impede a situação antes consentida</mark>, uma "ilegalidade posterior" (lei proíbe o uso privativo do bem dado em permissão);
   - **contraposição ou derrubada:** **novo ato** com efeitos opostos ao anterior (exoneração × nomeação);
   - **cassação:** desfaz ato **válido** porque o beneficiário **descumpriu as condições** de manutenção; **vinculada** (só nas hipóteses legais) e **sancionatória** (CNH cassada, licença de construir cassada por descumprir normas de segurança).
 - **Autotutela** (Súmula 473 do STF): anular o ilegal e revogar o inconveniente (p. 120–121).

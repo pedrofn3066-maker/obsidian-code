@@ -18,9 +18,9 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "R3"
-situacao: ainda errando
-volta_em: 2026-12-15
-erros_heading: 1
+situacao: acertou depois
+volta_em: 2026-12-17
+erros_heading: 2
 ---
 # taxa de desconto do AVP é antes dos tributos sobre os lucros (não tributos diretos)
 

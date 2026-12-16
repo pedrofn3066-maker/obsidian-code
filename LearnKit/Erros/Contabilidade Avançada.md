@@ -1,6 +1,6 @@
 # Erros · Contabilidade Avançada
 
-Gerado por `python3 PY/learnkit-erros.py` em 14/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 15/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-181197321
 T | 12/11 08:35 · dividendo de participação avaliada pelo custo: até seis meses da compra, abate o investimento |
@@ -372,11 +372,11 @@ O | (D) o passivo aumenta e o PL diminui. |
 O | (E) nada muda no balanço. |
 I | Você marcou B; gabarito A. Causa: desatenção. Pela competência, só 1 dos 3 anos é despesa de X1; os outros 2 anos são despesa paga antecipadamente, um **ativo**. Corrigir tira despesa do resultado (o lucro sobe, então o **PL** aumenta) e cria o ativo. Nenhum passivo aparece: o aluguel já foi pago. **(B)** inventa um passivo onde só houve pagamento. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1198`. [[P2 - Contabilidade Avançada e de Custos#1. Ajustes de Encerramento por Competência (*Pro Rata Tempore*)]] |
 
-T | 14/12 05:12 · taxa de desconto do AVP é antes dos tributos sobre os lucros (não tributos diretos) |
-MCQ | Em relação à taxa aplicada para fins de desconto a valor presente de ativos e passivos, de acordo com o Pronunciamento Técnico CPC 12 - Ajuste a Valor Presente, assinale a afirmativa correta. |
-A | (C) É calculada antes dos tributos sobre os lucros. |
-O | (A) Deve ser líquida de efeitos fiscais. |
-O | (B) É calculada antes dos tributos diretos. |
-O | (D) É calculada com base na taxa dos empréstimos subsidiados. |
-O | (E) Deve seguir a mesma diretriz da taxa de desconto do valor justo. |
-I | Você marcou B; gabarito C. Causa: não sabia. No Ajuste a Valor Presente (CPC 12), a taxa de desconto é bruta, calculada antes dos tributos sobre os lucros (item 26). A letra B erra ao trocar a expressão normativa 'tributos sobre os lucros' por 'tributos diretos' (termo mais amplo que não corresponde ao CPC 12); a letra A erra ao dizer 'líquida de efeitos fiscais'. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1667 · Questoes/Provas/FGV 2022 - SEFAZ-AM - AFTE (Prova II).md:262. [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]] |
+T | 15/12 10:00 · taxa de mercado prevalece sobre a contratual favorecida |
+MCQ | Uma companhia vendeu mercadorias para recebimento em 24 meses, cobrando de um cliente especial 0,5% ao mês. Na data da venda, a taxa de mercado para operação equivalente era de 1,0% ao mês; um ano depois, passou a 1,3%. Não houve renegociação. No ajuste a valor presente do recebível, a companhia deve usar a taxa de |
+A | (E) 1,0%, apurada antes dos tributos sobre os lucros e mantida até a liquidação. |
+O | (A) 0,5%, apurada antes dos tributos sobre os lucros e mantida até a liquidação. |
+O | (B) 1,0%, apurada líquida dos tributos sobre os lucros e mantida até a liquidação. |
+O | (C) 1,0%, apurada líquida dos tributos sobre os lucros e substituída por 1,3% no segundo ano. |
+O | (D) 1,0%, apurada antes dos tributos sobre os lucros e substituída por 1,3% no segundo ano. |
+I | Você marcou A; gabarito E. O AVP mede quanto o recebível vale **no mercado**, não o favor dado ao cliente. Por isso se usa a taxa de mercado na data da operação (1,0%), antes dos tributos e mantida até a liquidação. **(A)** acerta a taxa bruta e a manutenção, mas usa a taxa contratual favorecida. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1668`. [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]] |

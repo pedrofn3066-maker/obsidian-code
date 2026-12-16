@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "1"
 situacao: ainda errando
-volta_em: 2026-12-15
+volta_em: 2026-12-16
 erros_heading: 6
 ---
 # exportação sem saída existe (RIPI, art. 19): moeda nacional vale e uso por terceiro no País não descaracteriza

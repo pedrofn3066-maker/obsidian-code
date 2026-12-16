@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/12
+
+> [!question]- 15/12/2026 · P2 - Contabilidade Avançada e de Custos · taxa de mercado prevalece sobre a contratual favorecida (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Taxa do AVP em quatro filtros: ==de mercado==, da data original, antes dos tributos e sem recálculo posterior. Taxa favorecida a cliente especial ou parte relacionada é descartada. Ontem o erro foi na taxa bruta, que hoje você acertou; falta fixar a taxa de mercado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta | Regra |
+> > | --- | --- |
+> > | Qual taxa? | a de mercado, não a favorecida |
+> > | De que data? | a da operação original |
+> > | Bruta ou líquida? | antes dos tributos sobre os lucros |
+> > | Muda depois? | não, salvo novação ou renegociação substantiva |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1668`
+
 ### 14/12
 
 > [!question]- 14/12/2026 · P2 - Contabilidade Avançada e de Custos · taxa de desconto do AVP é antes dos tributos sobre os lucros (não tributos diretos) (análise enxuta do lote R3 da /revisao)

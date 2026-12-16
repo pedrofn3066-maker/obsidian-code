@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-15
+situacao: acertou depois
+volta_em: 2026-12-17
 erros_heading: 14
 ---
 # a opção do adquirente se exerce exclusivamente pelo recolhimento, sem comunicação prévia

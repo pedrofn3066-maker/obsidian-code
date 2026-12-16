@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 15/12
+
+> [!question]- 15/12/2026 · P2 - Reforma Tributária · 0,1% e 0,9% é 2026; em 2027 e 2028 o IBS é 0,05% + 0,05% (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Separe pelo ano: ==0,1% e 0,9% só em 2026==. Em 2027 e 2028, IBS de 0,05% estadual mais 0,05% municipal, e CBS reduzida em 0,1 ponto percentual. Você trocou os dois períodos em 14/12 e em 15/12.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ano | IBS | CBS |
+> > | --- | --- | --- |
+> > | 2026 | 0,1% estadual | 0,9% |
+> > | 2027 e 2028 | 0,05% estadual + 0,05% municipal | reduzida em 0,1 p.p. |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] — `MATERIAS/P2 - Reforma Tributária.md:4764`, `:4766` e `:4825`
+
 ### 14/12
 
 > [!question]- 14/12/2026 · P2 - Reforma Tributária · a opção do adquirente se exerce exclusivamente pelo recolhimento, sem comunicação prévia (análise enxuta do lote P3 da /slot S3)

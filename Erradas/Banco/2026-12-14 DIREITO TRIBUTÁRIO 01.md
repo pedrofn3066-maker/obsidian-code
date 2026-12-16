@@ -18,8 +18,8 @@ conf: ""
 causa: "desatenção"
 nivel: "intermediário"
 lote: "R2"
-situacao: ainda errando
-volta_em: 2026-12-15
+situacao: acertou depois
+volta_em: 2026-12-17
 erros_heading: 2
 ---
 # IPVA compete ao Estado do domicílio do proprietário (herdeira), não do falecido

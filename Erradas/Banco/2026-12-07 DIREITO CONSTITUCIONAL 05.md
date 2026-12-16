@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: dominado
 volta_em: 2026-12-29
-erros_heading: 7
+erros_heading: 8
 ---
 # ADC é só de lei federal; difuso por qualquer juiz, tribunal sob reserva de plenário
 

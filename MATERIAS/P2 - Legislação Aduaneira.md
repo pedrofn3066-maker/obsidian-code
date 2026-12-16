@@ -75,7 +75,7 @@ status: esqueleto
 - **Onde está a transição, segundo o PDF** (p. 17–18):
   - **exportação:** só **DU-E** e LPCO; a DE e o RE do Siscomex acabaram;
   - **importação:** a **DUIMP** e o LPCO <mark style="background:rgba(255,0,0,0.25)">convivem com a</mark> **DI** e a **LI**, conforme o cronograma de desligamento da RFB e da SECEX.
-- **Novo Processo de Importação** (p. 6 e 10): a DUIMP pode ser registrada **antes** do deferimento do LPCO (registro antecipado; licença e despacho correm **em paralelo**). A anuência tem de estar deferida para o **desembaraço**.
+- **Novo Processo de Importação** (p. 6 e 10): a DUIMP pode ser registrada **antes** do deferimento do LPCO (registro antecipado; licença e despacho correm **em paralelo**). <mark style="background:rgba(255,0,0,0.25)">A anuência tem de estar deferida para o</mark> **desembaraço**.
 - **Licença para várias declarações** (art. 5º-A): a licença ou autorização emitida pelo Portal Único ampara **mais de uma** declaração única, dentro do limite de prazo, quantidade ou valor.
 
 > [!quote]- Texto literal: Decreto 660/1992, arts. 1º a 3º, caput, 4º e 9º-A, caput (Planalto)
@@ -162,7 +162,7 @@ status: esqueleto
 > § 3º Os limites estabelecidos neste artigo aplicam-se, inclusive, às operações de:
 > I - importação por conta e ordem de terceiros, em relação ao adquirente de mercadoria importada por sua conta e ordem; e
 > II - importação por encomenda, tanto em relação à pessoa jurídica importadora quanto em relação ao encomendante predeterminado.
-> § 4º O declarante de mercadorias habilitado na modalidade Expressa ou Ilimitada não está sujeito aos limites de operação de que trata este artigo.
+> § 4º O declarante de mercadorias habilitado na modalidade Expressa ou Ilimitada <mark style="background:rgba(255,0,0,0.25)">não está sujeito aos limites de operação</mark> de que trata este artigo.
 >
 > Art. 19. Estão dispensados da habilitação para atuarem no comércio exterior como declarantes de mercadorias:
 > I - as pessoas físicas, quando realizarem operações de comércio exterior em seus próprios nomes, observado o disposto no § 3º do art. 4º e ressalvado o disposto no inciso III do parágrafo único;
@@ -196,7 +196,7 @@ status: esqueleto
 - **Argumentos da autonomia** (p. 29-30): (I) princípios e institutos próprios: universalidade do controle aduaneiro (alcança todos os bens e veículos), defesa comercial, regimes aduaneiros especiais e aplicados em áreas especiais; (II) complexo de relações jurídicas do comércio internacional; (III) dinamismo próprio dessas relações; (IV) necessidade de controle governamental; (V) extrapola o tributário: protege segurança nacional, saúde e concorrência leal.
   - ⚠️ Há infração aduaneira com **perdimento** <mark style="background:rgba(255,0,0,0.25)">sem prejuízo à arrecadação</mark>, como a interposição fraudulenta de terceiros (p. 30).
 - **Competência para legislar:** a CF não fala em "Direito Aduaneiro"; como compete <mark>privativamente à União</mark> legislar sobre comércio exterior (art. 22, VIII), a competência sobre Direito Aduaneiro é privativa da União (p. 30).
-- **Regulamento Aduaneiro (Decreto 6.759/2009):** norma **infralegal**; <mark style="background:rgba(255,0,0,0.25)">não traz norma jurídica primária</mark>, só reproduz e disciplina leis esparsas, consolidando-as. A legislação aduaneira não se esgota nele (há, por exemplo, as instruções normativas da RFB) (p. 30-31). ⚠️ Item inédito: dizer que o RA introduz as normas primárias do sistema está **errado** (p. 33).
+- **Regulamento Aduaneiro (Decreto 6.759/2009):** norma **infralegal**; <mark style="background:rgba(255,0,0,0.25)">não traz norma jurídica primária</mark>, <mark style="background:rgba(255,0,0,0.25)">só reproduz e disciplina leis esparsas</mark>, consolidando-as. A legislação aduaneira não se esgota nele (há, por exemplo, as instruções normativas da RFB) (p. 30-31). ⚠️ Item inédito: dizer que o RA introduz as normas primárias do sistema está **errado** (p. 33).
 
 > [!quote]- Texto literal: CF, art. 22, caput e VIII (Planalto)
 > Art. 22. Compete privativamente à União legislar sobre:
@@ -381,7 +381,7 @@ status: esqueleto
 >
 > III - remessas postais internacionais.
 >
-> Parágrafo único. Poderão ainda ser alfandegados, em zona primária, recintos destinados à instalação de lojas francas.
+> Parágrafo único. Poderão ainda ser alfandegados, <mark style="background:rgba(255,0,0,0.25)">em zona primária</mark>, recintos destinados à instalação de lojas francas.
 >
 > Art. 10. A Secretaria da Receita Federal do Brasil poderá, no âmbito de sua competência, editar atos normativos para a implementação do disposto neste Capítulo.
 >
@@ -416,7 +416,7 @@ status: esqueleto
 >
 > Parágrafo único. As atividades de fiscalização de tributos incidentes sobre as operações de comércio exterior serão supervisionadas e executadas por Auditor-Fiscal da Receita Federal do Brasil (Lei nº 5.172, de 1966, arts. 142, 194 e 196; Lei nº 4.502, de 1964, art. 93; Lei nº 10.593, de 6 de dezembro de 2002, art. 6º, com a redação dada pela Lei nº 11.457, de 16 de março de 2007, art. 9º). (Incluído pelo Decreto nº 7.213, de 2010).
 >
-> Art. 16. A fiscalização aduaneira poderá ser ininterrupta, em horários determinados, ou eventual, nos portos, aeroportos, pontos de fronteira e recintos alfandegados (Decreto-Lei nº 37, de 1966, art. 36, caput, com a redação dada pela Lei nº 10.833, de 29 de dezembro de 2003, art. 77).
+> Art. 16. A fiscalização aduaneira poderá ser <mark style="background:rgba(255,0,0,0.25)">ininterrupta, em horários determinados, ou eventual</mark>, nos portos, aeroportos, pontos de fronteira e recintos alfandegados (Decreto-Lei nº 37, de 1966, art. 36, caput, com a redação dada pela Lei nº 10.833, de 29 de dezembro de 2003, art. 77).
 >
 > § 1º A administração aduaneira determinará os horários e as condições de realização dos serviços aduaneiros, nos locais referidos no caput (Decreto-Lei nº 37, de 1966, art. 36, § 1º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
 >
@@ -470,7 +470,7 @@ status: esqueleto
 - **Sigilo bancário:** a LC 105/2001, art. 6º, permite o exame de dados bancários com **processo administrativo instaurado ou procedimento fiscal em curso** e exame **indispensável**; o STF declarou a lei constitucional em 2016. Os dados passam a sigilo fiscal: "**transferência de sigilo**", não quebra (p. 65-66).
 
 > [!quote]- Texto literal: RA, arts. 18, 19, 21, 22 e 24
-> Art. 18. O importador, o exportador ou o adquirente de mercadoria importada por sua conta e ordem têm a obrigação de manter, em boa guarda e ordem, os documentos relativos às transações que realizarem, pelo prazo decadencial estabelecido na legislação tributária a que estão submetidos, e de apresentá-los à fiscalização aduaneira quando exigidos (Lei nº 10.833, de 2003, art. 70, caput):
+> Art. 18. O importador, o exportador ou o adquirente de mercadoria importada por sua conta e ordem têm a obrigação de manter, em boa guarda e ordem, os documentos relativos às transações que realizarem, <mark style="background:rgba(255,0,0,0.25)">pelo prazo decadencial estabelecido na legislação tributária</mark> a que estão submetidos, e de apresentá-los à fiscalização aduaneira quando exigidos (Lei nº 10.833, de 2003, art. 70, caput):
 >
 > § 1º Os documentos de que trata o caput compreendem os documentos de instrução das declarações aduaneiras, a correspondência comercial, incluídos os documentos de negociação e cotação de preços, os instrumentos de contrato comercial, financeiro e cambial, de transporte e seguro das mercadorias, os registros contábeis e os correspondentes documentos fiscais, bem como outros que a Secretaria da Receita Federal do Brasil venha a exigir em ato normativo (Lei nº 10.833, de 2003, art. 70, § 1º).
 >
@@ -615,7 +615,7 @@ status: esqueleto
 >
 > Art. 34. A autoridade aduaneira poderá proceder a buscas em qualquer veículo para prevenir e reprimir a ocorrência de infração à legislação aduaneira, inclusive em momento anterior à prestação das informações referidas no art. 31 (Decreto-Lei nº 37, de 1966, art. 37, § 4º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
 >
-> § 1º A busca a que se refere o caput será precedida de comunicação, verbal ou por escrito, ao responsável pelo veículo.
+> § 1º A busca a que se refere o caput será precedida de comunicação, <mark style="background:rgba(255,0,0,0.25)">verbal ou por escrito</mark>, ao responsável pelo veículo.
 >
 > § 2º A Secretaria da Receita Federal do Brasil disporá sobre os casos excepcionais em que será realizada a visita a embarcações, prevista no art. 32 da Lei nº 5.025, de 10 de junho de 1966 (Decreto-Lei nº 37, de 1966, art. 37, § 3º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
 >
@@ -653,7 +653,7 @@ status: esqueleto
 >
 > Art. 43. Para cada ponto de descarga no território aduaneiro, o veículo deverá trazer tantos manifestos quantos forem os locais, no exterior, em que tiver recebido carga.
 >
-> Parágrafo único. A não-apresentação de manifesto ou declaração de efeito equivalente, em relação a qualquer ponto de escala no exterior, será considerada declaração negativa de carga.
+> Parágrafo único. A não-apresentação de manifesto ou declaração de efeito equivalente, em relação a qualquer ponto de escala no exterior, será considerada <mark style="background:rgba(255,0,0,0.25)">declaração negativa de carga</mark>.
 >
 > Art. 44. O manifesto de carga conterá:
 >
@@ -740,7 +740,7 @@ status: esqueleto
   - **2029 a 2032:** redução progressiva do ICMS e do ISS, com aumento escalonado do IBS;
   - **2033:** sobre o consumo e a importação, só CBS, IBS e, quando cabível, IS.
 - **Competência:** II e IE são da União (CF, art. 153, I e II), como o IPI, o PIS/COFINS-Importação e as CIDE (art. 149, <mark>competência exclusiva da União</mark>); as taxas do Siscomex e do Mercante se apoiam no art. 145, II; o ICMS-Importação é estadual (art. 155, § 2º, IX, "a"); o **IBS** é de competência **compartilhada** entre Estados, DF e Municípios, gerido por Comitê Gestor (art. 156-A) (p. 5-6).
-- **Na exportação** só incide o **IE**. Tudo o mais é **imunidade**: IPI (art. 153, § 3º, III), ICMS (art. 155, § 2º, X, "a"), contribuições sociais e CIDE sobre receitas de exportação (art. 149, § 2º, I), IBS e CBS (art. 156-A, § 1º, III, com manutenção dos créditos) e IS (art. 153, § 6º, I) (p. 6-7).
+- **Na exportação** só incide o **IE**. Tudo o mais é **imunidade**: IPI (art. 153, § 3º, III), ICMS (art. 155, § 2º, X, "a"), <mark style="background:rgba(255,0,0,0.25)">contribuições sociais e CIDE sobre receitas de exportação</mark> (art. 149, § 2º, I), IBS e CBS (art. 156-A, § 1º, III, com manutenção dos créditos) e IS (art. 153, § 6º, I) (p. 6-7).
 - **Extrafiscalidade** → exceções aos princípios (p. 8-10):
 
 | Tributo | Legalidade (alterar alíquota) | Anterioridade anual | Noventena |
@@ -870,7 +870,7 @@ status: esqueleto
 - **Abandono** (art. 642): 90 dias da descarga (ou do aviso de chegada da remessa no regime comum); 45 dias após o prazo do entreposto, após o prazo em recinto de zona secundária ou da chegada da bagagem; 60 dias da notificação do art. 640; e as hipóteses do § 1º (30 dias da ciência da relevação ou do direito de retomar; despacho interrompido por 60 dias). Antes do perdimento, o importador pode iniciar o despacho pagando tributos, juros, multa de mora e despesas de armazenagem (art. 643) (p. 33-34).
 
 > [!quote]- Texto literal: RA, arts. 72, 73, 642 e 643
-> Art. 72. O fato gerador do imposto de importação é a entrada de mercadoria estrangeira no território aduaneiro (Decreto-Lei nº 37, de 1966, art. 1º, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+> Art. 72. O fato gerador do imposto de importação é <mark style="background:rgba(255,0,0,0.25)">a entrada de mercadoria estrangeira no território aduaneiro</mark> (Decreto-Lei nº 37, de 1966, art. 1º, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
 >
 > § 1º Para efeito de ocorrência do fato gerador, considera-se entrada no território aduaneiro a mercadoria que conste como importada e cujo extravio tenha sido verificado pela autoridade aduaneira (Decreto-Lei nº 37, de 1966, art. 1º, § 2º com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º). (Redação dada pelo Decreto nº 8.010, de 2013)
 >
@@ -884,7 +884,7 @@ status: esqueleto
 >
 > I - na data do registro da declaração de importação de mercadoria submetida a despacho para consumo;
 >
-> II - no dia do lançamento do correspondente crédito tributário, quando se tratar de:
+> II - <mark style="background:rgba(255,0,0,0.25)">no dia do lançamento</mark> do correspondente crédito tributário, quando se tratar de:
 >
 > a) bens contidos em remessa postal internacional não sujeitos ao regime de importação comum;
 >
@@ -947,7 +947,7 @@ status: esqueleto
 ### II: não ocorrência e não incidência
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Não constitui fato gerador** (art. 74): (I) <mark>pescado capturado fora das águas territoriais por empresa localizada no País</mark>, cumpridas as regras da pesca; (II) retorno de mercadoria em **exportação temporária**, <mark style="background:rgba(255,0,0,0.25)">ainda que descumprido o regime</mark> (cabe a multa do art. 724) (p. 36). ⚠️ O critério do inciso I é a **empresa localizada no território**, e não "navio de bandeira brasileira" (item de 2026, p. 40-41).
+- **Não constitui fato gerador** (art. 74): (I) <mark>pescado capturado fora das águas territoriais por empresa localizada no País</mark>, cumpridas as regras da pesca; (II) retorno de mercadoria em **exportação temporária**, <mark style="background:rgba(255,0,0,0.25)">ainda que descumprido o regime</mark> (<mark style="background:rgba(255,0,0,0.25)">cabe a multa do art. 724</mark>) (p. 36). ⚠️ O critério do inciso I é a **empresa localizada no território**, e não "navio de bandeira brasileira" (item de 2026, p. 40-41).
 - **Mercadoria estrangeira** inclui a nacional ou nacionalizada exportada **em definitivo** que retorna (desnacionalizou-se): sobre ela incide II (art. 70, caput). Segundo o PDF, o STF julgou a regra **constitucional** na **ADPF 400** (março de 2026, unanimidade): importa de onde o produto vem, não onde nasceu (p. 36-37).
 - **Exceções do art. 70** (o retorno **não** é estrangeiro): consignação não vendida no prazo; <mark>defeito técnico, reparo ou substituição</mark>; mudança na sistemática de importação do país de destino; guerra ou calamidade pública; outros fatores alheios à vontade do exportador. ⚠️ Mas máquinas e equipamentos nacionais exportados por **empresa de engenharia** para obra no exterior **voltam como estrangeiros** (parágrafo único) (p. 37-39). "Toda mercadoria exportada que retorne é estrangeira" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (AFRFB 2012, p. 41).
 - **Não incidência sobre mercadoria estrangeira** (art. 71): (I) erro inequívoco ou comprovado de expedição, com redestinação ou devolução; (II) reposição de mercadoria idêntica, em igual quantidade e valor, que se revelou defeituosa após o desembaraço; (III) mercadoria com **perdimento**, <mark style="background:rgba(255,0,0,0.25)">salvo se não localizada, consumida ou revendida</mark>; (IV) devolvida ao exterior **antes do registro** da declaração; (V) embarcação construída no Brasil que volta ao registro brasileiro, de subsidiária integral para a mesma empresa; (VI) destruída sob controle aduaneiro, sem ônus para a Fazenda, antes do desembaraço (a autoridade pode indeferir, § 2º-A); (VII) em **trânsito de passagem**, <mark>acidentalmente destruída</mark> (p. 39-40).
@@ -1300,7 +1300,7 @@ status: esqueleto
 
 - O RA traz **uma só** imunidade do II: <mark>livros, jornais, periódicos e o papel destinado a sua impressão</mark> (art. 211-A; CF, art. 150, VI, "d"). Controle: **registro especial** na RFB de quem comercializa, importa ou adquire esse papel; desviar a finalidade gera responsabilidade pelos tributos (art. 211-B) (p. 63-64).
 - **Literalidade × STF** (p. 64-66): as importações por entes federativos e autarquias, partidos políticos e instituições de educação ou assistência social aparecem no RA como **isenção** (art. 136, I, "a" e "b"). Para o STF, a imunidade alcança os impostos em geral, inclusive o II: imunidade recíproca de Município importador (AI 518.405 AgR) e de entidade assistencial sem fins lucrativos que incorpora o bem ao patrimônio e o usa nas finalidades (RE 626.293; AI 481.586 AgR). Na prova: literalidade → **isenção**; jurisprudência → **imunidade**.
-- No **Analista 2023** (FGV), a imunidade do livro alcançava os <mark>componentes eletrônicos que integram unidade didática com fascículos impressos</mark> (C); a imunidade cobre livros eletrônicos (SV 57) e não depende de discricionariedade da RFB (p. 76-77).
+- No **Analista 2023** (FGV), a imunidade do livro alcançava os <mark><mark style="background:rgba(255,0,0,0.25)">componentes eletrônicos que integram unidade didática com fascículos impressos</mark></mark> (C); a imunidade cobre livros eletrônicos (SV 57) e não depende de discricionariedade da RFB (p. 76-77).
 - **Exame de similaridade:** condição para fruir isenção ou redução do II (art. 118); protege a indústria nacional (as beneficiadas devem preferir material nacional, art. 205). Feito pela **SECEX**, antes da importação, no controle administrativo (módulo **LPCO** do Portal Único). Critérios: <mark>qualidade, preço e prazo de entrega</mark> (art. 190); o preço compara com o custo CIF mais tributos (p. 66-67).
 - **Dispensados da similaridade** (art. 201): bagagem; missões diplomáticas e organismos internacionais; amostras e remessas sem valor comercial; partes para aeronaves ou embarcações **estrangeiras**; gêneros de primeira necessidade sujeitos a contingenciamento; partes e ferramentas que acompanham equipamento isento ou para seu reparo; doações a entidades sem fins lucrativos; loja franca; urnas eletrônicas; pesquisa científica até o limite anual (p. 67).
 
@@ -1404,9 +1404,9 @@ status: esqueleto
 >
 > Parágrafo único. O protesto do importador, quanto a erro sobre quantidade ou qualidade de mercadoria, ou quando ocorrer avaria, deverá ser apresentado antes da saída desta do recinto alfandegado, salvo quando, a critério da autoridade aduaneira, houver inequívoca demonstração do alegado (Decreto-Lei nº 37, de 1966, art. 28, § 2º).
 >
-> Art. 113. O importador que apurar crédito relativo ao imposto, passível de restituição ou de ressarcimento, poderá utilizá-lo na compensação de débitos próprios relativos a quaisquer tributos e contribuições administrados pela Secretaria da Receita Federal do Brasil (Lei nº 9.430, de 1996, art. 74, caput, com a redação dada pela Lei nº 10.637, de 2002, art. 49).
+> Art. 113. O importador que apurar crédito relativo ao imposto, passível de restituição ou de ressarcimento, poderá utilizá-lo na compensação de débitos próprios relativos a <mark style="background:rgba(255,0,0,0.25)">quaisquer tributos e contribuições administrados</mark> pela Secretaria da Receita Federal do Brasil (Lei nº 9.430, de 1996, art. 74, caput, com a redação dada pela Lei nº 10.637, de 2002, art. 49).
 >
-> § 1º O crédito apurado pelo importador, nos termos do caput, não poderá ser utilizado para compensar crédito tributário, relativo a tributos ou contribuições, devido no momento do registro da declaração de importação (Lei nº 9.430, de 1996, art. 74, § 3º, inciso II, com a redação dada pela Lei nº 10.637, de 2002, art. 49).
+> § 1º O crédito apurado pelo importador, nos termos do caput, não poderá ser utilizado para compensar crédito tributário, relativo a tributos ou contribuições, <mark style="background:rgba(255,0,0,0.25)">devido no momento do registro da declaração de importação</mark> (Lei nº 9.430, de 1996, art. 74, § 3º, inciso II, com a redação dada pela Lei nº 10.637, de 2002, art. 49).
 >
 > § 2º A Secretaria da Receita Federal do Brasil disciplinará o disposto neste artigo (Lei nº 9.430, de 1996, art. 74, § 14, com a redação dada pela Lei nº 11.051, de 29 de dezembro de 2004, art. 4º).
 
@@ -1479,11 +1479,11 @@ status: esqueleto
 >
 > Parágrafo único. Para efeito de cálculo do imposto, considera-se ocorrido o fato gerador na data de registro do registro de exportação no Sistema Integrado de Comércio Exterior (SISCOMEX) (Decreto-Lei nº 1.578, de 1977, art. 1º, § 1º).
 >
-> Art. 214. A base de cálculo do imposto é o preço normal que a mercadoria, ou sua similar, alcançaria, ao tempo da exportação, em uma venda em condições de livre concorrência no mercado internacional, observadas as normas expedidas pela Câmara de Comércio Exterior (Decreto-Lei nº 1.578, de 1977, art. 2º, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 51).
+> Art. 214. A base de cálculo do imposto é o preço normal que a mercadoria, ou sua similar, alcançaria, ao tempo da exportação, em uma venda em condições de <mark style="background:rgba(255,0,0,0.25)">livre concorrência no mercado internacional</mark>, observadas as normas expedidas pela Câmara de Comércio Exterior (Decreto-Lei nº 1.578, de 1977, art. 2º, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 51).
 >
 > § 1º Quando o preço da mercadoria for de difícil apuração ou for suscetível de oscilações bruscas no mercado internacional, a Câmara de Comércio Exterior fixará critérios específicos ou estabelecerá pauta de valor mínimo, para apuração da base de cálculo (Decreto-Lei nº 1.578, de 1977, art. 2º, § 2º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 51).
 >
-> § 2º Para efeito de determinação da base de cálculo do imposto, o preço de venda das mercadorias exportadas não poderá ser inferior ao seu custo de aquisição ou de produção, acrescido dos impostos e das contribuições incidentes e da margem de lucro de quinze por cento sobre a soma dos custos, mais impostos e contribuições (Decreto-Lei nº 1.578, de 1977, art. 2º, § 3º, com a redação dada pela Lei nº 9.716, de 1998, art. 1º).
+> § 2º Para efeito de determinação da base de cálculo do imposto, o preço de venda das mercadorias exportadas não poderá ser inferior ao seu custo de aquisição ou de produção, acrescido dos impostos e das contribuições incidentes e da <mark style="background:rgba(255,0,0,0.25)">margem de lucro de quinze por cento sobre a soma dos custos, mais impostos e contribuições</mark> (Decreto-Lei nº 1.578, de 1977, art. 2º, § 3º, com a redação dada pela Lei nº 9.716, de 1998, art. 1º).
 >
 > Art. 215. O imposto será calculado pela aplicação da alíquota de trinta por cento sobre a base de cálculo (Decreto-Lei nº 1.578, de 1977, art. 3º, caput, com a redação dada pela Lei nº 9.716, de 1998, art. 1º).
 >
@@ -1533,7 +1533,7 @@ status: esqueleto
 >
 > § 2º Na determinação da base de cálculo do imposto de que trata o caput, será excluído o valor depreciado decorrente de avaria ocorrida em produto.
 >
-> Art. 238. O fato gerador do imposto, na importação, é o desembaraço aduaneiro de produto de procedência estrangeira (Lei nº 4.502, de 1964, art. 2º, inciso I).
+> Art. 238. O fato gerador do imposto, na importação, é o <mark style="background:rgba(255,0,0,0.25)">desembaraço aduaneiro</mark> de produto de procedência estrangeira (Lei nº 4.502, de 1964, art. 2º, inciso I).
 >
 > § 1º Para efeito do disposto no caput, considera-se ocorrido o desembaraço aduaneiro da mercadoria que constar como importada e cujo extravio tenha sido verificado pela autoridade aduaneira, inclusive na hipótese de mercadoria sob regime suspensivo de tributação (Lei nº 4.502, de 1964, art. 2º, § 3º com a redação dada pela Lei n 10.833, de 2003, art. 80; e Decreto-Lei nº 37, de 1966, arts. 1º, § 4º, inciso I, e 25, caput, ambos com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
 >
@@ -1547,7 +1547,7 @@ status: esqueleto
 >
 > § 4º Na hipótese de diferença percentual superior à fixada no § 3º, será exigido o imposto somente em relação ao que exceder a um por cento.
 >
-> Art. 239. A base de cálculo do imposto, na importação, é o valor que servir ou que serviria de base para cálculo do imposto de importação, por ocasião do despacho aduaneiro, acrescido do montante desse imposto e dos encargos cambiais efetivamente pagos pelo importador ou dele exigíveis (Lei nº 4.502, de 1964, art. 14, inciso I, alínea “b”).
+> Art. 239. A base de cálculo do imposto, na importação, é o valor que servir ou que serviria de base para cálculo do imposto de importação, por ocasião do despacho aduaneiro, <mark style="background:rgba(255,0,0,0.25)">acrescido do montante desse imposto e dos encargos cambiais</mark> efetivamente pagos pelo importador ou dele exigíveis (Lei nº 4.502, de 1964, art. 14, inciso I, alínea “b”).
 >
 > § 1º O disposto no caput não se aplica para o cálculo do imposto incidente na importação de:
 >

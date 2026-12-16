@@ -37,6 +37,43 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/12
+
+> [!calendar]- 📅 15/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 15/12 09:37 · Direito Administrativo · Treino de extinção do ato administrativo pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — lei nova que proíbe a situação é caducidade, não revogação
+> > O Município Alfa concedeu a Carla, regularmente, licença para manter um bar. Dois anos depois, lei municipal proibiu essa atividade naquela zona da cidade, e a Administração extinguiu a licença. A extinção se deu por
+> >
+> > (A) <mark style="background:#affad1">caducidade, pois norma posterior tornou inadmissível a situação antes consentida.</mark>
+> > (B) cassação, pois a beneficiária deixou de atender às condições de manutenção da licença.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">revogação, pois o interesse público superveniente tornou a licença inconveniente.</mark>
+> > (D) contraposição, pois foi editado ato com efeitos opostos aos da licença.
+> > (E) anulação, pois a licença passou a contrariar a lei.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Pergunte **por que** o ato morre. Aqui foi uma ==lei superveniente== que proibiu a situação: caducidade.
+> > > **(C)** troca a causa: revogação é juízo de <span class="g-cond">conveniência e oportunidade</span> da Administração, e licença é ato <span class="g-cond">vinculado</span>, que não se revoga.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Extinção | Causa |
+> > > | --- | --- |
+> > > | Caducidade | lei superveniente proíbe a situação |
+> > > | Cassação | beneficiário descumpre as condições |
+> > > | Revogação | conveniência e oportunidade; só ato discricionário |
+> > > | Contraposição | novo ato com efeitos opostos |
+> > > | Anulação | ilegalidade de origem |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Fato novo não basta para ser revogação: se o fato novo é uma lei que proíbe, é caducidade.
+> >
+> > > [!tip] 💡 Macete
+> > > Licença é vinculada: revogação já sai das opções.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:1557` e o rol dos atos que não se revogam, em *Revogação e convalidação*
+
 ### 14/12
 
 > [!calendar]- 📅 14/12/2026 (1 dúvida · clique para expandir)

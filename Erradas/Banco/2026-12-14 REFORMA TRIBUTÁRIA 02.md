@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "avançado"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-15
+situacao: acertou depois
+volta_em: 2026-12-17
 erros_heading: 13
 ---
 # o simplificado não gera crédito ao adquirente regular; é opcional, mas ato conjunto pode impô-lo nas vendas a não contribuintes

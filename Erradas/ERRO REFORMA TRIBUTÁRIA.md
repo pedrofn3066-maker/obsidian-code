@@ -46,6 +46,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 15/12
+
+> [!calendar]- 📅 15/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 15/12 10:00 · Reforma Tributária · Treino de transição do IBS e da CBS pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — 0,1% e 0,9% é 2026; em 2027 e 2028 o IBS é 0,05% + 0,05%
+> > Em 2027, morre Paulo, domiciliado em Minas Gerais. Ele deixa para Lia, domiciliada em São Paulo, uma casa na Bahia e um automóvel, depois registrado em nome dela. No mesmo ano, Lia abre uma loja sujeita ao regime regular do IBS e da CBS. Nesse contexto hipotético, é **correto** afirmar que
+> >
+> > (A) o ITCMD sobre a casa compete a Minas Gerais, Estado do domicílio do falecido.
+> > (B) o IPVA dos exercícios seguintes ao registro compete a Minas Gerais, Estado do domicílio do falecido.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o IBS será cobrado em 2027 à alíquota estadual de 0,1%, e a CBS, à alíquota de 0,9%.</mark>
+> > (D) <mark style="background:#affad1">o IBS será cobrado em 2027 às alíquotas de 0,05% estadual e 0,05% municipal, com a CBS reduzida em 0,1 ponto percentual.</mark>
+> > (E) a alíquota máxima do ITCMD é fixada por lei complementar aprovada pelo Congresso Nacional.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > 2026 é o ano de ==teste==: IBS de <span class="g-num">0,1%</span> e CBS de <span class="g-num">0,9%</span>. Em <span class="g-prazo">2027 e 2028</span>, o IBS se divide em ==0,05% estadual + 0,05% municipal==, e a CBS é cobrada com redução de 0,1 ponto percentual.
+> > > **(C)** leva as alíquotas de 2026 para 2027.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ano | IBS | CBS |
+> > > | --- | --- | --- |
+> > > | 2026 | 0,1% estadual | 0,9% |
+> > > | 2027 e 2028 | 0,05% estadual + 0,05% municipal | reduzida em 0,1 p.p. |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O total do IBS continua 0,1%, mas passa a ser dividido. Reincidência: mesmo ponto errado em 14/12.
+> >
+> > > [!quote]- 📜 Texto literal — ADCT, art. 127
+> > > Em 2027 e 2028, o IBS será cobrado à alíquota estadual de 0,05% e à alíquota municipal de 0,05%. Parágrafo único. No período referido no caput, a alíquota da CBS será reduzida em 0,1 ponto percentual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:4764`, `:4766` e `:4825`
+
 ### 14/12
 
 > [!calendar]- 📅 14/12/2026 (6 dúvidas · clique para expandir)
