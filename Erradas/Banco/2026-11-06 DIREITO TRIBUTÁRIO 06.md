@@ -20,7 +20,7 @@ nivel: ""
 lote: "T3"
 situacao: acertou depois
 volta_em: 2026-11-11
-erros_heading: 11
+erros_heading: 12
 ---
 # comunicar e pagar antes do Fisco é denúncia espontânea
 

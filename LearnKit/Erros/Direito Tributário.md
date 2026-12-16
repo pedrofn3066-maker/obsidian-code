@@ -206,6 +206,15 @@ O | (C) Se indeferida por pendências impeditivas, o contribuinte tem 60 dias co
 O | (E) A opção é retratável durante todo o ano-calendário de início. |
 I | Você marcou C; gabarito D. Empresa nova não espera janeiro: pede a opção **junto com a inscrição no CNPJ** (Portal Redesim) e os efeitos valem **desde a data dessa inscrição**. Se houver pendência impeditiva, o prazo para regularizar é de **30 dias** (e não 60), contados da inscrição no CNPJ. A alternativa C estava certa no raciocínio e errada no número. Fonte: `MATERIAS/P2 - Direito Tributário.md:3307, 3357`; PDF `Resolucao_CGSN_1col.docx_588c13.md` (art. 6º, §5º). O resumo da nota não traz o §3º (o §2º, de regularizar e cancelar, não vale para início de atividade); está só no texto literal.. [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] |
 
+T | 06/11 17:52 · paga tributo e juros; só as multas caem |
+MCQ | Configurada a denúncia espontânea, o contribuinte paga: |
+A | (B) o tributo e os juros de mora, sem multa punitiva nem moratória. |
+O | (A) o tributo, os juros de mora e a multa moratória, afastada só a multa punitiva. |
+O | (C) só o tributo, sem juros nem multas. |
+O | (D) o tributo e a multa moratória, afastados os juros. |
+O | (E) o tributo, os juros e metade das multas. |
+I | Você marcou C; gabarito B. Causa: ilusão de saber. A denúncia espontânea perdoa a punição, não o tempo do dinheiro: o contribuinte paga o tributo + juros de mora (o art. 138 exige os dois) e ficam afastadas as multas, punitiva e moratória (STJ). Juros não são sanção: remuneram o atraso, por isso continuam. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1381, 1421, 6751` (CTN, art. 138; STJ). [[P2 - Direito Tributário#Responsabilidade Tributária]] |
+
 ^learnkit-400131037
 T | 09/11 18:10 · execução por carta: embargos oferecidos no deprecado, julgados no deprecante |
 MCQ | João, casado, é executado por carta precatória em comarca diversa da do juízo da execução. Quer indicar à penhora imóvel próprio e depois embargar. Pela LEF: |
@@ -215,6 +224,15 @@ O | (C) a indicação exige o consentimento expresso do cônjuge, e os embargos 
 O | (D) a indicação dispensa a anuência do cônjuge se o casamento for em separação de bens, e os embargos são julgados no deprecado. |
 O | (E) a indicação exige o consentimento expresso do cônjuge, e os embargos são oferecidos no juízo deprecante. |
 I | Você marcou E; gabarito B. Os embargos se entregam onde a carta está (juízo deprecado, que fez a penhora) e se julgam onde a execução nasceu (juízo deprecante). Exceção: vício de ato do próprio deprecado é julgado só por ele. A metade do cônjuge você acertou: imóvel indicado à penhora exige consentimento expresso do cônjuge. Fonte: `.vault-meta/pdf-md/L6830.md:234-236` (Lei 6.830/1980, arts. 9º, § 1º, e 20). [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] |
+
+T | 10/11 10:07 · exclui também a multa moratória (certeza e errou, reincidente de 06/11) |
+MCQ | Antes de qualquer procedimento administrativo ou medida de fiscalização, um contribuinte confessa ao Fisco uma infração e paga o tributo devido com os juros de mora. Segundo o CTN e o STJ, é correto afirmar: |
+A | (A) a responsabilidade pela infração fica excluída, sem incidência de multa punitiva nem de multa moratória. |
+O | (B) fica excluída a multa punitiva, mas a multa moratória continua devida. |
+O | (C) a denúncia só produz efeito se o contribuinte depositar o valor arbitrado pela autoridade, mesmo quando o tributo já é conhecido. |
+O | (D) a denúncia seria igualmente espontânea se feita depois de iniciada a fiscalização relacionada à infração. |
+O | (E) o benefício alcança também o tributo sujeito a lançamento por homologação regularmente declarado e pago com atraso. |
+I | Você marcou B; gabarito A. Causa: ilusão de saber. A denúncia espontânea exclui a responsabilidade pela infração: o contribuinte paga tributo + juros de mora e nenhuma multa, nem a punitiva nem a moratória (entendimento do STJ registrado na nota). O que sobra é só o custo do tempo (juros), não a sanção. A "multa moratória ainda devida" é o distrator clássico: parece razoável porque houve atraso, mas multa é penalidade e a denúncia afasta a penalidade. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1381`, `:1421` e `:6751` (CTN, art. 138; STJ). [[P2 - Direito Tributário#Responsabilidade Tributária]] |
 
 ^learnkit-562036346
 T | 05/12 05:27 · FPE é transferência livre e recebe 21,5% do IR e IPI; condicionada corrige spillover |
@@ -235,3 +253,21 @@ O | (C) a aquisição e a venda de títulos de renda fixa ou variável. |
 O | (D) a transferência de moeda e outros valores para o exterior. |
 O | (E) o desconto de duplicatas, notas promissórias e outros títulos de crédito. |
 I | Você marcou A; gabarito B. Causa: chute. O art. 5º, § 1º, lista as operações financeiras do informe: depósitos, pagamentos, resgates, mútuo, desconto de títulos, renda fixa ou variável, fundos, câmbio, remessas ao exterior, ouro, cartão de crédito, arrendamento mercantil e outras semelhantes autorizadas. A **aquisição de ações próprias** por companhia aberta é operação societária, fora do rol. **(A)** está expressamente nele. Fonte: `MATERIAS/P2 - Direito Tributário.md:4174` · LC 105/2001, art. 5º, § 1º · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q44]]. [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] |
+
+T | 16/12 16:29 · a incorporadora responde também pela multa punitiva anterior |
+MCQ | O alvará da empresa Delta foi desfeito pelo Município porque ela deixou de cumprir as condições de segurança exigidas para mantê-lo. Meses depois, Delta foi incorporada pela empresa Ômega. Antes da incorporação, Delta havia recebido multa punitiva de ISS, ainda não paga. A forma de extinção do alvará e a situação de Ômega quanto à multa são, respectivamente, |
+A | (B) cassação; Ômega responde pela multa. |
+O | (A) caducidade; Ômega responde pela multa. |
+O | (C) cassação; Ômega não responde pela multa. |
+O | (D) caducidade; Ômega não responde pela multa. |
+O | (E) revogação; Ômega responde pela multa. |
+I | Você marcou C; gabarito B. A sucessora responde pelas multas moratórias e punitivas do período anterior à sucessão (Súmula 554 do STJ). Delta já tinha a multa quando foi incorporada, então Ômega a recebe junto com as demais dívidas. **(C)** acertou a cassação (a empresa descumpriu as condições), mas livrou Ômega da multa. Fonte: `MATERIAS/P2 - Direito Tributário.md:9308`. [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] |
+
+T | 16/12 16:29 · cai a multa, ficam os juros |
+MCQ | Uma empresa declarou R$ 80 mil de um tributo sujeito a lançamento por homologação e pagou esse valor. Depois, antes de qualquer procedimento do Fisco, retificou a declaração para R$ 100 mil e, no mesmo ato, quitou a diferença com juros. De acordo com a jurisprudência do STJ, a denúncia espontânea quanto à diferença |
+A | (E) configura-se e afasta as multas punitiva e moratória. |
+O | (A) não se configura, pois o tributo é sujeito a lançamento por homologação. |
+O | (B) configura-se e afasta a multa punitiva, mas não a moratória. |
+O | (C) configura-se e afasta as multas e os juros de mora. |
+O | (D) depende de homologação prévia da retificação pelo Fisco. |
+I | Você marcou C; gabarito E. A denúncia espontânea afasta as multas, punitiva e moratória, mas o contribuinte paga o tributo e os juros de mora (CTN, art. 138). **(C)** incluiu os juros no perdão. O próprio enunciado mostrava a diferença quitada com juros. Fonte: `MATERIAS/P2 - Direito Tributário.md:2393`. [[P2 - Direito Tributário#Responsabilidade Tributária]] |

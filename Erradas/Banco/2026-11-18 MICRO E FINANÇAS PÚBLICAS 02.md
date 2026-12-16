@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "P1"
 situacao: dominado
-volta_em: 2026-12-09
+volta_em: 2026-12-31
 erros_heading: 7
 ---
 # juros são despesa corrente; só a amortização é de capital

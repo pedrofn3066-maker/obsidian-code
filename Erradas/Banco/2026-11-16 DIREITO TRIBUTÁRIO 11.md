@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "P4"
 situacao: dominado
 volta_em: 2026-12-14
-erros_heading: 10
+erros_heading: 11
 ---
 # com tributo vinculado o teto é 60%, não 20%
 

@@ -18,6 +18,42 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/12
+
+> [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 16/12 16:29 · Matemática Financeira · Treino de TIR: dois fluxos com a mesma taxa pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — o desembolso não se divide por 2: cada parcela tem a sua data
+> > Os projetos A e B têm o mesmo desembolso inicial e a mesma taxa interna de retorno, de 10% ao ano. A paga R$ 6.600 no ano 1 e R$ 18.150 no ano 2; B paga X no ano 1 e X no ano 2. O valor de X, em reais, é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">10.500.</mark>
+> > (B) 11.550.
+> > (C) <mark style="background:#affad1">12.100.</mark>
+> > (D) 12.375.
+> > (E) 12.705.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na TIR, o valor presente das entradas é igual ao desembolso. Pelo A: 6.600 ÷ 1,10 + 18.150 ÷ 1,21 = 6.000 + 15.000 = ==21.000==. No B: X ÷ 1,10 + X ÷ 1,21 = 21.000. Multiplicando tudo por 1,21: 1,10X + X = 25.410, logo ==X = 12.100==.
+> > > **(A)** 10.500 é 21.000 ÷ 2: reparte o desembolso em duas parcelas sem juros.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Conta | Resultado |
+> > > | --- | --- | --- |
+> > > | desembolso pelo A | 6.600 ÷ 1,10 + 18.150 ÷ 1,21 | 21.000 |
+> > > | levar ao ano 2 | 21.000 × 1,21 | 25.410 |
+> > > | parcelas do B no ano 2 | 1,10X + X | 2,10X |
+> > > | X | 25.410 ÷ 2,10 | 12.100 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dividir o desembolso pelo número de parcelas só serviria com taxa zero.
+> >
+> > > [!tip] 💡 Macete
+> > > Leve tudo para o último ano: some os X já corrigidos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Matemática Financeira#Taxa Interna de Retorno (TIR) e Taxa Mínima de Atratividade (TMA)]]
+> > > **Fonte:** `MATERIAS/P2 - Matemática Financeira.md:975`
+
 ### 26/11
 
 > [!calendar]- 📅 26/11/2026 (2 dúvidas · clique para expandir)

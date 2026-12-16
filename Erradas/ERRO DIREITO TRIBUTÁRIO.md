@@ -66,6 +66,74 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/12
+
+> [!calendar]- 📅 16/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 16/12 16:29 · Direito Tributário · Treino de denúncia espontânea pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — cai a multa, ficam os juros
+> > Uma empresa declarou R$ 80 mil de um tributo sujeito a lançamento por homologação e pagou esse valor. Depois, antes de qualquer procedimento do Fisco, retificou a declaração para R$ 100 mil e, no mesmo ato, quitou a diferença com juros. De acordo com a jurisprudência do STJ, a denúncia espontânea quanto à diferença
+> >
+> > (A) não se configura, pois o tributo é sujeito a lançamento por homologação.
+> > (B) configura-se e afasta a multa punitiva, mas não a moratória.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">configura-se e afasta as multas e os juros de mora.</mark>
+> > (D) depende de homologação prévia da retificação pelo Fisco.
+> > (E) <mark style="background:#affad1">configura-se e afasta as multas punitiva e moratória.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A denúncia espontânea afasta as ==multas, punitiva e moratória==, mas o contribuinte paga o ==tributo e os juros de mora== (CTN, art. 138).
+> > > **(C)** incluiu os juros no perdão. O próprio enunciado mostrava a diferença quitada com juros.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Parcela | Na denúncia espontânea |
+> > > | --- | --- |
+> > > | tributo | paga |
+> > > | juros de mora | paga |
+> > > | multa moratória | não paga |
+> > > | multa punitiva | não paga |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: erros do mesmo instituto em 06/11 e 10/11. A banca soma os juros às multas afastadas.
+> >
+> > > [!tip] 💡 Macete
+> > > Multa é castigo e cai; juro é tempo e fica.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:2393`
+>
+> > [!question]- 16/12 16:29 · Direito Tributário · Treino de sucessão empresarial e multas pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — a incorporadora responde também pela multa punitiva anterior
+> > O alvará da empresa Delta foi desfeito pelo Município porque ela deixou de cumprir as condições de segurança exigidas para mantê-lo. Meses depois, Delta foi incorporada pela empresa Ômega. Antes da incorporação, Delta havia recebido multa punitiva de ISS, ainda não paga. A forma de extinção do alvará e a situação de Ômega quanto à multa são, respectivamente,
+> >
+> > (A) caducidade; Ômega responde pela multa.
+> > (B) <mark style="background:#affad1">cassação; Ômega responde pela multa.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">cassação; Ômega não responde pela multa.</mark>
+> > (D) caducidade; Ômega não responde pela multa.
+> > (E) revogação; Ômega responde pela multa.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A sucessora responde pelas ==multas moratórias e punitivas== do período anterior à sucessão (Súmula 554 do STJ). Delta já tinha a multa quando foi incorporada, então Ômega a recebe junto com as demais dívidas.
+> > > **(C)** acertou a cassação (a empresa descumpriu as condições), mas livrou Ômega da multa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dívida anterior à incorporação | A incorporadora responde? |
+> > > | --- | --- |
+> > > | tributo | sim |
+> > > | multa moratória | sim |
+> > > | multa punitiva | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pensar que a punição fica só com quem infringiu. Na sucessão empresarial, a multa acompanha o patrimônio.
+> >
+> > > [!tip] 💡 Macete
+> > > Comprou a empresa, comprou a multa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:9308`
+
 ### 14/12
 
 > [!calendar]- 📅 14/12/2026 (2 dúvidas · clique para expandir)

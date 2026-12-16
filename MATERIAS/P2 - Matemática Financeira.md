@@ -972,7 +972,7 @@ Note que são duas taxas diferentes:
 > **Lastro:** PDF p. 20 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q77]]
 
 
-- Taxa de juros que anula o VPL do fluxo de caixa do investimento (VPL=0)
+- <mark style="background:rgba(255,0,0,0.25)">Taxa de juros que anula o VPL do fluxo de caixa do investimento (VPL=0)</mark>
 - A TIR indica o quanto o capital rendeu no projeto.
 - Em fluxos de caixa em que há alternância entre recebimentos e pagamentos, é possível existir mais de 1 TIR ou nenhuma TIR. Nesse caso, o método se torna inconclusivo 
 - A TIR supõe que os recebimentos serão aplicados à mesma taxa do projeto, o que nem sempre é verdade. Por isso, foi criada a TIRM - último tópico do bizu.

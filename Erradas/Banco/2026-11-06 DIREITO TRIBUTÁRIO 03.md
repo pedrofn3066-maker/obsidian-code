@@ -20,7 +20,7 @@ nivel: ""
 lote: "P3"
 situacao: dominado
 volta_em: 2026-11-23
-erros_heading: 10
+erros_heading: 11
 ---
 # declaração parcial retificada antes do Fisco: há denúncia espontânea
 

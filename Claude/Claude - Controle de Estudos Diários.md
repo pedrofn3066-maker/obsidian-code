@@ -70,6 +70,14 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Raciocínio Lógico (análise enxuta, com quadro).
 >   * **Assunto:** uma condição fica no "se", a outra passa negada com "ou" (lote P5 da /slot S5).
 >   * **Ação:** Salvo em Claude - P1 - Raciocínio Lógico (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Matemática Financeira|P2 - Matemática Financeira]]
+>   * **Assunto:** o desembolso não se divide por 2: cada parcela tem a sua data (lote R5 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Matemática Financeira (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** cai a multa, ficam os juros (lote R5 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** a incorporadora responde também pela multa punitiva anterior (lote R5 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
 
 > [!calendar]- 📅 15/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]

@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/12
+
+> [!question]- 16/12/2026 · P2 - Matemática Financeira · o desembolso não se divide por 2: cada parcela tem a sua data (análise enxuta do lote R5 da /revisao)
+> **Explicação do Tutor:**
+> Mesma TIR e mesmo desembolso: ache o desembolso pelo fluxo completo (21.000) e iguale ao valor presente do outro. No ano 2: 25.410 = 2,10X, logo ==X = 12.100==. Dividir 21.000 por 2 ignora os juros.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Passo | Conta | Resultado |
+> > | --- | --- | --- |
+> > | desembolso pelo A | 6.600 ÷ 1,10 + 18.150 ÷ 1,21 | 21.000 |
+> > | levar ao ano 2 | 21.000 × 1,21 | 25.410 |
+> > | parcelas do B no ano 2 | 1,10X + X | 2,10X |
+> > | X | 25.410 ÷ 2,10 | 12.100 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Matemática Financeira#Taxa Interna de Retorno (TIR) e Taxa Mínima de Atratividade (TMA)]] — `MATERIAS/P2 - Matemática Financeira.md:975`
+
 ### 26/11
 
 > [!question]- 26/11/2026 · P2 - Matemática Financeira · TMA < TIR dá VPL positivo (análise enxuta do lote P3 da /slot S4)

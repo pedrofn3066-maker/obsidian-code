@@ -8,6 +8,37 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/12
+
+> [!question]- 16/12/2026 · P2 - Direito Tributário · cai a multa, ficam os juros (análise enxuta do lote R5 da /revisao)
+> **Explicação do Tutor:**
+> Denúncia espontânea: ==multa cai, juro fica==. O contribuinte paga tributo e juros de mora; saem a multa punitiva e a moratória (CTN, art. 138).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Parcela | Na denúncia espontânea |
+> > | --- | --- |
+> > | tributo | paga |
+> > | juros de mora | paga |
+> > | multa moratória | não paga |
+> > | multa punitiva | não paga |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Responsabilidade Tributária]] — `MATERIAS/P2 - Direito Tributário.md:2393`
+
+> [!question]- 16/12/2026 · P2 - Direito Tributário · a incorporadora responde também pela multa punitiva anterior (análise enxuta do lote R5 da /revisao)
+> **Explicação do Tutor:**
+> Na sucessão empresarial, a sucessora responde pelo tributo e pelas ==multas moratórias e punitivas== anteriores (Súmula 554 do STJ). A multa acompanha o patrimônio incorporado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dívida anterior à incorporação | A incorporadora responde? |
+> > | --- | --- |
+> > | tributo | sim |
+> > | multa moratória | sim |
+> > | multa punitiva | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] — `MATERIAS/P2 - Direito Tributário.md:9308`
+
 ### 14/12
 
 > [!question]- 14/12/2026 · P2 - Direito Tributário · IPVA compete ao Estado do domicílio do proprietário (herdeira), não do falecido (análise enxuta do lote R2 da /revisao)

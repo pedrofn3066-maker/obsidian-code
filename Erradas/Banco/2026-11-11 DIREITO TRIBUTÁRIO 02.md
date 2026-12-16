@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "CD7"
 situacao: acertou depois
 volta_em: 2026-11-17
-erros_heading: 11
+erros_heading: 12
 ---
 # art. 134: a lei diz solidária, a doutrina lê subsidiária
 

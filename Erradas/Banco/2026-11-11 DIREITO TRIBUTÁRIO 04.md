@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "CD8"
 situacao: acertou depois
 volta_em: 2026-11-17
-erros_heading: 11
+erros_heading: 12
 ---
 # reincidente: a condição do art. 134 é a impossibilidade de exigir, não a insolvência
 

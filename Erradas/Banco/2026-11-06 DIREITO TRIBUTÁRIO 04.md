@@ -20,7 +20,7 @@ nivel: ""
 lote: "P3"
 situacao: dominado
 volta_em: 2026-12-14
-erros_heading: 10
+erros_heading: 11
 ---
 # multa isolada vinculada a tributo: teto de 60%
 

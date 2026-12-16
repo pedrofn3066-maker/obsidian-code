@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P3"
 situacao: acertou depois
 volta_em: 2026-11-29
-erros_heading: 2
+erros_heading: 3
 ---
 # TMA < TIR dá VPL positivo
 

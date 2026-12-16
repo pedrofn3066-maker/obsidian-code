@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "F3"
 situacao: dominado
 volta_em: 2026-12-08
-erros_heading: 10
+erros_heading: 11
 ---
 # multa isolada sem tributo vinculado: 20% da operação, 30% só com agravantes (certeza e errou)
 

@@ -1,21 +1,24 @@
 ---
 tipo: painel
-gerado: 16/12/2026 09:40
+gerado: 16/12/2026 16:09
 ---
 
 # Fila de revisão por tópico
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar a fila</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a></div>
 
-Gerado por `python3 PY/revisao-fila.py` em 16/12/2026 09:40. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
+Gerado por `python3 PY/revisao-fila.py` em 16/12/2026 16:09. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.
 
-**Hoje (16/12/2026):** 0 ilusão(ões) de saber · 4 tópico(s) para reler · 25 para refazer · 57 por esquecimento · 616 conceito(s) voltam hoje · 190 dominado(s) vencem.
+**Hoje (16/12/2026):** 2 ilusão(ões) de saber · 4 tópico(s) para reler · 24 para refazer · 56 por esquecimento · 587 conceito(s) voltam hoje · 190 dominado(s) vencem.
 
 ## 🎯 Ilusão de saber (errou com certeza) — vão primeiro
 
-Nenhuma hoje.
+| Conceito | Histórico |
+| --- | --- |
+| [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] — a partir da 2ª saída em locação ou arrendamento não há fato gerador, salvo nova industrialização | ❌ 09/12 (FGV, caso prático) → ✅ 10/12 (FGV, caso prático) → ❌ 16/12 (FGV, sequência) 🎯certeza → ✅ 16/12 (FGV, caso prático) |
+| [[P1 - Raciocínio Lógico#Equivalências Lógicas]] — condicional verdadeira com consequente falso e antecedente em "ou": as duas partes são falsas, e negar a que tem "não"… | ❌ 16/12 (FGV, caso prático) 🎯certeza |
 
 ## 1. Reler antes de refazer (erro de compreensão, acerto abaixo de 60% ou `desconhecimento`)
 
@@ -23,38 +26,37 @@ Nenhuma hoje.
 | --- | --- | --- | --- |
 | [[P1 - Direito Administrativo#Conceito, atos da administração, fatos administrativos e silêncio]] | errou em 14/12 (0%) · releia o heading antes de refazer questões | 5.5% | 4 |
 | [[P2 - Direito Tributário#Conceito de Tributo;]] | errou em 14/12 (50%) · releia o heading antes de refazer questões | 8.2% | 0 |
-| [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]] | errou em 15/12 (50%) · releia o heading antes de refazer questões | 3.4% | 4 |
-| [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] | errou em 15/12 (0%) · releia o heading antes de refazer questões | 1.0% | 0 |
+| [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] | errou em 16/12 (50%) · releia o heading antes de refazer questões | 1.0% | 0 |
+| [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] | errou em 16/12 (50%) · releia o heading antes de refazer questões | 0.5% | — |
 
 ## 2. Refazer questões (desatenção, correção já escrita ou bateria curta)
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
+| [[P1 - Raciocínio Lógico#Equivalências Lógicas]] | errou em 16/12 (33%) · correção já escrita em 16/12 — refaça questões do tópico | 15.0% | 3 |
+| [[P1 - Auditoria#- Auditoria Fiscal;]] | errou em 16/12 (0%) · correção já escrita em 16/12 — refaça questões do tópico | 4.3% | 0 |
 | [[P2 - CASP#- BP]] | errou em 14/12 (0%) · correção já escrita em 14/12 — refaça questões do tópico | 4.0% | 1 |
 | [[P2 - Contabilidade Avançada e de Custos#- Contabilidade Básica;]] | errou em 12/12 (50%) · correção já escrita em 14/12 — refaça questões do tópico | 4.1% | 4 |
 | [[P2 - Contabilidade Avançada e de Custos#- Contas do Patrimônio Líquido (Capital Social; Ações; Reservas...)]] | errou em 12/12 (50%) · correção já escrita em 12/12 — refaça questões do tópico | 3.6% | 3 |
 | [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] | errou em 13/12 (0%) · correção já escrita em 13/12 — refaça questões do tópico | 1.7% | — |
-| [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] | errou em 15/12 (0%) · correção já escrita em 16/12 — refaça questões do tópico | 1.5% | — |
 | [[P2 - Direito Tributário#Administração Tributária;]] | errou em 14/12 (67%) · correção já escrita em 14/12 — refaça questões do tópico | 4.1% | 4 |
-| [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] | errou em 15/12 (0%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
-| [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] | errou em 15/12 (0%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
-| [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] | errou em 15/12 (0%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
-| [[P2 - Legislação Aduaneira#Administração aduaneira (CF, art. 237; RA, arts. 15, 16 e 25)]] | errou em 15/12 (0%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
-| [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]] | errou em 15/12 (0%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
-| [[P2 - Legislação Aduaneira#Controle aduaneiro de veículos (RA, arts. 26 a 36 e 64)]] | errou em 15/12 (0%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
-| [[P2 - Legislação Aduaneira#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]] | errou em 15/12 (0%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
-| [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] | errou em 14/12 (0%) · correção já escrita em 14/12 — refaça questões do tópico | 0.5% | — |
-| [[P2 - Legislação Tributária Federal#IR: vedação ao confisco (CF, art. 150, IV)]] | errou em 14/12 (0%) · correção já escrita em 14/12 — refaça questões do tópico | 0.5% | — |
+| [[P2 - Comércio Internacional#Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)]] | errou em 16/12 (0%) · correção já escrita em 16/12 — refaça questões do tópico | 0.9% | — |
+| [[P2 - Comércio Internacional#Aplicação dos Incoterms 2020 no Brasil (Resolução CAMEX 16/2020): vedação ao DDP, EXW adaptado e C+F / C+I / OCV]] | errou em 16/12 (0%) · correção já escrita em 16/12 — refaça questões do tópico | 0.9% | — |
+| [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] | errou em 16/12 (50%) · correção já escrita em 16/12 — refaça questões do tópico | 1.5% | — |
+| [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] | errou em 16/12 (0%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
+| [[P2 - Comércio Internacional#Cláusula da nação mais favorecida (GATT, art. I)]] | errou em 16/12 (33%) · correção já escrita em 16/12 — refaça questões do tópico | 0.9% | — |
+| [[P2 - Comércio Internacional#Do Bretton Woods ao GATT 1947: a OIC que não nasceu, o GATT como acordo e as rodadas de negociação]] | errou em 16/12 (40%) · correção já escrita em 16/12 — refaça questões do tópico | 0.9% | — |
 | [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] | errou em 14/12 (0%) · correção já escrita em 14/12 — refaça questões do tópico | 0.5% | — |
 | [[P2 - Legislação Aduaneira#II: restituição e compensação]] | errou em 15/12 (33%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
+| [[P2 - Comércio Internacional#Teoria das Vantagens Comparativas (David Ricardo): custo de oportunidade, produtividade relativa × salário relativo e limites]] | errou em 16/12 (50%) · correção já escrita em 16/12 — refaça questões do tópico | 0.9% | — |
+| [[P2 - Comércio Internacional#Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)]] | errou em 16/12 (50%) · correção já escrita em 16/12 — refaça questões do tópico | 0.9% | — |
 | [[P1 - Direito Empresarial#Sociedades (Código Civil, arts. 981 a 1.122)]] | errou em 17/11 (67%) · correção já escrita em 07/12 — refaça questões do tópico | 1.4% | — |
-| [[P2 - Comércio Internacional#Fundamentos do comércio internacional, Mercantilismo e Teoria das Vantagens Absolutas (Adam Smith)]] | errou em 11/12 (57%) · correção já escrita em 11/12 — refaça questões do tópico | 0.9% | — |
-| [[P2 - Legislação Aduaneira#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]] | errou em 15/12 (50%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
 | [[P2 - Legislação Aduaneira#II: imunidades e exame de similaridade]] | errou em 15/12 (50%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
-| [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] | errou em 15/12 (60%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
-| [[P2 - Legislação Tributária Federal#IPI: momento de ocorrência do fato gerador (RIPI, art. 36)]] | errou em 14/12 (50%) · correção já escrita em 14/12 — refaça questões do tópico | 0.5% | — |
-| [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] | errou em 14/12 (50%) · correção já escrita em 14/12 — refaça questões do tópico | 0.5% | — |
+| [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] | errou em 16/12 (50%) · correção já escrita em 16/12 — refaça questões do tópico | 0.7% | — |
+| [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] | errou em 16/12 (50%) · correção já escrita em 16/12 — refaça questões do tópico | 0.5% | — |
+| [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] | errou em 16/12 (67%) · correção já escrita em 16/12 — refaça questões do tópico | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IPI: cálculo, alíquota ad valorem e específica (RIPI, art. 189)]] | errou em 12/12 (67%) · correção já escrita em 12/12 — refaça questões do tópico | 0.5% | — |
+| [[P2 - Legislação Tributária Federal#IR: vedação ao confisco (CF, art. 150, IV)]] | errou em 16/12 (67%) · correção já escrita em 16/12 — refaça questões do tópico | 0.5% | — |
 
 ## 3. Esquecimento ou agenda vencida
 
@@ -85,7 +87,7 @@ Nenhuma hoje.
 | [[P1 - Direito Empresarial#Pedido de restituição]] | último contato 19/11 (27 dias) · intervalo de 7d para dom — | 1.4% | — |
 | [[P1 - Direito Empresarial#Pedido e decretação da falência]] | último contato 17/11 (29 dias) · intervalo de 7d para dom — | 1.4% | — |
 | [[P1 - Direito Empresarial#Falido e autofalência]] | último contato 23/11 (23 dias) · intervalo de 7d para dom — | 1.4% | — |
-| _(+32 tópico(s); rode com `--max N`)_ | | | |
+| _(+31 tópico(s); rode com `--max N`)_ | | | |
 
 ## 4. Conceitos que voltam hoje (log da /aula)
 
@@ -138,13 +140,6 @@ Nenhuma hoje.
 - Coase: com muitas vítimas, custo de transação alto e a barganha falha — ❌ 18/11 (FCC, caso prático) → ✅ 18/11 (FCC, comparação) → ✅ 27/11 (FCC, caso prático) · ângulo sugerido: **definição**
 - _(+2 conceito(s) neste heading)_
 
-### [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] (6)
-- por conta e ordem: contratante é o exportador se exportar em 30 dias da contratação — ❌ 07/12 (FGV, caso prático) → ✅ 11/12 (FGV, caso prático) → ✅ 14/12 (FGV, definição) · ângulo sugerido: **exceção**
-- exportação por conta e ordem: exportador é o contratante se exportar em 30 dias; data da exportação é a da declaração d… — ✅ 09/12 (FGV, combinado) → ❌ 14/12 (FGV, caso prático) → ✅ 14/12 (FGV, sequência) · ângulo sugerido: **definição**
-- exportação sem saída (caput): comprador é empresa sediada no exterior ou governo estrangeiro/organismo internacional de… — ❌ 14/12 (FGV, definição) → ✅ 14/12 (FGV, comparação) · ângulo sugerido: **caso prático**
-- § 3º do art. 19: destinos no País com elemento estrangeiro (reposição de exportado defeituoso, plataforma contratada po… — ❌ 14/12 (FGV, exceção) · ângulo sugerido: **definição**
-- _(+2 conceito(s) neste heading)_
-
 ### [[P1 - Língua Inglesa#Cognatos verdadeiros, falsos cognatos (false friends) e vocabulário fiscal-econômico de base]] (6)
 - vocabulário fiscal: tax imposto, fee taxa, duty imposto aduaneiro, fine multa — ❌ 12/12 (FGV, comparação) → ❌ 12/12 (FGV, caso prático) → ✅ 12/12 (FGV, exceção) → ✅ 12/12 (FGV, comparação) · ângulo sugerido: **definição**
 - offensive é cognato verdadeiro; sensible = sensato, deception = fraude — ❌ 12/12 (FGV, comparação) → ✅ 12/12 (FGV, caso prático) · ângulo sugerido: **definição**
@@ -185,6 +180,13 @@ Nenhuma hoje.
 - Date: garantia de integridade por chaves e restrições de domínio — ❌ 27/11 (FCC, comparação) · ângulo sugerido: **definição**
 - Arquivos: estrutura embutida nos programas, campo novo altera aplicação — ❌ 27/11 (FCC, comparação) → ❌ 07/12 (FGV, definição) → ✅ 08/12 (FGV, comparação) · ângulo sugerido: **caso prático**
 - SGBD cria e mantém o banco; sistema = banco + SGBD — ❌ 27/11 (FCC, definição) → ❌ 27/11 (FCC, caso prático) → ✅ 28/11 (FCC, caso prático) · ângulo sugerido: **exceção**
+- _(+1 conceito(s) neste heading)_
+
+### [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] (5)
+- por conta e ordem: contratante é o exportador se exportar em 30 dias da contratação — ❌ 07/12 (FGV, caso prático) → ✅ 11/12 (FGV, caso prático) → ✅ 14/12 (FGV, definição) · ângulo sugerido: **exceção**
+- exportação por conta e ordem: exportador é o contratante se exportar em 30 dias; data da exportação é a da declaração d… — ✅ 09/12 (FGV, combinado) → ❌ 14/12 (FGV, caso prático) → ✅ 14/12 (FGV, sequência) · ângulo sugerido: **definição**
+- exportação sem saída (caput): comprador é empresa sediada no exterior ou governo estrangeiro/organismo internacional de… — ❌ 14/12 (FGV, definição) → ✅ 14/12 (FGV, comparação) · ângulo sugerido: **caso prático**
+- exportação sem saída: pagamento em moeda nacional ou estrangeira conversível; venda a empresa no exterior para petróleo… — ❌ 14/12 (FGV, caso prático) → ✅ 15/12 (FGV, definição) · ângulo sugerido: **exceção**
 - _(+1 conceito(s) neste heading)_
 
 ### [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] (5)
@@ -253,7 +255,7 @@ Nenhuma hoje.
 - prazos curtos (30 e 60 dias) valem para créditos de aquisição de bens e serviços — ❌ 12/10 (drill) → ✅ 30/10 (FCC, definição) · ângulo sugerido: **caso prático**
 - fiscalização do pedido de ressarcimento não passa de 360 dias — ❌ 12/10 (drill) → ✅ 27/10 (FCC, caso prático) → ✅ 27/10 (FCC, comparação) → ✅ 11/11 (FCC, caso prático) · ângulo sugerido: **definição**
 
-_(+340 heading(s); rode com `--max N`)_
+_(+322 heading(s); rode com `--max N`)_
 
 ## 5. Dominados que vencem hoje (manutenção, no máximo 1 item em cada 5)
 
@@ -292,21 +294,21 @@ _(+340 heading(s); rode com `--max N`)_
 - [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]] — 9 erros, o último em 03/11
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]] — 6 erros, o último em 03/12
 - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]] — 6 erros, o último em 03/12
-- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]] — 6 erros, o último em 18/11
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]] — 6 erros, o último em 18/11
+- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]] — 6 erros, o último em 18/11
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q44]] — 5 erros, o último em 14/12
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]] — 5 erros, o último em 01/12
-- [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]] — 5 erros, o último em 01/12
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]] — 5 erros, o último em 01/12
+- [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]] — 5 erros, o último em 01/12
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q40]] — 5 erros, o último em 26/11
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q70]] — 5 erros, o último em 17/11
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q44]] — 5 erros, o último em 28/10
 - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q58]] — 4 erros, o último em 03/12
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q56]] — 4 erros, o último em 02/12
-- [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q10]] — 4 erros, o último em 23/11
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q11]] — 4 erros, o último em 23/11
+- [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q10]] — 4 erros, o último em 23/11
 - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q4]] — 4 erros, o último em 08/11
 - [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]] — 4 erros, o último em 03/11
 - [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]] — 4 erros, o último em 25/10
-- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q24]] — 4 erros, o último em 25/10
 - [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q31]] — 4 erros, o último em 25/10
+- [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q24]] — 4 erros, o último em 25/10

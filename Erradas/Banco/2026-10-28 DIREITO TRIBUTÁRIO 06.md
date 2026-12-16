@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 11
+erros_heading: 12
 ---
 # Redirecionamento por dissolução irregular: Temas 962 e 981 do STJ
 

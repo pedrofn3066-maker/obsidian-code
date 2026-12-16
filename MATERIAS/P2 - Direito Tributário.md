@@ -2390,7 +2390,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 
 **Responsabilidade do sócio (art. 135):** **Temas 962/981** (sócio que saiu antes da dissolução irregular não responde; quem administrava na data da dissolução responde); **Tema 444** (prazo de 5 anos para redirecionamento, da citação da PJ ou do ato inequívoco); **Tema 13/STF** (Lei 8.620/93 inconstitucional) e **Tema 103/STJ** (ônus da prova do sócio quando o nome consta da CDA). ⚠️ art. 134: a letra diz "solidária" mas é <mark>subsidiária</mark> (benefício de ordem). *(Resumo Responsabilidade Tributária, p. 38–44)*
 
-**Denúncia espontânea (art. 138, redação LC 236/2026):** exclui a responsabilidade <mark>inclusive quanto à multa de mora</mark> (incorporou o REsp 774.058); deve ser feita <mark>antes de qualquer procedimento fiscalizatório</mark> (não basta antes da notificação), acompanhada do pagamento do tributo e juros. ⚠️ **Tema 101:** <mark>parcelamento ≠ pagamento</mark> (não gera denúncia); a denúncia <mark>não alcança obrigações acessórias</mark>. Aplica-se, em regra, aos tributos por <mark>homologação</mark>. *(Resumo Responsabilidade Tributária, p. 55–57)*
+**Denúncia espontânea (art. 138, redação LC 236/2026):** exclui a responsabilidade <mark>inclusive quanto à multa de mora</mark> (incorporou o REsp 774.058); deve ser feita <mark>antes de qualquer procedimento fiscalizatório</mark> (não basta antes da notificação), <mark style="background:rgba(255,0,0,0.25)">acompanhada do pagamento do tributo e juros</mark>. ⚠️ **Tema 101:** <mark>parcelamento ≠ pagamento</mark> (não gera denúncia); a denúncia <mark>não alcança obrigações acessórias</mark>. Aplica-se, em regra, aos tributos por <mark>homologação</mark>. *(Resumo Responsabilidade Tributária, p. 55–57)*
 
 > [!quote]- Texto literal: CTN, art. 138 (redação LC 236/2026) (Resumo Responsabilidade Tributária, p. 55) · conferido no Planalto (07/12/2026)
 > Art. 138. A responsabilidade é excluída, inclusive em relação à multa de mora, pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração.
@@ -9305,7 +9305,7 @@ A questão não está perguntando quem pode criar tributo, mas para que serve a 
 [[MATERIAL/JURISPRUDENCIAS/Resumo-Jurisprudencia-D.-Tributario-Fiscal-4.0-V1.0.pdf|Resumo-Jurisprudencia-D.-Tributario-Fiscal-4.0-V1.0]]
 Súmulas Vinculantes de Direito Tributário (as 15 do resumo): [[Sumulas Vinculantes - Direito Tributario]]
 **Súmula nº 554 do Superior Tribunal de Justiça (STJ)**
-"**Na hipótese de sucessão empresarial, a responsabilidade da sucessora abrange as multas moratórias e punitivas a ela aplicadas no período anterior à sucessão.**" 
+"**Na hipótese de sucessão empresarial, <mark style="background:rgba(255,0,0,0.25)">a responsabilidade da sucessora abrange as multas moratórias e punitivas a ela aplicadas no período anterior à sucessão.</mark>**" 
 
 - #jurisprudencia
 > Súmula STJ nº 653: **O pedido de parcelamento fiscal, <mark style="background:rgba(255,0,0,0.25)">ainda que indeferido</mark>, interrompe o prazo prescricional**, pois caracteriza confissão extrajudicial do débito.  [[#Crédito tributário constituição e lançamento]]

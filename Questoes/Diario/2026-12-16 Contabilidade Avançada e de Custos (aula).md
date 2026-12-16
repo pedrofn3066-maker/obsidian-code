@@ -5,10 +5,11 @@ materia: "Contabilidade Avançada e de Custos"
 bloco: "Cont. Avançada e de Custos"
 assuntos:
   - "- Ajuste a Valor Presente (CPC 12); e"
+  - "O que altera o PL Total vs Mutações Permutativas"
 slot:
-total: 2
-acertos: 2
-tempo_min: 4
+total: 3
+acertos: 3
+tempo_min: 5
 erro_tipo:
 banca: FGV
 origem: aula

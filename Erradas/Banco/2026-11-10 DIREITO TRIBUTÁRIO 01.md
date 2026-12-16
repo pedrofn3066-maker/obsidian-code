@@ -18,9 +18,9 @@ conf: "!"
 causa: "ilusão de saber"
 nivel: "intermediário"
 lote: "R5"
-situacao: dominado
-volta_em: 2026-11-20
-erros_heading: 11
+situacao: ainda errando
+volta_em: 2026-12-17
+erros_heading: 12
 ---
 # exclui também a multa moratória (certeza e errou, reincidente de 06/11)
 

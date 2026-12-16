@@ -51,36 +51,6 @@ O | (D) permanente, por ter prazo de vencimento superior a 12 meses. |
 O | (E) compensado, por ser ato potencial passivo. |
 I | Você marcou B; gabarito C. O critério da Lei 4.320 não é dinheiro, prazo nem origem: é depender ou não de autorização legislativa ou orçamentária. A dívida fundada depende de autorização legislativa para amortização ou resgate, então é passivo permanente. **(B)** usou a origem (operação de crédito), que não decide nada; **(D)** chega ao resultado certo pelo motivo errado (prazo de 12 meses é critério do circulante, não do permanente). Fonte: Lei 4.320/1964, art. 105, §4º, transcrito no MCASP 11ª ed. (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5511`); MCASP Parte V, 4.1 (`:5818`, p. 571).. [[P2 - CASP#- BP]] |
 
-^learnkit-915635648
-T | 15/11 10:04 · saldo a pagar dos RP não processados |
-MCQ | No quadro de execução dos restos a pagar não processados, o **Saldo a Pagar** é: |
-A | (C) os valores inscritos nos exercícios anteriores, deduzidos dos pagos ou cancelados ao longo do exercício de referência. |
-O | (A) os inscritos menos os liquidados no exercício. |
-O | (B) os inscritos menos os pagos; os cancelamentos não alteram o saldo. |
-O | (D) só os valores inscritos em 31/12 do próprio exercício de referência. |
-O | (E) os inscritos mais os cancelados, menos os pagos. |
-I | Você marcou A; gabarito C. Causa: chute. O saldo a pagar é o que ainda não saiu nem foi cancelado: inscritos nos exercícios anteriores menos pagos e menos cancelados. **(A)** troca o redutor: liquidar não tira o RP do quadro (o liquidado continua a pagar); só o pagamento e o cancelamento reduzem o saldo. Fonte: `MATERIAS/P2 - CASP.md:2477` · MCASP 11ª ed.. [[P2 - CASP#Restos a pagar — os dois quadros]] |
-
-^learnkit-278112257
-T | 16/11 08:25 · saldo = inscritos − pagos − cancelados; liquidado não sai |
-MCQ | No Quadro da Execução de Restos a Pagar Não Processados de um município constam: inscritos em exercícios anteriores, R$ 300; inscritos em 31/12 do exercício anterior, R$ 200; liquidados, R$ 150; pagos, R$ 120; cancelados, R$ 30. O saldo a pagar é de: |
-A | (E) R$ 350. |
-O | (A) R$ 380. |
-O | (B) R$ 230. |
-O | (C) R$ 200. |
-O | (D) R$ 500. |
-I | Você marcou D; gabarito E. Saldo a pagar = tudo o que foi inscrito, menos o que saiu: o que foi pago e o que foi cancelado. 300 + 200 − 120 − 30 = 350. **(D)** tratou o saldo como só o inscrito, sem baixar pagos e cancelados. A liquidação não baixa o saldo: o RP liquidado continua a pagar. Fonte: `MATERIAS/P2 - CASP.md:2467` e `:2477`. [[P2 - CASP#Restos a pagar — os dois quadros]] |
-
-^learnkit-661893177
-T | 17/11 04:29 · saldo a pagar não desconta os liquidados |
-MCQ | No quadro de restos a pagar não processados de um ente constam: inscritos em exercícios anteriores, R$ 500; inscritos em 31/12 do exercício anterior, R$ 300; liquidados, R$ 200; pagos, R$ 150; cancelados, R$ 50. O saldo a pagar é de: |
-A | (B) R$ 600. |
-O | (A) R$ 400. |
-O | (C) R$ 650. |
-O | (D) R$ 450. |
-O | (E) R$ 800. |
-I | Você marcou A; gabarito B. Causa: chute. O saldo a pagar dos não processados é o que foi inscrito e ainda não saiu do caixa nem foi cancelado: (a + b) − pagos − cancelados = 800 − 150 − 50 = 600. Os **liquidados não se deduzem**: a parcela liquidada e não paga continua no saldo e só migra para restos a pagar processados no início do exercício seguinte. A (400) descontou também os 200 liquidados. Fonte: MATERIAS/P2 - CASP.md:2467 e 2477 (MCASP, Anexo de restos a pagar do Balanço Orçamentário). [[P2 - CASP#Restos a pagar — os dois quadros]] |
-
 ^learnkit-500295585
 T | 21/11 17:53 · a perda pode ser revertida |
 MCQ | Sobre a perda por redução ao valor recuperável reconhecida num ativo não gerador de caixa, assinale a **correta**. |

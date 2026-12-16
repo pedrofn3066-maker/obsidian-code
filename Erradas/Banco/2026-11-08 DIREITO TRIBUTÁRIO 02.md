@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "R1"
 situacao: dominado
 volta_em: 2026-12-30
-erros_heading: 10
+erros_heading: 11
 ---
 # pedido de parcelamento, ainda que indeferido, interrompe a prescrição
 
