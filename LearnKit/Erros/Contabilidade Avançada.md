@@ -111,6 +111,7 @@ O | (C) 3.958.400 e 38.283.449 |
 O | (D) 4.696.000 e 42.237.049 |
 I | Você marcou B; gabarito E. Duas escolhas decidem a conta: a base é o valor líquido captado e a taxa é a efetiva. Base = 42.800.000 − 416.000 = 42.384.000; despesa = 42.384.000 × 9% = 3.814.560; saldo = 42.384.000 + 3.814.560 − 5.258.951 = 40.939.609. **(B)** parte dos 42.800.000 sem tirar os custos (o saldo 41.809.049 = 42.800.000 + 4.268.000 − 5.258.951 mostra isso), o mesmo erro de sinal dos custos da P1 e da P2. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3220` e prova anterior na nota (:3240, FCC SEFAZ-GO 2026 Q26, gab. E). [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]] |
 
+^learnkit-999466387
 ^learnkit-454593471
 T | 19/11 10:47 · mesma série, mesmo valor nominal e mesmos direitos |
 MCQ | Sobre a emissão de debêntures, segundo a Lei 6.404/76, é **correto** afirmar: |
@@ -260,6 +261,7 @@ O | (C) separar custos de despesas, ratear os indiretos, apropriar os diretos. |
 O | (E) apropriar os diretos, ratear os indiretos, separar as despesas do período. |
 I | Você marcou C; gabarito D. Causa: chute. A ordem segue a lógica: primeiro decidir o que é custo (só custo vai ao produto), depois apropriar os diretos (medidos por produto, sem rateio) e só então ratear os indiretos. Os diretos vêm antes porque são eles que dão a base do rateio no caso do PDF (55/30/15%). A marcada (C) inverte as duas últimas etapas. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24). [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] |
 
+^learnkit-679920340
 ^learnkit-411765854
 T | 29/11 07:06 · 1º separar custos de despesas, depois diretos, depois indiretos |
 MCQ | No custeio por absorção, a sequência correta das etapas é: |
@@ -399,6 +401,7 @@ O | (D) o passivo aumenta e o PL diminui. |
 O | (E) nada muda no balanço. |
 I | Você marcou B; gabarito A. Causa: desatenção. Pela competência, só 1 dos 3 anos é despesa de X1; os outros 2 anos são despesa paga antecipadamente, um **ativo**. Corrigir tira despesa do resultado (o lucro sobe, então o **PL** aumenta) e cria o ativo. Nenhum passivo aparece: o aluguel já foi pago. **(B)** inventa um passivo onde só houve pagamento. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1198`. [[P2 - Contabilidade Avançada e de Custos#1. Ajustes de Encerramento por Competência (*Pro Rata Tempore*)]] |
 
+^learnkit-752475034
 ^learnkit-193803595
 T | 15/12 10:00 · taxa de mercado prevalece sobre a contratual favorecida |
 MCQ | Uma companhia vendeu mercadorias para recebimento em 24 meses, cobrando de um cliente especial 0,5% ao mês. Na data da venda, a taxa de mercado para operação equivalente era de 1,0% ao mês; um ano depois, passou a 1,3%. Não houve renegociação. No ajuste a valor presente do recebível, a companhia deve usar a taxa de |
@@ -409,6 +412,7 @@ O | (C) 1,0%, apurada líquida dos tributos sobre os lucros e substituída por 1
 O | (D) 1,0%, apurada antes dos tributos sobre os lucros e substituída por 1,3% no segundo ano. |
 I | Você marcou A; gabarito E. O AVP mede quanto o recebível vale **no mercado**, não o favor dado ao cliente. Por isso se usa a taxa de mercado na data da operação (1,0%), antes dos tributos e mantida até a liquidação. **(A)** acerta a taxa bruta e a manutenção, mas usa a taxa contratual favorecida. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1668`. [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]] |
 
+^learnkit-129522558
 T | 16/12 16:50 · a dívida vai ao balanço pelo dólar do fechamento, e o depósito em dólar gera receita |
 MCQ | Em 1º de dezembro, com o dólar a R$ 5,00, uma empresa tomou um empréstimo de US$ 100 mil. Na mesma data, depositou US$ 20 mil desse valor em conta no exterior e converteu o restante em reais. Em 31 de dezembro, o dólar estava a R$ 5,40, e os dois saldos em dólar permaneciam inalterados. Desconsiderando os juros, o valor do empréstimo no balanço e o efeito cambial líquido no resultado foram, respectivamente, |
 A | (A) R$ 540 mil e despesa de R$ 32 mil. |
@@ -418,6 +422,7 @@ O | (D) R$ 540 mil e despesa de R$ 48 mil. |
 O | (E) R$ 500 mil e efeito nulo. |
 I | Você marcou B; gabarito A. Saldo em dólar vai ao balanço pela taxa do fechamento: 100 mil × 5,40 = R$ 540 mil. A dívida subiu 40 (despesa) e o depósito subiu 20 mil × 0,40 = 8 (receita). Líquido: despesa de R$ 32 mil. **(B)** manteve a dívida pelo dólar da contratação e esqueceu a receita do depósito. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3598`. [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] |
 
+^learnkit-553225783
 T | 16/12 17:08 · o AAC entra no investimento, mas não no resultado |
 MCQ | A companhia Alfa detém 40% da coligada Beta, sediada no exterior, e avalia o investimento pelo método da equivalência patrimonial. O saldo inicial do investimento era de R$ 400 mil. No exercício, Beta apurou lucro líquido de R$ 100 mil, ajuste acumulado de conversão credor de R$ 50 mil e dividendos declarados de R$ 30 mil. O saldo final do investimento e o resultado de equivalência patrimonial de Alfa são, respectivamente, |
 A | (E) R$ 448 mil e R$ 40 mil. |

@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-09
+volta_em: 2026-12-17
 erros_heading: 4
 ---
 # porto: terrestre ou aquática, contínua ou descontínua; aeroporto: só terrestre

@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "R3"
-situacao: acertou depois
-volta_em: 2026-12-14
+situacao: dominado
+volta_em: 2026-12-23
 erros_heading: 4
 ---
 # área aquática só no porto; aeroporto e fronteira só terrestre

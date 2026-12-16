@@ -18,9 +18,9 @@ conf: ""
 causa: "exceção"
 nivel: "intermediário"
 lote: "R7"
-situacao: ainda errando
-volta_em: 2026-12-11
-erros_heading: 3
+situacao: acertou depois
+volta_em: 2026-12-18
+erros_heading: 5
 ---
 # prazo do REPEX: 90 dias, uma prorrogação
 

@@ -62,15 +62,14 @@ O | (D) o porto seco pode ser declarado na zona primária de um aeroporto alfand
 O | (E) o recinto de zona secundária fica sob o controle do beneficiário do regime aduaneiro. |
 I | Você marcou E; gabarito C. Causa: chute. Reincidência (P1, questão 12, mesma alternativa do beneficiário). O controle é sempre aduaneiro, da unidade da RFB com jurisdição sobre o local; o beneficiário só cumpre obrigações. Recintos podem ser declarados na zona primária ou na zona secundária, e lojas francas são alfandegadas em zona primária. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:368-369` e `:399` · RA, art. 9º. [[P2 - Legislação Aduaneira#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]] |
 
-^learnkit-493822764
-T | 10/12 12:12 · prazo do REPEX: 90 dias, uma prorrogação |
-MCQ | A Petro Sul Ltda., habilitada pela RFB e autorizada pela ANP, admitiu petróleo bruto no REPEX. Sobre esse regime, é correto afirmar que |
-A | (A) o prazo é de 90 dias, prorrogável uma única vez por igual período, contado do desembaraço aduaneiro de admissão. |
-O | (B) o prazo é de até um ano, prorrogável a juízo da autoridade até cinco anos no total. |
-O | (C) o abastecimento de embarcações estrangeiras em viagem internacional conta como exportação e extingue o regime. |
-O | (D) o regime só se extingue com a exportação do próprio produto importado; produto nacional equivalente não serve. |
-O | (E) o regime suspende apenas o Imposto de Importação, sem alcançar o PIS/PASEP-Importação e a COFINS-Importação. |
-I | Você marcou B; gabarito A. Causa: exceção. O REPEX tem prazo próprio: 90 dias, prorrogável uma única vez por igual período, contado do desembaraço de admissão. A B traz a regra geral dos regimes especiais (até 1 ano, prorrogável até 5), que você acertou na R5 e transportou para cá: o regime específico com prazo próprio afasta a regra geral. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+T | 11/12 15:05 · termo inicial do prazo do REPEX |
+MCQ | A Petrol Sul, habilitada pela RFB e autorizada pela ANP, admitiu óleo diesel no REPEX. Sobre o prazo e a extinção do regime, é correto afirmar que: |
+A | (D) o prazo é de 90 dias contados do desembaraço de admissão, prorrogável uma única vez por igual período. |
+O | (A) o prazo é de 1 ano, prorrogável até o limite de 5 anos. |
+O | (B) o prazo é de 90 dias, prorrogável sucessivamente enquanto houver compromisso de exportação. |
+O | (C) o prazo é de 90 dias contados do registro da declaração de importação, prorrogável uma vez. |
+O | (E) o prazo é de 90 dias, e abastecer embarcação estrangeira em viagem internacional vale como exportação para extinguir o regime. |
+I | Você marcou C; gabarito D. Causa: não sabia. O REPEX dura 90 dias, prorrogável uma única vez por igual período, e o relógio começa no desembaraço aduaneiro de admissão, não no registro da declaração. A C acertou o prazo e a prorrogação, mas trocou o termo inicial. Repare que a regra dos acréscimos no prazo descumprido conta do registro da admissão (art. 468, § 3º): é aí que mora a confusão. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
 
 ^learnkit-875084896
 T | 15/12 11:19 · receita de exportação é imune à COFINS |
@@ -162,26 +161,6 @@ O | (D) o preço no mercado interno, acrescido de IPI e ICMS. |
 O | (E) o custo de aquisição no mercado interno, sem margem de lucro. |
 I | Você marcou A; gabarito C. O IE mira o preço normal da mercadoria no mercado internacional; o preço **FOB** serve de indicativo. **(A)** usa o CIF, que soma frete e seguro internacionais e lembra o valor aduaneiro, base do II. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1482`. [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] |
 
-^learnkit-325501401
-T | 15/12 13:38 · crédito de II compensa outros tributos da RFB |
-MCQ | Um importador apurou crédito de II, passível de restituição. Ele pode usar esse crédito para compensar |
-A | (D) débitos próprios de quaisquer tributos administrados pela Receita Federal, salvo os devidos no registro da declaração. |
-O | (A) os tributos devidos no registro de nova declaração de importação. |
-O | (B) apenas débitos de tributos sobre o comércio exterior. |
-O | (C) débitos de terceiros administrados pela Receita Federal. |
-O | (E) apenas débitos próprios do mesmo imposto. |
-I | Você marcou E; gabarito D. O crédito circula entre os tributos da Receita: basta o débito ser próprio e de tributo administrado pela RFB. Fica fora o que é devido no registro da declaração. **(E)** restringe ao mesmo imposto, limite que o art. 113 não traz. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1378` e `:1407`. [[P2 - Legislação Aduaneira#II: restituição e compensação]] |
-
-^learnkit-765987699
-T | 15/12 13:47 · no extravio, o II se calcula pela data do lançamento |
-MCQ | A autoridade aduaneira verificou o extravio de mercadoria que constava do manifesto de carga, sem que houvesse declaração de importação. Para efeito de cálculo do II, considera-se ocorrido o fato gerador |
-A | (D) no dia do lançamento do crédito tributário. |
-O | (A) na data de chegada do veículo transportador. |
-O | (B) na data de emissão do manifesto de carga. |
-O | (C) na data em que a mercadoria seria desembaraçada. |
-O | (E) na data do embarque no exterior. |
-I | Você marcou B; gabarito D. Sem declaração, não há registro para servir de data. O RA usa então o ato da autoridade que cobra o imposto: o lançamento. **(B)** usa o manifesto, que só prova que a mercadoria constava como importada. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:862` e `:887` (art. 73, II, "c"). [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] |
-
 ^learnkit-788663531
 T | 15/12 13:47 · a entrada no território aduaneiro é o fato gerador do II |
 MCQ | Sobre o II e o IPI na importação, analise as afirmativas a seguir.
@@ -206,16 +185,6 @@ O | (D) R$ 800. |
 O | (E) R$ 905. |
 I | Você marcou D; gabarito B. Causa: chute. O piso impede exportar por preço artificialmente baixo. Soma-se custo e tributos (700 + 100 = 800) e aplica-se a margem de 15% **sobre a soma**: 800 × 1,15 = R$ 920. **(D)** parou em R$ 800, sem a margem. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1486` (art. 214, § 2º). [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] |
 
-^learnkit-673415792
-T | 15/12 14:12 · o crédito não paga tributo devido no registro da declaração |
-MCQ | A importadora Gama apurou crédito de II passível de restituição e quer aproveitá-lo por compensação. Ela pode usar o crédito para quitar |
-A | (C) o IRPJ que ela própria deve, administrado pela Receita Federal. |
-O | (A) o II devido no registro de uma nova declaração de importação. |
-O | (B) a COFINS devida por outra empresa do mesmo grupo econômico. |
-O | (D) o ICMS que ela própria deve sobre a importação. |
-O | (E) apenas o II que ela própria deve, lançado de ofício. |
-I | Você marcou A; gabarito C. Causa: chute. O crédito serve para débito próprio de qualquer tributo administrado pela RFB, e o IRPJ é um deles. **(A)** cai na exceção: o que é devido no registro da declaração não pode ser compensado. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1378`, `:1407` e `:1409` (art. 113, § 1º). [[P2 - Legislação Aduaneira#II: restituição e compensação]] |
-
 ^learnkit-389009117
 T | 15/12 14:27 · o II entra na base do IPI |
 MCQ | Uma empresa importou mercadoria industrializada com valor aduaneiro de R$ 100.000. Na data do registro da declaração para consumo, as alíquotas eram de 20% para o II e de 10% para o IPI. Na data do desembaraço, passaram a ser de 25% para o II e de 5% para o IPI. Desconsiderando encargos cambiais, os valores devidos de II e de IPI são, respectivamente, |
@@ -236,6 +205,7 @@ O | (C) R$ 20.400. |
 O | (D) R$ 22.000. |
 I | Você marcou C; gabarito E. Causa: chute. A base do IPI é uma soma de três parcelas: valor aduaneiro + II + encargos cambiais. São 200.000 + 20.000 + 4.000 = 224.000; com 10%, R$ 22.400. **(C)** somou os encargos e deixou o II de fora: 204.000 × 10%. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1550`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
 
+^learnkit-148672918
 ^learnkit-692104577
 T | 16/12 10:01 · receita de exportação é imune à COFINS; só o IE pode incidir |
 MCQ | Uma indústria exporta diretamente máquinas de sua fabricação. Quanto aos tributos sobre essa operação e a receita dela, é correto afirmar que |
@@ -245,3 +215,53 @@ O | (C) o ICMS incide, e o IE não. |
 O | (D) o IBS e a CBS incidem, e o ICMS não. |
 O | (E) o IE e a COFINS são afastados por imunidade. |
 I | Você marcou A; gabarito B. O país não exporta tributo: na saída, só o Imposto de Exportação pode incidir. As contribuições sociais sobre a receita de exportação são imunes, e a COFINS é uma delas. **(A)** acerta o IPI e esquece que a imunidade também alcança a COFINS. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:743`. [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] |
+
+^learnkit-644646536
+T | 16/12 17:28 · a linha cortou o Município, ele entra inteiro |
+MCQ | Um ato do Ministro da Fazenda demarcou uma zona de vigilância aduaneira na faixa de fronteira. A linha de demarcação atravessa o Município Alfa. Uma empresa tem um galpão nesse Município, em local não alfandegado e fora da área demarcada. O galpão está |
+A | (A) na zona de vigilância aduaneira e na zona secundária. |
+O | (B) na zona de vigilância aduaneira e na zona primária. |
+O | (C) fora da zona de vigilância aduaneira e na zona secundária. |
+O | (D) fora da zona de vigilância aduaneira e na zona primária. |
+O | (E) fora do território aduaneiro, por não ser local alfandegado. |
+I | Você marcou C; gabarito A. Causa: chute. Se a linha atravessa o Município, a totalidade dele entra na zona de vigilância, ainda que parte fique fora da área demarcada (RA, art. 4º, § 3º). E a zona de vigilância continua sendo zona secundária. **(C)** acertou a zona secundária, mas tirou o galpão da vigilância por estar fora da área demarcada. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:272`. [[P2 - Legislação Aduaneira#Zonas de vigilância aduaneira (RA, art. 4º)]] |
+
+^learnkit-908896224
+T | 16/12 17:38 · o prazo começa no desembaraço, não no registro |
+MCQ | Uma empresa habilitada registrou a declaração de admissão de óleo combustível no REPEX em 2 de março. O desembaraço aduaneiro de admissão ocorreu em 10 de março. O prazo de vigência do regime é de |
+A | (D) 90 dias, contados de 10 de março, prorrogável uma única vez por igual período. |
+O | (A) 90 dias, contados de 2 de março, prorrogável uma única vez por igual período. |
+O | (B) 1 ano, contado de 10 de março, prorrogável até o limite de 5 anos. |
+O | (C) 90 dias, contados de 10 de março, vedada a prorrogação. |
+O | (E) 90 dias, contados de 10 de março, prorrogável sucessivas vezes. |
+I | Você marcou A; gabarito D. O prazo do REPEX é de 90 dias, prorrogável uma única vez por igual período, e começa na data do desembaraço aduaneiro de admissão (RA, art. 466): 10 de março. **(A)** acertou a duração e a prorrogação, mas contou do registro da declaração. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4755`. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+
+^learnkit-212841568
+T | 16/12 17:38 · vendeu aqui, exporta o equivalente nacional |
+MCQ | Durante a vigência do REPEX, uma empresa vendeu no mercado interno todo o óleo diesel importado que havia admitido no regime. Para extinguir a aplicação do regime, ela deverá |
+A | (B) exportar óleo diesel nacional, em igual quantidade e idêntica classificação fiscal. |
+O | (A) fornecer óleo diesel nacional, em igual quantidade, a navios estrangeiros atracados no Brasil. |
+O | (C) exportar outro derivado nacional, de igual valor, ainda que de classificação fiscal diversa. |
+O | (D) importar nova partida de óleo diesel, em igual quantidade, para recompor o estoque. |
+O | (E) comprovar a venda no mercado interno, sem necessidade de exportação. |
+I | Você marcou D; gabarito B. Causa: chute. O abastecimento interno é permitido, desde que a empresa exporte produto nacional em substituição, em igual quantidade e idêntica classificação fiscal (RA, arts. 467 e 468, II). **(D)** propôs importar de novo para repor estoque, mas o compromisso do regime é de exportação. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4756`. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+
+^learnkit-693267232
+T | 16/12 19:30 · esqueceu os encargos cambiais na base |
+MCQ | Uma importadora promoveu o despacho de um produto industrializado com os seguintes dados: base de cálculo do Imposto de Importação, R$ 100.000; Imposto de Importação, R$ 20.000; encargos cambiais efetivamente pagos pela importadora, R$ 2.000; alíquota do IPI, 10%. O IPI devido na importação é de |
+A | (C) R$ 12.200. |
+O | (A) R$ 10.000. |
+O | (B) R$ 10.200. |
+O | (D) R$ 12.000. |
+O | (E) R$ 13.555,56. |
+I | Você marcou D; gabarito C. A base do IPI na importação é a base do II + o próprio II + os encargos cambiais (RA, art. 239): 100.000 + 20.000 + 2.000 = 122.000. IPI = 10% × 122.000 = 12.200. **(D)** 12.000 é 10% de 120.000: somou o II, mas deixou de fora os encargos cambiais. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1523`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
+
+^learnkit-220968226
+T | 16/12 19:30 · exportação temporária descumprida gera multa, não II |
+MCQ | É devido o Imposto de Importação no retorno ao país de |
+A | (E) máquina nacional comprada no mercado interno por empresa nacional de engenharia e exportada para obra contratada no exterior. |
+O | (A) mercadoria submetida à exportação temporária, quando descumprido o prazo do regime. |
+O | (B) mercadoria enviada em consignação e não vendida no prazo autorizado. |
+O | (C) mercadoria devolvida por defeito técnico, para reparo. |
+O | (D) mercadoria que volta por motivo de guerra. |
+I | Você marcou A; gabarito E. O retorno de exportação temporária não é fato gerador do II, ainda que descumprido o regime; cabe multa (RA, art. 74, II, e art. 724). Já a máquina nacional exportada por empresa de engenharia para obra no exterior é considerada estrangeira na volta, e paga II (art. 70, parágrafo único). **(A)** tratou o descumprimento do prazo como se gerasse imposto. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:952`. [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] |

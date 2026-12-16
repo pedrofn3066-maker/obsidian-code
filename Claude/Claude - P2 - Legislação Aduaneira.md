@@ -31,6 +31,79 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] — `MATERIAS/P2 - Legislação Aduaneira.md:743`
 
+> [!question]- 16/12/2026 · P2 - Legislação Aduaneira · a linha cortou o Município, ele entra inteiro (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> A zona de vigilância abrange ==todo o Município atravessado== pela linha de demarcação, mesmo a parte fora da área demarcada. O galpão está na vigilância e na zona secundária.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta | Galpão no Município Alfa |
+> > | --- | --- |
+> > | está na zona de vigilância? | **sim**, o Município entra inteiro |
+> > | está na zona primária? | **não**, o local não é alfandegado |
+> > | está na zona secundária? | **sim** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Zonas de vigilância aduaneira (RA, art. 4º)]] — `MATERIAS/P2 - Legislação Aduaneira.md:272`
+
+> [!question]- 16/12/2026 · P2 - Legislação Aduaneira · o prazo começa no desembaraço, não no registro (análise enxuta do lote 6 da /aula)
+> **Explicação do Tutor:**
+> O prazo do REPEX corre do ==desembaraço== da admissão. A data do ==registro== só serve para calcular os tributos quando o prazo é descumprido.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Data | Para que serve no REPEX |
+> > | --- | --- |
+> > | **desembaraço** (10/03) | início do prazo de 90 dias (art. 466) |
+> > | **registro da declaração** (02/03) | referência para exigir os tributos se o prazo for descumprido (art. 468, § 3º) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] — `MATERIAS/P2 - Legislação Aduaneira.md:4755`
+
+> [!question]- 16/12/2026 · P2 - Legislação Aduaneira · vendeu aqui, exporta o equivalente nacional (análise enxuta do lote 6 da /aula)
+> **Explicação do Tutor:**
+> No REPEX, só ==exportação== extingue o regime. Se o importado ficou no Brasil, sai no lugar dele produto nacional em ==igual quantidade e idêntica classificação fiscal==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | O que a empresa faz | Extingue o REPEX? |
+> > | --- | --- |
+> > | exporta o produto importado | **sim** |
+> > | exporta produto nacional, igual quantidade e mesma classificação | **sim** |
+> > | abastece navio ou avião estrangeiro | não |
+> > | importa mais produto | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] — `MATERIAS/P2 - Legislação Aduaneira.md:4756`
+
+> [!question]- 16/12/2026 · P2 - Legislação Aduaneira · esqueceu os encargos cambiais na base (análise enxuta do lote 9 da /aula)
+> **Explicação do Tutor:**
+> A base do IPI na importação tem três parcelas: base do II, o II e os ==encargos cambiais==. 122.000 × 10% = 12.200. O IPI não entra na própria base.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Parcela | Entra na base do IPI? | Valor |
+> > | --- | --- | --- |
+> > | base do II | sim | 100.000 |
+> > | Imposto de Importação | sim | 20.000 |
+> > | encargos cambiais | **sim** | 2.000 |
+> > | o próprio IPI | não | — |
+> > | **base do IPI** | | **122.000** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] — `MATERIAS/P2 - Legislação Aduaneira.md:1523`
+
+> [!question]- 16/12/2026 · P2 - Legislação Aduaneira · exportação temporária descumprida gera multa, não II (análise enxuta do lote 9 da /aula)
+> **Explicação do Tutor:**
+> Na ==exportação temporária==, a mercadoria volta sem II, mesmo com prazo descumprido: só há multa. Paga II a máquina da ==empresa de engenharia== exportada para obra no exterior.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Retorno de | Paga II? |
+> > | --- | --- |
+> > | exportação temporária, mesmo com prazo descumprido | não, só multa |
+> > | consignação não vendida, defeito técnico, guerra | não |
+> > | máquina de empresa de engenharia, usada em obra no exterior | **sim** |
+> > | mercadoria exportada em definitivo, fora das exceções | **sim** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] — `MATERIAS/P2 - Legislação Aduaneira.md:952`
+
 ### 15/12
 
 > [!question]- 15/12/2026 · P2 - Legislação Aduaneira · a comunicação da busca pode ser verbal (análise enxuta do lote P1 da /slot S2)

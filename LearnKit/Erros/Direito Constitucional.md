@@ -132,6 +132,7 @@ O | (C) o quórum exigido é de dois terços dos membros do tribunal. |
 O | (D) ela se aplica também à decisão que confirma a constitucionalidade da lei. |
 I | Você marcou B (chute); gabarito E. Causa: chute. A reserva de plenário amarra só os tribunais: o juiz singular declara a inconstitucionalidade sozinho, no caso concreto. No tribunal, a turma ou câmara (órgão fracionário) precisa levar a questão ao Plenário ou órgão especial, que decide por maioria absoluta. E não adianta "disfarçar": a turma que afasta a incidência da lei sem declarar a inconstitucionalidade também viola a cláusula (Súmula Vinculante 10). Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:2990-2996` (CF, art. 97; SV 10). [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]] |
 
+^learnkit-981041183
 ^learnkit-344101172
 T | 08/11 18:05 · representação de inconstitucionalidade: Constituição Estadual não pode dar a ação a um único órgão |
 MCQ | A Constituição Federal permite aos Estados instituir a representação de inconstitucionalidade (art. 125, § 2º). Sobre ela, está correto afirmar que |
@@ -191,6 +192,7 @@ O | (D) só por concurso, porque implica nomeação para cargo efetivo. |
 O | (E) só com vínculo efetivo anterior, porque a chefia é privativa de titular de cargo efetivo. |
 I | Você marcou A; gabarito B. Chefia, direção e assessoramento são o único destino de cargos em comissão e funções de confiança (art. 37, V). Por isso a chefia se remunera pelo cargo em comissão que tenha essa atribuição em lei. A A erra no fim: chefiar não cria um segundo vínculo acumulável, nem permite somar tetos separados. Fonte: cofre `MATERIAS/P1 - Direito Constitucional.md:1736` e `:1749` (CF, art. 37, V). [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]] |
 
+^learnkit-461871330
 ^learnkit-501352651
 T | 14/12 19:44 · Governador é legitimado (especial) para ADC; ADC só de lei federal e exige controvérsia judicial relevante |
 MCQ | Após uma única sentença afastar a Lei Estadual ZZ por inconstitucionalidade, o Governador quer ajuizar ADC no STF. A assessoria diz: (I) a ADC não pode ter por objeto ato normativo estadual; (II) o Governador nunca tem legitimidade para essa ação; (III) não há controvérsia judicial relevante. A assessoria está |

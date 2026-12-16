@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-09
-erros_heading: 3
+volta_em: 2026-12-17
+erros_heading: 4
 ---
 # é zona secundária e abrange o Município inteiro
 

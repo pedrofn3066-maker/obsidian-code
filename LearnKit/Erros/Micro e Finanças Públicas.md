@@ -55,6 +55,7 @@ O | (C) I e II, apenas. |
 O | (E) II e III, apenas. |
 I | Você marcou A; gabarito D. O efeito Baumol explica por que o gasto público sobe mesmo sem mais serviço: o setor usa muito trabalho e ganha pouca produtividade, mas os **salários acompanham** os do resto da economia, então o **custo relativo sobe**. III está certa. II erra: Peacock e Wiseman falam em **degraus** nas crises, não crescimento contínuo (isso lembra Wagner). Fonte: `MATERIAS/P2 - Finanças Públicas.md:240`. [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] |
 
+^learnkit-801721059
 ^learnkit-951560316
 T | 02/12 15:58 · poupança, investimento e rigidez: classificação por categoria econômica |
 MCQ | Um analista quer avaliar a capacidade de poupança e de investimento de um ente e a rigidez da composição dos seus gastos. A classificação mais adequada, e o que ela separa, é: |

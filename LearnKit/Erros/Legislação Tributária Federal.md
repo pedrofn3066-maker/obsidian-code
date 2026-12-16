@@ -32,6 +32,7 @@ O | (C) A alienação de criptomoedas não é fato gerador do IR, por falta de p
 O | (E) O ganho se calcula sobre o valor da alienação acrescido de 25%, menos o custo. |
 I | Você marcou A; gabarito D. Causa: não sabia. O limite de isenção olha o valor total alienado no mês, não o ganho: até R$ 35.000,00 nos bens e direitos em geral (cripto incluída); R$ 20.000,00 só para ações em balcão. José vendeu R$ 30.000,00 → isento. **(A)** comparou o ganho (R$ 25 mil) com um limite inventado de R$ 15 mil. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1952` · PDF (7. IRPF – Parte 2). [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |
 
+^learnkit-391028427
 T | 07/12 11:55 · alteração cadastral (usufruto) comunicada em 60 dias |
 MCQ | Pedro, proprietário de imóvel rural, constituiu usufruto sobre parte dele em favor da mãe. Quanto à comunicação dessa alteração no DIAC, é **correto** afirmar que: |
 A | (B) é obrigatória no prazo de 60 dias da ocorrência. |
@@ -41,6 +42,7 @@ O | (D) é dispensada, porque o usufruto não transfere a propriedade. |
 O | (E) cabe à usufrutuária, e não ao contribuinte. |
 I | Você marcou C; gabarito B. Causa: não sabia. Desmembramento, anexação, alienação, sucessão *causa mortis*, cessão de direitos e constituição de reservas ou usufruto devem ir ao DIAC em 60 dias da ocorrência. **(C)** encurtou para 30. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6241` · PDF (13. ITR, p. 11). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
 
+^learnkit-209383158
 T | 07/12 11:55 · CAFIR é da RFB; domicílio é o município da sede, não o da maior área |
 MCQ | A Fazenda Esperança tem 75% da área no Município Alfa e 25% no Município Beta, onde está a sede. Assinale a afirmativa **correta**. |
 A | (C) As informações cadastrais do imóvel integram o CAFIR, administrado pela Receita Federal, que pode pedir informações para atualizá-lo a qualquer tempo. |
@@ -59,6 +61,7 @@ O | (C) Sigma é considerada exportadora, desde que a exportação ocorra em at�
 O | (D) a data da exportação é a da contratação da trading. |
 I | Você marcou C; gabarito E. Causa: chute. Na exportação por conta e ordem, para efeitos fiscais o exportador é o produtor ou revendedor que contratou a trading, como se o produto saísse imune dele, desde que a exportação ocorra em 30 dias da contratação. A data da exportação é a da declaração de exportação. **(C)** troca o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:209` · RIPI, art. 19-A. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
 
+^learnkit-191183392
 ^learnkit-499072610
 T | 07/12 23:00 · álcool é fato gerador na venda interna; exportação não incide |
 MCQ | A Usina Ômega vende álcool etílico combustível no mercado interno e também o exporta. Diante desse cenário, é **correto** afirmar que |
@@ -69,6 +72,7 @@ O | (D) só a importação de álcool é fato gerador da CIDE. |
 O | (E) como a alíquota do álcool está zerada, não há fato gerador. |
 I | Você marcou D; gabarito A. Causa: chute. A CIDE-Combustíveis tem dois fatos geradores para cada produto da lista, inclusive o álcool etílico combustível: a importação e a comercialização no mercado interno. Sobre a receita de exportação ela não incide. **(D)** corta a venda interna, que também é fato gerador. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7120`, `:7122` e `:7124` · Lei 10.336/2001, art. 3º, caput e § 2º. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] |
 
+^learnkit-442177837
 T | 08/12 05:36 · alteração cadastral vai ao DIAC em 60 dias; multa de 1% ao mês, mínimo R$ 50 |
 MCQ | Joana é proprietária de um imóvel rural. Em março, ela desmembrou e vendeu parte da área. Sobre as obrigações acessórias do ITR (Lei 9.393/1996), assinale a afirmativa **correta**. |
 A | (D) Se entregar o DIAC espontaneamente fora do prazo, Joana pagará multa de 1% ao mês ou fração sobre o imposto devido, não inferior a R$ 50,00. |
@@ -261,6 +265,7 @@ O | (D) não procede, pois a lei pode tributar as exportações. |
 O | (E) procede quanto ao aumento, que só poderia vir por decreto. |
 I | Você marcou B; gabarito A. Teste os dois pontos em separado. **Data:** o IPI não espera o ano seguinte, só 90 dias; de 5/5 a setembro já passaram, então está correta. **Exportação:** produto destinado ao exterior é imune, e a lei não pode tributá-lo. **(B)** inverte os dois: derruba a data, que é válida, e aceita a tributação da exportação. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:103` · `MATERIAS/P2 - Legislação Tributária Federal.md:202`. [[P2 - Legislação Tributária Federal#IPI: anterioridade e noventena]] |
 
+^learnkit-397141335
 ^learnkit-399901113
 T | 16/12 11:13 · bônus sujeito a meta futura: condição suspensiva, sem disponibilidade jurídica |
 MCQ | Em novembro de 2026, Lia assinou contrato que lhe garante um bônus se a empresa atingir determinada meta em 2027. Ao fim de 2026, quanto ao bônus, |
@@ -271,6 +276,7 @@ O | (D) há disponibilidade financeira, mas não econômica. |
 O | (E) há fato gerador, com pagamento adiado para 2027. |
 I | Você marcou B; gabarito A. Causa: chute. O bônus só nasce se a meta for atingida: é condição suspensiva. Até lá, Lia tem expectativa, não crédito, e não há disponibilidade jurídica. Também não há econômica, porque o patrimônio não aumentou. **(B)** para na assinatura do contrato; ela não basta quando o direito depende de evento futuro e incerto. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1253`. [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] |
 
+^learnkit-746692052
 T | 16/12 16:50 · 60 dias, não 30 |
 MCQ | A proprietária de um imóvel rural constituiu usufruto sobre ele, mas só entregou o DIAC, espontaneamente, depois de vencido o prazo legal. O prazo para comunicar a alteração e a multa pelo atraso são, respectivamente, |
 A | (C) 60 dias; 1% ao mês ou fração sobre o imposto devido. |

@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "P1"
 situacao: acertou depois
-volta_em: 2026-12-15
+volta_em: 2026-12-18
 erros_heading: 4
 ---
 # controle da repartição da jurisdição do local; extensão da zona primária

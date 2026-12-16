@@ -138,6 +138,7 @@ O | (C) não é possível, por afrontar o princípio da capacidade contributiva,
 O | (D) não é possível, por afrontar o princípio da capacidade contributiva, pois não se pode presumir riqueza de consumo maior |
 I | Você marcou D; gabarito A. Gabarito A. Segundo o STF (RE 573.675), a COSIP (CF, art. 149-A) é tributo **sui generis**, nem imposto nem taxa. Alíquota progressiva pelo consumo de energia é possível: ela só faz o rateio do custo do serviço e não fere a capacidade contributiva. B e C erram a natureza jurídica; D erra a conclusão. Reforço: a **SV 41** proíbe remunerar iluminação pública por **taxa**. O art. 149-A, após a EC 132, também cobre sistemas de monitoramento para segurança e preservação de logradouros públicos, e a cobrança pode vir na fatura de energia. Pegadinha: alternativa que chama a COSIP de taxa ou de imposto. **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:190` e `:252` (COSIP) · cofre `MATERIAS/P2 - Reforma Tributária.md:240` (art. 149-A) · cofre `wiki/concepts/Sumulas Vinculantes - Direito Tributario.md:42` (SV 41). O RE 573.675 vem do comentário do professor, sem trecho no cofre (conferir em stf.jus.br). |
 
+^learnkit-140547764
 ^learnkit-353730154
 T | 27/09 · Contribuição confederativa × contribuição sindical |
 MCQ | De acordo com a Constituição Federal de 1988, a contribuição fixada pela assembleia-geral para custeio do sistema confederativo do respectivo sindicato |
@@ -196,6 +197,7 @@ O | (D) ao Estado confinante de maior extensão territorial, mediante convênio 
 O | (E) a consórcio público interfederativo instituído por lei complementar federal. |
 I | Você marcou A; gabarito C. Causa: chute. Quem não tem Municípios dentro de si cobra os impostos deles: o **Estado** sem Municípios institui, cumulativamente, os impostos estaduais e os municipais (CTN, art. 18, II). A União só faz isso em Território Federal (CF, art. 147; CTN, art. 18, I). Estado é ente federado com competência própria; Território é autarquia da União. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:797, 823`; CTN, art. 18 (fora da nota).. [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)]] |
 
+^learnkit-446922995
 ^learnkit-984550278
 T | 03/11 14:36 · opção em início de atividade: junto com o CNPJ, efeitos da inscrição, 30 dias para regularizar |
 MCQ | Sobre a opção pelo Simples Nacional por empresa em **início de atividade**, assinale a **correta**. |
@@ -215,6 +217,7 @@ O | (D) o tributo e a multa moratória, afastados os juros. |
 O | (E) o tributo, os juros e metade das multas. |
 I | Você marcou C; gabarito B. Causa: ilusão de saber. A denúncia espontânea perdoa a punição, não o tempo do dinheiro: o contribuinte paga o tributo + juros de mora (o art. 138 exige os dois) e ficam afastadas as multas, punitiva e moratória (STJ). Juros não são sanção: remuneram o atraso, por isso continuam. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1381, 1421, 6751` (CTN, art. 138; STJ). [[P2 - Direito Tributário#Responsabilidade Tributária]] |
 
+^learnkit-336637533
 ^learnkit-400131037
 T | 09/11 18:10 · execução por carta: embargos oferecidos no deprecado, julgados no deprecante |
 MCQ | João, casado, é executado por carta precatória em comarca diversa da do juízo da execução. Quer indicar à penhora imóvel próprio e depois embargar. Pela LEF: |
@@ -244,6 +247,7 @@ O | (D) pelo teorema de Oates, a função distributiva ganha eficiência quando 
 O | (E) da arrecadação do IR e do IPI, o FPM recebe 21,5% e o FPE recebe 22,5%. |
 I | Você marcou B; gabarito C. Causa: chute. Dois pontos, cada um de uma matéria. **Finanças Públicas:** as transferências livres (FPE, FPM) corrigem desequilíbrios verticais e horizontais e preservam a autonomia; as condicionadas (*matching grants*) corrigem externalidades entre jurisdições (*spillovers*). **Tributário (art. 159, I, CF):** do IR e do IPI, 21,5% vão ao FPE e 22,5% ao FPM. A (B) trocou as duas coisas: deu às condicionadas a função das livres e deu ao FPE o percentual do FPM. Fonte: MATERIAS/P2 - Finanças Públicas.md:146-148 · MATERIAS/P2 - Direito Tributário.md:3460 · CF/88, art. 159, I, a e b. [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]] |
 
+^learnkit-987520992
 ^learnkit-123726395
 T | 14/12 16:09 · aquisição de ações próprias por companhia aberta não é operação financeira do art. 5º; arrendamento mercantil é |
 MCQ | Para o informe periódico das instituições financeiras à administração tributária da União, previsto na LC 105/2001, não se considera operação financeira |
@@ -254,6 +258,7 @@ O | (D) a transferência de moeda e outros valores para o exterior. |
 O | (E) o desconto de duplicatas, notas promissórias e outros títulos de crédito. |
 I | Você marcou A; gabarito B. Causa: chute. O art. 5º, § 1º, lista as operações financeiras do informe: depósitos, pagamentos, resgates, mútuo, desconto de títulos, renda fixa ou variável, fundos, câmbio, remessas ao exterior, ouro, cartão de crédito, arrendamento mercantil e outras semelhantes autorizadas. A **aquisição de ações próprias** por companhia aberta é operação societária, fora do rol. **(A)** está expressamente nele. Fonte: `MATERIAS/P2 - Direito Tributário.md:4174` · LC 105/2001, art. 5º, § 1º · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q44]]. [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] |
 
+^learnkit-272419554
 T | 16/12 16:29 · a incorporadora responde também pela multa punitiva anterior |
 MCQ | O alvará da empresa Delta foi desfeito pelo Município porque ela deixou de cumprir as condições de segurança exigidas para mantê-lo. Meses depois, Delta foi incorporada pela empresa Ômega. Antes da incorporação, Delta havia recebido multa punitiva de ISS, ainda não paga. A forma de extinção do alvará e a situação de Ômega quanto à multa são, respectivamente, |
 A | (B) cassação; Ômega responde pela multa. |
@@ -263,6 +268,7 @@ O | (D) caducidade; Ômega não responde pela multa. |
 O | (E) revogação; Ômega responde pela multa. |
 I | Você marcou C; gabarito B. A sucessora responde pelas multas moratórias e punitivas do período anterior à sucessão (Súmula 554 do STJ). Delta já tinha a multa quando foi incorporada, então Ômega a recebe junto com as demais dívidas. **(C)** acertou a cassação (a empresa descumpriu as condições), mas livrou Ômega da multa. Fonte: `MATERIAS/P2 - Direito Tributário.md:9308`. [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] |
 
+^learnkit-106794809
 T | 16/12 16:29 · cai a multa, ficam os juros |
 MCQ | Uma empresa declarou R$ 80 mil de um tributo sujeito a lançamento por homologação e pagou esse valor. Depois, antes de qualquer procedimento do Fisco, retificou a declaração para R$ 100 mil e, no mesmo ato, quitou a diferença com juros. De acordo com a jurisprudência do STJ, a denúncia espontânea quanto à diferença |
 A | (E) configura-se e afasta as multas punitiva e moratória. |

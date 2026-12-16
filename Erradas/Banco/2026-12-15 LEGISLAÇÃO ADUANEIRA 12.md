@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-16
+situacao: acertou depois
+volta_em: 2026-12-18
 erros_heading: 2
 ---
 # crédito de II compensa outros tributos da RFB

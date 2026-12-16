@@ -81,6 +81,7 @@ O | (C) cashback e Cesta Básica Nacional |
 O | (E) avaliação quinquenal e compras governamentais |
 I | Você marcou B; gabarito D. Causa: chute. O Imposto Seletivo da LC 214 é estudado junto da Administração do IBS e da CBS (Bloco 5). A regra-matriz (B) é só do IBS e da CBS, no Bloco 2. Foi chute: a tabela de blocos ainda não está fixada. Fonte: P2 - Reforma Tributária.md:60. [[P2 - Reforma Tributária#📚Os Blocos são:]] |
 
+^learnkit-994518836
 ^learnkit-393056674
 T | 25/11 20:34 · importação e exportação ficam no Bloco 4, não no dos regimes aduaneiros |
 MCQ | As importações e exportações do IBS e da CBS ficam no mesmo bloco de: |
@@ -140,6 +141,7 @@ O | (C) o IBS será cobrado em 2027 à alíquota estadual de 0,1%, e a CBS, à a
 O | (E) a alíquota máxima do ITCMD é fixada por lei complementar aprovada pelo Congresso Nacional. |
 I | Você marcou C; gabarito D. 2026 é o ano de teste: IBS de 0,1% e CBS de 0,9%. Em 2027 e 2028, o IBS se divide em 0,05% estadual + 0,05% municipal, e a CBS é cobrada com redução de 0,1 ponto percentual. **(C)** leva as alíquotas de 2026 para 2027. Fonte: `MATERIAS/P2 - Reforma Tributária.md:4764`, `:4766` e `:4825`. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |
 
+^learnkit-826881582
 ^learnkit-248541836
 T | 16/12 10:01 · em 2027 e 2028 a CBS cai 0,1 ponto percentual |
 MCQ | Em 2028, a sociedade empresária Gama realiza operação sujeita ao IBS e à CBS, com base de cálculo de R$ 100.000. Suponha que a alíquota de referência da CBS seja de 9%. Nesse contexto hipotético, é correto afirmar que serão devidos |
@@ -150,6 +152,7 @@ O | (D) IBS de R$ 100 ao Estado e R$ 100 ao Município, e CBS de R$ 8.900. |
 O | (E) IBS de R$ 100, todo estadual, e CBS de R$ 8.900. |
 I | Você marcou B; gabarito C. Em 2027 e 2028, o IBS soma 0,1% (metade estadual, metade municipal) e a CBS cede o mesmo 0,1 ponto. Com 9%, a CBS vai a 8,9%: R$ 8.900. **(B)** acerta a divisão do IBS, mas cobra a CBS cheia. Fonte: `MATERIAS/P2 - Reforma Tributária.md:4766` e `:4825`. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |
 
+^learnkit-154972230
 T | 16/12 17:08 · é opção da empresa, sem autorização do Comitê Gestor |
 MCQ | Uma empresa optante pelo Simples Nacional quer apurar e recolher o IBS e a CBS pelo regime regular. De acordo com a LC 214/2025, essa empresa |
 A | (D) pode fazê-lo, por opção exercida nos termos da LC 123/2006. |

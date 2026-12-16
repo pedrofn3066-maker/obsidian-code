@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "2"
 situacao: acertou depois
 volta_em: 2026-12-12
-erros_heading: 3
+erros_heading: 4
 ---
 # Município inteiro entra e continua zona secundária
 

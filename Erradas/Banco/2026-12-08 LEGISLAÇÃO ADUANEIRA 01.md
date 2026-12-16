@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-12-14
+situacao: dominado
+volta_em: 2026-12-23
 erros_heading: 4
 ---
 # ZPE é zona primária para controle; aeroporto só área terrestre

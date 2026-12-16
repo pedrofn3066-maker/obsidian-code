@@ -51,6 +51,7 @@ O | (C) I e III, somente. |
 O | (D) II e III, somente. |
 I | Você marcou B; gabarito E. Os três itens são exemplos literais da lista da NBC TA 265, A7: incapacidade da administração de supervisionar as demonstrações; distorção detectada pelo auditor que o controle interno não preveniu nem corrigiu; e reapresentação de demonstrações anteriores para corrigir distorção relevante por erro ou fraude. Deficiência significativa depende da **probabilidade** e da **magnitude** possível da distorção, não só de ela ter ocorrido: pode existir mesmo sem distorção identificada (A5). Fonte: comentário do TEC (NBC TA 265, A5 e A7) · cofre `MATERIAS/P1 - Auditoria.md:738`. |
 
+^learnkit-985843617
 T | 16/12 14:20 · omissão mínima é o maior saldo credor, não a soma |
 MCQ | Na recomposição do Caixa de uma empresa, o auditor fiscal apurou os seguintes saldos: dia 5, credor de R$ 4.000; dia 12, devedor de R$ 1.000; dia 20, credor de R$ 9.000. A receita omitida no período corresponde, no mínimo, a |
 A | (E) R$ 9.000. |

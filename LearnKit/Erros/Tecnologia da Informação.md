@@ -169,6 +169,7 @@ O | (C) Organiza o projeto em fases, que podem ser sequenciais ou superpostas. |
 O | (E) Relaciona a escolha da abordagem ao grau de incerteza e de volatilidade dos requisitos. |
 I | Você marcou A; gabarito D. O domínio trata da abordagem (preditiva, adaptativa, híbrida), da cadência de entrega e das fases do ciclo de vida. Métricas e linhas de base são do domínio Medição — a **(D)** é a afirmação **incorreta**. Você marcou **(A)**, que é uma afirmação correta: o comando pedia a incorreta. Fonte: `MATERIAS/P2 - Tecnologia da Informação.md:1168` (Medição: `:1172`). [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] |
 
+^learnkit-704782859
 ^learnkit-610433936
 T | 04/12 21:50 · cold site é inativo e tem pequeno intervalo de indisponibilidade |
 MCQ | Num **cold site**, em comparação com o hot site, |

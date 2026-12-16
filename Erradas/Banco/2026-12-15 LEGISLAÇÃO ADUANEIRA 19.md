@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "6"
 situacao: ainda errando
 volta_em: 2026-12-17
-erros_heading: 3
+erros_heading: 4
 ---
 # o II entra na base do IPI
 

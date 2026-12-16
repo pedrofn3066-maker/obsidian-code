@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R1"
 situacao: acertou depois
 volta_em: 2026-12-12
-erros_heading: 3
+erros_heading: 4
 ---
 # zona de vigilância é zona secundária; porto seco fora da zona primária de porto e aeroporto
 

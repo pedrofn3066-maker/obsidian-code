@@ -51,6 +51,7 @@ O | (D) permanente, por ter prazo de vencimento superior a 12 meses. |
 O | (E) compensado, por ser ato potencial passivo. |
 I | Você marcou B; gabarito C. O critério da Lei 4.320 não é dinheiro, prazo nem origem: é depender ou não de autorização legislativa ou orçamentária. A dívida fundada depende de autorização legislativa para amortização ou resgate, então é passivo permanente. **(B)** usou a origem (operação de crédito), que não decide nada; **(D)** chega ao resultado certo pelo motivo errado (prazo de 12 meses é critério do circulante, não do permanente). Fonte: Lei 4.320/1964, art. 105, §4º, transcrito no MCASP 11ª ed. (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5511`); MCASP Parte V, 4.1 (`:5818`, p. 571).. [[P2 - CASP#- BP]] |
 
+^learnkit-346046886
 ^learnkit-500295585
 T | 21/11 17:53 · a perda pode ser revertida |
 MCQ | Sobre a perda por redução ao valor recuperável reconhecida num ativo não gerador de caixa, assinale a **correta**. |
@@ -70,6 +71,7 @@ O | (D) dotação atualizada menos despesas pagas. |
 O | (E) receitas realizadas menos previsão atualizada. |
 I | Você marcou E; gabarito B. Causa: chute. O Saldo da Dotação é a dotação ainda não empenhada: dotação atualizada (f) menos despesas empenhadas (g). Usa o empenho porque, no orçamento, despesa executada é a empenhada. A E é o saldo do lado da receita (realizada − previsão atualizada), outra coluna do mesmo quadro. Fonte: MATERIAS/P2 - CASP.md:2390 e 2403 (MCASP 11ª ed., PDF pp. 559–560 e 562). [[P2 - CASP#- Balanço Orçamentário]] |
 
+^learnkit-474050061
 ^learnkit-617735606
 T | 28/11 18:37 · absorção integral compara objeto final; baixa maturidade usa custeio direto |
 MCQ | Quanto aos métodos de custeio, a NBC TSP 34 **recomenda** a |
@@ -119,6 +121,7 @@ O | (C) investimentos por equivalência patrimonial. |
 O | (D) estoques. |
 I | Você marcou A; gabarito E. Causa: chute. A R1 (2026) acrescentou ao conteúdo mínimo itens ligados a normas que não existiam em 2018: ativos mantidos para venda e passivos em grupos de alienação (NBC TSP 36) e passivos de benefícios sociais. Caixa, provisões, equivalência e estoques (**A** a **D**) já eram da lista antiga. Fonte: `MATERIAS/P2 - CASP.md:2605` · NBC TSP 11 (R1, 2026). [[P2 - CASP#Itens mínimos do Balanço Patrimonial (NBC TSP 11)]] |
 
+^learnkit-193898963
 ^learnkit-196694379
 T | 29/11 19:36 · transferências recebidas são fluxo operacional |
 MCQ | Um ente público teve quatro fluxos de caixa:
@@ -133,6 +136,7 @@ O | (D) investimento, investimento, financiamento e financiamento. |
 O | (E) operacional, operacional, investimento e operacional. |
 I | Você marcou C; gabarito A. Causa: chute. No setor público, transferências recebidas entram nas atividades operacionais, ao lado de impostos, taxas e concessões: são a receita do dia a dia do ente, não dinheiro emprestado. Financiamento é só tomar ou amortizar empréstimo (e o arrendamento financeiro). No pagamento do empréstimo, os juros vão para operacional e o principal, para financiamento. A (C) tratou a transferência como financiamento. Fonte: MATERIAS/P2 - CASP.md:2677 e 2683. [[P2 - CASP#- DFC]] |
 
+^learnkit-595348820
 T | 30/11 19:14 · saldo da dotação = dotação atualizada menos empenhadas; refinanciamento separado na LOA |
 MCQ | Sobre as regras orçamentárias da **Lei de Responsabilidade Fiscal** e a apuração de saldos no **Balanço Orçamentário (MCASP)**, assinale a alternativa **correta**. |
 A | (C) Na LRF, o refinanciamento da dívida pública deve constar separadamente na lei orçamentária anual e nas leis de créditos adicionais. |
@@ -165,6 +169,7 @@ O | (D) I, II e IV. |
 O | (E) I, II, III e IV. |
 I | Você marcou C; gabarito A. Causa: não sabia. O RCPG é feito para quem não pode exigir relatório sob medida: os **usuários de serviços** (cidadão, associação de moradores) e os **provedores de recursos**, mais os seus **representantes** (o Legislativo). Quem tem força para pedir informação específica (banco credor, agência de risco, analistas, mídia) usa o RCPG, mas não é para ele que o RCPG é feito. **(C)** escolheu justamente os dois técnicos, que ficam de fora. Fonte: `MATERIAS/P2 - CASP.md:159` · FCC 2026 SEFAZ-CE Q69. [[P2 - CASP#- NBC TSP - Estrutura Conceitual]] |
 
+^learnkit-444506181
 ^learnkit-215727131
 T | 12/12 15:46 · Quadro Principal é circulante × não circulante |
 MCQ | Pelo MCASP, o Quadro Principal do Balanço Patrimonial expõe como: |
@@ -175,6 +180,7 @@ O | (D) ativo financeiro o caixa e os bancos de livre movimentação. |
 O | (E) passivo circulante as dívidas cujo pagamento independe de autorização orçamentária. |
 I | Você marcou D; gabarito C. Causa: desatenção. O Quadro Principal segue a NBC TSP 11: circulante × não circulante. Ativo financeiro, ativo permanente e a dependência de autorização são da **Lei 4.320**, que vai para o quadro dos ativos e passivos financeiros e permanentes. **(D)** é verdade na Lei 4.320, mas não é a linguagem do Quadro Principal; **(C)** usa o critério de circulante (realização em até 12 meses) para o ativo mantido para venda. Fonte: `MATERIAS/P2 - CASP.md:2889` e `:2861` · caderno 108125502:Q6 (FCC TRF-4 2025). [[P2 - CASP#A estrutura da Lei 4.320/64 — financeiro × permanente]] |
 
+^learnkit-972755840
 T | 16/12 17:08 · desconta o empenhado, não o pago |
 MCQ | Um ente apresentou no exercício, em milhares de reais: dotação inicial 800; créditos adicionais abertos 100; despesas empenhadas 750; despesas liquidadas 600; despesas pagas 500. No Balanço Orçamentário, o saldo da dotação é de |
 A | (C) 150. |

@@ -31,6 +31,16 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
 >   * **Assunto:** receita de exportação é imune à COFINS; só o IE pode incidir (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** a linha cortou o Município, ele entra inteiro (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** o prazo começa no desembaraço, não no registro (lote 6 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** vendeu aqui, exporta o equivalente nacional (lote 6 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** esqueceu os encargos cambiais na base (lote 9 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** exportação temporária descumprida gera multa, não II (lote 9 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
 >   * **Assunto:** 30/6 não é prazo fatal; a vedação só vem 5 anos depois (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).

@@ -20,7 +20,7 @@ tags:
 
 ### 16/12
 
-> [!calendar]- 📅 16/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 16/12/2026 (7 dúvidas · clique para expandir)
 > > [!question]- 16/12 10:01 · Legislação Aduaneira · Treino de base de cálculo do IPI na importação pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — o próprio II entra na base do IPI
 > > Uma importação tem valor aduaneiro de R$ 200.000, II de 10%, encargos cambiais de R$ 4.000 pagos pelo importador e IPI de 10%. O IPI devido no desembaraço é de
 > >
@@ -80,6 +80,169 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:743`
+>
+> > [!question]- 16/12 17:28 · Legislação Aduaneira · Treino de Zona de vigilância aduaneira: alcance no Município pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — a linha cortou o Município, ele entra inteiro
+> > Um ato do Ministro da Fazenda demarcou uma zona de vigilância aduaneira na faixa de fronteira. A linha de demarcação atravessa o Município Alfa. Uma empresa tem um galpão nesse Município, em local não alfandegado e fora da área demarcada. O galpão está
+> >
+> > (A) <mark style="background:#affad1">na zona de vigilância aduaneira e na zona secundária.</mark>
+> > (B) na zona de vigilância aduaneira e na zona primária.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">fora da zona de vigilância aduaneira e na zona secundária.</mark>
+> > (D) fora da zona de vigilância aduaneira e na zona primária.
+> > (E) fora do território aduaneiro, por não ser local alfandegado.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Se a linha atravessa o Município, ==a totalidade dele== entra na zona de vigilância, ainda que parte fique fora da área demarcada (RA, art. 4º, § 3º). E a zona de vigilância continua sendo ==zona secundária==.
+> > > **(C)** acertou a zona secundária, mas tirou o galpão da vigilância por estar fora da área demarcada.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | Galpão no Município Alfa |
+> > > | --- | --- |
+> > > | está na zona de vigilância? | **sim**, o Município entra inteiro |
+> > > | está na zona primária? | **não**, o local não é alfandegado |
+> > > | está na zona secundária? | **sim** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado diz que o local está fora da área demarcada para sugerir que ele escapa da vigilância.
+> >
+> > > [!tip] 💡 Macete
+> > > A linha cortou, o Município inteiro entrou.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Zonas de vigilância aduaneira (RA, art. 4º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:272`
+>
+> > [!question]- 16/12 17:38 · Legislação Aduaneira · Treino de REPEX: termo inicial do prazo pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — o prazo começa no desembaraço, não no registro
+> > Uma empresa habilitada registrou a declaração de admissão de óleo combustível no REPEX em 2 de março. O desembaraço aduaneiro de admissão ocorreu em 10 de março. O prazo de vigência do regime é de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">90 dias, contados de 2 de março, prorrogável uma única vez por igual período.</mark>
+> > (B) 1 ano, contado de 10 de março, prorrogável até o limite de 5 anos.
+> > (C) 90 dias, contados de 10 de março, vedada a prorrogação.
+> > (D) <mark style="background:#affad1">90 dias, contados de 10 de março, prorrogável uma única vez por igual período.</mark>
+> > (E) 90 dias, contados de 10 de março, prorrogável sucessivas vezes.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O prazo do REPEX é de 90 dias, prorrogável uma única vez por igual período, e começa na data do ==desembaraço aduaneiro de admissão== (RA, art. 466): 10 de março.
+> > > **(A)** acertou a duração e a prorrogação, mas contou do registro da declaração.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Data | Para que serve no REPEX |
+> > > | --- | --- |
+> > > | **desembaraço** (10/03) | início do prazo de 90 dias (art. 466) |
+> > > | **registro da declaração** (02/03) | referência para exigir os tributos se o prazo for descumprido (art. 468, § 3º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: mesmo conceito errado em 11/12. A banca oferece a data do registro, que existe na norma, mas com outra função.
+> >
+> > > [!tip] 💡 Macete
+> > > Desembaraçou, o relógio começou; o registro só aparece na cobrança.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:4755`
+>
+> > [!question]- 16/12 17:38 · Legislação Aduaneira · Treino de REPEX: extinção após venda no mercado interno pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — vendeu aqui, exporta o equivalente nacional
+> > Durante a vigência do REPEX, uma empresa vendeu no mercado interno todo o óleo diesel importado que havia admitido no regime. Para extinguir a aplicação do regime, ela deverá
+> >
+> > (A) fornecer óleo diesel nacional, em igual quantidade, a navios estrangeiros atracados no Brasil.
+> > (B) <mark style="background:#affad1">exportar óleo diesel nacional, em igual quantidade e idêntica classificação fiscal.</mark>
+> > (C) exportar outro derivado nacional, de igual valor, ainda que de classificação fiscal diversa.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">importar nova partida de óleo diesel, em igual quantidade, para recompor o estoque.</mark>
+> > (E) comprovar a venda no mercado interno, sem necessidade de exportação.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O abastecimento interno é permitido, desde que a empresa ==exporte produto nacional== em substituição, ==em igual quantidade e idêntica classificação fiscal== (RA, arts. 467 e 468, II).
+> > > **(D)** propôs importar de novo para repor estoque, mas o compromisso do regime é de exportação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | O que a empresa faz | Extingue o REPEX? |
+> > > | --- | --- |
+> > > | exporta o produto importado | **sim** |
+> > > | exporta produto nacional, igual quantidade e mesma classificação | **sim** |
+> > > | abastece navio ou avião estrangeiro | não |
+> > > | importa mais produto | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ver o REPEX como gestão de estoque. A saída do regime é sempre uma exportação.
+> >
+> > > [!tip] 💡 Macete
+> > > Entrou para sair: só exportação fecha o REPEX.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:4756`
+>
+> > [!question]- 16/12 19:30 · Legislação Aduaneira · Treino de IPI na importação: base de cálculo pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — esqueceu os encargos cambiais na base
+> > Uma importadora promoveu o despacho de um produto industrializado com os seguintes dados: base de cálculo do Imposto de Importação, R$ 100.000; Imposto de Importação, R$ 20.000; encargos cambiais efetivamente pagos pela importadora, R$ 2.000; alíquota do IPI, 10%. O IPI devido na importação é de
+> >
+> > (A) R$ 10.000.
+> > (B) R$ 10.200.
+> > (C) <mark style="background:#affad1">R$ 12.200.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 12.000.</mark>
+> > (E) R$ 13.555,56.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A base do IPI na importação é a ==base do II + o próprio II + os encargos cambiais== (RA, art. 239): 100.000 + 20.000 + 2.000 = 122.000. IPI = 10% × 122.000 = ==12.200==.
+> > > **(D)** 12.000 é 10% de 120.000: somou o II, mas deixou de fora os encargos cambiais.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Parcela | Entra na base do IPI? | Valor |
+> > > | --- | --- | --- |
+> > > | base do II | sim | 100.000 |
+> > > | Imposto de Importação | sim | 20.000 |
+> > > | encargos cambiais | **sim** | 2.000 |
+> > > | o próprio IPI | não | — |
+> > > | **base do IPI** | | **122.000** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: a composição da base já tinha sido errada em 15/12 e em 16/12. A banca oferece uma alternativa para cada parcela esquecida.
+> >
+> > > [!tip] 💡 Macete
+> > > Base do II, mais o II, mais o câmbio; nunca o próprio IPI.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1523`
+>
+> > [!question]- 16/12 19:30 · Legislação Aduaneira · Treino de II: retorno de mercadoria nacional pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — exportação temporária descumprida gera multa, não II
+> > É devido o Imposto de Importação no retorno ao país de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">mercadoria submetida à exportação temporária, quando descumprido o prazo do regime.</mark>
+> > (B) mercadoria enviada em consignação e não vendida no prazo autorizado.
+> > (C) mercadoria devolvida por defeito técnico, para reparo.
+> > (D) mercadoria que volta por motivo de guerra.
+> > (E) <mark style="background:#affad1">máquina nacional comprada no mercado interno por empresa nacional de engenharia e exportada para obra contratada no exterior.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O retorno de ==exportação temporária== não é fato gerador do II, ==ainda que descumprido o regime==; cabe multa (RA, art. 74, II, e art. 724). Já a máquina nacional exportada por empresa de engenharia para obra no exterior é considerada ==estrangeira== na volta, e paga II (art. 70, parágrafo único).
+> > > **(A)** tratou o descumprimento do prazo como se gerasse imposto.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Retorno de | Paga II? |
+> > > | --- | --- |
+> > > | exportação temporária, mesmo com prazo descumprido | não, só multa |
+> > > | consignação não vendida, defeito técnico, guerra | não |
+> > > | máquina de empresa de engenharia, usada em obra no exterior | **sim** |
+> > > | mercadoria exportada em definitivo, fora das exceções | **sim** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente. Descumprir o prazo soa como motivo para cobrar imposto, mas a consequência é a multa.
+> >
+> > > [!tip] 💡 Macete
+> > > Saiu para voltar: volta sem II; atrasou, multa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:952`
 
 ### 15/12
 

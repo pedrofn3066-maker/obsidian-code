@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P2"
 situacao: dominado
-volta_em: 2026-12-22
+volta_em: 2026-12-31
 erros_heading: 4
 ---
 # uso público; fora da zona primária de portos e aeroportos; pode em ponto de fronteira

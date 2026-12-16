@@ -102,6 +102,7 @@ O | (D) a PII mede fluxos trimestrais de transações, como o BP. |
 O | (E) ativos de reserva ficam em transações correntes. |
 I | Você marcou B; gabarito A. Causa: chute. O BP é fluxo (transações no período); a PII é estoque (ativos menos passivos externos numa data). Por isso, ativos de reserva no BP = **variação**; na PII = **saldo**. **(B)** inverte os dois. Fonte: `MATERIAS/P1 - Macro Economia.md:500` · `:390` (BP é fluxo). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
 
+^learnkit-260111335
 T | 02/12 15:58 · royalties são serviço (propriedade intelectual), não conta capital |
 MCQ | (FCC · SEFAZ-GO 2026, questão leve) Um país registra, pelas regras atuais do BCB: lucros e dividendos remetidos, aluguel de equipamentos, royalties e licenças, seguros, investimento direto e derivativos. Está **correto**: |
 A | (D) lucros e dividendos são renda primária; aluguel, royalties e seguros são serviços; investimento direto e derivativos, conta financeira. |
@@ -111,6 +112,7 @@ O | (C) investimento direto e derivativos entram em transações correntes. |
 O | (E) royalties e licenças vão para a conta capital. |
 I | Você marcou E; gabarito D. Causa: chute. Royalties e licenças pagam o uso de propriedade intelectual: é **serviço** (balança de serviços), não conta capital. A conta capital registra ativos não financeiros **não produzidos** e transferências de capital. Lucros e dividendos são renda primária; aluguel e seguros, serviços; investimento direto e derivativos, conta financeira. **(E)** leva o pagamento pelo uso para a conta da compra/venda do ativo. Fonte: `MATERIAS/P1 - Macro Economia.md:467` (propriedade intelectual em serviços) · `:426` (conta capital) · `:479` (renda primária). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
 
+^learnkit-538346294
 T | 16/12 16:40 · parou na balança comercial |
 MCQ | O balanço de pagamentos de um país registrou, em US$ milhões: exportações de bens 50; importações de bens 42; aluguel de equipamentos (6); seguros 4; royalties e licenças 3; lucros e dividendos (15); investimento direto 20. O saldo em transações correntes e a poupança externa são, respectivamente, |
 A | (B) −6 e 6. |

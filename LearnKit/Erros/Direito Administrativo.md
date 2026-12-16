@@ -273,6 +273,7 @@ O | (D) 35 dias úteis. |
 O | (E) 60 dias úteis. |
 I | Você marcou A; gabarito C. Causa: chute. Serviço por menor preço ou maior desconto tem dois prazos: comum 10 dias úteis e especial 25 dias úteis. **(A)** pegou o prazo do serviço comum. Da outra vez você foi para o 35; agora para o 10: o par 10/25 ainda não está fixado. Fonte: `MATERIAS/P1 - Direito Administrativo.md:3306-3307` (Lei 14.133/2021, art. 55, II, a e b). [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] |
 
+^learnkit-113169009
 ^learnkit-267271173
 T | 22/11 06:01 · obra especial por maior desconto: 25 dias úteis; 35 é semi-integrada e técnica e preço |
 MCQ | Licitação de **obra especial de engenharia**, critério de **maior desconto**. O prazo mínimo para apresentar propostas é de: |
@@ -332,6 +333,7 @@ O | (D) contraposição, pois foi editado ato com efeitos opostos aos da licenç
 O | (E) anulação, pois a licença passou a contrariar a lei. |
 I | Você marcou C; gabarito A. Pergunte **por que** o ato morre. Aqui foi uma lei superveniente que proibiu a situação: caducidade. **(C)** troca a causa: revogação é juízo de conveniência e oportunidade da Administração, e licença é ato vinculado, que não se revoga. Fonte: `MATERIAS/P1 - Direito Administrativo.md:1557` e o rol dos atos que não se revogam, em *Revogação e convalidação*. [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] |
 
+^learnkit-277508418
 ^learnkit-339715372
 T | 16/12 10:01 · caducidade vem da lei nova; cassação vem da falta do beneficiário |
 MCQ | No Município Alfa ocorreram três situações: (1) uma lei nova proibiu quiosques na orla, onde Rui mantinha o seu com permissão de uso; (2) um restaurante licenciado deixou de cumprir as normas de segurança exigidas; (3) um servidor nomeado para cargo em comissão foi exonerado. Os atos de permissão, licença e nomeação foram extintos, respectivamente, por |
