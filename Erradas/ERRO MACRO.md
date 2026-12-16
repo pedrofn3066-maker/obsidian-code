@@ -24,6 +24,43 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/12
+
+> [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 16/12 16:40 · Economia · Treino de balanço de pagamentos: transações correntes pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — parou na balança comercial
+> > O balanço de pagamentos de um país registrou, em US$ milhões: exportações de bens 50; importações de bens 42; aluguel de equipamentos (6); seguros 4; royalties e licenças 3; lucros e dividendos (15); investimento direto 20. O saldo em transações correntes e a poupança externa são, respectivamente,
+> >
+> > (A) 9 e −9.
+> > (B) <mark style="background:#affad1">−6 e 6.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">8 e −8.</mark>
+> > (D) −6 e −6.
+> > (E) 14 e −14.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Transações correntes = ==bens + serviços + renda primária + renda secundária==: 8 + 1 − 15 = ==−6==. A poupança externa é o déficit com o sinal trocado: ==6==.
+> > > **(C)** 8 é só a balança comercial (50 − 42). Faltaram os serviços e os lucros e dividendos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Grupo | Conta | Saldo |
+> > > | --- | --- | --- |
+> > > | bens | 50 − 42 | 8 |
+> > > | serviços | −6 + 4 + 3 | 1 |
+> > > | renda primária | lucros e dividendos | −15 |
+> > > | **transações correntes** | 8 + 1 − 15 | **−6** |
+> > > | fora: conta financeira | investimento direto | 20 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente (02/12). Balança comercial é só a primeira parcela, e o investimento direto fica na conta financeira.
+> >
+> > > [!tip] 💡 Macete
+> > > Corrente = bens, serviços e rendas. Investimento fica abaixo da linha.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:481`
+
 ### 02/12
 
 > [!calendar]- 📅 02/12/2026 (4 dúvidas · clique para expandir)

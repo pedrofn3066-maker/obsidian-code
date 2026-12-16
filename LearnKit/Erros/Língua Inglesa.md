@@ -23,16 +23,6 @@ O | (D) sensible |
 O | (E) exquisite |
 I | Você marcou D; gabarito C. Causa: não sabia. Cognato verdadeiro tem grafia e sentido iguais ao português: offensive = ofensivo. **(D)** erra: *sensible* = sensato; sensível é *sensitive*. *Deception* = fraude, *exquisite* = refinado, *pretend* = fingir. Fonte: `MATERIAS/P1 - Língua Inglesa.md:32`, `:83`, `:122` · PDF (1. Noções Iniciais de Inglês, p. 10–14). [[P1 - Língua Inglesa#Cognatos verdadeiros, falsos cognatos (false friends) e vocabulário fiscal-econômico de base]] |
 
-^learnkit-936571958
-T | 12/12 17:17 · return no contexto tributário é declaração, não restituição |
-MCQ | "Taxpayers must file their income tax **return** by the end of May." In this context, the word in bold means |
-A | (A) declaration. |
-O | (B) refund. |
-O | (C) yield. |
-O | (D) revenue. |
-O | (E) receipt. |
-I | Você marcou B; gabarito A. Causa: não sabia. No contexto tributário, return = declaração (*income tax return* = declaração de IR; *file a return* = entregar a declaração). **(B)** *refund* = restituição. Fonte: `MATERIAS/P1 - Língua Inglesa.md:62` · PDF (1. Noções Iniciais de Inglês, p. 11). [[P1 - Língua Inglesa#Cognatos verdadeiros, falsos cognatos (false friends) e vocabulário fiscal-econômico de base]] |
-
 ^learnkit-386115058
 T | 12/12 17:17 · duty é imposto aduaneiro, não dívida; fine é multa |
 MCQ | Mark the option in which the English term is **correctly** matched to its meaning in a tax context. |

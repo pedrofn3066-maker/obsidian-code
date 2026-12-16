@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-13
+situacao: acertou depois
+volta_em: 2026-12-18
 erros_heading: 8
 ---
 # vinculação de até 0,5% da RTL é facultativa; vedado pagar pessoal

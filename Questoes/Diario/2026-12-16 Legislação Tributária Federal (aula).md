@@ -23,10 +23,11 @@ assuntos:
   - "IPI: contribuintes e autonomia dos estabelecimentos (RIPI, arts. 24 e 609, IV)"
   - "IPI: campo de incidência, NT, alíquota zero e isenção (RIPI, art. 2º)"
   - "IR: irretroatividade e anterioridade (anual sim, nonagesimal não; CF, art. 150, III e § 1º; CTN, art. 104)"
+  - "ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)"
 slot:
-total: 33
-acertos: 27
-tempo_min: 33
+total: 35
+acertos: 28
+tempo_min: 35
 erro_tipo: desconhecimento
 banca: FGV
 origem: aula
@@ -42,5 +43,6 @@ obs: "Gerado de Questoes/Aula/2026-12-16.md pela /aula. Itens inéditos curtos, 
 - IPI: hipóteses que não constituem fato gerador (RIPI, art. 38) — 3/4
 - IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX) — 2/3
 - IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A) — 1/2
+- ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º) — 1/2
 
 Log completo: [[2026-12-16]] (`Questoes/Aula/`).

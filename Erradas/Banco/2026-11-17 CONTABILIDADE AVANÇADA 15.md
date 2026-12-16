@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P5"
-situacao: acertou depois
-volta_em: 2026-11-28
-erros_heading: 6
+situacao: ainda errando
+volta_em: 2026-12-17
+erros_heading: 7
 ---
 # custos de transação reduzem o passivo, não são despesa imediata
 

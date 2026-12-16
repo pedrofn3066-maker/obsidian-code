@@ -7,10 +7,12 @@ assuntos:
   - "Conceito de Tributo;"
   - "Responsabilidade Tributária"
   - "Jurisprudência em Matéria Tributária"
+  - "Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)"
+  - "Suspensão do Crédito tributário"
 slot:
-total: 4
-acertos: 2
-tempo_min: 6
+total: 6
+acertos: 4
+tempo_min: 8
 erro_tipo:
 banca: FGV
 origem: aula

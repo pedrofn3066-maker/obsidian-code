@@ -478,7 +478,7 @@ Exceção: transações em ativos estrangeiros entre dois residentes de setores 
 | 2. Balança de serviços | receitas e despesas de serviços |
 | 3. Renda primária | salários e ordenados; renda de investimentos; demais rendas primárias |
 | 4. Renda secundária | transferências correntes |
-| **Saldo em transações correntes** | <mark style="background:rgba(255,0,0,0.25)">1 + 2 + 3 + 4</mark> |
+| **<mark style="background:rgba(255,0,0,0.25)">Saldo em transações correntes</mark>** | <mark style="background:rgba(255,0,0,0.25)">1 + 2 + 3 + 4</mark> |
 | 5. Conta capital | ativos não financeiros não produzidos; transferências de capital |
 | 6. Conta financeira | investimento direto, em carteira, derivativos, outros investimentos, ativos de reserva |
 | 7. Erros e omissões | conta residual ("de chegada") |

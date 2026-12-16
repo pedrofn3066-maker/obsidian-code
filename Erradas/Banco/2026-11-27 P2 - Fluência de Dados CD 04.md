@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P8"
-situacao: ainda errando
-volta_em: 2026-11-28
+situacao: acertou depois
+volta_em: 2026-12-18
 erros_heading: 7
 ---
 # ACID: atomicidade, consistência, isolamento, durabilidade

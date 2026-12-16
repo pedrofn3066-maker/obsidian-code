@@ -20,7 +20,7 @@ tags:
 
 ### 16/12
 
-> [!calendar]- 📅 16/12/2026 (5 dúvidas · clique para expandir)
+> [!calendar]- 📅 16/12/2026 (6 dúvidas · clique para expandir)
 > > [!question]- 16/12 10:51 · Legislação Tributária Federal · Treino de IR: vedação ao confisco pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — a CF não fixa percentual para o confisco
 > > Acerca da vedação constitucional ao tributo com efeito de confisco, é correto afirmar que
 > >
@@ -173,6 +173,38 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1253`
+>
+> > [!question]- 16/12 16:50 · Legislação Tributária Federal · Treino de ITR: prazo do DIAC pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — 60 dias, não 30
+> > A proprietária de um imóvel rural constituiu usufruto sobre ele, mas só entregou o DIAC, espontaneamente, depois de vencido o prazo legal. O prazo para comunicar a alteração e a multa pelo atraso são, respectivamente,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">30 dias; 1% ao mês ou fração sobre o imposto devido.</mark>
+> > (B) 60 dias; 1% ao mês ou fração sobre o valor da terra nua.
+> > (C) <mark style="background:#affad1">60 dias; 1% ao mês ou fração sobre o imposto devido.</mark>
+> > (D) 60 dias; 10% sobre o imposto devido.
+> > (E) 90 dias; 1% ao mês ou fração sobre o imposto devido.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A constituição de usufruto é comunicada no DIAC em <span class="g-prazo">60 dias</span> da ocorrência. Fora do prazo, a multa é de <span class="g-num">1% ao mês ou fração</span> sobre o imposto devido, no mínimo R$ 50,00.
+> > > **(A)** acertou a multa e trocou o prazo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | prazo para comunicar alteração | 60 dias da ocorrência |
+> > > | multa por atraso | 1% ao mês ou fração sobre o imposto devido |
+> > > | mínimo | R$ 50,00 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: mesmo prazo errado em 07/12 e 08/12.
+> >
+> > > [!tip] 💡 Macete
+> > > Mudou o imóvel, 60 dias para avisar; atrasou, 1% ao mês.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6290`
 
 ### 14/12
 

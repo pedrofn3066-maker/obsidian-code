@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P3"
-situacao: acertou depois
-volta_em: 2026-11-28
-erros_heading: 6
+situacao: ainda errando
+volta_em: 2026-12-17
+erros_heading: 7
 ---
 # real desvalorizado aumenta a dívida em dólar: despesa financeira
 

@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "avançado"
 lote: "4"
-situacao: acertou depois
-volta_em: 2026-11-29
+situacao: dominado
+volta_em: 2026-12-23
 erros_heading: 6
 ---
 # superoferta é produzir acima do ótimo social, não falta de comprador

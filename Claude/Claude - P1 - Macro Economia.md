@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/12
+
+> [!question]- 16/12/2026 · P1 - Macro Economia · parou na balança comercial (análise enxuta do lote R6 da /revisao)
+> **Explicação do Tutor:**
+> Transações correntes não param na balança comercial: somam ==bens, serviços, renda primária e secundária==. Aqui, 8 + 1 − 15 = −6, e a poupança externa é 6.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Grupo | Conta | Saldo |
+> > | --- | --- | --- |
+> > | bens | 50 − 42 | 8 |
+> > | serviços | −6 + 4 + 3 | 1 |
+> > | renda primária | lucros e dividendos | −15 |
+> > | **transações correntes** | 8 + 1 − 15 | **−6** |
+> > | fora: conta financeira | investimento direto | 20 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:481`
+
 ### 02/12
 
 > [!question]- 02/12/2026 · P1 - Macro Economia · royalties são serviço (propriedade intelectual), não conta capital (análise enxuta do lote P3 da /slot S4)

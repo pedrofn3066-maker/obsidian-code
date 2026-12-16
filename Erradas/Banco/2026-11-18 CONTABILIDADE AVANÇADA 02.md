@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "R8"
 situacao: ainda errando
 volta_em: 2026-11-20
-erros_heading: 6
+erros_heading: 7
 ---
 # transação em moeda estrangeira vai ao resultado, não ao AAC
 

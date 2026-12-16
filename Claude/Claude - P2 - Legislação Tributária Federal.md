@@ -70,6 +70,20 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:1253`
 
+> [!question]- 16/12/2026 · P2 - Legislação Tributária Federal · 60 dias, não 30 (análise enxuta do lote R7 da /revisao)
+> **Explicação do Tutor:**
+> Alteração no imóvel rural (desmembramento, alienação, usufruto) vai ao DIAC em ==60 dias==. A multa pelo atraso, que você acertou, é de 1% ao mês ou fração sobre o imposto devido, mínimo de R$ 50.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra |
+> > | --- | --- |
+> > | prazo para comunicar alteração | 60 dias da ocorrência |
+> > | multa por atraso | 1% ao mês ou fração sobre o imposto devido |
+> > | mínimo | R$ 50,00 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6290`
+
 ### 14/12
 
 > [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · formulador da CIDE é só PJ; BP na NBC TSP 11 pronto em até 6 meses (análise enxuta do lote R4 da /revisao)

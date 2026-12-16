@@ -70,26 +70,6 @@ O | (C) a conversão vale para todo o período, porque tempo especial não é te
 O | (E) a conversão vale para até 50% do tempo, como na conversão de tempo rural em urbano. |
 I | Você marcou C; gabarito D. Causa: não sabia. Depois da EC 103/2019 é vedado contar tempo fictício, e o acréscimo da conversão de especial em comum é tempo fictício. Por isso a conversão vale só para períodos até a publicação da emenda (13/11/2019): Carlos converte 2010 a nov./2019; o resto conta como comum puro. **(C)** nega que o acréscimo seja fictício. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:168` e `:143` · CF, art. 201, § 14 · FGV Câmara dos Deputados 2023 (PDF Const. 22, p. 23–24). [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] |
 
-^learnkit-897998667
-T | 11/12 17:16 · vinculação de até 0,5% da RTL é facultativa; vedado pagar pessoal |
-MCQ | O Estado Ômega vinculou 0,5% da sua receita tributária líquida a um programa de apoio à inclusão e promoção social. Agora quer usar parte desse dinheiro para pagar a folha dos servidores do programa. Nesse contexto hipotético, é **correto** afirmar que |
-A | (C) a vinculação é facultativa e está dentro do limite constitucional, mas esses recursos não podem pagar despesas com pessoal e encargos sociais. |
-O | (A) a vinculação é obrigatória para Estados e DF, e o pagamento de pessoal é permitido. |
-O | (B) a vinculação é vedada, por ofender a não afetação da receita de impostos. |
-O | (D) a vinculação é facultativa até 0,5%, e os recursos podem pagar o serviço da dívida do Estado. |
-O | (E) a vinculação é facultativa, mas só os Municípios podem fazê-la. |
-I | Você marcou B; gabarito C. Causa: não sabia. A própria CF faculta a Estados e DF vincular até 0,5% da receita tributária líquida a programa de inclusão e promoção social: é exceção constitucional à não afetação, então a vinculação é válida. O que é vedado é o uso: despesas com pessoal e encargos sociais, serviço da dívida e despesa corrente não ligada ao programa. **(B)** ignora que a exceção está na própria CF. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:73` e `:158–161` · CF, art. 204, parágrafo único. [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] |
-
-^learnkit-874723413
-T | 11/12 17:29 · só Estados e DF podem vincular até 0,5% da RTL |
-MCQ | O Município Épsilon aprovou uma lei que vincula 0,5% da sua receita tributária líquida a um programa de apoio à inclusão e promoção social, com base na autorização dada pela CF para a assistência social. Diante desse cenário, é **correto** afirmar que |
-A | (A) a autorização constitucional para essa vinculação alcança Estados e DF, e não Municípios. |
-O | (B) a vinculação é válida, porque a autorização alcança todos os entes federativos até 0,5%. |
-O | (C) a vinculação é válida, desde que os recursos paguem os servidores do programa. |
-O | (D) a vinculação é obrigatória para os Municípios, no mínimo de 0,5%. |
-O | (E) a vinculação é válida, mas limitada a 0,05% da receita tributária líquida. |
-I | Você marcou B; gabarito A. Causa: não sabia. A CF faculta a vinculação de até 0,5% da receita tributária líquida à inclusão social só aos Estados e ao Distrito Federal. Município não está na autorização. **(B)** estende a faculdade a todos os entes. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:73` e `:158` · CF, art. 204, parágrafo único. [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] |
-
 ^learnkit-559286779
 T | 15/12 10:00 · depois de 30/6 ainda há 5 anos para atualizar |
 MCQ | José, segurado especial, não fez até 30/6/2026 a atualização anual do seu cadastro relativa a 2025. Em 2028, ele procura regularizar a situação. Com base na Lei nº 8.213/1991, é **correto** afirmar que a atualização |

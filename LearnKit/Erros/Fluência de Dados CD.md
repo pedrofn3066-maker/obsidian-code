@@ -105,16 +105,6 @@ O | (C) É a independência de dados do programa, que só existe no processament
 O | (D) É o controle de redundância, pelo qual o SGBD evita duplicar o campo novo nas aplicações. |
 I | Você marcou B; gabarito E. Causa: chute. Se a estrutura muda e os programas continuam funcionando sem alteração, o fenômeno é a independência de dados do programa, viabilizada pela abstração de dados. Múltiplas visões é outra coisa: cada grupo de usuários vê só o que lhe interessa. B erra por trocar o fenômeno. C erra porque a independência é característica do SGBD, não do processamento de arquivos. Fonte: MATERIAS/P2 - Fluência de Dados BD.md:84. [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] |
 
-^learnkit-226397321
-T | 27/11 15:34 · ACID: atomicidade, consistência, isolamento, durabilidade |
-MCQ | Dois auditores fiscais atualizam ao mesmo tempo o cadastro do mesmo contribuinte, cada um por uma aplicação diferente que acessa o mesmo banco de dados. Sobre a característica do SGBD envolvida nessa situação, assinale a alternativa **correta**. |
-A | (A) É o compartilhamento de dados, e o SGBD precisa garantir o controle de concorrência entre os usuários. |
-O | (B) É o compartilhamento de dados, e o controle de concorrência entre os auditores fica a cargo de cada aplicação. |
-O | (C) É o compartilhamento de dados, e as transações têm atomicidade, consistência, integridade e durabilidade. |
-O | (D) É o compartilhamento de dados, e as transações são unidades físicas de armazenamento dos dados no disco. |
-O | (E) São as múltiplas visões, e o SGBD deve garantir que cada auditor veja apenas os dados que ele mesmo alterou. |
-I | Você marcou C; gabarito A. Com vários usuários no mesmo dado, o SGBD garante o controle de concorrência. As transações têm propriedades ACID: atomicidade, consistência, isolamento e durabilidade. A alternativa C trocou isolamento por integridade. Fonte: MATERIAS/P2 - Fluência de Dados BD.md:86. [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] |
-
 ^learnkit-617600114
 T | 04/12 21:29 · transformação vem antes da mineração; quatro primeiras fases = pré-processamento |
 MCQ | O KDD aparece em seis fases (Navathe) ou em cinco (seleção → pré-processamento → transformação → mineração → interpretação/avaliação). É **correto**: |

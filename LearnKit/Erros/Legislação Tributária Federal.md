@@ -32,6 +32,24 @@ O | (C) A alienação de criptomoedas não é fato gerador do IR, por falta de p
 O | (E) O ganho se calcula sobre o valor da alienação acrescido de 25%, menos o custo. |
 I | Você marcou A; gabarito D. Causa: não sabia. O limite de isenção olha o valor total alienado no mês, não o ganho: até R$ 35.000,00 nos bens e direitos em geral (cripto incluída); R$ 20.000,00 só para ações em balcão. José vendeu R$ 30.000,00 → isento. **(A)** comparou o ganho (R$ 25 mil) com um limite inventado de R$ 15 mil. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1952` · PDF (7. IRPF – Parte 2). [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |
 
+T | 07/12 11:55 · alteração cadastral (usufruto) comunicada em 60 dias |
+MCQ | Pedro, proprietário de imóvel rural, constituiu usufruto sobre parte dele em favor da mãe. Quanto à comunicação dessa alteração no DIAC, é **correto** afirmar que: |
+A | (B) é obrigatória no prazo de 60 dias da ocorrência. |
+O | (A) só precisa ser informada na próxima DITR anual. |
+O | (C) é obrigatória no prazo de 30 dias da ocorrência. |
+O | (D) é dispensada, porque o usufruto não transfere a propriedade. |
+O | (E) cabe à usufrutuária, e não ao contribuinte. |
+I | Você marcou C; gabarito B. Causa: não sabia. Desmembramento, anexação, alienação, sucessão *causa mortis*, cessão de direitos e constituição de reservas ou usufruto devem ir ao DIAC em 60 dias da ocorrência. **(C)** encurtou para 30. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6241` · PDF (13. ITR, p. 11). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
+
+T | 07/12 11:55 · CAFIR é da RFB; domicílio é o município da sede, não o da maior área |
+MCQ | A Fazenda Esperança tem 75% da área no Município Alfa e 25% no Município Beta, onde está a sede. Assinale a afirmativa **correta**. |
+A | (C) As informações cadastrais do imóvel integram o CAFIR, administrado pela Receita Federal, que pode pedir informações para atualizá-lo a qualquer tempo. |
+O | (A) O domicílio tributário é Alfa, onde está a maior parte do imóvel. |
+O | (B) O ITR é apurado aplicando a alíquota sobre o VTN da área total do imóvel. |
+O | (D) O ITR é tributo sujeito a lançamento por declaração. |
+O | (E) Imóvel penhorado e adjudicado em execução fiscal, para fins fundiários, passa ao patrimônio da União. |
+I | Você marcou A; gabarito C. Causa: não sabia. O cadastro do DIAC integra o CAFIR, administrado pela Receita Federal, que pode pedir dados a qualquer tempo (literal do art. 6º, § 2º). **(A)** erra o critério: imóvel em mais de um município tem domicílio no município da sede, não no da maior área. As demais: área tributável (não total), lançamento por homologação, adjudicação ao Incra. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6242` · Questoes/Provas/FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
+
 T | 07/12 23:00 · exportação por conta e ordem: prazo de 30 dias da contratação |
 MCQ | A Indústria Sigma contrata a Trading Alfa para exportar seus produtos **por conta e ordem**. Diante desse cenário, para efeitos fiscais, é **correto** afirmar que |
 A | (E) Sigma é considerada exportadora, desde que a exportação ocorra em 30 dias da contratação da trading. |
@@ -50,6 +68,15 @@ O | (C) a CIDE incide também sobre a receita de exportação do álcool. |
 O | (D) só a importação de álcool é fato gerador da CIDE. |
 O | (E) como a alíquota do álcool está zerada, não há fato gerador. |
 I | Você marcou D; gabarito A. Causa: chute. A CIDE-Combustíveis tem dois fatos geradores para cada produto da lista, inclusive o álcool etílico combustível: a importação e a comercialização no mercado interno. Sobre a receita de exportação ela não incide. **(D)** corta a venda interna, que também é fato gerador. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7120`, `:7122` e `:7124` · Lei 10.336/2001, art. 3º, caput e § 2º. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] |
+
+T | 08/12 05:36 · alteração cadastral vai ao DIAC em 60 dias; multa de 1% ao mês, mínimo R$ 50 |
+MCQ | Joana é proprietária de um imóvel rural. Em março, ela desmembrou e vendeu parte da área. Sobre as obrigações acessórias do ITR (Lei 9.393/1996), assinale a afirmativa **correta**. |
+A | (D) Se entregar o DIAC espontaneamente fora do prazo, Joana pagará multa de 1% ao mês ou fração sobre o imposto devido, não inferior a R$ 50,00. |
+O | (A) O desmembramento deve ser comunicado no DIAT, no prazo de 30 dias contados da ocorrência. |
+O | (B) As informações cadastrais do DIAC integram o cadastro do INCRA e não são administradas pela Receita Federal. |
+O | (C) O VTN declarado no DIAT reflete o preço de mercado da terra na data da entrega da declaração. |
+O | (E) Se o imóvel fosse isento do ITR, Joana continuaria obrigada a entregar o DIAT, ainda que sem imposto a pagar. |
+I | Você marcou A; gabarito D. Cadastro e apuração são documentos diferentes: alteração no imóvel (desmembramento, venda, sucessão, usufruto) é dado cadastral, vai ao DIAC, no prazo de 60 dias da ocorrência. O DIAT é a declaração anual de apuração, onde vai o VTN. **(A)** errou duas vezes: trocou DIAC por DIAT e 60 por 30 dias. A certa **(D)** é a multa do DIAC entregue espontaneamente fora do prazo: 1% ao mês ou fração sobre o imposto devido, mínimo de R$ 50,00; a mesma multa vale para o DIAT atrasado. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6257` e `:6260` · Lei 9.393/1996, arts. 6º a 9º (Planalto). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
 
 T | 09/12 12:33 · da 2ª saída em diante na locação ou arrendamento não há fato gerador, salvo nova industrialização |
 MCQ | A Empresa Sigma fabrica copiadoras e as aluga. Uma máquina devolvida por um cliente é alugada a outro, sem nova industrialização. Nessa nova saída para locação, |
@@ -243,3 +270,12 @@ O | (C) há disponibilidade econômica, pois o bônus integra o patrimônio de L
 O | (D) há disponibilidade financeira, mas não econômica. |
 O | (E) há fato gerador, com pagamento adiado para 2027. |
 I | Você marcou B; gabarito A. Causa: chute. O bônus só nasce se a meta for atingida: é condição suspensiva. Até lá, Lia tem expectativa, não crédito, e não há disponibilidade jurídica. Também não há econômica, porque o patrimônio não aumentou. **(B)** para na assinatura do contrato; ela não basta quando o direito depende de evento futuro e incerto. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1253`. [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] |
+
+T | 16/12 16:50 · 60 dias, não 30 |
+MCQ | A proprietária de um imóvel rural constituiu usufruto sobre ele, mas só entregou o DIAC, espontaneamente, depois de vencido o prazo legal. O prazo para comunicar a alteração e a multa pelo atraso são, respectivamente, |
+A | (C) 60 dias; 1% ao mês ou fração sobre o imposto devido. |
+O | (A) 30 dias; 1% ao mês ou fração sobre o imposto devido. |
+O | (B) 60 dias; 1% ao mês ou fração sobre o valor da terra nua. |
+O | (D) 60 dias; 10% sobre o imposto devido. |
+O | (E) 90 dias; 1% ao mês ou fração sobre o imposto devido. |
+I | Você marcou A; gabarito C. Causa: chute. A constituição de usufruto é comunicada no DIAC em 60 dias da ocorrência. Fora do prazo, a multa é de 1% ao mês ou fração sobre o imposto devido, no mínimo R$ 50,00. **(A)** acertou a multa e trocou o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6290`. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |

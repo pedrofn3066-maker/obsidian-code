@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "19"
-situacao: ainda errando
-volta_em: 2026-12-07
+situacao: acertou depois
+volta_em: 2026-12-18
 erros_heading: 15
 ---
 # vedações: débito com exigibilidade não suspensa e capital com entidade pública

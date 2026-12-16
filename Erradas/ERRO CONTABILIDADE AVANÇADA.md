@@ -32,6 +32,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/12
+
+> [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 16/12 16:50 · Contabilidade Avançada · Treino de variação cambial de ativo e passivo em dólar pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — a dívida vai ao balanço pelo dólar do fechamento, e o depósito em dólar gera receita
+> > Em 1º de dezembro, com o dólar a R$ 5,00, uma empresa tomou um empréstimo de US$ 100 mil. Na mesma data, depositou US$ 20 mil desse valor em conta no exterior e converteu o restante em reais. Em 31 de dezembro, o dólar estava a R$ 5,40, e os dois saldos em dólar permaneciam inalterados. Desconsiderando os juros, o valor do empréstimo no balanço e o efeito cambial líquido no resultado foram, respectivamente,
+> >
+> > (A) <mark style="background:#affad1">R$ 540 mil e despesa de R$ 32 mil.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 500 mil e despesa de R$ 40 mil.</mark>
+> > (C) R$ 540 mil e receita de R$ 32 mil.
+> > (D) R$ 540 mil e despesa de R$ 48 mil.
+> > (E) R$ 500 mil e efeito nulo.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Saldo em dólar vai ao balanço pela ==taxa do fechamento==: 100 mil × 5,40 = ==R$ 540 mil==. A dívida subiu 40 (despesa) e o depósito subiu 20 mil × 0,40 = 8 (receita). Líquido: ==despesa de R$ 32 mil==.
+> > > **(B)** manteve a dívida pelo dólar da contratação e esqueceu a receita do depósito.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Saldo | A 5,00 | A 5,40 | Efeito |
+> > > | --- | --- | --- | --- |
+> > > | empréstimo, US$ 100 mil | 500 | 540 | despesa 40 |
+> > > | depósito, US$ 20 mil | 100 | 108 | receita 8 |
+> > > | **líquido** | | | **despesa 32** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Se há despesa de 40 pela dívida, ela não pode continuar em 500: a contrapartida da despesa é o aumento do passivo.
+> >
+> > > [!tip] 💡 Macete
+> > > Dólar subiu: quem deve perde, quem tem ganha.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3598`
+
 ### 15/12
 
 > [!calendar]- 📅 15/12/2026 (1 dúvida · clique para expandir)

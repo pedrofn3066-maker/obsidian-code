@@ -5,10 +5,11 @@ materia: "Finanças Públicas"
 bloco: "Finanças Públicas"
 assuntos:
   - "Despesa pública: classificação e estágios"
+  - "Bens públicos, externalidades e monopólio natural"
 slot:
-total: 1
-acertos: 1
-tempo_min: 2
+total: 2
+acertos: 2
+tempo_min: 3
 erro_tipo:
 banca: FGV
 origem: aula

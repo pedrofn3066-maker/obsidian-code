@@ -3595,7 +3595,7 @@ Operação estruturada em que o comprador de mercadorias convence uma instituiç
 
 ### Variações Cambiais em Moeda Estrangeira (CPC 02)
 As transações e dívidas contratadas em moeda estrangeira (dólar, euro) são avaliadas <mark style="background:rgba(255,0,0,0.25)">pela taxa cambial vigente na data do fechamento</mark> das demonstrações contábeis (Lei 6.404/76, art. 184, II c/c [[#- Ajustes de Conversão de Câmbio (CPC 02);|CPC 02]]):
-- **Disponibilidades em moeda estrangeira:** valorizada a moeda estrangeira $\to$ receita financeira (`D Disponibilidades / C Receita com Variação Cambial`); desvalorizada $\to$ despesa financeira.
+- **Disponibilidades em moeda estrangeira:** <mark style="background:rgba(255,0,0,0.25)">valorizada a moeda estrangeira $\to$ receita financeira</mark> (`D Disponibilidades / C Receita com Variação Cambial`); desvalorizada $\to$ despesa financeira.
 - **Passivos em moeda estrangeira (empréstimos no exterior):**
   - Alta da taxa cambial (desvalorização do Real): <mark style="background:rgba(255,0,0,0.25)">aumenta a dívida em Reais</mark> $\to$ <mark style="background:#fff88f">Despesa Financeira</mark> (`D Despesa com Variação Cambial Passiva / C Empréstimos a Pagar em Moeda Estrangeira`).
   - Queda da taxa cambial (apreciação do Real): <mark style="background:rgba(255,0,0,0.25)">reduz a dívida em Reais</mark> $\to$ Receita Financeira.

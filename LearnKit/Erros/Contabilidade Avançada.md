@@ -42,6 +42,15 @@ O | (D) um trimestre. |
 O | (E) um exercício social. |
 I | Você marcou D; gabarito B. Causa: chute. O Diário é cronológico, dia a dia, mas admite escrituração resumida por totais, desde que cada total cubra no máximo 30 dias. **(D)** troca o mês pelo trimestre. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:773`. [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] |
 
+T | 17/11 16:43 · custos de transação reduzem o passivo, não são despesa imediata |
+MCQ | Os custos de transação pagos ao banco na captação de um empréstimo: |
+A | (A) reduzem o valor inicial do passivo e são apropriados ao resultado pela taxa efetiva. |
+O | (B) são ativados no intangível. |
+O | (C) aumentam o valor inicial do passivo. |
+O | (D) são despesa só na liquidação do empréstimo. |
+O | (E) são despesa imediata na data da contratação. |
+I | Você marcou E; gabarito A. Custos de transação reduzem o valor inicial do passivo (a captação líquida é o que de fato entrou) e viram despesa aos poucos, embutidos na taxa efetiva de juros, que fica maior que a contratual. **(E)** é o erro clássico que a nota aponta: lançá-los como despesa no dia da contratação. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3111` e `:3117-3125` (CPC 08, item 12). [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] |
+
 ^learnkit-949335138
 T | 17/11 17:10 · estoque fica na taxa do dia; só a dívida vai ao fechamento |
 MCQ | Em 10/12, uma empresa comprou mercadorias a prazo de fornecedor estrangeiro por US$ 50.000. O dólar valia R$ 5,20 em 10/12 e R$ 5,00 em 31/12, e a média de dezembro foi R$ 5,10. Nas demonstrações de dezembro, a empresa reconheceu estoque de: |
@@ -111,6 +120,15 @@ O | (B) dentro de uma mesma série, as debêntures podem ter valores nominais di
 O | (C) o valor nominal pode ser expresso livremente em moeda estrangeira. |
 O | (E) a debênture sem vencimento fixado pode ser resgatada a qualquer tempo, a pedido do debenturista. |
 I | Você marcou B; gabarito D. Causa: chute. A companhia pode fazer mais de uma emissão, e cada emissão se divide em séries. A série é o grupo homogêneo: igual valor nominal e mesmos direitos. Valores diferentes só entre séries, nunca dentro da mesma. **(B)** desmancha justamente o que define a série. Este ponto não está na nota de Debêntures (só na lei). Fonte: Lei 6.404/76, art. 53 e parágrafo único (`.vault-meta/pdf-md/Lei 6.404-1976 S.A. (Planalto, consolidada).md:1426`); art. 54 (moeda nacional); art. 55, § 4º (perpétua). [[P2 - Contabilidade Avançada e de Custos#1. Características e Debêntures Perpétuas]] |
+
+T | 22/11 08:16 · real desvalorizado aumenta a dívida em dólar: despesa financeira |
+MCQ | A empresa tem um empréstimo em dólar. No fechamento, o real se **desvalorizou** frente ao dólar. O registro correto é: |
+A | (D) despesa financeira, pois a dívida em reais aumenta |
+O | (A) receita financeira, pois a dívida em reais diminui |
+O | (B) ajuste em outros resultados abrangentes, sem passar pelo resultado |
+O | (C) nenhum registro até a liquidação da dívida |
+O | (E) despesa financeira, mantida a dívida pela taxa da contratação |
+I | Você marcou A; gabarito D. Real desvalorizado = dólar mais caro: cada dólar devido custa mais reais, então a dívida em reais aumenta e a diferença é despesa financeira (D Despesa com variação cambial passiva / C Empréstimos). **(A)** é o caso inverso (real valorizado). A dívida é atualizada pela taxa da data do balanço, não da contratação. Reincidente (17/11). Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3104` · Lei 6.404/76, art. 184, II. [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] |
 
 ^learnkit-753959202
 T | 22/11 11:27 · Trocou custo corrente (entrada: quanto custaria repor hoje, com custos de transação) pela definição de valor justo (saída: preço de venda entre participantes do mercado). |
@@ -381,3 +399,12 @@ O | (B) 1,0%, apurada líquida dos tributos sobre os lucros e mantida até a liq
 O | (C) 1,0%, apurada líquida dos tributos sobre os lucros e substituída por 1,3% no segundo ano. |
 O | (D) 1,0%, apurada antes dos tributos sobre os lucros e substituída por 1,3% no segundo ano. |
 I | Você marcou A; gabarito E. O AVP mede quanto o recebível vale **no mercado**, não o favor dado ao cliente. Por isso se usa a taxa de mercado na data da operação (1,0%), antes dos tributos e mantida até a liquidação. **(A)** acerta a taxa bruta e a manutenção, mas usa a taxa contratual favorecida. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1668`. [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]] |
+
+T | 16/12 16:50 · a dívida vai ao balanço pelo dólar do fechamento, e o depósito em dólar gera receita |
+MCQ | Em 1º de dezembro, com o dólar a R$ 5,00, uma empresa tomou um empréstimo de US$ 100 mil. Na mesma data, depositou US$ 20 mil desse valor em conta no exterior e converteu o restante em reais. Em 31 de dezembro, o dólar estava a R$ 5,40, e os dois saldos em dólar permaneciam inalterados. Desconsiderando os juros, o valor do empréstimo no balanço e o efeito cambial líquido no resultado foram, respectivamente, |
+A | (A) R$ 540 mil e despesa de R$ 32 mil. |
+O | (B) R$ 500 mil e despesa de R$ 40 mil. |
+O | (C) R$ 540 mil e receita de R$ 32 mil. |
+O | (D) R$ 540 mil e despesa de R$ 48 mil. |
+O | (E) R$ 500 mil e efeito nulo. |
+I | Você marcou B; gabarito A. Saldo em dólar vai ao balanço pela taxa do fechamento: 100 mil × 5,40 = R$ 540 mil. A dívida subiu 40 (despesa) e o depósito subiu 20 mil × 0,40 = 8 (receita). Líquido: despesa de R$ 32 mil. **(B)** manteve a dívida pelo dólar da contratação e esqueceu a receita do depósito. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3598`. [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] |

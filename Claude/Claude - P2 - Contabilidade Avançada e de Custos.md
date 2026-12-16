@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/12
+
+> [!question]- 16/12/2026 · P2 - Contabilidade Avançada e de Custos · a dívida vai ao balanço pelo dólar do fechamento, e o depósito em dólar gera receita (análise enxuta do lote R7 da /revisao)
+> **Explicação do Tutor:**
+> Saldos em dólar são convertidos pela ==taxa do fechamento==. Com a alta, a dívida cresce (despesa de 40) e o depósito também (receita de 8): líquido, despesa de 32, e empréstimo de 540 no balanço.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Saldo | A 5,00 | A 5,40 | Efeito |
+> > | --- | --- | --- | --- |
+> > | empréstimo, US$ 100 mil | 500 | 540 | despesa 40 |
+> > | depósito, US$ 20 mil | 100 | 108 | receita 8 |
+> > | **líquido** | | | **despesa 32** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3598`
+
 ### 15/12
 
 > [!question]- 15/12/2026 · P2 - Contabilidade Avançada e de Custos · taxa de mercado prevalece sobre a contratual favorecida (análise enxuta do lote R2 da /revisao)

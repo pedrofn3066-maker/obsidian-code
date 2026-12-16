@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P6"
-situacao: acertou depois
-volta_em: 2026-12-07
+situacao: dominado
+volta_em: 2026-12-23
 erros_heading: 7
 ---
 # participação total = linha dupla
