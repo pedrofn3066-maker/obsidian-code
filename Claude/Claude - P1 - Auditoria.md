@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/12
+
+> [!question]- 16/12/2026 · P1 - Auditoria · omissão mínima é o maior saldo credor, não a soma (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Na recomposição do caixa, a omissão mínima é o ==maior saldo credor isolado== do período. O saldo é acumulado, então somar os dias conta o mesmo buraco duas vezes: −4.000 e −9.000 dão 9.000, não 13.000.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dia | Saldo no livro | Com entrada omitida de 9.000 |
+> > | --- | --- | --- |
+> > | 5 | −4.000 | 5.000 |
+> > | 12 | 1.000 | 10.000 |
+> > | 20 | −9.000 | 0 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] — `MATERIAS/P1 - Auditoria.md:3322`
+
 ### 13/12
 
 > [!question]- 13/12/2026 · P1 - Auditoria · empréstimos e estoques são contas patrimoniais (análise enxuta do lote SM1 da /simulado)

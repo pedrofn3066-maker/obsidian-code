@@ -18,9 +18,9 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-15
-erros_heading: 1
+situacao: acertou depois
+volta_em: 2026-12-18
+erros_heading: 2
 ---
 # condição suspensiva impede a disponibilidade jurídica; financeira não é exigida
 

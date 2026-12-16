@@ -32,6 +32,39 @@ tags:
 > * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
 >   * **Assunto:** 30/6 não é prazo fatal; a vedação só vem 5 anos depois (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** a CF não fixa percentual para o confisco (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** na locação, só a primeira saída paga IPI (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** encomendante de bebidas do Capítulo 22 é equiparado por lei, não por opção (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** aumento de maio cobrado em setembro respeita a noventena; exportação é imune (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** bônus sujeito a meta futura: condição suspensiva, sem disponibilidade jurídica (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
+>   * **Assunto:** a organização que não nasceu foi a OIC (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** Gama × Beta: comparar o custo do carro em milho (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** redução dada ao Japão vale para todos os membros (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** GATT 1947 era acordo, não organização (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** Uruguai criou a OMC; Doha é a primeira da OMC (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** cotas, câmbio múltiplo, preferências e tributo maior são vedados (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** DDP não pode na importação brasileira (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** vantagem dada a não membro se estende aos membros, não ao mundo todo (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** o órgão máximo é a Conferência Ministerial, não o Conselho Geral (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** omissão mínima é o maior saldo credor, não a soma (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
 
 > [!calendar]- 📅 15/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]

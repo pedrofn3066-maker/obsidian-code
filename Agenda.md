@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-12-15
+atualizado: 2026-12-16
 ---
 
 # Agenda
@@ -638,3 +638,13 @@ dv.table(["Matéria", "Última", "Comece por"], linhas);
 
 > [!info]- Desempenho (14/12, caderno do slot S4)
 > **8 de 15** no TEC (FGV): desfazimento 3/6, classificação 1/3, elementos 1/2, convalidação 0/1. Padrão FGV registrado no item 93 da Inteligência FGV: definição no enunciado pedindo o nome; distrator que soma categorias.
+
+## Comércio Internacional (GATT e OMC)
+
+**Treinado:** 16/12 (/slot S3, bateria P3; /aula lotes 1 a 3): [[P2 - Comércio Internacional#Cláusula da nação mais favorecida (GATT, art. I)]], [[P2 - Comércio Internacional#Listas de concessões: tarifa consolidada × tarifa aplicada (GATT, art. II)]], [[P2 - Comércio Internacional#Tratamento nacional: produto similar, diretamente concorrente e regulamentos (GATT, art. III e nota interpretativa)]], [[P2 - Comércio Internacional#Integração regional e Cláusula de Habilitação: as exceções à nação mais favorecida (GATT, art. XXIV; Decisão de 1979)]], [[P2 - Comércio Internacional#Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)]], [[P2 - Comércio Internacional#Do Bretton Woods ao GATT 1947: a OIC que não nasceu, o GATT como acordo e as rodadas de negociação]] e 1 questão em [[P2 - Comércio Internacional#Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)]] · **Caderno:** [[ERRO COMÉRCIO INTERNACIONAL]] (bloco `16/12`) · **Aula:** [[Claude - P2 - Comércio Internacional]]
+
+> [!todo] Próxima sessão
+> **17/12, `/revisao`** nos conceitos do GATT que voltam, em ângulo novo e com `!` ou `?`: **nação mais favorecida** (a vantagem pode ter sido dada a qualquer país; só os **membros** têm direito à extensão), **órgão máximo da OMC** = Conferência Ministerial, com o Conselho Geral só nos intervalos, **OIC** (a que não nasceu em Bretton Woods) e **barreiras vedadas pelo GATT** (errada na bateria e ainda sem aula). Junto, os 5 conceitos de teorias do comércio já vencidos (Smith, Ricardo e Krugman). Depois, `/aula` em [[P2 - Comércio Internacional#Restrições quantitativas: a proibição do art. XI e as exceções, inclusive balanço de pagamentos (GATT, arts. XI e XII)]], [[P2 - Comércio Internacional#Exceções gerais e de segurança (GATT, arts. XX e XXI)]] e [[P2 - Comércio Internacional#Conferências Ministeriais da OMC: de Singapura (1996) a Yaoundé (2026)]], nunca treinados. Também sem item: Marrakesh, Funções da OMC e Anexos (acordos multilaterais × plurilaterais).
+
+> [!info]- Desempenho (16/12, /aula de GATT e OMC)
+> **7 de 9** (78%): L1 2/3, L2 3/3, L3 2/3. Antes, no /slot S3 (P3), 8 de 15 na matéria e 3 de 8 em GATT e OMC. Padrão: **sujeito trocado** (2 na aula: "todos os países" no lugar de "todos os membros"; Conselho Geral no lugar da Conferência Ministerial). Na nação mais favorecida errou para os dois lados no mesmo dia: restrita demais na bateria, ampla demais na aula. Funcionou: separar "quem recebeu a vantagem" de "quem tem direito à extensão" e a linha do tempo do GATT à OMC. Nenhuma ilusão de saber; 7 de 9 sem marca de confiança. Causas não informadas. Acertos do mesmo dia: confirmar em outro.

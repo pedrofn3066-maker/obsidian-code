@@ -109,7 +109,7 @@ status: esqueleto
 > - **FGV 2024 · ALETO · Ciências Econômicas (gab. E):** **não** é característica do modelo de Ricardo a ausência de diferenças tecnológicas relativas, que são justamente a base do modelo. São características: concorrência perfeita, trabalho sem mobilidade internacional e cada país exportando o bem de menor custo relativo (PDF, p. 22–23).
 > - **FGV 2024 · TJ-MT · Economia (gab. A):** X produz 10 t de trigo ou 20 barris de vinho; Y, 15 ou 15. Em X o vinho custa 0,5 t de trigo e em Y custa 1 t, então X se especializa em vinho e Y em trigo (PDF, p. 24–25).
 > - **FGV 2021 · TJ-RO · Economista (gab. D):** cada trabalhador produz 2 X ou 4 Y por dia, então 1 Y custa ½ X e 1 X custa 2 Y (PDF, p. 27–28).
-> - **FGV 2021 · TJ-RO · Economista (gab. A):** Gama faz 4 carros ou 20 t de milho; Beta, 5 carros ou 30 t. O carro custa 5 t em Gama e 6 t em Beta, então <mark>Gama tem vantagem comparativa em carros</mark>, embora Beta tenha vantagem absoluta nos dois bens (PDF, p. 28–29).
+> - **FGV 2021 · TJ-RO · Economista (gab. A):** Gama faz 4 carros ou 20 t de milho; Beta, 5 carros ou 30 t. O carro custa 5 t em Gama e 6 t em Beta, então <mark><mark style="background:rgba(255,0,0,0.25)">Gama tem vantagem comparativa em carros</mark></mark>, embora Beta tenha vantagem absoluta nos dois bens (PDF, p. 28–29).
 
 > [!abstract] Pontes
 > - [[04 - Livre Comércio, Vantagem Comparativa e Eficiência nas Trocas]]: desenvolvimento formal em Economia.
@@ -237,13 +237,13 @@ status: esqueleto
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Bretton Woods (1944):** os aliados planejam três organizações para a nova ordem econômica: o **FMI** (estabilidade cambial e balanço de pagamentos, contra as "desvalorizações competitivas" que empobrecem o vizinho), o **BIRD** (reconstrução da Europa, que acabou feita sobretudo pelo Plano Marshall; o BIRD passou a financiar o desenvolvimento) e a **OIC** (regular o comércio) (p. 4–5).
-- **A OIC não nasceu:** a **Carta de Havana** não foi ratificada pelos **EUA** (nem chegou ao Congresso americano). No lugar dela ficou o <mark>GATT 1947</mark>, que regeu o comércio multilateral por quase 50 anos (p. 5).
-- **Pegadinha recorrente:** o GATT <mark>nunca foi organização internacional</mark>, só **acordo**. Há autores que o chamam de organização "de fato", porque funcionou como uma, mas não "de direito" (p. 5–6).
+- **<mark style="background:rgba(255,0,0,0.25)">A OIC não nasceu:</mark>** a **Carta de Havana** não foi ratificada pelos **EUA** (nem chegou ao Congresso americano). No lugar dela ficou o <mark>GATT 1947</mark>, que regeu o comércio multilateral por quase 50 anos (p. 5).
+- **Pegadinha recorrente:** o GATT <mark><mark style="background:rgba(255,0,0,0.25)">nunca foi organização internacional</mark></mark>, só **acordo**. Há autores que o chamam de organização "de fato", porque funcionou como uma, mas não "de direito" (p. 5–6).
 - **Gradualismo:** a liberalização viria aos poucos, por **rodadas** sucessivas de negociação (p. 6).
 - **As rodadas:** as cinco primeiras (Genebra 1947, Annecy 1949, Torquay 1951, Genebra 1956, Dillon 1960–61) trataram só de **tarifas**. Depois:
   - **Kennedy (1964–67):** tarifas e **antidumping**; entra a **Parte IV** do GATT (comércio e desenvolvimento) (p. 7–8).
   - **Tóquio (1973–79):** barreiras não tarifárias, os **primeiros acordos plurilaterais** e a <mark>Cláusula de Habilitação</mark> (tratamento especial e diferenciado aos países em desenvolvimento) (p. 8).
-  - **Uruguai (1986–94):** a maior reforma: <mark>cria a OMC</mark>, traz **serviços**, **propriedade intelectual** e **solução de controvérsias**, e põe **têxteis e agricultura** sob as regras multilaterais, como contrapartida aos países em desenvolvimento (p. 8–9).
+  - **Uruguai (1986–94):** a maior reforma: <mark>cria a OMC</mark>, traz **serviços**, <mark style="background:rgba(255,0,0,0.25)">**propriedade intelectual** e **solução de controvérsias**, e põe</mark> **têxteis e agricultura** sob as regras multilaterais, como contrapartida aos países em desenvolvimento (p. 8–9).
 - **Protecionismo "sob novas roupagens":** com as tarifas caindo, crescem as barreiras **não tarifárias** (regulamentos técnicos, medidas sanitárias, subsídios, antidumping abusivo), hoje a forma principal de protecionismo (p. 7).
 
 > [!tip]- Lupa: a linha do tempo em quatro marcos
@@ -326,7 +326,7 @@ status: esqueleto
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Personalidade jurídica** própria e os privilégios e imunidades necessários às funções (art. VIII) (p. 24).
-- **Conferência Ministerial:** <mark>órgão máximo</mark>, com representantes de **todos** os membros, reúne-se <mark>ao menos uma vez a cada dois anos</mark> e decide sobre qualquer assunto dos acordos multilaterais (art. IV, § 1º).
+- **Conferência Ministerial:** <mark><mark style="background:rgba(255,0,0,0.25)">órgão máximo</mark></mark>, com representantes de **todos** os membros, reúne-se <mark>ao menos uma vez a cada dois anos</mark> e decide sobre qualquer assunto dos acordos multilaterais (art. IV, § 1º).
 - **Conselho Geral:** também com **todos** os membros, reúne-se quando cabível e <mark>exerce as funções da Conferência nos intervalos</mark> (art. IV, § 2º). Funciona ainda como **Órgão de Solução de Controvérsias** e como **Órgão de Exame das Políticas Comerciais**, cada um podendo ter presidente próprio (art. IV, §§ 3º e 4º).
 - **Três Conselhos** sob o Conselho Geral (art. IV, § 5º): **Bens** (supervisiona o Anexo 1A), **Serviços** (GATS) e **TRIPS**. Cada um cria os **comitês** de que precisar (§ 6º); os comitês do Anexo 1A cuidam de acordos como agricultura, SPS, TBT e TRIMS (p. 25).
 - **Comitês da Conferência Ministerial** (art. IV, § 7º): Comércio e Desenvolvimento, Restrições por Balanço de Pagamentos e Assuntos Orçamentários, Financeiros e Administrativos (o PDF cita ainda Comércio e Meio Ambiente e Acordos Regionais, p. 25).
@@ -340,7 +340,7 @@ status: esqueleto
 
 > [!quote]- Texto literal: Acordo Constitutivo da OMC, arts. IV, §§ 1º a 5º, VI e IX, §§ 1º a 3º (Decreto 1.355/1994, conferido na imagem)
 > Artigo IV — Estrutura da OMC
-> 1. Estabelecer-se-á uma Conferência Ministerial, composta por representantes de todos os Membros, que se reunirá ao menos uma vez cada dois anos. A Conferência Ministerial desempenhará as funções da OMC e adotará as disposições necessárias para tais fins. A Conferência Ministerial terá a faculdade de adotar decisões sobre todos os assuntos compreendidos no âmbito de qualquer dos Acordos Comerciais Multilaterais, caso assim o solicite um Membro, em conformidade com o estipulado especificamente em matéria de adoção de decisões no presente Acordo e no Acordo Comercial Multilateral relevante.
+> 1. <mark style="background:rgba(255,0,0,0.25)">Estabelecer-se-á uma Conferência Ministerial, composta por representantes de todos os Membros</mark>, que se reunirá ao menos uma vez cada dois anos. A Conferência Ministerial desempenhará as funções da OMC e adotará as disposições necessárias para tais fins. A Conferência Ministerial terá a faculdade de adotar decisões sobre todos os assuntos compreendidos no âmbito de qualquer dos Acordos Comerciais Multilaterais, caso assim o solicite um Membro, em conformidade com o estipulado especificamente em matéria de adoção de decisões no presente Acordo e no Acordo Comercial Multilateral relevante.
 > 2. Estabelecer-se-á um Conselho Geral, composto por representantes de todos os Membros, que se reunirá quando cabível. Nos intervalos entre reuniões da Conferência Ministerial, o Conselho Geral desempenhará as funções da Conferência. O Conselho Geral cumprirá igualmente as funções que se lhe atribuam no presente Acordo. (...)
 > 3. O Conselho Geral se reunirá quando couber para desempenhar as funções do Órgão de Solução de Controvérsias estabelecido no Entendimento sobre Solução de Controvérsias. (...)
 > 4. O Conselho Geral se reunirá quando couber para desempenhar as funções do Órgão de Exame das Políticas Comerciais estabelecido no TPRM. (...)
@@ -469,11 +469,11 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 ### Cláusula da nação mais favorecida (GATT, art. I)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Regra:** qualquer vantagem que um membro dê a um produto de **qualquer país** vale, <mark>imediata e incondicionalmente</mark>, para o **produto similar** de todos os outros membros (§ 1º). Exemplo do PDF: se o Brasil baixa o II de computadores japoneses para 5%, os computadores alemães, americanos e franceses também pagam 5% (p. 32–33).
+- **Regra:** qualquer vantagem que um membro dê a um produto de **qualquer país** vale, <mark>imediata e incondicionalmente</mark>, <mark style="background:rgba(255,0,0,0.25)">para o **produto similar** de todos os outros membros</mark> (§ 1º). Exemplo do PDF: se o Brasil baixa o II de computadores japoneses para 5%, os computadores alemães, americanos e franceses também pagam 5% (p. 32–33).
 - **Alcance** (§ 1º): direitos e encargos de importação e exportação, transferências de pagamento, método de cobrança, formalidades e os tributos e regulamentos internos do art. III, §§ 2º e 4º.
 - **Três pegadinhas** (p. 33 e 51):
   - vantagem dada a um país **não membro** <mark>tem de ser estendida</mark> a todos os membros ("qualquer outro país");
-  - vantagem dada a um membro **não precisa** ser estendida a quem não é membro (a Rússia, até 2011, não se beneficiava);
+  - vantagem dada a um membro **não precisa** <mark style="background:rgba(255,0,0,0.25)">ser estendida a quem não é membro</mark> (a Rússia, até 2011, não se beneficiava);
   - só vale para o **produto similar**, e os acordos da OMC **não definem** similaridade, o que gera disputas.
 - **Incondicional = reciprocidade difusa:** um faz a concessão e todos se beneficiam. O efeito colateral é o **free-rider** (caroneiro), que aproveita as reduções alheias sem reduzir as próprias tarifas e viola a reciprocidade (p. 33–34).
 - A NMF é o <mark>valor-fonte</mark> do sistema: existe desde 1947 e vale também fora do comércio de bens (p. 33). Mudar o art. I exige a aceitação de **todos** os membros (Acordo Constitutivo, art. X, § 2º).
@@ -482,7 +482,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 > [!quote]- Texto literal: GATT 1947, art. I, § 1º (texto consolidado do Siscomex)
 > ARTIGO I — TRATAMENTO GERAL DE NAÇÃO MAIS FAVORECIDA
-> 1. Qualquer vantagem, favor, imunidade ou privilégio concedido por uma Parte Contratante em relação a um produto originário de ou destinado a qualquer outro país, será imediata e incondicionalmente estendido ao produtor similar, originário do território de cada uma das outras Partes Contratantes ou ao mesmo destinado. Este dispositivo se refere aos direitos aduaneiros e encargos de toda a natureza que gravem a importação ou a exportação, ou a elas se relacionem, aos que recaiam sobre as transferências internacionais de fundos para pagamento de importações e exportações, digam respeito ao método de arrecadação desses direitos e encargos ou ao conjunto de regulamentos ou formalidades estabelecidos em conexão com a importação e exportação bem como aos assuntos incluídos nos §§ 2 e 4 do art. III.
+> 1. Qualquer vantagem, favor, imunidade ou privilégio concedido por uma Parte Contratante em relação a um produto originário de ou destinado a qualquer outro país, será imediata e incondicionalmente estendido ao produtor similar, <mark style="background:rgba(255,0,0,0.25)">originário do território de cada uma das outras Partes Contratantes</mark> ou ao mesmo destinado. Este dispositivo se refere aos direitos aduaneiros e encargos de toda a natureza que gravem a importação ou a exportação, ou a elas se relacionem, aos que recaiam sobre as transferências internacionais de fundos para pagamento de importações e exportações, digam respeito ao método de arrecadação desses direitos e encargos ou ao conjunto de regulamentos ou formalidades estabelecidos em conexão com a importação e exportação bem como aos assuntos incluídos nos §§ 2 e 4 do art. III.
 > 2. As disposições do parágrafo primeiro do presente artigo não importarão na eliminação de quaisquer preferências com respeito a direitos aduaneiros ou encargos que não ultrapassem os limites fixados no § 4 deste artigo e que se enquadrem nas seguintes descrições: (...)
 
 > [!tip]- Lupa: NMF × tratamento nacional
@@ -576,7 +576,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Transparência** (art. X, § 1º): leis, regulamentos e decisões de aplicação geral sobre classificação, valoração, tarifas, restrições, pagamentos, venda, transporte e afins devem ser <mark>prontamente publicados</mark>. Na OMC, ela aparece como **obrigação de notificar** as medidas novas (p. 40).
-- **Câmbio** (art. XV): colaborar com o **FMI** (§ 1º) e <mark>não adotar medida cambial que frustre os objetivos do GATT</mark> (§ 4º). A prática vedada típica são as **taxas múltiplas de câmbio**, uma taxa por produto (p. 43). Exemplo do PDF: câmbio de R$ 10 por dólar só para importar carro, com o mercado a R$ 5, dobra o custo do importado. O Brasil usou isso na **Instrução SUMOC 70**, de 1953, com cinco grupos de mercadorias (p. 44).
+- **Câmbio** (art. XV): colaborar com o **FMI** (§ 1º) e <mark><mark style="background:rgba(255,0,0,0.25)">não adotar medida cambial que frustre os objetivos do GATT</mark></mark> (§ 4º). A prática vedada típica são as **taxas múltiplas de câmbio**, uma taxa por produto (p. 43). Exemplo do PDF: câmbio de R$ 10 por dólar só para importar carro, com o mercado a R$ 5, dobra o custo do importado. O Brasil usou isso na **Instrução SUMOC 70**, de 1953, com cinco grupos de mercadorias (p. 44).
 - **Subvenções** (art. XVI, § 1º): subsídio é qualquer proteção de renda ou sustentação de preço que, direta ou indiretamente, **aumente exportações ou reduza importações**. Quem o concede deve <mark>notificar por escrito</mark> e, se causar prejuízo sério a outro membro, discutir limitá-lo (p. 44).
   - O subsídio distorce **menos** que cota e tarifa, mas é desestimulado porque é **pouco transparente** (muitos não notificam). A OMC prefere a **tarificação**: proteger, se for o caso, por tarifa (p. 44).
 - **Indústria nascente** (art. XVIII, §§ 1º e 2º): país nos primeiros estágios de desenvolvimento pode ter **flexibilidade tarifária** para criar um ramo de produção e **restrições quantitativas** por balanço de pagamentos. A ideia vem de **Friedrich List** (século XIX), para quem o livre comércio só convém a quem chegou ao último estágio de desenvolvimento (p. 44–45). A proteção é <mark>temporária</mark>.
@@ -1951,7 +1951,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 - **Regra geral (`Resolução CAMEX 16/2020` — `7.3`, p. 49–50, `só pelo PDF`):** nas exportações e importações brasileiras, aceitam-se quaisquer condições de venda praticadas no comércio internacional, **desde que compatíveis com o ordenamento jurídico nacional**.
 - **2 especificidades obrigatórias no Brasil:**
-  1. **Vedação ao `DDP` nas importações brasileiras:** o **`DDP` NÃO pode ser utilizado** na importação para o Brasil, porque o vendedor estrangeiro **não dispõe de condições legais** para promover o desembaraço aduaneiro de importação no País.
+  1. **Vedação ao `DDP` nas importações brasileiras:** o **`DDP` NÃO pode ser utilizado** na importação para o Brasil, porque o vendedor estrangeiro **<mark style="background:rgba(255,0,0,0.25)">não dispõe de condições legais</mark>** para promover o desembaraço aduaneiro de importação no País.
   2. **`EXW` nas exportações brasileiras:** como o comprador estrangeiro não tem condições legais para realizar o despacho de exportação no Brasil, fica **subentendido** que o **desembaraço aduaneiro de exportação será realizado pelo vendedor brasileiro** (sob suas expensas e riscos — aditamento ao termo original).
 - **Responsabilidades perante o Fisco (`Resolução CAMEX 16/2020`, art. 3º):** a adoção de qualquer condição de venda **não modifica as responsabilidades legais** das pessoas envolvidas nas operações de importação e exportação perante as autoridades administrativas.
 - **3 condições extras reconhecidas no Brasil (além dos 11 Incoterms 2020):**

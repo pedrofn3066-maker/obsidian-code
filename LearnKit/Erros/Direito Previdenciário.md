@@ -90,6 +90,7 @@ O | (D) a vinculação é obrigatória para os Municípios, no mínimo de 0,5%. 
 O | (E) a vinculação é válida, mas limitada a 0,05% da receita tributária líquida. |
 I | Você marcou B; gabarito A. Causa: não sabia. A CF faculta a vinculação de até 0,5% da receita tributária líquida à inclusão social só aos Estados e ao Distrito Federal. Município não está na autorização. **(B)** estende a faculdade a todos os entes. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:73` e `:158` · CF, art. 204, parágrafo único. [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] |
 
+^learnkit-559286779
 T | 15/12 10:00 · depois de 30/6 ainda há 5 anos para atualizar |
 MCQ | José, segurado especial, não fez até 30/6/2026 a atualização anual do seu cadastro relativa a 2025. Em 2028, ele procura regularizar a situação. Com base na Lei nº 8.213/1991, é **correto** afirmar que a atualização |
 A | (B) pode ser feita até 30/6/2031. |
@@ -99,6 +100,7 @@ O | (D) pode ser feita a qualquer tempo. |
 O | (E) só pode ser feita se a contribuição sobre a comercialização tiver sido recolhida em época própria. |
 I | Você marcou A; gabarito B. Causa: chute. São dois prazos: o normal, até 30 de junho do ano seguinte, e o limite, de 5 anos contados dessa data. Para 2025: 30/6/2026 + 5 anos = 30/6/2031. **(A)** trata o prazo normal como fatal. O recolhimento em época própria só vira exigência depois dos 5 anos. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1324`, `:1358` e `:1666`. [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] |
 
+^learnkit-312010586
 T | 16/12 10:17 · 30/6 não é prazo fatal; a vedação só vem 5 anos depois |
 MCQ | Marta, segurada especial, não fez a atualização anual do seu cadastro relativa ao ano de 2024. À luz da Lei nº 8.213/1991, é correto afirmar que Marta |
 A | (D) poderá, em 2031, computar 2024 se a comercialização e o recolhimento da contribuição tiverem ocorrido em época própria. |

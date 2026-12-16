@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "3"
-situacao: ainda errando
-volta_em: 2026-12-15
+situacao: acertou depois
+volta_em: 2026-12-18
 erros_heading: 6
 ---
 # plataforma só entra se contratada por empresa sediada no exterior; reposição de exportado defeituoso entra

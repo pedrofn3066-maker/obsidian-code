@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-15
-erros_heading: 1
+volta_em: 2026-12-17
+erros_heading: 2
 ---
 # confisco: carga total perante a mesma pessoa política, nem soma de entes nem IR isolado
 

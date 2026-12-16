@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-16
+situacao: acertou depois
+volta_em: 2026-12-18
 erros_heading: 1
 ---
 # isento está dentro do campo; só NT e operação excluída ficam fora

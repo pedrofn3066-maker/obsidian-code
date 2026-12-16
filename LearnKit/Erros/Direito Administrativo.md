@@ -322,6 +322,7 @@ O | (D) nenhuma é válida, porque os contratos administrativos têm forma escri
 O | (E) (ii) só é válida se houver assistência técnica futura prevista na nota de empenho. |
 I | Você marcou B; gabarito A. Causa: chute. O art. 95 tem **duas** portas para dispensar o termo de contrato: a dispensa por valor **e** a compra com entrega imediata e integral sem obrigações futuras, independentemente do valor. **(B)** fecha a segunda porta. O verbal de R$ 8 mil em adiantamento está abaixo do teto (R$ 13.098,41), então (i) também vale. Fonte: `MATERIAS/P1 - Direito Administrativo.md:6798-6799` · Lei 14.133/2021, art. 95, I e II e § 2º. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
 
+^learnkit-805266922
 T | 15/12 09:37 · lei nova que proíbe a situação é caducidade, não revogação |
 MCQ | O Município Alfa concedeu a Carla, regularmente, licença para manter um bar. Dois anos depois, lei municipal proibiu essa atividade naquela zona da cidade, e a Administração extinguiu a licença. A extinção se deu por |
 A | (A) caducidade, pois norma posterior tornou inadmissível a situação antes consentida. |
@@ -331,6 +332,7 @@ O | (D) contraposição, pois foi editado ato com efeitos opostos aos da licenç
 O | (E) anulação, pois a licença passou a contrariar a lei. |
 I | Você marcou C; gabarito A. Pergunte **por que** o ato morre. Aqui foi uma lei superveniente que proibiu a situação: caducidade. **(C)** troca a causa: revogação é juízo de conveniência e oportunidade da Administração, e licença é ato vinculado, que não se revoga. Fonte: `MATERIAS/P1 - Direito Administrativo.md:1557` e o rol dos atos que não se revogam, em *Revogação e convalidação*. [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] |
 
+^learnkit-339715372
 T | 16/12 10:01 · caducidade vem da lei nova; cassação vem da falta do beneficiário |
 MCQ | No Município Alfa ocorreram três situações: (1) uma lei nova proibiu quiosques na orla, onde Rui mantinha o seu com permissão de uso; (2) um restaurante licenciado deixou de cumprir as normas de segurança exigidas; (3) um servidor nomeado para cargo em comissão foi exonerado. Os atos de permissão, licença e nomeação foram extintos, respectivamente, por |
 A | (B) caducidade, cassação e contraposição. |

@@ -130,6 +130,7 @@ O | (D) IBS integral, já que o ICMS e o ISS foram extintos em 2027. |
 O | (E) só CBS, porque o IBS começa em 2029. |
 I | Você marcou B; gabarito A. São três degraus. 2026 é o ano-teste: IBS estadual de **0,1%** e CBS de **0,9%**, compensáveis com PIS e COFINS (art. 125). Em 2027 e 2028, o IBS fica em **0,05% estadual + 0,05% municipal**, e a CBS, já cobrada de verdade, é **reduzida em 0,1 ponto percentual** (art. 127). **(B)** pegou o regime de 2026 e o levou para 2028. Fonte: `MATERIAS/P2 - Reforma Tributária.md:4765-4766` · ADCT, arts. 125 e 127. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |
 
+^learnkit-282124549
 T | 15/12 10:00 · 0,1% e 0,9% é 2026; em 2027 e 2028 o IBS é 0,05% + 0,05% |
 MCQ | Em 2027, morre Paulo, domiciliado em Minas Gerais. Ele deixa para Lia, domiciliada em São Paulo, uma casa na Bahia e um automóvel, depois registrado em nome dela. No mesmo ano, Lia abre uma loja sujeita ao regime regular do IBS e da CBS. Nesse contexto hipotético, é **correto** afirmar que |
 A | (D) o IBS será cobrado em 2027 às alíquotas de 0,05% estadual e 0,05% municipal, com a CBS reduzida em 0,1 ponto percentual. |
@@ -139,6 +140,7 @@ O | (C) o IBS será cobrado em 2027 à alíquota estadual de 0,1%, e a CBS, à a
 O | (E) a alíquota máxima do ITCMD é fixada por lei complementar aprovada pelo Congresso Nacional. |
 I | Você marcou C; gabarito D. 2026 é o ano de teste: IBS de 0,1% e CBS de 0,9%. Em 2027 e 2028, o IBS se divide em 0,05% estadual + 0,05% municipal, e a CBS é cobrada com redução de 0,1 ponto percentual. **(C)** leva as alíquotas de 2026 para 2027. Fonte: `MATERIAS/P2 - Reforma Tributária.md:4764`, `:4766` e `:4825`. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |
 
+^learnkit-248541836
 T | 16/12 10:01 · em 2027 e 2028 a CBS cai 0,1 ponto percentual |
 MCQ | Em 2028, a sociedade empresária Gama realiza operação sujeita ao IBS e à CBS, com base de cálculo de R$ 100.000. Suponha que a alíquota de referência da CBS seja de 9%. Nesse contexto hipotético, é correto afirmar que serão devidos |
 A | (C) IBS de R$ 50 ao Estado e R$ 50 ao Município, e CBS de R$ 8.900. |

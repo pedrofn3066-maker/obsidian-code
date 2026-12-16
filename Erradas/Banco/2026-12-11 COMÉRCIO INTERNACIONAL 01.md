@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P3"
 situacao: acertou depois
 volta_em: 2026-12-15
-erros_heading: 3
+erros_heading: 4
 ---
 # produtividade é absoluta; custo de oportunidade é comparativa
 

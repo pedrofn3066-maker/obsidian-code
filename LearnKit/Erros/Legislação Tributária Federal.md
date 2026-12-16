@@ -51,6 +51,15 @@ O | (D) só a importação de álcool é fato gerador da CIDE. |
 O | (E) como a alíquota do álcool está zerada, não há fato gerador. |
 I | Você marcou D; gabarito A. Causa: chute. A CIDE-Combustíveis tem dois fatos geradores para cada produto da lista, inclusive o álcool etílico combustível: a importação e a comercialização no mercado interno. Sobre a receita de exportação ela não incide. **(D)** corta a venda interna, que também é fato gerador. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7120`, `:7122` e `:7124` · Lei 10.336/2001, art. 3º, caput e § 2º. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] |
 
+T | 09/12 12:33 · da 2ª saída em diante na locação ou arrendamento não há fato gerador, salvo nova industrialização |
+MCQ | A Empresa Sigma fabrica copiadoras e as aluga. Uma máquina devolvida por um cliente é alugada a outro, sem nova industrialização. Nessa nova saída para locação, |
+A | (B) não há fato gerador do IPI. |
+O | (A) há novo IPI, porque cada saída do estabelecimento industrial é fato gerador. |
+O | (C) há IPI só sobre a diferença entre os aluguéis. |
+O | (D) há IPI, com base no preço corrente no mercado atacadista. |
+O | (E) não há IPI, mas só se a máquina estiver no ativo há mais de cinco anos. |
+I | Você marcou A; gabarito B. Causa: chute. Só a 1ª saída em locação é fato gerador (com a base do art. 192). Da 2ª saída em diante não há fato gerador, salvo se houver nova industrialização. **(A)** generalizou "toda saída é fato gerador"; o art. 38 tira justamente esses casos do campo do IPI. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:957` · RIPI, art. 38, II, a. [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] |
+
 ^learnkit-130253026
 T | 09/12 16:54 · só optam o comerciante que vende bens de produção a industriais ou revendedores e a cooperativa de venda em comum de bens de produção |
 MCQ | Pode optar pela equiparação a estabelecimento industrial, para o IPI, |
@@ -135,26 +144,6 @@ O | (D) I e II. |
 O | (E) III. |
 I | Você marcou D; gabarito B. Causa: não sabia. Na CIDE-Combustíveis (Lei 10.336/2001, art. 2º, parágrafo único), o formulador é sempre pessoa jurídica autorizada pela ANP (diferente do importador, que pode ser PF ou PJ — daí o erro da afirmativa II). Já na NBC TSP 11 (tempestividade do BP), a entidade deve estar pronta para divulgar as DCs em até 6 meses da data-base, e a complexidade não justifica atraso — só legislação específica dilata (afirmativa III correta). Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:7151-7157 · MATERIAS/P2 - CASP.md:3183. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] |
 
-^learnkit-473064918
-T | 14/12 06:20 · isento está dentro do campo; só NT e operação excluída ficam fora |
-MCQ | Sobre o campo de incidência do IPI, é **correto** afirmar que |
-A | (C) o produto isento fica dentro do campo de incidência: o fato gerador ocorre, e o crédito é excluído. |
-O | (A) os produtos com alíquota zero na TIPI ficam fora do campo de incidência. |
-O | (B) o produto isento fica fora do campo de incidência, como o produto com notação NT. |
-O | (D) a notação NT na TIPI indica só produtos imunes. |
-O | (E) o produto com alíquota positiva na TIPI está sempre no campo de incidência, mesmo quando resulta de operação excluída do conceito de industrialização. |
-I | Você marcou B; gabarito C. Causa: não sabia. Isenção é exclusão do crédito: o fato gerador acontece, então o produto isento está **dentro** do campo de incidência, junto com o de alíquota positiva e o de alíquota zero. Fora ficam só o produto com notação NT e o que resulta de operação excluída da industrialização. **(B)** pôs o isento junto com o NT. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:457-458` · PDF (IPI – Parte 1, p. 27). [[P2 - Legislação Tributária Federal#IPI: campo de incidência, NT, alíquota zero e isenção (RIPI, art. 2º)]] |
-
-^learnkit-270599571
-T | 14/12 06:20 · condição suspensiva impede a disponibilidade jurídica; financeira não é exigida |
-MCQ | A Controladora Brasil S.A. registra, no balanço, o lucro da controlada no exterior, ainda não distribuído nem remetido. Pela jurisprudência do STJ sobre o fato gerador do IR, é **correto** afirmar que |
-A | (E) basta o acréscimo patrimonial (disponibilidade econômica), sem precisar da disponibilidade financeira. |
-O | (A) o fato gerador só ocorre quando os lucros entram no caixa da controladora. |
-O | (B) disponibilidade econômica e disponibilidade financeira são a mesma coisa. |
-O | (C) o fato gerador exige, ao mesmo tempo, disponibilidade econômica e disponibilidade jurídica. |
-O | (D) há disponibilidade jurídica mesmo quando o direito ao crédito depende de condição suspensiva. |
-I | Você marcou D; gabarito E. Causa: não sabia. Para o STJ, basta o acréscimo patrimonial (disponibilidade econômica); o dinheiro em caixa (financeira) **não é necessário**. O lucro da controlada no exterior já aumenta, na proporção, o patrimônio da controladora. **(D)** erra porque, se o direito depende de condição suspensiva, ainda **não há** disponibilidade jurídica. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1253-1254` · PDF (02 - IR Noções Gerais, p. 16–17). [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] |
-
 ^learnkit-816366594
 T | 14/12 06:20 · compra interna sem imunidade (contribuinte de fato); importação com imunidade |
 MCQ | A Instituição Beta, de assistência social e sem fins lucrativos, compra equipamentos de uma fábrica nacional e importa outros para usar nos seus objetivos. Pela posição atual do STF, é **correto** afirmar que |
@@ -165,19 +154,6 @@ O | (D) não há imunidade em nenhuma das operações, porque a imunidade alcan�
 O | (E) há imunidade na compra interna só se a fábrica também for entidade sem fins lucrativos. |
 I | Você marcou B; gabarito C. Causa: não sabia. A imunidade protege quem é contribuinte de direito. Na **compra interna**, o contribuinte de direito é a fábrica; a entidade só suporta o ônus (contribuinte de fato), então não há imunidade. Na **importação**, a entidade é ao mesmo tempo contribuinte de direito e de fato, e o STF reconhece a imunidade de IPI e II. **(B)** inverteu as duas operações. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:273-274` · PDF (IPI – Parte 1, p. 17–18). [[P2 - Legislação Tributária Federal#IPI: imunidades subjetivas e contribuinte de fato]] |
 
-^learnkit-478434545
-T | 14/12 10:45 · mudança de endereço do estabelecimento não é FG do IPI (RIPI, art. 38, IV) |
-MCQ | A Indústria Beta pratica três saídas:
-I. saída de máquina do seu ativo permanente, 6 anos depois de incorporá-la;
-II. primeira saída, para locação, de copiadora que fabricou;
-III. saída de produtos por mudança de endereço do estabelecimento. Não constitui(em) fato gerador do IPI o que se afirma em |
-A | (D) I e III, apenas. |
-O | (A) I, apenas. |
-O | (B) II, apenas. |
-O | (C) I e II, apenas. |
-O | (E) I, II e III. |
-I | Você marcou A; gabarito D. Causa: desatenção. O RIPI, art. 38, lista o que **não** é fato gerador: (III) saída do ativo permanente **após 5 anos** da incorporação (I: 6 anos, fora) e (IV) saída por motivo de mudança de endereço do estabelecimento (III: fora). Já a **primeira** saída para locação **é** fato gerador; só as **seguintes** não são (art. 38, II, a). Por isso (D). **(A)** esquece o inciso IV. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:957-963, 990-991` · PDF (p. 16–17). [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] |
-
 ^learnkit-790722577
 T | 14/12 10:45 · por conta e ordem: prazo é de 30 dias, não 180; data = declaração de exportação |
 MCQ | Em 5/3, a Indústria Ômega contrata a Trading Sigma para exportar seus produtos por conta e ordem. A Sigma apresenta a declaração de exportação em 25/3. Para efeitos fiscais, é correto afirmar que |
@@ -187,16 +163,6 @@ O | (C) a exportadora é a Ômega, e a data da exportação é a da contrataçã
 O | (D) a Ômega só é exportadora se a exportação ocorrer em até 10 dias da contratação. |
 O | (E) a Ômega é exportadora desde que a exportação ocorra em até 180 dias da contratação. |
 I | Você marcou E; gabarito A. Causa: não sabia. Na exportação **por conta e ordem**, o exportador, para efeitos fiscais, é o **produtor contratante** (Ômega), como se a mercadoria saísse dele imune, desde que a exportação ocorra em 30 dias da contratação; a data da exportação é a da **declaração de exportação** apresentada pela Sigma. Aqui foram 20 dias, então vale (A). **(E)** troca o prazo pelos **180 dias**, que são da **comercial exportadora** com fim específico (RIPI, art. 25, VII), outro instituto. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:209` · PDF (p. 15). [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
-
-^learnkit-643383106
-T | 14/12 10:45 · comercial exportadora que não exporta: FG retroage à data da nota do industrial |
-MCQ | A Comercial Exportadora Delta comprou produtos da Indústria Gama com o fim específico de exportação, com o IPI suspenso. Passados 180 dias da nota fiscal de venda, a Delta não exportou. Nesse contexto hipotético, o fato gerador considera-se ocorrido |
-A | (C) na data da emissão da nota fiscal pela Gama, e a Delta responde pelo IPI que ficou suspenso. |
-O | (A) na data em que se completaram os 180 dias. |
-O | (B) só na data em que a Delta revender os produtos no mercado interno. |
-O | (D) em momento nenhum, porque a suspensão se converte em isenção. |
-O | (E) na data da saída dos produtos do estabelecimento da Delta. |
-I | Você marcou E; gabarito C. Causa: não sabia. Pelo RIPI, art. 36, X, quando a comercial exportadora não exporta em 180 dias (art. 25, VII), o fato gerador ocorre na data da emissão da nota fiscal pelo estabelecimento industrial: ele **retroage** à venda da Gama, e quem responde pelo imposto suspenso é a Delta. **(E)** põe o fato gerador numa saída da Delta, que nem é industrial; **(A)** confunde o prazo que dispara a cobrança com a data do fato gerador. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:877, 880` · PDF (p. 12–13). [[P2 - Legislação Tributária Federal#IPI: momento de ocorrência do fato gerador (RIPI, art. 36)]] |
 
 ^learnkit-853922979
 T | 14/12 10:45 · confisco: carga total perante a mesma pessoa política, nem soma de entes nem IR isolado |
@@ -228,12 +194,52 @@ O | (D) empresa sediada no exterior, para revenda do produto no mercado brasilei
 O | (E) organismo internacional, ainda que o Brasil não seja membro, para entrega no País. |
 I | Você marcou A; gabarito B. Causa: não sabia. Na exportação sem saída, o **comprador** precisa estar lá fora: empresa sediada no exterior (para pesquisa ou lavra de petróleo e gás, ou para incorporar a produto final exportado ao Brasil) ou governo estrangeiro ou organismo internacional de que o Brasil seja membro, para entrega no País à ordem do comprador. **(A)** troca o comprador: empresa **sediada no Brasil**, ainda que controlada por estrangeiro, não serve. O que pode ficar no País é o **usuário** (terceiro que opera o bem na lavra), não o comprador. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:203-206` · PDF (p. 16). [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
 
-^learnkit-322450691
-T | 14/12 15:31 · plataforma só entra se contratada por empresa sediada no exterior; reposição de exportado defeituoso entra |
-MCQ | O regime do pagamento a prazo da exportação sem saída, com efeitos desde a contratação e sob condição resolutória, aplica-se também ao produto entregue no País |
-A | (E) a terceiro, em substituição de produto anteriormente exportado que se mostrou defeituoso ou imprestável após o despacho aduaneiro de importação. |
-O | (A) a qualquer empresa nacional, para revenda em lojas de shopping a turistas estrangeiros. |
-O | (B) a subsidiária ou coligada, para revenda no mercado interno. |
-O | (C) a integrante brasileiro de missão diplomática estrangeira. |
-O | (D) para incorporação a plataforma de petróleo contratada por empresa sediada no Brasil. |
-I | Você marcou D; gabarito E. Causa: chute. Todo destino do § 3º tem um elemento estrangeiro. A **plataforma** só entra se a construção ou conversão for contratada por empresa sediada no exterior; **(D)** troca por empresa sediada no Brasil. Os outros distratores trocam o mesmo eixo: loja franca é só a **autorizada**, e em consignação (A); para a subsidiária ou coligada, só a **brinde** a fornecedores e clientes (B); na missão diplomática, só o integrante **estrangeiro** (C). A reposição de produto exportado que se mostrou defeituoso (E) está no rol. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:207` · PDF (p. 16–17). [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
+^learnkit-842870464
+T | 16/12 10:51 · encomendante de bebidas do Capítulo 22 é equiparado por lei, não por opção |
+MCQ | Uma empresa comercial encomenda a uma indústria a fabricação de aguardente, produto do Capítulo 22 da TIPI. A encomendante não remete insumos, e a bebida leva a marca da própria indústria. Quanto ao IPI, a encomendante |
+A | (E) é equiparada a estabelecimento industrial. |
+O | (A) não é equiparada a industrial, pois a marca não é sua. |
+O | (B) não é equiparada a industrial, pois não remeteu insumos. |
+O | (C) só será equiparada a industrial se fizer a opção. |
+O | (D) é apenas responsável solidária pelo imposto da indústria. |
+I | Você marcou C; gabarito E. Causa: chute. Quem encomenda bebida do Capítulo 22 é equiparado pela própria lei. Não importa se remeteu insumos nem de quem é a marca. **(C)** traz a regra da equiparação por opção, que vale para outros casos, como o comerciante de bens de produção e certas cooperativas. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:605`. [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] |
+
+^learnkit-471798624
+T | 16/12 10:51 · na locação, só a primeira saída paga IPI |
+MCQ | A Fábrica Beta produz impressoras e as aluga. Uma delas foi locada ao cliente X, voltou à fábrica e, sem passar por nova industrialização, foi locada ao cliente Y. Há fato gerador do IPI |
+A | (D) apenas na saída para o cliente X. |
+O | (A) em nenhuma das saídas, por não haver venda. |
+O | (B) nas duas saídas, por ser irrelevante o título jurídico. |
+O | (C) apenas na saída para o cliente Y. |
+O | (E) na saída para o cliente X, se o contrato previr opção de compra. |
+I | Você marcou C; gabarito D. Causa: ilusão de saber. O IPI alcança a primeira saída do produto industrializado, mesmo que seja só para alugar. As saídas seguintes não pagam, salvo nova industrialização. **(C)** inverte: Y é a segunda locação, justamente a que fica fora. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:963`. [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] |
+
+^learnkit-774878018
+T | 16/12 10:51 · a CF não fixa percentual para o confisco |
+MCQ | Acerca da vedação constitucional ao tributo com efeito de confisco, é correto afirmar que |
+A | (E) a Constituição não traz limite numérico, por se tratar de conceito indeterminado. |
+O | (A) a Constituição fixa em 50% da renda o limite da tributação. |
+O | (B) a pena de perdimento de bens é proibida, por ter efeito de confisco. |
+O | (C) a vedação alcança as multas, mas não os impostos. |
+O | (D) o limite da carga tributária é definido pelo CTN. |
+I | Você marcou A; gabarito E. A CF proíbe o efeito de confisco, mas não diz a partir de quanto ele existe: é conceito indeterminado. Quem avalia é o Judiciário, pela carga total perante a mesma pessoa política. **(A)** inventa um percentual que a Constituição não traz. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1168`. [[P2 - Legislação Tributária Federal#IR: vedação ao confisco (CF, art. 150, IV)]] |
+
+^learnkit-724445014
+T | 16/12 10:51 · aumento de maio cobrado em setembro respeita a noventena; exportação é imune |
+MCQ | Lei de 5/5/2022 aumentou a alíquota do IPI a partir de setembro de 2022 e previu a incidência do imposto também sobre produtos industrializados destinados ao exterior. Uma indústria impugnou a lei. A impugnação |
+A | (A) procede apenas quanto à incidência sobre as exportações. |
+O | (B) procede apenas quanto à data de início da cobrança. |
+O | (C) procede quanto à data de início da cobrança e às exportações. |
+O | (D) não procede, pois a lei pode tributar as exportações. |
+O | (E) procede quanto ao aumento, que só poderia vir por decreto. |
+I | Você marcou B; gabarito A. Teste os dois pontos em separado. **Data:** o IPI não espera o ano seguinte, só 90 dias; de 5/5 a setembro já passaram, então está correta. **Exportação:** produto destinado ao exterior é imune, e a lei não pode tributá-lo. **(B)** inverte os dois: derruba a data, que é válida, e aceita a tributação da exportação. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:103` · `MATERIAS/P2 - Legislação Tributária Federal.md:202`. [[P2 - Legislação Tributária Federal#IPI: anterioridade e noventena]] |
+
+^learnkit-399901113
+T | 16/12 11:13 · bônus sujeito a meta futura: condição suspensiva, sem disponibilidade jurídica |
+MCQ | Em novembro de 2026, Lia assinou contrato que lhe garante um bônus se a empresa atingir determinada meta em 2027. Ao fim de 2026, quanto ao bônus, |
+A | (A) não há disponibilidade econômica nem jurídica. |
+O | (B) há disponibilidade jurídica, pois o contrato já foi assinado. |
+O | (C) há disponibilidade econômica, pois o bônus integra o patrimônio de Lia. |
+O | (D) há disponibilidade financeira, mas não econômica. |
+O | (E) há fato gerador, com pagamento adiado para 2027. |
+I | Você marcou B; gabarito A. Causa: chute. O bônus só nasce se a meta for atingida: é condição suspensiva. Até lá, Lia tem expectativa, não crédito, e não há disponibilidade jurídica. Também não há econômica, porque o patrimônio não aumentou. **(B)** para na assinatura do contrato; ela não basta quando o direito depende de evento futuro e incerto. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1253`. [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] |

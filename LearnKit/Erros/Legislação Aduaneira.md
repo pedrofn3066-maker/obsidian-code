@@ -72,6 +72,7 @@ O | (D) o regime só se extingue com a exportação do próprio produto importad
 O | (E) o regime suspende apenas o Imposto de Importação, sem alcançar o PIS/PASEP-Importação e a COFINS-Importação. |
 I | Você marcou B; gabarito A. Causa: exceção. O REPEX tem prazo próprio: 90 dias, prorrogável uma única vez por igual período, contado do desembaraço de admissão. A B traz a regra geral dos regimes especiais (até 1 ano, prorrogável até 5), que você acertou na R5 e transportou para cá: o regime específico com prazo próprio afasta a regra geral. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
 
+^learnkit-875084896
 T | 15/12 11:19 · receita de exportação é imune à COFINS |
 MCQ | Empresa brasileira exporta máquinas industriais e recebe a respectiva receita. Entre os tributos abaixo, pode incidir sobre a operação |
 A | (B) o IE. |
@@ -81,6 +82,7 @@ O | (D) a COFINS sobre a receita de exportação. |
 O | (E) a CBS. |
 I | Você marcou D; gabarito B. O Brasil evita exportar tributo: na saída, só cabe o IE, feito para regular a exportação. O resto é **imunidade**. **(D)** esquece que as contribuições sociais não incidem sobre receitas de exportação (CF, art. 149, § 2º, I). Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:743`. [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] |
 
+^learnkit-592861435
 T | 15/12 11:19 · fato gerador é o desembaraço; a entrada é do II |
 MCQ | Sobre o IPI vinculado à importação, assinale a afirmativa **correta**. |
 A | (E) Tem como fato gerador o desembaraço aduaneiro. |
@@ -90,6 +92,7 @@ O | (C) Incide também, como exceção, sobre petróleo bruto. |
 O | (D) É cobrado somente na entrega da mercadoria ao importador. |
 I | Você marcou A; gabarito E. Causa: chute. O IPI na importação nasce com o desembaraço aduaneiro, ato que registra a conclusão da conferência. **(A)** traz o fato gerador do **II**, que é a entrada no território aduaneiro. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1518` e `:1536`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
 
+^learnkit-179916531
 T | 15/12 11:19 · a Receita não tem discricionariedade sobre imunidade |
 MCQ | Sobre a imunidade de livros, jornais, periódicos e do papel destinado à sua impressão, é **correto** afirmar que |
 A | (A) alcança componentes eletrônicos destinados exclusivamente a integrar unidade didática com fascículos impressos. |
@@ -99,6 +102,7 @@ O | (D) alcança CDs e suportes semelhantes importados sem gravação. |
 O | (E) dispensa de registro especial o importador do papel. |
 I | Você marcou C; gabarito A. Causa: chute. Imunidade vem da **Constituição**: o Fisco reconhece, não escolhe. Ela alcança o livro eletrônico (SV 57) e os componentes eletrônicos que integram a unidade didática com fascículos. **(C)** troca reconhecimento vinculado por discricionariedade. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1301` e `:1303`. [[P2 - Legislação Aduaneira#II: imunidades e exame de similaridade]] |
 
+^learnkit-824946016
 T | 15/12 11:19 · S.A. aberta é Expressa, sem limite |
 MCQ | Uma sociedade anônima de capital aberto, com ações negociadas em bolsa, quer se habilitar no Siscomex. A modalidade própria para ela é a |
 A | (D) Expressa, sem limite de operações. |
@@ -108,6 +112,7 @@ O | (C) Expressa, com teto de US$ 150 mil por semestre. |
 O | (E) Ilimitada, reservada às companhias abertas e empresas públicas. |
 I | Você marcou B; gabarito D. Primeiro olhe a **forma da empresa**, depois a capacidade financeira. S.A. aberta, subsidiária integral, empresa pública e sociedade de economia mista têm a modalidade Expressa, sem limite. **(B)** aplica a regra da capacidade financeira, que só vale para quem não se enquadra na Expressa. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:128` e `:165`. [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] |
 
+^learnkit-808354078
 T | 15/12 11:19 · a anuência é exigida para o desembaraço, não para o registro da DUIMP |
 MCQ | No Novo Processo de Importação, a anuência do órgão competente, tratada no LPCO, deve estar deferida |
 A | (B) para o desembaraço aduaneiro da mercadoria. |
@@ -117,6 +122,7 @@ O | (D) antes da habilitação do importador. |
 O | (E) apenas depois da entrega da mercadoria ao importador. |
 I | Você marcou A; gabarito B. Causa: chute. No processo novo, licença e despacho correm **em paralelo**: a DUIMP pode ser registrada antes do deferimento do LPCO. A anuência só precisa estar pronta para o desembaraço. **(A)** impõe a ordem licença primeiro, declaração depois. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:78`. [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] |
 
+^learnkit-491336936
 T | 15/12 13:38 · loja franca fica na zona primária, não em porto seco |
 MCQ | Segundo o RA, os recintos destinados à instalação de lojas francas podem ser alfandegados |
 A | (C) na zona primária. |
@@ -126,6 +132,7 @@ O | (D) apenas em portos secos. |
 O | (E) apenas em zonas de processamento de exportação. |
 I | Você marcou D; gabarito C. O recinto alfandegado comum pode ficar nas duas zonas, mas o das lojas francas tem regra própria: zona primária. **(D)** leva a loja franca para o porto seco, que é terminal de carga e bagagem. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:369` e `:384`. [[P2 - Legislação Aduaneira#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]] |
 
+^learnkit-595029812
 T | 15/12 13:38 · o RA não introduz normas primárias |
 MCQ | O Regulamento Aduaneiro (Decreto 6.759/2009) |
 A | (A) é norma infralegal, que consolida e disciplina leis esparsas. |
@@ -135,6 +142,7 @@ O | (D) tem status de lei complementar. |
 O | (E) pode ser substituído por leis estaduais sobre comércio exterior. |
 I | Você marcou B; gabarito A. Causa: chute. O RA é **decreto**: organiza o que as leis já criaram. Norma primária, que inova no direito, vem de lei. **(B)** dá ao decreto a função da lei. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:199`. [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] |
 
+^learnkit-813357668
 T | 15/12 13:38 · descumprir a exportação temporária gera multa, não II |
 MCQ | Uma empresa exportou temporariamente um equipamento nacional e descumpriu o prazo do regime. Depois, o equipamento retornou ao País. Sobre o retorno, é correto afirmar que |
 A | (E) não incide II, mas cabe multa pelo descumprimento. |
@@ -144,6 +152,7 @@ O | (C) não incide II, nem cabe multa. |
 O | (D) incide II, dispensada a multa. |
 I | Você marcou A; gabarito E. A saída temporária **não desnacionaliza** o bem. Ele volta como nacional, e o atraso se pune com multa, não com II. **(A)** trata o descumprimento como se fosse exportação definitiva. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:950`. [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] |
 
+^learnkit-723037264
 T | 15/12 13:38 · base do IE é o preço normal (FOB), não o CIF |
 MCQ | A base de cálculo do Imposto de Exportação é |
 A | (C) o preço normal da mercadoria em livre concorrência no mercado internacional, do qual o preço FOB é indicativo. |
@@ -153,6 +162,7 @@ O | (D) o preço no mercado interno, acrescido de IPI e ICMS. |
 O | (E) o custo de aquisição no mercado interno, sem margem de lucro. |
 I | Você marcou A; gabarito C. O IE mira o preço normal da mercadoria no mercado internacional; o preço **FOB** serve de indicativo. **(A)** usa o CIF, que soma frete e seguro internacionais e lembra o valor aduaneiro, base do II. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1482`. [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] |
 
+^learnkit-325501401
 T | 15/12 13:38 · crédito de II compensa outros tributos da RFB |
 MCQ | Um importador apurou crédito de II, passível de restituição. Ele pode usar esse crédito para compensar |
 A | (D) débitos próprios de quaisquer tributos administrados pela Receita Federal, salvo os devidos no registro da declaração. |
@@ -162,6 +172,7 @@ O | (C) débitos de terceiros administrados pela Receita Federal. |
 O | (E) apenas débitos próprios do mesmo imposto. |
 I | Você marcou E; gabarito D. O crédito circula entre os tributos da Receita: basta o débito ser próprio e de tributo administrado pela RFB. Fica fora o que é devido no registro da declaração. **(E)** restringe ao mesmo imposto, limite que o art. 113 não traz. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1378` e `:1407`. [[P2 - Legislação Aduaneira#II: restituição e compensação]] |
 
+^learnkit-765987699
 T | 15/12 13:47 · no extravio, o II se calcula pela data do lançamento |
 MCQ | A autoridade aduaneira verificou o extravio de mercadoria que constava do manifesto de carga, sem que houvesse declaração de importação. Para efeito de cálculo do II, considera-se ocorrido o fato gerador |
 A | (D) no dia do lançamento do crédito tributário. |
@@ -171,6 +182,7 @@ O | (C) na data em que a mercadoria seria desembaraçada. |
 O | (E) na data do embarque no exterior. |
 I | Você marcou B; gabarito D. Sem declaração, não há registro para servir de data. O RA usa então o ato da autoridade que cobra o imposto: o lançamento. **(B)** usa o manifesto, que só prova que a mercadoria constava como importada. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:862` e `:887` (art. 73, II, "c"). [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] |
 
+^learnkit-788663531
 T | 15/12 13:47 · a entrada no território aduaneiro é o fato gerador do II |
 MCQ | Sobre o II e o IPI na importação, analise as afirmativas a seguir.
 I. O fato gerador do II é a entrada de mercadoria estrangeira no território aduaneiro.
@@ -184,6 +196,7 @@ O | (C) III, apenas. |
 O | (D) I e II, apenas. |
 I | Você marcou C; gabarito E. O II tem dois planos: o **fato gerador** é a entrada no território aduaneiro; o **registro** só fixa a data para o cálculo. **(C)** rejeitou a afirmativa I, que é a cópia do art. 72. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:860` e `:875` (arts. 72, 73, 74, II, e 238). [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] |
 
+^learnkit-274589595
 T | 15/12 13:58 · o piso da base inclui margem de 15% sobre custo mais tributos |
 MCQ | Um exportador declarou preço de venda de R$ 860 por unidade. O custo de produção é de R$ 700, e os tributos incidentes somam R$ 100. Para a base de cálculo do IE, o preço de venda não pode ser inferior a |
 A | (B) R$ 920. |
@@ -193,6 +206,7 @@ O | (D) R$ 800. |
 O | (E) R$ 905. |
 I | Você marcou D; gabarito B. Causa: chute. O piso impede exportar por preço artificialmente baixo. Soma-se custo e tributos (700 + 100 = 800) e aplica-se a margem de 15% **sobre a soma**: 800 × 1,15 = R$ 920. **(D)** parou em R$ 800, sem a margem. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1486` (art. 214, § 2º). [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] |
 
+^learnkit-673415792
 T | 15/12 14:12 · o crédito não paga tributo devido no registro da declaração |
 MCQ | A importadora Gama apurou crédito de II passível de restituição e quer aproveitá-lo por compensação. Ela pode usar o crédito para quitar |
 A | (C) o IRPJ que ela própria deve, administrado pela Receita Federal. |
@@ -202,6 +216,7 @@ O | (D) o ICMS que ela própria deve sobre a importação. |
 O | (E) apenas o II que ela própria deve, lançado de ofício. |
 I | Você marcou A; gabarito C. Causa: chute. O crédito serve para débito próprio de qualquer tributo administrado pela RFB, e o IRPJ é um deles. **(A)** cai na exceção: o que é devido no registro da declaração não pode ser compensado. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1378`, `:1407` e `:1409` (art. 113, § 1º). [[P2 - Legislação Aduaneira#II: restituição e compensação]] |
 
+^learnkit-389009117
 T | 15/12 14:27 · o II entra na base do IPI |
 MCQ | Uma empresa importou mercadoria industrializada com valor aduaneiro de R$ 100.000. Na data do registro da declaração para consumo, as alíquotas eram de 20% para o II e de 10% para o IPI. Na data do desembaraço, passaram a ser de 25% para o II e de 5% para o IPI. Desconsiderando encargos cambiais, os valores devidos de II e de IPI são, respectivamente, |
 A | (B) R$ 20.000 e R$ 6.000. |
@@ -211,6 +226,7 @@ O | (D) R$ 25.000 e R$ 6.250. |
 O | (E) R$ 25.000 e R$ 12.500. |
 I | Você marcou A; gabarito B. O IPI incide sobre o valor aduaneiro mais o II. II: 100.000 × 20% = 20.000. IPI: (100.000 + 20.000) × 5% = R$ 6.000. **(A)** escolheu as alíquotas certas, mas calculou o IPI só sobre o valor aduaneiro. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1523` e `:1550` (art. 239); alíquotas: `:866` e `:1518`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
 
+^learnkit-568204411
 T | 16/12 10:01 · o próprio II entra na base do IPI |
 MCQ | Uma importação tem valor aduaneiro de R$ 200.000, II de 10%, encargos cambiais de R$ 4.000 pagos pelo importador e IPI de 10%. O IPI devido no desembaraço é de |
 A | (E) R$ 22.400. |
@@ -220,6 +236,7 @@ O | (C) R$ 20.400. |
 O | (D) R$ 22.000. |
 I | Você marcou C; gabarito E. Causa: chute. A base do IPI é uma soma de três parcelas: valor aduaneiro + II + encargos cambiais. São 200.000 + 20.000 + 4.000 = 224.000; com 10%, R$ 22.400. **(C)** somou os encargos e deixou o II de fora: 204.000 × 10%. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1550`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
 
+^learnkit-692104577
 T | 16/12 10:01 · receita de exportação é imune à COFINS; só o IE pode incidir |
 MCQ | Uma indústria exporta diretamente máquinas de sua fabricação. Quanto aos tributos sobre essa operação e a receita dela, é correto afirmar que |
 A | (B) o IE pode incidir, e a COFINS não. |

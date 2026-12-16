@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "P3"
 situacao: acertou depois
-volta_em: 2026-12-14
+volta_em: 2026-12-18
 erros_heading: 1
 ---
 # H-O assume tecnologia idêntica e ignora escala

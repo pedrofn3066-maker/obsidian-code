@@ -19,7 +19,7 @@ causa: "desatenção"
 nivel: "iniciante"
 lote: "P1"
 situacao: acertou depois
-volta_em: 2026-12-17
+volta_em: 2026-12-20
 erros_heading: 1
 ---
 # IR fica fora da noventena: lei de outubro vale em 1º de janeiro

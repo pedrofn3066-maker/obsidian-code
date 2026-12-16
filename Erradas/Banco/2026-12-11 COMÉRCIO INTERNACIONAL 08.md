@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P4"
 situacao: ainda errando
-volta_em: 2026-12-12
+volta_em: 2026-12-17
 erros_heading: 3
 ---
 # Da Balança Comercial é de Hume; Smith é Riqueza das Nações

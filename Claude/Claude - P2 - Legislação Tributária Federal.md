@@ -8,6 +8,68 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 16/12
+
+> [!question]- 16/12/2026 · P2 - Legislação Tributária Federal · a CF não fixa percentual para o confisco (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> A CF veda o efeito de confisco e para aí: ==não há percentual==. O STF olha a totalidade da carga, num período, perante a mesma pessoa política. Alternativa com 50% está errada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IR: vedação ao confisco (CF, art. 150, IV)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:1168`
+
+> [!question]- 16/12/2026 · P2 - Legislação Tributária Federal · na locação, só a primeira saída paga IPI (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Na locação, a ==primeira saída== é fato gerador do IPI. Da segunda em diante, não há IPI, salvo nova industrialização. O art. 38 lista o que está fora do imposto: ali aparecem as saídas subsequentes, não a primeira.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Saída | IPI |
+> > | --- | --- |
+> > | 1ª locação (X) | fato gerador |
+> > | 2ª locação (Y), sem nova industrialização | não é fato gerador |
+> > | 2ª locação, depois de nova industrialização | fato gerador |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:963`
+
+> [!question]- 16/12/2026 · P2 - Legislação Tributária Federal · encomendante de bebidas do Capítulo 22 é equiparado por lei, não por opção (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Encomendou bebida do Capítulo 22? É equiparado a industrial ==por lei==, sem precisar remeter insumos e com marca de qualquer um. Opção é outra regra: comerciante de bens de produção e certas cooperativas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Encomendante | Precisa remeter insumos? | Equiparação |
+> > | --- | --- | --- |
+> > | produto em geral | sim | pela lei |
+> > | bebida do Capítulo 22 | não | pela lei |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:605`
+
+> [!question]- 16/12/2026 · P2 - Legislação Tributária Federal · aumento de maio cobrado em setembro respeita a noventena; exportação é imune (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Aumento de IPI: ==não espera o ano seguinte, mas espera 90 dias==. Lei de maio com cobrança em setembro está certa. Já a tributação da exportação é sempre inválida, porque a CF dá ==imunidade== ao produto destinado ao exterior.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Imposto | Espera o ano seguinte? | Espera 90 dias? |
+> > | --- | --- | --- |
+> > | IPI | não | sim |
+> > | IR | sim | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: anterioridade e noventena]] — `MATERIAS/P2 - Legislação Tributária Federal.md:103` · `MATERIAS/P2 - Legislação Tributária Federal.md:202`
+
+> [!question]- 16/12/2026 · P2 - Legislação Tributária Federal · bônus sujeito a meta futura: condição suspensiva, sem disponibilidade jurídica (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Bônus que depende de meta futura está sob ==condição suspensiva==: o direito ainda não nasceu e não há disponibilidade jurídica nem econômica. Na condição ==resolutória== é o contrário: o direito já existe e se desfaz se o evento ocorrer.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Condição | O direito | Disponibilidade jurídica |
+> > | --- | --- | --- |
+> > | suspensiva | só nasce quando o evento ocorre | não há, até o evento |
+> > | resolutória | nasce já e se desfaz se o evento ocorrer | há desde logo |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:1253`
+
 ### 14/12
 
 > [!question]- 14/12/2026 · P2 - Legislação Tributária Federal · formulador da CIDE é só PJ; BP na NBC TSP 11 pronto em até 6 meses (análise enxuta do lote R4 da /revisao)

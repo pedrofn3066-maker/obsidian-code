@@ -30,6 +30,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/12
+
+> [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 16/12 14:20 · Auditoria · Treino de Auditoria Fiscal: recomposição do caixa pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — omissão mínima é o maior saldo credor, não a soma
+> > Na recomposição do Caixa de uma empresa, o auditor fiscal apurou os seguintes saldos: dia 5, credor de R$ 4.000; dia 12, devedor de R$ 1.000; dia 20, credor de R$ 9.000. A receita omitida no período corresponde, no mínimo, a
+> >
+> > (A) R$ 4.000.
+> > (B) R$ 5.000.
+> > (C) R$ 12.000.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 13.000.</mark>
+> > (E) <mark style="background:#affad1">R$ 9.000.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A receita omitida é, no mínimo, o ==maior saldo credor do período==: <span class="g-num">R$ 9.000</span>. O saldo é acumulado: o do dia 20 já carrega tudo o que aconteceu antes, inclusive o buraco do dia 5.
+> > > **(D)** somou 4.000 + 9.000 e contou o mesmo buraco duas vezes.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dia | Saldo no livro | Com entrada omitida de 9.000 |
+> > > | --- | --- | --- |
+> > > | 5 | −4.000 | 5.000 |
+> > > | 12 | 1.000 | 10.000 |
+> > > | 20 | −9.000 | 0 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Saldo não é movimento do dia: saldos de dias diferentes não se somam.
+> >
+> > > [!tip] 💡 Macete
+> > > Saldo é foto, não filme: fique com a pior foto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:3322`
+
 ### 13/12
 
 > [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)

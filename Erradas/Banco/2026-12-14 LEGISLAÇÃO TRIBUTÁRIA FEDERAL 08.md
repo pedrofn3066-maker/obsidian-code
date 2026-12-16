@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-15
+situacao: acertou depois
+volta_em: 2026-12-18
 erros_heading: 2
 ---
 # comercial exportadora que não exporta: FG retroage à data da nota do industrial

@@ -101,7 +101,7 @@ status: esqueleto
 - [ ] status [dom:: 0] [peso:: 2]
 
 - O IPI é <mark>exceção à anterioridade do exercício</mark> (CF, art. 150, III, "b", e § 1º): a instituição ou majoração pode ser cobrada no mesmo exercício da publicação da lei, ou do decreto, no caso de majoração de alíquota (p. 7).
-- Mas <mark>respeita a noventena</mark> (anterioridade nonagesimal, desde a EC 42/2003): nada se cobra antes de 90 dias da data da lei ou do decreto (p. 8).
+- Mas <mark>respeita a noventena</mark> (anterioridade nonagesimal, desde a EC 42/2003): <mark style="background:rgba(255,0,0,0.25)">nada se cobra antes de 90 dias</mark> da data da lei ou do decreto (p. 8).
 
 | IPI | Regra |
 | --- | --- |
@@ -594,7 +594,7 @@ status: esqueleto
 ### IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- O equiparado <mark>não industrializa e mesmo assim é contribuinte</mark> (se industrializasse, seria industrial), com todas as obrigações principais e acessórias. O CTN dá base: contribuinte do IPI é "o industrial ou quem a ele a lei equiparar". A equiparação vem **da lei** (obrigatória, arts. 9º e 10) ou **de opção** (art. 11) (p. 8–9).
+- O equiparado <mark>não industrializa e mesmo assim é contribuinte</mark> (se industrializasse, seria industrial), com todas as obrigações principais e acessórias. O CTN dá base: contribuinte do IPI é "o industrial ou quem a ele a lei equiparar". A equiparação vem **da lei** (<mark style="background:rgba(255,0,0,0.25)">obrigatória, arts. 9º e 10</mark>) ou **de opção** (art. 11) (p. 8–9).
 - **Importador que dá saída aos produtos (I)** e **filial que recebe direto da repartição aduaneira (II)**: a filial da mesma firma, <mark>ainda que varejista</mark>, que recebe para comercialização os produtos importados por outro estabelecimento **diretamente da repartição que os liberou**, é equiparada quanto à saída (p. 9–10).
 - **Importação por encomenda ou por conta e ordem (IX):** o atacadista ou varejista que adquire produto estrangeiro importado por encomenda ou por sua conta e ordem, por meio de PJ importadora, é equiparado. Há **três fatos geradores**: desembaraço, saída do importador e saída do comerciante (p. 10).
   - **Presume-se por conta e ordem** (§ 2º) a operação feita com **recursos do terceiro** ou em desacordo com os requisitos da RFB.
@@ -980,7 +980,7 @@ status: esqueleto
 >
 > e) por quaisquer outros fatores alheios à vontade do exportador;
 >
-> II - as saídas de produtos subsequentes à primeira:
+> II - <mark style="background:rgba(255,0,0,0.25)">as saídas de produtos subsequentes à primeira</mark>:
 >
 > a) nos casos de locação ou arrendamento, salvo se o produto tiver sido submetido a nova industrialização; ou
 >
@@ -1165,7 +1165,7 @@ status: esqueleto
 - [ ] status [dom:: 0] [peso:: 2]
 
 - O que a CF veda é a tributação **com efeito de confisco**: carga tão pesada que pareça punição ou que tire o mínimo necessário à sobrevivência. Confisco propriamente dito é pena (perdimento, CF, art. 5º, XLVI, b), e tributo não é sanção de ato ilícito (CTN, art. 3º) (p. 6).
-- "Efeito confiscatório" é **conceito indeterminado**: a CF não fixa limite (p. 7).
+- "Efeito confiscatório" é **conceito indeterminado**: <mark style="background:rgba(255,0,0,0.25)">a CF não fixa limite</mark> (p. 7).
 - **STF:** afere-se pela <mark>totalidade da carga tributária</mark> do contribuinte, num período, <mark><mark style="background:rgba(255,0,0,0.25)">perante a mesma pessoa política</mark></mark>. Para o IR: todo o ônus que o contribuinte suporta **perante a União** (p. 7).
 - <mark style="background:rgba(255,0,0,0.25)">⚠️ Não se somam tributos de entes diferentes, nem se olha o IR isolado</mark> (p. 7).
 
@@ -1250,7 +1250,7 @@ status: esqueleto
 
 - O CTN diz "econômica **ou** jurídica": são coisas distintas e **qualquer uma** basta para o FG (p. 16).
 - **Econômica:** obtém-se dinheiro ou bens nele conversíveis (pode-se tomar, usar e alienar) (p. 16).
-- **Jurídica:** tem-se **direito a um crédito**, com uso ou proveito garantido por lei ou contrato, **sem recebê-lo fisicamente**. <mark style="background:rgba(255,0,0,0.25)">⚠️ Não há disponibilidade jurídica se o direito depende de condição suspensiva</mark> (p. 16).
+- **Jurídica:** tem-se **direito a um crédito**, com uso ou proveito garantido por lei ou contrato, **<mark style="background:rgba(255,0,0,0.25)">sem recebê-lo fisicamente</mark>**. <mark style="background:rgba(255,0,0,0.25)">⚠️ Não há disponibilidade jurídica se o direito depende de condição suspensiva</mark> (p. 16).
 - **Financeira:** a imediata "utilidade" da renda (dinheiro em mãos ou na conta). Para o **STJ**, <mark>não se confunde com a econômica</mark>, e <mark>não é necessária</mark> para o FG: <mark style="background:rgba(255,0,0,0.25)">basta o acréscimo patrimonial (disponibilidade econômica)</mark>. Caso: lucro de controlada ou coligada no exterior aumenta proporcionalmente o patrimônio da controladora no Brasil (p. 16–17).
 - A financeira está contida na econômica, que é mais ampla (p. 17).
 

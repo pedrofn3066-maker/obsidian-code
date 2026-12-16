@@ -372,6 +372,7 @@ O | (D) o passivo aumenta e o PL diminui. |
 O | (E) nada muda no balanço. |
 I | Você marcou B; gabarito A. Causa: desatenção. Pela competência, só 1 dos 3 anos é despesa de X1; os outros 2 anos são despesa paga antecipadamente, um **ativo**. Corrigir tira despesa do resultado (o lucro sobe, então o **PL** aumenta) e cria o ativo. Nenhum passivo aparece: o aluguel já foi pago. **(B)** inventa um passivo onde só houve pagamento. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1198`. [[P2 - Contabilidade Avançada e de Custos#1. Ajustes de Encerramento por Competência (*Pro Rata Tempore*)]] |
 
+^learnkit-193803595
 T | 15/12 10:00 · taxa de mercado prevalece sobre a contratual favorecida |
 MCQ | Uma companhia vendeu mercadorias para recebimento em 24 meses, cobrando de um cliente especial 0,5% ao mês. Na data da venda, a taxa de mercado para operação equivalente era de 1,0% ao mês; um ano depois, passou a 1,3%. Não houve renegociação. No ajuste a valor presente do recebível, a companhia deve usar a taxa de |
 A | (E) 1,0%, apurada antes dos tributos sobre os lucros e mantida até a liquidação. |

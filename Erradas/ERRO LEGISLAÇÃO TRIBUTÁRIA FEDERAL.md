@@ -18,6 +18,162 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 16/12
+
+> [!calendar]- 📅 16/12/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 16/12 10:51 · Legislação Tributária Federal · Treino de IR: vedação ao confisco pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — a CF não fixa percentual para o confisco
+> > Acerca da vedação constitucional ao tributo com efeito de confisco, é correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a Constituição fixa em 50% da renda o limite da tributação.</mark>
+> > (B) a pena de perdimento de bens é proibida, por ter efeito de confisco.
+> > (C) a vedação alcança as multas, mas não os impostos.
+> > (D) o limite da carga tributária é definido pelo CTN.
+> > (E) <mark style="background:#affad1">a Constituição não traz limite numérico, por se tratar de conceito indeterminado.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A CF proíbe o ==efeito de confisco==, mas <span class="g-cond">não diz a partir de quanto</span> ele existe: é ==conceito indeterminado==. Quem avalia é o Judiciário, pela carga total perante a mesma pessoa política.
+> > > **(A)** inventa um percentual que a Constituição não traz.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Número redondo em limite constitucional que a nota não registra costuma ser distrator.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 150, IV
+> > > utilizar tributo com efeito de confisco;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IR: vedação ao confisco (CF, art. 150, IV)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1168`
+>
+> > [!question]- 16/12 10:51 · Legislação Tributária Federal · Treino de IPI: hipóteses que não constituem fato gerador pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — na locação, só a primeira saída paga IPI
+> > A Fábrica Beta produz impressoras e as aluga. Uma delas foi locada ao cliente X, voltou à fábrica e, sem passar por nova industrialização, foi locada ao cliente Y. Há fato gerador do IPI
+> >
+> > (A) em nenhuma das saídas, por não haver venda.
+> > (B) nas duas saídas, por ser irrelevante o título jurídico.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">apenas na saída para o cliente Y.</mark>
+> > (D) <mark style="background:#affad1">apenas na saída para o cliente X.</mark>
+> > (E) na saída para o cliente X, se o contrato previr opção de compra.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O IPI alcança a ==primeira saída== do produto industrializado, mesmo que seja só para alugar. As <span class="g-cond">saídas seguintes</span> não pagam, salvo <span class="g-cond">nova industrialização</span>.
+> > > **(C)** inverte: Y é a segunda locação, justamente a que fica fora.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Saída | IPI |
+> > > | --- | --- |
+> > > | 1ª locação (X) | fato gerador |
+> > > | 2ª locação (Y), sem nova industrialização | não é fato gerador |
+> > > | 2ª locação, depois de nova industrialização | fato gerador |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Marcou com certeza: ilusão de saber. O art. 38 lista o que **não** é fato gerador; ler a lista ao contrário troca a primeira pela segunda saída.
+> >
+> > > [!tip] 💡 Macete
+> > > O IPI cobra a estreia; a reprise é livre.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 38, II, a
+> > > Não constituem fato gerador: [...] II - as saídas de produtos subsequentes à primeira: a) nos casos de locação ou arrendamento, salvo se o produto tiver sido submetido a nova industrialização;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:963`
+>
+> > [!question]- 16/12 10:51 · Legislação Tributária Federal · Treino de IPI: equiparados por lei pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — encomendante de bebidas do Capítulo 22 é equiparado por lei, não por opção
+> > Uma empresa comercial encomenda a uma indústria a fabricação de aguardente, produto do Capítulo 22 da TIPI. A encomendante não remete insumos, e a bebida leva a marca da própria indústria. Quanto ao IPI, a encomendante
+> >
+> > (A) não é equiparada a industrial, pois a marca não é sua.
+> > (B) não é equiparada a industrial, pois não remeteu insumos.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">só será equiparada a industrial se fizer a opção.</mark>
+> > (D) é apenas responsável solidária pelo imposto da indústria.
+> > (E) <mark style="background:#affad1">é equiparada a estabelecimento industrial.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Quem encomenda bebida do Capítulo 22 é ==equiparado pela própria lei==. Não importa se remeteu insumos nem de quem é a marca.
+> > > **(C)** traz a regra da equiparação <span class="g-cond">por opção</span>, que vale para outros casos, como o comerciante de bens de produção e certas cooperativas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Encomendante | Precisa remeter insumos? | Equiparação |
+> > > | --- | --- | --- |
+> > > | produto em geral | sim | pela lei |
+> > > | bebida do Capítulo 22 | não | pela lei |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: mesmo conceito errado em 09/12.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 9º, V
+> > > os estabelecimentos comerciais de produtos do Capítulo 22 da TIPI, cuja industrialização tenha sido encomendada a estabelecimento industrial, sob marca ou nome de fantasia de propriedade do encomendante, de terceiro ou do próprio executor da encomenda
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:605`
+>
+> > [!question]- 16/12 10:51 · Legislação Tributária Federal · Treino de IPI: noventena e imunidade na exportação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — aumento de maio cobrado em setembro respeita a noventena; exportação é imune
+> > Lei de 5/5/2022 aumentou a alíquota do IPI a partir de setembro de 2022 e previu a incidência do imposto também sobre produtos industrializados destinados ao exterior. Uma indústria impugnou a lei. A impugnação
+> >
+> > (A) <mark style="background:#affad1">procede apenas quanto à incidência sobre as exportações.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">procede apenas quanto à data de início da cobrança.</mark>
+> > (C) procede quanto à data de início da cobrança e às exportações.
+> > (D) não procede, pois a lei pode tributar as exportações.
+> > (E) procede quanto ao aumento, que só poderia vir por decreto.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Teste os dois pontos em separado. **Data:** o IPI não espera o ano seguinte, só <span class="g-prazo">90 dias</span>; de 5/5 a setembro já passaram, então está correta. **Exportação:** produto destinado ao exterior é ==imune==, e a lei não pode tributá-lo.
+> > > **(B)** inverte os dois: derruba a data, que é válida, e aceita a tributação da exportação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Imposto | Espera o ano seguinte? | Espera 90 dias? |
+> > > | --- | --- | --- |
+> > > | IPI | não | sim |
+> > > | IR | sim | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > IPI e IR são espelhos: cada um escapa de uma das anterioridades.
+> >
+> > > [!tip] 💡 Macete
+> > > IPI conta 90 dias; IR vira o ano.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: anterioridade e noventena]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:103` · `MATERIAS/P2 - Legislação Tributária Federal.md:202`
+>
+> > [!question]- 16/12 11:13 · Legislação Tributária Federal · Treino de IR: disponibilidade econômica × jurídica × financeira pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — bônus sujeito a meta futura: condição suspensiva, sem disponibilidade jurídica
+> > Em novembro de 2026, Lia assinou contrato que lhe garante um bônus se a empresa atingir determinada meta em 2027. Ao fim de 2026, quanto ao bônus,
+> >
+> > (A) <mark style="background:#affad1">não há disponibilidade econômica nem jurídica.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">há disponibilidade jurídica, pois o contrato já foi assinado.</mark>
+> > (C) há disponibilidade econômica, pois o bônus integra o patrimônio de Lia.
+> > (D) há disponibilidade financeira, mas não econômica.
+> > (E) há fato gerador, com pagamento adiado para 2027.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O bônus só nasce <span class="g-cond">se a meta for atingida</span>: é ==condição suspensiva==. Até lá, Lia tem expectativa, não crédito, e ==não há disponibilidade jurídica==. Também não há econômica, porque o patrimônio não aumentou.
+> > > **(B)** para na assinatura do contrato; ela não basta quando o direito depende de evento futuro e incerto.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Condição | O direito | Disponibilidade jurídica |
+> > > | --- | --- | --- |
+> > > | suspensiva | só nasce quando o evento ocorre | não há, até o evento |
+> > > | resolutória | nasce já e se desfaz se o evento ocorrer | há desde logo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contrato assinado não é o mesmo que direito adquirido ao crédito: procure o 'se'.
+> >
+> > > [!tip] 💡 Macete
+> > > Suspensiva segura o direito; resolutória solta e depois puxa de volta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1253`
+
 ### 14/12
 
 > [!calendar]- 📅 14/12/2026 (13 dúvidas · clique para expandir)

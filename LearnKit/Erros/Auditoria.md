@@ -51,42 +51,11 @@ O | (C) I e III, somente. |
 O | (D) II e III, somente. |
 I | Você marcou B; gabarito E. Os três itens são exemplos literais da lista da NBC TA 265, A7: incapacidade da administração de supervisionar as demonstrações; distorção detectada pelo auditor que o controle interno não preveniu nem corrigiu; e reapresentação de demonstrações anteriores para corrigir distorção relevante por erro ou fraude. Deficiência significativa depende da **probabilidade** e da **magnitude** possível da distorção, não só de ela ter ocorrido: pode existir mesmo sem distorção identificada (A5). Fonte: comentário do TEC (NBC TA 265, A5 e A7) · cofre `MATERIAS/P1 - Auditoria.md:738`. |
 
-^learnkit-265719238
-T | 15/11 17:52 · saldo credor de caixa: entrada de venda omitida |
-MCQ | Ao auditar uma empresa comercial, o fiscal constata saldo credor na conta Caixa. Um evento capaz de explicar essa situação é a |
-A | (C) venda de mercadorias em dinheiro, sem o registro dos valores recebidos na conta Caixa. |
-O | (A) ausência de lançamento da depreciação das máquinas da empresa. |
-O | (B) compra à vista de um veículo, sem registro da entrada do bem nem da saída do dinheiro. |
-O | (D) omissão do lançamento das tarifas bancárias debitadas em conta corrente. |
-O | (E) venda a prazo registrada normalmente em Clientes e em Receita de Vendas. |
-I | Você marcou B; gabarito C. Caixa é conta do Ativo: o saldo normal é devedor ou zero. Ele fica credor quando a escrita registra saídas maiores que as entradas, e isso acontece quando a empresa esconde entradas (venda recebida em dinheiro e não escriturada) e continua lançando os pagamentos. Daí a presunção de omissão de receita. A (B) faz o contrário: a saída de dinheiro não foi lançada, então o Caixa contábil fica maior do que o real (superavaliado), nunca credor. Fonte: MATERIAS/P1 - Auditoria.md:903; caderno Questoes/Cadernos/Auditoria/2026-11-10 C07 AUD (Ninja - FCC) - Guruja.md:701 Q8 (FCC SEFAZ-AP 2022, gab. C). [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] |
-
-^learnkit-787026334
-T | 16/11 11:53 · saldo credor vem de venda recebida e não escriturada |
-MCQ | Na fiscalização, a escrituração com **saldo credor de caixa** é, tipicamente, consequência de: |
-A | (B) recebimento de venda não escriturado, para não pagar imposto. |
-O | (A) compra de mercadorias não registrada. |
-O | (C) aumento de capital integralizado em dinheiro. |
-O | (D) pagamento a fornecedor não contabilizado. |
-O | (E) estoque superavaliado na contagem física. |
-I | Você marcou D; gabarito B. O caixa fica credor (negativo) quando faltam entradas registradas: a empresa recebe da venda e não escritura a receita, mas continua lançando os pagamentos. Por isso é presunção legal de omissão de receitas. **(D)**, pagamento não contabilizado, faz o contrário: deixa o caixa contábil maior que o real, não credor. Fonte: `MATERIAS/P1 - Auditoria.md:906` e `:929`. [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] |
-
-^learnkit-867060557
-T | 19/11 19:22 · empréstimo simulado é passivo fictício, sem ativo oculto |
-MCQ | Uma empresa escritura um empréstimo bancário que nunca existiu para justificar entradas de dinheiro sem origem. Na auditoria, o efeito no balanço é |
-A | (D) passivo fictício e caixa superavaliado. |
-O | (A) passivo oculto e caixa subavaliado. |
-O | (B) ativo fictício e passivo subavaliado. |
-O | (C) passivo oculto e caixa superavaliado. |
-O | (E) ativo oculto e passivo fictício. |
-I | Você marcou E; gabarito D. Duas perguntas separam os casos: *está registrado?* e *existe?*. O empréstimo está registrado e não existe, então é passivo fictício. A contrapartida é um débito em Caixa por uma entrada que não houve, e por isso o Caixa fica superavaliado (foi o caso III da SEFAZ-SP 2025 Q73). **(E)** acerta o passivo, mas inventa um ativo oculto: oculto é o que existe e não foi registrado, e aqui nenhum ativo ficou fora dos livros. A redação do enunciado ("entradas de dinheiro sem origem") ficou ambígua quanto a o dinheiro ter entrado ou não. Na prova, empréstimo simulado = entrada de caixa fictícia. Fonte: `MATERIAS/P1 - Auditoria.md:907-912` e lupa `:989-995` · SEFAZ-SP 2025 Básicos Q73 (caso III) · `Erradas/ERRO AUDITORIA.md:1603`. [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] |
-
-^learnkit-884597329
-T | 03/12 14:56 · saldo credor de caixa e reconstituição |
-MCQ | Sobre o saldo credor de caixa como presunção legal de omissão de receitas, assinale a alternativa incorreta. |
-A | (B) A omissão do registro contábil de pagamentos a fornecedores feitos em dinheiro é causa típica de saldo credor de caixa, por reduzir indevidamente o saldo devedor da conta. |
-O | (A) Em condições normais, a conta Caixa não pode apresentar saldo credor, sendo o caso clássico a receita de vendas à vista não escriturada para evitar tributação. |
-O | (C) Na reconstituição do saldo da conta Caixa, excluem-se os valores de cheques que, embora destinados a suprir a conta, foram compensados por depósitos bancários. |
-O | (D) Se, após a reconstituição do saldo da conta Caixa, ainda resultar saldo credor, presume-se que o valor tem origem em receitas omitidas e não tributadas. |
-O | (E) A manutenção de passivo fictício e a existência de ativo oculto podem decorrer de um saldo credor de caixa que a empresa tenta evitar ou encobrir. |
-I | Você marcou C; gabarito B. O saldo credor de caixa decorre da omissão de recebimentos (vendas à vista não escrituradas), enquanto os pagamentos continuam sendo lançados. Omitir o registro de pagamentos a fornecedores deixa de creditar o Caixa, mantendo o saldo devedor/superavaliado — nunca credor (por isso a B é a incorreta). A C está correta: na reconstituição do Caixa, excluem-se valores de cheques destinados a suprir a conta que foram compensados por depósitos bancários. Fonte: MATERIAS/P1 - Auditoria.md:909,932,940. [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] |
+T | 16/12 14:20 · omissão mínima é o maior saldo credor, não a soma |
+MCQ | Na recomposição do Caixa de uma empresa, o auditor fiscal apurou os seguintes saldos: dia 5, credor de R$ 4.000; dia 12, devedor de R$ 1.000; dia 20, credor de R$ 9.000. A receita omitida no período corresponde, no mínimo, a |
+A | (E) R$ 9.000. |
+O | (A) R$ 4.000. |
+O | (B) R$ 5.000. |
+O | (C) R$ 12.000. |
+O | (D) R$ 13.000. |
+I | Você marcou D; gabarito E. Causa: chute. A receita omitida é, no mínimo, o maior saldo credor do período: R$ 9.000. O saldo é acumulado: o do dia 20 já carrega tudo o que aconteceu antes, inclusive o buraco do dia 5. **(D)** somou 4.000 + 9.000 e contou o mesmo buraco duas vezes. Fonte: `MATERIAS/P1 - Auditoria.md:3322`. [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] |
