@@ -21,3 +21,4 @@ Todo post sai em duas versões, para alternar no Instagram. A mesma função usa
 - Gerar as duas versões: `python3 "Detalhes/Divulgação/gerar-story.py"`.
 - Post do feed: 1080×1350, em carrossel. Foto 1 = capa (cristal, título curto, data, nada mais); foto 2 em diante = conteúdo, na mesma cor da capa.
 - Só a capa, nas duas cores: `python3 "Detalhes/Divulgação/gerar-story.py" "Título" "18 de dezembro"`.
+- "O que estudei hoje", com os números do Diario do dia (rodar ao fechar o dia): `python3 "Detalhes/Divulgação/gerar-story.py" --hoje`.

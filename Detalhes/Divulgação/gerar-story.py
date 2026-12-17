@@ -1,8 +1,9 @@
 """Gera os stories (plano do dia e revisão de ontem) nas duas versões da marca Nexus (claro e escuro), em PNG 1080x1920.
 Uso: python3 gerar-story.py                                  stories, capas e segunda foto do feed (1080x1350)
      python3 gerar-story.py "Questão que errei" "18 de dezembro"   só a capa, nas duas cores
+     python3 gerar-story.py --hoje [AAAA-MM-DD]                    "O que estudei hoje": lê Questoes/Diario e Erradas/Banco do dia
 (precisa do Chrome e do Pillow). Cores em PAL; textos no fim do laço."""
-import os,subprocess,sys,tempfile,pathlib
+import datetime,html,os,re,subprocess,sys,tempfile,pathlib
 from PIL import Image
 d=pathlib.Path(__file__).resolve().parent; os.chdir(d); S=pathlib.Path(tempfile.mkdtemp())
 Image.open('marca/nexus-claro.jpg').crop((340,600,1660,1175)).convert('RGB').point([min(255,int(i*255/k)) for k in (241,240,235) for i in range(256)]).save('marca/cristal-claro.jpg',quality=95)
@@ -75,6 +76,49 @@ def capa(titulo,linha):
 def feed(h,nome):
     f=d/'.feed.html'
     f.write_text(h.replace('</style>',FEED+'</style>')); shot(f.name,nome+'.png',1080,1350); f.unlink()
+HOJE='''
+.ns{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:16px;margin-top:20px}
+.n{background:var(--card);border:2px solid var(--linha);border-radius:22px;padding:20px 24px;font-size:26px;color:var(--mudo)}
+.n b{display:block;font-family:ui-serif,"New York",Charter,serif;font-weight:500;font-size:64px;line-height:1.1;color:var(--texto)}.n:first-child b{color:var(--acao)}
+h3{font-size:26px;font-weight:600;color:var(--mudo);margin:28px 0 10px}
+.ms{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}.ms div{display:flex;justify-content:space-between;font-size:28px;line-height:47px;border-bottom:2px solid var(--linha);white-space:nowrap}.ms span{color:var(--mudo)}
+.es p{border-left:6px solid var(--ouro);padding:2px 0 2px 22px;margin-top:16px;font-family:ui-serif,"New York",Charter,serif;font-size:32px;line-height:1.25}
+.es small{display:block;font-family:"Helvetica Neue",sans-serif;font-size:23px;color:var(--mudo);margin-bottom:3px}'''
+NOMES={'CASP':'Contabilidade Pública','Contabilidade Avançada e de Custos':'Cont. Avançada e Custos','Legislação Tributária Federal':'Leg. Tributária Federal','Macro Economia':'Macroeconomia','Micro e Finanças Públicas':'Microeconomia','Administração e Governança Pública':'Administração Pública','Tecnologia da Informação':'TI'}
+def hoje(dia):
+    cofre=d.parent.parent; mat={}; ac=0; tempo=0; sem_tempo=False
+    campo=lambda t,k:(m.group(1).strip().strip('"') if (m:=re.search(rf'^{k}:[ \t]*(.*)$',t,re.M)) else '')
+    for a in sorted((cofre/'Questoes/Diario').glob(f'{dia}*.md')):
+        x=a.read_text(); q=int(campo(x,'total') or 0)
+        m=campo(x,'materia'); m='Fluência de Dados' if m.startswith('Fluência') else NOMES.get(m,m)
+        mat[m]=mat.get(m,0)+q; ac+=int(campo(x,'acertos') or 0)
+        if campo(x,'tempo_min'): tempo+=int(campo(x,'tempo_min'))
+        else: sem_tempo=True
+    if not mat: sys.exit(f'Nada no Diario em {dia}.')
+    erros={}
+    for a in sorted((cofre/'Erradas/Banco').glob(f'{dia}*.md')):
+        x=a.read_text(); m=re.sub(r'^P\d - ','',campo(x,'nota')) or campo(x,'materia'); m=NOMES.get(m,m)
+        if campo(x,'situacao')!='dominado': erros.setdefault(m,campo(x,'tema'))
+    erros=sorted(erros.items(),key=lambda e:len(e[1]))[:3]
+    tot=sum(mat.values()); ms=sorted(mat.items(),key=lambda e:(-e[1],e[0])); resto=len(ms)-14
+    horas=f'{tempo//60}h{tempo%60:02d}' if tempo>=60 else tempo
+    ns=[(tot,'questões'),(ac,'acertos'),(len(mat),'matérias')]+([] if sem_tempo else [(horas,'de treino' if tempo>=60 else 'minutos')])
+    dt=datetime.date.fromisoformat(dia)
+    sem=['Segunda','Terça','Quarta','Quinta','Sexta','Sábado','Domingo'][dt.weekday()]
+    mes='janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()[dt.month-1]
+    capa('O que estudei hoje',f'{dt.day} de {mes}'); e=html.escape
+    corpo=(f'<div class="l"><span class="dia">{sem}, {dt:%d/%m}</span></div><div class="ns">'+''.join(f'<div class="n"><b>{a}</b>{b}</div>' for a,b in ns)+'</div>'
+        '<h3>Questões por matéria</h3><div class="ms">'+''.join(f'<div>{e(a)}<span>{b}</span></div>' for a,b in ms[:14])+'</div>'
+        +(f'<h3>e mais {resto} matérias</h3>' if resto>0 else '')
+        +('<h3>O que errei e anotei</h3><div class="es">'+''.join(f'<p><small>{e(m)}</small>{e(x[:1].upper()+x[1:])}</p>' for m,x in erros)+'</div>' if erros else ''))
+    for n,c in PAL.items():
+        h=f'''<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>O que estudei hoje ({n})</title><style>:root{{{variaveis(n,c)}}}{CSS}{HOJE}</style>
+<img class="arte" src="marca/cristal-{n}.jpg" alt=""><div class="txt"><h1>O que<br><em>estudei hoje</em></h1></div>
+<div class="plano">{corpo}</div><p class="fim">diário de estudos</p></html>'''
+        f=f'Story - O que estudei hoje ({n})'; (d/(f+'.html')).write_text(h); shot(f+'.html',f+'.png',1080,1920); feed(h,f'Feed 2 - O que estudei hoje ({n})')
+    print(dia,f'{ac}/{tot}',len(mat),'matérias',tempo,'min',erros)
+if sys.argv[1:2]==['--hoje']:
+    hoje(sys.argv[2] if len(sys.argv)>2 else datetime.date.today().isoformat()); sys.exit()
 if len(sys.argv)>1:
     capa(sys.argv[1],sys.argv[2] if len(sys.argv)>2 else 'diário de estudos'); sys.exit()
 capa('Planejamento do dia','17 de dezembro'); capa('Revisão de ontem','17 de dezembro')
