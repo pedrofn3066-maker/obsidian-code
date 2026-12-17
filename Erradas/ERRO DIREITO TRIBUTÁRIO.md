@@ -68,7 +68,7 @@ tags:
 
 ### 17/12
 
-> [!calendar]- 📅 17/12/2026 (5 dúvidas · clique para expandir)
+> [!calendar]- 📅 17/12/2026 (12 dúvidas · clique para expandir)
 > > [!question]- 17/12 10:01 · Direito Tributário · Treino de compensação de prejuízos pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — atividade rural não tem a trava de 30%
 > > A Agro Beta, no lucro real, tem prejuízo fiscal de R$ 800 mil da atividade rural. No período seguinte, teve resultado positivo de R$ 500 mil na mesma atividade. Ela pode compensar, nesse período, até
 > >
@@ -197,6 +197,199 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:8278` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md · caderno 107860091, Q7
+>
+> > [!question]- 17/12 19:41 · Direito Tributário · Treino de IRPJ × CSLL: destinação e repartição pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — a CSLL não é repartida com ninguém; vai à seguridade
+> > (FGV, SEFAZ-AM 2022, adaptada) Assinale a opção que apresenta uma diferença entre o IRPJ e a CSLL.
+> >
+> > (A) A CSLL só se aplica ao lucro real; o IRPJ, também ao presumido.
+> > (B) <mark style="background:#affad1">A CSLL financia a seguridade social; o IRPJ, após a repartição constitucional, não tem destino específico.</mark>
+> > (C) A arrecadação da CSLL é dividida com Estados e Municípios; a do IRPJ fica toda com a União.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">A arrecadação da CSLL é repartida somente com os Estados.</mark>
+> > (E) A empresa que paga um dos tributos fica dispensada do outro.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A CSLL é ==contribuição da seguridade social== (incide sobre o lucro, art. 195, I, c): a receita é ==vinculada== à seguridade e ==não é repartida== com Estados nem Municípios. Quem é repartido é o ==imposto de renda== (art. 159, I: 21,5% ao FPE e 22,5% ao FPM); o que sobra é receita livre da União.
+> > > **(D)** inventa uma repartição da CSLL com os Estados.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tributo | Destino | Repartido? |
+> > > | --- | --- | --- |
+> > > | IRPJ | livre, depois da repartição | sim: FPE 21,5% e FPM 22,5% |
+> > > | CSLL | seguridade social | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tributos da mesma lei e da mesma base (lucro), mas de espécies diferentes: só o imposto é repartido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:763` e `MATERIAS/P2 - Direito Tributário.md:4772` · prova FGV 2022 SEFAZ-AM, Q50
+>
+> > [!question]- 17/12 20:24 · Direito Tributário · Treino de contribuições que financiam a seguridade social pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — COSIP é municipal e não financia a seguridade
+> > (FGV, SEFAZ-AM 2022, adaptada) Assinale o grupo formado só por contribuições destinadas à seguridade social.
+> >
+> > (A) <mark style="background:#affad1">CSLL, contribuição sobre a receita de concursos de prognósticos e contribuição do trabalhador.</mark>
+> > (B) COFINS, CIDE e COFINS-Importação.
+> > (C) CSLL, contribuição de melhoria e COFINS.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Contribuição sobre a folha, COSIP e COFINS-Importação.</mark>
+> > (E) CIDE, CSLL e COFINS.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A seguridade é financiada pelas contribuições do ==art. 195==: do empregador (folha, receita e ==lucro==, a CSLL), do ==trabalhador==, da receita de ==concursos de prognósticos== e do importador. Na **(D)**, folha e COFINS-Importação estão certas, mas a ==COSIP== é contribuição ==municipal== de iluminação pública (art. 149-A) e não vai à seguridade. Na B e na E entra a CIDE; na C, a contribuição de melhoria.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Contribuição | Vai para |
+> > > | --- | --- |
+> > > | CSLL, COFINS, folha, trabalhador, prognósticos, importação | seguridade |
+> > > | CIDE | intervenção econômica (União) |
+> > > | COSIP | iluminação pública (Município) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dois itens certos e um intruso na mesma alternativa: leia os três.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:660` · caderno 984771920, Q4
+>
+> > [!question]- 17/12 20:24 · Direito Tributário · Treino de taxa de segurança pública pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — segurança pública é indivisível: só imposto a custeia
+> > (FGV, TJ-SC 2024, adaptada) Lei estadual cria taxa cobrada quando o efetivo policial é deslocado para eventos com grande público. A taxa é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">constitucional, pois há prestação efetiva de serviço.</mark>
+> > (B) inconstitucional, pois só a União pode criar taxas.
+> > (C) <mark style="background:#affad1">inconstitucional, pois a segurança pública deve ser custeada por impostos.</mark>
+> > (D) inconstitucional, pois exigiria previsão na Constituição Estadual.
+> > (E) constitucional, se compensada com outros valores pagos pelo evento.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Taxa exige serviço ==específico e divisível== ou poder de polícia. Policiamento é ==segurança pública==, serviço ==indivisível== (*uti universi*), prestado à coletividade: o STF (ADI 1.942) diz que só ==imposto== pode custeá-lo.
+> > > **(A)** confunde "efetivo" com "divisível": o serviço existe, mas não se reparte por contribuinte.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Serviço | Taxa? |
+> > > | --- | --- |
+> > > | coleta domiciliar de lixo | sim |
+> > > | segurança pública, policiamento | não (imposto) |
+> > > | iluminação pública | não (COSIP) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O serviço é efetivamente prestado, mas efetivo não é o mesmo que divisível.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:501` · caderno 984771920, Q19
+>
+> > [!question]- 17/12 20:24 · Direito Tributário · Treino de empréstimo compulsório na CF/88 pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — só os do art. 148 cabem; exige lei complementar
+> > (FGV, RFB 2023, Analista, adaptada) À luz da Constituição atual, o empréstimo compulsório:
+> >
+> > (A) <mark style="background:#affad1">não pode ser instituído para absorver temporariamente poder aquisitivo.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">pode ser criado por medida provisória, se o investimento for urgente.</mark>
+> > (C) para investimento urgente, criado por lei de dezembro, é exigível em 1º de janeiro.
+> > (D) pode ser criado por lei ordinária.
+> > (E) pode ser instituído por todos os entes.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O CTN (art. 15, III) previa empréstimo compulsório para ==absorver poder aquisitivo==; isso ==não foi recepcionado==. Só cabem os do art. 148: calamidade, guerra externa e investimento público urgente.
+> > > **(B)**: a CF exige ==lei complementar== para criá-lo, e matéria de lei complementar ==não pode== ir para medida provisória (art. 62, § 1º, III). A urgência do investimento não muda isso. A C erra porque o do investimento urgente cumpre a anterioridade anual e a noventena.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Hipótese | Cabe? | Anterioridade |
+> > > | --- | --- | --- |
+> > > | calamidade, guerra externa | sim | nenhuma |
+> > > | investimento urgente | sim | anual e noventena |
+> > > | absorver poder aquisitivo | não (não recepcionado) | — |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Urgente" faz pensar em MP, mas a reserva de lei complementar fecha essa porta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Arts. 9º a 15 do CTN diante da CF/88]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:1204` e `MATERIAS/P2 - Direito Tributário.md:197` · FGV 2023 - RFB - Analista-Tributário (Específicos), Q28
+>
+> > [!question]- 17/12 20:24 · Direito Tributário · Treino de imunidade recíproca em imóvel público arrendado pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — imunidade da União não passa à arrendatária e nunca alcança taxa
+> > (FGV, RFB 2023, Auditor, adaptada) Empresa pública federal que atua em livre concorrência arrenda um imóvel da União, onde fica sua sede. O Município cobra dela IPTU e taxa de coleta domiciliar. Assinale a correta.
+> >
+> > (A) O IPTU é indevido, pela imunidade das empresas públicas federais.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">O IPTU é indevido, pois a União, dona do imóvel, é imune.</mark>
+> > (C) O IPTU pode ser cobrado da empresa só se o contrato de arrendamento previr.
+> > (D) A taxa é indevida, pois a União é imune.
+> > (E) <mark style="background:#affad1">A taxa de coleta pode ser cobrada da União, proprietária do imóvel.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Dois pontos. (1) A imunidade recíproca ==não alcança taxas==: a União, dona do imóvel, pode ser cobrada da taxa de coleta (**E**). (2) A imunidade da União ==não se estende== a quem arrenda o imóvel para explorar atividade econômica (Tema 385); e a estatal que atua em ==livre concorrência== não é imune (Tema 508).
+> > > **(B)** transfere a imunidade da dona para a arrendatária. A C erra porque contrato não muda o sujeito passivo (art. 123).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | IPTU | Taxa |
+> > > | --- | --- | --- |
+> > > | União, imóvel próprio | imune | devida |
+> > > | estatal concorrencial ou arrendatária | devido | devida |
+> > > | estatal de serviço público sem concorrência | imune | devida |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Já errou outra imunidade recíproca em 11/12 (Petrobras e imóvel cedido).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:989` · FGV 2023 - RFB - Auditor-Fiscal (Específicos), Q25
+>
+> > [!question]- 17/12 20:24 · Direito Tributário · Treino de capacidade contributiva pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — vale para todos os impostos, reais e pessoais
+> > Segundo o STF, o princípio da capacidade contributiva:
+> >
+> > (A) aplica-se só aos impostos pessoais.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">aplica-se só aos impostos diretos.</mark>
+> > (C) <mark style="background:#affad1">alcança todos os impostos, inclusive os reais, como o IPTU.</mark>
+> > (D) impede a progressividade dos impostos reais.
+> > (E) aplica-se só ao imposto de renda.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O STF (RE 562.045) diz que ==todos os impostos== se sujeitam à capacidade contributiva, ==especialmente== os diretos, sejam ==reais ou pessoais==. Depois da EC 29/2000 aceitou até o IPTU progressivo (RE 423.768).
+> > > **(B)** troca "especialmente" por "só": nos diretos ela é mais fácil de aplicar, mas não fica restrita a eles.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Advérbio trocado: "especialmente" virou "só".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:897` e `MATERIAS/P2 - Direito Tributário.md:970`
+>
+> > [!question]- 17/12 20:24 · Direito Tributário · Treino de taxa de polícia estadual (armas e explosivos) pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — alvará é poder de polícia individual: cabe taxa estadual
+> > (FGV, TCE-PE 2025, adaptada) Um Estado cria taxa pela expedição de alvarás a lojas de armas e explosivos e de atestados de idoneidade para porte de arma. A taxa é:
+> >
+> > (A) inconstitucional, pois só os Municípios poderiam criá-la.
+> > (B) inconstitucional, pois a segurança pública se custeia por impostos.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">inconstitucional, pois a matéria é privativa da União.</mark>
+> > (D) constitucional, podendo cobrir também o policiamento ostensivo.
+> > (E) <mark style="background:#affad1">constitucional, pois remunera atividade com aproveitamento individual.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Alvará e atestado são atos de ==poder de polícia== voltados a ==um== estabelecimento ou pessoa: há aproveitamento ==individual==, e o Estado que exerce a fiscalização pode cobrar a taxa. Difere da Q6: ali era o ==policiamento== do evento, que é de todos.
+> > > **(C)** confunde ==legislar== sobre armas (União) com ==fiscalizar== e cobrar pela fiscalização. A D erra porque policiamento ostensivo não entra em taxa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Atividade | Taxa? |
+> > > | --- | --- |
+> > > | alvará de loja de armas | sim (polícia individual) |
+> > > | policiamento de evento | não (segurança geral) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mesma bateria tinha a taxa de policiamento (Q6), que é inválida; aqui o ato é individual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:856` e `MATERIAS/P2 - Direito Tributário.md:511` · caderno 984771920, Q6
 
 ### 16/12
 

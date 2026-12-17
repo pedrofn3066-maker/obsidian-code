@@ -19,7 +19,7 @@ causa: ""
 nivel: "intermediário"
 lote: "CD1"
 situacao: acertou depois
-volta_em: 2026-11-21
+volta_em: 2026-12-19
 erros_heading: 3
 ---
 # carnê não é serviço; uso facultativo de bem é preço

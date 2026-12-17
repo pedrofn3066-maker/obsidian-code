@@ -55,6 +55,20 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
 >   * **Assunto:** os 30% são do lucro de cada ano, não do prejuízo (lote P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** a CSLL não é repartida com ninguém; vai à seguridade (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** COSIP é municipal e não financia a seguridade (lote CD2 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** segurança pública é indivisível: só imposto a custeia (lote CD2 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** só os do art. 148 cabem; exige lei complementar (lote CD2 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** imunidade da União não passa à arrendatária e nunca alcança taxa (lote CD2 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** vale para todos os impostos, reais e pessoais (lote CD2 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** alvará é poder de polícia individual: cabe taxa estadual (lote CD2 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Finanças Públicas|P2 - Finanças Públicas]]
 >   * **Assunto:** benefício que vaza para o vizinho pede transferência condicionada (lote P4 da /slot S4).
 >   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).

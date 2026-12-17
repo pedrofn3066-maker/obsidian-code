@@ -244,16 +244,6 @@ O | (D) Mário não responde, porque a responsabilidade por dívida de terceiro 
 O | (E) Mário responde subsidiariamente, mas apenas após sentença que declare a insolvência da fundação. |
 I | Você marcou E; gabarito B. O art. 134 chama o terceiro para responder **junto** com o contribuinte quando não se consegue exigir dele a obrigação principal, e o administrador de bens de terceiros está no rol (inciso III). A lei escreve solidariamente; a doutrina lê como subsidiária porque ele só entra na falta do contribuinte — mas não existe exigência de sentença de insolvência, e a responsabilidade não é pessoal (pessoal é o art. 131, que trata do sucessor, do meeiro e do espólio). Fonte: `MATERIAS/P2 - Direito Tributário.md:1360-1368` (art. 134), 1409 (aviso sobre multa punitiva).. [[P2 - Direito Tributário#Responsabilidade Tributária]] |
 
-^learnkit-562036346
-T | 05/12 05:27 · FPE é transferência livre e recebe 21,5% do IR e IPI; condicionada corrige spillover |
-MCQ | Sobre as transferências intergovernamentais no federalismo fiscal brasileiro, está correto: |
-A | (C) transferências livres, como o FPE e o FPM, corrigem desequilíbrios verticais e horizontais sem tirar a autonomia do ente; da arrecadação do IR e do IPI, a União entrega 21,5% ao FPE. |
-O | (A) o FPE é transferência condicionada (matching grant), feita para corrigir externalidades entre jurisdições. |
-O | (B) as transferências condicionadas corrigem desequilíbrios verticais, e o FPE recebe 22,5% da arrecadação do IR e do IPI. |
-O | (D) pelo teorema de Oates, a função distributiva ganha eficiência quando é descentralizada para os governos locais. |
-O | (E) da arrecadação do IR e do IPI, o FPM recebe 21,5% e o FPE recebe 22,5%. |
-I | Você marcou B; gabarito C. Causa: chute. Dois pontos, cada um de uma matéria. **Finanças Públicas:** as transferências livres (FPE, FPM) corrigem desequilíbrios verticais e horizontais e preservam a autonomia; as condicionadas (*matching grants*) corrigem externalidades entre jurisdições (*spillovers*). **Tributário (art. 159, I, CF):** do IR e do IPI, 21,5% vão ao FPE e 22,5% ao FPM. A (B) trocou as duas coisas: deu às condicionadas a função das livres e deu ao FPE o percentual do FPM. Fonte: MATERIAS/P2 - Finanças Públicas.md:146-148 · MATERIAS/P2 - Direito Tributário.md:3460 · CF/88, art. 159, I, a e b. [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]] |
-
 ^learnkit-123726395
 T | 14/12 16:09 · aquisição de ações próprias por companhia aberta não é operação financeira do art. 5º; arrendamento mercantil é |
 MCQ | Para o informe periódico das instituições financeiras à administração tributária da União, previsto na LC 105/2001, não se considera operação financeira |
@@ -333,3 +323,66 @@ O | (C) a integralização de capital com imóvel. |
 O | (D) a doação de imóvel entre particulares. |
 O | (E) a operação financeira feita por autarquia estadual. |
 I | Você marcou D; gabarito A. Causa: não sabia. O informe cobre operações feitas com ou por meio do banco: depósitos, pagamentos, mútuo, fundos, câmbio, ouro, cartão de crédito e arrendamento mercantil. **(D)** a doação de imóvel entre particulares é negócio civil, passa pelo cartório e não está no rol. O descarte de B (fora do rol) e de E (poder público fora do informe) foi correto. Fonte: `MATERIAS/P2 - Direito Tributário.md:4209`. [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] |
+
+T | 17/12 19:41 · a CSLL não é repartida com ninguém; vai à seguridade |
+MCQ | (FGV, SEFAZ-AM 2022, adaptada) Assinale a opção que apresenta uma diferença entre o IRPJ e a CSLL. |
+A | (B) A CSLL financia a seguridade social; o IRPJ, após a repartição constitucional, não tem destino específico. |
+O | (A) A CSLL só se aplica ao lucro real; o IRPJ, também ao presumido. |
+O | (C) A arrecadação da CSLL é dividida com Estados e Municípios; a do IRPJ fica toda com a União. |
+O | (D) A arrecadação da CSLL é repartida somente com os Estados. |
+O | (E) A empresa que paga um dos tributos fica dispensada do outro. |
+I | Você marcou D; gabarito B. A CSLL é contribuição da seguridade social (incide sobre o lucro, art. 195, I, c): a receita é vinculada à seguridade e não é repartida com Estados nem Municípios. Quem é repartido é o imposto de renda (art. 159, I: 21,5% ao FPE e 22,5% ao FPM); o que sobra é receita livre da União. **(D)** inventa uma repartição da CSLL com os Estados. Fonte: `MATERIAS/P2 - Direito Tributário.md:763` e `MATERIAS/P2 - Direito Tributário.md:4772` · prova FGV 2022 SEFAZ-AM, Q50. [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
+
+T | 17/12 20:24 · vale para todos os impostos, reais e pessoais |
+MCQ | Segundo o STF, o princípio da capacidade contributiva: |
+A | (C) alcança todos os impostos, inclusive os reais, como o IPTU. |
+O | (A) aplica-se só aos impostos pessoais. |
+O | (B) aplica-se só aos impostos diretos. |
+O | (D) impede a progressividade dos impostos reais. |
+O | (E) aplica-se só ao imposto de renda. |
+I | Você marcou B; gabarito C. O STF (RE 562.045) diz que todos os impostos se sujeitam à capacidade contributiva, especialmente os diretos, sejam reais ou pessoais. Depois da EC 29/2000 aceitou até o IPTU progressivo (RE 423.768). **(B)** troca "especialmente" por "só": nos diretos ela é mais fácil de aplicar, mas não fica restrita a eles. Fonte: `MATERIAS/P2 - Direito Tributário.md:897` e `MATERIAS/P2 - Direito Tributário.md:970`. [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+
+T | 17/12 20:24 · imunidade da União não passa à arrendatária e nunca alcança taxa |
+MCQ | (FGV, RFB 2023, Auditor, adaptada) Empresa pública federal que atua em livre concorrência arrenda um imóvel da União, onde fica sua sede. O Município cobra dela IPTU e taxa de coleta domiciliar. Assinale a correta. |
+A | (E) A taxa de coleta pode ser cobrada da União, proprietária do imóvel. |
+O | (A) O IPTU é indevido, pela imunidade das empresas públicas federais. |
+O | (B) O IPTU é indevido, pois a União, dona do imóvel, é imune. |
+O | (C) O IPTU pode ser cobrado da empresa só se o contrato de arrendamento previr. |
+O | (D) A taxa é indevida, pois a União é imune. |
+I | Você marcou B; gabarito E. Causa: chute. Dois pontos. (1) A imunidade recíproca não alcança taxas: a União, dona do imóvel, pode ser cobrada da taxa de coleta (**E**). (2) A imunidade da União não se estende a quem arrenda o imóvel para explorar atividade econômica (Tema 385); e a estatal que atua em livre concorrência não é imune (Tema 508). **(B)** transfere a imunidade da dona para a arrendatária. A C erra porque contrato não muda o sujeito passivo (art. 123). Fonte: `MATERIAS/P2 - Direito Tributário.md:989` · FGV 2023 - RFB - Auditor-Fiscal (Específicos), Q25. [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] |
+
+T | 17/12 20:24 · só os do art. 148 cabem; exige lei complementar |
+MCQ | (FGV, RFB 2023, Analista, adaptada) À luz da Constituição atual, o empréstimo compulsório: |
+A | (A) não pode ser instituído para absorver temporariamente poder aquisitivo. |
+O | (B) pode ser criado por medida provisória, se o investimento for urgente. |
+O | (C) para investimento urgente, criado por lei de dezembro, é exigível em 1º de janeiro. |
+O | (D) pode ser criado por lei ordinária. |
+O | (E) pode ser instituído por todos os entes. |
+I | Você marcou B; gabarito A. O CTN (art. 15, III) previa empréstimo compulsório para absorver poder aquisitivo; isso não foi recepcionado. Só cabem os do art. 148: calamidade, guerra externa e investimento público urgente. **(B)**: a CF exige lei complementar para criá-lo, e matéria de lei complementar não pode ir para medida provisória (art. 62, § 1º, III). A urgência do investimento não muda isso. A C erra porque o do investimento urgente cumpre a anterioridade anual e a noventena. Fonte: `MATERIAS/P2 - Direito Tributário.md:1204` e `MATERIAS/P2 - Direito Tributário.md:197` · FGV 2023 - RFB - Analista-Tributário (Específicos), Q28. [[P2 - Direito Tributário#Arts. 9º a 15 do CTN diante da CF/88]] |
+
+T | 17/12 20:24 · segurança pública é indivisível: só imposto a custeia |
+MCQ | (FGV, TJ-SC 2024, adaptada) Lei estadual cria taxa cobrada quando o efetivo policial é deslocado para eventos com grande público. A taxa é: |
+A | (C) inconstitucional, pois a segurança pública deve ser custeada por impostos. |
+O | (A) constitucional, pois há prestação efetiva de serviço. |
+O | (B) inconstitucional, pois só a União pode criar taxas. |
+O | (D) inconstitucional, pois exigiria previsão na Constituição Estadual. |
+O | (E) constitucional, se compensada com outros valores pagos pelo evento. |
+I | Você marcou A; gabarito C. Taxa exige serviço específico e divisível ou poder de polícia. Policiamento é segurança pública, serviço indivisível (*uti universi*), prestado à coletividade: o STF (ADI 1.942) diz que só imposto pode custeá-lo. **(A)** confunde "efetivo" com "divisível": o serviço existe, mas não se reparte por contribuinte. Fonte: `MATERIAS/P2 - Direito Tributário.md:501` · caderno 984771920, Q19. [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]] |
+
+T | 17/12 20:24 · COSIP é municipal e não financia a seguridade |
+MCQ | (FGV, SEFAZ-AM 2022, adaptada) Assinale o grupo formado só por contribuições destinadas à seguridade social. |
+A | (A) CSLL, contribuição sobre a receita de concursos de prognósticos e contribuição do trabalhador. |
+O | (B) COFINS, CIDE e COFINS-Importação. |
+O | (C) CSLL, contribuição de melhoria e COFINS. |
+O | (D) Contribuição sobre a folha, COSIP e COFINS-Importação. |
+O | (E) CIDE, CSLL e COFINS. |
+I | Você marcou D; gabarito A. Causa: chute. A seguridade é financiada pelas contribuições do art. 195: do empregador (folha, receita e lucro, a CSLL), do trabalhador, da receita de concursos de prognósticos e do importador. Na **(D)**, folha e COFINS-Importação estão certas, mas a COSIP é contribuição municipal de iluminação pública (art. 149-A) e não vai à seguridade. Na B e na E entra a CIDE; na C, a contribuição de melhoria. Fonte: `MATERIAS/P2 - Direito Tributário.md:660` · caderno 984771920, Q4. [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
+
+T | 17/12 20:24 · alvará é poder de polícia individual: cabe taxa estadual |
+MCQ | (FGV, TCE-PE 2025, adaptada) Um Estado cria taxa pela expedição de alvarás a lojas de armas e explosivos e de atestados de idoneidade para porte de arma. A taxa é: |
+A | (E) constitucional, pois remunera atividade com aproveitamento individual. |
+O | (A) inconstitucional, pois só os Municípios poderiam criá-la. |
+O | (B) inconstitucional, pois a segurança pública se custeia por impostos. |
+O | (C) inconstitucional, pois a matéria é privativa da União. |
+O | (D) constitucional, podendo cobrir também o policiamento ostensivo. |
+I | Você marcou C; gabarito E. Causa: chute. Alvará e atestado são atos de poder de polícia voltados a um estabelecimento ou pessoa: há aproveitamento individual, e o Estado que exerce a fiscalização pode cobrar a taxa. Difere da Q6: ali era o policiamento do evento, que é de todos. **(C)** confunde legislar sobre armas (União) com fiscalizar e cobrar pela fiscalização. A D erra porque policiamento ostensivo não entra em taxa. Fonte: `MATERIAS/P2 - Direito Tributário.md:856` e `MATERIAS/P2 - Direito Tributário.md:511` · caderno 984771920, Q6. [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]] |

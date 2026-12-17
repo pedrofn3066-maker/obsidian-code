@@ -64,6 +64,95 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] — `MATERIAS/P2 - Direito Tributário.md:8278` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md · caderno 107860091, Q7
 
+> [!question]- 17/12/2026 · P2 - Direito Tributário · a CSLL não é repartida com ninguém; vai à seguridade (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> Repartição constitucional é de ==impostos== (e de parte da CIDE-combustíveis). A ==CSLL==, contribuição da seguridade, fica inteira com a União e vai para a ==seguridade social==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tributo | Destino | Repartido? |
+> > | --- | --- | --- |
+> > | IRPJ | livre, depois da repartição | sim: FPE 21,5% e FPM 22,5% |
+> > | CSLL | seguridade social | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] — `MATERIAS/P2 - Direito Tributário.md:763` e `MATERIAS/P2 - Direito Tributário.md:4772` · prova FGV 2022 SEFAZ-AM, Q50
+
+> [!question]- 17/12/2026 · P2 - Direito Tributário · COSIP é municipal e não financia a seguridade (análise enxuta do lote CD2 da /caderno)
+> **Explicação do Tutor:**
+> Seguridade = ==art. 195==: empregador (folha, receita, lucro), ==trabalhador==, ==prognósticos==, importador. CIDE intervém na economia; COSIP ilumina a rua do ==Município==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Contribuição | Vai para |
+> > | --- | --- |
+> > | CSLL, COFINS, folha, trabalhador, prognósticos, importação | seguridade |
+> > | CIDE | intervenção econômica (União) |
+> > | COSIP | iluminação pública (Município) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] — `MATERIAS/P2 - Direito Tributário.md:660` · caderno 984771920, Q4
+
+> [!question]- 17/12/2026 · P2 - Direito Tributário · segurança pública é indivisível: só imposto a custeia (análise enxuta do lote CD2 da /caderno)
+> **Explicação do Tutor:**
+> Taxa não cobre o que é de todos: ==segurança pública==, ==iluminação== e ==limpeza de logradouros== ficam com impostos (ou COSIP, no caso da luz).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Serviço | Taxa? |
+> > | --- | --- |
+> > | coleta domiciliar de lixo | sim |
+> > | segurança pública, policiamento | não (imposto) |
+> > | iluminação pública | não (COSIP) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]] — `MATERIAS/P2 - Direito Tributário.md:501` · caderno 984771920, Q19
+
+> [!question]- 17/12/2026 · P2 - Direito Tributário · só os do art. 148 cabem; exige lei complementar (análise enxuta do lote CD2 da /caderno)
+> **Explicação do Tutor:**
+> Empréstimo compulsório: só a ==União==, só por ==lei complementar==, nunca por ==MP==. Guerra e calamidade escapam das anterioridades; investimento urgente, não.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hipótese | Cabe? | Anterioridade |
+> > | --- | --- | --- |
+> > | calamidade, guerra externa | sim | nenhuma |
+> > | investimento urgente | sim | anual e noventena |
+> > | absorver poder aquisitivo | não (não recepcionado) | — |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Arts. 9º a 15 do CTN diante da CF/88]] — `MATERIAS/P2 - Direito Tributário.md:1204` e `MATERIAS/P2 - Direito Tributário.md:197` · FGV 2023 - RFB - Analista-Tributário (Específicos), Q28
+
+> [!question]- 17/12/2026 · P2 - Direito Tributário · imunidade da União não passa à arrendatária e nunca alcança taxa (análise enxuta do lote CD2 da /caderno)
+> **Explicação do Tutor:**
+> Imunidade recíproca: só ==impostos==, só do ente ou da estatal de ==serviço público sem concorrência==. Imóvel público arrendado para lucrar paga ==IPTU==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | IPTU | Taxa |
+> > | --- | --- | --- |
+> > | União, imóvel próprio | imune | devida |
+> > | estatal concorrencial ou arrendatária | devido | devida |
+> > | estatal de serviço público sem concorrência | imune | devida |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] — `MATERIAS/P2 - Direito Tributário.md:989` · FGV 2023 - RFB - Auditor-Fiscal (Específicos), Q25
+
+> [!question]- 17/12/2026 · P2 - Direito Tributário · vale para todos os impostos, reais e pessoais (análise enxuta do lote CD2 da /caderno)
+> **Explicação do Tutor:**
+> Capacidade contributiva: ==todos os impostos==. "Especialmente os diretos" não é "só os diretos".
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] — `MATERIAS/P2 - Direito Tributário.md:897` e `MATERIAS/P2 - Direito Tributário.md:970`
+
+> [!question]- 17/12/2026 · P2 - Direito Tributário · alvará é poder de polícia individual: cabe taxa estadual (análise enxuta do lote CD2 da /caderno)
+> **Explicação do Tutor:**
+> Taxa de polícia: ato ==individual== (alvará, vistoria, atestado). Policiamento ==geral== é imposto.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Atividade | Taxa? |
+> > | --- | --- |
+> > | alvará de loja de armas | sim (polícia individual) |
+> > | policiamento de evento | não (segurança geral) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]] — `MATERIAS/P2 - Direito Tributário.md:856` e `MATERIAS/P2 - Direito Tributário.md:511` · caderno 984771920, Q6
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P2 - Direito Tributário · cai a multa, ficam os juros (análise enxuta do lote R5 da /revisao)
