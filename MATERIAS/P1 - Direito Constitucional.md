@@ -12,6 +12,8 @@ peso_rs: 2
 prioridade_rs: importante
 prova_rs: I
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
  
 # Direito Constitucional 
@@ -474,6 +476,17 @@ QUANTO À EXTENSÃO:
 > - **BADESC (2010 · ID 984486479 · Gab C · p. 49):** a CF/88 é **promulgada, rígida e analítica**.
 > - **TRE-PA (2010 · ID 4000409976 · Gab E · p. 50):** quanto à estabilidade, a CF/88 é **rígida** (reforma mais rigorosa que a da lei comum).
 > - **TJ-PA (2007 · Juiz · ID 1220362686 · Gab E · p. 50):** CF/88: **formal** (conteúdo), **escrita** (forma), **dogmática** (elaboração), **promulgada** (origem), **rígida** (estabilidade).
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 28)
+> - FGV, DPE-RS 2023 (Técnico) → outorgada só para legitimar o golpe: **semântica** (gab. C, p. 19).
+> - FGV, TJ-SC 2024 (Técnico) → texto do ditador aprovado em consulta popular: **cesarista** (gab. B, p. 20).
+> - FGV, TJ-SE 2023 (Técnico) → válida, tenta dirigir a política e não consegue: **nominal** (gab. E, p. 20).
+> - FGV, Câmara de Fortaleza 2024 (Consultor) → feita para manter a mesma família no poder: **semântica** (gab. C, p. 21).
+> - FGV, Pref. Abreu e Lima 2024 (Técnico) → decisão concreta do Estado, distinta de lei constitucional: sentido **político** (Schmitt) (gab. D, p. 22).
+> - FGV, RFB 2023 (Analista-Tributário) → aprovada pelo povo e moldada para o grupo dominante: **cesarista e semântica** (gab. D, p. 23).
+> - FGV, TJ-AP 2024 (Técnico) → fim único de legitimar e perpetuar o poder: **semântica**, ainda que haja apoio popular (gab. C, p. 24).
+> - FGV, TJ-MT 2024 (Técnico) → promulgada e avançada, mas incompatível com a realidade: **nominal** (gab. A, p. 26).
+
 #### Complemento Doutrinário: Novas Concepções, Estrutura e Classificações Avançadas *(2. Aula 01 - Teoria geral da Constit, pp. 3–34)*
 
 - **Concepções contemporâneas sobre o conceito de Constituição (além de Lassalle, Schmitt, Kelsen e Hesse):**
@@ -619,6 +632,11 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **TCE-BA (2013 · adaptada · ID 4001340885 · Gab Errado · p. 89):** produzir efeitos essenciais só depois do desenvolvimento normativo é a **limitada**, não a contida.
 > - **AL-MT (2013 · adaptada · ID 4001340617 · Gab Certo · p. 90):** a classificação tricotômica (José Afonso da Silva): plena, contida e limitada.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 30)
+> - FGV, TCE-PA 2024 (Auxiliar) → direito reconhecido, mas afastável em casos de lei: eficácia **contida** (gab. B, p. 9).
+> - FGV, TCE-PI 2025 (Auditor) → LC instituirá fundo do Amazonas (ADCT, art. 92-B, § 2º): eficácia **limitada**, de **princípio institutivo** (gab. D, p. 9).
+> - FGV, ALETO 2024 (Policial Legislativo) → contas municipais à disposição, "nos termos da lei": eficácia **limitada** (gab. C, p. 11).
+
 #### Complemento: Efeitos Mínimos das Normas de Eficácia Limitada, Exemplos Clássicos do STF e Maria Helena Diniz *(2. Aula 01 - Teoria geral da Constit, pp. 35–44)*
 
 - **Todas as normas constitucionais possuem eficácia jurídica (não há norma constitucional destituída de eficácia):** mesmo as **normas de eficácia limitada** (sejam de *princípio institutivo/organizativo*, sejam de *princípio programático*), antes da edição da lei integradora, já produzem imediatamente **dois efeitos jurídicos mínimos** (eficácia mínima):
@@ -705,6 +723,10 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **Câmara dos Deputados (2023 · Analista Legislativo · ID 4001492529 · Gab E · p. 119):** só Luiz acertou: a nova ordem revoga a anterior, mas pode prever expressamente a **desconstitucionalização** de normas antigas.
 > - **ALE-MA (2023 · Consultor · ID 4001384590 · Gab C · p. 120):** Alfa parcialmente certo; Beta totalmente certo: o originário é **inicial** e formalmente **incondicionado**, podendo constitucionalizar direito pré-constitucional.
 > - **TJ-AM (2013 · adaptada · ID 4001340956 · Gab Certo · p. 122):** os Estados editam suas constituições pelo poder constituinte **derivado decorrente**.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 29)
+> - FGV, AL-GO 2024 (Analista) → V, F, V: rompe com a tradição e a dinastia; grupo **pode** ser reconhecido como representante do povo; há limites políticos e éticos (gab. B, p. 13).
+> - FGV, PC-SC 2024 (Psicólogo) → quórum de 2/3 para emenda à Constituição estadual fere a **simetria** (o modelo federal é 3/5) (gab. B, p. 15).
  
 #### Aprofundamento: Poder Constituinte Originário, Derivado, Difuso e Direito Constitucional Intertemporal *(3. Aula 02 - Poder Constituinte, pp. 3–55)*
 
@@ -816,6 +838,15 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **MEC (2009 · ID 4001385226 · Gab D · p. 38):** **não** é objetivo fundamental: priorizar o desenvolvimento das regiões rurais.
 > - **Senado (2008 · ID 4000654274 · Gab B · p. 39):** corretas I e III; erradas II ("socializar a propriedade dos meios de produção") e IV ("hegemonia política na América Latina").
 > - **TJ-AM (2013 · ID 1688638359 · Gab B · p. 39):** só previsões dos arts. 1º e 3º: dignidade, cidadania, erradicar a pobreza e reduzir desigualdades.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 10)
+> - FGV, CGM-RJ 2023 (Técnico) → asilo político pode contrariar a ordem de outro Estado; autodeterminação **não** impede juízo sobre práticas discriminatórias; não há hierarquia entre Estados (gab. C, p. 16).
+> - FGV, CGM-RJ 2023 (Contador) → o Título I cita a forma de Estado e a de governo; **não** cita o sistema de governo (gab. B, p. 18).
+> - FGV, DNIT 2024 (Analista) → fundamento: valores sociais do trabalho e da livre iniciativa (gab. A, p. 19).
+> - FGV, DNIT 2024 (Analista) → objetivo fundamental: garantir o desenvolvimento nacional (gab. B, p. 20).
+> - FGV, Câmara dos Deputados 2024 (Analista) → há democracia participativa (conselhos, orçamento participativo); não é exercida só por representantes; "o poder emana do povo" não a torna direta (gab. C, p. 20).
+> - FGV, DNIT 2024 (Analista) → integração latino-americana e asilo regem as relações internacionais; reduzir desigualdade regional é **objetivo**, não princípio do art. 4º (gab. C, p. 21).
+> - FGV, TJ-RR 2024 (Analista) → "intervenção consentida" não é princípio do art. 4º (gab. A, p. 23).
 
 
 #### Aprofundamento: Estrutura Eficacial, Jurisprudência do STF e Detalhamento dos Arts. 1º a 4º *(1. Aula 00 - Princípios Fundamentais, pp. 21–44)*
@@ -1259,6 +1290,8 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 ### Teoria Geral dos Direitos Fundamentais e Tratados Internacionais de Direitos Humanos (art. 5º, §§ 1º a 4º)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- **Limites dos limites:** a lei que restringe direito fundamental também tem limite. A restrição deve ser razoável, proporcional e não excessiva, e <mark style="background:#fff88f">preservar o núcleo essencial</mark> do direito (Passo Estratégico, PDF 2, p. 7).
+- **As duas faces da proporcionalidade:** nos mandados constitucionais de criminalização, o legislador fica preso à proibição de **excesso** e à proibição de **proteção insuficiente** (Passo Estratégico, PDF 32, p. 80).
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q35 (gab. B · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1338,6 +1371,10 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **Pref. Cuiabá (2014 · Auditor Fiscal Tributário · ID 4000313880 · Gab D · p. 20):** os direitos e garantias fundamentais são **inalienáveis e indisponíveis**.
 > - **TJ-AM (2013 · adaptada · ID 4001374914 · Gab Certo · p. 21):** eficácia **horizontal**: o devido processo legal vale na exclusão de associado de associação privada.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 4)
+> - FGV, Pref. Cuiabá 2024 (Auditor Fiscal) → direitos fundamentais geram posições *prima facie*; o conflito se resolve na aplicação (gab. C, p. 3).
+> - FGV, TCE-PA 2024 (Auditor) → associada × associação: os direitos fundamentais incidem entre particulares, conforme a natureza do direito e da relação (eficácia horizontal) (gab. D, p. 11).
+
 ### Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1416,6 +1453,23 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 - **Direito à Informação e Direito de Certidão e Petição (incisos XXXIII e XXXIV):**
   - **Inciso XXXIII (Direito à Informação):** todos têm direito a receber dos órgãos públicos informações de seu **interesse particular**, ou de **interesse coletivo ou geral**, ressalvadas aquelas cujo **sigilo seja imprescindível à segurança da sociedade e do Estado** (ex.: **STF, SV 14** — acesso do defensor aos autos de inquérito; **Tema 290 / RE 673.707** — cabimento de **Habeas Data** para o contribuinte acessar dados constantes do sistema **SINCOR da Receita Federal**; já a negativa de certidão ou de informações de terceiros/interesse geral ampara-se por **Mandado de Segurança**).
   - **Inciso XXXIV (Direito de Petição e Direito de Certidão):** assegurados a todos, **independentemente do pagamento de taxas** (imunidade tributária de taxas para defesa de direitos ou contra ilegalidade/abuso de poder, e para obtenção de certidões para defesa de direitos e esclarecimento de situações de interesse pessoal).
+- **Jurisprudência do Passo Estratégico (PDFs 2 e 32), por inciso:**
+  - **Igualdade — legítima defesa da honra:** tese **inconstitucional**; fere a dignidade, a proteção à vida e a igualdade de gênero (PDF 2, p. 14).
+  - **Igualdade — pessoas trans no SUS:** consultas e exames garantidos **independentemente do registro do sexo biológico**; a Declaração de Nascido Vivo se adapta à identidade de gênero autodeclarada dos genitores (PDF 2, p. 14).
+  - **Igualdade — Lei Maria da Penha:** reconhecida a mora legislativa, a proteção alcança **casais homoafetivos do sexo masculino** e **mulheres travestis ou transexuais** nas relações intrafamiliares (PDF 2, p. 14).
+  - **Expressão — direito ao esquecimento:** <mark>incompatível com a CF</mark>, se entendido como poder de barrar, pela passagem do tempo, fato verídico obtido e publicado licitamente; o abuso se apura caso a caso (PDF 32, p. 14).
+  - **Expressão — assédio judicial:** muitas ações sobre os mesmos fatos, em comarcas diversas, para constranger jornalista ou órgão de imprensa. O réu pode pedir a **reunião no foro do seu domicílio**; a responsabilidade civil exige <mark style="background:#fff88f">dolo ou culpa grave</mark> (PDF 32, p. 70).
+  - **Expressão — entrevistado que imputa crime falsamente:** o veículo só responde se, **cumulativamente**, (i) já havia indícios concretos da falsidade na época e (ii) faltou o dever de cuidado na verificação e na divulgação desses indícios (PDF 32, p. 35).
+  - **Expressão — fake news na eleição:** resolução do TSE que proíbe desinformação **não é censura** quando o controle vem **depois** do fato e se restringe ao período eleitoral (PDF 32, p. 14).
+  - **Religião — foto de documento oficial:** traje ou acessório religioso é admitido, desde que o **rosto fique visível** e a identificação não seja impedida (PDF 32, p. 14).
+  - **Religião — pandemia:** foram constitucionais as restrições a cultos e missas **presenciais** (PDF 32, p. 14).
+  - **Privacidade — Confaz:** é constitucional obrigar instituições financeiras a informar aos Estados operações eletrônicas com ICMS (Pix, cartões): <mark>não há quebra de sigilo bancário</mark> (PDF 32, p. 15).
+  - **Privacidade — busca pessoal sem mandado:** exige elementos indiciários **objetivos** (arma proibida ou corpo de delito); nunca raça, sexo, orientação sexual, cor da pele ou aparência (PDF 32, p. 13).
+  - **Privacidade — busca no escritório do advogado investigado:** possível, com a decisão delimitando o alcance; **não atinge terceiros não investigados** (PDF 32, p. 71).
+  - **Sigilo — carta, telegrama, pacote:** sem ordem judicial ou hipótese legal, a prova é ilícita, **salvo** em estabelecimento penitenciário com fundados indícios. **Encomenda nos Correios:** só com fundados indícios e formalização das providências (PDF 32, p. 19).
+  - **Gravação ambiental no processo eleitoral:** <mark style="background:#fff88f">ilícita mesmo se feita por um dos participantes</mark>, sem ciência dos demais e sem ordem judicial. **Exceção:** local público sem controle de acesso (PDF 32, p. 15). ⚠️ É o contrário da regra geral do Tema 237, já na nota.
+  - **Encontro fortuito de prova:** a prova é **válida**, salvo vício que gere nulidade (PDF 32, p. 72).
+  - **Profissão — anuidade de conselho:** é inconstitucional condicionar inscrição, segunda via ou renovação da carteira à quitação (meio coercitivo indireto); caso do Conselho Federal de Enfermagem (PDF 32, p. 15–16).
 
 > [!quote]- Texto literal: CF/88, art. 5º, XI, XII, XVI, XIX, XXI, XXIV a XXVI e XXXI, e Súmula 629 do STF *(5. Direitos Individuais e Coletivos, pp. 31–76)*
 > XI – a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial;
@@ -1514,6 +1568,10 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 ### Garantias Constitucionais Processuais e Penais (art. 5º, XXXIV a LXVII)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- **Maconha para consumo pessoal (STF):** <mark>não é infração penal</mark>, mas continua **ilícito extrapenal**: apreensão, advertência e medida educativa (Passo Estratégico, PDF 32, p. 17).
+  - Presume-se usuário quem tem até <mark style="background:#fff88f">40 gramas ou 6 plantas-fêmeas</mark>, até que o Congresso legisle (p. 17–18).
+  - A presunção é **relativa**: abaixo do limite ainda cabe flagrante por tráfico, se houver sinais de venda (embalagem, balança, registros); acima dele, o juiz pode reconhecer o uso (p. 18).
+- **Homotransfobia × liberdade religiosa:** a repressão penal não alcança a manifestação religiosa, **salvo discurso de ódio**. O conceito de racismo ultrapassa o aspecto biológico (Passo Estratégico, PDF 32, p. 80).
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q40 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1648,6 +1706,11 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **Senado (2008 · Advogado · ID 4000120773 · Gab C · p. 115):** correta: pela presunção de inocência, a prisão decretada antes do trânsito em julgado tem **natureza cautelar**.
 > - **Senado (2008 · ID 4001375906 · adaptada · Gab Errado · p. 116):** "nenhum brasileiro será extraditado, exceto por tráfico e terrorismo": errado, a exceção é só do naturalizado e não inclui terrorismo.
 > - **SEFAZ-RJ (2011 · Analista de Controle Interno · ID 34239684 · Gab D · p. 117):** processo previdenciário sem solução após dez anos: viola a **duração razoável do processo**.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 4)
+> - FGV, CGM Niterói 2024 (Auditor) → ação de grupo armado: a CF prevê inafiançável e imprescritível; **não** prevê "insuscetível de graça ou anistia" (gab. B, p. 5).
+> - FGV, STN 2024 (Auditor Federal) → proibir para sempre o condenado de dirigir banco: inconstitucional (pena de caráter perpétuo) (gab. B, p. 6).
+> - FGV, TCE-PA 2024 (Auditor) → pena permitida: privação da liberdade; pena proibida: trabalhos forçados (gab. A, p. 9).
 
 ## Remédios Constitucionais (art. 5º, LXVIII a LXXIII e LXXVII da CF/1988)
 
@@ -1909,6 +1972,15 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/374?indic
 - Proibições ao trabalho do menor (XXXIII): menores de 18 anos, trabalho noturno/perigoso/insalubre; menores de 16, qualquer trabalho, exceto aprendiz a partir dos 14; menores de 14, nenhum trabalho.
 - **Trabalhadores domésticos** — direitos estendidos pela EC 72/2013 (parágrafo único do art. 7º): limitação da duração do trabalho normal a 8h diárias/44h semanais (XIII), remuneração superior do trabalho noturno (IX) e do serviço extraordinário em ao menos 50% (XVI), entre outros incisos listados no parágrafo único, condicionados à simplificação das obrigações tributárias da relação de trabalho.
   - Não estendidos aos domésticos: piso salarial proporcional à extensão e complexidade; participação nos lucros/resultados e na gestão da empresa; jornada de 6h em turnos ininterruptos de revezamento; proteção do mercado de trabalho da mulher; adicional para atividades penosas/insalubres/perigosas; proteção em face da automação; prescrição de 5 anos (2 após extinção do contrato); vedação de distinção entre trabalho manual/técnico/intelectual; igualdade entre vínculo permanente e trabalho avulso.
+- **"Escolhas trágicas":** recurso público é escasso; atender a uma necessidade é deixar de atender a outra. É a tensão que o Judiciário enfrenta ao tutelar direitos sociais (Passo Estratégico, PDF 5, p. 14).
+- **Salário-maternidade sem carência:** é inconstitucional exigir **10 meses** só de autônomas, seguradas especiais e facultativas: fere a isonomia (Passo Estratégico, PDF 32, p. 23). Ver [[P2 - Direito Previdenciário#Jurisprudência do STF na seguridade: saúde, previdência e assistência]].
+- **Plano de dispensa incentivada:** a adesão voluntária dá quitação **ampla e irrestrita**, <mark style="background:#fff88f">se isso constar do acordo coletivo</mark> e dos demais instrumentos assinados com o empregado (Passo Estratégico, PDF 32, p. 88).
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 5)
+> - FGV, SES-MT 2024 (Técnico superior) → são direitos sociais expressos no art. 6º: trabalho, lazer e transporte (gab. A, p. 16).
+> - FGV, Câmara dos Deputados 2024 (Analista) → projeto que fixa 30 anos para cobrar FGTS não depositado: inconstitucional; vale o prazo do art. 7º, XXIX, de **5 anos** (Tema 608) (gab. B, p. 19).
+> - FGV, Pref. Macaé 2024 (Médico Perito) → art. 7º: redução dos riscos do trabalho por normas de saúde, higiene e segurança (gab. E, p. 21).
+> - FGV, CNU 2025 (Intermediário, Saúde) → com 13 anos não se trabalha nem como aprendiz (gab. A, p. 22).
 
 #### Aprofundamento: Linha do Tempo das ECs do Art. 6º, Reserva do Possível × Mínimo Existencial e Direitos dos Trabalhadores (Art. 7º) *(7. Direitos Sociais e de Nacionalida, pp. 3–18)*
 
@@ -2091,13 +2163,15 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/375?indic
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** literalidade — Português equiparado e cargo eletivo; a certa é "(E) pode concorrer a cargo eletivo, salvo nos casos previstos na Constituição de 1988, se houver reciprocidade em favor de brasileiros."
 > **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q33]]
-    
+
 #### Espécies de Nacionalidade (Brasileiros Natos e Naturalizados
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3247?indice=1&materia=370)
 
 Brasileiro nato:
 - Nascido na República Federativa do Brasil, <mark class="prova" style="background:rgba(0,170,170,0.28)">ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país</mark> (⚠️ se estiverem, o filho é estrangeiro mesmo nascendo em solo brasileiro).
+- **Filho adotivo nascido no exterior:** adotado por brasileiro e registrado no órgão consular competente, é **brasileiro nato** (art. 12, I, "c", com o art. 227, § 6º) (Passo Estratégico, PDF 6, p. 5).
+- **Naturalização extraordinária e posse em cargo:** <mark>basta o requerimento</mark>; o reconhecimento tem efeito **declaratório** e retroage à data do pedido (Passo Estratégico, PDF 32, p. 94).
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q43 (gab. D · preliminar)
 > **Trecho usado:** "Nascido na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país"
@@ -2110,6 +2184,9 @@ Brasileiro naturalizado (nacionalidade secundária/derivada):
 - Naturalização ordinária: originários de países de língua portuguesa — residência de 1 ano ininterrupto + idoneidade moral.
 - Naturalização extraordinária: estrangeiros de qualquer nacionalidade, residentes há mais de 15 anos ininterruptos, sem condenação penal, mediante requerimento.
 - STF: cumpridos os requisitos, há direito subjetivo à nacionalidade; o reconhecimento tem efeito declaratório, não constitutivo.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 6)
+> - FGV, TCE-RR 2025 (Auditor) → nascido no exterior, filho de brasileira naturalizada que não estava a serviço do Brasil: pode ser governador, desde que **opte** pela nacionalidade brasileira (gab. A, p. 10).
         
 ##### Quadro Sistemático das Hipóteses de Brasileiro Nato (art. 12, I, *a*, *b* e *c*) e Naturalizado (art. 12, II, *a* e *b*) *(7. Direitos Sociais e de Nacionalida, pp. 24–35)*
 
@@ -2213,6 +2290,10 @@ Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalizaçã
 > - **TCE-GO (2024 · Analista de Controle Externo · ID 4001662766 · Gab E · p. 36):** brasileira que se naturalizou voluntariamente austríaca após casamento **não perdeu** a nacionalidade brasileira; para perdê-la, precisa fazer **pedido expresso à autoridade brasileira** (EC 131/2023).
 > - **Câmara dos Deputados (2023 · Consultor · ID 4001480613 · Gab B · p. 41):** perda da nacionalidade (EC 131/2023): cancelamento da naturalização **por sentença judicial** em virtude de fraude no processo de naturalização ou **atentado contra a ordem constitucional e o Estado Democrático** (art. 12, § 4º, I).
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 6)
+> - FGV, CGM Niterói 2024 (Auditor) → filha de brasileiros a serviço de empresa **privada**, nunca registrada nem residente: só depois de adquirir a nacionalidade pode renunciar, se tiver outra (gab. D, p. 12).
+> - FGV, CGM Niterói 2024 (Auditor) → nata e naturalizada que obtêm outra nacionalidade **não perdem** a brasileira (gab. E, p. 15).
+
 #### Extradição, Deportação, Expulsão e Banimento (da Nacionalidade)
 - [ ] status [dom:: 1] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1949?indice=1&materia=370)
@@ -2268,7 +2349,7 @@ Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalizaçã
 > **Um só idioma oficial:** a CF não reconhece línguas indígenas ou de comunidades imigrantes como "co-oficiais" a nível nacional — mas isso não impede que Municípios, por lei própria, oficializem outras línguas em seu território (o que já ocorre em municípios com forte presença indígena ou de colonização alemã/italiana, sem violar o art. 13 — a oficialização municipal soma-se à nacional, não a substitui).
         
 ### Direitos Políticos (arts. 14 a 16 da CF/1988)
-    
+
 #### Soberania Popular (Voto, Plebiscito, Referendo, Iniciativa Popular), Alistamento e Elegibilidade
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indice=1&materia=370)
@@ -2330,6 +2411,9 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indi
 > - **OAB XII (2013 · Exame · ID 4000701465 · Gab C · p. 69):** brasileiro naturalizado de 29 anos **pode ser eleito Deputado Federal** (21 anos), mas **não pode presidir a Câmara dos Deputados** (privativo de nato).
 > - **TJ-AM (2013 · Assistente · ID 1687366926 · Gab D · p. 71):** idade mínima constitucional correta: **18 anos para Vereador** (Deputado e Prefeito = 21).
 > - **SUDENE-PE (2013 · Analista · ID 1135925727 · Gab B · p. 74):** têm voto **facultativo** os **maiores de 70 anos** (art. 14, § 1º, II, *b*).
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 7)
+> - FGV, TCE-TO 2022 (Analista) → analfabeto é inelegível, mas tem direitos políticos (pode votar) (gab. B, p. 16).
 
 #### Inelegibilidades (Direitos Políticos)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-25
@@ -2448,6 +2532,11 @@ Em resumo, considerando a substituição ou sucessão para o cargo de titular do
 > - **TJ-AM (2013 · Analista · ID 1568841052 · Gab B · p. 73):** corretas I e II: basta documento oficial com foto para votar (sem portar o título) e **SV 18** (dissolução conjugal no curso do mandato não afasta inelegibilidade reflexa).
 > - **Senado Federal (2011 · Técnico · ID 4000656906 · Gab C · p. 75):** incorreta: o prazo de 15 dias da **AIME** conta-se da **diplomação**, e não da posse (art. 14, § 10).
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 7)
+> - FGV, CGM Niterói 2024 (Auditor) → há inelegibilidade constitucional afastável pela **desincompatibilização** (gab. C, p. 12).
+> - FGV, CGM Cuiabá 2025 (Auditor) → quem não tem mandato só fica inelegível em parte dos entes por **parentesco** (inelegibilidade reflexa) (gab. A, p. 13).
+> - FGV, TCE-TO 2022 (Auditor) → prefeito reeleito não disputa terceiro mandato seguido de prefeito, **nem em outro Município** (gab. C, p. 17).
+
 #### Perda e Suspensão dos Direitos Políticos
 - [ ] status [dom:: 2] [peso:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1882?indice=1&materia=370)
@@ -2493,6 +2582,13 @@ Ou seja, **ao cumprir sua pena, João recuperou seus direitos políticos**, o q
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indice=1&materia=370)
 - A formação de **coligação** é faculdade dos partidos políticos para a disputa do pleito (art. 6º, caput, Lei nº 9.504/97), com existência **temporária**, restrita ao processo eleitoral.
+- **Partidos e eleições no STF (Passo Estratégico, PDFs 9 e 32):**
+  - **Candidatura nata:** **não existe**; fere a isonomia entre candidatos e a autonomia partidária (PDF 9, p. 6).
+  - **Doação oculta** (sem individualizar o doador): **inconstitucional** (PDF 9, p. 11; PDF 32, p. 22).
+  - **Votação nominal mínima de 10% do quociente eleitoral** para ocupar vaga proporcional: **constitucional** (PDF 32, p. 110).
+  - **Sobras de vagas:** é constitucional dispensar o partido de ter atingido o quociente eleitoral (PDF 32, p. 110).
+  - **Criação e fusão:** é constitucional não contar assinatura de eleitor filiado a outra legenda e proibir fusão ou incorporação de partido com **menos de 5 anos** (PDF 32, p. 110).
+  - **Federações:** a Lei 14.208/2021 é constitucional, com registro no **mesmo prazo dos partidos**. As formadas em 2022 podem mudar para as eleições de 2026 antes dos 4 anos, sem sanção (PDF 32, p. 110).
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q34 (gab. B · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -2552,6 +2648,13 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 > - **TJDFT (2022 · Oficial de Justiça · ID 4001070717 · Gab C · p. 19):** deputado federal eleito por partido que **não atingiu a cláusula de barreira**: tem a **faculdade de se filiar, sem perda do mandato**, a partido que a tenha atingido, **sem computar** a migração para fundo partidário nem rádio/TV (art. 17, § 5º).
 > - **PM-RJ (2021 · Oficial · ID 4000836648 · Gab C · p. 21):** coligações partidárias (art. 17, § 1º, EC 97/2017): permitidas nas eleições majoritárias (**Governador e Prefeito**), **sem obrigatoriedade de vinculação** entre esferas (vedadas nas proporcionais, como Vereador).
 > - **ALE-RJ (2016 · Especialista · ID 1653074074 · Gab C · p. 21):** recebimento de recursos financeiros de **governantes estrangeiros** por partido político: **inadmissível em hipótese alguma** (art. 17, II).
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 9)
+> - FGV, ADAB 2024 (Fiscal) → partido tem autonomia sobre estrutura interna e órgãos permanentes e **provisórios** (gab. C, p. 12).
+> - FGV, PM-RJ 2024 (Oficial) → eleita por partido que não atingiu a cláusula de desempenho pode migrar, sem perder o mandato, para partido que a atingiu (gab. E, p. 14).
+> - FGV, TJ-MT 2024 (Analista) → partido não pode ser regional nem fazer coligação proporcional; pode disciplinar os órgãos provisórios (gab. C, p. 15).
+> - FGV, TJ-AP 2024 (Analista) → coligação cabe para senador (majoritária), sem vinculação com as candidaturas estaduais (gab. A, p. 16).
+> - FGV, Câmara de Fortaleza 2024 (Consultor) → F, V, F: a criação é livre; a autonomia é assegurada; organização paramilitar é vedada (gab. D, p. 17).
 
 # Bloco B:
 ## - Organização do Estado (arts. 18 a 33);
@@ -2641,6 +2744,22 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 | Ilhas fluviais e lacustres | As situadas **nas zonas limítrofes com outros países** (IV) | As **não pertencentes à União** (III) |
 | Ilhas oceânicas e costeiras | Sim, **excluídas as que contenham a sede de Municípios**, exceto as áreas afetadas ao serviço público e a unidade ambiental federal, e as do art. 26, II (IV) | As **áreas** nelas que estiverem no seu domínio, excluídas as sob domínio da União, Municípios ou terceiros (II) |
 | Terras devolutas | As **indispensáveis** à defesa das fronteiras, fortificações e construções militares, vias federais de comunicação e preservação ambiental, definidas em lei (II) | As **não compreendidas** entre as da União (IV) |
+
+**Lei estadual diante do STF: pode × não pode** *(Passo Estratégico, PDF 32)*
+
+| Tema da lei estadual | Pode? | Motivo |
+| --- | --- | --- |
+| Acúmulo de franquia de minutos; taxa do segundo ponto de internet; gráfico de velocidade na fatura | **Não** | telecomunicações, art. 22, IV (p. 103–104) |
+| Bloqueador de sinal de celular em presídio | **Não** | telecomunicações (p. 103) |
+| Cancelar multa de fidelidade de quem perdeu o emprego | <mark style="background:#fff88f">Sim</mark> | não mexe na estrutura do serviço nem no contrato administrativo (p. 105) |
+| Cinto de segurança; farol aceso em rodovia | **Não** | trânsito e transporte (p. 104 e 108) |
+| Porte de arma (atirador, servidor da polícia penal) | **Não** | material bélico, arts. 21, VI, e 22, XXI (p. 40) |
+| Crime de incêndio em floresta e inafiançabilidade | **Não** | direito penal e processual (p. 40) |
+| Pesca amadora e semiprofissional | **Não** | excede a competência concorrente (p. 105) |
+| Isenção de direitos autorais para entidade filantrópica | **Não** | competência privativa da União (p. 105) |
+| Dispensa da carteira da Ordem dos Músicos | **Não** | condições de exercício de profissão (p. 105) |
+| Assinatura física do idoso em contrato de crédito | <mark style="background:#fff88f">Sim</mark> | consumidor, competência suplementar (p. 108) |
+| Licitação com propostas antes da habilitação | <mark style="background:#fff88f">Sim</mark> | competência dos entes para esse procedimento (p. 40) |
 
 > [!tip]- Lupa: de quem é o bem (União × Estado)
 > **A ideia em uma frase:** a União fica com o bem que tem **alcance nacional ou internacional** (fronteira, mais de um Estado, outro país, defesa). O Estado fica com o **resto**, e por isso quase todo inciso do art. 26 é residual ("não pertencentes à União", "não compreendidas entre as da União").
@@ -2803,6 +2922,14 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > - **Fiocruz (2010 · Assistente · ID 4001385474 · Gab A · p. 240):** previdência social, proteção e defesa da saúde: competência **concorrente** entre União, Estados e DF (art. 24, XII).
 > - **Fiocruz (2010 · Assistente · ID 4001385473 · Gab D · p. 240):** princípio geral da repartição constitucional de competências: **preponderância do interesse**.
 
+> [!tip]- Lupa: quando a lei "de consumidor" vira lei de telecomunicação
+> **A ideia em uma frase:** o Estado protege o cliente, mas não reescreve o serviço que a União regula.
+> **Passo a passo:** (1) veja quem explora o serviço: telefonia e internet são da União; (2) veja o que a lei muda: se altera tarifa, franquia ou obrigação técnica da operadora, invade; (3) se fica só na relação com o cliente e não mexe no contrato de concessão, pode.
+> **O erro clássico:** ler "consumidor" no enunciado e marcar competência concorrente. A multa de fidelidade passou; a franquia de minutos, não.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 11)
+> - FGV, TCE-RR 2025 (Auditor) → tema sobre o qual a União legisla: o Estado pode legislar com delegação por **LC** (privativa) ou na **falta de norma geral** (concorrente) (gab. E, p. 41).
+
 ### Estados Federados - Organização, Competências, Bens (arts. 25 a 28 da CF/1988)
 - [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-23
 
@@ -2909,6 +3036,8 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 
 - (VII) O total da despesa com a remuneração dos Vereadores <mark>não pode ultrapassar 5% da receita do Município</mark>. (VIII) **Inviolabilidade** dos Vereadores por opiniões, palavras e votos <mark>no exercício do mandato e na circunscrição do Município</mark>. (IX) Proibições e incompatibilidades similares às dos congressistas e dos deputados estaduais. (X) <mark>Julgamento do Prefeito perante o Tribunal de Justiça</mark>. (XII) Cooperação das associações representativas no planejamento municipal. (XIII) **Iniciativa popular** de projetos de lei de interesse específico do Município, da cidade ou de bairros: <mark>pelo menos 5% do eleitorado</mark>. (XIV) Perda do mandato do Prefeito nos termos do art. 28, § 1º (o PDF anota: onde se lê "parágrafo único", leia-se § 1º, por força da EC 19/1998). *(p. 31)*
 - ⚠️ A inviolabilidade do Vereador tem **limite territorial** (circunscrição do Município). O inciso VIII não fala em imunidade.
+- **Fogos com estampido:** lei municipal **pode proibir** (meio ambiente no interesse local e proteção à saúde), em harmonia com as normas dos demais entes (Passo Estratégico, PDF 32, p. 41).
+- **Agência bancária:** o Município pode exigir porta eletrônica com detector, câmera, sanitário e cadeira de espera (Passo Estratégico, PDF 32, p. 109). O tempo de fila também é interesse local, em **banco** e em **cartório** (p. 109).
 
 > [!quote]- Texto literal: art. 29, caput e incisos I a XIV (CF/88 EC 139, p. 29–31)
 > Art. 29. O Município reger-se-á por lei orgânica, votada em dois turnos, com o <mark style="background:rgba(255,0,0,0.25)">interstício mínimo de dez dias</mark>, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará, atendidos os princípios estabelecidos nesta Constituição, na Constituição do respectivo Estado e os seguintes preceitos:
@@ -3456,6 +3585,9 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: o art. 40 (RPPS) e o art. 41, citados nos §§ 10 a 15.
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: o inciso XXII (administrações tributárias) convive com o sigilo do art. 198 do CTN.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 12)
+> - FGV, TCE-PA 2024 (Auditor) → princípio implícito que limita a autotutela e embasa o fato consumado: **segurança jurídica** (gab. C, p. 47).
+
 #### Complemento Jurisprudencial: Nepotismo (SV 13 e Cargos Políticos — Tema 1.000), Prescrição de Ressarcimento ao Erário (Temas 666, 897 e 899) e Teto em Acumulação Lícita (Temas 377 e 384) *(10. Aula 05 - Administração Pública, pp. 3–37)*
 
 - **Vedação ao Nepotismo (Súmula Vinculante 13 vs. Exceção dos Cargos de Natureza Política — Tema 1.000):**
@@ -3551,6 +3683,14 @@ Resumo tec:
 - Art. 39, § 9º (EC 103/2019): proíbe a incorporação de vantagens de caráter temporário ou vinculadas ao exercício de cargo em comissão ou de função de confiança à remuneração do cargo efetivo.
 - **Reintegração** (art. 41, § 2º): forma de provimento derivado pela qual o servidor estável, invalidada por sentença judicial sua demissão, retorna ao cargo. O eventual ocupante da vaga, se estável, é reconduzido ao cargo de origem sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço.
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Mandato eletivo do servidor** (art. 38)</mark>: mandato eletivo federal, estadual ou distrital afasta o servidor do cargo, que passa a receber a remuneração do mandato. Mandato municipal: Prefeito é afastado e opta pela remuneração (cargo ou mandato); <mark class="prova" style="background:rgba(0,170,170,0.28)">Vereador acumula cargo e mandato se houver compatibilidade de horários (recebendo as duas remunerações) ou opta por uma, afastando-se do cargo, se não houver</mark>. Em qualquer caso de afastamento para mandato eletivo, o tempo de serviço conta para todos os efeitos legais, exceto para promoção por merecimento (art. 38, IV).
+- **"Penduricalhos" (STF, repercussão geral, março de 2026)** *(Passo Estratégico, PDF 12, p. 26–27; tese só do PDF, sem conferência no site do STF)*
+  - **Quem cria:** para a **magistratura e o MP**, verba remuneratória, indenizatória ou auxílio só por **lei federal** (art. 37, § 11) ou decisão do STF. Resolução conjunta CNJ/CNMP uniformiza as rubricas.
+  - **Dois limites até a lei sair:** parcela por **antiguidade** de até <mark style="background:#fff88f">35% do subsídio</mark>; **soma** das demais parcelas autorizadas, também de até <mark style="background:#fff88f">35%</mark>.
+  - **Fora dos limites:** 13º, terço de férias, auxílio-saúde com valor comprovado, abono de permanência e gratificação eleitoral.
+  - **Cessam de imediato:** as demais, criadas por decisão administrativa, resolução ou lei estadual (ex.: auxílios natalino, combustível, moradia e alimentação; licença compensatória por acervo).
+  - **Tribunais de Contas, Defensoria e Advocacia Pública:** respeitam o teto e não criam auxílio por resolução; <mark>honorários da Advocacia Pública entram no teto</mark>.
+  - ⚠️ **Não se estende** às outras carreiras, nem por analogia: elas seguem seu estatuto ou a CLT até a lei nacional.
+- **Concurso, teto, acumulação e fato consumado:** a jurisprudência do mesmo caderno está em [[P1 - Direito Administrativo#Acesso a cargos e concurso público (art. 37, I a IV e VIII)]].
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q11 (gab. E · oficial)
 > **Trecho usado:** "Mandato eletivo do servidor (art. 38)"
@@ -3685,6 +3825,9 @@ Resumo tec:
 > - **TJDFT (2022 · Analista · ID 4001064080 · Gab A · p. 185):** lei estadual autorizando incorporação de função de confiança/cargo em comissão ao cargo efetivo: **inconstitucional** (art. 39, § 9º).
 > - **ALE-MA (2023 · Consultor · ID 4001384623 · Gab C · p. 192):** subsídio estendido a servidores de carreira (art. 39, § 8º): **constitucional**, vedado acréscimo de outra parcela remuneratória à parcela única.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 12)
+> - FGV, Pref. Canaã dos Carajás 2025 (Analista) → cargo extinto: servidor estável em disponibilidade, com remuneração **proporcional ao tempo de serviço** (gab. C, p. 51).
+
 #### Art. 40 da CF/1988 (regime próprio de previdência social, RPPS)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -3810,6 +3953,9 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 > - **PC-AM (2022 · Delegado · ID 4001007115 · Gab E · p. 186):** LC estadual de 2021 garantindo **paridade e integralidade** a policiais civis: **inconstitucional** — a CF atual assegura apenas o **reajustamento para preservar o valor real** (art. 40, § 8º).
 > - **TJ-SE (2023 · Técnico · ID 4001427726 · Gab B · p. 188):** aposentadoria especial de servidor **pessoa com deficiência** (art. 40, § 4º-A): estabelecida em **lei complementar do respectivo ente** federativo.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 12)
+> - FGV, TCE-RR 2025 (Auditor) → lei municipal pode pôr comissionado no RGPS e dar critério próprio ao servidor com deficiência; **não** pode criar RPPS novo (gab. D, p. 44).
+
 ### Organização da Administração Pública (Direta e Indireta)
 - [ ] status [dom:: 2] [peso:: 2]
 - Administração Direta: órgãos públicos, sem personalidade jurídica, atuando junto aos entes políticos — centralização.
@@ -3824,6 +3970,9 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 > - **Pref. Rio de Janeiro (2023 · Fiscal de Rendas · ID 4001395744 · Gab C · p. 128):** EP e SEM nas quais o ente detém maioria do capital votante integram a **Administração Indireta** (órgãos da Direta não têm personalidade jurídica).
 > - **RFB (2023 · Auditor Fiscal · ID 4001336321 · Gab E · p. 130):** SEM municipal prestadora de **serviço público típico em regime não concorrencial**: **constitucional** a extensão de prerrogativas de regime de direito público (STF).
 > - **TJ-AL (2017 · Técnico · ID 59150746 · Gab A · p. 169):** entidades da Administração Indireta com personalidade de **direito público**: **autarquias** (EP e SEM são de direito privado).
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 12)
+> - FGV, TCE-PA 2024 (Auditor) → criar órgãos dentro do Tribunal de Contas é **desconcentração**; criar os cargos depende de lei (gab. A, p. 48).
 
 ### Agentes Públicos e Concurso Público (art. 37)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
@@ -3988,6 +4137,10 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 
 ![[Pasted image 20260822170658.png]]
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 14)
+> - FGV, MPU 2025 (Técnico) → subsídio do Presidente e do Vice: ato do Congresso, sem iniciativa nem sanção do Executivo (gab. E, p. 24).
+> - FGV, MPU 2025 (Técnico) → decreto que exorbita da LC regulamentada: o **Congresso** pode sustá-lo (gab. A, p. 26).
+
 #### Resumo do capítulo
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -4075,6 +4228,9 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 > **Como cobrou:** quórum e rito — a certa é "(E) por dois terços da Câmara dos Deputados, será ele submetido a julgamento perante o Senado Federal, ficando suspenso de suas funções após a instauração do processo pelo Senado Federal e, se decorrido o prazo de cento e oitenta dias… sem prejuízo do regular prosseguimento do processo"; (A) a (D) trocam quórum, órgão julgador e efeito do prazo
 > **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q45]]
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 14)
+> - FGV, MPE-RJ 2025 (Analista) → Assembleia cria seus cargos por **resolução**: constitucional, por simetria com o modelo federal (gab. C, p. 27).
+
 ### - Do Senado Federal (art. 52 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/398?indice=1&materia=1951)
@@ -4154,6 +4310,9 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **SEGEP-MA (2012 · Delegado · ID 1501443927 · Gab C · p. 94):** deputado escrevendo crítica literária em jornal: **não há imunidade parlamentar** (sem nexo com o mandato), mas incabível dano moral pela **livre manifestação do pensamento**.
 > - **SEFAZ-RJ (2011 · Analista · ID 34253148 · Gab E · p. 95):** deputado federal preso em flagrante de crime inafiançável: autos remetidos em 24h à **Câmara dos Deputados** (art. 53, § 2º).
 
+> [!warning]- Foro por prerrogativa: frase do Passo que não foi gravada
+> O Passo Estratégico (PDF 14, p. 16) diz que o foro alcança crimes cometidos "tanto antes como depois da diplomação". Não entrou como regra: diverge da exigência de crime cometido no cargo e ligado à função (AP 937). O próprio PDF só menciona esse vínculo ao tratar do foro que continua depois do mandato. ⚠️ Conferir no site do STF.
+
 ### - Das Reuniões (art. 57 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1883?indice=1&materia=1951)
@@ -4181,6 +4340,12 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 ### - Das Comissões Parlamentares - Permanentes e Temporárias (art. 58 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2079?indice=1&materia=1951)
+
+- **CPI no STF (Passo Estratégico, PDF 32, p. 115–116):**
+  - A maioria **não pode travar** a CPI deixando de indicar membros: a investigação é direito público subjetivo da **minoria**.
+  - O regimento interno **pode fixar número máximo** de CPIs simultâneas.
+  - Cabe mais de um fato, se todos forem determinados; fato novo entra por **aditamento**.
+  - <mark>Magistrado não pode ser intimado</mark> para explicar **ato jurisdicional** (separação de poderes).
 
 > [!quote]- Texto literal: art. 58, caput e §§ 1º a 4º (Planalto)
 > Art. 58. O Congresso Nacional e suas Casas terão comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas no respectivo regimento ou no ato de que resultar sua criação.
@@ -4215,6 +4380,10 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **AL-MT (2013 · Procurador · ID 934036647 · Gab D · p. 87):** quebra de sigilo bancário por CPI exige **aprovação da maioria absoluta** dos membros da comissão (STF) e fundamentação; criação de CPI não se submete a recurso ao Plenário.
 > - **CONDER-BA (2013 · Advogado · ID 1457279332 · Gab D · p. 88):** F–F–F: CPI **não** pode convocar magistrado para explicar ato jurisdicional nem violar o direito ao silêncio do investigado.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 14)
+> - FGV, Pref. Niterói 2025 (Advogado) → comissão da Câmara convoca Ministro de Estado; não convoca governador nem Ministro do STJ (gab. E, p. 25).
+> - FGV, CVM 2024 (Analista) → CPI quebra sigilo de **dados** telefônicos e fiscal; **não** decreta interceptação telefônica (gab. E, p. 30).
+
 ### Processo Legislativo Ordinário, Leis Complementares, Iniciativa e Veto (arts. 59, 61 e 63 a 69)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -4226,6 +4395,8 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 - **Emendas parlamentares em projetos de iniciativa reservada (art. 63):** **não é admitido aumento da despesa prevista** nos projetos de iniciativa exclusiva do Presidente (ressalvadas leis orçamentárias, art. 166, §§ 3º e 4º) e nos de organização administrativa da Câmara, do Senado e dos Tribunais federais; além disso, o STF exige **pertinência temática** *(PDF 13, pp. 18–22)*.
 - **Casa iniciadora e regime de urgência (arts. 64 e 65):** projetos do Presidente, STF e Tribunais Superiores **iniciam na Câmara dos Deputados** (art. 64). O Presidente pode pedir **urgência** apenas nos projetos de **sua iniciativa** (45 dias na Câmara + 45 dias no Senado + 10 dias para emendas do Senado, sob pena de sobrestamento das demais deliberações, exceto as com prazo constitucional). Projeto emendado pela Casa revisora **volta à Casa iniciadora**, que decide sobre as emendas (rejeitando-as ou aprovando-as) e envia à sanção; rejeitado, só pode ser reapresentado na **mesma sessão legislativa** mediante proposta da **maioria absoluta** dos membros de qualquer das Casas (art. 67).
 - **Sanção, veto e promulgação (art. 66):** prazo de **15 dias úteis** para o Presidente sancionar ou vetar (silêncio = **sanção tácita**). O veto pode ser jurídico (inconstitucionalidade) ou político (contrariedade ao interesse público), **total ou parcial** (abrangendo texto integral de artigo, parágrafo, inciso ou alínea); motivos comunicados em **48 horas** ao Presidente do Senado. Apreciado em **sessão conjunta** do Congresso em **30 dias**, só é rejeitado pelo voto da **maioria absoluta** dos Deputados e Senadores (votação aberta — EC 76/2013). Promulgação em **48 horas** pelo Presidente da República; se não o fizer, pelo Presidente do Senado (48h) e, na omissão deste, pelo Vice-Presidente do Senado. **Parte não vetada** pode ser promulgada de imediato, sem aguardar apreciação dos vetos (STF).
+- **Veto parcial derrubado:** a parte não vetada segue sua vigência normal. A parte vetada só vira lei quando promulgada e publicada após a rejeição; integra a mesma lei, <mark style="background:#fff88f">sem efeito retroativo</mark> (Passo Estratégico, PDF 32, p. 118).
+- **Lei complementar exigida só pela Constituição estadual:** se a CF pede lei ordinária, a exigência **viola a simetria** (Passo Estratégico, PDF 16, p. 17; PDF 32, p. 106). Aprovada como LC mesmo assim, não há vício formal: ela é **materialmente ordinária** e se altera por maioria simples (PDF 16, p. 17).
 
 > [!quote]- Texto literal: CF/88, arts. 59, 61, 63 a 67 e 69 (Planalto, 05/12/2026)
 > Art. 59. O processo legislativo compreende a elaboração de:
@@ -4323,6 +4494,10 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **DPE-RJ (2014 · Técnico · ID 1496882816 · Gab E · p. 113):** iniciativa popular **municipal** (art. 29, XIII): projetos de interesse específico do Município, cidade ou bairros, com pelo menos **5% do eleitorado**.
 > - **Hemocentro-SP (2013 · Advogado · ID 1547474839 · Gab C · p. 115):** PL de lei ordinária sobre Direito Civil: iniciativa comum de **qualquer parlamentar** do Congresso Nacional.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 16)
+> - FGV, TCE-RR 2025 (Auditor) → projeto popular (1%, 6 estados, 0,4%) para extinguir Ministério: percentuais certos; erra no **objeto** (iniciativa do Presidente) e na **Casa** (começa na Câmara) (gab. E, p. 26).
+> - FGV, TCE-PA 2024 (Auditor) → substitutivo do Senado volta à Câmara e, se aprovado, vai à sanção ou veto (gab. C, p. 33).
+
 ### Medidas Provisórias e Leis Delegadas (arts. 62 e 68)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -4332,6 +4507,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
   - **Prazo, prorrogação e trancamento de pauta (art. 62, §§ 3º, 6º, 7º, 10 e 11):** vigência de **60 dias**, prorrogável **uma única vez por igual período** (total 120 dias; prazo suspenso no recesso). Se não apreciada em **45 dias**, entra em regime de urgência (trancamento de pauta na Casa em que estiver, ficando sobrestadas apenas as demais deliberações legislativas daquela Casa — STF: só projetos de lei ordinária). **Vedada a reedição na mesma sessão legislativa** de MP rejeitada ou que perdeu eficácia por decurso de prazo (§ 10). Se não for editado decreto legislativo em **60 dias** após rejeição/perda de eficácia, as relações jurídicas constituídas durante sua vigência conservam-se por ela regidas (§ 11).
   - **MP e Súmula Vinculante (STF):** o Presidente pode editar MP contrária à Súmula Vinculante, pois exerce função **legislativa** (e a SV não vincula o legislador).
 - **Leis Delegadas (art. 68):** elaboradas pelo Presidente da República mediante solicitação de delegação ao Congresso Nacional, que a concede por **resolução** especificando conteúdo e termos *(PDF 13, pp. 50–55)*. **Vedações (art. 68, § 1º):** atos de competência exclusiva do Congresso, privativa da Câmara/Senado, matéria reservada a **lei complementar**, organização do Judiciário/MP, nacionalidade/cidadania/direitos individuais, políticos e eleitorais, e **PPA, LDO e orçamentos**.
+- **ADI por vício material contra MP convertida em lei sem alterações:** a conversão **não prejudica** a ação, porque o conteúdo é o mesmo (Passo Estratégico, PDF 32, p. 66). O aditamento da inicial está no aviso de [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]].
 
 > [!quote]- Texto literal: CF/88, arts. 62 e 68 (Planalto, 05/12/2026)
 > Art. 62. Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional. (Redação dada pela Emenda Constitucional nº 32, de 2001)
@@ -4394,6 +4570,10 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **TJ-PA (2009 · Juiz · ID 1248013518 · Gab B · p. 111):** incorreta: MP para instituir/majorar tributos **não** se restringe a despesas imprevisíveis e urgentes (essa exigência é dos créditos extraordinários).
 > - **Senado Federal (2008 · Analista · ID 4000652639 · Gab E · p. 112):** exceção às vedações de MP: MP que **institua ou majore tributos** é admitida.
 > - **TCE-BA (2013 · Analista · ID 55289751 · Gab D · p. 114):** **vedada a reedição, na mesma sessão legislativa**, de MP após veto presidencial ao projeto de lei de conversão modificado (STF / art. 62, § 10).
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 16)
+> - FGV, CGM Cuiabá 2025 (Auditor) → MP sobre repasse de receitas: erra no **objeto** (matéria de LC) e na data da perda de eficácia (desde a **edição**, não do 120º dia) (gab. B, p. 29).
+> - FGV, SEFAZ-PR 2025 (Auditor Fiscal) → MP de processo civil: o vício é só o **objeto**; projeto ainda em votação não a impede, e a lei de conversão sem mudanças é promulgada pelo Congresso (gab. C, p. 31).
 
 ### Reforma Constitucional e Emendas (art. 60)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4507,6 +4687,9 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-02
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/403?indice=1&materia=1951)
 
+- **Súmula 347 do STF:** reafirmada como compatível com a CF/88. O Tribunal de Contas pode **afastar no caso concreto** (*incidenter tantum*) a norma inconstitucional, se imprescindível ao controle externo; <mark>não faz controle abstrato</mark> (Passo Estratégico, PDF 32, p. 91; PDF 15, p. 7). Ver [[P1 - Direito Administrativo#Tribunais de Contas: competências, registro e execução]].
+- **Convênio do Executivo:** é inconstitucional exigir **autorização prévia do Legislativo** (Passo Estratégico, PDF 32, p. 90).
+
 > [!quote]- Texto literal: art. 71, caput, incisos I a XI e §§ 1º a 4º (Planalto)
 > Art. 71. O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União, ao qual compete:
 > I - apreciar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio que deverá ser elaborado em sessenta dias a contar de seu recebimento;
@@ -4569,6 +4752,14 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **SUDENE-PE (2013 · Analista · ID 1156177792 · Gab A · p. 121):** TC pode **imputar multa** com eficácia de **título executivo extrajudicial** (art. 71, VIII e § 3º).
 > - **INEA-RJ (2013 · Advogado · ID 1531986237 · Gab B · p. 122):** sustação de **contrato administrativo** (art. 71, § 1º): competência do **Congresso Nacional** (não diretamente do TCU, que só susta se o Congresso/Executivo ficarem inertes por 90 dias).
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
+> - FGV, TCE-RR 2025 (Auditor) → Tribunal de Contas faz inspeções e auditorias por **iniciativa própria** nos três Poderes (gab. D, p. 16).
+> - FGV, TCE-PA 2024 (Auditor) → depende do Legislativo: o julgamento das contas do **chefe do Executivo** (gab. A, p. 22).
+> - FGV, TCE-PA 2024 (Auditor) → aspectos do art. 70: legalidade, **legitimidade**, economicidade, subvenções e renúncia de receitas (gab. C, p. 24).
+> - FGV, TCE-PA 2024 (Auditor) → argumento pró "jurisdição de contas": a competência para **julgar** contas de administradores e de quem causa prejuízo (gab. D, p. 24).
+> - FGV, TCE-BA 2023 (Auditor) → registro de aposentadoria: passados 5 anos da chegada ao tribunal, não pode mais negar; dentro do prazo, pode negar sem contraditório prévio (gab. D, p. 25).
+> - FGV, RFB 2023 (Analista-Tributário) → mais de 5 anos da chegada ao TCU: ato considerado **registrado** (Tema 445); o prazo não corre da concessão (gab. E, p. 26).
+
 ### - Sistema de Controle Interno (art. 74 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2635?indice=1&materia=1951)
@@ -4590,6 +4781,9 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > [!example]- Questões FGV — Sistema de Controle Interno, art. 74 (PDF 12 — 2 questões FGV)
 > - **PM-RJ (2021 · Oficial · ID 4000836585 · Gab A · p. 107):** controle interno ao tomar conhecimento de irregularidade/ilegalidade (art. 74, § 1º): deve dar ciência ao **Tribunal de Contas**, **sob pena de responsabilidade solidária**.
 > - **Hemocentro-SP (2013 · Auditor · ID 1572700812 · Gab E · p. 123):** finalidade do controle interno (art. 74, II): **comprovar a legalidade e avaliar resultados, quanto à eficácia e eficiência**, da gestão orçamentária, financeira e patrimonial.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
+> - FGV, STN 2024 (Auditor Federal) → controle interno que sabe da irregularidade e não avisa o externo responde **solidariamente** (gab. E, p. 18).
 
 ### - Tribunais de Contas Estaduais, Distrital e Municipais
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-02
@@ -4822,6 +5016,9 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - [[P1 - Direito Constitucional#- Do Senado Federal (art. 52 da CF/1988)]]: a lista de nomeações do inciso XIV pode ser ampliada por **lei ordinária** (art. 52, III, f), como em [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q36]].
 > - [[P1 - Direito Constitucional#- Da Câmara dos Deputados (art. 51 da CF/1988)]]: a tomada de contas do Presidente que não as prestou em 60 dias (art. 51, II).
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 17)
+> - FGV, ALEMA 2023 (Consultor) → representante diplomático **estrangeiro**: acreditado pelo Presidente, sem manifestação do Legislativo (gab. C, p. 24).
+
 ### Atribuições delegáveis (art. 84, parágrafo único)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -4849,6 +5046,9 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 
 > [!example]- Cobrado em prova (questões do PDF)
 > - Adaptada (SEFA/PA 2026) → prover e extinguir cargos federais é "na forma da **lei**", não de lei complementar (PDF 14, p. 23).
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 17)
+> - FGV, TJ-AP 2024 (Analista) → só são delegáveis as atribuições que a CF indica; o PGR é delegatário e **não** é subordinado ao Presidente (gab. B, p. 22).
 
 ### Crimes de responsabilidade (art. 85)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4952,6 +5152,9 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - CEBRASPE, MJSP 2021 → a CF prevê expressamente que o Ministro **referenda** os decretos do Presidente (certo) (PDF 14, p. 34).
 > - Adaptada (TRT 1ª Região 2025) → o Ministro expede instruções para a execução das leis, decretos e regulamentos (certo) (PDF 14, p. 35).
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 17)
+> - FGV, MPU 2025 (Técnico) → regulamentar a lei: decreto do Presidente com referendo do Ministro, ou ato (instrução) do próprio **Ministro** (gab. D, p. 25).
+
 ### Conselho da República e Conselho de Defesa Nacional (arts. 89 a 91)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -5042,6 +5245,15 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
   - **Vedações (parágrafo único):** exercer, ainda que em disponibilidade, outro cargo ou função, **salvo uma de magistério**; receber custas/participação em processo; **dedicar-se à atividade político-partidária**; receber auxílios/contribuições; exercer advocacia no juízo ou tribunal do qual se afastou **antes de decorridos 3 anos** do afastamento por aposentadoria ou exoneração (**quarentena de saída**).
 - **Reserva de plenário (art. 97 e SV 10):** somente pelo voto da **maioria absoluta** de seus membros ou dos membros do respectivo órgão especial podem os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.
 - **Conselho Nacional de Justiça — CNJ (art. 103-B):** órgão de **controle interno** do Poder Judiciário (sem função jurisdicional!), composto por **15 membros** (mandato de **2 anos**, admitida **1 recondução**), presidido pelo **Presidente do STF**. Compete-lhe o controle da atuação **administrativa e financeira** do Judiciário e do cumprimento dos deveres funcionais dos juízes (pode rever processos disciplinares julgados há menos de **1 ano**, avocar ou instaurar originariamente, e aplicar remoção/disponibilidade — mas **não pode reformar sentença** nem aplicar **demissão** a juiz vitalício, nem fiscalizar MP/Defensoria).
+- **Remoção × promoção:** pelo art. 93, VIII-A, a <mark>remoção precede a promoção por antiguidade</mark>; a tese contrária do Tema 964 foi **cancelada** (Passo Estratégico, PDF 32, p. 43).
+- **"Uma de magistério" (art. 95):** o STF admite **mais de uma** função de magistério, se não prejudicar a judicatura (Passo Estratégico, PDF 32, p. 43).
+- **Proposta orçamentária (art. 99):** enviada dentro da LDO, o Executivo **não pode cortá-la sozinho**: remete e pede a redução ao **Legislativo**. Vale também para MP e Defensoria (Passo Estratégico, PDF 32, p. 43; PDF 20, p. 5–6).
+- **Limites do CNJ no STF:**
+  - edita **normas primárias**, com fundamento direto na CF (PDF 18, p. 23);
+  - examina a **legalidade**, e não a constitucionalidade, dos atos administrativos (PDF 18, p. 23; PDF 27, p. 11). ⚠️ O PDF 15, p. 7, registra que CNJ, CNMP e TCU podem deixar de aplicar lei inconstitucional no caso concreto, sem que isso seja controle de constitucionalidade;
+  - não revê **ato jurisdicional** e não alcança o STF nem seus Ministros (PDF 32, p. 45);
+  - na revisão disciplinar, pode **agravar ou abrandar** (PDF 32, p. 44).
+- **Estado não cria** conselho de controle do Judiciário com membros de outros Poderes ou entidades (Passo Estratégico, PDF 32, p. 44–45).
 
 > [!quote]- Texto literal: CF/88, arts. 92, 94, 95, 97 e 103-B, caput e §§ 1º a 4º (Planalto, 05/12/2026)
 > Art. 92. São órgãos do Poder Judiciário:
@@ -5288,6 +5500,16 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **TJ-SC (2018 · Técnico · ID 1657601997 · Gab E · p. 134):** competência do Tribunal de Justiça deve ser disciplinada na **Constituição Estadual** (art. 125, § 1º).
 > - **TJ-AM (2013 · Analista · ID 1715398163 · Gab A · p. 135):** litígio entre particular e entidade de **previdência complementar fechada** (STF, Tema 190): competência da **Justiça Comum Estadual**.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 18)
+> - FGV, TCE-GO 2024 (Auditor) → competência originária do TJ: procurar na **Constituição do Estado** (gab. C, p. 50).
+> - FGV, RFB 2023 (Analista-Tributário) → organismo internacional × Município: juiz federal, com **recurso ordinário ao STJ** (gab. D, p. 52).
+> - FGV, TCE-PA 2024 (Auditor) → crime político: juiz federal, com recurso ordinário direto ao **STF** (gab. B, p. 53).
+> - FGV, TCE-RR 2025 (Auditor) → HC **denegado** pelo TJ: recurso ordinário (fundamentação livre) ao **STJ** (gab. B, p. 54).
+> - FGV, TCE-RR 2025 (Auditor) → MS no TJ: recurso ao STJ só da decisão **denegatória**; da concessiva que ofende a CF, o caminho é o STF (gab. D, p. 55).
+> - FGV, CAGE-RS 2025 (Auditor) → ação contra o INSS na Justiça estadual: só se a comarca não for sede de vara federal **e a lei autorizar** (gab. C, p. 57).
+> - FGV, CGM Cuiabá 2025 (Auditor) → só comissionado é do **RGPS**: ação previdenciária na Justiça estadual, se a lei autorizar (gab. C, p. 58).
+> - FGV, Pref. Nova Iguaçu 2024 (Analista) → STF, originária: extradição pedida por Estado estrangeiro (gab. D, p. 59).
+
 ### Dos Precatórios (art. 100 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-09-27
 
@@ -5301,6 +5523,10 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 - **§ 7º:** o Presidente do Tribunal que, por ato comissivo ou omissivo, retardar ou tentar frustrar a liquidação regular de precatórios comete **crime de responsabilidade** e responde também perante o **CNJ**.
 - **§ 8º:** <mark>vedados os precatórios complementares ou suplementares de valor pago</mark> e <mark>o fracionamento, repartição ou quebra do valor da execução para enquadrar parte dele como RPV</mark>.
 - ⚠️ Fracionar é **admitido** para pagar a superpreferência (§ 2º) e **vedado** para transformar parte da execução em RPV (§ 8º).
+- **Precatório no STF (Passo Estratégico, PDF 18, p. 45):**
+  - **Complementação (exceção ao § 8º):** só por **erro material**, **inexatidão aritmética** ou **troca de índice por mudança na lei**.
+  - **§ 9º** (compensação): **inconstitucional**. **§ 11:** afastada a autoaplicabilidade para a União (ADI 7.047 e ADI 7.064).
+  - **Estatais:** execução pelo **regime privado**, fora dos precatórios. ⚠️ A frase do PDF é genérica: não ressalva a estatal que presta serviço público essencial sem concorrência.
 
 > [!quote]- Texto literal: art. 100, §§ 1º, 2º e 5º (CF/88 EC 139, p. 62)
 > § 1º Os débitos de natureza alimentícia compreendem aqueles decorrentes da relação laboral ou previdenciária, independentemente da sua natureza tributária, inclusive os oriundos de repetição de indébito incidente sobre remuneração ou proventos de aposentadoria, bem como indenizações por morte ou por invalidez, fundadas em responsabilidade civil, em virtude de sentença judicial transitada em julgado, e serão pagos com preferência sobre todos os demais débitos, exceto sobre aqueles referidos no § 2º deste artigo.
@@ -5613,12 +5839,17 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3210?indice=1&materia=1951)
 
+- **Avocação pelo Procurador-Geral:** só com a **aceitação do promotor natural**; sem ela, quebra-se a independência funcional (Passo Estratégico, PDF 32, p. 93).
+
 > [!tip]- Lupa: unidade, indivisibilidade e independência funcional — o que cada um impede
 > **A ideia em uma frase:** os três princípios do § 1º não são sinônimos, cada um bloqueia um tipo diferente de problema.
 > - **Unidade:** o MP é **um só** órgão sob a chefia de um só Procurador-Geral, dentro de cada ramo (federal ou de cada Estado) — não existem "vários Ministérios Públicos" competindo dentro da mesma esfera.
 > - **Indivisibilidade:** os membros podem se **substituir uns aos outros** no exercício de suas funções sem que isso afete o processo — quem atua "é a instituição", não a pessoa física do promotor.
 > - **Independência funcional:** cada membro decide **tecnicamente sozinho**, sem receber ordem hierárquica sobre o mérito de sua atuação — o Procurador-Geral não manda um promotor pedir a condenação ou a absolvição; a hierarquia do MP é **administrativa**, nunca funcional.
 > **Autonomia (§ 2º) × independência (§ 1º):** não confundir — autonomia é da **instituição** frente aos outros Poderes (proposta orçamentária própria, iniciativa de lei sobre sua organização); independência funcional é de **cada membro** dentro da própria instituição.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 20)
+> - FGV, SEFAZ-AM 2024 (Auditor do Tesouro Estadual) → o MP participa da definição dos limites na LDO; **não** envia a proposta direto ao Legislativo; sem proposta no prazo, valem os valores da LOA vigente, ajustados aos limites da LDO (gab. A, p. 17).
 
 #### - Funções Institucionais (Ministério Público)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -5633,6 +5864,11 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **Inciso IX — é VEDADA a representação judicial e a consultoria jurídica de entidades públicas:** o MP fiscaliza o Poder Público, não o **defende** em juízo nem o **assessora** juridicamente — esse papel é da Advocacia Pública (AGU/PGE/PGM). Um Promotor de Justiça nunca vai representar um Estado numa ação, ainda que "exerça outras funções compatíveis" — essa vedação é explícita e não comporta exceção.
 > - **Inciso III — inquérito civil e ação civil pública:** instrumento do MP pra tutela coletiva (patrimônio público, meio ambiente, interesses difusos/coletivos) — mas o § 1º deixa claro que a legitimação do MP **não impede** a de terceiros nas mesmas hipóteses (ex.: associações também podem propor ACP).
 > - **Inciso VII — controle externo da atividade policial:** não significa que o MP comande operações policiais — é controle de **legalidade** sobre a atuação da polícia (judiciária e investigativa), regulado por lei complementar.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 20)
+> - FGV, CGM Niterói 2024 (Auditor) → o MP pode investigar crime e requisitar informação pública a secretaria municipal (gab. C, p. 19).
+> - FGV, Pref. Rio de Janeiro 2023 (Fiscal de Rendas) → ACP do MP sobre **FGTS**: cabe, pela relevância social, ainda que os titulares sejam determináveis (gab. C, p. 20).
+> - FGV, RFB 2023 (Analista-Tributário) → o MP atua em poluição e em desvio de recurso público; barulho que só atinge um vizinho, não (gab. B, p. 22).
 
 #### - Composição do Ministério Público
 - [ ] status [dom:: 2] [peso:: 2]
@@ -5757,6 +5993,8 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/456?indice=1&materia=1951)
 
+- **Honorários sucumbenciais da Defensoria:** devidos quando vence **qualquer ente público**, <mark style="background:#fff88f">inclusive o que ela integra</mark>. Vão só para o **aparelhamento** da instituição, sem rateio entre os membros (Passo Estratégico, PDF 20, p. 15–16).
+
 > [!quote]- Texto literal: art. 133, art. 134, caput e §§ 1º a 4º, e art. 135 (Planalto)
 > Art. 133. O advogado é indispensável à administração da justiça, sendo inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei.
 > Art. 134. A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados, na forma do inciso LXXIV do art. 5º desta Constituição Federal. (Redação dada pela EC nº 80/2014)
@@ -5787,6 +6025,9 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **PGE-RO (2015 · Técnico · ID 1733887358 · Gab A · p. 61):** Defensoria Pública Estadual pode **elaborar sua própria proposta orçamentária** dentro dos limites da LDO (art. 134, § 2º).
 > - **AL-MT (2013 · adaptada · ID 4001379718 · Gab Errado · p. 66):** errado: autonomia funcional, administrativa e iniciativa orçamentária alcançam **também a DPU e a DPDF** (art. 134, § 3º, EC 74/2013), não só as Estaduais.
 > - **DPE-RJ (2014 · Técnico Superior · ID 1500856534 · Gab C · p. 66):** literalidade do art. 133: o **advogado é indispensável à administração da justiça**, inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 20)
+> - FGV, CNU 2025 (Justiça e Defesa) → Defensoria: orientação e defesa integral e gratuita a quem comprova insuficiência de recursos (gab. A, p. 23).
 
 # Bloco D:
 
@@ -5825,6 +6066,8 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - **Direito anterior à CF:** não há **inconstitucionalidade superveniente**; o caso é de **recepção** ou **não recepção** (revogação). Por isso não há inconstitucionalidade **formal** superveniente: lei ordinária anterior que trate de matéria hoje reservada a lei complementar é recepcionada com *status* de lei complementar. O instrumento no controle concentrado é a ADPF, não a ADI.
 - **Objeto:** PEC não pode ser impugnada por ADPF (o controle preventivo cabe ao parlamentar, por mandado de segurança); o efeito vinculante do controle abstrato **não alcança o Poder Legislativo** na função de legislar (evita a "fossilização da Constituição").
 - **Senado (art. 52, X) só no controle difuso de inconstitucionalidade:** não se aplica à declaração de não recepção.
+- **Inconstitucionalidade formal, três tipos (Passo Estratégico, PDF 27, p. 5):** **orgânica** (competência legislativa violada); **propriamente dita** (processo legislativo violado); por **pressuposto objetivo** do ato (ex.: MP sem relevância e urgência).
+- **Vício de decoro:** defeito na formação da vontade do parlamentar, que vota em troca de propina; tese surgida com a AP 470, o "Mensalão" (PDF 27, p. 5).
 
 > [!example]- Questões FGV — Parâmetro, espécies e recepção (PDF 23, cap. 23.18 — 6 questões FGV)
 > - **MP-MS (2013 · ID 1594711072 · Gab E · p. 101):** parâmetros: corpo permanente, ADCT e texto das emendas (preâmbulo fora).
@@ -5836,6 +6079,8 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 ### Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
+- **Ação civil pública:** serve ao controle **incidental**, se a inconstitucionalidade for **questão prejudicial** e não o objeto único da ação (Passo Estratégico, PDF 32, p. 11).
+- **Coisa julgada tributária de trato sucessivo:** decisão do STF em controle incidental **anterior à repercussão geral** não a atinge automaticamente. Decisão em **ação direta ou repercussão geral** <mark>interrompe os efeitos automaticamente</mark>, respeitadas irretroatividade e anterioridades (Passo Estratégico, PDF 32, p. 52).
 
 > [!quote]- Texto literal: art. 97 (Planalto)
 > Art. 97. Somente pelo voto da <mark style="background:rgba(255,0,0,0.25)">maioria absoluta</mark> de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.
@@ -5859,6 +6104,11 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **MP-RJ (2016 · ID 574369973 · Gab A · p. 111):** pedir ao juiz que deixe de aplicar a norma no caso concreto é controle **difuso**, feito pelo juiz de direito.
 > - **DPE-RJ (2014 · ID 1497045316 · Gab A · p. 114):** reserva de plenário: maioria absoluta dos membros ou do órgão especial (art. 97).
 > - **OAB (2012 · adaptada · ID 4001382870 · Gab C · p. 116):** em apelação, o órgão colegiado **não** pode declarar a inconstitucionalidade: submete a questão ao Pleno ou ao órgão especial.
+
+> [!tip]- Lupa: a coisa julgada tributária que perde efeito
+> **A ideia em uma frase:** a sentença vale para o cenário em que foi dada; quando o STF muda o cenário para todos, ela para de valer **dali em diante**.
+> **Passo a passo:** (1) o contribuinte ganha na Justiça e não paga um tributo que se renova todo ano; (2) o STF, em ADI ou repercussão geral, diz que o tributo é devido; (3) a cobrança volta sozinha, sem ação rescisória, respeitadas as anterioridades do tributo.
+> **O erro clássico:** achar que a cobrança alcança os anos passados, ou que qualquer decisão do STF, mesmo incidental e antiga, derruba a sentença.
 
 
 ### Súmula vinculante e reclamação (art. 103-A)
@@ -5886,6 +6136,11 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 ### Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- **Regras processuais da ADI no STF (Passo Estratégico, PDFs 27 e 32):**
+  - **Legitimidade:** aferida <mark style="background:#fff88f">na propositura</mark>; perder a representação parlamentar depois não exclui o partido (PDF 32, p. 11).
+  - **Prazo:** não há prescrição nem decadência (PDF 32, p. 67).
+  - **Recurso:** não cabe a terceiro prejudicado, nem a legitimado que não seja parte (PDF 32, p. 11).
+  - ***Amicus curiae*:** o **relator** decide, por relevância da matéria, representatividade e pertinência temática (PDF 27, p. 16).
 
 > [!quote]- Texto literal: art. 102, caput e I, "a" (Planalto)
 > Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe: I - processar e julgar, originariamente: a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal.
@@ -5940,6 +6195,10 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **SEGEP-MA (2012 · Delegado · ID 1825587763 · Gab B · p. 139):** a cautelar em ADI tem efeito *ex nunc*, salvo se o STF der efeito retroativo.
 > - **ALE-MA (2013 · ID 4001385086 · Gab C · p. 140):** a controvérsia judicial é requisito da **ADC**, não da ADI.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 27)
+> - FGV, ADAB 2024 (Técnico) → Mesa de Assembleia Legislativa pode propor ADI (gab. A, p. 27).
+> - FGV, TJ-RN 2023 (Analista) → quem tem legitimidade é o **governador**: assina a inicial sozinho ou com o procurador-geral do Estado (gab. E, p. 32).
+
 ### ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -5948,6 +6207,8 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 **Legitimados:** os mesmos do art. 103 (rol da ADI/ADC).
 
 **Duas modalidades:** ADPF **autônoma** (ataca diretamente o ato lesivo) e ADPF **incidental** (por equivalência — discute controvérsia constitucional relevante gerada em processos concretos, funcionando como uma "avocatória" que centraliza no STF uma questão que estaria pulverizada em múltiplos processos difusos).
+
+- **Fungibilidade ADI × ADPF:** uma pode ser conhecida como a outra. Casos: **dúvida razoável** sobre o caráter autônomo de ato infralegal e **mudança superveniente** do parâmetro constitucional (Passo Estratégico, PDF 27, p. 20).
 
 > [!quote]- Texto literal (PDF 23, p. 77)
 > "A ADPF tem caráter subsidiário, ou seja, não será admitida arguição de descumprimento de preceito fundamental quando houver qualquer outro meio eficaz para sanar a lesividade."
@@ -5962,6 +6223,10 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **SUDENE (2013 · ID 1156696825 · Gab C · p. 150):** órgão julgador da ADPF: **STF** (e o particular não tem legitimidade).
 > - **INEA-RJ (2013 · ID 1531800203 · Gab C · p. 150):** STF não acolheu a ADPF porque havia outra via: princípio da **subsidiariedade**.
 > - **Pref. Paulínia (2016 · Procurador · ID 1506740036 · Gab E · p. 153):** lei municipal promulgada com a derrubada do veto, contrária aos alicerces da CF: pode ir ao STF por **ADPF**.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 27)
+> - FGV, ADAB 2024 (Técnico) → lei municipal no STF, por via direta: **ADPF** (gab. B, p. 26).
+> - FGV, Pref. Rio de Janeiro 2023 (Fiscal de Rendas) → cabe ADPF para declarar constitucional lei **estadual** e contra decreto de graça; **não** cabe contra veto (gab. C, p. 29).
 
 ### Efeitos das Decisões e Modulação Temporal
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -5979,8 +6244,13 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: o controle repressivo **político** do art. 49, V (sustar atos que exorbitem do poder regulamentar) já está detalhado nesse heading.
 > - [[P1 - Direito Constitucional#- Poder Judiciário (arts. 92 a 126);]]: composição e competências do STF em geral.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 27)
+> - FGV, TJ-RN 2023 (Oficial de Justiça) → modular efeitos exige **2/3** dos membros; maioria absoluta não basta (gab. D, p. 30).
+> - FGV, MPE-RJ 2025 (Técnico) → efeito em regra *ex tunc*: a lei perde efeito desde a **edição** (gab. E, p. 33).
+
 ### Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
+- **Legitimados na Constituição estadual:** ela **pode ampliar** o rol do art. 103, mas não pode excluir o **chefe do MP estadual** nem dar a ação a um único órgão (Passo Estratégico, PDF 27, p. 21).
 
 > [!quote]- Texto literal: art. 125, caput e § 2º (Planalto)
 > Art. 125. Os Estados organizarão sua Justiça, observados os princípios estabelecidos nesta Constituição.
@@ -6084,6 +6354,9 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 ### Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1963?indice=1&materia=457)
+
+- **Benefício de ICMS só para laticínio e carne do próprio Estado:** **inconstitucional**, por distinguir pela origem (art. 152) (Passo Estratégico, PDF 32, p. 53).
+- **Execução fiscal de baixo valor:** pode ser extinta por falta de interesse de agir (eficiência). Antes de ajuizar: (a) **conciliação ou solução administrativa** e (b) **protesto do título**, salvo se inadequado por eficiência (Passo Estratégico, PDF 32, p. 55).
 
 > [!quote]- Texto literal: art. 150, caput e incisos I a VI (Planalto)
 > Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
@@ -6353,6 +6626,10 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - **SEFAZ-ES (2021 · Auditor Fiscal · ID 4000823914 · Gab E · p. 89):** imposto residual sobre movimentações financeiras: **20%** do produto pertence aos Estados e ao DF (art. 157, II).
 > - **TCE-AM (2021 · Auditor Técnico · ID 4000816736 · Gab D · p. 85):** IOF-ouro: o Município de origem recebe **70%** (art. 153, § 5º, II), e o valor integra a base de cálculo do limite de despesa do Legislativo municipal.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 22)
+> - FGV, Pref. Rio de Janeiro 2023 (Analista) → imposto novo da União (residual): **20%** para Estados e DF (gab. A, p. 26).
+> - FGV, TCE-PA 2024 (Auditor) → Municípios: **50% do IPVA** dos veículos licenciados no território (gab. B, p. 28).
+
 
 
 ## - Finanças Públicas (arts. 163 a 169)
@@ -6383,6 +6660,10 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - **CGE-MA (2013 · Auditor do Estado · ID 1097813087 · Gab E · p. 78):** a emissão de moeda cabe exclusivamente ao **Banco Central**.
 > - **SEAD-AP (2010 · Auditor da Receita · ID 4001384750 · Gab A · p. 79):** corretas II (lei complementar sobre operações de câmbio de órgãos públicos) e III (caixa da União no BC; dos demais em instituição oficial); errada a I (o BC **não** pode emprestar ao Tesouro).
 > - **Senado (2008 · ID 4000656483 · Gab B · p. 84):** a Lei de Responsabilidade Fiscal tem natureza de lei **complementar**.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 23)
+> - FGV, Pref. Rio de Janeiro 2023 (Analista) → LC da sustentabilidade da dívida: traz o **planejamento** da alienação de ativos para reduzi-la (gab. B, p. 27).
+> - FGV, Pref. Rio de Janeiro 2023 (Analista) → o BC pode comprar e vender título do Tesouro para regular moeda e juros; **não** pode emprestar ao Tesouro (gab. B, p. 28).
 
 ### Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2]
@@ -6443,6 +6724,10 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 32913958 · Gab A · p. 82):** o projeto do PPA da União é apreciado **pelas duas Casas** (sessão conjunta, art. 166).
 > - **Senado (2008 · Consultor de Orçamentos · ID 4001371506 · Gab E · p. 82):** incorreta: o orçamento fiscal **excluir** entidades da administração indireta (ele abrange administração direta e indireta).
 > - **TCM-RJ (2008 · Auditor · ID 4000398051 · Gab C · p. 83):** crédito extraordinário para comoção interna: por **medida provisória** (art. 167, § 3º).
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 23)
+> - FGV, ALEP 2024 (Técnico) → transferência voluntária da União **não** paga pessoal ativo nem inativo do Estado (gab. D, p. 31).
+> - FGV, Pref. São José dos Campos 2024 (Técnico) → vincular imposto a programa assistencial é vedado; saúde, ensino, administração tributária e garantia de ARO são exceções (gab. C, p. 32).
 
 
 ### Emendas parlamentares impositivas e transferências especiais (art. 166, §§ 9º a 20, e art. 166-A)
@@ -6550,6 +6835,10 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - FGV, PC-RJ 2021 → calamidade de grandes proporções na natureza: o estado de defesa <mark>pode ser decretado, ouvidos os dois Conselhos, com apreciação posterior do Congresso</mark> (gab. C) (PDF 17, p. 39).
 > - FGV, PC-AP 2010 → guerra e agressão estrangeira não são hipóteses de estado de defesa, e calamidade natural não é hipótese de sítio (nenhuma afirmativa certa, gab. E) (PDF 17, p. 36).
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 21)
+> - FGV, PC-MG 2025 (Perito) → grande enchente com ameaça à paz social em região determinada: **estado de defesa** (gab. B, p. 23).
+> - FGV, TJ-MS 2024 (Analista) → defesa: decreta e o Congresso aprova depois; sítio: autorização **prévia** (gab. B, p. 24).
+
 ### Estado de sítio (arts. 137 a 139)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -6610,6 +6899,10 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#- Dos Deputados e Senadores (arts. 53 a 56 da CF/1988)]]: o art. 53, § 8º (imunidades no sítio) está transcrito lá.
 > - [[P1 - Direito Constitucional#- Das Reuniões (art. 57 da CF/1988)]]: a convocação extraordinária do Congresso pelo Presidente do Senado em caso de estado de defesa, de sítio ou intervenção (art. 57, § 6º, I).
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 21)
+> - FGV, TJ-AP 2024 (Analista) → comoção grave de repercussão nacional: só **estado de sítio** (gab. A, p. 26).
+> - FGV, TJ-RN 2023 (Oficial de Justiça) → precedência: o sítio **às vezes** depende da ineficácia do estado de defesa, nem sempre (gab. C, p. 27).
 
 ### Forças Armadas (arts. 142 e 143)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6677,6 +6970,9 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 
 > [!warning]- PDF superado pela EC 142/2026
 > O PDF 17 (p. 20–23 e 33–34) traz o caput antigo ("através dos seguintes órgãos") e a **polícia ferroviária federal** no inciso III, revogada pela EC 142/2026, e não traz o inciso VII (polícias municipais). O caput e o rol acima vêm da CF vigente. As questões resolvidas pelo texto antigo continuam úteis para o resto do conteúdo.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 21)
+> - FGV, PC-MG 2025 (Médico Legista) → determinação do governador vincula a Polícia Civil; **não** vincula o MP (gab. B, p. 21).
 
 ### Polícia federal e polícia rodoviária federal (art. 144, §§ 1º a 2º-A)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6747,6 +7043,9 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Jurisprudência: federalismo e competências]]: a SV 39 (vencimentos das polícias e bombeiros do DF).
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 21)
+> - FGV, PC-MG 2025 (Investigador) → rebelião: quem faz a segurança do presídio é a **polícia penal**, ligada ao órgão que administra o sistema (gab. B, p. 28).
 
 ### Guardas e polícias municipais (art. 144, §§ 8º a 8º-B)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6894,6 +7193,10 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - [[P1 - Direito Constitucional#- Princípios Fundamentais (art. 1º a 4º);]]: os valores sociais do trabalho e da livre iniciativa como fundamento da República (art. 1º, IV), repetidos no *caput* do art. 170, e a dignidade (art. 1º, III), que não entra no rol do art. 170.
 > - [[P1 - Direito Constitucional#Jurisprudência: livre iniciativa e livre concorrência]]: os julgados do STF que aplicam estes princípios.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 24)
+> - FGV, MPE-RJ 2025 (Técnico) → atividade fora da lista municipal: livre, por falta de restrição legal (gab. A, p. 22).
+> - FGV, ALERJ 2026 (Especialista) → lei de incentivo deve harmonizar livre iniciativa e valorização do trabalho (gab. C, p. 24).
+
 ### Jurisprudência: livre iniciativa e livre concorrência
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -6996,6 +7299,9 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Transportes, MPE, turismo e requisição estrangeira (arts. 178 a 181)]]: o art. 179 é o outro exemplo de incentivo que o PDF dá.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 24)
+> - FGV, ALERJ 2026 (Especialista) → planejamento estatal: **determinante** para o setor público, **indicativo** para o privado (gab. C, p. 25).
 
 ### Serviços públicos (art. 175)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7242,6 +7548,9 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - [[P1 - Direito Administrativo#- Intervenção do Estado na propriedade. ]]: a desapropriação por interesse social no Direito Administrativo.
 > - [[P1 - Direito Constitucional#Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)]]: a impenhorabilidade da pequena propriedade rural (art. 5º, XXVI) e a desapropriação-sanção agrária no quadro das intervenções na propriedade.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 24)
+> - FGV, Câmara dos Deputados 2024 (Analista) → o destino das terras públicas e devolutas deve ser compatível com a **política agrícola** (gab. A, p. 21).
+
 ### Sistema Financeiro Nacional (art. 192)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -7268,6 +7577,8 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 - **Art. 193:** <mark>base no primado do trabalho</mark>; <mark>objetivo o bem-estar e a justiça sociais</mark>. O trabalho liga a ordem social à ordem econômica, fundada na valorização do trabalho humano (art. 170) (PDF 21, p. 4).
 - **Parágrafo único (EC 108/2020):** o Estado planeja as políticas sociais, assegurada, na forma da lei, a **participação da sociedade** na formulação, no monitoramento, no controle e na avaliação; é norma de **eficácia limitada** (PDF 21, p. 4–5).
 - **Seguridade social (arts. 194 a 204):** estudada na nota de Direito Previdenciário (decisão de 11/12/2026, para não repetir o mesmo artigo em duas notas); ver a ponte abaixo.
+- **Plano de saúde fora do rol da ANS:** é constitucional a lei impor a cobertura, com **cinco requisitos cumulativos** (Passo Estratégico, PDF 32, p. 98): (i) prescrição do médico ou odontólogo assistente; (ii) sem negativa expressa da ANS nem proposta de atualização pendente; (iii) sem alternativa adequada no rol; (iv) eficácia e segurança com evidência de alto nível; (v) **registro na Anvisa**.
+  - **Em juízo:** o juiz verifica se houve **pedido prévio** à operadora e consulta o **NATJUS**; laudo da parte, sozinho, não basta (p. 98–99).
 
 > [!quote]- Texto literal: CF/88, art. 193 (Planalto, baixado em 05/12/2026)
 > Art. 193. A ordem social tem como base o primado do trabalho, e como objetivo o bem-estar e a justiça sociais.
@@ -7276,6 +7587,14 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Fundamentos e princípios da ordem econômica (art. 170)]]: o trabalho é fundamento da ordem econômica (art. 170) e base da ordem social (art. 193).
 > - [[P2 - Direito Previdenciário#Seguridade Social: conceito constitucional, tripé e organização (CF, arts. 194 e 195)]], [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]], [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] e [[P2 - Direito Previdenciário#Jurisprudência do STF na seguridade: saúde, previdência e assistência]]: a Seguridade inteira (arts. 194 a 204), com texto literal, jurisprudência e as questões FGV do PDF 21.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 26)
+> - FGV, TCE-RR 2025 (Auditor) → entidade beneficente que cumpre a lei não paga contribuição à seguridade. ⚠️ O enunciado cita o art. 201; o texto é do art. 195 (gab. C, p. 20).
+> - FGV, TCE-RR 2025 (Auditor) → participante de regime próprio não se filia ao RGPS como **facultativo** (gab. E, p. 21).
+> - FGV, CGM Niterói 2024 (Auditor) → mínimo municipal da saúde: impostos próprios mais repasses, com percentual em **LC** (gab. E, p. 22).
+> - FGV, TCE-PA 2024 (Auditor) → diretrizes do SUS: descentralização e participação; a prioridade é da **prevenção** (gab. C, p. 25).
+> - FGV, TCE-PA 2024 (Auditor) → seletividade para baixa renda: **salário-família e auxílio-reclusão** (gab. E, p. 26).
+> - FGV, Pref. Rio de Janeiro 2023 (Fiscal de Rendas) → nova contribuição para a seguridade: só por **LC** (gab. E, p. 26).
 
 ### Educação: direito, princípios do ensino e autonomia universitária (arts. 205 a 207)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7290,6 +7609,7 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 - **Universidades (art. 207):** autonomia **didático-científica** (atividade-fim), **administrativa** (atividade-meio) e de **gestão financeira e patrimonial**; indissociabilidade entre **ensino, pesquisa e extensão**; podem admitir professores, técnicos e cientistas **estrangeiros**, na forma da lei; o artigo vale também para as instituições de pesquisa científica e tecnológica (PDF 21, p. 46).
   - ⚠️ O resumo do PDF (p. 56) escreve "ensino, pesquisa e **inovação**"; o art. 207 diz **extensão**.
 - **ADI 3.792 (autonomia universitária):** é inconstitucional a lei estadual que **obriga** a universidade a manter plantão de assistência jurídica a presos em flagrante nos fins de semana; o serviço só pode vir de **convênio** firmado livremente com o Estado (PDF 21, p. 46).
+- **Lei municipal que proíbe "ideologia de gênero" na escola:** **inconstitucional**. Na forma, invade as diretrizes da educação, privativas da União (Passo Estratégico, PDF 32, p. 40); no conteúdo, fere a igualdade, o pluralismo e o dever de inclusão (p. 100).
 
 > [!quote]- Texto literal: CF/88, arts. 205, 206, 207 e 209 (Planalto, baixado em 05/12/2026)
 > Art. 205. A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.
@@ -7533,6 +7853,9 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Garantias Constitucionais Processuais e Penais (art. 5º, XXXIV a LXVII)]]: a justiça desportiva como exceção à inafastabilidade, com o que acontece depois dos 60 dias.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 26)
+> - FGV, TCE-ES 2023 (Auditor) → anular partida: primeiro a **Justiça Desportiva**, depois o Judiciário (gab. A, p. 23).
+
 ### Ciência, tecnologia e inovação (arts. 218 a 219-B)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -7731,6 +8054,8 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 | Filiação | a paternidade **socioafetiva**, registrada ou não, não impede o vínculo **biológico** concomitante (multiparentalidade) | STF (PDF 21, p. 78) |
 | ⚠️ Concubinato | <mark>não gera pensão por morte</mark> a quem manteve, por longo tempo e com aparência familiar, união com pessoa **casada**: o concubinato não se equipara ao casamento nem à união estável | RE 883.168 (PDF 21, p. 103–104) |
 
+- **Divórcio após a EC 66/2010:** a separação judicial **não é requisito nem figura autônoma**; quem já era separado mantém o estado civil, por ser ato jurídico perfeito (Passo Estratégico, PDF 32, p. 36).
+
 > [!quote]- Texto literal: CF/88, art. 226 (Planalto, baixado em 05/12/2026)
 > Art. 226. A família, base da sociedade, tem especial proteção do Estado.
 > § 1º O casamento é civil e gratuita a celebração.
@@ -7803,6 +8128,9 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Dever do Estado com a educação e sistemas de ensino (arts. 208 a 211)]]: o direito à educação da criança e do adolescente (4 a 17 anos e creche até 5).
 > - O art. 7º, XXXIII (14 anos aprendiz, 16 trabalho comum, 18 noturno, perigoso ou insalubre), está no aprofundamento dos arts. 6º e 7º da mesma nota (`### - Direitos Sociais e dos Trabalhadores`).
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 26)
+> - FGV, Pref. Cuiabá 2024 (Auditor Fiscal) → plano nacional de juventude articula as esferas do poder público; é fixado em **lei** e não traz percentual mínimo de receita (gab. C, p. 24).
 
 ### Índios e terras indígenas (arts. 231 e 232)
 - [ ] status [dom:: 0] [peso:: 2]

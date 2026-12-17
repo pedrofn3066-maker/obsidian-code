@@ -329,6 +329,34 @@ O que isso diz para o treino:
 | Bens (41) | características 41,46%; classificação e uso 21,95% cada | conceito 2,44% |
 | Terceiro setor (32) | OS 40,63%; OSCIP 37,50% | apoio 9,38% |
 
+95. **Direito Constitucional: onde a FGV concentra questões, por tema (2021 a 2026).** Percentuais do Passo Estratégico RFB; servem para priorizar, não são dado oficial da banca. Outro período: Administração Pública, 2024 a 2026; defesa do Estado, controle, teoria geral e aplicabilidade, 2020 a 2026. Pontos em [[P1 - Direito Constitucional]].
+
+| Tema (questões) | O que mais cai | Em seguida |
+| --- | --- | --- |
+| Art. 5º e remédios (360) | **catálogo do art. 5º 53,89%**; remédios 26,67% | teoria geral 10,28%; tratados 7,78% |
+| Organização do Estado (315) | art. 22 22,22%; art. 24 17,46%; intervenção 13,02% | fiscalização do Município 7,62%; art. 18 7,30%; art. 29 6,03% |
+| Judiciário (245) | STF 26,94%; STJ 14,69%; TRF e JF 11,43% | trabalho 6,94%; estatuto 6,12%; CNJ e TJ 5,71% cada; súmula vinculante 5,31% |
+| Ordem social (242) | arts. 194 e 195 21,07%; saúde e educação 16,53% cada | meio ambiente 11,57%; previdência 10,33%; comunicação 6,20% |
+| Administração Pública (229) | **art. 37 67,25%** | art. 40 12,23%; art. 41 9,61%; art. 39 6,99% |
+| Sistema Tributário (210) | limitações 28,10%; princípios 20,48%; repartição 17,62% | Estados 14,29%; União 13,81%; Municípios 5,71% |
+| Fiscalização (145) | TCU 40,69%; TCs locais 33,10% | competências 15,17%; controle interno 11,03% |
+| Legislativo (118) | art. 49 e comissões 22,88% cada | imunidades 12,71%; art. 50 7,63% |
+| Controle de constitucionalidade (104) | ADI e ADPF 25,96% cada; TJ 16,35% | difuso 8,65%; ADC 7,69%; ADO 2,88% |
+| Processo legislativo (98) | iniciativa, veto e sanção 37,76%; MP 33,67% | emenda 19,39% |
+| Direitos políticos (77) | **alistamento e elegibilidade 64,94%** | perda e suspensão 31,17% |
+| Nacionalidade (69) | espécies 44,93%; portugueses 27,54% | perda 15,94%; cargos privativos 8,70% |
+| Direitos sociais (54) | **art. 7º 57,41%** | art. 6º 24,07%; art. 8º 11,11% |
+| Ordem econômica (53) | art. 170 20,75%; art. 182 13,21% | usucapião urbano 11,32%; art. 175 9,43% |
+| Executivo (51) | **art. 84 58,82%** | Ministros 11,76%; Conselhos 5,88% |
+| Funções essenciais (50) | funções do MP 34%; Defensoria 22% | garantias e vedações 14%; Advocacia Pública 10% |
+| Finanças (41) | processo orçamentário 26,83%; planejamento 24,39% | normas gerais e vedações 19,51% cada |
+| Princípios fundamentais (40) | objetivos 45% | fundamentos e relações internacionais 20% cada; separação 15% |
+| Aplicabilidade (34) | **limitada 55,88%** | contida 26,47%; plena 14,71% |
+| Teoria geral (29) | **classificação 86,21%** | elementos 10,34% |
+| Partidos (26) | fundo partidário 46,15% | autonomia 30,77%; criação e fusão 15,38% |
+| Defesa e segurança (18) | órgãos 55,56% | finalidade e rol 16,67%; guardas e viária 11,11% cada |
+| Poder constituinte (10) | originário e derivado 50% cada | |
+
 ## 5. Discursivas (tarde)
 
 Duas questões em itens curtos, cada item pedindo "Justifique":
