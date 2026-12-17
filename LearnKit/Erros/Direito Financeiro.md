@@ -1,6 +1,6 @@
 # Erros · Direito Financeiro
 
-Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-571323798
 T | 11/10 · LOA na CF: vedação de iniciar programas ou projetos fora da LOA |
@@ -86,7 +86,6 @@ O | (D) I e V. |
 O | (E) III e IV. |
 I | Você marcou A; gabarito B. Causa: chute. As correntes são primárias exceto os juros: juros de aplicações financeiras são receita financeira (II fora). Entre as de capital, a alienação de bens comum é primária (III dentro); só a parte ligada a crédito ou dívida, como a operação de crédito (IV), é financeira. Dividendos (I) e concessões (V) são primários. Sobram I, III e V. A (A) trocou a alienação pelos juros. Fonte: MATERIAS/P1 - Direito Financeiro.md:776 e 791 (MCASP 11ª ed., p. 55). [[P1 - Direito Financeiro#Classificação da Receita por Identificador de Resultado Primário]] |
 
-^learnkit-827961060
 ^learnkit-135632017
 T | 05/12 05:27 · fundo especial se institui só por lei, não por decreto; a certa era a dívida flutuante |
 MCQ | (FCC 2026 · SEFAZ-CE · Auditor Fiscal · Q61, letras reordenadas) Segundo a Lei de Finanças Públicas (Lei nº 4.320/1964): |

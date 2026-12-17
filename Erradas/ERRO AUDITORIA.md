@@ -30,6 +30,42 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/12
+
+> [!calendar]- 📅 17/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 17/12 05:38 · Auditoria · Treino de recomposição do caixa pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — vale o maior saldo credor, não o último
+> > A empresa Delta obteve regularmente uma autorização cuja manutenção exigia escrituração fiel. Ao recompor o Caixa da empresa, o auditor fiscal apurou estes saldos: dia 3, credor de R$ 2.000; dia 9, credor de R$ 6.000; dia 17, devedor de R$ 1.000; dia 25, credor de R$ 5.000. Comprovada a omissão de receita, o órgão competente desfez a autorização. A receita omitida no período, no mínimo, e a modalidade de extinção da autorização são, respectivamente,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 5.000 e cassação.</mark>
+> > (B) R$ 13.000 e cassação.
+> > (C) <mark style="background:#affad1">R$ 6.000 e cassação.</mark>
+> > (D) R$ 6.000 e caducidade.
+> > (E) R$ 6.000 e anulação.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A omissão mínima é o ==maior saldo credor do período==, em qualquer dia: <span class="g-num">R$ 6.000</span>, no dia 9. Para o caixa nunca ficar negativo, faltavam pelo menos 6.000 de entradas.
+> > > **(A)** usou 5.000, o saldo credor do último dia. Com só 5.000 a mais, o dia 9 ainda ficaria em −1.000. A cassação estava certa: a empresa descumpriu a condição de manutenção.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dia | Saldo no livro | Com mais 5.000 | Com mais 6.000 |
+> > > | --- | --- | --- | --- |
+> > > | 3 | −2.000 | 3.000 | 4.000 |
+> > > | 9 | −6.000 | **−1.000** | 0 |
+> > > | 17 | 1.000 | 6.000 | 7.000 |
+> > > | 25 | −5.000 | 0 | 1.000 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: em 16/12 somou os saldos credores; agora usou o último.
+> >
+> > > [!tip] 💡 Macete
+> > > Procure o fundo do poço, não o fim do mês.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:3322` · PDF (Aud. 22, p. 3–11)
+
 ### 16/12
 
 > [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)

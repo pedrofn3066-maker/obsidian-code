@@ -1237,7 +1237,7 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 - **Silêncio administrativo:**
   - em regra é **fato jurídico administrativo**, não ato; a corrente do "ato tácito" é minoritária (p. 13–14);
   - os efeitos dependem da lei: **anuência tácita** (parcelamento na RFB deferido em 90 dias, Lei 10.522/2000, art. 12, § 1º, II) ou **negativa tácita** (Lei do Habeas Data, art. 8º, parágrafo único) (p. 14);
-  - sem previsão legal, vencido o prazo ou o tempo razoável, vai-se ao Judiciário: no ato **vinculado**, o juiz manda conceder; no **discricionário**, manda decidir motivadamente (p. 14–15);
+  - sem previsão legal, vencido o prazo ou o tempo razoável, vai-se ao Judiciário: no ato **vinculado**, <mark style="background:rgba(255,0,0,0.25)">o juiz manda conceder</mark>; no **discricionário**, manda decidir motivadamente (p. 14–15);
   - efeitos indiretos sempre existem: ação judicial, responsabilidade disciplinar do omisso e responsabilidade civil do Estado (p. 15).
 
 > [!quote]- Texto literal: Lei 10.522/2000, art. 12, § 1º, II (como transcrito no PDF Ato, p. 14)

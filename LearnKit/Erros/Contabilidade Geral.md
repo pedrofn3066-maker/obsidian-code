@@ -1,6 +1,6 @@
 # Erros · Contabilidade Geral
 
-Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-442471567
 T | 04/10 · Direito de recesso do acionista (Lei 6.404, art. 109, V) |
@@ -58,7 +58,6 @@ O | (D) por meio de transação sem contraprestação. |
 O | (E) em transação classificada como compra vantajosa. |
 I | Você marcou A; gabarito C. O **CPC 31, item 32**, define operação descontinuada como um componente da entidade baixado ou classificado como mantido para venda que (a) representa uma importante linha separada de negócios ou área geográfica, (b) é parte de um único plano coordenado para vendê-la, ou (c) é uma controlada adquirida exclusivamente com o objetivo da revenda. Como a Cia Amarela é **controlada** e é tratada como operação descontinuada, a hipótese que cabe é a **(c)**: foi adquirida exclusivamente para revenda. **(A)**, **(D)** e **(E)** (deságio, transação sem contraprestação, compra vantajosa) não estão entre as hipóteses do item 32. **(B)** vantagem competitiva também não é critério. Fonte: gabarito do TEC (#3869497, sem comentário) · CPC 31, item 32 (texto colado pelo Pedro) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1675-1892`, `:2619`.. [[P2 - Contabilidade Avançada e de Custos#- Ativo Não Circulante Mantido para Venda]] |
 
-^learnkit-677862567
 ^learnkit-698219698
 T | 26/10 · Destinação do resultado e cálculo do Patrimônio Líquido final |
 MCQ | TEC #3553917. Para responder à questão abaixo, utilize as informações a seguir:
@@ -90,7 +89,6 @@ O | (D) criou a obrigatoriedade de se reverterem as reservas para contingências
 O | (E) estabeleceu que o montante do dividendo obrigatório que ultrapassar a parcela realizada do lucro líquido do exercício pode ser destinado à constituição de reserva de lucros a realizar. |
 I | Você marcou D; gabarito A. A Lei nº 11.638/2007 acrescentou o **art. 195-A** à Lei 6.404/1976, criando a Reserva de Incentivos Fiscais. Antes dela, doações e subvenções para investimento entravam direto como Reserva de Capital no PL; a partir da 11.638/2007 (alinhamento ao CPC 07 / IFRS), passam pela DRE como receita e podem ser destinadas a essa reserva de lucros específica, permitindo sua exclusão da base do dividendo obrigatório. - **(B)** os requisitos da reserva estatutária (finalidade precisa, critério anual e limite máximo) constavam no **art. 194** desde a redação original de 1976. - **(C)** a alíquota de 5% do lucro líquido para a Reserva Legal já constava no **art. 193** em 1976. - **(D)** foi a que marquei: a reversão da reserva de contingência quando cessadas as razões ou ocorrida a perda já estava no **art. 195, § 2º** da lei original de 1976. - **(E)** a Reserva de Lucros a Realizar pelo excesso sobre a parcela realizada foi incluída pela **Lei nº 10.303/2001** (art. 197), e não pela 11.638/2007. Fonte: TEC #3365913 · Lei 11.638/2007 · Lei 6.404/1976, art. 195-A · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1853-1855`. [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED]] |
 
-^learnkit-930045429
 ^learnkit-393433431
 T | 26/10 · Destinação do resultado: Reserva Legal, Reserva de Incentivos Fiscais e Dividendo Obrigatório |
 MCQ | TEC #3846744. O Patrimônio Líquido de uma empresa, em 31/12/2024, era composto das contas a seguir, com os valores expressos em reais:
@@ -140,7 +138,6 @@ O | (D) a duplicata vai para o realizável a longo prazo, e o empréstimo ao dir
 O | (E) o empréstimo ao diretor vai para investimentos, por ser direito contra parte relacionada. |
 I | Você marcou A; gabarito C. É o contrário do que você supôs: o crédito contra **coligada, controlada, diretor, acionista ou participante nos lucros** que não decorra de negócio usual vai sempre para o **realizável a longo prazo**, mesmo vencendo amanhã. A lei não confia que esse dinheiro volte no prazo. A duplicata segue o critério do prazo: vence no exercício seguinte, então é circulante. **(A)** aplicou o critério do prazo aos dois. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6547` · Lei 6.404/1976, art. 179, II. [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]] |
 
-^learnkit-482471670
 ^learnkit-495890034
 T | 08/12 16:24 · depósito não creditado soma ao extrato |
 MCQ | No Razão de uma loja, Bancos tem saldo de R$ 24.000, e o extrato mostra saldo credor de R$ 38.800. Pendências: cheques emitidos e não sacados, R$ 12.800; depósitos ainda não creditados pelo banco, R$ 5.000; cobrança de duplicatas creditada pelo banco e não lançada, R$ 7.200; tarifas debitadas e não lançadas, R$ 200. O saldo real de Bancos no Balanço é (ESAF · RFB 2002, reescrita em estilo FGV) |

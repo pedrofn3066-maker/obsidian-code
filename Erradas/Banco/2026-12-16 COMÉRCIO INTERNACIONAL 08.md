@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "1"
-situacao: ainda errando
-volta_em: 2026-12-17
+situacao: acertou depois
+volta_em: 2026-12-19
 erros_heading: 2
 ---
 # vantagem dada a não membro se estende aos membros, não ao mundo todo

@@ -17,6 +17,17 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 17/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** nova industrialização reabre o IPI na segunda locação (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** no ato vinculado, o juiz manda conceder (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** vale o maior saldo credor, não o último (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+
 > [!calendar]- 📅 16/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
 >   * **Assunto:** caducidade vem da lei nova; cassação vem da falta do beneficiário (lote R1 da /revisao S1).

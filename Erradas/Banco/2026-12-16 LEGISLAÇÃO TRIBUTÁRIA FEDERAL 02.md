@@ -19,8 +19,8 @@ causa: "ilusão de saber"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 3
+volta_em: 2026-12-18
+erros_heading: 4
 ---
 # na locação, só a primeira saída paga IPI
 

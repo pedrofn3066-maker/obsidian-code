@@ -954,7 +954,7 @@ status: esqueleto
 
 | No desembaraço aduaneiro | Na saída do estabelecimento |
 | --- | --- |
-| retorno de produto nacional enviado em **consignação** e não vendido nos prazos | **2ª saída em diante** na **locação ou arrendamento**, salvo nova industrialização |
+| retorno de produto nacional enviado em **consignação** e não vendido nos prazos | **2ª saída em diante** na **locação ou arrendamento**, <mark style="background:rgba(255,0,0,0.25)">salvo nova industrialização</mark> |
 | retorno por **defeito técnico**, para reparo ou substituição | **2ª saída em diante** de bem do **ativo permanente** industrializado ou importado pela própria firma, para **execução de serviços** por ela |
 | retorno por **mudança na sistemática de importação** do país importador | saída de produto do ativo permanente **após 5 anos** da incorporação, pelo estabelecimento que o industrializou ou importou |
 | retorno por **guerra ou calamidade pública** | saída por **<mark style="background:rgba(255,0,0,0.25)">mudança de endereço</mark>** do estabelecimento |
@@ -982,7 +982,7 @@ status: esqueleto
 >
 > II - <mark style="background:rgba(255,0,0,0.25)">as saídas de produtos subsequentes à primeira</mark>:
 >
-> a) nos casos de locação ou arrendamento, salvo se o produto tiver sido submetido a nova industrialização; ou
+> a) nos casos de locação ou arrendamento, <mark style="background:rgba(255,0,0,0.25)">salvo se o produto tiver sido submetido a nova industrialização</mark>; ou
 >
 > b) quando se tratar de bens do ativo permanente, industrializados ou importados pelo próprio estabelecimento industrial ou equiparado a industrial, destinados à execução de serviços pela própria firma remetente;
 >

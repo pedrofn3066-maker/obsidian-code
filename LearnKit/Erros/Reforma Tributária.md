@@ -1,6 +1,6 @@
 # Erros · Reforma Tributária
 
-Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-514598742
 T | 21/09 16:59 · Regras gerais do PAT do IBS |
@@ -81,7 +81,6 @@ O | (C) cashback e Cesta Básica Nacional |
 O | (E) avaliação quinquenal e compras governamentais |
 I | Você marcou B; gabarito D. Causa: chute. O Imposto Seletivo da LC 214 é estudado junto da Administração do IBS e da CBS (Bloco 5). A regra-matriz (B) é só do IBS e da CBS, no Bloco 2. Foi chute: a tabela de blocos ainda não está fixada. Fonte: P2 - Reforma Tributária.md:60. [[P2 - Reforma Tributária#📚Os Blocos são:]] |
 
-^learnkit-994518836
 ^learnkit-393056674
 T | 25/11 20:34 · importação e exportação ficam no Bloco 4, não no dos regimes aduaneiros |
 MCQ | As importações e exportações do IBS e da CBS ficam no mesmo bloco de: |
@@ -91,15 +90,6 @@ O | (C) modalidades de extinção e não cumulatividade |
 O | (D) regime de transição do ICMS |
 O | (E) devolução ao turista estrangeiro |
 I | Você marcou B; gabarito A. As regras gerais de importação e exportação (arts. 63 a 83) estão no Bloco 4, junto de operacionalização, cashback e Cesta Básica Nacional. Os regimes aduaneiros especiais, a ZPE e a ZFM (B) são outro bloco (7): são exceções às regras gerais, não as regras gerais. Fonte: P2 - Reforma Tributária.md:59 e 62. [[P2 - Reforma Tributária#📚Os Blocos são:]] |
-
-T | 30/11 20:38 · 2027–2028: IBS divide 0,1% em 0,05% estadual + 0,05% municipal e CBS cai 0,1 p.p. |
-MCQ | Comparando as alíquotas da fase inicial do período de transição entre 2026 e 2027–2028 no ADCT (arts. 125 e 127), assinale a alternativa correta. |
-A | (E) Em 2027 e 2028, o IBS é cobrado à alíquota estadual de 0,05% e municipal de 0,05%, e a alíquota da CBS é reduzida em 0,1 ponto percentual. |
-O | (A) Em 2027 e 2028, o IBS permanece integralmente estadual em 0,1%, sem parcela municipal, e a CBS mantém a alíquota de 0,9%. |
-O | (B) Em 2027 e 2028, o IBS passa a 0,5% estadual e 0,5% municipal, mantendo-se inalterada a alíquota da CBS. |
-O | (C) Em 2027 e 2028, o IBS passa a ser cobrado à alíquota estadual de 0,1% e municipal de 0,1%, sem redução da alíquota da CBS. |
-O | (D) Apenas em 2029 passa a existir parcela municipal de IBS, permanecendo zero a alíquota dos Municípios em 2027 e 2028. |
-I | Você marcou B; gabarito E. Em 2027 e 2028, o IBS mantém o total-teste de 0,1% repartido ao meio — 0,05% estadual e 0,05% municipal —, enquanto a alíquota da CBS (que entra em definitivo em 2027) é reduzida em 0,1 ponto percentual para compensar essa fatia do IBS (ADCT, art. 127). A (B) erra duas vezes: infla o IBS para 0,5% + 0,5% (10 vezes maior que 0,05% + 0,05%) e ignora a redução de 0,1 p.p. na CBS. Fonte: MATERIAS/P2 - Reforma Tributária.md:2170, 2229. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |
 
 ^learnkit-340078291
 T | 04/12 20:59 · Secretaria-Geral = 2º Vice; Assessoria = 1º Vice |
@@ -120,37 +110,6 @@ O | (B) não pode passar de 0,05%, e a proposta é feita até 31 de julho. |
 O | (D) não pode passar de 0,2%, e só é rejeitado se todos os Legislativos dos entes de origem dos membros titulares se manifestarem nesse sentido. |
 O | (E) não pode passar de 0,2%, e o silêncio desses Legislativos no prazo de 30 dias equivale à rejeição. |
 I | Você marcou B; gabarito C. Causa: desatenção. Há dois tetos: o que **financia o CGIBS** é de 0,2% da arrecadação do IBS de cada ente; o de 0,05% é só a fatia, dentro disso, que pode custear programas de cidadania fiscal. **(B)** trocou um pelo outro. A data (até 31 de julho) estava certa. Fonte: `MATERIAS/P2 - Reforma Tributária.md:2866` e `:2873` · PDF (LC 227/2026, p. 67). [[P2 - Reforma Tributária#Orçamento do CGIBS: receitas, proposta e financiamento (arts. 45 a 48)]] |
-
-^learnkit-734197446
-T | 14/12 16:09 · 2027–2028: IBS 0,05% + 0,05% e CBS menos 0,1 p.p.; 0,1% e 0,9% é só 2026 |
-MCQ | Uma operação ocorrida em março de 2028 se sujeita, quanto ao IBS e à CBS, ao seguinte regime: |
-A | (A) IBS de 0,05% estadual e 0,05% municipal, e CBS reduzida em 0,1 ponto percentual. |
-O | (B) IBS estadual de 0,1% e CBS de 0,9%, compensáveis com PIS e COFINS. |
-O | (C) IBS de 0,1% estadual e 0,1% municipal, e CBS reduzida em 0,2 ponto percentual. |
-O | (D) IBS integral, já que o ICMS e o ISS foram extintos em 2027. |
-O | (E) só CBS, porque o IBS começa em 2029. |
-I | Você marcou B; gabarito A. São três degraus. 2026 é o ano-teste: IBS estadual de **0,1%** e CBS de **0,9%**, compensáveis com PIS e COFINS (art. 125). Em 2027 e 2028, o IBS fica em **0,05% estadual + 0,05% municipal**, e a CBS, já cobrada de verdade, é **reduzida em 0,1 ponto percentual** (art. 127). **(B)** pegou o regime de 2026 e o levou para 2028. Fonte: `MATERIAS/P2 - Reforma Tributária.md:4765-4766` · ADCT, arts. 125 e 127. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |
-
-^learnkit-282124549
-T | 15/12 10:00 · 0,1% e 0,9% é 2026; em 2027 e 2028 o IBS é 0,05% + 0,05% |
-MCQ | Em 2027, morre Paulo, domiciliado em Minas Gerais. Ele deixa para Lia, domiciliada em São Paulo, uma casa na Bahia e um automóvel, depois registrado em nome dela. No mesmo ano, Lia abre uma loja sujeita ao regime regular do IBS e da CBS. Nesse contexto hipotético, é **correto** afirmar que |
-A | (D) o IBS será cobrado em 2027 às alíquotas de 0,05% estadual e 0,05% municipal, com a CBS reduzida em 0,1 ponto percentual. |
-O | (A) o ITCMD sobre a casa compete a Minas Gerais, Estado do domicílio do falecido. |
-O | (B) o IPVA dos exercícios seguintes ao registro compete a Minas Gerais, Estado do domicílio do falecido. |
-O | (C) o IBS será cobrado em 2027 à alíquota estadual de 0,1%, e a CBS, à alíquota de 0,9%. |
-O | (E) a alíquota máxima do ITCMD é fixada por lei complementar aprovada pelo Congresso Nacional. |
-I | Você marcou C; gabarito D. 2026 é o ano de teste: IBS de 0,1% e CBS de 0,9%. Em 2027 e 2028, o IBS se divide em 0,05% estadual + 0,05% municipal, e a CBS é cobrada com redução de 0,1 ponto percentual. **(C)** leva as alíquotas de 2026 para 2027. Fonte: `MATERIAS/P2 - Reforma Tributária.md:4764`, `:4766` e `:4825`. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |
-
-^learnkit-826881582
-^learnkit-248541836
-T | 16/12 10:01 · em 2027 e 2028 a CBS cai 0,1 ponto percentual |
-MCQ | Em 2028, a sociedade empresária Gama realiza operação sujeita ao IBS e à CBS, com base de cálculo de R$ 100.000. Suponha que a alíquota de referência da CBS seja de 9%. Nesse contexto hipotético, é correto afirmar que serão devidos |
-A | (C) IBS de R$ 50 ao Estado e R$ 50 ao Município, e CBS de R$ 8.900. |
-O | (A) IBS de R$ 100, todo estadual, e CBS de R$ 900. |
-O | (B) IBS de R$ 50 ao Estado e R$ 50 ao Município, e CBS de R$ 9.000. |
-O | (D) IBS de R$ 100 ao Estado e R$ 100 ao Município, e CBS de R$ 8.900. |
-O | (E) IBS de R$ 100, todo estadual, e CBS de R$ 8.900. |
-I | Você marcou B; gabarito C. Em 2027 e 2028, o IBS soma 0,1% (metade estadual, metade municipal) e a CBS cede o mesmo 0,1 ponto. Com 9%, a CBS vai a 8,9%: R$ 8.900. **(B)** acerta a divisão do IBS, mas cobra a CBS cheia. Fonte: `MATERIAS/P2 - Reforma Tributária.md:4766` e `:4825`. [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] |
 
 ^learnkit-154972230
 T | 16/12 17:08 · é opção da empresa, sem autorização do Comitê Gestor |

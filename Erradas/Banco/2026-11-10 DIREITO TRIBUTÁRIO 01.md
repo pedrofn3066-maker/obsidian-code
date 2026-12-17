@@ -19,7 +19,7 @@ causa: "ilusão de saber"
 nivel: "intermediário"
 lote: "R5"
 situacao: ainda errando
-volta_em: 2026-12-17
+volta_em: 2026-12-18
 erros_heading: 12
 ---
 # exclui também a multa moratória (certeza e errou, reincidente de 06/11)

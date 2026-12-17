@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/12
+
+> [!question]- 17/12/2026 · P2 - Legislação Tributária Federal · nova industrialização reabre o IPI na segunda locação (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Na locação, o IPI alcança a ==primeira saída==. As seguintes ficam fora, salvo ==nova industrialização==, que faz o imposto incidir de novo. Na prova, procure se o produto foi reindustrializado entre uma locação e outra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Saída | Fato gerador do IPI? |
+> > | --- | --- |
+> > | 1ª locação | sim |
+> > | 2ª locação, sem nova industrialização | não |
+> > | 2ª locação, com nova industrialização | **sim** |
+> > | ativo permanente, após 5 anos da incorporação | não |
+> > | mudança de endereço | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:957` e `:985`
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P2 - Legislação Tributária Federal · a CF não fixa percentual para o confisco (análise enxuta do lote P1 da /slot S2)

@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "R2"
-situacao: ainda errando
-volta_em: 2026-12-17
+situacao: acertou depois
+volta_em: 2026-12-19
 erros_heading: 2
 ---
 # 30/6 não é prazo fatal; a vedação só vem 5 anos depois

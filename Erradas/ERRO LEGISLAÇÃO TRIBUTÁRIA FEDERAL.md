@@ -18,6 +18,52 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/12
+
+> [!calendar]- 📅 17/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 17/12 05:22 · Legislação Tributária Federal · Treino de IPI: hipóteses que não constituem fato gerador pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — nova industrialização reabre o IPI na segunda locação
+> > A Fábrica Gama produz copiadoras, que vende, aluga ou usa em sua própria atividade. Sobre o IPI nas saídas de seu estabelecimento, analise as afirmativas.
+> >
+> > I. Há fato gerador na saída de copiadora para a segunda locação, se ela tiver passado por nova industrialização após a primeira.
+> > II. Não há fato gerador na saída de copiadora fabricada pela própria Gama e incorporada ao seu ativo permanente há seis anos.
+> > III. Há fato gerador na saída das copiadoras em estoque por motivo de mudança de endereço do estabelecimento.
+> >
+> > Está **correto** apenas o que se afirma em
+> >
+> > (A) I.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">II.</mark>
+> > (C) I e III.
+> > (D) <mark style="background:#affad1">I e II.</mark>
+> > (E) II e III.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A segunda locação fica fora do IPI porque o produto já foi tributado na primeira saída. Se ele passa por ==nova industrialização==, essa razão some e a <span class="g-cond">saída volta a ser fato gerador</span>: a afirmativa I é verdadeira.
+> > > **(B)** reconheceu a II, mas aplicou à I a regra da segunda saída sem a ressalva.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Saída | Fato gerador do IPI? |
+> > > | --- | --- |
+> > > | 1ª locação | sim |
+> > > | 2ª locação, sem nova industrialização | não |
+> > > | 2ª locação, com nova industrialização | **sim** |
+> > > | ativo permanente, após 5 anos da incorporação | não |
+> > > | mudança de endereço | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: em 16/12 também errou a locação com certeza. A banca põe a exceção no fim da frase.
+> >
+> > > [!tip] 💡 Macete
+> > > Industrializou de novo, o IPI volta.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 38, II, "a"
+> > > Não constituem fato gerador: (...) II - as saídas de produtos subsequentes à primeira: a) nos casos de locação ou arrendamento, salvo se o produto tiver sido submetido a nova industrialização;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:957` e `:985`
+
 ### 16/12
 
 > [!calendar]- 📅 16/12/2026 (6 dúvidas · clique para expandir)

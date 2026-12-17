@@ -1,6 +1,6 @@
 # Erros · CASP
 
-Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-634058921
 T | 24/10 · contrato oneroso: o contrato a executar só entra se for oneroso, e o impairment vem antes da provisão |
@@ -51,7 +51,6 @@ O | (D) permanente, por ter prazo de vencimento superior a 12 meses. |
 O | (E) compensado, por ser ato potencial passivo. |
 I | Você marcou B; gabarito C. O critério da Lei 4.320 não é dinheiro, prazo nem origem: é depender ou não de autorização legislativa ou orçamentária. A dívida fundada depende de autorização legislativa para amortização ou resgate, então é passivo permanente. **(B)** usou a origem (operação de crédito), que não decide nada; **(D)** chega ao resultado certo pelo motivo errado (prazo de 12 meses é critério do circulante, não do permanente). Fonte: Lei 4.320/1964, art. 105, §4º, transcrito no MCASP 11ª ed. (`.vault-meta/pdf-md/MCASP 11a Edicao.md:5511`); MCASP Parte V, 4.1 (`:5818`, p. 571).. [[P2 - CASP#- BP]] |
 
-^learnkit-346046886
 ^learnkit-500295585
 T | 21/11 17:53 · a perda pode ser revertida |
 MCQ | Sobre a perda por redução ao valor recuperável reconhecida num ativo não gerador de caixa, assinale a **correta**. |
@@ -62,16 +61,6 @@ O | (D) É revertida pela simples passagem do tempo, porque o valor presente do 
 O | (E) É reconhecida diretamente no patrimônio líquido, sem passar pelo resultado. |
 I | Você marcou C; gabarito B. Causa: chute. No setor público a perda pode ser revertida, mas só se houve mudança nas estimativas desde a última perda; a reversão é VPA e tem teto: o valor contábil que existiria, líquido de depreciação, sem a perda. **(C)** nega a reversão. A passagem do tempo sozinha não reverte (D), e a perda não substitui a depreciação (A): esta continua, recalculada sobre o valor revisado. Fonte: `MATERIAS/P2 - CASP.md:907-908` · caderno CASP Bloco III, Q15 (formato). [[P2 - CASP#Reversão]] |
 
-T | 27/11 05:46 · saldo da dotação = dotação atualizada − empenhada |
-MCQ | No Balanço Orçamentário (MCASP), o Saldo da Dotação corresponde a: |
-A | (B) dotação atualizada menos despesas empenhadas. |
-O | (A) dotação inicial menos despesas empenhadas. |
-O | (C) dotação atualizada menos despesas liquidadas. |
-O | (D) dotação atualizada menos despesas pagas. |
-O | (E) receitas realizadas menos previsão atualizada. |
-I | Você marcou E; gabarito B. Causa: chute. O Saldo da Dotação é a dotação ainda não empenhada: dotação atualizada (f) menos despesas empenhadas (g). Usa o empenho porque, no orçamento, despesa executada é a empenhada. A E é o saldo do lado da receita (realizada − previsão atualizada), outra coluna do mesmo quadro. Fonte: MATERIAS/P2 - CASP.md:2390 e 2403 (MCASP 11ª ed., PDF pp. 559–560 e 562). [[P2 - CASP#- Balanço Orçamentário]] |
-
-^learnkit-474050061
 ^learnkit-617735606
 T | 28/11 18:37 · absorção integral compara objeto final; baixa maturidade usa custeio direto |
 MCQ | Quanto aos métodos de custeio, a NBC TSP 34 **recomenda** a |
@@ -121,7 +110,6 @@ O | (C) investimentos por equivalência patrimonial. |
 O | (D) estoques. |
 I | Você marcou A; gabarito E. Causa: chute. A R1 (2026) acrescentou ao conteúdo mínimo itens ligados a normas que não existiam em 2018: ativos mantidos para venda e passivos em grupos de alienação (NBC TSP 36) e passivos de benefícios sociais. Caixa, provisões, equivalência e estoques (**A** a **D**) já eram da lista antiga. Fonte: `MATERIAS/P2 - CASP.md:2605` · NBC TSP 11 (R1, 2026). [[P2 - CASP#Itens mínimos do Balanço Patrimonial (NBC TSP 11)]] |
 
-^learnkit-193898963
 ^learnkit-196694379
 T | 29/11 19:36 · transferências recebidas são fluxo operacional |
 MCQ | Um ente público teve quatro fluxos de caixa:
@@ -135,25 +123,6 @@ O | (C) financiamento, investimento, financiamento e operacional. |
 O | (D) investimento, investimento, financiamento e financiamento. |
 O | (E) operacional, operacional, investimento e operacional. |
 I | Você marcou C; gabarito A. Causa: chute. No setor público, transferências recebidas entram nas atividades operacionais, ao lado de impostos, taxas e concessões: são a receita do dia a dia do ente, não dinheiro emprestado. Financiamento é só tomar ou amortizar empréstimo (e o arrendamento financeiro). No pagamento do empréstimo, os juros vão para operacional e o principal, para financiamento. A (C) tratou a transferência como financiamento. Fonte: MATERIAS/P2 - CASP.md:2677 e 2683. [[P2 - CASP#- DFC]] |
-
-^learnkit-595348820
-T | 30/11 19:14 · saldo da dotação = dotação atualizada menos empenhadas; refinanciamento separado na LOA |
-MCQ | Sobre as regras orçamentárias da **Lei de Responsabilidade Fiscal** e a apuração de saldos no **Balanço Orçamentário (MCASP)**, assinale a alternativa **correta**. |
-A | (C) Na LRF, o refinanciamento da dívida pública deve constar separadamente na lei orçamentária anual e nas leis de créditos adicionais. |
-O | (A) Na LRF, a receita corrente líquida é apurada somando as receitas arrecadadas no mês em referência e nos doze anteriores, incluídas as duplicidades. |
-O | (B) No Quadro Principal do Balanço Orçamentário, o saldo da dotação é calculado pela diferença entre a dotação atualizada e as despesas pagas no exercício. |
-O | (D) No Balanço Orçamentário, o superávit financeiro de exercícios anteriores usado em créditos adicionais integra a receita orçamentária e o cálculo do resultado orçamentário. |
-O | (E) No Quadro Principal do Balanço Orçamentário, a coluna de despesas pagas engloba os pagamentos de restos a pagar processados e não processados do exercício anterior. |
-I | Você marcou B; gabarito C. No Balanço Orçamentário, o saldo da dotação (coluna j) é a **dotação atualizada menos as despesas empenhadas** (f − g), e não menos as despesas pagas (como afirmou a **(B)** — o que já está empenhado comprometeu a dotação). O gabarito **(C)** reproduz o art. 5º, § 2º, da LRF: o refinanciamento da dívida deve constar separadamente na LOA e nos créditos adicionais. Fonte: `MATERIAS/P2 - CASP.md:2410, 2423` · `MATERIAS/P1 - Direito Financeiro.md:1333`. [[P2 - CASP#- Balanço Orçamentário]] |
-
-T | 01/12 05:17 · saldo da dotação |
-MCQ | No Balanço Orçamentário de um ente, a dotação inicial de determinado programa era de R$ 800.000; no exercício, foram abertos créditos adicionais de R$ 200.000 e anulados R$ 50.000; as despesas empenhadas somaram R$ 700.000. O saldo da dotação do programa é de |
-A | (E) R$ 250.000. |
-O | (A) R$ 50.000. |
-O | (B) R$ 100.000. |
-O | (C) R$ 300.000. |
-O | (D) R$ 200.000. |
-I | Você marcou A; gabarito E. Causa: chute. **Sim, o crédito adicional entra.** O saldo da dotação é a dotação atualizada menos as despesas empenhadas, e a dotação atualizada é a inicial mais os créditos adicionais abertos ou reabertos e as atualizações monetárias, **menos** as anulações e cancelamentos. Conta: 800 + 200 − 50 = 950; 950 − 700 = **250**. A **(A)** somou apenas as anulações. Fonte: `MATERIAS/P2 - CASP.md:2410`, `:2419` e `:2423` · MCASP 11ª ed., PDF pp. 559-560, 562. [[P2 - CASP#- Balanço Orçamentário]] |
 
 ^learnkit-832812746
 T | 08/12 16:24 · banco e agência de risco não são usuários primários |
@@ -169,7 +138,6 @@ O | (D) I, II e IV. |
 O | (E) I, II, III e IV. |
 I | Você marcou C; gabarito A. Causa: não sabia. O RCPG é feito para quem não pode exigir relatório sob medida: os **usuários de serviços** (cidadão, associação de moradores) e os **provedores de recursos**, mais os seus **representantes** (o Legislativo). Quem tem força para pedir informação específica (banco credor, agência de risco, analistas, mídia) usa o RCPG, mas não é para ele que o RCPG é feito. **(C)** escolheu justamente os dois técnicos, que ficam de fora. Fonte: `MATERIAS/P2 - CASP.md:159` · FCC 2026 SEFAZ-CE Q69. [[P2 - CASP#- NBC TSP - Estrutura Conceitual]] |
 
-^learnkit-444506181
 ^learnkit-215727131
 T | 12/12 15:46 · Quadro Principal é circulante × não circulante |
 MCQ | Pelo MCASP, o Quadro Principal do Balanço Patrimonial expõe como: |
@@ -179,13 +147,3 @@ O | (B) ativo permanente os bens móveis destinados à manutenção das atividad
 O | (D) ativo financeiro o caixa e os bancos de livre movimentação. |
 O | (E) passivo circulante as dívidas cujo pagamento independe de autorização orçamentária. |
 I | Você marcou D; gabarito C. Causa: desatenção. O Quadro Principal segue a NBC TSP 11: circulante × não circulante. Ativo financeiro, ativo permanente e a dependência de autorização são da **Lei 4.320**, que vai para o quadro dos ativos e passivos financeiros e permanentes. **(D)** é verdade na Lei 4.320, mas não é a linguagem do Quadro Principal; **(C)** usa o critério de circulante (realização em até 12 meses) para o ativo mantido para venda. Fonte: `MATERIAS/P2 - CASP.md:2889` e `:2861` · caderno 108125502:Q6 (FCC TRF-4 2025). [[P2 - CASP#A estrutura da Lei 4.320/64 — financeiro × permanente]] |
-
-^learnkit-972755840
-T | 16/12 17:08 · desconta o empenhado, não o pago |
-MCQ | Um ente apresentou no exercício, em milhares de reais: dotação inicial 800; créditos adicionais abertos 100; despesas empenhadas 750; despesas liquidadas 600; despesas pagas 500. No Balanço Orçamentário, o saldo da dotação é de |
-A | (C) 150. |
-O | (A) 50. |
-O | (B) 100. |
-O | (D) 300. |
-O | (E) 400. |
-I | Você marcou E; gabarito C. Saldo da dotação = dotação atualizada − despesas empenhadas: (800 + 100) − 750 = 150. O empenho já reserva a dotação, mesmo que a despesa ainda não tenha sido paga. **(E)** 400 é 900 − 500: descontou as despesas pagas. Fonte: `MATERIAS/P2 - CASP.md:3081`. [[P2 - CASP#- Balanço Orçamentário]] |

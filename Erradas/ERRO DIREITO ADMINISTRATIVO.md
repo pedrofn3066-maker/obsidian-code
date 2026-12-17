@@ -37,6 +37,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/12
+
+> [!calendar]- 📅 17/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 17/12 05:38 · Direito Administrativo · Treino de silêncio administrativo pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — no ato vinculado, o juiz manda conceder
+> > João pediu à Administração uma licença, ato vinculado, e comprovou todos os requisitos legais. A lei fixa 60 dias para a decisão, mas nada diz sobre a falta de resposta. O prazo venceu sem manifestação do órgão. Diante desse cenário, assinale a afirmativa **correta**.
+> >
+> > (A) <mark style="background:#affad1">João pode recorrer ao Judiciário, que determinará a concessão da licença.</mark>
+> > (B) A licença foi tacitamente deferida com o fim do prazo.
+> > (C) A licença foi tacitamente negada com o fim do prazo.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">João pode recorrer ao Judiciário, que se limitará a determinar que a Administração decida motivadamente.</mark>
+> > (E) O silêncio do órgão é ato administrativo, que a própria Administração pode anular.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No ato ==vinculado==, quem cumpre os requisitos tem direito ao ato: não sobra escolha para a Administração, e o juiz <span class="g-cond">manda conceder</span>.
+> > > **(D)** é a solução do ato ==discricionário==, em que o juiz não pode escolher pela Administração e só manda decidir motivadamente.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ato pedido | O que o juiz determina |
+> > > | --- | --- |
+> > > | vinculado, requisitos cumpridos | conceder |
+> > > | discricionário | decidir motivadamente |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A solução do ato discricionário aplicada a um ato vinculado.
+> >
+> > > [!tip] 💡 Macete
+> > > Vinculado, concede; discricionário, decide.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Conceito, atos da administração, fatos administrativos e silêncio]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:1240` · PDF (Estratégia, Ato, p. 14–15)
+
 ### 16/12
 
 > [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)

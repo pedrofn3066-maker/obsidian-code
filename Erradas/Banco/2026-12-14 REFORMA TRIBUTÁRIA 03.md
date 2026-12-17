@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-17
+situacao: acertou depois
+volta_em: 2026-12-19
 erros_heading: 5
 ---
 # 2027–2028: IBS 0,05% + 0,05% e CBS menos 0,1 p.p.; 0,1% e 0,9% é só 2026

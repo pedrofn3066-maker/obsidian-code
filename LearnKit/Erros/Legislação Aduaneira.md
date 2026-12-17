@@ -1,6 +1,6 @@
 # Erros · Legislação Aduaneira
 
-Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-912392155
 T | 08/12 09:58 · é zona secundária e abrange o Município inteiro |
@@ -185,27 +185,6 @@ O | (D) R$ 800. |
 O | (E) R$ 905. |
 I | Você marcou D; gabarito B. Causa: chute. O piso impede exportar por preço artificialmente baixo. Soma-se custo e tributos (700 + 100 = 800) e aplica-se a margem de 15% **sobre a soma**: 800 × 1,15 = R$ 920. **(D)** parou em R$ 800, sem a margem. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1486` (art. 214, § 2º). [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] |
 
-^learnkit-389009117
-T | 15/12 14:27 · o II entra na base do IPI |
-MCQ | Uma empresa importou mercadoria industrializada com valor aduaneiro de R$ 100.000. Na data do registro da declaração para consumo, as alíquotas eram de 20% para o II e de 10% para o IPI. Na data do desembaraço, passaram a ser de 25% para o II e de 5% para o IPI. Desconsiderando encargos cambiais, os valores devidos de II e de IPI são, respectivamente, |
-A | (B) R$ 20.000 e R$ 6.000. |
-O | (A) R$ 20.000 e R$ 5.000. |
-O | (C) R$ 20.000 e R$ 12.000. |
-O | (D) R$ 25.000 e R$ 6.250. |
-O | (E) R$ 25.000 e R$ 12.500. |
-I | Você marcou A; gabarito B. O IPI incide sobre o valor aduaneiro mais o II. II: 100.000 × 20% = 20.000. IPI: (100.000 + 20.000) × 5% = R$ 6.000. **(A)** escolheu as alíquotas certas, mas calculou o IPI só sobre o valor aduaneiro. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1523` e `:1550` (art. 239); alíquotas: `:866` e `:1518`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
-
-^learnkit-568204411
-T | 16/12 10:01 · o próprio II entra na base do IPI |
-MCQ | Uma importação tem valor aduaneiro de R$ 200.000, II de 10%, encargos cambiais de R$ 4.000 pagos pelo importador e IPI de 10%. O IPI devido no desembaraço é de |
-A | (E) R$ 22.400. |
-O | (A) R$ 20.000. |
-O | (B) R$ 24.889. |
-O | (C) R$ 20.400. |
-O | (D) R$ 22.000. |
-I | Você marcou C; gabarito E. Causa: chute. A base do IPI é uma soma de três parcelas: valor aduaneiro + II + encargos cambiais. São 200.000 + 20.000 + 4.000 = 224.000; com 10%, R$ 22.400. **(C)** somou os encargos e deixou o II de fora: 204.000 × 10%. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1550`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
-
-^learnkit-148672918
 ^learnkit-692104577
 T | 16/12 10:01 · receita de exportação é imune à COFINS; só o IE pode incidir |
 MCQ | Uma indústria exporta diretamente máquinas de sua fabricação. Quanto aos tributos sobre essa operação e a receita dela, é correto afirmar que |
@@ -245,16 +224,6 @@ O | (C) exportar outro derivado nacional, de igual valor, ainda que de classific
 O | (D) importar nova partida de óleo diesel, em igual quantidade, para recompor o estoque. |
 O | (E) comprovar a venda no mercado interno, sem necessidade de exportação. |
 I | Você marcou D; gabarito B. Causa: chute. O abastecimento interno é permitido, desde que a empresa exporte produto nacional em substituição, em igual quantidade e idêntica classificação fiscal (RA, arts. 467 e 468, II). **(D)** propôs importar de novo para repor estoque, mas o compromisso do regime é de exportação. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4756`. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
-
-^learnkit-693267232
-T | 16/12 19:30 · esqueceu os encargos cambiais na base |
-MCQ | Uma importadora promoveu o despacho de um produto industrializado com os seguintes dados: base de cálculo do Imposto de Importação, R$ 100.000; Imposto de Importação, R$ 20.000; encargos cambiais efetivamente pagos pela importadora, R$ 2.000; alíquota do IPI, 10%. O IPI devido na importação é de |
-A | (C) R$ 12.200. |
-O | (A) R$ 10.000. |
-O | (B) R$ 10.200. |
-O | (D) R$ 12.000. |
-O | (E) R$ 13.555,56. |
-I | Você marcou D; gabarito C. A base do IPI na importação é a base do II + o próprio II + os encargos cambiais (RA, art. 239): 100.000 + 20.000 + 2.000 = 122.000. IPI = 10% × 122.000 = 12.200. **(D)** 12.000 é 10% de 120.000: somou o II, mas deixou de fora os encargos cambiais. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1523`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
 
 ^learnkit-220968226
 T | 16/12 19:30 · exportação temporária descumprida gera multa, não II |

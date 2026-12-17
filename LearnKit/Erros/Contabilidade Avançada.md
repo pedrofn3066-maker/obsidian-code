@@ -1,6 +1,6 @@
 # Erros · Contabilidade Avançada
 
-Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-181197321
 T | 12/11 08:35 · dividendo de participação avaliada pelo custo: até seis meses da compra, abate o investimento |
@@ -111,7 +111,6 @@ O | (C) 3.958.400 e 38.283.449 |
 O | (D) 4.696.000 e 42.237.049 |
 I | Você marcou B; gabarito E. Duas escolhas decidem a conta: a base é o valor líquido captado e a taxa é a efetiva. Base = 42.800.000 − 416.000 = 42.384.000; despesa = 42.384.000 × 9% = 3.814.560; saldo = 42.384.000 + 3.814.560 − 5.258.951 = 40.939.609. **(B)** parte dos 42.800.000 sem tirar os custos (o saldo 41.809.049 = 42.800.000 + 4.268.000 − 5.258.951 mostra isso), o mesmo erro de sinal dos custos da P1 e da P2. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3220` e prova anterior na nota (:3240, FCC SEFAZ-GO 2026 Q26, gab. E). [[P2 - Contabilidade Avançada e de Custos#2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)]] |
 
-^learnkit-999466387
 ^learnkit-454593471
 T | 19/11 10:47 · mesma série, mesmo valor nominal e mesmos direitos |
 MCQ | Sobre a emissão de debêntures, segundo a Lei 6.404/76, é **correto** afirmar: |
@@ -261,7 +260,6 @@ O | (C) separar custos de despesas, ratear os indiretos, apropriar os diretos. |
 O | (E) apropriar os diretos, ratear os indiretos, separar as despesas do período. |
 I | Você marcou C; gabarito D. Causa: chute. A ordem segue a lógica: primeiro decidir o que é custo (só custo vai ao produto), depois apropriar os diretos (medidos por produto, sem rateio) e só então ratear os indiretos. Os diretos vêm antes porque são eles que dão a base do rateio no caso do PDF (55/30/15%). A marcada (C) inverte as duas últimas etapas. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8130 (Cap. TEC Custeio, p. 3 e 24). [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] |
 
-^learnkit-679920340
 ^learnkit-411765854
 T | 29/11 07:06 · 1º separar custos de despesas, depois diretos, depois indiretos |
 MCQ | No custeio por absorção, a sequência correta das etapas é: |
@@ -401,7 +399,6 @@ O | (D) o passivo aumenta e o PL diminui. |
 O | (E) nada muda no balanço. |
 I | Você marcou B; gabarito A. Causa: desatenção. Pela competência, só 1 dos 3 anos é despesa de X1; os outros 2 anos são despesa paga antecipadamente, um **ativo**. Corrigir tira despesa do resultado (o lucro sobe, então o **PL** aumenta) e cria o ativo. Nenhum passivo aparece: o aluguel já foi pago. **(B)** inventa um passivo onde só houve pagamento. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1198`. [[P2 - Contabilidade Avançada e de Custos#1. Ajustes de Encerramento por Competência (*Pro Rata Tempore*)]] |
 
-^learnkit-752475034
 ^learnkit-193803595
 T | 15/12 10:00 · taxa de mercado prevalece sobre a contratual favorecida |
 MCQ | Uma companhia vendeu mercadorias para recebimento em 24 meses, cobrando de um cliente especial 0,5% ao mês. Na data da venda, a taxa de mercado para operação equivalente era de 1,0% ao mês; um ano depois, passou a 1,3%. Não houve renegociação. No ajuste a valor presente do recebível, a companhia deve usar a taxa de |

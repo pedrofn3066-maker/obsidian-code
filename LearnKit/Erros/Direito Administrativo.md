@@ -1,6 +1,6 @@
 # Erros · Direito Administrativo
 
-Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-671232335
 T | 21/09 19:14 · Aplicação da lei (art. 3º) |
@@ -273,7 +273,6 @@ O | (D) 35 dias úteis. |
 O | (E) 60 dias úteis. |
 I | Você marcou A; gabarito C. Causa: chute. Serviço por menor preço ou maior desconto tem dois prazos: comum 10 dias úteis e especial 25 dias úteis. **(A)** pegou o prazo do serviço comum. Da outra vez você foi para o 35; agora para o 10: o par 10/25 ainda não está fixado. Fonte: `MATERIAS/P1 - Direito Administrativo.md:3306-3307` (Lei 14.133/2021, art. 55, II, a e b). [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] |
 
-^learnkit-113169009
 ^learnkit-267271173
 T | 22/11 06:01 · obra especial por maior desconto: 25 dias úteis; 35 é semi-integrada e técnica e preço |
 MCQ | Licitação de **obra especial de engenharia**, critério de **maior desconto**. O prazo mínimo para apresentar propostas é de: |
@@ -323,23 +322,11 @@ O | (D) nenhuma é válida, porque os contratos administrativos têm forma escri
 O | (E) (ii) só é válida se houver assistência técnica futura prevista na nota de empenho. |
 I | Você marcou B; gabarito A. Causa: chute. O art. 95 tem **duas** portas para dispensar o termo de contrato: a dispensa por valor **e** a compra com entrega imediata e integral sem obrigações futuras, independentemente do valor. **(B)** fecha a segunda porta. O verbal de R$ 8 mil em adiantamento está abaixo do teto (R$ 13.098,41), então (i) também vale. Fonte: `MATERIAS/P1 - Direito Administrativo.md:6798-6799` · Lei 14.133/2021, art. 95, I e II e § 2º. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
 
-^learnkit-805266922
-T | 15/12 09:37 · lei nova que proíbe a situação é caducidade, não revogação |
-MCQ | O Município Alfa concedeu a Carla, regularmente, licença para manter um bar. Dois anos depois, lei municipal proibiu essa atividade naquela zona da cidade, e a Administração extinguiu a licença. A extinção se deu por |
-A | (A) caducidade, pois norma posterior tornou inadmissível a situação antes consentida. |
-O | (B) cassação, pois a beneficiária deixou de atender às condições de manutenção da licença. |
-O | (C) revogação, pois o interesse público superveniente tornou a licença inconveniente. |
-O | (D) contraposição, pois foi editado ato com efeitos opostos aos da licença. |
-O | (E) anulação, pois a licença passou a contrariar a lei. |
-I | Você marcou C; gabarito A. Pergunte **por que** o ato morre. Aqui foi uma lei superveniente que proibiu a situação: caducidade. **(C)** troca a causa: revogação é juízo de conveniência e oportunidade da Administração, e licença é ato vinculado, que não se revoga. Fonte: `MATERIAS/P1 - Direito Administrativo.md:1557` e o rol dos atos que não se revogam, em *Revogação e convalidação*. [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] |
-
-^learnkit-277508418
-^learnkit-339715372
-T | 16/12 10:01 · caducidade vem da lei nova; cassação vem da falta do beneficiário |
-MCQ | No Município Alfa ocorreram três situações: (1) uma lei nova proibiu quiosques na orla, onde Rui mantinha o seu com permissão de uso; (2) um restaurante licenciado deixou de cumprir as normas de segurança exigidas; (3) um servidor nomeado para cargo em comissão foi exonerado. Os atos de permissão, licença e nomeação foram extintos, respectivamente, por |
-A | (B) caducidade, cassação e contraposição. |
-O | (A) cassação, caducidade e contraposição. |
-O | (C) revogação, cassação e anulação. |
-O | (D) caducidade, anulação e revogação. |
-O | (E) revogação, caducidade e contraposição. |
-I | Você marcou A; gabarito B. Causa: chute. Pergunte **quem causou** o fim do ato. Foi a lei, que mudou e proibiu a situação: caducidade. Foi o beneficiário, que descumpriu as condições: cassação, com caráter de sanção. **(A)** inverte as duas: Rui não descumpriu nada, e nenhuma lei nova atingiu o restaurante. Fonte: `MATERIAS/P1 - Direito Administrativo.md:1557` a `:1559`. [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] |
+T | 17/12 05:38 · no ato vinculado, o juiz manda conceder |
+MCQ | João pediu à Administração uma licença, ato vinculado, e comprovou todos os requisitos legais. A lei fixa 60 dias para a decisão, mas nada diz sobre a falta de resposta. O prazo venceu sem manifestação do órgão. Diante desse cenário, assinale a afirmativa **correta**. |
+A | (A) João pode recorrer ao Judiciário, que determinará a concessão da licença. |
+O | (B) A licença foi tacitamente deferida com o fim do prazo. |
+O | (C) A licença foi tacitamente negada com o fim do prazo. |
+O | (D) João pode recorrer ao Judiciário, que se limitará a determinar que a Administração decida motivadamente. |
+O | (E) O silêncio do órgão é ato administrativo, que a própria Administração pode anular. |
+I | Você marcou D; gabarito A. No ato vinculado, quem cumpre os requisitos tem direito ao ato: não sobra escolha para a Administração, e o juiz manda conceder. **(D)** é a solução do ato discricionário, em que o juiz não pode escolher pela Administração e só manda decidir motivadamente. Fonte: `MATERIAS/P1 - Direito Administrativo.md:1240` · PDF (Estratégia, Ato, p. 14–15). [[P1 - Direito Administrativo#Conceito, atos da administração, fatos administrativos e silêncio]] |

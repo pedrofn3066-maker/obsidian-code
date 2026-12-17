@@ -1,6 +1,6 @@
 # Erros · Direito Previdenciário
 
-Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-187791046
 T | 08/12 05:52 · até 2026: R$ 81 mil e 1 empregado; 2027: R$ 110 mil e 2; 2028: R$ 140 mil |
@@ -69,23 +69,3 @@ O | (B) a conversão vale para todo o período, desde que o empregador pague con
 O | (C) a conversão vale para todo o período, porque tempo especial não é tempo fictício. |
 O | (E) a conversão vale para até 50% do tempo, como na conversão de tempo rural em urbano. |
 I | Você marcou C; gabarito D. Causa: não sabia. Depois da EC 103/2019 é vedado contar tempo fictício, e o acréscimo da conversão de especial em comum é tempo fictício. Por isso a conversão vale só para períodos até a publicação da emenda (13/11/2019): Carlos converte 2010 a nov./2019; o resto conta como comum puro. **(C)** nega que o acréscimo seja fictício. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:168` e `:143` · CF, art. 201, § 14 · FGV Câmara dos Deputados 2023 (PDF Const. 22, p. 23–24). [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] |
-
-^learnkit-559286779
-T | 15/12 10:00 · depois de 30/6 ainda há 5 anos para atualizar |
-MCQ | José, segurado especial, não fez até 30/6/2026 a atualização anual do seu cadastro relativa a 2025. Em 2028, ele procura regularizar a situação. Com base na Lei nº 8.213/1991, é **correto** afirmar que a atualização |
-A | (B) pode ser feita até 30/6/2031. |
-O | (A) está vedada desde 1º/7/2026. |
-O | (C) pode ser feita até 31/12/2030. |
-O | (D) pode ser feita a qualquer tempo. |
-O | (E) só pode ser feita se a contribuição sobre a comercialização tiver sido recolhida em época própria. |
-I | Você marcou A; gabarito B. Causa: chute. São dois prazos: o normal, até 30 de junho do ano seguinte, e o limite, de 5 anos contados dessa data. Para 2025: 30/6/2026 + 5 anos = 30/6/2031. **(A)** trata o prazo normal como fatal. O recolhimento em época própria só vira exigência depois dos 5 anos. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1324`, `:1358` e `:1666`. [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] |
-
-^learnkit-312010586
-T | 16/12 10:17 · 30/6 não é prazo fatal; a vedação só vem 5 anos depois |
-MCQ | Marta, segurada especial, não fez a atualização anual do seu cadastro relativa ao ano de 2024. À luz da Lei nº 8.213/1991, é correto afirmar que Marta |
-A | (D) poderá, em 2031, computar 2024 se a comercialização e o recolhimento da contribuição tiverem ocorrido em época própria. |
-O | (A) perdeu, em 1º/7/2025, o direito de atualizar o cadastro quanto a 2024. |
-O | (B) pode atualizar o cadastro quanto a 2024 somente até 31/12/2029. |
-O | (C) pode atualizar o cadastro quanto a 2024 a qualquer tempo, com prova documental. |
-O | (E) não poderá, em 2031, computar 2024 em nenhuma hipótese. |
-I | Você marcou A; gabarito D. Causa: não sabia. O cadastro tem três fases. Até 30/6/2025, Marta atualiza no prazo. De 1º/7/2025 a 30/6/2030, está atrasada, mas ainda pode atualizar. Depois, a atualização é vedada, e 2024 só conta com comercialização e recolhimento em época própria. **(A)** trata o fim do prazo normal como perda do direito. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1322`, `:1324` e `:1357` a `:1359`. [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] |

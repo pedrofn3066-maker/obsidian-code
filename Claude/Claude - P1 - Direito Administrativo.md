@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/12
+
+> [!question]- 17/12/2026 · P1 - Direito Administrativo · no ato vinculado, o juiz manda conceder (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Silêncio sem efeito previsto em lei não defere nem indefere: vai-se ao Judiciário. Se o ato é ==vinculado== e os requisitos estão cumpridos, o juiz ==manda conceder==. Se é ==discricionário==, só manda a Administração decidir motivadamente. Na prova, ache primeiro a natureza do ato.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ato pedido | O que o juiz determina |
+> > | --- | --- |
+> > | vinculado, requisitos cumpridos | conceder |
+> > | discricionário | decidir motivadamente |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Conceito, atos da administração, fatos administrativos e silêncio]] — `MATERIAS/P1 - Direito Administrativo.md:1240` · PDF (Estratégia, Ato, p. 14–15)
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P1 - Direito Administrativo · caducidade vem da lei nova; cassação vem da falta do beneficiário (análise enxuta do lote R1 da /revisao S1)

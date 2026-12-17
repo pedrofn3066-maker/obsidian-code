@@ -1,6 +1,6 @@
 # Erros · Comércio Internacional
 
-Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-746524850
 T | 11/12 17:49 · diferenças + economias de escala |
@@ -82,16 +82,6 @@ O | (C) é admitida apenas no transporte marítimo. |
 O | (E) não é admitida, pois o Brasil só aceita os termos do grupo F. |
 I | Você marcou A; gabarito D. Causa: chute. No DDP, o vendedor entrega com o desembaraço de importação já feito e os tributos pagos. O vendedor estrangeiro não tem condições legais de fazer isso no Brasil, e por isso o termo é vedado nas importações. **(A)** o problema não é o frete, é quem desembaraça. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1954`. [[P2 - Comércio Internacional#Aplicação dos Incoterms 2020 no Brasil (Resolução CAMEX 16/2020): vedação ao DDP, EXW adaptado e C+F / C+I / OCV]] |
 
-^learnkit-736410949
-T | 16/12 11:36 · redução dada ao Japão vale para todos os membros |
-MCQ | O Brasil reduz para 5% o imposto de importação dos computadores japoneses, sem que haja acordo regional entre os dois países. Segundo o GATT, a redução |
-A | (E) alcança, de imediato e sem condições, o produto similar dos demais membros. |
-O | (A) fica restrita ao Japão, pois foi negociada com ele. |
-O | (B) alcança só os membros que oferecerem concessão equivalente ao Brasil. |
-O | (C) alcança só os membros em desenvolvimento. |
-O | (D) alcança os demais membros depois de aprovada pela OMC. |
-I | Você marcou A; gabarito E. É a cláusula da nação mais favorecida: vantagem dada a um país vale, imediata e incondicionalmente, para o produto similar de todos os membros. Computador alemão ou francês também paga 5%. **(A)** só valeria diante de uma exceção, como bloco regional ou Cláusula de Habilitação, e o enunciado afastou o acordo regional. Fonte: `MATERIAS/P2 - Comércio Internacional.md:472`. [[P2 - Comércio Internacional#Cláusula da nação mais favorecida (GATT, art. I)]] |
-
 ^learnkit-308574808
 T | 16/12 11:36 · Gama × Beta: comparar o custo do carro em milho |
 MCQ | Com os mesmos recursos, Gama produz 4 carros ou 20 t de milho, e Beta produz 5 carros ou 30 t de milho. É correto afirmar que |
@@ -111,16 +101,6 @@ O | (B) admitidas em substituição aos direitos antidumping. |
 O | (C) admitidas a países em desenvolvimento, sem limite de prazo. |
 O | (D) admitidas, desde que publicadas com antecedência. |
 I | Você marcou B; gabarito E. Causa: chute. Todas são vedadas: cada uma fere uma regra do GATT, cujo objetivo é eliminar obstáculos ao comércio. Existem exceções pontuais, mas não como regra. **(B)** o direito antidumping é resposta a uma prática desleal apurada em investigação, e não se troca por cota ou câmbio. Fonte: `MATERIAS/P2 - Comércio Internacional.md:600`. [[P2 - Comércio Internacional#Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)]] |
-
-^learnkit-100445105
-T | 16/12 13:17 · vantagem dada a não membro se estende aos membros, não ao mundo todo |
-MCQ | O Brasil reduz para 4% o imposto de importação das cafeteiras originárias de Zeta, país que não integra a OMC. Diante desse cenário, a alíquota de 4% |
-A | (C) deve ser estendida às cafeteiras similares de todos os membros da OMC. |
-O | (A) fica restrita a Zeta, pois a regra só trata de vantagens dadas a membros. |
-O | (B) fica restrita a Zeta, até que o país ingresse na OMC. |
-O | (D) deve ser estendida às cafeteiras similares de todos os países, membros ou não. |
-O | (E) deve ser estendida aos membros que também reduzirem suas tarifas. |
-I | Você marcou D; gabarito C. Causa: chute. São duas perguntas. **Quem recebeu a vantagem?** Pode ser qualquer país, membro ou não. **Quem tem direito à extensão?** Só os membros da OMC. Por isso os 4% dados a Zeta valem para a cafeteira similar de todos os membros. **(D)** acerta que a vantagem se estende, mas vai longe demais: quem não é membro não pode exigir a extensão. Fonte: `MATERIAS/P2 - Comércio Internacional.md:476` · `MATERIAS/P2 - Comércio Internacional.md:475` · PDF aula 2 (GATT/OMC), p. 33. [[P2 - Comércio Internacional#Cláusula da nação mais favorecida (GATT, art. I)]] |
 
 ^learnkit-835802068
 T | 16/12 13:33 · o órgão máximo é a Conferência Ministerial, não o Conselho Geral |

@@ -1,6 +1,6 @@
 # Erros · Micro e Finanças Públicas
 
-Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 T | 04/11 22:57 · categoria econômica avalia poupança, investimento e rigidez; participação na renda é o grau agregado |
 MCQ | A análise dos gastos por **categoria econômica** permite avaliar |
@@ -55,7 +55,6 @@ O | (C) I e II, apenas. |
 O | (E) II e III, apenas. |
 I | Você marcou A; gabarito D. O efeito Baumol explica por que o gasto público sobe mesmo sem mais serviço: o setor usa muito trabalho e ganha pouca produtividade, mas os **salários acompanham** os do resto da economia, então o **custo relativo sobe**. III está certa. II erra: Peacock e Wiseman falam em **degraus** nas crises, não crescimento contínuo (isso lembra Wagner). Fonte: `MATERIAS/P2 - Finanças Públicas.md:240`. [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] |
 
-^learnkit-801721059
 ^learnkit-951560316
 T | 02/12 15:58 · poupança, investimento e rigidez: classificação por categoria econômica |
 MCQ | Um analista quer avaliar a capacidade de poupança e de investimento de um ente e a rigidez da composição dos seus gastos. A classificação mais adequada, e o que ela separa, é: |

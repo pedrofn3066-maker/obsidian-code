@@ -1,6 +1,6 @@
 # Erros · Legislação Tributária Federal
 
-Gerado por `python3 PY/learnkit-erros.py` em 16/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-481244953
 T | 07/12 11:28 · oficina = até 5 operários e até 5 kW; 60% é do inciso V |
@@ -61,7 +61,6 @@ O | (C) Sigma é considerada exportadora, desde que a exportação ocorra em at�
 O | (D) a data da exportação é a da contratação da trading. |
 I | Você marcou C; gabarito E. Causa: chute. Na exportação por conta e ordem, para efeitos fiscais o exportador é o produtor ou revendedor que contratou a trading, como se o produto saísse imune dele, desde que a exportação ocorra em 30 dias da contratação. A data da exportação é a da declaração de exportação. **(C)** troca o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:209` · RIPI, art. 19-A. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
 
-^learnkit-191183392
 ^learnkit-499072610
 T | 07/12 23:00 · álcool é fato gerador na venda interna; exportação não incide |
 MCQ | A Usina Ômega vende álcool etílico combustível no mercado interno e também o exporta. Diante desse cenário, é **correto** afirmar que |
@@ -265,7 +264,6 @@ O | (D) não procede, pois a lei pode tributar as exportações. |
 O | (E) procede quanto ao aumento, que só poderia vir por decreto. |
 I | Você marcou B; gabarito A. Teste os dois pontos em separado. **Data:** o IPI não espera o ano seguinte, só 90 dias; de 5/5 a setembro já passaram, então está correta. **Exportação:** produto destinado ao exterior é imune, e a lei não pode tributá-lo. **(B)** inverte os dois: derruba a data, que é válida, e aceita a tributação da exportação. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:103` · `MATERIAS/P2 - Legislação Tributária Federal.md:202`. [[P2 - Legislação Tributária Federal#IPI: anterioridade e noventena]] |
 
-^learnkit-397141335
 ^learnkit-399901113
 T | 16/12 11:13 · bônus sujeito a meta futura: condição suspensiva, sem disponibilidade jurídica |
 MCQ | Em novembro de 2026, Lia assinou contrato que lhe garante um bônus se a empresa atingir determinada meta em 2027. Ao fim de 2026, quanto ao bônus, |
@@ -285,3 +283,16 @@ O | (B) 60 dias; 1% ao mês ou fração sobre o valor da terra nua. |
 O | (D) 60 dias; 10% sobre o imposto devido. |
 O | (E) 90 dias; 1% ao mês ou fração sobre o imposto devido. |
 I | Você marcou A; gabarito C. Causa: chute. A constituição de usufruto é comunicada no DIAC em 60 dias da ocorrência. Fora do prazo, a multa é de 1% ao mês ou fração sobre o imposto devido, no mínimo R$ 50,00. **(A)** acertou a multa e trocou o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6290`. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
+
+T | 17/12 05:22 · nova industrialização reabre o IPI na segunda locação |
+MCQ | A Fábrica Gama produz copiadoras, que vende, aluga ou usa em sua própria atividade. Sobre o IPI nas saídas de seu estabelecimento, analise as afirmativas.
+I. Há fato gerador na saída de copiadora para a segunda locação, se ela tiver passado por nova industrialização após a primeira.
+II. Não há fato gerador na saída de copiadora fabricada pela própria Gama e incorporada ao seu ativo permanente há seis anos.
+III. Há fato gerador na saída das copiadoras em estoque por motivo de mudança de endereço do estabelecimento.
+Está **correto** apenas o que se afirma em |
+A | (D) I e II. |
+O | (A) I. |
+O | (B) II. |
+O | (C) I e III. |
+O | (E) II e III. |
+I | Você marcou B; gabarito D. Causa: ilusão de saber. A segunda locação fica fora do IPI porque o produto já foi tributado na primeira saída. Se ele passa por nova industrialização, essa razão some e a saída volta a ser fato gerador: a afirmativa I é verdadeira. **(B)** reconheceu a II, mas aplicou à I a regra da segunda saída sem a ressalva. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:957` e `:985`. [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] |

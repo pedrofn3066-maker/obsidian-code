@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "P3"
 situacao: ainda errando
-volta_em: 2026-12-17
+volta_em: 2026-12-18
 erros_heading: 3
 ---
 # GATT 1947 era acordo, não organização

@@ -18,9 +18,9 @@ conf: ""
 causa: "desatenção"
 nivel: "avançado"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-12-18
-erros_heading: 3
+situacao: dominado
+volta_em: 2026-12-24
+erros_heading: 4
 ---
 # mudança de endereço do estabelecimento não é FG do IPI (RIPI, art. 38, IV)
 

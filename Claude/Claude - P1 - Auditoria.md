@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/12
+
+> [!question]- 17/12/2026 · P1 - Auditoria · vale o maior saldo credor, não o último (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Na recomposição do caixa, a omissão mínima é o ==maior saldo credor== do período. Não some os dias e não pegue o último saldo. Teste: somando o valor a todos os dias, nenhum pode continuar negativo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dia | Saldo no livro | Com mais 5.000 | Com mais 6.000 |
+> > | --- | --- | --- | --- |
+> > | 3 | −2.000 | 3.000 | 4.000 |
+> > | 9 | −6.000 | **−1.000** | 0 |
+> > | 17 | 1.000 | 6.000 | 7.000 |
+> > | 25 | −5.000 | 0 | 1.000 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] — `MATERIAS/P1 - Auditoria.md:3322` · PDF (Aud. 22, p. 3–11)
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P1 - Auditoria · omissão mínima é o maior saldo credor, não a soma (análise enxuta do lote P4 da /slot S4)
