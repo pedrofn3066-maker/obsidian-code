@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)"
 conceito: "a CSLL financia a seguridade social e não é repartida; o IRPJ é repartido e o resto é livre"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "CD1"
 situacao: ainda errando

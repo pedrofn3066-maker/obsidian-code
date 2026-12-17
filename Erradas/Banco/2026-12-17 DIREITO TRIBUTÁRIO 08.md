@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Taxas: serviço, polícia e base de cálculo (jurisprudência)"
 conceito: "taxa por deslocar policiamento a eventos é inconstitucional: segurança pública se custeia por impostos"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "CD2"
 situacao: ainda errando

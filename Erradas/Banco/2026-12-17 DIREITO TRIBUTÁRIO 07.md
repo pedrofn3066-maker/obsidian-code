@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)"
 conceito: "CSLL, concursos de prognósticos e contribuição do trabalhador financiam a seguridade; COSIP e CIDE não"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "intermediário"
 lote: "CD2"
 situacao: ainda errando

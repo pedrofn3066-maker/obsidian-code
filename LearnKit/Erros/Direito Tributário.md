@@ -331,7 +331,7 @@ O | (A) A CSLL só se aplica ao lucro real; o IRPJ, também ao presumido. |
 O | (C) A arrecadação da CSLL é dividida com Estados e Municípios; a do IRPJ fica toda com a União. |
 O | (D) A arrecadação da CSLL é repartida somente com os Estados. |
 O | (E) A empresa que paga um dos tributos fica dispensada do outro. |
-I | Você marcou D; gabarito B. A CSLL é contribuição da seguridade social (incide sobre o lucro, art. 195, I, c): a receita é vinculada à seguridade e não é repartida com Estados nem Municípios. Quem é repartido é o imposto de renda (art. 159, I: 21,5% ao FPE e 22,5% ao FPM); o que sobra é receita livre da União. **(D)** inventa uma repartição da CSLL com os Estados. Fonte: `MATERIAS/P2 - Direito Tributário.md:763` e `MATERIAS/P2 - Direito Tributário.md:4772` · prova FGV 2022 SEFAZ-AM, Q50. [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
+I | Você marcou D; gabarito B. Causa: não sabia. A CSLL é contribuição da seguridade social (incide sobre o lucro, art. 195, I, c): a receita é vinculada à seguridade e não é repartida com Estados nem Municípios. Quem é repartido é o imposto de renda (art. 159, I: 21,5% ao FPE e 22,5% ao FPM); o que sobra é receita livre da União. **(D)** inventa uma repartição da CSLL com os Estados. Fonte: `MATERIAS/P2 - Direito Tributário.md:763` e `MATERIAS/P2 - Direito Tributário.md:4772` · prova FGV 2022 SEFAZ-AM, Q50. [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
 
 T | 17/12 20:24 · vale para todos os impostos, reais e pessoais |
 MCQ | Segundo o STF, o princípio da capacidade contributiva: |
@@ -340,7 +340,7 @@ O | (A) aplica-se só aos impostos pessoais. |
 O | (B) aplica-se só aos impostos diretos. |
 O | (D) impede a progressividade dos impostos reais. |
 O | (E) aplica-se só ao imposto de renda. |
-I | Você marcou B; gabarito C. O STF (RE 562.045) diz que todos os impostos se sujeitam à capacidade contributiva, especialmente os diretos, sejam reais ou pessoais. Depois da EC 29/2000 aceitou até o IPTU progressivo (RE 423.768). **(B)** troca "especialmente" por "só": nos diretos ela é mais fácil de aplicar, mas não fica restrita a eles. Fonte: `MATERIAS/P2 - Direito Tributário.md:897` e `MATERIAS/P2 - Direito Tributário.md:970`. [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+I | Você marcou B; gabarito C. Causa: não sabia. O STF (RE 562.045) diz que todos os impostos se sujeitam à capacidade contributiva, especialmente os diretos, sejam reais ou pessoais. Depois da EC 29/2000 aceitou até o IPTU progressivo (RE 423.768). **(B)** troca "especialmente" por "só": nos diretos ela é mais fácil de aplicar, mas não fica restrita a eles. Fonte: `MATERIAS/P2 - Direito Tributário.md:897` e `MATERIAS/P2 - Direito Tributário.md:970`. [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
 
 T | 17/12 20:24 · imunidade da União não passa à arrendatária e nunca alcança taxa |
 MCQ | (FGV, RFB 2023, Auditor, adaptada) Empresa pública federal que atua em livre concorrência arrenda um imóvel da União, onde fica sua sede. O Município cobra dela IPTU e taxa de coleta domiciliar. Assinale a correta. |
@@ -349,7 +349,7 @@ O | (A) O IPTU é indevido, pela imunidade das empresas públicas federais. |
 O | (B) O IPTU é indevido, pois a União, dona do imóvel, é imune. |
 O | (C) O IPTU pode ser cobrado da empresa só se o contrato de arrendamento previr. |
 O | (D) A taxa é indevida, pois a União é imune. |
-I | Você marcou B; gabarito E. Causa: chute. Dois pontos. (1) A imunidade recíproca não alcança taxas: a União, dona do imóvel, pode ser cobrada da taxa de coleta (**E**). (2) A imunidade da União não se estende a quem arrenda o imóvel para explorar atividade econômica (Tema 385); e a estatal que atua em livre concorrência não é imune (Tema 508). **(B)** transfere a imunidade da dona para a arrendatária. A C erra porque contrato não muda o sujeito passivo (art. 123). Fonte: `MATERIAS/P2 - Direito Tributário.md:989` · FGV 2023 - RFB - Auditor-Fiscal (Específicos), Q25. [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] |
+I | Você marcou B; gabarito E. Causa: não sabia. Dois pontos. (1) A imunidade recíproca não alcança taxas: a União, dona do imóvel, pode ser cobrada da taxa de coleta (**E**). (2) A imunidade da União não se estende a quem arrenda o imóvel para explorar atividade econômica (Tema 385); e a estatal que atua em livre concorrência não é imune (Tema 508). **(B)** transfere a imunidade da dona para a arrendatária. A C erra porque contrato não muda o sujeito passivo (art. 123). Fonte: `MATERIAS/P2 - Direito Tributário.md:989` · FGV 2023 - RFB - Auditor-Fiscal (Específicos), Q25. [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] |
 
 T | 17/12 20:24 · só os do art. 148 cabem; exige lei complementar |
 MCQ | (FGV, RFB 2023, Analista, adaptada) À luz da Constituição atual, o empréstimo compulsório: |
@@ -358,7 +358,7 @@ O | (B) pode ser criado por medida provisória, se o investimento for urgente. |
 O | (C) para investimento urgente, criado por lei de dezembro, é exigível em 1º de janeiro. |
 O | (D) pode ser criado por lei ordinária. |
 O | (E) pode ser instituído por todos os entes. |
-I | Você marcou B; gabarito A. O CTN (art. 15, III) previa empréstimo compulsório para absorver poder aquisitivo; isso não foi recepcionado. Só cabem os do art. 148: calamidade, guerra externa e investimento público urgente. **(B)**: a CF exige lei complementar para criá-lo, e matéria de lei complementar não pode ir para medida provisória (art. 62, § 1º, III). A urgência do investimento não muda isso. A C erra porque o do investimento urgente cumpre a anterioridade anual e a noventena. Fonte: `MATERIAS/P2 - Direito Tributário.md:1204` e `MATERIAS/P2 - Direito Tributário.md:197` · FGV 2023 - RFB - Analista-Tributário (Específicos), Q28. [[P2 - Direito Tributário#Arts. 9º a 15 do CTN diante da CF/88]] |
+I | Você marcou B; gabarito A. Causa: não sabia. O CTN (art. 15, III) previa empréstimo compulsório para absorver poder aquisitivo; isso não foi recepcionado. Só cabem os do art. 148: calamidade, guerra externa e investimento público urgente. **(B)**: a CF exige lei complementar para criá-lo, e matéria de lei complementar não pode ir para medida provisória (art. 62, § 1º, III). A urgência do investimento não muda isso. A C erra porque o do investimento urgente cumpre a anterioridade anual e a noventena. Fonte: `MATERIAS/P2 - Direito Tributário.md:1204` e `MATERIAS/P2 - Direito Tributário.md:197` · FGV 2023 - RFB - Analista-Tributário (Específicos), Q28. [[P2 - Direito Tributário#Arts. 9º a 15 do CTN diante da CF/88]] |
 
 T | 17/12 20:24 · segurança pública é indivisível: só imposto a custeia |
 MCQ | (FGV, TJ-SC 2024, adaptada) Lei estadual cria taxa cobrada quando o efetivo policial é deslocado para eventos com grande público. A taxa é: |
@@ -367,7 +367,7 @@ O | (A) constitucional, pois há prestação efetiva de serviço. |
 O | (B) inconstitucional, pois só a União pode criar taxas. |
 O | (D) inconstitucional, pois exigiria previsão na Constituição Estadual. |
 O | (E) constitucional, se compensada com outros valores pagos pelo evento. |
-I | Você marcou A; gabarito C. Taxa exige serviço específico e divisível ou poder de polícia. Policiamento é segurança pública, serviço indivisível (*uti universi*), prestado à coletividade: o STF (ADI 1.942) diz que só imposto pode custeá-lo. **(A)** confunde "efetivo" com "divisível": o serviço existe, mas não se reparte por contribuinte. Fonte: `MATERIAS/P2 - Direito Tributário.md:501` · caderno 984771920, Q19. [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]] |
+I | Você marcou A; gabarito C. Causa: não sabia. Taxa exige serviço específico e divisível ou poder de polícia. Policiamento é segurança pública, serviço indivisível (*uti universi*), prestado à coletividade: o STF (ADI 1.942) diz que só imposto pode custeá-lo. **(A)** confunde "efetivo" com "divisível": o serviço existe, mas não se reparte por contribuinte. Fonte: `MATERIAS/P2 - Direito Tributário.md:501` · caderno 984771920, Q19. [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]] |
 
 T | 17/12 20:24 · COSIP é municipal e não financia a seguridade |
 MCQ | (FGV, SEFAZ-AM 2022, adaptada) Assinale o grupo formado só por contribuições destinadas à seguridade social. |
@@ -376,7 +376,7 @@ O | (B) COFINS, CIDE e COFINS-Importação. |
 O | (C) CSLL, contribuição de melhoria e COFINS. |
 O | (D) Contribuição sobre a folha, COSIP e COFINS-Importação. |
 O | (E) CIDE, CSLL e COFINS. |
-I | Você marcou D; gabarito A. Causa: chute. A seguridade é financiada pelas contribuições do art. 195: do empregador (folha, receita e lucro, a CSLL), do trabalhador, da receita de concursos de prognósticos e do importador. Na **(D)**, folha e COFINS-Importação estão certas, mas a COSIP é contribuição municipal de iluminação pública (art. 149-A) e não vai à seguridade. Na B e na E entra a CIDE; na C, a contribuição de melhoria. Fonte: `MATERIAS/P2 - Direito Tributário.md:660` · caderno 984771920, Q4. [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
+I | Você marcou D; gabarito A. Causa: não sabia. A seguridade é financiada pelas contribuições do art. 195: do empregador (folha, receita e lucro, a CSLL), do trabalhador, da receita de concursos de prognósticos e do importador. Na **(D)**, folha e COFINS-Importação estão certas, mas a COSIP é contribuição municipal de iluminação pública (art. 149-A) e não vai à seguridade. Na B e na E entra a CIDE; na C, a contribuição de melhoria. Fonte: `MATERIAS/P2 - Direito Tributário.md:660` · caderno 984771920, Q4. [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
 
 T | 17/12 20:24 · alvará é poder de polícia individual: cabe taxa estadual |
 MCQ | (FGV, TCE-PE 2025, adaptada) Um Estado cria taxa pela expedição de alvarás a lojas de armas e explosivos e de atestados de idoneidade para porte de arma. A taxa é: |
@@ -385,4 +385,4 @@ O | (A) inconstitucional, pois só os Municípios poderiam criá-la. |
 O | (B) inconstitucional, pois a segurança pública se custeia por impostos. |
 O | (C) inconstitucional, pois a matéria é privativa da União. |
 O | (D) constitucional, podendo cobrir também o policiamento ostensivo. |
-I | Você marcou C; gabarito E. Causa: chute. Alvará e atestado são atos de poder de polícia voltados a um estabelecimento ou pessoa: há aproveitamento individual, e o Estado que exerce a fiscalização pode cobrar a taxa. Difere da Q6: ali era o policiamento do evento, que é de todos. **(C)** confunde legislar sobre armas (União) com fiscalizar e cobrar pela fiscalização. A D erra porque policiamento ostensivo não entra em taxa. Fonte: `MATERIAS/P2 - Direito Tributário.md:856` e `MATERIAS/P2 - Direito Tributário.md:511` · caderno 984771920, Q6. [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]] |
+I | Você marcou C; gabarito E. Causa: não sabia. Alvará e atestado são atos de poder de polícia voltados a um estabelecimento ou pessoa: há aproveitamento individual, e o Estado que exerce a fiscalização pode cobrar a taxa. Difere da Q6: ali era o policiamento do evento, que é de todos. **(C)** confunde legislar sobre armas (União) com fiscalizar e cobrar pela fiscalização. A D erra porque policiamento ostensivo não entra em taxa. Fonte: `MATERIAS/P2 - Direito Tributário.md:856` e `MATERIAS/P2 - Direito Tributário.md:511` · caderno 984771920, Q6. [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]] |

@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Taxas: serviço, polícia e base de cálculo (jurisprudência)"
 conceito: "taxa estadual por alvará de loja de armas é poder de polícia com aproveitamento individual, constitucional"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "avançado"
 lote: "CD2"
 situacao: ainda errando

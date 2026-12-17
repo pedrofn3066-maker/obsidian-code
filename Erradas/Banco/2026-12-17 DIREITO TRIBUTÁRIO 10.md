@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)"
 conceito: "estatal concorrencial que arrenda imóvel da União não é imune; a taxa pode ser cobrada da União"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "avançado"
 lote: "CD2"
 situacao: ainda errando

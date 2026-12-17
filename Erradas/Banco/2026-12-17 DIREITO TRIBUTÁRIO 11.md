@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Limitações ao Poder de Tributar;"
 conceito: "a capacidade contributiva alcança todos os impostos, inclusive os reais"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "CD2"
 situacao: ainda errando
