@@ -19,3 +19,5 @@ Todo post sai em duas versões, para alternar no Instagram. A mesma função usa
 - Tom: diário de estudos, em primeira pessoa. Título simples e descritivo, como o Pedro escreveria ("Planejamento do dia com o Nexus"). Sem frase de efeito, duplo sentido, chamada de venda ou pedido de contato.
 - Story: 1080×1920, sem texto nos 250 px do topo e nos 250 px de baixo.
 - Gerar as duas versões: `python3 "Detalhes/Divulgação/gerar-story.py"`.
+- Post do feed: 1080×1350, em carrossel. Foto 1 = capa (cristal, título curto, data, nada mais); foto 2 em diante = conteúdo, na mesma cor da capa.
+- Só a capa, nas duas cores: `python3 "Detalhes/Divulgação/gerar-story.py" "Título" "18 de dezembro"`.

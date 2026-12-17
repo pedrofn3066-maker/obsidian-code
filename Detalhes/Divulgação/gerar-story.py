@@ -1,6 +1,8 @@
 """Gera os stories (plano do dia e revisão de ontem) nas duas versões da marca Nexus (claro e escuro), em PNG 1080x1920.
-Uso: python3 gerar-story.py   (precisa do Chrome e do Pillow). Cores em PAL; textos no fim do laço."""
-import os,subprocess,tempfile,pathlib
+Uso: python3 gerar-story.py                                  stories, capas e segunda foto do feed (1080x1350)
+     python3 gerar-story.py "Questão que errei" "18 de dezembro"   só a capa, nas duas cores
+(precisa do Chrome e do Pillow). Cores em PAL; textos no fim do laço."""
+import os,subprocess,sys,tempfile,pathlib
 from PIL import Image
 d=pathlib.Path(__file__).resolve().parent; os.chdir(d); S=pathlib.Path(tempfile.mkdtemp())
 Image.open('marca/nexus-claro.jpg').crop((340,600,1660,1175)).convert('RGB').point([min(255,int(i*255/k)) for k in (241,240,235) for i in range(256)]).save('marca/cristal-claro.jpg',quality=95)
@@ -54,6 +56,28 @@ def shot(html,png,w,h):
     p=subprocess.Popen(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--user-data-dir='+str(S/'cr'),'--no-first-run','--hide-scrollbars','--force-device-scale-factor=1',f'--window-size={w},{h}','--screenshot='+str(d/png),(d/html).as_uri()],stderr=subprocess.DEVNULL)
     try:p.wait(40)
     except subprocess.TimeoutExpired:p.kill()
+CAPA='''*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;overflow:hidden;position:relative;background:var(--fundo);color:var(--texto);text-align:center;font-family:"Helvetica Neue",Helvetica,sans-serif}
+img{position:absolute;top:200px;left:130px;width:820px;mix-blend-mode:var(--mix);-webkit-mask-image:radial-gradient(ellipse 50% 52% at 50% 50%,#000 78%,transparent)}
+h1{position:absolute;top:660px;left:130px;right:130px;font-family:ui-serif,"New York",Charter,serif;font-weight:500;font-size:104px;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+p{font-size:36px;color:var(--mudo)}
+div{position:absolute;top:1010px;left:0;right:0}
+i{display:block;width:360px;height:2px;margin:0 auto 46px;position:relative;background:linear-gradient(90deg,transparent,var(--ouro) 44%,transparent 44%,transparent 56%,var(--ouro) 56%,transparent)}
+i::after{content:"";position:absolute;left:173px;top:-6px;width:14px;height:14px;border-radius:50%;background:var(--ouro)}'''
+FEED='''body{height:1350px}.arte,.txt{display:none}.plano{top:130px}.esc{top:1048px}.fim{top:1236px}'''
+def variaveis(n,c): return ';'.join(f'--{k}:{x}' for k,x in c.items())+';--mix:'+('multiply' if n=='claro' else 'lighten')
+def capa(titulo,linha):
+    for n,c in PAL.items():
+        f=f'Capa - {titulo} ({n})'
+        (d/(f+'.html')).write_text(f'''<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{f}</title><style>:root{{{variaveis(n,c)}}}{CAPA}</style>
+<img src="marca/cristal-{n}.jpg" alt=""><h1>{titulo}</h1><div><i></i><p>{linha}</p></div></html>''')
+        shot(f+'.html',f+'.png',1080,1350)
+def feed(h,nome):
+    f=d/'.feed.html'
+    f.write_text(h.replace('</style>',FEED+'</style>')); shot(f.name,nome+'.png',1080,1350); f.unlink()
+if len(sys.argv)>1:
+    capa(sys.argv[1],sys.argv[2] if len(sys.argv)>2 else 'diário de estudos'); sys.exit()
+capa('Planejamento do dia','17 de dezembro'); capa('Revisão de ontem','17 de dezembro')
 for n,c in PAL.items():
     v=';'.join(f'--{k}:{x}' for k,x in c.items())+';--mix:'+('multiply' if n=='claro' else 'lighten')
     print(n,{k:cr(*x) for k,x in dict(texto=(c['texto'],c['card']),mudo=(c['mudo'],c['card']),mudo_selo=(c['mudo'],c['neutro']),acao=(c['acao'],c['suave']),ouro=(c['ourotx'],c['fundo'])).items()})
@@ -68,7 +92,7 @@ for n,c in PAL.items():
 {it('Jurisdição aduaneira e controle de veículos','nunca testado','0–25 min','var(--acao)')}{it('Tributos incidentes sobre o comércio exterior','nunca testado','25–50 min','var(--acao)')}{it('II: natureza, lançamento e base de cálculo','nunca testado','50–75 min','var(--acao)')}
 <div class="l cat"><h3>COMPLETAR O SLOT</h3></div>{it('REPEX (RA, arts. 463 a 470)','5 conceitos vencidos','75–85 min','var(--ouro)',False,'o')}</div></div>
 <p class="fim">diário de estudos</p></html>'''
-    f=f'Story - Plano do dia ({n})'; (d/(f+'.html')).write_text(h); shot(f+'.html',f+'.png',1080,1920)
+    f=f'Story - Plano do dia ({n})'; (d/(f+'.html')).write_text(h); shot(f+'.html',f+'.png',1080,1920); feed(h,f'Feed 2 - Planejamento do dia ({n})')
     marcas=lambda on:'<div class="l">'+''.join(f'<span class="m{" on" if m==on else ""}">{m}</span>' for m in ('lembrei','parcial','não lembrei'))+'</div>'
     oculta='<span class="oculta"></span><span class="oculta"></span>'
     card=lambda mat,perg,resto:f'<div class="r"><small>{mat}</small><strong>{perg}</strong>{resto}</div>'
@@ -81,4 +105,4 @@ for n,c in PAL.items():
 {card('Legislação Aduaneira','REPEX: o prazo começa a contar de quando?','<span class="oculta"></span>')}</div>
 <div class="esc"><ol>{''.join(f'<li>{x}</li>' for x in (1,2,4,7,15,30,60))}</ol>dias até cada ponto voltar</div>
 <p class="fim">diário de estudos</p></html>'''
-    f=f'Story - Revisão de ontem ({n})'; (d/(f+'.html')).write_text(h); shot(f+'.html',f+'.png',1080,1920)
+    f=f'Story - Revisão de ontem ({n})'; (d/(f+'.html')).write_text(h); shot(f+'.html',f+'.png',1080,1920); feed(h,f'Feed 2 - Revisão de ontem ({n})')
