@@ -32,16 +32,6 @@ O | (C) comportando a mesma operação isenção e redução a zero da alíquota
 O | (E) a cobrança unificada em desacordo com a regra de especificação faz que todos os fornecimentos recebam o tratamento do fornecimento principal. |
 I | Você marcou C; gabarito D. Quando cabe mais de um benefício na mesma operação, a lei manda aplicar primeiro o mais forte: a redução a zero da alíquota vem em 1º lugar, a suspensão convertida em zero em 2º, e só então a isenção (3º), o diferimento (4º) e a redução parcial (5º). Duas reduções de alíquota só se somam com previsão expressa; sem ela, prevalece a maior. Fonte: cofre `MATERIAS/P2 - Reforma Tributária.md:1080-1083` (Resumo LC 214 Tít. I, p. 16–17). [[P2 - Reforma Tributária#Fornecimentos diversos na mesma operação e ordem dos institutos (arts. 7º e 7º-A)]] |
 
-^learnkit-556777282
-T | 10/11 10:35 · o simplificado é opcional (3ª vez como "obrigatório") |
-MCQ | Um fornecedor vende a um adquirente, e a transação de pagamento é originada sem a identificação dos valores de IBS e CBS. Sobre o procedimento simplificado do split payment (LC 214/2025), é correto afirmar: |
-A | (C) originar a transação sem identificar os valores de IBS e CBS implica opção pelo procedimento simplificado, que é opcional e cujo percentual é fixado pelo CGIBS e pela RFB, vedada a aplicação a apenas um dos tributos. |
-O | (A) o procedimento simplificado é obrigatório para todos os contribuintes. |
-O | (B) o percentual é fixado pelo CGIBS, para o IBS, e pela RFB, para a CBS, admitida a aplicação do procedimento a apenas um dos tributos. |
-O | (D) os valores recolhidos pelo simplificado geram crédito ao adquirente contribuinte do regime regular. |
-O | (E) o valor não utilizado é transferido ao fornecedor em até 30 dias da conclusão da apuração. |
-I | Você marcou A; gabarito C. O split simplificado é opcional: o contribuinte escolhe (e originar a transação sem identificar IBS e CBS já vale como opção). Só um ato conjunto pode impô-lo, e apenas quando o adquirente não é do regime regular, enquanto o padrão não funcionar. O percentual é do CGIBS (IBS) e da RFB (CBS), vedado usar o simplificado em só um dos tributos; ele não gera crédito e o não utilizado volta ao fornecedor em 3 dias úteis. Fonte: cofre `MATERIAS/P2 - Reforma Tributária.md`, art. 33, §§ 2º, 2º-A, 4º, 6º e 7º (Resumo LC 214 Tít. I, p. 48–50). [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] |
-
 ^learnkit-431176033
 T | 14/11 08:40 · transporte de carga: local da entrega ao destinatário |
 MCQ | Pela LC 214/2025 (art. 11), o local da operação, no **serviço de transporte de carga**, para o IBS e a CBS, é |

@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "4"
-situacao: acertou depois
-volta_em: 2026-12-17
+situacao: dominado
+volta_em: 2026-12-24
 erros_heading: 13
 ---
 # adquirente do regime regular não se credita do valor segregado no simplificado

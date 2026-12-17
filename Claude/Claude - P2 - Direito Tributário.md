@@ -8,6 +8,62 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/12
+
+> [!question]- 17/12/2026 · P2 - Direito Tributário · atividade rural não tem a trava de 30% (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Atividade rural: compensa ==tudo==, até zerar o lucro da mesma atividade. Nas demais, a trava é de 30% do ==lucro ajustado==, nunca do prejuízo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Prejuízo | Limite por período |
+> > | --- | --- |
+> > | geral | 30% do lucro líquido ajustado |
+> > | atividade rural | o lucro inteiro da mesma atividade |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] — `MATERIAS/P2 - Direito Tributário.md:8280` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md
+
+> [!question]- 17/12/2026 · P2 - Direito Tributário · arrendamento mercantil está no rol do informe dos bancos (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Pergunte: o banco participa da operação como banco? Leasing, cartão, câmbio e mútuo: ==no rol==. Negócio com imóvel entre particulares: ==fora==. Operações do poder público também ficam fora do informe.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] — `MATERIAS/P2 - Direito Tributário.md:4209`
+
+> [!question]- 17/12/2026 · P2 - Direito Tributário · só a mudança cumulativa de controle e de ramo impede (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Controle ==e== ramo, os dois juntos, entre a apuração e a compensação: só assim perde. Mudou um só: compensa até 30%. Proporção é assunto da cisão parcial.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] — `MATERIAS/P2 - Direito Tributário.md:8281` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md
+
+> [!question]- 17/12/2026 · P2 - Direito Tributário · a sucessora nunca compensa prejuízo da sucedida (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Incorporação, fusão ou cisão: a sucessora ==nunca== usa o prejuízo da sucedida. Na cisão parcial, a cindida fica com a parte do PL remanescente; o resto ==se perde==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Compensa o prejuízo da sucedida? |
+> > | --- | --- |
+> > | sucessora (incorporação, fusão, cisão) | não |
+> > | a própria cindida, na cisão parcial | sim, na proporção do PL que restou |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] — `MATERIAS/P2 - Direito Tributário.md:8282` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md
+
+> [!question]- 17/12/2026 · P2 - Direito Tributário · os 30% são do lucro de cada ano, não do prejuízo (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Trava: 30% do ==lucro== ajustado do período. O prejuízo é só o estoque de onde se tira. Calcule ano a ano e vá baixando o saldo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ano | Lucro ajustado | Compensa (30%) | Saldo |
+> > | --- | --- | --- | --- |
+> > | 2020 | prejuízo de 30.000 | — | 30.000 |
+> > | 2021 | 10.000 | 3.000 | 27.000 |
+> > | 2022 | 25.000 | 7.500 | 19.500 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] — `MATERIAS/P2 - Direito Tributário.md:8278` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md · caderno 107860091, Q7
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P2 - Direito Tributário · cai a multa, ficam os juros (análise enxuta do lote R5 da /revisao)

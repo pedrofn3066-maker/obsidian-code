@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: ""
 lote: "T3"
-situacao: acertou depois
-volta_em: 2026-11-11
+situacao: dominado
+volta_em: 2026-12-24
 erros_heading: 12
 ---
 # comunicar e pagar antes do Fisco é denúncia espontânea

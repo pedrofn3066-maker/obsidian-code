@@ -66,6 +66,138 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/12
+
+> [!calendar]- 📅 17/12/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 17/12 10:01 · Direito Tributário · Treino de compensação de prejuízos pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — atividade rural não tem a trava de 30%
+> > A Agro Beta, no lucro real, tem prejuízo fiscal de R$ 800 mil da atividade rural. No período seguinte, teve resultado positivo de R$ 500 mil na mesma atividade. Ela pode compensar, nesse período, até
+> >
+> > (A) R$ 150 mil.
+> > (B) <mark style="background:#affad1">R$ 500 mil.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 240 mil.</mark>
+> > (D) zero.
+> > (E) R$ 800 mil.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O prejuízo da atividade rural é exceção à trava: compensa com o resultado positivo da ==mesma atividade== <span class="g-cond">sem o limite de 30%</span>. O teto é o próprio lucro do período: R$ 500 mil. Sobram R$ 300 mil para os períodos seguintes.
+> > > **(C)** tem dois erros: aplica a trava a quem não a tem e calcula os 30% sobre o prejuízo (800 × 30% = 240). Quando há trava, os 30% são do ==lucro==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Prejuízo | Limite por período |
+> > > | --- | --- |
+> > > | geral | 30% do lucro líquido ajustado |
+> > > | atividade rural | o lucro inteiro da mesma atividade |
+> >
+> > > [!quote]- 📜 Texto literal — art. 583 do RIR/2018
+> > > Art. 583. O prejuízo apurado pela pessoa jurídica na exploração de atividade rural poderá ser compensado com o resultado positivo obtido na mesma atividade em períodos de apuração posteriores, desconsiderado o limite previsto no caput do art. 580.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:8280` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md
+>
+> > [!question]- 17/12 10:01 · Direito Tributário · Treino de sigilo bancário pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — arrendamento mercantil está no rol do informe dos bancos
+> > Os bancos informam à administração tributária da União as operações financeiras dos usuários. Está no rol legal dessas operações
+> >
+> > (A) <mark style="background:#affad1">a operação de arrendamento mercantil.</mark>
+> > (B) a aquisição de ações próprias por companhia aberta.
+> > (C) a integralização de capital com imóvel.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a doação de imóvel entre particulares.</mark>
+> > (E) a operação financeira feita por autarquia estadual.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O informe cobre operações feitas ==com ou por meio do banco==: depósitos, pagamentos, mútuo, fundos, câmbio, ouro, cartão de crédito e ==arrendamento mercantil==.
+> > > **(D)** a doação de imóvel entre particulares é negócio civil, passa pelo cartório e não está no rol. O descarte de B (fora do rol) e de E (poder público fora do informe) foi correto.
+> >
+> > > [!quote]- 📜 Texto literal — art. 5º, § 1º, XIV, e § 3º, da LC 105/2001
+> > > XIV - operações de arrendamento mercantil; § 3º Não se incluem entre as informações de que trata este artigo as operações financeiras efetuadas pelas administrações direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:4209`
+>
+> > [!question]- 17/12 10:01 · Direito Tributário · Treino de compensação de prejuízos pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — só a mudança cumulativa de controle e de ramo impede
+> > A Cia. Gama apurou prejuízo fiscal em 2024. Em 2025, o controle societário mudou, mas o ramo de atividade continuou o mesmo. Em 2026, a Gama teve lucro. Quanto ao prejuízo de 2024, ela
+> >
+> > (A) não pode compensá-lo, pois basta a mudança de controle para impedir.
+> > (B) pode compensá-lo, sem limite percentual, por ter mantido o ramo.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">pode compensá-lo só na proporção do capital mantido pelos antigos sócios.</mark>
+> > (D) não pode compensá-lo, salvo com autorização prévia da RFB.
+> > (E) <mark style="background:#affad1">pode compensá-lo, com o limite de 30%, pois a vedação exige mudança de controle e de ramo.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A empresa só perde o direito de compensar o próprio prejuízo se mudarem <span class="g-cond">as duas coisas, cumulativamente</span>: o ==controle societário== e o ==ramo de atividade==. Mudou só o controle, ela compensa, com a trava normal de 30%.
+> > > **(C)** cria uma proporção que aqui não existe. Proporção há na ==cisão parcial==, e sobre o patrimônio líquido remanescente.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o "e" por "ou", ou importar a proporção da cisão parcial.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:8281` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md
+>
+> > [!question]- 17/12 10:01 · Direito Tributário · Treino de compensação de prejuízos pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — a sucessora nunca compensa prejuízo da sucedida
+> > A Cia. Sigma tem prejuízo fiscal de R$ 1 milhão. Em cisão parcial, transferiu 40% do patrimônio líquido para a Cia. Tau. Respeitado o limite por período, podem ser compensados, do prejuízo da Sigma,
+> >
+> > (A) <mark style="background:#affad1">R$ 600 mil pela Sigma e nada pela Tau.</mark>
+> > (B) R$ 1 milhão pela Sigma e nada pela Tau.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 600 mil pela Sigma e R$ 400 mil pela Tau.</mark>
+> > (D) nada pela Sigma e nada pela Tau.
+> > (E) nada pela Sigma e R$ 400 mil pela Tau.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Prejuízo fiscal ==não se transfere==. A cindida mantém só a parte proporcional ao <span class="g-cond">patrimônio líquido que ficou com ela</span>: 60% de R$ 1 milhão. Os outros R$ 400 mil ==se perdem==; a Tau, sucessora, não os recebe.
+> > > **(C)** acerta a Sigma e entrega a sobra à sucessora, o que é vedado em incorporação, fusão e cisão.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | Compensa o prejuízo da sucedida? |
+> > > | --- | --- |
+> > > | sucessora (incorporação, fusão, cisão) | não |
+> > > | a própria cindida, na cisão parcial | sim, na proporção do PL que restou |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:8282` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md
+>
+> > [!question]- 17/12 10:01 · Direito Tributário · Treino de compensação de prejuízos pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — os 30% são do lucro de cada ano, não do prejuízo
+> > (FGV, Câmara dos Deputados 2023, adaptada) Uma empresa no lucro real, de atividade comercial, teve prejuízo fiscal de R$ 30.000 em 2020. O lucro líquido ajustado foi de R$ 10.000 em 2021 e de R$ 25.000 em 2022. Feita a compensação máxima em cada ano, o saldo de prejuízo a compensar no fim de 2022 é de
+> >
+> > (A) zero.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 12.000.</mark>
+> > (C) <mark style="background:#affad1">R$ 19.500.</mark>
+> > (D) R$ 22.500.
+> > (E) R$ 27.000.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A trava é de <span class="g-num">30%</span> do ==lucro líquido ajustado de cada ano==. 2021: 30% de 10.000 = 3.000. 2022: 30% de 25.000 = 7.500. Saldo: 30.000 − 3.000 − 7.500 = 19.500.
+> > > **(B)** é o resultado de tirar 30% do ==prejuízo== nos dois anos: 30.000 − 9.000 − 9.000 = 12.000.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ano | Lucro ajustado | Compensa (30%) | Saldo |
+> > > | --- | --- | --- | --- |
+> > > | 2020 | prejuízo de 30.000 | — | 30.000 |
+> > > | 2021 | 10.000 | 3.000 | 27.000 |
+> > > | 2022 | 25.000 | 7.500 | 19.500 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aplicar os 30% sobre o prejuízo acumulado; o mesmo desvio apareceu na questão da atividade rural da mesma bateria.
+> >
+> > > [!quote]- 📜 Texto literal — art. 580 do RIR/2018 (trecho)
+> > > O prejuízo fiscal poderá ser compensado com o lucro líquido ajustado pelas adições e pelas exclusões previstas neste Regulamento, observado o limite máximo, para compensação, de trinta por cento do referido lucro líquido ajustado
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:8278` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md · caderno 107860091, Q7
+
 ### 16/12
 
 > [!calendar]- 📅 16/12/2026 (2 dúvidas · clique para expandir)

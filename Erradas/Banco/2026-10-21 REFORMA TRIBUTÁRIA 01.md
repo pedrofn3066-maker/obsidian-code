@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "4"
-situacao: ainda errando
-volta_em: 2026-12-15
+situacao: acertou depois
+volta_em: 2026-12-19
 erros_heading: 13
 ---
 # o procedimento simplificado é opcional, não obrigatório

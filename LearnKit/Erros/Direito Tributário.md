@@ -234,6 +234,15 @@ O | (D) a denúncia seria igualmente espontânea se feita depois de iniciada a f
 O | (E) o benefício alcança também o tributo sujeito a lançamento por homologação regularmente declarado e pago com atraso. |
 I | Você marcou B; gabarito A. Causa: ilusão de saber. A denúncia espontânea exclui a responsabilidade pela infração: o contribuinte paga tributo + juros de mora e nenhuma multa, nem a punitiva nem a moratória (entendimento do STJ registrado na nota). O que sobra é só o custo do tempo (juros), não a sanção. A "multa moratória ainda devida" é o distrator clássico: parece razoável porque houve atraso, mas multa é penalidade e a denúncia afasta a penalidade. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1381`, `:1421` e `:6751` (CTN, art. 138; STJ). [[P2 - Direito Tributário#Responsabilidade Tributária]] |
 
+T | 11/11 17:32 · art. 134: a lei diz solidária, a doutrina lê subsidiária |
+MCQ | Uma fundação deixou de recolher o IPTU de três imóveis que administra. A cobrança contra a fundação frustrou-se. O Fisco volta-se agora contra Mário, que administrava esses imóveis e interveio nos atos que geraram a omissão. Mário alega que sua obrigação é pessoal e que só responde se a fundação for declarada insolvente. |
+A | (B) Mário responde solidariamente, nos atos em que interveio ou pelas omissões de que foi responsável, por ser impossível exigir o cumprimento da obrigação principal da fundação. |
+O | (A) Mário responde pessoalmente, como sucessor da fundação, até o limite do quinhão que recebeu. |
+O | (C) Mário responde solidariamente mesmo que a fundação possa pagar, pois a solidariedade não comporta benefício de ordem. |
+O | (D) Mário não responde, porque a responsabilidade por dívida de terceiro depende de convenção entre as partes. |
+O | (E) Mário responde subsidiariamente, mas apenas após sentença que declare a insolvência da fundação. |
+I | Você marcou E; gabarito B. O art. 134 chama o terceiro para responder **junto** com o contribuinte quando não se consegue exigir dele a obrigação principal, e o administrador de bens de terceiros está no rol (inciso III). A lei escreve solidariamente; a doutrina lê como subsidiária porque ele só entra na falta do contribuinte — mas não existe exigência de sentença de insolvência, e a responsabilidade não é pessoal (pessoal é o art. 131, que trata do sucessor, do meeiro e do espólio). Fonte: `MATERIAS/P2 - Direito Tributário.md:1360-1368` (art. 134), 1409 (aviso sobre multa punitiva).. [[P2 - Direito Tributário#Responsabilidade Tributária]] |
+
 ^learnkit-562036346
 T | 05/12 05:27 · FPE é transferência livre e recebe 21,5% do IR e IPI; condicionada corrige spillover |
 MCQ | Sobre as transferências intergovernamentais no federalismo fiscal brasileiro, está correto: |
@@ -273,3 +282,48 @@ O | (B) configura-se e afasta a multa punitiva, mas não a moratória. |
 O | (C) configura-se e afasta as multas e os juros de mora. |
 O | (D) depende de homologação prévia da retificação pelo Fisco. |
 I | Você marcou C; gabarito E. A denúncia espontânea afasta as multas, punitiva e moratória, mas o contribuinte paga o tributo e os juros de mora (CTN, art. 138). **(C)** incluiu os juros no perdão. O próprio enunciado mostrava a diferença quitada com juros. Fonte: `MATERIAS/P2 - Direito Tributário.md:2393`. [[P2 - Direito Tributário#Responsabilidade Tributária]] |
+
+T | 17/12 10:01 · atividade rural não tem a trava de 30% |
+MCQ | A Agro Beta, no lucro real, tem prejuízo fiscal de R$ 800 mil da atividade rural. No período seguinte, teve resultado positivo de R$ 500 mil na mesma atividade. Ela pode compensar, nesse período, até |
+A | (B) R$ 500 mil. |
+O | (A) R$ 150 mil. |
+O | (C) R$ 240 mil. |
+O | (D) zero. |
+O | (E) R$ 800 mil. |
+I | Você marcou C; gabarito B. Causa: não sabia. O prejuízo da atividade rural é exceção à trava: compensa com o resultado positivo da mesma atividade sem o limite de 30%. O teto é o próprio lucro do período: R$ 500 mil. Sobram R$ 300 mil para os períodos seguintes. **(C)** tem dois erros: aplica a trava a quem não a tem e calcula os 30% sobre o prejuízo (800 × 30% = 240). Quando há trava, os 30% são do lucro. Fonte: `MATERIAS/P2 - Direito Tributário.md:8280` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md. [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] |
+
+T | 17/12 10:01 · os 30% são do lucro de cada ano, não do prejuízo |
+MCQ | (FGV, Câmara dos Deputados 2023, adaptada) Uma empresa no lucro real, de atividade comercial, teve prejuízo fiscal de R$ 30.000 em 2020. O lucro líquido ajustado foi de R$ 10.000 em 2021 e de R$ 25.000 em 2022. Feita a compensação máxima em cada ano, o saldo de prejuízo a compensar no fim de 2022 é de |
+A | (C) R$ 19.500. |
+O | (A) zero. |
+O | (B) R$ 12.000. |
+O | (D) R$ 22.500. |
+O | (E) R$ 27.000. |
+I | Você marcou B; gabarito C. Causa: não sabia. A trava é de 30% do lucro líquido ajustado de cada ano. 2021: 30% de 10.000 = 3.000. 2022: 30% de 25.000 = 7.500. Saldo: 30.000 − 3.000 − 7.500 = 19.500. **(B)** é o resultado de tirar 30% do prejuízo nos dois anos: 30.000 − 9.000 − 9.000 = 12.000. Fonte: `MATERIAS/P2 - Direito Tributário.md:8278` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md · caderno 107860091, Q7. [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] |
+
+T | 17/12 10:01 · a sucessora nunca compensa prejuízo da sucedida |
+MCQ | A Cia. Sigma tem prejuízo fiscal de R$ 1 milhão. Em cisão parcial, transferiu 40% do patrimônio líquido para a Cia. Tau. Respeitado o limite por período, podem ser compensados, do prejuízo da Sigma, |
+A | (A) R$ 600 mil pela Sigma e nada pela Tau. |
+O | (B) R$ 1 milhão pela Sigma e nada pela Tau. |
+O | (C) R$ 600 mil pela Sigma e R$ 400 mil pela Tau. |
+O | (D) nada pela Sigma e nada pela Tau. |
+O | (E) nada pela Sigma e R$ 400 mil pela Tau. |
+I | Você marcou C; gabarito A. Causa: não sabia. Prejuízo fiscal não se transfere. A cindida mantém só a parte proporcional ao patrimônio líquido que ficou com ela: 60% de R$ 1 milhão. Os outros R$ 400 mil se perdem; a Tau, sucessora, não os recebe. **(C)** acerta a Sigma e entrega a sobra à sucessora, o que é vedado em incorporação, fusão e cisão. Fonte: `MATERIAS/P2 - Direito Tributário.md:8282` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md. [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] |
+
+T | 17/12 10:01 · só a mudança cumulativa de controle e de ramo impede |
+MCQ | A Cia. Gama apurou prejuízo fiscal em 2024. Em 2025, o controle societário mudou, mas o ramo de atividade continuou o mesmo. Em 2026, a Gama teve lucro. Quanto ao prejuízo de 2024, ela |
+A | (E) pode compensá-lo, com o limite de 30%, pois a vedação exige mudança de controle e de ramo. |
+O | (A) não pode compensá-lo, pois basta a mudança de controle para impedir. |
+O | (B) pode compensá-lo, sem limite percentual, por ter mantido o ramo. |
+O | (C) pode compensá-lo só na proporção do capital mantido pelos antigos sócios. |
+O | (D) não pode compensá-lo, salvo com autorização prévia da RFB. |
+I | Você marcou C; gabarito E. Causa: não sabia. A empresa só perde o direito de compensar o próprio prejuízo se mudarem as duas coisas, cumulativamente: o controle societário e o ramo de atividade. Mudou só o controle, ela compensa, com a trava normal de 30%. **(C)** cria uma proporção que aqui não existe. Proporção há na cisão parcial, e sobre o patrimônio líquido remanescente. Fonte: `MATERIAS/P2 - Direito Tributário.md:8281` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md. [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] |
+
+T | 17/12 10:01 · arrendamento mercantil está no rol do informe dos bancos |
+MCQ | Os bancos informam à administração tributária da União as operações financeiras dos usuários. Está no rol legal dessas operações |
+A | (A) a operação de arrendamento mercantil. |
+O | (B) a aquisição de ações próprias por companhia aberta. |
+O | (C) a integralização de capital com imóvel. |
+O | (D) a doação de imóvel entre particulares. |
+O | (E) a operação financeira feita por autarquia estadual. |
+I | Você marcou D; gabarito A. Causa: não sabia. O informe cobre operações feitas com ou por meio do banco: depósitos, pagamentos, mútuo, fundos, câmbio, ouro, cartão de crédito e arrendamento mercantil. **(D)** a doação de imóvel entre particulares é negócio civil, passa pelo cartório e não está no rol. O descarte de B (fora do rol) e de E (poder público fora do informe) foi correto. Fonte: `MATERIAS/P2 - Direito Tributário.md:4209`. [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] |

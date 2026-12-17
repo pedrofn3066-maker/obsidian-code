@@ -5,10 +5,11 @@ materia: "Reforma Tributária"
 bloco: "Direito Tributário"
 assuntos:
   - "ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)"
+  - "Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)"
 slot:
-total: 1
-acertos: 1
-tempo_min: 2
+total: 3
+acertos: 3
+tempo_min: 6
 erro_tipo:
 banca: FGV
 origem: aula

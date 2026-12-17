@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-07
-erros_heading: 5
+situacao: dominado
+volta_em: 2026-12-24
+erros_heading: 6
 ---
 # quebra em qualquer fase; cadastro só a proteção ao crédito
 

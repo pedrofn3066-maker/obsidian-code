@@ -4204,7 +4204,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > XIII - operações com cartão de crédito;
 >
-> XIV - operações de arrendamento mercantil; e
+> XIV - <mark style="background:rgba(255,0,0,0.25)">operações de arrendamento mercantil</mark>; e
 >
 > XV – quaisquer outras operações de natureza semelhante que venham a ser autorizadas pelo Banco Central do Brasil, Comissão de Valores Mobiliários ou outro órgão competente.
 >
@@ -8273,11 +8273,11 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 
 #### Compensação de prejuízos fiscais (arts. 579 a 586)
 
-- **Art. 580 — a trava dos 30%.** Prejuízo fiscal só compensa até 30% do lucro líquido ajustado do período — mesmo que o prejuízo acumulado seja maior, sobra pra períodos seguintes (não há prazo de decadência pra usar o saldo, só o limite de 30% por período). Exige manter livros/documentos comprobatórios do prejuízo.
+- **Art. 580 — a trava dos 30%.** Prejuízo fiscal só compensa até <mark style="background:rgba(255,0,0,0.25)">30% do lucro líquido ajustado do período</mark> — mesmo que o prejuízo acumulado seja maior, sobra pra períodos seguintes (não há prazo de decadência pra usar o saldo, só o limite de 30% por período). Exige manter livros/documentos comprobatórios do prejuízo.
 - **Art. 581 — prejuízo não operacional só compensa com lucro da mesma natureza** (venda de imobilizado/investimento/intangível com prejuízo só abate contra lucro de mesma origem, não contra o lucro operacional normal), ainda sujeito à trava de 30%. Não se aplica a baixa por bem imprestável/obsoleto/em desuso (isso é perda normal, não "prejuízo não operacional").
-- **Art. 583 — atividade rural é exceção à trava de 30%**: prejuízo de atividade rural compensa integralmente com lucro da mesma atividade em períodos futuros, sem limite percentual.
-- **Art. 584 — mudança de controle societário + ramo de atividade.** ⚠️ Pegadinha de prova: a vedação só vale se as **duas** mudanças ocorrerem **cumulativamente** entre a apuração e a compensação. Mudar só o controle, ou só o ramo, não impede compensar o prejuízo próprio.
-- **Art. 585 — sucessão (incorporação/fusão/cisão).** A sucessora **nunca** compensa prejuízo fiscal da sucedida. Na cisão **parcial**, a própria cindida pode compensar os seus próprios prejuízos, mas só proporcionalmente à parcela do patrimônio líquido que restou com ela.
+- **Art. 583 — atividade rural é exceção à trava de 30%**: prejuízo de atividade rural compensa integralmente com lucro da mesma atividade em períodos futuros, <mark style="background:rgba(255,0,0,0.25)">sem limite percentual</mark>.
+- **Art. 584 — mudança de controle societário + ramo de atividade.** ⚠️ Pegadinha de prova: a vedação só vale se as **duas** mudanças ocorrerem **<mark style="background:rgba(255,0,0,0.25)">cumulativamente</mark>** entre a apuração e a compensação. Mudar só o controle, ou só o ramo, não impede compensar o prejuízo próprio.
+- **Art. 585 — sucessão (incorporação/fusão/cisão).** A sucessora **<mark style="background:rgba(255,0,0,0.25)">nunca</mark>** compensa prejuízo fiscal da sucedida. Na cisão **parcial**, a própria cindida pode compensar os seus próprios prejuízos, mas só proporcionalmente à parcela do patrimônio líquido que restou com ela.
 - **Art. 586 — Sociedade em Conta de Participação (SCP).** Prejuízo da SCP só compensa com lucro real da mesma SCP — vedada a compensação cruzada entre SCPs diferentes ou entre a SCP e o sócio ostensivo.
 
 

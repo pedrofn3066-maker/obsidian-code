@@ -18,9 +18,9 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-12-07
-erros_heading: 5
+situacao: dominado
+volta_em: 2026-12-24
+erros_heading: 6
 ---
 # quebra para qualquer ilícito; cadastro de inadimplentes só a proteção ao crédito
 

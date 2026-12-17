@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "R8"
-situacao: ainda errando
-volta_em: 2026-12-15
+situacao: acertou depois
+volta_em: 2026-12-19
 erros_heading: 13
 ---
 # o simplificado é opcional (3ª vez como "obrigatório")

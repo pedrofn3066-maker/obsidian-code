@@ -19,7 +19,7 @@ causa: "ilusão de saber"
 nivel: "iniciante"
 lote: "R1"
 situacao: dominado
-volta_em: 2026-12-14
+volta_em: 2027-01-16
 erros_heading: 11
 ---
 # multa isolada com tributo vinculado: teto de 60%, não 100% (certeza e errou, 4ª vez)
