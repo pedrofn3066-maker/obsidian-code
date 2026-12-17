@@ -284,6 +284,7 @@ O | (D) 60 dias; 10% sobre o imposto devido. |
 O | (E) 90 dias; 1% ao mês ou fração sobre o imposto devido. |
 I | Você marcou A; gabarito C. Causa: chute. A constituição de usufruto é comunicada no DIAC em 60 dias da ocorrência. Fora do prazo, a multa é de 1% ao mês ou fração sobre o imposto devido, no mínimo R$ 50,00. **(A)** acertou a multa e trocou o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6290`. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
 
+^learnkit-683509155
 T | 17/12 05:22 · nova industrialização reabre o IPI na segunda locação |
 MCQ | A Fábrica Gama produz copiadoras, que vende, aluga ou usa em sua própria atividade. Sobre o IPI nas saídas de seu estabelecimento, analise as afirmativas.
 I. Há fato gerador na saída de copiadora para a segunda locação, se ela tiver passado por nova industrialização após a primeira.

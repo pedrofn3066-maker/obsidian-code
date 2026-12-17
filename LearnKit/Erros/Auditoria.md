@@ -76,6 +76,7 @@ O | (C) R$ 12.000. |
 O | (D) R$ 13.000. |
 I | Você marcou D; gabarito E. Causa: chute. A receita omitida é, no mínimo, o maior saldo credor do período: R$ 9.000. O saldo é acumulado: o do dia 20 já carrega tudo o que aconteceu antes, inclusive o buraco do dia 5. **(D)** somou 4.000 + 9.000 e contou o mesmo buraco duas vezes. Fonte: `MATERIAS/P1 - Auditoria.md:3322`. [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] |
 
+^learnkit-367110710
 T | 17/12 05:38 · vale o maior saldo credor, não o último |
 MCQ | A empresa Delta obteve regularmente uma autorização cuja manutenção exigia escrituração fiel. Ao recompor o Caixa da empresa, o auditor fiscal apurou estes saldos: dia 3, credor de R$ 2.000; dia 9, credor de R$ 6.000; dia 17, devedor de R$ 1.000; dia 25, credor de R$ 5.000. Comprovada a omissão de receita, o órgão competente desfez a autorização. A receita omitida no período, no mínimo, e a modalidade de extinção da autorização são, respectivamente, |
 A | (C) R$ 6.000 e cassação. |

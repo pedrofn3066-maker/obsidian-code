@@ -225,6 +225,7 @@ O | (D) a indicação dispensa a anuência do cônjuge se o casamento for em sep
 O | (E) a indicação exige o consentimento expresso do cônjuge, e os embargos são oferecidos no juízo deprecante. |
 I | Você marcou E; gabarito B. Os embargos se entregam onde a carta está (juízo deprecado, que fez a penhora) e se julgam onde a execução nasceu (juízo deprecante). Exceção: vício de ato do próprio deprecado é julgado só por ele. A metade do cônjuge você acertou: imóvel indicado à penhora exige consentimento expresso do cônjuge. Fonte: `.vault-meta/pdf-md/L6830.md:234-236` (Lei 6.830/1980, arts. 9º, § 1º, e 20). [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] |
 
+^learnkit-505420750
 T | 10/11 10:07 · exclui também a multa moratória (certeza e errou, reincidente de 06/11) |
 MCQ | Antes de qualquer procedimento administrativo ou medida de fiscalização, um contribuinte confessa ao Fisco uma infração e paga o tributo devido com os juros de mora. Segundo o CTN e o STJ, é correto afirmar: |
 A | (A) a responsabilidade pela infração fica excluída, sem incidência de multa punitiva nem de multa moratória. |
@@ -283,6 +284,7 @@ O | (C) configura-se e afasta as multas e os juros de mora. |
 O | (D) depende de homologação prévia da retificação pelo Fisco. |
 I | Você marcou C; gabarito E. A denúncia espontânea afasta as multas, punitiva e moratória, mas o contribuinte paga o tributo e os juros de mora (CTN, art. 138). **(C)** incluiu os juros no perdão. O próprio enunciado mostrava a diferença quitada com juros. Fonte: `MATERIAS/P2 - Direito Tributário.md:2393`. [[P2 - Direito Tributário#Responsabilidade Tributária]] |
 
+^learnkit-428925964
 T | 17/12 10:01 · atividade rural não tem a trava de 30% |
 MCQ | A Agro Beta, no lucro real, tem prejuízo fiscal de R$ 800 mil da atividade rural. No período seguinte, teve resultado positivo de R$ 500 mil na mesma atividade. Ela pode compensar, nesse período, até |
 A | (B) R$ 500 mil. |
@@ -292,6 +294,7 @@ O | (D) zero. |
 O | (E) R$ 800 mil. |
 I | Você marcou C; gabarito B. Causa: não sabia. O prejuízo da atividade rural é exceção à trava: compensa com o resultado positivo da mesma atividade sem o limite de 30%. O teto é o próprio lucro do período: R$ 500 mil. Sobram R$ 300 mil para os períodos seguintes. **(C)** tem dois erros: aplica a trava a quem não a tem e calcula os 30% sobre o prejuízo (800 × 30% = 240). Quando há trava, os 30% são do lucro. Fonte: `MATERIAS/P2 - Direito Tributário.md:8280` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md. [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] |
 
+^learnkit-719731311
 T | 17/12 10:01 · os 30% são do lucro de cada ano, não do prejuízo |
 MCQ | (FGV, Câmara dos Deputados 2023, adaptada) Uma empresa no lucro real, de atividade comercial, teve prejuízo fiscal de R$ 30.000 em 2020. O lucro líquido ajustado foi de R$ 10.000 em 2021 e de R$ 25.000 em 2022. Feita a compensação máxima em cada ano, o saldo de prejuízo a compensar no fim de 2022 é de |
 A | (C) R$ 19.500. |
@@ -301,6 +304,7 @@ O | (D) R$ 22.500. |
 O | (E) R$ 27.000. |
 I | Você marcou B; gabarito C. Causa: não sabia. A trava é de 30% do lucro líquido ajustado de cada ano. 2021: 30% de 10.000 = 3.000. 2022: 30% de 25.000 = 7.500. Saldo: 30.000 − 3.000 − 7.500 = 19.500. **(B)** é o resultado de tirar 30% do prejuízo nos dois anos: 30.000 − 9.000 − 9.000 = 12.000. Fonte: `MATERIAS/P2 - Direito Tributário.md:8278` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md · caderno 107860091, Q7. [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] |
 
+^learnkit-929580927
 T | 17/12 10:01 · a sucessora nunca compensa prejuízo da sucedida |
 MCQ | A Cia. Sigma tem prejuízo fiscal de R$ 1 milhão. Em cisão parcial, transferiu 40% do patrimônio líquido para a Cia. Tau. Respeitado o limite por período, podem ser compensados, do prejuízo da Sigma, |
 A | (A) R$ 600 mil pela Sigma e nada pela Tau. |
@@ -310,6 +314,7 @@ O | (D) nada pela Sigma e nada pela Tau. |
 O | (E) nada pela Sigma e R$ 400 mil pela Tau. |
 I | Você marcou C; gabarito A. Causa: não sabia. Prejuízo fiscal não se transfere. A cindida mantém só a parte proporcional ao patrimônio líquido que ficou com ela: 60% de R$ 1 milhão. Os outros R$ 400 mil se perdem; a Tau, sucessora, não os recebe. **(C)** acerta a Sigma e entrega a sobra à sucessora, o que é vedado em incorporação, fusão e cisão. Fonte: `MATERIAS/P2 - Direito Tributário.md:8282` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md. [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] |
 
+^learnkit-412403023
 T | 17/12 10:01 · só a mudança cumulativa de controle e de ramo impede |
 MCQ | A Cia. Gama apurou prejuízo fiscal em 2024. Em 2025, o controle societário mudou, mas o ramo de atividade continuou o mesmo. Em 2026, a Gama teve lucro. Quanto ao prejuízo de 2024, ela |
 A | (E) pode compensá-lo, com o limite de 30%, pois a vedação exige mudança de controle e de ramo. |
@@ -319,6 +324,7 @@ O | (C) pode compensá-lo só na proporção do capital mantido pelos antigos s�
 O | (D) não pode compensá-lo, salvo com autorização prévia da RFB. |
 I | Você marcou C; gabarito E. Causa: não sabia. A empresa só perde o direito de compensar o próprio prejuízo se mudarem as duas coisas, cumulativamente: o controle societário e o ramo de atividade. Mudou só o controle, ela compensa, com a trava normal de 30%. **(C)** cria uma proporção que aqui não existe. Proporção há na cisão parcial, e sobre o patrimônio líquido remanescente. Fonte: `MATERIAS/P2 - Direito Tributário.md:8281` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md. [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] |
 
+^learnkit-451956986
 T | 17/12 10:01 · arrendamento mercantil está no rol do informe dos bancos |
 MCQ | Os bancos informam à administração tributária da União as operações financeiras dos usuários. Está no rol legal dessas operações |
 A | (A) a operação de arrendamento mercantil. |

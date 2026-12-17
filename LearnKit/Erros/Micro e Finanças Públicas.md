@@ -31,6 +31,7 @@ O | (D) O imposto de Pigou dá certeza sobre o nível final de emissão. |
 O | (E) Qualquer medida da prefeitura contra a fumaça é exercício da função distributiva. |
 I | Você marcou C; gabarito B. Em Coase, quem recebe o direito não muda o resultado eficiente (só muda quem paga a quem): no exemplo das fazendas, seja o direito de A ou de B, a cerca sai quando vale a pena. **(C)** inverte isso. A certa é **(B)**: tributo em geral distorce, mas o de Pigou aumenta a eficiência, porque faz o poluidor pagar o custo social que o preço ignorava. (A) esquece que milhares de vítimas encarecem a barganha; (D) é a certeza do limite; (E) é função alocativa. Fonte: `MATERIAS/P2 - Finanças Públicas.md:102` e `:109` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 39–43). [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] |
 
+^learnkit-318501925
 T | 25/11 16:51 · matching grants corrigem spillovers |
 MCQ | Sobre federalismo fiscal e transferências intergovernamentais, é correto afirmar: |
 A | (B) as transferências condicionadas de contrapartida (matching grants) corrigem externalidades interjurisdicionais, como um saneamento que beneficia municípios vizinhos. |
@@ -83,6 +84,7 @@ O | (D) a agregada, que mede a eficácia de cada gasto. |
 O | (E) por função, que separa despesas correntes e de capital. |
 I | Você marcou A; gabarito B. Causa: chute. Quem mostra **poupança, investimento e rigidez** é a classificação por categoria econômica, porque separa despesas **correntes** (custeio) das **de capital** (investimento, amortização). A **agregada** (A) dá a visão macro por esfera e a participação na renda, sem avaliar a eficácia do gasto; não mede capacidade de poupar. Fonte: `MATERIAS/P2 - Finanças Públicas.md:228`. [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] |
 
+^learnkit-120767935
 T | 17/12 11:22 · benefício que vaza para o vizinho pede transferência condicionada |
 MCQ | A União avalia repassar recursos a Municípios por transferências livres, sem condições de uso. Assinale o objetivo para o qual esse instrumento não é o adequado. |
 A | (E) Ampliar um serviço municipal cujos benefícios alcançam moradores de cidades vizinhas. |
@@ -92,6 +94,7 @@ O | (C) Preservar a autonomia do Município na escolha do gasto. |
 O | (D) Reforçar a receita de Municípios com baixa arrecadação própria. |
 I | Você marcou C; gabarito E. Causa: não sabia. Quando o serviço beneficia também os vizinhos, o Município gasta menos do que seria bom para todos, porque só olha o próprio morador. Para corrigir isso, o repasse precisa ser condicionado àquele gasto. O dinheiro livre pode ir para outra coisa. **(C)** a autonomia é justamente a marca da transferência livre: ela serve a esse objetivo. Fonte: `MATERIAS/P2 - Finanças Públicas.md:225`. [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] |
 
+^learnkit-643015377
 T | 17/12 11:22 · imóvel próprio custa o aluguel que se deixa de receber |
 MCQ | Uma empresa usa galpão próprio, que poderia alugar por R$ 8.000 mensais. No ano passado, gastou R$ 30.000 em uma reforma sem valor de revenda. Hoje, a operação no galpão gera receita de R$ 26.000 e custos explícitos de R$ 20.000 por mês. Do ponto de vista econômico, a empresa deve |
 A | (C) alugar o galpão, pois o lucro econômico da operação é de −R$ 2.000 mensais. |
@@ -101,6 +104,7 @@ O | (D) alugar o galpão, pois a reforma elevou o custo mensal da operação. |
 O | (E) manter a operação, pois o galpão próprio não representa custo. |
 I | Você marcou E; gabarito C. Causa: não sabia. Usar o galpão custa o aluguel de que a empresa abre mão: R$ 8.000. Lucro econômico: 26.000 − 20.000 − 8.000 = −2.000. Operando, sobram 6.000; alugando, entram 8.000. A reforma já foi gasta e não volta: fica fora da conta. **(E)** é a visão do contador, que só registra desembolso. Fonte: `MATERIAS/P1 - Micro e Finanças Públicas.md:885`. [[P1 - Micro e Finanças Públicas#Custos]] |
 
+^learnkit-885479675
 T | 17/12 11:22 · o que cai é o custo médio, não o custo total |
 MCQ | (FGV, DPE-RJ 2014, adaptada) Uma firma opera com economias de escala quando, com o aumento da produção no longo prazo, |
 A | (A) o custo médio cai e o custo marginal é menor que o médio. |
@@ -110,6 +114,7 @@ O | (D) o custo total cresce na mesma proporção da produção. |
 O | (E) o custo médio sobe e a elasticidade do custo é maior que 1. |
 I | Você marcou C; gabarito A. Causa: não sabia. Economia de escala: a produção dobra e o custo não chega a dobrar. O custo total sobe, mas o custo por unidade cai. A média cai porque cada unidade nova custa menos que ela: CMg < CMe. **(C)** produzir mais nunca reduz o custo total. Fonte: `MATERIAS/P1 - Micro e Finanças Públicas.md:949` · caderno 963745161, Q4. [[P1 - Micro e Finanças Públicas#Custos]] |
 
+^learnkit-824176006
 T | 17/12 11:22 · Oates exige ausência de economias de escala e de transbordamentos |
 MCQ | Pelo Teorema da Descentralização, de Oates, a provisão local de um bem público gera bem-estar igual ou superior ao da provisão central uniforme, desde que |
 A | (D) não haja economias de escala nem transbordamentos entre localidades. |
@@ -119,6 +124,7 @@ O | (C) haja economias de escala na provisão. |
 O | (E) os contribuintes não possam mudar de localidade. |
 I | Você marcou B; gabarito D. Causa: não sabia. O governo local ganha porque ajusta a oferta ao gosto local. Essa vantagem só é garantida se o central não tiver um trunfo: produzir mais barato em grande escala ou cuidar do benefício que vaza para o vizinho. **(B)** a forma de financiamento não é condição do teorema. Fonte: `MATERIAS/P2 - Finanças Públicas.md:220`. [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] |
 
+^learnkit-647222183
 T | 17/12 11:22 · custo fixo é constante; custo fixo médio só diminui |
 MCQ | No curto prazo, à medida que a produção de uma firma aumenta, o custo fixo médio |
 A | (B) diminui continuamente. |

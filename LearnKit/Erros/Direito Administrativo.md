@@ -322,6 +322,7 @@ O | (D) nenhuma é válida, porque os contratos administrativos têm forma escri
 O | (E) (ii) só é válida se houver assistência técnica futura prevista na nota de empenho. |
 I | Você marcou B; gabarito A. Causa: chute. O art. 95 tem **duas** portas para dispensar o termo de contrato: a dispensa por valor **e** a compra com entrega imediata e integral sem obrigações futuras, independentemente do valor. **(B)** fecha a segunda porta. O verbal de R$ 8 mil em adiantamento está abaixo do teto (R$ 13.098,41), então (i) também vale. Fonte: `MATERIAS/P1 - Direito Administrativo.md:6798-6799` · Lei 14.133/2021, art. 95, I e II e § 2º. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
 
+^learnkit-994732687
 T | 17/12 05:38 · no ato vinculado, o juiz manda conceder |
 MCQ | João pediu à Administração uma licença, ato vinculado, e comprovou todos os requisitos legais. A lei fixa 60 dias para a decisão, mas nada diz sobre a falta de resposta. O prazo venceu sem manifestação do órgão. Diante desse cenário, assinale a afirmativa **correta**. |
 A | (A) João pode recorrer ao Judiciário, que determinará a concessão da licença. |
