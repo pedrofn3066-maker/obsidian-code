@@ -10,13 +10,13 @@ bancas: {"FGV": 40}
 ano_min: 2022
 ano_max: 2026
 fiscal_pct: 40
-pontos: "[[Questoes/Pontos/2026-11-08 DIREITO TRIBUTÁRIO - Bloco I - FGV (Fiscal 4.0) VINTEUM]]"
+pontos: "[[Questoes/Pontos/2026-12-14 DIREITO TRIBUTÁRIO - Bloco I - FGV (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — DIREITO TRIBUTÁRIO - Bloco I - FGV (Fiscal 4.0) VINTEUM (08/11/2026)
 
-Texto do TEC, gravado por `PY/tec-caderno-nota.py` para a `/absorver-caderno` montar itens combinados. Não edite à mão: regerar sobrescreve. O ponto cobrado de cada questão fica na nota de [[Questoes/Pontos/2026-11-08 DIREITO TRIBUTÁRIO - Bloco I - FGV (Fiscal 4.0) VINTEUM|pontos]].
+Texto do TEC, gravado por `PY/tec-caderno-nota.py` para a `/absorver-caderno` montar itens combinados. Não edite à mão: regerar sobrescreve. O ponto cobrado de cada questão fica na nota de [[Questoes/Pontos/2026-12-14 DIREITO TRIBUTÁRIO - Bloco I - FGV (Fiscal 4.0) VINTEUM|pontos]].
 
-Status: acertou 21, sem resposta 15, errou 4. Bancas: FGV 40.
+Status: acertou 36, errou 4. Bancas: FGV 40.
 
 ## Contribuições Especiais (CF/1988) (10)
 
@@ -270,19 +270,19 @@ Ao analisar as conclusões de sua assessoria, cotejando-as com a sistemática co
 
 Gabarito: **E**
 
-### Q26 · #3195104 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá) 2024 · sem resposta
+### Q26 · #3195104 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá) 2024 · acertou
 
 O Município Z, visando melhorar a qualidade da iluminação pública, decide implementar uma forma de custeio para o serviço, e considera diferentes alternativas para financiar essa melhoria. A dúvida surge sobre qual a forma constitucionalmente adequada de cobrar dos contribuintes. Diante dessa situação, o ente deverá instituir.
 
 - **A)** taxa de poder de polícia, cuja competência é exclusiva dos Municípios.
 - **B)** taxa de serviço público, de competência comum dos entes federativos.
-- **C)** contribuição para o custeio do serviço de iluminação pública, de competência dos Municípios.
+- **C)** contribuição para o custeio do serviço de iluminação pública, de competência dos Municípios. ✅ ← marcou
 - **D)** contribuição para o custeio do serviço de iluminação pública, de competência comum dos entes federativos.
 - **E)** taxa de serviço público, cuja competência é exclusiva dos Municípios.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
-### Q27 · #3129630 · FGV Magistratura (ENAM) 2024 · sem resposta
+### Q27 · #3129630 · FGV Magistratura (ENAM) 2024 · acertou
 
 Um Senador da República, pretendendo realizar a expansão da seguridade social, protocolou em janeiro de 2024 um projeto de lei ordinária para a criação de uma nova contribuição adicional de seguridade social, prevendo que produziria efeitos depois de decorridos trinta dias da data da publicação da lei que a instituiu. A lei foi aprovada pelo Congresso Nacional e sancionada pelo Presidente da República, sendo publicada em maio de 2024.
 Antes mesmo de transcorridos os trinta dias previstos na lei, uma sociedade empresária ingressou com ação declaratória tributária, requerendo que seja declarado seu direito de não recolher tal exação, alegando que a nova lei é inconstitucional.
@@ -290,13 +290,13 @@ Diante dos fatos trazidos no enunciado, assinale a opção que apresenta a alega
 
 - **A)** Por violar apenas a reserva de lei complementar para a criação desse tipo de contribuição.
 - **B)** Por violar a reserva de lei complementar para a criação desse tipo de contribuição e por violar a anterioridade tributária anual.
-- **C)** Por violar a reserva de lei complementar para a criação desse tipo de contribuição e por violar a anterioridade tributária nonagesimal.
+- **C)** Por violar a reserva de lei complementar para a criação desse tipo de contribuição e por violar a anterioridade tributária nonagesimal. ✅ ← marcou
 - **D)** Por violar a reserva de iniciativa do Presidente da República para a criação desse tipo de contribuição e por violar a anterioridade tributária anual.
 - **E)** Por violar a reserva de iniciativa do Presidente da República e por violar a reserva de lei complementar para a criação desse tipo de contribuição.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
-### Q29 · #2848656 · FGV Analista Legislativo (CAM DEP) 2024 · sem resposta
+### Q29 · #2848656 · FGV Analista Legislativo (CAM DEP) 2024 · acertou
 
 Durante a vigência de estado de calamidade pública de âmbito nacional, decretado pelo Congresso Nacional por iniciativa privativa do Presidente da República, o Município Alfa, por lei municipal, deseja conceder isenção de IPTU a uma série de clubes desportivos e também deseja contratar com eles a realização de programas de esporte para atendimento à população. Contudo, os referidos clubes possuíam débitos com o sistema da seguridade social.
 
@@ -306,65 +306,65 @@ Diante desse cenário, assinale a afirmativa correta.
 - **B)** O fato da existência de débito com o sistema da seguridade social apenas impede tais clubes de receberem benefícios fiscais, mas não de contratar com o Município Alfa.
 - **C)** O fato da existência de débito com o sistema da seguridade social apenas impede tais clubes de contratar com o Município Alfa, mas não de receber benefícios fiscais.
 - **D)** O fato da existência de débito com o sistema da seguridade social não impede tais clubes de receberem benefícios fiscais, mas a contratação com o Município Alfa fica condicionada a autorização prévia da Assembleia Legislativa do Estado em que situado tal município.
-- **E)** Tais clubes, ainda que em débito com o sistema da seguridade social, poderão contratar com o Município Alfa e também dele receber benefícios fiscais.
+- **E)** Tais clubes, ainda que em débito com o sistema da seguridade social, poderão contratar com o Município Alfa e também dele receber benefícios fiscais. ✅ ← marcou
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
-### Q30 · #3195370 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá) 2024 · sem resposta
+### Q30 · #3195370 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá) 2024 · acertou
 
 O Município Alfa pretende implantar um sistema de câmeras de monitoramento para segurança e preservação de logradouros públicos, mas necessita de recursos para fazê-lo. À luz das mudanças introduzidas pela Emenda Constitucional nº 132/2023 (EC 132/2023), tal Município poderá instituir
 
 - **A)** taxa municipal voltada a custear o monitoramento para segurança e preservação de logradouros públicos, por se tratar de serviço público específico e divisível.
-- **B)** contribuição municipal voltada a custear o monitoramento para segurança e preservação de logradouros públicos, ainda que tal serviço público não seja específico e divisível.
+- **B)** contribuição municipal voltada a custear o monitoramento para segurança e preservação de logradouros públicos, ainda que tal serviço público não seja específico e divisível. ✅ ← marcou
 - **C)** empréstimo compulsório voltado a custear o monitoramento para segurança e preservação de logradouros públicos, por se tratar de serviço público específico e divisível.
 - **D)** imposto municipal de monitoramento para segurança e preservação de logradouros públicos, cujo fato gerador é a prestação de tal serviço público específico e divisível.
 - **E)** taxa municipal voltada a custear o monitoramento para segurança e preservação de logradouros públicos, ainda que tal serviço público não seja específico e divisível.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
-### Q31 · #1992178 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+### Q31 · #1992178 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · acertou
 
 O Imposto sobre a Renda das Pessoas Jurídicas – IRPJ, e a Contribuição Social sobre o Lucro Líquido – CSLL, são tributos muito semelhantes, inclusive sendo tratados na mesma lei (Lei nº 9430/1996).
 
 Assinale a opção que apresenta uma diferença entre eles.
 
 - **A)** O IRPJ pode ser sobre o lucro real e o lucro presumido, já a CSLL só sobre o lucro real.
-- **B)** A destinação da CSLL é para a Seguridade Social, enquanto a do IRPJ pode ser utilizada para qualquer despesa do Fisco, após a repartição com Estados e Municípios.
+- **B)** A destinação da CSLL é para a Seguridade Social, enquanto a do IRPJ pode ser utilizada para qualquer despesa do Fisco, após a repartição com Estados e Municípios. ✅ ← marcou
 - **C)** A arrecadação do IRPJ é toda da União e a da CSLL é dividida com os Estados e os Municípios para estruturar a seguridade dos servidores destes entes.
 - **D)** A arrecadação do IRPJ é repartida entre os Estados e os Municípios e, a da CSLL, só com os Estados.
 - **E)** As sociedades empresárias que pagam um tributo não precisam pagar o outro, para evitar bis in idem.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
 ## Questões Mescladas de Espécies de Tributos (9)
 
-### Q32 · #3748093 · FGV Procurador (ALEAM) 2025 · sem resposta
+### Q32 · #3748093 · FGV Procurador (ALEAM) 2025 · acertou
 
 De acordo com o Sistema Tributário Nacional e os conceitos da doutrina majoritária, assinale a alternativa correta sobre os tributos e suas espécies.
 
 - **A)** Os impostos são tributos vinculados, pois o seu pagamento depende da prestação de um serviço público específico e divisível ao contribuinte.
-- **B)** As taxas e as contribuições de melhoria são tributos vinculados, pois pressupõem uma atuação estatal diretamente relacionada ao contribuinte.
+- **B)** As taxas e as contribuições de melhoria são tributos vinculados, pois pressupõem uma atuação estatal diretamente relacionada ao contribuinte. ✅ ← marcou
 - **C)** O empréstimo compulsório é um tributo facultativo, cuja instituição depende da vontade do contribuinte em aderir a programas de interesse público.
 - **D)** As contribuições sociais de intervenção no domínio econômico e de interesse das categorias profissionais são classificadas como impostos extrafiscais.
 - **E)** A função extrafiscal dos tributos está relacionada exclusivamente à arrecadação de receitas, sem qualquer interferência em comportamentos econômicos ou sociais.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
-### Q33 · #3608340 · FGV Analista de Procuradoria (PGM RJ) 2025 · sem resposta
+### Q33 · #3608340 · FGV Analista de Procuradoria (PGM RJ) 2025 · acertou
 
 O Sistema Tributário Nacional organiza-se em uma estrutura hierárquica que vai desde a Constituição Federal até atos normativos infralegais.
 
 Sobre o tema, assinale a afirmativa **correta**.
 
 - **A)** As taxas podem ser instituídas pela União, pelos Estados, pelo Distrito Federal e pelos Municípios, independentemente de qualquer relação com serviços públicos ou exercício de poder de polícia.
-- **B)** A contribuição de melhoria tem como característica principal ser um tributo que incide sobre a valorização imobiliária decorrente da realização de obra pública.
+- **B)** A contribuição de melhoria tem como característica principal ser um tributo que incide sobre a valorização imobiliária decorrente da realização de obra pública. ✅ ← marcou
 - **C)** As multas de trânsito são consideradas tributos, pois possuem natureza pecuniária e são compulsórias.
 - **D)** O empréstimo compulsório pode ser instituído por qualquer ente federativo, desde que haja previsão em lei ordinária.
 - **E)** Os impostos possuem destinação vinculada por lei, devendo ter sua arrecadação destinada a finalidades específicas.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
-### Q34 · #3093027 · FGV Analista Tributário do Tesouro Municipal (Pref Nova Iguaçu) 2024 · sem resposta
+### Q34 · #3093027 · FGV Analista Tributário do Tesouro Municipal (Pref Nova Iguaçu) 2024 · acertou
 
 Tributo é uma modalidade fundamental de receita financeira pública, e sua qualificação quanto as espécies depende de critérios adotados sobre a natureza e características dos tributos.
 
@@ -374,11 +374,11 @@ Desse modo, é correto afirmar que
 - **B)** empréstimo compulsório é um tributo extraordinário, transitório e não restituível, para atender a despesas de calamidade pública ou de guerra externa.
 - **C)** contribuições correspondem ao emprego das finanças públicas com objetivos arrecadatórios, cuja finalidade não é intervir nas áreas econômicas, sociais e profissionais.
 - **D)** contribuições de melhoria referem-se a tributos que tem como finalidade melhorar obras públicas.
-- **E)** imposto é o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica prestada ao contribuinte
+- **E)** imposto é o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica prestada ao contribuinte ✅ ← marcou
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
-### Q35 · #2916470 · FGV Fiscal (Pref Caraguatatuba) 2024 · sem resposta
+### Q35 · #2916470 · FGV Fiscal (Pref Caraguatatuba) 2024 · acertou
 
 Relacione os tipos de tributos previstos no Código Tributário Nacional, com seus respectivos exemplos de fato gerador:
 
@@ -398,37 +398,37 @@ Assinale a opção que indica a relação **correta**, na ordem apresentada.
 
 - **A)** **1 – 2 – 3**.
 - **B)** **1 – 3 – 2**.
-- **C)** **2 – 1 – 3**.
+- **C)** **2 – 1 – 3**. ✅ ← marcou
 - **D)** **2 – 3 – 1**.
 - **E)** **3 – 1 – 2**.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
-### Q36 · #3176916 · FGV Analista em Gestão Pública (Pref Vitória) 2024 · sem resposta
+### Q36 · #3176916 · FGV Analista em Gestão Pública (Pref Vitória) 2024 · acertou
 
 Sobre o conceito e os tipos de tributos na legislação brasileira, assinale a opção correta.
 
-- **A)** Taxas são tributos cobrados pela utilização de um serviço público específico e divisível, prestado ao contribuinte ou posto à sua disposição.
+- **A)** Taxas são tributos cobrados pela utilização de um serviço público específico e divisível, prestado ao contribuinte ou posto à sua disposição. ✅ ← marcou
 - **B)** Contribuições de Melhoria são tributos cobrados pelo exercício regular do poder de polícia, sem que haja necessidade de um benefício específico ao contribuinte.
 - **C)** Impostos são tributos cuja cobrança está diretamente vinculada à prestação de um serviço específico ao contribuinte.
 - **D)** Empréstimos Compulsórios são tributos permanentes instituídos para atender a despesas públicas em situações de guerra ou calamidade pública.
 - **E)** Contribuições Especiais são tributos instituídos exclusivamente pela União para atender a despesas extraordinárias, sem previsão de devolução ao contribuinte.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
-### Q37 · #2890728 · FGV Analista Legislativo (ALEP) 2024 · sem resposta
+### Q37 · #2890728 · FGV Analista Legislativo (ALEP) 2024 · acertou
 
 Entre as espécies de tributos, **não** é possível mencionar
 
 - **A)** os impostos.
 - **B)** as taxas.
 - **C)** os empréstimos compulsórios.
-- **D)** as multas de trânsito.
+- **D)** as multas de trânsito. ✅ ← marcou
 - **E)** as contribuições de melhoria.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
-### Q38 · #2774510 · FGV Analista em Gestão Municipal (Pref SJC) 2024 · sem resposta
+### Q38 · #2774510 · FGV Analista em Gestão Municipal (Pref SJC) 2024 · acertou
 
 Relacione os tributos com suas respectivas características:
 
@@ -448,13 +448,13 @@ Assinale a opção que indica a relação **correta **na ordem apresentada.
 
 - **A)** 3 – 2 – 1.
 - **B)** 1 – 3 – 2.
-- **C)** 2 – 1 – 3.
+- **C)** 2 – 1 – 3. ✅ ← marcou
 - **D)** 3 – 1 – 2.
 - **E)** 2 – 3 – 1.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
-### Q39 · #2727637 · FGV Procurador Legislativo (CM SP) 2024 · sem resposta
+### Q39 · #2727637 · FGV Procurador Legislativo (CM SP) 2024 · acertou
 
 O Código Tributário Nacional – CTN traz, em seu artigo 3º, o conceito de tributo: “Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada.”
 
@@ -469,14 +469,14 @@ Com base na definição de tributo trazida pelo CTN e na jurisprudência dos tri
 Está **correto** o que se afirma em
 
 - **A)** **I**, **II** e **III**.
-- **B)** **I** e **II**, apenas.
+- **B)** **I** e **II**, apenas. ✅ ← marcou
 - **C)** **I** e **III**, apenas.
 - **D)** **II** e **III**, apenas.
 - **E)** **I**, apenas.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
-### Q40 · #1990685 · FGV Auditor de Finanças e Controle do Tesouro Estadual (Sefaz AM) 2022 · sem resposta
+### Q40 · #1990685 · FGV Auditor de Finanças e Controle do Tesouro Estadual (Sefaz AM) 2022 · acertou
 
 Relacione os tipos de tributos às suas respectivas explicações.
 
@@ -497,10 +497,10 @@ Assinale a opção que indica a relação correta, na ordem apresentada.
 - **A)** 3 – 1 – 2.
 - **B)** 1 – 3 – 2.
 - **C)** 2 – 1 – 3.
-- **D)** 2 – 3 – 1.
+- **D)** 2 – 3 – 1. ✅ ← marcou
 - **E)** 3 – 2 – 1.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 ## Conceito de Tributo (5)
 
@@ -1855,7 +1855,7 @@ Gabarito: **A**
 
 ## Disposições Gerais (Seguridade Social, arts. 194 e 195 da CF/1988) (1)
 
-### Q28 · #2771929 · FGV Auditor Tributário Municipal (Pref SJC) 2024 · sem resposta
+### Q28 · #2771929 · FGV Auditor Tributário Municipal (Pref SJC) 2024 · acertou
 
 Mariana Pereira se revolta ao saber que se aposentou pelo Regime Geral da Previdência Social com salário de benefício de R$4.000,00 (quatro mil reais). Ela avalia que não poderá viver apenas com o valor de sua aposentadoria, de modo que precisará continuar a trabalhar no mesmo emprego de contadora numa empresa especializada.
 
@@ -1865,6 +1865,6 @@ Nessa situação, em relação ao recolhimento de contribuição previdenciária
 - **B)** haverá recolhimento de contribuição previdenciária tanto da sua aposentadoria, por ser superior a 2 (dois) salários mínimos, como em relação ao salário de seu emprego.
 - **C)** haverá recolhimento de contribuição previdenciária tanto da sua aposentadoria, por ser superior a 1 (um) salário mínimo, como em relação ao salário de seu emprego.
 - **D)** haverá recolhimento de contribuição previdenciária sobre o valor da soma da aposentadoria e do salário que exceder o teto do Regime Geral da Previdência Social.
-- **E)** não haverá recolhimento de contribuição previdenciária quanto à aposentadoria, por ser imune, mas haverá em relação ao salário de seu emprego.
+- **E)** não haverá recolhimento de contribuição previdenciária quanto à aposentadoria, por ser imune, mas haverá em relação ao salário de seu emprego. ✅ ← marcou
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**

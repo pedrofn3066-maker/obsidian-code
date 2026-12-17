@@ -17,8 +17,8 @@ assuntos:
 slot: S3
 total: 25
 acertos: 21
-acertos_seguros: 21
-acertos_duvida: 0
+acertos_seguros: 19
+acertos_duvida: 2
 erros_desconhecimento: 4
 erros_desatencao: 0
 erros_confianca: 0
@@ -26,7 +26,8 @@ tempo_min:
 erro_tipo:
 banca: FGV
 origem: TEC
-obs: "Bloco I do QuestFlow (Introdução e Tributos, alta): 21/25. Exceções do chat: nenhuma. Sem resposta: Q26, Q27, Q28, Q29, Q30, Q31, Q32, Q33, Q34, Q35, Q36, Q37, Q38, Q39, Q40."
+obs: "Bloco I do QuestFlow (Introdução e Tributos, alta), turno Q1–Q25: 21/25. Exceções do chat: Q17 chute, Q24 chute."
+questoes: "1-25"
 tec: 108123810
 ---
 
