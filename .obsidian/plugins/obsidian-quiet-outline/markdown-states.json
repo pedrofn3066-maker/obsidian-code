@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 2.008926672281629
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -686,7 +686,7 @@
   },
   "Revisar hoje.md": {
     "expandedKeys": [],
-    "scroll": 0
+    "scroll": 1.1968073127261771
   },
   "Detalhes/Questoes/Paineis/Evolucao.md": {
     "expandedKeys": [
@@ -740,7 +740,7 @@
     "scroll": 0.1721311475409836
   },
   "Detalhes/Painel/Hoje.md": {
-    "scroll": 0,
+    "scroll": 9.753530994395533,
     "expandedKeys": []
   },
   "MATERIAS/P1 - Direito Constitucional.md": {
@@ -1153,7 +1153,7 @@
     ]
   },
   "MATERIAS/P2 - Legislação Aduaneira.md": {
-    "scroll": 367.60023251488093,
+    "scroll": 2567.002949617347,
     "expandedKeys": [
       "item-1-0",
       "item-2-2",
@@ -1187,7 +1187,7 @@
       "item-2-2",
       "item-2-54"
     ],
-    "scroll": 1808.9329427083333
+    "scroll": 204.75530861801244
   },
   "MATERIAS/P2 - Direito Previdenciário.md": {
     "expandedKeys": [
@@ -1416,5 +1416,11 @@
   },
   "MATERIAS/P2 - Fluência de Dados SGE.md": {
     "scroll": 74
+  },
+  "Painel/Dia/Leitura 2026-12-16.md": {
+    "scroll": 139.1823867370035
+  },
+  "Erradas/Banco/2026-12-16 COMÉRCIO INTERNACIONAL 07.md": {
+    "scroll": 17.390631293635877
   }
 }
