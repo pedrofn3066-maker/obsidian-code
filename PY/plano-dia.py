@@ -43,7 +43,7 @@ import tempfile
 import unicodedata
 import webbrowser
 from datetime import date, datetime, timedelta
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 import sys as _sys
 from pathlib import Path as _Path
@@ -1149,13 +1149,19 @@ def rotulo_agenda(s, limite=None):
     return f"onde parou ({s['titulo']} · {quando}): {texto}"
 
 
-def agenda_do_slot(s, a, limite=None):
-    """Linha de uma seção da Agenda que casou só com a nota do slot: continuar pela /aula no 1º heading citado."""
+def comando_agenda(s, a):
+    """Continuar pela /aula no 1º heading citado de uma nota do slot (ou na nota da seção)."""
     stems = {n.stem for n in s["notas"]}
     alvo = next(((st, h) for st, h in a["links"] if st in stems and h), None)
     if alvo:
-        return rotulo_agenda(a, limite) + f" → “/aula {alvo[0]} › {alvo[1]}”"
-    return rotulo_agenda(a, limite) + (f" → “/aula {a['nota']}”" if a["nota"] else "")
+        return f"/aula {alvo[0]} › {alvo[1]}"
+    return f"/aula {a['nota']}" if a["nota"] else None
+
+
+def agenda_do_slot(s, a, limite=None):
+    """Linha de uma seção da Agenda que casou só com a nota do slot, com o comando para continuar."""
+    cmd = comando_agenda(s, a)
+    return rotulo_agenda(a, limite) + (f" → “{cmd}”" if cmd else "")
 
 
 def metodo(acao, u, slot, hoje):
@@ -2789,78 +2795,135 @@ def gravar_nota(p):
     return path
 
 
+# Página HTML (layout de 17/12/2026). As cores repetem os snippets do cofre (painel.css e foco-energia.css):
+# fundo papel, card branco, petróleo como cor de ação. Um tipo de tarefa = uma cor, sempre na borda esquerda.
 CSS = """
-:root { color-scheme: light dark; }
-body { max-width: 50rem; margin: 2.5rem auto; padding: 0 1.5rem 5rem;
-  font: 16px/1.55 -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif;
-  color: #1c1c1e; background: #fdfdfb; }
-@media (prefers-color-scheme: dark) { body { color: #e7e7e5; background: #16161a; } }
-h1 { font-size: 1.45rem; margin: 0 0 .2rem; }
-.sub { opacity: .6; margin-bottom: 1rem; }
-.s1 { opacity: .8; margin-bottom: 1rem; }
-.barra { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: .5rem .8rem;
-  align-items: center; padding: .55rem 0; background: inherit;
-  border-bottom: 1px solid rgba(128,128,128,.25); font-size: .9rem; margin-bottom: .6rem; }
+:root { color-scheme: light; --fundo: #faf9f5; --card: #ffffff; --borda: #e3e3dd; --suave: #f1f0ea;
+  --texto: #252423; --mudo: #66645f; --acao: #004e64; --acao-bg: #e6eff2; --vazio: #e6e5df;
+  --questoes: #007a94; --revisar: #c98a1b; --ler: #8a84a3; --caderno: #d4521a; --completar: #788c5d;
+  --alerta: #8f2f16; --alerta-bg: #f9e3dc; --ok: #3f5222; --ok-bg: #e4ecd6; }
+:root[data-theme="dark"] { color-scheme: dark; --fundo: #1b1b19; --card: #262624; --borda: #3a3a37; --suave: #30302d;
+  --texto: #e8e6dc; --mudo: #a9a69c; --acao: #7fd8e8; --acao-bg: #1a3b43; --vazio: #3a3a35;
+  --questoes: #4fb3c6; --revisar: #e0b45a; --ler: #a9a3c4; --caderno: #e8835a; --completar: #90a173;
+  --alerta: #f3b9a7; --alerta-bg: #4d271d; --ok: #c9dcae; --ok-bg: #354425; }
+* { box-sizing: border-box; }
+html { scroll-padding-top: 5rem; }
+body { max-width: 820px; margin: 0 auto; padding: 2rem 1.25rem 5rem; background: var(--fundo); color: var(--texto);
+  font: 16px/1.6 -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif; }
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 0; }
+h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: var(--acao); }
+.sub, .mudo { color: var(--mudo); font-size: .82rem; }
+.aviso { color: var(--alerta); font-size: .9rem; margin-top: .5rem; }
+:focus-visible { outline: 2px solid var(--acao); outline-offset: 2px; }
+
+/* botões: .cmd copia um comando, .bt abre um link */
+button { font: inherit; color: inherit; cursor: pointer; }
+.cmd, .bt { display: inline-flex; align-items: center; min-height: 1.75rem; max-width: 100%; padding: .1rem .65rem;
+  border-radius: 7px; font-size: .8rem; line-height: 1.35; text-decoration: none; text-align: left; }
+.cmd { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .76rem; color: var(--acao);
+  background: var(--acao-bg); border: 1px solid transparent; }
+.cmd::after { content: "⧉"; margin-left: .4rem; opacity: .6; }
+.cmd:hover { border-color: var(--acao); }
+.cmd.copiado { color: var(--ok); background: var(--ok-bg); }
+.cmd.copiado::after { content: "✓ copiado"; opacity: 1; }
+.cmd.falhou::after { content: "não copiou"; opacity: 1; }
+.bt { color: var(--texto); background: var(--card); border: 1px solid var(--borda); }
+.bt:hover { background: var(--suave); }
+.bt.forte { background: var(--acao); border-color: var(--acao); color: var(--card); font-weight: 600; }
+.linha { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+
+.txt .cmd { min-height: 0; padding: 0 .4rem; }
+.txt code { font-family: ui-monospace, Menlo, monospace; font-size: .88em; }
+
+/* topo */
+.topo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: .8rem; margin-bottom: 1rem; }
+.barra { position: sticky; top: 0; z-index: 5; background: var(--fundo); padding: .6rem 0 .5rem; margin-bottom: 1rem; }
+.barra .linha { gap: .5rem; }
 .barra .sp { flex: 1; }
-button, a.chip { font: inherit; font-size: .78rem; padding: .18rem .6rem; border-radius: 999px; cursor: pointer;
-  border: 1px solid rgba(128,128,128,.4); background: transparent; color: inherit; text-decoration: none; }
-button:hover, a.chip:hover { background: rgba(128,128,128,.15); }
-button.on { background: rgba(74,125,187,.25); border-color: #4a7dbb; }
-.slot { margin-top: 2.2rem; padding-top: 1.2rem; border-top: 1px solid rgba(128,128,128,.25); }
-.slot h2 { font-size: 1.1rem; margin: 0; }
-.slot h2 .cod { opacity: .75; font-weight: 500; }
-.slot.s2 h2 { color: #3a7ebf; } .slot.s3 h2 { color: #2f9e58; } .slot.s4 h2 { color: #c9822a; }
-.slot.s5 h2 { color: #c2508a; } .slot.s1 h2 { color: #8a8a8e; }
-.slot.simulado h2 { color: #7b5cc4; } .slot.corrigir h2 { color: #c0392b; }
-.slot.fechar h2 { color: #1f9c96; } .slot.escrever h2 { color: #c9822a; }
-.slot h2 .prog { float: right; font-size: .8rem; font-weight: 500; opacity: .6; }
-.funcao, .rodizio, .notas, .roteiro { font-size: .85rem; opacity: .6; }
-.aviso { color: #c0392b; font-size: .9rem; }
-h3 { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; margin: 1.1rem 0 .3rem; }
-h3.simulado { color: #7b5cc4; } h3.corrigir { color: #c0392b; } h3.fechar { color: #1f9c96; } h3.escrever { color: #c9822a; }
-li.item.simulado { border-left: 3px solid #7b5cc4; padding-left: .6rem; }
-li.item.corrigir { border-left: 3px solid #c0392b; padding-left: .6rem; }
-li.item.fechar { border-left: 3px solid #1f9c96; padding-left: .6rem; }
-li.item.escrever { border-left: 3px solid #c9822a; padding-left: .6rem; }
-li.item.ler, li.item.questoes, li.item.revisar, li.item.flash { border-left: 3px solid; padding-left: .6rem; }
-li.item.ler { border-color: #3a7ebf; } li.item.questoes { border-color: #2f9e58; } li.item.revisar { border-color: #c9822a; } li.item.flash { border-color: #8e5ac8; }
-.dica { margin: 1rem 0; padding: .6rem .9rem; border-radius: .5rem; font-size: .88rem;
-  background: rgba(74,125,187,.12); border: 1px solid rgba(74,125,187,.3); }
-.dica strong { display: block; margin-bottom: .2rem; }
-h3.guruja { color: #6aa84f; } li.item.guruja { border-left: 3px solid #6aa84f; padding-left: .6rem; }
-.dica.guruja { background: rgba(106,168,79,.12); border-color: rgba(106,168,79,.4); }
-h3.ler { color: #3a7ebf; } h3.questoes { color: #2f9e58; } h3.revisar { color: #c9822a; } h3.flash { color: #8e5ac8; }
-.dica.reta { background: rgba(201,130,42,.12); border-color: rgba(201,130,42,.4); }
-ul.itens { list-style: none; margin: 0; padding: 0; }
-li.item { display: flex; gap: .7rem; margin: .7rem 0; align-items: flex-start; }
-li.item .chk { display: flex; flex-direction: column; align-items: center; gap: .15rem; min-width: 4.6rem; }
-li.item .chk input { width: 1.15rem; height: 1.15rem; cursor: pointer; }
-.tempo { font-size: .7rem; opacity: .6; text-align: center; line-height: 1.15; }
-li.item .corpo { flex: 1; min-width: 0; }
-li.item.sobra { opacity: .55; }
-li.item.feito .topico, li.item.feito .razao { text-decoration: line-through; opacity: .5; }
-.ocultar-feitos li.item.feito { display: none; }
-a.topico { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(74,125,187,.5); font-weight: 600; }
-.nota { font-size: .75rem; opacity: .55; margin-right: .3rem; }
-.alvo { font-size: .85rem; opacity: .6; }
-.meta { display: block; font-size: .8rem; opacity: .55; }
-.razao { display: block; font-size: .88rem; }
-.onde { display: flex; flex-wrap: wrap; gap: .3rem; margin: .3rem 0 .1rem; }
-.onde .txt { font-size: .75rem; opacity: .6; padding: .18rem 0; }
-.como { display: block; font-size: .85rem; opacity: .8; }
-.agenda { display: block; font-size: .85rem; margin: .25rem 0; padding-left: .5rem;
-  border-left: 3px solid #c9a227; }
-.agenda.velha { opacity: .6; }
-.como::before { content: "como: "; opacity: .55; }
-.registro { margin-top: 1.2rem; font-size: .85rem; opacity: .7; padding: .5rem .8rem;
-  border-left: 3px solid rgba(128,128,128,.4); }
-.vazio { opacity: .45; font-style: italic; font-size: .9rem; }
-.rodape { margin-top: 3rem; font-size: .8rem; opacity: .55; }
+#cont { font-size: .9rem; font-variant-numeric: tabular-nums; }
+.trilho { height: 4px; border-radius: 4px; background: var(--vazio); margin-top: .5rem; overflow: hidden; }
+.trilho i { display: block; height: 100%; width: 0; background: var(--completar); transition: width .25s; }
+.ir { font-size: .78rem; text-decoration: none; color: var(--mudo); padding: .15rem .55rem; border-radius: 99px;
+  border: 1px solid var(--borda); background: var(--card); font-variant-numeric: tabular-nums; }
+.ir b { color: var(--texto); } .ir:hover { background: var(--suave); }
+.ir.ok { background: var(--ok-bg); } .ir.ok, .ir.ok b { color: var(--ok); }
+.tog { font-size: .78rem; padding: .15rem .6rem; border-radius: 99px; border: 1px solid var(--borda); background: transparent; }
+.tog:hover { background: var(--suave); } .tog[aria-pressed="true"] { background: var(--acao-bg); color: var(--acao); }
+
+/* recolhíveis */
+summary { cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+.rec > summary { font-size: .85rem; color: var(--mudo); padding: .3rem 0; }
+.rec > summary::before { content: "›"; display: inline-block; width: 1em; transition: transform .15s; }
+.rec[open] > summary::before { transform: rotate(90deg); }
+.rec > summary:hover { color: var(--texto); }
+.rec .dentro { font-size: .9rem; padding: .3rem 0 .5rem 1rem; max-width: 68ch; }
+.dentro > * + * { margin-top: .6rem; }
+.dentro ul.txt { list-style: disc; padding-left: 1.1rem; } .dentro ul.txt li + li { margin-top: .35rem; }
+.caixa { background: var(--card); border: 1px solid var(--borda); border-radius: 12px; padding: .4rem 1rem; margin-bottom: 1rem; }
+
+/* slot */
+.slot { background: var(--card); border: 1px solid var(--borda); border-radius: 14px; margin-bottom: 1rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.slot > summary { display: flex; align-items: center; gap: .8rem; padding: 1rem 1.25rem; border-radius: 14px; }
+.slot > summary:hover { background: var(--suave); }
+.slot[open] > summary { border-radius: 14px 14px 0 0; }
+.slot .cod { font-weight: 700; font-size: .85rem; color: var(--acao); background: var(--acao-bg); border-radius: 7px; padding: .15rem .5rem; }
+.slot h2 { font-size: 1.25rem; line-height: 1.3; }
+.slot .nome { flex: 1; min-width: 0; }
+.slot .prog { font-size: .85rem; color: var(--mudo); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.slot.completo .prog { color: var(--ok); } .slot.completo h2 { color: var(--mudo); }
+.slot > .miolo { padding: 0 1.25rem 1.25rem; }
+.parou { background: var(--suave); border-radius: 10px; padding: .2rem .8rem; }
+.parou article + article { border-top: 1px solid var(--borda); padding-top: .7rem; }
+.parou .quem { font-weight: 600; }
+.selo { font-size: .72rem; padding: .05rem .45rem; border-radius: 6px; background: var(--suave); color: var(--mudo); white-space: nowrap; }
+.selo.ruim { background: var(--alerta-bg); color: var(--alerta); } .selo.bom { background: var(--ok-bg); color: var(--ok); }
+
+/* tarefas */
+.cat { margin-top: 1.4rem; }
+.cat > header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; margin-bottom: .5rem; }
+.cat h3 { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--mudo); }
+.item { --cor: var(--borda); display: grid; grid-template-columns: 1.3rem minmax(0, 1fr) auto; gap: .1rem .75rem;
+  padding: .7rem .9rem; border: 1px solid var(--borda); border-left: 4px solid var(--cor); border-radius: 10px; }
+.item + .item { margin-top: .5rem; }
+.item.caderno, .item.simulado, .item.guruja { --cor: var(--caderno); }
+.item.questoes, .item.escrever { --cor: var(--questoes); }
+.item.revisar, .item.corrigir, .item.flash { --cor: var(--revisar); }
+.item.ler { --cor: var(--ler); } .item.completar, .item.fechar { --cor: var(--completar); }
+.item input { width: 1.2rem; height: 1.2rem; margin: .2rem 0 0; cursor: pointer; accent-color: var(--acao); }
+.item .tit { font-weight: 600; line-height: 1.4; text-wrap: pretty; }
+.item a.tit { color: inherit; text-decoration: none; } .item a.tit:hover { text-decoration: underline; text-underline-offset: 3px; }
+.item .de { display: block; font-size: .75rem; color: var(--mudo); }
+.item .tempo { font-size: .78rem; color: var(--mudo); white-space: nowrap; padding-top: .2rem; font-variant-numeric: tabular-nums; }
+.item .corpo > .linha { margin-top: .35rem; }
+.item .rec > summary { font-size: .78rem; padding: .15rem 0; } .item .rec[open] { flex-basis: 100%; }
+.item.feito { background: var(--suave); } .item.feito .tit { color: var(--mudo); text-decoration: line-through; }
+.item.feito .linha > :not(.selo.bom) { display: none; }
+.ocultar-feitos .item.feito { display: none; }
+.ocultar-feitos .cat:not(:has(.item:not(.feito))) { display: none; }
+.sobras { margin-top: 1.2rem; } .sobras ul { margin-top: .4rem; }
+.registro { margin-top: 1.4rem; padding: .8rem 1rem; border: 1.5px dashed var(--completar); border-radius: 10px; font-size: .9rem; }
+.registro .linha { margin-top: .5rem; }
+.fim { margin-top: 2rem; }
+@media (max-width: 560px) {
+  body { padding: 1.2rem .8rem 4rem; }
+  .slot > summary { padding: .8rem; gap: .6rem; } .slot > .miolo { padding: 0 .8rem .9rem; }
+  .item { grid-template-columns: 1.3rem minmax(0, 1fr); } .item .tempo { grid-column: 2; grid-row: 2; padding: 0; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media print { .barra { position: static; } }
 """
+
+# No <head>, antes do corpo: a página já nasce no tema certo, sem piscar.
+JS_TEMA = """(function () { var t = null; try { t = localStorage.getItem("plano:tema"); } catch (e) {}
+document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); })();"""
 
 JS = r"""
 (function () {
-  var DIA = "__DIA__";
+  var DIA = "__DIA__", $ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
   function ler(k) { try { return localStorage.getItem("plano:" + DIA + ":" + k) === "1"; } catch (e) { return false; } }
   function gravar(k, v) {
     try { if (v) localStorage.setItem("plano:" + DIA + ":" + k, "1"); else localStorage.removeItem("plano:" + DIA + ":" + k); }
@@ -2868,28 +2931,70 @@ JS = r"""
   }
   function contar() {
     var tot = 0, ok = 0;
-    [].forEach.call(document.querySelectorAll(".slot"), function (sl) {
-      var t = 0, o = 0;
-      [].forEach.call(sl.querySelectorAll("li.item:not(.sobra)"), function (li) {
-        t++; if (li.querySelector("input").checked) o++;
-      });
-      var pr = sl.querySelector(".prog"); if (pr) pr.textContent = t ? o + "/" + t : "";
+    $(".slot").forEach(function (sl) {
+      var its = $("li.item:not(.sobra)", sl), t = its.length;
+      var o = its.filter(function (li) { return li.querySelector("input").checked; }).length;
+      var fim = t > 0 && o === t, txt = t ? o + "/" + t : "";
+      sl.classList.toggle("completo", fim); sl.dataset.falta = t - o;
+      sl.querySelector(".prog").textContent = fim ? "✓ " + txt : txt;
+      var ir = document.querySelector('.ir[href="#' + sl.id + '"]');
+      if (ir) { ir.classList.toggle("ok", fim); ir.querySelector("span").textContent = txt; }
       tot += t; ok += o;
     });
-    document.getElementById("cont").textContent = ok + "/" + tot + " feitos hoje";
+    document.getElementById("cont").textContent = ok + " de " + tot + " feitos";
+    document.querySelector(".trilho i").style.width = (tot ? 100 * ok / tot : 0) + "%";
   }
-  [].forEach.call(document.querySelectorAll("li.item"), function (li) {
+  $("li.item").forEach(function (li) {
     var cb = li.querySelector("input");
     cb.checked = li.classList.contains("auto") || ler(li.dataset.k); li.classList.toggle("feito", cb.checked);
     cb.addEventListener("change", function () {
       gravar(li.dataset.k, cb.checked); li.classList.toggle("feito", cb.checked); contar();
     });
   });
+  contar();
+
+  // um slot por vez: abre só o primeiro com item por fazer
+  var slots = $(".slot"), atual = slots.filter(function (s) { return +s.dataset.falta > 0; })[0];
+  slots.forEach(function (s) { s.open = s === atual; });
+  $(".ir").forEach(function (a) {
+    a.addEventListener("click", function () { document.querySelector(a.getAttribute("href")).open = true; });
+  });
+  var bt = document.getElementById("b-todos");
+  function rotulo() { bt.textContent = slots.every(function (s) { return s.open; }) ? "Fechar slots" : "Abrir todos"; }
+  bt.addEventListener("click", function () {
+    var abre = !slots.every(function (s) { return s.open; }); slots.forEach(function (s) { s.open = abre; });
+  });
+  slots.forEach(function (s) { s.addEventListener("toggle", rotulo); }); rotulo();
+
   var bf = document.getElementById("b-feitos");
   bf.addEventListener("click", function () {
-    bf.classList.toggle("on", document.body.classList.toggle("ocultar-feitos"));
+    bf.setAttribute("aria-pressed", document.body.classList.toggle("ocultar-feitos"));
   });
-  contar();
+  var raiz = document.documentElement, te = document.getElementById("b-tema");
+  function pintar() { te.textContent = raiz.dataset.theme === "dark" ? "Claro" : "Escuro"; }
+  te.addEventListener("click", function () {
+    raiz.dataset.theme = raiz.dataset.theme === "dark" ? "light" : "dark"; pintar();
+    try { localStorage.setItem("plano:tema", raiz.dataset.theme); } catch (e) {}
+  });
+  pintar();
+
+  function antigo(t) {
+    var a = document.createElement("textarea"); a.value = t; a.style.position = "fixed"; a.style.opacity = "0";
+    document.body.appendChild(a); a.select();
+    var ok = false; try { ok = document.execCommand("copy"); } catch (e) {}
+    a.remove(); return ok;
+  }
+  $(".cmd").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var t = b.dataset.copy;
+      function fim(ok) {
+        b.classList.add(ok ? "copiado" : "falhou");
+        setTimeout(function () { b.classList.remove("copiado", "falhou"); }, 1400);
+      }
+      if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { fim(true); }, function () { fim(antigo(t)); });
+      else fim(antigo(t));
+    });
+  });
 })();
 """
 
@@ -2904,178 +3009,349 @@ def dica_do_dia(p):
             "na hora. Erro do slot vai no registro final.")
 
 
+def h_cmd(cmd, rotulo=None):
+    """Botão que copia `cmd`."""
+    return (f'<button type="button" class="cmd" data-copy="{escape(cmd)}" title="Copiar: {escape(cmd)}">'
+            f'{escape(rotulo or cmd)}</button>')
+
+
+def h_bt(rotulo, href, titulo=None, forte=False):
+    return (f'<a class="bt{" forte" if forte else ""}" href="{escape(href)}"'
+            + (f' title="{escape(titulo)}"' if titulo else "") + f">{escape(rotulo)}</a>")
+
+
+def h_rec(titulo, dentro, classe=""):
+    return f'<details class="rec {classe}"><summary>{titulo}</summary><div class="dentro">{dentro}</div></details>'
+
+
+def h_como(txt):
+    """Texto do 'como' com os comandos citados (“/slot S2”) virando botão de copiar."""
+    return re.sub(r"“(/[^”]+)”", lambda m: h_cmd(unescape(m.group(1))), escape(txt))
+
+
+def h_selo(txt, classe=""):
+    return f'<span class="selo {classe}">{escape(txt)}</span>'
+
+
+def selos_motivo(razoes):
+    """As razões de `classificar` em 1 ou 2 selos curtos; o texto inteiro fica em 'detalhes'."""
+    if not razoes:
+        return []
+    r = razoes[0]
+    m = re.match(r"errou em (\S+) \((.+?)\)", r)
+    if m:
+        instr = " ".join(razoes)
+        oque = ("nada escrito ainda" if "nada foi escrito" in instr else "só questões: foi desatenção" if "desatenção" in instr
+                else "releia antes" if "releia o heading" in instr else "refaça questões")
+        return [(f"errou {m.group(1)} · acerto {m.group(2)}", "ruim"), (oque, "")]
+    for padrao, curto in ((r"lido \(escrito até .+?\) e nunca testado", "nunca testado"),
+                          (r"conteúdo novo \((.+?)\)", r"conteúdo novo em \1"),
+                          (r"último contato \S+ \((\d+) dias\)", r"\1 dias sem ver"),
+                          (r"revisão agendada vencida desde (\S+)", r"revisão vencida desde \1"),
+                          (r"heading ainda sem conteúdo", "sem texto na nota"),
+                          (r"nenhum heading correspondente", "sem heading na nota")):
+        m = re.match(padrao, r)
+        if m:
+            return [(m.expand(curto), "")]
+    return [(r if len(r) <= 60 else r[:57] + "…", "")]
+
+
+def h_agenda_texto(a):
+    """'Próxima sessão' da Agenda com a estrutura que ela já tem: uma linha por frase, negrito, links e comandos."""
+    guardados = []
+
+    def guardar(html):
+        guardados.append(html)
+        return f"\x00{len(guardados) - 1}\x00"
+
+    def link(m, curto=False):
+        stem, heading, rotulo = m.group(1).strip(), (m.group(2) or "").split("#")[-1].strip(), m.group(3)
+        nome = rotulo or heading or stem
+        if not existe_nota(stem):
+            return guardar("" if curto else escape(nome))
+        href = escape(uri(carregar(stem), heading or None))
+        return guardar(f' <a href="{href}" title="{escape(nome)}" aria-label="Abrir {escape(nome)}">↗</a>' if curto
+                       else f'<a href="{href}">{escape(nome)}</a>')
+
+    partes = []
+    for l in filter(None, a["proxima"]):
+        m = re.match(r"(?:[-*]|\d+\.)\s+(.+)", l)
+        if m or not partes:
+            partes.append(m.group(1) if m else l)
+        else:
+            partes[-1] += " " + l
+    frases = []
+    for t in partes:
+        t = re.sub(r"\s*\(" + RE_WIKI.pattern + r"\)", lambda m: link(m, True), t)
+        t = RE_WIKI.sub(link, t)
+        t = re.sub(r"`([^`]+)`", lambda m: guardar(h_cmd(m.group(1)) if m.group(1).startswith("/")
+                                                   else f"<code>{escape(m.group(1))}</code>"), t)
+        frases += re.split(r"(?<=[^\s.]{3}\.)(?<!arts\.)(?<!\sart\.)\s+(?=[A-ZÀ-Ú*\x00])", t)
+    saida = []
+    for f in frases:
+        f = escape(f)
+        f = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", f).replace("**", "")
+        f = re.sub(r"(?<![\w*])\*([^*]+)\*(?![\w*])", r"<em>\1</em>", f)
+        saida.append(f"<li>{re.sub(chr(0) + r'([0-9]+)' + chr(0), lambda m: guardados[int(m.group(1))], f)}</li>")
+    return f'<ul class="txt">{"".join(saida)}</ul>'
+
+
+def h_onde_parou(s):
+    """Um bloco só por slot, recolhido: seções da Agenda dos itens e do slot, sem repetir."""
+    achadas = {}
+    for _, itens in s["secoes"]:
+        for u, _, extra in itens:
+            if extra.get("agenda"):
+                achadas.setdefault(id(extra["agenda"]), (extra["agenda"], []))[1].append(u.topico)
+    for a in s["agenda"]:
+        achadas.setdefault(id(a), (a, []))
+    if not achadas:
+        return ""
+    lista = sorted(achadas.values(), key=lambda x: x[0]["data"] or date.min, reverse=True)
+    do_slot = {id(a) for a in s["agenda"]}
+    blocos = []
+    for a, topicos in lista:
+        quando = data_txt(a["data"]) if a["data"] else "sem data"
+        cmd = comando_agenda(s, a) if id(a) in do_slot else None
+        blocos.append(
+            f'<article><div class="linha"><span class="quem">{escape(a["titulo"])}</span>{h_selo(quando)}'
+            + (h_selo("antiga, confira", "ruim") if a["velha"] else "") + "</div>"
+            + (f'<div class="mudo">vale para: {escape("; ".join(topicos))}</div>' if topicos else "")
+            + h_agenda_texto(a) + (f'<div class="linha">{h_cmd(cmd)}</div>' if cmd else "") + "</article>")
+    a = lista[0][0]
+    resumo = (f'<strong>Onde parou</strong> · {escape(a["titulo"])}' + (f' ({data_txt(a["data"])})' if a["data"] else "")
+              + (f" e mais {len(lista) - 1}" if len(lista) > 1 else ""))
+    return h_rec(resumo, "".join(blocos), "parou")
+
+
+def h_item(chave_item, cat, titulo, tempo, href=None, nota=None, selos=(), acoes="", detalhes="", sobra=False,
+           feito=None, etiqueta=None):
+    """Card de tarefa, igual para todos os tipos. `chave_item` é a chave da caixinha no localStorage."""
+    tit = (f'<a class="tit" href="{escape(href)}">{escape(titulo)}</a>' if href
+           else f'<span class="tit">{escape(titulo)}</span>')
+    de = " · ".join(filter(None, [etiqueta, nota]))
+    pil = "".join(h_selo(t, c) for t, c in selos) + (h_selo(f"✓ {feito}", "bom") if feito else "")
+    return (f'<li class="item {cat}{" sobra" if sobra else ""}{" auto" if feito else ""}" data-k="{escape(chave_item)}">'
+            f'<input type="checkbox" aria-label="{escape(titulo)}">'
+            f'<div class="corpo">' + (f'<span class="de">{escape(de)}</span>' if de else "") + tit
+            + f'<div class="linha">{pil}{acoes}{h_rec("detalhes", detalhes) if detalhes else ""}</div>'
+            + f'</div><span class="tempo">{escape(tempo)}</span></li>')
+
+
+def h_cat(titulo, itens, cmd=None):
+    return (f'<section class="cat"><header><h3>{escape(titulo)}</h3>{h_cmd(cmd) if cmd else ""}</header>'
+            f'<ul>{"".join(itens)}</ul></section>')
+
+
+def h_item_plano(s, acao, u, razoes, extra):
+    sobra = not extra["cabe"]
+    sk = skill_do_item(acao, u)
+    alvo = f"{u.nota_exibida().stem} › {u.heading_txt()}" if u.heading_txt() else u.nota_exibida().stem
+    cmd = {"/slot": f"/slot {s['slot']}", "/aula": f"/aula {alvo}", "/absorver-pdf → /aula": "/absorver-pdf"}.get(sk, sk)
+    acoes, resto = [], []
+    if cmd and (sobra or acao == "ler"):  # nas outras seções o comando está no cabeçalho, uma vez só
+        acoes.append(h_cmd(cmd, cmd.split(" ")[0] if cmd.startswith("/aula") else None))
+    tem_no = bool(extra.get("tec"))
+    for r, hr in extra["onde"]:
+        if not hr:
+            acoes.append(h_cmd(u.topico, "filtro do TEC") if r.startswith("TEC: filtre") else h_selo(r))
+        elif tem_no and hr == extra["tec"]["url"]:
+            n = extra["tec"]["n"]
+            acoes.append(h_bt("TEC" + (f" · {n:,} q".replace(",", ".") if n is not None else ""), hr, r))
+        elif r == "TEC · assunto":
+            acoes.append(h_bt("TEC" if not tem_no else "TEC · assunto", hr))
+        elif r.startswith("Material") and acao != "ler":
+            resto.append(h_bt(r, hr))
+        else:
+            acoes.append(h_bt(r, hr))
+    selos = selos_motivo(razoes)
+    if u.santos:
+        selos.append((f"bloco peso {u.bloco_peso:g}", ""))
+    elif u.fonte == "checklist":
+        selos.append((f"peso {round(u.peso, 1):g}%".replace(".", ","), ""))
+    seta_txt = seta(u)
+    det = (f"<p>{h_como(extra['como'])}</p>"
+           f'<p class="mudo">{escape(" · ".join(razoes))}<br>{escape(meta_item(u))}'
+           + (f"<br>heading: {escape(seta_txt)}" if seta_txt else "") + "</p>"
+           + (f'<div class="linha">{"".join(resto)}</div>' if resto else ""))
+    return h_item(f"{s['slot']}:{u.topico}", acao, u.topico, f"{MIN_ACAO[acao]} min" if sobra else faixa(extra),
+                  uri(u.heading[0], u.heading[3]) if u.heading else uri(u.nota),
+                  u.nota_exibida().stem if varias_notas(s) else None, selos, "".join(acoes), det, sobra,
+                  extra.get("feito"), ROTULO_ACAO[acao] if sobra else None)
+
+
+def h_caderno(s):
+    c = s["caderno"]
+    selos = [(f"prioridade {c['pri']}", "ruim" if c["pri"] == "alta" else "")] if c["pri"] else []
+    selos.append((f"resolver {c['q']} questões", ""))
+    if c["turnos"] and c["turnos"] > 1:
+        selos.append((f"turno {c['turno']} de {c['turnos']}", ""))
+    if c["qtd"]:
+        selos.append((f"{c['feitas']} de {c['qtd']} feitas", ""))
+    acoes = (h_bt("Abrir caderno no TEC" if c["absorvido"] else "Abrir no QuestFlow", c["link"], forte=True)
+             + h_cmd(f"PY/qf-diario.py --slot {s['slot']}") + ("" if c["absorvido"] else h_cmd("/absorver-caderno")))
+    como = caderno_txt(c, s["slot"])[1]
+    return h_cat("Caderno do slot", [h_item(
+        f"{s['slot']}:caderno:{c['disc']}:{c['rom']}", "caderno",
+        f"{c['disc']} · Bloco {c['rom']}" + (f" — {c['tema']}" if c["tema"] else ""), f"{c['ini']}–{c['fim']} min",
+        selos=selos, acoes=acoes, detalhes=f"<p>{h_como(como[0].upper() + como[1:])}</p>",
+        feito="Diario" if c["feito"] else None)])
+
+
+def h_completar(s):
+    itens = []
+    for l in s["completar"]:
+        titulo, motivo = completar_txt(l)
+        if l["tipo"] == "fila":
+            selos = [(f"{l['n']} conceito{'s' if l['n'] > 1 else ''} vencido{'s' if l['n'] > 1 else ''}", "")]
+            if l["ilusao"]:
+                selos.append((f"{l['ilusao']} com ilusão de saber", "ruim"))
+            det = ("<ul class=\"txt\">" + "".join(f"<li>{escape(e)}</li>" for e in l["exemplos"]) + "</ul>"
+                   if l["exemplos"] else "")
+        else:
+            selos = [("nunca treinado", "")] + ([(f"{BANCA_ALVO} cobrou {l['fcc']}x", "")] if l.get("fcc") else [])
+            det = f"<p>{escape(motivo[0].upper() + motivo[1:])}.</p>"
+        aula = skill_do_item(None, l=l) == "/aula"
+        itens.append(h_item(
+            f"{s['slot']}:completar:{l['nota'].stem}:{titulo}", "completar", titulo, f"{l['ini']}–{l['fim']} min",
+            uri(l["nota"], l["heading"][2]), l["nota"].stem if varias_notas(s) else None, selos,
+            h_cmd(f"/aula {l['nota'].stem} › {titulo}", "/aula") if aula else "", det, feito="aula" if l["feito"] else None))
+    tem_slot = any(skill_do_item(None, l=l) == "/slot" for l in s["completar"])
+    return h_cat("Completar o slot", itens, f"/slot {s['slot']}" if tem_slot else None)
+
+
+def h_especiais(s):
+    """Meta Guruja e slots sem matéria (simulado, correção, fechamento, discursiva)."""
+    out = []
+    if s["guruja"]:
+        itens = []
+        for a in s["guruja"]:
+            acoes = "".join(h_bt(r, hr) for r, hr in (("Abrir caderno no TEC", a["link"]),
+                                                      ("Atividade e bizu no Guruja", a["atividade"])) if hr)
+            assuntos = "; ".join(a["assuntos"][:6]) + (" …" if len(a["assuntos"]) > 6 else "") if a["assuntos"] else ""
+            itens.append(h_item(f"{s['slot']}:guruja:{a['n']}", "guruja", titulo_guruja(a), f"{a['ideal']} min", acoes=acoes,
+                                detalhes=f'<p>{escape(GURUJA_COMO)}</p><p class="mudo">{escape(detalhe_guruja(a))}'
+                                + (f"<br>assuntos: {escape(assuntos)}" if assuntos else "") + "</p>"))
+        out.append(h_cat("Meta Guruja (primeiro)", itens))
+    acum, orc, por_cat = 0, s["min"] - MIN_REGISTRO, {}
+    for k, (cat, titulo, mi, como, onde) in enumerate(s["tarefas"]):
+        acum += mi
+        sobra = acum > orc and k > 0
+        por_cat.setdefault(cat, []).append(h_item(
+            f"{s['slot']}:{cat}:{titulo}", cat, titulo, f"{mi} min", acoes="".join(h_bt(r, hr) for r, hr in onde),
+            detalhes=f"<p>{h_como(como)}</p>", sobra=sobra, etiqueta="se sobrar tempo" if sobra else None))
+    out += [h_cat(ROTULO_CAT[cat], itens) for cat, itens in por_cat.items()]
+    if s["erros"]:
+        out.append('<ul class="txt">' + "".join(f"<li>{data_txt(d)} · {escape(m)} · {escape(t)} ({pct_txt(pc)})</li>"
+                                                for d, m, t, pc in s["erros"]) + "</ul>")
+    return "".join(out)
+
+
+def h_slot(s, aberto):
+    h = [f'<details class="slot" id="{escape(s["slot"])}"{" open" if aberto else ""}><summary>'
+         f'<span class="cod">{escape(s["slot"])}</span><div class="nome"><h2>{escape(s["rotulo"])}</h2>'
+         f'<span class="mudo">{s["min"]} min{" · " + escape(s["funcao"]) if s["funcao"] and not s["tarefas"] else ""}</span></div>'
+         '<span class="prog"></span></summary><div class="miolo">']
+    if s["aviso"]:
+        h.append(f'<p class="aviso">{escape(s["aviso"])}</p>')
+    if s["especial"] and not (s["tarefas"] and s["especial"].startswith("Sem recomendação")):
+        h.append(f'<p class="mudo">{escape(s["especial"])}</p>')
+    if s["troca"]:
+        h.append(f'<p class="mudo">nesta semana: {escape(s["troca"])}</p>')
+    h += [h_onde_parou(s), h_especiais(s)]
+    if s["caderno"]:
+        h.append(h_caderno(s))
+    sobras = []
+    for acao, itens in s["secoes"]:
+        cabem = [h_item_plano(s, acao, *it) for it in itens if it[2]["cabe"]]
+        sobras += [h_item_plano(s, acao, *it) for it in itens if not it[2]["cabe"]]
+        if cabem:
+            h.append(h_cat(ROTULO_ACAO[acao], cabem, {"questoes": f"/slot {s['slot']}", "revisar": "/revisao"}.get(acao)))
+    if s["completar"]:
+        h.append(h_completar(s))
+    if sobras:
+        h.append(f'<details class="rec sobras"><summary>Se sobrar tempo ({len(sobras)})</summary><ul>{"".join(sobras)}</ul></details>')
+    if s["secoes"]:
+        h.append(f'<div class="registro"><strong>Registro · {MIN_REGISTRO} min</strong> — anote cada erro: foi leitura, lacuna '
+                 f'ou exceção? O que sobrou vai para as Capturas.<div class="linha">{h_bt("Capturas", abrir("Questoes/Capturas"))}'
+                 f'{h_cmd("/triar-inbox")}</div></div>')
+    sobre = [x for x in (s["edital"], f"rodízio: {s['rodizio']}" if s["rodizio"] else None, s["ganho"],
+                         f"roteiro: {s['usado']} min de {s['orcamento']} + {MIN_REGISTRO} de registro"
+                         if s["secoes"] or s["caderno"] else None,
+                         f"fila: +{s['completar_resto']} headings com conceito vencido ou sem treino ficam para os próximos "
+                         "slots desta matéria" if s["completar_resto"] else None) if x]
+    if sobre or s["notas"]:
+        notas = "".join(h_bt(n.stem, uri(n)) for n in s["notas"])
+        h.append(h_rec("Notas e números do slot", (f'<div class="linha">{notas}</div>' if notas else "")
+                       + '<ul class="txt mudo">' + "".join(f"<li>{escape(x)}</li>" for x in sobre) + "</ul>", "fundo"))
+    h.append("</div></details>")
+    return "".join(h)
+
+
 def render_html(p):
-    dia = p["data"].isoformat()
-    h = [f'<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">'
+    cofre = quote(VAULT.name)
+    s1, _, s1_cmd = p["s1"].partition(" — no chat: ")
+    h = ['<!doctype html><html lang="pt-BR"><meta charset="utf-8">'
+         '<meta name="viewport" content="width=device-width,initial-scale=1">',
          f"<title>Plano do dia — {p['data'].strftime('%d/%m')}</title>",
-         f"<style>{CSS}</style>",
-         f"<h1>Plano do dia — {escape(p['dia'])}, {p['data'].strftime('%d/%m/%Y')}</h1>",
-         f'<div class="sub">semana {p["semana"]} do ciclo · fase {escape(p["fase"])}</div>',
-         f'<div class="s1">{escape(p["s1"])}</div>',
-         f'<div class="{"funcao" if p["fechamento_ok"] else "aviso"}">Fechamento: {escape(p["fechamento"])}</div>']
+         f"<style>{CSS}</style><script>{JS_TEMA}</script><body>",
+         f'<div class="topo"><div><h1>{escape(p["dia"].capitalize())}, {p["data"].strftime("%d/%m")}</h1>'
+         f'<span class="sub">Plano do dia · semana {p["semana"]} do ciclo · fase {escape(p["fase"])}</span></div>'
+         '<div class="linha">'
+         + h_bt("Revisão de ontem", f"obsidian://shell-commands/?vault={cofre}&execute=s1ontem01")
+         + h_bt("Leitura do dia", f"obsidian://shell-commands/?vault={cofre}&execute=leitura01")
+         + h_bt("Capturas", abrir("Questoes/Capturas")) + "</div></div>",
+         '<div class="barra"><div class="linha"><strong id="cont"></strong>'
+         + "".join(f'<a class="ir" href="#{escape(s["slot"])}" title="{escape(s["rotulo"])}"><b>{escape(s["slot"])}</b> <span></span></a>'
+                   for s in p["slots"])
+         + '<span class="sp"></span><button type="button" class="tog" id="b-todos">Abrir todos</button>'
+         '<button type="button" class="tog" id="b-feitos" aria-pressed="false">Ocultar feitos</button>'
+         '<button type="button" class="tog" id="b-tema" title="Trocar entre claro e escuro">Escuro</button></div>'
+         '<div class="trilho"><i></i></div></div>']
     if p.get("reta_final"):
         rf = p["reta_final"]
-        h.append(f'<div class="dica reta"><strong>Reta final ISS Santos · dia {rf["dia"]} de 14 · faltam '
-                 f'{rf["faltam"]} dias para a prova (18/10)</strong>Fase de hoje: {escape(rf["desc"])}. '
-                 f'O assunto da fase sobe ×{BOOST_FASE:g} dentro de cada slot; a grade continua mandando na matéria.</div>')
+        h.append(f'<div class="caixa"><strong>Reta final ISS Santos · dia {rf["dia"]} de 14 · faltam '
+                 f'{rf["faltam"]} dias para a prova (18/10)</strong><p class="mudo">Fase de hoje: {escape(rf["desc"])}. '
+                 f'O assunto da fase sobe ×{BOOST_FASE:g} dentro de cada slot; a grade continua mandando na matéria.</p></div>')
     if not p["tem_grade"]:
-        h.append('<div class="aviso">Tabela da Grade Semanal não encontrada.</div>')
+        h.append('<p class="aviso">Tabela da Grade Semanal não encontrada.</p>')
+    if not p["fechamento_ok"]:
+        h.append(f'<p class="aviso">Fechamento: {escape(p["fechamento"])}</p>')
     g = p.get("guruja")
     if g:
         extra = ""
         if g["sem_slot"]:
-            extra = ('<br><span class="aviso">Sem slot na janela (adie no Guruja ou troque um slot na agenda): '
-                     + escape("; ".join(f"{titulo_guruja(a)} ({a['ideal']} min)" for a in g["sem_slot"])) + "</span>")
-        h.append(f'<div class="dica guruja"><strong>Meta Guruja</strong>{escape(g["resumo"])} · '
-                 f'<a href="{abrir("Detalhes/SEFAZ RS/Meta Guruja")}">atualizar feitas e agenda</a>{extra}</div>')
-
-    tem_itens = any(s["secoes"] or s["tarefas"] or s["guruja"] for s in p["slots"])
-    if tem_itens:
-        s1 = f"obsidian://shell-commands/?vault={quote(VAULT.name)}&execute=s1ontem01"
-        h.append(
-            '<div class="barra"><strong id="cont"></strong><span class="sp"></span>'
-            f'<a class="chip" href="{s1}">S1 · revisão de ontem</a>'
-            f'<a class="chip" href="obsidian://shell-commands/?vault={quote(VAULT.name)}&execute=leitura01">Leitura do dia</a>'
-            f'<a class="chip" href="{abrir("Questoes/Capturas")}">Capturas</a>'
-            '<button id="b-feitos">Ocultar feitos</button></div>')
-
+            extra = ('<p class="aviso">Sem slot na janela (adie no Guruja ou troque um slot na agenda): '
+                     + escape("; ".join(f"{titulo_guruja(a)} ({a['ideal']} min)" for a in g["sem_slot"])) + "</p>")
+        h.append(f'<div class="caixa"><strong>Meta Guruja</strong> · {escape(g["resumo"])} · '
+                 f'<a href="{escape(abrir("Detalhes/SEFAZ RS/Meta Guruja"))}">atualizar feitas e agenda</a>{extra}</div>')
+    dentro = f"<p>{escape(dica_do_dia(p))}</p>"
     if p.get("lacunas"):
-        h.append(f'<div class="dica"><strong>Lacunas do QuestFlow · <a href="{abrir("Painel/Lacunas")}">painel</a></strong>'
-                 + "<br>".join(escape(l) for l in p["lacunas"]) + "</div>")
-    h.append(f'<div class="dica"><strong>Dica do dia</strong>{escape(dica_do_dia(p))}</div>')
-    for s in p["slots"]:
-        h.append(f'<div class="slot {s["cor"]}">')
-        h.append(f'<h2><span class="cod">{escape(s["slot"])} · {s["min"]} min ·</span> {escape(s["rotulo"])}'
-                 '<span class="prog"></span></h2>')
-        h.append(f'<div class="funcao">{escape(s["funcao"])}</div>')
-        if s["edital"]:
-            h.append(f'<div class="rodizio">{escape(s["edital"])}</div>')
-        if s["rodizio"]:
-            h.append(f'<div class="rodizio">rodízio: {escape(s["rodizio"])}</div>')
-        if s["ganho"]:
-            h.append(f'<div class="rodizio">{escape(s["ganho"])}</div>')
-        if s["notas"]:
-            links = " · ".join(f'<a href="{uri(n)}">{escape(n.stem)}</a>' for n in s["notas"])
-            h.append(f'<div class="notas">{links}</div>')
-        for a in s["agenda"]:
-            h.append(f'<div class="agenda{" velha" if a["velha"] else ""}">{escape(agenda_do_slot(s, a))}</div>')
-        if s["secoes"] or s["caderno"]:
-            h.append(f'<div class="roteiro">roteiro: {s["usado"]} min de {s["orcamento"]} '
-                     f"+ {MIN_REGISTRO} de registro</div>")
-        if s["aviso"]:
-            h.append(f'<div class="aviso">{escape(s["aviso"])}</div>')
-        if s["especial"]:
-            h.append(f"<p>{escape(s['especial'])}</p>")
-        if s["troca"]:
-            h.append(f'<div class="rodizio">nesta semana: {escape(s["troca"])}</div>')
-        if s["guruja"]:
-            h.append('<h3 class="guruja">Meta Guruja (primeiro)</h3><ul class="itens">')
-            for a in s["guruja"]:
-                chips = "".join(f'<a class="chip" href="{escape(hr)}">{escape(r)}</a>'
-                                for r, hr in (("Abrir caderno no TEC", a["link"]),
-                                              ("Atividade e bizu no Guruja", a["atividade"])) if hr)
-                assuntos = ("; ".join(a["assuntos"][:6]) + (" …" if len(a["assuntos"]) > 6 else "")) if a["assuntos"] else ""
-                h.append(
-                    f'<li class="item guruja" data-k="{escape(s["slot"] + ":guruja:" + str(a["n"]))}">'
-                    f'<label class="chk"><input type="checkbox"><span class="tempo">{a["ideal"]} min</span></label>'
-                    f'<div class="corpo"><span class="topico">{escape(titulo_guruja(a))}</span>'
-                    f'<span class="meta">{escape(detalhe_guruja(a))}</span>'
-                    + (f'<span class="razao">assuntos: {escape(assuntos)}</span>' if assuntos else "")
-                    + f'<span class="onde">{chips}</span>'
-                    f'<span class="como">{escape(GURUJA_COMO)}</span></div></li>')
-            h.append("</ul>")
-        if s["tarefas"]:
-            h.append('<ul class="itens">')
-            acum, orc = 0, s["min"] - MIN_REGISTRO
-            for k, (cat, titulo, mi, como, onde) in enumerate(s["tarefas"]):
-                acum += mi
-                sobra = "" if acum <= orc or k == 0 else " sobra"
-                chips = "".join(f'<a class="chip" href="{escape(hr)}">{escape(r)}</a>' for r, hr in onde)
-                h.append(
-                    f'<li class="item {cat}{sobra}" data-k="{escape(s["slot"] + ":" + cat + ":" + titulo)}">'
-                    f'<label class="chk"><input type="checkbox"><span class="tempo">{"se sobrar tempo" if sobra else f"{mi} min"}</span></label>'
-                    f'<div class="corpo"><span class="meta">{escape(ROTULO_CAT[cat])}</span>'
-                    f'<span class="topico">{escape(titulo)}</span>'
-                    f'<span class="onde">{chips}</span>'
-                    f'<span class="como">{escape(como)}</span></div></li>')
-            h.append("</ul>")
-        if s["erros"]:
-            h.append("<ul>" + "".join(
-                f"<li>{data_txt(d)} · {escape(m)} · {escape(t)} ({pct_txt(pc)})</li>"
-                for d, m, t, pc in s["erros"]) + "</ul>")
-        if s["caderno"]:
-            c = s["caderno"]
-            titulo, como = caderno_txt(c, s["slot"])
-            h.append('<h3 class="questoes">Caderno do slot (QuestFlow)</h3><ul class="itens">'
-                     f'<li class="item questoes{" auto" if c["feito"] else ""}" data-k="{escape(s["slot"] + ":caderno:" + c["disc"] + ":" + c["rom"])}">'
-                     f'<label class="chk"><input type="checkbox"><span class="tempo">{c["ini"]}–{c["fim"]} min'
-                     f'{"<br>✓ Diario" if c["feito"] else ""}</span></label>'
-                     f'<div class="corpo"><span class="topico">{escape(titulo.split(": ", 1)[1])}</span>'
-                     f'<span class="onde"><a class="chip" href="{escape(c["link"])}">'
-                     f'{"Abrir caderno no TEC" if c["absorvido"] else "Abrir no QuestFlow"}</a></span>'
-                     f'<span class="como">{escape(como)}</span></div></li></ul>')
-        for acao, itens in s["secoes"]:
-            h.append(f'<h3 class="{acao}">{ROTULO_ACAO[acao]}</h3>')
-            if not itens:
-                h.append('<div class="vazio">nada nesta categoria</div>')
-                continue
-            h.append('<ul class="itens">')
-            for u, razoes, extra in itens:
-                nota = (f'<span class="nota">{escape(u.nota_exibida().stem)}</span>'
-                        if varias_notas(s) else "")
-                href = uri(u.heading[0], u.heading[3]) if u.heading else uri(u.nota)
-                alvo = seta(u)
-                alvo_html = f' <span class="alvo">→ {escape(alvo)}</span>' if alvo else ""
-                sk = skill_do_item(acao, u)
-                alvo_html += f' <span class="alvo">· {escape(sk)}</span>' if sk else ""
-                chips = "".join(
-                    f'<a class="chip" href="{escape(hr)}">{escape(r)}</a>' if hr
-                    else f'<span class="txt">{escape(r)}</span>'
-                    for r, hr in extra["onde"])
-                chave_item = escape(f"{s['slot']}:{u.topico}")
-                h.append(
-                    f'<li class="item {acao}{"" if extra["cabe"] else " sobra"}{" auto" if extra.get("feito") else ""}"'
-                    f' data-k="{chave_item}">'
-                    f'<label class="chk"><input type="checkbox"><span class="tempo">{escape(faixa(extra))}'
-                    f'{"<br>✓ " + escape(extra["feito"]) if extra.get("feito") else ""}</span></label>'
-                    f'<div class="corpo">{nota}<a class="topico" href="{href}">{escape(u.topico)}</a>{alvo_html}'
-                    f'<span class="meta">{escape(meta_item(u))}</span>'
-                    f'<span class="razao">{escape(" · ".join(razoes))}</span>'
-                    f'<span class="onde">{chips}</span>'
-                    + (f'<span class="agenda{" velha" if extra["agenda"]["velha"] else ""}">'
-                       f'{escape(rotulo_agenda(extra["agenda"]))}</span>' if extra.get("agenda") else "")
-                    + f'<span class="como">{escape(extra["como"])}</span></div></li>')
-            h.append("</ul>")
-        if s["completar"]:
-            h.append(f'<h3 class="revisar">Completar o slot · /slot {escape(s["slot"])}</h3><ul class="itens">')
-            for l in s["completar"]:
-                titulo, motivo = completar_txt(l)
-                nota = f'<span class="nota">{escape(l["nota"].stem)}</span>' if varias_notas(s) else ""
-                h.append(
-                    f'<li class="item revisar{" auto" if l["feito"] else ""}" '
-                    f'data-k="{escape(s["slot"] + ":completar:" + l["nota"].stem + ":" + titulo)}">'
-                    f'<label class="chk"><input type="checkbox"><span class="tempo">{l["ini"]}–{l["fim"]} min'
-                    f'{"<br>✓ aula" if l["feito"] else ""}</span></label>'
-                    f'<div class="corpo">{nota}<a class="topico" href="{uri(l["nota"], l["heading"][2])}">'
-                    f'{escape(titulo)}</a> <span class="alvo">· {escape(skill_do_item(None, l=l))}</span>'
-                    f'<span class="razao">{escape(motivo)}</span></div></li>')
-            h.append("</ul>")
-            if s["completar_resto"]:
-                h.append(f'<div class="vazio">+{s["completar_resto"]} heading(s) com conceito vencido ou sem treino '
-                         "ficam para o próximo slot desta matéria</div>")
-        if s["secoes"]:
-            h.append(f'<div class="registro">{escape(REGISTRO)}</div>')
-        h.append("</div>")
+        linhas = []
+        for l in p["lacunas"]:
+            nome, sep, numeros = l.partition(" · lacuna ")
+            linhas.append(f"<li><strong>{escape(nome)}</strong>"
+                          + (f'<br><span class="mudo">lacuna {escape(numeros)}</span>' if sep else "") + "</li>")
+        dentro += (f'<p><a href="{escape(abrir("Painel/Lacunas"))}">Lacunas do QuestFlow</a></p>'
+                   f'<ul class="txt">{"".join(linhas)}</ul>')
+    if p["fechamento_ok"]:
+        dentro += f'<p class="mudo">{escape(p["fechamento"])}</p>'
+    n = len(p.get("lacunas") or [])
+    h.append('<div class="caixa"><div class="linha">' + f"<span>{escape(s1)}</span>"
+             + (h_cmd(s1_cmd.split(" ")[0]) if s1_cmd.startswith("/") else "") + "</div>"
+             + h_rec("Contexto do dia" + (f" · {n} lacuna{'s' if n > 1 else ''} do QuestFlow" if n else ""), dentro) + "</div>")
+    h += [h_slot(s, k == 0) for k, s in enumerate(p["slots"])]
+    fim = ""
     if p["fora"]:
-        h.append('<div class="registro"><strong>Fora do plano hoje</strong> (questões que não marcam nenhum item): '
-                 + escape("; ".join(f"{m} › {t} ({o})" for m, t, o in p["fora"])) + "</div>")
-    h.append('<div class="rodape">gerado por PY/plano-dia.py com o estado atual do vault · '
-             + ("tópicos congelados desde a 1ª geração de hoje (--refazer escolhe de novo)" if p["congelado"]
-                else "tópicos escolhidos agora e congelados para o resto do dia")
-             + ' · ✓ = TEC ou /aula no heading hoje · critérios em Painel/Plano do dia.md · '
-             'tempos são estimativas (MIN_ACAO)</div>')
-    if tem_itens:
-        h.append(f"<script>{JS.replace('__DIA__', dia)}</script>")
+        fim += h_rec(f"Feito hoje fora do plano ({len(p['fora'])})",
+                     '<p class="mudo">Questões que não marcam nenhum item.</p><ul class="txt">'
+                     + "".join(f"<li>{escape(m)} › {escape(t)} ({escape(o)})</li>" for m, t, o in p["fora"]) + "</ul>")
+    fim += h_rec("Sobre este plano", '<p class="mudo">Gerado por PY/plano-dia.py com o estado atual do cofre. '
+                 + ("Tópicos congelados desde a 1ª geração de hoje (--refazer escolhe de novo)." if p["congelado"]
+                    else "Tópicos escolhidos agora e congelados para o resto do dia.")
+                 + ' ✓ = TEC ou /aula no heading hoje. Tempos são estimativas (MIN_ACAO). Critérios em '
+                 f'<a href="{escape(abrir("Painel/Plano do dia"))}">Painel/Plano do dia</a>.</p>')
+    h.append(f'<div class="fim">{fim}</div><script>{JS.replace("__DIA__", p["data"].isoformat())}</script></body></html>')
     return "\n".join(h)
 
 

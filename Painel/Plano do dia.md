@@ -140,7 +140,7 @@ Cada item traz o tópico (nome do checklist VINTEUM), `→` o heading da nota on
 
 | No plano | O que aparece |
 | --- | --- |
-| Item cujo heading (ou um sub-heading dele) a [[Agenda]] cita num `[[Nota#Heading]]` | Linha amarela **onde parou**, com o "Próxima sessão" daquela seção e a data do Desempenho |
+| Item cujo heading (ou um sub-heading dele) a [[Agenda]] cita num `[[Nota#Heading]]` | Na página, o bloco recolhido **Onde parou** do slot; em `--texto` e `--nota`, a linha **onde parou**, com o "Próxima sessão" daquela seção e a data do Desempenho |
 | Seção da Agenda que toca outro tópico do slot (ou a nota inteira, se a seção não tem heading: casa pelo título) | A mesma linha no **topo do slot**, no máximo 2 (as mais recentes), com `→ /aula <heading>` |
 | Seção com mais de 14 dias ou sem data | A linha leva **"confira"** e fica apagada: a fila pode ter mudado |
 | Fazer questões | `/slot Sx` no chat (ou o caderno do TEC) |
@@ -179,7 +179,17 @@ O slot fecha com **5 min de registro**: anotar o que foi erro de leitura, de lac
 
 **Slots sem matéria também têm checklist.** Simulado, correção, fechamento e discursiva viram tarefas com cor própria (roxo simulado, vermelho correção, verde-água fechamento, laranja discursiva), tempo e o "como". Na correção, os erros dos últimos 7 dias são agrupados por matéria e o que passa dos 60 min vira *se sobrar tempo*. Os modelos ficam em `TAREFAS_ESPECIAIS` no topo do script. Todo dia tem também uma **Dica do dia** no topo da página.
 
-A página HTML tem **checklist do dia**: cada item tem um checkbox, com progresso por slot e no topo, e **Ocultar feitos** limpa a tela conforme você avança. O estado fica no navegador (por dia). Os chips *S1 · revisão de ontem* e *Capturas* ficam na barra fixa.
+A página HTML tem **checklist do dia**: cada item tem um checkbox, com progresso por slot e no topo, e **Ocultar feitos** limpa a tela conforme você avança. O estado fica no navegador (por dia).
+
+**Layout da página (desde 17/12/2026).** Só o essencial fica à vista; o resto abre com um clique:
+
+- **Um slot por vez:** abre só o primeiro com item por fazer. Os botões S2 a S5 da barra fixa levam aos outros; *Abrir todos* mostra o dia inteiro.
+- **Card da tarefa:** título (link para o heading), tempo, um motivo curto (*nunca testado*, *errou 16/12*, *9 dias sem ver*), botão do TEC. O "como", o motivo completo, o peso e o material ficam em *detalhes*.
+- **Onde parou:** um bloco só por slot, recolhido, com o texto da [[Agenda]] uma frase por linha, com os negritos e links dela.
+- **Se sobrar tempo** e **Notas e números do slot** (ganho potencial, roteiro, tamanho da fila): recolhidos no fim do slot. As lacunas do QuestFlow ficam em *Contexto do dia*.
+- **Comandos** (`/slot S2`, `/revisao`, `/aula …`) são botões azuis que copiam o texto. *filtro do TEC* copia o nome do assunto para colar no filtro.
+- **Cor da borda:** laranja = caderno do QuestFlow ou simulado; petróleo = questões; âmbar = revisar; roxo-cinza = ler; oliva = completar o slot.
+- **Claro/Escuro:** segue o sistema até você clicar no botão; depois fica o que você escolheu.
 
 ## Reta final do ISS Santos, bizu do Guruja e flashcards (05/10/2026)
 
