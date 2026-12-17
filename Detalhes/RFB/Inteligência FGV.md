@@ -357,6 +357,28 @@ O que isso diz para o treino:
 | Defesa e segurança (18) | órgãos 55,56% | finalidade e rol 16,67%; guardas e viária 11,11% cada |
 | Poder constituinte (10) | originário e derivado 50% cada | |
 
+96. **Direito Tributário: onde a FGV concentra questões, por tema (2023 a 2025).** Percentuais do Passo Estratégico RFB, sobre 400 questões; servem para priorizar, não são dado oficial da banca. Pontos em [[P2 - Direito Tributário]].
+
+| Tema (% da matéria) | O que mais cai | Em seguida |
+| --- | --- | --- |
+| Conceito e espécies (12,70%) | **taxas 33,26%** | classificação doutrinária 17,80%; contribuições especiais 15,57%; conceito 11,12% |
+| Responsabilidade (9,18%) | sucessão empresarial 27,28% | terceiro em atuação regular 18,18%; *causa mortis* e atuação irregular 13,64% cada |
+| Extinção (7,14%) | decadência e prescrição 35,18% | pagamento 29,41%; compensação 8,82% |
+| Administração Tributária (6,88%) e garantias (3,57%) | dívida ativa 23,68% | falência e recuperação, e fiscalização, 18,42% cada |
+| Impostos municipais (6,63%) | **IPTU 48,97%** | ITBI 34,02%; ISS 17,01% |
+| Impostos estaduais (6,27%) | **ICMS 80%** | ITCMD 12%; IPVA 8% |
+| Princípios (5,61%) | legalidade 24,17%; anterioridade 24,02% | noventena 16,93%; uniformidade 8,14%; irretroatividade 8,11% |
+| Competência (5,10%) e impostos federais (2,55%) | divisão da competência 41,46% | classificações 14,63%; IPI 12,20% |
+| Suspensão (5,09%) e exclusão (4,58%) | isenção 26,09% | parcelamento 21,74%; moratória 17,39%; anistia 13,04% |
+| Obrigação, sem responsabilidade (4,60%) | domicílio e sujeição ativa e passiva 33,33% cada | capacidade 22,22% |
+| Imunidades (4,59%) | recíproca 27,27% | alínea "c" 20,18%; características 15,63%; cultural 13,63% |
+| Legislação (3,06%) | **disposições gerais 50,54%** | vigência e aplicação 32,51%; interpretação 16,95% |
+| Lançamento (2,55%) | conceito 35,71% | legislação aplicável 28,57%; alteração 21,43% |
+| Repartição (2,55%) | IR 33,34% | ITR e ICMS 22,13% cada; IPI 12,15% |
+| Simples Nacional (2,07%) | tributos incluídos 31,17% | CF 24,21%; exclusão 17,54% |
+
+Os percentuais de tema vêm de cada PDF e não somam 100%. No quadro geral do PDF 1 (p. 3), que agrupa de outro jeito, o Crédito Tributário tem 23,47%, a Obrigação 13,78% e as Limitações 10,20%. Crimes tributários quase não aparecem: 1 questão em 7 anos (PDF 16, p. 3). A amostra da Reforma (65 questões, 2023 a 2026) mistura bancas e não mede a FGV.
+
 ## 5. Discursivas (tarde)
 
 Duas questões em itens curtos, cada item pedindo "Justifique":

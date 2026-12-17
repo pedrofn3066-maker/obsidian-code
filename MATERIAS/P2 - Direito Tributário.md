@@ -12,6 +12,8 @@ peso_rs: 3
 prioridade_rs: crítico
 prova_rs: II
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Direito Tributário
@@ -221,6 +223,9 @@ O art. 145 diz que a União, os Estados, o DF e os Municípios <mark style="back
 > - [[P2 - Direito Tributário#Espécies de Tributos;]]: onde o imposto (art. 16) é detalhado como tributo não vinculado.
 > - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o art. 167, IV (não afetação) e a CIDE (art. 159, III).
 > - [[P2 - Direito Tributário#Sujeito Passivo]]: contribuinte de direito × de fato.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 2)
+> - FGV, Câmara Municipal de São Paulo 2024 → multa de trânsito **não** é tributo (é sanção); IPVA e IPTU são diretos; ICMS e ISS, embutidos no preço, são indiretos: F, V, V (gab. D, p. 4).
 
 ## Natureza Jurídica dos Tributos;   
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-14
@@ -758,6 +763,8 @@ A assembleia geral <mark style="background:#fff88f">fixa</mark> a contribuição
 
 **Corporativas (art. 149):** conselhos profissionais (CREA, CRC, CRM) têm anuidade com natureza <mark>tributária</mark>; a **OAB** é exceção — <mark>não é tributária</mark> (Tema 1.054/RE 1.182.189). ⚠️ **Tema 732:** é inconstitucional o conselho <mark>suspender o exercício profissional</mark> por inadimplência de anuidade (sanção política). A contribuição sindical tem natureza tributária (MS 28.465), mas a Lei 13.467/2017 (reforma trabalhista) acabou com a compulsoriedade. *(Resumo Conceito de Tributo, p. 97–100)*
 
+**Valor da anuidade — Tema 540 do STF:** a lei não pode deixar o conselho fixar ou aumentar a anuidade <mark style="background:#fff88f">sem parâmetro legal</mark>, nem atualizá-la acima dos índices da lei. Se a lei dá o **teto**, a diretoria pode fixar o valor dentro dele: foi o caso da RFB 2023, com limite de R$ 500. *(Passo Estratégico, PDF 2, p. 6; conferir no STF)*
+
 > [!quote]- Texto literal: Tema 732, tese (Resumo Conceito de Tributo, p. 98)
 > É inconstitucional a suspensão realizada por conselho de fiscalização profissional do exercício laboral de seus inscritos por inadimplência de anuidades, pois a medida consiste em sanção política em matéria tributária.
 
@@ -945,6 +952,8 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 
 **Capacidade contributiva × progressividade:** a progressividade só era admitida para impostos pessoais; os reais exigiam norma constitucional (Súm. 656 — ITBI; Súm. 668 — IPTU pré-EC 29). Com a EC 132 (art. 155, §1º, VI), o ITCMD passou a ser <mark>progressivo</mark> (RE 562.045). O IPVA pode ser diferenciado (EC 42). ⚠️ fiscal × extrafiscal (a extrafiscal é a do art. 182, §4º). *(Resumo Princípios Tributários, p. 17–23)*
 
+**Impostos reais também — RE 423.768 do STF:** depois da EC 29/2000, o STF aceitou o IPTU progressivo: a capacidade contributiva <mark style="background:#fff88f">alcança também os impostos reais</mark>, e se presume que o dono de imóvel mais caro pode contribuir mais. *(Passo Estratégico, PDF 19, p. 15; conferir no STF)*
+
 > [!quote]- Texto literal: Súmulas STF 656 e 668 (Resumo Princípios Tributários, p. 18)
 > Súmula 656/STF: É inconstitucional a lei que estabelece alíquotas progressivas para o imposto de transmissão inter vivos de bens imóveis — ITBI — com base no valor venal do imóvel.
 > Súmula 668/STF: É inconstitucional a lei municipal que tenha estabelecido, antes da Emenda Constitucional 29/2000, alíquotas progressivas para o IPTU, salvo se destinada a assegurar o cumprimento da função social da propriedade urbana.
@@ -983,6 +992,8 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 > § 1º-A O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea "b" do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel.
 
 **Assistencial (art. 150, VI, "c"):** só <mark>entidades sindicais dos trabalhadores</mark>; imóvel alugado a terceiros imune se a renda vai às finalidades (SV 52); a <mark>lei ordinária</mark> regula a constituição e o funcionamento da entidade, e a <mark>LC</mark>, os limites da imunidade (ADI-MC 1.802) *(PDF 4, p. 33)*; ⚠️ **Tema 342:** a imunidade vale para o <mark>contribuinte de direito</mark> (não o de fato); **Tema 328** (IOF inclusive aplicações); **Tema 693** (imóvel vago/ocioso não perde a imunidade). A **EC 133/2024** (art. 4º) estendeu aos partidos a remissão de <mark>sanções tributárias, exceto as previdenciárias</mark>. *(Resumo Imunidades Tributárias, p. 34–44)*
+
+**Contribuinte de direito × de fato — RE 608.872 do STF:** a imunidade subjetiva só protege quem é <mark style="background:#fff88f">contribuinte de direito</mark>. Quem apenas suporta o custo no preço (contribuinte de fato) não a aproveita, e a repercussão econômica é irrelevante. No caso da RFB 2023, o hospital imune arca com o IOF do cartão no exterior. *(Passo Estratégico, PDF 5, p. 5 e 6; conferir no STF)*
 
 > [!quote]- Texto literal: Súmula Vinculante 52 (Resumo Imunidades Tributárias, p. 37)
 > Ainda quando alugado a terceiros, permanece imune ao IPTU o imóvel pertencente a qualquer das entidades referidas pelo art. 150, VI, "c", da Constituição Federal, desde que o valor dos aluguéis seja aplicado nas atividades para as quais tais entidades foram constituídas.
@@ -1058,6 +1069,9 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 > - [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]: os temas de imunidade já compilados.
 > - [[ERRO DIREITO TRIBUTÁRIO#27/09]]: errou em 27/09 a imunidade religiosa (alcance do §4º às finalidades essenciais).
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 4)
+> - FGV, Pref. Belo Horizonte 2024 → igreja **locatária** de sala para o escritório administrativo: não incide IPTU (art. 156, § 1º-A), porque o uso atende às finalidades essenciais; a errada C estende a regra a **qualquer** entidade imune locatária (gab. D, p. 4).
+
 #### Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)
 
 O CTN (1966) permitia ao Executivo alterar **alíquotas e bases de cálculo** do II, IE e IOF. A CF/88 restringiu: o Executivo altera **apenas as alíquotas**, nos limites da lei (art. 153, §1º). ⚠️ A CF **não excepcionou a base de cálculo** do princípio da legalidade (II, IE, IPI, IOF). Art. 97, II: a atualização monetária da base de cálculo **não** é majoração de tributo.
@@ -1104,6 +1118,9 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > **O padrão:** o ITCMD é o imposto do cenário e a banca quer saber se ele escapa de alguma das duas anterioridades. (padrão de 1 prova, não confirmado)
 > **A armadilha:** (D) "o ITCMD figura no rol de exceções constitucionais à anterioridade nonagesimal e à anterioridade de exercício"; (E) só a anterioridade anual seria violada.
 > **Como resolver:** as duas colunas da tabela trazem as exceções; imposto fora delas (como o ITCMD) segue a anterioridade de exercício e a nonagesimal, cumulativamente.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 3)
+> - FGV, Câmara Municipal de São Paulo 2024 → lei de 20/11 muda a base de ITCMD, IPVA e ICMS: em 1º de janeiro só vale a do **IPVA**, cuja base de cálculo fica fora da noventena (gab. A, p. 11).
 
 ### Prazo de recolhimento, MP e empréstimo compulsório
 
@@ -1727,6 +1744,9 @@ tec resumo:
 > - [[2026-09-17 Direito Tributário]]: errou em 17/09 nos arts. 144/106.
 > - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: o art. 104 e a anterioridade.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 8)
+> - FGV, Pref. Cuiabá, Auditor (sem ano no PDF) → pede a incorreta: dizer que a lei **expressamente interpretativa** não alcança fato passado; ela alcança, sem aplicar penalidade (art. 106, I) (gab. A, p. 8).
+
 ### Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);
 - [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-14
 Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?indice=1&materia=589).
@@ -2142,6 +2162,9 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 > **Como cobrou:** rol/lista fechada — a certa diz: "II e III, apenas."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q27]]
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 9)
+> - FGV, SEFAZ-PR 2025 (Auditor) → contrato que passa o ISS ao tomador **não se opõe ao Fisco** (art. 123): o prestador continua contribuinte; não nasce solidariedade nem substituição (gab. E, p. 10).
+
 
 #### Domicílio tributário (art. 127)
 
@@ -2374,6 +2397,12 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > **A armadilha:** 'responderá integralmente por ter adquirido o fundo de comércio' (regra do caput) e 'subsidiariamente' (inciso II).
 > **Como resolver:** Alienação judicial na falência afasta a sucessão (art. 133, § 1º, I), salvo adquirente sócio, parente ou agente do falido (§ 2º).
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 10)
+> - FGV, RFB 2023 → filial comprada em alienação judicial na falência: não há sucessão (art. 133, § 1º); o dinheiro fica em depósito por **1 ano** (a errada diz 2) e só paga crédito extraconcursal ou que prefira ao tributário (art. 133, § 3º) (gab. D, p. 6).
+> - FGV, Pref. Belo Horizonte 2024 → o alienante abre nova atividade, em **outro ramo**, 5 meses depois: ele responde primeiro e o adquirente só **subsidiariamente** (art. 133, II) (gab. B, p. 7).
+> - FGV, Pref. São José dos Campos 2024 → inventariante e IPTU do espólio: solidário pelas dívidas de 2019 a 2021 e, por 2022 e 2023, só pelo quinhão (arts. 134, IV, e 131, II) (gab. A, p. 4). ⚠️ Questão frágil: o enunciado chama o inventariante de José e as alternativas, de André; o comentário o trata como inventariante de 2019 a 2021, mas o óbito foi em fevereiro de 2022. Guarde os artigos, não o recorte de anos.
+> - FGV, Pref. São José dos Campos 2024 → lei **estadual** que torna o advogado solidário pela infração do cliente invade a competência da **lei complementar** federal (CF, art. 146, III) (gab. C, p. 12).
+
 ### Sucessão empresarial, denúncia espontânea e responsabilidade do sócio
 
 > *(Resumo Responsabilidade Tributária, p. 5–59)*
@@ -2390,6 +2419,8 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 
 **Responsabilidade do sócio (art. 135):** **Temas 962/981** (sócio que saiu antes da dissolução irregular não responde; quem administrava na data da dissolução responde); **Tema 444** (prazo de 5 anos para redirecionamento, da citação da PJ ou do ato inequívoco); **Tema 13/STF** (Lei 8.620/93 inconstitucional) e **Tema 103/STJ** (ônus da prova do sócio quando o nome consta da CDA). ⚠️ art. 134: a letra diz "solidária" mas é <mark>subsidiária</mark> (benefício de ordem). *(Resumo Responsabilidade Tributária, p. 38–44)*
 
+**Substituição tributária progressiva (para a frente) — RE 213.396 do STF:** o fato gerador não é antecipado; o que se <mark style="background:#fff88f">antecipa é o pagamento</mark>, feito pelo responsável que a lei define. Se o fato gerador presumido não ocorrer, a restituição é imediata e preferencial (CF, art. 150, § 7º). *(Passo Estratégico, PDF 21, p. 14; conferir no STF)*
+
 **Denúncia espontânea (art. 138, redação LC 236/2026):** exclui a responsabilidade <mark>inclusive quanto à multa de mora</mark> (incorporou o REsp 774.058); deve ser feita <mark>antes de qualquer procedimento fiscalizatório</mark> (não basta antes da notificação), <mark style="background:rgba(255,0,0,0.25)">acompanhada do pagamento do tributo e juros</mark>. ⚠️ **Tema 101:** <mark>parcelamento ≠ pagamento</mark> (não gera denúncia); a denúncia <mark>não alcança obrigações acessórias</mark>. Aplica-se, em regra, aos tributos por <mark>homologação</mark>. *(Resumo Responsabilidade Tributária, p. 55–57)*
 
 > [!quote]- Texto literal: CTN, art. 138 (redação LC 236/2026) (Resumo Responsabilidade Tributária, p. 55) · conferido no Planalto (07/12/2026)
@@ -2400,6 +2431,9 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Sujeito Passivo]]: a solidariedade (arts. 124/125) e o art. 129.
 > - [[P2 - Direito Tributário#Anistia (arts. 180 a 182)]] e [[P2 - Direito Tributário#Outras modalidades (arts. 156, 170 a 172)]]: anistia × remissão.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 10)
+> - FGV, Pref. São José dos Campos 2024 → empresa que some do domicílio fiscal sem avisar: presume-se a dissolução irregular e a execução pode ir ao sócio-gerente (Súmula 435 do STJ); o mero inadimplemento não basta (Súmula 430) (gab. C, p. 10).
 
 
 # Bloco C:   
@@ -3024,6 +3058,8 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 **Novas causas extintivas (art. 156, XII e XIII):** a <mark>sentença arbitral favorável transitada em julgado</mark> e o <mark>cumprimento do acordo de mediação</mark>. ⚠️ a mera instituição da arbitragem/mediação só <mark>suspende</mark> (art. 151, VII/IX); a extinção depende da sentença ou do cumprimento. A transação, a mediação e a arbitragem <mark>não caracterizam renúncia de receita</mark> (art. 171-C — LRF, art. 14). *(Resumo Extinção, p. 3, 77–81)*
 
+**Parcelar não revive crédito prescrito — AgInt no AREsp 1.156.016/SE do STJ:** o parcelamento pedido depois do prazo <mark style="background:#fff88f">não restabelece a exigibilidade</mark>. Não se interrompe prescrição já consumada, e ela não admite renúncia, porque extingue o próprio crédito (art. 156, V). *(Passo Estratégico, PDF 12, p. 7; conferir no STJ)*
+
 > [!quote]- Texto literal: CTN, arts. 171-A a 171-C (Planalto, vigente)
 > Art. 171-A. Lei especial autorizará a arbitragem especial tributária e aduaneira, com vistas a promover a solução de controvérsias e a resolução do contencioso tributário e aduaneiro administrativo e judicial.
 >
@@ -3542,6 +3578,9 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > - **FGV 2024, Caraguatatuba (p. 15):** só a III é certa (gab. C): isenção não é limitação constitucional (I) e não dispensa as obrigações acessórias (II; art. 175, parágrafo único).
 > - **FGV 2024, CM Fortaleza (p. 15):** moratória (suspensão), anistia (exclusão de infrações anteriores), remissão (extinção do tributo lançado) e isenção (exclusão) → gab. A → [[#Outras modalidades (arts. 156, 170 a 172)]].
 > - **Outras bancas e inéditas (p. 11 e 26–37):** CEV-UECE 2025, CESPE 2019 MP-CE, CESPE 2021 SEFAZ-SE, CESPE 2024 PC-PE e VUNESP 2023 TCM-SP (isenção e anistia excluem); CESPE 2023, Câmara (não incidência por opção do ente, como o IGF, gab. B); CESPE 2025, TJ-PE (anistia exige lei); FURB 2025 (isenção sob legalidade, para fatos geradores posteriores, por prazo certo ou não, gab. B); CONSULPLAN 2025 (a III é falsa por omitir "salvo disposição de lei em contrário", gab. D); FCC 2024, PGE-GO (anistia se interpreta literalmente, art. 111, gab. B); FCC 2024, Jaboatão (impugnação e parcelamento suspendem; liminar negada não suspende, gab. E); inéditas sobre isenção por contrato (falso), despacho e região (verdadeiros) e conluio (gab. D). A FCC 2026 da SEFAZ-SP (p. 28) é a FCC 2025 · SEFAZ-SP Q5 (Específicos), já na nota em [[#Anistia (arts. 180 a 182)]].
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 13)
+> - FGV, Pref. São José dos Campos 2024 → empresa que banca projeto cultural abate até 20% do ISS do mês: é **benefício fiscal**, não isenção, remissão, anistia nem moratória (gab. C, p. 6).
 
 #### Isenção (arts. 175 a 179)
 
@@ -4747,6 +4786,9 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 > - [[ERRO DIREITO TRIBUTÁRIO#27/09]]: errou em 27/09 duas questões deste heading: FGV/TCE-PA (art. 167, IV) e CEBRASPE/TCE-PR (art. 158, § 2º, art. 160 e a DRU).
 > - [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]]: o § 2º do art. 158 (IBS: 80/10/5/5) e o art. 159, II, com texto literal.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 7)
+> - FGV, Pref. São José dos Campos 2024 → IPI-exportação: a União entrega 10% aos Estados e DF (art. 159, II), e os Estados passam 25% disso aos Municípios (art. 159, § 3º): **2,5%** do arrecadado (gab. C, p. 10).
+
 
 ### Repartição: IRRF, ICMS (EC 108/2020), FPM e não repartidos
 
@@ -5296,6 +5338,9 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Municipal de Santos#Taxas (Lei nº 3.750/1971, arts. 91 a 162)]]: na taxa de licença de localização e funcionamento de Santos o MEI do SIMEI é isento (§8º): é o "custo zero" do art. 4º, §3º visto pelo lado municipal.
 > - [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]]: neste mesmo heading, a opção em início de atividade usa o Portal da Redesim (Res. CGSN 140, art. 6º, §5º); a Redesim é a rede cujo comitê gestor é o CGSIM (art. 2º, III), e o art. 8º da LC descreve o processo integrado de registro.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
+> - FGV, Câmara dos Deputados 2023 → art. 10: o órgão não pode exigir prova de regularidade de prepostos nem contrato do imóvel (salvo para comprovar o endereço); a I erra ao incluir os casos de **autorização prévia**, que são a exceção (gab. E, p. 4).
 
 ### Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)
 - [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-09-22
@@ -6205,6 +6250,10 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > **A armadilha:** Pares com uma exceção do art. 13, § 1º (IPI e PIS na importação, IR sobre ganho de capital, contribuição do trabalhador).
 > **Como resolver:** Procure em cada par a exceção do § 1º; o par certo não tem nenhuma.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
+> - FGV, Fiscal de Rendas do Rio 2023 → retenção de ISS (art. 21, § 4º): alíquota efetiva do mês anterior; com ISS em **valor fixo mensal**, não cabe retenção; alíquota informada a menor não exime o prestador: V, F, V (gab. C, p. 11).
+> - FGV, Fiscal de Rendas do Rio 2023 → única situação que **não** veda o Simples: transporte intermunicipal de passageiros por via **fluvial** (art. 17, VI) (gab. B, p. 16).
+
 ### Simples: retenção previdenciária e apuração do limite (LC 214/2025)
 
 > *(Resumo LC 123/2006 — Simples Nacional, p. 9–10, 45, 67)*
@@ -6668,6 +6717,56 @@ Quadro: dupla visita (art. 55, §1º e §6º)
 > 5. Vedado: exercer atividade vedada às ME/EPP.
 >
 > **O erro clássico:** trocar o regime de apuração (lucro presumido, cumulativo) ou dizer que "ao menos uma" sócia optante basta (VUNESP Pref SP 2023, marcada C; correta A).
+
+### Do Investidor-Anjo (arts. 61-A a 61-D da LC nº 123/2006)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que é** *(art. 61-A, caput e § 2º)*: pessoa física, pessoa jurídica ou fundo de investimento que põe dinheiro em ME ou EPP. O aporte <mark style="background:#fff88f">não integra o capital social</mark> e **não conta como receita** no enquadramento (§ 5º). Também não impede o Simples (art. 61-B).
+- **Não é sócio** *(§ 4º, I)*: sem gerência e sem voto; o contrato pode prever participação nas deliberações <mark style="background:#fff88f">em caráter estritamente consultivo</mark>.
+- **Não responde por dívida** *(§ 4º, II)*: nem em recuperação judicial, nem por desconsideração da personalidade jurídica (o art. 50 do Código Civil não se aplica a ele).
+- **O que pode exigir** *(§ 4º, IV e V)*: contas justificadas; todo ano, inventário, balanço patrimonial e de resultado; e exame de livros, documentos e caixa a qualquer momento, salvo época fixada em contrato.
+- **Saída** *(§§ 7º a 9º)*: resgate após no mínimo **2 anos**; transferência a terceiro alheio à sociedade depende do consentimento dos sócios, salvo cláusula expressa em contrário.
+- **Venda da empresa** *(art. 61-C)*: preferência na compra e direito de venda conjunta, nas mesmas condições dos sócios.
+
+| Prazo ou limite | Regra | Troca da banca |
+| --- | --- | --- |
+| Vigência do contrato (§ 1º) | até <mark style="background:#fff88f">7 anos</mark> | — |
+| Remuneração (§ 4º, III) | **máximo** de <mark style="background:#fff88f">7 anos</mark>, sem mínimo | "mínimo de 2 e máximo de 10 anos" |
+| Resgate (§ 7º) | **mínimo** de <mark style="background:#fff88f">2 anos</mark>; o contrato só pode **aumentar** | "5 anos, salvo prazo inferior no contrato" |
+| Valor dos haveres (§ 7º) | até o valor investido, corrigido por índice do contrato; forma do art. 1.031 do Código Civil | "30 dias da liquidação" |
+
+> [!quote]- Texto literal: LC 123/2006, art. 61-A, §§ 1º, 4º, 6º e 7º (Planalto, baixado em 06/12/2026)
+> § 1º As finalidades de fomento a inovação e investimentos produtivos deverão constar do contrato de participação, com vigência não superior a sete anos.
+> § 4º O investidor-anjo:
+> I - não será considerado sócio nem terá qualquer direito a gerência ou a voto na administração da empresa, resguardada a possibilidade de participação nas deliberações em caráter estritamente consultivo, conforme pactuação contratual;
+> II - não responderá por qualquer dívida da empresa, inclusive em recuperação judicial, não se aplicando a ele o art. 50 da Lei no 10.406, de 10 de janeiro de 2002 - Código Civil;
+> III - será remunerado por seus aportes, nos termos do contrato de participação, pelo prazo máximo de 7 (sete) anos;
+> IV - poderá exigir dos administradores as contas justificadas de sua administração e, anualmente, o inventário, o balanço patrimonial e o balanço de resultado econômico; e
+> V - poderá examinar, a qualquer momento, os livros, os documentos e o estado do caixa e da carteira da sociedade, exceto se houver pactuação contratual que determine época própria para isso.
+> § 6º As partes contratantes poderão:
+> I - estipular remuneração periódica, ao final de cada período, ao investidor-anjo, conforme contrato de participação; ou
+> II - prever a possibilidade de conversão do aporte de capital em participação societária.
+> § 7º O investidor-anjo somente poderá exercer o direito de resgate depois de decorridos, no mínimo, 2 (dois) anos do aporte de capital, ou prazo superior estabelecido no contrato de participação, e seus haveres serão pagos na forma prevista no art. 1.031 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), não permitido ultrapassar o valor investido devidamente corrigido por índice previsto em contrato.
+
+> [!tip]- Lupa: investidor-anjo, dinheiro dentro e pessoa fora
+> **A ideia em uma frase:** o dinheiro do anjo entra na empresa, mas ele fica do lado de fora: não manda e não responde por dívida.
+>
+> **Passo a passo:**
+> 1. A alternativa lhe dá voto, gerência ou veto? Errada: a participação é só consultiva.
+> 2. Faz com que ele responda por dívida, ainda que por confusão patrimonial? Errada.
+> 3. Traz prazo? **2** é o mínimo para resgatar; **7** é o máximo para remunerar e para a vigência.
+>
+> *Exemplo ilustrativo (sem lastro):* Ana aporta R$ 100 mil numa ME em 2027. Pode resgatar a partir de 2029 e ser remunerada até 2034, no máximo. Se a ME falir, ninguém cobra a dívida dela.
+>
+> **O erro clássico:** aceitar prazo de resgate menor que 2 anos porque "está no contrato": o contrato só pode aumentar.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
+> - FGV, CGE-SC 2023 (Auditor, Direito) → só é certo o exame de livros e caixa a qualquer momento; erradas a remuneração de "2 a 10 anos" e a ressalva da confusão patrimonial (gab. E, p. 6).
+> - FGV, SEFAZ-MT 2023 (Fiscal) → a finalidade de fomento consta do contrato e a remuneração vai até 7 anos; erradas o resgate em 5 anos, o exame trimestral e o poder de **veto** (gab. E, p. 7).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Da Sociedade de Propósito Específico (art. 56 da LC nº 123/2006)]]: lá a ME é **sócia** de outra sociedade; aqui o anjo não é sócio.
+> - [[P2 - Direito Tributário#Da Exclusão (Res. CGSN 140, arts. 81 a 84)]]: a ME ou EPP que recebe aporte precisa ter a ECD.
 
 ### Das Regras Civis e Empresariais (arts. 68 a 73-A da LC nº 123/2006)
 - [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
@@ -8079,6 +8178,10 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 > - [[P2 - Direito Tributário#8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)]]: o art. 18-A do CTN (essencialidade), que segue o Tema 745.
 > - [[P2 - Reforma Tributária]]: o IBS substitui o ICMS na transição até 2033.
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 6)
+> - FGV, Assembleia Legislativa do Paraná 2024 → lei complementar que **adia** o crédito de ICMS de bens de uso e consumo é constitucional: a CF entrega a ela o regime de compensação (art. 155, § 2º, XII, "c"; RE 601.967) (gab. E, p. 8).
+> - FGV, Câmara Municipal de São Paulo 2024 → infográfico do produto nacional × importado: o peso vem da **cumulatividade** e dos resíduos de tributo ao longo da cadeia (gab. A, p. 10).
+
 
 ### 10. ITCMD e IPVA (art. 155, I e III, CF)
 - [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
@@ -8134,6 +8237,9 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 > - [[P2 - Reforma Tributária#ITCMD: conceitos do Livro II (arts. 146 e 147)]]: o ITCMD novo (LC 227/2026, Livro II).
 > - [[P2 - Direito Tributário#8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)]]: o outro imposto estadual do art. 155.
 > - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: a tabela de exceções (base de cálculo do IPVA fora da noventena).
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 6)
+> - FGV, Assembleia Legislativa do Paraná 2024 → locadora com sede em X, licença em Y e carros rodando em Z: IPVA só ao Estado da **sede ou domicílio** do contribuinte, X (Tema 708) (gab. A, p. 6).
 
 ### 9. Impostos da União na CF (art. 153, §§ 1º a 5º)
 - [ ] status [dom:: 3] [peso:: 3]
