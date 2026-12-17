@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P4"
 situacao: dominado
 volta_em: 2026-12-19
-erros_heading: 4
+erros_heading: 5
 ---
 # gerencialismo puro vê contribuinte; consumerismo vê cliente
 

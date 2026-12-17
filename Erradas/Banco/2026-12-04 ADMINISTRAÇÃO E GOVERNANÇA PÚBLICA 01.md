@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P3"
 situacao: ainda errando
 volta_em: 2026-12-05
-erros_heading: 4
+erros_heading: 5
 ---
 # competitividade é princípio do gerencialismo; desconcentração não
 

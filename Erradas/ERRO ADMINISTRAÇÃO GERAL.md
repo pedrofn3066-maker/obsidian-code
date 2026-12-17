@@ -20,6 +20,140 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/12
+
+> [!calendar]- 📅 17/12/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 17/12 15:53 · Administração Geral · Treino de papéis de Mintzberg pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — informar o mercado é porta-voz; ligação é rede de contatos
+> > (FGV, TJ-RO 2021, adaptada) Uma diretora deve comunicar ao mercado os resultados da empresa; identificar oportunidades para novos projetos; orientar e motivar a equipe. Os papéis são, respectivamente:
+> >
+> > (A) <mark style="background:#affad1">porta-voz, empreendedor e líder.</mark>
+> > (B) porta-voz, monitor e símbolo.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">disseminador, empreendedor e líder.</mark>
+> > (D) disseminador, alocador de recursos e solucionador de conflitos.
+> > (E) elemento de ligação, monitor e símbolo.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O mercado está ==fora== da empresa. Quem leva informação para fora é o ==porta-voz==; quem leva para dentro, aos subordinados, é o ==disseminador==.
+> > > **(C)** acerta empreendedor e líder, mas põe a comunicação externa no disseminador.
+> > > O ==elemento de ligação== é outro papel, interpessoal: cria e mantém a ==rede de contatos==, dentro e fora da organização.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Papel | Categoria | O que faz |
+> > > | --- | --- | --- |
+> > > | elemento de ligação | interpessoal | cria rede de contatos |
+> > > | disseminador | informacional | informa para dentro |
+> > > | porta-voz | informacional | informa para fora |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O porta-voz também lida com gente de fora, mas o que o define é transmitir informação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração Geral#- Administrador e Administração]]
+> > > **Fonte:** `MATERIAS/P1 - Administração Geral.md:99` · caderno 996247487, Q43
+>
+> > [!question]- 17/12 15:53 · Administração Geral · Treino de habilidades de Katz pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — no tático predominam as humanas; as técnicas, no operacional
+> > Sobre as habilidades técnicas, humanas e conceituais, assinale a afirmativa correta.
+> >
+> > (A) As conceituais são exclusivas do nível estratégico.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">As técnicas predominam no nível tático.</mark>
+> > (C) As humanas são dispensáveis no nível operacional.
+> > (D) As técnicas ganham peso à medida que se sobe na hierarquia.
+> > (E) <mark style="background:#affad1">As três aparecem em todos os níveis, e o que varia é a predominância de cada uma.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Todo administrador usa as três habilidades; ==muda só a dose==. As técnicas (fazer) predominam no ==operacional==; as humanas (lidar com pessoas) se destacam no ==tático==; as conceituais (pensar o todo), no ==estratégico==.
+> > > **(B)** desloca as técnicas um nível acima.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Nível | Predomina |
+> > > | --- | --- |
+> > > | estratégico | conceituais |
+> > > | tático | humanas |
+> > > | operacional | técnicas |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Tático" soa parecido com "técnico".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração Geral#- Administrador e Administração]]
+> > > **Fonte:** `MATERIAS/P1 - Administração Geral.md:112`
+>
+> > [!question]- 17/12 16:22 · Administração Geral · Treino de desdobramento dos objetivos pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — norma é o nível mais detalhado, não o mais amplo
+> > Analise as afirmativas.
+> > I. O plano responde o quê, quando, como, onde e por quem.
+> > II. No desdobramento dos objetivos, as normas ocupam o nível mais amplo e genérico.
+> > III. O plano é o produto do planejamento.
+> > Está correto o que se afirma em:
+> >
+> > (A) I, apenas.
+> > (B) I e II, apenas.
+> > (C) II e III, apenas.
+> > (D) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A II está invertida. A norma diz como agir em cada procedimento; por isso, é o nível ==mais restrito e detalhado==. O amplo e genérico fica no topo, com os objetivos da organização.
+> > > **(E)** aceita a II.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Em Direito, a norma pode ser geral e abstrata; aqui, é a regra de cada procedimento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração Geral#- Processo de planejamento]]
+> > > **Fonte:** `MATERIAS/P1 - Administração Geral.md:834`
+>
+> > [!question]- 17/12 16:57 · Administração Geral · Treino de papéis de Mintzberg pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — reunir dados é monitor; criar contatos é elemento de ligação
+> > Bruno, gerente de uma agência, passou a manhã reunindo dados sobre mudanças no setor, em publicações e conversas com colegas. À tarde, repassou aos seus subordinados o que era relevante para o trabalho deles. Os papéis exercidos foram, respectivamente:
+> >
+> > (A) elemento de ligação e porta-voz.
+> > (B) monitor e porta-voz.
+> > (C) disseminador e líder.
+> > (D) <mark style="background:#affad1">monitor e disseminador.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">elemento de ligação e disseminador.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O que Bruno buscou de manhã foi ==informação==: ele reuniu dados. Isso é ==monitor==. As conversas foram só o ==meio==, como as publicações.
+> > > **(E)** seria certa se o objetivo fosse ==criar ou manter contatos==. A segunda parte, disseminador, estava correta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | A conversa serviu para | Papel |
+> > > | --- | --- |
+> > > | obter dados | monitor |
+> > > | criar ou manter contatos | elemento de ligação |
+> > > | informar a equipe | disseminador |
+> > > | informar quem está fora | porta-voz |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no mesmo dia: o elemento de ligação voltou a ocupar o lugar de um papel informacional.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração Geral#- Administrador e Administração]]
+> > > **Fonte:** `MATERIAS/P1 - Administração Geral.md:97`
+>
+> > [!question]- 17/12 17:04 · Administração Geral · Treino de papéis de Mintzberg pela /aula (drill, item ilustrativo, sem lastro de prova) — informar acionistas é porta-voz, não empreendedor
+> > Que papel de Mintzberg o administrador exerce quando apresenta aos acionistas os resultados do ano?
+> >
+> > **Marquei:** 🟥 EM · **Gabarito:** 🟩 PV
+> >
+> > > [!success] ✅ Resposta — PV
+> > > Apresentar resultados é ==transmitir informação==. O acionista conta como público ==externo==: o papel é ==porta-voz==, do grupo informacional.
+> > > Marcou **empreendedor**, que é decisório: identifica oportunidades, inicia mudanças e assume riscos. Na cena, ele não decide nem inicia nada; só ==informa==.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Acionista lembra negócio e investimento, mas o papel depende do que o administrador faz, não de quem ouve.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração Geral#- Administrador e Administração]]
+> > > **Fonte:** `MATERIAS/P1 - Administração Geral.md:99`
+
 ### 09/12
 
 > [!calendar]- 📅 09/12/2026 (1 dúvida · clique para expandir)

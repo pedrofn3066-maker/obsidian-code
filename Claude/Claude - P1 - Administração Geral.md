@@ -8,6 +8,65 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/12
+
+> [!question]- 17/12/2026 · P1 - Administração Geral · informar o mercado é porta-voz; ligação é rede de contatos (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> Pergunte o que ele faz. Cultiva contatos: ==ligação==. Passa informação à equipe: ==disseminador==. Passa informação a quem está fora: ==porta-voz==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Papel | Categoria | O que faz |
+> > | --- | --- | --- |
+> > | elemento de ligação | interpessoal | cria rede de contatos |
+> > | disseminador | informacional | informa para dentro |
+> > | porta-voz | informacional | informa para fora |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração Geral#- Administrador e Administração]] — `MATERIAS/P1 - Administração Geral.md:99` · caderno 996247487, Q43
+
+> [!question]- 17/12/2026 · P1 - Administração Geral · no tático predominam as humanas; as técnicas, no operacional (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> De baixo para cima: ==fazer== (técnica), ==lidar com pessoas== (humana), ==pensar o todo== (conceitual). "Exclusiva" ou "dispensável" em Katz: desconfie.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Nível | Predomina |
+> > | --- | --- |
+> > | estratégico | conceituais |
+> > | tático | humanas |
+> > | operacional | técnicas |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração Geral#- Administrador e Administração]] — `MATERIAS/P1 - Administração Geral.md:112`
+
+> [!question]- 17/12/2026 · P1 - Administração Geral · norma é o nível mais detalhado, não o mais amplo (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> Descendo do objetivo à norma, o texto fica ==mais específico==. Norma no topo, ampla e genérica: errada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração Geral#- Processo de planejamento]] — `MATERIAS/P1 - Administração Geral.md:834`
+
+> [!question]- 17/12/2026 · P1 - Administração Geral · reunir dados é monitor; criar contatos é elemento de ligação (análise enxuta do lote 9 da /aula)
+> **Explicação do Tutor:**
+> Conversar não define o papel; o ==objetivo== da conversa define. Saiu com dados: ==monitor==. Saiu com contatos: ==elemento de ligação==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | A conversa serviu para | Papel |
+> > | --- | --- |
+> > | obter dados | monitor |
+> > | criar ou manter contatos | elemento de ligação |
+> > | informar a equipe | disseminador |
+> > | informar quem está fora | porta-voz |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração Geral#- Administrador e Administração]] — `MATERIAS/P1 - Administração Geral.md:97`
+
+> [!question]- 17/12/2026 · P1 - Administração Geral · informar acionistas é porta-voz, não empreendedor (análise enxuta do lote 10 da /aula)
+> **Explicação do Tutor:**
+> Contar o que ==já aconteceu== a quem está fora: ==porta-voz==. Iniciar ==algo novo==, com risco: ==empreendedor==. O acionista é dono, mas conta como público externo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração Geral#- Administrador e Administração]] — `MATERIAS/P1 - Administração Geral.md:99`
+
 ### 09/12
 
 > [!question]- 09/12/2026 · P1 - Administração Geral · conhecimento e cortesia que inspiram confiança = garantia (análise enxuta do lote R1 da /revisao S1)

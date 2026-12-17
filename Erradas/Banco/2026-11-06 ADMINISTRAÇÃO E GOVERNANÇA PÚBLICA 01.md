@@ -20,7 +20,7 @@ nivel: ""
 lote: "P10"
 situacao: acertou depois
 volta_em: 2026-12-06
-erros_heading: 4
+erros_heading: 5
 ---
 # disfunções são consequências indesejadas da burocracia
 

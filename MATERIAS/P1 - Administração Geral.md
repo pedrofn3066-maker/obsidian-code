@@ -94,9 +94,9 @@ O conteúdo de Organização (função, estrutura, departamentalização, tipos 
 | **Interpessoais** (como interage e influencia) | símbolo ou representação | é a "cara" da organização: assina documentos e vai a cerimônias |
 | | líder | orienta, influencia e motiva |
 | | elemento de ligação | rede de contatos dentro e fora da organização |
-| **Informacionais** (como processa e troca informação) | monitor | **coleta** informação (da rede de contatos, de jornais) |
+| **Informacionais** (como processa e troca informação) | monitor | **<mark style="background:rgba(255,0,0,0.25)">coleta</mark>** informação (da rede de contatos, de jornais) |
 | | disseminador | repassa a informação **para dentro**, aos subordinados |
-| | porta-voz | repassa a informação **para fora** (imprensa, acionistas) |
+| | porta-voz | repassa a informação **para fora** <mark style="background:rgba(255,0,0,0.25)">(imprensa, acionistas)</mark> |
 | **Decisórios** (como usa a informação para escolher) | empreendedor | identifica oportunidades, inicia mudanças, assume riscos |
 | | solucionador de conflitos | corrige problemas internos e externos |
 | | alocador de recursos | distribui os recursos pelos setores, conforme as prioridades |

@@ -8,6 +8,72 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/12
+
+> [!question]- 17/12/2026 · P1 - Administração e Governança Pública · Judiciário é núcleo estratégico; energia é produção para o mercado (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> Estratégico no PDRAE é quem ==decide==, não o que é importante. Usa poder de Estado: ==exclusiva==. Saúde, ensino e pesquisa: ==não exclusiva==. Vende: ==mercado==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Setor | Exemplo |
+> > | --- | --- |
+> > | núcleo estratégico | Judiciário, Legislativo, Presidente, ministros |
+> > | atividades exclusivas | fiscalização de impostos, polícia |
+> > | serviços não exclusivos | hospital universitário, centro de pesquisa |
+> > | produção para o mercado | energia elétrica |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração e Governança Pública#PDRAE: os quatro setores, os projetos e os resultados]] — `MATERIAS/P1 - Administração e Governança Pública.md:698` · caderno 902570986, Q19
+
+> [!question]- 17/12/2026 · P1 - Administração e Governança Pública · o DL 200 descentraliza; quem centraliza é a reforma de 1930 (análise enxuta do lote P5 da /slot S5)
+> **Explicação do Tutor:**
+> 1930 (DASP) ==centraliza== para implantar a burocracia; 1967 ==descentraliza== para fugir dela. Regime militar centralizou a ==política==, não a execução administrativa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Alternativa | De onde vem |
+> > | --- | --- |
+> > | regime jurídico único | CF/88 |
+> > | legalidade, impessoalidade, moralidade, publicidade, eficiência | art. 37 da CF |
+> > | os cinco princípios da alternativa C | DL 200/67 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração e Governança Pública#Reforma de 1967: Decreto-Lei 200/67]] — `MATERIAS/P1 - Administração e Governança Pública.md:571` · caderno 902570986, Q12
+
+> [!question]- 17/12/2026 · P1 - Administração e Governança Pública · PSO é cidadão e equidade; cliente e competição são do consumerism (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> Três estágios, três usuários: puro = ==contribuinte==; consumerism = ==cliente==; PSO = ==cidadão==. "Service" no nome não faz do PSO o estágio do cliente.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Estágio | Usuário | Foco |
+> > | --- | --- | --- |
+> > | gerencialismo puro | contribuinte | eficiência, custo |
+> > | consumerism | cliente | qualidade, competição |
+> > | PSO | cidadão | equidade, participação |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]] — `MATERIAS/P1 - Administração e Governança Pública.md:224` e `MATERIAS/P1 - Administração e Governança Pública.md:132` · caderno 919918761, Q23
+
+> [!question]- 17/12/2026 · P1 - Administração e Governança Pública · a CF/88 descentraliza a política e centraliza a administração (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> 1967: política ==centralizada==, gestão ==descentralizada==. 1988: política ==descentralizada==, gestão ==centralizada==. Uma é o espelho da outra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Reforma | Política | Gestão |
+> > | --- | --- | --- |
+> > | 1930 | centraliza | centraliza |
+> > | DL 200/67 | centraliza | descentraliza |
+> > | CF/88 | descentraliza | centraliza |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração e Governança Pública#Constituição de 1988 (retrocesso) e governo Collor]] — `MATERIAS/P1 - Administração e Governança Pública.md:655`
+
+> [!question]- 17/12/2026 · P1 - Administração e Governança Pública · para a NPM, o governo é parte do problema (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> Bem-estar: Estado como ==solução==. Nova Gestão Pública: Estado como ==parte do problema==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração e Governança Pública#Paradigma pós-burocrático e administração gerencial]] — `MATERIAS/P1 - Administração e Governança Pública.md:187` · caderno 902570986, Q7
+
 ### 04/12
 
 > [!question]- 04/12/2026 · P1 - Administração e Governança Pública · competitividade é princípio do gerencialismo; desconcentração não (análise enxuta do lote P3 da /slot S4)

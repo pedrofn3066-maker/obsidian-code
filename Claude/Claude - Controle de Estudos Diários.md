@@ -94,6 +94,28 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Micro e Finanças Públicas (análise enxuta).
 >   * **Assunto:** imóvel próprio custa o aluguel que se deixa de receber (lote P4 da /slot S4).
 >   * **Ação:** Salvo em Claude - P1 - Micro e Finanças Públicas (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Administração Geral|P1 - Administração Geral]]
+>   * **Assunto:** informar o mercado é porta-voz; ligação é rede de contatos (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Administração Geral (análise enxuta, com quadro).
+>   * **Assunto:** no tático predominam as humanas; as técnicas, no operacional (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Administração Geral (análise enxuta, com quadro).
+>   * **Assunto:** norma é o nível mais detalhado, não o mais amplo (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Administração Geral (análise enxuta).
+>   * **Assunto:** reunir dados é monitor; criar contatos é elemento de ligação (lote 9 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Administração Geral (análise enxuta, com quadro).
+>   * **Assunto:** informar acionistas é porta-voz, não empreendedor (lote 10 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Administração Geral (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Administração e Governança Pública|P1 - Administração e Governança Pública]]
+>   * **Assunto:** Judiciário é núcleo estratégico; energia é produção para o mercado (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta, com quadro).
+>   * **Assunto:** o DL 200 descentraliza; quem centraliza é a reforma de 1930 (lote P5 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta, com quadro).
+>   * **Assunto:** PSO é cidadão e equidade; cliente e competição são do consumerism (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta, com quadro).
+>   * **Assunto:** a CF/88 descentraliza a política e centraliza a administração (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta, com quadro).
+>   * **Assunto:** para a NPM, o governo é parte do problema (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta).
 
 > [!calendar]- 📅 16/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
