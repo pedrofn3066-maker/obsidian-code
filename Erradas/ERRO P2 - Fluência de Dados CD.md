@@ -606,7 +606,7 @@ tags:
 > > > [[P2 - Fluência de Dados CD#Clusterização: K-Means, DBSCAN e SOM]] (`MATERIAS/P2 - Fluência de Dados CD.md:650`) · [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] (`:599`)
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:566, 599, 650`
 > >
-> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q33 (gab. D, oficial), passos do K-Means · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q33]]
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q33 (gab. D, oficial), passos do K-Means · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q33]]; ✅ Condiz — FGV 2021 SEFAZ-ES (Específicos) Q44 (gab. B, oficial) cobrou a mesma regra: agrupar sem rótulo é clusterização · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q44]]
 
 ### 10/11
 

@@ -29,6 +29,8 @@ tags:
 > **Importação por encomenda:**, o imposto será pago ao Estado onde estiver situado o importador. O importador promoverá, em seu nome e com recursos próprios, o despacho aduaneiro.
 > Na questão da FGV (SEFAZ ES), o trecho "para que realizasse a prestação de serviço afeto ao despacho aduaneiro de mercadorias" demonstra o caráter de intermediação/prestação de serviço. Nesses termos, resta configurada a Importação por conta e ordem e, por conseguinte, a caracterização do Estado do Espírito Santo como sujeito ativo.
 > Na questão da FADESP (SEFA PA), por outro lado, o trecho "a empresa de São Paulo realiza o pagamento direto para a empresa alemã, importando em seu nome a máquina", qualifica a importação como por encomenda. Assim, o sujeito ativo seria o Estado de São Paulo.
+>
+> **Prova anterior (17/12 · 27 provas absorvidas):** 🟰 É a própria questão da FGV citada acima — FGV 2021 SEFAZ-ES (Gerais) Q23 (gab. D, oficial) · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q23]]
 
 > [!note]- Outras bancas
 > >A - a previsão na CF é mais ampla, pois na lei kandir esse caso seria para fatos de comercialização e indutrialização.

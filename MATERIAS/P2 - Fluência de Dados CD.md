@@ -12,6 +12,8 @@ peso_rs: 3
 prioridade_rs: importante
 prova_rs: II
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Fluência de Dados
@@ -979,13 +981,18 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 *(p. 89)*
 
 ## Clusterização: K-Means, DBSCAN e SOM
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
 
 | Algoritmo | Características |
 | --- | --- |
 | **K-Means** | <mark style="background:rgba(255,0,0,0.25)">Particiona os dados em **K** grupos</mark> e busca reduzir a dispersão intracluster; é **sensível a outliers** e exige definir **K previamente**. |
 | **DBSCAN** | Agrupa por **densidade**, identifica **ruídos/outliers** e pode encontrar grupos de **formatos arbitrários**. |
 | **SOM** | **Mapa auto-organizável**: rede neural não supervisionada, útil para organização e visualização, preservando relações topológicas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 5). |
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q44 (gab. B · oficial)
+> **Trecho usado:** "K-Means | Particiona os dados em K grupos e busca reduzir a dispersão intracluster; é sensível a outliers e exige definir K previamente."
+> **Como cobrou:** conceito — Formar grupos sem rótulo; a certa é "(B) Algoritmos de clusterização."
+> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q44]]
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q21 (gab. C · preliminar)
 > **Trecho usado:** "K-Means Particiona os dados em K grupos e busca reduzir a dispersão intracluster"

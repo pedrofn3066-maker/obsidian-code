@@ -116,7 +116,7 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **192 
 - [x] Skills na régua FGV (`_shared/banca-alvo.md`, 14 skills) e scripts com `PY/banca_alvo.py` (plano-dia, aula-registrar, banco-questoes, simulado-banco) ✅ 2026-12-05
 - [x] `/simulado`: repartição de matérias pela prova da RFB de 2023 (`--modulo 1`/`2`; notas fora da RFB com peso 1) e Lacunas/`plano-dia`/`qf-diario` lendo o bloco JSON FGV ✅ 2026-12-07
 - [ ] `/simulado`: trocar a matriz de 2023 pela do edital, quando sair
-- [ ] Provas FGV fiscais anteriores para o banco: **SEFAZ-MG 2023** (`Gerais` e `Específicos`) e **SEFAZ-AM 2022** (`Prova I` e `Prova II`) absorvidas em `Questoes/Provas/` (07/12/2026); faltam SEFAZ-ES 2021 e outras
+- [ ] Provas FGV fiscais anteriores para o banco: **SEFAZ-MG 2023** (`Gerais` e `Específicos`) e **SEFAZ-AM 2022** (`Prova I` e `Prova II`) absorvidas em `Questoes/Provas/` (07/12/2026); **SEFAZ-ES 2021** (`Específicos` e `Gerais`, 110 questões) absorvida em 17/12/2026, com 11 lacunas só na prova resolvida (LC 160, resolução do Senado, NF-e e EFD, renda em progressão geométrica, crédito público na falência, duplicata escritural, Tema 832, Lei 13.979); faltam SEFIN-RO 2018, SMF-Cuiabá 2024 e outras
 
 ## Fase 3: arquivar o SEFAZ-RS (05/12/2026)
 

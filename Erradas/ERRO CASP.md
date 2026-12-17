@@ -194,6 +194,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - CASP#RCPG — Relatório Contábil de Propósito Geral]]
 > > > **Fonte:** MATERIAS/P2 - CASP.md:159
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** ✅ Condiz — FGV 2021 SEFAZ-ES (Específicos) Q51 (gab. E, oficial) cobrou a mesma regra: usuários primários do RCPG · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q51]]
 
 ### 09/12
 
@@ -224,6 +226,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - CASP#RCPG — Relatório Contábil de Propósito Geral]]
 > > > **Fonte:** `MATERIAS/P2 - CASP.md:159` · NBC TSP Estrutura Conceitual
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** ✅ Condiz — FGV 2021 SEFAZ-ES (Específicos) Q51 (gab. E, oficial) cobrou a mesma regra: usuários primários do RCPG · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q51]]
 
 ### 08/12
 
@@ -1807,6 +1811,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - CASP#Características do setor público e informação dos RCPGs]] — o cofre já tem "objetivo: prestar serviços à sociedade, não dar lucro" (linha 106), mas **não traz o item 8.11** nem a lista (a), (b), (c); não grifei nada. A numeração 8.11 vem do comentário do TEC; a Estrutura Conceitual foi revisada (R1, DOU 07/04/2026) e o item pode ter mudado de número, não conferi.
 > > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:106` · TEC #3798932 (comentário da questão), NBC TSP Estrutura Conceitual
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Específicos) Q52 (gab. D, oficial) cobrou estatísticas fiscais × demonstrações contábeis · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q52]]
 >
 > > [!question]- 06/10 (mesma captura, sem hora registrada) · CASP · CEBRASPE (Analista em Finanças Públicas SEFAZ-RJ, 2025) — Despesa patrimonial de material de expediente: reconhecida no consumo do estoque
 > > Determinada entidade pública promoveu licitação para a aquisição de material de expediente em janeiro de 2024. Selecionado o fornecedor, foi emitida a nota de empenho em fevereiro de 2024, tendo sido a entrega do material efetuada em março de 2024. Em abril de 2024, o material foi requisitado por um setor da referida entidade pública, cujo consumo ocorreu em maio de 2024. Nessa situação hipotética, focada no ambiente do setor público, deve ter sido registrada, em 2024, uma despesa sob o enfoque patrimonial no mês de

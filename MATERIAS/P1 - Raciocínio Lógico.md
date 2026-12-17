@@ -12,6 +12,8 @@ peso_rs: 2
 prioridade_rs: importante
 prova_rs: I
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # RACLOG
@@ -597,7 +599,7 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 > - **PDF 9 (seção 9.1) — Orientação Temporal e Calendários (17):** PC RN 2020 (Uma delegacia de polícia atende aos cidadãos todos os dias. O novo escrivão…, gab. B, p. 24) · Pref Salvador/BA 2017 (A cidade de Salvador foi fundada em 29 de março de 1549, uma sexta-feira.…, gab. B, p. 30) · SEFAZ AM 2022 (Ana arruma o seu armário toda segunda sexta-feira de cada mês. Se Ana arrumou…, gab. C, p. 33) · AL TO 2024 (Certo programa de rádio tem 1 hora e 55 minutos de duração. A partir do…, gab. B, p. 34) · CM São Paulo/SP 2024 (Na cidade suíça de Solothurn cada dia é dividido em 22 horas e cada hora é…, gab. E, p. 36) · CM Fortaleza/CE 2024 (Todos os dias, de segunda a sexta, João faz exatamente 20 flexões de braço…, gab. B, p. 37) · AL TO 2024 (Ana trabalha em sistema de home-office, mas precisa comparecer ao escritório…, gab. D, p. 38) · AL TO 2024 (Em certo ano, o dia 1º de agosto cai em um domingo. Logo, o dia 1º de…, gab. C, p. 39) · DNIT 2024 (Priscila deve fazer um tratamento recomendado pelo seu médico que consiste em…, gab. A, p. 40) · Câmara dos Deputados 2023 (Em uma certa galáxia distante, a civilização dos Vascões tem um sistema de…, gab. D, p. 41) · Câmara dos Deputados 2023 (Um relógio digital mostra as horas, de 0 a 23, e os minutos, de 0 a 59. Ele é…, gab. A, p. 43) · Poder Judiciário da União 2022 (Três amigos, A, B e C, trabalham juntos. Certo dia, os três almoçaram no…, gab. A, p. 44) · Senado Federal 2022 (Paulo termina seus estudos na faculdade às 16h. Nessa mesma hora, Dora sai de…, gab. C, p. 46) · SEFAZ AM 2022 (Ângela, Bárbara e Carla marcaram de se encontrar às 18h30min. Ana foi a…, gab. B, p. 46) · CM Taubaté/SP 2022 (Um calendário é uma tabela em que cada dia do ano está associado a um dia da…, gab. B, p. 48) · CM Taubaté/SP 2022 (Regina iniciou um tratamento médico que consiste em tomar 1 comprimido de…, gab. E, p. 49) · Poder Judiciário da União 2022 (No Brasil, o Dia das Mães é comemorado no segundo domingo de maio. Em um…, gab. C, p. 50).
 
 ### - Problemas diversos de lógica;
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 3]
 
 **Sudoku e similares** (Estratégia LDI — Problemas de Lógica, p. 3–9)
 
@@ -653,8 +655,13 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 - **"Só uma é verdadeira":** testar cada suposição e achar a única que fecha o enunciado.
 - **Quem mente/fala nas duas:** cruzar o que cada um afirma nas duas frases.
-- **Personagem-tipo** (SEFAZ-RS 2018): auditor sempre diz a verdade, sonegador sempre mente → classificar por contradição.
+- **Personagem-tipo** (SEFAZ-RS 2018): auditor sempre diz a verdade, sonegador sempre mente → <mark class="prova" style="background:rgba(0,170,170,0.28)">classificar por contradição</mark>.
 - Negar proposição **composta** (De Morgan) é passo recorrente nesses problemas.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q12 (gab. D · oficial)
+> **Trecho usado:** "Personagem-tipo (SEFAZ-RS 2018): auditor sempre diz a verdade, sonegador sempre mente → classificar por contradição."
+> **Como cobrou:** conceito — Quem escreveu cada bilhete; a certa é "(D) Ronaldo, Bernardo e Fernando."
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q12]]
 
 > [!tip]- Lupa: associação lógica pela tabela
 > **A ideia em uma frase:** a tabela cruza pessoa × atributo e elimina o que não pode ser, até sobrar uma combinação por linha/coluna.
@@ -863,7 +870,7 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 > **O erro clássico:** trocar os dois — o problema de reencontro pede MMC (resultado grande), o de dividir pede MDC (resultado pequeno).
 
 ### - Teoria dos Conjuntos;
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q11 (gab. B · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -881,6 +888,11 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 > [!quote]- Texto literal: "Todo engenheiro é responsável" (Diagramas Lógicos, p. 47)
 > "…representar os engenheiros como um círculo menor, que está dentro de outro círculo maior… 'todo engenheiro é responsável' NÃO é o mesmo que dizer que 'todo responsável é engenheiro'."
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q11 (gab. A · oficial)
+> **Trecho usado:** "Nenhum A é B | dois círculos totalmente separados (conjuntos disjuntos)"
+> **Como cobrou:** conceito — Conjuntos que não se cruzam; a certa é "(A) nenhum auditor que apreende mercadorias irregulares também fiscaliza a contabilidade de empresas."
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q11]]
 
 **Validade de argumentos por diagramas** (p. 51–85)
 

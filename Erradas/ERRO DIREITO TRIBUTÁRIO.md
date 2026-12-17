@@ -296,6 +296,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)]]
 > > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:8108-8116 · Questoes/Provas/FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais).md:1189
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Gerais) Q28 (gab. B, oficial) cobrou a competência do ITCMD com bens no exterior (Tema 825) · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q28]]
 >
 > > [!question]- 14/12 16:09 · Direito Tributário · Treino de LC 105: operações financeiras do art. 5º pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — aquisição de ações próprias por companhia aberta não é operação financeira do art. 5º; arrendamento mercantil é
 > > Para o informe periódico das instituições financeiras à administração tributária da União, previsto na LC 105/2001, não se considera operação financeira
@@ -354,7 +356,7 @@ tags:
 > > > [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]
 > > > **Fonte:** MATERIAS/P2 - Finanças Públicas.md:146-148 · MATERIAS/P2 - Direito Tributário.md:3460 · CF/88, art. 159, I, a e b
 > >
-> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q53 (gab. E, oficial), repartição do IPI aos Estados · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q53]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q46 (gab. B, oficial), repartição do IR com o FPM · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q46]]
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q53 (gab. E, oficial), repartição do IPI aos Estados · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q53]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q46 (gab. B, oficial), repartição do IR com o FPM · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q46]]; 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Específicos) Q3 (gab. D, oficial) cobrou a repartição do ICMS com os Municípios · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q3]]
 
 ### 04/12
 
@@ -4387,7 +4389,7 @@ tags:
 > > > [[P2 - Direito Tributário#Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)]] — já estavam e já estavam grifados: IPTU (art. 18-D, linha 3473), vedação da startup (§ 4º, V, linha 3468), um único empregado (art. 18-C, linha 3471) e irretratabilidade (§ 5º, I, linha 3474). O **§ 15-B (12 meses) não está no cofre**.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3468-3474` · comentário do TEC (LC 123/2006, arts. 18-A, 18-C e 18-D) · TEC #2590850
 > >
-> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Específicos) Q30 (gab. C, oficial), mEI é modalidade de microempresa · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q30]]
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Específicos) Q30 (gab. C, oficial), mEI é modalidade de microempresa · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q30]]; 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Gerais) Q19 (gab. C, oficial) cobrou o MEI rural, que pode ter um empregado · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q19]]
 >
 > > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Fiscal de Rendas, Pref. Rio de Janeiro, 2023) — Simples Nacional: a única situação que não impede a opção
 > > A Lei Complementar nº 123/2006 veicula algumas situações que, caso presentes, impedem a microempresa ou empresa de pequeno porte de recolher os impostos e contribuições na forma do Simples Nacional.

@@ -950,6 +950,11 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 > Art. 151. É vedado à União:
 > III – instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q15 (gab. A · oficial)
+> **Trecho usado:** "Uniformidade (art. 151): veda à União tributo não uniforme no território nacional (I — exceção: incentivos regionais, RE 344.331: o Judiciário não estende a isenção…"
+> **Como cobrou:** competência — Estado não isenta IPTU; a certa é "(A) Tal isenção é heterônoma, sendo vedada pela Constituição."
+> **Lastro:** PDF p. 5 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q15]]
+
 **Capacidade contributiva × progressividade:** a progressividade só era admitida para impostos pessoais; os reais exigiam norma constitucional (Súm. 656 — ITBI; Súm. 668 — IPTU pré-EC 29). Com a EC 132 (art. 155, §1º, VI), o ITCMD passou a ser <mark>progressivo</mark> (RE 562.045). O IPVA pode ser diferenciado (EC 42). ⚠️ fiscal × extrafiscal (a extrafiscal é a do art. 182, §4º). *(Resumo Princípios Tributários, p. 17–23)*
 
 **Impostos reais também — RE 423.768 do STF:** depois da EC 29/2000, o STF aceitou o IPTU progressivo: a capacidade contributiva <mark style="background:#fff88f">alcança também os impostos reais</mark>, e se presume que o dono de imóvel mais caro pode contribuir mais. *(Passo Estratégico, PDF 19, p. 15; conferir no STF)*
@@ -976,6 +981,11 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 > [!quote]- Texto literal: Súmula STF 583 (Resumo Imunidades Tributárias, p. 23)
 > Promitente-comprador de imóvel residencial transcrito em nome de autarquia é contribuinte do imposto predial territorial urbano.
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q12 (gab. C · oficial)
+> **Trecho usado:** "Recíproca (art. 150, VI, "a"): é cláusula pétrea (ADI 939); não alcança taxas nem contribuições previdenciárias (ADI 2.024; RE 364.202); só o contribuinte de direito…"
+> **Como cobrou:** troca de termo — Taxa de lixo e imunidade recíproca; a certa é "(C) A imunidade tributária recíproca não se aplica a taxas."
+> **Lastro:** PDF p. 5 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q12]]
+
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q25 (gab. E · oficial)
 > **Trecho usado:** "não alcança taxas nem contribuições previdenciárias"
 > **Como cobrou:** jurisprudência — Imunidade recíproca: não alcança taxas; estatal concorrencial; a certa é "(E) A taxa de coleta de lixo domiciliar poderia ser cobrada diretamente da União, proprietária do imóvel."
@@ -986,10 +996,15 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 > **Como cobrou:** conceito — Ação declaratória contra cobrança futura de IPTU; a certa é "(A) Ação Declaratória de Inexigibilidade de Tributo."
 > **Lastro:** PDF p. 11 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q36]]
 
-**Religiosa (art. 150, VI, "b"):** incondicionada; não alcança a contribuição sindical (RE 129.930); imóvel alugado a terceiros fica imune se a renda for aplicada nas finalidades (SV 52/Súm. 724); ⚠️ a <mark>maçonaria não é religião</mark> (RE 562.351); cemitérios são extensão do templo (RE 578.562); o <mark>ônus da prova é do Fisco</mark> (ARE 800.395). A **EC 116/2022** (art. 156, §1º-A) imunizou o IPTU do templo mesmo quando a entidade é apenas <mark>locatária</mark>. *(Resumo Imunidades Tributárias, p. 28–31)*
+**Religiosa (art. 150, VI, "b"):** incondicionada; não alcança a contribuição sindical (RE 129.930); <mark class="prova" style="background:rgba(0,170,170,0.28)">imóvel alugado a terceiros fica imune se a renda for aplicada nas finalidades</mark> (SV 52/Súm. 724); ⚠️ a <mark>maçonaria não é religião</mark> (RE 562.351); cemitérios são extensão do templo (RE 578.562); o <mark>ônus da prova é do Fisco</mark> (ARE 800.395). A **EC 116/2022** (art. 156, §1º-A) imunizou o IPTU do templo mesmo quando a entidade é apenas <mark>locatária</mark>. *(Resumo Imunidades Tributárias, p. 28–31)*
 
 > [!quote]- Texto literal: CF, art. 156, §1º-A (Resumo Imunidades Tributárias, p. 30) · conferido no Planalto (07/12/2026)
 > § 1º-A O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea "b" do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q9 (gab. D · oficial)
+> **Trecho usado:** "imóvel alugado a terceiros fica imune se a renda for aplicada nas finalidades"
+> **Como cobrou:** jurisprudência — Imóvel da igreja alugado a terceiros; a certa é "(D) Tais imóveis fazem jus à imunidade de IPTU, uma vez que o uso do valor dos aluguéis está relacionado com as finalidades essenciais da entidade."
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q9]]
 
 **Assistencial (art. 150, VI, "c"):** só <mark>entidades sindicais dos trabalhadores</mark>; imóvel alugado a terceiros imune se a renda vai às finalidades (SV 52); a <mark>lei ordinária</mark> regula a constituição e o funcionamento da entidade, e a <mark>LC</mark>, os limites da imunidade (ADI-MC 1.802) *(PDF 4, p. 33)*; ⚠️ **Tema 342:** a imunidade vale para o <mark>contribuinte de direito</mark> (não o de fato); **Tema 328** (IOF inclusive aplicações); **Tema 693** (imóvel vago/ocioso não perde a imunidade). A **EC 133/2024** (art. 4º) estendeu aos partidos a remissão de <mark>sanções tributárias, exceto as previdenciárias</mark>. *(Resumo Imunidades Tributárias, p. 34–44)*
 
@@ -1365,6 +1380,11 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > O callout anterior (Resumo Competência Tributária, p. 19) atribuía à CF, art. 147, um "parágrafo único" sobre Territórios como circunscrição fiscal única. O art. 147 vigente **não tem parágrafo único**; a regra dos Territórios está no caput do art. 147 e no art. 18 do CTN, transcritos acima.
 
 **Residual (art. 154, I e art. 195, §4º):** novos impostos/contribuições de seguridade, por <mark>LC</mark>, <mark>não cumulativos</mark>, com <mark>FG/BC diversos</mark> dos já discriminados (nas contribuições, diversos das demais contribuições — RE 242.615/BA). ⚠️ a residual é para o <mark>legislador ordinário</mark>, não para o constituinte derivado (ADI 939/DF). *(Resumo Competência Tributária, p. 19–21)*
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q7 (gab. E · oficial)
+> **Trecho usado:** "Residual (art. 154, I e art. 195, §4º): novos impostos/contribuições de seguridade, por LC, não cumulativos, com FG/BC diversos dos já discriminados (nas contribuições, diversos…"
+> **Como cobrou:** prazo/número — Imposto residual: 20% aos Estados e ao DF; a certa é "(E) Do produto de sua arrecadação, 20% pertencerá aos Estados e ao Distrito Federal."
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q7]]
 
 **Extraordinária (art. 154, II — IEG):** imposto de guerra, na <mark>iminência ou caso de guerra externa</mark>; pode ser instituído por <mark>lei ordinária ou MP</mark> (sem reserva de LC); <mark>pode ser cumulativo</mark>; pode ter FG "compreendido ou não" na competência da União; ⚠️ o FG <mark>não é a guerra</mark>, mas um fato econômico do contribuinte; suprimido em até <mark>5 anos da paz</mark> (art. 76, CTN); <mark style="background:rgba(255,0,0,0.25)">só guerra externa (não guerra civil)</mark>. *(Resumo Competência Tributária, p. 21–22)*
 
@@ -2091,11 +2111,16 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 ![[Pasted image 20260821150618.png]]
 
 ## Sujeito Ativo 
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
 
 *(CTN comentado, Guruja, p. 48)*
 
 **Sujeito ativo** = pessoa jurídica de direito público titular da competência para exigir o cumprimento da obrigação. **Direto:** ente político titular da competência de instituir o tributo. **Indireto:** detém apenas a capacidade tributária ativa (arrecadação/fiscalização).
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q2 (gab. A · oficial)
+> **Trecho usado:** "Sujeito ativo = pessoa jurídica de direito público titular da competência para exigir o cumprimento da obrigação. Direto: ente político titular da competência de instituir…"
+> **Como cobrou:** conceito — Autarquia com capacidade tributária ativa; a certa é "(A) A lei estadual pode delegar a chamada capacidade tributária ativa à autarquia."
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q2]]
 
 **Art. 120 — desmembramento territorial:** o ente novo "herda" o direito de cobrar sobre fatos geradores ocorridos em seu território antes da separação e continua aplicando a legislação do ente original até entrar em vigor a sua própria.
 
@@ -3365,6 +3390,11 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 >
 > Parágrafo único. O despacho referido neste artigo não gera direito adquirido, aplicando-se, quando cabível, o disposto no artigo 155.
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q1 (gab. A · oficial)
+> **Trecho usado:** "XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei."
+> **Como cobrou:** literalidade — Dação em imóvel prevista em lei ordinária; a certa é "(A) A lei estadual ordinária poderia instituir esta nova modalidade de pagamento de tributos."
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q1]]
+
 > [!warning]- Texto atualizado pela LC 236/2026
 > O callout anterior (CTN comentado, Guruja, p. 65–66) trazia o art. 156 com 11 incisos. O texto vigente tem 13: a LC 236/2026 acrescentou a sentença arbitral favorável transitada em julgado (XII) e o cumprimento do acordo de mediação (XIII). Os arts. 170 a 172 vieram junto, do Planalto.
 
@@ -3964,7 +3994,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 *(CTN comentado, Guruja, p. 84–85)*
 
-- **Art. 198 (sigilo):** é <mark>vedada a divulgação</mark>, pela Fazenda Pública ou seus servidores, de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades. **§1º** exceções: requisição de autoridade judiciária; solicitações da Administração Pública com processo administrativo regular instaurado contra o sujeito passivo. **§3º** <mark>não é vedada</mark> a divulgação de: representações fiscais para fins penais; inscrições na Dívida Ativa; parcelamento ou moratória; incentivo, renúncia, benefício ou imunidade tributária de pessoa jurídica.
+- **Art. 198 (sigilo):** é <mark>vedada a divulgação</mark>, pela Fazenda Pública ou seus servidores, de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades. **§1º** exceções: requisição de autoridade judiciária; solicitações da Administração Pública com processo administrativo regular instaurado contra o sujeito passivo. **§3º** <mark>não é vedada</mark> a divulgação de: <mark class="prova" style="background:rgba(0,170,170,0.28)">representações fiscais para fins penais; inscrições na Dívida Ativa; parcelamento ou moratória</mark>; incentivo, renúncia, benefício ou imunidade tributária de pessoa jurídica.
 
 > [!quote]- Texto literal: Art. 198, caput, §1º e §3º (CTN Guruja, p. 84–85) · conferido no Planalto (07/12/2026)
 > Art. 198 Sem prejuízo do disposto na legislação criminal, é vedada a divulgação, por parte da Fazenda Pública ou de seus servidores, de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades.
@@ -3977,6 +4007,17 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > I - representações fiscais para fins penais;
 > II - inscrições na Dívida Ativa da Fazenda Pública;
 > III - parcelamento ou moratória; e IV - incentivo, renúncia, benefício ou imunidade de natureza tributária cujo beneficiário seja pessoa jurídica.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q11 (gab. E · oficial)
+> **Trecho usado:** "representações fiscais para fins penais; inscrições na Dívida Ativa; parcelamento ou moratória"
+> **Como cobrou:** rol/lista fechada — Informações que podem ser divulgadas; a certa é "(E) As informações divulgadas não violam o sigilo fiscal."
+> **Lastro:** PDF p. 5 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q11]]
+
+> [!tip]- Lupa de prova: O que não é sigiloso
+> **O padrão:** lista de informações divulgadas, com pergunta sobre qual viola o sigilo. (padrão de 1 prova, não confirmado)
+> **A armadilha:** cada errada acusa um item que está no rol permitido.
+> **Como resolver:** representação penal, dívida ativa e parcelamento ou moratória podem ser divulgados.
+
 **Art. 198, §§4º-5º** (Incluídos pela LC 208/2024): a administração tributária pode <mark>requisitar informações cadastrais e patrimoniais</mark> do sujeito passivo a órgãos ou entidades, públicos ou privados, que operem cadastros e registros ou controlem operações de bens e direitos (§4º); e, <mark>independentemente de requisição</mark>, os órgãos e entidades da administração pública direta e indireta devem colaborar compartilhando essas bases de dados (§5º).
 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q39 (gab. B · oficial)
@@ -4319,13 +4360,18 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 
 ### Dívida Ativa Tributária (arts. 201 a 204 do CTN)
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/604?indice=1&materia=602)
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
-- **Protesto de CDA:** é constitucional e legítimo, por não restringir desproporcionalmente direitos fundamentais e não constituir sanção política (STF, Plenário, ADI 5.135/DF, 3 e 9/11/2016, Info 846). É possível o protesto de CDA (STJ, 2ª T., REsp 1.126.515/PR, 3/12/2013, Info 533). A validade do protesto de CDA de Fazenda estadual ou municipal <mark>não depende de prévia lei local</mark> autorizando essa cobrança (STJ, 1ª T., REsp 1.895.557/SP, 22/06/2021, Info 702). — *Resumo Jurisp. Trib., p. 27*
+- **Protesto de CDA:** <mark class="prova" style="background:rgba(0,170,170,0.28)">é constitucional e legítimo, por não restringir desproporcionalmente direitos fundamentais</mark> e não constituir sanção política (STF, Plenário, ADI 5.135/DF, 3 e 9/11/2016, Info 846). É possível o protesto de CDA (STJ, 2ª T., REsp 1.126.515/PR, 3/12/2013, Info 533). A validade do protesto de CDA de Fazenda estadual ou municipal <mark>não depende de prévia lei local</mark> autorizando essa cobrança (STJ, 1ª T., REsp 1.895.557/SP, 22/06/2021, Info 702). — *Resumo Jurisp. Trib., p. 27*
 - A ausência de **prévio processo administrativo** não gera nulidade da CDA nos tributos sujeitos a lançamento de ofício (STJ, 2ª T., AgRg no AREsp 370.295/SC, 1º/10/2013, Info 531). — *Resumo Jurisp. Trib., p. 27*
 - **Súmula STJ 560:** a indisponibilidade de bens e direitos do art. 185-A do CTN pressupõe o <mark>exaurimento das diligências</mark> na busca de bens penhoráveis, caracterizado quando infrutíferos o pedido de constrição de ativos financeiros e os ofícios aos registros públicos do domicílio do executado, ao Denatran ou aos Detrans. — *Resumo Jurisp. Trib., p. 22*
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q10 (gab. B · oficial)
+> **Trecho usado:** "Protesto de CDA: é constitucional e legítimo, por não restringir desproporcionalmente direitos fundamentais e não constituir sanção política (STF, Plenário, ADI 5.135/DF, 3 e 9/11/2016,…"
+> **Como cobrou:** jurisprudência — Protesto da CDA; a certa é "(B) A CDA pode ser levada a protesto perante Tabelião de Protesto de Títulos."
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q10]]
 
 *(CTN comentado, Guruja, p. 86–87)*
 
@@ -4355,7 +4401,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
     
 ### Certidão Negativa (arts. 205 a 208 do CTN)
-- [x] status [dom:: 4] [peso:: 3] [prova:: 4] ✅ 2026-09-20
+- [x] status [dom:: 4] [peso:: 3] [prova:: 5] ✅ 2026-09-20
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/605?indice=1&materia=602)
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
@@ -4376,7 +4422,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 *(CTN comentado, Guruja, p. 87–88)*
 
-**CPEN — certidão positiva com efeitos de negativa** (art. 206): créditos **não vencidos** (vincendos), créditos em **cobrança executiva com penhora efetivada** e <mark class="prova" style="background:rgba(0,170,170,0.28)">créditos com **exigibilidade suspensa**</mark>.
+**CPEN — certidão positiva com efeitos de negativa** (art. 206): <mark class="prova" style="background:rgba(0,170,170,0.28)">créditos **não vencidos** (vincendos)</mark>, créditos em **cobrança executiva com penhora efetivada** e <mark class="prova" style="background:rgba(0,170,170,0.28)">créditos com **exigibilidade suspensa**</mark>.
 
 > [!quote]- Texto literal: Art. 205 e Art. 206 (CTN Guruja, p. 87–88) · conferido no Planalto (07/12/2026)
 > Art. 205 A lei poderá exigir que a prova da quitação de determinado tributo, quando exigível, seja feita por certidão negativa, expedida à vista de requerimento do interessado, que contenha todas as informações necessárias à identificação de sua pessoa, domicílio fiscal e ramo de negócio ou atividade e indique o período a que se refere o pedido.
@@ -4384,6 +4430,11 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > Parágrafo único. A certidão negativa será sempre expedida nos termos em que tenha sido requerida e será fornecida dentro de 10 (dez) dias da data da entrada do requerimento na repartição.
 >
 > Art. 206 Tem os mesmos efeitos previstos no artigo anterior a certidão de que conste a existência de créditos não vencidos, em curso de cobrança executiva em que tenha sido efetivada a penhora, ou cuja exigibilidade esteja suspensa.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q13 (gab. C · oficial)
+> **Trecho usado:** "CPEN — certidão positiva com efeitos de negativa (art. 206): créditos não vencidos (vincendos), créditos em cobrança executiva com penhora efetivada e créditos com exigibilidade…"
+> **Como cobrou:** conceito — Crédito ainda não vencido; a certa é "(C) positiva com efeito de negativa."
+> **Lastro:** PDF p. 5 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q13]]
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q95 (gab. C · preliminar) e IBAM 2026 · Bragança Paulista · Q40 (gab. D · oficial)
 > **Trecho usado:** "CPEN — certidão positiva com efeitos de negativa (art. 206): créditos não vencidos (vincendos), créditos em cobrança executiva com penhora efetivada e créditos com exigibilidade suspensa."
@@ -4618,7 +4669,7 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 
 
 ## Repartição Constitucional de Receitas Tributárias.
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q53 (gab. E · oficial)
 > **Trecho usado:** "O quadro da CF/88 no PDF traz o art. 159, I: da arrecadação do IR, do IPI e do imposto do art. 153, VIII, a…"
@@ -4742,6 +4793,16 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 > III – dispor sobre o acompanhamento, pelos beneficiários, do cálculo das quotas e da liberação das participações previstas nos arts. 157, 158 e 159.
 >
 > Parágrafo único. O Tribunal de Contas da União efetuará o cálculo das quotas referentes aos fundos de participação a que alude o inciso II.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q3 (gab. D · oficial)
+> **Trecho usado:** "Art. 158, caput e § 1º: o texto completo do que pertence aos Municípios (I a IV) e dos critérios do ICMS (§ 1º: 65%,…"
+> **Como cobrou:** troca de termo — Repartição do ICMS com os Municípios após a EC 108; a certa é "(D) F – V – V."
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q3]]
+
+> [!tip]- Lupa de prova: Cota municipal do ICMS: mínimo × máximo
+> **O padrão:** percentual certo com o limite trocado. (padrão de 1 prova, não confirmado)
+> **A armadilha:** "65%, **no máximo**", quando a Constituição diz no mínimo.
+> **Como resolver:** 65% no mínimo pelo valor adicionado; até 35% por lei estadual, com ao menos 10 pontos para a educação.
 
 *(CF/88, ed. Senado 2026, pp. 109 e 163–164)*
 
@@ -5343,7 +5404,7 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 > - FGV, Câmara dos Deputados 2023 → art. 10: o órgão não pode exigir prova de regularidade de prepostos nem contrato do imóvel (salvo para comprovar o endereço); a I erra ao incluir os casos de **autorização prévia**, que são a exceção (gab. E, p. 4).
 
 ### Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)
-- [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-09-22
+- [x] status [dom:: 1] [peso:: 3] [prova:: 5] ✅ 2026-09-22
 
 *Isenção do IR sobre lucros distribuídos (art. 14), MEI (arts. 18-A a 18-F), Presunção de Omissão de Receita (art. 34) e Processo Administrativo/Judicial (arts. 39 a 41) têm headings próprios logo abaixo — fora da ordem de artigo dentro deste bloco, que segue os temas da Res. CGSN 140, não a numeração da LC 123.*
 
@@ -5582,6 +5643,16 @@ Cronograma da adoção do sublimite *(art. 9º, §2º; art. 11, p. 13–14)*:
 > § 6º Não compõem a receita bruta do ano-calendário imediatamente anterior ao da opção pelo Simples Nacional, para efeitos do disposto no inciso I do caput deste artigo, os valores:
 > I - destacados a título de IPI; e
 > II - devidos a título de ICMS retido por substituição tributária, pelo contribuinte que se encontra na condição de substituto tributário.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q5 (gab. E · oficial)
+> **Trecho usado:** "a) cigarros, cigarrilhas, charutos, filtros para cigarros, armas de fogo, munições e pólvoras, explosivos e detonantes;"
+> **Como cobrou:** exceção — Fábrica de charutos fora do Simples; a certa é "(E) A empresa não pode aderir ao Simples Nacional."
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q5]]
+
+> [!tip]- Lupa de prova: Atividade que não entra no Simples
+> **O padrão:** a banca descreve uma empresa pequena, simpática e artesanal, e pergunta como fica a adesão. (padrão de 1 prova, não confirmado)
+> **A armadilha:** as quatro erradas discutem qual tributo fica de fora, como se a adesão fosse possível.
+> **Como resolver:** olhe primeiro a atividade: charuto está na lista de vedações, e a análise acaba ali.
 
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q18 (gab. D · oficial)
 > **Trecho usado:** "XII - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos"
@@ -6295,7 +6366,7 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > **O erro clássico:** achar que todo valor recebido pelo sócio de uma empresa do Simples é isento — pró-labore e aluguel pagam IR normalmente, só a distribuição de lucro (dentro do limite) é que é isenta.
 
 ### Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q30 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -6348,6 +6419,16 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > I - o limite da receita bruta de que trata o § 1º e o inciso V do § 3º do art. 18-A desta Lei Complementar será de R$ 251.600,00 (duzentos e cinquenta e um mil e seiscentos reais);
 > II - o limite será de R$ 20.966,67 (vinte mil, novecentos e sessenta e seis reais e sessenta e sete centavos) multiplicados pelo número de meses compreendidos entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro, no caso de início de atividades de que trata o § 2º do art. 18-A desta Lei Complementar;
 > III - o valor mensal da contribuição de que trata o inciso X do § 1º do art. 13 desta Lei Complementar corresponderá ao valor resultante da aplicação da alíquota de 12% (doze por cento) sobre o salário-mínimo mensal.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q19 (gab. C · oficial)
+> **Trecho usado:** "Quem é MEI *(§1º)*: o empresário individual (art. 966 do Código Civil) ou o empreendedor rural que auferiu receita bruta, no ano-calendário anterior, de até…"
+> **Como cobrou:** exceção — MEI rural pode ter empregado; a certa é "(C) O empresário individual ou empreendedor, que exerça atividades de industrialização, comercialização e prestação de serviços no âmbito rural, desde que não tenha empregados, poderá enquadrar-se como…"
+> **Lastro:** PDF p. 6 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q19]]
+
+> [!tip]- Lupa de prova: MEI rural e empregado
+> **O padrão:** regra certa do MEI com um requisito a mais. (padrão de 1 prova, não confirmado)
+> **A armadilha:** "desde que **não tenha empregados**".
+> **Como resolver:** desconfie da condição acrescentada: MEI pode ter um empregado.
 
 > [!tip]- Lupa: MEI que pode e MEI que não pode
 > **A ideia em uma frase:** o MEI é um regime pequeno e fixo; as vedações do §4º barram estrutura (mais de um estabelecimento, startup, sócio em outra empresa), o empregado só entra dentro de uma regra estrita, e há dois desvios do padrão que a banca adora testar: o transportador de cargas (limite e alíquota maiores) e a empresa que contrata o MEI (que não se livra sozinha do INSS).
@@ -7907,7 +7988,7 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 
 
 ### 7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-10-05
+- [x] status [dom:: 2] [peso:: 3] [prova:: 4] ✅ 2026-10-05
 
 *(CTN comentado, Guruja, p. 20–22)*
 | Elemento | Descrição |
@@ -7918,6 +7999,11 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 | Base de cálculo | valor venal em condições normais de mercado à vista (CTN art. 38, § 1º, LC 227/26); critérios técnicos objetivos (§ 2º, I a IV); dever de divulgação pelo Fisco e garantia de procedimento contraditório específico (§ 3º); compartilhamento obrigatório pelos cartórios (§ 4º) |
 | Imunidades | integralização de capital social de PJ (limitada ao capital subscrito — STF Tema 796) e incorporação/fusão/cisão/extinção de PJ, salvo atividade imobiliária preponderante (CTN arts. 36 e 37) |
 | Contribuinte | qualquer das partes, conforme a lei municipal decidir |
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q8 (gab. B · oficial)
+> **Trecho usado:** "Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de direitos…"
+> **Como cobrou:** exceção — ITBI: servidão sim, hipoteca não; a certa é "(B) Sobre a instituição de servidão de passagem incide ITBI; sobre a instituição da hipoteca não incide qualquer imposto de transmissão."
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q8]]
 
 > [!tip]- Lupa: por que "exceto os de garantia"?
 > **Ideia:** o ITBI tributa a transferência de riqueza imobiliária. Direito real de **garantia** (hipoteca, anticrese) só assegura o pagamento de uma dívida: o credor não ganha uso, gozo nem propriedade do imóvel.
@@ -8102,7 +8188,7 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 
 
 ### ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 *(PDF 16, Impostos dos Estados e do DF, p. 7–49; julgados citados pelo PDF, em palavras próprias; conferir no STF/STJ antes de tratar como certo.)*
 
@@ -8158,6 +8244,16 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 | **Antecipação** sem substituição tributária: lei ordinária; **substituição tributária** progressiva: lei complementar | Tema 456 do STF (p. 45) |
 | Lei estadual com **convênio do CONFAZ** pode remitir créditos de benefícios julgados inconstitucionais | Tema 817 do STF (p. 46) |
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q4 (gab. B · oficial)
+> **Trecho usado:** "O DIFAL da EC 87/2015 depende de lei complementar; a LC 190/2022 observa só a noventena | Tema 1093 e ADI 7066 do STF (p.…"
+> **Como cobrou:** competência — DIFAL na compra pela internet; a certa é "(B) ao Estado do Espírito Santo o ICMS correspondente à diferença entre a alíquota interna do Estado do Espírito Santo e a alíquota interestadual."
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q4]]
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q23 (gab. D · oficial)
+> **Trecho usado:** "Na importação, o ICMS é do Estado do destinatário jurídico, onde quer que seja o desembaraço | Tema 520, RE 299.079 e RE 268.586 do…"
+> **Como cobrou:** jurisprudência — ICMS na importação por conta e ordem; a certa é "(D) O Estado do Espírito Santo."
+> **Lastro:** PDF p. 7 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q23]]
+
 > [!example]- Cobrado em prova (PDF 16, ICMS): 12 questões, 12 FGV (curadoria de 10/12/2026)
 > *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 16 entre parênteses.*
 >
@@ -8184,7 +8280,7 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 
 
 ### 10. ITCMD e IPVA (art. 155, I e III, CF)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q57 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -8217,6 +8313,16 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 - **Súmula 331 do STF:** incide ITCMD no inventário por **morte presumida**. *(p. 62)*
 - **RE 213.266 do STF:** é inconstitucional lei que vincula automaticamente a alíquota do ITCMD ao **teto** da resolução do Senado. *(p. 69)*
 - **RE 1.016.605 do STF (Tema 708):** o IPVA é do Estado do **<mark style="background:rgba(255,0,0,0.25)">domicílio do proprietário</mark>**, onde o veículo é licenciado e registrado. *(p. 76)*
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q28 (gab. B · oficial)
+> **Trecho usado:** "Tema 825 do STF e RE 851.108: os Estados não podem instituir ITCMD nas hipóteses do art. 155, § 1º, III (doador ou falecido com…"
+> **Como cobrou:** jurisprudência — ITCMD sobre bens no exterior; a certa é "(B) inconstitucional, porque a ausência de lei complementar da União, disciplinando a competência tributária, impede que o Estado Alfa legisle sobre a matéria."
+> **Lastro:** PDF p. 8 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q28]]
+
+> [!tip]- Lupa de prova: ITCMD no exterior
+> **O padrão:** lei estadual cobra antes da lei complementar. (padrão de 1 prova, não confirmado)
+> **A armadilha:** "lei complementar **do Estado**" ou competência plena por omissão da União.
+> **Como resolver:** para a prova de 2021, sem lei complementar federal não havia cobrança. Em prova atual, confira a regra provisória da EC 132/2023 (art. 16).
 
 > [!example]- Cobrado em prova (PDF 16, ITCMD e IPVA): 10 questões, 10 FGV (curadoria de 10/12/2026)
 > *Uma linha por questão, em palavras próprias. Página do PDF 16 entre parênteses.*

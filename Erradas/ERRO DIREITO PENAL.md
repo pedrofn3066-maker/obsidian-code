@@ -533,6 +533,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]]
 > > > **Fonte:** P1 - Penal:1987, 2281 e 2283; CP, arts. 317, § 1º, 332, parágrafo único, e 333, parágrafo único (inbox CP, L3937, L4077, L4081)
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Gerais) Q39 (gab. D, oficial) cobrou a consumação das corrupções ativa e passiva · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q39]]
 >
 > > [!question]- 24/11 16:18 · Penal · Treino de crimes contra a Administração Pública pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — cargo de chefia: aumento da TERÇA parte, não da metade (reincidente)
 > > Numa empresa pública, o diretor de um departamento e um servidor sem cargo de chefia praticam, cada um, um peculato. Quanto ao aumento de pena previsto para os crimes funcionais, é correto afirmar que
@@ -587,6 +589,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]]
 > > > **Fonte:** P1 - Penal:2281 e 1821; CP, art. 332, parágrafo único (inbox CP, L4077)
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Gerais) Q39 (gab. D, oficial) cobrou a consumação das corrupções ativa e passiva · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q39]]
 >
 > > [!question]- 24/11 16:18 · Penal · Treino de crimes contra a Administração Pública pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — resistência só vira reclusão se o ato NÃO se executa (reincidente)
 > > João insulta na rua, no dia seguinte, o fiscal que o autuou, por causa da autuação. Maria, com ameaça, tenta impedir que o fiscal apreenda mercadorias, mas a apreensão acaba sendo feita no mesmo dia. Pedro, sem violência nem ameaça, recusa-se a entregar documentos exigidos por ordem legal do fiscal. Essas condutas configuram, respectivamente,

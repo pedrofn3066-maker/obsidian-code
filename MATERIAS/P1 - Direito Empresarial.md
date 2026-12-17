@@ -12,6 +12,8 @@ peso_rs: 2
 prioridade_rs: complementar
 prova_rs: I
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Direito Empresarial
@@ -536,11 +538,16 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 > Parágrafo único. O juiz também julgará improcedente o pedido de recuperação judicial e decretará a falência do devedor se houver objeções, nos termos do art. 55, de credores titulares de mais da metade de qualquer uma das classes de créditos previstos no art. 83, computados na forma do art. 45, todos desta Lei.
 
 ### Convolação em falência
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - O juiz decreta a falência **durante a recuperação judicial** (art. 73): **I** por deliberação da assembleia (art. 42); **II** pela não apresentação do plano no prazo do art. 53; **III** quando não aplicado o plano alternativo dos credores ou ele for rejeitado; **IV** por descumprimento de obrigação do plano (art. 61, § 1º); **V** por descumprimento dos **parcelamentos** do art. 68 ou da transação do art. 10-C da Lei 10.522/2002; **VI** por **esvaziamento patrimonial** que implique liquidação substancial, em prejuízo de credores não sujeitos, inclusive as Fazendas Públicas.
 - O art. 73 não impede a falência por inadimplemento de obrigação não sujeita à recuperação (art. 94, I ou II) nem por ato de falência (art. 94, III) (§ 1º). No caso do inciso VI, os atos não ficam inválidos ou ineficazes: o juiz bloqueia o produto das alienações (§ 2º). A liquidação é **substancial** quando não sobram bens, direitos ou fluxo de caixa para manter a atividade (§ 3º).
 - Na convolação, os atos de administração, endividamento, oneração ou alienação praticados na recuperação **presumem-se válidos** se feitos na forma da lei (art. 74).
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q17 (gab. E · oficial)
+> **Trecho usado:** "O juiz decreta a falência durante a recuperação judicial (art. 73): I por deliberação da assembleia (art. 42); II pela não apresentação do plano no…"
+> **Como cobrou:** literalidade — Parcelamento fiscal descumprido na recuperação; a certa é "(E) a decretação da falência durante o processo de recuperação judicial."
+> **Lastro:** PDF p. 5 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q17]]
 
 *(Lei 11.101/2005, arts. 73 e 74; l.3030)*
 
@@ -1916,7 +1923,7 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 > [[P1 - Direito Empresarial#Administração: conselho de administração e diretoria]]: compara com a administração da S.A., em que os diretores podem não ser acionistas e têm mandato de até 3 anos.
 
 ### Sociedade cooperativa (arts. 1.093 a 1.096 do CC e Lei 5.764/1971)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Natureza jurídica, registro e regência** (CC, arts. 982, parágrafo único, 1.093 e 1.096; Enunciado 69 da I JDC; Lei 8.934/1994, art. 32, II, *a*): independentemente do seu objeto, a cooperativa é <mark style="background:#fff88f">**sempre sociedade simples**</mark> (e sociedade de pessoas, de natureza institucional/estatutária e finalidade **mutualística**, sem objetivo de lucro para si). ⚠️ Apesar de ser sociedade simples, a doutrina e a Lei de Registro de Empresas determinam sua **inscrição nas Juntas Comerciais** (Enunciado 69 do CJF e art. 32, II, *a*, da Lei 8.934/1994). Rege-se pelo Código Civil e pela **Lei 5.764/1971** e, no que a lei for omissa, pelas disposições da **sociedade simples** (art. 1.096). A criação de cooperativas **independe de autorização**, sendo vedada a interferência estatal em seu funcionamento (CF, art. 5º, XVIII), e cabe à **lei complementar** dar adequado tratamento tributário ao **ato cooperativo** (CF, art. 146, III, *c*). *(Aula 02, p. 30–31)*
 - **Oito características legais e ato cooperativo** (CC, art. 1.094; Lei 5.764/1971, arts. 3º e 79): (**I**) **variabilidade ou dispensa** do capital social (única sociedade que pode existir sem capital social); (**II**) número mínimo de sócios para compor a administração, **sem limite máximo**; (**III**) limitação do valor da soma de quotas por sócio; (**IV**) **intransferibilidade das quotas a terceiros estranhos**, <span class="g-cond">ainda que por herança</span>; (**V**) quórum da assembleia fundado no **número de sócios presentes**, e não no capital representado; (**VI**) **direito de cada sócio a um só voto** (*voto por cabeça*), tenha ou não capital a sociedade; (**VII**) distribuição dos resultados **proporcionalmente ao valor das operações** do sócio com a sociedade, podendo atribuir **juro fixo** ao capital realizado; (**VIII**) **indivisibilidade do fundo de reserva** entre os sócios, **ainda que em caso de dissolução**. O **ato cooperativo** (praticado entre a cooperativa e seus associados, ou entre cooperativas associadas, para os objetivos sociais) **não implica operação de mercado, nem contrato de compra e venda** de produto ou mercadoria (Lei 5.764/1971, art. 79). *(Aula 02, p. 32–33 e 84)*
@@ -1953,6 +1960,11 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 >
 > Art. 79. Denominam-se atos cooperativos os praticados entre as cooperativas e seus associados, entre estes e aquelas e pelas cooperativas entre si quando associados, para a consecução dos objetivos sociais.
 > Parágrafo único. O ato cooperativo não implica operação de mercado, nem contrato de compra e venda de produto ou mercadoria.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q21 (gab. B · oficial)
+> **Trecho usado:** "Oito características legais e ato cooperativo (CC, art. 1.094; Lei 5.764/1971, arts. 3º e 79): (I) variabilidade ou dispensa do capital social (única sociedade que…"
+> **Como cobrou:** literalidade — Ato cooperativo; a certa é "(B) entre as cooperativas e seus associados, entre estes e aquelas e pelas cooperativas entre si quando associadas, para a consecução dos objetivos sociais. O ato cooperativo não implica operação de…"
+> **Lastro:** PDF p. 6 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q21]]
 
 > [!info]- Ponte
 > [[P1 - Direito Empresarial#Registro de empresas (Lei 8.934/1994): Juntas, arquivamento e o que não se arquiva]]: o art. 32, II, *a*, da Lei 8.934/1994 inclui expressamente o arquivamento dos atos das cooperativas nas Juntas Comerciais. [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: o art. 5º, XVIII, da CF garante a criação de cooperativas sem autorização estatal.

@@ -12,6 +12,8 @@ peso_rs: 3
 prioridade_rs: importante
 prova_rs: II
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Fluência de Dados
@@ -2343,7 +2345,7 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 
 
 ## SQL: consulta, agregação, junção
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 - **Tipos de JOIN (junção explícita):**
   - `INNER JOIN` (ou apenas `JOIN`): retorna **somente** as linhas que têm correspondência nas duas tabelas.
@@ -2356,6 +2358,11 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
   - **`HAVING`** filtra **grupos DEPOIS** do `GROUP BY` — aceita funções de agregação (ex.: `HAVING SUM(valor) > 100000`).
   - **`COUNT(*)` × `COUNT(coluna)`:** `COUNT(*)` conta todas as linhas (inclusive `NULL`); `COUNT(coluna)` ignora os `NULL` daquela coluna.
   - **Ordem lógica de execução:** `FROM / JOIN` $\to$ `WHERE` $\to$ `GROUP BY` $\to$ `HAVING` $\to$ `SELECT` $\to$ `DISTINCT` $\to$ `ORDER BY` $\to$ `LIMIT`.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q42 (gab. D · oficial)
+> **Trecho usado:** "LEFT [OUTER] JOIN: retorna todas as linhas da tabela à esquerda + correspondências da direita (NULL onde não houver par)."
+> **Como cobrou:** cálculo — Linhas de LEFT JOIN e RIGHT JOIN; a certa é "(D) Sete/seis."
+> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q42]]
 
 > [!example] 📊 Figura: tipos de JOIN (Venn), ordem lógica de execução do SELECT e as 5 sublinguagens SQL
 > Figura ilustrativa (sem lastro). Visualiza exatamente o que cada JOIN retorna e por que `WHERE` e `HAVING` atuam em etapas diferentes do `SELECT`.
@@ -2373,6 +2380,11 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 - **Ordem das cláusulas** (p. 179): FROM, JOIN, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT.
 - **Erros comuns** (p. 232–233): coluna no SELECT que não está no `GROUP BY` nem numa agregação (`SELECT CIDADE, NOME, SUM(VALOR_COMPRA) FROM CLIENTES GROUP BY CIDADE`); subconsulta com `=` que devolve mais de um valor; subconsulta sem parênteses.
 - **Precedência dos operadores** (p. 217): 1 parênteses; 2 `*`, `/`, `%`; 3 `+`, `-`; 4 `||`; 5 comparação (`=`, `>`, `<`, `>=`, `<=`); 6 `IS [NOT] NULL`, `[NOT] LIKE`, `[NOT] IN`, `[NOT] BETWEEN`; 7 `NOT`; 8 <mark>`AND`</mark>; 9 `OR`. O AND é avaliado antes do OR.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q43 (gab. D · oficial)
+> **Trecho usado:** "O AND é avaliado antes do OR."
+> **Como cobrou:** cálculo — Filtro com NOT, OR e AND; a certa é "(D) 10 12040 12 / 10 12041 12 / 50 1497 12 / 50 1498 10"
+> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q43]]
 
 > [!warning]- Conferir: frases do PDF sem fonte normativa
 > O PDF afirma que "a única cláusula obrigatória do SELECT é o FROM" e que, "se houver um HAVING, antes deve existir um GROUP BY" (p. 179). Conferir na documentação do SGBD antes de tratar como regra de prova. A lista de precedência do mapa mental (p. 257) também difere da do texto (p. 217): põe IS NULL, IS NOT NULL, LIKE, IN, NOT IN, BETWEEN e NOT BETWEEN em níveis separados.

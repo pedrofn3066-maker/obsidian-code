@@ -12,6 +12,8 @@ peso_rs: 3
 prioridade_rs: crítico
 prova_rs: II
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 ## Percentual de cobrança (VINTEUM Fiscal 4.0)
@@ -166,6 +168,11 @@ Componente central da transparência contábil do setor público. Engloba as dem
 
 **Usuários primários:** <mark class="prova" style="background:rgba(0,170,170,0.28)">usuários de serviços e seus representantes (Legislativo) + provedores de recursos e seus representantes</mark>. <mark style="background:rgba(255,0,0,0.25)">Outros usuários (analistas, mídia, agências de risco, entidades de auditoria)</mark> usam a informação, mas <mark style="background:rgba(255,0,0,0.25)">não é para eles que o RCPG é feito</mark>.
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q51 (gab. E · oficial)
+> **Trecho usado:** "Usuários primários: usuários de serviços e seus representantes (Legislativo) + provedores de recursos e seus representantes. Outros usuários (analistas, mídia, agências de risco, entidades de…"
+> **Como cobrou:** rol/lista fechada — Usuários primários do RCPG; a certa é "(E) Os cidadãos que recebem os serviços de entidades do setor público."
+> **Lastro:** PDF p. 14 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q51]]
+
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q69 (gab. C · preliminar)
 > **Trecho usado:** "usuários de serviços e seus representantes (Legislativo) + provedores de recursos e seus representantes"
 > **Como cobrou:** exceção — a certa é "(C) a associação de moradores e o deputado estadual, pois representam, respectivamente, usuários dos serviços e o Poder Legislativo"; (A) inclui o banco de fomento como provedor e (D) usa a "prerrogativa de exigir relatórios específicos"
@@ -253,6 +260,11 @@ Base da Estrutura Conceitual (Possati, p. 6–14): o objetivo da maioria das ent
 > (b) Demonstrações Contábeis de Propósito Geral (Demonstrações Contábeis) para a prestação de contas e responsabilização (accountability) e tomada de decisão ao nível da entidade, incluindo as demonstrações contábeis consolidadas do governo.
 >
 > [...] é improvável que os RCPGs forneçam todas as informações que os usuários necessitem para fins de prestação de contas e responsabilização (accountability) e tomada de decisão. Consequentemente, os usuários dos serviços e os provedores de recursos podem também considerar informação de outras fontes, inclusive os relatórios sobre as condições econômicas atuais e projetadas, orçamentos e conjunturas governamentais, além de informação sobre as iniciativas de políticas governamentais não relatadas nos RCPGs.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q52 (gab. D · oficial)
+> **Trecho usado:** "(a) Estatísticas de Finanças Públicas (EFP) do Setor Governo Geral (SGG), com o propósito de permitir a análise macroeconômica e a tomada de decisão; e"
+> **Como cobrou:** conceito — Estatísticas fiscais × demonstrações contábeis; a certa é "(D) As EFP têm, entre seus objetivos, a definição da política fiscal e a avaliação de seus impactos, enquanto as DC fornecem informações para prestação de contas e tomada de decisão."
+> **Lastro:** PDF p. 14 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q52]]
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, características do setor público e informação dos RCPGs)
 > - FGV, TRT-24 2025 (Analista Judiciário) → o desempenho só é avaliado **em parte** pela situação patrimonial, pelo desempenho e pelos fluxos de caixa porque o objetivo principal é **prestar serviços**, não dar lucro (gab. C, PDF 15 p. 78).

@@ -96,6 +96,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
 > > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:5910` · CF, art. 103; FGV TJ-AL 2017 (#59267523)
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** ✅ Condiz — FGV 2021 SEFAZ-ES (Gerais) Q26 (gab. E, oficial) cobrou a mesma regra: ADC só de lei federal · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q26]]
 >
 > > [!question]- 14/12 19:44 · Direito Constitucional · Treino de Intervenção federal por descumprimento de lei federal pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — recusa à execução de lei federal: intervenção provocada, representação só do PGR ao STF
 > > O Poder Executivo do Estado Alfa descumpre reiteradamente leis federais. Sobre a intervenção federal, é correto afirmar que
@@ -329,6 +331,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
 > > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:4044` · CF, art. 102, I, a, e art. 97 (Planalto)
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** ✅ Condiz — FGV 2021 SEFAZ-ES (Gerais) Q26 (gab. E, oficial) cobrou a mesma regra: ADC só de lei federal · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q26]]
 >
 > > [!question]- 07/12 18:18 · Direito Constitucional · Treino de cabimento do mandado de segurança pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — não cabe MS contra lei em tese; MS coletivo dispensa autorização
 > > A Associação Delta impetrou mandado de segurança contra lei federal recém-publicada. Alegou apenas que a lei é inconstitucional em abstrato, sem nenhum ato concreto de aplicação. Diante desse cenário, é **correto** afirmar que
@@ -382,6 +386,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
 > > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:4044` · CF, arts. 97, 102, I, a, e 125, § 2º (Planalto)
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** ✅ Condiz — FGV 2021 SEFAZ-ES (Gerais) Q26 (gab. E, oficial) cobrou a mesma regra: ADC só de lei federal · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q26]]
 >
 > > [!question]- 07/12 18:57 · Direito Constitucional · Treino de sequestro de precatório pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — sequestro: a requerimento do credor, pelo Presidente do Tribunal, só em 2 hipóteses
 > > O Estado Gama não incluiu no orçamento a verba de um precatório apresentado a tempo e pagou credores posteriores antes de Ana. Diante desse cenário, é **correto** afirmar que
@@ -1950,6 +1956,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] — tópico de isenções heterônomas.
 > > > **Fonte:** lastro é o dispositivo e o Tema do STF (RE 543.943), não a questão (item ilustrativo da /aula).
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Específicos) Q15 (gab. A, oficial) cobrou a isenção heterônoma dada pelo Estado (IPTU) · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q15]]
 
 ### 12/10
 

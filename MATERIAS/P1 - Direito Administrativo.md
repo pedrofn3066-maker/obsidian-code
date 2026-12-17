@@ -172,6 +172,11 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 - **Nepotismo (SV 13)**: veda nomear cônjuge, companheiro ou parente até o 3º grau, em linha reta, colateral ou por afinidade, da autoridade nomeante ou de servidor da mesma pessoa jurídica em direção, chefia ou assessoramento, para cargo em comissão, de confiança ou função gratificada, em qualquer Poder e esfera, **incluídas as designações recíprocas** (nepotismo cruzado). A vedação decorre direto da CF, sem lei; desde a Lei 14.230/2021 é também improbidade (Lei 8.429/1992, art. 11, XI) (PDF 1, p. 20–21). O PDF trata o nepotismo dentro da moralidade, e os gabaritos FGV alternam entre moralidade e impessoalidade.
 - <mark style="background:#fff88f">Cargo de natureza política</mark> (secretário, ministro): a SV 13 não se aplica automaticamente. Só há nepotismo se faltar qualificação técnica ao nomeado ou houver troca de favores ou fraude à lei (Rcl 7.590/PR; Rcl 17.102/SP) (PDF 1, p. 20).
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q29 (gab. D · oficial)
+> **Trecho usado:** "Nepotismo (SV 13): veda nomear cônjuge, companheiro ou parente até o 3º grau, em linha reta, colateral ou por afinidade, da autoridade nomeante ou de…"
+> **Como cobrou:** jurisprudência — Chefia por parente e cargo efetivo; a certa é "(D) não precisa ser removido, pois o STF deu interpretação, conforme a Constituição, ao mencionado dispositivo da Constituição Estadual, que é considerado válido somente quando incidir sobre os cargos de…"
+> **Lastro:** PDF p. 8 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q29]]
+
 > [!tip]- Lupa: nome do gestor na publicidade oficial
 > - **A ideia em uma frase**: o art. 37, § 1º, veda a **promoção pessoal**, não toda menção ao nome; nas questões de 2025 e 2026 a FGV cobrou exatamente esse limite.
 > - **Passo a passo**: (1) a peça tem caráter educativo, informativo ou de orientação social? (2) nomes, símbolos ou imagens servem para promover a autoridade? Se a resposta a (1) é sim e a (2) é não, a publicidade pode ser feita, mesmo que traga benefício indireto ao gestor.
@@ -3332,7 +3337,7 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 
 
 ### Abrangência, diretrizes, alcance e transparência ativa (arts. 1º a 8º-B)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Lei nacional (art. 1º):** regulamenta o art. 5º, XXXIII, o art. 37, § 3º, II, e o art. 216, § 2º, da CF; aplica-se à administração direta e indireta de **todos os Poderes e esferas** (inclusive Tribunais de Contas, Ministério Público e **estatais em regime concorrencial** — empresas públicas, sociedades de economia mista e entidades controladas) (PDF 22, p. 4–5 e 8).
 - **Entidades privadas sem fins lucrativos (art. 2º):** sujeitam-se à LAI no que couber quando recebem recursos públicos (orçamento, subvenções, contrato de gestão, termo de parceria, convênios etc.) para ações de interesse público, mas a publicidade restringe-se à **parcela dos recursos públicos recebidos e à sua destinação** (PDF 22, p. 4–5). ⚠️ Concessionária de serviço público com fins lucrativos não é sujeito passivo direto do pedido de LAI (p. 135).
@@ -3345,7 +3350,7 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
   - negativa de acesso **sem fundamentação** sujeita o responsável às medidas disciplinares do art. 32 (§ 4º);
   - **extravio da informação:** o interessado pode requerer à autoridade competente a **imediata abertura de sindicância** (§ 5º); o responsável pela guarda tem <span class="g-prazo">10 dias</span> para justificar e indicar testemunhas (§ 6º) (PDF 22, p. 22–23).
 - **Municípios de até 10.000 habitantes (art. 8º, § 4º):** dispensados da divulgação obrigatória na internet, mas <mark style="background:#fff88f">mantida a divulgação em tempo real da execução orçamentária e financeira</mark> (LRF, art. 73-B) (PDF 22, p. 27).
-- **Remuneração nominal de servidores (STF, ARE 652.777, Tema 483, 23/04/2015):** é legítima a publicação, inclusive em sítio eletrônico, dos nomes dos servidores e do valor dos vencimentos e vantagens pecuniárias — sem expor CPF, RG ou endereço residencial (PDF 22, p. 28).
+- **Remuneração nominal de servidores (STF, ARE 652.777, Tema 483, 23/04/2015):** <mark class="prova" style="background:rgba(0,170,170,0.28)">é legítima a publicação, inclusive em sítio eletrônico, dos nomes dos servidores e do valor dos vencimentos</mark> e vantagens pecuniárias — sem expor CPF, RG ou endereço residencial (PDF 22, p. 28).
 - **Sistema S e Conselhos Profissionais (arts. 8º-A e 8º-B):** Serviços Sociais Autônomos destinatários de contribuições ou recursos federais de contrato de gestão devem divulgar plano de cargos/salários, quantitativo por cargo e faixa **com nome do empregado e cargo**, parcelas remuneratórias/indenizatórias (inclusive jetons) e funções gratificadas (art. 8º-A); Conselhos de Fiscalização Profissional divulgam, de forma nominal e individualizada, as parcelas remuneratórias e indenizatórias dos empregados (art. 8º-B) (PDF 22, p. 28–29).
 - **Verba indenizatória de parlamentar:** tem natureza pública; <mark>o sigilo genérico não se justifica</mark> por segurança ou intimidade (Passo Estratégico, PDF 26, p. 31).
 
@@ -3357,6 +3362,11 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 > **LAI, art. 4º:** "VI - disponibilidade: qualidade da informação que pode ser conhecida e utilizada por indivíduos, equipamentos ou sistemas autorizados; VII - autenticidade: qualidade da informação que tenha sido produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema; VIII - integridade: qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino; IX - primariedade: qualidade da informação coletada na fonte, com o máximo de detalhamento possível, sem modificações."
 >
 > **STF, ARE 652.777 (Tema 483, 23/04/2015):** "É legítima a publicação, inclusive em sítio eletrônico mantido pela Administração Pública, dos nomes dos seus servidores e do valor dos correspondentes vencimentos e vantagens pecuniárias."
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q31 (gab. A · oficial)
+> **Trecho usado:** "é legítima a publicação, inclusive em sítio eletrônico, dos nomes dos servidores e do valor dos vencimentos"
+> **Como cobrou:** jurisprudência — Remuneração de servidor na internet; a certa é "(A) não merece prosperar, eis que é legítima a publicação, inclusive em sítio eletrônico mantido pela Administração Pública, dos nomes dos seus servidores e do valor dos correspondentes vencimentos e…"
+> **Lastro:** PDF p. 9 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q31]]
 
 > [!info]- Ponte
 > - [[P1 - Administração e Governança Pública#LAI: conceitos, abrangência e diretrizes]]: tabela completa dos 9 conceitos do art. 4º e lupa integridade × autenticidade × primariedade.
@@ -3518,7 +3528,7 @@ Quadro: autoridades competentes para classificar sigilo na Administração Feder
 > - FGV, TCE-PA 2024 (Auditor) → informações pessoais relativas à intimidade, vida privada, honra e imagem têm acesso restrito independentemente de classificação por até 100 anos da produção (art. 31, § 1º, I) (gab. A, p. 120).
 
 ## - Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).
-- [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 2] [prova:: 3] ✅ 2026-09-22
 
 **Alcance (art. 1º):** aplica-se ao tratamento de dados por pessoa natural ou jurídica, de direito público ou privado, inclusive nos meios digitais. Parágrafo único (EC 115/2022 + Lei nº 13.853): as normas gerais são de interesse nacional e devem ser observadas pela União, Estados, DF e Municípios.
 
@@ -3533,6 +3543,11 @@ Quadro: autoridades competentes para classificar sigilo na Administração Feder
 **Aplicação extraterritorial (art. 3º)** — hipóteses alternativas (basta uma): a operação de tratamento ocorre no território nacional; ou a atividade tem por objetivo ofertar bens ou serviços a indivíduos no Brasil; ou os dados foram coletados no território nacional.
 
 **Glossário (art. 5º):** <mark style="background:rgba(240, 200, 0, 0.2)">dado pessoal</mark> — informação relacionada a pessoa natural identificada ou identificável; <mark style="background:rgba(240, 200, 0, 0.2)">dado pessoal sensível</mark> — origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico vinculado a pessoa natural; anonimização; <mark style="background:rgba(240, 200, 0, 0.2)">controlador</mark> (decide sobre o tratamento) × <mark style="background:rgba(240, 200, 0, 0.2)">operador</mark> (trata em nome do controlador) × <mark style="background:rgba(240, 200, 0, 0.2)">encarregado</mark> (canal de comunicação); consentimento deve ser livre, informado e inequívoco.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q45 (gab. C · oficial)
+> **Trecho usado:** "Glossário (art. 5º): dado pessoal — informação relacionada a pessoa natural identificada ou identificável; dado pessoal sensível — origem racial ou étnica, convicção religiosa, opinião…"
+> **Como cobrou:** rol/lista fechada — O que não é dado sensível; a certa é "(C) Data de nascimento."
+> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q45]]
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q30 (gab. D · preliminar)
 > **Trecho usado:** "controlador (decide sobre o tratamento) × operador (trata em nome do controlador) × encarregado (canal de comunicação)"
@@ -6380,7 +6395,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, DNIT 2024 → no modo de disputa **aberto** não cabe **técnica e preço** (art. 56, § 2º) (gab. A, p. 216).
 
 ### Contratação direta (arts. 72 a 75)
-- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-02
+- [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-10-02
 - **Advogado por inexigibilidade (RE 656.558):** é <mark>constitucional</mark>, se preenchidos os requisitos da lei e sem impedimento específico para a contratação (Passo Estratégico, PDF 26, p. 28).
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q44 (gab. E · oficial)
@@ -6415,6 +6430,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Atenção para Pegadinhas de Prova no art. 75**:
   - A contratação de profissional de **notória especialização para compor comissão de julgamento de técnica** é caso de **DISPENSA** de licitação (art. 75, XIII), e não de inexigibilidade!
   - O remanescente de obra ou serviço deixou de figurar no rol de dispensa do art. 75 e foi transferido para o regime do **art. 90, § 7º**.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q32 (gab. B · oficial)
+> **Trecho usado:** "V — Aquisição ou locação de imóvel com características singulares de localização e instalações (na Lei 8.666 era dispensa; na Lei 14.133 tornou-se inexigibilidade)."
+> **Como cobrou:** conceito — Locação de imóvel singular; a certa é "(B) inexigibilidade de licitação, mediante certificação da inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto, e justificativas que demonstrem a singularidade do imóvel a ser…"
+> **Lastro:** PDF p. 10 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q32]]
 
 
 - **Art. 72 — instrução do processo:** a contratação direta (inexigibilidade e dispensa) é instruída com: (I) documento de formalização de demanda e, se for o caso, ETP, análise de riscos, termo de referência, projeto básico ou executivo; (II) estimativa de despesa (art. 23); (III) parecer jurídico e pareceres técnicos, se for o caso; (IV) compatibilidade com a previsão orçamentária; (V) comprovação de que o contratado atende à habilitação e à qualificação mínima; (VI) <mark style="background:#fff88f">razão da escolha do contratado</mark>; (VII) <mark style="background:#fff88f">justificativa de preço</mark>; (VIII) autorização da autoridade competente. Parágrafo único: o ato que autoriza a contratação ou o extrato do contrato é divulgado e mantido em sítio eletrônico oficial. *(PDF p.2)*
@@ -8877,7 +8897,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
     
 ### Funções, Cargos e Empregos Públicos
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Fim da Obrigatoriedade do Regime Jurídico Único (STF — Julgamento da ADI 2.135 em 2024)**:
   - O STF validou a redação dada pela Emenda Constitucional nº 19/1998 ao *caput* do art. 39 da CF, assentando que **não há mais obrigatoriedade constitucional de instituição de Regime Jurídico Único estatutário** para todos os servidores da administração direta, autarquias e fundações.
@@ -8914,6 +8934,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Ressalvados impedimentos de ordem infraconstitucional, não há óbice constitucional a que o servidor efetivo aposentado compulsoriamente permaneça no cargo comissionado que já desempenhava ou a que seja nomeado para cargo de livre nomeação e exoneração, uma vez que não se trata de continuidade ou criação de vínculo efetivo com a Administração
 >
 > Art. 40, § 13 (CF): "Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social."
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q33 (gab. E · oficial)
+> **Trecho usado:** "Comissionado e aposentadoria: o servidor efetivo aposentado compulsoriamente pode permanecer no cargo comissionado ou ser nomeado para outro (Tema 763); o ocupante exclusivamente de cargo…"
+> **Como cobrou:** jurisprudência — Cargo em comissão depois dos 75; a certa é "(E) pode ser nomeado para o cargo em comissão que lhe foi oferecido, pois os servidores ocupantes de cargo exclusivamente em comissão não se submetem à regra da aposentadoria compulsória, não havendo que…"
+> **Lastro:** PDF p. 10 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q33]]
 
 > [!warning]- Numeração da súmula do STJ
 > A apostila (aula 3, p. 24) numera como **Súmula 286 do STJ** o enunciado "O diploma ou habilitação legal para o exercício do cargo deve ser exigido na posse e não na inscrição para o concurso público". Não confirmei a numeração na fonte do STJ; antes de memorizar o número, conferir. O conteúdo está certo.
@@ -10362,7 +10387,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, IMBEL 2021 (Comprador) → quem se recusa a prestar a declaração de bens no prazo é punido com **demissão** (gab. A) (p. 219).
 
 ### Apuração e ação de improbidade (arts. 14 a 18-A)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
 **Apuração administrativa e pelo MP**
 
@@ -10405,6 +10430,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 | Prazo para negociar (art. 17, § 10-A) | interrupção do prazo da contestação por até 90 dias |
 | Conteúdo possível | mecanismos de integridade, auditoria, incentivo à denúncia e códigos de ética |
 | Descumprimento | impedimento de novo acordo por 5 anos, contados do conhecimento do descumprimento pelo MP |
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q34 (gab. A · oficial)
+> **Trecho usado:** "Momento (§ 4º) | no curso da investigação, no curso da ação ou na execução da sentença condenatória"
+> **Como cobrou:** jurisprudência — Acordo de não persecução em fase recursal; a certa é "(A) possível a celebração de acordo de não persecução cível no âmbito da ação de improbidade administrativa em fase recursal, mediante homologação judicial."
+> **Lastro:** PDF p. 11 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q34]]
 
 **Sentença**
 

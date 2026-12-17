@@ -12,6 +12,8 @@ peso_rs: 3
 prioridade_rs: importante
 prova_rs: II
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Tecnologia da Informação
@@ -658,7 +660,7 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 > - FGV, BADESC 2010 → emissor e receptor com a mesma chave = chave simétrica (gab. C) (p. 140).
 
 #### Hash, certificado digital e ICP-Brasil: complementos
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 **Hash** *(Estratégia, Segurança da Informação, p. 59-62)*
 
@@ -686,6 +688,11 @@ Propriedades de uma boa função hash: unidirecional, determinística e resisten
 | A2/S2 | software | RSA 1024 ou 2048 | smartcard ou token USB | 2 anos |
 | A3/S3 | hardware | RSA 1024 ou 2048 | smartcard ou token USB | 5 anos |
 | A4/S4 | hardware | RSA 2048 ou 4096 | smartcard ou token USB | 6 anos |
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q46 (gab. B · oficial)
+> **Trecho usado:** "A1/S1 | software | RSA 1024 ou 2048 | disco rígido ou pendrive | 1 ano"
+> **Como cobrou:** conceito — Certificado A1 × A3; a certa é "(B) I, III e IV, somente."
+> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q46]]
 
 Série **A** (assinatura): confirmação de identidade na web, em e-mails, VPNs e documentos, com verificação de integridade. Série **S** (sigilo): codificação de documentos, bases de dados e mensagens sigilosas. Cobrado pela FCC na SEFAZ-PE 2014 (Auditor Fiscal do Tesouro Estadual): as séries I e II eram **A e S**. *(p. 80-81)*
 

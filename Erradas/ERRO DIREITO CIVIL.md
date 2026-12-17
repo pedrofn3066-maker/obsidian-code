@@ -606,7 +606,7 @@ tags:
 > > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **já estava** (art. 191, linha 614 em diante); grifei em vermelho `depois que a prescrição se consumar`.
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md` (art. 191 e bullet do art. 192) · reincidente: arts. 191, 192, 193 e 196 errados em 25/10
 > >
-> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].; ✅ Condiz — FGV 2021 SEFAZ-ES (Gerais) Q36 (gab. C, oficial) cobrou a renúncia tácita, depois de consumada a prescrição (art. 191) · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q36]]
 >
 > > [!question]- 26/10 09:17 · Direito Civil · Treino de prescrição e decadência (estilo FCC, item ilustrativo, sem lastro de prova) — decadência legal: o juiz conhece de ofício
 > > Segundo o Código Civil, a respeito da prescrição e da decadência, é correto afirmar:
@@ -1074,7 +1074,7 @@ tags:
 > > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **já estava, em parte**: o art. 191 está com "pode ser expressa ou tácita" grifado (linha 614); os arts. 192, 193 e 196 não aparecem como texto de lei.
 > > > **Fonte:** comentário do TEC (arts. 191, 192, 193 e 196, CC; Gonçalves, 15. ed.) · cofre `MATERIAS/P1 - Direito Civil.md:614`
 > >
-> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].; ✅ Condiz — FGV 2021 SEFAZ-ES (Gerais) Q36 (gab. C, oficial) cobrou a renúncia tácita à prescrição (art. 191) · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q36]]
 >
 > > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Analista de Gestão em Metrologia e Qualidade Industrial, IPEM PE, 2026, #3821642) — LINDB: vigência, correção antes da vigência e Estados estrangeiros (art. 1º)
 > > Antes de entrar em vigor, ocorreu nova publicação do texto de determinada lei, destinada à correção. Nessa situação, sabendo-se que essa lei não previu o início de sua vigência, em conformidade com a Lei de Introdução às Normas do Direito Brasileiro, para que a referida lei comece a vigorar em todo pais, o prazo de

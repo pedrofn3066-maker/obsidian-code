@@ -13,6 +13,8 @@ peso_rs: 2
 prioridade_rs: importante
 prova_rs: I
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Auditoria
@@ -700,7 +702,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > - [[#- Documentação de Auditoria/Papéis de Trabalho.]]: a regra geral da documentação (NBC TA 230); o item 12 é a parte dela que cabe ao planejamento.
 
 ### Auditoria inicial (NBC TA 300, item 13 e A22)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - Antes de começar uma auditoria inicial, o auditor: (a) aplica os procedimentos de controle de qualidade (NBC TA 220) de **aceitação do cliente** e do trabalho; (b) **contata o auditor antecessor**, se houve troca, conforme os requisitos éticos (aula 3, p. 17, em paráfrase do PDF).
 - A finalidade do planejamento **não muda** entre auditoria inicial e recorrente; na inicial, o auditor pode **estender** o planejamento por falta de experiência anterior e considerar: contato com o antecessor para revisar seus papéis de trabalho (salvo proibição legal); assuntos discutidos com a administração na escolha do auditor; procedimentos sobre os **saldos iniciais**; e procedimentos extras do controle de qualidade da firma (A22) (aula 3, p. 23–24).
@@ -725,6 +727,11 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 | Saldos iniciais com **distorção relevante** no período corrente, sem registro ou divulgação adequados | <mark>**ressalva ou adversa**</mark> | 11 |
 | Política contábil **não uniforme**, ou mudança de política mal registrada ou divulgada | **ressalva ou adversa** | 12 |
 | Modificação do **antecessor** que continua relevante | o relatório atual **também traz modificação** | 13 |
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q59 (gab. E · oficial)
+> **Trecho usado:** "Saldos iniciais com distorção relevante no período corrente, sem registro ou divulgação adequados | ressalva ou adversa | 11"
+> **Como cobrou:** rol/lista fechada — Auditoria inicial e saldos iniciais; a certa é "(E) I, II e III."
+> **Lastro:** PDF p. 16 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q59]]
 
 ⚠️ Faltou evidência, não cabe adversa: a adversa exige ter obtido a evidência e concluído que há distorção. É a lógica dos seus dois erros de 29/09 ([[ERRO AUDITORIA#29/09]]).
 
@@ -1472,7 +1479,7 @@ _Representação_:
 
 
 ### Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Responsabilidades (NBC TA 240 R1, itens 4–7 e 10; PDF Aud. 7, p. 7–8 e 74–80):**
 - **Prevenção e detecção da fraude:** a **principal responsabilidade** é dos **responsáveis pela governança da entidade e da sua administração** (criar cultura de honestidade/ética, prevenção e dissuasão). O auditor **não** tem essa responsabilidade principal e **não** estabelece juridicamente se houve fraude.
@@ -1488,7 +1495,7 @@ _Representação_:
 **Ceticismo, respostas globais e burla de controles (itens 12–14, 30, 32–33; PDF Aud. 7, p. 8–10):**
 - **Ceticismo profissional:** manter durante toda a auditoria, **não obstante a experiência passada** sobre honestidade da administração; se houver indício de documento inautêntico ou resposta inconsistente, **investigar**.
 - **Respostas globais (item 30):** (a) alocar e supervisionar pessoal conforme conhecimento, aptidão, capacidade e risco; (b) avaliar políticas contábeis subjetivas/complexas; (c) incorporar **elemento de imprevisibilidade** na natureza, época e extensão dos procedimentos (nunca com anúncio prévio rotineiro).
-- **Risco de burla de controles pela administração (itens 32–33):** está **presente em todas as entidades** e é sempre tratado como **risco significativo**. Independentemente da avaliação, o auditor **deve**: (a) testar lançamentos no livro diário/razão e ajustes (especialmente de fim de período); (b) revisar estimativas contábeis em busca de vícios/tendenciosidade; (c) avaliar a justificativa de negócio de **operações significativas fora do curso normal** (indicadores de alerta: forma excessivamente complexa, falta de discussão com governança e documentação inadequada, mais ênfase no tratamento contábil que na razão econômica, partes relacionadas não consolidadas sem revisão/aprovação).
+- **Risco de burla de controles pela administração (itens 32–33):** está **presente em todas as entidades** e é sempre tratado como **risco significativo**. Independentemente da avaliação, o auditor **deve**: (a) testar lançamentos no livro diário/razão e ajustes (especialmente de fim de período); (b) revisar estimativas contábeis em busca de vícios/tendenciosidade; (c) avaliar a justificativa de negócio de **<mark class="prova" style="background:rgba(0,170,170,0.28)">operações significativas fora do curso normal</mark>** (indicadores de alerta: forma excessivamente complexa, falta de discussão com governança e documentação inadequada, mais ênfase no tratamento contábil que na razão econômica, partes relacionadas não consolidadas sem revisão/aprovação).
 
 > [!quote]- Texto literal: NBC TA 240 (R1), itens 4, 5, 6, 7, 10, 30 e 32 (PDF Aud. 7, p. 8–10 e 75–79)
 > 4. A principal responsabilidade pela prevenção e detecção da fraude é dos responsáveis pela governança da entidade e da sua administração. (...)
@@ -1498,6 +1505,11 @@ _Representação_:
 > 10. Os objetivos do auditor são: (a) identificar e avaliar os riscos de distorção relevante nas demonstrações contábeis decorrente de fraude; (b) obter evidências de auditoria suficientes e apropriadas sobre os riscos identificados de distorção relevante decorrente de fraude, por meio da definição e implantação de respostas apropriadas; e (c) responder adequadamente face à fraude ou à suspeita de fraudes identificada durante a auditoria.
 > 30. Ao determinar respostas globais para enfrentar os riscos avaliados de distorção relevante nas demonstrações contábeis, o auditor deve: (a) alocar e supervisionar o pessoal (...); (b) avaliar se a seleção e a aplicação de políticas contábeis (...) podem ser indicadores de informação financeira fraudulenta (...); e (c) incorporar elemento de imprevisibilidade na seleção da natureza, época e extensão dos procedimentos de auditoria.
 > 32. (...) Embora o nível do risco de burlar controles pela administração varie de entidade para entidade, o risco, não obstante, está presente em todas as entidades. Como tal burla pode ocorrer de maneira imprevisível, ela é um risco de distorção relevante decorrente de fraude e, portanto, um risco significativo.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q60 (gab. B · oficial)
+> **Trecho usado:** "operações significativas fora do curso normal"
+> **Como cobrou:** exceção — Indícios em transações fora do curso normal; a certa é "(B) A administração realiza apenas operações à vista."
+> **Lastro:** PDF p. 16 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q60]]
 
 > [!tip]- Lupa: fraude × erro e administração × empregados (campeãs da FGV 2023–2024)
 > **A ideia:** a FGV repete à exaustão dois pares de comparação: (1) **fraude > erro** (motivo: ocultação sofisticada e conluio); (2) **administração > empregados** (motivo: capacidade de manipular registros e burlar controles).
@@ -1663,7 +1675,7 @@ Resumo tec:
 > **Como resolver:** Menor risco aceito = amostra maior; o risco de amostragem nunca é eliminado; toda unidade da população deve ter chance de ser selecionada.
 
 ### Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Objetivo e definição (NBC TA 530, itens 4 e 5):** aplicar procedimentos de auditoria em **menos de 100%** dos itens de população relevante, de maneira que **todas as unidades de amostragem tenham a mesma chance de serem selecionadas**, para proporcionar **base razoável** para o auditor concluir quanto à população *(PDF 6, pp. 3–18)*.
 - **Amostragem estatística × não estatística:** a **estatística** reúne cumulativamente (i) seleção **aleatória** dos itens da amostra e (ii) uso da **teoria das probabilidades** para avaliar os resultados, incluindo a **mensuração do risco de amostragem**. A escolha entre estatística e não estatística é questão de **julgamento do auditor** — ⚠️ **o tamanho da amostra NÃO é critério válido** para distinguir uma da outra *(ALE-RO 2018)*. Na não probabilística/não estatística, **não** é possível estimar matematicamente o erro amostral *(TRF-1 2024)*.
@@ -1682,6 +1694,11 @@ Resumo tec:
 | Uso de **outros procedimentos substantivos** direcionados à mesma afirmação (detalhes) | **Diminui** | Inversa |
 | **Estratificação** da população (quando apropriada — detalhes) | **Diminui** | Inversa |
 | **Quantidade de unidades de amostragem na população** (populações grandes) | **Efeito negligenciável** (pouco ou nenhum) | Neutra |
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q53 (gab. E · oficial)
+> **Trecho usado:** "Taxa esperada de desvio (controles) ou distorção esperada (detalhes) | Aumenta | Direta"
+> **Como cobrou:** troca de termo — Tamanho da amostra em teste de controle; a certa é "(E) Aumento na taxa esperada de desvio da população a ser testada: aumento."
+> **Lastro:** PDF p. 15 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q53]]
 
 - **Item selecionado sem possibilidade de aplicar o procedimento (item 11):** se não puder aplicar o procedimento nem procedimento alternativo adequado, o auditor deve tratar o item como **desvio do controle** (testes de controles) ou **distorção** (testes de detalhes) *(SMF Cuiabá 2024)*.
 
@@ -1770,7 +1787,7 @@ Resumo tec:
 > - **CGE-MA (2013 · Auditor do Estado · ID 1136196394 · Gab A · p. 55):** não consta entre os 5 métodos da NBC TA 530: **"Seleção por intervalo"** (os 5 são aleatória, sistemática, unidade monetária, ao acaso e bloco).
 
 ## - Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
 **Resumo TEC: o que é o relatório e quando a opinião é modificada (pp. 1–3)**
 
@@ -1812,6 +1829,11 @@ Resumo tec:
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** conceito — DVA no parágrafo de outros assuntos; a certa é "(B) Demonstração do Valor Adicionado, por não ser obrigatória de acordo com as normas internacionais."
 > **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q43]]
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q54 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — DVA em Outros Assuntos; a certa é "(B) do Valor Adicionado."
+> **Lastro:** PDF p. 15 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q54]]
 
 **NBC TA 700(R1): formação da opinião e relatório do auditor (pp. 3–19)**
 
@@ -2016,6 +2038,11 @@ Quadro: onde a NBC TA 700 trata de cada elemento do relatório
 > **Opinião com ressalva (ver item 17)**
 > A20. Quando o auditor expressa uma “Opinião com ressalva”, não é apropriado usar frases, como “<span class="g-cond">com a explicação acima</span>” ou “<span class="g-cond">sujeito a</span>” na seção “Opinião”, pois elas não são suficientemente claras ou enfáticas.
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q56 (gab. C · oficial)
+> **Trecho usado:** "Adversa *(item 8)*: tendo obtido evidência apropriada e suficiente, conclui que as distorções, individualmente ou em conjunto, são relevantes e generalizadas."
+> **Como cobrou:** conceito — Distorção relevante e generalizada; a certa é "(C) Opinião adversa."
+> **Lastro:** PDF p. 15 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q56]]
+
 Quadro: matriz da NBC TA 705 (esquema da p. 36)
 
 | Natureza do assunto que gerou a modificação | Relevante, mas não generalizado | Relevante e generalizado |
@@ -2200,6 +2227,16 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 | **SUB**avaliação | contas **credoras** | Passivo, Receita | do **documento** <mark style="background:rgba(255,0,0,0.25)">da transação para o razão geral (do MENOR para o maior)</mark> |
 
 **Testes secundários** (dependem de todo o contexto; são o inverso dos principais): Ativo subavaliado · Passivo superavaliado · Despesa subavaliada · Receita superavaliada.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q57 (gab. A · oficial)
+> **Trecho usado:** "Testes secundários (dependem de todo o contexto; são o inverso dos principais): Ativo subavaliado · Passivo superavaliado · Despesa subavaliada · Receita superavaliada."
+> **Como cobrou:** conceito — O que superavalia o resultado; a certa é "(A) A sociedade empresária não reconheceu a perda de recuperabilidade de seus ativos intangíveis."
+> **Lastro:** PDF p. 15 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q57]]
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q58 (gab. A · oficial)
+> **Trecho usado:** "Testes secundários (dependem de todo o contexto; são o inverso dos principais): Ativo subavaliado · Passivo superavaliado · Despesa subavaliada · Receita superavaliada."
+> **Como cobrou:** conceito — Empréstimo fictício no passivo; a certa é "(A) Reconhecimento de empréstimo fictício / Superavaliação das despesas financeiras."
+> **Lastro:** PDF p. 15 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q58]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q56 (gab. B · oficial)
 > **Trecho usado:** "Testes secundários (dependem de todo o contexto; são o inverso dos principais)"
@@ -2451,7 +2488,7 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > - **FGV · TCM-RJ 2008** → conta caixa com saldo contábil credor = **"estouro de caixa"**, decorrente de receitas recebidas mas não contabilizadas (presunção legal de omissão de receitas) (gab. C) (p. 99–100).
 
 ### Auditoria dos estoques: contagem física (NBC TA 501)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 *Fonte:* PDF Aud. 19 (Estratégia RFB), que resume e transcreve trechos da NBC TA 501. O texto oficial do CFC não está no cofre; os literais vêm como transcritos no PDF.
 
@@ -2488,6 +2525,11 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > A12. Em alguns casos, o acompanhamento da contagem física dos estoques pode ser impraticável. Isso pode acontecer devido a fatores como a natureza e a localização do estoque, por exemplo, quando o estoque fica em um local que pode apresentar alguma ameaça à segurança do auditor. O assunto de inconveniência geral para o auditor, contudo, não é suficiente para fundamentar a decisão do auditor de que o acompanhamento é impraticável. [...]
 >
 > A13. Em alguns casos, onde o acompanhamento é impraticável, procedimentos alternativos de auditoria, por exemplo, inspeção da documentação da venda subsequente de itens específicos do estoque adquiridos ou comprados antes da contagem física dos estoques pode fornecer evidência de auditoria apropriada e suficiente quanto à existência e condição do estoque.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q55 (gab. D · oficial)
+> **Trecho usado:** "Contagem impraticável (A12 e A13): natureza ou localização do estoque (ex.: ameaça à segurança do auditor). Inconveniência geral não basta, nem dificuldade, tempo ou custo…"
+> **Como cobrou:** exceção — Contagem de estoque impraticável; a certa é "(D) usar procedimentos alternativos, como a inspeção da documentação da venda de itens específicos adquiridos antes da contagem física dos estoques."
+> **Lastro:** PDF p. 15 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q55]]
 
 > [!tip]- Lupa: as 5 situações do estoque
 > **A ideia:** o auditor sempre busca **existência e condições**; o que muda é o caminho até a evidência.

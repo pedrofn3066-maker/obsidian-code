@@ -12,6 +12,8 @@ peso_rs: 2
 prioridade_rs: complementar
 prova_rs: I
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Direito Civil 
@@ -1045,7 +1047,7 @@ Os defeitos do negócio jurídico são **imperfeições oriundas da declaraçã
 > **O erro clássico:** a FCC inverte as colunas — põe "de ofício"/"imprescritível" no anulável e "convalesce"/"só interessado" no nulo. E simulação é **nula**, não anulável.
 
 ## - Prescrição e decadência;
-- [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-10-30
+- [x] status [dom:: 2] [peso:: 2] [prova:: 3] ✅ 2026-10-30
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/2059)
 
 | **TABELA DOS PRINCIPAIS PRAZOS PRESCRICIONAIS** |                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
@@ -1088,6 +1090,16 @@ Art. 205 do CC - A prescrição ocorre em <span class="g-prazo">dez anos</span>,
 > [[ERRO DIREITO CIVIL#26/10]] — dúvida respondida com o quadro completo prescrição × decadência.
 
 Art. 191 do CC - A renúncia da <font color="#ff0000">prescrição</font> <mark style="background:rgba(240, 200, 0, 0.2)">pode ser expressa ou tácita</mark>, <mark style="background:#fdbfff">e só valerá, sendo feita, sem prejuízo de terceiro</mark>, <mark style="background:rgba(255,0,0,0.25)">depois que a prescrição se consumar</mark>; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a prescrição.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q36 (gab. C · oficial)
+> **Trecho usado:** "Art. 191 do CC - A renúncia da prescrição pode ser expressa ou tácita, e só valerá, sendo feita, sem prejuízo de terceiro, depois que…"
+> **Como cobrou:** conceito — Pagar dívida prescrita e perder a coisa; a certa é "(C) Ainda que consumado o prazo prescricional, a dação em pagamento, diante da evicção, importa em renúncia à prescrição."
+> **Lastro:** PDF p. 11 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q36]]
+
+> [!tip]- Lupa de prova: Dívida prescrita paga com coisa alheia
+> **O padrão:** três institutos no mesmo caso: prescrição, dação e evicção. (padrão de 1 prova, não confirmado)
+> **A armadilha:** tratar o pagamento como doação, ou manter a quitação apesar da evicção.
+> **Como resolver:** conte o prazo; pagar depois dele é renúncia tácita; perdida a coisa, a dívida volta.
 
 ![[Captura de Tela 2026-08-28 às 07.51.12.png]]
 
@@ -2056,7 +2068,7 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 ## - Responsabilidade Civil;
 - [ ] status [dom:: 2] [peso:: 2]
 ### Responsabilidade civil — fundamentos (arts. 927 a 931)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q41 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -2073,6 +2085,11 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 - ⚠️ **Responsabilidade objetiva (927, p.ú.):** independe de culpa (I) nos **casos previstos em lei** (ex.: art. 931 — empresários e empresas pelos **produtos postos em circulação**; CDC; transporte) ou (II) quando a **atividade de risco** por natureza causar o dano.
 - **Incapaz (art. 928):** o incapaz responde pelos prejuízos que causar **se** os responsáveis por ele não tiverem obrigação de fazê-lo **ou** não tiverem meios — e a indenização é **equitativa** (não privando do necessário).
 - **Excludentes de responsabilidade (rompem o nexo causal):** **culpa exclusiva da vítima**; **fato de terceiro**; **caso fortuito/força maior**; **estado de necessidade** (art. 188, II — mas o autor indeniza a vítima inocente, com ação regressiva contra o causador do perigo, arts. 929–930).
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q35 (gab. A · oficial)
+> **Trecho usado:** "Excludentes de responsabilidade (rompem o nexo causal): culpa exclusiva da vítima; fato de terceiro; caso fortuito/força maior; estado de necessidade (art. 188, II — mas…"
+> **Como cobrou:** conceito — Estado de necessidade e vítima inocente; a certa é "(A) Carla faz jus a indenização pelos danos ocasionados ao seu carro por Joaquim, que poderão ser por ele ressarcidos."
+> **Lastro:** PDF p. 11 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q35]]
 
 > [!tip]- Lupa: responsabilidade subjetiva × objetiva
 > **A ideia em uma frase:** subjetiva = precisa provar **culpa**; objetiva = basta **dano + nexo** (a culpa é irrelevante).
@@ -2502,7 +2519,7 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 > Art. 1.816. São pessoais os efeitos da exclusão; os descendentes do herdeiro excluído sucedem, como se ele morto fosse antes da abertura da sucessão.
 
 ### Sucessão legítima (arts. 1.829 a 1.856)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q1 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -2513,6 +2530,11 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 
 > [!quote]- Texto literal: Art. 1.829, CC (Aula 16)
 > A sucessão legítima defere-se na ordem seguinte: I - aos descendentes, em concorrência com o cônjuge sobrevivente, salvo se casado este com o falecido no regime da comunhão universal, ou no da separação obrigatória de bens (art. 1.640, parágrafo único); ou se, no regime da comunhão parcial, o autor da herança não houver deixado bens particulares; II - aos ascendentes, em concorrência com o cônjuge; III - ao cônjuge sobrevivente; IV - aos colaterais.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q37 (gab. B · oficial)
+> **Trecho usado:** "Ordem de vocação (art. 1.829): I — descendentes (em concorrência com o cônjuge, conforme o regime); II — ascendentes (em concorrência com o cônjuge); III…"
+> **Como cobrou:** jurisprudência — Companheiro com filhos comuns; a certa é "(B) II, somente."
+> **Lastro:** PDF p. 11 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q37]]
 
 - ⚠️ **Herdeiros necessários (art. 1.845):** **descendentes, ascendentes e cônjuge**. **Legítima (1.846):** pertence a eles, de pleno direito, a **metade** dos bens — o testador só pode dispor da outra metade (1.789); não pode **gravar** a legítima (1.848). ⚠️ O **companheiro** NÃO é herdeiro necessário (não entra no rol do 1.845).
 - **Direito de representação (arts. 1.851–1.855):** dá-se na **linha reta descendente, nunca na ascendente** (1.852); na **transversal**, só em favor dos **filhos de irmãos** (1.853). Os representantes herdam o que herdaria o representado (1.854).

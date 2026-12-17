@@ -12,6 +12,8 @@ peso_rs: 2
 prioridade_rs: complementar
 prova_rs: I
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Direito Civil e Penal
@@ -108,7 +110,7 @@ A sucessão de leis penais no tempo é regida pelos postulados fundamentais da *
 > - [[Questoes/Provas/IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q78]]: irretroatividade de lei penal prejudicial sobre prazos prescricionais penais.
 
 #### Lei Excepcional ou Temporária (art. 3º do CP)
-- [ ] status [dom:: 4] [peso:: 2]
+- [ ] status [dom:: 4] [peso:: 2] [prova:: 1]
 
 O Código Penal disciplina no art. 3º as normas de vigência temporária ou transitória, conferindo-lhes expressa **ultra-atividade gravosa**:
 
@@ -118,6 +120,11 @@ O Código Penal disciplina no art. 3º as normas de vigência temporária ou tra
 - **Ultra-atividade legal (art. 3º do CP):** Ambas as modalidades aplicam-se aos fatos praticados durante seu período de vigência, ainda que o processo ou o julgamento ocorram após o encerramento do prazo ou cessadas as circunstâncias determinantes. O dispositivo impede a frustração da tutela penal pelo mero retardamento da marcha processual.
 - **Autorrevogação vs *Abolitio criminis* superveniente** *(doutrina, sem lastro em lei)*: A expiração do prazo ou o restabelecimento da normalidade constitui termo resolutivo natural, subsistindo a punibilidade dos atos pretéritos. Contudo, se sobrevier ulterior lei ordinária que desaprove abstratamente a conduta (mudança de juízo de valor ético-social), ocorre autêntica *abolitio criminis*, impondo-se a retroatividade benéfica.
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q38 (gab. C · oficial)
+> **Trecho usado:** "Ultra-atividade legal (art. 3º do CP): Ambas as modalidades aplicam-se aos fatos praticados durante seu período de vigência, ainda que o processo ou o julgamento…"
+> **Como cobrou:** exceção — Lei penal no tempo; a certa é "(C) I e III, apenas."
+> **Lastro:** PDF p. 12 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q38]]
+
 > [!tip]- Lupa: ultra-atividade gravosa autorizada por lei vs abolitio superveniente
 > - A ultra-atividade da lei excepcional ou temporária é expressamente autorizada pelo art. 3º do CP como exceção legal à regra geral da retroatividade da norma revogadora.
 > - O término de vigência pelo implemento da condição temporal não equivale a descriminalização; os atos perpetrados sob sua vigência permanecem plenamente puníveis.
@@ -126,7 +133,7 @@ O Código Penal disciplina no art. 3º as normas de vigência temporária ou tra
 > Art. 3º - A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.
 
 #### Tempo do Crime (art. 4º do CP)
-- [ ] status [dom:: 4] [peso:: 2]
+- [ ] status [dom:: 4] [peso:: 2] [prova:: 1]
 
 Para a determinação do momento da consumação temporal da infração, o Código Penal adotou expressamente a **Teoria da Atividade**:
 
@@ -136,6 +143,11 @@ Para a determinação do momento da consumação temporal da infração, o Códi
 - **Crimes permanentes e crimes continuados (Súmula 711 do STF):**
   - Nos crimes permanentes (cuja consumação se protrai no tempo por vontade do autor) e nos crimes continuados (série homogênea de delitos regida pelo art. 71 do CP), aplica-se a lei penal superveniente mais gravosa se a sua vigência for anterior à cessação da permanência ou da continuidade.
   - Inexiste afronta ao princípio da irretroatividade da lei penal mais gravosa: o agente manteve a execução criminosa sob a égide do novo diploma legal já em pleno vigor.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q38 (gab. C · oficial)
+> **Trecho usado:** "Nos crimes permanentes (cuja consumação se protrai no tempo por vontade do autor) e nos crimes continuados (série homogênea de delitos regida pelo art. 71…"
+> **Como cobrou:** exceção — Lei penal no tempo; a certa é "(C) I e III, apenas."
+> **Lastro:** PDF p. 12 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q38]]
 
 > [!tip]- Lupa: confronto Tempo (Atividade) x Lugar (Ubiquidade) e Súmula 711 do STF
 > - **Critério de fixação:** No tempo, adota-se a conduta (*ação ou omissão*); o resultado posterior não desloca o marco temporal de vigência da lei.
@@ -476,13 +488,18 @@ Quando falta conduta voluntária, não há fato típico (coação física irresi
 
 
 #### Nexo causal e omissão
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
 
 O art. 13 resolve três perguntas: o que é causa, quando uma causa nova interrompe a imputação e quando a omissão vale como causa.
 
 - **O que é causa (caput):** <mark style="background:#fff88f">a ação ou omissão sem a qual o resultado não teria ocorrido</mark>. A doutrina chama isso de teoria da equivalência dos antecedentes (*conditio sine qua non*), e o teste usual é eliminar mentalmente a conduta: se o resultado desaparece, ela é causa (doutrina, sem lastro em lei). Como quase tudo é antecedente, o exame de dolo ou culpa contém o excesso (doutrina).
 - **Causa superveniente (§ 1º):** a superveniência de causa **relativamente independente** exclui a imputação do resultado quando **por si só** o produziu. Os fatos anteriores continuam imputados a quem os praticou. A doutrina vê aqui a causalidade adequada, aplicada só a esse caso.
 - **Omissão (§ 2º):** é penalmente relevante quando o omitente **devia e podia** agir para evitar o resultado. O dever de agir incumbe a quem tem por lei obrigação de cuidado, proteção ou vigilância (alínea a), a quem de outra forma assumiu a responsabilidade de impedir o resultado (alínea b) e a quem, com seu comportamento anterior, criou o risco (alínea c).
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q40 (gab. A · oficial)
+> **Trecho usado:** "Omissão (§ 2º): é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. O dever de agir incumbe a quem tem…"
+> **Como cobrou:** conceito — Guarda-vidas que atrasou sem culpa; a certa é "(A) José não praticou nenhum crime."
+> **Lastro:** PDF p. 12 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q40]]
 
 **Omissão própria × imprópria** (nomes doutrinários):
 
@@ -2023,7 +2040,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > Parágrafo único - Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.
 
 ### Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
 
 - **Art. 316, caput (concussão):** o funcionário **exige**, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida. A doutrina vê na exigência a imposição do peso do cargo (doutrina, sem lastro em lei). Crime formal: consuma-se com a exigência, e o recebimento é exaurimento (ver [[#Consumação e exaurimento]]).
 - **§ 1º (excesso de exação):** o funcionário exige **tributo ou contribuição social** que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso que a lei não autoriza. Pena de reclusão de 3 a 8 anos e multa, maior que a do caput.
@@ -2032,6 +2049,16 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 - **§ 1º:** a pena é **<mark style="background:rgba(255,0,0,0.25)">aumentada de um terço</mark>** se, em consequência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional.
 - **§ 2º (figura privilegiada):** o funcionário pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, **cedendo a pedido ou influência de outrem**: detenção de 3 meses a 1 ano, ou multa.
 - **Particular:** quem apenas cede à exigência do funcionário não pratica corrupção ativa; essa pressupõe oferecer ou prometer vantagem (art. 333, tratado em [[#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]]).
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q39 (gab. D · oficial)
+> **Trecho usado:** "Art. 317, caput (corrupção passiva): o funcionário solicita ou recebe, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes…"
+> **Como cobrou:** conceito — Oferta do comerciante, pedido dos fiscais; a certa é "(D) O comerciante cometeu o crime de corrupção ativa e os fiscais cometeram o crime de corrupção passiva."
+> **Lastro:** PDF p. 12 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q39]]
+
+> [!tip]- Lupa de prova: Oferta, pedido e nenhum pagamento
+> **O padrão:** negociação que não se conclui, com autuação feita no fim. (padrão de 1 prova, não confirmado)
+> **A armadilha:** "modalidade tentada" ou "nenhum crime", porque não houve pagamento.
+> **Como resolver:** oferecer e solicitar já consumam; concussão exigiria o verbo exigir.
 
 | Crime | Verbo | O que o funcionário faz com a vantagem ou o tributo | Consumação (doutrina) | Pena |
 | --- | --- | --- | --- | --- |
@@ -2326,7 +2353,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > Art. 359 - Exercer função, atividade, direito, autoridade ou múnus, de que foi suspenso ou privado por decisão judicial:
 
 ### Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
 
 - **Art. 332 (tráfico de influência):** solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, <mark style="background:#fff88f">a pretexto de influir</mark> em ato praticado por funcionário público no exercício da função. O parágrafo único aumenta a pena **da metade** <mark style="background:rgba(255,0,0,0.25)">se o agente alega ou insinua que a vantagem também se destina ao funcionário</mark>. Pela doutrina, <mark style="background:rgba(255,0,0,0.25)">o agente vende uma influência que não tem ou não pretende usar, e quem paga é vítima</mark>; é crime comum (qualquer pessoa pratica), tipo misto alternativo, com "obter" material e os demais verbos formais (doutrina, sem lastro em lei).
 - ⚠️ Se o alvo da suposta influência é juiz, jurado, órgão do Ministério Público, funcionário de justiça, perito, tradutor, intérprete ou testemunha, o crime é o do **art. 357** (exploração de prestígio). Se a influência é real e o agente de fato corrompe o servidor, a doutrina vê corrupção ativa (doutrina, sem lastro em lei).
@@ -2334,6 +2361,11 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 - ⚠️ O art. 333 **<mark style="background:rgba(255,0,0,0.25)">não traz o verbo "dar"</mark>**: só "oferecer ou prometer". Os arts. 337-B e 343 trazem "dar", como se vê no texto literal de cada um.
 - **Doutrina sobre o art. 333** (sem lastro em lei): é crime formal e consuma-se com a oferta ou a promessa, ainda que o funcionário recuse; admite tentativa na forma escrita; não se pune a corrupção **subsequente**, o "agrado" depois do ato já praticado; a ativa e a passiva não são necessariamente bilaterais; o pedido de favor sem oferta de vantagem não é corrupção ativa.
 - **Formas especiais:** o **art. 337-B** pune quem promete, oferece ou **dá** vantagem indevida a funcionário público estrangeiro em transação comercial internacional (reclusão de 1 a 8 anos e multa); o **art. 343** pune quem **dá**, oferece ou promete vantagem a testemunha, perito, contador, tradutor ou intérprete, para falsa afirmação, negativa ou silêncio sobre a verdade (reclusão de 3 a 4 anos e multa).
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q39 (gab. D · oficial)
+> **Trecho usado:** "Art. 333 (corrupção ativa): oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício. O parágrafo único…"
+> **Como cobrou:** conceito — Oferta do comerciante, pedido dos fiscais; a certa é "(D) O comerciante cometeu o crime de corrupção ativa e os fiscais cometeram o crime de corrupção passiva."
+> **Lastro:** PDF p. 12 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q39]]
 
 | Crime | Quem pratica | Verbo | Base |
 | --- | --- | --- | --- |

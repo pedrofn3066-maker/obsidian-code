@@ -12,6 +12,8 @@ peso_rs: 2
 prioridade_rs: complementar
 prova_rs: I
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Língua Portuguesa
@@ -152,12 +154,22 @@ Manutenção, não construção. Só questões. É também critério de desempat
 > - FGV, IBGE 2021 (Agente Censitário) → frase apoiada em ditado popular (intertextualidade/paródia): *"Em terra de cego, quem tem um olho nunca é visto"* (sobre *"quem tem um olho é rei"*) (gab. B, p. 57).
 
 ### Compreensão × Interpretação, pressupostos, subentendidos e os 5 erros de julgamento
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Compreensão (recorrência) × Interpretação (inferência):** **compreender** é localizar informação **explícita** no texto (geralmente em paráfrase); **interpretar** é **depreender/deduzir** informação implícita apoiada em pistas reais do texto (*"depreende-se do texto"*). Deduzir além das pistas é **extrapolar** (PDF 15, p. 62).
+- **Compreensão (recorrência) × Interpretação (inferência):** **compreender** é localizar informação **explícita** no texto (geralmente em paráfrase); **interpretar** é **depreender/deduzir** informação implícita apoiada em pistas reais do texto (*"depreende-se do texto"*). <mark class="prova" style="background:rgba(0,170,170,0.28)">Deduzir além das pistas é **extrapolar**</mark> (PDF 15, p. 62).
 - **Pressuposto × Subentendido (PDF 15, p. 62–64):**
   - **Pressuposto:** implícito **marcado linguisticamente** nas palavras (decorrência lógica necessária) — ex.: *parou* de fumar (antes fumava), *ainda* não lançaram (expectativa de que já deveria), *primeira* esposa (casou mais de uma vez), *continuou* (havia começado), *nova* democracia (havia uma velha), *se tornarão* (hoje não são), *supõe* (crença não necessariamente verdadeira);
   - **Subentendido:** insinuação **extralinguística** nas entrelinhas, não marcada literalmente (ex.: *"Você tem relógio?"* → quero saber as horas; leitura literal ignora o subentendido).
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q1 (gab. C · oficial)
+> **Trecho usado:** "Deduzir além das pistas é extrapolar"
+> **Como cobrou:** conceito — Conselho que o texto não traz; a certa é "(C) Devemos investir em nossas relações sociais."
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q1]]
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q2 (gab. A · oficial)
+> **Trecho usado:** "Compreensão (recorrência) × Interpretação (inferência): compreender é localizar informação explícita no texto (geralmente em paráfrase); interpretar é depreender/deduzir informação implícita apoiada em pistas reais do…"
+> **Como cobrou:** conceito — Viver abaixo dos seus meios; a certa é "(A) gastar menos do que ganhamos."
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q2]]
 
 Quadro: os 5 erros clássicos de julgamento de assertivas (PDF 15, p. 58–61).
 
@@ -190,7 +202,7 @@ Quadro: os 5 erros clássicos de julgamento de assertivas (PDF 15, p. 58–61).
 
 
 ## Coesão, coerência
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 4]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q5 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -252,6 +264,11 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 > - **Coesão lexical** (repetição, sinonímia, hiperonímia, termos genéricos): por **reiteração** (mesmo item ou sinônimo: "O Presidente… O Presidente…", "A menina… A garota…") e por **colocação ou contiguidade** (termos do mesmo campo semântico: acidente, ambulâncias, feridos, hospitais).
 > **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q9 (gab. B · oficial)
+> **Trecho usado:** "Referência (pessoal, demonstrativa, comparativa): termos que não se interpretam sozinhos e remetem a outros itens do discurso. Exofórica (situacional): o referente está fora do texto.…"
+> **Como cobrou:** conceito — Termo que retoma o anterior; a certa é "(B) “Inflação é uma forma de imposto que pode ser decretada sem legislação.”"
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q9]]
+
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q10 (gab. E · oficial)
 > **Trecho usado:** "Coesão lexical (repetição, sinonímia, hiperonímia, termos genéricos)"
 > **Como cobrou:** conceito — Repetição intencional (quiasmo); a certa é "(E) O que a Câmara faz, faz a Câmara."
@@ -310,7 +327,7 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L88).
 
 ### Coesão referencial, sequencial e coerência (interna × externa)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Eixos da coesão (PDF 13, cap. 13.2):**
   - **Coesão referencial:** evita repetições por **retomada (anáfora)** ou **antecipação (catáfora)**; quando aponta para elemento fora do texto (tempo, espaço, interlocutores como *aqui, amanhã, nós*), é **exofórica / dêitica** (⚠️ *cá* e *lá* na *Canção do Exílio* = exofórica/dêitica, não anafórica).
@@ -332,6 +349,11 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 - **Coerência (PDF 13, cap. 13.3):**
   - **Coerência interna:** ausência de contradição lógica entre as partes do próprio texto (*"urgente... sem pressa"* = incoerente; *"nossas semelhanças são diferentes"* = incoerente — CAGE-RS 2025).
   - **Coerência externa:** compatibilidade com a realidade e com o **conhecimento partilhado** entre emissor e receptor (*Itália ↔ Coliseu* — TJ-RN 2023).
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q4 (gab. B · oficial)
+> **Trecho usado:** "Coerência interna: ausência de contradição lógica entre as partes do próprio texto (*"urgente... sem pressa"* = incoerente; *"nossas semelhanças são diferentes"* = incoerente — CAGE-RS…"
+> **Como cobrou:** conceito — Frase com coerência lógica; a certa é "(B) “As pessoas fazem coisas horríveis por causa do dinheiro; inclusive trabalhar.”"
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q4]]
 
 > [!tip]- Lupa: pegadinhas recorrentes da FGV em Coesão e Coerência
 > 1. **`que` conjunção integrante NÃO é anafórico:** só o *que* **pronome relativo** retoma antecedente; *que* integrante apenas introduz oração substantiva (TJ-AL 2017, ALERJ 2016).
@@ -708,9 +730,14 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - **Pref. Salvador (2017 · ID 1446499660 · Gab B · p. 131):** equivocada: *"A razão porque sentimos calafrios"* → *por que* (= pela qual).
 > - **CODEBA (2015 · ID 1914965271 · Gab D · p. 132):** correta: *"se não espera pelo amanhã"* (*se* condicional + *não*).
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q6 (gab. E · oficial)
+> **Trecho usado:** "DPE-RJ (2018 · ID 62126835 · Gab D · p. 129): deveria ser *em vez de*: *"imagens ao invés de textos"* (não há oposição)."
+> **Como cobrou:** troca de termo — Ao invés de, graças a, a fim de; a certa é "(E) Ao invés de ganhar, todos tiveram prejuízo."
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q6]]
+
 
 ### Campo semântico, hiperonímia, polissemia e ambiguidade
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Campo semântico (PDF 14, cap. 14.2):** conjunto de palavras que compartilham um mesmo núcleo de significado / área temática (*computador, programas, aplicativo, janelas* — TJ-RS 2020; *esculpe-se* e *talhado* no campo da escultura/carpintaria — Canaã dos Carajás 2025).
 - **Denotação × Conotação (PDF 14, cap. 14.3):**
@@ -727,6 +754,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **Polissemia** | Lexical (mesma palavra) | **Mesma etimologia** e núcleo comum de sentido; vários significados conforme o contexto | *raiz* (de árvore / de palavra — base, origem); *dobrar* (amassar / multiplicar por 2); *compreender* (abranger / entender) |
 | **Homonímia** | Lexical (palavras distintas) | **Etimologias diferentes** que coincidiram na grafia e/ou pronúncia (podem ter classes distintas) | *manga* (fruta × parte da camisa); *são* (verbo × adjetivo × substantivo) |
 | **Ambiguidade** | Frasal / enunciativa | O **enunciado inteiro** admite ≥ 2 leituras (vício de clareza, salvo se intencional no humor/ironia) | *"A criação da instituição demorou"* (agente ou paciente?) |
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q5 (gab. C · oficial)
+> **Trecho usado:** "Polissemia | Lexical (mesma palavra) | Mesma etimologia e núcleo comum de sentido; vários significados conforme o contexto | *raiz* (de árvore / de palavra…"
+> **Como cobrou:** conceito — Jogo com os sentidos de uma palavra; a certa é "(C) “As fontes de todos os problemas são duas: barra de ouro e barra de saia.”"
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q5]]
 
 > [!tip]- Lupa: os 4 gatilhos de ambiguidade estrutural favoritos da FGV
 > 1. **Termo preposicionado agente × paciente (AA × CN):** *"A nomeação do Ministro"* (TJ-RS 2020) e *"A criação da instituição"* (TJ-RN 2023) — quem pratica ou quem sofre a ação?
@@ -801,7 +833,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > [[P1 - Língua Portuguesa#Coesão, coerência]], [[P1 - Língua Portuguesa#Reescrita de frases e equivalência de sentido]] e callouts `SEFAZ-MG 2023 Q1/Q6/Q8` no topo deste `##`.
 
 ### Figuras de Linguagem (Palavra, Pensamento, Sintaxe e Som)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 | Família | Figura | Conceito-chave (PDF 14, caps. 14.18–14.21) | Exemplo típico |
 | --- | --- | --- | --- |
@@ -831,6 +863,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **Som** | **Aliteração** | Repetição sistemática de **consoantes** | *"O rato roeu a roupa do rei de Roma"* (/r/) |
 | **Som** | **Assonância** | Repetição sistemática de **vogais** | *"Sou Ana, da cama, da cana, fulana, bacana"* (/a/) |
 | **Som** | **Onomatopeia** | Palavra que imita sons/ruídos reais | *"o plic-plic-plic da agulha"* |
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q3 (gab. E · oficial)
+> **Trecho usado:** "Palavra | Comparação (símile) | Comparação explícita com conectivo (*como, qual, tal qual, parece*) | *"Seu olhar era frio como o gelo"*"
+> **Como cobrou:** conceito — Frase sem comparação; a certa é "(E) “Quando uma porta se fecha, a fortuna geralmente abre outra.”"
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q3]]
 
 > [!tip]- Lupa: 4 pares que mais derrubam em prova
 > 1. **Metáfora × Metonímia × Catacrese:** metáfora = **semelhança**; metonímia = **contiguidade/relação real**; catacrese = metáfora **já cristalizada** por falta de nome próprio.
@@ -1649,7 +1686,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **Dica 1:** substitua "bastante" por "muito" e observe se você precisará empregar o plural. Se sim, o "bastante" também deverá ser flexionado. <br><br>**Dica 2:** se o termo “bastante” puder ser substituído por “suficiente”, será adjetivo e deverá concordar com o termo a que se refere. |                                                                                                                                                                                                                                            |
 
 ### Concordância verbal com sujeito simples: partitivos, porcentagens, relativo e infinitivo
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Partitivo + determinante** (*a maioria de, grande parte de, o grupo de* + plural): o verbo fica no singular (com o núcleo) ou vai ao plural (com o determinante): *a maioria das transações é/são realizada(s)*. Sem determinante plural (*a maioria do funcionalismo*), só o singular.
 - **Porcentagem (PDF 11, p. 15):** com determinante, o verbo concorda com o número ou com o determinante (*30% da imprensa mostrou/mostraram*); sem determinante, só com o número; abaixo de 2 é singular (*1% tem*, *1,5 milhão foi gasto*); artigo antes do número manda (*os 80% mais velhos viverão*).
@@ -1661,6 +1698,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > [!quote]- Texto literal (PDF 11, p. 15)
 > "Se o termo numérico vier precedido por um determinante, o verbo concordará em número e pessoa com esse determinante (geralmente o artigo ou pronome)."
 > "Se o numeral for decimal não determinado, teremos a concordância obrigatória no plural somente a partir do número dois."
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q10 (gab. D · oficial)
+> **Trecho usado:** "Porcentagem (PDF 11, p. 15): com determinante, o verbo concorda com o número ou com o determinante (*30% da imprensa mostrou/mostraram*); sem determinante, só com…"
+> **Como cobrou:** troca de termo — Concordância com milhão; a certa é "(D) Chegaram um milhão do total adquirido esta semana."
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q10]]
 
 > [!tip]- Lupa: porcentagem sem susto
 > **A ideia em uma frase:** primeiro veja se há artigo antes do número; depois, se há determinante depois dele.
@@ -2033,13 +2075,18 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 
 
 ### Paralelismo sintático
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Regra (PDF 9, p. 43):** só se coordenam termos de mesma forma: adjetivo com adjetivo, termo preposicionado com termo preposicionado, reduzida com reduzida, desenvolvida com desenvolvida. *Primo inteligente e que tem dinheiro* → *inteligente e rico*; *por estar desempregado e porque aspiro* → *por estar desempregado e por aspirar*.
-- **Na enumeração:** mesma estrutura em cada item (*Brastemp economiza mais. Brastemp demora menos. Brastemp assa melhor*); repetir ou não a preposição e o artigo de forma uniforme (ponte para o paralelismo da crase em [[P1 - Língua Portuguesa#Crase: obrigatória, proibida e facultativa]]).
+- **Na enumeração:** <mark class="prova" style="background:rgba(0,170,170,0.28)">mesma estrutura em cada item</mark> (*Brastemp economiza mais. Brastemp demora menos. Brastemp assa melhor*); repetir ou não a preposição e o artigo de forma uniforme (ponte para o paralelismo da crase em [[P1 - Língua Portuguesa#Crase: obrigatória, proibida e facultativa]]).
 
 > [!quote]- Texto literal (PDF 9, p. 43)
 > "Como o nome sugere, paralelismo é o uso de estruturas paralelas, simétricas, com estrutura gramatical idêntica ou semelhante."
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q7 (gab. C · oficial)
+> **Trecho usado:** "Na enumeração: mesma estrutura em cada item (*Brastemp economiza mais. Brastemp demora menos. Brastemp assa melhor*); repetir ou não a preposição e o artigo de…"
+> **Como cobrou:** conceito — Estrutura paralelística; a certa é "(C) “Algum dinheiro evita preocupações. Muito dinheiro as atrai.”"
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q7]]
 
 > [!example]- Questões FGV — Paralelismo (PDF 9, cap. 9.7.1 e 9.8.1 — 3 questões FGV)
 > - **TJ-RN (2023 · ID 4001366863 · Gab C · p. 50):** frase publicitária com paralelismo: *"Brastemp economiza mais. Brastemp demora menos. Brastemp assa melhor."*

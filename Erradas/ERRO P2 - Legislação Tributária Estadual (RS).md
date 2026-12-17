@@ -423,6 +423,8 @@ tags:
 > > > [[P2 - Reforma Tributária#ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)]] — já estava grifado
 > > > A regra transitória do art. 16 da EC 132 não está no cofre; a LC 227 (art. 158, II, "a") dá o mesmo resultado.
 > > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:4011-4017` (LC 227/2026, art. 158) · comentário do TEC
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Gerais) Q28 (gab. B, oficial) cobrou o ITCMD de bens no exterior sem lei complementar federal (Tema 825) · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q28]]
 >
 > > [!question]- 02/12 (caderno do QuestFlow, sem hora registrada) · Legislação Tributária Estadual (ITCMD) · FCC (Analista Legislativo, ALAP, 2020, #1239118) — alíquota atrelada ao Senado e competência por inventário
 > > Em meio a reformas visando ampliar suas receitas, determinado Estado da federação cogita promover mudanças na legislação que disciplina a incidência e cobrança do ITCMD, para o fim de estabelecer em lei que:
@@ -454,7 +456,7 @@ tags:
 > > > [[P2 - Reforma Tributária#ITCMD: alíquota e contribuintes (arts. 156 e 157)]]
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6757` · `MATERIAS/P2 - Reforma Tributária.md:3957` (LC 227, art. 156, II) · comentário do TEC
 > >
-> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q57 (gab. D, oficial), iPVA: alíquotas, diferenciação e noventena · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q57]]; FGV 2023 SEFAZ-MG (Gerais) Q58 (gab. A, oficial), iTCMD de imóvel e IPVA do veículo herdado · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q58]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q49 (gab. A, oficial), alíquota mínima do IPVA · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q49]]; FGV 2022 SEFAZ-AM (Prova II) Q55 (gab. A, oficial), iTCMD de imóvel · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q55]]
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q57 (gab. D, oficial), iPVA: alíquotas, diferenciação e noventena · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q57]]; FGV 2023 SEFAZ-MG (Gerais) Q58 (gab. A, oficial), iTCMD de imóvel e IPVA do veículo herdado · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q58]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q49 (gab. A, oficial), alíquota mínima do IPVA · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q49]]; FGV 2022 SEFAZ-AM (Prova II) Q55 (gab. A, oficial), iTCMD de imóvel · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q55]]; 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Gerais) Q28 (gab. B, oficial) cobrou o ITCMD de bens no exterior sem lei complementar federal (Tema 825) · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q28]]
 >
 > > [!question]- 02/12 (caderno do QuestFlow, sem hora registrada) · Legislação Tributária Estadual (ITCMD) · FCC (Auditor Fiscal, SEFAZ-GO, 2026, #3976055) — progressividade do ITCMD
 > > De acordo com a Constituição Federal, a progressividade do ITCD será estabelecida levando-se em conta

@@ -252,6 +252,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Ativo Realizável a Longo Prazo - ARLP;]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2466, 6304, 731`
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Gerais) Q46 (gab. C, oficial) cobrou a composição do realizável a longo prazo · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q46]]
 >
 > > [!question]- 12/12 19:18 · Contabilidade Avançada · Treino de Reserva de lucros a realizar pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — constitui pelo excesso do dividendo sobre o realizado
 > > O lucro líquido da Cia. Zeta foi R$ 1.000, dos quais R$ 600 vieram de equivalência patrimonial positiva. O dividendo obrigatório é de R$ 500. A reserva de lucros a realizar pode ser constituída em:
@@ -497,7 +499,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]]
 > > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1866
 > >
-> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q9 (gab. D, oficial), mudança de política e erro: onde registrar · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]]
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q9 (gab. D, oficial), mudança de política e erro: onde registrar · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]]; 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Específicos) Q34 (gab. E, oficial) cobrou a troca do método de depreciação, que é mudança de estimativa · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q34]]
 >
 > > [!question]- 03/12 12:06 · Contabilidade Geral · Treino de Operações com Mercadorias pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — Conta Mista de Mercadorias recebe EI e Compras a débito e Vendas a crédito
 > > Em relação à dinâmica contábil do inventário permanente e do inventário periódico nas operações com mercadorias, assinale a alternativa incorreta.
@@ -1459,7 +1461,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7385-7387` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3956` (Lei 6.404, art. 195-A)
 > >
-> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q16 (gab. D, oficial), subvenção em ativo não monetário · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q16]]
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q16 (gab. D, oficial), subvenção em ativo não monetário · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q16]]; 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Específicos) Q38 (gab. A, oficial) cobrou a receita da subvenção ao longo da vida útil do bem · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q38]]
 >
 > > [!question]- 23/11 16:21 · Contabilidade Avançada · Treino de método de custo (dividendos) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — dividendo até 6 meses da compra reduz o custo
 > > Em 10/03, a Cia. X comprou 8% da Cia. Y, sem influência significativa, e avaliou a participação ao custo. Em 20/07, recebeu R$ 40.000 de dividendos de Y. O registro correto é
@@ -1610,6 +1612,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5659-5667` (CPC 18, itens 38, 39 e 39A)
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Específicos) Q39 (gab. A, oficial) cobrou o controle conjunto, em que a perda para no zero do investimento · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q39]]
 
 ### 22/11
 
@@ -1730,6 +1734,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2315` e `:2341-2343` · CPC 01
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** ✅ Condiz — FGV 2021 SEFAZ-ES (Específicos) Q32 (gab. D, oficial) cobrou a mesma regra: reversão limitada ao valor sem a perda · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q32]]
 >
 > > [!question]- 22/11 08:47 · Contabilidade Avançada · Treino de bases de mensuração pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — premissa própria da entidade é valor em uso, não valor justo
 > > A base de mensuração de **saída** que usa premissas **específicas da entidade**, e não as dos participantes do mercado, é:
@@ -2484,6 +2490,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2341-2343` · CPC 01
+> >
+> > **Prova anterior (17/12 · 27 provas absorvidas):** ✅ Condiz — FGV 2021 SEFAZ-ES (Específicos) Q32 (gab. D, oficial) cobrou a mesma regra: reversão limitada ao valor sem a perda · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q32]]
 >
 > > [!question]- 19/11 10:47 · Contabilidade Avançada · Treino de debêntures pela taxa efetiva pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — base é o valor líquido; taxa é a efetiva
 > > Em 31/12/2023, a Alfa S.A. emitiu debêntures de R$ 40.000.000, a 10% ao ano, para pagamento em 15 parcelas anuais iguais de R$ 5.258.951. Ela pagou R$ 416.000 de custos de transação na emissão e vendeu os títulos por R$ 42.800.000. A taxa efetiva da operação é 9% ao ano. O impacto no resultado de 2024 e o valor contábil líquido das debêntures em 31/12/2024, depois do pagamento da primeira parcela, são, em reais:
@@ -3965,7 +3973,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1627` e tabela `:1637`) · grifei em vermelho "ativo" na linha da provisão para garantia (1637)
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1627` (CPC 32, item 24, p. 11) e `:1637` (item 25, p. 12)
 > >
-> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q4 (gab. E, oficial), lucro líquido com prejuízo fiscal e provisão · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q4]]
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q4 (gab. E, oficial), lucro líquido com prejuízo fiscal e provisão · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q4]]; 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Específicos) Q31 (gab. D, oficial) cobrou o cálculo do ativo fiscal diferido com prejuízo e provisões · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q31]]
 
 ### 06/11
 
@@ -4001,7 +4009,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1650`) · grifei em vermelho "para todas as diferenças temporárias dedutíveis" (1650; o resumo da linha 1626 já tem grifo)
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1614-1650` (CPC 32, itens 5, 15 e 24)
 > >
-> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q4 (gab. E, oficial), lucro líquido com prejuízo fiscal e provisão · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q4]]
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q4 (gab. E, oficial), lucro líquido com prejuízo fiscal e provisão · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q4]]; 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Específicos) Q31 (gab. D, oficial) cobrou o cálculo do ativo fiscal diferido com prejuízo e provisões · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q31]]
 
 ### 03/11
 
@@ -4034,7 +4042,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:754`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:754`; sem PDF-fonte do CPC 23 no cofre, baseado só na nota
 > >
-> > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Políticas, erros e estimativas contábeis (CPC 23)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q76 (gab. C, preliminar), CPC 23: erro imaterial · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]]. — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q9 (gab. D, oficial), mudança de política e erro: onde registrar · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]]
+> > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo heading (Políticas, erros e estimativas contábeis (CPC 23)), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q76 (gab. C, preliminar), CPC 23: erro imaterial · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]]. — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q9 (gab. D, oficial), mudança de política e erro: onde registrar · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q9]]; 🔶 Mesmo tópico, outro ângulo — FGV 2021 SEFAZ-ES (Específicos) Q34 (gab. E, oficial) cobrou a troca do método de depreciação, que é mudança de estimativa · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q34]]
 >
 > > [!question]- 03/11 15:57 · Contabilidade Avançada · Treino de CPC 23 (estilo FCC, item ilustrativo, sem lastro de prova) — erro imaterial não intencional: sem aplicação
 > > A entidade descobre um erro **imaterial**, **não intencional**, de período anterior. Pelo CPC 23, o tratamento é:

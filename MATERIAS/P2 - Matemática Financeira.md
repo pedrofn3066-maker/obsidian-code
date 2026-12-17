@@ -12,6 +12,8 @@ peso_rs: 3
 prioridade_rs: importante
 prova_rs: II
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Matemática e Raciocínio Lógico
@@ -222,7 +224,7 @@ Onde: 
 > Figura ilustrativa (sem lastro). Destaque para o trecho $0 < n < 1$, onde o montante simples supera o composto — exatamente o motivo de a Convenção Linear gerar montante maior que a Exponencial em prazos fracionários.
 > ![[Grafico - juros simples x compostos e convencoes.svg]]
 ## - Descontos Simples e Compostos (racional e comercial);
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 5]
 
 **1.3 Descontos**
 
@@ -310,6 +312,16 @@ Onde: 
 |N=A.(1+i.n)N=A.(1+i.n)|A=N.(1−i.n)A=N.(1−i.n)|
 
 - ⚠️ Taxa e prazo na <mark>mesma unidade</mark>. O desconto comercial é a modalidade <mark>adotada pelos bancos</mark>. Isolando N no racional simples: $A = \frac{N}{1 + i \times t}$. (Guruja Bizu Mat. Fin., p. 3-4)
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q13 (gab. B · oficial)
+> **Trecho usado:** "O desconto comercial é a modalidade adotada pelos bancos."
+> **Como cobrou:** cálculo — Juros compostos e desconto por fora equivalente; a certa é "(B) 75% ao bimestre."
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q13]]
+
+> [!tip]- Lupa de prova: Juros compostos × desconto por fora
+> **O padrão:** a banca pede a taxa de desconto equivalente a um empréstimo a juros. (padrão de 1 prova, não confirmado)
+> **A armadilha:** "200%" ou "150%", que medem o ganho sobre outra base.
+> **Como resolver:** ache o fator do período; no desconto comercial, a base é o valor nominal.
 
 **5.2 RELAÇÃO ENTRE DESCONTOS SIMPLES**
 
@@ -734,6 +746,11 @@ Muitas vezes, questões disponibilizam os fatores para possibilitar as resoluç
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">O juro pago em cada prestação é calculado incidindo a taxa de juros sobre o saldo devedor do período anterior.</mark> 
 - Os juros e as prestações formam progressões aritméticas decrescentes de razão (−i.A)(−i.A).
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q15 (gab. B · oficial)
+> **Trecho usado:** "O juro pago em cada prestação é calculado incidindo a taxa de juros sobre o saldo devedor do período anterior."
+> **Como cobrou:** cálculo — De SAC para Price no saldo devedor; a certa é "(B) R$ 3.500,00"
+> **Lastro:** PDF p. 5 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q15]]
+
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q18 (gab. E · preliminar) e IBAM 2026 · Guarulhos · Q18 (gab. B · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q76 (gab. B · preliminar)
 > **Trecho usado:** "O juro pago em cada prestação é calculado incidindo a taxa de juros sobre o saldo devedor do período anterior."
 > **Q18 (ISS Manaus, 2026) — como cobrou:** conceito — a certa é "(E) na primeira parcela, o valor cobrado a título de juros será exatamente o mesmo (R$ 1.200,00) em ambos os sistemas"; a (B) inverte a comparação da 1ª prestação
@@ -918,7 +935,7 @@ Além disso, teremos o pagamento da amortização de 2.000,00. Somando tudo, a p
 - Fica sempre entre o SAC e a Price em total de juros pagos: **SAC < SAM < Price < Americano**.
 
 ## Fluxo de caixa, VPL e TIR
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-18
+- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-18
 
 **1. ANÁLISE DE INVESTIMENTOS**
 
@@ -945,6 +962,11 @@ Além disso, teremos o pagamento da amortização de 2.000,00. Somando tudo, a p
     - Se VPL > 0, o projeto é viável. 
     - Se VPL < 0, o projeto é inviável
     - Se VPL = 0, o projeto é indiferente. 
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q16 (gab. D · oficial)
+> **Trecho usado:** "Se VPL < 0, o projeto é inviável"
+> **Como cobrou:** cálculo — VPL com manutenção crescente; a certa é "(D) torna-se inviável, pois o valor atual do fluxo de caixa é de, aproximadamente, - R$ 545,45."
+> **Lastro:** PDF p. 5 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q16]]
 
 **⚡**questão [#3557996](https://www.tecconcursos.com.br/questoes/3557996) aborda uma das formas de cobrança da banca sobre VPL.   
 

@@ -796,7 +796,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - [[P2 - Direito Tributário#Normas Gerais de Direito Tributário (art. 146 da CF/1988)]]: aplicação prática da recepção da Lei 5.172/1966 (CTN) com status de Lei Complementar.
 
 ## - Princípios Fundamentais (art. 1º a 4º);
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 *Os fundamentos (art. 1º), objetivos (art. 3º) e princípios das relações internacionais (art. 4º) já estão detalhados em tabela/mnemônico no heading [[P1 - Direito Constitucional#2. Princípios Fundamentais]], logo no início da nota. Aqui vai o texto literal completo, incluindo o que faltava lá (art. 2º e o inciso II do art. 4º).*
 
@@ -838,6 +838,11 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **MEC (2009 · ID 4001385226 · Gab D · p. 38):** **não** é objetivo fundamental: priorizar o desenvolvimento das regiões rurais.
 > - **Senado (2008 · ID 4000654274 · Gab B · p. 39):** corretas I e III; erradas II ("socializar a propriedade dos meios de produção") e IV ("hegemonia política na América Latina").
 > - **TJ-AM (2013 · ID 1688638359 · Gab B · p. 39):** só previsões dos arts. 1º e 3º: dignidade, cidadania, erradicar a pobreza e reduzir desigualdades.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q27 (gab. A · oficial)
+> **Trecho usado:** — (a nota já lista esta questão, com o gabarito)
+> **Como cobrou:** jurisprudência — Empacotador obrigatório no supermercado; a certa é "(A) inconstitucional, por violar o princípio da livre iniciativa."
+> **Lastro:** PDF p. 7 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q27]]
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 10)
 > - FGV, CGM-RJ 2023 (Técnico) → asilo político pode contrariar a ordem de outro Estado; autodeterminação **não** impede juízo sobre práticas discriminatórias; não há hierarquia entre Estados (gab. C, p. 16).
@@ -4049,12 +4054,17 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 > - **DPE-RJ (2018 · Técnico Superior · ID 62128949 · Gab C · p. 201):** técnica de nível superior (Psicologia) pode acumular seu cargo com **outro de professor**, havendo compatibilidade de horários (art. 37, XVI, *b*).
 
 ### Responsabilidade Civil do Estado (art. 37, § 6º)
-- [ ] status [dom:: 2] [peso:: 2]
-- Responsabilidade objetiva, pela Teoria do Risco Administrativo: basta comprovar conduta, dano e nexo causal. Abrange pessoas jurídicas de direito público e as de direito privado prestadoras de serviço público.
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">Responsabilidade objetiva, pela Teoria do Risco Administrativo</mark>: basta comprovar conduta, dano e nexo causal. Abrange pessoas jurídicas de direito público e as de direito privado prestadoras de serviço público.
 - Direito de regresso contra o agente público, nos casos de dolo ou culpa.
 - Excludentes: culpa exclusiva da vítima, fato de terceiro, caso fortuito ou força maior.
 - Risco integral (exceção): não admite excludentes — ex.: danos nucleares e ambientais.
 - Omissão estatal: responsabilidade em regra subjetiva (exige prova de culpa do Estado).
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q24 (gab. D · oficial)
+> **Trecho usado:** "Responsabilidade objetiva, pela Teoria do Risco Administrativo: basta comprovar conduta, dano e nexo causal. Abrange pessoas jurídicas de direito público e as de direito privado…"
+> **Como cobrou:** conceito — Teoria da responsabilidade do Estado; a certa é "(D) do risco administrativo."
+> **Lastro:** PDF p. 7 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q24]]
 
 - **Aprofundamento Jurisprudencial do STF sobre a Responsabilidade Civil do Estado (Art. 37, § 6º) — Dupla Garantia, Pessoas Jurídicas de Direito Privado, Detentos e Imprensa** *(10. Aula 05 - Administração Pública, pp. 25–28)*:
   - **Tese da Dupla Garantia (STF, Tema 940 / RE 1.027.633 — Ação somente contra o Estado, nunca diretamente contra o agente público):** a teor do art. 37, § 6º, a ação por danos causados por agente público deve ser ajuizada **exclusivamente contra o Estado** ou a pessoa jurídica de direito privado prestadora de serviço público, sendo **parte ilegítima para a ação o autor do ato (agente público)**, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa! *(O art. 37, § 6º, consagra uma **dupla garantia**: **(1)** em favor do **particular lesado**, que aciona diretamente a pessoa jurídica estatal pela responsabilidade objetiva sem precisar provar dolo ou culpa; e **(2)** em favor do **próprio agente público**, que só pode ser demandado em **ação regressiva** pelo Estado, mediante comprovação de dolo ou culpa!).*
@@ -6135,7 +6145,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **DPE-RJ (2014 · ID 1500820979 · Gab A · p. 113):** nomeação do irmão do Prefeito (nepotismo, SV 13): **reclamação** diretamente no STF, esgotada a via administrativa.
 
 ### Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 - **Regras processuais da ADI no STF (Passo Estratégico, PDFs 27 e 32):**
   - **Legitimidade:** aferida <mark style="background:#fff88f">na propositura</mark>; perder a representação parlamentar depois não exclui o partido (PDF 32, p. 11).
   - **Prazo:** não há prescrição nem decadência (PDF 32, p. 67).
@@ -6164,6 +6174,16 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - **ADI**: objeto é lei ou ato normativo **federal ou estadual** (nunca municipal — para isso existe a ADPF); cabível mesmo **sem** controvérsia judicial prévia.
 - **ADC**: objeto é **só** lei ou ato normativo **federal** (<mark style="background:rgba(255,0,0,0.25)">não alcança lei estadual</mark>); pressupõe **<mark style="background:rgba(255,0,0,0.25)">controvérsia judicial relevante</mark>** sobre sua validade (não cabe "no vácuo").
 - Ambas têm natureza **dúplice/ambivalente**: julgar procedente uma ADI equivale, em espelho, a julgar improcedente uma ADC sobre o mesmo objeto, e vice-versa.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q26 (gab. E · oficial)
+> **Trecho usado:** "ADC: objeto é só lei ou ato normativo federal (não alcança lei estadual); pressupõe controvérsia judicial relevante sobre sua validade (não cabe "no vácuo")."
+> **Como cobrou:** exceção — ADC de lei estadual; a certa é "(E) apresenta irregularidade apenas em relação ao objeto, qual seja, a lei cuja constitucionalidade se almeja ver reconhecida."
+> **Lastro:** PDF p. 7 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q26]]
+
+> [!tip]- Lupa de prova: ADC: o vício está no objeto
+> **O padrão:** caso longo, com autor legitimado, controvérsia e cautelar corretos, e a lei estadual no meio. (padrão de 1 prova, não confirmado)
+> **A armadilha:** as erradas culpam a legitimidade ou a cautelar.
+> **Como resolver:** antes de tudo, veja de quem é a lei: ADC só alcança lei federal.
 
 > [!warning]- Medida provisória convertida em lei: aditamento da ADI (conflito de fontes)
 > O PDF 23 de Direito Constitucional do Estratégia RFB (p. 47) diz que a ADI contra medida provisória "precisa ser aditada caso a medida provisória seja convertida em lei", e que fica prejudicada se a MP for rejeitada ou não apreciada. O gabarito oficial da [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q15]] (A) aceitou o julgamento do mérito **sem aditamento** quando a conversão se deu **sem alteração substancial**. O julgado do STF que sustenta essa ressalva não está no cofre. Em prova FGV, siga o gabarito de 2023; confira o precedente antes de usar.
