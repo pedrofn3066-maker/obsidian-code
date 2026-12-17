@@ -18,6 +18,245 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/12
+
+> [!calendar]- 📅 17/12/2026 (8 dúvidas · clique para expandir)
+> > [!question]- 17/12 07:46 · Legislação Aduaneira · Treino de REPEX pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — prazo conta do desembaraço; tributos, do registro da admissão
+> > Uma empresa registrou em 5/3 a declaração de admissão de petróleo no REPEX. O desembaraço de admissão ocorreu em 12/3. O prazo do regime venceu sem exportação. Contam-se o prazo do regime e os acréscimos legais, respectivamente, a partir de
+> >
+> > (A) 5/3 e 5/3.
+> > (B) 12/3 e 12/3.
+> > (C) 5/3 e 12/3.
+> > (D) <mark style="background:#affad1">12/3 e 5/3.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">12/3 e do dia seguinte ao vencimento do regime.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > São dois marcos diferentes. O prazo do regime só corre quando a mercadoria é liberada: conta do ==desembaraço de admissão== (<span class="g-prazo">12/3</span>). Se o prazo é descumprido, os tributos suspensos voltam como se fossem devidos desde o início: considera-se a data do ==registro da declaração de admissão== (<span class="g-prazo">5/3</span>).
+> > > **(E)** acerta o primeiro marco e erra o segundo: o vencimento do regime é o que dispara a cobrança, mas não é a data usada no cálculo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | O que se conta | Marco | No caso |
+> > > | --- | --- | --- |
+> > > | Prazo do regime | desembaraço de admissão | 12/3 |
+> > > | Tributos e acréscimos, se descumprido | registro da declaração de admissão | 5/3 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: o marco do prazo do REPEX já tinha sido errado em dias anteriores; desta vez o prazo saiu certo e o erro foi no marco dos acréscimos.
+> >
+> > > [!tip] 💡 Macete
+> > > Prazo anda para a frente, do desembaraço; cobrança volta para trás, ao registro.
+> >
+> > > [!quote]- 📜 Texto literal — art. 468, § 3º, do Regulamento Aduaneiro
+> > > § 3º Serão exigidos os tributos suspensos, com os acréscimos legais e penalidades cabíveis, quando ocorrer o descumprimento do prazo de vigência estabelecido, devendo ser considerada, na determinação da exigência, a data de registro da declaração de admissão das mercadorias no regime.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:4755`, `:4756` e `:4779`
+>
+> > [!question]- 17/12 07:46 · Legislação Aduaneira · Treino de alfandegamento pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — em concessão, só após a licitação e o cumprimento do contrato
+> > O alfandegamento de um aeroporto explorado em regime de concessão
+> >
+> > (A) deve abranger a totalidade da área do aeroporto.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">pode ser efetivado antes do fim da licitação, se houver infraestrutura.</mark>
+> > (C) deve preceder a habilitação ao tráfego internacional.
+> > (D) dispensa o interessado de ser fiel depositário da mercadoria.
+> > (E) <mark style="background:#affad1">só pode ser efetivado após a licitação e o cumprimento das condições do contrato.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Em concessão ou permissão, o alfandegamento é a última etapa: só vem <span class="g-cond">depois de concluída a licitação e cumpridas as condições do contrato</span>.
+> > > **(B)** troca a ordem. Ter infraestrutura é ==outro requisito==, que se soma à licitação e não a substitui.
+> > > Nas demais: pode abranger só parte do aeroporto, vem depois da habilitação ao tráfego internacional e exige que o interessado seja fiel depositário.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ordem | Etapa |
+> > > | --- | --- |
+> > > | antes | habilitação ao tráfego internacional; licitação concluída e contrato cumprido |
+> > > | depois | alfandegamento, do todo ou de parte |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Usar um requisito verdadeiro (infraestrutura) para dispensar outro (licitação).
+> >
+> > > [!quote]- 📜 Texto literal — art. 13, § 2º, do Regulamento Aduaneiro
+> > > § 2º Em se tratando de permissão ou concessão de serviços públicos, o alfandegamento poderá ser efetivado somente após a conclusão do devido procedimento licitatório pelo órgão competente, e o cumprimento das condições fixadas em contrato.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:296` e `:321`
+>
+> > [!question]- 17/12 07:46 · Legislação Aduaneira · Treino de momento do fato gerador do II pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — registro da declaração, não o desembaraço
+> > (FGV, RFB, Analista-Tributário 2023, reescrita) Como é difícil fixar o instante em que a mercadoria cruza a fronteira, considera-se ocorrido o fato gerador do II, no despacho para consumo, na data
+> >
+> > (A) do pedido de licenciamento no Siscomex.
+> > (B) <mark style="background:#affad1">do registro da declaração de importação.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">do desembaraço aduaneiro.</mark>
+> > (D) da entrega da mercadoria ao importador.
+> > (E) da concessão da licença de importação.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O fato gerador do II é a entrada da mercadoria no território aduaneiro. Para o cálculo, no despacho para consumo, a lei fixa um momento certo: a data do ==registro da declaração de importação==. Ela define a alíquota e o câmbio.
+> > > **(C)** troca o começo pelo fim do despacho: o ==desembaraço== libera a mercadoria, e nessa altura o II já foi calculado e pago. O desembaraço é o fato gerador do <span class="g-cond">IPI na importação</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tributo na importação | Momento |
+> > > | --- | --- |
+> > > | II | registro da declaração (despacho para consumo) |
+> > > | IPI | desembaraço aduaneiro |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o momento do II pelo do IPI. O ponto já tinha sido acertado em dias anteriores.
+> >
+> > > [!tip] 💡 Macete
+> > > II no início (registro); IPI na saída da alfândega (desembaraço).
+> >
+> > > [!quote]- 📜 Texto literal — art. 73, I, do Regulamento Aduaneiro
+> > > Art. 73. Para efeito de cálculo do imposto, considera-se ocorrido o fato gerador: I - na data do registro da declaração de importação de mercadoria submetida a despacho para consumo;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:862` e `:885` · caderno 956421027, Q1
+>
+> > [!question]- 17/12 07:58 · Legislação Aduaneira · Treino de granel no IPI-importação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — IPI só sobre o que exceder 1%; II sobre todo o extravio
+> > No despacho de 1.000 toneladas de granel, verificou-se a falta de 30 toneladas. Quanto à diferença, o II e o IPI serão exigidos, respectivamente, sobre
+> >
+> > (A) 20 t e 20 t.
+> > (B) <mark style="background:#affad1">30 t e 20 t.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">30 t e 30 t.</mark>
+> > (D) 20 t e 30 t.
+> > (E) 0 t e 20 t.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A falta foi de 3%, acima da tolerância de <span class="g-num">1%</span> (10 t). No II, passou de 1%, a tolerância some: cobra-se sobre ==todo o extravio== (30 t). No IPI, a tolerância continua valendo: cobra-se ==só o que exceder== (20 t).
+> > > **(C)** acerta o II e estende a regra dele ao IPI.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Diferença no granel | II | IPI |
+> > > | --- | --- | --- |
+> > > | até 1% | não exige | não exige |
+> > > | acima de 1% | todo o extravio (30 t) | só o excedente (20 t) |
+> >
+> > > [!tip] 💡 Macete
+> > > II cobra tudo; IPI cobra o excedente.
+> >
+> > > [!quote]- 📜 Texto literal — art. 238, § 4º, do Regulamento Aduaneiro
+> > > § 4º Na hipótese de diferença percentual superior à fixada no § 3º, será exigido o imposto somente em relação ao que exceder a um por cento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1519` e `:1548`
+>
+> > [!question]- 17/12 07:58 · Legislação Aduaneira · Treino de cidades fronteiriças pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — tráfego local e exclusivo de veículos matriculados nessas cidades
+> > Nas cidades fronteiriças, podem ser alfandegados pontos de fronteira para o tráfego
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">de qualquer veículo nacional, em horário determinado.</mark>
+> > (B) exclusivo de veículos de carga em trânsito internacional.
+> > (C) exclusivo de pessoas cadastradas, vedado o de veículos.
+> > (D) <mark style="background:#affad1">local e exclusivo de veículos matriculados nessas cidades.</mark>
+> > (E) local de veículos de qualquer município da faixa de fronteira.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > É um ponto de fronteira simplificado para quem mora ali e cruza sempre: tráfego ==local e exclusivo== de veículos <span class="g-cond">matriculados nessas cidades</span>.
+> > > **(A)** abre o ponto a qualquer veículo nacional e inventa um horário que a norma não prevê.
+> >
+> > > [!quote]- 📜 Texto literal — art. 14 do Regulamento Aduaneiro
+> > > Art. 14. Nas cidades fronteiriças, poderão ser alfandegados pontos de fronteira para o tráfego local e exclusivo de veículos matriculados nessas cidades.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:298` e `:359`
+>
+> > [!question]- 17/12 07:58 · Legislação Aduaneira · Treino de retorno de mercadoria nacional pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — máquinas da empresa de engenharia voltam como estrangeiras
+> > Uma empresa brasileira de engenharia exportou suas máquinas, fabricadas no Brasil, para executar uma obra contratada no exterior. Finda a obra, as máquinas retornam. Nesse caso, o II
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">não incide, pois as máquinas são nacionais.</mark>
+> > (B) não incide, pois o retorno decorre de fator alheio à vontade da empresa.
+> > (C) <mark style="background:#affad1">incide, pois as máquinas são consideradas estrangeiras.</mark>
+> > (D) incide apenas sobre os reparos feitos no exterior.
+> > (E) não incide, pois se equipara a consignação não vendida.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Para o II, importa ==de onde a mercadoria vem==, não onde foi fabricada. Exportada e de volta, a mercadoria nacional é considerada estrangeira, salvo exceções como defeito técnico ou consignação não vendida. As máquinas da empresa de engenharia exportadas para obra no exterior <span class="g-cond">não estão nas exceções</span>: a norma diz que voltam como ==estrangeiras==.
+> > > **(A)** decide pela fabricação nacional, que não é o critério.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação no retorno | II |
+> > > | --- | --- |
+> > > | defeito técnico, reparo ou substituição | não incide |
+> > > | consignação não vendida no prazo | não incide |
+> > > | exportação temporária | não é fato gerador |
+> > > | máquinas de empresa de engenharia exportadas para obra | incide |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir com a exportação temporária, cujo retorno não é fato gerador.
+> >
+> > > [!quote]- 📜 Texto literal — art. 70, parágrafo único, do Regulamento Aduaneiro
+> > > Parágrafo único. Serão ainda considerados estrangeiros, para os fins previstos no caput, os equipamentos, as máquinas, os veículos, os aparelhos e os instrumentos, bem como as partes, as peças, os acessórios e os componentes, de fabricação nacional, adquiridos no mercado interno pelas empresas nacionais de engenharia, e exportados para a execução de obras contratadas no exterior, na hipótese de retornarem ao País.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md`, resumo e art. 70, parágrafo único, em II: não ocorrência e não incidência
+>
+> > [!question]- 17/12 07:58 · Legislação Aduaneira · Treino de precedência aduaneira pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — o auxílio requisitado é obrigatório e imediato
+> > Num porto alfandegado, a autoridade aduaneira requisita equipamentos de outro órgão e fixa regras de circulação de pessoas e cargas. É **correto** afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o órgão pode recusar o auxílio por conveniência do serviço.</mark>
+> > (B) o auxílio alcança pessoas, mas não equipamentos.
+> > (C) as regras podem alcançar cargas, mas não pessoas.
+> > (D) <mark style="background:#affad1">o auxílio deve ser imediato, e as regras não prejudicam as atribuições das outras autoridades.</mark>
+> > (E) as regras dependem da concordância da autoridade portuária.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A precedência tem dois efeitos. As demais autoridades são ==obrigadas== a prestar <span class="g-cond">auxílio imediato</span> quando requisitadas, com pessoas, equipamentos ou instalações. E a autoridade aduaneira disciplina a circulação de pessoas, veículos e cargas, ==sem prejuízo== das atribuições das outras.
+> > > **(A)** transforma a obrigação em escolha do órgão.
+> >
+> > > [!quote]- 📜 Texto literal — art. 17, § 1º, I, do Regulamento Aduaneiro
+> > > I - a obrigação, por parte das demais autoridades, de prestar auxílio imediato, sempre que requisitado pela autoridade aduaneira, disponibilizando pessoas, equipamentos ou instalações necessários à ação fiscal;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Precedência da autoridade aduaneira (CF, art. 37, XVIII; RA, art. 17)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md`, resumo e art. 17, § 1º, em Precedência da autoridade aduaneira
+>
+> > [!question]- 17/12 07:58 · Legislação Aduaneira · Treino de pagamento do II pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — quem fixa outros momentos é o Ministro da Fazenda
+> > O II é pago na data
+> >
+> > (A) do desembaraço, sem exceção.
+> > (B) do registro da declaração, sem exceção.
+> > (C) da entrada da mercadoria no território aduaneiro, sem exceção.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">do registro da declaração, podendo a CAMEX fixar outros momentos.</mark>
+> > (E) <mark style="background:#affad1">do registro da declaração, podendo o Ministro da Fazenda fixar outros momentos em casos especiais.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O II é pago no ==registro da declaração==. Em casos especiais, quem pode fixar outro momento é o <span class="g-comp">Ministro da Fazenda</span>.
+> > > **(D)** acerta a data e troca a autoridade: a <span class="g-comp">CAMEX</span> altera as ==alíquotas== do II, não o momento do pagamento.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Matéria | Quem |
+> > > | --- | --- |
+> > > | alterar alíquota do II | CAMEX |
+> > > | fixar outro momento de pagamento | Ministro da Fazenda |
+> >
+> > > [!quote]- 📜 Texto literal — art. 107 do Regulamento Aduaneiro
+> > > Art. 107. O imposto será pago na data do registro da declaração de importação. Parágrafo único. O Ministro de Estado da Fazenda poderá fixar, em casos especiais, outros momentos para o pagamento do imposto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: natureza, lançamento, base de cálculo e pagamento]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:849` e `:851`
+
 ### 16/12
 
 > [!calendar]- 📅 16/12/2026 (7 dúvidas · clique para expandir)

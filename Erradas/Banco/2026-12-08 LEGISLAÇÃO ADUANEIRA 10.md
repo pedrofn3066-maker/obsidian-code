@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-09
+situacao: acertou depois
+volta_em: 2026-12-19
 erros_heading: 3
 ---
 # sinistro: comunicação por escrito em 48 horas

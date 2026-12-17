@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 2
+situacao: acertou depois
+volta_em: 2026-12-19
+erros_heading: 3
 ---
 # descumprir a exportação temporária gera multa, não II
 

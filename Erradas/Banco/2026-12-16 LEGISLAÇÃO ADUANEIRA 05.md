@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "6"
-situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 5
+situacao: acertou depois
+volta_em: 2026-12-19
+erros_heading: 6
 ---
 # vendeu aqui, exporta o equivalente nacional
 

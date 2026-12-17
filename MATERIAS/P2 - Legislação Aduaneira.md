@@ -293,9 +293,9 @@ status: esqueleto
 - Portos, aeroportos e pontos de fronteira são alfandegados por **ato declaratório** da autoridade aduaneira, para que neles possam, sob controle aduaneiro, transitar veículos, mercadorias e viajantes do ou para o exterior. O alfandegamento é a própria autorização da RFB para a entrada e saída do país (p. 38-39).
 - <mark>Somente nos portos, aeroportos e pontos de fronteira alfandegados</mark> pode haver entrada ou saída de mercadorias do ou para o exterior (art. 8º). **Exceções** (parágrafo único): mercadorias conduzidas por **linhas de transmissão ou dutos** ligados ao exterior (gás natural, energia elétrica) e <mark style="background:rgba(255,0,0,0.25)">outros casos fixados em ato normativo da RFB</mark> (p. 39).
 - O alfandegamento é **precedido da habilitação ao tráfego internacional** pelas autoridades de transporte (p. 39). Requisitos (art. 13): (I) instalação do órgão de fiscalização e infraestrutura de segurança fiscal; (II) regularidade fiscal do interessado; (III) recursos humanos e materiais disponíveis; (IV) interessado como **fiel depositário** da mercadoria (p. 39-40).
-  - Aplica-se, no que couber, aos recintos de zona primária e secundária (§ 1º); em permissão ou concessão, só **após a licitação** e o cumprimento do contrato (§ 2º); pode abranger a **totalidade ou parte** do porto ou aeroporto (§ 3º) (p. 40).
+  - Aplica-se, no que couber, aos recintos de zona primária e secundária (§ 1º); em permissão ou concessão, só **<mark style="background:rgba(255,0,0,0.25)">após a licitação</mark>** e o cumprimento do contrato (§ 2º); pode abranger a **totalidade ou parte** do porto ou aeroporto (§ 3º) (p. 40).
 - A **RFB define os requisitos técnicos e operacionais** (art. 13-A): segregação física (inclusive entre áreas de exportação, importação e regime especial), instalações para a RFB e outros órgãos, balanças, **inspeção não invasiva** (raios X ou gama), equipamentos para cargas especiais e **sistemas com acesso remoto** de vigilância e de controle de acesso e de operações. Os sistemas são supervisionados por AFRFB e a RFB pode dispensar requisito conforme o recinto (§§ 2º e 3º) (p. 40-41).
-- **Cidades fronteiriças:** podem ser alfandegados pontos de fronteira para o **tráfego local e exclusivo** de veículos matriculados nessas cidades, e as autoridades locais podem manter **cadastros de pessoas** que cruzam a fronteira habitualmente (art. 14) (p. 41).
+- **Cidades fronteiriças:** podem ser alfandegados pontos de fronteira para o **tráfego local e exclusivo** de veículos <mark style="background:rgba(255,0,0,0.25)">matriculados nessas cidades</mark>, e as autoridades locais podem manter **cadastros de pessoas** que cruzam a fronteira habitualmente (art. 14) (p. 41).
 
 > [!quote]- Texto literal: RA, arts. 8º, 13, 13-A e 14
 > Art. 8º Somente nos portos, aeroportos e pontos de fronteira alfandegados poderá efetuar-se a entrada ou a saída de mercadorias procedentes do exterior ou a ele destinadas (Decreto-Lei nº 37, de 1966, art. 34, incisos II e III).
@@ -318,7 +318,7 @@ status: esqueleto
 >
 > § 1º O disposto no caput aplica-se, no que couber, ao alfandegamento de recintos de zona primária e de zona secundária.
 >
-> § 2º Em se tratando de permissão ou concessão de serviços públicos, o alfandegamento poderá ser efetivado somente após a conclusão do devido procedimento licitatório pelo órgão competente, e o cumprimento das condições fixadas em contrato.
+> § 2º Em se tratando de permissão ou concessão de serviços públicos, o alfandegamento poderá ser efetivado <mark style="background:rgba(255,0,0,0.25)">somente após a conclusão do devido procedimento licitatório</mark> pelo órgão competente, e o cumprimento das condições fixadas em contrato.
 >
 > § 3º O alfandegamento poderá abranger a totalidade ou parte da área dos portos e dos aeroportos.
 >
@@ -356,7 +356,7 @@ status: esqueleto
 >
 > § 3º A Secretaria da Receita Federal do Brasil poderá dispensar a implementação de requisito previsto no § 1, considerando as características específicas do local ou recinto (Lei nº 12.350, de 2010, art. 34, § 3º). (Incluído pelo Decreto nº 8.010, de 2013)
 >
-> Art. 14. Nas cidades fronteiriças, poderão ser alfandegados pontos de fronteira para o tráfego local e exclusivo de veículos matriculados nessas cidades.
+> Art. 14. Nas cidades fronteiriças, poderão ser alfandegados pontos de fronteira para o tráfego local e exclusivo de <mark style="background:rgba(255,0,0,0.25)">veículos matriculados nessas cidades</mark>.
 >
 > § 1º Os pontos de fronteira de que trata o caput serão alfandegados pela autoridade aduaneira regional, que poderá fixar as restrições que julgar convenientes.
 >
@@ -429,7 +429,7 @@ status: esqueleto
 
 - **Base:** a administração fazendária e seus servidores fiscais têm, dentro de suas áreas de competência e jurisdição, **precedência sobre os demais setores administrativos, na forma da lei** (CF, art. 37, XVIII). A lei é o DL 37/66, art. 35: em tudo o que interessar à fiscalização aduaneira, **na zona primária**, a autoridade aduaneira tem precedência sobre as demais (p. 63).
 - **RA, art. 17:** a precedência vale nas áreas de <mark>portos, aeroportos, pontos de fronteira e recintos alfandegados</mark> e em outras áreas onde se autorize carga e descarga de mercadorias ou embarque e desembarque de viajantes do ou para o exterior (p. 63). É o "princípio da supremacia da autoridade aduaneira".
-- **O que ela implica** (§ 1º): (I) as demais autoridades prestam **auxílio imediato** quando requisitadas, com pessoas, equipamentos ou instalações; (II) a autoridade aduaneira **disciplina** a entrada, permanência, movimentação e saída de pessoas, veículos, unidades de carga e mercadorias, sem prejuízo das atribuições das outras autoridades (p. 63).
+- **O que ela implica** (§ 1º): (I) as demais autoridades prestam **<mark style="background:rgba(255,0,0,0.25)">auxílio imediato</mark>** quando requisitadas, com pessoas, equipamentos ou instalações; (II) a autoridade aduaneira **disciplina** a entrada, permanência, movimentação e saída de pessoas, veículos, unidades de carga e mercadorias, sem prejuízo das atribuições das outras autoridades (p. 63).
 - Vale também na **zona de vigilância aduaneira** (§ 2º) (p. 63).
 
 > [!quote]- Texto literal: CF, art. 37, XVIII (Planalto)
@@ -443,7 +443,7 @@ status: esqueleto
 >
 > § 1º A precedência de que trata o caput implica:
 >
-> I - a obrigação, por parte das demais autoridades, de prestar auxílio imediato, sempre que requisitado pela autoridade aduaneira, disponibilizando pessoas, equipamentos ou instalações necessários à ação fiscal; e (Redação dada pelo Decreto nº 7.213, de 2010).
+> I - <mark style="background:rgba(255,0,0,0.25)">a obrigação, por parte das demais autoridades, de prestar auxílio imediato</mark>, sempre que requisitado pela autoridade aduaneira, disponibilizando pessoas, equipamentos ou instalações necessários à ação fiscal; e (Redação dada pelo Decreto nº 7.213, de 2010).
 >
 > II - a competência da autoridade aduaneira, sem prejuízo das atribuições de outras autoridades, para disciplinar a entrada, a permanência, a movimentação e a saída de pessoas, veículos, unidades de carga e mercadorias nos locais referidos no caput, no que interessar à Fazenda Nacional. (Redação dada pelo Decreto nº 7.213, de 2010).
 >
@@ -831,7 +831,7 @@ status: esqueleto
 - **Base de cálculo** (art. 75): alíquota **ad valorem** → <mark>valor aduaneiro</mark> (Acordo de Valoração do Artigo VII do GATT, com status de lei ordinária); alíquota **específica** → <mark>quantidade</mark> na unidade de medida (ex.: US$ 2,00/kg sobre 2.000 kg). O valor aduaneiro não é exatamente o CIF, mas suas parcelas principais são mercadoria, frete e seguro internacionais: "toma-se como base o valor CIF" é aceitável (p. 24).
 - **Alíquota:** a da **TEC**, vigente na data do fato gerador, salvo RTS, bagagem em tributação especial e RTU; em acordo internacional prevalece o tratamento do acordo, <mark>salvo se a TEC for mais favorável</mark> (art. 95) (p. 24-25).
 - **Câmbio:** taxa vigente na data do fato gerador (art. 97); desde 3/6/2012 (Decisão CMC 13/2007), a taxa do fechamento do **dia anterior** à numeração da declaração (p. 25).
-- **Pagamento:** <mark>na data do registro da declaração</mark>, por débito automático; o Ministro da Fazenda pode fixar outros momentos em casos especiais (art. 107). Depósito em garantia: na **Caixa Econômica Federal** (p. 26).
+- **Pagamento:** <mark>na data do registro da declaração</mark>, por débito automático; <mark style="background:rgba(255,0,0,0.25)">o Ministro da Fazenda</mark> pode fixar outros momentos em casos especiais (art. 107). Depósito em garantia: na **Caixa Econômica Federal** (p. 26).
 
 > [!quote]- Texto literal: RA, arts. 75, 95, 97 e 107
 > Art. 75. A base de cálculo do imposto é (Decreto-Lei nº 37, de 1966, art. 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º, e Acordo sobre a Implementação do Artigo VII do Acordo Geral sobre Tarifas e Comércio - GATT 1994 - Acordo de Valoração Aduaneira, Artigo 1, aprovado pelo Decreto Legislativo nº 30, de 15 de dezembro de 1994, e promulgado pelo Decreto nº 1.355, de 30 de dezembro de 1994):
@@ -848,7 +848,7 @@ status: esqueleto
 >
 > Art. 107. O imposto será pago na data do registro da declaração de importação (Decreto-Lei nº 37, de 1966, art. 27).
 >
-> Parágrafo único. O Ministro de Estado da Fazenda poderá fixar, em casos especiais, outros momentos para o pagamento do imposto.
+> Parágrafo único. <mark style="background:rgba(255,0,0,0.25)">O Ministro de Estado da Fazenda</mark> poderá fixar, em casos especiais, outros momentos para o pagamento do imposto.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)]]: o II no CTN (fato gerador, base de cálculo e contribuinte).
@@ -859,7 +859,7 @@ status: esqueleto
 
 - **Fato gerador:** <mark>entrada de mercadoria estrangeira no território aduaneiro</mark> (art. 72): é o elemento **espacial**. Como é impossível saber o instante exato em que o navio ou o avião cruzou a fronteira, a lei fixa o **momento** (elemento temporal) para o cálculo (art. 73) (p. 26). Para o STJ, o fato gerador ocorre na entrada, mas <mark>se aperfeiçoa com o registro da DI</mark> no regime comum (REsp 362.910/PR) (p. 26-27).
 - **Momentos do art. 73:**
-  - **I** registro da declaração de mercadoria **despachada para consumo**, inclusive sob regime suspensivo e remessa postal ou bagagem no regime comum (parágrafo único);
+  - **I** <mark style="background:rgba(255,0,0,0.25)">registro da declaração de mercadoria</mark> **despachada para consumo**, inclusive sob regime suspensivo e remessa postal ou bagagem no regime comum (parágrafo único);
   - **II** dia do **lançamento**, quando não há declaração: (a) remessa postal fora do regime comum (RTS); (b) bagagem; (c) <mark>extravio verificado</mark> pela autoridade; (d) mercadoria sem declaração que foi **consumida, revendida ou não localizada**;
   - **III** vencimento do prazo de permanência em recinto alfandegado, se o despacho de mercadoria **abandonada** começar antes do perdimento;
   - **IV** registro da declaração de **admissão temporária para utilização econômica** (há pagamento parcial; a contrario sensu, os outros regimes suspensivos não geram fato gerador, posição do concurso AFRFB 2009, tema controverso) (p. 27-34).
@@ -882,7 +882,7 @@ status: esqueleto
 >
 > Art. 73. Para efeito de cálculo do imposto, considera-se ocorrido o fato gerador (Decreto-Lei nº 37, de 1966, art. 23, caput e parágrafo único, este com a redação dada pela Lei nº 12.350, de 2010, art. 40): (Redação dada pelo Decreto nº 8.010, de 2013)
 >
-> I - na data do registro da declaração de importação de mercadoria submetida a despacho para consumo;
+> I - <mark style="background:rgba(255,0,0,0.25)">na data do registro da declaração de importação</mark> de mercadoria submetida a despacho para consumo;
 >
 > II - <mark style="background:rgba(255,0,0,0.25)">no dia do lançamento</mark> do correspondente crédito tributário, quando se tratar de:
 >
@@ -965,7 +965,7 @@ status: esqueleto
 >
 > V - por outros fatores alheios à vontade do exportador.
 >
-> Parágrafo único. Serão ainda considerados estrangeiros, para os fins previstos no caput, os equipamentos, as máquinas, os veículos, os aparelhos e os instrumentos, bem como as partes, as peças, os acessórios e os componentes, de fabricação nacional, adquiridos no mercado interno pelas empresas nacionais de engenharia, e exportados para a execução de obras contratadas no exterior, na hipótese de retornarem ao País (Decreto-Lei nº 1.418, de 3 de setembro de 1975, art. 2º, caput e § 2º).
+> Parágrafo único. <mark style="background:rgba(255,0,0,0.25)">Serão ainda considerados estrangeiros</mark>, para os fins previstos no caput, os equipamentos, as máquinas, os veículos, os aparelhos e os instrumentos, bem como as partes, as peças, os acessórios e os componentes, de fabricação nacional, adquiridos no mercado interno pelas empresas nacionais de engenharia, e exportados para a execução de obras contratadas no exterior, na hipótese de retornarem ao País (Decreto-Lei nº 1.418, de 3 de setembro de 1975, art. 2º, caput e § 2º).
 >
 > Art. 71. O imposto não incide sobre:
 >
@@ -1545,7 +1545,7 @@ status: esqueleto
 >
 > § 3º As diferenças percentuais de mercadoria a granel, apuradas na verificação da mercadoria, no curso do despacho aduaneiro, não serão consideradas para efeitos de exigência do imposto, até o limite de um por cento (Lei nº 10.833, de 2003, art. 66).
 >
-> § 4º Na hipótese de diferença percentual superior à fixada no § 3º, será exigido o imposto somente em relação ao que exceder a um por cento.
+> § 4º Na hipótese de diferença percentual superior à fixada no § 3º, será exigido o imposto <mark style="background:rgba(255,0,0,0.25)">somente em relação ao que exceder a um por cento</mark>.
 >
 > Art. 239. A base de cálculo do imposto, na importação, é o valor que servir ou que serviria de base para cálculo do imposto de importação, por ocasião do despacho aduaneiro, <mark style="background:rgba(255,0,0,0.25)">acrescido do montante desse imposto e dos encargos cambiais</mark> efetivamente pagos pelo importador ou dele exigíveis (Lei nº 4.502, de 1964, art. 14, inciso I, alínea “b”).
 >

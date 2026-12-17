@@ -51,6 +51,21 @@ O | (C) I e III, somente. |
 O | (D) II e III, somente. |
 I | Você marcou B; gabarito E. Os três itens são exemplos literais da lista da NBC TA 265, A7: incapacidade da administração de supervisionar as demonstrações; distorção detectada pelo auditor que o controle interno não preveniu nem corrigiu; e reapresentação de demonstrações anteriores para corrigir distorção relevante por erro ou fraude. Deficiência significativa depende da **probabilidade** e da **magnitude** possível da distorção, não só de ela ter ocorrido: pode existir mesmo sem distorção identificada (A5). Fonte: comentário do TEC (NBC TA 265, A5 e A7) · cofre `MATERIAS/P1 - Auditoria.md:738`. |
 
+T | 22/10 · Finalidades adicionais da documentação de auditoria (NBC TA 230) |
+MCQ | Considere os itens abaixo.
+I. Assistir à equipe de trabalho no planejamento e execução da auditoria.
+II. Assistir aos membros da equipe de trabalho responsáveis pela direção e supervisão do trabalho de auditoria e no cumprimento de suas responsabilidades de revisão.
+III. Permitir que a equipe de trabalho possa ser responsabilizada por seu trabalho.
+IV. Manter um registro de assuntos de importância recorrente para auditorias futuras.
+V. Permitir a condução de inspeções externas em conformidade com as exigências legais, regulamentares e outras exigências aplicáveis.
+Nos termos da NBC TA 230, esses itens representam as denominadas finalidades adicionais |
+A | (B) da documentação de auditoria. |
+O | (A) dos papéis de trabalho. |
+O | (C) do planejamento da auditoria. |
+O | (D) dos registros contábeis fidedignos. |
+O | (E) do relatório de auditoria. |
+I | Você marcou A; gabarito B. A documentação de auditoria serve a várias finalidades adicionais (NBC TA 230 (R1), item 3), e os cinco itens do enunciado estão todos na lista da norma: apoiar a equipe no planejamento e na execução, apoiar direção e supervisão, permitir que a equipe seja responsabilizada, manter registro de assuntos recorrentes e permitir inspeções externas. **(A)** "papéis de trabalho" é o apelido usual da documentação de auditoria, mas a norma e o enunciado usam o termo documentação de auditoria. **(C)**, **(D)** e **(E)** não têm relação com a lista: planejamento, registros contábeis e relatório são outros objetos. Fonte: comentário do TEC; entrada recuperada em 17/12/2026 de uma cópia de trabalho de 22/10.. |
+
 ^learnkit-985843617
 T | 16/12 14:20 · omissão mínima é o maior saldo credor, não a soma |
 MCQ | Na recomposição do Caixa de uma empresa, o auditor fiscal apurou os seguintes saldos: dia 5, credor de R$ 4.000; dia 12, devedor de R$ 1.000; dia 20, credor de R$ 9.000. A receita omitida no período corresponde, no mínimo, a |

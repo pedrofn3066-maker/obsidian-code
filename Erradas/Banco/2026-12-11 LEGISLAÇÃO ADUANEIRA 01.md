@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "R1"
 situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 5
+volta_em: 2026-12-18
+erros_heading: 6
 ---
 # termo inicial do prazo do REPEX
 

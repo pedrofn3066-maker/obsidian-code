@@ -8,6 +8,102 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/12
+
+> [!question]- 17/12/2026 · P2 - Legislação Aduaneira · prazo conta do desembaraço; tributos, do registro da admissão (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> No REPEX há duas datas. O prazo do regime conta do ==desembaraço de admissão==. Se ele é descumprido, a cobrança volta ao ==registro da declaração de admissão==. O vencimento só dispara a exigência; não é o marco do cálculo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | O que se conta | Marco | No caso |
+> > | --- | --- | --- |
+> > | Prazo do regime | desembaraço de admissão | 12/3 |
+> > | Tributos e acréscimos, se descumprido | registro da declaração de admissão | 5/3 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] — `MATERIAS/P2 - Legislação Aduaneira.md:4755`, `:4756` e `:4779`
+
+> [!question]- 17/12/2026 · P2 - Legislação Aduaneira · em concessão, só após a licitação e o cumprimento do contrato (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> O alfandegamento fecha a fila. Em concessão ou permissão, só depois da ==licitação concluída== e das ==condições do contrato cumpridas==. Infraestrutura também é requisito, mas não dispensa a licitação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ordem | Etapa |
+> > | --- | --- |
+> > | antes | habilitação ao tráfego internacional; licitação concluída e contrato cumprido |
+> > | depois | alfandegamento, do todo ou de parte |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] — `MATERIAS/P2 - Legislação Aduaneira.md:296` e `:321`
+
+> [!question]- 17/12/2026 · P2 - Legislação Aduaneira · registro da declaração, não o desembaraço (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> No despacho para consumo, o II se calcula na data do ==registro da declaração==. O ==desembaraço== vem depois, quando o imposto já foi pago, e é o momento do IPI. Perguntou II, pense no começo do despacho.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tributo na importação | Momento |
+> > | --- | --- |
+> > | II | registro da declaração (despacho para consumo) |
+> > | IPI | desembaraço aduaneiro |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] — `MATERIAS/P2 - Legislação Aduaneira.md:862` e `:885` · caderno 956421027, Q1
+
+> [!question]- 17/12/2026 · P2 - Legislação Aduaneira · IPI só sobre o que exceder 1%; II sobre todo o extravio (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Granel com falta acima de 1%: no II a tolerância cai e cobra-se ==tudo==; no IPI ela permanece e cobra-se ==só o excedente==. Até 1%, nenhum dos dois é exigido.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Diferença no granel | II | IPI |
+> > | --- | --- | --- |
+> > | até 1% | não exige | não exige |
+> > | acima de 1% | todo o extravio (30 t) | só o excedente (20 t) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] — `MATERIAS/P2 - Legislação Aduaneira.md:1519` e `:1548`
+
+> [!question]- 17/12/2026 · P2 - Legislação Aduaneira · tráfego local e exclusivo de veículos matriculados nessas cidades (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Cidade fronteiriça: o ponto serve ao tráfego ==local==, só de veículos ==matriculados nessas cidades==. Veículo de fora usa o ponto de fronteira comum.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] — `MATERIAS/P2 - Legislação Aduaneira.md:298` e `:359`
+
+> [!question]- 17/12/2026 · P2 - Legislação Aduaneira · máquinas da empresa de engenharia voltam como estrangeiras (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Nacional exportada que volta é, em regra, ==estrangeira== para o II. As exceções são fechadas (consignação, defeito, mudança de regra do importador, guerra, fator alheio). Máquina de empresa de engenharia para obra no exterior ==paga II== na volta.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação no retorno | II |
+> > | --- | --- |
+> > | defeito técnico, reparo ou substituição | não incide |
+> > | consignação não vendida no prazo | não incide |
+> > | exportação temporária | não é fato gerador |
+> > | máquinas de empresa de engenharia exportadas para obra | incide |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] — `MATERIAS/P2 - Legislação Aduaneira.md`, resumo e art. 70, parágrafo único, em II: não ocorrência e não incidência
+
+> [!question]- 17/12/2026 · P2 - Legislação Aduaneira · o auxílio requisitado é obrigatório e imediato (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Requisitou, o outro órgão presta auxílio ==imediato==: é obrigação, não favor. Mas cada autoridade ==mantém suas atribuições==; a aduana só vem primeiro no que interessa à Fazenda Nacional.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Precedência da autoridade aduaneira (CF, art. 37, XVIII; RA, art. 17)]] — `MATERIAS/P2 - Legislação Aduaneira.md`, resumo e art. 17, § 1º, em Precedência da autoridade aduaneira
+
+> [!question]- 17/12/2026 · P2 - Legislação Aduaneira · quem fixa outros momentos é o Ministro da Fazenda (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Alíquota do II: ==CAMEX==. Momento do pagamento do II: registro da declaração, e quem pode mudar em casos especiais é o ==Ministro da Fazenda==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Matéria | Quem |
+> > | --- | --- |
+> > | alterar alíquota do II | CAMEX |
+> > | fixar outro momento de pagamento | Ministro da Fazenda |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: natureza, lançamento, base de cálculo e pagamento]] — `MATERIAS/P2 - Legislação Aduaneira.md:849` e `:851`
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P2 - Legislação Aduaneira · o próprio II entra na base do IPI (análise enxuta do lote R1 da /revisao S1)

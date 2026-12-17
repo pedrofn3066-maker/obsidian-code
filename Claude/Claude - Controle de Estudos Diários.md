@@ -27,6 +27,23 @@ tags:
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
 >   * **Assunto:** vale o maior saldo credor, não o último (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** prazo conta do desembaraço; tributos, do registro da admissão (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** em concessão, só após a licitação e o cumprimento do contrato (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** registro da declaração, não o desembaraço (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** IPI só sobre o que exceder 1%; II sobre todo o extravio (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** tráfego local e exclusivo de veículos matriculados nessas cidades (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** máquinas da empresa de engenharia voltam como estrangeiras (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** o auxílio requisitado é obrigatório e imediato (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** quem fixa outros momentos é o Ministro da Fazenda (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
 
 > [!calendar]- 📅 16/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]

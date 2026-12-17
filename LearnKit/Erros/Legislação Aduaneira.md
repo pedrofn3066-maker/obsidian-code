@@ -22,16 +22,6 @@ O | (C) a DI e a LI já foram desligadas e não convivem com a DUIMP. |
 O | (D) a licença emitida pelo Portal Único serve para uma única declaração. |
 I | Você marcou C; gabarito E. Causa: não sabia. No Novo Processo, licença e despacho correm em paralelo: a DUIMP pode ser registrada antes do LPCO, que tem de estar deferido para o desembaraço. **(C)** mistura os lados: a exportação já é só DU-E (DE e RE acabaram); na importação, DUIMP e LPCO convivem com DI e LI conforme o cronograma de desligamento. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:76-78` · PDF Estratégia (Siscomex, p. 17-18). [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] |
 
-^learnkit-207057407
-T | 08/12 10:25 · sinistro: comunicação por escrito em 48 horas |
-MCQ | Um incêndio no depósito de uma importadora destruiu os documentos das importações dos últimos três anos. Nesse caso, é **correto** afirmar que |
-A | (A) a importadora deve comunicar o fato à Receita Federal, por escrito, em 48 horas. |
-O | (B) a importadora deve comunicar o fato à Receita Federal em 5 dias úteis. |
-O | (C) basta uma comunicação verbal à alfândega em 24 horas. |
-O | (D) não há dever de comunicar, porque a guarda só vai até o desembaraço. |
-O | (E) a comunicação só é exigida se houver procedimento fiscal em curso. |
-I | Você marcou B; gabarito A. Causa: chute. Os documentos são guardados pelo prazo decadencial; sinistro (incêndio, furto, roubo, extravio) exige comunicação por escrito à RFB em 48 horas. A sua lembrança das 48 horas estava certa: faltou confiar nela. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:464` · RA, art. 18, § 2º. [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]] |
-
 ^learnkit-738361756
 T | 08/12 10:25 · porto: terrestre ou aquática, contínua ou descontínua; aeroporto: só terrestre |
 MCQ | A autoridade aduaneira local vai demarcar a zona primária de um porto e a de um aeroporto alfandegados. É **correto** afirmar que |
@@ -101,16 +91,6 @@ O | (D) alcança CDs e suportes semelhantes importados sem gravação. |
 O | (E) dispensa de registro especial o importador do papel. |
 I | Você marcou C; gabarito A. Causa: chute. Imunidade vem da **Constituição**: o Fisco reconhece, não escolhe. Ela alcança o livro eletrônico (SV 57) e os componentes eletrônicos que integram a unidade didática com fascículos. **(C)** troca reconhecimento vinculado por discricionariedade. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1301` e `:1303`. [[P2 - Legislação Aduaneira#II: imunidades e exame de similaridade]] |
 
-^learnkit-824946016
-T | 15/12 11:19 · S.A. aberta é Expressa, sem limite |
-MCQ | Uma sociedade anônima de capital aberto, com ações negociadas em bolsa, quer se habilitar no Siscomex. A modalidade própria para ela é a |
-A | (D) Expressa, sem limite de operações. |
-O | (A) Limitada, com teto de US$ 50 mil por semestre. |
-O | (B) Limitada, com teto de US$ 150 mil por semestre. |
-O | (C) Expressa, com teto de US$ 150 mil por semestre. |
-O | (E) Ilimitada, reservada às companhias abertas e empresas públicas. |
-I | Você marcou B; gabarito D. Primeiro olhe a **forma da empresa**, depois a capacidade financeira. S.A. aberta, subsidiária integral, empresa pública e sociedade de economia mista têm a modalidade Expressa, sem limite. **(B)** aplica a regra da capacidade financeira, que só vale para quem não se enquadra na Expressa. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:128` e `:165`. [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] |
-
 ^learnkit-808354078
 T | 15/12 11:19 · a anuência é exigida para o desembaraço, não para o registro da DUIMP |
 MCQ | No Novo Processo de Importação, a anuência do órgão competente, tratada no LPCO, deve estar deferida |
@@ -140,16 +120,6 @@ O | (C) esgota a legislação aduaneira brasileira. |
 O | (D) tem status de lei complementar. |
 O | (E) pode ser substituído por leis estaduais sobre comércio exterior. |
 I | Você marcou B; gabarito A. Causa: chute. O RA é **decreto**: organiza o que as leis já criaram. Norma primária, que inova no direito, vem de lei. **(B)** dá ao decreto a função da lei. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:199`. [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] |
-
-^learnkit-813357668
-T | 15/12 13:38 · descumprir a exportação temporária gera multa, não II |
-MCQ | Uma empresa exportou temporariamente um equipamento nacional e descumpriu o prazo do regime. Depois, o equipamento retornou ao País. Sobre o retorno, é correto afirmar que |
-A | (E) não incide II, mas cabe multa pelo descumprimento. |
-O | (A) incide II, pois o descumprimento torna o bem estrangeiro. |
-O | (B) incide II, com redução proporcional à depreciação. |
-O | (C) não incide II, nem cabe multa. |
-O | (D) incide II, dispensada a multa. |
-I | Você marcou A; gabarito E. A saída temporária **não desnacionaliza** o bem. Ele volta como nacional, e o atraso se pune com multa, não com II. **(A)** trata o descumprimento como se fosse exportação definitiva. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:950`. [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] |
 
 ^learnkit-723037264
 T | 15/12 13:38 · base do IE é o preço normal (FOB), não o CIF |
@@ -215,22 +185,74 @@ O | (C) 90 dias, contados de 10 de março, vedada a prorrogação. |
 O | (E) 90 dias, contados de 10 de março, prorrogável sucessivas vezes. |
 I | Você marcou A; gabarito D. O prazo do REPEX é de 90 dias, prorrogável uma única vez por igual período, e começa na data do desembaraço aduaneiro de admissão (RA, art. 466): 10 de março. **(A)** acertou a duração e a prorrogação, mas contou do registro da declaração. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4755`. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
 
-^learnkit-212841568
-T | 16/12 17:38 · vendeu aqui, exporta o equivalente nacional |
-MCQ | Durante a vigência do REPEX, uma empresa vendeu no mercado interno todo o óleo diesel importado que havia admitido no regime. Para extinguir a aplicação do regime, ela deverá |
-A | (B) exportar óleo diesel nacional, em igual quantidade e idêntica classificação fiscal. |
-O | (A) fornecer óleo diesel nacional, em igual quantidade, a navios estrangeiros atracados no Brasil. |
-O | (C) exportar outro derivado nacional, de igual valor, ainda que de classificação fiscal diversa. |
-O | (D) importar nova partida de óleo diesel, em igual quantidade, para recompor o estoque. |
-O | (E) comprovar a venda no mercado interno, sem necessidade de exportação. |
-I | Você marcou D; gabarito B. Causa: chute. O abastecimento interno é permitido, desde que a empresa exporte produto nacional em substituição, em igual quantidade e idêntica classificação fiscal (RA, arts. 467 e 468, II). **(D)** propôs importar de novo para repor estoque, mas o compromisso do regime é de exportação. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4756`. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+T | 17/12 07:46 · registro da declaração, não o desembaraço |
+MCQ | (FGV, RFB, Analista-Tributário 2023, reescrita) Como é difícil fixar o instante em que a mercadoria cruza a fronteira, considera-se ocorrido o fato gerador do II, no despacho para consumo, na data |
+A | (B) do registro da declaração de importação. |
+O | (A) do pedido de licenciamento no Siscomex. |
+O | (C) do desembaraço aduaneiro. |
+O | (D) da entrega da mercadoria ao importador. |
+O | (E) da concessão da licença de importação. |
+I | Você marcou C; gabarito B. Causa: não sabia. O fato gerador do II é a entrada da mercadoria no território aduaneiro. Para o cálculo, no despacho para consumo, a lei fixa um momento certo: a data do registro da declaração de importação. Ela define a alíquota e o câmbio. **(C)** troca o começo pelo fim do despacho: o desembaraço libera a mercadoria, e nessa altura o II já foi calculado e pago. O desembaraço é o fato gerador do IPI na importação. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:862` e `:885` · caderno 956421027, Q1. [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] |
 
-^learnkit-220968226
-T | 16/12 19:30 · exportação temporária descumprida gera multa, não II |
-MCQ | É devido o Imposto de Importação no retorno ao país de |
-A | (E) máquina nacional comprada no mercado interno por empresa nacional de engenharia e exportada para obra contratada no exterior. |
-O | (A) mercadoria submetida à exportação temporária, quando descumprido o prazo do regime. |
-O | (B) mercadoria enviada em consignação e não vendida no prazo autorizado. |
-O | (C) mercadoria devolvida por defeito técnico, para reparo. |
-O | (D) mercadoria que volta por motivo de guerra. |
-I | Você marcou A; gabarito E. O retorno de exportação temporária não é fato gerador do II, ainda que descumprido o regime; cabe multa (RA, art. 74, II, e art. 724). Já a máquina nacional exportada por empresa de engenharia para obra no exterior é considerada estrangeira na volta, e paga II (art. 70, parágrafo único). **(A)** tratou o descumprimento do prazo como se gerasse imposto. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:952`. [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] |
+T | 17/12 07:46 · em concessão, só após a licitação e o cumprimento do contrato |
+MCQ | O alfandegamento de um aeroporto explorado em regime de concessão |
+A | (E) só pode ser efetivado após a licitação e o cumprimento das condições do contrato. |
+O | (A) deve abranger a totalidade da área do aeroporto. |
+O | (B) pode ser efetivado antes do fim da licitação, se houver infraestrutura. |
+O | (C) deve preceder a habilitação ao tráfego internacional. |
+O | (D) dispensa o interessado de ser fiel depositário da mercadoria. |
+I | Você marcou B; gabarito E. Causa: não sabia. Em concessão ou permissão, o alfandegamento é a última etapa: só vem depois de concluída a licitação e cumpridas as condições do contrato. **(B)** troca a ordem. Ter infraestrutura é outro requisito, que se soma à licitação e não a substitui. Nas demais: pode abranger só parte do aeroporto, vem depois da habilitação ao tráfego internacional e exige que o interessado seja fiel depositário. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:296` e `:321`. [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] |
+
+T | 17/12 07:46 · prazo conta do desembaraço; tributos, do registro da admissão |
+MCQ | Uma empresa registrou em 5/3 a declaração de admissão de petróleo no REPEX. O desembaraço de admissão ocorreu em 12/3. O prazo do regime venceu sem exportação. Contam-se o prazo do regime e os acréscimos legais, respectivamente, a partir de |
+A | (D) 12/3 e 5/3. |
+O | (A) 5/3 e 5/3. |
+O | (B) 12/3 e 12/3. |
+O | (C) 5/3 e 12/3. |
+O | (E) 12/3 e do dia seguinte ao vencimento do regime. |
+I | Você marcou E; gabarito D. Causa: não sabia. São dois marcos diferentes. O prazo do regime só corre quando a mercadoria é liberada: conta do desembaraço de admissão (12/3). Se o prazo é descumprido, os tributos suspensos voltam como se fossem devidos desde o início: considera-se a data do registro da declaração de admissão (5/3). **(E)** acerta o primeiro marco e erra o segundo: o vencimento do regime é o que dispara a cobrança, mas não é a data usada no cálculo. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4755`, `:4756` e `:4779`. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+
+T | 17/12 07:58 · o auxílio requisitado é obrigatório e imediato |
+MCQ | Num porto alfandegado, a autoridade aduaneira requisita equipamentos de outro órgão e fixa regras de circulação de pessoas e cargas. É **correto** afirmar que |
+A | (D) o auxílio deve ser imediato, e as regras não prejudicam as atribuições das outras autoridades. |
+O | (A) o órgão pode recusar o auxílio por conveniência do serviço. |
+O | (B) o auxílio alcança pessoas, mas não equipamentos. |
+O | (C) as regras podem alcançar cargas, mas não pessoas. |
+O | (E) as regras dependem da concordância da autoridade portuária. |
+I | Você marcou A; gabarito D. Causa: não sabia. A precedência tem dois efeitos. As demais autoridades são obrigadas a prestar auxílio imediato quando requisitadas, com pessoas, equipamentos ou instalações. E a autoridade aduaneira disciplina a circulação de pessoas, veículos e cargas, sem prejuízo das atribuições das outras. **(A)** transforma a obrigação em escolha do órgão. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md`, resumo e art. 17, § 1º, em Precedência da autoridade aduaneira. [[P2 - Legislação Aduaneira#Precedência da autoridade aduaneira (CF, art. 37, XVIII; RA, art. 17)]] |
+
+T | 17/12 07:58 · máquinas da empresa de engenharia voltam como estrangeiras |
+MCQ | Uma empresa brasileira de engenharia exportou suas máquinas, fabricadas no Brasil, para executar uma obra contratada no exterior. Finda a obra, as máquinas retornam. Nesse caso, o II |
+A | (C) incide, pois as máquinas são consideradas estrangeiras. |
+O | (A) não incide, pois as máquinas são nacionais. |
+O | (B) não incide, pois o retorno decorre de fator alheio à vontade da empresa. |
+O | (D) incide apenas sobre os reparos feitos no exterior. |
+O | (E) não incide, pois se equipara a consignação não vendida. |
+I | Você marcou A; gabarito C. Causa: não sabia. Para o II, importa de onde a mercadoria vem, não onde foi fabricada. Exportada e de volta, a mercadoria nacional é considerada estrangeira, salvo exceções como defeito técnico ou consignação não vendida. As máquinas da empresa de engenharia exportadas para obra no exterior não estão nas exceções: a norma diz que voltam como estrangeiras. **(A)** decide pela fabricação nacional, que não é o critério. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md`, resumo e art. 70, parágrafo único, em II: não ocorrência e não incidência. [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] |
+
+T | 17/12 07:58 · quem fixa outros momentos é o Ministro da Fazenda |
+MCQ | O II é pago na data |
+A | (E) do registro da declaração, podendo o Ministro da Fazenda fixar outros momentos em casos especiais. |
+O | (A) do desembaraço, sem exceção. |
+O | (B) do registro da declaração, sem exceção. |
+O | (C) da entrada da mercadoria no território aduaneiro, sem exceção. |
+O | (D) do registro da declaração, podendo a CAMEX fixar outros momentos. |
+I | Você marcou D; gabarito E. Causa: não sabia. O II é pago no registro da declaração. Em casos especiais, quem pode fixar outro momento é o Ministro da Fazenda. **(D)** acerta a data e troca a autoridade: a CAMEX altera as alíquotas do II, não o momento do pagamento. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:849` e `:851`. [[P2 - Legislação Aduaneira#II: natureza, lançamento, base de cálculo e pagamento]] |
+
+T | 17/12 07:58 · tráfego local e exclusivo de veículos matriculados nessas cidades |
+MCQ | Nas cidades fronteiriças, podem ser alfandegados pontos de fronteira para o tráfego |
+A | (D) local e exclusivo de veículos matriculados nessas cidades. |
+O | (A) de qualquer veículo nacional, em horário determinado. |
+O | (B) exclusivo de veículos de carga em trânsito internacional. |
+O | (C) exclusivo de pessoas cadastradas, vedado o de veículos. |
+O | (E) local de veículos de qualquer município da faixa de fronteira. |
+I | Você marcou A; gabarito D. Causa: não sabia. É um ponto de fronteira simplificado para quem mora ali e cruza sempre: tráfego local e exclusivo de veículos matriculados nessas cidades. **(A)** abre o ponto a qualquer veículo nacional e inventa um horário que a norma não prevê. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:298` e `:359`. [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] |
+
+T | 17/12 07:58 · IPI só sobre o que exceder 1%; II sobre todo o extravio |
+MCQ | No despacho de 1.000 toneladas de granel, verificou-se a falta de 30 toneladas. Quanto à diferença, o II e o IPI serão exigidos, respectivamente, sobre |
+A | (B) 30 t e 20 t. |
+O | (A) 20 t e 20 t. |
+O | (C) 30 t e 30 t. |
+O | (D) 20 t e 30 t. |
+O | (E) 0 t e 20 t. |
+I | Você marcou C; gabarito B. Causa: não sabia. A falta foi de 3%, acima da tolerância de 1% (10 t). No II, passou de 1%, a tolerância some: cobra-se sobre todo o extravio (30 t). No IPI, a tolerância continua valendo: cobra-se só o que exceder (20 t). **(C)** acerta o II e estende a regra dele ao IPI. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1519` e `:1548`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |

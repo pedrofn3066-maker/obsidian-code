@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "9"
-situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 2
+situacao: acertou depois
+volta_em: 2026-12-19
+erros_heading: 3
 ---
 # exportação temporária descumprida gera multa, não II
 
