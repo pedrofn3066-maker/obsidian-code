@@ -45,6 +45,125 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P1 - Macro Economia#- Curva de Phillips.]] — `MATERIAS/P1 - Macro Economia.md:1836` · caderno 938850849, Q3
 
+> [!question]- 17/12/2026 · P1 - Macro Economia · juros são renda primária, não serviço (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Principal × rendimento: o que se investe ou empresta fica na ==conta financeira==; o que isso rende (juros, lucro, dividendo) vai para a ==renda primária==. Tarifa e comissão do banco são ==serviço==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pagamento ao banco | Conta |
+> > | --- | --- |
+> > | principal | conta financeira |
+> > | juros | renda primária |
+> > | tarifa, comissão | serviços |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:617` e `:537` · PDF (12. Exportações e importações, balanço de pagamentos, p. 25–28 e 46–52)
+
+> [!question]- 17/12/2026 · P1 - Macro Economia · soma positiva aumenta as reservas (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Entrou mais do que saiu: reservas ==sobem==. Saiu mais do que entrou: ==caem==. Depois da conta, diga em voz baixa se sobrou ou faltou dólar, e só então marque.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:564` · PDF (12. Exportações e importações, balanço de pagamentos, p. 41–46)
+
+> [!question]- 17/12/2026 · P1 - Macro Economia · compra de ação é conta financeira; só o rendimento é renda primária (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Teste: a operação é o ==investimento== ou o que ele ==rendeu==? Comprar ação, emprestar e amortizar: ==conta financeira==. Dividendo, lucro e juro: ==renda primária==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Investimento (conta financeira) | O que ele rende (renda primária) |
+> > | --- | --- |
+> > | comprar ação | dividendo |
+> > | ser dono da filial | lucro |
+> > | emprestar | juro |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:537` · PDF (12. Exportações e importações, balanço de pagamentos, p. 25–28)
+
+> [!question]- 17/12/2026 · P1 - Macro Economia · comprar a patente é conta capital; pagar pelo uso é serviço (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Patente ou marca: pagou para ==usar==, serviços; ==comprou==, conta capital. Renda primária só entra quando alguém é ==remunerado== por trabalho ou capital.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação com a patente | Conta |
+> > | --- | --- |
+> > | pagar pelo uso | serviços |
+> > | comprar a titularidade | conta capital |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:544` · PDF (12. Exportações e importações, balanço de pagamentos, p. 31 e 85)
+
+> [!question]- 17/12/2026 · P1 - Macro Economia · uso de marca é serviço; compra da marca é conta capital (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> Marca e patente nunca vão para renda primária nem para a conta financeira. Só ==usou==: serviços. ==Virou dono==: conta capital.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação com a marca | Conta |
+> > | --- | --- |
+> > | pagar pelo uso | serviços |
+> > | comprar a titularidade | conta capital |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:518` e `:544` · PDF (12. Exportações e importações, balanço de pagamentos, p. 23, 31 e 85)
+
+> [!question]- 17/12/2026 · P1 - Macro Economia · remessa de lucros reduz a renda primária; compra de mina é conta capital (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> Renda primária só tem ==salário, juro, lucro e dividendo==. Se a palavra é "compra", não é renda primária.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação | Conta |
+> > | --- | --- |
+> > | remessa de lucros | renda primária |
+> > | frete | serviços |
+> > | compra de ações | conta financeira |
+> > | doação em dinheiro | renda secundária |
+> > | compra de mina | conta capital |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:537` · PDF (12. Exportações e importações, balanço de pagamentos, p. 25–28 e 31)
+
+> [!question]- 17/12/2026 · P1 - Macro Economia · compra de ações é conta financeira, não conta capital (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> "Conta capital" não é a conta do capital investido. Ação, título e empréstimo: ==conta financeira==. Marca, patente e mina: ==conta capital==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ativo comprado | Conta |
+> > | --- | --- |
+> > | ação, título, empréstimo | conta financeira |
+> > | marca, patente, mina | conta capital |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:550` · PDF (12. Exportações e importações, balanço de pagamentos, p. 31–33)
+
+> [!question]- 17/12/2026 · P1 - Macro Economia · venda de marca é conta capital, não conta financeira (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> Mudou o dono da marca: ==conta capital==, seja compra ou venda. Na conta financeira só entra ==papel financeiro==: ação, título, empréstimo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:544` · PDF (12. Exportações e importações, balanço de pagamentos, p. 31 e 85)
+
+> [!question]- 17/12/2026 · P1 - Macro Economia · dinheiro de parente no exterior é renda secundária (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> Presente, doação ou ajuda à família: ==renda secundária==. Teste: alguém entregou algo em troca? Se não, é ela.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:542` · PDF (12. Exportações e importações, balanço de pagamentos, p. 28–30)
+
+> [!question]- 17/12/2026 · P1 - Macro Economia · transações correntes incluem a renda secundária (análise enxuta do lote 6 da /aula)
+> **Explicação do Tutor:**
+> Transações correntes são ==quatro== parcelas: bens, serviços, renda primária e ==renda secundária==. Conte as parcelas antes de somar. Só depois troque o sinal para achar a poupança externa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conta | Saldo | Soma |
+> > | --- | --- | --- |
+> > | Balança comercial | 30 | 30 |
+> > | Serviços | −25 | 5 |
+> > | Renda primária | −20 | −15 |
+> > | Renda secundária | 3 | **−12** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:483` e `:562` · PDF (12. Exportações e importações, balanço de pagamentos, p. 9–15 e 41–46)
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P1 - Macro Economia · parou na balança comercial (análise enxuta do lote R6 da /revisao)

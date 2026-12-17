@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-12-16
+atualizado: 2026-12-17
 cssclasses:
   - agenda
 ---
@@ -266,13 +266,13 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 ## Macroeconomia
 
 > [!note]- O que já treinei
-> [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]], [[P1 - Macro Economia#Medidas do produto (PIB, PNB, PIL e PNLcf)]], [[P1 - Macro Economia#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]] e [[P1 - Macro Economia#- Balanço de Pagamentos;]] (29/10); IS-LM ([[P1 - Macro Economia#Os 4 casos extremos]], [[P1 - Macro Economia#Eficácia das políticas monetária e fiscal pela inclinação das curvas]], [[P1 - Macro Economia#Curva LM: demanda por moeda, inclinação e deslocamentos]]), [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] e [[P1 - Macro Economia#- Curva de Phillips.]] (11/11, /caderno C02 MACRO e /aula) · **Caderno:** [[ERRO MACRO]] (blocos `29/10` e `11/11`) · **Aula:** [[Claude - P1 - Macro Economia]]
+> 17/12 (/aula e /slot S4): [[P1 - Macro Economia#- Balanço de Pagamentos;]] e [[P1 - Macro Economia#- Curva de Phillips.]]; antes: [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]], [[P1 - Macro Economia#Medidas do produto (PIB, PNB, PIL e PNLcf)]], [[P1 - Macro Economia#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]] e [[P1 - Macro Economia#- Balanço de Pagamentos;]] (29/10); IS-LM ([[P1 - Macro Economia#Os 4 casos extremos]], [[P1 - Macro Economia#Eficácia das políticas monetária e fiscal pela inclinação das curvas]], [[P1 - Macro Economia#Curva LM: demanda por moeda, inclinação e deslocamentos]]), [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] e [[P1 - Macro Economia#- Curva de Phillips.]] (11/11, /caderno C02 MACRO e /aula) · **Caderno:** [[ERRO MACRO]] (blocos `29/10` e `11/11`) · **Aula:** [[Claude - P1 - Macro Economia]]
 
 > [!todo] Próxima sessão
-> Abrir pelas **expectativas racionais** ([[P1 - Macro Economia#- Curva de Phillips.]]), errada no L7 e no L8: os agentes **usam toda a informação**, e só a política **não antecipada** move o produto real no curto prazo. Ângulo novo: comparação com a OA de Lucas (a informação imperfeita é sobre os outros preços, não nas expectativas). Antes de cada efeito, conferir **qual curva, qual prazo, qual escola** (padrão do dia). Depois, abrir o que não foi treinado em OA-DA: **inclinação da DA** (direta com a da IS, inversa com a da LM) e a **dedução da DA pelo IS-LM**. A fila devolve o resto de OA-DA entre 13/11 e 15/11. Ainda sem treino na /aula: Modelo Keynesiano (multiplicador e função consumo), Sistema Monetário e Regimes Cambiais.
+> Fazer 3 questões A a E de **Balanço de Pagamentos** ([[P1 - Macro Economia#- Balanço de Pagamentos;]]), sem explicação antes: somar as **quatro** contas das transações correntes (faltou a renda secundária), variação das reservas pelo **sinal da soma** e classificação (conta capital × financeira × renda primária). Um conceito por questão, sempre com `!` ou `?`. Depois, Curva de Phillips ([[P1 - Macro Economia#- Curva de Phillips.]]): andar na curva × deslocar a curva, e o longo prazo vertical. Ainda sem treino no Balanço de Pagamentos: residentes × não residentes. Pendentes de antes: inclinação da DA e a sua dedução pelo IS-LM; Modelo Keynesiano (multiplicador e função consumo), Sistema Monetário e Regimes Cambiais.
 
-> [!info]- Desempenho (11/11, /caderno C02 MACRO e /aula OA-DA)
-> **/caderno C02 MACRO:** 8 de 16 itens em 5 lotes (CD1 2/4, CD2 1/3, CD3 2/3, CD4 2/3, CD5 1/3); cobertura 13 de 19 (a Q1, regiões de desequilíbrio, ganhou lastro na /absorver-pdf de 11/11 e pode ser feita; seguem sem lastro Q4, Q14, Q16, Q17, Q19). **/aula OA-DA:** 7 de 12 em 4 lotes (L5 1/3, L6 2/3, L7 2/3, L8 2/3). Padrão do erro: **rótulo trocado com o efeito certo** (8 dos 13 erros: gasto na LM, OA horizontal no longo prazo, inflação esperada na OA para a direita, rigidez em Lucas, informação imperfeita nas expectativas racionais). Funcionou: armadilha da liquidez, hiato × sinal da política (acertou nos dois sentidos, com certeza), OA de Lucas (2 certas com certeza no L7). Calibração da aula: certeza 4/4, chute 0/2.
+> [!info]- Desempenho (17/12, /aula Balanço de Pagamentos)
+> **16 de 26** em 6 lotes: L1 1/3, L2 1/3, L3 1/3, L4 5/8 (relâmpago), L5 6/6 (relâmpago), L6 2/3 (intermediário). Antes, no /slot S4, 1 de 4 em Macro. Padrão do erro: **compra de ativo tratada como renda** (ação, patente, mina), conta capital × financeira trocadas, e sinal das reservas invertido (2 vezes, depois certo). Funcionou: a pergunta "alguém é remunerado por trabalho ou capital?" e o treino relâmpago de classificação. Sem ilusões de saber; 21 das 26 respostas vieram sem marca de confiança.
 
 ## Direito Financeiro (Atividade financeira e peças do orçamento: PPA, LDO, LOA)
 

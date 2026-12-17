@@ -26,7 +26,7 @@ tags:
 
 ### 17/12
 
-> [!calendar]- 📅 17/12/2026 (3 dúvidas · clique para expandir)
+> [!calendar]- 📅 17/12/2026 (13 dúvidas · clique para expandir)
 > > [!question]- 17/12 11:22 · Macroeconomia · Treino de renda primária pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — uso de patente é serviço; lucro reinvestido é renda primária
 > > (FGV, ALE-RO 2018, adaptada) Assinale a operação entre residente e não residente que não é registrada na conta de renda primária.
 > >
@@ -107,6 +107,254 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Macro Economia#- Curva de Phillips.]]
 > > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:1836` · caderno 938850849, Q3
+>
+> > [!question]- 17/12 12:06 · Macroeconomia · Treino de balanço de pagamentos pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — juros são renda primária, não serviço
+> > Uma empresa brasileira tem um empréstimo com um banco do Canadá. Neste mês, pagou US$ 4 milhões de amortização do principal e US$ 1 milhão de juros. Esses pagamentos são registrados, respectivamente, em
+> >
+> > (A) renda primária e conta financeira.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">conta financeira e serviços.</mark>
+> > (C) conta capital e renda primária.
+> > (D) renda primária e renda primária.
+> > (E) <mark style="background:#affad1">conta financeira e renda primária.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O principal é a própria dívida: pagá-lo reduz uma obrigação, na ==conta financeira==. Os juros são o que o ==capital emprestado rende== ao banco canadense: ==renda primária==.
+> > > **(B)** acerta o principal, mas trata os juros como serviço. Serviço seria a tarifa ou a comissão cobrada pelo banco.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pagamento ao banco | Conta |
+> > > | --- | --- |
+> > > | principal | conta financeira |
+> > > | juros | renda primária |
+> > > | tarifa, comissão | serviços |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O credor é um banco, mas juros remuneram o capital, não o atendimento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:617` e `:537` · PDF (12. Exportações e importações, balanço de pagamentos, p. 25–28 e 46–52)
+>
+> > [!question]- 17/12 12:06 · Macroeconomia · Treino de reservas no balanço de pagamentos pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — soma positiva aumenta as reservas
+> > Em um ano, um país teve déficit de US$ 30 bilhões em transações correntes e entrada líquida de US$ 40 bilhões em capitais externos. A conta capital e os erros e omissões foram nulos. As reservas internacionais
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">diminuíram US$ 10 bilhões.</mark>
+> > (B) aumentaram US$ 40 bilhões.
+> > (C) diminuíram US$ 30 bilhões.
+> > (D) <mark style="background:#affad1">aumentaram US$ 10 bilhões.</mark>
+> > (E) não se alteraram.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Saíram 30 e entraram 40: −30 + 40 = ==+10==. Sobraram dólares no caixa do país, e as reservas ==aumentaram== 10.
+> > > **(A)** tem o valor certo com o sinal trocado, a mesma inversão da questão 10 da bateria P4 de hoje.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no mesmo dia: valor certo, sinal trocado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:564` · PDF (12. Exportações e importações, balanço de pagamentos, p. 41–46)
+>
+> > [!question]- 17/12 14:31 · Macroeconomia · Treino de balanço de pagamentos pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — compra de ação é conta financeira; só o rendimento é renda primária
+> > Assinale a opção em que as duas operações entre residentes e não residentes são registradas na conta de renda primária.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Recebimento de dividendos e compra de ações.</mark>
+> > (B) Pagamento de juros e amortização de empréstimo.
+> > (C) <mark style="background:#affad1">Remessa de lucros e pagamento de juros.</mark>
+> > (D) Pagamento de salário e de comissão bancária.
+> > (E) Pagamento de juros e de prêmio de seguro.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Lucros e juros são o que o capital ==rende== ao dono: as duas são ==renda primária==.
+> > > **(A)** o dividendo é rendimento, mas a ==compra da ação== é o próprio investimento: troca dinheiro por um ativo financeiro e vai para a ==conta financeira==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Investimento (conta financeira) | O que ele rende (renda primária) |
+> > > | --- | --- |
+> > > | comprar ação | dividendo |
+> > > | ser dono da filial | lucro |
+> > > | emprestar | juro |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do lote 1: principal e rendimento na mesma conta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:537` · PDF (12. Exportações e importações, balanço de pagamentos, p. 25–28)
+>
+> > [!question]- 17/12 14:31 · Macroeconomia · Treino de balanço de pagamentos pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — comprar a patente é conta capital; pagar pelo uso é serviço
+> > Um laboratório brasileiro adquiriu, de uma empresa francesa, a titularidade de uma patente e passou a ser o seu dono. No balanço de pagamentos do Brasil, a aquisição é registrada em
+> >
+> > (A) serviços.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">renda primária.</mark>
+> > (C) conta financeira.
+> > (D) <mark style="background:#affad1">conta capital.</mark>
+> > (E) balança comercial.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A patente mudou de ==dono==. Ela não é mercadoria nem ativo financeiro: é um ativo <span class="g-cond">não financeiro e não produzido</span>, e a sua compra vai para a ==conta capital==.
+> > > **(B)** renda primária exige remuneração de trabalho ou de capital. Aqui ninguém foi remunerado: houve uma compra.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação com a patente | Conta |
+> > > | --- | --- |
+> > > | pagar pelo uso | serviços |
+> > > | comprar a titularidade | conta capital |
+> >
+> > > [!quote]- 📜 Texto literal — Conta Capital (cap. 12, p. 31)
+> > > A Conta Capital mostra: Transferências de capital entre residentes e não residentes; Aquisição e alienação de ativos não financeiros não produzidos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:544` · PDF (12. Exportações e importações, balanço de pagamentos, p. 31 e 85)
+>
+> > [!question]- 17/12 14:39 · Macroeconomia · Treino de balanço de pagamentos pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — uso de marca é serviço; compra da marca é conta capital
+> > Uma confecção brasileira pagou a uma empresa dos Estados Unidos pelo uso de uma marca em suas camisetas. Depois, comprou de uma empresa italiana a titularidade de outra marca. No balanço de pagamentos do Brasil, as operações são registradas, respectivamente, em
+> >
+> > (A) serviços e conta financeira.
+> > (B) <mark style="background:#affad1">serviços e conta capital.</mark>
+> > (C) conta capital e serviços.
+> > (D) renda primária e conta capital.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">renda primária e conta financeira.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Pagar para usar a marca, sem virar dono, é comprar um ==serviço== de propriedade intelectual. Comprar a marca é adquirir um ativo <span class="g-cond">não financeiro</span>: ==conta capital==.
+> > > **(E)** erra as duas partes: ninguém foi remunerado por trabalho ou capital, e marca não é ativo financeiro, como ação ou empréstimo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação com a marca | Conta |
+> > > | --- | --- |
+> > > | pagar pelo uso | serviços |
+> > > | comprar a titularidade | conta capital |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do lote 2: marca ou patente tratada como renda primária.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:518` e `:544` · PDF (12. Exportações e importações, balanço de pagamentos, p. 23, 31 e 85)
+>
+> > [!question]- 17/12 14:39 · Macroeconomia · Treino de renda primária pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — remessa de lucros reduz a renda primária; compra de mina é conta capital
+> > Assinale a operação que reduz o saldo da conta de renda primária do Brasil.
+> >
+> > (A) <mark style="background:#affad1">Remessa de lucros de uma empresa instalada no Brasil à sua matriz alemã.</mark>
+> > (B) Pagamento de frete a uma transportadora estrangeira.
+> > (C) Compra de ações de uma empresa japonesa por investidor brasileiro.
+> > (D) Doação em dinheiro do governo brasileiro a outro país.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Compra dos direitos sobre uma mina no exterior por empresa brasileira.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O lucro remunera o capital que a matriz alemã investiu aqui. Ele sai do país como despesa de ==renda primária== e reduz o saldo.
+> > > **(E)** direito sobre mina é recurso natural, ativo <span class="g-cond">não financeiro e não produzido</span>: a compra vai para a ==conta capital==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação | Conta |
+> > > | --- | --- |
+> > > | remessa de lucros | renda primária |
+> > > | frete | serviços |
+> > > | compra de ações | conta financeira |
+> > > | doação em dinheiro | renda secundária |
+> > > | compra de mina | conta capital |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Compra de ativo não é renda.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:537` · PDF (12. Exportações e importações, balanço de pagamentos, p. 25–28 e 31)
+>
+> > [!question]- 17/12 14:53 · Macroeconomia · Treino de classificação no balanço de pagamentos pela /aula (drill, item ilustrativo, sem lastro de prova) — compra de ações é conta financeira, não conta capital
+> > Em que conta do balanço de pagamentos do Brasil entra a operação? Uma empresa brasileira compra 15% das ações com voto de uma empresa argentina.
+> >
+> > **Marquei:** 🟥 CC · **Gabarito:** 🟩 CF
+> >
+> > > [!success] ✅ Resposta — CF
+> > > Ação é ==ativo financeiro==: a compra vai para a ==conta financeira==. Com <span class="g-num">10% ou mais</span> dos votos, é investimento direto; abaixo disso, investimento em carteira. As duas ficam na mesma conta.
+> > > Marcou **conta capital**, que recebe ativo ==não financeiro==, como marca, patente e mina.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ativo comprado | Conta |
+> > > | --- | --- |
+> > > | ação, título, empréstimo | conta financeira |
+> > > | marca, patente, mina | conta capital |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O nome "capital" atrai quem pensa em capital investido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:550` · PDF (12. Exportações e importações, balanço de pagamentos, p. 31–33)
+>
+> > [!question]- 17/12 14:53 · Macroeconomia · Treino de classificação no balanço de pagamentos pela /aula (drill, item ilustrativo, sem lastro de prova) — venda de marca é conta capital, não conta financeira
+> > Em que conta do balanço de pagamentos do Brasil entra a operação? Uma empresa brasileira vende uma marca a um grupo chinês, que passa a ser o dono.
+> >
+> > **Marquei:** 🟥 CF · **Gabarito:** 🟩 CC
+> >
+> > > [!success] ✅ Resposta — CC
+> > > Marca é um ativo <span class="g-cond">não financeiro e não produzido</span>. Comprar ou vender a titularidade vai para a ==conta capital==.
+> > > Marcou **conta financeira**, que recebe ativo financeiro: ação, título, empréstimo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Conta capital e conta financeira trocadas entre si, no mesmo treino.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:544` · PDF (12. Exportações e importações, balanço de pagamentos, p. 31 e 85)
+>
+> > [!question]- 17/12 14:53 · Macroeconomia · Treino de classificação no balanço de pagamentos pela /aula (drill, item ilustrativo, sem lastro de prova) — dinheiro de parente no exterior é renda secundária
+> > Em que conta do balanço de pagamentos do Brasil entra a operação? Uma mãe no Brasil recebe dinheiro do filho que mora no Canadá.
+> >
+> > **Marquei:** 🟥 BC · **Gabarito:** 🟩 RS
+> >
+> > > [!success] ✅ Resposta — RS
+> > > O filho mandou dinheiro ==sem receber nada em troca==. Transferência sem contrapartida é ==renda secundária==, antes chamada de transferências unilaterais.
+> > > Marcou **balança comercial**, que só registra compra e venda de ==mercadorias==.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:542` · PDF (12. Exportações e importações, balanço de pagamentos, p. 28–30)
+>
+> > [!question]- 17/12 15:24 · Macroeconomia · Treino de balanço de pagamentos pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — transações correntes incluem a renda secundária
+> > Em determinado ano, um país registrou os seguintes saldos, em US$ bilhões: balança comercial, 30; serviços, −25; renda primária, −20; renda secundária, 3. A poupança externa nesse ano foi de
+> >
+> > (A) <mark style="background:#affad1">US$ 12 bilhões.</mark>
+> > (B) −US$ 12 bilhões.
+> > (C) US$ 5 bilhões.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">US$ 15 bilhões.</mark>
+> > (E) −US$ 15 bilhões.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > As transações correntes somam ==as quatro contas==: 30 − 25 − 20 + 3 = −12. O país gastou 12 a mais do que recebeu, e o resto do mundo cobriu a diferença: poupança externa de ==+12==.
+> > > **(D)** é o resultado de somar só as três primeiras contas (30 − 25 − 20 = −15) e deixar de fora a ==renda secundária==. A troca de sinal no fim estava certa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conta | Saldo | Soma |
+> > > | --- | --- | --- |
+> > > | Balança comercial | 30 | 30 |
+> > > | Serviços | −25 | 5 |
+> > > | Renda primária | −20 | −15 |
+> > > | Renda secundária | 3 | **−12** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Há sempre uma alternativa com a soma parada uma parcela antes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:483` e `:562` · PDF (12. Exportações e importações, balanço de pagamentos, p. 9–15 e 41–46)
 
 ### 16/12
 

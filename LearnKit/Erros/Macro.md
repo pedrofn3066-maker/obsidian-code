@@ -79,6 +79,15 @@ O | (C) o compromisso crível do governo com o controle da inflação torna mais
 O | (E) os agentes sofrem de ilusão monetária no curto prazo. |
 I | Você marcou B; gabarito D. Nas expectativas racionais os agentes usam todas as informações e não sofrem ilusão monetária: por isso a política antecipada não engana ninguém e só a não antecipada mexe no produto real no curto prazo. A B contaminou com a OA de Lucas: lá o problema é informação assimétrica sobre preços (o produtor vê mal os outros preços), não agentes que deixam de usar a informação que têm. Fonte: cofre `MATERIAS/P1 - Macro Economia.md:1152` (p. 19–20). [[P1 - Macro Economia#- Curva de Phillips.]] |
 
+T | 11/11 · poupança externa = déficit em TC; armadilha perde o canal dos juros |
+MCQ | Sobre o modelo macroeconômico tradicional e as políticas monetária e fiscal, é correto afirmar que |
+A | (E) a poupança externa equivale ao déficit em transações correntes. |
+O | (A) mais gasto do governo eleva a renda e reduz os juros de equilíbrio. |
+O | (B) maior incerteza na economia reduz os juros e a renda de equilíbrio. |
+O | (C) mais oferta de moeda reduz os juros e a renda de equilíbrio. |
+O | (D) na armadilha da liquidez, a política monetária perde o efeito pelo canal do câmbio. |
+I | Você marcou D; gabarito E. Causa: chute. A poupança externa é o saldo em transações correntes com sinal trocado: déficit em TC = o resto do mundo poupou para nós (−TC = S_ext). A D erra o canal: na armadilha da liquidez a moeda nova é retida e os juros não caem; o canal perdido é o dos juros (modelo de economia fechada, sem câmbio). Fonte: cofre `MATERIAS/P1 - Macro Economia.md:501`, `:607`, `:697`. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
 ^learnkit-178381260
 T | 11/11 · aumento de salários desloca a OA para a esquerda |
 MCQ | Desloca a curva de oferta agregada para a esquerda: |
@@ -119,6 +128,24 @@ O | (C) redução dos gastos públicos. |
 O | (E) redução das exportações. |
 I | Você marcou A; gabarito D. Despesa abaixo do pleno emprego = a economia produz menos do que pode (falta demanda, hiato recessivo). A política coerente expande a DA: estímulo ao consumo (gasto autônomo maior). Juro maior desloca a DA para a esquerda: aprofunda o problema. As cinco alternativas, menos a D, são contracionistas. Fonte: cofre `MATERIAS/P1 - Macro Economia.md:801`–`806` (p. 8–12). [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] |
 
+T | 02/12 15:58 · poupança externa positiva = déficit em transações correntes |
+MCQ | Em economia aberta, a poupança externa corresponde: |
+A | (A) ao saldo em transações correntes com sinal invertido: é positiva quando o país tem déficit em transações correntes. |
+O | (B) ao estoque de reservas internacionais do país. |
+O | (C) ao superávit em transações correntes. |
+O | (D) ao saldo da balança comercial (exportações menos importações). |
+O | (E) à variação dos ativos de reserva no período. |
+I | Você marcou C; gabarito A. Poupança externa é a poupança do **resto do mundo** que financia o país: −TC = S_ext. Há poupança externa positiva quando o país gasta mais do que recebe nas transações correntes, isto é, com **déficit**. **(C)** inverte o sinal: superávit em TC é poupança externa **negativa** (o país financia o resto do mundo). Fonte: `MATERIAS/P1 - Macro Economia.md:504` · `:164`. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
+T | 02/12 15:58 · saldo em TC inclui serviços e renda, não só a balança comercial |
+MCQ | (FCC · SEFAZ-GO 2026, questão leve) Dados em US$ milhões: exportações 34; importações 22; aluguel de equipamentos (7); royalties e licenças 11; seguros 6; lucros e dividendos (27); investimento direto 41; derivativos 15. O saldo em transações correntes é: |
+A | (B) (5) |
+O | (A) 12 |
+O | (C) 22 |
+O | (D) 51 |
+O | (E) 5 |
+I | Você marcou A; gabarito B. Causa: chute. Transações correntes = bens + serviços + renda primária + renda secundária. Bens 34 − 22 = 12; serviços −7 + 11 + 6 = 10; renda primária −27 → **12 + 10 − 27 = −5**. **(A)** para no saldo comercial (12) e esquece serviços e rendas. Investimento direto e derivativos ficam abaixo da linha (conta financeira = 56). Fonte: `MATERIAS/P1 - Macro Economia.md:425` · lupa `:437`. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
 ^learnkit-266357211
 T | 02/12 15:58 · BP registra a variação das reservas; a PII, o estoque |
 MCQ | Sobre ativos de reserva, BP e Posição Internacional de Investimentos (PII), é **correto** afirmar: |
@@ -156,7 +183,7 @@ O | (A) aumentaram 45. |
 O | (C) não se alteraram. |
 O | (D) aumentaram 5. |
 O | (E) diminuíram 50. |
-I | Você marcou D; gabarito B. Causa: não sabia. Some tudo o que entrou e saiu: −50 + 2 − 2 + 45 = −5. Saiu mais dólar do que entrou, e a diferença veio das reservas, que diminuíram 5. **(D)** tem o valor certo com o sinal trocado: as reservas só aumentam quando a soma é positiva. Fonte: `MATERIAS/P1 - Macro Economia.md:564`. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+I | Você marcou D; gabarito B. Some tudo o que entrou e saiu: −50 + 2 − 2 + 45 = −5. Saiu mais dólar do que entrou, e a diferença veio das reservas, que diminuíram 5. **(D)** tem o valor certo com o sinal trocado: as reservas só aumentam quando a soma é positiva. Fonte: `MATERIAS/P1 - Macro Economia.md:564`. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
 
 T | 17/12 11:22 · demanda anda na curva; no longo prazo ela é vertical |
 MCQ | (FGV, SEFAZ-AP 2010, adaptada) Sobre a curva de Phillips, analise as afirmativas.
@@ -178,4 +205,67 @@ O | (A) Remessa de dividendos ao acionista estrangeiro. |
 O | (B) Pagamento de juros de títulos a investidor estrangeiro. |
 O | (C) Pagamento de salário a trabalhador não residente. |
 O | (E) Lucro reinvestido por filial de empresa estrangeira. |
-I | Você marcou E; gabarito D. Causa: não sabia. Renda primária é a remuneração de um fator: salário paga o trabalho; juros, lucros e dividendos pagam o capital. Pagar para usar algo de outro (patente, marca, equipamento) é comprar um serviço. **(E)** o lucro reinvestido é lucro do dono estrangeiro, mesmo sem sair do país. Por isso, entra na renda primária, em investimento direto. Fonte: `MATERIAS/P1 - Macro Economia.md:537` · caderno 929459328, Q2. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+I | Você marcou E; gabarito D. Causa: chute. Renda primária é a remuneração de um fator: salário paga o trabalho; juros, lucros e dividendos pagam o capital. Pagar para usar algo de outro (patente, marca, equipamento) é comprar um serviço. **(E)** o lucro reinvestido é lucro do dono estrangeiro, mesmo sem sair do país. Por isso, entra na renda primária, em investimento direto. Fonte: `MATERIAS/P1 - Macro Economia.md:537` · caderno 929459328, Q2. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
+T | 17/12 12:06 · juros são renda primária, não serviço |
+MCQ | Uma empresa brasileira tem um empréstimo com um banco do Canadá. Neste mês, pagou US$ 4 milhões de amortização do principal e US$ 1 milhão de juros. Esses pagamentos são registrados, respectivamente, em |
+A | (E) conta financeira e renda primária. |
+O | (A) renda primária e conta financeira. |
+O | (B) conta financeira e serviços. |
+O | (C) conta capital e renda primária. |
+O | (D) renda primária e renda primária. |
+I | Você marcou B; gabarito E. Causa: não sabia. O principal é a própria dívida: pagá-lo reduz uma obrigação, na conta financeira. Os juros são o que o capital emprestado rende ao banco canadense: renda primária. **(B)** acerta o principal, mas trata os juros como serviço. Serviço seria a tarifa ou a comissão cobrada pelo banco. Fonte: `MATERIAS/P1 - Macro Economia.md:617` e `:537` · PDF (12. Exportações e importações, balanço de pagamentos, p. 25–28 e 46–52). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
+T | 17/12 12:06 · soma positiva aumenta as reservas |
+MCQ | Em um ano, um país teve déficit de US$ 30 bilhões em transações correntes e entrada líquida de US$ 40 bilhões em capitais externos. A conta capital e os erros e omissões foram nulos. As reservas internacionais |
+A | (D) aumentaram US$ 10 bilhões. |
+O | (A) diminuíram US$ 10 bilhões. |
+O | (B) aumentaram US$ 40 bilhões. |
+O | (C) diminuíram US$ 30 bilhões. |
+O | (E) não se alteraram. |
+I | Você marcou A; gabarito D. Causa: não sabia. Saíram 30 e entraram 40: −30 + 40 = +10. Sobraram dólares no caixa do país, e as reservas aumentaram 10. **(A)** tem o valor certo com o sinal trocado, a mesma inversão da questão 10 da bateria P4 de hoje. Fonte: `MATERIAS/P1 - Macro Economia.md:564` · PDF (12. Exportações e importações, balanço de pagamentos, p. 41–46). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
+T | 17/12 14:31 · compra de ação é conta financeira; só o rendimento é renda primária |
+MCQ | Assinale a opção em que as duas operações entre residentes e não residentes são registradas na conta de renda primária. |
+A | (C) Remessa de lucros e pagamento de juros. |
+O | (A) Recebimento de dividendos e compra de ações. |
+O | (B) Pagamento de juros e amortização de empréstimo. |
+O | (D) Pagamento de salário e de comissão bancária. |
+O | (E) Pagamento de juros e de prêmio de seguro. |
+I | Você marcou A; gabarito C. Lucros e juros são o que o capital rende ao dono: as duas são renda primária. **(A)** o dividendo é rendimento, mas a compra da ação é o próprio investimento: troca dinheiro por um ativo financeiro e vai para a conta financeira. Fonte: `MATERIAS/P1 - Macro Economia.md:537` · PDF (12. Exportações e importações, balanço de pagamentos, p. 25–28). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
+T | 17/12 14:31 · comprar a patente é conta capital; pagar pelo uso é serviço |
+MCQ | Um laboratório brasileiro adquiriu, de uma empresa francesa, a titularidade de uma patente e passou a ser o seu dono. No balanço de pagamentos do Brasil, a aquisição é registrada em |
+A | (D) conta capital. |
+O | (A) serviços. |
+O | (B) renda primária. |
+O | (C) conta financeira. |
+O | (E) balança comercial. |
+I | Você marcou B; gabarito D. A patente mudou de dono. Ela não é mercadoria nem ativo financeiro: é um ativo não financeiro e não produzido, e a sua compra vai para a conta capital. **(B)** renda primária exige remuneração de trabalho ou de capital. Aqui ninguém foi remunerado: houve uma compra. Fonte: `MATERIAS/P1 - Macro Economia.md:544` · PDF (12. Exportações e importações, balanço de pagamentos, p. 31 e 85). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
+T | 17/12 14:39 · uso de marca é serviço; compra da marca é conta capital |
+MCQ | Uma confecção brasileira pagou a uma empresa dos Estados Unidos pelo uso de uma marca em suas camisetas. Depois, comprou de uma empresa italiana a titularidade de outra marca. No balanço de pagamentos do Brasil, as operações são registradas, respectivamente, em |
+A | (B) serviços e conta capital. |
+O | (A) serviços e conta financeira. |
+O | (C) conta capital e serviços. |
+O | (D) renda primária e conta capital. |
+O | (E) renda primária e conta financeira. |
+I | Você marcou E; gabarito B. Pagar para usar a marca, sem virar dono, é comprar um serviço de propriedade intelectual. Comprar a marca é adquirir um ativo não financeiro: conta capital. **(E)** erra as duas partes: ninguém foi remunerado por trabalho ou capital, e marca não é ativo financeiro, como ação ou empréstimo. Fonte: `MATERIAS/P1 - Macro Economia.md:518` e `:544` · PDF (12. Exportações e importações, balanço de pagamentos, p. 23, 31 e 85). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
+T | 17/12 14:39 · remessa de lucros reduz a renda primária; compra de mina é conta capital |
+MCQ | Assinale a operação que reduz o saldo da conta de renda primária do Brasil. |
+A | (A) Remessa de lucros de uma empresa instalada no Brasil à sua matriz alemã. |
+O | (B) Pagamento de frete a uma transportadora estrangeira. |
+O | (C) Compra de ações de uma empresa japonesa por investidor brasileiro. |
+O | (D) Doação em dinheiro do governo brasileiro a outro país. |
+O | (E) Compra dos direitos sobre uma mina no exterior por empresa brasileira. |
+I | Você marcou E; gabarito A. Causa: chute. O lucro remunera o capital que a matriz alemã investiu aqui. Ele sai do país como despesa de renda primária e reduz o saldo. **(E)** direito sobre mina é recurso natural, ativo não financeiro e não produzido: a compra vai para a conta capital. Fonte: `MATERIAS/P1 - Macro Economia.md:537` · PDF (12. Exportações e importações, balanço de pagamentos, p. 25–28 e 31). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
+T | 17/12 15:24 · transações correntes incluem a renda secundária |
+MCQ | Em determinado ano, um país registrou os seguintes saldos, em US$ bilhões: balança comercial, 30; serviços, −25; renda primária, −20; renda secundária, 3. A poupança externa nesse ano foi de |
+A | (A) US$ 12 bilhões. |
+O | (B) −US$ 12 bilhões. |
+O | (C) US$ 5 bilhões. |
+O | (D) US$ 15 bilhões. |
+O | (E) −US$ 15 bilhões. |
+I | Você marcou D; gabarito A. As transações correntes somam as quatro contas: 30 − 25 − 20 + 3 = −12. O país gastou 12 a mais do que recebeu, e o resto do mundo cobriu a diferença: poupança externa de +12. **(D)** é o resultado de somar só as três primeiras contas (30 − 25 − 20 = −15) e deixar de fora a renda secundária. A troca de sinal no fim estava certa. Fonte: `MATERIAS/P1 - Macro Economia.md:483` e `:562` · PDF (12. Exportações e importações, balanço de pagamentos, p. 9–15 e 41–46). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |

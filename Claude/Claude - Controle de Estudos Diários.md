@@ -67,6 +67,26 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
 >   * **Assunto:** demanda anda na curva; no longo prazo ela é vertical (lote P4 da /slot S4).
 >   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** juros são renda primária, não serviço (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** soma positiva aumenta as reservas (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
+>   * **Assunto:** compra de ação é conta financeira; só o rendimento é renda primária (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** comprar a patente é conta capital; pagar pelo uso é serviço (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** uso de marca é serviço; compra da marca é conta capital (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** remessa de lucros reduz a renda primária; compra de mina é conta capital (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** compra de ações é conta financeira, não conta capital (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** venda de marca é conta capital, não conta financeira (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
+>   * **Assunto:** dinheiro de parente no exterior é renda secundária (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
+>   * **Assunto:** transações correntes incluem a renda secundária (lote 6 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Micro e Finanças Públicas|P1 - Micro e Finanças Públicas]]
 >   * **Assunto:** custo fixo é constante; custo fixo médio só diminui (lote P4 da /slot S4).
 >   * **Ação:** Salvo em Claude - P1 - Micro e Finanças Públicas (análise enxuta).

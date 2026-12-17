@@ -477,7 +477,7 @@ Exceção: transações em ativos estrangeiros entre dois residentes de setores 
 | 1. Balança comercial | exportações e importações de bens |
 | 2. Balança de serviços | receitas e despesas de serviços |
 | 3. Renda primária | salários e ordenados; renda de investimentos; demais rendas primárias |
-| 4. Renda secundária | transferências correntes |
+| 4. Renda secundária | <mark style="background:rgba(255,0,0,0.25)">transferências correntes</mark> |
 | **<mark style="background:rgba(255,0,0,0.25)">Saldo em transações correntes</mark>** | <mark style="background:rgba(255,0,0,0.25)">1 + 2 + 3 + 4</mark> |
 | 5. Conta capital | ativos não financeiros não produzidos; transferências de capital |
 | 6. Conta financeira | investimento direto, em carteira, derivativos, outros investimentos, ativos de reserva |
@@ -532,20 +532,20 @@ Receitas e despesas são lançadas com sinal positivo e o saldo é a diferença 
 > [!info]- Ponte
 > [[ERRO MACRO]] — a questão da CEBRASPE em que frete e taxa entram na balança de serviços e só o valor do bem na balança comercial (critério FOB).
 
-**Renda primária (p. 25–28).** Remuneração de empregados e renda de investimentos: direto (lucros e dividendos remetidos, <mark style="background:rgba(255,0,0,0.25)">lucros reinvestidos</mark>, juros de operações intercompanhia), em carteira (lucros e dividendos, juros de títulos) e outros investimentos (juros), mais renda de reservas e demais rendas. Controle ou influência significativa = <mark>10% ou mais do poder de voto</mark> (BPM6). Dividendos de ação em carteira: o dividendo (ex.: US$ 0,30) vai para renda de investimento em carteira, e o valor pago pela ação (US$ 15), para a conta financeira. Remessa de rendas ao exterior é lançamento negativo (comum no Brasil). FGV/ALEP (p. 27–28): a conta de renda primária não inclui o aluguel de equipamentos (gabarito b).
+**Renda primária (p. 25–28).** Remuneração de empregados e renda de investimentos: direto (lucros e dividendos remetidos, <mark style="background:rgba(255,0,0,0.25)">lucros reinvestidos</mark>, juros de operações intercompanhia), em carteira (lucros e dividendos, juros de títulos) e outros investimentos (juros), mais renda de reservas e demais rendas. Controle ou influência significativa = <mark>10% ou mais do poder de voto</mark> (BPM6). Dividendos de ação em carteira: o dividendo (ex.: US$ 0,30) vai para renda de investimento em carteira, e <mark style="background:rgba(255,0,0,0.25)">o valor pago pela ação (US$ 15), para a conta financeira</mark>. Remessa de rendas ao exterior é lançamento negativo (comum no Brasil). FGV/ALEP (p. 27–28): a conta de renda primária não inclui o aluguel de equipamentos (gabarito b).
 
 > [!quote]- Texto literal: investimento direto, 10% (BPM6, citado no cap. 12, p. 26)
 > Immediate direct investment relationships arise when a direct investor directly owns equity that entitles it to 10 percent or more of the voting power in the direct investment enterprise.
 
-**Renda secundária (p. 28–30).** Antes chamada <mark>transferências unilaterais</mark> (BPM5; termo ainda usado por bancas): renda gerada numa economia e distribuída para outra. Principal item: transferências pessoais (remessas entre pessoas físicas, qualquer que seja a origem do dinheiro; ampliou a antiga "manutenção de residentes"). O patrimônio de migrantes não é registrado (sem mudança de titularidade). Entram doações em dinheiro. VUNESP/ISS-SP: doações do governo brasileiro a desabrigados da Ucrânia = débito em transferências unilaterais correntes, hoje renda secundária (gabarito d). O Brasil é historicamente deficitário em transações correntes, porque serviços e rendas costumam ser deficitários (p. 30).
+**Renda secundária (p. 28–30).** Antes chamada <mark>transferências unilaterais</mark> (BPM5; termo ainda usado por bancas): renda gerada numa economia e distribuída para outra. Principal item: transferências pessoais (<mark style="background:rgba(255,0,0,0.25)">remessas entre pessoas físicas</mark>, qualquer que seja a origem do dinheiro; ampliou a antiga "manutenção de residentes"). O patrimônio de migrantes não é registrado (sem mudança de titularidade). Entram doações em dinheiro. VUNESP/ISS-SP: doações do governo brasileiro a desabrigados da Ucrânia = débito em transferências unilaterais correntes, hoje renda secundária (gabarito d). O Brasil é historicamente deficitário em transações correntes, porque serviços e rendas costumam ser deficitários (p. 30).
 
-**Conta capital (p. 31).** Transferências de capital entre residentes e não residentes (mudança de propriedade de ativo, exceto dinheiro e estoques, ou perdão de dívida) e aquisição e alienação de <mark>ativos não financeiros não produzidos</mark> (recursos naturais, contratos e licenças, marketing assets como marcas e patentes). Registra só capitais autônomos; receitas e despesas com sinal positivo.
+**Conta capital (p. 31).** Transferências de capital entre residentes e não residentes (mudança de propriedade de ativo, exceto dinheiro e estoques, ou perdão de dívida) e aquisição e alienação de <mark>ativos não financeiros não produzidos</mark> (recursos naturais, contratos e licenças, <mark style="background:rgba(255,0,0,0.25)">marketing assets como marcas e patentes</mark>). Registra só capitais autônomos; receitas e despesas com sinal positivo.
 
 **Conta financeira (p. 31–35).**
 
 | Conta | Registra |
 | --- | --- |
-| Investimento direto | participação ≥ 10% do poder de voto; capital duradouro; "no exterior" (ativo) e "no país" (passivo, ou IED); inclui dívida intercompanhia |
+| Investimento direto | <mark style="background:rgba(255,0,0,0.25)">participação ≥ 10% do poder de voto</mark>; capital duradouro; "no exterior" (ativo) e "no país" (passivo, ou IED); inclui dívida intercompanhia |
 | Investimento em carteira | títulos de renda fixa ou variável, ações abaixo de 10% do capital votante |
 | Derivativos | contratos futuros, a termo e opções (hedge ou alavancagem) |
 | Outros investimentos | residual: empréstimos, moedas e depósitos; destacam-se atrasados e empréstimos de regularização |
@@ -612,7 +612,7 @@ CEBRASPE/SEPLAN-RR: "aumento da poupança externa decorre de política agressiva
 | Remessa de 1 de parente no Canadá | D Ativos de reserva 1 / C Rendas secundárias 1 |
 | Parente envia iPad de 3 | D Balança comercial (importações) 3 / C Rendas secundárias 3 |
 | Estrangeiro compra ações da Petrobras (10) | D Ativos de reserva 10 / C Conta financeira (carteira) 10 |
-| Amortização 4 e juros 1 de empréstimo | D Financeira (outros inv.) 4, D Rendas primárias 1 / C Reservas 5 |
+| Amortização 4 e juros 1 de empréstimo | D Financeira (outros inv.) 4, <mark style="background:rgba(255,0,0,0.25)">D Rendas primárias 1</mark> / C Reservas 5 |
 | Lucros de 5 reinvestidos pela filial da Fiat | D Rendas primárias (lucros reinvestidos) 5 / C Financeira (inv. direto no país) 5 |
 | Brasil empresta 20 ao governo dos EUA | D Financeira (outros inv.) 20 / C Ativos de reserva 20 |
 
