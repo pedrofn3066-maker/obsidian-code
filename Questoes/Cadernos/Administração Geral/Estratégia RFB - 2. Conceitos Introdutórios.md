@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-17
 idCaderno: 996247487
 caderno: "Estratégia RFB · 2. Conceitos Introdutórios"
 materia: Administração Geral
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Administração Geral/Estratégia RFB - 2. Conceito
 
 Questões FGV do PDF do curso (`inbox/RFB/Administracao-Geral/md/2. Conceitos Introdutórios.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 48. No mapa de headings: 0.
+Questões: 48. No mapa de headings: 48.
 
-## (sem heading) (48)
+## Processo organizacional e função administrativa (25)
 
 ### Q1 · #4000500176 · FGV Analista Judiciário - Área Administrativa - Sem Especialidade (Poder Judiciário da União) 2017 · sem resposta
 
@@ -125,96 +125,6 @@ Gabarito: **A**
 >
 > O gabarito é a letra A.
 
-### Q3 · #2150976015 · FGV Analista Técnico - Administrativo (MP BA) 2017 · sem resposta
-
-*Ministério Público do Estado da Bahia* · p. 38
-
-Em todas as organizações, os administradores desempenham funções e papéis que lhes são próprios. Para desempenhá-los, o
-administrador deve possuir habilidades de três tipos: humanas, técnicas e conceituais. Essas habilidades são exigidas com
-maior ou menor intensidade, dependendo do nível organizacional em que o administrador atua.
-Assim, é correto afirmar que:
-
-- **A)** no nível tático, as habilidades humanas são cruciais para o bom desempenho do administrador; ✅
-- **B)** o nível estratégico requer maior emprego das habilidades técnicas que o nível tático;
-- **C)** no nível operacional, as habilidades conceituais são preponderantes para o bom desempenho do administrador;
-- **D)** as habilidades técnicas são exclusivas dos administradores do nível estratégico e tático;
-- **E)** o nível operacional requer maior emprego das habilidades humanas que o nível tático.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vamos à avaliação da solução em cada alternativa.
-> A letra A está correta.
-> correta. Perfeito! É o nível onde estão os gerentes. Nesse nível, as habilidades humanas são fundamentais.
-> A letra B está incorreta.
-> errada. É exatamente o contrário! O nível tático (e principalmente o nível operacional) requer maior emprego das
-> habilidades técnicas que o nível estratégico.
-> A letra C está incorreta.
-> errada. No nível operacional, as habilidades técnicas são preponderantes para o bom desempenho do administrador.
-> Já as habilidades conceituais são indispensáveis para o bom desempenho do administrador do nível estratégico.
-> A letra D está incorreta.
-> errada. As habilidades técnicas não são exclusivas dos administradores do nível estratégico e tático. Pelo contrário, elas
-> são preponderantemente essenciais aos administradores do nível operacional.
-> A letra E está incorreta.
->
-> errada. É exatamente o contrário! O nível tático requer maior emprego das habilidades humanas que o nível
-> operacional.
-
-### Q4 · #4001088420 · FGV Agente Censitário Administrativo (IBGE) 2017 · sem resposta
-
-*Instituto Brasileiro de Geografia e Estatística* · p. 39
-
-À medida que os administradores vão ocupando cargos nos diferentes níveis organizacionais, a importância relativa
-das habilidades necessárias ao desempenho adequado dos seus papéis vai mudando.
-Assim, no nível tático, são mais relevantes as habilidades:
-
-- **A)** conceituais;
-- **B)** humanas; ✅
-- **C)** técnicas;
-- **D)** decisórias;
-- **E)** de planejamento.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Se você acertou a questão anterior e também acertou essa questão, você pegou o jeito da coisa! ☺
->
-> O nível tático requer um bom volume de todas habilidades (é mais “homogêneo”). Contudo, nesse nível são mais
-> relevantes as habilidades humanas. É onde estão os gerentes, que precisam liderar, motivar e influenciar as outras
-> pessoas, no sentido de que as decisões tomadas no nível estratégico sejam implementadas.
-> O gabarito é a letra B.
-> 2.6 Conceitos Introdutórios Teoria - Resumo Estratégico
-> Resumo Estratégico
-> Administração
-> Administração é a utilização de todos os recursos organizacionais (pessoas, equipamentos,
-> dinheiro, etc.), de forma planejada, organizada, dirigida e controlada, para o alcance dos
-> objetivos da organização, que não poderiam ser alcançados por uma só pessoa (de forma
-> autônoma).
-> Organização
->
-> Processo Organizacional (Processo Administrativo)
->
-> Papéis do Administrador (Henry Mintzberg)
->
-> Habilidades do Administrador (Habilidades Administrativas de Katz)
->
-> Referências Bibliográficas
-> CHIAVENATO, Idalberto. Administração Geral e Pública: Provas e Concursos, 5ª edição. São
-> Paulo, Manole: 2018.
-> CHIAVENATO, Idalberto. Administração para não administradores: a gestão de negócios ao
-> alcance de todos, 2ª edição. Barueri, Manole: 2011.
-> CHIAVENATO, Idalberto. Administração nos novos tempos: os novos horizontes em
-> administração, 3ª edição. Barueri, Manole: 2014.
-> MAXIMIANO, Antonio Cesar Amaru. Introdução à Administração, 8ª edição. São Paulo, Atlas:
-> 2011.
-> MINTZBERG, Henry. Managing: desvendando o dia a dia da gestão / Tradução: Francisco
-> Araújo da Costa / Revisão Técnica: Roberto Fachin, 4ª edição. Porto Alegre, Bookman: 2014.
-> ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe. Comportamento Organizacional:
-> teoria e prática no contexto brasileiro. / Tradução: Rita de Cássia Gomes, 14ª edição. São
-> Paulo, Pearson Prentice Hall: 2010.
->
-> 2.7 Questões - Conceitos Introdutórios- FGV
-
 ### Q5 · #4002597003 · FGV Analista Legislativo - Técnico Legislativo (CD) 2023 · sem resposta
 
 *Câmara dos Deputados* · p. 45
@@ -300,68 +210,6 @@ Gabarito: **B**
 > [!quote]- Comentário do professor (Estratégia)
 > Trata-se de atividade relacionada à função planejamento. É a função planejamento que estabelece os objetivos e
 > define os meios (traça as estratégias / organiza as ações) para alcançá-los.
->
-> O gabarito é a letra B.
-
-### Q8 · #4002426047 · FGV Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa - Técnico de Secretariado (AMAZUL) 2026 · sem resposta
-
-*Amazônia Azul Tecnologias de Defesa S.A.* · p. 48
-
-Texto de apoio 
-A administração está presente em diferentes situações do cotidiano, como na organização de tarefas, na definição de
-prioridades e na busca por soluções para problemas comuns. Esses elementos ajudam pessoas, grupos e organizações a
-alcançarem seus objetivos.
-Enunciado
-Diante dessa perspectiva, administração pode ser entendida como
-
-- **A)** um procedimento voltado principalmente à manutenção de rotinas operacionais.
-- **B)** um conjunto de ações focado no cumprimento de normas previamente estabelecidas.
-- **C)** um processo contínuo de decisões e uso de recursos para atingir resultados desejados. ✅
-- **D)** uma atividade caracterizada pela aplicação de técnicas padronizadas.
-- **E)** um mecanismo baseado na supervisão direta das atividades de um grupo.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Maximiano explica que administração é “um processo dinâmico de tomar decisões sobre a utilização de recursos,
-> para possibilitar a realização de objetivos”.
->
->
-> Em outras palavras, Administração é a utilização de todos os recursos organizacionais (pessoas, equipamentos,
-> dinheiro, etc.), de forma planejada, organizada, dirigida e controlada, para o alcance dos objetivos da organização,
-> que não poderiam ser alcançados por uma só pessoa (de forma autônoma).
->
-> Portanto, o gabarito é a letra C.
->
-> O gabarito é a letra C.
-
-### Q9 · #4002426050 · FGV Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa - Técnico de Secretariado (AMAZUL) 2026 · sem resposta
-
-*Amazônia Azul Tecnologias de Defesa S.A.* · p. 49
-
-Embora o processo administrativo seja importante em qualquer contexto de utilização de recursos, a razão principal para
-estudá-lo é seu impacto sobre o desempenho das organizações.
-Considerando essa concepção, é correto afirmar que uma organização
-
-- **A)** funciona essencialmente como um conjunto de tarefas especializadas, independentemente dos objetivos que busca atingir.
-- **B)** constitui um sistema de recursos orientado por objetivos, cujo funcionamento depende de processos coordenados pela administração. ✅
-- **C)** baseia sua estrutura na execução espontânea das atividades, reduzindo a necessidade de coordenação formal.
-- **D)** depende prioritariamente da existência de recompensas individuais para manter sua operação.
-- **E)** opera majoritariamente conforme rotinas fixas, que determinam seus resultados independentemente das decisões gerenciais.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Organização é uma entidade estruturada, onde estão alocadas as pessoas e os recursos, que trabalham juntos para
-> que os resultados (objetivos comuns) sejam alcançados.
->
-> Então, de um lado temos a administração, cujo papel é orientar e conduzir pessoas e recursos, para que objetivos
-> sejam alcançados (a administração conduz a organização).
->
-> De outro lado, temos a organização, que é o local onde essas pessoas e recursos encontram-se alocados para o
-> desempenho das funções precípuas da administração.
->
-> Portanto, a única alternativa que trouxe corretamente um conceito de organização foi a letra B.
 >
 > O gabarito é a letra B.
 
@@ -578,34 +426,6 @@ Gabarito: **C**
 >
 > O gabarito é a letra C.
 
-### Q17 · #4001545671 · FGV Auditor de Contas Públicas - Auditoria Governamental (CGE PB) 2024 · sem resposta
-
-*Controladoria-Geral do Estado da Paraíba* · p. 59
-
-É muito comum nas organizações que o exercício das funções de direção dependa de habilidades e da capacidade de
-desempenhar determinados papéis. Em diversos momentos, o gestor principal deve ser capaz de atuar como representação
-simbólica e referência que provê direção aos subordinados e constrói uma rede de relações.
-
-O gestor em questão é demandado a desempenhar um papel do tipo:
-
-- **A)** monitor;
-- **B)** decisório;
-- **C)** negociador;
-- **D)** interpessoal; ✅
-- **E)** informacional.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> O enunciado destaca que o gestor principal deve ser capaz de atuar como representação simbólica (papel de símbolo
-> / representação) e referência que provê direção aos subordinados (papel de liderança) e constrói uma rede de
->
-> relações (papel de elemento de ligação). Todos são papéis interpessoais. Os papéis interpessoais são aqueles que se
-> relacionam às relações pessoais do administrador com seus subordinados, chefes e clientes. Estes papéis demonstram
-> como o administrador interage com as outras pessoas e como influencia seus subordinados.
->
-> O gabarito é a letra D.
-
 ### Q18 · #4001508247 · FGV Consultor Técnico Legislativo - Administração (CM São Paulo/SP) 2024 · sem resposta
 
 *Câmara Municipal de São Paulo (SP)* · p. 60
@@ -651,32 +471,476 @@ Gabarito: **C**
 >
 > O gabarito é a letra C.
 
-### Q20 · #4001623434 · FGV Analista Legislativo III - Administrador (ALE SC) 2024 · sem resposta
+### Q26 · #4001336050 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
 
-*Assembleia Legislativa do Estado de Santa Catarina* · p. 61
+*Receita Federal do Brasil* · p. 67
 
-A direção é a função administrativa que se refere ao relacionamento interpessoal do administrador com seus subordinados.
-Para que o planejamento e a organização possam ser eficazes, eles precisam ser complementados pela orientação e pelo
-apoio às pessoas, por meio de adequada comunicação, liderança e motivação, características essas que um administrador
-deve possuir para conseguir dirigir pessoas com eficiência. Enquanto as outras funções administrativas – planejamento,
-organização e controle – são impessoais, a direção constitui um processo interpessoal que define as relações entre indivíduos.
-A direção está relacionada diretamente com a atuação sobre as pessoas da organização.
+O processo administrativo é dinâmico e sua complexidade decorre da realidade organizacional e da exigência de inter-
+relações entre as principais funções administrativas.
 
-Assinale a opção que indica a função de direção no nível operacional.
+Tendo esta perspectiva, relacione as funções administrativas que formam o processo administrativo às atividades descritas.
+1. Planejamento
+2. Organização
+3. Direção
+4. Controle
+( ) Estabelecer a divisão do trabalho, alocar recursos, definir responsabilidades.
+( ) Motivar, liderar, comunicar e coordenar esforços.
+( ) Definir padrões, monitorar e avaliar desempenho.
+( ) Definir missão, objetivos e programar atividades.
+Assinale a opção que apresenta a relação correta, na ordem apresentada.
 
-- **A)** Gerente.
-- **B)** Coach.
-- **C)** Líder.
-- **D)** Diretor.
-- **E)** Supervisor de primeira linha. ✅
+- **A)** 2 – 3 – 4 – 1. ✅
+- **B)** 3 – 4 – 2 – 1.
+- **C)** 2 – 1 – 3 – 4.
+- **D)** 4 – 3 – 1 – 2.
+- **E)** 1 – 2 – 4 – 3.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vejamos:
+>
+> (2) Estabelecer a divisão do trabalho, alocar recursos, definir responsabilidades. = Organização
+>
+> (3) Motivar, liderar, comunicar e coordenar esforços. = Direção
+>
+> (4) Definir padrões, monitorar e avaliar desempenho. = Controle
+>
+> (1) Definir missão, objetivos e programar atividades. = Planejamento
+>
+> O gabarito é a letra A.
+
+### Q27 · #4001369831 · FGV Auditor do Estado - Administração (CGE SC) 2023 · sem resposta
+
+*Controladoria-Geral do Estado de Santa Catarina* · p. 69
+
+Fayol define o ato de administrar como prever, organizar, comandar, coordenar e controlar. Esses são os elementos da
+Administração que constituem o chamado processo administrativo: são localizáveis no trabalho do administrador em qualquer
+nível ou área de atividade da organização. Relacione os elementos do processo administrativo com suas respectivas
+definições.
+
+1. Prever
+2. Comandar
+3. Controlar
+4. Coordenar
+
+(  ) Ligar, unir e harmonizar todos os atos e os esforços das pessoas.
+
+(  ) Certificar-se de que tudo ocorra conforme as regras e as ordens estabelecidas.
+
+(  ) Dirigir e orientar as pessoas.
+
+(  ) Visualizar o futuro e traçar o programa de ação.
+
+Assinale a opção que indica a relação correta na ordem apresentada.
+
+- **A)** 1, 3, 2 e 4.
+- **B)** 1, 4, 2 e 3.
+- **C)** 4, 2, 3 e 1.
+- **D)** 2, 4, 3 e 1.
+- **E)** 4, 3, 2 e 1. ✅
 
 Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
-> Diretor está relacionado à função direção no nível estratégico, gerente está relacionado à função direção no nível
-> tático e supervisor de primeira linha está relacionado à função direção no nível operacional.
+> Vejamos:
+>
+> (4) Ligar, unir e harmonizar todos os atos e esforços das pessoas. = Coordenar
+>
+>
+> (3) Certificar-se de que tudo ocorra conforme as regras e as ordens estabelecidas. = Controlar
+>
+> (2) Dirigir e orientar as pessoas. = Comandar
+>
+> (1) Visualizar o futuro e traçar o programa de ação. = Prever
 >
 > O gabarito é a letra E.
+
+### Q28 · #4001221195 · FGV Auditor de Controle Externo - Especialidade Administração (TCE TO) 2022 · sem resposta
+
+*Tribunal de Contas do Estado do Tocantins* · p. 70
+
+Certa organização publicou em seu site uma vaga para o cargo de gerente na área de recursos humanos. Entre as atribuições
+do cargo, estão: “alocação dos especialistas de RH entre as diversas unidades da organização; realização de avaliação de
+desempenho dos subordinados; definição da estrutura de cargos e salários”.
+Essas atribuições estão relacionadas, respectivamente, às seguintes funções da administração:
+
+- **A)** organização; controle; organização; ✅
+- **B)** direção; controle; organização;
+- **C)** planejamento; direção; planejamento;
+- **D)** organização; controle; planejamento;
+- **E)** direção; direção; organização.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vejamos cada uma das atribuições:
+>
+> - alocação dos especialistas de RH entre as diversas unidades da organização = alocação de recursos é tarefa
+> relacionada à função organização.
+>
+> - realização de avaliação de desempenho dos subordinados = avaliação de desempenho é tarefa relacionada à função
+> controle.
+>
+> - definição da estrutura de cargos e salários = alocação de recursos e atribuição de tarefas estão relacionadas à função
+> organização.
+>
+>
+> O gabarito é a letra A.
+
+### Q32 · #4001000349 · FGV Técnico Federal de Finanças e Controle (CGU) 2021 · sem resposta
+
+*Controladoria-Geral da União* · p. 72
+
+O gerente do setor de ouvidoria de um órgão público criou o programa “Excelência no Atendimento”, cujo objetivo é
+reconhecer a excelência e a qualidade do trabalho dos seus funcionários. Os servidores que se destacam no atendimento aos
+cidadãos que procuram a Ouvidoria do órgão são homenageados pelo gerente em cerimônia pública, e recebem dele uma
+placa e uma medalha de condecoração.
+
+Na situação acima, o gerente exerce a função administrativa de:
+
+- **A)** planejamento;
+- **B)** direção; ✅
+- **C)** organização;
+- **D)** monitoramento;
+- **E)** controle.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Ao homenagear os servidores que se destacam, o gerente está desempenhando uma atividade relacionada à função
+> direção. É a função direção que está relacionada à utilização de influência para orientar e motivar as pessoas. A
+> Função direção tem foco em pessoas.
+>
+> O gabarito é a letra B.
+
+### Q35 · #4001012274 · FGV Escrivão (PC AM) 2021 · sem resposta
+
+*Polícia Civil do Estado do Amazonas* · p. 74
+
+Um médico assumiu recentemente um cargo elevado de gerência em um hospital público. Ele tem tido dificuldade
+em compreender quais seriam suas funções. Ao realizar o convite para o cargo, o Secretário de Saúde disse a ele que contava
+com sua atuação na definição de objetivos e estratégias de ação para o hospital.
+
+Nesse caso, o Secretário espera que o médico desenvolva a função administrativa de
+
+- **A)** controle.
+- **B)** direção.
+- **C)** monitoramento.
+- **D)** organização.
+- **E)** planejamento. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vejamos as palavras-chave que o enunciado nos destaca: “definição de objetivos e estratégias de ação”.
+>
+>
+> Trata-se de atividades relacionadas à função planejamento. É a função planejamento que estabelece os objetivos e
+> definir os meios (traçar as estratégias) para alcançá-los.
+>
+> O gabarito é a letra E.
+
+### Q39 · #4001015602 · FGV Agente Censitário Municipal (IBGE) 2021 · sem resposta
+
+*Instituto Brasileiro de Geografia e Estatística* · p. 77
+
+O presidente executivo, também conhecido pela sigla CEO, é o cargo mais importante de uma empresa, sendo considerado o
+topo da hierarquia da estrutura organizacional. Ele é responsável, principalmente, por tomar decisões sobre os rumos
+da empresa, determinando os objetivos e os meios de alcançá-los.
+Com base no enunciado apresentado, assinale a alternativa que representa a função administrativa que pode ser considerada
+como associada a essa destacada responsabilidade do presidente executivo.
+
+- **A)** Planejamento. ✅
+- **B)** Jurisdição.
+- **C)** Prospecção.
+- **D)** Comando.
+- **E)** Correção.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Trata-se de atividades relacionadas à função planejamento. É a função planejamento que estabelece os objetivos e
+> definir os meios (traçar as estratégias) para alcançá-los.
+> O gabarito é a letra A.
+
+### Q40 · #4000779188 · FGV Agente de Polícia Civil (PC RN) 2020 · sem resposta
+
+*Polícia Civil do Estado do Rio Grande do Norte* · p. 77
+
+Um gerente da área de TI recebeu a incumbência de definir os objetivos e as metas dos funcionários da área, bem como de
+avaliar o desempenho dos membros de sua equipe.
+Ao realizar essas atribuições, o gerente exerce, respectivamente, as seguintes funções administrativas:
+
+- **A)** organização; controle;
+- **B)** planejamento; direção;
+- **C)** planejamento; controle; ✅
+- **D)** direção; controle;
+- **E)** direção; organização.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vejamos as atividades que foram incumbidas ao gerente da área de TI:
+> -definir os objetivos e as metas dos funcionários da área.
+> Trata-se de atividade relacionada à função planejamento. É a função planejamento que estabelece os objetivos e
+> define os meios (traça as estratégias) para alcançá-los.
+> -avaliar o desempenho dos membros de sua equipe.
+> É a função controle que está relacionada à avaliação do desempenho.
+> O gabarito é a letra C.
+
+### Q41 · #4001844480 · FGV Assistente Administrativo (CM Aracaju/SE) 2021 · sem resposta
+
+*Câmara Municipal de Aracaju (SE)* · p. 78
+
+Dentre as diferentes funções do processo administrativo, existe aquela conhecida como direção, que está relacionada com:
+
+- **A)** a construção de cenários prospectivos vinculados ao alinhamento da organização;
+- **B)** a capacidade de liderar e motivar os funcionários adequadamente; ✅
+- **C)** o acompanhamento dos procedimentos com o intuito de verificar a performance;
+- **D)** a realização das correções necessárias para o funcionamento das atividades;
+- **E)** o estabelecimento de objetivos e dos meios para alcançá-los.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A função direção está relacionada à utilização de influência para orientar e motivar as pessoas. Está relacionada à
+> liderança, coordenação, comunicação, motivação, relacionamento e interação, para que as pessoas desempenhem as
+> atividades necessárias à concretização dos objetivos propostos.
+> O gabarito é a letra B.
+
+### Q42 · #4000897888 · FGV Agente de Apoio Operacional (Pref Paulínia/SP) 2021 · sem resposta
+
+*Prefeitura de Paulínia (SP)* · p. 78
+
+Um administrador é contratado para uma vaga em que será responsável por monitorar as atividades dos operários de uma
+fábrica, fazendo as correções necessárias durante o processo para ajustar os procedimentos dos operários às melhores práticas
+de gestão e aos termos do planejamento.
+O trabalho do administrador está relacionado à função de
+
+- **A)** coordenação.
+- **B)** previsão.
+- **C)** controle. ✅
+- **D)** execução.
+- **E)** poder.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> O enunciado destaca que o administrador “será responsável por monitorar as atividades dos operários de uma fábrica,
+> fazendo as correções necessárias para ajustar os procedimentos”.
+> Trata-se, portanto, de atividades relacionadas à função controle. A função controle está relacionada à monitorar as
+> atividades e fazer as correções necessárias, a fim de manter a organização no caminho adequado para o alcance dos
+> objetivos.
+> O gabarito é a letra C.
+
+### Q44 · #4000919798 · FGV Analista Administrativo (CM Aracaju/SE) 2021 · sem resposta
+
+*Câmara Municipal de Aracaju (SE)* · p. 80
+
+Xavier, renomado produtor de eventos, é contratado para realizar uma festa durante o carnaval de Aracaju, tendo como foco
+a promoção das tradições da cidade. Em determinado momento do projeto, ele agrupa e estrutura os recursos necessários
+(material, pessoas, dinheiro) para que o evento possa ser um sucesso.
+Em relação a essa ação de Xavier, e considerando os conceitos de funções do processo administrativo, é correto afirmar que
+ele está executando a função de:
+
+- **A)** direção
+- **B)** controle
+- **C)** organização ✅
+- **D)** planejamento
+- **E)** monitoramento
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A questão destaca que Xavier “agrupa e estrutura os recursos necessários”. Trata-se de atividade relacionada à
+> função organização. A função organização está relacionada à alocação de recursos para equipes, pessoas, órgãos e
+> departamentos e à atribuição (alocação) de tarefas. Tem foco em “coisas” / recursos.
+> O gabarito é a letra C.
+
+### Q46 · #4001844488 · FGV Supervisor - Administrador (IMBEL) 2021 · sem resposta
+
+*Indústria de Material Bélico do Brasil* · p. 81
+
+O conhecimento e a correta utilização, na prática, das funções administrativas e seus instrumentos no ambiente empresarial
+podem ser considerados alguns dos principais meios para garantir a estabilidade e a longevidade de uma organização.
+Tendo isso em consideração, assinale a opção que apresenta uma definição adequada para a função administrativa
+"organização”.
+
+- **A)** Dividir o trabalho e atribuir responsabilidades para sua realização. ✅
+- **B)** Estabelecer objetivos e definir meios para alcançá-los.
+- **C)** Monitorar e corrigir atividades operacionais.
+- **D)** Orientar e motivar os colaboradores.
+- **E)** Liderar e coordenar os processos de um grupo.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vamos à avaliação da solução em cada alternativa.
+> A letra A está correta.
+> correta. De fato, dividir o trabalho e atribuir responsabilidades para sua realização são tarefas relacionadas à função
+> organização.
+> A letra B está incorreta.
+> errada. Trata-se de atividades relacionadas à função planejamento.
+>
+> A letra C está incorreta.
+> errada. A alternativa trouxe tarefa relacionada à função controle.
+> A letra D está incorreta.
+> errada. Orientar e motivar os colaboradores são tarefas relacionadas à função direção.
+> A letra E está incorreta.
+> errada. Trata-se de atividades relacionadas à função direção.
+
+## Administrador e Administração (21)
+
+### Q3 · #2150976015 · FGV Analista Técnico - Administrativo (MP BA) 2017 · sem resposta
+
+*Ministério Público do Estado da Bahia* · p. 38
+
+Em todas as organizações, os administradores desempenham funções e papéis que lhes são próprios. Para desempenhá-los, o
+administrador deve possuir habilidades de três tipos: humanas, técnicas e conceituais. Essas habilidades são exigidas com
+maior ou menor intensidade, dependendo do nível organizacional em que o administrador atua.
+Assim, é correto afirmar que:
+
+- **A)** no nível tático, as habilidades humanas são cruciais para o bom desempenho do administrador; ✅
+- **B)** o nível estratégico requer maior emprego das habilidades técnicas que o nível tático;
+- **C)** no nível operacional, as habilidades conceituais são preponderantes para o bom desempenho do administrador;
+- **D)** as habilidades técnicas são exclusivas dos administradores do nível estratégico e tático;
+- **E)** o nível operacional requer maior emprego das habilidades humanas que o nível tático.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vamos à avaliação da solução em cada alternativa.
+> A letra A está correta.
+> correta. Perfeito! É o nível onde estão os gerentes. Nesse nível, as habilidades humanas são fundamentais.
+> A letra B está incorreta.
+> errada. É exatamente o contrário! O nível tático (e principalmente o nível operacional) requer maior emprego das
+> habilidades técnicas que o nível estratégico.
+> A letra C está incorreta.
+> errada. No nível operacional, as habilidades técnicas são preponderantes para o bom desempenho do administrador.
+> Já as habilidades conceituais são indispensáveis para o bom desempenho do administrador do nível estratégico.
+> A letra D está incorreta.
+> errada. As habilidades técnicas não são exclusivas dos administradores do nível estratégico e tático. Pelo contrário, elas
+> são preponderantemente essenciais aos administradores do nível operacional.
+> A letra E está incorreta.
+>
+> errada. É exatamente o contrário! O nível tático requer maior emprego das habilidades humanas que o nível
+> operacional.
+
+### Q4 · #4001088420 · FGV Agente Censitário Administrativo (IBGE) 2017 · sem resposta
+
+*Instituto Brasileiro de Geografia e Estatística* · p. 39
+
+À medida que os administradores vão ocupando cargos nos diferentes níveis organizacionais, a importância relativa
+das habilidades necessárias ao desempenho adequado dos seus papéis vai mudando.
+Assim, no nível tático, são mais relevantes as habilidades:
+
+- **A)** conceituais;
+- **B)** humanas; ✅
+- **C)** técnicas;
+- **D)** decisórias;
+- **E)** de planejamento.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Se você acertou a questão anterior e também acertou essa questão, você pegou o jeito da coisa! ☺
+>
+> O nível tático requer um bom volume de todas habilidades (é mais “homogêneo”). Contudo, nesse nível são mais
+> relevantes as habilidades humanas. É onde estão os gerentes, que precisam liderar, motivar e influenciar as outras
+> pessoas, no sentido de que as decisões tomadas no nível estratégico sejam implementadas.
+> O gabarito é a letra B.
+> 2.6 Conceitos Introdutórios Teoria - Resumo Estratégico
+> Resumo Estratégico
+> Administração
+> Administração é a utilização de todos os recursos organizacionais (pessoas, equipamentos,
+> dinheiro, etc.), de forma planejada, organizada, dirigida e controlada, para o alcance dos
+> objetivos da organização, que não poderiam ser alcançados por uma só pessoa (de forma
+> autônoma).
+> Organização
+>
+> Processo Organizacional (Processo Administrativo)
+>
+> Papéis do Administrador (Henry Mintzberg)
+>
+> Habilidades do Administrador (Habilidades Administrativas de Katz)
+>
+> Referências Bibliográficas
+> CHIAVENATO, Idalberto. Administração Geral e Pública: Provas e Concursos, 5ª edição. São
+> Paulo, Manole: 2018.
+> CHIAVENATO, Idalberto. Administração para não administradores: a gestão de negócios ao
+> alcance de todos, 2ª edição. Barueri, Manole: 2011.
+> CHIAVENATO, Idalberto. Administração nos novos tempos: os novos horizontes em
+> administração, 3ª edição. Barueri, Manole: 2014.
+> MAXIMIANO, Antonio Cesar Amaru. Introdução à Administração, 8ª edição. São Paulo, Atlas:
+> 2011.
+> MINTZBERG, Henry. Managing: desvendando o dia a dia da gestão / Tradução: Francisco
+> Araújo da Costa / Revisão Técnica: Roberto Fachin, 4ª edição. Porto Alegre, Bookman: 2014.
+> ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe. Comportamento Organizacional:
+> teoria e prática no contexto brasileiro. / Tradução: Rita de Cássia Gomes, 14ª edição. São
+> Paulo, Pearson Prentice Hall: 2010.
+>
+> 2.7 Questões - Conceitos Introdutórios- FGV
+
+### Q8 · #4002426047 · FGV Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa - Técnico de Secretariado (AMAZUL) 2026 · sem resposta
+
+*Amazônia Azul Tecnologias de Defesa S.A.* · p. 48
+
+Texto de apoio 
+A administração está presente em diferentes situações do cotidiano, como na organização de tarefas, na definição de
+prioridades e na busca por soluções para problemas comuns. Esses elementos ajudam pessoas, grupos e organizações a
+alcançarem seus objetivos.
+Enunciado
+Diante dessa perspectiva, administração pode ser entendida como
+
+- **A)** um procedimento voltado principalmente à manutenção de rotinas operacionais.
+- **B)** um conjunto de ações focado no cumprimento de normas previamente estabelecidas.
+- **C)** um processo contínuo de decisões e uso de recursos para atingir resultados desejados. ✅
+- **D)** uma atividade caracterizada pela aplicação de técnicas padronizadas.
+- **E)** um mecanismo baseado na supervisão direta das atividades de um grupo.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Maximiano explica que administração é “um processo dinâmico de tomar decisões sobre a utilização de recursos,
+> para possibilitar a realização de objetivos”.
+>
+>
+> Em outras palavras, Administração é a utilização de todos os recursos organizacionais (pessoas, equipamentos,
+> dinheiro, etc.), de forma planejada, organizada, dirigida e controlada, para o alcance dos objetivos da organização,
+> que não poderiam ser alcançados por uma só pessoa (de forma autônoma).
+>
+> Portanto, o gabarito é a letra C.
+>
+> O gabarito é a letra C.
+
+### Q17 · #4001545671 · FGV Auditor de Contas Públicas - Auditoria Governamental (CGE PB) 2024 · sem resposta
+
+*Controladoria-Geral do Estado da Paraíba* · p. 59
+
+É muito comum nas organizações que o exercício das funções de direção dependa de habilidades e da capacidade de
+desempenhar determinados papéis. Em diversos momentos, o gestor principal deve ser capaz de atuar como representação
+simbólica e referência que provê direção aos subordinados e constrói uma rede de relações.
+
+O gestor em questão é demandado a desempenhar um papel do tipo:
+
+- **A)** monitor;
+- **B)** decisório;
+- **C)** negociador;
+- **D)** interpessoal; ✅
+- **E)** informacional.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> O enunciado destaca que o gestor principal deve ser capaz de atuar como representação simbólica (papel de símbolo
+> / representação) e referência que provê direção aos subordinados (papel de liderança) e constrói uma rede de
+>
+> relações (papel de elemento de ligação). Todos são papéis interpessoais. Os papéis interpessoais são aqueles que se
+> relacionam às relações pessoais do administrador com seus subordinados, chefes e clientes. Estes papéis demonstram
+> como o administrador interage com as outras pessoas e como influencia seus subordinados.
+>
+> O gabarito é a letra D.
 
 ### Q21 · #4001581878 · FGV Analista de Gestão de Pessoas (CM Fortaleza/CE) 2024 · sem resposta
 
@@ -866,123 +1130,6 @@ Gabarito: **B**
 >
 > O gabarito é a letra B.
 
-### Q26 · #4001336050 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
-
-*Receita Federal do Brasil* · p. 67
-
-O processo administrativo é dinâmico e sua complexidade decorre da realidade organizacional e da exigência de inter-
-relações entre as principais funções administrativas.
-
-Tendo esta perspectiva, relacione as funções administrativas que formam o processo administrativo às atividades descritas.
-1. Planejamento
-2. Organização
-3. Direção
-4. Controle
-( ) Estabelecer a divisão do trabalho, alocar recursos, definir responsabilidades.
-( ) Motivar, liderar, comunicar e coordenar esforços.
-( ) Definir padrões, monitorar e avaliar desempenho.
-( ) Definir missão, objetivos e programar atividades.
-Assinale a opção que apresenta a relação correta, na ordem apresentada.
-
-- **A)** 2 – 3 – 4 – 1. ✅
-- **B)** 3 – 4 – 2 – 1.
-- **C)** 2 – 1 – 3 – 4.
-- **D)** 4 – 3 – 1 – 2.
-- **E)** 1 – 2 – 4 – 3.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vejamos:
->
-> (2) Estabelecer a divisão do trabalho, alocar recursos, definir responsabilidades. = Organização
->
-> (3) Motivar, liderar, comunicar e coordenar esforços. = Direção
->
-> (4) Definir padrões, monitorar e avaliar desempenho. = Controle
->
-> (1) Definir missão, objetivos e programar atividades. = Planejamento
->
-> O gabarito é a letra A.
-
-### Q27 · #4001369831 · FGV Auditor do Estado - Administração (CGE SC) 2023 · sem resposta
-
-*Controladoria-Geral do Estado de Santa Catarina* · p. 69
-
-Fayol define o ato de administrar como prever, organizar, comandar, coordenar e controlar. Esses são os elementos da
-Administração que constituem o chamado processo administrativo: são localizáveis no trabalho do administrador em qualquer
-nível ou área de atividade da organização. Relacione os elementos do processo administrativo com suas respectivas
-definições.
-
-1. Prever
-2. Comandar
-3. Controlar
-4. Coordenar
-
-(  ) Ligar, unir e harmonizar todos os atos e os esforços das pessoas.
-
-(  ) Certificar-se de que tudo ocorra conforme as regras e as ordens estabelecidas.
-
-(  ) Dirigir e orientar as pessoas.
-
-(  ) Visualizar o futuro e traçar o programa de ação.
-
-Assinale a opção que indica a relação correta na ordem apresentada.
-
-- **A)** 1, 3, 2 e 4.
-- **B)** 1, 4, 2 e 3.
-- **C)** 4, 2, 3 e 1.
-- **D)** 2, 4, 3 e 1.
-- **E)** 4, 3, 2 e 1. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vejamos:
->
-> (4) Ligar, unir e harmonizar todos os atos e esforços das pessoas. = Coordenar
->
->
-> (3) Certificar-se de que tudo ocorra conforme as regras e as ordens estabelecidas. = Controlar
->
-> (2) Dirigir e orientar as pessoas. = Comandar
->
-> (1) Visualizar o futuro e traçar o programa de ação. = Prever
->
-> O gabarito é a letra E.
-
-### Q28 · #4001221195 · FGV Auditor de Controle Externo - Especialidade Administração (TCE TO) 2022 · sem resposta
-
-*Tribunal de Contas do Estado do Tocantins* · p. 70
-
-Certa organização publicou em seu site uma vaga para o cargo de gerente na área de recursos humanos. Entre as atribuições
-do cargo, estão: “alocação dos especialistas de RH entre as diversas unidades da organização; realização de avaliação de
-desempenho dos subordinados; definição da estrutura de cargos e salários”.
-Essas atribuições estão relacionadas, respectivamente, às seguintes funções da administração:
-
-- **A)** organização; controle; organização; ✅
-- **B)** direção; controle; organização;
-- **C)** planejamento; direção; planejamento;
-- **D)** organização; controle; planejamento;
-- **E)** direção; direção; organização.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vejamos cada uma das atribuições:
->
-> - alocação dos especialistas de RH entre as diversas unidades da organização = alocação de recursos é tarefa
-> relacionada à função organização.
->
-> - realização de avaliação de desempenho dos subordinados = avaliação de desempenho é tarefa relacionada à função
-> controle.
->
-> - definição da estrutura de cargos e salários = alocação de recursos e atribuição de tarefas estão relacionadas à função
-> organização.
->
->
-> O gabarito é a letra A.
-
 ### Q29 · #4001039866 · FGV Assistente Administrativo da Fazenda Estadual (SEFAZ AM) 2022 · sem resposta
 
 *Secretaria de Estado da Fazenda do Amazonas* · p. 71
@@ -1056,32 +1203,6 @@ Gabarito: **A**
 >
 > O gabarito é a letra A.
 
-### Q32 · #4001000349 · FGV Técnico Federal de Finanças e Controle (CGU) 2021 · sem resposta
-
-*Controladoria-Geral da União* · p. 72
-
-O gerente do setor de ouvidoria de um órgão público criou o programa “Excelência no Atendimento”, cujo objetivo é
-reconhecer a excelência e a qualidade do trabalho dos seus funcionários. Os servidores que se destacam no atendimento aos
-cidadãos que procuram a Ouvidoria do órgão são homenageados pelo gerente em cerimônia pública, e recebem dele uma
-placa e uma medalha de condecoração.
-
-Na situação acima, o gerente exerce a função administrativa de:
-
-- **A)** planejamento;
-- **B)** direção; ✅
-- **C)** organização;
-- **D)** monitoramento;
-- **E)** controle.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Ao homenagear os servidores que se destacam, o gerente está desempenhando uma atividade relacionada à função
-> direção. É a função direção que está relacionada à utilização de influência para orientar e motivar as pessoas. A
-> Função direção tem foco em pessoas.
->
-> O gabarito é a letra B.
-
 ### Q33 · #4001012022 · FGV Investigador (PC AM) 2021 · sem resposta
 
 *Polícia Civil do Estado do Amazonas* · p. 73
@@ -1128,33 +1249,6 @@ Gabarito: **E**
 > o responsável por solucionar os conflitos internos (por exemplo: apartar disputas entre dois funcionários) e também os
 > conflitos externos (por exemplo: resolver uma crise que está envolvendo o nome da organização). Ou seja, o
 > administrador deve buscar a correção dos problemas e conflitos que ameacem o bom andamento da organização.
-> O gabarito é a letra E.
-
-### Q35 · #4001012274 · FGV Escrivão (PC AM) 2021 · sem resposta
-
-*Polícia Civil do Estado do Amazonas* · p. 74
-
-Um médico assumiu recentemente um cargo elevado de gerência em um hospital público. Ele tem tido dificuldade
-em compreender quais seriam suas funções. Ao realizar o convite para o cargo, o Secretário de Saúde disse a ele que contava
-com sua atuação na definição de objetivos e estratégias de ação para o hospital.
-
-Nesse caso, o Secretário espera que o médico desenvolva a função administrativa de
-
-- **A)** controle.
-- **B)** direção.
-- **C)** monitoramento.
-- **D)** organização.
-- **E)** planejamento. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vejamos as palavras-chave que o enunciado nos destaca: “definição de objetivos e estratégias de ação”.
->
->
-> Trata-se de atividades relacionadas à função planejamento. É a função planejamento que estabelece os objetivos e
-> definir os meios (traçar as estratégias) para alcançá-los.
->
 > O gabarito é a letra E.
 
 ### Q36 · #4001221177 · FGV Auditor de Controle Externo - Especialidade Administração (TCE TO) 2022 · sem resposta
@@ -1239,99 +1333,6 @@ Gabarito: **B**
 > O nível estratégico é o nível mais elevado.
 > O gabarito é a letra B.
 
-### Q39 · #4001015602 · FGV Agente Censitário Municipal (IBGE) 2021 · sem resposta
-
-*Instituto Brasileiro de Geografia e Estatística* · p. 77
-
-O presidente executivo, também conhecido pela sigla CEO, é o cargo mais importante de uma empresa, sendo considerado o
-topo da hierarquia da estrutura organizacional. Ele é responsável, principalmente, por tomar decisões sobre os rumos
-da empresa, determinando os objetivos e os meios de alcançá-los.
-Com base no enunciado apresentado, assinale a alternativa que representa a função administrativa que pode ser considerada
-como associada a essa destacada responsabilidade do presidente executivo.
-
-- **A)** Planejamento. ✅
-- **B)** Jurisdição.
-- **C)** Prospecção.
-- **D)** Comando.
-- **E)** Correção.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Trata-se de atividades relacionadas à função planejamento. É a função planejamento que estabelece os objetivos e
-> definir os meios (traçar as estratégias) para alcançá-los.
-> O gabarito é a letra A.
-
-### Q40 · #4000779188 · FGV Agente de Polícia Civil (PC RN) 2020 · sem resposta
-
-*Polícia Civil do Estado do Rio Grande do Norte* · p. 77
-
-Um gerente da área de TI recebeu a incumbência de definir os objetivos e as metas dos funcionários da área, bem como de
-avaliar o desempenho dos membros de sua equipe.
-Ao realizar essas atribuições, o gerente exerce, respectivamente, as seguintes funções administrativas:
-
-- **A)** organização; controle;
-- **B)** planejamento; direção;
-- **C)** planejamento; controle; ✅
-- **D)** direção; controle;
-- **E)** direção; organização.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vejamos as atividades que foram incumbidas ao gerente da área de TI:
-> -definir os objetivos e as metas dos funcionários da área.
-> Trata-se de atividade relacionada à função planejamento. É a função planejamento que estabelece os objetivos e
-> define os meios (traça as estratégias) para alcançá-los.
-> -avaliar o desempenho dos membros de sua equipe.
-> É a função controle que está relacionada à avaliação do desempenho.
-> O gabarito é a letra C.
-
-### Q41 · #4001844480 · FGV Assistente Administrativo (CM Aracaju/SE) 2021 · sem resposta
-
-*Câmara Municipal de Aracaju (SE)* · p. 78
-
-Dentre as diferentes funções do processo administrativo, existe aquela conhecida como direção, que está relacionada com:
-
-- **A)** a construção de cenários prospectivos vinculados ao alinhamento da organização;
-- **B)** a capacidade de liderar e motivar os funcionários adequadamente; ✅
-- **C)** o acompanhamento dos procedimentos com o intuito de verificar a performance;
-- **D)** a realização das correções necessárias para o funcionamento das atividades;
-- **E)** o estabelecimento de objetivos e dos meios para alcançá-los.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A função direção está relacionada à utilização de influência para orientar e motivar as pessoas. Está relacionada à
-> liderança, coordenação, comunicação, motivação, relacionamento e interação, para que as pessoas desempenhem as
-> atividades necessárias à concretização dos objetivos propostos.
-> O gabarito é a letra B.
-
-### Q42 · #4000897888 · FGV Agente de Apoio Operacional (Pref Paulínia/SP) 2021 · sem resposta
-
-*Prefeitura de Paulínia (SP)* · p. 78
-
-Um administrador é contratado para uma vaga em que será responsável por monitorar as atividades dos operários de uma
-fábrica, fazendo as correções necessárias durante o processo para ajustar os procedimentos dos operários às melhores práticas
-de gestão e aos termos do planejamento.
-O trabalho do administrador está relacionado à função de
-
-- **A)** coordenação.
-- **B)** previsão.
-- **C)** controle. ✅
-- **D)** execução.
-- **E)** poder.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> O enunciado destaca que o administrador “será responsável por monitorar as atividades dos operários de uma fábrica,
-> fazendo as correções necessárias para ajustar os procedimentos”.
-> Trata-se, portanto, de atividades relacionadas à função controle. A função controle está relacionada à monitorar as
-> atividades e fazer as correções necessárias, a fim de manter a organização no caminho adequado para o alcance dos
-> objetivos.
-> O gabarito é a letra C.
-
 ### Q43 · #4000871615 · FGV Analista Judiciário - Especialidade Administrador (TJ RO) 2021 · sem resposta
 
 *Tribunal de Justiça do Estado de Rondônia* · p. 79
@@ -1368,30 +1369,6 @@ Gabarito: **A**
 >
 > O gabarito é a letra A.
 
-### Q44 · #4000919798 · FGV Analista Administrativo (CM Aracaju/SE) 2021 · sem resposta
-
-*Câmara Municipal de Aracaju (SE)* · p. 80
-
-Xavier, renomado produtor de eventos, é contratado para realizar uma festa durante o carnaval de Aracaju, tendo como foco
-a promoção das tradições da cidade. Em determinado momento do projeto, ele agrupa e estrutura os recursos necessários
-(material, pessoas, dinheiro) para que o evento possa ser um sucesso.
-Em relação a essa ação de Xavier, e considerando os conceitos de funções do processo administrativo, é correto afirmar que
-ele está executando a função de:
-
-- **A)** direção
-- **B)** controle
-- **C)** organização ✅
-- **D)** planejamento
-- **E)** monitoramento
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A questão destaca que Xavier “agrupa e estrutura os recursos necessários”. Trata-se de atividade relacionada à
-> função organização. A função organização está relacionada à alocação de recursos para equipes, pessoas, órgãos e
-> departamentos e à atribuição (alocação) de tarefas. Tem foco em “coisas” / recursos.
-> O gabarito é a letra C.
-
 ### Q45 · #4001844484 · FGV Assistente Administrativo (CM Aracaju/SE) 2021 · sem resposta
 
 *Câmara Municipal de Aracaju (SE)* · p. 80
@@ -1419,38 +1396,6 @@ Gabarito: **A**
 > errada. Trata-se de atividades relacionadas ao nível estratégico.
 > A letra E está incorreta.
 > errada. Trata-se de atividades relacionadas ao nível tático.
-
-### Q46 · #4001844488 · FGV Supervisor - Administrador (IMBEL) 2021 · sem resposta
-
-*Indústria de Material Bélico do Brasil* · p. 81
-
-O conhecimento e a correta utilização, na prática, das funções administrativas e seus instrumentos no ambiente empresarial
-podem ser considerados alguns dos principais meios para garantir a estabilidade e a longevidade de uma organização.
-Tendo isso em consideração, assinale a opção que apresenta uma definição adequada para a função administrativa
-"organização”.
-
-- **A)** Dividir o trabalho e atribuir responsabilidades para sua realização. ✅
-- **B)** Estabelecer objetivos e definir meios para alcançá-los.
-- **C)** Monitorar e corrigir atividades operacionais.
-- **D)** Orientar e motivar os colaboradores.
-- **E)** Liderar e coordenar os processos de um grupo.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vamos à avaliação da solução em cada alternativa.
-> A letra A está correta.
-> correta. De fato, dividir o trabalho e atribuir responsabilidades para sua realização são tarefas relacionadas à função
-> organização.
-> A letra B está incorreta.
-> errada. Trata-se de atividades relacionadas à função planejamento.
->
-> A letra C está incorreta.
-> errada. A alternativa trouxe tarefa relacionada à função controle.
-> A letra D está incorreta.
-> errada. Orientar e motivar os colaboradores são tarefas relacionadas à função direção.
-> A letra E está incorreta.
-> errada. Trata-se de atividades relacionadas à função direção.
 
 ### Q47 · #4000909871 · FGV Assistente Administrativo (CM Aracaju/SE) 2021 · sem resposta
 
@@ -1560,9 +1505,118 @@ Gabarito: **A**
 > Denuncie a pirataria
 > […]
 
+## Organização (1)
+
+### Q9 · #4002426050 · FGV Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa - Técnico de Secretariado (AMAZUL) 2026 · sem resposta
+
+*Amazônia Azul Tecnologias de Defesa S.A.* · p. 49
+
+Embora o processo administrativo seja importante em qualquer contexto de utilização de recursos, a razão principal para
+estudá-lo é seu impacto sobre o desempenho das organizações.
+Considerando essa concepção, é correto afirmar que uma organização
+
+- **A)** funciona essencialmente como um conjunto de tarefas especializadas, independentemente dos objetivos que busca atingir.
+- **B)** constitui um sistema de recursos orientado por objetivos, cujo funcionamento depende de processos coordenados pela administração. ✅
+- **C)** baseia sua estrutura na execução espontânea das atividades, reduzindo a necessidade de coordenação formal.
+- **D)** depende prioritariamente da existência de recompensas individuais para manter sua operação.
+- **E)** opera majoritariamente conforme rotinas fixas, que determinam seus resultados independentemente das decisões gerenciais.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Organização é uma entidade estruturada, onde estão alocadas as pessoas e os recursos, que trabalham juntos para
+> que os resultados (objetivos comuns) sejam alcançados.
+>
+> Então, de um lado temos a administração, cujo papel é orientar e conduzir pessoas e recursos, para que objetivos
+> sejam alcançados (a administração conduz a organização).
+>
+> De outro lado, temos a organização, que é o local onde essas pessoas e recursos encontram-se alocados para o
+> desempenho das funções precípuas da administração.
+>
+> Portanto, a única alternativa que trouxe corretamente um conceito de organização foi a letra B.
+>
+> O gabarito é a letra B.
+
+## Função direção, liderança × chefia e bases de poder (1)
+
+### Q20 · #4001623434 · FGV Analista Legislativo III - Administrador (ALE SC) 2024 · sem resposta
+
+*Assembleia Legislativa do Estado de Santa Catarina* · p. 61
+
+A direção é a função administrativa que se refere ao relacionamento interpessoal do administrador com seus subordinados.
+Para que o planejamento e a organização possam ser eficazes, eles precisam ser complementados pela orientação e pelo
+apoio às pessoas, por meio de adequada comunicação, liderança e motivação, características essas que um administrador
+deve possuir para conseguir dirigir pessoas com eficiência. Enquanto as outras funções administrativas – planejamento,
+organização e controle – são impessoais, a direção constitui um processo interpessoal que define as relações entre indivíduos.
+A direção está relacionada diretamente com a atuação sobre as pessoas da organização.
+
+Assinale a opção que indica a função de direção no nível operacional.
+
+- **A)** Gerente.
+- **B)** Coach.
+- **C)** Líder.
+- **D)** Diretor.
+- **E)** Supervisor de primeira linha. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Diretor está relacionado à função direção no nível estratégico, gerente está relacionado à função direção no nível
+> tático e supervisor de primeira linha está relacionado à função direção no nível operacional.
+>
+> O gabarito é a letra E.
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4000500176 | curadoria |
+| 2 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #916563631 | curadoria |
+| 3 | [[P1 - Administração Geral#- Administrador e Administração]] | #2150976015 | curadoria |
+| 4 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001088420 | curadoria |
+| 5 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4002597003 | curadoria |
+| 6 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4002428203 | curadoria |
+| 7 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4002418925 | curadoria |
+| 8 | [[P1 - Administração Geral#- Administrador e Administração]] | #4002426047 | curadoria |
+| 9 | [[P1 - Administração Geral#- Organização]] | #4002426050 | curadoria |
+| 10 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4002104116 | curadoria |
+| 11 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4002154252 | curadoria |
+| 12 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001782437 | curadoria |
+| 13 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001583176 | curadoria |
+| 14 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001746663 | curadoria |
+| 15 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001572087 | curadoria |
+| 16 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001516028 | curadoria |
+| 17 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001545671 | curadoria |
+| 18 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001508247 | curadoria |
+| 19 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001598635 | curadoria |
+| 20 | [[P1 - Administração Geral#Função direção, liderança × chefia e bases de poder]] | #4001623434 | curadoria |
+| 21 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001581878 | curadoria |
+| 22 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001382271 | curadoria |
+| 23 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001460265 | curadoria |
+| 24 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001420467 | curadoria |
+| 25 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001384661 | curadoria |
+| 26 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001336050 | curadoria |
+| 27 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001369831 | curadoria |
+| 28 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001221195 | curadoria |
+| 29 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001039866 | curadoria |
+| 30 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001000362 | curadoria |
+| 31 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001015591 | curadoria |
+| 32 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001000349 | curadoria |
+| 33 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001012022 | curadoria |
+| 34 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001012273 | curadoria |
+| 35 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001012274 | curadoria |
+| 36 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001221177 | curadoria |
+| 37 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001093705 | curadoria |
+| 38 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001015596 | curadoria |
+| 39 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001015602 | curadoria |
+| 40 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4000779188 | curadoria |
+| 41 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001844480 | curadoria |
+| 42 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4000897888 | curadoria |
+| 43 | [[P1 - Administração Geral#- Administrador e Administração]] | #4000871615 | curadoria |
+| 44 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4000919798 | curadoria |
+| 45 | [[P1 - Administração Geral#- Administrador e Administração]] | #4001844484 | curadoria |
+| 46 | [[P1 - Administração Geral#- Processo organizacional e função administrativa]] | #4001844488 | curadoria |
+| 47 | [[P1 - Administração Geral#- Administrador e Administração]] | #4000909871 | curadoria |
+| 48 | [[P1 - Administração Geral#- Administrador e Administração]] | #4000779187 | curadoria |

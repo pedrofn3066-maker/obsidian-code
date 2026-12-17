@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-17
 idCaderno: 983659398
 caderno: "Estratégia RFB · 14. Objetivos, características, desa"
 materia: Administração Geral
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Administração Geral/Estratégia RFB - 14. Objetiv
 
 Questões FGV do PDF do curso (`inbox/RFB/Administracao-Geral/md/14. Objetivos, características, desa.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 16. No mapa de headings: 0.
+Questões: 16. No mapa de headings: 14.
 
-## (sem heading) (16)
+## Processos (subsistemas) de gestão de pessoas (7)
 
 ### Q1 · #4000496365 · FGV Agente Público (TCE BA) 2013 · sem resposta
 
@@ -48,7 +48,6 @@ Gabarito: **C**
 > sua vez, faz parte do processo de Monitorar Pessoas.
 > O gabarito é a letra C.
 > Processos de Gestão de Pessoas (outra visão de Chiavenato)
-> 14. Objetivos, características, desafios, políticas
 >
 > Em outra obra, Chiavenato explica que o a Administração de Recursos Humanos / Gestão de
 > Pessoas é composta por 05 processos (05 subsistemas):25
@@ -100,99 +99,6 @@ Gabarito: **D**
 > Portanto, a única assertiva que não traz um dos subsistemas é a letra D (alocação).
 > O gabarito é a letra D.
 
-### Q3 · #1772817335 · FGV Gestão de Pessoas II (CM Salvador/BA) 2017 · sem resposta
-
-*Câmara Municipal de Salvador (BA)* · p. 50
-
-Uma empresa pública que opera em ambiente estável adota estratégia conservadora e defensiva. Nesse contexto, a estratégia
-de recursos humanos relativa às recompensas deve estar voltada para:
-
-- **A)** salário variável e benefícios flexíveis;
-- **B)** salário baseado em desempenho e benefícios flexíveis;
-- **C)** salário fixo e decisões centralizadas sobre os salários; ✅
-- **D)** salário fixo e decisões descentralizadas sobre os salários;
-- **E)** salário baseado em desempenho e decisões descentralizadas sobre os salários.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> As organizações com estratégia conservadora e defensiva adotam salário fixo e decisões centralizadas sobre salário.
-> O gabarito é a letra C.
-
-### Q4 · #4001111561 · FGV Analista Censitário - Recursos Humanos (IBGE) 2017 · sem resposta
-
-*Instituto Brasileiro de Geografia e Estatística* · p. 73
-
-A avaliação da função de gestão de pessoas é conhecida como auditoria de RH. Nela é feita uma revisão sistemática e
-formal para avaliação de resultados frente a parâmetros e indicadores diversos, tanto de processos isolados quanto da função
-como um todo.
-Um indicador relativo ao desempenho de processos de gestão de pessoas é:
-
-- **A)** custo de T&D por empregado;
-- **B)** idade média da força de trabalho;
-- **C)** custo médio por acidente;
-- **D)** salário médio por funcionário;
-- **E)** tempo médio de preenchimento de vagas. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Comentários:
-> A única alternativa que trouxe um indicador utilizado na avaliação da função de gestão de pessoas (auditoria de
-> recursos humanos) é a letra E (tempo médio de preenchimento de vagas).
-> O gabarito é a letra E.
-> 14.15 Resumo Estratégico
-> Resumo Estratégico
-> O que é Gestão de Pessoas?
-> Gestão de Pessoas é um conjunto de políticas e práticas, que busca conciliar as expectativas
-> entre a organização e as pessoas, bem como orientar o comportamento dos indivíduos, com o
-> objetivo de que as pessoas colaborem de maneira eficaz com a organização, para gerar
-> vantagens competitivas, no intuito que os objetivos organizacionais e individuais sejam
-> alcançados.
-> Evolução Histórica da Gestão de Pessoas
-> 14. Objetivos, características, desafios, políticas
->
-> Chiavenato traz algumas informações de cada uma dessas três eras:70
-> 14. Objetivos, características, desafios, políticas
->
-> 14. Objetivos, características, desafios, políticas
->
-> Administração de Recursos Humanos (ARH) x Gestão de Pessoas
-> (GP)
-> 14. Objetivos, características, desafios, políticas
->
-> Modelos de Gestão de Pessoas
-> Processos de Gestão de Pessoas
-> 14. Objetivos, características, desafios, políticas
->
-> 14. Objetivos, características, desafios, políticas
->
-> “Gerir pessoas é uma responsabilidade de linha e uma função de staff.”71
-> Responsabilidade de Linha x Função de Staff
-> 14. Objetivos, características, desafios, políticas
->
-> Em outras palavras, atualmente, grande parte da responsabilidade relacionada à gestão de
-> pessoas é do Gestor de Linha (Chefe “imediato” que exerce a Responsabilidade/Autoridade
-> de Linha). O órgão de Gestão de Pessoas (Função de Staff), por sua vez, funciona como uma
-> espécie de “assessoria interna”, de natureza “normativa”, que tem por objetivo manter uma
-> relativa “uniformidade” e “consistência” nas relações entre os gerentes de linha e os
-> subordinados.
-> Ou seja, a tendência é a descentralização das atividades de Gestão de Pessoas.
-> Vejamos72:
-> Objetivos da Gestão de Pessoas
-> 14. Objetivos, características, desafios, políticas
->
-> A Gestão de Pessoas sofreu grandes alterações e evoluções ao longo do tempo.
-> Todas essas mudanças trouxeram novos desafios aos profissionais de Gestão de Pessoas.
-> Agora, esses profissionais devem realizar, além de funções operacionais, papéis estratégicos
-> na organização. Ou seja, os papéis assumidos pelos profissionais de Gestão de Pessoas agora
-> são mais múltiplos e complexos.
-> Desafios da Gestão de Pessoas
-> 14. Objetivos, características, desafios, políticas
->
-> Vejamos73:
-> […]
-
 ### Q5 · #4002418932 · FGV Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa - Assistente Administrativo (AMAZUL) 2026 · sem resposta
 
 *Amazônia Azul Tecnologias de Defesa S.A.* · p. 92
@@ -200,7 +106,6 @@ Gabarito: **E**
 Texto de apoio 
 A implementação das políticas na gestão de pessoas serve como parâmetros de ações que ajustam as decisões e
 comportamentos da organização e das pessoas, agregando seus subsistemas.
-14. Objetivos, características, desafios, políticas
 
 Enunciado
 Assinale a opção que diz respeito à política de manter pessoas nas organizações.
@@ -219,36 +124,6 @@ Gabarito: **E**
 > qualidade de vida e manutenção de relações sindicais.
 > O gabarito é a letra E.
 
-### Q6 · #4002418931 · FGV Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa - Assistente Administrativo (AMAZUL) 2026 · sem resposta
-
-*Amazônia Azul Tecnologias de Defesa S.A.* · p. 93
-
-Texto de apoio 
-De acordo com Chiavenato, a partir da década de 1990 a gestão de pessoas teve seu relacionamento ligado à era da
-informação, onde uma das características socioeconômicas mais importante foi o conhecimento.
-Enunciado
-Nesse cenário, assinale a opção que descreve uma atuação da gestão de pessoas dessa época.
-14. Objetivos, características, desafios, políticas
-
-- **A)** Ambiente organizacional baseados nos valores.
-- **B)** Relação voltada entre indústria e os sindicatos.
-- **C)** Força de trabalho atuantes na produção.
-- **D)** Rotinas operacionais predominantes.
-- **E)** Terceirização das tarefas operacionais. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Na Era da Informação (após 1990) surgiram as equipes de Gestão de Pessoas. As pessoas passam a ser consideradas
-> agentes ativos e inteligentes que ajudam a organização a administrar os demais recursos organizacionais. Além disso,
-> as pessoas são vistas como “talentos” que fornecem competências fundamentais para o sucesso organizacional.
-> As pessoas, agora, são consideradas “parceiras” (colaboradoras) da organização. São consideradas “patrimônio
-> intelectual” da organização.
-> As práticas de Recursos Humanos passam a ser descentralizadas e desempenhadas pelos gestores de linha (os quais
-> passam a ser “gestores de pessoas”). Já as tarefas e atividades operacionais e “burocráticas” (tarefas não essenciais)
-> são transferidas para terceiros, ou seja, são “terceirizadas” (processo denominado outsourcing).
-> O gabarito é a letra E.
-
 ### Q7 · #4002273877 · FGV Analista de Procuradoria - Administrativa (PGM Rio de Janeiro/RJ) 2025 · sem resposta
 
 *Procuradoria Geral do Município do Rio de Janeiro (RJ)* · p. 94
@@ -261,7 +136,6 @@ psicológicas favoráveis ao bem-estar dos colaboradores.
 3. Tatiana atua no abastecimento do sistema de informações gerenciais de sua organização, fornecendo dados que servem de
 suporte às decisões estratégicas dos gestores.
 Com base nas informações apresentadas, associe corretamente cada situação ao respectivo processo de gestão de pessoas.
-14. Objetivos, características, desafios, políticas
 
 a. Agregar pessoas
 b. Recompensar pessoas
@@ -294,7 +168,6 @@ Gabarito: **B**
 > consonância.
 > Manter pessoas: utilizados para criar condições ambientais e psicológicas satisfatórias para as atividades das
 > pessoas. Incluem administração da cultura organizacional, clima, disciplina, higiene, segurança e qualidade de vida e
-> 14. Objetivos, características, desafios, políticas
 >
 > manutenção de relações sindicais.
 > Monitorar pessoas (Controle): utilizados para acompanhar e controlar as atividades das pessoas e verificar resultados.
@@ -327,7 +200,6 @@ Gabarito: **B**
 > das pessoas e avaliação do desempenho.
 > Recompensar pessoas: utilizados para incentivar as pessoas e satisfazer suas necessidades individuais mais elevadas.
 > Incluem recompensas, remuneração e benefícios, e serviços sociais.
-> 14. Objetivos, características, desafios, políticas
 >
 > Desenvolver pessoas: utilizados para capacitar e incrementar o desenvolvimento profissional e pessoal das pessoas.
 > Envolvem treinamento e desenvolvimento das pessoas, gestão do conhecimento e gestão de competências,
@@ -339,6 +211,124 @@ Gabarito: **B**
 > Monitorar pessoas (Controle): utilizados para acompanhar e controlar as atividades das pessoas e verificar resultados.
 > Incluem banco de dados e sistemas de informações gerenciais.
 > O gabarito é a letra B.
+
+### Q11 · #4001516037 · FGV Auditor de Controle Interno - Administração (Pref Belo Horizonte/MG) 2024 · sem resposta
+
+*Prefeitura de Belo Horizonte (MG)* · p. 100
+
+A gestão de pessoas é uma atividade multidisciplinar, responsável por buscar as melhores formas de tratamento do capital
+humano de uma organização, por meio da utilização de seis processos- chave.
+
+Com base nesses processos de gestão de pessoas, analise as afirmativas a seguir.
+
+I. Agregar pessoas compreende as atividades associadas à provisão de pessoas para a organização.
+
+II. Aplicar pessoas se relaciona com os programas de avaliação de desempenho da mão de obra.
+
+III. Recompensar pessoas se relaciona com a criação de condições ambientais e psicológicas para a os funcionários.
+
+IV. Desenvolver pessoas abrange o acompanhamento e o controle das atividades realizadas pelo pessoal.
+
+V. Manter pessoas está relacionado com a oferta de benefícios para incentivar e satisfazer as necessidades dos colaboradores.
+
+VI. Monitorar pessoas envolve as atividades referentes à gestão do conhecimento organizacional.
+
+Está correto o que se afirma em
+
+- **A)** I e II, apenas. ✅
+- **B)** III e IV, apenas.
+- **C)** V e VI, apenas.
+- **D)** II e IV, apenas.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> De acordo com o autor, os 06 processos básicos da Gestão de Pessoas são os seguintes:81
+> Agregar pessoas (Provisão / Suprimento): utilizados para incluir novas pessoas na empresa. Podem ser denominados
+> processos de provisão ou de suprimento de pessoas. Incluem recrutamento e seleção de pessoas.
+> Aplicar pessoas: utilizados para desenhar as atividades que as pessoas realizarão na empresa, orientar e acompanhar
+> seu desempenho. Incluem desenho organizacional e desenho de cargos, análise e descrição de cargos, orientação das
+> pessoas e avaliação do desempenho.
+> Recompensar pessoas: utilizados para incentivar as pessoas e satisfazer suas necessidades individuais mais elevadas.
+> Incluem recompensas, remuneração e benefícios, e serviços sociais.
+> Desenvolver pessoas: utilizados para capacitar e incrementar o desenvolvimento profissional e pessoal das pessoas.
+> Envolvem treinamento e desenvolvimento das pessoas, gestão do conhecimento e gestão de competências,
+> aprendizagem corporativa, programas de mudanças e desenvolvimento de carreiras e programas de comunicações e
+> consonância.
+> Manter pessoas: utilizados para criar condições ambientais e psicológicas satisfatórias para as atividades das pessoas.
+> Incluem administração da cultura organizacional, clima, disciplina, higiene, segurança e qualidade de vida e
+> manutenção de relações sindicais.
+> Monitorar pessoas (Controle): utilizados para acompanhar e controlar as atividades das pessoas e verificar resultados.
+> Incluem banco de dados e sistemas de informações gerenciais.
+> Vejamos:
+> A primeira assertiva está correta. De fato, provisão está relacionada ao processo de agregar pessoas.
+> A segunda assertiva está correta. De fato, avaliação de desempenho está relacionada ao processo de aplicar pessoas.
+> A terceira assertiva está errada. Nada disso. A assertiva trouxe um conceito relacionado ao processo de manter
+> pessoas.
+> A quarta assertiva está errada. Nada disso. A assertiva trouxe um conceito relacionado ao processo de monitorar
+> pessoas.
+> A quinta assertiva está errada. Nada disso. A assertiva trouxe um conceito relacionado ao processo de recompensar
+> pessoas.
+> A sexta assertiva está errada. Nada disso. A assertiva trouxe um conceito relacionado ao processo de desenvolver
+> pessoas.
+>
+> O gabarito é a letra A.
+
+### Q13 · #4001581893 · FGV Analista de Gestão de Pessoas (CM Fortaleza/CE) 2024 · sem resposta
+
+*Câmara Municipal de Fortaleza (CE)* · p. 102
+
+Os processos de gestão de pessoas, de acordo com a literatura especializada, podem ser agrupados em seis categorias, sendo
+o processo de “aplicar pessoas” relacionado às ações de
+
+- **A)** recrutamento.
+- **B)** avaliação de desempenho. ✅
+- **C)** acompanhamento das atividades.
+- **D)** remuneração.
+- **E)** seleção.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> De acordo com o autor, os 06 processos básicos da Gestão de Pessoas são os seguintes:82
+> Agregar pessoas (Provisão / Suprimento): utilizados para incluir novas pessoas na empresa. Podem ser denominados
+> processos de provisão ou de suprimento de pessoas. Incluem recrutamento e seleção de pessoas.
+> Aplicar pessoas: utilizados para desenhar as atividades que as pessoas realizarão na empresa, orientar e acompanhar
+> seu desempenho. Incluem desenho organizacional e desenho de cargos, análise e descrição de cargos, orientação das
+> pessoas e avaliação do desempenho.
+> Recompensar pessoas: utilizados para incentivar as pessoas e satisfazer suas necessidades individuais mais elevadas.
+> Incluem recompensas, remuneração e benefícios, e serviços sociais.
+> Desenvolver pessoas: utilizados para capacitar e incrementar o desenvolvimento profissional e pessoal das pessoas.
+> Envolvem treinamento e desenvolvimento das pessoas, gestão do conhecimento e gestão de competências,
+> aprendizagem corporativa, programas de mudanças e desenvolvimento de carreiras e programas de comunicações e
+> consonância.
+> Manter pessoas: utilizados para criar condições ambientais e psicológicas satisfatórias para as atividades das pessoas.
+> Incluem administração da cultura organizacional, clima, disciplina, higiene, segurança e qualidade de vida e
+> manutenção de relações sindicais.
+> Monitorar pessoas (Controle): utilizados para acompanhar e controlar as atividades das pessoas e verificar resultados.
+> Incluem banco de dados e sistemas de informações gerenciais.
+> O gabarito é a letra B.
+
+## Estratégia e planejamento estratégico de gestão de pessoas (4)
+
+### Q3 · #1772817335 · FGV Gestão de Pessoas II (CM Salvador/BA) 2017 · sem resposta
+
+*Câmara Municipal de Salvador (BA)* · p. 50
+
+Uma empresa pública que opera em ambiente estável adota estratégia conservadora e defensiva. Nesse contexto, a estratégia
+de recursos humanos relativa às recompensas deve estar voltada para:
+
+- **A)** salário variável e benefícios flexíveis;
+- **B)** salário baseado em desempenho e benefícios flexíveis;
+- **C)** salário fixo e decisões centralizadas sobre os salários; ✅
+- **D)** salário fixo e decisões descentralizadas sobre os salários;
+- **E)** salário baseado em desempenho e decisões descentralizadas sobre os salários.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> As organizações com estratégia conservadora e defensiva adotam salário fixo e decisões centralizadas sobre salário.
+> O gabarito é a letra C.
 
 ### Q9 · #4001583206 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Administração (TJ AP) 2024 · sem resposta
 
@@ -359,7 +349,6 @@ Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Vejamos:80
-> 14. Objetivos, características, desafios, políticas
 >
 > Área Estratégia de
 > Gestão de Pessoas
@@ -445,124 +434,10 @@ Gabarito: **C**
 > -Treinamento externo e interno
 > -Treinamento genérico para flexibilidade
 > -Construir habilidades
-> 14. Objetivos, características, desafios, políticas
 >
 > Portanto, a única alternativa que traz um aspecto relacionado à estratégia prospectiva e ofensiva é a letra C (classes
 > amplas de cargos e admissão com ênfase na adaptação da pessoa à cultura organizacional).
 > O gabarito é a letra C.
-
-### Q10 · #4001583211 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Administração (TJ AP) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado do Amapá* · p. 99
-
-A gestão de pessoas é influenciada por fatores do contexto externo que têm impacto na orientação de suas políticas e
-práticas. Um dos fatores externos que afetam as práticas de gestão de pessoas é o mercado de trabalho.
-Em um mercado de trabalho com escassez de oportunidades de emprego, um dos impactos comumente observados nas
-práticas de gestão de pessoas nas empresas é:
-
-- **A)** forte investimento em recrutamento;
-- **B)** ênfase no recrutamento interno;
-- **C)** aumento nos investimentos em benefícios sociais para os empregados;
-- **D)** adoção de critérios de seleção mais rígidos e rigorosos; ✅
-- **E)** forte investimento em treinamento, especialmente para os níveis iniciais dos cargos.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> O enunciado destaca que o mercado de trabalho está com escassez de oportunidades de emprego. Ou seja, existem
-> poucas “vagas” de trabalho, o que tende a gerar uma grande quantidade de candidatos interessados para essas vagas.
-> A letra A está incorreta.
-> errada. Nada disso. Nesse caso, não é necessário investir muito em recrutamento, uma vez que os candidatos já estão
-> à procura das vagas, que são escassas. Geralmente, fortes investimentos ocorrem quando “faltam candidatos”.
-> A letra B está incorreta.
-> errada. Nada disso. No caso, se existem muitas pessoas interessadas em poucas vagas, a tendencia é dar ênfase no
-> recrutamento externo, para ampliar as buscas do melhor candidato.
-> A letra C está incorreta.
-> Recompensas
-> -Salário fixo
-> -Salário baseado no cargo
-> -Salário baseado na antiguidade
-> -Decisões centralizadas sobre salário
-> -Salário variável
-> -Salário baseado no indivíduo
-> -Salário baseado no desempenho
-> -Decisões descentralizadas sobre salário
-> 14. Objetivos, características, desafios, políticas
->
-> errada. Nada disso. Se existem poucas vagas no mercado, as pessoas tendem a querer se manter em seus empregos
-> atuais, mesmo que esses empregos não ofereçam benefícios. Aumento de benefícios ocorre quando há grande
-> concorrência para atrair talentos (ou seja, muitas vagas e poucos candidatos).
-> A letra D está correta.
-> correta. De fato, se existem poucas vagas (e muitos interessados) os critérios de seleção tendem a ser mais rígidos e
-> rigorosos, em busca dos candidatos mais capacitados.
-> O gabarito é a letra D.
-> A letra E está incorreta.
-> errada. Nada disso. Nesse caso, como existem muitos candidatos interessados, é mais fácil de encontrar um candidato
-> que já esteja “pronto” para a vaga (ou seja, já esteja treinado e capacitado). Então, a tendencia é não realizar fortes
-> investimentos em treinamento para níveis iniciais.
-
-### Q11 · #4001516037 · FGV Auditor de Controle Interno - Administração (Pref Belo Horizonte/MG) 2024 · sem resposta
-
-*Prefeitura de Belo Horizonte (MG)* · p. 100
-
-A gestão de pessoas é uma atividade multidisciplinar, responsável por buscar as melhores formas de tratamento do capital
-humano de uma organização, por meio da utilização de seis processos- chave.
-
-Com base nesses processos de gestão de pessoas, analise as afirmativas a seguir.
-
-I. Agregar pessoas compreende as atividades associadas à provisão de pessoas para a organização.
-
-II. Aplicar pessoas se relaciona com os programas de avaliação de desempenho da mão de obra.
-
-III. Recompensar pessoas se relaciona com a criação de condições ambientais e psicológicas para a os funcionários.
-
-IV. Desenvolver pessoas abrange o acompanhamento e o controle das atividades realizadas pelo pessoal.
-
-V. Manter pessoas está relacionado com a oferta de benefícios para incentivar e satisfazer as necessidades dos colaboradores.
-
-VI. Monitorar pessoas envolve as atividades referentes à gestão do conhecimento organizacional.
-
-Está correto o que se afirma em
-
-- **A)** I e II, apenas. 14. Objetivos, características, desafios, políticas ✅
-- **B)** III e IV, apenas.
-- **C)** V e VI, apenas.
-- **D)** II e IV, apenas.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> De acordo com o autor, os 06 processos básicos da Gestão de Pessoas são os seguintes:81
-> Agregar pessoas (Provisão / Suprimento): utilizados para incluir novas pessoas na empresa. Podem ser denominados
-> processos de provisão ou de suprimento de pessoas. Incluem recrutamento e seleção de pessoas.
-> Aplicar pessoas: utilizados para desenhar as atividades que as pessoas realizarão na empresa, orientar e acompanhar
-> seu desempenho. Incluem desenho organizacional e desenho de cargos, análise e descrição de cargos, orientação das
-> pessoas e avaliação do desempenho.
-> Recompensar pessoas: utilizados para incentivar as pessoas e satisfazer suas necessidades individuais mais elevadas.
-> Incluem recompensas, remuneração e benefícios, e serviços sociais.
-> Desenvolver pessoas: utilizados para capacitar e incrementar o desenvolvimento profissional e pessoal das pessoas.
-> Envolvem treinamento e desenvolvimento das pessoas, gestão do conhecimento e gestão de competências,
-> aprendizagem corporativa, programas de mudanças e desenvolvimento de carreiras e programas de comunicações e
-> consonância.
-> Manter pessoas: utilizados para criar condições ambientais e psicológicas satisfatórias para as atividades das pessoas.
-> Incluem administração da cultura organizacional, clima, disciplina, higiene, segurança e qualidade de vida e
-> manutenção de relações sindicais.
-> Monitorar pessoas (Controle): utilizados para acompanhar e controlar as atividades das pessoas e verificar resultados.
-> Incluem banco de dados e sistemas de informações gerenciais.
-> Vejamos:
-> A primeira assertiva está correta. De fato, provisão está relacionada ao processo de agregar pessoas.
-> A segunda assertiva está correta. De fato, avaliação de desempenho está relacionada ao processo de aplicar pessoas.
-> A terceira assertiva está errada. Nada disso. A assertiva trouxe um conceito relacionado ao processo de manter
-> pessoas.
-> A quarta assertiva está errada. Nada disso. A assertiva trouxe um conceito relacionado ao processo de monitorar
-> pessoas.
-> A quinta assertiva está errada. Nada disso. A assertiva trouxe um conceito relacionado ao processo de recompensar
-> pessoas.
-> A sexta assertiva está errada. Nada disso. A assertiva trouxe um conceito relacionado ao processo de desenvolver
-> pessoas.
-> 14. Objetivos, características, desafios, políticas
->
-> O gabarito é a letra A.
 
 ### Q12 · #4001597194 · FGV Analista Legislativo - Administração (AL TO) 2024 · sem resposta
 
@@ -594,104 +469,6 @@ Gabarito: **B**
 > contexto). Em outras palavras, busca-se “prever” (no curto prazo) quais serão as necessidades de pessoal.
 > O gabarito é a letra B.
 
-### Q13 · #4001581893 · FGV Analista de Gestão de Pessoas (CM Fortaleza/CE) 2024 · sem resposta
-
-*Câmara Municipal de Fortaleza (CE)* · p. 102
-
-Os processos de gestão de pessoas, de acordo com a literatura especializada, podem ser agrupados em seis categorias, sendo
-o processo de “aplicar pessoas” relacionado às ações de
-
-- **A)** recrutamento.
-- **B)** avaliação de desempenho. ✅
-- **C)** acompanhamento das atividades.
-- **D)** remuneração.
-- **E)** seleção. 14. Objetivos, características, desafios, políticas
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> De acordo com o autor, os 06 processos básicos da Gestão de Pessoas são os seguintes:82
-> Agregar pessoas (Provisão / Suprimento): utilizados para incluir novas pessoas na empresa. Podem ser denominados
-> processos de provisão ou de suprimento de pessoas. Incluem recrutamento e seleção de pessoas.
-> Aplicar pessoas: utilizados para desenhar as atividades que as pessoas realizarão na empresa, orientar e acompanhar
-> seu desempenho. Incluem desenho organizacional e desenho de cargos, análise e descrição de cargos, orientação das
-> pessoas e avaliação do desempenho.
-> Recompensar pessoas: utilizados para incentivar as pessoas e satisfazer suas necessidades individuais mais elevadas.
-> Incluem recompensas, remuneração e benefícios, e serviços sociais.
-> Desenvolver pessoas: utilizados para capacitar e incrementar o desenvolvimento profissional e pessoal das pessoas.
-> Envolvem treinamento e desenvolvimento das pessoas, gestão do conhecimento e gestão de competências,
-> aprendizagem corporativa, programas de mudanças e desenvolvimento de carreiras e programas de comunicações e
-> consonância.
-> Manter pessoas: utilizados para criar condições ambientais e psicológicas satisfatórias para as atividades das pessoas.
-> Incluem administração da cultura organizacional, clima, disciplina, higiene, segurança e qualidade de vida e
-> manutenção de relações sindicais.
-> Monitorar pessoas (Controle): utilizados para acompanhar e controlar as atividades das pessoas e verificar resultados.
-> Incluem banco de dados e sistemas de informações gerenciais.
-> O gabarito é a letra B.
-
-### Q14 · #4001850147 · FGV Analista Judiciário - Apoio à Gestão (TJ RR) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Roraima* · p. 103
-
-O engajamento de talentos é essencial para criar um ambiente de trabalho motivador e produtivo, onde os colaboradores se
-sentem valorizados e alinhados com os objetivos da organização. Esse ecossistema envolve integrar cultura organizacional,
-liderança, comunicação e reconhecimento para maximizar a motivação e participação.
-
-Uma condição essencial para as organizações engajarem talentos é
-
-- **A)** desestimular oportunidades de crescimento e desenvolvimento.
-- **B)** promover um ambiente de trabalho tóxico.
-- **C)** criar recompensas inadequadas.
-- **D)** proporcionar um desalinhamento entre valores e cultura.
-- **E)** oferecer um trabalho que tenha sentido e significado para a pessoa. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Nesta questão devemos interpretar as situações das alternativas.
-> Nesse sentido, a única alternativa que trouxe uma situação capaz de engajar talentos (ou seja, fazer com os que
-> pessoas se sintam motivados, envolvidos, comprometidos e valorizados) foi a letra E (oferecer trabalhos que tenham
-> um sentido e significado para as pessoas).
-> Todas as demais alternativas trouxeram situações que desengajam, desmotivam e afastam os talentos.
-> O gabarito é a letra E.
-
-### Q15 · #4001221207 · FGV Auditor de Controle Externo - Especialidade Administração (TCE TO) 2022 · sem resposta
-
-*Tribunal de Contas do Estado do Tocantins* · p. 104
-
-Para criar valor e gerar resultados em um contexto dinâmico, a área de RH precisa desempenhar múltiplos papéis. Esses
-papéis derivam dos diferentes focos de atenção que a área e seus profissionais precisam desenvolver, no que se refere à
-dimensão do horizonte de tempo (curto/longo prazos) e à dimensão dos processos/pessoas. Assim, desenham-se quatro
-diferentes papéis do RH, como proposto inicialmente por Dave Ulrich: administração da infraestrutura da empresa,
-administração da contribuição dos funcionários, administração da transformação e da mudança e administração das
-estratégias de recursos humanos.
-
-Sobre o papel de administração da infraestrutura da empresa (também chamado especialista administrativo), é correto
-afirmar que:
-
-- **A)** tem como contribuição a criação de uma organização renovada;
-- **B)** tem como atribuição principal o alinhamento das estratégias de RH à estratégia global da organização;
-- **C)** tem como contribuição o aumento do comprometimento e da capacitação dos funcionários;
-- **D)** combina o foco nos processos com a dimensão de longo prazo;
-- **E)** combina o foco nos processos com a dimensão de curto prazo. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Ulrich destaca que, para conseguir enfrentar os desafios, as “unidades de gestão de pessoas” ou os “profissionais de
-> recursos humanos” (também chamados de “parceiros empresariais”) assumem 04 papéis:
-> Parceiro Estratégico: papel relacionado à administração e alinhamento das estratégias de RH com as estratégias de
-> negócios da organização.
-> Especialista Administrativo: papel relacionado ao dia a dia da empresa (curto prazo) e os processos administrativos de
-> RH (foco nos processos). Envolve funções como: recrutamento e seleção, treinamento e desenvolvimento, avaliações,
-> premiações, promoções, etc.
-> Agente de Mudanças: papel relacionado ao gerenciamento da transformação e da mudança na organização.
-> 14. Objetivos, características, desafios, políticas
->
-> Defensor dos Funcionários (Intérprete das Necessidades dos Funcionários): papel relacionado ao gerenciamento da
-> contribuição dos funcionários.
-> O gabarito é a letra E.
-
 ### Q16 · #4000762324 · FGV Analista Especializado - Analista de Recursos Humanos (IMBEL) 2021 · sem resposta
 
 *Indústria de Material Bélico do Brasil* · p. 105
@@ -711,7 +488,6 @@ Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Vejamos:83
-> 14. Objetivos, características, desafios, políticas
 >
 > Área Estratégia de
 > Gestão de Pessoas
@@ -802,7 +578,6 @@ Gabarito: **A**
 > -Treinamento externo e interno
 > -Treinamento genérico para flexibilidade
 > -Construir habilidades
-> 14. Objetivos, características, desafios, políticas
 >
 > Portanto, a única alternativa que elencou, corretamente, medidas relacionadas à Estratégia Conservadora e Defensiva,
 > foi a letra A.
@@ -834,7 +609,232 @@ Gabarito: **A**
 > ¹ CHIAVENATO, Idalberto.
 > ¹ CHIAVENATO, Idalberto.
 > ² VILAS BOAS, Ana Alice. ANDRADE, Rui Otávio Bernardes. Gestão estratégica de
+> pessoas. Rio de Janeiro, Elsevier: 2009.
+> Recompensas
+> -Salário fixo
+> -Salário baseado no cargo
 > […]
+
+## Pessoal terceirizado e auditoria de RH (1)
+
+### Q4 · #4001111561 · FGV Analista Censitário - Recursos Humanos (IBGE) 2017 · sem resposta
+
+*Instituto Brasileiro de Geografia e Estatística* · p. 73
+
+A avaliação da função de gestão de pessoas é conhecida como auditoria de RH. Nela é feita uma revisão sistemática e
+formal para avaliação de resultados frente a parâmetros e indicadores diversos, tanto de processos isolados quanto da função
+como um todo.
+Um indicador relativo ao desempenho de processos de gestão de pessoas é:
+
+- **A)** custo de T&D por empregado;
+- **B)** idade média da força de trabalho;
+- **C)** custo médio por acidente;
+- **D)** salário médio por funcionário;
+- **E)** tempo médio de preenchimento de vagas. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Comentários:
+> A única alternativa que trouxe um indicador utilizado na avaliação da função de gestão de pessoas (auditoria de
+> recursos humanos) é a letra E (tempo médio de preenchimento de vagas).
+> O gabarito é a letra E.
+> 14.15 Resumo Estratégico
+> Resumo Estratégico
+> O que é Gestão de Pessoas?
+> Gestão de Pessoas é um conjunto de políticas e práticas, que busca conciliar as expectativas
+> entre a organização e as pessoas, bem como orientar o comportamento dos indivíduos, com o
+> objetivo de que as pessoas colaborem de maneira eficaz com a organização, para gerar
+> vantagens competitivas, no intuito que os objetivos organizacionais e individuais sejam
+> alcançados.
+> Evolução Histórica da Gestão de Pessoas
+>
+> Chiavenato traz algumas informações de cada uma dessas três eras:70
+>
+>
+> Administração de Recursos Humanos (ARH) x Gestão de Pessoas
+> (GP)
+>
+> Modelos de Gestão de Pessoas
+> Processos de Gestão de Pessoas
+>
+>
+> “Gerir pessoas é uma responsabilidade de linha e uma função de staff.”71
+> Responsabilidade de Linha x Função de Staff
+>
+> Em outras palavras, atualmente, grande parte da responsabilidade relacionada à gestão de
+> pessoas é do Gestor de Linha (Chefe “imediato” que exerce a Responsabilidade/Autoridade
+> de Linha). O órgão de Gestão de Pessoas (Função de Staff), por sua vez, funciona como uma
+> espécie de “assessoria interna”, de natureza “normativa”, que tem por objetivo manter uma
+> relativa “uniformidade” e “consistência” nas relações entre os gerentes de linha e os
+> subordinados.
+> Ou seja, a tendência é a descentralização das atividades de Gestão de Pessoas.
+> Vejamos72:
+> Objetivos da Gestão de Pessoas
+>
+> A Gestão de Pessoas sofreu grandes alterações e evoluções ao longo do tempo.
+> Todas essas mudanças trouxeram novos desafios aos profissionais de Gestão de Pessoas.
+> Agora, esses profissionais devem realizar, além de funções operacionais, papéis estratégicos
+> na organização. Ou seja, os papéis assumidos pelos profissionais de Gestão de Pessoas agora
+> são mais múltiplos e complexos.
+> Desafios da Gestão de Pessoas
+>
+> Vejamos73:
+> Atuação da Gestão de Pessoas nos Níveis Organizacionais
+> Planejamento, Estratégias e Políticas de Gestão de Pessoas
+>
+> Papéis do Profissional / Unidade de Recursos Humanos
+> Políticas de Recursos Humanos
+> As Políticas de Recursos Humanos são “regras”, princípios e diretrizes que têm por objetivo
+> orientar as ações e as decisões dos funcionários, evitando que eles tomem atitudes e decisões
+> “indesejadas”.
+> […]
+
+## Evolução histórica da gestão de pessoas (1)
+
+### Q6 · #4002418931 · FGV Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa - Assistente Administrativo (AMAZUL) 2026 · sem resposta
+
+*Amazônia Azul Tecnologias de Defesa S.A.* · p. 93
+
+Texto de apoio 
+De acordo com Chiavenato, a partir da década de 1990 a gestão de pessoas teve seu relacionamento ligado à era da
+informação, onde uma das características socioeconômicas mais importante foi o conhecimento.
+Enunciado
+Nesse cenário, assinale a opção que descreve uma atuação da gestão de pessoas dessa época.
+
+- **A)** Ambiente organizacional baseados nos valores.
+- **B)** Relação voltada entre indústria e os sindicatos.
+- **C)** Força de trabalho atuantes na produção.
+- **D)** Rotinas operacionais predominantes.
+- **E)** Terceirização das tarefas operacionais. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na Era da Informação (após 1990) surgiram as equipes de Gestão de Pessoas. As pessoas passam a ser consideradas
+> agentes ativos e inteligentes que ajudam a organização a administrar os demais recursos organizacionais. Além disso,
+> as pessoas são vistas como “talentos” que fornecem competências fundamentais para o sucesso organizacional.
+> As pessoas, agora, são consideradas “parceiras” (colaboradoras) da organização. São consideradas “patrimônio
+> intelectual” da organização.
+> As práticas de Recursos Humanos passam a ser descentralizadas e desempenhadas pelos gestores de linha (os quais
+> passam a ser “gestores de pessoas”). Já as tarefas e atividades operacionais e “burocráticas” (tarefas não essenciais)
+> são transferidas para terceiros, ou seja, são “terceirizadas” (processo denominado outsourcing).
+> O gabarito é a letra E.
+
+## (sem heading) (2)
+
+### Q10 · #4001583211 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Administração (TJ AP) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado do Amapá* · p. 99
+
+A gestão de pessoas é influenciada por fatores do contexto externo que têm impacto na orientação de suas políticas e
+práticas. Um dos fatores externos que afetam as práticas de gestão de pessoas é o mercado de trabalho.
+Em um mercado de trabalho com escassez de oportunidades de emprego, um dos impactos comumente observados nas
+práticas de gestão de pessoas nas empresas é:
+
+- **A)** forte investimento em recrutamento;
+- **B)** ênfase no recrutamento interno;
+- **C)** aumento nos investimentos em benefícios sociais para os empregados;
+- **D)** adoção de critérios de seleção mais rígidos e rigorosos; ✅
+- **E)** forte investimento em treinamento, especialmente para os níveis iniciais dos cargos.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> O enunciado destaca que o mercado de trabalho está com escassez de oportunidades de emprego. Ou seja, existem
+> poucas “vagas” de trabalho, o que tende a gerar uma grande quantidade de candidatos interessados para essas vagas.
+> A letra A está incorreta.
+> errada. Nada disso. Nesse caso, não é necessário investir muito em recrutamento, uma vez que os candidatos já estão
+> à procura das vagas, que são escassas. Geralmente, fortes investimentos ocorrem quando “faltam candidatos”.
+> A letra B está incorreta.
+> errada. Nada disso. No caso, se existem muitas pessoas interessadas em poucas vagas, a tendencia é dar ênfase no
+> recrutamento externo, para ampliar as buscas do melhor candidato.
+> A letra C está incorreta.
+> Recompensas
+> -Salário fixo
+> -Salário baseado no cargo
+> -Salário baseado na antiguidade
+> -Decisões centralizadas sobre salário
+> -Salário variável
+> -Salário baseado no indivíduo
+> -Salário baseado no desempenho
+> -Decisões descentralizadas sobre salário
+>
+> errada. Nada disso. Se existem poucas vagas no mercado, as pessoas tendem a querer se manter em seus empregos
+> atuais, mesmo que esses empregos não ofereçam benefícios. Aumento de benefícios ocorre quando há grande
+> concorrência para atrair talentos (ou seja, muitas vagas e poucos candidatos).
+> A letra D está correta.
+> correta. De fato, se existem poucas vagas (e muitos interessados) os critérios de seleção tendem a ser mais rígidos e
+> rigorosos, em busca dos candidatos mais capacitados.
+> O gabarito é a letra D.
+> A letra E está incorreta.
+> errada. Nada disso. Nesse caso, como existem muitos candidatos interessados, é mais fácil de encontrar um candidato
+> que já esteja “pronto” para a vaga (ou seja, já esteja treinado e capacitado). Então, a tendencia é não realizar fortes
+> investimentos em treinamento para níveis iniciais.
+
+### Q14 · #4001850147 · FGV Analista Judiciário - Apoio à Gestão (TJ RR) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Roraima* · p. 103
+
+O engajamento de talentos é essencial para criar um ambiente de trabalho motivador e produtivo, onde os colaboradores se
+sentem valorizados e alinhados com os objetivos da organização. Esse ecossistema envolve integrar cultura organizacional,
+liderança, comunicação e reconhecimento para maximizar a motivação e participação.
+
+Uma condição essencial para as organizações engajarem talentos é
+
+- **A)** desestimular oportunidades de crescimento e desenvolvimento.
+- **B)** promover um ambiente de trabalho tóxico.
+- **C)** criar recompensas inadequadas.
+- **D)** proporcionar um desalinhamento entre valores e cultura.
+- **E)** oferecer um trabalho que tenha sentido e significado para a pessoa. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Nesta questão devemos interpretar as situações das alternativas.
+> Nesse sentido, a única alternativa que trouxe uma situação capaz de engajar talentos (ou seja, fazer com os que
+> pessoas se sintam motivados, envolvidos, comprometidos e valorizados) foi a letra E (oferecer trabalhos que tenham
+> um sentido e significado para as pessoas).
+> Todas as demais alternativas trouxeram situações que desengajam, desmotivam e afastam os talentos.
+> O gabarito é a letra E.
+
+## Níveis de atuação, papéis de Ulrich e políticas de RH (1)
+
+### Q15 · #4001221207 · FGV Auditor de Controle Externo - Especialidade Administração (TCE TO) 2022 · sem resposta
+
+*Tribunal de Contas do Estado do Tocantins* · p. 104
+
+Para criar valor e gerar resultados em um contexto dinâmico, a área de RH precisa desempenhar múltiplos papéis. Esses
+papéis derivam dos diferentes focos de atenção que a área e seus profissionais precisam desenvolver, no que se refere à
+dimensão do horizonte de tempo (curto/longo prazos) e à dimensão dos processos/pessoas. Assim, desenham-se quatro
+diferentes papéis do RH, como proposto inicialmente por Dave Ulrich: administração da infraestrutura da empresa,
+administração da contribuição dos funcionários, administração da transformação e da mudança e administração das
+estratégias de recursos humanos.
+
+Sobre o papel de administração da infraestrutura da empresa (também chamado especialista administrativo), é correto
+afirmar que:
+
+- **A)** tem como contribuição a criação de uma organização renovada;
+- **B)** tem como atribuição principal o alinhamento das estratégias de RH à estratégia global da organização;
+- **C)** tem como contribuição o aumento do comprometimento e da capacitação dos funcionários;
+- **D)** combina o foco nos processos com a dimensão de longo prazo;
+- **E)** combina o foco nos processos com a dimensão de curto prazo. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Ulrich destaca que, para conseguir enfrentar os desafios, as “unidades de gestão de pessoas” ou os “profissionais de
+> recursos humanos” (também chamados de “parceiros empresariais”) assumem 04 papéis:
+> Parceiro Estratégico: papel relacionado à administração e alinhamento das estratégias de RH com as estratégias de
+> negócios da organização.
+> Especialista Administrativo: papel relacionado ao dia a dia da empresa (curto prazo) e os processos administrativos de
+> RH (foco nos processos). Envolve funções como: recrutamento e seleção, treinamento e desenvolvimento, avaliações,
+> premiações, promoções, etc.
+> Agente de Mudanças: papel relacionado ao gerenciamento da transformação e da mudança na organização.
+>
+> Defensor dos Funcionários (Intérprete das Necessidades dos Funcionários): papel relacionado ao gerenciamento da
+> contribuição dos funcionários.
+> O gabarito é a letra E.
 
 ## Mapa de headings
 
@@ -842,3 +842,17 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Administração Geral#Processos (subsistemas) de gestão de pessoas]] | #4000496365 | curadoria |
+| 2 | [[P1 - Administração Geral#Processos (subsistemas) de gestão de pessoas]] | #1672762681 | curadoria |
+| 3 | [[P1 - Administração Geral#Estratégia e planejamento estratégico de gestão de pessoas]] | #1772817335 | curadoria |
+| 4 | [[P1 - Administração Geral#Pessoal terceirizado e auditoria de RH]] | #4001111561 | curadoria |
+| 5 | [[P1 - Administração Geral#Processos (subsistemas) de gestão de pessoas]] | #4002418932 | curadoria |
+| 6 | [[P1 - Administração Geral#Evolução histórica da gestão de pessoas]] | #4002418931 | curadoria |
+| 7 | [[P1 - Administração Geral#Processos (subsistemas) de gestão de pessoas]] | #4002273877 | curadoria |
+| 8 | [[P1 - Administração Geral#Processos (subsistemas) de gestão de pessoas]] | #4002154452 | curadoria |
+| 9 | [[P1 - Administração Geral#Estratégia e planejamento estratégico de gestão de pessoas]] | #4001583206 | curadoria |
+| 11 | [[P1 - Administração Geral#Processos (subsistemas) de gestão de pessoas]] | #4001516037 | curadoria |
+| 12 | [[P1 - Administração Geral#Estratégia e planejamento estratégico de gestão de pessoas]] | #4001597194 | curadoria |
+| 13 | [[P1 - Administração Geral#Processos (subsistemas) de gestão de pessoas]] | #4001581893 | curadoria |
+| 15 | [[P1 - Administração Geral#Níveis de atuação, papéis de Ulrich e políticas de RH]] | #4001221207 | curadoria |
+| 16 | [[P1 - Administração Geral#Estratégia e planejamento estratégico de gestão de pessoas]] | #4000762324 | curadoria |

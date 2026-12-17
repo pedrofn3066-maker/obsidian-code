@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-17
 idCaderno: 940408477
 caderno: "Estratégia RFB · 17. Gestão de Conflitos"
 materia: Administração Geral
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Administração Geral/Estratégia RFB - 17. Gestão
 
 Questões FGV do PDF do curso (`inbox/RFB/Administracao-Geral/md/17. Gestão de Conflitos.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 4. No mapa de headings: 0.
+Questões: 4. No mapa de headings: 4.
 
-## (sem heading) (4)
+## Estilos e técnicas de administração de conflitos (3)
 
 ### Q1 · #4002154254 · FGV Técnico da Defensoria Pública - Técnico Administrativo - Classe A (DPE RO) 2025 · sem resposta
 
@@ -103,6 +103,8 @@ Gabarito: **C**
 > para ambas as partes e que satisfaça “parcialmente” os interesses de ambas as partes. Em outras palavras, esse estilo
 > negocia para obter ganhos e perdas para cada uma das partes.
 > O gabarito é a letra C.
+
+## Conceito e visões do conflito (1)
 
 ### Q4 · #4001581065 · FGV Agente Administrativo (CM Fortaleza/CE) 2024 · sem resposta
 
@@ -216,3 +218,7 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Administração Geral#Estilos e técnicas de administração de conflitos]] | #4002154254 | curadoria |
+| 2 | [[P1 - Administração Geral#Estilos e técnicas de administração de conflitos]] | #4001629213 | curadoria |
+| 3 | [[P1 - Administração Geral#Estilos e técnicas de administração de conflitos]] | #4001746770 | curadoria |
+| 4 | [[P1 - Administração Geral#Conceito e visões do conflito]] | #4001581065 | curadoria |

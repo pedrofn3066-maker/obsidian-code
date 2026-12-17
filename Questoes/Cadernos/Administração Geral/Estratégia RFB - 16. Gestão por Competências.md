@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-17
 idCaderno: 996374468
 caderno: "Estratégia RFB · 16. Gestão por Competências"
 materia: Administração Geral
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Administração Geral/Estratégia RFB - 16. Gestão
 
 Questões FGV do PDF do curso (`inbox/RFB/Administracao-Geral/md/16. Gestão por Competências.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 15. No mapa de headings: 0.
+Questões: 15. No mapa de headings: 13.
 
-## (sem heading) (15)
+## Competência e gestão por competências (7)
 
 ### Q1 · #227709494 · FGV Gestão de Pessoas II (CM Salvador/BA) 2017 · sem resposta
 
@@ -48,27 +48,6 @@ Gabarito: **C**
 > Já a abordagem francesa, trazida por autores como Le Boterf e Zarifian, rejeitava o conceito americano e dizia que
 > não podíamos limitar a noção de competências às qualificações dos indivíduos.
 > Gabarito: letra C
-
-### Q2 · #4002128848 · FGV Analista - Psicologia (MPU) 2025 · sem resposta
-
-*Ministério Público da União* · p. 55
-
-Luciano é colaborador da empresa Caminhando Juntos e, em processo de gestão de desempenho, seu superior considerou
-que ele precisa desenvolver hard skills, e indicar processos formadores para isso.
-Um exemplo de hard skill é:
-
-- **A)** aprendizado de idiomas estrangeiros; ✅
-- **B)** habilidades comunicacionais;
-- **C)** capacidade de trabalhar em equipe;
-- **D)** aptidão para liderar grupos;
-- **E)** habilidade para resolução de problemas interpessoais.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A única alternativa que trouxe um exemplo de Hard Skill foi a letra A.
-> Todas as demais alternativas trouxeram exemplos de Soft Skills.
-> O gabarito é a letra A.
 
 ### Q3 · #4002247272 · FGV Analista Judiciário - Área Administrativa - Sem Especialidade (Poder Judiciário da União) 2025 · sem resposta
 
@@ -221,6 +200,218 @@ Gabarito: **E**
 > relacionadas ao “interesse”, à motivação, à identidade e à determinação do indivíduo.
 > Portanto, todas as assertivas trazem exemplos relacionados às atitudes.
 > O gabarito é a letra E.
+
+### Q15 · #4001388432 · FGV Analista Especializado - Analista de Recursos Humanos (IMBEL) 2021 · sem resposta
+
+*Indústria de Material Bélico do Brasil* · p. 73
+
+Ao preparar o edital de um concurso público para a contratação de novos funcionários, a IMBEL impôs, como pré-requisito
+para um dos cargos, experiência de 3 anos, que será, inclusive, testada de forma prática em uma das etapas do concurso.
+Assinale a competência associada a essa exigência da IMBEL.
+
+- **A)** Conhecimento
+- **B)** Habilidade ✅
+- **C)** Sabedoria
+- **D)** Cognição
+- **E)** Atitude
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Ao exigir experiência de 03 anos, que será avaliada de forma prática, a organização está buscando habilidades. As
+> habilidades se referem à capacidade de um indivíduo em conseguir utilizar os “conhecimentos” que ele possui na
+> realização de determinadas atividades. Ou seja, consiste na capacidade de utilizar os conhecimentos em determinada
+> tarefa. As habilidades envolvem o saber “como fazer” (know-how) ou simplesmente “saber fazer”. Estão relacionadas
+> à “técnica” e à “prática”.
+> O gabarito é a letra B.
+> Referências e links deste capítulo
+> 1
+> 2
+> 3
+> 4
+> https://www.instagram.com/prof.stefan.fantini
+> https://www.youtube.com/channel/UCptbQWFe4xIyYBcMG-PNNrQ
+> http://t.me/admconcursos
+> ¹  DUTRA, Joel Souza.
+>
+> 5
+> 6
+> 7
+> 8
+> 9
+> 10
+> 11
+> 12
+> 13
+> 14
+> 15
+> 16
+> 17
+> 18
+> 19
+> 20
+> 21
+> 22
+> 23
+> 24
+> ¹  DUTRA, Joel Souza.
+> ¹  DUTRA, Joel Souza.
+> ² FLEURY, Maria Tereza Leme. FLEURY, Afonso.
+> ³  FERREIRA, Vânia América. Gestão por competências: um estudo comparativo entre
+> profissionais em estruturas organizacionais mecanicistas e orgânicas. Mestrado Profissional
+> em Administração. PUC-MG. Disponível em:
+> ⁴ FLEURY, Maria Tereza Leme. FLEURY, Afonso.
+> ⁵ ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe
+> ⁵ ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe
+> ⁵ ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe
+> ⁵ ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe
+> ⁵ ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe
+> ⁶  BRANDÃO e GUIMARÃES (1999)
+> ⁶  BRANDÃO e GUIMARÃES (1999)
+> ⁶  BRANDÃO e GUIMARÃES (1999)
+> ⁶  BRANDÃO e GUIMARÃES (1999)
+> ⁶  BRANDÃO e GUIMARÃES (1999)
+> ⁶  BRANDÃO e GUIMARÃES (1999)
+> ⁶  BRANDÃO e GUIMARÃES (1999)
+> ⁷  BRANDÃO e GUIMARÃES (1999)
+> ⁷  BRANDÃO e GUIMARÃES (1999)
+> ⁷  BRANDÃO e GUIMARÃES (1999)
+>
+> 25
+> 26
+> 27
+> 28
+> 29
+> 30
+> 31
+> 32
+> 33
+> 34
+> 35
+> 36
+> 37
+> 38
+> 39
+> 40
+> 41
+> 42
+> 43
+> 44
+> 45
+> ⁷  BRANDÃO e GUIMARÃES (1999)
+> ⁸  CESPE (2008)
+> ⁸  CESPE (2008)
+> ⁸  CESPE (2008)
+> ⁸  CESPE (2008)
+> ⁸  CESPE (2008)
+> ⁸  CESPE (2008)
+> ⁸  CESPE (2008)
+> ⁸  CESPE (2008)
+> ⁸  CESPE (2008)
+> ⁸  CESPE (2008)
+> ⁸  CESPE (2008)
+> ⁸  CESPE (2008)
+> ⁸  CESPE (2008)
+> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
+> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
+> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
+> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
+> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
+> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
+> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
+>
+> 46
+> 47
+> 48
+> 49
+> 50
+> 51
+> 52
+> 53
+> 54
+> 55
+> 56
+> 57
+> 58
+> 59
+> 60
+> 61
+> 62
+> 63
+> 64
+> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
+> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
+> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
+> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
+> […]
+
+## (sem heading) (2)
+
+### Q2 · #4002128848 · FGV Analista - Psicologia (MPU) 2025 · sem resposta
+
+*Ministério Público da União* · p. 55
+
+Luciano é colaborador da empresa Caminhando Juntos e, em processo de gestão de desempenho, seu superior considerou
+que ele precisa desenvolver hard skills, e indicar processos formadores para isso.
+Um exemplo de hard skill é:
+
+- **A)** aprendizado de idiomas estrangeiros; ✅
+- **B)** habilidades comunicacionais;
+- **C)** capacidade de trabalhar em equipe;
+- **D)** aptidão para liderar grupos;
+- **E)** habilidade para resolução de problemas interpessoais.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A única alternativa que trouxe um exemplo de Hard Skill foi a letra A.
+> Todas as demais alternativas trouxeram exemplos de Soft Skills.
+> O gabarito é a letra A.
+
+### Q14 · #4000920339 · FGV Analista Administrativo (CM Aracaju/SE) 2021 · sem resposta ⚠️ figura
+
+*Câmara Municipal de Aracaju (SE)* · p. 72
+
+Em 01/2018, o então Ministério da Fazenda editou a Resolução CGEP nº 01, tratando da gestão por Competências no seu
+contexto, seguindo prática bastante difundida no setor público. Sobre o tema da gestão por competências, relacione a seguir
+os exemplos de competências com as respectivas denominações.
+I. Nicolas é professor e possui amplo conhecimento teórico.
+II. Altair é pedreiro, sendo especialista na construção de casas.
+III. Bernardo é um estagiário extremamente proativo, antecipando-se sempre aos pedidos de seus supervisores.
+A. conhecimento
+B. técnicas
+C. atitude
+A relação que melhor define cada competência é:
+
+- **A)** I-A, II-B, III-C; ✅
+- **B)** I-A, II-C, III-B;
+- **C)** I-B, II-C, III-A;
+- **D)** I-B, II-A, III-C;
+- **E)** I-C, II-B, III-A.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vejamos:
+> I. Nicolas é professor e possui amplo conhecimento teórico. = Conhecimentos. Os conhecimentos constituem o
+> “saber acumulado” de um indivíduo. Se referem aos aspectos que um indivíduo precisa saber para entender algo e ser
+> capaz de realizar determinada tarefa. Os conhecimentos envolvem o saber “o que fazer” e o saber “por que fazer”. Os
+> conhecimentos podem ser adquiridos através da experiência de cada indivíduo (perspectiva informal), de treinamentos
+> (perspectiva formal), etc. Estão relacionados à “informação”.
+> II. Altair é pedreiro, sendo especialista na construção de casas. = Técnicas. Trata-se das habilidades. As habilidades se
+> referem à capacidade de um indivíduo em conseguir utilizar os “conhecimentos” que ele possui na realização de
+> determinadas atividades. Ou seja, consiste na capacidade de utilizar os conhecimentos em determinada tarefa. As
+> habilidades envolvem o saber “como fazer” (know-how) ou simplesmente “saber fazer”. Estão relacionadas à “técnica”
+> e à “prática”.
+>
+> III. Bernardo é um estagiário extremamente proativo, antecipando-se sempre aos pedidos de seus supervisores. =
+> Atitudes. As atitudes se referem às ações de um indivíduo em determinada situação. Isto é, à maneira como o
+> indivíduo lida com as situações. Ou seja, a atitude representa o “interesse” do indivíduo em agir de determinada
+> maneira em alguma situação específica. As atitudes envolvem o “querer fazer” e o “saber agir/ser” (identidade). As
+> atitudes estão relacionadas ao “interesse”, à motivação, à identidade e à determinação do indivíduo.
+> O gabarito é a letra A.
+
+## Tipos de competências (6)
 
 ### Q8 · #4001815208 · FGV Analista Previdenciário (MACAEPREV) 2024 · sem resposta
 
@@ -574,196 +765,22 @@ Gabarito: **C**
 > Competências Funcionais:
 > […]
 
-### Q14 · #4000920339 · FGV Analista Administrativo (CM Aracaju/SE) 2021 · sem resposta ⚠️ figura
-
-*Câmara Municipal de Aracaju (SE)* · p. 72
-
-Em 01/2018, o então Ministério da Fazenda editou a Resolução CGEP nº 01, tratando da gestão por Competências no seu
-contexto, seguindo prática bastante difundida no setor público. Sobre o tema da gestão por competências, relacione a seguir
-os exemplos de competências com as respectivas denominações.
-I. Nicolas é professor e possui amplo conhecimento teórico.
-II. Altair é pedreiro, sendo especialista na construção de casas.
-III. Bernardo é um estagiário extremamente proativo, antecipando-se sempre aos pedidos de seus supervisores.
-A. conhecimento
-B. técnicas
-C. atitude
-A relação que melhor define cada competência é:
-
-- **A)** I-A, II-B, III-C; ✅
-- **B)** I-A, II-C, III-B;
-- **C)** I-B, II-C, III-A;
-- **D)** I-B, II-A, III-C;
-- **E)** I-C, II-B, III-A.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vejamos:
-> I. Nicolas é professor e possui amplo conhecimento teórico. = Conhecimentos. Os conhecimentos constituem o
-> “saber acumulado” de um indivíduo. Se referem aos aspectos que um indivíduo precisa saber para entender algo e ser
-> capaz de realizar determinada tarefa. Os conhecimentos envolvem o saber “o que fazer” e o saber “por que fazer”. Os
-> conhecimentos podem ser adquiridos através da experiência de cada indivíduo (perspectiva informal), de treinamentos
-> (perspectiva formal), etc. Estão relacionados à “informação”.
-> II. Altair é pedreiro, sendo especialista na construção de casas. = Técnicas. Trata-se das habilidades. As habilidades se
-> referem à capacidade de um indivíduo em conseguir utilizar os “conhecimentos” que ele possui na realização de
-> determinadas atividades. Ou seja, consiste na capacidade de utilizar os conhecimentos em determinada tarefa. As
-> habilidades envolvem o saber “como fazer” (know-how) ou simplesmente “saber fazer”. Estão relacionadas à “técnica”
-> e à “prática”.
->
-> III. Bernardo é um estagiário extremamente proativo, antecipando-se sempre aos pedidos de seus supervisores. =
-> Atitudes. As atitudes se referem às ações de um indivíduo em determinada situação. Isto é, à maneira como o
-> indivíduo lida com as situações. Ou seja, a atitude representa o “interesse” do indivíduo em agir de determinada
-> maneira em alguma situação específica. As atitudes envolvem o “querer fazer” e o “saber agir/ser” (identidade). As
-> atitudes estão relacionadas ao “interesse”, à motivação, à identidade e à determinação do indivíduo.
-> O gabarito é a letra A.
-
-### Q15 · #4001388432 · FGV Analista Especializado - Analista de Recursos Humanos (IMBEL) 2021 · sem resposta
-
-*Indústria de Material Bélico do Brasil* · p. 73
-
-Ao preparar o edital de um concurso público para a contratação de novos funcionários, a IMBEL impôs, como pré-requisito
-para um dos cargos, experiência de 3 anos, que será, inclusive, testada de forma prática em uma das etapas do concurso.
-Assinale a competência associada a essa exigência da IMBEL.
-
-- **A)** Conhecimento
-- **B)** Habilidade ✅
-- **C)** Sabedoria
-- **D)** Cognição
-- **E)** Atitude
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Ao exigir experiência de 03 anos, que será avaliada de forma prática, a organização está buscando habilidades. As
-> habilidades se referem à capacidade de um indivíduo em conseguir utilizar os “conhecimentos” que ele possui na
-> realização de determinadas atividades. Ou seja, consiste na capacidade de utilizar os conhecimentos em determinada
-> tarefa. As habilidades envolvem o saber “como fazer” (know-how) ou simplesmente “saber fazer”. Estão relacionadas
-> à “técnica” e à “prática”.
-> O gabarito é a letra B.
-> Referências e links deste capítulo
-> 1
-> 2
-> 3
-> 4
-> https://www.instagram.com/prof.stefan.fantini
-> https://www.youtube.com/channel/UCptbQWFe4xIyYBcMG-PNNrQ
-> http://t.me/admconcursos
-> ¹  DUTRA, Joel Souza.
->
-> 5
-> 6
-> 7
-> 8
-> 9
-> 10
-> 11
-> 12
-> 13
-> 14
-> 15
-> 16
-> 17
-> 18
-> 19
-> 20
-> 21
-> 22
-> 23
-> 24
-> ¹  DUTRA, Joel Souza.
-> ¹  DUTRA, Joel Souza.
-> ² FLEURY, Maria Tereza Leme. FLEURY, Afonso.
-> ³  FERREIRA, Vânia América. Gestão por competências: um estudo comparativo entre
-> profissionais em estruturas organizacionais mecanicistas e orgânicas. Mestrado Profissional
-> em Administração. PUC-MG. Disponível em:
-> ⁴ FLEURY, Maria Tereza Leme. FLEURY, Afonso.
-> ⁵ ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe
-> ⁵ ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe
-> ⁵ ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe
-> ⁵ ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe
-> ⁵ ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe
-> ⁶  BRANDÃO e GUIMARÃES (1999)
-> ⁶  BRANDÃO e GUIMARÃES (1999)
-> ⁶  BRANDÃO e GUIMARÃES (1999)
-> ⁶  BRANDÃO e GUIMARÃES (1999)
-> ⁶  BRANDÃO e GUIMARÃES (1999)
-> ⁶  BRANDÃO e GUIMARÃES (1999)
-> ⁶  BRANDÃO e GUIMARÃES (1999)
-> ⁷  BRANDÃO e GUIMARÃES (1999)
-> ⁷  BRANDÃO e GUIMARÃES (1999)
-> ⁷  BRANDÃO e GUIMARÃES (1999)
->
-> 25
-> 26
-> 27
-> 28
-> 29
-> 30
-> 31
-> 32
-> 33
-> 34
-> 35
-> 36
-> 37
-> 38
-> 39
-> 40
-> 41
-> 42
-> 43
-> 44
-> 45
-> ⁷  BRANDÃO e GUIMARÃES (1999)
-> ⁸  CESPE (2008)
-> ⁸  CESPE (2008)
-> ⁸  CESPE (2008)
-> ⁸  CESPE (2008)
-> ⁸  CESPE (2008)
-> ⁸  CESPE (2008)
-> ⁸  CESPE (2008)
-> ⁸  CESPE (2008)
-> ⁸  CESPE (2008)
-> ⁸  CESPE (2008)
-> ⁸  CESPE (2008)
-> ⁸  CESPE (2008)
-> ⁸  CESPE (2008)
-> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
-> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
-> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
-> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
-> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
-> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
-> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
->
-> 46
-> 47
-> 48
-> 49
-> 50
-> 51
-> 52
-> 53
-> 54
-> 55
-> 56
-> 57
-> 58
-> 59
-> 60
-> 61
-> 62
-> 63
-> 64
-> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
-> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
-> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
-> ¹⁰ RUAS (2005) apud MEDEIROS, Igor B. O.
-> […]
-
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Administração Geral#Competência e gestão por competências]] | #227709494 | curadoria |
+| 3 | [[P1 - Administração Geral#Competência e gestão por competências]] | #4002247272 | curadoria |
+| 4 | [[P1 - Administração Geral#Competência e gestão por competências]] | #4002154260 | curadoria |
+| 5 | [[P1 - Administração Geral#Competência e gestão por competências]] | #4002154446 | curadoria |
+| 6 | [[P1 - Administração Geral#Competência e gestão por competências]] | #4001516041 | curadoria |
+| 7 | [[P1 - Administração Geral#Competência e gestão por competências]] | #4001581839 | curadoria |
+| 8 | [[P1 - Administração Geral#Tipos de competências]] | #4001815208 | curadoria |
+| 9 | [[P1 - Administração Geral#Tipos de competências]] | #4001662178 | curadoria |
+| 10 | [[P1 - Administração Geral#Tipos de competências]] | #4001808571 | curadoria |
+| 11 | [[P1 - Administração Geral#Tipos de competências]] | #4001716718 | curadoria |
+| 12 | [[P1 - Administração Geral#Tipos de competências]] | #4001634375 | curadoria |
+| 13 | [[P1 - Administração Geral#Tipos de competências]] | #4001634395 | curadoria |
+| 15 | [[P1 - Administração Geral#Competência e gestão por competências]] | #4001388432 | curadoria |

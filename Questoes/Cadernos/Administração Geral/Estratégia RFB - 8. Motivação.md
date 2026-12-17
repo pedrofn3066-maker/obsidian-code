@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-17
 idCaderno: 982434118
 caderno: "Estratégia RFB · 8. Motivação"
 materia: Administração Geral
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Administração Geral/Estratégia RFB - 8. Motivaç
 
 Questões FGV do PDF do curso (`inbox/RFB/Administracao-Geral/md/8. Motivação.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 38. No mapa de headings: 0.
+Questões: 38. No mapa de headings: 36.
 
-## (sem heading) (38)
+## Conceito, motivação × desempenho e ciclo motivacional (1)
 
 ### Q1 · #1568755427 · FGV Administrador (INEA RJ) 2013 · sem resposta
 
@@ -85,6 +85,8 @@ Gabarito: **A**
 > Ao invés de buscar identificar os “estímulos motivacionais” (como as Teorias de Conteúdo), as
 > […]
 
+## Desenho de cargos e formas de estimular a motivação (2)
+
 ### Q2 · #4000779206 · FGV Agente de Polícia Civil (PC RN) 2020 · sem resposta
 
 *Polícia Civil do Estado do Rio Grande do Norte* · p. 61
@@ -134,6 +136,113 @@ Gabarito: **D**
 > avaliação de seu desempenho para criar uma tarefa total e completa com conhecimento dos resultados, se possível em
 >
 > […]
+
+### Q38 · #4001893081 · FGV Coordenador Censitário Subárea (IBGE) 2019 · sem resposta
+
+*Instituto Brasileiro de Geografia e Estatística* · p. 109
+
+Um gerente recebeu os resultados de uma pesquisa sobre percepções e expectativas no trabalho realizada junto a sua equipe.
+Os resultados mostraram que: a equipe está desmotivada; a equipe percebe que o trabalho não requer o uso de habilidades
+variadas; a equipe considera que tem autonomia para realizar o trabalho. O gerente gostaria de realizar mudanças nos cargos
+que permitam estimular a motivação dos membros da equipe.
+Para tal, na situação descrita, seria adequado adotar:
+
+- **A)** abertura de canais de feedback;
+- **B)** combinação de tarefas; ✅
+- **C)** formação de unidades naturais de trabalho;
+- **D)** expansão vertical dos cargos;
+- **E)** remuneração variável.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vejamos o que a assertiva nos diz:
+>
+> “a equipe percebe que o trabalho não requer o uso de habilidades variadas; a equipe considera que tem autonomia
+> para realizar o trabalho.”
+>
+> Portanto, de acordo com Chiavenato, para estimular a motivação dos membros da equipe, a gerente poderia adotar30:
+>
+> Tarefas combinadas em conjunto (combinação de tarefas): para aumentar a variedade e a identidade com a tarefa,
+> deve-se combinar e juntar várias tarefas isoladas em uma só tarefa. O desenho clássico se caracterizava por dividir e
+> fragmentar o trabalho em tarefas menores especializadas. Agora, a tendência é reunir essas partes divididas em
+> módulos maiores de trabalho. A linha de montagem tradicional é substituída por uma célula de produção integrada
+> por várias pessoas.
+>
+> O gabarito é a letra B.
+>
+> Referências e links deste capítulo
+> 1
+> 2
+> 3
+> 4
+> 5
+> 6
+> 7
+> 8
+> 9
+> 10
+> 11
+> 12
+> 13
+> 14
+> 15
+> 16
+> 17
+> 18
+> https://www.instagram.com/prof.stefan.fantini
+> https://www.youtube.com/channel/UCptbQWFe4xIyYBcMG-PNNrQ
+> http://t.me/admconcursos
+> ROBBINS, Stephen P., David A. Decenzo, Robert Wolter,
+> Richard M. Steers, Gregory A. Bigley e Lyman W. Porter, Motivation and Leadership at
+> Work, 7a ed. (Nova York: McGraw-Hill, 2002)
+> BERGAMINI, Cecília Whitaker.
+> CHIAVENATO, Idalberto. Administração nos novos tempos: os novos horizontes em
+> administração, 3ª edição. Barueri, Manole: 2014. p.462-463 e CHIAVENATO, Idalberto.
+> Comportamento organizacional: a dinâmica do sucesso das organizações, 3ª edição. Barueri,
+> Manole: 2014. e.129
+> DAFT (2005)
+> MAXIMIANO, Antonio Cesar Amaru.
+>  Ibid.
+>  ROBBINS, Stephen.
+> CHIAVENATO, Idalberto.
+> CHIAVENATO, Idalberto.
+> CHIAVENATO, Idalberto.
+> CHIAVENATO, Idalberto.
+> Griffin, Ricky W.
+> Adaptado de CHIAVENATO, Idalberto.
+> CHIAVENATO, Idalberto.
+>
+> 19
+> 20
+> 21
+> 22
+> 23
+> 24
+> 25
+> 26
+> 27
+> 28
+> 29
+> CHIAVENATO, Idalberto.
+> ROBBINS, Stephen.
+> ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe.
+> THORNDYKE (1911)
+> ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe.
+> ROBBINS, Stephen.
+> ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe.
+> ibid. p.205
+> https://d.docs.live.net/a3530e9508190eb3/Documentos/%C3%81rvore%20de%20PDF/Ad
+> ministra%C3%A7%C3%A3o%20Geral/Aula%2006%20-%20Adm%20Geral%20-
+> %20Motiva%C3%A7%C3%A3o/Aula%2006%20-%20Adm%20Geral%20-
+> %20Motiva%C3%A7%C3%A3o%20TEORIA.docx#_ftn1
+> https://d.docs.live.net/a3530e9508190eb3/Documentos/%C3%81rvore%20de%20PDF/Ad
+> ministra%C3%A7%C3%A3o%20Geral/Aula%2006%20-%20Adm%20Geral%20-
+> %20Motiva%C3%A7%C3%A3o/Aula%2006%20-%20Adm%20Geral%20-
+> %20Motiva%C3%A7%C3%A3o%20TEORIA.docx#_ftnref1
+> […]
+
+## Teorias de conteúdo (24)
 
 ### Q3 · #4002418929 · FGV Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa - Assistente Administrativo (AMAZUL) 2026 · sem resposta
 
@@ -204,41 +313,6 @@ Gabarito: **B**
 > A letra E está incorreta.
 > errada. Nada disso. As necessidades fisiológicas são prioritárias em relação as necessidades de autorrealização.
 
-### Q5 · #4002154465 · FGV Analista da Defensoria Pública - Analista em Administração - Classe A (DPE RO) 2025 · sem resposta
-
-*Defensoria Pública do Estado de Rondônia* · p. 74
-
-Durante o campeonato estadual, o técnico de um time de futebol do estado de Rondônia percebe que um dos jogadores tem
-se atrasado constantemente para os treinos, causando mal-estar entre os demais membros do elenco. Diante disso, o técnico
-decide afastá-lo temporariamente das partidas finais, como forma de resposta ao comportamento inadequado.
-Com base na Teoria do Reforço, é correto afirmar que o técnico utilizou a estratégia de:
-
-- **A)** Punição. ✅
-- **B)** Extinção.
-- **C)** Mitigação.
-- **D)** Reforço positivo.
-- **E)** Reforço negativo.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A punição aplica uma consequência desagradável para reduzir um comportamento indesejado. Foi o que o técnico fez
-> ao retirar a participação nas partidas como sanção pelos atrasos.
-> Gabarito: Letra A
-> A letra A está correta.
-> CERTO. Punição é a aplicação de uma medida negativa e desagradável quando ocorre um comportamento indesejável
-> (Sobral e Peci, 2013, pp. 327–328).
-> A letra B está incorreta.
-> ERRADO. Na extinção, deixa-se de oferecer o reforço que mantinha o comportamento. No caso, o técnico retira a
-> participação nas partidas como sanção pelos atrasos; não há indicação de que jogar as partidas fosse a recompensa
-> que vinha mantendo os atrasos.
-> A letra C está incorreta.
-> ERRADO. Mitigação não é um dos quatro métodos de reforço.
-> A letra D está incorreta.
-> ERRADO. O reforço positivo dá uma consequência agradável ao comportamento desejado.
-> A letra E está incorreta.
-> ERRADO. O reforço negativo retira uma consequência desagradável quando o comportamento desejado acontece.
-
 ### Q6 · #4002154466 · FGV Analista da Defensoria Pública - Analista em Administração - Classe A (DPE RO) 2025 · sem resposta
 
 *Defensoria Pública do Estado de Rondônia* · p. 76
@@ -273,47 +347,6 @@ Gabarito: **A**
 > errada. Nada disso. É a Teoria da Expectância que trata de fatores como expectativa, instrumentalidade e valência.
 > A letra E está incorreta.
 > errada. É a Teoria da Equidade que trata da comparação entre esforço e recompensa.
-
-### Q7 · #4001782453 · FGV Técnico Judiciário - Área Administrativa (Poder Judiciário da União) 2024 · sem resposta ⚠️ figura
-
-*Tribunal Regional Federal (1ª Região)* · p. 77
-
-Carlos é um administrador que trabalha há um ano em uma empresa de comércio varejista. Ele foi contratado assim que saiu
-da universidade e não teve outro emprego desde então. Carlos sempre considerou que recebia um bom salário e estava
-satisfeito e motivado com o trabalho. Recentemente, ele soube que um ex-colega de turma da universidade foi contratado
-para um cargo de administrador em outra área da mesma empresa, recebendo um salário 30% maior que o dele. Com essa
-informação, Carlos ficou desmotivado e pensa em pedir demissão.
-Com base na teoria motivacional da equidade/justiça organizacional, a situação ilustra uma percepção de inequidade a partir
-do ponto de referência:
-
-- **A)** próprio-interno;
-- **B)** próprio-externo;
-- **C)** outro-equivalente;
-- **D)** outro-externo;
-- **E)** outro-interno. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> De acordo com a Teoria da Equidade, o funcionário pode fazer comparações “com ele mesmo” ou com “outras
-> pessoas”. Para isso, ele pode utilizar 04 tipos de referência (04 “pontos de referência”):
-> -Próprio-Interno: A base de comparação é o próprio funcionário, quando ele ocupava outro cargo dentro da mesma
-> empresa. Ou seja, o funcionário utiliza sua própria experiência passada em outra posição dentro da mesma
-> organização.
->
-> -Próprio-Externo: A base de comparação é o próprio funcionário, quando ele ocupava outro cargo dentro de outra
-> empresa. Ou seja, o funcionário utiliza sua própria experiência passada em outra posição dentro de outra organização.
->
-> -Outro-Interno: A base de comparação é outro funcionário, que ocupa um cargo dentro da mesma empresa.
->
->
-> -Outro-Externo: A base de comparação é outro funcionário, que ocupa um cargo dentro de outra empresa.
->
-> Portanto, ao comprar com um ex-colega de turma da universidade (outro) que foi contratado para um cargo de
-> administrador em outra área da mesma empresa (interno), Carlos está usando como ponto de referência outro-
-> interno.
->
-> O gabarito é a letra E.
 
 ### Q8 · #4001629205 · FGV Analista Judiciário - Área Meio (TJ MS) 2024 · sem resposta
 
@@ -361,58 +394,6 @@ Gabarito: **D**
 >
 > O gabarito é a letra D.
 
-### Q9 · #4001583225 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Administração (TJ AP) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado do Amapá* · p. 79
-
-A teoria da equidade, proposta por Adams, é uma teoria de motivação que sustenta que os indivíduos estão preocupados não
-apenas com as recompensas absolutas que recebem por seus esforços no trabalho, mas também com a relação dessas
-recompensas com as que os outros recebem.
-Sobre a teoria da equidade e suas proposições, analise as afirmativas a seguir.
-I. Quando um indivíduo percebe iniquidade, uma de suas possíveis reações é pedir demissão.
-II. Quando um indivíduo percebe iniquidade, uma de suas possíveis reações é buscar outro ponto de referência.
-III. O ponto de referência próprio-externo refere-se à comparação do indivíduo com outra pessoa ou grupo de fora da
-organização.
-Está correto o que se afirma em:
-
-- **A)** somente I;
-- **B)** somente II;
-- **C)** somente I e II; ✅
-- **D)** somente II e III;
-- **E)** I, II, e III.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A primeira assertiva está correta. De fato, Frente a uma situação de inequidade, o funcionário sente que precisa tomar
-> alguma atitude com o intuito de “resolver” o problema da inequidade. Em outras palavras, o funcionário fica motivado
-> a buscar a “equidade” (buscar a “justiça”). Nesse sentido, ele pode adotar, dentre outras, a alternativa de abandonar a
-> situação. Por exemplo: pedir para trocar de cargo, ou, até mesmo, pedir demissão e sair da empresa.
-> A primeira assertiva está correta. De fato, Frente a uma situação de inequidade, o funcionário sente que precisa tomar
-> alguma atitude com o intuito de “resolver” o problema da inequidade. Em outras palavras, o funcionário fica motivado
-> a buscar a “equidade” (buscar a “justiça”). Nesse sentido, ele pode adotar, dentre outras, a alternativa de buscar outro
-> ponto de referência, com o objetivo de fazer a situação parecer “melhor”. Por exemplo: “Eu não estou ganhando tão
-> bem quanto Fulano, mas, certamente, estou ganhando bem mais do que Beltrano”.
->
->
-> A terceira assertiva está errrda. Nada disso. De acordo com a Teoria da Equidade, o funcionário pode fazer
-> comparações “com ele mesmo” ou com “outras pessoas”. Para isso, ele pode utilizar 04 tipos de referência (04 “pontos
-> de referência”):
->
-> -Próprio-Interno: A base de comparação é o próprio funcionário, quando ele ocupava outro cargo dentro da mesma
-> empresa. Ou seja, o funcionário utiliza sua própria experiência passada em outra posição dentro da mesma
-> organização.
->
-> -Próprio-Externo: A base de comparação é o próprio funcionário, quando ele ocupava outro cargo dentro de outra
-> empresa. Ou seja, o funcionário utiliza sua própria experiência passada em outra posição dentro de outra
-> organização.
->
-> -Outro-Interno: A base de comparação é outro funcionário, que ocupa um cargo dentro da mesma empresa.
->
-> -Outro-Externo: A base de comparação é outro funcionário, que ocupa um cargo dentro de outra empresa.
->
-> O gabarito é a letra C.
-
 ### Q10 · #4001583227 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Administração (TJ AP) 2024 · sem resposta
 
 *Tribunal de Justiça do Estado do Amapá* · p. 80
@@ -446,47 +427,6 @@ Gabarito: **E**
 > necessidade de alcançar o sucesso, indivíduo busca fazer as coisas da melhor forma possível, ou seja, busca a
 > excelência em suas ações. O objetivo principal do indivíduo é a realização pessoal. Portanto, os membros da equipe
 > têm fraca necessidade de realização.
->
-> O gabarito é a letra E.
-
-### Q11 · #4001746773 · FGV Analista de Gestão Corporativa - Administração Geral - Administração (EPE) 2024 · sem resposta
-
-*Empresa de Pesquisa Energética* · p. 81
-
-Com relação às teorias motivacionais, analise as afirmativas a seguir.
-I. Na teoria da expectativa, a valência tem relação com o valor que um indivíduo atribui a possível recompensa decorrente de
-comportamento específico.
-II. Na teoria da autoeficácia, a crença de que um indivíduo é plenamente capaz de realizar determinada atividade aumenta
-sua motivação.
-III. Na teoria bifatorial, os fatores higiênicos podem apenas reduzir a insatisfação do indivíduo, mas não gerar a motivação.
-Está correto o que se afirma em
-
-- **A)** I, apenas.
-- **B)** I e II, apenas.
-- **C)** I e III, apenas.
-- **D)** II e III, apenas.
-- **E)** I, II e III. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A primeira assertiva está correta. De fato, a Valência (relação recompensa-objetivos pessoais) consiste no grau de
-> atratividade que a recompensa tem para o indivíduo. Ou seja, trata-se do grau de importância que o indivíduo dá
-> àquela recompensa. Se refere ao grau em que a recompensa dada pela organização irá satisfazer suas necessidades ou
-> objetivos pessoais. Em outras palavras, é o “valor” que o funcionário atribui à recompensa.
->
-> A segunda assertiva está correta. De fato, a autoeficácia consiste na crença do funcionário de que ele é capaz (possui
-> as habilidades necessárias) de desempenhar determinada tarefa. De acordo com a Teoria da Autoeficácia, um indivíduo
->
-> com alto nível de autoeficácia tem maior motivação, pois acredita em seu potencial. Consequentemente, esse
-> indivíduo tende a obter melhores desempenhos e melhores resultados do que indivíduos que possuem baixos níveis de
-> autoeficácia.
->
-> A terceira assertiva está correta. Isso mesmo. Os Fatores Higiênicos (insatisfacientes) são fatores relacionados ao
-> ambiente de trabalho. São fatores externos ao indivíduo, que o “rodeiam” enquanto ele trabalha. Esses fatores apenas
-> têm um caráter preventivo e profilático.  Nesse sentido, para Herzberg, quando esses fatores higiênicos estão
-> presentes, eles apenas evitam a insatisfação (mas não geram satisfação), em outras palavras, gera um estado de não-
-> insatisfação.
 >
 > O gabarito é a letra E.
 
@@ -632,29 +572,6 @@ Gabarito: **E**
 > tem a visão “Y” de seus subordinados, por acreditar que os subordinados são capazes de se autocontrolarem, tende a
 > dirigir seus subordinados com base na confiança, autonomia e liberdade. No caso do enunciado, Valéria está
 > relacionada à Teoria Y.
->
-> O gabarito é a letra E.
-
-### Q16 · #4001581831 · FGV Analista de Gestão de Pessoas (CM Fortaleza/CE) 2024 · sem resposta
-
-*Câmara Municipal de Fortaleza (CE)* · p. 86
-
-A teoria motivacional que descreve como indivíduos engajados voluntariamente em ações sociais podem experimentar uma
-queda da motivação, caso comecem a receber pagamentos pela sua atuação, é conhecida como
-
-- **A)** Teoria da Hierarquia das Necessidades.
-- **B)** Teoria da autoeficácia.
-- **C)** Teoria da expectativa.
-- **D)** Teoria X.
-- **E)** Teoria da Avaliação Cognitiva. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> De acordo com a Teoria da Avaliação Cognitiva, a introdução de recompensas externas (salário, por exemplo) para
-> trabalhos que anteriormente eram considerados gratificantes simplesmente pelo seu conteúdo (ou seja, um trabalho
-> que o indivíduo gostava muito de fazer, e fazia apenas pelo “prazer” em fazer), tende a diminuir a motivação do
-> indivíduo para este trabalho.
 >
 > O gabarito é a letra E.
 
@@ -818,32 +735,6 @@ Gabarito: **C**
 >
 > O gabarito é a letra C.
 
-### Q22 · #4001610135 · FGV Analista em Gestão Municipal - Administração de Empresas (Pref São José dos Campos/SP) 2024 · sem resposta
-
-*Prefeitura de São José dos Campos (SP)* · p. 90
-
-Cida sente-se insatisfeita em seu atual emprego e, ao se deparar com o edital do concurso da Prefeitura de São José dos
-Campos, sua cidade natal, divulgado no Diário Oficial do Município, resolveu preparar-se para a prova, matriculando-se em
-um curso online e organizando um cronograma de estudos.
-
-Considerando a Teoria Motivacional da Expectativa, a crença de Cida de que, ao estudar com empenho, conseguirá o
-desempenho desejado no concurso, associa-se ao conceito de
-
-- **A)** instrumentalidade.
-- **B)** expectância. ✅
-- **C)** valência.
-- **D)** reforço negativo.
-- **E)** necessidade de afiliação.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> É a Expectativa / Expectância (relação esforço-desempenho) que consiste na crença do funcionário de que o seu
-> esforço levará ao desempenho desejado. Ou seja, trata-se da probabilidade percebida pelo funcionário de que suas
-> ações (esforços) levarão ao desempenho desejado.
->
-> O gabarito é a letra B.
-
 ### Q23 · #4001492300 · FGV Assistente Administrativo Educacional (Pref Belo Horizonte/MG) 2023 · sem resposta
 
 *Prefeitura de Belo Horizonte (MG)* · p. 91
@@ -950,31 +841,6 @@ Gabarito: **A**
 > A letra E está incorreta.
 > Letra E: errada. A assertiva trouxe um conceito relacionado à Teoria da Expectância (Vroom).
 
-### Q26 · #4001610218 · FGV Assistente Técnico de Regulação (AGENERSA) 2023 · sem resposta ⚠️ figura
-
-*AGENERSA - Agência Reguladora de Energia e Saneamento Básico do Estado do Rio de Janeiro* · p. 94
-
-Analise a imagem a seguir, obtida e adaptada do sítio de Internet do Governo Federal.
-
-No que diz respeito às teorias motivacionais da Administração, a imagem relaciona-se à teoria
-
-- **A)** da hierarquia das necessidades. ✅
-- **B)** bifatorial.
-- **C)** da expectância.
-- **D)** do campo.
-- **E)** ERC.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Trata-se da Teoria da Hierarquia das Necessidades de Abraham Maslow, também conhecida como pirâmide de
-> Maslow.
->
-> Maslow dividiu as necessidades que motivam o indivíduo em 05 categorias: necessidades fisiológicas, necessidades de
-> segurança, necessidades sociais, necessidades de estima, e necessidades de autorrealização.
->
-> O gabarito é a letra A.
-
 ### Q27 · #4001610447 · FGV Analista Técnico (AGENERSA) 2023 · sem resposta
 
 *AGENERSA - Agência Reguladora de Energia e Saneamento Básico do Estado do Rio de Janeiro* · p. 95
@@ -1005,57 +871,6 @@ Gabarito: **A**
 > Portanto, o gabarito é a letra A.
 >
 > O gabarito é a letra A.
-
-### Q28 · #4001610390 · FGV Técnico Interno (BB) 2023 · sem resposta
-
-*BB Tecnologia e Serviços* · p. 96
-
-Em relação às teorias motivacionais aplicadas na administração, analise as afirmativas a seguir.
-I. A teoria dos dois fatores de Herzberg é considerada uma teoria de processo, pois busca explicar aquilo que motiva
-o indivíduo.
-II. A teoria das necessidades adquiridas entende que a base motivacional do indivíduo se relaciona com a comparação com
-seus pares diretos.
-III. A teoria da expectativa traz o conceito de instrumentalidade, referente à ideia de que receberá determinada
-recompensa caso atinja o desempenho planejado.
-Está em conformidade com as respectivas teorias motivacionais o que se afirma em
-
-- **A)** I, apenas.
-- **B)** II, apenas.
-- **C)** III, apenas. ✅
-- **D)** I e II, apenas.
-- **E)** I e III, apenas.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A primeira assertiva está errada. Nada disso. A Teoria dos Dois Fatores é um Teoria de Conteúdo.
->
->
-> A segunda assertiva está errada. Nada disso. Para a Teoria das Necessidades Adquiridas, de McClelland, as
-> necessidades (ou motivos) que influenciam o comportamento e a motivação do indivíduo podem ser divididas em três
-> grupos: necessidade de realização, necessidade de poder, e necessidade de afiliação.
->
-> A terceira assertiva está correta. De fato, a Instrumentalidade (relação desempenho-recompensa) consiste na crença do
-> funcionário de que se ele atingir o desempenho esperado, receberá recompensas da empresa. Ou seja, trata-se do grau
-> em que o indivíduo acredita que o seu bom desempenho o levará a alcançar o resultado desejado (recompensas).
->
-> O gabarito é a letra C.
-> A letra A está incorreta.
-> A primeira assertiva está errada. Nada disso. A Teoria dos Dois Fatores é um Teoria de Conteúdo.
->
-> A segunda assertiva está errada. Nada disso. Para a Teoria das Necessidades Adquiridas, de McClelland, as
-> necessidades (ou motivos) que influenciam o comportamento e a motivação do indivíduo podem ser divididas em três
-> grupos: necessidade de realização, necessidade de poder, e necessidade de afiliação.
->
-> A terceira assertiva está correta. De fato, a Instrumentalidade (relação desempenho-recompensa) consiste na crença do
-> funcionário de que se ele atingir o desempenho esperado, receberá recompensas da empresa. Ou seja, trata-se do grau
-> em que o indivíduo acredita que o seu bom desempenho o levará a alcançar o resultado desejado (recompensas).
->
-> O gabarito é a letra C.
-> A letra B está incorreta.
-> A letra C está correta.
-> A letra D está incorreta.
-> A letra E está incorreta.
 
 ### Q29 · #4001380419 · FGV Técnico - Área Administrativa (DPE RS) 2023 · sem resposta
 
@@ -1090,51 +905,6 @@ Gabarito: **E**
 > Letra E: correta. De fato, intervalos de descanso é um exemplo de necessidades fisiológicas.
 >
 > O gabarito é a letra E.
-
-### Q30 · #4001036850 · FGV Especialistas em Saúde - Administrador Geral (Pref Manaus/AM) 2021 · sem resposta
-
-*Prefeitura de Manaus (AM)* · p. 98
-
-Carla, professora universitária do curso de Administração de Empresas, decide propor, por meio de votação dos integrantes
-da turma, uma nova dinâmica em suas aulas, baseada em alguma teoria motivacional, para ajudar a ilustrar seus conceitos. A
-turma elegeu a Teoria do Reforço para a realização da dinâmica.
-Com base na Teoria do Reforço, caso um aluno deixe de fazer seu dever de casa, as estratégias possíveis para modificar
-esse comportamento são
-
-- **A)** a punição e a extinção. ✅
-- **B)** a punição e o reforço negativo.
-- **C)** a extinção e o reforço negativo.
-- **D)** a punição e o reforço positivo.
-- **E)** a extinção e o reforço positivo.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A Teoria do Reforço se baseia na lei do efeito de Thorndyke27: “o comportamento que proporciona um resultado
-> agradável tende a se repetir, enquanto o comportamento que proporciona um resultado desagradável tende a não se
-> repetir”.
->
-> Nesse sentido, existem quatro estratégias que podem ser utilizadas para modificar/manipular o comportamento:
->
-> Reforço Positivo: Ocorre quando o comportamento desejável é seguido de uma consequência positiva. Ou seja,
-> consiste em “recompensar” o indivíduo quando ele tem um comportamento desejável. (Por exemplo: a criança faz
-> todo o dever de casa, e o pai dá à criança um bolo de chocolate como recompensa).
->
-> Reforço Negativo: Ocorre quando o comportamento desejável é seguido de uma retirada de uma consequência
-> negativa. Ou seja, consiste em “retirar/remover uma consequência negativa” quando o indivíduo tem um
-> comportamento desejável. (Por exemplo: a criança que estava de castigo faz todo o dever de casa, e o pai a retira do
-> castigo). Alguns autores também chamam o reforço negativo de “evasão de aprendizagem”.
->
-> Punição: Ocorre quando o comportamento indesejável é seguido de uma consequência negativa. Ou seja, consiste
-> em “punir” o indivíduo quando ele tem um comportamento indesejável. (Por exemplo: a criança não faz todo o
-> dever de casa, então o pai a deixa de castigo).
->
-> Extinção (Evitação): Ocorre quando o comportamento indesejável é seguido de uma retirada de uma consequência
-> positiva. Ou seja, consiste em “retirar/remover uma consequência positiva” quando o indivíduo tem um
-> comportamento indesejável. (Por exemplo: a criança ganhou um videogame por ter sido boa aluna. Contudo, a
-> criança não fez todo o dever de casa, então o pai retira o videogame da criança).
->
-> O gabarito é a letra A.
 
 ### Q31 · #4001263480 · FGV Técnico Judiciário - Área Administrativa - Sem Especialidade (Poder Judiciário da União) 2022 · sem resposta
 
@@ -1273,63 +1043,6 @@ Gabarito: **B**
 >
 > O gabarito é a letra B.
 
-### Q34 · #4001080066 · FGV Auxiliar do Ministério Público (MP SC) 2022 · sem resposta
-
-*Ministério Público do Estado de Santa Catarina* · p. 103
-
-Um gerente percebe que sua equipe está insatisfeita e desmotivada para a realização do trabalho. O gerente marcou uma
-reunião com os membros da equipe, para que pudessem exprimir as razões da sua desmotivação. De uma maneira geral, os
-membros da equipe relataram que: percebem que a avaliação de desempenho não é transparente e que “sempre as mesmas
-pessoas recebem as avaliações mais altas”; valorizam, acima de tudo, a cooperação e um ambiente de trabalho amigável.
-
-De acordo com as teorias de motivação, os membros da equipe apresentam:
-
-- **A)** percepção de injustiça distributiva; necessidade de segurança;
-- **B)** percepção de injustiça distributiva; necessidade de afiliação;
-- **C)** percepção de injustiça processual; necessidade de realização;
-- **D)** percepção de injustiça processual; necessidade de afiliação; ✅
-- **E)** percepção de injustiça processual; necessidade de segurança.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> É a Justiça processual que consiste na justiça/equidade percebida no processo utilizado para definir a quantidade e a
-> distribuição das recompensas. Portanto, se os membros da equipe relatam que a “avaliação de desempenho não é
-> transparente”, estão percebendo uma injustiça processual (Teoria da Equidade, de Adams)
->
-> A Necessidade de Afiliação que consiste na necessidade de manter bons relacionamentos interpessoais. O
-> indivíduo tem a necessidade de ser aceito e amado pelos outros. Os indivíduos com necessidades de afiliação: -
-> Gostam e tem necessidade de fazer novas amizades; -Preferem situações de cooperação (ao invés de
-> competição); -Dão mais importância às pessoas do que às tarefas; -Buscam a aprovação das outras pessoas em suas
-> decisões e evitam decisões “impopulares”. (Teoria das Necessidades Adquiridas, de McClelland)
->
-> O gabarito é a letra D.
-
-### Q35 · #4002601272 · FGV Analista Especializado - Analista de Recursos Humanos (IMBEL) 2021 · sem resposta
-
-*Indústria de Material Bélico do Brasil* · p. 104
-
-As Teorias de Motivação, via de regra, foram desenvolvidas com a finalidade de aumentar a produtividade dos colaboradores
-no ambiente organizacional. Apesar de objetivos semelhantes, cada teoria parte de premissas diferentes e utiliza métodos
-diversos para chegar a esse resultado.
-Sabendo disso, sobre a Teoria da Autoeficácia, assinale a afirmativa correta.
-
-- **A)** Preconiza que quanto mais um funcionário acredita na sua capacidade de realização de determinada tarefa, mais ele tende a ficar motivado. ✅
-- **B)** Acredita que a utilização de mecanismos intrínsecos de motivação possui um impacto mais evidente nos resultados, caso não sejam misturadas com os extrínsecos.
-- **C)** Interpreta o funcionário como um indivíduo determinado, que tende a evoluir quando assume novas responsabilidades e se depara com desafios.
-- **D)** Leva em consideração as diferenças individuais para desenvolver planos de ação com uma perspectiva hierárquica das necessidades a serem enfrentadas.
-- **E)** Assume que os funcionários estão sempre realizando comparações para avaliar a proporcionalidade das contribuições em relação às tarefas demandadas.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A autoeficácia consiste na crença do funcionário de que ele é capaz (possui as habilidades necessárias) de
-> desempenhar determinada tarefa. De acordo com a Teoria da Autoeficácia, um indivíduo com alto nível de autoeficácia
-> tem maior motivação, pois acredita em seu potencial. Consequentemente, esse indivíduo tende a obter melhores
-> desempenhos e melhores resultados do que indivíduos que possuem baixos níveis de autoeficácia.
->
-> O gabarito é a letra A.
-
 ### Q36 · #4000779210 · FGV Agente de Polícia Civil (PC RN) 2020 · sem resposta
 
 *Polícia Civil do Estado do Rio Grande do Norte* · p. 105
@@ -1391,110 +1104,405 @@ Gabarito: **E**
 > Portanto, todas as assertivas trouxeram fatores higiênicos.
 > O gabarito é a letra E.
 
-### Q38 · #4001893081 · FGV Coordenador Censitário Subárea (IBGE) 2019 · sem resposta
+## Teorias de processo (9)
 
-*Instituto Brasileiro de Geografia e Estatística* · p. 109
+### Q5 · #4002154465 · FGV Analista da Defensoria Pública - Analista em Administração - Classe A (DPE RO) 2025 · sem resposta
 
-Um gerente recebeu os resultados de uma pesquisa sobre percepções e expectativas no trabalho realizada junto a sua equipe.
-Os resultados mostraram que: a equipe está desmotivada; a equipe percebe que o trabalho não requer o uso de habilidades
-variadas; a equipe considera que tem autonomia para realizar o trabalho. O gerente gostaria de realizar mudanças nos cargos
-que permitam estimular a motivação dos membros da equipe.
-Para tal, na situação descrita, seria adequado adotar:
+*Defensoria Pública do Estado de Rondônia* · p. 74
 
-- **A)** abertura de canais de feedback;
-- **B)** combinação de tarefas; ✅
-- **C)** formação de unidades naturais de trabalho;
-- **D)** expansão vertical dos cargos;
-- **E)** remuneração variável.
+Durante o campeonato estadual, o técnico de um time de futebol do estado de Rondônia percebe que um dos jogadores tem
+se atrasado constantemente para os treinos, causando mal-estar entre os demais membros do elenco. Diante disso, o técnico
+decide afastá-lo temporariamente das partidas finais, como forma de resposta ao comportamento inadequado.
+Com base na Teoria do Reforço, é correto afirmar que o técnico utilizou a estratégia de:
+
+- **A)** Punição. ✅
+- **B)** Extinção.
+- **C)** Mitigação.
+- **D)** Reforço positivo.
+- **E)** Reforço negativo.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A punição aplica uma consequência desagradável para reduzir um comportamento indesejado. Foi o que o técnico fez
+> ao retirar a participação nas partidas como sanção pelos atrasos.
+> Gabarito: Letra A
+> A letra A está correta.
+> CERTO. Punição é a aplicação de uma medida negativa e desagradável quando ocorre um comportamento indesejável
+> (Sobral e Peci, 2013, pp. 327–328).
+> A letra B está incorreta.
+> ERRADO. Na extinção, deixa-se de oferecer o reforço que mantinha o comportamento. No caso, o técnico retira a
+> participação nas partidas como sanção pelos atrasos; não há indicação de que jogar as partidas fosse a recompensa
+> que vinha mantendo os atrasos.
+> A letra C está incorreta.
+> ERRADO. Mitigação não é um dos quatro métodos de reforço.
+> A letra D está incorreta.
+> ERRADO. O reforço positivo dá uma consequência agradável ao comportamento desejado.
+> A letra E está incorreta.
+> ERRADO. O reforço negativo retira uma consequência desagradável quando o comportamento desejado acontece.
+
+### Q9 · #4001583225 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Administração (TJ AP) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado do Amapá* · p. 79
+
+A teoria da equidade, proposta por Adams, é uma teoria de motivação que sustenta que os indivíduos estão preocupados não
+apenas com as recompensas absolutas que recebem por seus esforços no trabalho, mas também com a relação dessas
+recompensas com as que os outros recebem.
+Sobre a teoria da equidade e suas proposições, analise as afirmativas a seguir.
+I. Quando um indivíduo percebe iniquidade, uma de suas possíveis reações é pedir demissão.
+II. Quando um indivíduo percebe iniquidade, uma de suas possíveis reações é buscar outro ponto de referência.
+III. O ponto de referência próprio-externo refere-se à comparação do indivíduo com outra pessoa ou grupo de fora da
+organização.
+Está correto o que se afirma em:
+
+- **A)** somente I;
+- **B)** somente II;
+- **C)** somente I e II; ✅
+- **D)** somente II e III;
+- **E)** I, II, e III.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A primeira assertiva está correta. De fato, Frente a uma situação de inequidade, o funcionário sente que precisa tomar
+> alguma atitude com o intuito de “resolver” o problema da inequidade. Em outras palavras, o funcionário fica motivado
+> a buscar a “equidade” (buscar a “justiça”). Nesse sentido, ele pode adotar, dentre outras, a alternativa de abandonar a
+> situação. Por exemplo: pedir para trocar de cargo, ou, até mesmo, pedir demissão e sair da empresa.
+> A primeira assertiva está correta. De fato, Frente a uma situação de inequidade, o funcionário sente que precisa tomar
+> alguma atitude com o intuito de “resolver” o problema da inequidade. Em outras palavras, o funcionário fica motivado
+> a buscar a “equidade” (buscar a “justiça”). Nesse sentido, ele pode adotar, dentre outras, a alternativa de buscar outro
+> ponto de referência, com o objetivo de fazer a situação parecer “melhor”. Por exemplo: “Eu não estou ganhando tão
+> bem quanto Fulano, mas, certamente, estou ganhando bem mais do que Beltrano”.
+>
+>
+> A terceira assertiva está errrda. Nada disso. De acordo com a Teoria da Equidade, o funcionário pode fazer
+> comparações “com ele mesmo” ou com “outras pessoas”. Para isso, ele pode utilizar 04 tipos de referência (04 “pontos
+> de referência”):
+>
+> -Próprio-Interno: A base de comparação é o próprio funcionário, quando ele ocupava outro cargo dentro da mesma
+> empresa. Ou seja, o funcionário utiliza sua própria experiência passada em outra posição dentro da mesma
+> organização.
+>
+> -Próprio-Externo: A base de comparação é o próprio funcionário, quando ele ocupava outro cargo dentro de outra
+> empresa. Ou seja, o funcionário utiliza sua própria experiência passada em outra posição dentro de outra
+> organização.
+>
+> -Outro-Interno: A base de comparação é outro funcionário, que ocupa um cargo dentro da mesma empresa.
+>
+> -Outro-Externo: A base de comparação é outro funcionário, que ocupa um cargo dentro de outra empresa.
+>
+> O gabarito é a letra C.
+
+### Q11 · #4001746773 · FGV Analista de Gestão Corporativa - Administração Geral - Administração (EPE) 2024 · sem resposta
+
+*Empresa de Pesquisa Energética* · p. 81
+
+Com relação às teorias motivacionais, analise as afirmativas a seguir.
+I. Na teoria da expectativa, a valência tem relação com o valor que um indivíduo atribui a possível recompensa decorrente de
+comportamento específico.
+II. Na teoria da autoeficácia, a crença de que um indivíduo é plenamente capaz de realizar determinada atividade aumenta
+sua motivação.
+III. Na teoria bifatorial, os fatores higiênicos podem apenas reduzir a insatisfação do indivíduo, mas não gerar a motivação.
+Está correto o que se afirma em
+
+- **A)** I, apenas.
+- **B)** I e II, apenas.
+- **C)** I e III, apenas.
+- **D)** II e III, apenas.
+- **E)** I, II e III. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A primeira assertiva está correta. De fato, a Valência (relação recompensa-objetivos pessoais) consiste no grau de
+> atratividade que a recompensa tem para o indivíduo. Ou seja, trata-se do grau de importância que o indivíduo dá
+> àquela recompensa. Se refere ao grau em que a recompensa dada pela organização irá satisfazer suas necessidades ou
+> objetivos pessoais. Em outras palavras, é o “valor” que o funcionário atribui à recompensa.
+>
+> A segunda assertiva está correta. De fato, a autoeficácia consiste na crença do funcionário de que ele é capaz (possui
+> as habilidades necessárias) de desempenhar determinada tarefa. De acordo com a Teoria da Autoeficácia, um indivíduo
+>
+> com alto nível de autoeficácia tem maior motivação, pois acredita em seu potencial. Consequentemente, esse
+> indivíduo tende a obter melhores desempenhos e melhores resultados do que indivíduos que possuem baixos níveis de
+> autoeficácia.
+>
+> A terceira assertiva está correta. Isso mesmo. Os Fatores Higiênicos (insatisfacientes) são fatores relacionados ao
+> ambiente de trabalho. São fatores externos ao indivíduo, que o “rodeiam” enquanto ele trabalha. Esses fatores apenas
+> têm um caráter preventivo e profilático.  Nesse sentido, para Herzberg, quando esses fatores higiênicos estão
+> presentes, eles apenas evitam a insatisfação (mas não geram satisfação), em outras palavras, gera um estado de não-
+> insatisfação.
+>
+> O gabarito é a letra E.
+
+### Q16 · #4001581831 · FGV Analista de Gestão de Pessoas (CM Fortaleza/CE) 2024 · sem resposta
+
+*Câmara Municipal de Fortaleza (CE)* · p. 86
+
+A teoria motivacional que descreve como indivíduos engajados voluntariamente em ações sociais podem experimentar uma
+queda da motivação, caso comecem a receber pagamentos pela sua atuação, é conhecida como
+
+- **A)** Teoria da Hierarquia das Necessidades.
+- **B)** Teoria da autoeficácia.
+- **C)** Teoria da expectativa.
+- **D)** Teoria X.
+- **E)** Teoria da Avaliação Cognitiva. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> De acordo com a Teoria da Avaliação Cognitiva, a introdução de recompensas externas (salário, por exemplo) para
+> trabalhos que anteriormente eram considerados gratificantes simplesmente pelo seu conteúdo (ou seja, um trabalho
+> que o indivíduo gostava muito de fazer, e fazia apenas pelo “prazer” em fazer), tende a diminuir a motivação do
+> indivíduo para este trabalho.
+>
+> O gabarito é a letra E.
+
+### Q22 · #4001610135 · FGV Analista em Gestão Municipal - Administração de Empresas (Pref São José dos Campos/SP) 2024 · sem resposta
+
+*Prefeitura de São José dos Campos (SP)* · p. 90
+
+Cida sente-se insatisfeita em seu atual emprego e, ao se deparar com o edital do concurso da Prefeitura de São José dos
+Campos, sua cidade natal, divulgado no Diário Oficial do Município, resolveu preparar-se para a prova, matriculando-se em
+um curso online e organizando um cronograma de estudos.
+
+Considerando a Teoria Motivacional da Expectativa, a crença de Cida de que, ao estudar com empenho, conseguirá o
+desempenho desejado no concurso, associa-se ao conceito de
+
+- **A)** instrumentalidade.
+- **B)** expectância. ✅
+- **C)** valência.
+- **D)** reforço negativo.
+- **E)** necessidade de afiliação.
 
 Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
-> Vejamos o que a assertiva nos diz:
->
-> “a equipe percebe que o trabalho não requer o uso de habilidades variadas; a equipe considera que tem autonomia
-> para realizar o trabalho.”
->
-> Portanto, de acordo com Chiavenato, para estimular a motivação dos membros da equipe, a gerente poderia adotar30:
->
-> Tarefas combinadas em conjunto (combinação de tarefas): para aumentar a variedade e a identidade com a tarefa,
-> deve-se combinar e juntar várias tarefas isoladas em uma só tarefa. O desenho clássico se caracterizava por dividir e
-> fragmentar o trabalho em tarefas menores especializadas. Agora, a tendência é reunir essas partes divididas em
-> módulos maiores de trabalho. A linha de montagem tradicional é substituída por uma célula de produção integrada
-> por várias pessoas.
+> É a Expectativa / Expectância (relação esforço-desempenho) que consiste na crença do funcionário de que o seu
+> esforço levará ao desempenho desejado. Ou seja, trata-se da probabilidade percebida pelo funcionário de que suas
+> ações (esforços) levarão ao desempenho desejado.
 >
 > O gabarito é a letra B.
+
+### Q28 · #4001610390 · FGV Técnico Interno (BB) 2023 · sem resposta
+
+*BB Tecnologia e Serviços* · p. 96
+
+Em relação às teorias motivacionais aplicadas na administração, analise as afirmativas a seguir.
+I. A teoria dos dois fatores de Herzberg é considerada uma teoria de processo, pois busca explicar aquilo que motiva
+o indivíduo.
+II. A teoria das necessidades adquiridas entende que a base motivacional do indivíduo se relaciona com a comparação com
+seus pares diretos.
+III. A teoria da expectativa traz o conceito de instrumentalidade, referente à ideia de que receberá determinada
+recompensa caso atinja o desempenho planejado.
+Está em conformidade com as respectivas teorias motivacionais o que se afirma em
+
+- **A)** I, apenas.
+- **B)** II, apenas.
+- **C)** III, apenas. ✅
+- **D)** I e II, apenas.
+- **E)** I e III, apenas.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A primeira assertiva está errada. Nada disso. A Teoria dos Dois Fatores é um Teoria de Conteúdo.
 >
-> Referências e links deste capítulo
-> 1
-> 2
-> 3
-> 4
-> 5
-> 6
-> 7
-> 8
-> 9
-> 10
-> 11
-> 12
-> 13
-> 14
-> 15
-> 16
-> 17
-> 18
-> https://www.instagram.com/prof.stefan.fantini
-> https://www.youtube.com/channel/UCptbQWFe4xIyYBcMG-PNNrQ
-> http://t.me/admconcursos
-> ROBBINS, Stephen P., David A. Decenzo, Robert Wolter,
-> Richard M. Steers, Gregory A. Bigley e Lyman W. Porter, Motivation and Leadership at
-> Work, 7a ed. (Nova York: McGraw-Hill, 2002)
-> BERGAMINI, Cecília Whitaker.
-> CHIAVENATO, Idalberto. Administração nos novos tempos: os novos horizontes em
-> administração, 3ª edição. Barueri, Manole: 2014. p.462-463 e CHIAVENATO, Idalberto.
-> Comportamento organizacional: a dinâmica do sucesso das organizações, 3ª edição. Barueri,
-> Manole: 2014. e.129
-> DAFT (2005)
-> MAXIMIANO, Antonio Cesar Amaru.
->  Ibid.
->  ROBBINS, Stephen.
-> CHIAVENATO, Idalberto.
-> CHIAVENATO, Idalberto.
-> CHIAVENATO, Idalberto.
-> CHIAVENATO, Idalberto.
-> Griffin, Ricky W.
-> Adaptado de CHIAVENATO, Idalberto.
-> CHIAVENATO, Idalberto.
 >
-> 19
-> 20
-> 21
-> 22
-> 23
-> 24
-> 25
-> 26
-> 27
-> 28
-> 29
-> CHIAVENATO, Idalberto.
-> ROBBINS, Stephen.
-> ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe.
-> THORNDYKE (1911)
-> ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe.
-> ROBBINS, Stephen.
-> ROBBINS, Stephen P.; JUDGE, Timothy A.; SOBRAL, Filipe.
-> ibid. p.205
-> https://d.docs.live.net/a3530e9508190eb3/Documentos/%C3%81rvore%20de%20PDF/Ad
-> ministra%C3%A7%C3%A3o%20Geral/Aula%2006%20-%20Adm%20Geral%20-
-> %20Motiva%C3%A7%C3%A3o/Aula%2006%20-%20Adm%20Geral%20-
-> %20Motiva%C3%A7%C3%A3o%20TEORIA.docx#_ftn1
-> https://d.docs.live.net/a3530e9508190eb3/Documentos/%C3%81rvore%20de%20PDF/Ad
-> ministra%C3%A7%C3%A3o%20Geral/Aula%2006%20-%20Adm%20Geral%20-
-> %20Motiva%C3%A7%C3%A3o/Aula%2006%20-%20Adm%20Geral%20-
-> %20Motiva%C3%A7%C3%A3o%20TEORIA.docx#_ftnref1
-> […]
+> A segunda assertiva está errada. Nada disso. Para a Teoria das Necessidades Adquiridas, de McClelland, as
+> necessidades (ou motivos) que influenciam o comportamento e a motivação do indivíduo podem ser divididas em três
+> grupos: necessidade de realização, necessidade de poder, e necessidade de afiliação.
+>
+> A terceira assertiva está correta. De fato, a Instrumentalidade (relação desempenho-recompensa) consiste na crença do
+> funcionário de que se ele atingir o desempenho esperado, receberá recompensas da empresa. Ou seja, trata-se do grau
+> em que o indivíduo acredita que o seu bom desempenho o levará a alcançar o resultado desejado (recompensas).
+>
+> O gabarito é a letra C.
+> A letra A está incorreta.
+> A primeira assertiva está errada. Nada disso. A Teoria dos Dois Fatores é um Teoria de Conteúdo.
+>
+> A segunda assertiva está errada. Nada disso. Para a Teoria das Necessidades Adquiridas, de McClelland, as
+> necessidades (ou motivos) que influenciam o comportamento e a motivação do indivíduo podem ser divididas em três
+> grupos: necessidade de realização, necessidade de poder, e necessidade de afiliação.
+>
+> A terceira assertiva está correta. De fato, a Instrumentalidade (relação desempenho-recompensa) consiste na crença do
+> funcionário de que se ele atingir o desempenho esperado, receberá recompensas da empresa. Ou seja, trata-se do grau
+> em que o indivíduo acredita que o seu bom desempenho o levará a alcançar o resultado desejado (recompensas).
+>
+> O gabarito é a letra C.
+> A letra B está incorreta.
+> A letra C está correta.
+> A letra D está incorreta.
+> A letra E está incorreta.
+
+### Q30 · #4001036850 · FGV Especialistas em Saúde - Administrador Geral (Pref Manaus/AM) 2021 · sem resposta
+
+*Prefeitura de Manaus (AM)* · p. 98
+
+Carla, professora universitária do curso de Administração de Empresas, decide propor, por meio de votação dos integrantes
+da turma, uma nova dinâmica em suas aulas, baseada em alguma teoria motivacional, para ajudar a ilustrar seus conceitos. A
+turma elegeu a Teoria do Reforço para a realização da dinâmica.
+Com base na Teoria do Reforço, caso um aluno deixe de fazer seu dever de casa, as estratégias possíveis para modificar
+esse comportamento são
+
+- **A)** a punição e a extinção. ✅
+- **B)** a punição e o reforço negativo.
+- **C)** a extinção e o reforço negativo.
+- **D)** a punição e o reforço positivo.
+- **E)** a extinção e o reforço positivo.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A Teoria do Reforço se baseia na lei do efeito de Thorndyke27: “o comportamento que proporciona um resultado
+> agradável tende a se repetir, enquanto o comportamento que proporciona um resultado desagradável tende a não se
+> repetir”.
+>
+> Nesse sentido, existem quatro estratégias que podem ser utilizadas para modificar/manipular o comportamento:
+>
+> Reforço Positivo: Ocorre quando o comportamento desejável é seguido de uma consequência positiva. Ou seja,
+> consiste em “recompensar” o indivíduo quando ele tem um comportamento desejável. (Por exemplo: a criança faz
+> todo o dever de casa, e o pai dá à criança um bolo de chocolate como recompensa).
+>
+> Reforço Negativo: Ocorre quando o comportamento desejável é seguido de uma retirada de uma consequência
+> negativa. Ou seja, consiste em “retirar/remover uma consequência negativa” quando o indivíduo tem um
+> comportamento desejável. (Por exemplo: a criança que estava de castigo faz todo o dever de casa, e o pai a retira do
+> castigo). Alguns autores também chamam o reforço negativo de “evasão de aprendizagem”.
+>
+> Punição: Ocorre quando o comportamento indesejável é seguido de uma consequência negativa. Ou seja, consiste
+> em “punir” o indivíduo quando ele tem um comportamento indesejável. (Por exemplo: a criança não faz todo o
+> dever de casa, então o pai a deixa de castigo).
+>
+> Extinção (Evitação): Ocorre quando o comportamento indesejável é seguido de uma retirada de uma consequência
+> positiva. Ou seja, consiste em “retirar/remover uma consequência positiva” quando o indivíduo tem um
+> comportamento indesejável. (Por exemplo: a criança ganhou um videogame por ter sido boa aluna. Contudo, a
+> criança não fez todo o dever de casa, então o pai retira o videogame da criança).
+>
+> O gabarito é a letra A.
+
+### Q34 · #4001080066 · FGV Auxiliar do Ministério Público (MP SC) 2022 · sem resposta
+
+*Ministério Público do Estado de Santa Catarina* · p. 103
+
+Um gerente percebe que sua equipe está insatisfeita e desmotivada para a realização do trabalho. O gerente marcou uma
+reunião com os membros da equipe, para que pudessem exprimir as razões da sua desmotivação. De uma maneira geral, os
+membros da equipe relataram que: percebem que a avaliação de desempenho não é transparente e que “sempre as mesmas
+pessoas recebem as avaliações mais altas”; valorizam, acima de tudo, a cooperação e um ambiente de trabalho amigável.
+
+De acordo com as teorias de motivação, os membros da equipe apresentam:
+
+- **A)** percepção de injustiça distributiva; necessidade de segurança;
+- **B)** percepção de injustiça distributiva; necessidade de afiliação;
+- **C)** percepção de injustiça processual; necessidade de realização;
+- **D)** percepção de injustiça processual; necessidade de afiliação; ✅
+- **E)** percepção de injustiça processual; necessidade de segurança.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> É a Justiça processual que consiste na justiça/equidade percebida no processo utilizado para definir a quantidade e a
+> distribuição das recompensas. Portanto, se os membros da equipe relatam que a “avaliação de desempenho não é
+> transparente”, estão percebendo uma injustiça processual (Teoria da Equidade, de Adams)
+>
+> A Necessidade de Afiliação que consiste na necessidade de manter bons relacionamentos interpessoais. O
+> indivíduo tem a necessidade de ser aceito e amado pelos outros. Os indivíduos com necessidades de afiliação: -
+> Gostam e tem necessidade de fazer novas amizades; -Preferem situações de cooperação (ao invés de
+> competição); -Dão mais importância às pessoas do que às tarefas; -Buscam a aprovação das outras pessoas em suas
+> decisões e evitam decisões “impopulares”. (Teoria das Necessidades Adquiridas, de McClelland)
+>
+> O gabarito é a letra D.
+
+### Q35 · #4002601272 · FGV Analista Especializado - Analista de Recursos Humanos (IMBEL) 2021 · sem resposta
+
+*Indústria de Material Bélico do Brasil* · p. 104
+
+As Teorias de Motivação, via de regra, foram desenvolvidas com a finalidade de aumentar a produtividade dos colaboradores
+no ambiente organizacional. Apesar de objetivos semelhantes, cada teoria parte de premissas diferentes e utiliza métodos
+diversos para chegar a esse resultado.
+Sabendo disso, sobre a Teoria da Autoeficácia, assinale a afirmativa correta.
+
+- **A)** Preconiza que quanto mais um funcionário acredita na sua capacidade de realização de determinada tarefa, mais ele tende a ficar motivado. ✅
+- **B)** Acredita que a utilização de mecanismos intrínsecos de motivação possui um impacto mais evidente nos resultados, caso não sejam misturadas com os extrínsecos.
+- **C)** Interpreta o funcionário como um indivíduo determinado, que tende a evoluir quando assume novas responsabilidades e se depara com desafios.
+- **D)** Leva em consideração as diferenças individuais para desenvolver planos de ação com uma perspectiva hierárquica das necessidades a serem enfrentadas.
+- **E)** Assume que os funcionários estão sempre realizando comparações para avaliar a proporcionalidade das contribuições em relação às tarefas demandadas.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A autoeficácia consiste na crença do funcionário de que ele é capaz (possui as habilidades necessárias) de
+> desempenhar determinada tarefa. De acordo com a Teoria da Autoeficácia, um indivíduo com alto nível de autoeficácia
+> tem maior motivação, pois acredita em seu potencial. Consequentemente, esse indivíduo tende a obter melhores
+> desempenhos e melhores resultados do que indivíduos que possuem baixos níveis de autoeficácia.
+>
+> O gabarito é a letra A.
+
+## (sem heading) (2)
+
+### Q7 · #4001782453 · FGV Técnico Judiciário - Área Administrativa (Poder Judiciário da União) 2024 · sem resposta ⚠️ figura
+
+*Tribunal Regional Federal (1ª Região)* · p. 77
+
+Carlos é um administrador que trabalha há um ano em uma empresa de comércio varejista. Ele foi contratado assim que saiu
+da universidade e não teve outro emprego desde então. Carlos sempre considerou que recebia um bom salário e estava
+satisfeito e motivado com o trabalho. Recentemente, ele soube que um ex-colega de turma da universidade foi contratado
+para um cargo de administrador em outra área da mesma empresa, recebendo um salário 30% maior que o dele. Com essa
+informação, Carlos ficou desmotivado e pensa em pedir demissão.
+Com base na teoria motivacional da equidade/justiça organizacional, a situação ilustra uma percepção de inequidade a partir
+do ponto de referência:
+
+- **A)** próprio-interno;
+- **B)** próprio-externo;
+- **C)** outro-equivalente;
+- **D)** outro-externo;
+- **E)** outro-interno. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> De acordo com a Teoria da Equidade, o funcionário pode fazer comparações “com ele mesmo” ou com “outras
+> pessoas”. Para isso, ele pode utilizar 04 tipos de referência (04 “pontos de referência”):
+> -Próprio-Interno: A base de comparação é o próprio funcionário, quando ele ocupava outro cargo dentro da mesma
+> empresa. Ou seja, o funcionário utiliza sua própria experiência passada em outra posição dentro da mesma
+> organização.
+>
+> -Próprio-Externo: A base de comparação é o próprio funcionário, quando ele ocupava outro cargo dentro de outra
+> empresa. Ou seja, o funcionário utiliza sua própria experiência passada em outra posição dentro de outra organização.
+>
+> -Outro-Interno: A base de comparação é outro funcionário, que ocupa um cargo dentro da mesma empresa.
+>
+>
+> -Outro-Externo: A base de comparação é outro funcionário, que ocupa um cargo dentro de outra empresa.
+>
+> Portanto, ao comprar com um ex-colega de turma da universidade (outro) que foi contratado para um cargo de
+> administrador em outra área da mesma empresa (interno), Carlos está usando como ponto de referência outro-
+> interno.
+>
+> O gabarito é a letra E.
+
+### Q26 · #4001610218 · FGV Assistente Técnico de Regulação (AGENERSA) 2023 · sem resposta ⚠️ figura
+
+*AGENERSA - Agência Reguladora de Energia e Saneamento Básico do Estado do Rio de Janeiro* · p. 94
+
+Analise a imagem a seguir, obtida e adaptada do sítio de Internet do Governo Federal.
+
+No que diz respeito às teorias motivacionais da Administração, a imagem relaciona-se à teoria
+
+- **A)** da hierarquia das necessidades. ✅
+- **B)** bifatorial.
+- **C)** da expectância.
+- **D)** do campo.
+- **E)** ERC.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Trata-se da Teoria da Hierarquia das Necessidades de Abraham Maslow, também conhecida como pirâmide de
+> Maslow.
+>
+> Maslow dividiu as necessidades que motivam o indivíduo em 05 categorias: necessidades fisiológicas, necessidades de
+> segurança, necessidades sociais, necessidades de estima, e necessidades de autorrealização.
+>
+> O gabarito é a letra A.
 
 ## Mapa de headings
 
@@ -1502,3 +1510,39 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Administração Geral#Conceito, motivação × desempenho e ciclo motivacional]] | #1568755427 | curadoria |
+| 2 | [[P1 - Administração Geral#Desenho de cargos e formas de estimular a motivação]] | #4000779206 | curadoria |
+| 3 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4002418929 | curadoria |
+| 4 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4002071587 | curadoria |
+| 5 | [[P1 - Administração Geral#Teorias de processo]] | #4002154465 | curadoria |
+| 6 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4002154466 | curadoria |
+| 8 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001629205 | curadoria |
+| 9 | [[P1 - Administração Geral#Teorias de processo]] | #4001583225 | curadoria |
+| 10 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001583227 | curadoria |
+| 11 | [[P1 - Administração Geral#Teorias de processo]] | #4001746773 | curadoria |
+| 12 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001572095 | curadoria |
+| 13 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001610111 | curadoria |
+| 14 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001598648 | curadoria |
+| 15 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001581048 | curadoria |
+| 16 | [[P1 - Administração Geral#Teorias de processo]] | #4001581831 | curadoria |
+| 17 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001581837 | curadoria |
+| 18 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001891131 | curadoria |
+| 19 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001599247 | curadoria |
+| 20 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001594274 | curadoria |
+| 21 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001610072 | curadoria |
+| 22 | [[P1 - Administração Geral#Teorias de processo]] | #4001610135 | curadoria |
+| 23 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001492300 | curadoria |
+| 24 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001610165 | curadoria |
+| 25 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001610434 | curadoria |
+| 27 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001610447 | curadoria |
+| 28 | [[P1 - Administração Geral#Teorias de processo]] | #4001610390 | curadoria |
+| 29 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001380419 | curadoria |
+| 30 | [[P1 - Administração Geral#Teorias de processo]] | #4001036850 | curadoria |
+| 31 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001263480 | curadoria |
+| 32 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001268696 | curadoria |
+| 33 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4001242361 | curadoria |
+| 34 | [[P1 - Administração Geral#Teorias de processo]] | #4001080066 | curadoria |
+| 35 | [[P1 - Administração Geral#Teorias de processo]] | #4002601272 | curadoria |
+| 36 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4000779210 | curadoria |
+| 37 | [[P1 - Administração Geral#Teorias de conteúdo]] | #4000762296 | curadoria |
+| 38 | [[P1 - Administração Geral#Desenho de cargos e formas de estimular a motivação]] | #4001893081 | curadoria |

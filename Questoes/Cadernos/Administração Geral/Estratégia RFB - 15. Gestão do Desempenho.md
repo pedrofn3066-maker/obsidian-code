@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-17
 idCaderno: 927064139
 caderno: "Estratégia RFB · 15. Gestão do Desempenho"
 materia: Administração Geral
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Administração Geral/Estratégia RFB - 15. Gestão
 
 Questões FGV do PDF do curso (`inbox/RFB/Administracao-Geral/md/15. Gestão do Desempenho.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 22. No mapa de headings: 0.
+Questões: 22. No mapa de headings: 21.
 
-## (sem heading) (22)
+## Processos (subsistemas) de gestão de pessoas (1)
 
 ### Q1 · #1022132861 · FGV Analista de Gestão - Especialidade: Analista de Gestão de Pessoas (COMPESA PE) 2018 · sem resposta
 
@@ -41,6 +41,8 @@ Gabarito: **C**
 > A Avaliação 360 graus é um método de Avaliação de Desempenho (estudaremos sobre esse método a seguir).
 > Conforme vimos, para Chiavenato, a Avaliação de Desempenho é um processo de aplicar pessoas.
 > O gabarito é a letra C.
+
+## Avaliação de desempenho: objetivos, critérios e quem avalia (6)
 
 ### Q2 · #4002308802 · FGV Analista em Gestão de Saúde - Área Gestão Pública (FIOCRUZ) 2010 · sem resposta
 
@@ -90,6 +92,114 @@ Gabarito: **C**
 > -Contaminação de Critério
 > -Confiabilidade
 > O gabarito é a letra C.
+
+### Q8 · #4000762210 · FGV Supervisor - Administrador (IMBEL) 2021 · sem resposta
+
+*Indústria de Material Bélico do Brasil* · p. 59
+
+Assinale a opção que indica o tipo de avaliação de desempenho empregado pelas organizações, que considera a percepção
+das pessoas de todas as áreas com quem o funcionário tem contato no contexto da organização.
+
+- **A)** Método das escalas gráficas.
+- **B)** Auto avaliação exponencial.
+- **C)** Comissão de avaliação.
+- **D)** Pesquisa de campo.
+- **E)** Avaliação 360°. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> É na avaliação 360 graus (360°), que a avaliação de desempenho é realizada de forma “circular”, por todos que
+> mantêm algum tipo de contato com o indivíduo avaliado. Isso é, “todos avaliam todos”.
+> Ou seja, todos participam do processo de avaliação: o gestor, os colegas de trabalho, os subordinados, os clientes
+> externos, os clientes internos, os fornecedores, a equipe, os parceiros comerciais, e até mesmo o próprio avaliado
+> (autoavaliação). Cada um dos envolvidos fornece feedbacks (retornos) sobre desempenho do indivíduo avaliado.
+> Por contar com informações advindas de diferentes “atores”, trata-se de um tipo de avaliação bastante “rico”, que
+> produz informações bem completas. Além disso, o funcionário recebe um “feedback” em relação a todas as funções e
+> papéis que ele desempenha na organização.
+>
+> O gabarito é a letra E.
+
+### Q9 · #4002429360 · FGV Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - Analista de Recursos Humanos (AMAZUL) 2026 · sem resposta
+
+*Amazônia Azul Tecnologias de Defesa S.A.* · p. 91
+
+Texto de apoio 
+O feedback é um instrumento central na gestão do desempenho e consiste no retorno estruturado sobre comportamentos,
+resultados e avanços do colaborador em relação aos objetivos organizacionais.
+Enunciado
+Considerando as modalidades de feedback apresentadas pela literatura especializada, assinale a opção que corresponde ao
+modelo adotado em organizações mais democráticas, no qual cada pessoa se avalia quanto à sua performance, eficiência e
+eficácia.
+
+- **A)** Feedback conduzido pelo gestor imediato com base em critérios organizacionais.
+- **B)** Feedback fundamentado na autoavaliação estruturada do próprio colaborador. ✅
+- **C)** Feedback realizado de forma conjunta entre indivíduo e gestor, com objetivos negociados.
+- **D)** Feedback operacionalizado pela equipe de trabalho na análise dos resultados coletivos.
+- **E)** Feedback 360º, estruturado pela coleta de percepções de múltiplas fontes internas e externas.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A autoavaliação consiste na avaliação realizada pelo próprio funcionário. Ou seja, o funcionário avalia o seu próprio
+> desempenho.
+> O gabarito é a letra B.
+
+### Q12 · #4001850146 · FGV Analista Judiciário - Apoio à Gestão (TJ RR) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Roraima* · p. 95
+
+A avaliação de desempenho é vista como um processo para reduzir incertezas e buscar consonância e melhoria. Ela reduz a
+incerteza do colaborador ao fornecer feedback sobre seu desempenho e promove consonância ao facilitar a troca de ideias e
+a concordância entre colaborador e gestor. A avaliação deve mostrar ao colaborador como seu trabalho e sua contribuição
+são percebidos pela organização e pelos stakeholders.
+
+A avaliação de desempenho na qual cada colaborador se avalia constantemente quanto à sua performance, eficiência e
+eficácia, tendo em vista determinados parâmetros fornecidos pelo seu líder ou pela própria atividade é a
+
+- **A)** avaliação interativa.
+- **B)** avaliação de 360º.
+- **C)** autoavaliação do desempenho. ✅
+- **D)** avaliação pelo líder.
+- **E)** avaliação pelo coach.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> É a autoavaliação consiste na avaliação realizada pelo próprio funcionário. Ou seja, o funcionário avalia o seu próprio
+> desempenho.
+> O gabarito é a letra C.
+
+### Q13 · #4001747525 · FGV Analista de Gestão Corporativa - Recursos Humanos (EPE) 2024 · sem resposta
+
+*Empresa de Pesquisa Energética* · p. 95
+
+A avaliação de desempenho é vista como um processo para reduzir incertezas e buscar consonância e melhoria. Ela reduz a
+incerteza do colaborador ao fornecer feedback sobre seu desempenho e promove consonância ao facilitar a troca de ideias e
+a concordância entre colaborador e gestor. A avaliação deve mostrar ao colaborador como seu trabalho e contribuição são
+percebidos pela organização e pelos stakeholders.
+
+Assinale a opção que apresenta a avaliação de desempenho na qual o gestor atua como guia e orientador, desempenhando o
+papel de coach, enquanto o colaborador avalia seu desempenho com base no feedback fornecido pelo gestor.
+
+- **A)** Autoavaliação do desempenho.
+- **B)** Avaliação pelo coach.
+- **C)** Avaliação interativa. ✅
+- **D)** Avaliação pelo líder.
+- **E)** Avaliação de 360º.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Questão boa para estudarmos o conceito de avaliação interativa.
+> Conforme destacado no enunciado, de acordo com a FGV, a avaliação interativa é aquela em que o gestor atua como
+> guia e orientador, desempenhando o papel de coach, enquanto o colaborador avalia seu desempenho com base no
+> feedback fornecido pelo gestor.
+> Perceba que acontece uma interação entre gestor (que orienta e guia) e funcionário (que avalia o desempenho com
+> base no feedback que o gestor forneceu).
+> O gabarito é a letra C.
+
+## Métodos de avaliação de desempenho (12)
 
 ### Q4 · #1546139168 · FGV Agente Censitário Supervisor (IBGE) 2017 · sem resposta
 
@@ -205,58 +315,6 @@ Gabarito: **E**
 > ordinárias).
 > O gabarito é a letra E.
 
-### Q8 · #4000762210 · FGV Supervisor - Administrador (IMBEL) 2021 · sem resposta
-
-*Indústria de Material Bélico do Brasil* · p. 59
-
-Assinale a opção que indica o tipo de avaliação de desempenho empregado pelas organizações, que considera a percepção
-das pessoas de todas as áreas com quem o funcionário tem contato no contexto da organização.
-
-- **A)** Método das escalas gráficas.
-- **B)** Auto avaliação exponencial.
-- **C)** Comissão de avaliação.
-- **D)** Pesquisa de campo.
-- **E)** Avaliação 360°. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> É na avaliação 360 graus (360°), que a avaliação de desempenho é realizada de forma “circular”, por todos que
-> mantêm algum tipo de contato com o indivíduo avaliado. Isso é, “todos avaliam todos”.
-> Ou seja, todos participam do processo de avaliação: o gestor, os colegas de trabalho, os subordinados, os clientes
-> externos, os clientes internos, os fornecedores, a equipe, os parceiros comerciais, e até mesmo o próprio avaliado
-> (autoavaliação). Cada um dos envolvidos fornece feedbacks (retornos) sobre desempenho do indivíduo avaliado.
-> Por contar com informações advindas de diferentes “atores”, trata-se de um tipo de avaliação bastante “rico”, que
-> produz informações bem completas. Além disso, o funcionário recebe um “feedback” em relação a todas as funções e
-> papéis que ele desempenha na organização.
->
-> O gabarito é a letra E.
-
-### Q9 · #4002429360 · FGV Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - Analista de Recursos Humanos (AMAZUL) 2026 · sem resposta
-
-*Amazônia Azul Tecnologias de Defesa S.A.* · p. 91
-
-Texto de apoio 
-O feedback é um instrumento central na gestão do desempenho e consiste no retorno estruturado sobre comportamentos,
-resultados e avanços do colaborador em relação aos objetivos organizacionais.
-Enunciado
-Considerando as modalidades de feedback apresentadas pela literatura especializada, assinale a opção que corresponde ao
-modelo adotado em organizações mais democráticas, no qual cada pessoa se avalia quanto à sua performance, eficiência e
-eficácia.
-
-- **A)** Feedback conduzido pelo gestor imediato com base em critérios organizacionais.
-- **B)** Feedback fundamentado na autoavaliação estruturada do próprio colaborador. ✅
-- **C)** Feedback realizado de forma conjunta entre indivíduo e gestor, com objetivos negociados.
-- **D)** Feedback operacionalizado pela equipe de trabalho na análise dos resultados coletivos.
-- **E)** Feedback 360º, estruturado pela coleta de percepções de múltiplas fontes internas e externas.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A autoavaliação consiste na avaliação realizada pelo próprio funcionário. Ou seja, o funcionário avalia o seu próprio
-> desempenho.
-> O gabarito é a letra B.
-
 ### Q10 · #4001948004 · FGV Professor do Curso Técnico de Nível Médio em Administração (SEEC/RN) 2025 · sem resposta
 
 *Secretaria de Estado de Educação do Rio Grande do Norte* · p. 92
@@ -302,147 +360,6 @@ Gabarito: **C**
 > participam do processo de avaliação: o gestor, os colegas de trabalho, os subordinados, os clientes externos, os
 > clientes internos, os fornecedores, a equipe, os parceiros comerciais, e até mesmo o próprio avaliado (autoavaliação).
 > Cada um dos envolvidos fornece feedbacks (retornos) sobre desempenho do indivíduo avaliado.
-
-### Q11 · #4001987109 · FGV Técnico Administrativo (TCE RR) 2025 · sem resposta
-
-*Tribunal de Contas do Estado de Roraima* · p. 93
-
-Uma das principais dificuldades para se realizar uma avaliação de desempenho eficaz está relacionada aos vieses dos
-avaliadores, que podem gerar erros na análise e no julgamento dos avaliados.
-Em relação a esses erros, assinale a afirmativa correta.
-
-- **A)** O efeito halo ocorre quando o avaliador generaliza a avaliação com base em uma característica específica do avaliado. ✅
-- **B)** O erro de recência ocorre quando o avaliador adota uma tendência de extremo rigor, resultando em notas baixas para todos os avaliados.
-- **C)** O erro de projeção ocorre quando o avaliador, de forma deliberada, distorce informações da avaliação, com o intuito de prejudicar o avaliado.
-- **D)** O efeito horn ocorre quando o avaliador avalia melhor os indivíduos que possuem maior proximidade relacional com ele.
-- **E)** O desvio por unilateralidade ocorre quando o avaliador utiliza sempre valores medianos na avaliação, evitando se comprometer com os resultados.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A letra A está correta.
-> correta. De fato, o Efeito Halo (Efeito de Generalização / Efeito de Esteriotipação) consiste na tendência do avaliador
-> se “deixar levar” por alguma característica marcante (positiva ou negativa) do avaliado, e essa característica acaba
-> influenciando toda a avaliação (ou seja, acaba influenciando no julgamento de outros “fatores” que estão sendo
-> avaliados). Ou seja, trata-se da tendência do avaliador de “generalizar” toda a avaliação, com base apenas em um
-> aspecto (positivo ou negativo) do avaliado.
-> O gabarito é a letra A.
-> A letra B está incorreta.
-> errada. Nada disso. A assertiva trouxe o conceito de excesso de rigor. Recência (Recenticidade / Imediatismo / Falta
-> de Memória) é a tendência do avaliador a se ater apenas a aspectos e comportamentos “mais recentes” (positivos
-> ou negativos) do indivíduo. Ou seja, o avaliador acaba “ignorando” aspectos do passado, e faz sua avaliação baseado
-> nos aspectos e comportamentos mais recentes do indivíduo.
-> A letra C está incorreta.
-> errada. Nada disso. A assertiva trouxe o conceito de falsidade. Projeção (Subjetividade) ocorre quando o avaliador
-> projeta no indivíduo avaliado características que são inerentes ao próprio avaliador. Ou seja, o avaliador atribui ao
-> avaliado “qualidades” e “defeitos” que são dele mesmo (do avaliador).
-> A letra D está incorreta.
-> errada. Nada disso. A assertiva trouxe o conceito de erro de proximidade. Efeito Horn ocorre quando o avaliador é
-> influenciado por alguma característica negativa do indivíduo, e a generalização prejudica o indivíduo avaliado
-> (nosso exemplo do João das Neves). Ou seja, o julgamento é nivelado “por baixo” (com base nos pontos negativos do
-> indivíduo).
-> A letra E está incorreta.
->
-> errada. Nada disso. A assertiva trouxe o conceito de efeito de tendência central. Unilateralidade consiste na
-> tendência do avaliador de valorizar aqueles aspectos que ele julga serem mais importantes. Ou seja, o avaliador dá
-> uma atenção maior aos aspectos que “apenas ele” entende que são mais importantes.
-
-### Q12 · #4001850146 · FGV Analista Judiciário - Apoio à Gestão (TJ RR) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Roraima* · p. 95
-
-A avaliação de desempenho é vista como um processo para reduzir incertezas e buscar consonância e melhoria. Ela reduz a
-incerteza do colaborador ao fornecer feedback sobre seu desempenho e promove consonância ao facilitar a troca de ideias e
-a concordância entre colaborador e gestor. A avaliação deve mostrar ao colaborador como seu trabalho e sua contribuição
-são percebidos pela organização e pelos stakeholders.
-
-A avaliação de desempenho na qual cada colaborador se avalia constantemente quanto à sua performance, eficiência e
-eficácia, tendo em vista determinados parâmetros fornecidos pelo seu líder ou pela própria atividade é a
-
-- **A)** avaliação interativa.
-- **B)** avaliação de 360º.
-- **C)** autoavaliação do desempenho. ✅
-- **D)** avaliação pelo líder.
-- **E)** avaliação pelo coach.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> É a autoavaliação consiste na avaliação realizada pelo próprio funcionário. Ou seja, o funcionário avalia o seu próprio
-> desempenho.
-> O gabarito é a letra C.
-
-### Q13 · #4001747525 · FGV Analista de Gestão Corporativa - Recursos Humanos (EPE) 2024 · sem resposta
-
-*Empresa de Pesquisa Energética* · p. 95
-
-A avaliação de desempenho é vista como um processo para reduzir incertezas e buscar consonância e melhoria. Ela reduz a
-incerteza do colaborador ao fornecer feedback sobre seu desempenho e promove consonância ao facilitar a troca de ideias e
-a concordância entre colaborador e gestor. A avaliação deve mostrar ao colaborador como seu trabalho e contribuição são
-percebidos pela organização e pelos stakeholders.
-
-Assinale a opção que apresenta a avaliação de desempenho na qual o gestor atua como guia e orientador, desempenhando o
-papel de coach, enquanto o colaborador avalia seu desempenho com base no feedback fornecido pelo gestor.
-
-- **A)** Autoavaliação do desempenho.
-- **B)** Avaliação pelo coach.
-- **C)** Avaliação interativa. ✅
-- **D)** Avaliação pelo líder.
-- **E)** Avaliação de 360º.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Questão boa para estudarmos o conceito de avaliação interativa.
-> Conforme destacado no enunciado, de acordo com a FGV, a avaliação interativa é aquela em que o gestor atua como
-> guia e orientador, desempenhando o papel de coach, enquanto o colaborador avalia seu desempenho com base no
-> feedback fornecido pelo gestor.
-> Perceba que acontece uma interação entre gestor (que orienta e guia) e funcionário (que avalia o desempenho com
-> base no feedback que o gestor forneceu).
-> O gabarito é a letra C.
-
-### Q14 · #4001583218 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Administração (TJ AP) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado do Amapá* · p. 96
-
-Os processos de avaliação de desempenho humano são sujeitos a distorções que podem impedir que atinjam a eficácia
-pretendida.
-
-São distorções comumente observadas nos processos de avaliação de desempenho, entre outras:
-
-- **A)** efeito framing; efeito halo;
-- **B)** preconceitos; efeito simulação;
-- **C)** recenticidade; efeito da tendência central; ✅
-- **D)** diversidade de critérios; escalada de comprometimento;
-- **E)** efeito de ancoragem e ajustamento; efeito proximidade.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Existem alguns erros e distorções que podem ocorrer no processo de avaliação de desempenho. Os principais erros
-> (distorções / vieses) são os seguintes:
-> Efeito Halo (Efeito de Generalização / Efeito de Esteriotipação): Efeito Halo e Efeito Horn
-> Efeito de Tendência Central (Erro de Tendência Central / Erro de Centralização)
-> Leniência (Complacência / Indulgência / Benevolência / Erro de Indulgência Positiva)
-> Excesso de Rigor (Severidade / Erro de Indulgência Negativa)
-> Recência (Recenticidade / Imediatismo / Falta de Memória)
-> Obstáculos Políticos
-> Tendenciosidade
-> Avaliação Congelada (Força do Hábito)
-> Falta de Técnica (Ausência de Compreensão dos Critérios Avaliados)
-> Desvalorização da Avaliação
-> Erro de Função
-> Fadiga (Erro por Cansaço):
-> Erro de Proximidade
-> Falsidade
-> Unilateralidade
-> Similaridade
-> Contraste
-> Erro do Critério Único
-> Erro de Distribuição
-> Projeção (Subjetividade)
-> Contaminação de Critério
-> O gabarito é a letra C.
 
 ### Q15 · #4001673762 · FGV Analista - Gestão - Perfil 5 (CVM) 2024 · sem resposta
 
@@ -586,35 +503,6 @@ Gabarito: **A**
 > Uma das vantagens da avaliação360 graus (360°) é que consiste em um método “rico” que fornece informações bem
 > completas e de boa qualidade. Ou seja, permite uma maior precisão na avaliação do desempenho do funcionário.
 > O gabarito é a letra A.
-
-### Q20 · #4001581919 · FGV Analista de Gestão de Pessoas (CM Fortaleza/CE) 2024 · sem resposta
-
-*Câmara Municipal de Fortaleza (CE)* · p. 102
-
-Com relação aos possíveis procedimentos utilizados pelas organizações de recrutamento de talentos, assinale a afirmativa
-correta.
-
-- **A)** O recrutamento interno tem a vantagem de ser mais econômico. ✅
-- **B)** O recrutamento externo tem a vantagem de ser um processo mais ágil.
-- **C)** O recrutamento interno tem a desvantagem de aumentar os riscos de incompatibilidade entre o funcionário e a empresa.
-- **D)** O recrutamento externo tem a desvantagem de dificultar a mudança e inovação da organização.
-- **E)** O recrutamento interno tem a desvantagem de reduzir a fidelização dos funcionários.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A letra A está correta.
-> correta. De fato, o recrutamento interno é mais barato.
-> O gabarito é a letra A.
-> A letra B está incorreta.
-> errada. Nada disso. É o recrutamento interno que tem, dentre suas vantagens, ser mais rápido.
-> A letra C está incorreta.
-> errada. Nada disso. É o recrutamento externo que tem, dentre suas desvantagens, o risco de incompatibilidade entre
-> funcionário e empresa.
-> A letra D está incorreta.
-> errada. Nada disso. É o recrutamento interno que tem, dentre suas desvantagens, dificultar a mudança e a inovação.
-> A letra E está incorreta.
-> errada. É o recrutamento externo que tem, dentre suas desvantagens, reduzir a fidelização dos funcionários.
 
 ### Q21 · #4000762308 · FGV Analista Especializado - Analista de Recursos Humanos (IMBEL) 2021 · sem resposta
 
@@ -764,9 +652,150 @@ Gabarito: **A**
 > Grupos de rateio e pirataria são clandestinos, violam a lei e prejudicam os professores que elaboram
 > […]
 
+## Erros e vieses da avaliação de desempenho (2)
+
+### Q11 · #4001987109 · FGV Técnico Administrativo (TCE RR) 2025 · sem resposta
+
+*Tribunal de Contas do Estado de Roraima* · p. 93
+
+Uma das principais dificuldades para se realizar uma avaliação de desempenho eficaz está relacionada aos vieses dos
+avaliadores, que podem gerar erros na análise e no julgamento dos avaliados.
+Em relação a esses erros, assinale a afirmativa correta.
+
+- **A)** O efeito halo ocorre quando o avaliador generaliza a avaliação com base em uma característica específica do avaliado. ✅
+- **B)** O erro de recência ocorre quando o avaliador adota uma tendência de extremo rigor, resultando em notas baixas para todos os avaliados.
+- **C)** O erro de projeção ocorre quando o avaliador, de forma deliberada, distorce informações da avaliação, com o intuito de prejudicar o avaliado.
+- **D)** O efeito horn ocorre quando o avaliador avalia melhor os indivíduos que possuem maior proximidade relacional com ele.
+- **E)** O desvio por unilateralidade ocorre quando o avaliador utiliza sempre valores medianos na avaliação, evitando se comprometer com os resultados.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A letra A está correta.
+> correta. De fato, o Efeito Halo (Efeito de Generalização / Efeito de Esteriotipação) consiste na tendência do avaliador
+> se “deixar levar” por alguma característica marcante (positiva ou negativa) do avaliado, e essa característica acaba
+> influenciando toda a avaliação (ou seja, acaba influenciando no julgamento de outros “fatores” que estão sendo
+> avaliados). Ou seja, trata-se da tendência do avaliador de “generalizar” toda a avaliação, com base apenas em um
+> aspecto (positivo ou negativo) do avaliado.
+> O gabarito é a letra A.
+> A letra B está incorreta.
+> errada. Nada disso. A assertiva trouxe o conceito de excesso de rigor. Recência (Recenticidade / Imediatismo / Falta
+> de Memória) é a tendência do avaliador a se ater apenas a aspectos e comportamentos “mais recentes” (positivos
+> ou negativos) do indivíduo. Ou seja, o avaliador acaba “ignorando” aspectos do passado, e faz sua avaliação baseado
+> nos aspectos e comportamentos mais recentes do indivíduo.
+> A letra C está incorreta.
+> errada. Nada disso. A assertiva trouxe o conceito de falsidade. Projeção (Subjetividade) ocorre quando o avaliador
+> projeta no indivíduo avaliado características que são inerentes ao próprio avaliador. Ou seja, o avaliador atribui ao
+> avaliado “qualidades” e “defeitos” que são dele mesmo (do avaliador).
+> A letra D está incorreta.
+> errada. Nada disso. A assertiva trouxe o conceito de erro de proximidade. Efeito Horn ocorre quando o avaliador é
+> influenciado por alguma característica negativa do indivíduo, e a generalização prejudica o indivíduo avaliado
+> (nosso exemplo do João das Neves). Ou seja, o julgamento é nivelado “por baixo” (com base nos pontos negativos do
+> indivíduo).
+> A letra E está incorreta.
+>
+> errada. Nada disso. A assertiva trouxe o conceito de efeito de tendência central. Unilateralidade consiste na
+> tendência do avaliador de valorizar aqueles aspectos que ele julga serem mais importantes. Ou seja, o avaliador dá
+> uma atenção maior aos aspectos que “apenas ele” entende que são mais importantes.
+
+### Q14 · #4001583218 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Administração (TJ AP) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado do Amapá* · p. 96
+
+Os processos de avaliação de desempenho humano são sujeitos a distorções que podem impedir que atinjam a eficácia
+pretendida.
+
+São distorções comumente observadas nos processos de avaliação de desempenho, entre outras:
+
+- **A)** efeito framing; efeito halo;
+- **B)** preconceitos; efeito simulação;
+- **C)** recenticidade; efeito da tendência central; ✅
+- **D)** diversidade de critérios; escalada de comprometimento;
+- **E)** efeito de ancoragem e ajustamento; efeito proximidade.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Existem alguns erros e distorções que podem ocorrer no processo de avaliação de desempenho. Os principais erros
+> (distorções / vieses) são os seguintes:
+> Efeito Halo (Efeito de Generalização / Efeito de Esteriotipação): Efeito Halo e Efeito Horn
+> Efeito de Tendência Central (Erro de Tendência Central / Erro de Centralização)
+> Leniência (Complacência / Indulgência / Benevolência / Erro de Indulgência Positiva)
+> Excesso de Rigor (Severidade / Erro de Indulgência Negativa)
+> Recência (Recenticidade / Imediatismo / Falta de Memória)
+> Obstáculos Políticos
+> Tendenciosidade
+> Avaliação Congelada (Força do Hábito)
+> Falta de Técnica (Ausência de Compreensão dos Critérios Avaliados)
+> Desvalorização da Avaliação
+> Erro de Função
+> Fadiga (Erro por Cansaço):
+> Erro de Proximidade
+> Falsidade
+> Unilateralidade
+> Similaridade
+> Contraste
+> Erro do Critério Único
+> Erro de Distribuição
+> Projeção (Subjetividade)
+> Contaminação de Critério
+> O gabarito é a letra C.
+
+## (sem heading) (1)
+
+### Q20 · #4001581919 · FGV Analista de Gestão de Pessoas (CM Fortaleza/CE) 2024 · sem resposta
+
+*Câmara Municipal de Fortaleza (CE)* · p. 102
+
+Com relação aos possíveis procedimentos utilizados pelas organizações de recrutamento de talentos, assinale a afirmativa
+correta.
+
+- **A)** O recrutamento interno tem a vantagem de ser mais econômico. ✅
+- **B)** O recrutamento externo tem a vantagem de ser um processo mais ágil.
+- **C)** O recrutamento interno tem a desvantagem de aumentar os riscos de incompatibilidade entre o funcionário e a empresa.
+- **D)** O recrutamento externo tem a desvantagem de dificultar a mudança e inovação da organização.
+- **E)** O recrutamento interno tem a desvantagem de reduzir a fidelização dos funcionários.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A letra A está correta.
+> correta. De fato, o recrutamento interno é mais barato.
+> O gabarito é a letra A.
+> A letra B está incorreta.
+> errada. Nada disso. É o recrutamento interno que tem, dentre suas vantagens, ser mais rápido.
+> A letra C está incorreta.
+> errada. Nada disso. É o recrutamento externo que tem, dentre suas desvantagens, o risco de incompatibilidade entre
+> funcionário e empresa.
+> A letra D está incorreta.
+> errada. Nada disso. É o recrutamento interno que tem, dentre suas desvantagens, dificultar a mudança e a inovação.
+> A letra E está incorreta.
+> errada. É o recrutamento externo que tem, dentre suas desvantagens, reduzir a fidelização dos funcionários.
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Administração Geral#Processos (subsistemas) de gestão de pessoas]] | #1022132861 | curadoria |
+| 2 | [[P1 - Administração Geral#Avaliação de desempenho: objetivos, critérios e quem avalia]] | #4002308802 | curadoria |
+| 3 | [[P1 - Administração Geral#Avaliação de desempenho: objetivos, critérios e quem avalia]] | #4000762335 | curadoria |
+| 4 | [[P1 - Administração Geral#Métodos de avaliação de desempenho]] | #1546139168 | curadoria |
+| 5 | [[P1 - Administração Geral#Métodos de avaliação de desempenho]] | #227667625 | curadoria |
+| 6 | [[P1 - Administração Geral#Métodos de avaliação de desempenho]] | #4001221223 | curadoria |
+| 7 | [[P1 - Administração Geral#Métodos de avaliação de desempenho]] | #4001246560 | curadoria |
+| 8 | [[P1 - Administração Geral#Avaliação de desempenho: objetivos, critérios e quem avalia]] | #4000762210 | curadoria |
+| 9 | [[P1 - Administração Geral#Avaliação de desempenho: objetivos, critérios e quem avalia]] | #4002429360 | curadoria |
+| 10 | [[P1 - Administração Geral#Métodos de avaliação de desempenho]] | #4001948004 | curadoria |
+| 11 | [[P1 - Administração Geral#Erros e vieses da avaliação de desempenho]] | #4001987109 | curadoria |
+| 12 | [[P1 - Administração Geral#Avaliação de desempenho: objetivos, critérios e quem avalia]] | #4001850146 | curadoria |
+| 13 | [[P1 - Administração Geral#Avaliação de desempenho: objetivos, critérios e quem avalia]] | #4001747525 | curadoria |
+| 14 | [[P1 - Administração Geral#Erros e vieses da avaliação de desempenho]] | #4001583218 | curadoria |
+| 15 | [[P1 - Administração Geral#Métodos de avaliação de desempenho]] | #4001673762 | curadoria |
+| 16 | [[P1 - Administração Geral#Métodos de avaliação de desempenho]] | #4001581870 | curadoria |
+| 17 | [[P1 - Administração Geral#Métodos de avaliação de desempenho]] | #4001388429 | curadoria |
+| 18 | [[P1 - Administração Geral#Métodos de avaliação de desempenho]] | #4000871644 | curadoria |
+| 19 | [[P1 - Administração Geral#Métodos de avaliação de desempenho]] | #4000870840 | curadoria |
+| 21 | [[P1 - Administração Geral#Métodos de avaliação de desempenho]] | #4000762308 | curadoria |
+| 22 | [[P1 - Administração Geral#Métodos de avaliação de desempenho]] | #4000762312 | curadoria |

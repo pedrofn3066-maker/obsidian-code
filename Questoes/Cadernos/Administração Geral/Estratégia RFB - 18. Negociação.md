@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-17
 idCaderno: 992007514
 caderno: "Estratégia RFB · 18. Negociação"
 materia: Administração Geral
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Administração Geral/Estratégia RFB - 18. Negocia
 
 Questões FGV do PDF do curso (`inbox/RFB/Administracao-Geral/md/18. Negociação.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 1. No mapa de headings: 0.
+Questões: 1. No mapa de headings: 1.
 
-## (sem heading) (1)
+## Conceito e características da negociação (1)
 
 ### Q1 · #1737370419 · FGV Analista Portuário - Gestão Portuária (CODEBA) 2015 · sem resposta
 
@@ -85,3 +85,4 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Administração Geral#Conceito e características da negociação]] | #1737370419 | curadoria |

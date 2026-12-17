@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-17
 idCaderno: 983819393
 caderno: "Estratégia RFB · 11. Cultura e Clima"
 materia: Administração Geral
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Administração Geral/Estratégia RFB - 11. Cultura
 
 Questões FGV do PDF do curso (`inbox/RFB/Administracao-Geral/md/11. Cultura e Clima.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 21. No mapa de headings: 0.
+Questões: 21. No mapa de headings: 20.
 
-## (sem heading) (21)
+## Níveis da cultura: Schein e Hofstede (9)
 
 ### Q1 · #4001072793 · FGV Agente de Tributos Estaduais - Tecnologia da Informação (SEFAZ BA) 2022 · sem resposta
 
@@ -49,93 +49,6 @@ Gabarito: **A**
 > palavras, é o nível “visível”.
 >
 > O gabarito é a letra A.
-
-### Q2 · #4001605727 · FGV Analista Especializado - Analista Administrativo (IMBEL) 2021 · sem resposta
-
-*Indústria de Material Bélico do Brasil* · p. 51
-
-A equipe de recursos humanos da IMBEL é encarregada de  realizar uma pesquisa com os colaboradores da empresa.
-Essa  pesquisa, conforme recomendado pela Diretoria, tem o intuito de  identificar a percepção dos colaboradores sobre o
-ambiente de trabalho.
-Assinale a opção que indica o objetivo dessa pesquisa.
-
-- **A)** Identificar o recrutamento social.
-- **B)** Estabelecer uma seleção interna.
-- **C)** Avaliar o clima organizacional. ✅
-- **D)** Estudar tempos e movimentos.
-- **E)** Definir a reengenharia.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> O clima organizacional é a percepção que os membros da organização têm do ambiente de trabalho em determinado
-> momento.
->
->
-> O gabarito é a letra C.
-> 11.2.1 Clima Organizacional x Clima Psicológico X
-> Satisfação no Trabalho
-> Alguns autores fazem distinções entre clima organizacional e clima psicológico. Além disso,
-> outro conceito que está relacionado a esses assuntos e que aparece nas questões de prova é o
-> de satisfação no trabalho. Vejamos os conceitos e a diferenças entre eles:
-> Clima Organizacional: está relacionado às percepções compartilhadas pelos funcionários em
-> relação a diversos aspectos da empresa e do ambiente de trabalho.
-> Está relacionado a aspectos cognitivos (racionais) e tem natureza descritiva (pode ser
-> descrita, ou seja, pode ser objeto de constatação).
-> Clima Psicológico: está relacionado a percepção individual de cada funcionário em relação ao
-> ambiente de trabalho. Em outras palavras, é o significado afetivo da ligação individual de cada
-> pessoa com seu contexto de trabalho.
-> Está relacionado a aspectos afetivos (emocionais) e tem na natureza avaliativa (depende da
-> avaliação pessoal do indivíduo).
-> Satisfação no Trabalho: está relacionada à atitude do indivíduo para com o seu ambiente de
-> trabalho. Trata-se do julgamento avaliativo, positivo ou negativo, que o trabalhador faz sobre
-> seu trabalho ou sobre sua situação de trabalho.38
-> Está relacionado a aspectos cognitivos e afetivos e tem na natureza descritiva e avaliativa.
-> Clima Organizacional x Clima Psicológico X Satisfação no Trabalho
-
-### Q3 · #4002273855 · FGV Analista de Procuradoria - Administrativa (PGM Rio de Janeiro/RJ) 2025 · sem resposta
-
-*Procuradoria Geral do Município do Rio de Janeiro (RJ)* · p. 72
-
-No estudo do comportamento organizacional, clima e cultura são dois conceitos distintos, embora relacionados. Enquanto o
-clima organizacional reflete percepções atuais dos colaboradores sobre o ambiente de trabalho, a cultura organizacional
-remete a valores e práticas consolidados ao longo do tempo. Esses dois elementos influenciam diretamente o comportamento
-dos indivíduos nas organizações.
-Com base nessas definições, é correto afirmar que:
-
-- **A)** a cultura organizacional pode ser rapidamente modificada por ações gerenciais de curto prazo.
-- **B)** o clima organizacional refere-se ao conjunto de pressupostos psicossociais como crenças, normas recompensas, sendo atributo essencial à organização.
-- **C)** o clima organizacional representa os valores históricos e as tradições que moldam as decisões estratégicas da organização.
-- **D)** a cultura organizacional é mais estável e difícil de ser alterada no curto prazo, pois está enraizada na trajetória da organização. ✅
-- **E)** tanto o clima quanto a cultura organizacional são formados majoritariamente pelas percepções individuais dos empregados em relação à liderança.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A letra A está incorreta.
-> errada. Nada disso. Na cultura as mudanças ocorrem a médio/longo prazo  (mudanças demoram mais tempo para
-> acontecer).
-> A letra B está incorreta.
-> errada. Nada disso. O clima organizacional é a percepção que os membros da organização têm do ambiente de
-> trabalho em determinado momento. Em outras palavras, o clima organizacional consiste nas percepções comuns
-> (percepções compartilhadas) que os membros de uma organização possuem sobre diversos aspectos da empresa e
-> do ambiente de trabalho. O clima organizacional é um processo de natureza cognitiva (racional).
-> A letra C está incorreta.
-> errada. Nada disso. O clima organizacional é a percepção que os membros da organização têm do ambiente de
-> trabalho em determinado momento. Em outras palavras, o clima organizacional consiste nas percepções comuns
-> (percepções compartilhadas) que os membros de uma organização possuem sobre diversos aspectos da empresa e
-> do ambiente de trabalho. O clima organizacional é um processo de natureza cognitiva (racional).
-> A letra D está correta.
-> correta. Isso mesmo. A cultura organizacional é mais enraizada, mais difícil de ser mudada, é mais estável.
-> O gabarito é a letra D.
-> A letra E está incorreta.
-> errada. Nada disso. A cultura organizacional pode ser definida como um conjunto de valores, crenças, costumes,
-> hábitos, normas, símbolos, entre outros fatores, que são compartilhados pelos membros de uma organização e geram
-> determinados “padrões de comportamento coletivos”.
-> O clima organizacional é a percepção que os membros da organização têm do ambiente de trabalho em
-> determinado momento. Em outras palavras, o clima organizacional consiste nas percepções comuns (percepções
-> compartilhadas) que os membros de uma organização possuem sobre diversos aspectos da empresa e do ambiente de
-> trabalho. O clima organizacional é um processo de natureza cognitiva (racional).
 
 ### Q4 · #4002154451 · FGV Analista da Defensoria Pública - Analista em Administração - Classe A (DPE RO) 2025 · sem resposta
 
@@ -183,123 +96,6 @@ Gabarito: **B**
 > Trata-se do nível mais difícil de ser alterado. É uma dimensão subjetiva.
 > Por exemplo: pensamentos, sentimentos, percepções, crenças inconscientes, etc.
 > O gabarito é a letra B.
-
-### Q5 · #4001583215 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Administração (TJ AP) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado do Amapá* · p. 75
-
-Uma organização investe recursos significativos em treinamento e desenvolvimento de lideranças e de equipes, a fim de
-melhorar a comunicação e os aspectos comportamentais e de relacionamento. Com isso, a alta direção espera um impacto
-positivo no clima organizacional. A área de RH quer monitorar o clima organizacional, como forma de avaliar os resultados
-dos esforços de treinamento.
-
-São indicadores de clima organizacional, entre outros:
-
-- **A)** percentual de cargos de chefia ocupados por mulheres; percepção de equidade nas promoções;
-- **B)** grau de satisfação com os pares; número de empregados de alto desempenho;
-- **C)** grau de confiança nos superiores; número de acidentes de trabalho;
-- **D)** número de desligamentos voluntários; grau de diversidade da força de trabalho;
-- **E)** grau de satisfação com as políticas e práticas de recursos humanos; grau de satisfação com os superiores. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Alguns indicadores que auxiliam a avaliar o clima organizacional são os seguintes:
->
-> - Taxa de turnover: a rotatividade do pessoal (taxa de contratações e demissões).
->
-> - Tempo de permanência do funcionário na empresa.
->
-> - Taxa de absenteísmo: número de faltas e atrasos dos funcionários.
->
->
-> - Resultados das avaliações de desempenho: quedas no desempenho podem indicar que o funcionário está
-> desanimado (e isso pode se dar devido ao clima organizacional).
->
-> - Conflitos interpessoais e interdepartamentais: indicam a existência de "tensão".
->
-> - Greves: demonstram insatisfações generalizadas.
->
-> -Tipos de reclamações nos serviços médicos: os funcionários expõem problemas físicos e psicológicos nos serviços
-> médicos.
->
-> - Grau de satisfação dos funcionários com seus colegas de trabalho.
->
-> - Grau de satisfação dos funcionários com as políticas de recursos humanos da organização.
->
-> O gabarito é a letra E.
-
-### Q6 · #4001597201 · FGV Analista Legislativo - Administração (AL TO) 2024 · sem resposta
-
-*Assembleia Legislativa do Estado do Tocantins* · p. 76
-
-A cultura organizacional tem sido objeto de estudo por antropólogos e sociólogos ao longo de muitas décadas, resultando
-em diversas categorias e definições. Esses estudiosos exploraram as complexidades das interações humanas dentro
-do contexto organizacional, analisando os valores, crenças, normas, rituais e símbolos que moldam a identidade de uma
-organização.
-
-Assinale a opção que indica a categoria que compreende as normas implícitas, não escritas, para se adaptar à organização.
-
-- **A)** Regras do jogo. ✅
-- **B)** Metáforas raízes.
-- **C)** Rituais.
-- **D)** Celebrações.
-- **E)** Clima.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> De acordo com Schein41, as regras do jogo que consistem nas regras implícitas, não escritas, para se adaptar à
-> organização, “os macetes” que um novato deve aprender para ser aceito como membro, “o jeito que fazemos as coisas
->
-> aqui”.
->
-> O gabarito é a letra A.
-
-### Q7 · #4001581278 · FGV Analista Legislativo - Administrador (ALEP) 2024 · sem resposta
-
-*Assembleia Legislativa do Estado do Paraná* · p. 77
-
-A cultura organizacional é estudada há muito tempo por  antropólogos e sociólogos, o que resultou em várias categorias
-e definições.
-Relacione as categorias abaixo com suas respectivas definições.
-1. Clima
-2. Rituais
-3. Regras do jogo
-4. Metáforas raízes
-(  ) maneiras pelas quais os grupos evoluem para se retratar, que podem ou não ser reconhecidas conscientemente.
-(  ) normas implícitas, não escritas, para se adaptar à organização.
-(  ) maneiras como um grupo celebra acontecimentos marcantes que refletem valores ou ritos de passagem importantes.
-(  ) sensação transmitida em um grupo pelo layout físico e o modo como os membros da organização interagem entre si
-Assinale a opção que indica a relação correta na ordem apresentada.
-
-- **A)** 1 – 3 – 2 – 4.
-- **B)** 1 – 4 – 2 – 3.
-- **C)** 4 – 1 – 3 – 2.
-- **D)** 4 – 2 – 3 – 1.
-- **E)** 4 – 3 – 2 – 1. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> De acordo com Schein42:
->
-> Clima: A sensação transmitida em um grupo pelo layout físico e o modo como os membros da organização
-> interagem entre si, com clientes ou outros públicos externos. O clima, por vezes, é considerado um artefato da
-> cultura e analisado como um fenômeno distinto.
->
-> Rituais e celebrações formais: As maneiras como um grupo celebra acontecimentos marcantes que refletem
-> valores ou ritos de passagem importantes (como uma promoção, a conclusão de um projeto e realizações).
->
-> Regras do jogo: São as regras implícitas, não escritas, para se adaptar à organização, “os macetes” que um novato
-> deve aprender para ser aceito como membro, “o jeito que fazemos as coisas aqui”.
->
-> “Metáforas raízes” ou símbolos de integração: As maneiras pelas quais os grupos evoluem para se retratar, que
-> podem ou não ser reconhecidas conscientemente, mas se mostram nos prédios, no layout dos escritórios e em
-> outros artefatos materiais do grupo. Esse nível da cultura reflete a resposta emocional e estética dos membros, em
-> contraste com a resposta cognitiva ou avaliativa.
->
-> O gabarito é a letra E.
 
 ### Q8 · #4001581053 · FGV Agente Administrativo (CM Fortaleza/CE) 2024 · sem resposta
 
@@ -368,36 +164,6 @@ Gabarito: **A**
 >
 > O gabarito é a letra A.
 
-### Q10 · #4001605694 · FGV Analista Legislativo - Técnico Legislativo (CD) 2023 · sem resposta
-
-*Câmara dos Deputados* · p. 80
-
-A cultura organizacional desempenha papel importante no funcionamento de uma organização, influenciando a forma como
-os membros percebem, pensam e se comportam em relação aos desafios organizacionais.
-
-Em relação à cultura organizacional, assinale a afirmativa correta.
-
-- **A)** É composta principalmente por políticas e diretrizes escritas que orientam o comportamento dos funcionários.
-- **B)** Seus aspectos visíveis são os mais importantes para o bom funcionamento de uma organização.
-- **C)** É uma mistura de crenças, valores, comportamentos e normas que são exclusivamente informais e não têm impacto real sobre o desempenho organizacional.
-- **D)** Influencia a maneira como os membros de uma organização lidam com desafios externos e mantêm a coesão interna, incluindo aspectos visíveis e não visíveis. ✅
-- **E)** É um conceito teórico de pouca relevância prática nas operações diárias das organizações.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> De acordo com Schein43, a cultura organizacional pode ser definida como um padrão de  suposições
-> básicas compartilhadas pelos membros de uma organização (padrão este que foi “aprendido” pelo grupo à medida em
-> que esse grupo solucionava seus problemas de adaptação externa e de integração interna) e que funcionou bem o
-> suficiente a ponto de ser considerado “válido” e desejável para ser ensinado (transmitido) aos novos membros da
-> organização como a “maneira correta” de perceber, pensar e sentir-se em relação a aqueles problemas.
->
-> Alguns aspectos da cultura organizacional são mais visíveis e percebidos mais facilmente, enquanto outros são
-> menos visíveis e mais difíceis de serem percebidos.
->
->
-> O gabarito é a letra D.
-
 ### Q11 · #4001380007 · FGV Técnico - Perfil Interno (BB) 2023 · sem resposta
 
 *BB Tecnologia e Serviços* · p. 81
@@ -444,50 +210,6 @@ Gabarito: **A**
 >
 > O gabarito é a letra A.
 
-### Q13 · #4001064133 · FGV Analista Judiciário - Área Apoio Especializado - Administração (TJDFT) 2022 · sem resposta
-
-*Tribunal de Justiça do Distrito Federal e dos Territórios* · p. 82
-
-A cultura organizacional é um fenômeno complexo, que pode ser definido como “um sistema de valores compartilhado pelos
-membros que diferencia uma organização das demais” (Robbins, 2006, p. 375). A cultura influencia os comportamentos e a
-forma como os membros percebem a organização e respondem aos desafios enfrentados. Embora complexa, a cultura
-organizacional pode ser apreendida por algumas características básicas que permitem capturar sua essência.
-
-Entre essas características, podem-se destacar:
-
-- **A)** inovação e assunção de riscos; atenção aos gatekeepers;
-- **B)** orientação para a qualidade; flexibilidade;
-- **C)** orientação para custos; estabilidade;
-- **D)** orientação para resultados; abertura para o mercado;
-- **E)** atenção aos detalhes; agressividade. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Segundo Robbins, a cultura organizacional é composta por 07 características básicas44:
->
-> 1 - Inovação e assunção de riscos: O grau em que os funcionários são estimulados a inovar e a assumir riscos.
->
-> 2 - Atenção aos detalhes: O grau em que se espera que os funcionários demonstrem precisão, análise e atenção aos
-> detalhes.
->
->
-> 3 - Orientação para os resultados: O grau em que os dirigentes focam mais os resultados do que as técnicas e os
-> processos empregados para o seu alcance.
->
-> 4 - Orientação para as pessoas: O grau em que as decisões dos dirigentes levam em consideração o efeito dos
-> resultados sobre as pessoas dentro da organização.
->
-> 5 - Orientação para a equipe: O grau em que as atividades de trabalho são mais organizadas em termos de equipes do
-> que de indivíduos.
->
-> 6 – Agressividade: O grau em que as pessoas são competitivas e agressivas, em vez de dóceis e acomodadas.
->
-> 7 – Estabilidade: O grau em que as atividades organizacionais enfatizam a manutenção do status quo ao invés do
-> crescimento.
->
-> O gabarito é a letra E.
-
 ### Q14 · #4001033285 · FGV Assistente Administrativo (MP GO) 2022 · sem resposta
 
 *Ministério Público do Estado de Goiás* · p. 83
@@ -522,147 +244,6 @@ Gabarito: **D**
 > A letra E está incorreta.
 > Letra E: errada. Ambiente físico é exemplo de artefatos, que consistem no primeiro nível da cultura. É o nível mais
 > superficial (o nível mais “externo”). Em outras palavras, é o nível “visível”.
-
-### Q15 · #4001605713 · FGV Analista de Gestão Corporativa - Recursos Humanos (EPE) 2022 · sem resposta
-
-*Empresa de Pesquisa Energética* · p. 84
-
-A cultura organizacional é um aspecto relacionado à identidade  das organizações, que permite a criação de um senso
-de pertencimento aos seus membros.
-Para a manutenção e o reforço da cultura de uma organização, podem ser utilizados diferentes tipos de mecanismos. Assinale
-a opção que está relacionada aos chamados mecanismos secundários.
-
-- **A)** A forma de alocação de recursos.
-- **B)** Os critérios de recrutamento utilizados.
-- **C)** A maneira que os líderes reagem a crises.
-- **D)** Os rituais praticados na organização. ✅
-- **E)** A deliberação sobre a modelagem de papéis.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> De acordo com Schein, os mecanismos de fixação (ou criação / implementação) da cultura organizacional podem ser
-> divididos em45:
->
-> Mecanismos Primários (principais):
->
-> - Fatos que os líderes prestam atenção, medem e habitualmente controlam.
->
-> - Reação dos líderes a incidentes críticos e a crises organizacionais.
->
-> - Forma de alocação de recursos.
->
-> - Critérios de alocação de recompensas e status.
->
-> - Maneira como os líderes decidem sobre a modelagem de papéis, o ensino, e o coaching (treino) dentro da
-> organização.
->
-> - Critérios de recrutamento, seleção, promoção e demissão.
->
-> Mecanismos Secundários (de reforço):
->
-> - Desenho e estrutura organizacional.
->
-> - Sistemas e procedimentos organizacionais.
->
-> - Ritos e rituais da organização.
->
-> - Design do espaço físico, das fachadas e dos edifícios.
->
-> - Histórias sobre eventos e pessoas importantes.
->
-> - Declarações formais da filosofia, dos credos e dos códigos organizacionais.
->
->
-> O gabarito é a letra D.
-
-### Q16 · #4001605706 · FGV Analista de Gestão Corporativa - Recursos Humanos (EPE) 2022 · sem resposta ⚠️ figura
-
-*Empresa de Pesquisa Energética* · p. 86
-
-Considere uma pequena padaria familiar, na qual o as decisões são centralizadas na figura da mãe, matriarca da família. Além
-disso, o funcionamento dos processos internos se baseia, essencialmente, nos costumes e práticas habituais, sem quaisquer
-regras ou procedimentos estabelecidos formalmente.
-Analisando a situação apresentada sob a ótica de cultura organizacional, evidencia-se um exemplo de cultura
-
-- **A)** de papéis.
-- **B)** do poder. ✅
-- **C)** de tarefas.
-- **D)** de pessoa.
-- **E)** dos meios.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> É na Cultura do Poder o poder e as decisões são centralizados em uma única pessoa. Existem poucas regras, poucos
-> procedimentos, e as decisões são baseadas na influência do poder entre os membros da organização. É baseada no
-> "costume". O foco está nos resultados obtidos (e não nos meios). Normalmente é encontrado em pequenas
-> organizações e empresas familiares, onde quem detém o poder é o dono da empresa.
->
-> O gabarito é a letra B.
-
-### Q17 · #4000871651 · FGV Analista Judiciário - Especialidade Administrador (TJ RO) 2021 · sem resposta
-
-*Tribunal de Justiça do Estado de Rondônia* · p. 87
-
-A cultura organizacional pode ser entendida como “um sistema de valores compartilhado pelos membros que diferencia uma
-organização das demais” (Robbins, 2006, p. 375). Embora complexa, a cultura organizacional pode ser apreendida por
-algumas características básicas que permitem capturar sua essência.
-
-Entre essas características, podem-se destacar:
-
-- **A)** orientação para processos; orientação para a equipe;
-- **B)** orientação para resultados; estabilidade; ✅
-- **C)** orientação orgânica; atenção aos detalhes;
-- **D)** orientação para a tecnologia; agressividade;
-- **E)** inovação e assunção de riscos; cooperação.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Segundo Robbins, a cultura organizacional é composta por 07 características básicas46:
->
-> 1 - Inovação e assunção de riscos: O grau em que os funcionários são estimulados a inovar e a assumir riscos.
->
-> 2 - Atenção aos detalhes: O grau em que se espera que os funcionários demonstrem precisão, análise e atenção aos
-> detalhes.
->
-> 3 - Orientação para os resultados: O grau em que os dirigentes focam mais os resultados do que as técnicas e os
-> processos empregados para o seu alcance.
->
-> 4 - Orientação para as pessoas: O grau em que as decisões dos dirigentes levam em consideração o efeito dos
-> resultados sobre as pessoas dentro da organização.
->
-> 5 - Orientação para a equipe: O grau em que as atividades de trabalho são mais organizadas em termos de equipes do
-> que de indivíduos.
->
-> 6 – Agressividade: O grau em que as pessoas são competitivas e agressivas, em vez de dóceis e acomodadas.
->
-> 7 – Estabilidade: O grau em que as atividades organizacionais enfatizam a manutenção do status quo ao invés do
-> crescimento.
->
-> O gabarito é a letra B.
-
-### Q18 · #4001605731 · FGV Analista Especializado - Analista de Recursos Humanos (IMBEL) 2021 · sem resposta
-
-*Indústria de Material Bélico do Brasil* · p. 88
-
-Assinale a opção que indica o termo utilizado para se referir à identidade de uma organização que, além de influenciar
-determinados comportamentos, proporciona harmonização na relação dos funcionários.
-
-- **A)** Factoring.
-- **B)** Cultura organizacional. ✅
-- **C)** Inventário de recursos humanos.
-- **D)** Espiral do conhecimento.
-- **E)** Equilíbrio organizacional.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> É a cultura organizacional que consiste na “personalidade / identidade” da organização e que influencia o
-> comportamento das pessoas e a forma como os indivíduos enfrentam os problemas do dia a dia.
->
-> O gabarito é a letra B.
 
 ### Q19 · #4000869228 · FGV Analista de Recursos Humanos (FUNSAÚDE CE) 2021 · sem resposta
 
@@ -714,6 +295,142 @@ Gabarito: **B**
 > palavras, é o nível “visível”.
 >
 > O gabarito é a letra B.
+
+## Avaliação e pesquisa de clima (2)
+
+### Q2 · #4001605727 · FGV Analista Especializado - Analista Administrativo (IMBEL) 2021 · sem resposta
+
+*Indústria de Material Bélico do Brasil* · p. 51
+
+A equipe de recursos humanos da IMBEL é encarregada de  realizar uma pesquisa com os colaboradores da empresa.
+Essa  pesquisa, conforme recomendado pela Diretoria, tem o intuito de  identificar a percepção dos colaboradores sobre o
+ambiente de trabalho.
+Assinale a opção que indica o objetivo dessa pesquisa.
+
+- **A)** Identificar o recrutamento social.
+- **B)** Estabelecer uma seleção interna.
+- **C)** Avaliar o clima organizacional. ✅
+- **D)** Estudar tempos e movimentos.
+- **E)** Definir a reengenharia.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> O clima organizacional é a percepção que os membros da organização têm do ambiente de trabalho em determinado
+> momento.
+>
+>
+> O gabarito é a letra C.
+> 11.2.1 Clima Organizacional x Clima Psicológico X
+> Satisfação no Trabalho
+> Alguns autores fazem distinções entre clima organizacional e clima psicológico. Além disso,
+> outro conceito que está relacionado a esses assuntos e que aparece nas questões de prova é o
+> de satisfação no trabalho. Vejamos os conceitos e a diferenças entre eles:
+> Clima Organizacional: está relacionado às percepções compartilhadas pelos funcionários em
+> relação a diversos aspectos da empresa e do ambiente de trabalho.
+> Está relacionado a aspectos cognitivos (racionais) e tem natureza descritiva (pode ser
+> descrita, ou seja, pode ser objeto de constatação).
+> Clima Psicológico: está relacionado a percepção individual de cada funcionário em relação ao
+> ambiente de trabalho. Em outras palavras, é o significado afetivo da ligação individual de cada
+> pessoa com seu contexto de trabalho.
+> Está relacionado a aspectos afetivos (emocionais) e tem na natureza avaliativa (depende da
+> avaliação pessoal do indivíduo).
+> Satisfação no Trabalho: está relacionada à atitude do indivíduo para com o seu ambiente de
+> trabalho. Trata-se do julgamento avaliativo, positivo ou negativo, que o trabalhador faz sobre
+> seu trabalho ou sobre sua situação de trabalho.38
+> Está relacionado a aspectos cognitivos e afetivos e tem na natureza descritiva e avaliativa.
+> Clima Organizacional x Clima Psicológico X Satisfação no Trabalho
+
+### Q5 · #4001583215 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Administração (TJ AP) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado do Amapá* · p. 75
+
+Uma organização investe recursos significativos em treinamento e desenvolvimento de lideranças e de equipes, a fim de
+melhorar a comunicação e os aspectos comportamentais e de relacionamento. Com isso, a alta direção espera um impacto
+positivo no clima organizacional. A área de RH quer monitorar o clima organizacional, como forma de avaliar os resultados
+dos esforços de treinamento.
+
+São indicadores de clima organizacional, entre outros:
+
+- **A)** percentual de cargos de chefia ocupados por mulheres; percepção de equidade nas promoções;
+- **B)** grau de satisfação com os pares; número de empregados de alto desempenho;
+- **C)** grau de confiança nos superiores; número de acidentes de trabalho;
+- **D)** número de desligamentos voluntários; grau de diversidade da força de trabalho;
+- **E)** grau de satisfação com as políticas e práticas de recursos humanos; grau de satisfação com os superiores. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Alguns indicadores que auxiliam a avaliar o clima organizacional são os seguintes:
+>
+> - Taxa de turnover: a rotatividade do pessoal (taxa de contratações e demissões).
+>
+> - Tempo de permanência do funcionário na empresa.
+>
+> - Taxa de absenteísmo: número de faltas e atrasos dos funcionários.
+>
+>
+> - Resultados das avaliações de desempenho: quedas no desempenho podem indicar que o funcionário está
+> desanimado (e isso pode se dar devido ao clima organizacional).
+>
+> - Conflitos interpessoais e interdepartamentais: indicam a existência de "tensão".
+>
+> - Greves: demonstram insatisfações generalizadas.
+>
+> -Tipos de reclamações nos serviços médicos: os funcionários expõem problemas físicos e psicológicos nos serviços
+> médicos.
+>
+> - Grau de satisfação dos funcionários com seus colegas de trabalho.
+>
+> - Grau de satisfação dos funcionários com as políticas de recursos humanos da organização.
+>
+> O gabarito é a letra E.
+
+## Clima organizacional, clima psicológico e cultura × clima (2)
+
+### Q3 · #4002273855 · FGV Analista de Procuradoria - Administrativa (PGM Rio de Janeiro/RJ) 2025 · sem resposta
+
+*Procuradoria Geral do Município do Rio de Janeiro (RJ)* · p. 72
+
+No estudo do comportamento organizacional, clima e cultura são dois conceitos distintos, embora relacionados. Enquanto o
+clima organizacional reflete percepções atuais dos colaboradores sobre o ambiente de trabalho, a cultura organizacional
+remete a valores e práticas consolidados ao longo do tempo. Esses dois elementos influenciam diretamente o comportamento
+dos indivíduos nas organizações.
+Com base nessas definições, é correto afirmar que:
+
+- **A)** a cultura organizacional pode ser rapidamente modificada por ações gerenciais de curto prazo.
+- **B)** o clima organizacional refere-se ao conjunto de pressupostos psicossociais como crenças, normas recompensas, sendo atributo essencial à organização.
+- **C)** o clima organizacional representa os valores históricos e as tradições que moldam as decisões estratégicas da organização.
+- **D)** a cultura organizacional é mais estável e difícil de ser alterada no curto prazo, pois está enraizada na trajetória da organização. ✅
+- **E)** tanto o clima quanto a cultura organizacional são formados majoritariamente pelas percepções individuais dos empregados em relação à liderança.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A letra A está incorreta.
+> errada. Nada disso. Na cultura as mudanças ocorrem a médio/longo prazo  (mudanças demoram mais tempo para
+> acontecer).
+> A letra B está incorreta.
+> errada. Nada disso. O clima organizacional é a percepção que os membros da organização têm do ambiente de
+> trabalho em determinado momento. Em outras palavras, o clima organizacional consiste nas percepções comuns
+> (percepções compartilhadas) que os membros de uma organização possuem sobre diversos aspectos da empresa e
+> do ambiente de trabalho. O clima organizacional é um processo de natureza cognitiva (racional).
+> A letra C está incorreta.
+> errada. Nada disso. O clima organizacional é a percepção que os membros da organização têm do ambiente de
+> trabalho em determinado momento. Em outras palavras, o clima organizacional consiste nas percepções comuns
+> (percepções compartilhadas) que os membros de uma organização possuem sobre diversos aspectos da empresa e
+> do ambiente de trabalho. O clima organizacional é um processo de natureza cognitiva (racional).
+> A letra D está correta.
+> correta. Isso mesmo. A cultura organizacional é mais enraizada, mais difícil de ser mudada, é mais estável.
+> O gabarito é a letra D.
+> A letra E está incorreta.
+> errada. Nada disso. A cultura organizacional pode ser definida como um conjunto de valores, crenças, costumes,
+> hábitos, normas, símbolos, entre outros fatores, que são compartilhados pelos membros de uma organização e geram
+> determinados “padrões de comportamento coletivos”.
+> O clima organizacional é a percepção que os membros da organização têm do ambiente de trabalho em
+> determinado momento. Em outras palavras, o clima organizacional consiste nas percepções comuns (percepções
+> compartilhadas) que os membros de uma organização possuem sobre diversos aspectos da empresa e do ambiente de
+> trabalho. O clima organizacional é um processo de natureza cognitiva (racional).
 
 ### Q21 · #4002429366 · FGV Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - Analista de Recursos Humanos (AMAZUL) 2026 · sem resposta
 
@@ -990,9 +707,326 @@ Gabarito: **A**
 > 119
 > […]
 
+## Componentes e elementos da cultura (2)
+
+### Q6 · #4001597201 · FGV Analista Legislativo - Administração (AL TO) 2024 · sem resposta
+
+*Assembleia Legislativa do Estado do Tocantins* · p. 76
+
+A cultura organizacional tem sido objeto de estudo por antropólogos e sociólogos ao longo de muitas décadas, resultando
+em diversas categorias e definições. Esses estudiosos exploraram as complexidades das interações humanas dentro
+do contexto organizacional, analisando os valores, crenças, normas, rituais e símbolos que moldam a identidade de uma
+organização.
+
+Assinale a opção que indica a categoria que compreende as normas implícitas, não escritas, para se adaptar à organização.
+
+- **A)** Regras do jogo. ✅
+- **B)** Metáforas raízes.
+- **C)** Rituais.
+- **D)** Celebrações.
+- **E)** Clima.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> De acordo com Schein41, as regras do jogo que consistem nas regras implícitas, não escritas, para se adaptar à
+> organização, “os macetes” que um novato deve aprender para ser aceito como membro, “o jeito que fazemos as coisas
+>
+> aqui”.
+>
+> O gabarito é a letra A.
+
+### Q7 · #4001581278 · FGV Analista Legislativo - Administrador (ALEP) 2024 · sem resposta
+
+*Assembleia Legislativa do Estado do Paraná* · p. 77
+
+A cultura organizacional é estudada há muito tempo por  antropólogos e sociólogos, o que resultou em várias categorias
+e definições.
+Relacione as categorias abaixo com suas respectivas definições.
+1. Clima
+2. Rituais
+3. Regras do jogo
+4. Metáforas raízes
+(  ) maneiras pelas quais os grupos evoluem para se retratar, que podem ou não ser reconhecidas conscientemente.
+(  ) normas implícitas, não escritas, para se adaptar à organização.
+(  ) maneiras como um grupo celebra acontecimentos marcantes que refletem valores ou ritos de passagem importantes.
+(  ) sensação transmitida em um grupo pelo layout físico e o modo como os membros da organização interagem entre si
+Assinale a opção que indica a relação correta na ordem apresentada.
+
+- **A)** 1 – 3 – 2 – 4.
+- **B)** 1 – 4 – 2 – 3.
+- **C)** 4 – 1 – 3 – 2.
+- **D)** 4 – 2 – 3 – 1.
+- **E)** 4 – 3 – 2 – 1. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> De acordo com Schein42:
+>
+> Clima: A sensação transmitida em um grupo pelo layout físico e o modo como os membros da organização
+> interagem entre si, com clientes ou outros públicos externos. O clima, por vezes, é considerado um artefato da
+> cultura e analisado como um fenômeno distinto.
+>
+> Rituais e celebrações formais: As maneiras como um grupo celebra acontecimentos marcantes que refletem
+> valores ou ritos de passagem importantes (como uma promoção, a conclusão de um projeto e realizações).
+>
+> Regras do jogo: São as regras implícitas, não escritas, para se adaptar à organização, “os macetes” que um novato
+> deve aprender para ser aceito como membro, “o jeito que fazemos as coisas aqui”.
+>
+> “Metáforas raízes” ou símbolos de integração: As maneiras pelas quais os grupos evoluem para se retratar, que
+> podem ou não ser reconhecidas conscientemente, mas se mostram nos prédios, no layout dos escritórios e em
+> outros artefatos materiais do grupo. Esse nível da cultura reflete a resposta emocional e estética dos membros, em
+> contraste com a resposta cognitiva ou avaliativa.
+>
+> O gabarito é a letra E.
+
+## Funções, vantagens e barreiras da cultura (1)
+
+### Q10 · #4001605694 · FGV Analista Legislativo - Técnico Legislativo (CD) 2023 · sem resposta
+
+*Câmara dos Deputados* · p. 80
+
+A cultura organizacional desempenha papel importante no funcionamento de uma organização, influenciando a forma como
+os membros percebem, pensam e se comportam em relação aos desafios organizacionais.
+
+Em relação à cultura organizacional, assinale a afirmativa correta.
+
+- **A)** É composta principalmente por políticas e diretrizes escritas que orientam o comportamento dos funcionários.
+- **B)** Seus aspectos visíveis são os mais importantes para o bom funcionamento de uma organização.
+- **C)** É uma mistura de crenças, valores, comportamentos e normas que são exclusivamente informais e não têm impacto real sobre o desempenho organizacional.
+- **D)** Influencia a maneira como os membros de uma organização lidam com desafios externos e mantêm a coesão interna, incluindo aspectos visíveis e não visíveis. ✅
+- **E)** É um conceito teórico de pouca relevância prática nas operações diárias das organizações.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> De acordo com Schein43, a cultura organizacional pode ser definida como um padrão de  suposições
+> básicas compartilhadas pelos membros de uma organização (padrão este que foi “aprendido” pelo grupo à medida em
+> que esse grupo solucionava seus problemas de adaptação externa e de integração interna) e que funcionou bem o
+> suficiente a ponto de ser considerado “válido” e desejável para ser ensinado (transmitido) aos novos membros da
+> organização como a “maneira correta” de perceber, pensar e sentir-se em relação a aqueles problemas.
+>
+> Alguns aspectos da cultura organizacional são mais visíveis e percebidos mais facilmente, enquanto outros são
+> menos visíveis e mais difíceis de serem percebidos.
+>
+>
+> O gabarito é a letra D.
+
+## Conceito, dimensões, formação e características da cultura (3)
+
+### Q13 · #4001064133 · FGV Analista Judiciário - Área Apoio Especializado - Administração (TJDFT) 2022 · sem resposta
+
+*Tribunal de Justiça do Distrito Federal e dos Territórios* · p. 82
+
+A cultura organizacional é um fenômeno complexo, que pode ser definido como “um sistema de valores compartilhado pelos
+membros que diferencia uma organização das demais” (Robbins, 2006, p. 375). A cultura influencia os comportamentos e a
+forma como os membros percebem a organização e respondem aos desafios enfrentados. Embora complexa, a cultura
+organizacional pode ser apreendida por algumas características básicas que permitem capturar sua essência.
+
+Entre essas características, podem-se destacar:
+
+- **A)** inovação e assunção de riscos; atenção aos gatekeepers;
+- **B)** orientação para a qualidade; flexibilidade;
+- **C)** orientação para custos; estabilidade;
+- **D)** orientação para resultados; abertura para o mercado;
+- **E)** atenção aos detalhes; agressividade. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo Robbins, a cultura organizacional é composta por 07 características básicas44:
+>
+> 1 - Inovação e assunção de riscos: O grau em que os funcionários são estimulados a inovar e a assumir riscos.
+>
+> 2 - Atenção aos detalhes: O grau em que se espera que os funcionários demonstrem precisão, análise e atenção aos
+> detalhes.
+>
+>
+> 3 - Orientação para os resultados: O grau em que os dirigentes focam mais os resultados do que as técnicas e os
+> processos empregados para o seu alcance.
+>
+> 4 - Orientação para as pessoas: O grau em que as decisões dos dirigentes levam em consideração o efeito dos
+> resultados sobre as pessoas dentro da organização.
+>
+> 5 - Orientação para a equipe: O grau em que as atividades de trabalho são mais organizadas em termos de equipes do
+> que de indivíduos.
+>
+> 6 – Agressividade: O grau em que as pessoas são competitivas e agressivas, em vez de dóceis e acomodadas.
+>
+> 7 – Estabilidade: O grau em que as atividades organizacionais enfatizam a manutenção do status quo ao invés do
+> crescimento.
+>
+> O gabarito é a letra E.
+
+### Q17 · #4000871651 · FGV Analista Judiciário - Especialidade Administrador (TJ RO) 2021 · sem resposta
+
+*Tribunal de Justiça do Estado de Rondônia* · p. 87
+
+A cultura organizacional pode ser entendida como “um sistema de valores compartilhado pelos membros que diferencia uma
+organização das demais” (Robbins, 2006, p. 375). Embora complexa, a cultura organizacional pode ser apreendida por
+algumas características básicas que permitem capturar sua essência.
+
+Entre essas características, podem-se destacar:
+
+- **A)** orientação para processos; orientação para a equipe;
+- **B)** orientação para resultados; estabilidade; ✅
+- **C)** orientação orgânica; atenção aos detalhes;
+- **D)** orientação para a tecnologia; agressividade;
+- **E)** inovação e assunção de riscos; cooperação.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo Robbins, a cultura organizacional é composta por 07 características básicas46:
+>
+> 1 - Inovação e assunção de riscos: O grau em que os funcionários são estimulados a inovar e a assumir riscos.
+>
+> 2 - Atenção aos detalhes: O grau em que se espera que os funcionários demonstrem precisão, análise e atenção aos
+> detalhes.
+>
+> 3 - Orientação para os resultados: O grau em que os dirigentes focam mais os resultados do que as técnicas e os
+> processos empregados para o seu alcance.
+>
+> 4 - Orientação para as pessoas: O grau em que as decisões dos dirigentes levam em consideração o efeito dos
+> resultados sobre as pessoas dentro da organização.
+>
+> 5 - Orientação para a equipe: O grau em que as atividades de trabalho são mais organizadas em termos de equipes do
+> que de indivíduos.
+>
+> 6 – Agressividade: O grau em que as pessoas são competitivas e agressivas, em vez de dóceis e acomodadas.
+>
+> 7 – Estabilidade: O grau em que as atividades organizacionais enfatizam a manutenção do status quo ao invés do
+> crescimento.
+>
+> O gabarito é a letra B.
+
+### Q18 · #4001605731 · FGV Analista Especializado - Analista de Recursos Humanos (IMBEL) 2021 · sem resposta
+
+*Indústria de Material Bélico do Brasil* · p. 88
+
+Assinale a opção que indica o termo utilizado para se referir à identidade de uma organização que, além de influenciar
+determinados comportamentos, proporciona harmonização na relação dos funcionários.
+
+- **A)** Factoring.
+- **B)** Cultura organizacional. ✅
+- **C)** Inventário de recursos humanos.
+- **D)** Espiral do conhecimento.
+- **E)** Equilíbrio organizacional.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> É a cultura organizacional que consiste na “personalidade / identidade” da organização e que influencia o
+> comportamento das pessoas e a forma como os indivíduos enfrentam os problemas do dia a dia.
+>
+> O gabarito é a letra B.
+
+## Ritos, transmissão e mecanismos de fixação (1)
+
+### Q15 · #4001605713 · FGV Analista de Gestão Corporativa - Recursos Humanos (EPE) 2022 · sem resposta
+
+*Empresa de Pesquisa Energética* · p. 84
+
+A cultura organizacional é um aspecto relacionado à identidade  das organizações, que permite a criação de um senso
+de pertencimento aos seus membros.
+Para a manutenção e o reforço da cultura de uma organização, podem ser utilizados diferentes tipos de mecanismos. Assinale
+a opção que está relacionada aos chamados mecanismos secundários.
+
+- **A)** A forma de alocação de recursos.
+- **B)** Os critérios de recrutamento utilizados.
+- **C)** A maneira que os líderes reagem a crises.
+- **D)** Os rituais praticados na organização. ✅
+- **E)** A deliberação sobre a modelagem de papéis.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> De acordo com Schein, os mecanismos de fixação (ou criação / implementação) da cultura organizacional podem ser
+> divididos em45:
+>
+> Mecanismos Primários (principais):
+>
+> - Fatos que os líderes prestam atenção, medem e habitualmente controlam.
+>
+> - Reação dos líderes a incidentes críticos e a crises organizacionais.
+>
+> - Forma de alocação de recursos.
+>
+> - Critérios de alocação de recompensas e status.
+>
+> - Maneira como os líderes decidem sobre a modelagem de papéis, o ensino, e o coaching (treino) dentro da
+> organização.
+>
+> - Critérios de recrutamento, seleção, promoção e demissão.
+>
+> Mecanismos Secundários (de reforço):
+>
+> - Desenho e estrutura organizacional.
+>
+> - Sistemas e procedimentos organizacionais.
+>
+> - Ritos e rituais da organização.
+>
+> - Design do espaço físico, das fachadas e dos edifícios.
+>
+> - Histórias sobre eventos e pessoas importantes.
+>
+> - Declarações formais da filosofia, dos credos e dos códigos organizacionais.
+>
+>
+> O gabarito é a letra D.
+
+## (sem heading) (1)
+
+### Q16 · #4001605706 · FGV Analista de Gestão Corporativa - Recursos Humanos (EPE) 2022 · sem resposta ⚠️ figura
+
+*Empresa de Pesquisa Energética* · p. 86
+
+Considere uma pequena padaria familiar, na qual o as decisões são centralizadas na figura da mãe, matriarca da família. Além
+disso, o funcionamento dos processos internos se baseia, essencialmente, nos costumes e práticas habituais, sem quaisquer
+regras ou procedimentos estabelecidos formalmente.
+Analisando a situação apresentada sob a ótica de cultura organizacional, evidencia-se um exemplo de cultura
+
+- **A)** de papéis.
+- **B)** do poder. ✅
+- **C)** de tarefas.
+- **D)** de pessoa.
+- **E)** dos meios.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> É na Cultura do Poder o poder e as decisões são centralizados em uma única pessoa. Existem poucas regras, poucos
+> procedimentos, e as decisões são baseadas na influência do poder entre os membros da organização. É baseada no
+> "costume". O foco está nos resultados obtidos (e não nos meios). Normalmente é encontrado em pequenas
+> organizações e empresas familiares, onde quem detém o poder é o dono da empresa.
+>
+> O gabarito é a letra B.
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Administração Geral#Níveis da cultura: Schein e Hofstede]] | #4001072793 | curadoria |
+| 2 | [[P1 - Administração Geral#Avaliação e pesquisa de clima]] | #4001605727 | curadoria |
+| 3 | [[P1 - Administração Geral#Clima organizacional, clima psicológico e cultura × clima]] | #4002273855 | curadoria |
+| 4 | [[P1 - Administração Geral#Níveis da cultura: Schein e Hofstede]] | #4002154451 | curadoria |
+| 5 | [[P1 - Administração Geral#Avaliação e pesquisa de clima]] | #4001583215 | curadoria |
+| 6 | [[P1 - Administração Geral#Componentes e elementos da cultura]] | #4001597201 | curadoria |
+| 7 | [[P1 - Administração Geral#Componentes e elementos da cultura]] | #4001581278 | curadoria |
+| 8 | [[P1 - Administração Geral#Níveis da cultura: Schein e Hofstede]] | #4001581053 | curadoria |
+| 9 | [[P1 - Administração Geral#Níveis da cultura: Schein e Hofstede]] | #4001581896 | curadoria |
+| 10 | [[P1 - Administração Geral#Funções, vantagens e barreiras da cultura]] | #4001605694 | curadoria |
+| 11 | [[P1 - Administração Geral#Níveis da cultura: Schein e Hofstede]] | #4001380007 | curadoria |
+| 12 | [[P1 - Administração Geral#Níveis da cultura: Schein e Hofstede]] | #4001268695 | curadoria |
+| 13 | [[P1 - Administração Geral#Conceito, dimensões, formação e características da cultura]] | #4001064133 | curadoria |
+| 14 | [[P1 - Administração Geral#Níveis da cultura: Schein e Hofstede]] | #4001033285 | curadoria |
+| 15 | [[P1 - Administração Geral#Ritos, transmissão e mecanismos de fixação]] | #4001605713 | curadoria |
+| 17 | [[P1 - Administração Geral#Conceito, dimensões, formação e características da cultura]] | #4000871651 | curadoria |
+| 18 | [[P1 - Administração Geral#Conceito, dimensões, formação e características da cultura]] | #4001605731 | curadoria |
+| 19 | [[P1 - Administração Geral#Níveis da cultura: Schein e Hofstede]] | #4000869228 | curadoria |
+| 20 | [[P1 - Administração Geral#Níveis da cultura: Schein e Hofstede]] | #4000762183 | curadoria |
+| 21 | [[P1 - Administração Geral#Clima organizacional, clima psicológico e cultura × clima]] | #4002429366 | curadoria |

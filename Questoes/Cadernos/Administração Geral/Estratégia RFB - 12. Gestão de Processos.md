@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-17
 idCaderno: 953365148
 caderno: "Estratégia RFB · 12. Gestão de Processos"
 materia: Administração Geral
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Administração Geral/Estratégia RFB - 12. Gestão
 
 Questões FGV do PDF do curso (`inbox/RFB/Administracao-Geral/md/12. Gestão de Processos.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 32. No mapa de headings: 0.
+Questões: 32. No mapa de headings: 28.
 
-## (sem heading) (32)
+## Redesenho, reengenharia e mudança de paradigma (1)
 
 ### Q1 · #227278620 · FGV Gestão de Pessoas I (CM Salvador/BA) 2017 · sem resposta
 
@@ -82,6 +82,8 @@ Gabarito: **B**
 > padronização e os princípios definidos pela norma ISO 9000.
 > […]
 
+## Elementos, dono do processo e tipos de processos (10)
+
 ### Q2 · #4002426068 · FGV Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa - Técnico de Secretariado (AMAZUL) 2026 · sem resposta
 
 *Amazônia Azul Tecnologias de Defesa S.A.* · p. 127
@@ -107,216 +109,6 @@ Gabarito: **A**
 > funcionamento da organização. São equivalentes aos processos primários do Guia BPM CBOK.
 >
 > O gabarito é a letra A.
-
-### Q3 · #4002009553 · FGV Técnico Judiciário - Área Administrativa - Sem Especialidade (Poder Judiciário da União) 2025 · sem resposta
-
-*Tribunal Regional do Trabalho de Mato Grosso do Sul (24ª Região)* · p. 128
-
-A Gestão por Processos é uma abordagem que visa otimizar a eficiência organizacional ao focar na análise, na melhoria e na
-integração contínua dos fluxos de trabalho.
-Assinale a opção que apresenta, corretamente, a ferramenta de Gestão por Processos que permite estruturar hierarquicamente
-as causas de determinado problema ou oportunidade de melhoria.
-
-- **A)** Diagrama de Ishikawa. ✅
-- **B)** Gráfico de Tendência.
-- **C)** Histograma.
-- **D)** Gráfico de Dispersão.
-- **E)** Diagrama de Pareto.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> É o Diagrama de Ishikawa, também conhecido como Diagrama de Causa-Efeito, “Gráfico Espinha de Peixe”, Método
-> 4M ou Método 6M, que consiste em uma ferramenta que auxilia o gestor a identificar as causas de determinados
-> efeitos em um processo. Ou seja, essa ferramenta auxilia o gestor a identificar as causas que geram determinados
-> efeitos (ou problemas) e, consequentemente, “compreender” melhor um processo.
-> O gabarito é a letra A.
-
-### Q4 · #4002104118 · FGV Técnico - Polícia Institucional (MPU) 2025 · sem resposta
-
-*Ministério Público da União* · p. 129
-
-Paula é a gestora responsável pelo processo de emissão de certo tipo de documentação no órgão público em que trabalha.
-Ela vem constatando um aumento significativo no tempo de emissão da documentação e quer planejar melhorias no
-processo. Paula quer realizar as seguintes tarefas: mapear o conjunto das atividades envolvidas no processo de emissão da
-documentação e suas interações; e identificar as causas principais e secundárias da demora no processo de emissão da
-documentação.
-Para isso, Paula deve fazer uso das seguintes ferramentas, respectivamente:
-
-- **A)** fluxograma; 5W2H;
-- **B)** fluxograma; matriz GUT;
-- **C)** 5W2H; diagrama de Ishikawa;
-- **D)** diagrama de Ishikawa; 5W2H;
-- **E)** fluxograma; diagrama de Ishikawa. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vejamos cada uma das atividades destacadas pelo enunciado:
-> - mapear o conjunto das atividades envolvidas no processo de emissão da documentação e suas interações = O
-> Fluxograma, também chamado de Diagrama de Processos, é uma técnica que permite visualizar graficamente o
-> fluxo das atividades de determinado processo. O fluxograma consiste, portanto, em um gráfico que, através da
-> utilização de diferentes símbolos, demonstra o fluxo (ou a “sequência normal”) do trabalho e das atividades de um
-> processo. Em outras palavras, é um gráfico que representa o “passo a passo” do processo.
-> - identificar as causas principais e secundárias da demora no processo de emissão da documentação = O Diagrama de
-> Ishikawa, também conhecido como Diagrama de Causa-Efeito, “Gráfico Espinha de Peixe”, Método 4M ou Método
-> 6M, consiste em uma ferramenta que auxilia o gestor a identificar as causas de determinados efeitos em um processo.
-> Ou seja, essa ferramenta auxilia o gestor a identificar as causas que geram determinados efeitos (ou problemas) e,
-> consequentemente, “compreender” melhor um processo.
-> O gabarito é a letra E.
-
-### Q5 · #4002009560 · FGV Técnico Judiciário - Área Administrativa - Sem Especialidade (Poder Judiciário da União) 2025 · sem resposta
-
-*Tribunal Regional do Trabalho de Mato Grosso do Sul (24ª Região)* · p. 130
-
-O Tribunal de Contas de um determinado Estado resolveu implementar uma nova metodologia de gestão para melhoria
-contínua de seus processos. Assim, como responsáveis por área estratégica, nomeou
- João para a área de identificação de problemas, definição de metas, elaboração e implementação de planos de ação;  Lúcia para a área onde serão aplicadas as “correções de rumo” e a padronização das melhorias;  Jorge para a área de análise dos resultados obtidos, comparação com os objetivos iniciais e identificação de desvios.
-
-Considerando o Ciclo PDCA (P = planejar, D = fazer, C = verificar, A = agir), assinale a opção que mostra, corretamente, as
-etapas de cada responsável.
-
-- **A)** P = João; D = João; C = Jorge e A = Lúcia. ✅
-- **B)** P = João; D = Jorge; C = Lúcia e A = Lúcia.
-- **C)** P = Lúcia; D = João; C = Lúcia e A = Jorge.
-- **D)** P = Jorge; D = João; C = Lúcia e A = Jorge.
-- **E)** P = Jorge; D = Jorge; C = João e A = Lúcia.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vejamos:
->
-> João para a área de identificação de problemas, definição de metas, elaboração e implementação de planos de
-> ação = Plan (Planejar): Consiste em estalebecer os objetivos (de melhoria de desempenho) e os planos para alcançá-
-> los e; Do (Executar / Desenvolver / Fazer): Trata-se de executar aquilo que foi planejado. Essa etapa também envolve
-> o treinamento dos funcionários e a coleta de dados do que está sendo executado.
->
-> Jorge para a área de análise dos resultados obtidos, comparação com os objetivos iniciais e identificação de desvios.
-> = Check (Verificar / Checar): Consiste em verificar (checar) os resultados daquilo que foi executado.
->
-> Lúcia para a área onde serão aplicadas as “correções de rumo” e a padronização das melhorias =  Act (Agir
-> corretivamente): Trata-se de atuar corretivamente. Ou seja, se os resultados forem negativos, deve-se realizar ações
-> corretivas. Ou seja, busca-se encontrar as falhas do processo e corrigi-lás, com o objetivo de evitar que os problemas
-> ocorram novamente. Após essa etapa, o ciclo recomeça.
->
-> O gabarito é a letra A.
-> 2025
-> FGV
-> Prefeitura de Canaã dos Carajás (PA)
-
-### Q6 · #4002071598 · FGV Agente de Serviços Administrativos (Pref Canaã dos Carajás/PA) 2025 · sem resposta
-
-*Prefeitura de Canaã dos Carajás (PA)* · p. 132
-
-A qualidade no serviço público é uma característica essencial buscada por muitas gestões para garantir a satisfação e o bem-
-estar da população. Entre as ferramentas que podem auxiliar na melhoria contínua da qualidade da atividade pública, o
-Diagrama de Ishikawa, também conhecido como Diagrama de Espinha de Peixe, desempenha um papel importante.
-Assinale a opção que apresenta a função do Diagrama de Ishikawa, no contexto da gestão pública.
-
-- **A)** Discriminar a relação entre duas ou mais variáveis, permitindo evidenciar uma possível correlação.
-- **B)** Identificar e organizar em categorias causas de um problema específico, facilitando sua análise e resolução. ✅
-- **C)** Aplicar a atividades de planejamento, execução, verificação e ação, visando garantir melhorias incrementais.
-- **D)** Representar, de forma gráfica, as etapas sequenciais das atividades, permitindo a compreensão do fluxo de trabalho.
-- **E)** Monitorar a estabilidade de um processo ao longo de um período, estabelecendo limites superiores e inferiores para identificar desvios.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> O Diagrama de Ishikawa, também conhecido como Diagrama de Causa-Efeito, “Gráfico Espinha de Peixe”, Método
-> 4M ou Método 6M, é uma ferramenta que auxilia o gestor a identificar as causas de determinado problema. Ou seja,
-> essa ferramenta auxilia o gestor a identificar as causas e, consequentemente, “compreender” melhor um processo ou
-> um problema. Em outras palavras, o Diagrama de Ishikawa permite ao gestor “visualizar” e “entender” quais são as
-> causas que estão gerando determinados efeitos (problemas/defeitos).
-> Portanto, a única alternativa que trouxe um conceito relacionado ao diagrama de Ishikawa foi a letra B (Identificar e
-> organizar em categorias causas de um problema específico, facilitando sua análise e resolução).
-> O gabarito é a letra B.
-
-### Q7 · #4001875785 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão Governamental (Pref Niterói/RJ) 2024 · sem resposta
-
-*Prefeitura de Niterói (RJ)* · p. 133
-
-A Administração da Qualidade e a Gestão por Processos caminham juntas ao focar na melhoria contínua, eficiência e
-satisfação do cliente, otimizando fluxos de trabalho e garantindo que os produtos e serviços atendam aos mais altos padrões
-de qualidade.
-A respeito do processo de negócio, assinale a afirmativa correta.
-
-- **A)** A realização de atividades sem um objetivo específico.
-- **B)** A transformação de insumos (entradas) em bens ou serviços (saídas) que atendam aos clientes. ✅
-- **C)** A utilização de recursos sem adicionar valor ao produto.
-- **D)** A entrega de bens ou serviços sem considerar a satisfação dos clientes.
-- **E)** A realização de tarefas independentes, sem conexão entre elas.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Processo é um conjunto de atividades inter-relacionadas, sequencialmente e logicamente estruturadas e encadeadas,
-> por meio das quais as entradas/inputs (insumos) são transformadas (processamento) em saídas/outputs (produtos /
-> serviços).
->
-> Em outras palavras, um processo consiste em “dividir” o trabalho em diversas “etapas” sequenciais e lógicas (estruturar
-> uma cadeia de valor), com o objetivo de agregar valor aos insumos (entradas) produzindo produtos e serviços (saídas)
-> que atendam e satisfaçam às necessidades de clientes internos e externos.
->
-> O gabarito é a letra B.
-
-### Q8 · #4001850922 · FGV Analista de Tecnologia da Informação - Análise de Negócios - Análise de Negócio de TI (DATAPREV) 2024 · sem resposta
-
-*Empresa de Tecnologia e Informações da Previdência Social* · p. 134
-
-Recentemente, uma grande empresa de logística começou a perceber que seus processos operacionais estavam se
-desencontrando. Isso estava causando alguns atrasos nas entregas e insatisfação dos clientes. Para resolver o problema, a
-diretoria resolveu reformular o fluxo de trabalho por meio da reengenharia de processos, com o objetivo de repensar como as
-coisas estavam sendo feitas. O plano incluía uma abordagem de melhoria contínua e, claro, mapear a hierarquia dos
-processos era uma das prioridades. A empresa queria ter certeza de que cada etapa estivesse no lugar certo.
-
-Agora, se pensarmos na hierarquia, a ordem correta, começando pelos processos mais amplos até os mais detalhados, é:
-
-- **A)** Tarefa, Atividades, Processo, Subprocesso, Macroprocesso.
-- **B)** Macroprocesso, Subprocesso, Processo, Atividades, Tarefa.
-- **C)** Macroprocesso, Processo, Subprocesso, Atividades, Tarefa. ✅
-- **D)** Processo, Macroprocesso, Atividades, Tarefa, Subprocesso.
-- **E)** Subprocesso, Processo, Macroprocesso, Tarefa, Atividades.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Os níveis de detalhamento dos processos são os seguintes: (do maior “nível hierárquico” para o menor “nível
-> hierárquico”): Macroprocesso, Processo, Subprocesso, Atividade, Tarefa.
->
-> O gabarito é a letra C.
-
-### Q9 · #4001850901 · FGV Analista de Tecnologia da Informação - Análise de Negócios - Análise de Negócio de TI (DATAPREV) 2024 · sem resposta
-
-*Empresa de Tecnologia e Informações da Previdência Social* · p. 135
-
-Quando falamos sobre as diferenças entre a gestão por processos e a gestão funcional tradicional, é correto afirmar que
-
-- **A)** a gestão funcional se concentra em otimizar os processos de ponta a ponta, enquanto a gestão por processos foca em áreas específicas dentro da empresa.
-- **B)** a gestão por processos melhora a eficiência da empresa ao integrar atividades entre os departamentos, quebrando aquelas barreiras que existem entre as áreas. ✅
-- **C)** a gestão funcional é mais flexível e ajuda a empresa a se adaptar melhor às mudanças do mercado do que à gestão por processos.
-- **D)** na gestão por processos, a comunicação é restrita a um departamento, diferente da gestão funcional, que promove a comunicação entre diferentes áreas.
-- **E)** a gestão por processos não incentiva a melhoria contínua, já que seu foco está em estruturas hierárquicas muito rígidas.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vamos à avaliação da solução em cada alternativa:
->
-> A letra A está incorreta.
-> Letra A: errada. Nada disso. É a gestão por processos que se concentra em otimizar os processos de ponta a ponta.
-> A gestão funcional foca em áreas específicas dentro da empresa.
-> A letra B está correta.
-> Letra B: correta. Isso mesmo! Na gestão por processos ocorre a “eliminação de barreiras dentro da empresa,
-> possibilitando a visualização da organização como um todo e uma maior inter-relação entre os diferentes agentes da
-> cadeia de valor (cliente, fornecedor, executores do processo)87.“
-> A letra C está incorreta.
-> Letra C: errada. Nada disso. A gestão por processos é mais flexível.
-> A letra D está incorreta.
-> Letra D: errada. Nada disso. A gestão por processos que promove a comunicação entre diferentes áreas.
-> A letra E está incorreta.
-> Letra E: errada. É na gestão funcional que as tarefas executadas sob rígida supervisão hierárquica e a estrutura
-> organizacional tem como características a estrutura hierárquica, departamentalização/vertical.
 
 ### Q10 · #4001726140 · FGV Auditor de Controle Externo - Área Administrativa - Especialidade Administração (TCE PA) 2024 · sem resposta
 
@@ -403,148 +195,6 @@ Gabarito: **B**
 > [!quote]- Comentário do professor (Estratégia)
 > São os Processos de Gerenciamento (Gerenciais / de Gestão) que têm por objetivo monitorar, medir, controlar e
 > avaliar as atividades, com o objetivo de administrar o presente e o futuro do negócio organizacional.
->
-> O gabarito é a letra B.
-
-### Q13 · #4001629227 · FGV Analista Judiciário - Área Meio (TJ MS) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Mato Grosso do Sul* · p. 138
-
-Elisa foi contratada recentemente para um cargo de gerente na  área financeira de uma organização. Ela recebeu a
-incumbência  de analisar o processo de contas a pagar, a fim de elaborar ações  para melhoria do processo. Antes de propor
-qualquer ação, Elisa  gostaria de mapear o conjunto das atividades envolvidas e suas  interações, para compreender melhor a
-lógica de funcionamento do processo de trabalho.
-Para tal, é adequada a seguinte ferramenta:
-
-- **A)** gráfico de Pareto;
-- **B)** matriz GUT;
-- **C)** fluxograma; ✅
-- **D)** folha de verificação;
-- **E)** 5W2H.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> É o Fluxograma, também chamado de Diagrama de Processos, que consiste em uma técnica que permite visualizar
-> graficamente o fluxo das atividades de determinado processo. O fluxograma consiste, portanto, em um gráfico que,
-> através da utilização de diferentes símbolos, demonstra o fluxo (ou a “sequência normal”) do trabalho e das atividades
-> de um processo. Em outras palavras, é um gráfico que representa o “passo a passo” do processo. O fluxograma
-> representa um importante instrumento para a compreensão e a análise do funcionamento dos processos.
-> O gabarito é a letra C.
-
-### Q14 · #4001582743 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Controle Interno (TJ AP) 2024 · sem resposta ⚠️ figura
-
-*Tribunal de Justiça do Estado do Amapá* · p. 139
-
-Os analistas responsáveis pelo desenho de processos numa organização costumam utilizar o BPMN para a notação gráfica,
-onde cada figura é responsável por simbolizar algo referente ao processo. Ao mapear um processo em uma organização
-pública, um analista precisava representar caminhos alternativos ou paralelos e não sabia qual figura utilizar.
-
-Um especialista no assunto deverá recomendar o uso de um(a):
-
-- **A)** círculo;
-- **B)** losango; ✅
-- **C)** quadrado;
-- **D)** retângulo;
-- **E)** seta.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Existem 04 “grandes grupos” de símbolos no BPMN. São eles:
->
-> Atividades: trata-se da ação que é executada (ou seja, o trabalho que é realizado). São representados por
-> quadrados/retângulos com cantos arredondados.
->
-> Eventos: são episódios que delimitam alguma ocorrência (por exemplo, o início ou o fim de um processo). São
-> representados por círculos.
->
-> Gateways: tratam-se de “pontos de desvio” que irão determinar o caminho que o processo irá seguir. São os pontos
-> que exigem algum tipo de tomada de decisão. São também chamados de “gatilhos”. São representados por losangos
-> (“diamantes”).
->
-> Conectores: são símbolos que ligam diferentes elementos em um fluxo de processo.
->
-> O gabarito é a letra B.
-
-### Q15 · #4001572161 · FGV Analista Administrativo - Administrativa (DNIT) 2024 · sem resposta ⚠️ fórmula
-
-*Departamento Nacional de Infraestrutura de Transportes* · p. 140
-
-O diagrama de processos tem como objetivo listar as fases do processo de forma simples e rápida, utilizando símbolos
-padronizados que representam ações.
-
-Assinale a opção que indica significado do símbolo que representa uma ação de operação.
-
-- **A)** 
-- **B)**  ✅
-- **C)** 
-- **D)** 
-- **E)** 
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> De acordo com Cury88, os símbolos básicos utilizados nos fluxogramas verticais e adminsitrativos são os seguintes:
-> O gabarito é a letra B.
-
-### Q16 · #4001516095 · FGV Auditor de Controle Interno - Administração (Pref Belo Horizonte/MG) 2024 · sem resposta
-
-*Prefeitura de Belo Horizonte (MG)* · p. 142
-
-O Business Process Model and Notation (BPMN) é um padrão de notação elaborado para facilitar a modelagem de processos,
-por meio da utilização de símbolos e regras de significado compartilhado.
-
-No que se refere aos grupos de símbolos utilizados no BPMN, assinale a afirmativa correta.
-
-- **A)** Os conectores podem ser de diferentes tipos, como, por exemplo, exclusivos, inclusivos e paralelos.
-- **B)** Os gateways, ou pontos de desvio, são representados por setas direcionais.
-- **C)** As tarefas de regras de negócio fazem parte dos símbolos de atividades. ✅
-- **D)** Os eventos são pontos que exigem algum tipo de decisão, sendo representados por losangos.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vejamos alguns exemplos dos símbolos utilizados no BPMN89:
->
-> Interface gráfica do usuário Descrição gerada automaticamente
->
-> A letra A está incorreta.
-> Letra A: errada. Nada disso. São os Gateways que podem ser exclusivos, inclusivos e paralelos.
-> A letra B está incorreta.
-> Letra B: errada. Nada disso. Os Gateways são representados por losangos.
-> A letra C está correta.
-> Letra C: correta. Isso mesmo. A “tarefa de regra de negócio” faz parte das atividades.
-> A letra D está incorreta.
-> Letra D: errada. Nada disso. Os Eventos são episódios que delimitam alguma ocorrência (por exemplo, o início ou o
-> fim de um processo). São representados por círculos.
->
-> São os Gateways que consistem em “pontos de desvio” que irão determinar o caminho que o processo irá seguir. São
-> os pontos que exigem algum tipo de tomada de decisão. São também chamados de “gatilhos”. São representados por
-> losangos (“diamantes”).
->
-> O gabarito é a letra C.
-
-### Q17 · #4001516097 · FGV Auditor de Controle Interno - Administração (Pref Belo Horizonte/MG) 2024 · sem resposta
-
-*Prefeitura de Belo Horizonte (MG)* · p. 144
-
-O Guia BPM CBPOK (3.0) estabelece um conjunto de níveis para identificar a maturidade de determinada organização em
-relação à sua capacidade de gerenciamento de processos.
-
-Sobre os níveis de maturidade, assinale a opção que compreende o nível 2 (gerenciado).
-
-- **A)** Os objetivos organizacionais estão conectados ao foco no cliente, permitindo que os defeitos sejam prevenidos a qualquer tempo e a inovação seja permanente.
-- **B)** Alguns indicadores e métricas de tempo, custo e qualidade, são definidos de forma que seja possível repetir o procedimento e satisfazer os compromissos primários. ✅
-- **C)** As ações de melhorias proativas permitem que a organização feche as lacunas entre a capacidade atual e a requerida para alcançar os objetivos.
-- **D)** A execução dos processos por meio de práticas ad hoc, garantindo o entendimento e o controle das variações de resultados encontrados nos processos.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> No Nível 2 Gerenciado, são definidos alguns indicadores, métricas e medidas de tempo, capacidade, custo e
-> qualidade. Busca-se gerenciar o trabalho para que seja possível repetir o procedimento e satisfazer os
-> compromissos primários dos grupos de trabalho. Esse nível está relacionado à Capacidade de Gestão de Projetos.
 >
 > O gabarito é a letra B.
 
@@ -836,134 +486,172 @@ Gabarito: **C**
 > errada. São os processos de suporte que consistem nos processos que dão suporte aos processos primários e
 > também aos processos gerenciais.
 
-### Q24 · #4001379635 · FGV Analista - Perfil Interno (BB) 2023 · sem resposta
+## Ferramentas da qualidade (2)
 
-*BB Tecnologia e Serviços* · p. 155
+### Q3 · #4002009553 · FGV Técnico Judiciário - Área Administrativa - Sem Especialidade (Poder Judiciário da União) 2025 · sem resposta
 
-Acerca da gestão por processos, modelo de gerenciamento que foca em mapear e aprimorar os processos
-organizacionais, analise as afirmativas a seguir.
+*Tribunal Regional do Trabalho de Mato Grosso do Sul (24ª Região)* · p. 128
 
-I. O uso da técnica de Reengenharia repensa os processos de forma incremental, sem mudanças que causem quebra
-de paradigmas.
+A Gestão por Processos é uma abordagem que visa otimizar a eficiência organizacional ao focar na análise, na melhoria e na
+integração contínua dos fluxos de trabalho.
+Assinale a opção que apresenta, corretamente, a ferramenta de Gestão por Processos que permite estruturar hierarquicamente
+as causas de determinado problema ou oportunidade de melhoria.
 
-II. A gestão por processos é fundamentada por uma disposição horizontalizada das funções.
-
-III. A compreensão dos processos de negócios, também conhecido por “AS-IS”, representa a área de desenho de processo.
-
-Está(ão) em harmonia com a gestão por processos,
-
-- **A)** I, apenas.
-- **B)** II, apenas. ✅
-- **C)** III, apenas.
-- **D)** I e II, apenas.
-- **E)** I e III, apenas.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A primeira assertiva está errada. Nada disso. A Reengenharia consiste em realizar uma nova e diferente “engenharia”
-> da estrutura organizacional. Ou seja, trata-se de uma reconstrução total dos processos fundamentais da
-> organização. A reengenharia descarta todos os processos existentes e vai em busca de outros totalmente novos. A
-> reengenharia “parte do zero”.
->
-> A segunda assertiva está correta. De fato, com relação à estrutura organizacional, a gestão por processos
-> fundamentada em equipes de processos/horizontal.
->
-> A terceira assertiva está errada. Nada disso. É a Análise de Processos que envolve a compreensão dos processos de
-> negócio, levando em consideração a eficiência e a eficácia dos processos frente aos objetivos para os quais esses
-> processos foram desenhados. O foco é compreender os processos atuais (em vista disso, a área análise de processos
-> também é conhecida pelo termo “AS-IS”).
->
-> O Desenho de Processos, por sua vez, corresponde à área que trata da formulação (criação) de novos processos,
-> bem como da especificação de como esses processos irão funcionar, e da forma como esses processos serão medidos,
-> controlados e gerenciados pela organização. O foco é a criação de um modelo futuro de processos (em vista disso, a
-> área desenho de processos também é conhecida pelo termo “TO-BE”).
->
-> O gabarito é a letra B.
-
-### Q25 · #4001463419 · FGV Técnico de Controle Interno (CGM Rio de Janeiro) 2023 · sem resposta ⚠️ figura
-
-*Controladoria-Geral do Município do Rio de Janeiro (RJ)* · p. 156
-
-O desenho de processos numa organização costuma ser fundamental para identificação de riscos, oportunidades de
-melhorias, dentre outros benefícios. O Business Process Model and Notation (BPMN) é uma notação gráfica largamente
-
-utilizada para mapear os processos de negócio de uma organização, em que cada figura é responsável por simbolizar algo
-referente ao processo.
-
-A figura que representa um evento é um(a):
-
-- **A)** círculo; ✅
-- **B)** losango;
-- **C)** quadrado;
-- **D)** retângulo;
-- **E)** seta.
+- **A)** Diagrama de Ishikawa. ✅
+- **B)** Gráfico de Tendência.
+- **C)** Histograma.
+- **D)** Gráfico de Dispersão.
+- **E)** Diagrama de Pareto.
 
 Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
-> Existem 04 “grandes grupos” de símbolos no BPMN. São eles:
->
-> Atividades: trata-se da ação que é executada (ou seja, o trabalho que é realizado). São representados por
-> quadrados/retângulos com cantos arredondados.
->
-> Eventos: são episódios que delimitam alguma ocorrência (por exemplo, o início ou o fim de um processo). São
-> representados por círculos.
->
-> Gateways: tratam-se de “pontos de desvio” que irão determinar o caminho que o processo irá seguir. São os pontos
-> que exigem algum tipo de tomada de decisão. São também chamados de “gatilhos”. São representados por losangos
-> (“diamantes”).
->
-> Conectores: são símbolos que ligam diferentes elementos em um fluxo de processo.
->
+> É o Diagrama de Ishikawa, também conhecido como Diagrama de Causa-Efeito, “Gráfico Espinha de Peixe”, Método
+> 4M ou Método 6M, que consiste em uma ferramenta que auxilia o gestor a identificar as causas de determinados
+> efeitos em um processo. Ou seja, essa ferramenta auxilia o gestor a identificar as causas que geram determinados
+> efeitos (ou problemas) e, consequentemente, “compreender” melhor um processo.
 > O gabarito é a letra A.
 
-### Q26 · #4001263475 · FGV Técnico Judiciário - Área Administrativa - Sem Especialidade (Poder Judiciário da União) 2022 · sem resposta
+### Q6 · #4002071598 · FGV Agente de Serviços Administrativos (Pref Canaã dos Carajás/PA) 2025 · sem resposta
 
-*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 157
+*Prefeitura de Canaã dos Carajás (PA)* · p. 132
 
-Caso um gestor queira aplicar a gestão de processos em sua organização, deve
+A qualidade no serviço público é uma característica essencial buscada por muitas gestões para garantir a satisfação e o bem-
+estar da população. Entre as ferramentas que podem auxiliar na melhoria contínua da qualidade da atividade pública, o
+Diagrama de Ishikawa, também conhecido como Diagrama de Espinha de Peixe, desempenha um papel importante.
+Assinale a opção que apresenta a função do Diagrama de Ishikawa, no contexto da gestão pública.
 
-- **A)** controlar atividades realizadas por meio de rígida supervisão hierárquica.
-- **B)** desenvolver metas e objetivos exclusivos de cada uma das áreas.
-- **C)** fundamentar a estrutura organizacional em equipes horizontais. ✅
-- **D)** priorizar programas de capacitação relacionados à função desempenhada.
-- **E)** organizar as tarefas em procedimentos rotineiros e lineares.
+- **A)** Discriminar a relação entre duas ou mais variáveis, permitindo evidenciar uma possível correlação.
+- **B)** Identificar e organizar em categorias causas de um problema específico, facilitando sua análise e resolução. ✅
+- **C)** Aplicar a atividades de planejamento, execução, verificação e ação, visando garantir melhorias incrementais.
+- **D)** Representar, de forma gráfica, as etapas sequenciais das atividades, permitindo a compreensão do fluxo de trabalho.
+- **E)** Monitorar a estabilidade de um processo ao longo de um período, estabelecendo limites superiores e inferiores para identificar desvios.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> O Diagrama de Ishikawa, também conhecido como Diagrama de Causa-Efeito, “Gráfico Espinha de Peixe”, Método
+> 4M ou Método 6M, é uma ferramenta que auxilia o gestor a identificar as causas de determinado problema. Ou seja,
+> essa ferramenta auxilia o gestor a identificar as causas e, consequentemente, “compreender” melhor um processo ou
+> um problema. Em outras palavras, o Diagrama de Ishikawa permite ao gestor “visualizar” e “entender” quais são as
+> causas que estão gerando determinados efeitos (problemas/defeitos).
+> Portanto, a única alternativa que trouxe um conceito relacionado ao diagrama de Ishikawa foi a letra B (Identificar e
+> organizar em categorias causas de um problema específico, facilitando sua análise e resolução).
+> O gabarito é a letra B.
+
+## Técnicas de modelagem e de coleta de dados (2)
+
+### Q4 · #4002104118 · FGV Técnico - Polícia Institucional (MPU) 2025 · sem resposta
+
+*Ministério Público da União* · p. 129
+
+Paula é a gestora responsável pelo processo de emissão de certo tipo de documentação no órgão público em que trabalha.
+Ela vem constatando um aumento significativo no tempo de emissão da documentação e quer planejar melhorias no
+processo. Paula quer realizar as seguintes tarefas: mapear o conjunto das atividades envolvidas no processo de emissão da
+documentação e suas interações; e identificar as causas principais e secundárias da demora no processo de emissão da
+documentação.
+Para isso, Paula deve fazer uso das seguintes ferramentas, respectivamente:
+
+- **A)** fluxograma; 5W2H;
+- **B)** fluxograma; matriz GUT;
+- **C)** 5W2H; diagrama de Ishikawa;
+- **D)** diagrama de Ishikawa; 5W2H;
+- **E)** fluxograma; diagrama de Ishikawa. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vejamos cada uma das atividades destacadas pelo enunciado:
+> - mapear o conjunto das atividades envolvidas no processo de emissão da documentação e suas interações = O
+> Fluxograma, também chamado de Diagrama de Processos, é uma técnica que permite visualizar graficamente o
+> fluxo das atividades de determinado processo. O fluxograma consiste, portanto, em um gráfico que, através da
+> utilização de diferentes símbolos, demonstra o fluxo (ou a “sequência normal”) do trabalho e das atividades de um
+> processo. Em outras palavras, é um gráfico que representa o “passo a passo” do processo.
+> - identificar as causas principais e secundárias da demora no processo de emissão da documentação = O Diagrama de
+> Ishikawa, também conhecido como Diagrama de Causa-Efeito, “Gráfico Espinha de Peixe”, Método 4M ou Método
+> 6M, consiste em uma ferramenta que auxilia o gestor a identificar as causas de determinados efeitos em um processo.
+> Ou seja, essa ferramenta auxilia o gestor a identificar as causas que geram determinados efeitos (ou problemas) e,
+> consequentemente, “compreender” melhor um processo.
+> O gabarito é a letra E.
+
+### Q16 · #4001516095 · FGV Auditor de Controle Interno - Administração (Pref Belo Horizonte/MG) 2024 · sem resposta
+
+*Prefeitura de Belo Horizonte (MG)* · p. 142
+
+O Business Process Model and Notation (BPMN) é um padrão de notação elaborado para facilitar a modelagem de processos,
+por meio da utilização de símbolos e regras de significado compartilhado.
+
+No que se refere aos grupos de símbolos utilizados no BPMN, assinale a afirmativa correta.
+
+- **A)** Os conectores podem ser de diferentes tipos, como, por exemplo, exclusivos, inclusivos e paralelos.
+- **B)** Os gateways, ou pontos de desvio, são representados por setas direcionais.
+- **C)** As tarefas de regras de negócio fazem parte dos símbolos de atividades. ✅
+- **D)** Os eventos são pontos que exigem algum tipo de decisão, sendo representados por losangos.
 
 Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
-> Com relação à estrutura organizacional, a gestão por processos fundamentada em equipes de processos/horizontal.
+> Vejamos alguns exemplos dos símbolos utilizados no BPMN89:
+>
+> Interface gráfica do usuário Descrição gerada automaticamente
+>
+> A letra A está incorreta.
+> Letra A: errada. Nada disso. São os Gateways que podem ser exclusivos, inclusivos e paralelos.
+> A letra B está incorreta.
+> Letra B: errada. Nada disso. Os Gateways são representados por losangos.
+> A letra C está correta.
+> Letra C: correta. Isso mesmo. A “tarefa de regra de negócio” faz parte das atividades.
+> A letra D está incorreta.
+> Letra D: errada. Nada disso. Os Eventos são episódios que delimitam alguma ocorrência (por exemplo, o início ou o
+> fim de um processo). São representados por círculos.
+>
+> São os Gateways que consistem em “pontos de desvio” que irão determinar o caminho que o processo irá seguir. São
+> os pontos que exigem algum tipo de tomada de decisão. São também chamados de “gatilhos”. São representados por
+> losangos (“diamantes”).
 >
 > O gabarito é a letra C.
 
-### Q27 · #4001064242 · FGV Analista Judiciário - Área Apoio Especializado - Administração (TJDFT) 2022 · sem resposta
+## Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP (4)
 
-*Tribunal de Justiça do Distrito Federal e dos Territórios* · p. 158
+### Q5 · #4002009560 · FGV Técnico Judiciário - Área Administrativa - Sem Especialidade (Poder Judiciário da União) 2025 · sem resposta
 
-O mapeamento de processo envolve descrever os processos em termos de como as atividades relacionam-se entre si. Há
-muitas técnicas que podem ser usadas para mapeamento do processo, todas identificando os diferentes tipos de atividades
-que ocorrem durante o processo e mostrando o fluxo de materiais, pessoas ou informações que o percorrem. Os símbolos do
-mapeamento do processo são usados para classificar os diferentes tipos de atividade.
+*Tribunal Regional do Trabalho de Mato Grosso do Sul (24ª Região)* · p. 130
 
-O símbolo de um quadrado e o símbolo de um círculo comumente representam, respectivamente:
+O Tribunal de Contas de um determinado Estado resolveu implementar uma nova metodologia de gestão para melhoria
+contínua de seus processos. Assim, como responsáveis por área estratégica, nomeou
+ João para a área de identificação de problemas, definição de metas, elaboração e implementação de planos de ação;  Lúcia para a área onde serão aplicadas as “correções de rumo” e a padronização das melhorias;  Jorge para a área de análise dos resultados obtidos, comparação com os objetivos iniciais e identificação de desvios.
 
-- **A)** atraso e transporte;
-- **B)** estoque e inspeção;
-- **C)** inspeção e operação; ✅
-- **D)** operação e atraso;
-- **E)** transporte e estoque.
+Considerando o Ciclo PDCA (P = planejar, D = fazer, C = verificar, A = agir), assinale a opção que mostra, corretamente, as
+etapas de cada responsável.
 
-Gabarito: **C**
+- **A)** P = João; D = João; C = Jorge e A = Lúcia. ✅
+- **B)** P = João; D = Jorge; C = Lúcia e A = Lúcia.
+- **C)** P = Lúcia; D = João; C = Lúcia e A = Jorge.
+- **D)** P = Jorge; D = João; C = Lúcia e A = Jorge.
+- **E)** P = Jorge; D = Jorge; C = João e A = Lúcia.
+
+Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
-> Vejamos 90:
+> Vejamos:
 >
+> João para a área de identificação de problemas, definição de metas, elaboração e implementação de planos de
+> ação = Plan (Planejar): Consiste em estalebecer os objetivos (de melhoria de desempenho) e os planos para alcançá-
+> los e; Do (Executar / Desenvolver / Fazer): Trata-se de executar aquilo que foi planejado. Essa etapa também envolve
+> o treinamento dos funcionários e a coleta de dados do que está sendo executado.
 >
+> Jorge para a área de análise dos resultados obtidos, comparação com os objetivos iniciais e identificação de desvios.
+> = Check (Verificar / Checar): Consiste em verificar (checar) os resultados daquilo que foi executado.
 >
-> Portanto, o quadrado representa verificação/inspeção e o círculo representa operação.
+> Lúcia para a área onde serão aplicadas as “correções de rumo” e a padronização das melhorias =  Act (Agir
+> corretivamente): Trata-se de atuar corretivamente. Ou seja, se os resultados forem negativos, deve-se realizar ações
+> corretivas. Ou seja, busca-se encontrar as falhas do processo e corrigi-lás, com o objetivo de evitar que os problemas
+> ocorram novamente. Após essa etapa, o ciclo recomeça.
 >
-> O gabarito é a letra C.
+> O gabarito é a letra A.
+> 2025
+> FGV
+> Prefeitura de Canaã dos Carajás (PA)
 
 ### Q28 · #4001849468 · FGV Supervisor - Administrador (IMBEL) 2021 · sem resposta
 
@@ -991,28 +679,6 @@ Gabarito: **B**
 > uso de recursos).
 >
 > O gabarito é a letra B.
-
-### Q29 · #4000869192 · FGV Fundação Regional de Saúde do Estado do Ceará (CE) 2021 · sem resposta
-
-*Fundação Regional de Saúde do Estado do Ceará (CE)* · p. 159
-
-Analista Administrativo - Qualquer Formação de Nível Superior (FUNSAÚDE CE)
-O processo de mapeamento dos fluxos mais importantes dentro de uma organização, permitindo que a empresa conheça e
-compreenda suas vantagens competitivas, está relacionado ao conceito de
-
-- **A)** análise de custo-benefício.
-- **B)** blueprinting.
-- **C)** diamante competitivo.
-- **D)** análise da cadeia de valor. ✅
-- **E)** análise ABC.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A análise da cadeia de valor permite que a empresa compreenda quais as partes de suas operações geram mais valor
-> e quais as melhores formas para a organização implementar suas estratégias genéricas. Trata-se do mapeamento dos
-> fluxos mais importantes dentro da organização.
-> O gabarito é a letra D.
 
 ### Q30 · #4000762229 · FGV Supervisor - Administrador (IMBEL) 2021 · sem resposta
 
@@ -1091,6 +757,362 @@ Gabarito: **C**
 > os problemas ocorram novamente. Após essa etapa, o ciclo recomeça.
 > Portanto, apenas a assertiva III está correta.
 > O gabarito é a letra C.
+
+## Conceito de processo e gestão por processos (3)
+
+### Q7 · #4001875785 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão Governamental (Pref Niterói/RJ) 2024 · sem resposta
+
+*Prefeitura de Niterói (RJ)* · p. 133
+
+A Administração da Qualidade e a Gestão por Processos caminham juntas ao focar na melhoria contínua, eficiência e
+satisfação do cliente, otimizando fluxos de trabalho e garantindo que os produtos e serviços atendam aos mais altos padrões
+de qualidade.
+A respeito do processo de negócio, assinale a afirmativa correta.
+
+- **A)** A realização de atividades sem um objetivo específico.
+- **B)** A transformação de insumos (entradas) em bens ou serviços (saídas) que atendam aos clientes. ✅
+- **C)** A utilização de recursos sem adicionar valor ao produto.
+- **D)** A entrega de bens ou serviços sem considerar a satisfação dos clientes.
+- **E)** A realização de tarefas independentes, sem conexão entre elas.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Processo é um conjunto de atividades inter-relacionadas, sequencialmente e logicamente estruturadas e encadeadas,
+> por meio das quais as entradas/inputs (insumos) são transformadas (processamento) em saídas/outputs (produtos /
+> serviços).
+>
+> Em outras palavras, um processo consiste em “dividir” o trabalho em diversas “etapas” sequenciais e lógicas (estruturar
+> uma cadeia de valor), com o objetivo de agregar valor aos insumos (entradas) produzindo produtos e serviços (saídas)
+> que atendam e satisfaçam às necessidades de clientes internos e externos.
+>
+> O gabarito é a letra B.
+
+### Q9 · #4001850901 · FGV Analista de Tecnologia da Informação - Análise de Negócios - Análise de Negócio de TI (DATAPREV) 2024 · sem resposta
+
+*Empresa de Tecnologia e Informações da Previdência Social* · p. 135
+
+Quando falamos sobre as diferenças entre a gestão por processos e a gestão funcional tradicional, é correto afirmar que
+
+- **A)** a gestão funcional se concentra em otimizar os processos de ponta a ponta, enquanto a gestão por processos foca em áreas específicas dentro da empresa.
+- **B)** a gestão por processos melhora a eficiência da empresa ao integrar atividades entre os departamentos, quebrando aquelas barreiras que existem entre as áreas. ✅
+- **C)** a gestão funcional é mais flexível e ajuda a empresa a se adaptar melhor às mudanças do mercado do que à gestão por processos.
+- **D)** na gestão por processos, a comunicação é restrita a um departamento, diferente da gestão funcional, que promove a comunicação entre diferentes áreas.
+- **E)** a gestão por processos não incentiva a melhoria contínua, já que seu foco está em estruturas hierárquicas muito rígidas.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vamos à avaliação da solução em cada alternativa:
+>
+> A letra A está incorreta.
+> Letra A: errada. Nada disso. É a gestão por processos que se concentra em otimizar os processos de ponta a ponta.
+> A gestão funcional foca em áreas específicas dentro da empresa.
+> A letra B está correta.
+> Letra B: correta. Isso mesmo! Na gestão por processos ocorre a “eliminação de barreiras dentro da empresa,
+> possibilitando a visualização da organização como um todo e uma maior inter-relação entre os diferentes agentes da
+> cadeia de valor (cliente, fornecedor, executores do processo)87.“
+> A letra C está incorreta.
+> Letra C: errada. Nada disso. A gestão por processos é mais flexível.
+> A letra D está incorreta.
+> Letra D: errada. Nada disso. A gestão por processos que promove a comunicação entre diferentes áreas.
+> A letra E está incorreta.
+> Letra E: errada. É na gestão funcional que as tarefas executadas sob rígida supervisão hierárquica e a estrutura
+> organizacional tem como características a estrutura hierárquica, departamentalização/vertical.
+
+### Q26 · #4001263475 · FGV Técnico Judiciário - Área Administrativa - Sem Especialidade (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 157
+
+Caso um gestor queira aplicar a gestão de processos em sua organização, deve
+
+- **A)** controlar atividades realizadas por meio de rígida supervisão hierárquica.
+- **B)** desenvolver metas e objetivos exclusivos de cada uma das áreas.
+- **C)** fundamentar a estrutura organizacional em equipes horizontais. ✅
+- **D)** priorizar programas de capacitação relacionados à função desempenhada.
+- **E)** organizar as tarefas em procedimentos rotineiros e lineares.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Com relação à estrutura organizacional, a gestão por processos fundamentada em equipes de processos/horizontal.
+>
+> O gabarito é a letra C.
+
+## Níveis de detalhamento e de maturidade (2)
+
+### Q8 · #4001850922 · FGV Analista de Tecnologia da Informação - Análise de Negócios - Análise de Negócio de TI (DATAPREV) 2024 · sem resposta
+
+*Empresa de Tecnologia e Informações da Previdência Social* · p. 134
+
+Recentemente, uma grande empresa de logística começou a perceber que seus processos operacionais estavam se
+desencontrando. Isso estava causando alguns atrasos nas entregas e insatisfação dos clientes. Para resolver o problema, a
+diretoria resolveu reformular o fluxo de trabalho por meio da reengenharia de processos, com o objetivo de repensar como as
+coisas estavam sendo feitas. O plano incluía uma abordagem de melhoria contínua e, claro, mapear a hierarquia dos
+processos era uma das prioridades. A empresa queria ter certeza de que cada etapa estivesse no lugar certo.
+
+Agora, se pensarmos na hierarquia, a ordem correta, começando pelos processos mais amplos até os mais detalhados, é:
+
+- **A)** Tarefa, Atividades, Processo, Subprocesso, Macroprocesso.
+- **B)** Macroprocesso, Subprocesso, Processo, Atividades, Tarefa.
+- **C)** Macroprocesso, Processo, Subprocesso, Atividades, Tarefa. ✅
+- **D)** Processo, Macroprocesso, Atividades, Tarefa, Subprocesso.
+- **E)** Subprocesso, Processo, Macroprocesso, Tarefa, Atividades.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Os níveis de detalhamento dos processos são os seguintes: (do maior “nível hierárquico” para o menor “nível
+> hierárquico”): Macroprocesso, Processo, Subprocesso, Atividade, Tarefa.
+>
+> O gabarito é a letra C.
+
+### Q17 · #4001516097 · FGV Auditor de Controle Interno - Administração (Pref Belo Horizonte/MG) 2024 · sem resposta
+
+*Prefeitura de Belo Horizonte (MG)* · p. 144
+
+O Guia BPM CBPOK (3.0) estabelece um conjunto de níveis para identificar a maturidade de determinada organização em
+relação à sua capacidade de gerenciamento de processos.
+
+Sobre os níveis de maturidade, assinale a opção que compreende o nível 2 (gerenciado).
+
+- **A)** Os objetivos organizacionais estão conectados ao foco no cliente, permitindo que os defeitos sejam prevenidos a qualquer tempo e a inovação seja permanente.
+- **B)** Alguns indicadores e métricas de tempo, custo e qualidade, são definidos de forma que seja possível repetir o procedimento e satisfazer os compromissos primários. ✅
+- **C)** As ações de melhorias proativas permitem que a organização feche as lacunas entre a capacidade atual e a requerida para alcançar os objetivos.
+- **D)** A execução dos processos por meio de práticas ad hoc, garantindo o entendimento e o controle das variações de resultados encontrados nos processos.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> No Nível 2 Gerenciado, são definidos alguns indicadores, métricas e medidas de tempo, capacidade, custo e
+> qualidade. Busca-se gerenciar o trabalho para que seja possível repetir o procedimento e satisfazer os
+> compromissos primários dos grupos de trabalho. Esse nível está relacionado à Capacidade de Gestão de Projetos.
+>
+> O gabarito é a letra B.
+
+## Mapeamento e modelagem; fluxogramas (1)
+
+### Q13 · #4001629227 · FGV Analista Judiciário - Área Meio (TJ MS) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Mato Grosso do Sul* · p. 138
+
+Elisa foi contratada recentemente para um cargo de gerente na  área financeira de uma organização. Ela recebeu a
+incumbência  de analisar o processo de contas a pagar, a fim de elaborar ações  para melhoria do processo. Antes de propor
+qualquer ação, Elisa  gostaria de mapear o conjunto das atividades envolvidas e suas  interações, para compreender melhor a
+lógica de funcionamento do processo de trabalho.
+Para tal, é adequada a seguinte ferramenta:
+
+- **A)** gráfico de Pareto;
+- **B)** matriz GUT;
+- **C)** fluxograma; ✅
+- **D)** folha de verificação;
+- **E)** 5W2H.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> É o Fluxograma, também chamado de Diagrama de Processos, que consiste em uma técnica que permite visualizar
+> graficamente o fluxo das atividades de determinado processo. O fluxograma consiste, portanto, em um gráfico que,
+> através da utilização de diferentes símbolos, demonstra o fluxo (ou a “sequência normal”) do trabalho e das atividades
+> de um processo. Em outras palavras, é um gráfico que representa o “passo a passo” do processo. O fluxograma
+> representa um importante instrumento para a compreensão e a análise do funcionamento dos processos.
+> O gabarito é a letra C.
+
+## (sem heading) (4)
+
+### Q14 · #4001582743 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Controle Interno (TJ AP) 2024 · sem resposta ⚠️ figura
+
+*Tribunal de Justiça do Estado do Amapá* · p. 139
+
+Os analistas responsáveis pelo desenho de processos numa organização costumam utilizar o BPMN para a notação gráfica,
+onde cada figura é responsável por simbolizar algo referente ao processo. Ao mapear um processo em uma organização
+pública, um analista precisava representar caminhos alternativos ou paralelos e não sabia qual figura utilizar.
+
+Um especialista no assunto deverá recomendar o uso de um(a):
+
+- **A)** círculo;
+- **B)** losango; ✅
+- **C)** quadrado;
+- **D)** retângulo;
+- **E)** seta.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Existem 04 “grandes grupos” de símbolos no BPMN. São eles:
+>
+> Atividades: trata-se da ação que é executada (ou seja, o trabalho que é realizado). São representados por
+> quadrados/retângulos com cantos arredondados.
+>
+> Eventos: são episódios que delimitam alguma ocorrência (por exemplo, o início ou o fim de um processo). São
+> representados por círculos.
+>
+> Gateways: tratam-se de “pontos de desvio” que irão determinar o caminho que o processo irá seguir. São os pontos
+> que exigem algum tipo de tomada de decisão. São também chamados de “gatilhos”. São representados por losangos
+> (“diamantes”).
+>
+> Conectores: são símbolos que ligam diferentes elementos em um fluxo de processo.
+>
+> O gabarito é a letra B.
+
+### Q15 · #4001572161 · FGV Analista Administrativo - Administrativa (DNIT) 2024 · sem resposta ⚠️ fórmula
+
+*Departamento Nacional de Infraestrutura de Transportes* · p. 140
+
+O diagrama de processos tem como objetivo listar as fases do processo de forma simples e rápida, utilizando símbolos
+padronizados que representam ações.
+
+Assinale a opção que indica significado do símbolo que representa uma ação de operação.
+
+- **A)** 
+- **B)**  ✅
+- **C)** 
+- **D)** 
+- **E)** 
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> De acordo com Cury88, os símbolos básicos utilizados nos fluxogramas verticais e adminsitrativos são os seguintes:
+> O gabarito é a letra B.
+
+### Q25 · #4001463419 · FGV Técnico de Controle Interno (CGM Rio de Janeiro) 2023 · sem resposta ⚠️ figura
+
+*Controladoria-Geral do Município do Rio de Janeiro (RJ)* · p. 156
+
+O desenho de processos numa organização costuma ser fundamental para identificação de riscos, oportunidades de
+melhorias, dentre outros benefícios. O Business Process Model and Notation (BPMN) é uma notação gráfica largamente
+
+utilizada para mapear os processos de negócio de uma organização, em que cada figura é responsável por simbolizar algo
+referente ao processo.
+
+A figura que representa um evento é um(a):
+
+- **A)** círculo; ✅
+- **B)** losango;
+- **C)** quadrado;
+- **D)** retângulo;
+- **E)** seta.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Existem 04 “grandes grupos” de símbolos no BPMN. São eles:
+>
+> Atividades: trata-se da ação que é executada (ou seja, o trabalho que é realizado). São representados por
+> quadrados/retângulos com cantos arredondados.
+>
+> Eventos: são episódios que delimitam alguma ocorrência (por exemplo, o início ou o fim de um processo). São
+> representados por círculos.
+>
+> Gateways: tratam-se de “pontos de desvio” que irão determinar o caminho que o processo irá seguir. São os pontos
+> que exigem algum tipo de tomada de decisão. São também chamados de “gatilhos”. São representados por losangos
+> (“diamantes”).
+>
+> Conectores: são símbolos que ligam diferentes elementos em um fluxo de processo.
+>
+> O gabarito é a letra A.
+
+### Q27 · #4001064242 · FGV Analista Judiciário - Área Apoio Especializado - Administração (TJDFT) 2022 · sem resposta
+
+*Tribunal de Justiça do Distrito Federal e dos Territórios* · p. 158
+
+O mapeamento de processo envolve descrever os processos em termos de como as atividades relacionam-se entre si. Há
+muitas técnicas que podem ser usadas para mapeamento do processo, todas identificando os diferentes tipos de atividades
+que ocorrem durante o processo e mostrando o fluxo de materiais, pessoas ou informações que o percorrem. Os símbolos do
+mapeamento do processo são usados para classificar os diferentes tipos de atividade.
+
+O símbolo de um quadrado e o símbolo de um círculo comumente representam, respectivamente:
+
+- **A)** atraso e transporte;
+- **B)** estoque e inspeção;
+- **C)** inspeção e operação; ✅
+- **D)** operação e atraso;
+- **E)** transporte e estoque.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vejamos 90:
+>
+>
+>
+> Portanto, o quadrado representa verificação/inspeção e o círculo representa operação.
+>
+> O gabarito é a letra C.
+
+## Guia BPM CBOK e áreas de conhecimento (1)
+
+### Q24 · #4001379635 · FGV Analista - Perfil Interno (BB) 2023 · sem resposta
+
+*BB Tecnologia e Serviços* · p. 155
+
+Acerca da gestão por processos, modelo de gerenciamento que foca em mapear e aprimorar os processos
+organizacionais, analise as afirmativas a seguir.
+
+I. O uso da técnica de Reengenharia repensa os processos de forma incremental, sem mudanças que causem quebra
+de paradigmas.
+
+II. A gestão por processos é fundamentada por uma disposição horizontalizada das funções.
+
+III. A compreensão dos processos de negócios, também conhecido por “AS-IS”, representa a área de desenho de processo.
+
+Está(ão) em harmonia com a gestão por processos,
+
+- **A)** I, apenas.
+- **B)** II, apenas. ✅
+- **C)** III, apenas.
+- **D)** I e II, apenas.
+- **E)** I e III, apenas.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A primeira assertiva está errada. Nada disso. A Reengenharia consiste em realizar uma nova e diferente “engenharia”
+> da estrutura organizacional. Ou seja, trata-se de uma reconstrução total dos processos fundamentais da
+> organização. A reengenharia descarta todos os processos existentes e vai em busca de outros totalmente novos. A
+> reengenharia “parte do zero”.
+>
+> A segunda assertiva está correta. De fato, com relação à estrutura organizacional, a gestão por processos
+> fundamentada em equipes de processos/horizontal.
+>
+> A terceira assertiva está errada. Nada disso. É a Análise de Processos que envolve a compreensão dos processos de
+> negócio, levando em consideração a eficiência e a eficácia dos processos frente aos objetivos para os quais esses
+> processos foram desenhados. O foco é compreender os processos atuais (em vista disso, a área análise de processos
+> também é conhecida pelo termo “AS-IS”).
+>
+> O Desenho de Processos, por sua vez, corresponde à área que trata da formulação (criação) de novos processos,
+> bem como da especificação de como esses processos irão funcionar, e da forma como esses processos serão medidos,
+> controlados e gerenciados pela organização. O foco é a criação de um modelo futuro de processos (em vista disso, a
+> área desenho de processos também é conhecida pelo termo “TO-BE”).
+>
+> O gabarito é a letra B.
+
+## Porter: cinco forças, estratégias genéricas e cadeia de valor (1)
+
+### Q29 · #4000869192 · FGV Fundação Regional de Saúde do Estado do Ceará (CE) 2021 · sem resposta
+
+*Fundação Regional de Saúde do Estado do Ceará (CE)* · p. 159
+
+Analista Administrativo - Qualquer Formação de Nível Superior (FUNSAÚDE CE)
+O processo de mapeamento dos fluxos mais importantes dentro de uma organização, permitindo que a empresa conheça e
+compreenda suas vantagens competitivas, está relacionado ao conceito de
+
+- **A)** análise de custo-benefício.
+- **B)** blueprinting.
+- **C)** diamante competitivo.
+- **D)** análise da cadeia de valor. ✅
+- **E)** análise ABC.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A análise da cadeia de valor permite que a empresa compreenda quais as partes de suas operações geram mais valor
+> e quais as melhores formas para a organização implementar suas estratégias genéricas. Trata-se do mapeamento dos
+> fluxos mais importantes dentro da organização.
+> O gabarito é a letra D.
+
+## Benchmarking, 5S e PDSA (1)
 
 ### Q32 · #4000762337 · FGV Analista Especializado - Analista de Recursos Humanos (IMBEL) 2021 · sem resposta
 
@@ -1257,3 +1279,31 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Administração Geral#Redesenho, reengenharia e mudança de paradigma]] | #227278620 | curadoria |
+| 2 | [[P1 - Administração Geral#Elementos, dono do processo e tipos de processos]] | #4002426068 | curadoria |
+| 3 | [[P1 - Administração Geral#Ferramentas da qualidade]] | #4002009553 | curadoria |
+| 4 | [[P1 - Administração Geral#Técnicas de modelagem e de coleta de dados]] | #4002104118 | curadoria |
+| 5 | [[P1 - Administração Geral#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]] | #4002009560 | curadoria |
+| 6 | [[P1 - Administração Geral#Ferramentas da qualidade]] | #4002071598 | curadoria |
+| 7 | [[P1 - Administração Geral#Conceito de processo e gestão por processos]] | #4001875785 | curadoria |
+| 8 | [[P1 - Administração Geral#Níveis de detalhamento e de maturidade]] | #4001850922 | curadoria |
+| 9 | [[P1 - Administração Geral#Conceito de processo e gestão por processos]] | #4001850901 | curadoria |
+| 10 | [[P1 - Administração Geral#Elementos, dono do processo e tipos de processos]] | #4001726140 | curadoria |
+| 11 | [[P1 - Administração Geral#Elementos, dono do processo e tipos de processos]] | #4001692196 | curadoria |
+| 12 | [[P1 - Administração Geral#Elementos, dono do processo e tipos de processos]] | #4001726388 | curadoria |
+| 13 | [[P1 - Administração Geral#Mapeamento e modelagem; fluxogramas]] | #4001629227 | curadoria |
+| 16 | [[P1 - Administração Geral#Técnicas de modelagem e de coleta de dados]] | #4001516095 | curadoria |
+| 17 | [[P1 - Administração Geral#Níveis de detalhamento e de maturidade]] | #4001516097 | curadoria |
+| 18 | [[P1 - Administração Geral#Elementos, dono do processo e tipos de processos]] | #4001623480 | curadoria |
+| 19 | [[P1 - Administração Geral#Elementos, dono do processo e tipos de processos]] | #4001508271 | curadoria |
+| 20 | [[P1 - Administração Geral#Elementos, dono do processo e tipos de processos]] | #4001508273 | curadoria |
+| 21 | [[P1 - Administração Geral#Elementos, dono do processo e tipos de processos]] | #4001597193 | curadoria |
+| 22 | [[P1 - Administração Geral#Elementos, dono do processo e tipos de processos]] | #4001581328 | curadoria |
+| 23 | [[P1 - Administração Geral#Elementos, dono do processo e tipos de processos]] | #4001762492 | curadoria |
+| 24 | [[P1 - Administração Geral#Guia BPM CBOK e áreas de conhecimento]] | #4001379635 | curadoria |
+| 26 | [[P1 - Administração Geral#Conceito de processo e gestão por processos]] | #4001263475 | curadoria |
+| 28 | [[P1 - Administração Geral#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]] | #4001849468 | curadoria |
+| 29 | [[P1 - Administração Geral#Porter: cinco forças, estratégias genéricas e cadeia de valor]] | #4000869192 | curadoria |
+| 30 | [[P1 - Administração Geral#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]] | #4000762229 | curadoria |
+| 31 | [[P1 - Administração Geral#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]] | #4000760772 | curadoria |
+| 32 | [[P1 - Administração Geral#Benchmarking, 5S e PDSA]] | #4000762337 | curadoria |

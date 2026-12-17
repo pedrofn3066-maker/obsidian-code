@@ -24,9 +24,13 @@ O que faz:
     ou tem fórmula quebrada pela extração (marcada ⚠️ no cabeçalho).
   - o comentário do professor vai recolhido e cortado em ~2.500 caracteres. Texto de curso: fica só em
     Questoes/Cadernos/, nunca em MATERIAS/.
+  - ligação feita à mão (desde 17/12/2026): PY/estrategia-headings/<pasta>.json, {"<id>": {"heading": "<Nota>#<Heading>"}}
+    ou {"<id>": {"fora": "<motivo>"}} (não sorteia). Vale antes dos callouts e sobrevive à regeração; heading que
+    não existe mais na nota é avisado e ignorado.
 Regerar sobrescreve. Não edite as notas à mão.
 """
 import argparse
+import json
 import re
 import sys
 import unicodedata
@@ -40,6 +44,7 @@ INBOX = VAULT / "inbox" / "RFB"
 RFB = VAULT / "RFB"
 MATERIAS = VAULT / "MATERIAS"
 CADERNOS = VAULT / "Questoes" / "Cadernos"
+CURADORIA = VAULT / "PY" / "estrategia-headings"
 FISCAL = re.compile(r"Auditor|Fiscal|Receita|SEFAZ|SEFIN|Tributos|AFTM|AFRE|Tributári|ISS|Fazenda", re.I)
 RE_FIG = re.compile(r"\b(figura|gráfico|grafico|imagem|ilustra|quadro a seguir|tabela a seguir|tabela abaixo|"
                     r"figura abaixo|a seguir:?\s*$|abaixo:?\s*$|diagrama a seguir)\b", re.I | re.M)
@@ -71,7 +76,7 @@ def linhas_limpas(md):
         if re.match(r"^\d+/\d+$", s):
             # rodapé: "<título do PDF>" / "<curso>" / "n/N" — tira as duas linhas anteriores também
             for _ in range(2):
-                if out and out[-1][0] == pag and (out[-1][1].strip() == md.stem or "Receita Federal" in out[-1][1]
+                if out and out[-1][0] == pag and (out[-1][1].strip().startswith(md.stem) or "Receita Federal" in out[-1][1]
                                                   or (curso and out[-1][1].strip() == curso)):
                     if "Receita Federal" in out[-1][1]:
                         curso = out[-1][1].strip()
@@ -269,6 +274,27 @@ def sigla(q):
     return chave(s)
 
 
+def curadoria_da_pasta(pasta):
+    """({id: (nota, heading)}, {id: motivo}) de PY/estrategia-headings/<pasta>.json; vazio se não houver."""
+    arq = CURADORIA / f"{pasta}.json"
+    if not arq.exists():
+        return {}, {}
+    ligadas, fora, heads = {}, {}, {}
+    for i, v in json.loads(nfc(arq.read_text(encoding="utf-8"))).items():
+        if "fora" in v:
+            fora[i] = v["fora"]
+            continue
+        nota, head = v["heading"].split("#", 1)
+        if nota not in heads:
+            f = MATERIAS / f"{nota}.md"
+            heads[nota] = set(re.findall(r"^#{1,6}\s+(.+?)\s*$", nfc(f.read_text(encoding="utf-8")), re.M)) if f.exists() else set()
+        if head in heads[nota]:
+            ligadas[i] = (nota, head)
+        else:
+            print(f"! curadoria #{i}: heading não encontrado em {nota}: {head}", file=sys.stderr)
+    return ligadas, fora
+
+
 class Mapa:
     """Heading de cada questão, nesta ordem: o #id aparece na nota (ID); o callout com "PDF n … p. N" (página);
     uma linha da nota com o ano, a sigla do órgão e a página da questão (órgão+ano+p.); a questão já casada
@@ -281,12 +307,15 @@ class Mapa:
         self.pares = montar_mapa(pasta, pdfs)
         notas = sorted({n for v in self.alvo.values() for n in v})
         self.linhas = linhas_das_notas(notas)
+        self.curadas, self.fora = curadoria_da_pasta(pasta)
         self.ids = {}
         for nota, head, l, _ in self.linhas:
             for i in re.findall(r"(?:ID|#)\s*(\d{8,})", l):
                 self.ids.setdefault(i, (nota, head))
 
     def direto(self, q, pdf):
+        if q["id"] in self.curadas:
+            return self.curadas[q["id"]], "curadoria"
         if q["id"] in self.ids:
             return self.ids[q["id"]], "ID"
         exato = self.pares.get((pdf, q["pag"]))
@@ -467,7 +496,7 @@ def main():
         res = pares.resolver(qs, num)
         for q in qs:
             h, como = res[q["id"]]
-            ok = h and q["gab"] in list("ABCDE") and len(q["alts"]) >= 2 and not q["avisos"]
+            ok = h and q["id"] not in pares.fora and q["gab"] in list("ABCDE") and len(q["alts"]) >= 2 and not q["avisos"]
             mapa[q["id"]] = (h[0], h[1], como) if ok else None
             tot["questões"] += 1
             tot["com heading" if h else "sem heading"] += 1

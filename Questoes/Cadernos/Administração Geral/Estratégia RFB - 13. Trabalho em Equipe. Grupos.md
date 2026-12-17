@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-17
 idCaderno: 964932319
 caderno: "Estratégia RFB · 13. Trabalho em Equipe. Grupos"
 materia: Administração Geral
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Administração Geral/Estratégia RFB - 13. Trabalh
 
 Questões FGV do PDF do curso (`inbox/RFB/Administracao-Geral/md/13. Trabalho em Equipe. Grupos.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 18. No mapa de headings: 0.
+Questões: 18. No mapa de headings: 17.
 
-## (sem heading) (18)
+## Conceito e tipos de grupos (3)
 
 ### Q1 · #4000762330 · FGV Analista Especializado - Analista de Recursos Humanos (IMBEL) 2021 · sem resposta
 
@@ -49,6 +49,60 @@ Gabarito: **C**
 > Grupos de Interesse e Grupos Primários são Grupos Informais.
 >
 > O gabarito é a letra C.
+
+### Q17 · #4001368750 · FGV Analista Judiciário – Apoio Especializado – Pedagogia (TJ RN) 2023 · sem resposta
+
+*Tribunal de Justiça do Estado do Rio Grande do Norte* · p. 101
+
+Uma organização vem encarando um problema persistente na execução das tarefas de um dos seus setores. Com o intuito
+de solucionar esse problema, a administração convoca um grupo de especialistas na área para uma operação de reordenação.
+Será uma intervenção localizada e transitória cujo objetivo é reestruturar os métodos de trabalho, promover a otimização
+da produtividade e melhorar os resultados alcançados.
+
+A administração constituiu, assim, um grupo:
+
+- **A)** de tarefa; ✅
+- **B)** informal;
+- **C)** por afinidade;
+- **D)** semiautônomo;
+- **E)** de comando.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> É o Grupos de Tarefa que consiste em um grupo é formado para executar uma determinada tarefa. Contudo,
+> diferentemente dos grupos do comando, nos grupos de tarefa as relações existentes entre os indivíduos podem
+> “romper” as fronteiras hierárquicas existentes. Ou seja, as relações existentes entre os indivíduos não estão limitadas ao
+> “comando hierárquico imediato”. Isso acontece, pois, esse tipo de grupo pode ser composto por “superiores” e
+> “subordinados” de diferentes áreas e departamentos da organização.
+>
+> O gabarito é a letra A.
+
+### Q18 · #4001015635 · FGV Agente Censitário Municipal (IBGE) 2021 · sem resposta
+
+*Instituto Brasileiro de Geografia e Estatística* · p. 102
+
+No contexto organizacional, ainda que não previsto na descrição das estruturas e no desenho dos processos internos, é
+comum a reunião de pessoas em grupos de interação, seja por motivos de amizade ou mesmo por interesses em comum.
+
+Assinale a alternativa que apresenta o nome utilizado para se referir a esses grupos:
+
+- **A)** Grupos formais.
+- **B)** Grupos de tarefa.
+- **C)** Grupos mecânicos.
+- **D)** Grupos informais. ✅
+- **E)** Grupos verticais.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> São os Grupos Informais que não fazem parte do organograma da organização. Eles surgem naturalmente, em
+> decorrência da necessidade de interação social do ser humano. Ou seja, o grupo informal é consequência das relações
+> sociais existentes dentro de uma empresa.
+>
+> O gabarito é a letra D.
+
+## Estrutura dos grupos (3)
 
 ### Q2 · #4001221225 · FGV Auditor de Controle Externo - Especialidade Administração (TCE TO) 2022 · sem resposta
 
@@ -108,6 +162,64 @@ Gabarito: **C**
 > Tarefa: trata-se do caminho que o grupo percorre para alcançar seus objetivos. A realização
 > […]
 
+### Q7 · #4002272740 · FGV Analista de Procuradoria - Gestão (PGM Rio de Janeiro/RJ) 2025 · sem resposta
+
+*Procuradoria Geral do Município do Rio de Janeiro (RJ)* · p. 87
+
+Uma organização, após realizar sua análise anual de processos, identificou diversos pontos que exigem melhorias. Entre eles,
+destacou-se a baixa coesão entre as equipes de trabalho, fator que vinha impactando diretamente os resultados
+organizacionais.
+Com base nos estudos sobre comportamento organizacional, é correto afirmar que uma medida adequada para aumentar a
+coesão entre os membros da equipe seria
+
+- **A)** ampliar o tamanho do grupo, diversificando o ambiente com novas perspectivas.
+- **B)** estimular a competição entre os membros, criando padrões comparativos de desempenho.
+- **C)** reduzir as barreiras de entrada para novos integrantes, incentivando maior inclusão e rotatividade.
+- **D)** isolar fisicamente o grupo de outras equipes, favorecendo o fortalecimento dos vínculos internos. ✅
+- **E)** promover a dominação técnica de um ou mais membros sobre os demais, assegurando o controle do processo decisório.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Algumas ações que podem estimular a coesão grupal e, consequentemente, aumentar a produtividade, são as
+> seguintes:
+> Diminuir o tamanho do grupo;
+> Estimular acordos entre os membros (em relação aos objetivos grupais);
+> Aumentar o tempo de convívio entre os membros do grupo;
+> Melhorar o status do grupo;
+> Aumentar a dificuldade “percebida” pelos indivíduos para entrar no grupo;
+> Isolar fisicamente (espaço físico) o grupo;
+> Oferecer recompensas para o grupo (pelo bom desempenho), em vez de oferecer “recompensas individuais”;
+> Encorajar a disputa com outros grupos (competição entre grupos).
+> O gabarito é a letra D.
+
+### Q12 · #4001583223 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Administração (TJ AP) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado do Amapá* · p. 95
+
+Coesão e normas são variáveis estruturais dos grupos. A coesão (o grau em que os membros são motivados a permanecerem
+unidos como grupo) está reconhecidamente relacionada à produtividade dos grupos, mas essa relação depende das normas
+de desempenho estabelecidas no grupo (níveis de excelência nos resultados, qualidade, cooperação, entre outras).
+
+Sobre a relação entre coesão e produtividade do grupo, mediada pelas normas de desempenho, é correto afirmar que:
+
+- **A)** baixo grau de coesão sempre gera produtividade baixa, independentemente das normas de desempenho;
+- **B)** se as normas de desempenho forem altas e a coesão for baixa, a produtividade será moderada; ✅
+- **C)** se as normas de desempenho forem altas e a coesão for baixa, a produtividade será baixa;
+- **D)** se as normas de desempenho forem baixas e a coesão for alta, a produtividade será moderada;
+- **E)** alto grau de coesão sempre gera produtividade alta, independentemente das normas de desempenho.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A relação entre essas 03 variáveis (normas de desempenho, coesão e produtividade) se dá da seguinte forma:
+>
+>   Fonte: Adaptado de Robbins (2010)
+>
+> O gabarito é a letra B.
+
+## Funcionamento, disfunções e decisão em grupo (1)
+
 ### Q3 · #4001860010 · FGV Analista - Administrador (DPE MT) 2014 · sem resposta
 
 *Defensoria Pública do Estado de Mato Grosso* · p. 32
@@ -130,6 +242,8 @@ Gabarito: **A**
 > De acordo com Schutz (1974), os grupos apresentam 03 necessidades básicas (nessa ordem): inclusão, controle e
 > afeição (afeto).
 > O gabarito é a letra A.
+
+## Papéis, estágios e tipos de equipes (1)
 
 ### Q4 · #274791024 · FGV Coordenador Censitário Subárea (IBGE) 2019 · sem resposta
 
@@ -191,6 +305,8 @@ Gabarito: **C**
 > necessidades dos membros. O desenvolvimento é a prioridade. Nesse estágio a equipe é
 > flexível e consegue se adaptar às mudanças ambientais. A liderança passa a ser
 > […]
+
+## Equipes eficazes e de alto desempenho (7)
 
 ### Q5 · #4001221246 · FGV Auditor de Controle Externo - Especialidade Administração (TCE TO) 2022 · sem resposta
 
@@ -312,37 +428,6 @@ Gabarito: **D**
 > Focalização: os membros dedicam-se a alcançar as expectativas do trabalho.
 > Criatividade: os talentos e as ideias são usados para beneficiar a equipe.
 > Rapidez: os membros agem rapidamente sobre problemas e oportunidades.
-
-### Q7 · #4002272740 · FGV Analista de Procuradoria - Gestão (PGM Rio de Janeiro/RJ) 2025 · sem resposta
-
-*Procuradoria Geral do Município do Rio de Janeiro (RJ)* · p. 87
-
-Uma organização, após realizar sua análise anual de processos, identificou diversos pontos que exigem melhorias. Entre eles,
-destacou-se a baixa coesão entre as equipes de trabalho, fator que vinha impactando diretamente os resultados
-organizacionais.
-Com base nos estudos sobre comportamento organizacional, é correto afirmar que uma medida adequada para aumentar a
-coesão entre os membros da equipe seria
-
-- **A)** ampliar o tamanho do grupo, diversificando o ambiente com novas perspectivas.
-- **B)** estimular a competição entre os membros, criando padrões comparativos de desempenho.
-- **C)** reduzir as barreiras de entrada para novos integrantes, incentivando maior inclusão e rotatividade.
-- **D)** isolar fisicamente o grupo de outras equipes, favorecendo o fortalecimento dos vínculos internos. ✅
-- **E)** promover a dominação técnica de um ou mais membros sobre os demais, assegurando o controle do processo decisório.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Algumas ações que podem estimular a coesão grupal e, consequentemente, aumentar a produtividade, são as
-> seguintes:
-> Diminuir o tamanho do grupo;
-> Estimular acordos entre os membros (em relação aos objetivos grupais);
-> Aumentar o tempo de convívio entre os membros do grupo;
-> Melhorar o status do grupo;
-> Aumentar a dificuldade “percebida” pelos indivíduos para entrar no grupo;
-> Isolar fisicamente (espaço físico) o grupo;
-> Oferecer recompensas para o grupo (pelo bom desempenho), em vez de oferecer “recompensas individuais”;
-> Encorajar a disputa com outros grupos (competição entre grupos).
-> O gabarito é a letra D.
 
 ### Q8 · #4002267985 · FGV Agente Administrativo (AGESAN RS) 2025 · sem resposta
 
@@ -576,122 +661,6 @@ Gabarito: **C**
 >
 > O gabarito é a letra C.
 
-### Q12 · #4001583223 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Administração (TJ AP) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado do Amapá* · p. 95
-
-Coesão e normas são variáveis estruturais dos grupos. A coesão (o grau em que os membros são motivados a permanecerem
-unidos como grupo) está reconhecidamente relacionada à produtividade dos grupos, mas essa relação depende das normas
-de desempenho estabelecidas no grupo (níveis de excelência nos resultados, qualidade, cooperação, entre outras).
-
-Sobre a relação entre coesão e produtividade do grupo, mediada pelas normas de desempenho, é correto afirmar que:
-
-- **A)** baixo grau de coesão sempre gera produtividade baixa, independentemente das normas de desempenho;
-- **B)** se as normas de desempenho forem altas e a coesão for baixa, a produtividade será moderada; ✅
-- **C)** se as normas de desempenho forem altas e a coesão for baixa, a produtividade será baixa;
-- **D)** se as normas de desempenho forem baixas e a coesão for alta, a produtividade será moderada;
-- **E)** alto grau de coesão sempre gera produtividade alta, independentemente das normas de desempenho.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A relação entre essas 03 variáveis (normas de desempenho, coesão e produtividade) se dá da seguinte forma:
->
->   Fonte: Adaptado de Robbins (2010)
->
-> O gabarito é a letra B.
-
-### Q13 · #4001581887 · FGV Analista de Gestão de Pessoas (CM Fortaleza/CE) 2024 · sem resposta
-
-*Câmara Municipal de Fortaleza (CE)* · p. 96
-
-O Secretário de Meio Ambiente do Estado Beta formou uma equipe de colaboradores para elaborar um novo processo de
-licenciamento ambiental. Após alguns meses de trabalho, os colaboradores começam a desenvolver relações mais próximas
-entre si, estabelecendo um ambiente coeso e uma identidade de grupo.
-
-Considerando os diferentes estágios evolutivos na formação de equipes, evidencia-se, ao final da situação, o estágio de
-
-- **A)** formação.
-- **B)** turbulência.
-- **C)** normatização. ✅
-- **D)** desempenho.
-- **E)** desintegração.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> É no Estágio 3 - Normatização (Normalização / Normação) que ocorre o desenvolvimento do relacionamento entre os
-> membros do grupo. Os membros do grupo se tornam mais “próximos” e coesos. Quanto maior o relacionamento do
-> grupo, maior será a proximidade e a coesão interna do grupo, construindo-se, assim, uma unidade coordenada
-> (sólida). Essa fase é marcada por um forte senso de camaradagem e de “identidade coletiva”. A fase de normatização
-> estará completa no momento em que a estrutura do grupo compreende e internaliza (solidifica) expectativas comuns
-> que definem qual deverá ser o comportamento adequado de cada um de seus membros.
->
-> O gabarito é a letra C.
->
-> Coesão
->       ALTA
-> Coesão
->       BAIXA
-> Normas de Desempenho
-> ALTA
-> ALTA produtividade
-> Produtividade MODERADA
-> Normas de Desempenho
-> BAIXA
-> BAIXA produtividade
-> Produtividade MODERADA a BAIXA
-
-### Q14 · #4001581346 · FGV Analista Legislativo - Administrador (ALEP) 2024 · sem resposta
-
-*Assembleia Legislativa do Estado do Paraná* · p. 97
-
-Uma equipe de projeto se assemelha a uma orquestra – cada participante desempenha um papel bem definido e ensaiado, e
-contribui para um resultado muito maior do que a soma das contribuições individuais. Uma orquestra depende muito de seu
-líder, cujo talento e comportamento podem levar à harmonia ou à discórdia.
-
-Assinale a opção que descreve o papel de uma pessoa com boas ideias e inovadora, mas que pode negligenciar os detalhes.
-
-- **A)** Planta. ✅
-- **B)** Investigador de recursos.
-- **C)** Coordenador.
-- **D)** Modelador.
-- **E)** Implementador.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Questão bem específica, em que a FGV cobrou os 09 papéis profissionais de Belbin42:
-> Executor / Implementador / Âncora: É uma pessoa que tem habilidade de organização, autodisciplinado, que faz as
-> cosias acontecerem. Transforma planos em procedimentos práticos. Entretanto, dentre suas fraquezas podem-se citar a
-> falta de flexibilidade e a resistência a novas ideias.
->
-> Condutor / Formatador / Modelador / Ativo: É um indivíduo dinâmico, ativo, motivado, diretivo e corajoso, que
-> possui iniciativa e prontidão. É o mais competitivo dos papeis. Esse indivíduo molda como os esforços serão aplicados
-> e procura impor uma sequência às discussões. Ele gera ação e não tem medo da impopularidade. Entretanto, dentre
-> suas fraquezas podem-se citar a propensão à provocação, irritação impaciência e insensibilidade.
->
-> Finalizador / Acabador / Detalhista: Trata-se de um indivíduo organizado, perfeccionista, preciso, trabalhador e
-> ansioso, que segue as coisas até o fim e entrega as coisas no prazo. É consciente e objetivo. Tem senso de urgência,
-> assegura que o grupo esteja protegido contra erros e procura por trabalhos que necessitem de uma atenção especial.
-> Entretanto, dentre suas fraquezas podem-se citar a preocupação com pequenos detalhes, relutância em deixar o
-> trabalho fluir e a dificuldade de delegar.
-> Coordenador: É um indivíduo calmo, confiante, seguro, maduro e controlado, que valoriza as contribuições das
-> demais pessoas, sem preconceitos. Ele mantém o foco nos objetivos e controla como a equipe se move. Reconhece os
-> pontos fortes e fracos e assegura a melhor utilização do potencial de cada um. Entretanto, dentre suas fraquezas
-> podem-se citar a tendência a ser controlador, manipulador e delegar mais do que trabalhar.
->
->
-> Explorador / Organizador / Investigador / Motivador: Trata-se de um indivíduo entusiasmado, extrovertido, curioso e
-> comunicativo, que tem a capacidade de fazer contatos e explorar as novidades. Tem habilidade para responder a
-> desafios, explora e considera as ideias, os avanços e as fontes de fora do grupo. Ele cria contatos externos que podem
-> ser úteis e conduz negociações subsequentes. Entretanto, dentre suas fraquezas podem-se citar a tendência a perder o
-> interesse uma vez exaurido o “fascínio inicial” e o excesso de otimismo.
->
-> Colaborador / Cooperador / Trabalhador em Equipe / Mediador Interrelacionado: Trata-se de um indivíduo sociável,
-> sensível, ameno e diplomático, que tem habilidade para reagir às pessoas e habilidade para promover o espírito de
-> […]
-
 ### Q15 · #4001382348 · FGV Analista - Área Administrativa - Administração (DPE RS) 2023 · sem resposta
 
 *Defensoria Pública do Estado do Rio Grande do Sul* · p. 98
@@ -771,6 +740,49 @@ Gabarito: **B**
 >
 > O gabarito é a letra B.
 
+## Estágios de desenvolvimento dos grupos (2)
+
+### Q13 · #4001581887 · FGV Analista de Gestão de Pessoas (CM Fortaleza/CE) 2024 · sem resposta
+
+*Câmara Municipal de Fortaleza (CE)* · p. 96
+
+O Secretário de Meio Ambiente do Estado Beta formou uma equipe de colaboradores para elaborar um novo processo de
+licenciamento ambiental. Após alguns meses de trabalho, os colaboradores começam a desenvolver relações mais próximas
+entre si, estabelecendo um ambiente coeso e uma identidade de grupo.
+
+Considerando os diferentes estágios evolutivos na formação de equipes, evidencia-se, ao final da situação, o estágio de
+
+- **A)** formação.
+- **B)** turbulência.
+- **C)** normatização. ✅
+- **D)** desempenho.
+- **E)** desintegração.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> É no Estágio 3 - Normatização (Normalização / Normação) que ocorre o desenvolvimento do relacionamento entre os
+> membros do grupo. Os membros do grupo se tornam mais “próximos” e coesos. Quanto maior o relacionamento do
+> grupo, maior será a proximidade e a coesão interna do grupo, construindo-se, assim, uma unidade coordenada
+> (sólida). Essa fase é marcada por um forte senso de camaradagem e de “identidade coletiva”. A fase de normatização
+> estará completa no momento em que a estrutura do grupo compreende e internaliza (solidifica) expectativas comuns
+> que definem qual deverá ser o comportamento adequado de cada um de seus membros.
+>
+> O gabarito é a letra C.
+>
+> Coesão
+>       ALTA
+> Coesão
+>       BAIXA
+> Normas de Desempenho
+> ALTA
+> ALTA produtividade
+> Produtividade MODERADA
+> Normas de Desempenho
+> BAIXA
+> BAIXA produtividade
+> Produtividade MODERADA a BAIXA
+
 ### Q16 · #4001380012 · FGV Técnico - Perfil Interno (BB) 2023 · sem resposta
 
 *BB Tecnologia e Serviços* · p. 101
@@ -798,57 +810,57 @@ Gabarito: **D**
 >
 > O gabarito é a letra D.
 
-### Q17 · #4001368750 · FGV Analista Judiciário – Apoio Especializado – Pedagogia (TJ RN) 2023 · sem resposta
+## (sem heading) (1)
 
-*Tribunal de Justiça do Estado do Rio Grande do Norte* · p. 101
+### Q14 · #4001581346 · FGV Analista Legislativo - Administrador (ALEP) 2024 · sem resposta
 
-Uma organização vem encarando um problema persistente na execução das tarefas de um dos seus setores. Com o intuito
-de solucionar esse problema, a administração convoca um grupo de especialistas na área para uma operação de reordenação.
-Será uma intervenção localizada e transitória cujo objetivo é reestruturar os métodos de trabalho, promover a otimização
-da produtividade e melhorar os resultados alcançados.
+*Assembleia Legislativa do Estado do Paraná* · p. 97
 
-A administração constituiu, assim, um grupo:
+Uma equipe de projeto se assemelha a uma orquestra – cada participante desempenha um papel bem definido e ensaiado, e
+contribui para um resultado muito maior do que a soma das contribuições individuais. Uma orquestra depende muito de seu
+líder, cujo talento e comportamento podem levar à harmonia ou à discórdia.
 
-- **A)** de tarefa; ✅
-- **B)** informal;
-- **C)** por afinidade;
-- **D)** semiautônomo;
-- **E)** de comando.
+Assinale a opção que descreve o papel de uma pessoa com boas ideias e inovadora, mas que pode negligenciar os detalhes.
+
+- **A)** Planta. ✅
+- **B)** Investigador de recursos.
+- **C)** Coordenador.
+- **D)** Modelador.
+- **E)** Implementador.
 
 Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
-> É o Grupos de Tarefa que consiste em um grupo é formado para executar uma determinada tarefa. Contudo,
-> diferentemente dos grupos do comando, nos grupos de tarefa as relações existentes entre os indivíduos podem
-> “romper” as fronteiras hierárquicas existentes. Ou seja, as relações existentes entre os indivíduos não estão limitadas ao
-> “comando hierárquico imediato”. Isso acontece, pois, esse tipo de grupo pode ser composto por “superiores” e
-> “subordinados” de diferentes áreas e departamentos da organização.
+> Questão bem específica, em que a FGV cobrou os 09 papéis profissionais de Belbin42:
+> Executor / Implementador / Âncora: É uma pessoa que tem habilidade de organização, autodisciplinado, que faz as
+> cosias acontecerem. Transforma planos em procedimentos práticos. Entretanto, dentre suas fraquezas podem-se citar a
+> falta de flexibilidade e a resistência a novas ideias.
 >
-> O gabarito é a letra A.
-
-### Q18 · #4001015635 · FGV Agente Censitário Municipal (IBGE) 2021 · sem resposta
-
-*Instituto Brasileiro de Geografia e Estatística* · p. 102
-
-No contexto organizacional, ainda que não previsto na descrição das estruturas e no desenho dos processos internos, é
-comum a reunião de pessoas em grupos de interação, seja por motivos de amizade ou mesmo por interesses em comum.
-
-Assinale a alternativa que apresenta o nome utilizado para se referir a esses grupos:
-
-- **A)** Grupos formais.
-- **B)** Grupos de tarefa.
-- **C)** Grupos mecânicos.
-- **D)** Grupos informais. ✅
-- **E)** Grupos verticais.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> São os Grupos Informais que não fazem parte do organograma da organização. Eles surgem naturalmente, em
-> decorrência da necessidade de interação social do ser humano. Ou seja, o grupo informal é consequência das relações
-> sociais existentes dentro de uma empresa.
+> Condutor / Formatador / Modelador / Ativo: É um indivíduo dinâmico, ativo, motivado, diretivo e corajoso, que
+> possui iniciativa e prontidão. É o mais competitivo dos papeis. Esse indivíduo molda como os esforços serão aplicados
+> e procura impor uma sequência às discussões. Ele gera ação e não tem medo da impopularidade. Entretanto, dentre
+> suas fraquezas podem-se citar a propensão à provocação, irritação impaciência e insensibilidade.
 >
-> O gabarito é a letra D.
+> Finalizador / Acabador / Detalhista: Trata-se de um indivíduo organizado, perfeccionista, preciso, trabalhador e
+> ansioso, que segue as coisas até o fim e entrega as coisas no prazo. É consciente e objetivo. Tem senso de urgência,
+> assegura que o grupo esteja protegido contra erros e procura por trabalhos que necessitem de uma atenção especial.
+> Entretanto, dentre suas fraquezas podem-se citar a preocupação com pequenos detalhes, relutância em deixar o
+> trabalho fluir e a dificuldade de delegar.
+> Coordenador: É um indivíduo calmo, confiante, seguro, maduro e controlado, que valoriza as contribuições das
+> demais pessoas, sem preconceitos. Ele mantém o foco nos objetivos e controla como a equipe se move. Reconhece os
+> pontos fortes e fracos e assegura a melhor utilização do potencial de cada um. Entretanto, dentre suas fraquezas
+> podem-se citar a tendência a ser controlador, manipulador e delegar mais do que trabalhar.
+>
+>
+> Explorador / Organizador / Investigador / Motivador: Trata-se de um indivíduo entusiasmado, extrovertido, curioso e
+> comunicativo, que tem a capacidade de fazer contatos e explorar as novidades. Tem habilidade para responder a
+> desafios, explora e considera as ideias, os avanços e as fontes de fora do grupo. Ele cria contatos externos que podem
+> ser úteis e conduz negociações subsequentes. Entretanto, dentre suas fraquezas podem-se citar a tendência a perder o
+> interesse uma vez exaurido o “fascínio inicial” e o excesso de otimismo.
+>
+> Colaborador / Cooperador / Trabalhador em Equipe / Mediador Interrelacionado: Trata-se de um indivíduo sociável,
+> sensível, ameno e diplomático, que tem habilidade para reagir às pessoas e habilidade para promover o espírito de
+> […]
 
 ## Mapa de headings
 
@@ -856,3 +868,20 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Administração Geral#Conceito e tipos de grupos]] | #4000762330 | curadoria |
+| 2 | [[P1 - Administração Geral#Estrutura dos grupos]] | #4001221225 | curadoria |
+| 3 | [[P1 - Administração Geral#Funcionamento, disfunções e decisão em grupo]] | #4001860010 | curadoria |
+| 4 | [[P1 - Administração Geral#Papéis, estágios e tipos de equipes]] | #274791024 | curadoria |
+| 5 | [[P1 - Administração Geral#Equipes eficazes e de alto desempenho]] | #4001221246 | curadoria |
+| 6 | [[P1 - Administração Geral#Equipes eficazes e de alto desempenho]] | #4001088430 | curadoria |
+| 7 | [[P1 - Administração Geral#Estrutura dos grupos]] | #4002272740 | curadoria |
+| 8 | [[P1 - Administração Geral#Equipes eficazes e de alto desempenho]] | #4002267985 | curadoria |
+| 9 | [[P1 - Administração Geral#Equipes eficazes e de alto desempenho]] | #4002131643 | curadoria |
+| 10 | [[P1 - Administração Geral#Equipes eficazes e de alto desempenho]] | #4001629207 | curadoria |
+| 11 | [[P1 - Administração Geral#Equipes eficazes e de alto desempenho]] | #4001583221 | curadoria |
+| 12 | [[P1 - Administração Geral#Estrutura dos grupos]] | #4001583223 | curadoria |
+| 13 | [[P1 - Administração Geral#Estágios de desenvolvimento dos grupos]] | #4001581887 | curadoria |
+| 15 | [[P1 - Administração Geral#Equipes eficazes e de alto desempenho]] | #4001382348 | curadoria |
+| 16 | [[P1 - Administração Geral#Estágios de desenvolvimento dos grupos]] | #4001380012 | curadoria |
+| 17 | [[P1 - Administração Geral#Conceito e tipos de grupos]] | #4001368750 | curadoria |
+| 18 | [[P1 - Administração Geral#Conceito e tipos de grupos]] | #4001015635 | curadoria |
