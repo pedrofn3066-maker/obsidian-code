@@ -2935,7 +2935,7 @@ tags:
 
 ### 22/10
 
-> [!calendar]- 📅 22/10/2026 (4 dúvidas · clique para expandir)
+> [!calendar]- 📅 22/10/2026 (5 dúvidas · clique para expandir)
 > > [!question]- 22/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (AFRE, SEFAZ-SP, 2026) — CTN, art. 128: lei, vínculo com o fato gerador, exclusiva × supletiva
 > > De acordo com a disciplina do Código Tributário Nacional acerca da responsabilidade de terceiros,
 > >
@@ -3093,6 +3093,45 @@ tags:
 > > > **Fonte:** TEC #3561388 · comentário do TEC (cita CTN, art. 147, §§ 1º e 2º) · caderno C03 DTRIB (Ninja - FCC) - Guruja · cofre `MATERIAS/P2 - Direito Tributário.md:1488`
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]]. — **SEFAZ-MG:** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Específicos) Q32 (gab. D, oficial), revisão de ofício da declaração de IRPF · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q32]]; FGV 2023 SEFAZ-MG (Gerais) Q61 (gab. A, oficial), novos critérios de fiscalização retroagem ao lançamento · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q61]]
+>
+> > [!question]- 22/10 · Direito Tributário · CTN art. 97 (dúvida do Pedro, sem questão) — penalidade: lei ordinária, LC ou decreto?
+> > Dúvida: no art. 97 do CTN ("somente a lei pode estabelecer…"), na parte de **penalidades** eu sempre acho que precisa de lei complementar, ou que decreto basta. Como não confundir qual lei faz o quê?
+> >
+> > > [!success] ✅ Resposta — lei ordinária do próprio ente
+> > > <mark style="background:#fff88f">"Somente a lei"</mark> no art. 97 é lei em sentido estrito, em regra **ordinária**. A <mark style="background:#fff88f">cominação de penalidades</mark> (inciso V) é reservada a ela. **Não** precisa de lei complementar (a LC só entra quando a CF a exige: <span class="g-comp">art. 146, III</span>, <span class="g-comp">art. 148</span>, <span class="g-comp">art. 154, I</span>) e **decreto não basta**: ele só regulamenta a lei (art. 99).
+> > >
+> > > Os dois tropeços vêm de nomes parecidos: **(1)** "norma **complementar**" (art. 100) é ato infralegal, e "lei **complementar**" (art. 146, III) é o molde das normas gerais; **(2)** "só a lei" não quer dizer "só lei complementar".
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | Quem responde | Exemplo |
+> > > | --- | --- | --- |
+> > > | **O quê?** criar ou aumentar tributo, fato gerador, sujeito passivo, alíquota, base de cálculo, **multa**, exclusão/suspensão/extinção do crédito | **Lei ordinária** do ente (art. 97) | multa por atraso |
+> > > | **Como?** regulamentar e executar | **Decreto** (art. 99) | detalha o procedimento |
+> > > | **Como?** operacional | **Ato infralegal** (art. 100) | <span class="g-prazo">prazo de recolhimento</span> e fiscalização (SV 50) |
+> > > | **Molde?** normas gerais, conflito de competência, limitações | **Lei complementar** (art. 146) | CTN, Lei Kandir |
+> > >
+> > > Exceções que a banca cobra: **(a)** <mark style="background:#fff88f">atualização monetária</mark> da base de cálculo pode ser por decreto (§ 2º); **(b)** o Executivo altera **só a alíquota** de II, IE, IPI e IOF, nos limites da lei (<span class="g-comp">art. 153, § 1º</span>), e a **base de cálculo** continua exigindo lei.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a lei ordinária por "lei complementar" ou por "decreto" no item da multa; ou trocar "norma complementar" (art. 100) por "lei complementar" (art. 146, III). Outra: dizer que **qualquer** mudança de base de cálculo cabe a decreto (o § 1º equipara à majoração a que torna o tributo **mais oneroso**).
+> >
+> > > [!tip] 💡 Macete
+> > > **"Multa é pena, pena só nasce de lei"** (pense na legalidade do direito penal). E a régua **O quê × Como × Molde**: lei ordinária decide o **quê**, decreto e ato infralegal cuidam do **como**, lei complementar dá o **molde**.
+> >
+> > > [!quote]- 📜 Texto literal — art. 97, CTN
+> > > Art. 97. <mark style="background:#fff88f">Sòmente a lei</mark> pode estabelecer:
+> > > I - a instituição de tributos, ou a sua extinção;
+> > > II - a majoração de tributos, ou sua redução, <span class="g-cond">ressalvado o disposto nos arts. 21, 26, 39, 57 e 65</span>;
+> > > III - <mark style="background:#fff88f">a definição do fato gerador</mark> da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, <mark style="background:#fff88f">e do seu sujeito passivo</mark>;
+> > > IV - <mark style="background:#fff88f">a fixação de alíquota do tributo e da sua base de cálculo</mark>, <span class="g-cond">ressalvado o disposto nos arts. 21, 26, 39, 57 e 65</span>;
+> > > V - <mark style="background:#fff88f">a cominação de penalidades</mark> para as ações ou omissões contrárias a seus dispositivos, ou para outras infrações nela definidas;
+> > > VI - <mark style="background:#fff88f">as hipóteses de exclusão, suspensão e extinção de créditos tributários</mark>, ou de dispensa ou redução de penalidades.
+> > > § 1º Equipara-se à majoração do tributo <mark style="background:#fff88f">a modificação da sua base de cálculo, que importe em torná-lo mais oneroso</mark>.
+> > > § 2º <span class="g-cond">Não constitui majoração de tributo</span>, para os fins do disposto no inciso II dêste artigo, <mark style="background:#fff88f">a atualização do valor monetário da respectiva base de cálculo</mark>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)|Fontes da legislação tributária (arts. 96 a 100)]]: texto literal do art. 97. [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)|Art. 146 na CF]]: o papel da lei complementar.
+> > > **Fonte:** cofre (arts. 97, 99 e 100 do CTN; arts. 146 e 153, § 1º, da CF); entrada recuperada em 17/12/2026 de uma cópia de trabalho de 22/10. O ponto "cada ente comina a multa na sua lei ordinária" é a regra de competência aplicada, sem lastro literal no cofre.
 
 ### 14/10
 

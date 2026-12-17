@@ -18,7 +18,7 @@ tags:
 - **SPED / Decreto nº 6.022/2007 — detalhes conceituais (CEBRASPE, ANSA 2026):** 2º erro no mesmo assunto — 24/09 errei achando que o PVA não valida a ECD (TEC #4023866, gabarito Certo) e 27/09 errei achando que microempresários/pequenos empresários são "usuários" do SPED (TEC #4023882, gabarito Errado). O art. 2º do Decreto 6.022/2007 é uma lista fechada de usuários (Receita Federal, administrações tributárias de Estados/DF/Municípios, órgãos federais de regulação/fiscalização) — empresários e PJ são o **objeto** da escrituração unificada, não os "usuários" no sentido legal. **04/10:** mais dois erros no mesmo assunto, agora na ECD (#3293587, gabarito Errado: órgãos públicos, autarquias e fundações não apresentam ECD; #4023891, gabarito Certo: mapeamento para as contas referenciais só das contas analíticas, ainda sem fonte no cofre). Já são 4 erros em SPED/Decreto 6.022 (24/09, 27/09 e 04/10 ×2): vale revisar o heading de ECD e ECF antes do próximo caderno.
 - **Opinião modificada: abstenção × adversa (NBC TA 705/200) — 2 erros no caderno C05 AUD Ninja (29/09/2026):** marquei adversa nos dois casos em que o auditor **não obteve evidência** e a renúncia era impossível (#3976540 e #3395889). Regra: obteve evidência e as distorções são relevantes e generalizadas → adversa; não obteve evidência e o efeito possível é relevante e generalizado → abstenção.
 - **Listas de norma que a banca cobra ao pé da letra, ainda fora do cofre (29/09/2026):** conciliar demonstrações com registros no encerramento (NBC TA 330), risco de amostragem × não amostragem (NBC TA 530), indicadores financeiros × operacionais de continuidade (NBC TA 570), indicadores de deficiência significativa (NBC TA 265, A7). Os headings dessas partes estão vazios em `MATERIAS/P1 - Auditoria.md`; vale passar por `/absorver-pdf` ou `/triar-inbox`. **Reincidência (06/10/2026):** refiz as mesmas 4 questões (#3952163, #1806342, #3976540, #2893655) e errei as 4 de novo, 3 delas com alternativa diferente da primeira vez (e a #2893655 com a mesma B). Marcar outra letra indica que não é decoreba da alternativa: o conteúdo ainda não fixou. Reler o comentário não bastou; falta a regra na nota da matéria.
-- **Documentação de auditoria (NBC TA 230): prazos de montagem e retenção (04/10/2026):** errei a #3930472 marcando que a montagem do arquivo final, depois do relatório, envolve novos procedimentos e conclusões. Regra do comentário do TEC: a montagem é processo administrativo, em prazo que geralmente não ultrapassa 60 dias do relatório; a retenção geralmente não é inferior a 5 anos; depois de montado o arquivo, nada se descarta. O heading `Documentação de Auditoria/Papéis de Trabalho` do cofre não tem esses prazos; vale passar por `/triar-inbox` ou `/absorver-pdf`.
+- **Documentação de auditoria (NBC TA 230): prazos de montagem e retenção (04/10/2026):** errei a #3930472 marcando que a montagem do arquivo final, depois do relatório, envolve novos procedimentos e conclusões. Regra do comentário do TEC: a montagem é processo administrativo, em prazo que geralmente não ultrapassa 60 dias do relatório; a retenção geralmente não é inferior a 5 anos; depois de montado o arquivo, nada se descarta. O heading `Documentação de Auditoria/Papéis de Trabalho` do cofre não tem esses prazos; vale passar por `/triar-inbox` ou `/absorver-pdf`. **22/10/2026, 2º erro no assunto:** #540251, marquei "papéis de trabalho" em vez de "documentação de auditoria" nas finalidades adicionais (item 3). Os prazos e o item 3 já estão na nota da matéria (conferido em 17/12).
 - **Conceitos em par trocados — caderno C07 AUD Ninja ISS/Santos (06/10/2026):** 3 dos 4 erros foram a banca trocando a definição de um conceito pela do vizinho: risco inerente × de controle × de detecção (#3604614: pus "medidas mitigadoras" no inerente), extensão × natureza do procedimento (#3736939: dei "finalidade e tipo" à extensão) e rastreamento × vouching (#3734564: marquei rastreamento onde era vouching). Regra de bolso: RI e RC são da entidade e RD é do auditor; **natureza** = tipo/finalidade e **extensão** = quantidade; **vouching** parte do registro e confere o documento (existência), **rastreamento** parte do documento e confere o registro (integridade). Só o último estava no cofre; o literal dos riscos (NBC TA 200 (R1), 13) e a definição de natureza × extensão ainda não estão. O 4º erro (#3195445) é a **NBC TA 530** (itens 9, 10, 11 e 14), de novo fora do cofre, já listada em 29/09.
 - **Caderno C08 AUD Ninja ISS/Santos (08/10/2026), 6 erros (5 de Auditoria e 1 de ECD):** (1) **procedimento analítico escolhido sozinho** em #3683744 (risco elevado pede testes de detalhes, NBC TA 330 item 21): é a **terceira vez** (29/09, 06/10 #3952163 e hoje), e o cofre já tinha a regra (linha 273). (2) **NBC TA 530 fora do cofre**, 3 dos 6 erros: fatores do tamanho da amostra (risco de amostragem, desvio esperado e tolerável; anomalia não entra, #3604822), distorção esperada alta × amostra maior (#3684034, A7 já no cofre) e o item 8, "mesma chance de seleção" (#3157523). Amostragem pesa 9,9% do VINTEUM e o heading está com a seção quase vazia. (3) **Nome técnico × nome comum:** "cruzamento de dados" no lugar de revisão analítica (#3736946). (4) **ECD, dispensadas (IN RFB 2.003/2021, art. 3º, § 1º):** marquei Itaipu (dispensada, inciso VI) em vez do sindicato (imune/isenta com receita acima de R$ 4,8 milhões, #2590871); o cofre já tinha o rol, e a ECD já tinha caído em 04/10. **Padrão de comportamento repetido:** em #3157523 excluí um item que era cópia literal da norma (item 8), o mesmo padrão de "listas de norma ao pé da letra".
 - **Risco de distorção relevante: componentes e níveis (NBC TA 200) — 2 erros no caderno C02 AUD Ninja (24/10/2026):** (1) #2235999 marquei "risco de controle" para o exemplo de obsolescência/estoque, que é risco **inerente** (A40; capital de giro e setor em declínio também), e (2) #397151 troquei o nível geral da demonstração por "controle interno" (os dois níveis são o **geral** e o da **afirmação**, A34). Reincidente: é o embaralhamento inerente × controle × detecção do caderno de 06/10 (#3604614). Gap de conteúdo; a nota de Auditoria (heading "2. RISCO DE AUDITORIA") não traz os exemplos do A40 nem o nível geral.
@@ -1144,6 +1144,53 @@ tags:
 > > > **Fonte:** comentário do TEC (NBC TA 200 (R1), A34) · cofre `MATERIAS/P1 - Auditoria.md:215-218`
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (2. RISCO DE AUDITORIA), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q42 (gab. C, preliminar), componentes do risco de auditoria · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q42]].
+
+### 22/10
+
+> [!calendar]- 📅 22/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 22/10 (mesma captura, sem hora registrada) · Auditoria · FCC (Analista DPE-RS, 2017) #540251 — Finalidades adicionais da documentação de auditoria (NBC TA 230)
+> > Considere os itens abaixo.
+> >
+> > I. Assistir à equipe de trabalho no planejamento e execução da auditoria.
+> > II. Assistir aos membros da equipe de trabalho responsáveis pela direção e supervisão do trabalho de auditoria e no cumprimento de suas responsabilidades de revisão.
+> > III. Permitir que a equipe de trabalho possa ser responsabilizada por seu trabalho.
+> > IV. Manter um registro de assuntos de importância recorrente para auditorias futuras.
+> > V. Permitir a condução de inspeções externas em conformidade com as exigências legais, regulamentares e outras exigências aplicáveis.
+> >
+> > Nos termos da NBC TA 230, esses itens representam as denominadas finalidades adicionais
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">dos papéis de trabalho.</mark>
+> > (B) <mark style="background:#affad1">da documentação de auditoria.</mark>
+> > (C) do planejamento da auditoria.
+> > (D) dos registros contábeis fidedignos.
+> > (E) do relatório de auditoria.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> > **Obs.:** caderno C01. AUD (Ninja - FCC) - Guruja, Bloco A (Planejamento, Documentação, Auditoria Interna).
+> >
+> > > [!success] ✅ Resposta — B
+> > > A <mark style="background:#fff88f">documentação de auditoria</mark> serve a várias <span class="g-cond">finalidades adicionais</span> (NBC TA 230 (R1), item 3), e os cinco itens do enunciado estão todos na lista da norma: apoiar a equipe no planejamento e na execução, apoiar direção e supervisão, permitir que a equipe seja responsabilizada, manter registro de assuntos recorrentes e permitir inspeções externas.
+> > >
+> > > **(A)** "papéis de trabalho" é o apelido usual da documentação de auditoria, mas a norma e o enunciado usam o termo <span class="g-cond">documentação de auditoria</span>. **(C)**, **(D)** e **(E)** não têm relação com a lista: planejamento, registros contábeis e relatório são outros objetos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas alternativas parecem equivalentes (A e B). O comentário do TEC admite que a questão poderia ser anulada, porque a própria norma diz que "papéis de trabalho" é a expressão usada para a documentação de auditoria; a banca não anulou porque <mark style="background:#fff88f">blindou o enunciado com o termo literal da norma</mark>. Quando houver dois sinônimos, escolha o que repete a palavra da NBC.
+> >
+> > > [!tip] 💡 Macete
+> > > **Documentação** é o nome da norma; **papéis de trabalho** é o apelido. Na FCC, vale o nome da norma.
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 230 (R1), item 3 (citado no comentário do TEC)
+> > > 3. A <mark style="background:#fff88f">documentação de auditoria serve para várias finalidades adicionais</mark>, que incluem:
+> > > • assistir a equipe de trabalho no planejamento e execução da auditoria;
+> > > • assistir aos membros da equipe de trabalho responsáveis pela direção e supervisão do trabalho de auditoria e no cumprimento de suas responsabilidades de revisão, em conformidade com a NBC TA 220;
+> > > • permitir que a equipe de trabalho possa ser responsabilizada por seu trabalho;
+> > > • manter um registro de assuntos de importância recorrente para auditorias futuras;
+> > > • permitir a condução de revisões e inspeções de controle de qualidade, em conformidade com a NBC PA 01 (NBC TA 220, item 2);
+> > > • permitir a condução de inspeções externas em conformidade com as exigências legais, regulamentares e outras exigências aplicáveis.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Finalidades e definições (NBC TA 230, itens 2, 3 e 6)|Finalidades e definições (NBC TA 230)]]: as finalidades adicionais do item 3 e a definição do item 6, que chama a documentação também de "papéis de trabalho".
+> > > **Fonte:** comentário do TEC; entrada recuperada em 17/12/2026 de uma cópia de trabalho de 22/10.
 
 ### 12/10
 

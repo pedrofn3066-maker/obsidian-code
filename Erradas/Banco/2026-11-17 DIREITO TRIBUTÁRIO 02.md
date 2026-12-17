@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "R4"
 situacao: acertou depois
 volta_em: 2026-11-25
-erros_heading: 7
+erros_heading: 8
 ---
 # decreto não é norma complementar
 

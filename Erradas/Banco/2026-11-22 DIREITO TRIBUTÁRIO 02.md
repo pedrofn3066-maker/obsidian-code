@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P6"
 situacao: acertou depois
 volta_em: 2026-11-25
-erros_heading: 7
+erros_heading: 8
 ---
 # decreto não é norma complementar; práticas reiteradas são (reincidente)
 

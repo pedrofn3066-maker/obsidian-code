@@ -538,6 +538,26 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > **Como cobrou:** conceito — a certa é "(C) o planejamento adequado auxilia o auditor na identificação tempestiva de problemas potenciais, na adequada alocação de recursos e na realização eficaz e eficiente da auditoria"; (E) diz que o auditor "não deve discutir aspectos do planejamento com a administração"
 > **Lastro:** PDF p. 20 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q74]]
 
+### Etapas do processo de auditoria: três fases ou quatro, com monitoramento
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Etapa | O que acontece |
+| --- | --- |
+| 1. **Planejamento** | escopo, prazo, recursos e procedimentos |
+| 2. **Execução** | aplica os procedimentos, coleta evidência e desenvolve os achados |
+| 3. **Relatório** | comunica achados, conclusões e recomendações |
+| 4. **Monitoramento** (follow-up) | verifica o que o auditado fez com as recomendações |
+
+- **Três fases:** a visão do TCU vai até o relatório (TEC, Planejamento, p. 1). **Quatro etapas:** GAO/Intosai e NAG 4000 somam o monitoramento (TEC, p. 2–5); a NBASP 100 também trata dele depois do relatório ("Relatando e monitorando", p. 29–31).
+- <mark>A ordem é sempre planejamento → execução → relatório → monitoramento</mark>. A banca embaralha as quatro e pede a sequência (questão de Auditor Fiscal estadual, TEC, p. 4–7).
+- ⚠️ O planejamento vem primeiro, mas **não é fase estanque**: é atualizado até o fim ([[#Documentação do planejamento e planejamento contínuo (NBC TA 300, item 12; A1, A2, A18 a A20)]]).
+
+> [!quote]- Texto literal: NBASP 100, Monitoramento (IRB, p. 31)
+> As ISC têm um papel no monitoramento das ações tomadas pela parte responsável em resposta às questões levantadas em um relatório de auditoria. O foco do monitoramento está em verificar se a entidade auditada deu tratamento adequado às questões levantas, incluindo quaisquer implicações mais amplas.
+
+> [!warning]- Pendência
+> As três fases do TCU e as quatro da NAG 4000 vêm do comentário do TEC; não consegui abrir as duas normas em 17/12/2026.
+
 ### Benefícios do planejamento e atividades preliminares (NBC TA 300, itens 2, 5 e 6)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -695,6 +715,36 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > [!warning]- Pendência
 > As duas atividades "antes de começar a auditoria inicial" vêm em paráfrase do PDF (p. 17), sem o número do item. Conferir a redação no texto oficial da NBC TA 300 (R1).
 
+**Saldos iniciais (NBC TA 510 R1)** (TEC, Planejamento, p. 16–20)
+
+- **Saldos iniciais** são os que existem no começo do período: vêm dos saldos finais do período anterior e incluem o que precisa ser divulgado, como contingências e compromissos (item 4).
+
+| Situação | Opinião | Item |
+| --- | --- | --- |
+| **Não obteve evidência** sobre os saldos iniciais | <mark>**ressalva ou abstenção**</mark> | 10 e A8 |
+| Saldos iniciais com **distorção relevante** no período corrente, sem registro ou divulgação adequados | <mark>**ressalva ou adversa**</mark> | 11 |
+| Política contábil **não uniforme**, ou mudança de política mal registrada ou divulgada | **ressalva ou adversa** | 12 |
+| Modificação do **antecessor** que continua relevante | o relatório atual **também traz modificação** | 13 |
+
+⚠️ Faltou evidência, não cabe adversa: a adversa exige ter obtido a evidência e concluído que há distorção. É a lógica dos seus dois erros de 29/09 ([[ERRO AUDITORIA#29/09]]).
+
+> [!quote]- Texto literal: NBC TA 510 (R1), itens 10 a 13 e A8 (transcrição do TEC, p. 17–20)
+> 10. Se o auditor não conseguir obter evidência de auditoria apropriada e suficiente com relação aos saldos iniciais, ele deve expressar a opinião com ressalva ou abstenção de opinião sobre as demonstrações contábeis, conforme apropriado, de acordo com a NBC TA 705 (ver item A8).
+>
+> 11. Se o auditor concluir que os saldos iniciais contêm distorção que afeta de forma relevante as demonstrações contábeis do período corrente e, se o efeito da distorção não é devidamente registrado ou adequadamente apresentado ou divulgado, o auditor deve expressar a opinião com ressalva ou opinião adversa, conforme apropriado, de acordo com a NBC TA 705.
+>
+> 12. O auditor deve expressar uma opinião com ressalva ou adversa, conforme apropriado, de acordo com a NBC TA 705, se ele concluir que: (a) as políticas contábeis do período corrente não estão aplicadas de maneira uniforme em relação aos saldos iniciais de acordo com a estrutura de relatório financeiro aplicável; ou (b) uma mudança nas políticas contábeis não está devidamente registrada, adequadamente apresentada ou divulgada, de acordo com a estrutura de relatório financeiro aplicável.
+>
+> 13. Se a opinião do auditor independente antecessor, com relação às demonstrações contábeis do período anterior, incluiu modificação no seu relatório, que continua relevante e significativa para as demonstrações contábeis do período corrente, o relatório do auditor atual sobre as demonstrações contábeis do período corrente deve, também, incluir modificação, de acordo com a NBC TA 705 e a NBC TA 710 (ver item A9).
+>
+> A8. [...] A impossibilidade do auditor de obter evidência de auditoria apropriada e suficiente com relação aos saldos iniciais pode resultar em uma das seguintes modificações no relatório do auditor independente: (a) opinião com ressalva ou abstenção de opinião, conforme apropriado nas circunstâncias; ou (b) a menos que proibido por legislação ou regulamentação, opinião com ressalva ou abstenção de opinião, conforme apropriado, com relação aos resultados das operações e fluxos de caixa, quando relevante, e não modificada com relação à posição patrimonial e financeira.
+
+> [!warning]- Pendência
+> Literal copiado da transcrição do TEC, porque o site do CFC não abriu em 17/12/2026. Conferir no texto oficial.
+
+> [!info]- Ponte
+> - [[#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: as opiniões modificadas da NBC TA 705.
+
 ### Planejamento na NBC T 11 (revogada, ainda cobrada)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -791,6 +841,25 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
   - informação **inconsistente** com a conclusão final: como foi tratada;
   - requisito relevante **não atendido**, em circunstância excepcional: como o procedimento alternativo cumpre a finalidade, e por quê;
   - procedimento novo ou conclusão nova **após a data do relatório**, em circunstância excepcional: as circunstâncias; os procedimentos, a evidência, as conclusões e o efeito no relatório; quem fez e revisou as modificações, e quando.
+
+**Limites e extensão (A2, A3, A5 e A7)** (TEC, Documentação de Auditoria, p. 4–6)
+
+- <mark>Explicação **verbal**, sozinha, **não** é documentação adequada</mark>; serve só para esclarecer o que já está documentado (A5).
+- A documentação <mark>**não substitui os registros contábeis**</mark> da entidade, embora possa trazer cópias ou resumos deles, como contratos. Aceita papel, meio eletrônico ou outro, inclusive e-mail sobre assunto significativo (A3).
+- **Não** é necessário nem praticável documentar **todos** os assuntos e julgamentos, nem repetir em lista à parte o que o arquivo já demonstra: o plano documentado prova o planejamento; a carta de contratação assinada, o acordo sobre os termos (A7).
+- A forma, o conteúdo e a extensão variam com sete fatores: porte e complexidade da entidade; natureza dos procedimentos; riscos de distorção relevante; importância da evidência; exceções encontradas; necessidade de documentar conclusão que não se percebe do trabalho feito; metodologia e ferramentas (A2).
+
+> [!quote]- Texto literal: NBC TA 230 (R1), A2, A3, A5 e A7 (transcrição do TEC, p. 4–6)
+> A2. A forma, o conteúdo e a extensão da documentação de auditoria dependem de fatores como: (a) tamanho e complexidade da entidade; (b) natureza dos procedimentos de auditoria a serem executados; (c) riscos identificados de distorção relevante; (d) importância da evidência de auditoria obtida; (e) natureza e extensão das exceções identificadas; (f) necessidade de documentar a conclusão ou a base da conclusão não prontamente determinável a partir da documentação do trabalho executado ou da evidência de auditoria obtida; (g) metodologia e as ferramentas de auditoria usadas.
+>
+> A3. A documentação de auditoria pode ser registrada em papel, em formatos eletrônicos ou outros. Exemplos de documentação de auditoria incluem: (a) programas de auditoria; (b) análises; (c) memorandos de assuntos do trabalho; (d) resumos de assuntos significativos; (e) cartas de confirmação e representação; (f) listas de verificação; (g) correspondências (inclusive correio eletrônico) referentes a assuntos significativos. O auditor pode incluir resumos ou cópias de registros da entidade (por exemplo, contratos e acordos significativos e específicos) como parte da documentação de auditoria. A documentação de auditoria, porém, não substitui os registros contábeis da entidade.
+>
+> A5. Explicações verbais do auditor, por si só, não representam documentação adequada para o trabalho executado pelo auditor ou para as conclusões obtidas, mas podem ser usadas para explicar ou esclarecer informações contidas na documentação de auditoria.
+>
+> A7. A documentação de auditoria fornece evidências de que a auditoria está em conformidade com as normas de auditoria. Contudo, não é necessário nem praticável para o auditor documentar todos os assuntos considerados ou todos os julgamentos profissionais exercidos na auditoria. Além disso, é desnecessário o auditor documentar separadamente (como em lista de verificação, por exemplo) a conformidade em assuntos já demonstrada por documentos incluídos no arquivo de auditoria. Por exemplo: • a existência de plano de auditoria adequadamente documentado demonstra que o auditor planejou a auditoria; • a existência de carta de contratação assinada no arquivo de auditoria demonstra que o auditor e a administração concordaram com os termos do trabalho de auditoria, ou, quando apropriado, junto aos responsáveis pela governança; • o relatório do auditor que contém opinião com ressalva demonstra que o auditor cumpriu o requisito de expressar opinião com ressalva sob as circunstâncias especificadas nas normas; • em relação às exigências que se aplicam geralmente ao longo de toda a auditoria, podem haver várias maneiras pelas quais a conformidade a elas pode ser demonstrada no arquivo de auditoria:
+
+> [!warning]- Pendência
+> Literal copiado da transcrição do TEC, porque o site do CFC não abriu em 17/12/2026. O fim do A7 está cortado no PDF. Conferir no texto oficial.
 
 > [!quote]- Texto literal: NBC TA 230 (R1), registros exigidos (aula 4, p. 8–9)
 > Ao documentar a natureza, a época e a extensão dos procedimentos de auditoria executados, o auditor deve registrar ainda:
