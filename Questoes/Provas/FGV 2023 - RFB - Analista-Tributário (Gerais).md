@@ -55,8 +55,8 @@
 > > **(B)** Guardar declarações em arquivos especializados cumpre a função de <mark style="background:#fff88f">preservação</mark> (armazenar informações para consultas futuras). **(A)** transferência é levar a comunicação a outro lugar/momento; **(C)** restringe ao pagamento; **(D)** e **(E)** extrapolam a função de arquivamento.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: taxonomia das funções da língua escrita (preservação × transferência × memorização) ausente em `P1 - Língua Portuguesa#Tipos e níveis de variação, adequação e fala × escrita`
-> > **Fonte:** resolução própria (leitura e gramática)
+> > [[P1 - Língua Portuguesa#Tipos e níveis de variação, adequação e fala × escrita]] — marcado (callout `Prova anterior`)
+> > **Fonte:** resolução própria; a mesma lista de funções aparece na FGV ALETO 2024, Analista Legislativo – Revisão, Q41 do tipo 1, gab. A ([prova](https://conhecimento.fgv.br/sites/default/files/concursos/analista-legislativo-revisaocns119-tipo-1.pdf))
 
 ### Q4
 
@@ -496,8 +496,8 @@
 > > **(B)** Além de faixa extensa de terra, *swathe* (*swath*) associa-se a <mark style="background:#fff88f">tecido (*cloth*)</mark> — tira de pano, atadura, enfaixar (*to swathe*). **(A)** *lather*, **(C)** *foam*, **(D)** *tide* e **(E)** *fire* não têm relação semântica.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: polissemia de `swathe` → `cloth` ausente em `P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 8: 30 verbetes + 23 pares de prova)`
-> > **Fonte:** resolução própria (leitura e vocabulário)
+> > [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 8: 30 verbetes + 23 pares de prova)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** internet: Oxford Learner's Dictionaries, *swathe* [substantivo](https://www.oxfordlearnersdictionaries.com/us/definition/english/swathe_1) e [verbo](https://www.oxfordlearnersdictionaries.com/us/definition/english/swathe_2)
 
 ### Q26
 

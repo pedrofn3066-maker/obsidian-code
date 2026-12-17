@@ -1947,6 +1947,8 @@ cssclasses:
 
 - **Padrão dos distratores:** a FGV põe o sinônimo certo entre palavras com o mesmo som inicial ou o mesmo prefixo (`enticed` × `embittered` × `enfeebled` × `endured`; `bonding` × `bouncing` × `boasting` × `bickering`) ou entre antônimos do mesmo campo (`forthright` × `shamefaced`, `bashful`, `coy`, `diffident`).
 
+- **Polissemia de `swathe` (ATRFB 2023, Texto II, Q25; não está no PDF 8):** no texto, *a swathe of largely reclaimed land* é uma grande extensão de terra ("a large piece or area of something", [Oxford, substantivo](https://www.oxfordlearnersdictionaries.com/us/definition/english/swathe_1)). A FGV pediu o **outro** uso da palavra: `cloth`, porque o verbo *to swathe* é envolver, enfaixar ("to wrap or cover somebody/something in something"; *swathed in bandages*, [Oxford, verbo](https://www.oxfordlearnersdictionaries.com/us/definition/english/swathe_2)). Variante de grafia: `swath`. Distratores sem relação com a palavra: `lather`, `foam`, `tide`, `fire`. Na AFRFB 2023, *swathes of Ghana and Côte d'Ivoire* tem o sentido de extensões de terra.
+
 > [!tip]- Lupa — `regardless` sozinho × `regardless of`
 > **A ideia:** a mesma palavra muda de classe com ou sem `of`, e a FGV cobrou as duas formas em provas diferentes.
 > **O passo a passo:** `regardless of` + substantivo ou oração com *wh-* é **locução prepositiva** de concessão = `despite` = `in spite of` (Q14 da AFRFB 2023). `Regardless,` solto, no início da frase e seguido de vírgula, é **advérbio** que descarta o que veio antes = `anyway` = `nonetheless` (Senado 2022). Teste: há um complemento logo depois? Se sim, troque por `despite`; se não, por `anyway`.
@@ -1973,6 +1975,11 @@ cssclasses:
 > **Trecho usado:** "loom / loom over | intimidar, pairar ameaçadoramente"
 > **Como cobrou:** conceito — verbo 'loom' constrói atmosfera assustadora/intimidadora ('frightening')
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q24]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q25 (gab. B · oficial)
+> **Trecho usado:** "A FGV pediu o outro uso da palavra: `cloth`, porque o verbo to swathe é envolver, enfaixar"
+> **Como cobrou:** conceito — "The word 'swathe' can also be used elsewhere in the relation to" → `cloth` (distratores: `lather`, `foam`, `tide`, `fire`)
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q25]]
 
 ### Bateria FGV (PDF 8): mapa de cobrança (38 questões, 100% FGV — CGU, Senado, CBM-RJ, SEFAZ-MG, ATRFB 2023, EPE e SEDUC-MT)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]

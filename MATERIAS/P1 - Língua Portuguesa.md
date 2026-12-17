@@ -2333,7 +2333,7 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 - [ ] status [dom:: 0] [peso:: 2]
 
 ### Tipos e níveis de variação, adequação e fala × escrita
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Variação é inerente a toda língua** (PDF 16, p. 4–5): nenhuma língua é imutável; mesmo num só lugar há variantes geográficas, sociais e individuais; a variação não quebra a unidade da língua. Não decorre só de desconhecimento: as sociedades se dividem em grupos (idade, região, profissão, classe) e as situações pedem graus diferentes de formalidade.
 - **Preconceito linguístico:** julgamento social das variantes; as que se desviam da gramática normativa são desprestigiadas e geram estigma.
@@ -2367,6 +2367,26 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 > - **TJ-PI (2015 · ID 1495058740 · Gab B · p. 42):** a linguagem da charge mostra **traços de regionalismo**.
 > - **TJ-PI (2015 · Contador · ID 1498777910 · Gab C · p. 71):** *"Vou estar anotando... para estar agendando"*: marca típica, **o mau uso do gerúndio**.
 > - **SEDUC-AM (2014 · ID 4001367170 · Gab A · p. 77):** característica da escrita: **o receptor está ausente**, o que impede o refinamento do enunciado diante de dificuldades.
+
+- **Funções da língua escrita (classificação usada pela FGV):** a banca nomeia cada função e pede a que predomina num uso concreto. As definições abaixo são as das alternativas das duas provas (ALETO 2024, Analista Legislativo – Revisão, Q41 do caderno tipo 1, gab. A, [prova](https://conhecimento.fgv.br/sites/default/files/concursos/analista-legislativo-revisaocns119-tipo-1.pdf) e [gabarito definitivo](https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf); ATRFB 2023, Q3, gab. B). Não achei a origem acadêmica da lista: vale como classificação da FGV.
+
+| Função | Definição (texto da FGV) | Uso cobrado |
+| --- | --- | --- |
+| **Memorização** | "necessidade de proteção contra o esquecimento, como ocorre nas agendas" | roteiro prévio dos textos, num curso de redação (ALETO 2024) |
+| **Preservação** | "armazenamento de informações para utilização em outro momento"; "armazenar informações para possíveis consultas futuras" | declarações de renda armazenadas em arquivos da Receita Federal (ATRFB 2023) |
+| **Transferência** | "capacidade de superar o tempo e o espaço"; "transferir a realização do ato comunicativo para outro lugar ou momento" | carta a quem mora longe: exemplo ilustrativo (sem lastro) |
+| **Artística** | "construção de obras de arte com base na linguagem" | poema: exemplo ilustrativo (sem lastro) |
+| **Socio-político-cultural** | "afirmação da nacionalidade através da língua" | — |
+
+> [!tip]- Lupa de prova: memorização × preservação × transferência
+> **O padrão:** a FGV cobrou a mesma lista em 2 provas e trocou a resposta: preservação na ATRFB 2023, memorização na ALETO 2024.
+> **A armadilha:** as definições se encostam. Na ATRFB, a alternativa errada de memorização falava em "preservar dados para consultas no momento de pagamento", e a lista trocou a função artística por uma "histórica".
+> **Como resolver:** veja para que o texto foi escrito. Lembrete de quem escreve, para não esquecer (agenda, roteiro) é memorização; arquivo guardado para consulta futura é preservação; comunicação levada a outro lugar ou momento é transferência.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q3 (gab. B · oficial)
+> **Trecho usado:** "Preservação | armazenamento de informações para utilização em outro momento"
+> **Como cobrou:** conceito — declarações de renda armazenadas em arquivos especializados da Receita Federal = "a de preservação: armazenar informações para possíveis consultas futuras" (distratores: transferência, memorização, sócio-político-cultural, histórica)
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q3]]
 
 ### Registro formal × informal: marcas de oralidade (FGV)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
