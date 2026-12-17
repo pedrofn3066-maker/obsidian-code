@@ -24,6 +24,90 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/12
+
+> [!calendar]- 📅 17/12/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 17/12 11:22 · Macroeconomia · Treino de renda primária pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — uso de patente é serviço; lucro reinvestido é renda primária
+> > (FGV, ALE-RO 2018, adaptada) Assinale a operação entre residente e não residente que não é registrada na conta de renda primária.
+> >
+> > (A) Remessa de dividendos ao acionista estrangeiro.
+> > (B) Pagamento de juros de títulos a investidor estrangeiro.
+> > (C) Pagamento de salário a trabalhador não residente.
+> > (D) <mark style="background:#affad1">Pagamento pelo uso de patente estrangeira.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Lucro reinvestido por filial de empresa estrangeira.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Renda primária é a ==remuneração de um fator==: salário paga o trabalho; juros, lucros e dividendos pagam o capital. Pagar para ==usar== algo de outro (patente, marca, equipamento) é comprar um ==serviço==.
+> > > **(E)** o lucro reinvestido é lucro do dono estrangeiro, mesmo sem sair do país. Por isso, entra na renda primária, em investimento direto.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pagamento | Conta |
+> > > | --- | --- |
+> > > | salário, juros, lucro, dividendo | renda primária |
+> > > | patente, aluguel de equipamento, seguro, frete | serviços |
+> > > | compra da ação ou da empresa | conta financeira |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Royalties e aluguéis parecem renda, mas são serviços.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:537` · caderno 929459328, Q2
+>
+> > [!question]- 17/12 11:22 · Macroeconomia · Treino de reservas no balanço de pagamentos pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — saldo total negativo reduz reservas, mesmo com entrada de capital
+> > Em um ano, um país registrou, em US$ bilhões: transações correntes, −50; conta capital, +2; erros e omissões, −2; e entrada líquida de 45 em investimentos e empréstimos externos. As reservas internacionais
+> >
+> > (A) aumentaram 45.
+> > (B) <mark style="background:#affad1">diminuíram 5.</mark>
+> > (C) não se alteraram.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">aumentaram 5.</mark>
+> > (E) diminuíram 50.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Some tudo o que entrou e saiu: −50 + 2 − 2 + 45 = ==−5==. Saiu mais dólar do que entrou, e a diferença veio das reservas, que ==diminuíram== 5.
+> > > **(D)** tem o valor certo com o sinal trocado: as reservas só aumentam quando a soma é positiva.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O capital que entra pode não cobrir o déficit em transações correntes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:564`
+>
+> > [!question]- 17/12 11:22 · Macroeconomia · Treino de curva de Phillips pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — demanda anda na curva; no longo prazo ela é vertical
+> > (FGV, SEFAZ-AP 2010, adaptada) Sobre a curva de Phillips, analise as afirmativas.
+> > I. No curto prazo, expressa a relação inversa entre inflação e desemprego.
+> > II. No curto prazo, variações da demanda agregada movem a economia ao longo da curva.
+> > III. No longo prazo, não há escolha entre inflação e desemprego.
+> > Está correto o que se afirma em
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I, apenas.</mark>
+> > (B) II, apenas.
+> > (C) I e II, apenas.
+> > (D) II e III, apenas.
+> > (E) <mark style="background:#affad1">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > As três estão certas. **II:** mais demanda traz mais inflação e menos desemprego, dois pontos da ==mesma curva==; quem desloca a curva é a oferta. **III:** no longo prazo, o desemprego volta ao nível natural com qualquer inflação, e a curva fica ==vertical==.
+> > > **(A)** reconhece só a relação básica de curto prazo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Efeito |
+> > > | --- | --- |
+> > > | demanda muda, curto prazo | anda ao longo da curva |
+> > > | choque de oferta | desloca a curva |
+> > > | longo prazo | curva vertical, sem escolha |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Curva de Phillips.]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:1836` · caderno 938850849, Q3
+
 ### 16/12
 
 > [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)

@@ -32,6 +32,24 @@ O | (D) apreciação cambial e aumento da balança comercial (X − M). |
 O | (E) apreciação cambial e aumento do déficit público. |
 I | Você marcou A; gabarito B. Juros menores remuneram menos o capital externo: entram menos divisas, a moeda estrangeira fica mais escassa e o câmbio deprecia. Com a moeda local desvalorizada, as importações encarecem e os produtos nacionais ficam mais baratos para o exterior: X sobe, M cai, e X − M aumenta. Acertei a depreciação (eliminei C, D e E) e **errei o efeito da depreciação sobre a balança comercial**: depreciar melhora o saldo, não piora. Fonte: comentário do TEC; cofre `MATERIAS/P1 - Macro Economia.md:718`.. [[P1 - Macro Economia#- IS/LM BP;]] |
 
+T | 29/10 06:00 · a entrada de investimento externo não aumenta as reservas por si só; quem as move é o saldo do BP |
+MCQ | Uma empresa estrangeira instala uma fábrica no país, e a entrada de investimento direto é registrada. Em relação às reservas internacionais, é correto afirmar que |
+A | (C) a variação das reservas depende do saldo do BP como um todo, e o investimento é apenas uma subconta da conta financeira. |
+O | (A) aumentam necessariamente, pois a conta financeira recebeu o investimento. |
+O | (B) diminuem necessariamente, pois o investimento é um passivo externo. |
+O | (D) não se alteram nunca, pois as reservas só mudam por transações correntes. |
+O | (E) aumentam apenas se o investimento for em carteira, e não direto. |
+I | Você marcou A; gabarito C. Causa: chute. O investimento direto é só uma subconta da conta financeira. As reservas são a conta "caixa" do BP e só variam pelo saldo do BP (transações correntes + conta capital + erros e omissões − conta financeira sem as reservas): se esse saldo é positivo, há aquisição líquida de reservas. **(A)** liga entrada de investimento a aumento garantido de reservas, e não há essa relação necessária. **(B)** inverte o sentido sem base: ser passivo externo não reduz reserva. **(D)** troca o saldo do BP (que inclui capital, financeira e erros e omissões) por só as transações correntes. **(E)** faz o tipo de investimento decidir; o que decide é o saldo total. Fonte: `MATERIAS/P1 - Macro Economia.md:489` e PDF cap. 12, p. 44–46 (`.vault-meta/pdf-md/12. Exportações e importações, bala.md`).. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
+T | 11/11 · política antecipada não altera o produto real |
+MCQ | Para Lucas, com expectativas racionais, uma política monetária expansionista plenamente antecipada pelos agentes |
+A | (E) não altera o produto real no curto prazo. |
+O | (A) eleva o produto real no curto prazo. |
+O | (B) eleva o produto real no longo prazo. |
+O | (C) eleva o desemprego. |
+O | (D) torna a OA horizontal. |
+I | Você marcou A; gabarito E. Causa: chute. Com expectativas racionais os agentes usam toda a informação. Se a expansão é antecipada, eles já ajustam preços e salários antes: ninguém é surpreendido, e o produto real não muda, nem no curto prazo. Só a surpresa (alteração não antecipada) mexe no produto. É a mesma ideia da OA de Lucas: o produtor só produz mais quando se engana sobre os preços. Fonte: cofre `MATERIAS/P1 - Macro Economia.md:1152` (p. 20). [[P1 - Macro Economia#- Curva de Phillips.]] |
+
 ^learnkit-903963202
 T | 11/11 · excesso de demanda pede contração; seguro-desemprego é expansionista |
 MCQ | Se a despesa agregada supera a oferta agregada de pleno emprego, uma medida de ajuste é |
@@ -51,6 +69,15 @@ O | (B) com preços flexíveis e informação perfeita, a OA é vertical no curt
 O | (C) o poder de mercado das firmas, somado a preços rígidos, gera relação positiva entre preço e produto. |
 O | (E) o salário real efetivo sempre iguala o de equilíbrio, e a OA é horizontal no longo prazo. |
 I | Você marcou C; gabarito D. Causa: chute. Lucas é da escola das expectativas racionais: preços flexíveis, sem rigidez. A OA de curto prazo sobe porque o produtor confunde alta geral de preços com alta do seu preço: ele acompanha bem o que vende e mal o resto (informação imperfeita). Rigidez de preços (A, C) é explicação keynesiana/novo-keynesiana, não de Lucas. Fonte: cofre `MATERIAS/P1 - Macro Economia.md:810`, `:1102` (p. 14, 19–20). [[P1 - Macro Economia#- Curva de Phillips.]] |
+
+T | 11/11 · agentes usam toda a informação; só o não antecipado move o produto (reincidente) |
+MCQ | Segundo a versão de Lucas, com expectativas racionais, está correto afirmar: |
+A | (D) só as alterações não antecipadas de política alteram o produto real no curto prazo. |
+O | (A) a política monetária antecipada eleva o produto real no curto prazo, e a não antecipada eleva só os preços. |
+O | (B) os agentes não usam toda a informação disponível ao formar suas expectativas. |
+O | (C) o compromisso crível do governo com o controle da inflação torna mais caro combatê-la. |
+O | (E) os agentes sofrem de ilusão monetária no curto prazo. |
+I | Você marcou B; gabarito D. Nas expectativas racionais os agentes usam todas as informações e não sofrem ilusão monetária: por isso a política antecipada não engana ninguém e só a não antecipada mexe no produto real no curto prazo. A B contaminou com a OA de Lucas: lá o problema é informação assimétrica sobre preços (o produtor vê mal os outros preços), não agentes que deixam de usar a informação que têm. Fonte: cofre `MATERIAS/P1 - Macro Economia.md:1152` (p. 19–20). [[P1 - Macro Economia#- Curva de Phillips.]] |
 
 ^learnkit-178381260
 T | 11/11 · aumento de salários desloca a OA para a esquerda |
@@ -121,3 +148,34 @@ O | (C) 8 e −8. |
 O | (D) −6 e −6. |
 O | (E) 14 e −14. |
 I | Você marcou C; gabarito B. Causa: chute. Transações correntes = bens + serviços + renda primária + renda secundária: 8 + 1 − 15 = −6. A poupança externa é o déficit com o sinal trocado: 6. **(C)** 8 é só a balança comercial (50 − 42). Faltaram os serviços e os lucros e dividendos. Fonte: `MATERIAS/P1 - Macro Economia.md:481`. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
+T | 17/12 11:22 · saldo total negativo reduz reservas, mesmo com entrada de capital |
+MCQ | Em um ano, um país registrou, em US$ bilhões: transações correntes, −50; conta capital, +2; erros e omissões, −2; e entrada líquida de 45 em investimentos e empréstimos externos. As reservas internacionais |
+A | (B) diminuíram 5. |
+O | (A) aumentaram 45. |
+O | (C) não se alteraram. |
+O | (D) aumentaram 5. |
+O | (E) diminuíram 50. |
+I | Você marcou D; gabarito B. Causa: não sabia. Some tudo o que entrou e saiu: −50 + 2 − 2 + 45 = −5. Saiu mais dólar do que entrou, e a diferença veio das reservas, que diminuíram 5. **(D)** tem o valor certo com o sinal trocado: as reservas só aumentam quando a soma é positiva. Fonte: `MATERIAS/P1 - Macro Economia.md:564`. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
+
+T | 17/12 11:22 · demanda anda na curva; no longo prazo ela é vertical |
+MCQ | (FGV, SEFAZ-AP 2010, adaptada) Sobre a curva de Phillips, analise as afirmativas.
+I. No curto prazo, expressa a relação inversa entre inflação e desemprego.
+II. No curto prazo, variações da demanda agregada movem a economia ao longo da curva.
+III. No longo prazo, não há escolha entre inflação e desemprego.
+Está correto o que se afirma em |
+A | (E) I, II e III. |
+O | (A) I, apenas. |
+O | (B) II, apenas. |
+O | (C) I e II, apenas. |
+O | (D) II e III, apenas. |
+I | Você marcou A; gabarito E. Causa: não sabia. As três estão certas. **II:** mais demanda traz mais inflação e menos desemprego, dois pontos da mesma curva; quem desloca a curva é a oferta. **III:** no longo prazo, o desemprego volta ao nível natural com qualquer inflação, e a curva fica vertical. **(A)** reconhece só a relação básica de curto prazo. Fonte: `MATERIAS/P1 - Macro Economia.md:1836` · caderno 938850849, Q3. [[P1 - Macro Economia#- Curva de Phillips.]] |
+
+T | 17/12 11:22 · uso de patente é serviço; lucro reinvestido é renda primária |
+MCQ | (FGV, ALE-RO 2018, adaptada) Assinale a operação entre residente e não residente que não é registrada na conta de renda primária. |
+A | (D) Pagamento pelo uso de patente estrangeira. |
+O | (A) Remessa de dividendos ao acionista estrangeiro. |
+O | (B) Pagamento de juros de títulos a investidor estrangeiro. |
+O | (C) Pagamento de salário a trabalhador não residente. |
+O | (E) Lucro reinvestido por filial de empresa estrangeira. |
+I | Você marcou E; gabarito D. Causa: não sabia. Renda primária é a remuneração de um fator: salário paga o trabalho; juros, lucros e dividendos pagam o capital. Pagar para usar algo de outro (patente, marca, equipamento) é comprar um serviço. **(E)** o lucro reinvestido é lucro do dono estrangeiro, mesmo sem sair do país. Por isso, entra na renda primária, em investimento direto. Fonte: `MATERIAS/P1 - Macro Economia.md:537` · caderno 929459328, Q2. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |

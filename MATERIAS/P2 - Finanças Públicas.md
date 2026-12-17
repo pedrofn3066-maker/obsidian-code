@@ -215,12 +215,12 @@ Analisa como as funções fiscais (alocativa, distributiva e estabilizadora), as
 - **Divisão clássica das funções (Musgrave / Oates):**
   - **Estabilizadora e Distributiva:** devem ficar concentradas no **governo central (União)** — governos locais têm economias abertas (vazamento fiscal) e mobilidade de contribuintes (ricos migram se o imposto local subir; pobres migram para onde há mais benefícios).
   - **Alocativa (bens públicos locais):** ganha eficiência quando **descentralizada** para Estados e Municípios, mais próximos das preferências locais.
-- **Teorema da Descentralização (Oates):** na ausência de economias de escala e de transbordamentos (*spillovers*) interjurisdicionais, a provisão descentralizada de bens públicos locais gera bem-estar **igual ou superior** à provisão centralizada uniforme.
+- **Teorema da Descentralização (Oates):** <mark style="background:rgba(255,0,0,0.25)">na ausência de economias de escala e de transbordamentos</mark> (*spillovers*) interjurisdicionais, a provisão descentralizada de bens públicos locais gera bem-estar **igual ou superior** à provisão centralizada uniforme.
 - **Modelo de Tiebout ("votar com os pés"):** cada jurisdição oferta um pacote de bens públicos e tributos; o cidadão revela sua preferência migrando para a localidade desejada (ver [[#Bens públicos, externalidades e monopólio natural]]).
 - **Guerra fiscal e transferências intergovernamentais:**
   - **Guerra fiscal:** competição tributária predatória entre entes subnacionais (ex.: benefícios de ICMS sem convênio CONFAZ) que erode a base arrecadatória e distorce a alocação produtiva.
   - **Transferências livres (incondicionais):** corrigem desequilíbrios verticais e horizontais (ex.: FPE, FPM), mantendo autonomia do ente recebedor.
-  - **Transferências condicionadas / de contrapartida (*matching grants*):** corrigem **externalidades interjurisdicionais** (*spillovers*, ex.: saneamento ou rodovia que beneficia municípios vizinhos).
+  - **Transferências condicionadas / de contrapartida (*matching grants*):** corrigem **<mark style="background:rgba(255,0,0,0.25)">externalidades interjurisdicionais</mark>** (*spillovers*, ex.: saneamento ou rodovia que beneficia municípios vizinhos).
 
 > [!info]- Ponte
 > [[P2 - Direito Tributário]] e [[P2 - Reforma Tributária]] — repartição constitucional de competências tributárias e receitas (CF/88, arts. 153–162) e a transição para o princípio do destino no IBS/CBS (que reduz a guerra fiscal).

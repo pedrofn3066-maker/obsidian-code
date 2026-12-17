@@ -55,6 +55,25 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
 >   * **Assunto:** os 30% são do lucro de cada ano, não do prejuízo (lote P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Finanças Públicas|P2 - Finanças Públicas]]
+>   * **Assunto:** benefício que vaza para o vizinho pede transferência condicionada (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+>   * **Assunto:** Oates exige ausência de economias de escala e de transbordamentos (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** uso de patente é serviço; lucro reinvestido é renda primária (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+>   * **Assunto:** saldo total negativo reduz reservas, mesmo com entrada de capital (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta).
+>   * **Assunto:** demanda anda na curva; no longo prazo ela é vertical (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Micro e Finanças Públicas|P1 - Micro e Finanças Públicas]]
+>   * **Assunto:** custo fixo é constante; custo fixo médio só diminui (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Micro e Finanças Públicas (análise enxuta).
+>   * **Assunto:** o que cai é o custo médio, não o custo total (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Micro e Finanças Públicas (análise enxuta).
+>   * **Assunto:** imóvel próprio custa o aluguel que se deixa de receber (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Micro e Finanças Públicas (análise enxuta, com quadro).
 
 > [!calendar]- 📅 16/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]

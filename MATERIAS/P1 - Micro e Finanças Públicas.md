@@ -880,7 +880,7 @@ Função Leontief: a produção é o menor dos insumos. min(3, 5) = 3; min(3, 5.
 
 *Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 5 "Custos de produção" (Prof. Celso Natale). As páginas citadas são as do PDF.*
 
-**Custo econômico × contábil (p. 4–7, 12).** O contador olha entradas e saídas de recursos; o economista olha a alocação dos recursos. Prédio próprio: para o contador não há custo; para o economista há o aluguel que se deixa de receber. <mark>Custo de oportunidade</mark> é o valor do benefício da melhor alternativa não escolhida: é custo econômico e <mark>implícito</mark> (não envolve desembolso). CEBRASPE/TCE-MG: o custo implícito, que não envolve desembolso, é o custo de oportunidade (gabarito e). <mark>Custo irrecuperável (afundado)</mark> é o recurso empregado em ativo que, uma vez realizado, não pode ser recuperado em grau significante; <mark>é ignorado</mark> nas decisões posteriores (no exemplo do Camaro, os R$ 50.000 do conserto não agregaram valor ao carro, e a venda por R$ 250.000 deve ser aceita). Depois de incorrido o custo irrecuperável, não há custo de oportunidade, porque o ativo não tem uso alternativo.
+**Custo econômico × contábil (p. 4–7, 12).** O contador olha entradas e saídas de recursos; o economista olha a alocação dos recursos. Prédio próprio: para o contador não há custo; <mark style="background:rgba(255,0,0,0.25)">para o economista há o aluguel que se deixa de receber</mark>. <mark>Custo de oportunidade</mark> é o valor do benefício da melhor alternativa não escolhida: é custo econômico e <mark>implícito</mark> (não envolve desembolso). CEBRASPE/TCE-MG: o custo implícito, que não envolve desembolso, é o custo de oportunidade (gabarito e). <mark>Custo irrecuperável (afundado)</mark> é o recurso empregado em ativo que, uma vez realizado, não pode ser recuperado em grau significante; <mark>é ignorado</mark> nas decisões posteriores (no exemplo do Camaro, os R$ 50.000 do conserto não agregaram valor ao carro, e a venda por R$ 250.000 deve ser aceita). Depois de incorrido o custo irrecuperável, não há custo de oportunidade, porque o ativo não tem uso alternativo.
 
 | Custos econômicos | Tratamento |
 | --- | --- |
@@ -921,7 +921,7 @@ O CMg é a <mark>primeira derivada</mark> da função de custo: de qⁿ vem n·q
 > [!warning]- Pendência: colunas da tabela da p. 16
 > As colunas da tabela vieram embaralhadas na extração do PDF. Reordenei pelos valores (CMg = ΔCT; CVMe = CV/q; CFMe = CF/q; CMe = CT/q), que fecham em todas as linhas.
 
-Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg cruza o CMe e o CVMe em seus pontos mínimos</mark> (valor adicionado acima de uma média a faz subir). Todos os custos médios têm formato de "U", <mark>exceto o custo fixo médio</mark>. O PMg do insumo variável e o CMg são negativamente relacionados (p. 40).
+Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg cruza o CMe e o CVMe em seus pontos mínimos</mark> (valor adicionado acima de uma média a faz subir). Todos os custos médios têm formato de "U", <mark><mark style="background:rgba(255,0,0,0.25)">exceto o custo fixo médio</mark></mark>. O PMg do insumo variável e o CMg são negativamente relacionados (p. 40).
 
 > [!tip]- Lupa: por que o CMg corta as médias nos mínimos
 > **A ideia em uma frase.** Uma média cai enquanto o valor que se acrescenta está abaixo dela e sobe quando passa para cima; o ponto de virada é onde o marginal a cruza.

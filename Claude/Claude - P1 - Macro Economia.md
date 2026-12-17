@@ -8,6 +8,43 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/12
+
+> [!question]- 17/12/2026 · P1 - Macro Economia · uso de patente é serviço; lucro reinvestido é renda primária (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Remunerou trabalho ou capital: ==renda primária==. Pagou pelo uso de algo: ==serviço==. Lucro ==reinvestido== também é renda primária.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pagamento | Conta |
+> > | --- | --- |
+> > | salário, juros, lucro, dividendo | renda primária |
+> > | patente, aluguel de equipamento, seguro, frete | serviços |
+> > | compra da ação ou da empresa | conta financeira |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:537` · caderno 929459328, Q2
+
+> [!question]- 17/12/2026 · P1 - Macro Economia · saldo total negativo reduz reservas, mesmo com entrada de capital (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Trate como um caixa: soma ==positiva==, reserva sobe; ==negativa==, reserva cai. Entrada de investimento, sozinha, não decide.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — `MATERIAS/P1 - Macro Economia.md:564`
+
+> [!question]- 17/12/2026 · P1 - Macro Economia · demanda anda na curva; no longo prazo ela é vertical (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> ==Demanda anda na curva; oferta desloca a curva.== No longo prazo ela é vertical: muda a inflação, e o desemprego fica no natural.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Efeito |
+> > | --- | --- |
+> > | demanda muda, curto prazo | anda ao longo da curva |
+> > | choque de oferta | desloca a curva |
+> > | longo prazo | curva vertical, sem escolha |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Macro Economia#- Curva de Phillips.]] — `MATERIAS/P1 - Macro Economia.md:1836` · caderno 938850849, Q3
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P1 - Macro Economia · parou na balança comercial (análise enxuta do lote R6 da /revisao)

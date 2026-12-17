@@ -513,7 +513,7 @@ A "linha" é o saldo em transações correntes (também "saldo da conta corrente
 | Construção | projetos de engenharia e montagens sob encomenda no exterior | |
 | Seguros | prêmios de seguro | parte dos prêmios e todos os sinistros vão para renda secundária |
 | Serviços financeiros | corretagens, tarifas, comissões, garantias bancárias | inclui os serviços de intermediação financeira indiretamente medidos (novidade do BPM6: parte dos juros antes lançada em rendas) |
-| Propriedade intelectual | uso de patentes, marcas, franquias, direitos autorais | no BPM5 chamava-se "royalties e licenças" |
+| Propriedade intelectual | <mark style="background:rgba(255,0,0,0.25)">uso de patentes</mark>, marcas, franquias, direitos autorais | no BPM5 chamava-se "royalties e licenças" |
 | Telecomunicação, computação e informações | reunião de duas contas do BPM5 | |
 | Aluguel de equipamentos | aluguéis de equipamentos entre residentes e não residentes | não mudou com o BPM6 |
 | Outros serviços de negócios | honorários, passes de atletas, publicidade, arquitetura e engenharia | |
@@ -532,7 +532,7 @@ Receitas e despesas são lançadas com sinal positivo e o saldo é a diferença 
 > [!info]- Ponte
 > [[ERRO MACRO]] — a questão da CEBRASPE em que frete e taxa entram na balança de serviços e só o valor do bem na balança comercial (critério FOB).
 
-**Renda primária (p. 25–28).** Remuneração de empregados e renda de investimentos: direto (lucros e dividendos remetidos, lucros reinvestidos, juros de operações intercompanhia), em carteira (lucros e dividendos, juros de títulos) e outros investimentos (juros), mais renda de reservas e demais rendas. Controle ou influência significativa = <mark>10% ou mais do poder de voto</mark> (BPM6). Dividendos de ação em carteira: o dividendo (ex.: US$ 0,30) vai para renda de investimento em carteira, e o valor pago pela ação (US$ 15), para a conta financeira. Remessa de rendas ao exterior é lançamento negativo (comum no Brasil). FGV/ALEP (p. 27–28): a conta de renda primária não inclui o aluguel de equipamentos (gabarito b).
+**Renda primária (p. 25–28).** Remuneração de empregados e renda de investimentos: direto (lucros e dividendos remetidos, <mark style="background:rgba(255,0,0,0.25)">lucros reinvestidos</mark>, juros de operações intercompanhia), em carteira (lucros e dividendos, juros de títulos) e outros investimentos (juros), mais renda de reservas e demais rendas. Controle ou influência significativa = <mark>10% ou mais do poder de voto</mark> (BPM6). Dividendos de ação em carteira: o dividendo (ex.: US$ 0,30) vai para renda de investimento em carteira, e o valor pago pela ação (US$ 15), para a conta financeira. Remessa de rendas ao exterior é lançamento negativo (comum no Brasil). FGV/ALEP (p. 27–28): a conta de renda primária não inclui o aluguel de equipamentos (gabarito b).
 
 > [!quote]- Texto literal: investimento direto, 10% (BPM6, citado no cap. 12, p. 26)
 > Immediate direct investment relationships arise when a direct investor directly owns equity that entitles it to 10 percent or more of the voting power in the direct investment enterprise.
@@ -559,7 +559,7 @@ Os atrasados (pagamentos que o país deveria ter feito e não fez) e os emprést
 
 1. <mark><mark style="background:rgba(255,0,0,0.25)">−TC = S_ext</mark></mark>: o saldo em transações correntes com sinal invertido é a poupança externa (poupança do resto do mundo, não do Brasil, e ≠ ativos de reserva). <mark style="background:rgba(255,0,0,0.25)">Déficit em TC só é possível se o resto do mundo poupou</mark>.
 2. <mark>TC + CC + EO = CF</mark>.
-3. Separando ativos de reserva da conta financeira (CF*): <mark>TC + CC + EO − CF* = ativos de reserva</mark>. O lado esquerdo é o que se chama "saldo do BP": se positivo, há aquisição líquida de reservas. Na metodologia atual o saldo do BP é zero, mas bancas e economistas ainda usam esse nome.
+3. Separando ativos de reserva da conta financeira (CF*): <mark>TC + CC + EO − CF* = ativos de reserva</mark>. O lado esquerdo é o que se chama "saldo do BP": <mark style="background:rgba(255,0,0,0.25)">se positivo, há aquisição líquida de reservas</mark>. Na metodologia atual o saldo do BP é zero, mas bancas e economistas ainda usam esse nome.
 
 CEBRASPE/SEPLAN-RR: "aumento da poupança externa decorre de política agressiva de estímulo às exportações e substituição de importações" — Errado (S_ext = −(X − M + RP + RS) diminui com mais exportações e menos importações). CEBRASPE/TCE-SC: "entrada de investimentos externos implica aumento das reservas" — Errado (investimentos externos são só uma subconta da conta financeira; <mark style="background:rgba(255,0,0,0.25)">as reservas dependem do saldo do BP</mark>).
 
@@ -1831,7 +1831,7 @@ A desvalorização eleva a inflação por dois canais: encarece insumos e capita
 | Causa | deslocamento da **DA** | deslocamento da **OA** (choque de oferta) |
 | Exemplo | DA sobe: preços maiores (π1 > π0) e menos desemprego (μ1 < μ0) | choque favorável de oferta: menor desemprego e menor inflação; a curva vai para a esquerda |
 
-A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **da** curva vêm da oferta (p. 20–22). No **longo prazo**, a Phillips é vertical, como a OA: não há relação entre inflação e desemprego, o desemprego fica no nível natural, o trade-off deixa de existir e a moeda é neutra (p. 22).
+A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **da** curva vêm da oferta (p. 20–22). No **longo prazo**, a Phillips é vertical, como a OA: <mark style="background:rgba(255,0,0,0.25)">não há relação entre inflação e desemprego</mark>, o desemprego fica no nível natural, o trade-off deixa de existir e a moeda é neutra (p. 22).
 
 **Lei de Okun (p. 22–24).** O nível de emprego se relaciona diretamente ao produto: <mark>(μ − μN) = λ·(Yp − Y)</mark>, com λ a sensibilidade do desemprego ao hiato do produto, Yp o produto potencial e Y o efetivo. Desemprego acima do natural significa produto abaixo do potencial (hiato do produto); desemprego abaixo do natural, produto acima do potencial, hiato inflacionário (p. 23). Cruzando Phillips (inflação sobe, desemprego cai) com Okun (desemprego cai, produto sobe): a inflação se relaciona positivamente com o produto quando ele está acima do potencial (p. 24).
 

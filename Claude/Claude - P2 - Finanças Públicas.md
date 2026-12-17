@@ -8,6 +8,28 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/12
+
+> [!question]- 17/12/2026 · P2 - Finanças Públicas · benefício que vaza para o vizinho pede transferência condicionada (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Livre (FPE, FPM): ==equilibra receita== e mantém a autonomia. Condicionada: ==corrige transbordamento== para o vizinho. Pergunte se o problema é falta de dinheiro ou benefício que vaza.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Transferência | Corrige | Autonomia |
+> > | --- | --- | --- |
+> > | livre | desequilíbrio vertical e horizontal | mantida |
+> > | condicionada | transbordamento entre localidades | reduzida |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] — `MATERIAS/P2 - Finanças Públicas.md:225`
+
+> [!question]- 17/12/2026 · P2 - Finanças Públicas · Oates exige ausência de economias de escala e de transbordamentos (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Oates: local ≥ central, se ==não houver economia de escala nem transbordamento==. São os dois únicos motivos desta regra para centralizar a provisão.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] — `MATERIAS/P2 - Finanças Públicas.md:220`
+
 ### 02/12
 
 > [!question]- 02/12/2026 · P2 - Finanças Públicas · poupança, investimento e rigidez: classificação por categoria econômica (análise enxuta do lote P3 da /slot S4)

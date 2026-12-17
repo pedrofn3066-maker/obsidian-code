@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-08
+situacao: dominado
+volta_em: 2026-12-24
 erros_heading: 6
 ---
 # licença negociável dá certeza do teto de emissão; Pigou, do custo

@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 17/12
+
+> [!question]- 17/12/2026 · P1 - Micro e Finanças Públicas · custo fixo é constante; custo fixo médio só diminui (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Leia a palavra ==médio==. Custo fixo total: reta parada. Custo fixo médio: ==cai sempre==, sem formato de U.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Micro e Finanças Públicas#Custos]] — `MATERIAS/P1 - Micro e Finanças Públicas.md:926`
+
+> [!question]- 17/12/2026 · P1 - Micro e Finanças Públicas · o que cai é o custo médio, não o custo total (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Escala fala do custo ==por unidade==. Médio cai, total sobe, e ==CMg < CMe==. Custo total que cai com mais produção: descarte.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Micro e Finanças Públicas#Custos]] — `MATERIAS/P1 - Micro e Finanças Públicas.md:949` · caderno 963745161, Q4
+
+> [!question]- 17/12/2026 · P1 - Micro e Finanças Públicas · imóvel próprio custa o aluguel que se deixa de receber (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Custo econômico = explícito + ==oportunidade==; o irrecuperável ==sai da conta==. Bem próprio custa o que renderia no melhor uso alternativo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Item | Entra na decisão? |
+> > | --- | --- |
+> > | custos explícitos (20.000) | sim |
+> > | aluguel que deixa de receber (8.000) | sim |
+> > | reforma irrecuperável (30.000) | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Micro e Finanças Públicas#Custos]] — `MATERIAS/P1 - Micro e Finanças Públicas.md:885`
+
 ### 25/11
 
 > [!question]- 25/11/2026 · P1 - Micro e Finanças Públicas · economia de escala é custo médio caindo (análise enxuta do lote P3 da /slot S4)

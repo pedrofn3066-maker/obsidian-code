@@ -20,6 +20,129 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/12
+
+> [!calendar]- 📅 17/12/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 17/12 11:22 · Finanças Públicas · Treino de transferências intergovernamentais pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — benefício que vaza para o vizinho pede transferência condicionada
+> > A União avalia repassar recursos a Municípios por transferências livres, sem condições de uso. Assinale o objetivo para o qual esse instrumento não é o adequado.
+> >
+> > (A) Reduzir o desequilíbrio entre a arrecadação e os encargos dos Municípios.
+> > (B) Aproximar a capacidade fiscal de Municípios ricos e pobres.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Preservar a autonomia do Município na escolha do gasto.</mark>
+> > (D) Reforçar a receita de Municípios com baixa arrecadação própria.
+> > (E) <mark style="background:#affad1">Ampliar um serviço municipal cujos benefícios alcançam moradores de cidades vizinhas.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Quando o serviço beneficia também os vizinhos, o Município gasta menos do que seria bom para todos, porque só olha o próprio morador. Para corrigir isso, o repasse precisa ser ==condicionado== àquele gasto. O dinheiro livre pode ir para outra coisa.
+> > > **(C)** a autonomia é justamente a marca da transferência ==livre==: ela serve a esse objetivo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Transferência | Corrige | Autonomia |
+> > > | --- | --- | --- |
+> > > | livre | desequilíbrio vertical e horizontal | mantida |
+> > > | condicionada | transbordamento entre localidades | reduzida |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: terceiro erro neste conceito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]]
+> > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:225`
+>
+> > [!question]- 17/12 11:22 · Microeconomia · Treino de custos de produção pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — custo fixo é constante; custo fixo médio só diminui
+> > No curto prazo, à medida que a produção de uma firma aumenta, o custo fixo médio
+> >
+> > (A) diminui até um mínimo e depois aumenta.
+> > (B) <mark style="background:#affad1">diminui continuamente.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">permanece constante.</mark>
+> > (D) aumenta continuamente.
+> > (E) aumenta até um máximo e depois diminui.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O custo fixo é o mesmo valor, dividido por cada vez mais unidades: CFMe = CF/q. Por isso ==só diminui==. Com CF = 100: 100 em q = 1, 50 em q = 2, 10 em q = 10.
+> > > **(C)** constante é o custo fixo ==total==, não o médio.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o total pelo médio.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Micro e Finanças Públicas#Custos]]
+> > > **Fonte:** `MATERIAS/P1 - Micro e Finanças Públicas.md:926`
+>
+> > [!question]- 17/12 11:22 · Finanças Públicas · Treino de Teorema da Descentralização pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — Oates exige ausência de economias de escala e de transbordamentos
+> > Pelo Teorema da Descentralização, de Oates, a provisão local de um bem público gera bem-estar igual ou superior ao da provisão central uniforme, desde que
+> >
+> > (A) as preferências sejam idênticas em todas as localidades.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o bem seja financiado por transferências livres.</mark>
+> > (C) haja economias de escala na provisão.
+> > (D) <mark style="background:#affad1">não haja economias de escala nem transbordamentos entre localidades.</mark>
+> > (E) os contribuintes não possam mudar de localidade.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O governo local ganha porque ==ajusta a oferta ao gosto local==. Essa vantagem só é garantida se o central não tiver um trunfo: produzir mais barato em grande escala ou cuidar do benefício que ==vaza para o vizinho==.
+> > > **(B)** a forma de financiamento não é condição do teorema.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]]
+> > > **Fonte:** `MATERIAS/P2 - Finanças Públicas.md:220`
+>
+> > [!question]- 17/12 11:22 · Microeconomia · Treino de economias de escala pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — o que cai é o custo médio, não o custo total
+> > (FGV, DPE-RJ 2014, adaptada) Uma firma opera com economias de escala quando, com o aumento da produção no longo prazo,
+> >
+> > (A) <mark style="background:#affad1">o custo médio cai e o custo marginal é menor que o médio.</mark>
+> > (B) o custo médio cai e o custo marginal é maior que o médio.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o custo total cai e o custo marginal é negativo.</mark>
+> > (D) o custo total cresce na mesma proporção da produção.
+> > (E) o custo médio sobe e a elasticidade do custo é maior que 1.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Economia de escala: a produção dobra e o custo ==não chega a dobrar==. O custo total sobe, mas o custo por unidade ==cai==. A média cai porque cada unidade nova custa menos que ela: CMg < CMe.
+> > > **(C)** produzir mais nunca reduz o custo ==total==.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Total no lugar de médio, a mesma troca da questão do custo fixo médio desta bateria.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Micro e Finanças Públicas#Custos]]
+> > > **Fonte:** `MATERIAS/P1 - Micro e Finanças Públicas.md:949` · caderno 963745161, Q4
+>
+> > [!question]- 17/12 11:22 · Microeconomia · Treino de custo de oportunidade pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — imóvel próprio custa o aluguel que se deixa de receber
+> > Uma empresa usa galpão próprio, que poderia alugar por R$ 8.000 mensais. No ano passado, gastou R$ 30.000 em uma reforma sem valor de revenda. Hoje, a operação no galpão gera receita de R$ 26.000 e custos explícitos de R$ 20.000 por mês. Do ponto de vista econômico, a empresa deve
+> >
+> > (A) manter a operação, pois o lucro econômico é de R$ 6.000 mensais.
+> > (B) manter a operação até recuperar os R$ 30.000 da reforma.
+> > (C) <mark style="background:#affad1">alugar o galpão, pois o lucro econômico da operação é de −R$ 2.000 mensais.</mark>
+> > (D) alugar o galpão, pois a reforma elevou o custo mensal da operação.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">manter a operação, pois o galpão próprio não representa custo.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Usar o galpão custa o ==aluguel de que a empresa abre mão==: R$ 8.000. Lucro econômico: 26.000 − 20.000 − 8.000 = ==−2.000==. Operando, sobram 6.000; alugando, entram 8.000. A reforma já foi gasta e não volta: fica fora da conta.
+> > > **(E)** é a visão do ==contador==, que só registra desembolso.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | Entra na decisão? |
+> > > | --- | --- |
+> > > | custos explícitos (20.000) | sim |
+> > > | aluguel que deixa de receber (8.000) | sim |
+> > > | reforma irrecuperável (30.000) | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Próprio" não quer dizer "de graça".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Micro e Finanças Públicas#Custos]]
+> > > **Fonte:** `MATERIAS/P1 - Micro e Finanças Públicas.md:885`
+
 ### 02/12
 
 > [!calendar]- 📅 02/12/2026 (2 dúvidas · clique para expandir)

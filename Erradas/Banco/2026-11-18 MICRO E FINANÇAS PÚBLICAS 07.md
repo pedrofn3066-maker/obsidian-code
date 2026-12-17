@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-12-08
+situacao: dominado
+volta_em: 2026-12-24
 erros_heading: 6
 ---
 # teto de emissão ao menor custo total = licenças negociáveis
