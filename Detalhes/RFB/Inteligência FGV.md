@@ -309,6 +309,26 @@ O que isso diz para o treino:
 
 93. **Em Direito Administrativo, Bloco II (atos e poderes), a FGV pede o nome a partir da definição e soma categorias no distrator.** No caderno do QuestFlow 111582297 (40 questões FGV, 14/12/2026; pontos em [[Questoes/Pontos/2026-12-14 DIREITO ADMINISTRATIVO - Bloco II - FGV (Fiscal 4.0) VINTEUM]]): (a) extinção do ato com a definição no enunciado e as modalidades vizinhas como alternativas (cassação × caducidade, AMAZUL 2026; contraposição × revogação, TRF1 2024); (b) classificação com distrator que junta duas categorias ("ordinatório e negocial", TJ-RJ 2026) ou troca unilateral por bilateral porque houve pedido do particular (licença para dirigir, CM-SP 2024); (c) no vício, troca o nome do abuso de poder (desvio de finalidade chamado de excesso) e cobra o agente de fato como vício de competência sanável (Pref. BH 2024). Treino: ler a definição e nomear antes de olhar as alternativas.
 
+94. **Direito Administrativo: onde a FGV concentra questões, por tema (2021 a 2026).** Percentuais do Passo Estratégico RFB, sobre as questões FGV de nível médio e superior (Licitações: 2024 a 2026); servem para priorizar, não são dado oficial da banca.
+
+| Tema (questões) | O que mais cai | O que quase não cai |
+| --- | --- | --- |
+| Lei 14.133 até o art. 88 (315) | âmbito, definições e agentes 23,81%; contratação direta 22,22%; modalidades 15,56% | edital 0,32%; alienações 1,27% |
+| Organização (233) | autarquias, fundações e agências 36,05%; estatais 26,61%; desconcentração × descentralização 18,88% | características gerais da indireta 0,43% |
+| Princípios (166) | impessoalidade 16,27%; autotutela 13,86%; publicidade 13,25%; eficiência 12,05% | supremacia 3,61%; indisponibilidade 1,81% |
+| Poderes (166) | **polícia 40,96%**; disciplinar 18,67%; hierárquico 17,47% | deveres 0% |
+| Improbidade (165) | sanções 18,79%; art. 11 18,18%; art. 9º 15,15%; art. 10 14,55%; base constitucional 13,33%; prescrição 10,91% | arts. 14 a 22 0% |
+| Ato (139) | desfazimento 26,62%; espécies e classificação 25,90%; atributos 17,99% | conceito e mérito 1,44% cada |
+| Serviços públicos (110) | **PPP 38,18%**; autorização 12,73%; extinção da concessão 10,91% | direitos dos usuários 0% |
+| Resp. civil (102) | **objetiva, art. 37, § 6º 61,76%**; reparação e regresso 15,69% | atos legislativos e judiciais 1,96% |
+| Agentes (95) | estabilidade 23,16%; remuneração e acumulação 18,95%; conceito 15,79% | greve 1,05% |
+| Lei 8.112 (92) | provimento 31,52%; regime disciplinar 18,48%; PAD 14,13% | gratificações 0%; seguridade 1,09% |
+| Processo (81) | **anulação, revogação e convalidação 25,93%**; competência 19,75% | prazos e abrangência 0% |
+| Controle (77) | legislativo 31,17%; administrativo 29,87%; judicial 27,27% | conceitos 11,69% |
+| Intervenção (68) | **desapropriação 47,06%**; tombamento 20,59%; requisição 16,18% | limitação 1,47%; servidão 2,94% |
+| Bens (41) | características 41,46%; classificação e uso 21,95% cada | conceito 2,44% |
+| Terceiro setor (32) | OS 40,63%; OSCIP 37,50% | apoio 9,38% |
+
 ## 5. Discursivas (tarde)
 
 Duas questões em itens curtos, cada item pedindo "Justifique":
