@@ -356,7 +356,7 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 
 - **Eixos da coesão (PDF 13, cap. 13.2):**
   - **Coesão referencial:** evita repetições por **retomada (anáfora)** ou **antecipação (catáfora)**; quando aponta para elemento fora do texto (tempo, espaço, interlocutores como *aqui, amanhã, nós*), é **exofórica / dêitica** (⚠️ *cá* e *lá* na *Canção do Exílio* = exofórica/dêitica, não anafórica).
-  - **Coesão sequencial:** promove **progressão textual** (nexo lógico entre frases/parágrafos via conectivos, ordenadores como *em primeiro lugar* — CM-SP 2024, ou **justaposição** com sinais de pontuação `: ; .` substituíveis por conjunções).
+  - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Coesão sequencial:** promove **progressão textual**</mark> (nexo lógico entre frases/parágrafos via conectivos, ordenadores como *em primeiro lugar* — CM-SP 2024, ou **justaposição** com sinais de pontuação `: ; .` substituíveis por conjunções).
 - **Recursos de coesão referencial além dos pronomes (PDF 13, cap. 13.2):**
   - **Artigo definido:** retoma termo já introduzido como conhecido (*havia vários policiais... não viram **os** policiais*).
   - **Numerais coesivos:** *o primeiro / o segundo*, *ambos* (retoma dois referentes — PGM Niterói 2023), *os dois, o dobro, um terço* (TJ-RN 2023).
@@ -372,7 +372,7 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 | **Aquele(s), aquela(s), aquilo** | passado ou futuro distante | longe de ambos | **anáfora** do termo mais distante no par *este × aquele* |
 
 - **Coerência (PDF 13, cap. 13.3):**
-  - **Coerência interna:** ausência de contradição lógica entre as partes do próprio texto (*"urgente... sem pressa"* = incoerente; *"nossas semelhanças são diferentes"* = incoerente — CAGE-RS 2025).
+  - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Coerência interna:** ausência de contradição lógica</mark> entre as partes do próprio texto (*"urgente... sem pressa"* = incoerente; *"nossas semelhanças são diferentes"* = incoerente — CAGE-RS 2025).
   - **Coerência externa:** compatibilidade com a realidade e com o **conhecimento partilhado** entre emissor e receptor (*Itália ↔ Coliseu* — TJ-RN 2023).
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q4 (gab. B · oficial)
@@ -580,12 +580,12 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Subtipos da dissertação** (presente do indicativo atemporal, relações lógicas, sem necessária progressão temporal) (PDF 15, p. 23–25 e 40):
-  - **Expositiva pura (explicativa):** apresenta conceitos/ideias de forma neutra e impessoal, sem defesa de tese;
+  - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Expositiva pura (explicativa):** apresenta conceitos/ideias de forma neutra</mark> e impessoal, sem defesa de tese;
   - **Expositivo-informativa:** subtipo que visa trazer **informação nova** ao leitor (pode conter relatos ou estatísticas, mas a finalidade é informar — ex.: Q7 da AFRFB 2023);
-  - **Argumentativa (opinativa):** defende uma **tese** com modalizadores e operadores argumentativos para convencer o leitor;
+  - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Argumentativa (opinativa):** defende uma **tese**</mark> com modalizadores e operadores argumentativos para convencer o leitor;
   - **Polêmica:** traz pelo menos **dois pontos de vista** e os contrabalanceia.
 - **Macroestrutura e parágrafo:** **Introdução** (tese branda; 7 fórmulas: *divisão*, *definição*, *citação*, *indagação*, *frases nominais*, *alusão histórica/literária*, *narração* e *declaração*) → **Desenvolvimento** (1 argumento por parágrafo: *tópico frasal* → *ampliação* → *conclusão/transição*) → **Conclusão** (retoma e reforça a tese) (PDF 15, p. 26–31).
-- **Estratégias argumentativas de desenvolvimento (PDF 15, p. 34–39):** exemplificação (comprova afirmação anterior — MP-GO 2022), fato histórico, enumeração/detalhamento, contraste/paralelo, dados estatísticos, explicação/esclarecimento, testemunho de autoridade e causa-efeito.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Estratégias argumentativas de desenvolvimento (PDF 15, p. 34–39):** exemplificação (comprova afirmação anterior — MP-GO 2022)</mark>, fato histórico, enumeração/detalhamento, contraste/paralelo, dados estatísticos, explicação/esclarecimento, testemunho de autoridade e causa-efeito.
 - **Raciocínios e modalizadores:** **dedutivo** (silogismo: geral → particular), **indutivo** (particular → generalização, conclusão não necessária) e **dialético** (tese → antítese → síntese). **Modalizadores** (advérbios como *infelizmente, ainda, já*, verbos como *devia/poderia*, adjetivos valorativos) revelam a opinião do autor — mesmo quando ele tenta disfarçá-la como fato geral (PDF 15, p. 15–16 e 37–38). **Operadores argumentativos** são conjunções, advérbios e palavras denotativas que somam, opõem ou hierarquizam argumentos (p. 33–34).
 
 > [!tip]- Lupa: como a FGV testa a Dissertação (AFRFB 2023 Q2, Q4 e Q7)
@@ -640,7 +640,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q8]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q12 (gab. B · oficial)
-> **Trecho usado:** "Estratégias argumentativas de desenvolvimento: exemplificação"
+> **Trecho usado:** "Estratégias argumentativas de desenvolvimento (PDF 15, p. 34–39): exemplificação (comprova afirmação anterior — MP-GO 2022)"
 > **Como cobrou:** conceito — argumento traz ideia geral; exemplo (multa de trânsito) ilustra caso particular
 > **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q12]]
 
@@ -801,7 +801,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 
 - **Campo semântico (PDF 14, cap. 14.2):** conjunto de palavras que compartilham um mesmo núcleo de significado / área temática (*computador, programas, aplicativo, janelas* — TJ-RS 2020; *esculpe-se* e *talhado* no campo da escultura/carpintaria — Canaã dos Carajás 2025).
 - **Denotação × Conotação (PDF 14, cap. 14.3):**
-  - **Denotação (linguagem lógica / sentido próprio):** sentido literal, dicionarizado, objetivo (FGV chama de **"linguagem lógica"** em TCE-PI 2025 e TCE-RR 2025).
+  - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Denotação (linguagem lógica / sentido próprio):** sentido literal</mark>, dicionarizado, objetivo (FGV chama de **"linguagem lógica"** em TCE-PI 2025 e TCE-RR 2025).
   - **Conotação (linguagem figurada):** sentido simbólico, contextual, ampliado; inclui reformulação de expressões cristalizadas (*"em flagrante delícia"* — PC-AM 2022).
 - **Sinonímia × Antonímia (PDF 14, cap. 14.4):**
   - **Sinônimos:** equivalência de sentido dependente do contexto (raramente perfeita); a FGV cobra substituição de verbos "universais" (*ter, fazer, dar, pôr*) por verbos precisos (SJC 2024, TJ-RS 2020), substituição de locuções adjetivas/adverbiais por um único vocábulo (*dia após dia* = *paulatinamente*, SEJUSP-MG 2022; *sem limites* = *ilimitada*, TCE-TO 2022), e **progressão ascendente / gradação** (*talentoso → genial*, MPU 2025; *ruim → péssimo* :: *amado → adorado*, Paulínia 2016).
@@ -898,7 +898,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q10]]
 
 > [!tip]- Lupa de prova: Linguagem lógica × figurada na FGV
-> **O padrão:** Cobrado em 2 provas FGV (SEFAZ-ES 2021 e ATRFB 2023 Q10): a banca usa o rótulo 'linguagem lógica' para sentido literal/denotativo.
+> **O padrão:** ATRFB 2023 Q10, rótulo "linguagem lógica" para o sentido literal (denotativo); esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A SEFAZ-ES 2021 Q5 cobrou jogo de sentidos.
 > **A armadilha:** Confundir frase de efeito/aforismo literal ('morte e impostos') com metáfora, enquanto as demais têm personificação ('mercado governa') ou metáfora ('derrapagem').
 > **Como resolver:** Procure verbos ou substantivos em sentido próprio vs. figurado; aforismo direto sem metáfora é linguagem lógica.
 
@@ -1141,7 +1141,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 - **Plural em -ão:** -ãos (*mãos, cidadãos*), -ões (*leões, opiniões*), -ães (*capitães, tabeliães*); vários admitem duas ou três formas: *ancião: anciãos, anciões, anciães*; *vilão, aldeão, vulcão* (três); *anão, corrimão, refrão, charlatão, sacristão* (duas). *Casarão* só faz *casarões*.
 - **Plural dos compostos:** "quem varia varia" (substantivo, adjetivo, numeral, pronome); verbo, advérbio e prefixo não variam (*beija-flores, alto-falantes, guarda-chuvas*, mas *guardas-civis*); com preposição, só o primeiro (*pés de moleque*); segundo termo que especifica tipo pode ficar no singular (*pombos-correio(s), salários-família(s)*). Substantivo **usado como adjetivo** não varia (*saias-creme, festas surpresa*); expressão sem hífen não é composto (*gravidez de risco*).
 - **Grau que perde o valor de tamanho:** aumentativo e diminutivo podem designar outra realidade (*portão, cartão, papelão, palavrão, folhinha* = calendário) ou ter valor afetivo, irônico ou pejorativo (*nosso avozinho, tão bonzinho*).
-- **Nominalização:** trocar verbo pelo substantivo cognato sem mudar a regência nem o sentido (*corrigir a natureza → a correção da natureza*; *por ocupar o corpo → pela ocupação do corpo*). Erro típico: cognato de outro verbo (*prover → proveniência, provir*; *consumir → consumição*).
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Nominalização:** trocar verbo pelo substantivo cognato</mark> sem mudar a regência nem o sentido (*corrigir a natureza → a correção da natureza*; *por ocupar o corpo → pela ocupação do corpo*). Erro típico: cognato de outro verbo (*prover → proveniência, provir*; *consumir → consumição*).
 - **Derivação imprópria:** o artigo substantiva qualquer classe (*o fazer, o porém, o oh dos passageiros*).
 
 > [!quote]- Texto literal (PDF 2, p. 7 e 8)
@@ -2373,7 +2373,7 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 
 - **Formal (PDF 16, p. 17):** norma culta rigorosa, vocabulário rico, períodos completos, pouca linguagem figurada e ditos populares; usado sem familiaridade entre os interlocutores ou em situação séria (trabalho, superiores, documentos, prova).
 - **Informal ou coloquial:** familiaridade, despreocupação com a norma, gíria, expressão popular, onomatopeia, palavras abreviadas ou contraídas (*cê, pra, tá*).
-- **Marcas que a FGV pede para achar:** *a gente* = nós (mas *a gente que passa* = as pessoas, e *gente* = pessoas, não é marca); próclise em início de frase (*me dá*, *me irritou*); *ele/ela* como objeto (*encontrou elas*); *ter* = existir; *mim* como sujeito (*para mim fazer*); *aí* como marcador ou conjunção; gíria e expressão figurada popular (*de olho, dar aquela chamada, barra pesada, agarrou-nos pela perna, dor de cabeça*); reduções (*dica* = indicação); *conhece tudo* × *conhece de tudo* não é marca de variedade popular.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Marcas que a FGV pede para achar:** *a gente* = nós</mark> (mas *a gente que passa* = as pessoas, e *gente* = pessoas, não é marca); próclise em início de frase (*me dá*, *me irritou*); *ele/ela* como objeto (*encontrou elas*); *ter* = existir; *mim* como sujeito (*para mim fazer*); *aí* como marcador ou conjunção; gíria e expressão figurada popular (*de olho, dar aquela chamada, barra pesada, agarrou-nos pela perna, dor de cabeça*); reduções (*dica* = indicação); *conhece tudo* × *conhece de tudo* não é marca de variedade popular.
 
 > [!quote]- Texto literal (PDF 16, p. 17)
 > "Também chamada de registro formal, é pautada pela “forma”, ou seja, por “regras formais prescritas”, sem desvios ou “erros” gramaticais."

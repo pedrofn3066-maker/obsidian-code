@@ -196,7 +196,7 @@ A transformação de dados é um processo no qual os dados brutos são modificad
 > **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q56]]
 
 > [!tip]- Lupa de prova: PCA — objetivo principal × pré-requisitos
-> **O padrão:** Cobrado em 3 provas (incluindo ATRFB 2023 Q56): distinguir técnicas de transformação de dados.
+> **O padrão:** ATRFB 2023 Q56, objetivo principal do PCA; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). As outras provas do heading não cobraram PCA.
 > **A armadilha:** Confundir padronização/normalização (que costumam ser feitas *antes* do PCA) com o objetivo principal do PCA.
 > **Como resolver:** PCA = **redução de dimensionalidade**; padronização e normalização são escalonamento; discretização cria faixas.
 
@@ -911,7 +911,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 | **Algoritmo** | a "fórmula" que relaciona as variáveis independentes à dependente | regressão linear, árvores de decisão |
 | **Modelo (treinado)** | o algoritmo instanciado e treinado, que transforma uma observação em previsão | — |
 
-- **Regressão linear** prevê valor contínuo ajustando uma reta (ou hiperplano) e minimizando o erro quadrático médio. A <mark>**regressão logística** é de classificação</mark>: aplica a sigmoide e devolve a probabilidade, entre 0 e 1, de a observação ser de uma classe (p. 155).
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Regressão linear** prevê valor contínuo ajustando uma reta (ou hiperplano) e minimizando o erro quadrático médio</mark>. A <mark>**regressão logística** é de classificação</mark>: aplica a sigmoide e devolve a probabilidade, entre 0 e 1, de a observação ser de uma classe (p. 155).
 - No **por reforço**, o agente aprende uma **política** que maximiza o retorno acumulado, por tentativa e erro, sem rótulo indicando a ação certa (p. 149).
 
 > [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
@@ -929,7 +929,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 > - FGV, TJ-RO 2021 → a área que melhora com a experiência a partir de dados de treinamento é o **machine learning**; motor de inferência de sistema especialista não aprende (gab. E) (ML, p. 215).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q57 (gab. E · oficial)
-> **Trecho usado:** "K-médias … K-medoides … DBSCAN … GMM / Regressão linear prevê valor contínuo"
+> **Trecho usado:** "Regressão linear prevê valor contínuo ajustando uma reta (ou hiperplano) e minimizando o erro quadrático médio"
 > **Como cobrou:** exceção — Regressão Linear é supervisionado (não agrupamento/clustering)
 > **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q57]]
 
@@ -1062,12 +1062,12 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 > - FGV, Nova Iguaçu 2024 → agrupamento: similares no mesmo grupo, distintos em grupos diferentes (gab. D) (p. 108); detalhe em Data Mining.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q57 (gab. E · oficial)
-> **Trecho usado:** "K-médias … K-medoides … DBSCAN … GMM / Regressão linear prevê valor contínuo"
+> **Trecho usado:** "probabilístico: os dados vêm de várias normais (média, covariância, coeficiente); pertencimento probabilístico"
 > **Como cobrou:** exceção — Regressão Linear é supervisionado (não agrupamento/clustering)
 > **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q57]]
 
 > [!tip]- Lupa de prova: Separação supervisionado × não supervisionado (clustering)
-> **O padrão:** Cobrado em 4 provas (incluindo ATRFB 2023 Q57, com 4 erros recentes no caderno): identificar qual algoritmo não é de agrupamento.
+> **O padrão:** ATRFB 2023 Q57, qual algoritmo não é de agrupamento; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O agrupamento, como tema, tem 4 provas.
 > **A armadilha:** Misturar Regressão Linear (supervisionado, prevê valor contínuo) com K-Means, K-Medoids, DBSCAN e GMM (todos clustering).
 > **Como resolver:** Agrupamento (clustering) = sem rótulo (K-Means, K-Medoids, DBSCAN, GMM); Regressão e Classificação = supervisionados.
 
@@ -1289,7 +1289,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q60]]
 
 > [!tip]- Lupa de prova: F1-Score direto da matriz de confusão
-> **O padrão:** Cobrado em 2 provas FGV (AFRFB 2023 Q72 e ATRFB 2023 Q60, `dom:: 1`): cálculo numérico a partir de VP, VN, FP e FN.
+> **O padrão:** ATRFB 2023 Q60, cálculo do F1 a partir de VP, VN, FP e FN; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A AFRFB 2023 Q72 cobrou a escolha da métrica (recall).
 > **A armadilha:** Incluir VN na conta ou fazer média aritmética simples entre Precisão e Recall em vez da média harmônica.
 > **Como resolver:** Use a forma direta `F1 = 2·VP / (2·VP + FP + FN)` — evita arredondamento intermediário e ignora VN.
 

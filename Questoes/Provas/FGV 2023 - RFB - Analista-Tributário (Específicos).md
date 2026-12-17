@@ -69,7 +69,7 @@
 > (B) apenas as assertivas 1 e 2 são compatíveis com a ordem constitucional.
 > (C) apenas as assertivas 2 e 3 são compatíveis com a ordem constitucional.
 > (D) apenas a assertiva 1 é compatível com a ordem constitucional.
-> (E) <mark style="background:#affad1">apenas a assertiva 3 é compatível com a ordem constitucional.  Tipo  Branca – Página 3</mark>
+> (E) <mark style="background:#affad1">apenas a assertiva 3 é compatível com a ordem constitucional.</mark>
 >
 > **Gabarito:** 🟩 E (oficial, definitivo) · **Minha resolução:** 🟩 E (concorda)
 >
@@ -151,7 +151,7 @@
 > (B) <mark style="background:#affad1">apenas a conclusão 1 está certa.</mark>
 > (C) apenas a conclusão 2 está certa.
 > (D) apenas as conclusões 1 e 3 estão certas.
-> (E) apenas as conclusões 2 e 3 estão certas.  Tipo  Branca – Página 4
+> (E) apenas as conclusões 2 e 3 estão certas.
 >
 > **Gabarito:** 🟩 B (oficial, definitivo) · **Minha resolução:** 🟩 B (concorda)
 >
@@ -222,6 +222,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P1 - Direito Constitucional#- Poder Constituinte;]] — marcado (callout `Prova anterior`)
+> > [[P1 - Direito Constitucional#Aprofundamento: Poder Constituinte Originário, Derivado, Difuso e Direito Constitucional Intertemporal *(3. Aula 02 - Poder Constituinte, pp. 3–55)*]] — marcado (callout `Prova anterior`)
 > > [[P1 - Direito Constitucional#Reforma Constitucional e Emendas (art. 60)]] — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:759,783,4592`
 
@@ -255,7 +256,7 @@
 > (B) promulgada e plebiscitária.
 > (C) heterodoxa e normativa.
 > (D) <mark style="background:#affad1">cesarista e semântica.</mark>
-> (E) outorgada e nominal.  Tipo  Branca – Página 5
+> (E) outorgada e nominal.
 >
 > **Gabarito:** 🟩 D (oficial, definitivo) · **Minha resolução:** 🟩 D (concorda)
 >
@@ -264,6 +265,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P1 - Direito Constitucional#- Constituição - Conceito, Estrutura e Classificação;]] — marcado (callout `Prova anterior`)
+> > [[P1 - Direito Constitucional#Complemento Doutrinário: Novas Concepções, Estrutura e Classificações Avançadas *(2. Aula 01 - Teoria geral da Constit, pp. 3–34)*]] — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:505,513,526`
 
 ### Q14
@@ -337,7 +339,7 @@
 > (B) a Administração pode alugar o bem de Cristiane mediante prévia justificação e licitação na modalidade pregão.
 > (C) é possível a locação do bem de Cristiane mediante dispensa de licitação, devidamente instruída nos termos da lei.
 > (D) a lei não admite que a Administração seja locatária de bem imóvel, de modo que o bem de Cristiane deve ser necessariamente desapropriado.
-> (E) a locação do bem de Cristiane depende de prévia justificação e deve ser precedida de licitação na modalidade concorrência.  Tipo  Branca – Página 6
+> (E) a locação do bem de Cristiane depende de prévia justificação e deve ser precedida de licitação na modalidade concorrência.
 >
 > **Gabarito:** 🟩 A (oficial, definitivo) · **Minha resolução:** 🟩 A (concorda)
 >
@@ -421,7 +423,7 @@
 > (B) caracterizada a omissão do Prefeito, o Judiciário deve determinar o aumento da remuneração pleiteado, a fim de repor as perdas inflacionárias, em decorrência da violação de dever jurídico.
 > (C) <mark style="background:#affad1">a omissão do Prefeito não enseja direito subjetivo à indenização, mas o Poder Executivo deve pronunciar-se de forma fundamentada acerca das razões pelas quais não encaminhou projeto de lei para tal finalidade.</mark>
 > (D) não estão presentes os elementos caracterizadores da responsabilidade civil, sendo certo que ao Judiciário caberia apenas o reconhecimento da mora do Chefe do Poder Executivo, mediante estipulação de prazo para o encaminhamento do respectivo projeto de lei.
-> (E) diante da inexistência de comando que determine tal conduta ao Prefeito, não há violação de dever jurídico que pudesse, eventualmente, ensejar a responsabilização do respectivo ente federativo.  Tipo  Branca – Página 7
+> (E) diante da inexistência de comando que determine tal conduta ao Prefeito, não há violação de dever jurídico que pudesse, eventualmente, ensejar a responsabilização do respectivo ente federativo.
 >
 > **Gabarito:** 🟩 C (oficial, definitivo) · **Minha resolução:** 🟩 C (concorda)
 >
@@ -482,7 +484,7 @@
 > (B) são aplicáveis as mesmas regras para a subconcessão e para eventual transferência de controle acionário, sendo necessária prévia anuência do poder concedente e realização de nova licitação em ambos os casos.
 > (C) não é necessário promover concorrência para realizar a subconcessão autorizada no contrato de concessão formalizado mediante o devido procedimento licitatório, pois o concessionário, como agente econômico que é, pode decidir sobre seus parceiros empresariais conforme critérios próprios.
 > (D) <mark style="background:#affad1">a transferência de controle acionário pode ser feita sem a realização de nova licitação, mediante anuência do poder concedente, desde que a pretendente atenda às exigências de capacidade técnica, idoneidade financeira e regularidade fiscal e jurídica necessárias à assunção do serviço e se comprometa a cumprir todas as cláusulas do contrato em vigor.</mark>
-> (E) não é necessária autorização do poder concedente para a subconcessão já que esta consta da mencionada cláusula contratual, mas a anuência expressa revela-se imprescindível para eventual transferência de controle acionário.  Tipo  Branca – Página 8
+> (E) não é necessária autorização do poder concedente para a subconcessão já que esta consta da mencionada cláusula contratual, mas a anuência expressa revela-se imprescindível para eventual transferência de controle acionário.
 >
 > **Gabarito:** 🟩 D (oficial, definitivo) · **Minha resolução:** 🟩 D (concorda)
 >
@@ -587,7 +589,7 @@
 > (B) Definição da base de cálculo dos impostos previstos na Constituição Federal de 1988.
 > (C) Definição dos contribuintes dos impostos previstos na Constituição Federal de 1988.
 > (D) Estabelecimento de normas gerais sobre lançamento tributário.
-> (E) <mark style="background:#affad1">Instituição de contribuição de intervenção no domínio econômico (CIDE).  Tipo  Branca – Página 9</mark>
+> (E) <mark style="background:#affad1">Instituição de contribuição de intervenção no domínio econômico (CIDE).</mark>
 >
 > **Gabarito:** 🟩 E (oficial, definitivo) · **Minha resolução:** 🟩 E (concorda)
 >
@@ -691,7 +693,7 @@
 > (B) tratando-se de alienação judicial em processo de falência, como 123 Ltda. continua a exploração do empreendimento sob razão social distinta, responde apenas subsidiariamente pelos tributos relativos à filial adquirida devidos até a data do ato de aquisição.
 > (C) o produto da alienação judicial da filial adquirida permanecerá em conta de depósito à disposição do juízo da falência pelo prazo de 2 anos, contado da data de alienação.
 > (D) <mark style="background:#affad1">o produto da alienação judicial da filial adquirida, enquanto depositado à disposição do juízo da falência, somente pode ser utilizado para o pagamento de créditos extraconcursais ou de créditos que preferem ao tributário.</mark>
-> (E) se 123 Ltda. for sociedade controlada pelo devedor falido, será este a responder isoladamente com seus bens pessoais pelos tributos relativos à filial adquirida devidos até a data do ato de aquisição.  Tipo  Branca – Página 10
+> (E) se 123 Ltda. for sociedade controlada pelo devedor falido, será este a responder isoladamente com seus bens pessoais pelos tributos relativos à filial adquirida devidos até a data do ato de aquisição.
 >
 > **Gabarito:** 🟩 D (oficial, definitivo) · **Minha resolução:** 🟩 D (concorda)
 >
@@ -796,7 +798,7 @@
 > (B) os valores relativos ao 13º salário (gratificação natalina), pois não geram efeitos previdenciários.
 > (C) abonos de qualquer natureza, ainda que providos de natureza salarial.
 > (D) qualquer parcela que seja denominada de indenizatória ou mero ressarcimento.
-> (E) o valor mensal do plano educacional ou bolsa de estudo, independentemente do valor.  Tipo  Branca – Página 11
+> (E) o valor mensal do plano educacional ou bolsa de estudo, independentemente do valor.
 >
 > **Gabarito:** 🟩 A (oficial, definitivo) · **Minha resolução:** 🟩 A (concorda)
 >
@@ -878,7 +880,7 @@
 > (B) José Lavratura deverá ter suas rendas decorrentes de suas atividades como tabelião tributadas pelo IRPJ, mas Márcio Pregão deverá ter suas rendas decorrentes de suas atividades como leiloeiro tributadas pelo IRPF.
 > (C) Márcio Pregão deverá ter suas rendas decorrentes de suas atividades como leiloeiro tributadas pelo IRPJ, mas José Lavratura deverá ter suas rendas decorrentes de suas atividades como tabelião tributadas pelo IRPF.
 > (D) José Lavratura e Márcio Pregão poderão optar por ter suas rendas decorrentes de suas atividades como tabelião e leiloeiro tributadas pelo IRPF ou pelo IRPJ.
-> (E) <mark style="background:#affad1">Tanto José Lavratura como Márcio Pregão deverão ter suas rendas decorrentes de suas atividades como tabelião e leiloeiro tributadas pelo IRPF.  Tipo  Branca – Página 12</mark>
+> (E) <mark style="background:#affad1">Tanto José Lavratura como Márcio Pregão deverão ter suas rendas decorrentes de suas atividades como tabelião e leiloeiro tributadas pelo IRPF.</mark>
 >
 > **Gabarito:** 🟩 E (oficial, definitivo) · **Minha resolução:** 🟩 E (concorda)
 >
@@ -983,7 +985,7 @@
 > (B) <mark style="background:#affad1">O termo de opção para celebração do convênio de ITR será exercido exclusivamente por meio eletrônico, com assinatura eletrônica do Município Alfa, mediante utilização de certificado digital válido.</mark>
 > (C) O Município Alfa, no exercício das atribuições delegadas pelo convênio, poderá, por lei tributária municipal específica, deliberar sobre a concessão de isenções do ITR.
 > (D) O Município Alfa, no exercício das atribuições delegadas pelo convênio, poderá, por legislação tributária específica, dispor sobre as obrigações acessórias relativas ao ITR, inclusive estabelecendo forma, prazo e condições para o seu cumprimento.
-> (E) O convênio somente poderá ser denunciado pelo Município Alfa a partir do 1º dia do exercício financeiro seguinte àquele em que houve a adesão.  Tipo  Branca – Página 13
+> (E) O convênio somente poderá ser denunciado pelo Município Alfa a partir do 1º dia do exercício financeiro seguinte àquele em que houve a adesão.
 >
 > **Gabarito:** 🟩 B (oficial, definitivo) · **Minha resolução:** 🟩 B (concorda)
 >
@@ -1085,7 +1087,7 @@
 > (B) O montante dos depósitos, dos juros, da correção monetária e das quotas-partes creditados em contas individuais pelo Programa de Integração Social – PIS e pelo Programa de Formação do Patrimônio do Servidor Público – Pasep.
 > (C) <mark style="background:#affad1">Pensão no valor de R$ 7.000,00 paga à viúva de servidor público federal que, após a concessão da pensão, foi acometida por moléstia profissional.</mark>
 > (D) Os valores pagos de até R$ 30.000,00 por pessoa, referentes a serviços médicos, hospitalares e dentários mantidos, ressarcidos ou pagos pelo empregador em benefício de seus empregados.
-> (E) Os ganhos líquidos auferidos por pessoa física em operações no mercado à vista de ações nas bolsas de valores cujo valor das alienações realizadas em cada mês seja igual ou inferior a R$ 20.000,00 para o conjunto de ações.  Tipo  Branca – Página 14
+> (E) Os ganhos líquidos auferidos por pessoa física em operações no mercado à vista de ações nas bolsas de valores cujo valor das alienações realizadas em cada mês seja igual ou inferior a R$ 20.000,00 para o conjunto de ações.
 >
 > **Gabarito:** 🟩 C (oficial, definitivo) · **Minha resolução:** 🟩 C (concorda)
 >
@@ -1214,7 +1216,7 @@
 > (B) o beneficiário de entreposto aduaneiro ao receber a mercadoria para armazenamento.
 > (C) o transportador, no caso de extravio de mercadoria declarada e não chegada ao país.
 > (D) o encomendante de mercadoria importada por trading company por ele contratada.
-> (E) o responsável pelo armazém de carga, em casos de extravio de mercadoria depositada.  Tipo  Branca – Página 15
+> (E) o responsável pelo armazém de carga, em casos de extravio de mercadoria depositada.
 >
 > **Gabarito:** 🟩 A (oficial, definitivo) · **Minha resolução:** 🟩 A (concorda)
 >
@@ -1279,7 +1281,7 @@
 > **Gabarito:** ⬛ ANULADA (oficial, definitivo)
 >
 > > [!success] ✅ Resposta — ANULADA
-> > **Anulada (`*`).** Sem alternativa correta: a banca pretendia **(E)**, mas leitores de tela para deficientes visuais gozam de <mark style="background:#fff88f">alíquota zero (não isenção)</mark> na **Lei 10.865/2004, art. 8º, § 12, XXXV**. **(A)** art. 150, VI é só impostos; **(B)** drawback restituição não tem isenção; **(C)** cita dispositivo inexistente; **(D)** bagagem de viajantes é isenta (art. 9º, II, c).
+> > **Anulada (`*`).** Nenhuma alternativa se sustenta na leitura própria. O gabarito preliminar dava **(E)** e o definitivo anulou (motivo não localizado). Pela lei, leitores de tela para deficientes visuais gozam de <mark style="background:#fff88f">alíquota zero (não isenção)</mark> na **Lei 10.865/2004, art. 8º, § 12, XXXV**. **(A)** art. 150, VI é só impostos; **(B)** drawback restituição não tem isenção; **(C)** cita dispositivo inexistente; **(D)** bagagem de viajantes é isenta (art. 9º, II, c).
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Legislação Tributária Federal#PIS/PASEP-Importação e COFINS-Importação: incidência e créditos na importação (CF, art. 195, IV; Lei 10.865/2004; IN RFB 2.121/2022, arts. 216 a 234)]] — mapeado (questão anulada, sem marca)
@@ -1314,7 +1316,7 @@
 > (B) Tais bens são isentos do Imposto de Importação, tendo em vista que prestarão serviço relativo à infraestrutura de transporte, sujeitando-se, no entanto, ao recolhimento do IPI vinculado, por se tratar de produto industrializado.
 > (C) A draga e seus acessórios estão isentos do pagamento de tributos, devendo permanecer no país pelo prazo mínimo de 1 (um) ano e máximo de 5 (cinco) anos e não podem prestar outros serviços diferentes do que foi autorizado.
 > (D) <mark style="background:#affad1">A sociedade empresária beneficiária deve recolher o Imposto de Importação proporcional ao tempo de permanência dos equipamentos no país, à razão de 1% (um por cento) ao mês, sob o regime aduaneiro especial de admissão temporária para utilização econômica.</mark>
-> (E) Em hipótese alguma, a sociedade empresária beneficiária do regime aduaneiro especial poderá transferir esse benefício para outra empresa, tendo em vista o fato de se tratar de sociedade empresária estrangeira prestando serviço no Brasil.  Tipo  Branca – Página 16
+> (E) Em hipótese alguma, a sociedade empresária beneficiária do regime aduaneiro especial poderá transferir esse benefício para outra empresa, tendo em vista o fato de se tratar de sociedade empresária estrangeira prestando serviço no Brasil.
 >
 > **Gabarito:** 🟩 D (oficial, definitivo) · **Minha resolução:** 🟩 D (concorda)
 >
@@ -1382,7 +1384,7 @@
 > > **(C)** Pela **Lei 11.033/2004, art. 15** e **RA, art. 472, I**, são beneficiários do **REPORTO** operadores/concessionários/arrendatários portuários e <mark style="background:#fff88f">empresa autorizada a explorar instalação portuária de uso privativo misto ou exclusivo, inclusive offshore</mark>. **(A)** não abrange aéreo; **(B)** ferroviário é beneficiário; **(D)** é suspensão (não isenção imediata); **(E)** multa é 50% (art. 705).
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: regime REPORTO (RA, arts. 471–475; Lei 11.033/04, arts. 14–15) sem seção própria em `P2 - Legislação Aduaneira` (só consta a multa de 50% do art. 705 na L6659)
+> > [[P2 - Legislação Aduaneira#REPORTO (RA, arts. 471 a 475; Lei 11.033/2004, arts. 13 a 16)]] — marcado (callout `Prova anterior`)
 > > **Fonte:** internet (Lei 11.033/2004, arts. 14–15 — https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033.htm)
 
 ### Q68
@@ -1419,7 +1421,7 @@
 > **Gabarito:** ⬛ ANULADA (oficial, definitivo)
 >
 > > [!success] ✅ Resposta — ANULADA
-> > **Anulada (`*`).** Sem alternativa inteiramente correta: a intenção **(A)** acertava a isenção de II e IPI na entrada na ZFM (**RA, art. 505**), mas <mark style="background:#fff88f">inventava convênio 'em estudo' com o AM para estender isenção ao ICMS</mark>. **(B)** PIS/COFINS-Imp. têm suspensão; **(C)** ALC ≠ ZFM; **(D)** Amazônia Ocidental exclui PA/AP; **(E)** internação é permitida.
+> > **Anulada (`*`).** O gabarito preliminar dava **(B)** e o definitivo anulou (motivo não localizado). Leitura própria: nenhuma alternativa é inteiramente correta. **(A)** acerta a isenção de II e IPI na entrada na ZFM (**RA, art. 505**), mas <mark style="background:#fff88f">inventava convênio 'em estudo' com o AM para estender isenção ao ICMS</mark>. **(B)** PIS/COFINS-Imp. têm suspensão; **(C)** ALC ≠ ZFM; **(D)** Amazônia Ocidental exclui PA/AP; **(E)** internação é permitida.
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Legislação Aduaneira#ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)]] — mapeado (questão anulada, sem marca)
@@ -1434,7 +1436,7 @@
 > (B) não se consideram estrangeiras as mercadorias nacionais ou nacionalizadas, reimportadas, ressalvadas as que forem enviadas em consignação e que não encontrem comprador.
 > (C) o despacho Aduaneiro de Importação só pode ser realizado na chamada zona primária, que compreende o interior dos portos, dos aeroportos e os pontos de fronteira alfandegados.
 > (D) as informações prestadas pelo importador em sua declaração não surtem efeitos fiscais nos casos de interrupção do despacho de importação e de abandono da mercadoria pelo consignatário.
-> (E) entre outras exigências, a declaração de importação será instruída com a via original do conhecimento de carga, não se admitindo como comprovante da importação qualquer outro documento.  Tipo  Branca – Página 17
+> (E) entre outras exigências, a declaração de importação será instruída com a via original do conhecimento de carga, não se admitindo como comprovante da importação qualquer outro documento.
 >
 > **Gabarito:** 🟩 A (oficial, definitivo) · **Minha resolução:** 🟩 A (concorda)
 >

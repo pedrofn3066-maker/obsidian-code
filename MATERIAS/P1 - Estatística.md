@@ -488,7 +488,7 @@ Vale notar duas outras importantes relações:
 > **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q32]]
 
 > [!tip]- Lupa de prova: Mediana exige rol ordenado
-> **O padrão:** Cobrado em 2 provas (incluindo ATRFB 2023 Q32): diferença entre média e mediana em amostra pequena ($n=11$).
+> **O padrão:** a mediana caiu em 2 provas FGV (SEFAZ-MG 2023 Q9 e ATRFB 2023 Q32); na ATRFB, com amostra de 11 valores.
 > **A armadilha:** Pegar o 6º elemento na ordem em que veio no enunciado (2,8 → diferença 0,3, alternativa D) sem ordenar o rol (2,3 → diferença 0,2).
 > **Como resolver:** Sempre ordene os dados em rol crescente antes de localizar o termo central `(n+1)/2`.
 
@@ -885,12 +885,12 @@ Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições 
 > - **Análise de Variância da Regressão e $R^2$ (7):** TJ-AP 2024 ($SQT, SQM, SQR$, gab. B, p. 100) · EPE 2022 (propriedades de $R^2$, gab. E, p. 101) · MP-SC 2022 (regressão e $R^2$, gab. C, p. 102) · FUNSAÚDE-CE 2021 (afirmativas sobre $R^2$, gab. D, p. 102) · IBGE 2017 (ANOVA da regressão, gab. A, p. 103) · Pref. Recife 2014 ($r \implies R^2$, gab. D, p. 104) · **SEAD-AP 2010** (ajuste RLS e $R^2$, gab. E, p. 105).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q35 (gab. B · oficial)
-> **Trecho usado:** "Y = α + βX + ε / Coeficiente de determinação R² = r²"
+> **Trecho usado:** "$R^2 = r^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$"
 > **Como cobrou:** troca de termo — R² = 0,9² = 81% (> 60%); inversão de notação Y = αX + β + e faz a = 3,4 ser inclinação, não intercepto
 > **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q35]]
 
 > [!tip]- Lupa de prova: Notação invertida na reta de regressão (FGV)
-> **O padrão:** Cobrado em 4 provas (incluindo ATRFB 2023 Q35): relação `R² = r²` e identificação de inclinação vs. intercepto.
+> **O padrão:** a FGV cobrou o coeficiente de determinação nas duas provas da RFB de 2023 (AFRFB Q32 e ATRFB Q35). A notação invertida da reta só apareceu na ATRFB (padrão de 1 prova, não confirmado).
 > **A armadilha:** A banca escreveu `Y = αX + β + e` (invertendo o usual `α + βX`) e chamou `a = 3,4` de 'intercepto' na afirmativa III.
 > **Como resolver:** Olhe sempre qual coeficiente multiplica `X` na equação do enunciado (esse é a inclinação); o termo isolado é o intercepto.
 
@@ -1044,7 +1044,7 @@ O índice de **preços** de Fischer fica:
   - **Modelo Aditivo:** $Z_t = T_t + C_t + S_t + a_t$ — adequado quando a amplitude sazonal é **constante** ao longo do tempo.
   - **Modelo Multiplicativo:** $Z_t = T_t \cdot C_t \cdot S_t \cdot a_t$ — adequado quando a amplitude sazonal cresce/decresce **proporcionalmente ao nível** da série (linearizável via $\ln Z_t$) (IBGE 2016).
 - **Tendência e Suavização** *(p. 17–38)*:
-  - **Médias Móveis (MM):** substituem cada observação pela média de uma janela de $k$ períodos (reduzem ruído e eliminam sazonalidade de período $k$; perdem observações nas extremidades; **ATRFB 2023**, **TCU 2021**).
+  - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Médias Móveis (MM):** substituem cada observação pela média de uma janela de $k$ períodos</mark> (reduzem ruído e eliminam sazonalidade de período $k$; perdem observações nas extremidades; **ATRFB 2023**, **TCU 2021**).
   - **Suavização Exponencial Simples (SES):** pondera observações com pesos que decaem exponencialmente no passado:
 
 $$\hat{Z}_{t+1} = \alpha Z_t + (1 - \alpha)\hat{Z}_t, \qquad 0 < \alpha < 1$$
@@ -1093,7 +1093,7 @@ Identificação Box-Jenkins pela FAC e FACP:
 > **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q58]]
 
 > [!tip]- Lupa de prova: Médias móveis simples de janela k (padrão de 1 prova)
-> **O padrão:** Cobrado na ATRFB 2023 Q58 (bloco Fluência de Dados): calcular a projeção do próximo período com janela `k = 2`.
+> **O padrão:** ATRFB 2023 Q58, projeção do próximo período com janela `k = 2`; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado).
 > **A armadilha:** Usar toda a série ou deslocar a janela em vez de pegar os `k` termos imediatamente anteriores ao valor previsto.
 > **Como resolver:** Para prever o termo `t` com média móvel de `k` pontos, faça a média aritmética exata dos `k` termos anteriores (`t-1` até `t-k`).
 
@@ -1280,11 +1280,11 @@ $$P(A^c \cup B^c) = P((A \cap B)^c) = 1 - P(A \cap B) \quad \text{("não ocorrem
 > ![[Grafico - de morgan venn.svg]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q27 (gab. D · oficial)
-> **Trecho usado:** "P(Aᶜ ∪ Bᶜ) = P((A ∩ B)ᶜ) = 1 − P(A ∩ B) ('não ocorrem ambos')"
+> **Trecho usado:** “$P(A^c \cup B^c) = P((A \cap B)^c) = 1 - P(A \cap B) \quad \text{("não ocorrem ambos")}$”
 > **Como cobrou:** cálculo — pelo menos 1 dia sem chuva com eventos independentes (0,3 e 0,4): 1 − 0,3×0,4 = 88%
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q27]]
 
-> [!tip]- Lupa de prova: Complementar da interseção ('não ocorrem ambos') — padrão reincidente
+> [!tip]- Lupa de prova: Complementar da interseção ('não ocorrem ambos') (padrão de 1 prova)
 > **O padrão:** Na ATRFB 2023 Q27 (padrão de 1 prova, mas com 6 erros recentes no caderno), a banca pede 'pelo menos um dia sem chuva' com eventos independentes (0,3 e 0,4).
 > **A armadilha:** Trocar o par `1 − P(A∩B)` (0,88 = pelo menos um não ocorre) por `(1−P(A))(1−P(B))` (0,42 = nenhum dos dois ocorre).
 > **Como resolver:** Traduza a frase antes da conta: 'pelo menos um sem chuva' = complementar de 'chuva nos dois' = `1 − P(S)·P(D)`.
@@ -1337,7 +1337,7 @@ Exemplo (fábrica): as máquinas X, Y e Z produzem 50%, 30% e 20% das peças, co
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q29]]
 
 > [!tip]- Lupa de prova: Probabilidade Total com tabela de complementares
-> **O padrão:** Cobrado em 3 provas (3 questões só na RFB 2023: AFRFB e ATRFB Q29): ponderar probabilidades condicionais pelos pesos de cada grupo.
+> **O padrão:** a probabilidade total caiu em 3 provas: SEFAZ-GO 2026 Q15, AFRFB 2023 (Q19 e Q25) e ATRFB 2023 Q29. O padrão é ponderar as probabilidades condicionais pelo peso de cada grupo.
 > **A armadilha:** Fazer média aritmética simples das taxas (0,375 → faixa C) ignorando a participação de cada categoria.
 > **Como resolver:** Calcule primeiro o complementar dentro de cada linha (`1 − p1 − p2`) e multiplique pelo peso da respectiva categoria antes de somar.
     
@@ -1590,17 +1590,17 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 ---
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q26 (gab. C · oficial)
-> **Trecho usado:** "Esperança Matemática (μ = E(X) = Σ x · P(X = x))"
+> **Trecho usado:** "Esperança Matemática ($\mu = E(X) = \sum x \cdot P(X = x)$)"
 > **Como cobrou:** cálculo — jogo honesto exige E(ganho) = 0: (1/4)·V − (3/4)·10 = 0 ⇒ V = 30
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q26]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q33 (gab. B · oficial)
-> **Trecho usado:** "Função de Distribuição Acumulada (FDA): F(x) = P(X ≤ x)"
+> **Trecho usado:** "Função de Distribuição Acumulada (FDA): $F(x) = P(X \le x)$"
 > **Como cobrou:** conceito — desigualdade estrita P(X > 2) = P(X = 3) = 20% (armadilha D = 30% inclui X = 2)
 > **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q33]]
 
 > [!tip]- Lupa de prova: Esperança matemática em jogo honesto e desigualdade estrita
-> **O padrão:** Cobrado em 3 provas (incluindo ATRFB 2023 Q26 e Q33): aplicação direta de E(X)=0 em jogos e leitura atenta de suporte discreto.
+> **O padrão:** ATRFB 2023 Q26, jogo honesto, E(X) = 0; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A Q33 da mesma prova cobrou a leitura da distribuição com desigualdade estrita. As outras provas do heading trazem outros ângulos (SEFAZ-AM 2022 Q24, esperança; AFRFB 2023 Q29, binomial).
 > **A armadilha:** Incluir o extremo em P(X > 2) (Q33: marcar 30% somando X=2 em vez de 20% só com X=3) ou errar o espaço amostral de '> 3' no dado (Q26).
 > **Como resolver:** Em variável discreta, cheque se o sinal é estrito (`>`) ou inclusivo (`≥`); em jogo honesto, iguale ganho esperado a perda esperada (E(X)=0).
 
@@ -1823,6 +1823,16 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 > **Como cobrou:** cálculo — n = 400, x̄ = 100, σ = 20, z = 1,96; a certa é "(C) [98,04; 101,96]"; a (A) dobra a margem
 > **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q24]]
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q34 (gab. A · oficial)
+> **Trecho usado:** "IC = x̄ ± z_(α/2) · (σ/√n)"
+> **Como cobrou:** cálculo — σ² = 100 ⇒ σ = 10, n = 64, z = 1,96 ⇒ 44,65 ± 2,45 = (42,2; 47,1)
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q34]]
+
+> [!tip]- Lupa de prova: IC para média com variância populacional dada
+> **O padrão:** o intervalo para a média com variância conhecida caiu em 2 provas (ISS Manaus 2026 Q24 e ATRFB 2023 Q34). O heading tem 4 provas; as outras cobraram tamanho de amostra (SEFAZ-GO 2026 Q12) e margem de erro (SEFAZ-MT 2026 Q30).
+> **A armadilha:** Usar a variância `σ² = 100` direto na fórmula em vez de extrair o desvio padrão `σ = 10`.
+> **Como resolver:** Confira sempre se o enunciado deu variância (`σ²`) ou desvio padrão (`σ`) antes de dividir por `√n`.
+
 <mark class="prova" style="background:rgba(0,170,170,0.28)">**Margem de erro** = a metade do intervalo</mark> = z_(α/2)·(σ/√n) (ou o termo equivalente com t).
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q12 (gab. D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q30 (gab. D · preliminar)
@@ -1963,16 +1973,6 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 
 
 ---
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q34 (gab. A · oficial)
-> **Trecho usado:** "σ conhecido: IC = x̄ ± z_(α/2) · (σ/√n)"
-> **Como cobrou:** cálculo — σ² = 100 ⇒ σ = 10, n = 64, z = 1,96 ⇒ 44,65 ± 2,45 = (42,2; 47,1)
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q34]]
-
-> [!tip]- Lupa de prova: IC para média com variância populacional dada
-> **O padrão:** Cobrado em 4 provas (incluindo ATRFB 2023 Q34): aplicação direta de `x̄ ± z · (σ/√n)`.
-> **A armadilha:** Usar a variância `σ² = 100` direto na fórmula em vez de extrair o desvio padrão `σ = 10`.
-> **Como resolver:** Confira sempre se o enunciado deu variância (`σ²`) ou desvio padrão (`σ`) antes de dividir por `√n`.
 
 # Testes de Hipóteses
 - [ ] status [dom:: 2] [peso:: 9.9] [prova:: 3]

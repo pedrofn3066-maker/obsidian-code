@@ -997,7 +997,7 @@ cssclasses:
 - ⚠️ **`by the way` nem sempre é marcador (p. 26):** com sentido de "pelo modo", não é: *She was impressed **by the way** they treated her* = pelo modo como a trataram.
 - **Cobrado em prova:**
   - *CESGRANRIO 2023 (BB, Agente de Tecnologia, `4001849729`, p. 27–30):* *"One of the problems, **though**, was that counterfeiters had great success with paper bills"*: `though` = <mark>`opposition`</mark> (gab. E). Os distratores trazem um exemplo de cada categoria: tempo `as soon as`, adição `moreover`, condição `if`, ênfase `so`.
-  - *FGV 2023 (ATRFB, `4001335309`, p. 30–31; texto "Trust and audit"):* *"**unless** it can stake a stronger claim to supporting improvement"* introduz <mark>`condition`</mark> (gab. E). Os distratores trocam a função: `plea` (apelo: `please`), `averral` (afirmação: `indeed`, `certainly`), `account` (explicação: `because`) e `foresight` (previsão: `will`).
+  - *FGV 2023 (ATRFB, `4001335309`, p. 30–31; texto "Trust and audit"):* *"<mark class="prova" style="background:rgba(0,170,170,0.28)">**unless** it can stake a stronger claim</mark> to supporting improvement"* introduz <mark>`condition`</mark> (gab. E). Os distratores trocam a função: `plea` (apelo: `please`), `averral` (afirmação: `indeed`, `certainly`), `account` (explicação: `because`) e `foresight` (previsão: `will`).
 
 > [!tip]- Lupa — `by the way`: marcador ou "pelo modo"?
 > **A ideia:** a mesma sequência de palavras tem duas leituras, e a FGV cobra a função da palavra no texto.
@@ -2013,6 +2013,6 @@ cssclasses:
 - **Pontes:** [[07 - Bateria Comentada, Textos Traduzidos e Vocabulário FGV]] · [[P1 - Língua Inglesa#Formação de frases, substantivos, pronomes e preposições: mapa de cobrança (43 questões do PDF 2 — 36 FGV)]] (ATRFB 2023, Texto I, *Trust and audit*) · [[P1 - Língua Inglesa#Marcadores de discurso (so, well, anyway, by the way, on the other hand, moreover): organizar, contrastar, mostrar atitude e ordenar]] (`unless` na ATRFB 2023; `moreover`) · [[P1 - Língua Inglesa#Substantivos: classificação, contáveis × incontáveis, formação do plural e gênero]] (`information`, `research`) · [[P1 - Língua Inglesa#Advérbios: funções, tipos, inversão negativa, adjunct/disjunct/conjunct e pegadinhas FGV (pretty, yet, hard × hardly, every day × everyday)]] (`yet`) · [[P1 - Língua Inglesa#Compreensão de textos não verbais e mistos (cartuns, tirinhas e infográficos)]] (cartaz e tirinha) · [[P1 - Língua Inglesa#Expressões, conectivos e referência: mapa de cobrança (PDF 7: 40 questões, 37 FGV)]] · [[Detalhes/RFB/Inteligência FGV]].
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q20 (gab. C · oficial)
-> **Trecho usado:** "ATRFB 2023 Texto II: I-II-III: só a III (reclaimed land ≠ parched)"
+> **Trecho usado:** "I-II-III: só a III (~~solo antes *parched*~~: é aterro sobre o mar; ~~indústria *diffident*~~; impacto internacional amplo)"
 > **Como cobrou:** troca de termo — reclaimed land (aterro) ≠ parched; huge bets ≠ diffident; map redrawn = sweeping implications
 > **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q20]]

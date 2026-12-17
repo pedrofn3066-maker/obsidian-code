@@ -1190,7 +1190,7 @@ As tabelas da BCG, da GE e da Ansoff são imagens no PDF. Os quadros acima foram
 **As 4 perspectivas** (p. 39–40):
 - **Financeira** ("como atendemos aos acionistas?"): lucratividade, fluxo de caixa, retorno sobre o capital. É a "perspectiva do acionista".
 - **Clientes** ("como os clientes nos veem?"): segmentos-alvo; captação, retenção e satisfação.
-- **Processos internos** ("em que processos precisamos ser excelentes?"): os processos críticos; melhorar os existentes e criar novos.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Processos internos** ("em que processos precisamos ser excelentes?"): os processos críticos; melhorar os existentes e criar novos</mark>.
 - **Aprendizado e crescimento** ("como continuar melhorando?"): os ativos intangíveis, em três capitais: **humano** (pessoas), **de informação** (sistemas) e **organizacional** (cultura, liderança, alinhamento).
 
 **Causa e efeito** (p. 41): pessoas capacitadas → processos melhores → clientes satisfeitos → resultado financeiro. As perspectivas podem ser **adaptadas**. No setor público, a financeira pode virar "recursos para as políticas públicas", e a de clientes, "do cidadão".
@@ -1258,7 +1258,7 @@ Arquiteto **constrói** · Agente de mudanças **faz entrar na rotina** · Comun
 > - [[#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: a missão e a visão que o BSC desdobra.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q50 (gab. B · oficial)
-> **Trecho usado:** "As 4 perspectivas: Financeira… Clientes… Processos internos… Aprendizado e crescimento"
+> **Trecho usado:** “Processos internos ("em que processos precisamos ser excelentes?"): os processos críticos; melhorar os existentes e criar novos”
 > **Como cobrou:** troca de termo — Financeira = longo prazo (I F); Clientes orienta operações/logística/marketing na FGV (II V); clima de inovação = Aprendizado e Crescimento (III F)
 > **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q50]]
 
@@ -1267,8 +1267,8 @@ Arquiteto **constrói** · Agente de mudanças **faz entrar na rotina** · Comun
 > **Como cobrou:** conceito — Mapa Estratégico RFB 2012–2015: 'reduzir litígios tributários e aduaneiros' pertence a Processos Internos
 > **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q54]]
 
-> [!tip]- Lupa de prova: BSC na FGV — 2 questões na mesma prova (ATRFB 2023 Q50 e Q54)
-> **O padrão:** Cobrado em 3 provas (SEFAZ-AM 2022, AFRFB 2023 Q41 e ATRFB 2023 Q50/Q54): definições das 4 perspectivas e enquadramento de objetivos públicos.
+> [!tip]- Lupa de prova: BSC na FGV: perspectivas e objetivos públicos
+> **O padrão:** as perspectivas do BSC caíram em 2 provas FGV (SEFAZ-AM 2022, Prova II, Q32; ATRFB 2023 Q50 e Q54). A AFRFB 2023 Q41 cobrou outro ponto: as dificuldades de implementação.
 > **A armadilha:** Trocar longo prazo por curto prazo na Financeira, atribuir clima de inovação a Processos Internos (é Aprendizado e Crescimento) ou confundir redução de litígios (Processos Internos) com resultado final.
 > **Como resolver:** Financeira = longo prazo; Aprendizado = pessoas/clima/inovação; Processos Internos = rotinas críticas (ex.: reduzir litígios); na FGV, Clientes orienta metas de operações/logística/marketing.
 
@@ -1558,7 +1558,7 @@ Exemplos (p. 69): NPS (satisfação e lealdade), retenção de clientes, ROI, cr
 > A lista das 7 ferramentas atribuída a Ishikawa na p. 30 (com "diagramas de escada" e "fluxos de controle") não bate com a lista usual nem com as ferramentas das p. 35–41; conferir em fonte primária antes de cobrar a lista exata. O resumo das eras de Carvalho (p. 19–21) e os quadros dos gurus (p. 31–34) são imagem.
 
 ### Ferramentas da qualidade
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 | Ferramenta | Para quê (PDF) |
 | --- | --- |
@@ -1589,7 +1589,12 @@ Exemplos (p. 69): NPS (satisfação e lealdade), retenção de clientes, ROI, cr
 **QFD (*Quality Function Deployment* — Desdobramento da Função Qualidade) / Casa da Qualidade:** metodologia estruturada que traduz a **"voz do cliente"** (requisitos qualitativos dos clientes) em especificações técnicas de projeto/processo.
 - **Requisitos dos clientes (parede esquerda):** traduzem qualitativamente os desejos e necessidades reais dos clientes.
 - **Matriz de correlações (telhado / teto):** cruza as características técnicas de qualidade entre si para identificar sinergias ou *trade-offs* (correlações positivas/negativas).
-- **Avaliação competitiva do cliente (parede direita):** compara a percepção do produto **atual** da empresa frente aos concorrentes *antes* da inserção técnica final (⚠️ pegadinha FGV ATRFB 2023 Q48: não é feita após inserir os requisitos técnicos no produto final).
+- **Avaliação competitiva do cliente (parede direita):** <mark class="prova" style="background:rgba(0,170,170,0.28)">compara a percepção do produto **atual** da empresa frente aos concorrentes</mark> *antes* da inserção técnica final (⚠️ pegadinha FGV ATRFB 2023 Q48: não é feita após inserir os requisitos técnicos no produto final).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q48 (gab. A · oficial)
+> **Trecho usado:** "compara a percepção do produto atual da empresa frente aos concorrentes"
+> **Como cobrou:** conceito — I, II e III; certas só I (requisitos dos clientes) e II (matriz de correlações). A III errava ao pôr a avaliação competitiva "após a inserção dos requisitos dos clientes"
+> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q48]]
 
 ### Benchmarking, 5S e PDSA
 - [ ] status [dom:: 0] [peso:: 2]

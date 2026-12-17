@@ -111,6 +111,8 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **192 
 
 - [x] Conferir e gravar [[Inteligência FGV]] a partir do rascunho em `inbox/RFB/` (quantidades e anuladas conferidas no PDF) ✅ 2026-12-05
 - [x] Absorver as provas de 2023 em `Questoes/Provas/` pelo `/absorver-provas` (sem o PDF de resultado, que tem dados pessoais dos candidatos): `FGV 2023 - RFB - Auditor-Fiscal (Gerais)` e `(Específicos)`, 140 questões, marcas nas matérias e cruzamento com as Erradas ✅ 2026-12-05
+- [x] Absorver a prova da RFB 2023 de Analista-Tributário: `FGV 2023 - RFB - Analista-Tributário (Gerais)` e `(Específicos)`, 140 questões (3 anuladas), pelo Antigravity, revisada no mesmo dia (contagem das lupas, trechos literais, vínculos, grifos e gabarito conferido na FGV) ✅ 2026-12-17
+- [ ] ATRFB 2023, pendências: funções da língua escrita (Gerais Q3) e polissemia de *swathe* (Gerais Q25) sem conteúdo nas notas; fonte melhor para o QFD (Gerais Q48), hoje só sites comerciais
 - [x] `PY/plano-dia.py`: `BANCA_ALVO = "FGV"`, grade "RFB" por data e incidência por banca; `00 INÍCIO` lendo a grade RFB ✅ 2026-12-05
 - [x] QuestFlow: blocos FGV em `Painel/Lacunas.md` (20 disciplinas, 5.869 questões; link por disciplina, pois o QuestFlow não filtra por banca na URL; Bloco VII da 193 sem tema no QuestFlow) ✅ 2026-12-07
 - [x] Skills na régua FGV (`_shared/banca-alvo.md`, 14 skills) e scripts com `PY/banca_alvo.py` (plano-dia, aula-registrar, banco-questoes, simulado-banco) ✅ 2026-12-05

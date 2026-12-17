@@ -1032,6 +1032,16 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 
 **Art. 195, §7º (entidades beneficentes):** a imunidade alcança também o <mark>PIS</mark> (Tema 432/RE 636.941); a certificação é pela **LC 187/2021** (CEBAS); ⚠️ <mark>não se aplica à CBS</mark> (art. 149-B, p.u., EC 132). *(Resumo Imunidades Tributárias, p. 59–62)*
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q27 (gab. B · oficial)
+> **Trecho usado:** "Art. 195, §7º (entidades beneficentes): a imunidade alcança também o PIS…"
+> **Como cobrou:** conceito — CF art. 195, § 7º: imunidade de contribuições sociais às entidades beneficentes (confronto com art. 150, VI e SV 52)
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q27]]
+
+> [!tip]- Lupa de prova: Imunidade de contribuições (art. 195, § 7º) × impostos (art. 150, VI)
+> **O padrão:** ATRFB 2023 Q27, art. 195, § 7º, contra as alíneas do art. 150, VI, e a SV 52; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). As outras provas do heading cobraram imunidades de impostos.
+> **A armadilha:** Dizer que só existem imunidades de impostos, incluir sindicatos patronais ou negar imunidade a imóvel alugado de partido (SV 52).
+> **Como resolver:** Entidades beneficentes têm imunidade de contribuições sociais (art. 195, § 7º); sindicatos imunes são só os de trabalhadores; SV 52 protege imóvel alugado.
+
 **Jurisprudência das imunidades (PDF 4, curadoria de 10/12/2026; conferir no STF/STJ):**
 
 | Imunidade | Julgado | Tese (palavras próprias) | PDF 4 |
@@ -1100,16 +1110,6 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 #### Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)
 
 O CTN (1966) permitia ao Executivo alterar **alíquotas e bases de cálculo** do II, IE e IOF. A CF/88 restringiu: o Executivo altera **apenas as alíquotas**, nos limites da lei (art. 153, §1º). ⚠️ A CF **não excepcionou a base de cálculo** do princípio da legalidade (II, IE, IPI, IOF). Art. 97, II: a atualização monetária da base de cálculo **não** é majoração de tributo.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q27 (gab. B · oficial)
-> **Trecho usado:** "Art. 195, §7º (entidades beneficentes): a imunidade alcança também o PIS…"
-> **Como cobrou:** conceito — CF art. 195, § 7º: imunidade de contribuições sociais às entidades beneficentes (confronto com art. 150, VI e SV 52)
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q27]]
-
-> [!tip]- Lupa de prova: Imunidade de contribuições (art. 195, § 7º) × impostos (art. 150, VI)
-> **O padrão:** Cobrado em 4 provas (incluindo ATRFB 2023 Q27): confronto entre alíneas do art. 150, VI, SV 52 e art. 195, § 7º.
-> **A armadilha:** Dizer que só existem imunidades de impostos, incluir sindicatos patronais ou negar imunidade a imóvel alugado de partido (SV 52).
-> **Como resolver:** Entidades beneficentes têm imunidade de contribuições sociais (art. 195, § 7º); sindicatos imunes são só os de trabalhadores; SV 52 protege imóvel alugado.
 
 ### Legalidade: exceções e atualização monetária
 
@@ -1243,6 +1243,11 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > **Como cobrou:** exceção — CF art. 148: só União, por LC (vedada MP); inciso II sujeito às duas anterioridades; CTN art. 15, III não recepcionado
 > **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q28]]
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q28 (gab. A · oficial)
+> **Trecho usado:** "Art. 15, III (empréstimo compulsório por absorção de poder aquisitivo) | não recepcionado"
+> **Como cobrou:** exceção — CF art. 148: só União, por LC (vedada MP); inciso II sujeito às duas anterioridades; CTN art. 15, III não recepcionado
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q28]]
+
 #### Art. 150, §§ 1º a 7º (CF/88)
 - [ ] status [dom:: 3] [peso:: 3] [prova:: 2]
 
@@ -1291,11 +1296,6 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** exceção — Impostos federais sujeitos à noventena; a certa é "(A) Imposto sobre Produtos Industrializados / Imposto sobre Propriedade Territorial Rural."
 > **Lastro:** PDF p. 15 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q60]]
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q28 (gab. A · oficial)
-> **Trecho usado:** "Art. 15, III (empréstimo compulsório por absorção de poder aquisitivo) | não recepcionado"
-> **Como cobrou:** exceção — CF art. 148: só União, por LC (vedada MP); inciso II sujeito às duas anterioridades; CTN art. 15, III não recepcionado
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q28]]
 
 ### Transparência (art. 150, §5º) — Lei 12.741/2012
 
@@ -1415,6 +1415,16 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > **Trecho usado:** "Residual (art. 154, I e art. 195, §4º): novos impostos/contribuições de seguridade, por LC, não cumulativos, com FG/BC diversos dos já discriminados (nas contribuições, diversos…"
 > **Como cobrou:** prazo/número — Imposto residual: 20% aos Estados e ao DF; a certa é "(E) Do produto de sua arrecadação, 20% pertencerá aos Estados e ao Distrito Federal."
 > **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q7]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q36 (gab. A · oficial)
+> **Trecho usado:** "Residual (art. 154, I e art. 195, §4º): novos impostos/contribuições de seguridade, por LC…"
+> **Como cobrou:** competência — CF art. 195, § 4º: contribuição de seguridade residual exige LC, iniciativa concorrente e só noventena
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q36]]
+
+> [!tip]- Lupa de prova: Contribuição de seguridade social residual — art. 195, § 4º
+> **O padrão:** ATRFB 2023 Q36, art. 195, § 4º; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A SEFAZ-ES 2021 Q7 cobrou a repartição do imposto residual, e a AFRFB 2023 Q27, a parafiscalidade.
+> **A armadilha:** Exigir iniciativa privativa do Presidente da República ou sujeitar a contribuição social à anterioridade anual.
+> **Como resolver:** Competência residual (art. 154, I e art. 195, § 4º) exige LC, iniciativa concorrente, não cumulatividade e FG/BC novos; para seguridade, vale só a noventena.
 
 **Extraordinária (art. 154, II — IEG):** imposto de guerra, na <mark>iminência ou caso de guerra externa</mark>; pode ser instituído por <mark>lei ordinária ou MP</mark> (sem reserva de LC); <mark>pode ser cumulativo</mark>; pode ter FG "compreendido ou não" na competência da União; ⚠️ o FG <mark>não é a guerra</mark>, mas um fato econômico do contribuinte; suprimido em até <mark>5 anos da paz</mark> (art. 76, CTN); <mark style="background:rgba(255,0,0,0.25)">só guerra externa (não guerra civil)</mark>. *(Resumo Competência Tributária, p. 21–22)*
 
@@ -1563,21 +1573,11 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > - **FGV 2026, ALE-RO** (p. 42): lei estadual ordinária sobre **prescrição e decadência** é inconstitucional (art. 146, III, "b"); taxa de serviço específico e divisível é válida. ⚠️ O gabarito também julga inconstitucional o projeto que regula a taxa judiciária, com fundamento frouxo no comentário: conferir. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|lei complementar]]
 > - **FGV 2021, TJ-SC** (p. 61): **não há reserva de iniciativa** do Executivo em lei tributária: a vereadora pode propor a revogação da taxa. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|iniciativa]]
 
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q36 (gab. A · oficial)
-> **Trecho usado:** "Residual (art. 154, I e art. 195, §4º): novos impostos/contribuições de seguridade, por LC…"
-> **Como cobrou:** competência — CF art. 195, § 4º: contribuição de seguridade residual exige LC, iniciativa concorrente e só noventena
-> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q36]]
-
-> [!tip]- Lupa de prova: Contribuição de seguridade social residual — art. 195, § 4º
-> **O padrão:** Cobrado em 3 provas (incluindo ATRFB 2023 Q36): requisitos da competência residual da União.
-> **A armadilha:** Exigir iniciativa privativa do Presidente da República ou sujeitar a contribuição social à anterioridade anual.
-> **Como resolver:** Competência residual (art. 154, I e art. 195, § 4º) exige LC, iniciativa concorrente, não cumulatividade e FG/BC novos; para seguridade, vale só a noventena.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q29 (gab. E · oficial)
 > **Trecho usado:** "Art. 146. Cabe à lei complementar: III – estabelecer normas gerais…"
 > **Como cobrou:** competência — CF art. 146, III, a/b (FG/BC/contribuintes de impostos e lançamento exigem LC) × CIDE por lei ordinária (art. 149)
 > **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q29]]
-
 
 
 ## Legislação Tributária;   
@@ -2473,6 +2473,11 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > - FGV, Pref. São José dos Campos 2024 → inventariante e IPTU do espólio: solidário pelas dívidas de 2019 a 2021 e, por 2022 e 2023, só pelo quinhão (arts. 134, IV, e 131, II) (gab. A, p. 4). ⚠️ Questão frágil: o enunciado chama o inventariante de José e as alternativas, de André; o comentário o trata como inventariante de 2019 a 2021, mas o óbito foi em fevereiro de 2022. Guarde os artigos, não o recorte de anos.
 > - FGV, Pref. São José dos Campos 2024 → lei **estadual** que torna o advogado solidário pela infração do cliente invade a competência da **lei complementar** federal (CF, art. 146, III) (gab. C, p. 12).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q34 (gab. D · oficial)
+> **Trecho usado:** "Em processo da falência, o produto da alienação judicial de empresa, filial ou unidade produtiva isolada permanecerá em conta de depósito à disposição do juízo de falência"
+> **Como cobrou:** prazo/número — CTN art. 133, §§ 1º e 3º: sem sucessão na falência; produto depositado por 1 ano paga só extraconcursais/preferenciais ao tributário
+> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q34]]
+
 ### Sucessão empresarial, denúncia espontânea e responsabilidade do sócio
 
 > *(Resumo Responsabilidade Tributária, p. 5–59)*
@@ -2504,11 +2509,6 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 10)
 > - FGV, Pref. São José dos Campos 2024 → empresa que some do domicílio fiscal sem avisar: presume-se a dissolução irregular e a execução pode ir ao sócio-gerente (Súmula 435 do STJ); o mero inadimplemento não basta (Súmula 430) (gab. C, p. 10).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q34 (gab. D · oficial)
-> **Trecho usado:** "§ 3º Em processo da falência, o produto da alienação judicial… permanecerá em conta de depósito…"
-> **Como cobrou:** prazo/número — CTN art. 133, §§ 1º e 3º: sem sucessão na falência; produto depositado por 1 ano paga só extraconcursais/preferenciais ao tributário
-> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q34]]
 
 
 # Bloco C:   
@@ -3152,6 +3152,16 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > [!warning]- Texto atualizado pela LC 236/2026
 > O callout anterior (Resumo Extinção, p. 77–81) trazia só os arts. 171-A e 171-C, sem o parágrafo único do 171-A (sentença arbitral vinculante, com efeitos de decisão judicial) e sem o art. 171-B (mediação).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q35 (gab. E · oficial)
+> **Trecho usado:** "Parcelar não revive crédito prescrito — AgInt no AREsp 1.156.016/SE do STJ…"
+> **Como cobrou:** jurisprudência — CTN arts. 156, V e 165: decadência e prescrição extinguem o crédito; parcelamento não revive e cabe restituição em ambos
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q35]]
+
+> [!tip]- Lupa de prova: Parcelamento de crédito prescrito ou decaído não impede restituição
+> **O padrão:** Cobrado na ATRFB 2023 Q35 (padrão de 1 prova, com 3 erros vizinhos no caderno): CTN arts. 156, V e 165.
+> **A armadilha:** Aplicar a regra do Direito Civil (dívida prescrita paga não se repete) ou dizer que a confissão no parcelamento revive o crédito.
+> **Como resolver:** No Direito Tributário, decadência e prescrição extinguem o próprio crédito (art. 156, V); parcelar não o revive e o pago é repetível em ambos os casos.
+
 **Art. 161, §3º (LC 236/2026):** liminar/tutela <mark>interrompe a multa de mora</mark> da concessão até 30 dias após a publicação da decisão que considerar o tributo devido — não alcança juros nem é suspensão. **Art. 165-A (LC 236/2026):** os indébitos são atualizados pelos <mark>mesmos índices</mark> dos créditos do ente (Temas 1.062 e 1.217: E/M não excedem a União). **Art. 168, §§2º-3º (LC 236/2026):** prazo de 5 anos para <mark>habilitação do indébito</mark>, contado da <mark>certificação do trânsito em julgado</mark>. *(Resumo Extinção, p. 10, 22, 25–26)*
 
 > [!quote]- Texto literal: CTN, art. 165-A (Planalto, vigente)
@@ -3621,16 +3631,6 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > **Trecho usado:** "IV - por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor."
 > **Como cobrou:** conceito — a certa diz: "prescricional foi interrompido com a confissão feita pelo contribuinte."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q7]]
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q35 (gab. E · oficial)
-> **Trecho usado:** "Parcelar não revive crédito prescrito — AgInt no AREsp 1.156.016/SE do STJ…"
-> **Como cobrou:** jurisprudência — CTN arts. 156, V e 165: decadência e prescrição extinguem o crédito; parcelamento não revive e cabe restituição em ambos
-> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q35]]
-
-> [!tip]- Lupa de prova: Parcelamento de crédito prescrito ou decaído não impede restituição
-> **O padrão:** Cobrado na ATRFB 2023 Q35 (padrão de 1 prova, com 3 erros vizinhos no caderno): CTN arts. 156, V e 165.
-> **A armadilha:** Aplicar a regra do Direito Civil (dívida prescrita paga não se repete) ou dizer que a confissão no parcelamento revive o crédito.
-> **Como resolver:** No Direito Tributário, decadência e prescrição extinguem o próprio crédito (art. 156, V); parcelar não o revive e o pago é repetível em ambos os casos.
 
 
 
@@ -4565,7 +4565,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q30]]
 
 > [!tip]- Lupa de prova: Crédito constituído mas não vencido gera CPEN (art. 206)
-> **O padrão:** Cobrado em 6 provas (com erro ✅ Condiz em ERRO DIREITO TRIBUTÁRIO): distinguir CND, CPEN e positiva.
+> **O padrão:** a CPEN por crédito ainda não vencido caiu em 3 provas (SEFAZ-ES 2021 Q13, ATRFB 2023 Q30 e Guarulhos 2026 Q62). A SEFAZ-MG 2023 Q55 cobrou a certidão durante o prazo de impugnação. O heading tem 6 provas.
 > **A armadilha:** Achar que, encerrado o recurso administrativo (fim da suspensão do art. 151, III), já só cabe certidão positiva mesmo dentro do prazo de 30 dias para pagar.
 > **Como resolver:** Crédito não vencido (vincendo), penhorado ou com exigibilidade suspensa gera sempre **CPEN** (art. 206).
 
@@ -8541,7 +8541,7 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 > - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]]: o IS (que conviverá com os federais).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q1 (gab. D · oficial)
-> **Trecho usado:** "o Poder Executivo pode alterar alíquotas… do II, IE, IPI e IOF / CAMEX (RE 570.680)"
+> **Trecho usado:** "a alteração de alíquota pode ser outorgada à CAMEX (RE 570.680)"
 > **Como cobrou:** jurisprudência — alteração de alíquota do IE por órgão colegiado do Executivo nos limites da lei (não privativa do Presidente)
 > **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q1]]
 

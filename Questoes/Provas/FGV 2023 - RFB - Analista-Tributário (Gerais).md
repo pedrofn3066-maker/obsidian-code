@@ -87,7 +87,7 @@
 > (B) Identifica-se como um verbete de dicionário, com a preocupação de definir uma série de termos pertinentes ao mesmo campo semântico.
 > (C) Faz parte de um texto normativo, pois mostra os princípios legais que regem atividades econômicas.
 > (D) <mark style="background:#affad1">Aproxima-se de um texto didático que tem a preocupação de simplificar conhecimentos técnicos da área econômica.</mark>
-> (E) Mostra-se como um texto argumentativo, defendendo a tese de tornar os conhecimentos econômicos mais populares.  Tipo  Branca – Página 3
+> (E) Mostra-se como um texto argumentativo, defendendo a tese de tornar os conhecimentos econômicos mais populares.
 >
 > **Gabarito:** 🟩 D (oficial, definitivo) · **Minha resolução:** 🟩 D (concorda)
 >
@@ -109,10 +109,11 @@
 > (D) <mark style="background:#affad1">Como o próprio nome já diz, os pagamentos desses tributos são impostos pelo Governo.</mark>
 > (E) Quando o pagamento não é feito, ele pode gerar multas ou punições legais mais graves...
 >
-> **Gabarito:** 🟩 D (oficial, definitivo) · **Minha resolução:** 🟩 D (concorda)
+> **Gabarito:** 🟩 D (oficial, definitivo; alterado após recurso) · **Minha resolução:** 🟩 D (concorda)
 >
 > > [!success] ✅ Resposta — D
 > > **(D)** Único segmento sem vício gramatical ou expressivo, usando corretamente o jogo entre 'imposto' e <mark style="background:#fff88f">'são impostos pelo Governo'</mark>. **(A)** pleonasmo ('tributos obrigatórios'); **(B)** imprecisão ('contribuir com as despesas'); **(C)** redundância ('e etc.'); **(E)** erro de referência ('ele' retoma 'o pagamento', mas a multa decorre do não pagamento).
+> > O gabarito preliminar dava (E); a FGV alterou no definitivo.
 >
 > > [!info] 🔗 Na matéria
 > > [[P1 - Língua Portuguesa#Redundância, pleonasmo vicioso e Tautologias de Identidade (FGV)]] — marcado (callout `Prova anterior`)
@@ -187,7 +188,7 @@
 > (B) Não importa quem governa, o mercado governa.
 > (C) Acelerar a economia demais leva a uma derrapagem.
 > (D) Inflação é a arte de falsificar moeda por conta do Estado.
-> (E) O rico é o espetáculo predileto dos pobres.  Tipo  Branca – Página 4
+> (E) O rico é o espetáculo predileto dos pobres.
 >
 > **Gabarito:** 🟩 A (oficial, definitivo) · **Minha resolução:** 🟩 A (concorda)
 >
@@ -247,7 +248,7 @@
 > (B) do grande número de novas leis diariamente publicadas, o que torna o trabalho dos administradores impossível de ser realizado.
 > (C) da complicação legal trazida pelas novas leis, que contrariam leis já previamente existentes, fazendo com que o funcionamento de negócios se complique demasiadamente.
 > (D) do enorme espaço de tempo dispendido no aprendizado das novas leis, que são rapidamente substituídas por outras.
-> (E) da impossibilidade da criação de novos negócios já que é inexequível a obediência a mais de 40.865 artigos legais.  Tipo  Branca – Página 5
+> (E) da impossibilidade da criação de novos negócios já que é inexequível a obediência a mais de 40.865 artigos legais.
 >
 > **Gabarito:** 🟩 A (oficial, definitivo) · **Minha resolução:** 🟩 A (concorda)
 >
@@ -427,7 +428,7 @@
 > (B) have recently come apart.
 > (C) <mark style="background:#affad1">obviate physical exertion.</mark>
 > (D) are too strenuous to be run.
-> (E) were devised by Asian laymen.  Tipo  Branca – Página 7
+> (E) were devised by Asian laymen.
 >
 > **Gabarito:** 🟩 C (oficial, definitivo) · **Minha resolução:** 🟩 C (concorda)
 >
@@ -610,7 +611,7 @@
 > (B) <mark style="background:#affad1">144.</mark>
 > (C) 186.
 > (D) 204.
-> (E) 288.  Tipo  Branca – Página 8
+> (E) 288.
 >
 > **Gabarito:** 🟩 B (oficial, definitivo) · **Minha resolução:** 🟩 B (concorda)
 >
@@ -693,13 +694,15 @@
 > (D) II e III, apenas.
 > (E) I e II, apenas.
 >
-> **Gabarito:** 🟩 B (oficial, definitivo) · **Minha resolução:** 🟩 B (concorda)
+> **Gabarito:** 🟩 B (oficial, definitivo; alterado após recurso) · **Minha resolução:** 🟩 B (concorda)
 >
 > > [!success] ✅ Resposta — B
 > > **(B)** Apenas II está correta. **I (F):** <mark style="background:#fff88f">R² = r² = 0,9² = 81%</mark> (maior que 60%). **II (V):** R² = 81% indica bom ajuste. **III (F):** na equação dada Y = αX + β + e, a = 3,4 é a **inclinação** (não o intercepto, que é b = 0,5). **(D)** cai na inversão de notação.
+> > O gabarito preliminar dava (A); a FGV alterou no definitivo.
 >
 > > [!info] 🔗 Na matéria
 > > [[P1 - Estatística#Regressão Linear Simples]] — marcado (callout `Prova anterior`)
+> > [[P1 - Estatística#Análise de Resíduos e Diagnóstico dos Pressupostos]] — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Estatística.md:765,776` · resolução própria
 
 ### Q36
@@ -720,6 +723,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#- Propriedades para Investimento]] — marcado (callout `Prova anterior`)
+> > [[P2 - Contabilidade Avançada e de Custos#5. Transferências e Mudança de Uso (CPC 28, itens 57 a 65)]] — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5428-5433` · resolução própria (cálculo)
 
 ### Q37
@@ -731,12 +735,13 @@
 > (B) Receita de R$40.000.
 > (C) Reversão de Despesa de R$20.000.
 > (D) Reversão de Despesa de R$30.000.
-> (E) Reversão de Despesa de R$40.000.  Tipo  Branca – Página 9
+> (E) Reversão de Despesa de R$40.000.
 >
-> **Gabarito:** 🟩 A (oficial, definitivo) · **Minha resolução:** 🟩 A (concorda)
+> **Gabarito:** 🟩 A (oficial, definitivo; alterado após recurso) · **Minha resolução:** 🟩 A (concorda)
 >
 > > [!success] ✅ Resposta — A
 > > **(A)** Pelo **CPC 01, itens 117 e 119**, a reversão limita-se ao <mark style="background:#fff88f">valor contábil sem a perda</mark> (terreno não deprecia → teto = R$ 100.000) e vai à DRE como **Receita**: 100.000 − 80.000 = **R$ 20.000** (`D Perdas Acumuladas / C Reversão de Perda — Receita`). **(B)** e **(E)** violam o teto (120.000); **(C)** e **(D)** classificam errado como 'Reversão de Despesa'.
+> > O gabarito preliminar dava (C); a FGV alterou no definitivo.
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]] — marcado (callout `Prova anterior`)
@@ -760,6 +765,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]] — marcado (callout `Prova anterior`)
+> > [[P2 - Contabilidade Avançada e de Custos#B) Compra a Prazo (Passivo e Custo do Estoque / Imobilizado)]] — marcado (callout `Prova anterior`)
 > > [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] — vizinho
 > > [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;]] — vizinho
 > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1727-1735` · resolução própria (cálculo)
@@ -813,7 +819,7 @@
 > (B) <mark style="background:#affad1">o valor dos gastos reconhecidos no valor contábil de um item do ativo imobilizado durante a sua construção.</mark>
 > (C) o valor contábil de ativos imobilizados retirados de uso ativo e não classificados como mantidos para venda.
 > (D) o valor contábil bruto de qualquer ativo imobilizado totalmente depreciado que ainda esteja em operação.
-> (E) o valor justo do ativo imobilizado quando este for materialmente diferente do valor contábil apurado pelo método do custo.  Tipo  Branca – Página 10
+> (E) o valor justo do ativo imobilizado quando este for materialmente diferente do valor contábil apurado pelo método do custo.
 >
 > **Gabarito:** 🟩 B (oficial, definitivo) · **Minha resolução:** 🟩 B (concorda)
 >
@@ -821,7 +827,7 @@
 > > **(B)** Pela **NBC TG 27 (R4) / CPC 27, item 74(b)**, é <mark style="background:#fff88f">divulgação obrigatória</mark> o valor dos gastos reconhecidos no valor contábil durante a construção. **(A)** item 79(a), **(C)** item 79(c), **(D)** item 79(b) e **(E)** item 79(d) são divulgações apenas **encorajadas** (facultativas).
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: confronto divulgações obrigatórias (item 74) × encorajadas (item 79) ausente no corpo de `P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);`
+> > [[P2 - Contabilidade Avançada e de Custos#Divulgações Obrigatórias (itens 74 e 74A) × Encorajadas (item 79) — CPC 27 (rev 22)]] — marcado (callout `Prova anterior`)
 > > **Fonte:** internet (CPC 27 / NBC TG 27 R4, itens 74(b) e 79 — https://www.gov.br/cvm/pt-br e https://cfc.org.br)
 
 ### Q42
@@ -842,6 +848,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#- Propriedades para Investimento]] — marcado (callout `Prova anterior`)
+> > [[P2 - Contabilidade Avançada e de Custos#1. Casos Típicos de Classificação: É PPI × Não é PPI]] — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5324-5330` · resolução própria (cálculo)
 
 ### Q43
@@ -882,6 +889,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]] — marcado (callout `Prova anterior`)
+> > [[P2 - Contabilidade Avançada e de Custos#Componentes do Custo e Gastos Excluídos]] — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:9146,9157`
 
 ### Q45
@@ -902,6 +910,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]] — marcado (callout `Prova anterior`)
+> > [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:9257` · internet (CPC 16, item 23)
 
 ### Q46
@@ -933,7 +942,7 @@
 > (B) 2300, 700 e 950.
 > (C) <mark style="background:#affad1">1000, 400 e 800.</mark>
 > (D) 700, 700 e 950.
-> (E) 700, 700 e 800.  Tipo  Branca – Página 11
+> (E) 700, 700 e 800.
 >
 > **Gabarito:** 🟩 C (oficial, definitivo) · **Minha resolução:** 🟩 C (concorda)
 >
@@ -961,7 +970,7 @@
 > > **(A)** Apenas I e II corretas. **I (V):** requisitos dos clientes traduzem qualitativamente seus desejos. **II (V):** o teto da Casa da Qualidade é a <mark style="background:#fff88f">matriz de correlações</mark> entre características técnicas. **III (F):** a avaliação competitiva compara o produto **atual** frente aos concorrentes *antes* da inserção técnica final.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: QFD / Casa da Qualidade ausente em `P1 - Administração Geral#Ferramentas da qualidade`
+> > [[P1 - Administração Geral#Ferramentas da qualidade]] — marcado (callout `Prova anterior`)
 > > **Fonte:** internet (literatura QFD / Casa da Qualidade — https://www.nomus.com.br e https://www.escolaedti.com.br)
 
 ### Q49
@@ -1035,7 +1044,7 @@
 > (B) Coordenação democrática, interna e externa dos atores envolvidos, estímulo à interação e à participação e iniciativas formuladas, discutidas e implementadas em rede.
 > (C) <mark style="background:#affad1">Desenvolvimento de caráter instrumental e formalístico, visando à publicidade dos atos.</mark>
 > (D) Flexibilidade, qualidade e inovação no uso dos meios adequados a cada fluxo comunicacional.
-> (E) Participação e interação na construção dos meios pelos atores envolvidos.  Tipo  Branca – Página 12
+> (E) Participação e interação na construção dos meios pelos atores envolvidos.
 >
 > **Gabarito:** 🟩 C (oficial, definitivo) · **Minha resolução:** 🟩 C (concorda)
 >
@@ -1178,7 +1187,7 @@
 > (B) <mark style="background:#affad1">usa modelos matemáticos e estatísticos para identificar a melhor solução possível para um determinado problema.</mark>
 > (C) se concentra em identificar as causas subjacentes de um problema e em encontrar maneiras de corrigi-las.
 > (D) usa algoritmos de aprendizado de máquina para identificar padrões e tendências em grandes conjuntos de dados.
-> (E) usa modelos de aprendizado profundo para identificar padrões em dados não estruturados.  Tipo  Branca – Página 13
+> (E) usa modelos de aprendizado profundo para identificar padrões em dados não estruturados.
 >
 > **Gabarito:** 🟩 B (oficial, definitivo) · **Minha resolução:** 🟩 B (concorda)
 >
@@ -1224,7 +1233,7 @@
 > **Gabarito:** ⬛ ANULADA (oficial, definitivo)
 >
 > > [!success] ✅ Resposta — ANULADA
-> > **Anulada (`*`).** Transparência (A), privacidade (B), explicabilidade (C) e segurança (D) são pilares clássicos de *Responsible AI*. A banca indicou preliminarmente **(E) performance**, mas <mark style="background:#fff88f">anulou no definitivo</mark> porque o enunciado afirmou que a característica 'não é considerada importante para o desenvolvimento de soluções de IA' — afirmação incorreta tecnicamente e incompatível com o pilar de confiabilidade/desempenho consistente.
+> > **Anulada (`*`).** Transparência (A), privacidade (B), explicabilidade (C) e segurança (D) são pilares clássicos de *Responsible AI*. O gabarito preliminar da FGV dava **(E) performance**; o definitivo <mark style="background:#fff88f">anulou a questão</mark>. O motivo não foi localizado. Leitura própria, não da banca: "não é considerada importante" é forte demais para desempenho, ligado à confiabilidade do sistema.
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Fluência de Dados CD#IA responsável e explicável]] — mapeado (questão anulada, sem marca)
@@ -1268,6 +1277,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Fluência de Dados BD#- Big Data]] — marcado (callout `Prova anterior`)
+> > [[P2 - Fluência de Dados BD#Apache Spark (RDDs e memória × Hadoop MapReduce)]] — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre parcial `MATERIAS/P2 - Fluência de Dados BD.md:1300-1308` · internet (Apache Spark RDD Guide — https://spark.apache.org/docs/latest/rdd-programming-guide.html)
 
 ### Q64
@@ -1341,7 +1351,7 @@
 > (B) Stored procedures.
 > (C) <mark style="background:#affad1">Triggers.</mark>
 > (D) Utilitários de exportação de dados.
-> (E) Views.  Tipo  Branca – Página 14
+> (E) Views.
 >
 > **Gabarito:** 🟩 C (oficial, definitivo) · **Minha resolução:** 🟩 C (concorda)
 >
@@ -1401,7 +1411,7 @@
 > (B) 2, 4 e 0.
 > (C) 4, 4 e 4.
 > (D) <mark style="background:#affad1">6, 5 e 6.</mark>
-> (E) 6, 6 e 6.  Tipo  Branca – Página 15 Realização
+> (E) 6, 6 e 6.
 >
 > **Gabarito:** 🟩 D (oficial, definitivo) · **Minha resolução:** 🟩 D (concorda)
 >

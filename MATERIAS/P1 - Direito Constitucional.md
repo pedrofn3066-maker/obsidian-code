@@ -527,6 +527,11 @@ QUANTO À EXTENSÃO:
 >
 > **O erro clássico:** confundir a **Constituição Semântica** de Loewenstein (instrumento de dominação autoritária) com a **Constituição Nominalista** (que busca sinceramente limitar o poder, mas esbarra no descompasso socioeconômico) ou trocar os autores, atribuindo a **Constituição Dirigente** (Canotilho) ou a **Constituição Dúctil** (Zagrebelsky) a Loewenstein.
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q13 (gab. D · oficial)
+> **Trecho usado:** "Cesarista / Bonapartista… Semântica (não limita o poder; serve apenas para legitimar e perpetuar…)"
+> **Como cobrou:** conceito — imposta + plebiscito ratificador = cesarista; moldada para grupo dominante = semântica (Loewenstein)
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q13]]
+
 ### Hierarquia das normas, tratados de direitos humanos e elementos da Constituição
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -549,11 +554,6 @@ QUANTO À EXTENSÃO:
 > - **AL-MT (2013 · adaptada · ID 4001340893 · Gab Certo · p. 98):** hierarquia entre normas constitucionais originárias é **incompatível** com o sistema de Constituição rígida.
 > - **SEFAZ-RJ (2011 · Analista · ID 34227635 · Gab D · p. 98):** **não** tem a mesma hierarquia das espécies do art. 59 o **decreto**.
 > - **SEFAZ-RJ (2008 · Auditor Fiscal · ID 4000789518 · Gab B · p. 99):** elementos **orgânicos**: a divisão dos Poderes e o sistema de governo.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q13 (gab. D · oficial)
-> **Trecho usado:** "Cesarista / Bonapartista… Semântica (não limita o poder; serve apenas para legitimar e perpetuar…)"
-> **Como cobrou:** conceito — imposta + plebiscito ratificador = cesarista; moldada para grupo dominante = semântica (Loewenstein)
-> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q13]]
 
 ## - Eficácia, Aplicação e Interpretação das normas constitucionais;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
@@ -765,6 +765,11 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 | **Limites Circunstanciais (art. 60, § 1º)** | A CF não pode ser emendada na vigência de **intervenção federal** (em qualquer Estado), **estado de defesa** ou **estado de sítio**. | Submetia-se aos mesmos limites circunstanciais e materiais (cláusulas pétreas) do art. 60, § 4º (STF, ADI 981). | Submete-se aos princípios constitucionais **sensíveis** (art. 34, VII), **estabelecidos (organizatórios)** e **extensíveis** (normas de reprodução obrigatória). |
 | **Irrepetibilidade (art. 60, § 5º)** | **Irrepetibilidade ABSOLUTA:** matéria constante de PEC rejeitada ou havida por prejudicada **não pode ser objeto de nova proposta na mesma sessão legislativa** (ao contrário do projeto de lei ordinária/complementar do art. 67, cuja irrepetibilidade é *relativa*, pois pode ser reapresentado na mesma sessão legislativa pela **maioria absoluta** de qualquer das Casas). | Aplicava-se durante a sessão revisional. | Simetria com o processo legislativo federal (STF). |
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q11 (gab. E · oficial)
+> **Trecho usado:** "Sessão unicameral… maioria absoluta dos membros do Congresso Nacional (art. 3º do ADCT)"
+> **Como cobrou:** conceito — emenda (bicameral, 3/5, limites materiais expressos) × revisão (unicameral, maioria absoluta, sem limites expressos no art. 3º ADCT)
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q11]]
+
 - **Limites Materiais ao Poder Reformador (Cláusulas Pétreas Explícitas — art. 60, § 4º — e Implícitas):**
   - O art. 60, § 4º, veda a deliberação de PEC **"tendente a abolir"** (protege o **núcleo essencial**, permitindo emendas que *ampliem*, *aperfeiçoem* ou mesmo *restrinjam pontualmente* sem esvaziar o instituto — ex.: EC 45/2004 e EC 103/2019): **I — a forma federativa de Estado** (autonomia financeira, política e administrativa dos entes); **II — o voto direto, secreto, universal e periódico** (⚠️ **o voto obrigatório NÃO é cláusula pétrea**, podendo emenda instituir o voto facultativo; já o plebiscito, o referendo e a iniciativa popular são protegidos como corolários da soberania popular); **III — a separação dos Poderes**; e **IV — os direitos e garantias individuais** (inclui os espalhados fora do art. 5º, como a **anterioridade tributária** do art. 150, III, *b* — **ADI 939**, a **anterioridade eleitoral** do art. 16 — **ADI 3.685**, e o núcleo essencial dos direitos sociais ligados à dignidade humana).
   - **Cláusulas Pétreas Implícitas (Tácitas):** **(1)** a **titularidade do Poder Constituinte Originário** e do **Poder Reformador**; **(2)** o próprio **procedimento de emenda e o elenco do art. 60** (proibição da **dupla revisão**: não se pode revogar o art. 60, § 4º, ou reduzir o quórum de 3/5 por uma primeira emenda para, numa segunda, abolir cláusula pétrea); e **(3)** a **forma republicana de governo** e o **sistema presidencialista** (consolidados definitivamente após o plebiscito de 1993 do art. 2º do ADCT).
@@ -799,11 +804,6 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Das Emendas à Constituição (art. 60 da CF/1988)]]: detalha a tramitação legislativa das PECs e o controle judicial preventivo (via MS de parlamentar) sobre o art. 60, § 4º.
 > - [[P2 - Direito Tributário#Normas Gerais de Direito Tributário (art. 146 da CF/1988)]]: aplicação prática da recepção da Lei 5.172/1966 (CTN) com status de Lei Complementar.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q11 (gab. E · oficial)
-> **Trecho usado:** "Sessão unicameral… maioria absoluta dos membros do Congresso Nacional (art. 3º do ADCT)"
-> **Como cobrou:** conceito — emenda (bicameral, 3/5, limites materiais expressos) × revisão (unicameral, maioria absoluta, sem limites expressos no art. 3º ADCT)
-> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q11]]
 
 ## - Princípios Fundamentais (art. 1º a 4º);
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
@@ -1582,7 +1582,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **Senado (2008 · ID 4001389145 · adaptada · Gab Certo · p. 124):** assegurado o acesso à informação e resguardado o sigilo da fonte: certo.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q10 (gab. A · oficial)
-> **Trecho usado:** "Tema 280 do STF (RE 603.616): entrada forçada em domicílio sem mandado só com fundadas razões"
+> **Trecho usado:** "a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas *a posteriori*"
 > **Como cobrou:** jurisprudência — aparência/roupas não bastam; achado posterior de drogas não convalida invasão sem fundadas razões prévias
 > **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q10]]
 
@@ -3700,7 +3700,7 @@ Resumo tec:
 
 
 - Art. 39, § 7º: os entes (inclusive Municípios) podem usar a economia de despesas correntes em cada esfera de governo para aplicar em programas de qualidade e produtividade, incluindo prêmios ou incentivos.
-- Art. 39, § 9º (EC 103/2019): proíbe a incorporação de vantagens de caráter temporário ou vinculadas ao exercício de cargo em comissão ou de função de confiança à remuneração do cargo efetivo.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">Art. 39, § 9º (EC 103/2019): proíbe a incorporação de vantagens de caráter temporário</mark> ou vinculadas ao exercício de cargo em comissão ou de função de confiança à remuneração do cargo efetivo.
 - **Reintegração** (art. 41, § 2º): forma de provimento derivado pela qual o servidor estável, invalidada por sentença judicial sua demissão, retorna ao cargo. O eventual ocupante da vaga, se estável, é reconduzido ao cargo de origem sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço.
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Mandato eletivo do servidor** (art. 38)</mark>: mandato eletivo federal, estadual ou distrital afasta o servidor do cargo, que passa a receber a remuneração do mandato. Mandato municipal: Prefeito é afastado e opta pela remuneração (cargo ou mandato); <mark class="prova" style="background:rgba(0,170,170,0.28)">Vereador acumula cargo e mandato se houver compatibilidade de horários (recebendo as duas remunerações) ou opta por uma, afastando-se do cargo, se não houver</mark>. Em qualquer caso de afastamento para mandato eletivo, o tempo de serviço conta para todos os efeitos legais, exceto para promoção por merecimento (art. 38, IV).
 - **"Penduricalhos" (STF, repercussão geral, março de 2026)** *(Passo Estratégico, PDF 12, p. 26–27; tese só do PDF, sem conferência no site do STF)*
@@ -3726,6 +3726,16 @@ Resumo tec:
 > **Trecho usado:** "Mandato eletivo do servidor (art. 38): mandato eletivo federal, estadual ou distrital afasta o servidor do cargo, que passa a receber a remuneração do mandato.…"
 > **Como cobrou:** conceito — servidora cônjuge de prefeito candidata a deputada estadual; a certa é "(C) apenas ela poderá se filiar e se candidatar ao mandato pretendido; se eleita, ficará afastada do cargo efetivo e seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento"; a (D) é a regra do vereador
 > **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q27]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q9 (gab. A · oficial)
+> **Trecho usado:** "Art. 39, § 9º (EC 103/2019): proíbe a incorporação de vantagens de caráter temporário…"
+> **Como cobrou:** literalidade — vedação constitucional absoluta à incorporação de função de confiança/cargo em comissão ao cargo efetivo
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q9]]
+
+> [!tip]- Lupa de prova: Vedação à incorporação de função/cargo em comissão (art. 39, § 9º)
+> **O padrão:** ATRFB 2023 Q9, literalidade do art. 39, § 9º (EC 103/2019); esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O heading dos servidores tem 5 provas, as outras sobre outros pontos.
+> **A armadilha:** Admitir incorporação mediante lei complementar, lei ordinária ou previsão no regime jurídico da categoria.
+> **Como resolver:** O art. 39, § 9º proíbe expressamente a incorporação de vantagens temporárias ou de função/comissão à remuneração do cargo efetivo — sem exceção legal.
 
 **Art. 38 (mandato eletivo), Art. 39 (sistema remuneratório) e Art. 41 (estabilidade)**
 
@@ -3975,16 +3985,6 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 12)
 > - FGV, TCE-RR 2025 (Auditor) → lei municipal pode pôr comissionado no RGPS e dar critério próprio ao servidor com deficiência; **não** pode criar RPPS novo (gab. D, p. 44).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q9 (gab. A · oficial)
-> **Trecho usado:** "Art. 39, § 9º (EC 103/2019): proíbe a incorporação de vantagens de caráter temporário…"
-> **Como cobrou:** literalidade — vedação constitucional absoluta à incorporação de função de confiança/cargo em comissão ao cargo efetivo
-> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q9]]
-
-> [!tip]- Lupa de prova: Vedação à incorporação de função/cargo em comissão (art. 39, § 9º)
-> **O padrão:** Cobrado em 5 provas (incluindo ATRFB 2023 Q09): literalidade da EC 103/2019.
-> **A armadilha:** Admitir incorporação mediante lei complementar, lei ordinária ou previsão no regime jurídico da categoria.
-> **Como resolver:** O art. 39, § 9º proíbe expressamente a incorporação de vantagens temporárias ou de função/comissão à remuneração do cargo efetivo — sem exceção legal.
 
 ### Organização da Administração Pública (Direta e Indireta)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -5561,7 +5561,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - FGV, Pref. Nova Iguaçu 2024 (Analista) → STF, originária: extradição pedida por Estado estrangeiro (gab. D, p. 59).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q6 (gab. D · oficial)
-> **Trecho usado:** "causas entre Estado estrangeiro/organismo internacional e Município… Juiz Federal → ROC direto para o STJ"
+> **Trecho usado:** "causas entre Estado estrangeiro/organismo internacional e Município ou pessoa residente no Brasil (julgadas em 1º grau por Juiz Federal, art. 109, II → ROC direto para o STJ!)"
 > **Como cobrou:** competência — CF arts. 109, II e 105, II, c: 1º grau Juiz Federal, ROC (fundamentação livre) direto ao STJ
 > **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q6]]
 
@@ -5926,7 +5926,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - FGV, RFB 2023 (Analista-Tributário) → o MP atua em poluição e em desvio de recurso público; barulho que só atinge um vizinho, não (gab. B, p. 22).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q7 (gab. B · oficial)
-> **Trecho usado:** "promover o inquérito civil e a ação civil pública… § 1º não impede a de terceiros"
+> **Trecho usado:** "o § 1º deixa claro que a legitimação do MP não impede a de terceiros nas mesmas hipóteses"
 > **Como cobrou:** competência — CF art. 129, III e § 1º: MP atua em meio ambiente e improbidade sem impedir Ação Popular; fora de conflito individual disponível
 > **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q7]]
 
@@ -6275,14 +6275,14 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q14]]
 
 > [!tip]- Lupa de prova: Lei municipal pré-constitucional — ADI × ADPF (fungibilidade)
-> **O padrão:** Cobrado em 3 provas (incluindo ATRFB 2023 Q14): objeto vedado em ADI mas cabível em ADPF.
+> **O padrão:** ATRFB 2023 Q14, lei municipal anterior à CF/88, que não cabe em ADI e cabe em ADPF; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O ISS Manaus 2026 Q33 também deu ADPF contra lei municipal, mas por invasão de competência da União.
 > **A armadilha:** Admitir ADI por 'relevância social' ou inventar remessa do STF para o Tribunal de Justiça.
 > **Como resolver:** Lei municipal e lei anterior à CF/88 não cabem em ADI; cabem em ADPF, e o STF admite fungibilidade quando preenchidos os requisitos.
 
 ### ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
-**Função e subsidiariedade:** protege **preceito fundamental** (não qualquer norma constitucional — só os "pilares" do sistema: princípios fundamentais, cláusulas pétreas, direitos fundamentais) violado por ato do Poder Público, de **qualquer esfera federativa** e **qualquer época** — é o que diferencia a ADPF da ADI: alcança lei **municipal** e lei **anterior à CF/88** (⚠️ ADI genérica não serve para lei pré-constitucional, porque ali o problema é revogação por incompatibilidade, não inconstitucionalidade superveniente — mas a ADPF serve justamente para isso). **Princípio da subsidiariedade**: só cabe **quando não houver outro meio eficaz** de sanar a lesividade — é a última trincheira, não a primeira opção.
+**Função e subsidiariedade:** protege **preceito fundamental** (não qualquer norma constitucional — só os "pilares" do sistema: princípios fundamentais, cláusulas pétreas, direitos fundamentais) violado por ato do Poder Público, de **qualquer esfera federativa** e **qualquer época** — é o que diferencia a ADPF da ADI: <mark class="prova" style="background:rgba(0,170,170,0.28)">alcança lei **municipal** e lei **anterior à CF/88**</mark> (⚠️ ADI genérica não serve para lei pré-constitucional, porque ali o problema é revogação por incompatibilidade, não inconstitucionalidade superveniente — mas a ADPF serve justamente para isso). **Princípio da subsidiariedade**: só cabe **quando não houver outro meio eficaz** de sanar a lesividade — é a última trincheira, não a primeira opção.
 
 **Legitimados:** os mesmos do art. 103 (rol da ADI/ADC).
 
@@ -6342,12 +6342,12 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - FGV, MPE-RJ 2025 (Técnico) → efeito em regra *ex tunc*: a lei perde efeito desde a **edição** (gab. E, p. 33).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q12 (gab. E · oficial)
-> **Trecho usado:** "Efeito temporal — regra é ex tunc… Modulação de efeitos (art. 27, Lei 9.868/99)"
+> **Trecho usado:** "instalação = mínimo de 8 Ministros (art. 22); decisão (regra *ex tunc*) = mínimo de 6 Ministros (maioria absoluta — art. 23); modulação de efeitos (*ex nunc* / futuro) = 2/3 = 8 Ministros (art. 27)"
 > **Como cobrou:** prazo/número — ADI: regra ex tunc com maioria absoluta = 6 Ministros (Lei 9.868/99, arts. 22–23); 2/3 só para modular
 > **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q12]]
 
 > [!tip]- Lupa de prova: Quóruns em ADI — 8 instalação, 6 decisão, 8 (2/3) modulação
-> **O padrão:** Cobrado em 2 provas (incluindo ATRFB 2023 Q12): efeitos temporais e quóruns da Lei 9.868/99.
+> **O padrão:** ATRFB 2023 Q12, quóruns da Lei 9.868/1999; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A outra prova do heading cobrou a eficácia *erga omnes* (SEFAZ-MT 2026 Q73).
 > **A armadilha:** Trocar o quórum da regra ex tunc (maioria absoluta = 6 Ministros) pelo de modulação (2/3 = 8 Ministros).
 > **Como resolver:** Instalar = 8; declarar inconstitucional (regra ex tunc) = 6 (maioria absoluta); modular efeitos (ex nunc/futuro) = 8 (2/3).
 
@@ -6563,7 +6563,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 **Mnemônico:** **II · IE · IR · IPI · IOF · ITR · IGF** (+ Imposto Seletivo, VIII). ⚠️ **IGF** (grandes fortunas) é o único imposto da União que a CF prevê mas que, até hoje, **nunca foi instituído** — depende de lei complementar que jamais foi editada.
 
 **Regime de cada um (§§ 1º a 4º):**
-- **§ 1º — exceção à legalidade estrita:** o Poder Executivo pode alterar **alíquotas** (nunca a base de cálculo) do **II, IE, IPI e IOF**, nos limites de lei. ⚠️ A exceção à anterioridade é regra à parte (art. 150, § 1º) e não é igual para os quatro: II, IE e IOF fogem das duas anterioridades; o IPI foge só da anual e respeita os 90 dias.
+- **§ 1º — exceção à legalidade estrita:** <mark class="prova" style="background:rgba(0,170,170,0.28)">o Poder Executivo pode alterar **alíquotas** (nunca a base de cálculo) do **II, IE, IPI e IOF**, nos limites de lei</mark>. ⚠️ A exceção à anterioridade é regra à parte (art. 150, § 1º) e não é igual para os quatro: II, IE e IOF fogem das duas anterioridades; o IPI foge só da anual e respeita os 90 dias.
 - **§ 2º — IR:** informado pelos critérios da **generalidade** (todos os contribuintes), **universalidade** (todas as rendas) e **progressividade** (alíquotas maiores para rendas maiores).
 - **§ 3º — IPI:** **seletivo** (obrigatoriamente, "será" — diferente do ICMS, que é facultativo), **não cumulativo**, não incide sobre produtos industrializados destinados ao exterior e tem **impacto reduzido sobre a aquisição de bens de capital** pelo contribuinte, na forma da lei (§ 3º, IV).
 - **§ 4º — ITR:** progressivo para desestimular propriedade improdutiva; imune a pequena gleba rural explorada pelo proprietário que não possua outro imóvel; pode ser fiscalizado e cobrado pelos Municípios que optarem (na forma da lei), sem redução do imposto — hipótese em que a **totalidade** da arrecadação fica com o Município (art. 158, II).
@@ -6588,12 +6588,12 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: quadro e texto literal dos §§ 1º a 5º do art. 153 (Executivo e alíquotas, IR, IPI, ITR com Município que opta, ouro).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q1 (gab. D · oficial)
-> **Trecho usado:** "o Poder Executivo pode alterar alíquotas… do II, IE, IPI e IOF / CAMEX (RE 570.680)"
+> **Trecho usado:** "o Poder Executivo pode alterar alíquotas (nunca a base de cálculo) do II, IE, IPI e IOF, nos limites de lei"
 > **Como cobrou:** jurisprudência — alteração de alíquota do IE por órgão colegiado do Executivo nos limites da lei (não privativa do Presidente)
 > **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q1]]
 
 > [!tip]- Lupa de prova: Alteração de alíquota por órgão colegiado (CAMEX)
-> **O padrão:** Cobrado em 2 provas (incluindo ATRFB 2023 Q01): art. 153, § 1º + RE 570.680.
+> **O padrão:** ATRFB 2023 Q1, art. 153, § 1º, e RE 570.680; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A outra prova do heading cobrou o imposto residual (São Vicente 2026 Q43).
 > **A armadilha:** Restringir a alteração de alíquota do II/IE/IPI/IOF privativamente ao Presidente da República ou chamá-la de delegação legislativa.
 > **Como resolver:** A faculdade é do Poder Executivo como um todo (pode ser exercida por órgão colegiado como a CAMEX), dentro dos limites da lei.
 
@@ -6875,8 +6875,8 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 ### Calamidade pública nacional e regime extraordinário fiscal (arts. 167-B a 167-G)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Decretação:** pelo **Congresso Nacional**, por iniciativa privativa do Presidente da República (art. 49, XVIII). Durante a calamidade, a **União** adota regime extraordinário fiscal, financeiro e de contratações para atender às necessidades dela decorrentes (art. 167-B), não todos os entes.
-- **O que o regime permite:** processos simplificados de contratação de pessoal temporário e emergencial (art. 167-C); dispensa da **regra de ouro** durante a integralidade do exercício financeiro em que vigore a calamidade (art. 167-E). **Não** permite criar despesa obrigatória de caráter continuado (as dispensas do art. 167-D valem para despesas sem esse caráter).
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Decretação:** pelo **Congresso Nacional**, por iniciativa privativa do Presidente</mark> da República (art. 49, XVIII). Durante a calamidade, a **União** adota regime extraordinário fiscal, financeiro e de contratações para atender às necessidades dela decorrentes (art. 167-B), não todos os entes.
+- **O que o regime permite:** processos simplificados de contratação de pessoal temporário e emergencial (art. 167-C); <mark class="prova" style="background:rgba(0,170,170,0.28)">dispensa da **regra de ouro**</mark> durante a integralidade do exercício financeiro em que vigore a calamidade (art. 167-E). **Não** permite criar despesa obrigatória de caráter continuado (as dispensas do art. 167-D valem para despesas sem esse caráter).
 
 > [!info]- Ponte
 > A regra de ouro (art. 167, III) está em [[P1 - Direito Constitucional#Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)]].
@@ -8733,7 +8733,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 - Ante conflito entre a liberdade de expressão de agente político, na defesa da coisa pública, e honra de terceiro, há de prevalecer o interesse coletivo, da sociedade, não cabendo potencializar o individual. *(STF. Plenário. RE 685.493/SP, Rel. Min. Dias Toffoli, julgado em 22/05/2020. — p. 19)*
 - A liberdade de informação jornalística não legitima a utilização de informações sigilosas obtidas por meios ilícitos. *(STF. Plenário. RE 638.360/RJ AgR-segundo, Rel. Min. Dias Toffoli, julgado em 27/04/2020. — p. 19)*
 - É inconstitucional lei que autorize o trabalho de gestantes e lactantes em atividades insalubres. *(STF. Plenário. ADI 5938/DF, Rel. Min. Alexandre de Moraes, julgado em 29/5/2019 (Info 942). — p. 19)*
-- A entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas “a posteriori”, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade, e de nulidade dos atos praticados. *(STF. Plenário. RE 603616/RO, Rel. Min. Gilmar Mendes, julgado em 4 e 5/11/2015 (Info 806). — p. 19)*
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">A entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas “a posteriori</mark>”, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade, e de nulidade dos atos praticados. *(STF. Plenário. RE 603616/RO, Rel. Min. Gilmar Mendes, julgado em 4 e 5/11/2015 (Info 806). — p. 19)*
 - É inexigível o consentimento de pessoa biografada relativamente a obras biográficas literárias ou audiovisuais, sendo por igual desnecessária a autorização de pessoas retratadas como coadjuvantes ou de familiares, em caso de pessoas falecidas ou ausentes. *(STF. Plenário. ADI 4815/DF, Rel. Min. Cármen Lúcia, julgado em 10/6/2015 (Info 789). — p. 20)*
 
 > [!info]- Ponte
@@ -8749,12 +8749,12 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q3]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q10 (gab. A · oficial)
-> **Trecho usado:** "Tema 280 do STF (RE 603.616): entrada forçada em domicílio sem mandado só com fundadas razões"
+> **Trecho usado:** "A entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas “a posteriori”"
 > **Como cobrou:** jurisprudência — aparência/roupas não bastam; achado posterior de drogas não convalida invasão sem fundadas razões prévias
 > **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q10]]
 
 > [!tip]- Lupa de prova: Inviolabilidade de domicílio — Tema 280/STF
-> **O padrão:** Cobrado em 3 provas (incluindo ATRFB 2023 Q10): entrada forçada sem mandado por suspeita de tráfico.
+> **O padrão:** ATRFB 2023 Q10, entrada forçada sem mandado por suspeita de tráfico (Tema 280); esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). As outras provas do heading cobraram a SV 21.
 > **A armadilha:** Validar a invasão porque foram encontradas drogas lá dentro (descoberta posterior) ou com base em aparência/vestimenta.
 > **Como resolver:** Sem mandado, exige-se fundadas razões prévias (justificáveis a posteriori); o achado posterior não convalida a entrada ilícita.
 
@@ -8912,7 +8912,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 - É inconstitucional - por contrariar o princípio da simetria e o que disposto no art. 71, II, da CF/1988 - norma de Constituição estadual que atribui à Assembleia Legislativa competência exclusiva para tomar e julgar as contas prestadas pelos Poderes Legislativo, Executivo e Judiciário. *(STF. Plenário. ADI 6981/SP, Rel. Min. Roberto Barroso, julgado em 12/12/2022 (Info 1079). — p. 33)*
 - O Ministério Público junto ao Tribunal de Contas encontra-se estritamente vinculado à estrutura da Corte de Contas e não detém autonomia jurídica e iniciativa legislativa para as leis que definem sua estrutura organizacional. *(STF. Plenário. ADI 3804/AL, Rel. Min. Dias Toffoli, julgado em 3/12/2021 (Info 1040). — p. 33)*
 - É prescritível a pretensão de ressarcimento ao erário fundada em decisão de Tribunal de Contas. *(STF. Plenário. RE 636886, Rel. Min. Alexandre de Moraes, julgado em 20/04/2020 (Info 983). — p. 33)*
-- Em atenção aos princípios da segurança jurídica e da confiança legítima, os Tribunais de Contas estão sujeitos ao prazo de cinco anos para o julgamento da legalidade do ato de concessão inicial de aposentadoria, reforma ou pensão, a contar da chegada do processo à respectiva Corte de Contas. *(STF. Plenário. RE 636553/RS, Rel. Min. Gilmar Mendes, julgado em 19/2/2020 (Info 967). — p. 33)*
+- Em atenção aos princípios da segurança jurídica e da confiança legítima, os Tribunais de Contas estão sujeitos ao prazo de cinco anos para o julgamento da legalidade do ato de concessão inicial de aposentadoria, reforma ou pensão, <mark class="prova" style="background:rgba(0,170,170,0.28)">a contar da chegada do processo à respectiva Corte de Contas</mark>. *(STF. Plenário. RE 636553/RS, Rel. Min. Gilmar Mendes, julgado em 19/2/2020 (Info 967). — p. 33)*
 - A Constituição Federal não proíbe a extinção de Tribunais de Contas dos Municípios. *(STF. Plenário. ADI 5763/CE, Rel. Min. Marco Aurélio, julgado em 26/10/2017 (Info 883). — p. 34)*
 
 > [!info]- Ponte

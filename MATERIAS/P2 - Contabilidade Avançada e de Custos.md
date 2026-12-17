@@ -1725,7 +1725,7 @@ O valor nominal total contratado é lançado no ativo e retificado pelo AVP, ing
 - **Resultado no Balanço:** O valor contábil líquido de Clientes aumenta mês a mês pelo transcurso do tempo até alcançar o valor de resgate de R$ 100.000 no vencimento.
 
 #### B) Compra a Prazo (Passivo e Custo do Estoque / Imobilizado)
-O valor nominal da dívida é lançado no passivo e o ativo adquirido ingressa pelo seu valor presente à vista:
+O valor nominal da dívida é lançado no passivo e o <mark class="prova" style="background:rgba(0,170,170,0.28)">ativo adquirido ingressa pelo seu valor presente à vista</mark>:
 - **No reconhecimento inicial (data da compra):**
   - `D — Estoques (CPC 16) ou Imobilizado (CPC 27)` ................ **Valor Presente da Compra (R$ 90.000)**
   - `D — (-) Encargos Financeiros a Transcorrer (Redutora do Passivo)` Juros Totais Embutidos (R$ 10.000)
@@ -1734,6 +1734,16 @@ O valor nominal da dívida é lançado no passivo e o ativo adquirido ingressa p
   - `D — Despesas Financeiras (DRE / Resultado)` .................... Juros Incorridos (ex.: R$ 500)
   - `C — (-) Encargos Financeiros a Transcorrer (Redutora do Passivo)` Juros Incorridos (ex.: R$ 500)
 - ⚠️ **Formação do Estoque (CPC 16):** primeiro calcula-se o AVP da compra; o custo do estoque é formado sobre esse **valor presente**, somando fretes e seguros pagos e deduzindo tributos recuperáveis. Juros futuros **nunca** compõem o custo do estoque!
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q38 (gab. C · oficial)
+> **Trecho usado:** "ativo adquirido ingressa pelo seu valor presente à vista"
+> **Como cobrou:** cálculo — CPC 12/27: imobilizado entra por 45k (depreciação 9k/ano) e juros 5k viram despesa financeira (distratoras depreciam 50k)
+> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q38]]
+
+> [!tip]- Lupa de prova: AVP no imobilizado a prazo separa depreciação de juros
+> **O padrão:** o AVP é recorrente: o heading tem 8 provas. A compra a prazo com juros embutidos aparece, por exemplo, em SEFAZ-MG 2023 Q67, SEFAZ-GO 2026 Q25 (imóvel) e ATRFB 2023 Q38.
+> **A armadilha:** Calcular a depreciação sobre o valor nominal a prazo (50.000 / 5 = 10.000) ou esquecer de apropriar os juros como despesa financeira.
+> **Como resolver:** Ative o bem pelo preço à vista (base de depreciação) e aproprie a diferença como despesa financeira pro rata temporis.
 
 #### C) Venda Mista (Parcela à Vista + Parcela a Prazo de Longo Prazo)
 Se a venda tiver uma entrada em dinheiro e o saldo parcelado:
@@ -1824,16 +1834,6 @@ Venda de mercadorias por R$ 100.000 em duas parcelas: 5% a receber em 60 dias (c
 > - [[P2 - Contabilidade Avançada e de Custos#- Receita com Contrato com Cliente (CPC 47)|CPC 47 (Receita de Contrato)]]: tratamento do componente de financiamento significativo em contratos com clientes, harmonizado com o CPC 12.
 > - [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|CPC 27 (Imobilizado)]]: reconhecimento do preço à vista equivalente como custo inicial do ativo imobilizado financiado a prazo.
 > - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: segregação transparente entre a receita bruta de vendas (operacional) e as receitas e despesas financeiras apropriadas no exercício.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q38 (gab. C · oficial)
-> **Trecho usado:** "ativo adquirido ingressa pelo seu valor presente à vista"
-> **Como cobrou:** cálculo — CPC 12/27: imobilizado entra por 45k (depreciação 9k/ano) e juros 5k viram despesa financeira (distratoras depreciam 50k)
-> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q38]]
-
-> [!tip]- Lupa de prova: AVP no imobilizado a prazo separa depreciação de juros
-> **O padrão:** Cobrado em 8 provas (incluindo ATRFB 2023 Q38): compra a prazo de imobilizado com juros embutidos.
-> **A armadilha:** Calcular a depreciação sobre o valor nominal a prazo (50.000 / 5 = 10.000) ou esquecer de apropriar os juros como despesa financeira.
-> **Como resolver:** Ative o bem pelo preço à vista (base de depreciação) e aproprie a diferença como despesa financeira pro rata temporis.
 
 ### - Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: premissas de preço de saída e técnicas de avaliação por abordagem de receita (fluxo de caixa descontado).
 > - [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25 (Provisões)]]: desconto obrigatório a valor presente das provisões de longo prazo quando o efeito do tempo do dinheiro for material (item 45 do CPC 25).
@@ -2734,7 +2734,7 @@ Sequência que evita comparar grandezas incompatíveis:
 > **Lastro:** PDF p. 9 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q32]]
 
 > [!tip]- Lupa de prova: Reversão de impairment com teto
-> **O padrão:** série de valores de venda e de uso, com perda no meio e recuperação no fim. (padrão de 1 prova, não confirmado)
+> **O padrão:** o teto da reversão caiu em 5 concursos: SEFAZ-ES 2021 Q32, ATRFB 2023 Q37, SEFAZ-SP 2025 (Q62 e Q67), SEFAZ-GO 2026 Q70 e SEFAZ-CE 2026 Q66.
 > **A armadilha:** levar o ativo ao recuperável de 210.000, sem olhar o teto.
 > **Como resolver:** calcule quanto o ativo valeria sem a perda: a reversão para ali.
 
@@ -2747,12 +2747,12 @@ Sequência que evita comparar grandezas incompatíveis:
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q62]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q37 (gab. A · oficial)
-> **Trecho usado:** "Lançamento da reversão: D Perdas Acumuladas / C Reversão de Perda (Receita) + teto"
+> **Trecho usado:** "Lançamento da reversão: `D Perdas Acumuladas (Retificadora do Ativo) / C Reversão de Perda por Redução ao Valor Recuperável (Receita)`"
 > **Como cobrou:** cálculo — CPC 01 itens 117/119: teto = valor contábil sem perda (terreno 100k) ⇒ reversão 20k como Receita (não 'Reversão de Despesa')
 > **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q37]]
 
 > [!tip]- Lupa de prova: Reversão de impairment — teto e nomenclatura na DRE (CPC 01)
-> **O padrão:** Cobrado em 6 provas (com 2 erros recentes no caderno): cálculo do teto da reversão e classificação na DRE.
+> **O padrão:** o teto da reversão caiu em 5 concursos: SEFAZ-ES 2021 Q32, ATRFB 2023 Q37, SEFAZ-SP 2025 (Q62 e Q67), SEFAZ-GO 2026 Q70 e SEFAZ-CE 2026 Q66.
 > **A armadilha:** Ultrapassar o valor contábil sem perda (Q37 B/E: levar terreno a 120k) ou marcar 'Reversão de Despesa' (Q37 C) em vez de 'Receita'.
 > **Como resolver:** Trave no menor entre Valor Recuperável e valor contábil sem a perda (terreno não deprecia); lance o crédito como Receita na DRE.
 
@@ -3198,6 +3198,11 @@ A FGV testa com frequência a fronteira entre o que as demonstrações **devem**
 
 > [!info]- Ponte
 > [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q41]] · `Erradas/ERRO CONTABILIDADE AVANÇADA.md` (FGV ALEGO 2026, item 74)
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q41 (gab. B · oficial)
+> **Trecho usado:** "Valor dos gastos reconhecidos durante a construção de item do imobilizado"
+> **Como cobrou:** rol/lista fechada — a certa é a única obrigatória (item 74, "b"); as outras quatro são as divulgações só encorajadas do item 79
+> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q41]]
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q41 (gab. E · oficial)
 > **Trecho usado:** "Sobressalentes e peças de reposição, uso por +1 período | imobilizado — e não depreciam enquanto em estoque/reserva"
@@ -5383,6 +5388,11 @@ A banca cobra a linha limítrofe entre Investimento, Imobilizado e Estoque:
 | Edifício de propriedade da entidade alugado a terceiros sob arrendamento operacional independente | Imóvel ocupado por empregados (paguem ou não aluguel a preço de mercado) | **ANC — Imobilizado (CPC 27 c/c ICPC 10)** |
 | Propriedade que esteja sendo construída ou desenvolvida para futura utilização como PPI | Propriedade arrendada a outra entidade sob **arrendamento financeiro** | O ativo foi desreconhecido pela arrendadora (recebível no Ativo) |
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q42 (gab. E · oficial)
+> **Trecho usado:** "É Propriedade para Investimento (CPC 28, item 8) … Edifício de propriedade da entidade alugado a terceiros sob arrendamento operacional independente"
+> **Como cobrou:** rol/lista fechada — soma dos 4 exemplos do item 8 (terreno indefinido + 2 edifícios arrend. operacional + construção p/ PPI) = 480k; Caixa fora
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q42]]
+
 ⚠️ **A Chave dos Arrendamentos:**
 - Se a entidade é **arrendadora em arrendamento operacional** (aluguel puro): o imóvel permanece no balanço da entidade como **Propriedade para Investimento**.
 - Se a entidade é **arrendadora em arrendamento financeiro**: o imóvel é desreconhecido do balanço, pois os riscos e benefícios substanciais foram transferidos ao arrendatário (registra-se um recebível financeiro).
@@ -5502,6 +5512,16 @@ A transferência de ou para a categoria de Propriedade para Investimento só dev
 >   - Perda de R$ 100.000 vai para: **Resultado do Período (DRE)**.
 > - **Resumo do gabarito:** Terreno 1 na DRE; Terreno 2 no PL (AAP); Terreno 3 na DRE.
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q36 (gab. A · oficial)
+> **Trecho usado:** "Qualquer diferença (positiva ou negativa) entre o valor justo na data da transferência e o custo anterior do estoque é reconhecida INTEGRALMENTE NA DRE!"
+> **Como cobrou:** cálculo — CPC 28 item 63: +40k − 10k = +30k na DRE (distratoras aplicam regra de Imobilizado → PPI no PL)
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q36]]
+
+> [!tip]- Lupa de prova: Transferência Estoque → PPI × Imobilizado → PPI (CPC 28)
+> **O padrão:** ATRFB 2023 Q36, transferência de estoque para PPI a valor justo; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A Q42 da mesma prova cobrou o rol do item 8; as outras provas do heading, o método uniforme (ISS Manaus 2026 Q78) e o terreno para valorização (SEFAZ-AM 2022, Prova II, Q3).
+> **A armadilha:** Aplicar ao Estoque a regra assimétrica do Imobilizado → PPI (mandar o ganho para PL/AAP — erro recorrente no caderno).
+> **Como resolver:** Estoque → PPI vai 100% à DRE (ganho e perda); só Imobilizado → PPI usa AAP no aumento.
+
 #### 6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques
 
 | Critério | Propriedade para Investimento (CPC 28) | Ativo Imobilizado (CPC 27) | Estoques (CPC 16) |
@@ -5541,21 +5561,6 @@ A transferência de ou para a categoria de Propriedade para Investimento só dev
 > - FGV, Câmara dos Deputados 2023 (Analista) → PPI a valor justo que passa a ser usada pela própria entidade: imobilizado por **R$ 130.000**, o valor justo da data (gab. A, PDF 24 p. 33).
 > - FGV, CVM 2024 (Inspetor) → PPI que vira sede: a reclassificação vale desde o **início da reforma para uso próprio, 31/12/2024**, não da decisão nem do fim da obra (gab. B, PDF 24 p. 24).
 > - FGV, Pref. Rio de Janeiro 2023 (Analista) → ativo que é PPI a valor justo no balanço individual e imobilizado a valor justo no consolidado: gab. oficial: **pela paridade entre o PL individual e o consolidado, o critério de custo deveria ter sido usado nos dois** (gab. E, PDF 24 p. 30).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q36 (gab. A · oficial)
-> **Trecho usado:** "Estoque → PPI | Qualquer diferença… é reconhecida INTEGRALMENTE NA DRE!"
-> **Como cobrou:** cálculo — CPC 28 item 63: +40k − 10k = +30k na DRE (distratoras aplicam regra de Imobilizado → PPI no PL)
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q36]]
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q42 (gab. E · oficial)
-> **Trecho usado:** "Tabela É Propriedade para Investimento (CPC 28, item 8)"
-> **Como cobrou:** rol/lista fechada — soma dos 4 exemplos do item 8 (terreno indefinido + 2 edifícios arrend. operacional + construção p/ PPI) = 480k; Caixa fora
-> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q42]]
-
-> [!tip]- Lupa de prova: Transferência Estoque → PPI × Imobilizado → PPI (CPC 28)
-> **O padrão:** Cobrado em 3 provas (2 questões só na ATRFB 2023: Q36 e Q42): transferência de Estoque para PPI a valor justo e rol do item 8.
-> **A armadilha:** Aplicar ao Estoque a regra assimétrica do Imobilizado → PPI (mandar o ganho para PL/AAP — erro recorrente no caderno).
-> **Como resolver:** Estoque → PPI vai 100% à DRE (ganho e perda); só Imobilizado → PPI usa AAP no aumento.
 
 ## - Ativo Não Circulante Mantido para Venda
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
@@ -6685,6 +6690,11 @@ R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
 > - FGV, Nittrans 2025 (Contador) → controladas com 100% e 80% e coligada com influência: MEP nas **três** (gab. E, p. 44).
 > - FGV, CFC 2025 (Perito) → 18% do capital votante, com conselheiro indicado, participação nas decisões estratégicas e tecnologia exclusiva: **há influência significativa** (os 20% são presunção relativa) (gab. C, PDF 26 p. 42).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q43 (gab. E · oficial)
+> **Trecho usado:** "§ 4º Considera-se que há influência significativa quando a investidora detém ou exerce o poder de participar…"
+> **Como cobrou:** literalidade — Lei 6.404 art. 243, §§ 1º e 4º (distratoras usam critérios revogados 'relevância'/10% PL e trocam 20% votante por 15% preferenciais)
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q43]]
+
 ### 4.2. Controle Direto e Indireto
 - [ ] status [dom:: 3] [peso:: 3]
 O controle pode ser exercido direta ou indiretamente:
@@ -6917,11 +6927,6 @@ LÑR = (Lucro da Operação Intragrupo) × (% de Mercadorias em Estoque)
 > - FGV, SEFAZ-PR 2025 (Auditor Fiscal) → controlada vende veículo com lucro para a controladora (upstream): o lucro não realizado sai do REP, que fica em **−6.000** (gab. B, p. 39).
 > - FGV, CGE-SC 2023 (Auditor do Estado) → REP da controlada ajustado pela realização da mais-valia (depreciação dos veículos e impairment da marca, ambos a valor justo): **38.000** (gab. B, p. 50).
 > - FGV, SEFAZ-MT 2023 (Fiscal de Tributos) → REP de 80% ajustado pela realização da mais-valia dos estoques e do terreno vendidos: **23.200** (gab. C, p. 54).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q43 (gab. E · oficial)
-> **Trecho usado:** "§ 4º Considera-se que há influência significativa quando a investidora detém ou exerce o poder de participar…"
-> **Como cobrou:** literalidade — Lei 6.404 art. 243, §§ 1º e 4º (distratoras usam critérios revogados 'relevância'/10% PL e trocam 20% votante por 15% preferenciais)
-> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q43]]
 
 ## - Goodwill
 - [ ] status [dom:: 3] [peso:: 3]
@@ -8793,12 +8798,12 @@ A definição de equivalentes de caixa está no parágrafo acima. Relacionado: C
 > - FGV, SEFAZ-RJ 2011 (Analista) → saldo de caixa e equivalentes em 31/12/X9 (inicial de R$ 14.000): **R$ 16.000** (gab. D, PDF 13 p. 49).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q40 (gab. B · oficial)
-> **Trecho usado:** "VARIAÇÃO DO CAPITAL DE GIRO OPERACIONAL: (−) Aumento de Ativo… (+) Aumento de Passivo"
+> **Trecho usado:** "(−) Aumento de Ativo = Aplicação de recursos (caixa retido / consome caixa) … (+) Aumento de Passivo = Origem de recursos (financiamento obtido / gera caixa)"
 > **Como cobrou:** cálculo — DFC indireto: LL 7.920 + PECLD 18k + ↓Estoques 20k − ↑Clientes 90k + ↑Salários 15k + ↑IR 4.080 = −25.000 (consumo)
 > **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q40]]
 
 > [!tip]- Lupa de prova: DFC método indireto — sinais do capital de giro operacional
-> **O padrão:** Cobrado em 3 provas (incluindo ATRFB 2023 Q40): reconciliação do Lucro Líquido ao FCO.
+> **O padrão:** a reconciliação do lucro ao FCO (método indireto) caiu em 2 provas (SEFAZ-GO 2026 Q32 e ATRFB 2023 Q40); o ISS Manaus 2026 Q83 cobrou o método direto.
 > **A armadilha:** Inverter os sinais de ativos operacionais (afirmativa II subtrai redução de estoques e soma aumento de clientes) ou esquecer ajuste de PECLD.
 > **Como resolver:** Aumento de Ativo operacional subtrai; redução de Ativo e aumento de Passivo operacional somam; confira batendo com a variação real do Caixa.
 
@@ -9254,6 +9259,11 @@ Os estoques integram o **Ativo Circulante**, pois destinam-se à realização de
 > **Como cobrou:** cálculo — a certa diz: "2.192.000."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q66]]
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q44 (gab. D · oficial)
+> **Trecho usado:** "(b) gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre uma e outra fase"
+> **Como cobrou:** exceção — literalidade do CPC 16, item 16(b)
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q44]]
+
 #### Custos de Transformação e a Capacidade Normal de Produção (CPC 16, itens 12 a 14)
 
 Na fabricação própria, os custos de transformação englobam insumos diretos (matéria-prima, embalagem, MOD) e a alocação sistemática dos Custos Indiretos de Fabricação (CIF) fixos e variáveis:
@@ -9382,16 +9392,11 @@ O CPC 16 disciplina os métodos de atribuição de custos a serem seguidos de fo
 > - FGV, IMBEL 2021 (Analista) → custo pela redução do preço de venda na margem bruta: **método do varejo** (gab. D, PDF 19 p. 22).
 > - FGV, PC-RN 2020 (Agente) → estoque adquirido para venda: **ativo circulante** (gab. A, PDF 19 p. 45).
 
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q44 (gab. D · oficial)
-> **Trecho usado:** "(b) gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre uma e outra fase"
-> **Como cobrou:** exceção — literalidade do CPC 16, item 16(b)
-> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q44]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q45 (gab. E · oficial)
 > **Trecho usado:** "Custo Específico | Obrigatório para itens não intercambiáveis"
 > **Como cobrou:** literalidade — CPC 16, item 23: identificação específica para bens/serviços segregados para projetos específicos
 > **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q45]]
-
 ## Operações com Mercadoria(CMV, RCM, Tributos, Frete, etc.)
 - [ ] status [dom:: 4] [peso:: 3] [prova:: 2]
 

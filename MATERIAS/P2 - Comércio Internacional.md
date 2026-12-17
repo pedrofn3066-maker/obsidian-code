@@ -2698,7 +2698,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - Custos de **transporte, seguro e gastos associados** incorridos no território aduaneiro **a partir** do porto/aeroporto/ponto de fronteira de entrada;
   - **Direitos aduaneiros e tributos nacionais** incidentes no país de importação (Nota ao art. 1º, item 3, `c`, conferido no texto consolidado do Siscomex em 14/12/2026).
 - **Descontos concedidos (p. 22, só pelo PDF):**
-  - **Descontos na própria operação (incondicionais):** **reduzem** o valor aduaneiro (ex.: compra de R$ 50 mil com desconto de R$ 3 mil → valor aduaneiro = R$ 47 mil).
+  - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Descontos na própria operação (incondicionais):** **reduzem** o valor aduaneiro</mark> (ex.: compra de R$ 50 mil com desconto de R$ 3 mil → valor aduaneiro = R$ 47 mil).
   - **Descontos relativos a operações anteriores** (descontos-fidelidade ou condicionais): <mark>NÃO são abatidos</mark> do valor aduaneiro.
 - **Juros de financiamento (`RA`, art. 80 — Decisão 3.1 do CVA; p. 23):** **não integram** o valor aduaneiro (tanto no 1º método quanto em outros métodos, e seja o financiamento dado pelo vendedor, banco ou terceiro — `RA`, art. 80, parágrafo único), **desde que cumulativamente**:
   1. estejam **destacados** do preço efetivamente pago ou a pagar;

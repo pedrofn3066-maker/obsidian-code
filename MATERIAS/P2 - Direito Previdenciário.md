@@ -1763,7 +1763,7 @@ cssclasses:
 > **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q41]]
 
 > [!tip]- Lupa de prova: GILRAT/SAT por estabelecimento/CNPJ — Súmula 351/STJ
-> **O padrão:** Cobrado em AFRFB 2023 e ATRFB 2023 Q41 (`dom:: 0`): aferição da alíquota de 1%, 2% ou 3% por estabelecimento.
+> **O padrão:** ATRFB 2023 Q41, alíquota de 1%, 2% ou 3% aferida por estabelecimento (Súmula 351/STJ); esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A AFRFB 2023 Q18 cobrou o enquadramento pela CNAE.
 > **A armadilha:** Aferir o grau de risco de forma única para toda a empresa (matriz + filiais) ou achar inconstitucional o enquadramento por decreto.
 > **Como resolver:** Súmula 351/STJ: grau de risco da atividade preponderante em cada estabelecimento individualizado pelo CNPJ; enquadramento em regulamento é constitucional.
 
@@ -2426,7 +2426,7 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Obrigações da empresa ou equiparada (`Lei 8.212/1991, art. 30, I` e `RPS, art. 216, I`, `só pelo PDF`):**
-  - **Descontar e recolher dos segurados a seu serviço:** obrigada a arrecadar a contribuição do **segurado empregado**, do **trabalhador avulso** e do **contribuinte individual** a seu serviço (inclusive se optante pelo **Simples Nacional** ou entidade **imune**), descontando-a da respectiva remuneração — e recolher junto com a contribuição patronal sobre as remunerações **pagas, devidas ou creditadas**, a qualquer título, <mark>inclusive adiantamentos decorrentes de reajuste salarial, acordo ou convenção coletiva</mark>.
+  - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Descontar e recolher dos segurados a seu serviço:** obrigada a arrecadar a contribuição</mark> do **segurado empregado**, do **trabalhador avulso** e do **contribuinte individual** a seu serviço (inclusive se optante pelo **Simples Nacional** ou entidade **imune**), descontando-a da respectiva remuneração — e recolher junto com a contribuição patronal sobre as remunerações **pagas, devidas ou creditadas**, a qualquer título, <mark>inclusive adiantamentos decorrentes de reajuste salarial, acordo ou convenção coletiva</mark>.
   - **Presunção legal de desconto oportuno:** o desconto de contribuição e de consignação legalmente autorizadas **sempre se presume feito oportuna e regularmente** pela empresa, <mark>não lhe sendo lícito alegar omissão para se eximir do recolhimento</mark> (responde diretamente pelo que deixou de reter ou arrecadou em desacordo).
   - **Vedação ao parcelamento (`Lei 10.522/2002, art. 14, I` `só pelo PDF`; antigo art. 244, § 1º do RPS revogado pelo Decreto 10.410/2020, mas vedação mantida):** <mark>não podem ser parceladas</mark> as contribuições **descontadas** dos segurados (empregado, doméstico, avulso e contribuinte individual), as decorrentes de **sub-rogação rural** e as **importâncias retidas** (11% / 3,5%).
   - **Gorjetas cobradas na conta de consumo (`só pelo PDF`):** devem constar na nota fiscal; o empregador pode reter na fonte para custear encargos sociais/previdenciários/trabalhistas até **20%** (empresa em regime tributário federal diferenciado, ex.: Simples Nacional) ou **33%** (demais empresas), revertendo o restante integralmente ao empregado. Se entregue diretamente pelo consumidor, critérios em ACT/CCT (retenção facultada nos mesmos limites).
@@ -2574,7 +2574,7 @@ cssclasses:
 ### Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Regra geral (`Lei 8.212/1991, art. 31`; `RPS, art. 219` `só pelo PDF`):** a empresa contratante (tomadora) de serviços mediante **cessão de mão de obra** ou **empreitada** (inclusive trabalho temporário) retém <mark>11% do valor bruto da NF, fatura ou recibo</mark> e recolhe **em nome da empresa contratada (cedente)** (com razão social e CNPJ desta) até o **dia 20 do mês seguinte ao da emissão da NF** (**antecipa** se não houver expediente bancário).
+- **Regra geral (`Lei 8.212/1991, art. 31`; `RPS, art. 219` `só pelo PDF`):** <mark class="prova" style="background:rgba(0,170,170,0.28)">a empresa contratante (tomadora) de serviços mediante **cessão de mão de obra**</mark> ou **empreitada** (inclusive trabalho temporário) retém <mark>11% do valor bruto da NF, fatura ou recibo</mark> e recolhe **em nome da empresa contratada (cedente)** (com razão social e CNPJ desta) até o **dia 20 do mês seguinte ao da emissão da NF** (**antecipa** se não houver expediente bancário).
   - **Presunção legal:** a retenção **sempre se presume feita** oportuna e regularmente — a tomadora não pode alegar omissão e fica diretamente responsável pelo que deixou de reter.
   - ⚠️ **Pegadinhas clássicas (ATRFB):** nunca é sobre o *valor líquido*, nunca sobre *salários pagos a autônomos*, e nunca é recolhida em nome da *contratante* ou do *INSS*.
 - **Cessão de mão de obra × Empreitada:**

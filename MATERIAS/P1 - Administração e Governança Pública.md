@@ -170,7 +170,7 @@ Surge na **segunda metade do século XIX**, no Estado liberal, para <mark>combat
 > **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q52]]
 
 > [!tip]- Lupa de prova: Comunicação burocrática × pós-burocrática (padrão de 1 prova)
-> **O padrão:** Cobrado na ATRFB 2023 Q52 (`dom:: 0` + erros no tema): identificar traço burocrático em meio a características pós-burocráticas.
+> **O padrão:** ATRFB 2023 Q52, traço burocrático no meio de características pós-burocráticas; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado).
 > **A armadilha:** Não perceber que 'caráter instrumental e formalístico visando à publicidade formal' é a formalidade das comunicações weberiana.
 > **Como resolver:** Separe palavras-chave: formalístico/instrumental/padronizado = burocrático; rede/descentralizado/flexível/participativo = pós-burocrático.
 
@@ -1752,7 +1752,7 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
   - <mark style="background:rgba(255,0,0,0.25)">ex post</mark>: depois; mede efeitos concretos (relevância, utilidade, resultados, impactos, sustentabilidade) e orienta continuar, otimizar ou extinguir.
 - **Tipos** (p. 98): <mark style="background:rgba(255,0,0,0.25)">7 comuns</mark>: eficiência, eficácia, efetividade, economicidade, impacto, sustentabilidade e meta-avaliação; o GUID 9020 da Intosai acrescenta **relevância** e **utilidade**. A OCDE (1991) propôs 5 dimensões: eficácia, efetividade, eficiência, relevância e sustentabilidade.
 - **Relevância × utilidade** (p. 99): relevância = objetivos adequados às necessidades que a política quis enfrentar; utilidade = se a política **valeu a pena**, com todos os efeitos, inclusive os não previstos; liga-se ao **valor público**.
-- **Efetividade e impacto** (p. 99): efetividade = resultados atribuíveis à intervenção (impactos observados) × objetivos (impactos esperados): a alteração da realidade. Vai além da **eficácia** (metas de produção e atendimento). Exige mostrar <mark style="background:rgba(255,0,0,0.25)">causalidade, comparando com o que aconteceria sem o programa (contrafactual)</mark>; esse é o selo da **avaliação de impacto**.
+- **Efetividade e impacto** (p. 99): <mark class="prova" style="background:rgba(0,170,170,0.28)">efetividade = resultados atribuíveis à intervenção</mark> (impactos observados) × objetivos (impactos esperados): a alteração da realidade. Vai além da **eficácia** (metas de produção e atendimento). Exige mostrar <mark style="background:rgba(255,0,0,0.25)">causalidade, comparando com o que aconteceria sem o programa (contrafactual)</mark>; esse é o selo da **avaliação de impacto**.
 
 > [!tip]- Lupa: eficácia, efetividade, impacto e utilidade
 > **A ideia em uma frase:** cada tipo de avaliação olha um elo diferente da cadeia, do produto entregue ao valor para a sociedade.
@@ -2371,7 +2371,7 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 | RA, risco alto | 40 – 79,99 |
 | RE, risco extremo | <mark style="background:rgba(255,0,0,0.25)">80 – 100</mark> |
 
-- **Risco residual:** o que ainda permanece depois de considerado o efeito das respostas da gestão (controles internos e outras ações). Respostas: **aceitar, reduzir, evitar ou compartilhar** (p. 29).
+- **Risco residual:** o que ainda permanece depois de considerado o efeito das respostas da gestão (controles internos e outras ações). <mark class="prova" style="background:rgba(0,170,170,0.28)">Respostas: **aceitar, reduzir, evitar ou compartilhar**</mark> (p. 29).
 - **Nível de confiança (NC)** do controle, pelo desenho e pela implementação (Quadro 6, exemplo):
 
 | NC | Controle | Risco de controle (RC) |
@@ -2406,7 +2406,7 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 > **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q55]]
 
 > [!tip]- Lupa de prova: Etapas da ISO 31000 — tratamento de riscos
-> **O padrão:** Cobrado em AFRFB 2023 (Q49/Q51) e ATRFB 2023 Q55: diferenciar avaliação de riscos de tratamento de riscos.
+> **O padrão:** ATRFB 2023 Q55, tratamento de riscos × avaliação de riscos; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A AFRFB 2023 cobrou o tema por outros ângulos: risco inerente × residual (Q49) e modelo das três linhas (Q51).
 > **A armadilha:** Marcar 'avaliação' quando o enunciado descreve uma ação modificadora (descontinuar atividade ou remover fonte de risco).
 > **Como resolver:** Avaliação analisa e prioriza; agir para evitar, remover fonte, reduzir ou compartilhar o risco é sempre **tratamento**.
 

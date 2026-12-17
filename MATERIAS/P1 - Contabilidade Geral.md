@@ -135,7 +135,7 @@ Nível P1: classificar contas nos grupos certos e montar a DRE até o lucro líq
 A DRE foi preenchida em 2026-09-10 — estrutura completa e o cálculo em cascata das participações estatutárias, que é onde a FCC costuma armar a questão de cálculo.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q47 (gab. C · oficial)
-> **Trecho usado:** "BP | posição patrimonial em uma data: ativos, passivos, PL / ações em tesouraria"
+> **Trecho usado:** "Nível P1: classificar contas nos grupos certos e montar a DRE até o lucro líquido"
 > **Como cobrou:** cálculo — ANC (1.500 − 800 + 300 = 1.000), PC (400) e PL (100 + 200 + 250 + 400 − 150 = 800)
 > **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q47]]
 

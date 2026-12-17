@@ -947,7 +947,7 @@ cssclasses:
 > **O erro clássico:** cair no **desembaraço** (é o fim do despacho, não o fato gerador) ou na **descarga/entrada física** (é o elemento espacial, não o momento do cálculo).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q57 (gab. B · oficial)
-> **Trecho usado:** "Art. 73. Para efeito de cálculo do imposto, considera-se ocorrido o fato gerador: I - na data do registro da DI…"
+> **Trecho usado:** "Art. 73. Para efeito de cálculo do imposto, considera-se ocorrido o fato gerador … na data do registro da declaração de importação de mercadoria submetida a despacho para consumo"
 > **Como cobrou:** literalidade — RA art. 73, I: momento do fato gerador do II para cálculo = data do registro da DI no Siscomex
 > **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q57]]
 
@@ -1487,7 +1487,7 @@ cssclasses:
 - **Alíquota:** a CAMEX relaciona as mercadorias sujeitas ao imposto (art. 212, § 2º) e fixa a alíquota; o STF julgou constitucional essa atribuição, que <mark style="background:rgba(255,0,0,0.25)">não é privativa do Presidente da República</mark> (RE 570.680/RS). A alíquota é de **30%**, podendo ser reduzida ou aumentada, com <mark>teto de 150%</mark> (art. 215) (p. 144-145, 147).
 - **Exceções:** anterioridade e noventena (efeito imediato); lançamento **por homologação** (p. 145).
 - **Fato gerador:** <mark>saída da mercadoria do território aduaneiro</mark> (art. 213), sobre mercadoria nacional ou nacionalizada (art. 212). Para o cálculo, o RA fala na data do **registro de exportação** no Siscomex; desde julho de 2018 o RE e a DE deram lugar à **DU-E**, e o PDF entende que vale o registro da DU-E. A alíquota é a da data do registro, mesmo que outra vigore na saída (p. 145-146). ⚠️ "Na data da saída" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> para efeito de cálculo (Despachante 2012, p. 147).
-- **Base de cálculo** (art. 214): <mark>preço normal</mark> que a mercadoria ou sua similar alcançaria, ao tempo da exportação, em venda em livre concorrência no mercado internacional; o preço à vista **FOB** ou posto na fronteira é indicativo. Preço de difícil apuração ou com oscilações bruscas → a CAMEX fixa critérios ou **pauta de valor mínimo**. O preço não pode ser inferior ao custo de aquisição ou produção, mais tributos e **margem de 15%** (§ 2º), para evitar subfaturamento. ⚠️ O **valor aduaneiro** é base só do II, não do IE (p. 146).
+- **Base de cálculo** (art. 214): <mark>preço normal</mark> que a mercadoria ou sua similar alcançaria, ao tempo da exportação, em venda em livre concorrência no mercado internacional; <mark class="prova" style="background:rgba(0,170,170,0.28)">o preço à vista **FOB** ou posto na fronteira é indicativo</mark>. Preço de difícil apuração ou com oscilações bruscas → a CAMEX fixa critérios ou **pauta de valor mínimo**. O preço não pode ser inferior ao custo de aquisição ou produção, mais tributos e **margem de 15%** (§ 2º), para evitar subfaturamento. ⚠️ O **valor aduaneiro** é base só do II, não do IE (p. 146).
 - **Pagamento:** na forma e prazo do Ministro da Fazenda, que pode exigi-lo antes da saída; hoje, **15 dias** do registro da DU-E. A CAMEX pode dispensar a cobrança conforme o **destino** (p. 147).
 - **Sujeitos:** ativo, a União (CF, art. 153, II); contribuinte, o **exportador**, <mark>qualquer pessoa que promova a saída</mark> (art. 217) (p. 147).
 
@@ -2343,7 +2343,7 @@ cssclasses:
 > - [[#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]]: os recintos de zona primária e secundária dos prazos.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q70 (gab. A · oficial)
-> **Trecho usado:** "Art. 543. Toda mercadoria procedente do exterior, importada a título definitivo ou não, sujeita ou não ao pagamento do II…"
+> **Trecho usado:** "Toda mercadoria procedente do exterior, importada a título definitivo ou não, sujeita ou não ao pagamento do imposto de importação, deverá ser submetida a despacho de importação"
 > **Como cobrou:** literalidade — princípio da universalidade do despacho aduaneiro de importação (RA art. 543)
 > **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q70]]
 
@@ -5145,7 +5145,7 @@ cssclasses:
 > - [[#Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)]]: a modalidade de passagem que leva a mercadoria do depósito franco ao país vizinho.
 
 ### REPORTO (RA, arts. 471 a 475; Lei 11.033/2004, arts. 13 a 16)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária (**REPORTO**): permite a <mark style="background:#fff88f">suspensão do II, IPI, PIS/PASEP-Importação e COFINS-Importação</mark> (e, no mercado interno, IPI, PIS e COFINS) na importação ou aquisição direta de máquinas, equipamentos, peças de reposição e outros bens destinados ao **ativo imobilizado** do beneficiário (Lei 11.033/2004, art. 14; RA, art. 471).
 
@@ -5175,6 +5175,11 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 
 > [!info]- Ponte
 > [[P2 - Legislação Aduaneira#Subfaturamento, mercadoria clandestina consumida, RTU e REPORTO (RA, arts. 703 a 705)]] (multa de 50% do art. 705) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q67]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q67 (gab. C · oficial)
+> **Trecho usado:** "empresa autorizada a explorar instalação portuária de uso privativo misto ou exclusivo (inclusive *offshore*)"
+> **Como cobrou:** rol/lista fechada — a certa repete o beneficiário do art. 15; as erradas incluem o transporte aéreo, excluem o ferroviário, trocam suspensão por "isenção total" e a multa de 50% por 100%
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q67]]
 
 
 ## Regimes aduaneiros aplicados em áreas especiais
@@ -6209,7 +6214,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 - **Responsabilidade objetiva:** <mark>salvo disposição expressa em contrário</mark>, independe da intenção do agente e da efetividade, natureza e extensão dos efeitos (par. ún.). Exceção do PDF: o perdimento do art. 689, XI, exige **artifício doloso** (p. 34).
 - **Legalidade e irretroatividade**, com a retroatividade benigna do CTN, art. 106, II (p. 23).
 - **Quem responde (art. 674):** quem concorre ou se beneficia; dono e consignatário do veículo; comandante ou condutor, se o veículo vem sem consignatário no destino; quem promove o despacho; **importador e adquirente** na conta e ordem; **importador e encomendante** predeterminado. Presume-se **conta e ordem** quando a operação usa **recursos do terceiro** (par. ún.).
-- **Cinco penalidades (art. 675)**, separadas ou cumulativas: perdimento do **veículo**, da **mercadoria**, de **moeda**, **multa** e **sanção administrativa**.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Cinco penalidades (art. 675)**, separadas ou cumulativas: perdimento do **veículo**, da **mercadoria**, de **moeda**, **multa** e **sanção administrativa**</mark>.
 - **Quem aplica:** o AFRFB **propõe** (art. 676); a **autoridade julgadora** escolhe a pena e fixa a quantidade dentro dos limites (art. 677). Multa em faixa → **mínimo**, salvo artifício doloso ou agravante (art. 678).
 - **Concurso:** duas infrações da mesma pessoa no mesmo processo → penas **cumulativas** (art. 679); várias pessoas → cada uma pela sua (art. 680).
 - **Sem penalidade:** quem segue interpretação de decisão administrativa em processo em que foi parte, ou de ato da RFB (art. 681); sem multa de ofício no lançamento para prevenir decadência com exigibilidade suspensa por liminar, se a suspensão veio antes do procedimento (art. 682).
@@ -6296,7 +6301,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > - [[P2 - Direito Tributário#Sucessão empresarial, denúncia espontânea e responsabilidade do sócio]]: o CTN, art. 138.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q68 (gab. E · oficial)
-> **Trecho usado:** "Art. 675. As infrações estão sujeitas às seguintes penalidades: I - perdimento do veículo; II - mercadoria; III - moeda; IV - multa; V - sanção adm."
+> **Trecho usado:** "Cinco penalidades (art. 675), separadas ou cumulativas: perdimento do veículo, da mercadoria, de moeda, multa e sanção administrativa"
 > **Como cobrou:** rol/lista fechada — literalidade das 5 penalidades aduaneiras do art. 675 do RA
 > **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q68]]
 

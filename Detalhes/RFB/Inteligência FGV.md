@@ -379,6 +379,8 @@ O que isso diz para o treino:
 
 Os percentuais de tema vêm de cada PDF e não somam 100%. No quadro geral do PDF 1 (p. 3), que agrupa de outro jeito, o Crédito Tributário tem 23,47%, a Obrigação 13,78% e as Limitações 10,20%. Crimes tributários quase não aparecem: 1 questão em 7 anos (PDF 16, p. 3). A amostra da Reforma (65 questões, 2023 a 2026) mistura bancas e não mede a FGV.
 
+97. **Na ATRFB 2023, a distratora da FGV costuma ser a regra vizinha, literal e verdadeira em outro lugar (1 prova, 140 questões; padrão não confirmado).** Uma divulgação obrigatória do item 74 do CPC 27 contra quatro só encorajadas do item 79 (Gerais Q41); suspensão trocada por "isenção total" e multa de 50% por 100% no REPORTO (Específicos Q67); imunidade de impostos no lugar da imunidade de contribuições (Específicos Q27); teto da reversão do impairment e nome da conta na DRE (Gerais Q37). Recursos mudaram 6 das 140: três gabaritos alterados (Gerais Q6, Q35 e Q37) e três anuladas (Gerais Q61; Específicos Q62 e Q69). Provas: [[FGV 2023 - RFB - Analista-Tributário (Gerais)]] e [[FGV 2023 - RFB - Analista-Tributário (Específicos)]].
+
 ## 5. Discursivas (tarde)
 
 Duas questões em itens curtos, cada item pedindo "Justifique":

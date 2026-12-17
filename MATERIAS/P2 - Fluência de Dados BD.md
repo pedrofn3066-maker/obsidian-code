@@ -384,7 +384,7 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 - `CREATE VIEW nome AS SELECT ...`; `CREATE OR REPLACE VIEW` cria ou substitui sem apagar antes, mantendo nome e permissões; `DROP VIEW` remove a definição e <mark>não afeta os dados</mark> das tabelas (p. 204–206). Manipular views é DDL; alguns chamam de VDL (*View Definition Language*) (p. 206).
 - `CREATE DATABASE` e `DROP DATABASE` também são DDL; o DROP remove o banco com todos os objetos, e os dois exigem permissão administrativa (p. 200–201).
 
-**Triggers** *(Estratégia RFB · SQL, p. 207–211)*: rotina executada **automaticamente** quando ocorre um evento numa tabela ou visão. É mais comum em DML (INSERT, UPDATE, DELETE), mas, segundo o PDF, <mark>também pode disparar em DDL</mark> (CREATE, ALTER) (p. 208).
+**Triggers** *(Estratégia RFB · SQL, p. 207–211)*: <mark class="prova" style="background:rgba(0,170,170,0.28)">rotina executada **automaticamente** quando ocorre um evento numa tabela ou visão</mark>. É mais comum em DML (INSERT, UPDATE, DELETE), mas, segundo o PDF, <mark>também pode disparar em DDL</mark> (CREATE, ALTER) (p. 208).
 
 | Quando | Uso indicado pelo PDF |
 | --- | --- |
@@ -433,7 +433,7 @@ Usos: <mark>auditar mudanças</mark> (quem alterou e quando), atualizar outras t
 > - FGV, TJ-SE 2023 → para melhorar as consultas: índices adequados nas colunas de filtro e de junção (gab. D) (p. 120).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q67 (gab. C · oficial)
-> **Trecho usado:** "Triggers: rotina executada automaticamente… Usos: auditar mudanças"
+> **Trecho usado:** "rotina executada automaticamente quando ocorre um evento numa tabela ou visão … auditar mudanças (quem alterou e quando)"
 > **Como cobrou:** conceito — auditoria automática em INSERT/UPDATE/DELETE independente da aplicação = Triggers
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q67]]
 
@@ -1307,6 +1307,16 @@ O **Apache Spark** é um motor distribuído baseado na abstração de **RDDs** (
 > **Como cobrou:** conceito — a certa é «(B) os dados estruturados possuem esquema rígido e organização tabular; os semiestruturados possuem metadados e organização hierárquica…»
 > **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q33]]
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q63 (gab. A · oficial)
+> **Trecho usado:** "Primariamente em memória (RAM), com *spill* para disco se necessário"
+> **Como cobrou:** conceito — Apache Spark (memória / RDDs, mais rápido) × Hadoop (disco / MapReduce)
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q63]]
+
+> [!tip]- Lupa de prova: Spark (memória/RDDs) × Hadoop (disco/MapReduce)
+> **O padrão:** Spark × Hadoop caiu em 2 provas (SEFAZ-MT 2026 Q15 e ATRFB 2023 Q63). As outras provas de Big Data cobraram outros pontos.
+> **A armadilha:** Inverter qual é mais rápido ou afirmar que ambos usam as mesmas técnicas de processamento.
+> **Como resolver:** Hadoop/MapReduce grava intermediários em disco (maior latência); Spark processa em memória com RDDs (mais rápido).
+
 <mark style="background:#fff88f">Distinguir de conceitos vizinhos que a banca gosta de confundir:</mark>
 
 - **Big Data ≠ BI.** BI trabalha dados estruturados e predefinidos, com foco em análise descritiva de eventos passados (KPIs). Big Data lida com volume e variedade que superam a capacidade dos sistemas convencionais.
@@ -1549,16 +1559,6 @@ O Google Cloud não tem seção no PDF; os serviços dele aparecem só na quest�
 > **Como cobrou:** exceção — quatro trios eram serviços de Big Data (armazenamento, processamento, análise, streaming); a certa é "(E) Aplicações: AWS Elastic Beanstalk, Azure App Service e Google App Engine".
 > **Lastro:** Estratégia RFB · Plataformas de nuvem para Big Data, p. 39–41 e 48 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q74]]
 
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q63 (gab. A · oficial)
-> **Trecho usado:** "Hadoop | MapReduce… a desvantagem é a latência"
-> **Como cobrou:** conceito — Apache Spark (memória / RDDs, mais rápido) × Hadoop (disco / MapReduce)
-> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q63]]
-
-> [!tip]- Lupa de prova: Spark (memória/RDDs) × Hadoop (disco/MapReduce)
-> **O padrão:** Cobrado em 4 provas (incluindo ATRFB 2023 Q63): comparação de arquitetura e desempenho entre Spark e Hadoop.
-> **A armadilha:** Inverter qual é mais rápido ou afirmar que ambos usam as mesmas técnicas de processamento.
-> **Como resolver:** Hadoop/MapReduce grava intermediários em disco (maior latência); Spark processa em memória com RDDs (mais rápido).
-
 ## - Business Intelligence e Analytics
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
@@ -1588,6 +1588,16 @@ Via ferramentas como **OLAP**, transforma dados em relatórios, dashboards e an�
 | Diagnóstica | Por que isso aconteceu? | Causas e correlações | Análise do motivo de queda nas vendas |
 | Preditiva | O que pode acontecer? | Previsão de eventos futuros | Estimar o lucro do próximo trimestre |
 | Prescritiva | O que devemos fazer? | Recomendações e ações | Planejar estratégias para aumentar vendas |
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q59 (gab. B · oficial)
+> **Trecho usado:** "Prescritiva | O que devemos fazer? | Recomendações e ações"
+> **Como cobrou:** conceito — análise prescritiva recomenda melhor solução/plano de ação com modelos matemáticos e estatísticos
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q59]]
+
+> [!tip]- Lupa de prova: Quatro tipos de análise — prescritiva
+> **O padrão:** ATRFB 2023 Q59, definição de análise prescritiva; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). Guarulhos 2026 Q28 cobrou BI e Analytics em verdadeiro ou falso.
+> **A armadilha:** Confundir diagnóstica ('causas subjacentes', C) ou preditiva ('o que vai acontecer') com prescritiva ('o que fazer').
+> **Como resolver:** Descritiva = o que houve; Diagnóstica = por que houve; Preditiva = o que virá; Prescritiva = **recomendar a melhor ação/solução**.
 
 O Gartner define Data and Analytics (D&A) como a forma como as organizações gerenciam e analisam dados para melhorar a tomada de decisão, otimizar processos e identificar novos desafios e oportunidades de negócio. Ferramentas como Qlik e Alteryx transformam dados brutos em informação estratégica para essa tomada de decisão.
 
@@ -1631,16 +1641,6 @@ O PDF reúne várias definições de BI com as mesmas palavras-chave: **processo
 > - FGV, DATAPREV 2024 → vantagem do dashboard interativo: visualizar e interpretar grandes volumes em tempo real (gab. A) (p. 156).
 > - FGV, TRF-1 2024 → painéis com métricas, indicadores e séries temporais = dashboard (gab. B) (p. 148).
 > - FGV, TRT-13 2022 → 1 BI, 2 DW (repositório central), 3 OLAP (interface, não armazenamento) (gab. E) (p. 169).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q59 (gab. B · oficial)
-> **Trecho usado:** "Prescritiva | O que devemos fazer? | Recomendações e ações"
-> **Como cobrou:** conceito — análise prescritiva recomenda melhor solução/plano de ação com modelos matemáticos e estatísticos
-> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q59]]
-
-> [!tip]- Lupa de prova: Quatro tipos de análise — prescritiva
-> **O padrão:** Cobrado em 2 provas (Guarulhos e ATRFB 2023 Q59): definir análise prescritiva frente a descritiva, diagnóstica e preditiva.
-> **A armadilha:** Confundir diagnóstica ('causas subjacentes', C) ou preditiva ('o que vai acontecer') com prescritiva ('o que fazer').
-> **Como resolver:** Descritiva = o que houve; Diagnóstica = por que houve; Preditiva = o que virá; Prescritiva = **recomendar a melhor ação/solução**.
 
 ## - Definições e Funções de Data Warehouse e Data Mart
 - [ ] status [dom:: 2] [peso:: 3]
@@ -2153,12 +2153,12 @@ O AND e o OR são simétricos: `NULL AND TRUE` dá o mesmo que `TRUE AND NULL` (
 > - [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]]: a mesma tabela-verdade do AND e do OR, aqui com um terceiro valor.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q69 (gab. A · oficial)
-> **Trecho usado:** "NULL = NULL não é verdadeiro… dá UNKNOWN. Para testar nulo, só IS NULL"
+> **Trecho usado:** "`NULL = NULL` não é verdadeiro … dá um terceiro valor, UNKNOWN. Para testar nulo, só `IS NULL` / `IS NOT NULL`"
 > **Como cobrou:** conceito — WHERE com `= NULL` avalia para UNKNOWN e retorna 0 linhas
 > **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q69]]
 
 > [!tip]- Lupa de prova: Comparação com `= NULL` em SQL sempre retorna 0 linhas
-> **O padrão:** Cobrado em 2 provas FGV (AFRFB 2023 Q80 e ATRFB 2023 Q69, `dom:: 0`): lógica de três valores (`TRUE`, `FALSE`, `UNKNOWN`).
+> **O padrão:** a lógica de três valores (`TRUE`, `FALSE`, `UNKNOWN`) caiu nas duas provas da RFB de 2023 (AFRFB Q80 e ATRFB Q69).
 > **A armadilha:** Achar que `NULL = NULL` dá `TRUE` quando a coluna realmente contém `NULL`.
 > **Como resolver:** `= NULL` e `!= NULL` sempre avaliam para `UNKNOWN`, que o `WHERE` descarta; para testar nulo, só `IS NULL` / `IS NOT NULL`.
 
@@ -2175,7 +2175,7 @@ O AND e o OR são simétricos: `NULL AND TRUE` dá o mesmo que `TRUE AND NULL` (
 | Quantas vezes roda | uma: primeiro a interna, depois a externa | <mark>uma vez para cada linha candidata da externa</mark> |
 | Exemplo do PDF | `IN (SELECT CAPITAL FROM CAPITAIS)` | `EXISTS (SELECT 1 FROM PEDIDOS P WHERE P.ID_CLIENTE = C.ID_CLIENTE)` |
 
-**EXISTS / NOT EXISTS** *(p. 146–148)*: devolve TRUE se a subconsulta retorna **pelo menos uma linha** e FALSE se não retorna nenhuma. O conteúdo não importa (por isso `SELECT 1` ou `SELECT *` lá dentro). Para assim que acha a primeira linha; segundo o PDF, é mais eficiente que o IN quando a subconsulta devolve muitos registros. O PDF chama a correlacionada de "o assunto mais difícil de SQL" (p. 152).
+**EXISTS / NOT EXISTS** *(p. 146–148)*: <mark class="prova" style="background:rgba(0,170,170,0.28)">devolve TRUE se a subconsulta retorna **pelo menos uma linha** e FALSE se não retorna nenhuma</mark>. O conteúdo não importa (por isso `SELECT 1` ou `SELECT *` lá dentro). Para assim que acha a primeira linha; segundo o PDF, é mais eficiente que o IN quando a subconsulta devolve muitos registros. O PDF chama a correlacionada de "o assunto mais difícil de SQL" (p. 152).
 
 **Anti-junção: linhas de R1 sem par em R2** *(questões FGV do PDF, p. 310–314 e 357–359)*:
 
@@ -2233,12 +2233,12 @@ O AND e o OR são simétricos: `NULL AND TRUE` dá o mesmo que `TRUE AND NULL` (
 > - [[P2 - Fluência de Dados BD#- Álgebra Relacional]]: a divisão relacional é o "para todos" da álgebra.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q70 (gab. D · oficial)
-> **Trecho usado:** "Correlacionada: uma vez para cada linha candidata / EXISTS devolve TRUE"
+> **Trecho usado:** "EXISTS / NOT EXISTS … devolve TRUE se a subconsulta retorna pelo menos uma linha e FALSE se não retorna nenhuma"
 > **Como cobrou:** cálculo — DELETE com EXISTS (igualdade: 6; concatenação A+B > r1: 5, pois 'EdsonMaria' é a menor) e IN (6)
 > **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q70]]
 
 > [!tip]- Lupa de prova: DELETE com EXISTS correlacionado e ordem lexicográfica
-> **O padrão:** Cobrado em 2 provas FGV (AFRFB 2023 Q77 e ATRFB 2023 Q70, `dom:: 0`): rastrear quantas linhas são apagadas em cada subconsulta.
+> **O padrão:** ATRFB 2023 Q70, quantas linhas o DELETE apaga com subconsulta correlacionada; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A AFRFB 2023 Q77 cobrou a divisão relacional com NOT EXISTS duplo.
 > **A armadilha:** Esquecer que `EXISTS` sem filtro de desigualdade casa a linha consigo mesma (apaga tudo) ou errar qual string concatenada é a menor em ordem alfabética.
 > **Como resolver:** Avalie a subconsulta linha a linha: em `>` estrito, exatamente o menor valor do conjunto (`'EdsonMaria'`) não tem antecessor e sobrevive.
 
@@ -2675,12 +2675,12 @@ Isso significa que não oferecem consultas complexas. Essas consultas simples n�
 > - FGV, INPE 2024 → relação certa entre SGBD e tipo: Neo4j, grafos; erradas: Cassandra de documentos, HBase chave-valor, MongoDB colunar, Redis de documentos (gab. D) (p. 97–98).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q68 (gab. B · oficial)
-> **Trecho usado:** "Chave-valor | pares chave → valor, como tabela hash | acesso muito rápido"
+> **Trecho usado:** "pares chave → valor, como uma tabela hash … acesso muito rápido pela chave exata: cache, sessão, carrinho"
 > **Como cobrou:** conceito — NoSQL Key-Value privilegia velocidade, alta vazão de leitura/escrita e ausência de esquema
 > **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q68]]
 
 > [!tip]- Lupa de prova: NoSQL Key-Value — velocidade sem esquema (padrão de 1 prova)
-> **O padrão:** Cobrado na ATRFB 2023 Q68 (com erro anterior em `ERRO Fluência de Dados BD`): identificar o modelo NoSQL pelo caso de uso.
+> **O padrão:** ATRFB 2023 Q68, modelo NoSQL pelo caso de uso; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado).
 > **A armadilha:** Confundir Key-Value (acesso ultrarrápido pela chave sem esquema) com Document (JSON consultável por campos) ou Wide-Column.
 > **Como resolver:** Velocidade máxima + alta vazão leitura/escrita + sem esquema prévio = **Key-Value** (chave-valor).
 
@@ -2763,7 +2763,7 @@ Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia 
 
 *(p. 53–70, 114 e 122)*
 
-- **Índice começa em 0**; o negativo conta do fim (`S[-1]` é o último). **Fatiamento** `S[início:fim:passo]`: `S[::-1]` devolve a sequência invertida (p. 53–62; questão TCU 2022, p. 120).
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Índice começa em 0**; o negativo conta do fim</mark> (`S[-1]` é o último). **Fatiamento** `S[início:fim:passo]`: `S[::-1]` devolve a sequência invertida (p. 53–62; questão TCU 2022, p. 120).
 - **Matriz** em Python é lista de listas: `[[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]` é bidimensional, 3 × 4 = 12 elementos (p. 119).
 - `len()` dá o tamanho (p. 63).
 
@@ -2779,7 +2779,7 @@ Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia 
 > - FGV, SEDUC-SP 2024 → `mat = [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]` é matriz bidimensional de 12 elementos (gab. D) (p. 119).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q65 (gab. C · oficial)
-> **Trecho usado:** "Índice começa em 0 / Fatiamento S[início:fim:passo] / range(início, fim) fim fora"
+> **Trecho usado:** "Índice começa em 0; o negativo conta do fim … Fatiamento `S[início:fim:passo]`"
 > **Como cobrou:** cálculo — range(10, 1, -2) = [10, 8, 6, 4, 2]; L[2:4] = [6, 4]
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q65]]
 
@@ -2788,7 +2788,7 @@ Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia 
 
 - **Função:** `def nome(argumentos):` e bloco indentado; `return` devolve o valor (p. 111).
 - **`lambda`:** função **anônima** de uma linha, sem `def` e sem `return` (o retorno é implícito): `s = lambda x, y: x + y`; aplicada direto, `(lambda x: x + 1)(5)` dá 6 *(Estratégia RFB · Python, p. 37–38)*.
-- **Decisão:** `if` / `elif` / `else`. **Repetição:** `while condição:` e `for variável in coleção:`, com `range(início, fim)` (o fim fica de fora) (p. 60 e 115–116).
+- **Decisão:** `if` / `elif` / `else`. **Repetição:** `while condição:` e `for variável in coleção:`, <mark class="prova" style="background:rgba(0,170,170,0.28)">com `range(início, fim)` (o fim fica de fora)</mark> (p. 60 e 115–116).
 - **`break`** encerra o laço; **`continue`** interrompe só a iteração atual e volta ao teste (p. 116).
 - **Exceções:** `try:` / `except ZeroDivisionError:` captura a divisão por zero (p. 35).
 - **Gerador:** a função com `yield` devolve uma série de valores, um por vez, a cada pedido do `for` (questão TCU 2022, p. 120).
@@ -2811,7 +2811,7 @@ Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia 
 > - FGV, TCU 2022 → `xpto(S)` faz `yield` dos elementos de índice par; chamado com `S[::-1]` (lista invertida 6, 5, 4, 3, 2, 1) imprime 6, 4, 2 (gab. C) (p. 120).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q65 (gab. C · oficial)
-> **Trecho usado:** "Índice começa em 0 / Fatiamento S[início:fim:passo] / range(início, fim) fim fora"
+> **Trecho usado:** "com `range(início, fim)` (o fim fica de fora)"
 > **Como cobrou:** cálculo — range(10, 1, -2) = [10, 8, 6, 4, 2]; L[2:4] = [6, 4]
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q65]]
 
@@ -2821,7 +2821,7 @@ Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia 
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q66]]
 
 > [!tip]- Lupa de prova: Rastreamento de Python na FGV — range, slice e while
-> **O padrão:** Cobrado em 2 provas FGV (AFRFB 2023 Q78 e ATRFB 2023 Q65/Q66, `dom:: 0`): simulação manual passo a passo de código curto.
+> **O padrão:** simular código curto passo a passo caiu nas duas provas da RFB de 2023: iterador com `__next__` (AFRFB Q78) e `range`, fatiamento e `while` (ATRFB Q65 e Q66).
 > **A armadilha:** Incluir o limite superior em `range(início, fim, passo)` ou em `L[início:fim]`, ou começar a indexação em 1.
 > **Como resolver:** Em Python, índice começa em `0` e o `fim` fica sempre de fora tanto no `range()` quanto no fatiamento `[i:j]`.
 
@@ -2931,7 +2931,7 @@ O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos 
 - **`while (condição) { }`:** repete enquanto a condição for verdadeira e <mark>pode não executar nenhuma vez</mark> (p. 158).
 - **`repeat { }`:** executa ao menos uma vez e só para com `break`; sem ele, laço infinito (p. 156–157).
 - **`break`** encerra o laço; **`next`** pula para a próxima iteração (p. 155–157).
-- **Recursão:** a função chama a si mesma com um argumento menor até a condição de parada.
+- **Recursão:** <mark class="prova" style="background:rgba(0,170,170,0.28)">a função chama a si mesma com um argumento menor até a condição de parada</mark>.
 
 > [!tip]- Lupa: em que ordem a recursão imprime
 > **A ideia em uma frase:** se o `print` vem **depois** da chamada recursiva, nada sai na descida; tudo sai na volta, do caso mais simples para o mais complexo.
@@ -2943,7 +2943,7 @@ O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos 
 > - FGV, SMPOG Belo Horizonte 2023 → `xpto(k)` soma `k` ao retorno de `xpto(k - 2)` e imprime; `xpto(7)` exibe 1 4 9 16 (gab. B) (p. 190–191).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q64 (gab. D · oficial)
-> **Trecho usado:** "Função: o return é opcional / Recursão: chama a si mesma até condição de parada"
+> **Trecho usado:** "o `return` é opcional … a função chama a si mesma com um argumento menor até a condição de parada"
 > **Como cobrou:** cálculo — R recursivo com retorno implícito de print(temp) na subida da pilha: 0, 3, 9, 18, 30, 45
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q64]]
 
