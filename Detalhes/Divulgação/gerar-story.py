@@ -2,6 +2,7 @@
 Uso: python3 gerar-story.py                                  stories, capas e segunda foto do feed (1080x1350)
      python3 gerar-story.py "Questão que errei" "18 de dezembro"   só a capa, nas duas cores
      python3 gerar-story.py --hoje [AAAA-MM-DD]                    "O que estudei hoje": lê Questoes/Diario e Erradas/Banco do dia
+     python3 gerar-story.py --painel [AAAA-MM-DD]                  post no visual do painel Hoje (feed e story): lê Questoes/Diario e o log da /aula
 (precisa do Chrome e do Pillow). Cores em PAL; textos no fim do laço."""
 import datetime,html,os,re,subprocess,sys,tempfile,pathlib
 from PIL import Image
@@ -117,6 +118,80 @@ def hoje(dia):
 <div class="plano">{corpo}</div><p class="fim">diário de estudos</p></html>'''
         f=f'Story - O que estudei hoje ({n})'; (d/(f+'.html')).write_text(h); shot(f+'.html',f+'.png',1080,1920); feed(h,f'Feed 2 - O que estudei hoje ({n})')
     print(dia,f'{ac}/{tot}',len(mat),'matérias',tempo,'min',erros)
+PAINEL={'claro':dict(fundo='#FAF8F5',card='#FFFFFF',cab='#E8EEF2',col='#EEF4F7',linha='#DCE3E8',texto='#1B1F24',mudo='#5E6670',h1='#1F4E9A',h2='#D2541A',link='#0F5E6E',azul='#E2EEF2'),
+'escuro':dict(fundo='#1E1F22',card='#25272B',cab='#2D3238',col='#282C31',linha='#3A3F46',texto='#E6E6E6',mudo='#A0A7B0',h1='#7FA8F0',h2='#F08A55',link='#6FC3D3',azul='#24383F')}
+CSSP='''*{box-sizing:border-box;margin:0}
+body{width:1080px;height:var(--h);overflow:hidden;background:var(--fundo);color:var(--texto);font-family:Inter,"SF Pro Text","Helvetica Neue",sans-serif;padding:var(--pad) 64px 0}
+h1{font-size:62px;font-weight:700;color:var(--h1);padding-bottom:14px;border-bottom:3px solid var(--h1)}
+.dt{font-size:28px;color:var(--mudo);margin-top:20px}
+h2{font-size:42px;font-weight:700;color:var(--h2);padding-bottom:10px;border-bottom:2px solid var(--h2);margin:var(--gap) 0 26px}
+table{width:100%;border-collapse:separate;border-spacing:0;border:2px solid var(--linha);border-radius:14px;overflow:hidden;background:var(--card)}
+th{background:var(--cab);font-size:21px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;text-align:left;padding:18px 22px;border-bottom:3px solid var(--link)}
+td{font-size:28px;padding:20px 22px;border-bottom:2px solid var(--linha);vertical-align:middle}
+tr:last-child td{border-bottom:0}.big td{font-size:40px;font-weight:600}
+td.m{color:var(--link);font-weight:600;background:var(--col);width:300px}td.n,th.n{text-align:center;width:90px}
+.p{display:inline-block;background:var(--azul);color:var(--link);font-weight:600;border-radius:10px;padding:3px 12px;font-size:26px}.big .p{font-size:36px}
+ul{padding-left:26px}li{font-size:25px;line-height:1.45}
+.mais{font-size:26px;color:var(--mudo);margin-top:18px}
+.f{position:absolute;bottom:var(--bot);left:0;right:0;text-align:center;font-size:23px;letter-spacing:.08em;color:var(--mudo)}'''
+SIGLAS={'II':'Imposto de Importação','IE':'Imposto de Exportação','IR':'Imposto de Renda','ITR':'ITR','IOF':'IOF','IPI':'IPI'}
+def curto(h):
+    """Nome curto de assunto a partir do heading: sem marcador, numeração, parênteses e o detalhe depois dos dois-pontos."""
+    h=re.sub(r'\([^)]*\)','',re.sub(r'^(- |\d+\.\s*)','',h.strip())).strip(' ;.,')
+    if ':' in h:
+        a,b=h.split(':',1); a=a.strip(); h=SIGLAS.get(a,a) if len(a)>=4 or a in SIGLAS else a+': '+b.split(',')[0].split(';')[0].strip()
+    if h.isupper() and ' ' in h: h=h.capitalize()
+    h=h[:1].upper()+h[1:]
+    return h if len(h)<=34 else h[:34].rsplit(' ',1)[0].rstrip(' ,;e')+'…'
+def painel(dia):
+    """Post no visual do painel Hoje: total do dia (questões, acerto, assuntos, tempo) e as 4 matérias com mais questões."""
+    cofre=d.parent.parent; mat={}; assuntos=set(); tempo=0; sem_tempo=False
+    campo=lambda t,k:(m.group(1).strip().strip('"') if (m:=re.search(rf'^{k}:[ \t]*(.*)$',t,re.M)) else '')
+    for a in sorted((cofre/'Questoes/Diario').glob(f'{dia}*.md')):
+        x=a.read_text(); fm=x.split('---')[1] if x.startswith('---') else x
+        m=campo(fm,'materia'); m='Fluência de Dados' if m.startswith('Fluência') else NOMES.get(m,m)
+        v=mat.setdefault(m,dict(q=0,ac=0,ls=[])); v['q']+=int(campo(fm,'total') or 0); v['ac']+=int(campo(fm,'acertos') or 0)
+        ls=re.findall(r'^  - "?(.*?)"?$',fm.split('assuntos:',1)[1].split('\n',1)[1] if 'assuntos:' in fm else '',re.M)
+        ls=[l for l in ls if l]; assuntos|=set(ls); v['ls']+=ls
+        if campo(fm,'tempo_min'): tempo+=int(campo(fm,'tempo_min'))
+        else: sem_tempo=True
+    if not mat: sys.exit(f'Nada no Diario em {dia}.')
+    cont={}  # questões por heading no log da /aula, para escolher os 2 assuntos de cada matéria
+    log=cofre/'Questoes/Aula'/f'{dia}.md'
+    if log.exists():
+        for nota,h in re.findall(r'^\|[^|]*\|\s*\[\[P\d - ([^#\]]+)#([^\]|]+)',log.read_text(),re.M):
+            k=NOMES.get(nota.strip(),nota.strip()); cont.setdefault(k,{}); cont[k][h]=cont[k].get(h,0)+1
+    tot=sum(v['q'] for v in mat.values()); ac=sum(v['ac'] for v in mat.values())
+    top=sorted(mat.items(),key=lambda e:(-e[1]['q'],e[0]))[:4]; resto=len(mat)-len(top)
+    pc=lambda a,b:f'{100*a/b:.1f}'.replace('.',',').replace(',0','')+'%' if b else '—'
+    linhas=''
+    for m,v in top:
+        hs=sorted(cont.get(m,{}).items(),key=lambda e:-e[1]); nomes=[]
+        for h in [h for h,_ in hs]+v['ls']:
+            c=curto(h)
+            if c and c not in nomes: nomes.append(c)
+            if len(nomes)==2: break
+        linhas+=f'<tr><td class="m">{html.escape(m)}</td><td><ul>'+''.join(f'<li>{html.escape(x)}</li>' for x in nomes)+f'</ul></td><td class="n">{v["q"]}</td><td class="n"><span class="p">{round(100*v["ac"]/v["q"]) if v["q"] else 0}%</span></td></tr>'
+    horas=(f'{tempo//60}h{tempo%60:02d}' if tempo>=60 else f'{tempo} min') if tempo else '—'
+    dt=datetime.date.fromisoformat(dia)
+    sem=['Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira','Sábado','Domingo'][dt.weekday()]
+    mes='janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()[dt.month-1]
+    corpo=(f'<h1>Hoje</h1><p class="dt">{sem}, {dt.day} de {mes}</p><h2>Total do dia</h2>'
+        '<table class="big"><tr><th>Questões</th><th>Acerto</th><th>Assuntos</th><th>Tempo</th></tr>'
+        f'<tr><td>{tot}</td><td><span class="p">{pc(ac,tot)}</span></td><td>{len(assuntos)}</td><td>{horas}</td></tr></table>'
+        f'<h2>Onde mais treinei</h2><table><tr><th>Matéria</th><th>Assuntos</th><th class="n">Q</th><th class="n">%</th></tr>{linhas}</table>'
+        +(f'<p class="mais">e mais {resto} {"matéria" if resto==1 else "matérias"} em doses curtas</p>' if resto>0 else '')
+        +'<p class="f">nexus · diário de estudos</p>')
+    for fmt,(h,pad,gap,bot) in {'Feed':(1350,60,42,36),'Story':(1920,220,64,180)}.items():
+        for n,c in PAINEL.items():
+            v=';'.join(f'--{k}:{x}' for k,x in c.items())+f';--h:{h}px;--pad:{pad}px;--gap:{gap}px;--bot:{bot}px'
+            f=f'{fmt} - Painel {dt:%d-%m} ({n})'
+            (d/(f+'.html')).write_text(f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{f}</title><style>:root{{{v}}}{CSSP}</style><body>{corpo}</body></html>')
+            shot(f+'.html',f+'.png',1080,h)
+    print(dia,f'{ac}/{tot}',len(mat),'matérias',len(assuntos),'assuntos',tempo,'min'+(' (há caderno sem tempo_min)' if sem_tempo else ''))
+    for m,v in top: print(' ',m,v['q'])
+if sys.argv[1:2]==['--painel']:
+    painel(sys.argv[2] if len(sys.argv)>2 else datetime.date.today().isoformat()); sys.exit()
 if sys.argv[1:2]==['--hoje']:
     hoje(sys.argv[2] if len(sys.argv)>2 else datetime.date.today().isoformat()); sys.exit()
 if len(sys.argv)>1:
