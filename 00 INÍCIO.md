@@ -2,14 +2,12 @@
 tipo: painel
 cssclasses:
   - inicio
-atualizado: 2026-11-14
+atualizado: 2026-12-17
 ---
 
 # 00 INÍCIO
 
-Foco: **RFB (FGV)**, edital pendente; painel em [[RFB]]. Os slots abaixo vêm da grade RFB (desde 05/12/2026). Sentar, abrir esta nota e seguir a ordem. Nada além do que está aqui precisa ser aberto durante o estudo.
-
-<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://open?vault=nexus&amp;file=Revisar%20hoje">🔁 Revisar hoje</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a> <a class="botao" href="https://claude.ai/artifact/6Gf6nFPVSjm5NCjZu71nfA">📈 Progresso: leitura e tempo</a></div>
+<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://open?vault=nexus&amp;file=Revisar%20hoje">🔁 Revisar hoje</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=leitura01">📖 Leitura do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a> <a class="botao" href="https://claude.ai/artifact/6Gf6nFPVSjm5NCjZu71nfA">📈 Progresso</a></div>
 
 ```dataviewjs
 // Cards do topo (06/11/2026): lê Questoes/Diario e a linha "Hoje" do Painel/Fila de revisão por tópico.
@@ -58,7 +56,6 @@ const el = (html) => { const d = dv.el("div", ""); d.innerHTML = html; return d;
 
 const filaHoje = gerado.startsWith(hojeD.toFormat("dd/MM/yyyy"));
 if (!filaHoje) el(`<div class="nx-alerta"><div><b>Fila de revisão desatualizada</b><small>Gerada em ${gerado || "?"}. Os números de revisão abaixo são dessa data.</small></div><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar</a></div>`);
-else if (ilusao > 0) el(`<div class="nx-alerta"><div><b>${ilusao} ilusão(ões) de saber esperando</b><small>Errou com certeza: vão primeiro na /revisao. O passo a passo está no Revisar hoje.</small></div><a class="botao" href="obsidian://open?vault=nexus&amp;file=Revisar%20hoje">🔁 Revisar hoje</a></div>`);
 
 el(`<div class="nx-cards">
 <a class="nx-card" href="obsidian://open?vault=nexus&amp;file=Revisar%20hoje" style="text-decoration:none;color:inherit"><div class="nx-num ${(ilusao + reler + refazer) > 0 ? "alerta" : ""}">${Number.isFinite(ilusao) ? ilusao + reler + refazer : "—"}</div><div class="nx-rot">Para revisar hoje →</div></a>
@@ -73,7 +70,34 @@ nxLigar(dv.container);
 nxAplicar();
 ```
 
-## Meta da semana
+## Hoje
+
+```dataviewjs
+// Lê a grade da semana (Painel/Slots) e mostra só a linha de hoje.
+const txt = await dv.io.load("Painel/Slots (Grade Semanal).md");
+const linhas = txt.split("\n");
+const i0 = linhas.findIndex((l) => /^## Grade semanal.*RFB/.test(l));
+const tab = [];
+for (let i = i0 + 1; i0 >= 0 && i < linhas.length; i++) {
+  const l = linhas[i];
+  if (/^## /.test(l)) break;
+  if (l.startsWith("|") && !/^\|\s*-/.test(l)) tab.push(l.split("|").slice(1, -1).map((c) => c.trim()));
+}
+const nomes = ["Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado"];
+const hoje = nomes[new Date().getDay()];
+const cab = tab[0];
+const dia = tab.find((r) => r[0].normalize("NFC") === hoje.normalize("NFC"));
+if (!dia) {
+  dv.paragraph("Não achei a linha de hoje na grade. Abra o [[Slots (Grade Semanal)]].");
+} else {
+  const slots = cab.slice(1).map((h, k) => [h, dia[k + 1]]);
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  const linhasHoje = [["S1 · 30 min", "Revisar o que errei ontem"], ...slots];
+  dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhasHoje.map(([q, o]) => `<div class="nx-linha"><span class="q">${esc(q.replace(/(\d)min/, "$1 min"))}</span><span class="t">${esc(o)}</span></div>`).join("")}</div>`;
+}
+```
+
+## Semana
 
 ```dataviewjs
 // Meta da semana do cofre (14/11/2026, no lugar da meta do Guruja): lê o bloco json de Painel/Fechamento da semana
@@ -122,70 +146,29 @@ if (!ms) {
     ? ` · meta calculada para a semana de ${inicio.slice(8)}/${inicio.slice(5, 7)}, usada aqui como referência`
     : " · fechamento de semana anterior: rode o 📊 Fechamento da semana";
   const el = (html) => { const d = dv.el("div", ""); d.innerHTML = html; return d; };
-  el(`<div class="nx-cards">
+  el(`<div class="nx-cards" style="grid-template-columns:1fr 1fr">
 <div class="nx-card nx-card-olho"><button class="nx-olho" aria-label="Mostrar ou ocultar números de questões"></button><div class="nx-num ${total < esperado ? "alerta" : ""}">${sens(total)} / ${ms.total}</div><div class="nx-rot">Questões na semana · ${sens(pct + "%")}</div></div>
-<div class="nx-card"><div class="nx-num">${esperado}</div><div class="nx-rot">Esperado até hoje</div></div>
-<div class="nx-card"><div class="nx-num">${ms.novos}</div><div class="nx-rot">Headings novos na meta</div></div>
 <div class="nx-card"><div class="nx-num">${sens(Math.max(0, Math.ceil((ms.total - total) / Math.max(1, 7 - diaSem))))}</div><div class="nx-rot">Por dia para fechar</div></div>
 </div>`);
   const linhas = Object.entries(ms.blocos).filter(([, m]) => m.questoes > 0)
-    .map(([b, m]) => [b, feito[b] || 0, m.questoes, (feito[b] || 0) - m.questoes, m.novos || "—", `${m.treinados} de ${m.headings}`])
-    .sort((a, b) => a[3] - b[3])
-    .map(([b, f, m, sd, n, c]) => [b, sens(f), m, sens(sd), n, c]);
-  dv.paragraph(`Semana de ${seg.toFormat("dd/MM")} a ${dom.toFormat("dd/MM")}${aviso}. Mais atrasado primeiro; critério em [[Fechamento da semana#Meta da semana]].`);
-  dv.table(["Bloco", "Feitas", "Meta", "Saldo", "Headings novos", "Cobertura da /aula"], linhas);
+    .map(([b, m]) => [b, feito[b] || 0, m.questoes]).sort((a, b) => (a[1] - a[2]) - (b[1] - b[2]))
+    .map(([b, f, m]) => `<div class="nx-linha"><span class="t">${b}</span><span class="d">${sens(f)} de ${m}</span></div>`);
+  el(`<details class="nx-mais"><summary>Por matéria, da mais atrasada para a mais adiantada${aviso}</summary><div class="nx-linhas">${linhas.join("")}</div></details>`);
   nxLigar(dv.container);
   nxAplicar();
 }
 ```
 
-## Hoje
-
-```dataviewjs
-// Lê a grade da semana (Painel/Slots) e mostra só a linha de hoje.
-const txt = await dv.io.load("Painel/Slots (Grade Semanal).md");
-const linhas = txt.split("\n");
-const i0 = linhas.findIndex((l) => /^## Grade semanal.*RFB/.test(l));
-const tab = [];
-for (let i = i0 + 1; i0 >= 0 && i < linhas.length; i++) {
-  const l = linhas[i];
-  if (/^## /.test(l)) break;
-  if (l.startsWith("|") && !/^\|\s*-/.test(l)) tab.push(l.split("|").slice(1, -1).map((c) => c.trim()));
-}
-const nomes = ["Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado"];
-const hoje = nomes[new Date().getDay()];
-const cab = tab[0];
-const dia = tab.find((r) => r[0].normalize("NFC") === hoje.normalize("NFC"));
-if (!dia) {
-  dv.paragraph("Não achei a linha de hoje na grade. Abra o [[Slots (Grade Semanal)]].");
-} else {
-  const slots = cab.slice(1).map((h, k) => [h, dia[k + 1]]);
-  dv.paragraph(`**${hoje}**`);
-  dv.table(["Ordem", "Quando", "O que"], [
-    [1, "S1 · 30 min", "Revisar o que errei ontem"],
-    ...slots.map(([h, m], k) => [k + 2, h, m]),
-    [slots.length + 2, "Depois de cada slot", "Registrar os erros (leitura, lacuna ou exceção)"],
-  ]);
-}
-```
-
-## Ordem do dia
-
-Uma ferramenta por momento (desde 03/11/2026):
-
-| Passo | Faça | Com |
-| --- | --- | --- |
-| 1 | Revisar o que errei ontem (S1 em texto) e o que ficou devendo: o passo a passo está no [[Revisar hoje]] | `/revisao` |
-| 2 | Cada slot da tabela acima, na ordem e no tempo do plano | `/slot` · [[Plano do dia]] |
-| 3 | Caderno do TEC no assunto que o plano indicou (chip **TEC**); erro entra na hora | [[Plano do dia]] · `/tec-erros` (no Mac) |
-| 4 | Fechar o dia: cadernos do TEC no Diario | `/importar-tec` (no Mac) |
-| Domingo | Simulado, correção e balanço da semana | [[Fechamento da semana]] |
-
-**Sob demanda, fora da ordem:** `/aula` (um trecho que eu escolho), `/tutor` (entender ou memorizar), `/tirar-duvida` (uma pergunta), `/absorver-caderno` (pontos de um caderno do TEC).
-
-## O que fazer na próxima sessão de cada matéria
-
-[[Agenda]] traz a tabela viva, uma linha por matéria que já treinei.
+> [!abstract]- Ordem do dia: qual ferramenta em cada momento
+> | Passo | Faça | Com |
+> | --- | --- | --- |
+> | 1 | Revisar o que errei ontem (S1 em texto) e o que ficou devendo: o passo a passo está no [[Revisar hoje]] | `/revisao` |
+> | 2 | Cada slot da tabela acima, na ordem e no tempo do plano | `/slot` · [[Plano do dia]] |
+> | 3 | Caderno do TEC no assunto que o plano indicou (chip **TEC**); erro entra na hora | [[Plano do dia]] · `/tec-erros` (no Mac) |
+> | 4 | Fechar o dia: cadernos do TEC no Diario | `/importar-tec` (no Mac) |
+> | Domingo | Simulado, correção e balanço da semana | [[Fechamento da semana]] |
+>
+> **Sob demanda, fora da ordem:** `/aula` (um trecho que eu escolho), `/tutor` (entender ou memorizar), `/tirar-duvida` (uma pergunta), `/absorver-caderno` (pontos de um caderno do TEC).
 
 > [!abstract]- Semana inteira (grade RFB)
 > Fonte: [[Slots (Grade Semanal)]]. Cada dia tem no máximo 4 matérias; nada fica esquecido, só não é hoje.

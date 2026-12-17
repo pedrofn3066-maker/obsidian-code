@@ -122,3 +122,36 @@ body .callout[data-callout="passo"] .callout-icon { display: none !important; }
 body .callout[data-callout="passo"] .callout-fold { color: var(--text-muted) !important; }
 body .callout[data-callout="passo"] .callout-content { padding: 8px 0 0 !important; background: transparent !important; }
 body .callout[data-callout="passo"][data-callout-metadata*="ignorar"] .callout-title { color: var(--text-muted) !important; }
+
+/* ===== Leitura do dia (cssclasses: leitura, 17/12/2026): trechos fechados, um título por linha ===== */
+.leitura h2 { font-size: 1.15em !important; margin: 1.8em 0 0.5em !important; border: none !important; }
+.leitura h2 em { float: right; font-style: normal; font-weight: 400; font-size: 0.8em; color: var(--text-muted) !important; }
+body .leitura .callout[data-callout="trecho"] { background: transparent !important; border: 0 !important; border-bottom: 1px solid var(--nx-borda) !important; border-radius: 0 !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; }
+body .leitura .callout[data-callout="trecho"] > .callout-title { background: transparent !important; color: var(--nx-forte) !important; padding: 11px 2px !important; align-items: baseline; font-weight: 500; }
+body .leitura .callout[data-callout="trecho"] > .callout-title > .callout-title-inner { flex: 1; }
+body .leitura .callout[data-callout="trecho"] > .callout-title em { float: right; margin-left: 16px; font-style: normal; font-weight: 400; font-size: 0.82em; color: var(--text-muted) !important; }
+body .leitura .callout[data-callout="trecho"][data-callout-metadata*="errei"] > .callout-title em { color: #a4501f !important; }
+body.theme-dark .leitura .callout[data-callout="trecho"][data-callout-metadata*="errei"] > .callout-title em { color: #f0a070 !important; }
+body .leitura .callout[data-callout="trecho"] .callout-icon, body .leitura .callout[data-callout="semolhar"] .callout-icon { display: none !important; }
+body .leitura .callout[data-callout="trecho"] > .callout-content { background: transparent !important; padding: 4px 0 18px !important; }
+.leitura .callout[data-callout="trecho"] .markdown-embed { border: 0 !important; padding: 0 !important; margin: 0 !important; background: transparent !important; box-shadow: none !important; }
+.leitura .callout[data-callout="trecho"] .markdown-embed .markdown-preview-view > :is(h1,h2,h3,h4,h5,h6):first-child,
+.leitura .callout[data-callout="trecho"] .markdown-embed .markdown-preview-sizer > div:nth-child(-n+3) > :is(h1,h2,h3,h4,h5,h6):first-child { display: none !important; }
+.leitura .callout[data-callout="trecho"] .markdown-embed :is(.markdown-embed-content, .markdown-preview-view, .markdown-preview-sizer) { padding: 0 !important; margin-top: 0 !important; }
+.leitura .callout[data-callout="trecho"] .embed-title { display: none; }
+body .leitura .callout[data-callout="semolhar"] { background: var(--nx-card) !important; border: 1px solid var(--nx-borda) !important; border-radius: 12px !important; padding: 10px 16px !important; margin: 14px 0 !important; }
+body .leitura .callout[data-callout="semolhar"] > .callout-title { background: transparent !important; color: var(--nx-forte) !important; padding: 0 !important; }
+body .leitura .callout[data-callout="semolhar"] > .callout-content { background: transparent !important; padding: 6px 0 0 !important; }
+/* Nada de controle na tela: propriedades da nota e a linha "status dom/peso" do VINTEUM */
+:is(.leitura, .inicio, .agenda) .metadata-container { display: none !important; }
+.leitura li.task-list-item:has([data-dv-key="dom"]), .leitura ul:has(> li.task-list-item:only-child [data-dv-key="dom"]) { display: none !important; }
+/* Linhas simples dos painéis (00 INÍCIO, Revisar hoje e Agenda, 17/12/2026), no lugar das tabelas */
+.nx-linhas { border-top: 1px solid var(--nx-borda); margin: 0.4em 0 1em; }
+.nx-linha { display: flex; align-items: baseline; gap: 16px; padding: 10px 2px; border-bottom: 1px solid var(--nx-borda); }
+.nx-linha .q { flex: 0 0 92px; color: var(--text-muted); font-size: 0.88em; }
+.nx-linha .t { flex: 1; min-width: 0; }
+.nx-linha .t a { color: var(--nx-forte) !important; font-weight: 600; text-decoration: none; }
+.nx-linha .t small { display: block; color: var(--text-muted); font-size: 0.86em; line-height: 1.45; margin-top: 2px; }
+.nx-linha .d { color: var(--text-muted); font-size: 0.88em; white-space: nowrap; }
+.nx-mais > summary { cursor: pointer; color: var(--text-muted); font-size: 0.9em; padding: 4px 2px; }
+.nx-mais > summary:hover { color: var(--nx-forte); }

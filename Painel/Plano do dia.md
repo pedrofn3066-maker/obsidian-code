@@ -45,10 +45,11 @@ Cada execução lê o estado atual das notas, do Diario e da grade, com duas exc
 
 O que ela traz, slot a slot e na ordem do plano (os mesmos tópicos da foto do dia):
 
-- o **texto** de cada heading de *Ler*, *Revisar* e *Completar o slot*, por embed (`![[Nota#Heading]]`), com o tempo estimado (200 palavras/min);
-- antes de cada embed, uma **caixa com os seus erros** naquele heading, lidos de `Erradas/Banco` (situação, causa, marquei × gabarito e link da nota do erro); vermelha se há erro "ainda errando" ou 3+ erros no heading;
-- depois, a **recuperação ativa**: uma pergunta por erro, sem a regra (só a pista antes do `:` do tema, ou a data e as alternativas do erro), com as respostas num callout recolhido;
-- no fim, o checklist de pós-leitura, **Fora do escopo** (o que deu vontade de abrir e fica para outro dia) e as dúvidas.
+- cada trecho de *Ler*, *Revisar* e *Completar o slot* é **uma linha fechada**: título, minutos (200 palavras/min) e quantas vezes você errou ali (laranja se ainda há erro pendente); abrir mostra só o texto da nota;
+- no fim do trecho, **Sem olhar**: tente lembrar o que errou ali e abra para conferir (até 4 pontos, com link da nota do erro), e a caixinha *Li este trecho*;
+- no fim da nota, **Anotações** e a lista do que ainda está sem texto.
+
+Motivos, contagem de palavras, causas e avisos do script saíram da nota em 17/12/2026 (os avisos aparecem no terminal). Gerar de novo no mesmo dia mantém as caixinhas e as anotações. O visual é da classe `leitura` em `.obsidian/snippets/painel.css`.
 
 Variações:
 
@@ -58,7 +59,7 @@ python3 "$HOME/Documents/nexus/PY/leitura-dia.py" --incluir-questoes
 python3 "$HOME/Documents/nexus/PY/leitura-dia.py" --sem-completar
 ```
 
-`--data` gera a leitura de outro dia. `--incluir-questoes` embute também os headings de *Fazer questões*. `--sem-completar` deixa de fora a seção *Completar o slot*. A **causa** do erro só existe nos erros gravados desde 04/12/2026; nos mais antigos a caixa avisa que ela não foi classificada. Tópico sem heading com texto vira aviso no fim da nota (nada a ler).
+`--data` gera a leitura de outro dia. `--incluir-questoes` embute também os headings de *Fazer questões*. `--sem-completar` deixa de fora a seção *Completar o slot*.
 
 ## Completar o slot (desde 14/11/2026)
 

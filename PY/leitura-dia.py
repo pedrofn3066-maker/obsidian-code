@@ -2,10 +2,11 @@
 """
 leitura-dia.py — nota temporária de leitura do dia.
 
-Junta, numa única nota, o texto dos headings que o plano do dia manda LER e REVISAR
-(via embeds ![[Nota#Heading]]), cada um precedido por uma caixa com os SEUS erros naquele
-trecho (Erradas/Banco) e seguido da recuperação ativa (pergunta sem a resposta; a resposta
-fica recolhida), mais pós-leitura e um bloco "fora do escopo" para não se perder.
+Junta, numa única nota, o texto dos headings que o plano do dia manda LER e REVISAR. Desde 17/12/2026
+cada trecho é uma linha fechada (título, minutos, quantas vezes errou); abrir mostra só o texto
+(embed ![[Nota#Heading]]) e, no fim, "Sem olhar", com os pontos errados recolhidos. Motivos, contagem
+de palavras, causas e avisos do script não vão para a nota (os avisos saem no terminal).
+Regerar no mesmo dia mantém as caixinhas marcadas e o que foi escrito em Anotações.
 Usa o matcher do PY/plano-dia.py (tópico do checklist -> heading), importando o próprio módulo.
 
     python3 PY/leitura-dia.py                    # hoje
@@ -21,21 +22,26 @@ import argparse
 import re
 import sys
 import unicodedata
-from collections import Counter, defaultdict
+from collections import defaultdict
 from datetime import date
 from pathlib import Path
 from urllib.parse import quote
 
 PPM = 200  # palavras por minuto de leitura técnica (ajuste a gosto)
+MIN_PALAVRAS = 25  # heading com menos que isto só tem o título: vai para "Ainda sem texto"
 SECOES_LEITURA = ("ler", "revisar")
-ROTULO = {"ler": "Ler (texto novo ou ainda sem treino)", "revisar": "Revisar (releia antes de refazer)",
-          "questoes": "Fazer questões (releitura opcional)"}
 
 
-def ddmm(iso):
-    """2026-12-08 -> 08/12 (deixa como está se não for data ISO)."""
-    m = re.match(r"^\d{4}-(\d{2})-(\d{2})$", iso or "")
-    return f"{m.group(2)}/{m.group(1)}" if m else (iso or "")
+def duracao(m):
+    return f"{m // 60}h{m % 60:02d}" if m >= 60 else f"{m} min"
+
+
+def curto(titulo):
+    """Título do trecho sem a referência legal entre parênteses do fim, que o próprio texto já traz."""
+    t = re.sub(r"\s*\([^()]*\)\s*$", "", titulo).strip() or titulo
+    t = re.sub(r"[\[\]|*]", " ", t)
+    t = t.capitalize() if t.isupper() and len(t.split()) > 2 else t
+    return t if len(t) <= 90 else t[:90].rsplit(" ", 1)[0] + "…"
 
 
 def norm(s):
@@ -67,54 +73,29 @@ def carregar_erros(vault):
     return por_heading, por_nota
 
 
-def caixa_erros(nota, es, por_nota):
-    out = []
-    if not es:
-        n = len(por_nota.get(nota, []))
-        return [f"> [!success] Sem erros registrados neste heading ({n} na nota inteira)."]
-    es = sorted(es, key=lambda d: d.get("data", ""), reverse=True)
-    ainda = [e for e in es if e.get("situacao") == "ainda errando"]
-    sem = [e for e in es if e.get("situacao") == "sem retreino"]
-    causas = Counter(e["causa"] for e in es if e.get("causa"))
-    rein = max(int(e.get("erros_heading") or 0) for e in es)
-    tipo = "danger" if (ainda or rein >= 3) else "warning"
-    out.append(f"> [!{tipo}]- Seus erros neste trecho: {len(es)} ({len(ainda)} ainda errando, {len(sem)} sem retreino)")
-    if rein >= 3:
-        out.append(f"> Heading reincidente: {rein} erros acumulados. Leia devagar e pare em cada exceção.")
-    if causas:
-        out.append("> Causas registradas: " + ", ".join(f"{k} ×{v}" for k, v in causas.most_common()))
-    else:
-        out.append("> Causa ainda não classificada nestes erros (o log da /aula só grava a causa desde 04/12).")
-    for e in es[:5]:
-        m = f" · marquei {e['marquei']}, gab. {e['gab']}" if e.get("marquei") else ""
-        c = f" · {e['causa']}" if e.get("causa") else ""
-        out.append(f"> - {ddmm(e.get('data', ''))} · {e.get('tema', '')}{m}{c} · [[{e['_arq']}|nota do erro]]")
-    if len(es) > 5:
-        out.append(f"> - … e mais {len(es) - 5} no [[Erradas/Banco.base|Banco de erros]]")
-    return out
+def sem_olhar(es):
+    """Os pontos errados no heading, do mais novo para o mais antigo, sem repetir o tema (máx. 4)."""
+    vistos, out = [], []
+    for e in sorted(es, key=lambda d: d.get("data", ""), reverse=True):
+        tema = re.sub(r"\s*\([^()]*(?:certeza|reincid|\dª vez)[^()]*\)\s*$", "", (e.get("tema") or "").strip())
+        tema = re.sub(r"^reincidente:\s*", "", tema)
+        pal = {w for w in re.findall(r"\w+", norm(tema)) if len(w) > 3}
+        if not tema or any(len(pal & v) >= 0.6 * max(1, min(len(pal), len(v))) for v in vistos):
+            continue  # o mesmo ponto com outra redação
+        vistos.append(pal)
+        tema = re.sub(r"[|\[\]]", " ", tema[:1].upper() + tema[1:])
+        out.append(f"[[{e['_arq']}|{tema}]]")
+    return out[:4]
 
 
-def recuperacao(erros):
-    """Até 4 pares (pergunta, resposta), um por tema de erro. A pergunta não traz a regra:
-    usa só o que vem antes do ':' do tema (ou do conceito) como pista, se tiver até 6 palavras; senão,
-    pergunta pelo erro (data e alternativas). A resposta é o tema, e vai recolhida."""
-    pares, vistos = [], set()
-    for e in sorted(erros, key=lambda d: d.get("data", "")):
-        tema, conc = (e.get("tema") or "").strip(), (e.get("conceito") or "").strip()
-        if not tema or tema in vistos:
-            continue
-        vistos.add(tema)
-        pista = next((t.split(":", 1)[0].strip() for t in (tema, conc) if ":" in t), "")
-        if len(pista) >= 3 and len(pista.split()) <= 6:  # pista longa já costuma trazer a regra
-            q = f"O que vale para **{pista}**? Diga a regra e a pegadinha."
-        else:
-            alt = f" (marquei {e['marquei']}, gab. {e['gab']})" if e.get("marquei") else ""
-            q = f"Erro de {ddmm(e.get('data', ''))}{alt}: qual era a regra e o que a alternativa errada trocou?"
-        r = tema
-        pares.append((q, r))
-        if len(pares) == 4:
-            break
-    return pares
+def ja_escrito(alvo):
+    """(headings marcados, anotações) da versão anterior da nota, para regerar sem perder."""
+    if not alvo.exists():
+        return set(), ""
+    txt = alvo.read_text(encoding="utf-8")
+    feitos = set(re.findall(r"^> - \[[xX]\] Li .*?%%(.+?)%%", txt, re.M))
+    notas = [x.strip() for x in re.findall(r"^## (?:Anotações|Fora do escopo[^\n]*|Dúvidas e apontamentos)\n(.*?)(?=^## |\Z)", txt, re.M | re.S)]
+    return feitos, "\n".join(x for x in notas if x.strip("- \n"))
 
 
 def carregar_plano_dia(vault, dia):
@@ -177,63 +158,59 @@ def main():
     por_heading, por_nota = carregar_erros(vault)
     secoes_ok = SECOES_LEITURA + (("questoes",) if a.incluir_questoes else ())
 
-    L = []
-    total_min, n_itens, avisos, vistos = 0, 0, [], set()
+    saida = Path(a.saida).expanduser() if a.saida else vault / "Painel" / "Dia"
+    saida.mkdir(parents=True, exist_ok=True)
+    alvo = saida / f"Leitura {dia.isoformat()}.md"
+    feitos, anotacoes = ja_escrito(alvo)
+
+    L, total_min, n_itens, avisos, vistos, vazios = [], 0, 0, [], set(), []
     for slot in plano["slots"]:
-        corpo, ult = [], None
+        corpo, min_slot = [], 0
         for item in itens_do_slot(slot, secoes_ok, not a.sem_completar):
-            nome, obj, razoes = item
+            nome, obj, _razoes = item
             r = resolver(item, pd)
             if r is None:
-                avisos.append(f"{slot['slot']}: '{getattr(obj, 'topico', '?')}' ainda sem heading com texto (nada a ler)")
+                vazios.append(getattr(obj, "topico", "?"))
                 continue
             stem, top, titulo, cru, palavras = r
             if (stem, norm(titulo)) in vistos:
                 continue
             vistos.add((stem, norm(titulo)))
+            if palavras < MIN_PALAVRAS:  # só o título: não há o que ler
+                vazios.append(f"[[{stem}#{cru}|{curto(titulo)}]]")
+                continue
             n_itens += 1
-            if nome != ult:
-                rot = ROTULO.get(nome, "Completar o slot (texto sem treino ou conceitos vencidos)")
-                corpo += [f"### {rot}", ""]
-                ult = nome
-            minutos = max(1, round(palavras / PPM)) if palavras else None
-            total_min += minutos or 0
+            minutos = max(1, round(palavras / PPM))
+            min_slot += minutos
             if re.search(r"[#^]", cru):
                 avisos.append(f"{slot['slot']}: heading com caractere que pode quebrar o embed: {titulo}")
             es = next((por_heading[(stem, norm(x))] for x in (cru, titulo, top) if por_heading.get((stem, norm(x)))), [])
-            tempo = f" · ~{minutos} min ({palavras} palavras)" if minutos else ""
-            motivo = "; ".join(str(x) for x in razoes if x)
-            corpo += [f"- [ ] **{titulo}** · {stem}{tempo}" + (f" · motivo: {motivo}" if motivo else ""), ""]
-            corpo += caixa_erros(stem, es, por_nota) + [""]
-            corpo += [f"![[{stem}#{cru}]]", ""]
-            pares = recuperacao(es)
-            if pares:
-                corpo += ["> [!question]- Recuperação ativa (responda sem voltar ao texto)"]
-                corpo += [f"> {i}. {q}" for i, (q, _r) in enumerate(pares, 1)]
-                corpo += [">", "> > [!check]- Respostas"]
-                corpo += [f"> > {i}. {r}" for i, (_q, r) in enumerate(pares, 1)] + [""]
-            corpo += ["---", ""]
+            pend = [e for e in es if e.get("situacao") in ("ainda errando", "sem retreino")]
+            pontos = sem_olhar(pend or es)
+            chave = f"{stem}#{cru}"
+            extra = f" · errei {len(es)}×" if es else ""
+            corpo += [f"> [!trecho{'|errei' if pend else ''}]- {curto(titulo)} *{minutos} min{extra}*",
+                      f"> ![[{chave}]]", ">"]
+            if pontos:
+                corpo += ["> > [!semolhar]- Sem olhar: que ponto eu errei aqui?" if len(pontos) == 1 else
+                          f"> > [!semolhar]- Sem olhar: quais {len(pontos)} pontos eu errei aqui?"]
+                corpo += [f"> > - {p}" for p in pontos] + [">"]
+            corpo += [f"> - [{'x' if chave in feitos else ' '}] Li este trecho %%{chave}%%", ""]
         if corpo:
-            L += [f"## {slot['slot']} - {slot.get('rotulo', '')}", ""] + corpo
-    plano_html = f"obsidian://shell-commands/?vault={quote(vault.name)}&execute=planodia01"
-    L = ["---", "tipo: leitura-dia", f"data: {dia.isoformat()}", "temporaria: true", "---",
-         f"**{dia.strftime('%d/%m/%Y')}** · ~{total_min} min de leitura em {n_itens} heading(s) · "
-         f"[plano do dia]({plano_html}) · [[Painel/Plano do dia#Leitura do dia (desde 11/12/2026)|como funciona]]", "",
-         "> [!important] Regra do dia",
-         "> Leia só o que está nesta nota, na ordem. Se surgir vontade de abrir outra coisa, anote em "
-         "**Fora do escopo** no fim e siga. Esta nota é temporária: apague ao fechar o dia.", ""] + L
-    L += ["## Pós-leitura", "",
-          "- [ ] Marquei no plano o que li e anotei dúvida ou erro novo no caderno ERRO da matéria",
-          "- [ ] Reli os headings de caixa vermelha antes das questões", "",
-          "## Fora do escopo (não ler hoje)", "", "- ", "",
-          "## Dúvidas e apontamentos", "", "- ", ""]
-    if avisos:
-        L += ["## Avisos do script", ""] + [f"- {x}" for x in avisos] + [""]
-    saida = Path(a.saida).expanduser() if a.saida else vault / "Painel" / "Dia"
-    saida.mkdir(parents=True, exist_ok=True)
-    alvo = saida / f"Leitura {dia.isoformat()}.md"
+            total_min += min_slot
+            L += [f"## {slot['slot']} · {slot.get('rotulo', '')} *{duracao(min_slot)}*", ""] + corpo
+    cofre = quote(vault.name)
+    dias = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"]
+    L = ["---", "tipo: leitura-dia", f"data: {dia.isoformat()}", "temporaria: true", "cssclasses:", "  - leitura", "---",
+         f"**{dias[dia.weekday()]}, {dia:%d/%m}** · {n_itens} trechos · {duracao(total_min)} · "
+         f"[plano do dia](obsidian://shell-commands/?vault={cofre}&execute=planodia01)", ""] + L
+    L += ["## Anotações", "", anotacoes or "- ", ""]
+    if vazios:
+        L += ["> [!semolhar]- Ainda sem texto na nota (" + str(len(vazios)) + ")"] + [f"> - {v}" for v in vazios] + [""]
     alvo.write_text("\n".join(L), encoding="utf-8")
-    print(f"Gravado: {alvo} (~{total_min} min, {len(avisos)} aviso(s))")
+    print(f"Gravado: {alvo} (~{total_min} min, {n_itens} trechos, {len(vazios)} sem texto)")
+    for x in avisos:
+        print("aviso:", x)
     if a.abrir:
         import webbrowser
         rel = alvo.relative_to(vault).with_suffix("").as_posix()
