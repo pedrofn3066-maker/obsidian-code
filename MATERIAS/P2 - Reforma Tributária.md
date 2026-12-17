@@ -1,5 +1,6 @@
 ---
 cssclasses:
+  - estudo
 tags:
 disciplina: Reforma Tributária
 bloco: Direito Tributário

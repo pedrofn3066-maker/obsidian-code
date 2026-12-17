@@ -144,7 +144,9 @@ body .leitura .callout[data-callout="semolhar"] > .callout-title { background: t
 body .leitura .callout[data-callout="semolhar"] > .callout-content { background: transparent !important; padding: 6px 0 0 !important; }
 /* Nada de controle na tela: propriedades da nota e a linha "status dom/peso" do VINTEUM */
 :is(.leitura, .inicio, .agenda) .metadata-container { display: none !important; }
-.leitura li.task-list-item:has([data-dv-key="dom"]), .leitura ul:has(> li.task-list-item:only-child [data-dv-key="dom"]) { display: none !important; }
+/* com conteúdo colado embaixo do status (<br>), o item fica e só os campos somem */
+.leitura li.task-list-item:has([data-dv-key="dom"]):not(:has(br)) { display: none !important; }
+.leitura li.task-list-item:has([data-dv-key="dom"]) :is(input, .inline-field) { display: none !important; }
 /* Linhas simples dos painéis (00 INÍCIO, Revisar hoje e Agenda, 17/12/2026), no lugar das tabelas */
 .nx-linhas { border-top: 1px solid var(--nx-borda); margin: 0.4em 0 1em; }
 .nx-linha { display: flex; align-items: baseline; gap: 16px; padding: 10px 2px; border-bottom: 1px solid var(--nx-borda); }

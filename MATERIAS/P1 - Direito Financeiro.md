@@ -12,6 +12,8 @@ peso_rs: 2
 prioridade_rs: importante
 prova_rs: I
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Direito Financeiro

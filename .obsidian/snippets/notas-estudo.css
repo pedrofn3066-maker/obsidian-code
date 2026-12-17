@@ -1,0 +1,30 @@
+/* Notas de matéria (cssclasses: estudo, 17/12/2026): leitura confortável.
+   Só muda a aparência; o texto das notas é o mesmo. Para voltar ao visual antigo,
+   desligue "notas-estudo" em Aparência → Snippets CSS. Largura do texto: --file-line-width. */
+.estudo { --file-line-width: 760px; --line-height-normal: 1.7; }
+.markdown-preview-view.estudo { line-height: 1.7; }
+.estudo :is(p, li) { line-height: 1.7; }
+.estudo li { margin-block: 0.35em; }
+.estudo h2 { margin-top: 2.6em !important; }
+.estudo h3 { margin-top: 2.2em !important; font-size: 1.2em !important; border-bottom: 0 !important; padding-bottom: 0 !important; }
+.estudo h3::after, .estudo h4::after { display: none !important; }
+/* linha "status dom/peso": some na leitura. Se tiver conteúdo colado embaixo (<br>), o item fica e só os campos somem */
+.estudo li.task-list-item:has([data-dv-key="dom"]):not(:has(br)) { display: none !important; }
+.estudo li.task-list-item:has([data-dv-key="dom"]) :is(input, .inline-field) { display: none !important; }
+/* apoio recolhido vira uma linha discreta; aberto ganha só a barra lateral */
+body .markdown-rendered.estudo .callout { background: transparent !important; border: 0 !important; border-left: 2px solid rgba(var(--callout-color), 0.55) !important; border-radius: 0 !important; box-shadow: none !important; padding: 0 0 0 12px !important; margin: 0.9em 0 !important; }
+body .markdown-rendered.estudo .callout.is-collapsed { margin: 0.15em 0 !important; border-left-color: rgba(var(--callout-color), 0.4) !important; }
+body .estudo .callout > .callout-title { background: transparent !important; padding: 3px 0 !important; font-size: 0.9em; color: var(--text-muted) !important; align-items: baseline; }
+body .estudo .callout > .callout-title .callout-title-inner { font-weight: 500 !important; color: var(--text-muted) !important; }
+body .estudo .callout:not(.is-collapsed) > .callout-title .callout-title-inner { font-weight: 650 !important; color: rgb(var(--callout-color)) !important; }
+body .estudo .callout > .callout-content { background: transparent !important; padding: 2px 0 6px !important; font-size: 0.96em; }
+body .estudo .callout + .callout { margin-top: 0.15em !important; }
+/* negrito presente, sem gritar */
+body .markdown-rendered.estudo :is(strong, b) { font-weight: 650 !important; }
+/* grifo só de prova: sublinhado em vez de mais um fundo */
+body .markdown-rendered.estudo mark.prova { background: transparent !important; box-shadow: inset 0 -2px 0 rgba(0,140,150,0.55); }
+.estudo mark { padding: 0 1px; border-radius: 2px; }
+/* tabela larga rola de lado em vez de espremer as colunas */
+.markdown-preview-view.estudo .el-table { overflow-x: auto; }
+/* última linha de tabela sem negrito automático (o painel.css trata toda última linha como total) */
+.markdown-rendered.estudo tr:last-child td, .leitura .markdown-embed tr:last-child td { font-weight: 400; }

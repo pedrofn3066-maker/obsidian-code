@@ -12,6 +12,8 @@ peso_rs: 3
 prioridade_rs: importante
 prova_rs: II
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 

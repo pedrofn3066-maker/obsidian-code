@@ -3,14 +3,14 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 2.008926672281629
+    "scroll": 0
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
       "item-1-0",
       "item-2-5"
     ],
-    "scroll": 4.872063911809457
+    "scroll": 0
   },
   "MATERIAS/P1 - Direito Administrativo.md": {
     "expandedKeys": [
@@ -103,7 +103,7 @@
     }
   },
   "MATERIAS/P1 - Direito Empresarial.md": {
-    "scroll": 891.652380952381,
+    "scroll": 1007.9546370967741,
     "expandedKeys": [
       "item-1-0",
       "item-2-1",
@@ -154,7 +154,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 41.567959140066655
+    "scroll": 37.469089481255494
   },
   "Erradas/ERRO DIREITO ADMINISTRATIVO.md": {
     "expandedKeys": [
@@ -354,7 +354,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 211.50597895408163
+    "scroll": 0
   },
   "MATERIAS/P2 - Finanças Públicas.md": {
     "expandedKeys": [
@@ -686,13 +686,13 @@
   },
   "Revisar hoje.md": {
     "expandedKeys": [],
-    "scroll": 1.1968073127261771
+    "scroll": 0
   },
   "Detalhes/Questoes/Paineis/Evolucao.md": {
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 19.612476582429846
   },
   "Detalhes/Questoes/Paineis/Mes por bloco.md": {
     "expandedKeys": []
@@ -740,7 +740,7 @@
     "scroll": 0.1721311475409836
   },
   "Detalhes/Painel/Hoje.md": {
-    "scroll": 9.753530994395533,
+    "scroll": 0.2820888732124296,
     "expandedKeys": []
   },
   "MATERIAS/P1 - Direito Constitucional.md": {
@@ -765,7 +765,7 @@
       "item-1-69",
       "item-3-72"
     ],
-    "scroll": 22.426615397135418
+    "scroll": 655.9343290441177
   },
   "MATERIAS/P2 - Tecnologia da Informação.md": {
     "expandedKeys": [
@@ -1422,5 +1422,11 @@
   },
   "Erradas/Banco/2026-12-16 COMÉRCIO INTERNACIONAL 07.md": {
     "scroll": 17.390631293635877
+  },
+  "Detalhes/Divulgação/marca/Marca Nexus.md": {
+    "scroll": 7.785950063961988
+  },
+  "Painel/Dia/Leitura 2026-12-17.md": {
+    "scroll": 5.015012282359449
   }
 }
