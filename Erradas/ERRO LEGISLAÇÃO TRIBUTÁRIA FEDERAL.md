@@ -188,6 +188,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IPI: anterioridade e noventena]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:103` · `MATERIAS/P2 - Legislação Tributária Federal.md:202`
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q46 (gab. E, oficial) cobrou redução de alíquota do IPI por decreto com efeito imediato · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q46]]
 >
 > > [!question]- 16/12 11:13 · Legislação Tributária Federal · Treino de IR: disponibilidade econômica × jurídica × financeira pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — bônus sujeito a meta futura: condição suspensiva, sem disponibilidade jurídica
 > > Em novembro de 2026, Lia assinou contrato que lhe garante um bônus se a empresa atingir determinada meta em 2027. Ao fim de 2026, quanto ao bônus,
@@ -282,6 +284,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]]
 > > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:7151-7157 · MATERIAS/P2 - CASP.md:3183
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q55 (gab. A, oficial) cobrou CIDE-Combustíveis e trouxe exatamente o formulador PJ como distrator C · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q55]]
 >
 > > [!question]- 14/12 06:20 · Legislação Tributária Federal · Treino de critérios constitucionais do IR pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — renda em bens fora da base fere a universalidade, não a generalidade
 > > Projeto de lei federal exclui da base do IRPF os rendimentos recebidos em bens, tributando só os recebidos em dinheiro. O critério constitucional do IR mais diretamente atingido é a
@@ -859,6 +863,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)]]
 > > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:2180 · RIR/2018, art. 38, III (PDF 7, p. 44)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q43 (gab. E, oficial) cobrou trabalho não assalariado do mesmo art. 38 do RIR/2018 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q43]]
 
 ### 11/12
 
@@ -966,6 +972,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]]
 > > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:1818 · RIR/2018, art. 35, II, b
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q53 (gab. C, oficial) cobrou o mesmo art. 35, II, c do RIR/2018 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q53]]
 >
 > > [!question]- 10/12 06:12 · Legislação Tributária Federal · Treino de IPI equiparação por opção pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — só optam o comerciante de bens de produção e a cooperativa de venda em comum
 > > Segundo o RIPI, podem optar pela equiparação a estabelecimento industrial:
@@ -1067,6 +1075,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1820` · RIR/2018, art. 35, II, c
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Específicos) Q53 (gab. C, oficial) cobrou a mesma regra (pensão por doença grave isenta EXCETO moléstia profissional — RIR/2018, art. 35, II, c) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q53]]
 >
 > > [!question]- 09/12 11:23 · Legislação Tributária Federal · Treino de IPI: fatos geradores CTN × RIPI pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — o CTN prevê 3 fatos geradores; o RIPI adota só 2 (sem a arrematação)
 > > Sobre os fatos geradores do IPI, é **correto** afirmar que
@@ -1181,6 +1191,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IPI: base de cálculo sem valor de operação e no recondicionamento (RIPI, arts. 192 e 194)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1091` · RIPI, art. 192
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q45 (gab. A, oficial) cobrou base do IPI no recondicionamento (art. 194) e trouxe o art. 192 como distrator C · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q45]]
 >
 > > [!question]- 09/12 12:33 · Legislação Tributária Federal · Treino de IPI: conta e ordem e equiparação do varejista pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — recursos do adquirente presumem conta e ordem, e o inciso IX equipara atacadista e varejista
 > > A Comercial Lambda, varejista, adquire produtos estrangeiros importados pela Trading Mu, que fez a importação com recursos da própria Lambda. Para o IPI, é correto afirmar que
@@ -1459,6 +1471,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IPI: legalidade e alteração de alíquotas (CF, art. 153, § 1º; RIPI, art. 69; DL 1.199/1971, art. 4º)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:77` · PDF (2. IPI – Parte 1, p. 6–7)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q46 (gab. E, oficial) cobrou alteração de alíquotas do IPI por decreto (CF art. 153, § 1º) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q46]]
 >
 > > [!question]- 07/12 11:28 · Legislação Tributária Federal · Treino de IPI: autonomia dos estabelecimentos pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — remessa para outro estabelecimento da mesma empresa já é fato gerador
 > > A fábrica da Gama S.A. em Campinas remete produtos semiacabados para beneficiamento no estabelecimento da própria Gama em Sorocaba. Assinale a afirmativa **correta**.
@@ -1667,6 +1681,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1819` · PDF (7. IRPF – Parte 2, p. 12–13)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Específicos) Q53 (gab. C, oficial) cobrou a mesma regra (pensão por moléstia profissional não é isenta de IRPF) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q53]]
 >
 > > [!question]- 07/12 11:55 · Legislação Tributária Federal · Treino de ITR: VTN no DIAT pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — VTN = preço de mercado em 1º de janeiro, autoavaliação do contribuinte
 > > Sobre o Valor da Terra Nua (VTN) declarado no DIAT, assinale a afirmativa **correta**.
@@ -1706,6 +1722,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:2176` · PDF (7. IRPF – Parte 2, p. 43–44 e 70–71)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Específicos) Q43 (gab. E, oficial) cobrou a mesma regra (tabelião e leiloeiro: IRPF obrigatório, sem equiparação/opção por PJ — RIR/2018, arts. 38 e 162, § 2º) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q43]]
 >
 > > [!question]- 07/12 11:55 · Legislação Tributária Federal · Treino de ITR: multa por atraso na declaração pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — entrega atrasada: 1% ao mês sobre o imposto (mín. R$ 50); 0,33% ao dia é do pagamento
 > > O contribuinte entregou o DIAT espontaneamente, fora do prazo. A multa é de:
@@ -1796,6 +1814,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IRPF]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1336` e `:1344` · RIR/2018, art. 38, IV e V
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Específicos) Q43 (gab. E, oficial) cobrou a mesma regra (tabelião e leiloeiro no IRPF obrigatório) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q43]]
 >
 > > [!question]- 07/12 21:44 · Legislação Tributária Federal · Treino de IOF pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — cartão internacional: imunidade olha o contribuinte de direito (a emissora)
 > > O Hospital Alfa, com CEBAS, dá a seus médicos um cartão de crédito corporativo internacional para custear estadia num curso no exterior. Sobre o IOF nesses gastos, assinale a afirmativa **correta**.
@@ -1871,6 +1891,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:7120`, `:7122` e `:7124` · Lei 10.336/2001, art. 3º, caput e § 2º
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q55 (gab. A, oficial) cobrou CIDE-Combustíveis e trouxe exatamente o álcool como distrator B · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q55]]
 >
 > > [!question]- 07/12 23:00 · Legislação Tributária Federal · Treino de IPI pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — exportação por conta e ordem: prazo de 30 dias da contratação
 > > A Indústria Sigma contrata a Trading Alfa para exportar seus produtos **por conta e ordem**. Diante desse cenário, para efeitos fiscais, é **correto** afirmar que
@@ -1913,3 +1935,5 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IRPF]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:1344` e `:1336` · RIR/2018, art. 38
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Específicos) Q43 (gab. E, oficial) cobrou a mesma regra (notários/tabeliães no IRPF — RIR/2018, art. 38, IV) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q43]]

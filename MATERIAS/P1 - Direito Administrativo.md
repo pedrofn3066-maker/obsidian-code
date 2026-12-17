@@ -1106,6 +1106,16 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 
 ⚠️ A Lei 13.848/2019, art. 3º, diz que a agência reguladora tem **ausência de tutela** (e de subordinação), e a FGV cobra a letra da lei (ENAM 2024, TJ-SE 2023, TCU 2021). Detalhe em [[#Agências reguladoras: regime especial (Leis 13.848/2019 e 9.986/2000)]].
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q51 (gab. A · oficial)
+> **Trecho usado:** "o PDRAE previa transformar autarquias e fundações… com contrato de gestão; a Lei 9.649/1998 adotou o nome agência executiva"
+> **Como cobrou:** conceito — qualificação de autarquias/fundações com contrato de gestão e plano de reestruturação = Agência Executiva (Lei 9.649/98, arts. 51–52)
+> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q51]]
+
+> [!tip]- Lupa de prova: Agência Executiva × Reguladora × Terceiro Setor
+> **O padrão:** Cobrado em 3 provas (SEFAZ-CE 2026, Guarulhos 2026 e ATRFB 2023 Q51): distinção entre qualificação de autarquia/fundação e criação de entidade nova.
+> **A armadilha:** Misturar Agência Executiva (autarquia/fundação estatal com contrato de gestão) com OS/OSCIP (entidades privadas do terceiro setor).
+> **Como resolver:** Autarquia/fundação preexistente + plano de reestruturação + contrato de gestão = Agência Executiva (Lei 9.649/98, arts. 51–52).
+
 ### Agências reguladoras: regime especial (Leis 13.848/2019 e 9.986/2000)
 - [ ] status [dom:: 0] [peso:: 2]
 - **Autarquia sob regime especial:** é a autarquia a que a lei dá características próprias, em geral para ter **mais autonomia**. O exemplo mais comum é a agência reguladora, mas também há universidades, conselhos profissionais e, para parte da doutrina, as associações públicas (Estratégia, Organização, p. 50–51). Pelos autores citados no PDF, o que sobra de "especial" é o **mandato fixo e a estabilidade dos dirigentes**; "independência" é termo impróprio (p. 51).
@@ -1145,7 +1155,7 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > - FGV, Salvador 2019 Especialista → incorreta: "agências são autarquias ou fundações que celebraram contrato de gestão" (gab. C, p. 135).
 
 ### Agências executivas (Lei 9.649/1998)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - **Origem:** o PDRAE previa transformar autarquias e fundações de atividades exclusivas em "agências autônomas" com contrato de gestão; a Lei 9.649/1998 adotou o nome **agência executiva** (Estratégia, Organização, p. 61).
 - **Natureza:** <mark>qualificação</mark>, não nova entidade; dada a autarquia ou fundação **preexistente**, que pode perdê-la se deixar de cumprir os requisitos (Di Pietro) (p. 61).
 - **Requisitos (art. 51):** plano estratégico de reestruturação e desenvolvimento institucional **em andamento** e **contrato de gestão** com o ministério supervisor (p. 61–62).
@@ -1172,6 +1182,11 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > - FGV, Salvador 2019 Fiscal → I (qualificação) e II (mais autonomia) certas; **errado** que altera a natureza jurídica (gab. D, p. 135–136).
 > - FGV, Salvador 2019 Fiscal → autarquias podem celebrar contratos de gestão (gab. A, p. 137); Salvador 2019 Especialista → agência reguladora **não** é "autarquia ou fundação com contrato de gestão" (gab. C, p. 135).
 > - Questão adaptada do TJ-CE 2018 (banca não indicada) → **errado**: a qualificação não vem por lei específica, vem por decreto (p. 63).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q51 (gab. A · oficial)
+> **Trecho usado:** "o PDRAE previa transformar autarquias e fundações… com contrato de gestão; a Lei 9.649/1998 adotou o nome agência executiva"
+> **Como cobrou:** conceito — qualificação de autarquias/fundações com contrato de gestão e plano de reestruturação = Agência Executiva (Lei 9.649/98, arts. 51–52)
+> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q51]]
 
 
 ### Consórcios públicos (Lei nº 11.107/2005)
@@ -1969,6 +1984,11 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 > - FGV, TCU 2021 → a independência dos TCs vem da extensão das garantias do Judiciário: autogoverno e autonomia administrativa, financeira e orçamentária (gab. D, p. 109).
 > - FGV, ALE-RJ 2016 → agência de fomento deve dar ao TC os dados dos financiamentos: operação com recurso público não tem sigilo bancário (gab. C, p. 129).
 > - FGV, CGU 2021 (Auditor) e SEFAZ-AM 2022 → cadastro de inadimplentes só depois da tomada de contas especial ou da notificação com prazo (Tema 327) (gab. D, p. 119; gab. E, p. 120).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q16 (gab. C · oficial)
+> **Trecho usado:** "A negativa de registro é competência técnica e não se subordina à revisão do Legislativo (RE 576.920, Tema 47)"
+> **Como cobrou:** jurisprudência — Câmara não pode rever negativa de registro de admissão pelo TCE (quórum 2/3 é só para parecer prévio de contas)
+> **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q16]]
 
 ### Controle judicial: limites e instrumentos
 - O Brasil adota a **jurisdição una** (CF, art. 5º, XXXV): o Judiciário revê qualquer lesão ou ameaça, sem exigir esgotamento da via administrativa, salvo exceções como a justiça desportiva. O Judiciário age só **provocado** (PDF 12, p. 38 e 58).
@@ -2905,7 +2925,7 @@ O art. 54 (decadência de 5 anos) e a lupa de prazos já estão em [[P1 - Direit
 > - FGV, TRT-12 2017 (Técnico Judiciário) → ato praticado por supervisor em matéria de competência do diretor (vício sanável de competência): pode ser **convalidado por ratificação**, com efeitos *ex tunc*, se não houver lesão ao interesse público nem prejuízo a terceiros (art. 55) (gab. D, p. 77–78).
 
 ### Recurso administrativo e revisão (arts. 56 a 65)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - Das decisões cabe recurso, por razões de **legalidade e de mérito** (art. 56, PDF p. 52). O recurso é dirigido à **autoridade que decidiu**, que, se não reconsiderar em <span class="g-prazo">cinco dias</span>, o encaminha à **autoridade superior** (§ 1º). <span class="g-cond">Salvo exigência legal, não depende de caução</span> (§ 2º). Se o recorrente alega violação de **súmula vinculante**, a autoridade explicita as razões da aplicabilidade ou não, antes de subir o recurso (§ 3º; art. 64-A).
 - Tramita no máximo por <span class="g-num">três instâncias</span> administrativas, salvo disposição legal diversa (art. 57). **Têm legitimidade** (art. 58): os titulares de direitos e interesses que forem parte; quem tem direitos ou interesses **indiretamente afetados**; as organizações e associações representativas (coletivos); os cidadãos ou associações (difusos).
@@ -3003,6 +3023,11 @@ Quadro: recurso administrativo, o que a banca troca.
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Processo Administrativo)
 > - FGV, TCE-BA 2013 (Agente Público) → certa: recursos hierárquicos são recebidos em regra sem efeito suspensivo (art. 61); erradas: limite de 2 instâncias (são 3), exigência de caução (SV 21), dirigir direto à autoridade superior (dirige-se à prolatora, 5 dias para reconsiderar) e não conhecimento impedir revisão de ofício (gab. A, p. 81–82).
 > - FGV, Senado Federal 2008 (Analista Legislativo) → certa: o órgão julgador pode agravar a situação do recorrente (*reformatio in pejus*), desde que o cientifique antes para alegações (art. 64, p.u.); erradas: inconstitucionalidade de lei que cobre despesas processuais, inversão da subsidiariedade do art. 69, decadência irrestrita em 5 anos sem ressalvar má-fé e intimação por publicação oficial no rol do art. 50 (gab. C, p. 82).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q26 (gab. E · oficial)
+> **Trecho usado:** "Ato praticado por delegação: a decisão é tida como do delegado (art. 14, § 3º), e cabe recurso hierárquico à autoridade delegante"
+> **Como cobrou:** jurisprudência — STJ MS 17.449: demissão por Ministro delegado admite recurso hierárquico próprio ao Presidente se não vedado
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q26]]
 
 ### Prazos, sanções e prioridade (arts. 66 a 70)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3644,7 +3669,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > - FGV, TJ-TO 2022 (Técnico) → pessoa natural a quem se referem os dados pessoais objeto de tratamento: **titular** (art. 5º, V) (gab. A, p. 33).
 
 ## LGPD — Requisitos do tratamento (arts. 7º a 16)
-- [x] status [dom:: 3] [peso:: 2] [prova:: 1] ✅ 2026-09-22
+- [x] status [dom:: 3] [peso:: 2] [prova:: 2] ✅ 2026-09-22
 
 **Hipóteses de tratamento (art. 7º)** — rol de **dez** hipóteses. (LGPD, p. 11)
 
@@ -3717,6 +3742,16 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > - FGV, SEFAZ Cuiabá 2024 (Auditor Fiscal) → dados sensíveis sem consentimento (art. 11, II, "b"): **tratamento compartilhado de dados necessários à execução, pela administração pública, de políticas públicas** previstas em leis ou regulamentos (gab. D, p. 128).
 > - FGV, DATAPREV 2024 (Analista TI) → dados sensíveis sem consentimento (art. 11, II, "c"): **realização de estudos por órgão de pesquisa**, garantida sempre que possível a anonimização (gab. C, p. 130–131).
 > - FGV, Pref. Niterói 2024 (Analista de Políticas Públicas) → pede a exceção nas hipóteses do art. 7º: o inciso VI abrange processo **judicial, administrativo e arbitral** (a errada restringia a processo judicial) (gab. C, p. 47 e 131).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q23 (gab. C · oficial)
+> **Trecho usado:** "O órgão responde pela segurança e não pode transferir os dados a terceiro em circunstância alguma (§ 2º)"
+> **Como cobrou:** literalidade — LGPD art. 13, § 2º: estudos em saúde pública vedam transferência a terceiro em qualquer circunstância
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q23]]
+
+> [!tip]- Lupa de prova: LGPD art. 13 — estudos em saúde pública
+> **O padrão:** Cobrado em 2 provas (Guarulhos 2026 Q34 e ATRFB 2023 Q23): tratamento por órgãos de pesquisa em saúde pública.
+> **A armadilha:** Achar que o órgão pode transferir dados a terceiros em algum caso ou que a divulgação pode expor dados não sensíveis.
+> **Como resolver:** Art. 13, § 1º (divulgação nunca revela dado pessoal) e § 2º (vedada transferência a terceiro em circunstância alguma).
 
 ## LGPD — Direitos do titular (arts. 17 a 22)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -4516,7 +4551,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, BADESC 2010 → certas I, II e IV: direitos e deveres dos usuários são cláusula essencial; revisão de tarifa pelo equilíbrio; encampação; errada: concessão por prazo indeterminado (gab. D, p. 97).
 
 ### Contrato, terceiros, subconcessão e transferência (arts. 23 a 27)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - **Cláusulas essenciais (art. 23):** objeto, área e prazo; modo e qualidade do serviço; preço e critérios de reajuste e revisão; **direitos e deveres dos usuários**; direitos e deveres das partes; fiscalização; penalidades; casos de extinção; **bens reversíveis**; indenizações; prestação de contas; foro e modo amigável de solução das divergências. Na concessão precedida de obra, também cronograma físico-financeiro e garantia (parágrafo único) (Estratégia, Serviços Públicos, p. 33–34).
 - **Arbitragem (art. 23-A):** o contrato pode prever mecanismos privados de solução de disputas, inclusive a arbitragem, <mark>realizada no Brasil e em língua portuguesa</mark> (questão p. 52–53).
 - **Responsabilidade e terceiros (art. 25):** a concessionária responde por todos os prejuízos causados ao poder concedente, aos usuários ou a terceiros, e a fiscalização **não exclui nem atenua** essa responsabilidade (p. 37). Pode contratar terceiros para atividades **inerentes**, acessórias ou complementares e para projetos associados (§ 1º); esses contratos são de **direito privado**, sem licitação e <mark>sem relação jurídica entre o terceiro e o poder concedente</mark> (§ 2º) (questão p. 82–83).
@@ -4538,6 +4573,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, ENAM 2024 → ADI 2.946: o principal para a Administração é manter as condições da licitação e a continuidade do serviço, não o interesse da concessionária vencedora; errada: transferência "sempre por licitação" (gab. C, p. 75–77).
 > - FGV, CGE-PB 2024 → contratar terceiro para atividade **inerente** é viável, sem licitação, porque não há relação entre o terceiro e o poder concedente (gab. D, p. 82–83).
 > - FGV, ALE-RO 2026 → o contrato pode prever arbitragem, **no Brasil e em português**; erradas: "no Brasil ou no exterior", "salvo a arbitragem", vedação (gab. C, p. 52–53).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q24 (gab. D · oficial)
+> **Trecho usado:** "Transferência da concessão ou do controle societário (art. 27): exige prévia anuência… Não exige nova licitação (ADI 2.946)"
+> **Como cobrou:** jurisprudência — Lei 8.987 art. 27 (dispensa licitação com prévia anuência) × subconcessão art. 26 (exige concorrência)
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q24]]
 
 ### Encargos, intervenção e extinção da concessão (arts. 29 a 39)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -5398,7 +5438,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, DNIT 2024 Analista → item III certo: cabe à autoridade máxima promover **gestão por competências** e designar os agentes das funções essenciais (art. 7º) (gab. C, p. 169).
 
 ### Instrução do processo licitatório (arts. 18 a 27)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 - **Art. 18, caput — o que a fase preparatória abrange:** é caracterizada pelo **planejamento**; compatibiliza-se com o plano de contratações anual (art. 12, VII), sempre que elaborado, e com as leis orçamentárias; abrange: (I) descrição da necessidade fundamentada em **ETP**; (II) definição do objeto por termo de referência, anteprojeto, projeto básico ou executivo; (III) condições de execução e pagamento, garantias e condições de recebimento; (IV) <mark style="background:#fff88f">orçamento estimado, com as composições dos preços</mark>; (V) elaboração do edital; (VI) <mark style="background:#fff88f">minuta de contrato, quando necessária, anexo obrigatório do edital</mark>; (VII) regime de fornecimento, prestação ou execução, observada a economia de escala; (VIII) modalidade, critério de julgamento, modo de disputa e a adequação da combinação desses parâmetros, com o ciclo de vida do objeto; (IX) motivação circunstanciada das condições do edital (qualificação técnica por parcelas de maior relevância ou valor significativo, qualificação econômico-financeira, critérios de pontuação em melhor técnica ou técnica e preço, regras de consórcio); (X) análise dos riscos; (XI) motivação sobre o momento da divulgação do orçamento, observado o art. 24. *(Lei 14.133/2021, PDF p.1)*
 - **Art. 18, §§ 1º a 3º — ETP:** § 1º: evidencia o problema e a melhor solução, para avaliar a viabilidade técnica e econômica, e conterá os 13 elementos (listados no bullet do art. 18 acima). § 2º: <mark style="background:#fff88f">deve conter ao menos os incisos I, IV, VI, VIII e XIII</mark> (necessidade, estimativas de quantidades, estimativa do valor, parcelamento ou não, posicionamento conclusivo) e, quando não contemplar os demais, <span class="g-cond">apresentar as devidas justificativas</span>. § 3º: no ETP para obras e serviços **comuns** de engenharia, se não houver prejuízo para aferir desempenho e qualidade, a especificação pode ser feita só em termo de referência ou projeto básico, dispensada a elaboração de projetos. *(PDF p.1)*
@@ -5609,6 +5649,16 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 2)
 > - **FGV, RFB 2023 (Analista Tributário)** → catálogo eletrônico de padronização no PNCP (água mineral, com termo de referência modelo): se a Administração **não** usar o catálogo, deve **justificar por escrito** e anexar ao processo (art. 19, § 2º); o catálogo e os modelos de minuta estão na lei (art. 19, II e IV), servem ao termo de referência e o federal pode ser adotado por Estados e Municípios (gab. E, p. 220).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q20 (gab. E · oficial)
+> **Trecho usado:** "§ 2º: a não utilização do catálogo ou das minutas exige justificativa por escrito, anexada ao processo"
+> **Como cobrou:** literalidade — Lei 14.133 art. 19, § 2º: não uso do catálogo eletrônico de padronização exige justificativa escrita
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q20]]
+
+> [!tip]- Lupa de prova: Catálogo eletrônico de padronização — justificativa por escrito
+> **O padrão:** Cobrado em 2 provas (Bragança 2026 Q22 e ATRFB 2023 Q20): art. 19, § 2º da Lei 14.133/2021.
+> **A armadilha:** Afirmar que não há previsão de modelos/catálogos padronizados ou que Estados/Municípios não podem adotar o catálogo federal.
+> **Como resolver:** O catálogo é previsto no art. 19, II, pode ser adotado por todos os entes e sua não utilização exige justificativa por escrito nos autos (§ 2º).
 
 ### Modalidades de licitação (arts. 28 a 32)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -6395,7 +6445,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, DNIT 2024 → no modo de disputa **aberto** não cabe **técnica e preço** (art. 56, § 2º) (gab. A, p. 216).
 
 ### Contratação direta (arts. 72 a 75)
-- [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-10-02
+- [x] status [dom:: 1] [peso:: 2] [prova:: 3] ✅ 2026-10-02
 - **Advogado por inexigibilidade (RE 656.558):** é <mark>constitucional</mark>, se preenchidos os requisitos da lei e sem impedimento específico para a contratação (Passo Estratégico, PDF 26, p. 28).
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q44 (gab. E · oficial)
@@ -6578,6 +6628,16 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, Pref. Macaé 2024 → doze contratos de R$ 11 mil de manutenção de veículos no ano: **fracionamento ilegal** da despesa (art. 75, § 1º); "parcelamento" é princípio, não vício, e não há dolo nem erro grosseiro demonstrados. ⚠️ O PDF aponta a falha do enunciado: as unidades gestoras eram diferentes, e o somatório é por unidade gestora (§ 1º, II) (gab. A, p. 210).
 > - FGV, MACAEPREV 2024 Direito → fundação qualificada como **agência executiva**, obra de R$ 150 mil: dispensável, pelo limite **em dobro** (art. 75, § 2º); pagamento preferencialmente por **cartão de pagamento**, com extrato no PNCP (§ 4º); errado o I, porque na fraude o contratado e o agente respondem **solidariamente** (art. 73) (gab. D, p. 209).
 > - FGV, Niterói 2024 Ciências Contábeis → auditoria de contrato emergencial: certos verificar os requisitos da dispensa (art. 72) e a entrega dos insumos; errado comparar com as últimas contratações da própria Secretaria, que não é o parâmetro de preço do art. 23 (gab. C, p. 205).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q17 (gab. A · oficial)
+> **Trecho usado:** "Art. 74 — inexigibilidade … (V) compra ou locação de imóvel cujas características…"
+> **Como cobrou:** literalidade — Lei 14.133 art. 74, V: locação de imóvel singular passou de dispensa (8.666) para inexigibilidade
+> **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q17]]
+
+> [!tip]- Lupa de prova: Locação de imóvel singular mudou de dispensa para inexigibilidade (Lei 14.133)
+> **O padrão:** Cobrado em 3 provas FGV (SEFAZ-ES 2021 Q32, SEFAZ-AM 2022 Q44 e ATRFB 2023 Q17): art. 74, V da Lei 14.133/2021.
+> **A armadilha:** Marcar 'dispensa de licitação' (regra antiga da revogada Lei 8.666/93).
+> **Como resolver:** Na Lei 14.133/2021, compra ou locação de imóvel cujas características de instalações e localização tornam necessária a escolha é **inexigibilidade** (art. 74, V).
 
 ### Princípios (art. 5º)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -7771,7 +7831,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, PGM Macaé 2024 → **não** autoriza alterar a ordem cronológica o pagamento a ME, EPP, agricultor familiar, produtor rural, MEI e cooperativa **sem** demonstrar o risco de descontinuidade, que o art. 141, § 1º, II, exige; as outras alternativas (patrimônio público, sistemas estruturantes, falência, emergência) são hipóteses do § 1º (gab. C, p. 213).
 
 ### Nulidade dos contratos (arts. 147 a 150)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 - **Regime da Nulidade Modulada pelo Interesse Público na Lei 14.133/2021**:
   - A declaração de nulidade de contrato administrativo **não opera de forma cega ou automática**: a autoridade deve ponderar os impactos econômicos e sociais da paralisação contra a manutenção temporária do ajuste (art. 147);
@@ -7824,6 +7884,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
 > - **FGV, RFB 2023 (Analista Tributário)** → nulidade na licitação de um contrato contínuo em execução: preenchidos os requisitos, a Administração pode dar à nulidade **eficácia só no futuro**, pelo tempo de uma nova contratação, **até 6 meses, prorrogável uma vez** (art. 148, § 2º); a nulidade não se sana com a assinatura, e os impactos econômicos e financeiros entram na decisão (art. 147) (gab. D, p. 219).
 > - FGV, TJ-RR 2024 Técnico → anular exige irregularidade **insanável** e avaliação do **interesse público** (art. 147); erradas: qualquer irregularidade anula, defeitos sanados pela assinatura, e nulidade que nunca retroage (gab. E, p. 204).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q25 (gab. D · oficial)
+> **Trecho usado:** "a nulidade só tenha eficácia em momento futuro… por prazo de até 6 meses, prorrogável uma única vez"
+> **Como cobrou:** prazo/número — Lei 14.133 art. 148, § 2º: modulação futura da nulidade até 6 meses + 1 prorrogação
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q25]]
 
 ### Meios alternativos de resolução de controvérsias (arts. 151 a 154)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -8569,7 +8634,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, Sudene 2013 (Analista) → autarquia é criada por lei; EP e SEM têm a criação autorizada em lei (gab. C) (p. 97).
 
 ### Estatais: regime híbrido (controle, responsabilidade, bens, falência, tributos e prescrição)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - **Três graus de direito público** (Estratégia, Estatais, p. 18–21):
   - **exploradora de atividade econômica:** predomina o direito privado (CF, art. 173, § 1º, II); só valem as regras de direito público que a Constituição impuser, expressa ou implicitamente: princípios do art. 37, concurso (art. 37, II), licitação pelo rito da Lei 13.303 (art. 37, XXI; art. 173, § 1º, III) e prestação de contas ao Tribunal de Contas (arts. 70 e 71, II), além do controle do Congresso (art. 49, X);
   - **prestadora de serviço público:** predomina o direito público, sobretudo na atividade-fim (continuidade do serviço);
@@ -8636,6 +8701,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, **Receita Federal 2023 (Analista Tributário)** → hospital SEM estadual, atividade típica de saúde, sem lucro e sem concorrência: tem **imunidade recíproca**; erradas: integra a Fazenda Pública, responde só por culpa, bens penhoráveis (gab. B) (p. 80).
 > - FGV, MP-MS 2013 (Técnico) → SEM federal: só é certo que é de direito privado; não tem foro na Justiça Federal nem isenção de impostos federais (gab. A) (p. 98).
 > - FGV, SEFAZ-RJ 2011 (Analista de Controle Interno) → empresa pública federal: direito privado, da indireta, sob controle do TCU (MS 25.092) (gab. C) (p. 102).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q18 (gab. B · oficial)
+> **Trecho usado:** "Os 3 requisitos (STF, ACO 3410): serviço público, ausência de intuito de lucro e atuação sem concorrência"
+> **Como cobrou:** jurisprudência — SEM estadual de saúde sem lucro e sem concorrência goza de imunidade tributária recíproca
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q18]]
 
 ### Estatais: pessoal e administradores (Lei 13.303, art. 17)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -9091,7 +9161,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, CM Salvador 2017 → eleita **deputada federal**: afastada do cargo municipal, sem receber a remuneração dele (gab. A, p. 259); MP-RJ 2016 → afastado para o mandato, o tempo conta para tudo, **exceto promoção por merecimento** (gab. D, p. 268).
 
 ### Remuneração e subsídio (arts. 37, X a XV e XVIII, e 39)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - **Espécies (p. 124–125):** remuneração ou vencimentos (vencimento básico + vantagens) para servidores; **subsídio** em parcela única, vedado somar gratificação, adicional, abono, prêmio ou verba de representação, <mark>obrigatório para membros de Poder, mandatários, Ministros e Secretários</mark> (art. 39, § 4º) e facultativo para servidores de carreira (art. 39, § 8º); salário para empregados; proventos para aposentados (Estratégia, Agentes Públicos, p. 125). Os policiais da segurança pública recebem por subsídio (art. 144, § 9º) (p. 130). O subsídio não abrange as parcelas **indenizatórias** (questão p. 238).
 - **Fixação por lei específica (art. 37, X):** cada Poder tem a sua iniciativa; o subsídio de deputados federais, senadores, Presidente, Vice e Ministros é fixado por **decreto legislativo**. Vencimento não se fixa por convenção coletiva (Súmula 679 do STF). Critérios do art. 39, § 1º: natureza, grau de responsabilidade e complexidade dos cargos, requisitos para a investidura e peculiaridades dos cargos (p. 127–128).
 - **Revisão geral anual:** sempre na mesma data e sem distinção de índices; repõe a inflação, não é aumento; projeto de iniciativa do **chefe do Executivo** de cada ente, para todos os Poderes. O Judiciário <mark>não pode</mark> obrigar o envio do projeto, conceder indenização pela falta de revisão nem fixar o índice; basta o Executivo explicar de forma fundamentada por que não propôs (RE 565.089, Tema 19; RE 843.112, Tema 624) (p. 128–129).
@@ -9122,6 +9192,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, PC-SC 2024 Delegado → a remuneração dos policiais da segurança pública **deve ser subsídio**; erradas: fixação por decreto, irredutibilidade só de agentes políticos (gab. B, p. 237); TCE-GO 2024 → o subsídio **não abarca as parcelas indenizatórias** (gab. E, p. 238).
 > - FGV, TJ-AL 2017 → o Judiciário **não aumenta** vencimentos por isonomia (gab. E, p. 261); Canaã dos Carajás 2025 → **não** é critério do art. 39, § 1º: "a formação e as experiências anteriores de cada servidor" (gab. D, p. 208).
 > - FGV, Niterói 2015 Fiscal de Tributos → a administração fazendária e seus servidores fiscais têm **precedência** sobre os demais setores, na forma da lei (gab. B, p. 270).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q21 (gab. C · oficial)
+> **Trecho usado:** "O Judiciário não pode obrigar o envio do projeto, conceder indenização… basta o Executivo explicar de forma fundamentada"
+> **Como cobrou:** jurisprudência — STF Temas 19 e 624: omissão na revisão geral anual não gera indenização, mas impõe dever de fundamentação
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q21]]
 
 ### Estabilidade, vitaliciedade e aposentadoria compulsória (arts. 40 e 41)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -9268,7 +9343,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, AL-TO 2024 Procurador → ⚠️ aposentadoria **declarada ilegal** e servidor de volta ao cargo = **reversão**, segundo a FGV; e quem volta ao cargo de origem pela reintegração do titular = recondução (gab. C, p. 61–62).
 
 ### Aproveitamento, reintegração e recondução (arts. 28 a 32; CF, art. 41, §§ 2º e 3º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - **Aproveitamento:** retorno do servidor **em disponibilidade** (cargo extinto ou declarado desnecessário, CF, art. 41, § 3º, com remuneração proporcional ao tempo de serviço), em cargo de atribuições e vencimentos **compatíveis** com o anterior (art. 30). Só para o **estável**. É <mark>vinculado para os dois lados</mark>: havendo vaga, a Administração aproveita; se o servidor não entrar em exercício no prazo, o aproveitamento fica sem efeito e a disponibilidade é **cassada**, salvo doença comprovada por junta médica (art. 32), e a cassação é penalidade (art. 127, IV) (Estratégia, Lei 8.112 Parte 1, p. 17).
 - **Reintegração:** quando a **demissão é invalidada**, por decisão **judicial ou administrativa**, o servidor volta ao cargo de origem ou ao resultante de sua transformação, <mark>com ressarcimento de todas as vantagens</mark> (CF, art. 41, § 2º; art. 28) (p. 17).
   - Cargo **extinto** → fica em **disponibilidade** até o aproveitamento (art. 28, § 1º).
@@ -9308,6 +9383,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, Niterói 2014 (adaptada) e OAB 2013 → reintegrado o demitido sem defesa, a ocupante concursada é **reconduzida** ao cargo de origem, sem indenização, ou aproveitada (gab. C, p. 79 e 86).
 > - FGV, DPE-RO 2025 → demissão de João invalidada por decisão **administrativa**, Maria nomeada para a vaga: João é **reintegrado** e Maria pode ser posta em disponibilidade (gab. C, Agentes Públicos, p. 204); MP-RJ 2019 → demissão invalidada por sentença: o estável que ocupava a vaga é **reconduzido**, sem indenização, aproveitado ou posto em disponibilidade (gab. C, p. 252).
 > - ⚠️ FGV, TJ-SC 2014 → caso de reintegração com o cargo ocupado por Marcos, nomeado no último concurso: **anulada**, porque o enunciado não diz se Marcos é estável (gabarito preliminar A, disponibilidade proporcional; o sumário do PDF registra C por erro) (p. 77–78).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q15 (gab. D · oficial)
+> **Trecho usado:** "O estável que assume cargo inacumulável pede vacância (posse em outro cargo inacumulável), não exoneração"
+> **Como cobrou:** exceção — Lei 8.112 arts. 29, I e 33, VIII: vacância permite recondução ao cargo federal se inabilitada no estágio estadual
+> **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q15]]
 
 ### Posse, exercício e jornada (arts. 7º e 13 a 19)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -9357,7 +9437,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, Abreu e Lima 2024 (adaptada) → estágio probatório de **3 anos** (gab. B, Agentes Públicos, p. 226); Cuiabá 2015 → todas corretas: 3 anos; avaliação de idoneidade moral, aptidão e disciplina; iniciativa, responsabilidade e dedicação (gab. E, p. 265).
 
 ### Vacância (arts. 33 a 35)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - **Sete hipóteses (art. 33):** exoneração, demissão, promoção, readaptação, aposentadoria, <mark>posse em outro cargo inacumulável</mark> e falecimento. Rompem o vínculo: exoneração, demissão e falecimento; alteram ou criam outro: promoção, readaptação, aposentadoria e posse em cargo inacumulável (Estratégia, Lei 8.112 Parte 1, p. 35–36).
   - ⚠️ <mark>Promoção e readaptação são provimento e vacância ao mesmo tempo</mark> (p. 36). Ascensão e transferência não existem mais (p. 38). Remoção e licenças **não** geram vacância.
 - **Demissão** é penalidade (art. 127, III), por PAD; **exoneração** não é punição (p. 36).
@@ -9368,6 +9448,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, TRE-PA 2010 → gera vacância: **falecimento**; erradas: ausência de 3 dias, licença-maternidade, licença temporária, ascensão (gab. D, p. 89).
 > - FGV, OAB 2013 → não gera vacância: **licença para trato de interesse particular** (gab. D, p. 90).
 > - FGV, TRF1 2024 Técnico → exoneração por iniciativa da Administração cabe ao nomeado que **não entra em exercício no prazo**; erradas: acumulação ilícita, infração punível com suspensão, incontinência pública, gerência de sociedade (essas são casos de punição) (gab. A, Lei 8.112 Parte 3, p. 64–65).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q15 (gab. D · oficial)
+> **Trecho usado:** "O estável que assume cargo inacumulável pede vacância (posse em outro cargo inacumulável), não exoneração"
+> **Como cobrou:** exceção — Lei 8.112 arts. 29, I e 33, VIII: vacância permite recondução ao cargo federal se inabilitada no estágio estadual
+> **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q15]]
 
 
 ### Remoção e mandato (arts. 36 e 94)
@@ -9906,6 +9991,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, ENAM 2024 → insubordinação grave provada, servidor com bons antecedentes: ação **improcedente**, a autoridade não podia aplicar pena menor (Súmula 650) (gab. E, p. 68–70).
 > - FGV, OAB 2015 → estável pode ser demitido por **PAD com ampla defesa** (gab. C, p. 91–92).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q22 (gab. A · oficial)
+> **Trecho usado:** "começa quando a autoridade competente para instaurar conhece o fato; interrompe-se… volta a correr por inteiro depois de 140 dias"
+> **Como cobrou:** prazo/número — Lei 8.112 art. 142 + Súmula 635/STJ: 5 anos da ciência + interrupção no PAD + retomada após 140 dias
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q22]]
+
 ### Sindicância e afastamento preventivo (arts. 143 a 147)
 - [ ] status [dom:: 0] [peso:: 2]
 - **Dever de apurar (art. 143):** a autoridade que souber de irregularidade é <mark>obrigada a apurá-la imediatamente</mark>, por sindicância ou PAD, com ampla defesa (SUDENE 2013, p. 92–93).
@@ -10103,7 +10193,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, ENAM 2024 (1º Exame) → condenação culposa transitada em 2020, defesa pede extinção da multa na execução: rejeitar; a revogação da modalidade culposa não alcança o trânsito em julgado nem a execução (gab. D) (p. 201).
 
 ### Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
 - **Sujeitos passivos (art. 1º, §§ 5º a 7º):** (a) administração direta e indireta dos três Poderes de todos os entes, inclusive estatais que exploram atividade econômica; (b) entidade privada que receba subvenção, benefício ou incentivo, fiscal ou creditício, de entes públicos; (c) entidade privada para cuja criação ou custeio o erário haja concorrido ou concorra, ⚠️ com o ressarcimento <mark style="background:#fff88f">limitado à repercussão do ilícito sobre a contribuição dos cofres públicos</mark>. Exemplo do PDF: a entidade recebeu R$ 10 milhões públicos e R$ 15 milhões privados e os dirigentes desviaram R$ 20 milhões; o ressarcimento pela LIA para em R$ 10 milhões. Entram aí Sistema S, OS e Oscip (Estratégia, Improbidade, p. 20–21). O sujeito passivo pode propor a ação como "pessoa jurídica interessada" (Estratégia, Improbidade, p. 20).
 - **Agente público (art. 2º):** conceito amplo: agente político, servidor e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por qualquer forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades do art. 1º (exemplos do PDF: mesário, estagiário, temporário, dirigente de paraestatal) (Estratégia, Improbidade, p. 23–25).
@@ -10147,8 +10237,13 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, MP-RJ 2019 (Oficial) → oficial recebe propina para certificar que não achou a intimada; os dois cometem improbidade, ela como particular (gab. D) (p. 160). ⚠️ Mesma redação antiga ("se beneficiou").
 > - FGV, CGU 2021 (Auditoria) → ONG com subvenção da União, dirigente com dolo: cabe ação contra a ONG e o dirigente, equiparado a agente público (STJ) (gab. D) (p. 216).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q19 (gab. B · oficial)
+> **Trecho usado:** "VIII - aceitar emprego, comissão ou exercer atividade de consultoria… / Multa civil equivalente ao acréscimo"
+> **Como cobrou:** literalidade — LIA arts. 3º, 9º, VIII e 12, I: consultoria remunerada a contribuinte sob análise = enriquecimento ilícito (ambos respondem)
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q19]]
+
 ### Enriquecimento ilícito (art. 9º)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Escala das espécies:** enriquecimento ilícito (art. 9º, sanções mais rígidas) > lesão ao erário (art. 10) > princípios (art. 11). Se a conduta cabe em mais de uma, o agente responde só pela mais grave: a lesão ao erário fica absorvida pelo enriquecimento (Estratégia, Improbidade, p. 36, 39).
 - **Rol:** os arts. 9º e 10 mantêm "e notadamente" e são <mark style="background:#fff88f">exemplificativos</mark>; o art. 11 passou a "caracterizada por uma das seguintes condutas" e é ⚠️ <mark style="background:#fff88f">taxativo</mark> (Estratégia, Improbidade, p. 37–38).
@@ -10191,6 +10286,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, SSP-AM 2022 → PMs recebem propina para tolerar narcotráfico: enriquecimento ilícito, com suspensão dos direitos políticos até 14 anos (gab. D) (p. 148).
 > - FGV, CGU 2021 (AFFC) → patrimônio desproporcional à renda (art. 9º, VII): enriquecimento ilícito, assegurada ao agente a prova da origem lícita (gab. C) (p. 151).
 > - FGV, IMBEL 2021 (Comprador) → exercer consultoria para quem tem interesse atingível pelas atribuições é enriquecimento ilícito; as demais alternativas eram do art. 10 (gab. C) (p. 157).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q19 (gab. B · oficial)
+> **Trecho usado:** "VIII - aceitar emprego, comissão ou exercer atividade de consultoria… / Multa civil equivalente ao acréscimo"
+> **Como cobrou:** literalidade — LIA arts. 3º, 9º, VIII e 12, I: consultoria remunerada a contribuinte sob análise = enriquecimento ilícito (ambos respondem)
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q19]]
 
 ### Lesão ao erário (art. 10)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -10282,7 +10382,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, TJDFT 2022 (Oficial de Justiça) → revelar segredo com risco à segurança: multa até 24 vezes e proibição de contratar, isolada ou cumulativamente (gab. A) (p. 212).
 
 ### Sanções (arts. 12, 20 e 21)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Art. 12, caput:** as sanções independem do ressarcimento integral do dano (se efetivo) e das sanções penais, civis e administrativas, e são aplicadas <mark style="background:#fff88f">isolada ou cumulativamente</mark>, conforme a gravidade; a dosimetria é do juiz (constitucional, ADIs 7156 e 7236). ⚠️ O ressarcimento saiu da lista de penas: é obrigação civil, devida sempre que houver dano efetivo (Estratégia, Improbidade, p. 69–70).
 - **Art. 21:** a aplicação das sanções independe (I) de dano efetivo, salvo para o ressarcimento e para as condutas do art. 10; (II) da aprovação ou rejeição das contas pelo controle interno ou pelo Tribunal ou Conselho de Contas. Os atos dos órgãos de controle serão considerados quando tiverem fundamentado a conduta do agente, e as provas produzidas lá entram na convicção do juiz (§§ 1º e 2º) (Estratégia, Improbidade, p. 70).
@@ -10342,6 +10442,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, CM Fortaleza 2024 → afastamento cautelar por até **90 dias, prorrogável uma vez** por igual período (gab. E) (p. 203).
 > - FGV, CGE-PB 2024 → multa ineficaz pela situação econômica do réu: pode ir **até o dobro** (gab. A) (p. 210).
 > - FGV, MP-GO 2021 (Promotor) → servidor que se aposentou durante a ação: não cabe cassação da aposentadoria, por falta de previsão expressa (gab. C) (p. 217). ⚠️ O STJ passou a admitir a cassação como consequência da perda da função (MS 26.106-DF, 5/6/2025, já na nota); o gabarito de 2021 não vale mais.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q19 (gab. B · oficial)
+> **Trecho usado:** "VIII - aceitar emprego, comissão ou exercer atividade de consultoria… / Multa civil equivalente ao acréscimo"
+> **Como cobrou:** literalidade — LIA arts. 3º, 9º, VIII e 12, I: consultoria remunerada a contribuinte sob análise = enriquecimento ilícito (ambos respondem)
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q19]]
 
 ### Independência das instâncias e declaração de bens
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]

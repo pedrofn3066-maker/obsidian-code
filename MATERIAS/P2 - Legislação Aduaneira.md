@@ -8,6 +8,8 @@ pontos: 10
 origem: RFB 2023 (FGV)
 prioridade: crítico
 status: esqueleto
+cssclasses:
+  - estudo
 ---
 
 # Legislação Aduaneira
@@ -855,7 +857,7 @@ status: esqueleto
 > - [[P2 - Comércio Internacional#Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação]]: os métodos do valor aduaneiro (nota ainda em esqueleto).
 
 ### II: fato gerador e seu momento
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Fato gerador:** <mark>entrada de mercadoria estrangeira no território aduaneiro</mark> (art. 72): é o elemento **espacial**. Como é impossível saber o instante exato em que o navio ou o avião cruzou a fronteira, a lei fixa o **momento** (elemento temporal) para o cálculo (art. 73) (p. 26). Para o STJ, o fato gerador ocorre na entrada, mas <mark>se aperfeiçoa com o registro da DI</mark> no regime comum (REsp 362.910/PR) (p. 26-27).
 - **Momentos do art. 73:**
@@ -944,6 +946,11 @@ status: esqueleto
 > **Na prova:** na **Q52** do AFRFB 2023 (FGV), "para fins de cálculo", a resposta foi a **data do registro da DI** no Siscomex; as erradas trocaram por descarga, extravio, licenciamento e **desembaraço**. A questão gêmea do Analista 2023 (FGV) deu a mesma resposta, contra licenciamento, desembarque, abandono, perdimento e retorno de exportação temporária (p. 74-77).
 > **O erro clássico:** cair no **desembaraço** (é o fim do despacho, não o fato gerador) ou na **descarga/entrada física** (é o elemento espacial, não o momento do cálculo).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q57 (gab. B · oficial)
+> **Trecho usado:** "Art. 73. Para efeito de cálculo do imposto, considera-se ocorrido o fato gerador: I - na data do registro da DI…"
+> **Como cobrou:** literalidade — RA art. 73, I: momento do fato gerador do II para cálculo = data do registro da DI no Siscomex
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q57]]
+
 ### II: não ocorrência e não incidência
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1019,7 +1026,7 @@ status: esqueleto
 > - [[#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]: é na conferência final de manifesto que o extravio aparece e vira exigência contra o transportador.
 
 ### II: sujeitos e mercadoria não identificada
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Sujeito ativo:** a **União** (CF, art. 153, I; CTN, art. 119). ⚠️ "A RFB é o sujeito ativo" = <mark style="background:rgba(255,0,0,0.25)">errado</mark>: a Receita é órgão, sem personalidade jurídica (item de 2026, p. 46).
 - **Contribuintes** (art. 104): (I) o **importador**, <mark>qualquer pessoa que promova a entrada</mark> de mercadoria estrangeira no território aduaneiro (aquele em nome de quem se registra a declaração); (II) o **destinatário de remessa postal** indicado pelo remetente; (III) o **adquirente de mercadoria entrepostada** (p. 42-43).
@@ -1099,6 +1106,11 @@ status: esqueleto
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)]]: o contribuinte do II no CTN (art. 22: importador ou equiparado e arrematante).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q59 (gab. A · oficial)
+> **Trecho usado:** "Art. 104. É contribuinte do imposto: (…) II - o destinatário de remessa postal internacional…"
+> **Como cobrou:** rol/lista fechada — RA art. 104, II (contribuinte) × arts. 105–106 (responsáveis: transportador, depositário, encomendante)
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q59]]
 
 ### II: regimes de tributação simplificada, especial e unificada
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1296,7 +1308,7 @@ status: esqueleto
 > - [[P2 - Comércio Internacional#Políticas de comércio exterior do Brasil e financiamento às exportações]]: ex-tarifário como instrumento de política industrial (nota ainda em esqueleto).
 
 ### II: imunidades e exame de similaridade
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - O RA traz **uma só** imunidade do II: <mark>livros, jornais, periódicos e o papel destinado a sua impressão</mark> (art. 211-A; CF, art. 150, VI, "d"). Controle: **registro especial** na RFB de quem comercializa, importa ou adquire esse papel; desviar a finalidade gera responsabilidade pelos tributos (art. 211-B) (p. 63-64).
 - **Literalidade × STF** (p. 64-66): as importações por entes federativos e autarquias, partidos políticos e instituições de educação ou assistência social aparecem no RA como **isenção** (art. 136, I, "a" e "b"). Para o STF, a imunidade alcança os impostos em geral, inclusive o II: imunidade recíproca de Município importador (AI 518.405 AgR) e de entidade assistencial sem fins lucrativos que incorpora o bem ao patrimônio e o usa nas finalidades (RE 626.293; AI 481.586 AgR). Na prova: literalidade → **isenção**; jurisprudência → **imunidade**.
@@ -1366,6 +1378,11 @@ status: esqueleto
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: a imunidade recíproca e a das entidades assistenciais na jurisprudência do STF, incluindo a SV 57 (livro eletrônico).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q61 (gab. C · oficial)
+> **Trecho usado:** "No Analista 2023 (FGV), a imunidade do livro alcançava os componentes eletrônicos que integram unidade didática…"
+> **Como cobrou:** jurisprudência — STF / RA art. 211-A: imunidade cultural alcança componentes eletrônicos destinados exclusivamente a unidade didática com fascículos
+> **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q61]]
 
 ### II: restituição e compensação
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1464,7 +1481,7 @@ status: esqueleto
 > **O erro clássico:** estender a taxa à exportação ou ligar o fato gerador a um evento físico (chegada, atracação) em vez do registro.
 
 ### Imposto de Exportação (RA, arts. 212 a 217)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Extrafiscal:** a política é desonerar a exportação, então o IE tem <mark>alíquota zero para quase toda a pauta</mark>; serve, por exemplo, para segurar a venda externa e evitar desabastecimento (o exemplo do arroz) (p. 144).
 - **Alíquota:** a CAMEX relaciona as mercadorias sujeitas ao imposto (art. 212, § 2º) e fixa a alíquota; o STF julgou constitucional essa atribuição, que <mark style="background:rgba(255,0,0,0.25)">não é privativa do Presidente da República</mark> (RE 570.680/RS). A alíquota é de **30%**, podendo ser reduzida ou aumentada, com <mark>teto de 150%</mark> (art. 215) (p. 144-145, 147).
@@ -1509,8 +1526,13 @@ status: esqueleto
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)]]: o IE no CTN.
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q60 (gab. C · oficial)
+> **Trecho usado:** "Base de cálculo (art. 214): preço normal… o preço à vista FOB ou posto na fronteira é indicativo"
+> **Como cobrou:** literalidade — RA art. 214: base de cálculo do IE = preço normal em livre concorrência internacional (valor FOB)
+> **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q60]]
+
 ### IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Princípios:** extrafiscal; <mark style="background:rgba(255,0,0,0.25)">não</mark> respeita legalidade (alíquota) nem anterioridade, mas <mark>respeita a noventena</mark>. Alíquotas por **decreto do Presidente** (TIPI, Decreto 11.158/2022), e não pela CAMEX (p. 162-163).
 - **Reforma** (segundo o PDF, p. 163): tudo vale para fatos geradores até 31/12/2026; a partir de 2027 o IPI tem <mark>alíquota zero, salvo produtos com industrialização incentivada na ZFM</mark> (ADCT, art. 126, III, "a"; LC 214, arts. 439 a 457); o IPI não é extinto, e é vedado IPI e IS sobre o mesmo produto.
@@ -1573,6 +1595,16 @@ status: esqueleto
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IPI]]: o IPI no mercado interno (RIPI), inclusive o que não é industrialização (Q40 da RFB 2023).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q63 (gab. E · oficial)
+> **Trecho usado:** "Art. 238. O fato gerador do imposto, na importação, é o desembaraço aduaneiro…"
+> **Como cobrou:** literalidade — RA arts. 238 e 571: fato gerador do IPI na importação é o desembaraço aduaneiro (etapa final do despacho)
+> **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q63]]
+
+> [!tip]- Lupa de prova: Fato gerador do IPI-Importação = desembaraço (5 erros no caderno)
+> **O padrão:** Cobrado na ATRFB 2023 Q63 (`dom:: 0` + 5 erros recentes): separar fato gerador (desembaraço) de momento do recolhimento (registro da DI).
+> **A armadilha:** Trocar desembaraço aduaneiro pelo registro da DI (que é do II) ou pela entrega da mercadoria.
+> **Como resolver:** II = entrada (cálculo no registro da DI, art. 73); IPI-Importação = **desembaraço aduaneiro** (art. 238), embora recolhido no registro (art. 242).
 
 ### IPI na importação: isenções, imunidade e suspensão (RA, arts. 243 a 247)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2204,7 +2236,7 @@ status: esqueleto
 > Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
 
 ### Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Controle aduaneiro:** competência da RFB sobre tudo o que entra e sai do território aduaneiro. Tem finalidade <mark>extrafiscal</mark> (segurança, saúde, combate a contrabando, descaminho, fraude e **concorrência desleal**); a arrecadação é finalidade <mark style="background:rgba(255,0,0,0.25)">subsidiária</mark> (p. 3-5).
 - **Despacho de importação:** procedimento que verifica a <mark>exatidão dos dados declarados</mark> pelo importador em relação à mercadoria, aos documentos e à legislação (art. 542).
@@ -2309,6 +2341,11 @@ status: esqueleto
 > - [[#II: fato gerador e seu momento]]: o registro da declaração como fato gerador do II.
 > - [[#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]]: o registro tira a espontaneidade até o desembaraço.
 > - [[#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]]: os recintos de zona primária e secundária dos prazos.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q70 (gab. A · oficial)
+> **Trecho usado:** "Art. 543. Toda mercadoria procedente do exterior, importada a título definitivo ou não, sujeita ou não ao pagamento do II…"
+> **Como cobrou:** literalidade — princípio da universalidade do despacho aduaneiro de importação (RA art. 543)
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q70]]
 
 ### Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3923,7 +3960,7 @@ status: esqueleto
 > - [[#Infrações e penalidades aduaneiras]]: a multa de 10% do art. 709 entre as multas aduaneiras.
 
 ### Admissão temporária para utilização econômica (RA, arts. 373 a 378)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Utilização econômica** (art. 373, § 1º): emprego dos bens na <mark>prestação de serviços a terceiros</mark> ou na <mark>produção de bens destinados a venda</mark>; não serve para proveito próprio do beneficiário (p. 50). Exemplo: máquinas para obra de construção civil.
 - **Pagamento proporcional** (art. 373): impostos federais, PIS/PASEP-Importação e COFINS-Importação, a <mark>1% por mês</mark> do prazo de concessão sobre os tributos originalmente devidos; o restante fica suspenso no termo, com garantia (§§ 3º e 4º) (p. 50, 63).
@@ -3976,6 +4013,11 @@ status: esqueleto
 > - [[#II: fato gerador e seu momento]]: o art. 73, IV.
 > - [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]]: o momento do IBS e da CBS na liberação em admissão temporária para utilização econômica (LC 214, art. 67, II).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q64 (gab. D · oficial)
+> **Trecho usado:** "A proporcionalidade… será obtida pela aplicação do percentual de um por cento, relativamente a cada mês…"
+> **Como cobrou:** prazo/número — RA art. 373, §§ 1º e 2º: admissão temporária para utilização econômica paga 1% ao mês
+> **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q64]]
+
 ### Admissão temporária para aperfeiçoamento ativo e Carnê ATA (RA, arts. 380 a 382)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -4012,7 +4054,7 @@ status: esqueleto
 > **O erro clássico:** aceitar transformação no aperfeiçoamento ativo.
 
 ### Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Natureza:** <mark>incentivo à exportação</mark> (art. 383): desonera os insumos empregados ou consumidos na produção de bens exportados ou a exportar; por isso a importação no regime é <mark>dispensada do exame de similaridade</mark> (art. 118) (p. 90).
 - **Modalidades** (art. 383) (p. 90-92):
@@ -4063,6 +4105,11 @@ status: esqueleto
 
 > [!info]- Ponte
 > - [[#II: imunidades e exame de similaridade]]: a dispensa do exame de similaridade no drawback.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q65 (gab. B · oficial)
+> **Trecho usado:** "Competência: suspensão e isenção, SECEX (arts. 386 e 393)… restituição, RFB (art. 397)"
+> **Como cobrou:** competência — drawback: suspensão e isenção = SECEX (Ato Concessório); restituição = RFB
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q65]]
 
 ### Drawback: alcance, ato concessório e regimes atípicos (RA, arts. 384-B, 386 a 387, 393 a 395 e 400 a 402)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4495,7 +4542,7 @@ status: esqueleto
 > - [[#Admissão temporária: conceito, requisitos, prazo e garantia (RA, arts. 353 a 366)]]: o regime espelho, para bem estrangeiro que entra.
 
 ### Exportação temporária: prazo, extinção e descumprimento (RA, arts. 437, 443 a 446 e 724)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Prazo** (art. 437): <mark>até 1 ano</mark>, prorrogável a juízo da autoridade aduaneira até <mark>2 anos no total</mark>; acima de 2 anos, só excepcionalmente, a critério do **Ministro da Fazenda**. Segundo o PDF, o prazo conta do desembaraço, e a IN 1.600 (art. 103, § 1º, II) admite prorrogação até acima de 5 anos (p. 150-151). Contrato de prestação de serviço por prazo certo, arrendamento operacional, aluguel ou empréstimo → <mark>prazo do contrato</mark>, prorrogável na mesma medida (§§ 2º e 3º). Bagagem não tem prazo (§ 5º). ⚠️ "12 meses em todos os casos, prorrogável automaticamente por mais 12" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (ESAF 2018, p. 162-163).
 - **Extinção** (arts. 443 e 444): **reimportação** (a forma natural), **exportação definitiva** (ex. do PDF: guindaste alugado para obra no exterior que o locatário decide comprar) ou <mark>importação de produto equivalente</mark>, só para peça de aeronave isenta e para produto nacional que substitui outro exportado em definitivo e devolvido por defeito (ex. do PDF: peça de ultrassom mandada ao México em garantia, sem conserto, substituída por peça nova) (p. 152). ⚠️ Entregar à Fazenda Nacional <mark style="background:rgba(255,0,0,0.25)">não</mark> extingue a exportação temporária: o bem está fora do País (inédita, p. 156). ⚠️ A reimportação **fora do prazo** também extingue o regime (inédita, p. 158).
@@ -4570,6 +4617,11 @@ status: esqueleto
 > - [[#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: a mesma regra no IPI (art. 238, § 2º).
 > - [[#Termo de responsabilidade e garantia (RA, arts. 758 a 766)]]: a regra geral do termo; aqui o termo vem sem garantia.
 > - [[#Infrações e penalidades aduaneiras]]: onde a multa do art. 724 vai morar quando a ficha 06 for absorvida.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q66 (gab. A · oficial)
+> **Trecho usado:** "Descumprimento (art. 724): multa de 5%… Na volta fora do prazo não há II: a mercadoria não se desnacionalizou"
+> **Como cobrou:** exceção — exportação temporária fora do prazo gera só multa (5%, mín. R$ 500), sem II/IPI (RA art. 74, II)
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q66]]
 
 ### Exportação temporária para aperfeiçoamento passivo (RA, arts. 449 a 457)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -5091,6 +5143,39 @@ status: esqueleto
 
 > [!info]- Ponte
 > - [[#Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)]]: a modalidade de passagem que leva a mercadoria do depósito franco ao país vizinho.
+
+### REPORTO (RA, arts. 471 a 475; Lei 11.033/2004, arts. 13 a 16)
+- [ ] status [dom:: 0] [peso:: 2]
+
+Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária (**REPORTO**): permite a <mark style="background:#fff88f">suspensão do II, IPI, PIS/PASEP-Importação e COFINS-Importação</mark> (e, no mercado interno, IPI, PIS e COFINS) na importação ou aquisição direta de máquinas, equipamentos, peças de reposição e outros bens destinados ao **ativo imobilizado** do beneficiário (Lei 11.033/2004, art. 14; RA, art. 471).
+
+| Aspecto | Regra (Lei 11.033/2004, arts. 14–16; RA, arts. 471–475) |
+| --- | --- |
+| **Beneficiários** | Operador portuário, concessionário de porto organizado, arrendatário de instalação portuária de uso público, **empresa autorizada a explorar instalação portuária de uso privativo misto ou exclusivo (inclusive *offshore*)**, **concessionário de transporte ferroviário**, empresas de dragagem, recintos alfandegados de zona secundária e centros de formação profissional portuária (art. 15 e § 1º; art. 16). ⚠️ Não abrange transporte aéreo. |
+| **Conversão após 5 anos** | Contados do fato gerador: **II e IPI** convertem-se em **isenção** (art. 14, § 1º; RA, art. 473); **PIS e COFINS** convertem-se em **alíquota zero** (art. 14, § 2º; RA, art. 474). |
+| **Condições-chave** | II só para bens **sem similar nacional** (§ 4º); peças de reposição com valor aduaneiro **≥ 20%** do bem principal (§ 9º); quitação de tributos federais e termo de responsabilidade (§ 3º); identificação visual externa em veículos (§ 10). |
+| **Transferência antes de 5 anos** | Exige autorização prévia da RFB + pagamento dos tributos suspensos com juros e multa de mora — dispensado o pagamento se transferido a **outro beneficiário do REPORTO** com novo termo de responsabilidade (art. 14, §§ 5º e 6º; RA, art. 475). |
+| **Vigência atual** | Prorrogado para aquisições e importações efetuadas **até 31/12/2028** (Lei 11.033/2004, art. 16, redação da Lei 14.787/2023). |
+| **Multa por descumprimento** | **50%** do valor aduaneiro ou de aquisição (uso fora da finalidade, não incorporação ao imobilizado ou falta de identificação visual — art. 14, § 11; RA, art. 705), sem prejuízo dos tributos suspensos. |
+
+> [!quote]- Texto literal: Lei 11.033/2004, arts. 14 (§§ 1º, 2º, 4º, 9º e 11) e 15 (Planalto, baixado 2026-12-06)
+> **Art. 14.** Serão efetuadas com suspensão do Imposto sobre Produtos Industrializados - IPI, da Contribuição para o PIS/Pasep, da Contribuição para o Financiamento da Seguridade Social - COFINS e, quando for o caso, do Imposto de Importação - II, as vendas e as importações de máquinas, equipamentos, peças de reposição e outros bens, no mercado interno, quando adquiridos ou importados diretamente pelos beneficiários do Reporto e destinados ao seu ativo imobilizado para utilização exclusiva na execução de serviços de: I - carga, descarga, armazenagem e movimentação de mercadorias e produtos; II - sistemas suplementares de apoio operacional; III - proteção ambiental; IV - sistemas de segurança e de monitoramento de fluxo de pessoas, mercadorias, produtos, veículos e embarcações; V - dragagens; e VI - treinamento e formação de trabalhadores, inclusive na implantação de Centros de Treinamento Profissional.
+> **§ 1º** A suspensão do Imposto de Importação e do IPI converte-se em isenção após o decurso do prazo de 5 (cinco) anos, contado da data da ocorrência do respectivo fato gerador.
+> **§ 2º** A suspensão da contribuição para o PIS/PASEP e da COFINS converte-se em operação, inclusive de importação, sujeita a alíquota 0 (zero) após o decurso do prazo de 5 (cinco) anos, contado da data da ocorrência do respectivo fato gerador.
+> **§ 4º** A suspensão do Imposto de Importação somente será aplicada a máquinas, equipamentos e outros bens que não possuam similar nacional.
+> **§ 9º** As peças de reposição citadas no caput deste artigo deverão ter seu valor aduaneiro igual ou superior a 20% (vinte por cento) do valor aduaneiro da máquina ou equipamento ao qual se destinam, de acordo com a Declaração de Importação - DI respectiva.
+> **§ 11.** Na hipótese de utilização do bem em finalidade diversa da que motivou a suspensão de que trata o caput deste artigo, a sua não incorporação ao ativo imobilizado ou a ausência da identificação citada no § 10 deste artigo, o beneficiário fica sujeito à multa de 50% (cinqüenta por cento) sobre o valor de aquisição do bem no mercado interno ou do respectivo valor aduaneiro.
+> **Art. 15.** São beneficiários do Reporto o operador portuário, o concessionário de porto organizado, o arrendatário de instalação portuária de uso público e a empresa autorizada a explorar instalação portuária de uso privativo misto ou exclusivo, inclusive aquelas que operam com embarcações de *offshore*.
+> **§ 1º** Pode ainda ser beneficiário do Reporto o concessionário de transporte ferroviário.
+
+> [!tip]- Lupa: REPORTO — beneficiários e pegadinhas FGV
+> **A ideia:** o REPORTO nasce como **suspensão** (não isenção imediata) e só vira isenção (II/IPI) ou alíquota zero (PIS/COFINS) depois de **5 anos** no ativo imobilizado.
+> **O passo a passo:** (1) cheque se o ente está no rol (porto organizado, terminal privativo inclusive *offshore*, **ferrovia**, dragagem, recinto de zona secundária); (2) confirme se o bem vai para o imobilizado e não tem similar nacional (para II); (3) descumpriu finalidade ou imobilizado → multa de **50%** (não 100%).
+> **O erro clássico:** a FGV (ATRFB 2023 Q67) afirma que o REPORTO é isenção imediata, exclui o concessionário ferroviário, estende ao transporte aéreo ou dobra a multa para 100%.
+
+> [!info]- Ponte
+> [[P2 - Legislação Aduaneira#Subfaturamento, mercadoria clandestina consumida, RTU e REPORTO (RA, arts. 703 a 705)]] (multa de 50% do art. 705) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q67]]
+
 
 ## Regimes aduaneiros aplicados em áreas especiais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
@@ -6118,7 +6203,7 @@ status: esqueleto
 > - [[#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]: a conferência final do manifesto, onde a falta aparece.
 
 ### Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Conceito (art. 673):** toda ação ou omissão, <mark>voluntária ou involuntária</mark>, de pessoa física ou jurídica, que descumpra norma do RA ou de ato normativo que o complete.
 - **Responsabilidade objetiva:** <mark>salvo disposição expressa em contrário</mark>, independe da intenção do agente e da efetividade, natureza e extensão dos efeitos (par. ún.). Exceção do PDF: o perdimento do art. 689, XI, exige **artifício doloso** (p. 34).
@@ -6209,6 +6294,11 @@ status: esqueleto
 > - [[#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]]: o art. 683 inteiro.
 > - [[#Importação por conta e ordem × por encomenda]]: os responsáveis dos incisos V e VI.
 > - [[P2 - Direito Tributário#Sucessão empresarial, denúncia espontânea e responsabilidade do sócio]]: o CTN, art. 138.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q68 (gab. E · oficial)
+> **Trecho usado:** "Art. 675. As infrações estão sujeitas às seguintes penalidades: I - perdimento do veículo; II - mercadoria; III - moeda; IV - multa; V - sanção adm."
+> **Como cobrou:** rol/lista fechada — literalidade das 5 penalidades aduaneiras do art. 675 do RA
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q68]]
 
 ### Perdimento do veículo (RA, arts. 686 a 688)
 - [ ] status [dom:: 0] [peso:: 2]

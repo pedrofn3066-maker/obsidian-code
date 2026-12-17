@@ -8,6 +8,8 @@ pontos: 8
 origem: RFB 2023 (FGV)
 prioridade: importante
 status: esqueleto
+cssclasses:
+  - estudo
 ---
 
 # Língua Inglesa
@@ -124,7 +126,7 @@ status: esqueleto
 - **Pontes:** [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]].
 
 ### Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Quatro camadas de decodificação textual (p. 16–18):**
   1. **Cognatos verdadeiros** (ex.: *creativity*, *necessity*).
@@ -156,6 +158,16 @@ status: esqueleto
 > A FGV raramente pergunta por cópia literal: ela testa compreensão via **paráfrase lexical de alto registro** (*insufficient* → `wanting`; *must immediately rethink* → `ought to shift promptly`; *divergence* × `on the same page`) e usa textos reais de organismos econômicos internacionais (**IMF**, **WEF**) com vocabulário fiscal/comercial. Em V/F (Q11), cheque primeiro os **conectivos de contraste** (`However`, `But`) e **palavras de polaridade absoluta** (`impervious`, `on the same page`).
 
 - **Pontes:** [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q16]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]] · [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]].
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q16 (gab. A · oficial)
+> **Trecho usado:** "unobtrusive (un- + obtrusive) | quiet (discreto, reservado)"
+> **Como cobrou:** troca de termo — V/F (F–T–F): unobtrusive = quiet; downplayed e eschew invertem o sentido do texto
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q16]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q17 (gab. D · oficial)
+> **Trecho usado:** "Sinônimos preservam a interpretação"
+> **Como cobrou:** conceito — 'frequent and reliable contacts / more frequent dialogue' parafraseado como 'constant interactions'
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q17]]
 
 ### Compreensão de textos não verbais e mistos (cartuns, tirinhas e infográficos)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -794,7 +806,7 @@ status: esqueleto
 - **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]].
 
 ### Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Prefixos (alteram o significado no início da palavra — 15 prefixos do PDF 3, p. 32–33):**
 
@@ -832,6 +844,11 @@ status: esqueleto
 > 2. Na **Q12 AFRFB 2023**, a FGV criou todas as alternativas com palavras que começam por `gar-` (*garrets, garlands, garnets, garrisons*) para testar etimologia e léxico real (*garner* = celeiro → *storing grains*), não semelhança visual.
 
 - **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q12]].
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q18 (gab. B · oficial)
+> **Trecho usado:** "Sufixo -NESS (adjetivo → substantivo abstrato)"
+> **Como cobrou:** troca de termo — antônimo lexical de 'quietness' = 'loudness'
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q18]]
 
 ### Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -961,7 +978,7 @@ status: esqueleto
 - **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[P1 - Língua Inglesa#Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of]].
 
 ### Marcadores de discurso (so, well, anyway, by the way, on the other hand, moreover): organizar, contrastar, mostrar atitude e ordenar
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **O que são (`7. Expressões (Idioms).md`, p. 25):** "placas de sinalização" do discurso: <mark>organizam o texto em segmentos, conectam o que se diz ou se escreve e expressam atitude</mark>. Alguns são mais de diálogo ou entrevista; outros, mais formais, de texto escrito. Na escrita, guiam o leitor, destacam o mais importante e fazem a frase seguinte **retomar** algo já citado.
 
@@ -988,6 +1005,11 @@ status: esqueleto
 > **O erro clássico:** traduzir sempre como "a propósito". Na mesma linha, marcar `account` ou `averral` para `unless` (ATRFB 2023): a pergunta é qual relação a palavra cria (aqui, condição), não o tom do parágrafo.
 
 - **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão]] (`though`, `if`) · [[P1 - Língua Inglesa#Formação de frases, substantivos, pronomes e preposições: mapa de cobrança (43 questões do PDF 2 — 36 FGV)]] (a mesma ATRFB 2023, `unless` = condição) · [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDFs 5 e 6: 53 verbetes + 27 pares de prova)]] (`furthermore = moreover`, `however = contrast`).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q19 (gab. E · oficial)
+> **Trecho usado:** "'unless it can stake a stronger claim…' introduz condition"
+> **Como cobrou:** conceito — conectivo subordinativo 'unless' (a menos que) introduz condição negativa
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q19]]
 
 ### Infinitivo × gerúndio: verbos seguidos de -ING (avoid, enjoy, suggest) × de to + verbo (want, agree, decide)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1848,7 +1870,7 @@ status: esqueleto
 - Ficha RFB/FGV (`fichado` — PDF 8 inteiro absorvido: bateria de 38 questões FGV, quadros de vocabulário e resumo): [[07 - Bateria Comentada, Textos Traduzidos e Vocabulário FGV]]
 
 ### Vocabulário, sinônimos e equivalências FGV (PDF 8: 30 verbetes + 23 pares de prova)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Quadros de vocabulário e sinônimos `8.2` (`8. Questões Comentadas  FGV.md`, p. 106–108).** ↺ = já estava na nota por outro PDF.
 
@@ -1932,8 +1954,28 @@ status: esqueleto
 
 - **Pontes:** [[07 - Bateria Comentada, Textos Traduzidos e Vocabulário FGV]] · [[P1 - Língua Inglesa#Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of]] (`regardless of` = `despite`, Q14) · [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)]] (`curb`, `lawsuit`) · [[P1 - Língua Inglesa#Verbos frasais (phrasal verbs): estrutura, 35 equivalências formais e famílias de to be e to do]] (*throw out* = *do away with*) · [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] (`un-`, `-less`).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q21 (gab. E · oficial)
+> **Trecho usado:** "posição geral do artigo | supportive | ATRFB 2023"
+> **Como cobrou:** conceito — tom favorável do artigo sobre automação portuária = 'supportive' (distratoras negativas: flimsy, gloomy, scornful, awkward)
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q21]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q22 (gab. C · oficial)
+> **Trecho usado:** "as máquinas do 1º parágrafo (sem motorista) | obviate physical exertion"
+> **Como cobrou:** conceito — driverless vehicles / unmanned cranes dispensam esforço físico ('obviate physical exertion')
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q22]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q23 (gab. A · oficial)
+> **Trecho usado:** "Driverless vehicles whizz across | speed | ATRFB 2023"
+> **Como cobrou:** conceito — verbo 'whizz across' expressa velocidade ('speed')
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q23]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q24 (gab. D · oficial)
+> **Trecho usado:** "loom / loom over | intimidar, pairar ameaçadoramente"
+> **Como cobrou:** conceito — verbo 'loom' constrói atmosfera assustadora/intimidadora ('frightening')
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q24]]
+
 ### Bateria FGV (PDF 8): mapa de cobrança (38 questões, 100% FGV — CGU, Senado, CBM-RJ, SEFAZ-MG, ATRFB 2023, EPE e SEDUC-MT)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Inventário do PDF 8 (`8. Questões Comentadas  FGV.md`, 112 p.): 48 questões impressas, 38 diferentes, todas FGV (2021–2025).** Textos em inglês com tradução parágrafo a parágrafo e comentário de cada alternativa.
   - ⚠️ Repetições: a EPE 2024 sai nas p. 64–81 e de novo nas p. 89–97 (como itens 11–16, mesmos gabaritos); a SEDUC-MT 2025, nas p. 82–88 e nas p. 98–105.
@@ -1969,3 +2011,8 @@ status: esqueleto
 > **O erro clássico:** responder o tom do texto inteiro quando a pergunta é sobre uma palavra (ou o contrário), ou escolher `gloomy` só porque o tema é sério.
 
 - **Pontes:** [[07 - Bateria Comentada, Textos Traduzidos e Vocabulário FGV]] · [[P1 - Língua Inglesa#Formação de frases, substantivos, pronomes e preposições: mapa de cobrança (43 questões do PDF 2 — 36 FGV)]] (ATRFB 2023, Texto I, *Trust and audit*) · [[P1 - Língua Inglesa#Marcadores de discurso (so, well, anyway, by the way, on the other hand, moreover): organizar, contrastar, mostrar atitude e ordenar]] (`unless` na ATRFB 2023; `moreover`) · [[P1 - Língua Inglesa#Substantivos: classificação, contáveis × incontáveis, formação do plural e gênero]] (`information`, `research`) · [[P1 - Língua Inglesa#Advérbios: funções, tipos, inversão negativa, adjunct/disjunct/conjunct e pegadinhas FGV (pretty, yet, hard × hardly, every day × everyday)]] (`yet`) · [[P1 - Língua Inglesa#Compreensão de textos não verbais e mistos (cartuns, tirinhas e infográficos)]] (cartaz e tirinha) · [[P1 - Língua Inglesa#Expressões, conectivos e referência: mapa de cobrança (PDF 7: 40 questões, 37 FGV)]] · [[Detalhes/RFB/Inteligência FGV]].
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q20 (gab. C · oficial)
+> **Trecho usado:** "ATRFB 2023 Texto II: I-II-III: só a III (reclaimed land ≠ parched)"
+> **Como cobrou:** troca de termo — reclaimed land (aterro) ≠ parched; huge bets ≠ diffident; map redrawn = sweeping implications
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q20]]

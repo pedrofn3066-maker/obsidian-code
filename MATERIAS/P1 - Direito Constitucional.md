@@ -264,7 +264,7 @@ Para que uma Constituição **não seja apenas um símbolo, ela precisa atender
  Caso não possa mudar nunca, torna-se obsoleta ou perde eficácia prática.
 
 ## - Constituição - Conceito, Estrutura e Classificação;
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 **1. Conceitos da Constituição Federal de 1988**
 
@@ -550,6 +550,11 @@ QUANTO À EXTENSÃO:
 > - **SEFAZ-RJ (2011 · Analista · ID 34227635 · Gab D · p. 98):** **não** tem a mesma hierarquia das espécies do art. 59 o **decreto**.
 > - **SEFAZ-RJ (2008 · Auditor Fiscal · ID 4000789518 · Gab B · p. 99):** elementos **orgânicos**: a divisão dos Poderes e o sistema de governo.
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q13 (gab. D · oficial)
+> **Trecho usado:** "Cesarista / Bonapartista… Semântica (não limita o poder; serve apenas para legitimar e perpetuar…)"
+> **Como cobrou:** conceito — imposta + plebiscito ratificador = cesarista; moldada para grupo dominante = semântica (Loewenstein)
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q13]]
+
 ## - Eficácia, Aplicação e Interpretação das normas constitucionais;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
@@ -698,7 +703,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **CODESP (2010 · Advogado · ID 4001373498 · Gab A · p. 142):** incorreta a afirmativa sobre o princípio da **eficácia integradora**.
 
 ## - Poder Constituinte; 
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 - #dominio/baixo [cad:: 3d] [prox:: 2026-08-24]
 
 **- Poder Constituinte Originário:** cria uma nova ordem constitucional. Segundo Pedro Lenza, também pode ser chamado de inicial, inaugural, genuíno ou de 1º grau; não se destina a alterações do texto constitucional já vigente, mas sim à criação de uma nova Constituição.
@@ -794,6 +799,11 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Das Emendas à Constituição (art. 60 da CF/1988)]]: detalha a tramitação legislativa das PECs e o controle judicial preventivo (via MS de parlamentar) sobre o art. 60, § 4º.
 > - [[P2 - Direito Tributário#Normas Gerais de Direito Tributário (art. 146 da CF/1988)]]: aplicação prática da recepção da Lei 5.172/1966 (CTN) com status de Lei Complementar.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q11 (gab. E · oficial)
+> **Trecho usado:** "Sessão unicameral… maioria absoluta dos membros do Congresso Nacional (art. 3º do ADCT)"
+> **Como cobrou:** conceito — emenda (bicameral, 3/5, limites materiais expressos) × revisão (unicameral, maioria absoluta, sem limites expressos no art. 3º ADCT)
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q11]]
 
 ## - Princípios Fundamentais (art. 1º a 4º);
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
@@ -1381,7 +1391,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - FGV, TCE-PA 2024 (Auditor) → associada × associação: os direitos fundamentais incidem entre particulares, conforme a natureza do direito e da relação (eficácia horizontal) (gab. D, p. 11).
 
 ### Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 *(5. Direitos Individuais e Coletivos, pp. 3–81)*
 
@@ -1570,6 +1580,11 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **PC-AP (2010 · ID 4001375067 · adaptada · Gab Errado · p. 122):** associações e cooperativas "sujeitas à prévia autorização estatal": errado, **independem** de autorização (art. 5º, XVIII).
 > - **Senado (2008 · ID 4001375068 · adaptada · Gab Errado · p. 123):** ingresso na casa, de dia, por ordem do **Presidente de CPI**: errado, é reserva de jurisdição (só o juiz).
 > - **Senado (2008 · ID 4001389145 · adaptada · Gab Certo · p. 124):** assegurado o acesso à informação e resguardado o sigilo da fonte: certo.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q10 (gab. A · oficial)
+> **Trecho usado:** "Tema 280 do STF (RE 603.616): entrada forçada em domicílio sem mandado só com fundadas razões"
+> **Como cobrou:** jurisprudência — aparência/roupas não bastam; achado posterior de drogas não convalida invasão sem fundadas razões prévias
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q10]]
 
 ### Garantias Constitucionais Processuais e Penais (art. 5º, XXXIV a LXVII)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -3666,7 +3681,7 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > - **Pref. Niterói (2018 · Analista · ID 2096035330 · Gab E · p. 202):** EC estadual impondo subteto único do TJ também a **deputados estaduais e agentes municipais**: **parcialmente inconstitucional** (art. 37, § 12 exclui deputados estaduais e alcança só o Estado/DF).
 
 ### Dos Servidores Públicos (arts. 39 a 41 da CF/1988)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 5]
 Resumo tec:
 - #tec/resumo 
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2981).
@@ -3960,6 +3975,16 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 12)
 > - FGV, TCE-RR 2025 (Auditor) → lei municipal pode pôr comissionado no RGPS e dar critério próprio ao servidor com deficiência; **não** pode criar RPPS novo (gab. D, p. 44).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q9 (gab. A · oficial)
+> **Trecho usado:** "Art. 39, § 9º (EC 103/2019): proíbe a incorporação de vantagens de caráter temporário…"
+> **Como cobrou:** literalidade — vedação constitucional absoluta à incorporação de função de confiança/cargo em comissão ao cargo efetivo
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q9]]
+
+> [!tip]- Lupa de prova: Vedação à incorporação de função/cargo em comissão (art. 39, § 9º)
+> **O padrão:** Cobrado em 5 provas (incluindo ATRFB 2023 Q09): literalidade da EC 103/2019.
+> **A armadilha:** Admitir incorporação mediante lei complementar, lei ordinária ou previsão no regime jurídico da categoria.
+> **Como resolver:** O art. 39, § 9º proíbe expressamente a incorporação de vantagens temporárias ou de função/comissão à remuneração do cargo efetivo — sem exceção legal.
 
 ### Organização da Administração Pública (Direta e Indireta)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -4586,7 +4611,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - FGV, SEFAZ-PR 2025 (Auditor Fiscal) → MP de processo civil: o vício é só o **objeto**; projeto ainda em votação não a impede, e a lei de conversão sem mudanças é promulgada pelo Congresso (gab. C, p. 31).
 
 ### Reforma Constitucional e Emendas (art. 60)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Legitimidade (limites formais subjetivos — art. 60, I a III):** **(I)** **1/3**, no mínimo, dos membros da Câmara (171) ou do Senado (27); **(II)** Presidente da República; **(III)** **mais da metade das Assembleias Legislativas** (mínimo 14), manifestando-se cada uma pela **maioria relativa** de seus membros. ⚠️ **Não existe iniciativa popular** para PEC federal *(PDF 13, pp. 116–131)*.
 - **Procedimento e promulgação (limites formais objetivos — art. 60, §§ 2º, 3º e 5º):** discutida e votada em **cada Casa**, em **dois turnos**, aprovada se obtiver em ambos **3/5** dos votos dos respectivos membros (308 deputados / 49 senadores). **Promulgada pelas Mesas da Câmara e do Senado** (sem sanção ou veto presidencial!). Emenda de redação na Casa revisora só exige retorno à Casa iniciadora se **alterar o sentido normativo** (STF). Matéria de PEC **rejeitada ou havida por prejudicada** não pode ser objeto de nova proposta na **mesma sessão legislativa** (§ 5º — vedação absoluta, diferente do art. 67 para leis).
@@ -4655,6 +4680,11 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **FGV (2023 · adaptada · ID 4001376881 · Gab Certo · p. 156):** **cláusulas pétreas implícitas**: titularidade do poder constituinte originário, do poder reformador e o procedimento de emenda.
 > - **FGV (2023 · adaptada · ID 4001376882 · Gab Errado · p. 156):** errado: segundo o STF, **não é possível** EC convocando nova assembleia constituinte revisora (procedimento de reforma é cláusula pétrea implícita).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q11 (gab. E · oficial)
+> **Trecho usado:** "Sessão unicameral… maioria absoluta dos membros do Congresso Nacional (art. 3º do ADCT)"
+> **Como cobrou:** conceito — emenda (bicameral, 3/5, limites materiais expressos) × revisão (unicameral, maioria absoluta, sem limites expressos no art. 3º ADCT)
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q11]]
+
 ## Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-10-02
 
@@ -4694,7 +4724,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 <mark style="background:rgba(240, 200, 0, 0.2)">Congresso susta atos que exorbitem do poder regulamentar</mark>
 
 ### - Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)
-- [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-02
+- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-02
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/403?indice=1&materia=1951)
 
 - **Súmula 347 do STF:** reafirmada como compatível com a CF/88. O Tribunal de Contas pode **afastar no caso concreto** (*incidenter tantum*) a norma inconstitucional, se imprescindível ao controle externo; <mark>não faz controle abstrato</mark> (Passo Estratégico, PDF 32, p. 91; PDF 15, p. 7). Ver [[P1 - Direito Administrativo#Tribunais de Contas: competências, registro e execução]].
@@ -4770,8 +4800,13 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - FGV, TCE-BA 2023 (Auditor) → registro de aposentadoria: passados 5 anos da chegada ao tribunal, não pode mais negar; dentro do prazo, pode negar sem contraditório prévio (gab. D, p. 25).
 > - FGV, RFB 2023 (Analista-Tributário) → mais de 5 anos da chegada ao TCU: ato considerado **registrado** (Tema 445); o prazo não corre da concessão (gab. E, p. 26).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q5 (gab. E · oficial)
+> **Trecho usado:** "prazo de cinco anos… a contar da chegada do processo à respectiva Corte de Contas"
+> **Como cobrou:** jurisprudência — STF Tema 445 (RE 636.553): 5 anos contam da chegada do processo ao TCU, não da concessão inicial
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q5]]
+
 ### - Sistema de Controle Interno (art. 74 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2635?indice=1&materia=1951)
 
 > [!quote]- Texto literal: art. 74, caput, incisos I a IV e §§ 1º e 2º (Planalto)
@@ -4794,6 +4829,11 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
 > - FGV, STN 2024 (Auditor Federal) → controle interno que sabe da irregularidade e não avisa o externo responde **solidariamente** (gab. E, p. 18).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q8 (gab. B · oficial)
+> **Trecho usado:** "II - comprovar a legalidade e avaliar os resultados… IV - apoiar o controle externo"
+> **Como cobrou:** competência — CF art. 74, II e IV × art. 71, X: controle interno apoia sem subordinação; sustar ato é do TCU
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q8]]
 
 ### - Tribunais de Contas Estaduais, Distrital e Municipais
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-02
@@ -5363,7 +5403,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 
 
 ### Competências do STF, STJ, Justiça Federal e Demais Justiças (arts. 101 a 126)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Supremo Tribunal Federal — STF (arts. 101 e 102):** **11 Ministros**, brasileiros **natos**, entre **35 e 70 anos** (EC 122/2022), notável saber jurídico e reputação ilibada; **escolhidos e nomeados pelo Presidente da República** após aprovação por **maioria absoluta do Senado Federal**. Competências previstas em *numerus clausus* na CF *(PDF 15, pp. 42–65)*.
   - **Originária (art. 102, I):** ADI/ADC/ADPF; infrações penais comuns do Presidente, Vice, congressistas, Ministros do STF e PGR; crimes comuns e de responsabilidade de Ministros de Estado e Comandantes (ressalvado conexo com Presidente → Senado), membros de Tribunais Superiores, TCU e chefes de missão diplomática; litígios entre **Estado estrangeiro/organismo internacional e a União, Estado, DF ou Território** (⚠️ contra **Município** ou residente no País vai para **Juiz Federal**, art. 109, II!); conflitos de competência envolvendo **Tribunal Superior** (art. 102, I, *o*); **ações contra o CNJ e o CNMP** (art. 102, I, *r* — STF: qualquer ação contra deliberação positiva; **deliberação negativa** que mantém ato do TJ local vai à **Justiça Estadual**); extradição; reclamação por descumprimento de **Súmula Vinculante** (art. 103-A, § 3º).
@@ -5519,6 +5559,11 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - FGV, CAGE-RS 2025 (Auditor) → ação contra o INSS na Justiça estadual: só se a comarca não for sede de vara federal **e a lei autorizar** (gab. C, p. 57).
 > - FGV, CGM Cuiabá 2025 (Auditor) → só comissionado é do **RGPS**: ação previdenciária na Justiça estadual, se a lei autorizar (gab. C, p. 58).
 > - FGV, Pref. Nova Iguaçu 2024 (Analista) → STF, originária: extradição pedida por Estado estrangeiro (gab. D, p. 59).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q6 (gab. D · oficial)
+> **Trecho usado:** "causas entre Estado estrangeiro/organismo internacional e Município… Juiz Federal → ROC direto para o STJ"
+> **Como cobrou:** competência — CF arts. 109, II e 105, II, c: 1º grau Juiz Federal, ROC (fundamentação livre) direto ao STJ
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q6]]
 
 ### Dos Precatórios (art. 100 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-09-27
@@ -5862,7 +5907,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - FGV, SEFAZ-AM 2024 (Auditor do Tesouro Estadual) → o MP participa da definição dos limites na LDO; **não** envia a proposta direto ao Legislativo; sem proposta no prazo, valem os valores da LOA vigente, ajustados aos limites da LDO (gab. A, p. 17).
 
 #### - Funções Institucionais (Ministério Público)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3212?indice=1&materia=1951)
 
 > [!quote]- Texto literal: art. 129, caput, incisos I a IX (Planalto)
@@ -5879,6 +5924,11 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - FGV, CGM Niterói 2024 (Auditor) → o MP pode investigar crime e requisitar informação pública a secretaria municipal (gab. C, p. 19).
 > - FGV, Pref. Rio de Janeiro 2023 (Fiscal de Rendas) → ACP do MP sobre **FGTS**: cabe, pela relevância social, ainda que os titulares sejam determináveis (gab. C, p. 20).
 > - FGV, RFB 2023 (Analista-Tributário) → o MP atua em poluição e em desvio de recurso público; barulho que só atinge um vizinho, não (gab. B, p. 22).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q7 (gab. B · oficial)
+> **Trecho usado:** "promover o inquérito civil e a ação civil pública… § 1º não impede a de terceiros"
+> **Como cobrou:** competência — CF art. 129, III e § 1º: MP atua em meio ambiente e improbidade sem impedir Ação Popular; fora de conflito individual disponível
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q7]]
 
 #### - Composição do Ministério Público
 - [ ] status [dom:: 2] [peso:: 2]
@@ -6145,7 +6195,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **DPE-RJ (2014 · ID 1500820979 · Gab A · p. 113):** nomeação do irmão do Prefeito (nepotismo, SV 13): **reclamação** diretamente no STF, esgotada a via administrativa.
 
 ### Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 - **Regras processuais da ADI no STF (Passo Estratégico, PDFs 27 e 32):**
   - **Legitimidade:** aferida <mark style="background:#fff88f">na propositura</mark>; perder a representação parlamentar depois não exclui o partido (PDF 32, p. 11).
   - **Prazo:** não há prescrição nem decadência (PDF 32, p. 67).
@@ -6219,8 +6269,18 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - FGV, ADAB 2024 (Técnico) → Mesa de Assembleia Legislativa pode propor ADI (gab. A, p. 27).
 > - FGV, TJ-RN 2023 (Analista) → quem tem legitimidade é o **governador**: assina a inicial sozinho ou com o procurador-geral do Estado (gab. E, p. 32).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q14 (gab. D · oficial)
+> **Trecho usado:** "alcança lei municipal e lei anterior à CF/88… Fungibilidade ADI × ADPF"
+> **Como cobrou:** jurisprudência — não cabe ADI contra lei municipal pré-constitucional (1987), mas STF admite recebimento como ADPF
+> **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q14]]
+
+> [!tip]- Lupa de prova: Lei municipal pré-constitucional — ADI × ADPF (fungibilidade)
+> **O padrão:** Cobrado em 3 provas (incluindo ATRFB 2023 Q14): objeto vedado em ADI mas cabível em ADPF.
+> **A armadilha:** Admitir ADI por 'relevância social' ou inventar remessa do STF para o Tribunal de Justiça.
+> **Como resolver:** Lei municipal e lei anterior à CF/88 não cabem em ADI; cabem em ADPF, e o STF admite fungibilidade quando preenchidos os requisitos.
+
 ### ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 **Função e subsidiariedade:** protege **preceito fundamental** (não qualquer norma constitucional — só os "pilares" do sistema: princípios fundamentais, cláusulas pétreas, direitos fundamentais) violado por ato do Poder Público, de **qualquer esfera federativa** e **qualquer época** — é o que diferencia a ADPF da ADI: alcança lei **municipal** e lei **anterior à CF/88** (⚠️ ADI genérica não serve para lei pré-constitucional, porque ali o problema é revogação por incompatibilidade, não inconstitucionalidade superveniente — mas a ADPF serve justamente para isso). **Princípio da subsidiariedade**: só cabe **quando não houver outro meio eficaz** de sanar a lesividade — é a última trincheira, não a primeira opção.
 
@@ -6248,10 +6308,23 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - FGV, ADAB 2024 (Técnico) → lei municipal no STF, por via direta: **ADPF** (gab. B, p. 26).
 > - FGV, Pref. Rio de Janeiro 2023 (Fiscal de Rendas) → cabe ADPF para declarar constitucional lei **estadual** e contra decreto de graça; **não** cabe contra veto (gab. C, p. 29).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q14 (gab. D · oficial)
+> **Trecho usado:** "alcança lei municipal e lei anterior à CF/88… Fungibilidade ADI × ADPF"
+> **Como cobrou:** jurisprudência — não cabe ADI contra lei municipal pré-constitucional (1987), mas STF admite recebimento como ADPF
+> **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q14]]
+
 ### Efeitos das Decisões e Modulação Temporal
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 **<mark class="prova" style="background:rgba(0,170,170,0.28)">Regra geral do controle concentrado (Lei 9.868/99 e 9.882/99):** efeito **erga omnes** (vale para todos, não só as partes) e **vinculante</mark>** — vincula os **demais órgãos do Judiciário** e a **Administração Pública direta e indireta**, em todas as esferas (federal, estadual, municipal). ⚠️ **Não vincula:** o **próprio STF** (que pode revisar seu entendimento, respeitada a segurança jurídica) nem o **Poder Legislativo** no exercício de sua função **típica** de legislar — do contrário, o Legislativo ficaria proibido para sempre de editar lei de conteúdo igual ao já declarado inconstitucional, o que "fossilizaria" a Constituição.
+
+**Quóruns na ADI/ADC (Lei 9.868/1999, arts. 22, 23 e 27):** <mark style="background:#fff88f">instalação = mínimo de 8 Ministros</mark> (art. 22); <mark style="background:#fff88f">decisão (regra *ex tunc*) = mínimo de 6 Ministros</mark> (maioria absoluta — art. 23); **modulação de efeitos** (*ex nunc* / futuro) = **2/3 = 8 Ministros** (art. 27). Se não houver maioria e faltarem Ministros em número que possa influir, suspende-se o julgamento (art. 23, p.u.).
+
+> [!quote]- Texto literal: Lei 9.868/1999, arts. 22, 23 e 27 (Planalto, baixado 2026-12-17)
+> **Art. 22.** A decisão sobre a constitucionalidade ou a inconstitucionalidade da lei ou do ato normativo somente será tomada se presentes na sessão pelo menos oito Ministros.
+> **Art. 23.** Efetuado o julgamento, proclamar-se-á a constitucionalidade ou a inconstitucionalidade da disposição ou da norma impugnada se num ou noutro sentido se tiverem manifestado pelo menos seis Ministros, quer se trate de ação direta de inconstitucionalidade ou de ação declaratória de constitucionalidade.
+> **Parágrafo único.** Se não for alcançada a maioria necessária à declaração de constitucionalidade ou de inconstitucionalidade, estando ausentes Ministros em número que possa influir no julgamento, este será suspenso a fim de aguardar-se o comparecimento dos Ministros ausentes, até que se atinja o número necessário para prolação da decisão num ou noutro sentido.
+> **Art. 27.** Ao declarar a inconstitucionalidade de lei ou ato normativo, e tendo em vista razões de segurança jurídica ou de excepcional interesse social, poderá o Supremo Tribunal Federal, por maioria de dois terços de seus membros, restringir os efeitos daquela declaração ou decidir que ela só tenha eficácia a partir de seu trânsito em julgado ou de outro momento que venha a ser fixado.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q73 (gab. B · preliminar)
 > **Trecho usado:** "Regra geral do controle concentrado (Lei 9.868/99 e 9.882/99): efeito erga omnes (vale para todos, não só as partes) e vinculante"
@@ -6267,6 +6340,16 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 27)
 > - FGV, TJ-RN 2023 (Oficial de Justiça) → modular efeitos exige **2/3** dos membros; maioria absoluta não basta (gab. D, p. 30).
 > - FGV, MPE-RJ 2025 (Técnico) → efeito em regra *ex tunc*: a lei perde efeito desde a **edição** (gab. E, p. 33).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q12 (gab. E · oficial)
+> **Trecho usado:** "Efeito temporal — regra é ex tunc… Modulação de efeitos (art. 27, Lei 9.868/99)"
+> **Como cobrou:** prazo/número — ADI: regra ex tunc com maioria absoluta = 6 Ministros (Lei 9.868/99, arts. 22–23); 2/3 só para modular
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q12]]
+
+> [!tip]- Lupa de prova: Quóruns em ADI — 8 instalação, 6 decisão, 8 (2/3) modulação
+> **O padrão:** Cobrado em 2 provas (incluindo ATRFB 2023 Q12): efeitos temporais e quóruns da Lei 9.868/99.
+> **A armadilha:** Trocar o quórum da regra ex tunc (maioria absoluta = 6 Ministros) pelo de modulação (2/3 = 8 Ministros).
+> **Como resolver:** Instalar = 8; declarar inconstitucional (regra ex tunc) = 6 (maioria absoluta); modular efeitos (ex nunc/futuro) = 8 (2/3).
 
 ### Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -6471,7 +6554,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
     
 ### Dos Impostos da União (arts. 153 e 154 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3217?indice=1&materia=457)
 
 > [!quote]- Texto literal: art. 153, caput e incisos (Planalto)
@@ -6503,6 +6586,16 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: quadro e texto literal dos §§ 1º a 5º do art. 153 (Executivo e alíquotas, IR, IPI, ITR com Município que opta, ouro).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q1 (gab. D · oficial)
+> **Trecho usado:** "o Poder Executivo pode alterar alíquotas… do II, IE, IPI e IOF / CAMEX (RE 570.680)"
+> **Como cobrou:** jurisprudência — alteração de alíquota do IE por órgão colegiado do Executivo nos limites da lei (não privativa do Presidente)
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q1]]
+
+> [!tip]- Lupa de prova: Alteração de alíquota por órgão colegiado (CAMEX)
+> **O padrão:** Cobrado em 2 provas (incluindo ATRFB 2023 Q01): art. 153, § 1º + RE 570.680.
+> **A armadilha:** Restringir a alteração de alíquota do II/IE/IPI/IOF privativamente ao Presidente da República ou chamá-la de delegação legislativa.
+> **Como resolver:** A faculdade é do Poder Executivo como um todo (pode ser exercida por órgão colegiado como a CAMEX), dentro dos limites da lei.
 
     
 ### Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)
@@ -6751,7 +6844,7 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 
 
 ### Emendas parlamentares impositivas e transferências especiais (art. 166, §§ 9º a 20, e art. 166-A)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Individuais impositivas:** aprovadas até **2% da RCL do exercício anterior** ao do encaminhamento do projeto; **metade** para ações e serviços públicos de **saúde**. **De bancada** (estadual): execução obrigatória até 1% da RCL. As duas garantem a destinação a bases eleitorais.
 - **Emendas a Estados, DF e Municípios (art. 166-A):** **transferência especial** (repasse direto ao ente, **sem convênio**, aplicado em programações finalísticas do Executivo beneficiado, vedado pessoal e dívida) × **transferência com finalidade definida** (vinculada à programação, em áreas de competência constitucional da União).
@@ -6773,9 +6866,14 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - **TCM-SP (2015 · Agente de Fiscalização · ID 1642550520 · Gab B · p. 77):** emendas não podem indicar como fonte a anulação de despesa com o **serviço da dívida**.
 > - **TJ-AM (2013 · ID 1569380646 · Gab D · p. 80):** as emendas podem tratar da **correção de erros ou omissões**.
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q2 (gab. A · oficial)
+> **Trecho usado:** "transferência especial (repasse direto ao ente, sem convênio…)"
+> **Como cobrou:** literalidade — CF art. 166-A, I, § 1º e § 2º, I: recursos pertencem ao ente no ato da transferência, sem convênio
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q2]]
+
 
 ### Calamidade pública nacional e regime extraordinário fiscal (arts. 167-B a 167-G)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Decretação:** pelo **Congresso Nacional**, por iniciativa privativa do Presidente da República (art. 49, XVIII). Durante a calamidade, a **União** adota regime extraordinário fiscal, financeiro e de contratações para atender às necessidades dela decorrentes (art. 167-B), não todos os entes.
 - **O que o regime permite:** processos simplificados de contratação de pessoal temporário e emergencial (art. 167-C); dispensa da **regra de ouro** durante a integralidade do exercício financeiro em que vigore a calamidade (art. 167-E). **Não** permite criar despesa obrigatória de caráter continuado (as dispensas do art. 167-D valem para despesas sem esse caráter).
@@ -6786,6 +6884,11 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > [!example]- Questões FGV — Calamidade e regime extraordinário (PDF 19, cap. 19.5 — 2 questões FGV)
 > - **RFB (2023 · Analista Tributário · ID 4001335576 · Gab E · p. 60):** só a assertiva 3 está certa (operações de crédito acima das despesas de capital durante todo o exercício); erradas a 1 (quem decreta é o Congresso) e a 2 (o regime extraordinário é da União, não de todos os entes).
 > - **TCU (2021 · Auditor Federal de Controle Externo · ID 4000990956 · Gab D · p. 70):** corretas 1 (competência do Congresso), 2 (contratação temporária simplificada) e 4 (crédito acima das despesas de capital); errada a 3 (aumento de despesa obrigatória de caráter continuado).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q4 (gab. E · oficial)
+> **Trecho usado:** "Decretação: pelo Congresso Nacional, por iniciativa privativa do Presidente… dispensa da regra de ouro"
+> **Como cobrou:** competência — CF arts. 49, XVIII, 167-B e 167-E: CN decreta calamidade nacional, regime só da União, afasta regra de ouro no exercício todo
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q4]]
 
 # Bloco E:
 
@@ -7664,7 +7767,7 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - [[P1 - Direito Constitucional#Financiamento da educação: art. 212, Fundeb, escolas não públicas e PNE (arts. 212 a 214)]]: o art. 213, § 2º (apoio à pesquisa e à extensão), base da cobrança na especialização.
 
 ### Dever do Estado com a educação e sistemas de ensino (arts. 208 a 211)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Dever do Estado (art. 208):**
   - <mark>educação básica obrigatória e gratuita dos 4 aos 17 anos</mark>, também para quem não teve acesso na idade própria;
@@ -7724,6 +7827,11 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)]]: a ADI 4.439 (ensino religioso confessional), pelo lado da liberdade religiosa.
 > - O aprofundamento dos arts. 6º e 7º da mesma nota (`### - Direitos Sociais e dos Trabalhadores`) já trata da creche até 5 anos (art. 7º, XXV).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q3 (gab. C · oficial)
+> **Trecho usado:** "educação básica obrigatória e gratuita dos 4 aos 17 anos…"
+> **Como cobrou:** literalidade — CF art. 208, I e II: obrigatoriedade dos 4 aos 17 anos (invalida regra que faculta abandono aos 16)
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q3]]
 
 ### Financiamento da educação: art. 212, Fundeb, escolas não públicas e PNE (arts. 212 a 214)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -8538,7 +8646,7 @@ Quadro: quem legisla ou decide, por assunto (súmulas acima).
 > - [[P1 - Direito Constitucional#Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)]] — os julgados sobre criação de municípios e regiões metropolitanas.
 
 ### Jurisprudência: direitos e garantias fundamentais
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 5–15 (súmulas) e p. 16–20 (julgados).
 
@@ -8639,6 +8747,16 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > **Trecho usado:** "SV 21: é inconstitucional exigir depósito ou arrolamento prévios para admitir recurso administrativo."
 > **Como cobrou:** jurisprudência — a certa diz: "inadmissível, ensejando o cabimento de reclamação, por contrariedade a súmula vinculante, após esgotamento das vias administrativas."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q3]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q10 (gab. A · oficial)
+> **Trecho usado:** "Tema 280 do STF (RE 603.616): entrada forçada em domicílio sem mandado só com fundadas razões"
+> **Como cobrou:** jurisprudência — aparência/roupas não bastam; achado posterior de drogas não convalida invasão sem fundadas razões prévias
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q10]]
+
+> [!tip]- Lupa de prova: Inviolabilidade de domicílio — Tema 280/STF
+> **O padrão:** Cobrado em 3 provas (incluindo ATRFB 2023 Q10): entrada forçada sem mandado por suspeita de tráfico.
+> **A armadilha:** Validar a invasão porque foram encontradas drogas lá dentro (descoberta posterior) ou com base em aparência/vestimenta.
+> **Como resolver:** Sem mandado, exige-se fundadas razões prévias (justificáveis a posteriori); o achado posterior não convalida a entrada ilícita.
 
 ### Jurisprudência: remédios constitucionais
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-12-08
@@ -8766,7 +8884,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q1]]
 
 ### Jurisprudência: Tribunais de Contas
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 11–14 (súmulas) e p. 32–34 (julgados). A SV 3 (contraditório e ampla defesa perante o TCU) está registrada em `P1 - Direito Administrativo`, e o julgado ADI 825/AP, que consta do resumo, já está nesta nota.
 
@@ -8800,6 +8918,11 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#- Tribunais de Contas Estaduais, Distrital e Municipais]] — Súm. STF 653 e os julgados sobre Tribunais de Contas estaduais e municipais.
 > - [[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)]] — Súm. STF 6 e 347 e os julgados sobre competências de julgamento e prazo.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q5 (gab. E · oficial)
+> **Trecho usado:** "prazo de cinco anos… a contar da chegada do processo à respectiva Corte de Contas"
+> **Como cobrou:** jurisprudência — STF Tema 445 (RE 636.553): 5 anos contam da chegada do processo ao TCU, não da concessão inicial
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q5]]
 
 ### Jurisprudência: Executivo, Judiciário e Funções Essenciais
 - [ ] status [dom:: 1] [peso:: 2]

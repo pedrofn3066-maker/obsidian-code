@@ -108,7 +108,7 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 
 
 ## -  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.
-- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-09-12
+- [x] status [dom:: 1] [peso:: 3] [prova:: 3] ✅ 2026-09-12
 
  **ILM (Information Lifecycle Management)**, ou **Gestão do Ciclo de Vida da Informação**, é um conjunto de políticas, processos e tecnologias usados para gerenciar as informações (dados) ao longo de todo o seu ciclo de vida – desde a criação até a destruição. O ILM busca garantir que os dados sejam armazenados, acessados e descartados de forma eficiente, segura e em conformidade com regulamentos e políticas organizacionais.
 
@@ -189,6 +189,16 @@ A transformação de dados é um processo no qual os dados brutos são modificad
 > **Trecho usado:** "Remoção de Outliers | Identificação e eliminação de valores anômalos que distorcem a análise. | Usar quando outliers prejudicam a precisão do modelo ou análise."
 > **Como cobrou:** conceito — a certa diz: "padronizar formatos mediante expressões regulares para unificar CNPJ, valores monetários e datas em padrões consistentes, tratamento de dados faltantes através de análise contextual para decidir …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q76]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q56 (gab. B · oficial)
+> **Trecho usado:** "Redução de Dimensionalidade | PCA (Análise de Componentes Principais)"
+> **Como cobrou:** conceito — objetivo principal do PCA = redução de dimensionalidade (distratoras: discretização, normalização, padronização)
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q56]]
+
+> [!tip]- Lupa de prova: PCA — objetivo principal × pré-requisitos
+> **O padrão:** Cobrado em 3 provas (incluindo ATRFB 2023 Q56): distinguir técnicas de transformação de dados.
+> **A armadilha:** Confundir padronização/normalização (que costumam ser feitas *antes* do PCA) com o objetivo principal do PCA.
+> **Como resolver:** PCA = **redução de dimensionalidade**; padronização e normalização são escalonamento; discretização cria faixas.
 
 ##  4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-21
@@ -840,7 +850,7 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 
 
 ## Aprendizado de máquina: tipos de aprendizado e tipos de problema
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 4]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 5]
 
 **Machine Learning** permite que sistemas aprendam padrões a partir de dados para realizar **previsões, classificações ou agrupamentos** sem que todas as regras sejam explicitamente programadas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 3).
 
@@ -918,6 +928,11 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 > - **FGV, SEFAZ-AM 2022 (Técnico da Fazenda)** → dados sem rótulo e padrões ocultos por semelhança: **não supervisionado** (gab. E) (ML, p. 216).
 > - FGV, TJ-RO 2021 → a área que melhora com a experiência a partir de dados de treinamento é o **machine learning**; motor de inferência de sistema especialista não aprende (gab. E) (ML, p. 215).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q57 (gab. E · oficial)
+> **Trecho usado:** "K-médias … K-medoides … DBSCAN … GMM / Regressão linear prevê valor contínuo"
+> **Como cobrou:** exceção — Regressão Linear é supervisionado (não agrupamento/clustering)
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q57]]
+
 
 ## Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
@@ -981,7 +996,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 *(p. 89)*
 
 ## Clusterização: K-Means, DBSCAN e SOM
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
 
 | Algoritmo | Características |
 | --- | --- |
@@ -1045,6 +1060,16 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 > - **FGV, SEFAZ-ES 2021 (Auditor Fiscal) → estabelecer faixas de faturamento para agrupar empresas por porte = algoritmos de clusterização (gab. B) (p. 122).**
 > - FGV, Câmara dos Deputados 2023 → o Silhouette examina separação e coesão dos agrupamentos (gab. A) (p. 113).
 > - FGV, Nova Iguaçu 2024 → agrupamento: similares no mesmo grupo, distintos em grupos diferentes (gab. D) (p. 108); detalhe em Data Mining.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q57 (gab. E · oficial)
+> **Trecho usado:** "K-médias … K-medoides … DBSCAN … GMM / Regressão linear prevê valor contínuo"
+> **Como cobrou:** exceção — Regressão Linear é supervisionado (não agrupamento/clustering)
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q57]]
+
+> [!tip]- Lupa de prova: Separação supervisionado × não supervisionado (clustering)
+> **O padrão:** Cobrado em 4 provas (incluindo ATRFB 2023 Q57, com 4 erros recentes no caderno): identificar qual algoritmo não é de agrupamento.
+> **A armadilha:** Misturar Regressão Linear (supervisionado, prevê valor contínuo) com K-Means, K-Medoids, DBSCAN e GMM (todos clustering).
+> **Como resolver:** Agrupamento (clustering) = sem rótulo (K-Means, K-Medoids, DBSCAN, GMM); Regressão e Classificação = supervisionados.
 
 ## Regras de Associação: Apriori e FP-Growth
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1183,7 +1208,7 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 
 
 ## Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q72 (gab. A · oficial)
 > **Trecho usado:** "Sensibilidade (revocação, recall): dos realmente positivos, quantos achou? VP ÷ (VP + FN)" (Estratégia RFB · ML, p. 153; tabela de métricas abaixo)
@@ -1257,6 +1282,16 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 > - FGV, CVM 2024 → deixar de examinar um caso complexo custa caro (falso negativo): **revocação** (gab. B) (ML, p. 185).
 > - FGV, CGE-PB 2024 (Auditor) → equilibrar precisão e recall na detecção de fraude: **F1-score** (gab. B) (ML, p. 182).
 > - FGV, INPE 2024 → MAE de cinco previsões: soma dos erros absolutos ÷ 5 = **0,3** (gab. E) (ML, p. 186).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q60 (gab. C · oficial)
+> **Trecho usado:** "F1-score | média harmônica de precisão e sensibilidade"
+> **Como cobrou:** cálculo — matriz de confusão (VP=80, FP=15, FN=20): F1 = 2·VP/(2·VP+FP+FN) = 160/195 ≈ 0,82
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q60]]
+
+> [!tip]- Lupa de prova: F1-Score direto da matriz de confusão
+> **O padrão:** Cobrado em 2 provas FGV (AFRFB 2023 Q72 e ATRFB 2023 Q60, `dom:: 1`): cálculo numérico a partir de VP, VN, FP e FN.
+> **A armadilha:** Incluir VN na conta ou fazer média aritmética simples entre Precisão e Recall em vez da média harmônica.
+> **Como resolver:** Use a forma direta `F1 = 2·VP / (2·VP + FP + FN)` — evita arredondamento intermediário e ignora VN.
 
 
 ## Transfer learning
@@ -1577,7 +1612,7 @@ Aplicações: responder perguntas, redigir textos, traduzir, resumir documentos,
 > - FGV, MACAEPREV 2024 → coerência em conversas longas: **mecanismo de atenção** (mais parâmetros, BPE e fine-tuning não rotulado são distratores) (gab. C) (IA, p. 202).
 
 ### Conceitos básicos, níveis de análise e sumarização
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Processamento de Linguagem Natural (PLN)** é a área da inteligência artificial que combina linguística, estatística, aprendizado de máquina e ciência da computação para permitir que computadores <mark>compreendam, interpretem, analisem e gerem linguagem humana</mark> de forma automática — em **texto e fala** (incluindo sistemas de recuperação de informações, assistentes virtuais, tradução, sumarização, classificação e reconhecimento de voz) *(Estratégia RFB · PLN, p. 6, 17, 110–111)*.
 
@@ -1630,6 +1665,11 @@ Sumarização (geração de resumos) *(p. 17–18)*:
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]]: a IA simbólica (regras/sistemas especialistas) e a IA moderna que fundamentam os paradigmas de PLN.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q62 (gab. D · oficial)
+> **Trecho usado:** "Significado | Semântica | significado associado à estrutura sintática; resolução de ambiguidades"
+> **Como cobrou:** conceito — PLN/NLP: Análise Semântica trata de significado e resolução de ambiguidades
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q62]]
 
 ### Pré-processamento, POS Tagging e NER
 - [ ] status [dom:: 0] [peso:: 2]

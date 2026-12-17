@@ -430,6 +430,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#Remover, limpar, inserir e atualizar]] (`MATERIAS/P2 - Fluência de Dados BD.md:1058-1063`)
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1058-1063` (TEC · SQL, p. 9-11; baseado só na nota)
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q70 (gab. D, oficial) cobrou `DELETE ... WHERE` com subconsultas EXISTS/IN · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q70]]
 >
 > > [!question]- 13/11 15:39 · Fluência de Dados BD · Treino de SQL pela /slot S5 P4 (estilo FCC, item ilustrativo, sem lastro de prova) — esvaziar a tabela inteira mantendo a estrutura, com melhor desempenho, é TRUNCATE
 > > Um analista precisa eliminar todas as linhas de uma tabela, mantendo a estrutura dela no banco e com o melhor desempenho. O comando adequado é
@@ -1046,6 +1048,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#NoSQL]] — **já estava no cofre**: tabela "Chave/Valor: cache, sessões, alta velocidade" e o comentário dessa mesma afirmativa (linhas 490–492). Nada a grifar agora.
 > > > **Fonte:** TEC #3076438 · comentário do TEC (cita Aerospike e dev.to) · cofre `MATERIAS/P2 - Fluência de Dados BD.md:490`
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q68 (gab. B, oficial) cobrou o mesmo modelo NoSQL Key-Value (velocidade e ausência de esquema) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q68]]
 >
 > > [!question]- 22/10 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (Analista de Políticas Públicas, SEPLAG Niterói, 2024) — Recuperação: paginação de sombra
 > > No contexto de recuperação de transações em banco de dados, a paginação de sombra é a técnica que mantém as informações originais modificadas por uma transação que foi cancelada.

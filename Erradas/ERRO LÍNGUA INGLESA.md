@@ -63,6 +63,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]]
 > > > **Fonte:** `MATERIAS/P1 - Língua Inglesa.md:828` e `:832` · FGV 2023 RFB (Gerais) Q12
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q25 (gab. B, oficial) cobrou polissemia/vocabulário FGV (`swathe` → `cloth`) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q25]]
 
 ### 12/12
 
@@ -147,6 +149,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]]
 > > > **Fonte:** `MATERIAS/P1 - Língua Inglesa.md:152` · `Questoes/Provas/FGV 2023 - RFB - Auditor-Fiscal (Gerais).md:312`
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q21 (gab. E, oficial) cobrou posição geral/tom do texto (`supportive`) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q21]]
 >
 > > [!question]- 12/12 17:17 · Língua Inglesa · Treino de falsos cognatos pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — comprehensive é abrangente, não compreensivo
 > > "The ministry released a **comprehensive** review of the customs rules." The word in bold means
@@ -231,6 +235,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]]
 > > > **Fonte:** `MATERIAS/P1 - Língua Inglesa.md:246`, `:258` · PDF (1. Noções Iniciais de Inglês, p. 116–120)
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q25 (gab. B, oficial) cobrou polissemia FGV (`swathe` → `cloth`) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q25]]
 >
 > > [!question]- 12/12 18:49 · Língua Inglesa · Treino de vocabulário fiscal pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — customs duties são impostos aduaneiros (levies), não dívidas (reincidente)
 > > "The company paid customs **duties** on the imported machinery." The word in bold is closest in meaning to

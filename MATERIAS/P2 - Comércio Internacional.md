@@ -8,6 +8,8 @@ pontos: 8
 origem: RFB 2023 (FGV)
 prioridade: importante
 status: esqueleto
+cssclasses:
+  - estudo
 ---
 
 # Comércio Internacional
@@ -2670,7 +2672,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - [[P2 - Legislação Aduaneira#Interrupção do despacho e exigência fiscal (RA, art. 570; Tema 1.042 do STF)]]: exigência de provas complementares durante a conferência aduaneira.
 
 ### Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Regra de ouro (p. 17–21):** em regra, o valor aduaneiro compreende o preço da mercadoria **+** os custos necessários para trazê-la **até o porto/aeroporto alfandegado de descarga ou ponto de fronteira alfandegado** (base **CIF** adotada pelo Brasil). Gastos **posteriores** à entrada no território aduaneiro ficam **fora**, <mark>desde que destacados na documentação comprobatória</mark>.
 - **Acréscimos obrigatórios ao preço efetivamente pago ou a pagar (`AVA`, art. 8º, § 1º — p. 16–18; conferido no texto consolidado do Siscomex em 14/12/2026) — somente quando suportados pelo comprador e ainda não incluídos no preço:**
@@ -2743,6 +2745,20 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > [!abstract] Pontes
 > - [[#Termos comerciais internacionais (Incoterms)]]: a base do valor aduaneiro no Brasil equivale ao **CIF** até o local de entrada (sem a capatazia nacional destacada).
 > - [[P2 - Legislação Aduaneira#II: natureza, lançamento, base de cálculo e pagamento]]: reflexo direto do art. 77 do RA na base de cálculo do II.
+
+**Descontos comerciais e controle/arbitramento do valor aduaneiro (AVA, art. 1º; RA, arts. 76 e 86):** o AVA **não estabelece teto percentual rígido** para descontos comerciais concedidos na própria operação (ex.: 3% reduz normalmente o valor aduaneiro); a mera divergência frente a outras operações não afasta automaticamente o 1º método, cabendo à RFB comprovar fraude/sonegação/conluio ou falta de documentos obrigatórios para arbitrar o preço (RA, art. 86).
+
+> [!quote]- Texto literal: RA (Decreto 6.759/2009), arts. 76 e 86 (Planalto, baixado 2026-12-05)
+> **Art. 76.** Toda mercadoria submetida a despacho de importação está sujeita ao controle do correspondente valor aduaneiro.
+> **Parágrafo único.** O controle a que se refere o caput consiste na verificação da conformidade do valor aduaneiro declarado pelo importador com as regras estabelecidas no Acordo de Valoração Aduaneira.
+> **Art. 86.** A base de cálculo dos tributos e demais direitos incidentes será determinada mediante arbitramento do preço da mercadoria nas seguintes hipóteses:
+> **I** - fraude, sonegação ou conluio, quando não for possível a apuração do preço efetivamente praticado na importação (Medida Provisória nº 2.158-35, de 2001, art. 88, caput); e
+> **II** - descumprimento de obrigação referida no caput do art. 18, se relativo aos documentos obrigatórios de instrução das declarações aduaneiras, quando existir dúvida sobre o preço efetivamente praticado (Lei nº 10.833, de 2003, art. 70, inciso II, alínea “a”).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q58 (gab. D · oficial)
+> **Trecho usado:** "Descontos na própria operação (incondicionais): reduzem o valor aduaneiro…"
+> **Como cobrou:** conceito — AVA art. 1º / RA arts. 76 e 86: desconto comercial na própria operação não tem teto percentual; ônus da prova de subfaturamento é da RFB
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q58]]
 
 ### Métodos substitutivos (2º ao 6º): idênticas, similares, valor dedutivo (maior quantidade agregada), valor computado e critérios razoáveis
 - [ ] status [dom:: 0] [peso:: 2]

@@ -365,7 +365,7 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 > - FGV, BADESC 2010 → ACID = atomicidade, consistência, isolamento e durabilidade (gab. B) (p. 114).
 
 ## - Visão (View), Triggers, Índices
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 **Visões e índices** *(Estratégia, Modelagem Relacional, p. 80-89, 112-113)*
 
@@ -431,6 +431,11 @@ Usos: <mark>auditar mudanças</mark> (quem alterou e quando), atualizar outras t
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 14)
 > - **FGV, SEFAZ-AM 2022 → índice clusterizado: só a II certa (ganho em consultas que acessam registros de um mesmo valor, como os itens de uma ordem de compra); erradas: "separa as chaves dos registros" e "raramente usados por ocuparem espaço" (gab. E) (p. 126).**
 > - FGV, TJ-SE 2023 → para melhorar as consultas: índices adequados nas colunas de filtro e de junção (gab. D) (p. 120).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q67 (gab. C · oficial)
+> **Trecho usado:** "Triggers: rotina executada automaticamente… Usos: auditar mudanças"
+> **Como cobrou:** conceito — auditoria automática em INSERT/UPDATE/DELETE independente da aplicação = Triggers
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q67]]
 
 ## - Administração de Banco de Dados (DBA) e do Administrador de Dados (DA)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1257,7 +1262,7 @@ Armazenamento em nuvem é **armazenamento virtualizado**, um *backup online*: gu
 # Bloco D:
 
 ## - Big Data
-- [x] status [dom:: 4] [peso:: 3] [prova:: 3] ✅ 2026-09-21
+- [x] status [dom:: 4] [peso:: 3] [prova:: 4] ✅ 2026-09-21
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">Conjunto de dados que supera a capacidade de processamento dos sistemas convencionais</mark>, com alta variedade (estruturados e não estruturados) e que exige escalabilidade horizontal.
 
@@ -1270,6 +1275,17 @@ Armazenamento em nuvem é **armazenamento virtualizado**, um *backup online*: gu
 | **Variedade**  | estruturados, semiestruturados, não estruturados                                                                     |
 | **Veracidade** | <mark style="background:rgba(255,0,0,0.25)">qualidade e confiabilidade</mark> — grande volume aumenta o risco de dados imprecisos, incompletos ou de fonte questionável |
 | **Valor**      | capacidade de extrair conhecimento e benefício da análise — é o objetivo final                                       |
+
+#### Apache Spark (RDDs e memória × Hadoop MapReduce)
+
+O **Apache Spark** é um motor distribuído baseado na abstração de **RDDs** (*Resilient Distributed Datasets* — coleções de elementos tolerantes a falhas particionadas pelos nós do cluster que podem ser operadas em paralelo — *Apache Spark RDD Programming Guide*, spark.apache.org). Seu diferencial central frente ao Hadoop MapReduce é o <mark style="background:#fff88f">processamento em memória (RAM)</mark>, evitando gravações intermediárias em disco a cada etapa.
+
+| Critério | Apache Hadoop (MapReduce) | Apache Spark (RDDs / DataFrames) |
+| --- | --- | --- |
+| **Onde processa** | Baseado em **disco** (grava resultados intermediários no HDFS) | Primariamente **em memória (RAM)**, com *spill* para disco se necessário |
+| **Velocidade / latência** | Maior latência (E/S intensiva em disco) | Muito **mais rápido** em cargas iterativas (ML, grafos) e interativas |
+| **Modelo de programação** | Map → Shuffle → Reduce rígido | DAG de transformações (*lazy*) e ações sobre **RDDs** |
+| **Relação entre ambos** | Armazenamento (HDFS) + processamento em lote | Pode rodar sobre o próprio HDFS/YARN (não substitui o HDFS como storage) |
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)
 > **Trecho usado:** "Os 5 V's: Volume quantidade de dados gerados; Velocidade ritmo de geração e necessidade de processamento; Variedade estruturados, semiestruturados, não estruturados"
@@ -1533,8 +1549,18 @@ O Google Cloud não tem seção no PDF; os serviços dele aparecem só na quest�
 > **Como cobrou:** exceção — quatro trios eram serviços de Big Data (armazenamento, processamento, análise, streaming); a certa é "(E) Aplicações: AWS Elastic Beanstalk, Azure App Service e Google App Engine".
 > **Lastro:** Estratégia RFB · Plataformas de nuvem para Big Data, p. 39–41 e 48 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q74]]
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q63 (gab. A · oficial)
+> **Trecho usado:** "Hadoop | MapReduce… a desvantagem é a latência"
+> **Como cobrou:** conceito — Apache Spark (memória / RDDs, mais rápido) × Hadoop (disco / MapReduce)
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q63]]
+
+> [!tip]- Lupa de prova: Spark (memória/RDDs) × Hadoop (disco/MapReduce)
+> **O padrão:** Cobrado em 4 provas (incluindo ATRFB 2023 Q63): comparação de arquitetura e desempenho entre Spark e Hadoop.
+> **A armadilha:** Inverter qual é mais rápido ou afirmar que ambos usam as mesmas técnicas de processamento.
+> **Como resolver:** Hadoop/MapReduce grava intermediários em disco (maior latência); Spark processa em memória com RDDs (mais rápido).
+
 ## - Business Intelligence e Analytics
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">Conjunto de ferramentas, processos e aplicações que, a partir de um repositório de dados, extrai e apresenta informações úteis para suporte à análise e à tomada de decisão em ambientes organizacionais.</mark>
 
@@ -1605,6 +1631,16 @@ O PDF reúne várias definições de BI com as mesmas palavras-chave: **processo
 > - FGV, DATAPREV 2024 → vantagem do dashboard interativo: visualizar e interpretar grandes volumes em tempo real (gab. A) (p. 156).
 > - FGV, TRF-1 2024 → painéis com métricas, indicadores e séries temporais = dashboard (gab. B) (p. 148).
 > - FGV, TRT-13 2022 → 1 BI, 2 DW (repositório central), 3 OLAP (interface, não armazenamento) (gab. E) (p. 169).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q59 (gab. B · oficial)
+> **Trecho usado:** "Prescritiva | O que devemos fazer? | Recomendações e ações"
+> **Como cobrou:** conceito — análise prescritiva recomenda melhor solução/plano de ação com modelos matemáticos e estatísticos
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q59]]
+
+> [!tip]- Lupa de prova: Quatro tipos de análise — prescritiva
+> **O padrão:** Cobrado em 2 provas (Guarulhos e ATRFB 2023 Q59): definir análise prescritiva frente a descritiva, diagnóstica e preditiva.
+> **A armadilha:** Confundir diagnóstica ('causas subjacentes', C) ou preditiva ('o que vai acontecer') com prescritiva ('o que fazer').
+> **Como resolver:** Descritiva = o que houve; Diagnóstica = por que houve; Preditiva = o que virá; Prescritiva = **recomendar a melhor ação/solução**.
 
 ## - Definições e Funções de Data Warehouse e Data Mart
 - [ ] status [dom:: 2] [peso:: 3]
@@ -2056,7 +2092,7 @@ UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17
 > - FGV, TRT-24 2025 → script com CREATE, INSERT e um SELECT de soma: gab. A (370). ⚠️ O comentário do PDF soma 1.056 e não bate com o gabarito; a tabela não veio no texto (p. 305–307).
 
 ### NULL e lógica de três valores
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 **O que o NULL representa** *(Estratégia RFB · SQL, p. 262)*:
 
@@ -2116,8 +2152,18 @@ O AND e o OR são simétricos: `NULL AND TRUE` dá o mesmo que `TRUE AND NULL` (
 > - [[P2 - Fluência de Dados BD#- ETL (Extração, Transformação e Carga)]]: limpeza de nulos e duplicados antes da carga.
 > - [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]]: a mesma tabela-verdade do AND e do OR, aqui com um terceiro valor.
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q69 (gab. A · oficial)
+> **Trecho usado:** "NULL = NULL não é verdadeiro… dá UNKNOWN. Para testar nulo, só IS NULL"
+> **Como cobrou:** conceito — WHERE com `= NULL` avalia para UNKNOWN e retorna 0 linhas
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q69]]
+
+> [!tip]- Lupa de prova: Comparação com `= NULL` em SQL sempre retorna 0 linhas
+> **O padrão:** Cobrado em 2 provas FGV (AFRFB 2023 Q80 e ATRFB 2023 Q69, `dom:: 0`): lógica de três valores (`TRUE`, `FALSE`, `UNKNOWN`).
+> **A armadilha:** Achar que `NULL = NULL` dá `TRUE` quando a coluna realmente contém `NULL`.
+> **Como resolver:** `= NULL` e `!= NULL` sempre avaliam para `UNKNOWN`, que o `WHERE` descarta; para testar nulo, só `IS NULL` / `IS NOT NULL`.
+
 ### Subconsultas: IN, EXISTS e anti-junção
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 **IN** *(Estratégia RFB · SQL, p. 141–143)*: testa se o valor pertence a uma lista; abrevia vários `OR`; aceita `NOT IN` e **subconsulta**: `WHERE CIDADE IN (SELECT CAPITAL FROM CAPITAIS)`.
 
@@ -2185,6 +2231,16 @@ O AND e o OR são simétricos: `NULL AND TRUE` dá o mesmo que `TRUE AND NULL` (
 > - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]]: LEFT JOIN, base da anti-junção com `IS NULL`.
 > - [[P2 - Fluência de Dados BD#NULL e lógica de três valores]]: por que o `NOT IN` falha com NULL (a comparação dá UNKNOWN).
 > - [[P2 - Fluência de Dados BD#- Álgebra Relacional]]: a divisão relacional é o "para todos" da álgebra.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q70 (gab. D · oficial)
+> **Trecho usado:** "Correlacionada: uma vez para cada linha candidata / EXISTS devolve TRUE"
+> **Como cobrou:** cálculo — DELETE com EXISTS (igualdade: 6; concatenação A+B > r1: 5, pois 'EdsonMaria' é a menor) e IN (6)
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q70]]
+
+> [!tip]- Lupa de prova: DELETE com EXISTS correlacionado e ordem lexicográfica
+> **O padrão:** Cobrado em 2 provas FGV (AFRFB 2023 Q77 e ATRFB 2023 Q70, `dom:: 0`): rastrear quantas linhas são apagadas em cada subconsulta.
+> **A armadilha:** Esquecer que `EXISTS` sem filtro de desigualdade casa a linha consigo mesma (apaga tudo) ou errar qual string concatenada é a menor em ordem alfabética.
+> **Como resolver:** Avalie a subconsulta linha a linha: em `>` estrito, exatamente o menor valor do conjunto (`'EdsonMaria'`) não tem antecessor e sobrevive.
 
 ### Funções de texto, data e número
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2567,7 +2623,7 @@ Isso significa que não oferecem consultas complexas. Essas consultas simples n�
 > - FGV, PROCEMPA 2014 → CAP = Consistency, Availability, Partition tolerance (gab. C) (p. 101).
 
 ### Os quatro modelos e quando usar cada um
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 | Modelo | Como guarda | Forte em | Fraco em | Exemplos |
 | --- | --- | --- | --- | --- |
@@ -2618,6 +2674,16 @@ Isso significa que não oferecem consultas complexas. Essas consultas simples n�
 > - FGV, MPU 2025 → descobrir padrões nas relações entre promotores, juízes, réus e advogados (uma "rede social") = NoSQL orientado a grafos, com nós e arestas (gab. D) (p. 89).
 > - FGV, INPE 2024 → relação certa entre SGBD e tipo: Neo4j, grafos; erradas: Cassandra de documentos, HBase chave-valor, MongoDB colunar, Redis de documentos (gab. D) (p. 97–98).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q68 (gab. B · oficial)
+> **Trecho usado:** "Chave-valor | pares chave → valor, como tabela hash | acesso muito rápido"
+> **Como cobrou:** conceito — NoSQL Key-Value privilegia velocidade, alta vazão de leitura/escrita e ausência de esquema
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q68]]
+
+> [!tip]- Lupa de prova: NoSQL Key-Value — velocidade sem esquema (padrão de 1 prova)
+> **O padrão:** Cobrado na ATRFB 2023 Q68 (com erro anterior em `ERRO Fluência de Dados BD`): identificar o modelo NoSQL pelo caso de uso.
+> **A armadilha:** Confundir Key-Value (acesso ultrarrápido pela chave sem esquema) com Document (JSON consultável por campos) ou Wide-Column.
+> **Como resolver:** Velocidade máxima + alta vazão leitura/escrita + sem esquema prévio = **Key-Value** (chave-valor).
+
 ### Orientação a agregados
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -2638,7 +2704,7 @@ Isso significa que não oferecem consultas complexas. Essas consultas simples n�
 ## Python
 
 ### Características, sintaxe e operadores
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Lógica de programação:** algoritmo é um conjunto predeterminado e bem definido de passos, em número **finito**, para resolver um problema; pode ser representado em linguagem natural, pseudocódigo, fluxograma ou linguagem de programação. Etapas do programa: entender o problema (entrada, processamento, saída), descrever a solução (fluxograma ou português estruturado) e codificar *(Estratégia RFB · Python, p. 4–17 e 106)*.
 
@@ -2677,8 +2743,13 @@ Isso significa que não oferecem consultas complexas. Essas consultas simples n�
 > - FGV, MP-AL 2018 → exponenciação, comparação de igualdade e resto no Python: `**`, `==` e `%` (gab. B) (p. 27).
 > - FGV, TJ-RJ 2024 → as três etapas estão certas: estudar o enunciado (entrada, processamento, saída), descrever a solução em fluxograma ou português estruturado e codificar o algoritmo (gab. A) (p. 17).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q66 (gab. D · oficial)
+> **Trecho usado:** "def nome(argumentos): … while condição: / % (resto) / !="
+> **Como cobrou:** cálculo — algoritmo de Euclides em Python: xxx(90, 15) retorna 15
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q66]]
+
 ### Tipos e coleções: lista, tupla, set e dicionário
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia RFB · Python, p. 113)*.
 
@@ -2707,8 +2778,13 @@ Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 6)
 > - FGV, SEDUC-SP 2024 → `mat = [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]` é matriz bidimensional de 12 elementos (gab. D) (p. 119).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q65 (gab. C · oficial)
+> **Trecho usado:** "Índice começa em 0 / Fatiamento S[início:fim:passo] / range(início, fim) fim fora"
+> **Como cobrou:** cálculo — range(10, 1, -2) = [10, 8, 6, 4, 2]; L[2:4] = [6, 4]
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q65]]
+
 ### Funções, lambda, controle de fluxo e iteradores
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Função:** `def nome(argumentos):` e bloco indentado; `return` devolve o valor (p. 111).
 - **`lambda`:** função **anônima** de uma linha, sem `def` e sem `return` (o retorno é implícito): `s = lambda x, y: x + y`; aplicada direto, `(lambda x: x + 1)(5)` dá 6 *(Estratégia RFB · Python, p. 37–38)*.
@@ -2733,6 +2809,21 @@ Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia 
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 6)
 > - FGV, TCU 2022 → `xpto(S)` faz `yield` dos elementos de índice par; chamado com `S[::-1]` (lista invertida 6, 5, 4, 3, 2, 1) imprime 6, 4, 2 (gab. C) (p. 120).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q65 (gab. C · oficial)
+> **Trecho usado:** "Índice começa em 0 / Fatiamento S[início:fim:passo] / range(início, fim) fim fora"
+> **Como cobrou:** cálculo — range(10, 1, -2) = [10, 8, 6, 4, 2]; L[2:4] = [6, 4]
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q65]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q66 (gab. D · oficial)
+> **Trecho usado:** "def nome(argumentos): … while condição: / % (resto) / !="
+> **Como cobrou:** cálculo — algoritmo de Euclides em Python: xxx(90, 15) retorna 15
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q66]]
+
+> [!tip]- Lupa de prova: Rastreamento de Python na FGV — range, slice e while
+> **O padrão:** Cobrado em 2 provas FGV (AFRFB 2023 Q78 e ATRFB 2023 Q65/Q66, `dom:: 0`): simulação manual passo a passo de código curto.
+> **A armadilha:** Incluir o limite superior em `range(início, fim, passo)` ou em `L[início:fim]`, ou começar a indexação em 1.
+> **Como resolver:** Em Python, índice começa em `0` e o `fim` fica sempre de fora tanto no `range()` quanto no fatiamento `[i:j]`.
 
 ### Arquivos e f-string
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2833,7 +2924,7 @@ O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos 
 > - FGV, AL-PR 2024 → `a.x <- c(1,2,5:8)`, `as.matrix`, `dim` e `is.matrix`: saída `[1] 6 1` e `[1] TRUE` (gab. D) (p. 187–188).
 
 ### Funções, laços e recursão
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Função:** `nome_funcao <- function(argumentos) { bloco; retorno }`; o `return` é opcional (p. 19–20).
 - **`for (variável in sequência) { }`:** percorre a sequência, como `for (i in 1:100)` (p. 154).
@@ -2850,6 +2941,11 @@ O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 8)
 > - **FGV, Receita Federal 2023 → função recursiva `lista(param)` que devolve 0 quando `param <= -3`, senão soma `param` ao retorno de `lista(param - 3)` e imprime; `lista(15)` exibe 0, 3, 9, 18, 30, 45 (gab. D) (p. 198–199). O código é imagem no PDF, descrito pelo comentário; não está nas provas de AFRFB do cofre, então o cargo não foi conferido.**
 > - FGV, SMPOG Belo Horizonte 2023 → `xpto(k)` soma `k` ao retorno de `xpto(k - 2)` e imprime; `xpto(7)` exibe 1 4 9 16 (gab. B) (p. 190–191).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q64 (gab. D · oficial)
+> **Trecho usado:** "Função: o return é opcional / Recursão: chama a si mesma até condição de parada"
+> **Como cobrou:** cálculo — R recursivo com retorno implícito de print(temp) na subida da pilha: 0, 3, 9, 18, 30, 45
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q64]]
 
 ### Gráficos, estatística e pacotes
 - [ ] status [dom:: 0] [peso:: 2]

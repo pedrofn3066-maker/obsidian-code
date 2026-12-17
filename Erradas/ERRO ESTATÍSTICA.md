@@ -264,6 +264,8 @@ tags:
 > > > **Fonte:** Questoes/Provas/FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos).md:281-299
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FGV 2023 RFB (Gerais) Q19 (gab. D, oficial), probabilidade total (tabela) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q19]]; FGV 2023 RFB (Gerais) Q25 (gab. E, oficial), probabilidade total · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q25]], cobrou a mesma regra
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Gerais) Q29 (gab. B, oficial) cobrou a mesma regra (Teorema da Probabilidade Total ponderado por categoria) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q29]]
 >
 > > [!question]- 03/12 21:57 · Estatística · Treino de Distribuições Contínuas pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — diferença de normais independentes soma as variâncias (nunca subtrai)
 > > Duas variáveis aleatórias independentes seguem distribuição Normal: X1 ~ N(μ1 = 50, σ1² = 9) e X2 ~ N(μ2 = 30, σ2² = 16). Definindo-se D = X1 - X2, é correto afirmar que D segue distribuição Normal com
@@ -381,6 +383,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Estatística#Probabilidade do Evento Complementar]]
 > > > **Fonte:** MATERIAS/P1 - Estatística.md:924-926 e lupa :931
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Gerais) Q27 (gab. D, oficial) cobrou a mesma regra: complementar da interseção `1 − P(A ∩ B)` ('não ocorrem ambos') · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q27]]
 >
 > > [!question]- 22/11 15:54 · Estatística · Treino de nem A nem B com independentes pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — nem A nem B = produto dos complementares (0,42); 0,88 é não ocorrem ambos (troca do par, 2ª vez no dia)
 > > A e B são independentes, com P(A) = 0,3 e P(B) = 0,4. A probabilidade de não ocorrer nem A nem B é:
@@ -412,6 +416,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Estatística#Probabilidade do Evento Complementar]]
 > > > **Fonte:** MATERIAS/P1 - Estatística.md:924 e lupa :930
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q27 (gab. D, oficial) usou os mesmos números (0,3 e 0,4 → 0,88) pedindo o outro lado do par (`1 − P(A∩B)`) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q27]]
 
 ### 20/11
 
@@ -469,6 +475,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Estatística#Probabilidade do Evento Complementar]]
 > > > **Fonte:** MATERIAS/P1 - Estatística.md:857 a 862
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Gerais) Q27 (gab. D, oficial) cobrou a mesma regra: `1 − P(A ∩ B)` · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q27]]
 
 ### 19/11
 
@@ -618,6 +626,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Estatística#Probabilidade da União]]
 > > > **Fonte:** P1 - Estatística:797, :819 e :856
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q27 (gab. D, oficial) cobrou complementar de eventos independentes · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q27]]
 >
 > > [!question]- 19/11 16:11 · Estatística · Treino de complementar e De Morgan pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — "não ocorrem ambos" é o complementar da interseção
 > > Com P(A) = 0,40, P(B) = 0,35 e P(A ∩ B) = 0,15, a probabilidade de A e B não ocorrerem ambos é
@@ -642,6 +652,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Estatística#Probabilidade do Evento Complementar]]
 > > > **Fonte:** P1 - Estatística:851-853
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Gerais) Q27 (gab. D, oficial) cobrou a mesma regra: `1 − P(A ∩ B)` · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q27]]
 
 ### 15/11
 
@@ -1042,6 +1054,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Estatística#Probabilidade da União]] — a nota traz os dois casos particulares (linhas 274-276) e o atalho "complementar de A ou B é nem A nem B" (linha 288).
 > > > **Fonte:** `MATERIAS/P1 - Estatística.md:274-288`; PDF-fonte não localizado, baseado só na nota.
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q27 (gab. D, oficial) cobrou eventos independentes com complementar · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q27]]
 >
 > > [!question]- 13/10 · Estatística · Treino de Medidas de Dispersão (estilo IBAM, item ilustrativo, sem lastro de prova) — coeficiente de variação quando se soma uma constante
 > > Considere dois conjuntos de dados. O conjunto X tem média 40 e desvio-padrão 8. O conjunto Y tem média 200 e desvio-padrão 30. Analise as assertivas:

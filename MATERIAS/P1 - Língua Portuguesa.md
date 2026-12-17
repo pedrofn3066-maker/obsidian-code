@@ -154,7 +154,7 @@ Manutenção, não construção. Só questões. É também critério de desempat
 > - FGV, IBGE 2021 (Agente Censitário) → frase apoiada em ditado popular (intertextualidade/paródia): *"Em terra de cego, quem tem um olho nunca é visto"* (sobre *"quem tem um olho é rei"*) (gab. B, p. 57).
 
 ### Compreensão × Interpretação, pressupostos, subentendidos e os 5 erros de julgamento
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Compreensão (recorrência) × Interpretação (inferência):** **compreender** é localizar informação **explícita** no texto (geralmente em paráfrase); **interpretar** é **depreender/deduzir** informação implícita apoiada em pistas reais do texto (*"depreende-se do texto"*). <mark class="prova" style="background:rgba(0,170,170,0.28)">Deduzir além das pistas é **extrapolar**</mark> (PDF 15, p. 62).
 - **Pressuposto × Subentendido (PDF 15, p. 62–64):**
@@ -198,6 +198,31 @@ Quadro: os 5 erros clássicos de julgamento de assertivas (PDF 15, p. 58–61).
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Interpretação)
 > - FGV, MP-GO 2022 (Secretário) → recorrência/paráfrase: *"virtual imperfeição"* do alfabeto refere-se à capacidade de adaptar-se a qualquer idioma, embora de forma imperfeita (gab. C, p. 65–66).
 > - FGV, IBGE 2021 (Agente Censitário) → inferência em frase figurada (*vagalumes dizem às estrelas que sua luz se apagará; estrelas nada respondem*): estavam **conscientes da sua superioridade** (gab. D, p. 64–65).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q1 (gab. C · oficial)
+> **Trecho usado:** "Compreensão (recorrência) × Interpretação (inferência)"
+> **Como cobrou:** conceito — atuação conjunta de RFB, MP-SP e PRF = investigação em espaços diversos; distratoras extrapolam ou distorcem
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q1]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q7 (gab. D · oficial)
+> **Trecho usado:** "Compreensão (recorrência) × Interpretação (inferência)"
+> **Como cobrou:** conceito — comparação entre alíquotas (34% remédios humanos × 19% revistas eróticas × 13% veterinários) critica ilogicidade
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q7]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q13 (gab. A · oficial)
+> **Trecho usado:** "Extrapolar: Vai além do limite do texto"
+> **Como cobrou:** conceito — justificativa explícita de 'impressionante' ('mais 46 leis tributárias por dia'); distratoras extrapolam com 'impossível/inexequível'
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q13]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q14 (gab. A · oficial)
+> **Trecho usado:** "Pressuposto × Subentendido"
+> **Como cobrou:** conceito — premissa intermediária omitida (entimema) entre 'grande engarrafamento' e 'vamos desviar': vai demorar a liberar
+> **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q14]]
+
+> [!tip]- Lupa de prova: Compreensão FGV — extrapolação e premissa omitida
+> **O padrão:** Na ATRFB 2023 (4 questões: Q1, Q7, Q13, Q14) e na SEFAZ-ES 2021, a FGV cobra compreensão literal sem extrapolação e identificação de premissa implícita (entimema).
+> **A armadilha:** Distratoras usam termos absolutos ('impossível', 'inexequível', 'absoluta falta de critério') ou inventam causas não ditas no texto.
+> **Como resolver:** Fique estritamente no lastro textual para compreensão; em elos lógicos (Q14), teste qual frase liga diretamente a premissa à conclusão.
 
 
 
@@ -327,7 +352,7 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L88).
 
 ### Coesão referencial, sequencial e coerência (interna × externa)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Eixos da coesão (PDF 13, cap. 13.2):**
   - **Coesão referencial:** evita repetições por **retomada (anáfora)** ou **antecipação (catáfora)**; quando aponta para elemento fora do texto (tempo, espaço, interlocutores como *aqui, amanhã, nós*), é **exofórica / dêitica** (⚠️ *cá* e *lá* na *Canção do Exílio* = exofórica/dêitica, não anafórica).
@@ -397,6 +422,21 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Morfologia e classes de palavras]] (Conjunções e Preposições) e [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]].
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q9 (gab. C · oficial)
+> **Trecho usado:** "Coesão sequencial: promove progressão textual"
+> **Como cobrou:** conceito — ruptura de eixo temático: 'E a fazer fila para pagar' desconecta-se da cadeia dinheiro/trabalho/ganhar menos
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q9]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q11 (gab. C · oficial)
+> **Trecho usado:** "Coerência interna: ausência de contradição lógica"
+> **Como cobrou:** conceito — incoerência por falsa analogia entre IR e multa de trânsito (IR não visa punir/desestimular ganhar bem)
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q11]]
+
+> [!tip]- Lupa de prova: Progressão temática e coerência interna (FGV)
+> **O padrão:** Cobrado em 2 provas FGV (SEFAZ-ES 2021 e ATRFB 2023 Q9 e Q11): detectar quebra de eixo temático ou falsa analogia no texto argumentativo.
+> **A armadilha:** Frases gramaticalmente corretas mas com elemento novo desconectado ('fazer fila', Q9) ou conclusão desproporcional ('IR como punição/multa', Q11).
+> **Como resolver:** Verifique se o segmento mantém a cadeia temática imediatamente anterior e se a conclusão decorre logicamente das premissas.
 
 ## Tipologia e gênero textual
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
@@ -537,7 +577,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - FGV, MP-RJ 2019 (Analista Adm.) → *"No programa 'O Brasil visto do alto' só se observam as belezas"*: marca da **limitação da posição do observador** (gab. D, p. 95–96).
 
 ### Dissertação: expositiva × argumentativa, estrutura e estratégias
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Subtipos da dissertação** (presente do indicativo atemporal, relações lógicas, sem necessária progressão temporal) (PDF 15, p. 23–25 e 40):
   - **Expositiva pura (explicativa):** apresenta conceitos/ideias de forma neutra e impessoal, sem defesa de tese;
@@ -583,6 +623,26 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - FGV, Pref. Niterói 2018 (Analista) → crônica jornalística: **organização lógica dos parágrafos** (gab. A, p. 112).
 > - FGV, CM Salvador 2017 (Financeira) → **dissertativo-expositivo** (relações de causa e consequência: *"pois... Com isso..."*) (gab. B, p. 96).
 > - FGV, CM Salvador 2017 (Licitação) → distinção entre texto instrucional, normativo e **didático** (ensino metódico) (gab. C, p. 111).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q2 (gab. E · oficial)
+> **Trecho usado:** "Estratégias argumentativas de desenvolvimento"
+> **Como cobrou:** conceito — argumento apoiado na intimidação do receptor ('chegará atrasado à outra vida')
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q2]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q5 (gab. D · oficial)
+> **Trecho usado:** "Expositiva pura (explicativa): apresenta conceitos/ideias de forma neutra"
+> **Como cobrou:** conceito — texto didático simplifica conceitos técnicos (renda, salário, juros, lucro) com exemplos cotidianos
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q5]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q8 (gab. A · oficial)
+> **Trecho usado:** "Argumentativa (opinativa): defende uma tese"
+> **Como cobrou:** conceito — tese central: Brasil rico que se mostra pobre por má administração (sem imprensa/depoimentos)
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q8]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q12 (gab. B · oficial)
+> **Trecho usado:** "Estratégias argumentativas de desenvolvimento: exemplificação"
+> **Como cobrou:** conceito — argumento traz ideia geral; exemplo (multa de trânsito) ilustra caso particular
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q12]]
 
 
 ## Semântica; sentido próprio e figurado
@@ -737,7 +797,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 
 
 ### Campo semântico, hiperonímia, polissemia e ambiguidade
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Campo semântico (PDF 14, cap. 14.2):** conjunto de palavras que compartilham um mesmo núcleo de significado / área temática (*computador, programas, aplicativo, janelas* — TJ-RS 2020; *esculpe-se* e *talhado* no campo da escultura/carpintaria — Canaã dos Carajás 2025).
 - **Denotação × Conotação (PDF 14, cap. 14.3):**
@@ -832,6 +892,16 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Coesão, coerência]], [[P1 - Língua Portuguesa#Reescrita de frases e equivalência de sentido]] e callouts `SEFAZ-MG 2023 Q1/Q6/Q8` no topo deste `##`.
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q10 (gab. A · oficial)
+> **Trecho usado:** "Denotação (linguagem lógica / sentido próprio): sentido literal"
+> **Como cobrou:** conceito — 'nada é inevitável, exceto a morte e os impostos' = linguagem lógica (denotativa); demais usam metáfora/personificação
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q10]]
+
+> [!tip]- Lupa de prova: Linguagem lógica × figurada na FGV
+> **O padrão:** Cobrado em 2 provas FGV (SEFAZ-ES 2021 e ATRFB 2023 Q10): a banca usa o rótulo 'linguagem lógica' para sentido literal/denotativo.
+> **A armadilha:** Confundir frase de efeito/aforismo literal ('morte e impostos') com metáfora, enquanto as demais têm personificação ('mercado governa') ou metáfora ('derrapagem').
+> **Como resolver:** Procure verbos ou substantivos em sentido próprio vs. figurado; aforismo direto sem metáfora é linguagem lógica.
+
 ### Figuras de Linguagem (Palavra, Pensamento, Sintaxe e Som)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
@@ -883,7 +953,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] e `SEFAZ-AM 2022 Q5` no topo deste `##`.
 
 ### Redundância, pleonasmo vicioso e Tautologias de Identidade (FGV)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Pleonasmo vicioso (redundância desnecessária — PDF 14, cap. 14.22):** repetição de ideia já contida no núcleo do vocábulo, sem ganho expressivo. Alvos recorrentes da FGV (inclusive bateria 2025):
   - *obra póstuma após a morte* (PGM-RJ 2025); *empréstimo temporário* (MPE-RJ 2025); *cada candidato, individualmente* (MPE-RJ 2025); *eliminar completamente* / *exterminadores de insetos* (MPU 2025); *sair para fora, entrar para dentro, subir para cima, monopólio exclusivo, principal protagonista, encarar de frente, voltar para trás, avançar para frente, prever antecipadamente, criar novos, acabamento final, consenso geral*.
@@ -922,6 +992,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Reescrita de frases e equivalência de sentido]] (`AFRFB 2023 Q6`) e [[Detalhes/RFB/Inteligência FGV]].
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q6 (gab. D · oficial)
+> **Trecho usado:** "Pleonasmo vicioso (redundância desnecessária)"
+> **Como cobrou:** troca de termo — eliminar pleonasmos ('tributos obrigatórios', 'e etc.') e erro de referência pronominal
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q6]]
 ## Ortografia e acentuação gráfica
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1059,7 +1134,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q3]]
 
 ### Substantivo: classificação, flexão, grau e nominalização
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Classes variáveis × invariáveis (PDF 2, p. 4):** variam substantivo, adjetivo, pronome, numeral, verbo e artigo; não variam advérbio, preposição, conjunção e interjeição.
 - **Classificação depende do contexto:** *Judas foi um apóstolo* (próprio) × *revelou-se um judas* (comum); *a saída é o estudo* (abstrato) × *a saída de incêndio* (concreto). Gênero: **epiceno** (*a cobra macho*), **sobrecomum** (*a criança, o cônjuge, a vítima*), **comum de dois** (*o/a chefe*).
@@ -1100,6 +1175,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - **Pref. Boa Vista (2018 · ID 1453476248 · Gab A · p. 32):** todas com novo significado no aumentativo: *cartão, papelão, portão*.
 > - **ALERJ (2016 · ID 1652581199 · Gab C · p. 32):** plurais em *-ãos* e *-ões* como *cidadãos* e *opiniões*: *anão / corrimão* (as duas formas existem; *escrivãos, chorãos* não).
 > - **TJ-RS (2026 · Gab A · p. 132):** correta *"duas ou três situações de gravidez de risco"* (não é composto); erradas *saias cremes* (saias-creme), *nortes-americanos*, *verde-abacates*, *abaixos-assinados*.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q15 (gab. E · oficial)
+> **Trecho usado:** "Nominalização: trocar verbo pelo substantivo cognato"
+> **Como cobrou:** conceito — 'consulta', 'restituição', 'compensação' e 'reconhecimento' são substantivos derivados de verbos (nominalização)
+> **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q15]]
 
 ### Adjetivo: estado, qualidade, característica e relação
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2289,7 +2369,7 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 > - **SEDUC-AM (2014 · ID 4001367170 · Gab A · p. 77):** característica da escrita: **o receptor está ausente**, o que impede o refinamento do enunciado diante de dificuldades.
 
 ### Registro formal × informal: marcas de oralidade (FGV)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Formal (PDF 16, p. 17):** norma culta rigorosa, vocabulário rico, períodos completos, pouca linguagem figurada e ditos populares; usado sem familiaridade entre os interlocutores ou em situação séria (trabalho, superiores, documentos, prova).
 - **Informal ou coloquial:** familiaridade, despreocupação com a norma, gíria, expressão popular, onomatopeia, palavras abreviadas ou contraídas (*cê, pra, tá*).
@@ -2329,6 +2409,11 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 > - **FUNARTE (2014 · ID 1029594987 · Gab C · p. 80):** coloquial em *"este francês astuto **agarrou-nos pela perna**"*.
 > - **Hemocentro SP (2013 · ID 1467334892 · Gab B · p. 82):** *"É um quadro barra pesada"*: linguagem **coloquial**.
 > - **COMPESA (2016 · ID 230608153 · Gab B · p. 86):** *a gente* não é coloquial em *"**a gente que passa** por lá fica impressionada"* (= as pessoas).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q4 (gab. D · oficial)
+> **Trecho usado:** "Marcas que a FGV pede para achar: a gente = nós… aí como marcador…"
+> **Como cobrou:** conceito — hiperônimo 'papel' (língua culta) contrastado com marcas de oralidade ('aí', 'deu azar', 'negócios')
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q4]]
 
 ## Reescrita de frases e equivalência de sentido
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 3]

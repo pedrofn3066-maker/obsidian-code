@@ -26,6 +26,152 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 17/12
+
+> [!calendar]- 📅 17/12/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 17/12 15:53 · Administração Pública · Treino de setores do PDRAE pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — Judiciário é núcleo estratégico; energia é produção para o mercado
+> > (FGV, TJ-RO 2021, adaptada) Segundo os setores definidos no PDRAE, atua no núcleo estratégico do Estado o profissional que trabalha:
+> >
+> > (A) em um hospital universitário.
+> > (B) <mark style="background:#affad1">no Poder Judiciário.</mark>
+> > (C) na fiscalização de impostos.
+> > (D) em um centro de pesquisa.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">na geração de energia elétrica.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Núcleo estratégico é quem ==decide==: define leis e políticas e cobra o cumprimento. São o Legislativo, o Judiciário, o Presidente e os ministros.
+> > > **(E)** energia é importante para o país, mas é atividade econômica: fica na ==produção para o mercado==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Setor | Exemplo |
+> > > | --- | --- |
+> > > | núcleo estratégico | Judiciário, Legislativo, Presidente, ministros |
+> > > | atividades exclusivas | fiscalização de impostos, polícia |
+> > > | serviços não exclusivos | hospital universitário, centro de pesquisa |
+> > > | produção para o mercado | energia elétrica |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Estratégico" no sentido comum (setor importante) não é o do PDRAE.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração e Governança Pública#PDRAE: os quatro setores, os projetos e os resultados]]
+> > > **Fonte:** `MATERIAS/P1 - Administração e Governança Pública.md:698` · caderno 902570986, Q19
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q51 (gab. A, oficial) cobrou PDRAE e qualificação de autarquias/fundações como Agência Executiva · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q51]]
+>
+> > [!question]- 17/12 15:53 · Administração Pública · Treino de Decreto-Lei 200/67 pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — o DL 200 descentraliza; quem centraliza é a reforma de 1930
+> > (FGV, TJ-MS 2024, adaptada) O Decreto-Lei nº 200/1967 estabeleceu que:
+> >
+> > (A) todos os servidores civis seriam regidos por um regime jurídico único.
+> > (B) a Administração se guiaria por legalidade, impessoalidade, moralidade, publicidade e eficiência.
+> > (C) <mark style="background:#affad1">a Administração se guiaria por planejamento, coordenação, descentralização, delegação de competência e controle.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a execução das atividades federais seria concentrada na administração direta.</mark>
+> > (E) a administração indireta seria formada apenas por empresas públicas e autarquias.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A marca de 1967 é ==descentralizar==: tirar atividades da administração direta, vista como rígida, e levá-las à ==indireta==. Os cinco princípios do decreto são planejamento, coordenação, descentralização, delegação de competência e controle.
+> > > **(D)** é o ==oposto==: concentrar a execução na direta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | De onde vem |
+> > > | --- | --- |
+> > > | regime jurídico único | CF/88 |
+> > > | legalidade, impessoalidade, moralidade, publicidade, eficiência | art. 37 da CF |
+> > > | os cinco princípios da alternativa C | DL 200/67 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Governo militar lembra centralização, mas ela era política.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração e Governança Pública#Reforma de 1967: Decreto-Lei 200/67]]
+> > > **Fonte:** `MATERIAS/P1 - Administração e Governança Pública.md:571` · caderno 902570986, Q12
+>
+> > [!question]- 17/12 16:22 · Administração Pública · Treino de estágios do gerencialismo pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — PSO é cidadão e equidade; cliente e competição são do consumerism
+> > (FGV, SEFAZ-BA 2022, adaptada) Analise as afirmativas.
+> > I. O gerencialismo puro foi criticado pela abordagem economicista, que ignorava especificidades do setor público.
+> > II. O modelo burocrático priorizava a segregação de funções e a profissionalização.
+> > III. O Public Service Orientation prioriza a competitividade estatal e a satisfação do usuário-cliente.
+> > Está correto o que se afirma em:
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:#affad1">I e II, apenas.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">I e III, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A III descreve o estágio ==anterior==: competição e cliente são do ==consumerism==. O PSO trata a pessoa como ==cidadão==, com direitos e deveres, e busca ==equidade== e participação.
+> > > A II está certa: dividir funções e contratar especialistas são princípios da ==burocracia==.
+> > > **(C)** aceita a III e recusa a II.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Estágio | Usuário | Foco |
+> > > | --- | --- | --- |
+> > > | gerencialismo puro | contribuinte | eficiência, custo |
+> > > | consumerism | cliente | qualidade, competição |
+> > > | PSO | cidadão | equidade, participação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Conceito que já vinha certo em outros dias; voltou a falhar com o nome em inglês por extenso.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]]
+> > > **Fonte:** `MATERIAS/P1 - Administração e Governança Pública.md:224` e `MATERIAS/P1 - Administração e Governança Pública.md:132` · caderno 919918761, Q23
+>
+> > [!question]- 17/12 16:22 · Administração Pública · Treino de retrocesso burocrático da CF/88 pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — a CF/88 descentraliza a política e centraliza a administração
+> > O chamado "retrocesso burocrático" atribuído à Constituição de 1988 se expressa pela:
+> >
+> > (A) ampliação da autonomia das autarquias e fundações.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">centralização política acompanhada de descentralização administrativa.</mark>
+> > (C) adoção de contratos de gestão com organizações sociais.
+> > (D) <mark style="background:#affad1">extensão, à administração indireta, de regras quase iguais às da direta.</mark>
+> > (E) dispensa de lei para o Executivo estruturar seus órgãos.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A CF/88 reagiu ao regime de 1967 e fez o ==contrário== dele: descentralizou a ==política== e centralizou a ==gestão==. A indireta perdeu a flexibilidade e passou a seguir regras quase iguais às da direta: esse é o "retrocesso".
+> > > **(B)** descreve ==1967==: regime militar no comando político e execução levada à indireta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Reforma | Política | Gestão |
+> > > | --- | --- | --- |
+> > > | 1930 | centraliza | centraliza |
+> > > | DL 200/67 | centraliza | descentraliza |
+> > > | CF/88 | descentraliza | centraliza |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mesma confusão da questão do DL 200/67: político trocado com administrativo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração e Governança Pública#Constituição de 1988 (retrocesso) e governo Collor]]
+> > > **Fonte:** `MATERIAS/P1 - Administração e Governança Pública.md:655`
+>
+> > [!question]- 17/12 16:22 · Administração Pública · Treino de Nova Gestão Pública pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — para a NPM, o governo é parte do problema
+> > (FGV, CGM-Cuiabá 2025, adaptada) Desde a década de 1980, defensores da Nova Gestão Pública criticaram o paradigma weberiano. Uma consequência ideológica desse movimento foi:
+> >
+> > (A) o fortalecimento do ethos do serviço público.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a visão da Administração como solução para os problemas sociais.</mark>
+> > (C) <mark style="background:#affad1">a visão do governo como parte do problema.</mark>
+> > (D) a rejeição do conceito de eficiência.
+> > (E) a defesa da centralização do poder no governo.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A Nova Gestão Pública nasce na crise fiscal e vê o Estado burocrático como caro e ineficiente. Para ela, o governo é ==parte do problema==; daí cortar custos e trazer práticas da empresa privada.
+> > > **(B)** é a visão ==oposta==, próxima do Estado de bem-estar, que o movimento criticava.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração e Governança Pública#Paradigma pós-burocrático e administração gerencial]]
+> > > **Fonte:** `MATERIAS/P1 - Administração e Governança Pública.md:187` · caderno 902570986, Q7
+
 ### 04/12
 
 > [!calendar]- 📅 04/12/2026 (1 dúvida · clique para expandir)
@@ -49,6 +195,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]]
 > > > **Fonte:** MATERIAS/P1 - Administração e Governança Pública.md:74-80
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q52 (gab. C, oficial) cobrou comunicação pública burocrática × pós-burocrática · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q52]]
 
 ### 20/11
 
@@ -117,6 +265,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]] (`MATERIAS/P1 - Administração e Governança Pública.md:28`) · grifei em vermelho "consequências indesejadas"
 > > > **Fonte:** cofre `MATERIAS/P1 - Administração e Governança Pública.md:28` (baseado só na nota: sem PDF-fonte localizado)
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q52 (gab. C, oficial) cobrou formalismo burocrático × paradigma pós-burocrático na comunicação · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q52]]
 >
 > > [!question]- 06/11 19:01 · Administração e Governança Pública · Treino de reformas administrativas (estilo FCC, item ilustrativo, sem lastro de prova) — PSO vê o usuário como cidadão (equidade)
 > > Na Public Service Orientation (PSO), o usuário do serviço público é visto como:

@@ -12,6 +12,8 @@ peso_rs: 2
 prioridade_rs: complementar
 prova_rs: I
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Administração e Governança Pública
@@ -112,7 +114,7 @@ Traço mais marcante: <mark>confusão entre a coisa pública (*res publica*) e a
 > - [[#Reformas de 1808 a 1930: patrimonialismo e coronelismo]]: o patrimonialismo no Brasil até 1930.
 
 ### Burocracia: princípios, controle a priori e disfunções
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 Surge na **segunda metade do século XIX**, no Estado liberal, para <mark>combater a corrupção e o nepotismo patrimonialistas</mark>, idealizada por Max Weber e baseada na dominação racional-legal (PDF Modelos, p. 19).
 
@@ -162,8 +164,18 @@ Surge na **segunda metade do século XIX**, no Estado liberal, para <mark>combat
 > - [[#1. REFORMAS ADMINISTRATIVAS]]: a tabela escassez × característica × excesso, que mostra a mesma ideia da lupa.
 > - [[P1 - Administração Geral#Teoria da Burocracia (Weber)]]: as características e disfunções pela teoria geral.
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q52 (gab. C · oficial)
+> **Trecho usado:** "Formalidade nas comunicações | comunicação escrita e padronizada"
+> **Como cobrou:** exceção — caráter instrumental/formalístico visando publicidade formal é traço burocrático (exceção frente à comunicação pós-burocrática)
+> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q52]]
+
+> [!tip]- Lupa de prova: Comunicação burocrática × pós-burocrática (padrão de 1 prova)
+> **O padrão:** Cobrado na ATRFB 2023 Q52 (`dom:: 0` + erros no tema): identificar traço burocrático em meio a características pós-burocráticas.
+> **A armadilha:** Não perceber que 'caráter instrumental e formalístico visando à publicidade formal' é a formalidade das comunicações weberiana.
+> **Como resolver:** Separe palavras-chave: formalístico/instrumental/padronizado = burocrático; rede/descentralizado/flexível/participativo = pós-burocrático.
+
 ### Paradigma pós-burocrático e administração gerencial
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Por que a burocracia perdeu espaço** (PDF Modelos, p. 28): funcionava no Estado liberal "enxugado"; com o Estado de bem-estar as demandas cresceram e o controle burocrático passou a custar mais do que protegia. Paludo: a gestão contemporânea, fundada na **confiança** e na **descentralização**, exige gestão flexível, horizontalização, descentralização de funções e incentivo à criatividade.
 
@@ -172,7 +184,7 @@ Surge na **segunda metade do século XIX**, no Estado liberal, para <mark>combat
 - **Bresser** (p. 31): orientada para o cidadão e para resultados; pressupõe que políticos e servidores merecem um grau **real, ainda que limitado, de confiança**; serve-se da descentralização e do incentivo à criatividade e à inovação.
 - <mark>Não é rompimento absoluto com a burocracia</mark> (p. 31). O PDRAE diz que é "um avanço e até um certo ponto um rompimento", mas não nega todos os princípios: conserva, flexibilizados, o mérito na admissão, a remuneração estruturada, as carreiras, a avaliação de desempenho e o treinamento; muda a **forma de controle**, dos processos para os **resultados** (comentário da Câmara dos Deputados 2023, p. 60).
 - **Rent-seeking** (p. 32): para Matias-Pereira, a "privatização do setor público" por grupos de pressão em torno do Estado para obter vantagens. Não é vender patrimônio, é auferir renda indevida usando o aparelho estatal. Para Bresser, é forma sutil de privatizar o Estado e deve ser combatida pelo gerencialismo.
-- **Nova Gestão Pública** (NPM, NAP) (p. 33): conjunto de reformas e doutrinas para aplicar princípios gerenciais da empresa privada ao setor público. Surge primeiro na Europa, nos **anos 70**, na crise fiscal; impulsionada pela **globalização** (tecnologia, competitividade) e pela **democracia** (cobrança de eficiência e *accountability*). Ideologicamente, o governo passou a ser visto como **parte do problema** (FGV CGM Cuiabá 2025, Reformas p. 48).
+- **Nova Gestão Pública** (NPM, NAP) (p. 33): conjunto de reformas e doutrinas para aplicar princípios gerenciais da empresa privada ao setor público. Surge primeiro na Europa, nos **anos 70**, na crise fiscal; impulsionada pela **globalização** (tecnologia, competitividade) e pela **democracia** (cobrança de eficiência e *accountability*). Ideologicamente, o governo passou a ser visto como **<mark style="background:rgba(255,0,0,0.25)">parte do problema</mark>** (FGV CGM Cuiabá 2025, Reformas p. 48).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - Câmara dos Deputados 2023: "a gerencial constitui a negação de todos os princípios da burocrática" → falsa; "um avanço e, até certo ponto, um rompimento" → verdadeira (p. 59–60).
@@ -185,8 +197,13 @@ Surge na **segunda metade do século XIX**, no Estado liberal, para <mark>combat
 > - [[#Gerencialismo e a gestão para resultados]]: os 8 princípios de Pimenta (foco no cidadão, descentralização, accountability, desburocratização, competitividade, ética, transparência e profissionalismo), já escritos lá.
 > - [[#1. REFORMAS ADMINISTRATIVAS]]: o resumo antigo do gerencialismo; o princípio é **descentralização**, não desconcentração (seu erro de 04/12).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q52 (gab. C · oficial)
+> **Trecho usado:** "Formalidade nas comunicações | comunicação escrita e padronizada"
+> **Como cobrou:** exceção — caráter instrumental/formalístico visando publicidade formal é traço burocrático (exceção frente à comunicação pós-burocrática)
+> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q52]]
+
 ### Nova Gestão Pública: eficiência, eficácia, efetividade e os três estágios
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Os três conceitos** (PDF Modelos, p. 34):
 
@@ -204,7 +221,7 @@ Exemplo do PDF (p. 34): campanha para recolher 1.000 armas com 100 servidores e 
 | --- | --- | --- | --- |
 | **Gerencialismo puro** (*managerialism*) | Thatcher (1979, "*rolling back the state*") e Reagan (1981), segundo Abrucio; corte de gastos e de cargos, privatizações em massa, desregulamentação, devolução de atividades à iniciativa privada; reduzir custos "a qualquer preço" | **eficiência** | contribuinte, pagador de impostos (*taxpayer*) |
 | **Consumerism** | o custo não é tudo; satisfação do cliente; **descentralização** para quem está perto do cliente (daí as entidades da **administração indireta**); competição e quebra do monopólio, parcerias com o setor privado | **qualidade e efetividade** | **cliente** |
-| **Public Service Orientation** (PSO) | estágio **ainda vigente**, a versão mais moderna da NPM; agrega **accountability** e **equidade**; descentralização para promover a **participação popular**; transparência como meio | **equidade** (isonomia) | **cidadão**, com direitos e deveres |
+| **Public Service Orientation** (PSO) | estágio **ainda vigente**, a versão mais moderna da NPM; agrega **accountability** e **equidade**; descentralização para promover a **participação popular**; transparência como meio | **equidade** (isonomia) | **cidadão**, <mark style="background:rgba(255,0,0,0.25)">com direitos e deveres</mark> |
 
 > [!tip]- Lupa: qual estágio a banca descreveu?
 > **A ideia:** cada estágio amplia a visão do usuário: paga imposto → consome serviço → é titular da coisa pública.
@@ -223,6 +240,11 @@ Exemplo do PDF (p. 34): campanha para recolher 1.000 armas com 100 servidores e 
 > [!info]- Ponte
 > - [[#1. REFORMAS ADMINISTRATIVAS]]: as três formas de implementação do gerencialismo no resumo antigo.
 > - [[P1 - Administração Geral#Planejamento, filosofias de Ackoff e princípios]]: eficiência × eficácia × efetividade na Administração Geral.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q53 (gab. B · oficial)
+> **Trecho usado:** "efetividade = resultados atribuíveis à intervenção… alteração da realidade"
+> **Como cobrou:** conceito — indicadores ex post de sobrevivência de negócios, renda e qualidade de vida = efetividade transformacional
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q53]]
 
 ### Nova Governança Pública e Estado Neoweberiano
 - [ ] status [dom:: 0] [peso:: 2]
@@ -566,7 +588,7 @@ Algumas informações cobradas com frequências nas provas:
 - Pelo PDRAE, a reforma de 1967 foi a <mark>primeira tentativa de implantar a administração gerencial</mark> no Brasil, para superar a rigidez burocrática (p. 11).
 - **Principal característica**: <mark>descentralização das atividades para a administração indireta</mark> (autarquias, fundações, empresas públicas e sociedades de economia mista) (p. 11). O DL divide a administração em **direta e indireta** (p. 12).
 - Bresser (1995): a transferência para a indireta buscou dinamismo pela **descentralização funcional**; princípios de racionalidade: planejamento e orçamento, descongestionamento das chefias (desconcentração/descentralização), reunir competência e informação no processo decisório, sistematização, coordenação e controle (p. 12).
-- **Cinco princípios** (art. 6º): <mark>planejamento, coordenação, descentralização, delegação de competência e controle</mark> (p. 12).
+- **<mark style="background:rgba(255,0,0,0.25)">Cinco princípios</mark>** (art. 6º): <mark>planejamento, coordenação, descentralização, delegação de competência e controle</mark> (p. 12).
 
 **Descentralização em três planos** (art. 10, § 1º, p. 13–14): dentro da Administração Federal (direção × execução); da União para as unidades federadas aparelhadas, **mediante convênio**; da União para a órbita privada, **mediante contratos ou concessões**.
 
@@ -632,7 +654,7 @@ Algumas informações cobradas com frequências nas provas:
 
 **Retrocesso burocrático da CF/88** (PDF Reformas, p. 17–18): avanço em direitos, crítica em administração. A redemocratização reage ao DL 200/67, visto como culpado pela crise: <mark>o poder político volta a ser descentralizado e a gestão administrativa é centralizada</mark>.
 - **Perda de autonomia do Executivo** para estruturar órgãos, que passam a depender de **lei** instituidora ou autorizativa.
-- **Redução da flexibilidade e da autonomia da indireta**, que passa a funcionar com normas quase iguais às da direta; autarquias e fundações seguem as mesmas regras rígidas.
+- **<mark style="background:rgba(255,0,0,0.25)">Redução da flexibilidade e da autonomia da indireta</mark>**, que passa a funcionar com normas quase iguais às da direta; autarquias e fundações seguem as mesmas regras rígidas.
 - **Regime Jurídico Único** obrigatório para os servidores civis da União, dos Estados e dos Municípios.
 - **Privilégios**: aposentadoria integral sem a devida contribuição e estabilidade para antigos celetistas.
 - Consequências: volta à administração burocrática (abandono da abordagem gerencial) e benefícios concedidos sem olhar a capacidade do Estado de pagá-los.
@@ -693,7 +715,7 @@ Algumas informações cobradas com frequências nas provas:
 
 | Setor | O que é | Propriedade | Gestão e caminho | Objetivos |
 | --- | --- | --- | --- | --- |
-| **Núcleo estratégico** | o governo em sentido lato; define leis e políticas e cobra seu cumprimento: **Legislativo, Judiciário**, ministros e Presidente | pública **estatal** | a **burocrática continua coexistindo** com a gerencial (o único setor assim) | aumentar a **efetividade**, modernizar a burocracia e dar capacidade gerencial |
+| **Núcleo estratégico** | o governo em sentido lato; define leis e políticas e cobra seu cumprimento: **<mark style="background:rgba(255,0,0,0.25)">Legislativo, Judiciário</mark>**, ministros e Presidente | pública **estatal** | a **burocrática continua coexistindo** com a gerencial (o único setor assim) | aumentar a **efetividade**, modernizar a burocracia e dar capacidade gerencial |
 | **Atividades exclusivas** | só o Estado faz; exerce o **poder extroverso**: fiscalização, regulamentação e fomento (impostos, polícia, previdência básica, vigilância sanitária, trânsito, meio ambiente, passaporte) | pública **estatal** | gerencial; órgãos públicos e **agências autônomas** (ex.: reguladoras) | transformar autarquias e fundações com poder de Estado em agências autônomas; trocar a burocrática pela gerencial; participação popular |
 | **Serviços não exclusivos** | o Estado atua junto com organizações públicas não estatais e privadas; sem poder de Estado, mas com direitos fundamentais (educação, saúde) ou economias externas relevantes: universidades, hospitais, centros de pesquisa, museus | pública **não estatal** | gerencial; **publicização** (terceiro setor), mais controle social e flexibilidade | transferir ao setor não estatal; autonomia e responsabilidade dos dirigentes; controle social direto; parceria com a OS; eficiência e qualidade |
 | **Produção para o mercado** | atividades econômicas voltadas para o lucro que ainda estão no Estado (infraestrutura), por falta de capital privado ou por serem monopólios naturais | **privada** | **privatização** | continuar privatizando; fortalecer a regulação dos monopólios privatizados; contratos de gestão com as empresas que não pudessem ser privatizadas |
@@ -1719,7 +1741,7 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 > - [[#Nova Governança Pública e Estado Neoweberiano]]: a cadeia de valor público (insumos → atividades → produtos → resultados → impactos), mesma sequência pelo PDF do curso.
 > - [[#- Avaliação de Políticas públicas;]]: eficácia mira produto e meta; efetividade e impacto miram resultado e impacto.
 ### - Avaliação de Políticas públicas;
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 *(TCU, *Referencial de Controle de Políticas Públicas*, 2020, p. 27 e 97–99)*
 
@@ -1746,6 +1768,11 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 > [!info]- Ponte
 > - [[#- O ciclo das políticas públicas (construção de agenda, formulação da política, processo decisório, implementação e avaliação);]]: o feedback das ações do governo é um dos mecanismos do fluxo de problemas (Kingdon).
 > - [[#- Papel das instituições nas políticas públicas; Indicadores de políticas públicas;]]: a cadeia de indicadores que cada avaliação usa.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q53 (gab. B · oficial)
+> **Trecho usado:** "efetividade = resultados atribuíveis à intervenção… alteração da realidade"
+> **Como cobrou:** conceito — indicadores ex post de sobrevivência de negócios, renda e qualidade de vida = efetividade transformacional
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q53]]
 ### - Governança de Políticas Públicas;
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -2296,7 +2323,7 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 > A gestão de processos (BPM CBOK, ciclo de vida, modelagem, melhoria contínua, reengenharia, ISO 9000 e BPMS) está em [[P1 - Administração Geral#Conceito de processo e gestão por processos]] e nos ### seguintes de [[P1 - Administração Geral#- Gestão de processos]]; projetos ficam em [[P1 - Administração Geral#- Gestão de Projetos e PMBOK]].
 
 ### Gestão de riscos e controles internos
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 **Modelo das três linhas de defesa** (IIA, em `inbox/RFB/Administracao-Publica/4. Governabilidade. Governança. Acco.pdf`, p. 47–48): proposto pelo Instituto dos Auditores Internos para melhorar a governança, o gerenciamento de riscos e a conformidade, definindo **papéis e responsabilidades** claros.
 
 | Linha | Quem | Papel |
@@ -2316,6 +2343,17 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Controle das contratações (arts. 169 a 173)]]: as três linhas de defesa nas contratações da Lei 14.133/2021.
 > - [[#Sistema e instâncias de governança (TCU)]]: a auditoria interna como instância interna de apoio à governança.
+
+**Etapas do processo de gestão de riscos (ABNT NBR ISO 31000:2018, seção 6):**
+
+| Etapa (ISO 31000:2018) | O que faz |
+| --- | --- |
+| **Comunicação e consulta** (6.2) | Promove conscientização e troca de informações com partes interessadas em todas as etapas. |
+| **Escopo, contexto e critérios** (6.3) | Define limites do processo, contexto interno/externo e critérios para avaliar a significância do risco. |
+| **Avaliação de riscos** (6.4) | Compreende **identificação**, **análise** (probabilidade × impacto) e **avaliação** (priorização frente aos critérios). ⚠️ Apenas diagnostica — não executa ação modificadora. |
+| **Tratamento de riscos** (6.5) | Seleciona e implementa opções para modificar o risco: <mark style="background:#fff88f">evitar o risco (não iniciar ou descontinuar a atividade), remover a fonte de risco</mark>, alterar probabilidade/consequências, compartilhar (seguro/contrato) ou reter por decisão informada. |
+| **Monitoramento e análise crítica** (6.6) | Acompanha continuamente a eficácia e os resultados do processo e dos controles. |
+| **Registro e relato** (6.7) | Documenta e comunica resultados e decisões de gestão de riscos. |
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q51 (gab. E · oficial)
 > **Trecho usado:** a tabela das três linhas e a lupa acima.
@@ -2361,6 +2399,16 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 
 > [!info]- Ponte (gestão de risco de fraude)
 > - [[P1 - Auditoria#- Gestão de Riscos de Fraude e Corrupção no Setor Público e Compliance]]: o Referencial de Combate à Fraude e à Corrupção do TCU (integração, ISO 31000, custo-benefício, 5 mecanismos) e o compliance.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q55 (gab. E · oficial)
+> **Trecho usado:** "Respostas: aceitar, reduzir, evitar ou compartilhar"
+> **Como cobrou:** conceito — ISO 31000:2018 item 6.5: descontinuar atividade e remover fonte de risco = etapa de tratamento de riscos
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q55]]
+
+> [!tip]- Lupa de prova: Etapas da ISO 31000 — tratamento de riscos
+> **O padrão:** Cobrado em AFRFB 2023 (Q49/Q51) e ATRFB 2023 Q55: diferenciar avaliação de riscos de tratamento de riscos.
+> **A armadilha:** Marcar 'avaliação' quando o enunciado descreve uma ação modificadora (descontinuar atividade ou remover fonte de risco).
+> **Como resolver:** Avaliação analisa e prioriza; agir para evitar, remover fonte, reduzir ou compartilhar o risco é sempre **tratamento**.
 
 
 ### Accountability, transparência e controle social

@@ -265,6 +265,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:9308`
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q34 (gab. D, oficial) cobrou sucessão na falência e depósito por 1 ano (CTN, art. 133, §§ 1º e 3º) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q34]]
 
 ### 14/12
 
@@ -1105,6 +1107,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Classificações doutrinárias (o que a banca troca)]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:203`, `:295` e `:359` · pdf-md `1. Conceito de Tributo.md:805` (p. 74)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q28 (gab. A, oficial) cobrou empréstimo compulsório (não recepção do art. 15, III do CTN) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q28]]
 >
 > > [!question]- 16/11 12:29 · Direito Tributário · Treino de tributos finalísticos pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — destino importa só nos finalísticos, não na taxa
 > > O CTN declara irrelevantes, para qualificar a natureza jurídica do tributo, a denominação dada pela lei e a destinação legal do produto da arrecadação. À luz da CF/88, é **correto** afirmar:
@@ -1727,6 +1731,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6734`) · "ainda que indeferido" já estava em vermelho (erro de 07/11): reincidência
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6734` (Súmula 653 do STJ) e `:2018` (CTN, art. 174)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q35 (gab. E, oficial) cobrou que parcelamento não revive crédito já prescrito/decaído e cabe restituição · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q35]]
 
 ### 07/11
 
@@ -1891,6 +1897,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6734`) · "ainda que indeferido" já estava grifado em vermelho (06/11), sem novo grifo
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6734` (Resumo de Jurisprudência VINTEUM, linkado no heading)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q35 (gab. E, oficial) cobrou parcelamento de crédito extinto por decadência/prescrição · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q35]]
 
 ### 06/11
 
@@ -2051,6 +2059,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6734`) · grifei em vermelho "ainda que indeferido"
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6734` (Resumo de Jurisprudência VINTEUM, linkado no heading)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q35 (gab. E, oficial) cobrou parcelamento de crédito extinto por decadência/prescrição · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q35]]
 >
 > > [!question]- 06/11 12:45 · Direito Tributário · Treino de suspensão do crédito (estilo FCC, item ilustrativo, sem lastro de prova) — parcelamento não exclui juros nem multas
 > > Sobre o parcelamento do crédito tributário, disciplinado no CTN, é correto afirmar:
@@ -3192,6 +3202,8 @@ tags:
 > > > **Fonte:** TEC #3565373 · comentário do TEC (cita CTN, art. 147, §§ 1º e 2º) · caderno C03 DTRIB (Ninja - FCC) - Guruja · cofre `MATERIAS/P2 - Direito Tributário.md:1488`
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]]. — **SEFAZ-MG:** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Específicos) Q32 (gab. D, oficial), revisão de ofício da declaração de IRPF · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q32]]; FGV 2023 SEFAZ-MG (Gerais) Q61 (gab. A, oficial), novos critérios de fiscalização retroagem ao lançamento · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q61]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q32 (gab. B, oficial) cobrou lançamento por declaração (CTN, art. 147) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q32]]
 >
 > > [!question]- 22/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (AFRE, SEFAZ-PI, 2025) — CTN, art. 147: retificação da declaração (mesma questão, alternativas embaralhadas)
 > > Em conformidade com o que estabelecia a legislação de determinado imposto, o contribuinte, na época devida, prestou à autoridade administrativa informações sobre matéria de fato, indispensáveis à efetivação do lançamento pela referida autoridade.
@@ -3227,6 +3239,8 @@ tags:
 > > > **Fonte:** TEC #3561388 · comentário do TEC (cita CTN, art. 147, §§ 1º e 2º) · caderno C03 DTRIB (Ninja - FCC) - Guruja · cofre `MATERIAS/P2 - Direito Tributário.md:1488`
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Lançamento), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q33 (gab. B, preliminar), lançamento no CTN · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]]. — **SEFAZ-MG:** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Específicos) Q32 (gab. D, oficial), revisão de ofício da declaração de IRPF · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q32]]; FGV 2023 SEFAZ-MG (Gerais) Q61 (gab. A, oficial), novos critérios de fiscalização retroagem ao lançamento · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q61]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q32 (gab. B, oficial) cobrou lançamento por declaração (CTN, art. 147) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q32]]
 >
 > > [!question]- 22/10 · Direito Tributário · CTN art. 97 (dúvida do Pedro, sem questão) — penalidade: lei ordinária, LC ou decreto?
 > > Dúvida: no art. 97 do CTN ("somente a lei pode estabelecer…"), na parte de **penalidades** eu sempre acho que precisa de lei complementar, ou que decreto basta. Como não confundir qual lei faz o quê?
@@ -3829,6 +3843,8 @@ tags:
 > > > [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)]] — o art. 146, I e II, e o imposto residual (linhas 770 e 779) estão lá.
 > > > Não estão no cofre: o art. 146, III, "a" (normas gerais sobre fato gerador, base de cálculo e contribuintes), a tese do STF da LC materialmente ordinária e a distinção forma × matéria.
 > > > **Fonte:** comentário do TEC (#3401169) · cofre `MATERIAS/P2 - Direito Tributário.md:770`, `:779`.
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Específicos) Q29 (gab. E, oficial) cobrou a mesma regra (reserva de LC nos arts. 146, III e 154, I × CIDE por lei ordinária); também 🔶 Q36 (contribuição residual por LC) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q29]] · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q36]]
 >
 > > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (AFTM Pref. São Vicente, 2026, #3962558) — Fato gerador: art. 118 e a validade dos atos (gabarito da banca C; professor: anulada)
 > > Assinale com (V) as sentenças verdadeiras e com (F) as sentenças falsas.
@@ -5367,6 +5383,8 @@ tags:
 > > > **Fonte:** internet CF, art. 149, §§ 2º e 3º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm · resposta do professor colada na captura
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** ⚪ Não é regra decisiva nas 24 provas absorvidas; o art. 149, §2º, I (exportação) só aparece como distrator: a alternativa (E) da IBAM 2026 Guarulhos Q93 (gab. C, preliminar) inverte o inciso ("incidem sobre as receitas decorrentes de exportação"), o mesmo erro da sua (A); as 3 provas de SP 2025 (FCC) também não cobram esta regra · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q93]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q29 (gab. E, oficial) cobrou que CIDE (art. 149) dispensa lei complementar · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q29]]
 >
 > > [!question]- 22/09 13:51 · Direito Tributário · IBAM (Pref. Mogi Mirim 2026) — IPTU: zona urbana, base de cálculo e progressividade
 > > TEC #4163857. O IPTU incide sobre a propriedade, o domínio útil ou a posse de bem imóvel localizado na zona urbana do município. Analise as afirmativas a seguir.
@@ -5805,6 +5823,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1382`
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q40 (gab. D) cobrou que crédito com exigibilidade suspensa não impede a certidão (art. 206, CPEN), na alternativa (A), que é a errada; a IBAM 2026 Guarulhos Q95 (gab. C, preliminar) cobrou a mesma regra do art. 206 na alternativa correta (crédito não vencido, com penhora efetivada ou com exigibilidade suspensa tem efeito de negativa). Esta assertiva é a alternativa (B) da própria Guarulhos Q62 (gab. E, preliminar, Súmula 446 STJ): falsa, como você respondeu, então registro e gabarito batem · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q40]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q95]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q62]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Específicos) Q30 (gab. D, oficial) cobrou a mesma regra (CPEN do art. 206 do CTN para crédito não vencido no curso do prazo de 30 dias) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q30]]
 >
 > > [!question]- 20/09 15:52 · Direito Tributário · IBAM (ISS Guarulhos) — Responsabilidade tributária
 > > O CTN define responsável tributário como aquele que, sem revestir a condição de contribuinte, tenha sua obrigação decorrente de disposição expressa de lei. Analise as afirmações e assinale a alternativa correta.
@@ -6044,3 +6064,5 @@ tags:
 > > **Por que a D erra:** art. 208 do CTN — a certidão negativa com dolo ou fraude responsabiliza pessoalmente <mark>o funcionário que a expedir</mark>, não a pessoa física que a solicitou. A alternativa (C) veio cortada na captura.
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q106, gab. B, preliminar): você marcou D e o gabarito é B, registro e gabarito batem; não conta como recorrência. Mesmo heading (Certidão Negativa), outro dispositivo — a IBAM 2026 Bragança Q40 (gab. D), a Guarulhos Q62 (gab. E) e a Guarulhos Q95 (gab. C) cobraram a CPEN do art. 206; a Q95 traz o art. 205, parágrafo único, só na alternativa (B), com 30 dias no lugar de 10, e o art. 208 na (E); este cobra o art. 205, parágrafo único (10 dias) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q40]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q62]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q95]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q106]] — **SEFAZ-MG:** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q55 (gab. E, oficial), certidão durante o prazo de impugnação · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q55]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q30 (gab. D, oficial) cobrou CPEN (CTN, art. 206) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q30]]

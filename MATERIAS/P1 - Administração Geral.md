@@ -12,6 +12,8 @@ peso_rs: 2
 prioridade_rs: complementar
 prova_rs: I
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Administração Geral
@@ -1063,7 +1065,7 @@ O quadro de Lida com as diferenças entre os dois (p. 55) é imagem e não foi t
 > - [[#Etapas do planejamento estratégico (Chiavenato × Djalma Oliveira)]]: a análise interna e externa da fase de diagnóstico.
 
 ### Análise de portfólio: BCG, GE/McKinsey e Ansoff
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 **Análise de portfólio** (PDF p. 13): decide onde alocar recursos entre os produtos ou unidades de negócio.
 
@@ -1101,6 +1103,11 @@ As tabelas da BCG, da GE e da Ansoff são imagens no PDF. Os quadros acima foram
 
 > [!info]- Ponte
 > - [[#SWOT: fatores, cenários e estratégias]]: o "desenvolvimento" de mercado e de produto aparece nas duas ferramentas.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q49 (gab. E · oficial)
+> **Trecho usado:** "Estrela | alto × alta | grande potencial; ainda pede muito investimento"
+> **Como cobrou:** conceito — associação dos 4 quadrantes BCG (4 Estrela, 1 Interrogação, 2 Vaca leiteira, 3 Abacaxi)
+> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q49]]
 
 ### Porter: cinco forças, estratégias genéricas e cadeia de valor
 - [ ] status [dom:: 2] [peso:: 2]
@@ -1249,6 +1256,21 @@ Arquiteto **constrói** · Agente de mudanças **faz entrar na rotina** · Comun
 > - [[#Métodos de avaliação de desempenho]]: o BSC aparece entre os métodos de avaliação.
 > - [[#- Indicadores de desempenho]]: os indicadores que o BSC organiza por perspectiva.
 > - [[#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: a missão e a visão que o BSC desdobra.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q50 (gab. B · oficial)
+> **Trecho usado:** "As 4 perspectivas: Financeira… Clientes… Processos internos… Aprendizado e crescimento"
+> **Como cobrou:** troca de termo — Financeira = longo prazo (I F); Clientes orienta operações/logística/marketing na FGV (II V); clima de inovação = Aprendizado e Crescimento (III F)
+> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q50]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q54 (gab. E · oficial)
+> **Trecho usado:** "Processos internos ('em que processos precisamos ser excelentes?')"
+> **Como cobrou:** conceito — Mapa Estratégico RFB 2012–2015: 'reduzir litígios tributários e aduaneiros' pertence a Processos Internos
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q54]]
+
+> [!tip]- Lupa de prova: BSC na FGV — 2 questões na mesma prova (ATRFB 2023 Q50 e Q54)
+> **O padrão:** Cobrado em 3 provas (SEFAZ-AM 2022, AFRFB 2023 Q41 e ATRFB 2023 Q50/Q54): definições das 4 perspectivas e enquadramento de objetivos públicos.
+> **A armadilha:** Trocar longo prazo por curto prazo na Financeira, atribuir clima de inovação a Processos Internos (é Aprendizado e Crescimento) ou confundir redução de litígios (Processos Internos) com resultado final.
+> **Como resolver:** Financeira = longo prazo; Aprendizado = pessoas/clima/inovação; Processos Internos = rotinas críticas (ex.: reduzir litígios); na FGV, Clientes orienta metas de operações/logística/marketing.
 
 ## - Indicadores de desempenho
 - [ ] status [dom:: 3] [peso:: 2]
@@ -1563,6 +1585,11 @@ Exemplos (p. 69): NPS (satisfação e lealdade), retenção de clientes, ROI, cr
 
 > [!warning]- Pendência
 > Os exemplos de folha de verificação, histograma, Pareto, Ishikawa, dispersão, gráfico de controle e concentração de defeitos (p. 36–42 e 59) e a tabela da Matriz GUT (p. 61) são imagem; conferir no PDF.
+
+**QFD (*Quality Function Deployment* — Desdobramento da Função Qualidade) / Casa da Qualidade:** metodologia estruturada que traduz a **"voz do cliente"** (requisitos qualitativos dos clientes) em especificações técnicas de projeto/processo.
+- **Requisitos dos clientes (parede esquerda):** traduzem qualitativamente os desejos e necessidades reais dos clientes.
+- **Matriz de correlações (telhado / teto):** cruza as características técnicas de qualidade entre si para identificar sinergias ou *trade-offs* (correlações positivas/negativas).
+- **Avaliação competitiva do cliente (parede direita):** compara a percepção do produto **atual** da empresa frente aos concorrentes *antes* da inserção técnica final (⚠️ pegadinha FGV ATRFB 2023 Q48: não é feita após inserir os requisitos técnicos no produto final).
 
 ### Benchmarking, 5S e PDSA
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4803,7 +4830,7 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 > **O erro clássico:** dizer que o portfólio só reúne projetos relacionados (isso é o programa) ou que ele é temporário.
 
 ### Partes interessadas, áreas de conhecimento e grupos de processos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 *(MGP-SISP v1.0, Ministério do Planejamento, 2011)*
 
@@ -4834,6 +4861,15 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 | Aquisições | compram ou adquirem produtos e serviços e gerenciam contratos |
 
 - **Grupos de processos:** <mark style="background:rgba(255,0,0,0.25)">iniciação, planejamento, execução, monitoramento e controle, encerramento</mark>. ⚠️ Apesar de desenhados como etapas, <mark style="background:rgba(255,0,0,0.25)">se sobrepõem e interagem</mark>; a aplicação é iterativa, e o monitoramento e controle interage com todos os outros (p. 26).
+
+**Principais artefatos por grupo de processos (Guia PMBOK / MGP-SISP):**
+- **Iniciação:** <mark style="background:#fff88f">Termo de Abertura do Projeto (TAP / *Project Charter*)</mark> — documento único que autoriza formalmente a existência do projeto, nomeia o gerente e sintetiza as necessidades do negócio, dos clientes/partes interessadas e o novo produto ou serviço.
+- **Planejamento:** **EAP / WBS** (Estrutura Analítica do Projeto — decomposição hierárquica das entregas) e **Plano de Gerenciamento do Projeto** (integra os planos auxiliares de escopo, cronograma, custos, riscos etc.).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q46 (gab. D · oficial)
+> **Trecho usado:** "Grupos de processos: iniciação, planejamento, execução, monitoramento e controle, encerramento"
+> **Como cobrou:** conceito — PMBOK iniciação: Termo de Abertura do Projeto (TAP) × EAP e Plano de Gerenciamento (planejamento)
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q46]]
 
 ### Sucesso do projeto (níveis de Bannerman)
 - [ ] status [dom:: 0] [peso:: 2]

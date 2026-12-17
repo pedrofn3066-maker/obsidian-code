@@ -206,6 +206,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#- Sistema de Controle Interno (art. 74 da CF/1988)]]
 > > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:4552` e `:4556` · CF, art. 74, I, II, IV e § 1º
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q08 (gab. B, oficial) cobrou art. 74, II e IV (avaliação de eficácia/eficiência e apoio sem subordinação) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q8]]
 
 ### 11/12
 
@@ -333,6 +335,8 @@ tags:
 > > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:4044` · CF, art. 102, I, a, e art. 97 (Planalto)
 > >
 > > **Prova anterior (17/12 · 27 provas absorvidas):** ✅ Condiz — FGV 2021 SEFAZ-ES (Gerais) Q26 (gab. E, oficial) cobrou a mesma regra: ADC só de lei federal · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q26]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q14 (gab. D, oficial) cobrou descabimento de ADI contra lei municipal pré-constitucional e fungibilidade para ADPF · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q14]]
 >
 > > [!question]- 07/12 18:18 · Direito Constitucional · Treino de cabimento do mandado de segurança pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — não cabe MS contra lei em tese; MS coletivo dispensa autorização
 > > A Associação Delta impetrou mandado de segurança contra lei federal recém-publicada. Alegou apenas que a lei é inconstitucional em abstrato, sem nenhum ato concreto de aplicação. Diante desse cenário, é **correto** afirmar que
@@ -441,6 +445,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
 > > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md` (texto literal do art. 103, no heading Controle Concentrado) · CF, art. 103 (Planalto). O PGJ não é citado na nota.
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q14 (gab. D, oficial) cobrou ADI × ADPF contra lei municipal pré-constitucional · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q14]]
 
 ### 30/11
 
@@ -2115,6 +2121,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1893` (§ 3º) e `:934` · TEC #2926847, que veio sem comentário do TEC; gabarito conferido contra o § 3º do cofre (a correspondência dos incisos com as alternativas vem da redação do art. 7º, que o cofre não traz inciso a inciso)
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q11 (gab. E, oficial), servidor efetivo eleito para cargo municipal (art. 38 da CF) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q11]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q09 (gab. A, oficial) cobrou vedação à incorporação de função de confiança/cargo em comissão (art. 39, § 9º) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q9]]
 >
 > > [!question]- 09/10 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Auxiliar de Serviços Administrativos, Pref Caruaru 2025) — Competência comum do Município: concessões de recursos hídricos e minerais (CF, art. 23, XI)
 > > Na condição de ente da Federação Brasileira, o Município tem competências que são classificadas como comuns e privativas. Uma  competência comum do Município é:
@@ -2251,6 +2259,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)]] — a Lupa "apreciar × julgar" e o art. 71, § 3º (título executivo) já estão no cofre; não precisei regrifar.
 > > > **Fonte:** TEC (comentário da questão) · cofre `MATERIAS/P1 - Direito Constitucional.md:1444` (Lupa) e `:1441` (§ 3º)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q05 (gab. E, oficial) cobrou Tema 445/STF (prazo de 5 anos para o TCU apreciar registro conta da chegada do processo) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q5]]
 >
 > > [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Procurador Previdenciário, GUARUJÁPREV 2023) — Competência dos Tribunais de Contas Estaduais
 > > Indique, dentre as alternativas abaixo, aquela que contempla ação que se insere na esfera de competência dos Tribunais de Contas Estaduais.

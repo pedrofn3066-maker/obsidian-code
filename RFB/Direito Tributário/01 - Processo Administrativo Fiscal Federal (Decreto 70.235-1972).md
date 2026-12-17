@@ -81,6 +81,11 @@ Fichamento integral baseado em `21. Decreto 70.235-1972 - Processo A.pdf` (66 p�
 
 ---
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q31 (gab. C · oficial)
+> **Trecho usado:** "no regime especial unificado (Simples Nacional), pode conter lançamento único…"
+> **Como cobrou:** literalidade — Decreto 70.235/72: lançamento único Simples (art. 9º, § 5º, V); prova direito local facultativa (art. 16, § 3º); recurso especial à CSRF (art. 37, § 2º, II)
+> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q31]]
+
 ## 4. Impugnação, prova documental, diligências e revelia (p. 11 a 16)
 
 - **Fase litigiosa e composição AGU (arts. 14 e 14-A, p. 11-12):**
@@ -107,6 +112,11 @@ Fichamento integral baseado em `21. Decreto 70.235-1972 - Processo A.pdf` (66 p�
 - **Organização (art. 22, p. 17):** ordem cronológica, folhas numeradas e rubricadas.
 
 ---
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q31 (gab. C · oficial)
+> **Trecho usado:** "no regime especial unificado (Simples Nacional), pode conter lançamento único…"
+> **Como cobrou:** literalidade — Decreto 70.235/72: lançamento único Simples (art. 9º, § 5º, V); prova direito local facultativa (art. 16, § 3º); recurso especial à CSRF (art. 37, § 2º, II)
+> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q31]]
 
 ## 5. Intimação e preparo (p. 17 a 20)
 
@@ -170,6 +180,11 @@ Fichamento integral baseado em `21. Decreto 70.235-1972 - Processo A.pdf` (66 p�
   - Decisão definitiva favorável: autoridade preparadora exonera **de ofício** o sujeito passivo dos gravames do litígio (art. 45), extinguindo o crédito (CTN, art. 156, IX).
 
 ---
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q31 (gab. C · oficial)
+> **Trecho usado:** "no regime especial unificado (Simples Nacional), pode conter lançamento único…"
+> **Como cobrou:** literalidade — Decreto 70.235/72: lançamento único Simples (art. 9º, § 5º, V); prova direito local facultativa (art. 16, § 3º); recurso especial à CSRF (art. 37, § 2º, II)
+> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q31]]
 
 ## 7. Processo da Consulta (p. 36 a 40)
 

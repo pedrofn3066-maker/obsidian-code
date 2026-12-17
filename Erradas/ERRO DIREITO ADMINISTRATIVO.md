@@ -367,6 +367,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#Jurisprudência em Matéria Administrativa]]
 > > > **Fonte:** MATERIAS/P1 - Direito Administrativo.md:6135 (ADI 6.890, 06/09/2024) e :3486
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q17 (gab. A, oficial) cobrou contratação direta na Lei 14.133 (art. 74, V — locação de imóvel = inexigibilidade) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q17]]
 
 ### 30/11
 
@@ -465,6 +467,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#Jurisprudência em Matéria Administrativa]]
 > > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:6129` (STF, ADI 6.890, 06/09/2024; Lei 14.133, art. 75, VIII)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q17 (gab. A, oficial) cobrou art. 74, V (inexigibilidade) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q17]]
 >
 > > [!question]- 23/11 17:16 · Direito Administrativo · Treino de jurisprudência (nepotismo em licitação) pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — município pode vedar parentes de agentes políticos, não de todo servidor
 > > Lei municipal proíbe de participar de licitações as empresas de parentes do prefeito, do vice, dos vereadores, dos secretários e de todos os servidores efetivos do município. Segundo o STF (Tema 1.001), a lei
@@ -828,6 +832,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:3109`, `:3203` e `:1691` (Lei 14.133/2021, art. 75, VIII; STF)
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q44 (gab. E, oficial), licitação dispensável × inexigível · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q17 (gab. A, oficial) cobrou art. 74, V (inexigibilidade) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q17]]
 
 ### 09/11
 
@@ -1020,6 +1026,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#Nulidade dos contratos (arts. 147 a 150)]] (`MATERIAS/P1 - Direito Administrativo.md:4210`) · grifei em vermelho "só será adotada se for medida de interesse público" (`:4210`) e o trecho do texto literal (`:4227`)
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:4210` e `:4227` (Lei 14.133/2021, art. 147)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q25 (gab. D, oficial) cobrou nulidade de contratos na Lei 14.133 (arts. 147–149) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q25]]
 >
 > > [!question]- 09/11 12:06 · Direito Administrativo · Treino de nulidade dos contratos (estilo FCC, item ilustrativo, sem lastro de prova) — eficácia futura da nulidade: até 6 meses, prorrogável uma vez
 > > Ao declarar a nulidade do contrato, para garantir a continuidade da atividade administrativa, a autoridade poderá decidir que ela só tenha eficácia em momento futuro, suficiente para nova contratação, por prazo de até
@@ -1050,6 +1058,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#Nulidade dos contratos (arts. 147 a 150)]] (`MATERIAS/P1 - Direito Administrativo.md:4211`) · grifei em vermelho "6 meses, prorrogável uma única vez" (`:4211`) e o trecho do texto literal (`:4244`)
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:4211` e `:4244` (Lei 14.133/2021, art. 148, § 2º)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Específicos) Q25 (gab. D, oficial) cobrou a mesma regra (eficácia futura da nulidade do contrato por até 6 meses, prorrogável uma única vez — Lei 14.133, art. 148, § 2º) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q25]]
 >
 > > [!question]- 09/11 12:17 · Direito Administrativo · Treino de formalização dos contratos (estilo FCC, item ilustrativo, sem lastro de prova) — vencedor não assina: facultado chamar remanescentes nas condições do vencedor
 > > Convocado no prazo do edital, o vencedor da licitação não assina o contrato. Nesse caso,
@@ -1206,6 +1216,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:5028` e `:5063` (Lei 8.112/1990, arts. 142, § 1º, e 172)
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q1 (gab. C, oficial), pAD e aposentadoria voluntária (art. 172 da Lei 8.112/90) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q1]] — **SEFAZ-MG:** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q22 (gab. E, oficial), prescrição disciplinar pelo prazo penal · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q22]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Específicos) Q22 (gab. A, oficial) cobrou a mesma regra (prescrição disciplinar da Lei 8.112 conta da ciência, interrompe no PAD e retoma após 140 dias — Súmula 635/STJ; mesmo distrator B/E) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q22]]
 >
 > > [!question]- 09/11 15:11 · Direito Administrativo · Caderno C04 DADM, volta da Q15 (questão leve da /caderno) — termo inicial da prescrição: 8.112 do conhecimento, improbidade do fato (2ª vez no dia, invertido)
 > > Sobre o termo inicial da prescrição, é correto:
@@ -1238,6 +1250,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md` (Lei 8.112, art. 142, § 1º; Lei 8.429, art. 23)
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q1 (gab. C, oficial), pAD e aposentadoria voluntária (art. 172 da Lei 8.112/90) · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q1]] — **SEFAZ-MG:** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q22 (gab. E, oficial), prescrição disciplinar pelo prazo penal · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q22]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Específicos) Q22 (gab. A, oficial) cobrou a mesma regra (termo inicial da prescrição disciplinar na Lei 8.112 = ciência do fato) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q22]]
 
 ### 06/11
 
@@ -1370,6 +1384,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:343` · `MATERIAS/P1 - Direito Constitucional.md:2402-2403` · CF (pdf-md, linhas 2031 a 2033). O lastro é o dispositivo, não o item.
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]]. · Também 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Específicos) Q10 (gab. B, oficial), controle externo estadual: limites da Assembleia sobre o Executivo · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q10]] — **SEFAZ-MG:** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Específicos) Q31 (gab. C, oficial), recurso de autarquia ao Secretário · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q31]]; FGV 2023 SEFAZ-MG (Gerais) Q24 (gab. E, oficial), recurso hierárquico impróprio · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q24]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q16 (gab. C, oficial) cobrou Tema 47/STF (negativa de registro pelo TC não se subordina ao Legislativo) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q16]]
 
 ### 24/10
 
@@ -1472,6 +1488,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#As quatro entidades — características comparadas]] — a nota traz a fundação de direito público ou privado (linha 132), mas **não traz** a delegação do poder de polícia (Tema 532) nem o ciclo de polícia.
 > > > **Fonte:** comentário do TEC (RE 633.782/MG; RE 716.378; CF art. 24, VIII) · cofre `MATERIAS/P1 - Direito Administrativo.md:132`
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q18 (gab. B, oficial) cobrou estatais prestadoras de serviço público (imunidade recíproca, ACO 3410) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q18]]
 >
 > > [!question]- 24/10 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Analista Judiciário, TRT 2ª Região, 2025, #3570010) — Precatório: quem se submete (associação pública)
 > > Dada a natureza pública dos seus bens, aplica-se o regime de precatório à generalidade
@@ -1542,6 +1560,8 @@ tags:
 > > > **Fonte:** comentário do TEC (Meirelles, p. 798; Mazza, p. 901; CF art. 71) · cofre `MATERIAS/P1 - Direito Administrativo.md:341-353`
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]]. — **SEFAZ-MG:** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Específicos) Q31 (gab. C, oficial), recurso de autarquia ao Secretário · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q31]]; FGV 2023 SEFAZ-MG (Gerais) Q24 (gab. E, oficial), recurso hierárquico impróprio · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q24]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q16 (gab. C, oficial) cobrou competência técnica do TC (Tema 47/STF) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q16]]
 >
 > > [!question]- 24/10 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Técnico Judiciário, TRF 4ª Região, 2025, #3544438) — Decisão coordenada: ouvintes (Lei 9.784, art. 49-B)
 > > Sao legitimadas como interessadas no processo administrativo, dentre outros, as organizações e associações representativas, no tocante a direitos e interesses coletivos. Nos termos da Lei nº 9.784/1999, tais entidades interessadas poderão habilitar-se a participar da decisão coordenada, na qualidade de ouvintes. A participação na reunião, que
@@ -1725,6 +1745,8 @@ tags:
 > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a nota traz a regra (linhas 343 e 351), mas não diz que o Congresso é quem adota a sustação do contrato.
 > > >
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:343, 351` · `MATERIAS/P1 - Direito Constitucional.md:2361-2365`. O lastro é o dispositivo, não o item.
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q16 (gab. C, oficial) cobrou controle externo / Tribunais de Contas (Tema 47/STF) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q16]]
 >
 > > [!question]- 24/10 19:14 · Direito Administrativo · Treino de controle externo, TCU (estilo FCC, item ilustrativo, sem lastro de prova) — TCU susta ato direto; contrato é do Congresso
 > >
@@ -1769,6 +1791,8 @@ tags:
 > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a nota traz o ato e o contrato (linhas 343 e 351), mas **não diz** que a sustação do contrato é adotada pelo próprio Congresso (§ 1º); só que o TCU comunica e o Congresso aciona o Executivo.
 > > >
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:343, 351` · `MATERIAS/P1 - Direito Constitucional.md:2361-2365` (texto literal do art. 71). O lastro é o dispositivo, não o item.
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q16 (gab. C, oficial) cobrou competência técnica do TC (Tema 47/STF) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q16]]
 
 ### 12/10
 
@@ -1877,6 +1901,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2527` · lei `L14133.md` (art. 75, VIII). O lastro é o dispositivo, não o item.
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q44 (gab. E, oficial), licitação dispensável × inexigível · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q17 (gab. A, oficial) cobrou art. 74, V (inexigibilidade) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q17]]
 >
 > > [!question]- 12/10 · Direito Administrativo · Treino de contratação direta (item ilustrativo, sem lastro de prova) — dispensa por valor: R$ 100.000 (inciso I) × R$ 50.000 (inciso II)
 > > (Lacuna) Nos valores originais da lei, é dispensável a licitação para obras e serviços de engenharia ou manutenção de veículos com valores inferiores a R$ ___, e para outros serviços e compras com valores inferiores a R$ ___.
@@ -1894,6 +1920,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2526` · lei `L14133.md` 1449–1455 (art. 75, I e II). O lastro é o dispositivo, não o item.
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q44 (gab. E, oficial), licitação dispensável × inexigível · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q17 (gab. A, oficial) cobrou art. 74, V (inexigibilidade) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q17]]
 >
 > > [!question]- 12/10 · Direito Administrativo · Treino de contratação direta (item ilustrativo, sem lastro de prova) — inexigibilidade: subcontratação vedada no inciso III (art. 74, § 4º)
 > > Assinale a **incorreta** sobre a inexigibilidade (art. 74).
@@ -1916,6 +1944,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2525` · lei `L14133.md` (art. 74, § 4º). O lastro é o dispositivo, não o item.
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q44 (gab. E, oficial), licitação dispensável × inexigível · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q17 (gab. A, oficial) cobrou art. 74, V (inexigibilidade) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q17]]
 >
 > > [!question]- 12/10 · Direito Administrativo · Treino de contratação direta (item ilustrativo, sem lastro de prova) — dispensa do art. 75, IV, "f": complexidade tecnológica E defesa nacional (cumulativos)
 > > (C/E, item trocado) É dispensável a licitação para bens ou serviços produzidos ou prestados no País que envolvam, <span class="g-cond">alternativamente</span>, alta complexidade tecnológica ou defesa nacional.
@@ -1936,6 +1966,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2528` · lei `L14133.md` (art. 75, IV, "f"). O lastro é o dispositivo, não o item.
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q44 (gab. E, oficial), licitação dispensável × inexigível · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q17 (gab. A, oficial) cobrou art. 74, V (inexigibilidade) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q17]]
 >
 > > [!question]- 12/10 · Direito Administrativo · Treino de contratação direta (item ilustrativo, sem lastro de prova) — responsabilidade solidária na contratação direta indevida (art. 73)
 > > (C/E, item literal) Na hipótese de contratação direta indevida ocorrida com dolo, fraude ou erro grosseiro, o contratado e o agente público responsável responderão solidariamente pelo dano causado ao erário, sem prejuízo de outras sanções legais cabíveis.
@@ -1956,6 +1988,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2523` · lei `L14133.md` 1403 (art. 73). O lastro é o dispositivo, não o item.
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q44 (gab. E, oficial), licitação dispensável × inexigível · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q17 (gab. A, oficial) cobrou art. 74, V (inexigibilidade) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q17]]
 
 ### 08/10
 
@@ -2021,6 +2055,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#- Ato administrativo e fatos da administração pública.]] — o cofre traz a imperatividade e a autoexecutoriedade (linhas 191-192); grifado agora: "quando a lei o permite ou em casos de urgência". A ressalva de que a imperatividade falta nos atos enunciativos e negociais, e o art. 13 da Lei 9.784 (a seção do Processo Administrativo Federal só tem jurisprudência), **não estão no cofre**.
 > > > **Fonte:** comentário do TEC (#3337899) · cofre `MATERIAS/P1 - Direito Administrativo.md:191-192`.
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q26 (gab. E, oficial) cobrou delegação presidencial e recurso hierárquico próprio (STJ MS 17.449) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q26]]
 >
 > > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Agente de Fiscalização, Pref. Guarulhos, 2026, #4099363) — Administração direta: órgãos sem personalidade jurídica
 > > A administração direta dos municípios organiza-se em órgãos integrados à estrutura do ente federado, conforme a legislação local de organização administrativa.
@@ -2120,6 +2156,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]] — o cofre traz o art. 9º, X, e o art. 11 só com os incisos IV, V, VI e VIII; o **inciso III não está lá**, e o art. 10 também não. O heading [[P1 - Direito Administrativo#Improbidade administrativa (Lei 8.429/92 com as alterações de 2021)]] está vazio. Não acrescentei.
 > > > **Fonte:** gabarito do TEC (#3829476) · cofre `MATERIAS/P1 - Direito Administrativo.md:4228-4230` · comentário do TEC da #3359033 (art. 9º, IV).
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q19 (gab. B, oficial) cobrou LIA (art. 9º, VIII — consultoria remunerada por Auditor-Fiscal) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q19]]
 >
 > > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Procurador Municipal, Pref. Franca, 2023, #3182473) — Improbidade: trânsito em julgado, afastamento e compensação (arts. 20 e 21)
 > > Considerando as sanções aplicáveis em virtude da prática de atos de improbidade administrativa, assinale a alternativa correta.
@@ -2158,6 +2196,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]] — os arts. 20 e 21 **não estão no cofre** (a seção traz só o art. 9º, X, e parte do art. 11). Não acrescentei.
 > > > **Fonte:** comentário do TEC (#3182473).
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q19 (gab. B, oficial) cobrou LIA (arts. 3º, 9º, VIII e 12, I) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q19]]
 >
 > > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Procurador Previdenciário, GUARUJÁPREV, 2023, #2926851) — LGPD: o que é do operador e o que é do encarregado
 > > De acordo com a sistemática constante da Lei Geral de Proteção de Dados, indique, dentre as alternativas abaixo, atividade que se insere no âmbito das atribuições do operador de dados.
@@ -2308,6 +2348,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:1863` e `:1766` · comentário do TEC
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo tópico (licitar ou contratar direto), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q31 (gab. C, preliminar): materiais de restauro são bens comuns e vão a pregão; a (D), de contratação direta, e a (A), de credenciamento, são as erradas · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q31]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova I) Q44 (gab. E, oficial), licitação dispensável × inexigível · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q17 (gab. A, oficial) cobrou art. 74, V (inexigibilidade) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q17]]
 >
 > > [!question]- 01/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Analista Legislativo, CM Paracatu 2024, #3160711) — Alienação de bens públicos (arts. 76 e 77)
 > > Com relação à alienação de bens públicos, é correto afirmar que:
@@ -2445,6 +2487,8 @@ tags:
 > > > **Fonte:** Lei 14.133/2021, arts. 147, parágrafo único, 149 e 150, conferidos no PDF `MATERIAL/L14133.pdf` · cofre `MATERIAS/P1 - Direito Administrativo.md`, seção Nulidade dos contratos
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo tópico (indenização na nulidade), outro dispositivo — FCC 2026 SEFAZ-GO (Básicos) Q37 (gab. B, preliminar) cobrou a anulação de ato administrativo (não de contrato) com possível responsabilização do Estado perante o particular de boa-fé · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q37]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q25 (gab. D, oficial) trouxe exatamente o art. 149 como distrator E · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q25]]
 >
 > > [!question]- 01/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Procurador Municipal, Pref. Ilha Solteira 2025, #3360901) — Linhas de defesa do controle das contratações (art. 169)
 > > As contratações públicas deverão submeter-se a práticas contínuas e permanentes de gestão de riscos e de controle preventivo, inclusive mediante adoção de recursos de tecnologia da informação, e, além de estarem subordinadas ao controle social, sujeitar-se-ão as linhas de defesa prevista em Lei. A terceira linha de defesa é integrada pelo (a) ou pelos (as):
@@ -2728,6 +2772,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:123-140` (tabela) · Lei 13.303/2016, arts. 3º e 11 (fora do cofre, citados do comentário do TEC)
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo tópico (estatais), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q34 (gab. C, preliminar) cobrou a delegação do poder de polícia a sociedade de economia mista; a (D) trata a empresa pública como delegatária · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q34]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q18 (gab. B, oficial) cobrou imunidade recíproca de SEM de saúde (ACO 3410) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q18]]
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Procurador, Pref. Itatiaia, 2019) — TCU: assinar prazo e sustar ato/contrato (CF, art. 71, IX e X)
 > > O Tribunal de Contas de determinado Estado, exercendo função típica de controle, após auditoria técnica em contrato administrativo e obra pública com execução em curso, observou grave vício de legalidade que provoca prejuízo ao erário público. Com base nestas informações, é possível afirmar que:
@@ -2748,6 +2794,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:232` (art. 71, IX e X) · CF, art. 75 (fora do cofre, citado do comentário do TEC)
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo tópico (controle externo do Tribunal de Contas), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q39 (gab. E, preliminar): a certa é a do controle interno; a (B) erra ao dizer que o controle do Tribunal de Contas é "estritamente de legalidade" · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q39]] · 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]]. — **SEFAZ-MG:** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Específicos) Q31 (gab. C, oficial), recurso de autarquia ao Secretário · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q31]]; FGV 2023 SEFAZ-MG (Gerais) Q24 (gab. E, oficial), recurso hierárquico impróprio · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q24]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q16 (gab. C, oficial) cobrou negativa de registro pelo TC (Tema 47/STF) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q16]]
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Auditor Fiscal de Tributos Municipais, Pref. Jundiaí, 2017) — TC pode apreciar constitucionalidade (Súmula 347) e a definitividade absoluta é só da função jurisdicional
 > > No âmbito do Estado Democrático de Direito, avalie: (I) de acordo com o STF, o Tribunal de Contas, no exercício de suas atribuições, pode apreciar a constitucionalidade das leis e dos atos do Poder Público; (II) o mandado de segurança é cabível para impugnar atos de gestão; (III) o STJ é competente para aplicar sanções de caráter político tanto em relação aos Ministros do TCU quanto dos Tribunais de Contas dos Estados e Municípios; (IV) a definitividade da função jurisdicional e da decisão administrativa são absolutas.
@@ -2771,6 +2819,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:256-264` (Lupa) · Súmula 347/STF, Lei 12.016/2009 art. 1º § 2º, CF arts. 102, I, "c" e 105, I, "a" (fora do cofre, citados do comentário do TEC)
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo tópico (controle externo do Tribunal de Contas), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q39 (gab. E, preliminar): a certa é a do controle interno; a (B) erra ao dizer que o controle do Tribunal de Contas é "estritamente de legalidade" · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q39]] · 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]]. — **SEFAZ-MG:** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Específicos) Q31 (gab. C, oficial), recurso de autarquia ao Secretário · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q31]]; FGV 2023 SEFAZ-MG (Gerais) Q24 (gab. E, oficial), recurso hierárquico impróprio · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q24]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q16 (gab. C, oficial) cobrou competência técnica do TC (Tema 47/STF) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q16]]
 >
 > > [!question]- 24/09 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Controlador Interno, CM Bebedouro, 2025) — Domínio público eminente x domínio público patrimonial
 > > O gerenciamento administrativo estatal implica no exercício do domínio sobre os bens existentes em seu território. Avalie: (I) o domínio público abrange apenas os bens das pessoas jurídicas de Direito Público Interno, excluindo bens de utilidade coletiva como águas, jazidas e florestas; (II) o domínio público eminente é exercido exclusivamente sobre os bens particulares e não possui relação com a soberania interna do Estado; (III) o domínio público inclui bens de utilidade coletiva que merecem proteção do Direito Público, como águas, jazidas e florestas.
@@ -2856,6 +2906,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:292-298` (art. 8º)
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q34 (gab. E, preliminar) não cobrou a nulidade da autorização genérica (art. 8º, § 4º); a alternativa B dava o consentimento como irrevogável, distrator contra o art. 8º, § 5º (revogável a qualquer momento), e a regra decisiva foi o art. 7º (rol de bases legais, sem hierarquia) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q34]] · a IBAM 2026 Guarulhos Agente de Fiscalização Q30 (gab. A, oficial, item II) tratou o consentimento como uma das hipóteses legais do art. 7º · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q30]]
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q23 (gab. C, oficial) cobrou LGPD art. 13, § 2º (vedação absoluta de transferência a terceiro em saúde pública) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q23]]
 >
 > > [!question]- 21/09 19:16 · Direito Administrativo (LGPD) · CEBRASPE — Transferência de dados pelo Poder Público a entidade privada
 > > #4144827 CEBRASPE (CESPE) - 2026 - Assistente em Arrecadação (Pref Porto Velho)

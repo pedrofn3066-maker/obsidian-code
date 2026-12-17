@@ -12,6 +12,8 @@ peso_rs: 2
 prioridade_rs: importante
 prova_rs: I
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Estatística
@@ -341,6 +343,11 @@ Vale notar duas outras importantes relações:
 > - **Média para Dados Agrupados (3):** AMAZUL 2026 (gab. A, p. 87) · BANESTES 2018 (gab. B, p. 89) · **CGE-MA 2013** (gab. D, p. 90).
 > - **Média Geométrica e Desigualdade (2):** Secretaria de Estado da Fazenda do Rio de Janeiro 2011 (gab. C, p. 98) · Câmara 2023 (gab. B, p. 108).
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q32 (gab. C · oficial)
+> **Trecho usado:** "Quociente entre a soma… / Dados não agrupados (sempre ordenar em rol primeiro!)"
+> **Como cobrou:** cálculo — média (2,5) − mediana ordenada (2,3) = 0,2 (armadilha D = 0,3 pega o 6º termo sem ordenar o rol)
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q32]]
+
 ### Moda
 
 > [!tip]- Moda: definição, classificação e dados sem intervalo de classe
@@ -474,6 +481,16 @@ Vale notar duas outras importantes relações:
 > - **Mediana (22):** AMAZUL 2026 (gab. D, p. 45) · Tribunal de Contas do Estado do Pará 2024 (gab. C, p. 46) · TJ-AP 2024 (gab. D, p. 48) · Receita Federal do Brasil 2023 (gab. C, p. 48) · **SEFAZ-MG 2023** (gab. D, p. 49) · Tribunal de Contas do Estado do Espírito Santo 2022 (gab. B, p. 51) · CBM-AM 2021 (gab. B, p. 53) · Secretaria de Estado da Fazenda do Espírito Santo 2021 (gab. C, p. 53) · **TCE-TO 2022** (gab. B, p. 54) · TRT-16 MA 2022 (gab. ver PDF, p. 54) · TRT-13 PB 2022 (gab. B, p. 60) · TRT-13 PB 2022 (gab. B, p. 61) · IMBEL 2021 (gab. B, p. 62) · FUNSAÚDE-CE 2021 (gab. C, p. 63) · FUNSAÚDE-CE 2021 (gab. E, p. 64) · ALE-RO 2018 (gab. E, p. 65) · ALE-RO 2018 (gab. A, p. 66) · CODEBA 2015 (gab. B, p. 68) · IBGE 2016 (gab. E, p. 68) · **ALBA 2014** (gab. B, p. 69) · **CGE-MA 2013** (gab. B, p. 70) · Pref. Recife 2014 (gab. B, p. 71).
 > - **Quartis, Decis e Percentis (3):** DPE-RJ 2014 (gab. A, p. 105) · TJ-AL 2017 (gab. D, p. 107) · IBGE 2016 (gab. B, p. 109).
 > - **Box Plot e Outliers (5):** MP-BA 2017 (gab. E, p. 121) · **CGE-SP 2025** (gab. E, p. 131) · **CVM 2024** (gab. ver PDF, p. 132) · Câmara 2023 (gab. A, p. 137) · TRT-13 PB 2022 (gab. D, p. 138).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q32 (gab. C · oficial)
+> **Trecho usado:** "Quociente entre a soma… / Dados não agrupados (sempre ordenar em rol primeiro!)"
+> **Como cobrou:** cálculo — média (2,5) − mediana ordenada (2,3) = 0,2 (armadilha D = 0,3 pega o 6º termo sem ordenar o rol)
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q32]]
+
+> [!tip]- Lupa de prova: Mediana exige rol ordenado
+> **O padrão:** Cobrado em 2 provas (incluindo ATRFB 2023 Q32): diferença entre média e mediana em amostra pequena ($n=11$).
+> **A armadilha:** Pegar o 6º elemento na ordem em que veio no enunciado (2,8 → diferença 0,3, alternativa D) sem ordenar o rol (2,3 → diferença 0,2).
+> **Como resolver:** Sempre ordene os dados em rol crescente antes de localizar o termo central `(n+1)/2`.
 
 ## Medidas de Dispersão
 - [x] status [dom:: 1] [peso:: 0] [prova:: 2] ✅ 2026-09-26
@@ -751,7 +768,7 @@ Medida **não paramétrica** de associação entre duas variáveis baseada nos *
 > Se o enunciado trouxer **ranking de auditores/contribuintes**, escala **ordinal** (baixo/médio/alto), presença de ***outliers* fortes** ou uma curva sempre crescente (ex.: exponencial) sem linearidade, a resposta da banca é **Spearman** (e não Pearson). Na prática, $r_s$ nada mais é do que o próprio Pearson aplicado aos postos.
 
 ### Regressão Linear Simples
-- [ ] status [dom:: 2] [peso:: 14.0] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 14.0] [prova:: 4]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q32 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -866,6 +883,16 @@ Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições 
 > [!question]- Cobrado em prova (FGV, 23 questões do PDF Est. 15 — Regressão Linear Simples e ANOVA)
 > - **Regressão Linear Simples (16):** TJ-MS 2024 (EMV na regressão simples, gab. E, p. 61) · TJ-AP 2024 (cilindrada × potência, gab. C, p. 62) · TJ-AP 2024 (propriedades MQO/resíduos, gab. A, p. 64) · BANESTES 2023 (interpretação RLS, gab. E, p. 65) · **CGE-SC 2023** ($a=10, b=1$ via $r, s_X, s_Y$, gab. D, p. 65) · **ATRFB 2023** ($r=0{,}9 \implies R^2=81\%$, intercepto × inclinação, gab. B, p. 66) · **AFRFB 2023 (Q32)** (coeficiente de determinação $R^2 = 0{,}57$, gab. D, p. 68) · **TCE-ES 2022** ($n=30$, RLS, gab. C, p. 68) · EPE 2022 (RLS, gab. B, p. 70) · ALE-RO 2018 (estimativas MQO, gab. D, p. 71) · ALE-RO 2018 (propriedades dos resíduos, gab. E, p. 72) · MP-BA 2017 (projeção linear, gab. C, p. 74) · DPE-RJ 2014 (equação de regressão, gab. B, p. 75) · Senado 2011 (modelo linear 1ª ordem, gab. B, p. 77) · **SEFAZ-RJ 2011** (cálculo reta MQO, gab. C, p. 77) · Senado 2008 (diagrama de dispersão e reta, gab. B, p. 79).
 > - **Análise de Variância da Regressão e $R^2$ (7):** TJ-AP 2024 ($SQT, SQM, SQR$, gab. B, p. 100) · EPE 2022 (propriedades de $R^2$, gab. E, p. 101) · MP-SC 2022 (regressão e $R^2$, gab. C, p. 102) · FUNSAÚDE-CE 2021 (afirmativas sobre $R^2$, gab. D, p. 102) · IBGE 2017 (ANOVA da regressão, gab. A, p. 103) · Pref. Recife 2014 ($r \implies R^2$, gab. D, p. 104) · **SEAD-AP 2010** (ajuste RLS e $R^2$, gab. E, p. 105).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q35 (gab. B · oficial)
+> **Trecho usado:** "Y = α + βX + ε / Coeficiente de determinação R² = r²"
+> **Como cobrou:** troca de termo — R² = 0,9² = 81% (> 60%); inversão de notação Y = αX + β + e faz a = 3,4 ser inclinação, não intercepto
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q35]]
+
+> [!tip]- Lupa de prova: Notação invertida na reta de regressão (FGV)
+> **O padrão:** Cobrado em 4 provas (incluindo ATRFB 2023 Q35): relação `R² = r²` e identificação de inclinação vs. intercepto.
+> **A armadilha:** A banca escreveu `Y = αX + β + e` (invertendo o usual `α + βX`) e chamou `a = 3,4` de 'intercepto' na afirmativa III.
+> **Como resolver:** Olhe sempre qual coeficiente multiplica `X` na equação do enunciado (esse é a inclinação); o termo isolado é o intercepto.
 
 ### Regressão Linear Múltipla, Variáveis Dummy e Regressão Logística
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1009,7 +1036,7 @@ O índice de **preços** de Fischer fica:
 
 
 ## Séries Temporais
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 *Fonte: Estratégia RFB · Estatística, PDF 17 — Séries Temporais (p. 3–109).*
 
@@ -1059,6 +1086,16 @@ Identificação Box-Jenkins pela FAC e FACP:
 > - **Modelo Clássico e Tendência / Médias Móveis (3):** IBGE 2016 (componentes da série temporal, gab. E, p. 16) · **ATRFB 2023** (tendência / médias móveis, gab. B, p. 29) · **TCU 2021** (médias móveis / tendência, gab. A, p. 30).
 > - **Autocovariância e Autocorrelação (1):** TRT-16 MA 2022 (FAC / estacionariedade, gab. A, p. 46).
 > - **Modelos ARIMA, FAC × FACP e Estacionariedade (11):** DPE-RJ 2018 (ARIMA / correlograma, gab. E, p. 64) · **CVM 2024** (ARIMA — estudo de caso 1, gab. B, p. 83) · **CVM 2024** (ARIMA — estudo de caso 2, gab. E, p. 85) · **CVM 2024** (ARIMA — estudo de caso 3, gab. E, p. 88) · **CGE-SC 2023** (estacionariedade / $AR(1)$, gab. A, p. 90) · TJDFT 2022 (ARIMA — bloco 1, gab. B, p. 92) · TJDFT 2022 (ARIMA — bloco 2, gab. D, p. 95) · TJDFT 2022 (ARIMA — bloco 3, gab. A, p. 99) · EPE 2022 (modelos ARIMA, gab. C, p. 102) · FEMPAR 2021 (média móvel de 7 dias / série temporal, gab. D, p. 103) · MP-BA 2017 (ARIMA, gab. D, p. 106).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q58 (gab. B · oficial)
+> **Trecho usado:** "Médias Móveis (MM): substituem cada observação pela média de uma janela de k períodos"
+> **Como cobrou:** cálculo — média móvel simples k=2 sobre os 2 termos imediatamente anteriores: (148 + 144)/2 = 146
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q58]]
+
+> [!tip]- Lupa de prova: Médias móveis simples de janela k (padrão de 1 prova)
+> **O padrão:** Cobrado na ATRFB 2023 Q58 (bloco Fluência de Dados): calcular a projeção do próximo período com janela `k = 2`.
+> **A armadilha:** Usar toda a série ou deslocar a janela em vez de pegar os `k` termos imediatamente anteriores ao valor previsto.
+> **Como resolver:** Para prever o termo `t` com média móvel de `k` pontos, faça a média aritmética exata dos `k` termos anteriores (`t-1` até `t-k`).
 
 # Probabilidade
 - [ ] status [dom:: 2] [peso:: 20.1]
@@ -1241,6 +1278,16 @@ $$P(A^c \cup B^c) = P((A \cap B)^c) = 1 - P(A \cap B) \quad \text{("não ocorrem
 > [!example] 📊 Figura: Leis de De Morgan no Diagrama de Venn (as 4 frases-armadilha)
 > Figura ilustrativa (sem lastro). Compare os quadros (3) e (4) para não trocar "nem A nem B" por "não ocorrem ambos".
 > ![[Grafico - de morgan venn.svg]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q27 (gab. D · oficial)
+> **Trecho usado:** "P(Aᶜ ∪ Bᶜ) = P((A ∩ B)ᶜ) = 1 − P(A ∩ B) ('não ocorrem ambos')"
+> **Como cobrou:** cálculo — pelo menos 1 dia sem chuva com eventos independentes (0,3 e 0,4): 1 − 0,3×0,4 = 88%
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q27]]
+
+> [!tip]- Lupa de prova: Complementar da interseção ('não ocorrem ambos') — padrão reincidente
+> **O padrão:** Na ATRFB 2023 Q27 (padrão de 1 prova, mas com 6 erros recentes no caderno), a banca pede 'pelo menos um dia sem chuva' com eventos independentes (0,3 e 0,4).
+> **A armadilha:** Trocar o par `1 − P(A∩B)` (0,88 = pelo menos um não ocorre) por `(1−P(A))(1−P(B))` (0,42 = nenhum dos dois ocorre).
+> **Como resolver:** Traduza a frase antes da conta: 'pelo menos um sem chuva' = complementar de 'chuva nos dois' = `1 − P(S)·P(D)`.
 ## Teorema da Probabilidade Total
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q25 (gab. E · oficial)
@@ -1283,6 +1330,16 @@ Exemplo (fábrica): as máquinas X, Y e Z produzem 50%, 30% e 20% das peças, co
 ⚠️ Antes de aplicar, confira se os P(Bᵢ) somam 100%. Se os caminhos não cobrem tudo, falta um ramo e a conta sai menor.
 
 ⚠️ Não confundir com Bayes. A probabilidade total pergunta "qual a chance de A?" e a resposta é a soma acima. Bayes pergunta "sabendo que A ocorreu, qual a chance de ter vindo de Bᵢ?" e usa a probabilidade total como denominador. No exemplo, P(Z | defeito) = 0,010 / 0,029 ≈ 34,5%. Ver [[#Teorema de Bayes]].
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q29 (gab. B · oficial)
+> **Trecho usado:** "P(A) = P(B₁)×P(A|B₁) + P(B₂)×P(A|B₂) + …"
+> **Como cobrou:** cálculo — Probabilidade Total com complementar por categoria em tabela = 0,41 (distratora C usa média simples 0,375)
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q29]]
+
+> [!tip]- Lupa de prova: Probabilidade Total com tabela de complementares
+> **O padrão:** Cobrado em 3 provas (3 questões só na RFB 2023: AFRFB e ATRFB Q29): ponderar probabilidades condicionais pelos pesos de cada grupo.
+> **A armadilha:** Fazer média aritmética simples das taxas (0,375 → faixa C) ignorando a participação de cada categoria.
+> **Como resolver:** Calcule primeiro o complementar dentro de cada linha (`1 − p1 − p2`) e multiplique pelo peso da respectiva categoria antes de somar.
     
 ## Teorema de Bayes
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/891?indice=1&materia=882)
@@ -1362,6 +1419,8 @@ $$P(A) = \frac{\text{Comprimento / Área / Volume de } A}{\text{Comprimento / Á
 *Fonte: Estratégia Concursos, "Resumo das Distribuições Discretas" (ISS-BH) — seção nova; o cofre não tinha nada sobre distribuições de probabilidade além do que está em Probabilidade (acima).*
 
 ## Variáveis Aleatórias Discretas: Esperança, Variância e Covariância
+
+**Jogo honesto / justo:** um jogo é matematicamente honesto quando o <mark style="background:#fff88f">valor esperado (esperança) do ganho líquido é zero</mark>: $E(\text{ganho}) = 0 \implies p_{\text{ganhar}} \cdot V_{\text{ganho}} = p_{\text{perder}} \cdot V_{\text{perda}}$.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q29 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1530,6 +1589,21 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 
 ---
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q26 (gab. C · oficial)
+> **Trecho usado:** "Esperança Matemática (μ = E(X) = Σ x · P(X = x))"
+> **Como cobrou:** cálculo — jogo honesto exige E(ganho) = 0: (1/4)·V − (3/4)·10 = 0 ⇒ V = 30
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q26]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q33 (gab. B · oficial)
+> **Trecho usado:** "Função de Distribuição Acumulada (FDA): F(x) = P(X ≤ x)"
+> **Como cobrou:** conceito — desigualdade estrita P(X > 2) = P(X = 3) = 20% (armadilha D = 30% inclui X = 2)
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q33]]
+
+> [!tip]- Lupa de prova: Esperança matemática em jogo honesto e desigualdade estrita
+> **O padrão:** Cobrado em 3 provas (incluindo ATRFB 2023 Q26 e Q33): aplicação direta de E(X)=0 em jogos e leitura atenta de suporte discreto.
+> **A armadilha:** Incluir o extremo em P(X > 2) (Q33: marcar 30% somando X=2 em vez de 20% só com X=3) ou errar o espaço amostral de '> 3' no dado (Q26).
+> **Como resolver:** Em variável discreta, cheque se o sinal é estrito (`>`) ou inclusivo (`≥`); em jogo honesto, iguale ganho esperado a perda esperada (E(X)=0).
+
 # Distribuições Contínuas
 - [ ] status [dom:: 2] [peso:: 9.9] [prova:: 2]
 
@@ -1688,7 +1762,7 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 ---
 
 # Amostragem e Intervalos de Confiança
-- [ ] status [dom:: 2] [peso:: 7.6] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 7.6] [prova:: 4]
 
 ## Técnicas de Amostragem e Erros Amostrais
 
@@ -1889,6 +1963,16 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 
 
 ---
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q34 (gab. A · oficial)
+> **Trecho usado:** "σ conhecido: IC = x̄ ± z_(α/2) · (σ/√n)"
+> **Como cobrou:** cálculo — σ² = 100 ⇒ σ = 10, n = 64, z = 1,96 ⇒ 44,65 ± 2,45 = (42,2; 47,1)
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q34]]
+
+> [!tip]- Lupa de prova: IC para média com variância populacional dada
+> **O padrão:** Cobrado em 4 provas (incluindo ATRFB 2023 Q34): aplicação direta de `x̄ ± z · (σ/√n)`.
+> **A armadilha:** Usar a variância `σ² = 100` direto na fórmula em vez de extrair o desvio padrão `σ = 10`.
+> **Como resolver:** Confira sempre se o enunciado deu variância (`σ²`) ou desvio padrão (`σ`) antes de dividir por `√n`.
 
 # Testes de Hipóteses
 - [ ] status [dom:: 2] [peso:: 9.9] [prova:: 3]

@@ -211,6 +211,8 @@ tags:
 > > > **Fonte:** MATERIAS/P2 - Fluência de Dados CD.md:564
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q30 (gab. E, oficial), aprendizado sem rótulos · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q30]]
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q57 (gab. E, oficial) separou algoritmos de agrupamento de Regressão Linear (supervisionado) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q57]]
 >
 > > [!question]- 27/11 15:34 · Fluência de Dados BD · Treino de Independência de dados × múltiplas visões pela /slot S5 (estilo FCC, item ilustrativo, sem lastro de prova) — Campo novo sem alterar programas = independência de dados
 > > A equipe de TI da SEFAZ incluiu o campo e-mail do contador na tabela de contribuintes. Os programas que emitem certidões, que leem apenas o CNPJ e a razão social dessa mesma tabela, não foram alterados e continuaram funcionando normalmente. Assinale a alternativa que identifica **corretamente** o fenômeno.
@@ -607,6 +609,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:566, 599, 650`
 > >
 > > **Prova anterior (17/12 · 27 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q71 (gab. B, oficial), naive Bayes: passos · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]] — **SEFAZ-AM:** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q33 (gab. D, oficial), passos do K-Means · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q33]]; ✅ Condiz — FGV 2021 SEFAZ-ES (Específicos) Q44 (gab. B, oficial) cobrou a mesma regra: agrupar sem rótulo é clusterização · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q44]]
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q57 (gab. E, oficial) cobrou algoritmos de agrupamento × Regressão Linear · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q57]]
 
 ### 10/11
 
@@ -771,6 +775,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados CD#Bloco C: ML e algoritmos]] (`MATERIAS/P2 - Fluência de Dados CD.md:474-486`) · o cofre já trazia esta mesma questão resolvida
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:474-486`
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q57 (gab. E, oficial) cobrou que Regressão Linear é supervisionado (não agrupamento) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q57]]
 >
 > > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · CEBRASPE (PF Escrivão, 2025, #3552919) — Classificação e regressão são aplicações do aprendizado supervisionado
 > > Julgue o item subsecutivo, no que se refere a aprendizado de máquina e API (application programming interface). Em aprendizado de máquina, as técnicas de classificação e regressão são exemplos de aplicações práticas para a solução de problemas.
@@ -788,6 +794,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:557`
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q30 (gab. E, oficial), aprendizado sem rótulos · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q30]]
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q57 (gab. E, oficial) cobrou a mesma separação (Regressão Linear = supervisionado × clustering) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q57]]
 >
 > > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · FCC (TRT 15ª, 2025, #3377094) — Pré-processamento: imputação, escalonamento e seleção de variáveis por importância
 > > Uma equipe está trabalhando em um projeto de análise preditiva com base em dados estruturados provenientes de diferentes fontes de um Tribunal Regional do Trabalho. Durante a etapa de pré-processamento, o time precisa lidar com valores ausentes/faltantes, escalonar os dados para uniformizar as unidades e selecionar as variáveis mais importantes para treinar um modelo supervisionado. Para realizar estas tarefas nesta etapa, a equipe deve
@@ -1007,6 +1015,8 @@ tags:
 > > > > [!info] 🔗 Na matéria
 > > > > [[P2 - Fluência de Dados CD#Bloco B: Data mining, CSV, XML, JSON, CRISP-DM]] (`MATERIAS/P2 - Fluência de Dados CD.md:356`; também `:305`, onde a nota a trata como parte da redução, e `:314`, na transformação do KDD) · grifado em vermelho
 > > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:305` e `:352-357`
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q56 (gab. B, oficial) cobrou redução de dimensionalidade (PCA) na mesma tabela de pré-processamento · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q56]]
 
 ### 07/10
 

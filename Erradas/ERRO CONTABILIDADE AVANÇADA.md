@@ -135,6 +135,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1668`
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q38 (gab. C, oficial) cobrou AVP na compra a prazo de imobilizado (preço à vista × juros) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q38]]
 
 ### 14/12
 
@@ -159,6 +161,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]]
 > > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1667 · Questoes/Provas/FGV 2022 - SEFAZ-AM - AFTE (Prova II).md:262
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q38 (gab. C, oficial) cobrou AVP na compra a prazo de imobilizado · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q38]]
 
 ### 12/12
 
@@ -674,6 +678,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Método direto × indireto]]
 > > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7389 (como resolver) e :7416 (ganho na alienação) · CPC 03
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q40 (gab. B, oficial) cobrou DFC método indireto (variações do capital de giro operacional) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q40]]
 >
 > > [!question]- 29/11 15:22 · Contabilidade Avançada · Treino de DFC pelo método direto pela /simulado (estilo FCC, item ilustrativo, sem lastro de prova) — no direto aparecem recebimentos e pagamentos, não ajustes do lucro
 > > Wave Comércio S.A. (valores da FCC ISS Manaus 2026 Q83 multiplicados por 2). Clientes 860.000 → 1.180.000; estoques 300.000 → 414.000; imobilizado 0 → 690.000; fornecedores 280.000 → 867.000; IR a pagar 0 → 241.400. DRE: vendas líquidas 2.350.000; CMV (1.260.000); despesas comerciais (30.000); pessoal (240.000); depreciação (110.000); IR (241.400); LL 468.600. Pelo método direto, a DFC apresentará
@@ -1736,6 +1742,8 @@ tags:
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2315` e `:2341-2343` · CPC 01
 > >
 > > **Prova anterior (17/12 · 27 provas absorvidas):** ✅ Condiz — FGV 2021 SEFAZ-ES (Específicos) Q32 (gab. D, oficial) cobrou a mesma regra: reversão limitada ao valor sem a perda · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q32]]
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Gerais) Q37 (gab. A, oficial) cobrou a mesma regra (reversão de impairment limitada ao valor contábil sem a perda, como Receita na DRE) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q37]]
 >
 > > [!question]- 22/11 08:47 · Contabilidade Avançada · Treino de bases de mensuração pela /slot S4 (estilo FCC, item ilustrativo, sem lastro de prova) — premissa própria da entidade é valor em uso, não valor justo
 > > A base de mensuração de **saída** que usa premissas **específicas da entidade**, e não as dos participantes do mercado, é:
@@ -2459,6 +2467,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2338` e `:2345` · CPC 01
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q37 (gab. A, oficial) cobrou reversão de impairment (CPC 01) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q37]]
 >
 > > [!question]- 19/11 10:23 · Contabilidade Avançada · Treino de reversão do impairment pela /slot S2 (estilo FCC, item ilustrativo, sem lastro de prova) — vale o menor teto: perda reconhecida ou valor sem a perda
 > > Um intangível custou R$ 1.000.000, com amortização linear em 10 anos e sem valor residual. No fim do 1º ano, o valor recuperável era R$ 720.000, e a perda foi reconhecida. No 2º ano, a amortização foi recalculada sobre o saldo reduzido. No fim do 2º ano, o valor recuperável sobe para R$ 900.000. A reversão da perda a reconhecer é:
@@ -2492,6 +2502,8 @@ tags:
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2341-2343` · CPC 01
 > >
 > > **Prova anterior (17/12 · 27 provas absorvidas):** ✅ Condiz — FGV 2021 SEFAZ-ES (Específicos) Q32 (gab. D, oficial) cobrou a mesma regra: reversão limitada ao valor sem a perda · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q32]]
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Gerais) Q37 (gab. A, oficial) cobrou a mesma regra (teto da reversão de impairment) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q37]]
 >
 > > [!question]- 19/11 10:47 · Contabilidade Avançada · Treino de debêntures pela taxa efetiva pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — base é o valor líquido; taxa é a efetiva
 > > Em 31/12/2023, a Alfa S.A. emitiu debêntures de R$ 40.000.000, a 10% ao ano, para pagamento em 15 parcelas anuais iguais de R$ 5.258.951. Ela pagou R$ 416.000 de custos de transação na emissão e vendeu os títulos por R$ 42.800.000. A taxa efetiva da operação é 9% ao ano. O impacto no resultado de 2024 e o valor contábil líquido das debêntures em 31/12/2024, depois do pagamento da primeira parcela, são, em reais:
@@ -2851,6 +2863,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#2. Diretrizes de Mensuração e a Taxa de Desconto (itens 7 a 26)]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1484` e `:1499` (CPC 12, item 26)
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q38 (gab. C, oficial) cobrou AVP na compra a prazo de imobilizado · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q38]]
 >
 > > [!question]- 17/11 16:01 · Contabilidade Avançada · Treino de Livros contábeis pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — escrituração resumida do Diário: totais de até 30 dias
 > > A escrituração resumida do Diário é admitida desde que os totais **não excedam** o período de:
@@ -2903,6 +2917,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#2. Diretrizes de Mensuração e a Taxa de Desconto (itens 7 a 26)]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1485` e `:1499` (CPC 12, itens 8 e 26)
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q38 (gab. C, oficial) cobrou AVP na compra a prazo de imobilizado · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q38]]
 >
 > > [!question]- 17/11 16:43 · Contabilidade Avançada · Treino de Variação cambial (CPC 02) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — variação de empréstimo em dólar vai ao resultado, não ao AAC
 > > A empresa tem empréstimo em dólar. Na data do balanço, o dólar subiu em relação à data da captação. Esse efeito é reconhecido como:
@@ -3141,6 +3157,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#5. Transferências e Mudança de Uso (CPC 28, itens 57 a 65)]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md` (heading 5. Transferências e Mudança de Uso, tabela e itens 61 e 63)
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Gerais) Q36 (gab. A, oficial) cobrou a mesma regra (Estoque → PPI a valor justo: diferença vai integralmente à DRE; mesmo distrator do PL) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q36]]
 >
 > > [!question]- 16/11 14:44 · Contabilidade Avançada · Treino de DRA pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — integralização de capital não é resultado abrangente
 > > Ocorreu no exercício, mas não faz parte do resultado abrangente:
@@ -3425,6 +3443,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#5. Transferências e Mudança de Uso (CPC 28, itens 57 a 65)]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4596-4601` · CPC 28, itens 60, 61 e 63
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q36 (gab. A) e Q42 (gab. E) cobraram CPC 28 (transferência Estoque → PPI e exemplos de PPI) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q36]] · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q42]]
 
 ### 14/11
 
@@ -3529,6 +3549,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5630–5642` (CPC 18 R3, itens 20 e 22, p. 58–59)
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q10 (gab. B, oficial), mEP com lucro não realizado em estoque · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q10]]; FGV 2022 SEFAZ-AM (Prova II) Q11 (gab. A, oficial), resultado da compradora na venda entre coligadas · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q11]]
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q43 (gab. E, oficial) cobrou conceito de coligada e influência significativa (Lei 6.404, art. 243, §§ 1º e 4º) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q43]]
 >
 > > [!question]- 12/11 08:35 · Contabilidade Avançada · Treino de MEP (estilo FCC, item ilustrativo, sem lastro de prova) — dividendo de participação avaliada pelo custo: até seis meses da compra, abate o investimento
 > > Pelo método de custo, a companhia recebeu dividendos de uma participação societária adquirida cinco meses antes, sem distribuição deliberada na data da compra. Esse recebimento deve ser registrado como:
@@ -3874,6 +3896,8 @@ tags:
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3903-3923` e `:3947` (CPC 16)
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2023 RFB (Gerais) Q69 (gab. C, oficial), custo do estoque e perda anormal · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q69]] — **SEFAZ-MG:** 🔶 Mesmo heading, outro ângulo — FGV 2023 SEFAZ-MG (Gerais) Q72 (gab. E, oficial), lucro bruto com redução ao valor realizável · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q72]]
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q44 (gab. D) e Q45 (gab. E) cobraram CPC 16 (armazenamento entre fases e identificação específica) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q44]] · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q45]]
 
 ### 09/11
 
@@ -4395,6 +4419,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > Não achei heading de Ativo Imobilizado nem em `P2 - Contabilidade Avançada e de Custos.md` nem em `P1 - Contabilidade Geral.md` — não está no cofre.
 > > > **Fonte:** comentário do TEC, citando NBC TG 27 (R4), item 74(d)
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q41 (gab. B, oficial) cobrou o mesmo item 74 da NBC TG 27 (alínea b × item 79, divulgações obrigatórias × encorajadas) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q41]]
 >
 > > [!question]- 27/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FGV (AMAZUL 2026) — Contas a Receber: exemplo (duplicatas de vendas a prazo)
 > > TEC #3798925. No âmbito da Contabilidade, as contas a receber representam direitos que a entidade possui em relação a terceiros, decorrentes de transações cujo recebimento ocorrerá futuramente. Esses direitos podem surgir, por exemplo, de vendas a prazo, de valores depositados em instituições financeiras ou de outros contratos que asseguram o recebimento de recursos.

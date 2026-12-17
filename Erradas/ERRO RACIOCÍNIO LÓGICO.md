@@ -144,6 +144,8 @@ tags:
 > > > **Fonte:** comentário do TEC (lei da probabilidade total) · (sem fonte no cofre) · TEC #3732048
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-GO (Básicos) Q15 (gab. A, preliminar) cobrou o teorema da probabilidade total em árvore (1/3 · 3/8 + 2/3 · 5/32 = 11/48) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q15]] · Também ✅ Condiz — FGV 2023 RFB (Gerais) Q19 (gab. D, oficial), probabilidade total (tabela) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q19]]; FGV 2023 RFB (Gerais) Q25 (gab. E, oficial), probabilidade total · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q25]], cobrou a mesma regra
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Gerais) Q29 (gab. B, oficial) cobrou a mesma regra (Teorema da Probabilidade Total ponderado por categoria) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q29]]
 >
 > > [!question]- 01/10 (mesma captura, sem hora registrada) · Raciocínio Lógico · IBAM (Auditor Fiscal de Tributos Municipais, Pref. Mauá, 2026) — Combinação: comitê de 4 entre 11, ordem não importa
 > > Um comitê acadêmico precisa ser formado escolhendo exatamente 4 professores entre um grupo de 11 docentes qualificados, todos com a mesma probabilidade de seleção. O regulamento estabelece que a ordem dos escolhidos nao influencia o resultado final da composição. Quantos comitês distintos podem ser formados nessas condições?
@@ -168,6 +170,8 @@ tags:
 > > > **Fonte:** comentário do TEC (C(n,p)) · (sem fonte no cofre) · TEC #3912759
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q17 (gab. E, preliminar) cobrou a mesma técnica, combinação C(n,p) com ordem irrelevante, aplicada em escolhas sucessivas (C(7,3)·C(4,2)·C(2,2) = 210) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q17]]
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Gerais) Q31 (gab. B, oficial) cobrou permutação com repetição em blocos (`SAUDADE`) · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q31]]
 >
 > > [!question]- 01/10 (mesma captura, sem hora registrada) · Raciocínio Lógico · VUNESP (Analista Técnico Científico, MPE SP, 2025) — Princípio da contagem: senha com grupos juntos
 > > A senha para abertura de um cofre deve ser formada por 7 caracteres. Desses caracteres, 2 devem ser letras distintas do alfabeto, escolhidas de A a E, 2 devem ser símbolos distintos, dentre quatro disponíveis, e 3 devem ser algarismos escolhidos de 1 a 5, podendo ou não ser repetidos. Os caracteres de cada um desses grupos (de letras, de símbolos e de algarismos) devem estar juntos, mas os grupos podem ocorrer em qualquer ordem. Com essas condições, o número de senhas diferentes que podem ser formadas está no intervalo
@@ -201,3 +205,5 @@ tags:
 > > > **Fonte:** comentário do TEC (princípio multiplicativo e permutação simples) · (sem fonte no cofre) · TEC #3732047
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q17 (gab. E, preliminar) cobrou análise combinatória por combinações sucessivas, não o princípio multiplicativo de senhas · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q17]]
+> >
+> > **Prova anterior (17/12 · 28 provas absorvidas):** ✅ Condiz — FGV 2023 RFB Analista (Gerais) Q31 (gab. B, oficial) cobrou a mesma técnica de bloco ('juntos') com permutação interna · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q31]]

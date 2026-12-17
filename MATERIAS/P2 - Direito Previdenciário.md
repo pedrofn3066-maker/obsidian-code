@@ -8,6 +8,8 @@ pontos: 8
 origem: RFB 2023 (FGV)
 prioridade: importante
 status: esqueleto
+cssclasses:
+  - estudo
 ---
 
 # Direito Previdenciário
@@ -729,7 +731,7 @@ status: esqueleto
 - Ficha RFB/FGV (`fichado`): [[03 - Regime Geral de Previdência Social (RGPS) e CNPS]]
 
 ### Regimes previdenciários: RGPS, RPPS e previdência complementar, repartição × capitalização, dupla filiação e beneficiários (CF, arts. 40, 149, § 1º, 201 e 202; Lei 8.213/1991, arts. 1º, 2º e 12; LC 108 e 109/2001; Lei 11.457/2007, art. 2º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Três regimes (CF, arts. 40, 201 e 202):**
 
@@ -830,6 +832,11 @@ status: esqueleto
 > Art. 2o Além das competências atribuídas pela legislação vigente à Secretaria da Receita Federal, cabe à Secretaria da Receita Federal do Brasil planejar, executar, acompanhar e avaliar as atividades relativas a tributação, fiscalização, arrecadação, cobrança e recolhimento das contribuições sociais previstas nas alíneas a, b e c do parágrafo único do art. 11 da Lei no 8.212, de 24 de julho de 1991, e das contribuições instituídas a título de substituição. (Vide Decreto nº 6.103, de 2007).
 > (...)
 > § 2o Nos termos do art. 58 da Lei Complementar no 101, de 4 de maio de 2000, a Secretaria da Receita Federal do Brasil prestará contas anualmente ao Conselho Nacional de Previdência Social dos resultados da arrecadação das contribuições sociais destinadas ao financiamento do Regime Geral de Previdência Social e das compensações a elas referentes.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q38 (gab. B · oficial)
+> **Trecho usado:** "Art. 202. O regime de previdência privada, de caráter complementar e organizado de forma autônoma…"
+> **Como cobrou:** literalidade — CF art. 202: previdência complementar autônoma em relação ao RGPS e facultativa
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q38]]
 
 ### Conselho Nacional de Previdência Social (CNPS) e Conselhos de Previdência Social (CPS): composição, mandato, reuniões, competências e estabilidade (Lei 8.213/1991, arts. 3º a 6º; RPS, arts. 295 a 302)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1269,7 +1276,7 @@ status: esqueleto
 - **Ponte:** o valor fixo mensal do MEI (5% do salário mínimo) e o Anexo IV em [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] · os prazos de recolhimento em [[P2 - Direito Previdenciário#Prazos de recolhimento, antecipação × prorrogação, recolhimento trimestral e valor mínimo (Lei 8.212/1991, art. 30; Lei 14.438/2022)]].
 
 ### Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Conceito (`Lei 8.212, art. 12, VII`):** pessoa física **residente no imóvel rural ou em aglomerado urbano ou rural próximo** que, **individualmente ou em regime de economia familiar**, ainda que com o **auxílio eventual de terceiros** a título de mútua colaboração, atua como:
   - **(a) Produtor** — proprietário, usufrutuário, possuidor, assentado, parceiro ou meeiro **outorgados**, comodatário ou arrendatário rurais — que explore: (1) atividade **agropecuária** em área de <mark>até 4 módulos fiscais</mark> (contínua ou não); ou (2) atividade de **seringueiro ou extrativista vegetal** (Lei 9.985/2000), como principal meio de vida, <mark>sem limite de área</mark>.
@@ -1292,6 +1299,16 @@ status: esqueleto
 > (...)
 > § 7º Para serem considerados segurados especiais, o cônjuge ou companheiro e os filhos maiores de 16 (dezesseis) anos ou os a estes equiparados deverão ter participação ativa nas atividades rurais do grupo familiar. (Incluído pela Lei nº 11.718, de 2008).
 > § 8º O grupo familiar poderá utilizar-se de empregados contratados por prazo determinado ou trabalhador de que trata a alínea g do inciso V do caput deste artigo, à razão de no máximo 120 (cento e vinte) pessoas por dia no ano civil, em períodos corridos ou intercalados ou, ainda, por tempo equivalente em horas de trabalho, não sendo computado nesse prazo o período de afastamento em decorrência da percepção de auxílio-doença. (Redação dada pela Lei nº 12.873, de 2013)
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q37 (gab. E · oficial)
+> **Trecho usado:** "Conceito (Lei 8.212, art. 12, VII): pessoa física residente no imóvel rural…"
+> **Como cobrou:** conceito — segurado especial é obrigatório mas não abrange todo trabalhador rural (apenas economia familiar/pescador artesanal etc.)
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q37]]
+
+> [!tip]- Lupa de prova: Segurado especial ≠ todo trabalhador rural (dom 0 + 3 erros recentes)
+> **O padrão:** Cobrado na ATRFB 2023 Q37 (padrão de 1 prova): enquadramento dos segurados obrigatórios do RGPS.
+> **A armadilha:** Confundir trabalhador rural empregado ou grande produtor com segurado especial, ou limitar avulso apenas ao portuário.
+> **Como resolver:** Segurado especial é espécie de segurado obrigatório restrita ao regime de economia familiar (até 4 módulos fiscais) e pescador artesanal.
 
 ### Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1690,7 +1707,7 @@ status: esqueleto
 - **Ponte:** [[P2 - Direito Previdenciário#Salário de contribuição]] · [[P2 - Direito Previdenciário#Receitas da Seguridade Social, cobertura de déficit pela União, espécies de contribuições e bases de cálculo (Lei 8.212/1991, arts. 11 e 16; RPS, art. 214)]]
 
 ### Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Eixo de Q18 e Q24 (AFRFB 2023 FGV):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q18]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q24]]
 - **Contribuições patronais básicas sobre a folha (`Lei 8.212/1991`, art. 22, I e III, conferido no Planalto em 14/12/2026 — SEM limite máximo/teto!):**
@@ -1739,6 +1756,16 @@ status: esqueleto
 > **Erro clássico:** somar todos os estabelecimentos da empresa para apurar risco preponderante, incluir contribuinte individual na base do RAT, ou dizer que o regulamento do RAT viola a legalidade tributária.
 
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q18]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q24]] · [[P2 - Direito Previdenciário#Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q41 (gab. C · oficial)
+> **Trecho usado:** "Em empresa com vários estabelecimentos e atividades, apura-se em cada estabelecimento, individualmente (Súmula 351/STJ)…"
+> **Como cobrou:** jurisprudência — GILRAT/SAT (1%–3%) aferido pelo grau de risco da atividade preponderante em cada estabelecimento/CNPJ
+> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q41]]
+
+> [!tip]- Lupa de prova: GILRAT/SAT por estabelecimento/CNPJ — Súmula 351/STJ
+> **O padrão:** Cobrado em AFRFB 2023 e ATRFB 2023 Q41 (`dom:: 0`): aferição da alíquota de 1%, 2% ou 3% por estabelecimento.
+> **A armadilha:** Aferir o grau de risco de forma única para toda a empresa (matriz + filiais) ou achar inconstitucional o enquadramento por decreto.
+> **Como resolver:** Súmula 351/STJ: grau de risco da atividade preponderante em cada estabelecimento individualizado pelo CNPJ; enquadramento em regulamento é constitucional.
 
 ### Contribuições patronais substitutivas e diferenciadas: Produtor Rural (PF e PJ), Agroindústria, Futebol Profissional e CPRB (Lei 8.212/1991, arts. 22, § 6º, 22-A e 25; Lei 8.870/1994; Lei 12.546/2011)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2103,7 +2130,7 @@ status: esqueleto
 - **Ponte:** os benefícios que não integram (§ 9º, "a") e as férias indenizadas (§ 9º, "d") virão no lote C · a contribuição patronal sobre a remuneração em [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]].
 
 ### Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **O rol é fechado:** o § 9º diz "**exclusivamente**". O RPS repete a lista no `art. 214, § 9º`. A ideia comum às alíneas é que a verba **indeniza** (repara um dano) ou **ressarce** (devolve um gasto feito no interesse do empregador) (`só pelo PDF`, p. 36).
 - **"a" — Benefícios da previdência social, nos termos e limites legais, salvo o salário-maternidade:** aposentadoria e pensão do RGPS não sofrem contribuição (`CF, art. 195, II`). No **RPPS** é diferente: os proventos contribuem no que passam do teto do RGPS (`só pelo PDF`, questão Cespe TCE-RO 2013). Sobre o salário-maternidade (cota patronal afastada pelo Tema 72/STF), ver o lote B.
@@ -2160,6 +2187,11 @@ status: esqueleto
 > **Erro clássico (`só pelo PDF`, p. 41–42):** "integram o salário de contribuição as férias, **ainda que indenizadas**". O "ainda que indenizadas" torna o item errado.
 
 - **Ponte:** a outra metade dos pares (férias gozadas, terço, aviso prévio) em [[P2 - Direito Previdenciário#Afastamentos e verbas pagas sem trabalho: férias gozadas e terço, 13º, salário-maternidade e paternidade, repouso, licenças e aviso prévio (Lei 8.212/1991, art. 28, §§ 2º e 7º; RPS, art. 214, §§ 4º, 6º e 7º; Súmula 688/STF; Temas 72 e 985/STF)]].
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q39 (gab. A · oficial)
+> **Trecho usado:** "6 | abono de férias (CLT, arts. 143 e 144) | a conversão de 1/3 das férias em dinheiro"
+> **Como cobrou:** rol/lista fechada — Lei 8.212 art. 28, § 9º, e, 6: abono pecuniário de férias não integra salário-de-contribuição
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q39]]
 
 ### Parcelas que não integram (II): vale-transporte, ajuda de custo da mudança, diárias, bolsa de estágio, PLR e abono do PIS/PASEP (Lei 8.212/1991, art. 28, § 9º, "f" a "l"; Leis 7.418/1985 e 10.101/2000)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2391,7 +2423,7 @@ status: esqueleto
 - Ficha RFB/FGV (`fichado`): [[07 - Arrecadação, Recolhimento, Retenção de 11% e Responsabilidade Solidária]]
 
 ### Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Obrigações da empresa ou equiparada (`Lei 8.212/1991, art. 30, I` e `RPS, art. 216, I`, `só pelo PDF`):**
   - **Descontar e recolher dos segurados a seu serviço:** obrigada a arrecadar a contribuição do **segurado empregado**, do **trabalhador avulso** e do **contribuinte individual** a seu serviço (inclusive se optante pelo **Simples Nacional** ou entidade **imune**), descontando-a da respectiva remuneração — e recolher junto com a contribuição patronal sobre as remunerações **pagas, devidas ou creditadas**, a qualquer título, <mark>inclusive adiantamentos decorrentes de reajuste salarial, acordo ou convenção coletiva</mark>.
@@ -2422,6 +2454,11 @@ status: esqueleto
 > **Erro clássico:** exigir que a **missão diplomática** desconte do CI (ela é excluída!) ou restringir a sub-rogação rural apenas a operações *diretas* sem intermediário PF.
 
 - **Ponte:** [[P2 - Direito Previdenciário#Segurados obrigatórios, filiação e inscrição]] · [[P2 - Direito Previdenciário#Empresa e empregador doméstico]] · [[P2 - Direito Tributário#Art. 151 atualizado (LC 236/2026), parcelamento e depósito]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q42 (gab. B · oficial)
+> **Trecho usado:** "Descontar e recolher dos segurados a seu serviço: obrigada a arrecadar a contribuição…"
+> **Como cobrou:** literalidade — Lei 8.212 art. 30, I, a: empregadores urbanos e rurais descontam e recolhem contribuições dos empregados
+> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q42]]
 
 ### Prazos de recolhimento, antecipação × prorrogação, recolhimento trimestral e valor mínimo (Lei 8.212/1991, art. 30; Lei 14.438/2022)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2535,7 +2572,7 @@ status: esqueleto
 - **Ponte:** [[P2 - Direito Tributário#Obrigação principal e acessória: multas, fato gerador e capacidade]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q22]]
 
 ### Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Regra geral (`Lei 8.212/1991, art. 31`; `RPS, art. 219` `só pelo PDF`):** a empresa contratante (tomadora) de serviços mediante **cessão de mão de obra** ou **empreitada** (inclusive trabalho temporário) retém <mark>11% do valor bruto da NF, fatura ou recibo</mark> e recolhe **em nome da empresa contratada (cedente)** (com razão social e CNPJ desta) até o **dia 20 do mês seguinte ao da emissão da NF** (**antecipa** se não houver expediente bancário).
   - **Presunção legal:** a retenção **sempre se presume feita** oportuna e regularmente — a tomadora não pode alegar omissão e fica diretamente responsável pelo que deixou de reter.
@@ -2572,6 +2609,11 @@ status: esqueleto
 > **Erro clássico:** mandar reter sobre *valor líquido*, recolher em nome da *tomadora*, aplicar retenção em *monitoramento eletrônico*, *transporte de cargas* ou *cooperativa de trabalho*, ou esquecer as 3 exceções da Súmula 425/STJ.
 
 - **Ponte:** [[P2 - Direito Previdenciário#Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q40 (gab. E · oficial)
+> **Trecho usado:** "a empresa contratante (tomadora) de serviços mediante cessão de mão de obra… retém 11% do valor bruto…"
+> **Como cobrou:** exceção — Lei 8.212 art. 31: cessão de mão de obra (limpeza/vigilância) segue retenção de 11%, sem solidariedade geral
+> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q40]]
 
 ### Responsabilidade solidária previdenciária e aferição indireta na construção civil (Lei 8.212/1991, arts. 30, VI–VII e IX, 33, § 4º, e 42; RPS, arts. 220 a 224)
 - [ ] status [dom:: 0] [peso:: 2]

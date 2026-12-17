@@ -12,6 +12,8 @@ peso_rs: 2
 prioridade_rs: importante
 prova_rs: I
 foco: RFB 2023 (FGV) · desde 2026-12-05
+cssclasses:
+  - estudo
 ---
 
 # Contabilidade Geral
@@ -120,7 +122,7 @@ Os três erros que o balancete **não** detecta — omissão de registro, erro d
 
 
 ## Balanço patrimonial e DRE
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 Nível P1: classificar contas nos grupos certos e montar a DRE até o lucro líquido.
 
@@ -131,6 +133,11 @@ Nível P1: classificar contas nos grupos certos e montar a DRE até o lucro líq
 | BP público | [[P2 - CASP#- BP\|CASP]] | <mark style="background:#ffb8b8">vazio</mark> |
 
 A DRE foi preenchida em 2026-09-10 — estrutura completa e o cálculo em cascata das participações estatutárias, que é onde a FCC costuma armar a questão de cálculo.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q47 (gab. C · oficial)
+> **Trecho usado:** "BP | posição patrimonial em uma data: ativos, passivos, PL / ações em tesouraria"
+> **Como cobrou:** cálculo — ANC (1.500 − 800 + 300 = 1.000), PC (400) e PL (100 + 200 + 250 + 400 − 150 = 800)
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q47]]
 
 
 ## DFC, DMPL e DVA

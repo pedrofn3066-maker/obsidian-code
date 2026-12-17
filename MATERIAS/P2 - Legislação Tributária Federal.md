@@ -8,6 +8,8 @@ pontos: 8
 origem: RFB 2023 (FGV)
 prioridade: crítico
 status: esqueleto
+cssclasses:
+  - estudo
 ---
 
 # Legislação Tributária Federal
@@ -70,7 +72,7 @@ status: esqueleto
 > - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]]: o imposto com que o IPI não pode cumular a partir de 2027.
 
 ### IPI: legalidade e alteração de alíquotas (CF, art. 153, § 1º; RIPI, art. 69; DL 1.199/1971, art. 4º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Instituir** o IPI exige lei, sem exceção (CF, art. 150, I). Já as **alíquotas** podem ser alteradas pelo Poder Executivo, nas condições e limites da lei (CF, art. 153, § 1º), por **decreto do Presidente da República** (ex. do PDF: o Decreto 8.070/2013 reduziu a zero a alíquota de "outros açúcares de cana") (p. 6).
 - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Só a alíquota</mark>: a **base de cálculo** só muda por lei (p. 6).
@@ -97,8 +99,13 @@ status: esqueleto
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)]]: a mesma exceção à legalidade vista no Tributário, com os seis tributos que a CF excepciona.
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q46 (gab. E · oficial)
+> **Trecho usado:** "A redução de alíquota vale de imediato: a noventena protege contra aumento repentino…"
+> **Como cobrou:** exceção — CF arts. 150, § 1º e 153, § 1º: redução de alíquota do IPI por decreto produz efeitos imediatos
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q46]]
+
 ### IPI: anterioridade e noventena
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - O IPI é <mark>exceção à anterioridade do exercício</mark> (CF, art. 150, III, "b", e § 1º): a instituição ou majoração pode ser cobrada no mesmo exercício da publicação da lei, ou do decreto, no caso de majoração de alíquota (p. 7).
 - Mas <mark>respeita a noventena</mark> (anterioridade nonagesimal, desde a EC 42/2003): <mark style="background:rgba(255,0,0,0.25)">nada se cobra antes de 90 dias</mark> da data da lei ou do decreto (p. 8).
@@ -113,6 +120,11 @@ status: esqueleto
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: o texto do art. 150, § 1º, e as duas listas de exceção; lá está a pegadinha de que o IPI só aparece na lista da anterioridade anual, não na da noventena.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q46 (gab. E · oficial)
+> **Trecho usado:** "A redução de alíquota vale de imediato: a noventena protege contra aumento repentino…"
+> **Como cobrou:** exceção — CF arts. 150, § 1º e 153, § 1º: redução de alíquota do IPI por decreto produz efeitos imediatos
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q46]]
 
 ### IPI: seletividade e não cumulatividade
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1086,7 +1098,7 @@ status: esqueleto
 > - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: a jurisprudência de IPI já reunida no Tributário.
 
 ### IPI: base de cálculo sem valor de operação e no recondicionamento (RIPI, arts. 192 e 194)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Sem valor de operação** (art. 192): saída a título de **locação ou arrendamento mercantil**, **gratuita** (ex.: doação) ou sem transferência de propriedade e, portanto, sem preço → base = <mark>preço corrente do produto ou similar no mercado atacadista da praça do remetente</mark> (p. 24).
 - **Produto usado renovado ou recondicionado** (art. 4º, V), comprado de particular ou não: o IPI incide sobre a <mark>diferença entre o preço de aquisição e o de revenda</mark> (art. 194) (p. 24).
@@ -1100,6 +1112,11 @@ status: esqueleto
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IPI: industrialização e suas modalidades (CTN, art. 46, p. u.; RIPI, arts. 3º, 4º e 6º)]]: a renovação ou recondicionamento do art. 4º, V.
 > - [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]]: só a primeira saída para locação paga, e é sobre ela que se aplica o art. 192.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q45 (gab. A · oficial)
+> **Trecho usado:** "Produto usado renovado ou recondicionado… o IPI incide sobre a diferença entre o preço de aquisição e o de revenda (art. 194)"
+> **Como cobrou:** literalidade — RIPI/2010 art. 194: base de cálculo no recondicionamento de usados = diferença aquisição × revenda
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q45]]
 
 ## Imposto de Renda: noções gerais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
@@ -1811,7 +1828,7 @@ Sujeição passiva *causa mortis* por marco do fato gerador (p. 23–24):
 > - [[P2 - Legislação Tributária Federal#IRPF: transferência de residência — chegada ao País, saída definitiva ou temporária e ausentes a serviço do Brasil (RIR/2018, arts. 14 a 19, 37, 684 e 918)]]: os 25% tributáveis (75% isentos) dos servidores do Governo brasileiro no exterior.
 
 ### IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Parcela isenta dos maiores de 65 anos (RIR/2018, art. 35, II, "a", e § 2º, p. 11–12):** a partir do **mês em que completar 65 anos**, são isentos — até o limite mensal da 1ª faixa da tabela progressiva — os rendimentos de **aposentadoria, pensão, reserva remunerada ou reforma** pagos pela previdência oficial, por PJ de direito público interno ou por entidade de previdência privada, <mark>sem prejuízo da parcela isenta da tabela mensal</mark> (o excedente vai à tabela progressiva, art. 36, XII). ⚠️ Recebendo de duas ou mais fontes, a soma isenta fica travada no limite único (§ 2º); e a isenção <mark style="background:rgba(255,0,0,0.25)">não alcança salários do trabalho nem aluguéis</mark> (p. 11 e 85–86).
 - **Acidente em serviço e rol taxativo de 16 doenças graves (RIR/2018, art. 35, II, "b" e "c", e §§ 3º e 4º; Lei 7.713/1988, art. 6º, XIV e XXI, p. 12–13 e 61–79):**
@@ -1871,6 +1888,16 @@ Sujeição passiva *causa mortis* por marco do fato gerador (p. 23–24):
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: jurisprudência dos tribunais superiores sobre IR e rol taxativo da Lei 7.713/1988 (CTN, art. 111, II).
 > - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: interpretação literal das normas de isenção.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q53 (gab. C · oficial)
+> **Trecho usado:** "Pensão (c — pegadinha da FGV ATRFB 2023): isenta para portador das mesmas doenças graves, EXCETO a decorrente de moléstia profissional"
+> **Como cobrou:** exceção — RIR/2018 art. 35, II, c: pensão por moléstia profissional é excluída da isenção de IRPF
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q53]]
+
+> [!tip]- Lupa de prova: Pensão por moléstia profissional não é isenta (2 erros ✅ Condiz)
+> **O padrão:** Cobrado na ATRFB 2023 Q53 (`dom:: 0` + 2 erros reincidentes): exceção expressa do RIR/2018, art. 35, II, c.
+> **A armadilha:** Estender à pensão a mesma regra da aposentadoria por moléstia profissional (na aposentadoria isenta; na pensão, a lei exclui expressamente).
+> **Como resolver:** Aposentadoria por moléstia profissional = isenta; **pensão** decorrente de moléstia profissional = **tributável** (art. 35, II, c).
 
 ### IRPF: isenções indenizatórias e lucros e dividendos pós-Lei 15.270/2025 (RIR/2018, art. 35, III e § 8º; Lei 9.249/1995, art. 10)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2178,7 +2205,7 @@ Comparativo PGBL / Previdência Fechada / FAPI × VGBL (p. 39–41):
 > - [[P2 - Legislação Tributária Federal#IRPF: rendimento bruto e isenções do trabalho e assemelhados (RIR/2018, arts. 33 e 35, I)]]: na entrada, a contribuição paga pelo **empregador** ao PGBL/previdência privada ou FAPI é isenta para o empregado (art. 35, I, "j" e "k"); na saída, o resgate/benefício entra aqui.
 
 ### IRPF: trabalho não assalariado, transporte de carga/passageiros e garimpeiros (RIR/2018, arts. 38 a 40)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Trabalho não assalariado — tributado na PF (RIR/2018, art. 38, p. 43–44 e 70–71):** honorários de profissionais liberais (`I`); ocupações não comerciais (`II`); agentes e **representantes comerciais** sem vínculo que **não pratiquem atos de comércio por conta própria** (`III` — ⚠️ tributados no **IRPF <mark style="background:rgba(255,0,0,0.25)">mesmo que tenham firma individual com CNPJ e registro na Junta</mark>**; se praticarem comércio por conta própria, equiparam-se a PJ, p. 44); **emolumentos e custas de tabeliães, notários e serventuários** não remunerados exclusivamente pelos cofres públicos (`IV`) e **corretagens/comissões de corretores, leiloeiros e despachantes** (`V` — ambos obrigatoriamente no **IRPF**, FGV ATRFB 2023, p. 70–71); empreitada **unicamente de lavor** (`VI`); **direitos autorais explorados diretamente pelo autor/criador** (`VII` — se explorados por terceiros, viram *royalties*, art. 44, IV); serviços em processo judicial (`VIII`, peritos, síndicos etc.).
 - **Bases reduzidas para transporte e garimpagem (RIR/2018, arts. 39 e 40; Lei 7.713/1988, arts. 9º e 10, p. 44–47):**
@@ -2227,6 +2254,16 @@ Percentuais tributáveis mínimos no transporte e na garimpagem (p. 45–47):
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)]]: rendimentos do trabalho não assalariado de residente integram o regime de ajuste anual (sujeitos a carnê-leão / retenção conforme a fonte).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q43 (gab. E · oficial)
+> **Trecho usado:** "emolumentos e custas de tabeliães… Não viram empresa individual (art. 162, § 2º)…"
+> **Como cobrou:** exceção — RIR/2018 arts. 38, IV–V e 162, § 2º, IV–V: tabeliães e leiloeiros tributados obrigatoriamente pelo IRPF (sem opção por PJ)
+> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q43]]
+
+> [!tip]- Lupa de prova: Tabeliães e leiloeiros — IRPF obrigatório (3 erros ✅ Condiz)
+> **O padrão:** Cobrado na ATRFB 2023 Q43 (`dom:: 0` + 3 erros reincidentes no caderno): RIR/2018 arts. 38, IV–V e 162, § 2º, IV–V.
+> **A armadilha:** Admitir opção pelo IRPJ ou equiparação a empresa individual para notários, tabeliães ou leiloeiros.
+> **Como resolver:** Serventuários não remunerados exclusivamente pelo erário e leiloeiros não se equiparam a PJ: tributação obrigatória pelo IRPF.
 
 ### IRPF: aluguéis e *royalties* (RIR/2018, arts. 41 a 45)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3284,7 +3321,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q36]]
 
 ### IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Quem é contribuinte (RIR/2018, art. 158, p. 3–4):** **(I)** as pessoas jurídicas e **(II)** as empresas individuais. Vale <mark>independentemente de a PJ estar regularmente constituída</mark>, bastando que configure unidade econômica ou profissional (§ 1º). Salvo disposição em contrário, "pessoa jurídica" no RIR abrange todos os contribuintes do artigo (§ 6º).
   - **Liquidação extrajudicial e falência (§ 2º):** seguem as normas das PJ quanto às operações do período de realização do ativo e pagamento do passivo.
@@ -3355,6 +3392,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!info]- Ponte
 > - [[#IRPF: carnê-leão e livro-caixa (RIR/2018, arts. 68, 69 e 118 a 121)]]: onde vai a renda do profissional liberal que trabalha sozinho (art. 162, § 2º).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q43 (gab. E · oficial)
+> **Trecho usado:** "emolumentos e custas de tabeliães… Não viram empresa individual (art. 162, § 2º)…"
+> **Como cobrou:** exceção — RIR/2018 arts. 38, IV–V e 162, § 2º, IV–V: tabeliães e leiloeiros tributados obrigatoriamente pelo IRPF (sem opção por PJ)
+> **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q43]]
 
 ### IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3670,7 +3712,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]]: o art. 158, § 4º, que coloca a cooperativa de consumo entre os contribuintes.
 
 ### IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Fato gerador (CTN, art. 43; PDF 10, p. 3–4):** no IRPJ, o acréscimo patrimonial é o **lucro** (receitas menos custos e despesas), não a receita nem o faturamento. Há três regimes de tributação: **real, presumido e arbitrado** (o Simples Nacional fica fora do edital, p. 3). O lucro contábil não se confunde com o tributável: é possível ter lucro fiscal com prejuízo contábil, e o contrário também (p. 4 e 27).
   - O art. 209 diz que o imposto é devido "à medida que" os rendimentos, ganhos e lucros forem sendo auferidos; mesmo assim, o fato gerador se considera ocorrido no **fim do período de apuração** (p. 4).
@@ -3715,6 +3757,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!info]- Ponte
 > - [[#IR: fato gerador (CTN, art. 43), renda × proventos e *pecunia non olet*]]: a matriz do fato gerador comum ao IRPF e ao IRPJ, que o art. 210, § 2º, repete.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q44 (gab. D · oficial)
+> **Trecho usado:** "Período de apuração (art. 217): trimestral… / pode optar por pagar… sobre base estimada"
+> **Como cobrou:** prazo/número — RIR/2018 arts. 217–220: IRPJ trimestral (não quadrimestral); estimativa mensal sobre receita bruta líquida de devoluções/cancelamentos/descontos incondicionais
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q44]]
 
 ### IRPJ: regime de competência, exceções e inexatidão (RIR/2018, arts. 258, § 1º, 285, 407, 480, 484, 499 e 503)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3907,7 +3954,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **O erro clássico:** decorar a lista sem a lógica; tratar a reversão de uma provisão que foi adicionada como receita tributável (ela é excluída, p. 43–44).
 
 ### IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Trava de 30% (arts. 261, III, e 580, p. 26–28):** o prejuízo fiscal de períodos anteriores compensa até <mark>30% do lucro líquido ajustado pelas adições e exclusões</mark> do período (não 30% do saldo de prejuízo), desde que a PJ mantenha os livros e documentos que o comprovem. <mark>Não há prazo</mark> para compensar.
 - **O que se compensa (art. 579, p. 28):** o prejuízo apurado na demonstração do lucro real e **registrado no Lalur**; a compensação pode ser total ou parcial, em um ou mais períodos (§ 1º). Absorver o prejuízo contábil contra lucros, reservas ou capital **não tira** o direito à compensação fiscal (§ 2º).
@@ -3936,6 +3983,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **A ideia em uma frase:** antes de compensar, pergunte de quem é o prejuízo, de que natureza ele é e quanto o período aguenta.
 > **Passo a passo:** (1) **De quem?** Só o da própria PJ; a sucessora não aproveita o da sucedida, e a própria PJ perde o seu se tiver mudado o controle **e** o ramo. (2) **De que natureza?** Prejuízo não operacional só abate lucro não operacional (salvo bens obsoletos); prejuízo rural só abate lucro rural. (3) **Quanto?** Até 30% do lucro ajustado, salvo o rural, que não tem trava. (4) **Até quando?** Sem prazo; o saldo fica na parte B do Lalur.
 > **O erro clássico:** calcular os 30% sobre o saldo de prejuízo, e não sobre o lucro ajustado (inédita da p. 33); achar que basta trocar o controle (ou só o ramo) para perder o direito.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q54 (gab. D · oficial)
+> **Trecho usado:** "à CSLL se aplicam as normas de apuração e pagamento do IRPJ… / mudado cumulativamente o controle societário e o ramo (art. 584)"
+> **Como cobrou:** conceito — Lei 8.981/95 art. 57 c/c DL 2.341/87 art. 32: vedada compensação de base negativa de CSLL se mudarem controle e ramo cumulativamente
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q54]]
 
 ### IRPJ: custos e despesas operacionais — regra geral, bens de pequeno valor e pagamentos sem causa (RIR/2018, arts. 311 a 316 e 730)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4535,7 +4587,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **O erro clássico:** limitar "pessoa ligada" ao 2º grau; achar que usar uma empresa intermediária afasta a presunção quando o envolvido é o controlador.
 
 ### IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Opção (arts. 218 e 219, p. 78–79):** a PJ do lucro real pode optar por pagar IRPJ e adicional **mensalmente** sobre base **estimada** e apurar o lucro real em **31 de dezembro**; a opção se manifesta com o pagamento de **janeiro** (ou do mês de início). Quem paga estimativa fica obrigado ao lucro real (art. 257, V). No fim do ano, se as estimativas superarem o imposto anual, há saldo a restituir ou compensar; se forem menores, paga-se a diferença (p. 78).
 - **Base estimada (arts. 208 e 220, p. 79–81):** <mark>percentual sobre a receita bruta mensal, deduzida de devoluções, vendas canceladas e descontos incondicionais</mark>, mais os acréscimos. Receita bruta é a venda de bens por conta própria, o preço dos serviços, o resultado em conta alheia e as receitas da atividade principal; inclui os tributos sobre ela e o AVP, e exclui os não cumulativos cobrados do comprador como depositário (IPI e ICMS-ST).
@@ -4614,6 +4666,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **A ideia em uma frase:** a estimativa é um palpite sobre a receita; o balancete é a conta de verdade sobre o lucro, e a empresa paga o menor dos dois.
 > **Passo a passo:** (1) Receita bruta do mês, menos devoluções, cancelamentos e descontos incondicionais. (2) Aplique o percentual da atividade (1,6, 8, 16 ou 32%). (3) Some ganhos de capital e demais receitas. (4) 15% sobre a base, mais 10% sobre o que passar de R$ 20 mil. (5) Se o balancete de 1º de janeiro até o mês mostrar que já se pagou o bastante, suspenda; se faltar menos que a estimativa, reduza.
 > **O erro clássico:** aplicar o percentual sobre o lucro, não sobre a receita; esquecer de deduzir as devoluções e os descontos incondicionais; achar que o balancete vale só a partir de fevereiro.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q44 (gab. D · oficial)
+> **Trecho usado:** "Período de apuração (art. 217): trimestral… / pode optar por pagar… sobre base estimada"
+> **Como cobrou:** prazo/número — RIR/2018 arts. 217–220: IRPJ trimestral (não quadrimestral); estimativa mensal sobre receita bruta líquida de devoluções/cancelamentos/descontos incondicionais
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q44]]
 
 ### IRPJ: escrituração, livros, Lalur e ECF (RIR/2018, arts. 262 a 288 e 1.025)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -5765,7 +5822,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[#IRPJ: resultado financeiro, variações monetárias, debêntures, AVP e dividendos (RIR/2018, arts. 397 a 416)]]: dividendos.
 
 ### IRPJ: lucros no exterior — regra geral, filiais e sucursais (RIR/2018, art. 446; Lei 9.532/1997, art. 1º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Base constitucional (CTN, art. 43, § 2º, p. 39):** para receita ou rendimento do exterior, **a lei** fixa as condições e o momento da disponibilidade.
 - **Universalidade (RIR, art. 446, caput):** lucros, rendimentos e ganhos de capital do exterior entram no lucro real do balanço de **31 de dezembro**. Quem os tem está **obrigado ao lucro real** (art. 257, III).
@@ -5805,6 +5862,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > [!info]- Ponte
 > - [[#IRPJ: lucro real — obrigados e opção (RIR/2018, art. 257)]]: resultado do exterior obriga ao lucro real.
 > - [[#IRPJ: imposto a pagar — antecipações, estimativas e imposto pago no exterior (RIR/2018, arts. 228, 465, 599 e 613)]]: a compensação do imposto pago lá fora.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q51 (gab. D · oficial)
+> **Trecho usado:** "Filial e sucursal (§ 3º): lucro disponibilizado na data do balanço em que foi apurado, sem precisar de remessa"
+> **Como cobrou:** literalidade — RIR/2018 art. 446, § 3º: lucros de filial/sucursal no exterior disponibilizados na data do balanço
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q51]]
 
 ### IRPJ: lucros de controladas no exterior — competência, consolidação, prejuízos e equiparação (Lei 12.973/2014, arts. 76 a 80 e 83; RIR/2018, arts. 447 a 451 e 454)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6143,7 +6205,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: isenção é dispensa legal, diferente da imunidade constitucional.
 
 ### ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Regra constitucional (CF, art. 153, § 4º, III; PDF 13, p. 4):** o ITR **será fiscalizado e cobrado pelos Municípios que assim optarem**, na forma da lei, desde que não implique **redução do imposto** ou outra forma de **renúncia fiscal**. É <mark>delegação da capacidade tributária ativa</mark>: a **competência** continua da União.
 - **Quanto fica com o Município (p. 4 e 19–22):** optante = <mark>totalidade</mark> do ITR dos imóveis nele situados; não optante = **50%** (CF, art. 158, II).
@@ -6193,6 +6255,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]]: a competência é indelegável; a capacidade ativa, não.
 > - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o ITR na repartição (50% ou totalidade).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q48 (gab. B · oficial)
+> **Trecho usado:** "o termo de opção é exclusivamente eletrônico, com certificado digital do ente (art. 10, § 1º)"
+> **Como cobrou:** literalidade — Decreto 6.433/2008 art. 10, § 1º: convênio ITR tem opção exclusivamente eletrônica com certificado digital
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q48]]
 
 ### ITR: fato gerador, imóvel rural, zona urbana e destinação (CTN, arts. 29 e 32; DL 57/1966, art. 15; Lei 9.393/1996, art. 1º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6317,7 +6384,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37]]: a alternativa certa (B) é a literalidade do art. 6º, § 2º.
 
 ### ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Os conceitos do art. 10, § 1º (PDF 13, p. 11–12):**
   - **VTN:** valor do imóvel **menos** construções, instalações e benfeitorias; culturas permanentes e temporárias; pastagens cultivadas e melhoradas; florestas plantadas.
@@ -6394,6 +6461,16 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!info]- Ponte
 > - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37]]: a alternativa C troca VTNt por VTN.
+
+**Vistoria do Ibama e novo ADA de ofício (Lei 6.938/1981, art. 17-O, § 5º):** embora a Lei 14.932/2024 tenha revogado o § 1º (dispensando a obrigatoriedade do ADA em favor do CAR), o **§ 5º permanece vigente**: constatada divergência em vistoria por amostragem, os técnicos do Ibama lavram <mark style="background:#fff88f">de ofício novo ADA com os dados reais</mark> e o encaminham à **RFB** para apuração do ITR devido.
+
+> [!quote]- Texto literal: Lei 6.938/1981, art. 17-O, § 5º (Planalto, baixado 2026-12-17)
+> **Art. 17-O, § 5º** Após a vistoria, realizada por amostragem, caso os dados constantes do ADA não coincidam com os efetivamente levantados pelos técnicos do Ibama, estes lavrarão, de ofício, novo ADA, contendo os dados reais, o qual será encaminhado à Secretaria da Receita Federal, para as providências cabíveis.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q47 (gab. C · oficial)
+> **Trecho usado:** "a vistoria do Ibama com novo ADA de ofício (Lei 6.938, art. 17-O, § 5º)…"
+> **Como cobrou:** literalidade — Lei 6.938/81 art. 17-O, § 5º: divergência em vistoria do Ibama gera novo ADA de ofício encaminhado à RFB
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q47]]
 
 ### ITR: pagamento — prazo, quotas e acréscimos (Lei 9.393/1996, arts. 12 e 13)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6521,7 +6598,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - Ficha RFB/FGV (`fichado`): [[07 - IOF (Decreto 6.306-2007)]]
 
 ### IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)
-- [x] status [dom:: 0] [peso:: 2] ✅ 2026-12-08
+- [x] status [dom:: 0] [peso:: 2] [prova:: 1] ✅ 2026-12-08
 
 - **Perfil (PDF 14, p. 3):** imposto da União, <mark>eminentemente extrafiscal</mark>, usado como instrumento de **política monetária**. Além das quatro operações do art. 153, V, incide sobre o **ouro** definido em lei como ativo financeiro ou instrumento cambial (CF, art. 153, § 5º).
 - **Princípios (p. 5):**
@@ -6557,6 +6634,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o § 1º (alíquota pelo Executivo) e o § 5º (ouro).
 > - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: Súm. 664, SV 32 e Tema 104.
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q50 (gab. B · oficial)
+> **Trecho usado:** "No factoring, o contribuinte é o alienante dos direitos creditórios, não a empresa de factoring (art. 4º, p. u.)"
+> **Como cobrou:** troca de termo — RIOF: seguradoras responsáveis (art. 20), crédito externo fora do IOF-crédito (art. 2º, § 2º), contribuinte no factoring é o alienante
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q50]]
+
 ### IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -6587,7 +6669,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]]: o § 2º do art. 2º, que tira o crédito externo do IOF-crédito.
 
 ### IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Fato gerador (art. 3º; CTN, art. 63, I; p. 7):** <mark>entrega</mark> do montante ou do valor que constitua o objeto da obrigação, ou sua **colocação à disposição** do interessado. Os momentos do § 1º: entrega total ou parcial; **cada parcela** liberada, no crédito com liberação parcelada; **adiantamento a depositante** (saldo a descoberto em conta de depósito); registro em conta devedora de crédito liquidado no exterior; **excesso de limite**; **novação, composição, consolidação, confissão de dívida** e negócios assemelhados; lançamento contábil de operações internas que, pela natureza, sejam crédito.
 - ⚠️ O **débito de encargos** não é entrega de recursos (art. 3º, § 2º), salvo quando a base for o somatório dos saldos devedores diários (art. 7º, § 12).
@@ -6623,6 +6705,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: Tema 104 no resumo de jurisprudência.
 > - [[P2 - Direito Tributário#5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)]]: o art. 66 do CTN (qualquer das partes, como a lei dispuser), que o art. 4º do RIOF concretiza.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q50 (gab. B · oficial)
+> **Trecho usado:** "No factoring, o contribuinte é o alienante dos direitos creditórios, não a empresa de factoring (art. 4º, p. u.)"
+> **Como cobrou:** troca de termo — RIOF: seguradoras responsáveis (art. 20), crédito externo fora do IOF-crédito (art. 2º, § 2º), contribuinte no factoring é o alienante
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q50]]
 
 ### IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6704,7 +6791,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]]: o crédito externo sofre o IOF-câmbio, não o IOF-crédito.
 
 ### IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Fato gerador (art. 18; p. 7):** o CTN (art. 63, III) admite a **emissão da apólice** ou o **recebimento do prêmio**, "na forma da lei aplicável"; o RIOF escolheu o <mark>recebimento total ou parcial do prêmio</mark> (art. 18, § 2º). "Operações de seguro" abrangem seguros de vida e congêneres, de acidentes pessoais e do trabalho e seguros de bens, valores e coisas (§ 1º).
 - **Contribuinte (art. 19, p. 9):** a pessoa física ou jurídica <mark>segurada</mark>.
@@ -6742,6 +6829,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > [!info]- Ponte
 > - [[#IRPF: previdência complementar — PGBL × VGBL e regime regressivo (Lei 11.053/2004, art. 1º; Lei 14.803/2024)]]: o VGBL no IR.
 > - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: SV 32 (salvados de sinistro: IOF, não ICMS).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q50 (gab. B · oficial)
+> **Trecho usado:** "No factoring, o contribuinte é o alienante dos direitos creditórios, não a empresa de factoring (art. 4º, p. u.)"
+> **Como cobrou:** troca de termo — RIOF: seguradoras responsáveis (art. 20), crédito externo fora do IOF-crédito (art. 2º, § 2º), contribuinte no factoring é o alienante
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q50]]
 
 ### IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7173,7 +7265,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]]: a não incidência na exportação vem da CF (art. 149, § 2º, I) e se repete na lei.
 
 ### CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Base de cálculo (art. 4º, p. 6):** a <mark>unidade de medida</mark> adotada na lei (m³ ou tonelada), na importação e na comercialização. Por isso as alíquotas são **específicas** (reais por unidade), não percentuais.
 - **Alíquotas da lei (art. 5º):** gasolina **R$ 860/m³**; diesel **R$ 390/m³**; querosene de aviação e outros querosenes **R$ 92,10/m³**; óleos combustíveis (alto e baixo teor de enxofre) **R$ 40,90/t**; GLP **R$ 250/t**; álcool **R$ 37,20/m³** (o inciso VIII aparece no Planalto marcado "sem eficácia"). O PDF (p. 6) diz que não é preciso decorar esses valores.
@@ -7196,6 +7288,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!info]- Ponte
 > - [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]]: a Lupa "reduzir e restabelecer não é aumentar".
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q55 (gab. A · oficial)
+> **Trecho usado:** "Base de cálculo (art. 4º): a unidade de medida adotada na lei (m³ ou tonelada)…"
+> **Como cobrou:** literalidade — Lei 10.336/2001 arts. 4º e 5º: base de cálculo da CIDE-Combustíveis em m³ e tonelada
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q55]]
 
 ### CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7251,7 +7348,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[P2 - Direito Tributário#Repartição: IRRF, ICMS (EC 108/2020), FPM e não repartidos]]: o quadro geral da repartição de receitas (arts. 157 a 159).
 
 ### CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Por que está aqui:** o PDF 15 não tem teoria dela, mas a FGV a cobrou no Analista da RFB 2023 e no TCE-ES 2022 (questões das p. 16–27, ver o lote C).
 - **Contribuinte (art. 2º, caput):** a <mark>pessoa jurídica</mark> detentora de licença de uso ou adquirente de conhecimentos tecnológicos, e a signatária de contratos de **transferência de tecnologia** com residentes ou domiciliados no **exterior**.
@@ -7279,6 +7376,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **A ideia em uma frase:** a Remessas é *ad valorem* (10% do que vai para fora) e só de PJ; a Combustíveis é específica (reais por m³ ou tonelada) e alcança também a PF importadora.
 > **O passo a passo:** (1) há pagamento a residente no exterior? (2) é tecnologia, marca, patente, assistência técnica, serviço técnico ou royalty? (3) se for software, houve transferência da tecnologia? (4) o contratante é ente público pagando curso para servidor? Se sim no (4), não incide.
 > **O erro clássico:** trocar a legislação subsidiária (as duas usam a do **IR**) ou achar que a Remessas é administrada por órgão de ciência e tecnologia (é a RFB; o FNDCT só recebe).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q49 (gab. E · oficial)
+> **Trecho usado:** "Software (§ 1º-A): não incide sobre a licença de uso ou a comercialização… salvo quando houver transferência da tecnologia"
+> **Como cobrou:** exceção — Lei 10.168/2000 art. 2º, § 1º-A: CIDE-Remessas não incide sobre software, salvo transferência de tecnologia
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q49]]
 
 ### CIDE-Combustíveis: correntes de hidrocarbonetos, insumo, dispensa com marcação e nafta petroquímica (Lei 10.336, arts. 5º, §§ 1º a 4º, 8º-A e 14)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7447,7 +7549,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: o art. 195, I, e a noventena do § 6º.
 
 ### CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Indedutibilidade (Lei 9.316, art. 1º, p. 12 e 14):** a CSLL <mark>não pode ser deduzida</mark> nem na apuração do **lucro real** nem na **sua própria base**. Se foi lançada como custo ou despesa, deve ser **adicionada** ao lucro líquido.
 - **STF (RE 582.525, Pleno, 2013, p. 12):** é <mark>constitucional</mark> a vedação: o valor pago de CSLL continua sendo parte do lucro, mesmo usado para pagar tributo. Não fere o conceito de renda, a reserva de lei complementar, a capacidade contributiva nem a anterioridade. (A Q36 da AFRFB 2023 cobrou esse ponto.)
@@ -7466,6 +7568,24 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[#IRPJ: lucro real — lucro líquido, adições e exclusões (RIR/2018, arts. 258 a 261)]]: a CSLL contabilizada como despesa é uma **adição** do lucro real.
 > - [[P2 - Direito Tributário#Ajustes do lucro líquido — adições e exclusões (arts. 260 e 261)]]: onde a Q36 está ligada hoje.
 > - [[#IRPJ: lucros de controladas no exterior — competência, consolidação, prejuízos e equiparação (Lei 12.973/2014, arts. 76 a 80 e 83; RIR/2018, arts. 447 a 451 e 454)]]: regra que vale para as duas bases.
+
+**Vedação à compensação de base negativa da CSLL (Lei 8.981/1995, art. 57 c/c DL 2.341/1987, art. 32):** por força da extensão das normas de apuração do IRPJ à CSLL, a PJ **não pode compensar sua própria base de cálculo negativa** se, entre a apuração e a compensação, ocorrerem <mark style="background:#fff88f">cumulativamente modificação do controle societário e do ramo de atividade</mark>.
+
+> [!quote]- Texto literal: Decreto-Lei 2.341/1987, art. 32 (Planalto, baixado 2026-12-17)
+> **Art. 32.** A pessoa jurídica não poderá compensar seus próprios prejuízos fiscais, se entre a data da apuração e da compensação houver ocorrido, cumulativamente, modificação de seu controle societário e do ramo de atividade.
+
+> [!info]- Ponte
+> [[P2 - Legislação Tributária Federal#IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)]] (mesma trava no art. 584 do RIR/2018)
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q54 (gab. D · oficial)
+> **Trecho usado:** "à CSLL se aplicam as normas de apuração e pagamento do IRPJ… / mudado cumulativamente o controle societário e o ramo (art. 584)"
+> **Como cobrou:** conceito — Lei 8.981/95 art. 57 c/c DL 2.341/87 art. 32: vedada compensação de base negativa de CSLL se mudarem controle e ramo cumulativamente
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q54]]
+
+> [!tip]- Lupa de prova: Regras comuns IRPJ ↔ CSLL na FGV RFB 2023
+> **O padrão:** Cobrado em 2 provas FGV RFB 2023 (AFRFB Q36 e ATRFB Q54, `dom:: 0`): regime uniforme, indedutibilidade e trava de base negativa.
+> **A armadilha:** Permitir regimes distintos (real para IRPJ e presumido para CSLL) ou esquecer que mudança cumulativa de controle e ramo bloqueia a base negativa.
+> **Como resolver:** Art. 57 da Lei 8.981/95 aplica à CSLL as normas de apuração do IRPJ (inclusive a vedação do art. 584 do RIR/2018).
 
 ### CSLL: base de cálculo — lucro real, base negativa, presumido e arbitrado (Lei 7.689/1988, art. 2º; Lei 9.065/1995, arts. 15 e 16; Lei 9.249/1995, art. 20; LC 224/2025; LC 239/2026)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7704,7 +7824,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[#PIS e COFINS: base constitucional, destino (art. 239), regimes, alíquotas e extinção pela CBS (CF, arts. 195 e 239; ADCT, art. 126)]]: alíquotas de 0,65%/3% e 1,65%/7,6% aplicadas sobre estas bases.
 
 ### PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Exclusões comuns aos dois regimes (IN RFB 2.121/2022, art. 26; Lei 10.833, art. 1º, § 3º, p. 10–12):**
   - (I) vendas canceladas; (II) **devoluções de vendas** (no cumulativo — no não cumulativo geram crédito); (III) **descontos incondicionais** concedidos;
@@ -7738,6 +7858,11 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!info]- Ponte
 > - [[#PIS e COFINS: fato gerador, base de cálculo (faturamento × total das receitas) e Tema 69 do STF (Lei 10.833, art. 1º; DL 1.598, art. 12)]]: a tese do Tema 69 (RE 574.706) positivada no inciso XIII.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q52 (gab. B · oficial)
+> **Trecho usado:** "(II) devoluções de vendas (no cumulativo — no não cumulativo geram crédito)"
+> **Como cobrou:** exceção — Lei 10.833 art. 1º, § 3º e art. 3º, VIII: no PIS/COFINS não cumulativo, devoluções de vendas geram crédito (não exclusão da base)
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q52]]
 
 ### PIS e COFINS: exclusões específicas por setor — cooperativas, saúde, publicidade, PPP, rede arrecadadora e contratos públicos (IN RFB 2.121/2022, arts. 28 a 37)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -8022,6 +8147,18 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#Tributos incidentes sobre o comércio exterior]]: o quadro aduaneiro completo da importação e a substituição pela CBS na importação.
+
+**Isenções (Lei 10.865/2004, art. 9º) × Alíquota zero (art. 8º, § 12):** as isenções do art. 9º exigem cumprimento dos mesmos requisitos da isenção do IPI (§ 1º) e alcançam entes públicos (União, Estados, DF, Municípios, autarquias e fundações públicas), missões diplomáticas/organismos internacionais, amostras/remessas sem valor comercial, remessas postais/encomendas aéreas a PF, **bagagem de viajantes**, loja franca, comércio de fronteira, **drawback isenção** (⚠️ não abrange restituição) e doações de obras de arte a museus. Já os <mark style="background:#fff88f">programas (softwares) de leitores de tela para deficientes visuais</mark> têm **alíquota zero** (art. 8º, § 12, XXXV), e **não isenção** (motivo da anulação da Q62 ATRFB 2023).
+
+> [!quote]- Texto literal: Lei 10.865/2004, art. 8º, § 12, XXXV, e art. 9º (Planalto, baixado 2026-12-17)
+> **Art. 8º, § 12.** Ficam reduzidas a 0 (zero) as alíquotas das contribuições, nas hipóteses de importação de: (...) **XXXV** - programas - *softwares* - de leitores de tela que convertem texto em voz sintetizada para auxílio de pessoas com deficiência visual;
+> **Art. 9º** São isentas das contribuições de que trata o art. 1º desta Lei:
+> **I** - as importações realizadas: a) pela União, Estados, Distrito Federal e Municípios, suas autarquias e fundações instituídas e mantidas pelo poder público; b) pelas Missões Diplomáticas e Repartições Consulares de caráter permanente e pelos respectivos integrantes; c) pelas representações de organismos internacionais de caráter permanente, inclusive os de âmbito regional, dos quais o Brasil seja membro, e pelos respectivos integrantes;
+> **II** - as hipóteses de: a) amostras e remessas postais internacionais, sem valor comercial; b) remessas postais e encomendas aéreas internacionais, destinadas a pessoa física; c) bagagem de viajantes procedentes do exterior e bens importados a que se apliquem os regimes de tributação simplificada ou especial; d) bens adquiridos em loja franca no País; e) bens trazidos do exterior, no comércio característico das cidades situadas nas fronteiras terrestres, destinados à subsistência da unidade familiar de residentes nas cidades fronteiriças brasileiras; f) bens importados sob o regime aduaneiro especial de drawback, na modalidade de isenção; g) objetos de arte, classificados nas posições 97.01, 97.02, 97.03 e 97.06 da NCM, recebidos em doação, por museus instituídos e mantidos pelo poder público ou por outras entidades culturais reconhecidas como de utilidade pública; e h) máquinas, equipamentos, aparelhos e instrumentos, e suas partes e peças de reposição, acessórios, matérias-primas e produtos intermediários, importados por instituições científicas e tecnológicas e por cientistas e pesquisadores, conforme o disposto na Lei nº 8.010, de 29 de março de 1990.
+> **§ 1º** As isenções de que tratam os incisos I e II deste artigo somente serão concedidas se satisfeitos os requisitos e condições exigidos para o reconhecimento de isenção do Imposto sobre Produtos Industrializados - IPI.
+
+> [!info]- Ponte
+> [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] (drawback isenção vs. suspensão/restituição) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q62]]
 
 ### PIS e COFINS: Reintegra, regime misto (rateio), compensação e ressarcimento trimestral (Lei 10.833, arts. 3º, §§ 7º–9º, e 6º; Lei 13.043/2014; IN RFB 2.121/2022, arts. 235 a 250)
 - [ ] status [dom:: 0] [peso:: 2]

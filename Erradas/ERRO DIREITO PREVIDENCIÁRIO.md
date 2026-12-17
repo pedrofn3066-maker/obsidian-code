@@ -57,6 +57,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:1322`, `:1324` e `:1357` a `:1359`
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q37 (gab. E, oficial) cobrou segurado especial (obrigatório, não abrange todo trabalhador rural) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q37]]
 
 ### 15/12
 
@@ -92,6 +94,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:1324`, `:1358` e `:1666`
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q37 (gab. E, oficial) cobrou conceito de segurado especial (Lei 8.212, art. 12, VII) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q37]]
 
 ### 13/12
 
@@ -116,6 +120,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:1215-1216` · Lei 8.212/91, art. 12, V, "f"; Lei 10.666/03, art. 4º
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q37 (gab. E, oficial) cobrou segurados obrigatórios do RGPS · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q37]]
 
 ### 11/12
 
@@ -480,6 +486,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]]
 > > > **Fonte:** MATERIAS/P2 - Direito Previdenciário.md:233, 236-238, 286
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q42 (gab. B, oficial) cobrou arrecadação/recolhimento por empregadores urbanos e rurais (Lei 8.212, art. 30, I, a) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q42]]
 >
 > > [!question]- 08/12 12:05 · Direito Previdenciário · Treino de irredutibilidade e valor real pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — benefício assistencial: só valor nominal garantido
 > > Joana recebe benefício da assistência social (BPC) e pergunta qual garantia constitucional protege o valor desse benefício. Segundo a jurisprudência do STF, é correto afirmar que

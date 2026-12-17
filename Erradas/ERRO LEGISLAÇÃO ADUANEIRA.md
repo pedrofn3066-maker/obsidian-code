@@ -120,6 +120,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:862` e `:885` · caderno 956421027, Q1
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q57 (gab. B, oficial) cobrou momento do fato gerador do II (registro da DI — RA, art. 73, I) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q57]]
 >
 > > [!question]- 17/12 07:58 · Legislação Aduaneira · Treino de granel no IPI-importação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — IPI só sobre o que exceder 1%; II sobre todo o extravio
 > > No despacho de 1.000 toneladas de granel, verificou-se a falta de 30 toneladas. Quanto à diferença, o II e o IPI serão exigidos, respectivamente, sobre
@@ -151,6 +153,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1519` e `:1548`
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q63 (gab. E, oficial) cobrou fato gerador do IPI na importação = desembaraço aduaneiro (RA, art. 238) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q63]]
 >
 > > [!question]- 17/12 07:58 · Legislação Aduaneira · Treino de cidades fronteiriças pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — tráfego local e exclusivo de veículos matriculados nessas cidades
 > > Nas cidades fronteiriças, podem ser alfandegados pontos de fronteira para o tráfego
@@ -287,6 +291,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1550`
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q63 (gab. E, oficial) cobrou fato gerador do IPI na importação (RA, art. 238) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q63]]
 >
 > > [!question]- 16/12 10:01 · Legislação Aduaneira · Treino de tributação na exportação pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — receita de exportação é imune à COFINS; só o IE pode incidir
 > > Uma indústria exporta diretamente máquinas de sua fabricação. Quanto aos tributos sobre essa operação e a receita dela, é correto afirmar que
@@ -449,6 +455,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1523`
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q63 (gab. E, oficial) cobrou fato gerador do IPI na importação (RA, art. 238) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q63]]
 >
 > > [!question]- 16/12 19:30 · Legislação Aduaneira · Treino de II: retorno de mercadoria nacional pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — exportação temporária descumprida gera multa, não II
 > > É devido o Imposto de Importação no retorno ao país de
@@ -563,6 +571,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1518` e `:1536`
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q63 (gab. E, oficial) cobrou fato gerador do IPI na importação (RA, art. 238) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q63]]
 >
 > > [!question]- 15/12 11:19 · Legislação Aduaneira · Treino de administração aduaneira pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — a fiscalização não precisa ser sempre ininterrupta
 > > Nos portos, aeroportos, pontos de fronteira e recintos alfandegados, a fiscalização aduaneira
@@ -666,6 +676,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#II: imunidades e exame de similaridade]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1301` e `:1303`
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q61 (gab. C, oficial) cobrou imunidade cultural de componentes eletrônicos em unidade didática (RA, art. 211-A) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q61]]
 >
 > > [!question]- 15/12 13:38 · Legislação Aduaneira · Treino de Imposto de Exportação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — base do IE é o preço normal (FOB), não o CIF
 > > A base de cálculo do Imposto de Exportação é
@@ -691,6 +703,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1482`
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q60 (gab. C, oficial) cobrou base de cálculo do IE (preço normal FOB — RA, art. 214) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q60]]
 >
 > > [!question]- 15/12 13:38 · Legislação Aduaneira · Treino de manifesto de carga pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — sem manifesto, presume-se declaração negativa de carga
 > > O responsável por um veículo procedente do exterior não apresenta o manifesto nem documento equivalente. Essa omissão
@@ -854,6 +868,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:862` e `:887` (art. 73, II, "c")
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q57 (gab. B, oficial) cobrou momento do fato gerador do II (RA, art. 73, I) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q57]]
 >
 > > [!question]- 15/12 13:47 · Legislação Aduaneira · Treino de fato gerador do II pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — a entrada no território aduaneiro é o fato gerador do II
 > > Sobre o II e o IPI na importação, analise as afirmativas a seguir.
@@ -885,6 +901,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:860` e `:875` (arts. 72, 73, 74, II, e 238)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q57 (gab. B, oficial) cobrou momento do fato gerador do II (RA, art. 73, I) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q57]]
 >
 > > [!question]- 15/12 13:58 · Legislação Aduaneira · Treino de base de cálculo do IE pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — o piso da base inclui margem de 15% sobre custo mais tributos
 > > Um exportador declarou preço de venda de R$ 860 por unidade. O custo de produção é de R$ 700, e os tributos incidentes somam R$ 100. Para a base de cálculo do IE, o preço de venda não pode ser inferior a
@@ -910,6 +928,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1486` (art. 214, § 2º)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q60 (gab. C, oficial) cobrou base de cálculo do IE (RA, art. 214) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q60]]
 >
 > > [!question]- 15/12 14:12 · Legislação Aduaneira · Treino de compensação do II pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — o crédito não paga tributo devido no registro da declaração
 > > A importadora Gama apurou crédito de II passível de restituição e quer aproveitá-lo por compensação. Ela pode usar o crédito para quitar
@@ -960,6 +980,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1523` e `:1550` (art. 239); alíquotas: `:866` e `:1518`
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q63 (gab. E, oficial) cobrou fato gerador do IPI na importação (RA, art. 238) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q63]]
 
 ### 11/12
 
@@ -1290,6 +1312,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:1025` · RA, art. 104 · FGV 2023 RFB Q53 (gabarito oficial)
+> >
+> > **Prova anterior (17/12 · 29 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FGV 2023 RFB Analista (Específicos) Q59 (gab. A, oficial) cobrou contribuinte do II (destinatário de remessa postal — RA, art. 104, II) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q59]]
 >
 > > [!question]- 08/12 10:25 · Legislação Aduaneira · Treino de denúncia espontânea no despacho pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — no curso do despacho, até o desembaraço, não há espontaneidade
 > > A importadora Delta registrou a DUIMP e, antes do desembaraço, percebeu que tinha declarado a mercadoria com valor menor. Ela apresentou denúncia espontânea e pagou a diferença com juros. Nesse contexto hipotético, é **correto** afirmar que
