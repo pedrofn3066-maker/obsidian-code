@@ -3522,6 +3522,15 @@ def atualizar_paineis(hoje):
             print(f"{nota.stem}: " + ("atualizada" if r.returncode == 0 else f"falhou ({r.stderr.strip()[-200:]})"))
         except Exception as e:
             print(f"{nota.stem}: não atualizada ({e})", file=sys.stderr)
+    # Painel do 00 INÍCIO (desde 18/12/2026): Painel/dados/painel-rfb.json, de PY/painel-rfb.py.
+    dados = VAULT / "Painel" / "dados" / "painel-rfb.json"
+    try:
+        if not (dados.exists() and f'"gerado": "{hoje.isoformat()}"' in dados.read_text(encoding="utf-8")[:200]):
+            r = subprocess.run([sys.executable, str(Path(__file__).with_name("painel-rfb.py"))], cwd=VAULT,
+                               capture_output=True, text=True, timeout=180)
+            print("Painel do INÍCIO: " + ("atualizado" if r.returncode == 0 else f"falhou ({r.stderr.strip()[-200:]})"))
+    except Exception as e:
+        print(f"Painel do INÍCIO: não atualizado ({e})", file=sys.stderr)
 
 
 def main():
