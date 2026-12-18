@@ -1541,6 +1541,367 @@ O PDF cita ainda o deliberativo (planejamento simbólico), o híbrido (reativo +
 > - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]]: a regra do país onde a IA é usada, já na nota.
 
 
+## Política de IA da Receita Federal (Portaria RFB 647/2026)
+
+*(Portaria RFB nº 647, de 5/02/2026, publicada no DOU de 12/02/2026, seção 1, p. 60; texto oficial do sistema de normas da Receita em `inbox/RFB/fontes-oficiais/Portaria RFB 647-2026 (normas RFB, baixado 2026-12-18).txt`. Item 14.5 do conteúdo programático provisório de Fluência em Dados da RFB, 2026. Gravado em 18/12/2026.)*
+
+### Portaria RFB 647/2026: alcance, conceitos e princípios (arts. 1º a 6º)
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Alcance (art. 1º):** a Política fixa diretrizes, princípios, limites e salvaguardas para o <mark>uso, o desenvolvimento, a contratação, a implantação, o monitoramento e a desativação</mark> de soluções de IA na RFB, visando à melhoria do desempenho operacional e ao uso responsável, e assegura à sociedade a <mark>competência decisória exclusiva do agente público</mark>. Deve ser observada por **todos os usuários** dos ambientes informatizados: agente político, servidor, empregado público, prestador de serviços, terceiro colaborador ou quem exerça, ainda que transitoriamente ou sem remuneração, mandato, cargo, emprego, função ou atividade na RFB (§§ 1º e 2º).
+
+**Conceitos (art. 2º, 17 incisos).** Os que mais rendem prova:
+
+| Conceito | Definição na portaria |
+| --- | --- |
+| **IA** (V) | Sistema baseado em máquina que, para objetivos explícitos ou implícitos, gera saídas (previsões, conteúdos, recomendações ou decisões) a partir de inferências, com variados níveis de autonomia e adaptabilidade |
+| **IA generativa** (VI) | Categoria específica de IA que produz **conteúdo novo e original** (textos, imagens, sons ou códigos) a partir de padrões aprendidos |
+| **Caso de uso** (VII) × **solução** (VIII) | O caso de uso é o problema ou oportunidade mapeado pela **área de negócio**; a solução é o sistema que implementa técnicas de IA para um ou mais casos de uso, próprios ou de terceiros |
+| **Estágio experimental** (IX) | Solução **temporária** para protótipos ou provas de conceito; <mark>vedado o uso como piloto ou em ambiente produtivo</mark> |
+| **Nível de acurácia** (X) | Grau de exatidão dos resultados em relação ao objetivo, aferido por indicadores **quantitativos** |
+| **Explicabilidade** (XII) | Capacidade de apresentar, de forma compreensível ao ser humano, as razões, os fatores ou o processo que levaram ao resultado |
+| **Soberania do modelo** (XIII) | Grau de **controle institucional** da RFB sobre armazenamento, execução e evolução do modelo, para evitar dependências indevidas |
+| **Alucinação** (XIV) | Informações inexatas, irrelevantes ou totalmente fabricadas, **mesmo que pareçam confiáveis e coerentes** |
+| **Viés** (XV) | Valoração ou desvalorização **indevida** de informações em favor ou em detrimento de pessoas, coisas ou ideias |
+| **Alfabetização em IA** (XVI) | Conhecimentos e competências críticas para compreender a **natureza probabilística** das soluções, exercer supervisão humana informada e reconhecer, mitigar e reportar riscos |
+| **Curador de IA generativa** (XVII) | **Servidor da área de negócio**, formalmente designado para acompanhar a solução, zelar pela qualidade e acurácia e identificar, comunicar e mitigar riscos |
+
+Também são conceituados ambiente informatizado (I), área de negócio (II), dado pessoal (III), dado sigiloso (IV) e modelo de IA (XI).
+
+> [!quote]- Texto literal: Art. 2º da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
+> Art. 2º Para fins do disposto nesta Portaria, consideram-se:
+>
+> I - ambiente informatizado da Secretaria Especial da Receita Federal do Brasil: conjunto de ativos e recursos de tecnologia da informação e comunicação que compõem o ecossistema digital do órgão, compreendendo infraestruturas, redes, hardwares, softwares, bancos de dados e serviços de processamento e armazenamento, independentemente de sua localização física, natureza da hospedagem ou modalidade de acesso;
+>
+> II - área de negócio: unidade administrativa da Secretaria Especial da Receita Federal do Brasil competente para dispor sobre determinado assunto ou processo de trabalho;
+>
+> III - dado pessoal: informação relacionada a pessoa natural identificada ou identificável;
+>
+> IV - dado sigiloso: dado submetido temporariamente à restrição de acesso público em razão de sua imprescindibilidade para a segurança da sociedade e do Estado e aquele abrangido pelas demais hipóteses de sigilo estabelecidas pela legislação;
+>
+> V - inteligência artificial - IA: sistema baseado em máquina que, para objetivos explícitos ou implícitos, permite, a partir das informações recebidas e mediante inferências, a geração de saídas, tais como previsões, conteúdos, recomendações ou decisões, que podem influenciar ambientes físicos ou virtuais, com variados níveis de autonomia e adaptabilidade;
+>
+> VI - IA generativa: categoria específica de IA capaz de produzir conteúdo novo e original, incluindo textos, imagens, sons ou códigos, a partir de padrões aprendidos;
+>
+> VII - caso de uso de IA: problema, demanda ou oportunidade mapeada pela área de negócio da Secretaria Especial da Receita Federal do Brasil que potencialmente pode ser atendida, total ou parcialmente, por solução de IA, compreendendo finalidade, escopo, requisitos, riscos e resultados esperados;
+>
+> VIII - solução de IA: sistema que implementa técnicas de IA para viabilizar um ou mais casos de uso, sejam próprios ou de terceiros;
+>
+> IX - solução de IA em estágio experimental: solução de IA de caráter temporário, que tem por objetivo produzir protótipos ou provas de conceito para testes e apurações de viabilidade e eficácia, sendo vedado seu uso como piloto ou em ambiente produtivo;
+>
+> X - nível de acurácia da IA: grau de exatidão com que a solução de IA produz resultados corretos em relação ao objetivo para o qual foi desenvolvida, aferido por indicadores quantitativos definidos no processo de avaliação e monitoramento do modelo;
+>
+> XI - modelo de IA: estrutura computacional composta por algoritmos e parâmetros treinados a partir de grandes volumes de dados, capaz de identificar padrões, inferir relações ou gerar resultados para apoiar ou automatizar análises, decisões ou interações;
+>
+> XII - explicabilidade: no contexto da IA, refere-se à capacidade de um sistema ou modelo de IA de apresentar, de forma compreensível ao ser humano, as razões, os fatores ou o processo que levaram ao resultado ou à decisão produzida;
+>
+> XIII - soberania do modelo de IA: grau de controle institucional da Secretaria Especial da Receita Federal do Brasil sobre o armazenamento, a execução e a evolução de um modelo de IA, visando evitar dependências indevidas e preservar a segurança e a autonomia da Instituição;
+>
+> XIV - alucinação: situação em que um modelo de IA gera informações inexatas, irrelevantes ou totalmente fabricadas, mesmo que pareçam confiáveis e coerentes;
+>
+> XV - viés: valoração ou desvalorização indevida de informações em favor ou em detrimento de pessoas, coisas ou ideias;
+>
+> XVI - alfabetização em IA (AI literacy): desenvolvimento de conhecimentos, habilidades e competências críticas relativas à IA, que permite ao usuário:
+>
+> a) compreender o funcionamento, as limitações e a natureza probabilística das soluções;
+>
+> b) exercer supervisão humana informada e interpretar criticamente os resultados das soluções; e
+>
+> c) reconhecer, mitigar e reportar riscos técnicos, éticos e sociotécnicos associados ao seu uso; e
+>
+> XVII - curador de solução de IA generativa: servidor da área de negócio, formalmente designado para:
+>
+> a) acompanhar o funcionamento da solução de IA generativa;
+>
+> b) zelar pela qualidade e acurácia dos resultados obtidos no uso da solução de IA generativa; e
+>
+> c) identificar, comunicar e mitigar riscos, desvios de finalidade ou comportamentos inadequados.
+
+**Finalidades (art. 3º):** as soluções desenvolvidas devem promover a melhoria do desempenho operacional, a qualificação dos serviços ao cidadão e a inovação responsável alinhada aos objetivos estratégicos.
+
+**Princípios (art. 4º), observados <mark>cumulativamente</mark>:**
+1. preservação da autonomia e da supervisão humana: a IA <mark>apoia, e não substitui</mark>, a decisão humana;
+2. abordagem centrada no ser humano: produtividade e bem-estar de servidores e cidadãos, e nada de manipulação, coação ou influência indevida;
+3. direitos humanos, dignidade e equidade, com prevenção contínua de vieses e discriminações;
+4. privacidade e proteção de dados, respeitado o sigilo legal;
+5. transparência: informar o usuário quando houver uso de IA e assegurar explicabilidade e auditabilidade <mark>proporcionais ao risco</mark>;
+6. segurança, resiliência e não maleficência;
+7. inovação responsável e eficiência institucional;
+8. responsabilização e prestação de contas, com papéis claros em todo o ciclo de vida;
+9. capacitação contínua sobre uso responsável;
+10. melhoria contínua das práticas de uso, desenvolvimento e governança.
+
+> [!quote]- Texto literal: Art. 4º da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
+> Art. 4º No uso de tecnologia de IA, deverão ser observados, cumulativamente, os seguintes princípios:
+>
+> I - preservação da autonomia e da supervisão humana, de forma a assegurar que a IA apoie, e não substitua, a decisão humana;
+>
+> II - adoção de abordagem centrada no ser humano, para assegurar que o uso da IA:
+>
+> a) contribua para a produtividade e o bem-estar de servidores e cidadãos; e
+>
+> b) não se destine à manipulação, coação ou influência indevida para promover comportamentos ou decisões específicos;
+>
+> III - garantia de direitos humanos, dignidade e equidade, mediante prevenção contínua de vieses e discriminações, de forma a garantir decisões justas e imparciais;
+>
+> IV - privacidade e proteção de dados, com respeito ao sigilo legal e à proteção de dados pessoais;
+>
+> V - transparência, com informação clara aos usuários quando houver uso de IA e assegurar explicabilidade e auditabilidade proporcionais ao risco, priorizando soluções que viabilizem tais atributos;
+>
+> VI - segurança, resiliência e não maleficência, com adoção de salvaguardas que assegurem operação segura e resiliente, prevenindo falhas, vulnerabilidades e impactos adversos aos cidadãos, aos dados protegidos e às atividades institucionais;
+>
+> VII - inovação responsável e eficiência institucional, com estímulo à aplicação da IA para ganhos de eficiência e melhoria da qualidade do serviço ao cidadão, observadas as salvaguardas de segurança e ética;
+>
+> VIII - responsabilização e prestação de contas, com definição clara de papéis e responsabilidades ao longo do ciclo de vida das soluções de IA;
+>
+> IX - promoção de capacitação contínua sobre o uso responsável da IA, com atenção às suas capacidades, limitações, riscos e à mitigação de vieses; e
+>
+> X - melhoria contínua e o compromisso permanente com a evolução das práticas de uso, desenvolvimento e governança de IA, de forma a assegurar a atualização das soluções de IA frente ao ritmo acelerado das mudanças tecnológicas na área.
+
+**Decisão humana (art. 5º):** as soluções de IA <mark>não substituem, não condicionam e nem vinculam</mark> as competências legais dos agentes públicos. A decisão final e a prática do ato administrativo decorrente do uso de IA <mark>competem exclusivamente ao agente público responsável</mark>, que exerce juízo crítico e independente sobre o resultado e responde pela decisão (parágrafo único).
+
+**Vedação (art. 6º):** é vedado desenvolver ou usar IA incompatível com direitos fundamentais, valores democráticos ou garantias constitucionais, por causar prejuízos graves ou irreversíveis, incluindo, entre outros, sistemas de <mark>manipulação subliminar de comportamento, pontuação social ou vigilância massiva e indiscriminada</mark>.
+
+> [!quote]- Texto literal: Arts. 5º e 6º da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
+> Art. 5º As soluções de IA utilizadas no âmbito da Secretaria Especial da Receita Federal do Brasil não substituem, não condicionam e nem vinculam o exercício das competências legais atribuídas aos agentes públicos nos termos da legislação vigente.
+>
+> Parágrafo único. A decisão final e a prática de ato administrativo decorrente do uso de solução de IA competem exclusivamente ao agente público responsável, que deverá exercer juízo crítico e independente sobre os resultados de análises, recomendações, classificações ou resultados automatizados gerados pela solução, sendo responsável pela respectiva decisão.
+>
+> Art. 6º É vedado o desenvolvimento ou utilização de sistemas de IA cujo uso seja incompatível com direitos fundamentais, valores democráticos ou garantias constitucionais, por envolver práticas que causam prejuízos graves ou irreversíveis às pessoas ou à sociedade, incluindo, entre outros, sistemas voltados à manipulação subliminar de comportamento, à pontuação social ou à vigilância massiva e indiscriminada.
+
+> [!tip]- Lupa: o que é da Portaria 647 e o que é conceito geral de IA responsável
+> **A ideia:** a portaria reaproveita os princípios gerais de IA responsável (transparência, explicabilidade, viés, privacidade), mas acrescenta regras próprias da RFB, e são elas que distinguem uma alternativa certa de uma "quase certa".
+>
+> **O passo a passo:** (1) os princípios do art. 4º valem **cumulativamente**, não um ou outro; (2) explicabilidade e auditabilidade são **proporcionais ao risco**, não absolutas; (3) a IA **não substitui, não condiciona e não vincula** a competência do agente, e a decisão final é **exclusiva** dele (art. 5º); (4) a vedação do art. 6º traz exemplos ("entre outros"), não uma lista fechada; (5) a solução experimental é **temporária** e nunca piloto nem produção (art. 2º, IX).
+>
+> **O erro clássico:** dizer que a IA pode decidir sozinha em casos de baixo risco, ou que a recomendação da IA vincula o auditor; tratar o curador como qualquer usuário (é **servidor da área de negócio formalmente designado**); dar a vigência como 05/02/2026 (é a data da portaria; ela vigora na **publicação**, em 12/02/2026, art. 27).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#IA responsável e explicável]]: os princípios gerais (transparência, explicabilidade, FAT, *human-in-the-loop*) que a portaria aplica na RFB.
+> - [[P2 - Fluência de Dados CD#Discriminação algorítmica e viés]]: o viés do art. 2º, XV, e a prevenção do art. 4º, III.
+> - [[P2 - Fluência de Dados CD#Engenharia de prompt]]: alucinação e IA generativa, que o art. 2º, VI e XIV, define.
+
+### Portaria RFB 647/2026: governança, curador e desenvolvimento de modelos (arts. 7º a 14)
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Matriz de direitos de decisão (art. 7º):**
+
+| Decisão | Quem decide | Sobre o quê |
+| --- | --- | --- |
+| **De negócio** | <mark>Área de negócio</mark> | Valor público, viabilidade para o negócio e **aceitação dos riscos operacionais** do caso de uso |
+| **Tecnológica** | <mark>Cotec</mark> (Coordenação-Geral de Tecnologia e Segurança da Informação) | Arquitetura, viabilidade técnica, segurança da informação, integridade dos modelos e infraestrutura |
+| **Ética e estratégica** | <mark>CTSI</mark> (Comitê de Tecnologia e Segurança da Informação) | Aderência à estratégia institucional, riscos éticos relevantes, dilemas éticos, vieses e direitos humanos |
+
+> [!quote]- Texto literal: Art. 7º da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
+> Art. 7º A governança de IA na Secretaria Especial da Receita Federal do Brasil observará a seguinte matriz de direitos de decisão:
+>
+> I - decisões de negócio: a área de negócio é a unidade responsável por decisões relativas ao valor público, à viabilidade para o negócio e à aceitação dos riscos operacionais associados aos casos de uso de IA;
+>
+> II - decisões tecnológicas: a Coordenação-Geral de Tecnologia e Segurança da Informação - Cotec é a unidade responsável por decisões relativas à arquitetura, à viabilidade técnica, à segurança da informação, à integridade dos modelos e à infraestrutura tecnológica das soluções de IA; e
+>
+> III - decisões éticas e estratégicas: o Comitê de Tecnologia e Segurança da Informação - CTSI é o responsável por decisões relacionadas à aderência dos casos de uso de IA à estratégia institucional, à avaliação dos riscos éticos relevantes, bem como à deliberação, em nível institucional, sobre dilemas éticos, vieses e conformidade com os princípios de direitos humanos.
+
+**CTSI (art. 8º):** aprova e prioriza os casos de uso; analisa e delibera sobre soluções de <mark>risco moderado</mark> e sobre os **tratamentos** das de <mark>risco alto ou extremo</mark>, nos termos da Declaração de Apetite de Riscos da RFB; acompanha desempenho, segurança e explicabilidade; determina medidas corretivas, mitigatórias ou preventivas; delibera sobre revisão, suspensão ou descontinuação; propõe atualizações da Política.
+- A solução **em estágio experimental** pode ser desenvolvida <mark>sem a aprovação do CTSI</mark>, para estimular a inovação (§ 1º).
+- O CTSI pode criar **tipologias de casos de uso automaticamente aprovadas**, sem análise individual, por nível de risco, similaridade com soluções já aprovadas ou critérios técnicos prévios (§ 2º).
+
+> [!quote]- Texto literal: Art. 8º da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
+> Art. 8º Compete ao CTSI, no que se refere à governança de IA:
+>
+> I - aprovar e priorizar os casos de uso de IA, em alinhamento aos objetivos estratégicos institucionais e aos níveis de risco aceitáveis;
+>
+> II - analisar e deliberar sobre soluções de IA que apresentem risco moderado, bem como sobre os tratamentos de soluções de IA que apresentem risco alto ou extremo, nos termos da Declaração de Apetite de Riscos da Secretaria Especial da Receita Federal do Brasil;
+>
+> III - acompanhar o desempenho, a segurança, a explicabilidade das soluções de IA e sua aderência ao interesse público;
+>
+> IV - determinar medidas corretivas, mitigatórias ou preventivas diante de riscos ou incidentes relacionados ao uso de IA;
+>
+> V - deliberar sobre a necessidade de revisão, suspensão ou descontinuação de soluções de IA que apresentem riscos altos ou extremos, obsolescência, não conformidade ou impacto indevido; e
+>
+> VI - propor atualizações e aprimoramentos da Política de que trata esta Portaria.
+>
+> § 1º O disposto no inciso I do caput não se aplica às soluções de IA em estágio experimental, as quais poderão ser desenvolvidas sem a aprovação do CTSI, com o objetivo de estimular a inovação institucional.
+>
+> § 2º O CTSI poderá, mediante deliberação, estabelecer tipologias de casos de uso de IA que, em razão do seu nível de risco, da similaridade com soluções já aprovadas ou de critérios técnicos previamente definidos, sejam consideradas automaticamente aprovadas, dispensando análise individual.
+
+**Cotec (arts. 9º e 10):** faz a governança **tecnológica**: gere o **catálogo institucional** de soluções (finalidade, responsáveis, riscos, modelos, curadores, nível de acurácia e tipos de dados permitidos); propõe padrões e requisitos de segurança; faz a **análise técnica** dos casos de uso; gere ambientes e infraestrutura; define critérios técnicos de classificação de risco; mantém o **canal** de comunicação de incidentes, alucinações e vieses; apoia as áreas de negócio quanto aos curadores; e dá apoio técnico ao CTSI. Os casos de uso vão <mark>primeiro à Cotec</mark>, que consolida os subsídios para a deliberação do CTSI; a análise de impacto e dos riscos **de negócio** é da área de negócio (art. 10).
+
+**IA generativa (art. 11):** exige controles adicionais proporcionais ao risco, <mark>de responsabilidade da área de negócio</mark>: designação de **curador**, definição do **nível de acurácia aceitável** e **monitoramento contínuo** dos resultados.
+
+**Curador (art. 12, 8 atribuições):** monitorar continuamente as respostas; assegurar o nível de acurácia aceitável e comunicar desvios; verificar alucinações, vieses, comportamentos anômalos e desvios de finalidade; supervisionar a qualidade dos dados e as alterações no grau de sigilo; acompanhar a evolução dos modelos; registrar evidências para rastreabilidade e auditoria; atuar com a área de negócio e a Cotec nos ajustes; comunicar **imediatamente** à Cotec e à área de negócio o resultado inesperado ou de risco. Tem acesso a registros, logs e, quando disponíveis, <mark>prompts, saídas e metadados</mark>, exclusivamente para supervisão, rastreabilidade, auditoria e melhoria contínua (parágrafo único).
+
+> [!quote]- Texto literal: Arts. 11 e 12 da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
+> Art. 11. As soluções de IA generativa no âmbito da Secretaria Especial da Receita Federal do Brasil deverão contar com controles adicionais proporcionais ao risco, de responsabilidade da área de negócio, incluindo a designação de curador, a definição do nível de acurácia aceitável e o monitoramento contínuo dos resultados produzidos.
+>
+> Art. 12. Compete ao curador de solução de IA generativa:
+>
+> I - monitorar, de forma contínua, as respostas e os resultados produzidos pela solução, avaliando sua qualidade, precisão e aderência ao caso de uso;
+>
+> II - assegurar o atendimento ao nível de acurácia aceitável definido para o caso de uso, comunicando tempestivamente quaisquer desvios;
+>
+> III - verificar a existência de alucinações, vieses, comportamentos anômalos ou desvios de finalidade, adotando as medidas corretivas cabíveis;
+>
+> IV - realizar supervisão contínua da qualidade dos dados utilizados e processados pela solução de IA, bem como possíveis alterações no grau de sigilo dos dados, avaliando riscos e reportando aos responsáveis;
+>
+> V - acompanhar a evolução dos modelos e suas atualizações, avaliando impactos no desempenho, segurança e confiabilidade da solução;
+>
+> VI - registrar evidências relevantes sobre o comportamento da solução, para fins de rastreabilidade, auditoria e melhoria contínua;
+>
+> VII - atuar em coordenação com a área de negócio e com a Cotec para o aprimoramento da solução e para a implementação de ajustes, reavaliações ou restrições de uso; e
+>
+> VIII - comunicar imediatamente à Cotec e à área de negócio qualquer desempenho, comportamento ou resultado inesperado, inadequado ou que represente risco à Instituição, aos dados protegidos ou ao cidadão.
+>
+> Parágrafo único. Para o cumprimento de suas atribuições, o curador de solução de IA generativa deverá dispor de acesso aos registros, logs e demais informações técnicas relevantes sobre o funcionamento da solução, inclusive, quando disponíveis e observadas as restrições legais, técnicas e contratuais, os prompts, as saídas geradas e os metadados associados, exclusivamente para fins de supervisão, rastreabilidade, auditoria e melhoria contínua.
+
+**Desenvolvimento e treinamento (art. 13, 10 incisos):** amostras de dados **representativas**, para evitar vieses; dados pessoais e sigilosos conforme os normativos; **rastreabilidade e versionamento** dos conjuntos de dados, associados às versões dos modelos; privacidade, segurança e ética **desde a concepção**; prioridade a modelos com explicabilidade e auditabilidade proporcionais ao risco; <mark>preferência por código aberto, quando compatível com a segurança</mark>; governança de dados; interfaces de programação (APIs) para interoperabilidade; armazenamento e execução em ambientes compatíveis com os padrões de segurança e soberania da RFB; robustez e resiliência.
+
+**Soberania (art. 14):** privilegiar o <mark>maior grau de soberania e controle institucional</mark> sobre os modelos, com prioridade a ambientes sob governança técnica da RFB. Modelo em ambiente **externo ou não soberano** depende de **avaliação técnica da Cotec** (segurança, proteção de dados, integridade do modelo, acessos indevidos), observadas as instâncias de governança quando houver aceitação de riscos (parágrafo único).
+
+> [!quote]- Texto literal: Arts. 13 e 14 da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
+> Art. 13. No desenvolvimento de soluções de IA e no treinamento de modelos de IA no âmbito da Secretaria Especial da Receita Federal do Brasil, deverão ser observados:
+>
+> I - a utilização de amostras de dados representativas, de modo a evitar vieses e assegurar equidade nas conclusões;
+>
+> II - o emprego de dados pessoais e de dados sigilosos em conformidade com os normativos vigentes;
+>
+> III - a confiabilidade dos dados de treinamento, com mecanismos de rastreabilidade e versionamento dos conjuntos de dados utilizados, associados às versões dos modelos, sempre que tecnicamente possível;
+>
+> IV - a adoção de práticas de desenvolvimento responsáveis, incorporando, desde a concepção, princípios de privacidade, segurança, direitos humanos e ética com mecanismos de monitoramento contínuo da conformidade ao longo de todo o ciclo de vida;
+>
+> V - a priorização de modelos de IA que viabilizem explicabilidade e auditabilidade proporcionais ao risco e ao impacto do caso de uso;
+>
+> VI - a preferência, quando compatível com os requisitos de segurança, por soluções e modelos de código aberto que favoreçam transparência, interoperabilidade e colaboração;
+>
+> VII - a aderência às regras de governança de dados;
+>
+> VIII - a utilização, quando aplicável, de interfaces de programação que permitam interoperabilidade e reaproveitamento de módulos por outros sistemas;
+>
+> IX - o armazenamento e a execução dos modelos de IA em ambientes compatíveis com os padrões de segurança da informação e soberania adotados pela Secretaria Especial da Receita Federal do Brasil, observados os controles mínimos necessários à proteção da integridade, disponibilidade e confidencialidade; e
+>
+> X - a robustez e a resiliência, de forma a garantir o funcionamento adequado diante de falhas, incidentes ou tentativas de comprometimento da segurança.
+>
+> Art. 14. Deverá ser privilegiado, sempre que possível, o maior grau de soberania e de controle institucional sobre os modelos de IA, com priorização de ambientes sob governança técnica da Secretaria Especial da Receita Federal do Brasil e avaliação técnica de riscos nos casos de uso de modelos externos ou não soberanos.
+>
+> Parágrafo único. A utilização de modelos de IA em ambientes externos ou não soberanos dependerá de avaliação técnica quanto aos controles de segurança, proteção de dados, integridade do modelo e prevenção de acessos indevidos, a ser realizada pela Cotec, observadas as instâncias de governança aplicáveis quando envolver aceitação de riscos.
+
+> [!tip]- Lupa: quem decide o quê
+> **A ideia:** três atores, três tipos de decisão. A área de negócio responde pelo **porquê** (valor, risco de negócio, curador); a Cotec, pelo **como** (técnica, segurança, catálogo, canal de incidentes); o CTSI, pelo **se pode** (ética, estratégia, aprovação dos casos de uso).
+>
+> **O passo a passo:** (1) "aceitar o risco operacional" ou "designar o curador" → área de negócio (arts. 7º, I, e 11); (2) "catálogo", "análise técnica", "modelo externo" → Cotec (arts. 9º e 14); (3) "aprovar e priorizar caso de uso", "risco moderado", "tratamento do risco alto ou extremo", "dilema ético" → CTSI (arts. 7º, III, e 8º); (4) o caminho é **Cotec antes, CTSI depois** (art. 10).
+>
+> **O erro clássico:** dizer que o CTSI precisa aprovar a solução experimental (o § 1º do art. 8º dispensa); pôr o curador sob a Cotec (ele é servidor da área de negócio, art. 2º, XVII); dizer que a portaria proíbe modelos externos (ela os admite com avaliação técnica da Cotec) ou que exige código aberto (é **preferência**, e só quando compatível com a segurança).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Governança × Gestão, papéis, documentos e modelos operacionais]]: a separação entre quem decide (governança) e quem executa (gestão), que a matriz do art. 7º aplica à IA.
+> - [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]]: os modelos de linguagem que o curador de IA generativa supervisiona.
+> - [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]]: a acurácia como indicador quantitativo, base do "nível de acurácia aceitável" do art. 11.
+
+### Portaria RFB 647/2026: uso, rastreabilidade, capacitação e disposições finais (arts. 15 a 27)
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Uso (arts. 15 e 16):** o uso de IA no ambiente informatizado da RFB é <mark>restrito às soluções desenvolvidas, contratadas ou homologadas</mark> pela instituição, em ambiente seguro e sob sua governança. A inserção de **dados pessoais e sigilosos** em soluções de IA é <mark>vedada, salvo se expressamente autorizada</mark>; a Cotec mantém um repositório com as soluções autorizadas a usar esses dados e as condições de uso (§ 1º). A vedação **não se aplica** à solução em estágio experimental realizada em <mark>estação de trabalho institucional ou ambiente experimental institucional</mark>, observadas as medidas de segurança e proteção de dados (§ 2º).
+
+> [!quote]- Texto literal: Arts. 15 e 16 da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
+> Art. 15. O uso de IA no ambiente informatizado da Secretaria Especial da Receita Federal do Brasil é restrito às soluções desenvolvidas, contratadas ou homologadas pela Instituição, em ambiente seguro e sob sua governança.
+>
+> Art. 16. A inserção de dados pessoais e de dados sigilosos em soluções de IA é vedada, salvo se expressamente autorizada.
+>
+> § 1º A Cotec deverá manter repositório atualizado e acessível aos usuários do ambiente informatizado da Secretaria Especial da Receita Federal do Brasil, que contenha a relação das soluções de IA autorizadas a utilizar dados pessoais ou sigilosos, bem como as respectivas condições de uso.
+>
+> § 2º O disposto no caput não se aplica às soluções de IA em estágio experimental, desde que realizadas em estação de trabalho institucional ou em ambiente experimental institucional, observadas as medidas de segurança da informação e de proteção de dados aplicáveis.
+
+**Responsabilidade do usuário (arts. 17 e 18):** o usuário responde pelas informações que fornece à IA; por **revisar, validar e checar fatos** e avaliar vieses do que a IA produz; e por **justificar e responder** pelo uso das informações geradas em processos de trabalho ou decisões. Deve **comunicar** alucinação, viés, desvio de finalidade, comportamento anômalo ou resultado incompatível ou de risco; a Cotec divulga internamente o canal oficial.
+
+> [!quote]- Texto literal: Arts. 17 e 18 da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
+> Art. 17. Os usuários de soluções de IA são responsáveis:
+>
+> I - pelas informações fornecidas às soluções de IA;
+>
+> II - por revisar, validar e checar fatos e avaliar eventuais vieses dos conteúdos produzidos por IA; e
+>
+> III - por justificar e responder pelo uso, em processos de trabalho ou decisões, das informações geradas por IA.
+>
+> Art. 18. Os usuários de soluções de IA da Secretaria Especial da Receita Federal do Brasil deverão comunicar quaisquer ocorrências de alucinação, viés, desvio de finalidade, comportamento anômalo ou resultado incompatível com os parâmetros estabelecidos para a solução, ou que representem risco aos dados, ao cidadão ou à instituição.
+>
+> Parágrafo único. A Cotec deverá divulgar, no âmbito interno da Secretaria Especial da Receita Federal do Brasil, o canal oficial destinado ao recebimento dessas comunicações.
+
+**Rastreabilidade, monitoramento e auditoria (arts. 19 a 21):**
+- **Registros mínimos** (art. 19, 7 itens): autorização para início, evolução ou contratação; descrição do problema; objetivos esperados; avaliação de impacto sobre a instituição e a sociedade; principais decisões e parâmetros técnicos de cada etapa; dados de treinamento e operação, com as autorizações; incidentes significativos e medidas de correção. A **Cotec mantém o ambiente** de registros; a **área de negócio registra** e responde pelas informações (parágrafo único).
+- Toda solução desenvolvida, contratada ou homologada é <mark>monitorada continuamente</mark> (desempenho, acurácia, segurança, vieses, aderência ao caso de uso, conforme o risco) e está sujeita a **auditorias técnicas e de conformidade**; a periodicidade sai de normas técnicas da Cotec (art. 20).
+- Irregularidade, incidente ou desvio relevante leva a <mark>medidas imediatas</mark> (corretivas, mitigatórias ou de suspensão), determinadas pela **Cotec com a área de negócio**, com **posterior** submissão ao CTSI, que delibera sobre continuidade, restrição ou retomada (art. 21).
+
+> [!quote]- Texto literal: Arts. 19 a 21 da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
+> Art. 19. Devem ser mantidos, no mínimo, os registros relativos a:
+>
+> I - autorização para início, evolução ou contratação de soluções de IA;
+>
+> II - descrição do problema a ser tratado com o uso de IA;
+>
+> III - descrição dos objetivos esperados com a solução de IA;
+>
+> IV - avaliação de impacto do uso de IA sobre a Instituição e a sociedade;
+>
+> V - principais decisões e parâmetros técnicos das etapas de planejamento, desenvolvimento, testes, implantação e monitoração das soluções de IA;
+>
+> VI - definição dos dados utilizados para treinamento e operação, com as respectivas autorizações; e
+>
+> VII - incidentes significativos e as medidas de correção adotadas.
+>
+> Parágrafo único. Compete à Cotec manter o ambiente institucional de registros de que trata este artigo, cabendo à área de negócio o registro, a atualização e a responsabilidade pelas informações.
+>
+> Art. 20. Toda solução de IA desenvolvida, contratada ou homologada pela Secretaria Especial da Receita Federal do Brasil deverá:
+>
+> I - ser monitorada de forma contínua, com avaliação periódica de desempenho, acurácia, segurança, vieses e aderência ao caso de uso, observado o nível de risco da solução; e
+>
+> II - estar sujeita a auditorias técnicas e de conformidade à Política de que trata esta Portaria.
+>
+> Parágrafo único. A periodicidade e os procedimentos de monitoramento, avaliação e auditoria deverão ser definidos em normas técnicas complementares a serem editadas pela Cotec.
+>
+> Art. 21. A identificação de irregularidades, incidentes ou desvios relevantes de desempenho de solução de IA implicará a adoção imediata de medidas corretivas, mitigatórias ou de suspensão, a serem determinadas pela Cotec em conjunto com a área de negócio, com posterior submissão das motivações e das medidas adotadas ao CTSI, para fins de avaliação e deliberação quanto à continuidade, restrição ou retomada da solução.
+
+**Capacitação (arts. 22 e 23):** a Cotec promove **plano permanente** de capacitação e alfabetização em IA (funcionamento e limitações; riscos de alucinação, vieses e decisões automatizadas; boas práticas; princípios éticos e legais). É <mark>vedada a capacitação sobre soluções não homologadas</mark>, salvo autorização prévia da Cotec, só para avaliar soluções existentes com vistas a eventual homologação ou contratação.
+
+**Disposições finais (arts. 24 a 27):**
+- Contratos e convênios devem contemplar as normas de IA (art. 24). Nos contratos de prestação de serviços, a contratada atua <mark>exclusivamente como fornecedora de infraestrutura ou licenciamento</mark>, e é <mark>vedada a solução cujos termos de uso permitam aproveitar os dados para treinar, aperfeiçoar ou calibrar modelos</mark> próprios ou de terceiros (parágrafo único).
+- A Cotec edita normas complementares, padrões técnicos e boas práticas (art. 25).
+- O descumprimento é <mark>infração funcional</mark>, apurada em **processo administrativo disciplinar**, sem prejuízo das responsabilidades penal e civil (art. 26).
+- Vigência: <mark>na data da publicação no DOU</mark> (art. 27), que foi em **12/02/2026**.
+
+> [!quote]- Texto literal: Arts. 24 a 27 da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
+> Art. 24. Os contratos de prestação de serviços e convênios celebrados pela Secretaria Especial da Receita Federal do Brasil devem contemplar, quando aplicáveis, as normas de IA instituídas por esta Portaria e demais normas relativas à IA.
+>
+> Parágrafo único. Nos contratos de prestação de serviços de que trata o caput, a contratada atuará exclusivamente como fornecedora de infraestrutura ou licenciamento, sendo vedada a adoção de soluções cujos termos de uso permitam o aproveitamento de dados para treinamento, aperfeiçoamento ou calibração de modelos de IA próprios ou de terceiros.
+>
+> Art. 25. A Cotec editará normas complementares, padrões técnicos e boas práticas para o uso, o desenvolvimento, a contratação, a implantação e o monitoramento de soluções de IA no âmbito da Secretaria Especial da Receita Federal do Brasil.
+>
+> Art. 26. O descumprimento do disposto nesta Portaria e nas demais normas relativas à IA caracteriza infração funcional, a ser apurada em processo administrativo disciplinar, sem prejuízo da aplicação das responsabilidades penal e civil.
+>
+> Art. 27. Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
+
+> [!tip]- Lupa: o que a solução experimental dispensa, e o que não
+> **A ideia:** a portaria dá à solução experimental duas folgas para estimular a inovação, mas a amarra a protótipos e ao ambiente institucional.
+>
+> **O passo a passo:** (1) **dispensa** a aprovação do CTSI (art. 8º, § 1º); (2) **dispensa** a vedação de usar dados pessoais e sigilosos, **desde que** rode em estação de trabalho ou ambiente experimental **institucional**, com as medidas de segurança (art. 16, § 2º); (3) **não dispensa**: continua temporária e proibida como piloto ou em produção (art. 2º, IX), e continua sujeita aos princípios do art. 4º e à vedação do art. 6º.
+>
+> **O erro clássico:** estender a dispensa do § 2º do art. 16 a qualquer computador (tem de ser institucional) ou dizer que a experimental pode virar piloto sem aprovação.
+
+> [!tip]- Lupa: as vedações da portaria
+> **A ideia:** quatro "é vedado" concentram as pegadinhas.
+>
+> | Vedação | Exceção |
+> | --- | --- |
+> | IA de manipulação subliminar, pontuação social, vigilância massiva e indiscriminada (art. 6º) | Nenhuma; a lista é exemplificativa ("entre outros") |
+> | Inserir dado pessoal ou sigiloso em solução de IA (art. 16) | Autorização expressa; solução experimental em ambiente institucional |
+> | Capacitar em solução não homologada (art. 23) | Autorização prévia da Cotec, só para avaliar a solução |
+> | Solução contratada cujos termos permitam treinar modelos com os dados (art. 24, parágrafo único) | Nenhuma |
+>
+> **O erro clássico:** trocar "salvo se expressamente autorizada" por "salvo para fins de fiscalização"; dizer que o descumprimento gera só responsabilidade civil (é infração funcional, apurada em PAD, sem prejuízo da penal e da civil).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados SGE-C#- Lei Geral de Proteção de Dados Pessoais — LGPD]]: o dado pessoal (art. 2º, III) e a proteção de dados do art. 4º, IV.
+> - [[P2 - Tecnologia da Informação#Classificação de Dados]]: o dado sigiloso e o grau de sigilo que o curador acompanha (art. 12, IV).
+> - [[P1 - Direito Administrativo#Processo administrativo disciplinar (arts. 143 a 182)]]: o processo em que se apura a infração funcional do art. 26.
+
 ## IA Generativa: modelos de difusão
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
 
