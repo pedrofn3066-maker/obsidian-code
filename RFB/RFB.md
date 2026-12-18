@@ -44,7 +44,7 @@ Disciplinas agrupadas pelos módulos do **conteúdo programático provisório** 
 > [!warning] Fonte provisória
 > Números tirados de um post de cursinho (Instagram, 18/12/2026), não do texto oficial. Conferir no edital publicado.
 
-Objetiva de **220 pontos**: Módulo I com 60 questões de peso 1; Módulo II com 80 questões de **peso 2** (160 pontos). Discursiva de **60 pontos**: uma questão de Direito Tributário e uma de Legislação Aduaneira, 30 cada. O `pontos` de cada nota passou a ser questões × peso (o valor de 2023 ficou em `pontos_2023`).
+**Prova em 21/03/2027.** Objetiva de **220 pontos**: Módulo I com 60 questões de peso 1; Módulo II com 80 questões de **peso 2** (160 pontos). Discursiva de **60 pontos**: uma questão de Direito Tributário e uma de Legislação Aduaneira, 30 cada. O `pontos` de cada nota passou a ser questões × peso (o valor de 2023 ficou em `pontos_2023`).
 
 | Disciplina | Questões | Peso | Pontos | `pontos` por nota |
 | --- | ---: | ---: | ---: | --- |

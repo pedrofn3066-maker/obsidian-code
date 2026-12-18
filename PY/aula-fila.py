@@ -64,10 +64,14 @@ try:
     _pd = importlib.util.module_from_spec(_spec_pd)
     _spec_pd.loader.exec_module(_pd)
     RS_DESDE = _pd.RS_DESDE
+    RFB_DESDE, PROVA_RFB = _pd.RFB_DESDE, _pd.PROVA_RFB
 except Exception:
     RS_DESDE = date(2026, 10, 19)
+    RFB_DESDE, PROVA_RFB = date(2026, 12, 5), date(2027, 3, 21)
 
-PROVA = None   # data da prova que limita os intervalos; definida em main()
+# Data da prova que limita os intervalos (main() pode trocar). Desde 18/12/2026 vale a da RFB (21/03/2027),
+# também para quem importa este módulo (revisao-fila, plano-dia, bloco-banco).
+PROVA = PROVA_RFB if RFB_DESDE <= date.today() <= PROVA_RFB else None
 # LTM ISS SANTOS/ saiu do cofre em 18/10/2026 (fica no git, tag arquivo-iss-santos); o log da /aula e os
 # cadernos ainda citam estas notas, então a lista é fixa em vez de lida da pasta.
 NOTAS_SANTOS = {norm(n) for n in (
@@ -421,7 +425,7 @@ def main():
     ap.add_argument("--concurso", choices=["rs", "todos"],
                     help="rs oculta as notas de LTM ISS SANTOS; todos traz tudo (padrão: rs desde 19/10, todos antes)")
     ap.add_argument("--prova", help="AAAA-MM-DD da prova, para limitar os intervalos (padrão: 18/10 até a prova de "
-                                    "Santos; depois, sem data)")
+                                    "Santos; desde 05/12/2026, 21/03/2027 da RFB)")
     ap.add_argument("--hoje", help="AAAA-MM-DD (padrão: hoje)")
     ap.add_argument("--aula-dir", help="outra pasta de logs, para teste")
     args = ap.parse_args()
@@ -433,6 +437,10 @@ def main():
         PROVA = date.fromisoformat(args.prova)
     elif hoje < RS_DESDE:
         PROVA = rv.DIA_PROVA
+    elif RFB_DESDE <= hoje <= PROVA_RFB:
+        PROVA = PROVA_RFB
+    else:
+        PROVA = None
     args.concurso = args.concurso or ("rs" if hoje >= RS_DESDE else "todos")
     (vespera if args.vespera else calibracao if args.calibracao else fila)(args, hoje)
 

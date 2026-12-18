@@ -61,6 +61,12 @@ python3 "$HOME/Documents/nexus/PY/leitura-dia.py" --sem-completar
 
 `--data` gera a leitura de outro dia. `--incluir-questoes` embute também os headings de *Fazer questões*. `--sem-completar` deixa de fora a seção *Completar o slot*.
 
+## Incidência FGV e data da prova (desde 18/12/2026)
+
+- A prioridade de cada tópico (*Ler*, *Fazer questões*, *Revisar*) é multiplicada pela incidência da FGV no heading: ×1 sem cobrança, ×1,5 com 1, ×2 com 3, ×2,5 com 7, até ×3. Contam as provas resolvidas da FGV (a da RFB vale 3, as outras fiscais 2), os pontos FGV do banco e as questões dos cadernos do Estratégia RFB (1 cada). O motivo aparece no item ("FGV cobrou N×").
+- Prova em **21/03/2027**: o cabeçalho mostra quantos dias faltam. Fases: núcleo até 25/12/2026, amplitude até 12/02/2027, consolidação de 13/02 a 12/03 (sem *Ler*: só o que o erro apontar) e reta final de 13/03 até a prova.
+- O S6 (60 min, só RFB) é de questões de uma específica de peso 2.
+
 ## Completar o slot (desde 14/11/2026)
 
 O checklist VINTEUM é grosso: na LTE do RS, "ICMS" é um tópico só, com 2.300 linhas. Por isso o roteiro por tópico deixava o slot com 12 a 36 min de 85, e o resto era ocupado pela meta do Guruja. Sem o Guruja, o tempo que sobra é preenchido por heading da(s) nota(s) do slot, com o que o log da `/aula` já sabe:

@@ -89,7 +89,10 @@ FASES_RS = [(3, "núcleo"), (6, "amplitude"), (10**6, "contínuo")]
 # Internacional, Previdenciário, Inglês). Ver RFB/Plano de ação RFB.md. SEFAZ-RS: tag arquivo-sefaz-rs.
 RFB_DESDE = date(2026, 12, 5)
 INICIO_CICLO_RFB = RFB_DESDE
-FASES_RFB = [(3, "núcleo"), (6, "amplitude"), (10**6, "contínuo")]
+# Prova em 21/03/2027 (edital de 18/12/2026). Semanas contadas de 05/12/2026: núcleo até 25/12; amplitude
+# até 12/02; consolidação de 13/02 a 12/03 (sem "Ler": só o que o erro apontar); reta final de 13/03 até a prova.
+PROVA_RFB = date(2027, 3, 21)
+FASES_RFB = [(3, "núcleo"), (10, "amplitude"), (14, "consolidação"), (10**6, "reta final")]
 # Banca da incidência e dos cadernos VINTEUM: vem de PY/banca_alvo.py (fonte única dos scripts).
 
 
@@ -117,6 +120,7 @@ FUNCAO_SLOT = {
     "S3": "aprofundamento + questões",
     "S4": "matéria secundária",
     "S5": "rodízio",
+    "S6": "questões da específica (RFB)",
 }
 # Ordem das seções e quantos itens cada uma mostra, pela função do slot.
 ENFASE = {
@@ -124,6 +128,7 @@ ENFASE = {
     "S3": [("questoes", 3), ("revisar", 2), ("ler", 2)],
     "S4": [("revisar", 2), ("questoes", 2), ("ler", 1)],
     "S5": [("questoes", 2), ("revisar", 2), ("ler", 2)],
+    "S6": [("questoes", 3), ("revisar", 2)],
 }
 ROTULO_ACAO = {"ler": "Ler", "questoes": "Fazer questões", "revisar": "Revisar", "flash": "Flashcards"}
 N_FLASH = 3  # headings de flashcards por slot (seção "Flashcards", depois das demais)
@@ -162,11 +167,21 @@ TAREFAS_ESPECIAIS = {
          "Agrupe os erros da semana por erro_tipo: o que mais se repete manda no plano.",
          [("Diagnóstico", "Detalhes/Painel/Diagnóstico de erro")]),
     ],
+    # RFB (desde 18/12/2026): a discursiva vale 60 pontos, uma questão de Direito Tributário e uma de
+    # Legislação Aduaneira (30 cada). Semana ímpar do ciclo: DT (RFB-03); semana par: LA (RFB-07).
     ("discursiva", None): [
-        ("escrever", "Escolher tema e escrever, cronometrado", 50,
-         "Estrutura: tese na 1ª frase, 2 argumentos, fechamento. Nada de rascunho.", []),
-        ("escrever", "Autocorreção com checklist da banca", 25,
-         "Comando atendido? Limite de linhas? Base legal citada? Ortografia e coesão?", []),
+        ("escrever", "Estudo de caso cronometrado: DT na semana ímpar (RFB-03), LA na par (RFB-07)", 55,
+         "Um tema ainda não feito da rodada. Leia o comando e sublinhe cada pergunta; responda na ordem do "
+         "comando, um parágrafo por quesito, com o dispositivo legal citado; sem rascunho, no limite de linhas.",
+         [("Técnica", "Questoes/Discursivas/00 Técnica Discursiva RFB-FGV"),
+          ("DT", "Questoes/Discursivas/RFB-03 Direito Tributário (12 temas)"),
+          ("LA", "Questoes/Discursivas/RFB-07 Legislação Aduaneira (12 temas)")]),
+        ("escrever", "Corrigir pelo espelho do tema, quesito por quesito", 25,
+         "Cada quesito respondido? Base legal certa? Conclusão objetiva? O que faltou vira ponto fraco "
+         "(ou peça a correção no chat com /redacao).",
+         [("Pontos fracos", "Questoes/Discursivas/Pontos fracos")]),
+        ("escrever", "Levar o erro para a nota", 10,
+         "O dispositivo que faltou ou saiu errado: abrir o heading em MATERIAS/ e conferir.", []),
     ],
 }
 
@@ -1513,17 +1528,29 @@ def incidencia_fcc():
 def incidencia_banca(banca=None):
     """{(nota, chave_heading): quantas vezes a banca cobrou}: questões de prova resolvida da banca
     (Questoes/Provas/<BANCA>*.md) que marcam o heading, mais o `vezes` dos pontos da banca em
-    Questoes/Pontos/Banco/. Serve só para ordenar os headings nunca treinados. Padrão: BANCA_ALVO."""
+    Questoes/Pontos/Banco/ e, na FGV, as questões dos cadernos do Estratégia RFB. Ordena os headings nunca
+    treinados e, desde 18/12/2026, multiplica a prioridade de todo tópico do plano (fator_incidencia). Padrão: BANCA_ALVO."""
     banca = banca or BANCA_ALVO
     global _INCID, _INCID_BANCA
     if _INCID is not None and _INCID_BANCA == banca:
         return _INCID
     _INCID, _INCID_BANCA = {}, banca
     marc = re.compile(r"(?m)^> > \[\[([^\]#|]+)#([^\]|]+)\]\] — (?:marcado|mapeado|aviso)")
+    # Peso da questão de prova (desde 18/12/2026): a prova da RFB (Auditor e Analista) conta 3, as outras
+    # provas fiscais da banca contam 2; questão de caderno conta 1.
     for arq in sorted((VAULT / "Questoes" / "Provas").glob(f"{banca}*.md")):
+        peso_prova = 3 if " - RFB - " in arq.name else 2
         for nota, head in marc.findall(arq.read_text(encoding="utf-8")):
             k = (nfc(nota.strip()), chave_heading(head))
-            _INCID[k] = _INCID.get(k, 0) + 1
+            _INCID[k] = _INCID.get(k, 0) + peso_prova
+    # Questões FGV dos PDFs do Estratégia RFB (concursos variados da FGV), pela tabela de headings no fim
+    # de cada nota `Estratégia RFB - *.md` (só as que passaram na curadoria; as com ⚠️ ficam fora da tabela).
+    if banca == "FGV":
+        linha = re.compile(r"(?m)^\| \d+ \| \[\[([^\]#|]+)#([^\]|]+)\]\] \|")
+        for arq in (VAULT / "Questoes" / "Cadernos").glob("*/Estratégia RFB - *.md"):
+            for nota, head in linha.findall(arq.read_text(encoding="utf-8")):
+                k = (nfc(nota.strip()), chave_heading(head))
+                _INCID[k] = _INCID.get(k, 0) + 1
     for arq in (VAULT / "Questoes" / "Pontos" / "Banco").glob("*.md"):
         txt = arq.read_text(encoding="utf-8")[:2000]
         b = re.search(r"(?m)^banca: (.*)$", txt)
@@ -1539,6 +1566,18 @@ def incidencia_banca(banca=None):
             k = (nfc(nota.group(1).strip()), chave_heading(sec.group(1)))
             _INCID[k] = _INCID.get(k, 0) + max(n, 1)
     return _INCID
+
+
+def fator_incidencia(u):
+    """(multiplicador, razão) pela incidência da banca-alvo no heading do tópico (desde 18/12/2026): o que a FGV
+    mais cobrou sobe no slot. 0 → ×1; 1 → ×1,5; 3 → ×2; 7 → ×2,5; 15 ou mais → ×3."""
+    if not u.heading:
+        return 1.0, None
+    n = incidencia_banca().get((u.heading[0].stem, chave_heading(u.heading[3])), 0)
+    if not n:
+        return 1.0, None
+    f = min(3.0, 1 + 0.5 * math.log2(1 + n))
+    return f, f"{BANCA_ALVO} cobrou {n}× (prova da RFB pesa 3)"
 
 
 def completar(pares, secoes, sobra, hoje, cota_nunca=1):
@@ -2394,7 +2433,10 @@ def plano(hoje, refazer=False):
                     if not r and fase_rf and boost_fase(u, fase_rf) > 1 and u.conteudo >= MIN_CONTEUDO:
                         r = ("revisar", u.peso * 0.4, [f"roteiro da reta final (dia {fase_rf[0]}): {fase_rf[1]}"])
                     if r:
-                        por_acao[r[0]].append((r[1] * fator_nota(fech, u.nota) * boost_fase(u, fase_rf), u, r[2]))
+                        fi, razao_fi = fator_incidencia(u)
+                        razoes = r[2] + [razao_fi] if razao_fi else r[2]
+                        por_acao[r[0]].append((r[1] * fator_nota(fech, u.nota) * boost_fase(u, fase_rf) * fi,
+                                               u, razoes))
                 congelado = (foto or {}).get(slot)
                 if congelado and congelado["rotulo"] == rotulo:
                     s["secoes"] = secoes_da_foto(congelado["secoes"], unidades, hoje)
@@ -2471,7 +2513,10 @@ def plano(hoje, refazer=False):
 
     s1 = ("S1 · ocupado pelo simulado" if dia == "domingo"
           else "S1 · 30 min · revisão ativa — no chat: /revisao (S1 em texto e fila)")
+    faltam = (PROVA_RFB - hoje).days if foco(hoje) == "rfb" else None
     return {"data": hoje, "dia": NOME_DIA[hoje.weekday()], "semana": semana, "fase": fase,
+            "prova": (f" · faltam {faltam} dias para a prova ({PROVA_RFB.strftime('%d/%m')})"
+                      if faltam is not None and faltam >= 0 else ""),
             "congelado": foto is not None, "fora": fora,
             "agenda_sem_link": [a["titulo"] for a in agenda
                                 if not a["nota"] and not any(h for _, h in a["links"])],
@@ -2527,7 +2572,7 @@ def faixa(extra):
 
 def render_texto(p):
     out = [f"PLANO DO DIA — {p['dia']}, {p['data'].strftime('%d/%m/%Y')} · "
-           f"semana {p['semana']} do ciclo · fase {p['fase']}", "", p["s1"], f"Fechamento: {p['fechamento']}"]
+           f"semana {p['semana']} do ciclo · fase {p['fase']}{p['prova']}", "", p["s1"], f"Fechamento: {p['fechamento']}"]
     if p.get("reta_final"):
         rf = p["reta_final"]
         out.append(f"RETA FINAL ISS SANTOS — dia {rf['dia']} de 14 · faltam {rf['faltam']} dias para a prova · "
@@ -2668,7 +2713,7 @@ def render_nota(p, antigo):
     out = ["---", "tipo: plano-dia", f"data: {hoje.isoformat()}",
            f"gerado: {datetime.now().strftime('%Y-%m-%d %H:%M')}", "---",
            f"# Plano do dia — {p['dia']}, {hoje.strftime('%d/%m/%Y')}", "",
-           f"semana {p['semana']} do ciclo · fase {p['fase']} · [[Detalhes/Painel/Hoje|Hoje]] · [[Painel/Plano do dia|critérios]] · "
+           f"semana {p['semana']} do ciclo · fase {p['fase']}{p['prova']} · [[Detalhes/Painel/Hoje|Hoje]] · [[Painel/Plano do dia|critérios]] · "
            f"[[Painel/Slots (Grade Semanal)|grade]] · "
            f"[📖 Leitura do dia](obsidian://shell-commands/?vault={quote(VAULT.name)}&execute=leitura01)", ""]
     if not p["fechamento_ok"]:
@@ -3299,7 +3344,7 @@ def render_html(p):
          f"<title>Plano do dia — {p['data'].strftime('%d/%m')}</title>",
          f"<style>{CSS}</style><script>{JS_TEMA}</script><body>",
          f'<div class="topo"><div><h1>{escape(p["dia"].capitalize())}, {p["data"].strftime("%d/%m")}</h1>'
-         f'<span class="sub">Plano do dia · semana {p["semana"]} do ciclo · fase {escape(p["fase"])}</span></div>'
+         f'<span class="sub">Plano do dia · semana {p["semana"]} do ciclo · fase {escape(p["fase"])}{escape(p["prova"])}</span></div>'
          '<div class="linha">'
          + h_bt("Revisão de ontem", f"obsidian://shell-commands/?vault={cofre}&execute=s1ontem01")
          + h_bt("Leitura do dia", f"obsidian://shell-commands/?vault={cofre}&execute=leitura01")

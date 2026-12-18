@@ -9,23 +9,24 @@ Referência dos slots (`S1`–`S5`) usados no campo `slot` de `Questoes/Diario` 
 | S3 | 90 min | Aprofundamento + questões. |
 | S4 | 60 min | Bloco fixo de 60 min, matéria secundária do dia. |
 | S5 | 90 min | Rodízio — matérias que revezam. |
+| S6 | 60 min | (desde 18/12/2026, só RFB) Questões de uma específica de peso 2. |
 
-Grade padrão: 6h/dia, 42h/semana.
+Grade padrão: 6h/dia, 42h/semana. Na RFB, desde 18/12/2026, 7h/dia de segunda a sábado (S1 a S6).
 
 ## Grade semanal (matéria por dia × slot) — RFB (FGV)
 
 > [!info] Grade ativa desde 05/12/2026
 > Grade do foco atual, **Auditor-Fiscal da Receita Federal (FGV)**. O `PY/plano-dia.py` e o bloco "Hoje" do [[00 INÍCIO]] leem esta tabela; a do SEFAZ-RS, para datas anteriores a `RFB_DESDE`, ficou em [[Grade semanal SEFAZ-RS]]. Mantenha o formato (cabeçalho `Dia`, colunas `S2`…`S5`) e o "RFB" no título da seção.
-> Desde 18/12/2026 a grade segue os **pesos do edital de 2026** (objetiva de 220 pontos: as 7 específicas têm peso 2 e somam 160; discursiva de 60 pontos, uma questão de Direito Tributário e uma de Legislação Aduaneira). Direito Tributário e Legislação Aduaneira (54 pontos cada, com a discursiva) têm 3 slots de 90 min; Auditoria (20) subiu para 150 min; Fluência (10) e as básicas de 6 questões desceram. Pontos por nota em [[RFB#2. Matriz de cobertura]].
+> Desde 18/12/2026 a grade segue os **pesos do edital de 2026** (objetiva de 220 pontos: as 7 específicas têm peso 2 e somam 160; discursiva de 60 pontos, uma questão de Direito Tributário e uma de Legislação Aduaneira). Direito Tributário e Legislação Aduaneira (54 pontos cada, com a discursiva) têm 3 slots de 90 min; Auditoria (20) subiu para 150 min; Fluência (10) e as básicas de 6 questões desceram. O **S6 (60 min, questões)** reforça as específicas de peso 2: com ele a semana tem 39 h e cada específica fica entre 7 e 10 min por ponto. A prova é em **21/03/2027**. Pontos por nota em [[RFB#2. Matriz de cobertura]].
 
-| Dia     | S2 · 90min                    | S3 · 90min                      | S4 · 60min                       | S5 · 90min                       |
-| ------- | ----------------------------- | ------------------------------- | -------------------------------- | -------------------------------- |
-| Segunda | Legislação Tributária Federal | Direito Tributário              | Constitucional e Administrativo  | Auditoria                        |
-| Terça   | Legislação Aduaneira          | Contabilidade Geral e Avançada  | Direito Previdenciário           | Português e Inglês               |
-| Quarta  | Direito Tributário            | Comércio Internacional          | Auditoria                        | Fluência de Dados e TI           |
-| Quinta  | Legislação Aduaneira          | Legislação Tributária Federal   | Economia e Finanças Públicas     | Constitucional e Administrativo  |
-| Sexta   | Direito Tributário            | Comércio Internacional          | Estatística e RLM                | Direito Previdenciário           |
-| Sábado  | Legislação Aduaneira          | Contabilidade Geral e Avançada  | Administração Geral e Pública    | Discursiva (DT e LA alternadas)  |
+| Dia     | S2 · 90min                    | S3 · 90min                      | S4 · 60min                       | S5 · 90min                       | S6 · 60min                    |
+| ------- | ----------------------------- | ------------------------------- | -------------------------------- | -------------------------------- | ----------------------------- |
+| Segunda | Legislação Tributária Federal | Direito Tributário              | Constitucional e Administrativo  | Auditoria                        | Comércio Internacional        |
+| Terça   | Legislação Aduaneira          | Contabilidade Geral e Avançada  | Direito Previdenciário           | Português e Inglês               | Auditoria                     |
+| Quarta  | Direito Tributário            | Comércio Internacional          | Auditoria                        | Fluência de Dados e TI           | Legislação Aduaneira          |
+| Quinta  | Legislação Aduaneira          | Legislação Tributária Federal   | Economia e Finanças Públicas     | Constitucional e Administrativo  | Direito Tributário            |
+| Sexta   | Direito Tributário            | Comércio Internacional          | Estatística e RLM                | Direito Previdenciário           | Contabilidade Geral e Avançada |
+| Sábado  | Legislação Aduaneira          | Contabilidade Geral e Avançada  | Administração Geral e Pública    | Discursiva (DT e LA alternadas)  | Direito Previdenciário        |
 | Domingo | Simulado FGV                  | Simulado FGV                 | Correção com caderno de erros — 2h | Fechamento da semana — 1h      |
 
 Domingo: simulado com a prova da FGV de 2023 (manhã ou tarde, alternando) e, depois, com outras provas fiscais da FGV quando entrarem em `Questoes/Provas/`.

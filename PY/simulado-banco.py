@@ -19,8 +19,8 @@ Fontes, sem inventar critério:
     pontos cuja coluna Ref. TEC traz o #<id>. Sem heading, a questão fica de fora. Chave `<idCaderno>:Q<n>`.
   - COBERTA: a chave aparece na coluna Questão de algum log em Questoes/Aula/.
 Tamanho pelo texto da questão (enunciado + alternativas): curta (até 600 caracteres), média (até 1.400), grande.
-Sorteio: cota por matéria no formato da banca-alvo (FORMATOS, abaixo: FGV = prova da RFB de 2023, de RFB/RFB.md,
-desde 07/12/2026; FCC = formato CE 2026 do RS arquivado), mistura de tamanhos 30/45/25, não cobertas primeiro,
+Sorteio: cota por matéria no formato da banca-alvo (FORMATOS, abaixo: FGV = edital da RFB de 2026, de RFB/RFB.md,
+desde 18/12/2026, antes a prova de 2023; peso 2 no Módulo II, mostrado em cada questão; FCC = formato CE 2026 do RS arquivado), mistura de tamanhos 30/45/25, não cobertas primeiro,
 depois prioridade do protocolo `.agents/skills/_shared/busca-questoes.md` (seção 4: ano, incidência nas provas
 das bancas do banco, erro e acerto recente do Pedro) e cotas por fonte (seção 3), embaralhado com semente = data de hoje
 (+ --semente). `--sem-pesos` volta ao critério antigo (provas antes do TEC). Só lê.
@@ -74,7 +74,7 @@ _pontos = {}
 
 
 def pontos(nota):
-    """`pontos` do frontmatter: questões da nota na prova da banca-alvo (RFB: FGV 2023; hipótese até o edital)."""
+    """`pontos` do frontmatter: questões da nota na prova da banca-alvo (RFB: questões × peso do edital de 2026)."""
     if nota not in _pontos:
         m = re.search(r"^pontos:\s*(\d+)", nfc(nota_path(nota).read_text(encoding="utf-8"))[:2000], re.M)
         _pontos[nota] = int(m.group(1)) if m else 0
@@ -268,29 +268,30 @@ def ler_tec():
 # Nota fora do formato (Civil, Empresarial, Penal, Dir. Financeiro, Mat. Financeira na RFB) entra com peso 1:
 # decisão do Pedro em 07/12/2026, ficam ativas no simulado.
 FORMATOS = {
-    # Prova da RFB de 2023 (FGV), matriz de RFB/RFB.md (seção 2); Módulo I de manhã (80), II de tarde (60).
+    # Edital da RFB de 2026 (FGV), RFB/RFB.md (seção 2, pesos do edital): Módulo I com 60 questões de peso 1,
+    # Módulo II com 80 de peso 2. Até 17/12/2026 era a prova de 2023. CASP ficou fora (complementar).
     "FGV": {
         "Língua Portuguesa": (10, ["P1 - Língua Portuguesa"]),
-        "Língua Inglesa": (8, ["P1 - Língua Inglesa"]),
-        "Raciocínio Lógico-Matemático": (8, ["P1 - Raciocínio Lógico"]),
-        "Estatística": (6, ["P1 - Estatística", "P2 - Estatística Aplicada"]),
+        "Língua Inglesa": (6, ["P1 - Língua Inglesa"]),
+        "Raciocínio Lógico e Estatística": (6, ["P1 - Raciocínio Lógico", "P1 - Estatística",
+                                                "P2 - Estatística Aplicada"]),
+        "Direito Constitucional": (8, ["P1 - Direito Constitucional"]),
+        "Direito Administrativo": (8, ["P1 - Direito Administrativo"]),
         "Economia e Finanças Públicas": (6, ["P1 - Micro e Finanças Públicas", "P1 - Macro Economia",
                                              "P2 - Finanças Públicas"]),
-        "Administração Geral": (8, ["P1 - Administração Geral"]),
-        "Administração Pública": (8, ["P1 - Administração e Governança Pública"]),
-        "Auditoria": (8, ["P1 - Auditoria"]),
-        "Contabilidade Geral e Pública": (8, ["P1 - Contabilidade Geral", "P2 - CASP",
-                                              "P2 - Contabilidade Avançada e de Custos"]),
+        "Administração Geral e Pública": (6, ["P1 - Administração Geral",
+                                              "P1 - Administração e Governança Pública"]),
         "Fluência de Dados": (10, ["P2 - Tecnologia da Informação", "P2 - Fluência de Dados BD",
                                    "P2 - Fluência de Dados CD", "P2 - Fluência de Dados SGE",
                                    "P2 - Fluência de Dados SGE-C"]),
-        "Direito Administrativo": (8, ["P1 - Direito Administrativo"]),
-        "Direito Constitucional": (8, ["P1 - Direito Constitucional"]),
-        "Direito Previdenciário": (8, ["P2 - Direito Previdenciário"]),
-        "Direito Tributário": (10, ["P2 - Direito Tributário", "P2 - Reforma Tributária"]),
-        "Legislação Tributária": (8, ["P2 - Legislação Tributária Federal"]),
-        "Comércio Internacional": (8, ["P2 - Comércio Internacional"]),
-        "Legislação Aduaneira": (10, ["P2 - Legislação Aduaneira"]),
+        "Contabilidade Geral e Avançada": (12, ["P1 - Contabilidade Geral",
+                                                "P2 - Contabilidade Avançada e de Custos"]),
+        "Auditoria": (10, ["P1 - Auditoria"]),
+        "Direito Tributário": (12, ["P2 - Direito Tributário", "P2 - Reforma Tributária"]),
+        "Direito Previdenciário": (10, ["P2 - Direito Previdenciário"]),
+        "Legislação Tributária": (12, ["P2 - Legislação Tributária Federal"]),
+        "Comércio Internacional": (12, ["P2 - Comércio Internacional"]),
+        "Legislação Aduaneira": (12, ["P2 - Legislação Aduaneira"]),
     },
     # Formato CE 2026 (a "aposta de trabalho" do RS, Detalhes/SEFAZ RS/SEFAZ RS.md, seção 2): questões em 160.
     "FCC": {
@@ -314,12 +315,14 @@ FORMATOS = {
 }
 # Módulo II = tarde da RFB (FGV) ou bloco específico do CE (FCC); Módulo I = o resto do formato.
 MODULO_2 = {
-    "FGV": ("Direito Administrativo", "Direito Constitucional", "Direito Previdenciário", "Direito Tributário",
+    "FGV": ("Contabilidade Geral e Avançada", "Auditoria", "Direito Tributário", "Direito Previdenciário",
             "Legislação Tributária", "Comércio Internacional", "Legislação Aduaneira"),
     "FCC": ("Legislação Tributária", "Direito Tributário", "Cont. Avançada e Custos", "Fluência de Dados",
             "Finanças Públicas"),
 }
 REGUA = BANCA_ALVO if BANCA_ALVO in FORMATOS else "FCC"
+# Peso de cada questão no placar (edital RFB 2026: Módulo II vale 2). FCC: tudo peso 1.
+PESO_GRUPO = {g: (2 if REGUA == "FGV" and g in MODULO_2["FGV"] else 1) for g in FORMATOS[REGUA]}
 FORMATO = FORMATOS[REGUA]
 MODULOS = {"2": MODULO_2[REGUA], "1": tuple(g for g in FORMATO if g not in MODULO_2[REGUA])}
 GRUPO = {nfc(n): g for g, (_, ns) in FORMATO.items() for n in ns}
@@ -482,7 +485,8 @@ def main():
         print(f"anos: 2024+ {sum(a >= 2024 for a in anos)} · 2020-23 {sum(2020 <= a < 2024 for a in anos)}"
               f" · <2020 {sum(a < 2020 for a in anos)}")
     for i, q in enumerate(escolha, 1):
-        print(f"\n{i}. {q['chave']} · {q['fonte']} · {q['tam']} ({q['chars']}) · gab {q['gab']}"
+        peso = PESO_GRUPO.get(GRUPO.get(nfc(q['nota'])), 1)
+        print(f"\n{i}. {q['chave']} · {q['fonte']} · {q['tam']} ({q['chars']}) · gab {q['gab']} · peso {peso}"
               f"\n   [[{q['nota']}#{q['heading']}]]\n   {q['onde']} · {q['tema']}")
 
 
