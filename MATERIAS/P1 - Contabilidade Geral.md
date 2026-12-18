@@ -4,7 +4,8 @@ bloco: Cont. Geral e Pública
 revisado:
 prova: I
 peso: 2
-pontos: 8
+pontos: 12
+pontos_2023: 8
 origem: BA 2019 · CE 2026 (Geral e Pública)
 prioridade: importante
 pontos_rs: 20

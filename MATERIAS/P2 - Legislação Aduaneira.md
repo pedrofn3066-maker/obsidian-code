@@ -4,7 +4,8 @@ bloco: Legislação Aduaneira
 revisado:
 prova: II
 peso: 2
-pontos: 10
+pontos: 24
+pontos_2023: 10
 origem: RFB 2023 (FGV)
 prioridade: crítico
 status: esqueleto

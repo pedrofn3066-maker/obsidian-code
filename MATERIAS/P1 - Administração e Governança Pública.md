@@ -4,7 +4,8 @@ bloco: Adm. e Governança
 revisado:
 prova: I
 peso: 2
-pontos: 8
+pontos: 3
+pontos_2023: 8
 origem: CE 2026
 prioridade: importante
 pontos_rs: 0

@@ -4,7 +4,8 @@ bloco: Mat. Fin./Estat./RLM
 revisado:
 prova: I
 peso: 2
-pontos: 6
+pontos: 3
+pontos_2023: 6
 origem: BA 2019 · CE 2026 (com Mat. Financeira e RL)
 prioridade: importante
 pontos_rs: 14

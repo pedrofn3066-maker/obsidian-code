@@ -6,7 +6,7 @@ prova: I
 peso: 2
 pontos: 0
 origem: CE 2026 (20 q) · SP 2026
-prioridade: importante
+prioridade: complementar
 pontos_rs: 0
 peso_rs: 3
 prioridade_rs: crítico

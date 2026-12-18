@@ -4,7 +4,8 @@ bloco: Cont. Avançada e de Custos
 revisado:
 prova: I
 peso: 2
-pontos: 0
+pontos: 12
+pontos_2023: 0
 origem: CE 2026 (20 q) · SP 2026
 prioridade: importante
 pontos_rs: 0

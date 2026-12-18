@@ -5,6 +5,7 @@ revisado:
 prova: I
 peso: 2
 pontos: 6
+pontos_2023: 6
 origem: CE 2026
 prioridade: importante
 pontos_rs: 0

@@ -4,7 +4,8 @@ bloco: Direito Tributário
 revisado:
 prova: II
 peso: 2
-pontos: 10
+pontos: 24
+pontos_2023: 10
 origem: BA 2019 (Prova I) · CE 2026 · SP 2026
 prioridade: crítico
 pontos_rs: 30

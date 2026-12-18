@@ -256,6 +256,9 @@ GRADE_PARA_NOTAS = {
     "ingles": [("P1 - Língua Inglesa", None)],
     "portugues e ingles": [("P1 - Língua Portuguesa", None), ("P1 - Língua Inglesa", None)],
     "contabilidade geral e publica": [("P1 - Contabilidade Geral", None), ("P2 - CASP", None)],
+    # RFB, grade de 18/12/2026 (pesos do edital 2026): Geral + Avançada; CASP ficou complementar.
+    "contabilidade geral e avancada": [("P1 - Contabilidade Geral", None),
+                                       ("P2 - Contabilidade Avançada e de Custos", None)],
     "estatistica e rlm": [("P1 - Raciocínio Lógico", None), ("P1 - Estatística", None),
                           ("P2 - Estatística Aplicada", None)],
     "administracao geral e publica": [("P1 - Administração Geral", None),

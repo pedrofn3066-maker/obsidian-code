@@ -4,7 +4,8 @@ bloco: Comércio Internacional
 revisado:
 prova: II
 peso: 2
-pontos: 8
+pontos: 24
+pontos_2023: 8
 origem: RFB 2023 (FGV)
 prioridade: importante
 status: esqueleto

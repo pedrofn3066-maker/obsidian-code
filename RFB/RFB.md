@@ -39,6 +39,33 @@ As provas de 2023, o gabarito e o resultado estão em `inbox/RFB/provas-fgv/`. A
 
 Disciplinas agrupadas pelos módulos do **conteúdo programático provisório** (27/11/2026, retificado em 30/11/2026; verticalizado em `inbox/RFB/`). A coluna de questões ainda é a da prova de 2023, porque o conteúdo provisório não traz quantidade nem peso; o `pontos` do frontmatter de cada nota segue esse número até o edital. Em 2023 Direito Constitucional e Direito Administrativo estavam no Módulo II, e Contabilidade e Auditoria no Módulo I: por isso a soma de cada módulo não fecha com 80 e 60.
 
+### Pesos do edital de 2026 (18/12/2026)
+
+> [!warning] Fonte provisória
+> Números tirados de um post de cursinho (Instagram, 18/12/2026), não do texto oficial. Conferir no edital publicado.
+
+Objetiva de **220 pontos**: Módulo I com 60 questões de peso 1; Módulo II com 80 questões de **peso 2** (160 pontos). Discursiva de **60 pontos**: uma questão de Direito Tributário e uma de Legislação Aduaneira, 30 cada. O `pontos` de cada nota passou a ser questões × peso (o valor de 2023 ficou em `pontos_2023`).
+
+| Disciplina | Questões | Peso | Pontos | `pontos` por nota |
+| --- | ---: | ---: | ---: | --- |
+| Língua Portuguesa | 10 | 1 | 10 | Português 10 |
+| Língua Inglesa | 6 | 1 | 6 | Inglês 6 |
+| Raciocínio Lógico e Estatística | 6 | 1 | 6 | RLM 3, Estatística 3 |
+| Direito Constitucional | 8 | 1 | 8 | Constitucional 8 |
+| Direito Administrativo | 8 | 1 | 8 | Administrativo 8 |
+| Economia e Finanças Públicas | 6 | 1 | 6 | Micro e Finanças Públicas 6 |
+| Administração Geral e Pública | 6 | 1 | 6 | Adm. Geral 3, Adm. e Governança Pública 3 |
+| Fluência em Dados | 10 | 1 | 10 | Tecnologia da Informação 10 |
+| Contabilidade Geral e Avançada | 12 | 2 | 24 | Geral 12, Avançada e de Custos 12 |
+| Auditoria | 10 | 2 | 20 | Auditoria 20 |
+| Direito Tributário | 12 | 2 | 24 (+30 da discursiva) | Direito Tributário 24 |
+| Direito Previdenciário | 10 | 2 | 20 | Previdenciário 20 |
+| Legislação Tributária | 12 | 2 | 24 | LTF 24 |
+| Comércio Internacional | 12 | 2 | 24 | Comércio Internacional 24 |
+| Legislação Aduaneira | 12 | 2 | 24 (+30 da discursiva) | Legislação Aduaneira 24 |
+
+As tabelas abaixo continuam com as questões de 2023 e a situação da absorção.
+
 ### Módulo I, Conhecimentos Básicos
 
 | Disciplina | Questões em 2023 | Nota principal | Situação |
@@ -72,7 +99,7 @@ Disciplinas agrupadas pelos módulos do **conteúdo programático provisório** 
 
 **Absorção RFB concluída (13/12/2026): 192/192 fichas `status: fichado` nas 20 pastas de disciplina.** Das 5 notas que nasceram em esqueleto (42 de 140 questões, 30%), todas as 5 estão escritas. Detalhes e pendências de fonte oficial em [[Plano de ação RFB#O que falta (situação em 13/12/2026)|Plano de ação RFB#O que falta]].
 
-**Fora da RFB** (`prioridade: complementar`, nada apagado): [[P2 - CASP]] (desde 18/12/2026, pelo conteúdo provisório; o frontmatter ainda não foi mudado), [[P1 - Direito Civil]], [[P1 - Direito Empresarial]], [[P1 - Penal]] (exceto crimes tributários), [[P1 - Direito Financeiro]] e [[P2 - Matemática Financeira]] (juros compostos apareceram em RLM). Os valores antigos do RS ficaram no frontmatter como `pontos_rs`, `peso_rs` e `prioridade_rs`.
+**Fora da RFB** (`prioridade: complementar`, nada apagado): [[P2 - CASP]] (desde 18/12/2026, pelo conteúdo provisório; frontmatter mudado de `importante` para `complementar`), [[P1 - Direito Civil]], [[P1 - Direito Empresarial]], [[P1 - Penal]] (exceto crimes tributários), [[P1 - Direito Financeiro]] e [[P2 - Matemática Financeira]] (juros compostos apareceram em RLM). Os valores antigos do RS ficaram no frontmatter como `pontos_rs`, `peso_rs` e `prioridade_rs`.
 
 ## 3. Quando o edital sair
 

@@ -5,6 +5,7 @@ revisado:
 prova: I
 peso: 2
 pontos: 10
+pontos_2023: 10
 origem: BA 2019
 prioridade: importante
 pontos_rs: 30

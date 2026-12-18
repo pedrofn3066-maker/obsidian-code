@@ -5,6 +5,7 @@ revisado:
 prova: II
 peso: 2
 pontos: 8
+pontos_2023: 8
 origem: BA 2019 · CE 2026 · SP 2026
 prioridade: importante
 pontos_rs: 30

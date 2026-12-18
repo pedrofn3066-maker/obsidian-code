@@ -4,7 +4,8 @@ bloco: Auditoria
 revisado:
 prova: I
 peso: 2
-pontos: 8
+pontos: 20
+pontos_2023: 8
 origem: BA 2019 (Prova II) · CE 2026 (Prova I)
 prioridade: importante
 tags:
