@@ -5,10 +5,11 @@ materia: "Legislação Aduaneira"
 bloco: "Legislação Aduaneira"
 assuntos:
   - "II: fato gerador e seu momento"
+  - "IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)"
 slot:
-total: 1
-acertos: 1
-tempo_min: 3
+total: 2
+acertos: 2
+tempo_min: 12
 erro_tipo:
 banca: FGV
 origem: aula

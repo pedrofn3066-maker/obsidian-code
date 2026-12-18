@@ -41,8 +41,8 @@
 > > Confundir *todo* (qualquer) com *todo o* (inteiro).
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Artigo, substantivação e "todo × todo o"]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:1409` · resolução própria
 
 ### Q3
 
@@ -64,8 +64,8 @@
 > > Achar que 'uma vez × várias vezes' é antítese.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Figuras de Linguagem (Palavra, Pensamento, Sintaxe e Som)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:991` · resolução própria
 
 ### Q4
 
@@ -87,8 +87,8 @@
 > > Trocar condição (`se`) por comparação ou adversidade (`mas`) por causa.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:1475` · resolução própria
 
 ### Q5
 
@@ -110,8 +110,8 @@
 > > Atribuir a retomada ao núcleo do sujeito/objeto distante em vez do referente imediato da metáfora.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Coesão referencial, sequencial e coerência (interna × externa)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:375` · resolução própria
 
 ### Q6
 
@@ -133,8 +133,8 @@
 > > Não notar o marcador modalizador 'Como dizem os ingleses'.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Linguagem verbal/não verbal, literária/não literária e Intertextualidade]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:146` · resolução própria
 
 ### Q7
 
@@ -156,8 +156,8 @@
 > > Confundir o valor pejorativo de 'romântica' com elogio (A).
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Complemento nominal × adjunto adnominal: agente × paciente]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:2196` · resolução própria
 
 ### Q8
 
@@ -179,8 +179,8 @@
 > > Errar tempo/modo verbal ou sujeito ao desenvolver orações reduzidas.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Período composto: orações reduzidas × desenvolvidas e valores adverbiais]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:2234` · resolução própria
 
 ### Q9
 
@@ -202,8 +202,8 @@
 > > Confundir descrição de cena (personagem em ação habitual) com paisagem (E) ou sequência de ações (C).
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Descrição e Injunção]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:597` · resolução própria
 
 ### Q10
 
@@ -225,8 +225,8 @@
 > > Questão direta de tipologia/foco narrativo.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Tipo × Gênero e Funções da Linguagem]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:523` · resolução própria
 
 ### Q11
 
@@ -271,7 +271,7 @@
 > > Achar que a amortização é constante (R$ 12.000) em vez de crescente no subperíodo.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
+> > — lacuna: Matemática Financeira (SAC), fora do edital da RFB
 > > **Fonte:** resolução própria
 
 ### Q13
@@ -294,7 +294,7 @@
 > > Trocar a contagem de pares (61) pela de ímpares (60).
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
+> > — lacuna: o heading `Matrizes` de Raciocínio Lógico está sem texto
 > > **Fonte:** resolução própria
 
 ### Q14
@@ -363,8 +363,8 @@
 > > Confundir ano de nascimento maior com pessoa mais velha.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Raciocínio Lógico#- Problemas diversos de lógica;]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Raciocínio Lógico.md:653` · resolução própria
 
 ### Q17
 
@@ -432,8 +432,8 @@
 > > Comparar diretamente os números proporcionais sem igualar a soma total.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Raciocínio Lógico#- Proporcionalidade.]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Raciocínio Lógico.md:1233` · resolução própria
 
 ### Q20
 
@@ -455,8 +455,8 @@
 > > Esquecer de somar o resto 1 ao MMC 77.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / RLM / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Raciocínio Lógico#- MMC e MDC;]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Raciocínio Lógico.md:857` · resolução própria
 
 ### Q21
 
@@ -501,8 +501,8 @@
 > > Negar a motivação *aliunde* (por concordância com parecer/nota técnica anterior) ou admitir TAG em caso de dolo.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: estatuto municipal / LINDB / gestão complementar
-> > **Fonte:** resolução própria / legislação
+> > [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:3102` · resolução própria
 
 ### Q23
 

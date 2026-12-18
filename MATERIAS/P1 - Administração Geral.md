@@ -172,7 +172,7 @@ resumo de administrador
 ![[Pasted image 20260821095739.png|571]]
 ![[Pasted image 20260821095453.png|383]]
 ### - Processo organizacional e função administrativa
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2]
 
 **Processo administrativo** (PDF p. 18–19): para Chiavenato, a tarefa da administração é transformar os objetivos globais em ação por meio de <mark style="background:#fff88f">planejamento, organização, direção e controle</mark>, em todas as áreas e níveis. As **funções administrativas**, tomadas em conjunto, formam o **processo administrativo**, também chamado de processo organizacional.
 
@@ -1184,7 +1184,7 @@ As tabelas da BCG, da GE e da Ansoff são imagens no PDF. Os quadros acima foram
 > - [[#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: o plano de ação como conceito do planejamento.
 
 ### Balanced Scorecard (BSC)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 **O que é** (Kaplan e Norton, PDF p. 36–39): um sistema **balanceado** de monitoramento que implementa e acompanha a estratégia por indicadores, objetivos e metas. **Desdobra** a missão, a visão e os planos em objetivos, desafios e metas mensuráveis, porque "o que não se mede não se administra". ⚠️ Não se limita a indicadores **financeiros**: equilibra medidas financeiras e não financeiras.
 
@@ -1273,8 +1273,9 @@ Arquiteto **constrói** · Agente de mudanças **faz entrar na rotina** · Comun
 > **A armadilha:** Trocar longo prazo por curto prazo na Financeira, atribuir clima de inovação a Processos Internos (é Aprendizado e Crescimento) ou confundir redução de litígios (Processos Internos) com resultado final.
 > **Como resolver:** Financeira = longo prazo; Aprendizado = pessoas/clima/inovação; Processos Internos = rotinas críticas (ex.: reduzir litígios); na FGV, Clientes orienta metas de operações/logística/marketing.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q69 (gab. E · oficial, definitivo)
-> **Como cobrou:** Tarde) — Gestão de desempenho no setor público: BSC × OKR — Misturar Governo Eletrônico (e-GOV) com ferramentas de gestão estratégica de desempenho (BSC e OKR).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q69 (gab. E · oficial, definitivo)
+> **Trecho usado:** "Arquiteto | Desenha e conduz a construção do BSC; traduz a estratégia em objetivos, indicadores, metas, iniciativas e mapas estratégicos. Alto executivo ou alguém com…"
+> **Como cobrou:** Gestão de desempenho no setor público: BSC × OKR — Misturar Governo Eletrônico (e-GOV) com ferramentas de gestão estratégica de desempenho (BSC e OKR); a certa é "(E) II e III."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q69]]
 
 ## - Indicadores de desempenho
@@ -1449,8 +1450,9 @@ Exemplo do PDF (p. 59): objetivo "encantar os clientes"; KRs: +30% de visitas, N
    - **limite** (*threshold*): faixa com mínimo e máximo aceitáveis (utilização dos consultores entre 60% e 90%).
 3. **De marco** (*milestone*): entrega que não se configura como métrica, divisível em etapas (abrir o escritório na Austrália até o fim do trimestre).
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q75 (gab. D · oficial, definitivo)
-> **Como cobrou:** Tarde) — Confronto BSC (1) × OKR (2) na gestão estratégica governamental — Trocar a característica de ciclos curtos/adaptativos (OKR) pela estrutura das 4 perspectivas (BSC).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q75 (gab. D · oficial, definitivo)
+> **Trecho usado:** "OKR (PDF p. 58): modelo de gestão ágil de desempenho, com foco em resultados, que funciona como ferramenta de comunicação interna e integra as equipes…"
+> **Como cobrou:** Confronto BSC (1) × OKR (2) na gestão estratégica governamental — Trocar a característica de ciclos curtos/adaptativos (OKR) pela estrutura das 4 perspectivas (BSC); a certa é "(D) 2 – 2 – 1 – 1."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q75]]
 
 ### KPIs (Key Performance Indicators)
@@ -1902,8 +1904,9 @@ O Decreto 9.094/2017, que extinguiu o Gespública, trata também do atendimento 
 
 *Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/11. Atendimento.pdf` (doutrina citada lá: Gadelha, Monteiro, Dantas, Albrecht, Parasuraman, Zeithaml e Berry, Lovelock e Wright, Kotler e Keller, Sheth, Raphel, Oliver; normas: Decreto 9.094/2017 e Lei 13.460/2017). Redação própria; a página do PDF vai em cada ###.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q74 (gab. A · oficial, definitivo)
-> **Como cobrou:** Manhã) — Lei 13.460/2017 — Ouvidorias e Conselho de Usuários — Atribuir função orçamentária ao Conselho de Usuários (item I).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q74 (gab. A · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Lei 13.460/2017 — Ouvidorias e Conselho de Usuários — Atribuir função orçamentária ao Conselho de Usuários (item I); a certa é "(A) II e III, apenas."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q74]]
 
 ### Atendimento: conceito, importância, perfil e postura
@@ -2645,8 +2648,9 @@ Parte disso vem sendo superada: avaliação ligada a gratificação, concursos p
 
 *Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/15. Gestão do Desempenho.pdf` (doutrina citada lá: Robbins, Chiavenato, Marras, Lucena, Dutra, Vilas Boas e Andrade, Bohlander, Kaplan e Norton). Redação própria; a página do PDF vai em cada ###.
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q16 (gab. C · oficial, definitivo)
-> **Como cobrou:** Gestão por resultados — requisitos institucionais — Limitar gestão por resultados a números financeiros ou apenas tecnologia.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q16 (gab. C · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Gestão por resultados — requisitos institucionais — Limitar gestão por resultados a números financeiros ou apenas tecnologia; a certa é "(C) estrutura adequada, processos de trabalho eficientes, tecnologia compatível e profissionais qualificados com as competências necessárias."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q16]]
 
 ### Desempenho, gestão e avaliação do desempenho
@@ -2728,7 +2732,7 @@ A gestão do desempenho mantém e melhora o desempenho e estimula o desenvolvime
 > - [[#Métodos de avaliação de desempenho]]: a 360° e a APPO com vantagens e desvantagens.
 
 ### Métodos de avaliação de desempenho
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2]
 
 **Tradicionais × modernos** (PDF p. 30–31 e 57): os tradicionais são burocráticos e olham o **passado**. Os modernos têm estas marcas:
 - foco em resultados;
@@ -3515,7 +3519,7 @@ Conclusão: **não há um melhor estilo**; na prática o líder usa os três con
 > - [[#Escola Administração Científica]]: Taylor e a divisão do trabalho como fonte de eficiência.
 
 ### Departamentalização: tipos, vantagens e desvantagens
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2]
 
 **Departamentalização** (PDF p. 12): agrupar atividades **homogêneas** e seus recursos em unidades (departamentos, áreas) para coordenar melhor. Rege-a o **princípio da homogeneidade**. Departamentalização é **um elemento** da estrutura (o "como agrupar"); estrutura é o todo (p. 53).
 
@@ -3905,7 +3909,7 @@ O ciclo se repete sem fim.
 > - ⚠️ Falso amigo: [[P1 - Direito Administrativo#Decisão e motivação (arts. 48 a 50)]] é a **motivação do ato administrativo** (dever de expor os fundamentos), não motivação para o trabalho.
 
 ### Teorias de conteúdo
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2]
 
 **Conteúdo × processo** (PDF p. 12–14): as de **conteúdo** dizem **o que** motiva (as necessidades); as de **processo**, **como** a motivação acontece (os processos mentais da escolha). ⚠️ A classificação varia entre autores (Chiavenato às vezes põe o reforço num 3º grupo), mas as de conteúdo são quase consenso: <mark style="background:#fff88f">Maslow, Alderfer, Herzberg, McClelland e McGregor</mark>.
 
@@ -3970,7 +3974,7 @@ Diferenças: as necessidades podem ser buscadas **ao mesmo tempo** (sem pré-req
 > - [[#Teorias de processo]]: o "como" da motivação.
 
 ### Teorias de processo
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2]
 
 **Adams, equidade** (justiça organizacional, comparação social, PDF p. 36–38): a pessoa compara a sua razão **recompensas ÷ esforços** com a de uma referência:
 - **próprio-interno** (eu mesmo em outro cargo da empresa);
@@ -4532,8 +4536,9 @@ A comunicação vertical é típica de organizações com mais **formalização*
 > - [[#Teoria dos Sistemas]]: entrada, processamento e saída.
 > - [[#Departamentalização: tipos, vantagens e desvantagens]]: a departamentalização funcional e a por processos.
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q20 (gab. E · oficial, definitivo)
-> **Como cobrou:** Gestão de processos — Harmonograma — Isca clássica: marcar Fluxograma (B) quando o enunciado descreve especificamente o *Harmonograma* (operações + empregados + como executam).
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q20 (gab. E · oficial, definitivo)
+> **Trecho usado:** "Por que sair da gestão funcional (p. 8–12): a estrutura por funções (atividades semelhantes no mesmo departamento) gera foco introvertido, dificuldade de adaptação, foco em…"
+> **Como cobrou:** Gestão de processos — Harmonograma — Isca clássica: marcar Fluxograma (B) quando o enunciado descreve especificamente o *Harmonograma* (operações + empregados + como executam); a certa é "(E) Harmonograma."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q20]]
 
 ### Guia BPM CBOK e áreas de conhecimento
@@ -4757,8 +4762,9 @@ As técnicas servem ao setor privado e ao público e são **complementares**, n�
 > - [[#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: o benchmarking aparece também como ferramenta do diagnóstico estratégico.
 > - [[#Funcionamento, disfunções e decisão em grupo]]: o brainstorming como técnica de decisão em grupo.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q79 (gab. A · oficial, definitivo)
-> **Como cobrou:** Tarde) — Melhoria contínua de processos — Ciclo PDCA (Ciclo de Shewhart) — Confundir ferramentas de planejamento estratégico (BSC/OKR) com ferramenta de melhoria contínua de processos (PDCA).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q79 (gab. A · oficial, definitivo)
+> **Trecho usado:** "PDCA (p. 85): 4 etapas em ciclo contínuo de melhoria."
+> **Como cobrou:** Melhoria contínua de processos — Ciclo PDCA (Ciclo de Shewhart) — Confundir ferramentas de planejamento estratégico (BSC/OKR) com ferramenta de melhoria contínua de processos (PDCA); a certa é "(A) O ciclo PDCA ou ciclo de Shewart."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q79]]
 
 ### Redesenho, reengenharia e mudança de paradigma
@@ -4901,8 +4907,9 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 > **Como cobrou:** conceito — PMBOK iniciação: Termo de Abertura do Projeto (TAP) × EAP e Plano de Gerenciamento (planejamento)
 > **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q46]]
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q18 (gab. D · oficial, definitivo)
-> **Como cobrou:** Gestão de projetos — métodos preditivos (cascata) — Confundir abordagem preditiva (escopo fechado antes da execução) com abordagem ágil/adaptativa.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q18 (gab. D · oficial, definitivo)
+> **Trecho usado:** "Grupos de processos: iniciação, planejamento, execução, monitoramento e controle, encerramento. ⚠️ Apesar de desenhados como etapas, se sobrepõem e interagem; a aplicação é iterativa, e…"
+> **Como cobrou:** Gestão de projetos — métodos preditivos (cascata) — Confundir abordagem preditiva (escopo fechado antes da execução) com abordagem ágil/adaptativa; a certa é "(D) planejamento completo e detalhado de todos os entregáveis antes do início da execução."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q18]]
 
 ### Sucesso do projeto (níveis de Bannerman)

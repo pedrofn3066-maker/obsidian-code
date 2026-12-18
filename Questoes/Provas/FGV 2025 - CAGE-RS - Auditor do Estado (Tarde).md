@@ -846,8 +846,8 @@
 > > Cindir a base de cálculo do ISS entre sede da construtora (projetos) e local da obra.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: sem heading dedicado no cofre (ISS construção civil / atributos de compras TCU)
-> > **Fonte:** externa (LC 116/2003, art. 3º, III / TCU Licitações e Contratos)
+> > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:8627` · resolução própria
 
 ### Q62
 
@@ -1053,8 +1053,8 @@
 > > Trocar qualidade por 'maior lucro' (E) ou celeridade por 'dilação do prazo' (C/D).
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: sem heading dedicado no cofre (ISS construção civil / atributos de compras TCU)
-> > **Fonte:** externa (LC 116/2003, art. 3º, III / TCU Licitações e Contratos)
+> > — lacuna: atributos das compras públicas (TCU) não estão em Licitações
+> > **Fonte:** resolução própria
 
 ### Q71
 

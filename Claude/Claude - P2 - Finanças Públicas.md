@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/12
+
+> [!question]- 18/12/2026 · P2 - Finanças Públicas · spillover pede transferência condicionada, não livre (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Spillover (rodovia, saneamento que beneficia o vizinho) → ==transferência condicionada== de contrapartida. Falta de receita do ente → ==transferência livre== (FPE, FPM), que corrige desequilíbrio vertical e horizontal.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Transferência | Corrige |
+> > | --- | --- |
+> > | condicionada / de contrapartida | externalidade entre jurisdições (spillover) |
+> > | livre / incondicional (FPE, FPM) | desequilíbrios verticais e horizontais |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] — MATERIAS/P2 - Finanças Públicas.md:224-225
+
 ### 17/12
 
 > [!question]- 17/12/2026 · P2 - Finanças Públicas · benefício que vaza para o vizinho pede transferência condicionada (análise enxuta do lote P4 da /slot S4)

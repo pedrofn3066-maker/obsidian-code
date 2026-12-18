@@ -18,8 +18,8 @@
 > > Interpretação de imperativo (apelo/conselho, não ordem estrita) e elementos visuais.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Linguagem verbal/não verbal, literária/não literária e Intertextualidade]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:143` · resolução própria
 
 ### Q2
 
@@ -41,8 +41,8 @@
 > > Confundir divisão de elementos com declaração neutra ou alusão histórica.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Dissertação: expositiva × argumentativa, estrutura e estratégias]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:640` · resolução própria
 
 ### Q3
 
@@ -64,8 +64,8 @@
 > > Confundir resposta direta explícita com resposta implícita/inferida.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Dissertação: expositiva × argumentativa, estrutura e estratégias]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:640` · resolução própria
 
 ### Q4
 
@@ -87,8 +87,8 @@
 > > Confundir figuras/paradoxos poéticos (A–D) com contradição incoerente explícita (E).
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Coesão referencial, sequencial e coerência (interna × externa)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:392` · resolução própria
 
 ### Q5
 
@@ -110,8 +110,8 @@
 > > Avaliação de paralelismo/correspondência lógica típica da FGV.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:717` · resolução própria
 
 ### Q6
 
@@ -133,8 +133,8 @@
 > > Confundir metáforas e aforismos originais com intertextualidade explícita.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Linguagem verbal/não verbal, literária/não literária e Intertextualidade]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:145` · resolução própria
 
 ### Q7
 
@@ -156,8 +156,8 @@
 > > Questão clássica FGV de interpretação de expressão idiomática como metalinguagem.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Tipo × Gênero e Funções da Linguagem]] — aviso `Gabarito × nota`
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:526` · resolução própria
 
 ### Q8
 
@@ -179,8 +179,8 @@
 > > Trocar geral→particular por longe→perto ou fora→dentro.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Descrição e Injunção]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:599` · resolução própria
 
 ### Q9
 
@@ -202,8 +202,8 @@
 > > Falsos pares semânticos (*das mulheres* ≠ *fêmeas*; *fora de moda* ≠ *disforme*).
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Adjetivo: estado, qualidade, característica e relação]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:1269` · resolução própria
 
 ### Q10
 
@@ -225,8 +225,8 @@
 > > Substituir *cujo* por *em que o* ou *que o*.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:2067` · resolução própria
 
 ### Q11
 
@@ -248,8 +248,8 @@
 > > Confundir exemplificação histórica com enumeração de detalhes ou causa/motivo.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Dissertação: expositiva × argumentativa, estrutura e estratégias]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:641` · resolução própria
 
 ### Q12
 
@@ -271,8 +271,8 @@
 > > Erro de concordância com *cada um* (exige verbo no singular) e uso de gerundismo/passiva prolixa.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
-> > **Fonte:** resolução própria
+> > [[P1 - Língua Portuguesa#Concordância nominal e verbal]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Língua Portuguesa.md:1803` · resolução própria
 
 ### Q25
 
@@ -363,7 +363,7 @@
 > > Inverter a base de cálculo do desconto racional (valor atual) com a do comercial (valor nominal).
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
+> > — lacuna: Matemática Financeira (desconto), fora do edital da RFB
 > > **Fonte:** resolução própria
 
 ### Q29
@@ -409,7 +409,7 @@
 > > Inverter SAC (parcelas decrescentes) com SAF (parcelas constantes).
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
+> > — lacuna: Matemática Financeira (SAC × Price), fora do edital da RFB
 > > **Fonte:** resolução própria
 
 ### Q31
@@ -432,7 +432,7 @@
 > > Inverter o sinal do VPL quando TIR < TMA.
 >
 > > [!info] 🔗 Na matéria
-> > — resolução própria (Português / Mat. Financeira complementar)
+> > — lacuna: Matemática Financeira (VPL e TIR), fora do edital da RFB
 > > **Fonte:** resolução própria
 
 ### Q32
@@ -846,8 +846,8 @@
 > > Generalizar contratos inteligentes para *todas* as plataformas blockchain e confundir com PoW.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: fora do núcleo RFB / sem heading dedicado no cofre
-> > **Fonte:** resolução própria / referencial técnico
+> > — lacuna: blockchain e contratos inteligentes não estão na nota de TI
+> > **Fonte:** resolução própria
 
 ### Q50
 
@@ -984,8 +984,8 @@
 > > Atribuir padrões proprietários de runtime da Microsoft à ISO/ANSI.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: fora do núcleo RFB / sem heading dedicado no cofre
-> > **Fonte:** resolução própria / referencial técnico
+> > — lacuna: padrões ANSI e IEEE não estão na nota de TI
+> > **Fonte:** resolução própria
 
 ### Q56
 
@@ -1030,8 +1030,8 @@
 > > Pegadinha conceitual no item III.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: fora do núcleo RFB / sem heading dedicado no cofre
-> > **Fonte:** resolução própria / referencial técnico
+> > — lacuna: TI verde não está na nota de TI
+> > **Fonte:** resolução própria
 
 ### Q58
 
@@ -1053,8 +1053,8 @@
 > > Trocar SLA multinível por 'multiportas' e SLA baseado em serviço por 'de cliente'.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: fora do núcleo RFB / sem heading dedicado no cofre
-> > **Fonte:** resolução própria / referencial técnico
+> > [[P2 - Tecnologia da Informação#ITIL 4]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1469` · resolução própria
 
 ### Q59
 
@@ -1076,8 +1076,8 @@
 > > Chamar gestão de riscos de 'necessidade pontual' e atribuir BIA à ISO 31000.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: fora do núcleo RFB / sem heading dedicado no cofre
-> > **Fonte:** resolução própria / referencial técnico
+> > [[P2 - Tecnologia da Informação#Gestão de Continuidade de Negócio (PCN)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:781` · resolução própria
 
 ### Q60
 
@@ -1099,8 +1099,8 @@
 > > Restrições absolutas ('exclusivamente') nas alternativas erradas.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: fora do núcleo RFB / sem heading dedicado no cofre
-> > **Fonte:** resolução própria / referencial técnico
+> > — lacuna: o conceito de TI do NIST não está na nota de TI
+> > **Fonte:** resolução própria
 
 ### Q61
 
@@ -1168,8 +1168,8 @@
 > > Restringir o COBIT apenas a redes, riscos, ágil ou segurança.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: fora do núcleo RFB / sem heading dedicado no cofre
-> > **Fonte:** resolução própria / referencial técnico
+> > [[P2 - Tecnologia da Informação#COBIT 2019]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1655` · resolução própria
 
 ### Q64
 
@@ -1214,8 +1214,8 @@
 > > Trocar os 5 níveis do IA-CM (1 Inicial, 2 Infraestrutura, 3 Integrado, 4 Gerenciado, 5 Otimização).
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: fora do núcleo RFB / sem heading dedicado no cofre
-> > **Fonte:** resolução própria / referencial técnico
+> > — lacuna: IA-CM (modelo de capacidade da auditoria interna) não está na nota de Auditoria
+> > **Fonte:** resolução própria
 
 ### Q66
 
@@ -1306,8 +1306,8 @@
 > > Confundir Diagrama de matriz com Matriz GUT (priorização por gravidade/urgência/tendência) ou SIPOC.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: fora do núcleo RFB / sem heading dedicado no cofre
-> > **Fonte:** resolução própria / referencial técnico
+> > — lacuna: diagrama de matriz não está nas notas
+> > **Fonte:** resolução própria
 
 ### Q70
 
@@ -1329,8 +1329,8 @@
 > > Confundir diagrama de afinidades com regressão logística ou análise de conteúdo.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: fora do núcleo RFB / sem heading dedicado no cofre
-> > **Fonte:** resolução própria / referencial técnico
+> > — lacuna: diagrama de afinidades não está nas notas
+> > **Fonte:** resolução própria
 
 ### Q71
 
@@ -1490,8 +1490,8 @@
 > > Questão específica de detalhe normativo das NBASP/TCs.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: fora do núcleo RFB / sem heading dedicado no cofre
-> > **Fonte:** resolução própria / referencial técnico
+> > — lacuna: elementos do relatório de auditoria de conformidade (NBASP) não estão na nota
+> > **Fonte:** resolução própria
 
 ### Q78
 

@@ -55,33 +55,33 @@ SORT file.name ASC
 
 ## 4. Painel Vivo (Atualizado Automaticamente)
 
-*Gerado por `PY/analise-painel.py` em **13/12/2026 22:35**.*
+*Gerado por `PY/analise-painel.py` em **18/12/2026 12:14**.*
 
 ### Termômetro Instantâneo do Cofre
 
-- **Acervo FCC Analisado:** `817` questões de prova · `2986` erros A–E mapeados (parada precoce: **53.5%**, letra-ímã de erro: **`A`** com `822` marcações).
-- **Calibração na `/aula` (`5830` itens):** *Brier Score* = **`0.1728`** ($\text{REL} = 0.0245$, $\text{RES} = 0.0374$) · Ilusão de saber (`!` + ❌): **`4.9%`** (`59/1193`) · Acerto no chute (`?`): **`56.4%`** (`698/1238`).
-- **Top 3 Blocos por Ganho Esperado Bayesiano (provas FCC de outros estados + `Diario`; ranking relativo, não previsão):** **1. Const./Adm./Civil/Penal** (`1.97 pts`, $\hat{\theta}=72.7\%$) · **2. Legislação Aduaneira** (`1.83 pts`, $\hat{\theta}=66.7\%$) · **3. Mat. Fin./Estat./RLM** (`1.58 pts`, $\hat{\theta}=73.7\%$).
+- **Acervo FCC Analisado:** `817` questões de prova · `2747` erros A–E mapeados (parada precoce: **53.4%**, letra-ímã de erro: **`A`** com `762` marcações).
+- **Calibração na `/aula` (`6346` itens):** *Brier Score* = **`0.1763`** ($\text{REL} = 0.0234$, $\text{RES} = 0.0388$) · Ilusão de saber (`!` + ❌): **`5.0%`** (`62/1234`) · Acerto no chute (`?`): **`55.5%`** (`766/1380`).
+- **Top 3 Blocos por Ganho Esperado Bayesiano (provas FCC de outros estados + `Diario`; ranking relativo, não previsão):** **1. Legislação Aduaneira** (`4.23 pts`, $\hat{\theta}=67.4\%$) · **2. Comércio Internacional** (`4.07 pts`, $\hat{\theta}=68.0\%$) · **3. Legislação Tributária Federal** (`3.58 pts`, $\hat{\theta}=70.1\%$).
 
 ### Top 8 Subtópicos por Pontos em Jogo (teto do que o tópico ainda pode render, não ganho por hora)
 
 | # | Matéria | Subtópico | Ação | $\hat{\pi}$ (Queda) | $\hat{\theta}$ (Domínio) | min | **Em jogo** |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | 1 | `Penal` | Lei nº 8.137/1990 (Crimes contra a Ordem Tributária) | `questoes` | 18.6% | 43% | 25 | **1.24 pts** |
-| 2 | `Penal` | Crimes contra as Finanças Públicas | `questoes` | 17.4% | 57% | 25 | **0.78 pts** |
-| 3 | `Penal` | Crimes contra a Fé Pública | `questoes` | 14.2% | 57% | 25 | **0.64 pts** |
-| 4 | `Penal` | Crimes Praticados por Funcionário Público contra a Administração em Geral | `questoes` | 25.7% | 72% | 25 | **0.54 pts** |
-| 5 | `Estatística Aplicada` | Probabilidades | `ler` | 23.7% | 69% | 20 | **0.53 pts** |
-| 6 | `Direito Civil` | Lei de Introdução às Normas do Direito Brasileiro (LINDB) | `questoes` | 14.0% | 62% | 25 | **0.52 pts** |
-| 7 | `Estatística` | Regressão | `questoes` | 16.9% | 68% | 25 | **0.40 pts** |
-| 8 | `Estatística Aplicada` | Regressão | `ler` | 16.5% | 68% | 20 | **0.39 pts** |
+| 2 | `Reforma Tributária` | Disposições Preliminares. IBS/CBS sobre Operações I | `questoes` | 10.7% | 50% | 25 | **0.90 pts** |
+| 3 | `Penal` | Crimes contra as Finanças Públicas | `questoes` | 17.4% | 57% | 25 | **0.79 pts** |
+| 4 | `Penal` | Crimes contra a Fé Pública | `questoes` | 14.2% | 57% | 25 | **0.65 pts** |
+| 5 | `Penal` | Crimes Praticados por Funcionário Público contra a Administração em Geral | `questoes` | 25.7% | 72% | 25 | **0.55 pts** |
+| 6 | `Direito Administrativo` | Licitações | `questoes` | 17.8% | 74% | 25 | **0.32 pts** |
+| 7 | `Penal` | Lei Penal (aplicação) | `questoes` | 5.7% | 52% | 25 | **0.30 pts** |
+| 8 | `Reforma Tributária` | EC nº 132/2023 (geral) | `questoes` | 10.7% | 74% | 25 | **0.27 pts** |
 
 ### Top 5 Pontos Cegos por Vizinhança no Grafo (`[[Nota#Heading]]`)
 
 | # | Heading Vizinho (Pouco Testado) | Risco Herdado | Contaminado por (Ponte com Erro) |
 | :-: | :--- | :---: | :--- |
-| 1 | `[[P2 - Direito Previdenciário#Crimes em sistemas de informações e estelionato previdenciário (CP, arts. 313-A, 313-B e 171, § 3º; Súmulas 24 e 599/STJ)]]` | **+3.83** | `[[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]]` |
-| 2 | `[[P2 - Comércio Internacional#Mercado cambial brasileiro: CMN/BACEN, instituições autorizadas, contrato de câmbio e hipóteses sem contrato]]` | **+3.12** | `[[P1 - Macro Economia#- Balanço de Pagamentos;]]` |
-| 3 | `[[P2 - Comércio Internacional#Pagamentos internacionais e mercado de câmbio]]` | **+3.12** | `[[P1 - Macro Economia#- Balanço de Pagamentos;]]` |
-| 4 | `[[P2 - Contabilidade Avançada e de Custos#Regras de Ouro para Provas]]` | **+3.08** | `[[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]]` |
-| 5 | `[[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (CPC 26)]]` | **+2.52** | `[[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]]` |
+| 1 | `[[P2 - Comércio Internacional#Mercado cambial brasileiro: CMN/BACEN, instituições autorizadas, contrato de câmbio e hipóteses sem contrato]]` | **+4.86** | `[[P1 - Macro Economia#- Balanço de Pagamentos;]]` |
+| 2 | `[[P2 - Comércio Internacional#Pagamentos internacionais e mercado de câmbio]]` | **+4.86** | `[[P1 - Macro Economia#- Balanço de Pagamentos;]]` |
+| 3 | `[[P2 - Legislação Tributária Federal#CBS e Imposto Seletivo (itens 8 e 9 do programa da RFB)]]` | **+3.91** | `[[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]]` |
+| 4 | `[[P2 - Direito Previdenciário#Crimes em sistemas de informações e estelionato previdenciário (CP, arts. 313-A, 313-B e 171, § 3º; Súmulas 24 e 599/STJ)]]` | **+3.83** | `[[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]]` |
+| 5 | `[[P2 - Contabilidade Avançada e de Custos#Regras de Ouro para Provas]]` | **+3.28** | `[[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]]` |

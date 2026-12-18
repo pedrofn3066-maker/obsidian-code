@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P5"
-situacao: ainda errando
-volta_em: 2026-12-18
+situacao: acertou depois
+volta_em: 2026-12-20
 erros_heading: 4
 ---
 # reunir dados é monitor; criar contatos é elemento de ligação

@@ -112,7 +112,7 @@ Facilitadores de leitura da lei seca: [[Resumo EC 132-2023 Reforma Tributaria (V
 > - [[P2 - Reforma Tributária#Não cumulatividade: apropriação de créditos (arts. 47 e 48)]]: o crédito financeiro na LC 214.
 
 ### Art. 156-A: princípios e características do IBS
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 6]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 12–14.*
 
@@ -246,16 +246,19 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > **Como cobrou:** combinação de incisos — a certa (C) reúne as quatro características; a (A) erra ao dizer "alíquota única" fixada pelo Senado; a (D) troca "neutralidade" por "universalidade".
 > **Lastro:** PDF pp. 76–82 · questões TIC SEFAZ-SP 2026 (prova ainda não absorvida no cofre).
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q41 (gab. A · oficial, definitivo)
-> **Como cobrou:** Proposta reitora da Reforma Tributária (EC 132/2023) — Inverter os 4 pilares da EC 132: por fora (não por dentro), destino (não origem), IVA dual (não unitário), transição gradual (não imediata).
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q41 (gab. A · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Proposta reitora da Reforma Tributária (EC 132/2023) — Inverter os 4 pilares da EC 132: por fora (não por dentro), destino (não origem), IVA dual (não unitário), transição gradual (não imediata); a certa é "(A) Busca de atenuação dos efeitos regressivos dos tributos incidentes sobre o consumo."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q41]]
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q45 (gab. A · oficial, definitivo)
-> **Como cobrou:** Uniformidade IBS × CBS (CF, art. 149-B) — A 1ª assertiva mistura 'bases de cálculo' (mesmas) com 'alíquotas' (próprias de cada ente!); as 2ª e 3ª excluem indevidamente não incidência e não cumulatividade.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q45 (gab. A · oficial, definitivo)
+> **Trecho usado:** "VI | A alíquota do ente é a mesma para todas as operações com bens e serviços, ressalvadas as hipóteses da Constituição |"
+> **Como cobrou:** Uniformidade IBS × CBS (CF, art. 149-B) — A 1ª assertiva mistura 'bases de cálculo' (mesmas) com 'alíquotas' (próprias de cada ente!); as 2ª e 3ª excluem indevidamente não incidência e não cumulatividade; a certa é "(A) F – F – F."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q45]]
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q50 (gab. D · oficial, definitivo)
-> **Como cobrou:** Sujeito passivo do IBS (CF, art. 156-A, § 3º) — Trocar LC por lei ordinária no cashback do IBS e isentar importação por PF não habitual.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q50 (gab. D · oficial, definitivo)
+> **Trecho usado:** "§ 3º: LC pode definir como sujeito passivo quem concorrer para a realização, a execução ou o pagamento da operação, ainda que residente ou domiciliado…"
+> **Como cobrou:** Sujeito passivo do IBS (CF, art. 156-A, § 3º) — Trocar LC por lei ordinária no cashback do IBS e isentar importação por PF não habitual; a certa é "(D) Lei complementar poderá definir como sujeito passivo do IBS a pessoa que concorrer para a realização, a execução ou o pagamento da operação, ainda que residente ou domiciliada no exterior."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q50]]
 
 ### Art. 156-A, § 5º: reservas de lei complementar
@@ -379,8 +382,9 @@ LC disporá sobre regimes específicos para:
 >
 > VI - serviços de transporte coletivo de passageiros <mark style="background:rgba(255,0,0,0.25)">rodoviário intermunicipal e interestadual, ferroviário e hidroviário</mark>, podendo prever hipóteses de alterações nas alíquotas e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q67 (gab. E · oficial, definitivo)
-> **Como cobrou:** Tarde) — EC 132/2023: monofasia, regimes diferenciados e lei ordinária da CBS — Pegadinha clássica da Reforma: regras gerais da CBS/IBS vêm em LC, mas a fixação da **alíquota** de cada ente (inclusive CBS da União) é por **lei ordinária**!
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q67 (gab. E · oficial, definitivo)
+> **Trecho usado:** "II | Serviços financeiros, operações com bens imóveis, planos de assistência à saúde e concursos de prognósticos | Alterar alíquotas, regras de creditamento e base…"
+> **Como cobrou:** EC 132/2023: monofasia, regimes diferenciados e lei ordinária da CBS — Pegadinha clássica da Reforma: regras gerais da CBS/IBS vêm em LC, mas a fixação da **alíquota** de cada ente (inclusive CBS da União) é por **lei ordinária**!; a certa é "(E) V – V – F."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q67]]
 
 ### Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback
@@ -420,12 +424,13 @@ LC disporá sobre regimes específicos para:
 >
 > § 13. A devolução de que trata o § 5º, VIII, será obrigatória nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda, podendo a lei complementar determinar que seja calculada e concedida no momento da cobrança da operação.
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q54 (gab. E · oficial, definitivo)
-> **Como cobrou:** Contribuição sobre Bens e Serviços — CBS (CF, art. 195, V e § 18) — Trocar competência exclusiva da União (CBS) por competência compartilhada (IBS).
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q54 (gab. E · oficial, definitivo)
+> **Trecho usado:** "§ 10 Estados, DF e Municípios podem optar por vincular suas alíquotas à alíquota de referência (§ 1º, XII)."
+> **Como cobrou:** Contribuição sobre Bens e Serviços — CBS (CF, art. 195, V e § 18) — Trocar competência exclusiva da União (CBS) por competência compartilhada (IBS); a certa é "(E) II e III, apenas."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q54]]
 
 ### Art. 156-B: Comitê Gestor do IBS
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 6]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 21–23.*
 
@@ -504,26 +509,30 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > **Como cobrou:** competências do Comitê Gestor — a certa (C, Jaboatão) junta "distribuir o produto da arrecadação… e uniformizar a aplicação da legislação"; a (A/D) erram ao dar ao CG a edição de isenção e a definição de responsáveis tributários (matéria de lei). A certa (E, MP-AM) é "I, II e III" (as três competências).
 > **Lastro:** PDF pp. 117–119 · questões 4002386479 e 4002362797 (prova ainda não absorvida no cofre).
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q68 (gab. E · oficial, definitivo)
-> **Como cobrou:** Tarde) — Comitê Gestor do IBS — regime, convocação e STJ (CF, art. 156-B) — A banca costuma trocar STJ por STF na competência para julgar conflitos com o CG-IBS — aqui os três itens estavam certos.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q68 (gab. E · oficial, definitivo)
+> **Trecho usado:** "⚠️ § 1º O Comitê Gestor é entidade pública sob regime especial, com independência técnica, administrativa, orçamentária e financeira."
+> **Como cobrou:** Comitê Gestor do IBS — regime, convocação e STJ (CF, art. 156-B) — A banca costuma trocar STJ por STF na competência para julgar conflitos com o CG-IBS — aqui os três itens estavam certos; a certa é "(E) I, II e III."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q68]]
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q43 (gab. C · oficial, definitivo)
-> **Como cobrou:** Presidente do Comitê Gestor do IBS — convocação pelo Congresso (CF, art. 50) — Excluir as Comissões da Câmara/Senado do poder de convocação do Presidente do CG-IBS.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q43 (gab. C · oficial, definitivo)
+> **Trecho usado:** "§ 6º Comitê Gestor, administração tributária da União e PGFN compartilham informações fiscais de IBS e CBS e atuam para harmonizar normas, interpretações, obrigações acessórias…"
+> **Como cobrou:** Presidente do Comitê Gestor do IBS — convocação pelo Congresso (CF, art. 50) — Excluir as Comissões da Câmara/Senado do poder de convocação do Presidente do CG-IBS; a certa é "(C) Comissões da Câmara dos Deputados poderão convocar o Presidente do Comitê Gestor do IBS para prestar, pessoalmente, informações sobre assunto previamente determinado."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q43]]
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q51 (gab. A · oficial, definitivo)
-> **Como cobrou:** Competências do Comitê Gestor do IBS (CF, art. 156-B, I) — Misturar atribuições do CG-IBS com CONFAZ, CARF e STN.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q51 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Estados, DF e Municípios exercem, de forma integrada e exclusivamente por meio do Comitê Gestor, as competências administrativas do IBS:"
+> **Como cobrou:** Competências do Comitê Gestor do IBS (CF, art. 156-B, I) — Misturar atribuições do CG-IBS com CONFAZ, CARF e STN; a certa é "(A) efetuar as compensações referentes ao IBS."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q51]]
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q52 (gab. B · oficial, definitivo)
-> **Como cobrou:** Composição e presidência do CG-IBS (CF, art. 156-B, §§ 2º a 4º) — Trocas numéricas/literais clássicas: 27 → 14 membros; maioria absoluta → simples; administração tributária → economia.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q52 (gab. B · oficial, definitivo)
+> **Trecho usado:** "II: alternância na presidência entre o conjunto dos Estados e DF e o conjunto dos Municípios e DF;"
+> **Como cobrou:** Composição e presidência do CG-IBS (CF, art. 156-B, §§ 2º a 4º) — Trocas numéricas/literais clássicas: 27 → 14 membros; maioria absoluta → simples; administração tributária → economia; a certa é "(B) Na forma da lei complementar, será assegurada a alternância na presidência do Comitê Gestor entre o conjunto dos Estados e o Distrito Federal e o conjunto dos Municípios e o Distrito Federal."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q52]]
 
 ## EC nº 132/2023 (geral)
 
 ### Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 4]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 5–6.*
 
@@ -579,20 +588,24 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 >
 > II – Será permitida a apropriação de créditos dos tributos IBS e CBS, pelo adquirente não optante pelo regime único de que trata o §1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q53 (gab. A · oficial, definitivo)
-> **Como cobrou:** Tarde) — Princípios constitucionais da Reforma Tributária (EC 132/2023) — Restringir o princípio da simplicidade apenas aos tributos sobre consumo ou dizer que defesa do meio ambiente veda regimes favorecidos.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q53 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Art. 145, § 3º: o Sistema Tributário Nacional observa os princípios da simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente. Bizú do resumo:…"
+> **Como cobrou:** Princípios constitucionais da Reforma Tributária (EC 132/2023) — Restringir o princípio da simplicidade apenas aos tributos sobre consumo ou dizer que defesa do meio ambiente veda regimes favorecidos; a certa é "(A) II, apenas."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q53]]
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q50 (gab. C · oficial, definitivo)
-> **Como cobrou:** Conflitos de competência tributária — reserva de LC (CF, art. 146, I) — Trocar lei complementar por lei ordinária, decreto ou emenda constitucional.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q50 (gab. C · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Conflitos de competência tributária — reserva de LC (CF, art. 146, I) — Trocar lei complementar por lei ordinária, decreto ou emenda constitucional; a certa é "(C) cabe à lei complementar dispor sobre conflitos de competência em matéria tributária."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q50]]
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q42 (gab. D · oficial, definitivo)
-> **Como cobrou:** Mecanismos ambientais da Reforma Tributária (EC 132/2023) — Trocar 'lei estadual' por 'lei federal' nos critérios de preservação ambiental do repasse municipal do IBS.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q42 (gab. D · oficial, definitivo)
+> **Trecho usado:** "Art. 145, § 3º: o Sistema Tributário Nacional observa os princípios da simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente. Bizú do resumo:…"
+> **Como cobrou:** Mecanismos ambientais da Reforma Tributária (EC 132/2023) — Trocar 'lei estadual' por 'lei federal' nos critérios de preservação ambiental do repasse municipal do IBS; a certa é "(D) I, II e IV, apenas."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q42]]
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q48 (gab. E · oficial, definitivo)
-> **Como cobrou:** Fundo Nacional de Desenvolvimento Regional — FNDR (CF, art. 159-A) — Achar que subvenções econômicas/financeiras não são admitidas no FNDR.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q48 (gab. E · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Fundo Nacional de Desenvolvimento Regional — FNDR (CF, art. 159-A) — Achar que subvenções econômicas/financeiras não são admitidas no FNDR; a certa é "(E) I, II e III."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q48]]
 
 ### Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)
@@ -682,7 +695,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > § 2º A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes . […]”
 
 ### Imposto Seletivo (art. 153, VIII e § 6º)
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 8–9.*
 
@@ -801,7 +814,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > II – Ter alíquotas diferentes de acordo com a localização e o uso do imóvel; (Incluído por Emenda Constitucional nº 29 de 13/09/2000) III – Ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal. (Incluído por Emenda Constitucional nº 132 de 20/12/2023)
 
 ### Repartição das receitas tributárias (arts. 158 a 162)
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 5]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 23–28.*
 
@@ -1313,7 +1326,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 **d) entrega.**  #flashcard 
 
 ## Hipóteses de incidência: operação onerosa (art. 4º)
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > [!info]- Sinalização do PDF
 > No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
@@ -1371,7 +1384,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Imunidades (arts. 8º e 9º)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-22
 
 - **Art. 8º:** <mark class="prova" style="background:rgba(0,170,170,0.28)">são imunes as **exportações** de bens e de serviços</mark> (Capítulo V do Título). *(Resumo LC 214 Tít. I, p. 17)*
 - **Art. 9º — fornecimentos imunes:** (I) realizados pela União, Estados, DF e Municípios; (II) por entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; (III) por partidos políticos (com institutos e fundações), entidades sindicais dos trabalhadores e instituições de educação e de assistência social sem fins lucrativos; (IV) de **livros, jornais, periódicos e do papel** destinado à impressão; (V) de **fonogramas e videofonogramas musicais** produzidos no Brasil com obras de autores brasileiros e/ou interpretadas por artistas brasileiros, e seus suportes, **salvo na etapa de replicação industrial** de mídias ópticas de leitura a laser; (VI) de serviço de **comunicação de radiodifusão** sonora e de sons e imagens de recepção livre e gratuita; (VII) de **ouro**, quando definido em lei como ativo financeiro ou instrumento cambial. *(Resumo LC 214 Tít. I, p. 17–18)*
@@ -1391,7 +1404,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Momento de ocorrência do fato gerador (art. 10)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 4] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
 
 > [!example]- 🗺️ Mapa mental: Transporte: momento e local (ICMS × IBS/CBS)
 > ![[Mapa - Transporte, momento e local (ICMS × IBS-CBS).excalidraw]]
@@ -1591,7 +1604,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Base de cálculo: complementos (arts. 12 e 13)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-22
 
 > A regra geral (art. 12, caput), parte do §1º, o §2º, IV e o parágrafo único do art. 13 já estão no texto colado acima. Aqui, o restante.
 
@@ -1768,13 +1781,14 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 >
 > Art. 17. A alíquota aplicada para fins de devolução ou cancelamento da operação será a mesma cobrada na operação original.
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q49 (gab. A · oficial, definitivo)
-> **Como cobrou:** Alíquotas do IBS (CF, art. 156-A, § 1º, V) — Trocar destino por origem ou esquecer a imunidade da radiodifusão livre e gratuita.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q49 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Art. 14: as alíquotas são fixadas por lei específica de cada ente: a União fixa a da CBS; cada Estado e cada Município fixam a…"
+> **Como cobrou:** Alíquotas do IBS (CF, art. 156-A, § 1º, V) — Trocar destino por origem ou esquecer a imunidade da radiodifusão livre e gratuita; a certa é "(A) Cada ente federativo fixará sua alíquota própria de IBS por lei específica."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q49]]
 
 
 ## Alíquotas de referência (arts. 18 a 20)
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - **Art. 18:** <mark class="prova" style="background:rgba(0,170,170,0.28)">fixadas por **resolução do Senado Federal**</mark>: para a **CBS**, de <mark>2027 a 2035</mark>; para o **IBS**, de <mark>2029 a 2035</mark>; para ambos, **após 2035**, as vigentes no ano anterior. *(Resumo LC 214 Tít. I, p. 29)*
 - **Art. 19:** qualquer alteração na legislação federal que reduza ou eleve a arrecadação do IBS ou da CBS (I) deve ser **compensada** pela elevação ou redução, pelo Senado, das alíquotas de referência, para preservar a arrecadação das esferas; (II) só entra em vigor com o início da produção de efeitos do ajuste. *(Resumo LC 214 Tít. I, p. 29–30)*
@@ -1856,7 +1870,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 > O conceito de **plataforma digital** (art. 22, §1º) já está no texto colado acima. Aqui, o restante.
 
@@ -2327,7 +2341,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Split payment (arts. 31 a 35)
-- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-09-27
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-27
 
 - **Art. 31:** nas transações de pagamento de operações com bens ou serviços, <mark class="prova" style="background:rgba(0,170,170,0.28)">os **prestadores de serviço de pagamento eletrônico** e as **instituições operadoras de sistemas de pagamento** devem **segregar e recolher** ao CGIBS e à RFB o IBS e a CBS **no momento da liquidação financeira**</mark>. §1º: há o procedimento **padrão** (art. 32) e o **simplificado** (art. 33). §3º: vale para **todos** os prestadores, arranjos abertos e fechados, públicos e privados, inclusive os não regulados pelo Banco Central. *(Resumo LC 214 Tít. I, p. 46–47)*
 - §1º-A: **originador** é quem inicia a transação (pagador ou recebedor); transação **iniciada pelo recebedor** é a originada por instrução ou instrumento dele que define o valor, cabendo ao pagador só efetivar; **iniciada pelo pagador** é a que ele origina, definindo o valor, sem intervenção prévia do recebedor. *(Resumo LC 214 Tít. I, p. 47)*
@@ -2396,7 +2410,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)
-- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-09-27
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-27
 
 - **Art. 33 — simplificado (<mark style="background:rgba(255,0,0,0.25)">opcional</mark>):** os valores são calculados com base em <mark>percentual preestabelecido</mark> do valor das operações. §2º: o percentual é fixado pelo **CGIBS** (IBS) e pela **RFB** (CBS), <mark>vedado aplicar o procedimento a apenas um dos tributos</mark>; pode variar por setor ou contribuinte, a partir de metodologia uniforme divulgada; **<mark style="background:rgba(255,0,0,0.25)">não guarda relação</mark>** com o débito efetivamente incidente. <mark class="prova" style="background:rgba(0,170,170,0.28)">§2º-A: originar a transação **sem identificar** os valores de IBS e CBS **implica opção** pelo simplificado.</mark> *(Resumo LC 214 Tít. I, p. 48–49)*
 - §3º: o valor recolhido paga, **<mark style="background:rgba(255,0,0,0.25)">em ordem cronológica do documento fiscal</mark>**: <mark style="background:rgba(255,0,0,0.25)">(I) débitos do período das operações em que o adquirente **não** é contribuinte do regime regular</mark>; (II) outros débitos não extintos, ao final do período. §4º: o não utilizado é transferido ao fornecedor em até <mark>3 dias úteis</mark> da conclusão da apuração. §6º: <mark style="background:rgba(255,0,0,0.25)">ato conjunto pode impor o simplificado</mark>, quando o adquirente não é contribuinte do regime regular, enquanto o padrão não funcionar adequadamente. **§7º:** o simplificado (I) extingue débitos **só** nos termos do §3º; (II) <mark><mark style="background:rgba(255,0,0,0.25)">não gera crédito</mark></mark> ao adquirente contribuinte do regime regular. *(Resumo LC 214 Tít. I, p. 49–50)*
@@ -2494,7 +2508,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)
-- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-11-20
+- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-11-20
 
 - **Art. 36:** <mark class="prova" style="background:rgba(0,170,170,0.28)">o adquirente contribuinte do **<mark style="background:rgba(255,0,0,0.25)">regime regular</mark>** </mark><mark class="prova" style="background:rgba(0,170,170,0.28)"><mark style="background:rgba(255,0,0,0.25)">pode pagar o IBS e a CBS da operação</mark> se o pagamento ao fornecedor for feito por instrumento **que não permita a segregação** do split</mark>. §1º: <mark style="background:rgba(255,0,0,0.25)">a opção se exerce</mark> **exclusivamente** pelo recolhimento. §3º: o valor recolhido (I) <mark style="background:rgba(255,0,0,0.25)">só paga débitos ainda não extintos das respectivas operações</mark>; (II) <mark style="background:rgba(255,0,0,0.25)">o excedente é transferido ao contribuinte</mark> em até <mark>3 dias úteis</mark>. §4º: CGIBS e RFB criam mecanismo para o fornecedor **acompanhar** o recolhimento. *(Resumo LC 214 Tít. I, p. 51–52)*
 - **Art. 37:** o art. 29 <mark style="background:rgba(255,0,0,0.25)">(pagamento pelo contribuinte) aplica-se</mark>, <mark style="background:rgba(255,0,0,0.25)">no que couber</mark>, ao pagamento por aquele a quem a LC atribuir a condição de **responsável**. *(Resumo LC 214 Tít. I, p. 52)*
@@ -2524,7 +2538,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Pagamento indevido ou a maior (art. 38)
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3]
 
 - A **restituição** só é devida ao contribuinte se (I) a operação <mark>não tiver gerado crédito</mark> para o adquirente; e (II) observado o **art. 166 do CTN** (prova de que assumiu o encargo ou, se o transferiu a terceiro, de estar por este autorizado a recebê-la). *(Resumo LC 214 Tít. I, p. 52)*
 
@@ -2541,7 +2555,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Ressarcimento (arts. 39 e 40)
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3]
 
 - **Art. 39:** <mark class="prova" style="background:rgba(0,170,170,0.28)">o contribuinte com **saldo a recuperar** ao fim do período pode pedir ressarcimento integral ou parcial</mark>. §1º: o remanescente constitui **crédito**, utilizável em compensação ou ressarcimento posterior. §2º: o pedido é apreciado pelo **CGIBS** (IBS) e pela **RFB** (CBS). *(Resumo LC 214 Tít. I, p. 52)*
 
@@ -3312,7 +3326,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Exportações (arts. 79 a 83)
-- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-09-27
+- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-27
 
 - **Art. 79:** <mark class="prova" style="background:rgba(0,170,170,0.28)">são **imunes** as exportações de bens e serviços</mark>, assegurados ao exportador a apropriação e utilização dos **créditos** das suas aquisições, observadas as vedações dos arts. 49 e 51. <mark class="prova" style="background:rgba(0,170,170,0.28)">**Art. 80 (IMPORTANTE):** é exportação de serviço ou bem imaterial</mark> o fornecimento **para residente ou domiciliado no exterior e consumo no exterior**. *(Resumo LC 214 Tít. I, p. 78)*
 - **§1º — também é exportação:** (I) o serviço para residente no exterior relacionado a **imóvel no exterior** ou a **bem móvel que ingresse no País para o serviço e retorne** ao exterior; (II) os bens e serviços **vinculados direta e exclusivamente** à exportação de bens materiais (comissão de agente, seguro de cargas, despacho aduaneiro, armazenagem, transporte de cargas, manuseio de cargas e de contêineres, unitização, consolidação documental, agenciamento, remessas expressas, pesagem e medição, refrigeração, arrendamento ou locação de contêineres, instalação e montagem e treinamento para uso de mercadorias exportadas). §1º-A: há **consumo no exterior** se o local da operação não for no País ou, nos demais casos, se adquirente e destinatário forem residentes no exterior. *(Resumo LC 214 Tít. I, p. 78–79)*
@@ -3543,7 +3557,7 @@ Fiscalização, lançamento, cobrança, representação administrativa e represe
 > Art. 156-B, § 2º, V, CF. [...] a fiscalização, o lançamento, a cobrança, a representação administrativa e a representação judicial relativos ao imposto serão realizados, no âmbito de suas respectivas competências, pelas administrações tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios, que poderão definir hipóteses de delegação ou de compartilhamento de competências, cabendo ao Comitê Gestor a coordenação dessas atividades administrativas com vistas à integração entre os entes federativos.
 
 ## Fiscalização: omissão de receita e presunções (art. 335)
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3]
 
 LC nº 214/2025, art. 335.
 
@@ -3837,8 +3851,9 @@ Não integram a BC do IS: IBS e CBS; bonificações e descontos incondicionais q
 >
 > Parágrafo único. A lei ordinária poderá prever alíquota zero para embarcações e aeronaves de zero emissão de dióxido de carbono ou com alta eficiência energético-ambiental.
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q46 (gab. C · oficial, definitivo)
-> **Como cobrou:** Regime constitucional do Imposto Seletivo (CF, art. 153, VIII e § 6º) — Trocar 'lei ordinária' por 'lei complementar' na fixação de alíquotas do IS e dizer que o IS integra sua própria base.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q46 (gab. C · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Regime constitucional do Imposto Seletivo (CF, art. 153, VIII e § 6º) — Trocar 'lei ordinária' por 'lei complementar' na fixação de alíquotas do IS e dizer que o IS integra sua própria base; a certa é "(C) III, apenas."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q46]]
 
 ## Imposto Seletivo: alíquotas de fumígenos, bebidas, minerais e gás natural (arts. 422 e 423)
@@ -4529,7 +4544,7 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 # BLOCO 9 . EC 132: Demais Disposições (regime de transição, ITCMD, IPVA, contribuições, etc.)
 
 ## Cesta Básica Nacional e regimes diferenciados (EC 132, arts. 8º e 9º)
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 30–34.*
 
@@ -4814,7 +4829,7 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 
 
 ## ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 42–45.*
 
@@ -4969,12 +4984,14 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 >
 > I - definidas de forma a que a Receita-Base seja igual ao respectivo Teto de Referência;
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q63 (gab. C · oficial, definitivo)
-> **Como cobrou:** Tarde) — Reforma Tributária (EC 132/2023): IS, IPI/ZFM e contribuição estadual — Esquecer a exceção da Zona Franca de Manaus na redução a zero das alíquotas do IPI em 2027.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q63 (gab. C · oficial, definitivo)
+> **Trecho usado:** "2027 a 2033 | receita da União com CBS e Imposto Seletivo equivalente à redução da receita de: COFINS, PIS/COFINS-Importação e PIS; IPI; IOF sobre…"
+> **Como cobrou:** Reforma Tributária (EC 132/2023): IS, IPI/ZFM e contribuição estadual — Esquecer a exceção da Zona Franca de Manaus na redução a zero das alíquotas do IPI em 2027; a certa é "(C) I e III, apenas."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q63]]
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q55 (gab. E · oficial, definitivo)
-> **Como cobrou:** Cronograma de transição da Reforma Tributária (ADCT, EC 132/2023) — Trocar o ano de extinção de ICMS/ISS (2033 → 2034) e a data de início efetivo do IS (2027).
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q55 (gab. E · oficial, definitivo)
+> **Trecho usado:** "2027 a 2033 | receita da União com CBS e Imposto Seletivo equivalente à redução da receita de: COFINS, PIS/COFINS-Importação e PIS; IPI; IOF sobre…"
+> **Como cobrou:** Cronograma de transição da Reforma Tributária (ADCT, EC 132/2023) — Trocar o ano de extinção de ICMS/ISS (2033 → 2034) e a data de início efetivo do IS (2027); a certa é "(E) A partir de 2027, será cobrado o novo Imposto Seletivo sobre produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q55]]
 
 ## ADCT: distribuição do IBS de 2029 a 2077 (arts. 131 e 132)
@@ -5114,7 +5131,7 @@ Art. 1º institui o CGIBS como <mark>entidade pública com caráter técnico e o
 ---
 
 ## Competências administrativas do CGIBS (art. 2º)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-10-05
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo II, Seção I (Das Competências do CGIBS), art. 2º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7-14.
 
@@ -5570,7 +5587,7 @@ Art. 53: na instituição do órgão, a <mark>Presidência do Conselho Superior 
 
 
 ## Processo administrativo tributário do IBS (LC 227/26)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-22
 
 *Fonte: captura de questão (ISS Guarulhos, Q122, 20/09/2026) e caderno de Reforma de 21/09/2026 (Inéditas AFRFB e FCC SEFAZ CE).*
 
@@ -5729,7 +5746,7 @@ Art. 97 A representação e a defesa jurídica da Fazenda Pública perante as C�
 > - [[ERRO REFORMA TRIBUTÁRIA]] — errou em 20/09 (marcou D; gabarito E).
 
 ## Princípios do processo administrativo tributário (art. 55)
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título II, Capítulo I, Seção I (Disposições Preliminares), art. 55. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.75-76.
 
@@ -6649,12 +6666,14 @@ A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark>
 > - Alíquotas (art. 9º) (nota da Bahia, arquivada) — as alíquotas do ITD baiano.
 > - Contribuinte e Responsáveis (arts. 5º-7º) (nota da Bahia, arquivada) — contribuinte e responsáveis na lei baiana.
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q47 (gab. B · oficial, definitivo)
-> **Como cobrou:** ITCMD pós-EC 132 — competência em bens móveis/ações (CF, art. 155, § 1º, II) — A letra (D) é a regra antiga pré-EC 132 (local onde se processava o inventário). Pós-EC 132, vale o domicílio do *de cujus*!
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q47 (gab. B · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** ITCMD pós-EC 132 — competência em bens móveis/ações (CF, art. 155, § 1º, II) — A letra (D) é a regra antiga pré-EC 132 (local onde se processava o inventário). Pós-EC 132, vale o domicílio do *de cujus*!; a certa é "(B) ao Distrito Federal, local de domicílio de Maria."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q47]]
 
 > [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q68 (gab. D · oficial, definitivo)
-> **Como cobrou:** Progressividade do ITCMD (STF, Tema 21 — hoje obrigatória pós-EC 132) — Achar que impostos reais não admitem progressividade sem previsão constitucional expressa (tese vencida no STF).
+> **Trecho usado:** "Alíquotas progressivas em razão do valor do quinhão, do legado ou da doação, que observam a alíquota máxima fixada pelo Senado Federal (art. 156, I…"
+> **Como cobrou:** Progressividade do ITCMD (STF, Tema 21 — hoje obrigatória pós-EC 132) — Achar que impostos reais não admitem progressividade sem previsão constitucional expressa (tese vencida no STF); a certa é "(D) A fixação de alíquotas progressivas do ITCD não ofende a Constituição Federal, pois é um imposto que revela efetiva capacidade contributiva de quem percebe a transferência patrimonial."
 > **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q68]]
 
 ## ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)

@@ -195,7 +195,7 @@ cssclasses:
 > - [[#Logística internacional]]: gestão global da cadeia de suprimentos (*supply chain*) viabilizando o comércio intrafirma.
 
 ## GATT e OMC
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A, B e C): [[02 - GATT, OMC e Acordos da Rodada Uruguai]]
 
 > [!info] Fonte e data do texto
@@ -688,7 +688,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > **O erro clássico:** pôr a Cláusula de Habilitação na Rodada Uruguai (é de **Tóquio, 1979**) ou dizer que o SGP exige reciprocidade.
 
 ## Integração comercial: zona de preferência, área de livre comércio, união aduaneira
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A e B): [[03 - Integração Comercial Regional (ZPT, ALC, União Aduaneira, ALADI e CAN)]]
 
 > [!info] Fonte e data do texto
@@ -823,7 +823,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - [[#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]]: contraste direto entre o acesso indireto de particulares no Protocolo de Olivos (Q45) e o acesso direto na CAN.
 
 ## Mercosul
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A, B e C): [[04 - Mercosul - Estrutura Institucional e Solução de Controvérsias (Protocolo de Olivos)]]
 
 > [!info] Fonte e data do texto
@@ -2103,8 +2103,9 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: consulta de classificação fiscal (instância única, art. 54, III) e exclusão da classificação fiscal como aspecto técnico de laudos (art. 30, § 1º).
 > - [[P2 - Legislação Aduaneira#Multa de 1%: classificação, unidade estatística e informação inexata (RA, art. 711)]]: sanção aplicável à classificação incorreta na DI/DU-E.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q59 (gab. D · oficial, definitivo)
-> **Como cobrou:** Tarde) — Consulta de classificação fiscal NCM à RFB (Decreto 70.235/1972) — Dizer que não há previsão legal de consulta sobre classificação de mercadorias na NCM.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q59 (gab. D · oficial, definitivo)
+> **Trecho usado:** "Responsabilidade e consulta à RFB (p. 43): a responsabilidade pela classificação fiscal é do importador ou exportador, sujeita à verificação ulterior pela autoridade aduaneira. Em…"
+> **Como cobrou:** Consulta de classificação fiscal NCM à RFB (Decreto 70.235/1972) — Dizer que não há previsão legal de consulta sobre classificação de mercadorias na NCM; a certa é "(D) I e III, apenas."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q59]]
 
 ## Convenção de Quioto Revisada e Marco SAFE (OMA)
@@ -2173,7 +2174,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]]: facilitação comercial no âmbito da **OMC**.
 
 ## Câmbio, pagamentos e seguros no comércio internacional
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–B): [[08 - Mercado de Câmbio e Pagamentos Internacionais]]
 
 > [!info] Fonte e data do texto
@@ -2189,7 +2190,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - **Operações cambiais (`9.5.1` — 9 questões: 1 ESAF 2005 TRT-7, 8 Adaptadas de AFRF/TRF/ACE):** campeã de cobrança é separar **arbitragem** (remessa de moedas entre praças para lucrar com diferença temporária de taxas/preços — AFRF 2003 ×2, TRF 2005, ACE 2002, ACE 1997) de **swap** (dois contratos simultâneos — usualmente pronto + futuro — para **hedge cambial** contra oscilações e financiamento de exportações, não *spread* bancário nem regularização de créditos não remetidos — ESAF 2005, TRF 2005, AFRF 2002.2 ×2) → [[#Operações cambiais: arbitragem (direta × indireta) e swap cambial (hedge, depósito, investimento e exportação)]].
 
 ### Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Operação cambial e incidência de IOF (**Q50 FGV 2023**):** o pagamento internacional entre moedas distintas realiza-se mediante operação cambial, formalizada por **contrato de câmbio** (compra e venda de moeda estrangeira — p. 3). A entrega de moeda nacional ou estrangeira (ou documento representativo) em troca de outra moeda é o <mark>fato gerador do IOF-Câmbio</mark>, devido no ato da **liquidação** (`RIOF`, art. 11) — **não** incidem IPI nem ICMS sobre a entrega de moeda para pagar importação ou exportação (`FGV 2023, RFB Q50`).
 - **Agentes do mercado de câmbio (p. 3–4):**
@@ -3016,7 +3017,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - [[P2 - Legislação Aduaneira#Multas proporcionais ao imposto na importação (RA, art. 702)]]: diálogo com a multa de 100% sobre a diferença de preço do art. 703.
 
 ## Barreiras técnicas ao comércio
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–D): [[11 - Acordos OMC - TBT, Inspeção Pré-Embarque, Licenciamento e Facilitação (AFC)]]
 
 > [!info] Fonte e data do texto
@@ -3244,7 +3245,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - [[#Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)]]: comparação direta entre os exames periódicos e a vedação de reservas sem consentimento dos demais Membros.
 
 ### Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 
 - **Marco e propósito (p. 63–64):** **primeiro acordo multilateral celebrado pela OMC desde 1995**; adotado em Bali em **7/12/2013**, entrou em vigor em <mark>22/02/2017</mark> (com 112 dos 164 membros, segundo o PDF), data que o **Decreto 9.326/2018** (que o promulgou no Brasil) registra como a da vigência do Protocolo de Emenda para o Brasil no plano externo. Visa esclarecer e aperfeiçoar os <mark>arts. V, VIII e X do GATT 1994</mark> (liberdade de trânsito, taxas/formalidades e publicação/administração) para agilizar a circulação, a liberação e o despacho aduaneiro de bens, inclusive em trânsito, e reduzir burocracia.
 - **Art. 1º — Publicação, internet e centros de informação (p. 64–66):** publicar imediatamente, de forma não discriminatória e acessível, 10 itens-chave (procedimentos e formulários; alíquotas aplicadas; taxas e encargos; classificação e valoração; regras de origem; restrições/proibições; penalidades; recursos/revisões; acordos comerciais; gestão de quotas tarifárias). Disponibilizar pela **internet** a descrição prática (sempre que viável em um dos idiomas oficiais da OMC), formulários e contatos dos **centros de informação** (inclusive regionais em uniões aduaneiras; incentivo à gratuidade — se cobrados, limitados ao custo aproximado). Não obriga publicar em outro idioma salvo o item 2.2.
@@ -3346,7 +3347,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - [[#Acordo sobre Procedimentos para o Licenciamento de Importações: licenciamento automático × não automático, Comitê, notificações e exame (arts. 2º a 8º)]]: comparação dos prazos de revisão dos 4 acordos — TBT (anual + 3 anos), PSI (3 anos, Conferência Ministerial), Licenciamento (2 anos) e AFC (4 anos + periodicamente).
 
 ## Logística internacional
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–C): [[12 - Logística Internacional, Supply Chain e Multimodalidade]]
 
 > [!info] Fonte e data do texto

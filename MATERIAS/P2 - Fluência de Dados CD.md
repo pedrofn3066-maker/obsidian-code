@@ -356,8 +356,9 @@ Três modelos operacionais de Governança de Dados no DAMA-DMBOK2 *(Estratégia 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#- 6 DMBOK: áreas de conhecimento, governança, arquitetura de dados, metadados, qualidade, segurança e master data.]]: tabela das 11 áreas do DAMA Wheel governadas a partir do centro.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q62 (gab. A · oficial, definitivo)
-> **Como cobrou:** Manhã) — Governança de dados centralizada — Confundir governança centralizada com compartilhada ou federada.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q62 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Governança de Dados (DAMA-DMBOK2): exercício de autoridade e controle (planejamento, monitoramento e execução) sobre o gerenciamento de ativos de dados — direciona, supervisiona e avalia…"
+> **Como cobrou:** Governança de dados centralizada — Confundir governança centralizada com compartilhada ou federada; a certa é "(A) um único departamento, geralmente TI, seja responsável pela gestão e pelo controle dos dados da organização."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q62]]
 
 ## - 5 Qualidade de Dados: completude, consistência, acurácia, unicidade, atualidade e integridade.
@@ -540,7 +541,7 @@ Comparativo entre os três tipos de dados corporativos no DMBOK *(Estratégia RF
 **Redução -** Tenta reduzir o volume de dados sem provocar grandes alterações no resultado. Compressão de atributos e redução do número de dados.
 <mark style="background:rgba(240, 200, 0, 0.2)">Discretização</mark> – Faz parte do processo de redução, mas tem papel importante, especialmente com dados numéricos. <font color="#ff0000">Visa estabelecer valores discretos para variáveis contínuas.</font>
 ## Data Mining: fases do KDD (Knowledge Discovery in Databases)
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 Processo de descoberta de conhecimento em bancos de dados (Navathe), em seis fases:
 
@@ -698,8 +699,9 @@ Desafios listados: dados ausentes ou incompletos, erros e inconsistências, volu
 > - [[P2 - Fluência de Dados CD#CRISP-DM: as seis fases]]: outro modelo de processo para o mesmo ciclo, do entendimento do negócio à implantação.
 > - [[P2 - Fluência de Dados CD#Engenheiro de dados × cientista de dados]]: a mesma divisão de papéis, vista pela governança.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q56 (gab. C · oficial, definitivo)
-> **Como cobrou:** Manhã) — Linguagens para Ciência de Dados — Python e R — Trocar `pandas` (manipulação de dados em Python) por `Scikit-learn` (machine learning).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q56 (gab. C · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Linguagens para Ciência de Dados — Python e R — Trocar `pandas` (manipulação de dados em Python) por `Scikit-learn` (machine learning); a certa é "(C) V – V – F."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q56]]
 
 
@@ -1214,8 +1216,9 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 > - FGV, EPE 2024 → dividir em k partes, testar em uma e treinar nas k−1, repetir e tirar a média: **validação cruzada** (gab. C; k-NN é distrator) (ML, p. 212).
 > - FGV, Câmara dos Deputados 2023 → o modelo de capacete associou calvície a capacete porque o treino **não tinha calvos sem capacete** em quantidade balanceada (gab. D) (ML, p. 213).
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q61 (gab. C · oficial, definitivo)
-> **Como cobrou:** Manhã) — Machine Learning — Overfitting e regularização L1/L2 — Inverter o efeito de diminuir dados de treino ou aumentar complexidade (ambos pioram o overfitting).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q61 (gab. C · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Machine Learning — Overfitting e regularização L1/L2 — Inverter o efeito de diminuir dados de treino ou aumentar complexidade (ambos pioram o overfitting); a certa é "(C) utilizar regularização, como L1 ou L2."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q61]]
 
 
@@ -1499,7 +1502,7 @@ O PDF cita ainda o deliberativo (planejamento simbólico), o híbrido (reativo +
 > - FGV, TCE-PE 2025 → agentes baseados em **utilidade** comparam alternativas e escolhem a ação que maximiza uma função numérica; o reativo simples não guarda histórico (gab. C) (IA, p. 198).
 
 ## IA responsável e explicável
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Responsible AI** é a abordagem que leva em conta os impactos éticos, sociais e ambientais da IA para que ela seja **justa, transparente, confiável e segura** *(Estratégia RFB · IA, p. 39)*. Objetivos: desenvolvimento ético e **legalmente** responsável; transparência e explicabilidade (para entender e **contestar** decisões); equidade e inclusão; segurança e confiabilidade (p. 40).
 
@@ -1962,7 +1965,7 @@ IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de 
 
 
 ## Processamento de Linguagem Natural e LLMs
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-12
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q75 (gab. A · oficial)
 > **Trecho usado:** o PLN permite que computadores "compreendam, interpretem, analisem e gerem linguagem humana", em **texto e fala**, inclusive em recuperação de informações e assistentes virtuais (I e IV certas; II reduz a tradução; III exclui a voz).
@@ -2178,8 +2181,9 @@ Comparativo dos principais modelos de representação vetorial *(Estratégia RFB
 > - [[P2 - Fluência de Dados CD#IA Generativa: modelos de difusão]]: risco de alucinação mitigado pela arquitetura RAG.
 > - [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] e [[P2 - Fluência de Dados CD#Redes neurais e deep learning]]: arquitetura recorrente comparada aos Transformers.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q64 (gab. A · oficial, definitivo)
-> **Como cobrou:** Manhã) — PLN — Word Embeddings — Confundir *word embeddings* com remoção de *stopwords* (E) ou árvores de decisão (B).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q64 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Word Embeddings mapeiam palavras para vetores densos de baixa dimensionalidade, preservando relações semânticas e sintáticas e mitigando a maldição da dimensionalidade típica das matrizes esparsas…"
+> **Como cobrou:** PLN — Word Embeddings — Confundir *word embeddings* com remoção de *stopwords* (E) ou árvores de decisão (B); a certa é "(A) uma representação vetorial de palavras em um espaço de baixa dimensão, que preserva relações semânticas entre elas."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q64]]
 
 ### Tarefas clássicas: Classificação, Análise de Sentimentos e Modelagem de Tópicos
@@ -2350,7 +2354,7 @@ Uma <mark style="background:#fff88f">API (Application Programming Interface)</ma
 | Foco no fluxo e na preparação dos dados. | Foco na interação entre sistemas. |
 
 ## - Inteligência Fiscal
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Inteligência fiscal** é o uso organizado de dados, técnicas analíticas e conhecimento especializado para produzir informação útil à gestão do risco tributário, à seleção de casos, à fiscalização e à promoção da conformidade.
 
@@ -2388,7 +2392,7 @@ DECISÃO / AÇÃO
 ⭐ Pense como um ciclo: coletar → integrar → analisar → identificar riscos → priorizar → agir → avaliar resultados.
 
 ## - Business Intelligence e Analytics
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Business Intelligence (BI)** é o conjunto de tecnologias, processos e práticas que transforma dados brutos em informações organizadas e visualmente compreensíveis, para apoiar a tomada de decisão. Segundo Turban, a arquitetura de BI tem quatro componentes:
 

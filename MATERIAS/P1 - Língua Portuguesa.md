@@ -138,7 +138,7 @@ Manutenção, não construção. Só questões. É também critério de desempat
 > **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
 
 ### Linguagem verbal/não verbal, literária/não literária e Intertextualidade
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Linguagem verbal × não verbal × híbrida:** **verbal** = fala ou escrita; **não verbal** = imagens, gestos, sons, placas, pinturas; **mista/híbrida** = combina palavras e imagens (charges, tirinhas, infográficos) (PDF 15, p. 51–52).
 - **Texto literário × não literário:** o **literário** tem função **estética**, foco no plano da **expressão** (ritmo, figuras, conotação) e **não pode ser resumido/alterado sem perda**; o **não literário** tem finalidade **utilitária** (informar, convencer, documentar), foco no plano do **conteúdo** e pode ser resumido ou reescrito preservando a mensagem (embora textos utilitários, como propagandas, também usem efeitos estilísticos) (PDF 15, p. 53).
@@ -153,6 +153,22 @@ Manutenção, não construção. Só questões. É também critério de desempat
 
 > [!example]- Cobrado em prova (FGV, questão do PDF Estratégia, Intertextualidade)
 > - FGV, IBGE 2021 (Agente Censitário) → frase apoiada em ditado popular (intertextualidade/paródia): *"Em terra de cego, quem tem um olho nunca é visto"* (sobre *"quem tem um olho é rei"*) (gab. B, p. 57).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q6 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Intertextualidade (diálogo explícito ou implícito entre textos — PDF 15, p. 54–57):"
+> **Como cobrou:** conceito — paráfrase das Bem-aventuranças = intertextualidade; a certa é "(A) Bem-aventurado aquele que nada espera, porque nunca sofrerá desengano."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q6]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q1 (gab. B · oficial, definitivo)
+> **Trecho usado:** "Linguagem verbal × não verbal × híbrida: verbal = fala ou escrita; não verbal = imagens, gestos, sons, placas, pinturas; mista/híbrida = combina palavras e…"
+> **Como cobrou:** conceito — leitura de texto multimodal (cartaz); a certa é "(B) Os termos do cartaz se dirigem aos estudantes que sofreram bullying no passado."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q1]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q6 (gab. E · oficial, definitivo)
+> **Trecho usado:** "Citação: reprodução literal de discurso alheio com indicação de autoria; Epígrafe: citação curta que abre obra ou capítulo;"
+> **Como cobrou:** conceito — *como dizem os ingleses* atribui a afirmação a terceiros; a certa é "(E) Como dizem os ingleses, os franceses nunca esqueceram Napoleão Bonaparte."
+> **Pendência:** a nota trata a citação literal, não a atribuição de opinião a terceiros sem citar.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q6]]
 
 ### Compreensão × Interpretação, pressupostos, subentendidos e os 5 erros de julgamento
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
@@ -228,7 +244,7 @@ Quadro: os 5 erros clássicos de julgamento de assertivas (PDF 15, p. 58–61).
 
 
 ## Coesão, coerência
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 4]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q5 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -353,7 +369,7 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L88).
 
 ### Coesão referencial, sequencial e coerência (interna × externa)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 4]
 
 - **Eixos da coesão (PDF 13, cap. 13.2):**
   - **Coesão referencial:** evita repetições por **retomada (anáfora)** ou **antecipação (catáfora)**; quando aponta para elemento fora do texto (tempo, espaço, interlocutores como *aqui, amanhã, nós*), é **exofórica / dêitica** (⚠️ *cá* e *lá* na *Canção do Exílio* = exofórica/dêitica, não anafórica).
@@ -439,6 +455,21 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 > **A armadilha:** Frases gramaticalmente corretas mas com elemento novo desconectado ('fazer fila', Q9) ou conclusão desproporcional ('IR como punição/multa', Q11).
 > **Como resolver:** Verifique se o segmento mantém a cadeia temática imediatamente anterior e se a conclusão decorre logicamente das premissas.
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q4 (gab. E · oficial, definitivo)
+> **Trecho usado:** "Coerência interna: ausência de contradição lógica entre as partes do próprio texto (*"urgente... sem pressa"* = incoerente; *"nossas semelhanças são diferentes"* = incoerente — CAGE-RS…"
+> **Como cobrou:** conceito — contradição interna (*semelhanças são diferentes*) = incoerência; a certa é "(E) Eu e meu pai, nossas semelhanças são diferentes."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q4]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q5 (gab. D · oficial, definitivo)
+> **Trecho usado:** "Coesão referencial: evita repetições por retomada (anáfora) ou antecipação (catáfora); quando aponta para elemento fora do texto (tempo, espaço, interlocutores como *aqui, amanhã, nós*), é…"
+> **Como cobrou:** conceito — o pronome retoma o referente mais próximo que faz sentido; a certa é "(D) Tínhamos um processo de paz que caminhava como uma tartaruga. Agora chegou o novo diretor e virou-a de costas. / a paz."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q5]]
+
+> [!tip]- Lupa de prova: Coesão referencial, sequencial e coerência (interna × extern
+> **O padrão:** pronome que retoma termo anterior (FGV 2024 SMF-Cuiabá Q5).
+> **A armadilha:** a FGV sublinha o pronome e dá um referente plausível, mas distante: em (D) "virou-a de costas" a banca pôs *a paz*, e o gabarito oficial diz que o *-a* retoma *tartaruga*.
+> **Como resolver:** procure o termo mais próximo que concorda em gênero e número e cabe no verbo (retomada = anáfora, regra acima); a contradição interna é o outro ângulo cobrado (CAGE-RS 2025 Q4).
+
 ## Tipologia e gênero textual
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
@@ -478,7 +509,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 > **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
 
 ### Tipo × Gênero e Funções da Linguagem
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Tipo textual** é a forma de organização interna definida pela **finalidade** predominante (poucos tipos: narração, descrição, injunção, dissertação). **Gênero textual** é o conjunto de características de uso social (inúmeros e dinâmicos: conto, crônica, fábula, notícia, e-mail, receita, edital). As tipologias servem de ferramenta aos gêneros, e um texto quase sempre mescla tipos — classifica-se pelo **predominante** (PDF 15, p. 3–6).
 - **Fábula × Crônica:** fábula é narrativa alegórica curta, com animais personificados e lição de moral no desfecho; **crônica** parte de fatos cotidianos/banais, geralmente em 1ª pessoa e linguagem direta/informal (pode ter lirismo, ironia ou registro formal em clássicos) e transita entre o jornalístico e o literário (PDF 15, p. 4–5).
@@ -496,6 +527,17 @@ Quadro: as 6 Funções da Linguagem (PDF 15, p. 40–49).
 
 > [!info]- Ponte
 > - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q7]]: tipologia dissertativo expositivo-informativa cobrada na AFRFB 2023.
+
+> [!warning]- Gabarito × nota: FGV 2025 · CAGE-RS (Manhã) · Q7
+> **Gabarito:** B (oficial, definitivo): "É mais fácil levantar castelos no ar do que sobre a terra." como função metalinguística.
+> **Frase da nota:** "Metalinguística | Código | O código explica o próprio código (dicionários, gramáticas, poemas sobre poesia, filmes sobre filmes) |"
+> **Pendência:** a frase do gabarito não fala do próprio código; conferir o recurso ou o comentário da banca. A nota não muda.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q7]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q10 (gab. C · oficial, definitivo)
+> **Trecho usado:** "Apelativa (conativa) | Interlocutor (receptor) | 2ª pessoa (*tu/você*), imperativo, vocativos; propagandas, sermões, discursos políticos |"
+> **Como cobrou:** conceito — imperativo e vocativo ao leitor = interpelação direta; a certa é "(C) Uma interpelação direta ao leitor"
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q10]]
 
 ### Narração, foco narrativo e conversão de discurso
 - [ ] status [dom:: 0] [peso:: 2]
@@ -550,7 +592,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - FGV, Pref. Salvador 2019 (Professor) → sequência narrativa de ações nos verbos *foi interpelado / está levando* (gab. C, p. 85–86).
 
 ### Descrição e Injunção
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Descrição:** caracterização estática ("foto"), sem progressão temporal, com ações simultâneas ou habituais. Marcas: **pretérito imperfeito** (*era, estava, parecia*), verbos de ligação, adjetivos e locuções adjetivas. **Adjetivos relacionais/objetivos** (não aceitam gradação: *carro preto, homem japonês*) = descrição objetiva; **adjetivos qualificativos/subjetivos** (graduáveis, opinativos: *bonito, extravagante*) = descrição subjetiva (PDF 15, p. 19–20).
 - <mark style="background:#fff88f">Jurisprudência própria da FGV:</mark> para a FGV, **definições** (*"A felicidade é..."*, *"Fazer bons negócios é..."*, definição de *radar*) são classificadas como texto **descritivo** — diferentemente de outras bancas que as chamam de expositivo/explicativo (PDF 15, p. 89, 91–92).
@@ -577,8 +619,18 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - FGV, MP-RJ 2019 (Analista Processual) → descrição da casa: estratégia parte **do todo para as partes** (gab. E, p. 95).
 > - FGV, MP-RJ 2019 (Analista Adm.) → *"No programa 'O Brasil visto do alto' só se observam as belezas"*: marca da **limitação da posição do observador** (gab. D, p. 95–96).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q8 (gab. D · oficial, definitivo)
+> **Trecho usado:** "Estratégias espaciais da descrição cobradas pela FGV: do geral para o particular / do todo para as partes (CGU 2021, CAGE-RS 2025, MP-RJ 2019), de…"
+> **Como cobrou:** conceito — descrição do geral para o particular; a certa é "(D) do geral para o particular."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q8]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q9 (gab. B · oficial, definitivo)
+> **Trecho usado:** "Descrição: caracterização estática ("foto"), sem progressão temporal, com ações simultâneas ou habituais. Marcas: pretérito imperfeito (*era, estava, parecia*), verbos de ligação, adjetivos e locuções adjetivas.…"
+> **Como cobrou:** conceito — quadro habitual e estático = descrição de cena; a certa é "(B) por uma descrição de uma cena."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q9]]
+
 ### Dissertação: expositiva × argumentativa, estrutura e estratégias
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Subtipos da dissertação** (presente do indicativo atemporal, relações lógicas, sem necessária progressão temporal) (PDF 15, p. 23–25 e 40):
   - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Expositiva pura (explicativa):** apresenta conceitos/ideias de forma neutra</mark> e impessoal, sem defesa de tese;
@@ -645,9 +697,25 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Como cobrou:** conceito — argumento traz ideia geral; exemplo (multa de trânsito) ilustra caso particular
 > **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q12]]
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q11 (gab. B · oficial, definitivo)
+> **Trecho usado:** "Estratégias argumentativas de desenvolvimento (PDF 15, p. 34–39): exemplificação (comprova afirmação anterior — MP-GO 2022), fato histórico, enumeração/detalhamento, contraste/paralelo, dados estatísticos, explicação/esclarecimento, testemunho de autoridade…"
+> **Como cobrou:** conceito — desenvolvimento por exemplificação; a certa é "(B) ilustração ou exemplificação."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q11]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q3 (gab. D · oficial, definitivo)
+> **Trecho usado:** "Macroestrutura e parágrafo: Introdução (tese branda; 7 fórmulas: *divisão*, *definição*, *citação*, *indagação*, *frases nominais*, *alusão histórica/literária*, *narração* e *declaração*) → Desenvolvimento (1 argumento por parágrafo:…"
+> **Como cobrou:** conceito — pergunta inicial seguida de resposta direta; a certa é "(D) aponta uma resposta direta."
+> **Pendência:** a nota lista a indagação entre as fórmulas de introdução, mas não a resposta direta.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q3]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q2 (gab. C · oficial, definitivo)
+> **Trecho usado:** "Macroestrutura e parágrafo: Introdução (tese branda; 7 fórmulas: *divisão*, *definição*, *citação*, *indagação*, *frases nominais*, *alusão histórica/literária*, *narração* e *declaração*) → Desenvolvimento (1 argumento por parágrafo:…"
+> **Como cobrou:** conceito — introdução por divisão de elementos; a certa é "(C) uma divisão de elementos."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q2]]
+
 
 ## Semântica; sentido próprio e figurado
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 3]
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q1 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -709,6 +777,12 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - **Polissêmica:** vem da própria palavra. "Maria pediu um prato ao garçom" (o objeto ou a refeição?).
 > - **Homonímia × polissemia × ambiguidade:** homonímia = iguais na pronúncia ou na grafia, significados diferentes, possivelmente de classes diferentes; polissemia = vários sentidos para o mesmo vocábulo, sem mudar de classe; ambiguidade = o **enunciado** tem mais de um sentido (ex. do bizu: "O cliente falou com a advogada que mora perto daqui", quem mora perto?).
 > **Lastro:** bizu Guruja, atividade PORT.3827.109090 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q5 (gab. E · oficial, definitivo)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — correspondência adequada entre os termos sublinhados; a certa é "(E) Enquanto o poço não seca, não sabemos dar valor à água."
+> **Pendência:** a nota não trata a correspondência entre termos de uma frase.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q5]]
 
 
 ### Expressões Problemáticas e Homônimos de Alta Frequência
@@ -904,7 +978,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Como resolver:** Procure verbos ou substantivos em sentido próprio vs. figurado; aforismo direto sem metáfora é linguagem lógica.
 
 ### Figuras de Linguagem (Palavra, Pensamento, Sintaxe e Som)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 | Família | Figura | Conceito-chave (PDF 14, caps. 14.18–14.21) | Exemplo típico |
 | --- | --- | --- | --- |
@@ -952,6 +1026,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] e `SEFAZ-AM 2022 Q5` no topo deste `##`.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q3 (gab. C · oficial, definitivo)
+> **Trecho usado:** "Pensamento | Antítese | Aproximação de palavras/ideias opostas, sem contradição lógica | *"Príncipe veste hoje o homem de amanhã"* (DPE-RJ 2018) |"
+> **Como cobrou:** conceito — antítese aproxima opostos; diferença de quantidade não é oposição; a certa é "(C) Somente podemos ser mortos uma vez no combate, porém várias vezes na política."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q3]]
 
 ### Redundância, pleonasmo vicioso e Tautologias de Identidade (FGV)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -1183,7 +1262,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q15]]
 
 ### Adjetivo: estado, qualidade, característica e relação
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Os quatro valores que a FGV pede:** **estado** = condição física ou psicológica, em geral passageira (*mesa arranhada, pão velho*); **qualidade ou defeito** = avaliação do observador (*valioso, corajosa, desprezível*); **característica** = traço objetivo, predominante em descrições (*casaco preto*); **relação** = vínculo com outro ser, quase sempre de locução (*frutas brasileiras, pagamento mensal*).
 - **Objetivo × subjetivo (PDF 2, p. 34):** o objetivo informa; o subjetivo avalia e é **modalizador** (marca do enunciador): *perigoso delinquente* contamina o texto informativo; *pena que custasse tão caro* marca opinião.
@@ -1237,6 +1316,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - **AL-RO (2018 · ID 64834488 · Gab C · p. 64):** qualidade ou defeito: *"sujeito desprezível"*.
 > - **Pref. São José dos Campos (2024 · ID 4001507567 · Gab E · p. 21):** *de* + substantivo que não deve virar adjetivo: *tamanhos das letras ≠ literais*.
 > - **IBGE (2026 · Gab A · p. 137):** não atua como adjetivo: *só* em *"só servem para a dor"* (advérbio = somente).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q9 (gab. C · oficial, definitivo; alterado após recurso)
+> **Trecho usado:** "Locução adjetiva: preposição + substantivo com valor de adjetivo (*coragem de herói = heroica*; *do próximo = alheios*; *sem efeito = ineficiente*). Não vira adjetivo…"
+> **Como cobrou:** troca de termo — *por um fio* = *iminente*; a certa é "(C) O fim do ano está por um fio / iminente."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q9]]
 
 ### Posição do adjetivo e troca de classe no grupo nominal
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1318,7 +1402,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - **Pref. São José dos Campos (2026 · Gab C · p. 140):** sem retomada por advérbio: *"O mar é só este conselho..."*.
 
 ### Artigo, substantivação e "todo × todo o"
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Definido:** ser conhecido, já mencionado ou de conhecimento comum (*havia um policial... o policial sacou a arma*); também o que se infere do contexto (*um carro... os faróis, os pneus*). **Indefinido:** ser novo no texto, vago; ou intensidade (*ela tem uma força!*) e aproximação (*uns 57 anos*).
 - **Sem artigo, sentido genérico:** *não dou ouvidos a político* (qualquer) × *ao político* (específico). Com artigo e substantivo no singular, universaliza (*o homem é criativo*).
@@ -1335,6 +1419,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - **Pref. Salvador (2019 · ID 4000163421 · Gab E · p. 116):** *os faróis* e *os pneus* são conhecidos a partir de *um carro*.
 > - **AL-GO (2026 · Certo/Errado · Gab Errado · p. 135):** em *"admirar os túmulos dos que venceram"*, o artigo não se deve a menção anterior.
 > - **TJ-RJ (2026 · Gab E · p. 130):** sem substantivação: *"Raimundo parecia feito expressamente para servir Luís Garcia"*.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q2 (gab. E · oficial, definitivo)
+> **Trecho usado:** "Todo × todo o (PDF 2, p. 111): *toda casa* = qualquer casa; *toda a casa* = a casa inteira; no plural, sempre *todos os*."
+> **Como cobrou:** troca de termo — *todo* sem artigo = qualquer; *todo o* = inteiro; a certa é "(E) Abomino as ditaduras de todo o gênero."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q2]]
 
 ### Formação de palavras: derivação, composição, radicais e afixos
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1374,7 +1463,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 
 
 ### Conjunções coordenativas, subordinativas e polissemia de conectivos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Conjunções coordenativas (PDF 3, caps. 3.2 e 3.4):** ligam termos ou orações sintaticamente independentes. ⚠️ **`mas` não pode ser deslocado** — inicia obrigatoriamente a oração adversativa (ao contrário de *porém, contudo, todavia, entretanto*).
 
@@ -1385,6 +1474,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **Alternativas** | *ou, ou... ou, ora... ora, quer... quer, seja... seja, senão* | alternância, exclusão |
 | **Conclusivas** | *logo, portanto, por isso, por conseguinte, assim, então, pois (deslocado)* | consequência lógica, conclusão |
 | **Explicativas** | *porque, pois (início), que, porquanto* | justificativa, explicação de enunciado/ordem anterior |
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q4 (gab. B · oficial, definitivo)
+> **Trecho usado:** "Conclusivas | *logo, portanto, por isso, por conseguinte, assim, então, pois (deslocado)* | consequência lógica, conclusão |"
+> **Como cobrou:** conceito — *então* introduz conclusão; a certa é "(B) [Não tenho registro de nascimento e nunca consegui tirar título eleitoral. / Então eu não existo.] Relação de afirmação e conclusão."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q4]]
 
 - **Conjunções subordinativas (PDF 3, caps. 3.2 e 3.4):**
   - **Integrantes:** *que, se* — introduzem orações subordinadas substantivas (substituíveis por *isso*).
@@ -1722,6 +1816,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - **PC-AM (2022 · Gab C · p. 59):** erro gramatical em *"Era meio-dia e meio"*: *meia* (hora) concorda com o substantivo feminino subentendido.
 > - **MP-GO (2022 · ID 4001033150 · Gab E · p. 59):** reescrita errada *"para que se examine essas questões"*: na passiva sintética, o verbo concorda com o sujeito (*examinem essas questões*). Ponte: [[P1 - Língua Portuguesa#Concordância em Locuções Verbais na Voz Passiva Sintética]].
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q12 (gab. D · oficial, definitivo)
+> **Trecho usado:** "Incorreta. Com a construção "cada um", o verbo concorda no singular: "cada um desses modelos estará mostrando"."
+> **Como cobrou:** troca de termo — *cada um* pede verbo no singular; a certa é "(D) Cada um desses modelos estará mostrando, na prática, suas qualidades e seus defeitos, num prazo máximo de dois anos."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q12]]
+
 ### Acentos Diferenciais Vigentes e Extintos
 - **Acentos diferenciais obrigatórios mantidos pelo Acordo Ortográfico (LDI Ortografia e Acentuação, p. 52–53):**
   1. <mark>Pôde</mark> (3ª pessoa do singular do pretérito perfeito do indicativo) × <mark>Pode</mark> (3ª pessoa do singular do presente do indicativo) do verbo *poder*.
@@ -1863,7 +1962,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - **Pref. Osasco (2014 · ID 2258090822 · Gab E · p. 125):** sem relação de concordância: *"milhares de anos"*.
 
 ## Regência e crase
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q8 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1985,6 +2084,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - **CM Caruaru (2015 · ID 1196733824 · Gab D · p. 79):** erro na ausência de *em* antes do relativo, exigida por *trafegar*.
 > - **Pref. Florianópolis (2014 · ID 1434339777 · Gab E · p. 80):** mesma estrutura de *"o sofrimento a que nossos atos possam levá-lo"* em *"contra que nossos atos possam chocar-se"*.
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q10 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Pronome relativo "Cujo": expressa relação de posse (*possuidor cujo possuído*), concorda em gênero e número com o termo consequente e REJEITA terminantemente artigo posterior (*cujo…"
+> **Como cobrou:** conceito — *cujo* indica posse e não leva artigo depois; a certa é "(A) Comprei um casaco de veludo em São Paulo cujo preço foi alto."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q10]]
+
 ### Forma nominal não perde transitividade
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -2086,7 +2190,7 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 
 
 ### Complemento nominal × adjunto adnominal: agente × paciente
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Quando não há dúvida (PDF 8, p. 26):** ligado a adjetivo ou advérbio, é complemento nominal; sem preposição, é adjunto; ligado a substantivo concreto, é adjunto; substantivo abstrato com preposição diferente de *de*, em geral complemento.
 - **O caso difícil:** substantivo abstrato + *de*. Valor **paciente** (alvo da ação: *redução da maioridade, inclusão de jovens, utilização de bebidas*) = complemento nominal. Valor **agente** ou de posse (*impactos das denúncias, criação de Deus*) ou troca por adjetivo (*transporte de mercadorias* × *centro de detenção*) = adjunto adnominal.
@@ -2117,9 +2221,14 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 > - **INEA-RJ (2013 · ID 1486919788 · Gab B · p. 75):** função diferente das demais: *"Redução de riscos"* (complemento).
 > - **TRE-PA (2010 · ID 4000450479 · Gab B · p. 84):** *"para a consolidação da democracia e o permanente desenvolvimento da cidadania"*: complemento nominal e complemento nominal.
 
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q7 (gab. C · oficial, definitivo)
+> **Trecho usado:** "O caso difícil: substantivo abstrato + *de*. Valor paciente (alvo da ação: *redução da maioridade, inclusão de jovens, utilização de bebidas*) = complemento nominal. Valor…"
+> **Como cobrou:** conceito — *de esquecer* completa o substantivo abstrato *tendência*; a certa é "(C) “de esquecer” é um termo dependente sintaticamente do substantivo “tendência”."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q7]]
+
 
 ### Período composto: orações reduzidas × desenvolvidas e valores adverbiais
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Desenvolvida × reduzida (PDF 9, p. 28):** a desenvolvida tem conectivo (conjunção ou pronome relativo) e verbo conjugado; a reduzida não tem conectivo e traz o verbo em forma nominal (infinitivo, gerúndio, particípio), às vezes com preposição.
 - **Desenvolver:** inserir o conectivo e conjugar o verbo, mantendo o sujeito e a voz: *É preciso fazer uma reflexão* → *que se faça uma reflexão*; *Ao analisar o progresso* → *Quando se analisa* (temporal); *Terminado o serviço* → *Assim que terminou o serviço*. Com sujeito indeterminado ou genérico, a desenvolvida usa *se* ou a 1ª do plural (*que desenvolvamos*, *que relembremos*).
@@ -2153,6 +2262,11 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 > - **TJ-RN (2023 · Gab A · p. 82):** oração adjetiva bem trocada por adjetivo: *"que desperta entusiasmo"* → *motivadora*.
 > - **PM-SP (2020 · Gab D · p. 86):** *"nas redes sociais"* e *"para aproveitar as férias"*: **lugar e finalidade**.
 > - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 32557651 · Gab E · PDF 8 p. 82):** análise de período (coordenadas aditiva e alternativa, passivas com e sem agente, adjetivas desenvolvidas e reduzida): **todas as afirmativas corretas**.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q8 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Desenvolver: inserir o conectivo e conjugar o verbo, mantendo o sujeito e a voz: *É preciso fazer uma reflexão* → *que se faça uma reflexão*;…"
+> **Como cobrou:** troca de termo — *para fazer* → *para que se faça*; a certa é "(A) Para fazer um bom soldado é necessária uma certa dose de sacrifício. / Para que se faça."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q8]]
 
 
 ### Paralelismo sintático
@@ -2245,7 +2359,7 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 > [[ERRO PORTUGUÊS#08/10]] (Q2 IBAM Santos #1105149: erro em comando negativo por não notar atração do advérbio "também") e [[P1 - Língua Portuguesa#Ortografia e acentuação gráfica]].
 
 ## Pontuação
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2]
 
 _"Os volumes consumidos são (...) devolvidos à natureza, mas muitas vezes [são] **tão** modificados **que** seu reúso depende de grandes esforços de recuperação."_  
 Inserimos entre colchetes a forma verbal "são", que foi omitida no original. Fizemos isso apenas para que você perceba que existe uma oração aí. Pois bem, a banca propõe esta redação, com a vírgula logo após "modificados":  

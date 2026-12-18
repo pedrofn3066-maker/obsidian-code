@@ -20,7 +20,7 @@ nivel: ""
 lote: "2"
 situacao: dominado
 volta_em: 2026-12-11
-erros_heading: 6
+erros_heading: 7
 ---
 # informe do banco exclui o poder público; resultado do exame fica em sigilo
 

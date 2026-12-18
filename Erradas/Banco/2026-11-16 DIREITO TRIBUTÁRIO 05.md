@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "CD1"
 situacao: dominado
 volta_em: 2026-11-29
-erros_heading: 1
+erros_heading: 2
 ---
 # CIDE-combustíveis só reduz e restabelece
 

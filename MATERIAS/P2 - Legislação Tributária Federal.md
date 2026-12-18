@@ -3287,7 +3287,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]: a isenção do imóvel residencial com reaplicação em 180 dias.
 
 ## IRPJ
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Fichas RFB/FGV: [[04 - IRPJ - Contribuintes, Lucro Real, Presumido e Arbitrado]] (`fichado` em 06/12/2026, PDFs 9 a 11) · [[05 - IRPJ - Preço de Transferência, MEP, Lucros no Exterior, Ganho de Capital e Reorganizações]] (`fichado` em 06/12/2026, PDF 12)
 
 > [!info]- Fonte do bloco
@@ -6151,7 +6151,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[#IRPJ: investimentos avaliados pelo MEP — desdobramento do custo, ajustes e baixa (RIR/2018, arts. 420 a 426 e 507 a 509)]]: de onde vêm as três subcontas.
 
 ## ITR
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado`): [[06 - ITR (Lei 9.393-1996)]]
 
 ### ITR: extrafiscalidade, imunidade da pequena gleba e isenções (CF, art. 153, § 4º; Lei 9.393/1996, arts. 2º, 3º e 3º-A)
@@ -6353,7 +6353,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]: o foreiro é contribuinte do ITR.
 
 ### ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **DITR = DIAC + DIAT (PDF 13, p. 10):** a declaração reúne o **DIAC** (informações **cadastrais**) e o **DIAT** (informações de **apuração**). É no DIAT que se declara o VTN.
 - **DIAC (art. 6º, p. 11):** o contribuinte **ou seu sucessor** informa os dados cadastrais de cada imóvel e qualquer alteração. Prazo de <mark>60 dias</mark> <mark style="background:rgba(255,0,0,0.25)">da ocorrência para comunicar</mark>: desmembramento, anexação, transmissão por alienação, sucessão *causa mortis*, cessão de direitos e constituição de reservas ou **usufruto**.
@@ -6642,7 +6642,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q50]]
 
 ### IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Não incidência (RIOF, art. 2º, § 3º, p. 8):** o IOF não alcança as operações dos **<mark style="background:rgba(255,0,0,0.25)">órgãos da administração direta</mark>** da União, dos Estados, do DF e dos Municípios. Para **autarquias e fundações públicas**, **templos**, **partidos** (e suas fundações), **sindicatos de trabalhadores** e **instituições de educação e de assistência social sem fins lucrativos**, só as operações <mark>vinculadas às finalidades essenciais</mark>, atendidos os requisitos da lei.
 - ⚠️ **Divergência do PDF:** a p. 8 cita "art. 1º, § 3º". No RIOF vigente o dispositivo é o **art. 2º, § 3º** (o art. 1º tem só o caput).
@@ -7192,7 +7192,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **Lastro:** PDF 14, p. 9 · RIOF, arts. 12 e 15-B · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q42]]
 
 ## CIDE
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado`): [[08 - CIDE-Combustíveis e CSLL]]
 
 ### CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)
@@ -7240,7 +7240,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]]: o lugar da CIDE entre as espécies de contribuição.
 
 ### CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Contribuintes (art. 2º, p. 5):** o <mark>produtor, o formulador e o importador, pessoa física ou jurídica</mark>, dos combustíveis líquidos do art. 3º.
 - **Formulador (art. 2º, p. u.):** é sempre <mark><mark style="background:rgba(255,0,0,0.25)">pessoa jurídica</mark></mark> autorizada pela **ANP** a operar Plantas de Formulação: adquire e mistura correntes de hidrocarbonetos para obter gasolinas e diesel, armazena e comercializa.
@@ -7745,7 +7745,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **Lastro:** PDF 15, p. 12 e 14 · Lei 9.316/1996, art. 1º · RE 582.525 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q36]]
 
 ## PIS e COFINS
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado`): [[09 - PIS e COFINS]]
 
 ### PIS e COFINS: base constitucional, destino (art. 239), regimes, alíquotas e extinção pela CBS (CF, arts. 195 e 239; ADCT, art. 126)
@@ -8211,7 +8211,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: o lado aduaneiro do Reintegra e da comercial exportadora.
 
 ### PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Regra central (MP 2.158-35/2001, art. 13, conferido no Planalto em 13/12/2026; IN 2.121, arts. 8º e 300–305, só pelo PDF; p. 4 e 74–78):** alíquota de <mark>1%</mark> sobre a folha de salários mensal; fato gerador é a **constituição da obrigação de pagar salários** (art. 300). A Academia Brasileira de Letras, a ABI e o IHGB são **isentos** do PIS-folha (art. 13-A, Lei 13.353/2016). Essas 10 entidades **não** são contribuintes do PIS sobre a receita ou faturamento (ponto cobrado na **Q39 da AFRFB 2023**):
   - (I) templos de qualquer culto; (II) partidos políticos; (III) instituições de educação e assistência social (art. 12 da Lei 9.532); (IV) filantrópicas, recreativas, culturais, científicas e associações (art. 15 da Lei 9.532); (V) **<mark style="background:rgba(255,0,0,0.25)">sindicatos, federações e confederações</mark>**; (VI) **serviços sociais autônomos** (Sistema S — ex.: Senac); (VII) conselhos de fiscalização profissional; (VIII) fundações privadas e fundações públicas; (IX) **condomínios** residenciais ou comerciais; (X) **OCB** e Organizações Estaduais de Cooperativas.

@@ -75,7 +75,7 @@ Trinta pontos que a maioria trata como periférico — valia o mesmo que Matemá
 - [ ] status [dom:: 2] [peso:: 3]
 
 ### Segurança da informação; malwares; backup
-- [x] status [dom:: 1] [peso:: 3] [prova:: 3] ✅ 2026-09-18
+- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-18
 
 #### 1. Resumo Teórico 
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-18
@@ -150,12 +150,13 @@ Os pilares fundamentais da Segurança da Informação são frequentemente lembra
 > **Q44 (SEFAZ-MT, Específicos) — como cobrou:** conceito — a certa é «(C) emprega criptografia em repouso e em trânsito…, hash e controle de versões…, certificados digitais… e assinaturas digitais vinculadas a logs imutáveis»
 > **Lastro:** Q40: PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q40]] · Q44: PDF p. 11 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q44]]
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q53 (gab. A · oficial, definitivo)
-> **Como cobrou:** Manhã) — Pilares da Segurança da Informação (CID + Autenticidade) — Trocar Integridade por Autenticidade ou Confidencialidade.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q53 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Disponibilidade: Garante que os usuários autorizados tenham acesso à informação e aos ativos associados sempre que necessário. A informação deve estar acessível quando solicitada. Pense…"
+> **Como cobrou:** Pilares da Segurança da Informação (CID + Autenticidade) — Trocar Integridade por Autenticidade ou Confidencialidade; a certa é "(A) 3 – 4 – 1 – 2."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q53]]
 
 ##### Outros Atributos Essenciais
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-18
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
 
 - Autenticidade: Garante que a identidade de um usuário, processo, sistema ou informação seja aquela que se alega ser. É a prova da origem ou da identidade.
     - _Exemplo:_ Um login e senha para acessar um sistema.
@@ -249,7 +250,7 @@ Algumas questões tentam confundir com termos que parecem relacionados, mas não
 - Risco: é a <font color="#0070c0">probabilidade</font> de uma ameaça se concretizar e causas danos.
 
 ##### Controles de Segurança: Físicos × Lógicos
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-27
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-27
 
 | Tipo | Exemplos |
 | --- | --- |
@@ -267,7 +268,7 @@ Algumas questões tentam confundir com termos que parecem relacionados, mas não
 *(Guruja, aba Bizu — Segurança da Informação)*
 
 ##### Autenticação: os 3 Fatores e MFA
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-27
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-27
 
 | Fator | Exemplos |
 | --- | --- |
@@ -504,7 +505,7 @@ Fazer _backups_ regularmente também é essencial para proteger os seus dados po
 
 
 ### Certificação digital e assinatura eletrônica
-- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-27
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-27
 
 **Criptografia Simétrica, Assimétrica e Híbrida**
 
@@ -668,8 +669,9 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 > - ⚠️ FGV, Senado 2011 → certas II (chave pública pode ser quebrada por força bruta) e III (publicar a chave de decifrar serve para verificar assinaturas); a I foi dada como errada, e o professor não vê erro nela (gab. D) (p. 138).
 > - FGV, BADESC 2010 → emissor e receptor com a mesma chave = chave simétrica (gab. C) (p. 140).
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q51 (gab. A · oficial, definitivo)
-> **Como cobrou:** Manhã) — Criptografia assimétrica RSA — tamanho típico de n (Stallings) — Questão literal de livro-texto (Stallings): quem responde pela prática atual (2.048 bits) cai na B.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q51 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Vantagem | mais rápida, menor custo computacional, chaves menores | compartilhamento seguro da chave pública | desempenho da simétrica com a segurança da assimétrica |"
+> **Como cobrou:** Criptografia assimétrica RSA — tamanho típico de n (Stallings) — Questão literal de livro-texto (Stallings): quem responde pela prática atual (2.048 bits) cai na B; a certa é "(A) 1.024."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q51]]
 
 #### Hash, certificado digital e ICP-Brasil: complementos
@@ -743,7 +745,7 @@ Série **A** (assinatura): confirmação de identidade na web, em e-mails, VPNs 
 > - FGV, CONDER 2013 → incorreta: "o número serial é globalmente único entre as ACs" (é único só na AC emissora) (gab. B) (p. 137).
 
 ### Gestão de Continuidade de Negócio (PCN)
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 *Fonte: Estratégia, "TI para SEFAZ-RS", aula 2 (Plano de Continuidade de Negócio e Contingência), atualizada em 22/10/2026.*
 
@@ -799,6 +801,12 @@ As bancas cobram a norma de forma tangencial. O ciclo segue o **PDCA** e tem a *
 > - [[P2 - Tecnologia da Informação#Princípios Básicos (Pilares da Segurança da Informação)]]: o PCN serve à disponibilidade.
 > - [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]]: as regras de C, I e D ficam na família 27000, não no PCN.
 > - [[P2 - Tecnologia da Informação#ITIL 4]] e [[P2 - Tecnologia da Informação#COBIT 2019]]: a continuidade reaparece como prática de gerenciamento de continuidade de serviço (ITIL) e como objetivo DSS04, continuidade gerenciada (COBIT).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q59 (gab. D · oficial, definitivo)
+> **Trecho usado:** "1. Entendimento da organização (requisitos de continuidade): análise de impacto nos negócios (AIN); identificação das atividades críticas, cuja perda teria o maior impacto no menor…"
+> **Como cobrou:** troca de termo — BIA é da continuidade (ISO 22301), não da ISO 31000; a certa é "(D) F – V – F."
+> **Pendência:** a nota não traz a ISO 22301 nem a ISO 31000.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q59]]
 
 ### Banco de dados e noções de SQL
 - [ ] status [dom:: 2.5] [peso:: 3]
@@ -1450,12 +1458,18 @@ Domínio de desempenho é um <mark>grupo de atividades relacionadas, críticas p
 > - [[P2 - Tecnologia da Informação#3. Análise de Processos]]: benchmarking e SWOT, métodos de coleta e análise de dados do PMBOK, são técnicas de análise no BPM.
 
 ### ITIL 4
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 > [!example]- 🗺️ Mapa mental: ITIL 4: estrutura e função de cada peça
 > ![[Mapa - ITIL 4.excalidraw]]
 
 *Fonte: Estratégia, "TI para SEFAZ-RS", aula 13 (ITIL 4), atualizada em 22/10/2026, com base em AXELOS, ITIL Foundation, ITIL 4 Edition (2019).*
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q58 (gab. C · oficial, definitivo)
+> **Trecho usado:** "Entrega de serviço | provedor | acordos formais (ex.: SLA), às vezes flexíveis |"
+> **Como cobrou:** conceito — acordo entre áreas da mesma organização = SLA interno; a certa é "(C) Um acordo entre dois departamentos, equipes ou locais diferentes dentro da mesma organização corresponde a um SLA interno."
+> **Pendência:** a nota não traz os tipos de SLA.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q58]]
 
 #### Conceitos-chave de gerenciamento de serviços
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1628,7 +1642,7 @@ São 34 práticas em três grupos (relevância altíssima): **14 de gerenciament
 > - [[P2 - Tecnologia da Informação#Gestão de Projetos (PMBOK 7)]]: a prática de gerenciamento de projetos (cascata × ágil) remete ao PMBOK 7.
 
 ### COBIT 2019
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 > [!example]- 🗺️ Mapa mental: Pares do COBIT 2019
 > ![[Mapa - Pares do COBIT 2019.excalidraw]]
@@ -1639,6 +1653,11 @@ São 34 práticas em três grupos (relevância altíssima): **14 de gerenciament
 - [ ] status [dom:: 2] [peso:: 3]
 
 O COBIT é um framework para a **governança e a gestão** empresarial de **Informação e Tecnologia (I&T)**. O termo I&T indica que o COBIT não se limita ao departamento de TI: abrange a informação e a tecnologia de toda a organização. É um framework "guarda-chuva", que abarca outros (ITIL, CMMI), e é alinhado a grandes padrões. *(Estratégia, COBIT 2019, p. 3)*
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q63 (gab. C · oficial, definitivo)
+> **Trecho usado:** "O COBIT é um framework para a governança e a gestão empresarial de Informação e Tecnologia (I&T). O termo I&T indica que o COBIT não…"
+> **Como cobrou:** conceito — o COBIT alinha TI e negócio para gerar valor às partes interessadas; a certa é "(C) fornece um modelo de controle e governança que alinha TI e negócios para entregar valor às partes interessadas."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q63]]
 
 **O que o COBIT não é** *(p. 4, 56)*: não é descrição completa do ambiente de TI; <mark>não é framework de processos de negócio</mark>; não é framework técnico de tecnologias; <mark>não prescreve decisões tecnológicas</mark>.
 

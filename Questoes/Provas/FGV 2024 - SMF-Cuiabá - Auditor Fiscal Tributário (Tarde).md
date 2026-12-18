@@ -18,8 +18,8 @@
 > > Alternativas negativas evidentes (aumento de impostos, burocracia, exclusão).
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: estatuto municipal / LINDB / gestão complementar
-> > **Fonte:** resolução própria / legislação
+> > [[P1 - Administração e Governança Pública#Orçamento participativo]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Administração e Governança Pública.md:1971` · resolução própria
 
 ### Q12
 
@@ -41,8 +41,8 @@
 > > Questão conceitual direta sobre participação social.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: estatuto municipal / LINDB / gestão complementar
-> > **Fonte:** resolução própria / legislação
+> > [[P1 - Administração e Governança Pública#Conselhos de gestão: conceito e natureza]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Administração e Governança Pública.md:1916` · resolução própria
 
 ### Q13
 
@@ -202,8 +202,8 @@
 > > Confundir Stage-gate com Scrum, Timeboxing ou AHP.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: estatuto municipal / LINDB / gestão complementar
-> > **Fonte:** resolução própria / legislação
+> > — lacuna: o método stage-gate não está em Gestão de Projetos
+> > **Fonte:** resolução própria
 
 ### Q20
 
@@ -616,8 +616,8 @@
 > > Trocar prazo de 2 anos por 5 anos e admitir rescisão automática de coisa julgada.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: legislação municipal / processual civil fora do núcleo RFB
-> > **Fonte:** externa (STF Tema 136 / CTM Cuiabá)
+> > — lacuna: ação rescisória tributária (STF, Tema 136) não está em Direito Tributário
+> > **Fonte:** resolução própria
 
 ### Q58
 
@@ -800,8 +800,8 @@
 > > Permitir retroatividade de nova interpretação administrativa para anular atos já aperfeiçoados.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: estatuto municipal / LINDB / gestão complementar
-> > **Fonte:** resolução própria / legislação
+> > [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:3093` · resolução própria
 
 ### Q66
 

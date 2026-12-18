@@ -8,6 +8,28 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/12
+
+> [!question]- 18/12/2026 · P2 - Direito Tributário · arrendamento mercantil está no rol; ações próprias, não (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> No informe periódico à RFB (LC 105, art. 5º), ==operações financeiras== = depósitos, pagamentos, resgates, mútuo, desconto de títulos, títulos de renda fixa ou variável, fundos, câmbio, remessas ao exterior, ouro, cartão de crédito e ==arrendamento mercantil==. Ações próprias da companhia aberta ficam fora.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] — MATERIAS/P2 - Direito Tributário.md:4311 e 4344 (LC 105/2001, art. 5º, § 1º, XIV)
+
+> [!question]- 18/12/2026 · P2 - Direito Tributário · alíquota do ICMS-combustíveis é por convênio CONFAZ (análise enxuta do lote CD1 da /caderno)
+> **Explicação do Tutor:**
+> ICMS-combustíveis (art. 155, § 4º, IV): alíquota por ==convênio do CONFAZ==, uniforme no país, e o convênio pode reduzir e restabelecer. A ==resolução do Senado== cuida das alíquotas interestaduais.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Alíquota do ICMS | Quem fixa |
+> > | --- | --- |
+> > | combustíveis monofásicos | convênio do CONFAZ |
+> > | interestaduais | resolução do Senado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]] — MATERIAS/P2 - Direito Tributário.md:1155 (CF, art. 155, § 4º, IV)
+
 ### 17/12
 
 > [!question]- 17/12/2026 · P2 - Direito Tributário · atividade rural não tem a trava de 30% (análise enxuta do lote P3 da /slot S3)

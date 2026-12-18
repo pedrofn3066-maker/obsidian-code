@@ -124,12 +124,11 @@ O | (C) haja economias de escala na provisão. |
 O | (E) os contribuintes não possam mudar de localidade. |
 I | Você marcou B; gabarito D. Causa: não sabia. O governo local ganha porque ajusta a oferta ao gosto local. Essa vantagem só é garantida se o central não tiver um trunfo: produzir mais barato em grande escala ou cuidar do benefício que vaza para o vizinho. **(B)** a forma de financiamento não é condição do teorema. Fonte: `MATERIAS/P2 - Finanças Públicas.md:220`. [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] |
 
-^learnkit-647222183
-T | 17/12 11:22 · custo fixo é constante; custo fixo médio só diminui |
-MCQ | No curto prazo, à medida que a produção de uma firma aumenta, o custo fixo médio |
-A | (B) diminui continuamente. |
-O | (A) diminui até um mínimo e depois aumenta. |
-O | (C) permanece constante. |
-O | (D) aumenta continuamente. |
-O | (E) aumenta até um máximo e depois diminui. |
-I | Você marcou C; gabarito B. Causa: não sabia. O custo fixo é o mesmo valor, dividido por cada vez mais unidades: CFMe = CF/q. Por isso só diminui. Com CF = 100: 100 em q = 1, 50 em q = 2, 10 em q = 10. **(C)** constante é o custo fixo total, não o médio. Fonte: `MATERIAS/P1 - Micro e Finanças Públicas.md:926`. [[P1 - Micro e Finanças Públicas#Custos]] |
+T | 18/12 10:54 · spillover pede transferência condicionada, não livre |
+MCQ | Uma rodovia construída pelo Município Alfa beneficia também os municípios vizinhos, que não arcam com nenhuma parte do custo. Segundo a teoria do federalismo fiscal, o instrumento indicado para corrigir esse problema é |
+A | (A) a transferência condicionada (de contrapartida), que corrige a externalidade entre jurisdições. |
+O | (B) a transferência livre (incondicional), que corrige os transbordamentos entre jurisdições. |
+O | (C) a centralização da provisão, porque o teorema de Oates exige transbordamentos para que a descentralização seja vantajosa. |
+O | (D) uma transferência livre como o FPM, que corrige o desequilíbrio horizontal criado pela rodovia. |
+O | (E) nenhuma transferência, pois externalidade entre entes só se corrige com tributação própria do município vizinho. |
+I | Você marcou B; gabarito A. Benefício que vaza para o vizinho é externalidade interjurisdicional (spillover), e quem a corrige é a transferência condicionada (de contrapartida), que paga para o ente produzir mais do que produziria sozinho. A transferência livre corrige outra coisa: desequilíbrios verticais e horizontais de arrecadação (FPE, FPM). Reincidência: ontem você também trocou as duas. Fonte: MATERIAS/P2 - Finanças Públicas.md:224-225. [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] |

@@ -825,8 +825,9 @@ No modelo keynesiano simples (curto prazo, preços rígidos e capacidade ociosa)
 
 *Fonte: material próprio (Gemini) — [[guia-islm-didatico-gemini.pdf]] e [[guia-islm-avancado-gemini.pdf]], em `MATERIAL/MACRO/`.*
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q47 (gab. E · oficial, definitivo)
-> **Como cobrou:** Manhã) — Modelo IS-LM — caso clássico × armadilha da liquidez — Inverter inclinação da LM entre caso clássico (LM vertical) e armadilha da liquidez (LM horizontal).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q47 (gab. E · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Modelo IS-LM — caso clássico × armadilha da liquidez — Inverter inclinação da LM entre caso clássico (LM vertical) e armadilha da liquidez (LM horizontal); a certa é "(E) no caso clássico, a política fiscal é ineficaz porque a economia já opera em pleno emprego, e aumentos nos gastos públicos levam apenas ao deslocamento total do investimento privado."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q47]]
 
 ### Premissas do modelo (Hicks-Hansen)
@@ -1141,8 +1142,9 @@ Laspeyres e Paasche continuam sem texto no PDF. As faixas de renda vêm do curso
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: o imposto inflacionário e a senhoriagem aparecem de novo no cálculo das NFSP.
 > - [[Questoes/Pontos/2026-11-11 C02 MACRO (Ninja - FCC) - Guruja]]: as questões de índices (Q14, Q17, Q19) que motivaram o bloco de índices; Laspeyres, Paasche e IGPs seguem sem lastro.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q45 (gab. E · oficial, definitivo)
-> **Como cobrou:** Manhã) — Inflação — IPC × IPP — Inverter quem ganha com inflação inesperada (devedores ganham, credores perdem).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q45 (gab. E · oficial, definitivo)
+> **Trecho usado:** "Índices de preços ao consumidor (p. 51, 53, 93, comentários de questões). O IPCA é calculado mensalmente pelo IBGE e é a medida oficial da…"
+> **Como cobrou:** Inflação — IPC × IPP — Inverter quem ganha com inflação inesperada (devedores ganham, credores perdem); a certa é "(E) a inflação medida pelo IPC tende a ser maior do que a medida pelo Índice de Preços ao Produtor (IPP), já que o IPC considera impostos e margens de lucro, enquanto o IPP reflete preços de bens antes da venda ao consumi…"
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q45]]
 
 ## - Planos de estabilização no Brasil (1984–2001)
@@ -1872,7 +1874,7 @@ A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **d
 
 
 ## - Dívida Pública, NFSP e Tipos de Déficit Público no Brasil
-- [ ] status [dom:: 3] [peso:: 12.7] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 12.7]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q37 (gab. C · oficial)
 > **Trecho usado:** a tabela de primário, operacional e nominal (A, B e E) e a das formas de financiar o déficit, emitir moeda **ou** vender títulos. Por dedução (sem lastro de fórmula no PDF), as duas fontes **somam**: NFSP nominal = ΔB + emissão monetária; a C, com o sinal de menos, é a incorreta.

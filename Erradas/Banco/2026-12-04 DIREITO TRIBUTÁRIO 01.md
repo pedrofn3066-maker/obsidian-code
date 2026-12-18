@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P2"
 situacao: dominado
 volta_em: 2026-12-24
-erros_heading: 6
+erros_heading: 7
 ---
 # quebra para qualquer ilícito; cadastro de inadimplentes só a proteção ao crédito
 

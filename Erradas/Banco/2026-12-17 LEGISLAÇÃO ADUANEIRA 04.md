@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "avançado"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-18
+volta_em: 2026-12-19
 erros_heading: 5
 ---
 # IPI só sobre o que exceder 1%; II sobre todo o extravio

@@ -26,7 +26,7 @@ cssclasses:
 ---
 
 ## Seguridade social: aspectos teóricos e conceituais
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado`): [[01 - Seguridade Social - Evolução Histórica, Conceitos e Princípios]]
 
 ### Seguridade Social: conceito constitucional, tripé e organização (CF, arts. 194 e 195)
@@ -976,7 +976,7 @@ cssclasses:
 > Art. 299. As reuniões do Conselho Nacional de Previdência Social serão iniciadas com a presença da maioria absoluta de seus membros, sendo exigida para deliberação a maioria simples de votos.
 
 ## Segurados obrigatórios, filiação e inscrição
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado`): [[04 - Segurados Obrigatórios, Facultativos, Filiação e Inscrição]]
 ### Filiação ao RGPS: automática × volitiva, idade mínima e atividade gratuita (RPS, arts. 11 e 20; Lei 8.212/1991, art. 14; Lei 8.213/1991, art. 13)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1660,7 +1660,7 @@ cssclasses:
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q17]] · [[P2 - Direito Previdenciário#Contribuinte individual: rural, garimpeiro, religioso, empresários e sócios, eventual, autônomo, cooperados e lista exemplificativa (Lei 8.212/1991, art. 12, V; RPS, art. 9º, V e § 15)]] · [[P2 - Direito Previdenciário#Empresa e empregador doméstico: mapa de cobrança (Q18, Q23 e Q24 FGV 2023 + 102 questões do PDF 5)]] (o mapa da Nota 05)
 
 ## Empresa e empregador doméstico
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`parcial`): [[05 - Empresa, Empregador Doméstico e Financiamento da Seguridade Social (GILRAT, FAP, CPRB, EBAS)]]
 
 ### Financiamento constitucional da Seguridade Social: proibições, contribuições residuais, imunidade EBAS, diferenciações, tempo mínimo e CBS (CF, art. 195)
@@ -2040,7 +2040,7 @@ cssclasses:
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q18]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q24]] · [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]] (o mapa da Nota 07, com a Q22)
 
 ## Salário de contribuição
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado`): [[06 - Salário de Contribuição (Parcelas Integrantes, Não Integrantes e Limites)]]
 
 ### Salário de contribuição: conceito, diferença para a remuneração e base de cada segurado (Lei 8.212/1991, art. 28, I a IV e § 10; RPS, art. 214, I a VI)
@@ -2540,7 +2540,7 @@ cssclasses:
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · os pares lei × jurisprudência em [[P2 - Direito Previdenciário#Parcelas que não integram (IV): ministro religioso, estabilidade convertida, primeiros 15 dias de afastamento, aviso prévio indenizado, intervalo suprimido e pagamento em desacordo com a lei (Lei 8.212/1991, art. 22, § 13; RPS, art. 214, §§ 9º e 10; Lei 8.213/1991, art. 60, § 3º; CLT, art. 71, § 4º)]] · o mapa da Nota 05 em [[P2 - Direito Previdenciário#Empresa e empregador doméstico: mapa de cobrança (Q18, Q23 e Q24 FGV 2023 + 102 questões do PDF 5)]].
 
 ## Arrecadação e recolhimento das contribuições
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado`): [[07 - Arrecadação, Recolhimento, Retenção de 11% e Responsabilidade Solidária]]
 
 ### Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)

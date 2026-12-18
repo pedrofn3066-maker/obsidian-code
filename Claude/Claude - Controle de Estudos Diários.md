@@ -17,6 +17,16 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 18/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** arrendamento mercantil está no rol; ações próprias, não (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** alíquota do ICMS-combustíveis é por convênio CONFAZ (lote CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Finanças Públicas|P2 - Finanças Públicas]]
+>   * **Assunto:** spillover pede transferência condicionada, não livre (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+
 > [!calendar]- 📅 17/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
 >   * **Assunto:** nova industrialização reabre o IPI na segunda locação (lote R1 da /revisao S1).

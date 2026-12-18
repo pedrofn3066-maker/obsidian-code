@@ -6,9 +6,9 @@ bloco: "Legislação Tributária Federal"
 assuntos:
   - "IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)"
 slot:
-total: 1
-acertos: 1
-tempo_min: 3
+total: 2
+acertos: 2
+tempo_min: 12
 erro_tipo:
 banca: FGV
 origem: aula

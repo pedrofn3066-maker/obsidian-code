@@ -26,7 +26,7 @@ cssclasses:
 ---
 
 ## Interpretação de texto
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado` — 121/121 p. absorvidas): [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]]
 
 ### Cognatos verdadeiros, falsos cognatos (false friends) e vocabulário fiscal-econômico de base
@@ -704,7 +704,7 @@ cssclasses:
 - **Pontes:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]] · [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]].
 
 ## Adjetivos, advérbios e afixos
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado` — 122/122 p. absorvidas): [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]]
 
 ### Adjetivos: posição, substantivação (the + adjetivo), formação (-ing × -ed, sufixos) e léxico FGV
@@ -942,7 +942,7 @@ cssclasses:
 - **Pontes:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q12]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q13]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]] · [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]].
 
 ## Verbos frasais e conjunções
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Fichas RFB/FGV: [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] (`fichado` — 136/136 p. absorvidas) · [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] (`fichado` — `3.1` Conjunções absorvida)
 
 ### Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão
@@ -1697,7 +1697,7 @@ cssclasses:
 - **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]] (`should`, `must`, `might`) · [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] (as 6 de referência) · [[P1 - Língua Inglesa#Interpretação de textos (FGV): mapa de cobrança (39 questões do PDF 1 — 33 FGV)]] · [[P1 - Língua Inglesa#Voz ativa e voz passiva: to be + particípio, agente, quadro por tempo verbal e identificação em texto (FGV)]].
 
 ## Expressões idiomáticas
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado` — PDF 7 inteiro absorvido: teoria, glossário, bateria FGV e resumo): [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]]
 
 ### Expressões idiomáticas (idioms): conceito e quadro de 53 expressões de prova (bite the dust, across the board, off the hook)

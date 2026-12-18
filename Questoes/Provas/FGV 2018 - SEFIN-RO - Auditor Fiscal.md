@@ -18,8 +18,8 @@
 > > Questão de 2018 (CPC 00 R1) — hoje, no CPC 00 (R2), essência sobre a forma consta explicitamente.
 >
 > > [!info] 🔗 Na matéria
-> > — só prova resolvida (alerta normativo pós-2018 / análise de demonstrações)
-> > **Fonte:** cofre / resolução própria
+> > [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — vizinho · norma alterada: o CPC 00 (R2), de 2019, trouxe de volta a essência sobre a forma; sem marca
+> > **Fonte:** resolução própria
 
 ### Q52
 
@@ -271,8 +271,8 @@
 > > Questão anterior ao CPC 06 (R2) de 2019.
 >
 > > [!info] 🔗 Na matéria
-> > — só prova resolvida (alerta normativo pós-2018 / análise de demonstrações)
-> > **Fonte:** cofre / resolução própria
+> > [[P2 - Contabilidade Avançada e de Custos#- Arrendamento (CPC 06);]] — vizinho · norma alterada: o CPC 06 (R2), de 2019, tem modelo único de direito de uso; sem marca
+> > **Fonte:** resolução própria
 
 ### Q63
 
@@ -294,8 +294,8 @@
 > > Calcular 70% sobre o PL (400k) em vez do Ativo Total (650k).
 >
 > > [!info] 🔗 Na matéria
-> > — só prova resolvida (alerta normativo pós-2018 / análise de demonstrações)
-> > **Fonte:** cofre / resolução própria
+> > [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Contabilidade Geral.md:396` · resolução própria
 
 ### Q64
 
@@ -317,8 +317,8 @@
 > > Esquecer de dobrar o CMV para obter a Receita de Vendas antes de aplicar o PMR.
 >
 > > [!info] 🔗 Na matéria
-> > — só prova resolvida (alerta normativo pós-2018 / análise de demonstrações)
-> > **Fonte:** cofre / resolução própria
+> > [[P1 - Contabilidade Geral#Índices de Atividade (Prazos Médios / Rotatividade)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Contabilidade Geral.md:442` · resolução própria
 
 ### Q65
 
@@ -708,8 +708,8 @@
 > > Atenção máxima: questão de 2018 com regra de prescrição **revogada** pela Lei 14.230/2021 (5 → 8 anos).
 >
 > > [!info] 🔗 Na matéria
-> > — só prova resolvida (alerta normativo pós-2018 / análise de demonstrações)
-> > **Fonte:** cofre / resolução própria
+> > [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] — vizinho · norma alterada: a Lei 14.230/2021 mudou a prescrição do art. 23; sem marca
+> > **Fonte:** resolução própria
 
 ### Q82
 

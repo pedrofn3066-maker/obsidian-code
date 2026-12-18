@@ -538,8 +538,9 @@ Incidência baixa em todos, segundo o próprio PDF *(Estratégia RFB · Principa
 > - FGV, BANESTES 2018 → SYNONYM no Oracle estabelece um nome alternativo para tabela ou view (gab. A) (p. 83).
 > - FGV, PGE-RO 2015 → SYNONYM é usualmente aplicado a tabelas (gab. C) (p. 87).
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q52 (gab. E · oficial, definitivo)
-> **Como cobrou:** Manhã) — Bancos NoSQL — Cassandra, Neo4j e MongoDB — Troca clássica: inverter Cassandra (família de colunas) com Neo4j (grafos).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q52 (gab. E · oficial, definitivo)
+> **Trecho usado:** "Cassandra | NoSQL de família de colunas, distribuído | keyspace (contêiner externo, define a replicação) → column family (tabela) → partition (menor unidade, num só…"
+> **Como cobrou:** Bancos NoSQL — Cassandra, Neo4j e MongoDB — Troca clássica: inverter Cassandra (família de colunas) com Neo4j (grafos); a certa é "(E) F – F – V."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q52]]
 
 ## - Catálogo e Dicionário de Dados
@@ -565,7 +566,7 @@ O **catálogo de dados** (ou **dicionário de dados**) é a estrutura do SGBD qu
 # Bloco B:
 
 ## - Conceitos e Fundamentos de Modelo Relacional;
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 - A principal diferença entre as restrições **PRIMARY KEY** e **UNIQUE** está no tratamento de valores NULL. Ambas impõem unicidade aos valores armazenados, impedindo a ocorrência de duplicidades. Entretanto, <mark class="prova" style="background:rgba(0,170,170,0.28)">a chave primária também exige que todos os seus atributos sejam obrigatoriamente preenchidos, ou seja, não admite valores NULL</mark>.
 
@@ -1266,7 +1267,7 @@ Armazenamento em nuvem é **armazenamento virtualizado**, um *backup online*: gu
 # Bloco D:
 
 ## - Big Data
-- [x] status [dom:: 4] [peso:: 3] [prova:: 4] ✅ 2026-09-21
+- [x] status [dom:: 4] [peso:: 3] [prova:: 3] ✅ 2026-09-21
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">Conjunto de dados que supera a capacidade de processamento dos sistemas convencionais</mark>, com alta variedade (estruturados e não estruturados) e que exige escalabilidade horizontal.
 
@@ -1534,12 +1535,13 @@ Segundo o **DAMA-DMBOK**, os 3 Vs a mais são <mark>veracidade, volatilidade e v
 > - **FGV, SEFAZ-RS 2025 → quem define padrões, frameworks e protocolos e dimensiona CPU, storage e licenças é o arquiteto de soluções (gab. B) (p. 70).**
 > - FGV, CNU 2025 → usar padrões já identificados para planejar postagens futuras e sugerir ações = análise prescritiva (gab. A) (p. 69).
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q50 (gab. B · oficial, definitivo)
-> **Como cobrou:** Manhã) — Big Data — papel do Arquiteto de Soluções — Trocar arquiteto de soluções por minerador de dados ou analista de negócios.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q50 (gab. B · oficial, definitivo)
+> **Trecho usado:** "Arquiteto de soluções | define infraestrutura, padrões e frameworks do projeto |"
+> **Como cobrou:** Big Data — papel do Arquiteto de Soluções — Trocar arquiteto de soluções por minerador de dados ou analista de negócios; a certa é "(B) arquiteto de soluções."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q50]]
 
 ### Serviços de Big Data na nuvem
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 Os provedores de nuvem oferecem serviços gerenciados para cada etapa do Big Data *(Estratégia RFB · Plataformas de nuvem para Big Data, p. 39–41)*:
 
@@ -1568,7 +1570,7 @@ O Google Cloud não tem seção no PDF; os serviços dele aparecem só na quest�
 > **Lastro:** Estratégia RFB · Plataformas de nuvem para Big Data, p. 39–41 e 48 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q74]]
 
 ## - Business Intelligence e Analytics
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">Conjunto de ferramentas, processos e aplicações que, a partir de um repositório de dados, extrai e apresenta informações úteis para suporte à análise e à tomada de decisão em ambientes organizacionais.</mark>
 
@@ -2372,7 +2374,7 @@ A **paginação de sombra** é uma técnica utilizada em sistemas de banco de 
 
 
 ## modelagem de um banco de dados
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3]
 
 1. <mark class="prova" style="background:rgba(0,170,170,0.28)">**Levantamento de requisitos:**</mark> Essa etapa é fundamental para compreender as necessidades e expectativas dos usuários e stakeholders em relação ao sistema de banco de dados que será desenvolvido. Durante essa fase, são coletadas informações essenciais que guiarão o restante do projeto.
     
@@ -2488,7 +2490,7 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 
 
 ## NoSQL
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
 |Tipo de banco NoSQL|Estrutura|Melhor uso|
 |---|---|---|
@@ -2580,7 +2582,7 @@ Isso significa que não oferecem consultas complexas. Essas consultas simples n�
 > - FGV, São José dos Campos 2024 → só a III certa (consistência forte × fraca); erradas: "estruturas tabulares" e "relacional" como tipo de NoSQL (gab. D) (p. 79).
 
 ### ACID × BASE e teorema CAP
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 | ACID (relacional) | BASE (NoSQL) |
 | --- | --- |
@@ -2879,7 +2881,7 @@ Linguagem especializada em **estatística** e gráficos (criada em 1993 para iss
 > - [[P2 - Fluência de Dados BD#Python]]: a outra linguagem cobrada; em Python a atribuição é só `=` e o índice começa em 0.
 
 ### Vetores, c() e indexação
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos faz o R <mark>converter tudo para o tipo mais inclusivo</mark> (por exemplo, caractere) *(Estratégia RFB · Linguagem R, p. 27)*.
 

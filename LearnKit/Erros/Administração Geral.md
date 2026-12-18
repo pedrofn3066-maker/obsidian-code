@@ -34,12 +34,3 @@ O | (B) I e II, apenas. |
 O | (C) II e III, apenas. |
 O | (E) I, II e III. |
 I | Você marcou E; gabarito D. Causa: chute. A II está invertida. A norma diz como agir em cada procedimento; por isso, é o nível mais restrito e detalhado. O amplo e genérico fica no topo, com os objetivos da organização. **(E)** aceita a II. Fonte: `MATERIAS/P1 - Administração Geral.md:834`. [[P1 - Administração Geral#- Processo de planejamento]] |
-
-T | 17/12 16:57 · reunir dados é monitor; criar contatos é elemento de ligação |
-MCQ | Bruno, gerente de uma agência, passou a manhã reunindo dados sobre mudanças no setor, em publicações e conversas com colegas. À tarde, repassou aos seus subordinados o que era relevante para o trabalho deles. Os papéis exercidos foram, respectivamente: |
-A | (D) monitor e disseminador. |
-O | (A) elemento de ligação e porta-voz. |
-O | (B) monitor e porta-voz. |
-O | (C) disseminador e líder. |
-O | (E) elemento de ligação e disseminador. |
-I | Você marcou E; gabarito D. Causa: não sabia. O que Bruno buscou de manhã foi informação: ele reuniu dados. Isso é monitor. As conversas foram só o meio, como as publicações. **(E)** seria certa se o objetivo fosse criar ou manter contatos. A segunda parte, disseminador, estava correta. Fonte: `MATERIAS/P1 - Administração Geral.md:97`. [[P1 - Administração Geral#- Administrador e Administração]] |

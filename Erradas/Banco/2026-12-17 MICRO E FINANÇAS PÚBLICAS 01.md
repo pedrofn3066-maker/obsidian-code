@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "P4"
 situacao: ainda errando
-volta_em: 2026-12-18
-erros_heading: 3
+volta_em: 2026-12-19
+erros_heading: 4
 ---
 # benefício que vaza para o vizinho pede transferência condicionada
 

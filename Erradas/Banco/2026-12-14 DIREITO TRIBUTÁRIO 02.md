@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P3"
 situacao: ainda errando
-volta_em: 2026-12-18
-erros_heading: 6
+volta_em: 2026-12-19
+erros_heading: 7
 ---
 # aquisição de ações próprias por companhia aberta não é operação financeira do art. 5º; arrendamento mercantil é
 

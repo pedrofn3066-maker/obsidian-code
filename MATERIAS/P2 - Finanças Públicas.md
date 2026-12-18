@@ -560,8 +560,9 @@ A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a m
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: DLSP, ajustes patrimoniais (inclusive o cambial) e a equação Δb = b·(r − g) − s.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q48 (gab. B · oficial, definitivo)
-> **Como cobrou:** Manhã) — Dívida pública e sustentabilidade fiscal — relação Dívida/PIB — Confundir déficit orçamentário (fluxo) com dívida pública (estoque).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q48 (gab. B · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Dívida pública e sustentabilidade fiscal — relação Dívida/PIB — Confundir déficit orçamentário (fluxo) com dívida pública (estoque); a certa é "(B) a relação dívida/PIB é o indicador mais relevante para medir a sustentabilidade da dívida pública, pois compara o valor da dívida com a capacidade do país de gerar receita."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q48]]
 
 ### Classificações da dívida e limites legais do endividamento

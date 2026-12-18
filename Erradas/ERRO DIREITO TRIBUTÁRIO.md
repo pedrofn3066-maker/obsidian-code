@@ -66,6 +66,60 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/12
+
+> [!calendar]- 📅 18/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 18/12 10:54 · Direito Tributário · Treino de LC 105/2001 pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — arrendamento mercantil está no rol; ações próprias, não
+> > Segundo a Lei Complementar nº 105/2001, que dispõe sobre o sigilo das operações de instituições financeiras, assinale a opção que não é considerada operação financeira. (FGV 2022 · SEFAZ-AM · AFTE · Q44, alternativas em outra ordem)
+> >
+> > (A) As transferências de moeda e outros valores para o exterior.
+> > (B) <mark style="background:#affad1">A aquisição, por sociedade aberta, de suas próprias ações.</mark>
+> > (C) Os descontos de duplicatas, notas promissórias e outros títulos de crédito.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">As operações de arrendamento mercantil.</mark>
+> > (E) As aquisições e vendas de títulos de renda fixa ou variável.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O rol de ==operações financeiras== do informe à RFB é amplo e inclui o ==arrendamento mercantil== (leasing) de forma expressa, mesmo ele lembrando um aluguel ou serviço: a lei o trata como operação financeira. O que fica fora é a <span class="g-cond">aquisição de ações próprias</span> pela companhia aberta, que é operação societária, não operação com instituição financeira. Reincidência: ontem você errou o mesmo rol.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > leasing parece serviço ou aluguel, mas está no inciso XIV do rol; reincidente de 17/12
+> >
+> > > [!quote]- 📜 Texto literal — LC 105/2001, art. 5º, § 1º, XIV
+> > > XIV - operações de arrendamento mercantil;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:4311 e 4344 (LC 105/2001, art. 5º, § 1º, XIV)
+>
+> > [!question]- 18/12 12:13 · Direito Tributário · Treino de legalidade e ICMS-combustíveis pela /caderno (estilo FGV, item ilustrativo, sem lastro de prova) — alíquota do ICMS-combustíveis é por convênio CONFAZ
+> > No ICMS monofásico sobre combustíveis, as alíquotas são definidas por
+> >
+> > (A) decreto do Governador de cada Estado.
+> > (B) lei ordinária estadual, sempre.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">resolução do Senado.</mark>
+> > (D) <mark style="background:#affad1">convênio do CONFAZ, nunca por decreto estadual.</mark>
+> > (E) lei complementar federal, com valor fixo.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No ICMS monofásico dos combustíveis, as alíquotas são definidas pelos ==Estados e DF reunidos no CONFAZ==, por <span class="g-comp">convênio</span>, e não por decreto de um Estado nem pelo Senado. A ==resolução do Senado== é o instrumento de outras alíquotas do ICMS (interestaduais e o teto ou piso das internas), por isso atrai na hora da dúvida.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alíquota do ICMS | Quem fixa |
+> > > | --- | --- |
+> > > | combustíveis monofásicos | convênio do CONFAZ |
+> > > | interestaduais | resolução do Senado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Senado fixa a interestadual; combustível monofásico é CONFAZ
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:1155 (CF, art. 155, § 4º, IV)
+
 ### 17/12
 
 > [!calendar]- 📅 17/12/2026 (12 dúvidas · clique para expandir)

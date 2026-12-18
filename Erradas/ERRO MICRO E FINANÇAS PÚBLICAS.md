@@ -20,6 +20,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/12
+
+> [!calendar]- 📅 18/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 18/12 10:54 · Finanças Públicas · Treino de federalismo fiscal pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — spillover pede transferência condicionada, não livre
+> > Uma rodovia construída pelo Município Alfa beneficia também os municípios vizinhos, que não arcam com nenhuma parte do custo. Segundo a teoria do federalismo fiscal, o instrumento indicado para corrigir esse problema é
+> >
+> > (A) <mark style="background:#affad1">a transferência condicionada (de contrapartida), que corrige a externalidade entre jurisdições.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a transferência livre (incondicional), que corrige os transbordamentos entre jurisdições.</mark>
+> > (C) a centralização da provisão, porque o teorema de Oates exige transbordamentos para que a descentralização seja vantajosa.
+> > (D) uma transferência livre como o FPM, que corrige o desequilíbrio horizontal criado pela rodovia.
+> > (E) nenhuma transferência, pois externalidade entre entes só se corrige com tributação própria do município vizinho.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Benefício que vaza para o vizinho é ==externalidade interjurisdicional== (spillover), e quem a corrige é a ==transferência condicionada== (de contrapartida), que paga para o ente produzir mais do que produziria sozinho. A transferência ==livre== corrige outra coisa: <span class="g-cond">desequilíbrios verticais e horizontais</span> de arrecadação (FPE, FPM). Reincidência: ontem você também trocou as duas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Transferência | Corrige |
+> > > | --- | --- |
+> > > | condicionada / de contrapartida | externalidade entre jurisdições (spillover) |
+> > > | livre / incondicional (FPE, FPM) | desequilíbrios verticais e horizontais |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > a banca põe 'transbordamento' ao lado de 'livre'; transbordamento = condicionada
+> >
+> > > [!tip] 💡 Macete
+> > > Condicionada = Contrapartida = Conserta o vizinho
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]]
+> > > **Fonte:** MATERIAS/P2 - Finanças Públicas.md:224-225
+
 ### 17/12
 
 > [!calendar]- 📅 17/12/2026 (5 dúvidas · clique para expandir)

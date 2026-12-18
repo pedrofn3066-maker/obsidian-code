@@ -199,12 +199,14 @@ Vale notar duas outras importantes relações:
 > - **Histograma (1):** **TCU 2021** (histograma de faixas de preço de refeições, gab. D, p. 76).
 > - **Outros Gráficos e Representações (4):** IBGE 2017 (crítica de dados / representação gráfica, gab. E, p. 110) · **CGE-MA 2013** (auditoria de ligações — tabela/gráfico de frequências, gab. D, p. 113) · CODEBA 2010 (gráfico de setores/pizza com 20 mulheres, gab. C, p. 115) · Senado 2008 (representação gráfica incompatível com variável contínua, gab. C, p. 119).
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q33 (gab. E · oficial, definitivo)
-> **Como cobrou:** Manhã) — Tabela de distribuição de frequências — frequência relativa acumulada — Calcular apenas a frequência relativa da classe 31–40 ($4/30 = 13,33\%$, alternativa A) em vez da acumulada.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q33 (gab. E · oficial, definitivo)
+> **Trecho usado:** "Histograma com classes de amplitudes diferentes *(p. 65–76)*: a área do retângulo representa a frequência (absoluta ou relativa) e a altura representa a densidade de…"
+> **Como cobrou:** Tabela de distribuição de frequências — frequência relativa acumulada — Calcular apenas a frequência relativa da classe 31–40 ($4/30 = 13,33\%$, alternativa A) em vez da acumulada; a certa é "(E) 90,00%."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q33]]
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q35 (gab. D · oficial, definitivo)
-> **Como cobrou:** Manhã) — Histograma e simetria unimodal — Trocar dados quantitativos contínuos (histograma) por dados qualitativos (gráfico de barras).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q35 (gab. D · oficial, definitivo)
+> **Trecho usado:** "Histograma com classes de amplitudes diferentes *(p. 65–76)*: a área do retângulo representa a frequência (absoluta ou relativa) e a altura representa a densidade de…"
+> **Como cobrou:** Histograma e simetria unimodal — Trocar dados quantitativos contínuos (histograma) por dados qualitativos (gráfico de barras); a certa é "(D) F – V – V."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q35]]
 
 ## Medidas de Posição
@@ -625,12 +627,14 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 > - **Desvio-Padrão (8):** PC-PI 2026 (30 notas com média $M$ e desvio-padrão $D$, gab. A = 0, p. 95) · AMAZUL 2026 (comparação de 4 turmas, I, II e III corretas, gab. E, p. 96) · Pref. SJC 2024 (V.A. com momentos: $\sigma = \sqrt{E(X^2) - [E(X)]^2}$, gab. A, p. 98) · **AFRFB 2023 (Q27)** (menor desvio-padrão entre 5 amostras sem conta: amostra 3, gab. C, p. 99) · BANESTES 2023 (4 grupos de 4 crianças: II e III, gab. D, p. 101) · TRT-13 PB 2022 (amostra de idades, $s = 4$, gab. C, p. 102) · Pref. Paulínia 2021 (10 notas, $\sigma \approx 1{,}1$, gab. C, p. 104) · IMBEL 2021 (desvio-padrão $\approx 2{,}6$, gab. C, p. 105).
 > - **Coeficiente de Variação (4):** PC-PI 2026 (álcool na gasolina: $s = 0{,}79$ e $CV = 2{,}7\%$, gab. E, p. 113) · TJ-MS 2024 (amostra de pesos: média coincide com mediana, gab. C, p. 114) · TJ-AP 2024 (salários com $\sigma = 1$ mil + aumento linear de $2{,}5$ mil $\rightarrow$ CV anterior = $25\%$, gab. E, p. 116) · PC-AM 2021 ($\bar{x}=5$, $s^2=25$ $\rightarrow$ $CV = 1$, gab. A, p. 117).
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q34 (gab. E · oficial, definitivo)
-> **Como cobrou:** Manhã) — Medidas de posição, dispersão e correlação de Pearson — Achar que correlação de Pearson igual a zero significa independência ou ausência de *qualquer* relação.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q34 (gab. E · oficial, definitivo)
+> **Trecho usado:** "Essas duas regras valem só para as medidas absolutas. O coeficiente de variação (relativa) faz o oposto: soma/subtração de constante altera o CV (muda a…"
+> **Como cobrou:** Medidas de posição, dispersão e correlação de Pearson — Achar que correlação de Pearson igual a zero significa independência ou ausência de *qualquer* relação; a certa é "(E) F – F – F."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q34]]
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q11 (gab. B · oficial, definitivo)
-> **Como cobrou:** Outliers (regra de Tukey) e média aritmética — Errar o cálculo de $Q_1/Q_3$ em rol de 12 elementos ou descartar também o 7.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q11 (gab. B · oficial, definitivo)
+> **Trecho usado:** "3. $\sum |x_i - a|$ (soma dos módulos dos desvios) é mínima quando $a = \text{Mediana}$; se $n$ é par, o mínimo é atingido em…"
+> **Como cobrou:** Outliers (regra de Tukey) e média aritmética — Errar o cálculo de $Q_1/Q_3$ em rol de 12 elementos ou descartar também o 7; a certa é "(B) 12,0."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q11]]
 
 
@@ -785,7 +789,7 @@ Medida **não paramétrica** de associação entre duas variáveis baseada nos *
 > Se o enunciado trouxer **ranking de auditores/contribuintes**, escala **ordinal** (baixo/médio/alto), presença de ***outliers* fortes** ou uma curva sempre crescente (ex.: exponencial) sem linearidade, a resposta da banca é **Spearman** (e não Pearson). Na prática, $r_s$ nada mais é do que o próprio Pearson aplicado aos postos.
 
 ### Regressão Linear Simples
-- [ ] status [dom:: 2] [peso:: 14.0] [prova:: 5]
+- [ ] status [dom:: 2] [peso:: 14.0] [prova:: 4]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q32 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -838,8 +842,9 @@ $$b = \frac{\sum X_i Y_i}{\sum X_i^2}$$
 
 $$\hat{\sigma}^2_{\text{EMV}} = \frac{\sum (Y_i - \hat{Y}_i)^2}{n} = \frac{SQR}{n} \quad (\text{viesado, ao contrário do } \frac{SQR}{n-2} \text{ do MQO})$$
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q36 (gab. A · oficial, definitivo)
-> **Como cobrou:** Manhã) — Regressão Linear Simples — mínimos quadrados — Errar o denominador $n\sum x^2 - (\sum x)^2$ ou esquecer de calcular o intercepto $a = \bar{y} - b\bar{x}$.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q36 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Coeficiente de determinação (R²) — mede quanto da variação de Y o modelo explica, de 0 a 1 (ou 0% a 100%): R² = SQM/SQT,…"
+> **Como cobrou:** Regressão Linear Simples — mínimos quadrados — Errar o denominador $n\sum x^2 - (\sum x)^2$ ou esquecer de calcular o intercepto $a = \bar{y} - b\bar{x}$; a certa é "(A) y = 45 + 2,5x."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q36]]
 
 #### Tabela ANOVA da Regressão e R² Ajustado
@@ -1625,8 +1630,9 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 > **A armadilha:** Incluir o extremo em P(X > 2) (Q33: marcar 30% somando X=2 em vez de 20% só com X=3) ou errar o espaço amostral de '> 3' no dado (Q26).
 > **Como resolver:** Em variável discreta, cheque se o sinal é estrito (`>`) ou inclusivo (`≥`); em jogo honesto, iguale ganho esperado a perda esperada (E(X)=0).
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q14 (gab. B · oficial, definitivo)
-> **Como cobrou:** Distribuição Binomial — variância máxima — Não lembrar que o máximo de $p(1-p)$ ocorre sempre em $p = 1/2$ ($0,25$).
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q14 (gab. B · oficial, definitivo)
+> **Trecho usado:** "Distribuição Binomial Negativa (ou de Pascal) *(PDF 10, p. 118–124)*: modela o número total de ensaios $X$ até obter o $k$-ésimo sucesso (generaliza a Geométrica,…"
+> **Como cobrou:** Distribuição Binomial — variância máxima — Não lembrar que o máximo de $p(1-p)$ ocorre sempre em $p = 1/2$ ($0,25$); a certa é "(B) 10."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q14]]
 
 # Distribuições Contínuas
@@ -1755,8 +1761,9 @@ $$P(|X - \mu| \ge \delta) \le \frac{\sigma^2}{\delta^2} \qquad \text{ou, tomando
 
 $$P(X - \mu \ge \delta) \le \frac{\sigma^2}{\sigma^2 + \delta^2}$$
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q17 (gab. D · oficial, definitivo)
-> **Como cobrou:** Distribuição Normal — simetria em torno da média — Esquecer de dividir 19,8% por 2 antes de subtrair de 39,4%.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q17 (gab. D · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Distribuição Normal — simetria em torno da média — Esquecer de dividir 19,8% por 2 antes de subtrair de 39,4%; a certa é "(D) 29,5%."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q17]]
 
 ## Distribuições Conjuntas, Condicionais, FGM e Transformações

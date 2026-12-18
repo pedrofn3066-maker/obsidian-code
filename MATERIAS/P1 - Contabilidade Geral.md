@@ -218,7 +218,7 @@ ORA que a banca cita (todos vão para o PL, em Ajustes de Avaliação Patrimonia
 
 
 ## Ativo, passivo e patrimônio líquido
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2]
 
 Nível P1: definição e classificação dos três elementos; circulante × não circulante pelo ciclo operacional.
 
@@ -398,6 +398,16 @@ Medem de onde vem o capital (próprio × terceiros) e o perfil da dívida.
 | Imobilização do Patrimônio Líquido (IPL) | (Investimentos + Imobilizado + Intangível) / PL | quanto do capital próprio está aplicado no ativo permanente — quanto menor, melhor (sobra PL para financiar o giro) |
 | Imobilização de Recursos Não Correntes (IRNC) | (Investimentos + Imobilizado + Intangível) / (PL + PNC) | idem, mas contra todo o capital de longo prazo (próprio + terceiros) — quanto menor, melhor |
 
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q63 (gab. C · oficial, definitivo)
+> **Trecho usado:** "Endividamento Geral (EG) | (PC + PNC) / Ativo Total | quanto do ativo é financiado por terceiros; complemento do capital próprio (EG + PL/AT…"
+> **Como cobrou:** cálculo — teto do passivo = 70% do ativo total; limite = 455.000 − 250.000; a certa é "(C) R$ 205.000."
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q63]]
+
+> [!tip]- Lupa de prova: Índices de Endividamento (Estrutura de Capital)
+> **O padrão:** limite de empréstimo por um teto de endividamento geral (FGV 2018 SEFIN-RO Q63).
+> **A armadilha:** aplicar o percentual sobre o PL em vez do ativo total (pegadinha da própria questão).
+> **Como resolver:** EG = (PC + PNC) / Ativo Total (tabela acima): teto do passivo = 70% × 650.000 = 455.000; limite = 455.000 − 250.000 = 205.000 (gab. C).
+
 - O endividamento geral está ligado à <mark style="background:rgba(255,0,0,0.25)">solvência de longo prazo</mark> (capacidade de saldar as dívidas de longo prazo) e à **alavancagem financeira**: quanto maior o índice, maior a alavancagem (PDF 37 do Estratégia RFB, p. 47, comentário de questão FGV do MPC-PA).
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q63 (gab. C · preliminar)
@@ -431,6 +441,11 @@ Medem, em **dias**, cada etapa do ciclo operacional. Convenção usual: ano come
 | PMRE (Prazo Médio de Rotação de Estoques) | Estoque médio × 360 / CMV | dias até o estoque virar venda |
 | PMRV (Prazo Médio de Recebimento de Vendas) | Contas a Receber × 360 / Vendas | dias até receber do cliente |
 | PMPC (Prazo Médio de Pagamento de Compras) | Fornecedores × 360 / Compras (ou CMV) | dias que a empresa leva para pagar o fornecedor |
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q64 (gab. C · oficial, definitivo)
+> **Trecho usado:** "PMRV (Prazo Médio de Recebimento de Vendas) | Contas a Receber × 360 / Vendas | dias até receber do cliente |"
+> **Como cobrou:** cálculo — PME → CMV → vendas → clientes médios; a certa é "(C) R$ 15.000."
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q64]]
 
 PMRE e PMRV: quanto menor, melhor (gira mais rápido). PMPC: quanto maior, melhor (a empresa se financia com o fornecedor) — mas exagerar aqui pode sinalizar dificuldade de pagar em dia, não só eficiência.
 

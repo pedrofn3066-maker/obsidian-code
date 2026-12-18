@@ -376,3 +376,21 @@ O | (B) inconstitucional, pois a segurança pública se custeia por impostos. |
 O | (C) inconstitucional, pois a matéria é privativa da União. |
 O | (D) constitucional, podendo cobrir também o policiamento ostensivo. |
 I | Você marcou C; gabarito E. Causa: não sabia. Alvará e atestado são atos de poder de polícia voltados a um estabelecimento ou pessoa: há aproveitamento individual, e o Estado que exerce a fiscalização pode cobrar a taxa. Difere da Q6: ali era o policiamento do evento, que é de todos. **(C)** confunde legislar sobre armas (União) com fiscalizar e cobrar pela fiscalização. A D erra porque policiamento ostensivo não entra em taxa. Fonte: `MATERIAS/P2 - Direito Tributário.md:856` e `MATERIAS/P2 - Direito Tributário.md:511` · caderno 984771920, Q6. [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]] |
+
+T | 18/12 10:54 · arrendamento mercantil está no rol; ações próprias, não |
+MCQ | Segundo a Lei Complementar nº 105/2001, que dispõe sobre o sigilo das operações de instituições financeiras, assinale a opção que não é considerada operação financeira. (FGV 2022 · SEFAZ-AM · AFTE · Q44, alternativas em outra ordem) |
+A | (B) A aquisição, por sociedade aberta, de suas próprias ações. |
+O | (A) As transferências de moeda e outros valores para o exterior. |
+O | (C) Os descontos de duplicatas, notas promissórias e outros títulos de crédito. |
+O | (D) As operações de arrendamento mercantil. |
+O | (E) As aquisições e vendas de títulos de renda fixa ou variável. |
+I | Você marcou D; gabarito B. O rol de operações financeiras do informe à RFB é amplo e inclui o arrendamento mercantil (leasing) de forma expressa, mesmo ele lembrando um aluguel ou serviço: a lei o trata como operação financeira. O que fica fora é a aquisição de ações próprias pela companhia aberta, que é operação societária, não operação com instituição financeira. Reincidência: ontem você errou o mesmo rol. Fonte: MATERIAS/P2 - Direito Tributário.md:4311 e 4344 (LC 105/2001, art. 5º, § 1º, XIV). [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] |
+
+T | 18/12 12:13 · alíquota do ICMS-combustíveis é por convênio CONFAZ |
+MCQ | No ICMS monofásico sobre combustíveis, as alíquotas são definidas por |
+A | (D) convênio do CONFAZ, nunca por decreto estadual. |
+O | (A) decreto do Governador de cada Estado. |
+O | (B) lei ordinária estadual, sempre. |
+O | (C) resolução do Senado. |
+O | (E) lei complementar federal, com valor fixo. |
+I | Você marcou C; gabarito D. Causa: não sabia. No ICMS monofásico dos combustíveis, as alíquotas são definidas pelos Estados e DF reunidos no CONFAZ, por convênio, e não por decreto de um Estado nem pelo Senado. A resolução do Senado é o instrumento de outras alíquotas do ICMS (interestaduais e o teto ou piso das internas), por isso atrai na hora da dúvida. Fonte: MATERIAS/P2 - Direito Tributário.md:1155 (CF, art. 155, § 4º, IV). [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]] |

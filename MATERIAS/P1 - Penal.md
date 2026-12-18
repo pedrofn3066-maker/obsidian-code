@@ -66,7 +66,7 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 > **Lastro:** PDF p. 12 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q47]]
 
 #### Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)
-- [ ] status [dom:: 4] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 4] [peso:: 2] [prova:: 1]
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q59 (gab. A · oficial)
 > **Trecho usado:** "#### Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)"
@@ -743,7 +743,7 @@ A regra é punir a tentativa (art. 14, parágrafo único). Algumas espécies, po
 > - [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]: a nota marca figuras de consumação formal que admitem tentativa.
 
 ### 3 - CRIME IMPOSSÍVEL
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 2]
 
 O art. 17 afasta a punição da tentativa em dois casos, que se alternam: <mark style="background:#fff88f">ineficácia absoluta do meio</mark> ou <mark style="background:#fff88f">absoluta impropriedade do objeto</mark>. Em qualquer deles, é impossível consumar-se o crime, e a lei diz que **não se pune a tentativa**. A doutrina chama a figura de tentativa inidônea ou quase-crime.
 
@@ -1214,7 +1214,7 @@ Quando a consciência falta, há **erro de proibição**: inevitável, isenta de
 > - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q24]]: a alternativa C usa o erro de proibição inevitável como distrator.
 
 #### Exigibilidade de conduta diversa
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
 
 Exigibilidade de conduta diversa é a possibilidade de exigir do agente, nas circunstâncias, que agisse de outro modo (doutrina, sem lastro em lei). Quando falta, há **inexigibilidade**, que exclui a culpabilidade. O Código trata dela no art. 22, abaixo.
 
@@ -1502,7 +1502,7 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 > Parágrafo único - Quem recebe ou utiliza como dinheiro qualquer dos documentos referidos neste artigo incorre na pena de detenção, de quinze dias a três meses, ou multa.
 
 ### Títulos e papéis públicos (arts. 293 a 295 do CP)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 - **Art. 293, caput (falsificação de papéis públicos):** falsificar, **fabricando-os ou alterando-os**, um de seis objetos, listados no quadro abaixo. A pena é de reclusão de 2 a 8 anos e multa. Pela doutrina, é crime comum, doloso e formal; a falsificação grosseira, sem aptidão para enganar, cai no art. 17 (ver [[#3 - CRIME IMPOSSÍVEL]]) (doutrina, sem lastro em lei).
 - **Art. 293, § 1º:** incorre na mesma pena quem **I** usa, guarda, possui ou detém qualquer dos papéis falsificados; **II** importa, exporta, adquire, vende, troca, cede, empresta, guarda, fornece ou restitui à circulação **selo falsificado** destinado a controle tributário; **III** no exercício de atividade comercial ou industrial, importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou utiliza em proveito próprio ou alheio produto ou mercadoria (a) em que tenha sido aplicado selo de controle tributário falsificado ou (b) **sem selo oficial**, nos casos em que a legislação tributária determina a obrigatoriedade de aplicá-lo. O inciso III exige atividade comercial ou industrial, e por isso a doutrina o vê como crime próprio; a alínea "b" depende de norma tributária que obrigue o selo (leitura do texto). O **§ 5º** equipara a atividade comercial qualquer forma de comércio irregular ou clandestino, inclusive em vias, praças, logradouros públicos e residências.
@@ -1600,7 +1600,7 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 > Art. 295 - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
 
 ### Falsidade documental (arts. 296 a 305 do CP)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 - **Art. 296 (selo ou sinal público):** falsificar, fabricando-os ou alterando-os, **I** selo público destinado a autenticar atos oficiais da União, de Estado ou de Município, ou **II** selo ou sinal atribuído por lei a entidade de direito público ou a autoridade, ou sinal público de tabelião. O § 1º incorre nas mesmas penas quem usa o selo falsificado, quem usa indevidamente o selo verdadeiro e quem altera, falsifica ou usa indevidamente marcas, logotipos, siglas ou símbolos identificadores de órgãos ou entidades da Administração Pública. O § 2º aumenta a pena de sexta parte se o agente é funcionário e se prevalece do cargo. Pelo texto, o inciso I lista União, Estado e Município; o Distrito Federal e o selo estrangeiro não aparecem, e a analogia *in malam partem* é vedada. Quem falsifica e depois usa responde só pelo caput (doutrina, sem lastro em lei).
 - **Art. 297 (documento público):** falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro (reclusão de 2 a 6 anos e multa). O § 1º aumenta a pena de sexta parte se o agente é funcionário e se prevalece do cargo. **Consumação:** formal, com a falsificação; admite tentativa (doutrina, sem lastro em lei).
@@ -1907,7 +1907,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > § 1º Os efeitos de que trata este artigo não são automáticos, devendo ser motivadamente declarados na sentença pelo juiz, mas independem de pedido expresso da acusação, observado o disposto no inciso III do § 2º deste artigo.
 
 ### Peculato (arts. 312 e 313 do CP)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
 - **Art. 312, caput (peculato-apropriação e peculato-desvio):** o funcionário público **apropria-se** (fica com o bem como seu) ou **desvia** (dá-lhe destino diverso) de dinheiro, valor ou qualquer outro bem móvel, público ou particular, **de que tem a posse em razão do cargo**, em proveito próprio ou alheio. O bem pode ser particular, desde que esteja sob a guarda do funcionário por causa da função.
 - **§ 1º (peculato-furto):** o funcionário que **não tem a posse** do bem, mas o **subtrai**, ou concorre para que seja subtraído, **valendo-se da facilidade** que a qualidade de funcionário lhe proporciona, incorre na mesma pena.
@@ -2123,7 +2123,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > **Como resolver:** art. 317: solicitar ou receber, ainda que fora da função, mas em razão dela; o ato de ofício só agrava a pena (§ 1º)
 
 ### Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 - **Art. 318 (facilitação de contrabando ou descaminho):** facilitar, **com infração de dever funcional**, a prática de contrabando ou descaminho. A doutrina entende que só pratica o funcionário que tem o dever de prevenir ou reprimir esses crimes, e vê na regra uma exceção à teoria monista: o funcionário responde por este artigo e o particular, pelo descaminho (art. 334) ou pelo contrabando (art. 334-A) (doutrina, sem lastro em lei). A remissão do texto é só ao "art. 334", mas o art. 334-A existe; é leitura do próprio texto que o tipo abrange as duas figuras.
 - **Art. 319 (prevaricação):** o funcionário **retarda ou deixa de praticar**, indevidamente, ato de ofício, ou o **pratica contra disposição expressa de lei**, <mark style="background:#fff88f">para satisfazer interesse ou sentimento pessoal</mark>. O fim específico está no tipo. Na forma omissiva, a doutrina não admite tentativa.
@@ -2342,7 +2342,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > Art. 359 - Exercer função, atividade, direito, autoridade ou múnus, de que foi suspenso ou privado por decisão judicial:
 
 ### Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
 - **Art. 332 (tráfico de influência):** solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, <mark style="background:#fff88f">a pretexto de influir</mark> em ato praticado por funcionário público no exercício da função. O parágrafo único aumenta a pena **da metade** <mark style="background:rgba(255,0,0,0.25)">se o agente alega ou insinua que a vantagem também se destina ao funcionário</mark>. Pela doutrina, <mark style="background:rgba(255,0,0,0.25)">o agente vende uma influência que não tem ou não pretende usar, e quem paga é vítima</mark>; é crime comum (qualquer pessoa pratica), tipo misto alternativo, com "obter" material e os demais verbos formais (doutrina, sem lastro em lei).
 - ⚠️ Se o alvo da suposta influência é juiz, jurado, órgão do Ministério Público, funcionário de justiça, perito, tradutor, intérprete ou testemunha, o crime é o do **art. 357** (exploração de prestígio). Se a influência é real e o agente de fato corrompe o servidor, a doutrina vê corrupção ativa (doutrina, sem lastro em lei).
@@ -2743,7 +2743,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > III - patrocinar, direta ou indiretamente, interesse privado perante a administração fazendária, valendo-se da qualidade de funcionário público. Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa.
 
 ### Concurso de pessoas (art. 11 da Lei 8.137 de 1990)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 - **Art. 11:** quem, de qualquer modo, inclusive por meio de pessoa jurídica, concorre para os crimes definidos na lei incide nas penas a estes cominadas, <mark style="background:#fff88f">na medida de sua culpabilidade</mark>.
 - **Parágrafo único:** quando a venda ao consumidor for efetuada por sistema de entrega ao consumo ou por intermédio de outro em que o preço ao consumidor é estabelecido ou sugerido pelo fabricante ou concedente, o ato por este praticado **não alcança o distribuidor ou revendedor**.
@@ -3114,7 +3114,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 
 
 ## - Crimes contra as Finanças Públicas (arts. 359-A a 359-H do CP)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
 - O Planalto anota o Capítulo IV do Título XI ("Dos crimes contra as finanças públicas") como incluído pela Lei 10.028/2000. Bem jurídico (moralidade e responsabilidade na gestão das finanças) e sujeito passivo (o ente lesado) são leitura da doutrina (doutrina, sem lastro em lei).
 - <mark style="background:#fff88f">Nenhum dos oito tipos prevê multa</mark>, e todos têm pena privativa de liberdade. O texto dá detenção só ao art. 359-B, ao art. 359-E e ao art. 359-F; os outros cinco são de reclusão. A pena mínima de todos fica em até 1 ano (6 meses nos arts. 359-B e 359-F, 3 meses no art. 359-E, 1 ano nos demais).

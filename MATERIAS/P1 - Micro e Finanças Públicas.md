@@ -225,8 +225,9 @@ Macete do PDF (p. 66): <mark>preço e quantidade na mesma direção = mudou a de
 > [!info]- Ponte
 > [[#Efeitos Renda e Substituição]] — inferior e Giffen pela decomposição em efeito renda e substituição. [[#Elasticidade Preço Cruzada]] — o sinal da cruzada mede substitutos e complementares. [[#Falhas de mercado e intervenção estatal]] — as FCC SEFAZ-SP Q87 e Q92 (controle de preço) apontam para lá. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q42]] — choques simultâneos em substitutos (café e chá). [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] — o peso morto do tributo é o mesmo triângulo.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q38 (gab. B · oficial, definitivo)
-> **Como cobrou:** Manhã) — Deslocamento simultâneo de oferta e demanda — Afirmar que o preço certamente cai ou certamente sobe quando ambas as curvas se deslocam para a direita.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q38 (gab. B · oficial, definitivo)
+> **Trecho usado:** "Macete do PDF (p. 66): preço e quantidade na mesma direção = mudou a demanda; em direções opostas = mudou a oferta. FCC/TCE-CE 2015: queda…"
+> **Como cobrou:** Deslocamento simultâneo de oferta e demanda — Afirmar que o preço certamente cai ou certamente sobe quando ambas as curvas se deslocam para a direita; a certa é "(B) O subsídio desloca a curva de demanda para a direita, enquanto a queda no preço das baterias desloca a curva de oferta para a direita, aumentando a quantidade de equilíbrio com efeito ambíguo sobre o preço."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q38]]
 
 ## - Elasticidades;
@@ -320,8 +321,9 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 > [!info]- Ponte
 > [[ERRO MICRO E FINANÇAS PÚBLICAS#📎 Anotações antigas (por banca)]] — erros FGV 1 (demanda linear "unitária") e 3 (peso no orçamento "mais inelástica"), que este heading responde. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q33]] — a mesma elasticidade-arco em prova. [[#- Estruturas de mercado;]] — o monopolista não opera no trecho inelástico da demanda (cap. 7).
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q37 (gab. B · oficial, definitivo)
-> **Como cobrou:** Manhã) — Elasticidade-preço da demanda, oferta e receita total — Errar o cálculo de $\Delta Q_s$ ou inverter o efeito do preço sobre a receita total na demanda inelástica.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q37 (gab. B · oficial, definitivo)
+> **Trecho usado:** "Matematicamente, a elasticidade da demanda é definida como a razão entre a variação percentual na quantidade e a variação percentual no preço. Essa equação nos…"
+> **Como cobrou:** Elasticidade-preço da demanda, oferta e receita total — Errar o cálculo de $\Delta Q_s$ ou inverter o efeito do preço sobre a receita total na demanda inelástica; a certa é "(B) I e III, apenas."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q37]]
 
 ### Elasticidade Renda da Demanda
@@ -398,8 +400,9 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 # - Bloco B:
 ## - Teoria do Consumidor;
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q39 (gab. C · oficial, definitivo)
-> **Como cobrou:** Manhã) — Restrição orçamentária e teoria do consumidor — Armadilha fina de microeconomia: em complementares perfeitos o efeito substituição é zero (só há efeito renda), por isso o item I foi rejeitado pela FGV.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q39 (gab. C · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Restrição orçamentária e teoria do consumidor — Armadilha fina de microeconomia: em complementares perfeitos o efeito substituição é zero (só há efeito renda), por isso o item I foi rejeitado pela FGV; a certa é "(C) III, apenas."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q39]]
 ### -Restrição Orçamentária
 - [ ] status [dom:: 2] [peso:: 2]
@@ -1193,8 +1196,9 @@ O 2º e o 3º graus são cobrados só conceitualmente (p. 33–34).
 > [!info]- Ponte
 > [[#Elasticidade Preço da Demanda]] — por que o trecho inelástico tem RMg negativa (receita total × elasticidade). [[#- Demanda e Oferta;]] — o peso morto é o mesmo triângulo do controle de preços. [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] — o monopólio natural como falha de mercado. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q34]] — lucro do monopolista no gráfico de curto prazo. [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q65]] — imposto sobre o lucro do monopolista (o PDF não trata desse imposto).
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q40 (gab. C · oficial, definitivo)
-> **Como cobrou:** Manhã) — Monopólio bilateral (monopólio × monopsônio) — Dizer que no monopólio o *preço* é igual ao equilíbrio $RMg = CMg$ (esse ponto define a *quantidade*; o preço é maior, lido na curva de demanda!).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q40 (gab. C · oficial, definitivo)
+> **Trecho usado:** "Monopsônio (p. 36–37). Um único comprador, que consegue comprar abaixo do preço que vigoraria com muitos compradores (CEBRASPE/ANAC, Certo). O comprador competitivo tem despesa marginal…"
+> **Como cobrou:** Monopólio bilateral (monopólio × monopsônio) — Dizer que no monopólio o *preço* é igual ao equilíbrio $RMg = CMg$ (esse ponto define a *quantidade*; o preço é maior, lido na curva de demanda!); a certa é "(C) II e III, apenas."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q40]]
 
 ### Concorrência monopolística e oligopólio
@@ -1313,8 +1317,9 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 > [!info]- Ponte
 > [[#Concorrência monopolística e oligopólio]] — Cournot é um equilíbrio de Nash, Stackelberg é um jogo sequencial (a líder joga primeiro) e o cartel é o jogo repetido do preço alto. [[#- Eficiência econômica;]] — a eficiência de Pareto que o dilema dos prisioneiros não alcança.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q42 (gab. A · oficial, definitivo)
-> **Como cobrou:** Manhã) — Teoria dos Jogos — Equilíbrio de Nash e Dilema dos Prisioneiros — Confundir o ótimo de Pareto cooperativo (10,10) com o Equilíbrio de Nash (5,5).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q42 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Jogos sequenciais (p. 21–22). Cada jogador joga na sua vez, vendo o lance anterior. Exemplo do PDF (notebook ou tablet): simultaneamente, os dois tenderiam ao…"
+> **Como cobrou:** Teoria dos Jogos — Equilíbrio de Nash e Dilema dos Prisioneiros — Confundir o ótimo de Pareto cooperativo (10,10) com o Equilíbrio de Nash (5,5); a certa é "(A) O EN ocorre quando ambas escolhem “Preço Baixo”; o resultado cooperativo é 10,10, mas não é alcançado no EN, porque cada empresa tem incentivo individual para trair o acordo."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q42]]
 
 ## - Eficiência econômica;
@@ -1435,8 +1440,9 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 
 ## - Falhas de Mercado.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q41 (gab. C · oficial, definitivo)
-> **Como cobrou:** Manhã) — Falhas de mercado — risco moral, seleção adversa e bens públicos — Trocar seleção adversa (pré-contratual) por risco moral (pós-contratual).
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q41 (gab. C · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Falhas de mercado — risco moral, seleção adversa e bens públicos — Trocar seleção adversa (pré-contratual) por risco moral (pós-contratual); a certa é "(C) F – V – V."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q41]]
 
 
