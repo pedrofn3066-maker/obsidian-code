@@ -2143,6 +2143,75 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 > - **Testes Não Paramétricos (1):** TJ-RR 2024 ($20$, gab. C, p. 190).
 
 
+## Poder do teste e função potência
+- [ ] status [dom:: 0] [peso:: 3]
+
+*(Item 2.3.6 do conteúdo programático provisório da RFB, 2026. Lastro: Estratégia, Estatística para Receita Federal, PDF 14 (Testes de Hipóteses), pp. 17–25, e questões FGV comentadas nas pp. 26–48; caderno [[Estratégia RFB - 14. Testes de Hipóteses]]. Gravado em 18/12/2026.)*
+
+**Definição:** <mark>poder do teste = 1 − β = P(rejeitar H0 | H0 falsa)</mark>, a decisão correta da célula "rejeitar H0 falsa" do quadro acima. O poder (e o β) **só se calcula com um valor verdadeiro do parâmetro**, diferente do de H0: a questão dá esse valor, ou ele é o da H1 quando a H1 é simples (ex.: H0: μ = 2 × H1: μ = 1,5) *(PDF 14, pp. 17–18 e 21)*.
+
+**O que aumenta o poder** *(PDF 14, pp. 22–23)*:
+
+| Se aumenta… | Poder | Por quê |
+| --- | --- | --- |
+| a **distância** entre o valor verdadeiro e o valor de H0 | <mark>aumenta</mark> | a distribuição verdadeira se afasta da região de não rejeição, e β encolhe |
+| o **tamanho da amostra n** | <mark>aumenta</mark> | o erro-padrão σ/√n cai e a região de não rejeição estreita |
+| o **nível de significância α** | <mark>aumenta</mark> | a região crítica cresce; com n fixo, mais α = menos β |
+
+⚠️ Com n fixo, **diminuir α aumenta β e reduz o poder**. Para baixar α e β ao mesmo tempo, só aumentando n.
+
+**Função potência π(θ):** o poder escrito em função do valor verdadeiro do parâmetro *(PDF 14, pp. 21–24)*.
+
+| Teste | Forma de π |
+| --- | --- |
+| Unilateral à esquerda (H1: μ < μ0) | estritamente **decrescente**: quanto menor o μ verdadeiro, maior o poder |
+| Unilateral à direita (H1: μ > μ0) | estritamente **crescente** |
+| Bilateral (H1: μ ≠ μ0) | <mark>não é monótona</mark>: decresce até μ0 e cresce depois (forma de "U") |
+
+O menor valor da curva fica no valor de H0 e é igual a <mark>α, também chamado **tamanho do teste**</mark>: ali H0 é verdadeira, e "rejeitar" deixa de ser poder e vira erro tipo I.
+
+> [!tip]- Lupa: como calcular o poder (e o β)
+> **A ideia:** dois gráficos. A região crítica se acha com a distribuição **de H0**; o poder se mede com a distribuição **verdadeira**.
+>
+> **O passo a passo:**
+> 1. Limite crítico com o valor de H0: $L = \mu_0 \pm z_\alpha \cdot \sigma/\sqrt{n}$ (ou a questão já dá o critério).
+> 2. Padronize esse mesmo limite com o valor **verdadeiro**: $z = (L - \mu_{verd}) / (\sigma/\sqrt{n})$.
+> 3. Poder = área da **região crítica** sob a distribuição verdadeira; β = o complemento (área da região de não rejeição).
+>
+> **Na prova (FGV, TJ-RR 2024):** $N(\mu, 25)$, $n = 100$, rejeita H0: μ ≤ 10 se $\bar{X} > 10{,}82$; poder quando μ = 11? Erro-padrão $= 5/10 = 0{,}5$; $z = (10{,}82 - 11)/0{,}5 = -0{,}36$; poder $= P(Z > -0{,}36) = P(Z < 0{,}36) \approx$ <mark>0,64</mark> *(PDF 14, p. 30)*.
+>
+> **Na prova (FGV, TRT-13 2022):** σ = 50, n = 400 (erro-padrão 2,5), rejeita se $\bar{X} > 105$ com H0: μ = 100: $\alpha = P(Z > 2) \approx 0{,}02$; se μ = 103, $\beta = P(\bar{X} \le 105) = P(Z \le 0{,}8) \approx 0{,}79$ *(PDF 14, pp. 31–32)*.
+>
+> **O erro clássico:** padronizar o limite com o μ de H0 no passo 2 (isso dá α, não o poder) ou devolver β quando a questão pede o poder.
+
+> [!info]- Teste mais poderoso, UMP e teste ótimo
+> - **Mais poderoso:** um teste é mais poderoso que outro quando seu poder é maior **para todo** valor verdadeiro do parâmetro. Ex.: no bilateral, a curva de n = 100 fica acima da de n = 25 em todos os pontos, e as duas valem 5% (α) no valor de H0 *(PDF 14, p. 24)*.
+> - **Uniformemente mais poderoso (UMP)** de tamanho α: (I) a probabilidade de rejeitar H0 verdadeira é **no máximo α** (sup π = α em H0); (II) seu poder é **maior ou igual** ao de qualquer outro teste de tamanho ≤ α, para todo valor da H1. Não é condição do UMP rejeitar **mais** que outro teste quando H0 é verdadeira (FGV, TRT-13 2022, gab. "I e II, apenas") *(PDF 14, pp. 24–25 e 32–33)*.
+> - **Teste ótimo:** minimiza $a\alpha + b\beta$ ($a, b > 0$) e usa a **razão de verossimilhanças** $RV = p_0/p_1$ (verossimilhança sob H0 sobre a verossimilhança sob H1): rejeita H0 se $RV < k$, não rejeita se $RV > k$, inconclusivo se $RV = k$. Razão **pequena** → rejeita *(PDF 14, p. 19)*.
+
+> [!tip]- Lupa FGV: as quatro trocas que a banca faz no poder
+> **A ideia:** a FGV cobra o poder quase sempre por afirmação conceitual, e a errada é uma das trocas abaixo.
+>
+> | Afirmação | Certo/errado | Questão |
+> | --- | --- | --- |
+> | "O poder independe do nível de significância." | **Errado**: mais α, mais poder | PC-AM 2021 (era a "não é possível afirmar") |
+> | "O poder aumenta quando a probabilidade do erro tipo I diminui." | **Errado**: com n fixo, cai | TJ-SE 2023 |
+> | "Em testes bilaterais com a normal, a função potência é estritamente monótona." | **Errado**: decresce e depois cresce | DPE-RJ 2019 (adaptada) |
+> | "O erro tipo II é 1 − α." | **Errado**: o complemento de α é o nível de confiança; o de β é o poder | HCPA 2018 (no PDF 14, p. 21) |
+>
+> **O erro clássico:** pensar no poder como "confiança do teste" e ligá-lo a 1 − α. Confiança (1 − α) mora no mundo em que H0 é verdadeira; poder (1 − β), no mundo em que H0 é falsa.
+
+> [!example]- Cobrado em prova (FGV, poder do teste; PDF 14 do Estratégia RFB)
+> - **Definição:** TJ-SE 2023 (função poder = rejeitar a hipótese nula falsa, gab. A, p. 30) · TJ-SE 2023 (erro tipo II = H0 falsa não rejeitada; "poder aumenta quando α diminui" é errado, gab. B, p. 134).
+> - **Fatores:** PC-AM 2021 (a incorreta: "independe do nível de significância", gab. E, p. 28).
+> - **Cálculo:** TJ-RR 2024 (poder ≈ 0,64, gab. C, p. 30) · TRT-13 2022 (α ≈ 0,02 e β ≈ 0,79, gab. A, p. 31) · TJDFT 2022 (poder com H1: μ > 600, μ = 608, n = 100, σ² = 400, α = 2,5%, gab. D "97,7%", pp. 46–48).
+> - **Função potência e UMP:** DPE-RJ 2019 adaptada (bilateral não monótona, Errado, p. 26) · DPE-RJ 2019 adaptada (UMP minimiza o erro tipo II, Certo, p. 27) · TRT-13 2022 (condições do UMP, "I e II, apenas", gab. B, p. 32).
+
+> [!info]- Ponte
+> - [[P1 - Estatística#Testes de Hipóteses]]: o quadro decisão × estado real, o gráfico α, β e potência e os erros de 12/11 (tipo I × tipo II, potência × p-valor).
+> - [[P1 - Estatística#Amostragem e Intervalos de Confiança]]: o erro-padrão σ/√n, que cai com n, é o mesmo que estreita o intervalo e aumenta o poder.
+> - [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]]: analogia (sem lastro na fonte do teste) — poder = sensibilidade (recall), a fração de "positivos verdadeiros" detectada; α = taxa de falso positivo.
+
 ## Análise de Variância (ANOVA — 1 Fator)
 
 Compara simultaneamente as médias de **$k \ge 3$ grupos (tratamentos)** sem inflar o erro tipo I de múltiplos testes $t$:
