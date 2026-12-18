@@ -383,6 +383,8 @@ Os percentuais de tema vêm de cada PDF e não somam 100%. No quadro geral do PD
 
 98. **A FGV repete a lista das funções da língua escrita (memorização, preservação, transferência, artística, socio-político-cultural) e troca a resposta (2 provas).** ATRFB 2023, Q3 (Gerais): declarações de renda arquivadas = preservação. ALETO 2024, Analista Legislativo – Revisão, Q41 do tipo 1: roteiro prévio da redação = memorização. Conteúdo em [[P1 - Língua Portuguesa#Tipos e níveis de variação, adequação e fala × escrita]].
 
+99. **Devedor contumaz: a FGV cobra pela contagem de períodos (2 provas estaduais).** SEFAZ-ES 2021 (Específicos, Q21, V/F sobre um frigorífico) e SEFAZ-MG 2023 (Tributação, Específicos, Q45) cobraram o devedor contumaz das leis do ICMS desses Estados pelos períodos consecutivos e alternados e pelas situações que afastam a contumácia. As réguas estaduais não valem para a federal. Na LC 225/2026 (Código de Defesa do Contribuinte, item 18 de Direito Tributário no conteúdo provisório da RFB), as réguas são R$ 15 milhões **e** mais de 100% do patrimônio conhecido, 4 períodos consecutivos ou 6 alternados em 12 meses, e 30 dias para regularizar ou se defender. Estão em `P2 - Direito Tributário`, no heading *Código de Defesa do Contribuinte: bons pagadores e devedor contumaz* (18/12/2026). Padrão de 2 provas, não confirmado em prova federal.
+
 ## 5. Discursivas (tarde)
 
 Duas questões em itens curtos, cada item pedindo "Justifique":

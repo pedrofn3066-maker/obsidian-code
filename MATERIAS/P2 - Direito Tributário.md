@@ -4570,6 +4570,736 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **Como resolver:** Crédito não vencido (vincendo), penhorado ou com exigibilidade suspensa gera sempre **CPEN** (art. 206).
 
 
+### Código de Defesa do Contribuinte (LC 225/2026): alcance, normas fundamentais, direitos e deveres (arts. 1º a 7º)
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 0]
+
+*(LC 225, de 8/01/2026, DOU de 9/01/2026; texto do Planalto em `inbox/LC 225-2026 (Planalto).pdf`. Item 18 do conteúdo programático provisório de Direito Tributário da RFB, 2026. Gravado em 18/12/2026.)*
+
+**Alcance (arts. 1º e 2º):** normas **gerais** sobre direitos, garantias, deveres e procedimentos da relação do sujeito passivo (contribuinte ou responsável) com a administração tributária, de <mark>observância obrigatória em todo o território nacional</mark>, sem prejuízo de outros previstos na legislação (art. 1º, parágrafo único). Aplica-se aos órgãos e entidades da administração direta e indireta do **Poder Executivo** da União, dos Estados, do DF e dos Municípios com competência para cobrar e fiscalizar tributos, analisar processos administrativos tributários, interpretar a legislação, elaborar normas infralegais e representar o ente em matéria tributária (art. 2º).
+
+**Deveres da administração tributária (art. 3º, 20 incisos).** Os que mais rendem prova:
+- respeitar a segurança jurídica e a boa-fé (I); reduzir a litigiosidade (II), usando de preferência <mark>formas alternativas de resolução de conflitos</mark> (§ 1º);
+- reprimir a evasão, a fraude e a inadimplência (VI), de preferência pela <mark>utilização progressiva dos instrumentos</mark> que induzem à conformidade (§ 3º);
+- <mark>presumir a boa-fé do contribuinte</mark> nos âmbitos judicial e extrajudicial, sem prejuízo de diligências e auditorias (VII);
+- indicar os pressupostos de fato e de direito dos atos (VIII), sobretudo dos que impõem deveres, ônus, sanções ou restrições ou negam direitos (§ 4º); garantir ampla defesa e contraditório (IX); impulsionar **de ofício** o processo administrativo tributário (XII);
+- abster-se de cobrar despesas processuais, <mark>ressalvadas as previstas em lei</mark> (X);
+- identificar os bons pagadores e cooperativos (XVIII), de modo claro, imediato e de preferência automático (§ 7º);
+- possibilitar a <mark>autorregularização antes da lavratura do auto de infração</mark>, nos termos dos programas de conformidade ou de leis específicas (XX).
+- A autoridade que agir com <mark>dolo, má-fé, abuso ou excesso</mark> responde civil, penal e administrativamente (§ 8º).
+
+> [!quote]- Texto literal: Art. 3º da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 3º A administração tributária deve:
+>
+> I - respeitar a segurança jurídica e a boa-fé ao aplicar a legislação tributária;
+>
+> II - reduzir a litigiosidade;
+>
+> III - observar as formalidades essenciais à garantia dos direitos dos contribuintes;
+>
+> IV - facilitar e auxiliar o cumprimento das obrigações tributárias do sujeito passivo;
+>
+> V - adequar meios e fins que imponham menor onerosidade aos contribuintes;
+>
+> VI - reprimir a evasão, a fraude e a inadimplência fiscais;
+>
+> VII - presumir a boa-fé do contribuinte nos âmbitos judicial e extrajudicial, sem prejuízo da realização das diligências e auditorias;
+>
+> VIII - indicar os pressupostos de fato e de direito que justifiquem seus atos;
+>
+> IX - garantir a ampla defesa e o contraditório;
+>
+> X - abster-se de cobrar despesas processuais, ressalvadas as previstas em lei;
+>
+> XI - atuar segundo padrões éticos de probidade, decoro e boa-fé, limitando-se a buscar as informações que sejam necessárias à sua atividade;
+>
+> XII - impulsionar, de ofício, o processo administrativo tributário;
+>
+> XIII - considerar o grau de cooperação do contribuinte e os fatores que influenciem a capacidade de cumprir regularmente suas obrigações na elaboração e na aplicação da legislação tributária;
+>
+> XIV - adotar medidas de transparência e participação dos contribuintes na elaboração e no contínuo aprimoramento da legislação tributária;
+>
+> XV - promover ações e campanhas de orientação dos contribuintes;
+>
+> XVI - adaptar as obrigações tributárias aos setores da atividade econômica, de modo a considerar as respectivas características e particularidades;
+>
+> XVII - informar ao contribuinte, de modo claro, preferencialmente de forma automática, a condição de inadimplência, de atraso de pagamento, de divergência ou de inconsistência, acompanhada da orientação necessária para a regularização, conforme programas de conformidade;
+>
+> XVIII - identificar os contribuintes bons pagadores e cooperativos com a aplicação da legislação tributária;
+>
+> XIX - disponibilizar canal de comunicação para registro e acompanhamento de manifestações dos contribuintes, especialmente sobre a adequação e a conformidade da sua atuação;
+>
+> XX - possibilitar ao sujeito passivo autorregularizar o pagamento dos tributos e das obrigações acessórias antes da lavratura do auto de infração, nos termos dos programas de conformidade previstos nesta Lei Complementar ou em outras hipóteses previstas em leis específicas.
+>
+> § 1º Para o disposto no inciso II do caput deste artigo, a administração tributária utilizará, preferencialmente, formas alternativas de resolução de conflitos.
+>
+> § 2º Para o disposto no inciso IV do caput deste artigo, a administração tributária utilizará formas simples e suficientes para propiciar adequado grau de certeza e segurança.
+>
+> § 3º Na aplicação do disposto no inciso VI do caput deste artigo, a administração tributária deve adotar, preferencialmente, a utilização progressiva dos instrumentos à sua disposição para induzir à conformidade tributária.
+>
+> § 4º O disposto no inciso VIII do caput deste artigo deve ser observado, especialmente, nos atos que imponham deveres, ônus, sanções ou restrições ou que neguem direitos ao contribuinte.
+>
+> § 5º Na aplicação do disposto no inciso XVI do caput deste artigo, a administração tributária deve realizar revisões periódicas e observar o disposto no inciso XIV do caput deste artigo.
+>
+> § 6º Na aplicação do disposto no inciso XVII do caput deste artigo, quando possível, a administração tributária deve disponibilizar, nas declarações fiscais, ferramentas que facilitem o preenchimento das informações que estão sob sua disponibilidade e o compartilhamento das informações que colaborem com a conformidade do sujeito passivo.
+>
+> § 7º O disposto no inciso XVIII do caput deste artigo será realizado de modo claro, imediato e, preferencialmente, automático.
+>
+> § 8º A autoridade administrativa que, no exercício de suas funções relacionadas à supervisão ou à aplicação de obrigações previstas nesta Lei Complementar, agir com dolo, má-fé, abuso ou excesso ficará sujeita à responsabilidade civil, penal e administrativa cabível, na forma da lei.
+
+**Direitos do contribuinte ou responsável (art. 4º, 17 incisos).** Os que mais rendem prova:
+- receber comunicações claras (I); ser tratado com respeito e urbanidade (II); ser notificado da tramitação do processo em que seja interessado (III); ter vista dos autos e cópias (IV), ressalvadas as informações de outro contribuinte ou sob sigilo indispensável à fiscalização ou à cobrança (§ 3º);
+- ser intimado e impugnar atos que lhe imponham deveres, ônus, sanções ou restrições (VI); <mark>recorrer, pelo menos 1 (uma) vez</mark>, da decisão contrária ao seu pedido (VII); provar suas alegações (VIII);
+- <mark>eximir-se de fornecer documentos e informações</mark> a que a administração já tenha acesso ou que já lhe tenham sido entregues (IX);
+- fazer-se assistir por advogado, notadamente na fiscalização (X), direito que <mark>não pode ser usado como impedimento</mark> ao procedimento (§ 5º);
+- ter os processos decididos em prazo razoável (XI); identificar os representantes da administração (XII); ter o sigilo das informações prestadas, salvo ausência de sigilo, autorização legal ou determinação judicial (XIII);
+- obter reparação de danos após o trânsito em julgado de condenação por **excesso de exação** (CP, art. 316, § 1º) (XIV);
+- ser cobrado no montante legalmente devido (XV); receber tratamento diferenciado e facilitado se hipossuficiente (XVI);
+- ter a garantia prestada por <mark>fiança bancária ou seguro garantia liquidada apenas após o trânsito em julgado</mark> de decisão de mérito desfavorável (XVII).
+- Os direitos podem ser exercidos por procurador (§ 1º). É <mark>vedado exigir prévio pagamento de custas, garantia ou prova de quitação</mark> para exercê-los, salvo previsão em lei (§ 2º).
+
+> [!quote]- Texto literal: Art. 4º da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 4º São direitos do contribuinte ou responsável, nos termos da lei:
+>
+> I - receber comunicações e explicações claras, simples e facilmente compreensíveis sobre a legislação tributária e os procedimentos necessários ao atendimento de suas obrigações;
+>
+> II - ser tratado com respeito e urbanidade;
+>
+> III - receber notificação sobre a tramitação de processo administrativo em que tenha condição de interessado;
+>
+> IV - ter vista dos autos e obter cópias de documentos neles contidos;
+>
+> V - acessar suas informações mantidas pela administração tributária e efetuar retificação, complementação, esclarecimento ou atualização de dados incorretos;
+>
+> VI - ser intimado e impugnar atos e decisões que lhe imponham deveres, ônus, sanções ou restrições ao exercício de direitos e atividades;
+>
+> VII - recorrer, pelo menos 1 (uma) vez, da decisão contrária ao seu pedido;
+>
+> VIII - provar suas alegações;
+>
+> IX - eximir-se de fornecer documentos e informações aos quais a administração tributária possua acesso ou que já lhe tenham sido entregues;
+>
+> X - fazer-se assistir por advogado nos processos administrativos, notadamente nos procedimentos de fiscalização;
+>
+> XI - ter seus processos decididos em prazo razoável;
+>
+> XII - identificar os representantes da administração tributária e suas funções e atribuições nos órgãos públicos fazendários e durante procedimentos de fiscalização;
+>
+> XIII - ter resguardado o sigilo das informações prestadas à administração tributária, salvo na hipótese de ausência de sigilo, autorização legal ou determinação judicial;
+>
+> XIV - obter reparação de danos em caso de haver trânsito em julgado de sentença condenatória por crime de excesso de exação, previsto no § 1º do art. 316 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal);
+>
+> XV - receber cobrança de tributos e multas no montante legalmente devido;
+>
+> XVI - receber tratamento diferenciado e facilitado, em caso de hipossuficiência;
+>
+> XVII - ter a garantia, prestada por meio de fiança bancária ou seguro garantia, liquidada apenas após o trânsito em julgado de decisão de mérito em seu desfavor.
+>
+> § 1º Os direitos dispostos neste artigo podem ser exercidos por procurador que represente o contribuinte nas esferas administrativa ou judicial, mediante apresentação de documento constitutivo da representação.
+>
+> § 2º É vedada a exigência de prévio pagamento de custas, oferecimento de garantia ou apresentação de prova de quitação de obrigações tributárias, principais ou acessórias, para o exercício dos direitos previstos neste artigo, salvo se prevista em lei.
+>
+> § 3º Ressalvam-se ao disposto no inciso IV do caput deste artigo as informações fiscais referentes a outro contribuinte ou cujo sigilo, decretado por decisão judicial ou por força de lei, seja indispensável para a fiscalização ou a cobrança do tributo.
+>
+> § 4º O contribuinte será informado sobre os meios necessários para a operacionalização do direito disposto no inciso VII do caput deste artigo.
+>
+> § 5º O direito ao acompanhamento por advogado de que trata o inciso X do caput deste artigo não pode ser utilizado como impedimento à regular realização de procedimento de fiscalização.
+
+**Deveres do contribuinte (art. 5º, 10 incisos):** agir com cuidado e diligência (I); boa-fé, honestidade e cooperação (II), podendo reportar condutas irregulares de outros contribuintes de que tiver ciência (parágrafo único); prestar informações e documentos quando solicitado, sujeito às implicações legais da recusa (III); declarar as operações relevantes (IV); guardar os documentos fiscais pelo prazo legal (V); adimplir integral e tempestivamente as obrigações principais e acessórias (VI); cumprir as decisões administrativas ou judiciais que o vinculem (VII); colaborar com o aprimoramento da legislação (VIII); exigir os documentos fiscais quando a lei atribuir a terceiros a emissão (IX); empenhar-se em aderir aos instrumentos de facilitação de pagamento e às formas alternativas de resolução de conflitos (X).
+
+> [!quote]- Texto literal: Art. 5º da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 5º São deveres do contribuinte:
+>
+> I - agir com o cuidado e a diligência necessários ao cumprimento de suas obrigações;
+>
+> II - atuar com boa-fé, honestidade e cooperação na relação com a administração tributária;
+>
+> III - prestar informações e apresentar documentos quando solicitado pela administração tributária, submetendo-se às implicações legais em caso de recusa;
+>
+> IV - declarar as operações consideradas relevantes pela legislação tributária, nos termos da lei;
+>
+> V - guardar os documentos fiscais pelo prazo determinado pela lei;
+>
+> VI - adimplir integral e tempestivamente suas obrigações tributárias principais e acessórias;
+>
+> VII - cumprir as decisões administrativas ou judiciais que vinculem a sua conduta;
+>
+> VIII - colaborar com o aprimoramento da legislação tributária, mediante o encaminhamento proativo de sugestões e a participação nas ocasiões oportunizadas pela administração tributária;
+>
+> IX - exigir a apresentação dos documentos fiscais relativos às operações de que participar, quando a lei atribuir a terceiros a obrigação de emiti-los;
+>
+> X - empenhar-se em aderir aos instrumentos de facilitação de pagamento e às formas alternativas de resolução de conflitos disponibilizadas pela administração tributária.
+>
+> Parágrafo único. Para fins do disposto no inciso II do caput deste artigo, o contribuinte poderá reportar à administração tributária as condutas irregulares de outros contribuintes das quais tiver ciência durante o desenvolvimento de suas atividades.
+
+**Resolução cooperativa (art. 6º):** a administração deve **priorizar**, conforme a lei, a resolução cooperativa e, quando possível, **coletiva** das controvérsias, considerando os eventos que afetaram a capacidade de cumprimento, a capacidade econômica, o histórico de conformidade, o grau de recuperabilidade e a magnitude do crédito, a previsibilidade, a redução de litígios e o ambiente de negócios. Pode ser **preventiva ou a qualquer momento** do processo administrativo ou judicial (§ 1º); os atos devem ser **publicizados**, em condições isonômicas (§ 2º).
+
+**Informação centralizada (art. 7º):** é obrigatório disponibilizar, em ambiente digital e centralizado, as informações relevantes para cumprir as obrigações; a administração consolida periodicamente a legislação por ato infralegal, <mark>preservando o conteúdo normativo original</mark> (§§ 1º e 2º); a lei poderá prever **redução de multas** se a administração descumprir o artigo (§ 3º).
+
+> [!tip]- Lupa: quem deve o quê nos arts. 3º a 5º
+> **A ideia:** o art. 3º diz o que a **administração** deve; o art. 4º, o que o **contribuinte** pode exigir; o art. 5º, o que o **contribuinte** deve. A troca de sujeito é a forma mais simples de montar uma alternativa errada.
+>
+> **O passo a passo:** (1) ache o sujeito: "presumir a boa-fé" e "impulsionar de ofício" são deveres da administração (art. 3º, VII e XII); "eximir-se de fornecer documento já entregue" é direito do contribuinte (art. 4º, IX); "guardar documentos" e "declarar operações relevantes" são deveres do contribuinte (art. 5º, IV e V). (2) Fixe os números e as ressalvas: recurso **pelo menos 1 vez** (art. 4º, VII); garantia liquidada **só após o trânsito em julgado** (art. 4º, XVII); vedação de exigir custas, garantia ou quitação **salvo se prevista em lei** (art. 4º, § 2º); despesas processuais **ressalvadas as previstas em lei** (art. 3º, X).
+>
+> **O erro clássico:** dizer que o direito ao advogado permite adiar ou suspender a fiscalização (o art. 4º, § 5º, veda usá-lo como impedimento) ou que o contribuinte deve reapresentar documento que o Fisco já tem (art. 4º, IX).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]: a prova de quitação continua regida pelo CTN; o art. 4º, § 2º, só impede exigi-la para o exercício dos direitos do Código.
+> - [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]: o sigilo das informações prestadas (art. 4º, XIII) e suas ressalvas.
+> - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: as normas gerais de processo no CTN (LC 236/2026), ao lado do contraditório, da ampla defesa e do recurso do art. 4º.
+> - [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]]: o crime do art. 316, § 1º, que dá direito à reparação do art. 4º, XIV.
+
+### Código de Defesa do Contribuinte: bons pagadores e devedor contumaz (LC 225/2026, arts. 8º a 17)
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 0]
+
+*(LC 225/2026, Capítulo III; texto do Planalto em `inbox/LC 225-2026 (Planalto).pdf`. Os efeitos penais da contumácia ficam em [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]], sem repetir aqui.)*
+
+**Bons pagadores e cooperativos (arts. 8º a 10):** a identificação desses contribuintes, conforme lei ou regulamento, poderá permitir o acesso a **canais de atendimento simplificados** de orientação e regularização (art. 8º, I; o inciso II foi vetado). O acesso aos cadastros é assegurado <mark>exclusivamente ao próprio contribuinte</mark>, mediante solicitação (art. 9º); os órgãos podem firmar convênio para compartilhar informações (art. 10).
+
+**Conceito (art. 11, caput):** devedor contumaz é o sujeito passivo cujo comportamento fiscal se caracteriza pela inadimplência <mark>substancial, reiterada e injustificada</mark> de tributos. Ele é notificado antes, no processo do art. 12 (§ 1º).
+
+| Critério (art. 11, § 2º) | O que é |
+| --- | --- |
+| **Substancial**, esfera federal | Créditos em situação irregular, inscritos em dívida ativa ou constituídos e não pagos, em âmbito administrativo ou judicial, de valor <mark>igual ou superior a R$ 15.000.000,00 **e** equivalente a mais de 100% do patrimônio conhecido</mark> (total do ativo no último balanço, na ECF ou na ECD) |
+| **Substancial**, Estados, DF e Municípios | Conforme lei própria, que pode fixar valores distintos; sem ela, findo o prazo do art. 57, valem os critérios federais (§ 4º) |
+| **Reiterada** | Créditos irregulares em <mark>pelo menos 4 períodos de apuração consecutivos, ou 6 alternados, no prazo de 12 meses</mark> |
+| **Injustificada** | Ausência de motivos objetivos que afastem a contumácia |
+
+**Situação irregular do crédito (§ 3º):** (I) ausência de patrimônio conhecido igual ou superior ao valor principal do débito; **ou** (II) ausência de moratória, depósito integral, garantia idônea, parcelamento ou medida judicial que suspenda a exigibilidade.
+
+**Motivos objetivos que afastam a contumácia (§§ 5º e 6º):** calamidade reconhecida pelo poder público; resultado negativo no exercício corrente **e** no anterior, salvo indício de fraude ou má-fé; na execução fiscal, ausência de fraude à execução (sem distribuição de lucros e dividendos, juros sobre capital próprio, redução de capital ou empréstimos e mútuos). Para alegá-los, o cadastro e a escrituração precisam ser consistentes e verdadeiros.
+
+**Parte relacionada (§§ 7º e 8º):** também é devedor contumaz quem for parte relacionada (conceito do art. 4º da Lei 14.596/2023) de pessoa jurídica <mark>baixada ou declarada inapta nos últimos 5 anos</mark> com créditos irregulares de R$ 15.000.000,00 ou mais, inscritos ou não em dívida ativa da União, ou que mantém a qualificação de devedora contumaz.
+
+**Deduções do total federal (§ 9º):** valores dispensados de garantia (Lei 14.689/2023, art. 4º); créditos em impugnação ou recurso com controvérsia jurídica relevante e disseminada (Lei 13.988/2020, art. 16) ou afetados a recurso repetitivo (CPC, art. 1.036); saldos em moratória, parcelamento ou transação **adimplentes**; créditos suspensos por medida judicial; créditos inscritos com exigibilidade suspensa; outras parcelas da lei específica.
+
+> [!quote]- Texto literal: Art. 11 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 11. Para os fins desta Lei Complementar, considera-se devedor contumaz o sujeito passivo cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada e injustificada de tributos.
+>
+> § 1º O sujeito passivo será previamente notificado, no processo administrativo de que trata o art. 12 desta Lei Complementar, sobre a possibilidade de ser considerado devedor contumaz.
+>
+> § 2º Para os fins do disposto no caput deste artigo, considera-se inadimplência:
+>
+> I - substancial:
+>
+> a) em âmbito federal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos, em âmbito administrativo ou judicial, de valor igual ou superior a R$ 15.000.000,00 (quinze milhões de reais) e equivalente a mais de 100% (cem por cento) do seu patrimônio conhecido, que corresponde ao total do ativo informado no último balanço patrimonial registrado na contabilidade, constante da Escrituração Contábil Fiscal (ECF) ou da Escrituração Contábil Digital (ECD);
+>
+> b) em âmbito estadual, distrital e municipal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos conforme previsto em legislação própria, a qual poderá prever valores distintos dos previstos na alínea “a” deste inciso;
+>
+> II - reiterada: a manutenção de créditos tributários em situação irregular em, pelo menos, 4 (quatro) períodos de apuração consecutivos, ou em 6 (seis) períodos de apuração alternados, no prazo de 12 (doze) meses;
+>
+> III - injustificada: a ausência de motivos objetivos que afastem a configuração da contumácia.
+>
+> § 3º A situação irregular do crédito tributário para configuração da inadimplência substancial e reiterada de que tratam os incisos I e II do § 2º deste artigo caracteriza-se pela:
+>
+> I - ausência de patrimônio conhecido em montante igual ou superior ao valor principal do débito; ou
+>
+> II - não ocorrência de moratória, depósito do seu montante integral ou garantia idônea, parcelamento ou medida judicial que suspenda a exigibilidade do crédito tributário.
+>
+> § 4º Na ausência da lei própria referida na alínea “b” do inciso I do § 2º deste artigo, findo o prazo previsto no art. 57 desta Lei Complementar, os valores e critérios de que trata a alínea “a” do inciso I do § 2º deste artigo serão aplicáveis aos Estados, ao Distrito Federal e aos Municípios.
+>
+> § 5º Podem ser alegados pelo sujeito passivo para demonstrar a ocorrência de motivos objetivos que afastem a configuração de contumácia de que trata o inciso III do § 2º deste artigo a ocorrência de:
+>
+> I - circunstâncias externas que envolvam estado de calamidade reconhecido pelo poder público;
+>
+> II - apuração de resultado negativo no exercício financeiro corrente e no anterior, salvo indícios de fraude ou má-fé;
+>
+> III - no caso de execução fiscal, ausência da prática de fraude à execução, como a não ocorrência de distribuição de lucros e dividendos, de pagamento de juros sobre capital próprio, de redução do capital social ou de concessão de empréstimos ou mútuos pelo devedor.
+>
+> § 6º Para a demonstração dos motivos que afastam a configuração da contumácia, nos termos do inciso III do § 2º deste artigo, são necessárias a consistência e a veracidade das informações cadastrais e da escrituração das obrigações acessórias.
+>
+> § 7º Também será considerado devedor contumaz o sujeito passivo que for parte relacionada de pessoa jurídica baixada ou declarada inapta nos últimos 5 (cinco) anos com créditos tributários em situação irregular cujo montante totalize valor igual ou superior a R$ 15.000.000,00 (quinze milhões de reais), inscritos ou não em dívida ativa da União, ou que mantém a qualificação de devedora contumaz.
+>
+> § 8º Para os fins do disposto no § 7º deste artigo, aplica-se o conceito de partes relacionadas de que trata o art. 4º da Lei nº 14.596, de 14 de junho de 2023.
+>
+> § 9º Do total de créditos tributários a que se refere a alínea “a” do inciso I do § 2º deste artigo serão deduzidos:
+>
+> I - os valores que dispensem a apresentação de garantia na forma do art. 4º da Lei nº 14.689, de 20 de setembro de 2023;
+>
+> II - os créditos tributários objeto de impugnação ou recurso embasado em controvérsia jurídica relevante e disseminada, conforme o art. 16 da Lei nº 13.988, de 14 de abril de 2020, ou na hipótese de afetação de julgamento de recursos repetitivos a que se refere o art. 1.036 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
+>
+> III - os saldos dos créditos tributários em moratória, parcelados ou objeto de acordo de transação tributária que estejam adimplentes;
+>
+> IV - os créditos tributários suspensos por medida judicial;
+>
+> V - os créditos tributários inscritos em dívida ativa com exigibilidade suspensa; e
+>
+> VI - as demais parcelas previstas na lei específica de que trata o art. 57 desta Lei Complementar.
+
+**Processo de identificação (art. 12):** começa com a notificação prévia e tem, no mínimo: indicação dos créditos que dão causa ao enquadramento, fundamentação com os elementos de fato e de prova, e <mark>prazo de 30 dias</mark> da notificação para (a) **regularizar** (pagamento integral, parcelamento ou demonstração de patrimônio igual ou superior aos créditos) ou (b) apresentar **defesa com efeito suspensivo**.
+- Sem regularização nem defesa no prazo, o sujeito passivo é declarado **revel** e caracterizado devedor contumaz (§ 1º).
+- O enquadramento pode ser reavaliado a pedido fundamentado, inclusive por caso fortuito ou força maior (§ 2º).
+- <mark>Confederações sindicais patronais de âmbito nacional</mark> podem impugnar a qualificação de seus membros **até a decisão de 1ª instância** (§ 3º), mas <mark>não se tornam partes</mark> nem podem recorrer (§ 4º).
+- **Não há efeito suspensivo** (§ 5º) se o sujeito passivo: foi constituído para fraude, conluio ou sonegação; participou de organização para não recolher tributos ou burlar a cobrança (inclusive com documentos de operações fictícias ou cessão de créditos inexistentes ou de terceiros); usa, produz, vende ou armazena mercadoria roubada, furtada, falsificada, adulterada, contrabandeada ou descaminhada; é gerido por interpostas pessoas; não existe de fato no domicílio fiscal declarado; ou, sendo pessoa física, oculta bens, receitas ou direitos.
+- Nessas hipóteses, a inscrição pode ser **baixada** (Lei 9.430/1996, art. 81-A) (§ 6º), depois de notificação com <mark>30 dias</mark> para manifestação ou regularização (§ 7º, I).
+- Um processo pode abranger vários devedores relacionados, com análise individual (§ 8º); a Lei 9.784/1999 se aplica subsidiariamente (§ 9º).
+
+> [!quote]- Texto literal: Art. 12 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 12 O processo administrativo para identificação do devedor contumaz será iniciado com a prévia notificação do sujeito passivo, de que trata o § 1º do art. 11 desta Lei Complementar, e observará, no mínimo, as seguintes garantias:
+>
+> I - indicação dos créditos tributários que dão causa ao enquadramento como devedor contumaz;
+>
+> II - fundamentação das decisões, com indicação precisa dos elementos de fato e de prova que justificam a medida; e
+>
+> III - concessão de prazo de 30 (trinta) dias, contado a partir da data da notificação, para:
+>
+> a) regularizar a situação dos créditos tributários, por meio do pagamento do montante integral, do parcelamento ou da demonstração de patrimônio conhecido em valor igual ou superior aos créditos tributários que motivaram a sua notificação; ou
+>
+> b) apresentar defesa com efeito suspensivo, assegurado o direito ao contraditório e à ampla defesa em face da notificação prévia de caracterização como devedor contumaz.
+>
+> § 1º Caso o sujeito passivo não regularize a sua situação nem apresente defesa no prazo previsto no inciso III do caput deste artigo, será declarado revel e caracterizado como devedor contumaz, aplicando-se-lhe, no que couber, as penalidades previstas no art. 13 desta Lei Complementar.
+>
+> § 2º O enquadramento como devedor contumaz e as consequentes medidas aplicadas poderão ser reavaliadas por meio de pedido fundamentado de interessado que demonstre a cessação dos motivos que o tenha justificado, inclusive com base em caso fortuito ou de força maior.
+>
+> § 3º As confederações sindicais patronais de âmbito nacional poderão impugnar a qualificação de devedor contumaz de seus membros e representados até a prolação de decisão na primeira instância administrativa.
+>
+> § 4º A apresentação de defesa de que trata o § 3º deste artigo não torna as entidades referidas partes no processo administrativo para identificação do devedor contumaz nem lhes garante o direito à interposição de recurso.
+>
+> § 5º O efeito suspensivo de que trata a alínea “b” do inciso III do caput deste artigo não será assegurado no caso de o sujeito passivo incidir em qualquer das seguintes hipóteses:
+>
+> I - tiver sido constituído como pessoa jurídica utilizada para a prática de fraude, conluio ou sonegação fiscal, inclusive em proveito de terceiras empresas;
+>
+> II - tiver participado, segundo evidências, de organização constituída com o propósito de não recolher tributos ou de burlar os mecanismos de cobrança de créditos fiscais, inclusive por meio de emissão de documentos fiscais que relatem operações fictícias ou cessão de créditos inexistentes ou de terceiros;
+>
+> III - utilizar como insumo, produzir, comercializar ou armazenar mercadoria roubada, furtada, falsificada, adulterada ou objeto de contrabando ou descaminho;
+>
+> IV - for fraudulentamente constituída, gerida, dirigida ou administrada por interpostas pessoas que não sejam os verdadeiros sócios ou acionistas;
+>
+> V - inexistir, de fato, no local em que declara ter o seu domicílio fiscal; ou
+>
+> VI - no caso de pessoa física, seja na condição de contribuinte ou corresponsável, deliberadamente ocultar bens, receitas ou direitos, inclusive por parte de pessoa jurídica da qual seja sócia, acionista ou administradora de forma ostensiva ou oculta.
+>
+> § 6º O sujeito passivo declarado devedor contumaz que incidir nas hipóteses do § 5º deste artigo poderá ter sua inscrição baixada no cadastro de contribuintes da respectiva administração tributária, nos termos do art. 81-A da Lei nº 9.430, de 27 de dezembro de 1996.
+>
+> § 7º A sanção de que trata o § 6º deste artigo:
+>
+> I - deverá ser precedida de notificação do sujeito passivo, que terá o prazo de 30 (trinta) dias para manifestação ou regularização das pendências; e
+>
+> II - não dispensa o sujeito passivo do cumprimento das demais obrigações, inclusive acessórias, nem dispensa a aplicação de outras medidas que visem a acelerar a tramitação de processos administrativos tributários, garantir o recebimento dos créditos tributários ou assegurar a reparação de danos econômicos, sociais ou concorrenciais.
+>
+> § 8º O processo administrativo de que trata este artigo poderá abranger vários devedores relacionados entre si, assegurada a análise individualizada do preenchimento dos requisitos previstos nesta Seção.
+>
+> § 9º As disposições da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo Federal), aplicam-se subsidiariamente ao processo de que trata este artigo.
+
+**Medidas contra o devedor contumaz (art. 13), isoladas ou cumulativas:**
+- (I) impedimento de: (a) fruir **benefícios fiscais**, inclusive remissão e anistia, e usar prejuízo fiscal ou base negativa de CSLL para quitar tributos; (b) participar de **licitações**; (c) formalizar **vínculos** com a administração (autorização, licença, habilitação, concessão de exploração, outorga); (d) propor ou prosseguir **recuperação judicial**, motivando a <mark>convolação em falência</mark> a pedido da Fazenda;
+- (II) declaração de **inaptidão** da inscrição enquanto durarem as condições do enquadramento;
+- (III) no âmbito federal, sujeição ao rito do contencioso do parágrafo único do art. 23 da Lei 13.988/2020.
+- A alínea "c" não alcança contratos e vínculos **anteriores** ao enquadramento de quem presta **serviço público essencial** (Lei 7.783/1989, art. 10) ou opera **infraestrutura crítica** (Decreto 9.573/2018); nesses casos, vale só para os vínculos posteriores (§§ 1º e 2º).
+
+> [!quote]- Texto literal: Art. 13 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 13. Serão aplicadas ao devedor contumaz, isolada ou cumulativamente, as seguintes medidas:
+>
+> I - impedimento de:
+>
+> a) fruição de quaisquer benefícios fiscais, inclusive a concessão de remissão ou de anistia, e utilização de créditos de prejuízo fiscal ou de base de cálculo negativa da Contribuição Social sobre o Lucro Líquido (CSLL) para a quitação de tributos;
+>
+> b) participação em licitações promovidas pela administração pública;
+>
+> c) formalização de vínculos, a qualquer título, com a administração pública, como autorização, licença, habilitação, concessão de exploração ou outorga de direitos; e
+>
+> d) propositura de recuperação judicial ou de prosseguimento desta, motivando a convolação da recuperação judicial em falência a pedido da Fazenda Pública correspondente;
+>
+> II - declaração de inaptidão da inscrição no cadastro de contribuintes da respectiva administração tributária enquanto perdurarem as condições que deram causa à decisão que o caracterizou como devedor contumaz;
+>
+> III - no âmbito federal, sujeição ao rito do contencioso administrativo previsto no parágrafo único do art. 23 da Lei nº 13.988, de 14 de abril de 2020.
+>
+> § 1º O disposto na alínea “c” do inciso I do caput deste artigo não se aplicará aos contratos e aos vínculos, a qualquer título, vigentes antes de o sujeito passivo ser considerado devedor contumaz quando este:
+>
+> I - preste serviço público essencial, nos termos do art. 10 da Lei nº 7.783, de 28 de junho de 1989; ou
+>
+> II - opere infraestruturas críticas, nos termos do Decreto nº 9.573, de 22 de novembro de 2018.
+>
+> § 2º Nas hipóteses do § 1º deste artigo, a penalidade de que trata a alínea “c” do inciso I do caput deste artigo somente será aplicável em relação aos processos licitatórios ou outros tipos de vínculos com a administração pública celebrados após o sujeito passivo ser considerado devedor contumaz.
+
+**Pagamento ou negociação (art. 14):** o pagamento integral <mark>encerra</mark> o procedimento; a negociação integral, com as parcelas em dia, o <mark>suspende</mark>. A administração pode rever a exclusão da qualificação se houver comportamento protelatório deliberado, considerando o histórico de reparcelamentos e o adimplemento substancial (§ 1º), que é o pagamento de <mark>mais de 75%</mark> dos créditos parcelados (§ 2º).
+
+**Saída da condição (art. 15):** deixa de ser devedor contumaz quem (I) não tiver novos créditos que sustentem a condição **e** (II) tiver os créditos extintos ou demonstrar patrimônio conhecido igual ou superior aos débitos.
+
+**Cadastro e divulgação (arts. 16 e 17):** a **RFB** inclui o devedor contumaz nos cadastros que administra e retira a informação quando ele é descaracterizado ou há efeito suspensivo, sem prejuízo do registro no Cadin (Lei 10.522/2002); os demais entes informam a RFB (§ 1º). Concluído o procedimento, os dados de identificação são **divulgados** nos sites das administrações tributárias (§ 2º). Estados, DF e Municípios podem ter cadastro próprio (§ 3º). Cada ente disciplina a Seção (art. 17).
+
+> [!tip]- Lupa: devedor contumaz em quatro números
+> **A ideia:** a contumácia exige os três adjetivos juntos (substancial, reiterada e injustificada); cada um tem a sua régua, e a banca troca a régua.
+>
+> **O passo a passo:** (1) **substancial** (federal): R$ 15 milhões **e** mais de 100% do ativo do último balanço; os dois ao mesmo tempo. (2) **reiterada**: 4 períodos consecutivos **ou** 6 alternados, dentro de 12 meses. (3) **processo**: 30 dias da notificação para regularizar ou se defender com efeito suspensivo, que some nas 6 hipóteses de fraude do art. 12, § 5º. (4) **parcelamento**: adimplemento substancial é pagar mais de 75%. E a saída: pagamento integral **encerra**; parcelamento em dia **suspende** (art. 14).
+>
+> **O erro clássico:** trocar o "e" do critério substancial por "ou"; inverter 4 e 6; dizer que a confederação patronal que impugna vira parte e pode recorrer (art. 12, § 4º); dizer que o parcelamento encerra o procedimento.
+>
+> **Como a FGV já cobrou o tema:** em leis estaduais do ICMS, sempre pela contagem de períodos ([[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q21]] e [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q45]]). As réguas dessas leis são outras e **não valem** para a LC 225.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: os efeitos penais (arts. 49 a 51, 53 e 54 da LC 225) e o quadro das leis alteradas.
+> - [[P2 - Direito Previdenciário#Apropriação indébita previdenciária: condutas, extinção da punibilidade, perdão judicial, SV 24 e devedor contumaz (CP, art. 168-A; LC 225/2026)]]: a vedação da extinção da punibilidade nos crimes previdenciários.
+> - [[P2 - Direito Tributário#Garantias e privilégios: fraude à execução e ordem na falência]]: a fraude à execução, cuja ausência é motivo objetivo do art. 11, § 5º, III, e a falência da medida do art. 13, I, "d".
+> - [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]: as hipóteses de suspensão da exigibilidade que tiram o crédito da situação irregular (art. 11, § 3º, II).
+
+### Código de Defesa do Contribuinte: programas Confia, Sintonia e OEA (LC 225/2026, arts. 18 a 39)
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 0]
+
+*(LC 225/2026, Capítulo IV; texto do Planalto em `inbox/LC 225-2026 (Planalto).pdf`. Confia e Sintonia (arts. 19 a 32) vigoram 90 dias depois da publicação; o OEA (arts. 33 a 39), na publicação (art. 58).)*
+
+**Os três programas (art. 18):** no âmbito da RFB, (I) **Confia**, Programa de Conformidade Cooperativa Fiscal; (II) **Sintonia**, Programa de Estímulo à Conformidade Tributária; (III) **Programa OEA**, Programa Brasileiro de Operador Econômico Autorizado. Conformidade tributária e aduaneira é o cumprimento das obrigações principais e acessórias e o fortalecimento da segurança da cadeia de suprimentos internacional (§ 1º). Estados, DF e Municípios **podem** regulamentar os programas, no que couber (§ 2º).
+
+**Confia (arts. 19 a 29)**
+- Programa de <mark>adesão voluntária</mark>, baseado em relacionamento cooperativo entre a RFB e os participantes (art. 19). Podem aderir **pessoas jurídicas** que tenham (I) estrutura de governança corporativa tributária, (II) sistema de gestão de conformidade tributária documentado (política fiscal aprovada pelos gestores, procedimentos das obrigações acessórias e testes dos controles internos) e (III) os critérios do art. 27.
+- **Princípios** (art. 20): voluntariedade de ingresso e saída; boa-fé e confiança mútua; diálogo e cooperação; transparência, previsibilidade e segurança jurídica; busca da conformidade; prevenção de litígios e de penalidades; proporcionalidade e imparcialidade.
+- **Deveres de ambos** (art. 21): disseminar a cultura da conformidade, adequar a estrutura e cumprir o **plano de trabalho** pactuado, cuja vigência a RFB define previamente (§ 2º).
+- **Serviços da RFB** (art. 22): canal personalizado; **renovação colaborativa da CND ou da CPEND**, com relatório de situação fiscal <mark>30 dias antes do vencimento</mark>, requerimento da empresa em <mark>10 dias</mark> e análise restrita às pendências do relatório (§ 1º), e indeferimento sempre motivado (§ 3º); interlocução prévia ao despacho decisório sobre compensação, ressarcimento, restituição e reembolso.
+- **Deveres do contribuinte** (art. 23): divulgar a política fiscal e os procedimentos (a acionistas, funcionários, terceiros interessados, órgãos de controle e público), capacitar os colaboradores, ter administração comprometida com a conformidade, corrigir as falhas de governança do plano de trabalho e manter estrutura tecnológica adequada.
+- **Processos próprios** (art. 24): **revelação**, voluntária ou por requisição, de atos com relevância fiscal sobre os quais a RFB não se manifestou, **antes de procedimento fiscal**; e **monitoramento** da conformidade. O admitido pode <mark>confessar em 60 dias da admissão</mark> e pagar tributo e juros de crédito ainda não constituído <mark>sem multa de mora</mark> (Lei 9.430, art. 61) <mark>e sem multa de ofício</mark> (art. 44, I) (§ 2º).
+- **Plano de regularização** (art. 25): a RFB pode dar <mark>até 120 dias</mark>, da ciência do seu entendimento, para o contribuinte reconhecer débitos e apresentar plano; quitação com <mark>30% de entrada e o restante em até 60 prestações</mark> mensais, com Selic e 1% no mês do pagamento; o deferimento é **confissão irrevogável e irretratável**; sem multa de mora dentro dos prazos.
+- **Divergência que subsiste** (art. 26): vira lançamento de ofício, <mark>vedado pedir documento já apresentado</mark> (§ 1º).
+  - Lançamento que vem da **revelação**: sem multa de ofício (art. 44, I) e sem a multa por obrigação acessória ligada à divergência (art. 43) (§ 2º); depois da decisão administrativa definitiva, a multa de mora só corre <mark>30 dias</mark> após a ciência, e o que não foi constituído entra com multa de ofício (§ 3º).
+  - Lançamento que vem do **monitoramento**: <mark>redução de 20% da multa de ofício, individual e cumulativa</mark>, por condição atendida (não ter sido autuado antes no mesmo tema; entendimento fundado em decisões de tribunais superiores; divergência de até 10% do tributo devido no ano anterior), sem a majoração e o agravamento dos §§ 1º e 2º do art. 44 (§ 4º).
+  - Quem está no Confia <mark>não pode ser qualificado devedor contumaz</mark> (§ 5º).
+- **Adesão** (art. 27): critérios **quantitativos** (ativo, controle acionário, receita bruta, débitos declarados, massa salarial, peso na arrecadação, comércio exterior) e **qualitativos** (histórico de conformidade, perfil de litígio, controle interno, complexidade), definidos pela capacidade operacional da RFB.
+- **Exclusão** (art. 28): deixar de atender aos critérios ou à governança; não observar os princípios; má-fé, fraude ou simulação; também as condutas dos arts. 71 a 73 da Lei 4.502/1964 e do § 2º do art. 44 da Lei 9.430. Faz-se por **ato declaratório executivo**, com efeito desde a prática do ato ou dos fatos (§ 3º), com recurso pela Lei 9.784 (§ 4º); voltam a majoração e o agravamento das multas (§ 5º); a procedência da impugnação do auto lavrado pelos mesmos fatos <mark>não anula o ato de exclusão</mark> (§ 6º); <mark>readmissão só após 2 anos</mark> da publicação do ato, comprovada a correção (§ 7º).
+
+> [!quote]- Texto literal: Art. 19 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 19. O Confia é um programa de conformidade tributária de adesão voluntária, que visa incentivar o cumprimento das obrigações tributárias e aduaneiras por meio da construção de relacionamento cooperativo entre a RFB e os contribuintes participantes.
+>
+> Parágrafo único. Poderão aderir ao Confia as pessoas jurídicas que:
+>
+> I - possuam estrutura de governança corporativa tributária, definida como o sistema adotado pelas organizações para planejar, dirigir, monitorar e incentivar o cumprimento das obrigações tributárias e aduaneiras, principais e acessórias;
+>
+> II - possuam sistema de gestão de conformidade tributária, caracterizado pela existência de documentação relativa:
+>
+> a) à política fiscal aprovada pelos gestores da empresa, com a descrição do modo adotado pela organização na identificação e no gerenciamento da obrigação tributária;
+>
+> b) aos procedimentos preparatórios de suas obrigações tributárias acessórias; e
+>
+> c) aos procedimentos adotados para testar e validar a eficácia operacional da estrutura de controles internos relacionada ao cumprimento das obrigações tributárias; e
+>
+> III - atendam aos critérios de que trata o art. 27 desta Lei Complementar.
+
+> [!quote]- Texto literal: Art. 24 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 24. A RFB poderá estabelecer processos próprios, com previsão de diálogo entre as partes, para:
+>
+> I - revelação, de forma voluntária pela empresa ou mediante requisição da RFB, de atos, negócios ou operações com relevância fiscal, planejados ou implementados pelo contribuinte, para os quais não haja manifestação expressa da RFB, antes do início de procedimento fiscal;
+>
+> II - monitoramento da conformidade tributária do contribuinte.
+>
+> § 1º As inconsistências identificadas pela RFB em relação aos contribuintes habilitados e admitidos no Confia serão dirimidas na forma estabelecida nos processos referidos neste artigo.
+>
+> § 2º Os contribuintes poderão confessar, no prazo de 60 (sessenta) dias, contado da data de admissão ao Confia, e, se for o caso, pagar o tributo devido e os juros de mora relativos a crédito tributário que não tenha sido constituído, sem a incidência da multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, e da multa de ofício prevista no inciso I do caput do art. 44 da referida Lei.
+
+> [!quote]- Texto literal: Art. 25 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 25. No âmbito dos processos referidos no art. 24 desta Lei Complementar, a RFB poderá conceder prazo para que o contribuinte reconheça débitos e apresente plano de regularização em até 120 (cento e vinte) dias, contados da data da ciência do ato que formalizar o entendimento da RFB.
+>
+> § 1º O débito reconhecido na forma do caput será consolidado e poderá ser quitado mediante pagamento de 30% (trinta por cento) de entrada e o restante em até 60 (sessenta) prestações mensais e sucessivas.
+>
+> § 2º O valor de cada prestação mensal, por ocasião do pagamento, será acrescido de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulada mensalmente, calculados a partir do mês subsequente ao da consolidação até o mês anterior ao do pagamento, e de 1% (um por cento) de juros de mora relativamente ao mês em que o pagamento for efetuado.
+>
+> § 3º O deferimento pela RFB do plano de regularização apresentado pelo contribuinte, na forma do caput deste artigo, implica aceitação plena e irretratável de todas as condições estabelecidas nesta Lei Complementar e em sua regulamentação, de modo a constituir confissão irrevogável e irretratável dos créditos abrangidos, nos termos dos arts. 389 a 395 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+>
+> § 4º Não incide a multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, para a regularização realizada dentro dos prazos previstos neste artigo.
+
+> [!quote]- Texto literal: Art. 26 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 26. No âmbito dos processos referidos no art. 24 desta Lei Complementar, o crédito tributário correspondente à divergência de entendimentos que subsistir entre a RFB e o contribuinte será constituído por lançamento de ofício.
+>
+> § 1º O procedimento para o lançamento de ofício a que se refere o caput deste artigo será realizado com base no conhecimento decorrente dos processos de revelação ou de monitoramento, sendo vedada a solicitação de documentos já apresentados à RFB.
+>
+> § 2º No lançamento de ofício decorrente dos processos de revelação a que se refere o inciso I do caput do art. 24 desta Lei Complementar, não incidirão:
+>
+> I - a multa de ofício prevista no inciso I do caput do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996;
+>
+> II - a multa por descumprimento de obrigação acessória prevista no art. 43 da Lei nº 9.430, de 27 de dezembro de 1996, relacionada à divergência sobre a obrigação principal.
+>
+> § 3º Após a ciência da decisão administrativa definitiva que considerar devido o tributo, no caso de lançamento de ofício decorrente dos processos de revelação a que se refere o inciso I do caput do art. 24 desta Lei Complementar:
+>
+> I - a multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, incidirá após o prazo de 30 (trinta) dias, contado da data da ciência;
+>
+> II - os eventuais créditos tributários não constituídos serão lançados com aplicação da multa de ofício prevista no inciso I do caput do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996.
+>
+> § 4º No lançamento de ofício decorrente dos processos de monitoramento a que se refere o inciso II do caput do art. 24 desta Lei Complementar:
+>
+> I - aplica-se, de forma individual e cumulativa, 20% (vinte por cento) de redução sobre a multa de ofício prevista no inciso I do caput do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996, nos casos em que:
+>
+> a) o contribuinte não tiver sido autuado anteriormente pela RFB em relação ao mesmo tema;
+>
+> b) o entendimento do contribuinte sobre a legislação tributária estiver fundamentado em decisões dos tribunais superiores; e
+>
+> c) o valor correspondente à divergência não ultrapassar 10% (dez por cento) do total daquele tributo devido no ano-calendário anterior;
+>
+> II - não se aplica o disposto nos §§ 1º e 2º do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996.
+>
+> § 5º O contribuinte, enquanto estiver admitido no Confia, não estará sujeito à qualificação de devedor contumaz, conforme definido na Seção II do Capítulo III desta Lei Complementar.
+
+> [!quote]- Texto literal: Art. 28 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 28. O contribuinte será excluído do Confia se:
+>
+> I - deixar de atender aos critérios de adesão de que trata o art. 27 desta Lei Complementar ou ao disposto nos incisos I e II do parágrafo único do art. 19 desta Lei Complementar;
+>
+> II - não observar os princípios de que trata o art. 20 desta Lei Complementar;
+>
+> III - agir com má-fé ou praticar fraude ou simulação.
+>
+> § 1º As condutas previstas nos arts. 71 a 73 da Lei nº 4.502, de 30 de novembro de 1964, e no § 2º do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996, configuram hipóteses de exclusão do Confia.
+>
+> § 2º A exclusão será feita mediante comunicação ao contribuinte, da qual constarão o relato dos fatos e a data da sua ocorrência.
+>
+> § 3º A exclusão, formalizada mediante a edição de ato declaratório executivo, terá como termo inicial a data da prática do ato ou da ocorrência dos fatos a que se refere o § 2º deste artigo.
+>
+> § 4º Do ato declaratório executivo a que se refere o § 3º deste artigo caberá interposição de recurso nos termos da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo Federal).
+>
+> § 5º Para contribuintes excluídos do Confia, voltarão a ser aplicados a majoração e o aumento no percentual de multas, previstos respectivamente nos §§ 1º e 2º do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996.
+>
+> § 6º Não implicará anulação ou revogação do ato declaratório executivo de que trata o § 3º deste artigo o julgamento que tenha considerado total ou parcialmente procedente a impugnação, nos termos do Decreto nº 70.235, de 6 de março de 1972, do auto de infração para exigência de tributos lavrado em decorrência dos fatos que motivaram a exclusão do Confia.
+>
+> § 7º O contribuinte excluído do Confia poderá ser readmitido após 2 (dois) anos da data de publicação do ato declaratório de exclusão, desde que observados os requisitos para adesão e comprovada a adoção de medidas adequadas e suficientes para corrigir a situação que motivou a sua exclusão.
+
+**Sintonia (arts. 30 a 32)**
+- Concede benefícios por **classificação**, com base em 4 critérios: regularidade cadastral; regularidade no recolhimento; cumprimento tempestivo das obrigações acessórias; exatidão das declarações e escriturações (art. 30).
+- Erro material: revisão a pedido justificado, com recurso pela Lei 9.784 (§§ 1º e 2º). A classificação é de <mark>conhecimento exclusivo do contribuinte</mark> e só se divulga com autorização (§ 3º), **salvo** a de maior grau, que independe de autorização (§ 4º).
+- **Prioridade**, proporcional à classificação (art. 31): pedidos de restituição, ressarcimento ou reembolso; atendimento presencial ou virtual; seminários, capacitações e fóruns. No empate, o pedido mais antigo (§ 1º).
+- **Autorregularização** (art. 32): para quem tem bom histórico de pagamento, mas capacidade de pagamento <mark>reduzida momentaneamente</mark>, quanto a débitos de declaração constitutiva não pagos no vencimento. Sobrou só o inciso II: <mark>até 60 meses</mark> para as contribuições do art. 195, I, "a", e II, da CF (os incisos I e III e os §§ 1º, 3º e 4º foram vetados). A capacidade reduzida se avalia com o grau de recuperabilidade da Lei 13.988/2020, art. 14, parágrafo único (§ 2º).
+
+> [!quote]- Texto literal: Art. 32 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 32. No Programa Sintonia, é permitida a autorregularização para os sujeitos passivos com bom histórico de pagamento tributário, mas com capacidade de pagamento reduzida momentaneamente, em relação a débitos constantes de declaração constitutiva de crédito tributário para os quais não houve pagamento até o vencimento, com gradação conforme a classificação do sujeito passivo no Programa, nos seguintes termos:
+>
+> I - (VETADO);
+>
+> II - prazo de até 60 (sessenta) meses para quitação de débitos relativos às contribuições sociais previstas na alínea “a” do inciso I e no inciso II do caput do art. 195 da Constituição Federal;
+>
+> III - (VETADO).
+>
+> § 1º (VETADO).
+>
+> § 2º A capacidade de pagamento reduzida deve ser considerada em conjunto com o grau de recuperabilidade das dívidas previsto no parágrafo único do art. 14 da Lei nº 13.988, de 14 de abril de 2020.
+>
+> § 3º (VETADO).
+>
+> § 4º (VETADO).
+
+**Programa OEA (arts. 33 a 39)**
+- **Objetivo** (art. 33): fortalecer a segurança da cadeia de suprimentos internacional e estimular o cumprimento voluntário da legislação aduaneira, com facilitação para importação, exportação e trânsito aduaneiro. Os critérios ficam em ato da RFB, que considera o histórico de cumprimento, a gestão de registros, a solvência e a regularidade fiscal, a segurança da cadeia, a gestão de riscos de conformidade e a caracterização como devedor contumaz, que <mark>veda a adesão</mark> (parágrafo único, VI).
+- **Adesão** (art. 34): voluntária, por autorização, em <mark>caráter precário e por prazo indeterminado</mark>. O certificado é monitorado, e a RFB pode fixar ações corretivas em até <mark>60 dias</mark> (art. 35).
+- **Exclusão** (art. 36): processo administrativo aberto depois do prazo das ações corretivas; comunicação de preferência eletrônica, no domicílio tributário eletrônico; ciência presumida em <mark>15 dias</mark> da entrega; após a ciência, o interveniente <mark>perde as medidas de facilitação</mark>; impugnação em <mark>30 dias</mark>, e sem ela há revelia e exclusão; recurso da decisão de 1ª instância em <mark>20 dias, sem efeito suspensivo</mark>; regularização antes da ciência do julgamento do recurso arquiva o processo; o OEA que vira devedor contumaz <mark>deve ser excluído</mark>; exclusão de ofício ou a pedido.
+- **Competências da RFB** (art. 37): critérios, modalidades, níveis, intervenientes certificáveis, importação por conta e ordem ou por encomenda de operador certificado, monitoramento, certificação e rito de exclusão; acordos de reconhecimento mútuo; integração de órgãos federais, estaduais e distritais. As medidas de facilitação incluem <mark>menor índice de verificação</mark>, <mark>liberação mais célere</mark> e <mark>pagamento diferido</mark> dos tributos da importação (§ 1º), sem prejuízo de penalidades nem da representação fiscal para fins penais (§ 2º).
+- **Pagamento diferido** (art. 38): Imposto de Importação, IPI-importação, PIS/Pasep-Importação, Cofins-Importação, Cide-Combustíveis e Taxa Siscomex. A RFB **pode estender** ao AFRMM, à taxa do Mercante e aos direitos antidumping, compensatórios e salvaguardas (§ 1º). Pagamento até o <mark>20º dia do mês subsequente</mark> ao registro da declaração de importação (§ 2º); quem atrasa perde o diferimento nas declarações seguintes até se regularizar (§ 3º).
+- **Estímulo à conformidade aduaneira** (art. 39): pedidos de esclarecimento e comunicação de indícios de irregularidade, corrigíveis por **autorregularização**, vedada se houver **intuito doloso**; essas medidas <mark>não iniciam procedimento fiscal nem tiram a espontaneidade</mark> (§ 3º).
+
+> [!quote]- Texto literal: Art. 33 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 33. O Programa OEA tem como objetivo fortalecer a segurança da cadeia de suprimentos internacional e estimular o cumprimento voluntário da legislação aduaneira, por meio de medidas de facilitação do comércio que simplifiquem e agilizem as formalidades e os procedimentos de importação, exportação e trânsito aduaneiro de bens, para os intervenientes que atendam a critérios específicos definidos em ato normativo editado pela RFB.
+>
+> Parágrafo único. A RFB deverá considerar, na definição dos critérios específicos a que se refere o caput deste artigo, em relação ao interveniente:
+>
+> I - o histórico de cumprimento da legislação aduaneira e correlata;
+>
+> II - a existência de sistema de gestão de registros que permita o controle interno de suas operações;
+>
+> III - a solvência financeira e a regularidade fiscal;
+>
+> IV - a segurança da cadeia de suprimentos;
+>
+> V - a existência de sistema de gestão de riscos de conformidade para cumprimento da legislação aduaneira em suas operações de comércio exterior; e
+>
+> VI - a caracterização como devedor contumaz, conforme definido no Capítulo III desta Lei Complementar, caso em que será vedada a adesão ao Programa OEA.
+
+> [!quote]- Texto literal: Art. 36 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 36. Encerrado o prazo estabelecido para a implementação das ações referidas no parágrafo único do art. 35 e constatado o não atendimento dos critérios específicos de que trata o art. 33, será instaurado processo administrativo para exclusão do interveniente do Programa OEA.
+>
+> § 1º A comunicação da abertura do processo administrativo para a exclusão a que se refere o caput deste artigo será efetuada, preferencialmente, por meio eletrônico, com prova de recebimento, mediante envio ao domicílio tributário eletrônico do interveniente.
+>
+> § 2º Considera-se cientificado o interveniente no prazo de 15 (quinze) dias, contado da data registrada no comprovante de entrega da comunicação a que se refere o § 1º deste artigo.
+>
+> § 3º Após a ciência da abertura do processo de exclusão, fica vedado ao interveniente usufruir das medidas de facilitação do comércio constantes do Programa OEA referidas no art. 37 desta Lei Complementar.
+>
+> § 4º Caberá impugnação do procedimento de exclusão, a ser apresentada no prazo de 30 (trinta) dias, contado da data da ciência a que se refere o § 1º ou o § 2º deste artigo, o que ocorrer primeiro.
+>
+> § 5º Caso o interveniente não apresente a impugnação no prazo previsto no § 4º deste artigo, fica caracterizada a revelia e configurada a sua exclusão do Programa OEA.
+>
+> § 6º Durante a análise da impugnação a que se refere o § 4º deste artigo, poderão ser realizadas diligências e perícias necessárias à elucidação dos fatos.
+>
+> § 7º Caso a decisão de primeira instância seja desfavorável ao interveniente, caberá interposição de recurso, sem efeito suspensivo, no prazo de 20 (vinte) dias, contado da data da ciência do interveniente.
+>
+> § 8º Caso o interveniente se regularize antes da data da ciência da decisão do julgamento do recurso, o processo de exclusão será arquivado por perda de objeto, afastada a aplicação do disposto no § 3º deste artigo.
+>
+> § 9º Caso o contribuinte que integra o Programa OEA torne-se devedor contumaz, conforme definido no Capítulo III desta Lei Complementar, deverá ser excluído deste Programa.
+>
+> § 10. A exclusão do Programa OEA será feita de ofício ou por solicitação do interveniente certificado.
+
+> [!quote]- Texto literal: Art. 38 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 38. O pagamento diferido a que se refere o inciso III do § 1º do art. 37 desta Lei Complementar abrange os seguintes tributos, calculados de acordo com a legislação aplicável à data de ocorrência dos respectivos fatos geradores:
+>
+> I - Imposto de Importação;
+>
+> II - Imposto sobre Produtos Industrializados (IPI) incidente na importação;
+>
+> III - Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público incidente na Importação de Produtos Estrangeiros ou Serviços (PIS/Pasep-Importação);
+>
+> IV - Contribuição Social para o Financiamento da Seguridade Social devida pelo Importador de Bens Estrangeiros ou Serviços do Exterior (Cofins-Importação);
+>
+> V - Contribuição de Intervenção no Domínio Econômico incidente sobre a importação e a comercialização de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível (Cide-Combustíveis); e
+>
+> VI - Taxa de Utilização do Sistema Integrado de Comércio Exterior (Siscomex).
+>
+> § 1º A RFB poderá estender o diferimento referido no caput deste artigo aos seguintes tributos e encargos:
+>
+> I - Adicional ao Frete para Renovação da Marinha Mercante (AFRMM);
+>
+> II - Taxa de Utilização do Sistema de Controle de Arrecadação do Adicional ao Frete para Renovação da Marinha Mercante; e
+>
+> III - direitos antidumping, medidas compensatórias e salvaguardas incidentes na importação.
+>
+> § 2º O pagamento a que se refere o caput deste artigo poderá ser efetuado até o 20º (vigésimo) dia do mês subsequente ao do registro da declaração de importação ou até o dia útil imediatamente posterior.
+>
+> § 3º Caso o OEA não efetue o pagamento dos tributos diferidos até a data estabelecida no § 2º deste artigo, fica vedado o diferimento do pagamento dos tributos para todas as declarações de importação posteriores à referida data, até que seja regularizada a situação.
+
+> [!tip]- Lupa: Confia × Sintonia × OEA
+> **A ideia:** são três portas de conformidade da RFB. O Confia é um **acordo** (a empresa adere e cumpre um plano de trabalho); o Sintonia é uma **nota** (a RFB classifica e dá prioridade); o OEA é uma **certificação** aduaneira (a RFB autoriza e facilita o despacho).
+>
+> | | Confia | Sintonia | OEA |
+> | --- | --- | --- | --- |
+> | Quem | PJ com governança e gestão de conformidade, nos critérios do art. 27 | Contribuintes classificados pelos 4 critérios do art. 30 | Intervenientes no comércio exterior |
+> | Como entra | Adesão voluntária | Classificação feita pela RFB | Autorização precária, por prazo indeterminado |
+> | O que ganha | Canal próprio, renovação colaborativa de certidão, confissão em 60 dias sem multa, multas menores; não vira devedor contumaz | Prioridades (art. 31) e até 60 meses para as contribuições (art. 32) | Menor verificação, liberação célere, pagamento diferido |
+> | Como sai | Ato declaratório executivo, com efeito desde o fato; volta após 2 anos | Cancelamento do selo (art. 44) | Processo de exclusão: 30 dias para impugnar, 20 para recorrer, sem efeito suspensivo |
+> | Selo (art. 40) | 1 ano | 1 ano, só no maior grau | Até 4 anos |
+> | Devedor contumaz | Não pode ser qualificado enquanto está no programa | Perde o selo | Não pode aderir; se virar, é excluído |
+>
+> **O erro clássico:** tratar o Confia como obrigatório para grandes contribuintes; trocar os 60 dias da confissão (art. 24, § 2º) pelos 120 dias do plano (art. 25); dar efeito suspensivo ao recurso do OEA; dizer que as medidas do art. 39 iniciam o procedimento fiscal.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)]]: o OEA no Regulamento Aduaneiro e no despacho.
+> - [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]: CND e CPEND, objeto da renovação colaborativa do art. 22.
+> - [[P2 - Direito Tributário#Sucessão empresarial, denúncia espontânea e responsabilidade do sócio]]: espontaneidade e início do procedimento fiscal, que as medidas do art. 39 não afetam.
+> - [[P2 - Direito Previdenciário#Recolhimento fora do prazo: juros Selic, multa de mora, multa de ofício (pós-Lei 14.689/2023), agravamento e reduções (Lei 9.430/1996, arts. 44 e 61; RPS, art. 289)]]: as multas de mora (art. 61) e de ofício (art. 44), com a qualificação pelos arts. 71 a 73 da Lei 4.502/1964, que o Confia afasta ou reduz.
+
+### Código de Defesa do Contribuinte: selos de conformidade, alterações em outras leis e vigência (LC 225/2026, arts. 40 a 58)
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 0]
+
+*(LC 225/2026, Capítulo IV, Seções IV e V, e Capítulo V; texto do Planalto em `inbox/LC 225-2026 (Planalto).pdf`.)*
+
+**Selos de Conformidade Tributária e Aduaneira, SCTA (art. 40):**
+
+| Selo | Para quem | Validade |
+| --- | --- | --- |
+| Selo Confia | Admitidos no Confia | <mark>1 ano</mark>, renovado anualmente sem pedido, mantidas as condições |
+| Selo Sintonia | Classificados no **maior grau** do Sintonia | <mark>1 ano</mark>, renovado do mesmo modo |
+| Selo OEA | Certificados no Programa OEA | <mark>Até 4 anos</mark>, com revalidação (renovação da autorização do art. 34, que pode ser antecipada conforme o monitoramento) |
+
+**Benefícios dos selos Confia e Sintonia (art. 41)**, que não alcançam o Selo OEA:
+- (I) **bônus de adimplência fiscal**: desconto de <mark>1% no pagamento à vista da CSLL</mark> até o vencimento, só depois de <mark>12 meses</mark> com o selo (§ 1º); mais 1 ponto percentual a cada 12 meses adicionais, <mark>até 3%</mark> (§ 2º); limite anual de <mark>R$ 250 mil no 1º ano, R$ 500 mil no 2º e R$ 1 milhão a partir do 3º</mark> (§ 3º); a parte não usada não passa para o período seguinte (§ 4º); o bônus não entra na base de cálculo de nenhum tributo (§ 5º); <mark>não vale para o Simples Nacional</mark> (§ 6º);
+- (II) vedação de registro ou averbação de **arrolamento de bens e direitos**, <mark>salvo na preparação de medida cautelar fiscal</mark>;
+- (III) preferência como **critério de desempate** em licitação, respeitada a das microempresas e empresas de pequeno porte (LC 123/2006, art. 44);
+- (IV) priorização de demandas perante a administração tributária federal.
+
+> [!quote]- Texto literal: Art. 40 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 40. São instituídos os seguintes Selos de Conformidade Tributária e Aduaneira (SCTA), a serem concedidos no âmbito dos programas previstos nesta Lei Complementar:
+>
+> I - Selo Confia, para os contribuintes admitidos no Confia;
+>
+> II - Selo Sintonia, para os contribuintes classificados no maior grau de classificação de conformidade do Sintonia; e
+>
+> III - Selo OEA, para os intervenientes certificados no Programa OEA.
+>
+> § 1º Os selos de que tratam os incisos I e II do caput deste artigo terão validade de 1 (um) ano e, mantidas as condições de concessão, serão renovados anualmente, por igual prazo, independentemente de solicitação.
+>
+> § 2º O selo de que trata o inciso III do caput deste artigo terá validade de até 4 (quatro) anos e será submetido ao procedimento de revalidação.
+>
+> § 3º O procedimento de revalidação de que trata o § 2º deste artigo: I - consiste na renovação da autorização de que trata o art. 34 desta Lei Complementar; e
+>
+> II - poderá ser antecipado, a critério da unidade da RFB competente e conforme resultado das atividades de monitoramento de que trata o art. 35 desta Lei Complementar.
+
+> [!quote]- Texto literal: Art. 41 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 41. Os contribuintes detentores dos selos de que tratam os incisos I e II do caput do art. 40 desta Lei Complementar farão jus aos seguintes benefícios:
+>
+> I - fruição do bônus de adimplência fiscal, correspondente ao desconto de 1% (um por cento) no pagamento à vista do valor devido da CSLL até a data de vencimento;
+>
+> II - vedação ao registro ou à averbação de arrolamento de bens e direitos em órgãos de registro, exceto nos casos de preparação de proposição de medida cautelar fiscal;
+>
+> III - preferência de contratação, como critério de desempate em processos licitatórios, respeitada a preferência das microempresas e empresas de pequeno porte prevista no art. 44 da Lei Complementar nº 123, de 14 de dezembro de 2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte); e
+>
+> IV - priorização de demandas ou pedidos efetuados perante a administração tributária federal, respeitadas as demais prioridades definidas na legislação.
+>
+> § 1º O benefício previsto no inciso I do caput deste artigo somente será concedido após, no mínimo, 12 (doze) meses de detenção dos selos.
+>
+> § 2º O percentual previsto no inciso I do caput deste artigo será acrescido de 1 (um) ponto percentual para cada período adicional de 12 (doze) meses em que o contribuinte mantiver os selos referidos no caput deste artigo, até o limite de 3% (três por cento).
+>
+> § 3º O bônus de adimplência fiscal será limitado aos seguintes valores:
+>
+> I - R$ 250.000,00 (duzentos e cinquenta mil reais) anuais, no primeiro ano do benefício;
+>
+> II - R$ 500.000,00 (quinhentos mil reais) anuais, no segundo ano do benefício;
+>
+> III - R$ 1.000.000,00 (um milhão de reais) anuais, a partir do terceiro ano do benefício.
+>
+> § 4º A parcela do bônus de adimplência fiscal não aproveitada em determinado período de apuração não se estenderá a períodos posteriores.
+>
+> § 5º O bônus de adimplência fiscal não será computado na apuração de base de cálculo de quaisquer tributos.
+>
+> § 6º O benefício previsto no inciso I do caput deste artigo não se aplica às pessoas jurídicas tributadas pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte).
+
+**Informação prévia (art. 42):** quem tem os selos Confia ou Sintonia recebe antes as informações sobre indício de infração e para renovar certidões; pode se regularizar <mark>sem multa de mora em 60 dias</mark> da ciência da inconformidade (§ 1º); passado o prazo, as multas são devidas desde o vencimento original (§ 2º).
+
+**Cancelamento (arts. 43 a 45):** o Selo Confia cai com a exclusão do Confia (art. 28); o Selo OEA, com a exclusão do OEA (art. 36). O Selo Sintonia é cancelado **de ofício** se houver: medida cautelar fiscal concedida contra o contribuinte; inadimplência de créditos vencidos após o prazo da intimação de cobrança; falência ou extinção por liquidação; situação cadastral irregular não regularizada em <mark>30 dias</mark> da ciência; enquadramento como devedor contumaz. Cabe recurso pela Lei 9.784/1999.
+
+> [!quote]- Texto literal: Art. 42 e Art. 44 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 42. Os contribuintes detentores dos selos de que tratam os incisos I e II do caput do art. 40 desta Lei Complementar receberão previamente:
+>
+> I - informações e orientações acerca de indício da prática de infração à legislação tributária e aduaneira; e
+>
+> II - informação para fins de renovação das certidões de regularidade fiscal.
+>
+> § 1º Na hipótese prevista no inciso I do caput deste artigo, os contribuintes poderão optar por regularizar sua situação fiscal, sem incidência da multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, no prazo de 60 (sessenta) dias, contado da data da ciência da inconformidade.
+>
+> § 2º Encerrado o prazo previsto no § 1º deste artigo, as multas serão devidas desde o vencimento original do tributo, ressalvadas as disposições específicas do Confia e observada a legislação de regência.
+>
+> Art. 44. O Selo Sintonia será cancelado de ofício nas hipóteses de:
+>
+> I - concessão de medida cautelar fiscal em desfavor do contribuinte;
+>
+> II - inadimplência de créditos tributários vencidos e na situação de devedor, após decorrido o prazo da intimação de cobrança;
+>
+> III - decretação de falência ou extinção, pela liquidação, da pessoa jurídica;
+>
+> IV - situação cadastral irregular, não regularizada em 30 (trinta) dias após sua ciência;
+>
+> V - enquadramento do contribuinte como devedor contumaz, conforme definido no Capítulo III desta Lei Complementar.
+>
+> Parágrafo único. Da decisão que cancelar o Selo Sintonia caberá interposição de recurso nos termos da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo Federal).
+
+**Disposições gerais (arts. 46 e 47):** quem está no Confia tem os benefícios do **maior grau do Sintonia** e preferência sobre os participantes do Sintonia nas prioridades do art. 31 e do art. 41, III e IV. A RFB regulamenta o funcionamento dos programas e dos selos.
+
+**Alterações em outras leis (arts. 48 a 56):**
+
+| Art. da LC 225 | Lei alterada | O que mudou | Onde o cofre trata |
+| --- | --- | --- | --- |
+| 48 | Lei 10.522/2002, art. 2º | Devedores contumazes entram no Cadin (VI); os demais entes informam o Ministério da Fazenda (§§ 10 e 11) | [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]] |
+| 49 | Código Penal, arts. 168-A e 337-A | §§ 5º e 6º: a extinção da punibilidade não vale para o agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin | Penal e Previdenciário |
+| 50 | Lei 9.249/1995, art. 34 | §§ 3º e 4º: mesma vedação para a extinção pelo pagamento | Penal |
+| 51 | Lei 9.430/1996, art. 83 | §§ 5º e 7º: os §§ 1º a 4º não valem nas hipóteses de vedação legal de parcelamento nem para o contumaz | Penal |
+| 52 | Lei 9.478/1997 (Lei do Petróleo), art. 8º | Capital social mínimo, integralizado em moeda, para revenda (R$ 1 mi), distribuição (R$ 10 mi) e produção (R$ 200 mi) de combustíveis líquidos; prova da origem dos recursos e do titular efetivo | (não está em outra nota) |
+| 53 | Lei 10.684/2003, art. 9º | §§ 3º e 4º: suspensão e extinção não valem para o contumaz | Penal |
+| 54 | Lei 11.941/2009, art. 69 | §§ 2º e 3º: suspensão da pretensão punitiva e extinção não valem para o contumaz | (não está em outra nota) |
+| 55 | Lei 12.865/2013, art. 6º | § 6º: arranjos e instituições de pagamento sujeitos a obrigações acessórias definidas em regulamento | (não está em outra nota) |
+| 56 | Lei 10.637/2002 | Revoga o art. 38 | (não está em outra nota) |
+
+Em todas as vedações penais, deixar de ser devedor contumaz <mark>não afasta a vedação</mark> quanto aos atos praticados enquanto ele era assim considerado.
+
+**Adaptação e vigência (arts. 57 e 58):** União, Estados, DF e Municípios adaptam suas leis em <mark>até 1 ano</mark> da entrada em vigor (art. 57). A LC entra em vigor <mark>90 dias após a publicação</mark> quanto ao Confia, ao Sintonia e aos selos (arts. 19 a 32 e 40 a 47) e <mark>na data da publicação</mark> quanto ao resto, inclusive o devedor contumaz e o Programa OEA (art. 58).
+
+> [!quote]- Texto literal: Art. 57 e Art. 58 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 57. A União, os Estados, o Distrito Federal e os Municípios adaptarão suas respectivas legislações ao disposto nesta Lei Complementar, no prazo máximo de 1 (um) ano a partir de sua entrada em vigor.
+>
+> Art. 58. Esta Lei Complementar entra em vigor:
+>
+> I - 90 (noventa) dias após a data de sua publicação, quanto à instituição dos Programas Confia e Sintonia e dos selos de conformidade de que tratam os arts. 19 a 32 e 40 a 47 desta Lei Complementar, respectivamente; e
+>
+> II - na data de sua publicação, quanto aos demais dispositivos.
+
+> [!tip]- Lupa: os números dos selos
+> **A ideia:** os selos são o "prêmio" visível dos programas; o dinheiro (bônus na CSLL) só vem para Confia e Sintonia, e só depois de um ano.
+>
+> **O passo a passo:** (1) validade: Confia e Sintonia, **1 ano** com renovação automática; OEA, **até 4 anos** com revalidação. (2) bônus: **1%** da CSLL à vista, a partir de **12 meses** com o selo, subindo **1 ponto por ano** até **3%**; teto de **R$ 250 mil, R$ 500 mil e R$ 1 milhão**; nada de Simples Nacional. (3) regularização sem multa de mora em **60 dias** (art. 42). (4) vigência: Confia, Sintonia e selos em **90 dias**; o resto, inclusive o OEA, na publicação.
+>
+> **O erro clássico:** dar o bônus de adimplência ao Selo OEA (o art. 41 só fala dos selos dos incisos I e II do art. 40); dizer que o bônus vale desde a concessão do selo; aplicar a vacância de 90 dias ao devedor contumaz ou ao OEA.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: o quadro das alterações penais (arts. 48 a 53).
+> - [[P2 - Direito Tributário#5. Medida Cautelar Fiscal]]: a cautelar, ressalva da vedação de arrolamento (art. 41, II) e causa de cancelamento do Selo Sintonia (art. 44, I).
+> - [[P2 - Legislação Tributária Federal#CSLL: base constitucional, princípios, contribuintes e imunidades (CF, art. 195, I, c, §§ 6º e 7º; Lei 7.689/1988, arts. 1º, 4º e 6º)]]: o tributo sobre o qual incide o bônus de adimplência.
+
 ### Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)
 - [ ] status [dom:: 3] [peso:: 3] [prova:: 3]
 
