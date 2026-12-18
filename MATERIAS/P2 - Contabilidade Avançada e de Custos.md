@@ -1746,6 +1746,14 @@ O valor nominal da dívida é lançado no passivo e o <mark class="prova" style=
 > **A armadilha:** Calcular a depreciação sobre o valor nominal a prazo (50.000 / 5 = 10.000) ou esquecer de apropriar os juros como despesa financeira.
 > **Como resolver:** Ative o bem pelo preço à vista (base de depreciação) e aproprie a diferença como despesa financeira pro rata temporis.
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q32 (gab. B · oficial, definitivo)
+> **Como cobrou:** Tarde) — Compra de estoque a prazo com AVP (CPC 12) — Lançar os R$ 2.000 de juros embutidos diretamente como despesa no momento da compra (afetando o PL), em vez de conta retificadora do passivo.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q32]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q66 (gab. E · oficial, definitivo)
+> **Como cobrou:** DFC (CPC 03) + AVP (CPC 12) — juros embutidos em compra a prazo — Classificar os R$ 1.700 inteiros como Operacional (A) ignorando os juros embutidos (AVP) e a política declarada da empresa na DFC.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q66]]
+
 #### C) Venda Mista (Parcela à Vista + Parcela a Prazo de Longo Prazo)
 Se a venda tiver uma entrada em dinheiro e o saldo parcelado:
 - A parcela à vista ingressa imediatamente no caixa e compõe a receita de vendas pelo valor facial.
@@ -2056,7 +2064,7 @@ O valor justo atua como base obrigatória ou facultativa em múltiplos pronuncia
 > - FGV, DPE-MT 2015 (Contador) → na ausência de mercado principal, presume-se a transação **no mercado mais vantajoso** (gab. A, PDF 29 p. 30; repetida na p. 15).
 
 ### - Políticas, erros e estimativas contábeis (CPC 23);
-- [x] status [dom:: 2] [peso:: 3] [prova:: 7] ✅ 2026-11-03
+- [x] status [dom:: 2] [peso:: 3] [prova:: 8] ✅ 2026-11-03
 
 Objetivo do CPC 23: melhorar relevância e confiabilidade das demonstrações e permitir **comparabilidade** ao longo do tempo e com outras entidades.
 
@@ -2186,8 +2194,12 @@ Quando for impraticável determinar o efeito em períodos anteriores, aplica-se 
 > - FGV, SEFAZ 2022 (Técnico de Arrecadação) → troca de PEPS por custo médio e correção de erro no caixa: as duas aparecem na **DMPL** (gab. D, PDF 32 p. 34).
 > - FGV, TRT 2022 (Analista Judiciário) → mudança de PEPS na DVA: **ajustar o CMV de X1 e de X2** (gab. C, PDF 32 p. 34).
 
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q53 (gab. C · oficial, definitivo)
+> **Como cobrou:** Políticas contábeis, estimativas e retificação de erro (CPC 23) — Aplicar retrospectivamente mudança de estimativa (PECLD/VRL) ou prospectivamente retificação de erro/mudança de política.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q53]]
+
 ### - Receita com Contrato com Cliente (CPC 47)
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q64 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -2216,6 +2228,14 @@ O CPC 47 aplica-se a todos os contratos com clientes, **exceto:**
 - Contratos de seguro (CPC 50);
 - Instrumentos financeiros e direitos contratuais abrangidos pelos CPCs 18, 19, 35, 36 e 48;
 - Permutas não monetárias entre entidades do mesmo setor para facilitar vendas a clientes (ex.: permuta temporária de barris de petróleo entre refinarias para abastecer clientes regionais).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q27 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tarde) — Cartões-presente e breakage (CPC 47) — Antecipar para o mês da venda do cartão-presente (abril) a parcela esperada de não uso (30% = R$ 600). Sem entrega de mercadoria nem expiração do prazo, nada entra na DRE de abril.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q27]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q63 (gab. A · oficial, definitivo)
+> **Como cobrou:** Brinde promocional sem devolução — reconhecimento da despesa — Esquecer o desconto de 10% (daria R$ 150.000) ou diferir o custo dos brindes ao longo de 12 meses (D/E).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q63]]
 
 #### 1. Visão Geral: O Modelo dos 5 Passos (The 5-Step Model)
 
@@ -3146,7 +3166,7 @@ O CPC 48 permite duas faculdades excepcionais na data de aquisição inicial:
 > - [[ERRO CONTABILIDADE GERAL]]: erros recorrentes ao incluir variação de VJORA no resultado ou tentar aplicar valor justo em ativos ao custo amortizado.
 
 ### - Imobilizado (CPC 27);
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 **Art. 179, IV da LSA c/c CPC 27** — imobilizado são os direitos que tenham por objeto **bens corpóreos (tangíveis)** destinados a:
 
@@ -3157,6 +3177,10 @@ O CPC 48 permite duas faculdades excepcionais na data de aquisição inicial:
 - fins **administrativos**.
 
 Em todos os casos, espera-se utilizar por **mais de um período**.
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q60 (gab. B · oficial, definitivo)
+> **Como cobrou:** Custo inicial do Imobilizado (CPC 27) — Incluir treinamento, publicidade ou antivírus anual no custo do imobilizado, ou excluir software operacional essencial.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q60]]
 
 #### Itens peculiares
 
@@ -3215,6 +3239,10 @@ A FGV testa com frequência a fronteira entre o que as demonstrações **devem**
 > [!quote]- Literal: itens por segurança ou exigência ambiental (CPC 27, item 11; PDF 20 p. 23)
 > "Itens do ativo imobilizado podem ser adquiridos por razões de segurança ou ambientais. A aquisição de tal ativo imobilizado, embora não aumentando diretamente os futuros benefícios econômicos de qualquer item específico já existente do ativo imobilizado, pode ser necessária para que a entidade obtenha os benefícios econômicos futuros dos seus outros ativos. Esses itens do ativo imobilizado qualificam-se para o reconhecimento como ativo porque permitem à entidade obter benefícios econômicos futuros dos ativos relacionados acima dos benefícios que obteria caso não tivesse adquirido esses itens."
 
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q68 (gab. E · oficial, definitivo)
+> **Como cobrou:** NBC TG 27 (item 79) — divulgações encorajadas do imobilizado — Confundir o rol de divulgações encorajadas (item 79) com as obrigatórias (itens 73–74A).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q68]]
+
 #### Reconhecimento e avaliação inicial
 
 Reconhece quando for **provável** que os benefícios econômicos futuros fluirão para a entidade **e** o custo puder ser mensurado confiavelmente. Duas subcontas: **bens em operação** (já em uso) e **imobilizado em andamento** (ainda não operando).
@@ -3271,6 +3299,10 @@ Quando a própria empresa constrói seu imobilizado (ex.: galpão, linha de prod
 
 > [!quote]- Resumo (sem conferência literal): CPC 27, item 22
 > O custo de um ativo construído pela própria entidade é determinado utilizando os mesmos princípios de um ativo adquirido. Se a entidade fabrica ativos semelhantes para venda no curso normal dos negócios, o custo do ativo é geralmente o mesmo que o custo de produção de ativos para venda (ver CPC 16). Por conseguinte, quaisquer lucros internos são eliminados para se chegar a tais custos. Da mesma forma, custos anormais de desperdício de materiais, mão de obra ou outros recursos incorridos na fabricação de um ativo por conta própria não são incluídos no custo desse ativo. O CPC 20 estabelece critérios para o reconhecimento de juros como parte do valor contábil de um ativo construído pela própria entidade.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q65 (gab. B · oficial, definitivo)
+> **Como cobrou:** Custos de Empréstimos (NBC TG 20, item 19) — início da capitalização — Achar que a capitalização só começa quando iniciam as obras físicas (maio) ou a preparação do terreno (março).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q65]]
 
 #### Gastos posteriores à colocação em operação (CPC 27, itens 12 a 14)
 
@@ -3359,7 +3391,7 @@ Depreciação do imobilizado: [[#- Depreciação, Amortização e Exaustão;|se�
 > - FGV, RFB 2023 (Analista Tributário) → divulgação obrigatória pela NBC TG 27: **gastos reconhecidos no valor contábil do item durante a construção** (os demais itens são divulgação incentivada) (gab. B, PDF 20 p. 27).
 
 ### - Intangível (CPC 04);
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 6]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4715)
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q70 (gab. B · oficial)
@@ -3373,6 +3405,18 @@ Depreciação do imobilizado: [[#- Depreciação, Amortização e Exaustão;|se�
 > **Como resolver:** Intangível = bens incorpóreos destinados à manutenção da companhia, inclusive o fundo de comércio adquirido.
 
 Ativo **não monetário identificável e sem substância física**, mantido para uso na produção ou fornecimento de bens e serviços, para aluguel a terceiros ou para fins administrativos (Lei 6.404/76, art. 179, VI e CPC 04 (R1)). Subgrupo do Ativo Não Circulante criado pela Lei 11.638/2007 (que separou os bens corpóreos no Imobilizado e os incorpóreos no Intangível).
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q69 (gab. A · oficial, definitivo)
+> **Como cobrou:** Extinção do Ativo Diferido (Leis 11.638/07 e 11.941/09) — Reclassificar automaticamente gastos pré-operacionais do antigo diferido para Ativo Intangível (C).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q69]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q59 (gab. B · oficial, definitivo)
+> **Como cobrou:** Intangível gerado internamente — pesquisa × desenvolvimento (CPC 04) — Tentar reverter despesa de pesquisa de anos anteriores para o ativo quando o projeto se torna viável (vedado pelo CPC 04!).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q59]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q61 (gab. D · oficial, definitivo)
+> **Como cobrou:** Intangível com vida útil indefinida — não amortização (CPC 04) — Amortizar o intangível pelo prazo contratual de 4 anos ignorando a renovação a custo insignificante.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q61]]
 
 #### Critérios Cumulativos de Reconhecimento
 
@@ -3740,6 +3784,10 @@ As transações e dívidas contratadas em moeda estrangeira (dólar, euro) são 
 > **Enunciado:** Em 01/12/2016, uma empresa captou empréstimo bancário no valor de R$ 10.000.000, incorrendo em custos de transação de R$ 842.783, pagos à vista. O valor a ser devolvido é de R$ 14.902.948,90 em parcelas anuais, com taxa de custo efetivo de 10% a.a. No reconhecimento inicial em 01/12/2016, a empresa reconheceu:
 > **Comentário:** A captação líquida recebida no banco e o passivo líquido inicial são de: R$ 10.000.000 − R$ 842.783 = **R$ 9.157.217**. A diferença para o total a pagar (R$ 14.902.948,90 − R$ 9.157.217 = R$ 5.745.731,90) é lançada em conta retificadora do passivo (Encargos Financeiros a Transcorrer). Gabarito: B.
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q31 (gab. A · oficial, definitivo)
+> **Como cobrou:** Tarde) — Venda em moeda estrangeira e Resultado Bruto (CPC 02) — Misturar variação cambial (resultado financeiro) dentro da Receita Bruta / Resultado Bruto.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q31]]
+
 ## - Duplicatas Descontadas;
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -3875,7 +3923,7 @@ O tratamento contábil completo de provisões, passivos contingentes, ativos con
 👉 [[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|Provisões, Passivos e Ativos Contingentes (CPC 25)]].
 
 ## - Tributos sobre Lucro (CPC 32); e
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q4 (gab. E · oficial)
 > **Trecho usado:** "Um ativo fiscal diferido deve ser reconhecido para o registro de prejuízos fiscais não utilizados e créditos fiscais não utilizados na medida em que seja…"
@@ -4062,6 +4110,10 @@ Casos do PDF:
 > - FGV, ALE 2018 (Analista Legislativo) → prejuízo fiscal com perspectiva de lucro e multa indedutível: **R$ 8.160** (gab. D, PDF 35 p. 16).
 > - FGV, MP-AL 2018 (Contador) → lucro líquido com 34% e diferido reconhecido: **R$ 172.800** (gab. D, PDF 35 p. 19).
 > - FGV, DPE 2015 (Contador) → provisão trabalhista (temporária, gera diferido) e multa (permanente): lucro líquido de **R$ 59.000** (gab. B, PDF 35 p. 26).
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q52 (gab. A · oficial, definitivo)
+> **Como cobrou:** Tributos sobre o lucro (CPC 32) — IR corrente e diferido — Esquecer a trava de 30% na compensação de prejuízo fiscal e a diferença temporária de depreciação.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q52]]
 
 ### Lucro Presumido (IRPJ, cap. XIII do Perguntas e Respostas da RFB)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -4536,7 +4588,7 @@ Preferenciais e capitalização (Lei 6.404/1976, art. 17, p. 1):
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4728?indice=1&materia=4726)
     
 ### - Reservas de Lucros
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
 São **parte do PL** que representa lucro retido, **não distribuído** como dividendo. O guia organiza as sete pelo mnemônico **LECORE + I e D**, e o saldo das reservas de lucros, **exceto** contingências, incentivos fiscais e lucros a realizar, não pode ultrapassar o **Capital Social** (art. 199) — atingido o limite, a assembleia delibera entre integralizar/aumentar o CS ou distribuir dividendos.
 
@@ -4571,6 +4623,10 @@ Reversão       D – Reserva XXX (PL) / C – Lucros Acumulados (PL)
 ```
 
 Para compensar **Prejuízos Acumulados**, a ordem é obrigatória: **1º Lucros Acumulados → 2º Reservas de Lucros (todas) → 3º Reserva Legal**.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q64 (gab. B · oficial, definitivo)
+> **Como cobrou:** Reservas estatutárias — vedação de restringir dividendo obrigatório (Lei 6.404, art. 194) — Inverter a trava do art. 198 da Lei 6.404 (reservas estatutárias nunca podem restringir o dividendo mínimo obrigatório).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q64]]
 
 #### Reserva Legal
 
@@ -4915,7 +4971,7 @@ Conta **híbrida** do Patrimônio Líquido (pode ter saldo **devedor** ou **cred
 > **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q39]]
 
 ### - Ações em Tesouraria
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4733?indice=1&materia=4726)
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q8 (gab. B · oficial)
@@ -5013,6 +5069,10 @@ Conta **retificadora** do Patrimônio Líquido (apresenta saldo **devedor**), qu
 
 - [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4733?indice=1&materia=4726)
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q29 (gab. C · oficial, definitivo)
+> **Como cobrou:** Tarde) — Alienação de ações em tesouraria com prejuízo e custos de transação — Lançar prejuízo e custos de transação de ações em tesouraria na DRE (como receita/despesa) ou no Capital Social.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q29]]
     
 ### - Lucros e Prejuízos Acumulados
 - [ ] status [dom:: 2] [peso:: 3]
@@ -5191,6 +5251,10 @@ Isso vale tanto para o lado do **passivo** (provisão × passivo contingente) qu
 > - FGV, PC-AM 2021 (Perito Criminal) e TJDFT 2022 (Analista Judiciário) → perda provável sem estimativa confiável: **passivo contingente** (divulga) (gab. A, p. 64; gab. D, p. 68).
 > - FGV, CGM Rio 2023 (Contador) → ação remota sem divulgação, ação provável provisionada pela melhor estimativa (**30 milhões**, não os 50 pedidos) e obrigação não formalizada sem estimativa confiável divulgada (gab. D, p. 57).
 > - FGV, PGM Niterói 2023 (Analista Contábil) → montante a divulgar soma possível (100.000 e 200.000), provável sem confiabilidade (300.000) e provável reconhecida (28.000): **628.000**; o remoto fica fora (gab. D, p. 58–60).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q30 (gab. D · oficial, definitivo)
+> **Como cobrou:** Tarde) — Provisão indedutível (CPC 25) + IR/CSLL corrente (CPC 32) — Abater o Ativo Fiscal Diferido (R$ 5.100) do passivo tributário (daria R$ 23.500 — alternativa B!) ou incluir a causa possível (daria R$ 38.600 — alternativa E!).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q30]]
 
 #### Lançamentos
 
@@ -6356,6 +6420,10 @@ Ocorre quando o investidor já possuía uma participação societária pré-exis
 > **3. Onde o candidato erra e como a banca cobra:**
 > A banca cobra o impacto no resultado do período da transação: muitos candidatos calculam apenas o Goodwill e esquecem que a remensuração da participação prévia gerou um **ganho de R$ 80.000 na DRE**!
 
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q58 (gab. A · oficial, definitivo)
+> **Como cobrou:** Combinação de negócios em estágios — Step Acquisition (CPC 15) — Lançar a remensuração da participação prévia em Goodwill ou Reserva de Lucros em vez da DRE.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q58]]
+
 #### 7. Aquisição Reversa (CPC 15, itens B19 a B27)
 
 Ocorre em operações estruturadas (frequentemente envolvendo companhias de fachada ou abertura de capital inversa) onde:
@@ -6561,6 +6629,10 @@ $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompa
 > **3. Onde o candidato erra e como a banca cobra:**
 > - Erro 1: Eliminar o lucro total da venda (R$ 40.000), esquecendo que os 40% vendidos a terceiros já foram realizados e geraram lucro legítimo para o grupo.
 > - Erro 2: Atribuir a perda do LNR de venda upstream apenas à controladora, esquecendo de deduzir a fatia dos não controladores (PNC).
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q57 (gab. D · oficial, definitivo)
+> **Como cobrou:** Consolidação (CPC 36) — Lucros não realizados em estoques — Esquecer de somar a Participação dos Não Controladores (200) ou de eliminar o lucro não realizado das 2 unidades ainda em estoque (40).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q57]]
 
 #### 5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)
 
@@ -7028,7 +7100,7 @@ Ao adquirir participação avaliada por MEP com valor desembolsado superior ao p
 > - FGV, ALE-GO 2026 (Contador) → despesa de amortização do goodwill: incorreta, **o goodwill não é amortizado**; só o impairment passa pelo resultado (gab. A, p. 29).
 
 ## - Dividendos e Juros sobre Capital Próprio; e
-- [ ] status [dom:: 1] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 > [!example]- 🗺️ Mapa mental: 2. Declarado
 > ![[Mapa - DFC, dividendos e destino do lucro.excalidraw#^frame=fraf10d36676|700]]
@@ -7120,6 +7192,10 @@ O pagamento pode se limitar à parcela do lucro líquido já **realizada**, desd
 > § 5º Os lucros que deixarem de ser distribuídos nos termos do § 4º serão registrados como reserva especial e, se não absorvidos por prejuízos em exercícios subseqüentes, deverão ser pagos como dividendo assim que o permitir a situação financeira da companhia.
 >
 > § 6o Os lucros não destinados nos termos dos arts. 193 a 197 deverão ser distribuídos como dividendos. (Incluído pela Lei nº 10.303, de 2001)
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q25 (gab. B · oficial, definitivo)
+> **Como cobrou:** Tarde) — Dividendos a receber não declarados — A banca tenta confundir dividendo mínimo obrigatório (passivo antes da declaração formal em AGO) com dividendo adicional proposto (mantido no PL) e restringir a controladas.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q25]]
 
 ### Juros sobre o Capital Próprio (JCP — Lei 9.249/1995, art. 9º)
 Remuneração facultativa atribuída aos sócios ou acionistas com base no custo de oportunidade do capital próprio investido. 
@@ -7216,6 +7292,10 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3856)
 > **Como resolver:** Item não material se agrega a outros; as notas seguem uma ordem sistemática, com os exemplos do próprio pronunciamento.
 
 O **CPC 26 (R1) / NBC TG 26** estabelece a estrutura conceitual e operacional para a apresentação das demonstrações contábeis de propósito geral, assegurando comparabilidade tanto com períodos anteriores da própria entidade quanto com outras entidades (CPC 26 LDI SEFAZ-RS, p. 3-26, 75).
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q62 (gab. D · oficial, definitivo)
+> **Como cobrou:** NBC TG 26 (CPC 26) — vedação à compensação de saldos — Justificar a diretriz por 'plena autonomia da entidade' (E) em vez da razão normativa da compreensibilidade/fluxos futuros (D).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q62]]
 
 ### 1. Demonstrativos Contábeis Obrigatórios: Lei 6.404/76 × CPC 26 (R1)
 
@@ -7876,6 +7956,10 @@ CMV: cálculo e lançamento em [[#- Estoques (CPC 16)|Estoques]].
 
 ---
 
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q61 (gab. C · oficial, definitivo)
+> **Como cobrou:** Desconto financeiro concedido por antecipação de recebimento — Confundir desconto financeiro/condicional (despesa financeira) com desconto comercial/incondicional (dedução da receita bruta) ou perda.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q61]]
+
 ### Deduções da Receita Bruta — Pegadinhas Clássicas de Prova
 
 Cada linha de dedução possui regras estritas reiteradamente exploradas em provas:
@@ -8047,7 +8131,7 @@ O CPC 26 concede à entidade a faculdade de classificar suas despesas operaciona
 > - FGV, COMPESA 2018 (Técnico) → resultado de 2017 com venda à vista do estoque e despesas gerais: **R$ 37.000** (gab. A, PDF 7 p. 63).
 
 ## - Demonstração do Valor Adicionado (CPC 09);
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3858?indice=1&materia=4726)
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q6 (gab. D · oficial)
@@ -8062,6 +8146,10 @@ Demonstração contábil de base **macroeconômica** que evidencia a **riqueza g
 - **Dispensada** para as companhias fechadas (para estas, sua elaboração é meramente recomendada ou facultativa).
 - ⚠️ **Peculiaridade Brasileira:** a DVA **não é exigida pelas normas internacionais de contabilidade (IFRS / IASB)**. Trata-se de uma exigência societária brasileira e do Pronunciamento Técnico CPC 09.
 - **DVA Consolidada:** deve ser elaborada a partir das demonstrações consolidadas, evidenciando separadamente a parcela da riqueza atribuível à participação dos sócios não controladores.
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q56 (gab. C · oficial, definitivo)
+> **Como cobrou:** DVA (CPC 09) — Distribuição do Valor Adicionado ao Governo — Esquecer a perda na venda do terreno (10k) ou o rendimento financeiro (600) na apuração do IR.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q56]]
 
 #### Fundamento Macroeconômico e a Convergência com o PIB
 
@@ -8247,7 +8335,7 @@ A soma da distribuição (item 8) precisa **fechar** com o valor adicionado tota
 > - FGV, SEFAZ-RJ 2009 (Auditor Fiscal) → valor pedido com vendas e materiais de terceiros: **R$ 65.000** (gab. A, PDF 14 p. 52).
 
 ## - Demonstração de Mudança do Patrimônio Líquido (DMPL);
-- [ ] status [dom:: 1] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 Demonstração matricial que evidencia todas as alterações ocorridas no Patrimônio Líquido da entidade durante o exercício social, tanto qualitativas (permutativas entre contas do próprio PL) quanto quantitativas (modificativas que aumentam ou reduzem o PL total). É a demonstração mais completa do patrimônio líquido e abrange integralmente as informações da DLPA (CPC 26, item 106).
 
@@ -8256,6 +8344,10 @@ Demonstração matricial que evidencia todas as alterações ocorridas no Patrim
 - **Obrigatória** pela Instrução CVM nº 59/1986 para todas as companhias abertas.
 - **Obrigatória** pelo CPC 26 (R1), item 10, compondo o conjunto completo de demonstrações contábeis.
 - **Substituição da DLPA:** a publicação da DMPL dispensa a apresentação da DLPA, pois a coluna de "Lucros ou Prejuízos Acumulados" da DMPL cumpre rigorosamente todas as exigências legais do art. 186 da Lei 6.404/76.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q67 (gab. D · oficial, definitivo)
+> **Como cobrou:** DMPL × DLPA — abrangência informativa — Trocar conteúdo da DMPL por DRE (B) ou por erro de CPC 08 sobre custos de emissão de ações (E).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q67]]
 
 #### O que altera o PL Total vs Mutações Permutativas
 
@@ -8416,7 +8508,7 @@ Demonstração contábil que evidencia a evolução e a destinação da conta **
 > - FGV, IMBEL 2021 (Supervisor) → demonstração que substitui a DLPA: **DMPL** (gab. D, PDF 10 p. 13).
 
 ## - Demonstração do Resultado Abrangente (DRA); e
-- [ ] status [dom:: 1] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3857?indice=1&materia=4726)
 
 Demonstração contábil introduzida no Brasil pelo CPC 26 (convergência às normas internacionais IAS 1) que apresenta a variação total do patrimônio líquido decorrente de receitas e despesas reconhecidas no período, distinguindo o resultado que transitou pela DRE do resultado reconhecido diretamente no PL (CPC 26 (R1), itens 7 e 10A).
@@ -8429,6 +8521,10 @@ Portanto, toda a mutação do PL no exercício divide-se em apenas dois grandes 
 2. **Resultado Abrangente Total:** <mark style="background:rgba(255,0,0,0.25)">compreende todos os componentes da DRE e dos Outros Resultados Abrangentes</mark>.
 
 $$\text{Resultado Abrangente Total} = \text{Lucro Líquido do Exercício (DRE)} \pm \text{Outros Resultados Abrangentes (ORA)}$$
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q54 (gab. E · oficial, definitivo)
+> **Como cobrou:** DRA (CPC 26) — Outros Resultados Abrangentes (ORA) — Confundir hedge de valor justo (DRE) com hedge de fluxo de caixa (ORA).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q54]]
 
 #### Outros Resultados Abrangentes (ORA)
 
@@ -8523,7 +8619,7 @@ O CPC 26 classifica os ORA em dois grupos com base na possibilidade de futura tr
 # Bloco F:
 
 ## - Demonstração de Fluxo de Caixa (CPC 03)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-11-25
+- [x] status [dom:: 2] [peso:: 3] [prova:: 4] ✅ 2026-11-25
 
 > [!example]- 🗺️ Mapa mental: DFC: dividendos e o destino do lucro
 > ![[Mapa - DFC, dividendos e destino do lucro.excalidraw|700]]
@@ -8621,6 +8717,10 @@ Os equivalentes de caixa são mantidos com a finalidade de atender a compromisso
 > (c) a conversão de dívida em instrumentos patrimoniais.
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das Demonstrações Contábeis (CPC 26)]] — evidenciação obrigatória em Notas Explicativas.
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q55 (gab. D · oficial, definitivo)
+> **Como cobrou:** DFC (CPC 03) — Atividade de Financiamento — Incluir integralização de capital em bens (não transita pelo caixa) na atividade de financiamento.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q55]]
 
 ### As três atividades
 
@@ -8867,12 +8967,16 @@ A definição de equivalentes de caixa está no parágrafo acima. Relacionado: C
 > **Como resolver:** Aumento de Ativo operacional subtrai; redução de Ativo e aumento de Passivo operacional somam; confira batendo com a variação real do Caixa.
 
 ## - Arrendamento (CPC 06);
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q14 (gab. E · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** conceito — Arrendamento de curto prazo; a certa é "(E) Despesa, com base no prazo de duração do contrato."
 > **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q14]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q28 (gab. D · oficial, definitivo)
+> **Como cobrou:** Tarde) — Arrendador em arrendamento operacional de imóvel (CPC 06 × CPC 28) — A FGV inseriu a divisão dos andares da escola (1º andar secretaria, 3 andares aulas) como distrator para induzir rateio 1/4 × 3/4 — quem define a classificação é o arrendador, não o uso interno da arrendatária.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q28]]
 
 ### Alcance e isenções de reconhecimento (itens 3 a 8, B3 a B8)
 
@@ -9161,7 +9265,7 @@ A definição de equivalentes de caixa está no parágrafo acima. Relacionado: C
 > - [[#- Ativo Realizável a Longo Prazo - ARLP;]]: créditos com coligadas, controladas e administradores fora do negócio usual vão para o ARLP (Lei 6.404, art. 179, II).
 > - [[#- Ajuste a Valor Presente (CPC 12); e]]: venda a parte relacionada com juros subsidiados (exemplo na nota).
 ## - Subvenções (CPC 07);
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
 
 Subvenção governamental é assistência do governo, em regra pecuniária, geralmente condicionada ao cumprimento passado ou futuro de alguma condição.
 
@@ -9231,6 +9335,10 @@ A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o 
 > - FGV, DPE 2014 (Técnico Superior) → recurso recebido com condição a cumprir: **passivo não circulante, ajustado a valor presente** (gab. C, PDF 30 p. 10).
 > - FGV, 2015 (Analista de Desenvolvimento) → terreno de valor justo R$ 8 milhões para fábrica de 25 anos: **receita de R$ 8 milhões ao longo da operação** (gab. C, PDF 30 p. 27).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q26 (gab. A · oficial, definitivo)
+> **Como cobrou:** Tarde) — Subvenção governamental em ativo depreciável (CPC 07) — Clássica troca do CPC 07: reconhecer subvenção ligada a ativo depreciável imediatamente no resultado ou baixar o valor do bem para o desembolso líquido.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q26]]
+
 ## - Estoques (CPC 16)
 - [ ] status [dom:: 4] [peso:: 3] [prova:: 5]
 
@@ -9288,6 +9396,10 @@ Os estoques integram o **Ativo Circulante**, pois destinam-se à realização de
 > **Trecho usado:** "Mensuração: o menor entre valor de custo e valor realizável líquido (VRL). A Lei das S/A fala em valor de mercado; o CPC 16 em…"
 > **Como cobrou:** cálculo — a certa é "(B) R$ 9.450,00"; a (C) usa o VRL, que é maior que o custo
 > **Lastro:** PDF p. 25 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q84]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q70 (gab. A · oficial, definitivo)
+> **Como cobrou:** Estoques (CPC 16) — mensuração pelo menor entre Custo e VRL — Esquecer de deduzir a comissão ou o frete de entrega no cálculo do VRL, ou elevar o estoque acima do custo em junho (daria R$ 2.050).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q70]]
 
 #### Componentes do Custo e Gastos Excluídos
 

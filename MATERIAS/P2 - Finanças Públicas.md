@@ -221,7 +221,7 @@ Analisa como as funções fiscais (alocativa, distributiva e estabilizadora), as
 - **Modelo de Tiebout ("votar com os pés"):** cada jurisdição oferta um pacote de bens públicos e tributos; o cidadão revela sua preferência migrando para a localidade desejada (ver [[#Bens públicos, externalidades e monopólio natural]]).
 - **Guerra fiscal e transferências intergovernamentais:**
   - **Guerra fiscal:** competição tributária predatória entre entes subnacionais (ex.: benefícios de ICMS sem convênio CONFAZ) que erode a base arrecadatória e distorce a alocação produtiva.
-  - **Transferências livres (incondicionais):** corrigem desequilíbrios verticais e horizontais (ex.: FPE, FPM), mantendo autonomia do ente recebedor.
+  - **Transferências livres (incondicionais):** corrigem <mark style="background:rgba(255,0,0,0.25)">desequilíbrios verticais e horizontais</mark> (ex.: FPE, FPM), mantendo autonomia do ente recebedor.
   - **Transferências condicionadas / de contrapartida (*matching grants*):** corrigem **<mark style="background:rgba(255,0,0,0.25)">externalidades interjurisdicionais</mark>** (*spillovers*, ex.: saneamento ou rodovia que beneficia municípios vizinhos).
 
 > [!info]- Ponte
@@ -518,7 +518,7 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: o mesmo PDF trata o financiamento do déficit e a dívida (cap. 19.3 em diante) nesse heading.
 
 ### Dívida pública e sustentabilidade fiscal
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 *Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 22 "Resultados fiscais; dívida pública e sustentabilidade fiscal; regras fiscais e regime fiscal sustentável" (prof. Celso Natale), item 22.11. As páginas citadas são as do PDF. Conceitos de déficit, NFSP, DLSP/DBGG e a equação da dívida/PIB estão em [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]].*
 
@@ -559,6 +559,10 @@ A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a m
 
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: DLSP, ajustes patrimoniais (inclusive o cambial) e a equação Δb = b·(r − g) − s.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q48 (gab. B · oficial, definitivo)
+> **Como cobrou:** Manhã) — Dívida pública e sustentabilidade fiscal — relação Dívida/PIB — Confundir déficit orçamentário (fluxo) com dívida pública (estoque).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q48]]
 
 ### Classificações da dívida e limites legais do endividamento
 - [ ] status [dom:: 0] [peso:: 2]

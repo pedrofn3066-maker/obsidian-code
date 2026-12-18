@@ -116,7 +116,7 @@ Andar sobre a curva é um tradeoff: mais cerveja exige menos pizza (p. 21).
 > [[#- Conceitos básicos: Economia, escassez, escolha e custo de oportunidade;]] — o que se perde de um bem ao andar sobre a curva é o custo de oportunidade. [[#Custos]] — as curvas de transformação da economia de escopo usam o mesmo desenho (côncava, convexa, linear).
 
 ## - Demanda e Oferta;
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 >**Em uma batéria de de questões o caio girão (AMIGO DO TEC) disse o seguinte:**    
  VARIAVEIS ENDÒGENAS : SAO AS VARIAVEIS DO GRAFICO  = PREÇO E QUANTIDADE DO BEM   
@@ -225,10 +225,14 @@ Macete do PDF (p. 66): <mark>preço e quantidade na mesma direção = mudou a de
 > [!info]- Ponte
 > [[#Efeitos Renda e Substituição]] — inferior e Giffen pela decomposição em efeito renda e substituição. [[#Elasticidade Preço Cruzada]] — o sinal da cruzada mede substitutos e complementares. [[#Falhas de mercado e intervenção estatal]] — as FCC SEFAZ-SP Q87 e Q92 (controle de preço) apontam para lá. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q42]] — choques simultâneos em substitutos (café e chá). [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] — o peso morto do tributo é o mesmo triângulo.
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q38 (gab. B · oficial, definitivo)
+> **Como cobrou:** Manhã) — Deslocamento simultâneo de oferta e demanda — Afirmar que o preço certamente cai ou certamente sobe quando ambas as curvas se deslocam para a direita.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q38]]
+
 ## - Elasticidades;
 
 ### Elasticidade Preço da Demanda
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1612?indice=1&materia=1605)
 
 Matematicamente, a elasticidade da demanda é definida como a razão entre **a variação percentual** na **quantidade** e a variação percentual no **preço**. Essa equação nos mostra o quanto uma variável é sensível com relação à outra variável.
@@ -316,6 +320,10 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 > [!info]- Ponte
 > [[ERRO MICRO E FINANÇAS PÚBLICAS#📎 Anotações antigas (por banca)]] — erros FGV 1 (demanda linear "unitária") e 3 (peso no orçamento "mais inelástica"), que este heading responde. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q33]] — a mesma elasticidade-arco em prova. [[#- Estruturas de mercado;]] — o monopolista não opera no trecho inelástico da demanda (cap. 7).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q37 (gab. B · oficial, definitivo)
+> **Como cobrou:** Manhã) — Elasticidade-preço da demanda, oferta e receita total — Errar o cálculo de $\Delta Q_s$ ou inverter o efeito do preço sobre a receita total na demanda inelástica.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q37]]
+
 ### Elasticidade Renda da Demanda
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1613?indice=1&materia=1605)
@@ -389,6 +397,10 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 
 # - Bloco B:
 ## - Teoria do Consumidor;
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q39 (gab. C · oficial, definitivo)
+> **Como cobrou:** Manhã) — Restrição orçamentária e teoria do consumidor — Armadilha fina de microeconomia: em complementares perfeitos o efeito substituição é zero (só há efeito renda), por isso o item I foi rejeitado pela FGV.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q39]]
 ### -Restrição Orçamentária
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1617?indice=1&materia=1605)
@@ -1073,7 +1085,7 @@ O <mark>CVMe mínimo é o preço de encerramento</mark>, e a firma só produz no
 > [[#Custos]] — o CMg corta o CVMe e o CMe nos mínimos, e o lucro econômico inclui o custo de oportunidade. [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q94]] — lucro econômico zero no longo prazo considerando o custo de oportunidade. [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q58]] — receita e custo marginais na concorrência perfeita. [[#- Demanda e Oferta;]] — a oferta de mercado como soma horizontal.
 
 ### Monopólio e monopsônio
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 *Fonte: cap. 7 "Poder de mercado: monopólio, monopsônio" (Prof. Celso Natale). As páginas citadas são as do PDF.*
 
@@ -1181,6 +1193,10 @@ O 2º e o 3º graus são cobrados só conceitualmente (p. 33–34).
 > [!info]- Ponte
 > [[#Elasticidade Preço da Demanda]] — por que o trecho inelástico tem RMg negativa (receita total × elasticidade). [[#- Demanda e Oferta;]] — o peso morto é o mesmo triângulo do controle de preços. [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] — o monopólio natural como falha de mercado. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q34]] — lucro do monopolista no gráfico de curto prazo. [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q65]] — imposto sobre o lucro do monopolista (o PDF não trata desse imposto).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q40 (gab. C · oficial, definitivo)
+> **Como cobrou:** Manhã) — Monopólio bilateral (monopólio × monopsônio) — Dizer que no monopólio o *preço* é igual ao equilíbrio $RMg = CMg$ (esse ponto define a *quantidade*; o preço é maior, lido na curva de demanda!).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q40]]
+
 ### Concorrência monopolística e oligopólio
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1247,7 +1263,7 @@ O 2º e o 3º graus são cobrados só conceitualmente (p. 33–34).
 > [[#Concorrência perfeita]] — Bertrand chega ao mesmo p = CMg; a concorrência monopolística repete o lucro zero de longo prazo, mas sem eficiência. [[#Monopólio e monopsônio]] — o cartel cumprido reproduz o monopólio; o índice de Lerner é o par do IHH para medir poder de mercado. [[#Teoria dos jogos]] — Cournot é um equilíbrio de Nash e o cartel é um jogo repetido.
 
 ### Teoria dos jogos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 *Fonte: cap. 9 "Noções de teoria dos jogos: dilema do prisioneiro, equilíbrio de Nash" (Prof. Celso Natale). As páginas citadas são as do PDF.*
 
@@ -1296,6 +1312,10 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 
 > [!info]- Ponte
 > [[#Concorrência monopolística e oligopólio]] — Cournot é um equilíbrio de Nash, Stackelberg é um jogo sequencial (a líder joga primeiro) e o cartel é o jogo repetido do preço alto. [[#- Eficiência econômica;]] — a eficiência de Pareto que o dilema dos prisioneiros não alcança.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q42 (gab. A · oficial, definitivo)
+> **Como cobrou:** Manhã) — Teoria dos Jogos — Equilíbrio de Nash e Dilema dos Prisioneiros — Confundir o ótimo de Pareto cooperativo (10,10) com o Equilíbrio de Nash (5,5).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q42]]
 
 ## - Eficiência econômica;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -1414,6 +1434,10 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 > - [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]]: o peso morto dos tributos, uma das intervenções que o PDF chama de ineficientes.
 
 ## - Falhas de Mercado.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q41 (gab. C · oficial, definitivo)
+> **Como cobrou:** Manhã) — Falhas de mercado — risco moral, seleção adversa e bens públicos — Trocar seleção adversa (pré-contratual) por risco moral (pós-contratual).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q41]]
 
 
 

@@ -684,7 +684,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > **O erro clássico:** classificar o art. 37, VII (greve do servidor) como eficácia contida por conter a expressão *"nos limites definidos em lei específica"*, ou esquecer que em **Maria Helena Diniz** as cláusulas pétreas formam uma categoria autônoma chamada **eficácia absoluta (supereficazes)**.
 
 ### Métodos e princípios de interpretação constitucional
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
 
 - **Método hermenêutico-concretizador (Konrad Hesse, PDF 1, p. 131):** parte da pré-compreensão do intérprete e aplica a norma ao caso concreto, num movimento de ir e vir entre texto e realidade (círculo hermenêutico); difere do **tópico-problemático**, que dá primazia ao problema, porque aqui prevalece o texto. **Científico-espiritual (Smend):** a Constituição lida como sistema de valores.
 - **Princípios (PDF 1, p. 133–136):** **unidade da Constituição** (sem conflito real entre normas originárias); **concordância prática** ou harmonização (no conflito, nenhum bem é sacrificado por inteiro, o que só é possível porque os direitos fundamentais são **princípios**); **efeito integrador** (preferir a solução que favoreça a integração política e social); **máxima efetividade** (atribuir à norma o sentido que mais eficácia lhe dê); **justeza ou conformidade funcional** (o intérprete não pode subverter a repartição de funções); **interpretação conforme** (entre vários sentidos da lei, ficar com o compatível com a CF; com ou sem redução de texto).
@@ -702,6 +702,18 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **TCE-BA (2013 · ID 55260847 · Gab D · p. 140):** corretas I e III (máxima efetividade: dar à norma o sentido de maior eficácia).
 > - **TJ-AM (2013 · Juiz · ID 4001373495 · Gab D · p. 141):** incorreta: a proporcionalidade se esgotar em **duas** etapas (são três).
 > - **CODESP (2010 · Advogado · ID 4001373498 · Gab A · p. 142):** incorreta a afirmativa sobre o princípio da **eficácia integradora**.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q43 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tarde) — Métodos de interpretação constitucional — formalismo × tópico-problemático — Inverter 'refratária' × 'harmoniza-se' entre formalismo clássico e método tópico-problemático / normativo-estruturante.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q43]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q30 (gab. B · oficial, definitivo)
+> **Como cobrou:** Hermenêutica constitucional — método tópico-problemático — Confundir método tópico-problemático com método jurídico/clássico ou normativo-estruturante.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q30]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q33 (gab. C · oficial, definitivo)
+> **Como cobrou:** Direitos fundamentais — posições jurídicas prima facie e ponderação — Tratar direitos fundamentais como posições definitivas absolutas ou resolvíveis *in abstracto*.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q33]]
 
 ## - Poder Constituinte; 
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
@@ -1927,7 +1939,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > - **SUDENE (2013 · Analista · ID 1153361625 · Gab B · p. 195):** acesso negado por ato do **Ministro da Justiça**: habeas data de competência do **STJ**.
 
 ### -Ação Popular
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2080?indice=1&materia=370)
 
 - Qualquer cidadão é parte legítima para anular ato lesivo ao patrimônio público (ou de entidade de que o Estado participe), à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural; autor isento de custas e do ônus da sucumbência, salvo má-fé comprovada.
@@ -1938,6 +1950,10 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 
 > [!quote]- Texto literal: art. 5º, LXXIII (CF/88 EC 139, p. 16)
 > LXXIII – <span class="g-comp">qualquer cidadão</span> é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, <mark style="background:#fff88f">ao meio ambiente</mark> e ao patrimônio histórico e cultural, ficando o autor, <span class="g-cond">salvo comprovada má-fé</span>, isento de custas judiciais e do ônus da sucumbência;
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q66 (gab. B · oficial, definitivo)
+> **Como cobrou:** Manhã) — Ação Popular — legitimidade dos analfabetos (CF, art. 5º, LXXIII) — Achar que analfabeto não pode propor ação popular (se tiver título de eleitor, é cidadão!).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q66]]
 
 
 #### Complemento: Quadro Geral Comparativo dos 5 Remédios Constitucionais *(6. Garantias Fundamentais e Ações Co, pp. 55–58)*
@@ -2679,7 +2695,15 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 
 # Bloco B:
 ## - Organização do Estado (arts. 18 a 33);
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q46 (gab. A · oficial, definitivo)
+> **Como cobrou:** Tarde) — Territórios Federais e desmembramento de Estado (CF, art. 18, §§ 2º e 3º) — A letra (E) é a isca clássica da FGV: tudo certo, menos trocar *plebiscito* (prévio) por *referendo* (posterior).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q46]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q32 (gab. B · oficial, definitivo)
+> **Como cobrou:** Desmembramento de Município — EC 57/2008 e ausência de plebiscito (ADCT, art. 96) — Achar que a EC 57/2008 convalidou qualquer vício, inclusive falta de plebiscito.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q32]]
 
 ### Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -4418,7 +4442,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - FGV, CVM 2024 (Analista) → CPI quebra sigilo de **dados** telefônicos e fiscal; **não** decreta interceptação telefônica (gab. E, p. 30).
 
 ### Processo Legislativo Ordinário, Leis Complementares, Iniciativa e Veto (arts. 59, 61 e 63 a 69)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Espécies normativas (art. 59):** emendas à Constituição, leis complementares, leis ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções *(PDF 13, pp. 3–6)*. **Não há hierarquia** entre lei complementar e lei ordinária (diferença de campo material reservado pela CF e de quórum: **LC = maioria absoluta**, art. 69; **LO = maioria simples/relativa**, art. 47).
 - **Iniciativa legislativa (art. 61):**
@@ -4531,8 +4555,16 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - FGV, TCE-RR 2025 (Auditor) → projeto popular (1%, 6 estados, 0,4%) para extinguir Ministério: percentuais certos; erra no **objeto** (iniciativa do Presidente) e na **Casa** (começa na Câmara) (gab. E, p. 26).
 > - FGV, TCE-PA 2024 (Auditor) → substitutivo do Senado volta à Câmara e, se aprovado, vai à sanção ou veto (gab. C, p. 33).
 
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q66 (gab. A · oficial, definitivo)
+> **Como cobrou:** Processo legislativo — emenda parlamentar em iniciativa privativa do Executivo — Achar que a sanção do Prefeito convalida vício de iniciativa (D) ou que basta não gerar aumento de despesa (B).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q66]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q85 (gab. C · oficial, definitivo)
+> **Como cobrou:** Iniciativa privativa do Executivo × vedação ao nepotismo (CF, art. 61, § 1º; STF Tema 29) — Incluir a vedação ao nepotismo na iniciativa privativa do Executivo (Tema 29/STF decidiu o contrário!).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q85]]
+
 ### Medidas Provisórias e Leis Delegadas (arts. 62 e 68)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Medidas Provisórias (art. 62):** adotadas pelo Presidente da República em caso de **relevância e urgência**, com força de lei e submissão imediata ao Congresso Nacional *(PDF 13, pp. 30–50)*.
   - **Vedações materiais absolutas (art. 62, § 1º):** **(I)** nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral; direito penal, processual penal e processual civil; organização do Judiciário e do MP (carreira e garantia); planos plurianuais, diretrizes orçamentárias, orçamento e **créditos adicionais e suplementares** (**ressalvado crédito extraordinário**, art. 167, § 3º); **(II)** detenção ou sequestro de bens, poupança popular ou ativo financeiro; **(III)** matéria reservada a **lei complementar**; **(IV)** matéria já disciplinada em **projeto de lei aprovado pelo Congresso** e pendente de sanção ou veto do Presidente.
@@ -4608,8 +4640,12 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - FGV, CGM Cuiabá 2025 (Auditor) → MP sobre repasse de receitas: erra no **objeto** (matéria de LC) e na data da perda de eficácia (desde a **edição**, não do 120º dia) (gab. B, p. 29).
 > - FGV, SEFAZ-PR 2025 (Auditor Fiscal) → MP de processo civil: o vício é só o **objeto**; projeto ainda em votação não a impede, e a lei de conversão sem mudanças é promulgada pelo Congresso (gab. C, p. 31).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q44 (gab. B · oficial, definitivo)
+> **Como cobrou:** Tarde) — Vedações materiais à Medida Provisória (CF, art. 62, § 1º) — Testar a exceção expressa do crédito extraordinário contra duas vedações clássicas (LC tributária e partidos políticos).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q44]]
+
 ### Reforma Constitucional e Emendas (art. 60)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
 
 - **Legitimidade (limites formais subjetivos — art. 60, I a III):** **(I)** **1/3**, no mínimo, dos membros da Câmara (171) ou do Senado (27); **(II)** Presidente da República; **(III)** **mais da metade das Assembleias Legislativas** (mínimo 14), manifestando-se cada uma pela **maioria relativa** de seus membros. ⚠️ **Não existe iniciativa popular** para PEC federal *(PDF 13, pp. 116–131)*.
 - **Procedimento e promulgação (limites formais objetivos — art. 60, §§ 2º, 3º e 5º):** discutida e votada em **cada Casa**, em **dois turnos**, aprovada se obtiver em ambos **3/5** dos votos dos respectivos membros (308 deputados / 49 senadores). **Promulgada pelas Mesas da Câmara e do Senado** (sem sanção ou veto presidencial!). Emenda de redação na Casa revisora só exige retorno à Casa iniciadora se **alterar o sentido normativo** (STF). Matéria de PEC **rejeitada ou havida por prejudicada** não pode ser objeto de nova proposta na **mesma sessão legislativa** (§ 5º — vedação absoluta, diferente do art. 67 para leis).
@@ -4683,6 +4719,14 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > **Como cobrou:** conceito — emenda (bicameral, 3/5, limites materiais expressos) × revisão (unicameral, maioria absoluta, sem limites expressos no art. 3º ADCT)
 > **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q11]]
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q45 (gab. C · oficial, definitivo)
+> **Como cobrou:** Tarde) — Limites ao poder constituinte derivado reformador (CF, art. 60) — Armadilha tripla: testar se o candidato sabe fazer 513/3=171, que comoção sem decreto não trava PEC, e que anterioridade tributária é cláusula pétrea.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q45]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q31 (gab. B · oficial, definitivo)
+> **Como cobrou:** Processo legislativo de PEC — quóruns e limites (CF, art. 60) — Achar que 'iminente risco de agressão' sem decretação formal de estado de sítio já trava PEC.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q31]]
+
 ## Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-10-02
 
@@ -4722,7 +4766,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 <mark style="background:rgba(240, 200, 0, 0.2)">Congresso susta atos que exorbitem do poder regulamentar</mark>
 
 ### - Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)
-- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-02
+- [x] status [dom:: 1] [peso:: 2] [prova:: 4] ✅ 2026-10-02
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/403?indice=1&materia=1951)
 
 - **Súmula 347 do STF:** reafirmada como compatível com a CF/88. O Tribunal de Contas pode **afastar no caso concreto** (*incidenter tantum*) a norma inconstitucional, se imprescindível ao controle externo; <mark>não faz controle abstrato</mark> (Passo Estratégico, PDF 32, p. 91; PDF 15, p. 7). Ver [[P1 - Direito Administrativo#Tribunais de Contas: competências, registro e execução]].
@@ -4802,6 +4846,18 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > **Trecho usado:** "prazo de cinco anos… a contar da chegada do processo à respectiva Corte de Contas"
 > **Como cobrou:** jurisprudência — STF Tema 445 (RE 636.553): 5 anos contam da chegada do processo ao TCU, não da concessão inicial
 > **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q5]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q51 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tarde) — Poderes implícitos do TCU — indisponibilidade e desconsideração da PJ — Confundir quebra de sigilo bancário (que o TCU NÃO pode decretar sem Judiciário) com indisponibilidade cautelar de bens (que o TCU PODE decretar).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q51]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q72 (gab. B · oficial, definitivo)
+> **Como cobrou:** Manhã) — Julgamento das contas dos Presidentes de Câmaras Municipais (TCE) — Confundir contas de governo do Prefeito (julgadas pela Câmara com parecer prévio do TCE) com contas de gestão do Presidente da Câmara (julgadas pelo TCE).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q72]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q35 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tomada de Contas Especial de convênio estadual — julgamento pelo TCE — Confundir a competência da Câmara Municipal (contas anuais do Prefeito) com a competência julgadora direta do TCE em convênios estaduais.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q35]]
 
 ### - Sistema de Controle Interno (art. 74 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -5401,7 +5457,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 
 
 ### Competências do STF, STJ, Justiça Federal e Demais Justiças (arts. 101 a 126)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Supremo Tribunal Federal — STF (arts. 101 e 102):** **11 Ministros**, brasileiros **natos**, entre **35 e 70 anos** (EC 122/2022), notável saber jurídico e reputação ilibada; **escolhidos e nomeados pelo Presidente da República** após aprovação por **maioria absoluta do Senado Federal**. Competências previstas em *numerus clausus* na CF *(PDF 15, pp. 42–65)*.
   - **Originária (art. 102, I):** ADI/ADC/ADPF; infrações penais comuns do Presidente, Vice, congressistas, Ministros do STF e PGR; crimes comuns e de responsabilidade de Ministros de Estado e Comandantes (ressalvado conexo com Presidente → Senado), membros de Tribunais Superiores, TCU e chefes de missão diplomática; litígios entre **Estado estrangeiro/organismo internacional e a União, Estado, DF ou Território** (⚠️ contra **Município** ou residente no País vai para **Juiz Federal**, art. 109, II!); conflitos de competência envolvendo **Tribunal Superior** (art. 102, I, *o*); **ações contra o CNJ e o CNMP** (art. 102, I, *r* — STF: qualquer ação contra deliberação positiva; **deliberação negativa** que mantém ato do TJ local vai à **Justiça Estadual**); extradição; reclamação por descumprimento de **Súmula Vinculante** (art. 103-A, § 3º).
@@ -5562,6 +5618,10 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > **Trecho usado:** "causas entre Estado estrangeiro/organismo internacional e Município ou pessoa residente no Brasil (julgadas em 1º grau por Juiz Federal, art. 109, II → ROC direto para o STJ!)"
 > **Como cobrou:** competência — CF arts. 109, II e 105, II, c: 1º grau Juiz Federal, ROC (fundamentação livre) direto ao STJ
 > **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q6]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q48 (gab. C · oficial, definitivo)
+> **Como cobrou:** Tarde) — Competência previdenciária delegada à Justiça Estadual pós-EC 103 (CF, art. 109, § 3º) — A letra (B) testa exatamente a mudança da EC 103/2019: antes era delegação constitucional direta; hoje exige autorização em lei.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q48]]
 
 ### Dos Precatórios (art. 100 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-09-27
@@ -5982,7 +6042,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **Competência central (§ 2º):** controle da atuação **administrativa e financeira** e do cumprimento dos **deveres funcionais** — é controle de **legalidade/correição**, não controle sobre o mérito das decisões funcionais de cada membro (isso protege a independência funcional do art. 127, § 1º). Também cabe ao CNMP **rever, de ofício ou por provocação, processos disciplinares julgados há menos de 1 ano** e **escolher um Corregedor Nacional** entre seus próprios membros do MP, vedada recondução do Corregedor.
 
 #### - Ministério Público dos Estados e Distrito Federal e Territórios
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3215?indice=1&materia=1951)
 
 **MPEs (art. 128, II):** um Ministério Público por Estado, organizado por **lei complementar estadual** (iniciativa facultada ao próprio PGJ), com o mesmo regime de garantias/vedações do art. 128, § 5º e as mesmas funções institucionais do art. 129 — a diferença entre um MPE e o MPF não é de **atribuição-tipo**, é de **esfera de atuação** (Justiça Estadual × Justiça Federal).
@@ -6018,6 +6078,10 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **TJ-PA (2009 · Juiz · ID 1248962695 · Gab A · p. 53):** exceção às funções do MP: exerce controle externo da atividade policial, mas **não pode avocar a presidência de inquérito policial** (art. 129, VII).
 > - **TJ-BA (2014 · Analista · ID 1540401452 · Gab E · p. 56):** garantias dos membros do MP (art. 128, § 5º, I): **vitaliciedade, inamovibilidade e irredutibilidade de subsídio**.
 > - **TJ-AM (2013 · Analista · ID 1569576448 · Gab C · p. 67):** **não** pode ser objeto de ação civil pública (art. 1º, p.ú., Lei 7.347/1985): pretensão que envolva **contribuições previdenciárias** (nem tributos, FGTS ou outros fundos de beneficiários determináveis).
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q86 (gab. B · oficial, definitivo)
+> **Como cobrou:** Ministério Público — autonomia e legitimidade para ACP em defesa do erário — Subordinar o MP ao Poder Executivo ou excluir o patrimônio público/erário do alcance da ACP.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q86]]
 
 ### - Da Advocacia Pública (arts. 131 e 132 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -6191,7 +6255,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **DPE-RJ (2014 · ID 1500820979 · Gab A · p. 113):** nomeação do irmão do Prefeito (nepotismo, SV 13): **reclamação** diretamente no STF, esgotada a via administrativa.
 
 ### Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 4]
 - **Regras processuais da ADI no STF (Passo Estratégico, PDFs 27 e 32):**
   - **Legitimidade:** aferida <mark style="background:#fff88f">na propositura</mark>; perder a representação parlamentar depois não exclui o partido (PDF 32, p. 11).
   - **Prazo:** não há prescrição nem decadência (PDF 32, p. 67).
@@ -6275,6 +6339,10 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **A armadilha:** Admitir ADI por 'relevância social' ou inventar remessa do STF para o Tribunal de Justiça.
 > **Como resolver:** Lei municipal e lei anterior à CF/88 não cabem em ADI; cabem em ADPF, e o STF admite fungibilidade quando preenchidos os requisitos.
 
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q70 (gab. C · oficial, definitivo)
+> **Como cobrou:** Controle concentrado (ADI) — imutabilidade e vedação de rescisória (Lei 9.868, art. 26) — Achar que cabe ação rescisória em ADI (A) ou que o efeito vinculante proíbe o Legislativo de editar nova lei (E).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q70]]
+
 ### ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -6348,7 +6416,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **Como resolver:** Instalar = 8; declarar inconstitucional (regra ex tunc) = 6 (maioria absoluta); modular efeitos (ex nunc/futuro) = 8 (2/3).
 
 ### Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 - **Legitimados na Constituição estadual:** ela **pode ampliar** o rol do art. 103, mas não pode excluir o **chefe do MP estadual** nem dar a ação a um único órgão (Passo Estratégico, PDF 27, p. 21).
 
 > [!quote]- Texto literal: art. 125, caput e § 2º (Planalto)
@@ -6372,6 +6440,10 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **MP-RJ (2016 · ID 569548739 · Gab D · p. 155):** lei estadual pode ser submetida, pelo legitimado, ao controle concentrado no **TJ**.
 > - **MP-RJ (2016 · ID 568189510 · Gab B · p. 156):** norma estadual que reproduz a CF **não impede** o controle concentrado pelo TJ.
 > - **TCM-SP (2015 · Agente de Fiscalização · ID 1533359364 · Gab C · p. 157):** a decisão do TJ não impede que a matéria seja rediscutida no STF (recurso extraordinário).
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q82 (gab. B · oficial, definitivo)
+> **Como cobrou:** Controle concentrado estadual pelo TJ — normas de reprodução obrigatória (STF, Tema 484) — Restringir o parâmetro do TJ apenas a normas expressamente reproduzidas na Constituição Estadual (C/E).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q82]]
 
 ## Sistema Tributário Nacional (arts. 145 a 162 da CF/1988)
 
@@ -6743,7 +6815,7 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 
 ## - Finanças Públicas (arts. 163 a 169)
 ### Normas Gerais (Finanças Públicas, arts. 163 e 164-A da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3220?indice=1&materia=457)
 
 > [!quote]- Texto literal: art. 163, caput e incisos (Planalto)
@@ -6774,8 +6846,12 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - FGV, Pref. Rio de Janeiro 2023 (Analista) → LC da sustentabilidade da dívida: traz o **planejamento** da alienação de ativos para reduzi-la (gab. B, p. 27).
 > - FGV, Pref. Rio de Janeiro 2023 (Analista) → o BC pode comprar e vender título do Tesouro para regular moeda e juros; **não** pode emprestar ao Tesouro (gab. B, p. 28).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q50 (gab. D · oficial, definitivo)
+> **Como cobrou:** Tarde) — Trajetória de convergência da dívida pública (CF, arts. 163, VIII e 164-A) — Trocar lei complementar por lei ordinária ou restringir à União normas nacionais do art. 163, VIII.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q50]]
+
 ### Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3221?indice=1&materia=457)
 
 > [!quote]- Texto literal: art. 165, caput e §§ 1º, 2º, 5º e 8º (Planalto)
@@ -6835,6 +6911,10 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 23)
 > - FGV, ALEP 2024 (Técnico) → transferência voluntária da União **não** paga pessoal ativo nem inativo do Estado (gab. D, p. 31).
 > - FGV, Pref. São José dos Campos 2024 (Técnico) → vincular imposto a programa assistencial é vedado; saúde, ensino, administração tributária e garantia de ARO são exceções (gab. C, p. 32).
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q68 (gab. D · oficial, definitivo)
+> **Como cobrou:** Princípio da exclusividade na LOA — exceção de ARO (CF, art. 165, § 8º) — Chamar autorização de ARO na LOA de 'cauda orçamentária' (A) ignorando a exceção expressa do art. 165, § 8º.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q68]]
 
 
 ### Emendas parlamentares impositivas e transferências especiais (art. 166, §§ 9º a 20, e art. 166-A)
@@ -8159,7 +8239,7 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - [[P1 - Direito Constitucional#Recursos minerais e monopólios da União (arts. 176 e 177)]]: a lavra, ligada ao dever de recuperar a área degradada (§ 2º).
 
 ### Família (art. 226)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Base da sociedade:** a família tem especial proteção do Estado; a CF/88 adota uma **pluralidade de modelos**: casamento, **união estável** e família **monoparental** (qualquer dos pais com seus descendentes) (PDF 21, p. 77–78).
 - **Casamento:** civil, com **celebração gratuita** (§ 1º); o religioso tem **efeito civil**, nos termos da lei (§ 2º); direitos e deveres conjugais exercidos **igualmente** pelo homem e pela mulher (§ 5º); dissolução pelo **divórcio**, sem prazo de separação desde a **EC 66/2010** (§ 6º) (PDF 21, p. 79).
@@ -8199,6 +8279,10 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > [!info]- Ponte
 > - [[P2 - Direito Previdenciário#Dependentes do RGPS: as três classes, equiparados a filho, dependência econômica e prova (Lei 8.213/1991, art. 16)]]: o companheiro como dependente (art. 16, § 3º, da Lei 8.213/1991, que remete ao art. 226, § 3º); o RE 883.168 diz quem fica de fora.
 > - [[P2 - Direito Previdenciário#Jurisprudência do STF na seguridade: saúde, previdência e assistência]]: o RE 659.424 (pensão do viúvo em condições iguais às da viúva), a outra tese de pensão cobrada pela FGV.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q69 (gab. C · oficial, definitivo)
+> **Como cobrou:** Plano Nacional de Juventude (CF, art. 227, § 8º, II) — Trocar lei por decreto (I) e inventar vinculação mínima de RCL para o plano nacional de juventude (III).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q69]]
 
 ### Criança, adolescente, jovem e idoso (arts. 227 a 230)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -8636,7 +8720,7 @@ Quadro: quem legisla ou decide, por assunto (súmulas acima).
 > - [[P1 - Direito Constitucional#Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)]] — os julgados sobre criação de municípios e regiões metropolitanas.
 
 ### Jurisprudência: direitos e garantias fundamentais
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 5–15 (súmulas) e p. 16–20 (julgados).
 
@@ -8748,8 +8832,12 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > **A armadilha:** Validar a invasão porque foram encontradas drogas lá dentro (descoberta posterior) ou com base em aparência/vestimenta.
 > **Como resolver:** Sem mandado, exige-se fundadas razões prévias (justificáveis a posteriori); o achado posterior não convalida a entrada ilícita.
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q47 (gab. D · oficial, definitivo)
+> **Como cobrou:** Tarde) — Relativização da coisa julgada — investigação de paternidade sem DNA (STF, Tema 392) — Tratar a coisa julgada como absoluta mesmo diante da ausência do exame de DNA.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q47]]
+
 ### Jurisprudência: remédios constitucionais
-- [x] status [dom:: 1] [peso:: 2] ✅ 2026-12-08
+- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-12-08
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 11–14. A Súmula STF 629 (MS coletivo por entidade de classe independe de autorização dos associados) já está registrada nesta nota.
 
@@ -8808,8 +8896,12 @@ Quadro: mandado de segurança, o que cabe e o que não cabe (súmulas acima e S�
 > - [[P1 - Direito Constitucional#-Habeas Data]] — Súm. STJ 2 (só cabe se houve recusa).
 > - [[P1 - Direito Constitucional#-Ação Popular]] — Súm. STF 365 (pessoa jurídica não tem legitimidade).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q67 (gab. C · oficial, definitivo)
+> **Como cobrou:** Manhã) — Remédios Constitucionais — Súmula 429/STF (MS contra omissão) — Testar 5 súmulas/regras de competência em uma só questão (destaque para a Súmula 429/STF e ausência de foro na Ação Popular).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q67]]
+
 ### Jurisprudência: Legislativo e processo legislativo
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 9–13 (súmulas) e p. 26–31 (julgados). Esta nota não tem heading de "Processo Legislativo" (tópico de 6,4% no VINTEUM); os julgados desse bloco ficam aqui até haver um.
 
@@ -8872,6 +8964,10 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > **Trecho usado:** "Passo a passo: (1) iniciativa parlamentar: lei que cria despesa, mas não trata da estrutura da Administração, da atribuição dos órgãos nem do regime dos"
 > **Como cobrou:** jurisprudência — a certa diz: "procedente, em relação a ambas as previsões vetadas, diante das limitações constitucionais ao poder de emenda parlamentar em matérias de iniciativa legislativa privativa do chefe …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q1]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q68 (gab. A · oficial, definitivo)
+> **Como cobrou:** Manhã) — Controle Parlamentar e CPI — convocação de Governador (STF, ADPF 848) — Misturar três precedentes de peso do STF sobre controle legislativo e CPI.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q68]]
 
 ### Jurisprudência: Tribunais de Contas
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]

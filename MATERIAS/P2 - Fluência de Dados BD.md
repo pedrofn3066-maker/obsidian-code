@@ -511,7 +511,7 @@ As tarefas do DA ocorrem principalmente **antes da construção** do banco, porq
 > - FGV, FIOCRUZ 2010 → orientado a objeto: dados guardados como propriedades de objetos, definidos por classes ou tipos complexos (gab. A) (p. 114).
 
 ### Principais SGBDs: Oracle, PostgreSQL, MongoDB e Cassandra
-- [ ] status [dom:: 0] [peso:: 1]
+- [ ] status [dom:: 0] [peso:: 1] [prova:: 1]
 
 Incidência baixa em todos, segundo o próprio PDF *(Estratégia RFB · Principais SGBDs, p. 56–71)*.
 
@@ -537,6 +537,10 @@ Incidência baixa em todos, segundo o próprio PDF *(Estratégia RFB · Principa
 > - FGV, IBGE 2017 → documentos BSON compostos por pares campo-valor = MongoDB (gab. D) (p. 84); o comentário do PDF marca a D como "Errado" por erro de digitação.
 > - FGV, BANESTES 2018 → SYNONYM no Oracle estabelece um nome alternativo para tabela ou view (gab. A) (p. 83).
 > - FGV, PGE-RO 2015 → SYNONYM é usualmente aplicado a tabelas (gab. C) (p. 87).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q52 (gab. E · oficial, definitivo)
+> **Como cobrou:** Manhã) — Bancos NoSQL — Cassandra, Neo4j e MongoDB — Troca clássica: inverter Cassandra (família de colunas) com Neo4j (grafos).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q52]]
 
 ## - Catálogo e Dicionário de Dados
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1497,7 +1501,7 @@ Segundo o **DAMA-DMBOK**, os 3 Vs a mais são <mark>veracidade, volatilidade e v
 > - FGV, TCE-PA 2024 → a arquitetura que mais se assemelha ao Big Data é o data lake (gab. E) (p. 72).
 
 ### Big Data Analytics, BI e perfis
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Big Data Analytics** examina grandes volumes de dados estruturados e não estruturados para achar padrões, tendências e correlações, com estatística, machine learning e mineração; vai além do BI tradicional ao prever comportamentos e detectar anomalias *(Estratégia RFB · Big Data, p. 63)*. Os quatro tipos de análise (descritiva, diagnóstica, preditiva, prescritiva) estão na nota CD; o PDF dá como exemplo de **prescritiva** prever as **consequências** de um acontecimento, não só o acontecimento (p. 64).
 
@@ -1529,6 +1533,10 @@ Segundo o **DAMA-DMBOK**, os 3 Vs a mais são <mark>veracidade, volatilidade e v
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 19)
 > - **FGV, SEFAZ-RS 2025 → quem define padrões, frameworks e protocolos e dimensiona CPU, storage e licenças é o arquiteto de soluções (gab. B) (p. 70).**
 > - FGV, CNU 2025 → usar padrões já identificados para planejar postagens futuras e sugerir ações = análise prescritiva (gab. A) (p. 69).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q50 (gab. B · oficial, definitivo)
+> **Como cobrou:** Manhã) — Big Data — papel do Arquiteto de Soluções — Trocar arquiteto de soluções por minerador de dados ou analista de negócios.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q50]]
 
 ### Serviços de Big Data na nuvem
 - [ ] status [dom:: 0] [peso:: 2]

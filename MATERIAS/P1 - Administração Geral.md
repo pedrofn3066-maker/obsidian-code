@@ -1184,7 +1184,7 @@ As tabelas da BCG, da GE e da Ansoff são imagens no PDF. Os quadros acima foram
 > - [[#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: o plano de ação como conceito do planejamento.
 
 ### Balanced Scorecard (BSC)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
 **O que é** (Kaplan e Norton, PDF p. 36–39): um sistema **balanceado** de monitoramento que implementa e acompanha a estratégia por indicadores, objetivos e metas. **Desdobra** a missão, a visão e os planos em objetivos, desafios e metas mensuráveis, porque "o que não se mede não se administra". ⚠️ Não se limita a indicadores **financeiros**: equilibra medidas financeiras e não financeiras.
 
@@ -1272,6 +1272,10 @@ Arquiteto **constrói** · Agente de mudanças **faz entrar na rotina** · Comun
 > **O padrão:** as perspectivas do BSC caíram em 2 provas FGV (SEFAZ-AM 2022, Prova II, Q32; ATRFB 2023 Q50 e Q54). A AFRFB 2023 Q41 cobrou outro ponto: as dificuldades de implementação.
 > **A armadilha:** Trocar longo prazo por curto prazo na Financeira, atribuir clima de inovação a Processos Internos (é Aprendizado e Crescimento) ou confundir redução de litígios (Processos Internos) com resultado final.
 > **Como resolver:** Financeira = longo prazo; Aprendizado = pessoas/clima/inovação; Processos Internos = rotinas críticas (ex.: reduzir litígios); na FGV, Clientes orienta metas de operações/logística/marketing.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q69 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tarde) — Gestão de desempenho no setor público: BSC × OKR — Misturar Governo Eletrônico (e-GOV) com ferramentas de gestão estratégica de desempenho (BSC e OKR).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q69]]
 
 ## - Indicadores de desempenho
 - [ ] status [dom:: 3] [peso:: 2]
@@ -1421,7 +1425,7 @@ O Guia Referencial (p. 42–43) mede o desempenho em **6 dimensões**:
 > - [[#Cadeia de valor e os 6Es do desempenho]]: processo → eficiência, resultado → eficácia, impacto → efetividade.
 
 ### OKR (Objectives and Key Results)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **OKR** (PDF p. 58): modelo de gestão **ágil** de desempenho, com foco em resultados, que funciona como ferramenta de comunicação interna e integra as equipes por objetivos alinhados à cultura. Surgiu na **Intel (Andrew Grove)** e chegou ao **Google por John Doerr, em 1999**.
 
@@ -1444,6 +1448,10 @@ Exemplo do PDF (p. 59): objetivo "encantar os clientes"; KRs: +30% de visitas, N
    - **negativa**: quanto menos, melhor (no máximo 2 erros materiais por trimestre);
    - **limite** (*threshold*): faixa com mínimo e máximo aceitáveis (utilização dos consultores entre 60% e 90%).
 3. **De marco** (*milestone*): entrega que não se configura como métrica, divisível em etapas (abrir o escritório na Austrália até o fim do trimestre).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q75 (gab. D · oficial, definitivo)
+> **Como cobrou:** Tarde) — Confronto BSC (1) × OKR (2) na gestão estratégica governamental — Trocar a característica de ciclos curtos/adaptativos (OKR) pela estrutura das 4 perspectivas (BSC).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q75]]
 
 ### KPIs (Key Performance Indicators)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1890,9 +1898,13 @@ O Decreto 9.094/2017, que extinguiu o Gespública, trata também do atendimento 
 > O decreto já foi alterado várias vezes (a menção ao portal gov.br vem de redação posterior); conferir o texto vigente no Planalto antes de cobrar a literalidade. A Carta de Serviços também está na Lei 13.460/2017, fonte da ficha 05 de Administração Pública.
 
 ## - Atendimento e qualidade em serviços
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 *Fonte de todo este tópico:* `inbox/RFB/Administracao-Publica/11. Atendimento.pdf` (doutrina citada lá: Gadelha, Monteiro, Dantas, Albrecht, Parasuraman, Zeithaml e Berry, Lovelock e Wright, Kotler e Keller, Sheth, Raphel, Oliver; normas: Decreto 9.094/2017 e Lei 13.460/2017). Redação própria; a página do PDF vai em cada ###.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q74 (gab. A · oficial, definitivo)
+> **Como cobrou:** Manhã) — Lei 13.460/2017 — Ouvidorias e Conselho de Usuários — Atribuir função orçamentária ao Conselho de Usuários (item I).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q74]]
 
 ### Atendimento: conceito, importância, perfil e postura
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2629,9 +2641,13 @@ Parte disso vem sendo superada: avaliação ligada a gratificação, concursos p
 > - [[#Etapas, mapeamento de competências (gap) e integração com a gestão de pessoas]]: o diagnóstico de competências do decreto é o mapeamento.
 
 ## - Gestão de desempenho. 
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 *Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/15. Gestão do Desempenho.pdf` (doutrina citada lá: Robbins, Chiavenato, Marras, Lucena, Dutra, Vilas Boas e Andrade, Bohlander, Kaplan e Norton). Redação própria; a página do PDF vai em cada ###.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q16 (gab. C · oficial, definitivo)
+> **Como cobrou:** Gestão por resultados — requisitos institucionais — Limitar gestão por resultados a números financeiros ou apenas tecnologia.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q16]]
 
 ### Desempenho, gestão e avaliação do desempenho
 - [ ] status [dom:: 2] [peso:: 2]
@@ -4487,7 +4503,7 @@ A comunicação vertical é típica de organizações com mais **formalização*
 *Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/12. Gestão de Processos.pdf` (doutrina citada lá: Guia BPM CBOK 2.0, 3.0 e 4.0, Davenport, Gonçalves, Cury, Sordi, Hammer e Champy, SDPS, Guia de Gestão de Processos de Governo, Chinelato Filho, Shostack, Fitzsimmons, ISO 9000). Redação própria; a página do PDF vai em cada ###.
 
 ### Conceito de processo e gestão por processos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Processo** (PDF p. 5–6): conjunto de atividades **inter-relacionadas**, encadeadas em sequência lógica, que transforma **entradas** (insumos) em **saídas** (produtos e serviços) e agrega valor para clientes internos e externos. Davenport: ordenação de atividades no tempo e no espaço, com início, fim, entradas e saídas claras, uma "estrutura para a ação".
 
@@ -4515,6 +4531,10 @@ A comunicação vertical é típica de organizações com mais **formalização*
 > - [[#Cadeia de valor e os 6Es do desempenho]] e [[#Porter: cinco forças, estratégias genéricas e cadeia de valor]]: a cadeia de valor de Porter, com atividades primárias e de apoio.
 > - [[#Teoria dos Sistemas]]: entrada, processamento e saída.
 > - [[#Departamentalização: tipos, vantagens e desvantagens]]: a departamentalização funcional e a por processos.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q20 (gab. E · oficial, definitivo)
+> **Como cobrou:** Gestão de processos — Harmonograma — Isca clássica: marcar Fluxograma (B) quando o enunciado descreve especificamente o *Harmonograma* (operações + empregados + como executam).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q20]]
 
 ### Guia BPM CBOK e áreas de conhecimento
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4700,7 +4720,7 @@ As técnicas servem ao setor privado e ao público e são **complementares**, n�
 > Os símbolos e exemplos de BPMN (PDF p. 68–71), o exemplo de blueprint (p. 73), a matriz SIPOC (p. 74), o mapofluxograma (p. 76), o Ishikawa e o homem-máquina (p. 77–78) são imagem; conferir no PDF.
 
 ### Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Melhoria de processos (BPI)** (PDF p. 83): iniciativa para alinhar processos à estratégia e ao cliente. É **incremental** e **contínua**: soma ajustes específicos, sem refazer o processo.
 
@@ -4736,6 +4756,10 @@ As técnicas servem ao setor privado e ao público e são **complementares**, n�
 > [!info]- Ponte
 > - [[#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: o benchmarking aparece também como ferramenta do diagnóstico estratégico.
 > - [[#Funcionamento, disfunções e decisão em grupo]]: o brainstorming como técnica de decisão em grupo.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q79 (gab. A · oficial, definitivo)
+> **Como cobrou:** Tarde) — Melhoria contínua de processos — Ciclo PDCA (Ciclo de Shewhart) — Confundir ferramentas de planejamento estratégico (BSC/OKR) com ferramenta de melhoria contínua de processos (PDCA).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q79]]
 
 ### Redesenho, reengenharia e mudança de paradigma
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4836,7 +4860,7 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 > **O erro clássico:** dizer que o portfólio só reúne projetos relacionados (isso é o programa) ou que ele é temporário.
 
 ### Partes interessadas, áreas de conhecimento e grupos de processos
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 *(MGP-SISP v1.0, Ministério do Planejamento, 2011)*
 
@@ -4876,6 +4900,10 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 > **Trecho usado:** "Grupos de processos: iniciação, planejamento, execução, monitoramento e controle, encerramento"
 > **Como cobrou:** conceito — PMBOK iniciação: Termo de Abertura do Projeto (TAP) × EAP e Plano de Gerenciamento (planejamento)
 > **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q46]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q18 (gab. D · oficial, definitivo)
+> **Como cobrou:** Gestão de projetos — métodos preditivos (cascata) — Confundir abordagem preditiva (escopo fechado antes da execução) com abordagem ágil/adaptativa.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q18]]
 
 ### Sucesso do projeto (níveis de Bannerman)
 - [ ] status [dom:: 0] [peso:: 2]

@@ -112,7 +112,7 @@ Facilitadores de leitura da lei seca: [[Resumo EC 132-2023 Reforma Tributaria (V
 > - [[P2 - Reforma Tributária#Não cumulatividade: apropriação de créditos (arts. 47 e 48)]]: o crédito financeiro na LC 214.
 
 ### Art. 156-A: princípios e características do IBS
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 5]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 6]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 12–14.*
 
@@ -246,6 +246,18 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > **Como cobrou:** combinação de incisos — a certa (C) reúne as quatro características; a (A) erra ao dizer "alíquota única" fixada pelo Senado; a (D) troca "neutralidade" por "universalidade".
 > **Lastro:** PDF pp. 76–82 · questões TIC SEFAZ-SP 2026 (prova ainda não absorvida no cofre).
 
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q41 (gab. A · oficial, definitivo)
+> **Como cobrou:** Proposta reitora da Reforma Tributária (EC 132/2023) — Inverter os 4 pilares da EC 132: por fora (não por dentro), destino (não origem), IVA dual (não unitário), transição gradual (não imediata).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q41]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q45 (gab. A · oficial, definitivo)
+> **Como cobrou:** Uniformidade IBS × CBS (CF, art. 149-B) — A 1ª assertiva mistura 'bases de cálculo' (mesmas) com 'alíquotas' (próprias de cada ente!); as 2ª e 3ª excluem indevidamente não incidência e não cumulatividade.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q45]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q50 (gab. D · oficial, definitivo)
+> **Como cobrou:** Sujeito passivo do IBS (CF, art. 156-A, § 3º) — Trocar LC por lei ordinária no cashback do IBS e isentar importação por PF não habitual.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q50]]
+
 ### Art. 156-A, § 5º: reservas de lei complementar
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-11-25
 
@@ -320,7 +332,7 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > **Lastro:** PDF pp. 92–93 · questão 4002313395 (prova ainda não absorvida no cofre).
 
 ### Art. 156-A, § 6º: regimes específicos de tributação
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 17–19.*
 
@@ -367,8 +379,12 @@ LC disporá sobre regimes específicos para:
 >
 > VI - serviços de transporte coletivo de passageiros <mark style="background:rgba(255,0,0,0.25)">rodoviário intermunicipal e interestadual, ferroviário e hidroviário</mark>, podendo prever hipóteses de alterações nas alíquotas e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII.
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q67 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tarde) — EC 132/2023: monofasia, regimes diferenciados e lei ordinária da CBS — Pegadinha clássica da Reforma: regras gerais da CBS/IBS vêm em LC, mas a fixação da **alíquota** de cada ente (inclusive CBS da União) é por **lei ordinária**!
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q67]]
+
 ### Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-11-25
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-11-25
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 20.*
 
@@ -404,8 +420,12 @@ LC disporá sobre regimes específicos para:
 >
 > § 13. A devolução de que trata o § 5º, VIII, será obrigatória nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda, podendo a lei complementar determinar que seja calculada e concedida no momento da cobrança da operação.
 
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q54 (gab. E · oficial, definitivo)
+> **Como cobrou:** Contribuição sobre Bens e Serviços — CBS (CF, art. 195, V e § 18) — Trocar competência exclusiva da União (CBS) por competência compartilhada (IBS).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q54]]
+
 ### Art. 156-B: Comitê Gestor do IBS
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 6]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 21–23.*
 
@@ -484,10 +504,26 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > **Como cobrou:** competências do Comitê Gestor — a certa (C, Jaboatão) junta "distribuir o produto da arrecadação… e uniformizar a aplicação da legislação"; a (A/D) erram ao dar ao CG a edição de isenção e a definição de responsáveis tributários (matéria de lei). A certa (E, MP-AM) é "I, II e III" (as três competências).
 > **Lastro:** PDF pp. 117–119 · questões 4002386479 e 4002362797 (prova ainda não absorvida no cofre).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q68 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tarde) — Comitê Gestor do IBS — regime, convocação e STJ (CF, art. 156-B) — A banca costuma trocar STJ por STF na competência para julgar conflitos com o CG-IBS — aqui os três itens estavam certos.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q68]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q43 (gab. C · oficial, definitivo)
+> **Como cobrou:** Presidente do Comitê Gestor do IBS — convocação pelo Congresso (CF, art. 50) — Excluir as Comissões da Câmara/Senado do poder de convocação do Presidente do CG-IBS.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q43]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q51 (gab. A · oficial, definitivo)
+> **Como cobrou:** Competências do Comitê Gestor do IBS (CF, art. 156-B, I) — Misturar atribuições do CG-IBS com CONFAZ, CARF e STN.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q51]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q52 (gab. B · oficial, definitivo)
+> **Como cobrou:** Composição e presidência do CG-IBS (CF, art. 156-B, §§ 2º a 4º) — Trocas numéricas/literais clássicas: 27 → 14 membros; maioria absoluta → simples; administração tributária → economia.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q52]]
+
 ## EC nº 132/2023 (geral)
 
 ### Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 4]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 5–6.*
 
@@ -542,6 +578,22 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > I – Não será permitida a apropriação de créditos dos tributos IBS e CBS, pelo contribuinte optante pelo regime único; e
 >
 > II – Será permitida a apropriação de créditos dos tributos IBS e CBS, pelo adquirente não optante pelo regime único de que trata o §1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q53 (gab. A · oficial, definitivo)
+> **Como cobrou:** Tarde) — Princípios constitucionais da Reforma Tributária (EC 132/2023) — Restringir o princípio da simplicidade apenas aos tributos sobre consumo ou dizer que defesa do meio ambiente veda regimes favorecidos.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q53]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q50 (gab. C · oficial, definitivo)
+> **Como cobrou:** Conflitos de competência tributária — reserva de LC (CF, art. 146, I) — Trocar lei complementar por lei ordinária, decreto ou emenda constitucional.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q50]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q42 (gab. D · oficial, definitivo)
+> **Como cobrou:** Mecanismos ambientais da Reforma Tributária (EC 132/2023) — Trocar 'lei estadual' por 'lei federal' nos critérios de preservação ambiental do repasse municipal do IBS.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q42]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q48 (gab. E · oficial, definitivo)
+> **Como cobrou:** Fundo Nacional de Desenvolvimento Regional — FNDR (CF, art. 159-A) — Achar que subvenções econômicas/financeiras não são admitidas no FNDR.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q48]]
 
 ### Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 4]
@@ -1715,6 +1767,10 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > Parágrafo único. As reduções de alíquotas estabelecidas nos regimes diferenciados e específicos de que tratam os Títulos IV e V deste Livro serão aplicadas sobre a alíquota de cada ente federativo, ressalvados os casos de aplicação de alíquota nacionalmente uniforme.
 >
 > Art. 17. A alíquota aplicada para fins de devolução ou cancelamento da operação será a mesma cobrada na operação original.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q49 (gab. A · oficial, definitivo)
+> **Como cobrou:** Alíquotas do IBS (CF, art. 156-A, § 1º, V) — Trocar destino por origem ou esquecer a imunidade da radiodifusão livre e gratuita.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q49]]
 
 
 ## Alíquotas de referência (arts. 18 a 20)
@@ -3740,7 +3796,7 @@ Não integram a BC do IS: IBS e CBS; bonificações e descontos incondicionais q
 > - [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]] — a lista do art. 415 do que entra na base da comercialização *ad valorem*.
 
 ## Imposto Seletivo: alíquotas de veículos, aeronaves e embarcações (arts. 419 a 421)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Veículos** (art. 419): alíquotas em **lei ordinária**, graduadas por 10 critérios: potência; eficiência energética; desempenho estrutural e tecnologias assistivas; reciclabilidade de materiais; pegada de carbono; densidade tecnológica; emissão de CO₂ do **poço à roda**; reciclabilidade veicular; **etapas fabris no País**; categoria do veículo (PDF 7, p. 19).
 - **Alíquota zero** (art. 420): veículo destinado a adquirente com o benefício do regime diferenciado do **art. 149** reconhecido pela RFB (pessoas com deficiência, TEA ou taxistas, segundo o PDF, p. 20); para a pessoa do art. 149, II, só veículo de até <mark>R$ 200.000</mark>, com os tributos que incidiriam sem a redução (§ 1º).
@@ -3780,6 +3836,10 @@ Não integram a BC do IS: IBS e CBS; bonificações e descontos incondicionais q
 > Art. 421. As alíquotas do Imposto Seletivo aplicáveis às aeronaves e embarcações classificadas nos códigos da NCM/SH relacionados no Anexo XVII serão estabelecidas em lei ordinária e poderão ser graduadas conforme critérios de sustentabilidade ambiental nos termos da lei ordinária.
 >
 > Parágrafo único. A lei ordinária poderá prever alíquota zero para embarcações e aeronaves de zero emissão de dióxido de carbono ou com alta eficiência energético-ambiental.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q46 (gab. C · oficial, definitivo)
+> **Como cobrou:** Regime constitucional do Imposto Seletivo (CF, art. 153, VIII e § 6º) — Trocar 'lei ordinária' por 'lei complementar' na fixação de alíquotas do IS e dizer que o IS integra sua própria base.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q46]]
 
 ## Imposto Seletivo: alíquotas de fumígenos, bebidas, minerais e gás natural (arts. 422 e 423)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4836,7 +4896,7 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 > Art. 129. Ficam extintos, a partir de 2033, o ICMS e ISS.
 
 ## ADCT: alíquotas de referência e Teto de Referência (art. 130)
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 45–47.*
 
@@ -4908,6 +4968,14 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 > § 6º As reduções de que tratam os §§ 4º e 5º serão:
 >
 > I - definidas de forma a que a Receita-Base seja igual ao respectivo Teto de Referência;
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q63 (gab. C · oficial, definitivo)
+> **Como cobrou:** Tarde) — Reforma Tributária (EC 132/2023): IS, IPI/ZFM e contribuição estadual — Esquecer a exceção da Zona Franca de Manaus na redução a zero das alíquotas do IPI em 2027.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q63]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q55 (gab. E · oficial, definitivo)
+> **Como cobrou:** Cronograma de transição da Reforma Tributária (ADCT, EC 132/2023) — Trocar o ano de extinção de ICMS/ISS (2033 → 2034) e a data de início efetivo do IS (2027).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q55]]
 
 ## ADCT: distribuição do IBS de 2029 a 2077 (arts. 131 e 132)
 - [ ] status [dom:: 1] [peso:: 3]
@@ -6549,7 +6617,7 @@ A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark>
 > - Base de Cálculo (art. 10) (nota da Bahia, arquivada) — a base de cálculo na lei baiana, para comparar.
 
 ## ITCMD: alíquota e contribuintes (arts. 156 e 157)
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 - **Alíquotas progressivas** em razão do valor do **quinhão, do legado ou da doação**, que observam a **alíquota máxima fixada pelo Senado Federal** (art. 156, I e II, LC 227/2026, PDF p. 182). O PDF anota que o teto é de **8%**, estabelecido pela Resolução 9/1992 (anotação, não texto da lei).
 - **Alíquota aplicável (§ 1º):** na causa mortis, a vigente na **abertura da sucessão**; na doação, a vigente **no momento da doação**.
@@ -6580,6 +6648,14 @@ A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark>
 > [!info]- Ponte
 > - Alíquotas (art. 9º) (nota da Bahia, arquivada) — as alíquotas do ITD baiano.
 > - Contribuinte e Responsáveis (arts. 5º-7º) (nota da Bahia, arquivada) — contribuinte e responsáveis na lei baiana.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q47 (gab. B · oficial, definitivo)
+> **Como cobrou:** ITCMD pós-EC 132 — competência em bens móveis/ações (CF, art. 155, § 1º, II) — A letra (D) é a regra antiga pré-EC 132 (local onde se processava o inventário). Pós-EC 132, vale o domicílio do *de cujus*!
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q47]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q68 (gab. D · oficial, definitivo)
+> **Como cobrou:** Progressividade do ITCMD (STF, Tema 21 — hoje obrigatória pós-EC 132) — Achar que impostos reais não admitem progressividade sem previsão constitucional expressa (tese vencida no STF).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q68]]
 
 ## ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]

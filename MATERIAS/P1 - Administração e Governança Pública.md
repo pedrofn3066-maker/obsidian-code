@@ -793,7 +793,7 @@ O governo perde governabilidade quando perde o apoio do povo ou do **Poder Legis
 Para Matias-Pereira, a governança também significa a inserção do Estado na sociedade, rompendo com o governo fechado na alta burocracia (p. 8).
 
 ### Origem da governança e conflito de agência
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Origem** (Referencial do TCU, PDF p. 10): a governança surge quando as organizações deixam de ser geridas pelos **donos** e passam a **terceiros**. Os interesses divergem e há desequilíbrio de informação, poder e autoridade.
 
@@ -808,8 +808,12 @@ Para Matias-Pereira, a governança também significa a inserção do Estado na s
 > **Passo a passo:** numa empresa, acionista = principal e diretor = agente; no Estado, cidadão = principal e governante = agente. Um auditor-fiscal que administra a arrecadação é agente da sociedade — exemplo ilustrativo (sem lastro).
 > **Erro clássico:** pôr o governo como principal no setor público, ou dizer que é o principal quem detém mais informação.
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q77 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tarde) — Teorias de referência ao Sistema de Governança Pública (TCU) — Incluir a Teoria da Burocracia no rol de teorias contemporâneas da governança pública.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q77]]
+
 ### Princípios da boa governança
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Canotilho, 5 princípios** (PDF p. 12–13): transparência; coerência entre as políticas; negociação e participação; eficácia; democracia participativa.
 
@@ -839,6 +843,10 @@ Para Matias-Pereira, a governança também significa a inserção do Estado na s
 > **A ideia:** a banca troca um princípio de uma lista por outro de outra.
 > **Passo a passo:** só o **Decreto 9.203** traz capacidade de resposta, confiabilidade e melhoria regulatória; só o **Banco Mundial** traz legitimidade, eficiência e probidade; **Canotilho** traz coerência e democracia participativa.
 > **Erro clássico:** pôr "eficiência" ou "legalidade" entre os princípios do Decreto 9.203.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q76 (gab. B · oficial, definitivo)
+> **Como cobrou:** Tarde) — Princípios da governança pública (Decreto 9.203/2017, art. 3º) — Misturar princípios (`art. 3º`) com diretrizes/funções (`art. 4º` — avaliar, direcionar e monitorar).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q76]]
 
 ### Funções da governança × atividades de gestão
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1198,7 +1206,7 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 > - [[#Processos participativos: conceito e níveis de participação]]: participação e controle social como processo de gestão.
 
 ### LAI: conceitos, abrangência e diretrizes
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
 
 **Conceitos da LAI** (PDF p. 7):
 
@@ -1226,6 +1234,18 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 > **A ideia:** cada qualidade responde a uma pergunta diferente sobre a informação.
 > **Passo a passo:** "quem produziu?" é autenticidade; "foi alterada no caminho?" é integridade; "veio direto da fonte, com todo o detalhe?" é primariedade; "quem pode ver?" é disponibilidade (só os autorizados).
 > **Erro clássico:** trocar integridade por primariedade. Informação íntegra pode ser um resumo; primária precisa vir da fonte, sem modificação.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q72 (gab. C · oficial, definitivo)
+> **Como cobrou:** Tarde) — Lei de Acesso à Informação — LAI (Lei 12.527/2011) — Trocar prazo de 20+10 por 60+60 e inverter a regra absoluta de transparência em violações de direitos humanos.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q72]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q80 (gab. A · oficial, definitivo)
+> **Como cobrou:** Manhã) — Lei de Acesso à Informação — sigilo parcial e cartórios (Lei 12.527/2011) — Permitir negar acesso total quando o sigilo é apenas parcial (viola o art. 7º, § 2º da LAI).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q80]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q15 (gab. E · oficial, definitivo)
+> **Como cobrou:** Lei de Acesso à Informação (LAI) — benefício central — Questão direta sobre a finalidade da LAI.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q15]]
 
 ### Transparência ativa × passiva, SIC e e-SIC
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1344,7 +1364,7 @@ Princípios das boas leis de acesso, segundo o *Manual da LAI para Estados e Mun
 > **Erro clássico:** ler "moderação dos custos" como gratuidade absoluta; a taxa razoável é admitida.
 
 ### Portal da Transparência, Portaria 140/2006 e a LRF
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Portal da Transparência do Governo Federal** (PDF p. 37–38): criado pela **CGU em 2004**; novo portal em 2018 (mais dados abertos, busca integrada, versão móvel). Acesso livre, **sem usuário nem senha**. É alimentado pelo **SIAFI** e pelo **SIAPE**, além de faturas do cartão de pagamentos, imóveis funcionais e benefícios sociais; os órgãos enviam os dados à CGU, que os reúne e publica. Traz só o <mark style="background:#fff88f">Poder Executivo federal</mark>: Legislativo, Judiciário, Estados e Municípios têm portais próprios. Instrumento de **controle social**. Conteúdo (p. 38): orçamento, receitas, despesas, transferências, cartão de pagamento, programas, benefícios, emendas parlamentares, servidores, viagens, imóveis funcionais, licitações, contratações, convênios e sanções.
 
@@ -1357,6 +1377,10 @@ Princípios das boas leis de acesso, segundo o *Manual da LAI para Estados e Mun
 
 > [!info]- Ponte
 > - [[#Projetos e sistemas: ePING, eMAG, SIAFI, SIAPE, SIASG e SEI]]: SIAFI e SIAPE, que alimentam o portal.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q78 (gab. B · oficial, definitivo)
+> **Como cobrou:** Tarde) — Lei da Transparência — LC 131/2009 (LRF, art. 48, § 1º, II) — Dizer que a LC 131/2009 não alterou a LRF ou restringir a legitimidade de denúncia excluindo o cidadão comum.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q78]]
 
 
 ## - Governo eletrônico;
@@ -1491,7 +1515,7 @@ O estágio conectado tem 5 tipos de conexão (p. 8): **horizontais** (entre agê
 > **Erro clássico:** pôr "baixo custo de aquisição" ou "tramitação física" entre as vantagens do SEI; ele é gratuito e eletrônico (PDF p. 25).
 
 ### Governança eletrônica (UNESCO)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 **Governança eletrônica** (UNESCO, PDF p. 26): exercício da governança por meio eletrônico, para disseminar informação de forma eficiente, rápida e transparente e executar a administração governamental. O conceito é abstrato e varia por autor (p. 26–27):
 - **Rezende**: foco nas TICs aplicadas às ações de governo, G2G e sobretudo governo-sociedade (quase igual ao governo eletrônico);
@@ -1512,6 +1536,14 @@ O estágio conectado tem 5 tipos de conexão (p. 8): **horizontais** (entre agê
 > **A ideia:** governo eletrônico é a ferramenta; governança eletrônica é a relação nova que ela cria.
 > **Passo a passo:** pela UNESCO, a governança é o conceito maior e é elemento-chave do governo eletrônico.
 > **Erro clássico:** dizer que a governança eletrônica é uma parte do governo eletrônico.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q13 (gab. B · oficial, definitivo)
+> **Como cobrou:** Governo eletrônico (e-gov) — estratégia de adoção pelos cidadãos — Alternativas punitivas (aumentar impostos, forçar uso cortando presencial, cobrar taxas extras).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q13]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q17 (gab. A · oficial, definitivo)
+> **Como cobrou:** Democracia digital — uso de TICs na interação Estado-sociedade — Questão terminológica direta.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q17]]
 
 ### Do governo eletrônico ao digital: EGD, E-Digital e decretos
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1640,7 +1672,7 @@ Outros que costumam aparecer: plataforma única (II); linguagem clara (VII); int
 ## - Políticas públicas no Estado brasileiro contemporâneo:
     
 ### - O ciclo das políticas públicas (construção de agenda, formulação da política, processo decisório, implementação e avaliação);
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 > [!warning]- Lastro externo
 > Nenhum PDF do Estratégia RFB trata do bloco de Políticas Públicas. As fontes deste `##` são externas: TCU, *Referencial de Controle de Políticas Públicas*, 2020 (Portaria-TCU 188/2020), para conceito, ciclo, decisão, indicadores, avaliação e governança; e Capella, *Formulação de Políticas Públicas*, ENAP, 2018, cap. 2 (repositório da ENAP, item 1/3332; reprodução permitida com citação), para Kingdon. Sem fonte: o **papel das instituições** e a tipologia de políticas (Lowi: distributiva, redistributiva, regulatória, constitutiva).
@@ -1721,6 +1753,10 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 > [!info]- Ponte
 > - [[#- Descentralização e democracia; Participação, atores sociais e controle social; Gestão local, cidadania e equidade social.]]: grupos de pressão e participação, que pesam no fluxo político.
 > - [[#- Avaliação de Políticas públicas;]]: o feedback das ações do governo, um dos mecanismos do fluxo de problemas.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q74 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tarde) — Ciclo de políticas públicas — estágio de Formulação (Referencial TCU) — Inserir uma fase da Implementação (estruturação da governança e gestão) dentro do estágio de Formulação.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q74]]
 ### - Papel das instituições nas políticas públicas; Indicadores de políticas públicas;
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -2320,7 +2356,7 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 > A gestão de processos (BPM CBOK, ciclo de vida, modelagem, melhoria contínua, reengenharia, ISO 9000 e BPMS) está em [[P1 - Administração Geral#Conceito de processo e gestão por processos]] e nos ### seguintes de [[P1 - Administração Geral#- Gestão de processos]]; projetos ficam em [[P1 - Administração Geral#- Gestão de Projetos e PMBOK]].
 
 ### Gestão de riscos e controles internos
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 4]
 **Modelo das três linhas de defesa** (IIA, em `inbox/RFB/Administracao-Publica/4. Governabilidade. Governança. Acco.pdf`, p. 47–48): proposto pelo Instituto dos Auditores Internos para melhorar a governança, o gerenciamento de riscos e a conformidade, definindo **papéis e responsabilidades** claros.
 
 | Linha | Quem | Papel |
@@ -2407,12 +2443,32 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 > **A armadilha:** Marcar 'avaliação' quando o enunciado descreve uma ação modificadora (descontinuar atividade ou remover fonte de risco).
 > **Como resolver:** Avaliação analisa e prioriza; agir para evitar, remover fonte, reduzir ou compartilhar o risco é sempre **tratamento**.
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q73 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tarde) — Princípios da Gestão de Riscos no setor público (Referencial TCU) — Misturar **princípios** da gestão de riscos com **etapas do processo** (contexto e identificação).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q73]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q80 (gab. D · oficial, definitivo)
+> **Como cobrou:** Tarde) — Gestão de riscos no setor público — conceito e proporcionalidade (TCU) — Negar a proporcionalidade entre o custo dos controles internos e o nível de risco.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q80]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q79 (gab. C · oficial, definitivo)
+> **Como cobrou:** Manhã) — Modelo de Três Linhas (IIA) — 3ª linha e reporte à governança — Inverter papéis da 1ª, 2ª e 3ª linhas e confundir governança com gestão.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q79]]
+
 
 ### Accountability, transparência e controle social
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 > [!info]- Ponte
 > Conceito, dimensões (Schedler) e tipos (horizontal, vertical, societal) em [[#Conceito e dimensões da accountability]] e [[#Tipos de accountability: horizontal, vertical e societal]].
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q75 (gab. E · oficial, definitivo)
+> **Como cobrou:** Manhã) — Accountability — dimensão da Responsividade — Confundir responsividade (atendimento às demandas dos cidadãos) com prestação de contas ou responsabilidade.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q75]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q14 (gab. D · oficial, definitivo)
+> **Como cobrou:** Accountability — implicação democrática — Reduzir *accountability* apenas a transparência financeira ou autonomia unilateral do governante.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q14]]
 
 ### Governo digital e inovação no setor público
 - [ ] status [dom:: 2] [peso:: 2]

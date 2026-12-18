@@ -5362,9 +5362,9 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 - **Saída temporária:** a mercadoria (inclusive veículo) que entrou com benefício pode sair temporariamente para outro ponto do território com <mark>suspensão</mark> dos tributos da internação, nos termos e prazos da RFB (art. 517). Funciona como uma "exportação temporária" interna (p. 9). Segundo o PDF, documentada pela **Declaração de Saída Temporária (DST)**, que vale também para as ALC e a Amazônia Ocidental (ESAF 2003, p. 17-18).
 - **Contrabando:** a saída de mercadoria da ZFM <mark>sem autorização legal</mark> das autoridades competentes é **contrabando** (DL 288, art. 39), punido com **perdimento** (p. 9, 19).
 - **Remessas postais:** malas e remessas postais internacionais e as nacionais destinadas a outros pontos do território ficam sob controle aduaneiro na ZFM; as com indício de irregularidade na internação são **retidas** (arts. 518 e 519).
-- **Entreposto internacional da ZFM** (arts. 520 a 523; não tratado no PDF): armazenagem com **suspensão** de tributos de mercadoria estrangeira para venda por atacado ou comercialização na ZFM, na Amazônia Ocidental e nas ALC; de insumos para a indústria da ZFM; de mercadoria nacional para a ZFM, a Amazônia Ocidental, as ALC ou o exterior; e de produtos da ZFM para os mercados interno ou externo. Admite só mercadoria **sem cobertura cambial** (salvo a que pode entrar pelo DL 288 e a destinada à exportação); <mark style="background:rgba(255,0,0,0.25)">vedados fumo e derivados</mark> e importação proibida. Prazo de <mark>até 1 ano, prorrogável até 5 no total</mark>; aplica-se no que couber o entreposto aduaneiro.
+- **Entreposto internacional da ZFM** (arts. 520 a 523; não tratado no PDF): armazenagem com **suspensão** de tributos de mercadoria estrangeira para venda por atacado ou comercialização na ZFM, na Amazônia Ocidental e nas ALC; de insumos para a indústria da ZFM; de mercadoria nacional para a ZFM, a Amazônia Ocidental, as ALC ou o exterior; e de produtos da ZFM para os mercados interno ou externo. Admite só mercadoria **sem cobertura cambial** (salvo a que pode entrar pelo DL 288 e a destinada à exportação); <mark style="background:rgba(255,0,0,0.25)">vedados fumo e derivados</mark> e importação proibida. Prazo de <mark>até 1 ano, prorrogável até 5 no total</mark>; aplica-se no que couber o entreposto aduaneiro. ⚠️ **Nomenclatura no programa RFB (`4.1.3.7`):** o conteúdo provisório lista *"Entreposto Industrial da Zona Franca de Manaus"* sob Depósito Aduaneiro, mas o RA (arts. 520 a 523) denomina o regime de **Entreposto Internacional da Zona Franca de Manaus (EIZOF)** — não confundir com o **Entreposto Industrial** propriamente dito ([[#RECOF (RA, arts. 420 a 426)]]).
 
-> [!quote]- Texto literal: RA, arts. 515, 517, 520 e 521; DL 288/1967, art. 39 (Planalto)
+> [!quote]- Texto literal: RA, arts. 515, 517 e 520 a 523; DL 288/1967, art. 39 (Planalto)
 > Art. 515. A exportação de mercadorias da Zona Franca de Manaus para o exterior, qualquer que seja sua origem, está isenta do imposto de exportação (Decreto-Lei nº 288, de 1967, art. 5º).
 >
 > Art. 517. Poderá ser autorizada a saída temporária de mercadoria, inclusive de veículo, ingressados na Zona Franca de Manaus com os benefícios fiscais previstos na legislação específica, para outros pontos do território aduaneiro, com suspensão do pagamento dos tributos incidentes na internação, observados os termos, prazos e condições estabelecidos em ato normativo da Secretaria da Receita Federal do Brasil.
@@ -5391,6 +5391,10 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 >
 > Art. 521. As mercadorias poderão permanecer no regime pelo prazo de até um ano, prorrogável por período não superior, no total, a cinco anos, contados da data do desembaraço aduaneiro de admissão.
 >
+> Art. 522. Aplicam-se ao regime de que trata esta Seção, no que couber, as disposições previstas para o regime especial de entreposto aduaneiro.
+>
+> Art. 523. O Ministro de Estado da Fazenda poderá expedir, no âmbito de sua competência, atos normativos para o disciplinamento do regime.
+>
 > (...)
 >
 > Art 39. Será considerado contrabando a saída de mercadorias da Zona Franca sem a autorização legal expedida pelas autoridades competentes.
@@ -5398,6 +5402,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > [!info]- Ponte
 > - [[#Imposto de Exportação (RA, arts. 212 a 217)]]: a alíquota zero do IE fora da ZFM.
 > - [[#Entreposto aduaneiro na importação (RA, arts. 404 a 409)]]: o regime geral que se aplica no que couber.
+> - [[#RECOF (RA, arts. 420 a 426)]]: o entreposto industrial sob controle informatizado (distinto do EIZOF).
 
 ### Amazônia Ocidental (RA, art. 516)
 - [ ] status [dom:: 0] [peso:: 2]

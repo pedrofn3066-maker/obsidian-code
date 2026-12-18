@@ -199,6 +199,14 @@ Vale notar duas outras importantes relações:
 > - **Histograma (1):** **TCU 2021** (histograma de faixas de preço de refeições, gab. D, p. 76).
 > - **Outros Gráficos e Representações (4):** IBGE 2017 (crítica de dados / representação gráfica, gab. E, p. 110) · **CGE-MA 2013** (auditoria de ligações — tabela/gráfico de frequências, gab. D, p. 113) · CODEBA 2010 (gráfico de setores/pizza com 20 mulheres, gab. C, p. 115) · Senado 2008 (representação gráfica incompatível com variável contínua, gab. C, p. 119).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q33 (gab. E · oficial, definitivo)
+> **Como cobrou:** Manhã) — Tabela de distribuição de frequências — frequência relativa acumulada — Calcular apenas a frequência relativa da classe 31–40 ($4/30 = 13,33\%$, alternativa A) em vez da acumulada.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q33]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q35 (gab. D · oficial, definitivo)
+> **Como cobrou:** Manhã) — Histograma e simetria unimodal — Trocar dados quantitativos contínuos (histograma) por dados qualitativos (gráfico de barras).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q35]]
+
 ## Medidas de Posição
 
 > [!tip]- Bizu do Guruja: tendência central × separatrizes
@@ -494,7 +502,7 @@ Vale notar duas outras importantes relações:
 > **Como resolver:** Sempre ordene os dados em rol crescente antes de localizar o termo central `(n+1)/2`.
 
 ## Medidas de Dispersão
-- [x] status [dom:: 1] [peso:: 0] [prova:: 2] ✅ 2026-09-26
+- [x] status [dom:: 1] [peso:: 0] [prova:: 3] ✅ 2026-09-26
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q27 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -616,6 +624,14 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 > - **Variância (9):** AMAZUL 2026 (tabela de frequências, $n=15$, variância amostral = $1{,}495$, gab. B, p. 68) · CGE-SP 2025 (amostra de 5 salários, $s^2 = 0{,}78$, gab. B, p. 70) · TCE-GO 2024 (idades 20, 21, 19, 20, 20, $s^2 = 0{,}50$, gab. A, p. 72) · BANESTES 2023 (média, mediana e variância: só III, gab. B, p. 73) · Câmara dos Deputados 2023 ("média dos quadrados dos desvios" = denominador $N$: $3{,}2$, gab. C, p. 75) · SEFAZ-MG 2023 (amostra aleatória simples, variância = $5{,}1$, gab. B, p. 75) · TCE-ES 2022 (80 observações, variância = $0{,}75$, gab. B, p. 76) · CGU 2021 (ativo A tem menor média e menor variância, gab. D, p. 79) · TRT-16 MA 2022 (V.A. discreta, $Var = 8{,}8$, gab. E, p. 80).
 > - **Desvio-Padrão (8):** PC-PI 2026 (30 notas com média $M$ e desvio-padrão $D$, gab. A = 0, p. 95) · AMAZUL 2026 (comparação de 4 turmas, I, II e III corretas, gab. E, p. 96) · Pref. SJC 2024 (V.A. com momentos: $\sigma = \sqrt{E(X^2) - [E(X)]^2}$, gab. A, p. 98) · **AFRFB 2023 (Q27)** (menor desvio-padrão entre 5 amostras sem conta: amostra 3, gab. C, p. 99) · BANESTES 2023 (4 grupos de 4 crianças: II e III, gab. D, p. 101) · TRT-13 PB 2022 (amostra de idades, $s = 4$, gab. C, p. 102) · Pref. Paulínia 2021 (10 notas, $\sigma \approx 1{,}1$, gab. C, p. 104) · IMBEL 2021 (desvio-padrão $\approx 2{,}6$, gab. C, p. 105).
 > - **Coeficiente de Variação (4):** PC-PI 2026 (álcool na gasolina: $s = 0{,}79$ e $CV = 2{,}7\%$, gab. E, p. 113) · TJ-MS 2024 (amostra de pesos: média coincide com mediana, gab. C, p. 114) · TJ-AP 2024 (salários com $\sigma = 1$ mil + aumento linear de $2{,}5$ mil $\rightarrow$ CV anterior = $25\%$, gab. E, p. 116) · PC-AM 2021 ($\bar{x}=5$, $s^2=25$ $\rightarrow$ $CV = 1$, gab. A, p. 117).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q34 (gab. E · oficial, definitivo)
+> **Como cobrou:** Manhã) — Medidas de posição, dispersão e correlação de Pearson — Achar que correlação de Pearson igual a zero significa independência ou ausência de *qualquer* relação.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q34]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q11 (gab. B · oficial, definitivo)
+> **Como cobrou:** Outliers (regra de Tukey) e média aritmética — Errar o cálculo de $Q_1/Q_3$ em rol de 12 elementos ou descartar também o 7.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q11]]
 
 
 
@@ -769,7 +785,7 @@ Medida **não paramétrica** de associação entre duas variáveis baseada nos *
 > Se o enunciado trouxer **ranking de auditores/contribuintes**, escala **ordinal** (baixo/médio/alto), presença de ***outliers* fortes** ou uma curva sempre crescente (ex.: exponencial) sem linearidade, a resposta da banca é **Spearman** (e não Pearson). Na prática, $r_s$ nada mais é do que o próprio Pearson aplicado aos postos.
 
 ### Regressão Linear Simples
-- [ ] status [dom:: 2] [peso:: 14.0] [prova:: 4]
+- [ ] status [dom:: 2] [peso:: 14.0] [prova:: 5]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q32 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -821,6 +837,10 @@ $$b = \frac{\sum X_i Y_i}{\sum X_i^2}$$
 - **Estimativa por Máxima Verossimilhança (EMV):** assumindo $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores $\hat{a}$ e $\hat{b}$ da EMV **coincidem** com os do MQO, mas o estimador da variância dos erros difere no denominador:
 
 $$\hat{\sigma}^2_{\text{EMV}} = \frac{\sum (Y_i - \hat{Y}_i)^2}{n} = \frac{SQR}{n} \quad (\text{viesado, ao contrário do } \frac{SQR}{n-2} \text{ do MQO})$$
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q36 (gab. A · oficial, definitivo)
+> **Como cobrou:** Manhã) — Regressão Linear Simples — mínimos quadrados — Errar o denominador $n\sum x^2 - (\sum x)^2$ ou esquecer de calcular o intercepto $a = \bar{y} - b\bar{x}$.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q36]]
 
 #### Tabela ANOVA da Regressão e R² Ajustado
 
@@ -1605,6 +1625,10 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 > **A armadilha:** Incluir o extremo em P(X > 2) (Q33: marcar 30% somando X=2 em vez de 20% só com X=3) ou errar o espaço amostral de '> 3' no dado (Q26).
 > **Como resolver:** Em variável discreta, cheque se o sinal é estrito (`>`) ou inclusivo (`≥`); em jogo honesto, iguale ganho esperado a perda esperada (E(X)=0).
 
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q14 (gab. B · oficial, definitivo)
+> **Como cobrou:** Distribuição Binomial — variância máxima — Não lembrar que o máximo de $p(1-p)$ ocorre sempre em $p = 1/2$ ($0,25$).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q14]]
+
 # Distribuições Contínuas
 - [ ] status [dom:: 2] [peso:: 9.9] [prova:: 2]
 
@@ -1730,6 +1754,10 @@ $$P(|X - \mu| \ge \delta) \le \frac{\sigma^2}{\delta^2} \qquad \text{ou, tomando
 - **Desigualdade Unilateral de Cantelli (apenas uma cauda):**
 
 $$P(X - \mu \ge \delta) \le \frac{\sigma^2}{\sigma^2 + \delta^2}$$
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q17 (gab. D · oficial, definitivo)
+> **Como cobrou:** Distribuição Normal — simetria em torno da média — Esquecer de dividir 19,8% por 2 antes de subtrair de 39,4%.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q17]]
 
 ## Distribuições Conjuntas, Condicionais, FGM e Transformações
 

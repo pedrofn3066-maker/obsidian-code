@@ -821,9 +821,13 @@ No modelo keynesiano simples (curto prazo, preços rígidos e capacidade ociosa)
 
 # - Bloco B:  
 ## - Modelo IS-LM;
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 *Fonte: material próprio (Gemini) — [[guia-islm-didatico-gemini.pdf]] e [[guia-islm-avancado-gemini.pdf]], em `MATERIAL/MACRO/`.*
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q47 (gab. E · oficial, definitivo)
+> **Como cobrou:** Manhã) — Modelo IS-LM — caso clássico × armadilha da liquidez — Inverter inclinação da LM entre caso clássico (LM vertical) e armadilha da liquidez (LM horizontal).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q47]]
 
 ### Premissas do modelo (Hicks-Hansen)
 - **Curto prazo e preços rígidos**: sem inflação — toda variação na oferta de moeda afeta juros e renda, não preços.
@@ -1047,7 +1051,7 @@ Relações entre as variáveis (p. 34):
 > - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]: a DA deduz-se deste modelo (PDF 16, p. 8–9).
 
 ## - Inflação;
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 *Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 16 "Inflação, índices de preços. Índices de Laspeyres e de Paasche" (prof. Celso Natale). As páginas citadas são as do PDF.*
 
@@ -1136,6 +1140,10 @@ Laspeyres e Paasche continuam sem texto no PDF. As faixas de renda vêm do curso
 > - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] e [[P1 - Macro Economia#- Curva de Phillips.]]: os modelos que explicam a inflação (PDF 16, p. 6–24).
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: o imposto inflacionário e a senhoriagem aparecem de novo no cálculo das NFSP.
 > - [[Questoes/Pontos/2026-11-11 C02 MACRO (Ninja - FCC) - Guruja]]: as questões de índices (Q14, Q17, Q19) que motivaram o bloco de índices; Laspeyres, Paasche e IGPs seguem sem lastro.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q45 (gab. E · oficial, definitivo)
+> **Como cobrou:** Manhã) — Inflação — IPC × IPP — Inverter quem ganha com inflação inesperada (devedores ganham, credores perdem).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q45]]
 
 ## - Planos de estabilização no Brasil (1984–2001)
 

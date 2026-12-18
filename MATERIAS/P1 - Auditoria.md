@@ -324,7 +324,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > - [[#Normas Profissionais do Auditor Independente;]]: a lupa NBC TA 240 sobre quem tem a responsabilidade primária.
 
 ### Planejamento da auditoria interna (NBC TI 01, 12.2.1)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - Compreende os **exames preliminares** de áreas, atividades, produtos e processos para definir a **amplitude e a época**, conforme as **diretrizes da administração** (12.2.1.1).
 - Os fatores do 12.2.1.2 estão transcritos acima neste `##`. ⚠️ A FGV (ALBA 2014) pôs "**a localização geográfica da entidade**" como o que **não** é fator (aula 2, p. 56).
@@ -338,6 +338,10 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > [!info]- Ponte
 > - [[#Planejamento na NBC T 11 (revogada, ainda cobrada)]]: lista de fatores quase igual e a mesma ideia de programas como "guia e meio de controle".
 > - [[ERRO AUDITORIA]]: em 26/11 você acertou a questão de "não é fator" pelo motivo errado ("atividades operacionais" está na lista, alínea b).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q78 (gab. D · oficial, definitivo)
+> **Como cobrou:** Manhã) — Planejamento de auditoria governamental — Matriz de planejamento — Confundir matriz de planejamento (planejamento) com matriz de achados/responsabilização (execução/relatório).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q78]]
 
 ### Riscos da auditoria interna (NBC TI 01, 12.2.2)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -541,6 +545,10 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > **Como cobrou:** conceito — a certa é "(C) o planejamento adequado auxilia o auditor na identificação tempestiva de problemas potenciais, na adequada alocação de recursos e na realização eficaz e eficiente da auditoria"; (E) diz que o auditor "não deve discutir aspectos do planejamento com a administração"
 > **Lastro:** PDF p. 20 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q74]]
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q71 (gab. D · oficial, definitivo)
+> **Como cobrou:** Manhã) — Evidência e achado de auditoria — ausência de documentação obrigatória — Desprezar o achado potencial ou recusar procedimentos adicionais diante de falta de documentação.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q71]]
+
 ### Etapas do processo de auditoria: três fases ou quatro, com monitoramento
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -562,7 +570,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > As três fases do TCU e as quatro da NAG 4000 vêm do comentário do TEC; não consegui abrir as duas normas em 17/12/2026.
 
 ### Benefícios do planejamento e atividades preliminares (NBC TA 300, itens 2, 5 e 6)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - O objetivo do auditor é **planejar para realizar a auditoria de forma eficaz**. O planejamento traz **seis benefícios**: atenção às áreas importantes; identificar e resolver **tempestivamente** problemas potenciais; organizar o trabalho para ser eficaz e eficiente; **selecionar a equipe** com capacidade e competência adequadas aos riscos e alocar tarefas; facilitar **direção, supervisão e revisão**; coordenar, se for o caso, o trabalho de outros auditores e especialistas (Estratégia RFB, Auditoria aula 3, p. 6 e 8; FGV Senado 2022 cobrou o 2º, o 4º e o 5º).
 - O **sócio do trabalho e outros membros-chave** participam do planejamento e da discussão da equipe (item 5) (aula 3, p. 8).
@@ -587,6 +595,10 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 
 > [!warning]- Pendência
 > O item 2 aparece na aula 3 dentro do comentário de uma questão (p. 8), com a lista em bullets; a lista da p. 6 é imagem. Conferir a redação contra o texto oficial do CFC.
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q65 (gab. E · oficial, definitivo)
+> **Como cobrou:** Condições prévias da auditoria — limitação de alcance (NBC TA 210, item 7) — Marcar 'não deve aceitar em nenhuma circunstância' (C) esquecendo a ressalva expressa 'a menos que exigido por lei ou regulamento'.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q65]]
 
 ### Estratégia global × plano de auditoria (NBC TA 300, itens 7 a 10; A8 a A12)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1788,7 +1800,7 @@ Resumo tec:
 > - **CGE-MA (2013 · Auditor do Estado · ID 1136196394 · Gab A · p. 55):** não consta entre os 5 métodos da NBC TA 530: **"Seleção por intervalo"** (os 5 são aleatória, sistemática, unidade monetária, ao acaso e bloco).
 
 ## - Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 6]
 
 **Resumo TEC: o que é o relatório e quando a opinião é modificada (pp. 1–3)**
 
@@ -2204,6 +2216,14 @@ Quadro: parágrafo de ênfase × parágrafo de outros assuntos (NBC TA 706)
 > - **FGV · ALE-RO 2018 (2ª)** → circunstância que exige **ressalva** (e não parágrafo de ênfase): **constituição de PECLD com saldo julgado insuficiente** (os outros 4 — ação regulatória, catástrofe, evento subsequente significativo, aplicação antecipada de norma — são exemplos de ênfase no A5) (gab. C) (p. 71).
 > - **FGV · SEPOG-RO 2017** → **exceção** aos exemplos de parágrafo de ênfase (A5): **descumprimento de norma contábil com efeito relevante no resultado** (gera modificação de opinião, nunca ênfase) (gab. E) (p. 72–73).
 > - **FGV · Pref. Salvador 2017** → uso da continuidade operacional apropriado, mas com incerteza significativa **adequadamente divulgada** nas DCs: **opinião sem ressalva** com destaque (na questão de 2017, *parágrafo de ênfase*; na NBC TA 570 vigente, item 22, seção separada *"Incerteza significativa relacionada com a continuidade operacional"*) (gab. B) (p. 36).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q76 (gab. B · oficial, definitivo)
+> **Como cobrou:** Manhã) — Parágrafo de ênfase no relatório de auditoria (NBC TA 706) — Troca clássica da NBC TA 706: confundir Parágrafo de Ênfase (assunto **nas DCs**) com Parágrafo de Outros Assuntos (assunto **fora das DCs**) ou dizer que modifica a opinião.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q76]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q66 (gab. B · oficial, definitivo)
+> **Como cobrou:** Relatório de auditoria — distorção relevante não generalizada (NBC TA 705) — Confundir opinião com ressalva (não generalizada) com opinião adversa (generalizada).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q66]]
 
 ## - Testes em Áreas Específicas das Demonstrações Contábeis;
 - [ ] status [dom:: 1] [peso:: 2]
@@ -3453,6 +3473,17 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > **Na recomposição do caixa:** nunca some os saldos credores de dias diferentes — o valor mínimo da receita omitida é o **maior saldo credor isolado** apurado no período. Nos suprimentos de caixa, o contribuinte precisa provar **duas coisas juntas**: **efetividade da entrega** + **origem dos recursos**.
 > **Na LC 105/2001:** diferencie **art. 5º** (informes globais mensais periódicos à RFB, **sem** origem nem natureza dos gastos) do **art. 6º** (exame de extratos/documentos pelo Fisco dos 4 entes, exigindo **processo administrativo instaurado ou procedimento fiscal em curso** + **indispensabilidade**).
 
+- **Baixa fictícia de títulos não recebidos (`[externa]` — auditoria fiscal / `NBC TA 505`; item `2.2.5` do programa RFB):** ocorre quando a entidade registra a baixa de duplicatas/contas a receber (`D: Caixa/Bancos · C: Clientes`) **sem ingresso efetivo de numerário**, ou baixa como perda sem respaldo documental. A fraude serve para **mascarar inadimplência** ou **injetar origem falsa no disponível** para evitar saldo credor ("estouro de caixa") e encobrir vendas omitidas.
+  - **Procedimentos de detecção:** <mark>confirmação externa (circularização — `NBC TA 505`)</mark> junto aos clientes para checar se o título foi efetivamente quitado; **cotejamento** do Razão de Clientes com extratos bancários, NF-e/SPED e avisos de cobrança; verificação de trânsito de cheques próprios para simular liquidação. Constatada a fraude, aplica-se lançamento de ofício por **omissão de receitas**.
+- **Distribuição Disfarçada de Lucros — DDL na auditoria fiscal (`[externa]` — `RIR/2018, art. 528` / auditoria fiscal; itens `2.7.1` e `2.7.2`):** além da base legal em [[P2 - Legislação Tributária Federal#IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)]], o auditor fiscal foca dois esquemas recorrentes com **pessoas ligadas**:
+  - **Distribuição *in natura* por valor superior ao de mercado (`2.7.1`):** entrega ou aquisição de bens/direitos (imóveis, veículos, ativos) em lugar de dinheiro por valor **notoriamente superior ao de mercado** (`RIR/2018, art. 528, II`), transferindo riqueza sem tributação regular → o auditor confronta o valor contabilizado com laudos/cotações de mercado (princípio *arm's length*, `art. 528, § 3º`).
+  - **Em contrapartida à liquidação de obrigações (`2.7.2`):** a PJ quita dívidas particulares do sócio ou realiza compensações mútuas favorecidas registrando a saída como despesa operacional ou baixa de obrigação fictícia → o auditor rastreia a titularidade real do passivo liquidado e exige comprovação de interesse da empresa e condições comutativas.
+
+> [!tip]- Lupa: Baixa fictícia × Passivo fictício × Estouro de caixa
+> - **A ideia:** quando a empresa vende sem nota ("caixa dois") e usa o dinheiro para pagar despesas contabilizadas, o caixa contábil fica **credor (estouro de caixa)**. Para esconder o estouro, o fraudador cria entradas falsas de caixa: ou inventa um **passivo fictício** (empréstimo de sócio/fornecedor inexistente), ou faz uma **baixa fictícia de título** (finge que um cliente pagou duplicata ainda em aberto).
+> - **Como o auditor pega:** no passivo fictício, pede prova da efetiva entrega do recurso e circulariza fornecedores; na baixa fictícia, **circulariza clientes (`NBC TA 505`)** e cruza o Razão com o **extrato bancário** (não há crédito bancário correspondente à baixa).
+> - **O erro clássico:** achar que baixa fictícia afeta só o Balanço (Ativo) — na auditoria fiscal, ela é indício direto de **omissão de receitas** por encobrir a falta de caixa.
+
 > [!example]- Cobrado pela FGV — Recomposição de Caixa (1 questão nova — PDF Aud. 22; TCM-RJ 2008 já está em `Presunção de omissão de receitas`)
 > - **FGV · TCM-PA 2008** → causa do **"estouro de caixa"** (saldo credor da conta caixa): **prestação de serviços à vista (com entrada de recursos) não contabilizada** (entrada de mercadorias sem nota é *consequência*, não causa do saldo credor) (gab. A) (p. 20–21).
 
@@ -3469,7 +3500,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - **2.2.2 Saldo credor de caixa por falta de documento fiscal:** [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)|Presunção de omissão de receitas]] · [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] (art. 293)
 - **2.2.3 Suprimento das disponibilidades sem comprovação:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] · [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] (art. 294)
 - **2.2.4 Aquisições não contabilizadas, sem origem do numerário:** [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)|Presunção de omissão de receitas]] (ativo oculto)
-- **2.2.5 Baixa fictícia de títulos não recebidos:** ⚠️ sem texto no cofre (pendência no Plano de ação RFB)
+- **2.2.5 Baixa fictícia de títulos não recebidos:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (mecanismo, circularização NBC TA 505 e cotejamento bancário)
 - **2.2.6 Cotejamento de recebíveis com os registros de receitas:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (cotejamento; LC 105, art. 5º) · [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] (art. 299)
 - **2.2.7 Superavaliação na formação dos custos de estoque:** [[P1 - Auditoria#Testes de superavaliação e subavaliação|Testes de superavaliação e subavaliação]] · [[P1 - Auditoria#Auditoria dos estoques: contagem física (NBC TA 501)|Auditoria dos estoques: contagem física (NBC TA 501)]]
 - **2.3.1 Investimentos: participações societárias e propriedades para investimento:** [[P1 - Auditoria#Auditoria em investimentos|Auditoria em investimentos]] · [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);|Investimentos MEP (CPC 18)]] · [[P2 - Contabilidade Avançada e de Custos#- Propriedades para Investimento|Propriedades para Investimento]]
@@ -3481,7 +3512,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - **2.5.3 Subvenções indevidamente em reserva de incentivos fiscais:** [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED|Reserva de Incentivos Fiscais (RIF) e RPED]] · [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);|Subvenções (CPC 07)]]
 - **2.6 Contas de resultado: registro, ocultação e subavaliação de receitas, superavaliação de custos e despesas:** [[P1 - Auditoria#Auditoria das contas de resultado — objetivos|Auditoria das contas de resultado — objetivos]] · [[P1 - Auditoria#Testes de superavaliação e subavaliação|Testes de superavaliação e subavaliação]]
 - **2.7 Distribuição disfarçada de lucros ou dividendos:** [[P2 - Legislação Tributária Federal#IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)|IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)]]
-- **2.7.1 e 2.7.2 *In natura* acima do mercado; em contrapartida à liquidação de obrigações:** ⚠️ sem texto próprio; o mais próximo é o art. 528, II e VI, do RIR, no heading acima (pendência no Plano de ação RFB)
+- **2.7.1 e 2.7.2 *In natura* acima do mercado; em contrapartida à liquidação de obrigações:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (técnica de auditoria fiscal em DDL) · [[P2 - Legislação Tributária Federal#IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)|IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)]] (RIR, art. 528, II e VI)
 - **2.8 Auditoria em operações de importação:** [[P2 - Legislação Aduaneira]] (o PDF Aud. 22, pp. 18–19, diz que o tema é cobrado pela legislação, não por técnica de auditoria)
 
 ## - Perícia Contábil;

@@ -150,6 +150,10 @@ Os pilares fundamentais da Segurança da Informação são frequentemente lembra
 > **Q44 (SEFAZ-MT, Específicos) — como cobrou:** conceito — a certa é «(C) emprega criptografia em repouso e em trânsito…, hash e controle de versões…, certificados digitais… e assinaturas digitais vinculadas a logs imutáveis»
 > **Lastro:** Q40: PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q40]] · Q44: PDF p. 11 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q44]]
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q53 (gab. A · oficial, definitivo)
+> **Como cobrou:** Manhã) — Pilares da Segurança da Informação (CID + Autenticidade) — Trocar Integridade por Autenticidade ou Confidencialidade.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q53]]
+
 ##### Outros Atributos Essenciais
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-18
 
@@ -353,6 +357,10 @@ A **classificação de dados** identifica, categoriza e rotula informações con
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 4)
 > - FGV, TCE-SP 2023 → informações para grupos restritos de colaboradores, com confidencialidade média = restritas (gab. C) (p. 7–8).
 > - FGV, Câmara de Salvador 2018 → níveis de classificação: pública, interna, confidencial e restrita; "privada" e "externa" não são níveis (gab. C) (p. 7).
+
+
+- **Compartilhamento seguro de arquivos, pastas, dashboards e relatórios (`[externa]` — boas práticas SI / ISO 27002; item `16.6` do programa RFB):** antes de compartilhar, verificar a **classificação da informação**; aplicar **princípio do menor privilégio (`RBAC`)** e, em ferramentas de BI/dashboards, **segurança em nível de linha (`RLS` — *Row-Level Security*)** para restringir registros por perfil; evitar links públicos irrestritos (preferir autenticação nominal, permissão somente leitura, **prazo de expiração** e proteção contra download/reencaminhamento); usar **criptografia em trânsito e em repouso** e políticas de **DLP (*Data Loss Prevention*)** para bloquear exfiltração de dados sensíveis ou sob sigilo fiscal.
+  - Ponte: [[P2 - Fluência de Dados CD#Política de IA da Receita Federal (Portaria RFB 647/2026)]].
 
 #### 4. Estratégias de Resolução de Questões
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
@@ -567,7 +575,7 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 *(Guruja, aba Bizu — Segurança da Informação, bloco C)*
 
 #### Criptografia: algoritmos, garantias e sentido das chaves
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 **Garantias por tipo de algoritmo** *(Estratégia, Segurança da Informação, p. 29, 32, 92)*
 
@@ -659,6 +667,10 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 > - FGV, ALE-MA 2013 → DES é algoritmo de chave única (gab. A) (p. 135).
 > - ⚠️ FGV, Senado 2011 → certas II (chave pública pode ser quebrada por força bruta) e III (publicar a chave de decifrar serve para verificar assinaturas); a I foi dada como errada, e o professor não vê erro nela (gab. D) (p. 138).
 > - FGV, BADESC 2010 → emissor e receptor com a mesma chave = chave simétrica (gab. C) (p. 140).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q51 (gab. A · oficial, definitivo)
+> **Como cobrou:** Manhã) — Criptografia assimétrica RSA — tamanho típico de n (Stallings) — Questão literal de livro-texto (Stallings): quem responde pela prática atual (2.048 bits) cai na B.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q51]]
 
 #### Hash, certificado digital e ICP-Brasil: complementos
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]

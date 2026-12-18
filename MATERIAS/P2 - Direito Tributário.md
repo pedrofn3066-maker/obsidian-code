@@ -154,6 +154,10 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5886?ind
 > **Como cobrou:** competência — CF art. 146, III, a/b (FG/BC/contribuintes de impostos e lançamento exigem LC) × CIDE por lei ordinária (art. 149)
 > **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q29]]
 
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q74 (gab. B · oficial, definitivo)
+> **Como cobrou:** Conceito de tributo (CTN, art. 3º) — desconto para bom motorista — Confundir benefício/desconto por bom comportamento (lícito) com sanção por ato ilícito.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q74]]
+
 ## Classificação dos Tributos;   
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-14
 
@@ -509,7 +513,7 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > [!quote]- Texto literal: Súmula STJ 407 (Resumo Conceito de Tributo, p. 44)
 > Súmula 407/STJ: É legítima a cobrança da tarifa de água fixada de acordo com as categorias de usuários e as faixas de consumo.
 
-**Taxa de polícia (art. 78):** exige <mark>órgão estruturado</mark> (potencialidade da fiscalização), mas <mark>não exige visita</mark> porta a porta (RE 588.322); o elemento "órgão" serve para inferir a divisibilidade (RE 222.252). Casos: alvará, TCFA, CVM (Súm. 665); **mineração** (ADI 7.400: taxa desproporcional é inconstitucional; ADI 4.786: é admissível usar o volume de minério como elemento); **postes de energia** — inconstitucional (ADPF 512, competência da União); **TVPHCI** (vistoria veicular) — inconstitucional (ADPF 1.028, matéria de trânsito/transporte). ⚠️ a banca troca "incêndio municipal (inconstitucional)" por "incêndio dos bombeiros militares (Tema 1.282, constitucional)". *(Resumo Conceito de Tributo, p. 45–50)*
+**Taxa de polícia (art. 78):** exige <mark>órgão estruturado</mark> (potencialidade da fiscalização), mas <mark>não exige visita</mark> porta a porta (RE 588.322); o elemento "órgão" serve para inferir a divisibilidade (RE 222.252). Casos: alvará, TCFA, CVM (Súm. 665); **mineração e recursos hídricos** (ADIs 4.785 e 4.700: competência legislativa privativa da União sobre minas não impede os Estados de exercer poder de polícia ambiental; ADI 4.786: volume de minério como elemento; ADI 5.374: constitucional usar o volume hídrico como critério proporcional ao custo da fiscalização; ADI 7.400: inconstitucional quando a arrecadação excede desproporcionalmente o custo total da fiscalização); **postes de energia** — inconstitucional (ADPF 512, competência da União); **TVPHCI** (vistoria veicular) — inconstitucional (ADPF 1.028, matéria de trânsito/transporte). ⚠️ a banca troca "incêndio municipal (inconstitucional)" por "incêndio dos bombeiros militares (Tema 1.282, constitucional)". *(Resumo Conceito de Tributo, p. 45–50)*
 
 **Base de cálculo da taxa:** exige <mark>equivalência razoável</mark> com o custo da atividade estatal. Inconstitucional base em <mark>nº de empregados</mark> (RE 614.246) e em <mark>capital social</mark> (art. 77, p.u., CTN). A SV 29 admite um ou mais elementos da base de imposto, <mark>sem integral identidade</mark> (RE 232.393: metragem do imóvel na taxa de lixo ≠ IPTU). **Tema 829:** é válida a lei que fixa <mark>teto</mark> e delega ao ato infralegal o valor da taxa em proporção razoável com os custos (sem atualização por conselho acima da correção monetária). **Súm. 545:** taxa (compulsória) × preço público (facultativo). *(Resumo Conceito de Tributo, p. 51–60)*
 
@@ -520,6 +524,18 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > - [[P2 - Direito Tributário#COSIP (art. 82-A)]]: a SV 41 (iluminação não é taxa) e a COSIP.
 > - [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]: a SV 29 e o art. 77 (definição) já estão aqui.
 > - [[P2 - Direito Tributário#Natureza Jurídica dos Tributos;]]: o cotejo base de cálculo × fato gerador.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q54 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tarde) — Taxa de coleta de resíduos sólidos (Lei 11.445/2007, art. 35; SV 19 e 29) — Cobrar critérios legais específicos da Lei 11.445/2007 misturados com as Súmulas Vinculantes 19 e 29.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q54]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q42 (gab. C · oficial, definitivo)
+> **Como cobrou:** Iluminação pública — COSIP (CF, art. 149-A; SV 41) — Trocar COSIP por taxa de serviço público ou dar competência comum a todos os entes.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q42]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q44 (gab. B · oficial, definitivo)
+> **Como cobrou:** Ampliação da COSIP pela EC 132/2023 (CF, art. 149-A) — Tentar custear monitoramento de logradouros públicos (serviço *uti universi*) por taxa em vez de contribuição do art. 149-A.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q44]]
 
 #### Contribuição de melhoria (arts. 81 e 82)
 
@@ -945,7 +961,7 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 > Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
 > II – instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
 
-**Não confisco (art. 150, IV):** veda a utilização do tributo com efeito de confisco; o STF estende às <mark>multas</mark>. Tetos de multa: <mark>Tema 863</mark> (qualificada: 100%, ou 150% na reincidência); <mark>Tema 816</mark> (moratória: 20%); <mark>Tema 487</mark> (isolada: 60%, até 100% com agravantes; e 20%/30% por omissão). A <mark>LC 236/2026</mark> (art. 113-A do CTN) positivou: <mark>75%</mark> (regra), <mark>100%</mark> (dolo/fraude/sonegação/conluio), <mark>150%</mark> (reincidência). ⚠️ a banca troca moratória (20%) × punitiva (100%) × isolada (60%). *(Resumo Princípios Tributários, p. 29–33)*
+**Não confisco (art. 150, IV):** veda a utilização do tributo com efeito de confisco; o STF estende às <mark>multas</mark> (base: **ADI 1.075-MC/DF**, art. 3º da Lei 8.846/94 — eficácia *erga omnes*). Tetos de multa: <mark>Tema 863</mark> (qualificada: 100%, ou 150% na reincidência); <mark>Tema 816</mark> (moratória: 20%); <mark>Tema 487</mark> (isolada: 60%, até 100% com agravantes; e 20%/30% por omissão). A <mark>LC 236/2026</mark> (art. 113-A do CTN) positivou: <mark>75%</mark> (regra), <mark>100%</mark> (dolo/fraude/sonegação/conluio), <mark>150%</mark> (reincidência). ⚠️ a banca troca moratória (20%) × punitiva (100%) × isolada (60%). *(Resumo Princípios Tributários, p. 29–33)*
 
 > [!quote]- Texto literal: Tema 863, tese (Resumo Princípios Tributários, p. 30)
 > Até que seja editada lei complementar federal sobre a matéria, a multa tributária qualificada em razão de sonegação, fraude ou conluio limita-se a 100% do débito tributário, podendo ser de até 150% caso se verifique a reincidência definida no art. 44, § 1º-A, da Lei nº 9.430/96, incluído pela Lei nº 14.689/23, observando-se, ainda, o disposto no § 1º-C do citado artigo.
@@ -1108,6 +1124,26 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 4)
 > - FGV, Pref. Belo Horizonte 2024 → igreja **locatária** de sala para o escritório administrativo: não incide IPTU (art. 156, § 1º-A), porque o uso atende às finalidades essenciais; a errada C estende a regra a **qualquer** entidade imune locatária (gab. D, p. 4).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q55 (gab. C · oficial, definitivo)
+> **Como cobrou:** Tarde) — Imunidade dos partidos políticos e EC 133/2024 — Cobrança de emenda recentíssima (EC 133/2024) testando a ressalva expressa das contribuições/infrações previdenciárias.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q55]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q36 (gab. B · oficial, definitivo)
+> **Como cobrou:** Imunidade recíproca e sucessão tributária anterior (STF, Tema 1140) — Aplicar a imunidade recíproca retroativamente a débitos de IPTU anteriores à aquisição pela União.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q36]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q34 (gab. B · oficial, definitivo)
+> **Como cobrou:** Imunidade cultural — e-books e e-readers exclusivos (SV 57/STF) — Restringir a imunidade a livros impressos (A) ou estendê-la a qualquer suporte multifuncional (D).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q34]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q67 (gab. A · oficial, definitivo)
+> **Como cobrou:** Imunidade tributária recíproca — SEM de serviço público exclusivo (STF) — Afastar a imunidade recíproca pela cobrança de tarifa (B) ou pelo formato societário de SEM (C).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q67]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q67 (gab. E · oficial, definitivo)
+> **Como cobrou:** Imunidade recíproca — cessão de imóvel público a PJ privada lucrativa (STF, Tema 385) — Estender a imunidade recíproca do ente proprietário à empresa privada lucrativa cessionária.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q67]]
+
 #### Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)
 
 O CTN (1966) permitia ao Executivo alterar **alíquotas e bases de cálculo** do II, IE e IOF. A CF/88 restringiu: o Executivo altera **apenas as alíquotas**, nos limites da lei (art. 153, §1º). ⚠️ A CF **não excepcionou a base de cálculo** do princípio da legalidade (II, IE, IPI, IOF). Art. 97, II: a atualização monetária da base de cálculo **não** é majoração de tributo.
@@ -1116,7 +1152,7 @@ O CTN (1966) permitia ao Executivo alterar **alíquotas e bases de cálculo** do
 
 > *(Resumo Princípios Tributários, p. 10–13)*
 
-**As exceções à legalidade são <mark>seis tributos</mark>, e sempre só sobre a <mark>alíquota</mark> (nunca a base de cálculo):** II, IE, IPI e IOF (art. 153, §1º), **CIDE-combustíveis** (art. 177, §4º, I, "b" — o Executivo pode <mark>reduzir e restabelecer</mark>, <mark style="background:rgba(255,0,0,0.25)">não majorar</mark>) e **ICMS-combustíveis** (art. 155, §4º, IV — por <mark>convênio CONFAZ</mark>, nunca decreto estadual). ⚠️ a banca troca "reduzir e restabelecer" (CIDE) por "majorar", e "convênio" (ICMS-comb) por "decreto". *(Resumo Princípios Tributários, p. 10–12)*
+**As exceções à legalidade são <mark>seis tributos</mark>, e sempre só sobre a <mark>alíquota</mark> (nunca a base de cálculo):** II, IE, IPI e IOF (art. 153, §1º), **CIDE-combustíveis** (art. 177, §4º, I, "b" — o Executivo pode <mark>reduzir e restabelecer</mark>, <mark style="background:rgba(255,0,0,0.25)">não majorar</mark>) e **ICMS-combustíveis** (art. 155, §4º, IV — por <mark>convênio CONFAZ</mark>, <mark style="background:rgba(255,0,0,0.25)">nunca decreto estadual</mark>). ⚠️ a banca troca "reduzir e restabelecer" (CIDE) por "majorar", e "convênio" (ICMS-comb) por "decreto". *(Resumo Princípios Tributários, p. 10–12)*
 
 **Atualização monetária da base de cálculo:** por <mark>índice oficial</mark> não é majoração (art. 97, §2º, CTN) e pode ser feita por ato infralegal; acima do índice exige lei. **Súmula STJ 160** (IPTU); **Tema 211** (valor venal do IPTU). *(Resumo Princípios Tributários, p. 12–13)*
 
@@ -1158,6 +1194,8 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 3)
 > - FGV, Câmara Municipal de São Paulo 2024 → lei de 20/11 muda a base de ITCMD, IPVA e ICMS: em 1º de janeiro só vale a do **IPVA**, cuja base de cálculo fica fora da noventena (gab. A, p. 11).
 
+- **IPI majorado por decreto e noventena (ADI 4.661-MC/STF):** embora o Executivo possa alterar alíquotas do IPI por decreto (`CF, art. 153, § 1º`, exceção à legalidade e à anterioridade anual), a majoração **continua sujeita à anterioridade nonagesimal** (`CF, art. 150, III, "c"`).
+
 ### Prazo de recolhimento, MP e empréstimo compulsório
 
 > *(Resumo Princípios Tributários, p. 12, 36, 41, 44–48, 51)*
@@ -1190,6 +1228,10 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#ADCT: alíquotas de referência e Teto de Referência (art. 130)]]: o art. 130, §1º.
 > - [[P2 - Direito Tributário#Art. 150, §§ 1º a 7º (CF/88)]]: o §1º (exceções à noventena).
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q84 (gab. D · oficial, definitivo)
+> **Como cobrou:** Anterioridade e noventena no ITCMD × data de recolhimento (SV 50/STF) — Esquecer que o ITCMD se submete tanto à anterioridade anual quanto à noventena (e que prazo de recolhimento não se submete a nenhuma).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q84]]
 
 #### Arts. 9º a 15 do CTN diante da CF/88
 
@@ -1794,6 +1836,10 @@ tec resumo:
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: o art. 104 aparece lá comparado com a CF.
 > - [[2026-09-17 Direito Tributário]]: errou em 17/09 (Vigência 1/3), nos arts. 144 e 106.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q56 (gab. B · oficial, definitivo)
+> **Como cobrou:** Tarde) — Vigência e aplicação da legislação tributária (CTN, arts. 101–106; LC 95/1998) — Trocar '30 dias após a publicação' (`CTN, art. 103, II`) por 'na data da publicação'.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q56]]
 
 
 ### Vigência, eficácia e art. 106
@@ -2506,6 +2552,14 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 10)
 > - FGV, Pref. São José dos Campos 2024 → empresa que some do domicílio fiscal sem avisar: presume-se a dissolução irregular e a execução pode ir ao sócio-gerente (Súmula 435 do STJ); o mero inadimplemento não basta (Súmula 430) (gab. C, p. 10).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q58 (gab. C · oficial, definitivo)
+> **Como cobrou:** Tarde) — Sucessão empresarial em leilão judicial na falência (CTN, art. 133, § 1º, I) — Aplicar a regra geral do caput do art. 133 ignorando a trava expressa do § 1º, I (alienação judicial na falência).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q58]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q48 (gab. D · oficial, definitivo)
+> **Como cobrou:** Arrematação em hasta pública e cláusula editalícia (CTN, art. 130, p.u.; STJ Tema 1.134) — A letra (A) era o entendimento antigo do STJ superado no **Tema 1.134/STJ**: hoje, mesmo com previsão expressa no edital, o arrematante NÃO responde pelo IPTU pretérito!
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q48]]
+
 
 # Bloco C:   
 ## Crédito Tributário;   
@@ -2837,6 +2891,10 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > - [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]: o art. 173, I.
 > - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: o art. 208-G (precedente vinculante) e o bloco LC 236.
 
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q73 (gab. E · oficial, definitivo)
+> **Como cobrou:** Lançamento — carnê IPTU, revisão de ofício e homologação (CTN, arts. 149 e 150) — Combinar três pilares clássicos do lançamento (Súm. 397/STJ, art. 149 e art. 150 § 4º).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q73]]
+
 
 ### Suspensão do Crédito tributário 
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
@@ -2866,6 +2924,18 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > **O padrão:** duas provas do IBAM 2026 (Bragança Q35 e Guarulhos Q110) usam o parcelamento como exemplo de suspensão da exigibilidade. (padrão de 2 provas da mesma banca)
 > **A armadilha:** Guarulhos Q110 (E): "Depósito do montante integral, pagamento e parcelamento", com o parcelamento no lugar da causa de extinção; (A) e (C) embaralham a ordem suspensão, exclusão, extinção.
 > **Como resolver:** art. 151: moratória, depósito do montante integral, reclamações e recursos administrativos, liminar em mandado de segurança, liminar ou tutela antecipada em outras ações e parcelamento suspendem a exigibilidade; não extinguem o crédito.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q60 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tarde) — Suspensão da exigibilidade por recurso administrativo (CTN, art. 151, III) — Inverter o sentido da concomitância (dizer que recurso administrativo impede ação judicial posterior) ou exigir depósito prévio (SV 21).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q60]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q41 (gab. A · oficial, definitivo)
+> **Como cobrou:** Moratória — suspensão da exigibilidade (CTN, art. 151, I) — Misturar moratória (suspensão) com remissão (extinção) ou anistia (exclusão).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q41]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q76 (gab. D · oficial, definitivo)
+> **Como cobrou:** Liminar em MS (CTN, art. 151, IV) — não impede o lançamento — Achar que a suspensão da exigibilidade trava o lançamento (só trava atos de cobrança/execução!).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q76]]
 
 ### Art. 151 atualizado (LC 236/2026), parcelamento e depósito
 
@@ -3127,6 +3197,10 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > **Como cobrou:** literalidade — a certa diz: "incidirão juros de mora ou penalidade pecuniária, nem se aplicará qualquer medida de garantia prevista no CTN, ou em leis tributárias, desde que a consulta …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q1]]
 
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q59 (gab. B · oficial, definitivo)
+> **Como cobrou:** Consignação em pagamento em matéria tributária (CTN, art. 164) — Admitir ação consignatória fora das 3 hipóteses taxativas do art. 164 do CTN (como para forçar parcelamento).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q59]]
+
 
 ### Extinção: arbitragem, mediação, indébito e prescrição (LC 236/2026)
 
@@ -3368,6 +3442,18 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > **Como cobrou:** prazo/número — a certa diz: "da data em que tiver sido extinto o crédito tributário."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q13]]
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q65 (gab. A · oficial, definitivo)
+> **Como cobrou:** Tarde) — Restituição de ICMS-ST pago a maior × art. 166 CTN (STJ, Tema 1.191) — Aplicar o art. 166 do CTN (tributos indiretos) à restituição de diferença de ICMS-ST (Tema 1.191/STJ afastou!).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q65]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q40 (gab. E · oficial, definitivo)
+> **Como cobrou:** Repetição de indébito de IPTU — ilegitimidade do adquirente — Confundir a natureza *propter rem* da dívida de IPTU com transferência automática do direito de repetir indébito pago por terceiro.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q40]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q70 (gab. B · oficial, definitivo)
+> **Como cobrou:** Ação anulatória de decisão denegatória de restituição — 2 anos (CTN, art. 169) — Trocar o prazo especial de 2 anos (art. 169) pelo prazo geral de 5 anos (art. 168).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q70]]
+
 
 #### Outras modalidades (arts. 156, 170 a 172)
 
@@ -3389,6 +3475,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > | Crédito do contribuinte | **líquido e certo**, vencido ou vincendo | só vencido |
 > | Crédito vincendo | desconto de **no máximo 1% ao mês**, do dia da compensação ao vencimento | confundir com o 1% de juros de mora do art. 161 |
 > | Tributo em discussão judicial | **só após o trânsito em julgado** (art. 170-A) | "desde o ajuizamento" |
+> | Liminar em MS para compensação | **vedação abstrata inconstitucional** (**ADI 4.296/STF** derrubou o art. 7º, § 2º da Lei 12.016/2009; **Súmula 212/STJ cancelada em 2022**) | afirmar que a Súmula 212/STJ ainda proíbe liminar ou confundir com o art. 170-A (trânsito em julgado para tributo contestado, que segue válido) |
 > 
 > *Erros meus: 29/09 (Súmulas 460 e 461) e 13/10 (marquei como errada a frase literal do 1% ao mês).*
 
@@ -3627,6 +3714,14 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > **Como cobrou:** conceito — a certa diz: "prescricional foi interrompido com a confissão feita pelo contribuinte."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q7]]
 
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q39 (gab. C · oficial, definitivo)
+> **Como cobrou:** Decadência e prescrição previdenciária — reserva de LC (SV 8/STF) — Validar os prazos decenais da Lei 8.212 (lei ordinária) ou negar natureza tributária às contribuições.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q39]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q43 (gab. C · oficial, definitivo)
+> **Como cobrou:** Prescrição do IPTU (Tema 980/STJ) e parcelamento de ofício sem anuência — Atribuir efeito interruptivo da prescrição a parcelamento unilateral/de ofício sem adesão do devedor.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q43]]
+
 
 
 ### Exclusão do Crédito tributário
@@ -3784,7 +3879,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 
 ### Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)
-- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 3]
 
 *(CTN comentado, Guruja, p. 79–82)*
 
@@ -3898,6 +3993,14 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > - **Garantias:** a natureza da garantia **não altera** a do crédito, e o bloqueio do art. 185-A não se confunde com a penhora on-line (Bacen Jud); o tributo **não** prefere aos extraconcursais (Câmara 2024, F-V-F, gab. D).
 > - **Preferências:** o crédito tributário prefere a qualquer outro, ressalvados os trabalhistas, mesmo sem penhora própria da Fazenda (São José dos Campos 2024 — Procurador, gab. E); prefere aos créditos com privilégio geral (Senado 2022, gab. B), aos quirografários (Paulínia 2021, gab. B) e, em São José dos Campos 2024 — Técnico, a certa foi "sobre os produtos do abate, o credor por animais" (gab. E); não há concurso de preferência entre os entes (SEFAZ-MT 2023, gab. E; ADPF 357); empregados primeiro (TRT13 2022, gab. C); FG no curso da falência = **extraconcursal** (Senado 2022, gab. E) → [[#Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)]].
 > - **Outras bancas:** FCC 2026, SEFAZ-MT (aluguéis vencidos depois da falência são pagos antes do IPI, gab. C); FCC 2025, TRF4 (não prefere aos extraconcursais, gab. A); CEBRASPE 2026, SEFAZ-RN e 2021, SEFAZ-SE (FG depois da falência = extraconcursal, gab. E); CEBRASPE 2022, AGU (fraude: inscrição + falta de reserva de bens, gab. A); VUNESP 2025, TJ-SP (bens com ônus real ou cláusula de inalienabilidade respondem, qualquer que seja a data, gab. D); VUNESP 2023, São José do Rio Preto (art. 184 literal, gab. B); VUNESP 2024, Sorocaba (multa só prefere aos subordinados, gab. D); VUNESP 2023, EPC (não prefere aos extraconcursais, gab. D).
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q49 (gab. B · oficial, definitivo)
+> **Como cobrou:** Fraude à execução fiscal — presunção absoluta desde inscrição em DA (CTN, art. 185) — Exigir ajuizamento/citação na execução fiscal ou prova de má-fé (regras superadas desde a LC 118/2005).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q49]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q72 (gab. A · oficial, definitivo)
+> **Como cobrou:** Preferências do crédito tributário — recuperação judicial (CTN, art. 191-A) — Inverter a ordem de preferência na falência (garantia real > crédito tributário) ou ignorar o art. 191-A.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q72]]
 
 ### Garantias e privilégios: fraude à execução e ordem na falência
 
@@ -5667,9 +5770,25 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 > - [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]]: o texto literal dos arts. 157 a 162.
 > - [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]]: a repartição do IBS (80/10/5/5).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q64 (gab. D · oficial, definitivo)
+> **Como cobrou:** Tarde) — IRRF como receita dos Estados/Municípios (Tema 1130/STF) — Estender a retenção de IRRF a entidades filantrópicas/culturais expressamente dispensadas na IN RFB 1.234/2012.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q64]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q38 (gab. C · oficial, definitivo)
+> **Como cobrou:** Repartição de receitas (FPM) e incentivos fiscais de IR/IPI (STF, Tema 653) — Confundir produto da arrecadação (efetivamente arrecadado) com receita potencial bruta sem renúncias.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q38]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q53 (gab. C · oficial, definitivo)
+> **Como cobrou:** Repartição constitucional do Imposto Seletivo (CF, art. 159, I) — Acertar a soma exata do FPM (22,5% + 1% dez + 1% jul + 1% set = **25,5%**) e não cair nos percentuais trocados das outras letras.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q53]]
+
 
 # Bloco D:   
 ## Simples Nacional;
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q47 (gab. B · oficial, definitivo)
+> **Como cobrou:** Simples Nacional — vedação ao transporte intermunicipal de passageiros (LC 123, art. 17, VI) — Permitir opção pelo Simples Nacional para transporte intermunicipal de passageiros sem restrição.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q47]]
 ### Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-22
 
@@ -7405,7 +7524,7 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > - [[P2 - Direito Tributário#Da Exclusão (Res. CGSN 140, arts. 81 a 84)]]: a exclusão de ofício cujo julgamento este heading trata.
 
 ### Das Licitações Públicas e da Cédula de Crédito Microempresarial (arts. 42 a 49 da LC nº 123/2006)
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-22
 
 - **Regularidade fiscal e trabalhista** *(arts. 42 e 43)*: só é exigida para <mark>assinatura do contrato</mark>. Na licitação a ME/EPP <mark>deve apresentar toda a documentação, mesmo com restrição</mark>, e <mark>pode participar</mark>. Havendo restrição, tem <mark>5 dias úteis</mark> (a partir de ser declarada vencedora), prorrogáveis por igual período, para regularizar, pagar ou parcelar o débito e emitir certidões. Sem regularizar, decai do direito à contratação (§2º).
 - **Empate ficto** *(art. 44)*: preferência de contratação como critério de desempate. Empate é proposta <mark>igual ou até 10% superior</mark> à mais bem classificada (§1º); no **pregão**, <mark>até 5%</mark> (§2º).
@@ -7481,6 +7600,10 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Das Licitações Públicas e da Cédula de Crédito Microempresarial (arts. 42 a 49 da LC nº 123/2006)]]: neste heading o art. 44 (10% e 5%) e o art. 48 (R$ 80.000,00, subcontratação e cota de 25%) já estão com literal; o art. 45 é o passo seguinte do empate.
 > - [[P2 - Direito Tributário#Da Sociedade de Propósito Específico (art. 56 da LC nº 123/2006)]]: este heading trata da compra e venda para os mercados nacional e internacional por meio de SPE, tema vizinho do regime de exportação simplificado do art. 49-A.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q57 (gab. B · oficial, definitivo)
+> **Como cobrou:** Tarde) — Simples Nacional — licitações e exportação (LC 123/2006, arts. 44, 47 e 49-A) — Negar o direito das ME/EPP a procedimentos simplificados na exportação (`art. 49-A`).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q57]]
 
 ### Das Obrigações Trabalhistas e da Fiscalização Orientadora (arts. 50 a 55 da LC nº 123/2006)
 - [ ] status [dom:: 3] [peso:: 3]
@@ -8685,7 +8808,7 @@ Supondo que uma empresa sediada em Teresina preste serviços para uma empresa lo
 | ISS | Não incide sobre a **atividade-meio** do serviço | REsp 848.490 do STJ (p. 29) |
 | ISS | Não incide na **construção feita pelo próprio incorporador** em terreno próprio (não há serviço a terceiro) | AgRg no REsp 1.295.814 do STJ (p. 29) |
 | ISS | Incide no **leasing de coisas móveis** | Súmula 138 do STJ (p. 33) |
-| ISS | Incide sobre **franquia** | Tema 300, RE 603.136 do STF (p. 33) |
+| ISS | Incide sobre **franquia** (e **franquia postal**: relação complexa dar + fazer) | Tema 300, RE 603.136 e **ADI 4.784** do STF (p. 33; DT Jurisprudencial PDF 5, p. 73) |
 | ISS | Incide sobre **registros públicos, cartorários e notariais** | Tema 688 do STF (p. 33) |
 | ISS | Incide na distribuição e venda de **loteria**; a base é a remuneração do serviço, não o valor da aposta | Tema 700, RE 756.915 e RE 634.764 do STF (p. 34) |
 | ISS | Na **assistência médica**, a base inclui refeições, medicamentos e diárias hospitalares | Súmula 274 do STJ (p. 34) |
@@ -8722,6 +8845,10 @@ Supondo que uma empresa sediada em Teresina preste serviços para uma empresa lo
 > - [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU]]: o art. 156, §1º (progressividade) e o §1º-A (templos).
 > - [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]]: o bloco ISS × ICMS e o local da prestação.
 > - [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]: a imunidade na integralização (Tema 796) e o Tema 1.124.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q37 (gab. C · oficial, definitivo)
+> **Como cobrou:** IPTU — avaliação individualizada de imóvel novo fora da PGV (STF, Tema 1084) — Achar que toda avaliação individualizada de imóvel novo fora da PGV viola a legalidade tributária.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q37]]
 
 
 
@@ -8999,7 +9126,7 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 
 
 ### ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 9]
 
 *(PDF 16, Impostos dos Estados e do DF, p. 7–49; julgados citados pelo PDF, em palavras próprias; conferir no STF/STJ antes de tratar como certo.)*
 
@@ -9088,6 +9215,30 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 6)
 > - FGV, Assembleia Legislativa do Paraná 2024 → lei complementar que **adia** o crédito de ICMS de bens de uso e consumo é constitucional: a CF entrega a ela o regime de compensação (art. 155, § 2º, XII, "c"; RE 601.967) (gab. E, p. 8).
 > - FGV, Câmara Municipal de São Paulo 2024 → infográfico do produto nacional × importado: o peso vem da **cumulatividade** e dos resíduos de tributo ao longo da cadeia (gab. A, p. 10).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q52 (gab. C · oficial, definitivo)
+> **Como cobrou:** Tarde) — Diferimento de ICMS × benefício fiscal / CONFAZ (STF) — A letra (E) é a armadilha clássica: todo mundo lembra que benefício de ICMS exige convênio CONFAZ, mas esquece que o STF não enquadra o *diferimento* como benefício fiscal.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q52]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q62 (gab. D · oficial, definitivo; alterado após recurso)
+> **Como cobrou:** Tarde) — ICMS-DIFAL no Simples Nacional — STF RE 970.821/RS (Tema 517) — Validar a cobrança do DIFAL apenas por decreto estadual, violando a legalidade tributária.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q62]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q44 (gab. E · oficial, definitivo)
+> **Como cobrou:** Remissão de ICMS de guerra fiscal via convênio CONFAZ (LC 160/2017) — Dizer que decisão anterior do STF impede remissão posterior amparada em convênio CONFAZ (LC 160/2017).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q44]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q46 (gab. B · oficial, definitivo)
+> **Como cobrou:** Composição gráfica personalizada sob encomenda — ISS × ICMS (Súm. 156/STJ) — Tributar operação gráfica personalizada sob encomenda pelo ICMS ou por ambos proporcionalmente.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q46]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q69 (gab. C · oficial, definitivo)
+> **Como cobrou:** Não cumulatividade do ICMS — prazo de 5 anos para crédito (LC 87/96, art. 23, p.u.) — Negar crédito a comerciante de boa-fé (Súm. 509/STJ) ou errar o prazo de 5 anos do art. 23 da Lei Kandir.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q69]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q75 (gab. E · oficial, definitivo)
+> **Como cobrou:** Base de cálculo ICMS × IPI (CF, art. 155, § 2º, XI) — ⚠️ alerta Tema 69/STF — A letra (B) refletia o cenário pré-trânsito do Tema 69/STF em jan/2018; hoje o ICMS também está excluído da base de PIS/COFINS!
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q75]]
 
 
 ### 10. ITCMD e IPVA (art. 155, I e III, CF)
@@ -9526,6 +9677,10 @@ O art. 2º, § 3º, da LEF estabelece que a inscrição do crédito em Dívida A
 > **Trecho usado:** "esse dispositivo da LEF se aplica apenas às dívidas de natureza não tributária"
 > **Como cobrou:** literalidade — pede a incorreta: "(A) O crédito tributário prescreve em 5 (cinco) anos, contados da data de sua constituição definitiva, sendo que a inscrição em Dívida Ativa tem o condão de interromper esse prazo prescricional, reiniciando a contagem". Na dívida tributária a inscrição não interrompe (a suspensão de 180 dias da LEF vale só para a não tributária).
 > **Lastro:** PDF p. 31 · Q60
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q56 (gab. C · oficial, definitivo)
+> **Como cobrou:** Embargos à execução fiscal — prazo (LEF, art. 16, III) — Trocar 'intimação da penhora' por 'citação' (A) ou o prazo de 30 dias pelos 15 dias do CPC (B/E).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q56]]
 
 #### Jurisprudência ⚖️
 - [ ] status [dom:: 3] [peso:: 3]

@@ -2086,7 +2086,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - [[P2 - Legislação Aduaneira#Admissão temporária: conceito, requisitos, prazo e garantia (RA, arts. 353 a 366)]] e [[P2 - Legislação Aduaneira#Exportação temporária: conceito, bens e concessão (RA, arts. 431 a 441)]]: regimes aduaneiros especiais que acionam a classificação autônoma da RGC 2 e o ingresso automático de contêineres.
 
 ### Princípios doutrinários da classificação fiscal, responsabilidade do importador/exportador e consulta à RFB
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Aplicação prática e efeitos da NCM (`8.2`, p. 41–43, `só pelo PDF`):**
   - Toda mercadoria apresentada à aduana brasileira (importação ou exportação) é classificada na **NCM**; na aduana estrangeira usa-se a nomenclatura local (ex.: NC na Alemanha/UE), mantendo-se os **6 primeiros dígitos do SH**.
@@ -2102,6 +2102,75 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > [!abstract] Pontes
 > - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: consulta de classificação fiscal (instância única, art. 54, III) e exclusão da classificação fiscal como aspecto técnico de laudos (art. 30, § 1º).
 > - [[P2 - Legislação Aduaneira#Multa de 1%: classificação, unidade estatística e informação inexata (RA, art. 711)]]: sanção aplicável à classificação incorreta na DI/DU-E.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q59 (gab. D · oficial, definitivo)
+> **Como cobrou:** Tarde) — Consulta de classificação fiscal NCM à RFB (Decreto 70.235/1972) — Dizer que não há previsão legal de consulta sobre classificação de mercadorias na NCM.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q59]]
+
+## Convenção de Quioto Revisada e Marco SAFE (OMA)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
+
+> [!info] Fonte e data do texto
+> **Lastro `[externa]` (18/12/2026):** itens `2.4.2` (Convenção de Quioto Revisada) e `2.4.3` (Marco SAFE) do conteúdo programático provisório RFB (retificado em 30/11/2026), ausentes no pacote original de Comércio Internacional.
+> **Fontes consultadas:** `Decreto 10.276/2020` ([Planalto](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/D10276.htm)) e diretrizes do Marco SAFE da OMA / Programa OEA ([Portal Gov.br — Receita Federal](https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/importacao-e-exportacao/oea)).
+
+> [!warning]- Pendência de texto literal oficial
+> O download direto de `D10276.htm` no Planalto retornou bloqueio de rede no terminal em 18/12/2026; falta salvar o HTML em `.vault-meta/leis/` e colar o callout `[!quote]- Texto literal` dos arts. 2º, 4º, 6º, 8º, 12 e 13 da Convenção de Quioto Revisada.
+
+### Convenção de Quioto Revisada — CQR (OMA; Decreto 10.276/2020)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que é (`[externa]` — Planalto, `Decreto 10.276/2020`):** é o *Protocolo de Revisão da Convenção Internacional para a Simplificação e a Harmonização dos Regimes Aduaneiros*, concluído em Bruxelas em **26/06/1999** sob os auspícios da **Organização Mundial das Aduanas (OMA)** e promulgado no Brasil pelo <mark>Decreto nº 10.276, de 13/03/2020</mark>.
+- **Objetivo central:** modernizar, simplificar e harmonizar procedimentos aduaneiros entre países, equilibrando **facilitação do comércio** e **controle aduaneiro eficaz** (uso de gestão de riscos, transparência, tecnologia da informação e previsibilidade).
+- **Estrutura normativa em 3 partes:**
+
+| Parte | Caráter e adesão | Conteúdo |
+| --- | --- | --- |
+| **Corpo da Convenção** | Obrigatório | Cláusulas gerais de governança, adesão, vigência, emendas e **Comitê de Gestão** (`art. 6º`) |
+| **Anexo Geral** | <mark>Vinculativo e obrigatório</mark> para todas as Partes (`art. 12`) | Princípios e regras essenciais aplicáveis a **todos** os regimes aduaneiros; contém **Definições**, **Normas** e **Normas Transitórias** |
+| **Anexos Específicos** | **Adesão modular** (a Parte escolhe quais Anexos ou Capítulos aceitar) | Regimes e procedimentos específicos (chegada, depósito, trânsito, exportação etc.); contêm **Definições**, **Normas** e **Práticas Recomendadas** |
+
+- **Hierarquia das disposições e Diretrizes:**
+  - **Normas:** aplicação essencial e obrigatória para a harmonização e simplificação;
+  - **Normas Transitórias (no Anexo Geral):** normas obrigatórias com prazo mais longo para adaptação das legislações internas;
+  - **Práticas Recomendadas (nos Anexos Específicos):** padrões desejáveis de excelência; <mark>admitem formulação de reservas</mark> pela Parte que não puder aplicá-las integralmente (`art. 12`);
+  - **Diretrizes (*Guidelines*):** textos explicativos que acompanham cada Anexo, <mark>sem caráter vinculante</mark> para as Partes Contratantes.
+- **Prazos de implementação (`art. 13`):** <mark>36 meses</mark> para aplicar as Normas do Anexo Geral, dos Anexos Específicos/Capítulos aceitos e das Práticas Recomendadas aceitas; <mark>60 meses</mark> para aplicar as **Normas Transitórias** do Anexo Geral (contados da entrada em vigor para a Parte).
+- **Comitê de Gestão (`art. 6º`):** composto por todas as Partes Contratantes; acompanha a aplicação da CQR, promove uniformidade de interpretação, analisa propostas de emenda e avalia pedidos de prorrogação de prazos.
+
+> [!abstract] Pontes
+> - [[#Sistema Harmonizado (SH): Convenção de Bruxelas (OMA), funções e estrutura de 6 dígitos (21 seções e 96 capítulos)]]: outro grande tratado administrado pela **OMA** (não confundir com a OMC!).
+> - [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]]: o AFC é da **OMC** (Decreto 9.326/2018) e dialoga diretamente com os princípios de simplificação da CQR.
+
+### Marco SAFE (OMA): 4 elementos básicos, 3 pilares e OEA
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que é (`[externa]` — OMA / Portal Gov.br RFB):** *Framework of Standards to Secure and Facilitate Global Trade* (Estrutura Normativa para Assegurar e Facilitar o Comércio Global), adotado em **2005** pela **Organização Mundial das Aduanas (OMA)** para proteger a cadeia logística internacional contra ameaças (terrorismo, tráfico, ilícitos) sem travar o comércio legítimo.
+- **Os 4 elementos básicos (centrais) do Marco SAFE:**
+  1. **Informação eletrônica antecipada:** harmonizar a transmissão prévia de dados eletrônicos das cargas (importação, exportação e trânsito) para análise de risco antes da chegada/saída;
+  2. **Gerenciamento de riscos coerente:** adotar metodologia consistente para identificar remessas de alto risco;
+  3. **Inspeção na origem (equipamentos não intrusivos):** mediante solicitação fundamentada do país de destino, a aduana de origem inspeciona cargas/contêineres de alto risco usando preferencialmente equipamentos de detecção não intrusiva (*scanners*, detectores de radiação);
+  4. **Benefícios tangíveis às empresas:** conceder facilidades aduaneiras concretas aos operadores privados que cumpram padrões de segurança e conformidade.
+- **Os 3 Pilares de cooperação do Marco SAFE:**
+
+| Pilar | Relação | Foco e reflexo no Brasil |
+| --- | --- | --- |
+| **Pilar 1 (2005)** | **Aduana–Aduana (`C2C`)** | Cooperação mútua entre aduanas, intercâmbio automatizado de informações, gestão coordenada de riscos e **Acordos de Reconhecimento Mútuo (ARM)** de OEA |
+| **Pilar 2 (2005)** | **Aduana–Empresa (`C2B`)** | Parceria público-privada que fundamenta o programa **Operador Econômico Autorizado (OEA)**: conformidade + segurança física em troca de agilidade no despacho |
+| **Pilar 3 (incluído em 2015)** | **Aduana–Outras Agências Governamentais (`C2G`)** | Integração da aduana com demais órgãos intervenientes (Anvisa, Mapa/Vigiagro, Inmetro etc.), **Gestão Coordenada de Fronteiras**, **Janela Única** (*Single Window* → Portal Único) e **OEA-Integrado** |
+
+> [!tip]- Lupa: Confronto rápido — CQR × Marco SAFE × AFC (OMA vs. OMC)
+> - **A ideia:** a banca mistura o órgão (OMA × OMC) e o foco principal (simplificação de regimes × segurança da cadeia/OEA × facilitação multilateral vinculada ao GATT).
+> - **Passo a passo para não trocar:**
+>   1. **CQR (1999 / Decreto 10.276/2020) → OMA:** foco em **simplificação e harmonização de regimes aduaneiros**; tem Anexo Geral obrigatório (36/60 meses) e Anexos Específicos modulares.
+>   2. **Marco SAFE (2005; Pilar 3 em 2015) → OMA:** foco em **segurança + facilitação da cadeia logística**; é o berço do **OEA** (Pilar 2) e do **OEA-Integrado** (Pilar 3).
+>   3. **AFC (2013 / Decreto 9.326/2018) → OMC:** acordo multilateral da **OMC** (não da OMA!) que torna vinculantes medidas de transparência, soluções antecipadas, liberação rápida e cooperação aduaneira.
+> - **O erro clássico:** atribuir a CQR ou o Marco SAFE à **OMC**, ou dizer que o Marco SAFE tem apenas 2 pilares (eram 2 em 2005; desde **2015** são **3 pilares**, com a entrada do `C2G`).
+
+> [!abstract] Pontes
+> - [[P2 - Legislação Aduaneira#Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)]]: disciplina interna do **OEA** no Brasil (RA, art. 814-A e LC 225/2026, arts. 33 a 39).
+> - [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]: expressão brasileira da Janela Única (*Single Window*) e do Pilar 3 (`C2G`).
+> - [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]]: facilitação comercial no âmbito da **OMC**.
 
 ## Câmbio, pagamentos e seguros no comércio internacional
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]

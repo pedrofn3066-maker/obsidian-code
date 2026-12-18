@@ -923,7 +923,7 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > - FGV, SEAD-AP 2010 (Auditor da Receita) → autarquias podem celebrar contratos de natureza privada, regidos pelo direito privado; erradas: SEM "dentre outras" formas, bens de toda EP como públicos, acumulação livre (gab. E) (p. 101).
 
 ### Fundações públicas (direito público e direito privado)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - **Origem privada:** patrimônio personalizado com fim social (educação, saúde, pesquisa, cultura) (Estratégia, Estatais, p. 40).
   - Traços (Carvalho Filho): instituidor, fim social e ausência de fins lucrativos.
   - Na fundação **pública**, o instituidor é a pessoa política. Particular pode doar parte da dotação, que passa a ser patrimônio público.
@@ -1005,6 +1005,10 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > - FGV, Senado 2008 (adaptada) → "fundações de direito público são veladas pelo Ministério Público" está **errado**: o controle finalístico é da Administração Direta (gab. Errado) (p. 104).
 > - FGV, Senado 2008 (adaptada) → "fundações governamentais não podem ter forma autárquica" está **errado**: as de direito público são autarquias fundacionais (gab. Errado) (p. 104).
 > - Questão adaptada (banca não indicada) → fundação pode prestar assistência hospitalar, mas **não** escapa da lei de licitações (no PDF, a Lei 8.666; hoje, a 14.133) (gab. Errado) (p. 104–105).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q49 (gab. E · oficial, definitivo)
+> **Como cobrou:** Tarde) — Personalidade jurídica das fundações públicas (CF, art. 37, XIX) — Afirmar que toda fundação pública tem personalidade de direito público ou que atividade econômica/delegável impõe obrigatoriamente direito privado.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q49]]
 
 ### Autarquias: conceito, criação, controle e regime jurídico
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2887,7 +2891,7 @@ Quadro: decisão coordenada — quando cabe × quando é vedada.
 > Art. 52. O órgão competente poderá declarar extinto o processo quando exaurida sua finalidade ou o objeto da decisão se tornar impossível, inútil ou prejudicado por fato superveniente.
 
 ### Anulação, revogação e convalidação (arts. 53 a 55)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 O art. 54 (decadência de 5 anos) e a lupa de prazos já estão em [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]. Aqui fica o texto literal dos três artigos, para consulta.
 - **Prescrição de fundo de direito em trato sucessivo (Tema 1410/STJ, REsp 2.228.837-MA, 07/05/2026; Súmula 85/STJ):** <mark style="background:#fff88f">a prescrição do fundo de direito depende de negativa expressa do direito reclamado</mark>, em **ato normativo de efeito concreto** ou **ato administrativo formalizado com ciência ao servidor**; a simples omissão/inércia em implantar vantagem em folha não inicia a prescrição do fundo de direito, atingindo apenas as parcelas vencidas antes do quinquênio anterior à ação (PDF 20, p. 47–48).
@@ -2924,6 +2928,10 @@ O art. 54 (decadência de 5 anos) e a lupa de prazos já estão em [[P1 - Direit
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Processo Administrativo)
 > - FGV, TJ-SC 2024 (Analista Administrativo) → servidor pagou R$ 30 mil por certidão falsa para incorporar vantagem: comprovada a **má-fé**, não se consuma a decadência quinquenal do art. 54, ainda que passados mais de 5 anos do primeiro pagamento (gab. A, p. 57).
 > - FGV, TRT-12 2017 (Técnico Judiciário) → ato praticado por supervisor em matéria de competência do diretor (vício sanável de competência): pode ser **convalidado por ratificação**, com efeitos *ex tunc*, se não houver lesão ao interesse público nem prejuízo a terceiros (art. 55) (gab. D, p. 77–78).
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q26 (gab. C · oficial, definitivo)
+> **Como cobrou:** Decadência para anular atos administrativos — isonomia/uniformidade de 5 anos (STF) — Validar prazo decadencial local de 10 anos sob o argumento genérico de autonomia legislativa.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q26]]
 
 ### Recurso administrativo e revisão (arts. 56 a 65)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -3102,7 +3110,7 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 # Bloco B:
 
 ## - Responsabilidade Civil do Estado.
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 6]
 
 **Evolução histórica** — da irresponsabilidade à responsabilidade objetiva:
 1. **Teoria da irresponsabilidade** (Estado absolutista — "The King can do no wrong"): superada, incompatível com o Estado de Direito.
@@ -3216,6 +3224,22 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 - “<mark style="background:rgba(240, 167, 216, 0.55)">É objetiva a Responsabilidade Civil do Estado</mark> em **relação à profissional da imprensa ferido por agentes policiais durante cobertura jornalística**, em manifestações em que haja tumulto ou conflitos entre policiais e manifestantes. <mark style="background:#d3f8b6">Cabe a excludente da responsabilidade por culpa exclusiva da vítima, nas hipóteses em que o profissional de imprensa descumprir ostensiva e clara advertência sobre acesso a áreas delimitadas, em que haja grave risco à sua integridade física.”</mark> _  
     STF. Plenário. RE 1209429/SP, Rel. Min. Marco Aurélio, redator do acórdão Min. Alexandre de Moraes, julgado em 10/6/2021 (Repercussão Geral – Tema 1055) (Info 1021).
 - ⚠️ **Reserva do possível não é excludente de responsabilidade civil do Estado**: o dever de ressarcir danos (inclusive morais) efetivamente causados por agentes estatais decorre diretamente do art. 37, § 6º, CF — dispositivo **autoaplicável**, que não depende de intermediação legislativa/administrativa. Ocorrendo o dano e comprovado o nexo causal, nasce a responsabilidade civil do Estado; os recursos para o pagamento são providos na forma do art. 100 da CF (precatórios) — não antes, pela via da reserva do possível ou da insuficiência de recursos (STJ).
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q21 (gab. D · oficial, definitivo)
+> **Como cobrou:** Responsabilidade civil objetiva — excludente × atenuante (CF, art. 37, § 6º) — Confundir fortuito interno (não exclui) com fortuito externo (exclui) ou inverter excludente com atenuante.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q21]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q29 (gab. C · oficial, definitivo)
+> **Como cobrou:** Responsabilidade objetiva de concessionária perante não usuário (STF, Tema 130) — Dizer que a responsabilidade perante não usuário é subjetiva (A) ou que há responsabilidade solidária direta do Município (D).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q29]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q78 (gab. D · oficial, definitivo)
+> **Como cobrou:** Responsabilidade objetiva de concessionária perante não usuário + subsidiária do Município — Marcar responsabilidade solidária do Município (E) ou subjetiva perante não usuário (C).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q78]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q83 (gab. A · oficial, definitivo)
+> **Como cobrou:** Responsabilidade objetiva de concessionária perante não usuário (CF, art. 37, § 6º) — Achar que não usuário exige prova de culpa (responsabilidade subjetiva).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q83]]
 
 ### Teorias e fundamento da responsabilidade
 - O art. 37, § 6º, da CF adota o **risco administrativo**: basta conduta, dano e nexo, sem dolo ou culpa, e o Estado se defende provando culpa exclusiva da vítima, caso fortuito ou força maior; a culpa concorrente só atenua. O fundamento é a **repartição dos ônus** sociais, para que alguns não suportem sozinhos o que a atuação estatal causa a todos (PDF 13, p. 6 e 19).
@@ -3870,7 +3894,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 - **Art. 35:** a **ANPD** define o conteúdo das **cláusulas-padrão** e verifica as cláusulas específicas, as normas corporativas globais e os selos, certificados e códigos de conduta. Pode designar **organismos de certificação**, que permanecem sob sua fiscalização (§ 3º), e rever ou anular os atos em desconformidade (§ 4º). **Art. 36:** as alterações nas garantias apresentadas devem ser **comunicadas à ANPD**. (LGPD, p. 26-27)
 
 ## LGPD — Agentes de tratamento e responsabilidade (arts. 37 a 45)
-- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-09-22
+- [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-22
 
 **Controlador e operador (arts. 37 a 40)** (LGPD, p. 27):
 - **Art. 37:** <mark style="background:#fff88f">controlador e operador **mantêm registro**</mark> das operações de tratamento, especialmente quando baseado no **legítimo interesse**.
@@ -3921,6 +3945,10 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > - FGV, TJ-RR 2024 (Analista — Gestão, Q1) → conteúdo mínimo obrigatório do **RIPD** (art. 38, p.u.): descrição dos tipos de dados coletados, metodologia de coleta e garantia de segurança, e análise do controlador sobre medidas/salvaguardas/mitigação de riscos (gab. A, p. 129–130).
 > - FGV, TJ-RR 2024 (Analista — Gestão, Q2) → papéis: **controlador** decide finalidades e meios; **operador** realiza o tratamento em nome do controlador; **encarregado (DPO)** atua como canal de comunicação com titulares e ANPD (art. 5º, VI–VIII) (gab. D, p. 133).
 > - FGV, PC-AM 2021 (Perito Criminal) → nome do documento que avalia riscos e medidas de mitigação no tratamento de dados: **relatório de impacto à proteção de dados pessoais** (art. 5º, XVII, e art. 38) (gab. C, p. 86).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q54 (gab. E · oficial, definitivo)
+> **Como cobrou:** Manhã) — LGPD — Atividades do Encarregado / DPO (art. 41, § 2º) — Trocar 'autoridade nacional (ANPD)' por 'autoridades judiciais'.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q54]]
 
 ## LGPD — Segurança e governança (arts. 46 a 51)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -4053,7 +4081,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 
 ## - Bens Públicos.
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 - **Classificação dos Bens Públicos (Código Civil, art. 99)**:
   - <mark style="background:rgba(240, 200, 0, 0.2)">Bens de uso comum do povo</mark>: rios, mares, praias, estradas, ruas, praças e parques públicos; destinados à fruição indiscriminada da coletividade (o uso pode ser gratuito ou retribuído, mediante taxa ou preço público);
@@ -4126,6 +4154,10 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: os requisitos de alienação de bens públicos (art. 76 da Lei 14.133/2021) estão detalhados nessa nota.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q38 (gab. A · oficial, definitivo)
+> **Como cobrou:** Tarde) — Classificação dos bens públicos (CC, art. 99) — Confundir bem de uso especial (hospital, escola, repartição) com uso comum do povo.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q38]]
 
 ### Conceito, titularidade e bens das estatais
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4233,7 +4265,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Constitucional#Direitos e Deveres Individuais e Coletivos]]: o regime constitucional da função social da propriedade e garantias fundamentais.
 
 ### Requisição administrativa (CF, art. 5º, XXV)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 - **Conceito:** o Estado usa bens móveis, imóveis ou **serviços** particulares em situação de <mark>perigo público iminente</mark>, para necessidades coletivas urgentes e transitórias; pode ser civil ou militar (Estratégia, Intervenção na Propriedade, p. 40).
 - **Características (Carvalho Filho, p. 41–42):** direito **pessoal** da Administração (a servidão é real); pressuposto é o perigo público iminente; incide sobre móveis, imóveis e serviços; é **transitória**; a indenização é <mark>ulterior e só se houver dano</mark>. É intervenção restritiva (branda), não supressiva, e **autoexecutória**: não depende de autorização nem de comunicação prévia ao Judiciário (p. 43).
 - ⚠️ **Bem de outro ente:** a requisição da Lei do SUS (Lei 8.080/1990) <mark>não recai sobre bens ou serviços públicos de outro ente federativo</mark> (STF, ADI 3.454, 2022). A única exceção é a da **União**, no **estado de defesa** (CF, art. 136, § 1º, II) e no **estado de sítio** (art. 139, VII) (questão da RFB, p. 57–58).
@@ -4252,6 +4284,14 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, TJ-MG 2021 Juiz → requisição de leitos e insumos na pandemia: ato de império, bastando a necessidade e o perigo público iminente; erradas: indenização prévia, o Judiciário acrescentar medidas, o Judiciário não fixar a indenização (gab. A, p. 58).
 > - FGV, MP-RJ 2019 → Prefeito usa por seis meses o único hospital privado, que ia parar de atender o SUS: **requisição**, sem autorização judicial e com indenização posterior (gab. A, p. 61).
 > - FGV, DPE-RJ 2018 → imóvel usado temporariamente por perigo público iminente, indenizado depois: **requisição** (o outro imóvel, com restrição para proteger o patrimônio histórico, sofreu **tombamento**) (gab. E, p. 63).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q42 (gab. C · oficial, definitivo)
+> **Como cobrou:** Tarde) — Requisição administrativa (CF, art. 5º, XXV) — Trocar indenização ulterior se houver dano por prévia, justa e em dinheiro, ou confundir requisição com ocupação temporária.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q42]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q24 (gab. E · oficial, definitivo)
+> **Como cobrou:** Intervenção na propriedade — requisição de bem público estadual por Município (STF) — Achar que a autonomia municipal ou o perigo público permite requisitar bem de outro ente federativo.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q24]]
 
 ### Ocupação temporária e limitação administrativa
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4581,7 +4621,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q24]]
 
 ### Encargos, intervenção e extinção da concessão (arts. 29 a 39)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - **Encargos do poder concedente (art. 29):** regulamentar e fiscalizar o serviço; aplicar penalidades; intervir; extinguir a concessão; **homologar reajustes e proceder à revisão** das tarifas; zelar pela boa qualidade e receber reclamações dos usuários; declarar de utilidade pública os bens a desapropriar; <mark>estimular o aumento da qualidade, da produtividade, da preservação do meio ambiente e da conservação</mark>; estimular associações de usuários. Podem ser exercidos pela agência reguladora, se a lei previr (Estratégia, Serviços Públicos, p. 39–40).
 - **Encargos da concessionária (art. 31):** prestar serviço adequado; manter o inventário dos bens reversíveis; prestar contas; **permitir livre acesso da fiscalização**; **promover as desapropriações e constituir servidões** autorizadas pelo poder concedente (a declaração de utilidade pública é só do poder público); **zelar pela integridade dos bens** e segurá-los (p. 37).
 - **Intervenção (arts. 32 a 34):** para assegurar a adequação do serviço e o cumprimento das normas, por **decreto** do poder concedente, com o interventor, o prazo, os objetivos e os limites. Declarada a intervenção, o processo administrativo é instaurado em <mark>30 dias</mark> e concluído em até <mark>180 dias</mark>, sob pena de se considerar **inválida** a intervenção; a defesa vem **depois** do decreto, porque a intervenção é investigatória, não punitiva (STJ, RMS 66.794). Cessada sem extinção, o serviço volta à concessionária, com prestação de contas do interventor (p. 40–41 e questão p. 85–86).
@@ -4610,6 +4650,10 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, Pref. Niterói 2024 → serviço inadequado, descumprimento de cláusulas e perda das condições econômicas: as três são hipóteses de **caducidade** (gab. E, p. 64); DP-DF 2014 → descumprimento pela concessionária: **caducidade** (gab. B, p. 106); SEGEP-MA 2012 → caducidade quando a concessionária não cumpre as penalidades no prazo (gab. E, p. 99); ALE-MA 2013 → a inexecução total ou parcial pode levar à caducidade (gab. E, p. 103).
 > - FGV, ALE-SC 2024 → extinção só por ação judicial: **rescisão** (gab. A, p. 68).
 > - FGV, ALE-SC 2024 → fim do prazo sem amortizar bens reversíveis: o poder concedente assume o serviço e os bens, e a concessionária é **indenizada** (gab. D, p. 69); Pref. São José dos Campos 2024 → indenização dos investimentos não amortizados no termo: **reversão** (gab. A, p. 71); AL-MT 2013 → certa só a I (reversão com indenização); erradas: retomada por interesse público "caducidade", rescisão "a critério do poder concedente" (gab. A, p. 105).
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q80 (gab. A · oficial, definitivo)
+> **Como cobrou:** Intervenção na concessão de serviço público (Lei 8.987/95, art. 32) — Exigir lei ordinária (D) ou classificar intervenção como modalidade de extinção da concessão (E).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q80]]
 
 
 ## - Convênios, Consórcios e Instrumentos Congêneres.
@@ -4744,7 +4788,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, Pref. Cuiabá 2014 (Auditor Fiscal Tributário) → erradas: personalidade **necessariamente** pública ou necessariamente privada; consórcio é formado **só** por entes da Federação, sem pessoa privada (gab. C) (p. 21–22).
 
 ### Consórcios públicos: rateio, programa, licitação e controle
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - **Objetivos:** fixados pelos entes; o Dec. 6.017, art. 3º, traz rol exemplificativo (gestão associada, serviços e obras para os consorciados, uso comum de equipamentos e de licitações, escolas de governo, meio ambiente, recursos hídricos, previdência dos servidores sem misturar recursos entre entes, desenvolvimento urbano e regional, competências delegadas) (p. 9–10).
 - **Poderes do consórcio (art. 2º):** firmar convênios, contratos e acordos e receber auxílios e subvenções; nos termos do contrato de direito público, **desapropriar e instituir servidões** com base em declaração do Poder Público; ser **contratado pelos consorciados com dispensa de licitação** (art. 2º, III); emitir documentos de cobrança e **arrecadar tarifas** e preços públicos (art. 2º, § 2º); outorgar concessão, permissão ou autorização se o contrato autorizar e indicar o objeto (p. 10–11 e 20).
   - Participar do consórcio ≠ firmar convênio com ele: a União pode conveniar com consórcio do qual não faz parte. Lei 13.821/2019: no convênio com a União, a <mark>regularidade exigida é a do próprio consórcio</mark>, não a dos entes consorciados (p. 11).
@@ -4788,6 +4832,10 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, Pref. Niterói 2018 (Auditor de Controle Interno) → falsa: "emite documentos de cobrança, mas não arrecada tarifas"; arrecada (art. 2º, § 2º) (gab. B) (p. 19–20).
 > - FGV, DPE-RJ 2018 (Técnico Superior, Administração) → errada: repasse por "convênios especiais"; é o **contrato de rateio** (gab. D) (p. 15–16).
 
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q77 (gab. D · oficial, definitivo)
+> **Como cobrou:** Consórcios públicos — fiscalização pelo Tribunal de Contas (Lei 11.107, art. 9º, p.u.) — Exigir personalidade de direito público obrigatória (pode ser de direito privado!) ou dispensar ratificação legislativa.
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q77]]
+
 ### Consórcios públicos: retirada, alteração e extinção
 - [ ] status [dom:: 0] [peso:: 2]
 - **Retirada (art. 11):** por <mark>ato formal do representante na assembleia geral</mark>, na forma previamente disciplinada por lei. Os bens que o ente destinou ao consórcio só **revertem ou retrocedem** se houver previsão expressa no contrato de consórcio ou no instrumento de transferência ou alienação (§ 1º) (p. 14).
@@ -4806,7 +4854,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 # Bloco C:
 
 ## - Licitações e Contratos Administrativos (Lei nº 14.133/2021).
-- [x] status [dom:: 2.5] [peso:: 2] ✅ 2026-09-16
+- [x] status [dom:: 2.5] [peso:: 2] [prova:: 2] ✅ 2026-09-16
 - #jurisprudencia 
 - <mark style="background:rgba(240, 167, 216, 0.55)">É constitucional a vedação à recontratação de empresa contratada por dispensa de licitação emergencial</mark>, quando fundada na mesma situação emergencial que extrapola o prazo legal de 1 ano (Lei nº 14.133/2021) — STF. ⚠️ Isso não impede a empresa de participar de licitação substitutiva, uma vez encerrada a emergência ou calamidade.
 - <mark style="background:rgba(240, 167, 216, 0.55)">Aditivos não são admissíveis em contratos no regime de empreitada por preço global</mark>, dada a cláusula de concordância do contratado com o projeto básico e o conhecimento prévio da variação natural de quantitativos. ⚠️ Não confundir com **contratação integrada** (o contratado elabora projeto básico e executivo) — mesmo na empreitada por preço global, cabe alteração quando: (i) modificação do projeto a pedido da Administração, sem decorrer de erro/omissão do contratado; (ii) evento superveniente alocado na matriz de riscos como responsabilidade da Administração; (iii) recomposição do equilíbrio econômico-financeiro por fato imprevisível, fortuito ou força maior.
@@ -4821,6 +4869,14 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
   ⚠️ Concurso julgado só por melhor técnica/conteúdo artístico → prazo mínimo para apresentação de propostas de **35 dias úteis** (art. 55, IV).
 - Art. 74 — inexigível a licitação quando inviável a competição, entre outros casos: (IV) objetos que devam ou possam ser contratados por meio de <mark style="background:rgba(240, 200, 0, 0.2)">credenciamento</mark>; (V) aquisição ou locação de imóvel cujas características de instalação e localização tornem necessária sua escolha; (III) serviços técnicos especializados de natureza predominantemente intelectual com profissionais/empresas de <mark style="background:rgba(240, 200, 0, 0.2)">notória especialização</mark> — vedada a inexigibilidade para serviços de publicidade e divulgação — abrangendo: (a) estudos técnicos, planejamentos, projetos básicos e executivos; (b) pareceres, perícias e avaliações em geral; (c) assessorias e consultorias técnicas e auditorias financeiras e tributárias; (d) fiscalização, supervisão e gerenciamento de obras e serviços; (e) patrocínio ou defesa de causas judiciais e administrativas; (f) treinamento e aperfeiçoamento de pessoal; (g) restauração de obras de arte e de bens de valor histórico; (h) controles de qualidade e tecnológico, análises, testes e ensaios de campo e laboratoriais, instrumentação e monitoramento de parâmetros específicos de obras e do meio ambiente e demais serviços de engenharia que se enquadrem na definição.
   ⚠️ Credenciamento e notória especialização (ex.: consultoria técnica de profissional renomado) são hipóteses de **inexigibilidade**, não de dispensa.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q33 (gab. B · oficial, definitivo)
+> **Como cobrou:** Tarde) — Garantia de proposta na Lei 14.133/2021 (art. 58) — Troca clássica de números da Lei 14.133: 10 dias úteis → 5 dias úteis; 1% (garantia de proposta) → 5% (garantia contratual).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q33]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q62 (gab. B · oficial, definitivo)
+> **Como cobrou:** Lei 14.133/2021 — serviços contínuos com dedicação exclusiva (art. 121, § 2º) — Trocar repactuação por reajustamento em sentido estrito (A) ou inverter solidária (previdenciário) com subsidiária (trabalhista).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q62]]
 
 ### Âmbito de aplicação (arts. 1º a 4º)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -5661,8 +5717,12 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **A armadilha:** Afirmar que não há previsão de modelos/catálogos padronizados ou que Estados/Municípios não podem adotar o catálogo federal.
 > **Como resolver:** O catálogo é previsto no art. 19, II, pode ser adotado por todos os entes e sua não utilização exige justificativa por escrito nos autos (§ 2º).
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q71 (gab. A · oficial, definitivo)
+> **Como cobrou:** Tarde) — Ciclo de compras no setor público (licitação + estágios da despesa) — Inverter requisição/instrução com licitação ou os estágios da despesa.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q71]]
+
 ### Modalidades de licitação (arts. 28 a 32)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Quadro Comparativo de Modalidades na Lei 14.133/2021**:
   - <mark style="background:rgba(240, 200, 0, 0.2)">Pregão vs. Concorrência</mark>:
@@ -5788,6 +5848,10 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, MACAEPREV 2024 Administração → a inovação da lei é o **diálogo competitivo**; o pregão eletrônico continua e a contratação direta não virou regra (gab. A, p. 158).
 > - FGV, Vitória 2024 → V/F do pregão: F (admite maior desconto), V (serviço comum de engenharia, art. 29, parágrafo único), F (locação de imóvel não é bem ou serviço comum), F (não cabe a serviço técnico especializado intelectual) (gab. A, p. 160).
 > - FGV, PC-RJ 2021 → computadores com segurança de dados, com inovação, solução a adaptar e especificação imprecisa: **diálogo competitivo**, com proposta final depois dos diálogos (arts. 6º, XLII, e 32) (gab. C, p. 175).
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q79 (gab. E · oficial, definitivo)
+> **Como cobrou:** Pregão preferencialmente eletrônico para serviços comuns — Trocar 'preferencialmente eletrônico' por 'obrigatoriamente eletrônico' (A).
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q79]]
 
 ### Critérios de julgamento (arts. 33 a 39)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -8509,7 +8573,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 194. Esta Lei entra em vigor na data de sua publicação.
 
 ## - Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 - **Empresas Estatais**: pessoas jurídicas de direito privado integrantes da Administração Pública Indireta, cuja criação é autorizada por lei específica (CF, art. 37, XIX) e concretizada com o registro de seus atos constitutivos no órgão competente. Compreendem as Empresas Públicas (EP) e as Sociedades de Economia Mista (SEM).
 - **Distinções Constitucionais Fundamentais (EP vs. SEM)**:
@@ -8545,8 +8609,12 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]]: o quadro comparativo consolidado da Administração Indireta.
 > - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: a imunidade tributária recíproca conferida pelo STF às estatais prestadoras de serviço público não concorrencial.
 
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q36 (gab. A · oficial, definitivo)
+> **Como cobrou:** Tarde) — Código de Conduta e Integridade das Estatais (Lei 13.303/2016, art. 9º) — Troca clássica de periodicidade: 'no mínimo anual' → 'no mínimo semestral'.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q36]]
+
 ### Estatais: conceito, criação, extinção e subsidiárias
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - **Fundamento (CF, art. 173):** o Estado só explora diretamente atividade econômica em 3 hipóteses (Estratégia, Estatais, p. 3):
   - nos casos previstos na Constituição (monopólio do refino, art. 177, II);
   - por imperativo de **segurança nacional** (Imbel);
@@ -8633,8 +8701,12 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, PGE-RO 2015 (Técnico) → direito privado, da indireta, criadas por autorização legal: **EP e SEM** (gab. B) (p. 94).
 > - FGV, Sudene 2013 (Analista) → autarquia é criada por lei; EP e SEM têm a criação autorizada em lei (gab. C) (p. 97).
 
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q25 (gab. E · oficial, definitivo)
+> **Como cobrou:** Empresa Pública — criação, forma societária e composição de capital — Confundir Empresa Pública (capital 100% público, qualquer forma societária) com SEM (S/A, capital misto) ou dar estabilidade a empregado de estatal.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q25]]
+
 ### Estatais: regime híbrido (controle, responsabilidade, bens, falência, tributos e prescrição)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 - **Três graus de direito público** (Estratégia, Estatais, p. 18–21):
   - **exploradora de atividade econômica:** predomina o direito privado (CF, art. 173, § 1º, II); só valem as regras de direito público que a Constituição impuser, expressa ou implicitamente: princípios do art. 37, concurso (art. 37, II), licitação pelo rito da Lei 13.303 (art. 37, XXI; art. 173, § 1º, III) e prestação de contas ao Tribunal de Contas (arts. 70 e 71, II), além do controle do Congresso (art. 49, X);
   - **prestadora de serviço público:** predomina o direito público, sobretudo na atividade-fim (continuidade do serviço);
@@ -8706,6 +8778,10 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Trecho usado:** "Os 3 requisitos (STF, ACO 3410, 2022; SEM estadual de saneamento): serviço público, ausência de intuito de lucro e atuação sem concorrência"
 > **Como cobrou:** jurisprudência — SEM estadual de saúde sem lucro e sem concorrência goza de imunidade tributária recíproca
 > **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q18]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q64 (gab. B · oficial, definitivo)
+> **Como cobrou:** Estatais — divulgação mensal de contratos e orçamento (Lei 13.303, art. 88) — Trocar o retardo admitido de 2 meses ou negar acesso dos órgãos de controle a documentos sigilosos.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q64]]
 
 ### Estatais: pessoal e administradores (Lei 13.303, art. 17)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -8867,7 +8943,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, TCE-RR 2025 (Técnico Administrativo) → podem ser PPP: R$ 25 mi por 8 anos (construir e operar rodovia) e R$ 30 mi por 12 anos (construir e gerir hospital); não podem: R$ 9 mi com mão de obra como objeto único, nem R$ 12 mi por 5 anos só com equipamentos (gab. A, p. 55–56).
 
 ### PPP: contrato, contraprestação e aporte (arts. 5º a 7º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - **Cláusulas:** as do art. 23 da Lei 8.987, no que couber, mais as do art. 5º da Lei 11.079 (p. 39–41). As que mais importam:
   - **prazo** compatível com a amortização, <mark>não inferior a 5 nem superior a 35 anos, incluindo eventual prorrogação</mark>;
   - **repartição de riscos**, inclusive <mark style="background:#fff88f">caso fortuito, força maior, fato do príncipe e álea econômica extraordinária</mark>;
@@ -8885,6 +8961,10 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - **A ideia em uma frase:** contraprestação paga o **serviço** que já funciona; aporte ajuda a **construir** antes de ele funcionar.
 > - **Passo a passo:** (1) o serviço está disponível? → cabe contraprestação, total ou da parcela fruível; (2) ainda é obra? → só aporte, autorizado no edital e na medida do que foi executado; (3) acabou o contrato? → o que o aporte pagou não se indeniza de novo.
 > - **O erro clássico:** dizer que a Administração pode adiantar a contraprestação, ou que ela é **obrigada** a pagar a parcela fruível (é faculdade).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q34 (gab. B · oficial, definitivo)
+> **Como cobrou:** Tarde) — Cláusulas obrigatórias do contrato de PPP (Lei 11.079/2004, art. 5º) — Transformar cláusula obrigatória do art. 5º (inciso IX) em 'facultativa, a partir de negociação'.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q34]]
 
 ### PPP: garantias, sociedade de propósito específico e FGP (arts. 5º, § 2º, 8º, 9º, 16 a 19 e 28)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -8964,6 +9044,10 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, CM Fortaleza 2024 → o servidor efetivo é agente **administrativo** (gab. C, p. 241); SEPOG-RO 2017 → os agentes administrativos se dividem em servidores públicos, empregados públicos e servidores temporários (gab. B, p. 262).
 > - FGV, BADESC 2010 → na classificação de Di Pietro, são servidores públicos os **temporários e os empregados públicos** (gab. C, p. 274); SEAD-AP 2010 Fiscal da Receita → **não** são servidores públicos os empregados de concessionárias (gab. C, p. 278).
 > - FGV, OAB 2011 → notários e registradores são **delegatários** de serviço público aprovados em concurso (gab. C, p. 279).
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q27 (gab. C · oficial, definitivo)
+> **Como cobrou:** Agente de fato putativo — teoria da aparência e terceiros de boa-fé — Confundir agente de fato putativo (aparência regular de investidura/exercício) com agente de fato necessário (situação de emergência/calamidade).
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q27]]
 
     
 ### Funções, Cargos e Empregos Públicos
@@ -10368,7 +10452,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, TJDFT 2022 (Oficial de Justiça) → revelar segredo com risco à segurança: multa até 24 vezes e proibição de contratar, isolada ou cumulativamente (gab. A) (p. 212).
 
 ### Sanções (arts. 12, 20 e 21)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 4]
 
 - **Art. 12, caput:** as sanções independem do ressarcimento integral do dano (se efetivo) e das sanções penais, civis e administrativas, e são aplicadas <mark style="background:#fff88f">isolada ou cumulativamente</mark>, conforme a gravidade; a dosimetria é do juiz (constitucional, ADIs 7156 e 7236). ⚠️ O ressarcimento saiu da lista de penas: é obrigação civil, devida sempre que houver dano efetivo (Estratégia, Improbidade, p. 69–70).
 - **Art. 21:** a aplicação das sanções independe (I) de dano efetivo, salvo para o ressarcimento e para as condutas do art. 10; (II) da aprovação ou rejeição das contas pelo controle interno ou pelo Tribunal ou Conselho de Contas. Os atos dos órgãos de controle serão considerados quando tiverem fundamentado a conduta do agente, e as provas produzidas lá entram na convicção do juiz (§§ 1º e 2º) (Estratégia, Improbidade, p. 70).
@@ -10433,6 +10517,14 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Trecho usado:** "VIII - aceitar emprego, comissão ou exercer atividade de consultoria… / Multa civil equivalente ao acréscimo"
 > **Como cobrou:** literalidade — LIA arts. 3º, 9º, VIII e 12, I: consultoria remunerada a contribuinte sob análise = enriquecimento ilícito (ambos respondem)
 > **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q19]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q37 (gab. C · oficial, definitivo)
+> **Como cobrou:** Tarde) — Sanções de Improbidade — dano ao erário (Lei 8.429/1992, art. 12) — Misturar sanções do art. 9º (14 anos) em conduta do art. 10 (12 anos) e trocar 'até o dobro' por 'até o triplo'.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q37]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q28 (gab. C · oficial, definitivo)
+> **Como cobrou:** Improbidade — alcance da perda da função pública (Lei 8.429, art. 12, § 1º) — Trocar as penas dos arts. 9º, 10 e 11 e esquecer a limitação do art. 12, § 1º quanto ao vínculo da mesma qualidade e natureza.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q28]]
 
 ### Independência das instâncias e declaração de bens
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -10657,7 +10749,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 
 ## - Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá · Q63 (gab. A · oficial, definitivo)
+> **Como cobrou:** Lei Anticorrupção — associações e incorporação sem fraude (Lei 12.846, arts. 1º e 4º) — Achar que associações sem fins lucrativos ficam fora da Lei Anticorrupção ou que a sucessora responde ilimitadamente sem fraude.
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q63]]
 
 ### Responsabilização da pessoa jurídica (arts. 1º a 4º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -10773,7 +10869,7 @@ ___
 - Ver teoria geral de agentes públicos, categorias, fim do RJU obrigatório (ADI 2.135) e regime disciplinar em [[P1 - Direito Administrativo### Conceito para Agentes Públicos]] e [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]].
 
 ### Improbidade administrativa (Lei 8.429/92 com as alterações de 2021)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 *Índice dos julgados de improbidade do compilado da Estratégia (Improbidade, p. 114–124) e da teoria; a tese completa e o texto literal ficam no subtópico da regra.*
 
@@ -10800,5 +10896,9 @@ ___
 | STJ, CC 174.764-MA | Justiça Federal pela parte federal no processo, não pela verba | [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] |
 | STF, RE 852.475 e Tema 899 | ressarcimento por ato doloso é imprescritível; <mark style="background:rgba(255,0,0,0.25)">o fundado em decisão de TC prescreve</mark> | [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] |
 | STJ, Tema 1089 | ação prossegue pelo ressarcimento com as sanções prescritas | [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] |
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q73 (gab. D · oficial, definitivo)
+> **Como cobrou:** Manhã) — Improbidade Administrativa — exigência de dolo (Lei 8.429 pós-Lei 14.230/2021) — Aplicar sanções do art. 11/12 ignorando a palavra-chave 'conduta culposa' no início do enunciado.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q73]]
 
 

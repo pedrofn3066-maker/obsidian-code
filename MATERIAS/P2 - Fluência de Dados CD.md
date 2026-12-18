@@ -301,7 +301,7 @@ Tipos de atributos *(Estratégia RFB · Fluência em Dados, p. 13–17)*:
 > - [[P2 - Fluência de Dados CD#- Análise Exploratória de Dados (AED) — variáveis qualitativas e quantitativas]]: classifica as variáveis em qualitativas e quantitativas na análise exploratória.
 
 ### Governança × Gestão, papéis, documentos e modelos operacionais
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Governança de Dados × Gestão de Dados** *(Estratégia RFB · Governança de Dados, p. 5–8, 22)*:
   - <mark>**Governança de Dados**</mark> (DAMA-DMBOK2): exercício de **autoridade e controle** (planejamento, monitoramento e execução) sobre o gerenciamento de ativos de dados — **direciona, supervisiona e avalia** (define políticas, diretrizes, padrões e direitos de decisão). **Não é um projeto temporário**, mas um **programa contínuo** de gestão estratégica que exige **patrocínio constante** da alta administração e atua de forma análoga a um governo: função **legislativa** (políticas, padrões, arquitetura), **judiciária** (gestão e escalonamento de conflitos) e **executiva** (proteção e serviços administrativos) *(p. 12, 22)*.
@@ -355,6 +355,10 @@ Três modelos operacionais de Governança de Dados no DAMA-DMBOK2 *(Estratégia 
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#- 6 DMBOK: áreas de conhecimento, governança, arquitetura de dados, metadados, qualidade, segurança e master data.]]: tabela das 11 áreas do DAMA Wheel governadas a partir do centro.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q62 (gab. A · oficial, definitivo)
+> **Como cobrou:** Manhã) — Governança de dados centralizada — Confundir governança centralizada com compartilhada ou federada.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q62]]
 
 ## - 5 Qualidade de Dados: completude, consistência, acurácia, unicidade, atualidade e integridade.
 - [ ] status [dom:: 1] [peso:: 3]
@@ -663,7 +667,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">NEGÓCIO → DADOS → PREP
 > - FGV, Câmara dos Deputados 2023 → a definição do problema ocorre no *business understanding* (gab. E) (p. 114).
 
 ## Ciência de dados: análises, processo e papéis
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Ciência de dados** é o campo interdisciplinar que usa métodos científicos, processos, algoritmos e sistemas para extrair conhecimento de dados **estruturados e não estruturados**, com técnicas da matemática, da estatística e da ciência da computação. O termo apareceu pela primeira vez em <mark>1962, num estudo de Peter Naur</mark>, e ganhou força com o Big Data *(Estratégia RFB · Ciência de Dados, p. 3)*. O PDF marca incidência baixa em prova.
 
@@ -693,6 +697,10 @@ Desafios listados: dados ausentes ou incompletos, erros e inconsistências, volu
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#CRISP-DM: as seis fases]]: outro modelo de processo para o mesmo ciclo, do entendimento do negócio à implantação.
 > - [[P2 - Fluência de Dados CD#Engenheiro de dados × cientista de dados]]: a mesma divisão de papéis, vista pela governança.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q56 (gab. C · oficial, definitivo)
+> **Como cobrou:** Manhã) — Linguagens para Ciência de Dados — Python e R — Trocar `pandas` (manipulação de dados em Python) por `Scikit-learn` (machine learning).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q56]]
 
 
 ## Mineração de Texto (Text Mining)
@@ -1116,7 +1124,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 > - FGV, Niterói 2018 → confiança de {cerveja → gelo} na amostra de dez compras = 0,5 (gab. C) (p. 123); a tabela está em imagem no PDF, conta não refeita.
 
 ## Overfitting e underfitting
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 
 | Fenômeno | Comportamento | Treinamento | Dados novos |
 | --- | --- | --- | --- |
@@ -1205,6 +1213,10 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 > - FGV, CGU 2021 (Auditor) → treino ótimo e teste péssimo: overfitting (gab. D) (ML, p. 217).
 > - FGV, EPE 2024 → dividir em k partes, testar em uma e treinar nas k−1, repetir e tirar a média: **validação cruzada** (gab. C; k-NN é distrator) (ML, p. 212).
 > - FGV, Câmara dos Deputados 2023 → o modelo de capacete associou calvície a capacete porque o treino **não tinha calvos sem capacete** em quantidade balanceada (gab. D) (ML, p. 213).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q61 (gab. C · oficial, definitivo)
+> **Como cobrou:** Manhã) — Machine Learning — Overfitting e regularização L1/L2 — Inverter o efeito de diminuir dados de treino ou aumentar complexidade (ambos pioram o overfitting).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q61]]
 
 
 ## Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE
@@ -2115,7 +2127,7 @@ Etapas de rotulação e extração pós-normalização *(Estratégia RFB · PLN,
 > - [[P2 - Fluência de Dados CD#Índice de Jaccard (similaridade entre conjuntos)]]: métrica complementar à similaridade de cosseno para comparar conjuntos de palavras ou caracteres.
 
 ### Embeddings (Word2Vec, GloVe, BERT), RAG e Dimensionalidade
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Word Embeddings** mapeiam palavras para **vetores densos de baixa dimensionalidade**, preservando relações semânticas e sintáticas e <mark>mitigando a maldição da dimensionalidade</mark> típica das matrizes esparsas (BoW/TF-IDF) *(Estratégia RFB · PLN, p. 53–63, 97, 109–110)*.
 
@@ -2165,6 +2177,10 @@ Comparativo dos principais modelos de representação vetorial *(Estratégia RFB
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#IA Generativa: modelos de difusão]]: risco de alucinação mitigado pela arquitetura RAG.
 > - [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] e [[P2 - Fluência de Dados CD#Redes neurais e deep learning]]: arquitetura recorrente comparada aos Transformers.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS · Q64 (gab. A · oficial, definitivo)
+> **Como cobrou:** Manhã) — PLN — Word Embeddings — Confundir *word embeddings* com remoção de *stopwords* (E) ou árvores de decisão (B).
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q64]]
 
 ### Tarefas clássicas: Classificação, Análise de Sentimentos e Modelagem de Tópicos
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2248,6 +2264,30 @@ Comparativo dos modelos de tópicos latentes *(Estratégia RFB · PLN, p. 77–7
 > - [[P2 - Fluência de Dados CD#IA Generativa: modelos de difusão]]: a alucinação, risco que o prompt bem feito reduz mas não elimina.
 
 
+
+### Segurança em dados usados por IA e automação (prompts, bases de treinamento e OWASP LLM)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Riscos ao inserir dados sensíveis em ferramentas de IA (`[externa]` — OWASP Top 10 for LLM Applications; item `19.1` do programa RFB):**
+  - **Vazamento de informações em prompts (*Sensitive Information Disclosure*):** colar dados pessoais (LGPD), informações sob **sigilo fiscal** (`CTN, art. 198`), credenciais ou segredos institucionais em LLMs públicos/não homologados pode expor os dados em **logs**, **treinamento futuro** do fornecedor ou respostas a terceiros.
+  - ***Prompt Injection* (direta e indireta):** entradas maliciosas que levam o modelo a ignorar instruções de sistema e vazar contexto, chaves ou documentos internos — **direta** (digitada pelo usuário) ou **indireta** (embutida em e-mail, PDF ou página lida pelo modelo).
+  - **Controle de acesso em RAG e *guardrails*:** em arquiteturas RAG (*Retrieval-Augmented Generation*), o modelo só pode recuperar documentos que o usuário solicitante tem permissão de ver (**menor privilégio**), com filtros (*guardrails*) na entrada e na saída.
+- **Cuidados com bases usadas para treinamento, teste e validação (`[externa]` — OWASP / governança de ML; item `19.2` do programa RFB):**
+  - **Envenenamento de dados (*Training Data Poisoning*):** adulteração maliciosa de dados de pré-treinamento ou *fine-tuning* para injetar **vieses**, *backdoors* ou respostas corrompidas no modelo.
+  - **Separação rigorosa e *data leakage*:** manter separação estrita entre bases de **treinamento, validação e teste** para evitar vazamento de dados (*data leakage*) que mascare a acurácia real; testar resiliência com *adversarial testing* antes de ir à produção.
+  - **Privacidade na origem:** aplicar **anonimização/pseudonimização**, minimização de dados, controle de linhagem (*data lineage*) e revisão de licenças/sigilo antes de incorporar qualquer base ao pipeline de IA.
+
+> [!tip]- Lupa: 3 ameaças clássicas de segurança em IA (OWASP LLM)
+> - **A ideia:** na IA generativa, o risco existe na **entrada** (prompt), na **base** (treinamento/RAG) e na **saída** (vazamento).
+> - **Como não confundir:**
+>   1. ***Prompt Injection*** = atacante manipula o **prompt** (direto ou escondido em um arquivo) para sequestrar o comportamento do LLM.
+>   2. ***Sensitive Information Disclosure*** = modelo **vaza** dado sigiloso/pessoal (inserido em prompt, memorizado no treino ou puxado sem filtro de um RAG).
+>   3. ***Training Data Poisoning*** = atacante contamina a **base de treinamento/fine-tuning** para corromper o modelo desde a raiz.
+> - **O erro clássico:** achar que "usar RAG elimina risco de vazamento" — sem controle de acesso por usuário no índice vetorial, o RAG pode devolver documentos restritos para quem não tem permissão.
+
+> [!info]- Ponte
+> - [[#Política de IA da Receita Federal (Portaria RFB 647/2026)]]: normas internas da RFB sobre sigilo legal, supervisão humana e uso seguro de IA.
+> - [[P2 - Tecnologia da Informação#Segurança da informação; malwares; backup]]: pilares CID, classificação da informação e controles de acesso.
 
 ## Índice de Jaccard (similaridade entre conjuntos)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -2630,6 +2670,14 @@ Depois da carga inicial (todo o histórico disponível), o mais comum é a **car
 - [ ] status [dom:: 2] [peso:: 3]
 
 Ferramentas de mercado citadas como exemplo de BI: **<mark style="background:rgba(255,0,0,0.25)">Power BI</mark>**, **Tableau**, **Qlik Sense** e **Excel avançado**.
+
+**Bibliotecas de visualização de dados por linguagem (`[externa]` — documentação oficial; item `3.2` do programa RFB):**
+
+| Linguagem | Principais bibliotecas | Foco e característica de prova |
+| --- | --- | --- |
+| **Python** | **Matplotlib**, **Seaborn**, **Plotly**, **Bokeh** | `Matplotlib` = base de baixo nível (gráficos estáticos); `Seaborn` = alto nível estatístico sobre Matplotlib; `Plotly` e `Bokeh` = gráficos **interativos** para web/notebooks |
+| **R** | **ggplot2**, **Lattice**, **Plotly / Shiny** | `ggplot2` = gramática dos gráficos (*Tidyverse*, padrão ouro em R); `Lattice` = gráficos multivariados em grade (*trellis*); `Shiny` = dashboards interativos web em R |
+| **JavaScript** | **D3.js**, **Chart.js**, **ECharts**, **Highcharts** | `D3.js` (*Data-Driven Documents*) = manipulação direta de DOM/SVG para visualizações altamente customizadas; `Chart.js` = leve e simples via Canvas HTML5; `ECharts` / `Highcharts` = painéis interativos corporativos |
 
 > [!warning]- Pendência de autoria
 > O material-fonte só cita esses nomes, sem comparar recursos, licenciamento ou arquitetura entre eles. Para um heading mais completo (o que cada ferramenta faz de diferente), falta capturar material específico sobre BI de mercado.
