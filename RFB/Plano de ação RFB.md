@@ -74,6 +74,21 @@ Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **192 
 
 **Fora da absorção:** provas FGV fiscais anteriores para o banco (Fase 2). A repartição do `/simulado` já segue a prova da RFB de 2023 (07/12/2026); troca pelo edital quando ele sair.
 
+## Lacunas do conteúdo programático provisório (18/12/2026)
+
+Fonte: conteúdo programático provisório de auditor-fiscal (Receita, 27/11/2026, retificado em 30/11/2026), no verticalizado do Qconcursos em `inbox/RFB/verticalizado-rfb-auditor-fiscal-2026 (conteúdo provisório retificado).pdf`. Cruzamento por palavra-chave nos headings e no texto das notas, não leitura nota por nota: "coberto" quer dizer que o termo aparece. Cada item passa pelo `/absorver-pdf` ou pela fonte oficial, **com tabela proposta antes de gravar**. Vale só até o edital confirmar o programa.
+
+- [ ] **LC 225/2026 (Código de Defesa do Contribuinte)**, Direito Tributário, item 18: hoje só citada em `P1 - Penal`, `P2 - Direito Previdenciário` e `P2 - Legislação Tributária Federal`; falta um `##` em `P2 - Direito Tributário`, pelo texto do Planalto.
+- [ ] **Portaria RFB 647/2026** (política de inteligência artificial da Receita), Fluência em Dados, item 14.5: não existe no cofre; buscar no DOU ou no site da Receita e ver se entra em `P2 - Tecnologia da Informação` ou numa nota de Fluência de Dados.
+- [ ] **Poder do teste**, Estatística, item 2.3.6: não achado em `P1 - Estatística` nem em `P2 - Estatística Aplicada` (valor-p e Poisson já estão).
+- [ ] **Imposto Seletivo e CBS dentro de Legislação Tributária** (itens 8 e 9: fato gerador, sujeição passiva, base, alíquotas, regimes, ressarcimento): o conteúdo está em `P2 - Reforma Tributária`; a LTF tem 1 heading de CBS e nenhum de IS. Decidir entre ponte da LTF para a Reforma ou headings próprios.
+- [ ] **Simples Nacional**, Legislação Tributária, item 10 (10.1 a 10.3.13: inscrição e baixa, vedações, alíquotas, repasse, créditos, exclusão, fiscalização, omissão de receita, processo administrativo e judicial): a LTF tem 1 heading; conferir a profundidade contra a LC 123/2006.
+- [ ] **Auditoria fiscal** (item 2 da Auditoria: fraudes na escrita, recomposição do caixa, saldo credor de caixa, suprimento sem comprovação, passivo fictício, distribuição disfarçada de lucros, ativos ocultos, operações de importação): os termos aparecem em `P1 - Auditoria`, mas sem heading próprio para passivo fictício nem distribuição disfarçada; conferir o roteiro item a item.
+- [ ] **Contabilidade Geral e Avançada**: conferir os itens 13 (debêntures), 14 (partes beneficiárias), 17 (folha de pagamento), 19 (arrendamento, NBC TG 06) e 24 (subvenção, NBC TG 07) entre `P1 - Contabilidade Geral` e `P2 - Contabilidade Avançada e de Custos` (o tema aparece, mas sem heading na Geral).
+- [ ] **CASP como complementar**: o conteúdo provisório não traz Contabilidade Pública; mudar `prioridade` de `P2 - CASP` só depois de o Pedro confirmar (mexe na fila e no plano do dia).
+- [ ] **Módulos novos no `/simulado` e na grade**: Constitucional e Administrativo passaram para o Módulo I; Contabilidade e Auditoria, para o Módulo II. Ajustar `--modulo 1`/`2` do `PY/simulado-banco.py` quando o edital confirmar.
+- [ ] Já cobertos no cruzamento (só conferir no edital): economia comportamental, IS-LM, planos de estabilização, regras fiscais, Ação Cautelar Fiscal, tributação no regime falimentar, planejamento tributário, PAF (Decreto 70.235), OEA, Remessa Conforme, AFRMM, regimes RTE/RTS/RTU, Microsoft Fabric, LGPD e LAI.
+
 ## Fase 1: estrutura (05/12/2026)
 
 - [x] Material do Estratégia e provas FGV de 2023 em `inbox/RFB/`, texto extraído em `.vault-meta/pdf-md/RFB/` ✅ 2026-12-05

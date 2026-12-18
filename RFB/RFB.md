@@ -5,7 +5,7 @@ cargo: Auditor-Fiscal da Receita Federal do Brasil (AFRFB)
 banca: FGV
 status: pré-edital
 foco-desde: 2026-12-05
-atualizado: 2026-12-13
+atualizado: 2026-12-18
 ---
 
 # RFB — Painel
@@ -28,7 +28,8 @@ Siga o [[Plano de ação RFB]] na ordem. Decisões estruturais em [[Registro de 
 | --- | --- | --- |
 | Banca | **FGV**, contratada por dispensa de licitação (Termo de Dispensa nº 9/2026, 23/11/2026). O edital depende da assinatura do contrato | [Folha Dirigida](https://folha.qconcursos.com/n/concurso-receita-federal-2026-banca-definida), [Estratégia](https://www.estrategiaconcursos.com.br/blog/concurso-receita-federal-banca-fgv/amp/) |
 | Vagas | 146 autorizadas: **30 de auditor-fiscal** e 116 de analista-tributário (Portaria MGI nº 5.505, de 03/07/2026) | [Folha Dirigida](https://folha.qconcursos.com/n/concurso-receita-federal-2026-autorizacao) |
-| Edital | **Não saiu.** Previsões divergem entre dezembro de 2026 e o início de janeiro de 2027 | [Folha Dirigida](https://folha.qconcursos.com/n/concurso-receita-federal-2026-prazos) |
+| Edital | **Não saiu** (conferido em 18/12/2026). Previsões apontam dezembro de 2026, com prazo legal até 03/01/2027 | [Folha Dirigida](https://folha.qconcursos.com/n/concurso-receita-federal-2026-prazos), [Certou](https://certou.com.br/concurso-receita-federal-conteudo-cronograma/) |
+| Conteúdo programático | **Provisório**: divulgado pela Receita em 27/11/2026 e, no de auditor, retificado em 30/11/2026 (a primeira versão não era a final; a retificação pôs Economia e Finanças Públicas nos básicos). Módulo I: Português, Inglês, Raciocínio Lógico-Matemático e Estatística, Constitucional, Administrativo, Economia e Finanças Públicas, Administração Geral e Pública, Fluência em Dados. Módulo II: Contabilidade Geral e Avançada, Auditoria, Tributário, Previdenciário, Legislação Tributária, Comércio Internacional, Legislação Aduaneira. Sem quantidade de questões nem peso. A Receita avisa que vale só o que sair no edital. Verticalizado do Qconcursos em `inbox/RFB/verticalizado-rfb-auditor-fiscal-2026 (conteúdo provisório retificado).pdf` | [Direção Concursos](https://www.direcaoconcursos.com.br/noticias/concurso-receita-federal-conteudo-programatico-provisorio), [Gran Cursos](https://blog.grancursosonline.com.br/concurso-receita-federal-estude-com-o-conteudo-provisorio/) |
 | Último concurso | Edital 01/2022, FGV, provas em 19/03/2023: 140 objetivas (80 de manhã e 60 à tarde) e 2 discursivas | [página da FGV](https://conhecimento.fgv.br/concursos/rfb22) |
 | Peso dos itens (2023) | Segundo o Gran Cursos, todos valeram 1 ponto. **Não conferido no edital** | [Gran Cursos](https://blog.grancursosonline.com.br/concurso-receita-federal-prova-objetiva/amp/) |
 
@@ -36,42 +37,46 @@ As provas de 2023, o gabarito e o resultado estão em `inbox/RFB/provas-fgv/`. A
 
 ## 2. Matriz de cobertura
 
-Questões da prova de 2023 por disciplina e a nota do cofre que cobre cada uma. O `pontos` do frontmatter de cada nota é esse número (hipótese até o edital).
+Disciplinas agrupadas pelos módulos do **conteúdo programático provisório** (27/11/2026, retificado em 30/11/2026; verticalizado em `inbox/RFB/`). A coluna de questões ainda é a da prova de 2023, porque o conteúdo provisório não traz quantidade nem peso; o `pontos` do frontmatter de cada nota segue esse número até o edital. Em 2023 Direito Constitucional e Direito Administrativo estavam no Módulo II, e Contabilidade e Auditoria no Módulo I: por isso a soma de cada módulo não fecha com 80 e 60.
 
-### Módulo I, manhã (80 questões)
+### Módulo I, Conhecimentos Básicos
 
-| Disciplina | Questões | Nota principal | Situação |
+| Disciplina | Questões em 2023 | Nota principal | Situação |
 | --- | ---: | --- | --- |
 | Língua Portuguesa | 10 | [[P1 - Língua Portuguesa]] (+ `RFB/Língua Portuguesa/`) | ✅ **10/10 fichas fichadas** (12/12/2026; base FCC recalibrada para FGV) |
 | Língua Inglesa | 8 | [[P1 - Língua Inglesa]] (+ `RFB/Língua Inglesa/`) | ✅ **escrita**: 7/7 fichas fichadas (53 `###`); 8/8 questões de 2023 vinculadas |
 | Raciocínio Lógico-Matemático | 8 | [[P1 - Raciocínio Lógico]] (+ `RFB/Raciocínio Lógico-Matemático/`) | ✅ **10/10 fichas fichadas** (13/12/2026; **788 FGV únicas**; Geometria/Plano Cartesiano preenchidos, Q26 AFRFB 2023 fechada, ponte Combinatória × Probabilidade com `P1 - Estatística`) |
 | Estatística | 6 | [[P1 - Estatística]] (+ [[P2 - Estatística Aplicada]] e `RFB/Estatística/`) | ✅ **10/10 fichas fichadas** (13/12/2026; 489 FGV únicas + 55 combinatória em RLM; Q27–Q32 AFRFB 2023 fechadas; novos headings de Regressão Múltipla/Logística e Séries Temporais) |
+| Direito Constitucional | 8 | [[P1 - Direito Constitucional]] (+ `RFB/Direito Constitucional/`) | ✅ **12/12 fichas fichadas** (13/12/2026; lacunas de Processo Legislativo e Poder Judiciário fechadas) |
+| Direito Administrativo | 8 | [[P1 - Direito Administrativo]] (+ `RFB/Direito Administrativo/`) | ✅ **12/12 fichas fichadas** (fichas 01 a 05 em 11/12/2026; fichas 06 a 12 em 12/12/2026: Licitações, Contratos, Princípios, Controle e Responsabilidade Civil, Processo Administrativo Federal com Decisão Coordenada e Tema 1410/STJ, LAI com 62 FGV e LGPD com 23 FGV novas; sem aula dedicada no pacote para PPP e LINDB) |
 | Economia e Finanças Públicas | 6 | [[P1 - Micro e Finanças Públicas]] (+ [[P1 - Macro Economia]], [[P2 - Finanças Públicas]] e `RFB/Economia e Finanças Públicas/`) | ✅ **10/10 fichas fichadas** (08/12/2026) |
 | Administração Geral | 8 | [[P1 - Administração Geral]] (+ `RFB/Administração Geral/`) | ✅ **10/10 fichas fichadas** (08/12/2026; sem aula dedicada no pacote para PMBOK, Gestão do Conhecimento e Processo Decisório) |
 | Administração Pública | 8 | [[P1 - Administração e Governança Pública]] (+ `RFB/Administração Pública/`) | ✅ **7/7 fichas fichadas** (08/12/2026; lacuna de pacote em Políticas Públicas/Kingdon, Estado-rede, accountability dialógica Q48 e novo serviço público Q50) |
-| Auditoria | 8 | [[P1 - Auditoria]] (+ `RFB/Auditoria/`) | ✅ **12/12 fichas fichadas** (13/12/2026; lacunas reais de 2023 fechadas) |
-| Contabilidade Geral e Pública | 8 | [[P1 - Contabilidade Geral]] (+ [[P2 - CASP]], [[P2 - Contabilidade Avançada e de Custos]], `RFB/Contabilidade Geral/` e `RFB/Contabilidade Pública/`) | ✅ **22/22 fichas fichadas** (12/12/2026: 12/12 Geral + 10/10 Pública) |
 | Fluência de Dados | 10 | [[P2 - Tecnologia da Informação]] (+ notas de Fluência de Dados e `RFB/Fluência de Dados/`) | ✅ **11/11 fichas fichadas** (13/12/2026; 10/10 questões de 2023 fechadas; Ficha 11 concluída com Microsoft Fabric em CD + Git/GitLab em BD, 14 FGV únicas) |
 
-### Módulo II, tarde (60 questões + 2 discursivas)
+### Módulo II, Conhecimentos Específicos
 
-| Disciplina | Questões | Nota principal | Situação |
+| Disciplina | Questões em 2023 | Nota principal | Situação |
 | --- | ---: | --- | --- |
-| Direito Administrativo | 8 | [[P1 - Direito Administrativo]] (+ `RFB/Direito Administrativo/`) | ✅ **12/12 fichas fichadas** (fichas 01 a 05 em 11/12/2026; fichas 06 a 12 em 12/12/2026: Licitações, Contratos, Princípios, Controle e Responsabilidade Civil, Processo Administrativo Federal com Decisão Coordenada e Tema 1410/STJ, LAI com 62 FGV e LGPD com 23 FGV novas; sem aula dedicada no pacote para PPP e LINDB) |
-| Direito Constitucional | 8 | [[P1 - Direito Constitucional]] (+ `RFB/Direito Constitucional/`) | ✅ **12/12 fichas fichadas** (13/12/2026; lacunas de Processo Legislativo e Poder Judiciário fechadas) |
-| Direito Previdenciário | 8 | [[P2 - Direito Previdenciário]] (+ `RFB/Direito Previdenciário/`) | ✅ **escrita**: 8/8 fichas fichadas (58 `###`); 8/8 questões de 2023 cobertas |
+| Contabilidade Geral e Avançada (2023: Geral e Pública) | 8 | [[P1 - Contabilidade Geral]] (+ [[P2 - CASP]], [[P2 - Contabilidade Avançada e de Custos]], `RFB/Contabilidade Geral/` e `RFB/Contabilidade Pública/`) | ✅ **22/22 fichas fichadas** (12/12/2026: 12/12 Geral + 10/10 Pública) |
+| Auditoria | 8 | [[P1 - Auditoria]] (+ `RFB/Auditoria/`) | ✅ **12/12 fichas fichadas** (13/12/2026; lacunas reais de 2023 fechadas) |
 | Direito Tributário | 10 | [[P2 - Direito Tributário]] (+ [[P2 - Reforma Tributária]], `RFB/Direito Tributário/` e `RFB/Reforma Tributária/`) | ✅ **12/12 Tributário + 5/5 Reforma Tributária fichadas** (10/12/2026; crimes tributários em [[P1 - Penal]]) |
+| Direito Previdenciário | 8 | [[P2 - Direito Previdenciário]] (+ `RFB/Direito Previdenciário/`) | ✅ **escrita**: 8/8 fichas fichadas (58 `###`); 8/8 questões de 2023 cobertas |
 | Legislação Tributária | 8 | [[P2 - Legislação Tributária Federal]] (+ `RFB/Legislação Tributária Federal/`) | ✅ **escrita**: 10/10 fichas fichadas (188 `###`); restam pendências de fonte oficial |
 | Comércio Internacional | 8 | [[P2 - Comércio Internacional]] (+ `RFB/Comércio Internacional/`) | ✅ **escrita**: 12/12 fichas fichadas (95 `###`; cap. 5 ausente na origem) |
 | Legislação Aduaneira | 10 | [[P2 - Legislação Aduaneira]] (+ `RFB/Legislação Aduaneira/`) | ✅ **escrita**: 7/7 fichas fichadas (128 `###`); restam pendências de fonte oficial |
 | Discursivas (2 questões) | 2 | `RFB/Discursivas/` (+ `Questoes/Discursivas/` histórico) | ✅ **5/5 fichas fichadas** (13/12/2026; guia [[00 Técnica Discursiva RFB-FGV]] + 7 rodadas `RFB-01` a `RFB-07`, 84 estudos de caso) |
 
+> [!warning] Contabilidade Pública fora do conteúdo provisório
+> O programa provisório traz só **Contabilidade Geral e Avançada** (NBC TG). [[P2 - CASP]] e `RFB/Contabilidade Pública/` passam a complementares até o edital confirmar.
+
 **Absorção RFB concluída (13/12/2026): 192/192 fichas `status: fichado` nas 20 pastas de disciplina.** Das 5 notas que nasceram em esqueleto (42 de 140 questões, 30%), todas as 5 estão escritas. Detalhes e pendências de fonte oficial em [[Plano de ação RFB#O que falta (situação em 13/12/2026)|Plano de ação RFB#O que falta]].
 
-**Fora da RFB** (`prioridade: complementar`, nada apagado): [[P1 - Direito Civil]], [[P1 - Direito Empresarial]], [[P1 - Penal]] (exceto crimes tributários), [[P1 - Direito Financeiro]] e [[P2 - Matemática Financeira]] (juros compostos apareceram em RLM). Os valores antigos do RS ficaram no frontmatter como `pontos_rs`, `peso_rs` e `prioridade_rs`.
+**Fora da RFB** (`prioridade: complementar`, nada apagado): [[P2 - CASP]] (desde 18/12/2026, pelo conteúdo provisório; o frontmatter ainda não foi mudado), [[P1 - Direito Civil]], [[P1 - Direito Empresarial]], [[P1 - Penal]] (exceto crimes tributários), [[P1 - Direito Financeiro]] e [[P2 - Matemática Financeira]] (juros compostos apareceram em RLM). Os valores antigos do RS ficaram no frontmatter como `pontos_rs`, `peso_rs` e `prioridade_rs`.
 
 ## 3. Quando o edital sair
 
 1. Trocar os `pontos` pelas quantidades oficiais e conferir o peso de cada módulo.
-2. Ajustar os headings das notas em esqueleto ao conteúdo programático.
-3. Rever o que ficou como complementar.
+2. Ajustar os headings das notas ao conteúdo programático (as lacunas do provisório estão na fila [[Plano de ação RFB#Lacunas do conteúdo programático provisório (18/12/2026)|Lacunas do conteúdo provisório]]).
+3. Rever o que ficou como complementar (CASP inclusive).
+4. Trocar a ordem dos módulos no `/simulado` (`--modulo 1`/`2`), que ainda segue a prova de 2023.
