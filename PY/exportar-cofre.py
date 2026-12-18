@@ -31,6 +31,8 @@ EXCLUIR = [
     ".obsidian/workspace-mobile.json",
     ".obsidian/plugins/obsidian-quiet-outline/markdown-states.json",
     "PY/.tec-cookie", "__pycache__/", "copilot-conversations/", "Detalhes/scratch-*/",
+    # desde 18/12/2026: histórico de revisão do LearnKit e divulgação pessoal (Instagram)
+    "LearnKit/*.db", ".obsidian/plugins/learnkit/scheduling/", "Detalhes/Divulgação/",
 ]
 DUV = ("\n\n*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, "
        "agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*\n")
@@ -69,6 +71,10 @@ def limpar(V, manter_excalidraw=False):
     esvaziar_pasta(V, "Questoes/Aula")
     esvaziar_pasta(V, "Erradas/Banco")
     esvaziar_pasta(V, "Painel/Dia", manter=("Dia.md",))
+    esvaziar_pasta(V, "LearnKit/Erros")  # baralho dos erros do dono (desde 18/12/2026)
+    for d in (V / "Detalhes").glob("Divulga*"):  # nome pode vir em NFD, o --exclude do rsync não pega
+        shutil.rmtree(d)
+        log.append(f"{d.relative_to(V)}: removida (divulgação pessoal)")
 
     # cadernos de erro: cabeçalho + seções vazias
     for f in sorted((V / "Erradas").glob("ERRO *.md")):
@@ -241,7 +247,8 @@ def _resto(V):
 
     # painéis gerados de novo, já sem dados (fechamento sem o histórico de rodízios)
     (V / "Painel/Fechamento da semana.md").unlink(missing_ok=True)
-    for script in ("fechamento-semana.py", "revisao-fila.py", "agenda-releitura.py"):
+    (V / "Painel/dados/painel-rfb.json").unlink(missing_ok=True)  # acerto do dono (painel do 00 INÍCIO)
+    for script in ("fechamento-semana.py", "revisao-fila.py", "agenda-releitura.py", "painel-rfb.py"):
         r = subprocess.run([sys.executable, str(V / "PY" / script)], cwd=V,
                            capture_output=True, text=True)
         log.append(f"{script}: {'ok' if r.returncode == 0 else 'FALHOU ' + r.stderr.strip()[-200:]}")
@@ -251,7 +258,7 @@ LEIA_ME = """# Como usar este cofre (nexus limpo)
 
 Cópia do cofre de estudo **sem as métricas do dono original**: sem `Questoes/Diario/`, logs da `/aula`, cadernos de erro (`Erradas/ERRO *.md`), `Claude/`, `Agenda.md`, progresso dos flashcards, histórico do QuestFlow nem cookie do TEC.
 
-**Vem completo:** conteúdo (`MATERIAS/`, `SEFAZ RS/`, `Questoes/Cadernos/`, `Questoes/Provas/`, `Questoes/Pontos/`, baralhos em `Detalhes/Anki/`), scripts (`PY/`), todas as skills atualizadas (`.agents/skills/` e `.claude/skills`), **layout atual do Obsidian**, todos os **CSS snippets/temas** e **configurações dos plugins** (incluindo Claudian, Dataview, Shell commands, Excalidraw, Style Settings etc.).
+**Vem completo:** conteúdo (`MATERIAS/`, `RFB/`, `Questoes/Cadernos/`, `Questoes/Provas/`, `Questoes/Pontos/`, baralhos em `Detalhes/Anki/`), scripts (`PY/`), todas as skills atualizadas (`.agents/skills/` e `.claude/skills`), **layout atual do Obsidian**, todos os **CSS snippets/temas** e **configurações dos plugins** (incluindo Claudian, Dataview, Shell commands, Excalidraw, Style Settings etc.).
 
 > **Se você usa a Claude (Claude Code ou Claudian):** mande ela ler primeiro `GUIA PARA A CLAUDE (como usar o nexus).md` e `CLAUDE.md`. Ela vai te guiar para adaptar o cofre, importar só as suas métricas e começar a estudar.
 
@@ -297,7 +304,7 @@ GUIA_CLAUDE = """# Guia para a Claude — Onboarding e Workflow do Vault `nexus`
 
 Este é o cofre Obsidian **`nexus`**, exportado **limpo** (sem métricas pessoais do dono anterior), preservando integralmente:
 
-- **Conteúdo:** `MATERIAS/`, `SEFAZ RS/`, `Questoes/Cadernos/`, `Questoes/Provas/`, `Questoes/Pontos/`, `Questoes/Discursivas/`, baralhos de flashcards em `Detalhes/Anki/`, `MATERIAL/`, `inbox/` e `wiki/`.
+- **Conteúdo:** `MATERIAS/`, `RFB/`, `Questoes/Cadernos/`, `Questoes/Provas/`, `Questoes/Pontos/`, `Questoes/Discursivas/`, baralhos de flashcards em `Detalhes/Anki/`, `MATERIAL/`, `inbox/` e `wiki/`.
 - **Automação e Skills:** todos os scripts em `PY/` e todas as skills atualizadas em `.agents/skills/` (com link `.claude/skills -> ../.agents/skills`).
 - **Interface:** layout atual (`.obsidian/workspace.json`), todos os CSS snippets (`.obsidian/snippets/`), temas e configurações de plugins (`.obsidian/plugins/`, `.claudian/claudian-settings.json`).
 - **Zerados para o novo usuário:** `Questoes/Diario/`, `Questoes/Aula/`, `Erradas/ERRO *.md`, `Erradas/Banco/`, `Claude/`, `Agenda.md`, `Questoes/Capturas.md`, `Questoes/Duvidas.md`, `Detalhes/Anki/estado-flashcards.json`, `Detalhes/Painel/Histórico do progresso.md`, `Painel/Histórico de metas.md`, `Questoes/Discursivas/Pontos fracos.md`, `SEFAZ RS/Meta Guruja.md`, `feitos_questflow` em `Painel/Lacunas.md` e os painéis gerados (`Fechamento da semana`, `Fila de revisão por tópico`, `Agenda de releitura`).
