@@ -63,9 +63,12 @@ python3 "$HOME/Documents/nexus/PY/leitura-dia.py" --sem-completar
 
 ## Incidência FGV e data da prova (desde 18/12/2026)
 
-- A prioridade de cada tópico (*Ler*, *Fazer questões*, *Revisar*) é multiplicada pela incidência da FGV no heading: ×1 sem cobrança, ×1,5 com 1, ×2 com 3, ×2,5 com 7, até ×3. Contam as provas resolvidas da FGV (a da RFB vale 3, as outras fiscais 2), os pontos FGV do banco e as questões dos cadernos do Estratégia RFB (1 cada). O motivo aparece no item ("FGV cobrou N×").
+- A prioridade de cada tópico (*Ler*, *Fazer questões*, *Revisar*) é multiplicada pela incidência da FGV no heading, com regra por peso do edital (`NOTAS_PESO_2` do `PY/plano-dia.py`):
+  - **peso 2** (Contabilidade Geral e Avançada, Auditoria, Direito Tributário e Reforma, Previdenciário, LTF, Comércio Internacional, Aduaneira): o edital inteiro entra; sem cobrança ×1, com 1 ×1,5, com 3 ×2, com 7 ×2,5, até ×3. No *Completar o slot*, 2 headings nunca treinados por slot.
+  - **peso 1** (as básicas): foco no que a FGV cobrou; sem cobrança ×0,5 (salvo erro recente), com 1 ×1,75, com 3 ×2,5, até ×4. No *Completar o slot*, só entram headings nunca treinados que a FGV já cobrou. Contam as provas resolvidas da FGV (a da RFB vale 3, as outras fiscais 2), os pontos FGV do banco e as questões dos cadernos do Estratégia RFB (1 cada). O motivo aparece no item ("FGV cobrou N×").
 - Prova em **21/03/2027**: o cabeçalho mostra quantos dias faltam. Fases: núcleo até 25/12/2026, amplitude até 12/02/2027, consolidação de 13/02 a 12/03 (sem *Ler*: só o que o erro apontar) e reta final de 13/03 até a prova.
-- O S6 (60 min, só RFB) é de questões de uma específica de peso 2.
+- O S6 (60 min, só RFB) é de questões de uma específica de peso 2; na quinta é a **discursiva curta**, com a matéria oposta à do sábado (semana ímpar: sábado DT, quinta LA; par: o contrário).
+- Discursiva por fase, nos níveis da `/redacao`: iniciante (1 quesito, 5–7 linhas) até 25/12; intermediário (2–3 quesitos, 10–15 linhas) até 31/01; avançado (caso inteiro) até 12/02; avançado cronometrado (25–30 linhas) até a prova. O slot mostra a matéria e o nível do dia.
 
 ## Completar o slot (desde 14/11/2026)
 

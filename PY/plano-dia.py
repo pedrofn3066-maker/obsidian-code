@@ -120,7 +120,7 @@ FUNCAO_SLOT = {
     "S3": "aprofundamento + questões",
     "S4": "matéria secundária",
     "S5": "rodízio",
-    "S6": "questões da específica (RFB)",
+    "S6": "específica de peso 2 (questões; quinta: discursiva curta)",
 }
 # Ordem das seções e quantos itens cada uma mostra, pela função do slot.
 ENFASE = {
@@ -166,6 +166,17 @@ TAREFAS_ESPECIAIS = {
         ("fechar", "Diagnóstico de erro", 15,
          "Agrupe os erros da semana por erro_tipo: o que mais se repete manda no plano.",
          [("Diagnóstico", "Detalhes/Painel/Diagnóstico de erro")]),
+    ],
+    # Discursiva curta do S6 de quinta (desde 18/12/2026): a matéria oposta à do sábado na mesma semana.
+    ("discursiva", "S6"): [
+        ("escrever", "Discursiva curta no nível da fase (a matéria que não é a do sábado)", 35,
+         "No chat: /redacao no nível indicado acima, com tema de RFB-03 (DT) ou RFB-07 (LA). Um quesito por "
+         "parágrafo, com o dispositivo legal; sem rascunho.",
+         [("DT", "Questoes/Discursivas/RFB-03 Direito Tributário (12 temas)"),
+          ("LA", "Questoes/Discursivas/RFB-07 Legislação Aduaneira (12 temas)")]),
+        ("escrever", "Corrigir pelo espelho e levar o erro para a nota", 25,
+         "Cada quesito respondido? Base legal certa? O que faltou vira ponto fraco e o heading é conferido.",
+         [("Pontos fracos", "Questoes/Discursivas/Pontos fracos")]),
     ],
     # RFB (desde 18/12/2026): a discursiva vale 60 pontos, uma questão de Direito Tributário e uma de
     # Legislação Aduaneira (30 cada). Semana ímpar do ciclo: DT (RFB-03); semana par: LA (RFB-07).
@@ -1568,16 +1579,31 @@ def incidencia_banca(banca=None):
     return _INCID
 
 
-def fator_incidencia(u):
-    """(multiplicador, razão) pela incidência da banca-alvo no heading do tópico (desde 18/12/2026): o que a FGV
-    mais cobrou sobe no slot. 0 → ×1; 1 → ×1,5; 3 → ×2; 7 → ×2,5; 15 ou mais → ×3."""
-    if not u.heading:
-        return 1.0, None
-    n = incidencia_banca().get((u.heading[0].stem, chave_heading(u.heading[3])), 0)
+# Notas do Módulo II do edital da RFB de 2026 (peso 2): edital inteiro, com mais fundo no que a FGV cobrou.
+# As demais (peso 1) ficam no que a FGV já cobrou (decisão do Pedro, 18/12/2026).
+NOTAS_PESO_2 = {"P1 - Contabilidade Geral", "P2 - Contabilidade Avançada e de Custos", "P1 - Auditoria",
+                "P2 - Direito Tributário", "P2 - Reforma Tributária", "P2 - Direito Previdenciário",
+                "P2 - Legislação Tributária Federal", "P2 - Comércio Internacional", "P2 - Legislação Aduaneira"}
+
+
+def peso_dois(stem):
+    return nfc(stem) in {nfc(s) for s in NOTAS_PESO_2}
+
+
+def fator_incidencia(u, hoje=None):
+    """(multiplicador, razão) pela incidência da banca-alvo no heading do tópico (desde 18/12/2026).
+    Peso 2: 0 → ×1 (o edital inteiro entra); 1 → ×1,5; 3 → ×2; 7 → ×2,5; 15+ → ×3.
+    Peso 1: 0 → ×0,5 (fica atrás, salvo erro recente); 1 → ×1,75; 3 → ×2,5; 7 → ×3,25; 15+ → ×4."""
+    n = incidencia_banca().get((u.heading[0].stem, chave_heading(u.heading[3])), 0) if u.heading else 0
+    if peso_dois(u.nota.stem):
+        if not n:
+            return 1.0, None
+        return min(3.0, 1 + 0.5 * math.log2(1 + n)), f"{BANCA_ALVO} cobrou {n}× (prova da RFB pesa 3)"
     if not n:
-        return 1.0, None
-    f = min(3.0, 1 + 0.5 * math.log2(1 + n))
-    return f, f"{BANCA_ALVO} cobrou {n}× (prova da RFB pesa 3)"
+        if hoje is not None and u.erro_recente(hoje):
+            return 1.0, None
+        return 0.5, f"{BANCA_ALVO} não cobrou (peso 1: fica atrás do que foi cobrado)"
+    return min(4.0, 1 + 0.75 * math.log2(1 + n)), f"{BANCA_ALVO} cobrou {n}× (prova da RFB pesa 3; peso 1: só o cobrado)"
 
 
 def completar(pares, secoes, sobra, hoje, cota_nunca=1):
@@ -1627,6 +1653,8 @@ def completar(pares, secoes, sobra, hoje, cota_nunca=1):
             # nunca treinado: primeiro o que a BANCA_ALVO mais cobrou (provas + pontos dos cadernos dela),
             # depois a ordem da nota
             fcc = incid.get((stem, kh), 0)
+            if not fcc and not peso_dois(stem):
+                continue  # peso 1 (desde 18/12/2026): heading nunca treinado só entra se a banca já cobrou
             linhas.append({"nota": n, "heading": (i, nv, txt), "tipo": "nunca", "n": proprio, "ilusao": 0,
                            "fcc": fcc, "exemplos": [], "min": MIN_NUNCA, "feito": False, "ordem": (1, -fcc, i)})
     linhas.sort(key=lambda l: l["ordem"])
@@ -1738,6 +1766,22 @@ def resolver(rotulo, semana):
         escolha = opcoes[(max(semana, 1) - 1) % len(opcoes)]
         return escolha, f"semana {semana} do ciclo → {', '.join(s for s, _ in escolha)}"
     return None, None
+
+
+# Progressão da discursiva da RFB (desde 18/12/2026), nos níveis da /redacao: começa por casos menores.
+NIVEIS_DISCURSIVA = [
+    (date(2026, 12, 25), "iniciante", "1 quesito, 5–7 linhas"),
+    (date(2027, 1, 31), "intermediário", "2–3 quesitos num mini caso, 10–15 linhas"),
+    (date(2027, 2, 12), "avançado", "o caso inteiro, sem cronômetro"),
+    (date(2027, 3, 21), "avançado cronometrado", "o caso inteiro em 25–30 linhas, no tempo de prova"),
+]
+
+
+def nivel_discursiva(hoje):
+    for ate, nivel, desc in NIVEIS_DISCURSIVA:
+        if hoje <= ate:
+            return nivel, desc
+    return NIVEIS_DISCURSIVA[-1][1], NIVEIS_DISCURSIVA[-1][2]
 
 
 def especial(rotulo):
@@ -2372,6 +2416,13 @@ def plano(hoje, refazer=False):
                              if s["erros"] else "Nenhum erro registrado nos cadernos dos últimos 7 dias.")
         elif tipo == "fechamento":
             s["especial"] = "Ritual de domingo: Fechamento da semana (Ganho potencial + Fila de reforço + edital) → Diagnóstico de erro."
+        elif tipo == "discursiva" and foco(hoje) == "rfb":
+            nivel, desc = nivel_discursiva(hoje)
+            impar = max(semana, 1) % 2 == 1
+            materia = ("Direito Tributário (RFB-03)" if impar == (slot != "S6")
+                       else "Legislação Aduaneira (RFB-07)")
+            s["especial"] = (f"Discursiva de hoje: {materia} · nível {nivel} ({desc}). "
+                             f"No chat: /redacao, nível {nivel.split()[0]}.")
         elif tipo:
             s["especial"] = "Sem recomendação por subtópico para este slot."
         if tipo:
@@ -2433,7 +2484,7 @@ def plano(hoje, refazer=False):
                     if not r and fase_rf and boost_fase(u, fase_rf) > 1 and u.conteudo >= MIN_CONTEUDO:
                         r = ("revisar", u.peso * 0.4, [f"roteiro da reta final (dia {fase_rf[0]}): {fase_rf[1]}"])
                     if r:
-                        fi, razao_fi = fator_incidencia(u)
+                        fi, razao_fi = fator_incidencia(u, hoje)
                         razoes = r[2] + [razao_fi] if razao_fi else r[2]
                         por_acao[r[0]].append((r[1] * fator_nota(fech, u.nota) * boost_fase(u, fase_rf) * fi,
                                                u, razoes))
@@ -2491,7 +2542,8 @@ def plano(hoje, refazer=False):
                 s["usado"], s["orcamento"] = alocar(minutos - meta_min - cad_min, s["secoes"])
                 s["base"] = s["usado"]
                 s["completar"], s["completar_resto"], extra_min = completar(
-                    pares, s["secoes"], s["orcamento"] - s["usado"], hoje, cota_nunca=2 if slot == "S2" else 1)
+                    pares, s["secoes"], s["orcamento"] - s["usado"], hoje,
+                    cota_nunca=2 if slot == "S2" or any(peso_dois(st) for st, _ in pares) else 1)
                 for l in s["completar"]:
                     l["ini"], l["fim"] = l["ini"] + s["base"], l["fim"] + s["base"]
                 s["usado"] += extra_min
