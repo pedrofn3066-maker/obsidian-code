@@ -2634,6 +2634,13 @@ cssclasses:
   - **Modalidades:** **OEA-Segurança** (segurança da cadeia de suprimentos) e **OEA-Conformidade** (obrigações tributárias e aduaneiras), esta com três níveis (Essencial, Qualificado e Referência).
   - **Benefícios do OEA-S**, por exemplo: menos seleção da exportação para conferência; trânsito aduaneiro **sem garantia** para o transportador OEA; fruição dos ARM (acordos de reconhecimento mútuo entre aduanas).
   - **Certificação:** <mark>em caráter precário</mark> (revogável a qualquer tempo), por prazo **indeterminado**, por Ato Declaratório Executivo do AFRFB.
+- **OEA na LC 225/2026 (arts. 33 a 39, vigentes desde a publicação; Planalto):** o programa passou a ter base em **lei complementar**; a IN RFB 2.318/2026 detalha critérios e modalidades (art. 37, I).
+  - **Critérios** (art. 33, parágrafo único): histórico de cumprimento da legislação aduaneira, gestão de registros, solvência financeira e regularidade fiscal, segurança da cadeia de suprimentos e gestão de riscos de conformidade. <mark style="background:rgba(255,0,0,0.25)">Devedor contumaz não pode aderir</mark> (inciso VI) e, se virar contumaz, <mark>deve ser excluído</mark> (art. 36, § 9º).
+  - **Adesão** (art. 34): voluntária, por autorização, <mark>em caráter precário e por prazo indeterminado</mark>, o mesmo que o PDF já dizia.
+  - **Medidas de facilitação previstas em lei** (art. 37, § 1º): menor índice de verificação no despacho; liberação mais célere; <mark>pagamento diferido</mark> dos tributos da importação.
+  - **Pagamento diferido** (art. 38): II, IPI-importação, PIS/Pasep-Importação, Cofins-Importação, Cide-Combustíveis e Taxa Siscomex, pagos <mark>até o 20º dia do mês subsequente ao do registro da declaração de importação</mark> (ou no dia útil imediatamente posterior) (§ 2º). A RFB **pode estender** ao AFRMM, à taxa do AFRMM e aos direitos *antidumping*, medidas compensatórias e salvaguardas (§ 1º). Sem pagamento no prazo, fica vedado o diferimento para todas as declarações até a regularização (§ 3º).
+  - **Monitoramento e exclusão** (arts. 35 e 36): ações corretivas com prazo máximo de <mark>60 dias</mark>; não atendidas, abre-se processo de exclusão, e <mark>desde a ciência</mark> a empresa não usa mais as facilidades (§ 3º). Ciência presumida em 15 dias da entrega da comunicação eletrônica; impugnação em <mark>30 dias</mark> (sem ela, revelia e exclusão); recurso da decisão de 1ª instância em <mark>20 dias, sem efeito suspensivo</mark>; regularizando-se antes da ciência da decisão do recurso, o processo é arquivado por perda de objeto. A exclusão pode ser de ofício ou a pedido (§ 10).
+  - **Estímulo à conformidade** (art. 39): pedidos de esclarecimento e comunicação de indícios para **autorregularização**, que <mark>não inicia procedimento fiscal nem tira a espontaneidade</mark>; vedada se houver intuito doloso.
 
 > [!quote]- Texto literal: RA, arts. 578, 579 e 579-A (Planalto)
 > Art. 578. A Secretaria da Receita Federal do Brasil poderá estabelecer procedimentos para simplificação do despacho de importação (Decreto-Lei nº 37, de 1966, art. 52, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
@@ -2672,9 +2679,18 @@ cssclasses:
 > **Na prova:** "o despacho de importação sempre se processa com DI ou DUIMP" = **errado** (p. 8). "A certificação OEA tem prazo de validade determinado" = **errado** (é indeterminado e precária).
 > **O erro clássico:** dar a entrega antes do despacho a quem está inadimplente, ou achar que o OEA é obrigatório para operar no comércio exterior.
 
+> [!tip]- Lupa: o OEA depois da LC 225/2026
+> **A ideia:** nada do que o PDF ensinava caiu (voluntário, precário, prazo indeterminado); a LC 225 subiu o programa para lei complementar e acrescentou a vedação do devedor contumaz e o pagamento diferido.
+>
+> **O passo a passo:** (1) quem é devedor contumaz não entra, e quem vira contumaz sai; (2) o diferimento vai até o **20º dia do mês seguinte ao registro da DI**; (3) na exclusão, as facilidades acabam **já na ciência** da abertura do processo; (4) impugnação 30 dias, recurso 20 dias, sem efeito suspensivo.
+>
+> **O erro clássico:** dar efeito suspensivo ao recurso contra a exclusão; contar o diferimento a partir do desembaraço; dizer que o AFRMM e o *antidumping* são diferidos por lei (a lei só **autoriza** a RFB a estender).
+
 > [!info]- Ponte
 > - [[#II: regimes de tributação simplificada, especial e unificada]]: os regimes de tributação de remessa e bagagem que andam com a DSI e a NTS.
 > - [[#Trânsito aduaneiro: despacho, garantia, responsabilidade e conclusão (RA, arts. 325 a 345)]]: a dispensa de garantia do transportador OEA.
+> - [[P2 - Direito Tributário#Código de Defesa do Contribuinte: programas Confia, Sintonia e OEA (LC 225/2026, arts. 18 a 39)]]: o texto literal dos arts. 33, 36 e 38 e o confronto Confia × Sintonia × OEA.
+> - [[#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]]: o art. 814-A do RA, base regulamentar do Programa OEA.
 
 ### Lançamento dos tributos na importação (RA, arts. 744 e 745)
 - [ ] status [dom:: 0] [peso:: 2]
