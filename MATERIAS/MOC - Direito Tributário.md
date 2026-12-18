@@ -27,7 +27,6 @@ Fonte: [[MATERIAL/DIREITO TRIBUTÁRIO/Codigo_Tributario_Nacional_-_Lei_5172-1966
   - [[P2 - Direito Tributário#Da Fiscalização e das Penalidades (Res. CGSN 140, arts. 85 a 99)|Fiscalização e penalidades]] — AINF, presunções, multas de 75% a 225%
   - [[P2 - Direito Tributário#Do MEI (Res. CGSN 140, arts. 100 a 120)|MEI]] — limites, Simei, empregado, DASN, desenquadramento
   - [[P2 - Direito Tributário#Do Processo (Res. CGSN 140, arts. 121 a 141-G)|Processo]] — DTE-SN, consulta, restituição, compensação, dívida ativa, transação
-- [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)|Simples Nacional na ótica estadual]] — ângulo específico da LTE (cabeçalho ainda sem conteúdo desenvolvido)
 - [[ERRO DIREITO TRIBUTÁRIO|Caderno de erros]] — vedações do art. 17 (banca FCC) e regime simplificado de exportação, art. 49-A (banca FGV)
 
 ## Outros ramos (VINTEUM, % de cobrança)

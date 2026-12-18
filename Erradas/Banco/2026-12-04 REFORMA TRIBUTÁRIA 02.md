@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P2"
 situacao: acertou depois
 volta_em: 2026-12-07
-erros_heading: 5
+erros_heading: 3
 ---
 # móvel com doador e donatário no exterior vai ao Estado onde o bem está
 

@@ -236,7 +236,7 @@
 > > **(A)** M = C·(1 + i·n) ⇒ C = 11.842 ÷ (1 + 0,01×24) = 11.842 ÷ 1,24 = <mark style="background:#fff88f">R$ 9.550,00</mark>.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] — marcado (callout `Prova anterior`)
+> > - Juros Simples e Compostos; — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - Matemática Financeira.md:58` (juros simples) · resolução própria (conta conferida em Python)
 
 ### Q12
@@ -256,8 +256,8 @@
 > > **(D)** Pagar tudo no mês 4: a dívida de R$ 5.000 (vencimento no mês 3) tem 1 mês de atraso: 5.000×(1 + 0,02×1) = 5.100; a de R$ 12.000 (vencimento no mês 6) é antecipada 2 meses: desconto racional 12.000 ÷ (1 + 0,02×2) = 11.538,46. Total ≈ <mark style="background:#fff88f">R$ 16.638</mark>, na faixa **(D)**. Com desconto comercial seria 5.100 + 11.520 = 16.620, também em **(D)**.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Descontos Simples e Compostos (racional e comercial);]] — marcado (callout `Prova anterior`)
-> > [[P2 - Matemática Financeira#- Equivalência de Capitais;]] — vizinho · heading vazio; a questão é uma equivalência de capitais
+> > - Descontos Simples e Compostos (racional e comercial); — marcado (callout `Prova anterior`)
+> > - Equivalência de Capitais; — vizinho · heading vazio; a questão é uma equivalência de capitais
 > > **Fonte:** cofre `MATERIAS/P2 - Matemática Financeira.md:185` (descontos) · resolução própria (conta conferida em Python)
 
 ### Q13
@@ -515,7 +515,7 @@
 > > **(C)** O orçamento participativo busca ampliar a incorporação das preferências sociais na alocação de recursos públicos, e é por isso que a literatura o liga à produção de valor público. **(A)** não pressupõe consenso Executivo-Legislativo. **(B)** não elimina conflitos distributivos. **(D)** não substitui o planejamento estratégico. **(E)** não elimina restrições orçamentárias.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#Técnicas/Espécies Orçamentárias (Orçamento Programa, Tradicional, Participativo, Base Zero, etc)]] — marcado (callout `Prova anterior`)
+> > Técnicas/Espécies Orçamentárias (Orçamento Programa, Tradicional, Participativo, Base Zero, etc) — marcado (callout `Prova anterior`)
 > > [[P1 - Administração e Governança Pública#- Processos participativos de gestão pública: conselhos de gestão, orçamento participativo, parceria entre governo e sociedade;]] — vizinho · heading vazio
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:162` (população participa diretamente das decisões de alocação) · resolução própria
 
@@ -1057,8 +1057,8 @@
 > > A banca cruza os prazos da LINDB: 45 dias no país (art. 1º) × 3 meses no exterior (§1º); e a correção durante a vacatio reinicia o prazo (§3º), mas depois de vigente vira lei nova (§4º).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#1.2. EFICÁCIA DA LEI]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Civil#1. LINDB - LEI DE INTRODUÇÃO ÀS NORMAS DO DIREITO BRASILEIRO]] — vizinho · vacatio e correção em `DCiv:63-75` (B, C e A)
+> > 1.2. EFICÁCIA DA LEI — marcado (callout `Prova anterior`)
+> > 1. LINDB - LEI DE INTRODUÇÃO ÀS NORMAS DO DIREITO BRASILEIRO — vizinho · vacatio e correção em `DCiv:63-75` (B, C e A)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:73-75` (3 meses no exterior, correção, lei nova) e `:88` (art. 2º, §1º) · internet (LINDB, art. 2º, §3º)
 
 ### Q50
@@ -1082,7 +1082,7 @@
 > > **(E)** Isabelle (não pode exprimir sua vontade, ainda que por causa permanente) e Aline (viciada em tóxico) são **relativamente incapazes** (art. 4º, II e III, na redação da Lei 13.146/2015). Maria, de 17 anos, casou: o casamento **emancipa** (art. 5º, parágrafo único, II) e cessa a incapacidade.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#- Pessoas naturais;]] — lacuna: heading vazio; faltam arts. 3º a 5º do Código Civil
+> > - Pessoas naturais; — lacuna: heading vazio; faltam arts. 3º a 5º do Código Civil
 > > **Fonte:** resolução própria (Código Civil, arts. 3º a 5º; não conferido no Planalto)
 
 ### Q51
@@ -1106,7 +1106,7 @@
 > > **(E)** Os três itens estão corretos: I) é lícito estipular contratos atípicos, observadas as normas gerais do Código (art. 425). II) não pode ser objeto de contrato a herança de pessoa viva (art. 426). III) nos contratos de adesão, são nulas as cláusulas que estipulem a renúncia antecipada do aderente a direito resultante da natureza do negócio (art. 424).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#- Contratos em geral;]] — lacuna: heading vazio; faltam arts. 424 a 426
+> > - Contratos em geral; — lacuna: heading vazio; faltam arts. 424 a 426
 > > **Fonte:** resolução própria (Código Civil, arts. 424 a 426; não conferido no Planalto)
 
 ### Q52
@@ -1189,8 +1189,8 @@
 > > **(B)** A LDO compreende as metas e prioridades da administração, estabelece as diretrizes de política fiscal e respectivas metas (em consonância com a trajetória sustentável da dívida), dispõe sobre alterações na legislação tributária e sobre o equilíbrio entre receitas e despesas e os critérios e a forma de limitação de empenho (CF, art. 165, §2º, e LRF, art. 4º). **(A)** o PPA **inclui** os programas de duração continuada. **(C)** a LOA fiscal inclui as fundações instituídas e mantidas pelo Poder Público. **(D)** a LDO é compatível com o PPA; a LOA é que deve ser compatível com PPA **e** LDO. **(E)** o PPA é enviado até 4 meses **antes do encerramento** do primeiro exercício.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#LDO - Lei de Diretrizes Orçamentárias (CF/1988 e Lei nº 4.320/1964)]] — vizinho · a LDO da nota só tem o Anexo de Riscos; PPA e LDO da questão não estão
-> > [[P1 - Direito Financeiro#PPA - Plano Plurianual (CF/1988 e Lei nº 4.320/1964)]] — vizinho · programas de duração continuada em `DF:318-319` (A)
+> > LDO - Lei de Diretrizes Orçamentárias (CF/1988 e Lei nº 4.320/1964) — vizinho · a LDO da nota só tem o Anexo de Riscos; PPA e LDO da questão não estão
+> > PPA - Plano Plurianual (CF/1988 e Lei nº 4.320/1964) — vizinho · programas de duração continuada em `DF:318-319` (A)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:312-345` (PPA e LDO, parcial) · resolução própria (CF 165, §§1º, 2º, 5º; ADCT 35, §2º, I)
 
 ### Q56
@@ -1213,8 +1213,8 @@
 > > Na exclusividade, a ressalva (créditos suplementares e operações de crédito, ainda que por ARO) está **fora** da proibição; D diz "incluindo-se", que é o oposto.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#- Princípios Orçamentários]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]] — vizinho · art. 167, IV, em `DF:421`
+> > - Princípios Orçamentários — marcado (callout `Prova anterior`)
+> > - Vedações orçamentárias na CF 88 — vizinho · art. 167, IV, em `DF:421`
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:209-211` (exclusividade e não vinculação) e `:421` (art. 167, IV)
 
 ### Q57
@@ -1234,7 +1234,7 @@
 > > **(E)** O Presidente da República, com competência privativa, envia ao Congresso o PLDO até 15 de abril e o PLOA até 31 de agosto (ADCT, art. 35, §2º); a Comissão Mista de Senadores e Deputados aprecia primeiro (CF, art. 166, §1º); o plenário vota por maioria simples; o texto volta ao Presidente para sanção ou veto, parcial ou integral. **(A)** erra datas e diz que só volta à sanção em um caso. **(B)** inverte PLOA e PLDO e põe o projeto na Câmara. **(C)** e **(D)** atribuem o envio a Mesas e ao Ministério ou ao Senado, o que não existe.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#- Ciclo orçamentário]] — marcado (callout `Prova anterior`)
+> > - Ciclo orçamentário — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:394` (Comissão Mista, art. 166, §1º) · internet (ADCT, art. 35, §2º: prazos 15/04 e 31/08; não conferido no texto)
 
 ### Q58
@@ -1257,8 +1257,8 @@
 > > A letra A repete o art. 166, §3º, II, trocando "excluídas as que incidam sobre pessoal, dívida e transferências" por "de qualquer natureza".
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#- Emendas]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Financeiro#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)]] — vizinho · art. 166, §3º, em `DF:357-360` (A)
+> > - Emendas — marcado (callout `Prova anterior`)
+> > LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964) — vizinho · art. 166, §3º, em `DF:357-360` (A)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:357-360` e `:377-386` · resolução própria (CF, art. 166, §§9º a 13, e art. 166-A; percentuais de B e C não conferidos no texto)
 
 ### Q59
@@ -1278,8 +1278,8 @@
 > > **(B)** A LDO conterá o Anexo de Riscos Fiscais, em que se avaliam os passivos contingentes e outros riscos capazes de afetar as contas públicas, informando as providências caso se concretizem (LRF, art. 4º, §3º). **(A)** as metas do Anexo de Metas Fiscais são **anuais**, não bimestrais. **(D)** a limitação de empenho é verificada ao final de cada **bimestre** (art. 9º), não de quadrimestre. **(E)** o demonstrativo é da compensação da renúncia e da margem de expansão das despesas obrigatórias de caráter **continuado**. **(C)** o gabarito a trata como falsa; o dispositivo não está no cofre.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#LDO - Lei de Diretrizes Orçamentárias (CF/1988 e Lei nº 4.320/1964)]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] — vizinho · metas anuais em `DF:963-964` e art. 9º em `DF:1001`
+> > LDO - Lei de Diretrizes Orçamentárias (CF/1988 e Lei nº 4.320/1964) — marcado (callout `Prova anterior`)
+> > Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa) — vizinho · metas anuais em `DF:963-964` e art. 9º em `DF:1001`
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:340-342` (Anexo de Riscos Fiscais), `:963-967` (Anexo de Metas) e `:1001` (art. 9º, bimestre)
 
 ### Q60
@@ -1299,8 +1299,8 @@
 > > **(C)** A concessão de benefício tributário com renúncia de receita exige estimativa do impacto orçamentário-financeiro no exercício de início da vigência e nos dois seguintes e, se for compensada, só entra em vigor quando implementadas as medidas de compensação (LRF, art. 14). **(A)** a vedação de transferência voluntária é para o ente que não institua, preveja e arrecade os **impostos** de sua competência. **(B)** o art. 26 **não** se aplica às instituições financeiras e ao Banco Central no exercício de suas atribuições precípuas. **(D)** a despesa obrigatória de caráter continuado também deriva de **medida provisória**. **(E)** a despesa com pessoal estadual é de 60% da RCL, e inativos e pensionistas são computados.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — vizinho · arts. 25 a 28 em `DF:1181-1186` (A, B)
+> > Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa) — marcado (callout `Prova anterior`)
+> > Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência) — vizinho · arts. 25 a 28 em `DF:1181-1186` (A, B)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:1034-1036` (art. 14), `:1186` (art. 26) e `:468` (limite de pessoal) · resolução própria (LRF, arts. 11, 17 e 20: conferir no texto)
 
 ### Q61
@@ -1323,9 +1323,9 @@
 > > Cada letra errada mexe em um artigo diferente da Lei 4.320 (36, 37, 71, 73); só a E é do art. 92.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#Dívida fundada e dívida flutuante (Lei 4.320)]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Financeiro#- Fundos na Lei 4.320/54]] — vizinho · C e D em `DF:286-293`
-> > [[P1 - Direito Financeiro#- Despesa de exercícios anteriores]] — vizinho · B em `DF:804`
+> > Dívida fundada e dívida flutuante (Lei 4.320) — marcado (callout `Prova anterior`)
+> > - Fundos na Lei 4.320/54 — vizinho · C e D em `DF:286-293`
+> > - Despesa de exercícios anteriores — vizinho · B em `DF:804`
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:852` (art. 92), `:286-293` (arts. 71 e 73) e `:804` (despesas de exercícios encerrados)
 
 ### Q62
@@ -1509,7 +1509,7 @@
 > > **(D)** I) a LOA que reestrutura a carreira e cria cargos viola a **exclusividade** (CF, art. 165, §8º: a LOA não contém matéria estranha à previsão da receita e à fixação da despesa). II) consignar a receita pelo valor líquido (abatidas restituições e transferências) viola o **orçamento bruto** (Lei 4.320, art. 6º: receitas e despesas pelos totais, sem deduções).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#- Princípios Orçamentários]] — marcado (callout `Prova anterior`)
+> > - Princípios Orçamentários — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:209` (exclusividade) · internet (Lei 4.320, art. 6º, orçamento bruto; a nota de DF não traz esse princípio)
 
 ### Q69
@@ -1537,7 +1537,7 @@
 > > Banco de fomento parece "provedor de recursos", mas a norma só põe como usuários primários os provedores que **não têm prerrogativa de exigir** informação específica da entidade.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - CASP#RCPG — Relatório Contábil de Propósito Geral]] — marcado (callout `Prova anterior`)
+> > RCPG — Relatório Contábil de Propósito Geral — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:88` (usuários primários; sem o critério da prerrogativa de exigir relatórios) · internet (NBC TSP Estrutura Conceitual: RCPG atendem sobretudo quem não detém a prerrogativa de exigir informação específica)
 
 ### Q70
@@ -1567,8 +1567,8 @@
 > > Ativo contingente "provável" soa como ativo, mas o reconhecimento só vem quando a entrada é praticamente certa.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - CASP#Passivo contingente × Ativo contingente]] — marcado (callout `Prova anterior`)
-> > [[P2 - CASP#Provisão]] — vizinho · condições da provisão em `CASP:634`
+> > Passivo contingente × Ativo contingente — marcado (callout `Prova anterior`)
+> > Provisão — vizinho · condições da provisão em `CASP:634`
 > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:634-653` (provisão, passivo e ativo contingente) · resolução própria (conta conferida em Python)
 
 ### Q71

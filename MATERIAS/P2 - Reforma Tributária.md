@@ -121,7 +121,7 @@ LC institui o IBS (<mark class="prova" style="background:rgba(0,170,170,0.28)">c
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q113 (gab. B · preliminar)
 > **Trecho usado:** "LC institui o IBS (competência compartilhada entre Estados, DF e Municípios) e a CBS"
 > **Como cobrou:** troca de termo — pede a norma que não consta do art. 156-A; a "(B)" diz "O IBS terá competência compartilhada exclusivamente entre o Distrito Federal e os Municípios", sem os Estados. A, C, D e E repetem o §1º (incidência, radiodifusão, legislação única, exportações).
-> **Lastro:** PDF p. 13 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q113]]
+> **Lastro:** PDF p. 13 · Q113
 
 O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralidade</mark> (§ 1º):
 
@@ -144,18 +144,18 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q114 (gab. C · preliminar)
 > **Trecho usado:** "VII | Cobrado pelo somatório das alíquotas do Estado e do Município de destino"
 > **Como cobrou:** troca de termo — pede a que não corresponde à Reforma: "(C) A tributação pelo IBS e CBS sobre operações com bens e serviços será concentrada na origem em detrimento do destino." A nota (inciso VII) diz destino, com o somatório das alíquotas do Estado e do Município. A, B, D e E são as corretas.
-> **Lastro:** PDF p. 13 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q114]]
+> **Lastro:** PDF p. 13 · Q114
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q118 (gab. A · preliminar)
 > **Trecho usado:** "VIII | Não cumulativo: compensa-se o devido com o cobrado nas operações em que seja adquirente, exceto uso ou consumo pessoal (definido em LC) e hipóteses da Constituição"
 > **Como cobrou:** literalidade — a certa é "(A)": compensa-se o devido "sobre todas as operações nas quais seja adquirente de bem material ou imaterial, inclusive direito, ou de serviço, excetuadas exclusivamente as consideradas de uso ou consumo pessoal especificadas em lei complementar e as hipóteses previstas nesta Constituição". As erradas incluem o uso e consumo no crédito: "incluídos os de uso e consumo em se tratando de pessoa jurídica" (B), "bens de uso e de consumo, inclusive importados" (C), "independentemente de ser pessoa física ou jurídica" (D) e "bens de uso e consumo" (E).
-> **Lastro:** PDF p. 14 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q118]]
+> **Lastro:** PDF p. 14 · Q118
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q56 e Q57 (gab. A e B · preliminar)
 > **Trecho usado:** "IX | Não integra sua própria base nem a do Imposto Seletivo, COFINS, PIS/COFINS-Importação, CBS e PIS"
 > **Q56 — como cobrou:** conceito — V/F: o item IV diz que o IBS "mantém a autonomia municipal para definir as alíquotas aplicáveis aos serviços prestados em seu território"; a nota (inciso VI) diz que a alíquota do ente é a mesma para todas as operações. O item I ("arrecadado e fiscalizado diretamente por cada Município") contraria o art. 156-B. A certa é "(A) F, V, V, F".
 > **Q57 — como cobrou:** literalidade — pede a incorreta: "(B) O IBS não integrará sua própria base de cálculo, mas integrará a base de cálculo de outros tributos, como o Imposto sobre Produtos Industrializados (IPI) e as contribuições sociais". O rol do inciso IX não inclui o IPI.
-> **Lastro:** Q56: PDF p. 29 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q56]] · Q57: PDF p. 30 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q57]]
+> **Lastro:** Q56: PDF p. 29 · Q56 · Q57: PDF p. 30 · Q57
 
 - § 2º: o DF exerce as competências estadual e municipal na fixação de suas alíquotas.
 - § 3º: <mark class="prova" style="background:rgba(0,170,170,0.28)">LC pode definir como sujeito passivo quem concorrer para a realização, a execução ou o pagamento da operação, ainda que residente ou domiciliado no exterior</mark>.
@@ -164,7 +164,7 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q21 (gab. B · preliminar)
 > **Trecho usado:** "§ 3º: LC pode definir como sujeito passivo quem concorrer para a realização, a execução ou o pagamento da operação, ainda que residente ou domiciliado no exterior"
 > **Como cobrou:** troca de termo — o item I diz que a LC "poderá definir como sujeito passivo do imposto apenas a pessoa física ou jurídica que seja sujeito passivo habitual do imposto, excluindo-se os residentes ou domiciliados no exterior"; a certa é "(B) Somente a afirmação I é falsa". II, III e IV repetem o §1º, III, VII, X e XII.
-> **Lastro:** PDF p. 11 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q21]]
+> **Lastro:** PDF p. 11 · Q21
 
 > [!tip]- Lupa de prova: Não cumulatividade: o uso e consumo pessoal é a única exceção
 > **O padrão:** as quatro erradas dizem que o uso e consumo entram no crédito; a certa é a literal do §1º, VIII. (padrão de 1 prova, não confirmado)
@@ -418,7 +418,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q117 (gab. A · preliminar)
 > **Trecho usado:** "Estados, DF e Municípios exercem, de forma integrada e exclusivamente por meio do Comitê Gestor, as competências administrativas do IBS"
 > **Como cobrou:** literalidade — pergunta o que os entes devem fazer "exclusivamente por meio do Comitê Gestor do IBS (CGIBS)"; a certa é a "(A)": regulamento único e uniformização, "arrecadar o imposto, efetuar as compensações, realizar as retenções" e "decidir o contencioso administrativo". As erradas trocam a repartição por "número de habitantes" (B), a compensação de ofício de ISS e ICMS (C, D) e a "fiscalização dos lançamentos por homologação" (E), que não são as competências 1 a 3 do artigo.
-> **Lastro:** PDF p. 14 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q117]]
+> **Lastro:** PDF p. 14 · Q117
 > **Ponte:** [[P2 - Reforma Tributária#Competências administrativas do CGIBS (art. 2º)]] — a LC 227/26, art. 2º, caput, é o texto de lei desta mesma questão.
 
 ⚠️ § 1º O Comitê Gestor é <mark style="background:#fff88f">entidade pública sob regime especial</mark>, com independência técnica, administrativa, orçamentária e financeira.
@@ -438,7 +438,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > **Q56 — como cobrou:** conceito — o item I ("arrecadado e fiscalizado diretamente por cada Município") contraria o art. 156-B, que concentra as competências administrativas do IBS no Comitê Gestor.
 > **Q58 — como cobrou:** literalidade — a certa é "(D) A fiscalização, o lançamento, a cobrança e a representação judicial do IBS serão realizadas pelas administrações tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios, cabendo ao Comitê Gestor a coordenação dessas atividades". As erradas trocam a competência exclusiva do CG (A), o controle externo pelo TCU (B) e a paridade "entre a União, os Estados e os Municípios" (C).
 > **Como cobrou:** literalidade — a certa é «(E) será fiscalizado, lançado e cobrado, no âmbito de suas respectivas competências, pelas Administrações Tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios»; (D) diz «exclusivamente por meio do Comitê Gestor»
-> **Lastro:** Q40: PDF p. 21 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q40]] · Q56: PDF p. 29 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q56]] · Q58: PDF p. 30 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q58]] · PDF p. 9 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q32]]
+> **Lastro:** Q40: PDF p. 21 · Q40 · Q56: PDF p. 29 · Q56 · Q58: PDF p. 30 · Q58 · PDF p. 9 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q32]]
 
 > [!warning]- Gabarito × nota
 > **Gabarito:** Q40, alternativa C (24 = 8 + 16), dá como verdadeiro o item 16 ("perda da autonomia dos municípios para fiscalizar, arrecadar e julgar administrativamente o imposto").
@@ -499,7 +499,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > **Q121 (Guarulhos, 2026) — como cobrou:** rol/lista fechada — a certa é "(D) simplicidade, transparência, cooperação, justiça tributária e defesa do meio ambiente."; as erradas trocam "justiça tributária" por "justiça fiscal" (B, C, E) e inventam "eficiência tributária", "isonomia", "celeridade", "anterioridade anual", "proporcionalidade" e "estrita legalidade".
 > **Q59 (São Vicente, 2026) — como cobrou:** troca de termo — a certa é "(D) O princípio da defesa do meio ambiente, agora expresso no § 3º do Art. 145 da CF/88, legitima a instituição de tributos com função extrafiscal…". A "(B)" troca o §4º ("atenuar efeitos regressivos") por "priorizar a tributação sobre a renda e o patrimônio em detrimento do consumo".
 > **Q2 (Arraial do Cabo, 2025) — como cobrou:** literalidade — "Além de simplicidade, transparência e justiça tributária, são eles:". A certa é "(C) cooperação e defesa do meio ambiente"; as erradas trocam por "capacidade contributiva", "anterioridade nonagesimal", "eficiência tributária" e "legalidade".
-> **Lastro:** Q93: PDF p. 8 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q93]] · Q121: PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q121]] · Q59: PDF p. 31 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q59]] · Q2: PDF p. 3 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q2]]
+> **Lastro:** Q93: PDF p. 8 · Q93 · Q121: PDF p. 15 · Q121 · Q59: PDF p. 31 · Q59 · Q2: PDF p. 3 · Q2
 > **Ponte:** [[ERRO DIREITO TRIBUTÁRIO#27/09]] guarda o seu erro na Q59 (marcou B; certa D).
 
 > [!tip]- Lupa de prova: Art. 145, §§3º e 4º: o princípio e o verbo
@@ -640,7 +640,7 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 > **Trecho usado:** "Art. 153, VIII: compete à União instituir imposto sobre produção, extração, comercialização ou importação (PECI) de bens e serviços prejudiciais à saúde ou ao meio ambiente"
 > **Q20 (SEFAZ-CE, 2026) — como cobrou:** conceito — a certa é "(C) atribuição de competência para se instituir um tributo novo, sobre produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente"; as erradas trocam a natureza do IBS e da CBS (A), o critério de repartição (B), os tributos extintos (D: IPI e IOF seguem) e a origem dos recursos do fundo regional (E)
 > **Q119 (Guarulhos, 2026) — como cobrou:** conceito — pede a finalidade do imposto seletivo; a certa é "(A) desestimular o consumo de bens e serviços prejudiciais à saúde e ao meio ambiente." As erradas trocam o destinatário e a função: "financiar exclusivamente os Municípios" (B), "financiar exclusivamente os Estados" (C), "substituir o imposto de renda sobre o ganho de capital" (D) e "onerar de forma mais robusta as grandes rendas" (E). A nota dá o objeto (bens e serviços prejudiciais) e a competência da União; a finalidade de desestimular o consumo é a leitura extrafiscal desse objeto.
-> **Lastro:** Q20: PDF p. 7 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q20]] · Q119: PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q119]]
+> **Lastro:** Q20: PDF p. 7 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q20]] · Q119: PDF p. 15 · Q119
 
 **§ 6º:**
 
@@ -765,7 +765,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q6 (gab. D · oficial)
 > **Trecho usado:** "IV | 25% (a) do ICMS; (b) do IBS distribuído aos Estados"
 > **Como cobrou:** rol — "pertencem aos Municípios as receitas de arrecadação de": a certa é "(D) 25% do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias" (ICMS). A "(A)" diz 25% do IPVA (é 50%); a "(B)", 50% do imposto seletivo; a "(C)", 35% do IBS.
-> **Lastro:** PDF p. 4 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q6]]
+> **Lastro:** PDF p. 4 · Q6
 > **Ponte:** [[ERRO DIREITO CONSTITUCIONAL]] guarda o seu erro de 25/09 (Saquarema 2023) sobre o mesmo art. 158.
 
 > [!tip]- Lupa de prova: Art. 158: os percentuais trocados entre tributos
@@ -797,7 +797,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q30 (gab. A · oficial)
 > **Trecho usado:** "do produto de IR, IPI e Imposto Seletivo, 50% assim: a) 21,5% ao FPE; b) 22,5% ao FPM"
 > **Como cobrou:** troca de termo — pede a sentença incorreta; é a "(A)": o Imposto Seletivo seria de competência da União e sua arrecadação iria "aos cofres federais, sem qualquer participação dos municípios".
-> **Lastro:** Caderno tipo 3, p. 15 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q30]]
+> **Lastro:** Caderno tipo 3, p. 15 · Q30
 
 > [!tip]- Lupa de prova: Imposto Seletivo: federal, mas repartido
 > **O padrão:** pede a sentença incorreta e esconde o erro numa expressão absoluta: "sem qualquer participação". (padrão de 1 prova, não confirmado)
@@ -1218,7 +1218,7 @@ O IBS e a CBS **não incidem** sobre:
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q24 (gab. B · preliminar)
 > **Trecho usado:** "Transferências de bens entre estabelecimentos do mesmo contribuinte"
 > **Como cobrou:** rol — soma de sentenças sobre o art. 6º: I (serviços de PF por relação de emprego ou como administradores) e IV (transferência entre estabelecimentos; fusão, cisão e incorporação) são verdadeiras; a II erra ao dizer que a doação sem contraprestação não incide "mesmo que" os bens tenham dado crédito ao doador; a III erra em "sempre isentos". A certa é "(B) As afirmações I e IV são verdadeiras e a afirmação III é falsa".
-> **Lastro:** PDF p. 12 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q24]]
+> **Lastro:** PDF p. 12 · Q24
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q36 (gab. C · preliminar)
 > **Trecho usado:** "Fornecimento de serviços por pessoas físicas em decorrência de relação de emprego ou de sua atuação como administradores"
@@ -1275,7 +1275,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q47 (gab. A · preliminar)
 > **Trecho usado:** "§5º: a incidência não altera a base de cálculo do ITCD nem do ITBI. §6º: a aquisição e o fornecimento, por PF contribuinte, de bens e serviços não relacionados à sua atividade econômica seguem as regras aplicáveis aos não contribuintes"
 > **Como cobrou:** literalidade — V/F: "IV. A incidência do IBS e da CBS… altera a base de cálculo do ITCD e do ITBI" é falso (§5º). O item II, sobre "qualquer operação com bem ou com serviço realizada pelo contribuinte… mas não sobre a aquisição e o fornecimento… por pessoa física contribuinte que não estejam relacionados à sua atividade econômica", reproduz os §§4º e 6º e o gabarito o dá como falso. Ver o aviso abaixo.
-> **Lastro:** PDF p. 25 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q47]]
+> **Lastro:** PDF p. 25 · Q47
 
 > [!warning]- Gabarito × nota
 > **Gabarito:** Q47, alternativa A (V, F, V, F), dá o item II como falso.
@@ -1285,7 +1285,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q11 (gab. C · oficial)
 > **Trecho usado:** "Operação onerosa (§2º): qualquer fornecimento com contraprestação, inclusive compra e venda, troca ou permuta, dação em pagamento e demais alienações; locação"
 > **Como cobrou:** conceito — pede a incorreta: "(C) o IBS e a CBS não incidem, em hipótese alguma, sobre a locação de bens". As demais (neutralidade; operações onerosas; "qualquer operação… incluindo aquelas realizadas com ativo não circulante ou no exercício de atividade econômica não habitual") estão certas.
-> **Lastro:** PDF p. 4 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q11]]
+> **Lastro:** PDF p. 4 · Q11
 
 
 ## Fornecimento não oneroso e partes relacionadas (art. 5º)
@@ -1330,7 +1330,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q123 (gab. C · preliminar)
 > **Trecho usado:** "Art. 8º: são imunes as exportações de bens e de serviços (Capítulo V do Título)"
 > **Como cobrou:** troca de termo — pergunta como as exportações de bens e serviços são tratadas em relação ao IBS e à CBS; a certa é "(C) imunes em relação ao IBS e a CBS." As erradas trocam o regime: "isentas" (D), "tributadas somente pela CBS" (A), "tributadas somente pelo IBS" (B) e "tributadas pelo IBS e a CBS" (E).
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q123]]
+> **Lastro:** PDF p. 15 · Q123
 
 > [!tip]- Lupa de prova: Exportação: imune, não isenta
 > **O padrão:** a errada mais tentadora troca "imunes" por "isentas". (padrão de 1 prova, não confirmado)
@@ -1368,7 +1368,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q38 (gab. C · preliminar)
 > **Trecho usado:** "§1º — considera-se ocorrido o fornecimento no momento: (I) do início do transporte, no serviço de transporte iniciado no País; (II) do término do transporte, no transporte de carga iniciado no exterior"
 > **Como cobrou:** troca de termo — pede a incorreta: "(C) … na prestação de serviço de transporte iniciado no País, o fato gerador se dá no término do transporte". A, B e D repetem o §4º, I, o §3º e o §2º.
-> **Lastro:** PDF p. 20 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q38]]
+> **Lastro:** PDF p. 20 · Q38
 
 > [!tip]- Lupa de prova: Transporte: início × término
 > **O padrão:** a errada troca o marco do fato gerador do transporte. (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q15 repetiu a troca na alternativa (B), com "término do transporte" no serviço de transporte de pessoas.
@@ -1552,7 +1552,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q124 (gab. C · preliminar)
 > **Trecho usado:** "o valor da operação compreende o valor integral cobrado pelo fornecedor a qualquer título, inclusive: acréscimos por ajuste do valor; juros, multas, acréscimos e encargos"
 > **Como cobrou:** literalidade — a certa é "(C) Correspondem ao valor da operação assim compreendida como o valor total cobrado pelo fornecedor do cliente a título de bens e serviços, podendo incluir, juros, multas e encargos, além de outros custos previstos em lei, como os seguros, por exemplo." As erradas trocam o que entra e o que sai: "excetuados os descontos condicionais ou incondicionais e eventuais penalidades ou juros" (B), "sendo vedada a inclusão do valor do transporte" (D) e "incluídos o IBS e a CBS incidentes na operação" (E).
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q124]]
+> **Lastro:** PDF p. 15 · Q124
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q58 (gab. C · preliminar)
 > **Trecho usado:** "§2º — não integram: IBS e CBS incidentes; IPI; descontos incondicionais; reembolsos por conta e ordem de terceiros (documento em nome do terceiro); de 1º/1/2026…"
@@ -1567,7 +1567,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q34 (gab. C · preliminar)
 > **Trecho usado:** "§4º: a base é o valor de mercado quando faltar o valor da operação, for sem valor determinado, não representado em dinheiro, ou entre partes relacionadas"
 > **Como cobrou:** literalidade — a certa é "(C) A base de cálculo do IBS e da CBS corresponderá ao valor de mercado dos bens ou serviços em situações como a falta de valor da operação, operações sem valor determinado ou operações entre partes relacionadas". As erradas invertem o §1º e o §2º: tributos e preços públicos "excluídos" (A), descontos incondicionais "integram" (B), IBS, CBS e IPI "integram" (D).
-> **Lastro:** PDF p. 18 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
+> **Lastro:** PDF p. 18 · Q34
 
 > [!tip]- Lupa de prova: Base de cálculo: o que entra e o que sai
 > **O padrão:** as alternativas trocam a lista do que entra (§1º) e do que não entra (§2º) na base. (padrão de 1 prova, não confirmado)
@@ -1659,7 +1659,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q115 (gab. E · preliminar)
 > **Trecho usado:** "Art. 14: as alíquotas são fixadas por lei específica de cada ente: a União fixa a da CBS; cada Estado e cada Município fixam a do IBS"
 > **Como cobrou:** competência — mesma questão do heading [[P2 - Reforma Tributária#Alíquotas de referência (arts. 18 a 20)]]: a certa (E) diz que "as alíquotas padrão serão fixadas pelos respectivos entes tributantes, isto é, a da CBS será fixada pela União, e cada Estado e cada Município fixará sua alíquota do IBS"; as erradas dão a padrão à "Receita Federal, no caso da CBS e pelo Comitê Gestor do IBS, no caso do IBS" (B, D).
-> **Lastro:** PDF p. 13 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q115]]
+> **Lastro:** PDF p. 13 · Q115
 
 > [!tip]- Lupa de prova: Alíquota padrão: o ente que fixa
 > **O padrão:** a alíquota padrão é o lado da questão em que a banca põe a Receita Federal e o Comitê Gestor no lugar dos entes. (padrão de 1 prova, não confirmado)
@@ -1729,7 +1729,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q115 (gab. E · preliminar)
 > **Trecho usado:** "Art. 18: fixadas por resolução do Senado Federal: para a CBS, de 2027 a 2035; para o IBS, de 2029 a 2035"
 > **Como cobrou:** competência — as cinco alternativas só trocam quem fixa cada alíquota; a certa é "(E) as alíquotas de referência serão fixadas por resolução do Senado Federal, e as alíquotas padrão serão fixadas pelos respectivos entes tributantes, isto é, a da CBS será fixada pela União, e cada Estado e cada Município fixará sua alíquota do IBS, respectivamente." As erradas trocam o órgão: "resolução do Comitê Gestor do IBS" (A, D), "resolução do Ministério da Fazenda" (C) e "fixadas pela Receita Federal, no caso da CBS e pelo Comitê Gestor do IBS, no caso do IBS" (B, D).
-> **Lastro:** PDF p. 13 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q115]]
+> **Lastro:** PDF p. 13 · Q115
 > **Ponte:** [[P2 - Reforma Tributária#Alíquotas padrão (arts. 14 a 17)]] — a mesma questão testa o outro lado (quem fixa a alíquota padrão, art. 14).
 
 > [!tip]- Lupa de prova: Alíquota de referência × alíquota padrão: quem fixa
@@ -1825,7 +1825,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q31 (gab. C · preliminar)
 > **Trecho usado:** "Art. 22 — a plataforma digital, ainda que no exterior, é responsável (I) solidariamente com o adquirente ou destinatário e em substituição ao fornecedor, se este for residente ou domiciliado no exterior"
 > **Como cobrou:** literalidade — soma 22 (2 + 4 + 16): o item 16 repete o art. 22, I; o 4, o art. 21, I; o 2, o §3º. O item 8 é falso: "controla a cobrança ou o pagamento, mas… executa apenas serviços de publicidade, não é considerada plataforma digital" mistura o §2º (só deixa de ser plataforma quem executa somente uma das atividades).
-> **Lastro:** PDF p. 16 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q31]]
+> **Lastro:** PDF p. 16 · Q31
 
 > [!tip]- Lupa de prova: Plataforma digital: o §2º e o "somente"
 > **O padrão:** soma de sentenças sobre plataformas digitais em que uma sentença mistura o conceito do §2º. (padrão de 1 prova, não confirmado)
@@ -2281,7 +2281,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q52 (gab. D · preliminar)
 > **Trecho usado:** "os prestadores de serviço de pagamento eletrônico e as instituições operadoras de sistemas de pagamento devem segregar e recolher ao CGIBS e à RFB o IBS e a CBS no momento da liquidação financeira"
 > **Como cobrou:** literalidade — a certa é "(D) … os prestadores de serviços de pagamento eletrônico e as instituições operadoras de sistemas de pagamentos deverão segregar e recolher ao Comitê Gestor do IBS e à RFB os valores do IBS e da CBS no momento da liquidação financeira da transação (split payment)". As erradas trocam a multa e os juros (A, "exclusivamente pela taxa Selic"), a opcionalidade do pagamento automatizado (B, "compulsória") e a devolução do excedente (C).
-> **Lastro:** PDF p. 27 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q52]]
+> **Lastro:** PDF p. 27 · Q52
 
 > [!quote]- Texto literal: LC 214/2025, arts. 31 e 32 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
 > Art. 31. Nas transações de pagamento relativas a operações com bens ou com serviços, os prestadores de serviços de pagamento eletrônico e as instituições operadoras de sistemas de pagamentos deverão segregar e recolher ao Comitê Gestor do IBS e à RFB, no momento da liquidação financeira da transação (split payment), os valores do IBS e da CBS, de acordo com o disposto nesta Subseção.
@@ -2349,12 +2349,12 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q116 (gab. D · preliminar)
 > **Trecho usado:** "(II) pagamento parcelado: de forma proporcional em todas as parcelas"
 > **Como cobrou:** troca de termo — pede o "incorreto"; a "(D)" diz que, no pagamento parcelado pelo fornecedor, a segregação e o recolhimento "deverão ser efetuados de forma antecipada na primeira parcela paga pelo adquirente", e o art. 34, II manda proporcional em todas as parcelas. A, B, C e E são as corretas. A ⚠️ Pegadinha de prova logo abaixo guarda a captura desta mesma questão (e a dúvida sobre a E); não repito o fato aqui.
-> **Lastro:** PDF p. 14 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q116]]
+> **Lastro:** PDF p. 14 · Q116
 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q31 (gab. A · oficial)
 > **Trecho usado:** "§2º-A: originar a transação sem identificar os valores de IBS e CBS implica opção pelo simplificado. · §7º: o simplificado… (II) não gera crédito ao adquirente contribuinte do regime regular."
 > **Como cobrou:** troca de termo — a certa é "(A) O procedimento simplificado do split payment é acionado automaticamente quando faltam dados fiscais… o adquirente contribuinte fica impedido de apropriar os valores como crédito". Cada errada contradiz um dispositivo: "(B)" prestadores como "responsáveis tributários solidários" (art. 34, V), "(C)" cálculo da alíquota "sem necessidade de consulta prévia" (art. 32), "(D)" liquidação "bloqueada" (§2º-A: implica opção).
-> **Lastro:** Caderno tipo 3, p. 15 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q31]]
+> **Lastro:** Caderno tipo 3, p. 15 · Q31
 > **Ponte:** [[ERRO REFORMA TRIBUTÁRIA]] tem 4 erros seus em split payment; a "Pegadinha de prova" do art. 34 (ISS Guarulhos, Q116) já está logo abaixo.
 
 > [!tip]- Lupa de prova: Split payment: primeira parcela × todas as parcelas
@@ -2447,7 +2447,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Trecho usado:** "Art. 36: o adquirente contribuinte do regime regular pode pagar o IBS e a CBS da operação se o pagamento ao fornecedor for feito por instrumento que não permita a segregação do split"
 > **Q55 (SEFAZ-GO, 2026) — como cobrou:** literalidade — a certa é "(B) o recolhimento, pelo adquirente, por opção deste, que será exercida <mark style="background:rgba(255,0,0,0.25)">exclusivamente mediante o recolhimento</mark> do IBS e da CBS incidentes sobre a operação" (art. 36, §1º)
 > **Q29 (São Vicente, 2026) — como cobrou:** conceito — o item II é verdadeiro: "O adquirente de bens ou serviços que seja contribuinte do IBS e da CBS pelo regime regular poderá optar por pagar o imposto incidente sobre a operação, caso o pagamento ao fornecedor seja efetuado por instrumento que não permita o split payment". O item I é falso: "a responsabilidade solidária impede a aplicação do split payment" (o art. 37 aplica ao responsável as regras do art. 29).
-> **Lastro:** Q55: PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q55]] · Q29: PDF p. 15 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q29]]
+> **Lastro:** Q55: PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q55]] · Q29: PDF p. 15 · Q29
 
 > [!quote]- Texto literal: LC 214/2025, arts. 36 e 37 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
 > Art. 36. O adquirente de bens ou de serviços que seja contribuinte do IBS e da CBS pelo regime regular poderá pagar o IBS e a CBS incidentes sobre a operação caso o pagamento ao fornecedor seja efetuado mediante a utilização de instrumento de pagamento que não permita a segregação e o recolhimento nos termos dos arts. 32 e 33 desta Lei Complementar.
@@ -2478,7 +2478,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q29 (gab. C · preliminar)
 > **Trecho usado:** "A restituição só é devida ao contribuinte se (I) a operação não tiver gerado crédito para o adquirente; e (II) observado o art. 166 do CTN"
 > **Como cobrou:** literalidade — o item IV é verdadeiro: "a restituição ao contribuinte somente será devida se a operação não tiver gerado crédito para o adquirente e se for observado o disposto no Art. 166 do Código Tributário Nacional". A certa da questão é "(C) F, V, V, V".
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q29]]
+> **Lastro:** PDF p. 15 · Q29
 
 > [!info]- Ponte
 > O art. 38 é a régua do CTN sobre **tributo indireto** aplicada ao IBS/CBS: como o encargo é repassado ao adquirente no preço, a restituição ao contribuinte de direito depende de prova de que assumiu o encargo (não repassou) ou de autorização expressa de quem o suportou — a mesma lógica do art. 166 do CTN detalhada em [[P2 - Direito Tributário#Restituição (arts. 165 a 169)]]. A condição adicional do inciso I (a operação não ter gerado crédito ao adquirente) é o reforço específico do IBS/CBS: se o adquirente já se creditou do valor, devolver o dinheiro ao fornecedor geraria enriquecimento sem causa em dobro (crédito + restituição sobre o mesmo valor).
@@ -2492,7 +2492,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q29 (gab. C · preliminar)
 > **Trecho usado:** "Art. 39: o contribuinte com saldo a recuperar ao fim do período pode pedir ressarcimento integral ou parcial"
 > **Como cobrou:** conceito — o item III é verdadeiro: "poderá solicitar seu ressarcimento integral ou parcial, sendo que o valor remanescente não solicitado constituirá crédito para compensação futura".
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q29]]
+> **Lastro:** PDF p. 15 · Q29
 
 > [!quote]- Texto literal: LC 214/2025, arts. 39 e 40 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
 > Art. 39. O contribuinte do IBS e da CBS que apurar saldo a recuperar na forma do art. 45 ao final do período de apuração poderá solicitar seu ressarcimento integral ou parcial.
@@ -3271,7 +3271,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q123 (gab. C · preliminar)
 > **Trecho usado:** "Art. 79: são imunes as exportações de bens e serviços, assegurados ao exportador a apropriação e utilização dos créditos das suas aquisições"
 > **Como cobrou:** troca de termo — pergunta como as exportações de bens e serviços são tratadas em relação ao IBS e à CBS; a certa é "(C) imunes em relação ao IBS e a CBS." As erradas trocam o regime: "isentas" (D), "tributadas somente pela CBS" (A), "tributadas somente pelo IBS" (B) e "tributadas pelo IBS e a CBS" (E).
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q123]]
+> **Lastro:** PDF p. 15 · Q123
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q60 (gab. B · preliminar)
 > **Trecho usado:** "Art. 80 (IMPORTANTE): é exportação de serviço ou bem imaterial o fornecimento para residente ou domiciliado no exterior e consumo no exterior. *(Resumo LC 214…"
@@ -3512,7 +3512,7 @@ XIII - receita líquida inferior ao custo dos produtos/mercadorias vendidos ou d
 > **Q144 (inciso VIII) — como cobrou:** conceito — aportes de sócios registrados como empréstimos, sem origem nem efetiva realização comprovadas: a certa é "(E) aprofundar os procedimentos de auditoria, buscando evidências sobre a origem e efetiva disponibilidade dos recursos"; as erradas: "aumento de capital social" (A), "reserva de capital" (B), "desconsiderar a contabilidade integralmente" (C) e "presunção absoluta de veracidade" (D).
 > **Q150 (inciso IX) — como cobrou:** conceito — aquisições crescentes, estoques incompatíveis e receitas baixas: a certa é "(A) realizar levantamento e conciliação das entradas, saídas, estoques, valores e demais elementos relevantes"; as erradas: "examinar exclusivamente as notas fiscais de aquisição" (B), "considerar como receita omitida todo valor correspondente ao estoque final" (C), "presumir a existência de omissão de receitas sem realizar qualquer procedimento adicional" (D) e "utilizar apenas os valores declarados pelo contribuinte" (E). A nota traz só a hipótese IX; o procedimento de conciliação não está escrito nela.
 > **Q153 (inciso II) — como cobrou:** conceito — saldo credor de R$ 120.000,00 na conta Caixa: a certa é "(C) pode constituir indício de inconsistência na escrituração e justificar procedimentos adicionais"; as erradas: "comprova, isoladamente e de forma definitiva" (A), "patrimônio líquido negativo" (B), "a conta Caixa possui natureza credora" (D) e "lançamento contra o capital social" (E).
-> **Lastro:** Q141: PDF p. 18 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q141]] · Q144: PDF p. 19 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q144]] · Q150: PDF p. 20 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q150]] · Q153: PDF p. 20 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q153]]
+> **Lastro:** Q141: PDF p. 18 · Q141 · Q144: PDF p. 19 · Q144 · Q150: PDF p. 20 · Q150 · Q153: PDF p. 20 · Q153
 
 > [!tip]- Lupa de prova: Passivo fictício: presunção, com ônus do contribuinte
 > **O padrão:** a prova cobrou quatro questões de auditoria sobre as presunções de omissão de receita do art. 335, todas pedindo o procedimento adicional, não a conclusão automática. (padrão de 1 prova, não confirmado)
@@ -4511,7 +4511,7 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q112 (gab. B · preliminar)
 > **Trecho usado:** "§ 12: redução de 30% para serviços de profissão intelectual, de natureza científica, literária ou artística, submetidos a fiscalização por conselho profissional"
 > **Como cobrou:** prazo/número — a certa é "(B) em 30%, a prestação de serviços pelos profissionais que exercerem atividades intelectuais de natureza científica, literária ou artística, submetidas à fiscalização por conselho profissional" e "em 60% as operações com serviços de saúde e educação"; as erradas trocam os percentuais: "em 40% as operações com insumos agropecuários e agrícolas" (A), "em 40%" para as profissões (C), "em 50%" e "em 70%" (D) e "em 20%" (E).
-> **Lastro:** PDF p. 13 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q112]]
+> **Lastro:** PDF p. 13 · Q112
 > **Ponte:** a captura de 20/09 desta mesma questão está na ⚠️ Pegadinha de prova logo acima (dúvida sobre a alternativa A, 30% + 40% para insumos agropecuários); não repito o fato aqui.
 
 > [!tip]- Lupa de prova: Regimes diferenciados: 30% e 60% trocados
@@ -4772,7 +4772,7 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 > **Trecho usado:** "2029 a 2032 | Alíquotas de ICMS e ISS fixadas em 9/10 (2029), 8/10 (2030), 7/10 (2031) e 6/10 (2032)"
 > **Q111 (Guarulhos, 2026) — como cobrou:** conceito — a certa é "(A) ela será gradativa, com redução dos tributos atuais e aumento progressivo do novo IBS."; as erradas trocam o ritmo e quem o fixa: "gradativa em relação ao ISS e imediata em relação ao ICMS" (B), "cronograma a ser fixado pelos Estados e Municípios" (C), "de forma imediata a partir de janeiro de 2.027" (D) e "apenas em relação às obrigações acessórias" (E).
 > **Q36 (Bragança, 2026) — como cobrou:** conceito — V/F sobre a transição (gab. C: V, V, V, F). O item I (fiscalizar ISSQN, "gradualmente extinto", e IBS, "implementado de forma progressiva") é o que a nota cobre. Dívida Ativa de ISSQN após a extinção (II) e Certidão Negativa depois da extinção (III) não estão na nota.
-> **Lastro:** Q111: PDF p. 13 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q111]] · Q36: Caderno tipo 3, p. 18 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q36]]
+> **Lastro:** Q111: PDF p. 13 · Q111 · Q36: Caderno tipo 3, p. 18 · Q36
 
 **2026 (art. 125):**
 - o valor recolhido é <mark style="background:#fff88f">compensado</mark> <mark class="prova" style="background:rgba(0,170,170,0.28)">com COFINS (art. 195, I, "b"), PIS/COFINS-Importação (art. 195, IV) e PIS (art. 239); sem débitos suficientes, compensa com qualquer outro tributo federal ou é</mark> <mark style="background:#fff88f">ressarcido em até 60 dias</mark>, mediante requerimento;
@@ -4800,7 +4800,7 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q125 (gab. D · preliminar)
 > **Trecho usado:** "sem débitos suficientes, compensa com qualquer outro tributo federal ou é ressarcido em até 60 dias"
 > **Como cobrou:** conceito — a certa é "(D) o montante recolhido do IBS e da CBS será compensado com o valor devido, no mesmo período de apuração, a título de PIS e de COFINS ou compensado com débitos de outro tributo federal na hipótese de o contribuinte não apurar valor a recolher"; as erradas trocam quem recolhe ou fecham as saídas: "somente as empresas optantes pelo simples nacional" (A), "exclusivamente pela modalidade de ressarcimento" (B), "somente as empresas tributadas pelo regime do lucro real" (C) e "em hipótese alguma" (E).
-> **Lastro:** PDF p. 16 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q125]]
+> **Lastro:** PDF p. 16 · Q125
 
 > [!tip]- Lupa de prova: 2026: compensar ou ressarcir, sem "exclusivamente"
 > **O padrão:** a certa descreve a compensação do valor recolhido em 2026 (PIS e COFINS e, sem débitos, outro tributo federal); as erradas restringem quem recolhe ou fecham uma saída só. (padrão de 1 prova, não confirmado)
@@ -5062,7 +5062,7 @@ back: (I) regulamento único e uniformização da interpretação da legislaçã
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q117 (gab. A · preliminar)
 > **Trecho usado:** "3 competências exclusivas, exercidas de forma integrada só por meio do CGIBS: (I) editar regulamento único e uniformizar a interpretação/aplicação da legislação do IBS"
 > **Como cobrou:** literalidade — a certa é a "(A)": editar regulamento único e uniformizar a interpretação; "arrecadar o imposto, efetuar as compensações, realizar as retenções"; e "decidir o contencioso administrativo". As erradas inventam atribuições: "dividir a receita arrecadada de acordo com o número de habitantes" e contencioso "conjuntamente com o Conselho Municipal de Tributos" (B), "compensação de ofício" de débitos "nos últimos cinco anos" e contencioso "em caso de empate nos Conselhos" (C, D) e "efetuar a fiscalização dos lançamentos por homologação" (E). A Pegadinha de banca logo abaixo separa as 3 competências exclusivas do caput das 24 do §1º.
-> **Lastro:** PDF p. 14 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q117]]
+> **Lastro:** PDF p. 14 · Q117
 
 O § 1º acrescenta outras 24 competências, sem repetir a ressalva de exclusividade do caput:
 
@@ -5523,7 +5523,7 @@ Art. 53: na instituição do órgão, a <mark>Presidência do Conselho Superior 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q122 (gab. E · preliminar)
 > **Trecho usado:** "Princípios que o processo administrativo tributário do IBS observa, segundo o gabarito: simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé"
 > **Como cobrou:** rol/lista fechada — a certa é "(E) serão observados diversos princípios, como os da simplicidade, verdade material, ampla defesa, contraditório, publicidade, lealdade e boa-fé, dentre outros." As quatro erradas (A a D) estão no ⚠️ "Alternativas que o gabarito deu como erradas" logo acima; não repito o fato aqui.
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q122]]
+> **Lastro:** PDF p. 15 · Q122
 
 > [!tip]- Lupa de prova: PAT do IBS: cinco alternativas, cinco artigos
 > **O padrão:** cada alternativa aponta para um ponto diferente do PAT (princípios do art. 55, sistema eletrônico, intervenção, prazos, intimação); a certa é a dos princípios. (padrão de 1 prova, não confirmado)
@@ -5684,7 +5684,7 @@ O próprio material organiza os 16 em <mark>4 grupos de 4</mark> — útil para 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q122 (gab. E · preliminar)
 > **Trecho usado:** "Art. 55 lista 16 princípios do PAT do IBS: simplicidade (I), verdade material (II), ampla defesa (III), contraditório (IV), publicidade (V), transparência (VI), lealdade e boa-fé (VII)"
 > **Como cobrou:** rol/lista fechada — a certa é "(E) serão observados diversos princípios, como os da simplicidade, verdade material, ampla defesa, contraditório, publicidade, lealdade e boa-fé, dentre outros." As erradas mudam de assunto e trocam outras regras do PAT: "sistema eletrônico e-cac, disponibilizado pela Receita Federal do Brasil" (A), "substituto processual" (B), "dias corridos" (C) e "15 (quinze) dias" (D).
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q122]]
+> **Lastro:** PDF p. 15 · Q122
 > **Ponte:** [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — guarda as quatro erradas (sistema, intervenção, prazos, intimação) com a regra de cada uma.
 
 > [!tip]- Lupa de prova: PAT do IBS: a certa pelos princípios, as erradas pelos detalhes

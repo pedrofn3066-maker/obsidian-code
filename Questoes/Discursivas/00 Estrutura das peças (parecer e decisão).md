@@ -5,7 +5,7 @@ fonte: "7 Fontes, simulado FCC ISS Manaus 2026: Peças Práticas 01 a 05 e espel
 
 # Estrutura das peças práticas (parecer de consulta e decisão administrativa)
 
-Só a **forma** das cinco peças do simulado. O mérito delas sai de lei municipal de Manaus (IPTU, ITBI e consulta), que não entra no cofre. Para treinar o mérito, use a [[01 Direito Tributário - ISS × ICMS no fornecimento de medicamento em clínica (parecer)|Disc. 01]], que é de direito nacional (CF, LC 87/96 e LC 116/03).
+Só a **forma** das cinco peças do simulado. O mérito delas sai de lei municipal de Manaus (IPTU, ITBI e consulta), que não entra no cofre. Para treinar o mérito, use a Disc. 01, que é de direito nacional (CF, LC 87/96 e LC 116/03).
 
 ## Parecer em processo de consulta (Peças 01 e 03)
 

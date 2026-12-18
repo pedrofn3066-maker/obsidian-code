@@ -248,7 +248,7 @@
 > > literalidade (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#1.2. EFICÁCIA DA LEI]] — marcado (callout `Prova anterior`)
+> > 1.2. EFICÁCIA DA LEI — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md` (heading acima; o trecho está no callout `Prova anterior` da nota)
 
 ### Q12
@@ -271,7 +271,7 @@
 > > conceito (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Prescrição e decadência no direito civil]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
+> > Prescrição e decadência no direito civil — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
 > > **Fonte:** resolução própria (o cofre não decide)
 
 ### Q13
@@ -294,7 +294,7 @@
 > > literalidade (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Do Inadimplemento das Obrigações — Mora do Devedor (art. 394 e ss.)]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
+> > Do Inadimplemento das Obrigações — Mora do Devedor (art. 394 e ss.) — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
 > > **Fonte:** resolução própria (o cofre não decide)
 
 ### Q14
@@ -320,7 +320,7 @@
 > > Gabarito (A); marquei (D). Erro de resolução meu: na sucessão legítima colateral, os sobrinhos (filhos de irmãos) vêm antes dos tios, mesmo que ambos sejam de 3º grau (CC, ordem da vocação hereditária). Fonte externa não consultada nesta sessão. Pendência: conferir o Código Civil.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#- Sucessões.]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
+> > - Sucessões. — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
 > > **Fonte:** resolução própria (o cofre não decide)
 
 ### Q15
@@ -415,7 +415,7 @@
 > > conceito (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#- Novo Arcabouço Fiscal (LC 200/2023)]] — mapeado (questão anulada, sem marca)
+> > - Novo Arcabouço Fiscal (LC 200/2023) — mapeado (questão anulada, sem marca)
 > > **Fonte:** — (anulada)
 
 ### Q19
@@ -438,7 +438,7 @@
 > > conceito (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)]] — marcado (callout `Prova anterior`)
+> > LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964) — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md` (heading acima; o trecho está no callout `Prova anterior` da nota)
 
 ### Q20
@@ -461,7 +461,7 @@
 > > rol/lista fechada (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
+> > Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência) — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
 > > **Fonte:** resolução própria (o cofre não decide)
 
 ### Q21
@@ -484,7 +484,7 @@
 > > exceção (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
+> > Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa) — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
 > > **Fonte:** resolução própria (o cofre não decide)
 
 ### Q22

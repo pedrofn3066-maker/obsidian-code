@@ -89,9 +89,6 @@ A sucessão de leis penais no tempo é regida pelos postulados fundamentais da *
 > - **Vedação de combinação de leis (*lex tertia*):** É vedado ao julgador pinçar preceitos benéficos de leis sucessivas para constituir um terceiro diploma híbrido não concebido pelo legislador (doutrina da ponderação unitária; Súmula 501 do STJ). Cumpre ao julgador examinar, em concreto, qual das legislações, ponderada em sua inteireza, é mais vantajosa ao réu.
 > - **Juízo competente:** Conforme a Súmula 611 do STF, com o trânsito em julgado compete privativamente ao Juízo das Execuções aplicar a lei mais benigna, cabendo revisão criminal quando houver necessidade de reexame de matéria fática probatória controvertida.
 
-> [!quote]- Prova anterior
-> - [[Questoes/Provas/IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q78|IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã · Q78]]: Beltrano praticou conduta em 10/06/2025; a Lei 15.160/2025 revogou a atenuação prescricional do art. 115 para crimes sexuais contra mulher; como a prescrição constitui matéria penal material (art. 107, IV, do CP), a norma posterior mais gravosa (*lex gravior*) não retroage ao fato pretérito (CF art. 5º, XL; CP arts. 1º e 2º).
-
 > [!quote]- Texto literal: Arts. 1º e 2º do CP; CF art. 5º, XL; Súmula 611 do STF; Súmula 501 do STJ
 > Art. 1º - Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.
 > 
@@ -107,7 +104,6 @@ A sucessão de leis penais no tempo é regida pelos postulados fundamentais da *
 > [!info]- Ponte
 > - [[ERRO DIREITO PENAL]]: conexão entre a *abolitio criminis* (art. 2º) e a extinção da punibilidade disciplinada no art. 107, III, do CP.
 > - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: aplicação prática da continuidade típico-normativa operada quando a Lei 13.008/2014 individualizou o contrabando no art. 334-A sem descriminalizá-lo.
-> - [[Questoes/Provas/IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q78]]: irretroatividade de lei penal prejudicial sobre prazos prescricionais penais.
 
 #### Lei Excepcional ou Temporária (art. 3º do CP)
 - [ ] status [dom:: 4] [peso:: 2] [prova:: 1]
@@ -770,7 +766,7 @@ A lei exige impossibilidade **absoluta**. A doutrina sintetiza assim (teoria obj
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q72 (gab. A · preliminar)
 > **Diagnóstico:** o enunciado descreve um meio que jamais produziria o resultado (uma substância inofensiva tomada por veneno). A questão testa se o candidato aponta o requisito certo do art. 17 (o meio, e não o objeto) e se evita as saídas por institutos que não cabem, como tentativa, desistência e arrependimento.
 > **Padrão:** visto em 1 prova; não confirmado como recorrente.
-> **Lastro:** [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q72]]
+> **Lastro:** Q72
 
 > [!info]- Ponte
 > - [[#Tentativa: requisitos e pena]]: o art. 17 é o limite do art. 14, II; a tentativa só é punível quando o meio e o objeto são idôneos.
@@ -813,7 +809,6 @@ Os requisitos são os da tentativa, com uma troca (doutrina, sem lastro em lei):
 
 > [!info]- Ponte
 > - [[#Tentativa: requisitos e pena]]: o terceiro requisito da tentativa (circunstância alheia à vontade do agente) é o contraste direto com o art. 15.
-> - [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q72]]: as alternativas B e E usam os dois institutos como distratores.
 
 > [!quote]- Texto literal: Art. 15 do CP (Planalto, compilado, inbox L181)
 > Art. 15 - O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza, só responde pelos atos já praticados.
@@ -1381,9 +1376,6 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 > - **Prazos do art. 109 do CP:** Degraus de 20, 16, 12, 8, 4 e 3 anos balizados pelo teto da pena abstrata.
 > - **Interrupções do art. 117 do CP:** Recebimento da peça acusatória, pronúncia e publicação da sentença condenatória reiniciam a contagem do zero.
 
-> [!quote]- Prova anterior
-> - [[Questoes/Provas/IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q78|IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã · Q78]]: Beltrano praticou infração aos 20 anos em 10/06/2025; a Lei 15.160/2025 revogou a atenuação prescricional do art. 115 para crimes sexuais contra mulher; por ser norma penal substantiva mais gravosa (*lex gravior*), não retroage ao fato praticado antes de sua vigência (CF art. 5º, XL; CP arts. 1º, 2º e 115).
-
 > [!quote]- Texto literal: Arts. 107, 109, 115 e 117 do CP; Súmula 18 do STJ
 > Art. 107 - Extingue-se a punibilidade:
 > I - pela morte do agente;
@@ -1417,7 +1409,6 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 > [!info]- Ponte
 > - [[P1 - Penal#Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)]]: conexão estrutural entre a *abolitio criminis* (art. 107, III) e os postulados temporais do art. 2º do CP.
 > - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: hipóteses específicas de extinção tributária pelo adimplemento integral sob as Leis 9.249/1995, 10.684/2003 e Lei Complementar 225/2026.
-> - [[Questoes/Provas/IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q78]]: aplicação da irretroatividade da alteração do art. 115 promovida pela Lei 15.160/2025.
 
 # Bloco C
 
@@ -1881,7 +1872,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 - **Perda do cargo (art. 92, I, "a"):** efeito da condenação a pena privativa de liberdade igual ou superior a um ano nos crimes praticados com abuso de poder ou violação de dever para com a Administração. ⚠️ O § 1º do art. 92 (antes, parágrafo único) diz que os efeitos **não são automáticos** e devem ser declarados motivadamente na sentença. O § 2º, III, torna automáticos certos efeitos, mas só para crimes específicos (contra a mulher por razões da condição do sexo feminino e certos crimes do ECA), e não para os crimes funcionais. A versão anterior da nota citava a regra como parágrafo único.
 
 > [!example]- Como as bancas cobraram os crimes funcionais (o que o cofre tem)
-> **IBAM 2026 · Q77:** a mesma questão traz três pegadinhas sobre este grupo: o peculato mediante erro (art. 313) descrito como se fosse o culposo, a reparação do dano do art. 312, § 3º, estendida à corrupção passiva, e o art. 313-B com o sujeito trocado. Lastro: [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]
+> **IBAM 2026 · Q77:** a mesma questão traz três pegadinhas sobre este grupo: o peculato mediante erro (art. 313) descrito como se fosse o culposo, a reparação do dano do art. 312, § 3º, estendida à corrupção passiva, e o art. 313-B com o sujeito trocado. Lastro: Q77
 > **FCC SEFAZ-SP 2025 · Q23:** o peculato aparece como distrator em uma questão de excesso de exação (art. 316); entra no grupo da concussão e da corrupção passiva. Lastro: [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q23]]
 > **Seus erros:** no caderno de 12/09, o art. 313 (0/1) e o art. 316 (0/1); no de 14/09, o art. 313 consta entre os assuntos. Lastro: [[2026-09-12 Penal]] e [[2026-09-14 Penal]]
 > **Padrão provisório:** a troca recai sobre a forma de peculato (posse, subtração, erro) e sobre quem é o sujeito do crime; amostra de 2 provas, não confirmado.
@@ -1944,13 +1935,13 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q77 (gab. A · preliminar)
 > **Diagnóstico:** a questão reúne afirmativas sobre vários crimes contra a Administração. Duas atingem este heading: uma descreve o peculato mediante erro de outrem como se fosse o peculato culposo, e outra aplica à corrupção passiva a regra da reparação do dano, que o art. 312, § 3º, reserva ao peculato culposo. A alternativa correta trata de outro crime (a condescendência criminosa, art. 320).
 > **Padrão:** visto em 1 prova; não confirmado como recorrente.
-> **Lastro:** [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]
+> **Lastro:** Q77
 
 > [!warning]- Pendência: jurisprudência sobre peculato
 > A versão anterior citava, sem texto no cofre: HC 94.168/MG (STJ), HC 108.433 e RHC 103.559 (STF) sobre o peculato de uso; AgRg no AREsp 2.073.825/RS e APn 475/MT sobre servidor que recebe sem trabalhar; e o DL 201/1967 para o prefeito. Confirmar nos sites oficiais antes de citar; aqui só ficam como pistas.
 
 > [!info]- Ponte
-> - [[2026-09-12 Penal]]: errou "Peculato Mediante Erro de Outrem (art. 313 do CP)" (0/1). A Q77 do IBAM ([[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]) cobra a mesma troca.
+> - [[2026-09-12 Penal]]: errou "Peculato Mediante Erro de Outrem (art. 313 do CP)" (0/1). A Q77 do IBAM (Q77) cobra a mesma troca.
 
 > [!quote]- Texto literal: Arts. 312 e 313 do CP (Planalto, compilado, inbox L3869, L3885)
 > Art. 312 - Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio:
@@ -2006,7 +1997,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q77 (gab. A · preliminar)
 > **Diagnóstico:** uma das alternativas descreve o art. 313-B exigindo funcionário "autorizado", o que inverte o tipo: a figura que exige autorização é a do art. 313-A, e o 313-B pune a alteração sem autorização. A questão testa, portanto, o sujeito ativo de cada artigo.
 > **Padrão:** visto em 1 prova; não confirmado como recorrente.
-> **Lastro:** [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]
+> **Lastro:** Q77
 
 > [!warning]- Pendência: DL 201/1967
 > A versão anterior mencionava que o prefeito responde pelo DL 201/1967 no uso indevido de verbas. O texto do decreto-lei não está no cofre; confirmar antes de citar.
@@ -2014,7 +2005,6 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > [!info]- Ponte
 > - [[P1 - Penal#Crimes funcionais (art. 3º da Lei 8.137 de 1990)]]: o art. 3º, I, é o art. 314 do fiscal, com um resultado a mais (pagamento indevido ou inexato de tributo).
 > - [[P1 - Penal#Concorrência, edital, selo e documento (arts. 335 a 337 do CP)]]: o art. 337 é a versão do particular que subtrai ou inutiliza documento confiado a funcionário.
-> - [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]: as alternativas B, C e D tocam este grupo; a C trata o art. 313-B.
 
 > [!quote]- Texto literal: Arts. 313-A e 313-B do CP (Planalto, compilado, inbox L3891, L3897)
 > Art. 313-A. Inserir ou facilitar, o funcionário autorizado, a inserção de dados falsos, alterar ou excluir indevidamente dados corretos nos sistemas informatizados ou bancos de dados da Administração Pública com o fim de obter vantagem indevida para si ou para outrem ou para causar dano:
@@ -2164,7 +2154,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q77 (gab. A · preliminar)
 > **Diagnóstico:** duas alternativas da questão tocam este heading. A correta descreve a condescendência criminosa com os dois verbos do art. 320 (deixar de responsabilizar o subordinado e, sem competência, não levar o fato à autoridade). A errada descreve o art. 321, advocacia administrativa, mas lhe dá o nome de tráfico de influência. A questão testa o nome de cada crime, e não o conceito.
 > **Padrão:** visto em 1 prova; não confirmado como recorrente.
-> **Lastro:** [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]
+> **Lastro:** Q77
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q52 (gab. E · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -2178,7 +2168,6 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > [!info]- Ponte
 > - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: o lado do particular na facilitação do art. 318.
 > - [[P1 - Penal#Crimes funcionais (art. 3º da Lei 8.137 de 1990)]]: o art. 3º, III, é a advocacia administrativa perante a administração fazendária.
-> - [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]: a alternativa correta é o art. 320, e a E descreve o art. 321 como se fosse o art. 332.
 
 > [!quote]- Texto literal: Arts. 318 a 321 do CP (Planalto, compilado, inbox L3945, L3951, L3955, L3961, L3967)
 > Art. 318 - Facilitar, com infração de dever funcional, a prática de contrabando ou descaminho (art. 334):
@@ -2391,7 +2380,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q77 (gab. A · preliminar)
 > **Diagnóstico:** a alternativa E descreve o servidor que patrocina interesse privado perante a administração, valendo-se da qualidade de funcionário, mas lhe dá o nome de tráfico de influência. Essa conduta é do art. 321, advocacia administrativa; o tráfico de influência (art. 332) é de quem cobra vantagem a pretexto de influir em ato de funcionário. A questão testa a troca de nome entre os dois crimes.
 > **Padrão:** visto em 1 prova; não confirmado como recorrente.
-> **Lastro:** [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]
+> **Lastro:** Q77
 
 > [!warning]- Pendência: jurisprudência da versão anterior
 > A versão anterior registrava, sem texto no cofre, o AgRg no Ag no REsp 1.705.197/RJ (STJ): a oferta de vantagem a vários funcionários no mesmo contexto seria crime único. Confirmar no site do STJ antes de citar; aqui só fica como pista.
@@ -2399,7 +2388,6 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > [!info]- Ponte
 > - [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q55]]: a FCC separou quem oferece (corrupção ativa) de quem recebe (corrupção passiva).
 > - [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]]: o outro lado do art. 333.
-> - [[#Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)]]: o quadro art. 321 × art. 332, e a alternativa E da Q77 ([[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]).
 
 > [!quote]- Texto literal: Arts. 332 e 333 do CP (Planalto, compilado, inbox L4071 e L4079)
 > Art. 332 - Solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função:
@@ -3128,7 +3116,6 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 ## - Crimes contra as Finanças Públicas (arts. 359-A a 359-H do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- A tabela dos oito tipos com a LRF que cada um espelha, os literais dos arts. 359-A, 359-C, 359-G e 359-H e a lupa de memorização estão em [[P1 - Direito Financeiro#- Lei de Crimes Fiscais (Lei nº 10.028/2000)]]. Aqui fica a camada penal, com o texto literal dos oito artigos tirado do Planalto.
 - O Planalto anota o Capítulo IV do Título XI ("Dos crimes contra as finanças públicas") como incluído pela Lei 10.028/2000. Bem jurídico (moralidade e responsabilidade na gestão das finanças) e sujeito passivo (o ente lesado) são leitura da doutrina (doutrina, sem lastro em lei).
 - <mark style="background:#fff88f">Nenhum dos oito tipos prevê multa</mark>, e todos têm pena privativa de liberdade. O texto dá detenção só ao art. 359-B, ao art. 359-E e ao art. 359-F; os outros cinco são de reclusão. A pena mínima de todos fica em até 1 ano (6 meses nos arts. 359-B e 359-F, 3 meses no art. 359-E, 1 ano nos demais).
 - Nenhum tem forma culposa: o art. 18, parágrafo único, só pune a título de culpa o que a lei prevê, e nenhum dos oito tipos prevê. Pelo art. 100, a ação penal é pública, salvo quando a lei declara privativa do ofendido, o que não ocorre aqui.
@@ -3177,7 +3164,6 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
 
 > [!info]- Ponte
-> - [[P1 - Direito Financeiro#- Lei de Crimes Fiscais (Lei nº 10.028/2000)]]: tabela dos oito tipos, a LRF que cada um espelha, a lupa e a Q52 de GO.
 > - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q22]]: art. 359-B, lei posterior convalidante não retroage.
 > - [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q52]]: art. 359-E, garantia sem contragarantia.
 > - [[2026-09-12 Penal]]: errou "Dos Crimes contra as Finanças Públicas (arts. 359-A a 359-H do CP)" (0/1).

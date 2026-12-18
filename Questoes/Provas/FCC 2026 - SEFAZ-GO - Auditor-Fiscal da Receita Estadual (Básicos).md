@@ -377,7 +377,7 @@
 > > **(B)** A: 10.000 · (1 + 2 · 0,02) = 10.400. B: 10.000 · 1,01² = 10.201. <mark style="background:#fff88f">Diferença = 10.400 − 10.201 = 199</mark>.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] — marcado (callout `Prova anterior`)
+> > - Juros Simples e Compostos; — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (conta)
 
 ### Q20
@@ -397,7 +397,7 @@
 > > **(E)** Preço P; à vista 0,95P. A entrada é 0,5P, então se financia 0,95P − 0,5P = 0,45P, pagos como 0,5P em 30 dias: <mark style="background:#fff88f">1 + i = 0,5 / 0,45 = 1,111, ou seja, i ≈ 11% ao mês</mark>.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Taxas Efetivas, Nominais e Equivalentes;]] — vizinho · taxa efetiva a partir de fluxo (entrada + parcela)
+> > - Taxas Efetivas, Nominais e Equivalentes; — vizinho · taxa efetiva a partir de fluxo (entrada + parcela)
 > > **Fonte:** resolução própria (conta)
 
 ### Q21
@@ -878,7 +878,7 @@
 > > **(C)** A ARO serve à insuficiência de caixa no exercício e tem as condições do **art. 38 da LRF**: <mark style="background:#fff88f">proibida enquanto houver operação anterior não resgatada e no último ano de mandato</mark>; só pode ser contratada a partir do 10º dia do exercício e liquidada, com juros, até 10 de dezembro. **(B)** o prazo é 10 de dezembro, e a ARO não é dívida mobiliária; **(A)** inventa autorização do Tribunal de Contas e o "último quadrimestre"; **(D)** o RRF não é condição; **(E)** a lei não limita o destino das despesas.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — marcado (callout `Prova anterior`)
+> > Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência) — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:1303`
 
 ### Q42
@@ -898,7 +898,7 @@
 > > **(B)** <mark style="background:#fff88f">Receita extraorçamentária é ingresso financeiro que não integra a LOA e gera passivo (devolução futura): não é fonte para gerar despesa pública</mark> (ex.: cauções, depósitos, retenções). **(A)** e **(E)** descrevem receitas orçamentárias (patrimoniais, de capital); **(C)** operações de crédito são orçamentárias; **(D)** excesso de arrecadação é receita orçamentária.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#Conceitos Gerais (Orçamentária e Extraorçamentária, Afetação Patrimonial, Regularidade, Coercitividade)]] — marcado (callout `Prova anterior`)
+> > Conceitos Gerais (Orçamentária e Extraorçamentária, Afetação Patrimonial, Regularidade, Coercitividade) — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:532`
 
 ### Q43
@@ -918,7 +918,7 @@
 > > **(E)** Art. 167, V, CF: <mark style="background:#fff88f">é vedada a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes</mark>. **(A)** a urgência é do crédito extraordinário; **(B)** calamidade é hipótese de crédito extraordinário; **(C)** a LOA pode autorizar só créditos suplementares, não especiais; **(D)** o crédito extraordinário não exige indicação de fonte como condição.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#- Créditos Adicionais]] — marcado (callout `Prova anterior`)
+> > - Créditos Adicionais — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:238`; CF art. 167, V
 
 ### Q44
@@ -938,7 +938,7 @@
 > > **(C)** Na transferência especial (art. 166-A, I, CF) <mark style="background:#fff88f">o recurso é repassado diretamente ao ente, sem convênio ou instrumento congênere</mark>. **(A)** exige-se no mínimo 70% em despesas de capital, não a totalidade; **(B)** a obrigatoriedade é da emenda individual (execução impositiva), mas o art. 166 admite impedimentos de ordem técnica, e a transferência especial não é a "transferência obrigatória" decorrente de lei ou da CF; **(D)** os recursos pertencem ao ente desde a transferência; **(E)** não há vinculação ao FUNDEB.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#- Emendas]] — marcado (callout `Prova anterior`)
+> > - Emendas — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:413` (transferência especial) e `:414` (70% em despesas de capital)
 
 ### Q45
@@ -961,7 +961,7 @@
 > > Art. 9.º Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais, os Poderes e o Ministério Público promoverão, por ato próprio e nos montantes necessários, nos trinta dias subseqüentes, limitação de empenho e movimentação financeira, segundo os critérios fixados pela lei de diretrizes orçamentárias.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] — marcado (callout `Prova anterior`)
+> > Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa) — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:1056`
 
 ### Q46
@@ -1021,7 +1021,7 @@
 > > **(A)** Art. 204, §3º, CC: <mark style="background:#fff88f">a interrupção produzida contra o devedor principal prejudica o fiador</mark>. **(B)** a prescrição só se interrompe uma vez (art. 202, caput); **(C)** há interrupção extrajudicial (protesto, reconhecimento do débito); **(D)** contra herdeiro de devedor solidário só prejudica os demais se a obrigação for indivisível; **(E)** a interrupção por um credor solidário aproveita aos demais.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#- Prescrição e decadência;]] — vizinho · o parágrafo único do art. 202 só diz que a prescrição interrompida recomeça; falta o art. 204, §3º
+> > - Prescrição e decadência; — vizinho · o parágrafo único do art. 202 só diz que a prescrição interrompida recomeça; falta o art. 204, §3º
 > > **Fonte:** resolução própria (CC, arts. 202 a 204); cofre `MATERIAS/P1 - Direito Civil.md:659`
 
 ### Q49
@@ -1104,7 +1104,7 @@
 > > Quatro das cinco alternativas são tipos penais reais com um número ou ente trocado.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#- Lei de Crimes Fiscais (Lei nº 10.028/2000)]] — marcado (callout `Prova anterior`)
+> > - Lei de Crimes Fiscais (Lei nº 10.028/2000) — marcado (callout `Prova anterior`)
 > > [[P1 - Penal#- Crimes contra as Finanças Públicas (arts. 359-A a 359-H do CP)]] — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:1678` a `:1685` e `MATERIAS/P1 - Penal.md` (heading acima; o trecho está no callout `Prova anterior` da nota)
 

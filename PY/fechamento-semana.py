@@ -36,10 +36,8 @@ SAIDA = pd.VAULT / "Painel" / "Fechamento da semana.md"
 # CONFIGURAÇÃO
 # ---------------------------------------------------------------------------
 # Desde 09/12/2026 (foco RFB), blocos e pontos vêm do frontmatter das notas de MATERIAS/ (`bloco` e
-# `pontos`, este = questões da prova FGV de 2023 para a RFB; ver RFB/RFB.md). Antes eram fixos aqui, na
-# régua do SEFAZ-RS (pesos do edital do RS, nota da LTE do RS, Fluência de Dados com 20 pontos).
-# Mudou o peso de uma matéria? Mude o `pontos` da nota. O painel Detalhes/Painel/Ganho potencial.md
-# (Dataview, só consulta) ainda tem os números antigos do RS.
+# `pontos`, desde 18/12/2026 = questões × peso do edital da RFB de 2026; ver RFB/RFB.md).
+# Mudou o peso de uma matéria? Mude o `pontos` da nota.
 
 
 def _regua_das_notas():
@@ -169,9 +167,19 @@ def calcular(hoje):
         n["peso_ordem"] = round(PESO_ERRO * n["necessidade"] / max_nec + PESO_EDITAL * lac_rel, 4)
 
     reforco = sorted(
-        [c for c in cads if c.acertos / c.total < pd.CORTE_ERRO],
+        [c for c in cads if c.acertos / c.total < pd.CORTE_ERRO and not fora_do_cofre(c.materia)],
         key=lambda c: c.acertos / c.total)
     return cads, blocos, por_bloco, notas, reforco, avisos, media
+
+
+# Matérias que saíram do cofre em 18/12/2026 (tag arquivo-pre-rfb): o Diario guarda o histórico, mas não
+# vira releitura nem reforço.
+FORA_DO_COFRE = ("casp", "direito financeiro", "direito civil", "direito empresarial", "matematica financeira",
+                 "legislacao tributaria estadual", "estatuto dos servidores do rs")
+
+
+def fora_do_cofre(materia):
+    return any(f in pd.sem_acento(materia or "").lower() for f in FORA_DO_COFRE)
 
 
 def texto_ausencia(h, stem):

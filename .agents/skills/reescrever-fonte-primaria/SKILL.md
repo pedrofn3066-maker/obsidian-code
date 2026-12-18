@@ -26,7 +26,7 @@ Pasta da skill: `.agents/skills/reescrever-fonte-primaria/` (os caminhos `script
 - **O que veio do curso e o cofre não tem na fonte vira pendência**, não fato: súmula, acórdão, tema de repercussão, lei fora do cofre. Um callout `[!warning]- Pendência` lista cada um como pista, sem dizer o que decidiu. Nunca afirme número de artigo, súmula ou prazo de memória.
 - **Confira o texto atual da lei contra a nota.** A nota antiga errou várias vezes (ver `armadilhas.md`), e leis mudam: o art. 92 do CP, por exemplo, foi alterado em 2024 e 2026.
 - **Não commite, não apague nada de `inbox/`, não mexa em `.raw/`.** Imagens em `Z IMG/` ficam onde estão, mesmo quando o embed sai da nota.
-- **Só FCC é treino** (desde 21/10/2026). Questões do IBAM ou de outras bancas entram só como diagnóstico em palavras próprias e link; nunca com as alternativas.
+- **Só FCC é treino** (desde 21/10/2026). Questões de outras bancas entram só como diagnóstico em palavras próprias e link; nunca com as alternativas.
 - Tabelas na margem, `<mark style="background:#fff88f">` no núcleo da regra, ⚠️ na pegadinha.
 
 ## Fluxo de cada bloco

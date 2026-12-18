@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-18
+situacao: acertou depois
+volta_em: 2026-12-20
 erros_heading: 3
 ---
 # registro da declaração, não o desembaraço

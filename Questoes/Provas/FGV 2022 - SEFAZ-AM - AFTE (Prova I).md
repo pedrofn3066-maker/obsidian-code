@@ -419,7 +419,7 @@
 > > Juros de 65.000 − 50.000 = 15.000 sobre 50.000: <mark style="background:#fff88f">30%</mark> (D).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Juros Reais x Aparentes;]] — marcado (callout `Prova anterior`)
+> > - Juros Reais x Aparentes; — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (cálculo conferido em Python)
 
 ### Q22
@@ -439,7 +439,7 @@
 > > Pela fórmula de Fisher, 1,30/1,08 = 1,2037: taxa real de <mark style="background:#fff88f">aproximadamente 20%</mark> (D). **(A)** é a diferença simples feita errada; subtrair 30 − 8 daria 22%, que não é a taxa real.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Juros Reais x Aparentes;]] — marcado (callout `Prova anterior`)
+> > - Juros Reais x Aparentes; — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (cálculo conferido em Python)
 
 ### Q23
@@ -599,7 +599,7 @@
 > > Fim do 1º mês: 10.200 − 5.000 = 5.200. Fim do 2º: <mark style="background:#fff88f">5.200 × 1,02 = 5.304</mark> (A).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] — marcado (callout `Prova anterior`)
+> > - Juros Simples e Compostos; — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (cálculo conferido em Python)
 
 ### Q31
@@ -1026,8 +1026,8 @@
 > > Conforme o gabarito, **(A)**: tratada a obrigação como indivisível, o devedor se libera pagando a um dos credores que dê <mark style="background:#fff88f">caução de ratificação</mark> dos demais (art. 260, II), e o contrato admitia o pagamento direto a uma das credoras. **(C)** e **(E)** negam eficácia perante Tereza; **(B)** e **(D)** exigem anuência que a lei não exige. Ressalva: dívida em dinheiro é, em regra, divisível; o gabarito definitivo partiu da indivisibilidade.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Das Obrigações Divisíveis e Indivisíveis (arts. 257 a 263)]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Civil#Do Pagamento (arts. 304 a 333)]] — vizinho
+> > Das Obrigações Divisíveis e Indivisíveis (arts. 257 a 263) — marcado (callout `Prova anterior`)
+> > Do Pagamento (arts. 304 a 333) — vizinho
 > > **Fonte:** resolução própria (CC, art. 260; a nota não traz o artigo)
 
 ### Q52
@@ -1047,7 +1047,7 @@
 > > **(C)** o inadimplemento <mark style="background:#fff88f">por si só</mark> não é abuso da personalidade (art. 50). **(A)**, **(B)** e **(E)** tratam a crise como abuso ou desvio; **(D)** inventa critério de patrimônio dos sócios.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Desconsideração da Personalidade Jurídica]] — marcado (callout `Prova anterior`)
+> > Desconsideração da Personalidade Jurídica — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:625`
 
 ### Q53
@@ -1067,7 +1067,7 @@
 > > **(D)** Adriana perdeu o bem por ato de autoridade fundado em direito anterior (furto): há evicção, e o art. 450 garante o preço, as despesas do contrato e as <mark style="background:#fff88f">custas judiciais e honorários</mark>. **(B)** tira custas e honorários; **(C)** nega a evicção por ser apreensão administrativa; **(A)** e **(E)** isentam o alienante, que responde por força de lei.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Formação e extinção dos contratos (arts. 427 a 480)]] — marcado (callout `Prova anterior`)
+> > Formação e extinção dos contratos (arts. 427 a 480) — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 447 e 450; a evicção não está na nota)
 
 ### Q54
@@ -1091,7 +1091,7 @@
 > > **(C)** V–F–F: o 1º item é o art. 1º; o 2º contraria o art. 2º, § 2º (a lei nova a par das já existentes <mark style="background:#fff88f">não revoga nem modifica</mark>); o 3º contraria o art. 1º, § 3º (o prazo corre da <mark style="background:#fff88f">nova publicação</mark>).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#1. LINDB - LEI DE INTRODUÇÃO ÀS NORMAS DO DIREITO BRASILEIRO]] — marcado (callout `Prova anterior`)
+> > 1. LINDB - LEI DE INTRODUÇÃO ÀS NORMAS DO DIREITO BRASILEIRO — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:112` (art. 1º, § 3º) e `:193` (art. 2º, § 2º)
 
 ### Q55
@@ -1115,8 +1115,8 @@
 > > **(D)** II e III. **I** é falso: o ordenamento admite <mark style="background:#fff88f">indenização por ato lícito</mark> (estado de necessidade, arts. 188, II, 929 e 930) e responsabilidade objetiva. **II** e **III** descrevem a regra e o conceito de ato ilícito (art. 186).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#- Atos ilícitos;]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Civil#Responsabilidade civil — fundamentos (arts. 927 a 931)]] — vizinho
+> > - Atos ilícitos; — marcado (callout `Prova anterior`)
+> > Responsabilidade civil — fundamentos (arts. 927 a 931) — vizinho
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:2009` (art. 186) + resolução própria (arts. 929 e 930)
 
 ### Q56
@@ -1140,7 +1140,7 @@
 > > **(B)** só II: a responsabilidade do empregador é <mark style="background:#fff88f">objetiva</mark> (art. 933), mas depende de o empregado ter agido com culpa. **I** erra ao dizer que Anderson responde objetivamente; **III** dispensa a culpa do empregado.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Responsabilidade por fato de terceiro, de animais e de coisas (arts. 932 a 938)]] — marcado (callout `Prova anterior`)
+> > Responsabilidade por fato de terceiro, de animais e de coisas (arts. 932 a 938) — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:2050` (art. 932) + resolução própria (art. 933)
 
 ### Q57
@@ -1160,7 +1160,7 @@
 > > **(E)** o menor de 18 e maior de 16 <mark style="background:#fff88f">pode ser mandatário</mark> (art. 666); agindo nos limites dos poderes, obriga João perante ABC. **(A)**, **(B)** e **(C)** invalidam o mandato ou o contrato pela idade; **(D)** a aceitação pode ser tácita, pelo começo de execução (art. 659).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Mandato, comissão, agência e corretagem (arts. 653 a 729)]] — marcado (callout `Prova anterior`)
+> > Mandato, comissão, agência e corretagem (arts. 653 a 729) — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 659 e 666; a nota não traz esses artigos)
 
 ### Q58
@@ -1180,7 +1180,7 @@
 > > **(D)** o pagamento a Alexandre não vale: cônjuge <mark style="background:#fff88f">não representa o outro</mark> sem outorga de poderes (art. 308), com ou sem ruptura do casamento. **(A)** e **(E)** o tratam como representante ou credor solidário; **(B)** não há aparência de credor; **(C)** acerta a invalidade pelo motivo errado.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Do Pagamento (arts. 304 a 333)]] — marcado (callout `Prova anterior`)
+> > Do Pagamento (arts. 304 a 333) — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:1511` (art. 308)
 
 ### Q59
@@ -1321,7 +1321,7 @@
 > > **(D)** o art. 279 entrega a aprovação ao órgão que autoriza a <mark style="background:#fff88f">alienação de bens do ativo não circulante</mark>, que, no silêncio do estatuto, é o conselho de administração (art. 142, VIII). **(B)** acerta a conclusão com o fundamento errado; **(A)**, **(C)** e **(E)** negam a competência do conselho.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Administração: conselho de administração e diretoria]] — marcado (callout `Prova anterior`)
+> > Administração: conselho de administração e diretoria — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Empresarial.md:3162` (art. 142) + resolução própria (art. 279)
 
 ### Q66
@@ -1344,8 +1344,8 @@
 > > O gabarito definitivo é C, com o fundamento do quórum de 3/4. Pelo texto atual do art. 1.076, a alteração do contrato pede mais da metade do capital: a conclusão da (C) se mantém, o fundamento não. Fora do simulado.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Sociedade limitada: deliberações dos sócios]] — aviso `Gabarito × nota`
-> > [[P1 - Direito Empresarial#Sociedade simples: resolução em relação a um sócio e dissolução]] — vizinho
+> > Sociedade limitada: deliberações dos sócios — aviso `Gabarito × nota`
+> > Sociedade simples: resolução em relação a um sócio e dissolução — vizinho
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Empresarial.md:2063` (art. 1.076, texto vigente) e `:1768` (art. 1.035)
 
 ### Q67
@@ -1389,7 +1389,7 @@
 > > **(A)** a apresentação foi feita dentro dos <mark style="background:#fff88f">30 dias</mark> (7/3 a 5/4): o arquivamento retroage à data da assinatura, e os atos praticados são regulares. **(B)** e **(D)** erram o prazo; **(C)** a Junta é o órgão certo; **(E)** a limitada pode ser unipessoal (art. 1.052, § 1º).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Registro: onde cada tipo se vincula e quando o ato vale contra terceiros]] — marcado (callout `Prova anterior`)
+> > Registro: onde cada tipo se vincula e quando o ato vale contra terceiros — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Empresarial.md:1006` (art. 1.151)
 
 ### Q69
@@ -1409,7 +1409,7 @@
 > > **(D)** 1 ano da <mark style="background:#fff88f">publicação</mark> (30/9/2021) para o crédito vencido da Fiação Anori e 1 ano do <mark style="background:#fff88f">vencimento</mark> (31/8/2022) para o da Cooperativa. As demais trocam o prazo (6 meses) ou o termo inicial (arquivamento, alienação).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Alienação do estabelecimento: efeitos, sucessão e concorrência]] — marcado (callout `Prova anterior`)
+> > Alienação do estabelecimento: efeitos, sucessão e concorrência — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Empresarial.md:2565` (art. 1.146)
 
 ### Q70
@@ -1429,6 +1429,6 @@
 > > **(B)** na <mark style="background:#fff88f">transformação</mark> a sociedade só muda de tipo, e na <mark style="background:#fff88f">incorporação</mark> uma absorve as outras: nenhuma sociedade nasce. A fusão sempre cria sociedade nova e a cisão pode criar, por isso as demais erram.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Transformação, incorporação e fusão]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Empresarial#Transformação, incorporação, fusão e cisão (S.A.)]] — vizinho
+> > Transformação, incorporação e fusão — marcado (callout `Prova anterior`)
+> > Transformação, incorporação, fusão e cisão (S.A.) — vizinho
 > > **Fonte:** resolução própria (CC, arts. 1.113 a 1.119; Lei 6.404/1976, arts. 220 a 229)

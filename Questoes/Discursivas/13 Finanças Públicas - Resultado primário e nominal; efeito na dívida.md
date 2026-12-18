@@ -12,7 +12,6 @@ nota_propria:
 
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: NFSP e tipos de déficit
-> - [[P1 - Direito Financeiro#Classificação da Receita por Identificador de Resultado Primário]]: receita primária × financeira
 
 ## Enunciado
 

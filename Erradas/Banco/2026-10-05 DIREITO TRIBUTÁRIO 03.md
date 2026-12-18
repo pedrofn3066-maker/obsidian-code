@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 7
+erros_heading: 6
 ---
 # 🔁 já resolvida em [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20|Q20 da prova (Taxas, ITBI, COSIP e imunidade: a sentença incorreta)]]
 

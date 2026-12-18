@@ -1,6 +1,6 @@
 ---
 name: ancora
-description: Cria 1 mnemônica curta ou regra de bolso para listas chatas e prazos (ex. Estatuto RS LC 10.098, CTN, LC 87/96), sem textão.
+description: Cria 1 mnemônica curta ou regra de bolso para listas chatas e prazos (ex. Lei 8.112/90, CTN, Regulamento Aduaneiro), sem textão.
 metadata:
   copilot-enabled-agents: opencode,gemini,claude,codex
 ---
@@ -11,9 +11,9 @@ Paths relativos à raiz do cofre (`nexus/`). Somente leitura. Use quando o Pedro
 
 ## Passo 1 — conferir os itens/prazos exatos
 
-1. Se o Pedro não colou a lista/prazos no chat, busque no cofre (`MATERIAS/`, `Detalhes/SEFAZ RS/`, `wiki/`):
+1. Se o Pedro não colou a lista/prazos no chat, busque no cofre (`MATERIAS/`, `RFB/`, `wiki/`):
    ```bash
-   grep -rniE --include='*.md' 'termo.{1,2}chave' MATERIAS "SEFAZ RS" wiki | cut -c1-160
+   grep -rniE --include='*.md' 'termo.{1,2}chave' MATERIAS RFB wiki | cut -c1-160
    ```
 2. Leia apenas o trecho exato (~25 linhas com `offset`/`limit`) para não inventar nem omitir item ou prazo.
 

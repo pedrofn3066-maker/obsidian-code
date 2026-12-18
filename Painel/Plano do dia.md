@@ -113,22 +113,21 @@ Ao lado de cada item vai a **skill sugerida**: *Ler* → `/aula` (ou `/absorver-
 ## Meta do Guruja (desligada em 14/11/2026)
 
 > [!warning] Desligada
-> O Pedro saiu do Guruja em 14/11/2026. `ativa: não` no frontmatter de [[Meta Guruja]] faz o plano ignorar a nota; o código continua no script e volta com `ativa: sim`. O texto abaixo descreve como funcionava.
+> O Pedro saiu do Guruja em 14/11/2026. `ativa: não` no frontmatter de Meta Guruja faz o plano ignorar a nota; o código continua no script e volta com `ativa: sim`. O texto abaixo descreve como funcionava.
 
 
-O plano junta a meta semanal do Guruja ao roteiro do cofre, para fechar as duas na mesma semana. O estado fica em [[Meta Guruja]] (`SEFAZ RS/`): qual captura vale, a janela (`inicio`/`fim`), os números já feitos (`feitas`, as bolinhas verdes) e a agenda.
+O plano junta a meta semanal do Guruja ao roteiro do cofre, para fechar as duas na mesma semana. O estado fica em Meta Guruja (`SEFAZ RS/`): qual captura vale, a janela (`inicio`/`fim`), os números já feitos (`feitas`, as bolinhas verdes) e a agenda.
 
 - **Topo do plano:** quantas atividades foram feitas, quantas faltam e quantos minutos de tempo ideal restam até o fim da janela. Atividade sem slot na janela aparece em vermelho: adie no Guruja ou troque um slot na agenda.
 - **Em cada slot:** bloco **Meta Guruja (primeiro)** com o caderno do TEC (número, link, questões, tempo ideal e máximo, banca), os assuntos e o link da atividade no Guruja (bizu). O roteiro do cofre vem depois, no tempo que sobra (o tempo da meta sai do orçamento do slot).
 - **Onde cada atividade cai:** pela agenda da nota; sem agenda, no primeiro slot de hoje até o fim da janela cuja matéria bate com a disciplina e onde o tempo ideal cabe (`DISCIPLINA_GURUJA` no script). Agenda de dia que já passou não vale: a pendente volta para essa distribuição.
 - **Troca:** a coluna Troca da agenda tira o roteiro próprio do slot especial (ex.: Discursiva) naquele dia.
-- **Meta nova:** capture com o favorito 🗓️ Guruja Meta e salve em `inbox/` (desde 10/11/2026 o favorito baixa um JSON: converta com `python3 PY/guruja-meta-json.py ~/Downloads/guruja-meta-<data>.json`, que grava a captura em Markdown no `inbox/`); depois, em [[Meta Guruja]], troque `captura`, `meta`, `inicio` e `fim`, zere `feitas` e limpe a agenda. Caderno de banca Geral conta para a meta, não como amostra do estilo FCC.
 
 ## Fechamento de domingo
 
 **[▶ Gerar o fechamento da semana](obsidian://shell-commands/?vault=nexus&execute=fechasemana01)** — ou `Cmd+P` → *Execute: Fechamento da semana*. Mostra uma notificação com a prioridade e os rodízios; se não for domingo, ela avisa.
 
-Rode no slot de fechamento do domingo — pelo botão ou, no terminal, `python3 "$HOME/Documents/nexus/PY/fechamento-semana.py"` (só depois de registrar o simulado e a correção). Ele congela, para a semana que começa na segunda, o que o [[Ganho potencial]], a [[Fila de reforço]] e o edital dizem e grava em [[Fechamento da semana]]. `--dry-run` só imprime; não grava.
+Rode no slot de fechamento do domingo — pelo botão ou, no terminal, `python3 "$HOME/Documents/nexus/PY/fechamento-semana.py"` (só depois de registrar o simulado e a correção). Ele congela, para a semana que começa na segunda, o que o Ganho potencial, a [[Fila de reforço]] e o edital dizem e grava em [[Fechamento da semana]]. `--dry-run` só imprime; não grava.
 
 A grade continua sendo o piso — a matéria de cada slot não muda. O plano do dia lê o fechamento em três pontos:
 
@@ -136,7 +135,7 @@ A grade continua sendo o piso — a matéria de cada slot não muda. O plano do 
 - **Ordem dos tópicos** num slot com mais de uma nota: score × (1 + 0,5 × `peso_ordem`), onde `peso_ordem` mistura erro em questões dos últimos 30 dias (70%) e lacuna do edital (30%, a média de (5 − dom)/5 ponderada pelo peso VINTEUM). Nota sem caderno não some do ranking: o edital cobre.
 - **Cota:** os 3 primeiros blocos do Ganho potencial ganham +1 item em *Fazer questões* e em *Revisar*.
 
-O acerto de cada bloco é suavizado com 60 questões fantasma na média geral: bloco com 24 questões não sobe nem some por acaso, e bloco sem caderno usa a média (aparece como "sem dado"). O ranking do plano pode divergir do painel [[Ganho potencial]] (Dataview, sem suavização) — é de propósito.
+O acerto de cada bloco é suavizado com 60 questões fantasma na média geral: bloco com 24 questões não sobe nem some por acaso, e bloco sem caderno usa a média (aparece como "sem dado"). O ranking do plano pode divergir do painel Ganho potencial (Dataview, sem suavização) — é de propósito.
 
 A **Fila de reforço** já entrava no plano ao vivo, por tópico (seção *Revisar*, mesmo corte de 70%); o fechamento só registra o mapa da semana. Erro novo de terça continua entrando no dia seguinte.
 
@@ -160,7 +159,7 @@ Cada item traz o tópico (nome do checklist VINTEUM), `→` o heading da nota on
 
 A Agenda só **mostra**: a ordem dos itens continua vindo de peso, erro e esquecimento, porque é texto livre e a matéria com Agenda mais detalhada passaria na frente sem ter mais peso. Seção sem link de nota e sem título reconhecível sai no fim do `--texto` ("Agenda sem [[Nota#Heading]]"). O código está em `ler_agenda`, `agenda_do_item` e `metodo` do `PY/plano-dia.py`.
 
-**Ler** — o heading não tem conteúdo escrito (menos de 3 linhas reais, sem contar tracker, link do TEC e tag), ou nem existe heading correspondente. Ordena por peso × lacuna, onde lacuna = (5 − dom) ÷ 5 e `dom 0` conta como lacuna cheia. Erro recente num tópico sem nada escrito **dobra** a prioridade: é o erro que não virou nota. Fica fora da lista o tópico com `dom ≥ 4` ou testado nos últimos 30 dias sem erro — ali o que falta é transcrição, não leitura (isso é [[Cobertura VINTEUM]]).
+**Ler** — o heading não tem conteúdo escrito (menos de 3 linhas reais, sem contar tracker, link do TEC e tag), ou nem existe heading correspondente. Ordena por peso × lacuna, onde lacuna = (5 − dom) ÷ 5 e `dom 0` conta como lacuna cheia. Erro recente num tópico sem nada escrito **dobra** a prioridade: é o erro que não virou nota. Fica fora da lista o tópico com `dom ≥ 4` ou testado nos últimos 30 dias sem erro — ali o que falta é transcrição, não leitura (isso é Cobertura VINTEUM).
 
 **Fazer questões** — tem conteúdo escrito e **nenhum caderno desde que foi escrito**: estudado e nunca testado, ou reescrito depois do último teste. Ordena por peso × lacuna × 1,5.
 
@@ -229,7 +228,7 @@ Para conferir o que o script leu: `python3 PY/plano-dia.py --diag-santos` (Check
 > O git blame dá a data do commit que trouxe a linha, não o momento em que você escreveu. Commit de recuperação atrasa a data (o mesmo furo documentado no [[S1 - Revisão de ontem]]); conteúdo ainda não commitado conta como hoje. Isso só desloca a fronteira entre "Fazer questões" e "Revisar" em um ou dois dias.
 
 > [!note]- Qual `dom` entra, e por que não o do heading
-> Entra o `dom` do checklist (desempenho no TEC). O `[dom::]` da linha `status` de cada heading ficou em 0 como valor neutro em quase todo o vault (ver [[Cobertura VINTEUM]]) e não diferencia nada; o que o script usa do corpo é a **existência de conteúdo**. Em notas sem checklist VINTEUM — Administração e Governança Pública, Administração Geral, Micro e Finanças Públicas, P2 Finanças Públicas — cada heading com tracker vale o mesmo, e a ordem sai só do estado (erro, escrito, testado).
+> Entra o `dom` do checklist (desempenho no TEC). O `[dom::]` da linha `status` de cada heading ficou em 0 como valor neutro em quase todo o vault (ver Cobertura VINTEUM) e não diferencia nada; o que o script usa do corpo é a **existência de conteúdo**. Em notas sem checklist VINTEUM — Administração e Governança Pública, Administração Geral, Micro e Finanças Públicas, P2 Finanças Públicas — cada heading com tracker vale o mesmo, e a ordem sai só do estado (erro, escrito, testado).
 
 > [!warning]- Tempo, link do TEC e material são estimativas e mapeamentos manuais
 > Os minutos por item são chute razoável, não medição: se você leva 40 min num tópico de Ler, o roteiro vai parecer otimista. O casamento tópico → assunto do TEC é heurístico (às vezes escolhe um filho estreito, como "Transparência da Gestão Fiscal" para um bloco inteiro da LRF); confira o código antes de montar o caderno, e regere a árvore com `python3 PY/tec-arvore.py --gravar` quando o TEC mudar. O chip **TEC · assunto** é o primeiro link `tecconcursos` sob o heading — nas notas atuais é o `Resumo tec:`, a página do assunto, não um filtro de questões pronto. O **Material** depende do `MATERIAL_POR_NOTA` (por exemplo, `P2 - CASP` aponta para a pasta `DIREITO FINANCEIRO` porque o MCASP mora lá); nota fora do mapa não mostra material. E o remédio por `erro_tipo` só existe para caderno em que você preencheu o campo — hoje 28 dos 73 cadernos (mais de um terço) estão com ele vazio.
@@ -239,4 +238,4 @@ Para conferir o que o script leu: `python3 PY/plano-dia.py --diag-santos` (Check
 
 ## O que ele não substitui
 
-Ele decide **dentro** do slot que a grade já decidiu. Qual bloco merece mais slots continua sendo [[Ganho potencial]]; o recall de 24h continua sendo o [[S1 - Revisão de ontem]]; a releitura do resumo inteiro continua sendo a [[Agenda de releitura]].
+Ele decide **dentro** do slot que a grade já decidiu. Qual bloco merece mais slots continua sendo Ganho potencial; o recall de 24h continua sendo o [[S1 - Revisão de ontem]]; a releitura do resumo inteiro continua sendo a [[Agenda de releitura]].

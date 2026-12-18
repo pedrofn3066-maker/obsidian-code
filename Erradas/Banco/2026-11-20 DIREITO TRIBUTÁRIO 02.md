@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P2"
 situacao: dominado
 volta_em: 2026-12-07
-erros_heading: 7
+erros_heading: 6
 ---
 # fato gerador só no registro no RGI
 

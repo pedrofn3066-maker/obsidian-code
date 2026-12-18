@@ -15,7 +15,7 @@ Existe porque a divisão em notas não corresponde à divisão em disciplinas. T
 | --- | --- | --- | --- |
 | [[P1 - Contabilidade Geral]] | 218 | 26 tópicos, "Contabilidade Geral e Avançada" | roteador da **Prova I** — os 10 headings apontam para a Avançada e o CASP, sem duplicar conteúdo |
 | [[P2 - Contabilidade Avançada e de Custos]] | 1432 | **os mesmos 26 tópicos** + 10 próprios de Custos | quase todo o conteúdo de contabilidade do vault |
-| [[P2 - CASP]] | 268 | 12 tópicos próprios | parcial |
+| P2 - CASP | 268 | 12 tópicos próprios | parcial |
 
 <mark style="background:#fff88f">Contabilidade Geral e Contabilidade Avançada carregam a mesma lista de 26 tópicos</mark> — mesmos percentuais, mesmos `dom`, zero divergência. O guia VINTEUM trata "Contabilidade Geral e Avançada" como uma disciplina só; o vault a partiu em duas notas e duplicou o checklist. A nota de Geral ficou com a lista e sem o conteúdo.
 
@@ -27,12 +27,12 @@ Os 26 tópicos da lista compartilhada, em ordem de peso. "Avançada" é sempre [
 
 | Tópico                                             | %    | Onde                                                                                                                                                                                                      |
 | -------------------------------------------------- | ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Provisões, Passivos e Ativos Contingentes (CPC 25) | 7,1% | [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)\|Avançada]] · ângulo público em [[P2 - CASP#- Provisões, passivos e ativos contingentes\|CASP]] |
+| Provisões, Passivos e Ativos Contingentes (CPC 25) | 7,1% | [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)\|Avançada]] · ângulo público em CASP |
 | Investimentos Avaliados pelo Custo ou MEP          | 6,9% | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);\|Avançada]]                                                                                                                       |
-| Demonstração de Fluxo de Caixa (DFC)               | 6,6% | [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)\|Avançada]] · [[P2 - CASP#- DFC\|CASP]]                                                                               |
-| Balanço Patrimonial (BP)                           | 5,6% | [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;\|Avançada]] · [[P2 - CASP#- BP\|CASP]]                                                                                                   |
+| Demonstração de Fluxo de Caixa (DFC)               | 6,6% | [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)\|Avançada]] · CASP                                                                               |
+| Balanço Patrimonial (BP)                           | 5,6% | [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;\|Avançada]] · CASP                                                                                                   |
 | CPC 16 — Estoques                                  | 4,6% | [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)\|Avançada]]                                                                                                                                 |
-| Depreciação, Amortização e Exaustão                | 4,6% | [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;\|Avançada]] · [[P2 - CASP#- Depreciação\|CASP]]                                                                          |
+| Depreciação, Amortização e Exaustão                | 4,6% | [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;\|Avançada]] · CASP                                                                          |
 | Ativo Imobilizado                                  | 4,4% | [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);\|Avançada]]                                                                                                                             |
 | Estrutura Conceitual Básica (CPC 00)               | 4,1% | [[P2 - Contabilidade Avançada e de Custos#- Contabilidade Básica;\|Avançada]]                                                                                                                             |
 | Instrumentos Financeiros                           | 4,1% | [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);\|Avançada]]                                                                                                                |
@@ -68,32 +68,32 @@ O Bloco C foi preenchido em 2026-09-09: [[P2 - Contabilidade Avançada e de Cust
 
 ## CASP — o ângulo do setor público
 
-[[P2 - CASP]] tem checklist próprio de 12 tópicos e trata o mesmo objeto por outra ótica. **Os 12 têm conteúdo desde 2026-09-10**, com fontes trazidas especificamente para isso: [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Possati, Estratégia Concursos, 2018), a **norma oficial da NBC TSP 34** (CFC, 2021), o **MCASP 11ª edição** (STN) e o **MIC 2ª edição** (STN).
+P2 - CASP tem checklist próprio de 12 tópicos e trata o mesmo objeto por outra ótica. **Os 12 têm conteúdo desde 2026-09-10**, com fontes trazidas especificamente para isso: [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Possati, Estratégia Concursos, 2018), a **norma oficial da NBC TSP 34** (CFC, 2021), o **MCASP 11ª edição** (STN) e o **MIC 2ª edição** (STN).
 
 | Tópico | % | Fonte |
 | --- | --- | --- |
-| Conceitos, Objeto, Objetivos e Campo de Aplicação | 10,9% | [[P2 - CASP#- NBC TSP - Estrutura Conceitual\|Esquematizadas]] |
-| NBC TSP 34 — Custos no Setor Público | 10,9% | [[P2 - CASP#- NBC TSP 34\|norma oficial + MIC]] |
-| Provisões, Passivos e Ativos Contingentes | 6,3% | [[P2 - CASP#- Provisões, passivos e ativos contingentes\|Esquematizadas]] — comparar com [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)\|CPC 25 privado]] |
-| Plano de Contas (PCASP) | 6,3% | [[P2 - CASP#- PCASP e escrituração contábil pública\|MCASP]] |
-| Balanço Orçamentário | 6,3% | [[P2 - CASP#- Balanço Orçamentário\|MCASP]] |
-| Demonstração de Fluxo de Caixa | 5,6% | [[P2 - CASP#- DFC\|Esquematizadas]] — comparar com [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)\|DFC privada]] |
-| Regimes Orçamentário e Patrimonial e Exercício Financeiro | 4,9% | [[P2 - CASP#- Regimes orçamentário e patrimonial\|escrito em 2026-09-09]], com [[P2 - CASP#- Variação patrimonial\|Variação Patrimonial (VPA/VPD)]] ao lado |
-| Redução ao Valor Recuperável | 4,0% | [[P2 - CASP#- Redução ao valor recuperável\|Esquematizadas]] — comparar com [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);\|CPC 01 privado]] |
-| Balanço Patrimonial | 4,0% | [[P2 - CASP#- BP\|Esquematizadas]] — comparar com [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;\|BP privado]] |
-| Ativo Imobilizado | 3,6% | [[P2 - CASP#- Imobilizado\|Esquematizadas]] — comparar com [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);\|CPC 27 privado]] |
-| Depreciação, Amortização e Exaustão | 3,6% | [[P2 - CASP#- Depreciação\|Esquematizadas + MCASP]] — comparar com [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;\|CPC 27 privado]] |
-| Patrimônio Público | 3,3% | [[P2 - CASP#- Patrimônio público\|Lei 4.320/1964 + MCASP]] |
+| Conceitos, Objeto, Objetivos e Campo de Aplicação | 10,9% | Esquematizadas |
+| NBC TSP 34 — Custos no Setor Público | 10,9% | norma oficial + MIC |
+| Provisões, Passivos e Ativos Contingentes | 6,3% | Esquematizadas — comparar com [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)\|CPC 25 privado]] |
+| Plano de Contas (PCASP) | 6,3% | MCASP |
+| Balanço Orçamentário | 6,3% | MCASP |
+| Demonstração de Fluxo de Caixa | 5,6% | Esquematizadas — comparar com [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)\|DFC privada]] |
+| Regimes Orçamentário e Patrimonial e Exercício Financeiro | 4,9% | escrito em 2026-09-09, com Variação Patrimonial (VPA/VPD) ao lado |
+| Redução ao Valor Recuperável | 4,0% | Esquematizadas — comparar com [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);\|CPC 01 privado]] |
+| Balanço Patrimonial | 4,0% | Esquematizadas — comparar com [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;\|BP privado]] |
+| Ativo Imobilizado | 3,6% | Esquematizadas — comparar com [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);\|CPC 27 privado]] |
+| Depreciação, Amortização e Exaustão | 3,6% | Esquematizadas + MCASP — comparar com [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;\|CPC 27 privado]] |
+| Patrimônio Público | 3,3% | Lei 4.320/1964 + MCASP |
 
 <mark style="background:#fff88f">Duas correções que só apareceram ao escrever contra fonte real:</mark> o callout de lacuna que existia em Depreciação apostava que "bens de uso comum não depreciam" e que a vida útil viria de "tabela do MCASP" — **os dois errados**. Bens de infraestrutura depreciam normalmente; a tabela de vida útil é **estabelecida pelo próprio ente**, não imposta pela STN. E o callout de DFC apostava em classificação por "natureza orçamentária" — também errado: a estrutura pública usa as mesmas três atividades da privada. Ambos os callouts foram substituídos e as suposições marcadas como corrigidas nas próprias notas.
 
-Fora do checklist principal, ainda com conteúdo: [[P2 - CASP#- Aspectos de CASP\|Aspectos de CASP]] (Bloco A) e agora também [[P2 - CASP#NBC TSP 17 — Demonstrações Contábeis Consolidadas\|NBC TSP 17]] e [[P2 - CASP#NBC TSP 16 — Demonstrações Contábeis Separadas\|NBC TSP 16]] (preenchidas em 2026-09-23, fontes CFC). Ainda vazios e fora do checklist de 12: o restante do `Bloco C` (Receita de Transações, Custos de empréstimos, Propriedade para investimento, Transação subsequente, Outras NBC TSPs, Procedimentos contábeis específicos) — não pesam no checklist de 12, mas cobrem NBC TSPs que a prova pode citar de raspão. ⚠️ Esta linha pode estar desatualizada quanto a Balanço Financeiro/Introdução às DCs/DMPL/Notas explicativas do Bloco D — conferir contra a nota antes de tratar como vazio.
+Fora do checklist principal, ainda com conteúdo: Aspectos de CASP (Bloco A) e agora também NBC TSP 17 e NBC TSP 16 (preenchidas em 2026-09-23, fontes CFC). Ainda vazios e fora do checklist de 12: o restante do `Bloco C` (Receita de Transações, Custos de empréstimos, Propriedade para investimento, Transação subsequente, Outras NBC TSPs, Procedimentos contábeis específicos) — não pesam no checklist de 12, mas cobrem NBC TSPs que a prova pode citar de raspão. ⚠️ Esta linha pode estar desatualizada quanto a Balanço Financeiro/Introdução às DCs/DMPL/Notas explicativas do Bloco D — conferir contra a nota antes de tratar como vazio.
 
-⚠️ **Vault hygiene:** [[P2 - CASP#- Regimes orçamentário e patrimonial\|Regimes orçamentário e patrimonial]] carrega uma imagem em base64 embutida de ~73 KB — infla o tamanho do arquivo e pode poluir buscas por texto na nota. Não é urgente, mas vale extrair para um arquivo de imagem se a nota crescer mais.
+⚠️ **Vault hygiene:** Regimes orçamentário e patrimonial carrega uma imagem em base64 embutida de ~73 KB — infla o tamanho do arquivo e pode poluir buscas por texto na nota. Não é urgente, mas vale extrair para um arquivo de imagem se a nota crescer mais.
 
 ## O que as provas mostram
 
-De [[Leitura de provas anteriores]] — as três provas separam contabilidade de formas diferentes, e a separação é o que revela onde está o buraco:
+De Leitura de provas anteriores — as três provas separam contabilidade de formas diferentes, e a separação é o que revela onde está o buraco:
 
 | Prova | Como agrupou | Resultado |
 | --- | --- | --- |
@@ -115,12 +115,10 @@ Levantados em 2026-09-10. Este mapa é curado, não calculado — confira antes 
 - **CASP inteiro preenchido em 2026-09-10** — os 12 tópicos do checklist têm conteúdo, com quatro fontes trazidas especificamente para isso (ver seção CASP acima).
 - **Um arquivo, duas disciplinas:** [[P2 - Contabilidade Avançada e de Custos]] tem 1432 linhas e duas tabelas VINTEUM. Dividir facilitaria navegação e faria os painéis medirem Avançada e Custos separadamente — hoje ambas caem no mesmo `bloco`.
 - **Duas lacunas de lastro:** hierarquia de níveis do CPC 46 e atos e fatos administrativos não existem no guia VINTEUM; precisam vir do TEC ou do Estratégia.
-- **Fontes RFB/FGV mapeadas em 2026-12-05 (`RFB/Contabilidade Geral/`, 12 fichas `nao-lido`, e `RFB/Contabilidade Pública/`, 10 fichas `nao-lido`):** as lacunas acima (atos e fatos administrativos em [[01 - Atos e Fatos Contábeis, Escrituração e Contabilidade Básica]], hierarquia de níveis do CPC 46 em [[03 - Mensuração a Valor Justo (CPC 46) e Subvenção Governamental (CPC 07)]]) e a bateria de exercícios FGV de Análise das Demonstrações em [[02 - Análise das Demonstrações Contábeis (Horizontal, Vertical e Índices)]] já têm fonte convertida em `inbox/RFB/Contabilidade-Geral/md/`. Em Contabilidade Pública (`inbox/RFB/Contabilidade-Publica/md/`), foram mapeadas a lacuna de `NBC TSP 30–33` ([[01 - Instrumentos Financeiros no Setor Público (NBC TSP 30, 31, 32 e 33)]]), DVP/DMPL/Notas Explicativas ([[02 - DCASP - DVP, DFC, DMPL e Notas Explicativas]]) e PCO/LRF, com ressalva de conferir MCASP 9ª vs. 11ª edição nos PDFs 3, 6, 12 e 13 durante o fichamento.
+- **Fontes RFB/FGV mapeadas em 2026-12-05 (`RFB/Contabilidade Geral/`, 12 fichas `nao-lido`, e `RFB/Contabilidade Pública/`, 10 fichas `nao-lido`):** as lacunas acima (atos e fatos administrativos em [[01 - Atos e Fatos Contábeis, Escrituração e Contabilidade Básica]], hierarquia de níveis do CPC 46 em [[03 - Mensuração a Valor Justo (CPC 46) e Subvenção Governamental (CPC 07)]]) e a bateria de exercícios FGV de Análise das Demonstrações em [[02 - Análise das Demonstrações Contábeis (Horizontal, Vertical e Índices)]] já têm fonte convertida em `inbox/RFB/Contabilidade-Geral/md/`. Em Contabilidade Pública (`inbox/RFB/Contabilidade-Publica/md/`), foram mapeadas a lacuna de `NBC TSP 30–33` (01 - Instrumentos Financeiros no Setor Público (NBC TSP 30, 31, 32 e 33)), DVP/DMPL/Notas Explicativas (02 - DCASP - DVP, DFC, DMPL e Notas Explicativas) e PCO/LRF, com ressalva de conferir MCASP 9ª vs. 11ª edição nos PDFs 3, 6, 12 e 13 durante o fichamento.
 
 ## Notas relacionadas
 
-- [[MOC - Direito Tributário]] · [[MOC - Legislação Tributária Estadual]] — os outros mapas
-- [[Cobertura VINTEUM]] — a versão calculada e ao vivo desta análise de gaps, para o vault inteiro
-- [[Leitura de provas anteriores]] — de onde vêm os resultados de prova acima
+- [[MOC - Direito Tributário]] · MOC - Legislação Tributária Estadual — os outros mapas
 - [[ERRO CONTABILIDADE AVANÇADA]] · cadernos no `Diario` com `bloco: Cont. Avançada e de Custos` e `Cont. Geral e Pública`
 - Fichas temáticas RFB/FGV (status `nao-lido`): `RFB/Contabilidade Geral/` (12 fichas), `RFB/Contabilidade Pública/` (10 fichas) e `RFB/Auditoria/` (12 fichas)

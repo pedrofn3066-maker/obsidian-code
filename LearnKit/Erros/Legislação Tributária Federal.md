@@ -1,6 +1,6 @@
 # Erros · Legislação Tributária Federal
 
-Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-481244953
 T | 07/12 11:28 · oficina = até 5 operários e até 5 kW; 60% é do inciso V |
@@ -80,15 +80,6 @@ O | (B) As informações cadastrais do DIAC integram o cadastro do INCRA e não 
 O | (C) O VTN declarado no DIAT reflete o preço de mercado da terra na data da entrega da declaração. |
 O | (E) Se o imóvel fosse isento do ITR, Joana continuaria obrigada a entregar o DIAT, ainda que sem imposto a pagar. |
 I | Você marcou A; gabarito D. Cadastro e apuração são documentos diferentes: alteração no imóvel (desmembramento, venda, sucessão, usufruto) é dado cadastral, vai ao DIAC, no prazo de 60 dias da ocorrência. O DIAT é a declaração anual de apuração, onde vai o VTN. **(A)** errou duas vezes: trocou DIAC por DIAT e 60 por 30 dias. A certa **(D)** é a multa do DIAC entregue espontaneamente fora do prazo: 1% ao mês ou fração sobre o imposto devido, mínimo de R$ 50,00; a mesma multa vale para o DIAT atrasado. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6257` e `:6260` · Lei 9.393/1996, arts. 6º a 9º (Planalto). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
-
-T | 09/12 12:33 · da 2ª saída em diante na locação ou arrendamento não há fato gerador, salvo nova industrialização |
-MCQ | A Empresa Sigma fabrica copiadoras e as aluga. Uma máquina devolvida por um cliente é alugada a outro, sem nova industrialização. Nessa nova saída para locação, |
-A | (B) não há fato gerador do IPI. |
-O | (A) há novo IPI, porque cada saída do estabelecimento industrial é fato gerador. |
-O | (C) há IPI só sobre a diferença entre os aluguéis. |
-O | (D) há IPI, com base no preço corrente no mercado atacadista. |
-O | (E) não há IPI, mas só se a máquina estiver no ativo há mais de cinco anos. |
-I | Você marcou A; gabarito B. Causa: chute. Só a 1ª saída em locação é fato gerador (com a base do art. 192). Da 2ª saída em diante não há fato gerador, salvo se houver nova industrialização. **(A)** generalizou "toda saída é fato gerador"; o art. 38 tira justamente esses casos do campo do IPI. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:957` · RIPI, art. 38, II, a. [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] |
 
 ^learnkit-130253026
 T | 09/12 16:54 · só optam o comerciante que vende bens de produção a industriais ou revendedores e a cooperativa de venda em comum de bens de produção |
@@ -234,16 +225,6 @@ O | (C) só será equiparada a industrial se fizer a opção. |
 O | (D) é apenas responsável solidária pelo imposto da indústria. |
 I | Você marcou C; gabarito E. Causa: chute. Quem encomenda bebida do Capítulo 22 é equiparado pela própria lei. Não importa se remeteu insumos nem de quem é a marca. **(C)** traz a regra da equiparação por opção, que vale para outros casos, como o comerciante de bens de produção e certas cooperativas. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:605`. [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] |
 
-^learnkit-471798624
-T | 16/12 10:51 · na locação, só a primeira saída paga IPI |
-MCQ | A Fábrica Beta produz impressoras e as aluga. Uma delas foi locada ao cliente X, voltou à fábrica e, sem passar por nova industrialização, foi locada ao cliente Y. Há fato gerador do IPI |
-A | (D) apenas na saída para o cliente X. |
-O | (A) em nenhuma das saídas, por não haver venda. |
-O | (B) nas duas saídas, por ser irrelevante o título jurídico. |
-O | (C) apenas na saída para o cliente Y. |
-O | (E) na saída para o cliente X, se o contrato previr opção de compra. |
-I | Você marcou C; gabarito D. Causa: ilusão de saber. O IPI alcança a primeira saída do produto industrializado, mesmo que seja só para alugar. As saídas seguintes não pagam, salvo nova industrialização. **(C)** inverte: Y é a segunda locação, justamente a que fica fora. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:963`. [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] |
-
 ^learnkit-774878018
 T | 16/12 10:51 · a CF não fixa percentual para o confisco |
 MCQ | Acerca da vedação constitucional ao tributo com efeito de confisco, é correto afirmar que |
@@ -283,17 +264,3 @@ O | (B) 60 dias; 1% ao mês ou fração sobre o valor da terra nua. |
 O | (D) 60 dias; 10% sobre o imposto devido. |
 O | (E) 90 dias; 1% ao mês ou fração sobre o imposto devido. |
 I | Você marcou A; gabarito C. Causa: chute. A constituição de usufruto é comunicada no DIAC em 60 dias da ocorrência. Fora do prazo, a multa é de 1% ao mês ou fração sobre o imposto devido, no mínimo R$ 50,00. **(A)** acertou a multa e trocou o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6290`. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
-
-^learnkit-683509155
-T | 17/12 05:22 · nova industrialização reabre o IPI na segunda locação |
-MCQ | A Fábrica Gama produz copiadoras, que vende, aluga ou usa em sua própria atividade. Sobre o IPI nas saídas de seu estabelecimento, analise as afirmativas.
-I. Há fato gerador na saída de copiadora para a segunda locação, se ela tiver passado por nova industrialização após a primeira.
-II. Não há fato gerador na saída de copiadora fabricada pela própria Gama e incorporada ao seu ativo permanente há seis anos.
-III. Há fato gerador na saída das copiadoras em estoque por motivo de mudança de endereço do estabelecimento.
-Está **correto** apenas o que se afirma em |
-A | (D) I e II. |
-O | (A) I. |
-O | (B) II. |
-O | (C) I e III. |
-O | (E) II e III. |
-I | Você marcou B; gabarito D. Causa: ilusão de saber. A segunda locação fica fora do IPI porque o produto já foi tributado na primeira saída. Se ele passa por nova industrialização, essa razão some e a saída volta a ser fato gerador: a afirmativa I é verdadeira. **(B)** reconheceu a II, mas aplicou à I a regra da segunda saída sem a ressalva. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:957` e `:985`. [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]] |

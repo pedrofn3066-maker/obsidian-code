@@ -16,6 +16,7 @@ Nunca apaga nada: nota do Banco cuja linha sumiu da fonte só é listada.
 """
 import argparse
 import re
+import unicodedata
 import sys
 from pathlib import Path
 
@@ -97,6 +98,7 @@ def main():
     a = ap.parse_args()
     src, out = Path(a.src), Path(a.out)
     gab = gabaritos_tec()
+    ativas = {unicodedata.normalize("NFC", x.stem) for x in (RAIZ / "MATERIAS").glob("*.md")}
     escritos, total_src = set(), 0
     for f in sorted(src.glob("*.md")):
         texto = f.read_text(encoding="utf-8")
@@ -111,6 +113,8 @@ def main():
             head = col(r, "Heading")
             m = re.search(r"\[\[([^#\]|]+)#?([^\]|]*)", head)
             nota, secao = (m.group(1).strip(), m.group(2).strip()) if m else ("", "")
+            if nota and ativas and unicodedata.normalize("NFC", nota.split("/")[-1]) not in ativas:
+                continue  # nota fora do cofre (desde 18/12/2026: CASP, Dir. Financeiro, Civil, Empresarial, Mat. Fin., LTE RS)
             ids = re.findall(r"#(\d{5,})", col(r, "Ref"))
             lastro = col(r, "Lastro")
             ponto = limpa(col(r, "Ponto"))

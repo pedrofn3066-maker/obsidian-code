@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P6"
 situacao: dominado
 volta_em: 2026-12-07
-erros_heading: 7
+erros_heading: 6
 ---
 # escritura não é fato gerador do ITBI; só o registro no Registro de Imóveis (reincidente)
 

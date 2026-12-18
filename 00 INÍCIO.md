@@ -90,7 +90,7 @@ const dia = tab.find((r) => r[0].normalize("NFC") === hoje.normalize("NFC"));
 if (!dia) {
   dv.paragraph("Não achei a linha de hoje na grade. Abra o [[Slots (Grade Semanal)]].");
 } else {
-  const slots = cab.slice(1).map((h, k) => [h, dia[k + 1]]);
+  const slots = cab.slice(1).map((h, k) => [h, dia[k + 1]]).filter(([, m]) => m);  // domingo não tem S6
   const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
   const linhasHoje = [["S1 · 30 min", "Revisar o que errei ontem"], ...slots];
   dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhasHoje.map(([q, o]) => `<div class="nx-linha"><span class="q">${esc(q.replace(/(\d)min/, "$1 min"))}</span><span class="t">${esc(o)}</span></div>`).join("")}</div>`;
@@ -170,18 +170,27 @@ if (!ms) {
 >
 > **Sob demanda, fora da ordem:** `/aula` (um trecho que eu escolho), `/tutor` (entender ou memorizar), `/tirar-duvida` (uma pergunta), `/absorver-caderno` (pontos de um caderno do TEC).
 
-> [!abstract]- Semana inteira (grade RFB)
-> Fonte: [[Slots (Grade Semanal)]]. Cada dia tem no máximo 4 matérias; nada fica esquecido, só não é hoje.
->
-> | Dia | S2 · 90 min | S3 · 90 min | S4 · 60 min | S5 · 90 min |
-> | --- | --- | --- | --- | --- |
-> | Segunda | Legislação Tributária Federal | Direito Tributário | Constitucional e Administrativo | Fluência de Dados e TI |
-> | Terça | Legislação Aduaneira | Contabilidade Geral e Pública | Direito Previdenciário | Português e Inglês |
-> | Quarta | Legislação Tributária Federal | Comércio Internacional | Auditoria | Estatística e RLM |
-> | Quinta | Legislação Aduaneira | Direito Tributário | Economia e Finanças Públicas | Administração Geral e Pública |
-> | Sexta | Direito Previdenciário | Comércio Internacional | Constitucional e Administrativo | Fluência de Dados e TI |
-> | Sábado | Legislação Tributária Federal | Contabilidade Geral e Pública | Inglês | Discursiva jurídica |
-> | Domingo | Simulado FGV | Simulado FGV | Correção com caderno de erros (2 h) | Fechamento da semana (1 h) |
+```dataviewjs
+// Semana inteira, lida da grade RFB de Painel/Slots (nada copiado à mão: mudou a grade, muda aqui).
+const txt = await dv.io.load("Painel/Slots (Grade Semanal).md");
+const linhas = txt.split("\n");
+const i0 = linhas.findIndex((l) => /^## Grade semanal.*RFB/.test(l));
+const tab = [];
+for (let i = i0 + 1; i0 >= 0 && i < linhas.length; i++) {
+  const l = linhas[i];
+  if (/^## /.test(l)) break;
+  if (l.startsWith("|") && !/^\|\s*-/.test(l)) tab.push(l.split("|").slice(1, -1).map((c) => c.trim()));
+}
+const esc = (s) => (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;");
+if (!tab.length) {
+  dv.paragraph("Não achei a grade RFB. Abra o [[Slots (Grade Semanal)]].");
+} else {
+  const [cab, ...dias] = tab;
+  const th = cab.map((c) => `<th>${esc(c.replace(/(\d)min/, "$1 min"))}</th>`).join("");
+  const trs = dias.map((r) => `<tr>${cab.map((_, k) => `<td>${esc(r[k] || "—")}</td>`).join("")}</tr>`).join("");
+  dv.el("div", "").innerHTML = `<details><summary>Semana inteira (grade RFB)</summary><table><thead><tr>${th}</tr></thead><tbody>${trs}</tbody></table></details>`;
+}
+```
 
 > [!pilulas] Quando o plano mandar
 > [[Revisar hoje|🔁 Revisar hoje]] [[Agenda|🗓️ Agenda]] [[Flashcards|🃏 Flashcards]] [[RFB|🏛️ RFB]] [[Plano de ação RFB|🗺️ Plano de ação]] [[Capturas|📥 Capturas]] [[Duvidas|❓ Dúvidas]]
@@ -194,7 +203,7 @@ if (!ms) {
 > - Aulas já feitas: [[Questoes/Aula/Aula|Aula]] · [[Claude - Controle de Estudos Diários]]
 > - Questões feitas, dia a dia (mais novo no topo): [[Diário por dia]]
 > - PDFs a absorver: pasta `inbox/` · Biblioteca: `MATERIAL/`, `wiki/concepts`
-> - Provas e cobertura: [[Leitura de provas anteriores]] · [[Cobertura VINTEUM]]
-> - Painéis do domingo e de consulta: [[Ganho potencial]] · [[Fila de reforço]] · [[Diagnóstico de erro]] · [[Detalhes/Painel/Hoje|Feito hoje]] · [[Dia]] (em `Detalhes/Painel/`)
+> - Provas resolvidas e análise da FGV: [[Provas]] · [[Inteligência FGV]] · [[RFB]]
+> - Painéis do domingo e de consulta: [[Fila de reforço]] · [[Diagnóstico de erro]] · [[Detalhes/Painel/Hoje|Feito hoje]] · [[Dia]] (em `Detalhes/Painel/`)
 > - Análise quantitativa (TRI, Bayes, Brier): [[Análise]] (em `Detalhes/Análise/`)
-> - Tudo o que não é do estudo diário: [[Detalhes/Detalhes|Detalhes]] (nada foi apagado)
+> - Tudo o que não é do estudo diário: [[Detalhes/Detalhes|Detalhes]] (o que não é da RFB saiu em 18/12/2026 e está na tag `arquivo-pre-rfb` do git)

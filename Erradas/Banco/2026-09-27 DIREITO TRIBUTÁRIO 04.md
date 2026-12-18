@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 2
+erros_heading: 1
 ---
 # Não afetação de receita de impostos (art. 167, IV, CF)
 

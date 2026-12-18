@@ -131,7 +131,7 @@ Nível P1: classificar contas nos grupos certos e montar a DRE até o lucro líq
 | --- | --- | --- |
 | BP | [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;\|Avançada]] | fragmento sobre classificação AC/RLP/Investimentos |
 | DRE | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;\|Avançada]] | estrutura completa, participações em cascata |
-| BP público | [[P2 - CASP#- BP\|CASP]] | <mark style="background:#ffb8b8">vazio</mark> |
+| BP público | CASP | <mark style="background:#ffb8b8">vazio</mark> |
 
 A DRE foi preenchida em 2026-09-10 — estrutura completa e o cálculo em cascata das participações estatutárias, que é onde a FCC costuma armar a questão de cálculo.
 
@@ -151,7 +151,7 @@ Nível P1: identificar em qual demonstração cada evento aparece, e as três at
 | DFC | [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)\|Avançada]] | as três atividades, direto × indireto |
 | DVA | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Valor Adicionado (CPC 09);\|Avançada]] | estrutura completa, receitas → distribuição |
 | DMPL | [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);\|Avançada]] | o que altera o saldo total do PL × o que só move de conta |
-| DFC pública | [[P2 - CASP#- DFC\|CASP]] | <mark style="background:#ffb8b8">vazio</mark> |
+| DFC pública | CASP | <mark style="background:#ffb8b8">vazio</mark> |
 
 Relacionado e já escrito: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e\|DRA]] — a diferença entre ORA e resultado é o que separa DRA de DRE.
 
@@ -230,7 +230,7 @@ Nível P1: definição e classificação dos três elementos; circulante × não
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q48 (gab. C · preliminar)
 > **Trecho usado:** "Cuidado com o ciclo operacional: ele classifica em circulante e não circulante, mas não define o exercício social"
 > **Como cobrou:** rol — pede a incorreta: "(C) As obrigações da companhia… serão classificadas no passivo circulante quando se vencerem no exercício seguinte, e no passivo não circulante se tiverem vencimento em prazo maior, sem qualquer exceção relacionada ao ciclo operacional". A nota traz o ciclo operacional como critério da classificação; o art. 180 (fora da nota) ressalva o ciclo maior que o exercício.
-> **Lastro:** PDF p. 25 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q48]]
+> **Lastro:** PDF p. 25 · Q48
 
 
 ### Dividendos
@@ -291,7 +291,7 @@ Nível P1: classificar o bem no grupo certo e calcular depreciação linear. Os 
 
 As trocas que a banca explora: terreno sem destinação vai para **Investimentos**; software embarcado é imobilizado e software separável é intangível.
 
-Ótica pública, ambas vazias: [[P2 - CASP#- Imobilizado\|CASP Imobilizado]] · [[P2 - CASP#- Depreciação\|CASP Depreciação]].
+Ótica pública, ambas vazias: CASP Imobilizado · CASP Depreciação.
 
 
 ## Provisões e reservas
@@ -304,9 +304,9 @@ Nível P1: separar **provisão** (passivo de prazo ou valor incertos) de **reser
 | Provisões e contingências | [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)\|Avançada]] | provável/possível/remoto, provisão × reserva de contingência |
 | Reservas de lucros | [[P2 - Contabilidade Avançada e de Custos#- Reservas de Lucros\|Avançada]] | as sete pelo mnemônico LECORE+ID |
 | Reservas de capital | [[P2 - Contabilidade Avançada e de Custos#- Reservas de Capital\|Avançada]] | RAEA, PAPB, PABS, LVAT |
-| Provisões públicas | [[P2 - CASP#- Provisões, passivos e ativos contingentes\|CASP]] | <mark style="background:#ffb8b8">vazio</mark> |
+| Provisões públicas | CASP | <mark style="background:#ffb8b8">vazio</mark> |
 
-O CPC 25, as reservas, DVA, DMPL e agora a DFC foram preenchidos em 2026-09-10. **Todo este tópico tem conteúdo na Avançada** — falta só a ótica pública, em [[P2 - CASP#- DFC|CASP]].
+O CPC 25, as reservas, DVA, DMPL e agora a DFC foram preenchidos em 2026-09-10. **Todo este tópico tem conteúdo na Avançada** — falta só a ótica pública, em CASP.
 
 
 ## Análise das demonstrações
@@ -531,10 +531,10 @@ Exemplo: LL 120; PL 400; Ativo Total 1.000.
 ## Noções de contabilidade aplicada ao setor público (CASP) — cobertura preventiva
 - [ ] status [dom:: 2] [peso:: 2]
 
-Nível P1: a P1 cobra CASP em **noções**, junto com a Geral — daí o bloco `Cont. Geral e Pública`. A profundidade é [[P2 - CASP]], que tem checklist próprio de 12 tópicos.
+Nível P1: a P1 cobra CASP em **noções**, junto com a Geral — daí o bloco `Cont. Geral e Pública`. A profundidade é P2 - CASP, que tem checklist próprio de 12 tópicos.
 
 O que é exclusivo do setor público e não tem contrapartida privada:
-[[P2 - CASP#- NBC TSP 34\|NBC TSP 34]] (10,9%, o maior peso de lá) · [[P2 - CASP#- PCASP e escrituração contábil pública\|PCASP]] · [[P2 - CASP#- Balanço Orçamentário\|Balanço Orçamentário]] · [[P2 - CASP#- Regimes orçamentário e patrimonial\|regimes orçamentário e patrimonial]] · [[P2 - CASP#- Patrimônio público\|Patrimônio Público]].
+NBC TSP 34 (10,9%, o maior peso de lá) · PCASP · Balanço Orçamentário · regimes orçamentário e patrimonial · Patrimônio Público.
 
 Os 12 tópicos do checklist do CASP têm conteúdo desde 2026-09-10. Ver [[MOC - Contabilidades#CASP — o ângulo do setor público\|o mapa]] para a tabela completa e as fontes usadas.
 

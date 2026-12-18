@@ -258,7 +258,7 @@
 > > 600% ao semestre ÷ 6 = 100% ao mês; em dois meses, fator 4. Quem recebe 1 paga 4: o desconto é 3 sobre o <mark style="background:#fff88f">valor nominal 4</mark> = **75% ao bimestre**. **(E)** e **(D)** medem sobre outra base ou sem capitalizar.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Descontos Simples e Compostos (racional e comercial);]] — marcado (callout `Prova anterior`)
+> > - Descontos Simples e Compostos (racional e comercial); — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - Matemática Financeira.md:314` · resolução própria
 
 ### Q14
@@ -298,7 +298,7 @@
 > > Amortização de 2.500; após 12 parcelas, <mark style="background:#fff88f">saldo de 70.000</mark>. Price em 28 meses a 2,5%: 70.000 × 0,025 ÷ (1 − 1/2) = **3.500**, igual em todas as parcelas, inclusive a penúltima.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Sistemas de Amortização;]] — marcado (callout `Prova anterior`)
+> > - Sistemas de Amortização; — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - Matemática Financeira.md:736` · resolução própria
 
 ### Q16
@@ -318,7 +318,7 @@
 > > A despesa cresce 10% e é descontada a 10%: cada ano vale 1.000 ÷ 1,1 = 909,09; em cinco, 4.545,45. <mark style="background:#fff88f">4.000 − 4.545,45 = −545,45</mark>: inviável.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#Fluxo de caixa, VPL e TIR]] — marcado (callout `Prova anterior`)
+> > Fluxo de caixa, VPL e TIR — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - Matemática Financeira.md:948` · resolução própria
 
 ### Q17
@@ -338,7 +338,7 @@
 > > O descumprimento do parcelamento leva à <mark style="background:#fff88f">decretação da falência</mark> na própria recuperação (**Lei 11.101, art. 73, V**). **(A)**, **(B)** e **(C)** criam etapas; **(D)** trata como ato de falência, que é outra via.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Convolação em falência]] — marcado (callout `Prova anterior`)
+> > Convolação em falência — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Empresarial.md:543`
 
 ### Q18
@@ -422,7 +422,7 @@
 > > Ato entre cooperativa e associado, ou entre cooperativas associadas; <mark style="background:#fff88f">não é operação de mercado nem compra e venda</mark> (**Lei 5.764, art. 79**). **(A)**, **(C)**, **(D)** e **(E)** trocam os sujeitos ou admitem mercado ou contrato.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Sociedade cooperativa (arts. 1.093 a 1.096 do CC e Lei 5.764/1971)]] — marcado (callout `Prova anterior`)
+> > Sociedade cooperativa (arts. 1.093 a 1.096 do CC e Lei 5.764/1971) — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Empresarial.md:1924`
 
 ### Q22
@@ -702,7 +702,7 @@
 > > Joaquim agiu em estado de necessidade, mas Carla não causou o perigo: <mark style="background:#fff88f">ele a indeniza e cobra do causador</mark> (**CC, arts. 929 e 930**). **(E)** esquece a vítima inocente; **(B)**, **(C)** e **(D)** negam ou dificultam o regresso.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Responsabilidade civil — fundamentos (arts. 927 a 931)]] — marcado (callout `Prova anterior`)
+> > Responsabilidade civil — fundamentos (arts. 927 a 931) — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:2077`
 
 ### Q36
@@ -722,7 +722,7 @@
 > > O aluguel prescreve em 3 anos: em 2021 a dívida estava prescrita. Pagá-la com o computador é <mark style="background:#fff88f">renúncia tácita</mark> (**CC, art. 191**), e a evicção restabelece a obrigação (**art. 359**). **(A)** fala em doação; **(B)** e **(E)** erram o prazo; **(D)** mantém a quitação.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#- Prescrição e decadência;]] — marcado (callout `Prova anterior`)
+> > - Prescrição e decadência; — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:1092`
 
 ### Q37
@@ -746,7 +746,7 @@
 > > **II** certo, segundo o gabarito: o companheiro concorre <mark style="background:#fff88f">nos bens particulares</mark>, salvo na separação obrigatória (**CC, art. 1.829, I; Tema 809**). **I** confunde com a meação, que já é dele; **III** a meação do falecido vai aos descendentes.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Sucessão legítima (arts. 1.829 a 1.856)]] — marcado (callout `Prova anterior`)
+> > Sucessão legítima (arts. 1.829 a 1.856) — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:2514` · conhecimento próprio (Tema 809); **tese não conferida no site do STF**
 
 ### Q38

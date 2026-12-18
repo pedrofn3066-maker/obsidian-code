@@ -14,7 +14,7 @@ Preencha a bateria na ordem abaixo até bater as cotas da seção 3.
 2. **Prova de cargo fiscal** com gabarito oficial ou preliminar: primeiro da banca-alvo (`Questoes/Provas/FGV*.md`, referência máxima de estilo), depois FCC fiscal (`Questoes/Provas/FCC*.md`), que é o grosso do banco e entra como conteúdo, **reescrita em estilo FGV**.
 3. **TEC de cargo fiscal** (`Questoes/Cadernos/`), com gabarito confiável: banca-alvo primeiro, depois FCC reescrita.
 4. **TEC de outros cargos** (banca-alvo ou FCC).
-5. **Outras bancas** (CEBRASPE, VUNESP) **e IBAM**: entram só como conteúdo, rotuladas e **reescritas em estilo FGV**.
+5. **Outras bancas** (CEBRASPE, VUNESP): entram só como conteúdo, rotuladas e **reescritas em estilo FGV**.
 6. **Questão de nota (inédita)**: só quando as fontes 1 a 5 não têm nada para o sub-heading. Diga a falta numa linha. Como montar o item gerado, com que insumos: seção 10.
 
 Quando `PY/banco-questoes.py` existir, use o índice dele em vez de abrir arquivos um a um. Até lá, use `pontos-heading.py`, `bloco-banco.py`, `simulado-banco.py` e `grep -l "Nota#Heading" Questoes/Provas/FGV*.md Questoes/Provas/FCC*.md`.
@@ -121,7 +121,7 @@ Vale para todo item que você **escreve** (inédito, combinado, leve sem questã
 
 - **A. Cadernos absorvidos** (`Questoes/Pontos/*.md`, `Questoes/Cadernos/`): ponto cobrado, "detalhe que a banca troca" e distratores reais.
 - **B. Provas antigas absorvidas** (`Questoes/Provas/*.md`): ponto, distratores e estilo do comando.
-- **C. Trecho literal de `MATERIAS/`** (ou `Detalhes/SEFAZ RS/` na LTE-RS): é o **lastro** do gabarito, lido agora.
+- **C. Trecho literal de `MATERIAS/`**: é o **lastro** do gabarito, lido agora.
 - **D. Fonte externa** (lei no Planalto, site do tribunal): só em último caso, quando A a C não cobrem. Sempre marcada `[externa]` com a URL.
 
 Regras de diversificação:

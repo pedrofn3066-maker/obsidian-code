@@ -83,6 +83,13 @@ NOTAS_SANTOS = {norm(n) for n in (
     "MOC - AFTM Santos",
     "LTM ISS SANTOS",
 )}
+# Desde 18/12/2026 também saem da fila os conceitos de notas que não estão mais em MATERIAS/ (CASP, Direito
+# Financeiro, Civil, Empresarial, Matemática Financeira e a LTE do RS, tag arquivo-pre-rfb): o log fica como histórico.
+NOTAS_ATIVAS = {norm(f.stem) for f in (RAIZ / "MATERIAS").glob("*.md")}
+
+
+def oculta(nota):
+    return nota in NOTAS_SANTOS or (bool(NOTAS_ATIVAS) and nota not in NOTAS_ATIVAS)
 
 
 # --------------------------------------------------------------------------- dados
@@ -201,7 +208,7 @@ def calibracao(args, hoje):
     """Confiança declarada (! certeza, ? chute) × resultado, por conceito-item do log (coluna Conf)."""
     linhas = [r for r in rv.indexar_aula() if r.get("conf") in ("!", "?", "")]
     if args.concurso == "rs":
-        linhas = [r for r in linhas if r["nota"] not in NOTAS_SANTOS]
+        linhas = [r for r in linhas if not oculta(r["nota"])]
     com = [r for r in linhas if r.get("conf")]
     print(f"CALIBRAÇÃO — {hoje.strftime('%d/%m/%Y')} · {len(com)} de {len(linhas)} item(ns) com marca de confiança")
     if not com:
@@ -273,7 +280,7 @@ def fila(args, hoje):
     ocultos = 0
     if args.concurso == "rs":
         total = len(linhas)
-        linhas = [r for r in linhas if r["nota"] not in NOTAS_SANTOS]
+        linhas = [r for r in linhas if not oculta(r["nota"])]
         ocultos = total - len(linhas)
     conceitos = [avaliar(c, hoje) for c in agrupar(linhas)]
     fn, fh = norm(args.nota or ""), norm(args.heading or "")
@@ -288,7 +295,7 @@ def fila(args, hoje):
     com_aula = {(c["nota"], c["head"]) for c in conceitos}
     reinc = []
     for chave, g in erros_do_caderno(hoje).items():
-        if args.concurso == "rs" and chave[0] in NOTAS_SANTOS:
+        if args.concurso == "rs" and oculta(chave[0]):
             continue
         if len(g["erros"]) >= 2 and chave not in com_aula and passa(chave[0], chave[1], fn, fh):
             reinc.append((len(g["erros"]), max(e["data"] for e in g["erros"]), g))
@@ -296,7 +303,7 @@ def fila(args, hoje):
 
     print(f"FILA /aula — {hoje.strftime('%d/%m/%Y')} · {prova_txt(hoje)} · "
           f"{len(conceitos)} conceito(s) no log, {len(linhas)} item(ns)"
-          + (f" · {ocultos} item(ns) de Santos ocultos (--concurso todos mostra)" if ocultos else ""))
+          + (f" · {ocultos} item(ns) de notas fora da RFB ocultos (--concurso todos mostra)" if ocultos else ""))
     print(f"\n== Voltam hoje ({len(voltam)}) — conceitos que você já errou ==")
     for c in voltam[:args.max_fila]:
         print("\n".join(linha_conceito(c, hoje)))
@@ -333,11 +340,11 @@ def vespera(args, hoje):
     em rodízio entre notas, as 🔴 primeiro. Conceito nunca visto na /aula não vira carta a frio."""
     linhas = rv.indexar_aula()
     if args.concurso == "rs":
-        linhas = [r for r in linhas if r["nota"] not in NOTAS_SANTOS]
+        linhas = [r for r in linhas if not oculta(r["nota"])]
     conceitos = [avaliar(c, hoje) for c in agrupar(linhas)]
     fn = norm(args.nota or "")
     erros = {k: g for k, g in erros_do_caderno(hoje).items()
-             if not (args.concurso == "rs" and k[0] in NOTAS_SANTOS)}
+             if not (args.concurso == "rs" and oculta(k[0]))}
 
     por_head = {}
     for c in conceitos:

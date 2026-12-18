@@ -2155,7 +2155,6 @@ cssclasses:
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]]: a imunidade de IBS e CBS na exportação pela LC 214.
-> - [[P2 - Legislação Tributária Estadual (RS)#Crédito acumulado: formação, utilização e transferência]]: a mecânica do saldo credor do ICMS da exportação.
 
 ### Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2614,7 +2613,6 @@ cssclasses:
 > [!info]- Ponte
 > - [[#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: o desembaraço como fato gerador do IPI.
 > - [[#AFRMM: natureza, fato gerador, alíquotas e contribuinte (Lei 10.893/2004, arts. 3º a 11)]]: a informação do pagamento do AFRMM exigida para desembaraçar.
-> - [[P2 - Legislação Tributária Estadual (RS)]]: o ICMS na importação (SV 48) e a entrega condicionada ao pagamento.
 
 ### Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)
 - [ ] status [dom:: 0] [peso:: 2]

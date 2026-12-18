@@ -72,5 +72,5 @@ Depois da última parte, ficha curta com a linha **Ficha da bateria** (seção 9
 
 - Só registra: nunca edita `MATERIAS/` além do grifo vermelho de erro, nem `Agenda.md`, nem as provas resolvidas e os cadernos.
 - Sem questão sem lastro. Nunca invente artigo, número, prazo ou exceção.
-- Banca-alvo FGV, com FCC como conteúdo; foco RFB: legislação estadual e prova IBAM ficam fora (o script já filtra).
+- Banca-alvo FGV, com FCC como conteúdo; foco RFB: legislação estadual fica fora (o script já filtra).
 - Português do Brasil, direto. Nunca commita nem apaga arquivo.

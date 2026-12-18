@@ -23,15 +23,15 @@ Tudo está no script `PY/exportar-cofre.py`. Ele **nunca mexe no cofre**: copia 
 
 ## O que o zip leva (escolhas do Pedro em 15/11/2026)
 
-- **Vai:** MATERIAS (com os grifos vermelhos de erro), SEFAZ RS, provas resolvidas (sem o "Marquei:"), PY, skills, TEMPLATE, plugins, e o material de terceiros (MATERIAL, inbox, Cadernos do TEC, Anki).
-- **Zerado mantendo a estrutura:** Diario, Questoes/Aula, ERRO *.md, Claude/, Agenda, Capturas/Duvidas, painéis gerados, S1, Análise, Meta Guruja.
+- **Vai:** MATERIAS (com os grifos vermelhos de erro), RFB, provas resolvidas (sem o "Marquei:"), PY, skills, TEMPLATE, plugins, e o material de terceiros (MATERIAL, inbox, Cadernos do TEC, Anki).
+- **Zerado mantendo a estrutura:** Diario, Questoes/Aula, ERRO *.md, Claude/, Agenda, Capturas/Duvidas, painéis gerados, S1, Análise.
 - **Fora:** .git, worktrees, .vault-meta, conversas Copilot/Claudian, layout das abas, `PY/.tec-cookie`, mapas de erro do Excalidraw.
 
 Para mudar essas escolhas, edite as listas e a função `limpar()` do script.
 
 ## Avisos para quem recebe (repita ao Pedro)
 
-- `CLAUDE.md` e as skills falam do Pedro e do SEFAZ-RS: adaptar.
+- `CLAUDE.md` e as skills falam do Pedro e da RFB: adaptar.
 - O botão do S1 precisa de `git init` no cofre.
 - 🔬 Atualizar Análises dá erro até haver registros da `/aula`.
 - Os botões dos painéis usam `vault=nexus`: abrir a pasta com o nome `nexus`.

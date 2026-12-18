@@ -71,7 +71,7 @@ def headings_de_revisar(hoje):
 def conceitos_da_aula(hoje):
     """Conceitos do log da /aula: (voltam, dominados_vencem, ilusoes, reincidentes)."""
     linhas = af.rv.indexar_aula()
-    linhas = [r for r in linhas if r["nota"] not in af.NOTAS_SANTOS and not r["nota"].lower().endswith("(rs)")]
+    linhas = [r for r in linhas if not af.oculta(r["nota"])]
     conceitos = [af.avaliar(c, hoje) for c in af.agrupar(linhas)]
     venc = [c for c in conceitos if not c["dominado"] and c["venc"] <= hoje]
     voltam = [c for c in venc if c["errou_antes"]]
@@ -81,7 +81,7 @@ def conceitos_da_aula(hoje):
     com_aula = {(c["nota"], c["head"]) for c in conceitos}
     reinc = []
     for chave, g in af.erros_do_caderno(hoje).items():
-        if chave[0] in af.NOTAS_SANTOS or str(chave[0]).lower().endswith("(rs)") or chave in com_aula or len(g["erros"]) < 2:
+        if af.oculta(chave[0]) or chave in com_aula or len(g["erros"]) < 2:
             continue
         reinc.append((len(g["erros"]), max(e["data"] for e in g["erros"]), g))
     reinc.sort(key=lambda x: (-x[0], -x[1].toordinal()))

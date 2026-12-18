@@ -12,7 +12,7 @@ Reaproveita a `/aula` em vez de repetir: **estilo da banca, regra do endereço, 
 
 ## Passo 0 — situar
 
-1. Rode `python3 PY/aula-fila.py --vespera --n 12`. Desde 27/10/2026 o baralho vem **só do log da `/aula` e dos cadernos de erros** (RS); a pasta `REVISAO DE VESPERA/` e o checklist de Santos saíram do cofre em 18/10 e o `revisao-vespera.py` não roda mais sozinho, então **não o chame**. O cabeçalho do baralho diz os dias até a prova ("sem data de prova (edital pendente)" enquanto o edital do RS não sair).
+1. Rode `python3 PY/aula-fila.py --vespera --n 12`. O baralho vem **só do log da `/aula` e dos cadernos de erros**, sem as notas que saíram do cofre (`oculta` da `aula-fila.py`); o `revisao-vespera.py` não roda sozinho, então **não o chame**. O cabeçalho do baralho diz os dias até a prova da RFB (21/03/2027, `PROVA_RFB`).
 2. Pergunte, em uma linha e com opção clicável, quanto tempo ele tem (padrão: **30 min = 3 rodadas de 5 itens**) e se quer o dia inteiro misturado ou só uma matéria (`python3 PY/aula-fila.py --vespera "<parte do nome da nota>"`).
 
 **Concluído** quando você sabe os dias que faltam (ou que não há data), o tempo e o recorte (misturado ou uma matéria).
@@ -65,5 +65,5 @@ Pergunte se quer gravar a ficha em `Questoes/Aula/Fichas/Ficha de véspera AAAA-
 
 - Só lê o cofre; escreve apenas o registro (como na `/aula`) e a ficha, esta só com o "sim". Nunca edita `MATERIAS/`, `Questoes/Diario/` nem `Agenda.md`.
 - Sem conteúdo novo, sem matéria sem lastro: "está no cofre" só depois de ler. Nunca invente artigo, número, prazo ou exceção.
-- Legislação específica não se mistura (RS × Bahia; Santos só no histórico do git): em dúvida, pergunte.
+- Só RFB: o que é de outros concursos está no histórico do git (tag `arquivo-pre-rfb`). Em dúvida, pergunte.
 - Português do Brasil, direto. Nunca commita nem apaga arquivo.

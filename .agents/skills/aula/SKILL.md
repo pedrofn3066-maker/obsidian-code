@@ -72,7 +72,7 @@ A nota é **resumo**: serve de guia (heading, peso, pegadinhas, grifos), mas o l
 Três levantamentos:
 
 - **Fila:** `python3 PY/aula-fila.py "<nota>" "<heading>"`. Diz o que **volta hoje**, os **reincidentes do caderno sem treino**, o que volta depois, os conceitos com **só acertos** (confirmar com outro ângulo, depois dos errados) e os **dominados** (2 últimas certas, em lotes e ângulos diferentes: saem do alvo, só voltam na `/vespera`). Conceito que volta usa a **redação exata** do log e o **ângulo sugerido**.
-- **Reincidentes:** `python3 PY/erros-recentes.py "<caderno de erros>" --dias 60` (LTM ou Direito Financeiro: leia também `.agents/skills/treino/PERFIL-DE-ERRO.md`). Reincidente = o mesmo conceito em 2 ou mais erros (ou 1 erro mais 1 prova). Anote o que ele troca (os distratores que escolheu) e a direção LITERAL × TROCADO.
+- **Reincidentes:** `python3 PY/erros-recentes.py "<caderno de erros>" --dias 60` (lei seca: leia também `.agents/skills/treino/PERFIL-DE-ERRO.md`). Reincidente = o mesmo conceito em 2 ou mais erros (ou 1 erro mais 1 prova). Anote o que ele troca (os distratores que escolheu) e a direção LITERAL × TROCADO.
 - **Provas:** `python3 PY/risco-heading.py "<nota>" "<heading>"`: provas que marcaram o heading (por banca), erros do Pedro ali e tabela por sub-heading. É evidência, não nota: `dom:: 0` é neutro e erro sem wikilink não aparece (o número é piso). Mostre no alvo a **faixa de ano das provas fiscais (FGV e FCC)** que cobraram o heading (`python3 PY/banco-questoes.py --buscar --heading "<heading>" --banca FCC --fonte prova`), para saber se a cobrança é recente.
 
 Ordem do alvo:
@@ -188,10 +188,9 @@ Só quando o Pedro avisar que terminou, ou quando você perceber que o estudo ac
 
 ## Regras
 
-- **Escreve só no registro e na Agenda.** O registro vai sem pedir "sim"; a `Agenda.md`, só com o "sim". Em `MATERIAS/` e `Detalhes/SEFAZ RS/`, só o **grifo vermelho de erro** (envolve texto que já existe). Em `Questoes/Diario/`, só as notas `(aula)`, e pelo script (nunca à mão, nunca nas notas do TEC).
+- **Escreve só no registro e na Agenda.** O registro vai sem pedir "sim"; a `Agenda.md`, só com o "sim". Em `MATERIAS/`, só o **grifo vermelho de erro** (envolve texto que já existe). Em `Questoes/Diario/`, só as notas `(aula)`, e pelo script (nunca à mão, nunca nas notas do TEC).
 - "Está no cofre" só depois de ler o trecho. Se não achou, diga.
 - **Nota × fonte:** em conflito, o PDF ou a lei oficial manda; avise e não corrija a nota.
-- Legislação estadual é só a do RS (`Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`, que guarda também a parte nacional no `# LTE nacional`). Em dúvida, pergunte.
-- Contabilidade pública: confira a NBC TSP na tabela de vigência de `MATERIAS/P2 - CASP.md` antes de virar item.
+- Só o edital da RFB: legislação estadual, municipal e contabilidade pública saíram do cofre (tag `arquivo-pre-rfb`). Em dúvida, pergunte.
 - Português do Brasil, direto, **menos jargão**: se ele disser "não entendi", refaça mais simples antes de seguir.
 - Nunca commita nem apaga arquivo.

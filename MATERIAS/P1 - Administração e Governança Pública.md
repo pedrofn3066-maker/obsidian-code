@@ -1356,7 +1356,6 @@ Princípios das boas leis de acesso, segundo o *Manual da LAI para Estados e Mun
 > A tabela de prazos de atualização da Portaria Interministerial 140/2006 (PDF p. 39) é imagem; conferir no PDF ou no texto oficial.
 
 > [!info]- Ponte
-> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: instrumentos do art. 48, tempo real do art. 48-A, RREO e RGF.
 > - [[#Projetos e sistemas: ePING, eMAG, SIAFI, SIAPE, SIASG e SEI]]: SIAFI e SIAPE, que alimentam o portal.
 
 
@@ -1914,9 +1913,6 @@ Atuam nas **três esferas** e em várias áreas: saúde, educação, assistênci
 - IV divulgar análises e estudos.
 
 Ainda institui premiação para titulares de Poder com resultados meritórios (§ 1º), e lei disporá sobre a composição (§ 2º). É instrumento de **controle social**, mas <mark style="background:#fff88f">ainda não foi criado</mark> (p. 11).
-
-> [!info]- Ponte
-> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: o art. 67 da LRF no bloco da gestão fiscal.
 
 ### Orçamento participativo
 - [ ] status [dom:: 0] [peso:: 2]

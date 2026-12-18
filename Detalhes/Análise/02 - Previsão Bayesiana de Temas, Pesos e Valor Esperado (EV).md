@@ -13,10 +13,10 @@ tags:
 
 # 02 - Previsão Bayesiana de Temas, Pesos e Valor Esperado (EV)
 
-Modelagem quantitativa para prever a probabilidade de cobrança de cada tópico/heading na **[[SEFAZ RS|SEFAZ-RS (FCC)]]** e calcular o **Valor Esperado Marginal de Pontos por Hora de Estudo ($\text{EV}/\text{h}$)**, evoluindo a arquitetura atual de `PY/fechamento-semana.py`, `PY/plano-dia.py`, `PY/provas-recorrencia.py` e [[Ganho potencial]].
+Modelagem quantitativa para prever a probabilidade de cobrança de cada tópico/heading na **SEFAZ-RS (FCC)** e calcular o **Valor Esperado Marginal de Pontos por Hora de Estudo ($\text{EV}/\text{h}$)**, evoluindo a arquitetura atual de `PY/fechamento-semana.py`, `PY/plano-dia.py`, `PY/provas-recorrencia.py` e Ganho potencial.
 
 > [!abstract] O Gargalo Atual que esta Modelagem Resolve
-> Hoje o painel [[Ganho potencial]] olha apenas para os últimos 30 dias de `Questoes/Diario/` (ignorando as provas FCC de outros estados resolvidas em [[Leitura de provas anteriores]]; na revisão de 31/10 ficou claro que isso não piora a previsão: ver seção 6), enquanto o `[prova:: N]` de `PY/provas-recorrencia.py` soma todas as provas com peso igual (sem diferenciar uma prova FCC de 2026 de outra banca ou ano). O modelo Bayesiano abaixo funde essas três fontes numa única distribuição de probabilidade.
+> Hoje o painel Ganho potencial olha apenas para os últimos 30 dias de `Questoes/Diario/` (ignorando as provas FCC de outros estados resolvidas em Leitura de provas anteriores; na revisão de 31/10 ficou claro que isso não piora a previsão: ver seção 6), enquanto o `[prova:: N]` de `PY/provas-recorrencia.py` soma todas as provas com peso igual (sem diferenciar uma prova FCC de 2026 de outra banca ou ano). O modelo Bayesiano abaixo funde essas três fontes numa única distribuição de probabilidade.
 
 ## 1. Previsão da Probabilidade de Cobrança do Tópico ($P(\text{Cair}_{d,h})$)
 
@@ -31,7 +31,7 @@ Seja $d$ uma disciplina (nota de `MATERIAS/` ou `SEFAZ RS/`) e $h \in \{1, \dots
 3. **Probabilidade a Posteriori de Cobrança ($\hat{\pi}_{d,h}$):**
    $$\hat{\pi}_{d,h} = \frac{\alpha_{d,h}^{(0)} + c_{d,h}}{\sum_{j=1}^{H_d} \left(\alpha_{d,j}^{(0)} + c_{d,j}\right)}$$
 
-Se a disciplina $d$ tem expectativa de $Q_d$ questões na prova (ex.: $Q_{\text{LTE}} = 20$, $Q_{\text{Cont.Av}} = 20$, $Q_{\text{DT}} = 20$ no Cenário A de [[SEFAZ RS]]), o **número esperado de questões** do heading $h$ na prova é:
+Se a disciplina $d$ tem expectativa de $Q_d$ questões na prova (ex.: $Q_{\text{LTE}} = 20$, $Q_{\text{Cont.Av}} = 20$, $Q_{\text{DT}} = 20$ no Cenário A de SEFAZ RS), o **número esperado de questões** do heading $h$ na prova é:
 
 $$\mathbb{E}[Q_{d,h}] = Q_d \cdot \hat{\pi}_{d,h}$$
 
@@ -42,14 +42,13 @@ No `PY/fechamento-semana.py`, você já usa a ideia de *Empirical Bayes Shrinkag
 $$\hat{\theta}_{d,h} = \frac{K_0 \cdot \bar{\theta}_d + a_{d,h}^{\text{provas}} + \eta \cdot a_{d,h}^{\text{diario/aula}}}{K_0 + n_{d,h}^{\text{provas}} + \eta \cdot n_{d,h}^{\text{diario/aula}}}$$
 
 Onde:
-- $\bar{\theta}_d$: sua taxa de acerto estrutural na matéria $d$ medida nas **3 provas reais da FCC** ([[Leitura de provas anteriores]]: ex. $\bar{\theta}_{\text{LTE}} \approx 0{,}55$, $\bar{\theta}_{\text{Cont.Av}} \approx 0{,}525$, $\bar{\theta}_{\text{DT}} \approx 0{,}68$, $\bar{\theta}_{\text{Auditoria}} \approx 0{,}93$).
 - $K_0$: peso de ancoragem na matéria (ex.: $K_0 = 10$ para o tópico herdar a realidade da matéria enquanto tiver poucas questões próprias).
 - $(a^{\text{provas}}, n^{\text{provas}})$: acertos e total em provas reais ou simulados fechados.
 - $(a^{\text{diario/aula}}, n^{\text{diario/aula}})$: acertos e questões feitas nos cadernos do TEC (`Questoes/Diario/`) e lotes da `/aula` (`Questoes/Aula/`), ponderados por um fator de desconto $\eta \in [0{,}6; 0{,}8]$ (já que o acerto em treino imediato costuma ser ligeiramente superior ao acerto sob estresse de prova real).
 
 ## 3. Alavancagem nos Dois Sistemas de Pontuação da FCC
 
-Como documentado em [[Leitura de provas anteriores]], a FCC utiliza dois sistemas distintos nos fiscos estaduais:
+Como documentado em Leitura de provas anteriores, a FCC utiliza dois sistemas distintos nos fiscos estaduais:
 
 ### 3.1. Sistema 1: Bruto Ponderado (formato SP 2025 / MT 2025)
 $$\text{Nota} = \sum_{d} P_d \cdot X_d$$
@@ -68,14 +67,12 @@ Combinando a probabilidade de queda $\mathbb{E}[Q_{d,h}]$, o peso do bloco $P_d$
 $$\text{EV}_{\text{hora}}(d, h) = \frac{60}{T_{\text{ação}}(h)} \times \underbrace{\left( Q_d \cdot \hat{\pi}_{d,h} \cdot P_d \right)}_{\text{Pontos em Jogo no Tópico}} \times \underbrace{\max\left(0, \; \theta_{\text{meta}} - \hat{\theta}_{d,h}\right)}_{\text{Lacuna Real Suavizada}} \times \underbrace{\kappa_{\text{aprendizado}}(h)}_{\text{Taxa de Conversão}}$$
 
 ### Por que essa fórmula melhora a decisão diária no Cofre?
-1. **Desmascara "Sub-provas Compostas":** como você descobriu em [[Leitura de provas anteriores]], juntar *Contabilidade Geral (100%)* com *Custos (50%)* ou *Finanças Públicas (90%)* com *Economia (60%)* esconde onde você perde pontos. O cálculo por nota e heading ($\hat{\theta}_{d,h}$) impede que uma matéria forte mascare a vizinha do mesmo bloco.
 2. **Corrige a Distorção de Volume Alto × Percentual Alto:** no MT, **Fluência de Dados/TI** teve 84% de acerto, mas por ter 45 questões de peso 2 ($Q_d \cdot P_d = 90$ pontos em jogo!), os 16% de erro custaram **14 pontos líquidos** (2ª maior perda da prova). Pela equação acima, o termo $Q_d \cdot \hat{\pi}_{d,h} \cdot P_d$ mantém tópicos de alto volume no topo da fila mesmo quando $\hat{\theta}$ já está em 80%.
 
 ## 5. Conexões no Cofre
 - Painel central: [[Análise]]
 - Frente anterior: [[01 - Psicometria, TRI e Engenharia de Distratores (FCC)]]
 - Próxima frente: [[03 - Calibração Metacognitiva, Confiança e Brier Score]]
-- Painéis e scripts base: [[Ganho potencial]], [[Leitura de provas anteriores]], `PY/fechamento-semana.py`, `PY/plano-dia.py`, `PY/provas-recorrencia.py`
 
 ## 6. Resultados Empíricos Reais do Cofre (`PY/analise-ev.py` — revisado em 31/10/2026)
 

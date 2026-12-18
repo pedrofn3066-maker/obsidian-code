@@ -722,7 +722,7 @@
 > > cálculo (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Sistemas de Amortização;]] — marcado (callout `Prova anterior`)
+> > - Sistemas de Amortização; — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria
 
 ### Q32
@@ -745,7 +745,7 @@
 > > cálculo (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
+> > - Juros Simples e Compostos; — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
 > > **Fonte:** resolução própria
 
 ### Q33
@@ -768,7 +768,7 @@
 > > cálculo (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
+> > - Juros Simples e Compostos; — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
 > > **Fonte:** resolução própria
 
 ### Q34
@@ -791,7 +791,7 @@
 > > cálculo (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Equivalência de Capitais;]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
+> > - Equivalência de Capitais; — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
 > > **Fonte:** resolução própria
 
 ### Q35
@@ -814,7 +814,7 @@
 > > cálculo (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Descontos Simples e Compostos (racional e comercial);]] — marcado (callout `Prova anterior`)
+> > - Descontos Simples e Compostos (racional e comercial); — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria
 
 ### Q36
@@ -868,7 +868,7 @@
 > > cálculo (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#Sistema de Amortização Constante (SAC)]] — marcado (callout `Prova anterior`)
+> > Sistema de Amortização Constante (SAC) — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria
 
 ### Q38
@@ -899,7 +899,7 @@
 > > cálculo (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#Taxa Interna de Retorno (TIR) e Taxa Mínima de Atratividade (TMA)]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
+> > Taxa Interna de Retorno (TIR) e Taxa Mínima de Atratividade (TMA) — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
 > > **Fonte:** resolução própria
 
 ### Q39

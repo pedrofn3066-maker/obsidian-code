@@ -132,7 +132,7 @@ Fonte: conteúdo programático provisório de auditor-fiscal (Receita, 27/11/202
 - [x] ATRFB 2023: funções da língua escrita (Gerais Q3) e polissemia de *swathe* (Gerais Q25) entraram nas notas de Português e Inglês em 17/12/2026, com fonte (FGV ALETO 2024 e Oxford)
 - [ ] ATRFB 2023, pendência: fonte melhor para o QFD (Gerais Q48), hoje só sites comerciais
 - [x] `PY/plano-dia.py`: `BANCA_ALVO = "FGV"`, grade "RFB" por data e incidência por banca; `00 INÍCIO` lendo a grade RFB ✅ 2026-12-05
-- [x] QuestFlow: blocos FGV em `Painel/Lacunas.md` (20 disciplinas, 5.869 questões; link por disciplina, pois o QuestFlow não filtra por banca na URL; Bloco VII da 193 sem tema no QuestFlow) ✅ 2026-12-07
+- [x] QuestFlow: blocos FGV em `Painel/Lacunas.md` (20 disciplinas, 5.869 questões; link por disciplina, pois o QuestFlow não filtra por banca na URL; Bloco VII da 193 sem tema no QuestFlow) ✅ 2026-12-07
 - [x] Skills na régua FGV (`_shared/banca-alvo.md`, 14 skills) e scripts com `PY/banca_alvo.py` (plano-dia, aula-registrar, banco-questoes, simulado-banco) ✅ 2026-12-05
 - [x] `/simulado`: repartição de matérias pela prova da RFB de 2023 (`--modulo 1`/`2`; notas fora da RFB com peso 1) e Lacunas/`plano-dia`/`qf-diario` lendo o bloco JSON FGV ✅ 2026-12-07
 - [ ] `/simulado`: trocar a matriz de 2023 pela do edital, quando sair
@@ -141,8 +141,6 @@ Fonte: conteúdo programático provisório de auditor-fiscal (Receita, 27/11/202
 ## Fase 3: arquivar o SEFAZ-RS (05/12/2026)
 
 - [x] Pasta `SEFAZ RS/` movida para `Detalhes/SEFAZ RS/` (nota da LTE do RS com a LTE nacional, Estatuto, painel, plano e `Meta Guruja`); tag `arquivo-sefaz-rs` continua ✅ 2026-12-05
-- [x] Grade do RS e suas datas tiradas de `Painel/Slots (Grade Semanal).md` para [[Grade semanal SEFAZ-RS]] (o plano só a lê para datas anteriores à RFB) ✅ 2026-12-05
-- [x] Seções do RS da `Agenda.md` levadas para [[Agenda do RS (arquivada)]] ✅ 2026-12-05
 - [x] Plano do dia, Fila de revisão, Agenda de releitura, insumos de questão, simulado, `Matérias.base`, `MATERIAS.md` e QuestFlow (id 193) sem o RS; Meta Guruja desligada no plano ✅ 2026-12-05
 - [x] Scripts de histórico e skills apontando para `Detalhes/SEFAZ RS/` ✅ 2026-12-05
 - [x] Enviar a tag `arquivo-sefaz-rs` ao GitHub ✅ 2026-12-06

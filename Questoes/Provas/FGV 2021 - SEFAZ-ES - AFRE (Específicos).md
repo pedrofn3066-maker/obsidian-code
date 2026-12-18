@@ -1208,7 +1208,7 @@
 > > São primários os <mark style="background:#fff88f">usuários dos serviços</mark> e os provedores de recursos, com seus representantes. Auditoria, agências, órgãos centrais e entidades de fomento usam a informação, mas não são os destinatários principais.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - CASP#RCPG — Relatório Contábil de Propósito Geral]] — marcado (callout `Prova anterior`)
+> > RCPG — Relatório Contábil de Propósito Geral — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:169`
 
 ### Q52
@@ -1228,7 +1228,7 @@
 > > As estatísticas servem para <mark style="background:#fff88f">definir e avaliar a política fiscal</mark>; as demonstrações, para prestação de contas e decisão. **(A)** e **(B)** inventam diferença de período e de regime; **(C)** e **(E)** trocam o foco e o alcance.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - CASP#Características do setor público e informação dos RCPGs]] — marcado (callout `Prova anterior`)
+> > Características do setor público e informação dos RCPGs — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:254`
 
 ### Q53

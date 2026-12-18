@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P2"
 situacao: dominado
 volta_em: 2026-12-25
-erros_heading: 7
+erros_heading: 6
 ---
 # imunidade só até o capital subscrito; excedente paga
 

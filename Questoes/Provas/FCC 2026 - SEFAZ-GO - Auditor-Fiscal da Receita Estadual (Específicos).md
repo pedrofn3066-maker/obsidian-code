@@ -921,7 +921,7 @@
 > > **(B)** No item II o crédito (19.000) é maior que o débito (15.600): <mark style="background:#fff88f">saldo credor é consequência normal da não cumulatividade e pode ser mantido na escrita</mark>. **(E)** a CF garante o aproveitamento do crédito na exportação (art. 155, §2º, X, a); **(D)** a LC 87 permite a lei autorizar a manutenção também na isenção; **(A)** a "condição de débito no mesmo Estado" é invenção; **(C)** o item II é saída tributada, sem estorno.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Vedações ao crédito, estorno e manutenção de crédito]] — vizinho · estorno e exportação (alternativa E); o saldo credor da alternativa B não está nessa nota
+> > Vedações ao crédito, estorno e manutenção de crédito — vizinho · estorno e exportação (alternativa E); o saldo credor da alternativa B não está nessa nota
 > > **Fonte:** cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:1403` (e `:89`, CF art. 155, §2º, XII, f)
 
 ### Q42
@@ -1035,7 +1035,7 @@
 > > A LC 192/2022 não está no cofre; resolução apoiada no art. 155 da CF e no gabarito preliminar. Não conferi o texto da LC.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] — vizinho · heading vazio
+> > - ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022) — vizinho · heading vazio
 > > — lacuna: LC 192/2022
 > > **Fonte:** gabarito preliminar; cofre `MATERIAS/P1 - Direito Constitucional.md:3132` (CF, art. 155, §2º, X)
 
@@ -1062,7 +1062,7 @@
 > > Art. 4º Contribuinte é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] — marcado (callout `Prova anterior`)
+> > - Lei Complementar nº 87/96 — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:120`
 
 ### Q48
@@ -1082,7 +1082,7 @@
 > > **(E)** É o texto da LC 24: <mark style="background:#fff88f">os convênios podem dispor que a aplicação de qualquer de suas cláusulas seja limitada a uma ou a algumas Unidades da Federação</mark>. **(A)** a ratificação pode ser expressa **ou tácita** (art. 4º, §2º); **(B)** "unilateralmente" contraria o convênio, e a concessão exige decisão unânime (art. 2º, §2º); **(C)** os convênios obrigam todas as UFs, inclusive as que, convocadas, não se fizeram representar (art. 7º); **(D)** as sanções da LC 24 são fiscais (nulidade do ato, ineficácia do crédito), não perda de mandato.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]] — marcado (callout `Prova anterior`)
+> > - Lei Complementar nº 24/75 — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:407`
 
 ### Q49
@@ -1371,7 +1371,7 @@
 > > Resposta pelo gabarito preliminar. Mercadoria é bem **móvel** (a alternativa E acrescenta "ou imóvel"), o que é regra geral de ICMS, mas o restante não foi lido na lei.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Incidência do ICMS — hipóteses]] — vizinho · incidência do ICMS (nota da Bahia)
+> > Incidência do ICMS — hipóteses — vizinho · incidência do ICMS (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (Lei 11.651/1991)
 > > **Fonte:** gabarito preliminar
 
@@ -1392,7 +1392,7 @@
 > > **(C)** Pelo gabarito preliminar, o fato gerador se dá quando se constata que a mercadoria que entrou em Goiás com documento para outra UF não saiu do Estado. O texto do CTEG não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Fato gerador — momento da ocorrência]] — vizinho · momento do fato gerador do ICMS (nota da Bahia)
+> > Fato gerador — momento da ocorrência — vizinho · momento do fato gerador do ICMS (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (art. 13)
 > > **Fonte:** gabarito preliminar
 
@@ -1413,7 +1413,7 @@
 > > **(A)** Pelo gabarito preliminar, o CTEG tributa a entrada de mercadoria de outro Estado para uso, consumo ou ativo imobilizado do contribuinte (diferencial de alíquotas). O texto do CTEG não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — vizinho · DIFAL (nota da Bahia)
+> > Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022) — vizinho · DIFAL (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás
 > > **Fonte:** gabarito preliminar
 
@@ -1434,7 +1434,7 @@
 > > **(D)** Pelo gabarito preliminar, é a definição do CTEG: subsídio de renúncia de receita relacionado a incentivo em futuras operações das atividades estimuladas. O texto não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — vizinho · benefícios fiscais e LC 24 (nota da Bahia)
+> > Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal — vizinho · benefícios fiscais e LC 24 (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (benefícios fiscais)
 > > **Fonte:** gabarito preliminar
 
@@ -1455,7 +1455,7 @@
 > > **(E)** Pelo gabarito preliminar, o CTEG assegura a complementação ou a restituição do imposto pago a menor ou a maior por diferença entre a base presumida e a real, nos termos do regulamento (regra do art. 150, §7º, CF e do art. 10 da LC 87). O texto do CTEG não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]] — vizinho · restituição na ST (nota da Bahia)
+> > ST — base presumida, MVA, ressarcimento e restituição — vizinho · restituição na ST (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (sujeição passiva por ST)
 > > **Fonte:** gabarito preliminar; CF art. 150, §7º
 
@@ -1500,7 +1500,7 @@
 > > A cópia do CTEG que abri (desatualizada) trazia 17% como alíquota interna geral e outros percentuais; não a usei como lastro. Falta conferir na versão vigente.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas internas por mercadoria e serviço]] — vizinho · alíquotas internas (nota da Bahia)
+> > Alíquotas internas por mercadoria e serviço — vizinho · alíquotas internas (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (alíquotas)
 > > **Fonte:** gabarito preliminar
 
@@ -1521,7 +1521,7 @@
 > > **(C)** Pelo gabarito preliminar, o CTEG manda estornar quando a conta mercadoria apresenta prejuízo, na proporção verificada no fim do exercício ou no encerramento das atividades. **(E)** é a hipótese de crédito (insumo de produto tributado), não de estorno; **(B)** contradiz a ressalva da manutenção autorizada. O texto do CTEG não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Vedações ao crédito, estorno e manutenção de crédito]] — vizinho · estorno e manutenção de crédito (nota da Bahia)
+> > Vedações ao crédito, estorno e manutenção de crédito — vizinho · estorno e manutenção de crédito (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (estorno)
 > > **Fonte:** gabarito preliminar
 
@@ -1646,7 +1646,7 @@
 > > **(E)** Pelo gabarito preliminar, o uso dos benefícios é condicionado à regularidade do contribuinte (em dia com as obrigações, sem crédito inscrito em dívida ativa ou com exigibilidade suspensa). O texto do Decreto não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — vizinho · benefícios fiscais (nota da Bahia)
+> > Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal — vizinho · benefícios fiscais (nota da Bahia)
 > > — lacuna: Decreto 4.852/1997 (RCTE-GO)
 > > **Fonte:** gabarito preliminar
 
@@ -1667,7 +1667,7 @@
 > > **(C)** Pelo gabarito preliminar, as transações em meio eletrônico devem estar vinculadas à emissão do documento fiscal. O texto do Decreto não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Obrigações acessórias: documentos fiscais, NF-e, CT-e, MDF-e]] — vizinho · obrigações acessórias (nota da Bahia)
+> > Obrigações acessórias: documentos fiscais, NF-e, CT-e, MDF-e — vizinho · obrigações acessórias (nota da Bahia)
 > > — lacuna: Decreto 4.852/1997 (RCTE-GO)
 > > **Fonte:** gabarito preliminar
 
@@ -1688,7 +1688,7 @@
 > > **(D)** Pelo gabarito preliminar, o DIFAL-SN é a diferença entre a alíquota interna de Goiás e a interestadual da origem, nas aquisições do optante pelo Simples para comercialização, produção rural ou industrialização. O texto do Decreto não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — vizinho · DIFAL (nota da Bahia)
+> > Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022) — vizinho · DIFAL (nota da Bahia)
 > > — lacuna: Decreto 4.852/1997 (DIFAL-SN)
 > > **Fonte:** gabarito preliminar
 
@@ -1709,7 +1709,7 @@
 > > **(E)** Pelo gabarito preliminar, é substituto o estabelecimento comercial que realiza exclusivamente saídas interestaduais não presenciais a consumidor final (e-commerce), sob regime especial. O texto do Decreto não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]] — vizinho · ST (nota da Bahia)
+> > Substituição tributária — regras gerais e modalidades — vizinho · ST (nota da Bahia)
 > > — lacuna: Decreto 4.852/1997 (substituição tributária)
 > > **Fonte:** gabarito preliminar
 

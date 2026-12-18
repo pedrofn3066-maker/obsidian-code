@@ -1,6 +1,6 @@
 # Erros · Direito Administrativo
 
-Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-671232335
 T | 21/09 19:14 · Aplicação da lei (art. 3º) |
@@ -321,13 +321,3 @@ O | (C) só (ii) é válida, porque o contrato verbal é sempre nulo. |
 O | (D) nenhuma é válida, porque os contratos administrativos têm forma escrita obrigatória. |
 O | (E) (ii) só é válida se houver assistência técnica futura prevista na nota de empenho. |
 I | Você marcou B; gabarito A. Causa: chute. O art. 95 tem **duas** portas para dispensar o termo de contrato: a dispensa por valor **e** a compra com entrega imediata e integral sem obrigações futuras, independentemente do valor. **(B)** fecha a segunda porta. O verbal de R$ 8 mil em adiantamento está abaixo do teto (R$ 13.098,41), então (i) também vale. Fonte: `MATERIAS/P1 - Direito Administrativo.md:6798-6799` · Lei 14.133/2021, art. 95, I e II e § 2º. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
-
-^learnkit-994732687
-T | 17/12 05:38 · no ato vinculado, o juiz manda conceder |
-MCQ | João pediu à Administração uma licença, ato vinculado, e comprovou todos os requisitos legais. A lei fixa 60 dias para a decisão, mas nada diz sobre a falta de resposta. O prazo venceu sem manifestação do órgão. Diante desse cenário, assinale a afirmativa **correta**. |
-A | (A) João pode recorrer ao Judiciário, que determinará a concessão da licença. |
-O | (B) A licença foi tacitamente deferida com o fim do prazo. |
-O | (C) A licença foi tacitamente negada com o fim do prazo. |
-O | (D) João pode recorrer ao Judiciário, que se limitará a determinar que a Administração decida motivadamente. |
-O | (E) O silêncio do órgão é ato administrativo, que a própria Administração pode anular. |
-I | Você marcou D; gabarito A. No ato vinculado, quem cumpre os requisitos tem direito ao ato: não sobra escolha para a Administração, e o juiz manda conceder. **(D)** é a solução do ato discricionário, em que o juiz não pode escolher pela Administração e só manda decidir motivadamente. Fonte: `MATERIAS/P1 - Direito Administrativo.md:1240` · PDF (Estratégia, Ato, p. 14–15). [[P1 - Direito Administrativo#Conceito, atos da administração, fatos administrativos e silêncio]] |

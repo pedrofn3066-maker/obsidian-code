@@ -35,7 +35,7 @@ Pelo **Modelo de Resposta Nominal** (Bock), cada alternativa $k \in \{A, B, C, D
 
 $$P(Y_i = k \mid \theta) = \frac{e^{\alpha_k \theta + \gamma_k}}{\sum_{j=1}^5 e^{\alpha_j \theta + \gamma_j}}$$
 
-Quando você estuda a matéria no nível de **72,5% de acerto bruto** (patamar medido no CE e no MT em [[Leitura de provas anteriores]]), você raramente chuta entre 5 opções. O seu ganho marginal vem de dois mecanismos:
+Quando você estuda a matéria no nível de **72,5% de acerto bruto** (patamar medido no CE e no MT em Leitura de provas anteriores), você raramente chuta entre 5 opções. O seu ganho marginal vem de dois mecanismos:
 
 1. **Redução do Espaço Amostral ($k$ eliminações seguras):**
    - Zero eliminações (chute cego): $P = 1/5 = 20{,}0\%$

@@ -287,7 +287,7 @@ A taxa **municipal** pelos serviços de prevenção e combate a incêndio é inc
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q61 (gab. A · preliminar)
 > **Trecho usado:** "já a taxa estadual equivalente — prestada pelos Corpos de Bombeiros Militares — foi declarada constitucional pelo STF (Tema 1.282/RE 1.417.155)"
 > **Como cobrou:** jurisprudência — a certa é "(A) São constitucionais as taxas estaduais pela utilização efetiva ou potencial dos serviços públicos de prevenção e combate a incêndios, busca, salvamento ou resgate"; a "(B)" põe o Município a cobrar taxa pela "fiscalização da ocupação e permanência de postes" e a "(D)" diz que a taxa de coleta de lixo não pode usar os elementos da base do IPTU "em nenhuma hipótese".
-> **Lastro:** PDF p. 20 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]]
+> **Lastro:** PDF p. 20 · Q61
 
 > [!tip]- Lupa de prova: Taxa de bombeiros: estadual sim, municipal não
 > **O padrão:** a questão pede a sentença correta sobre espécies tributárias e esconde o Tema 1.282 do STF entre distratores de outras espécies. (padrão de 1 prova, não confirmado)
@@ -402,7 +402,7 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > **Trecho usado:** "desde que não haja integral identidade entre as bases"
 > **Q20 — como cobrou:** jurisprudência — pede a sentença incorreta; é a "(C)": a Taxa de Coleta de Lixo teria de ter base de cálculo que reflita o serviço, "sendo vedada a utilização da mesma base de cálculo do IPTU, como a metragem da testada do imóvel".
 > **Q32 — como cobrou:** jurisprudência — soma 26 (2 + 8 + 16). O item (4) diz que a base pela metragem linear da testada "pode ser considerada inconstitucional se houver identidade com a base de cálculo do IPTU" e fica fora da soma. O item (2), pavimentação e recapeamento como despesa geral do município, a nota não trata.
-> **Lastro:** Q20: Caderno tipo 3, p. 10 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]] · Q32: Caderno tipo 3, p. 16 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q32]]
+> **Lastro:** Q20: Caderno tipo 3, p. 10 · Q20 · Q32: Caderno tipo 3, p. 16 · Q32
 
 > [!tip]- Lupa de prova: SV 29 e a base de cálculo da taxa
 > **O padrão:** a mesma prova cobra a SV 29 em duas questões (Q20 e Q32), as duas com taxa medida pela testada ou metragem e a pergunta "pode a base coincidir com a do IPTU?". (2 questões da mesma prova; padrão de 1 prova, não confirmado)
@@ -432,7 +432,7 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q86 (gab. D · preliminar)
 > **Trecho usado:** "Específico × divisível | específico: pode ser destacado em unidades autônomas; divisível: utilizável separadamente por cada usuário"
 > **Como cobrou:** jurisprudência — "Taxa de Pavimentação" apurada pela divisão do custo da obra pela testada; a certa é "(D) O tributo municipal em tese é eivado de inconstitucionalidade, pois serviços de pavimentação de vias e logradouros públicos possuem caráter geral, indivisível e destina-se à coletividade". A "(B)" vê poder de polícia e a "(C)" só admite a inconstitucionalidade se o proprietário fosse imune ou isento do IPTU.
-> **Lastro:** PDF p. 6 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q86]]
+> **Lastro:** PDF p. 6 · Q86
 
 > [!tip]- Lupa de prova: Taxa de pavimentação: serviço geral e indivisível
 > **O padrão:** caso concreto de obra de pavimentação cobrada como taxa pela testada; a pergunta é qual espécie tributária cabe. (padrão de 1 prova, não confirmado)
@@ -537,7 +537,7 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > **Q86 (Guarulhos, 2026) — como cobrou:** jurisprudência — taxa de pavimentação; a certa é a "(D)": obra com "valorização imobiliária" se custeia por Contribuição de Melhoria, "e não por Taxa de Serviço". A "(E)" trata a testada como "substituto legal exato do conceito de valorização imobiliária".
 > **Q105 (Guarulhos, 2026) — como cobrou:** conceito — pede a incorreta; é a "(E)" "pode ser exigida mesmo que implique desvalorização do imóvel do contribuinte, em vista do custo incorrido com a obra".
 > **Q32 (Bragança, 2026) — como cobrou:** conceito — item (8), tido como verdadeiro: o município poderia instituir contribuição de melhoria "para custear a valorização imobiliária decorrente de obras de pavimentação e recapeamento, desde que observados os limites legais". Está na soma 26.
-> **Lastro:** Q85: PDF p. 6 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q85]] · Q86: PDF p. 6 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q86]] · Q105: PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q105]] · Q32: Caderno tipo 3, p. 16 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q32]]
+> **Lastro:** Q85: PDF p. 6 · Q85 · Q86: PDF p. 6 · Q86 · Q105: PDF p. 11 · Q105 · Q32: Caderno tipo 3, p. 16 · Q32
 
 > [!tip]- Lupa de prova: Contribuição de melhoria: o limite é a valorização
 > **O padrão:** três questões de Guarulhos (Q85, Q86 e Q105, todas da Tarde) levam ao mesmo ponto: sem valorização do imóvel não há contribuição de melhoria. (3 questões da mesma prova; padrão de 1 prova, não confirmado)
@@ -1148,7 +1148,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q89 (gab. C · preliminar)
 > **Trecho usado:** "Exceção à anterioridade anual | II · IE · IPI · IOF · imposto extraordinário de guerra · empréstimos compulsórios"
 > **Como cobrou:** cálculo — a majoração do ITCMD, publicada em 17/11/2025 com efeitos em 1º/02/2026, só vale a partir de meados de fevereiro de 2026 ("(C)"), porque o imposto não está em nenhuma das duas colunas de exceção; a "(D)" o põe "no rol de exceções constitucionais à anterioridade nonagesimal e à anterioridade de exercício".
-> **Lastro:** PDF p. 7 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q89]]
+> **Lastro:** PDF p. 7 · Q89
 
 > [!tip]- Lupa de prova: Anterioridade: quem não está na tabela vale as duas
 > **O padrão:** o ITCMD é o imposto do cenário e a banca quer saber se ele escapa de alguma das duas anterioridades. (padrão de 1 prova, não confirmado)
@@ -1286,7 +1286,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q89 (gab. C · preliminar)
 > **Trecho usado:** "a CF é quem define as duas listas de exceção. A alínea "b" (anterioridade anual) não vale para os arts. 148, I; 153, I, II, IV e V; e 154, II"
 > **Como cobrou:** cálculo — Lei estadual majora o ITCMD em 17/11/2025, com efeitos a partir de 1º/02/2026; a certa é "(C) A exigência do tributo com a alíquota majorada somente será legítima a partir de meados de fevereiro de 2026, por se sujeitar cumulativamente às anterioridades de exercício e noventena". A "(D)" diz que o ITCMD "figura no rol de exceções" às duas anterioridades.
-> **Lastro:** PDF p. 7 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q89]]
+> **Lastro:** PDF p. 7 · Q89
 
 > [!tip]- Lupa de prova: Anterioridade: o ITCMD fora das duas listas de exceção
 > **O padrão:** cenário datado (publicação em 17/11/2025, efeitos em 1º/02/2026) e a pergunta é a partir de quando se cobra. (padrão de 1 prova, não confirmado)
@@ -1451,7 +1451,7 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > **Trecho usado:** "Delegação | indelegável | delegável … aptidão para arrecadar, fiscalizar e executar leis, serviços, atos ou decisões administrativas"
 > **Q26 (São Vicente, 2026) — como cobrou:** literalidade — a certa é "(D) A União pode delegar a um de seus órgãos da administração indireta, como uma autarquia federal, a função de fiscalizar um tributo de sua competência, desde que tal delegação seja formalizada por lei e não implique a transferência da competência para instituir o tributo". A "(A)" e a "(B)" negam a atribuição de funções; a "(C)" diz que ela transfere a titularidade.
 > **Q63 (Guarulhos, 2026) — como cobrou:** troca de termo — a certa é "(B) A competência tributária é indelegável, não podendo o ente federativo transferir competência de legislar"; a "(E)" copia o começo certo do art. 7º ("indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos") e erra ao dizer que a atribuição "não pode ser revogada por ato unilateral"; "(A)" e "(C)" tratam a competência como delegável.
-> **Lastro:** Q26: PDF p. 14 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q26]] · Q63: PDF p. 21 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q63]]
+> **Lastro:** Q26: PDF p. 14 · Q26 · Q63: PDF p. 21 · Q63
 
 > [!tip]- Lupa de prova: Competência × capacidade: a revogação da atribuição
 > **O padrão:** duas provas do IBAM 2026 (São Vicente Q26 e Guarulhos Q63) cobram a mesma tabela: competência indelegável, funções delegáveis. (padrão de 2 provas da mesma banca)
@@ -1646,7 +1646,7 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q51 (gab. B · preliminar)
 > **Trecho usado:** "Art. 97, II: a atualização monetária da base de cálculo não é majoração de tributo"
 > **Como cobrou:** literalidade — a certa é "(B) A majoração de um tributo, para ser válida, deve ser estabelecida por lei, sendo que a modificação da base de cálculo que importe em torná-lo mais oneroso é equiparada à majoração, salvo a mera atualização monetária da base de cálculo, que pode ser realizada por decreto". A "(D)" diz que a atualização por decreto "constitui majoração indireta".
-> **Lastro:** PDF p. 27 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q51]]
+> **Lastro:** PDF p. 27 · Q51
 
 > [!warning]- Pendência: numeração do art. 100 no PDF
 > A caixa editorial da p. 42 numera os convênios como inciso "V" e omite o inciso "III"; o texto da lei na p. 41 traz **III** (práticas reiteradamente observadas) e **IV** (convênios). Copiei o texto da p. 41.
@@ -1824,7 +1824,7 @@ Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?ind
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q82 (gab. B · preliminar)
 > **Trecho usado:** "Art. 110. A lei tributária não pode alterar a definição, o conteúdo e o alcance de institutos, conceitos e formas de direito privado"
 > **Como cobrou:** competência — a "(C)" diz que o Código Tributário Municipal "possui competência para alterar os conceitos de Direito Privado utilizados pela Constituição Federal na definição da competência tributária do Município, visando ampliar a arrecadação", o que o art. 110 veda; a certa é a "(B)": lei ordinária municipal, respeitadas as normas gerais de lei complementar nacional.
-> **Lastro:** PDF p. 5 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q82]]
+> **Lastro:** PDF p. 5 · Q82
 
 > Art. 111. Interpreta-se literalmente a legislação tributária que disponha sobre: I - <mark style="background:#fff88f">suspensão ou exclusão do crédito tributário; II - outorga de isenção; III - dispensa do cumprimento de obrigações tributárias acessórias</mark>.
 
@@ -1837,7 +1837,7 @@ Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?ind
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q22 (gab. C · preliminar)
 > **Trecho usado:** "os princípios de direito privado servem para compreender o significado dos institutos e conceitos (ex.: propriedade, empresa, renda), mas não para definir seus efeitos tributários"
 > **Como cobrou:** troca de termo — só o item III ("A lei tributária não pode alterar a definição de institutos de direito privado, como "propriedade" ou "renda", quando estes forem utilizados pela Constituição Federal para definir competências tributárias") é verdadeiro. O I inverte o art. 108, §2º (equidade que dispensa tributo devido), o II o §1º (analogia que exige tributo não previsto em lei) e o IV o art. 109 (princípios privados que "alteram" os efeitos jurídicos).
-> **Lastro:** PDF p. 11 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q22]]
+> **Lastro:** PDF p. 11 · Q22
 
 > [!tip]- Lupa de prova: Arts. 108 a 110: os limites que a banca inverte
 > **O padrão:** três dos quatro itens desfazem um limite do CTN. (padrão de 1 prova, não confirmado)
@@ -2029,7 +2029,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/4003?ind
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q103 (gab. A · preliminar)
 > **Trecho usado:** "Art. 114. Fato gerador da obrigação principal é a situação definida em lei como necessária e suficiente à sua ocorrência."
 > **Como cobrou:** literalidade — a certa é "(A) é a situação definida em lei como necessária e suficiente à sua ocorrência"; as erradas trocam a fonte ou o objeto: "(B) a situação que o contribuinte estabeleceu em contrato", "(C) a conduta que o contribuinte executa de forma gratuita ou remunerada", "(D) o fornecimento de informações fiscais" e "(E) a descrição linguística do evento".
-> **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q103]]
+> **Lastro:** PDF p. 11 · Q103
 
 > [!tip]- Lupa de prova: Fato gerador: definido em lei, necessário e suficiente
 > **O padrão:** reproduz o art. 114 e cada errada troca quem define o fato gerador ou o que ele é. (padrão de 1 prova, não confirmado)
@@ -2055,7 +2055,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/4003?ind
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q27 (gab. C · preliminar)
 > **Trecho usado:** "Fato gerador | situação definida em lei, necessária e suficiente | situação definida na legislação (sentido amplo) que impõe prática ou abstenção de ato que não seja pagamento"
 > **Como cobrou:** troca de termo — V/F sobre obrigação e fato gerador: a sentença II ("O fato gerador da obrigação tributária acessória é a situação definida em lei como necessária e suficiente à sua ocorrência…") usa a definição da obrigação principal para a acessória, e a III ("a penalidade pecuniária… não se confunde com a obrigação principal de pagar tributo") contraria o art. 113, §1º. O gabarito é "(C) F, V, F, F"; ver o aviso abaixo.
-> **Lastro:** PDF p. 14 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q27]]
+> **Lastro:** PDF p. 14 · Q27
 
 > [!warning]- Gabarito × nota
 > **Gabarito:** Q27, alternativa C (F, V, F, F), dá o item II como verdadeiro.
@@ -2065,7 +2065,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/4003?ind
 > [!example]- Prova anterior: IBAM 2025 · Mauá · Q22 (gab. B · preliminar)
 > **Trecho usado:** "Objeto | pagamento de tributo ou penalidade pecuniária (multa) | prestações positivas (fazer) ou negativas (não fazer)"
 > **Como cobrou:** conceito — segundo item, tido como verdadeiro: "A obrigação tributária acessória tem por objeto prestações positivas ou negativas no interesse da arrecadação ou da fiscalização dos tributos".
-> **Lastro:** PDF p. 4 · [[IBAM 2025 - Mauá - AFTM#Q22]]
+> **Lastro:** PDF p. 4 · Q22
 
 > [!tip]- Lupa de prova: Obrigação principal × acessória
 > **O padrão:** as duas provas de IBAM absorvidas cobram a distinção do art. 113: a Bragança (Q33) na alternativa incorreta e a Mauá (Q22) como item verdadeiro. (padrão de 2 provas da mesma banca)
@@ -2083,7 +2083,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/4003?ind
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q13 (gab. D · oficial)
 > **Trecho usado:** "Art. 118: interpreta-se pelo objeto, abstraindo-se da validade do ato"
 > **Como cobrou:** troca de termo — pede a incorreta: "(D) a definição do fato gerador é interpretada com a abstração da natureza dos atos supostamente praticados pelos contribuintes". As outras três repetem os arts. 114, 115 e 116.
-> **Lastro:** PDF p. 5 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q13]]
+> **Lastro:** PDF p. 5 · Q13
 
 > [!tip]- Lupa de prova: Fato gerador: validade dos atos, não natureza
 > **O padrão:** o fato gerador aparece pela terceira prova seguida do IBAM absorvida (Bragança Q33, Mauá Q22, Arraial Q13), sempre com a alternativa incorreta trocando um termo do CTN. (padrão de 3 provas da mesma banca)
@@ -2123,7 +2123,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/4003?ind
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q33 (gab. C · oficial)
 > **Trecho usado:** "§ 3º A obrigação acessória, pelo simples fato da sua inobservância, converte-se em obrigação principal relativamente a penalidade pecuniária."
 > **Como cobrou:** literalidade — pede a incorreta: "(C) A fiscalização municipal pode exigir a emissão retroativa das NFS-e e o recolhimento do ISSQN, mas não pode aplicar multas por descumprimento de obrigação acessória". A "(A)", certa, diz que a multa "convert[e]-se em obrigação tributária principal".
-> **Lastro:** Caderno tipo 3, p. 16 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q33]]
+> **Lastro:** Caderno tipo 3, p. 16 · Q33
 
 > [!tip]- Lupa: obrigação principal × acessória e a condição do art. 117
 > **A ideia em uma frase:** o CTN separa quem paga (principal) de quem faz ou deixa de fazer algo no interesse da fiscalização (acessória), e diz quando o fato gerador de um negócio condicional se considera ocorrido.
@@ -2211,21 +2211,18 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q3 (gab. A · oficial)
 > **Trecho usado:** "Art. 121 Sujeito passivo da obrigação principal é a pessoa obrigada ao pagamento de tributo ou penalidade pecuniária."
 > **Como cobrou:** troca de termo — a certa é "(A) pode ser atribuída ao contribuinte ou a um terceiro que é eleito pela lei como o responsável pelo recolhimento do tributo aos cofres públicos". A "(B)" diz que o contribuinte "sempre será responsável solidário" na substituição; a "(D)" limita a responsabilidade aos "sócios que o contrataram", sem responsabilidade pessoal dos diretores.
-> **Lastro:** PDF p. 3 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q3]]
+> **Lastro:** PDF p. 3 · Q3
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q94 (gab. E · preliminar)
 > **Trecho usado:** "Parágrafo único. A solidariedade referida neste artigo não comporta benefício de ordem."
 > **Como cobrou:** literalidade — a tomadora pagou o marceneiro, que não emitiu nota nem se inscreveu; a certa é "(E) solidariamente sobre a empresa Alfa Ltda. e o marceneiro, podendo o Fisco Municipal exigir o crédito tributário de qualquer um deles sem benefício de ordem". A "(D)" diz "apenas de forma subsidiária, sendo obrigatório ao Fisco esgotar primeiro a cobrança contra o marceneiro".
-> **Lastro:** PDF p. 8 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q94]]
+> **Lastro:** PDF p. 8 · Q94
 > **Ponte:** o Pedro errou os arts. 124 e 125 em 29/09 ([[ERRO DIREITO TRIBUTÁRIO]]).
 
 > [!tip]- Lupa de prova: Solidariedade: sem benefício de ordem
 > **O padrão:** caso concreto de tomador e prestador sem nota fiscal; a pergunta é sobre quem o Fisco pode cobrar e em que ordem. (padrão de 1 prova, não confirmado)
 > **A armadilha:** (D) "apenas de forma subsidiária, sendo obrigatório ao Fisco esgotar primeiro a cobrança contra o marceneiro"; (C) "transferência integral e definitiva do débito tributário com a exclusão do prestador"; (B) "exclusivamente sobre o marceneiro".
 > **Como resolver:** art. 124, parágrafo único: a solidariedade não comporta benefício de ordem, então o Fisco cobra de qualquer dos obrigados; art. 125: o pagamento por um aproveita aos demais e a isenção ou remissão pessoal só exonera o beneficiado.
-
-> [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (RS)#Responsável, solidariedade e sucessão]]: o mesmo tema (responsável, solidariedade) no ICMS da Bahia.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q27 (Básicos)
 > **Q27 (Básicos, gab. E · oficial, definitivo)**
@@ -2309,7 +2306,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q64 (gab. E · preliminar)
 > **Trecho usado:** "o inadimplemento da obrigação tributária pela sociedade não gera, por si só, responsabilidade solidária do sócio-gerente"
 > **Como cobrou:** jurisprudência — a certa é "(E) A responsabilidade pessoal dos diretores, gerentes ou representantes, nos termos do art. 135 do CTN, exige a prática de atos com excesso de poderes ou infração à lei, contrato social ou estatutos, não decorrendo do mero inadimplemento da obrigação tributária"; a "(D)" diz que o inadimplemento "gera, por si só, a responsabilidade solidária do sócio-gerente".
-> **Lastro:** PDF p. 21 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]]
+> **Lastro:** PDF p. 21 · Q64
 
 > [!tip]- Lupa de prova: Súmulas 430 e 435: o sócio-gerente e o inadimplemento
 > **O padrão:** cenário sobre sócios, administradores e redirecionamento da execução fiscal, com cada alternativa virando uma regra do art. 135 ou das Súmulas STJ 430 e 435. (padrão de 1 prova, não confirmado)
@@ -2430,13 +2427,11 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 
 > [!info]- Ponte
 > - [[2026-09-17 Direito Tributário]]: errou em Responsabilidade Tributária (4/5) em 17/09.
-> - [[P1 - Direito Civil#- Sucessões.]]: a responsabilidade do espólio e do sucessor (art. 131) fala em "de cujus", partilha, quinhão, legado e meação, conceitos do direito das sucessões.
-> - [[P2 - Legislação Tributária Estadual (RS)#Responsável, solidariedade e sucessão]]: a mesma matéria no ICMS da Bahia.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q102 (gab. C · preliminar)
 > **Trecho usado:** "são pessoalmente responsáveis pelos créditos de atos praticados com excesso de poderes ou infração de lei, contrato social ou estatutos"
 > **Como cobrou:** troca de termo — pede a incorreta; é a "(C) os diretores, gerentes ou representantes de pessoas jurídicas de direito privado respondem pelo pagamento dos tributos não adimplidos tempestivamente em decorrência de falta de caixa". As demais repetem o espólio (art. 131, III), a fusão, a dissolução irregular e os tutores e curadores (art. 134, II).
-> **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]]
+> **Lastro:** PDF p. 11 · Q102
 > **Ponte:** a lupa "quem responde pelo débito de outro: 133, 134 e 135", neste heading, trata o art. 135; o erro do Pedro em Responsabilidade Tributária consta em [[2026-09-17 Direito Tributário]].
 
 > [!tip]- Lupa de prova: Falta de caixa não gera responsabilidade pessoal
@@ -2539,7 +2534,7 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q68 (gab. B · preliminar)
 > **Trecho usado:** "Súmula STJ 436: a entrega de declaração pelo contribuinte reconhecendo o débito constitui o crédito tributário, dispensando outra providência do fisco"
 > **Como cobrou:** literalidade — afirmativas em bloco; a certa é "(B) Todos os itens estão corretos", e o item III repete a Súmula 436: "A entrega de declaração pelo contribuinte, reconhecendo o débito fiscal, constitui o crédito tributário, dispensando qualquer outra providência por parte do fisco". O item II junta a taxatividade do art. 141 à "responsabilidade funcional".
-> **Lastro:** PDF p. 22 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q68]]
+> **Lastro:** PDF p. 22 · Q68
 > **Ponte:** o Pedro marcou C nesta questão em 20/09 (ver [[ERRO DIREITO TRIBUTÁRIO]]).
 
 > [!tip]- Lupa de prova: Súmula 436: a declaração constitui o crédito
@@ -2555,7 +2550,7 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q7 (gab. B · oficial)
 > **Trecho usado:** "Art. 141 — taxatividade: o crédito só pode ser suspenso, extinto ou excluído nos casos previstos em lei."
 > **Como cobrou:** literalidade — a certa é "(B) quando regularmente constituído, somente se modifica ou extingue, ou tem a sua exigibilidade suspensa ou excluída, nos casos previstos em lei". A "(D)" diz que a modificação do crédito "anula o fato gerador".
-> **Lastro:** PDF p. 4 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q7]]
+> **Lastro:** PDF p. 4 · Q7
 
 **Art. 142 — mnemônico VDCIP** (lançamento é procedimento administrativo **privativo** da autoridade): **V**erificar a ocorrência do fato gerador · **D**eterminar a matéria tributável · **C**alcular o montante do tributo · **I**dentificar o sujeito passivo · <mark class="prova" style="background:rgba(0,170,170,0.28)">**P**ropor a penalidade cabível, se for o caso</mark>.
 
@@ -2563,7 +2558,7 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 > **Trecho usado:** "Art. 142 — mnemônico VDCIP (lançamento é procedimento administrativo privativo da autoridade): Verificar a ocorrência do fato gerador · Determinar a matéria tributável · Calcular o montante do tributo · Identificar o sujeito passivo · Propor a penalidade cabível, se for o caso"
 > **Q33 (ISS Manaus, 2026) — como cobrou:** literalidade — a certa é "(B) III e IV"; o item I inverte o "ainda que posteriormente modificada" do art. 144 e o II põe intrusos no rol do art. 145
 > **Como cobrou:** literalidade — a sentença I ("O lançamento… mas não inclui a proposição de aplicação de penalidade") nega o último elemento do art. 142; a II ("O AIIM… não se confunde com o lançamento do crédito tributário, que é um ato posterior") também contraria a nota. O gabarito "(A) Somente a sentença IV é falsa" dá I e II como verdadeiras; ver o aviso abaixo.
-> **Lastro:** Q33: PDF p. 11 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]] · PDF p. 28 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q54]]
+> **Lastro:** Q33: PDF p. 11 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]] · PDF p. 28 · Q54
 
 > [!warning]- Gabarito × nota
 > **Gabarito:** Q54, alternativa A (só a sentença IV falsa), dá a sentença I como verdadeira.
@@ -2579,7 +2574,7 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q42 (gab. A · preliminar)
 > **Trecho usado:** "Regra geral | o lançamento considera a lei vigente na data do fato gerador, ainda que depois modificada ou revogada"
 > **Como cobrou:** literalidade — soma 16: "A legislação aplicável para determinar a natureza do fato gerador e seus efeitos tributários é aquela vigente ao tempo da ocorrência do fato gerador". Os itens 2, 4 e 8 fecham as hipóteses de homologação (2), de alteração do lançamento (4) e de revisão (8).
-> **Lastro:** PDF p. 22 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q42]]
+> **Lastro:** PDF p. 22 · Q42
 
 **Art. 148 — arbitramento:** pela doutrina majoritária **não é modalidade de lançamento**, mas técnica de aferição de valor. Pressupostos: o tributo depende de apuração de valor (ex.: ITBI, IPTU) e o sujeito passivo (ou terceiro) não declara ou a declaração é inidônea. A autoridade arbitra mediante **processo regular**; havendo contestação, cabe **avaliação contraditória** (judicial ou administrativa).
 
@@ -2594,12 +2589,12 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 > **Q67 (Guarulhos, 2026) — como cobrou:** conceito — a certa é "(C) No lançamento por homologação, o sujeito passivo antecipa o pagamento sem prévio exame da autoridade administrativa, podendo a homologação ocorrer de forma expressa ou tácita"; a "(B)" faz do arbitramento "modalidade autônoma de lançamento" e a "(D)" descreve o lançamento por declaração como se fosse o de ofício.
 > **Q25 — como cobrou:** conceito — o item I, tido como verdadeiro, descreve o lançamento por homologação e a homologação tácita no prazo legal.
 > **Q34 — como cobrou:** conceito — a certa é "(D) O lançamento por homologação implica que o tomador do serviço, na condição de responsável tributário, deve antecipar o pagamento do ISSQN sem prévio exame da autoridade administrativa, que terá o prazo de cinco anos para homologar ou não o valor recolhido".
-> **Lastro:** Q67: PDF p. 22 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q67]] · Q25: Caderno tipo 3, p. 12 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q25]] · Q34: Caderno tipo 3, p. 17 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q34]]
+> **Lastro:** Q67: PDF p. 22 · Q67 · Q25: Caderno tipo 3, p. 12 · Q25 · Q34: Caderno tipo 3, p. 17 · Q34
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q100 (gab. B · preliminar)
 > **Trecho usado:** "Por declaração | com base na declaração do sujeito passivo ou de terceiro; retificação pelo contribuinte (para reduzir/excluir tributo): antes da notificação e com prova do erro; ou de ofício"
 > **Como cobrou:** literalidade — três casos hipotéticos; a certa é "(B) Na situação do Contribuinte Bruno, a retificação da declaração por sua própria iniciativa é juridicamente admissível, haja vista ter demonstrado o erro em que se fundou e agido antes da notificação do lançamento". A "(D)" admite a retificação após a notificação, "dispensada a comprovação do erro"; A e C distorcem a homologação tácita; a "(E)" deixa o novo critério jurídico "retroagir para rever lançamentos anteriores".
-> **Lastro:** PDF p. 10 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q100]]
+> **Lastro:** PDF p. 10 · Q100
 
 > [!tip]- Lupa de prova: Lançamento: a modalidade certa e o efeito do tempo
 > **O padrão:** duas questões de Guarulhos (Q67 e Q100) trocam a modalidade de lançamento ou o efeito dos 5 anos da homologação. (2 questões da mesma prova; padrão de 1 prova, não confirmado)
@@ -2685,7 +2680,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q109 (gab. B · preliminar)
 > **Trecho usado:** "Art. 145 O lançamento regularmente notificado ao sujeito passivo só pode ser alterado em virtude de: I - impugnação do sujeito passivo; II - recurso de ofício; III - iniciativa de ofício da autoridade administrativa"
 > **Como cobrou:** literalidade — a certa é "(B) impugnação pelo sujeito passivo, iniciativa de ofício da autoridade administrativa nas hipóteses previstas em lei ou recurso de ofício"; as erradas acrescentam "recurso voluntário" (A e D), "adquirente do bem ou serviço" (C e D) e "impugnação do substituto tributário" (E).
-> **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q109]]
+> **Lastro:** PDF p. 12 · Q109
 
 > [!tip]- Lupa de prova: Art. 145: o rol fechado de alteração do lançamento
 > **O padrão:** reproduz o art. 145 (impugnação, recurso de ofício e iniciativa de ofício) e cada errada enfia um intruso no rol. (padrão de 1 prova, não confirmado)
@@ -2860,7 +2855,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > **Q47 (ISS Manaus, 2026) — como cobrou:** rol/lista fechada — a certa é "(D) A concessão de medida liminar suspende a exigibilidade do crédito"; a (A) suspende com depósito parcial e a (E) inverte a SV 28
 > **Q110 (Guarulhos, 2026) — como cobrou:** rol/lista fechada — pede, "sucessivamente", uma causa de suspensão, uma de exclusão e uma de extinção; a certa é "(D) Parcelamento, isenção e compensação", com o parcelamento como suspensão (art. 151, VI). A "(E)" põe o parcelamento na posição da extinção ("Depósito do montante integral, pagamento e parcelamento").
 > **Q35 (Bragança, 2026) — como cobrou:** conceito — item (4), tido como verdadeiro: o parcelamento deferido "suspende a exigibilidade do crédito tributário, impedindo que o município promova a execução fiscal enquanto o contribuinte estiver adimplente com as parcelas".
-> **Lastro:** Q47: PDF p. 13 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q47]] · Q110: PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · Q35: Caderno tipo 3, p. 17 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q35]]
+> **Lastro:** Q47: PDF p. 13 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q47]] · Q110: PDF p. 12 · Q110 · Q35: Caderno tipo 3, p. 17 · Q35
 
 > [!tip]- Lupa de prova: art. 151: liminar suspende, depósito só se integral
 > **O padrão:** a causa de suspensão do art. 151 volta em várias provas (mais de uma no heading)
@@ -2983,7 +2978,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q88 (gab. B · preliminar)
 > **Trecho usado:** "Moratória individual não gera direito adquirido. Revogação de ofício se o beneficiado não satisfazia ou deixou de satisfazer as condições ou requisitos"
 > **Como cobrou:** literalidade — a certa é "(B) O despacho que concede a moratória em caráter individual não gera direito adquirido e será revogado de ofício sempre que se apurar que o beneficiado não satisfazia ou deixou de satisfazer as condições estabelecidas em lei"; a "(E)" diz que gera "direito adquirido", "sendo vedada a sua revogação administrativa", e a "(D)" que a revogação "impede a cobrança de juros de mora e penalidades".
-> **Lastro:** PDF p. 7 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q88]]
+> **Lastro:** PDF p. 7 · Q88
 
 > [!tip]- Lupa de prova: Moratória individual: sem direito adquirido
 > **O padrão:** caso de moratória de IPVA por estiagem, com afirmações sobre o caráter geral e o individual e sobre a revogação do despacho. (padrão de 1 prova, não confirmado)
@@ -3069,7 +3064,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q8 (gab. B · oficial)
 > **Trecho usado:** "IV - a concessão de medida liminar em mandado de segurança;"
 > **Como cobrou:** conceito — a liminar em mandado de segurança é a causa de suspensão da exigibilidade na alternativa certa "(B)"; na "(D)" a isenção ocupa esse lugar.
-> **Lastro:** PDF p. 4 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q8]]
+> **Lastro:** PDF p. 4 · Q8
 
 > [!tip]- Lupa: moratória geral × individual
 > **A ideia em uma frase:** a moratória é prazo maior para pagar; o CTN distingue a **geral** (a lei concede a todos) da **individual** (despacho da autoridade a um contribuinte) e trata a revogação de forma diferente.
@@ -3205,7 +3200,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q32 (gab. A · preliminar)
 > **Trecho usado:** "Art. 163 — imputação de pagamentos: a ordem segue do tributo mais vinculado à atuação estatal ao menos vinculado — contribuição de melhoria → taxa → imposto"
 > **Como cobrou:** rol — pede a incorreta: "(A) O pagamento de um crédito tributário pode ser efetuado por qualquer interessado… sub-rogando-se nos direitos do credor" (regra do Código Civil, não do CTN). A "(D)" descreve a imputação do art. 163 ("por obrigação própria, depois por responsabilidade, e, entre os de mesma natureza, os mais antigos").
-> **Lastro:** PDF p. 17 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q32]]
+> **Lastro:** PDF p. 17 · Q32
 
 **Consignação (art. 164):** **bitributação** envolve dois ou mais entes sobre o mesmo fato gerador do mesmo contribuinte (ex.: dois Municípios cobram IPTU do mesmo proprietário) → o contribuinte pode consignar. **Bis in idem** envolve um único ente (ex.: IR e CSLL sobre o lucro, ambos da União). Procedente: pagamento considerado efetuado **na data do depósito** e convertido em renda; improcedente (total ou parcial): cobra-se o débito com juros de mora e penalidades.
 
@@ -3352,7 +3347,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q20 (gab. B · oficial)
 > **Trecho usado:** "Art. 168 O direito de pleitear a restituição extingue-se com o decurso do prazo de 5 (cinco) anos, contados:"
 > **Como cobrou:** prazo/número — a certa é "(B) o valor pago em até 5 anos contados da extinção do crédito tributário". A "(A)" põe "10 anos" para tributo por homologação; a "(C)" exige prova de transferência do encargo; a "(D)" nega a devolução de multas "ainda que de caráter material".
-> **Lastro:** PDF p. 6 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q20]]
+> **Lastro:** PDF p. 6 · Q20
 
 > [!tip]- Lupa: restituição: os prazos 5, 5 e 2
 > **A ideia em uma frase:** o direito de pedir de volta o tributo pago indevido tem prazo de 5 anos, mas o termo inicial muda conforme o motivo; e há um prazo de 2 anos para anular a decisão que negou o pedido.
@@ -3482,12 +3477,12 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > **Trecho usado:** "V - a prescrição e a decadência;"
 > **Q87 (Guarulhos, 2026) — como cobrou:** rol/lista fechada — a certa é "(C) A inércia da Fazenda Pública em ajuizar a execução fiscal no prazo legal acarreta prescrição, modalidade que extingue o crédito tributário e impede a sua cobrança judicial"; as erradas trocam a categoria: isenção como extinção (A), conversão de depósito em renda como exclusão (B), transação como suspensão (D), parcelamento e moratória como exclusão (E).
 > **Q8 (Arraial do Cabo, 2025) — como cobrou:** conceito — a prescrição é a causa de extinção na alternativa certa "(B)"; na "(A)" a transação (art. 156, III) aparece como exclusão.
-> **Lastro:** Q87: PDF p. 6 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q87]] · Q8: PDF p. 4 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q8]]
+> **Lastro:** Q87: PDF p. 6 · Q87 · Q8: PDF p. 4 · Q8
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q110 (gab. D · preliminar)
 > **Trecho usado:** "Art. 156 Extinguem o crédito tributário: I - o pagamento; II - a compensação; III - a transação; IV - a remissão"
 > **Como cobrou:** rol/lista fechada — pede, "sucessivamente", uma causa de suspensão, uma de exclusão e uma de extinção; a certa é "(D) Parcelamento, isenção e compensação", com a compensação como extinção (art. 156, II). As erradas embaralham as categorias: "(A) Pagamento, anistia e concessão de liminar em mandado de segurança", "(C) Moratória, compensação e pagamento".
-> **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]]
+> **Lastro:** PDF p. 12 · Q110
 
 > [!tip]- Lupa de prova: Suspensão, exclusão e extinção: a ordem da pergunta
 > **O padrão:** pede uma causa de suspensão, uma de exclusão e uma de extinção, nessa ordem; o mesmo formato caiu na Arraial Q8 (IBAM 2025) e agora na Guarulhos Q110. (padrão de 2 provas da mesma banca)
@@ -3514,7 +3509,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > **Q25 — como cobrou:** troca de termo — o item IV diz que "a prescrição se inicia a partir do ajuizamento da execução" (falso). Gab. C: "A sentença I é verdadeira e a sentença IV é falsa".
 > **Q35 — como cobrou:** cálculo — ISSQN de janeiro de 2019, AIIM lavrado em março de 2024. O item (2) afirma decadência "pois o lançamento do AIIM ocorreu após o prazo legal de cinco anos"; a soma do gabarito (12 = 4 + 8) o deixa fora.
 > **Como cobrou:** cálculo — crédito indevido de 16/05/2023; a certa é «(A) 02 de janeiro de 2024, e o prazo … é de 05 anos»; (B) e (D) criam «5 anos mais um ano»
-> **Lastro:** Q40: PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]] · Q66: PDF p. 22 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q66]] · Q25: Caderno tipo 3, p. 12 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q25]] · Q35: Caderno tipo 3, p. 17 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q35]] · PDF p. 12 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q43]]
+> **Lastro:** Q40: PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]] · Q66: PDF p. 22 · Q66 · Q25: Caderno tipo 3, p. 12 · Q25 · Q35: Caderno tipo 3, p. 17 · Q35 · PDF p. 12 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q43]]
 
 > [!tip]- Lupa de prova: Decadência e prescrição
 > **O padrão:** os três itens têm a mesma data do fato gerador e mudam o pagamento antecipado e o dolo. (4 provas já absorvidas no mesmo heading)
@@ -3619,7 +3614,6 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > **O erro clássico:** trocar o termo inicial (fato gerador no art. 150, §4º; primeiro dia do exercício seguinte no art. 173, I; constituição definitiva na prescrição); dizer que a decadência se interrompe; e confundir decadência (perde-se o direito de **constituir**) com prescrição (perde-se a ação de **cobrar**).
 
 > [!info]- Ponte
-> - [[P1 - Direito Civil#- Prescrição e decadência;]]: os mesmos institutos no direito privado; o CTN tem prazos e termos próprios.
 > - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]: texto literal do art. 146, III, “b”, que reserva à lei complementar as normas gerais sobre prescrição e decadência tributárias; é o dispositivo por trás da SV 8.
 > - [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]: lista das SV tributárias do resumo VINTEUM; a SV 8 não estava nela.
 
@@ -3691,12 +3685,12 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q8 (gab. B · oficial)
 > **Trecho usado:** "Natureza | forma de exclusão do crédito (isenção, arts. 175 a 179)"
 > **Como cobrou:** conceito — pede (i) exclusão, (ii) suspensão da exigibilidade e (iii) extinção "nesta ordem". A certa é "(B) isenção tributária – liminar em mandado de segurança – prescrição". A "(A)" põe a transação como exclusão; a "(C)", a anistia como suspensão; a "(D)", a isenção como suspensão.
-> **Lastro:** PDF p. 4 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q8]]
+> **Lastro:** PDF p. 4 · Q8
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q70 (gab. C · preliminar)
 > **Trecho usado:** "Fonte | decorre sempre de lei, ainda que prevista em contrato; a lei especifica condições e requisitos, tributos e prazo de duração"
 > **Como cobrou:** troca de termo — a mesma questão contrasta isenção e anistia; a "(D)" diz que os dois institutos "possuem o mesmo objeto" e que a segunda "decorre de ato administrativo", e a "(B)" diz que a isenção ou a anistia "dispensa o contribuinte do cumprimento das obrigações acessórias", contra o art. 175, parágrafo único. A certa é a "(C)".
-> **Lastro:** PDF p. 23 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q70]]
+> **Lastro:** PDF p. 23 · Q70
 
 > [!tip]- Lupa de prova: Exclusão × suspensão × extinção
 > **O padrão:** pede as três categorias na ordem e embaralha seis causas (isenção, anistia, transação, liminar em mandado de segurança, prescrição, pagamento). (padrão de 1 prova, não confirmado)
@@ -3777,13 +3771,10 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 >
 > **O erro clássico:** dizer que a anistia perdoa o tributo (ela alcança as infrações e as penalidades); tratar a isenção onerosa como revogável a qualquer tempo; e trocar a vedação absoluta (crimes, contravenções, dolo, fraude, simulação) pela relativa (conluio, que a lei pode afastar).
 
-> [!info]- Ponte
-> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: o art. 14, §1º, da LRF coloca anistia, remissão e isenção em caráter não geral no rol de renúncia de receita; o quadro "Se ligue" de lá dá anistia = perdão de multas e remissão = perdão de dívidas.
-
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q70 (gab. C · preliminar)
 > **Trecho usado:** "Natureza | exclusão do crédito referente a penalidades; abrange só infrações anteriores à vigência da lei"
 > **Como cobrou:** troca de termo — a certa é "(C) A isenção consiste em dispensa legal do pagamento do tributo devido, enquanto a anistia corresponde ao perdão legal de infrações, impedindo o lançamento das respectivas penalidades pecuniárias"; a "(A)" troca os conceitos e a "(E)" diz que a anistia "pode alcançar infrações futuras".
-> **Lastro:** PDF p. 23 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q70]]
+> **Lastro:** PDF p. 23 · Q70
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q5 (Específicos)
 > **Q5 (Específicos, gab. C · oficial, definitivo)**
@@ -4040,7 +4031,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **Trecho usado:** "II - os bancos, casas bancárias, Caixas Econômicas e demais instituições financeiras"
 > **Q36 — como cobrou:** literalidade — a certa é "(A) A autoridade administrativa pode requisitar informações sobre bens, negócios ou atividades de terceiros a instituições financeiras, sem necessidade de prévia autorização judicial, desde que a requisição seja feita no interesse da fiscalização e do lançamento do crédito tributário". A nota traz o inciso II do art. 197; a dispensa de ordem judicial vem da jurisprudência do STF (fonte externa).
 > **Q54 — como cobrou:** jurisprudência — a sentença III ("a jurisprudência do STF permite que as administrações tributárias municipais requisitem diretamente informações bancárias… sem a necessidade de prévia autorização judicial, desde que haja processo administrativo instaurado") é a mesma tese da Q36.
-> **Lastro:** Q36: PDF p. 19 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q36]] · Q54: PDF p. 28 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q54]]
+> **Lastro:** Q36: PDF p. 19 · Q36 · Q54: PDF p. 28 · Q54
 
 **"Art. 198.** Sem prejuízo do disposto na legislação criminal, é vedada a divulgação, por parte da Fazenda Pública ou de seus servidores, de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades. [...]
 **_§ 2º O intercâmbio de informação sigilosa, no âmbito da Administração Pública, será realizado <mark class="prova" style="background:rgba(0,170,170,0.28)">mediante processo regularmente instaurado, e a entrega será feita pessoalmente à autoridade solicitante, mediante recibo</mark>, que formalize a transferência e assegure a preservação do sigilo."_**
@@ -4048,7 +4039,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q50 (gab. C · preliminar)
 > **Trecho usado:** "§ 2º O intercâmbio de informação sigilosa, no âmbito da Administração Pública, será realizado mediante processo regularmente instaurado, e a entrega será feita pessoalmente à autoridade solicitante, mediante recibo"
 > **Como cobrou:** literalidade — a certa é "(C) O intercâmbio de informação sigilosa entre as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios é permitido para fins de fiscalização tributária, desde que realizado mediante processo regularmente instaurado e com a entrega pessoal à autoridade solicitante, mediante recibo". A "(B)" torna a vedação "absoluta"; a "(D)" nega o segredo profissional do art. 197, p.ú.
-> **Lastro:** PDF p. 26 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q50]]
+> **Lastro:** PDF p. 26 · Q50
 
 ![[Pasted image 20260827133809.png|865]]
 
@@ -4089,7 +4080,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q39 (gab. B · oficial)
 > **Trecho usado:** "Art. 198 (sigilo): é vedada a divulgação, pela Fazenda Pública ou seus servidores, de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros"
 > **Como cobrou:** literalidade — a certa é "(B) A afirmação III é verdadeira e a afirmação IV é falsa". O item III: o Fiscal "possui o dever de manter o sigilo fiscal sobre as informações econômico fiscais dos contribuintes, sob pena de responsabilidade administrativa, civil e penal".
-> **Lastro:** Caderno tipo 3, p. 19 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q39]]
+> **Lastro:** Caderno tipo 3, p. 19 · Q39
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q38 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -4377,7 +4368,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q11 (gab. C · preliminar) e IBAM 2026 · Bragança Paulista · Q39 (gab. B · oficial)
 > **Q11:** a afirmativa II repete o art. 6º (processo ou procedimento em curso e exame indispensável).
 > **Q39:** o item IV, falso, dizia que o acesso sem autorização judicial seria exclusivo da Receita Federal, sem alcançar Fiscos estaduais e municipais; o art. 6º nomeia União, Estados, DF e Municípios.
-> **Lastro:** [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q11]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q39]]
+> **Lastro:** [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q11]] · Q39
 
 > [!tip]- Lupa: os dois requisitos do art. 6º são cumulativos
 > **A ideia:** o Fisco pode ir direto ao banco, sem ordem judicial, mas só com duas condições ao mesmo tempo: um **procedimento formal já aberto** e um **exame indispensável**.
@@ -4463,7 +4454,6 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#1.2.2. Requisitos do Termo de Inscrição da Dívida Ativa]]: os mesmos requisitos na imersão de Processo Tributário.
-> - [[P1 - Direito Financeiro#Dívida Ativa]] e Dívida ativa, certidões, parcelamento e denúncia espontânea (nota da Bahia, arquivada): dívida ativa vista pelo Direito Financeiro e pelo ICMS da Bahia.
 
     
 ### Certidão Negativa (arts. 205 a 208 do CTN)
@@ -4477,7 +4467,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q62 (gab. E · preliminar)
 > **Trecho usado:** "declarado e não pago o débito pelo contribuinte, é legítima a recusa de certidão negativa ou positiva com efeito de negativa"
 > **Como cobrou:** jurisprudência — a certa é "(E) Declarado e não pago o débito tributário pelo contribuinte, é legítima a recusa de expedição de certidão negativa ou positiva com efeito de negativa"; a "(B)" diz que o débito vencido impede a certidão "em qualquer hipótese" e a "(D)" que "o simples ajuizamento de ação judicial" suspende a exigibilidade.
-> **Lastro:** PDF p. 21 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q62]]
+> **Lastro:** PDF p. 21 · Q62
 
 > [!tip]- Lupa de prova: Súmula STJ 446: declarado e não pago
 > **O padrão:** cenário de crédito definitivamente constituído e vencido, com pedido de certidão positiva com efeitos de negativa antes da execução, e cinco hipóteses de garantia. (padrão de 1 prova, não confirmado)
@@ -4506,13 +4496,13 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **Trecho usado:** "CPEN — certidão positiva com efeitos de negativa (art. 206): créditos não vencidos (vincendos), créditos em cobrança executiva com penhora efetivada e créditos com exigibilidade suspensa."
 > **Q40 (Bragança, 2026) — como cobrou:** troca de termo — a "(A)" afirma que a inscrição em Dívida Ativa, "mesmo que com exigibilidade suspensa por parcelamento, impede a emissão de Certidão Negativa de Débitos (CND)". A "(D)", certa, diz que a CND "atesta a inexistência de débitos tributários vencidos e não pagos, bem como a ausência de pendências relativas a obrigações acessórias"; a parte das obrigações acessórias a nota não trata.
 > **Q95 (Guarulhos, 2026) — como cobrou:** troca de termo — a certa é "(C) Tem os mesmos efeitos da certidão negativa a certidão de que conste a existência de créditos tributários com exigibilidade suspensa ou em curso de cobrança executiva com penhora efetivada"; as erradas dizem que "débito não vencido impede a emissão" (A), fixam "30 (trinta) dias" (B), dizem que a quitação "jamais poderá ser dispensada" (D) e que o funcionário "responde apenas administrativamente" (E).
-> **Lastro:** Q40: Caderno tipo 3, p. 20 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q40]] · Q95: PDF p. 9 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q95]]
+> **Lastro:** Q40: Caderno tipo 3, p. 20 · Q40 · Q95: PDF p. 9 · Q95
 > **Ponte:** a nota já tem uma "Pegadinha de prova" sobre certidões neste heading (IBAM, Q106).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q106 (gab. B · preliminar)
 > **Trecho usado:** "Parágrafo único. A certidão negativa será sempre expedida nos termos em que tenha sido requerida e será fornecida dentro de 10 (dez) dias"
 > **Como cobrou:** prazo/número — a certa é "(B) a certidão negativa será sempre expedida nos termos em que tenha sido requerida e será fornecida dentro de 10 (dez) dias da data da entrada do requerimento na repartição"; as erradas trocam a validade ("180 (cento e oitenta dias)", A), o responsável ("a pessoa física que a solicitar", D) e o efeito do requerimento ("durante 30 (trinta dias)", E).
-> **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q106]]
+> **Lastro:** PDF p. 12 · Q106
 > **Ponte:** a nota já tem a "Pegadinha de prova" deste heading (captura 20/09, IBAM, Q106) com as mesmas alternativas erradas, e a lupa do art. 208 sobre o responsável; o erro do Pedro está em [[ERRO DIREITO TRIBUTÁRIO]] (20/09).
 
 > [!tip]- Lupa de prova: Certidões: o art. 206, o prazo e o responsável
@@ -5315,7 +5305,7 @@ Em todas as vedações penais, deixar de ser devedor contumaz <mark>não afasta 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q37 (gab. C · oficial)
 > **Trecho usado:** "a impugnação tempestiva instaura o contencioso e suspende a exigibilidade do crédito imediatamente (art. 151, III, do próprio CTN)."
 > **Como cobrou:** conceito — cenário com AIIM, impugnação, decisão de 1ª instância e recurso. A certa é "(C) A apresentação da impugnação administrativa em 10 de junho de 2024 suspende a exigibilidade do crédito tributário, impedindo a inscrição em Dívida Ativa e a propositura de execução fiscal até a decisão final do recurso". A "(B)" trata a decisão de 1ª instância como constituição definitiva "independentemente da interposição de recurso".
-> **Lastro:** Caderno tipo 3, p. 18 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q37]]
+> **Lastro:** Caderno tipo 3, p. 18 · Q37
 
 > [!tip]- Lupa de prova: Impugnação e recurso: o que cada marco faz
 > **O padrão:** conta uma história com datas (notificação, impugnação, decisão de 1ª instância, recurso) e pergunta o efeito de cada marco sobre o crédito. (padrão de 1 prova, não confirmado)
@@ -5432,7 +5422,6 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Espécies de Tributos;]] — o art. 217, IV cita o **FGTS**; a Súm. STJ 353 desse heading diz que as disposições do CTN **não se aplicam** às contribuições para o FGTS (não é tributo).
 > - [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] — a imunidade de exportação do ICMS (art. 155, § 2º, X, "a", CF), que substituiu o convênio do art. 214.
-> - [[P1 - Direito Civil#1. LINDB - LEI DE INTRODUÇÃO ÀS NORMAS DO DIREITO BRASILEIRO]] — regra **oposta** de contagem: na vigência da lei inclui-se o dia do começo e o último dia.
 > - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — a Q122 (errada em 20/09) tinha na alternativa C a contagem invertida; a regra própria da LC 227 continua pendente lá.
 > - [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]] — o art. 208, capturado junto, foi para esse heading.
 
@@ -5440,7 +5429,7 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 > **Trecho usado:** "Art. 210: os prazos da Lei ou da legislação tributária são contínuos; exclui-se o dia de início e inclui-se o de vencimento. Parágrafo único: só se iniciam ou vencem em dia de expediente normal"
 > **Q2 (SEFAZ-CE, 2026) — como cobrou:** literalidade — a certa é "(A) no próprio CTN ou na legislação tributária serão contínuos"; as erradas acrescentam "salvo disposição de lei em contrário" (B), dias úteis (E) ou separam o CTN da legislação tributária (C e D)
 > **Q159 (Guarulhos, 2026) — como cobrou:** literalidade — pela Lei Municipal nº 5.420/1999, que repete o art. 210 do CTN; a certa é "(D) de forma contínua, excluindo-se o dia do início e incluindo-se o do vencimento, observando-se que o prazo somente se inicia e vence em dia de expediente normal no órgão competente". A "(A)" inverte a exclusão ("incluindo-se o dia da ciência e excluindo-se obrigatoriamente o dia do vencimento"); a "(C)" e a "(E)" trocam a contagem contínua por "dias corridos" ou "exclusivamente em dias úteis".
-> **Lastro:** Q2: PDF p. 2 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q2]] · Q159: PDF p. 22 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q159]]
+> **Lastro:** Q2: PDF p. 2 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q2]] · Q159: PDF p. 22 · Q159
 > **Ponte:** a lupa "art. 210, contagem dos prazos", neste heading, já trata do erro de inverter a contagem.
 
 > [!tip]- Lupa de prova: CTN art. 210: o que a banca acrescenta à contagem
@@ -5471,7 +5460,6 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: o "compartilhamento de cadastros e de informações fiscais" do inciso convive com o sigilo do art. 198, cujo § 2º (intercâmbio de informação sigilosa mediante processo regularmente instaurado) a nota já traz.
 > - [[P2 - Reforma Tributária#Representação administrativa e judicial do IBS (art. 156-B, § 2º, V, CF)]]: no IBS, a fiscalização, o lançamento, a cobrança e a representação ficam com as administrações tributárias e procuradorias dos entes.
 > - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]: texto literal do art. 145, § 1º, com a parte final sobre a identificação do patrimônio, dos rendimentos e das atividades econômicas do contribuinte.
-> - [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]]: o art. 167, IV, com a lista taxativa de exceções.
 
 
 ## Repartição Constitucional de Receitas Tributárias.
@@ -5612,7 +5600,6 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 
 *(CF/88, ed. Senado 2026, pp. 109 e 163–164)*
 
-- **Art. 167, § 4º:** é permitida a vinculação das receitas dos arts. 155, 156, 156-A, 157, 158 e de partes do art. 159 (I, "a", "b", "d", "e" e "f", e II) <mark style="background:#fff88f">para pagamento de débitos com a União</mark> e para prestar-lhe garantia ou contragarantia. A lista de exceções do inciso IV está em [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]]. *(p. 109)*
 - **ADCT, art. 76:** até 31/12/2032, <mark style="background:#fff88f">30%</mark> da arrecadação da União relativa a contribuições sociais (sem prejuízo do pagamento das despesas do RGPS), CIDE, taxas e receitas patrimoniais são desvinculados de órgão, fundo ou despesa. Excetuam-se o salário-educação (§ 2º) e as contribuições da seguridade social (§ 4º). O § 5º diz que a desvinculação <mark style="background:#fff88f">não opera efeitos</mark> sobre recursos que, por norma constitucional ou legal, devam ser transferidos a Estados, DF e Municípios. *(p. 163–164)*
 
 > [!quote]- Texto literal: Art. 167, § 4º (CF/88, ed. Senado 2026, p. 109)
@@ -5649,7 +5636,6 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]]: mesmo assunto pelo filtro constitucional — tem o mapa completo de quem repassa o quê (art. 157 a 162), a regra do IOF-ouro (30/70) e o texto literal dos arts. 157, 160 e 162. A ponte antiga apontava para uma nota "P2 - Finanças Públicas" que nunca existiu no cofre; corrigida para esta seção.
 > - [[P1 - Micro e Finanças Públicas]]: a matéria de Finanças Públicas propriamente dita, caso o assunto volte a ser tratado por lá.
-> - [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]]: art. 167, IV, com a lista taxativa de exceções à vedação de vincular imposto (repartição dos arts. 158 e 159, saúde, educação, administração tributária e garantia de ARO).
 > - [[ERRO DIREITO TRIBUTÁRIO#27/09]]: errou em 27/09 duas questões deste heading: FGV/TCE-PA (art. 167, IV) e CEBRASPE/TCE-PR (art. 158, § 2º, art. 160 e a DRU).
 > - [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]]: o § 2º do art. 158 (IBS: 80/10/5/5) e o art. 159, II, com texto literal.
 
@@ -5712,7 +5698,7 @@ A **LEI COMPLEMENTAR** também **poderá** **instituir** um regime único d
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q25 (gab. A · preliminar)
 > **Trecho usado:** "poderão ser estabelecidas condições de enquadramento diferenciadas por Estado"
 > **Como cobrou:** literalidade — V/F sobre o regime único: a sentença III (regime opcional, recolhimento centralizado e unificado, enquadramento "diferenciado por Estado") é a verdadeira; a II nega a diferenciação por Estado; a IV põe o regime numa "lei ordinária federal" com alíquotas uniformes. A certa é "(A) As afirmações I e IV são falsas e a afirmação III é verdadeira".
-> **Lastro:** PDF p. 13 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q25]]
+> **Lastro:** PDF p. 13 · Q25
     
 - o **recolhimento** será **unificado + centralizado** 
     
@@ -5962,7 +5948,7 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 > **O erro clássico:** dar o mesmo efeito ao "acima de 20%" nos dois cenários. No ano de início ele é **retroativo ao início de atividade**; nos anos seguintes é o **mês subsequente**. E esquecer que, até 20%, a exclusão só vale no ano seguinte, nunca no mês seguinte.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]]: o mesmo tema pelo ângulo estadual (a nota registra a ADI 6.030 sobre ST e DIFAL para optantes); os sublimites de ICMS/ISS e a mesma régua de 20% estão em [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]], no item "Sublimites".
+> - Simples Nacional na ótica estadual (LC 123/2006): o mesmo tema pelo ângulo estadual (a nota registra a ADI 6.030 sobre ST e DIFAL para optantes); os sublimites de ICMS/ISS e a mesma régua de 20% estão em [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]], no item "Sublimites".
 
 **LC 123/2006: conceito, enquadramento e extensão da LC (arts. 3º, 3º-A e 3º-B)**
 
@@ -6042,7 +6028,7 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q107 (gab. A · preliminar)
 > **Trecho usado:** "Forma jurídica (o que mais cai): VI, cooperativa, salvo as de consumo; X, sociedade por ações."
 > **Como cobrou:** rol/lista fechada — as erradas usam o rol do § 4º: a "(E)" diz que "as empresas constituídas sob a forma de sociedade por ações podem ser optantes do regime do simples nacional" (inciso X) e a "(C)" que é permitida a opção de "filial, sucursal, agência ou representação, no País, de pessoa jurídica com sede no exterior desde que haja tratado internacional" (inciso II). A certa é a "(A)", sobre o Portal.
-> **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]]
+> **Lastro:** PDF p. 12 · Q107
 > **Ponte:** a lupa "cooperativa e S/A, o erro de inverter a regra", neste heading, trata da S/A; o erro do Pedro em 21/09 está em [[ERRO DIREITO TRIBUTÁRIO]].
 
 > [!tip]- Lupa de prova: Vedações do Simples: o "desde que" que não existe
@@ -6072,7 +6058,7 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q107 (gab. A · preliminar)
 > **Trecho usado:** "A opção é formalizada no Portal do Simples Nacional e é irretratável para todo o ano-calendário."
 > **Como cobrou:** rol/lista fechada — Res. CGSN 140/2018; a certa é "(A) a opção pelo Simples Nacional deverá ser formalizada por meio do Portal do Simples Nacional na internet". As demais trocam o limite da ME ("R$ 260.000,00", B), a retenção do ISS ("em hipótese alguma", D), a filial de empresa estrangeira (C) e a sociedade por ações (E).
-> **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]]
+> **Lastro:** PDF p. 12 · Q107
 > **Ponte:** o Pedro errou a S/A no Simples em 21/09 (VUNESP, Pref. GRU); as vedações estão no heading [[P2 - Direito Tributário#Das Vedações da LC 123: quem fica fora do tratamento diferenciado (art. 3º, §§4º a 6º da LC nº 123/2006)]].
 
 > [!tip]- Lupa de prova: Simples Nacional: a opção pelo Portal
@@ -6277,7 +6263,6 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 > II - das contribuições para as entidades privadas de serviço social e de formação profissional vinculadas ao sistema sindical, de que trata o art. 240 da Constituição Federal, e demais entidades de serviço social autônomo.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]]: onde a nota trata da ST do ICMS; o art. 5º, XII, tira do DAS o ICMS devido por ST, monofásico e antecipação com encerramento.
 > - [[P2 - Reforma Tributária#Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)]]: a nota da LC 214 registra que o optante do Simples pode apurar IBS e CBS pelo regime regular; aqui está o outro lado, o que o Simples já substitui hoje (art. 4º).
 
 **Res. CGSN 140/2018: sublimites de ICMS e ISS** *(arts. 9º a 12, p. 13–16)*
@@ -6356,7 +6341,6 @@ Cronograma da adoção do sublimite *(art. 9º, §2º; art. 11, p. 13–14)*:
 > § 9º Para fins do disposto neste artigo, serão consideradas, separadamente, as receitas brutas auferidas no mercado interno e aquelas decorrentes de exportação para o exterior.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]]: o mesmo assunto pelo ângulo estadual; a nota registra ali a ADI 6.030 (ST e DIFAL para optantes).
 > - [[P2 - Direito Tributário#Da Definição de Microempresa e de Empresa de Pequeno Porte (arts. 3º a 3º-B da LC nº 123/2006)]]: a régua de 20% do excesso e a lupa que compara limite geral, limite de início e sublimite.
 
 **Res. CGSN 140/2018: vedações ao ingresso** *(art. 15, p. 18–22)*
@@ -6373,7 +6357,7 @@ Cronograma da adoção do sublimite *(art. 9º, §2º; art. 11, p. 13–14)*:
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q1 (gab. D · oficial)
 > **Trecho usado:** "XV (débito com INSS ou Fazendas com exigibilidade não suspensa)"
 > **Como cobrou:** rol — a certa é "(D) as empresas que possuam débitos com o INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa não poderão ser optantes do Simples Nacional". As erradas trocam o piso da EPP ("R$240.000,00"), o prazo da opção ("irretratável para os três primeiros meses do ano-calendário") e põem "o IPTU e o ITR" na alíquota.
-> **Lastro:** PDF p. 3 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q1]]
+> **Lastro:** PDF p. 3 · Q1
 
 > [!tip]- Lupa de prova: Simples Nacional: três números trocados e uma vedação real
 > **O padrão:** quatro afirmações sobre o Simples em que três trocam um dado do regime (piso da EPP, prazo da opção, tributos abrangidos). (padrão de 1 prova, não confirmado)
@@ -6463,7 +6447,7 @@ Cronograma da adoção do sublimite *(art. 9º, §2º; art. 11, p. 13–14)*:
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q18 (gab. D · oficial)
 > **Trecho usado:** "XII - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos"
 > **Como cobrou:** rol — pede o que "não condiz": "(D) as microempresas ou empresas de pequeno porte que explorem os serviços de assessoria creditícia, gestão de crédito, seleção de riscos podem optar pelo regime simplificado desde que atuem exclusivamente de forma virtual". A atividade é vedada, sem exceção pelo meio virtual.
-> **Lastro:** PDF p. 6 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q18]]
+> **Lastro:** PDF p. 6 · Q18
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q39 (gab. C · preliminar)
 > **Trecho usado:** "Transporte intermunicipal e interestadual de passageiros *(inciso XVI e §§4º e 5º, p. 20–21)*: a vedação tem exceções para a modalidade fluvial e, nas demais,…"
@@ -6883,7 +6867,6 @@ Valores fixos mensais de ICMS e ISS para ME *(art. 33, p. 47–48)*:
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]: onde a nota trata das imunidades; o art. 30 da Resolução só define como o Simples soma os percentuais dos tributos **não** alcançados pela imunidade.
-> - [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]] e [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]]: ST e DIFAL do optante pelo ângulo estadual.
 
 **Res. CGSN 140/2018: PGDAS-D, prazo e DAS** *(arts. 38 a 45, p. 49–55)*
 
@@ -6978,9 +6961,6 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > § 4º No caso de redução de ICMS concedida pelo Estado ou Distrito Federal nos termos do art. 35, esta será considerada no cálculo do percentual de crédito de que tratam os §§ 1º e 3º, conforme critério de concessão disposto na legislação do ente.
 >
 > § 5º Na hipótese de emissão de NF-e, o valor correspondente ao crédito e a alíquota referida no caput deste artigo deverão ser informados nos campos próprios do documento fiscal, conforme estabelecido em manual de especificações e critérios técnicos da NF-e, nos termos do Ajuste SINIEF que instituiu o referido documento eletrônico.
-
-> [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]]: o crédito do adquirente não optante é o outro lado do ICMS estadual do optante; a nota registra ali a ADI 6.030 (ST e DIFAL).
 
 **Res. CGSN 140/2018: lucros distribuídos e CPP do Anexo IV** *(arts. 145 e 147, p. 133)*
 
@@ -8320,7 +8300,7 @@ I – <mark class="prova" style="background:rgba(0,170,170,0.28)">ser progressiv
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q101 (gab. B · preliminar)
 > **Trecho usado:** "§ 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá: I – ser progressivo em razão do valor do imóvel"
 > **Como cobrou:** troca de termo — a certa é "(B)": além da progressividade para estimular a função social, o imposto "também pode ser progressivo em função do valor venal do imóvel", a base pode ser atualizada pelo Executivo conforme lei municipal e a competência é do "Município da situação do bem". Erradas: "Será progressivo exclusivamente em função do valor venal" (D e E), "Não será progressivo" após a EC 132/23 (C), "Município onde está domiciliado o seu proprietário" (A).
-> **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q101]]
+> **Lastro:** PDF p. 11 · Q101
 > **Ponte:** a atualização da base pelo Executivo (art. 156, § 1º, III, EC 132) e a competência do Município da situação do imóvel constam da nota de [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]], não desta.
 
 > [!tip]- Lupa de prova: IPTU: progressividade pelo valor não é exclusiva
@@ -8340,7 +8320,7 @@ Legitimidade passiva: o promitente comprador é legitimado a figurar no polo pas
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q28 (gab. A · oficial)
 > **Trecho usado:** "Súmula STJ 399. Cabe à legislação municipal estabelecer o sujeito passivo do IPTU."
 > **Como cobrou:** troca de termo — V/F (gab. A: V, F, F, F). O item I (sujeito ativo é o município; sujeito passivo, o proprietário, "independentemente da existência de habite-se ou do uso efetivo") é o verdadeiro. Os itens sobre habite-se (II) e sobre lançamento "por declaração" (III) e "por homologação" (IV) do IPTU não têm regra correspondente na nota.
-> **Lastro:** Caderno tipo 3, p. 14 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q28]]
+> **Lastro:** Caderno tipo 3, p. 14 · Q28
 
 Legitimidade ativa: o locatário não é contribuinte nem responsável pelo IPTU e, por isso, não pode discutir a relação jurídico-tributária nem pedir a repetição de indébito do IPTU, da Taxa de Conservação e Limpeza Pública e da Taxa de Iluminação Pública do imóvel alugado. Cláusula do contrato de locação que lhe atribui o pagamento não altera o sujeito passivo perante o Fisco (art. 123 do CTN).
 > Súmula STJ 614. O locatário não possui legitimidade ativa para discutir a relação jurídico-tributária de IPTU e de taxas referentes ao imóvel alugado nem para repetir indébito desses tributos.
@@ -8364,12 +8344,12 @@ Legitimidade ativa: o locatário não é contribuinte nem responsável pelo IPTU
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q12 (gab. A · oficial)
 > **Trecho usado:** "Base de cálculo | valor venal do imóvel"
 > **Como cobrou:** conceito — a certa é "(A) a base de cálculo é o valor venal do imóvel, assim entendido o valor que o imóvel alcançaria para compra e venda à vista, segundo as condições de mercado". A "(D)" diz que "a testada do terreno é irrelevante"; a "(C)", que o valor só pode ser revisado em processo judicial. A nota só traz "valor venal do imóvel".
-> **Lastro:** PDF p. 5 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q12]]
+> **Lastro:** PDF p. 5 · Q12
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q91 (gab. A · preliminar)
 > **Trecho usado:** "Flexibilização | o Município pode, por lei, incluir na zona urbana loteamento aprovado destinado à ocupação, mesmo sem os melhoramentos"
 > **Como cobrou:** conceito — quatro imóveis em Guarulhos; a certa é "(A) Os Imóveis 3 e 4 são considerados, respectivamente, imóvel não edificado e imóvel localizado em zona urbana", sendo o Imóvel 4 um terreno em loteamento aprovado fora das áreas com melhoramentos. A "(E)" diz que a zona urbana "exige obrigatoriamente a presença simultânea de meio-fio e esgotamento sanitário".
-> **Lastro:** PDF p. 8 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q91]]
+> **Lastro:** PDF p. 8 · Q91
 
 > [!tip]- Lupa de prova: IPTU: zona urbana por melhoramentos ou por loteamento
 > **O padrão:** hipótese de quatro imóveis, cada um testando um conceito do IPTU (zona urbana, uso agrícola, obra em andamento, sítio de recreio). (padrão de 1 prova, não confirmado)
@@ -8442,7 +8422,7 @@ Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas n
 > **Trecho usado:** "Serviço previsto na Lei · Sem ressalvas: ISS sobre serviços + mercadorias · Com ressalvas: ICMS sobre mercadorias e ISS sobre serviços"
 > **Q14 (SEFAZ-CE, 2026) — como cobrou:** exceção — a certa é "(A) obras de arte sob encomenda" (item 40.01, sem ressalva); as erradas são itens da lista que só afastam o ICMS com material fornecido pelo tomador: ourivesaria e lapidação (B), instalação e montagem de máquinas (C), alfaiataria e costura (D), colocação de assoalhos e gesso (E)
 > **Q97 (Guarulhos, 2026) — como cobrou:** exceção — a certa é "(E) A incidência do ISSQN afasta a cobrança do ICMS sobre os serviços expressamente previstos em lei, ainda que envolvam o fornecimento de mercadorias, salvo nos casos em que a própria norma legal ressalve expressamente a incidência do imposto estadual sobre os bens fornecidos". A "(B)" e a "(D)" usam "exclusivamente" para reparo de veículos, bufê e obras de construção civil.
-> **Lastro:** Q14: PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q14]] · Q97: PDF p. 9 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q97]]
+> **Lastro:** Q14: PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q14]] · Q97: PDF p. 9 · Q97
 
 > [!tip]- Lupa de prova: ISS × ICMS: a ressalva do subitem
 > **O padrão:** cinco alternativas sobre a hipótese de incidência do ISS e sua relação com o ICMS; as erradas transformam a regra em "exclusivamente". (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q14 repetiu o padrão com cinco itens da lista: um sem ressalva (certo) e quatro com a ressalva do material do tomador.
@@ -8535,7 +8515,7 @@ Ex: _Se você, futuro aprovado, mora no município de Recife e guarda sua Merce
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q90 (gab. C · preliminar)
 > **Trecho usado:** "O serviço considera-se prestado, e o imposto, devido, no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos I a XXV"
 > **Como cobrou:** exceção — pela Lei nº 5.986/2003 (Guarulhos), que espelha a LC 116; a certa é "(C) A regra geral de competência tributária do ISSQN fixa o imposto no local do estabelecimento prestador ou do domicílio do prestador, constituindo hipótese de exceção a cobrança no local da execução do serviço para obras de construção civil, limpeza de imóveis e vigilância de bens". A "(B)" e a "(D)" trocam o conceito de estabelecimento prestador (sede, filial ou "registro formal do endereço"); a "(E)" leva o valor integral "à sede do prestador".
-> **Lastro:** PDF p. 7 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q90]]
+> **Lastro:** PDF p. 7 · Q90
 
 > [!tip]- Lupa de prova: ISS: o local do imposto e o estabelecimento prestador
 > **O padrão:** cinco alternativas sobre o local da prestação e o que caracteriza o estabelecimento; a certa junta a regra geral e as exceções. (padrão de 1 prova, não confirmado)
@@ -8555,7 +8535,7 @@ Os Municípios e o Distrito Federal, **mediante lei**, poderão atribuir de mod
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q34 (gab. D · oficial)
 > **Trecho usado:** "excluindo a responsabilidade do contribuinte ou atribuindo-a a este em caráter supletivo"
 > **Como cobrou:** troca de termo — a "(B)" diz que, se o tomador não recolhe, "o município não poderá exigir o tributo do prestador do serviço, pois a responsabilidade tributária do tomador exclui a do contribuinte originário"; a "(C)" chama a responsabilidade do tomador de inconstitucional.
-> **Lastro:** Caderno tipo 3, p. 17 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q34]]
+> **Lastro:** Caderno tipo 3, p. 17 · Q34
 
 § 1o Os responsáveis a que se refere este artigo estão obrigados **ao recolhimento integral do imposto devido**, multa e acréscimos legais, **independentemente de ter sido efetuada sua retenção na fonte.**
 
@@ -8566,7 +8546,7 @@ I – <mark class="prova" style="background:rgba(0,170,170,0.28)">o **tomador o
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q14 (gab. B · oficial)
 > **Trecho usado:** "o tomador ou intermediário de serviço proveniente do exterior do País ou cuja prestação se tenha iniciado no exterior do País"
 > **Como cobrou:** exceção — pede a "não verdadeira": "(B) o imposto não incide sobre o serviço proveniente do exterior do país ou cuja prestação se tenha iniciado no exterior do país". As outras (lista taxativa com interpretação ampla; base de cálculo é o preço; lançamento pela situação fática) são verdadeiras.
-> **Lastro:** PDF p. 5 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q14]]
+> **Lastro:** PDF p. 5 · Q14
 
 > [!tip]- Lupa de prova: ISS e o serviço do exterior
 > **O padrão:** pede a afirmativa "não verdadeira" sobre o ISS e esconde a inversão na regra do exterior. (padrão de 1 prova, não confirmado)
@@ -8578,7 +8558,7 @@ II – <mark class="prova" style="background:rgba(0,170,170,0.28)">a pessoa jur�
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q96 (gab. D · preliminar)
 > **Trecho usado:** "a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10"
 > **Como cobrou:** rol/lista fechada — a tomadora contrata vigilância (Empresa A) e decoração e jardinagem (Empresa B) de prestadoras de outro Município; a certa é "(D) A Gama Comercial Ltda. é responsável pela retenção na fonte do ISSQN sobre o serviço da Empresa A, cuja retenção é obrigatória independentemente de o prestador ser de Guarulhos ou de outro município". A "(E)" diz que "serviços de segurança privada não admitem retenção pelo tomador".
-> **Lastro:** PDF p. 9 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q96]]
+> **Lastro:** PDF p. 9 · Q96
 
 > [!tip]- Lupa de prova: ISS: o tomador que responde pela retenção
 > **O padrão:** caso de tomadora que contrata dois serviços de prestadoras de outro Município e pergunta quem retém o imposto. (padrão de 1 prova, não confirmado)
@@ -8892,7 +8872,7 @@ O art. 38 do CTN foi reformado pela LC 227/2026 para positivar a jurisprudência
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q104 (gab. A · preliminar)
 > **Trecho usado:** "Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de direitos reais sobre imóveis, exceto os de garantia"
 > **Como cobrou:** exceção — "o ITBI incide sobre:"; a certa é "(A) transmissão inter vivos da propriedade imobiliária objeto de venda". A "(B)" copia a não incidência da integralização de capital ("cuja atividade preponderante não seja a venda ou locação de propriedade imobiliária"), a "(D)" põe a incorporação e a "(E)" a "transmissão causa mortis a título oneroso".
-> **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q104]]
+> **Lastro:** PDF p. 11 · Q104
 
 > [!quote]- Texto literal: Art. 38 do CTN com redação da LC nº 227/2026 (Aula 01 - LC 227/26, p. 22)
 > Art. 38. A base de cálculo do imposto é o valor venal dos bens ou direitos transmitidos.
@@ -9448,12 +9428,12 @@ A dívida regularmente inscrita goza de <mark class="prova" style="background:rg
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q49 (gab. B · preliminar)
 > **Trecho usado:** "Parágrafo único. A presunção a que se refere este artigo é relativa e pode ser ilidida por prova inequívoca, a cargo do sujeito passivo ou do terceiro a que aproveite"
 > **Como cobrou:** literalidade — V/F: a III ("a presunção de certeza e liquidez da dívida regularmente inscrita é relativa e pode ser ilidida por prova inequívoca") é verdadeira; a IV ("essa presunção é absoluta e não pode ser ilidida por prova em contrário") é falsa. A certa é "(B) F, F, V, F".
-> **Lastro:** PDF p. 26 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q49]]
+> **Lastro:** PDF p. 26 · Q49
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q108 (gab. A · preliminar)
 > **Trecho usado:** "Art. 204. A dívida regularmente inscrita goza da presunção de certeza e liquidez e tem o efeito de prova pré-constituída."
 > **Como cobrou:** literalidade — a certa é "(A) se regularmente inscrita, goza da presunção de certeza e liquidez e tem o efeito de prova pré-constituída". A "(B)" diz que "a fluência de juros de mora superior a um ano compromete a liquidez", a "(C)" dispensa a data de vencimento e a "(E)" dispensa a capitulação legal.
-> **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q108]]
+> **Lastro:** PDF p. 12 · Q108
 > **Ponte:** o Pedro errou dívida ativa e CDA em 20/09 ([[ERRO DIREITO TRIBUTÁRIO]]).
 
 > [!tip]- Lupa de prova: Dívida ativa: a presunção do art. 204
@@ -9485,7 +9465,7 @@ O CTN estabelece os **requisitos obrigatórios** que devem constar no termo de i
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q39 (gab. B · preliminar)
 > **Trecho usado:** "Parágrafo único. A certidão conterá, além dos requisitos deste artigo, a indicação do livro e da folha da inscrição"
 > **Como cobrou:** literalidade — a certa é "(B) A certidão de dívida ativa (CDA) deve conter, além dos requisitos do termo de inscrição, a indicação do livro e da folha da inscrição". A "(C)" torna facultativa a menção da lei em que o crédito se funda (inciso III); a "(D)" exige o número do processo administrativo "em todas as hipóteses" (inciso V: "sendo caso").
-> **Lastro:** PDF p. 20 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q39]]
+> **Lastro:** PDF p. 20 · Q39
 
 ⚠️ A omissão ou erro nos requisitos acima são causas de **nulidade da inscrição** e do processo de cobrança dela decorrente, conforme o art. 203 do CTN.
 
@@ -9497,7 +9477,7 @@ Segundo a **Súmula 392 do STJ**: _“<mark class="prova" style="background:rgba
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q69 (gab. D · preliminar)
 > **Trecho usado:** "a Fazenda Pública pode substituir a certidão de dívida ativa (CDA) até a prolação da sentença de embargos, quando se tratar de correção de erro material ou formal, vedada a modificação do sujeito passivo da execução"
 > **Como cobrou:** jurisprudência — a certa é "(D) A Fazenda Pública pode substituir a Certidão de Dívida Ativa até a prolação da sentença de embargos para corrigir erro material ou formal, desde que não haja modificação do sujeito passivo da execução"; a "(C)" exige "demonstrativo de cálculo do débito" e a "(E)" admite indeferir a inicial por falta de CPF ou CNPJ.
-> **Lastro:** PDF p. 22 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q69]]
+> **Lastro:** PDF p. 22 · Q69
 > **Ponte:** o Pedro marcou C nesta questão em 20/09 (ver [[ERRO DIREITO TRIBUTÁRIO]]).
 
 > [!tip]- Lupa de prova: Substituição da CDA: o que a Súmula 392 permite
@@ -9523,7 +9503,7 @@ Base legal: <mark class="prova" style="background:rgba(0,170,170,0.28)">CTN art.
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q49 (gab. B · preliminar)
 > **Trecho usado:** "CTN art. 203 (nulidade sanável até decisão de 1ª instância)"
 > **Como cobrou:** literalidade — V/F: a I acerta a sanabilidade até a decisão de primeira instância e a substituição da certidão nula, mas amplia a defesa a "toda a matéria" (o art. 203 limita à parte modificada); a II ("nulidade absoluta e insanável") é falsa.
-> **Lastro:** PDF p. 26 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q49]]
+> **Lastro:** PDF p. 26 · Q49
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q34 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -9545,7 +9525,7 @@ O art. 2º, § 3º, da LEF estabelece que a inscrição do crédito em Dívida A
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q60 (gab. A · preliminar)
 > **Trecho usado:** "esse dispositivo da LEF se aplica apenas às dívidas de natureza não tributária"
 > **Como cobrou:** literalidade — pede a incorreta: "(A) O crédito tributário prescreve em 5 (cinco) anos, contados da data de sua constituição definitiva, sendo que a inscrição em Dívida Ativa tem o condão de interromper esse prazo prescricional, reiniciando a contagem". Na dívida tributária a inscrição não interrompe (a suspensão de 180 dias da LEF vale só para a não tributária).
-> **Lastro:** PDF p. 31 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q60]]
+> **Lastro:** PDF p. 31 · Q60
 
 #### Jurisprudência ⚖️
 - [ ] status [dom:: 3] [peso:: 3]

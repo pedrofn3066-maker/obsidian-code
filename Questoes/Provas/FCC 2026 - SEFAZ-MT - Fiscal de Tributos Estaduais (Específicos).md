@@ -1066,7 +1066,7 @@
 > > Gabarito: <mark style="background:#fff88f">base «por dentro»: (V oper − ICMS origem) ÷ (1 − alíquota interna), vezes alíquota interna, menos V oper × alíquota interestadual</mark> (fórmula da LC 190/2022). Não conferi o texto do RICMS/MT.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — vizinho · heading vazio
+> > Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022) — vizinho · heading vazio
 > > — lacuna: legislação de Mato Grosso (RICMS/MT, Decreto 2.212/2014, e leis estaduais) fora do cofre; CLAUDE.md: legislação específica de outro concurso não se mistura · o heading de DIFAL da nota da Bahia está vazio
 > > **Fonte:** gabarito preliminar da FCC (sem fonte oficial consultada)
 
@@ -1109,7 +1109,7 @@
 > > Gabarito: <mark style="background:#fff88f">antecipação pelo remetente quanto às saídas promovidas por representantes, mandatários, comissários, gestores de negócios ou adquirentes dispensados de inscrição</mark>. Não conferi o RICMS/MT.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]] — vizinho · heading vazio
+> > Substituição tributária — regras gerais e modalidades — vizinho · heading vazio
 > > — lacuna: legislação de Mato Grosso (RICMS/MT, Decreto 2.212/2014, e leis estaduais) fora do cofre; CLAUDE.md: legislação específica de outro concurso não se mistura · o heading de ST da nota da Bahia está vazio
 > > **Fonte:** gabarito preliminar da FCC (sem fonte oficial consultada)
 
@@ -1130,7 +1130,7 @@
 > > Gabarito: <mark style="background:#fff88f">crédito do imposto debitado, com prova cabal da devolução e retorno em até 45 dias da saída, na troca</mark>. Não conferi o RICMS/MT.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Não cumulatividade — direito ao crédito]] — vizinho · heading vazio
+> > Não cumulatividade — direito ao crédito — vizinho · heading vazio
 > > — lacuna: legislação de Mato Grosso (RICMS/MT, Decreto 2.212/2014, e leis estaduais) fora do cofre; CLAUDE.md: legislação específica de outro concurso não se mistura · o heading de crédito da nota da Bahia está vazio
 > > **Fonte:** gabarito preliminar da FCC (sem fonte oficial consultada)
 
@@ -1538,7 +1538,7 @@ C – Caixa e equivalentes de caixa – R$ 116.000,00
 > > Capitalizando cada parcela até o ano 3: 16.500 × 1,1² + 18.150 × 1,1 + 15.972 = 19.965 + 19.965 + 15.972 = <mark style="background:#fff88f">R$ 55.902</mark> (conta conferida).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] — marcado (callout `Prova anterior`) · montante composto
+> > - Juros Simples e Compostos; — marcado (callout `Prova anterior`) · montante composto
 > > — lacuna: equivalência de capitais não tem heading próprio no cofre.
 > > **Fonte:** resolução própria (conta)
 
@@ -1559,7 +1559,7 @@ C – Caixa e equivalentes de caixa – R$ 116.000,00
 > > Capitalização contínua: M = C·e^(δ·n). Igualando a (1 + i) = 1,10: e^δ = 1,10 ⇒ <mark style="background:#fff88f">δ = ln(1,10)</mark>.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Capitalização Contínua.]] — marcado (callout `Prova anterior`) · M = C·e^(i·n) (l.467)
+> > - Capitalização Contínua. — marcado (callout `Prova anterior`) · M = C·e^(i·n) (l.467)
 > > — lacuna: a relação entre taxa efetiva e instantânea (δ = ln(1 + i)) não consta; a nota só traz a fórmula do montante.
 > > **Fonte:** cofre `MATERIAS/P2 - Matemática Financeira.md:467` · resolução própria (conta)
 
@@ -1580,7 +1580,7 @@ C – Caixa e equivalentes de caixa – R$ 116.000,00
 > > Primeiro capital: 2.812,50 ÷ (0,15 × 10/12) = 22.500. Segundo: 11.250 a 14,4% a.a. por 8 meses (9,6%): <mark style="background:#fff88f">M = 11.250 × 1,096 = R$ 12.330</mark>.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] — marcado (callout `Prova anterior`) · M = C·(1 + i·n)
+> > - Juros Simples e Compostos; — marcado (callout `Prova anterior`) · M = C·(1 + i·n)
 > > **Fonte:** cofre `MATERIAS/P2 - Matemática Financeira.md:58` · resolução própria (conta)
 
 ### Q74
@@ -1600,8 +1600,8 @@ C – Caixa e equivalentes de caixa – R$ 116.000,00
 > > Primeiro capital: 21.218 ÷ 1,03² = 20.000. Segundo: 25.000 a 6% a.s. por 2 semestres: <mark style="background:#fff88f">juros = 25.000 × (1,06² − 1) = R$ 3.090</mark>.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] — marcado (callout `Prova anterior`) · montante composto
-> > [[P2 - Matemática Financeira#- Taxas Efetivas, Nominais e Equivalentes;]] — vizinho
+> > - Juros Simples e Compostos; — marcado (callout `Prova anterior`) · montante composto
+> > - Taxas Efetivas, Nominais e Equivalentes; — vizinho
 > > **Fonte:** cofre `MATERIAS/P2 - Matemática Financeira.md:58` · resolução própria (conta)
 
 ### Q75
@@ -1621,7 +1621,7 @@ C – Caixa e equivalentes de caixa – R$ 116.000,00
 > > Taxa aparente = 23.850 ÷ 20.000 − 1 = 19,25%. (1 + aparente) = (1 + real)(1 + inflação): 1,1925 ÷ 1,125 = 1,06 ⇒ <mark style="background:#fff88f">inflação = 6%</mark>.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Inflação;]] — marcado (callout `Prova anterior`) · taxa real × aparente
+> > - Inflação; — marcado (callout `Prova anterior`) · taxa real × aparente
 > > **Fonte:** cofre `MATERIAS/P2 - Matemática Financeira.md:477` · resolução própria (conta)
 
 ### Q76
@@ -1641,8 +1641,8 @@ C – Caixa e equivalentes de caixa – R$ 116.000,00
 > > 1ª prestação = A + 0,03 × 60A = 2,8A = 5.600 ⇒ A = 2.000 (dívida de 120.000). 10ª prestação = 2.000 + 0,03 × (120.000 − 9 × 2.000) = <mark style="background:#fff88f">R$ 5.060</mark>.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Sistemas de Amortização;]] — marcado (callout `Prova anterior`) · juro sobre o saldo devedor do período anterior (l.652)
-> > [[P2 - Matemática Financeira#Sistema de Amortização Constante (SAC)]] — vizinho
+> > - Sistemas de Amortização; — marcado (callout `Prova anterior`) · juro sobre o saldo devedor do período anterior (l.652)
+> > Sistema de Amortização Constante (SAC) — vizinho
 > > **Fonte:** cofre `MATERIAS/P2 - Matemática Financeira.md:652` · resolução própria (conta)
 
 ### Q77
@@ -1670,7 +1670,7 @@ C – Caixa e equivalentes de caixa – R$ 116.000,00
 > > TIR de 8% ⇒ VPL = 0: D = 6.264 ÷ 1,08 + 17.496 ÷ 1,08² = 5.800 + 15.000 = 20.800. No fluxo B: X × (1/1,08 + 1/1,08²) = 20.800 ⇒ <mark style="background:#fff88f">X = 11.664</mark> (conta conferida em Python).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#Taxa Interna de Retorno (TIR) e Taxa Mínima de Atratividade (TMA)]] — marcado (callout `Prova anterior`) · TIR: VPL = 0
+> > Taxa Interna de Retorno (TIR) e Taxa Mínima de Atratividade (TMA) — marcado (callout `Prova anterior`) · TIR: VPL = 0
 > > — lacuna: o cálculo de dois fluxos com a mesma TIR não consta.
 > > **Fonte:** resolução própria (conta; tabela lida na imagem)
 
@@ -1691,7 +1691,7 @@ C – Caixa e equivalentes de caixa – R$ 116.000,00
 > > Taxa total 6%: D₂ = 0,06·N; D₁ = 0,06·N ÷ 1,06. D₂ − D₁ = 0,06·N × (0,06 ÷ 1,06) = 90 ⇒ N = 26.500. Valor atual comercial = N × (1 − 0,06) = <mark style="background:#fff88f">R$ 24.910</mark>.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Descontos Simples e Compostos (racional e comercial);]] — marcado (callout `Prova anterior`) · desconto comercial > racional (l.203)
+> > - Descontos Simples e Compostos (racional e comercial); — marcado (callout `Prova anterior`) · desconto comercial > racional (l.203)
 > > **Fonte:** cofre `MATERIAS/P2 - Matemática Financeira.md:203` · resolução própria (conta)
 
 ### Q79
@@ -1711,7 +1711,7 @@ C – Caixa e equivalentes de caixa – R$ 116.000,00
 > > Racional composto: N = 50.000 × 1,1² = 60.500. Comercial composto: A = N × (1 − 0,10)² = 60.500 × 0,81 = <mark style="background:#fff88f">R$ 49.005</mark>.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Descontos Simples e Compostos (racional e comercial);]] — marcado (callout `Prova anterior`) · desconto composto
+> > - Descontos Simples e Compostos (racional e comercial); — marcado (callout `Prova anterior`) · desconto composto
 > > **Fonte:** resolução própria (conta)
 
 ### Q80
@@ -1731,6 +1731,6 @@ C – Caixa e equivalentes de caixa – R$ 116.000,00
 > > No Price, a amortização cresce à taxa dos juros: A₁ = 16.051,50 ÷ 1,025 = 15.660. Juros₁ = 25.660 − 15.660 = 10.000; juros₂ = 25.660 − 16.051,50 = 9.608,50. Soma = <mark style="background:#fff88f">R$ 19.608,50</mark>.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Sistemas de Amortização;]] — marcado (callout `Prova anterior`) · quotas de amortização crescentes, P.G. de razão (1 + i) (l.689)
-> > [[P2 - Matemática Financeira#Sistema de Amortização Francês (Price)]] — vizinho · 3 linhas
+> > - Sistemas de Amortização; — marcado (callout `Prova anterior`) · quotas de amortização crescentes, P.G. de razão (1 + i) (l.689)
+> > Sistema de Amortização Francês (Price) — vizinho · 3 linhas
 > > **Fonte:** cofre `MATERIAS/P2 - Matemática Financeira.md:689` · resolução própria (conta)

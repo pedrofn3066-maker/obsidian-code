@@ -85,7 +85,7 @@ As tabelas abaixo continuam com as questões de 2023 e a situação da absorçã
 
 | Disciplina | Questões em 2023 | Nota principal | Situação |
 | --- | ---: | --- | --- |
-| Contabilidade Geral e Avançada (2023: Geral e Pública) | 8 | [[P1 - Contabilidade Geral]] (+ [[P2 - CASP]], [[P2 - Contabilidade Avançada e de Custos]], `RFB/Contabilidade Geral/` e `RFB/Contabilidade Pública/`) | ✅ **22/22 fichas fichadas** (12/12/2026: 12/12 Geral + 10/10 Pública) |
+| Contabilidade Geral e Avançada (2023: Geral e Pública) | 8 | [[P1 - Contabilidade Geral]] (+ [[P2 - Contabilidade Avançada e de Custos]] e `RFB/Contabilidade Geral/`) | ✅ **12/12 fichas fichadas** (12/12/2026; as 10 de Contabilidade Pública saíram em 18/12/2026) |
 | Auditoria | 8 | [[P1 - Auditoria]] (+ `RFB/Auditoria/`) | ✅ **12/12 fichas fichadas** (13/12/2026; lacunas reais de 2023 fechadas) |
 | Direito Tributário | 10 | [[P2 - Direito Tributário]] (+ [[P2 - Reforma Tributária]], `RFB/Direito Tributário/` e `RFB/Reforma Tributária/`) | ✅ **12/12 Tributário + 5/5 Reforma Tributária fichadas** (10/12/2026; crimes tributários em [[P1 - Penal]]) |
 | Direito Previdenciário | 8 | [[P2 - Direito Previdenciário]] (+ `RFB/Direito Previdenciário/`) | ✅ **escrita**: 8/8 fichas fichadas (58 `###`); 8/8 questões de 2023 cobertas |
@@ -94,16 +94,16 @@ As tabelas abaixo continuam com as questões de 2023 e a situação da absorçã
 | Legislação Aduaneira | 10 | [[P2 - Legislação Aduaneira]] (+ `RFB/Legislação Aduaneira/`) | ✅ **escrita**: 7/7 fichas fichadas (128 `###`); restam pendências de fonte oficial |
 | Discursivas (2 questões) | 2 | `RFB/Discursivas/` (+ `Questoes/Discursivas/` histórico) | ✅ **5/5 fichas fichadas** (13/12/2026; guia [[00 Técnica Discursiva RFB-FGV]] + 7 rodadas `RFB-01` a `RFB-07`, 84 estudos de caso) |
 
-> [!warning] Contabilidade Pública fora do conteúdo provisório
-> O programa provisório traz só **Contabilidade Geral e Avançada** (NBC TG). [[P2 - CASP]] e `RFB/Contabilidade Pública/` passam a complementares até o edital confirmar.
+> [!info] Contabilidade Pública fora do edital
+> O edital traz só **Contabilidade Geral e Avançada** (NBC TG). A CASP, `RFB/Contabilidade Pública/` e as demais notas fora do edital saíram do cofre em 18/12/2026 (tag `arquivo-pre-rfb`).
 
 **Absorção RFB concluída (13/12/2026): 192/192 fichas `status: fichado` nas 20 pastas de disciplina.** Das 5 notas que nasceram em esqueleto (42 de 140 questões, 30%), todas as 5 estão escritas. Detalhes e pendências de fonte oficial em [[Plano de ação RFB#O que falta (situação em 13/12/2026)|Plano de ação RFB#O que falta]].
 
-**Fora da RFB** (`prioridade: complementar`, nada apagado): [[P2 - CASP]] (desde 18/12/2026, pelo conteúdo provisório; frontmatter mudado de `importante` para `complementar`), [[P1 - Direito Civil]], [[P1 - Direito Empresarial]], [[P1 - Penal]] (exceto crimes tributários), [[P1 - Direito Financeiro]] e [[P2 - Matemática Financeira]] (juros compostos apareceram em RLM). Os valores antigos do RS ficaram no frontmatter como `pontos_rs`, `peso_rs` e `prioridade_rs`.
+**Fora da RFB:** [[P1 - Penal]] fica como `complementar` por causa dos crimes contra a ordem tributária e previdenciários. CASP, Direito Financeiro, Direito Civil, Direito Empresarial e Matemática Financeira (juros ficam em Raciocínio Lógico) saíram em 18/12/2026, com cadernos, pontos e mapas (tag `arquivo-pre-rfb`). Os valores antigos do RS ficaram no frontmatter como `pontos_rs`, `peso_rs` e `prioridade_rs`.
 
 ## 3. Quando o edital sair
 
 1. Trocar os `pontos` pelas quantidades oficiais e conferir o peso de cada módulo.
 2. Ajustar os headings das notas ao conteúdo programático (as lacunas do provisório estão na fila [[Plano de ação RFB#Lacunas do conteúdo programático provisório (18/12/2026)|Lacunas do conteúdo provisório]]).
-3. Rever o que ficou como complementar (CASP inclusive).
+3. Rever o que ficou como complementar (Penal).
 4. Trocar a ordem dos módulos no `/simulado` (`--modulo 1`/`2`), que ainda segue a prova de 2023.

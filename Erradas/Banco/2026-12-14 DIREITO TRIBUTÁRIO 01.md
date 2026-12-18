@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R2"
 situacao: acertou depois
 volta_em: 2026-12-17
-erros_heading: 2
+erros_heading: 1
 ---
 # IPVA compete ao Estado do domicílio do proprietário (herdeira), não do falecido
 

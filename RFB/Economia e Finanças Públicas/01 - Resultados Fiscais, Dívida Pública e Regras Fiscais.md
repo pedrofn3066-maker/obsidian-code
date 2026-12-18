@@ -23,7 +23,6 @@ Nota temática voltada ao reforço econômico de dívida pública, resultados fi
 
 - [[P2 - Finanças Públicas]]
 - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]
-- [[P1 - Direito Financeiro#- Novo Arcabouço Fiscal (LC 200/2023)]]
 
 ## Tópicos centrais (sumário da fonte)
 

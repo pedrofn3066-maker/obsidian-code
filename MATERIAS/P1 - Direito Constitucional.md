@@ -169,7 +169,7 @@ d. **Regime de Governo**: _Democracia Participativa_.
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q57 (gab. E · preliminar)
 > **Trecho usado:** "ponderação/proporcionalidade como técnica de decisão nos casos de colisão entre normas"
 > **Como cobrou:** conceito — a certa (E) diz que as normas constitucionais são "regras e princípios jurídicos" e que, "mediante colisões" em casos concretos, os princípios "podem ser, sobretudo judicialmente, sopesados e ponderados" sem comprometer "a existência e estabilidade da Constituição". (A) troca o conceito: "o neoconstitucionalismo representa um fenômeno similar ao positivismo jurídico, contrapondo-se ao chamado pós-positivismo"; (D) diz que sobre os princípios "sempre se aplica a técnica da ponderação, independente de qualquer colisão entre normas".
-> **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q57]]
+> **Lastro:** PDF p. 19 · Q57
 
 #### Normas Jurídicas: Regras vs. Princípios (Dworkin e Alexy), Subsunção vs. Ponderação e Jurisprudência do STF *(1. Aula 00 - Princípios Fundamentais, pp. 3–7 e 43–44)*
 
@@ -420,7 +420,7 @@ QUANTO À ESTABILIDADE:
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q60 (gab. E · preliminar)
 > **Trecho usado:** "Modificáveis por procedimento mais difícil que o das leis comuns. Sempre escritas."
 > **Como cobrou:** conceito — a certa (E) diz que "a chamada rigidez constitucional encontra-se refletida em diversos dispositivos da Constituição de 1988, entre eles, por exemplo, no Art. 60, caput e § 2º, os quais tratam da iniciativa, e da discussão e votação de uma Proposta de Emenda à Constituição". A nota traz a rigidez como "procedimento mais difícil"; o art. 60 não está nesta seção. As erradas trocam a classificação: (A) flexível "em conformidade com o que estatui o Art. 30"; (B) "o sintetismo da Constituição de 1988 é manifesto"; (D) 1988 como "outorgada".
-> **Lastro:** PDF p. 20 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q60]]
+> **Lastro:** PDF p. 20 · Q60
             
 QUANTO AO CONTEÚDO:
 
@@ -988,7 +988,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q59 (gab. C · preliminar)
 > **Trecho usado:** "Requisitos: ordem judicial, investigação criminal ou instrução processual penal em curso, e lei que preveja hipóteses e forma."
 > **Como cobrou:** literalidade — a certa (C) diz que "o sigilo das comunicações telefônicas encontra-se previsto no Art. 5º, inciso XII, da Constituição de 1988 e somente pode ser quebrado se ordenado judicialmente, para fins de investigação criminal ou instrução processual penal e nos termos da Lei 9.296/1996". As erradas mexem no inciso ou nas condições: (A) manda o sigilo de dados para o "inciso XIII" e o sujeita "somente" à ordem judicial; (B) junta "desespero psicossocial" e "ordem judicial, desde que durante o dia" ao desastre e ao flagrante; (D) recorta a escusa de consciência do inciso VIII.
-> **Lastro:** PDF p. 20 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q59]]
+> **Lastro:** PDF p. 20 · Q59
 
 > [!tip]- Lupa de prova: art. 5º, XII: a banca mexe no número do inciso e nas condições
 > **O padrão:** a certa copia o art. 5º, XII quase palavra por palavra e os distratores trocam o inciso ou misturam condições de outro inciso (padrão de 1 prova, não confirmado).
@@ -1796,7 +1796,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q49 (gab. A · preliminar)
 > **Trecho usado:** "Prova pré-constituída; natureza civil; oneroso, mas sem condenação em honorários da parte vencida"
 > **Como cobrou:** exceção — a certa (A) diz que o mandado "objetiva sanar ilegalidade e abuso de poder, desde que o impetrante, apresentando prova pré-constituída, demonstre a certeza de seu direito". As erradas trocam o cabimento e o legitimado: (B) "cabível contra a decisão judicial proferida em qualquer Vara de Fazenda Pública, desde que ainda existam recursos"; (C) "pode ser impetrado por qualquer cidadão" e dá "24 (vinte e quatro) horas" à autoridade; (D) exige "pedido indenizatório" na inicial; (E) "cabível contra decisão judicial, com exceção para as decisões proferidas nas Varas de Execução Fiscal".
-> **Lastro:** PDF p. 16 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q49]]
+> **Lastro:** PDF p. 16 · Q49
     
 #### Complemento: Prazo Decadencial, Direitos Protegidos no MS Coletivo e Súmulas do STF *(6. Garantias Fundamentais e Ações Co, pp. 39–46)*
 
@@ -2401,7 +2401,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indi
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q56 (gab. B · preliminar)
 > **Trecho usado:** "Sufrágio = capacidade ativa (alistabilidade, votar) + capacidade passiva (elegibilidade, ser votado)."
 > **Como cobrou:** conceito — a certa (B) diz que o sufrágio é "a possibilidade de cada pessoa participar passiva ou ativamente de eleições típicas, exercendo o direito de voto ou se candidatando a cargo público eletivo, além de ativamente também poder participar de plebiscitos e referendos". As erradas inventam: (D) põe "o veto" entre as características do voto; (E) prevê voto "por e-mail institucional junto à Plataforma SouGov"; (C) exige que a pessoa não seja "parte de ação judicial criminal ou de inquérito policial".
-> **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q56]]
+> **Lastro:** PDF p. 19 · Q56
 
 - **Aprofundamento: Democracia Semidireta (Lei 9.709/1998), Sistemas Eleitorais e Condições de Elegibilidade (Art. 14, §§ 1º a 3º)** *(8. Direitos Políticos e Partidos Pol, pp. 3–18)*:
   - **Plebiscito vs. Referendo (art. 14, I e II, e Lei 9.709/1998):** ambos são convocados mediante **Decreto Legislativo** do Congresso Nacional (competência exclusiva do art. 49, XV), por proposta de no mínimo **1/3 dos membros de qualquer das Casas**. **Diferença:** o **Plebiscito** é convocado **ANTES** da edição do ato legislativo ou administrativo (e na criação/incorporação/fusão/desmembramento de Estados e Municípios é requisito obrigatório prévio — art. 18, §§ 3º e 4º); o **Referendo** é convocado **DEPOIS** do ato legislativo ou administrativo, cumprindo ao povo ratificá-lo ou rejeitá-lo.
@@ -3234,7 +3234,7 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 > **Trecho usado:** "legislar sobre assuntos de interesse local; (II) suplementar a legislação federal e a estadual no que couber"
 > **Q22 (SEFAZ-GO, 2026) — como cobrou:** troca de termo — voto sobre lei de relicitação de contratos de parceria; a certa é "(B) constitucional, por se tratar de exercício regular de competência suplementar do Município para legislar com vistas a atender ao interesse local"; a (A) e a (D) trocam o ente por "Estado"
 > **Q24 (Guarulhos (Agente de Fiscalização G), 2026) — como cobrou:** conceito — quatro itens V/F (gab. B: V, F, F, V). O primeiro repete o art. 30, I e II: "Compete ao Município legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber". Os outros três são de outros dispositivos (concurso, política urbana, perda do cargo).
-> **Lastro:** Q22: PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]] · Q24: PDF p. 15 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q24]]
+> **Lastro:** Q22: PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]] · Q24: PDF p. 15 · Q24
 
 > [!tip]- Lupa de prova: Municípios - Organização e Competências
 > **O padrão:** o caso pede identificar o ente pela expressão "interesse local", que o texto do voto traz sem dizer o nome. (padrão de 1 prova, não confirmado)
@@ -3244,7 +3244,7 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q48 (gab. D · oficial)
 > **Trecho usado:** "ordenamento territorial, mediante planejamento e controle do uso, parcelamento e ocupação do solo urbano"
 > **Como cobrou:** conceito — a certa (D): "O Município exerce o poder de polícia sobre matérias de interesse local, incluindo posturas e uso do solo"; as erradas exigem autorização da União (A), delegam a particulares por contrato verbal (B), reservam o uso do solo ao governo estadual (C) ou o delegam ao Estado por comunicação verbal (E).
-> **Lastro:** PDF p. 24 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q48]]
+> **Lastro:** PDF p. 24 · Q48
 
 **Fiscalização do Município (art. 31)** *(p. 32)*
 - **Caput:** <mark>controle externo pelo Poder Legislativo Municipal</mark> e controle interno pelos sistemas do Executivo Municipal, na forma da lei.
@@ -3429,9 +3429,6 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > [!quote]- Texto literal: STF, RE 905.357, revisão geral anual (art. 37, X) (tese citada no comentário do TEC; sem fonte oficial lida)
 > "A revisão geral anual da remuneração dos servidores públicos depende, cumulativamente, de dotação na Lei Orçamentária Anual e de previsão na Lei de Diretrizes Orçamentárias."
 
-> [!info]- Ponte
-> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: o art. 22, p.ú., I, da LRF ressalva a revisão geral do art. 37, X, da vedação dos 95%; a tese também está nas seções da LDO e de despesa com pessoal.
-
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q30 (gab. D · preliminar)
 > **Trecho usado:** "XVIII - a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na…"
 > **Como cobrou:** literalidade — a certa é "(D) a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei"
@@ -3503,17 +3500,17 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q34 (gab. E · oficial)
 > **Trecho usado:** "o caput do art. 37 abre com os 5 princípios expressos da Administração Pública — mnemônico LIMPE"
 > **Como cobrou:** rol — a certa (E): "Legalidade, impessoalidade, moralidade, publicidade e eficiência"; as erradas misturam princípios que não estão no caput (hierarquia, oralidade, celeridade, autonomia, oficialidade; comutatividade, gratuidade, provisoriedade; discricionariedade, sigilo, autotutela, supremacia; subsidiariedade, cooperação, informalidade).
-> **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q34]]
+> **Lastro:** PDF p. 19 · Q34
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q50 (gab. A · preliminar)
 > **Trecho usado:** "obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência"
 > **Como cobrou:** conceito — a certa (A) descreve a legalidade administrativa: "enquanto o cidadão comum pode praticar, isento, a priori, de quaisquer sanções, atos livremente e desde que não defesos por lei, o administrador público somente pode fazer o que está previsto nas normas jurídicas brasileiras". As erradas atribuem a outros princípios um conteúdo alheio: (E) eficiência como "compliance"; (D) moralidade unida à "vulnerabilidade"; (C) "reserva legal administrativa" sobre a igualdade. A nota traz aqui os cinco princípios do caput; o sentido de cada um fica fora desta seção.
-> **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q50]]
+> **Lastro:** PDF p. 17 · Q50
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q53 (gab. D · preliminar)
 > **Trecho usado:** "o caput do art. 37 abre com os 5 princípios expressos da Administração Pública — mnemônico LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência"
 > **Como cobrou:** conceito — associa cada afirmação ao princípio, "nessa ordem": a certa é "(D) Eficiência, Moralidade, Impessoalidade e Legalidade" (metas e indicadores; uso de bens públicos para fins particulares; publicidade sem promoção pessoal; multa só com lei prévia).
-> **Lastro:** PDF p. 28 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q53]]
+> **Lastro:** PDF p. 28 · Q53
 
 > [!tip]- Lupa de prova: o que cada princípio do caput significa
 > **O padrão:** pergunta o sentido de um princípio do art. 37, caput (aqui, legalidade) e as demais alternativas põem em outros princípios um conteúdo que não é o deles; a São Vicente Q53 também pedia associar afirmações a princípios (padrão de 2 provas, não confirmado).
@@ -3760,7 +3757,7 @@ Resumo tec:
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q41 (gab. D · preliminar)
 > **Trecho usado:** "Vereador acumula cargo e mandato se houver compatibilidade de horários (recebendo as duas remunerações) ou opta por uma, afastando-se do cargo, se não houver"
 > **Como cobrou:** exceção — pede a alternativa que não se aplica ao servidor com mandato eletivo; a certa é a (D): "Investido no mandato de Vereador, o servidor público perceberá as vantagens de seu cargo, emprego ou função, somada à do cargo eletivo, mas sem direito a férias e 13º (décimo terceiro) salário cumulativamente" (não menciona a compatibilidade de horários e acrescenta uma restrição que o inciso III não tem). A, B, C e E reproduzem os incisos V, II, IV e I.
-> **Lastro:** PDF p. 14 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q41]]
+> **Lastro:** PDF p. 14 · Q41
 
 > [!tip]- Lupa de prova: mandato eletivo do servidor: só o inciso III pede compatibilidade de horários
 > **O padrão:** pede a exceção sobre o art. 38 e quatro alternativas repetem os incisos V, II, IV e I quase palavra por palavra; a errada mexe só no inciso do Vereador (padrão de 1 prova, não confirmado).
@@ -3833,7 +3830,7 @@ Resumo tec:
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q24 (gab. B · oficial)
 > **Trecho usado:** "O estável só perde o cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa"
 > **Como cobrou:** conceito — quarto item de V/F (gab. B: V, F, F, V): "O servidor estável perde o cargo por sentença judicial transitada em julgado ou processo administrativo com ampla defesa" (V). Os outros itens são de outros dispositivos (art. 30, art. 37, II e art. 182).
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q24]]
+> **Lastro:** PDF p. 15 · Q24
 
 > [!important] Atualização Jurisprudencial Obrigatória (STF, ADI 2.135 — Julgamento de Mérito em 2024): Fim da Obrigatoriedade Constitucional do Regime Jurídico Único (RJU) a partir da EC 19/1998!
 > Em 2007, o STF havia deferido medida cautelar na **ADI 2.135** para suspender, por aparente vício formal, a redação dada pela **EC 19/1998** ao *caput* do **art. 39 da CF/88** (que extinguia a obrigatoriedade do Regime Jurídico Único — RJU — e criava os conselhos de política de administração e remuneração de pessoal). Contudo, no **julgamento definitivo de mérito da ADI 2.135 (concluído em novembro de 2024)**, o Plenário do STF **julgou IMPROCEDENTE a ação (revogando a liminar de 2007)** e declarou **CONSTITUCIONAL a redação dada pela EC 19/1998 ao art. 39, *caput*, da CF/88** (modulando os efeitos para preservar os vínculos anteriores)!
@@ -4158,7 +4155,7 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q55 (gab. E · preliminar)
 > **Trecho usado:** "o Senado representa os Estados como entes federados (por isso todos têm o mesmo número de cadeiras, 3, independentemente do tamanho)"
 > **Como cobrou:** conceito — a certa (E) diz que o Estado federal brasileiro tem "o princípio da paritariedade da representação, aplicado ao Senado Federal enquanto casa legislativa representante dos interesses de cada Estado membro". As erradas tratam de federalismo em geral, que esta seção não desenvolve: (A) "conferência expressa, definida e listada de competências" a cada Estado; (B) simetria que obriga a "integralmente espelharem" a Constituição Federal; (C) federalismo que teria se originado em 1889 como o norte-americano; (D) "repartição de competência rígida e sem exceções".
-> **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q55]]
+> **Lastro:** PDF p. 19 · Q55
 
 ### - Das Atribuições do Congresso Nacional (arts. 48 a 50 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -4226,7 +4223,7 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q54 (gab. E · preliminar)
 > **Trecho usado:** "Resolução do Congresso Nacional (art. 68, §2º): delegação legislativa ao Presidente da República (caso único de competência privativa do CN via resolução, não decreto legislativo)"
 > **Como cobrou:** troca de termo — a certa (E) diz "após requisição do Poder Executivo ao Poder Legislativo, e mediante autorização deste último, pode o Presidente da República criar uma lei delegada" (o art. 68 fala em solicitação do Presidente e resolução do Congresso, mas é a única defensável). (D) troca o autor: "as leis delegadas são criadas pelo Congresso Nacional, após sanção do Presidente da República"; (C) dá 30 dias de vigência à medida provisória.
-> **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q54]]
+> **Lastro:** PDF p. 18 · Q54
 
 **👨‍⚖️ Fixação de Subsídio dos Ministros do STF**
 - Cabe ao Congresso Nacional.
@@ -4704,7 +4701,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q36 (gab. E · oficial)
 > **Trecho usado:** "Controle externo: a cargo do Congresso Nacional, exercido com o auxílio do TCU"
 > **Como cobrou:** conceito — a certa (E): "O controle externo é exercido pelo Poder Legislativo com auxílio do Tribunal de Contas competente"; as erradas o atribuem a entidade privada contratada (A), organização internacional (B), ao próprio órgão controlado (C) e ao chefe do Executivo, sem auxílio técnico (D).
-> **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q36]]
+> **Lastro:** PDF p. 19 · Q36
 
 **Congresso Nacional (art. 49, V, CF)** — <mark class="prova" style="background:rgba(0,170,170,0.28)">susta os atos normativos do Poder Executivo que exorbitem do poder regulamentar</mark> ou dos limites de delegação legislativa; em matéria de **contratos administrativos**, só age se o TCU apontar irregularidade e o Executivo não sanar no prazo.
 
@@ -5773,8 +5770,6 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > Durante o período previsto no parágrafo 1º do artigo 100 da Constituição, não incidem juros de mora sobre os precatórios que nele sejam pagos.
 
 > [!info]- Ponte
-> - [[P1 - Direito Financeiro#- Precatórios]]: heading do Direito Financeiro que as pontes da LRF já apontam; o lastro do art. 100 está aqui.
-> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: pela LRF (art. 30, § 7º), o precatório não pago no exercício em que foi incluído integra a dívida consolidada, o que é o lado orçamentário do § 5º.
 > - [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]]: a indenização do art. 37, § 6º, é paga pelo regime do art. 100, e a reserva do possível não afasta o dever (STJ, já na nota). É também um dos alimentares do § 1º (morte ou invalidez).
 > - [[P2 - Direito Tributário#Extinção do Crédito tributário]]: Súm. 461 STJ, o contribuinte escolhe entre precatório e compensação para o indébito reconhecido em sentença. O § 1º inclui a repetição de indébito sobre remuneração ou proventos entre os alimentares.
 > - [[P1 - Direito Constitucional#ADCT, arts. 101 a 105 (regime especial de precatórios)]]: o regime especial que convive com o art. 100.
@@ -6405,7 +6400,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q59 (gab. D · preliminar)
 > **Trecho usado:** "não pode ter base de cálculo própria de imposto (§ 2º) — mas a Súmula Vinculante 29 permite que a base de cálculo da taxa tenha um ou mais elementos da base de cálculo de imposto"
 > **Como cobrou:** troca de termo — a "(C)" diz que o §2º "impede que o valor venal de um imóvel seja utilizado como critério para a determinação da base de cálculo de uma taxa de serviço público municipal, como a taxa de coleta de lixo, por configurar identidade com a base de cálculo do IPTU"; a certa é a "(D)" (defesa do meio ambiente, §3º).
-> **Lastro:** PDF p. 31 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q59]]
+> **Lastro:** PDF p. 31 · Q59
 > **Ponte:** [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] traz a SV 29 com o texto literal e a lupa da Bragança (Q20 e Q32).
 
 **Capacidade contributiva (§ 1º):** literalidade "sempre que possível" — não é cláusula meramente programática para o STF: <mark class="prova" style="background:rgba(0,170,170,0.28)">RE 562.045 fixou que **todos os impostos**, e não só os pessoais, sujeitam-se ao princípio</mark>, inclusive os classificados como reais (ex.: ITCMD progressivo).
@@ -6419,7 +6414,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q35 (gab. A · preliminar)
 > **Trecho usado:** "RE 562.045 fixou que todos os impostos, e não só os pessoais, sujeitam-se ao princípio, inclusive os classificados como reais"
 > **Como cobrou:** jurisprudência — a certa é "(A) O princípio da capacidade contributiva, ao exigir a graduação dos impostos segundo a capacidade econômica, fundamenta a progressividade e a seletividade… mesmo que mitigada em impostos reais". A "(B)" restringe aos "impostos de caráter real" (o STF estendeu a todos); a "(C)" dispensa os direitos individuais e a reserva legal; a "(D)" condiciona a progressividade à lei complementar.
-> **Lastro:** PDF p. 18 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q35]]
+> **Lastro:** PDF p. 18 · Q35
 
 > [!tip]- Lupa: a tríplice função da lei complementar tributária
 > **A ideia em uma frase:** o art. 146 dá à LC **três papéis diferentes**, e a banca gosta de testar se você sabe separá-los: (I) **árbitro** de conflitos de competência entre entes; (II) **regulamentador** das limitações ao poder de tributar (não cria limitação nova, só regula as que a CF já traçou); (III) **uniformizador** de normas gerais (é o papel do CTN, recepcionado como LC). O art. 146-A soma um quarto papel possível: critérios especiais de tributação para **prevenir desequilíbrios da concorrência**.
@@ -6427,7 +6422,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q43 (gab. D · preliminar)
 > **Trecho usado:** "o art. 146 dá à LC três papéis diferentes"
 > **Como cobrou:** conceito — a certa é "(D) A Lei Complementar é o instrumento normativo adequado para instituir um novo imposto residual de competência da União, bem como para regulamentar as imunidades tributárias recíprocas entre os entes federativos". A "(A)" trata o ato cooperativo como imunidade; a "(B)" dá ao STF o papel de legislador positivo nos conflitos de competência (art. 146, I: cabe à LC).
-> **Lastro:** PDF p. 22 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q43]]
+> **Lastro:** PDF p. 22 · Q43
 
 **Empréstimos compulsórios (art. 148)** — competência **exclusiva da União**, só por **lei complementar** (⚠️ não cabe MP), em duas hipóteses taxativas: **(I)** calamidade pública, guerra externa ou sua iminência (aqui foge à anterioridade anual e nonagesimal); **(II)** investimento público urgente e de relevante interesse nacional (aqui **respeita** a anterioridade anual, art. 150, III, "b"). A aplicação dos recursos é **vinculada** à despesa que fundamentou a instituição — e o produto é **restituível** ao contribuinte (é isso, mais que a vinculação, que o distingue do imposto).
 
@@ -6484,12 +6479,12 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q89 (gab. C · preliminar)
 > **Trecho usado:** "são duas regras cumulativas (salvo exceção expressa): a anual (b — só cobra no exercício seguinte) e a nonagesimal (c — só cobra 90 dias depois da lei)"
 > **Como cobrou:** cálculo — lei estadual que majora o ITCMD, publicada em 17/11/2025, com efeitos em 1º/02/2026; a certa (C) diz que a exigência "somente será legítima a partir de meados de fevereiro de 2026, por se sujeitar cumulativamente às anterioridades de exercício e noventena" (17/11/2025 + 90 dias = 15/02/2026). (D) põe o ITCMD "no rol de exceções constitucionais à anterioridade nonagesimal e à anterioridade de exercício"; (E) diz que a lei "vulnera o princípio da anterioridade anual, embora atenda integralmente ao princípio da anterioridade nonagesimal".
-> **Lastro:** PDF p. 7 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q89]]
+> **Lastro:** PDF p. 7 · Q89
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q44 (gab. C · preliminar)
 > **Trecho usado:** "IPI foge só da anual (então respeita os 90 dias); IR foge só da nonagesimal (então respeita o exercício seguinte); IPVA/IPTU só na base de cálculo, não na alíquota"
 > **Como cobrou:** conceito — V/F: o gabarito "(C) V, F, F, F" dá como verdadeiro o item I ("A vedação de cobrar tributos no mesmo exercício financeiro… (anterioridade anual) não se aplica ao Imposto sobre Produtos Industrializados (IPI), que pode ter suas alíquotas alteradas e cobradas imediatamente após a publicação da lei"), mas a nota diz que o IPI respeita os 90 dias. Ver o aviso abaixo.
-> **Lastro:** PDF p. 23 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q44]]
+> **Lastro:** PDF p. 23 · Q44
 
 > [!warning]- Gabarito × nota
 > **Gabarito:** Q44, alternativa C (V, F, F, F), dá o item I como verdadeiro.
@@ -6529,7 +6524,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q30 (gab. C · preliminar)
 > **Trecho usado:** "Art. 152. É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino."
 > **Como cobrou:** literalidade — soma 4: "A proibição de os Estados, o Distrito Federal e os Municípios estabelecerem diferença tributária entre bens em razão de sua procedência ou destino visa coibir a criação de barreiras fiscais internas". Os itens 2 ("absoluta e incondicional"), 8 (incentivos regionais) e 16 (anterioridade "sem exceção") negam as ressalvas.
-> **Lastro:** PDF p. 16 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q30]]
+> **Lastro:** PDF p. 16 · Q30
 
 **Vedação de isenção heterônoma (art. 151, III):** a União não pode isentar tributo alheio — regra estrita, ressalvada apenas por norma constitucional expressa (ex.: tratados internacionais, onde a União atua como pessoa jurídica de direito público externo, não como ente federado — entendimento STF, RE 543.943 AgR).
 
@@ -6579,7 +6574,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q43 (gab. D · preliminar)
 > **Trecho usado:** "Competência residual (I): só por LC, não cumulativo"
 > **Como cobrou:** literalidade — a certa é "(D) A Lei Complementar é o instrumento normativo adequado para instituir um novo imposto residual de competência da União…" (art. 154, I).
-> **Lastro:** PDF p. 22 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q43]]
+> **Lastro:** PDF p. 22 · Q43
 
 > [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
 > - Imposto Seletivo (art. 153, VIII e § 6º): não incide sobre exportações nem sobre energia elétrica e telecomunicações; incide uma única vez; não integra a própria base, mas integra a de ICMS, ISS, IBS e CBS; alíquotas em lei ordinária (específicas ou ad valorem); na extração, alíquota máxima de 1% do valor de mercado.
@@ -6661,7 +6656,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q101 (gab. B · preliminar)
 > **Trecho usado:** "Fiscal (art. 156, § 1º): progressiva em razão do valor do imóvel e com alíquotas diferentes por localização/uso — finalidade arrecadatória."
 > **Como cobrou:** troca de termo — a certa (B) diz que o IPTU "também pode ser progressivo em função do valor venal do imóvel", que "pode ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal" e que "compete ao Município da situação do bem" (a nota traz essa competência só para o ITBI). As erradas trocam o termo: (D) e (E) "Será progressivo exclusivamente em função do valor venal do imóvel"; (C) "Não será progressivo para fatos geradores ocorridos após a edição da Emenda Constitucional 132/23"; (D) base atualizada "a cada cinco anos"; (A) compete ao Município "onde está domiciliado o seu proprietário".
-> **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q101]]
+> **Lastro:** PDF p. 11 · Q101
 
 > [!tip]- Lupa de prova: IPTU: progressividade e base de cálculo depois da EC 132
 > **O padrão:** o IPTU já foi cobrado em Arraial do Cabo (Q12) e Bragança Paulista (Q28) e volta agora com o termo trocado em quase todas as alternativas (padrão de 3 provas, não confirmado).
@@ -6820,8 +6815,6 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 **Despesa com pessoal (art. 169):** os limites são fixados pela **LRF** (LC 101/2000) — 50% da RCL para a União, 60% para Estados/DF/Municípios, subdivididos por Poder. Descumprido o prazo de adaptação, suspendem-se repasses voluntários (§ 2º); as providências de ajuste seguem ordem: primeiro reduzir cargos em comissão/funções de confiança em **pelo menos 20%** e exonerar não estáveis (§ 3º); só depois disso, se ainda insuficiente, o **servidor estável pode perder o cargo** (§ 4º), com indenização de um mês de remuneração por ano de serviço (§ 5º) e vedação de recriar o cargo extinto por **4 anos** (§ 6º).
 
 > [!info]- Ponte
-> - [[P1 - Direito Financeiro#- Lei orçamentárias (LDO, PPA e LOA)]] e [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]] / [[P1 - Direito Financeiro#- Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)]]: mesmos artigos pelo filtro de Direito Financeiro, já preenchidos, com ponte de volta de cada um pra esta seção.
-> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: os limites concretos de despesa com pessoal (art. 169) e a regra de ouro (art. 167, III) ganham números e prazos na LRF.
 > - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: quem fiscaliza o cumprimento de tudo isso é o TCU (art. 71) e o controle interno (art. 74) — os dois blocos se leem em conjunto.
 
 > [!example]- Questões FGV — Orçamentos (PDF 19, cap. 19.5 — 13 questões FGV)
@@ -7583,7 +7576,6 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)]]: o quadro das desapropriações (comum, sanção urbana, sanção agrária, confiscatória) já está lá, ao lado da função social do art. 5º, XXIII.
 > - [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]] e [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU]]: a progressividade **no tempo** (art. 182, § 4º, II, extrafiscal) convive com a progressividade em razão do valor (art. 156, § 1º, fiscal).
-> - [[P1 - Direito Civil#Da Aquisição da Propriedade Imóvel - Usucapião, Acessão e Registro (arts. 1.238 a 1.259)]]: as usucapiões do Código Civil, com o mesmo par 250 m² / 5 anos no art. 1.240.
 > - [[P1 - Direito Administrativo#- Intervenção do Estado na propriedade. ]]: a desapropriação pelo lado do Direito Administrativo.
 
 ### Política agrícola, fundiária e reforma agrária (arts. 184 a 191)
@@ -7894,7 +7886,6 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - FGV, MP-GO 2022 → Município repassa recursos a escolas **confessionais**: <mark>permitido, se comprovarem finalidade não lucrativa, aplicarem o excedente em educação e destinarem o patrimônio como a CF manda</mark> (art. 213); os distratores inventam paridade entre religiões, projeto aprovado pelo MEC e cotas (gab. D) (p. 94–95).
 
 > [!info]- Ponte
-> - [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]]: a educação (art. 212) e a saúde (art. 198, § 2º) são exceções à proibição de vincular imposto (art. 167, IV).
 > - [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]]: o piso da saúde (15% da receita corrente líquida da União), para comparar com o da educação.
 > - [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]]: o salário-educação como contribuição social **geral**.
 
@@ -8452,7 +8443,6 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 - **Estabilidade do art. 19:** servidor civil da administração **direta, autárquica e fundacional pública** em exercício em 5/10/1988 há <mark>pelo menos 5 anos continuados</mark>, **sem concurso**, é **estável** (não efetivo); o tempo conta como título no concurso de efetivação; não vale para cargos de confiança ou em comissão, nem para professores de nível superior. STF: <mark>não se estende aos empregados de fundação pública de direito privado</mark> (PDF 22, p. 14–15).
 - **Art. 35, § 2º (ainda aplicado):** enquanto não vem a lei complementar do art. 165, § 9º, valem os prazos de envio e de devolução para sanção do **PPA, da LDO e da LOA** da União (ver a lupa) (PDF 22, p. 15–16).
 - **Normas permanentes postas no ADCT por emenda:** art. 96 (convalidou municípios criados até 31/12/2006 contra o art. 18, § 4º); precatórios (arts. 97 e 107-A); o **Novo Regime Fiscal** ("teto de gastos", EC 95/2016, alterado pelas EC 108/2020 e 109/2021); arts. 118 a 120 (em 2022, regras da renda básica do art. 6º, parágrafo único, e da assistência do art. 203, VI; sem responsabilização pelo mínimo da educação não aplicado em 2020 e 2021, por causa da Covid; emergência dos combustíveis em 2022, EC 123/2022), de efeitos já esgotados (PDF 22, p. 16–17).
-  - ⚠️ Os arts. 107 e 108 do ADCT (limites do teto de gastos) estão **revogados**, segundo o próprio PDF (p. 19–20); a regra fiscal atual está em [[P1 - Direito Financeiro]] (LC 200/2023).
 
 > [!quote]- Texto literal: ADCT, arts. 19 e 35, § 2º (Planalto, baixado em 05/12/2026)
 > Art. 19 (ADCT). Os servidores públicos civis da União, dos Estados, do Distrito Federal e dos Municípios, da administração direta, autárquica e das fundações públicas, em exercício na data da promulgação da Constituição, há pelo menos cinco anos continuados, e que não tenham sido admitidos na forma regulada no art. 37, da Constituição, são considerados estáveis no serviço público.
@@ -8486,7 +8476,6 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Índios e terras indígenas (arts. 231 e 232)]]: o art. 68 do ADCT (propriedade quilombola) contra a posse indígena sobre bem da União.
 > - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: a estabilidade do art. 41, que exige concurso, ao lado da estabilidade excepcional do art. 19 do ADCT.
-> - [[P1 - Direito Financeiro#- Lei orçamentárias (LDO, PPA e LOA)]]: o PPA, a LDO e a LOA cujos prazos o art. 35, § 2º, fixa.
 > - [[P1 - Direito Constitucional#- Constituição - Conceito, Estrutura e Classificação;]]: os elementos da Constituição (José Afonso da Silva) e a estrutura preâmbulo, parte dogmática e ADCT.
 
 

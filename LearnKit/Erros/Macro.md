@@ -1,6 +1,6 @@
 # Erros · Macro
 
-Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-876961105
 T | 28/10 · Função consumo: c1 é a inclinação, e c1 menor que 1 gera poupança |
@@ -149,16 +149,6 @@ O | (D) 51 |
 O | (E) 5 |
 I | Você marcou A; gabarito B. Causa: chute. Transações correntes = bens + serviços + renda primária + renda secundária. Bens 34 − 22 = 12; serviços −7 + 11 + 6 = 10; renda primária −27 → **12 + 10 − 27 = −5**. **(A)** para no saldo comercial (12) e esquece serviços e rendas. Investimento direto e derivativos ficam abaixo da linha (conta financeira = 56). Fonte: `MATERIAS/P1 - Macro Economia.md:425` · lupa `:437`. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
 
-^learnkit-266357211
-T | 02/12 15:58 · BP registra a variação das reservas; a PII, o estoque |
-MCQ | Sobre ativos de reserva, BP e Posição Internacional de Investimentos (PII), é **correto** afirmar: |
-A | (A) no BP, ativos de reserva registram a variação das reservas no período; o estoque aparece na PII. |
-O | (B) o BP registra o estoque de reservas, e a PII, a variação. |
-O | (C) o aumento de reservas é lançado a crédito no BP. |
-O | (D) a PII mede fluxos trimestrais de transações, como o BP. |
-O | (E) ativos de reserva ficam em transações correntes. |
-I | Você marcou B; gabarito A. Causa: chute. O BP é fluxo (transações no período); a PII é estoque (ativos menos passivos externos numa data). Por isso, ativos de reserva no BP = **variação**; na PII = **saldo**. **(B)** inverte os dois. Fonte: `MATERIAS/P1 - Macro Economia.md:500` · `:390` (BP é fluxo). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
-
 ^learnkit-260111335
 T | 02/12 15:58 · royalties são serviço (propriedade intelectual), não conta capital |
 MCQ | (FCC · SEFAZ-GO 2026, questão leve) Um país registra, pelas regras atuais do BCB: lucros e dividendos remetidos, aluguel de equipamentos, royalties e licenças, seguros, investimento direto e derivativos. Está **correto**: |
@@ -213,16 +203,6 @@ O | (C) Pagamento de salário a trabalhador não residente. |
 O | (E) Lucro reinvestido por filial de empresa estrangeira. |
 I | Você marcou E; gabarito D. Causa: chute. Renda primária é a remuneração de um fator: salário paga o trabalho; juros, lucros e dividendos pagam o capital. Pagar para usar algo de outro (patente, marca, equipamento) é comprar um serviço. **(E)** o lucro reinvestido é lucro do dono estrangeiro, mesmo sem sair do país. Por isso, entra na renda primária, em investimento direto. Fonte: `MATERIAS/P1 - Macro Economia.md:537` · caderno 929459328, Q2. [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
 
-^learnkit-842981697
-T | 17/12 12:06 · juros são renda primária, não serviço |
-MCQ | Uma empresa brasileira tem um empréstimo com um banco do Canadá. Neste mês, pagou US$ 4 milhões de amortização do principal e US$ 1 milhão de juros. Esses pagamentos são registrados, respectivamente, em |
-A | (E) conta financeira e renda primária. |
-O | (A) renda primária e conta financeira. |
-O | (B) conta financeira e serviços. |
-O | (C) conta capital e renda primária. |
-O | (D) renda primária e renda primária. |
-I | Você marcou B; gabarito E. Causa: não sabia. O principal é a própria dívida: pagá-lo reduz uma obrigação, na conta financeira. Os juros são o que o capital emprestado rende ao banco canadense: renda primária. **(B)** acerta o principal, mas trata os juros como serviço. Serviço seria a tarifa ou a comissão cobrada pelo banco. Fonte: `MATERIAS/P1 - Macro Economia.md:617` e `:537` · PDF (12. Exportações e importações, balanço de pagamentos, p. 25–28 e 46–52). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
-
 ^learnkit-454283923
 T | 17/12 12:06 · soma positiva aumenta as reservas |
 MCQ | Em um ano, um país teve déficit de US$ 30 bilhões em transações correntes e entrada líquida de US$ 40 bilhões em capitais externos. A conta capital e os erros e omissões foram nulos. As reservas internacionais |
@@ -262,16 +242,6 @@ O | (C) conta capital e serviços. |
 O | (D) renda primária e conta capital. |
 O | (E) renda primária e conta financeira. |
 I | Você marcou E; gabarito B. Pagar para usar a marca, sem virar dono, é comprar um serviço de propriedade intelectual. Comprar a marca é adquirir um ativo não financeiro: conta capital. **(E)** erra as duas partes: ninguém foi remunerado por trabalho ou capital, e marca não é ativo financeiro, como ação ou empréstimo. Fonte: `MATERIAS/P1 - Macro Economia.md:518` e `:544` · PDF (12. Exportações e importações, balanço de pagamentos, p. 23, 31 e 85). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
-
-^learnkit-386879407
-T | 17/12 14:39 · remessa de lucros reduz a renda primária; compra de mina é conta capital |
-MCQ | Assinale a operação que reduz o saldo da conta de renda primária do Brasil. |
-A | (A) Remessa de lucros de uma empresa instalada no Brasil à sua matriz alemã. |
-O | (B) Pagamento de frete a uma transportadora estrangeira. |
-O | (C) Compra de ações de uma empresa japonesa por investidor brasileiro. |
-O | (D) Doação em dinheiro do governo brasileiro a outro país. |
-O | (E) Compra dos direitos sobre uma mina no exterior por empresa brasileira. |
-I | Você marcou E; gabarito A. Causa: chute. O lucro remunera o capital que a matriz alemã investiu aqui. Ele sai do país como despesa de renda primária e reduz o saldo. **(E)** direito sobre mina é recurso natural, ativo não financeiro e não produzido: a compra vai para a conta capital. Fonte: `MATERIAS/P1 - Macro Economia.md:537` · PDF (12. Exportações e importações, balanço de pagamentos, p. 25–28 e 31). [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
 
 ^learnkit-766694560
 T | 17/12 15:24 · transações correntes incluem a renda secundária |

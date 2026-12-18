@@ -15,7 +15,7 @@
 > > **(C)** só a separação <mark style="background:#fff88f">obrigatória</mark> afasta o cônjuge; na convencional Glória concorre. Há quatro quinhões: Glória, Cosme, José e a estirpe de Justina, que Pedro e Valentina dividem por representação. **(A)** e **(E)** excluem Glória; **(B)** trata como meação; **(D)** esquece os netos.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Sucessão legítima (arts. 1.829 a 1.856)]] — marcado (callout `Prova anterior`)
+> > Sucessão legítima (arts. 1.829 a 1.856) — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 1.829, I, 1.832, 1.851 e 1.855)
 
 ### Q2
@@ -39,7 +39,7 @@
 > > **III** está certo: em São Carlos Paulo tem domicílio <mark style="background:#fff88f">só para as relações profissionais</mark> (art. 72). **I** erra: Júlia (incapaz) e André (militar) têm domicílio necessário (art. 76). **II** erra na qualificação dos domicílios, conforme o gabarito oficial. Resposta (C).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#- Domicílio;]] — marcado (callout `Prova anterior`)
+> > - Domicílio; — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 70 a 76)
 
 ### Q3
@@ -59,8 +59,8 @@
 > > **(E)** a lei admite <mark style="background:#fff88f">nova hipoteca sobre o imóvel já hipotecado</mark> (art. 1.476). **(A)** e **(C)** negam isso; **(B)** a cláusula que proíbe alienar é nula (art. 1.475); **(D)** é pacto comissório, nulo (art. 1.428).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Da Hipoteca (arts. 1.473 a 1.505)]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Civil#Disposições Gerais do Penhor, Hipoteca e Anticrese (arts. 1.419 a 1.430)]] — vizinho
+> > Da Hipoteca (arts. 1.473 a 1.505) — marcado (callout `Prova anterior`)
+> > Disposições Gerais do Penhor, Hipoteca e Anticrese (arts. 1.419 a 1.430) — vizinho
 > > **Fonte:** resolução própria (CC, arts. 1.428, 1.475 e 1.476)
 
 ### Q4
@@ -80,7 +80,7 @@
 > > **(B)** a venda é <mark style="background:#fff88f">anulável</mark> sem o consentimento expresso das outras filhas (art. 496). **(A)** e **(E)** a escritura pública é a forma exigida para imóvel acima de 30 salários mínimos (art. 108); **(C)** e **(D)** dão a venda como válida.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Compra e venda (arts. 481 a 532)]] — marcado (callout `Prova anterior`)
+> > Compra e venda (arts. 481 a 532) — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 108 e 496)
 
 ### Q5
@@ -100,7 +100,7 @@
 > > **(A)** reproduz o art. 136: o encargo <mark style="background:#fff88f">não suspende a aquisição nem o exercício do direito</mark>, salvo se imposto como condição suspensiva. **(B)** e **(E)** confundem com termo; **(C)** o encargo é previsto; **(D)** o encargo impossível só invalida o negócio se for o motivo determinante (art. 137), e aí é considerado não escrito, não inexistente o testamento.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Condição, termo e encargo (arts. 121 a 137)]] — marcado (callout `Prova anterior`)
+> > Condição, termo e encargo (arts. 121 a 137) — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 136 e 137)
 
 ### Q6
@@ -141,7 +141,7 @@
 > > **(A)** o encerramento voluntário gera inadimplemento absoluto, com <mark style="background:#fff88f">perdas e danos, juros, atualização monetária e honorários</mark> (art. 389). **(B)** não há fortuito evitável; **(C)** as perdas e danos incluem lucros cessantes; **(D)** responde todo o patrimônio; **(E)** o contrato é oneroso.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Do Inadimplemento das Obrigações — Mora do Devedor (art. 394 e ss.)]] — marcado (callout `Prova anterior`)
+> > Do Inadimplemento das Obrigações — Mora do Devedor (art. 394 e ss.) — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 389, 393 e 402)
 
 ### Q8
@@ -161,7 +161,7 @@
 > > **(B)** sem pacto vale a comunhão parcial, e o apartamento comprado <mark style="background:#fff88f">só com a herança</mark> é bem sub-rogado, excluído da comunhão (art. 1.659, II). **(A)**, **(C)** e **(D)** erram o regime; **(E)** as benfeitorias em bem particular entram na comunhão (art. 1.660, IV).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Regime de bens (arts. 1.639 a 1.688)]] — marcado (callout `Prova anterior`)
+> > Regime de bens (arts. 1.639 a 1.688) — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 1.640, 1.659 e 1.660)
 
 ### Q9
@@ -302,7 +302,7 @@
 > > **(D)** reproduz o art. 1.170: o preposto <mark style="background:#fff88f">não pode concorrer</mark> sem autorização expressa. **(A)** responde perante o preponente pelos culposos e solidariamente com ele perante terceiros pelos dolosos (art. 1.177); **(B)** fora do estabelecimento, só com autorização escrita (art. 1.178); **(C)** as limitações dependem de arquivamento (art. 1.174); **(E)** o gerente é preposto permanente, mas o texto omite que atua em nome do preponente (art. 1.172).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Prepostos e gerente]] — marcado (callout `Prova anterior`)
+> > Prepostos e gerente — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 1.169 a 1.178)
 
 ### Q16
@@ -322,8 +322,8 @@
 > > **(A)** a exigência está correta: o imóvel é do sócio, casado em comunhão parcial, e sua transferência à sociedade exige a <mark style="background:#fff88f">outorga uxória</mark> (art. 1.647). **(B)** aplica ao sócio a regra do art. 978, que é do empresário individual; **(C)** e **(E)** erram o alcance do regime de bens; **(D)** o porte da empresa não dispensa a outorga.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Registro de empresas (Lei 8.934/1994): Juntas, arquivamento e o que não se arquiva]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Civil#Regime de bens (arts. 1.639 a 1.688)]] — vizinho
+> > Registro de empresas (Lei 8.934/1994): Juntas, arquivamento e o que não se arquiva — marcado (callout `Prova anterior`)
+> > Regime de bens (arts. 1.639 a 1.688) — vizinho
 > > **Fonte:** resolução própria (CC, arts. 978 e 1.647; Lei 8.934/94, art. 35)
 
 ### Q17
@@ -347,8 +347,8 @@
 > > Só **III** está certo: a sociedade nova será aberta e tem <mark style="background:#fff88f">120 dias</mark> para registro e negociação (art. 223, § 3º). **I** erra o quórum da limitada (não é dois terços do capital); **II** descreve o protocolo da cisão ('cada parcela do patrimônio'). Resposta (B).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Transformação, incorporação, fusão e cisão (S.A.)]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Empresarial#Transformação, incorporação e fusão]] — vizinho
+> > Transformação, incorporação, fusão e cisão (S.A.) — marcado (callout `Prova anterior`)
+> > Transformação, incorporação e fusão — vizinho
 > > **Fonte:** resolução própria (Lei 6.404/76, arts. 223, 224 e 230; CC, art. 1.076)
 
 ### Q18
@@ -368,7 +368,7 @@
 > > **(C)** reproduz o art. 252, § 2º: aprovação por <mark style="background:#fff88f">metade, no mínimo, dos votos</mark>, autorizando a diretoria a subscrever o aumento da incorporadora por conta dos acionistas. **(A)** as duas assembleias deliberam; **(B)** exige protocolo e justificação; **(D)** os acionistas da incorporadora não têm preferência (art. 252, § 1º); **(E)** as ações vão aos acionistas da incorporada depois de aprovada a operação nas duas assembleias.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Transformação, incorporação, fusão e cisão (S.A.)]] — marcado (callout `Prova anterior`)
+> > Transformação, incorporação, fusão e cisão (S.A.) — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (Lei 6.404/76, art. 252)
 
 ### Q19

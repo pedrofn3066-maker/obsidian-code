@@ -4,7 +4,7 @@ Lido no Passo 6 da skill. Flashcards passam por aqui sempre, sem o Pedro precisa
 
 ## Onde escrever
 
-Na **nota de estudo**, logo depois do parágrafo ou heading que ensina o dispositivo (`MATERIAS/<nota>.md`, ou `LTM ISS SANTOS/P2 - Legislação Tributária Municipal de Santos.md` para LTM): o card fica ao lado do texto que o ensina, e é assim que os cards de LTM já estão escritos. Só cai em `Erradas/ERRO <MATÉRIA>.md` (ou no caderno de erros de LTM) quando o dispositivo **não está** na nota de estudo. Antes de inserir, `grep` a nota pelo trecho da frente do card (ou por `` ```flashcard ``) para não duplicar.
+Na **nota de estudo**, logo depois do parágrafo ou heading que ensina o dispositivo (`MATERIAS/<nota>.md`): o card fica ao lado do texto que o ensina, e é assim que os cards de LTM já estão escritos. Só cai em `Erradas/ERRO <MATÉRIA>.md` (ou no caderno de erros de LTM) quando o dispositivo **não está** na nota de estudo. Antes de inserir, `grep` a nota pelo trecho da frente do card (ou por `` ```flashcard ``) para não duplicar.
 
 ## Sintaxe exata
 

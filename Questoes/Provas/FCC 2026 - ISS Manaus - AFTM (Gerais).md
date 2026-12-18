@@ -251,7 +251,7 @@
 > > (1,03)⁴ − 1 = 0,1255 = **12,55% a.a.**: as duas taxas são equivalentes. **(C)** 12% é a taxa proporcional (juros simples); **(D)** 13,14% não sai de conta nenhuma.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Taxas Efetivas, Nominais e Equivalentes;]] — marcado (callout `Prova anterior`)
+> > - Taxas Efetivas, Nominais e Equivalentes; — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (conta) · gab. preliminar (FCC, 03/11/2026)
 
 ### Q17
@@ -293,9 +293,9 @@
 > > No 1º mês os dois sistemas cobram juros sobre o mesmo saldo: 1% × 120.000 = **R$ 1.200**. **(A)** a SAC tem parcelas decrescentes e a Price, constantes; **(B)** a 1ª da SAC (11.200) é maior que a Price (≈ 10.661,85); **(C)** a amortização inicial da Price (≈ 9.461,85) é menor que a da SAC (10.000); **(D)** a SAC paga menos juros no total.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Sistemas de Amortização;]] — marcado (callout `Prova anterior`)
-> > [[P2 - Matemática Financeira#Sistema de Amortização Constante (SAC)]] — vizinho · SAC
-> > [[P2 - Matemática Financeira#Sistema de Amortização Francês (Price)]] — vizinho · Price
+> > - Sistemas de Amortização; — marcado (callout `Prova anterior`)
+> > Sistema de Amortização Constante (SAC) — vizinho · SAC
+> > Sistema de Amortização Francês (Price) — vizinho · Price
 > > **Fonte:** resolução própria (conta) · cofre `MATERIAS/P2 - Matemática Financeira.md:671` · gab. preliminar (FCC, 03/11/2026)
 
 ### Q19
@@ -652,7 +652,7 @@
 > > Art. 2º, § 2º: a lei nova que estabeleça disposições gerais ou especiais **a par das já existentes** não revoga nem modifica a lei anterior. **(A)** bens seguem a lei do país em que estão situados (art. 8º); **(B)** o agente responde por dolo ou erro grosseiro (art. 28); **(D)** ninguém se escusa alegando desconhecer a lei (art. 3º), sem exceção para estrangeiro; **(E)** o juiz atende aos fins sociais e às exigências do bem comum (art. 5º).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#1.2. EFICÁCIA DA LEI]] — marcado (callout `Prova anterior`)
+> > 1.2. EFICÁCIA DA LEI — marcado (callout `Prova anterior`)
 > > [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]] — vizinho · art. 28 da LINDB, alternativa B
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:94` (art. 2º) · LINDB, arts. 2º, § 2º, 3º, 5º e 8º (lei seca) · gab. preliminar (FCC, 03/11/2026)
 
@@ -673,7 +673,7 @@
 > > Art. 978 CC: o empresário casado aliena ou grava imóveis da empresa **sem outorga conjugal**, em qualquer regime. **(A)** o incapaz pode continuar a empresa, representado ou assistido (art. 974); **(B)** a associação futebolística pode se inscrever na Junta (art. 971, par. único); **(C)** profissão intelectual não é empresária, salvo se for elemento de empresa (art. 966, par. único); **(D)** a inscrição é obrigatória antes do início (art. 967).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Regime de bens e atos do empresário casado]] — marcado (callout `Prova anterior`)
+> > Regime de bens e atos do empresário casado — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Empresarial.md:2192` · gab. preliminar (FCC, 03/11/2026)
 
 ### Q38
@@ -693,7 +693,7 @@
 > > Art. 202, par. único: a prescrição interrompida recomeça da data do ato que a interrompeu ou do último ato do processo. **(A)** a intercorrente observa as causas de impedimento, suspensão e interrupção (art. 206-A); **(B)** a suspensão só aproveita aos outros credores solidários se a obrigação for **indivisível** (art. 201); **(C)** os prazos não podem ser alterados por acordo (art. 192); **(E)** juros e prestações acessórias prescrevem em **3 anos** (art. 206, § 3º, III).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#- Prescrição e decadência;]] — marcado (callout `Prova anterior`)
+> > - Prescrição e decadência; — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:678` · CC, arts. 192, 201, 206 e 206-A (lei seca) · gab. preliminar (FCC, 03/11/2026)
 
 ### Q39
@@ -713,7 +713,7 @@
 > > A doação que excede a parte disponível é **nula** nesse excesso (art. 549). **(A)** antes de cumprir a sua, o contratante não pode exigir a do outro (exceção do contrato não cumprido, art. 476); **(B)** a evicção **subsiste** em hasta pública (art. 447); **(D)** na troca cada um paga metade das despesas **salvo disposição em contrário** (art. 533, I); **(E)** a preempção obriga o comprador a oferecer a coisa ao vendedor (art. 513).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#- Contratos em espécie;]] — vizinho · contratos em espécie
+> > - Contratos em espécie; — vizinho · contratos em espécie
 > > — lacuna: heading vazio
 > > **Fonte:** resolução própria (lei seca, CC arts. 447, 476, 513, 533 e 549) · gab. preliminar (FCC, 03/11/2026)
 
@@ -754,7 +754,7 @@
 > > Art. 1.822: a vacância não prejudica herdeiro que se habilite, mas, **cinco anos** após a abertura, os bens passam ao Município ou ao DF (à União em território federal). **(A)** as particulares preferem às públicas (art. 1.902, par. único); **(C)** ninguém sucede representando herdeiro renunciante, salvo se ele for o único da classe ou todos renunciarem (art. 1.811); **(D)** o grau mais próximo exclui o mais remoto (art. 1.836, § 1º); **(E)** valem disposições não patrimoniais (art. 1.857, § 2º) e a legítima limita a disposição (art. 1.789).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#- Sucessões.]] — vizinho · sucessões
+> > - Sucessões. — vizinho · sucessões
 > > — lacuna: heading vazio
 > > **Fonte:** resolução própria (lei seca) · gab. preliminar (FCC, 03/11/2026)
 
@@ -775,7 +775,7 @@
 > > Art. 985: a sociedade adquire personalidade jurídica com a inscrição dos atos constitutivos no registro próprio. **(A)** inverte: S.A. é sempre empresária e cooperativa, sempre simples (art. 982, par. único); **(C)** os sócios partilham os resultados (art. 981); **(D)** a atividade **pode** restringir-se a um negócio determinado (art. 981, par. único); **(E)** inverte a definição de empresária e simples (art. 982).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Sociedade: disposições gerais e personalidade jurídica]] — marcado (callout `Prova anterior`)
+> > Sociedade: disposições gerais e personalidade jurídica — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Empresarial.md:1374` · gab. preliminar (FCC, 03/11/2026)
 
 ### Q43
@@ -897,7 +897,7 @@
 > > O art. 168 da Lei 11.101 pune o ato fraudulento praticado **antes ou depois** da sentença que concede a recuperação; a sentença é **condição objetiva de punibilidade** (art. 180), e o julgamento cabe ao **juiz criminal** da jurisdição da recuperação (art. 183). **(B)** não há crime falimentar culposo; **(C)** a sentença não integra o tipo; **(D)** a ação é pública incondicionada (art. 184); **(E)** a recuperação não impede a persecução.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Crimes falimentares]] — marcado (callout `Prova anterior`)
+> > Crimes falimentares — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Empresarial.md:955` (art. 168) · Lei 11.101, arts. 180, 183 e 184 (lei seca, fora do cofre) · gab. preliminar (FCC, 03/11/2026)
 
 ### Q53

@@ -1,10 +1,9 @@
 ---
 name: treino
 description: Treino a partir dos erros do TEC — gera questões (Artifact) e
-  flashcards (Anki) com base no que o Pedro erra, lendo MATERIAS/, Erradas/ e
-  LTM ISS SANTOS/. Aciona com /treino ou quando ele pedir "treinar", "praticar",
-  "reforçar [matéria]", "flashcards de X", "revisar rápido Y", ou falar dos
-  gargalos (LTM, Direito Financeiro).
+  flashcards (Anki) com base no que o Pedro erra, lendo MATERIAS/ e Erradas/. Aciona com /treino ou quando ele pedir "treinar",
+  "praticar", "reforçar [matéria]", "flashcards de X", "revisar rápido Y", ou
+  falar dos pontos fracos.
 metadata:
   copilot-enabled-agents: claude,codex,opencode
 ---
@@ -18,10 +17,10 @@ Paths relativos à raiz do cofre (`nexus/`). Um lote tem duas camadas: **erro** 
 ## Passo 0 — escopo: tema e tipo de saída
 
 **Tema:**
-- **Explícito** ("flashcards de Split Payment", "questões de taxas de Santos"): usa direto.
-- **Gargalos**, ou "pontos fracos" sem matéria: **LTM** e **Direito Financeiro** (gargalos declarados pelo Pedro em 03/10/2026). Divida o lote entre as duas, ou use a que ele nomear.
+- **Explícito** ("flashcards de Split Payment", "questões de drawback"): usa direto.
+- **"Pontos fracos" sem matéria:** as específicas de peso 2 (`NOTAS_PESO_2` do `PY/plano-dia.py`) com mais erros pendentes em `Erradas/Banco` (situação *ainda errando* ou *sem retreino*). Divida o lote entre as duas primeiras, ou use a que ele nomear.
 - **Sem tema:** `python3 PY/plano-dia.py --texto`; use **Fazer questões** / **Ler** / **Revisar** do slot atual (ou do dia).
-- **"Reforça meus pontos fracos" de outra matéria:** [[Ganho potencial]] / [[Fila de reforço]]; se vazios ou desatualizados, avise e caia no plano do dia.
+- **"Reforça meus pontos fracos" de outra matéria:** [[Fila de reforço]] e a seção de ganho potencial do [[Fechamento da semana]]; se vazios ou desatualizados, avise e caia no plano do dia.
 
 **Tipo:** "questões" → só quiz; "flashcards"/"cards" → só cards; "treino" genérico → decida pelo contexto (revisão antes de dormir tende a flashcard; "praticar"/"testar" tende a questão) ou pergunte em uma linha.
 
@@ -29,11 +28,9 @@ Paths relativos à raiz do cofre (`nexus/`). Um lote tem duas camadas: **erro** 
 
 | Matéria | Caderno de erros | Nota de estudo |
 | --- | --- | --- |
-| LTM Santos | `LTM ISS SANTOS/ERRO LEGISLAÇÃO MUNICIPAL DE SANTOS.md` | `LTM ISS SANTOS/P2 - Legislação Tributária Municipal de Santos.md` (Constitucional: `LTM ISS SANTOS/Direito Constitucional de Santos.md`) |
-| Direito Financeiro | `Erradas/ERRO DIREITO FINANCEIRO.md` | `MATERIAS/P1 - Direito Financeiro.md` |
-| outras | `Erradas/ERRO <MATÉRIA>.md` | `MATERIAS/<nota>.md` |
+| todas | `Erradas/ERRO <MATÉRIA>.md` | `MATERIAS/<nota>.md` |
 
-Rode `python3 PY/erros-recentes.py "<caderno de erros>" [--dias N]`: devolve os Pontos Cegos, uma linha por erro e a contagem **LITERAL × TROCADO** (marcou Errado em item que era cópia da lei × marcou Certo em item com detalhe trocado). Para LTM e Direito Financeiro, leia também [PERFIL-DE-ERRO.md](PERFIL-DE-ERRO.md): o que a banca troca e como cada tipo de troca vira item.
+Rode `python3 PY/erros-recentes.py "<caderno de erros>" [--dias N]`: devolve os Pontos Cegos, uma linha por erro e a contagem **LITERAL × TROCADO** (marcou Errado em item que era cópia da lei × marcou Certo em item com detalhe trocado). Em matéria de lei seca, leia também [PERFIL-DE-ERRO.md](PERFIL-DE-ERRO.md) (nasceu da LTM e do Direito Financeiro, mas as trocas valem para qualquer lei): o que a banca troca e como cada tipo de troca vira item.
 
 Ordem dos erros: o que **repete** ou está em Pontos Cegos primeiro, depois o mais recente. Cada erro vira item pelo **dispositivo**, não pela questão: ache o artigo na nota de estudo e gere a partir do texto dele. **Não repita a questão original** (já existe no caderno). Os blocos `Lupa de prova → A armadilha` e `Prova anterior` da nota de estudo mostram as trocas que a banca realmente fez; use-os como fonte de distrator. Sem caderno de erros para a matéria, só a camada **base**.
 

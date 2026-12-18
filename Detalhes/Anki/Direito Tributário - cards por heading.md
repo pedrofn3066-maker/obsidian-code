@@ -142,21 +142,21 @@ status: atribuição automática por similaridade (TF-IDF) ao heading, revisar
 > > [!success] ✅ Resposta
 > > Só na **transmissão inter vivos onerosa** de imóvel, como a venda. Integralização de capital e incorporação são hipóteses de <mark style="background:#fff88f">não incidência</mark> (CF, art. 156, § 2º, I), salvo atividade imobiliária preponderante. Transmissão **causa mortis** é do ITCMD, não do ITBI.
 >
-> *Gerado pelo Claude · prova IBAM 2026 Guarulhos (Tarde) Q104, gab. A preliminar · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q104]] · [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]*
+> *Gerado pelo Claude · prova IBAM 2026 Guarulhos (Tarde) Q104, gab. A preliminar · Q104 · [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]*
 
 > [!question]- Taxa de prevenção e combate a incêndio: a estadual, dos bombeiros militares, é constitucional? E a municipal?
 >
 > > [!success] ✅ Resposta
 > > A **estadual** (bombeiros militares, utilização efetiva ou potencial) é <mark style="background:#fff88f">constitucional</mark> (STF, Tema 1.282, RE 1.417.155). A **municipal** pelo mesmo serviço é inconstitucional.
 >
-> *Gerado pelo Claude · prova IBAM 2026 Guarulhos (Manhã) Q61, gab. A preliminar · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]] · [[P2 - Direito Tributário#Espécies de Tributos;]]*
+> *Gerado pelo Claude · prova IBAM 2026 Guarulhos (Manhã) Q61, gab. A preliminar · Q61 · [[P2 - Direito Tributário#Espécies de Tributos;]]*
 
 > [!question]- Taxa municipal pela ocupação do solo e do espaço aéreo por postes de energia elétrica: pode?
 >
 > > [!success] ✅ Resposta
 > > **Não.** O STF (Tema 261) a considera inconstitucional. Lastro só na resolução da prova (a nota de estudo não traz o Tema 261).
 >
-> *Gerado pelo Claude · prova IBAM 2026 Guarulhos (Manhã) Q61, alternativa B · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]]*
+> *Gerado pelo Claude · prova IBAM 2026 Guarulhos (Manhã) Q61, alternativa B · Q61*
 
 > [!question]- Como a taxa se distingue do imposto? Quem pode cobrar taxas?
 >
@@ -170,14 +170,14 @@ status: atribuição automática por similaridade (TF-IDF) ao heading, revisar
 > > [!success] ✅ Resposta
 > > **Pavimentação e recapeamento:** despesa geral do município, não serviço específico e divisível, então taxa é inconstitucional (se a obra valoriza o imóvel, o instrumento é a contribuição de melhoria). **Limpeza:** constitucional se o serviço for efetivo e individualizável. **Testada:** só é problema se houver **integral** identidade com a base do IPTU (SV 29).
 >
-> *Gerado pelo Claude · prova IBAM 2026 Bragança Q32, gab. A oficial (soma 26 = 2 + 8 + 16); o item da limpeza vem da resolução da prova · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q32]] · [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]*
+> *Gerado pelo Claude · prova IBAM 2026 Bragança Q32, gab. A oficial (soma 26 = 2 + 8 + 16); o item da limpeza vem da resolução da prova · Q32 · [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]*
 
 > [!question]- Pode haver taxa para certidão pedida para defesa de direitos ou esclarecimento de interesse pessoal? Em que prazo ela sai?
 >
 > > [!success] ✅ Resposta
 > > **Não pode cobrar taxa** nesses casos (CF, art. 5º, XXXIV; a Lei Orgânica de Bragança repete a vedação). Prazo: **15 dias** do protocolo, sob pena de responsabilidade (Lei Orgânica de Bragança; a resolução da prova cita também a Lei 9.051/1995). Lastro na resolução da prova; o prazo de 15 dias não está na nota de estudo.
 >
-> *Gerado pelo Claude · prova IBAM 2026 Bragança Q23, gab. D oficial · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q23]] · [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]*
+> *Gerado pelo Claude · prova IBAM 2026 Bragança Q23, gab. D oficial · Q23 · [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]*
 
 ## Conceito de Tributo
 

@@ -11,9 +11,9 @@ Paths relativos à raiz do cofre (`nexus/`). Somente leitura. Use **depois** que
 
 ## Passo 1 — conferir o lastro no cofre
 
-1. Busque o dispositivo/conceito cobrado em `MATERIAS/`, `Detalhes/SEFAZ RS/` e `wiki/`:
+1. Busque o dispositivo/conceito cobrado em `MATERIAS/`, `RFB/` e `wiki/`:
    ```bash
-   grep -rniE --include='*.md' 'termo.{1,2}chave' MATERIAS "SEFAZ RS" wiki | cut -c1-160
+   grep -rniE --include='*.md' 'termo.{1,2}chave' MATERIAS RFB wiki | cut -c1-160
    ```
 2. Leia apenas o bloco relevante (~30 linhas com `offset`/`limit`) para verificar número, prazo, competência ou texto literal e anotar o `arquivo → heading`.
 3. Se faltar algum ponto no cofre, avise em 1 linha (`Cofre parcial` / `Fora do cofre`) sem inventar artigo ou súmula.

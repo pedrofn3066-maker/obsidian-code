@@ -16,7 +16,7 @@ Grade padrão: 6h/dia, 42h/semana. Na RFB, desde 18/12/2026, 7h/dia de segunda a
 ## Grade semanal (matéria por dia × slot) — RFB (FGV)
 
 > [!info] Grade ativa desde 05/12/2026
-> Grade do foco atual, **Auditor-Fiscal da Receita Federal (FGV)**. O `PY/plano-dia.py` e o bloco "Hoje" do [[00 INÍCIO]] leem esta tabela; a do SEFAZ-RS, para datas anteriores a `RFB_DESDE`, ficou em [[Grade semanal SEFAZ-RS]]. Mantenha o formato (cabeçalho `Dia`, colunas `S2`…`S5`) e o "RFB" no título da seção.
+> Grade do foco atual, **Auditor-Fiscal da Receita Federal (FGV)**. O `PY/plano-dia.py` e o bloco "Hoje" do [[00 INÍCIO]] leem esta tabela. Mantenha o formato (cabeçalho `Dia`, colunas `S2`…`S5`) e o "RFB" no título da seção.
 > Desde 18/12/2026 a grade segue os **pesos do edital de 2026** (objetiva de 220 pontos: as 7 específicas têm peso 2 e somam 160; discursiva de 60 pontos, uma questão de Direito Tributário e uma de Legislação Aduaneira). Direito Tributário e Legislação Aduaneira (54 pontos cada, com a discursiva) têm 3 slots de 90 min; Auditoria (20) subiu para 150 min; Fluência (10) e as básicas de 6 questões desceram. O **S6 (60 min, questões)** reforça as específicas de peso 2 (na quinta, desde 18/12/2026, é a **discursiva curta**, com a matéria oposta à do sábado; o nível sobe por fase: iniciante até 25/12, intermediário até 31/01, avançado até 12/02 e cronometrado até a prova): com ele a semana tem 39 h e cada específica fica entre 7 e 10 min por ponto. A prova é em **21/03/2027**. Pontos por nota em [[RFB#2. Matriz de cobertura]].
 
 | Dia     | S2 · 90min                    | S3 · 90min                      | S4 · 60min                       | S5 · 90min                       | S6 · 60min                    |
@@ -36,7 +36,6 @@ Domingo: simulado com a prova da FGV de 2023 (manhã ou tarde, alternando) e, de
 - **Início do ciclo da RFB**: 05/12/2026 (`RFB_DESDE` e `INICIO_CICLO_RFB` em `PY/plano-dia.py`).
 - **Fases**: as de `FASES_RFB` em `PY/plano-dia.py`.
 - **Fim**: em aberto até o edital sair. Quando houver data de prova, ajustar as fases.
-- A grade e as datas do SEFAZ-RS foram arquivadas em [[Grade semanal SEFAZ-RS]] (05/12/2026).
 
 ## Protocolo de revisão espaçada (por tópico)
 

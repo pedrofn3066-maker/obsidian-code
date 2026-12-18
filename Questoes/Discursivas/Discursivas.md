@@ -4,7 +4,7 @@ tipo: indice
 
 # Discursivas (banco de treino de escrita)
 
-Simulados FCC da 7 Fontes (ISS Manaus 2026 e SEFAZ-CE 2026), com enunciado, espelho e questão modelo, salvos em 19/11/2026. Treino da **Fase 4** do [[Plano de ação SEFAZ RS]].
+Simulados FCC da 7 Fontes (ISS Manaus 2026 e SEFAZ-CE 2026), com enunciado, espelho e questão modelo, salvos em 19/11/2026. Treino da **Fase 4** do Plano de ação SEFAZ RS.
 
 **Como usar:** o treino é feito no Claude Code, com `/redacao`: ela escolhe o nível, corrige pelo espelho e repete os [[Pontos fracos]]. As notas guardam só enunciado, espelho e questão modelo; a forma das peças práticas está em [[00 Estrutura das peças (parecer e decisão)]] e o guia de técnica discursiva da RFB/FGV (edital, macroestrutura, apresentação e microestrutura) está em [[00 Técnica Discursiva RFB-FGV]].
 
@@ -37,15 +37,11 @@ SORT feita ASC, numero ASC
 
 ### Direito Tributário
 
-- [[01 Direito Tributário - ISS × ICMS no fornecimento de medicamento em clínica (parecer)|Disc. 01]]: ISS × ICMS no fornecimento de medicamento em clínica (parecer)
 - ⭐ [[02 Direito Tributário - Lançamento direto (de ofício) conceito, hipóteses e atribuições|Disc. 02]]: Lançamento direto (de ofício): conceito, hipóteses e atribuições
-- ⭐ [[09 Direito Tributário - Decadência do ISS com dolo art. 150, § 4º × art. 173, I|Disc. 09]]: Decadência do ISS com dolo: art. 150, § 4º × art. 173, I
 - ⭐ [[10 Direito Tributário - Lançamento × inscrição em dívida ativa antes do fim do prazo|Disc. 10]]: Lançamento × inscrição em dívida ativa antes do fim do prazo
 - [[11 Direito Tributário - Imunidade × isenção × alíquota zero; recíproca em empresa pública e tributo indireto|Disc. 11]]: Imunidade × isenção × alíquota zero; recíproca em empresa pública e tributo indireto
-- ⭐ [[16 Direito Tributário - IPVA alíquota por uso, veículo importado e EC 132|Disc. 16]]: IPVA: alíquota por uso, veículo importado e EC 132
 - [[18 Direito Tributário - Tratamento diferenciado de ME-EPP; anistia retroativa × remissão|Disc. 18]]: Tratamento diferenciado de ME/EPP; anistia retroativa × remissão
 - ⭐ [[24 Direito Tributário - Denúncia espontânea requisitos, parcelamento e declaração prévia|Disc. 24]]: Denúncia espontânea: requisitos, parcelamento e declaração prévia
-- ⭐ [[26 Direito Tributário - Execução fiscal de IPTU bem de família, pagamento parcial e embargos|Disc. 26]]: Execução fiscal de IPTU: bem de família, pagamento parcial e embargos
 
 ### Reforma Tributária
 

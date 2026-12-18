@@ -25,8 +25,6 @@ O vocabulário vem do próprio `Diario` (o script já cruza). Casamentos que nã
 | No export do TEC | No vault |
 | --- | --- |
 | Auditoria Privada | `Auditoria` |
-| Legislação Tributária dos Estados e do Distrito Federal | `Legislação Tributária Estadual (RS)` |
-| Contabilidade Pública | `CASP` |
 | Contabilidade de Custos | `Contabilidade Avançada e de Custos` |
 | Ciências de Dados | `Fluência de Dados CD` |
 | Macroeconomia | `Macro Economia` |
@@ -68,8 +66,8 @@ obs: <análise curta — ver abaixo>
 | Campo | Valores |
 | --- | --- |
 | `origem` | `TEC` (sempre, sem "(importado)" nem "últimos 7 dias"; a `/aula` grava `aula`; `prova`, `manual`, `caderno` e `simulado` existem) |
-| `materia` | nome exato da nota em `MATERIAS/` sem o prefixo `P1 -`/`P2 -`, mantendo `(RS)` (é o que `plano-dia.py`, `simulado-banco.py` e `banco-questoes.py` usam): `Matemática Financeira`, `Macro Economia`, `Contabilidade Avançada e de Custos`, `Legislação Tributária Estadual (RS)`, `CASP`… (o que o script do Passo 0 sugere; `python3 PY/normalizar-diario.py --canonicos` lista) |
-| `banca` | vazio (campo do Pedro), ou `FCC`/`CESPE`/`VUNESP`/`FGV`/`IBAM`; `LEGADO` só em nota antiga que o Pedro marcar |
+| `materia` | nome exato da nota em `MATERIAS/` sem o prefixo `P1 -`/`P2 -` (é o que `plano-dia.py`, `simulado-banco.py` e `banco-questoes.py` usam): `Macro Economia`, `Contabilidade Avançada e de Custos`, `Legislação Aduaneira`, `Legislação Tributária Federal`… (o que o script do Passo 0 sugere; `python3 PY/normalizar-diario.py --canonicos` lista) |
+| `banca` | vazio (campo do Pedro), ou `FGV`/`FCC`/`CESPE`/`VUNESP`; `LEGADO` só em nota antiga que o Pedro marcar |
 
 Regras que não são óbvias:
 

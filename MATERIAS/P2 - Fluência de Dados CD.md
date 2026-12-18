@@ -555,7 +555,7 @@ As <mark style="background:rgba(255,0,0,0.25)">quatro primeiras fases</mark> com
 > **Trecho usado:** "Mineração de dados — identificação de padrões e relacionamentos (agrupamento, regressão, classificação, associação etc.)."
 > **Q70 (SEFAZ-CE, 2026) — como cobrou:** conceito — a certa é "(A) a identificação de grupos de contribuintes… por técnicas de agrupamento, enquanto tendências e projeções… por métodos estatísticos e modelos aplicados a séries históricas"; as erradas invertem agrupamento e projeção (C e D), exigem classificação supervisionada (B) ou dispensam métodos estatísticos (E)
 > **Q28 (Guarulhos, 2026) — como cobrou:** conceito — V/F: o item diz que a mineração "consiste na transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" e é falso; a certa é "(E) V, F, V, F" (no PDF as alternativas C e E repetem essa sequência).
-> **Lastro:** Q70: PDF p. 21 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q70]] · Q28: PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q28]]
+> **Lastro:** Q70: PDF p. 21 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q70]] · Q28: PDF p. 11 · Q28
 
 > [!tip]- Lupa de prova: Mineração de dados: o que ela faz
 > **O padrão:** a prova descreve a mineração com o oposto da fase 5 do KDD, tirando dela a descoberta de padrões. (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q70 cobrou o agrupamento (clusterização) de contribuintes em contraste com projeções e tendências.
@@ -2343,7 +2343,7 @@ DECISÃO / AÇÃO
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q27 (gab. B · preliminar)
 > **Trecho usado:** "Dado | Registro bruto de um fato. Informação | Dado tratado e contextualizado."
 > **Como cobrou:** troca de termo — a errada E inverte os conceitos: "A informação corresponde ao registro bruto captado da realidade, ao passo que o dado é o produto de sua interpretação"; a A põe o conhecimento antes da informação. A certa (B) diz que o dado é registro bruto, e a informação resulta de significado e contexto.
-> **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q27]]
+> **Lastro:** PDF p. 11 · Q27
 
 ⭐ Pense como um ciclo: coletar → integrar → analisar → identificar riscos → priorizar → agir → avaliar resultados.
 
@@ -2375,7 +2375,7 @@ Em BI, vale a tríade: <mark class="prova" style="background:rgba(0,170,170,0.28
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q27 (gab. B · preliminar)
 > **Trecho usado:** "Em BI, vale a tríade: dado (registro bruto) → informação (dado organizado) → conhecimento (valor gerado a partir da informação, para apoiar a decisão)."
 > **Como cobrou:** troca de termo — a errada E inverte os conceitos: "A informação corresponde ao registro bruto captado da realidade, ao passo que o dado é o produto de sua interpretação"; a A põe o conhecimento antes da informação. A certa (B) diz que o dado é registro bruto, e a informação resulta de significado e contexto.
-> **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q27]]
+> **Lastro:** PDF p. 11 · Q27
 
 **Tipos de análise** (apresentados no capítulo de BI do Estratégia) *(Estratégia, BI e DW, p. 11-19, 97)*
 
@@ -2551,7 +2551,7 @@ O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q40 (gab. E · preliminar)
 > **Trecho usado:** "O Data Lake adota schema-on-read: os dados entram brutos e só são estruturados quando alguém precisa usá-los."
 > **Como cobrou:** conceito — afirmativas I, II e III: a II ("armazena dados brutos em múltiplos formatos e posterga a definição do esquema para o momento da leitura") é certa, com a I; a III diz que o Data Lake, "por conter dados já tratados e agregados, dispensa processos de governança" e é errada. A certa é "(E) I e II, apenas".
-> **Lastro:** PDF p. 14 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q40]]
+> **Lastro:** PDF p. 14 · Q40
 
 > [!tip]- Lupa de prova: Data Lake: dado bruto e governança
 > **O padrão:** a afirmativa errada dá ao Data Lake o atributo do Data Warehouse (dado tratado) e tira dele a governança. (padrão de 1 prova, não confirmado)

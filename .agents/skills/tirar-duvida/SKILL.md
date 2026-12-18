@@ -26,7 +26,7 @@ Pare quando tiver base suficiente; em tema cobrado por literalidade, confira 2 f
 2. **Heading:** `python3 PY/achar-heading.py "MATERIAS/<nota>.md" "<trecho>"` dá a linha exata (tolera NBSP). Árvore da nota: `python3 PY/indice-materia.py "MATERIAS/<nota>.md"`.
 3. **Corpo de todas as notas:**
    ```bash
-   grep -rniE --include='*.md' 'sujeito.{1,2}passivo' MATERIAS "SEFAZ RS" wiki Erradas Questoes | cut -c1-160
+   grep -rniE --include='*.md' 'sujeito.{1,2}passivo' MATERIAS RFB wiki Erradas Questoes | cut -c1-160
    ```
    Aspas em `--include='*.md'` (o zsh quebra sem); `.{1,2}` entre palavras em vez de espaço (o cofre tem NBSP); tente também sem acento e com termos vizinhos.
 4. **Ler:** `Read` com `offset`/`limit` na linha achada (~40 linhas). Nunca a nota inteira.
@@ -44,7 +44,7 @@ Pare quando tiver base suficiente; em tema cobrado por literalidade, confira 2 f
 
 `WebSearch` e `WebFetch` são deferidas: carregue com `ToolSearch` (`select:WebSearch,WebFetch`).
 
-- Fonte oficial primeiro: planalto.gov.br, stf.jus.br, stj.jus.br, o portal de legislação da SEFAZ-RS, gov.br/fazenda, CGIBS e Receita para IBS/CBS. Doutrina e cursinho só como apoio.
+- Fonte oficial primeiro: planalto.gov.br, stf.jus.br, stj.jus.br, normas.receita.fazenda.gov.br, gov.br/fazenda, CGIBS e Receita para IBS/CBS. Doutrina e cursinho só como apoio.
 - Confira data e vigência (a Reforma Tributária muda com frequência: EC 132/2023, LC 214/2025, LC 227/2026).
 - Site: resuma e cite a URL. Texto de norma pode ir literal.
 
@@ -85,6 +85,6 @@ Quando o Pedro pergunta no chat sobre uma entrada que **já está** na caixa: re
 ## Regras
 
 - "Está no cofre" só depois de ler o trecho. Nunca invente artigo, número de súmula ou percentual: se não achou, diga.
-- Dúvida ambígua (ex.: "ICMS" está em Direito Tributário e na LTE do RS): responda pela matéria mais provável e cite a outra em uma linha.
+- Dúvida ambígua (ex.: "Simples Nacional" está em Direito Tributário e na Legislação Tributária Federal): responda pela matéria mais provável e cite a outra em uma linha.
 - Editar nota, absorver PDF ou triar capturas não é desta skill: `/absorver-pdf`, `/triar-inbox`.
 - Gravou em caderno: rode o `erros-dias.py` e a conferência do colchete do `layout.md` antes de encerrar.

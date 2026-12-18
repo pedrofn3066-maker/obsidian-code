@@ -918,7 +918,7 @@
 > > Gabarito: <mark style="background:#fff88f">fato gerador na saída do produtor (etanol anidro, diesel, GLP)</mark>. A nota do cofre não tem a LC 192 (heading vazio); não conferi o texto na fonte oficial.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] — vizinho · heading vazio
+> > - ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022) — vizinho · heading vazio
 > > — lacuna: LC 192/2022 (ICMS monofásico sobre combustíveis) não está no cofre.
 > > **Fonte:** gabarito preliminar da FCC (sem fonte oficial consultada)
 
@@ -939,7 +939,7 @@
 > > Art. 24 da LC 87: as obrigações <mark style="background:#fff88f">consideram-se vencidas na data em que termina o período de apuração</mark> (aqui, o último dia do mês, se a apuração é mensal) e são liquidadas por compensação ou em dinheiro. As demais criam restrições que o art. 24 não traz (NAI, estimativa semestral, presunção por falta de GIA, limite de períodos).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] — marcado (callout `Prova anterior`) · art. 24 (l.231)
+> > - Lei Complementar nº 87/96 — marcado (callout `Prova anterior`) · art. 24 (l.231)
 > > **Fonte:** cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:231`
 
 ### Q43
@@ -1116,7 +1116,7 @@
 > > § 3.º Para efeito do § 2.º, considera-se aumento permanente de receita o proveniente da elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] — marcado (callout `Prova anterior`) · art. 17, § 3º (l.1200)
+> > Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa) — marcado (callout `Prova anterior`) · art. 17, § 3º (l.1200)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:1200` (e `:1223` para o art. 18)
 
 ### Q50

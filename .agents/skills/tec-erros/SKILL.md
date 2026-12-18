@@ -31,7 +31,7 @@ Siga **exatamente** `.agents/skills/tirar-duvida/layout.md` (leia só esse arqui
 Adaptações específicas pra essa origem (JSON, não dúvida colada):
 
 - **Sem hora por questão** (o bookmarklet não captura isso) — use `<data do caderno> (mesma captura, sem hora registrada)`, igual já aparece em entradas anteriores desta nota.
-- **Banca/prova:** se `banca` for uma banca real (CEBRASPE, FGV, FCC, IBAM etc.), formate `<banca> (<cargo ou órgão abreviado>, <ano>)`. Se `banca` vier `"Tec Concursos"` (questão inédita do TEC), use o padrão já usado nesta nota: `Inéditas (<cargo abreviado> <ano>, #<idQuestao>)`.
+- **Banca/prova:** se `banca` for uma banca real (CEBRASPE, FGV, FCC etc.), formate `<banca> (<cargo ou órgão abreviado>, <ano>)`. Se `banca` vier `"Tec Concursos"` (questão inédita do TEC), use o padrão já usado nesta nota: `Inéditas (<cargo abreviado> <ano>, #<idQuestao>)`.
 - **Fonte do "Resposta":** use o `comentario` do JSON (já vem com o texto legal citado) — **não pesquise de novo** no cofre ou na internet por questão, isso é trabalho do `/tirar-duvida` interativo. Aqui é distilar o que o TEC já trouxe.
 - **"Na matéria":** rode `python3 PY/achar-heading.py "MATERIAS/<nota>.md" "<termo do assunto>"` pra achar o heading — é rápido e vale a pena, mas não é uma investigação: se não achar de primeira, marque "não está no cofre" e siga, sem insistir.
 - **Grifar a matéria:** só se o trecho relevante **ainda não estiver grifado** lá (confira antes) — se já estiver, diga "já estava grifado" em vez de reprocessar. Não é obrigatório fazer isso pra toda questão; faça quando for rápido de achar.

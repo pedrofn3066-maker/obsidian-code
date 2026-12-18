@@ -1,6 +1,6 @@
 # Erros · Administração e Governança Pública
 
-Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 T | 06/11 19:01 · PSO vê o usuário como cidadão (equidade) |
 MCQ | Na Public Service Orientation (PSO), o usuário do serviço público é visto como: |
@@ -20,16 +20,6 @@ O | (C) desburocratização. |
 O | (D) competitividade. |
 O | (E) profissionalismo. |
 I | Você marcou D; gabarito B. Causa: não sabia. Os princípios do gerencialismo são descentralização, accountability, desburocratização, competitividade, ética e profissionalismo. A pegadinha é trocar descentralização (passar a decisão a outra entidade ou a quem está perto do cidadão) por desconcentração (redistribuir dentro da mesma pessoa jurídica). Competitividade está na lista: é a competição administrada do modelo gerencial. Fonte: MATERIAS/P1 - Administração e Governança Pública.md:74-80. [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]] |
-
-^learnkit-655514873
-T | 17/12 15:53 · Judiciário é núcleo estratégico; energia é produção para o mercado |
-MCQ | (FGV, TJ-RO 2021, adaptada) Segundo os setores definidos no PDRAE, atua no núcleo estratégico do Estado o profissional que trabalha: |
-A | (B) no Poder Judiciário. |
-O | (A) em um hospital universitário. |
-O | (C) na fiscalização de impostos. |
-O | (D) em um centro de pesquisa. |
-O | (E) na geração de energia elétrica. |
-I | Você marcou E; gabarito B. Causa: não sabia. Núcleo estratégico é quem decide: define leis e políticas e cobra o cumprimento. São o Legislativo, o Judiciário, o Presidente e os ministros. **(E)** energia é importante para o país, mas é atividade econômica: fica na produção para o mercado. Fonte: `MATERIAS/P1 - Administração e Governança Pública.md:698` · caderno 902570986, Q19. [[P1 - Administração e Governança Pública#PDRAE: os quatro setores, os projetos e os resultados]] |
 
 ^learnkit-202146845
 T | 17/12 15:53 · o DL 200 descentraliza; quem centraliza é a reforma de 1930 |

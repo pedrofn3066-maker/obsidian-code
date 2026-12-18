@@ -243,8 +243,8 @@
 > > § 3º O convênio a que se refere o § 2º deste artigo poderá ser aprovado e ratificado com o voto favorável de, no mínimo: I - 2/3 (dois terços) das unidades federadas; e II - 1/3 (um terço) das unidades federadas integrantes de cada 1 (uma) das 5 (cinco) regiões do País.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] — vizinho · heading vazio
-> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]] — vizinho · outros quóruns (l.451)
+> > - ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022) — vizinho · heading vazio
+> > - Lei Complementar nº 24/75 — vizinho · outros quóruns (l.451)
 > > — lacuna: art. 2º, §§2º e 3º da LC 192
 > > **Fonte:** cofre `MATERIAL/LTE/lc-192-22-atualizada-lc-227.pdf`
 
@@ -534,7 +534,7 @@
 > > Parágrafo único. Incluem-se nas prestações de que trata inciso I do caput deste artigo os serviços de transporte intermunicipal ou interestadual que se prestarem a viabilizar a remessa da mercadoria para o exterior.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Não incidência, isenções e imunidades]] — vizinho · LC 87 art. 3º, II (exportação)
+> > Não incidência, isenções e imunidades — vizinho · LC 87 art. 3º, II (exportação)
 > > — lacuna: a nota não traz a não incidência do transporte para exportação; a lei é do Ceará
 > > **Fonte:** internet Lei CE 18.665/2023 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm) art. 6º, p.ú.
 
@@ -555,7 +555,7 @@
 > > **(B)** Lei 18.665 art. 14, IX: são isentas <mark style="background:#fff88f">as saídas internas de leite bovino in natura, resfriado ou pasteurizado, exceto o do tipo longa vida (UHT)</mark>. **(A)**: a isenção de irrigação e eletrificação é do miniprodutor rural; **(C)**: o benefício é para queijo de manteiga e de coalho, de produtor ou cooperativa; **(D)**: ovino e caprino têm isenção, e o frango só em estado natural (exceto congelado e resfriado); **(E)** não consta do art. 14 como descrito.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Não incidência, isenções e imunidades]] — vizinho
+> > Não incidência, isenções e imunidades — vizinho
 > > — lacuna: isenções da lei do Ceará
 > > **Fonte:** internet Lei CE 18.665/2023 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm) art. 14
 
@@ -576,7 +576,7 @@
 > > **(A)** Lei 18.665 art. 87: os saldos credores acumulados de exportação podem ser adquiridos mediante leilão pela Fazenda Pública, <mark style="background:#fff88f">com deságio mínimo de 2% para a empresa exclusivamente exportadora</mark> (4% para os demais). **(B)**, **(C)**, **(D)** e **(E)** trocam percentual, prazo ou o tipo de uso (transferência a terceiros, compensação de tributos de qualquer sujeito passivo).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Crédito acumulado: formação, utilização e transferência]] — vizinho · LC 87 art. 25, §1º
+> > Crédito acumulado: formação, utilização e transferência — vizinho · LC 87 art. 25, §1º
 > > — lacuna: leilão e deságio são da lei estadual
 > > **Fonte:** internet Lei CE 18.665/2023 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm) arts. 87 e 88
 
@@ -671,7 +671,7 @@
 > > **(C)** Decreto 33.327 art. 26, IV: no cálculo do imposto devido à UF de destino, o remetente <mark style="background:#fff88f">calcula separadamente o imposto correspondente ao diferencial de alíquotas</mark>, aplicando o percentual sobre a base de cálculo. **(A)** erra: a base de cálculo é única (inciso I). **(B)** erra: o adicional do FECOP é calculado e recolhido para a UF de destino (inciso V). **(E)** erra: as fórmulas usam a alíquota interestadual ("ICMS origem = BC × ALQ inter") e a interna do destino (inciso III). **(D)** não é a regra do artigo.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — vizinho · LC 87 art. 13, §3º
+> > Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022) — vizinho · LC 87 art. 13, §3º
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) art. 26, I a V
 
 ### Q28
@@ -691,7 +691,7 @@
 > > **(D)** Decreto 33.327 art. 9º: diferimento é <mark style="background:#fff88f">a postergação do pagamento do ICMS devido em determinada operação ou prestação, transferido para etapas posteriores</mark>. **(C)** erra: a responsabilidade pelo ICMS diferido passa ao adquirente, destinatário ou tomador (§1º), não ao fornecedor. **(E)** erra: o diferimento se aplica somente às operações e prestações internas (§5º); às interestaduais só excepcionalmente, por acordo entre as UFs (§6º). **(A)** e **(B)** não descrevem as hipóteses do art. 11.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Diferimento e suspensão]] — vizinho · lupa do diferimento
+> > Diferimento e suspensão — vizinho · lupa do diferimento
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) arts. 9º e 11
 
 ### Q29
@@ -711,7 +711,7 @@
 > > **(C)** Decreto 33.327 art. 15: estabelecimento é o local, privado ou público, edificado ou não, <mark style="background:#fff88f">ainda que existente apenas em ambiente virtual</mark>. **(A)** erra: o ouro, quando não é ativo financeiro, tem como local o Estado onde foi extraído (art. 14, I, g). **(B)** erra: mercadoria em situação irregular por falta de documentação tem como local onde se encontre, e o fato gerador ocorre (art. 14, I, b). **(D)** erra: o local do transporte é onde se iniciou a prestação (art. 14, II, a).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Local da operação e da prestação]] — vizinho · LC 87 art. 11
+> > Local da operação e da prestação — vizinho · LC 87 art. 11
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) arts. 14 e 15
 
 ### Q30
@@ -754,8 +754,8 @@
 > > **(C)** Decreto 33.327 art. 59: o ICMS a recolher resulta da <mark style="background:#fff88f">diferença positiva, no período, entre os débitos e os créditos</mark>; a apuração por mercadoria ou serviço nos casos previstos em ato do Secretário da Fazenda vem da LC 87 art. 26. **(A)** erra: a compensação vai até o montante dos créditos escriturados, inclusive o saldo credor anterior (§5º). **(B)** erra: nos créditos entra o "eventual saldo credor anterior" (§2º, IV), não débitos declarados nem seis períodos. **(D)** restringe ao imposto efetivamente pago e ao mesmo Estado; a LC 87 art. 19 diz "cobrado nas anteriores pelo mesmo ou por outro Estado". **(E)** erra: a compensação é com saldo devedor de estabelecimento do mesmo sujeito passivo localizado neste Estado (§3º).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Apuração, período, compensação e prazos de recolhimento]] — vizinho · LC 87 art. 26
-> > [[P2 - Legislação Tributária Estadual (RS)#Não cumulatividade — direito ao crédito]] — vizinho · LC 87 art. 19 (D)
+> > Apuração, período, compensação e prazos de recolhimento — vizinho · LC 87 art. 26
+> > Não cumulatividade — direito ao crédito — vizinho · LC 87 art. 19 (D)
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) art. 59
 
 ### Q32
@@ -775,7 +775,7 @@
 > > **(E)** Decreto 33.327 art. 61, X: constitui crédito fiscal o imposto relativo <mark style="background:#fff88f">à operação tributada posterior à entrada isenta ou não tributada</mark>, desde que seja produto agropecuário e o valor apropriado siga o regulamento. **(A)** erra: o crédito é do destaque na nota de entrada emitida no retorno de venda fora do estabelecimento (VIII). **(B)** erra: são os serviços de transporte e comunicação *utilizados* pelo estabelecimento (IV). **(C)** erra: se o imposto destacado é menor, o crédito é o destacado (§3º). **(D)** erra: o crédito de energia elétrica só existe quando a operação seguinte é saída de energia (art. 62).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Não cumulatividade — direito ao crédito]] — vizinho
+> > Não cumulatividade — direito ao crédito — vizinho
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) arts. 61 e 62
 
 ### Q33
@@ -795,7 +795,7 @@
 > > **(B)** Decreto 33.327 art. 72, III: é vedado o crédito na entrada de bem ou mercadoria para o ativo imobilizado ou para uso ou consumo <mark style="background:#fff88f">usado exclusivamente na área administrativa</mark> e não necessário ao processo produtivo. **(A)** erra: a vedação do inciso V ressalva as saídas para o exterior. **(C)** erra: o inciso VIII ressalva o registro da operação no livro Registro de Saídas. **(D)** erra: o inciso VII ressalva o benefício concedido por convênio da LC 24/75. **(E)** erra: o inciso V exige que a saída sem débito seja conhecida na data da entrada.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Vedações ao crédito, estorno e manutenção de crédito]] — vizinho
+> > Vedações ao crédito, estorno e manutenção de crédito — vizinho
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) art. 72
 
 ### Q34
@@ -815,7 +815,7 @@
 > > **(A)** Decreto 33.327 art. 86: os prazos fixados na legislação são <mark style="background:#fff88f">contínuos, excluindo-se o dia de início e incluindo-se o de vencimento</mark>. **(D)** erra: vencimento em feriado estadual ou nacional é prorrogado para o primeiro dia útil subsequente (art. 86, §1º), não antecipado. **(B)** erra: o recolhimento é na rede arrecadadora credenciada (art. 87), sem as unidades da Secretaria. **(C)** e **(E)** trocam os prazos do art. 88 (o prazo geral é até o 20º dia do mês subsequente ou o último dia útil, conforme o contribuinte).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (RS)#Apuração, período, compensação e prazos de recolhimento]] — vizinho
+> > Apuração, período, compensação e prazos de recolhimento — vizinho
 > > [[P2 - Direito Tributário#Disposições Finais e Transitórias (arts. 209 a 218 do CTN)]] — vizinho · CTN art. 210
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) arts. 86 a 88
 
@@ -1854,7 +1854,7 @@
 > > **(C)** Resultado primário = receitas não financeiras − despesas não financeiras, sem juros nem receitas de privatização: 500 − 350 − 80 = <mark style="background:#fff88f">70 bilhões</mark>. Os juros nominais (120) e a privatização (10) ficam de fora.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#Classificação da Receita por Identificador de Resultado Primário]] — marcado (callout `Prova anterior`)
+> > Classificação da Receita por Identificador de Resultado Primário — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:643` · cálculo em Python (resolução própria)
 
 ### Q75
@@ -1935,7 +1935,7 @@
 > > **(E)** Déficit primário é a diferença entre <mark style="background:#fff88f">receitas e despesas não financeiras</mark>, sem o pagamento de juros. **(A)** inclui juros (é o nominal); **(B)**, **(C)** e **(D)** descrevem outros conceitos.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#Classificação da Receita por Identificador de Resultado Primário]] — marcado (callout `Prova anterior`)
+> > Classificação da Receita por Identificador de Resultado Primário — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:643`
 
 ### Q79
@@ -1975,7 +1975,7 @@
 > > **(C)** A DLSP consolida <mark style="background:#fff88f">passivos e ativos financeiros</mark> (dívida líquida), enquanto a DBGG foca nas obrigações totais do governo geral (dívida bruta). **(A)** a DLSP não é só externa; **(B)** a DBGG não deduz ativos; **(D)** o Banco Central apura a DBGG e a relação DBGG/PIB; **(E)** a DLSP não é sempre maior que a DBGG.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#- Novo Arcabouço Fiscal (LC 200/2023)]] — vizinho · o BCB apura a DBGG/PIB
+> > - Novo Arcabouço Fiscal (LC 200/2023) — vizinho · o BCB apura a DBGG/PIB
 > > [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]] — vizinho · heading vazio
 > > — lacuna: DLSP × DBGG
 > > **Fonte:** resolução própria · cofre `MATERIAS/P1 - Direito Financeiro.md:1493`

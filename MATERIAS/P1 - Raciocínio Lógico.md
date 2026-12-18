@@ -101,7 +101,7 @@ Matéria de **acúmulo lento** — a que mais se beneficia de tempo longo e a qu
 > **Trecho usado:** "Tabela Verdade: p, q, ~p, p ^ q, p v q, p ➜ q, p ⇿ q"
 > **Q19 (Guarulhos, 2026) — como cobrou:** conceito — com P verdadeira e Q falsa, pede o valor de "(P ^ ¬Q) v (¬P ^ Q)". A certa é "(A) O valor lógico é verdadeiro, pois a primeira conjunção é verdadeira"; a "(B)" diz "falso, pois P e Q possuem valores lógicos diferentes" e a "(C)", "falso, pois a disjunção exige que as duas conjunções sejam verdadeiras".
 > **Q13 (Mauá, 2025) — como cobrou:** conceito — quatro afirmações sobre quando cada proposição composta é falsa ou verdadeira, com p = "O sistema foi atualizado" e q = "O relatório foi validado". Gab. A: V, F, V, V. Por exemplo, "A proposição p → q é falsa quando p é verdadeira e q é falsa" (V).
-> **Lastro:** Q19: PDF p. 10 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q19]] · Q13: PDF p. 3 · [[IBAM 2025 - Mauá - AFTM#Q13]]
+> **Lastro:** Q19: PDF p. 10 · Q19 · Q13: PDF p. 3 · Q13
 
 > [!tip]- Lupa de prova: (P ^ ¬Q) v (¬P ^ Q) é o ou exclusivo
 > **O padrão:** dá P e Q com valores diferentes (P verdadeira, Q falsa) e pede o valor de (P ^ ¬Q) v (¬P ^ Q); a composta só vale quando P e Q diferem, ou seja, é a disjunção exclusiva (a coluna p v q em negrito da tabela). (padrão de 1 prova, não confirmado)
@@ -139,7 +139,7 @@ Matéria de **acúmulo lento** — a que mais se beneficia de tempo longo e a qu
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q11 (gab. D · oficial)
 > **Trecho usado:** "Todo se nega por Algum / Existe um / Pelo menos um (nunca por "nenhum")"
 > **Como cobrou:** conceito — pede a negação de "Todos os contratos analisados apresentaram conformidade documental". A certa é "(D) Ao menos um contrato analisado não apresentou conformidade documental"; "(A) Nenhum dos contratos analisados apresentou conformidade documental" é a troca clássica.
-> **Lastro:** Caderno tipo 3, p. 7 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q11]]
+> **Lastro:** Caderno tipo 3, p. 7 · Q11
 
 Ex.: "Todo funcionário daquela loja é atencioso" → "Existe pelo menos um funcionário daquela loja que não é atencioso."
 
@@ -154,7 +154,7 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q20 (gab. C · preliminar)
 > **Trecho usado:** "p → q ≡ ~q → ~p (Contrapositiva); p → q ≡ ~p ∨ q (Transformação da condicional em disjunção inclusiva)"
 > **Como cobrou:** troca de termo — cinco afirmações sobre P → Q: I "é equivalente a ¬P v Q" e II "é equivalente a ¬Q → ¬P" (certas); III "A proposição ¬P → ¬Q é equivalente a P → Q" e IV "P → Q é equivalente a Q → P" (erradas: trocam a contrapositiva por inversa e recíproca); V "A negação de P → Q é equivalente a P ^ ¬Q" (certa, ver 1.7 "Negação da condicional"). A certa é "(C) I, II e V, apenas".
-> **Lastro:** PDF p. 10 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q20]]
+> **Lastro:** PDF p. 10 · Q20
 
 > [!tip]- Lupa de prova: contrapositiva não é inversa nem recíproca
 > **O padrão:** a prova lista formas de P → Q e pede quais são equivalentes: valem a disjunção (¬P v Q), a contrapositiva (¬Q → ¬P) e a negação (P ^ ¬Q). (padrão de 1 prova, não confirmado)
@@ -621,7 +621,7 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 - Montar a árvore a partir das relações dadas (irmão, primo, sobrinho, "irmãos por parte de pai") e testar cada alternativa.
 
 > [!info]- Ponte
-> [[P1 - Direito Civil#- Direito de Família;|Direito de Família]] — traz os graus de parentesco (linha reta/colateral, 1º/2º grau) que as questões de "árvore" às vezes pedem para nomear.
+> Direito de Família — traz os graus de parentesco (linha reta/colateral, 1º/2º grau) que as questões de "árvore" às vezes pedem para nomear.
 
 **Palitos** (p. 10–11)
 
@@ -1106,7 +1106,7 @@ Probabilidade com contagem: P = casos favoráveis / casos possíveis, e os dois 
 - ⚠️ **% sobre outra base:** lucro/prejuízo pode ser calculado sobre o **preço de venda** (não o custo) — ler a base que o enunciado fixa.
 
 > [!info]- Ponte
-> [[P2 - Matemática Financeira#- Juros Simples e Compostos;|Juros Simples e Compostos]] — a forma unitária (k/100) é a "taxa unitária" da MF; o desconto comercial/racional é o mesmo "% sobre uma base", só que em regime de juros (outro objeto, não duplicar aqui).
+> Juros Simples e Compostos — a forma unitária (k/100) é a "taxa unitária" da MF; o desconto comercial/racional é o mesmo "% sobre uma base", só que em regime de juros (outro objeto, não duplicar aqui).
 
 **Transformação fração ↔ %** (p. 293, 317–322)
 
@@ -1160,11 +1160,6 @@ Probabilidade com contagem: P = casos favoráveis / casos possíveis, e os dois 
 > **A ideia em uma frase:** da nominal para a efetiva do período de capitalização divide-se **linearmente** (por $k$); entre duas taxas efetivas de períodos diferentes, converte-se **exponencialmente** ($(1+i)^k$).
 > **Passo a passo:** ① veja se o enunciado diz "capitalização mensal/semestral/trimestral" diferente da unidade da taxa $\implies$ é **nominal**; ② divida por $k$ para achar a efetiva do período de capitalização; ③ só depois, se precisar de outra unidade (ex.: efetiva anual), aplique $(1 + i_{\text{ef}})^k - 1$.
 > **O erro clássico:** aplicar a taxa nominal diretamente na fórmula $(1+i)^t$ ou converter taxas equivalentes em juros compostos por regra de três simples.
-
-> [!info]- Ponte
-> - [[P2 - Matemática Financeira#- Juros Simples e Compostos;]]
-> - [[P2 - Matemática Financeira#- Taxas Efetivas, Nominais e Equivalentes;]]
-> - [[P2 - Matemática Financeira#- Convenção Linear e Exponencial;]]
 
 > [!question]- Cobrado em prova (FGV, 73 questões — Ficha 07: PDF 18 e PDF 19)
 > - **PDF 18 — Juros Simples (28):** Pref Rio de Janeiro/RJ 2023 (Uma empresa deparou-se com duas opções de produtos financeiros para aplicar…, gab. B, p. 12) · SEFAZ BA 2022 (Considere duas aplicações financeiras X e Z, cujo investimento inicial é de R…, gab. B, p. 14) · Prefeitura de São José dos… 2024 (Daniel comprou um tênis no valor R 400,00 e pagou em duas parcelas, sendo que…, gab. D, p. 22) · CM Fortaleza/CE 2024 (Certo capital C será aplicado à taxa fixa sob regime de juros simples. Se a…, gab. D, p. 24) · SEFAZ ES 2021 (J = C × i × t 5.400 = C × i × 10 ​ C × i = 540 M = C + J M = C + C × i × t…, gab. A, p. 25) · EPE 2022 (Um comerciante contraiu duas dívidas, uma no valor de R 10.000 com vencimento…, gab. C, p. 27) · FUNSAÚDE CE 2021 (Em 01/01/X0, uma pessoa realizou uma aplicação com taxa de R4% ao mês, a…, gab. E, p. 28) · Pref Niterói/RJ 2018 (Uma fatura de cartão de crédito foi paga com dois meses de atraso, e o valor…, gab. E, p. 29) · BANESTES 2018 (Um capital aplicado a juros simples produz o montante de R 7.200,00 em cinco…, gab. E, p. 31) · BANESTES 2018 (Caso certa dívida não seja paga na data do seu vencimento, sobre ela haverá a…, gab. A, p. 32) · COMPESA PE 2018 (José Paulo, estudante de Administração, é convidado para investir em um…, gab. E, p. 34) · Pref Salvador/BA 2017 (O valor dos juros simples, referente a um financiamento de R 1.000,00 por um…, gab. B, p. 35) · SSP AM 2015 (Jorge comprou uma televisão que custava R 4.000,00 à vista, pagando em duas…, gab. E, p. 35) · Pref Paulínia/SP 2016 (Em certa loja, uma torradeira pode ser comprada por R 250,00 à vista ou então…, gab. B, p. 37) · Prefeitura de Cuiabá (MT) 2014 (O número de meses necessários para que um investimento feito na poupança…, gab. D, p. 38) · COMPESA PE 2016 (Assinale a opção que indica o número de meses necessários para que um…, gab. B, p. 40) · Pref Niterói/RJ 2015 (Para pagamento de boleto com atraso em período inferior a um mês, certa…, gab. B, p. 41) · ALE-RO 2018 (Suponha que um investidor tenha o objetivo de quadruplicar o seu capital em…, gab. D, p. 42) · SEFAZ RJ 2011 (Um indivíduo deixa de pagar um título no valor de R 2.000,00, atrasando o…, gab. C, p. 43) · SEFAZ RJ 2011 (O número de anos para que um capital quadruplique de valor, a uma taxa de 5%…, gab. D, p. 44) · SEFAZ RJ 2011 (Dada uma taxa de juros de 1% ao dia e um período de 20 meses (sendo cada mês…, gab. E, p. 45) · SEFAZ RJ 2009 (O valor a ser pago por um empréstimo de R 4.500,00, a uma taxa de juros…, gab. A, p. 46) · SEFAZ RJ 2009 (Um montante inicial foi aplicado a uma taxa de juros simples de 5% ao mês…, gab. E, p. 47) · SEFAZ RJ 2008 (Um capital é aplicado durante 120 dias, a uma taxa de juros simples ordinário…, gab. E, p. 49) · AL TO 2024 (No regime de juros simples, as taxas de juros anuais proporcional e…, gab. B, p. 52) · Pref Vitória/ES 2024 (Juros simples de 18% ao ano equivalem a juros simples trimestrais de, gab. D, p. 56) · CAERN 2010 (Um investidor aplicou a quantia de R 15.000 no mercado financeiro e após 5…, gab. B, p. 57) · SEFAZ RJ 2008 (A taxa de juros simples de 0,05% ao dia equivale à taxa semestral de:, gab. D, p. 58).

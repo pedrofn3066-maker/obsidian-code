@@ -569,7 +569,7 @@ O **catálogo de dados** (ou **dicionário de dados**) é a estrutura do SGBD qu
 > **Trecho usado:** "a chave primária também exige que todos os seus atributos sejam obrigatoriamente preenchidos, ou seja, não admite valores NULL"
 > **Como cobrou:** troca de termo — a errada (D) "A chave primária admite valor nulo em uma de suas colunas, desde que outro atributo da tabela garanta a distinção inequívoca entre as tuplas armazenadas" contraria a nota; a certa é "(A) A chave estrangeira é o atributo, ou o conjunto de atributos, que referencia a chave primária de outra tabela, assegurando a integridade referencial entre elas" (a definição de chave estrangeira não está na nota).
 > **Como cobrou:** conceito — a certa é «(D) … estabelecer a Chave Primária para identificar cada registro de forma única, enquanto a Chave Estrangeira … garantir a Integridade Referencial»; (A) admite chave primária nula
-> **Lastro:** PDF p. 13 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q37]] · PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q31]]
+> **Lastro:** PDF p. 13 · Q37 · PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q31]]
 
 -- A Forma Normal Boyce-Codd **(FNBC)** é uma forma de normalização em bancos relacionais que busca eliminar problemas de atualização e garantir a integridade dos dados. É mais rigorosa do que a 3NF e se baseia nas dependências não triviais. Conforme a regra, uma tabela está na **FNBC** se, e somente se, para cada uma de suas dependências não triviais X → Y, X é uma superchave. **Segundo Silberschatz, Korth e Sudarshan:**
 
@@ -582,7 +582,7 @@ O **catálogo de dados** (ou **dicionário de dados**) é a estrutura do SGBD qu
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q35 (gab. B · preliminar)
 > **Trecho usado:** "A condição BCNF é mais forte que a condição 3NF. Em outras palavras, toda relação que está na BCNF também está na 3NF."
 > **Como cobrou:** conceito — ordem de aplicação das formas normais; a certa é "(B) 2, 4, 1, 3" (1FN, 2FN, 3FN, BCNF). O item (3) diz "Forma normal de Boyce-Codd, que trata das dependências funcionais cujo determinante não é chave candidata". A nota cobre só o BCNF; 1FN a 3FN não estão nela.
-> **Lastro:** PDF p. 13 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q35]]
+> **Lastro:** PDF p. 13 · Q35
 - Dessa forma, considerando o comando SQL para criação da tabela, podemos identificar os seguintes atributos:  
 >**A int not null UNIQUE,** 
    **B int not null UNIQUE,** 
@@ -1290,7 +1290,7 @@ O **Apache Spark** é um motor distribuído baseado na abstração de **RDDs** (
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)
 > **Trecho usado:** "Os 5 V's: Volume quantidade de dados gerados; Velocidade ritmo de geração e necessidade de processamento; Variedade estruturados, semiestruturados, não estruturados"
 > **Como cobrou:** conceito — V/F: "O Big Data costuma ser caracterizado por dimensões como volume, velocidade e variedade dos dados processados" é verdadeira (cita 3 dos 5 Vs); a certa é "(E) V, F, V, F". As alternativas (C) e (E) vêm idênticas no caderno.
-> **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q28]]
+> **Lastro:** PDF p. 11 · Q28
 
 > [!tip]- Lupa de prova: Big Data: os Vs citados
 > **O padrão:** a prova deu como verdadeira uma frase que cita só três dos cinco Vs (volume, velocidade e variedade), com "dimensões como" abrindo uma lista exemplificativa. (padrão de 1 prova, não confirmado)
@@ -1567,7 +1567,7 @@ O Google Cloud não tem seção no PDF; os serviços dele aparecem só na quest�
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)
 > **Trecho usado:** "Conjunto de ferramentas, processos e aplicações que … extrai e apresenta informações úteis para suporte à análise e à tomada de decisão"
 > **Como cobrou:** conceito — V/F: "O Business Intelligence (BI) reúne processos e ferramentas que convertem dados em informações para apoiar a tomada de decisão gerencial" é verdadeira; o item falso é "O termo Analytics designa a produção de relatórios sobre eventos passados, deixando de abranger as análises preditivas de comportamento futuro" (a tabela de Tipos de Análise, abaixo, traz os quatro níveis). A certa é "(E) V, F, V, F"; as alternativas (C) e (E) vêm idênticas no caderno.
-> **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q28]]
+> **Lastro:** PDF p. 11 · Q28
 
 > [!tip]- Lupa de prova: Analytics não é só relatório do passado
 > **O padrão:** a prova reduziu Analytics à análise descritiva e a banca esperava que o candidato reconhecesse a frase como falsa. (padrão de 1 prova, não confirmado)
@@ -2377,7 +2377,7 @@ A **paginação de sombra** é uma técnica utilizada em sistemas de banco de 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q39 (gab. C · preliminar)
 > **Trecho usado:** "Levantamento de requisitos … Modelagem conceitual … Projeto lógico … Projeto físico"
 > **Como cobrou:** conceito — ordenar as etapas do projeto: (3) "Levantamento e análise dos requisitos de dados", (4) modelo conceitual "por meio do Modelo Entidade-Relacionamento (MER)", (1) modelo lógico "com o mapeamento do esquema para tabelas, chaves e regras do modelo relacional", (2) modelo físico "com tipos de dados, índices e parâmetros de armazenamento"; a certa é "(C) 3, 4, 1, 2". Os distratores trocam a ordem (a (A) 3, 4, 2, 1 põe o físico antes do lógico).
-> **Lastro:** PDF p. 14 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q39]]
+> **Lastro:** PDF p. 14 · Q39
 
 
 
@@ -2492,7 +2492,7 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q29 (gab. E · preliminar)
 > **Trecho usado:** "Chave/Valor … Documentos … Colunas (Column Family) … Grafos"
 > **Como cobrou:** conceito — asserções: I "Os bancos de dados NoSQL são adequados a cenários com altíssimo volume de dados e necessidade de escalabilidade horizontal" PORQUE II "Esses bancos adotam modelos de dados flexíveis, como chave-valor, documento, coluna e grafo, que dispensam a adoção de um esquema relacional prévio e fixo"; a certa é "(E) As asserções I e II são verdadeiras, e a II é uma justificativa correta da I". A nota traz os quatro modelos; "esquema flexível" e "escalabilidade horizontal" do NoSQL não estão nela.
-> **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q29]]
+> **Lastro:** PDF p. 12 · Q29
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q1 (gab. B · preliminar)
 > **Trecho usado:** "Grafos|Nós + arestas + propriedades|Redes sociais, fraude, recomendações"

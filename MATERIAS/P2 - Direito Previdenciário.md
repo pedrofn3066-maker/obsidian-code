@@ -39,7 +39,7 @@ cssclasses:
   - As receitas dos **Estados, DF e Municípios** destinadas à seguridade social constam de seus **respectivos orçamentos** — <mark><mark style="background:rgba(255,0,0,0.25)">não integram o orçamento da União</mark></mark> (CF, art. 195, § 1º).
   - A proposta de orçamento da seguridade social é elaborada de forma **integrada** pelos órgãos responsáveis pela saúde, previdência social e assistência social, observadas as metas e prioridades da **LDO**, <mark>assegurada a cada área a gestão de seus recursos</mark> (CF, art. 195, § 2º).
   - Segundo a **Lei 8.212/1991, art. 8º** (literal no callout do Tripé, Planalto), as propostas orçamentárias anuais ou plurianuais da seguridade social são elaboradas por **comissão integrada por 3 representantes**, **1 de cada área**: saúde, previdência social e assistência social.
-- **Ponte:** [[P1 - Direito Constitucional#- Ordem Social (art. 193 a 232);]] · [[P1 - Direito Financeiro#- Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)]]
+- **Ponte:** [[P1 - Direito Constitucional#- Ordem Social (art. 193 a 232);]] · - Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)
 
 > [!quote]- Texto literal — CF/1988, arts. 194 e 195, §§ 1º e 2º (Planalto local, 2026-12-05)
 > Art. 194. A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.
@@ -1649,7 +1649,7 @@ cssclasses:
 | **Empresa (patronal — regra geral)** | Total das remunerações pagas, devidas ou creditadas aos segurados a seu serviço | <mark>NÃO — sem limite mínimo nem máximo!</mark> |
 | **Empregador doméstico (patronal)** | **Salário de contribuição** do empregado doméstico a seu serviço | <mark>SIM — respeita limite mínimo e teto do RGPS!</mark> |
 
-- **Ponte:** [[P2 - Direito Previdenciário#Salário de contribuição]] · [[P1 - Direito Financeiro#- Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)]]
+- **Ponte:** [[P2 - Direito Previdenciário#Salário de contribuição]] · - Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)
 
 > [!quote]- Texto literal — CF/1988, art. 167, XI (Planalto local, 2026-12-05)
 > Art. 167. São vedados:

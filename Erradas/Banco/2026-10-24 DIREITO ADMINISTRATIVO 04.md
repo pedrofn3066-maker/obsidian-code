@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: sem retreino
 volta_em: 
-erros_heading: 2
+erros_heading: 1
 ---
 # Precatório: quem se submete (associação pública)
 

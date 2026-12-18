@@ -41,14 +41,14 @@ Nunca rode `PY/s1-ontem.py` (abre o HTML). Tudo sai no chat:
 
 1. `sh PY/s1-ontem.sh`: lista as notas de ontem com a hora. "Ontem" é o dia anterior ao calendário; se não houve estudo (segunda-feira, folga), use o último dia com log em `Questoes/Aula/` e diga qual.
 2. **Erros de ontem** (prioridade máxima): linhas `errada` e `certa-motivo-errado` de `Questoes/Aula/<ontem>.md`, e `## Erros a revisar` dos cadernos `Questoes/Diario/<ontem>*.md` (TEC). Cada um volta com **ângulo novo** e redação nova (`python3 PY/aula-fila.py "<nota>" "<heading>"` sugere o ângulo e a redação exata do conceito); 🎯certeza vem primeiro.
-3. **O que ele mexeu**: notas de `MATERIAS/` e `Detalhes/SEFAZ RS/` da lista. O texto que entrou está em `sh PY/s1-ontem.sh -p > "$TMPDIR/s1.txt"` (saída grande: leia só o bloco das notas escolhidas, nunca despeje). Cada trecho acrescentado ou corrigido vira 1 item de **recuperação**, perguntado antes de ele reabrir a nota.
+3. **O que ele mexeu**: notas de `MATERIAS/` da lista. O texto que entrou está em `sh PY/s1-ontem.sh -p > "$TMPDIR/s1.txt"` (saída grande: leia só o bloco das notas escolhidas, nunca despeje). Cada trecho acrescentado ou corrigido vira 1 item de **recuperação**, perguntado antes de ele reabrir a nota.
 4. Monte a rodada S1 (3 a 6 itens, matérias misturadas) no padrão do Passo 4 da `/aula`: estilo FGV, A–E, curto, endereço, linha lida da nota e do dispositivo; sem fonte lida, sem item. Feche com o **molde de resposta (Tab)**. Corrija e registre (Passo 3 abaixo) antes de seguir.
 
 **Concluído** quando todo erro de ontem tem item na rodada (ou foi adiado com motivo dito em uma linha), toda nota mexida ontem tem pelo menos 1 item de recuperação e o molde de resposta está nas últimas linhas.
 
 ## Passo 2 — a fila crítica (alicerce primeiro)
 
-Só depois do S1. Rode `python3 PY/revisao-fila.py` (regrava `Painel/Fila de revisão por tópico.md`) e leia o painel: ele junta, por **heading** e por **conceito**, todas as matérias do RS. Seções: 🎯 ilusão de saber · 1 reler antes de refazer · 2 refazer questões · 3 esquecimento ou agenda vencida · 4 conceitos que voltam hoje (com o ângulo sugerido) · 5 dominados que vencem · 6 reincidentes do caderno sem treino. Para ver uma matéria só: `python3 PY/plano-dia.py --diag "<matéria>"` ou `python3 PY/aula-fila.py "<nota>" "<heading>"`.
+Só depois do S1. Rode `python3 PY/revisao-fila.py` (regrava `Painel/Fila de revisão por tópico.md`) e leia o painel: ele junta, por **heading** e por **conceito**, todas as matérias da RFB. Seções: 🎯 ilusão de saber · 1 reler antes de refazer · 2 refazer questões · 3 esquecimento ou agenda vencida · 4 conceitos que voltam hoje (com o ângulo sugerido) · 5 dominados que vencem · 6 reincidentes do caderno sem treino. Para ver uma matéria só: `python3 PY/plano-dia.py --diag "<matéria>"` ou `python3 PY/aula-fila.py "<nota>" "<heading>"`.
 
 `erro_tipo: desconhecimento` nos cadernos é o sinal mais próximo de "não compreendi": o painel já o coloca na seção 1.
 
@@ -78,5 +78,5 @@ Sobrou tempo: ofereça **outra rodada** da fila (recomendada; o que errou volta 
 
 - Só registra (como a `/aula`); nunca edita `MATERIAS/` além do grifo vermelho, nem `Agenda.md`.
 - Sem conteúdo novo e sem item sem lastro. Nunca invente artigo, número, prazo ou exceção.
-- RS apenas (Santos e Bahia só no histórico do git). Em dúvida, pergunte.
+- Só RFB (o resto está no histórico do git, tag `arquivo-pre-rfb`). Em dúvida, pergunte.
 - Português do Brasil, direto. Nunca commita nem apaga arquivo.

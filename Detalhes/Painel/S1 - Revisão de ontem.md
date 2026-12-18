@@ -84,7 +84,6 @@ O script `.sh` já resolve quatro coisas que o comando cru erra: mostra acentos 
 1. **Leia só a coluna "Nota"** dos blocos 1 e 2. Não abra nada ainda.
 2. Para cada nota, escreva ou fale: *o que eu acrescentei ali ontem?* Falhar em lembrar já é o dado — é o item que precisa voltar.
 3. Só então abra e confira.
-4. **O passo que quase todo mundo pula:** abra o `Checklist por importância (VINTEUM)` da matéria só pra **conferir o peso** — veja se o que você acrescentou cai num tópico de **peso alto**. Escrever muito num tópico de 4% enquanto um de 21% está com `dom:: 3` é o erro mais caro e mais invisível do sistema — o volume de anotação dá sensação de produtividade sem mover pontuação. **Não edite o `dom` daqui**: esse é o do checklist, calculado uma vez a partir do seu histórico real no TEC — é fato retroativo, não recall de hoje (ver [[Cobertura VINTEUM]]).
 5. No corpo da nota, sob o heading que você mexeu, atualize o `[dom:: N]` da linha `- [ ] status [dom:: N] [peso:: N]` se a recuperação mostrou que mudou — esse é o tracker manual, o que é seu de fato. Se a caixa ainda estava desmarcada, marque: ela só indica "esse tópico já foi aberto pra estudo alguma vez", não domínio — marcar aqui não exige ter lembrado tudo.
 
 Não atualize `revisado` da nota por causa do S1 — aquele campo alimenta a [[Agenda de releitura]] e mede esquecimento de resumo inteiro, não de um trecho novo.

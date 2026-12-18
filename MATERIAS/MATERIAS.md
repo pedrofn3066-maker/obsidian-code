@@ -10,7 +10,7 @@ Um botão por nota de matéria. Clique para abrir; Cmd+clique abre em outra aba.
 // Índice da pasta MATERIAS: botões em 3 colunas, agrupados por bloco.
 const porNome = (a, b) => a.file.name.localeCompare(b.file.name, "pt");
 const todas = dv.pages('"MATERIAS"').where((p) => p.file.name !== "MATERIAS").array();
-// A LTE do RS foi arquivada em Detalhes/SEFAZ RS/ em 05/12/2026 e não aparece mais aqui.
+// Só RFB: o que não é do edital saiu em 18/12/2026 (tag arquivo-pre-rfb).
 
 const grupos = [
   ["Bloco 1 (P1)", "P1 - ", todas.filter((p) => p.file.name.startsWith("P1 - "))],

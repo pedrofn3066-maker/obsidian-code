@@ -1,6 +1,6 @@
 # Erros · Legislação Aduaneira
 
-Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-912392155
 T | 08/12 09:58 · é zona secundária e abrange o Município inteiro |
@@ -184,16 +184,6 @@ O | (B) 1 ano, contado de 10 de março, prorrogável até o limite de 5 anos. |
 O | (C) 90 dias, contados de 10 de março, vedada a prorrogação. |
 O | (E) 90 dias, contados de 10 de março, prorrogável sucessivas vezes. |
 I | Você marcou A; gabarito D. O prazo do REPEX é de 90 dias, prorrogável uma única vez por igual período, e começa na data do desembaraço aduaneiro de admissão (RA, art. 466): 10 de março. **(A)** acertou a duração e a prorrogação, mas contou do registro da declaração. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4755`. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
-
-^learnkit-815890950
-T | 17/12 07:46 · registro da declaração, não o desembaraço |
-MCQ | (FGV, RFB, Analista-Tributário 2023, reescrita) Como é difícil fixar o instante em que a mercadoria cruza a fronteira, considera-se ocorrido o fato gerador do II, no despacho para consumo, na data |
-A | (B) do registro da declaração de importação. |
-O | (A) do pedido de licenciamento no Siscomex. |
-O | (C) do desembaraço aduaneiro. |
-O | (D) da entrega da mercadoria ao importador. |
-O | (E) da concessão da licença de importação. |
-I | Você marcou C; gabarito B. Causa: não sabia. O fato gerador do II é a entrada da mercadoria no território aduaneiro. Para o cálculo, no despacho para consumo, a lei fixa um momento certo: a data do registro da declaração de importação. Ela define a alíquota e o câmbio. **(C)** troca o começo pelo fim do despacho: o desembaraço libera a mercadoria, e nessa altura o II já foi calculado e pago. O desembaraço é o fato gerador do IPI na importação. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:862` e `:885` · caderno 956421027, Q1. [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] |
 
 ^learnkit-856367985
 T | 17/12 07:46 · em concessão, só após a licitação e o cumprimento do contrato |

@@ -1325,7 +1325,7 @@
 > > **(A)** Pelo custo, o rendimento surge <mark style="background:#fff88f">quando a distribuição é recebida</mark> (ou declarada). Reconhecer o lucro da investida é próprio da equivalência patrimonial.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - CASP#- Investimento]] — exato (callout `Prova anterior`)
+> > - Investimento — exato (callout `Prova anterior`)
 > > **Fonte:** cofre · MCASP pelo PDF 6 de Contabilidade Pública, p. 54–55 (13/12/2026)
 
 ### Q66
@@ -1345,7 +1345,7 @@
 > > **(E)** A variação cambial não é fluxo de caixa: aparece <mark style="background:#fff88f">separadamente dos fluxos das três atividades</mark>, para conciliar o saldo inicial com o final.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - CASP#- DFC]] — exato (callout `Prova anterior`)
+> > - DFC — exato (callout `Prova anterior`)
 > > **Fonte:** cofre · NBC TSP 12, item 39 (literal) (13/12/2026)
 
 ### Q67
@@ -1393,7 +1393,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;]] — vizinho
-> > [[P2 - CASP#- DFC]] — vizinho
+> > - DFC — vizinho
 > > **Fonte:** resolução própria (CPC 09; cálculo conferido em Python); a DVA não tem heading próprio
 
 ### Q69

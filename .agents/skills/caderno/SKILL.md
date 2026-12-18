@@ -21,7 +21,7 @@ Reaproveita, sem repetir aqui: **níveis, estilo da banca-alvo (FGV), regra do e
 ## Passo 0 — escolher o bloco
 
 1. O Pedro deu matéria e bloco (`/caderno DTRIB Bloco A`)? Use. Deu só a matéria: `python3 PY/bloco-banco.py "<nota>" --blocos` lista os blocos com os tópicos; pergunte qual, com opção clicável.
-2. Não deu nada: `python3 PY/caderno-mapa.py` lista a Meta Guruja pendente (`#7 Direito Tributário — Bloco A (…)`). Recomende a primeira atividade pendente que nomeia um bloco.
+2. Não deu nada: use o bloco do slot atual no `python3 PY/plano-dia.py --texto`, ou pergunte qual bloco.
 3. Deu o nome de **um caderno do TEC** (`/caderno C04 DTRIB`, ou um VINTEUM `Completo`): é o ramo *Caderno avulso*, no fim.
 
 **Concluído** quando a nota e o heading do bloco estão escolhidos e o `bloco-banco.py` os acha.
@@ -44,7 +44,7 @@ Rode `python3 PY/bloco-banco.py "<nota>" "<bloco>"` uma vez na sessão (`--pende
 **Fontes**, preenchendo a cota de cada tópico nesta ordem. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklists); índice: `python3 PY/banco-questoes.py --bateria <N> --materias "<matéria>"`. **Provas fiscais (FGV, depois FCC reescrita) antes do TEC**; IBAM e outras bancas só como conteúdo reescrito em estilo FCC (item gerado sem questão pronta: rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>`, siga a seção 10 de `_shared/busca-questoes.md` e cite na ficha o que veio de caderno, prova, nota e externa):
 1. **Fila de revisão:** conceito que volta hoje ou ilusão de saber, com ângulo novo e a redação exata do conceito. Erro do caderno de erros volta no **mesmo ponto com outro ângulo**, sem repetir o enunciado.
 2. **TEC:** questão não coberta do tópico, nesta ordem: errou, sem resposta, acertou. Vira **questão leve** (layout abaixo).
-3. **Provas antigas:** questão não coberta marcada no tópico, lida no endereço `### Q<n>`, também em questão leve. Prova FCC e prova IBAM entram como conteúdo, reescritas em estilo FGV.
+3. **Provas antigas:** questão não coberta marcada no tópico, lida no endereço `### Q<n>`, também em questão leve. Prova FCC entra como conteúdo, reescritas em estilo FGV.
 4. **Nota:** sub-heading sem nenhuma questão de banco recebe uma questão lida da nota (iniciante se nunca treinado). É a única fonte sem banco, e serve para o rodízio não pular sub-heading.
 
 Questão de banco já coberta só volta como fila (fonte 1). Nunca invente questão sem linha lida para fechar número: o tópico sem material fica abaixo da cota, e a falta é dita na tabela.
@@ -110,7 +110,7 @@ Quando a cobertura fecha ou o Pedro para: rode `python3 PY/bloco-banco.py "<nota
 - as `sem lastro no cofre`, para o `/triar-inbox`, e os assuntos do TEC que ficaram sem heading;
 - a lista *→ /aula* e **uma ação**: outra bateria, `/aula` no ponto mais fraco, ou o próximo bloco.
 
-Cobertura completa de um bloco da Meta Guruja: proponha acrescentar o número da atividade em `feitas:` de `Detalhes/SEFAZ RS/Meta Guruja.md` e só grave depois do "sim".
+Cobertura completa de um bloco: diga no relatório final, sem gravar nada além do registro.
 
 ## Ramo: Caderno avulso (um caderno do TEC sozinho)
 

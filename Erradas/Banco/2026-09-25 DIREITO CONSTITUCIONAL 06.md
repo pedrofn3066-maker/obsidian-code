@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 2
+erros_heading: 1
 ---
 # Emenda parlamentar a projeto de iniciativa exclusiva do Executivo (orçamento)
 

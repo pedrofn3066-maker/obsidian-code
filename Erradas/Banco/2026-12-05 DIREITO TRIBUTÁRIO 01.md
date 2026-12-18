@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "R3"
 situacao: acertou depois
 volta_em: 2026-12-19
-erros_heading: 2
+erros_heading: 1
 ---
 # FPE é transferência livre e recebe 21,5% do IR e IPI; condicionada corrige spillover
 

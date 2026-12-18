@@ -556,7 +556,7 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q15 (gab. C · preliminar)
 > **Trecho usado:** "Coeficiente de Variação (CV) = (desvio padrão / média) × 100%"
 > **Como cobrou:** cálculo — equipe A: média R$ 50.000,00 e desvio-padrão R$ 7.500,00; equipe B: média R$ 60.000,00 e desvio-padrão R$ 9.000,00. CV de A = 15% e de B = 15%: a certa é "(C) I, II e III, apenas" (mesma dispersão relativa).
-> **Lastro:** PDF p. 8 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]]
+> **Lastro:** PDF p. 8 · Q15
 
 > [!tip]- Lupa: o mesmo conjunto de dados, respostas diferentes conforme população ou amostra
 > **A ideia em uma frase:** trocar "população" por "amostra" no enunciado muda só o denominador (N vs n−1) — o resto da conta é igual.
@@ -783,7 +783,7 @@ A regressão linear simples estima **como Y varia em função de X**, <mark clas
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q19 (gab. A · preliminar)
 > **Trecho usado:** "A regressão linear simples estima como Y varia em função de X, ajustando uma reta: Yᵢ = α + β·Xᵢ + εᵢ"
 > **Como cobrou:** cálculo — os pares (2, 40), (4, 52), (6, 64), (8, 76) e (10, 88) seguem y = 6x + 28: a certa é "(A) V, V, F, V" (tendência linear crescente; +12 mil a cada 2 ações; correlação positiva, não negativa).
-> **Lastro:** PDF p. 10 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q19]]
+> **Lastro:** PDF p. 10 · Q19
 
 **Método dos mínimos quadrados** — a reta "que melhor ajusta" é a que **minimiza a soma dos quadrados dos resíduos** (as distâncias verticais entre os pontos observados e a reta). Fórmulas dos coeficientes:
 - β (angular) = Cov(X,Y) / Var(X) — covariância de X e Y dividida pela variância de X (repare a semelhança com o r de Pearson: aqui a razão não é normalizada pelos dois desvios padrão, só pelo de X).

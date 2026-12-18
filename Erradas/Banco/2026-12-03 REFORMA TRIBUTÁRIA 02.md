@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "R3"
 situacao: acertou depois
 volta_em: 2026-12-06
-erros_heading: 2
+erros_heading: 1
 ---
 # herança de móveis: Estado do domicílio do de cujus, não do herdeiro
 

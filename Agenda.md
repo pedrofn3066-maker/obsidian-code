@@ -92,16 +92,6 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 > [!info]- Desempenho (17/12, /slot S5 e /aula)
 > **/slot S5:** 10 de 18 (Adm. Pública 8 de 13, Adm. Geral 2 de 5). **/aula:** 15 de 17: reformas 3/3 e 3/3, Administrador 2/3 e 7/8 (relâmpago). Padrão do erro: **inversão** (1967 × 1988, norma no topo dos objetivos, governo como solução) e **palavra lida no sentido comum** ("estratégico", "ligação"). Funcionou: separar "quem manda" de "quem executa" e perguntar o que ele leva da conversa. Sem ilusões de saber; as 6 respostas com `?` do slot estavam erradas.
 
-## Direito Financeiro (LRF, Bloco VII)
-
-**Caderno:** [[ERRO DIREITO FINANCEIRO]] (bloco `12/10`, 6 entradas)
-
-> [!todo] Próxima sessão
-> Repetir o que errei **em mais de um lote**: Anexo de Metas Fiscais (+2 exercícios, +3 só para a União) e refinanciamento da dívida na LOA ("separadamente"). Depois, a janela da RCL (mês de referência mais 11 anteriores) e o regime de competência na despesa com pessoal.
-
-> [!info]- Desempenho
-> Reincidência no mesmo dia: 2 pontos errados em lotes diferentes, mesmo com outra redação. Os outros erros foram detalhe trocado (competência × caixa, janela da RCL) e escolha de alternativa (art. 21, III × IV).
-
 ## Direito Administrativo (Lei 14.133, licitações e contratação direta)
 
 > [!note]- O que já treinei
@@ -198,7 +188,7 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 
 ## Estatística
 
-**Headings:** [[P1 - Estatística#Probabilidade]], [[P1 - Estatística#Bloco A: Estatística Descritiva]], [[P1 - Estatística#Distribuições Contínuas]], [[P1 - Estatística#Medidas de Dispersão]], [[P1 - Estatística#Testes de Hipóteses]], [[P1 - Estatística#Distribuições Discretas]] e [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] · **Caderno:** [[ERRO ESTATÍSTICA]] (blocos `19/11`, 7 entradas, `12/11`, 7, e `13/10`, 3) · **Aula:** [[Claude - P1 - Estatística#19/11]]
+**Headings:** [[P1 - Estatística#Probabilidade]], [[P1 - Estatística#Bloco A: Estatística Descritiva]], [[P1 - Estatística#Distribuições Contínuas]], [[P1 - Estatística#Medidas de Dispersão]], [[P1 - Estatística#Testes de Hipóteses]], [[P1 - Estatística#Distribuições Discretas]] e - Juros Simples e Compostos; · **Caderno:** [[ERRO ESTATÍSTICA]] (blocos `19/11`, 7 entradas, `12/11`, 7, e `13/10`, 3) · **Aula:** [[Claude - P1 - Estatística#19/11]]
 
 > [!todo] Próxima sessão
 > /aula em **Probabilidade da União e do Evento Complementar**, no iniciante e em pares de frases: "nenhum" de independentes = produto dos complementares (reincidência de 13/10 e 19/11) × "não ocorrem ambos" = 1 − P(A∩B) × "nem A nem B" = 1 − P(A∪B). Depois, **análise combinatória** (favoráveis e possíveis contados do mesmo jeito; errou de novo em 19/11), **independentes × excludentes** e **axiomas** (P(A) = 0 não implica vazio). Ainda pendente de 12/11: reconhecimento da distribuição pelo enunciado, Z × t e teste para proporção. Sem treino: Probabilidade Total e Intersecção nesta rodada, cálculo por áreas (sem texto), Bernoulli, variância da hipergeométrica e, em Matemática Financeira, tudo além de Juros Simples.
@@ -236,39 +226,6 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 > [!info]- Desempenho (24/10, /aula)
 > **12 de 16** (75%) em 5 lotes, estilo FCC. Padrão dos 4 erros: acertar a ideia geral e errar o **detalhe fino** (grau 3º no lugar do 2º, efeito do divórcio na SV 18, ressalva da reeleição, metade da tese do Tema 624). Os pontos de inelegibilidade melhoraram ao longo do dia (lote 3 fechou 4 de 4). A SV 56 ficou **dominada** (volta em 31/10). Hábito que funcionou: ler a lista inteira da tese antes de marcar.
 
-## Contabilidade de Custos (Definições e Custeio por Absorção)
-
-> [!note]- O que já treinei
-> [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] (24/10 e 21/11, partes 1 a 3), [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] (24/10 e 21/11, com capacidade normal), [[P2 - Contabilidade Avançada e de Custos#Margem de Contribuição]], [[P2 - Contabilidade Avançada e de Custos#Custo Padrão]] e [[P2 - Contabilidade Avançada e de Custos#Custeio Baseado em Atividades (ABC)]] (21/11, /slot S2), [[P2 - Contabilidade Avançada e de Custos#Ponto de Equilíbrio]] (28/11, /aula, depois do /absorver-pdf), [[P2 - Contabilidade Avançada e de Custos#Departamentalização]], [[P2 - Contabilidade Avançada e de Custos#Custeio Direto/Variável — comparação com Absorção, RKW e ABC]], [[P2 - Contabilidade Avançada e de Custos#Equivalente de Produção. Custo por Ordem e por Processo.]] e [[P2 - Contabilidade Avançada e de Custos#3. Classificação dos Custos]] (28/11, /slot S2) · **Caderno:** [[ERRO CONTABILIDADE AVANÇADA#28/11]] (3 entradas de 28/11), [[ERRO CONTABILIDADE AVANÇADA#21/11]] (3 entradas de 21/11) e [[ERRO CONTABILIDADE AVANÇADA#24/10]]
-
-> [!todo] Próxima sessão
-> Aquecer pelos 3 erros de 28/11: **custo primário × secundário** (primário nasce no setor; secundário vem transferido, não é direto × indireto), **custo do hh** (custo total do departamento ÷ hh do **próprio** departamento, não da fábrica) e a **ordem da absorção** (separar custos e despesas → diretos → indiretos). Depois, **Ponto de Equilíbrio direto no avançado**: casos que cruzam MCu com despesa variável sobre o preço e custo de oportunidade, a ordem PEE ≥ PEC ≥ PEF num caso numérico e o GAO perto do PE. Ainda sem treino: **lucro desejado e margem de segurança** (só no caderno C03, não estão na nota), **Alavancagem Operacional (GAO)**, **Subprodutos, Sucatas e Coprodutos** e **CPP, CPA e CPV**; gasto × desembolso (reincidente de 24/10) segue pendente.
-
-> [!info]- Desempenho (28/11, /slot S2 e /aula)
-> **/slot S2: 17 de 20** em 1 bateria (questões 1–10: 8 de 10, com o item 3 corrigido; questões 11–20: 9 de 10): Custeio Variável 5 de 5, Departamentalização 3 de 5, Classificação 3 de 3, Absorção 2 de 3, Equivalente 2 de 2, Margem 2 de 2. Erros: **primário × secundário** trocado por direto × indireto, **custo do hh** dividido pelo total de hh da fábrica e **etapas da absorção** invertidas (chute). Nenhuma ilusão de saber (a certeza errada no item 3 foi digitação, corrigida no log); 2 chutes certos. **/aula Ponto de Equilíbrio: 6 de 6** (lote 1 iniciante, lote 2 intermediário), pré-teste certo. Funcionou: tirar imposto e comissão da MCu e mexer só no numerador do PEE e do PEF.
-
-## CASP (Provisões, passivos e ativos contingentes: NBC TSP 03 R1)
-
-> [!note]- O que já treinei
-> [[P2 - CASP#Passivo contingente × Ativo contingente]], [[P2 - CASP#Mensuração da provisão (itens 44 a 60)]], [[P2 - CASP#Reembolso, mudança e uso]], [[P2 - CASP#Reconhecimento da provisão (itens 22 a 34)]] e [[P2 - CASP#Perda futura e contrato oneroso]] (24/10) · **Caderno:** [[ERRO CASP#24/10]] (1 entrada)
-
-> [!todo] Próxima sessão
-> Abrir pela fila de **25/10**: contrato oneroso e alcance (contrato a executar só entra se for oneroso; impairment dos ativos antes da provisão; custo inevitável é o **menor** entre cumprir e a penalidade), com outra redação e atenção ao "a menos que". Em **26/10** voltam os 8 conceitos acertados, em ângulos novos (só a provisão é reconhecida, ativo contingente provável só divulga, obrigação solidária, melhor estimativa, valor esperado, reembolso, valor esperado com números, caso sem estimativa confiável). Ainda sem treino: obrigação presente duvidosa e evento passado (itens 23 a 30), valor presente e eventos futuros (53 a 60), perda operacional futura, reestruturação, divulgação e a árvore de decisão. Não passe a outro heading do CASP antes de confirmar os reincidentes de 25/09 em outro ângulo.
-
-> [!info]- Desempenho (24/10, /aula)
-> **8 de 9** (89%) em 3 lotes, estilo FCC. Os três reincidentes do caderno de 25/09 (só a provisão é reconhecida, ativo contingente provável só divulga, melhor estimativa) saíram certos, mas ainda não dominados (1 acerto cada). O único erro foi de **alcance**: cortar a ressalva "a menos que sejam onerosos" e achar que o contrato a executar entra na norma; é o mesmo padrão dos "exceto" e "salvo". Funcionou: seguir a ordem das três perguntas da árvore (obrigação presente, saída provável, estimativa confiável). A R1 só vale a partir de 1º/1/2027: confira a tabela de vigência do CASP antes de usar o texto de 2016.
-
-## Direito Empresarial
-
-> [!note]- O que já treinei
-> [[P1 - Direito Empresarial#Sociedade em conta de participação]], [[P1 - Direito Empresarial#Sociedade em comum]], [[P1 - Direito Empresarial#Sociedade: disposições gerais e personalidade jurídica]], [[P1 - Direito Empresarial#Prepostos e gerente]] e [[P1 - Direito Empresarial#Escrituração: obrigatoriedade, livros e fichas]] (28/10); [[P1 - Direito Empresarial#Disposições comuns: o que suspende e o que não se exige]], [[P1 - Direito Empresarial#Âmbito e competência]] e [[P1 - Direito Empresarial#Recuperação judicial: quem pede, o que se sujeita e meios]] (17/11, /aula depois do /slot S4) · **Caderno:** [[ERRO DIREITO EMPRESARIAL]] (blocos `27/10`, `28/10`, `10/11` e `17/11`) · **Aula:** [[Claude - P1 - Direito Empresarial]]
-
-> [!todo] Próxima sessão
-> Abrir por **[[P1 - Direito Empresarial#Ineficácia e ação revocatória]]** (errou na P2 de 17/11: exigiu fraude no art. 129, que é objetivo; a revocatória do art. 130 é que pede conluio e prejuízo), nível iniciante. Depois, a fila de **18/11 e 19/11** no art. 6º (quantia ilíquida prossegue; o "inclusive" do sócio solidário, errado 3x antes de acertar no par gêmeo) e em Âmbito (estatais fora; principal estabelecimento). Erros do slot de 17/11 ainda sem /aula: **ordem de pagamento** (extraconcursais antes do art. 83), **juízo universal** (ressalvas trabalhista, fiscal e falido autor), **desistência da RJ** (só com AGC), **restituição** (15 dias, se não alienada), **inabilitação do falido**, **recuperação extrajudicial**. Ainda sem item na Lei 11.101: Credores (AGC), Arrecadação, Crimes falimentares; fora dela, registro e nome empresarial, limitada e S.A.
-
-> [!info]- Desempenho (17/11, /slot S4 + /aula)
-> **/slot S4:** P1 12/18 e P2 6/15 (18/33). Sociedades 10/11; Lei 11.101 8/21, quase tudo desconhecimento (primeiro contato) e 7 de 10 chutes errados na P2. **/aula:** **9 de 10** em 3 lotes: 2/3 (art. 6º), 4/4 (art. 6º e Âmbito) e 3/3 intermediário (juízo competente, requisitos da RJ 2/5 anos, créditos e meios). Padrão do dia: trocar **quem decide** (AJ × AGC, juiz × Fazenda) e o **verbo ou a exceção** do art. 6º (interrompe × suspende; salvo × inclusive). Funcionou: o par gêmeo Certo/Errado fixou o sócio solidário; sócio de serviço e parcelamento fiscal voltaram certos. Sem ilusões de saber.
-
 ## Macroeconomia
 
 > [!note]- O que já treinei
@@ -279,28 +236,6 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 
 > [!info]- Desempenho (17/12, /aula Balanço de Pagamentos)
 > **16 de 26** em 6 lotes: L1 1/3, L2 1/3, L3 1/3, L4 5/8 (relâmpago), L5 6/6 (relâmpago), L6 2/3 (intermediário). Antes, no /slot S4, 1 de 4 em Macro. Padrão do erro: **compra de ativo tratada como renda** (ação, patente, mina), conta capital × financeira trocadas, e sinal das reservas invertido (2 vezes, depois certo). Funcionou: a pergunta "alguém é remunerado por trabalho ou capital?" e o treino relâmpago de classificação. Sem ilusões de saber; 21 das 26 respostas vieram sem marca de confiança.
-
-## Direito Financeiro (Atividade financeira e peças do orçamento: PPA, LDO, LOA)
-
-> [!note]- O que já treinei
-> [[P1 - Direito Financeiro#A Atividade Financeira do Estado]], [[P1 - Direito Financeiro#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)]] e [[P1 - Direito Financeiro#PPA - Plano Plurianual (CF/1988 e Lei nº 4.320/1964)]] (01/11) · **Caderno:** [[ERRO DIREITO FINANCEIRO#01/11]] (3 entradas)
-
-> [!todo] Próxima sessão
-> Abrir pela fila de **02/11**: Ciência das Finanças × Direito Financeiro, com um lote só de **"assinale a incorreta"** (testar cada alternativa como verdadeira ou falsa e ler até a E antes de marcar). Em **03/11** voltam o demonstrativo regionalizado (acompanha o projeto da LOA, não o PPA nem a LDO) e o PPA regionalizado, em ângulos novos. Ainda não treinado: Operação Especial × Projeto × Atividade e os princípios orçamentários (discriminação, orçamento bruto).
-
-> [!info]- Desempenho (01/11, /revisao e /aula)
-> **4 de 7** (57%) em 2 lotes, estilo FCC (rodada 2 da `/revisao`: 2 de 4; lote da `/aula`: 2 de 3). Padrões: associação automática ("regionalizado" = plano), termo trocado entre peças vizinhas (LDO no lugar do projeto da LOA) e leitura incompleta em item de "incorreta" (marquei uma alternativa verdadeira). Ciência × Direito: 3 erros em 26/10 e 01/11, ainda não dominado.
-
-## CASP (Variação patrimonial e estoque: enfoque orçamentário × patrimonial)
-
-> [!note]- O que já treinei
-> [[P2 - CASP#- Variação patrimonial]] e [[P2 - CASP#Exemplo — enfoque orçamentário × patrimonial]] (01/11) · **Caderno:** [[ERRO CASP#01/11]] (2 entradas)
-
-> [!todo] Próxima sessão
-> Abrir pela fila de **03/11**: o 13º como VPD quantitativa, material (Estoques) × serviço pago adiantado (VPD paga antecipadamente) e a VPD só no consumo, em ângulos novos. Antes de marcar, a pergunta-teste: **o patrimônio líquido mudou?** (o caixa não decide). Ainda não treinado: reversão de provisão e lançamento de tributos (VPA), baixa de estoque por distribuição gratuita e o empenho como fato só orçamentário.
-
-> [!info]- Desempenho (01/11, /revisao e /aula)
-> **3 de 5** (60%) em 2 lotes, estilo FCC (rodada 2 da `/revisao`: 0 de 2; lote da `/aula`: 3 de 3). Os dois erros foram o mesmo critério trocado ("sem caixa = permutativo"); depois da explicação o lote saiu 3 de 3, mas nenhum conceito está dominado ainda (1 acerto cada).
 
 ## Direito Constitucional (Organização do Estado e Administração Pública)
 
@@ -318,17 +253,6 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 > [!info]- Desempenho (01/11, /absorver-caderno)
 > **28 de 34** (82%) em 7 lotes, estilo FCC. Os 6 erros foram de **detalhe trocado** (dois anos × três, mínimo × exato, metade certa colada a metade trocada) ou de **endereço de artigo** (art. 30, II e art. 24, § 3º); 3 deles com certeza (ilusão de saber). Todos os chutes acertaram (5 de 5), mas são acertos frágeis. Grifos vermelhos na nota (linhas 1250 a 1683).
 
-## Direito Penal (Prescrição da pretensão punitiva: arts. 109 a 119 do CP)
-
-> [!note]- O que já treinei
-> [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (04/11) · **Caderno:** [[ERRO DIREITO PENAL]] (bloco `04/11`) · **Aula:** [[Claude - P1 - Direito Penal]]
-
-> [!todo] Próxima sessão
-> **Recomendado pela /revisao de 23/11:** `/aula` neste heading, que segue como ilusão de saber na fila (+1/3 do reincidente). A revisão não conseguiu montar item porque a regra (art. 110, *caput*) não está escrita na nota: a aula precisa primeiro do texto oficial. Abrir pela fila de **05/11**: trânsito para a acusação, pena aplicada com termo inicial **nunca anterior à denúncia ou queixa** (o último resultado foi erro). Em **06/11**, o **+1/3 do reincidente incide sobre o prazo da tabela**, não sobre a pena, e a fuga do condenado ou revogação do livramento (prescrição pelo tempo que resta da pena). Em **08/11**, pena máxima antes do trânsito, pena aplicada nos degraus e a fronteira do "até 12". Depois, ainda sem treino: causas suspensivas e interruptivas, redução etária pela metade e prescrição executória. Pendência na nota: o art. 110, *caput* e os arts. 111 a 114, 116, 118 e 119 não estão em `P1 - Penal`.
-
-> [!info]- Desempenho (04/11, /aula e /revisao)
-> **11 de 19** (58%): prescrição na `/aula` 10 de 17 em 4 lotes (3/5, 1/4, 2/4 e 4/4), mais 1 de 2 na `/revisao`. Padrão do erro: tratar a **pena como se fosse o prazo** (a pena só escolhe a faixa da tabela), **fase trocada** (pena aplicada antes do trânsito), **fronteira do "até"** (12 exatos prescrevem em 16) e o **+1/3 somado à pena**; 4 dos 8 erros foram com certeza (ilusão de saber). Funcionou: o drill de faixa → prazo, que deixou o lote 4 em 4 de 4, com as duas mecânicas que falharam voltando certas. Nenhum conceito está dominado ainda (precisa de duas certas em lotes diferentes). Grifos vermelhos na nota (linhas 1293 a 1341).
-
 ## Direito Constitucional (Bloco D: Controle de Constitucionalidade)
 
 > [!note]- O que já treinei
@@ -344,17 +268,6 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 
 > [!info]- Desempenho (07/12, /slot S4)
 > **24 de 30** (P1 11/15, P2 13/15), com 10 questões reais (FGV SEFAZ-AM, FCC e IBAM). Erros: objeto da ADC (2), Súm. 430 (4º erro, agora "suspende"), Súm. 266 com a 629 por trás, sequestro de precatório e legitimidade do PGJ. Os três erros da P1 voltaram em outro ângulo na P2 e saíram certos. Nenhuma ilusão de saber; 22 dos 30 itens ficaram sem marca de confiança.
-
-## CASP (Balanço Orçamentário)
-
-> [!note]- O que já treinei
-> [[P2 - CASP#- Balanço Orçamentário]] (08/11 e 09/11, /revisao) · **Caderno:** [[ERRO CASP]] (blocos `08/11` e `09/11`) · **Aula:** [[Claude - P2 - CASP]]
-
-> [!todo] Próxima sessão
-> **17/11 (S1):** restos a pagar não processados errou de novo (descontou os **liquidados**; o saldo é inscritos − pagos − cancelados). Reincidente: abrir por ele, num caso numérico. Depois, confirmar com outro ângulo que a despesa **executada é a empenhada** (nem a liquidada nem a paga) e as exclusões das colunas: Liquidadas sem a liquidação de restos a pagar não processados; Pagas sem o pagamento de restos a pagar. Os dois últimos acertos foram um chute e uma certeza.
-
-> [!info]- Desempenho (09/11, /revisao)
-> **4 de 6** (67%). Os 2 erros foram o mesmo, com roupas diferentes: "executada" lida como **paga** (S1-2) e como **liquidada** (F2, combinado com DMPL). Funcionou: caso numérico (800 empenhado = executado, com chute), a coluna Liquidadas com RP não processados (chute) e a incorreta "executada é a paga" (certeza).
 
 ## Direito Tributário (Jurisprudência: multa isolada e Súmulas 436 e 653)
 
@@ -393,7 +306,7 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 ## Ilusões de saber (revisão transversal)
 
 > [!note]- O que já treinei
-> [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]], [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]], [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]], [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]], [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]], [[P1 - Macro Economia#- Balanço de Pagamentos;]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]], [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]], [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]] e [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] (13/11, lotes 2 a 6) · **Cadernos:** [[ERRO DIREITO CONSTITUCIONAL]], [[ERRO P2 - Legislação Tributária Estadual (RS)]] e [[ERRO REFORMA TRIBUTÁRIA]] (blocos `13/11`) · **Lista:** `python3 PY/aula-fila.py --calibracao`
+> [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]], [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]], [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]], [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]], [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]], [[P1 - Macro Economia#- Balanço de Pagamentos;]], - Lei 8.821/89 e Decreto 33.156/89, - Lei Complementar nº 87/96, - Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades, - Lei 6.537/73: processo contencioso, recursos e definitividade e [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] (13/11, lotes 2 a 6) · **Cadernos:** [[ERRO DIREITO CONSTITUCIONAL]], ERRO P2 - Legislação Tributária Estadual (RS) e [[ERRO REFORMA TRIBUTÁRIA]] (blocos `13/11`) · **Lista:** `python3 PY/aula-fila.py --calibracao`
 
 > [!todo] Próxima sessão
 > **03/12 (/revisao):** três ilusões de saber da fila saíram certas, sem marca de certeza: prescrição do reincidente (+1/3 sobre o prazo da tabela), BP (exportação a crédito, aumento de reservas a débito) e prazos do ressarcimento (30/15/180). Ainda não estão dominados: confirmar cada um em outro ângulo e outro dia (`python3 PY/aula-fila.py --calibracao`). **Pendências de 13/11:** prazo da **impugnação** (**30 dias** da notificação) × **recurso voluntário** (**15 dias** da intimação, efeito suspensivo, só prova documental), em drill de par gêmeo; **BP** (aumento de reservas vai a **débito**) e **intervenção estadual** (TJ provê representação: decreto só suspende o ato, sem Assembleia), os dois acertados no chute, em ângulo novo. Em **17/11**, confirmar em outro ângulo: Município suplementa no que couber, transporte no **início** da prestação, IPVA lançado (novo no registro, usado em 1º/1) e omissão de receita (terceiros **superiores**; ativo oculto entra). **Ainda sem revisita nesta rodada:** multa isolada (60% e 20% do valor da operação), ITCD diretor com excesso de poderes (volta 14/11), Súmula 653, contas próprias do empréstimo contratado e não liberado.
@@ -422,17 +335,6 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 
 > [!info]- Desempenho (30/11, /slot S5 P3–P4; antes: 25/11 S3)
 > **30/11 (Reforma no S5): 10 de 12 (83,3%)** — `EC nº 132/2023 (IBS)` 7/8 (todos os 5 sub-headings cobertos; 1 erro no § 5º) e `ADCT transição` 3/4 (1 erro em 2027–2028). Certeza 4 de 4, 3 chutes certos, 0 ilusões de saber. (S5 completo com Tributário: 18/20). **Antes (25/11):** 10/12 no S3 e 6/6 na `/aula`.
-
-## CASP (Balanço Patrimonial: NBC TSP 11 e MCASP)
-
-> [!note]- O que já treinei
-> [[P2 - CASP#- BP]], [[P2 - CASP#Três bases de apresentação de ativos e passivos]], [[P2 - CASP#Itens mínimos do Balanço Patrimonial (NBC TSP 11)]] e o vizinho [[P2 - CASP#Passivo contingente × Ativo contingente]] (14/11, /slot S4 e /aula) · **Caderno:** [[ERRO CASP]] (bloco `14/11`) · **Aula:** [[Claude - P2 - CASP]]
-
-> [!todo] Próxima sessão
-> Abrir pela classificação **financeiro × permanente** num caso numérico (dívida fundada = permanente, porque depende de autorização legislativa; crédito empenhado a liquidar e RP não processados a liquidar = passivo financeiro; saldo patrimonial ≠ superávit financeiro). Depois, confirmar em ângulo novo a **tempestividade** (6 meses; complexidade não justifica atraso, só lei dilata) e os **4 quadros** do BP no MCASP (vencem em 15 e 16/11). A nota não traz os 4 quadros, a classe 6 no passivo financeiro nem refinanciamento e carência (MCASP Parte V, cap. 4, pp. 571-575): candidato a `/absorver-pdf`.
-
-> [!info]- Desempenho (14/11, /aula)
-> **12 de 18** (67%): lotes 2/3, 2/3, 3/3, 1/3 (avançado), 2/3, 2/3. No /slot S4 do mesmo dia, o BP fez 1/5 (P16) e 4/5 (P17). Padrões: **lacuna da nota** (4 erros: 4 quadros, classe 6 no passivo financeiro 2×, cláusula descumprida); **seleção do número** (2×, o mesmo padrão de 02/10); **critério da outra lente** (prazo ou origem para financeiro × permanente; tamanho da carência sem a data). Sem ilusão de saber; certeza 2/2, chute 3/7. Funcionou: drill de lacuna e caso com a data como corte.
 
 ## Auditoria (Testes em áreas específicas)
 
@@ -470,7 +372,7 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 ## Revisão S1 (erros do dia anterior)
 
 > [!note]- O que já treinei
-> `/revisao` S1 + fila em 30/11 (R1 a R4, 24 itens) · **Log:** [[Questoes/Aula/2026-11-30]] · **Cadernos de 30/11:** [[ERRO AUDITORIA#30/11]], [[ERRO DIREITO PENAL#30/11]], [[ERRO TECNOLOGIA DA INFORMAÇÃO#30/11]], [[ERRO CASP#30/11]], [[ERRO P2 - Legislação Tributária Estadual (RS)#30/11]], [[ERRO REFORMA TRIBUTÁRIA#30/11]], [[ERRO DIREITO CONSTITUCIONAL#30/11]], [[ERRO DIREITO ADMINISTRATIVO#30/11]]
+> `/revisao` S1 + fila em 30/11 (R1 a R4, 24 itens) · **Log:** [[Questoes/Aula/2026-11-30]] · **Cadernos de 30/11:** [[ERRO AUDITORIA#30/11]], [[ERRO DIREITO PENAL#30/11]], [[ERRO TECNOLOGIA DA INFORMAÇÃO#30/11]], 30/11, 30/11, [[ERRO REFORMA TRIBUTÁRIA#30/11]], [[ERRO DIREITO CONSTITUCIONAL#30/11]], [[ERRO DIREITO ADMINISTRATIVO#30/11]]
 
 > [!todo] Próxima sessão
 > No S1 de **01/12** voltam os **10 erros dos slots de 30/11** (`LTE S2`: 4 em CE-RS/Taxas/Conformidade; `Reforma S5`: 2 em art. 156-A § 5º e ADCT art. 127; `Const./Adm. S4`: 4 em Tema 624, Precatórios art. 100, Lei 14.133 arts. 95 e 106), mais a confirmação em ângulo novo de `Risco de Auditoria` (chute em R3, certo em R4), `PMBOK 7` (chute em R4), `Primário Financeiro` (chute em R1), `DFC CASP` (chute em R1) e os demais **chutes certos** de 30/11 (13 no dia). **Ação recomendada:** `/aula` em [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]] ou nos 2 erros de Contratos da P5.
@@ -522,17 +424,6 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 > [!info]- Desempenho (19/11, /slot S2 e /aula de Debêntures)
 > **Slot S2: 19 de 35** (54%): P1 8/20 (CPC 00 4/7, Debêntures 1/5, CPC 26 3/8), P2 11/15 (Roteiro 2/4, BP 3/4, CPC 23 4/4, retornos 2/3). **Aula: 10 de 12** (L1 3/3 iniciante, L2 1/3 intermediário, L3 3/3 iniciante, L4 3/3 intermediário). Padrão do dia: **sinal dos custos de transação** (despesa ou soma ao passivo, 4 erros até firmar no cálculo) e regras da Lei 6.404 que a nota não traz (séries, garantias). Funcionou: a regra "passivo inicial = o que entrou no caixa" e fazer a conta em três passos (tirar custos, taxa efetiva, abater a parcela). Calibração da aula: certeza 4/4, chute 1/2, nenhuma ilusão de saber.
 
-## CASP (Redução ao valor recuperável: NBC TSP 09 e 10)
-
-> [!note]- O que já treinei
-> [[P2 - CASP#- Redução ao valor recuperável]], [[P2 - CASP#Mecânica do teste — igual nas duas normas]] e [[P2 - CASP#Reversão]] (21/11) · **Caderno:** [[ERRO CASP#21/11]] (4 entradas)
-
-> [!todo] Próxima sessão
-> Abrir no **avançado** por um caso combinado: perda anterior no enunciado (valor contábil = custo − depreciação − **perda já registrada**; ilusão de saber em 21/11), depreciação recalculada sobre o valor revisado e reversão como VPA com teto (o valor que existiria sem a perda, líquido de depreciação). Em 23/11 volta o lançamento (D VPD classe 3 / C redutora classe 1, saldo credor). Ainda sem treino: quadro gerador × não gerador de caixa, valor em uso de cada um e reclassificação (só com clara evidência, sem refazer o teste); usar as Q16, Q17, Q19 e Q21 do caderno CASP Bloco III, ainda não cobertas.
-
-> [!info]- Desempenho (21/11, /slot S4 e /aula)
-> **Aula: 6 de 9** (67%): L4 1/3 intermediário, L5 2/3 iniciante, L6 3/3 iniciante, com as Q10–Q15 e Q18 do caderno FCC do Bloco III. Antes, na bateria P5 do /slot S4, a perda como VPD errou de novo (2ª vez desde 14/11). Padrões: **esquecer a perda anterior** no valor contábil (2×, a 2ª com certeza) e negar a reversão (1×, chute). Funcionou: montar a conta do valor contábil antes de olhar as alternativas (3/3 no L6) e a regra "o maior entre líquido de venda e valor em uso", com valor justo bruto e custo de reposição como distratores.
-
 ## Contabilidade Avançada (CPC 00: Bases de Mensuração)
 
 > [!note]- O que já treinei
@@ -554,17 +445,6 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 
 > [!info]- Desempenho (24/11, /aula)
 > **3 de 6**: lote 5 (intermediário) 3/3, lote 6 (avançado) 0/3. No dia, somando slot S3 e caderno temático: 28 de 36. Padrão: **tirar do PL o que é troca interna** (3×, reincidente do CD1: adicional proposto, capitalização, absorção de prejuízo); conteúdo novo: piso de 25% (1). Isolados os pontos saem certos; combinados num caso, o reflexo antigo volta. Sem ilusão de saber; quase tudo sem marca de confiança.
-
-## Direito Penal (Crimes contra a Administração Pública)
-
-> [!note]- O que já treinei
-> [[P1 - Penal#- Crimes contra a Administração Pública]] e os 9 sub-headings (24/11: /slot S4, lote P1, e /aula, lotes 7 a 14; arts. 312 a 337 e 327) · **Caderno:** [[ERRO DIREITO PENAL#24/11]] · **Aula:** [[Claude - P1 - Penal]]
-
-> [!todo] Próxima sessão
-> **25/11 (/revisao ou /aula):** abrir com lote **iniciante** só em **tráfico de influência × corrupção ativa** (errou 3× nos lotes 11 e 14), pela pergunta "a oferta chegou ao funcionário?": ofereceu ao funcionário = corrupção ativa; cobrou de terceiro a pretexto de influir = tráfico, e insinuar que parte vai ao funcionário é só o **aumento da metade**. Depois, o **art. 336** (edital e lacre: qualquer pessoa pratica; detenção de 1 mês a 1 ano, ou multa) e os chutes certos dos arts. 322 a 326 (sigilo com dano = reclusão de 2 a 6 anos; violência arbitrária soma a pena da violência). Em **26/11**, a fila devolve o aumento da terça parte só para chefia. Funcionário por equiparação dominado (volta em 01/12). Pendência na nota: o excesso de exação está descrito como pena maior que a da concussão, mas a concussão é reclusão de 2 a 12 anos desde a Lei 13.964/2019 (CP do Planalto); corrigir pelo `/triar-inbox`.
-
-> [!info]- Desempenho (24/11, /slot S4 e /aula)
-> **27 de 46** no dia: slot S4 (P1) 9/18; /aula 18/28 em 8 lotes (7: 4/4, 8: 2/4, 9: 0/3, 10: 3/3, 11: 3/4, 12: 3/3, 13: 2/3, 14: 1/4). Padrões: **número trocado entre vizinhos** (5: 1/3 × metade, chefia como metade, pena do 336 × 337) e **tráfico × corrupção ativa** (3, aberto). Funcionou: âncoras ("chefe ganha a terça", "o traficante racha meio a meio", "ato saiu? detenção; não saiu? reclusão") e o drill de lacuna (lote 10 3/3); resistência e privilegiada × prevaricação com 3 acertos seguidos. Calibração: certeza 3/3, sem marca 11/18, chute 4/7; nenhuma ilusão de saber.
 
 ## Tecnologia da Informação (Governança de TI, ISO/IEC 27002, ITIL 4)
 
@@ -601,20 +481,6 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 > - **Par trocado (5 erros):** multivalorado × chave, total × parcial (2), composto × multivalorado, 1:n × n:1. **Leitura até o fim (2):** a alternativa começa certa e estraga no fim (P4).
 > - **Funcionou:** mapeamento 1:N e N:N com questões FCC (6 de 6, ISS Manaus 2026 e SEFAZ-AP 2022), Ferramentas de BI (os 2 conceitos da fila confirmados), técnicas de mineração em caso.
 > - Antes (27/11, `/slot S5`): aprendizado de máquina e conceitos iniciais de BD, 12/20, 17/25 e 4/5.
-
-## Simulados FCC (prova emulada)
-
-> [!note]- O que já treinei
-> 3 simulados de 20 questões reais em 29/11 (/simulado): prova geral, só o bloco específico e as matérias que erraram no dia, em 6 partes (SM1 a SM6) · **Log:** [[Questoes/Aula/2026-11-29]] · **Cadernos:** [[ERRO CONTABILIDADE AVANÇADA#29/11]], [[ERRO DIREITO TRIBUTÁRIO#29/11]], [[ERRO DIREITO FINANCEIRO#29/11]], [[ERRO DIREITO CIVIL#29/11]], [[ERRO PORTUGUÊS#29/11]], [[ERRO P2 - Legislação Tributária Estadual (RS)#29/11]]
-
-> [!todo] Próxima sessão
-> 29/11 (/simulado): `/aula` em [[P2 - Contabilidade Avançada e de Custos#Método direto × indireto]], porque a DFC caiu duas vezes no simulado 3: no indireto, o lucro na venda de terreno sai do lucro (o caixa da venda vai para investimento); no direto, a DFC mostra recebimentos e pagamentos brutos (recebido de clientes = inicial + vendas − final), sem lucro ajustado nem variação de clientes. Depois, `/aula` em [[P2 - Direito Tributário#Extinção do Crédito tributário]]: a consulta pendente do art. 161, § 2º, errada pela 3ª vez (condição = consulta dentro do prazo legal de pagamento; afasta juros, multa e garantias). Na `/revisao`: MEP com ajuste de conversão ([[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]], investimento = % × PL final), art. 10 da LC 24 ([[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]], isenção e crédito outorgado não são unilaterais), prescrição intercorrente ([[P1 - Direito Civil#- Prescrição e decadência;]], "observadas" as causas) e haver de + infinitivo ([[P1 - Língua Portuguesa#Concordância nominal e verbal]]). Confirmar em outro ângulo os chutes certos: DVA (PECLD e tributos recuperáveis), interrupção da prescrição e fiador, vacância da herança, créditos adicionais, LC 87 art. 24, LEF art. 4º, ITBI sobre usufruto, LGPD (solidariedade) e verdades e mentiras. Ainda sem simulado: o próximo pode ser 30 questões de prova geral.
-
-> [!info]- Desempenho (29/11, /simulado)
-> **52 de 60** (87%): simulado 1 (geral) 17/20 (SM1 10/10, SM2 7/10); simulado 2 (bloco específico) 17/20 (SM3 8/10, SM4 9/10); simulado 3 (matérias que erraram) 18/20 (SM5 9/10, SM6 9/10; a Q16 foi marcada errada por engano e corrigida para certa). Por tamanho: curtas 14/15, médias 23/26, grandes 15/19.
-> **Padrões de erro (8):** montar o caso contábil grande, 3 (MEP sem o AAC no investimento, DFC indireto sem tirar o lucro na venda, DFC direto, por não saber o método); termo trocado na letra da lei, 2 (intercorrente "observadas" → "sem"; rol do art. 10 da LC 24 com isenção); marco temporal reincidente, 1 (consulta pendente, 3ª vez); concordância com haver de, 1; resultado primário com juros, 1 (acertado no simulado 3).
-> **Calibração (linhas do log):** certeza 12/12, sem marca 33/36, chute 10/15; nenhuma ilusão de saber.
-> **O que funcionou:** refazer no simulado 3 as matérias dos erros: LTE 5/5 (inclusive o quórum da LC 24), Civil 3/3, Financeiro 2/2 (primário certo) e Português 2/2.
 
 ## Slot S4: Constitucional e Administrativo (30/11)
 

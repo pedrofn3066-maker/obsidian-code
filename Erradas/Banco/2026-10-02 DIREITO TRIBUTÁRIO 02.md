@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 7
+erros_heading: 6
 ---
 # ITBI: imunidade na integralização de capital com imóvel
 

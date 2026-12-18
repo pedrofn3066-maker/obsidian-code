@@ -23,9 +23,6 @@ Ficha criada em **13/12/2026** a partir do curso do Estratégia RFB (3 PDFs, 251
 
 - [[P1 - Raciocínio Lógico#- Porcentagem;]] (fatores sucessivos, variação percentual, lucro sobre custo × venda, lupa + 41 FGV do PDF 17)
 - [[P1 - Raciocínio Lógico#- Juros Simples e Compostos;]] (JS, JC, taxas proporcionais × equivalentes, nominal × efetiva, convenção linear × exponencial, lupa + 73 FGV dos PDFs 18 e 19)
-- [[P2 - Matemática Financeira#- Juros Simples e Compostos;]]
-- [[P2 - Matemática Financeira#- Taxas Efetivas, Nominais e Equivalentes;]]
-- [[P2 - Matemática Financeira#- Convenção Linear e Exponencial;]]
 - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q24]]
 
 ## Tópicos centrais (sumário da fonte)

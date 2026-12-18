@@ -1,6 +1,6 @@
 # Erros · Direito Tributário
 
-Gerado por `python3 PY/learnkit-erros.py` em 17/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-610781836
 T | 20/09 15:52 · Responsabilidade tributária |
@@ -303,16 +303,6 @@ O | (C) R$ 600 mil pela Sigma e R$ 400 mil pela Tau. |
 O | (D) nada pela Sigma e nada pela Tau. |
 O | (E) nada pela Sigma e R$ 400 mil pela Tau. |
 I | Você marcou C; gabarito A. Causa: não sabia. Prejuízo fiscal não se transfere. A cindida mantém só a parte proporcional ao patrimônio líquido que ficou com ela: 60% de R$ 1 milhão. Os outros R$ 400 mil se perdem; a Tau, sucessora, não os recebe. **(C)** acerta a Sigma e entrega a sobra à sucessora, o que é vedado em incorporação, fusão e cisão. Fonte: `MATERIAS/P2 - Direito Tributário.md:8282` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md. [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] |
-
-^learnkit-412403023
-T | 17/12 10:01 · só a mudança cumulativa de controle e de ramo impede |
-MCQ | A Cia. Gama apurou prejuízo fiscal em 2024. Em 2025, o controle societário mudou, mas o ramo de atividade continuou o mesmo. Em 2026, a Gama teve lucro. Quanto ao prejuízo de 2024, ela |
-A | (E) pode compensá-lo, com o limite de 30%, pois a vedação exige mudança de controle e de ramo. |
-O | (A) não pode compensá-lo, pois basta a mudança de controle para impedir. |
-O | (B) pode compensá-lo, sem limite percentual, por ter mantido o ramo. |
-O | (C) pode compensá-lo só na proporção do capital mantido pelos antigos sócios. |
-O | (D) não pode compensá-lo, salvo com autorização prévia da RFB. |
-I | Você marcou C; gabarito E. Causa: não sabia. A empresa só perde o direito de compensar o próprio prejuízo se mudarem as duas coisas, cumulativamente: o controle societário e o ramo de atividade. Mudou só o controle, ela compensa, com a trava normal de 30%. **(C)** cria uma proporção que aqui não existe. Proporção há na cisão parcial, e sobre o patrimônio líquido remanescente. Fonte: `MATERIAS/P2 - Direito Tributário.md:8281` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md. [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] |
 
 ^learnkit-451956986
 T | 17/12 10:01 · arrendamento mercantil está no rol do informe dos bancos |

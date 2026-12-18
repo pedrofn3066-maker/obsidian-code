@@ -35,7 +35,7 @@ $$\phi_{AB} = \frac{n_{11} n_{00} - n_{10} n_{01}}{\sqrt{(n_{11}+n_{10})(n_{01}+
 Já a **Correlação Tetracórica ($r_{\text{tet}}$)** estima a correlação entre os domínios contínuos subjacentes $(\theta_A, \theta_B)$ assumindo uma normal bivariada latente (ideal quando um tópico é mais difícil que o outro, o que reduz artificialmente o $\phi$ bruto).
 
 ### 1.2. Decomposição de Variância em Sub-provas Compostas
-Em [[Leitura de provas anteriores]], você já identificou empiricamente dois casos críticos de **mascaramento por agregação**:
+Em Leitura de provas anteriores, você já identificou empiricamente dois casos críticos de **mascaramento por agregação**:
 1. **Contabilidade Geral (100% no SP) + Contabilidade Avançada/Custos (50% no SP):** quando vieram juntas no MT, mostraram 80%.
 2. **Finanças Públicas (90% no CE) + Economia (60% no CE):** quando vieram juntas no MT (0/5) e no SP (7/15 = 47%), o bloco desabou.
 
@@ -46,9 +46,9 @@ Ao cruzar os dados do `Questoes/Diario/` (onde cada caderno registra os assuntos
 ## 2. Propagação de Risco no Grafo de Pontes (`[[Nota#Heading]]`)
 
 As notas de `MATERIAS/` e `SEFAZ RS/` são costuradas por wikilinks de ponte (`🔗 Ponte`, validados por `PY/checar-pontes.py`). Exemplos reais do seu cofre:
-- `[[P1 - Direito Financeiro#LDO]]` $\leftrightarrow$ `[[P1 - Direito Financeiro#Anexo de Metas Fiscais]]` $\leftrightarrow$ `[[P1 - Direito Constitucional#Disposições Gerais]]` (tese do RE 905.357).
-- `[[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]]` $\leftrightarrow$ `[[P2 - Direito Tributário]]`.
-- `[[P1 - Contabilidade Geral]]` $\leftrightarrow$ `[[P2 - Contabilidade Avançada e de Custos]]` $\leftrightarrow$ `[[P2 - CASP]]`.
+- `LDO` $\leftrightarrow$ `Anexo de Metas Fiscais` $\leftrightarrow$ `[[P1 - Direito Constitucional#Disposições Gerais]]` (tese do RE 905.357).
+- `- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)` $\leftrightarrow$ `[[P2 - Direito Tributário]]`.
+- `[[P1 - Contabilidade Geral]]` $\leftrightarrow$ `[[P2 - Contabilidade Avançada e de Custos]]` $\leftrightarrow$ `P2 - CASP`.
 
 ### Modelo de Difusão de Risco (1-Hop Graph Propagation)
 Seja $R_0(u)$ o risco próprio do heading $u$ (calculado a partir de erros recentes no caderno + ilusões de saber `!` na `/aula`). Definimos o **Risco Propagado $R(u)$** somando uma fração de amortecimento $\gamma \in [0{,}15; 0{,}25]$ do risco dos headings vizinhos $v \in \mathcal{N}(u)$ conectados por ponte:
@@ -86,11 +86,11 @@ Os 8 pares interdisciplinares abaixo comprovam a violação da independência lo
 
 | # | Polo A (Matéria / Heading / Erros) | $\leftrightarrow$ | Polo B (Matéria / Heading / Erros) | Núcleo Conceitual Compartilhado |
 | :-: | :--- | :-: | :--- | :--- |
-| **1** | `[[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]` (**27 erros**) | $\leftrightarrow$ | `[[P2 - CASP#1.REGIMES ORÇAMENTÁRIO E PATRIMONIAL]]` (**2 erros**) | Competência patrimonial vs. regime orçamentário e restos a pagar / despesa |
-| **2** | `[[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]` (**27 erros**) | $\leftrightarrow$ | `[[P1 - Direito Constitucional#Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)]]` (**2 erros**) | PPA × LDO × LOA, Anexo de Metas Fiscais e revisão geral anual (RE 905.357) |
-| **3** | `[[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]` (**27 erros**) | $\leftrightarrow$ | `[[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 75)]]` (**2 erros**) | Parecer prévio, tribunais de contas e fiscalização financeira |
-| **4** | `[[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]` (**14 erros**) | $\leftrightarrow$ | `[[P1 - Direito Civil#- Prescrição e decadência;]]` (**10 erros**) | O que cada instituto extingue, conhecimento de ofício e causas interruptivas/suspensivas |
-| **5** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]` (**18 erros**) | $\leftrightarrow$ | `[[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]` (**1 erro**) | Termo de inscrição, presunção relativa de liquidez e certeza e momento da inscrição |
+| **1** | `Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)` (**27 erros**) | $\leftrightarrow$ | `1.REGIMES ORÇAMENTÁRIO E PATRIMONIAL` (**2 erros**) | Competência patrimonial vs. regime orçamentário e restos a pagar / despesa |
+| **2** | `Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)` (**27 erros**) | $\leftrightarrow$ | `[[P1 - Direito Constitucional#Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)]]` (**2 erros**) | PPA × LDO × LOA, Anexo de Metas Fiscais e revisão geral anual (RE 905.357) |
+| **3** | `Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)` (**27 erros**) | $\leftrightarrow$ | `[[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 75)]]` (**2 erros**) | Parecer prévio, tribunais de contas e fiscalização financeira |
+| **4** | `[[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]` (**14 erros**) | $\leftrightarrow$ | `- Prescrição e decadência;` (**10 erros**) | O que cada instituto extingue, conhecimento de ofício e causas interruptivas/suspensivas |
+| **5** | `- Lei 6.537/73: infrações e penalidades` (**18 erros**) | $\leftrightarrow$ | `[[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]` (**1 erro**) | Termo de inscrição, presunção relativa de liquidez e certeza e momento da inscrição |
 | **6** | `[[P2 - Direito Tributário#Responsabilidade Tributária]]` (**7 erros**) | $\leftrightarrow$ | `[[P1 - Direito Administrativo#- Controle da administração pública;]]` (**9 erros**) | Responsabilidade pessoal do agente/gestor, dolo/excesso de poderes |
 | **7** | `[[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]` (**14 erros**) | $\leftrightarrow$ | `[[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]` (**3 erros**) | Reserva de Lei Complementar (art. 146, III, b) para prescrição e decadência tributárias |
 | **8** | `[[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]` (**12 erros**) | $\leftrightarrow$ | `[[P2 - Reforma Tributária#Regimes de apuração: opção pelo regime regular ou Simples (art. 41)]]` (**2 erros**) | Transferência de créditos de IBS/CBS e ICMS por optante pelo Simples Nacional |
@@ -102,14 +102,14 @@ Os 8 pares interdisciplinares abaixo comprovam a violação da independência lo
 
 | # | Heading Vizinho (Ponto Cego a Testar) | Risco Próprio | Risco Herdado | Fonte da Contaminação (Ponte Direta) |
 | :-: | :--- | :---: | :---: | :--- |
-| **1** | `[[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]` | 1,5 | **+1,86** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]` (10 erros na /aula, 1 ilusão) |
-| **2** | `[[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais]]` | 0,0 | **+1,80** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]` (6 erros na /aula) |
+| **1** | `[[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]` | 1,5 | **+1,86** | `- Lei 6.537/73: infrações e penalidades` (10 erros na /aula, 1 ilusão) |
+| **2** | `[[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais]]` | 0,0 | **+1,80** | `- Lei 8.821/89 e Decreto 33.156/89` (6 erros na /aula) |
 | **3** | `[[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]]` | 0,0 | **+1,54** | `[[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]` (1 do caderno + 7 na /aula) |
-| **4** | `[[P1 - Direito Financeiro#Classificação por Fonte / Destinação de Recursos]]` | 0,0 | **+1,42** | `[[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]` (9 do caderno + 10 na /aula) |
+| **4** | `Classificação por Fonte / Destinação de Recursos` | 0,0 | **+1,42** | `Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)` (9 do caderno + 10 na /aula) |
 | **5** | `[[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]` | 0,0 | **+1,35** | `[[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]` (7 na /aula) |
-| **6** | `[[P1 - Direito Financeiro#- Suprimento de fundos]]` | 1,5 | **+1,30** | `[[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]]` (6 do caderno) |
-| **7** | `[[P1 - Direito Financeiro#Classificação da Receita por Esfera Orçamentária]]` | 0,0 | **+1,30** | `[[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]]` (6 do caderno) |
-| **8** | `[[P2 - Finanças Públicas#Lei de Responsabilidade Fiscal: limites e mecanismos]]` | 0,0 | **+1,20** | `[[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]` (9 do caderno + 10 na /aula) |
+| **6** | `- Suprimento de fundos` | 1,5 | **+1,30** | `- Despesa: Conceitos, classificações e estágio` (6 do caderno) |
+| **7** | `Classificação da Receita por Esfera Orçamentária` | 0,0 | **+1,30** | `- Despesa: Conceitos, classificações e estágio` (6 do caderno) |
+| **8** | `[[P2 - Finanças Públicas#Lei de Responsabilidade Fiscal: limites e mecanismos]]` | 0,0 | **+1,20** | `Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)` (9 do caderno + 10 na /aula) |
 
 ### 5.3. Análise de Fadiga Semanal e Natureza da Falha no `Diario` (`191` Cadernos TEC, `3.761` Questões)
 

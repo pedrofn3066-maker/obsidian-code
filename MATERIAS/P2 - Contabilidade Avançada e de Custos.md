@@ -821,7 +821,7 @@ O Princípio da Competência exige que as receitas sejam reconhecidas quando gan
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q139 (gab. E · preliminar)
 > **Trecho usado:** "receitas e despesas reconhecidas no momento do fato gerador, independente de pagamento/recebimento"
 > **Como cobrou:** conceito — serviço prestado em dezembro de X1 e pago em janeiro de X2, "considerando o regime de competência"; a certa é "(E) em dezembro de X1, desde que atendidos os critérios aplicáveis ao reconhecimento da receita." e as erradas prendem a receita ao caixa: "(A) integralmente em janeiro de X2, quando ocorreu o ingresso financeiro" e "(D) somente após o recebimento integral do valor contratado". Mesma questão marcada em [[#- Receita com Contrato com Cliente (CPC 47)]].
-> **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q139]]
+> **Lastro:** PDF p. 18 · Q139
 
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);|CPC 00 (Estrutura Conceitual)]]: conexão dos princípios tradicionais com as características qualitativas de neutralidade, prudência e bases de mensuração.
@@ -1417,7 +1417,7 @@ O fato de o balancete de verificação apresentar igualdade absoluta entre a som
 > **Trecho usado:** "verificar se o método das partidas dobradas (para cada débito há um crédito) foi obedecido ao longo da escrituração"
 > **Q129 — como cobrou:** conceito — "Todo lançamento contábil deve preservar a igualdade entre o total dos débitos e o total dos créditos" e "Um fato contábil pode afetar mais de duas contas, desde que seja preservada a igualdade" são certas; o item III ("O lançamento a débito representa, necessariamente, aumento do patrimônio líquido da entidade") é falso e a certa é "(B) I e II, apenas."
 > **Q133 — como cobrou:** exceção — o balancete fechou com débitos iguais a créditos; a certa é "(B) foi preservada a igualdade formal entre débitos e créditos, não sendo possível assegurar, apenas com essa verificação, a inexistência de outros erros." e as erradas afirmam que o PL "está necessariamente correto", que "não existem omissões de lançamentos" e que "não houve erro na classificação das contas contábeis".
-> **Lastro:** Q129: PDF p. 16 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q129]] · Q133: PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q133]]
+> **Lastro:** Q129: PDF p. 16 · Q129 · Q133: PDF p. 17 · Q133
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, lançamentos e livros)
 > - FGV, TJ-PI 2015 (Analista Judiciário) → só a I está certa (identificação sequencial do lançamento); a II descreve **transferência**, não complementação, e a III descreve a **3ª fórmula**, não a 2ª (gab. A, PDF 5 p. 45).
@@ -1566,7 +1566,7 @@ As variações patrimoniais ativas e passivas decorrentes de eventos extraordin�
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q132 (gab. D · preliminar)
 > **Trecho usado:** "Permutativo — altera os elementos patrimoniais sem alterar o valor do PL"
 > **Como cobrou:** troca de termo — compra de mercadorias à vista por R$ 150.000,00, "considerando exclusivamente esse fato"; a certa é "(D) permutativo, pois ocorre alteração na composição dos elementos patrimoniais sem alteração do patrimônio líquido." e as erradas trocam por "misto aumentativo", "modificativo diminutivo", "misto diminutivo" e "modificativo aumentativo".
-> **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q132]]
+> **Lastro:** PDF p. 17 · Q132
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, atos e fatos)
 > - FGV, TCE-PI 2021 (Assistente de Administração) → empréstimo bancário obtido: fato **permutativo** (gab. E, PDF 4 p. 15).
@@ -1623,7 +1623,7 @@ A doutrina contábil desenvolveu diferentes correntes teóricas para explicar o 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q135 (gab. C · preliminar)
 > **Trecho usado:** "Diferenciais vêm de diferenças: PL = ativo − passivo; receitas e despesas refletem no PL"
 > **Como cobrou:** cálculo — ativos de R$ 1.250.000,00 e passivos exigíveis de R$ 780.000,00, pede a "situação líquida" pela "equação fundamental do patrimônio"; a certa é "(C) R$ 470.000,00." (ativo menos passivo) e as erradas somam ou repetem os valores: "(B) R$ 2.030.000,00", "(A) R$ 780.000,00", "(D) R$ 1.250.000,00".
-> **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q135]]
+> **Lastro:** PDF p. 17 · Q135
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, contas e teorias)
 > - FGV, TCE-PI 2021 → conta de saldo devedor: **estoques** (gab. B, PDF 3 p. 48).
@@ -1815,7 +1815,7 @@ Venda de mercadorias por R$ 100.000 em duas parcelas: 5% a receber em 60 dias (c
 > **Trecho usado:** "Valor presente é a estimativa do valor corrente de um fluxo de caixa futuro no curso normal das operações"
 > **Q25 (SEFAZ-GO, 2026) — como cobrou:** cálculo — imóvel pago em parcelas com taxa implícita de 12%, mais registro e reformas; a certa é "(D) um ativo no valor de R$ 5.900.000, em 31/12/2022"; a (C) soma as parcelas nominais sem ajustar a valor presente.
 > **Q138 (Guarulhos, 2026) — como cobrou:** conceito — ativo ou passivo financeiro com fluxos de caixa liquidados em períodos futuros; a certa é "(D) trazer a valor atual fluxos de caixa futuros, considerando uma taxa de desconto apropriada." e as erradas trocam por "(A) substituir obrigatoriamente o custo histórico pelo valor justo em todos os ativos" e "(E) eliminar os juros contratuais".
-> **Lastro:** Q25: PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q25]] · Q138: PDF p. 18 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q138]]
+> **Lastro:** Q25: PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q25]] · Q138: PDF p. 18 · Q138
 
 > [!tip]- Lupa de prova: Ajuste a Valor Presente em Aquisição de Imobilizado
 > **O padrão:** o enunciado informa parcelas futuras de longo prazo com taxa implícita e gastos adicionais de registro e reforma pagos à vista.
@@ -2358,7 +2358,7 @@ A entidade avalia se o controle foi transferido analisando:
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q139 (gab. E · preliminar)
 > **Trecho usado:** "A entidade deve Reconhecer Receitas quando (ou à medida que) a entidade satisfizer à obrigação de performance ao transferir o bem ou o serviço"
 > **Como cobrou:** conceito — serviço de R$ 80.000,00 prestado em dezembro de X1, nota fiscal no mesmo mês e pagamento em janeiro de X2, "considerando o regime de competência"; a certa é "(E) em dezembro de X1, desde que atendidos os critérios aplicáveis ao reconhecimento da receita." e as erradas prendem a receita ao caixa: "(A) integralmente em janeiro de X2, quando ocorreu o ingresso financeiro" e "(D) somente após o recebimento integral do valor contratado".
-> **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q139]]
+> **Lastro:** PDF p. 18 · Q139
 
 **Garantias (itens B29 e B30)** (⚠️ Devolvido na auditoria de 27/11 (estava na nota até 10/11).)
 
@@ -2705,7 +2705,7 @@ Sequência que evita comparar grandezas incompatíveis:
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q130 (gab. C · preliminar)
 > **Trecho usado:** "contábil > recuperável: reconhece perda pela diferença; contábil = recuperável: sem ajuste; contábil < recuperável: sem nova perda"
 > **Como cobrou:** conceito — o valor recuperável é inferior ao valor contábil do ativo; a certa é "(C) reduzir o valor contábil do ativo até seu valor recuperável, reconhecendo a perda conforme os critérios contábeis aplicáveis." e as erradas trocam por "(A) manter o ativo pelo valor contábil original até sua baixa definitiva", "(B) transferir automaticamente o ativo para o ativo circulante", "(D) reconhecer imediatamente uma reserva de lucros" e "(E) reclassificar o ativo como despesa antecipada".
-> **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q130]]
+> **Lastro:** PDF p. 17 · Q130
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q70 (gab. E · preliminar)
 > **Trecho usado:** "após perda ou reversão, recalcula a depreciação/amortização/exaustão futura pelo valor contábil revisado, líquido do residual, ao longo da vida útil remanescente."
@@ -3591,7 +3591,7 @@ Valor Depreciável = Custo de Aquisição/Produção − Valor Residual Estimado
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q140 (gab. E · preliminar)
 > **Trecho usado:** "Linear | (Custo − Residual) × Período ÷ Vida útil"
 > **Como cobrou:** cálculo — máquina de R$ 500.000,00, vida útil de 10 anos e valor residual de R$ 50.000,00, método linear; a certa é "(E) R$ 45.000,00." ((500.000 − 50.000) ÷ 10) e as erradas usam o custo "(A) R$ 500.000,00", o valor depreciável "(B) R$ 450.000,00" e o residual "(C) R$ 50.000,00".
-> **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q140]]
+> **Lastro:** PDF p. 18 · Q140
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q75 (gab. D · preliminar)
 > **Trecho usado:** "Unidades produzidas | (Custo − Residual) × Produção realizada ÷ Produção total"
@@ -4821,7 +4821,7 @@ Os gastos diretamente atribuíveis à emissão de novas ações (comissões banc
 
 > [!quote]- Resumo (sem conferência literal): CPC 08 (R1), custos de transação na emissão de ações
 > Os custos de transação incorridos na captação de recursos por meio da emissão de títulos patrimoniais devem ser contabilizados de forma destacada, em conta redutora do patrimônio líquido, deduzidos de quaisquer efeitos fiscais.
-> ⚠️ Auditoria de 27/11: número do item e redação exata pendentes do CPC 08 oficial. O antigo "item 6 (a)/(b)" (custos debitados na reserva de capital quando há ágio) saiu: não aparece em nenhuma fonte do cofre e contradiz a regra acima. Ver [[Auditoria Contabilidade Avançada 11-11 (proposta)]].
+> ⚠️ Auditoria de 27/11: número do item e redação exata pendentes do CPC 08 oficial. O antigo "item 6 (a)/(b)" (custos debitados na reserva de capital quando há ágio) saiu: não aparece em nenhuma fonte do cofre e contradiz a regra acima. Ver Auditoria Contabilidade Avançada 11-11 (proposta).
 
 > [!tip]- Lupa: Custos de Transação na Emissão de Ações (CPC 08)
 > **A ideia:** captar capital dos sócios não gera despesa no resultado da empresa. O dinheiro gasto para emitir as ações apenas diminui o valor líquido que ingressa no PL.
@@ -5100,7 +5100,7 @@ Nível P2: em que ordem o resultado é reduzido até o lucro líquido e quem abs
 > **Trecho usado:** "Três condições, todas exigidas ao mesmo tempo, para registrar uma provisão"
 > **Q126 — como cobrou:** conceito — obrigação presente de evento passado, saída de recursos provável e estimativa confiável; a certa é "(E) reconhecer uma provisão." e as erradas trocam por "(B) classificar automaticamente como passivo contingente" e "(C) não reconhecer qualquer valor, apenas divulgar em notas explicativas".
 > **Q128 — como cobrou:** literalidade — o item I ("Uma provisão corresponde a um passivo de prazo ou valor incertos") repete a definição que abre esta seção; o item III é tratado no callout e na lupa de [[#Provisão × passivo contingente × ativo contingente]]. A certa é "(D) I e II, apenas."
-> **Lastro:** Q126: PDF p. 16 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q126]] · Q128: PDF p. 16 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q128]]
+> **Lastro:** Q126: PDF p. 16 · Q126 · Q128: PDF p. 16 · Q128
 
 <mark style="background:#fff88f">Roteiro de identificação:</mark> houve evento passado? Ele gerou obrigação presente (venda → garantia; acidente de trabalho → processo)? O prazo ou valor são incertos? Dá para estimar com confiabilidade? **Sim para tudo → registra provisão.**
 
@@ -5164,7 +5164,7 @@ Isso vale tanto para o lado do **passivo** (provisão × passivo contingente) qu
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q128 (gab. D · preliminar)
 > **Trecho usado:** "A única variável que muda entre as três é a probabilidade"
 > **Como cobrou:** literalidade — item III: "Todo passivo contingente deve ser reconhecido no balanço patrimonial pelo seu valor máximo estimado." (falso: passivo contingente possível só se divulga, como diz a tabela acima); o item I repete a definição de provisão ("passivo de prazo ou valor incertos") e o II descreve passivo contingente ("obrigação possível, cuja existência será confirmada apenas pela ocorrência ou não de eventos futuros incertos"). A certa é "(D) I e II, apenas."
-> **Lastro:** PDF p. 16 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q128]]
+> **Lastro:** PDF p. 16 · Q128
 
 > [!tip]- Lupa de prova: passivo contingente: divulgar ou reconhecer
 > **O padrão:** a prova dá três afirmações sobre provisão e passivo contingente; a certa junta a definição de provisão (passivo de prazo ou valor incertos) e a de passivo contingente (obrigação possível, confirmada só por eventos futuros incertos, definição que a nota ainda não traz), e o item errado troca o que se faz com o passivo contingente. (padrão de 1 prova, não confirmado)
@@ -6425,7 +6425,7 @@ Uma controladora **não precisa** apresentar demonstrações consolidadas se, e 
 > **Trecho usado:** Q127: "O investimento em coligada, em controlada e em empreendimento controlado em conjunto deve ser contabilizado pelo MEP" · Q136: "Um investidor controla a investida quando está exposto a, ou tem direitos sobre, retornos variáveis decorrentes de seu envolvimento com a investida"
 > **Q127 — como cobrou:** troca de termo — "Uma sociedade possui influência significativa sobre outra entidade, sem, contudo, exercer controle sobre ela": a certa é "(C) método da equivalência patrimonial."; as erradas trocam por "(A) valor residual do patrimônio líquido", "(D) regime de caixa" e "(E) método da consolidação integral".
 > **Q136 — como cobrou:** troca de termo — Alfa tem "poder sobre as políticas financeiras e operacionais relevantes" de Beta, "exposta a retornos variáveis" e com "capacidade de utilizar seu poder para afetar esses retornos"; a certa é "(E) controladora e controlada." e a errada "(A) controlada e coligada." troca os papéis. A lupa está em [[#3. Controle]].
-> **Lastro:** Q127: PDF p. 16 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q127]] · Q136: PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q136]]
+> **Lastro:** Q127: PDF p. 16 · Q127 · Q136: PDF p. 17 · Q136
 
 #### 2. Definição de Controle e Entidade de Investimento
 
@@ -6438,7 +6438,7 @@ Uma controladora **não precisa** apresentar demonstrações consolidadas se, e 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q136 (gab. E · preliminar)
 > **Trecho usado:** "O Investidor Controla a investida se possuir todos os atributos: Poder sobre a investida"
 > **Como cobrou:** troca de termo — Alfa tem "poder sobre as políticas financeiras e operacionais relevantes" de Beta, "exposta a retornos variáveis" e com "capacidade de utilizar seu poder para afetar esses retornos"; a certa é "(E) controladora e controlada." e a errada "(A) controlada e coligada." troca os papéis.
-> **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q136]]
+> **Lastro:** PDF p. 17 · Q136
 
 > [!tip]- Lupa de prova: controle × influência significativa
 > **O padrão:** a prova descreve os três atributos de controle (poder, retornos variáveis, capacidade de usar o poder para afetá-los) e pede a classificação das duas sociedades; a certa é controladora e controlada. (padrão de 1 prova, não confirmado)
@@ -7497,7 +7497,7 @@ A entidade deve divulgar nas notas explicativas o montante dos dividendos propos
 > **Q60 (ISS Manaus, 2026) — como cobrou:** cálculo — a certa é a (E), PC passa a 5.900 e PNC a 4.100, sem mudar passivo total, PL ou resultado; a (D) diz que o CCL não muda
 > **Q69 (SEFAZ-GO, 2026) — como cobrou:** conceito — ciclo operacional de 20 meses e venda a prazo para fevereiro de 2026; a certa é "(A) ativo circulante, ativo não circulante, ativo não circulante e ativo circulante"
 > **Q134 (Guarulhos, 2026) — como cobrou:** conceito — pede a "classificação contábil dos elementos patrimoniais"; a certa é "(D) Direitos realizáveis no curso normal do ciclo operacional – Ativo Circulante." e as erradas trocam o grupo: "(B) Estoques destinados à venda no curso normal das operações – Ativo Não Circulante", "(A) Capital social integralizado – Passivo Não Circulante" e "(E) Reserva de lucros – Passivo Circulante".
-> **Lastro:** Q60: PDF p. 20 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q60]] · Q69: PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q69]] · Q134: PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q134]]
+> **Lastro:** Q60: PDF p. 20 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q60]] · Q69: PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q69]] · Q134: PDF p. 17 · Q134
 
 > [!tip]- Lupa de prova: Apresentação das Demonstrações Contábeis e Ciclo Operacional
 > **O padrão:** o enunciado dá um ciclo operacional maior que 12 meses (ex.: 20 meses) e uma venda a prazo a receber em 14 meses.
@@ -7507,7 +7507,7 @@ A entidade deve divulgar nas notas explicativas o montante dos dividendos propos
 > [!example]- Prova anterior: IBAM 2025 · Mauá · Q36 (gab. B · preliminar)
 > **Trecho usado:** "Notas Explicativas devem: apresentar a base de elaboração das DC's e as políticas contábeis específicas usadas"
 > **Como cobrou:** conceito — V/F sobre BP, DRE, DVA e Notas Explicativas (gab. B: V, F, V, F). Um dos itens diz que as Notas Explicativas "são facultativas para as companhias abertas, servindo para descrever o currículo dos administradores e os planos de marketing" (F).
-> **Lastro:** PDF p. 6 · [[IBAM 2025 - Mauá - AFTM#Q36]]
+> **Lastro:** PDF p. 6 · Q36
 
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);|CPC 23 (Políticas, Mudanças de Estimativa e Retificação de Erros)]]: aplicação retrospectiva que acarreta a exigência do 3º Balanço Patrimonial (início do período comparativo mais antigo).
@@ -7985,7 +7985,7 @@ O CPC 26 concede à entidade a faculdade de classificar suas despesas operaciona
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q46 (gab. B · preliminar)
 > **Trecho usado:** "Cada participação incide sobre o que sobra depois da anterior, na ordem legal"
 > **Como cobrou:** literalidade — a certa é "(B) Somente a afirmação IV é falsa": a IV diz que as participações de debêntures, empregados, administradores e partes beneficiárias "são consideradas despesas operacionais e devem ser deduzidas antes da apuração do lucro ou prejuízo operacional"; na nota vêm depois do LADIR, em cascata.
-> **Lastro:** PDF p. 24 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q46]]
+> **Lastro:** PDF p. 24 · Q46
 
 ---
 
@@ -8535,7 +8535,7 @@ Os equivalentes de caixa são mantidos com a finalidade de atender a compromisso
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q28 (gab. A · preliminar)
 > **Trecho usado:** "Instrumentos patrimoniais em regra NÃO se qualificam como equivalentes de caixa — exceto quando substancialmente equivalentes a caixa, como ações preferenciais resgatáveis com prazo curto definido de resgate"
 > **Como cobrou:** conceito — soma 20 (4 + 16): o item 8 ("investimentos em instrumentos patrimoniais nunca se qualificam como equivalentes de caixa") erra em "nunca"; o item 2 ("uma única transação não pode incluir fluxos de caixa classificados em mais de uma atividade") também é falso.
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q28]]
+> **Lastro:** PDF p. 15 · Q28
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q5 (gab. C · oficial)
 > **Trecho usado:** "Padrão encorajado: Operacional (juros pagos), Financiamento (div pagos), Operacional (juros rec), Investimento (div rec — nos recebidos: Juros = FCO, Div = FCO)."
@@ -8607,7 +8607,6 @@ Os equivalentes de caixa são mantidos com a finalidade de atender a compromisso
 
 > [!info]- Ponte
 > - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q66]]: a FGV cobrou esta regra na DFC do setor público; a resposta foi "separadamente dos fluxos de caixa das três atividades".
-> - [[P2 - CASP#- DFC]]: a mesma apresentação na DFC do setor público.
 
 
 **Transações Não Caixa (Itens 43 e 44 do CPC 03 R2)**:

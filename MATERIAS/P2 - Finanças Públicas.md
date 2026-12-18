@@ -515,7 +515,6 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 > ![[Grafico - crescimento dos gastos publicos.svg]]
 
 > [!info]- Ponte
-> - [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]]: a classificação orçamentária da despesa (categorias econômicas, correntes e de capital) que o PDF resume aqui.
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: o mesmo PDF trata o financiamento do déficit e a dívida (cap. 19.3 em diante) nesse heading.
 
 ### Dívida pública e sustentabilidade fiscal
@@ -556,11 +555,9 @@ A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a m
 > IV - os débitos de tesouraria.
 > Parágrafo único. O registro dos restos a pagar far-se-á por exercício e por credor distinguindo-se as despesas processadas das não processadas.
 >
-> O texto da CF, art. 167, III, está em [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]] (art. 167, caput, I a IX).
+> O texto da CF, art. 167, III, está em - Vedações orçamentárias na CF 88 (art. 167, caput, I a IX).
 
 > [!info]- Ponte
-> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: limites, recondução e operações de crédito (arts. 29 a 40); o conteúdo completo da LRF está no Direito Financeiro.
-> - [[P1 - Direito Financeiro#Dívida fundada e dívida flutuante (Lei 4.320)]]: a mesma divisão por prazo, vista pela Lei 4.320.
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: DLSP, ajustes patrimoniais (inclusive o cambial) e a equação Δb = b·(r − g) − s.
 
 ### Classificações da dívida e limites legais do endividamento
@@ -622,13 +619,12 @@ A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a m
 > - **FGV 2024 · Câmara dos Deputados · Consultor Legislativo (gab. B):** a aferição do endividamento dos governos subnacionais aparece no <mark>indicador de solvência da CAPAG-STN</mark>. Distratores: limite de pessoal (mede gasto, não dívida), Regra de Ouro (composição, não nível), arcabouço (regra de despesa da União), meta de primário (fluxo) (PDF, p. 119–120).
 
 > [!info]- Ponte
-> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: a LRF por inteiro (arts. 29 a 40: conceitos, limites, recondução, operações de crédito e ARO).
 > - [[P2 - Finanças Públicas#Dívida pública e sustentabilidade fiscal]]: as classificações (consolidada, mobiliária) que dão a base de cálculo da DCL.
 
 ### Regras fiscais e regime fiscal sustentável
 - [ ] status [dom:: 0] [peso:: 2]
 
-*Fonte: cap. 22 do Estratégia RFB (Celso Natale), item 22.12, p. 37–39. O texto oficial da LC 200/2023 está em [[P1 - Direito Financeiro#- Novo Arcabouço Fiscal (LC 200/2023)]]; aqui fica só a leitura econômica.*
+*Fonte: cap. 22 do Estratégia RFB (Celso Natale), item 22.12, p. 37–39. O texto oficial da LC 200/2023 está em - Novo Arcabouço Fiscal (LC 200/2023); aqui fica só a leitura econômica.*
 
 **Por que existem regras fiscais (p. 37).** Os governos têm <mark>viés deficitário</mark> (tendência a gastar mais do que arrecadam), por três razões:
 
@@ -670,19 +666,14 @@ O piso e o teto dão caráter <mark>anticíclico</mark> à regra, e a proporçã
 > - **FGV 2024 · Câmara dos Deputados · Consultor Legislativo (gab. A):** a <mark>Regra de Ouro</mark> (CF, art. 167, III) impede endividamento para despesa corrente. Distratores: teto da EC 95 ligado à receita (era só IPCA, real zero); arcabouço que "congela" a despesa ou limita o déficit; piso de 0,6% atribuído ao teto (PDF, p. 118–119).
 
 > [!info]- Ponte
-> - [[P1 - Direito Financeiro#- Novo Arcabouço Fiscal (LC 200/2023)]]: o texto oficial da LC 200 (metas, limites, gatilhos), que esta seção só explica.
 > - [[P2 - Finanças Públicas#Política fiscal e ciclo econômico]]: estabilizadores automáticos e política anticíclica, que explicam por que a regra de despesa é menos pró-cíclica.
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: a equação Δb = b·(r − g) − s e o quadro dos instrumentos (arcabouço, PRS 8/2025).
 
 ### Lei de Responsabilidade Fiscal: limites e mecanismos
 - [ ] status [dom:: 2] [peso:: 3]
-> [!info]- Ponte
-> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] e [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: pessoal, dívida e sanções; o conteúdo completo da LRF está no Direito Financeiro.
 
 ### Renúncia de receita e transparência fiscal
 - [ ] status [dom:: 2] [peso:: 3]
-> [!info]- Ponte
-> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] (renúncia, arts. 14 e 14-A) e [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] (transparência, arts. 48 a 55); o conteúdo completo da LRF está no Direito Financeiro.
 
 ### Política fiscal e ciclo econômico
 - [ ] status [dom:: 2] [peso:: 3]

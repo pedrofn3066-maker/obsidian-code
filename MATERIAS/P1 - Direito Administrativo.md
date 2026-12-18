@@ -759,7 +759,7 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q33 (gab. D · oficial)
 > **Trecho usado:** "o conjunto de órgãos integrados na estrutura da própria pessoa federativa (União, Estados, DF, Municípios), sem personalidade jurídica própria"
 > **Como cobrou:** conceito — a certa (D): "órgãos integrados à estrutura do ente, sem personalidade jurídica própria"; as erradas descrevem entidades com personalidade e patrimônio próprios (A), organizações sociais (B), empresas contratadas (C) e fundações de direito privado (E).
-> **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q33]]
+> **Lastro:** PDF p. 18 · Q33
 
 **Administração Pública Indireta**: pessoas jurídicas **próprias**, criadas para executar de forma descentralizada atividades de interesse público, vinculadas (não subordinadas) ao ente político que as criou. Integram-na quatro espécies: **autarquias, fundações públicas, empresas públicas e sociedades de economia mista** (CF, art. 37, XIX; Decreto-Lei nº 200/1967, art. 4º, II).
 
@@ -1094,7 +1094,7 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q42 (gab. B · preliminar)
 > **Trecho usado:** "natureza jurídica de autarquia de regime especial (não é uma quinta espécie de entidade — é autarquia com atributos reforçados de autonomia)"
 > **Como cobrou:** troca de termo — a certa é "(B) decorrem da ideia de Estado gerencial, são parte da administração pública indireta e são categorizadas como autarquias." As erradas trocam a categoria por "fundações públicas" (A) e "empresas públicas" (C), ou a administração indireta por "administração pública direta" (D e E).
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q42]]
+> **Lastro:** PDF p. 15 · Q42
 
 **Agência executiva**: é uma **qualificação** (não uma nova entidade) que autarquias ou fundações públicas **já existentes** podem receber, <mark class="prova" style="background:rgba(0,170,170,0.28)">mediante **contrato de gestão** com o ministério supervisor e um plano de reestruturação, em troca de mais autonomia gerencial, orçamentária e financeira</mark> (Lei nº 9.649/1998, arts. 51 e 52; Decreto nº 2.487/1998).
 
@@ -1727,12 +1727,12 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q24 (gab. B · oficial)
 > **Trecho usado:** "Súmula 473, STF — A Administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos"
 > **Como cobrou:** jurisprudência — a certa é "(B) A presunção de legitimidade dos atos administrativos, como o auto de infração tributário, não impede o controle judicial de sua legalidade e moralidade, sendo que a autotutela administrativa permite à própria Administração anular atos ilegais, independentemente de provocação do contribuinte, conforme entendimento sumulado do STF".
-> **Lastro:** Caderno tipo 3, p. 12 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q24]]
+> **Lastro:** Caderno tipo 3, p. 12 · Q24
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q156 (gab. C · preliminar)
 > **Trecho usado:** "a Administração pode rever seus próprios atos, anulando os ilegais e revogando os inconvenientes/inoportunos, independentemente de provocação do Judiciário"
 > **Como cobrou:** literalidade — a certa é "(C) a Administração deve observar a competência legal, a motivação do ato e o procedimento aplicável ao promover revisão ou correção de ato relacionado ao crédito tributário." A errada (B) troca a regra da nota por "a revisão de ofício somente poderá ocorrer mediante autorização judicial".
-> **Lastro:** PDF p. 21 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q156]]
+> **Lastro:** PDF p. 21 · Q156
 
 > [!tip]- Lupa de prova: autotutela: poder-dever com limites
 > **O padrão:** autotutela cobrada em duas provas do IBAM já absorvidas (Bragança Q24 e Guarulhos Q156); em Guarulhos as erradas tiram ou exageram o limite da revisão feita pela própria Administração. (padrão de 2 provas da mesma banca)
@@ -3166,7 +3166,7 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q26 (gab. C · oficial)
 > **Trecho usado:** "Ação de regresso (Estado contra o agente): natureza subjetiva — exige prova de dolo ou culpa do agente"
 > **Como cobrou:** conceito — a certa é "(C) O direito de regresso do Município contra o agente público fiscal que, com dolo ou culpa, causou danos a terceiros, é uma ação autônoma e prescinde da prévia condenação do agente em processo administrativo disciplinar". A nota cobre "dolo ou culpa"; "prescinde de processo administrativo disciplinar" e a responsabilidade de concessionária (D) não estão na nota.
-> **Lastro:** Caderno tipo 3, p. 13 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q26]]
+> **Lastro:** Caderno tipo 3, p. 13 · Q26
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q6 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -3578,7 +3578,7 @@ Quadro: autoridades competentes para classificar sigilo na Administração Feder
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q30 (gab. D · preliminar)
 > **Trecho usado:** "controlador (decide sobre o tratamento) × operador (trata em nome do controlador) × encarregado (canal de comunicação)"
 > **Como cobrou:** conceito — lacunas: "Denomina-se ________ a pessoa natural a quem se referem os dados pessoais objeto de tratamento"; "O ________ é a pessoa, natural ou jurídica, a quem competem as decisões referentes ao tratamento desses dados"; "Já o ________ é aquele que realiza o tratamento de dados pessoais em nome de quem detém o poder de decisão". A certa é "(D) titular; controlador; operador." (o titular, art. 5º, V, está em "Art. 5º — definições que faltam").
-> **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q30]]
+> **Lastro:** PDF p. 12 · Q30
 
 > [!tip]- Lupa de prova: LGPD: titular, controlador e operador na ordem
 > **O padrão:** questão de lacunas que descreve três papéis do art. 5º e pede a ordem certa; as alternativas embaralham os mesmos termos. (padrão de 1 prova, não confirmado)
@@ -3650,7 +3650,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q54 (gab. E · oficial)
 > **Trecho usado:** "finalidade, adequação, necessidade (limitação ao mínimo necessário), livre acesso, qualidade dos dados"
 > **Como cobrou:** conceito — a certa (E): "a consulta observa as finalidades do ato fiscalizatório e os princípios da proteção de dados pessoais"; as erradas admitem enviar os dados a parentes do administrado (A), divulgá-los a terceiros (B), dispensar finalidade (C) ou comercializá-los (D).
-> **Lastro:** PDF p. 26 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q54]]
+> **Lastro:** PDF p. 26 · Q54
 
 > [!tip]- Lupa de prova: finalidade como regra do tratamento
 > **O padrão:** a certa só diz que o tratamento segue a finalidade e os princípios da lei; as erradas liberam o dado a quem não tem finalidade (parentes, terceiros, empresas) (padrão de 1 prova, não confirmado).
@@ -3689,7 +3689,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q34 (gab. E · preliminar)
 > **Trecho usado:** "quando necessário para a execução de contrato ou de procedimentos preliminares relacionados a contrato do qual seja parte o titular"
 > **Como cobrou:** troca de termo — a certa é "(E) O consentimento do titular é uma das bases legais que autorizam o tratamento de dados pessoais, ao lado de outras hipóteses, como a execução de contrato." A errada (D) troca por "o consentimento prévio do titular a sua base legal primeira, da qual derivam as demais hipóteses de tratamento".
-> **Lastro:** PDF p. 13 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q34]]
+> **Lastro:** PDF p. 13 · Q34
 
 > [!tip]- Lupa de prova: LGPD art. 7º: o consentimento é uma base entre as dez
 > **O padrão:** questão sobre as hipóteses do art. 7º e sobre o consentimento, com distratores que mudam o estatuto do consentimento. (padrão de 1 prova, não confirmado)
@@ -3797,7 +3797,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q30 (gab. A · oficial)
 > **Trecho usado:** "o tratamento por pessoas jurídicas de direito público do parágrafo único do art. 1º da LAI (Lei 12.527/2011) atende à finalidade pública"
 > **Como cobrou:** conceito — três afirmativas (gab. A: I, II e III). A I cobra o art. 23, caput (tratamento pelo poder público observa princípios e finalidade pública); a II (consentimento como hipótese legal, art. 7º) e a III (encarregado, art. 41) estão em outros headings.
-> **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q30]]
+> **Lastro:** PDF p. 17 · Q30
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q43 (gab. A · preliminar)
 > **Trecho usado:** "Art. 23, caput: o tratamento por pessoas jurídicas de direito público do parágrafo único do art. 1º da LAI (Lei 12.527/2011) atende à finalidade pública"
@@ -5219,7 +5219,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q22, item IV (gab. C · oficial)
 > **Trecho usado:** "II - quanto ao orçamento da Administração, nos termos do art. 24 desta Lei."
 > **Como cobrou:** V/F; o item IV diz que a publicidade é mitigada pelo sigilo da fase preparatória, com divulgação obrigatória só a partir do edital, e a resolução da prova o considera falso (a publicidade só é mitigada quanto ao orçamento estimado).
-> **Lastro:** [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q22]]
+> **Lastro:** Q22
 
 > [!tip]- Lupa: quem não pode disputar a licitação (art. 14)
 > **A ideia em uma frase:** o art. 14 fecha a porta para quem teria vantagem indevida (autor do projeto), conflito (vínculo com quem decide), sanção ou ligação societária que anula a competição.
@@ -5375,7 +5375,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q22, item I (gab. C · oficial)
 > **Trecho usado:** "deverá observar o princípio da segregação de funções, vedada a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos"
 > **Como cobrou:** V/F; o item I diz que a segregação de funções "impõe que a mesma pessoa não pode acumular atribuições que possam gerar conflito de interesses ou oportunidades para fraudes, como a elaboração do termo de referência e a fiscalização da execução contratual", e a resolução da prova o considera verdadeiro.
-> **Lastro:** [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q22]]
+> **Lastro:** Q22
 
 > [!tip]- Lupa: "preferencialmente" (art. 7º) × "entre servidores efetivos" (art. 8º)
 > **A ideia em uma frase:** o art. 7º trata de quem pode ser designado para as funções essenciais da lei em geral e deixa uma margem ("preferencialmente"); o art. 8º trata do agente de contratação e fecha a escolha entre servidores efetivos ou empregados públicos dos quadros permanentes.
@@ -5473,7 +5473,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q22, item IV (gab. C · oficial)
 > **Trecho usado:** "o orçamento estimado da contratação poderá ter caráter sigiloso, sem prejuízo da divulgação do detalhamento dos quantitativos e das demais informações necessárias para a elaboração das propostas"
 > **Como cobrou:** V/F; o item IV diz que a publicidade é mitigada pelo sigilo da fase preparatória, com divulgação obrigatória só a partir do edital, e a resolução da prova o considera falso (a publicidade só é mitigada quanto ao orçamento estimado, que o art. 13, parágrafo único, II, remete a este art. 24).
-> **Lastro:** [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q22]]
+> **Lastro:** Q22
 
 > [!tip]- Lupa: ETP: o que é obrigatório e o que se justifica
 > **A ideia em uma frase:** o ETP tem 13 elementos, mas só 5 são obrigatórios; os outros 8 podem faltar, desde que a falta seja justificada.
@@ -6200,7 +6200,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q22, item II (gab. C · oficial)
 > **Trecho usado:** "Em caso de empate entre duas ou mais propostas, serão utilizados os seguintes critérios de desempate, nesta ordem"
 > **Como cobrou:** V/F; o item II diz que a competitividade não autoriza critérios de desempate que favoreçam empresas com práticas de desenvolvimento nacional sustentável, e a resolução da prova o considera falso: a lei prevê critérios de desempate além do menor preço (art. 60).
-> **Lastro:** [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q22]]
+> **Lastro:** Q22
 
 > [!tip]- Lupa: prazos mínimos do art. 55
 > **A ideia em uma frase:** o prazo depende do objeto (bens, serviços, obras), do critério de julgamento e do regime de execução, e cada faixa tem um número que a prova troca.
@@ -6650,7 +6650,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q22 (gab. C · oficial)
 > **Trecho usado:** "segregação de funções, da motivação"
 > **Como cobrou:** V/F de quatro sentenças sobre princípios da Lei 14.133/2021; a certa é "(C) V, F, V, F". Os itens I (segregação de funções) e III (motivação) trazem princípios do rol do art. 5º; os itens II (critério de desempate) e IV (publicidade só a partir do edital) trazem afirmações categóricas que a resolução da prova considera falsas.
-> **Lastro:** [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q22]]
+> **Lastro:** Q22
 
 > [!tip]- Lupa: guardar o rol de 22 princípios
 > **A ideia em uma frase:** o art. 5º lista 22 princípios sem hierarquia entre eles; o mais seguro é reconhecer cada um pelo conteúdo, não só pelo nome decorado.
@@ -7790,7 +7790,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#Duração e execução dos contratos (arts. 105 a 123)]]: o art. 121, § 3º, III (conta vinculada) é o instrumento que o art. 142 admite; o art. 121, § 3º, II, condiciona o pagamento à quitação trabalhista.
 > - [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: o art. 92, V, VI e § 7º (condições de pagamento, medição e adimplemento) são cláusulas contratuais.
 > - [[P1 - Direito Administrativo#Alteração dos contratos e dos preços (arts. 124 a 136)]]: o art. 124, II, "c" (forma de pagamento sem antecipação) é a regra do art. 145.
-> - [[P1 - Direito Financeiro#Estágios da despesa]]: o art. 146 remete ao art. 63 da Lei 4.320/1964 (liquidação).
 
 > [!quote]- Texto literal: Art. 141 (Lei 14.133/2021, PDF p.3)
 > Art. 141. No dever de pagamento pela Administração, será observada a ordem cronológica para cada fonte diferenciada de recursos, subdividida nas seguintes categorias de contratos:
@@ -8947,7 +8946,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q31 (gab. A · oficial)
 > **Trecho usado:** "Agentes políticos integram a categoria dos agentes públicos, exercendo funções de direção e orientação estatal"
 > **Como cobrou:** conceito — três afirmativas (gab. A: II e III). A II repete a nota; a I restringe o conceito de agente público aos servidores efetivos concursados (falsa) e a III cobra o servidor estatutário, sem trecho na nota.
-> **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q31]]
+> **Lastro:** PDF p. 18 · Q31
 
 - **Agente de direito × agente de fato:** de direito é quem ingressou regularmente (deputado eleito, servidor concursado e empossado). De fato é quem exerce função pública sem investidura regular, em duas espécies: **necessário**, que atua em situação excepcional, como calamidade, colaborando como se fosse agente de direito; **putativo**, que atua na presunção de legitimidade, mas com investidura irregular (Estratégia, Agentes Públicos, p. 13). O putativo tem direito à remuneração do período, sem devolução, para não haver enriquecimento ilícito da Administração (p. 14).
   - ⚠️ O servidor que completa 75 anos e continua trabalhando vira **agente de fato**, porque a aposentadoria compulsória é de pleno direito (p. 160).
@@ -9016,7 +9015,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > O PDF de Agentes Públicos da RFB (p. 32) traz o mesmo enunciado como **Súmula 266 do STJ**; vale essa numeração.
 
 > [!info]- Ponte
-> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Disposições preliminares (arts. 1º a 9º)]]: a regra gaúcha de quem ocupa comissão e função, e o nepotismo do Estatuto (2º grau) contra a SV 13 (3º grau).
 > - [[P1 - Direito Constitucional#Jurisprudência: servidores públicos e concurso]]: a SV 13 e a Súmula 14 do STF já estão lá.
 
 - **Cargo, emprego e função (quadro do PDF, p. 21):** cargo → servidor público, regime estatutário (legal), entidades de direito público; emprego → empregado público, CLT (contratual, bilateral), entidades de direito privado e, desde o fim da obrigatoriedade do RJU, também as de direito público; função → conjunto de atribuições sem cargo ou emprego (função de confiança e função temporária) (Estratégia, Agentes Públicos, p. 21).
@@ -9334,9 +9332,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 5o O servidor de que trata o inciso II somente terá os proventos calculados com base nas regras atuais se permanecer pelo menos cinco anos no cargo.
 > § 6o O Poder Executivo regulamentará o disposto neste artigo.
 
-> [!info]- Ponte
-> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Promoção e provimento derivado (arts. 36 a 55)]]: o provimento derivado no Estatuto do RS (a prova é estadual).
-
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 1)
 > - FGV, TRT-24 2025 Polícia Judicial → estável, aposentado voluntariamente há 2 anos, pede para voltar, há vaga e interesse = **reversão** (gab. E, p. 53).
 > - FGV, IBGE 2016 PAD → junta declara insubsistentes os motivos da invalidez = **reversão**, no mesmo cargo ou no resultante de transformação (gab. C, p. 75); OAB 2014 → mesmo caso, gab. B (p. 85); TJ-PI 2015 → reversão "pode ocorrer quando insubsistentes os motivos da aposentadoria por invalidez" (gab. D, p. 76).
@@ -9488,7 +9483,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 2o O servidor investido em mandato eletivo ou classista não poderá ser removido ou redistribuído de ofício para localidade diversa daquela onde exerce o mandato.
 
 > [!info]- Ponte
-> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Vacância, remoção e redistribuição]]: remoção e redistribuição no Estatuto do RS.
 > - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: o art. 38 da CF tem o mesmo desenho do art. 94 para o mandato eletivo.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 1)
@@ -9583,7 +9577,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **O erro clássico:** ler "indenização" no sentido comum (compensar algo ruim) e marcar insalubridade ou hora extra. Foi o erro de 09/11 no caderno C04 DADM.
 
 > [!info]- Ponte
-> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Vantagens: indenizações, gratificações e adicionais (arts. 85 a 122)]]: o rol de vantagens do Estatuto do RS.
 > - [[ERRO DIREITO ADMINISTRATIVO#09/11]]: o erro da Q9 (marcou a lista de adicionais).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 2)
@@ -9646,9 +9639,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 80. As férias somente poderão ser interrompidas por motivo de calamidade pública, comoção interna, convocação para júri, serviço militar ou eleitoral, ou por necessidade do serviço declarada pela autoridade máxima do órgão ou entidade.
 > Parágrafo único. O restante do período interrompido será gozado de uma só vez, observado o disposto no art. 77.
 
-> [!info]- Ponte
-> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Férias (arts. 67 a 77)]]: férias no Estatuto do RS.
-
 ### Licenças (arts. 81 a 92 e 102)
 - [x] status [dom:: 0] [peso:: 2] ✅ 2026-11-25
 - **Rol:** doença em pessoa da família; afastamento do cônjuge ou companheiro; serviço militar; atividade política; capacitação; interesses particulares; mandato classista (Lei 8.112/1990, art. 81, I a VII; Planalto). Na licença por doença em pessoa da família é <mark style="background:#fff88f">vedado exercer atividade remunerada</mark> (§ 3º).
@@ -9706,7 +9696,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **O erro clássico:** trocar merecimento por antiguidade. Foi a ilusão de saber de 09/11 (Q12 do caderno C04 DADM, marcada com certeza).
 
 > [!info]- Ponte
-> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Licenças (arts. 127 a 157)]]: licenças no Estatuto do RS.
 > - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: CF, art. 38, IV, a mesma exceção do merecimento.
 > - [[ERRO DIREITO ADMINISTRATIVO#09/11]]: a ilusão de saber da Q12.
 
@@ -9963,7 +9952,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Independência das instâncias e declaração de bens]]: Súmula 651 do STJ, demissão por improbidade em PAD sem condenação judicial.
 > - [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]]: na improbidade o prazo conta do fato; na ação disciplinar da 8.112, do conhecimento.
-> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Penalidades (arts. 187 a 197)]]: penalidades no Estatuto do RS.
 
 **Quem aplica a pena** (Lei 8.112, art. 141, quadro do PDF, p. 41)
 
@@ -10043,9 +10031,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 >
 > Art. 182. Julgada procedente a revisão, será declarada sem efeito a penalidade aplicada, restabelecendo-se todos os direitos do servidor, exceto em relação à destituição do cargo em comissão, que será convertida em exoneração.
 > Parágrafo único. Da revisão do processo não poderá resultar agravamento de penalidade.
-
-> [!info]- Ponte
-> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Processo administrativo disciplinar: comissão, instrução e julgamento (arts. 205 a 249)]]: o PAD no Estatuto do RS.
 
 **Prazos do PAD** (síntese do PDF, p. 36–46)
 

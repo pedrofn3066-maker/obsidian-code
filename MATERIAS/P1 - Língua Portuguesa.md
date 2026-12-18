@@ -268,7 +268,7 @@ Disciplina, foco e planejamento: isso é fundamental para uma boa preparação.
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q8 (gab. B · preliminar)
 > **Trecho usado:** "esse(s), essa(s), isso: retomam algo que já foi mencionado anteriormente (valor anafórico)."
 > **Como cobrou:** conceito — ordenar quatro períodos; III ("Tal desconhecimento") e I ("Sem essa compreensão") retomam algo já dito e por isso não abrem o parágrafo; II introduz o problema e IV fecha com "por isso". A certa é "(B) II, III, I, IV"; abrir por III ou I deixa o anafórico sem antecedente. A nota traz só a regra do anafórico, não a ordem problema, causa, consequência e proposta.
-> **Lastro:** PDF p. 7 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q8]]
+> **Lastro:** PDF p. 7 · Q8
 ---
 
 ✅ **aquele(s), aquela(s), aquilo):** normalmente retomam o termo mais distante; já “este/esta” retomam o mais próximo.
@@ -1711,7 +1711,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q2 (gab. E · preliminar)
 > **Trecho usado:** "O acento diferencial que indica plural ocorre com os verbos "ter", "vir" e respectivos derivados."
 > **Como cobrou:** troca de termo — pede a análise correta da acentuação de "pública", "temática", "também" e da forma "vem" de "vem adquirindo"; a certa é "(E) [...] "vem" permanece sem acento por concordar com sujeito singular"; a errada C troca o motivo: ""vem" recebe acento diferencial quando empregado com sujeito no singular". A nota cobre só a parte vem/vêm; as regras de proparoxítona e oxítona não estão nela.
-> **Lastro:** PDF p. 5 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q2]]
+> **Lastro:** PDF p. 5 · Q2
 
 > [!tip]- Lupa de prova: Acento diferencial de "vem" e "vêm"
 > **O padrão:** a prova juntou a acentuação de palavras do texto ("pública", "temática", "também") com a forma "vem", e a decisão sobre "vem" cai na regra que a nota já tem: o circunflexo marca o plural. (padrão de 1 prova, não confirmado)
@@ -1875,7 +1875,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q10 (gab. A · preliminar)
 > **Trecho usado:** "Quadro 6 (imagem): É PROIBIDO o emprego de CRASE antes de verbos no INFINITIVO. Ex.: Começou a trabalhar cedo."
 > **Como cobrou:** conceito — V/F sobre regência e crase; o item I diz que em "tende a enxergar o tributo" o "a" recebe acento grave (falso: "a" antes de infinitivo não tem crase), e é o único item que o quadro da nota decide. II (sujeitar-se a), III (acesso às informações) e IV (adjetivo "fundamental") dependem de regência que a nota não traz. A certa é "(A) F, V, V, F".
-> **Lastro:** PDF p. 7 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q10]]
+> **Lastro:** PDF p. 7 · Q10
 
 > [!tip]- Lupa de prova: Crase antes de infinitivo e termo regente
 > **O padrão:** a prova cobrou crase em V/F que exige achar o termo regente da preposição; só a parte "antes de infinitivo" está na nota. (padrão de 1 prova, não confirmado)

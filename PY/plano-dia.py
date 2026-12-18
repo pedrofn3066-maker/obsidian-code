@@ -159,9 +159,8 @@ TAREFAS_ESPECIAIS = {
     ("fechamento", None): [
         ("fechar", "Fechamento da semana", 25,
          "Rode `python3 PY/fechamento-semana.py` (só depois de registrar o simulado e a correção). Abra a nota, "
-         "confira o ranking do Ganho potencial, os rodízios de S5 e a Fila de reforço; o plano da semana lê dali.",
+         "confira o ranking do ganho potencial (na própria nota do fechamento) e a Fila de reforço; o plano da semana lê dali.",
          [("Fechamento da semana", "Painel/Fechamento da semana"),
-          ("Ganho potencial", "Detalhes/Painel/Ganho potencial"),
           ("Fila de reforço", "Detalhes/Painel/Fila de reforço")]),
         ("fechar", "Diagnóstico de erro", 15,
          "Agrupe os erros da semana por erro_tipo: o que mais se repete manda no plano.",

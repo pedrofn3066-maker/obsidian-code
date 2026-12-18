@@ -1,4 +1,6 @@
-# Perfil do erro — LTM e Direito Financeiro
+# Perfil do erro — lei seca (medido na LTM e no Direito Financeiro)
+
+> Histórico (03/10/2026): as duas matérias saíram do cofre, mas os padrões de troca valem para qualquer lei seca da RFB.
 
 Lido pela skill `treino` quando a matéria é LTM Santos ou Direito Financeiro (Passo 1). Medido em 03/10/2026 sobre os cadernos de erros (LTM: 31 entradas, 18/09 a 02/10; DF: 32 entradas, 16/09 a 01/10) e as provas absorvidas. A contagem de LTM sai do `PY/erros-recentes.py`; a classificação de DF é aproximada, feita a olho. Reconte quando houver mais ~15 erros novos: o perfil muda.
 

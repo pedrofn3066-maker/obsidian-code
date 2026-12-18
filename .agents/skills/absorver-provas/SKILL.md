@@ -44,7 +44,7 @@ Concluído quando o diagnóstico não tem aviso sem resposta e o nº de questõe
 Para **cada** questão (não só as que a nota cobre), antes de olhar o porquê do gabarito:
 
 1. **Ache no cofre** o que decide a resposta. Nunca leia nota inteira (têm até 1400+ linhas):
-   - qual nota: `python3 PY/diretorio-materias.py [palavra]`. Legislação **específica de Santos** vive em `LTM ISS SANTOS/` (fora do git; memória `iss-santos-prep`), a **da Bahia** só em `MATERIAS/`. Na dúvida, pergunte;
+   - qual nota: `python3 PY/diretorio-materias.py [palavra]`. Legislação estadual ou municipal não entra no cofre (foco RFB). Na dúvida, pergunte;
    - headings e `dom::`: `python3 PY/indice-materia.py "MATERIAS/<nota>.md"`; linha do heading (tolera NBSP): `python3 PY/achar-heading.py "<nota>" "<trecho>"` (o aviso `SEM tracker` pode ser falso; confira com `sed -n`);
    - o trecho: `grep -niE "termo.{1,2}outro" "<nota>"` (`.{1,2}` por causa do NBSP) e `Read` de ~40 linhas;
    - o resto do cofre: `Erradas/ERRO *.md`, `Questoes/Diario/`, `wiki/concepts/` (súmulas) e as provas já registradas (`python3 PY/provas-recorrencia.py <termo>`) mostram se a regra já foi cobrada e onde o Pedro erra; `python3 PY/plano-dia.py --diag "<matéria>"` dá `dom` e erros.
@@ -80,7 +80,7 @@ Pare e peça aprovação. Concluído quando as onze colunas estão preenchidas e
 
 ## Passo 5 — escrever (só após aprovação), nesta ordem
 
-**Antes de editar qualquer nota** (`MATERIAS/`, `Erradas/`, `LTM ISS SANTOS/`), copie-a para `$TMPDIR/provas/<nome>.antes.md`: é a base do Passo 6. O `git show HEAD:` só serve se a nota não tinha mudança não commitada, e no cofre do Pedro quase sempre tem. Escreva por script Python que **localiza heading e trecho por texto** (não por nº de linha: cada inserção desloca as seguintes; nunca `old_string` exato, por causa do NBSP), recusa âncora que não ache exatamente uma vez e roda antes em modo simulação, imprimindo heading, linha e se há tracker.
+**Antes de editar qualquer nota** (`MATERIAS/`, `Erradas/`), copie-a para `$TMPDIR/provas/<nome>.antes.md`: é a base do Passo 6. O `git show HEAD:` só serve se a nota não tinha mudança não commitada, e no cofre do Pedro quase sempre tem. Escreva por script Python que **localiza heading e trecho por texto** (não por nº de linha: cada inserção desloca as seguintes; nunca `old_string` exato, por causa do NBSP), recusa âncora que não ache exatamente uma vez e roda antes em modo simulação, imprimindo heading, linha e se há tracker.
 
 ### 5a. A prova resolvida — um arquivo, só questões
 
@@ -90,7 +90,7 @@ Se o arquivo já existe é reabsorção: atualize, não duplique. Concluído qua
 
 ### 5b. Cruzar as questões erradas
 
-Para toda nota `Erradas/ERRO *.md` (e `LTM ISS SANTOS/ERRO *.md`) das matérias tocadas, ou a pedida em `--erradas`. Comece pelos títulos dos callouts (`grep -nE "^> \[!(bug|question)\]"`); a busca por palavra no corpo traz ruído. **Só as que o Pedro errou ou ficou em dúvida** (`(acertei)`/`(acertou)` sem `Obs.` de dúvida ficam de fora). Para cada uma:
+Para toda nota `Erradas/ERRO *.md` das matérias tocadas, ou a pedida em `--erradas`. Comece pelos títulos dos callouts (`grep -nE "^> \[!(bug|question)\]"`); a busca por palavra no corpo traz ruído. **Só as que o Pedro errou ou ficou em dúvida** (`(acertei)`/`(acertou)` sem `Obs.` de dúvida ficam de fora). Para cada uma:
 
 1. Identifique a regra que ela testa (`A Regra`, `Onde caí`, o `[[Nota#Heading]]`).
 2. Ache-a nas provas resolvidas (`provas-recorrencia.py <termo>` ou `--heading`) e leia a questão (o `marcado` do `Na matéria`) antes de concluir. Procure também **a própria prova** nas erradas (`grep -rn "<órgão>" Erradas/`): o Pedro pode ter feito uma questão dela (🟰). **Ao absorver a N-ésima prova, reabra as linhas já escritas**: troque a contagem e reavalie os ⚪ contra a prova nova (um tópico que ninguém cobrava pode ter passado a ✅ ou 🔶).
@@ -104,7 +104,7 @@ Para toda nota `Erradas/ERRO *.md` (e `LTM ISS SANTOS/ERRO *.md`) das matérias 
 
    ```
    >
-   > **Prova anterior (29/09 · 3 provas absorvidas):** ✅ Condiz — IBAM 2026 Bragança Q31 (gab. A) cobrou a mesma regra · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q31]]
+   > **Prova anterior (29/09 · 3 provas absorvidas):** ✅ Condiz — IBAM 2026 Bragança Q31 (gab. A) cobrou a mesma regra · Q31
    ```
 
 Sem prova absorvida para a matéria, **não** escreva `⚪`: diga no relatório que não há base.
@@ -121,7 +121,7 @@ Por heading aprovado, só acrescentando:
    > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q31 (gab. A · oficial)
    > **Trecho usado:** "<até ~25 palavras copiadas da nota>"
    > **Como cobrou:** <ângulo> — <o que a certa diz / o termo que a errada trocou, literal do PDF>
-   > **Lastro:** PDF p. 15 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q31]]
+   > **Lastro:** PDF p. 15 · Q31
    ```
 4. **Lupa de prova** (só onde o Passo 3 mandou), depois do callout, em três partes: **o padrão** → **a armadilha** (alternativa errada literal, termo trocado) → **como resolver** (só regra que a nota já tem). Rotule inferência.
 
@@ -145,9 +145,9 @@ Regras: nunca altere o texto de um heading (quebra `[[Nota#Heading]]`) nem uma p
    ```
    O `--limpo` remove grifo teal, `[prova:: N]`, callouts de prova, a linha das Erradas e os brancos que os separam: o `cmp` sai **sem diferença**, byte a byte. Se diferir, o `diff` mostra o que se perdeu: pare. Use arquivos: `diff <(…)` e `cmp <(…)` são bloqueados no sandbox e dão erro que parece divergência.
 2. **Contagem das marcas:** `python3 PY/provas-recorrencia.py --conferir` termina em `OK` (`!` = N que não bate; `?` = heading com prova sem marca, válido só sem tracker).
-3. **Renderização:** `python3 PY/checar-markdown.py "<nota>"` (`--tudo` em `LTM ISS SANTOS/` e na prova resolvida) e `python3 PY/grifos.py "<nota>"` sem linha `!`. Na prova resolvida: `grep -n '\[!.*\]-\]' "<prova>.md"` vazio.
+3. **Renderização:** `python3 PY/checar-markdown.py "<nota>"` (`--tudo` na prova resolvida) e `python3 PY/grifos.py "<nota>"` sem linha `!`. Na prova resolvida: `grep -n '\[!.*\]-\]' "<prova>.md"` vazio.
 4. **Links, nos dois sentidos:** todo `[[Nota#Heading]]` da prova resolvida resolve; todo `[[<prova>#Qn]]` das matérias e das Erradas aponta para um `### Qn` que existe; todo heading marcado aparece em alguma questão da prova resolvida.
 5. **Auditoria de lastro:** confira cada callout com o PDF (nº, página, gabarito, alternativa). Por script: cada linha de enunciado e alternativa da prova resolvida, sem espaços e com as ligaduras "ﬁ/ﬂ" trocadas, tem que ser trecho do texto extraído (tirando "GABARITO PRELIMINAR" e os rótulos "A)"); um enunciado que arrastou o texto-base da questão seguinte aparece aqui. O que falhar sai ou vira `> [!warning]-`.
 6. **Relatório** em tabela (o que foi marcado e onde, lacunas, conflitos, erradas com veredito) e depois: **prioridade de estudo** (cobrado em prova × erro recente × `dom` baixo, via `plano-dia.py --diag`); **perfil da banca** (só com ≥ 2 provas da mesma banca; rotule o de 1 prova); marcas `[prova:: N]` altas sem lupa nem texto literal na nota, onde vale `/absorver-pdf` ou `/triar-inbox`.
 
-O PDF **fica onde está**. Não commite sem o Pedro pedir. `LTM ISS SANTOS/` é gitignorado: as marcas nele só existem no disco.
+O PDF **fica onde está**. Não commite sem o Pedro pedir.

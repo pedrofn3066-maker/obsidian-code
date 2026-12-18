@@ -769,7 +769,7 @@ Como usar: no TEC, em Filtros → Assunto, marque o nó exato da árvore abaixo.
 
 ## Direito Civil
 
-28.692 questões no TEC, 208 assuntos. Notas do cofre: [[P1 - Direito Civil]]. Página: https://www.tecconcursos.com.br/materias/direito-civil
+28.692 questões no TEC, 208 assuntos. Notas do cofre: P1 - Direito Civil. Página: https://www.tecconcursos.com.br/materias/direito-civil
 
 - 01 [Direito Civil (Conceito, Objeto, Princípios, Fontes, Histórico, etc)](https://www.tecconcursos.com.br/materias/direito-civil/direito-civil-conceito-objeto-principios-fontes-historico-etc) (58)
 - 02 [Das Pessoas (arts. 1º a 78)](https://www.tecconcursos.com.br/materias/direito-civil/das-pessoas-arts-1-a-78) (4481)
@@ -1207,7 +1207,7 @@ Como usar: no TEC, em Filtros → Assunto, marque o nó exato da árvore abaixo.
 
 ## AFO, Direito Financeiro e Contabilidade Pública
 
-88.475 questões no TEC, 204 assuntos. Notas do cofre: [[P1 - Direito Financeiro]], [[P2 - CASP]]. Página: https://www.tecconcursos.com.br/materias/afo-direito-financeiro-e-contabilidade-publica
+88.475 questões no TEC, 204 assuntos. Notas do cofre: P1 - Direito Financeiro, P2 - CASP. Página: https://www.tecconcursos.com.br/materias/afo-direito-financeiro-e-contabilidade-publica
 
 - 01 [Introdução à Administração Financeira e Orçamentária](https://www.tecconcursos.com.br/materias/afo-direito-financeiro-e-contabilidade-publica/introducao-a-administracao-financeira-e-orcamentaria) (605)
   - 01.01 [A Atividade Financeira do Estado](https://www.tecconcursos.com.br/materias/afo-direito-financeiro-e-contabilidade-publica/a-atividade-financeira-do-estado) (75)
@@ -2046,7 +2046,7 @@ Como usar: no TEC, em Filtros → Assunto, marque o nó exato da árvore abaixo.
 
 ## Matemática Financeira
 
-14.235 questões no TEC, 48 assuntos. Notas do cofre: [[P2 - Matemática Financeira]]. Página: https://www.tecconcursos.com.br/materias/matematica-financeira
+14.235 questões no TEC, 48 assuntos. Notas do cofre: P2 - Matemática Financeira. Página: https://www.tecconcursos.com.br/materias/matematica-financeira
 
 - 01 [Conceitos Iniciais: Definição de Capital, Montante, Taxa e Desconto. ](https://www.tecconcursos.com.br/materias/matematica-financeira/conceitos-iniciais-definicao-de-capital-montante-taxa-e-desconto) (161)
 - 02 [Regime de Juros e Descontos Simples](https://www.tecconcursos.com.br/materias/matematica-financeira/regime-de-juros-e-descontos-simples) (4591)

@@ -32,9 +32,9 @@ Notas de `MATERIAS/` variam de 100 a 1400+ linhas. Não leia o arquivo inteiro p
 
 | Assunto | Destinos possíveis | Critério |
 | --- | --- | --- |
-| Orçamento público, princípios orçamentários, LDO/PPA/LOA | `Direito Financeiro`, `Finanças Públicas`, `CASP` | A própria nota de Direito Financeiro avisa: "sobreposição forte com Finanças Públicas, estudar as duas juntas". Sem pista clara do ângulo (jurídico × econômico × contábil), perguntar. |
-| Inflação, juros reais/aparentes | `Macro Economia`, `Matemática Financeira` | Se vier com cálculo/fórmula → Matemática Financeira. Se for conceito/efeito econômico → Macro Economia. |
-| Simples Nacional | `Direito Tributário` (regra geral, LC 123), `Legislação Tributária Estadual` (ótica estadual do ICMS) | Se a captura for sobre o regime em si → Direito Tributário. Se for sobre como o Simples afeta o ICMS estadual → LTE. |
+| Orçamento público, princípios orçamentários, LDO/PPA/LOA, LRF | `Finanças Públicas`, `Micro e Finanças Públicas` | Direito Financeiro e CASP saíram do cofre (18/12/2026). Conceito econômico ou regra fiscal → Finanças Públicas; sem pista clara, perguntar. |
+| Inflação, juros reais/aparentes | `Macro Economia`, `Raciocínio Lógico` | Se vier com cálculo/fórmula → Raciocínio Lógico (juros simples e compostos). Se for conceito/efeito econômico → Macro Economia. |
+| Simples Nacional | `Direito Tributário` (regra geral, LC 123), `Legislação Tributária Federal` (tributos federais no Simples, obrigações acessórias) | Se a captura for sobre o regime em si → Direito Tributário. Se for sobre IRPJ/CSLL/PIS/Cofins/IPI dentro do Simples → Legislação Tributária Federal. |
 
 Essa tabela não é exaustiva — se `achar-heading.py` ou `indice-materia.py` mostrar o mesmo assunto plausível em duas notas fora dessa lista, trate como sobreposição nova: pergunte, não escolha.
 

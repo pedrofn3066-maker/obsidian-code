@@ -22,7 +22,6 @@ Rode a busca de `.claude/skills/tirar-duvida/SKILL.md`, "Passo 1 — buscar no c
 - `python3 PY/indice-materia.py "MATERIAS/<nota>.md"`: peso VINTEUM e `dom` do tópico.
 - `python3 PY/erros-recentes.py "Erradas/ERRO <MATÉRIA>.md" --dias 60`: pontos cegos e como ele erra (LITERAL × TROCADO).
 - `python3 PY/provas-recorrencia.py <termos>`: provas que cobraram o tópico, com a questão. Termo curto casa dentro de outra palavra (`LDO` acha `saldo`): use termo longo ou `--heading "Nota#Heading"`.
-- Tema municipal de Santos (LOM, CTM, ITBI, PAF): `LTM ISS SANTOS/`, não `MATERIAS/`.
 
 **Concluído** quando você leu o trecho do heading (com a linha) e sabe dizer se o cofre está **ok**, **parcial** ou **ausente** para o que o Pedro perguntou.
 
@@ -65,5 +64,5 @@ Termine perguntando: *"Salvar em `Claude/Claude - <Matéria>.md`?"* Se sim, siga
 ## Regras
 
 - "Está no cofre" só depois de ler o trecho. Nunca invente artigo, súmula ou percentual; se não achou, diga.
-- Em dúvida sobre o concurso (BA ou Santos), pergunte antes de decidir onde o assunto entra (`CLAUDE.md`, "Objetivo").
+- Assunto fora do edital da RFB: pergunte antes de decidir onde ele entra (`CLAUDE.md`, "Objetivo").
 - Nunca edite `MATERIAS/` e nunca commite.

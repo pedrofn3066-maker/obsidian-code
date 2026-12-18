@@ -243,8 +243,8 @@
 > > 10.000 × 1,03 − 3.000 = 7.300; 7.300 × 1,03 − 4.000 = 3.519; <mark style="background:#fff88f">3.519 × 1,03 = 3.624,57</mark>.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Juros Simples e Compostos;]] — marcado (callout `Prova anterior`)
-> > [[P2 - Matemática Financeira#- Equivalência de Capitais;]] — vizinho
+> > - Juros Simples e Compostos; — marcado (callout `Prova anterior`)
+> > - Equivalência de Capitais; — vizinho
 > > **Fonte:** resolução própria (cálculo conferido em Python)
 
 ### Q13
@@ -756,7 +756,7 @@
 > > **(B)** o contrato de serviço de marcenaria tem <mark style="background:#fff88f">forma livre</mark> (art. 107); a forma escrita teria só função de prova. **(A)**, **(C)** e **(E)** inventam forma obrigatória; **(D)** cria presunção absoluta que a lei não dá.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Fatos jurídicos e negócio jurídico (arts. 104 a 114)]] — marcado (callout `Prova anterior`)
+> > Fatos jurídicos e negócio jurídico (arts. 104 a 114) — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, art. 107)
 
 ### Q38
@@ -776,7 +776,7 @@
 > > **(A)** reproduz o art. 462: o preliminar <mark style="background:#fff88f">não exige a forma do definitivo, mas deve ter seus requisitos essenciais</mark>. **(B)** a recusa permite execução específica (art. 463), não só perdas e danos; **(C)** sem objeto definido não há adjudicação; **(D)** a cláusula de arrependimento é admitida; **(E)** o juiz pode suprir a vontade (art. 464).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Formação e extinção dos contratos (arts. 427 a 480)]] — marcado (callout `Prova anterior`)
+> > Formação e extinção dos contratos (arts. 427 a 480) — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 462 a 466)
 
 ### Q39
@@ -796,7 +796,7 @@
 > > **(E)** a compradora assumiu o risco da <mark style="background:#fff88f">quantidade</mark>, não da existência (art. 459); como nada foi plantado, não há alienação e o preço volta. **(C)** descreve a emptio spei (art. 458), que não é o caso; **(A)** o contrato é aleatório, não comutativo; **(B)** e **(D)** erram o tipo contratual.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Classificação dos Contratos]] — marcado (callout `Prova anterior`)
+> > Classificação dos Contratos — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 458 e 459)
 
 ### Q40
@@ -816,7 +816,7 @@
 > > **(C)** os vitrais retirados para voltar ao lugar <mark style="background:#fff88f">continuam imóveis</mark> (art. 81, II). **(B)** as portas novas não instaladas são móveis (art. 84); **(A)** e **(E)** as portas antigas vendidas são móveis, mas não consumíveis nem fungíveis; **(D)** os vitrais não viram móveis.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#- Bens;]] — marcado (callout `Prova anterior`)
+> > - Bens; — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 81 e 84)
 
 ### Q41
@@ -836,7 +836,7 @@
 > > **(D)** a responsabilidade do incapaz é <mark style="background:#fff88f">subsidiária</mark>: Carlos responde se os pais não tiverem meios (art. 928). **(A)** o patrimônio do filho não afasta a dos pais; **(B)** 'necessariamente' ignora a subsidiariedade; **(C)** e **(E)** os pais não podem reaver do descendente incapaz (art. 934).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Responsabilidade civil — fundamentos (arts. 927 a 931)]] — marcado (callout `Prova anterior`)
+> > Responsabilidade civil — fundamentos (arts. 927 a 931) — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 928, 932, I, e 933)
 
 ### Q42
@@ -860,7 +860,7 @@
 > > Questão anulada pela FGV. Pelo art. 324 do CC, a entrega do título faz presumir o pagamento, mas a presunção é relativa: o credor pode provar a falta em 60 dias (I certo, II errado). Pelo art. 319, o devedor pode reter o pagamento enquanto não lhe for dada a quitação (III). Não achei o motivo oficial da anulação. Sem marca na nota.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Civil#Do Pagamento (arts. 304 a 333)]] — mapeado (questão anulada, sem marca)
+> > Do Pagamento (arts. 304 a 333) — mapeado (questão anulada, sem marca)
 > > **Fonte:** resolução própria
 
 ### Q43
@@ -880,7 +880,7 @@
 > > **(E)** com 25% dos votos sem controle, a investida é coligada e o investimento vai pelo <mark style="background:#fff88f">método da equivalência patrimonial</mark> (art. 248). **(A)** o relatório menciona as modificações do exercício, não de três; **(B)** a participação recíproca é vedada entre controladora e controladas, com prazo de 6 meses; **(C)** consolidação é para controladas; **(D)** a ação exige 5% sem caução só em certos casos.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Coligadas, controladas e participação recíproca]] — marcado (callout `Prova anterior`)
+> > Coligadas, controladas e participação recíproca — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (Lei 6.404/76, arts. 243, 244, 246, 248 e 249)
 
 ### Q44
@@ -904,7 +904,7 @@
 > > **F** a SCP pode ter mais de um sócio ostensivo. **F** a dissolução e o crédito quirografário decorrem da falência do <mark style="background:#fff88f">ostensivo</mark>; a do participante segue as regras dos contratos bilaterais. **V** o patrimônio especial só produz efeitos em relação aos sócios (art. 994, § 1º). Sequência F, F, V.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Sociedade em conta de participação]] — marcado (callout `Prova anterior`)
+> > Sociedade em conta de participação — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (CC, arts. 991 a 996)
 
 ### Q45
@@ -928,7 +928,7 @@
 > > **I** está certo: pedido <mark style="background:#fff88f">até 48 horas antes</mark>, e a mesa informa os votos necessários (art. 141, § 1º). **II** troca o mínimo de 10% (ou o fixado pela CVM) por 5%. **III** distorce o § 7º, que depende de os minoritários terem eleito conselheiro em separado.
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Empresarial#Acionistas: obrigações, direitos essenciais e voto]] — marcado (callout `Prova anterior`)
+> > Acionistas: obrigações, direitos essenciais e voto — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (Lei 6.404/76, art. 141)
 
 ### Q46
@@ -949,7 +949,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Direito Tributário#Das Regras Civis e Empresariais (arts. 68 a 73-A da LC nº 123/2006)]] — marcado (callout `Prova anterior`)
-> > [[P1 - Direito Empresarial#Sociedade limitada: deliberações dos sócios]] — vizinho
+> > Sociedade limitada: deliberações dos sócios — vizinho
 > > **Fonte:** resolução própria (LC 123/2006, art. 70)
 
 ### Q47
@@ -1624,8 +1624,8 @@
 > > PMT = 92.820 × 0,1 / (1 − 1/1,4641) = 29.282. Na data da 2ª: 29.282 + 29.282/1,1 + 29.282/1,21 = 29.282 + 26.620 + 24.200 = <mark style="background:#fff88f">80.102</mark> (D).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Série de Pagamentos - Rendas.]] — marcado (callout `Prova anterior`)
-> > [[P2 - Matemática Financeira#Sistema de Amortização Francês (Price)]] — vizinho
+> > - Série de Pagamentos - Rendas. — marcado (callout `Prova anterior`)
+> > Sistema de Amortização Francês (Price) — vizinho
 > > **Fonte:** resolução própria (cálculo conferido em Python)
 
 ### Q79
@@ -1645,7 +1645,7 @@
 > > SAC: amortização 1.600; juros da 2ª = (40.000 − 1.600) × 2% = 768 → 2.368. Price = 2.048,82. SAM = <mark style="background:#fff88f">(2.368 + 2.048,82)/2 = 2.208,41</mark> (B).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#Sistemas Mistos de Amortização]] — marcado (callout `Prova anterior`)
+> > Sistemas Mistos de Amortização — marcado (callout `Prova anterior`)
 > > **Fonte:** resolução própria (cálculo conferido em Python)
 
 ### Q80
@@ -1665,5 +1665,5 @@
 > > Questão anulada pela FGV. Lendo 40% como rendimento bruto: ganho líquido = 40% × 0,8 = 32%; real = 1,32/1,10 − 1 = 20% (C). O enunciado chama os 40% de 'rendimento líquido', o que cria ambiguidade. Não achei o motivo oficial da anulação. Sem marca na nota.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Matemática Financeira#- Juros Reais x Aparentes;]] — mapeado (questão anulada, sem marca)
+> > - Juros Reais x Aparentes; — mapeado (questão anulada, sem marca)
 > > **Fonte:** resolução própria
