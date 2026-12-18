@@ -4259,6 +4259,65 @@ Percentuais do quadro da perg. 015 (p. 15–16, conferido na imagem da página):
 
 ⚠️ O adiantamento **não** gera passivo — é conta do ativo sendo baixada. O incremento efetivo no passivo é só a soma das obrigações a recolher/pagar (100 + 250 + 70 + 1.080 = 1.500), não o salário bruto.
 
+### Folha de pagamento: salários, encargos e contabilização
+- [ ] status [dom:: 0] [peso:: 3]
+
+*(Item 17 do conteúdo programático provisório da RFB, 2026. Lastro: Estratégia RFB, Contabilidade Geral, PDF 36, pp. 10–21. Gravado em 18/12/2026.)*
+
+**Regra-mãe** *(p. 10–11)*: salários e encargos que incidem sobre o **empregador** são <mark>despesa</mark> do mês trabalhado (regime de competência): `D Despesa com Salários / C Salários a Pagar`; no pagamento, `D Salários a Pagar / C Disponível`. Se o pagamento acontece junto com o fato gerador, não há passivo: `D Despesa com Salários / C Disponível`.
+
+**Quem paga o quê** *(p. 12–14)*:
+
+| Verba | Natureza para a empresa | Lançamento |
+| --- | --- | --- |
+| **INSS patronal** e **FGTS** | <mark>despesa</mark> (encargos sociais) | `D Despesa c/ Encargos Sociais / C INSS a Recolher / C FGTS a Recolher` |
+| **INSS do empregado** e **IRRF** | <mark>retenção</mark>, não despesa: a empresa só desconta e repassa | sai de Salários a Pagar: `C INSS a Recolher` (ou `C IRRF a Recolher`) no lugar de parte do líquido |
+| **Salário-família** e **salário-maternidade** | <mark>crédito da empresa contra a Previdência</mark>: a empresa paga e compensa no INSS a recolher | `D INSS a Recolher / C Salários a Pagar` |
+
+- A base dos encargos é **salário + horas extras** (o terço de férias também entra, p. 15).
+- A conta **INSS a Recolher** recebe <mark>as duas cotas</mark> (patronal e do empregado); muda só a contrapartida (CESPE, SUFRAMA 2013, gab. Errado para "exclusivamente pela cota patronal", p. 13).
+- ⚠️ O PDF cita a alíquota do empregado como "8% a 11%" (p. 14): é a regra anterior à EC 103/2019. A tabela atual dos segurados e a cota patronal estão no Previdenciário (pontes abaixo). Na prova, a questão dá o valor ou a alíquota.
+
+**Exemplo do PDF** *(p. 12)*: salários 100.000; horas extras 10.000; INSS patronal 20.000; INSS do empregado 11.000; FGTS 8.000.
+
+```
+D Despesa com Salários ............ 100.000
+D Despesa c/ Horas Extras .......... 10.000
+C Salários a Pagar ................. 99.000
+C INSS a Recolher (empregado) ...... 11.000
+
+D Despesa c/ Encargos Sociais ...... 28.000
+C INSS a Recolher (patronal) ....... 20.000
+C FGTS a Recolher .................. 8.000
+```
+
+Despesa total do mês = 110.000 + 28.000 = **138.000**; o INSS retido (11.000) não é despesa.
+
+**Férias e 13º salário** *(p. 15–16)*: apropriados <mark>1/12 por mês</mark> (`D Despesa com Férias / C Férias a Pagar`; `D Despesa com 13º Salário / C 13º Salário a Pagar`). A fração de **15 dias ou mais** conta como mês inteiro; o **terço de férias** soma-se ao salário na base dos encargos. "Provisão para férias" e "provisão para 13º" são nomes <mark>ultrapassados</mark>: não há incerteza de prazo ou valor, então são **passivos apropriados por competência (*accruals*)**, não provisões do CPC 25.
+
+**Adiantamento a empregados** *(p. 16–18)*: é <mark>ativo</mark> (direito contra o empregado), não despesa. Os três momentos *(p. 20–21)*:
+1. adiantamento: `D Adiantamentos a Empregados / C Disponível`;
+2. fim do mês de competência: `D Despesa com Salários / C Adiantamentos a Empregados / C Salários a Pagar`;
+3. pagamento: `D Salários a Pagar / C Disponível`.
+
+CESPE, MP-TO 2006 (gab. Errado): no adiantamento **não** se debita despesa, porque o fato gerador ainda não ocorreu (p. 17–18).
+
+**Vale-transporte** *(p. 18–20)*: a empresa paga o transporte e desconta <mark>6% do salário</mark> do empregado; a **despesa** é a diferença. FUNDATEC, SEFAZ-RS 2013: salário 1.600 → desconto de **R$ 96,00** (gab. A); vale total de 2,85 × 4 × 22 = 250,80 → despesa de 154,80 (o PDF escreve "258,80 − 96,00", erro de digitação; a conta fecha com 250,80).
+
+> [!tip]- Lupa: despesa, retenção ou crédito?
+> **A ideia:** antes de lançar, pergunte de quem é o ônus. Ônus da empresa é despesa; ônus do empregado retido pela empresa é só passivo a repassar; ônus da Previdência adiantado pela empresa é crédito que abate o INSS a recolher.
+>
+> **O passo a passo:** (1) salários e horas extras → despesa; (2) INSS patronal e FGTS sobre (salários + horas extras) → despesa de encargos; (3) INSS do empregado e IRRF → saem do líquido, sem despesa; (4) salário-família e maternidade → débito no INSS a recolher; (5) férias e 13º → 1/12 por mês, com encargos.
+>
+> **O erro clássico:** lançar o INSS do empregado como despesa; dizer que a conta INSS a Recolher recebe só a cota patronal; debitar despesa no adiantamento; chamar férias e 13º de provisão no sentido do CPC 25.
+
+> [!info]- Ponte
+> - [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)|Previdenciário › Contribuição patronal das empresas]]: as alíquotas da cota patronal.
+> - [[P2 - Direito Previdenciário#Contribuição previdenciária dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e cláusula de arrependimento (Lei 8.212/1991, arts. 20, 21 e 25; EC 103/2019)|Previdenciário › Contribuição dos segurados]]: a tabela progressiva que substituiu os "8% a 11%".
+> - [[P2 - Direito Previdenciário#Parcelas que não integram (II): vale-transporte, ajuda de custo da mudança, diárias, bolsa de estágio, PLR e abono do PIS/PASEP (Lei 8.212/1991, art. 28, § 9º, "f" a "l"; Leis 7.418/1985 e 10.101/2000)|Previdenciário › Parcelas que não integram (II)]]: o vale-transporte fora do salário de contribuição.
+> - [[P2 - Legislação Tributária Federal#IRRF: tabela progressiva, regime de caixa, adiantamentos, deduções mensais e obrigações acessórias (RIR/2018, arts. 677, 678 e 685; Lei 15.270/2025)|LTF › IRRF: tabela progressiva]]: o IRRF retido na folha.
+> - [[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]]: por que férias e 13º não são provisão.
+
 ### Benefícios a Empregados (CPC 33 R1): categorias, contribuição definida e benefício definido
 
 - Quatro categorias (item 5, p. 3–4): (a) **curto prazo** — salários, encargos, férias e licenças remuneradas, participação nos lucros e bônus, benefícios não monetários, desde que liquidados em até 12 meses após o período; (b) **pós-emprego** — aposentadoria, seguro de vida e assistência médica pós-emprego; (c) **outros de longo prazo** — licença sabática, jubileu, invalidez de longo prazo; (d) **rescisórios**.
