@@ -7968,6 +7968,26 @@ Efeitos da exclusão de ofício *(art. 84)*:
 > **Como cobrou:** literalidade — soma de quatro afirmativas verdadeiras (gab. C): ação fiscal por estabelecimento com a receita de todos e AINF com o CNPJ da matriz (I); competência privativa para autuar obrigação acessória, com os documentos de cada ente (II); multa do ente autuante (III); AINF como documento único de autuação da obrigação principal (IV)
 > **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q3]]
 
+**Acréscimos legais (LC 123, arts. 35 e 37; Res. CGSN 140, art. 95)**
+
+- **Juros e multas** *(LC 123, art. 35; repetido no art. 95 da Res. CGSN 140, PDF p. 111)*: aos tributos do Simples aplicam-se as normas de <mark>juros e multa de mora e de ofício previstas para o imposto de renda</mark>, <mark>inclusive em relação ao ICMS e ao ISS</mark>, quando for o caso. As multas de ofício estão no art. 96, logo abaixo; as multas por declaração e comunicação (LC 123, arts. 36 a 38-B), na tabela dos arts. 97-A a 99.
+- **Esfera penal** *(LC 123, art. 37)*: as multas da LC 123 <mark>não excluem as sanções penais</mark>, inclusive por declaração falsa, adulteração de documentos e nota fiscal em desacordo com a operação, a que se sujeitam o **titular ou sócio**.
+
+> [!quote]- Texto literal: Arts. 35 e 37 da LC 123/2006 (Planalto, texto compilado, 18/12/2026)
+> Art. 35. Aplicam-se aos impostos e contribuições devidos pela microempresa e pela empresa de pequeno porte, inscritas no Simples Nacional, as normas relativas aos juros e multa de mora e de ofício previstas para o imposto de renda, inclusive, quando for o caso, em relação ao ICMS e ao ISS.
+>
+> Art. 37. A imposição das multas de que trata esta Lei Complementar não exclui a aplicação das sanções previstas na legislação penal, inclusive em relação a declaração falsa, adulteração de documentos e emissão de nota fiscal em desacordo com a operação efetivamente praticada, a que estão sujeitos o titular ou sócio da pessoa jurídica.
+
+> [!tip]- Lupa: de onde vêm os acréscimos do Simples
+> **A ideia:** o Simples não tem regra própria de juros e multa sobre o tributo pago fora do prazo; ele pega emprestada a do **imposto de renda** e a estende ao ICMS e ao ISS recolhidos no DAS.
+>
+> **O passo a passo:** (1) atraso sem ação fiscal → juros e multa de mora pela regra federal do IR; (2) lançamento de ofício → multas do art. 96 da Res. CGSN 140 (75% como regra); (3) obrigação acessória (Defis, PGDAS-D, comunicação de exclusão) → multas próprias da LC 123, arts. 36 a 38-B; (4) crime → art. 37, sem prejuízo das multas.
+>
+> **O erro clássico:** dizer que o ICMS e o ISS do Simples seguem os juros e multas da legislação estadual ou municipal (seguem a do IR, art. 35), ou que pagar a multa afasta a responsabilidade penal do sócio (art. 37).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#ITR: pagamento — prazo, quotas e acréscimos (Lei 9.393/1996, arts. 12 e 13)]]: os acréscimos moratórios dos tributos federais, que o art. 35 manda aplicar.
+
 **Infrações e multas** *(arts. 93 a 99, p. 91–95)*
 
 - Infração é toda ação ou omissão, <mark>voluntária ou involuntária</mark>, que importe inobservância das normas do Simples (art. 93). Agravam: sonegação, fraude, conluio e <mark>reincidência</mark> (nova ação ou omissão em até 2 anos do ato de lançamento). Também há infração na omissão de receitas, na diferença de base de cálculo e na insuficiência de recolhimento (art. 94). Aplicam-se os juros e multas de mora e de ofício do imposto sobre a renda (art. 95).
