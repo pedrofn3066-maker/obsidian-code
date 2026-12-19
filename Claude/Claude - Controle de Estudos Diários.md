@@ -26,6 +26,55 @@ tags:
 > * **Matéria:** [[Claude - P2 - Finanças Públicas|P2 - Finanças Públicas]]
 >   * **Assunto:** spillover pede transferência condicionada, não livre (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
+>   * **Assunto:** armazenagem é atividade de apoio, não primária (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** OTM responde pelos dois pares: unitização e consolidação (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** mandatos do TPR: 2 anos (renovável 2×) e 3 anos (5º, não renovável) (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** com Balassa são 5 estágios e a ZPT fica fora (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** 2 Estados → 3 árbitros; mais de 2 → 5 (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** art. XXIV só prevê ALC e UA (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** multimodal = contrato único (CTMC) (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** sem protecionismo líquido a terceiros (§ 5º, a) (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** sem urgência e frete mínimo → aquaviário (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** 15 dias de consultas e 30 dias para o parecer (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** mercado comum não está no art. XXIV (reincidente) (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** mercado comum fora do art. XXIV (3ª vez no dia) (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** internalização vem do caráter intergovernamental, não do estágio (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** 'substancialmente todo o comércio' não permite excluir setor livremente (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** renovável por até 2 períodos, não uma única vez (reincidente) (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** a passagem pelo GMC não é obrigatória (lote 5 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** recurso ao TPR só discute direito; decisão por equidade não comporta recurso (lote 5 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** inverteu quem pode ser renovado (3ª vez no dia) (lote 5 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** o ORA acumulado também entra no ganho (lote P2 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** para voltar ao Razão sem ajustes, os sinais se invertem (lote P2 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** transação entre sócios vai direto ao PL (lote P2 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** advocacia paga a CPP fora do DAS; não há retenção de 11% (lote P2 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** direção é única em cada esfera, não no Ministério da Saúde (lote P2 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
 
 > [!calendar]- 📅 17/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]

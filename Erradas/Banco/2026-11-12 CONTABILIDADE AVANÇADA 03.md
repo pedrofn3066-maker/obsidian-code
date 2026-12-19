@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-11-24
-erros_heading: 5
+situacao: acertou depois
+volta_em: 2026-12-20
+erros_heading: 6
 ---
 # dividendo de participação avaliada pelo custo: até seis meses da compra, abate o investimento
 

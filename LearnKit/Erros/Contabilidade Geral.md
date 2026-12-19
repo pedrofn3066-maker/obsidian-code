@@ -128,6 +128,51 @@ O | (C) em substituição ao regime de competência. |
 O | (E) em registros auxiliares, desde que modifiquem a escrituração mercantil. |
 I | Você marcou A; gabarito D. A escrituração oficial (mercantil) **não muda** por causa da lei tributária. O que a lei tributária ou uma lei especial exige de diferente vai exclusivamente em livros ou registros auxiliares, sem tocar na escrituração mercantil nem nas demonstrações da Lei. **(A)** e **(B)** misturam com outro instituto: a **nota explicativa** é para quando a própria companhia **muda** de método ou critério com efeito relevante (§ 1º), e não para a lei tributária. **(C)** o regime de competência continua valendo. **(E)** é o inverso: os registros auxiliares existem justamente para **não** modificar a escrituração mercantil. Fonte: Lei 6.404/76, art. 177, § 2º (pdf-md `Lei 6.404-1976 S.A. (Planalto, vigente).md`).. [[P2 - Contabilidade Avançada e de Custos#Escrituração (Lei 6.404/76)]] |
 
+T | 09/11 07:15 · DMPL: reserva de capital altera o total do PL, reserva de lucros não |
+MCQ | Sobre as demonstrações contábeis, é correto afirmar: |
+A | (D) Na DMPL, a constituição de reserva de capital altera o saldo total do patrimônio líquido, enquanto a de reserva de lucros apenas move valores entre contas. |
+O | (A) Na DMPL, a constituição de reserva de lucros aumenta o saldo total do patrimônio líquido. |
+O | (B) A DVA é a demonstração que evidencia a destinação do lucro do exercício entre reservas e dividendos. |
+O | (C) No Balanço Orçamentário, a coluna Despesas Pagas inclui o pagamento de restos a pagar processados inscritos em exercícios anteriores. |
+O | (E) No Balanço Orçamentário, considera-se despesa orçamentária executada a despesa liquidada. |
+I | Você marcou E; gabarito D. A alternativa certa vinha da DMPL e não foi marcada. Reserva de lucros nasce do próprio lucro, que já está no PL: só move de conta. Reserva de capital entra de fora (ex.: ágio na emissão de ações): aumenta o total. A B troca DVA por DMPL: quem mostra a destinação do lucro é a DMPL. Fonte: cofre `MATERIAS/P1 - Contabilidade Geral.md:170` (baseado só na nota). [[P1 - Contabilidade Geral#DMPL]] |
+
+T | 09/11 07:30 · reserva de lucros não altera o total do PL (certeza e errou, reincidente do F2) |
+MCQ | Durante o exercício, uma companhia: (I) constituiu reserva de lucros com parte do lucro do período; (II) constituiu reserva de capital; (III) aumentou o capital com recursos novos dos sócios. Na DMPL, alteram o saldo total do patrimônio líquido |
+A | (C) apenas II e III. |
+O | (A) apenas I. |
+O | (B) apenas II. |
+O | (D) apenas I e III. |
+O | (E) I, II e III. |
+I | Você marcou D; gabarito C. Causa: ilusão de saber. A reserva de lucros é feita com o lucro que já está no PL: sai de Lucros Acumulados e vai para a reserva, e o total não muda. A reserva de capital e o aumento de capital com recursos novos trazem valor de fora, e o total sobe. Você inverteu I e II. ⚠️ Ressalva do Pedro (09/11): o enunciado não dizia de onde veio a reserva de capital, e ele leu como remanejamento. Mas a lei não admite reserva de capital por remanejamento: o art. 182, § 1º, da Lei 6.404 só lista entradas de fora (ágio na subscrição, alienação de partes beneficiárias e bônus de subscrição). Mesmo nessa leitura, a D continuava errada, porque afirma que a reserva de lucros (I) altera o total. Fonte: cofre `MATERIAS/P1 - Contabilidade Geral.md:170` (baseado só na nota). [[P1 - Contabilidade Geral#DMPL]] |
+
+T | 09/11 07:45 · transferir lucro para reserva estatutária não altera o total do PL (certeza e errou, 3ª vez hoje) |
+MCQ | No exercício, uma companhia: (I) emitiu novas ações recebendo em dinheiro valor acima do nominal, e registrou o excedente (ágio) como reserva de capital; (II) transferiu parte do saldo de Lucros Acumulados para uma reserva estatutária; (III) incorporou ao capital social parte de uma reserva de lucros; (IV) declarou dividendos aos acionistas. Na DMPL, alteram o saldo total do patrimônio líquido |
+A | (A) apenas I e IV. |
+O | (B) apenas I, III e IV. |
+O | (C) apenas II e III. |
+O | (D) apenas I e II. |
+O | (E) I, II, III e IV. |
+I | Você marcou D; gabarito A. Causa: ilusão de saber. O PL é uma caixa com gavetas. Altera o total o que entra ou sai da caixa: o ágio (I) entra em dinheiro, e os dividendos declarados (IV) saem para o passivo. Não altera o que só muda de gaveta: Lucros Acumulados → reserva estatutária (II) e reserva de lucros → capital social (III). Fonte: cofre `MATERIAS/P1 - Contabilidade Geral.md:170` e `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3632-3637`. [[P1 - Contabilidade Geral#DMPL]] |
+
+T | 10/11 09:17 · reserva de lucros não altera o total do PL (4ª vez; marcou reserva de capital) |
+MCQ | Entre as operações abaixo, a única que não altera o saldo total do Patrimônio Líquido é: |
+A | (B) a constituição de reserva de lucros a partir do lucro do exercício. |
+O | (A) a distribuição de dividendos aos acionistas. |
+O | (C) a aquisição de ações de emissão própria, mantidas em tesouraria. |
+O | (D) a constituição de reserva de capital. |
+O | (E) o aumento de capital com recursos novos aportados pelos sócios. |
+I | Você marcou D; gabarito B. Reserva de lucros sai do lucro que já está no PL: só troca de conta (lucros acumulados → reserva), o total fica igual. Reserva de capital é entrada de fora (ex.: ágio na emissão de ações) e aumenta o total. Dividendos e ações em tesouraria reduzem; aumento de capital com recursos novos aumenta. Quarta vez que a troca é a mesma: a palavra "reserva" puxa as duas para o mesmo lado. Fonte: cofre `MATERIAS/P1 - Contabilidade Geral.md:170` (baseado só na nota). [[P1 - Contabilidade Geral#DMPL]] |
+
+T | 10/11 09:49 · reserva de lucros não altera o total do PL (5ª vez; chutou "igual à de capital") |
+MCQ | Na Demonstração das Mutações do Patrimônio Líquido, a constituição de reserva de lucros: |
+A | (C) não altera o total do PL, porque só transfere valor entre contas do próprio PL. |
+O | (A) aumenta o total do PL, porque cria uma conta nova de reserva. |
+O | (B) reduz o total do PL, porque retira valor do lucro do exercício. |
+O | (D) altera o total do PL, do mesmo modo que a constituição de reserva de capital. |
+O | (E) só altera o total do PL quando a reserva é estatutária. |
+I | Você marcou D; gabarito C. Causa: chute. O lucro do exercício já está dentro do PL (lucros acumulados). Constituir reserva de lucros só tira de uma gaveta do PL e põe em outra: o total não mexe. A reserva de capital é diferente porque o valor entra de fora (ex.: ágio na emissão de ações). Nesta rodada você igualou as duas; nas anteriores, trocou a de lucros pela de capital. Nos dois casos o nó é o mesmo: não perguntar de onde veio o valor. Fonte: cofre `MATERIAS/P1 - Contabilidade Geral.md:170` (baseado só na nota). [[P1 - Contabilidade Geral#DMPL]] |
+
 ^learnkit-792247531
 T | 08/12 16:24 · empréstimo a diretor fora do negócio usual é ARLP |
 MCQ | Em 31/12/X1, a Cia. Kappa tem: (1) duplicata de cliente a vencer em 30/06/X2; (2) empréstimo concedido a um diretor, fora dos negócios usuais, a vencer em 30/04/X2. No balanço, |
@@ -147,3 +192,34 @@ O | (C) R$ 26.000. |
 O | (D) R$ 46.600. |
 O | (E) R$ 23.800. |
 I | Você marcou C; gabarito A. Saldo real = o que **os dois lados** já sabem. O que a empresa já lançou e o banco não: ajusta o **extrato** (depósito pendente soma, cheque em trânsito deduz). O que o banco já fez e a empresa não: ajusta o **Razão** (cobrança soma, tarifa deduz). Extrato: 38.800 + 5.000 − 12.800 = 31.000; Razão: 24.000 + 7.200 − 200 = 31.000. **(C)** 26.000 deduziu os cheques e esqueceu de somar o depósito pendente. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6505` · ESAF 2002 RFB (callout na nota). [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]] |
+
+T | 18/12 · custo inicial e origem do dinheiro |
+MCQ | Em 2025, uma sociedade empresária adquiriu três ativos, do seguinte modo:
+• Um computador por R$ 20.000. Para o pagamento, foi resgatado um investimento. Os custos com o resgate do investimento foram de R$ 1.000.
+• Um automóvel por R$ 40.000. Para o pagamento, foi solicitado um empréstimo bancário. Os custos do empréstimo que foram atribuídos diretamente à aquisição foram de R$ 5.000.
+• Uma máquina por R$ 50.000. Para o pagamento, os sócios da sociedade empresária aumentaram o seu capital social. Os custos vinculados com o aumento do capital foram de R$ 2.000.
+Os três ativos foram classificados como imobilizado no Balanço Patrimonial da sociedade empresária. Assinale a opção que indica o custo inicial do computador, do automóvel e da máquina, respectivamente: |
+A | (C) R$ 20.000; R$ 45.000; R$ 50.000. |
+O | (A) R$ 20.000; R$ 40.000; R$ 50.000. |
+O | (B) R$ 20.000; R$ 40.000; R$ 52.000. |
+O | (D) R$ 21.000; R$ 45.000; R$ 50.000. |
+O | (E) R$ 21.000; R$ 45.000; R$ 52.000. |
+I | Você marcou A; gabarito C. Gasto para obter o dinheiro fica fora do custo do bem, salvo o custo de empréstimo diretamente atribuído à aquisição, na linha do **CPC 20**. Computador: 20.000 (o resgate vai ao resultado). Automóvel: 40.000 + 5.000 = 45.000. Máquina: 50.000 (o gasto com aumento de capital é redutora do PL). **(A)** exclui também o custo do empréstimo, apesar de o enunciado dizer "atribuídos diretamente à aquisição". Fonte: comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3263` (regra dos juros) e `:4889` (gasto com emissão de ações). [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] |
+
+T | 18/12 · prédio alugado por empresa de locação |
+MCQ | Uma sociedade empresária exerce a atividade de arrendamento de imóveis a terceiros. Em 31/12/2024, ela atuou como arrendadora e realizou um arrendamento operacional de um prédio de quatro andares a uma escola em um contrato de dois anos. O prédio estava avaliado no Balanço Patrimonial da sociedade empresária por R$ 800.000. O aluguel mensal era de R$ 10.000. O primeiro andar da escola era destinado à secretaria e a atendimentos e o restante era destinado às aulas. Assinale a opção que indica a classificação do prédio no Balanço Patrimonial da sociedade empresária em 31/12/2024: |
+A | (D) R$ 800.000 em ativo imobilizado. |
+O | (A) R$ 60.000 em ativo imobilizado e R$ 180.000 em propriedade para investimentos. |
+O | (B) R$ 200.000 em ativo imobilizado e R$ 600.000 em propriedade para investimentos. |
+O | (C) R$ 240.000 em propriedade para investimentos. |
+O | (E) R$ 800.000 em propriedade para investimentos. |
+I | Você marcou E; gabarito D. Para a banca, quando alugar imóveis é a atividade-fim da empresa, o prédio é imobilizado: o **CPC 27, item 6**, inclui o bem mantido "para aluguel a outros". **(E)** seria a resposta para quem aluga como renda à parte da atividade principal. **(A)**, **(B)** e **(C)** usam o uso dos andares pela escola ou o total dos aluguéis, que não decidem a classificação. Fonte: comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:9002` (questão) e `:5528` (regra em conflito). [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] |
+
+T | 18/12 · reversão da PECLD na DRE |
+MCQ | Em 01/01/2024, uma sociedade empresária tinha R$ 50.000 a receber de clientes. As perdas estimadas com crédito de liquidação duvidosa eram de R$ 5.000. Na data, a sociedade empresária resolveu que passaria a aceitar somente pagamentos à vista. A sociedade empresária prestou serviços até 20/12 e entrou em recesso até o ano seguinte. Ao elaborar a sua Demonstração do Resultado mensal apurou os seguintes saldos: Receita de vendas: R$ 200.000; Custo das mercadorias vendidas: R$ 80.000; Despesas comerciais: R$ 50.000; Despesas administrativas: R$ 40.000. Em 27/12, todos os clientes pagaram integralmente as suas dívidas, de modo que a sociedade empresária precisou reconhecer uma reversão em perdas estimadas com crédito de liquidação duvidosa. O reconhecimento do fato modificou a Demonstração do Resultado do seguinte modo: |
+A | (D) as despesas operacionais foram de -R$ 90.000 para -R$ 85.000; |
+O | (A) o lucro bruto foi de R$ 30.000 para R$ 35.000; |
+O | (B) o lucro bruto foi de R$ 120.000 para R$ 125.000; |
+O | (C) as despesas operacionais foram de -R$ 90.000 para -R$ 95.000; |
+O | (E) não houve modificações. |
+I | Você marcou E; gabarito D. A perda estimada não se confirmou, então a PECLD é revertida e a reversão passa pelo resultado operacional, sem tocar no lucro bruto. Lançamento: D PECLD / C Reversão de PECLD, R$ 5.000. Lucro bruto: 200.000 − 80.000 = 120.000, antes e depois. Despesas operacionais líquidas: 90.000 − 5.000 = 85.000. **(E)** vale para o recebimento em si (D Caixa / C Clientes), que não mexe no resultado; a reversão mexe. **(A)** e **(B)** levam a reversão ao lucro bruto; **(C)** inverte o sinal. Fonte: comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2628`. [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] |

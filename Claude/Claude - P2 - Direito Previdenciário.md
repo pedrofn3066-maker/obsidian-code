@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/12
+
+> [!question]- 18/12/2026 · P2 - Direito Previdenciário · advocacia paga a CPP fora do DAS; não há retenção de 11% (análise enxuta do lote P2 da /slot S5)
+> **Explicação do Tutor:**
+> Simples: CPP dentro do DAS, ==salvo Anexo IV== (construção, vigilância, limpeza, conservação e ==advocacia==), que paga sobre a folha. Retenção de 11% só em cessão de mão de obra ou empreitada; advocacia não sofre.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] — MATERIAS/P2 - Direito Previdenciário.md:1955 (LC 123/2006, art. 18, § 5º-C, VII)
+
+> [!question]- 18/12/2026 · P2 - Direito Previdenciário · direção é única em cada esfera, não no Ministério da Saúde (análise enxuta do lote P2 da /slot S5)
+> **Explicação do Tutor:**
+> SUS: direção ==única em cada esfera de governo==, com ações descentralizadas. O Ministério da Saúde dirige só a esfera federal.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] — MATERIAS/P2 - Direito Previdenciário.md:201 (CF, art. 198)
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P2 - Direito Previdenciário · 30/6 não é prazo fatal; a vedação só vem 5 anos depois (análise enxuta do lote R2 da /revisao)

@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-11-24
+situacao: acertou depois
+volta_em: 2026-12-20
 erros_heading: 1
 ---
 # LÑR só sobre a parte em estoque, líquida de tributos

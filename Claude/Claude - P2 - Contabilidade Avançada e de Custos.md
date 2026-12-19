@@ -8,6 +8,50 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/12
+
+> [!question]- 18/12/2026 · P2 - Contabilidade Avançada e de Custos · o ORA acumulado também entra no ganho (análise enxuta do lote P2 da /slot S6)
+> **Explicação do Tutor:**
+> Perdeu a influência, o ganho tem ==três parcelas==: a parte vendida, a parte mantida levada a ==valor justo== e o ==ORA acumulado== que passa ao resultado. Fazer só preço menos custo da parte vendida dá a alternativa de 40.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Parcela | Conta | Ganho |
+> > | --- | --- | --- |
+> > | parte vendida | 240 − 200 | 40 |
+> > | parte mantida a valor justo | 120 − 100 | 20 |
+> > | ORA credor reclassificado | 20 | 20 |
+> > | **total** | | **80** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6946` e `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6947`
+
+> [!question]- 18/12/2026 · P2 - Contabilidade Avançada e de Custos · para voltar ao Razão sem ajustes, os sinais se invertem (análise enxuta do lote P2 da /slot S6)
+> **Explicação do Tutor:**
+> Ache primeiro o ==saldo ajustado== pelo extrato. Depois monte a equação: Razão + cobrança − tarifa = ajustado. Quem quer o Razão ==antes dos ajustes== faz o caminho de volta, com os sinais trocados.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Passo | Conta | Saldo |
+> > | --- | --- | --- |
+> > | extrato ajustado | 46.000 − 11.000 + 4.000 | 39.000 |
+> > | Razão antes dos ajustes | 39.000 − 5.300 + 300 | 34.000 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7703`
+
+> [!question]- 18/12/2026 · P2 - Contabilidade Avançada e de Custos · transação entre sócios vai direto ao PL (análise enxuta do lote P2 da /slot S6)
+> **Explicação do Tutor:**
+> Pergunte de onde veio a variação. Veio do ==lucro ou prejuízo== da investida: equivalência, no resultado. Veio da ==entrada de outro sócio==, com o controle mantido: direto ao PL.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | O que houve | Destino |
+> > | --- | --- |
+> > | lucro ou prejuízo da investida | resultado de equivalência |
+> > | percentual cai e o controle continua | patrimônio líquido |
+> > | perda do controle | resultado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] — `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6882`
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P2 - Contabilidade Avançada e de Custos · a dívida vai ao balanço pelo dólar do fechamento, e o depósito em dólar gera receita (análise enxuta do lote R7 da /revisao)

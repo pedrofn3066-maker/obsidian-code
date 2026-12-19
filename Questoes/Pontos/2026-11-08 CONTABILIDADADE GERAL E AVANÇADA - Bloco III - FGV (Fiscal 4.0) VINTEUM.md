@@ -1,0 +1,36 @@
+---
+tipo: pontos-tec
+data: 2026-12-18
+idCaderno: 108124686
+caderno: CONTABILIDADADE GERAL E AVANÇADA - Bloco III - FGV (Fiscal 4.0) VINTEUM
+materia: Contabilidade Geral
+banca: FGV
+questoes: 35
+nota_caderno: "[[Questoes/Cadernos/Contabilidade Geral/2026-11-08 CONTABILIDADADE GERAL E AVANÇADA - Bloco III - FGV (Fiscal 4.0) VINTEUM]]"
+---
+# Pontos cobrados — CONTABILIDADADE GERAL E AVANÇADA - Bloco III - FGV (Fiscal 4.0) VINTEUM (08/11/2026)
+
+Extraídos do caderno 108124686 pela `/absorver-caderno` em 18/12/2026: 15 feitas (12 certas, 3 erradas) e 20 sem resposta. 35 questões, 18 pontos, de 29 questões; ficaram de fora 6 acertadas em ponto que não se repete (Q2, Q3, Q4, Q6, Q11 e Q14). Na coluna Gab., `TEC` = gabarito do TEC; `cofre` = sem gabarito do TEC, resolvido pela nota (Q22 a Q35); `—` = não conferido. Lastro = linhas de `MATERIAS/P2 - Contabilidade Avançada e de Custos.md`. Sem texto de questão do TEC.
+
+| # | Heading | Ponto cobrado | Detalhe que a banca troca | Vezes | Pedro | Gab. | Ref. TEC | Lastro |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] | **Pesquisa × desenvolvimento:** pesquisa é despesa; desenvolvimento vira ativo se cumprir os 6 requisitos; o que já foi para despesa não volta ao ativo. | Ativar a seleção de materiais (é pesquisa); reverter a despesa quando o produto dá lucro. | 3 | sem resposta | cofre | #3601430 #3655296 #3195480 | 3491-3500 |
+| 2 | [[P2 - Contabilidade Avançada e de Custos#- Ativo Realizável a Longo Prazo - ARLP;]] | **Partes relacionadas:** empréstimo a coligada, controlada ou acionista fora do negócio usual vai para o ARLP em qualquer prazo; se for negócio usual, segue o prazo. | Classificar só pelo vencimento. | 3 | acertou 3 de 3 | TEC | #3869421 #3584449 #3048241 | 2508-2524 |
+| 3 | [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] | **O uso define o grupo:** bem usado na atividade por mais de um período é imobilizado. | Pôr em investimentos, intangível ou estoque; baixar tudo como custo. | 3 | acertou 2 de 2; 1 sem resposta | TEC | #3395876 #3655216 #3737510 | 3173-3185 |
+| 4 | [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] | **Bem alugado a terceiros como atividade-fim da empresa:** a FGV classifica como imobilizado. ⚠️ Posição da banca, em conflito com a nota (linha 5528: edifício alugado a terceiros é propriedade para investimento); a regra geral da nota não foi mudada. | Marcar propriedade para investimento; ratear pelo uso que o inquilino faz do prédio. | 2 | errou 1 de 2 | TEC | #3228145 #3584451 | 9002-9005; conflito: 5528 |
+| 5 | [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] | **Divulgações do imobilizado:** obrigatórias (itens 74 e 74A) × encorajadas (item 79). | Dar ocioso, totalmente depreciado em operação, retirado de uso ou valor justo como obrigatório. | 2 | sem resposta | TEC | #3195209 #2346655 | 3210-3232 |
+| 6 | [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] | **Custo inicial:** preço + imposto de importação + gastos para deixar o bem pronto para uso. | Usar o preço do mercado interno; esquecer um gasto atribuível; abater a economia futura. | 2 | sem resposta | TEC | #3662338 #3737934 | 3276-3281 |
+| 7 | [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] | **Vida útil definida × indefinida:** a definida amortiza; a indefinida não amortiza e faz teste anual; só há perda se o contábil superar o recuperável. | Reconhecer perda só porque o retorno vai demorar mais. | 2 | sem resposta | cofre | #3442243 #3195473 | 3509-3516 |
+| 8 | [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] | **Lista de clientes:** a comprada é ativo e amortiza; a gerada internamente nunca é ativo. | Ativar pelo valor justo; somar nomes novos à lista comprada; subir ao valor recuperável. | 2 | sem resposta | cofre | #3655260 #3093585 | 3442, 3474 |
+| 9 | [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] | **Origem do dinheiro da compra:** gastos com resgate de investimento e com aumento de capital ficam fora do custo; custo de empréstimo atribuído diretamente à aquisição entrou. ⚠️ Pela nota, só ativo qualificável recebe juros no custo; a FGV aceitou no automóvel porque o enunciado já dava o custo como diretamente atribuído. | Excluir os três gastos, ou incluir os três. | 1 | errou 1 de 1 | TEC | #3869494 | 3263, 4889 |
+| 10 | [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] | **Reversão da PECLD:** o cliente pagou tudo, a reversão melhora o resultado operacional e não mexe no lucro bruto. | Dizer que nada muda na DRE; levar a reversão ao lucro bruto. | 1 | errou 1 de 1 | TEC | #3730368 | 2576, 2628 |
+| 11 | [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;]] | **Vida útil revista:** o saldo contábil se divide pelo prazo novo, dali em diante. | Recalcular desde a compra; ignorar os meses do primeiro ano. | 1 | sem resposta | cofre | #3363521 | 3621 |
+| 12 | [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] | **Treinamento** é sempre despesa. | Ativar pelo custo ou pelo faturamento esperado. | 1 | sem resposta | cofre | #3730359 | 3464 |
+| 13 | não está no cofre | **Ativo com parte tangível e intangível:** decide o elemento mais significativo (CPC 04, não conferido na norma). | Maior valor, maior vida útil ou maior residual. | 1 | sem resposta | — | #3442248 | só o caso do software, 3449 |
+| 14 | [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] | **Marca da adquirida**, em combinação de negócios, é intangível no balanço consolidado. | Deixar em investimentos; não reconhecer por ter sido gerada internamente na adquirida. | 1 | sem resposta | cofre | #3806438 | 3584 (caso análogo) |
+| 15 | [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] | **Item por exigência ambiental** é imobilizado, porque viabiliza o benefício dos outros ativos. | Alegar benefício direto; lançar como despesa. | 1 | sem resposta | cofre | #2046807 | 3245 |
+| 16 | [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] | **Compra à vista com preço menor que o a prazo:** o bem entra pelo preço à vista efetivamente pago. | Registrar o valor a prazo com receita financeira ou desconto obtido. | 1 | sem resposta | cofre | #2046808 | 3258, 3393 |
+| 17 | [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] | **Imobilizado em andamento** inclui bens em uso na fase pré-operacional de um projeto. | Obras em terreno já utilizado; peças de substituição; veículos. | 1 | sem resposta | TEC | #2771907 | 3255, 3398 |
+| 18 | [[P2 - Contabilidade Avançada e de Custos#- Duplicatas Descontadas;]] | **Encargo do desconto de duplicatas** é redutora do passivo e vira despesa com o tempo. | Despesa financeira já na contratação. | 1 | sem resposta | cofre | #3584440 | 3816-3824 |
+
+**Padrão da FGV neste bloco:** caso curto com vários gastos ou bens, para separar o que entra no ativo do que vai ao resultado; o distrator traz um dado que não decide nada (economia futura, faturamento esperado, uso que o inquilino faz do prédio).

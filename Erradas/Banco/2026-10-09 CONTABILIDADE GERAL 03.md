@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 5
+erros_heading: 6
 ---
 # MEP: mais-valia, goodwill e ORA da controlada (CPC 18 e CPC 15)
 

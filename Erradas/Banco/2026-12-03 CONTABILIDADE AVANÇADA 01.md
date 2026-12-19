@@ -19,7 +19,7 @@ causa: "ilusão de saber"
 nivel: "avançado"
 lote: "P1"
 situacao: dominado
-volta_em: 2026-12-13
+volta_em: 2027-01-02
 erros_heading: 5
 ---
 # zona cinzenta entre política e estimativa resolve-se pela estimativa (prospectiva)

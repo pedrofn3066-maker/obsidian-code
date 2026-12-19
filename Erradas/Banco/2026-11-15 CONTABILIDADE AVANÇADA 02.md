@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "R4"
 situacao: acertou depois
 volta_em: 2026-11-18
-erros_heading: 8
+erros_heading: 9
 ---
 # MEP: reconhecimento inicial pelo custo
 

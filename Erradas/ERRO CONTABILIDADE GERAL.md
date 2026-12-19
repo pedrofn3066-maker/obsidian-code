@@ -43,6 +43,95 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/12
+
+> [!calendar]- 📅 18/12/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 18/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (CPRM, Analista em Geociências, 2025, #3730368) — reversão da PECLD na DRE
+> > Em 01/01/2024, uma sociedade empresária tinha R$ 50.000 a receber de clientes. As perdas estimadas com crédito de liquidação duvidosa eram de R$ 5.000. Na data, a sociedade empresária resolveu que passaria a aceitar somente pagamentos à vista. A sociedade empresária prestou serviços até 20/12 e entrou em recesso até o ano seguinte. Ao elaborar a sua Demonstração do Resultado mensal apurou os seguintes saldos: Receita de vendas: R$ 200.000; Custo das mercadorias vendidas: R$ 80.000; Despesas comerciais: R$ 50.000; Despesas administrativas: R$ 40.000. Em 27/12, todos os clientes pagaram integralmente as suas dívidas, de modo que a sociedade empresária precisou reconhecer uma reversão em perdas estimadas com crédito de liquidação duvidosa. O reconhecimento do fato modificou a Demonstração do Resultado do seguinte modo:
+> >
+> > (A) o lucro bruto foi de R$ 30.000 para R$ 35.000;
+> > (B) o lucro bruto foi de R$ 120.000 para R$ 125.000;
+> > (C) as despesas operacionais foram de -R$ 90.000 para -R$ 95.000;
+> > (D) <mark style="background:#affad1">as despesas operacionais foram de -R$ 90.000 para -R$ 85.000;</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">não houve modificações.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A perda estimada não se confirmou, então a PECLD é revertida e <mark style="background:#fff88f">a reversão passa pelo resultado operacional, sem tocar no lucro bruto</mark>.
+> > >
+> > > Lançamento: D PECLD / C Reversão de PECLD, R$ 5.000. Lucro bruto: 200.000 − 80.000 = 120.000, antes e depois. Despesas operacionais líquidas: 90.000 − 5.000 = <span class="g-num">85.000</span>.
+> > > **(E)** vale para o recebimento em si (D Caixa / C Clientes), que não mexe no resultado; a reversão mexe. **(A)** e **(B)** levam a reversão ao lucro bruto; **(C)** inverte o sinal.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > São dois fatos no mesmo dia: receber o cliente (permutativo) e reverter a PECLD (resultado).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] — não grifei agora. A nota lança a reversão como receita; a FGV a mostrou reduzindo as despesas operacionais líquidas.
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2628`
+>
+> > [!question]- 18/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (ALERO, Analista Legislativo, 2026, #3869494) — custo inicial e origem do dinheiro
+> > Em 2025, uma sociedade empresária adquiriu três ativos, do seguinte modo:
+> >
+> > • Um computador por R$ 20.000. Para o pagamento, foi resgatado um investimento. Os custos com o resgate do investimento foram de R$ 1.000.
+> > • Um automóvel por R$ 40.000. Para o pagamento, foi solicitado um empréstimo bancário. Os custos do empréstimo que foram atribuídos diretamente à aquisição foram de R$ 5.000.
+> > • Uma máquina por R$ 50.000. Para o pagamento, os sócios da sociedade empresária aumentaram o seu capital social. Os custos vinculados com o aumento do capital foram de R$ 2.000.
+> >
+> > Os três ativos foram classificados como imobilizado no Balanço Patrimonial da sociedade empresária. Assinale a opção que indica o custo inicial do computador, do automóvel e da máquina, respectivamente:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 20.000; R$ 40.000; R$ 50.000.</mark>
+> > (B) R$ 20.000; R$ 40.000; R$ 52.000.
+> > (C) <mark style="background:#affad1">R$ 20.000; R$ 45.000; R$ 50.000.</mark>
+> > (D) R$ 21.000; R$ 45.000; R$ 50.000.
+> > (E) R$ 21.000; R$ 45.000; R$ 52.000.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Gasto para obter o dinheiro fica fora do custo do bem, salvo o <mark style="background:#fff88f">custo de empréstimo diretamente atribuído à aquisição</mark>, na linha do **CPC 20**.
+> > >
+> > > Computador: 20.000 (o resgate vai ao resultado). Automóvel: 40.000 + 5.000 = <span class="g-num">45.000</span>. Máquina: 50.000 (o gasto com aumento de capital é redutora do PL).
+> > > **(A)** exclui também o custo do empréstimo, apesar de o enunciado dizer <span class="g-cond">"atribuídos diretamente à aquisição"</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Origem do dinheiro | Gasto | Destino |
+> > > | --- | --- | --- |
+> > > | resgate de investimento | 1.000 | resultado |
+> > > | empréstimo atribuído à aquisição | 5.000 | custo do bem |
+> > > | aumento de capital | 2.000 | redutora do PL |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A nota só admite juros no custo de **ativo qualificável**, e um automóvel pronto normalmente não é. Aqui a FGV aceitou porque o enunciado já deu o custo como diretamente atribuído. Siga essa frase quando ela aparecer.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] — não grifei agora
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3263` (regra dos juros) e `:4889` (gasto com emissão de ações)
+>
+> > [!question]- 18/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (CAGE-RS, Auditor do Estado, 2025, #3228145) — prédio alugado por empresa de locação
+> > Uma sociedade empresária exerce a atividade de arrendamento de imóveis a terceiros. Em 31/12/2024, ela atuou como arrendadora e realizou um arrendamento operacional de um prédio de quatro andares a uma escola em um contrato de dois anos. O prédio estava avaliado no Balanço Patrimonial da sociedade empresária por R$ 800.000. O aluguel mensal era de R$ 10.000. O primeiro andar da escola era destinado à secretaria e a atendimentos e o restante era destinado às aulas. Assinale a opção que indica a classificação do prédio no Balanço Patrimonial da sociedade empresária em 31/12/2024:
+> >
+> > (A) R$ 60.000 em ativo imobilizado e R$ 180.000 em propriedade para investimentos.
+> > (B) R$ 200.000 em ativo imobilizado e R$ 600.000 em propriedade para investimentos.
+> > (C) R$ 240.000 em propriedade para investimentos.
+> > (D) <mark style="background:#affad1">R$ 800.000 em ativo imobilizado.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 800.000 em propriedade para investimentos.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Para a banca, quando <mark style="background:#fff88f">alugar imóveis é a atividade-fim da empresa</mark>, o prédio é imobilizado: o **CPC 27, item 6**, inclui o bem mantido "para aluguel a outros".
+> > >
+> > > **(E)** seria a resposta para quem aluga como renda à parte da atividade principal. **(A)**, **(B)** e **(C)** usam o uso dos andares pela escola ou o total dos aluguéis, que não decidem a classificação.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O dado decisivo é a primeira frase (a atividade da empresa). A divisão dos andares só serve para induzir rateio.
+> > > **Conflito com o cofre:** a nota trata edifício alugado a terceiros em arrendamento operacional como propriedade para investimento, e foi o que marquei. Este gabarito é a posição da FGV nesta prova; a regra geral da nota não foi mudada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] · [[P2 - Contabilidade Avançada e de Custos#- Propriedades para Investimento]] — não grifei agora
+> > > **Prova resolvida:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q28]]
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:9002` (questão) e `:5528` (regra em conflito)
+
 ### 08/12
 
 > [!calendar]- 📅 08/12/2026 (2 dúvidas · clique para expandir)

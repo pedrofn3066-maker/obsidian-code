@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "CD1"
 situacao: ainda errando
 volta_em: 2026-12-13
-erros_heading: 3
+erros_heading: 4
 ---
 # Clientes líquido = saldo a receber − PECLD
 

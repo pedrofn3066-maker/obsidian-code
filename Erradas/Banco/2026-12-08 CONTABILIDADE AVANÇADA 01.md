@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "8"
 situacao: ainda errando
-volta_em: 2026-12-09
-erros_heading: 2
+volta_em: 2026-12-19
+erros_heading: 3
 ---
 # extrato recebe o que só a empresa lançou
 

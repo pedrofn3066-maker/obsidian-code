@@ -2,15 +2,14 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
-^learnkit-181197321
-T | 12/11 08:35 · dividendo de participação avaliada pelo custo: até seis meses da compra, abate o investimento |
-MCQ | Pelo método de custo, a companhia recebeu dividendos de uma participação societária adquirida cinco meses antes, sem distribuição deliberada na data da compra. Esse recebimento deve ser registrado como: |
-A | (B) redução do custo do investimento, porque a aquisição ocorreu há menos de seis meses. |
-O | (A) receita de dividendos na DRE, qualquer que seja a data da aquisição. |
-O | (C) redução do custo do investimento apenas se a distribuição já estivesse deliberada na compra. |
-O | (D) outros resultados abrangentes, sem transitar pelo resultado do período. |
-O | (E) receita de dividendos na DRE, com contrapartida direta em caixa e sem efeito no investimento. |
-I | Você marcou E; gabarito B. No método de custo, o dividendo recebido até seis meses depois da aquisição (ou já deliberado na compra) é devolução de parte do preço pago: reduz o custo do investimento e não passa pelo resultado. Passado esse prazo, aí sim vira receita de dividendos na DRE. São duas hipóteses independentes (prazo OU deliberação na compra), não uma só — por isso a C ("apenas se deliberada") erra (art. 416 do RIR/Decreto 9.580/2018). Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5495–5512` (art. 183, III da Lei 6.404/76 e art. 416 do RIR, p. 6–10). [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] |
+T | 12/11 08:34 · perdeu a influência significativa: o MEP acaba na data e o ORA vai para o resultado |
+MCQ | A investidora perde a influência significativa sobre a coligada e a participação remanescente passa a ser um ativo financeiro, mensurado pelo CPC 48. Nessa data, a investidora deve: |
+A | (B) mensurar a participação ao valor justo, reconhecer a diferença no resultado e reclassificar para o resultado o ORA acumulado relativo a esse investimento. |
+O | (A) manter o valor contábil da participação e apenas divulgar o fato em nota explicativa. |
+O | (C) mensurar a participação ao valor justo e reconhecer a diferença em outros resultados abrangentes. |
+O | (D) manter o ORA acumulado no PL, porque a investida não alienou os ativos que o originaram. |
+O | (E) continuar aplicando o MEP até a venda efetiva da participação remanescente. |
+I | Você marcou E; gabarito B. O MEP acaba na data em que o investimento deixa de ser coligada, não na data da venda (item 22). Nessa data, a fatia que sobra é mensurada pelo valor justo, e a diferença entre esse valor e o valor contábil anterior vai para o resultado do período. O ORA acumulado daquele investimento é reciclado para a DRE, na mesma base que seria exigida se a investida tivesse alienado diretamente os ativos. C erra o destino da diferença (manda para ORA); D esquece a reciclagem obrigatória; E troca a data. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5630–5642` (CPC 18 R3, itens 20 e 22, p. 58–59). [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] |
 
 ^learnkit-831148829
 T | 12/11 09:01 · capital social pela taxa histórica e lucros acumulados pela média |
@@ -150,16 +149,6 @@ O | (D) a reserva é constituída pelo valor bruto do incentivo, independentemen
 O | (E) é vedado reconhecer a subvenção no resultado, e ela deve ser registrada como ajuste de capital. |
 I | Você marcou C; gabarito B. A ordem tem dois tempos: primeiro o resultado, depois a reserva. A subvenção entra como **receita** na DRE. A **parcela do lucro** que ela gerou pode então ser destinada à reserva de incentivos fiscais, por proposta da administração e deliberação da assembleia. **(C)** pula a DRE, que é justamente o que o CPC 07 proíbe: a subvenção jamais é creditada direto no PL. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7385-7387` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3956` (Lei 6.404, art. 195-A). [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] |
 
-^learnkit-447436367
-T | 23/11 16:21 · dividendo até 6 meses da compra reduz o custo |
-MCQ | Em 10/03, a Cia. X comprou 8% da Cia. Y, sem influência significativa, e avaliou a participação ao custo. Em 20/07, recebeu R$ 40.000 de dividendos de Y. O registro correto é |
-A | (A) débito em Caixa ou Dividendos a Receber e crédito em Investimento, reduzindo o custo. |
-O | (B) débito em Caixa ou Dividendos a Receber e crédito em Receita de Dividendos. |
-O | (C) débito em Caixa ou Dividendos a Receber e crédito em Receita de Equivalência Patrimonial. |
-O | (D) débito em Investimento e crédito em Caixa. |
-O | (E) nenhum registro até o fim do exercício. |
-I | Você marcou B; gabarito A. Num investimento avaliado ao custo, o dividendo recebido até 6 meses da aquisição é tratado como devolução de parte do preço pago, porque o preço já embutia aquele lucro. Por isso abate o custo do investimento e não passa pelo resultado. Entre 10/03 e 20/07 passaram cerca de 4 meses. **(B)** é a regra geral, que só vale depois de 6 meses. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5499-5500` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5509` (RIR, art. 416). [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] |
-
 ^learnkit-753285308
 T | 23/11 16:21 · ORA reflexo vai ao PL, não à receita de equivalência |
 MCQ | A Cia. A tem 40% da coligada B, registrados por R$ 200.000 no início do ano. No ano, B teve lucro de R$ 60.000, declarou dividendos de R$ 20.000 e reconheceu ORA credor de R$ 10.000. No balanço de A, o investimento e a receita de equivalência na DRE são, respectivamente, |
@@ -169,16 +158,6 @@ O | (B) R$ 232.000 e R$ 32.000 |
 O | (C) R$ 216.000 e R$ 24.000 |
 O | (E) R$ 220.000 e R$ 28.000 |
 I | Você marcou E; gabarito D. O MEP espelha a **natureza** de cada mutação da investida. O lucro vai à DRE (40% × 60.000 = **24.000** de equivalência). O ORA vai direto ao PL da investidora (4.000), sem passar pela DRE. O dividendo só baixa o investimento (−8.000). Investimento: 200.000 + 24.000 + 4.000 − 8.000 = **220.000**. Você acertou o saldo, mas pôs o ORA dentro da receita de equivalência (28.000). Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5609-5614` · lupa em `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5619-5626` (CPC 18, item 10). [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] |
-
-^learnkit-696890524
-T | 23/11 16:44 · LÑR só sobre a parte em estoque, líquida de tributos |
-MCQ | A Cia. A tem 30% da coligada B. B teve lucro de R$ 400.000 e vendeu mercadorias a A com lucro de R$ 60.000; metade dessas mercadorias continua no estoque de A. A alíquota de IR/CSLL é de 34%. O resultado de equivalência patrimonial de A é |
-A | (C) R$ 114.060 |
-O | (A) R$ 120.000 |
-O | (B) R$ 111.000 |
-O | (D) R$ 108.120 |
-O | (E) R$ 100.200 |
-I | Você marcou D; gabarito C. Causa: chute. Só é não realizado o lucro das mercadorias que **ainda estão no estoque** de A; a metade revendida já se realizou. São três filtros, nesta ordem: ① % em estoque: 60.000 × 50% = 30.000; ② líquido de tributos: 30.000 × 0,66 = 19.800; ③ coligada: (400.000 − 19.800) × 30% = **114.060**. **(D)** pulou o filtro ①: usou o lucro inteiro (60.000 × 0,66 = 39.600). Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5585-5586` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5687-5703` · `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5714-5716` (CPC 18, item 28). [[P2 - Contabilidade Avançada e de Custos#6. Resultado da Equivalência Patrimonial (REP)]] |
 
 ^learnkit-489982584
 T | 23/11 16:44 · controlada reconhece todo o prejuízo, com provisão |
@@ -428,3 +407,30 @@ O | (B) R$ 448 mil e R$ 60 mil. |
 O | (C) R$ 460 mil e R$ 40 mil. |
 O | (D) R$ 428 mil e R$ 40 mil. |
 I | Você marcou B; gabarito E. Causa: chute. Resultado de equivalência é só a parte do lucro: 40% × 100 = 40. O ajuste de conversão (40% × 50 = 20) aumenta o investimento, mas vai direto ao PL. Saldo: 400 + 40 + 20 − 12 = 448. **(B)** acertou o saldo e somou os 20 do ajuste ao resultado. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6611`. [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] |
+
+T | 18/12 18:29 · transação entre sócios vai direto ao PL |
+MCQ | A Cia X tinha 90% da Cia Y. Em 2025, a Cia Y aumentou o capital com recursos só de terceiros. A participação da Cia X caiu para 75%, e o valor do seu investimento diminuiu R$ 30 mil. A contrapartida dessa redução deve ser registrada |
+A | (A) diretamente no patrimônio líquido, sem passar pelo resultado. |
+O | (B) em outras despesas, no resultado do exercício. |
+O | (C) no resultado de equivalência patrimonial. |
+O | (D) em outros resultados abrangentes, com reclassificação posterior para o resultado. |
+O | (E) no ágio por expectativa de rentabilidade futura. |
+I | Você marcou C; gabarito A. Causa: não sabia. Com 75%, a Cia X continua no controle. Mudança de percentual sem perda de controle é transação entre sócios, e o efeito vai direto ao patrimônio líquido. **(C)** é a parte no lucro ou no prejuízo da investida, e aqui a Cia Y não teve prejuízo: só entraram sócios novos. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6882`. [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] |
+
+T | 18/12 18:29 · para voltar ao Razão sem ajustes, os sinais se invertem |
+MCQ | O extrato bancário de 31 de dezembro mostra saldo de R$ 46.000 a favor da empresa. A conciliação apontou: cheques emitidos e não apresentados, R$ 11.000; depósito ainda não creditado pelo banco, R$ 4.000; duplicata cobrada pelo banco sem aviso à empresa, R$ 5.300; tarifa debitada pelo banco sem aviso à empresa, R$ 300. Antes de qualquer ajuste, o saldo da conta Bancos no Razão era de |
+A | (E) R$ 34.000. |
+O | (A) R$ 53.000. |
+O | (B) R$ 46.000. |
+O | (C) R$ 44.000. |
+O | (D) R$ 39.000. |
+I | Você marcou C; gabarito E. Causa: não sabia. Os dois controles chegam ao mesmo saldo ajustado. Pelo extrato: 46.000 − 11.000 + 4.000 = 39.000. O Razão ainda não tinha a cobrança nem a tarifa: Razão + 5.300 − 300 = 39.000, logo R$ 34.000. **(C)** somou a cobrança e tirou a tarifa a partir do saldo já ajustado: 39.000 + 5.300 − 300 = 44.000. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7703`. [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] |
+
+T | 18/12 18:29 · o ORA acumulado também entra no ganho |
+MCQ | A Cia Alfa detinha 30% da coligada Beta. O investimento estava registrado por R$ 300 mil, e havia saldo credor de R$ 20 mil em outros resultados abrangentes, referente à conversão das demonstrações de Beta. Alfa vendeu dois terços da participação por R$ 240 mil e perdeu a influência significativa. A parcela mantida tinha valor justo de R$ 120 mil. O ganho total no resultado de Alfa é de |
+A | (D) R$ 80 mil. |
+O | (A) R$ 20 mil. |
+O | (B) R$ 40 mil. |
+O | (C) R$ 60 mil. |
+O | (E) R$ 100 mil. |
+I | Você marcou B; gabarito D. Causa: não sabia. Ao perder a influência, a investidora encerra a equivalência: compara o recebido mais o valor justo da parte mantida com o valor contábil total e leva o ORA credor ao resultado. 240 + 120 − 300 + 20 = R$ 80 mil. **(B)** só considerou a parte vendida: 240 − 200 = 40. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6946` e `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6947`. [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] |

@@ -20,7 +20,7 @@ nivel: ""
 lote: "6"
 situacao: ainda errando
 volta_em: 2026-12-17
-erros_heading: 8
+erros_heading: 9
 ---
 # ajuste de conversão vai ao PL, não ao resultado de equivalência
 

@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-11-24
-erros_heading: 5
+situacao: acertou depois
+volta_em: 2026-12-20
+erros_heading: 6
 ---
 # dividendo até 6 meses da compra reduz o custo
 

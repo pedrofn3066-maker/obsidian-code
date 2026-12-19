@@ -18,8 +18,8 @@ conf: "!"
 causa: "ilusão de saber"
 nivel: "iniciante"
 lote: "F4"
-situacao: dominado
-volta_em: 2026-11-21
+situacao: ainda errando
+volta_em: 2026-12-19
 erros_heading: 5
 ---
 # transferir lucro para reserva estatutária não altera o total do PL (certeza e errou, 3ª vez hoje)

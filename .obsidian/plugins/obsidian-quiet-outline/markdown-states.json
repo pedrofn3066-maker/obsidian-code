@@ -3,14 +3,14 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 7.091162790697674
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
       "item-1-0",
       "item-2-5"
     ],
-    "scroll": 0
+    "scroll": 19.293762575452718
   },
   "MATERIAS/P1 - Direito Administrativo.md": {
     "expandedKeys": [
@@ -129,7 +129,7 @@
       "item-1-0",
       "item-2-4"
     ],
-    "scroll": 23.2071326577506
+    "scroll": 61.64150943396226
   },
   "MATERIAS/MATERIAS.md": {
     "scroll": 8.644256102537106,
@@ -154,7 +154,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 37.469089481255494
+    "scroll": 0
   },
   "Erradas/ERRO DIREITO ADMINISTRATIVO.md": {
     "expandedKeys": [
@@ -310,7 +310,7 @@
       "item-1-0",
       "item-2-3"
     ],
-    "scroll": 3.5369774919614145,
+    "scroll": 11.207142857142857,
     "cursor": {
       "from": {
         "line": 5,
@@ -354,7 +354,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 183.8227848101266
   },
   "MATERIAS/P2 - Finanças Públicas.md": {
     "expandedKeys": [
@@ -740,7 +740,7 @@
     "scroll": 0.1721311475409836
   },
   "Detalhes/Painel/Hoje.md": {
-    "scroll": 2.632829265021459,
+    "scroll": 0,
     "expandedKeys": []
   },
   "MATERIAS/P1 - Direito Constitucional.md": {
@@ -1046,7 +1046,7 @@
     "scroll": 58.67294108072917
   },
   "Painel/Lacunas.md": {
-    "scroll": 19.31571446237453,
+    "scroll": 65.36491342698464,
     "expandedKeys": [
       "item-1-0"
     ]
@@ -1187,7 +1187,7 @@
       "item-2-2",
       "item-2-54"
     ],
-    "scroll": 204.75530861801244
+    "scroll": 277.65486725663715
   },
   "MATERIAS/P2 - Direito Previdenciário.md": {
     "expandedKeys": [
@@ -1197,7 +1197,7 @@
       "item-2-9",
       "item-2-15"
     ],
-    "scroll": 631.2705882352941
+    "scroll": 1936.3741007194244
   },
   "MATERIAS/P1 - Língua Inglesa.md": {
     "expandedKeys": [
@@ -1291,7 +1291,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 16.661338892749594
+    "scroll": 0
   },
   "RFB/Registro de Decisões.md": {
     "expandedKeys": [
@@ -1428,5 +1428,11 @@
   },
   "Painel/Dia/Leitura 2026-12-17.md": {
     "scroll": 32.237156565596415
+  },
+  "Painel/Histórico de metas.md": {
+    "scroll": 9.34659090909091
+  },
+  "Painel/Dia/Leitura 2026-12-18.md": {
+    "scroll": 68.74611398963731
   }
 }

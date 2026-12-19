@@ -8,6 +8,134 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 18/12
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · armazenagem é atividade de apoio, não primária (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Primárias de Ballou = T-M-P: ==Transporte, Manutenção de estoques, Processamento de pedidos==. Armazenagem, obtenção, informação, programação, manuseio e embalagem são ==de apoio==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] — MATERIAS/P2 - Comércio Internacional.md:3376-3380
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · OTM responde pelos dois pares: unitização e consolidação (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Lei 9.611/98, art. 3º: o OTM pode responder por ==unitização/desunitização E consolidação/desconsolidação== (os dois). Distrator FGV: tirar um dos pares.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]] — MATERIAS/P2 - Comércio Internacional.md:3481 (Lei 9.611/1998, art. 3º)
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · mandatos do TPR: 2 anos (renovável 2×) e 3 anos (5º, não renovável) (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> TPR: ==4 árbitros × 2 anos== (renova 2×) e ==5º × 3 anos== sem renovação, por unanimidade. A banca inverte 2 e 3.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]] — MATERIAS/P2 - Comércio Internacional.md:1094-1096
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · com Balassa são 5 estágios e a ZPT fica fora (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Citou ==Balassa== → 5 estágios (ALC, UA, MC, União Econômica, Integração Total). Sem autor → pode entrar a ==ZPT== como degrau zero.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] — MATERIAS/P2 - Comércio Internacional.md:717
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · 2 Estados → 3 árbitros; mais de 2 → 5 (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> TPR: 2 Estados → ==3 árbitros== (2 nacionais + presidente sorteado); mais de 2 → ==os 5==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]] — MATERIAS/P2 - Comércio Internacional.md:1097
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · art. XXIV só prevê ALC e UA (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Art. XXIV do GATT: ==só ALC e UA==. Mercado comum e união econômica ficam fora (não são assunto de tarifa).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] — MATERIAS/P2 - Comércio Internacional.md:725
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · multimodal = contrato único (CTMC) (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Inter e multi: ambos ≥ 2 modais. ==Multimodal = um contrato (CTMC) e um responsável (OTM)==; intermodal = um documento por modal.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]] — MATERIAS/P2 - Comércio Internacional.md:3468-3473
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · sem protecionismo líquido a terceiros (§ 5º, a) (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> GATT XXIV, § 5º, a: a UA não pode ser, ==no conjunto==, mais restritiva a terceiros do que os membros eram antes (vedação ao protecionismo líquido).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] — MATERIAS/P2 - Comércio Internacional.md:728
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · sem urgência e frete mínimo → aquaviário (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Volume grande + sem pressa + frete mínimo → ==aquaviário== (menor custo unitário, muito lento). Rodoviário = flexível e mais caro.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Sistema de transporte internacional: frota própria × terceirizada e os 5 modais básicos (rodoviário, ferroviário, aquaviário, aéreo e dutoviário)]] — MATERIAS/P2 - Comércio Internacional.md:3442
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · 15 dias de consultas e 30 dias para o parecer (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Olivos, particulares: ==15 dias== de consultas; GMC rejeita só ==por consenso==; ==3 especialistas==, parecer em ==30 dias==; procedência só com parecer ==unânime==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]] — MATERIAS/P2 - Comércio Internacional.md:1101-1104 (Protocolo de Olivos, arts. 41 a 43)
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · mercado comum não está no art. XXIV (reincidente) (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> GATT, art. XXIV: prevê expressamente ==só ALC e união aduaneira== (bens e tarifa). Mercado comum, união econômica e integração total ==não estão no texto==, porque já tratam de fatores de produção e política macro.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] — MATERIAS/P2 - Comércio Internacional.md:725; .vault-meta/pdf-md/RFB/Comercio-Internacional/3. Integração Comercial. Zona de Pre.md:73-78 (GATT, art. XXIV, §§ 5º e 8º)
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · mercado comum fora do art. XXIV (3ª vez no dia) (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> O § 8º do art. XXIV define ==só== união aduaneira (a) e zona de livre troca (b). Mercado comum não está no GATT.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] — MATERIAS/P2 - Comércio Internacional.md:725, 732; .vault-meta/pdf-md/RFB/Comercio-Internacional/3. Integração Comercial. Zona de Pre.md:73-78
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · internalização vem do caráter intergovernamental, não do estágio (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Intergovernamental (Mercosul) → ==internalização==; supranacional (UE) → ==eficácia imediata==. Não confundir com o estágio do bloco.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] — MATERIAS/P2 - Comércio Internacional.md:724; .vault-meta/pdf-md/RFB/Comercio-Internacional/3. Integração Comercial. Zona de Pre.md (p. 11)
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · 'substancialmente todo o comércio' não permite excluir setor livremente (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> 'Substancialmente todo o comércio' (§ 8º): ==sem definição fechada==; leitura quantitativa × qualitativa. Requisito interno, diferente do § 5º, a, que é externo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] — MATERIAS/P2 - Comércio Internacional.md:726; .vault-meta/pdf-md/RFB/Comercio-Internacional/3. Integração Comercial. Zona de Pre.md (p. 5-9)
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · renovável por até 2 períodos, não uma única vez (reincidente) (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> TPR, árbitro indicado por Estado: 2 anos, renovável por até ==2 períodos consecutivos== (máximo de 6 anos). O 5º árbitro: 3 anos, não renovável.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]] — MATERIAS/P2 - Comércio Internacional.md:1095; .vault-meta/pdf-md/RFB/Comercio-Internacional/4. Mercosul. Estrutura Institucional.md:3500-3508
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · a passagem pelo GMC não é obrigatória (análise enxuta do lote 5 da /aula)
+> **Explicação do Tutor:**
+> Olivos: só as negociações diretas são obrigatórias; GMC é ==facultativo== e o Tribunal Ad Hoc é acionado por ==um Estado sozinho==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — MATERIAS/P2 - Comércio Internacional.md:1078; .vault-meta/pdf-md/RFB/Comercio-Internacional/4. Mercosul. Estrutura Institucional.md:3379-3409 (p. 80)
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · recurso ao TPR só discute direito; decisão por equidade não comporta recurso (análise enxuta do lote 5 da /aula)
+> **Explicação do Tutor:**
+> Recurso ao TPR = só ==questões de direito==. Laudo por equidade (ex aequo et bono) ==não admite recurso==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — MATERIAS/P2 - Comércio Internacional.md:1081; .vault-meta/pdf-md/RFB/Comercio-Internacional/4. Mercosul. Estrutura Institucional.md:3425-3474 (p. 80-81)
+
+> [!question]- 18/12/2026 · P2 - Comércio Internacional · inverteu quem pode ser renovado (3ª vez no dia) (análise enxuta do lote 5 da /aula)
+> **Explicação do Tutor:**
+> TPR: árbitro do Estado = 2 anos + até ==2 renovações==; 5º árbitro = 3 anos, ==sem renovação== (salvo acordo).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]] — MATERIAS/P2 - Comércio Internacional.md:1095-1096; .vault-meta/pdf-md/RFB/Comercio-Internacional/4. Mercosul. Estrutura Institucional.md:3500-3508
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P2 - Comércio Internacional · a organização que não nasceu foi a OIC (análise enxuta do lote P3 da /slot S3)

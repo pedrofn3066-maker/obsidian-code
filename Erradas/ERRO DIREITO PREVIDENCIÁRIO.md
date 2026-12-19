@@ -20,6 +20,57 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/12
+
+> [!calendar]- 📅 18/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 18/12 19:39 · Direito Previdenciário · Treino de Simples Nacional: CPP no Anexo IV pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — advocacia paga a CPP fora do DAS; não há retenção de 11%
+> > Um escritório de advocacia optante pelo Simples Nacional tem empregados. A contribuição previdenciária patronal do escritório
+> >
+> > (A) está incluída no documento único de arrecadação, como a de qualquer optante.
+> > (B) é dispensada, por se tratar de serviço intelectual.
+> > (C) é de 3% sobre o salário de contribuição de cada empregado.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">é substituída pela retenção de 11% sobre as notas emitidas.</mark>
+> > (E) <mark style="background:#affad1">é recolhida fora do documento único, segundo as regras dos demais contribuintes.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No Simples, a regra é a contribuição patronal (CPP) ir dentro do documento único. A exceção são as atividades do Anexo IV, entre elas os <span class="g-cond">serviços advocatícios</span>: a CPP é recolhida ==fora do DAS, sobre a folha==. A retenção de 11% é outro assunto: recai sobre cessão de mão de obra ou empreitada, o que a advocacia não é, e não substitui a CPP.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > trocar o local de recolhimento da CPP pela retenção de 11%
+> >
+> > > [!tip] 💡 Macete
+> > > Anexo IV: obra, vigilância, limpeza e advocacia pagam a CPP fora do DAS
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Previdenciário.md:1955 (LC 123/2006, art. 18, § 5º-C, VII)
+>
+> > [!question]- 18/12 19:39 · Direito Previdenciário · Treino de SUS: direção única pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — direção é única em cada esfera, não no Ministério da Saúde
+> > A respeito da rede de ações e serviços públicos de saúde, é correto afirmar que a direção do SUS é
+> >
+> > (A) <mark style="background:#affad1">única em cada esfera de governo, com ações descentralizadas.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">única para todo o país, exercida pelo Ministério da Saúde.</mark>
+> > (C) exclusiva dos Municípios, cabendo à União apenas o financiamento.
+> > (D) colegiada entre os três entes, sem órgão dirigente em cada esfera.
+> > (E) única em cada Estado, que dirige também os serviços municipais.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > "Direção única" não quer dizer um só chefe para o país. Quer dizer ==um comando em cada esfera==: <span class="g-comp">Ministério da Saúde</span> na União e <span class="g-comp">Secretarias de Saúde</span> nos Estados e Municípios. As ações são descentralizadas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > ler 'direção única' como direção nacional
+> >
+> > > [!tip] 💡 Macete
+> > > única em cada esfera: um chefe por andar
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Previdenciário.md:201 (CF, art. 198)
+
 ### 16/12
 
 > [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)

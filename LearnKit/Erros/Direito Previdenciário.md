@@ -2,30 +2,6 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
-^learnkit-187791046
-T | 08/12 05:52 · até 2026: R$ 81 mil e 1 empregado; 2027: R$ 110 mil e 2; 2028: R$ 140 mil |
-MCQ | Considerando as alterações da LC 238/2026 no regime do Microempreendedor Individual, assinale a afirmativa **correta**. |
-A | (D) Em 2027, o limite passa a ser de R$ 110.000,00 e o MEI pode ter até 2 empregados. |
-O | (A) Em 2026, o limite de receita bruta é de R$ 81.000,00 e o MEI pode ter até 2 empregados. |
-O | (B) Em 2027, o limite é de R$ 140.000,00 e o MEI pode ter apenas 1 empregado. |
-O | (C) A partir de 2028, o limite passa a ser de R$ 110.000,00. |
-O | (E) O empregado do MEI pode receber qualquer salário, desde que registrado. |
-I | Você marcou A; gabarito D. Causa: chute. A LC 238/2026 amplia o MEI em duas etapas: até 31/12/2026, R$ 81.000,00 e 1 empregado; em 2027, R$ 110.000,00 e até 2 empregados; a partir de 1º/1/2028, R$ 140.000,00, ainda com 2. **(A)** acertou o limite de 2026, mas antecipou os 2 empregados, que só valem a partir de 2027. O empregado ganha exclusivamente 1 salário mínimo ou o piso da categoria. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1652` a `:1654` · LC 238/2026, arts. 2º e 10 (Planalto, conferida em 07/12/2026). [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] |
-
-^learnkit-180913884
-T | 08/12 11:12 · CAPs foram absorvidas pelos IAPs décadas antes do INSS; Eloy Chaves = ferroviários |
-MCQ | Em 24 de janeiro de 2023, a Previdência Social brasileira comemorou 100 anos. Sobre sua origem e evolução, avalie.
-I. A "Lei Eloy Chaves" não foi o primeiro instrumento normativo a produzir algum tipo de amparo a trabalhadores nacionais.
-II. As Caixas de Aposentadorias e Pensões, na forma original, perduraram até a criação do INSS.
-III. O modelo original da "Lei Eloy Chaves" era voltado especialmente aos trabalhadores da indústria têxtil, sem outras categorias.
-Está correto apenas o que se afirma em |
-A | (A) I. |
-O | (B) II. |
-O | (C) I e II. |
-O | (D) I e III. |
-O | (E) II e III. |
-I | Você marcou C; gabarito A. Causa: não sabia. Só a I está certa. A II erra: as CAPs foram absorvidas pelos IAPs décadas antes do INSS (depois INPS/SINPAS), então não perduraram até ele. A III erra: o modelo de 1923 era dos ferroviários, não da indústria têxtil. Fonte: MATERIAS/P2 - Direito Previdenciário.md:291-295; FGV 2023 RFB Q20. [[P2 - Direito Previdenciário#Anterioridade nonagesimal, evolução histórica (Q20 RFB) e mapa de cobrança (FGV 2023 + 123 questões do PDF 1)]] |
-
 ^learnkit-361573935
 T | 08/12 11:12 · cobertura = riscos, atendimento = pessoas; seletividade = escolha, distributividade = entrega |
 MCQ | Avalie as afirmativas sobre os princípios da seguridade social.
@@ -60,12 +36,20 @@ O | (D) o benefício tem reajuste automático pela inflação, sem necessidade d
 O | (E) o benefício tem irredutibilidade apenas do valor real, e não do nominal. |
 I | Você marcou E; gabarito B. Causa: não sabia. A seguridade social garante a irredutibilidade do valor nominal dos benefícios, e a assistência e a saúde só têm isso. O valor real (poder de compra) é garantia da previdência, e mesmo ali conforme critérios definidos em lei. Na E você inverteu: o piso é o nominal, o real é extra e só previdenciário. Fonte: MATERIAS/P2 - Direito Previdenciário.md:202-203, 208-212. [[P2 - Direito Previdenciário#Irredutibilidade do valor dos benefícios × preservação do valor real e deflação (CF, arts. 194, parágrafo único, IV, e 201, § 4º)]] |
 
-^learnkit-158677065
-T | 11/12 17:16 · conversão de especial em comum só até a EC 103/2019 |
-MCQ | Carlos trabalhou exposto a agentes nocivos de 2010 a 2022 e pede a conversão de todo esse tempo especial em tempo comum. Diante da vedação de tempo fictício trazida pela EC 103/2019, é **correto** afirmar que |
-A | (D) a conversão vale só para o período trabalhado até a publicação da EC 103/2019. |
-O | (A) a conversão é vedada para todo o período, e as aposentadorias já concedidas com conversão devem ser anuladas. |
-O | (B) a conversão vale para todo o período, desde que o empregador pague contribuição adicional. |
-O | (C) a conversão vale para todo o período, porque tempo especial não é tempo fictício. |
-O | (E) a conversão vale para até 50% do tempo, como na conversão de tempo rural em urbano. |
-I | Você marcou C; gabarito D. Causa: não sabia. Depois da EC 103/2019 é vedado contar tempo fictício, e o acréscimo da conversão de especial em comum é tempo fictício. Por isso a conversão vale só para períodos até a publicação da emenda (13/11/2019): Carlos converte 2010 a nov./2019; o resto conta como comum puro. **(C)** nega que o acréscimo seja fictício. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:168` e `:143` · CF, art. 201, § 14 · FGV Câmara dos Deputados 2023 (PDF Const. 22, p. 23–24). [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] |
+T | 18/12 19:39 · advocacia paga a CPP fora do DAS; não há retenção de 11% |
+MCQ | Um escritório de advocacia optante pelo Simples Nacional tem empregados. A contribuição previdenciária patronal do escritório |
+A | (E) é recolhida fora do documento único, segundo as regras dos demais contribuintes. |
+O | (A) está incluída no documento único de arrecadação, como a de qualquer optante. |
+O | (B) é dispensada, por se tratar de serviço intelectual. |
+O | (C) é de 3% sobre o salário de contribuição de cada empregado. |
+O | (D) é substituída pela retenção de 11% sobre as notas emitidas. |
+I | Você marcou D; gabarito E. Causa: não sabia. No Simples, a regra é a contribuição patronal (CPP) ir dentro do documento único. A exceção são as atividades do Anexo IV, entre elas os serviços advocatícios: a CPP é recolhida fora do DAS, sobre a folha. A retenção de 11% é outro assunto: recai sobre cessão de mão de obra ou empreitada, o que a advocacia não é, e não substitui a CPP. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1955 (LC 123/2006, art. 18, § 5º-C, VII). [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] |
+
+T | 18/12 19:39 · direção é única em cada esfera, não no Ministério da Saúde |
+MCQ | A respeito da rede de ações e serviços públicos de saúde, é correto afirmar que a direção do SUS é |
+A | (A) única em cada esfera de governo, com ações descentralizadas. |
+O | (B) única para todo o país, exercida pelo Ministério da Saúde. |
+O | (C) exclusiva dos Municípios, cabendo à União apenas o financiamento. |
+O | (D) colegiada entre os três entes, sem órgão dirigente em cada esfera. |
+O | (E) única em cada Estado, que dirige também os serviços municipais. |
+I | Você marcou B; gabarito A. Causa: não sabia. "Direção única" não quer dizer um só chefe para o país. Quer dizer um comando em cada esfera: Ministério da Saúde na União e Secretarias de Saúde nos Estados e Municípios. As ações são descentralizadas. Fonte: MATERIAS/P2 - Direito Previdenciário.md:201 (CF, art. 198). [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] |

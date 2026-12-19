@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "R3"
-situacao: dominado
-volta_em: 2026-11-21
+situacao: ainda errando
+volta_em: 2026-12-19
 erros_heading: 5
 ---
 # reserva de lucros não altera o total do PL (5ª vez; chutou "igual à de capital")

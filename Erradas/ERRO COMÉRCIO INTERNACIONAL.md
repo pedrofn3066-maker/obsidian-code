@@ -18,6 +18,387 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/12
+
+> [!calendar]- 📅 18/12/2026 (18 dúvidas · clique para expandir)
+> > [!question]- 18/12 12:44 · Comércio Internacional · Treino de Logística pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — armazenagem é atividade de apoio, não primária
+> > Pela classificação de Ronald Ballou, são as três atividades primárias da logística
+> >
+> > (A) <mark style="background:#affad1">transporte, manutenção de estoques e processamento de pedidos.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">transporte, armazenagem e processamento de pedidos.</mark>
+> > (C) armazenagem, embalagem e manuseio de materiais.
+> > (D) transporte, obtenção e programação do produto.
+> > (E) manutenção de estoques, armazenagem e manutenção de informações.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Para Ballou só há ==3 atividades primárias==: transporte, ==manutenção de estoques== e processamento de pedidos. A ==armazenagem== é atividade de <span class="g-cond">apoio</span> (ligada ao processamento de pedidos), e a marcada a pôs no lugar da manutenção de estoques.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > erro clássico: armazenagem no lugar de manutenção de estoques
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:3376-3380
+>
+> > [!question]- 18/12 12:44 · Comércio Internacional · Treino de Transporte multimodal pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — OTM responde pelos dois pares: unitização e consolidação
+> > O transporte multimodal é o realizado por dois ou mais meios distintos, e ao OTM se pode atribuir a responsabilidade pela
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">unitização e desunitização, mas não pela consolidação e desconsolidação.</mark>
+> > (B) consolidação e desconsolidação, mas não pela unitização e desunitização.
+> > (C) <mark style="background:#affad1">unitização e desunitização e também pela consolidação e desconsolidação da carga.</mark>
+> > (D) entrega em cada ponto de transbordo, cessando ali a sua responsabilidade.
+> > (E) carga apenas até a entrega ao primeiro transportador escolhido pelo exportador.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O transporte multimodal compreende, além do transporte, a coleta, a ==unitização e desunitização== e a ==consolidação e desconsolidação documental==: os <span class="g-cond">dois pares</span>. A marcada tirou um deles, que é exatamente o distrator da AFRFB 2023 (Q44).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > AFRFB 2023 Q44: a banca tira um dos dois pares
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:3481 (Lei 9.611/1998, art. 3º)
+>
+> > [!question]- 18/12 12:44 · Comércio Internacional · Treino de Protocolo de Olivos pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — mandatos do TPR: 2 anos (renovável 2×) e 3 anos (5º, não renovável)
+> > Sobre os mandatos dos árbitros do Tribunal Permanente de Revisão, é correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">os 4 árbitros indicados pelos Estados têm mandato de 2 anos, renovável por até 2 períodos consecutivos; o 5º, escolhido por unanimidade, tem 3 anos não renováveis.</mark>
+> > (B) todos os 5 árbitros têm mandato de 3 anos, renovável uma vez.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">os 4 árbitros têm mandato de 3 anos, e o 5º, de 2 anos renováveis.</mark>
+> > (D) o 5º árbitro é escolhido por maioria e tem mandato vitalício.
+> > (E) os mandatos são de 4 anos, vedada a recondução.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O TPR tem ==5 árbitros==: os 4 dos Estados ficam <span class="g-prazo">2 anos</span>, renováveis por até 2 períodos (6 anos no máximo); o 5º, escolhido por ==unanimidade==, fica <span class="g-prazo">3 anos, não renovável</span>. A marcada inverteu os prazos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:1094-1096
+>
+> > [!question]- 18/12 12:44 · Comércio Internacional · Treino de Estágios de integração pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — com Balassa são 5 estágios e a ZPT fica fora
+> > Quando a questão cita Bela Balassa, os estágios de integração
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">começam pela zona de preferências tarifárias e são seis.</mark>
+> > (B) são três: área de livre comércio, união aduaneira e mercado comum.
+> > (C) terminam na união aduaneira.
+> > (D) <mark style="background:#affad1">são cinco e começam pela área de livre comércio; a zona de preferências tarifárias fica de fora.</mark>
+> > (E) começam pelo mercado comum.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > ==Bela Balassa== é o economista húngaro que sistematizou os estágios nos anos 1960, e na versão dele são <span class="g-num">5</span>, começando pela ==área de livre comércio==. A ==zona de preferências tarifárias== (como a ALADI) não está nos 5 originais: só entra como degrau zero quando a questão não cita Balassa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:717
+>
+> > [!question]- 18/12 12:44 · Comércio Internacional · Treino de Protocolo de Olivos pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — 2 Estados → 3 árbitros; mais de 2 → 5
+> > Numa controvérsia entre dois Estados Partes, o TPR julga com
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">os 5 árbitros.</mark>
+> > (B) <mark style="background:#affad1">3 árbitros: os 2 nacionais dos Estados envolvidos e um presidente sorteado.</mark>
+> > (C) 1 árbitro único, sorteado.
+> > (D) 4 árbitros, um por Estado Parte.
+> > (E) 3 árbitros indicados pelo GMC.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O quórum do TPR depende de quantos Estados brigam: com <span class="g-cond">2 Estados</span>, julgam ==3 árbitros== (os dois nacionais e um presidente sorteado); só com ==mais de 2 Estados== julgam os 5.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:1097
+>
+> > [!question]- 18/12 12:44 · Comércio Internacional · Treino de GATT, art. XXIV pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — art. XXIV só prevê ALC e UA
+> > Expressamente, o art. XXIV do GATT prevê como formas de integração
+> >
+> > (A) <mark style="background:#affad1">só a área de livre comércio e a união aduaneira.</mark>
+> > (B) a área de livre comércio, a união aduaneira e o mercado comum.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">só o mercado comum.</mark>
+> > (D) todos os cinco estágios de Balassa.
+> > (E) só a zona de preferências tarifárias.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O GATT trata de ==comércio de bens==, por isso o art. XXIV só prevê o que mexe em tarifa: ==área de livre comércio== (§ 8º, b) e ==união aduaneira== (§ 8º, a). Mercado comum (fatores de produção) <span class="g-cond">não está</span> no artigo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:725
+>
+> > [!question]- 18/12 12:44 · Comércio Internacional · Treino de Intermodal × multimodal pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — multimodal = contrato único (CTMC)
+> > A diferença entre o transporte intermodal e o multimodal está em que
+> >
+> > (A) <mark style="background:#affad1">no multimodal há um único contrato, o CTMC; no intermodal, um documento para cada modal.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o intermodal usa um só modal.</mark>
+> > (C) o multimodal dispensa operador habilitado.
+> > (D) no intermodal há um único contrato para todo o percurso.
+> > (E) o multimodal só existe no transporte nacional.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Os dois usam ==2 ou mais modais== (por isso a B erra: o intermodal não usa um só). A diferença é o contrato: no ==multimodal==, um contrato único (o CTMC) e um responsável, o OTM; no ==intermodal==, <span class="g-cond">um documento para cada modal</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:3468-3473
+>
+> > [!question]- 18/12 12:44 · Comércio Internacional · Treino de GATT, art. XXIV pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — sem protecionismo líquido a terceiros (§ 5º, a)
+> > Na formação de uma união aduaneira, o GATT exige que a tarifa externa comum e as regras do bloco
+> >
+> > (A) sejam mais restritivas que as anteriores, para proteger o bloco.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">sejam idênticas às do país mais aberto do bloco.</mark>
+> > (C) fiquem dispensadas de exame pela OMC.
+> > (D) eliminem toda tarifa perante terceiros.
+> > (E) <mark style="background:#affad1">não sejam, no seu conjunto, mais restritivas perante terceiros do que as vigentes nos membros antes do bloco.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O bloco é exceção à nação mais favorecida, mas não pode virar ==fortaleza==: a TEC e as regras da união aduaneira não podem ser, ==em seu conjunto==, <span class="g-cond">mais restritivas</span> perante terceiros do que antes. Não se exige igualar ao país mais aberto (B), só não piorar na média.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:728
+>
+> > [!question]- 18/12 12:44 · Comércio Internacional · Treino de Modais de transporte pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — sem urgência e frete mínimo → aquaviário
+> > Uma fábrica precisa transportar um grande volume de álcool gel, sem urgência e com o menor frete possível, e sem limitação de localização. O modal adequado é o
+> >
+> > (A) aeroviário.
+> > (B) <mark style="background:#affad1">aquaviário.</mark>
+> > (C) dutoviário.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">rodoviário.</mark>
+> > (E) infoviário.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==aquaviário== é o de ==menor custo unitário== e o mais lento: serve a grandes volumes sem pressa. O rodoviário ganha em flexibilidade e prazo, mas <span class="g-cond">custa mais por unidade</span>; aqui a urgência não existia.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Sistema de transporte internacional: frota própria × terceirizada e os 5 modais básicos (rodoviário, ferroviário, aquaviário, aéreo e dutoviário)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:3442
+>
+> > [!question]- 18/12 12:44 · Comércio Internacional · Treino de Protocolo de Olivos pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — 15 dias de consultas e 30 dias para o parecer
+> > Na reclamação de particular do Protocolo de Olivos, é correto afirmar que
+> >
+> > (A) as consultas entre Seções Nacionais duram 60 dias.
+> > (B) o grupo de especialistas tem 5 membros e prazo de 60 dias.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o GMC só pode rejeitar a reclamação por maioria.</mark>
+> > (D) <mark style="background:#affad1">sem solução nas consultas em 15 dias, a reclamação vai ao GMC; o grupo de especialistas, de 3 membros, dá parecer em 30 dias improrrogáveis.</mark>
+> > (E) o parecer do grupo de especialistas dispensa unanimidade para dar procedência.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A reclamação anda assim: Seção Nacional do GMC → ==consultas== de <span class="g-prazo">15 dias</span> → GMC, que só rejeita por ==consenso== (a C erra ao dizer maioria) → ==grupo de 3 especialistas==, parecer em <span class="g-prazo">30 dias</span> improrrogáveis. Procedência pede parecer unânime.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:1101-1104 (Protocolo de Olivos, arts. 41 a 43)
+>
+> > [!question]- 18/12 13:09 · Comércio Internacional · Treino de GATT, art. XXIV pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — mercado comum não está no art. XXIV (reincidente)
+> > Os países Alfa, Beta e Gama querem notificar à OMC um acordo que, além de zerar tarifas entre eles e adotar uma tarifa externa comum, libera a circulação de trabalhadores e de capitais. Sobre o enquadramento no art. XXIV do GATT, é correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o art. XXIV prevê expressamente o mercado comum, por isso o acordo inteiro está coberto.</mark>
+> > (B) o art. XXIV prevê os cinco estágios de Balassa.
+> > (C) o art. XXIV só admite zonas de preferências tarifárias.
+> > (D) a livre circulação de fatores é vedada pelo GATT, e o acordo deve ser rejeitado.
+> > (E) <mark style="background:#affad1">o art. XXIV prevê expressamente só a área de livre comércio e a união aduaneira; a circulação de fatores vai além do que ele regula.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O GATT é acordo sobre ==comércio de bens== e tarifas, então o art. XXIV só prevê as formas que mexem em tarifa: ==área de livre comércio== (§ 8º, b) e ==união aduaneira== (§ 8º, a). O <span class="g-cond">mercado comum</span> soma a livre circulação de fatores (capital e trabalho), que o artigo não regula; isso não torna o acordo proibido, só fora do texto expresso. Reincidência: segundo erro do dia no mesmo ponto.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > o caso mistura UA + fatores; o art. XXIV cobre só a parte de bens (ALC e UA)
+> >
+> > > [!tip] 💡 Macete
+> > > XXIV = tarifa = ALC e UA; fator de produção = mercado comum, fora do GATT
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:725; .vault-meta/pdf-md/RFB/Comercio-Internacional/3. Integração Comercial. Zona de Pre.md:73-78 (GATT, art. XXIV, §§ 5º e 8º)
+>
+> > [!question]- 18/12 15:33 · Comércio Internacional · Treino de GATT, art. XXIV pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — mercado comum fora do art. XXIV (3ª vez no dia)
+> > Sobre as formas de integração regional que o GATT, em seu artigo que trata dos acordos regionais (art. XXIV), prevê expressamente, analise: I. Área de livre comércio (zona de livre troca). II. União aduaneira. III. Mercado comum. Está correto apenas o que se afirma em
+> >
+> > (A) I.
+> > (B) II.
+> > (C) III.
+> > (D) <mark style="background:#affad1">I e II.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O art. XXIV define só duas figuras: ==união aduaneira== (§ 8º, a) e ==zona de livre troca== (§ 8º, b). O <span class="g-cond">mercado comum</span> não aparece no texto, porque envolve circulação de capital e trabalho, matéria que o GATT (acordo de bens) não regula. Terceira vez no dia neste ponto.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > incluir o mercado comum porque ele 'contém' a UA
+> >
+> > > [!tip] 💡 Macete
+> > > art. XXIV tem só 2 definições no § 8º: a e b = UA e ALC
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:725, 732; .vault-meta/pdf-md/RFB/Comercio-Internacional/3. Integração Comercial. Zona de Pre.md:73-78
+>
+> > [!question]- 18/12 15:33 · Comércio Internacional · Treino de Integração regional: natureza dos órgãos pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — internalização vem do caráter intergovernamental, não do estágio
+> > O órgão decisório de um bloco regional aprova uma norma sobre procedimentos aduaneiros comuns. Em Alfa, membro do Mercosul, a norma só passa a valer depois de incorporada ao ordenamento nacional. Em Beta, membro da União Europeia, uma norma equivalente do bloco vale de imediato. A diferença decorre de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o Mercosul ser uma área de livre comércio, e a União Europeia, uma união aduaneira.</mark>
+> > (B) <mark style="background:#affad1">os órgãos do Mercosul serem intergovernamentais, com normas que dependem de internalização, e os da União Europeia serem supranacionais, com normas de eficácia e aplicabilidade imediatas.</mark>
+> > (C) os órgãos do Mercosul serem supranacionais, e os da União Europeia, intergovernamentais.
+> > (D) o GATT exigir internalização apenas das normas de uniões aduaneiras imperfeitas.
+> > (E) a União Europeia ter atingido a integração econômica total.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A vigência imediata não depende do estágio, e sim da ==natureza do órgão==. Órgão <span class="g-comp">intergovernamental</span> (Mercosul) é cooperação entre Estados: a norma precisa de ==internalização==. Órgão <span class="g-comp">supranacional</span> (UE, e 3 órgãos da CAN) recebe parcela de soberania: norma com ==eficácia e aplicabilidade imediatas==. A alternativa A ainda erra os estágios: o Mercosul é UA imperfeita e a UE é união econômica e monetária.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > explicar a vigência pelo estágio de integração em vez da natureza do órgão
+> >
+> > > [!tip] 💡 Macete
+> > > inter = entre governos = precisa internalizar; supra = acima = vale já
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:724; .vault-meta/pdf-md/RFB/Comercio-Internacional/3. Integração Comercial. Zona de Pre.md (p. 11)
+>
+> > [!question]- 18/12 15:33 · Comércio Internacional · Treino de GATT, art. XXIV, § 8º pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — 'substancialmente todo o comércio' não permite excluir setor livremente
+> > Para que uma área de livre comércio ou uma união aduaneira seja compatível com o GATT, os membros devem eliminar tarifas e barreiras para 'substancialmente todo o comércio' entre eles. Sobre essa expressão, é correto afirmar que
+> >
+> > (A) exige a eliminação de tarifas sobre 100% dos produtos, sem exceção de setor.
+> > (B) o Órgão de Apelação da OMC fixou um percentual mínimo de 90% do comércio intrabloco.
+> > (C) <mark style="background:#affad1">não tem definição fechada pelo Órgão de Apelação da OMC e admite leitura quantitativa (percentual do comércio) e qualitativa (nenhum setor relevante excluído).</mark>
+> > (D) aplica-se só às uniões aduaneiras; a área de livre comércio pode excluir setores inteiros.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">permite excluir livremente qualquer setor, desde que a tarifa externa comum não suba.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A expressão ==não tem definição fechada== do Órgão de Apelação. Há duas leituras: <span class="g-cond">quantitativa</span> (percentual do comércio liberado) e <span class="g-cond">qualitativa</span> (nenhum setor relevante excluído). A E mistura dois requisitos: o § 5º, a (TEC não mais restritiva a terceiros) não autoriza excluir setores do comércio interno; pela leitura qualitativa, excluir setor é justamente o problema.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > juntar o requisito externo (§ 5º, a) com o interno (§ 8º)
+> >
+> > > [!tip] 💡 Macete
+> > > § 8º = dentro do bloco (quase tudo livre); § 5º, a = fora do bloco (não piorar)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:726; .vault-meta/pdf-md/RFB/Comercio-Internacional/3. Integração Comercial. Zona de Pre.md (p. 5-9)
+>
+> > [!question]- 18/12 17:08 · Comércio Internacional · Treino de TPR: mandato dos árbitros pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — renovável por até 2 períodos, não uma única vez (reincidente)
+> > Um árbitro brasileiro foi designado para o Tribunal Permanente de Revisão (TPR) do Mercosul como um dos árbitros indicados por cada Estado Parte. Pelo Protocolo de Olivos, o mandato dele
+> >
+> > (A) é de 3 anos, não renovável, salvo acordo em contrário.
+> > (B) <mark style="background:#affad1">é de 2 anos, renovável por até 2 períodos consecutivos, até o máximo de 6 anos.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">é de 2 anos, renovável uma única vez, até o máximo de 4 anos.</mark>
+> > (D) é de 4 anos, renovável uma vez.
+> > (E) dura enquanto o Estado que o indicou não o substituir.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O árbitro indicado por Estado Parte tem mandato de <span class="g-prazo">2 anos</span>, renovável por até ==2 períodos consecutivos==: 2 + 2 + 2 = <span class="g-num">6 anos</span> no máximo. A C acertou os 2 anos, mas cortou uma renovação. Segundo erro do dia no mesmo ponto.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 'renovável por até 2 períodos' vira 'renovável uma única vez'
+> >
+> > > [!tip] 💡 Macete
+> > > 2 anos + 2 renovações de 2 = 6
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:1095; .vault-meta/pdf-md/RFB/Comercio-Internacional/4. Mercosul. Estrutura Institucional.md:3500-3508
+>
+> > [!question]- 18/12 17:45 · Comércio Internacional · Treino de Protocolo de Olivos: fases pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — a passagem pelo GMC não é obrigatória
+> > Encerradas sem êxito as negociações diretas entre Argentina e Paraguai, a Argentina quer levar o caso ao Tribunal Arbitral Ad Hoc. O Paraguai se opõe, alegando que o Grupo Mercado Comum (GMC) ainda não examinou a controvérsia. À luz do Protocolo de Olivos, a oposição
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">procede, pois a intervenção do GMC é etapa obrigatória antes da arbitragem.</mark>
+> > (B) procede, pois a arbitragem depende do comum acordo dos Estados envolvidos.
+> > (C) procede, salvo se um terceiro Estado Parte dispensar a intervenção do GMC.
+> > (D) <mark style="background:#affad1">não procede, pois qualquer dos Estados envolvidos pode acionar o Tribunal Ad Hoc, tenha ou não havido intervenção do GMC.</mark>
+> > (E) não procede, pois as negociações diretas e a intervenção do GMC são facultativas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No Protocolo de Olivos, só as ==negociações diretas== são obrigatórias. A intervenção do GMC é ==facultativa==: depende de <span class="g-cond">comum acordo</span> dos envolvidos ou de pedido justificado de terceiro Estado. Encerradas as negociações, <span class="g-comp">qualquer Estado envolvido</span> aciona sozinho o Tribunal Ad Hoc.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > tratar o GMC como etapa obrigatória entre a negociação e a arbitragem
+> >
+> > > [!tip] 💡 Macete
+> > > obrigatório só conversar; GMC é desvio
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:1078; .vault-meta/pdf-md/RFB/Comercio-Internacional/4. Mercosul. Estrutura Institucional.md:3379-3409 (p. 80)
+>
+> > [!question]- 18/12 17:45 · Comércio Internacional · Treino de Protocolo de Olivos: recurso de revisão pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — recurso ao TPR só discute direito; decisão por equidade não comporta recurso
+> > Por acordo das partes, um Tribunal Arbitral Ad Hoc do Mercosul decidiu uma controvérsia ex aequo et bono. Inconformado com o laudo, o Uruguai pretende interpor recurso de revisão ao Tribunal Permanente de Revisão (TPR). Esse recurso
+> >
+> > (A) <mark style="background:#affad1">não é cabível, pois o recurso se limita a questões de direito, ausentes em decisão fundada na equidade.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">é cabível, pois o TPR reexamina fatos e direito em qualquer recurso.</mark>
+> > (C) é cabível, desde que o GMC o autorize por consenso.
+> > (D) não é cabível, pois o TPR só atua em instância única.
+> > (E) é cabível, desde que interposto em conjunto pelos dois Estados.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O recurso de revisão é limitado a ==questões de direito== e às interpretações jurídicas do laudo. Decisão <span class="g-cond">ex aequo et bono</span> se funda na equidade, sem questão de direito a rever: ==não cabe recurso==. O exame de fatos e direito pelo TPR ocorre no acesso direto, em instância única, por acordo expresso.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > levar para o recurso o exame amplo que só existe no acesso direto
+> >
+> > > [!tip] 💡 Macete
+> > > recurso = só direito; direto = fatos e direito; equidade = sem recurso
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:1081; .vault-meta/pdf-md/RFB/Comercio-Internacional/4. Mercosul. Estrutura Institucional.md:3425-3474 (p. 80-81)
+>
+> > [!question]- 18/12 17:45 · Comércio Internacional · Treino de TPR: mandato dos árbitros pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — inverteu quem pode ser renovado (3ª vez no dia)
+> > Dois árbitros do TPR estão no fim do mandato. Lia, indicada por um Estado Parte, já foi renovada uma vez. Caio é o quinto árbitro, escolhido por unanimidade, e cumpre o primeiro mandato. Não há acordo especial entre os Estados. Nesse caso,
+> >
+> > (A) nenhum dos dois pode ser renovado.
+> > (B) ambos podem ser renovados por mais um período.
+> > (C) <mark style="background:#affad1">Lia pode ser renovada por mais um período, e Caio não pode ser renovado.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Caio pode ser renovado por mais um período, e Lia não pode ser renovada.</mark>
+> > (E) ambos podem ser renovados sem limite, enquanto os Estados os mantiverem.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Árbitro indicado por Estado: <span class="g-prazo">2 anos</span>, renovável por até ==2 períodos consecutivos==; Lia usou um e ainda tem outro. Quinto árbitro: <span class="g-prazo">3 anos</span>, ==não renovável==, salvo acordo em contrário; Caio sai. Terceiro erro do dia no mesmo ponto.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > inverter a regra dos árbitros dos Estados com a do quinto
+> >
+> > > [!tip] 💡 Macete
+> > > o do Estado volta 2 vezes; o quinto não volta
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:1095-1096; .vault-meta/pdf-md/RFB/Comercio-Internacional/4. Mercosul. Estrutura Institucional.md:3500-3508
+
 ### 16/12
 
 > [!calendar]- 📅 16/12/2026 (9 dúvidas · clique para expandir)

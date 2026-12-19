@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P3"
 situacao: ainda errando
 volta_em: 2026-11-26
-erros_heading: 8
+erros_heading: 9
 ---
 # ORA reflexo vai ao PL, não à receita de equivalência
 

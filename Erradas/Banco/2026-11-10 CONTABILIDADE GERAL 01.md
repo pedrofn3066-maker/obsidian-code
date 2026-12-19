@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "R1"
-situacao: dominado
-volta_em: 2026-11-21
+situacao: ainda errando
+volta_em: 2026-12-19
 erros_heading: 5
 ---
 # reserva de lucros não altera o total do PL (4ª vez; marcou reserva de capital)

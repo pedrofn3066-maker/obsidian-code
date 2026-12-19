@@ -19,8 +19,8 @@ causa: ""
 nivel: "intermediário"
 lote: "P2"
 situacao: dominado
-volta_em: 2026-11-30
-erros_heading: 5
+volta_em: 2027-01-02
+erros_heading: 6
 ---
 # prejuízo da coligada além do investimento para no zero e não vira provisão
 

@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 8
+erros_heading: 9
 ---
 # MEP: investimento com goodwill, ajuste de conversão e dividendos (CPC 18)
 

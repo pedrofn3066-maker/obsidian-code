@@ -19,7 +19,7 @@ causa: "ilusão de saber"
 nivel: ""
 lote: "R4"
 situacao: dominado
-volta_em: 2026-12-13
+volta_em: 2027-01-02
 erros_heading: 5
 ---
 # dúvida entre política e estimativa: trata-se como estimativa

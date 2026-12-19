@@ -32,6 +32,93 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 18/12
+
+> [!calendar]- 📅 18/12/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 18/12 18:29 · Contabilidade Avançada · Treino de venda parcial de coligada com perda de influência pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — o ORA acumulado também entra no ganho
+> > A Cia Alfa detinha 30% da coligada Beta. O investimento estava registrado por R$ 300 mil, e havia saldo credor de R$ 20 mil em outros resultados abrangentes, referente à conversão das demonstrações de Beta. Alfa vendeu dois terços da participação por R$ 240 mil e perdeu a influência significativa. A parcela mantida tinha valor justo de R$ 120 mil. O ganho total no resultado de Alfa é de
+> >
+> > (A) R$ 20 mil.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 40 mil.</mark>
+> > (C) R$ 60 mil.
+> > (D) <mark style="background:#affad1">R$ 80 mil.</mark>
+> > (E) R$ 100 mil.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Ao perder a influência, a investidora ==encerra a equivalência==: compara o recebido mais o ==valor justo da parte mantida== com o valor contábil total e leva o ORA credor ao resultado. 240 + 120 − 300 + 20 = ==R$ 80 mil==. **(B)** só considerou a parte vendida: 240 − 200 = 40.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Parcela | Conta | Ganho |
+> > > | --- | --- | --- |
+> > > | parte vendida | 240 − 200 | 40 |
+> > > | parte mantida a valor justo | 120 − 100 | 20 |
+> > > | ORA credor reclassificado | 20 | 20 |
+> > > | **total** | | **80** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Parar no ganho da venda e esquecer a remensuração da parte mantida e o ORA.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6946` e `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6947`
+>
+> > [!question]- 18/12 18:29 · Contabilidade Avançada · Treino de conciliação: do extrato ao saldo do Razão pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — para voltar ao Razão sem ajustes, os sinais se invertem
+> > O extrato bancário de 31 de dezembro mostra saldo de R$ 46.000 a favor da empresa. A conciliação apontou: cheques emitidos e não apresentados, R$ 11.000; depósito ainda não creditado pelo banco, R$ 4.000; duplicata cobrada pelo banco sem aviso à empresa, R$ 5.300; tarifa debitada pelo banco sem aviso à empresa, R$ 300. Antes de qualquer ajuste, o saldo da conta Bancos no Razão era de
+> >
+> > (A) R$ 53.000.
+> > (B) R$ 46.000.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 44.000.</mark>
+> > (D) R$ 39.000.
+> > (E) <mark style="background:#affad1">R$ 34.000.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Os dois controles chegam ao ==mesmo saldo ajustado==. Pelo extrato: 46.000 − 11.000 + 4.000 = 39.000. O Razão ainda não tinha a cobrança nem a tarifa: Razão + 5.300 − 300 = 39.000, logo ==R$ 34.000==. **(C)** somou a cobrança e tirou a tarifa a partir do saldo já ajustado: 39.000 + 5.300 − 300 = 44.000.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Conta | Saldo |
+> > > | --- | --- | --- |
+> > > | extrato ajustado | 46.000 − 11.000 + 4.000 | 39.000 |
+> > > | Razão antes dos ajustes | 39.000 − 5.300 + 300 | 34.000 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O saldo pedido é o de antes dos ajustes: o 39.000 já inclui a cobrança e a tarifa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7703`
+>
+> > [!question]- 18/12 18:29 · Contabilidade Avançada · Treino de diluição da participação sem perda de controle pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — transação entre sócios vai direto ao PL
+> > A Cia X tinha 90% da Cia Y. Em 2025, a Cia Y aumentou o capital com recursos só de terceiros. A participação da Cia X caiu para 75%, e o valor do seu investimento diminuiu R$ 30 mil. A contrapartida dessa redução deve ser registrada
+> >
+> > (A) <mark style="background:#affad1">diretamente no patrimônio líquido, sem passar pelo resultado.</mark>
+> > (B) em outras despesas, no resultado do exercício.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">no resultado de equivalência patrimonial.</mark>
+> > (D) em outros resultados abrangentes, com reclassificação posterior para o resultado.
+> > (E) no ágio por expectativa de rentabilidade futura.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Com 75%, a Cia X ==continua no controle==. Mudança de percentual sem perda de controle é ==transação entre sócios==, e o efeito vai ==direto ao patrimônio líquido==. **(C)** é a parte no lucro ou no prejuízo da investida, e aqui a Cia Y não teve prejuízo: só entraram sócios novos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | O que houve | Destino |
+> > > | --- | --- |
+> > > | lucro ou prejuízo da investida | resultado de equivalência |
+> > > | percentual cai e o controle continua | patrimônio líquido |
+> > > | perda do controle | resultado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tratar toda variação do investimento como resultado de equivalência.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]]
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6882`
+
 ### 16/12
 
 > [!calendar]- 📅 16/12/2026 (2 dúvidas · clique para expandir)
