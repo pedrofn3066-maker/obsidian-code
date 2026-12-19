@@ -1,7 +1,12 @@
-"""Gera os stories (plano do dia e revisão de ontem) nas duas versões da marca Nexus (claro e escuro), em PNG 1080x1920.
-Uso: python3 gerar-story.py                                  stories, capas e segunda foto do feed (1080x1350)
+"""Gera os stories da marca Nexus nas duas versões (claro e escuro), em PNG 1080x1920, no visual de folha de diário
+(moldura fina em ouro, cabeçalho "Diário de estudos · Receita Federal · data", título em serifa; sem chamada nem pedido).
+Uso: python3 gerar-story.py                                  plano de hoje, revisão de ontem (exemplo), contagem e capas
      python3 gerar-story.py "Questão que errei" "18 de dezembro"   só a capa, nas duas cores
+     python3 gerar-story.py --plano [AAAA-MM-DD]                   "Planejamento do dia": lê a grade RFB de Painel/Slots (Grade Semanal).md
+     python3 gerar-story.py --contagem [AAAA-MM-DD]                dias até a prova (PROVA_RFB e NIVEIS_DISCURSIVA do PY/plano-dia.py)
+     python3 gerar-story.py --ponto "Matéria" "Pergunta" ["visto ontem" "volta em 2 dias"]   um ponto, com a resposta escondida
      python3 gerar-story.py --hoje [AAAA-MM-DD]                    "O que estudei hoje": lê Questoes/Diario e Erradas/Banco do dia
+     python3 gerar-story.py --revisao [AAAA-MM-DD]                carrossel da /revisao do dia (lotes R… do log da /aula)
      python3 gerar-story.py --painel [AAAA-MM-DD]                  post no visual do painel Hoje (feed e story): lê Questoes/Diario e o log da /aula
 (precisa do Chrome e do Pillow). Cores em PAL; textos no fim do laço."""
 import datetime,html,os,re,subprocess,sys,tempfile,pathlib
@@ -17,74 +22,155 @@ def lum(h):
     return .2126*v[0]+.7152*v[1]+.0722*v[2]
 def cr(a,b):
     a,b=sorted((lum(a),lum(b)),reverse=True); return round((a+.05)/(b+.05),1)
-CSS='''*{box-sizing:border-box;margin:0}
-body{width:1080px;height:1920px;overflow:hidden;position:relative;background:var(--fundo);color:var(--texto);font-family:"Helvetica Neue",Helvetica,sans-serif}
-.arte{position:absolute;top:96px;left:205px;width:670px;mix-blend-mode:var(--mix);-webkit-mask-image:radial-gradient(ellipse 50% 52% at 50% 50%,#000 78%,transparent)}
-.txt{position:absolute;top:398px;left:60px;right:60px;text-align:center}
-h1{font-family:ui-serif,"New York",Charter,serif;font-size:66px;line-height:1.14;font-weight:500;letter-spacing:-.015em}h1 em{font-style:normal;color:var(--acao)}
-.plano{position:absolute;top:578px;left:60px;right:60px}
-.l{display:flex;align-items:center;gap:14px}.sp{flex:1}
-.dia{font-size:42px;font-weight:700}.mudo{font-size:26px;color:var(--mudo)}
-.barra{margin-top:16px;font-size:25px}.barra b{font-size:28px;margin-right:4px}
-.p{border:2px solid var(--linha);background:var(--card);border-radius:99px;padding:5px 17px;color:var(--mudo)}.p b{font-size:25px;color:var(--texto)}
-.tr{height:8px;border-radius:8px;background:var(--linha);margin:16px 0 22px}.tr i{display:block;height:8px;width:13.3%;border-radius:8px;background:var(--ouro)}
-.slot{background:var(--card);border:2px solid var(--linha);border-radius:30px;padding:26px 28px 28px}
-.cod{background:var(--suave);color:var(--acao);font-weight:700;font-size:30px;border-radius:13px;padding:9px 16px}
-.slot h2{font-size:40px;line-height:1.15;font-weight:700}
-.parou{background:var(--neutro);border-radius:16px;padding:11px 20px;font-size:26px;color:var(--mudo);margin-top:18px}.parou b{color:var(--texto)}
-.cat{margin:20px 0 10px}.cat h3{font-size:23px;letter-spacing:.07em;color:var(--mudo);font-weight:700}
-.cmd{font-family:Menlo,monospace;font-size:23px;color:var(--acao);background:var(--suave);border-radius:11px;padding:7px 15px}
-.it{border:2px solid var(--linha);border-left:10px solid var(--c);border-radius:18px;padding:15px 18px;display:grid;grid-template-columns:38px 1fr;gap:9px 16px}
-.it+.it{margin-top:11px}.bx{width:34px;height:34px;border:3px solid var(--mudo);border-radius:8px;margin-top:3px}
-.it strong{font-size:30px;line-height:1.28;font-weight:600}.it .l{grid-column:2;gap:12px}
-.selo{font-size:23px;color:var(--mudo);background:var(--neutro);border-radius:9px;padding:4px 13px}.selo.o{color:var(--ourotx)}
-.t{font-size:24px;color:var(--mudo)}
-.fim{position:absolute;top:1640px;left:60px;right:60px;text-align:center;font-size:25px;letter-spacing:.04em;color:var(--mudo)}
-.r{border:2px solid var(--linha);background:var(--card);border-radius:22px;padding:24px 28px;margin-top:16px}
-.r small{display:block;font-size:24px;color:var(--mudo);margin-bottom:7px}
-.r strong{display:block;font-family:ui-serif,"New York",Charter,serif;font-size:36px;line-height:1.28;font-weight:500}
-.r p{font-size:30px;line-height:1.4;margin-top:13px;color:var(--mudo)}.r p b{color:var(--acao);font-weight:600}
-.r .l{margin-top:16px}.m{font-size:24px;color:var(--mudo);border:2px solid var(--linha);border-radius:99px;padding:5px 18px}
-.m.on{background:var(--acao);border-color:var(--acao);color:var(--card)}
-.oculta{display:block;height:20px;border-radius:6px;background:var(--suave);margin-top:18px}.oculta+.oculta{margin-top:11px;width:62%}
-.esc{position:absolute;top:1496px;left:60px;right:60px;text-align:center;font-size:25px;color:var(--mudo)}
-.esc ol{list-style:none;padding:0;display:flex;justify-content:space-between;position:relative;margin-bottom:14px}
-.esc ol::before{content:"";position:absolute;left:20px;right:20px;top:9px;height:2px;background:var(--ouro)}
-.esc li{position:relative;width:60px;padding-top:30px;font-size:27px;color:var(--texto)}
-.esc li::before{content:"";position:absolute;left:20px;top:0;width:20px;height:20px;border-radius:50%;background:var(--fundo);border:3px solid var(--ouro)}.esc li:first-child::before{background:var(--ouro)}'''
-def it(t,selo,tempo,c,q=True,o=''):
-    return f'<div class="it" style="--c:{c}"><span class="bx"></span><strong>{t}</strong><div class="l"><span class="selo {o}">{selo}</span>'+('<span class="cmd">abrir questões</span>' if q else '')+f'<span class="sp"></span><span class="t">{tempo}</span></div></div>'
 def shot(html,png,w,h):
     p=subprocess.Popen(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--user-data-dir='+str(S/'cr'),'--no-first-run','--hide-scrollbars','--force-device-scale-factor=1',f'--window-size={w},{h}','--screenshot='+str(d/png),(d/html).as_uri()],stderr=subprocess.DEVNULL)
     try:p.wait(40)
     except subprocess.TimeoutExpired:p.kill()
-CAPA='''*{box-sizing:border-box;margin:0}
+NY='@font-face{font-family:NY;src:url(file:///System/Library/Fonts/NewYork.ttf)}@font-face{font-family:NY;font-style:italic;src:url(file:///System/Library/Fonts/NewYorkItalic.ttf)}'
+SERIF='NY,ui-serif,"New York",Charter,Georgia,serif'
+CAPA=NY+'''*{box-sizing:border-box;margin:0}
 body{width:1080px;height:1350px;overflow:hidden;position:relative;background:var(--fundo);color:var(--texto);text-align:center;font-family:"Helvetica Neue",Helvetica,sans-serif}
+.mold{position:absolute;inset:56px;border:1.5px solid var(--ouro);opacity:.6}.mold i{position:absolute;inset:9px;border:1px solid var(--linha)}
 img{position:absolute;top:200px;left:130px;width:820px;mix-blend-mode:var(--mix);-webkit-mask-image:radial-gradient(ellipse 50% 52% at 50% 50%,#000 78%,transparent)}
-h1{position:absolute;top:660px;left:130px;right:130px;font-family:ui-serif,"New York",Charter,serif;font-weight:500;font-size:104px;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
-p{font-size:36px;color:var(--mudo)}
-div{position:absolute;top:1010px;left:0;right:0}
-i{display:block;width:360px;height:2px;margin:0 auto 46px;position:relative;background:linear-gradient(90deg,transparent,var(--ouro) 44%,transparent 44%,transparent 56%,var(--ouro) 56%,transparent)}
-i::after{content:"";position:absolute;left:173px;top:-6px;width:14px;height:14px;border-radius:50%;background:var(--ouro)}'''
-FEED='''body{height:1350px}.arte,.txt{display:none}.plano{top:130px}.esc{top:1048px}.fim{top:1236px}'''
+h1{position:absolute;top:660px;left:130px;right:130px;font-family:SERIF;font-weight:400;font-size:104px;line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+.ln{position:absolute;top:1010px;left:0;right:0}
+.orn{display:flex;align-items:center;justify-content:center;gap:18px;margin-bottom:40px}.orn i{width:120px;height:1px;background:var(--ouro)}.orn b{width:10px;height:10px;transform:rotate(45deg);border:1.5px solid var(--ouro)}
+p{font-family:SERIF;font-style:italic;font-size:40px;color:var(--mudo)}'''.replace('SERIF',SERIF)
 def variaveis(n,c): return ';'.join(f'--{k}:{x}' for k,x in c.items())+';--mix:'+('multiply' if n=='claro' else 'lighten')
 def capa(titulo,linha):
     for n,c in PAL.items():
         f=f'Capa - {titulo} ({n})'
         (d/(f+'.html')).write_text(f'''<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{f}</title><style>:root{{{variaveis(n,c)}}}{CAPA}</style>
-<img src="marca/cristal-{n}.jpg" alt=""><h1>{titulo}</h1><div><i></i><p>{linha}</p></div></html>''')
+<div class="mold"><i></i></div><img src="marca/cristal-{n}.jpg" alt=""><h1>{titulo}</h1><div class="ln"><div class="orn"><i></i><b></b><i></i></div><p>{linha}</p></div></html>''')
         shot(f+'.html',f+'.png',1080,1350)
-def feed(h,nome):
-    f=d/'.feed.html'
-    f.write_text(h.replace('</style>',FEED+'</style>')); shot(f.name,nome+'.png',1080,1350); f.unlink()
-HOJE='''
-.ns{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:16px;margin-top:20px}
-.n{background:var(--card);border:2px solid var(--linha);border-radius:22px;padding:20px 24px;font-size:26px;color:var(--mudo)}
-.n b{display:block;font-family:ui-serif,"New York",Charter,serif;font-weight:500;font-size:64px;line-height:1.1;color:var(--texto)}.n:first-child b{color:var(--acao)}
-h3{font-size:26px;font-weight:600;color:var(--mudo);margin:28px 0 10px}
-.ms{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}.ms div{display:flex;justify-content:space-between;font-size:28px;line-height:47px;border-bottom:2px solid var(--linha);white-space:nowrap}.ms span{color:var(--mudo)}
-.es p{border-left:6px solid var(--ouro);padding:2px 0 2px 22px;margin-top:16px;font-family:ui-serif,"New York",Charter,serif;font-size:32px;line-height:1.25}
-.es small{display:block;font-family:"Helvetica Neue",sans-serif;font-size:23px;color:var(--mudo);margin-bottom:3px}'''
+# Visual de folha de diário: moldura fina em ouro, cabeçalho de folha, título em serifa com a 2ª linha em itálico roxo, fios no lugar de cards.
+FOLHA=NY+'''*{box-sizing:border-box;margin:0}
+body{width:1080px;height:var(--h);overflow:hidden;position:relative;background:var(--fundo);color:var(--texto);font-family:"Helvetica Neue",Helvetica,sans-serif}
+h1,h2,.sr{font-family:SERIF;font-weight:400}
+.mold{position:absolute;inset:56px;border:1.5px solid var(--ouro);opacity:.6}.mold i{position:absolute;inset:9px;border:1px solid var(--linha)}
+.pg{position:absolute;left:120px;right:120px;top:var(--top);bottom:var(--bot);display:flex;flex-direction:column}
+.cab{display:flex;justify-content:space-between;font-size:20px;letter-spacing:.32em;text-transform:uppercase;color:var(--mudo);padding-bottom:18px;border-bottom:1px solid var(--texto);flex:none}
+.arte{display:block;width:420px;height:183px;object-fit:cover;margin:16px auto 0;mix-blend-mode:var(--mix);-webkit-mask-image:radial-gradient(ellipse 46% 50% at 50% 50%,#000 70%,transparent);flex:none}
+.arte.g{width:600px;height:261px;margin-top:40px}
+.topo{margin-top:56px;flex:none}.arte+.topo{margin-top:6px}.c{text-align:center}
+.k{font-size:22px;letter-spacing:.3em;text-transform:uppercase;color:var(--ourotx);margin-bottom:16px}
+h1{font-size:92px;line-height:1.02;letter-spacing:-.02em}h1 em{color:var(--acao)}
+.cap{font-size:21px;letter-spacing:.2em;text-transform:uppercase;color:var(--mudo)}
+.rn{font-family:SERIF;font-style:italic;font-size:40px;line-height:1.1;color:var(--ouro)}
+.lista{margin-top:44px;border-top:1px solid var(--texto);border-bottom:1px solid var(--texto)}
+.it{display:grid;grid-template-columns:72px 1fr;column-gap:18px;padding:28px 0}.it+.it{border-top:1px solid var(--linha)}
+.q{font-family:SERIF;font-size:38px;line-height:1.2;margin-top:10px}
+.resp{font-family:SERIF;font-style:italic;font-size:30px;line-height:1.3;color:var(--acao);margin-top:14px}
+.marca{font-size:21px;letter-spacing:.2em;text-transform:uppercase;color:var(--ourotx);margin-top:14px}
+.pont{border-bottom:2px dotted var(--lilas);opacity:.75;margin-top:22px}.pont.c2{width:58%}
+.esc{margin-top:auto;text-align:center;flex:none}
+.esc ol{list-style:none;padding:0;display:flex;justify-content:space-between;position:relative}
+.esc ol::before{content:"";position:absolute;left:9px;right:9px;top:9px;height:1px;background:var(--ouro)}
+.esc li{position:relative;width:20px;display:flex;flex-direction:column;align-items:center;gap:12px;font-family:SERIF;font-size:28px}
+.esc li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--fundo);border:1.5px solid var(--ouro)}.esc li:first-child::before{background:var(--ouro)}
+.nota{font-family:SERIF;font-style:italic;font-size:26px;color:var(--mudo);margin-top:14px}
+.num{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:56px;align-items:end;border-top:1px solid var(--texto);border-bottom:1px solid var(--texto);padding:28px 0 32px;margin-top:40px;flex:none}
+.big{font-family:SERIF;font-size:200px;line-height:.86;letter-spacing:-.04em}
+.lado div{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--linha)}.lado div:last-child{border:0}
+.lado b{font-family:SERIF;font-weight:400;font-size:50px}.lado b.o{color:var(--ourotx)}
+.sec{font-family:SERIF;font-style:italic;font-size:30px;color:var(--mudo);margin:30px 0 8px}
+.ms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;font-size:24px;line-height:42px}
+.ms div{display:flex;gap:10px;white-space:nowrap}.ms span{overflow:hidden;text-overflow:ellipsis}.ms i{flex:1;min-width:16px;border-bottom:1.5px dotted var(--mudo);opacity:.45;margin-bottom:12px}.ms b{font-family:SERIF;font-weight:400;font-size:28px}
+.er{display:grid;grid-template-columns:56px 1fr;row-gap:14px;align-items:baseline}.er .rn{font-size:30px}
+.er p{font-family:SERIF;font-size:32px;line-height:1.25}.er small{display:block;font-family:"Helvetica Neue",Helvetica,sans-serif;font-size:19px;letter-spacing:.2em;text-transform:uppercase;color:var(--mudo);margin-bottom:4px}
+.orn{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:36px}.orn i{width:120px;height:1px;background:var(--ouro)}.orn b{width:10px;height:10px;transform:rotate(45deg);border:1.5px solid var(--ouro)}
+.slots{margin-top:56px;border-top:1px solid var(--texto);border-bottom:1px solid var(--texto)}
+.slot{display:grid;grid-template-columns:110px 1fr 130px;align-items:baseline;padding:28px 0}.slot+.slot{border-top:1px solid var(--linha)}
+.slot .rn{font-size:30px}.slot h2{font-size:46px;line-height:1.15}.slot em{display:block;font-family:SERIF;font-size:28px;color:var(--acao);margin-top:6px}.slot .cap{text-align:right}
+.tot{margin-top:90px;display:flex;justify-content:center;align-items:baseline;gap:28px}.tot b{font-family:SERIF;font-weight:400;font-size:72px;letter-spacing:-.02em}
+.cont{font-family:SERIF;font-size:280px;line-height:.9;letter-spacing:-.05em}
+.sub{font-family:SERIF;font-style:italic;font-size:52px;color:var(--acao);margin-top:4px}
+.meses{margin-top:44px;border-top:1px solid var(--texto);padding-top:32px;display:flex;flex-direction:column;gap:28px}
+.mes{display:grid;grid-template-columns:110px 1fr;align-items:center}.mes>span{font-family:SERIF;font-style:italic;font-size:32px;color:var(--mudo)}
+.dd{display:flex;flex-wrap:wrap;gap:5px}.dd i{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--vem)}
+.dd i.f,.leg i.f{background:var(--ouro);border-color:var(--ouro)}.dd i.h,.leg i.h{background:var(--acao);border-color:var(--acao)}.dd i.p,.leg i.p{border:3px solid var(--acao);transform:scale(1.3)}
+.leg{display:flex;gap:34px;justify-content:flex-end;font-size:19px;letter-spacing:.2em;text-transform:uppercase;color:var(--mudo)}.leg span{display:flex;align-items:center;gap:10px}.leg i{width:14px;height:14px;border-radius:50%}
+.fases{border-top:1px solid var(--linha);margin-top:40px;padding-top:22px}
+.fases div{display:grid;grid-template-columns:1fr auto;align-items:baseline;font-size:26px;line-height:52px;color:var(--mudo)}.fases b{font-family:SERIF;font-weight:400;font-size:34px;color:var(--texto)}.fases .on b{color:var(--acao)}
+.data{margin-top:auto;font-family:SERIF;font-size:30px;text-align:center}
+.aspas{font-family:SERIF;font-size:180px;line-height:.5;color:var(--ouro);opacity:.75;margin-top:44px}
+.frase{font-family:SERIF;font-size:70px;line-height:1.14;letter-spacing:-.015em;margin-top:8px}.frase em{color:var(--acao)}
+.oc{margin:110px 80px 0;display:flex;flex-direction:column;align-items:center}.oc .pont{width:100%}.oc .pont.c2{width:70%}
+.rod{display:flex;justify-content:center;align-items:center;gap:18px;font-size:21px;letter-spacing:.28em;text-transform:uppercase;color:var(--mudo);margin-top:auto}.rod i{width:60px;height:1px;background:var(--ouro)}.rod b{font-weight:400;color:var(--ourotx)}
+.feed h1{font-size:76px}.feed .topo{margin-top:36px}.feed .big{font-size:170px}.feed .lista,.feed .num,.feed .slots{margin-top:30px}.feed .it,.feed .slot{padding:22px 0}.feed .sec{margin-top:22px}.feed .er,.feed .sec.e{display:none}
+'''.replace('SERIF',SERIF)
+SEM=['Segunda','Terça','Quarta','Quinta','Sexta','Sábado','Domingo']
+MESES='janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()
+ROMANOS=['i.','ii.','iii.','iv.','v.','vi.','vii.']
+def folha(nome,corpo,dt,feed=True):
+    """Grava e fotografa um story (1080x1920) e, se feed, a foto do feed (1080x1350) nas duas cores. corpo pode ter {arte} e {arte_g}."""
+    for n,c in PAL.items():
+        v=variaveis(n,c)+';--vem:'+('#C9C3B2' if n=='claro' else '#4A5590')
+        for fmt,h,top,bot in [('Story',1920,262,250)]+([('Feed 2',1350,110,104)] if feed else []):
+            f=f'{fmt} - {nome} ({n})'; st=fmt=='Story'
+            b=corpo.replace('{arte}',f'<img class="arte" src="marca/cristal-{n}.jpg" alt="">' if st else '').replace('{arte_g}',f'<img class="arte g" src="marca/cristal-{n}.jpg" alt="">' if st else '')
+            (d/(f+'.html')).write_text(f'''<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{f}</title><style>:root{{{v};--h:{h}px;--top:{top}px;--bot:{bot}px}}{FOLHA}</style>
+<body><div class="mold"><i></i></div><div class="pg{'' if st else ' feed'}"><div class="cab"><span>Diário de estudos</span><span>Receita Federal</span><span>{dt:%d · %m · %y}</span></div>{b}</div></body></html>''')
+            shot(f+'.html',f+'.png',1080,h)
+def escada(): return '<div class="esc"><ol>'+''.join(f'<li>{x}</li>' for x in (1,2,4,7,15,30,60))+'</ol><p class="nota">dias até cada ponto voltar</p></div>'
+def revisao_ontem():
+    """Story-exemplo da revisão de ontem (perguntas fixas de 16/12)."""
+    dt=datetime.date(2026,12,17)
+    itens=[('Comércio Internacional','No GATT, a vantagem dada a um país vale para quem?','<p class="resp">Para o similar de todos os membros, de imediato e sem condições.</p><p class="marca">lembrei</p>'),
+        ('Legislação Aduaneira','A linha de vigilância corta parte do Município. O que entra na zona?','<div class="pont"></div><div class="pont c2"></div>'),
+        ('Legislação Aduaneira','REPEX: o prazo começa a contar de quando?','<div class="pont" style="width:72%"></div>')]
+    corpo=('{arte}<div class="topo c"><p class="k">Revisão · quarta, 16/12</p><h1>O que ficou<br><em>de ontem</em></h1></div><div class="lista">'
+        +''.join(f'<div class="it"><span class="rn">{ROMANOS[i]}</span><div><p class="cap">{m}</p><p class="q">{q}</p>{r}</div></div>' for i,(m,q,r) in enumerate(itens))
+        +'</div>'+escada())
+    folha('Revisão de ontem',corpo,dt)
+def plano(dia):
+    """Planejamento do dia a partir da grade RFB (matéria por slot e duração)."""
+    dt=datetime.date.fromisoformat(dia); cofre=d.parent.parent
+    t=(cofre/'Painel/Slots (Grade Semanal).md').read_text().split('— RFB (FGV)',1)[1].split('\n## ',1)[0]
+    ls=[[c.strip() for c in l.strip().strip('|').split('|')] for l in t.splitlines() if l.startswith('|')]
+    linha=next(l for l in ls[2:] if l[0]==SEM[dt.weekday()])
+    slots=[]
+    for cab,cel in zip(ls[0][1:],linha[1:]):
+        if not cel: continue
+        cod,mins=re.match(r'(S\d)\s*·\s*(\d+)',cab).groups(); mins=int(mins); sub=''
+        if m:=re.search(r'\s+—\s+(\d+)h$',cel): mins=int(m.group(1))*60; cel=cel[:m.start()]
+        if m:=re.search(r'\s*\(([^)]*)\)$',cel): sub=re.sub(r'\bLA\b','Aduaneira',re.sub(r'\bDT\b','Direito Tributário',m.group(1))); cel=cel[:m.start()]
+        slots.append((cod,cel,sub,mins))
+    tot=sum(s[3] for s in slots); e=html.escape
+    blocos=['','um bloco','dois blocos','três blocos','quatro blocos','cinco blocos','seis blocos'][len(slots)]
+    corpo=(f'<div class="topo c"><p class="k">{SEM[dt.weekday()]}</p><h1>Planejamento<br><em>do dia</em></h1><div class="orn"><i></i><b></b><i></i></div></div><div class="slots">'
+        +''.join(f'<div class="slot"><span class="rn">{cod}</span><div><h2>{e(m)}</h2>'+(f'<em>{e(s[:1].upper()+s[1:])}</em>' if s else '')+f'</div><span class="cap">{mi} min</span></div>' for cod,m,s,mi in slots)
+        +f'</div><div class="tot"><b>{tot//60}h{tot%60:02d}</b><span class="nota">em {blocos}</span></div>')
+    folha('Plano do dia',corpo,dt)
+    print(dia,[(s[0],s[1],s[3]) for s in slots])
+def contagem(dia):
+    """Dias até a prova: um ponto por dia do edital à prova e as fases da discursiva (do PY/plano-dia.py)."""
+    dt=datetime.date.fromisoformat(dia); py=(d.parent.parent/'PY/plano-dia.py').read_text()
+    prova=datetime.date(*map(int,re.search(r'^PROVA_RFB = date\((\d+), (\d+), (\d+)\)',py,re.M).groups()))
+    fases=[(datetime.date(int(a),int(b),int(c)),n) for a,b,c,n in re.findall(r'\(date\((\d+), (\d+), (\d+)\), "([^"]+)"',py.split('NIVEIS_DISCURSIVA = [',1)[1].split(']',1)[0])]
+    edital=datetime.date(2026,12,18); falta=(prova-dt).days
+    meses=[]; x=edital
+    while x<=prova:
+        if not meses or meses[-1][0]!=x.month: meses.append((x.month,[]))
+        meses[-1][1].append('f' if x<dt else 'h' if x==dt else 'p' if x==prova else ''); x+=datetime.timedelta(1)
+    ini=edital; fs=''
+    for fim,n in fases:
+        fs+=f'<div class="{"on" if ini<=dt<=fim else ""}"><b>{n[:1].upper()+n[1:]}</b><span>até '+('a prova' if fim==prova else f'{fim:%d/%m}')+'</span></div>'; ini=fim+datetime.timedelta(1)
+    corpo=(f'<div class="topo c"><p class="k">Edital de {edital:%d/%m} · FGV</p><div class="cont">{falta}</div><p class="sub">{"dia" if falta==1 else "dias"} até a prova</p></div>'
+        '<div class="meses">'+''.join(f'<div class="mes"><span>{MESES[m-1][:3]}</span><div class="dd">'+''.join(f'<i class="{k}"></i>' for k in ks)+'</div></div>' for m,ks in meses)
+        +'<div class="leg"><span><i class="f"></i>feito</span><span><i class="h"></i>hoje</span><span><i class="p"></i>prova</span></div></div>'
+        f'<div class="fases"><p class="sec" style="margin-top:0">Discursiva, por fase</p>{fs}</div>'
+        f'<p class="data">{["segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado","domingo"][prova.weekday()]}, {prova.day} de {MESES[prova.month-1]} de {prova.year}</p>')
+    folha('Até a prova',corpo,dt,feed=False)
+    print(dia,falta,'dias até',prova)
+def ponto(materia,pergunta,visto='',volta=''):
+    """Um ponto só, com a resposta escondida. A última frase da pergunta sai em itálico roxo."""
+    e=html.escape; p=pergunta.strip(); i=p.rstrip('?.').rfind('. ')
+    frase=e(p) if i<0 else e(p[:i+1])+' <em>'+e(p[i+2:])+'</em>'
+    corpo=(f'{{arte_g}}<div class="topo c"><p class="k">{e(materia)}</p><div class="aspas">“</div><p class="frase">{frase}</p></div>'
+        '<div class="oc"><div class="pont"></div><div class="pont c2"></div><p class="nota" style="font-size:30px;margin-top:40px">tento lembrar antes de abrir</p></div>'
+        +(f'<div class="rod"><span>{e(visto)}</span><i></i><b>{e(volta)}</b></div>' if visto or volta else ''))
+    folha('Um ponto',corpo,datetime.date.today(),feed=False)
 NOMES={'CASP':'Contabilidade Pública','Contabilidade Avançada e de Custos':'Cont. Avançada e Custos','Legislação Tributária Federal':'Leg. Tributária Federal','Macro Economia':'Macroeconomia','Micro e Finanças Públicas':'Microeconomia','Administração e Governança Pública':'Administração Pública','Tecnologia da Informação':'TI'}
 def hoje(dia):
     cofre=d.parent.parent; mat={}; ac=0; tempo=0; sem_tempo=False
@@ -107,16 +193,14 @@ def hoje(dia):
     dt=datetime.date.fromisoformat(dia)
     sem=['Segunda','Terça','Quarta','Quinta','Sexta','Sábado','Domingo'][dt.weekday()]
     mes='janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()[dt.month-1]
-    capa('O que estudei hoje',f'{dt.day} de {mes}'); e=html.escape
-    corpo=(f'<div class="l"><span class="dia">{sem}, {dt:%d/%m}</span></div><div class="ns">'+''.join(f'<div class="n"><b>{a}</b>{b}</div>' for a,b in ns)+'</div>'
-        '<h3>Questões por matéria</h3><div class="ms">'+''.join(f'<div>{e(a)}<span>{b}</span></div>' for a,b in ms[:14])+'</div>'
-        +(f'<h3>e mais {resto} matérias</h3>' if resto>0 else '')
-        +('<h3>O que errei e anotei</h3><div class="es">'+''.join(f'<p><small>{e(m)}</small>{e(x[:1].upper()+x[1:])}</p>' for m,x in erros)+'</div>' if erros else ''))
-    for n,c in PAL.items():
-        h=f'''<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>O que estudei hoje ({n})</title><style>:root{{{variaveis(n,c)}}}{CSS}{HOJE}</style>
-<img class="arte" src="marca/cristal-{n}.jpg" alt=""><div class="txt"><h1>O que<br><em>estudei hoje</em></h1></div>
-<div class="plano">{corpo}</div><p class="fim">diário de estudos</p></html>'''
-        f=f'Story - O que estudei hoje ({n})'; (d/(f+'.html')).write_text(h); shot(f+'.html',f+'.png',1080,1920); feed(h,f'Feed 2 - O que estudei hoje ({n})')
+    capa('O que estudei hoje',f'{dt.day} de {mes}'); e=html.escape; cap=lambda t:t[:1].upper()+t[1:]
+    corpo=(f'<div class="topo"><p class="k">Fechamento · {sem.lower()}</p><h1>O que estudei<br><em>hoje</em></h1></div>'
+        f'<div class="num"><div><div class="big">{tot}</div><p class="cap" style="margin-top:14px">questões</p></div><div class="lado">'
+        +''.join(f'<div><span class="cap">{b}</span><b class="{"o" if i==0 else ""}">{a}</b></div>' for i,(a,b) in enumerate(ns[1:]))
+        +'</div></div><p class="sec">Por matéria</p><div class="ms">'+''.join(f'<div><span>{e(a)}</span><i></i><b>{b}</b></div>' for a,b in ms[:14])+'</div>'
+        +(f'<p class="nota">e mais {resto} matérias</p>' if resto>0 else '')
+        +('<p class="sec e">O que errei e anotei</p><div class="er">'+''.join(f'<span class="rn">{ROMANOS[i]}</span><p><small>{e(m)}</small>{e(cap(x))}</p>' for i,(m,x) in enumerate(erros))+'</div>' if erros else ''))
+    folha('O que estudei hoje',corpo,dt)
     print(dia,f'{ac}/{tot}',len(mat),'matérias',tempo,'min',erros)
 PAINEL={'claro':dict(fundo='#FAF8F5',card='#FFFFFF',cab='#E8EEF2',col='#EEF4F7',linha='#DCE3E8',texto='#1B1F24',mudo='#5E6670',h1='#1F4E9A',h2='#D2541A',link='#0F5E6E',azul='#E2EEF2'),
 'escuro':dict(fundo='#1E1F22',card='#25272B',cab='#2D3238',col='#282C31',linha='#3A3F46',texto='#E6E6E6',mudo='#A0A7B0',h1='#7FA8F0',h2='#F08A55',link='#6FC3D3',azul='#24383F')}
@@ -190,38 +274,81 @@ def painel(dia):
             shot(f+'.html',f+'.png',1080,h)
     print(dia,f'{ac}/{tot}',len(mat),'matérias',len(assuntos),'assuntos',tempo,'min'+(' (há caderno sem tempo_min)' if sem_tempo else ''))
     for m,v in top: print(' ',m,v['q'])
-if sys.argv[1:2]==['--painel']:
-    painel(sys.argv[2] if len(sys.argv)>2 else datetime.date.today().isoformat()); sys.exit()
-if sys.argv[1:2]==['--hoje']:
-    hoje(sys.argv[2] if len(sys.argv)>2 else datetime.date.today().isoformat()); sys.exit()
+REV='''
+.rods{margin-top:56px;border-bottom:1px solid var(--texto)}.rd{display:flex;align-items:center;gap:12px;padding:18px 0;border-top:1px solid var(--linha)}
+.rd>span{width:170px;font-family:SERIF;font-style:italic;font-size:30px;color:var(--mudo)}.rd i{width:26px;height:26px;border-radius:50%;background:var(--ouro);border:1.5px solid var(--ouro)}
+.rd i.x{background:transparent;border-color:var(--mudo)}.rd b{margin-left:auto;font-family:SERIF;font-weight:400;font-size:34px}
+.lead{font-family:SERIF;font-style:italic;font-size:30px;line-height:1.35;color:var(--mudo);margin-top:20px}
+.tl{margin-top:8px}.tl .it{grid-template-columns:150px 1fr;align-items:baseline}.tl .rn{font-size:28px}.tl p{font-family:SERIF;font-size:34px;line-height:1.3}.tl .ok p{color:var(--acao);font-style:italic}
+.term{margin-top:34px;border-top:1px solid var(--texto);border-bottom:1px solid var(--linha);padding:22px 0;font-family:Menlo,monospace;font-size:24px;line-height:1.65;color:var(--mudo)}.term b{color:var(--acao);font-weight:400}
+.passos .it{grid-template-columns:64px 1fr;padding:22px 0}.passos p{font-family:SERIF;font-size:33px;line-height:1.3}
+'''.replace('SERIF',SERIF)
+def folha_feed(arquivo,corpo,dt):
+    """Uma foto de carrossel (1080x1350) no visual de folha, nas duas cores."""
+    for n,c in PAL.items():
+        f=f'{arquivo} ({n})'; v=variaveis(n,c)+';--vem:'+('#C9C3B2' if n=='claro' else '#4A5590')
+        (d/(f+'.html')).write_text(f'''<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{f}</title><style>:root{{{v};--h:1350px;--top:110px;--bot:104px}}{FOLHA}{REV}</style>
+<body><div class="mold"><i></i></div><div class="pg feed"><div class="cab"><span>Diário de estudos</span><span>Receita Federal</span><span>{dt:%d · %m · %y}</span></div>{corpo}</div></body></html>''')
+        shot(f+'.html',f+'.png',1080,1350)
+def revisao(dia):
+    """Carrossel da /revisao do dia: capa, placar por rodada, pontos firmes, o erro que voltou e como a revisão funciona."""
+    cofre=d.parent.parent; log=cofre/'Questoes/Aula'/f'{dia}.md'
+    if not log.exists(): sys.exit(f'Sem log da /aula em {dia}.')
+    rows=[[c.strip() for c in l.split('|')[1:-1]] for l in log.read_text().splitlines() if re.match(r'^\| *R\d+ *\|',l)]
+    if not rows: sys.exit(f'Nenhum lote R… em {dia}.')
+    mat=lambda r:(lambda n:NOMES.get(n,n))(re.search(r'P\d - ([^#\]]+)',r[1]).group(1).strip())
+    ok=[r for r in rows if r[7]=='certa']; tot=len(rows); seg=sum(int(r[12]) for r in rows if r[12].isdigit())
+    lotes={}
+    for r in rows: lotes.setdefault(r[0],[]).append(r[7]=='certa')
+    cap=lambda t:t[:1].upper()+t[1:]; e=html.escape
+    dt=datetime.date.fromisoformat(dia)
+    capa('Revisão do dia',f'{dt.day} de {MESES[dt.month-1]}')
+    rod=''.join(f'<div class="rd"><span>Rodada {i}</span>'+''.join(f'<i class="{"" if x else "x"}"></i>' for x in v)+f'<b>{sum(v)}/{len(v)}</b></div>' for i,v in enumerate(lotes.values(),1))
+    s2=(f'<div class="topo"><p class="k">Revisão · {SEM[dt.weekday()].lower()}</p></div>'
+        f'<div class="num" style="margin-top:0;border-top:0;padding-top:8px"><div><div class="big" style="font-size:300px">{len(ok)}<span style="font-size:.42em;color:var(--mudo)">/{tot}</span></div><p class="cap" style="margin-top:14px">acertos em pontos já estudados</p></div><div class="lado">'
+        f'<div><span class="cap">rodadas</span><b>{len(lotes)}</b></div><div><span class="cap">matérias</span><b>{len({mat(r) for r in rows})}</b></div><div><span class="cap">minutos</span><b>{round(seg/60)}</b></div></div></div>'
+        f'<div class="rods">{rod}</div><div class="leg" style="margin-top:auto"><span><i class="f"></i>acertei</span><span><i style="border:1.5px solid var(--mudo)"></i>errei</span></div>')
+    vistos=set(); firmes=[]
+    for r in sorted(ok,key=lambda r:(r[9]!='!',{'avançado':0,'intermediário':1}.get(r[10],2),len(r[2]))):
+        if mat(r) in vistos: continue
+        vistos.add(mat(r)); firmes.append(r)
+        if len(firmes)==3: break
+    s3=('<div class="topo"><h1>O que ficou<br><em>firme</em></h1><p class="lead">Três dos acertos de hoje, em matérias diferentes.</p></div><div class="lista">'
+        +''.join(f'<div class="it"><span class="rn">{ROMANOS[i]}</span><div><p class="cap">{e(mat(r))}</p><p class="q">{e(cap(r[2]))}</p><p class="marca">{"com certeza" if r[9]=="!" else e(r[10])}</p></div></div>' for i,r in enumerate(firmes))+'</div>')
+    volta=None
+    for i,r in enumerate(rows):
+        if r[7]=='errada':
+            depois=[x for x in rows[i+1:] if x[2]==r[2] and x[7]=='certa']
+            if depois: volta=(r,depois[0]); break
+    if volta:
+        a,b=volta; na,nb=list(lotes).index(a[0])+1,list(lotes).index(b[0])+1
+        s4=(f'<div class="topo"><h1>O erro voltou<br><em>na mesma sessão</em></h1></div>'
+            f'<div class="lista" style="margin-top:34px"><div class="it" style="grid-template-columns:1fr"><div><p class="cap">{e(mat(a))}</p><p class="q">{e(cap(a[2]))}</p></div></div></div>'
+            f'<div class="tl"><div class="it"><span class="rn">Rodada {na}</span><p>Marquei {e(a[5])}; era {e(a[6])}.</p></div>'
+            f'<div class="it"><span class="rn">Correção</span><p>Pela minha nota no Obsidian, com o link do tópico.</p></div>'
+            f'<div class="it ok"><span class="rn">Rodada {nb}</span><p>Outra questão, mesmo ponto: acertei.</p></div></div>{escada()}')
+    else: s4=None
+    s5=('<div class="topo"><h1>Como a revisão<br><em>acontece</em></h1></div>'
+        '<div class="term"><b>&gt; /revisao</b><br>lendo o cofre…<br>'+f'{tot} pontos vistos e ainda não fixados<br>rodada 1 · {len(lotes[next(iter(lotes))])} questões no estilo FGV</div>'
+        '<div class="passos">'+''.join(f'<div class="it"><span class="rn">{ROMANOS[i]}</span><p>{t}</p></div>' for i,t in enumerate([
+            'O Claude Code lê o meu cofre do Obsidian e separa o que já estudei e ainda não fixei.',
+            'Rodadas curtas, misturando matérias, no estilo da banca.',
+            'A correção sai da minha própria nota e da lei, nunca de memória.',
+            'Cada resposta fica registrada, e o cofre decide quando o ponto volta.']))+'</div>')
+    for i,corpo in enumerate([s2,s3,s4,s5],2):
+        if corpo: folha_feed(f'Feed {i} - Revisão {dt:%d-%m}',corpo,dt)
+    print(dia,f'{len(ok)}/{tot}',{k:f'{sum(v)}/{len(v)}' for k,v in lotes.items()},round(seg/60),'min','volta:',bool(volta))
+HOJE_ISO=datetime.date.today().isoformat(); arg=lambda:sys.argv[2] if len(sys.argv)>2 else HOJE_ISO
+if sys.argv[1:2]==['--revisao']: revisao(arg()); sys.exit()
+if sys.argv[1:2]==['--painel']: painel(arg()); sys.exit()
+if sys.argv[1:2]==['--hoje']: hoje(arg()); sys.exit()
+if sys.argv[1:2]==['--plano']: plano(arg()); sys.exit()
+if sys.argv[1:2]==['--contagem']: contagem(arg()); sys.exit()
+if sys.argv[1:2]==['--ponto']:
+    if len(sys.argv)<4: sys.exit('Uso: --ponto "Matéria" "Pergunta" ["visto ontem" "volta em 2 dias"]')
+    ponto(*sys.argv[2:6]); sys.exit()
 if len(sys.argv)>1:
     capa(sys.argv[1],sys.argv[2] if len(sys.argv)>2 else 'diário de estudos'); sys.exit()
-capa('Planejamento do dia','17 de dezembro'); capa('Revisão de ontem','17 de dezembro')
-for n,c in PAL.items():
-    v=';'.join(f'--{k}:{x}' for k,x in c.items())+';--mix:'+('multiply' if n=='claro' else 'lighten')
-    print(n,{k:cr(*x) for k,x in dict(texto=(c['texto'],c['card']),mudo=(c['mudo'],c['card']),mudo_selo=(c['mudo'],c['neutro']),acao=(c['acao'],c['suave']),ouro=(c['ourotx'],c['fundo'])).items()})
-    h=f'''<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Story Plano do dia ({n})</title><style>:root{{{v}}}{CSS}</style>
-<img class="arte" src="marca/cristal-{n}.jpg" alt="">
-<div class="txt"><h1>Planejamento do dia<br><em>com o Nexus</em></h1></div>
-<div class="plano"><div class="l"><span class="dia">Quinta, 17/12</span><span class="sp"></span><span class="mudo">semana 2</span></div>
-<div class="l barra"><b>2 de 15 feitos</b><span class="p"><b>S2</b> 0/4</span><span class="p"><b>S3</b> 2/4</span><span class="p"><b>S4</b> 0/2</span><span class="p"><b>S5</b> 0/5</span></div><div class="tr"><i></i></div>
-<div class="slot"><div class="l"><span class="cod">S2</span><h2>Legislação Aduaneira</h2><span class="sp"></span><span class="mudo">90 min</span></div>
-<div class="parou">› <b>Onde parou</b> · Legislação Aduaneira (16/12)</div>
-<div class="l cat"><h3>FAZER QUESTÕES</h3><span class="sp"></span><span class="cmd">/slot S2</span></div>
-{it('Jurisdição aduaneira e controle de veículos','nunca testado','0–25 min','var(--acao)')}{it('Tributos incidentes sobre o comércio exterior','nunca testado','25–50 min','var(--acao)')}{it('II: natureza, lançamento e base de cálculo','nunca testado','50–75 min','var(--acao)')}
-<div class="l cat"><h3>COMPLETAR O SLOT</h3></div>{it('REPEX (RA, arts. 463 a 470)','5 conceitos vencidos','75–85 min','var(--ouro)',False,'o')}</div></div>
-<p class="fim">diário de estudos</p></html>'''
-    f=f'Story - Plano do dia ({n})'; (d/(f+'.html')).write_text(h); shot(f+'.html',f+'.png',1080,1920); feed(h,f'Feed 2 - Planejamento do dia ({n})')
-    marcas=lambda on:'<div class="l">'+''.join(f'<span class="m{" on" if m==on else ""}">{m}</span>' for m in ('lembrei','parcial','não lembrei'))+'</div>'
-    oculta='<span class="oculta"></span><span class="oculta"></span>'
-    card=lambda mat,perg,resto:f'<div class="r"><small>{mat}</small><strong>{perg}</strong>{resto}</div>'
-    h=f'''<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Story Revisão de ontem ({n})</title><style>:root{{{v}}}{CSS}</style>
-<img class="arte" src="marca/cristal-{n}.jpg" alt="">
-<div class="txt"><h1>Revisando o que<br><em>estudei ontem</em></h1></div>
-<div class="plano"><div class="l"><span class="dia">Quarta, 16/12</span><span class="sp"></span><span class="mudo">tento lembrar antes de abrir</span></div>
-{card('Comércio Internacional','No GATT, a vantagem dada a um país vale para quem?','<p>Para o produto similar de <b>todos os membros</b>, de imediato e sem condições.</p>'+marcas('lembrei'))}
-{card('Legislação Aduaneira','A linha de vigilância corta parte do Município. O que entra na zona?',oculta+marcas(''))}
-{card('Legislação Aduaneira','REPEX: o prazo começa a contar de quando?','<span class="oculta"></span>')}</div>
-<div class="esc"><ol>{''.join(f'<li>{x}</li>' for x in (1,2,4,7,15,30,60))}</ol>dias até cada ponto voltar</div>
-<p class="fim">diário de estudos</p></html>'''
-    f=f'Story - Revisão de ontem ({n})'; (d/(f+'.html')).write_text(h); shot(f+'.html',f+'.png',1080,1920); feed(h,f'Feed 2 - Revisão de ontem ({n})')
+dt=datetime.date.today()
+capa('Planejamento do dia',f'{dt.day} de {MESES[dt.month-1]}'); capa('Revisão de ontem','17 de dezembro')
+plano(HOJE_ISO); revisao_ontem(); contagem(HOJE_ISO)
