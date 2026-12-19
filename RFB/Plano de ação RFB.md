@@ -11,7 +11,7 @@ Ordem de trabalho da migração SEFAZ-RS (FCC) → RFB (FGV). Painel em [[RFB]].
 
 ## O que falta (situação em 13/12/2026)
 
-Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **192 de 192 fichadas (100% nas 20 pastas)** (contagem pelo frontmatter em 13/12/2026). As 161 do Estratégia absorvidas até 13/12 e as **31 fichas** das três disciplinas do Módulo I (Raciocínio Lógico-Matemático: 10/10, Estatística: 10/10 e Fluência de Dados: 11/11, 24 questões da prova de 2023) estão todas em `status: fichado`.
+Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **182 de 182 fichadas (100% nas 19 pastas)** (contagem pelo frontmatter em 19/12/2026; eram 192 em 13/12, e as 10 fichas de Contabilidade Pública saíram do cofre em 18/12/2026 com a CASP, que ficou fora do edital, na tag `arquivo-pre-rfb`). As 161 do Estratégia absorvidas até 13/12 e as **31 fichas** das três disciplinas do Módulo I (Raciocínio Lógico-Matemático: 10/10, Estatística: 10/10 e Fluência de Dados: 11/11, 24 questões da prova de 2023) estão todas em `status: fichado`.
 
 | Disciplina | Questões 2023 | Fichas | Situação |
 | --- | ---: | ---: | --- |
