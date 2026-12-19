@@ -278,16 +278,6 @@ O | (C) A fórmula geral do CMV no inventário periódico corresponde ao Estoque
 O | (E) O Resultado com Mercadorias (Lucro Bruto) é apurado pela diferença entre as Vendas Líquidas e o Custo das Mercadorias Vendidas (CMV). |
 I | Você marcou C; gabarito D. Causa: chute. No inventário periódico, a Conta Mista de Mercadorias recebe Estoque Inicial e Compras a débito e Vendas a crédito — exatamente o oposto do que diz a letra D (por isso D é a incorreta). A letra C está correta: CMV = EI + Compras Líquidas − EF. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7703-7705. [[P2 - Contabilidade Avançada e de Custos#Dinâmica Contábil: Inventário Permanente × Periódico]] |
 
-^learnkit-593991061
-T | 08/12 16:59 · extrato recebe o que só a empresa lançou |
-MCQ | Na conciliação bancária da Cia. Pi, as pendências que ajustam o saldo do **extrato** (e não o do Razão) são: |
-A | (E) os cheques emitidos e não sacados e os depósitos ainda não creditados pelo banco. |
-O | (A) as tarifas debitadas e as cobranças creditadas pelo banco. |
-O | (B) os cheques em trânsito e as tarifas debitadas pelo banco. |
-O | (C) os depósitos ainda não creditados e as cobranças creditadas pelo banco. |
-O | (D) as cobranças creditadas pelo banco e os cheques em trânsito. |
-I | Você marcou A; gabarito E. Causa: não sabia. Ajusta-se o lado que ainda não sabe. Cheque emitido e depósito feito já estão no **Razão** (a empresa lançou) e faltam no **extrato**: corrigem o extrato (cheque −, depósito +). Tarifa e cobrança já estão no **extrato** (o banco fez) e faltam no Razão: corrigem o **Razão**, com lançamento contábil. **(A)** trocou os lados: tarifas e cobranças são do Razão. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6504` a 6507. [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] |
-
 ^learnkit-918328053
 T | 08/12 17:31 · depósito em banco em liquidação vai para o ARLP |
 MCQ | A Cia. Sigma tem R$ 80 mil depositados à vista no Banco Theta, que entrou em liquidação extrajudicial em novembro. A liberação do saldo está prevista para depois do fim do exercício seguinte. No balanço de 31/12, esse valor deve |

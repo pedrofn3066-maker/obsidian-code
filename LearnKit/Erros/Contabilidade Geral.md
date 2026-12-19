@@ -128,26 +128,6 @@ O | (C) em substituição ao regime de competência. |
 O | (E) em registros auxiliares, desde que modifiquem a escrituração mercantil. |
 I | Você marcou A; gabarito D. A escrituração oficial (mercantil) **não muda** por causa da lei tributária. O que a lei tributária ou uma lei especial exige de diferente vai exclusivamente em livros ou registros auxiliares, sem tocar na escrituração mercantil nem nas demonstrações da Lei. **(A)** e **(B)** misturam com outro instituto: a **nota explicativa** é para quando a própria companhia **muda** de método ou critério com efeito relevante (§ 1º), e não para a lei tributária. **(C)** o regime de competência continua valendo. **(E)** é o inverso: os registros auxiliares existem justamente para **não** modificar a escrituração mercantil. Fonte: Lei 6.404/76, art. 177, § 2º (pdf-md `Lei 6.404-1976 S.A. (Planalto, vigente).md`).. [[P2 - Contabilidade Avançada e de Custos#Escrituração (Lei 6.404/76)]] |
 
-^learnkit-792247531
-T | 08/12 16:24 · empréstimo a diretor fora do negócio usual é ARLP |
-MCQ | Em 31/12/X1, a Cia. Kappa tem: (1) duplicata de cliente a vencer em 30/06/X2; (2) empréstimo concedido a um diretor, fora dos negócios usuais, a vencer em 30/04/X2. No balanço, |
-A | (C) a duplicata vai para o circulante, e o empréstimo ao diretor para o realizável a longo prazo. |
-O | (A) os dois vão para o ativo circulante, pois vencem no exercício seguinte. |
-O | (B) os dois vão para o realizável a longo prazo. |
-O | (D) a duplicata vai para o realizável a longo prazo, e o empréstimo ao diretor para o circulante. |
-O | (E) o empréstimo ao diretor vai para investimentos, por ser direito contra parte relacionada. |
-I | Você marcou A; gabarito C. É o contrário do que você supôs: o crédito contra **coligada, controlada, diretor, acionista ou participante nos lucros** que não decorra de negócio usual vai sempre para o **realizável a longo prazo**, mesmo vencendo amanhã. A lei não confia que esse dinheiro volte no prazo. A duplicata segue o critério do prazo: vence no exercício seguinte, então é circulante. **(A)** aplicou o critério do prazo aos dois. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6547` · Lei 6.404/1976, art. 179, II. [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]] |
-
-^learnkit-495890034
-T | 08/12 16:24 · depósito não creditado soma ao extrato |
-MCQ | No Razão de uma loja, Bancos tem saldo de R$ 24.000, e o extrato mostra saldo credor de R$ 38.800. Pendências: cheques emitidos e não sacados, R$ 12.800; depósitos ainda não creditados pelo banco, R$ 5.000; cobrança de duplicatas creditada pelo banco e não lançada, R$ 7.200; tarifas debitadas e não lançadas, R$ 200. O saldo real de Bancos no Balanço é (ESAF · RFB 2002, reescrita em estilo FGV) |
-A | (A) R$ 31.000. |
-O | (B) R$ 31.200. |
-O | (C) R$ 26.000. |
-O | (D) R$ 46.600. |
-O | (E) R$ 23.800. |
-I | Você marcou C; gabarito A. Saldo real = o que **os dois lados** já sabem. O que a empresa já lançou e o banco não: ajusta o **extrato** (depósito pendente soma, cheque em trânsito deduz). O que o banco já fez e a empresa não: ajusta o **Razão** (cobrança soma, tarifa deduz). Extrato: 38.800 + 5.000 − 12.800 = 31.000; Razão: 24.000 + 7.200 − 200 = 31.000. **(C)** 26.000 deduziu os cheques e esqueceu de somar o depósito pendente. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6505` · ESAF 2002 RFB (callout na nota). [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]] |
-
 T | 18/12 · custo inicial e origem do dinheiro |
 MCQ | Em 2025, uma sociedade empresária adquiriu três ativos, do seguinte modo:
 • Um computador por R$ 20.000. Para o pagamento, foi resgatado um investimento. Os custos com o resgate do investimento foram de R$ 1.000.

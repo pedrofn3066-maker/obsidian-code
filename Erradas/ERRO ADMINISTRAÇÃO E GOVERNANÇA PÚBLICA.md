@@ -26,6 +26,58 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 19/12
+
+> [!calendar]- 📅 19/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 19/12 18:52 · Administração e Governança Pública · Treino de eficiência na NGP pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — custo-benefício e sem desperdício = eficiência
+> > Um programa de qualidade no setor público que busca usar os recursos com boa relação custo-benefício, eliminando desperdícios, tem foco em:
+> >
+> > (A) satisfação do cliente.
+> > (B) inovação.
+> > (C) <mark style="background:#affad1">eficiência.</mark>
+> > (D) efetividade.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">customização.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > ==Eficiência== é fazer bem com o que se tem: <span class="g-cond">usar os recursos da melhor forma</span>, com foco <span class="g-comp">interno, nos meios e nos custos</span>. As palavras do enunciado (custo-benefício, eliminar desperdício) são a assinatura dela. Customização é adaptar o serviço ao usuário, e efetividade é o impacto na realidade.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conceito | Pergunta | Palavra-chave |
+> > > | --- | --- | --- |
+> > > | Eficiência | gastei bem? | custo, desperdício, meios |
+> > > | Eficácia | atingi a meta? | resultado, fins |
+> > > | Efetividade | mudei a realidade? | impacto |
+> >
+> > > [!tip] 💡 Macete
+> > > Custo e desperdício = eficiência; meta = eficácia; impacto = efetividade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração e Governança Pública#Nova Gestão Pública: eficiência, eficácia, efetividade e os três estágios]]
+> > > **Fonte:** P1 - Administração e Governança Pública.md, NGP (tabela dos três conceitos; PDF Modelos, p. 34)
+>
+> > [!question]- 19/12 18:52 · Administração e Governança Pública · Treino de princípios da gestão de riscos (TCU) pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — princípio × etapa do processo
+> > Julgue se estes itens são princípios da gestão de riscos: I. Fomentar com responsabilidade a inovação e a ação empreendedora, tratando os riscos envolvidos. II. Compreender o ambiente externo e interno e definir os critérios do processo. III. Reconhecer e descrever os riscos, identificando as fontes. IV. Aplicar-se a qualquer atividade ou projeto com objetivo claro. São princípios:
+> >
+> > (A) I e III, apenas.
+> > (B) II e IV, apenas.
+> > (C) <mark style="background:#affad1">I e IV, apenas.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">II e III, apenas.</mark>
+> > (E) III e IV, apenas.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A FGV mistura ==princípios== com ==etapas do processo== de gestão de riscos. Princípio é a diretriz geral: <span class="g-cond">fomentar a inovação com responsabilidade</span> (I) e <span class="g-cond">aplicar-se a qualquer atividade</span> (IV). Compreender o ambiente e fixar critérios (II) é a etapa de ==estabelecimento do contexto==; reconhecer e descrever riscos (III) é a etapa de ==identificação==. Você marcou justamente as duas etapas.
+> >
+> > > [!tip] 💡 Macete
+> > > Verbo de processo (compreender, identificar, analisar, tratar) = etapa; diretriz de postura (fomentar, aplicar-se a tudo) = princípio.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração e Governança Pública#Gestão de riscos e controles internos]]
+> > > **Fonte:** P1 - Administração e Governança Pública.md:2468 (Referencial TCU; FGV CAGE-RS 2025, Q73)
+
 ### 17/12
 
 > [!calendar]- 📅 17/12/2026 (5 dúvidas · clique para expandir)

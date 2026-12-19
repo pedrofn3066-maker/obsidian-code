@@ -40,6 +40,11 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
 >   * **Assunto:** tráfego local e exclusivo de veículos matriculados nelas (lote P3 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Administração e Governança Pública|P1 - Administração e Governança Pública]]
+>   * **Assunto:** custo-benefício e sem desperdício = eficiência (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta, com quadro).
+>   * **Assunto:** princípio × etapa do processo (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta).
 
 > [!calendar]- 📅 18/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]

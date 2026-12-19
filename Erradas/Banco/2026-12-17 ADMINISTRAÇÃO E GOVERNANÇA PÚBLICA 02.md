@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P5"
 situacao: ainda errando
-volta_em: 2026-12-18
+volta_em: 2026-12-20
 erros_heading: 1
 ---
 # o DL 200 descentraliza; quem centraliza é a reforma de 1930

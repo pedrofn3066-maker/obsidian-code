@@ -5,10 +5,15 @@ materia: "Administração e Governança Pública"
 bloco: "Adm. e Governança"
 assuntos:
   - "1. REFORMAS ADMINISTRATIVAS"
+  - "Paradigma pós-burocrático e administração gerencial"
+  - "Constituição de 1988 (retrocesso) e governo Collor"
+  - "Nova Gestão Pública: eficiência, eficácia, efetividade e os três estágios"
+  - "Gestão de riscos e controles internos"
+  - "Reforma de 1967: Decreto-Lei 200/67"
 slot:
-total: 1
-acertos: 1
-tempo_min: 1
+total: 10
+acertos: 8
+tempo_min: 13
 erro_tipo:
 banca: FGV
 origem: aula
@@ -18,6 +23,7 @@ obs: "Gerado de Questoes/Aula/2026-12-19.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Nenhum.
+- Nova Gestão Pública: eficiência, eficácia, efetividade e os três estágios — 2/3
+- Gestão de riscos e controles internos — 1/2
 
 Log completo: [[2026-12-19]] (`Questoes/Aula/`).

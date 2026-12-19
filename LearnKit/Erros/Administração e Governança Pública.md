@@ -39,3 +39,25 @@ O | (B) centralização política acompanhada de descentralização administrati
 O | (C) adoção de contratos de gestão com organizações sociais. |
 O | (E) dispensa de lei para o Executivo estruturar seus órgãos. |
 I | Você marcou B; gabarito D. A CF/88 reagiu ao regime de 1967 e fez o contrário dele: descentralizou a política e centralizou a gestão. A indireta perdeu a flexibilidade e passou a seguir regras quase iguais às da direta: esse é o "retrocesso". **(B)** descreve 1967: regime militar no comando político e execução levada à indireta. Fonte: `MATERIAS/P1 - Administração e Governança Pública.md:655`. [[P1 - Administração e Governança Pública#Constituição de 1988 (retrocesso) e governo Collor]] |
+
+T | 19/12 18:52 · princípio × etapa do processo |
+MCQ | Julgue se estes itens são princípios da gestão de riscos:
+I. Fomentar com responsabilidade a inovação e a ação empreendedora, tratando os riscos envolvidos.
+II. Compreender o ambiente externo e interno e definir os critérios do processo.
+III. Reconhecer e descrever os riscos, identificando as fontes.
+IV. Aplicar-se a qualquer atividade ou projeto com objetivo claro. São princípios: |
+A | (C) I e IV, apenas. |
+O | (A) I e III, apenas. |
+O | (B) II e IV, apenas. |
+O | (D) II e III, apenas. |
+O | (E) III e IV, apenas. |
+I | Você marcou D; gabarito C. Causa: chute. A FGV mistura princípios com etapas do processo de gestão de riscos. Princípio é a diretriz geral: fomentar a inovação com responsabilidade (I) e aplicar-se a qualquer atividade (IV). Compreender o ambiente e fixar critérios (II) é a etapa de estabelecimento do contexto; reconhecer e descrever riscos (III) é a etapa de identificação. Você marcou justamente as duas etapas. Fonte: P1 - Administração e Governança Pública.md:2468 (Referencial TCU; FGV CAGE-RS 2025, Q73). [[P1 - Administração e Governança Pública#Gestão de riscos e controles internos]] |
+
+T | 19/12 18:52 · custo-benefício e sem desperdício = eficiência |
+MCQ | Um programa de qualidade no setor público que busca usar os recursos com boa relação custo-benefício, eliminando desperdícios, tem foco em: |
+A | (C) eficiência. |
+O | (A) satisfação do cliente. |
+O | (B) inovação. |
+O | (D) efetividade. |
+O | (E) customização. |
+I | Você marcou E; gabarito C. Eficiência é fazer bem com o que se tem: usar os recursos da melhor forma, com foco interno, nos meios e nos custos. As palavras do enunciado (custo-benefício, eliminar desperdício) são a assinatura dela. Customização é adaptar o serviço ao usuário, e efetividade é o impacto na realidade. Fonte: P1 - Administração e Governança Pública.md, NGP (tabela dos três conceitos; PDF Modelos, p. 34). [[P1 - Administração e Governança Pública#Nova Gestão Pública: eficiência, eficácia, efetividade e os três estágios]] |

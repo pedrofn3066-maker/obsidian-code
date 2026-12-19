@@ -8,6 +8,29 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 19/12
+
+> [!question]- 19/12/2026 · P1 - Administração e Governança Pública · custo-benefício e sem desperdício = eficiência (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> ==Eficiência== = meios e custos (gastar bem, sem desperdício); ==eficácia== = atingir a meta; ==efetividade== = transformar a realidade.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conceito | Pergunta | Palavra-chave |
+> > | --- | --- | --- |
+> > | Eficiência | gastei bem? | custo, desperdício, meios |
+> > | Eficácia | atingi a meta? | resultado, fins |
+> > | Efetividade | mudei a realidade? | impacto |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração e Governança Pública#Nova Gestão Pública: eficiência, eficácia, efetividade e os três estágios]] — P1 - Administração e Governança Pública.md, NGP (tabela dos três conceitos; PDF Modelos, p. 34)
+
+> [!question]- 19/12/2026 · P1 - Administração e Governança Pública · princípio × etapa do processo (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Gestão de riscos (TCU): ==princípios== são diretrizes (fomentar inovação, aplicar-se a qualquer atividade); ==contexto== e ==identificação== são etapas do processo. A FGV troca uma coisa pela outra.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração e Governança Pública#Gestão de riscos e controles internos]] — P1 - Administração e Governança Pública.md:2468 (Referencial TCU; FGV CAGE-RS 2025, Q73)
+
 ### 17/12
 
 > [!question]- 17/12/2026 · P1 - Administração e Governança Pública · Judiciário é núcleo estratégico; energia é produção para o mercado (análise enxuta do lote P5 da /slot S5)
