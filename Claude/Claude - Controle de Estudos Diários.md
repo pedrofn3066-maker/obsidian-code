@@ -17,6 +17,30 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 19/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
+>   * **Assunto:** GMC é facultativo; TAH se aciona sozinho (lote R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** encomendante é responsável solidário, não contribuinte (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** só no registro da DI; não incide na exportação (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** base é o preço normal internacional, FOB; CIF é do II (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** suspensão e isenção = SECEX; restituição = RFB (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** 50% só sobre o excedente da cota (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** tributos normais; isenção só de AFRMM e CIDE (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** peças de manutenção de transporte internacional, sem cobertura cambial, 5 anos (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** registrada a declaração, perde a espontaneidade até o desembaraço (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** tráfego local e exclusivo de veículos matriculados nelas (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+
 > [!calendar]- 📅 18/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** arrendamento mercantil está no rol; ações próprias, não (lote R2 da /revisao).

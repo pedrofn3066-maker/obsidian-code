@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P6"
-situacao: ainda errando
-volta_em: 2026-12-18
+situacao: acertou depois
+volta_em: 2026-12-21
 erros_heading: 5
 ---
 # PSO é cidadão e equidade; cliente e competição são do consumerism

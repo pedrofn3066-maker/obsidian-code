@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-18",
+ "gerado": "2026-12-19",
  "prova": "2027-03-21",
  "inicio": "2026-12-05",
- "dias_para_prova": 93,
+ "dias_para_prova": 92,
  "fase": "núcleo",
  "fases": [
   {
@@ -29,7 +29,7 @@
  "janela": 30,
  "alvo_pontos": 192,
  "total_pontos": 220,
- "provaveis": 166.6,
+ "provaveis": 165.9,
  "discursiva": {
   "nivel": "iniciante",
   "descricao": "1 quesito, 5–7 linhas",
@@ -77,8 +77,8 @@
    "acerto_janela": 0.718,
    "acerto_base": 0.718,
    "topicos": {
-    "em_dia": 5,
-    "revisar": 1,
+    "em_dia": 2,
+    "revisar": 4,
     "sem_teste": 53,
     "nao_visto": 0
    },
@@ -101,9 +101,9 @@
     "P2 - Estatística Aplicada"
    ],
    "nota_principal": "P1 - Raciocínio Lógico",
-   "questoes_janela": 104,
-   "acerto_janela": 0.75,
-   "acerto_base": 0.75,
+   "questoes_janela": 89,
+   "acerto_janela": 0.787,
+   "acerto_base": 0.787,
    "topicos": {
     "em_dia": 8,
     "revisar": 0,
@@ -113,9 +113,9 @@
    "vistos_pct": 72,
    "treinados_pct": 32,
    "erros_pendentes": 10,
-   "provaveis": 4.5,
+   "provaveis": 4.7,
    "alvo": 0.8,
-   "ganho": 0.3
+   "ganho": 0.1
   },
   {
    "nome": "Direito Constitucional",
@@ -153,17 +153,17 @@
     "P1 - Direito Administrativo"
    ],
    "nota_principal": "P1 - Direito Administrativo",
-   "questoes_janela": 86,
-   "acerto_janela": 0.698,
-   "acerto_base": 0.698,
+   "questoes_janela": 85,
+   "acerto_janela": 0.694,
+   "acerto_base": 0.694,
    "topicos": {
     "em_dia": 2,
-    "revisar": 1,
-    "sem_teste": 10,
+    "revisar": 0,
+    "sem_teste": 11,
     "nao_visto": 0
    },
    "vistos_pct": 100,
-   "treinados_pct": 23,
+   "treinados_pct": 15,
    "erros_pendentes": 42,
    "provaveis": 5.6,
    "alvo": 0.8,
@@ -182,16 +182,16 @@
    ],
    "nota_principal": "P1 - Micro e Finanças Públicas",
    "questoes_janela": 154,
-   "acerto_janela": 0.766,
-   "acerto_base": 0.766,
+   "acerto_janela": 0.76,
+   "acerto_base": 0.76,
    "topicos": {
     "em_dia": 9,
-    "revisar": 3,
-    "sem_teste": 34,
+    "revisar": 2,
+    "sem_teste": 35,
     "nao_visto": 18
    },
    "vistos_pct": 72,
-   "treinados_pct": 19,
+   "treinados_pct": 17,
    "erros_pendentes": 41,
    "provaveis": 4.6,
    "alvo": 0.8,
@@ -208,18 +208,18 @@
     "P1 - Administração e Governança Pública"
    ],
    "nota_principal": "P1 - Administração Geral",
-   "questoes_janela": 72,
-   "acerto_janela": 0.806,
-   "acerto_base": 0.806,
+   "questoes_janela": 73,
+   "acerto_janela": 0.808,
+   "acerto_base": 0.808,
    "topicos": {
     "em_dia": 8,
     "revisar": 9,
-    "sem_teste": 250,
-    "nao_visto": 9
+    "sem_teste": 251,
+    "nao_visto": 8
    },
    "vistos_pct": 97,
    "treinados_pct": 6,
-   "erros_pendentes": 11,
+   "erros_pendentes": 9,
    "provaveis": 4.8,
    "alvo": 0.8,
    "ganho": 0.0
@@ -238,17 +238,17 @@
     "P2 - Fluência de Dados SGE-C"
    ],
    "nota_principal": "P2 - Tecnologia da Informação",
-   "questoes_janela": 295,
-   "acerto_janela": 0.824,
-   "acerto_base": 0.824,
+   "questoes_janela": 294,
+   "acerto_janela": 0.823,
+   "acerto_base": 0.823,
    "topicos": {
-    "em_dia": 6,
-    "revisar": 4,
-    "sem_teste": 11,
+    "em_dia": 5,
+    "revisar": 2,
+    "sem_teste": 14,
     "nao_visto": 2
    },
    "vistos_pct": 91,
-   "treinados_pct": 43,
+   "treinados_pct": 30,
    "erros_pendentes": 40,
    "provaveis": 8.2,
    "alvo": 0.8,
@@ -265,21 +265,21 @@
     "P2 - Contabilidade Avançada e de Custos"
    ],
    "nota_principal": "P1 - Contabilidade Geral",
-   "questoes_janela": 495,
-   "acerto_janela": 0.776,
-   "acerto_base": 0.776,
+   "questoes_janela": 471,
+   "acerto_janela": 0.792,
+   "acerto_base": 0.792,
    "topicos": {
-    "em_dia": 12,
-    "revisar": 5,
-    "sem_teste": 27,
+    "em_dia": 15,
+    "revisar": 4,
+    "sem_teste": 25,
     "nao_visto": 8
    },
    "vistos_pct": 85,
-   "treinados_pct": 33,
-   "erros_pendentes": 73,
-   "provaveis": 18.6,
+   "treinados_pct": 37,
+   "erros_pendentes": 82,
+   "provaveis": 19.0,
    "alvo": 0.9,
-   "ganho": 3.0
+   "ganho": 2.6
   },
   {
    "nome": "Auditoria",
@@ -291,9 +291,9 @@
     "P1 - Auditoria"
    ],
    "nota_principal": "P1 - Auditoria",
-   "questoes_janela": 172,
-   "acerto_janela": 0.866,
-   "acerto_base": 0.866,
+   "questoes_janela": 132,
+   "acerto_janela": 0.864,
+   "acerto_base": 0.864,
    "topicos": {
     "em_dia": 0,
     "revisar": 2,
@@ -318,18 +318,18 @@
     "P2 - Reforma Tributária"
    ],
    "nota_principal": "P2 - Direito Tributário",
-   "questoes_janela": 558,
-   "acerto_janela": 0.862,
-   "acerto_base": 0.862,
+   "questoes_janela": 588,
+   "acerto_janela": 0.861,
+   "acerto_base": 0.861,
    "topicos": {
-    "em_dia": 6,
-    "revisar": 2,
-    "sem_teste": 17,
+    "em_dia": 5,
+    "revisar": 1,
+    "sem_teste": 19,
     "nao_visto": 0
    },
    "vistos_pct": 100,
-   "treinados_pct": 32,
-   "erros_pendentes": 74,
+   "treinados_pct": 24,
+   "erros_pendentes": 76,
    "provaveis": 20.7,
    "alvo": 0.9,
    "ganho": 0.9
@@ -344,21 +344,21 @@
     "P2 - Direito Previdenciário"
    ],
    "nota_principal": "P2 - Direito Previdenciário",
-   "questoes_janela": 71,
-   "acerto_janela": 0.718,
-   "acerto_base": 0.718,
+   "questoes_janela": 86,
+   "acerto_janela": 0.744,
+   "acerto_base": 0.744,
    "topicos": {
-    "em_dia": 4,
+    "em_dia": 6,
     "revisar": 5,
     "sem_teste": 59,
     "nao_visto": 0
    },
    "vistos_pct": 100,
-   "treinados_pct": 13,
-   "erros_pendentes": 6,
-   "provaveis": 14.4,
+   "treinados_pct": 16,
+   "erros_pendentes": 5,
+   "provaveis": 14.9,
    "alvo": 0.9,
-   "ganho": 3.6
+   "ganho": 3.1
   },
   {
    "nome": "Legislação Tributária",
@@ -370,12 +370,12 @@
     "P2 - Legislação Tributária Federal"
    ],
    "nota_principal": "P2 - Legislação Tributária Federal",
-   "questoes_janela": 242,
-   "acerto_janela": 0.698,
-   "acerto_base": 0.698,
+   "questoes_janela": 243,
+   "acerto_janela": 0.7,
+   "acerto_base": 0.7,
    "topicos": {
-    "em_dia": 29,
-    "revisar": 13,
+    "em_dia": 26,
+    "revisar": 16,
     "sem_teste": 156,
     "nao_visto": 0
    },
@@ -396,21 +396,21 @@
     "P2 - Comércio Internacional"
    ],
    "nota_principal": "P2 - Comércio Internacional",
-   "questoes_janela": 54,
-   "acerto_janela": 0.667,
-   "acerto_base": 0.667,
+   "questoes_janela": 88,
+   "acerto_janela": 0.591,
+   "acerto_base": 0.591,
    "topicos": {
-    "em_dia": 9,
-    "revisar": 4,
-    "sem_teste": 95,
+    "em_dia": 11,
+    "revisar": 10,
+    "sem_teste": 90,
     "nao_visto": 0
    },
    "vistos_pct": 100,
-   "treinados_pct": 12,
-   "erros_pendentes": 11,
-   "provaveis": 16.0,
+   "treinados_pct": 19,
+   "erros_pendentes": 27,
+   "provaveis": 14.2,
    "alvo": 0.9,
-   "ganho": 5.6
+   "ganho": 7.4
   },
   {
    "nome": "Legislação Aduaneira",
@@ -422,12 +422,12 @@
     "P2 - Legislação Aduaneira"
    ],
    "nota_principal": "P2 - Legislação Aduaneira",
-   "questoes_janela": 168,
-   "acerto_janela": 0.667,
-   "acerto_base": 0.667,
+   "questoes_janela": 169,
+   "acerto_janela": 0.669,
+   "acerto_base": 0.669,
    "topicos": {
-    "em_dia": 15,
-    "revisar": 12,
+    "em_dia": 16,
+    "revisar": 11,
     "sem_teste": 110,
     "nao_visto": 0
    },

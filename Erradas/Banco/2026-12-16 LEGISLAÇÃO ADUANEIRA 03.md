@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "4"
-situacao: ainda errando
-volta_em: 2026-12-17
+situacao: acertou depois
+volta_em: 2026-12-21
 erros_heading: 4
 ---
 # a linha cortou o Município, ele entra inteiro

@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "CD1"
-situacao: ainda errando
-volta_em: 2026-12-19
+situacao: acertou depois
+volta_em: 2026-12-21
 erros_heading: 2
 ---
 # alíquota do ICMS-combustíveis é por convênio CONFAZ

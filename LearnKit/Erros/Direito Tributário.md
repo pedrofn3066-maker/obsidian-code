@@ -1,6 +1,6 @@
 # Erros · Direito Tributário
 
-Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-610781836
 T | 20/09 15:52 · Responsabilidade tributária |
@@ -206,15 +206,6 @@ O | (C) Se indeferida por pendências impeditivas, o contribuinte tem 60 dias co
 O | (E) A opção é retratável durante todo o ano-calendário de início. |
 I | Você marcou C; gabarito D. Empresa nova não espera janeiro: pede a opção **junto com a inscrição no CNPJ** (Portal Redesim) e os efeitos valem **desde a data dessa inscrição**. Se houver pendência impeditiva, o prazo para regularizar é de **30 dias** (e não 60), contados da inscrição no CNPJ. A alternativa C estava certa no raciocínio e errada no número. Fonte: `MATERIAS/P2 - Direito Tributário.md:3307, 3357`; PDF `Resolucao_CGSN_1col.docx_588c13.md` (art. 6º, §5º). O resumo da nota não traz o §3º (o §2º, de regularizar e cancelar, não vale para início de atividade); está só no texto literal.. [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] |
 
-T | 06/11 17:52 · paga tributo e juros; só as multas caem |
-MCQ | Configurada a denúncia espontânea, o contribuinte paga: |
-A | (B) o tributo e os juros de mora, sem multa punitiva nem moratória. |
-O | (A) o tributo, os juros de mora e a multa moratória, afastada só a multa punitiva. |
-O | (C) só o tributo, sem juros nem multas. |
-O | (D) o tributo e a multa moratória, afastados os juros. |
-O | (E) o tributo, os juros e metade das multas. |
-I | Você marcou C; gabarito B. Causa: ilusão de saber. A denúncia espontânea perdoa a punição, não o tempo do dinheiro: o contribuinte paga o tributo + juros de mora (o art. 138 exige os dois) e ficam afastadas as multas, punitiva e moratória (STJ). Juros não são sanção: remuneram o atraso, por isso continuam. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1381, 1421, 6751` (CTN, art. 138; STJ). [[P2 - Direito Tributário#Responsabilidade Tributária]] |
-
 ^learnkit-400131037
 T | 09/11 18:10 · execução por carta: embargos oferecidos no deprecado, julgados no deprecante |
 MCQ | João, casado, é executado por carta precatória em comarca diversa da do juízo da execução. Quer indicar à penhora imóvel próprio e depois embargar. Pela LEF: |
@@ -225,16 +216,6 @@ O | (D) a indicação dispensa a anuência do cônjuge se o casamento for em sep
 O | (E) a indicação exige o consentimento expresso do cônjuge, e os embargos são oferecidos no juízo deprecante. |
 I | Você marcou E; gabarito B. Os embargos se entregam onde a carta está (juízo deprecado, que fez a penhora) e se julgam onde a execução nasceu (juízo deprecante). Exceção: vício de ato do próprio deprecado é julgado só por ele. A metade do cônjuge você acertou: imóvel indicado à penhora exige consentimento expresso do cônjuge. Fonte: `.vault-meta/pdf-md/L6830.md:234-236` (Lei 6.830/1980, arts. 9º, § 1º, e 20). [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] |
 
-^learnkit-505420750
-T | 10/11 10:07 · exclui também a multa moratória (certeza e errou, reincidente de 06/11) |
-MCQ | Antes de qualquer procedimento administrativo ou medida de fiscalização, um contribuinte confessa ao Fisco uma infração e paga o tributo devido com os juros de mora. Segundo o CTN e o STJ, é correto afirmar: |
-A | (A) a responsabilidade pela infração fica excluída, sem incidência de multa punitiva nem de multa moratória. |
-O | (B) fica excluída a multa punitiva, mas a multa moratória continua devida. |
-O | (C) a denúncia só produz efeito se o contribuinte depositar o valor arbitrado pela autoridade, mesmo quando o tributo já é conhecido. |
-O | (D) a denúncia seria igualmente espontânea se feita depois de iniciada a fiscalização relacionada à infração. |
-O | (E) o benefício alcança também o tributo sujeito a lançamento por homologação regularmente declarado e pago com atraso. |
-I | Você marcou B; gabarito A. Causa: ilusão de saber. A denúncia espontânea exclui a responsabilidade pela infração: o contribuinte paga tributo + juros de mora e nenhuma multa, nem a punitiva nem a moratória (entendimento do STJ registrado na nota). O que sobra é só o custo do tempo (juros), não a sanção. A "multa moratória ainda devida" é o distrator clássico: parece razoável porque houve atraso, mas multa é penalidade e a denúncia afasta a penalidade. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1381`, `:1421` e `:6751` (CTN, art. 138; STJ). [[P2 - Direito Tributário#Responsabilidade Tributária]] |
-
 T | 11/11 17:32 · art. 134: a lei diz solidária, a doutrina lê subsidiária |
 MCQ | Uma fundação deixou de recolher o IPTU de três imóveis que administra. A cobrança contra a fundação frustrou-se. O Fisco volta-se agora contra Mário, que administrava esses imóveis e interveio nos atos que geraram a omissão. Mário alega que sua obrigação é pessoal e que só responde se a fundação for declarada insolvente. |
 A | (B) Mário responde solidariamente, nos atos em que interveio ou pelas omissões de que foi responsável, por ser impossível exigir o cumprimento da obrigação principal da fundação. |
@@ -243,16 +224,6 @@ O | (C) Mário responde solidariamente mesmo que a fundação possa pagar, pois 
 O | (D) Mário não responde, porque a responsabilidade por dívida de terceiro depende de convenção entre as partes. |
 O | (E) Mário responde subsidiariamente, mas apenas após sentença que declare a insolvência da fundação. |
 I | Você marcou E; gabarito B. O art. 134 chama o terceiro para responder **junto** com o contribuinte quando não se consegue exigir dele a obrigação principal, e o administrador de bens de terceiros está no rol (inciso III). A lei escreve solidariamente; a doutrina lê como subsidiária porque ele só entra na falta do contribuinte — mas não existe exigência de sentença de insolvência, e a responsabilidade não é pessoal (pessoal é o art. 131, que trata do sucessor, do meeiro e do espólio). Fonte: `MATERIAS/P2 - Direito Tributário.md:1360-1368` (art. 134), 1409 (aviso sobre multa punitiva).. [[P2 - Direito Tributário#Responsabilidade Tributária]] |
-
-^learnkit-123726395
-T | 14/12 16:09 · aquisição de ações próprias por companhia aberta não é operação financeira do art. 5º; arrendamento mercantil é |
-MCQ | Para o informe periódico das instituições financeiras à administração tributária da União, previsto na LC 105/2001, não se considera operação financeira |
-A | (B) a aquisição, por companhia aberta, de suas próprias ações. |
-O | (A) o arrendamento mercantil. |
-O | (C) a aquisição e a venda de títulos de renda fixa ou variável. |
-O | (D) a transferência de moeda e outros valores para o exterior. |
-O | (E) o desconto de duplicatas, notas promissórias e outros títulos de crédito. |
-I | Você marcou A; gabarito B. Causa: chute. O art. 5º, § 1º, lista as operações financeiras do informe: depósitos, pagamentos, resgates, mútuo, desconto de títulos, renda fixa ou variável, fundos, câmbio, remessas ao exterior, ouro, cartão de crédito, arrendamento mercantil e outras semelhantes autorizadas. A **aquisição de ações próprias** por companhia aberta é operação societária, fora do rol. **(A)** está expressamente nele. Fonte: `MATERIAS/P2 - Direito Tributário.md:4174` · LC 105/2001, art. 5º, § 1º · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q44]]. [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] |
 
 ^learnkit-272419554
 T | 16/12 16:29 · a incorporadora responde também pela multa punitiva anterior |
@@ -263,16 +234,6 @@ O | (C) cassação; Ômega não responde pela multa. |
 O | (D) caducidade; Ômega não responde pela multa. |
 O | (E) revogação; Ômega responde pela multa. |
 I | Você marcou C; gabarito B. A sucessora responde pelas multas moratórias e punitivas do período anterior à sucessão (Súmula 554 do STJ). Delta já tinha a multa quando foi incorporada, então Ômega a recebe junto com as demais dívidas. **(C)** acertou a cassação (a empresa descumpriu as condições), mas livrou Ômega da multa. Fonte: `MATERIAS/P2 - Direito Tributário.md:9308`. [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] |
-
-^learnkit-106794809
-T | 16/12 16:29 · cai a multa, ficam os juros |
-MCQ | Uma empresa declarou R$ 80 mil de um tributo sujeito a lançamento por homologação e pagou esse valor. Depois, antes de qualquer procedimento do Fisco, retificou a declaração para R$ 100 mil e, no mesmo ato, quitou a diferença com juros. De acordo com a jurisprudência do STJ, a denúncia espontânea quanto à diferença |
-A | (E) configura-se e afasta as multas punitiva e moratória. |
-O | (A) não se configura, pois o tributo é sujeito a lançamento por homologação. |
-O | (B) configura-se e afasta a multa punitiva, mas não a moratória. |
-O | (C) configura-se e afasta as multas e os juros de mora. |
-O | (D) depende de homologação prévia da retificação pelo Fisco. |
-I | Você marcou C; gabarito E. A denúncia espontânea afasta as multas, punitiva e moratória, mas o contribuinte paga o tributo e os juros de mora (CTN, art. 138). **(C)** incluiu os juros no perdão. O próprio enunciado mostrava a diferença quitada com juros. Fonte: `MATERIAS/P2 - Direito Tributário.md:2393`. [[P2 - Direito Tributário#Responsabilidade Tributária]] |
 
 ^learnkit-428925964
 T | 17/12 10:01 · atividade rural não tem a trava de 30% |
@@ -303,16 +264,6 @@ O | (C) R$ 600 mil pela Sigma e R$ 400 mil pela Tau. |
 O | (D) nada pela Sigma e nada pela Tau. |
 O | (E) nada pela Sigma e R$ 400 mil pela Tau. |
 I | Você marcou C; gabarito A. Causa: não sabia. Prejuízo fiscal não se transfere. A cindida mantém só a parte proporcional ao patrimônio líquido que ficou com ela: 60% de R$ 1 milhão. Os outros R$ 400 mil se perdem; a Tau, sucessora, não os recebe. **(C)** acerta a Sigma e entrega a sobra à sucessora, o que é vedado em incorporação, fusão e cisão. Fonte: `MATERIAS/P2 - Direito Tributário.md:8282` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md. [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] |
-
-^learnkit-451956986
-T | 17/12 10:01 · arrendamento mercantil está no rol do informe dos bancos |
-MCQ | Os bancos informam à administração tributária da União as operações financeiras dos usuários. Está no rol legal dessas operações |
-A | (A) a operação de arrendamento mercantil. |
-O | (B) a aquisição de ações próprias por companhia aberta. |
-O | (C) a integralização de capital com imóvel. |
-O | (D) a doação de imóvel entre particulares. |
-O | (E) a operação financeira feita por autarquia estadual. |
-I | Você marcou D; gabarito A. Causa: não sabia. O informe cobre operações feitas com ou por meio do banco: depósitos, pagamentos, mútuo, fundos, câmbio, ouro, cartão de crédito e arrendamento mercantil. **(D)** a doação de imóvel entre particulares é negócio civil, passa pelo cartório e não está no rol. O descarte de B (fora do rol) e de E (poder público fora do informe) foi correto. Fonte: `MATERIAS/P2 - Direito Tributário.md:4209`. [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] |
 
 T | 17/12 19:41 · a CSLL não é repartida com ninguém; vai à seguridade |
 MCQ | (FGV, SEFAZ-AM 2022, adaptada) Assinale a opção que apresenta uma diferença entre o IRPJ e a CSLL. |
@@ -376,21 +327,3 @@ O | (B) inconstitucional, pois a segurança pública se custeia por impostos. |
 O | (C) inconstitucional, pois a matéria é privativa da União. |
 O | (D) constitucional, podendo cobrir também o policiamento ostensivo. |
 I | Você marcou C; gabarito E. Causa: não sabia. Alvará e atestado são atos de poder de polícia voltados a um estabelecimento ou pessoa: há aproveitamento individual, e o Estado que exerce a fiscalização pode cobrar a taxa. Difere da Q6: ali era o policiamento do evento, que é de todos. **(C)** confunde legislar sobre armas (União) com fiscalizar e cobrar pela fiscalização. A D erra porque policiamento ostensivo não entra em taxa. Fonte: `MATERIAS/P2 - Direito Tributário.md:856` e `MATERIAS/P2 - Direito Tributário.md:511` · caderno 984771920, Q6. [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]] |
-
-T | 18/12 10:54 · arrendamento mercantil está no rol; ações próprias, não |
-MCQ | Segundo a Lei Complementar nº 105/2001, que dispõe sobre o sigilo das operações de instituições financeiras, assinale a opção que não é considerada operação financeira. (FGV 2022 · SEFAZ-AM · AFTE · Q44, alternativas em outra ordem) |
-A | (B) A aquisição, por sociedade aberta, de suas próprias ações. |
-O | (A) As transferências de moeda e outros valores para o exterior. |
-O | (C) Os descontos de duplicatas, notas promissórias e outros títulos de crédito. |
-O | (D) As operações de arrendamento mercantil. |
-O | (E) As aquisições e vendas de títulos de renda fixa ou variável. |
-I | Você marcou D; gabarito B. O rol de operações financeiras do informe à RFB é amplo e inclui o arrendamento mercantil (leasing) de forma expressa, mesmo ele lembrando um aluguel ou serviço: a lei o trata como operação financeira. O que fica fora é a aquisição de ações próprias pela companhia aberta, que é operação societária, não operação com instituição financeira. Reincidência: ontem você errou o mesmo rol. Fonte: MATERIAS/P2 - Direito Tributário.md:4311 e 4344 (LC 105/2001, art. 5º, § 1º, XIV). [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] |
-
-T | 18/12 12:13 · alíquota do ICMS-combustíveis é por convênio CONFAZ |
-MCQ | No ICMS monofásico sobre combustíveis, as alíquotas são definidas por |
-A | (D) convênio do CONFAZ, nunca por decreto estadual. |
-O | (A) decreto do Governador de cada Estado. |
-O | (B) lei ordinária estadual, sempre. |
-O | (C) resolução do Senado. |
-O | (E) lei complementar federal, com valor fixo. |
-I | Você marcou C; gabarito D. Causa: não sabia. No ICMS monofásico dos combustíveis, as alíquotas são definidas pelos Estados e DF reunidos no CONFAZ, por convênio, e não por decreto de um Estado nem pelo Senado. A resolução do Senado é o instrumento de outras alíquotas do ICMS (interestaduais e o teto ou piso das internas), por isso atrai na hora da dúvida. Fonte: MATERIAS/P2 - Direito Tributário.md:1155 (CF, art. 155, § 4º, IV). [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]] |

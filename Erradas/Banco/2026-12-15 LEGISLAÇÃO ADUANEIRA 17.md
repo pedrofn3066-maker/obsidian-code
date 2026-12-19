@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "3"
 situacao: ainda errando
 volta_em: 2026-12-16
-erros_heading: 2
+erros_heading: 3
 ---
 # o piso da base inclui margem de 15% sobre custo mais tributos
 

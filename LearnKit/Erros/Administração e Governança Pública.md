@@ -1,15 +1,6 @@
 # Erros · Administração e Governança Pública
 
-Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
-
-T | 06/11 19:01 · PSO vê o usuário como cidadão (equidade) |
-MCQ | Na Public Service Orientation (PSO), o usuário do serviço público é visto como: |
-A | (C) cidadão, com foco na equidade e na participação. |
-O | (A) contribuinte (taxpayer), com foco na eficiência. |
-O | (B) cliente, com foco na qualidade percebida. |
-O | (D) acionista, com foco no lucro. |
-O | (E) consumidor, com foco na competição entre órgãos. |
-I | Você marcou B; gabarito C. São três fases do gerencialismo, e cada uma vê o usuário de um jeito: gerencialismo puro → contribuinte (eficiência); consumerismo → cliente (efetividade, qualidade); PSO → cidadão (equidade, accountability, transparência, participação). Fonte: cofre `MATERIAS/P1 - Administração e Governança Pública.md:118` (baseado só na nota: sem PDF-fonte localizado). [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]] |
+Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-163381893
 T | 04/12 21:14 · competitividade é princípio do gerencialismo; desconcentração não |
@@ -48,16 +39,3 @@ O | (B) centralização política acompanhada de descentralização administrati
 O | (C) adoção de contratos de gestão com organizações sociais. |
 O | (E) dispensa de lei para o Executivo estruturar seus órgãos. |
 I | Você marcou B; gabarito D. A CF/88 reagiu ao regime de 1967 e fez o contrário dele: descentralizou a política e centralizou a gestão. A indireta perdeu a flexibilidade e passou a seguir regras quase iguais às da direta: esse é o "retrocesso". **(B)** descreve 1967: regime militar no comando político e execução levada à indireta. Fonte: `MATERIAS/P1 - Administração e Governança Pública.md:655`. [[P1 - Administração e Governança Pública#Constituição de 1988 (retrocesso) e governo Collor]] |
-
-T | 17/12 16:22 · PSO é cidadão e equidade; cliente e competição são do consumerism |
-MCQ | (FGV, SEFAZ-BA 2022, adaptada) Analise as afirmativas.
-I. O gerencialismo puro foi criticado pela abordagem economicista, que ignorava especificidades do setor público.
-II. O modelo burocrático priorizava a segregação de funções e a profissionalização.
-III. O Public Service Orientation prioriza a competitividade estatal e a satisfação do usuário-cliente.
-Está correto o que se afirma em: |
-A | (B) I e II, apenas. |
-O | (A) I, apenas. |
-O | (C) I e III, apenas. |
-O | (D) II e III, apenas. |
-O | (E) I, II e III. |
-I | Você marcou C; gabarito B. Causa: chute. A III descreve o estágio anterior: competição e cliente são do consumerism. O PSO trata a pessoa como cidadão, com direitos e deveres, e busca equidade e participação. A II está certa: dividir funções e contratar especialistas são princípios da burocracia. **(C)** aceita a III e recusa a II. Fonte: `MATERIAS/P1 - Administração e Governança Pública.md:224` e `MATERIAS/P1 - Administração e Governança Pública.md:132` · caderno 919918761, Q23. [[P1 - Administração e Governança Pública#1. REFORMAS ADMINISTRATIVAS]] |

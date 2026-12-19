@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P2"
 situacao: acertou depois
 volta_em: 2026-12-11
-erros_heading: 1
+erros_heading: 2
 ---
 # quem ingressa com mercadoria sujeita a tributo; entrada irregular não define o contribuinte
 

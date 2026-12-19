@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "R5"
-situacao: ainda errando
-volta_em: 2026-12-18
+situacao: acertou depois
+volta_em: 2026-12-23
 erros_heading: 12
 ---
 # cai a multa, ficam os juros

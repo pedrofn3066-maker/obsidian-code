@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "avançado"
 lote: "R4"
-situacao: ainda errando
-volta_em: 2026-12-15
+situacao: acertou depois
+volta_em: 2026-12-21
 erros_heading: 2
 ---
 # formulador da CIDE é só PJ; BP na NBC TSP 11 pronto em até 6 meses

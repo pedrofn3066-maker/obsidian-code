@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "6"
-situacao: ainda errando
-volta_em: 2026-12-18
+situacao: acertou depois
+volta_em: 2026-12-21
 erros_heading: 6
 ---
 # o prazo começa no desembaraço, não no registro

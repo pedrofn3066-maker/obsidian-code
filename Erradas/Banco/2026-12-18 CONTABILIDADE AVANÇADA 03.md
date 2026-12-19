@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-19
+situacao: acertou depois
+volta_em: 2026-12-21
 erros_heading: 9
 ---
 # transação entre sócios vai direto ao PL

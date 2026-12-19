@@ -1,6 +1,6 @@
 # Erros · Contabilidade Avançada
 
-Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 T | 12/11 08:34 · perdeu a influência significativa: o MEP acaba na data e o ORA vai para o resultado |
 MCQ | A investidora perde a influência significativa sobre a coligada e a participação remanescente passa a ser um ativo financeiro, mensurado pelo CPC 48. Nessa data, a investidora deve: |
@@ -407,15 +407,6 @@ O | (B) R$ 448 mil e R$ 60 mil. |
 O | (C) R$ 460 mil e R$ 40 mil. |
 O | (D) R$ 428 mil e R$ 40 mil. |
 I | Você marcou B; gabarito E. Causa: chute. Resultado de equivalência é só a parte do lucro: 40% × 100 = 40. O ajuste de conversão (40% × 50 = 20) aumenta o investimento, mas vai direto ao PL. Saldo: 400 + 40 + 20 − 12 = 448. **(B)** acertou o saldo e somou os 20 do ajuste ao resultado. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6611`. [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] |
-
-T | 18/12 18:29 · transação entre sócios vai direto ao PL |
-MCQ | A Cia X tinha 90% da Cia Y. Em 2025, a Cia Y aumentou o capital com recursos só de terceiros. A participação da Cia X caiu para 75%, e o valor do seu investimento diminuiu R$ 30 mil. A contrapartida dessa redução deve ser registrada |
-A | (A) diretamente no patrimônio líquido, sem passar pelo resultado. |
-O | (B) em outras despesas, no resultado do exercício. |
-O | (C) no resultado de equivalência patrimonial. |
-O | (D) em outros resultados abrangentes, com reclassificação posterior para o resultado. |
-O | (E) no ágio por expectativa de rentabilidade futura. |
-I | Você marcou C; gabarito A. Causa: não sabia. Com 75%, a Cia X continua no controle. Mudança de percentual sem perda de controle é transação entre sócios, e o efeito vai direto ao patrimônio líquido. **(C)** é a parte no lucro ou no prejuízo da investida, e aqui a Cia Y não teve prejuízo: só entraram sócios novos. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6882`. [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] |
 
 T | 18/12 18:29 · para voltar ao Razão sem ajustes, os sinais se invertem |
 MCQ | O extrato bancário de 31 de dezembro mostra saldo de R$ 46.000 a favor da empresa. A conciliação apontou: cheques emitidos e não apresentados, R$ 11.000; depósito ainda não creditado pelo banco, R$ 4.000; duplicata cobrada pelo banco sem aviso à empresa, R$ 5.300; tarifa debitada pelo banco sem aviso à empresa, R$ 300. Antes de qualquer ajuste, o saldo da conta Bancos no Razão era de |

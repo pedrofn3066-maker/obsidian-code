@@ -19,7 +19,7 @@ causa: "ilusão de saber"
 nivel: "intermediário"
 lote: "R1"
 situacao: acertou depois
-volta_em: 2026-12-20
+volta_em: 2026-12-23
 erros_heading: 4
 ---
 # nova industrialização reabre o IPI na segunda locação

@@ -1,6 +1,6 @@
 # Erros · Legislação Tributária Federal
 
-Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-481244953
 T | 07/12 11:28 · oficina = até 5 operários e até 5 kW; 60% é do inciso V |
@@ -150,20 +150,6 @@ O | (B) 1 – N; 2 – S; 3 – N. |
 O | (C) 1 – S; 2 – N; 3 – S. |
 O | (D) 1 – N; 2 – S; 3 – S. |
 I | Você marcou D; gabarito E. Causa: chute. As 10 entidades da lista da MP 2.158-35 não pagam PIS sobre a receita: pagam sobre a folha (1%). Estão na lista os sindicatos, federações e confederações, os serviços sociais autônomos (Sistema S) e os condomínios de proprietários de imóveis residenciais ou comerciais. **(D)** acertou o Sesc, mas tratou sindicato e condomínio como contribuintes do PIS-faturamento. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:8027` · MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, art. 8º. [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
-
-^learnkit-952905360
-T | 14/12 05:19 · formulador da CIDE é só PJ; BP na NBC TSP 11 pronto em até 6 meses |
-MCQ | Analise as afirmativas a seguir sobre a CIDE-Combustíveis (Lei nº 10.336/2001) e a apresentação do Balanço Patrimonial no setor público (NBC TSP 11):
-I. O álcool etílico combustível consta entre os fatos geradores da CIDE-Combustíveis na importação e na comercialização no mercado interno, mas a contribuição não incide sobre as receitas de exportação dos produtos relacionados em lei.
-II. Na CIDE-Combustíveis, o formulador pode ser tanto pessoa física quanto pessoa jurídica autorizada pela ANP.
-III. Pela NBC TSP 11, a entidade do setor público deve estar pronta para divulgar suas demonstrações contábeis em até 6 meses da data-base, não podendo a complexidade das operações justificar atraso além desse prazo (salvo dilatação por legislação específica).
-Está correto apenas o que se afirma em: |
-A | (B) I e III. |
-O | (A) I. |
-O | (C) II e III. |
-O | (D) I e II. |
-O | (E) III. |
-I | Você marcou D; gabarito B. Causa: não sabia. Na CIDE-Combustíveis (Lei 10.336/2001, art. 2º, parágrafo único), o formulador é sempre pessoa jurídica autorizada pela ANP (diferente do importador, que pode ser PF ou PJ — daí o erro da afirmativa II). Já na NBC TSP 11 (tempestividade do BP), a entidade deve estar pronta para divulgar as DCs em até 6 meses da data-base, e a complexidade não justifica atraso — só legislação específica dilata (afirmativa III correta). Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:7151-7157 · MATERIAS/P2 - CASP.md:3183. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] |
 
 ^learnkit-816366594
 T | 14/12 06:20 · compra interna sem imunidade (contribuinte de fato); importação com imunidade |

@@ -18,8 +18,8 @@ conf: "!"
 causa: "ilusão de saber"
 nivel: "iniciante"
 lote: "F3"
-situacao: ainda errando
-volta_em: 2026-12-19
+situacao: acertou depois
+volta_em: 2026-12-23
 erros_heading: 5
 ---
 # reserva de lucros não altera o total do PL (certeza e errou, reincidente do F2)

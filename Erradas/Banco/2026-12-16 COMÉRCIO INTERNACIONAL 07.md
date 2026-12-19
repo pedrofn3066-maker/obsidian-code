@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "intermediário"
 lote: "P3"
 situacao: ainda errando
-volta_em: 2026-12-17
+volta_em: 2026-12-20
 erros_heading: 1
 ---
 # DDP não pode na importação brasileira

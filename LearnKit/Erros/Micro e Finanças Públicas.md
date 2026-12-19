@@ -1,6 +1,6 @@
 # Erros · Micro e Finanças Públicas
 
-Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 T | 04/11 22:57 · categoria econômica avalia poupança, investimento e rigidez; participação na renda é o grau agregado |
 MCQ | A análise dos gastos por **categoria econômica** permite avaliar |
@@ -30,16 +30,6 @@ O | (C) Por Coase, o resultado eficiente depende de quem recebe o direito de pro
 O | (D) O imposto de Pigou dá certeza sobre o nível final de emissão. |
 O | (E) Qualquer medida da prefeitura contra a fumaça é exercício da função distributiva. |
 I | Você marcou C; gabarito B. Em Coase, quem recebe o direito não muda o resultado eficiente (só muda quem paga a quem): no exemplo das fazendas, seja o direito de A ou de B, a cerca sai quando vale a pena. **(C)** inverte isso. A certa é **(B)**: tributo em geral distorce, mas o de Pigou aumenta a eficiência, porque faz o poluidor pagar o custo social que o preço ignorava. (A) esquece que milhares de vítimas encarecem a barganha; (D) é a certeza do limite; (E) é função alocativa. Fonte: `MATERIAS/P2 - Finanças Públicas.md:102` e `:109` · PDF (Estratégia, Economia e Finanças Públicas RFB, cap. 10, p. 39–43). [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] |
-
-^learnkit-318501925
-T | 25/11 16:51 · matching grants corrigem spillovers |
-MCQ | Sobre federalismo fiscal e transferências intergovernamentais, é correto afirmar: |
-A | (B) as transferências condicionadas de contrapartida (matching grants) corrigem externalidades interjurisdicionais, como um saneamento que beneficia municípios vizinhos. |
-O | (A) as transferências livres, como o FPE e o FPM, servem principalmente para corrigir transbordamentos entre jurisdições. |
-O | (C) a guerra fiscal amplia a base arrecadatória dos entes subnacionais. |
-O | (D) no modelo de Tiebout, o cidadão revela suas preferências votando nas eleições locais. |
-O | (E) o teorema da descentralização de Oates vale mesmo com economias de escala e transbordamentos. |
-I | Você marcou —; gabarito B. Causa: chute. Em branco. Cada transferência tem um alvo: as livres (FPE, FPM) corrigem desequilíbrios verticais e horizontais e preservam a autonomia; as condicionadas de contrapartida corrigem externalidades interjurisdicionais (o saneamento que beneficia o vizinho). A A trocou os alvos; a C inverteu a guerra fiscal (erode a base); a D trocou 'votar com os pés' por voto; a E tirou a condição do teorema de Oates (sem escala e sem transbordamentos). Fonte: P2 - Finanças Públicas.md:139–144 (Oates, Tiebout, guerra fiscal e transferências). [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] |
 
 T | 25/11 16:51 · economia de escala é custo médio caindo |
 MCQ | Sobre economias de escala e de escopo, é correto afirmar: |
@@ -84,16 +74,6 @@ O | (D) a agregada, que mede a eficácia de cada gasto. |
 O | (E) por função, que separa despesas correntes e de capital. |
 I | Você marcou A; gabarito B. Causa: chute. Quem mostra **poupança, investimento e rigidez** é a classificação por categoria econômica, porque separa despesas **correntes** (custeio) das **de capital** (investimento, amortização). A **agregada** (A) dá a visão macro por esfera e a participação na renda, sem avaliar a eficácia do gasto; não mede capacidade de poupar. Fonte: `MATERIAS/P2 - Finanças Públicas.md:228`. [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] |
 
-^learnkit-120767935
-T | 17/12 11:22 · benefício que vaza para o vizinho pede transferência condicionada |
-MCQ | A União avalia repassar recursos a Municípios por transferências livres, sem condições de uso. Assinale o objetivo para o qual esse instrumento não é o adequado. |
-A | (E) Ampliar um serviço municipal cujos benefícios alcançam moradores de cidades vizinhas. |
-O | (A) Reduzir o desequilíbrio entre a arrecadação e os encargos dos Municípios. |
-O | (B) Aproximar a capacidade fiscal de Municípios ricos e pobres. |
-O | (C) Preservar a autonomia do Município na escolha do gasto. |
-O | (D) Reforçar a receita de Municípios com baixa arrecadação própria. |
-I | Você marcou C; gabarito E. Causa: não sabia. Quando o serviço beneficia também os vizinhos, o Município gasta menos do que seria bom para todos, porque só olha o próprio morador. Para corrigir isso, o repasse precisa ser condicionado àquele gasto. O dinheiro livre pode ir para outra coisa. **(C)** a autonomia é justamente a marca da transferência livre: ela serve a esse objetivo. Fonte: `MATERIAS/P2 - Finanças Públicas.md:225`. [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] |
-
 ^learnkit-643015377
 T | 17/12 11:22 · imóvel próprio custa o aluguel que se deixa de receber |
 MCQ | Uma empresa usa galpão próprio, que poderia alugar por R$ 8.000 mensais. No ano passado, gastou R$ 30.000 em uma reforma sem valor de revenda. Hoje, a operação no galpão gera receita de R$ 26.000 e custos explícitos de R$ 20.000 por mês. Do ponto de vista econômico, a empresa deve |
@@ -123,12 +103,3 @@ O | (B) o bem seja financiado por transferências livres. |
 O | (C) haja economias de escala na provisão. |
 O | (E) os contribuintes não possam mudar de localidade. |
 I | Você marcou B; gabarito D. Causa: não sabia. O governo local ganha porque ajusta a oferta ao gosto local. Essa vantagem só é garantida se o central não tiver um trunfo: produzir mais barato em grande escala ou cuidar do benefício que vaza para o vizinho. **(B)** a forma de financiamento não é condição do teorema. Fonte: `MATERIAS/P2 - Finanças Públicas.md:220`. [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] |
-
-T | 18/12 10:54 · spillover pede transferência condicionada, não livre |
-MCQ | Uma rodovia construída pelo Município Alfa beneficia também os municípios vizinhos, que não arcam com nenhuma parte do custo. Segundo a teoria do federalismo fiscal, o instrumento indicado para corrigir esse problema é |
-A | (A) a transferência condicionada (de contrapartida), que corrige a externalidade entre jurisdições. |
-O | (B) a transferência livre (incondicional), que corrige os transbordamentos entre jurisdições. |
-O | (C) a centralização da provisão, porque o teorema de Oates exige transbordamentos para que a descentralização seja vantajosa. |
-O | (D) uma transferência livre como o FPM, que corrige o desequilíbrio horizontal criado pela rodovia. |
-O | (E) nenhuma transferência, pois externalidade entre entes só se corrige com tributação própria do município vizinho. |
-I | Você marcou B; gabarito A. Benefício que vaza para o vizinho é externalidade interjurisdicional (spillover), e quem a corrige é a transferência condicionada (de contrapartida), que paga para o ente produzir mais do que produziria sozinho. A transferência livre corrige outra coisa: desequilíbrios verticais e horizontais de arrecadação (FPE, FPM). Reincidência: ontem você também trocou as duas. Fonte: MATERIAS/P2 - Finanças Públicas.md:224-225. [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] |

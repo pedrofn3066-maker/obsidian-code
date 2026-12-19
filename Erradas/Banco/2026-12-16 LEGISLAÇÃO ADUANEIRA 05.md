@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "intermediário"
 lote: "6"
 situacao: acertou depois
-volta_em: 2026-12-19
+volta_em: 2026-12-21
 erros_heading: 6
 ---
 # vendeu aqui, exporta o equivalente nacional

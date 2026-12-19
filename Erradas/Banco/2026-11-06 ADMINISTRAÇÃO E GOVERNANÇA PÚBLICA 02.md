@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "P10"
-situacao: ainda errando
-volta_em: 2026-12-18
+situacao: acertou depois
+volta_em: 2026-12-21
 erros_heading: 5
 ---
 # PSO vê o usuário como cidadão (equidade)

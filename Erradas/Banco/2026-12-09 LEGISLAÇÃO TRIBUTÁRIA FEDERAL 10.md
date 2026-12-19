@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P1"
 situacao: acertou depois
-volta_em: 2026-12-20
+volta_em: 2026-12-23
 erros_heading: 4
 ---
 # da 2ª saída em diante na locação ou arrendamento não há fato gerador, salvo nova industrialização

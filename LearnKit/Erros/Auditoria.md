@@ -1,6 +1,6 @@
 # Erros · Auditoria
 
-Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-702666846
 T | 29/09 · Não obteve evidência, efeitos generalizados e sem renúncia: abstenção (NBC TA 705, item 13) |
@@ -65,23 +65,3 @@ O | (C) do planejamento da auditoria. |
 O | (D) dos registros contábeis fidedignos. |
 O | (E) do relatório de auditoria. |
 I | Você marcou A; gabarito B. A documentação de auditoria serve a várias finalidades adicionais (NBC TA 230 (R1), item 3), e os cinco itens do enunciado estão todos na lista da norma: apoiar a equipe no planejamento e na execução, apoiar direção e supervisão, permitir que a equipe seja responsabilizada, manter registro de assuntos recorrentes e permitir inspeções externas. **(A)** "papéis de trabalho" é o apelido usual da documentação de auditoria, mas a norma e o enunciado usam o termo documentação de auditoria. **(C)**, **(D)** e **(E)** não têm relação com a lista: planejamento, registros contábeis e relatório são outros objetos. Fonte: comentário do TEC; entrada recuperada em 17/12/2026 de uma cópia de trabalho de 22/10.. |
-
-^learnkit-985843617
-T | 16/12 14:20 · omissão mínima é o maior saldo credor, não a soma |
-MCQ | Na recomposição do Caixa de uma empresa, o auditor fiscal apurou os seguintes saldos: dia 5, credor de R$ 4.000; dia 12, devedor de R$ 1.000; dia 20, credor de R$ 9.000. A receita omitida no período corresponde, no mínimo, a |
-A | (E) R$ 9.000. |
-O | (A) R$ 4.000. |
-O | (B) R$ 5.000. |
-O | (C) R$ 12.000. |
-O | (D) R$ 13.000. |
-I | Você marcou D; gabarito E. Causa: chute. A receita omitida é, no mínimo, o maior saldo credor do período: R$ 9.000. O saldo é acumulado: o do dia 20 já carrega tudo o que aconteceu antes, inclusive o buraco do dia 5. **(D)** somou 4.000 + 9.000 e contou o mesmo buraco duas vezes. Fonte: `MATERIAS/P1 - Auditoria.md:3322`. [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] |
-
-^learnkit-367110710
-T | 17/12 05:38 · vale o maior saldo credor, não o último |
-MCQ | A empresa Delta obteve regularmente uma autorização cuja manutenção exigia escrituração fiel. Ao recompor o Caixa da empresa, o auditor fiscal apurou estes saldos: dia 3, credor de R$ 2.000; dia 9, credor de R$ 6.000; dia 17, devedor de R$ 1.000; dia 25, credor de R$ 5.000. Comprovada a omissão de receita, o órgão competente desfez a autorização. A receita omitida no período, no mínimo, e a modalidade de extinção da autorização são, respectivamente, |
-A | (C) R$ 6.000 e cassação. |
-O | (A) R$ 5.000 e cassação. |
-O | (B) R$ 13.000 e cassação. |
-O | (D) R$ 6.000 e caducidade. |
-O | (E) R$ 6.000 e anulação. |
-I | Você marcou A; gabarito C. A omissão mínima é o maior saldo credor do período, em qualquer dia: R$ 6.000, no dia 9. Para o caixa nunca ficar negativo, faltavam pelo menos 6.000 de entradas. **(A)** usou 5.000, o saldo credor do último dia. Com só 5.000 a mais, o dia 9 ainda ficaria em −1.000. A cassação estava certa: a empresa descumpriu a condição de manutenção. Fonte: `MATERIAS/P1 - Auditoria.md:3322` · PDF (Aud. 22, p. 3–11). [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] |

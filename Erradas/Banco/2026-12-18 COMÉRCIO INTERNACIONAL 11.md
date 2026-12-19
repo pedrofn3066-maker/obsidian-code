@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "1"
 situacao: ainda errando
-volta_em: 2026-12-19
+volta_em: 2026-12-20
 erros_heading: 7
 ---
 # mercado comum não está no art. XXIV (reincidente)

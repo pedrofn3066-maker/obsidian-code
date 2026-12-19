@@ -18,6 +18,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 19/12
+
+> [!calendar]- 📅 19/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 19/12 16:39 · Comércio Internacional · Treino de Protocolo de Olivos pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — GMC é facultativo; TAH se aciona sozinho
+> > Brasil e Paraguai têm uma controvérsia sobre a aplicação de uma norma do Mercosul. Pelo Protocolo de Olivos, é correto afirmar que:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">depois das negociações diretas, a controvérsia passa obrigatoriamente pelo Grupo Mercado Comum antes da arbitragem.</mark>
+> > (B) se o Tribunal Arbitral Ad Hoc decidiu ex aequo et bono por acordo das partes, cabe recurso ao TPR em matéria de fato e de direito.
+> > (C) as negociações diretas são facultativas, e qualquer Estado pode ir direto ao Tribunal Arbitral Ad Hoc.
+> > (D) <mark style="background:#affad1">sem acordo nas negociações diretas, o Brasil pode acionar sozinho o Tribunal Arbitral Ad Hoc, sem passar pelo Grupo Mercado Comum.</mark>
+> > (E) o acesso direto ao TPR em instância única basta por pedido de uma das partes.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Em Olivos só as ==negociações diretas== são obrigatórias (<span class="g-prazo">15 dias</span>). O GMC é ==facultativo==: entra <span class="g-cond">só por comum acordo</span> dos envolvidos ou a pedido de terceiro Estado Parte. Sem solução, <span class="g-comp">qualquer Estado envolvido</span> aciona sozinho o Tribunal Ad Hoc. A alternativa A trata o GMC como etapa obrigatória, que era o sistema do Tratado de Assunção e de Brasília, não o de Olivos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa | Obrigatória? | Quem aciona |
+> > > | --- | --- | --- |
+> > > | Negociações diretas (15 d) | sim | — |
+> > > | GMC (30 d) | não | comum acordo ou 3º Estado |
+> > > | TAH (60+30 d) | — | qualquer Estado, sozinho |
+> > > | Acesso direto ao TPR | não | acordo expresso |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: ontem errou o mesmo ponto (marcou TAH condicionado ao GMC). A banca põe o GMC como passagem obrigatória, que era a regra de Brasília.
+> >
+> > > [!tip] 💡 Macete
+> > > Unilateral: TAH e recurso ao TPR. Por acordo: GMC e atalho ao TPR.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
+> > > **Fonte:** P2 - Comércio Internacional.md:1077-1079 (PDF Comex, p. 80–81)
+
 ### 18/12
 
 > [!calendar]- 📅 18/12/2026 (18 dúvidas · clique para expandir)

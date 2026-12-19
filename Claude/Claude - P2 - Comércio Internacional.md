@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 19/12
+
+> [!question]- 19/12/2026 · P2 - Comércio Internacional · GMC é facultativo; TAH se aciona sozinho (análise enxuta do lote R2 da /revisao S1)
+> **Explicação do Tutor:**
+> Olivos: só as ==negociações diretas== (15 dias) são obrigatórias. O ==GMC é facultativo== (comum acordo ou pedido de terceiro Estado). O TAH e o recurso ao TPR se acionam ==sozinho==; o atalho direto ao TPR pede ==acordo expresso==. GMC obrigatório era a regra de Brasília.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Etapa | Obrigatória? | Quem aciona |
+> > | --- | --- | --- |
+> > | Negociações diretas (15 d) | sim | — |
+> > | GMC (30 d) | não | comum acordo ou 3º Estado |
+> > | TAH (60+30 d) | — | qualquer Estado, sozinho |
+> > | Acesso direto ao TPR | não | acordo expresso |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — P2 - Comércio Internacional.md:1077-1079 (PDF Comex, p. 80–81)
+
 ### 18/12
 
 > [!question]- 18/12/2026 · P2 - Comércio Internacional · armazenagem é atividade de apoio, não primária (análise enxuta do lote P1 da /slot S3)

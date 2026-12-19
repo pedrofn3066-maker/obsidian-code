@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "iniciante"
 lote: "5"
 situacao: ainda errando
-volta_em: 2026-12-19
-erros_heading: 2
+volta_em: 2026-12-20
+erros_heading: 3
 ---
 # recurso ao TPR só discute direito; decisão por equidade não comporta recurso
 

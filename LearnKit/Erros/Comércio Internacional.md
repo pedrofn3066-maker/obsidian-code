@@ -1,6 +1,6 @@
 # Erros · Comércio Internacional
 
-Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-746524850
 T | 11/12 17:49 · diferenças + economias de escala |
@@ -92,24 +92,6 @@ O | (C) A Conferência Ministerial é composta por membros eleitos pelo Conselho
 O | (E) O Órgão de Solução de Controvérsias tem composição distinta da do Conselho Geral. |
 I | Você marcou A; gabarito D. Quem está no topo é a Conferência Ministerial, formada por representantes de todos os membros. Ela se reúne ao menos uma vez a cada dois anos. **(A)** traz a descrição certa com o nome errado: o Conselho Geral só exerce as funções da Conferência nos intervalos entre as reuniões dela, e se reúne quando cabível. Fonte: `MATERIAS/P2 - Comércio Internacional.md:329` · `MATERIAS/P2 - Comércio Internacional.md:330` · PDF aula 2 (GATT/OMC), p. 24–27. [[P2 - Comércio Internacional#Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)]] |
 
-T | 18/12 12:44 · armazenagem é atividade de apoio, não primária |
-MCQ | Pela classificação de Ronald Ballou, são as três atividades primárias da logística |
-A | (A) transporte, manutenção de estoques e processamento de pedidos. |
-O | (B) transporte, armazenagem e processamento de pedidos. |
-O | (C) armazenagem, embalagem e manuseio de materiais. |
-O | (D) transporte, obtenção e programação do produto. |
-O | (E) manutenção de estoques, armazenagem e manutenção de informações. |
-I | Você marcou B; gabarito A. Para Ballou só há 3 atividades primárias: transporte, manutenção de estoques e processamento de pedidos. A armazenagem é atividade de apoio (ligada ao processamento de pedidos), e a marcada a pôs no lugar da manutenção de estoques. Fonte: MATERIAS/P2 - Comércio Internacional.md:3376-3380. [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] |
-
-T | 18/12 12:44 · 2 Estados → 3 árbitros; mais de 2 → 5 |
-MCQ | Numa controvérsia entre dois Estados Partes, o TPR julga com |
-A | (B) 3 árbitros: os 2 nacionais dos Estados envolvidos e um presidente sorteado. |
-O | (A) os 5 árbitros. |
-O | (C) 1 árbitro único, sorteado. |
-O | (D) 4 árbitros, um por Estado Parte. |
-O | (E) 3 árbitros indicados pelo GMC. |
-I | Você marcou A; gabarito B. Causa: chute. O quórum do TPR depende de quantos Estados brigam: com 2 Estados, julgam 3 árbitros (os dois nacionais e um presidente sorteado); só com mais de 2 Estados julgam os 5. Fonte: MATERIAS/P2 - Comércio Internacional.md:1097. [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]] |
-
 T | 18/12 12:44 · com Balassa são 5 estágios e a ZPT fica fora |
 MCQ | Quando a questão cita Bela Balassa, os estágios de integração |
 A | (D) são cinco e começam pela área de livre comércio; a zona de preferências tarifárias fica de fora. |
@@ -145,15 +127,6 @@ O | (B) sejam idênticas às do país mais aberto do bloco. |
 O | (C) fiquem dispensadas de exame pela OMC. |
 O | (D) eliminem toda tarifa perante terceiros. |
 I | Você marcou B; gabarito E. Causa: chute. O bloco é exceção à nação mais favorecida, mas não pode virar fortaleza: a TEC e as regras da união aduaneira não podem ser, em seu conjunto, mais restritivas perante terceiros do que antes. Não se exige igualar ao país mais aberto (B), só não piorar na média. Fonte: MATERIAS/P2 - Comércio Internacional.md:728. [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] |
-
-T | 18/12 12:44 · multimodal = contrato único (CTMC) |
-MCQ | A diferença entre o transporte intermodal e o multimodal está em que |
-A | (A) no multimodal há um único contrato, o CTMC; no intermodal, um documento para cada modal. |
-O | (B) o intermodal usa um só modal. |
-O | (C) o multimodal dispensa operador habilitado. |
-O | (D) no intermodal há um único contrato para todo o percurso. |
-O | (E) o multimodal só existe no transporte nacional. |
-I | Você marcou B; gabarito A. Os dois usam 2 ou mais modais (por isso a B erra: o intermodal não usa um só). A diferença é o contrato: no multimodal, um contrato único (o CTMC) e um responsável, o OTM; no intermodal, um documento para cada modal. Fonte: MATERIAS/P2 - Comércio Internacional.md:3468-3473. [[P2 - Comércio Internacional#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]] |
 
 T | 18/12 12:44 · mandatos do TPR: 2 anos (renovável 2×) e 3 anos (5º, não renovável) |
 MCQ | Sobre os mandatos dos árbitros do Tribunal Permanente de Revisão, é correto afirmar que |
@@ -257,3 +230,12 @@ O | (B) procede, pois a arbitragem depende do comum acordo dos Estados envolvido
 O | (C) procede, salvo se um terceiro Estado Parte dispensar a intervenção do GMC. |
 O | (E) não procede, pois as negociações diretas e a intervenção do GMC são facultativas. |
 I | Você marcou A; gabarito D. Causa: chute. No Protocolo de Olivos, só as negociações diretas são obrigatórias. A intervenção do GMC é facultativa: depende de comum acordo dos envolvidos ou de pedido justificado de terceiro Estado. Encerradas as negociações, qualquer Estado envolvido aciona sozinho o Tribunal Ad Hoc. Fonte: MATERIAS/P2 - Comércio Internacional.md:1078; .vault-meta/pdf-md/RFB/Comercio-Internacional/4. Mercosul. Estrutura Institucional.md:3379-3409 (p. 80). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
+
+T | 19/12 16:39 · GMC é facultativo; TAH se aciona sozinho |
+MCQ | Brasil e Paraguai têm uma controvérsia sobre a aplicação de uma norma do Mercosul. Pelo Protocolo de Olivos, é correto afirmar que: |
+A | (D) sem acordo nas negociações diretas, o Brasil pode acionar sozinho o Tribunal Arbitral Ad Hoc, sem passar pelo Grupo Mercado Comum. |
+O | (A) depois das negociações diretas, a controvérsia passa obrigatoriamente pelo Grupo Mercado Comum antes da arbitragem. |
+O | (B) se o Tribunal Arbitral Ad Hoc decidiu ex aequo et bono por acordo das partes, cabe recurso ao TPR em matéria de fato e de direito. |
+O | (C) as negociações diretas são facultativas, e qualquer Estado pode ir direto ao Tribunal Arbitral Ad Hoc. |
+O | (E) o acesso direto ao TPR em instância única basta por pedido de uma das partes. |
+I | Você marcou A; gabarito D. Causa: chute. Em Olivos só as negociações diretas são obrigatórias (15 dias). O GMC é facultativo: entra só por comum acordo dos envolvidos ou a pedido de terceiro Estado Parte. Sem solução, qualquer Estado envolvido aciona sozinho o Tribunal Ad Hoc. A alternativa A trata o GMC como etapa obrigatória, que era o sistema do Tratado de Assunção e de Brasília, não o de Olivos. Fonte: P2 - Comércio Internacional.md:1077-1079 (PDF Comex, p. 80–81). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |

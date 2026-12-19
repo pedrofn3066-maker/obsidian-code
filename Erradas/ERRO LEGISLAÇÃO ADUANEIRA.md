@@ -18,6 +18,229 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 19/12
+
+> [!calendar]- 📅 19/12/2026 (9 dúvidas · clique para expandir)
+> > [!question]- 19/12 17:27 · Legislação Aduaneira · Treino de sujeitos do II pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — encomendante é responsável solidário, não contribuinte
+> > É contribuinte do Imposto de Importação:
+> >
+> > (A) o transportador, no extravio de mercadoria declarada e não chegada.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o encomendante da mercadoria importada por trading contratada por ele.</mark>
+> > (C) <mark style="background:#affad1">o destinatário de remessa postal internacional indicado pelo remetente.</mark>
+> > (D) o depositário, no extravio de mercadoria em armazém.
+> > (E) o beneficiário do entreposto aduaneiro, ao receber a mercadoria para armazenar.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O II tem só ==três contribuintes==: o <span class="g-comp">importador</span>, o <span class="g-comp">destinatário de remessa postal</span> indicado pelo remetente e o <span class="g-comp">adquirente de mercadoria entrepostada</span>. O ==encomendante predeterminado== é <span class="g-cond">responsável solidário</span>, não contribuinte; transportador e depositário são responsáveis; o beneficiário do entreposto não é contribuinte, quem é contribuinte é o adquirente.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Papel | Quem |
+> > > | --- | --- |
+> > > | Contribuinte (art. 104) | importador; destinatário de remessa postal; adquirente de entrepostada |
+> > > | Responsável (art. 105) | transportador; depositário |
+> > > | Solidário (art. 106) | encomendante predeterminado; adquirente por conta e ordem; representante do transportador estrangeiro; OTM etc. |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FGV troca o encomendante (solidário) e o beneficiário do entreposto pelo contribuinte.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:1032-1035 (RA, arts. 104 a 106)
+>
+> > [!question]- 19/12 17:27 · Legislação Aduaneira · Treino de Taxa do Siscomex pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — só no registro da DI; não incide na exportação
+> > Sobre a Taxa de Utilização do Siscomex, é correto afirmar que:
+> >
+> > (A) <mark style="background:#affad1">é devida no registro da declaração de importação e não incide no registro de exportação.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">incide tanto no registro de importação quanto no de exportação.</mark>
+> > (C) pode ser reajustada livremente por ato da RFB, segundo o STF.
+> > (D) tem alíquota ad valorem sobre o valor aduaneiro.
+> > (E) é imposto de competência residual da União.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A taxa do Siscomex é ==taxa de polícia da importação==: devida <span class="g-cond">no registro da declaração de importação</span> (DI ou DUIMP) e <span class="g-cond">não incide no registro de exportação</span>. A alíquota é específica, por declaração e por adição. O STF (RE 1.258.934) derrubou o reajuste por IN sem parâmetro e só admite atualizar até a inflação oficial.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Estender a taxa à exportação: ela nasce só na importação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Taxa de Utilização do Siscomex]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:1441-1444 (Lei 9.716/1998, art. 3º; RA, art. 306)
+>
+> > [!question]- 19/12 17:27 · Legislação Aduaneira · Treino de Imposto de Exportação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — base é o preço normal internacional, FOB; CIF é do II
+> > A base de cálculo do Imposto de Exportação é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o valor CIF declarado no Siscomex.</mark>
+> > (B) <mark style="background:#affad1">o preço normal em livre concorrência no mercado internacional, tomado o valor FOB.</mark>
+> > (C) o preço pago pelo importador no exterior, acrescido de frete e seguro.
+> > (D) o preço no mercado interno, acrescido de IPI e ICMS.
+> > (E) o custo de aquisição no mercado interno.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A base do IE é o ==preço normal== que a mercadoria alcançaria <span class="g-cond">em livre concorrência no mercado internacional</span>, com o preço à vista ==FOB== (ou posto na fronteira) como indicativo. ==CIF== (com frete e seguro) é a lógica do valor aduaneiro do II, por isso A e C erram; D e E trocam o mercado internacional pelo interno.
+> >
+> > > [!tip] 💡 Macete
+> > > Exporta = a mercadoria sai do porto: FOB. Importa = chega com frete e seguro: CIF.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:1491 (RA, art. 214)
+>
+> > [!question]- 19/12 17:27 · Legislação Aduaneira · Treino de drawback pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — suspensão e isenção = SECEX; restituição = RFB
+> > Sobre as modalidades clássicas de drawback, é correto afirmar que:
+> >
+> > (A) <mark style="background:#affad1">suspensão e isenção são concedidas pela SECEX, por ato concessório; a restituição, pela RFB.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">suspensão e restituição são concedidas pela RFB, por ato concessório.</mark>
+> > (C) a restituição, ou reposição de estoque, é a modalidade-padrão do regime.
+> > (D) a suspensão permite repor o estoque na mesma quantidade dos insumos usados.
+> > (E) todas as modalidades são concedidas pela RFB.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No drawback, ==suspensão e isenção== são concedidas pela <span class="g-comp">SECEX</span>, por ato concessório; a ==restituição==, pouco usada, pela <span class="g-comp">RFB</span>. A suspensão é a modalidade-padrão; a ==isenção== é a que repõe o estoque. A alternativa B junta suspensão com restituição na RFB.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Modalidade | O que faz | Quem concede |
+> > > | --- | --- | --- |
+> > > | Suspensão | suspende tributos do insumo a exportar | SECEX |
+> > > | Isenção | repõe o estoque do insumo já usado | SECEX |
+> > > | Restituição | devolve tributos pagos | RFB |
+> >
+> > > [!tip] 💡 Macete
+> > > S e I com a SECEX (as duas vivas); R, a restituição, com a Receita.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:4079 (RA, arts. 386, 393 e 397)
+>
+> > [!question]- 19/12 17:48 · Legislação Aduaneira · Treino de bagagem (RTE) pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — 50% só sobre o excedente da cota
+> > Um viajante chega de avião com bens de US$ 2.500 sujeitos à cota. No regime de tributação especial da bagagem:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">paga II de 60% sobre US$ 2.500.</mark>
+> > (B) paga II, IPI e ICMS sobre o excedente.
+> > (C) paga II de 50% sobre US$ 2.000, porque a cota terrestre é de US$ 500.
+> > (D) fica isento, porque bens de viajante são sempre de uso pessoal.
+> > (E) <mark style="background:#affad1">paga II de 50% sobre US$ 1.500, o que excede a cota de US$ 1.000.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A bagagem cai no ==Regime de Tributação Especial==: <span class="g-cond">só II</span>, a <span class="g-num">50%</span>, e <span class="g-cond">só sobre o que exceder a cota</span>. A cota é de <span class="g-num">US$ 1.000</span> por via aérea ou marítima e de US$ 500 por via terrestre, fluvial ou lacustre. 2.500 − 1.000 = 1.500 × 50%. A alternativa A usa os 60% do RTS (remessa postal) sobre o valor total.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Regime | Para quê | Alíquota |
+> > > | --- | --- | --- |
+> > > | RTS (art. 99) | remessa postal e encomenda aérea | 60% em regra (com as faixas do Remessa Conforme) |
+> > > | RTE (art. 101) | bagagem | 50% sobre o excedente da cota |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar 50% (bagagem) por 60% (remessa) e aplicar sobre o total em vez do excedente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: regimes de tributação simplificada, especial e unificada]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:1128 (RA, art. 101; IN RFB 1.059/2010)
+>
+> > [!question]- 19/12 17:48 · Legislação Aduaneira · Treino de Simples Nacional na importação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — tributos normais; isenção só de AFRMM e CIDE
+> > A microempresa Beta, optante pelo Simples, importa mercadorias por via marítima. É correto afirmar que:
+> >
+> > (A) fica isenta de todos os tributos na importação.
+> > (B) <mark style="background:#affad1">paga os tributos da importação normalmente, mas fica isenta do AFRMM e da CIDE-Combustíveis.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">paga só o II, e os demais tributos vêm no DAS.</mark>
+> > (D) fica isenta do II, mas paga o AFRMM.
+> > (E) na exportação, fica isenta do Imposto de Exportação.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==Simples não alcança a importação==: os tributos aduaneiros são cobrados <span class="g-cond">normalmente</span>, fora do DAS, com <span class="g-cond">isenção só do AFRMM e da CIDE-Combustíveis</span> (LC 123, art. 13, § 3º). Na exportação, a receita é segregada para reduzir o Simples, mas o ==IE incide normalmente==. A alternativa C põe no DAS o que a lei deixa fora.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que o DAS cobre os tributos da importação; ele não cobre.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:2165 (LC 123/2006, art. 13, § 1º e § 3º)
+>
+> > [!question]- 19/12 17:48 · Legislação Aduaneira · Treino de depósito afiançado pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — peças de manutenção de transporte internacional, sem cobertura cambial, 5 anos
+> > O depósito afiançado é o regime que permite:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">armazenar mercadoria estrangeira à espera de comprador, com cobertura cambial.</mark>
+> > (B) estocar peças para manutenção de embarcações de qualquer empresa nacional, por 1 ano.
+> > (C) vender a passageiros em viagem internacional, com isenção.
+> > (D) importar bens para industrializar e exportar, sob controle informatizado.
+> > (E) <mark style="background:#affad1">estocar, com suspensão, materiais importados sem cobertura cambial para manutenção e reparo de veículos de empresa de transporte comercial internacional, por até 5 anos.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O ==depósito afiançado== é o estoque de peças das companhias de transporte internacional: materiais <span class="g-cond">importados sem cobertura cambial</span> para <span class="g-comp">manutenção e reparo</span> de embarcação ou aeronave de empresa autorizada ao <span class="g-cond">transporte comercial internacional</span>, com suspensão, por até <span class="g-num">5 anos</span>. Na prática, só existem os das companhias aéreas. A alternativa A descreve o ==entreposto aduaneiro== (estoque à espera de comprador); C é a loja franca e D, o RECOF.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Regime | Para quê |
+> > > | --- | --- |
+> > > | Entreposto | estocar à espera de comprador (consignação) |
+> > > | Depósito afiançado | peças de manutenção de transporte internacional |
+> > > | Loja franca | venda a viajantes |
+> > > | RECOF | industrializar para exportar |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir o depósito afiançado com o entreposto aduaneiro na importação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Depósito afiançado (RA, arts. 488 a 492)]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:5039 e 5045 (RA, arts. 488 e 490)
+>
+> > [!question]- 19/12 18:14 · Legislação Aduaneira · Treino de espontaneidade no despacho pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — registrada a declaração, perde a espontaneidade até o desembaraço
+> > A importadora Psi registrou a declaração de importação e, antes do desembaraço, informou à RFB um erro de classificação, pagando a diferença com juros. Essa denúncia:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é espontânea, porque não havia termo de início de fiscalização.</mark>
+> > (B) é espontânea, porque veio acompanhada do pagamento com juros.
+> > (C) só seria espontânea se feita depois do desembaraço.
+> > (D) <mark style="background:#affad1">não é espontânea, porque foi apresentada no curso do despacho, antes do desembaraço.</mark>
+> > (E) é espontânea, porque o registro da declaração não é procedimento fiscal.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No aduaneiro, o ==despacho já é procedimento fiscal==: <span class="g-cond">registrada a declaração</span>, o importador <span class="g-cond">perde a espontaneidade até o desembaraço</span>. Não precisa de termo de início, por isso a A erra. É a regra do CTN, art. 138, aplicada ao despacho: denúncia depois de iniciado o procedimento não exclui a responsabilidade.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Procurar o termo de início: no despacho, o próprio registro da DI/DUIMP já tira a espontaneidade.
+> >
+> > > [!tip] 💡 Macete
+> > > Do registro ao desembaraço, a janela da denúncia espontânea está fechada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:538 (RA, art. 683, § 1º, I)
+>
+> > [!question]- 19/12 18:14 · Legislação Aduaneira · Treino de alfandegamento em cidades fronteiriças pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — tráfego local e exclusivo de veículos matriculados nelas
+> > Nas cidades fronteiriças, o RA admite o alfandegamento de pontos de fronteira:
+> >
+> > (A) para qualquer veículo, de qualquer procedência.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">só para veículos de transporte de carga internacional.</mark>
+> > (C) <mark style="background:#affad1">para o tráfego local e exclusivo de veículos matriculados nessas cidades.</mark>
+> > (D) só para pedestres, sem veículos.
+> > (E) mediante concessão a empresa privada.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Nas ==cidades fronteiriças== (as cidades-gêmeas da fronteira), o RA admite pontos de fronteira alfandegados para o <span class="g-cond">tráfego local e exclusivo</span> de <span class="g-comp">veículos matriculados nessas cidades</span>, e as autoridades podem manter cadastro de quem cruza a fronteira habitualmente. A ideia é o vaivém da vida local, não a carga internacional (B).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidente: errou o mesmo ponto em 17/12. A FGV troca o tráfego local pelo transporte de carga.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:299 (RA, art. 14)
+
 ### 17/12
 
 > [!calendar]- 📅 17/12/2026 (8 dúvidas · clique para expandir)

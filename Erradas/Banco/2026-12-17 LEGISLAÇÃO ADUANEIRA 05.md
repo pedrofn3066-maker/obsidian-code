@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-18
-erros_heading: 2
+volta_em: 2026-12-20
+erros_heading: 3
 ---
 # tráfego local e exclusivo de veículos matriculados nessas cidades
 

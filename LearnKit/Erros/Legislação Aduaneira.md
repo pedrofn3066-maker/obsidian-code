@@ -1,16 +1,6 @@
 # Erros · Legislação Aduaneira
 
-Gerado por `python3 PY/learnkit-erros.py` em 18/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
-
-^learnkit-912392155
-T | 08/12 09:58 · é zona secundária e abrange o Município inteiro |
-MCQ | Sobre as zonas de vigilância aduaneira, é **correto** afirmar que |
-A | (E) incluem todo o Município atravessado pela linha de demarcação, ainda que parte dele fique fora da área demarcada. |
-O | (A) são demarcadas pela autoridade aduaneira local, como a zona primária. |
-O | (B) integram a zona primária, por causa do controle mais rigoroso. |
-O | (C) só podem ser demarcadas na orla marítima. |
-O | (D) o ato que as demarca tem vigência permanente, sem prazo. |
-I | Você marcou B; gabarito E. Causa: não sabia. A zona de vigilância é um controle mais cerrado dentro da zona secundária, não parte da zona primária. É demarcada por ato do Ministro da Fazenda, na orla marítima ou na faixa de fronteira, pode ter vigência temporária e abrange a totalidade do Município atravessado pela linha. **(B)** confundiu controle rigoroso com zona primária. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:270` e `:272` · RA, art. 4º. [[P2 - Legislação Aduaneira#Zonas de vigilância aduaneira (RA, art. 4º)]] |
+Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-546904618
 T | 08/12 09:58 · DI e LI ainda convivem com DUIMP; exportação já unificada na DU-E |
@@ -21,6 +11,15 @@ O | (B) na exportação, a DE e o RE do Siscomex continuam valendo ao lado da DU
 O | (C) a DI e a LI já foram desligadas e não convivem com a DUIMP. |
 O | (D) a licença emitida pelo Portal Único serve para uma única declaração. |
 I | Você marcou C; gabarito E. Causa: não sabia. No Novo Processo, licença e despacho correm em paralelo: a DUIMP pode ser registrada antes do LPCO, que tem de estar deferido para o desembaraço. **(C)** mistura os lados: a exportação já é só DU-E (DE e RE acabaram); na importação, DUIMP e LPCO convivem com DI e LI conforme o cronograma de desligamento. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:76-78` · PDF Estratégia (Siscomex, p. 17-18). [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] |
+
+T | 08/12 10:25 · no curso do despacho, até o desembaraço, não há espontaneidade |
+MCQ | A importadora Delta registrou a DUIMP e, antes do desembaraço, percebeu que tinha declarado a mercadoria com valor menor. Ela apresentou denúncia espontânea e pagou a diferença com juros. Nesse contexto hipotético, é **correto** afirmar que |
+A | (B) a denúncia não é espontânea, porque foi apresentada no curso do despacho aduaneiro, antes do desembaraço. |
+O | (A) a denúncia é eficaz, porque nenhum termo de início de fiscalização foi lavrado. |
+O | (C) a denúncia é eficaz, porque Delta pagou a diferença com juros de mora. |
+O | (D) a denúncia é eficaz, desde que apresentada antes da conferência física. |
+O | (E) a importadora só perde a espontaneidade se a declaração for para o canal vermelho. |
+I | Você marcou C; gabarito B. Causa: chute. O despacho aduaneiro já é procedimento fiscal: registrada a declaração, o importador perde a espontaneidade até o desembaraço. **(C)** aplica a lógica do CTN (pagar com juros) a um momento em que não cabe denúncia nenhuma. O pagamento é requisito, mas não salva a denúncia feita fora do tempo. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:536` · RA, art. 683, § 1º, I. [[P2 - Legislação Aduaneira#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]] |
 
 ^learnkit-738361756
 T | 08/12 10:25 · porto: terrestre ou aquática, contínua ou descontínua; aeroporto: só terrestre |
@@ -52,15 +51,6 @@ O | (D) o porto seco pode ser declarado na zona primária de um aeroporto alfand
 O | (E) o recinto de zona secundária fica sob o controle do beneficiário do regime aduaneiro. |
 I | Você marcou E; gabarito C. Causa: chute. Reincidência (P1, questão 12, mesma alternativa do beneficiário). O controle é sempre aduaneiro, da unidade da RFB com jurisdição sobre o local; o beneficiário só cumpre obrigações. Recintos podem ser declarados na zona primária ou na zona secundária, e lojas francas são alfandegadas em zona primária. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:368-369` e `:399` · RA, art. 9º. [[P2 - Legislação Aduaneira#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]] |
 
-T | 11/12 15:05 · termo inicial do prazo do REPEX |
-MCQ | A Petrol Sul, habilitada pela RFB e autorizada pela ANP, admitiu óleo diesel no REPEX. Sobre o prazo e a extinção do regime, é correto afirmar que: |
-A | (D) o prazo é de 90 dias contados do desembaraço de admissão, prorrogável uma única vez por igual período. |
-O | (A) o prazo é de 1 ano, prorrogável até o limite de 5 anos. |
-O | (B) o prazo é de 90 dias, prorrogável sucessivamente enquanto houver compromisso de exportação. |
-O | (C) o prazo é de 90 dias contados do registro da declaração de importação, prorrogável uma vez. |
-O | (E) o prazo é de 90 dias, e abastecer embarcação estrangeira em viagem internacional vale como exportação para extinguir o regime. |
-I | Você marcou C; gabarito D. Causa: não sabia. O REPEX dura 90 dias, prorrogável uma única vez por igual período, e o relógio começa no desembaraço aduaneiro de admissão, não no registro da declaração. A C acertou o prazo e a prorrogação, mas trocou o termo inicial. Repare que a regra dos acréscimos no prazo descumprido conta do registro da admissão (art. 468, § 3º): é aí que mora a confusão. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
-
 ^learnkit-875084896
 T | 15/12 11:19 · receita de exportação é imune à COFINS |
 MCQ | Empresa brasileira exporta máquinas industriais e recebe a respectiva receita. Entre os tributos abaixo, pode incidir sobre a operação |
@@ -70,16 +60,6 @@ O | (C) o ICMS. |
 O | (D) a COFINS sobre a receita de exportação. |
 O | (E) a CBS. |
 I | Você marcou D; gabarito B. O Brasil evita exportar tributo: na saída, só cabe o IE, feito para regular a exportação. O resto é **imunidade**. **(D)** esquece que as contribuições sociais não incidem sobre receitas de exportação (CF, art. 149, § 2º, I). Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:743`. [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] |
-
-^learnkit-592861435
-T | 15/12 11:19 · fato gerador é o desembaraço; a entrada é do II |
-MCQ | Sobre o IPI vinculado à importação, assinale a afirmativa **correta**. |
-A | (E) Tem como fato gerador o desembaraço aduaneiro. |
-O | (A) Tem como fato gerador a entrada da mercadoria no território nacional. |
-O | (B) Não se sujeita à vedação ao confisco. |
-O | (C) Incide também, como exceção, sobre petróleo bruto. |
-O | (D) É cobrado somente na entrega da mercadoria ao importador. |
-I | Você marcou A; gabarito E. Causa: chute. O IPI na importação nasce com o desembaraço aduaneiro, ato que registra a conclusão da conferência. **(A)** traz o fato gerador do **II**, que é a entrada no território aduaneiro. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1518` e `:1536`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
 
 ^learnkit-179916531
 T | 15/12 11:19 · a Receita não tem discricionariedade sobre imunidade |
@@ -165,56 +145,6 @@ O | (D) o IBS e a CBS incidem, e o ICMS não. |
 O | (E) o IE e a COFINS são afastados por imunidade. |
 I | Você marcou A; gabarito B. O país não exporta tributo: na saída, só o Imposto de Exportação pode incidir. As contribuições sociais sobre a receita de exportação são imunes, e a COFINS é uma delas. **(A)** acerta o IPI e esquece que a imunidade também alcança a COFINS. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:743`. [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] |
 
-^learnkit-644646536
-T | 16/12 17:28 · a linha cortou o Município, ele entra inteiro |
-MCQ | Um ato do Ministro da Fazenda demarcou uma zona de vigilância aduaneira na faixa de fronteira. A linha de demarcação atravessa o Município Alfa. Uma empresa tem um galpão nesse Município, em local não alfandegado e fora da área demarcada. O galpão está |
-A | (A) na zona de vigilância aduaneira e na zona secundária. |
-O | (B) na zona de vigilância aduaneira e na zona primária. |
-O | (C) fora da zona de vigilância aduaneira e na zona secundária. |
-O | (D) fora da zona de vigilância aduaneira e na zona primária. |
-O | (E) fora do território aduaneiro, por não ser local alfandegado. |
-I | Você marcou C; gabarito A. Causa: chute. Se a linha atravessa o Município, a totalidade dele entra na zona de vigilância, ainda que parte fique fora da área demarcada (RA, art. 4º, § 3º). E a zona de vigilância continua sendo zona secundária. **(C)** acertou a zona secundária, mas tirou o galpão da vigilância por estar fora da área demarcada. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:272`. [[P2 - Legislação Aduaneira#Zonas de vigilância aduaneira (RA, art. 4º)]] |
-
-^learnkit-908896224
-T | 16/12 17:38 · o prazo começa no desembaraço, não no registro |
-MCQ | Uma empresa habilitada registrou a declaração de admissão de óleo combustível no REPEX em 2 de março. O desembaraço aduaneiro de admissão ocorreu em 10 de março. O prazo de vigência do regime é de |
-A | (D) 90 dias, contados de 10 de março, prorrogável uma única vez por igual período. |
-O | (A) 90 dias, contados de 2 de março, prorrogável uma única vez por igual período. |
-O | (B) 1 ano, contado de 10 de março, prorrogável até o limite de 5 anos. |
-O | (C) 90 dias, contados de 10 de março, vedada a prorrogação. |
-O | (E) 90 dias, contados de 10 de março, prorrogável sucessivas vezes. |
-I | Você marcou A; gabarito D. O prazo do REPEX é de 90 dias, prorrogável uma única vez por igual período, e começa na data do desembaraço aduaneiro de admissão (RA, art. 466): 10 de março. **(A)** acertou a duração e a prorrogação, mas contou do registro da declaração. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4755`. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
-
-^learnkit-856367985
-T | 17/12 07:46 · em concessão, só após a licitação e o cumprimento do contrato |
-MCQ | O alfandegamento de um aeroporto explorado em regime de concessão |
-A | (E) só pode ser efetivado após a licitação e o cumprimento das condições do contrato. |
-O | (A) deve abranger a totalidade da área do aeroporto. |
-O | (B) pode ser efetivado antes do fim da licitação, se houver infraestrutura. |
-O | (C) deve preceder a habilitação ao tráfego internacional. |
-O | (D) dispensa o interessado de ser fiel depositário da mercadoria. |
-I | Você marcou B; gabarito E. Causa: não sabia. Em concessão ou permissão, o alfandegamento é a última etapa: só vem depois de concluída a licitação e cumpridas as condições do contrato. **(B)** troca a ordem. Ter infraestrutura é outro requisito, que se soma à licitação e não a substitui. Nas demais: pode abranger só parte do aeroporto, vem depois da habilitação ao tráfego internacional e exige que o interessado seja fiel depositário. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:296` e `:321`. [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] |
-
-^learnkit-205855058
-T | 17/12 07:46 · prazo conta do desembaraço; tributos, do registro da admissão |
-MCQ | Uma empresa registrou em 5/3 a declaração de admissão de petróleo no REPEX. O desembaraço de admissão ocorreu em 12/3. O prazo do regime venceu sem exportação. Contam-se o prazo do regime e os acréscimos legais, respectivamente, a partir de |
-A | (D) 12/3 e 5/3. |
-O | (A) 5/3 e 5/3. |
-O | (B) 12/3 e 12/3. |
-O | (C) 5/3 e 12/3. |
-O | (E) 12/3 e do dia seguinte ao vencimento do regime. |
-I | Você marcou E; gabarito D. Causa: não sabia. São dois marcos diferentes. O prazo do regime só corre quando a mercadoria é liberada: conta do desembaraço de admissão (12/3). Se o prazo é descumprido, os tributos suspensos voltam como se fossem devidos desde o início: considera-se a data do registro da declaração de admissão (5/3). **(E)** acerta o primeiro marco e erra o segundo: o vencimento do regime é o que dispara a cobrança, mas não é a data usada no cálculo. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4755`, `:4756` e `:4779`. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
-
-^learnkit-862620550
-T | 17/12 07:58 · o auxílio requisitado é obrigatório e imediato |
-MCQ | Num porto alfandegado, a autoridade aduaneira requisita equipamentos de outro órgão e fixa regras de circulação de pessoas e cargas. É **correto** afirmar que |
-A | (D) o auxílio deve ser imediato, e as regras não prejudicam as atribuições das outras autoridades. |
-O | (A) o órgão pode recusar o auxílio por conveniência do serviço. |
-O | (B) o auxílio alcança pessoas, mas não equipamentos. |
-O | (C) as regras podem alcançar cargas, mas não pessoas. |
-O | (E) as regras dependem da concordância da autoridade portuária. |
-I | Você marcou A; gabarito D. Causa: não sabia. A precedência tem dois efeitos. As demais autoridades são obrigadas a prestar auxílio imediato quando requisitadas, com pessoas, equipamentos ou instalações. E a autoridade aduaneira disciplina a circulação de pessoas, veículos e cargas, sem prejuízo das atribuições das outras. **(A)** transforma a obrigação em escolha do órgão. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md`, resumo e art. 17, § 1º, em Precedência da autoridade aduaneira. [[P2 - Legislação Aduaneira#Precedência da autoridade aduaneira (CF, art. 37, XVIII; RA, art. 17)]] |
-
 ^learnkit-173447928
 T | 17/12 07:58 · máquinas da empresa de engenharia voltam como estrangeiras |
 MCQ | Uma empresa brasileira de engenharia exportou suas máquinas, fabricadas no Brasil, para executar uma obra contratada no exterior. Finda a obra, as máquinas retornam. Nesse caso, o II |
@@ -254,3 +184,84 @@ O | (C) 30 t e 30 t. |
 O | (D) 20 t e 30 t. |
 O | (E) 0 t e 20 t. |
 I | Você marcou C; gabarito B. Causa: não sabia. A falta foi de 3%, acima da tolerância de 1% (10 t). No II, passou de 1%, a tolerância some: cobra-se sobre todo o extravio (30 t). No IPI, a tolerância continua valendo: cobra-se só o que exceder (20 t). **(C)** acerta o II e estende a regra dele ao IPI. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1519` e `:1548`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
+
+T | 19/12 17:27 · base é o preço normal internacional, FOB; CIF é do II |
+MCQ | A base de cálculo do Imposto de Exportação é: |
+A | (B) o preço normal em livre concorrência no mercado internacional, tomado o valor FOB. |
+O | (A) o valor CIF declarado no Siscomex. |
+O | (C) o preço pago pelo importador no exterior, acrescido de frete e seguro. |
+O | (D) o preço no mercado interno, acrescido de IPI e ICMS. |
+O | (E) o custo de aquisição no mercado interno. |
+I | Você marcou A; gabarito B. Causa: chute. A base do IE é o preço normal que a mercadoria alcançaria em livre concorrência no mercado internacional, com o preço à vista FOB (ou posto na fronteira) como indicativo. CIF (com frete e seguro) é a lógica do valor aduaneiro do II, por isso A e C erram; D e E trocam o mercado internacional pelo interno. Fonte: P2 - Legislação Aduaneira.md:1491 (RA, art. 214). [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] |
+
+T | 19/12 17:27 · só no registro da DI; não incide na exportação |
+MCQ | Sobre a Taxa de Utilização do Siscomex, é correto afirmar que: |
+A | (A) é devida no registro da declaração de importação e não incide no registro de exportação. |
+O | (B) incide tanto no registro de importação quanto no de exportação. |
+O | (C) pode ser reajustada livremente por ato da RFB, segundo o STF. |
+O | (D) tem alíquota ad valorem sobre o valor aduaneiro. |
+O | (E) é imposto de competência residual da União. |
+I | Você marcou B; gabarito A. A taxa do Siscomex é taxa de polícia da importação: devida no registro da declaração de importação (DI ou DUIMP) e não incide no registro de exportação. A alíquota é específica, por declaração e por adição. O STF (RE 1.258.934) derrubou o reajuste por IN sem parâmetro e só admite atualizar até a inflação oficial. Fonte: P2 - Legislação Aduaneira.md:1441-1444 (Lei 9.716/1998, art. 3º; RA, art. 306). [[P2 - Legislação Aduaneira#Taxa de Utilização do Siscomex]] |
+
+T | 19/12 17:27 · encomendante é responsável solidário, não contribuinte |
+MCQ | É contribuinte do Imposto de Importação: |
+A | (C) o destinatário de remessa postal internacional indicado pelo remetente. |
+O | (A) o transportador, no extravio de mercadoria declarada e não chegada. |
+O | (B) o encomendante da mercadoria importada por trading contratada por ele. |
+O | (D) o depositário, no extravio de mercadoria em armazém. |
+O | (E) o beneficiário do entreposto aduaneiro, ao receber a mercadoria para armazenar. |
+I | Você marcou B; gabarito C. Causa: chute. O II tem só três contribuintes: o importador, o destinatário de remessa postal indicado pelo remetente e o adquirente de mercadoria entrepostada. O encomendante predeterminado é responsável solidário, não contribuinte; transportador e depositário são responsáveis; o beneficiário do entreposto não é contribuinte, quem é contribuinte é o adquirente. Fonte: P2 - Legislação Aduaneira.md:1032-1035 (RA, arts. 104 a 106). [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] |
+
+T | 19/12 17:27 · suspensão e isenção = SECEX; restituição = RFB |
+MCQ | Sobre as modalidades clássicas de drawback, é correto afirmar que: |
+A | (A) suspensão e isenção são concedidas pela SECEX, por ato concessório; a restituição, pela RFB. |
+O | (B) suspensão e restituição são concedidas pela RFB, por ato concessório. |
+O | (C) a restituição, ou reposição de estoque, é a modalidade-padrão do regime. |
+O | (D) a suspensão permite repor o estoque na mesma quantidade dos insumos usados. |
+O | (E) todas as modalidades são concedidas pela RFB. |
+I | Você marcou B; gabarito A. Causa: chute. No drawback, suspensão e isenção são concedidas pela SECEX, por ato concessório; a restituição, pouco usada, pela RFB. A suspensão é a modalidade-padrão; a isenção é a que repõe o estoque. A alternativa B junta suspensão com restituição na RFB. Fonte: P2 - Legislação Aduaneira.md:4079 (RA, arts. 386, 393 e 397). [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] |
+
+T | 19/12 17:48 · peças de manutenção de transporte internacional, sem cobertura cambial, 5 anos |
+MCQ | O depósito afiançado é o regime que permite: |
+A | (E) estocar, com suspensão, materiais importados sem cobertura cambial para manutenção e reparo de veículos de empresa de transporte comercial internacional, por até 5 anos. |
+O | (A) armazenar mercadoria estrangeira à espera de comprador, com cobertura cambial. |
+O | (B) estocar peças para manutenção de embarcações de qualquer empresa nacional, por 1 ano. |
+O | (C) vender a passageiros em viagem internacional, com isenção. |
+O | (D) importar bens para industrializar e exportar, sob controle informatizado. |
+I | Você marcou A; gabarito E. Causa: chute. O depósito afiançado é o estoque de peças das companhias de transporte internacional: materiais importados sem cobertura cambial para manutenção e reparo de embarcação ou aeronave de empresa autorizada ao transporte comercial internacional, com suspensão, por até 5 anos. Na prática, só existem os das companhias aéreas. A alternativa A descreve o entreposto aduaneiro (estoque à espera de comprador); C é a loja franca e D, o RECOF. Fonte: P2 - Legislação Aduaneira.md:5039 e 5045 (RA, arts. 488 e 490). [[P2 - Legislação Aduaneira#Depósito afiançado (RA, arts. 488 a 492)]] |
+
+T | 19/12 17:48 · tributos normais; isenção só de AFRMM e CIDE |
+MCQ | A microempresa Beta, optante pelo Simples, importa mercadorias por via marítima. É correto afirmar que: |
+A | (B) paga os tributos da importação normalmente, mas fica isenta do AFRMM e da CIDE-Combustíveis. |
+O | (A) fica isenta de todos os tributos na importação. |
+O | (C) paga só o II, e os demais tributos vêm no DAS. |
+O | (D) fica isenta do II, mas paga o AFRMM. |
+O | (E) na exportação, fica isenta do Imposto de Exportação. |
+I | Você marcou C; gabarito B. Causa: chute. O Simples não alcança a importação: os tributos aduaneiros são cobrados normalmente, fora do DAS, com isenção só do AFRMM e da CIDE-Combustíveis (LC 123, art. 13, § 3º). Na exportação, a receita é segregada para reduzir o Simples, mas o IE incide normalmente. A alternativa C põe no DAS o que a lei deixa fora. Fonte: P2 - Legislação Aduaneira.md:2165 (LC 123/2006, art. 13, § 1º e § 3º). [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] |
+
+T | 19/12 17:48 · 50% só sobre o excedente da cota |
+MCQ | Um viajante chega de avião com bens de US$ 2.500 sujeitos à cota. No regime de tributação especial da bagagem: |
+A | (E) paga II de 50% sobre US$ 1.500, o que excede a cota de US$ 1.000. |
+O | (A) paga II de 60% sobre US$ 2.500. |
+O | (B) paga II, IPI e ICMS sobre o excedente. |
+O | (C) paga II de 50% sobre US$ 2.000, porque a cota terrestre é de US$ 500. |
+O | (D) fica isento, porque bens de viajante são sempre de uso pessoal. |
+I | Você marcou A; gabarito E. Causa: chute. A bagagem cai no Regime de Tributação Especial: só II, a 50%, e só sobre o que exceder a cota. A cota é de US$ 1.000 por via aérea ou marítima e de US$ 500 por via terrestre, fluvial ou lacustre. 2.500 − 1.000 = 1.500 × 50%. A alternativa A usa os 60% do RTS (remessa postal) sobre o valor total. Fonte: P2 - Legislação Aduaneira.md:1128 (RA, art. 101; IN RFB 1.059/2010). [[P2 - Legislação Aduaneira#II: regimes de tributação simplificada, especial e unificada]] |
+
+T | 19/12 18:14 · tráfego local e exclusivo de veículos matriculados nelas |
+MCQ | Nas cidades fronteiriças, o RA admite o alfandegamento de pontos de fronteira: |
+A | (C) para o tráfego local e exclusivo de veículos matriculados nessas cidades. |
+O | (A) para qualquer veículo, de qualquer procedência. |
+O | (B) só para veículos de transporte de carga internacional. |
+O | (D) só para pedestres, sem veículos. |
+O | (E) mediante concessão a empresa privada. |
+I | Você marcou B; gabarito C. Causa: chute. Nas cidades fronteiriças (as cidades-gêmeas da fronteira), o RA admite pontos de fronteira alfandegados para o tráfego local e exclusivo de veículos matriculados nessas cidades, e as autoridades podem manter cadastro de quem cruza a fronteira habitualmente. A ideia é o vaivém da vida local, não a carga internacional (B). Fonte: P2 - Legislação Aduaneira.md:299 (RA, art. 14). [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] |
+
+T | 19/12 18:14 · registrada a declaração, perde a espontaneidade até o desembaraço |
+MCQ | A importadora Psi registrou a declaração de importação e, antes do desembaraço, informou à RFB um erro de classificação, pagando a diferença com juros. Essa denúncia: |
+A | (D) não é espontânea, porque foi apresentada no curso do despacho, antes do desembaraço. |
+O | (A) é espontânea, porque não havia termo de início de fiscalização. |
+O | (B) é espontânea, porque veio acompanhada do pagamento com juros. |
+O | (C) só seria espontânea se feita depois do desembaraço. |
+O | (E) é espontânea, porque o registro da declaração não é procedimento fiscal. |
+I | Você marcou A; gabarito D. No aduaneiro, o despacho já é procedimento fiscal: registrada a declaração, o importador perde a espontaneidade até o desembaraço. Não precisa de termo de início, por isso a A erra. É a regra do CTN, art. 138, aplicada ao despacho: denúncia depois de iniciado o procedimento não exclui a responsabilidade. Fonte: P2 - Legislação Aduaneira.md:538 (RA, art. 683, § 1º, I). [[P2 - Legislação Aduaneira#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]] |

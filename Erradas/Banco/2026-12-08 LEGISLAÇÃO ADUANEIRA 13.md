@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-12-12
+situacao: dominado
+volta_em: 2026-12-26
 erros_heading: 2
 ---
 # prevalece o conhecimento, com correção de ofício do manifesto

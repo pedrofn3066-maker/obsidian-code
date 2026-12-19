@@ -8,6 +8,99 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 19/12
+
+> [!question]- 19/12/2026 · P2 - Legislação Aduaneira · encomendante é responsável solidário, não contribuinte (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Contribuintes do II, só três: ==importador==, ==destinatário de remessa postal== e ==adquirente de mercadoria entrepostada==. Transportador e depositário são responsáveis; encomendante e adquirente por conta e ordem são solidários.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Papel | Quem |
+> > | --- | --- |
+> > | Contribuinte (art. 104) | importador; destinatário de remessa postal; adquirente de entrepostada |
+> > | Responsável (art. 105) | transportador; depositário |
+> > | Solidário (art. 106) | encomendante predeterminado; adquirente por conta e ordem; representante do transportador estrangeiro; OTM etc. |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] — P2 - Legislação Aduaneira.md:1032-1035 (RA, arts. 104 a 106)
+
+> [!question]- 19/12/2026 · P2 - Legislação Aduaneira · só no registro da DI; não incide na exportação (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Taxa do Siscomex: só no ==registro da DI==, nunca na exportação; valor ==específico== por declaração e por adição; reajuste só até a ==inflação oficial== (RE 1.258.934).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Taxa de Utilização do Siscomex]] — P2 - Legislação Aduaneira.md:1441-1444 (Lei 9.716/1998, art. 3º; RA, art. 306)
+
+> [!question]- 19/12/2026 · P2 - Legislação Aduaneira · base é o preço normal internacional, FOB; CIF é do II (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> IE: base = ==preço normal em livre concorrência internacional==, indicativo ==FOB==. CIF é do II (valor aduaneiro). Preço difícil de apurar: a CAMEX fixa critério ou pauta mínima.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] — P2 - Legislação Aduaneira.md:1491 (RA, art. 214)
+
+> [!question]- 19/12/2026 · P2 - Legislação Aduaneira · suspensão e isenção = SECEX; restituição = RFB (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Drawback: ==suspensão== (padrão) e ==isenção== (reposição de estoque) pela ==SECEX==; ==restituição== pela ==RFB==. No IBS/CBS, só a suspensão suspende.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Modalidade | O que faz | Quem concede |
+> > | --- | --- | --- |
+> > | Suspensão | suspende tributos do insumo a exportar | SECEX |
+> > | Isenção | repõe o estoque do insumo já usado | SECEX |
+> > | Restituição | devolve tributos pagos | RFB |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] — P2 - Legislação Aduaneira.md:4079 (RA, arts. 386, 393 e 397)
+
+> [!question]- 19/12/2026 · P2 - Legislação Aduaneira · 50% só sobre o excedente da cota (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Bagagem = ==RTE==: só II, ==50% sobre o excedente==; cota de ==US$ 1.000== (aérea/marítima) e US$ 500 (terrestre). Remessa = RTS, 60% em regra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Regime | Para quê | Alíquota |
+> > | --- | --- | --- |
+> > | RTS (art. 99) | remessa postal e encomenda aérea | 60% em regra (com as faixas do Remessa Conforme) |
+> > | RTE (art. 101) | bagagem | 50% sobre o excedente da cota |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: regimes de tributação simplificada, especial e unificada]] — P2 - Legislação Aduaneira.md:1128 (RA, art. 101; IN RFB 1.059/2010)
+
+> [!question]- 19/12/2026 · P2 - Legislação Aduaneira · tributos normais; isenção só de AFRMM e CIDE (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Simples na importação: tributos ==normais, fora do DAS==; isenção ==só de AFRMM e CIDE-Combustíveis==. Na exportação, o IE incide normalmente.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] — P2 - Legislação Aduaneira.md:2165 (LC 123/2006, art. 13, § 1º e § 3º)
+
+> [!question]- 19/12/2026 · P2 - Legislação Aduaneira · peças de manutenção de transporte internacional, sem cobertura cambial, 5 anos (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Depósito ==afiançado== = peças para ==manutenção de aeronave/embarcação== de empresa de transporte internacional, ==sem cobertura cambial==, até ==5 anos==. Estoque à espera de comprador é o entreposto.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Regime | Para quê |
+> > | --- | --- |
+> > | Entreposto | estocar à espera de comprador (consignação) |
+> > | Depósito afiançado | peças de manutenção de transporte internacional |
+> > | Loja franca | venda a viajantes |
+> > | RECOF | industrializar para exportar |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Depósito afiançado (RA, arts. 488 a 492)]] — P2 - Legislação Aduaneira.md:5039 e 5045 (RA, arts. 488 e 490)
+
+> [!question]- 19/12/2026 · P2 - Legislação Aduaneira · registrada a declaração, perde a espontaneidade até o desembaraço (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> Registrou a DI/DUIMP: ==sem espontaneidade até o desembaraço== (RA, art. 683, § 1º, I). O despacho conta como procedimento fiscal, sem precisar de termo de início.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]] — P2 - Legislação Aduaneira.md:538 (RA, art. 683, § 1º, I)
+
+> [!question]- 19/12/2026 · P2 - Legislação Aduaneira · tráfego local e exclusivo de veículos matriculados nelas (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> Cidades fronteiriças: ponto de fronteira alfandegado para ==tráfego local e exclusivo== de ==veículos matriculados nelas==, com cadastro de quem cruza com frequência (RA, art. 14).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] — P2 - Legislação Aduaneira.md:299 (RA, art. 14)
+
 ### 17/12
 
 > [!question]- 17/12/2026 · P2 - Legislação Aduaneira · prazo conta do desembaraço; tributos, do registro da admissão (análise enxuta do lote P1 da /slot S2)

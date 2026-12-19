@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "2"
 situacao: ainda errando
-volta_em: 2026-12-19
+volta_em: 2026-12-20
 erros_heading: 7
 ---
 # mercado comum fora do art. XXIV (3ª vez no dia)
