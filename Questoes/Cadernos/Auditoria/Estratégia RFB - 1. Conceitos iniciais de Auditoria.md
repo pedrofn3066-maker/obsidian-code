@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 953308741
 caderno: "Estratégia RFB · 1. Conceitos iniciais de Auditoria"
 materia: Auditoria
-questoes: 24
+questoes: 25
 banca: "FGV"
-bancas: {"FGV": 24}
+bancas: {"FGV": 25}
 ano_min: 2010
 ano_max: 2024
-fiscal_pct: 58
+fiscal_pct: 60
 fonte: "inbox/RFB/Auditoria/md/1. Conceitos iniciais de Auditoria.md"
 pontos: "[[Questoes/Cadernos/Auditoria/Estratégia RFB - 1. Conceitos iniciais de Auditoria]]"
 ---
@@ -17,15 +17,13 @@ pontos: "[[Questoes/Cadernos/Auditoria/Estratégia RFB - 1. Conceitos iniciais d
 
 Questões FGV do PDF do curso (`inbox/RFB/Auditoria/md/1. Conceitos iniciais de Auditoria.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 24. No mapa de headings: 0.
+Questões: 25. No mapa de headings: 25.
 
-## (sem heading) (24)
+## Objetivo da auditoria e responsabilidade pelas demonstrações (NBC TA 200, itens 3 e 4) (7)
 
 ### Q1 · #1550741106 · FGV Auditor Fiscal Tributário da Receita Municipal (SMF Cuiabá/MT) 2016 · sem resposta
 
 *Secretaria Municipal de Fazenda de Cuiabá (MT)* · p. 27
-
-1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
 
 De acordo com a NBC 200, Objetivos Gerais do Auditor Independente e a Condução da Auditoria em Conformidade com as
 Normas de Auditoria, assinale a opção que indica os objetivos gerais do auditor ao conduzir a auditoria das demonstrações
@@ -53,6 +51,169 @@ Gabarito: **A**
 > vimos que o auditor busca segurança razoável a esse respeito.
 > Gabarito: “A”.
 
+### Q4 · #7074572023 · FGV SEFAZ AM 2022 · sem resposta
+
+*SEFAZ AM* · p. 49
+
+O objetivo da auditoria é aumentar o grau de confiança nas demonstrações contábeis, por parte
+dos usuários.
+De acordo com a NBC TA 200 (R1) – Objetivos Gerais do Auditor Independente e a Condução
+da Auditoria em Conformidade com Normas de Auditoria, este objetivo é alcançado mediante
+expressão de uma opinião de que
+
+- **A)** as práticas contábeis foram auditadas em sua totalidade.
+- **B)** o controle interno é confiável e suficiente para o porte da entidade.
+- **C)** não foram identificadas evidências relacionadas a casos de fraude ou erro durante o processo de auditoria.
+- **D)** as demonstrações contábeis foram elaboradas, em todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro aplicável. ✅
+- **E)** a entidade trabalhou em conjunto com os auditores, oferecendo o suporte necessário para que o trabalho fosse concluído com sucesso.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> relevantes, em conformidade com uma estrutura de relatório financeiro aplicável (...).
+> Gabarito, portanto, só pode ser a letra D.
+
+### Q5 · #4001617546 · FGV Inspetor e Analista - Mercado de Capitais 1, 2 e 4 (CVM) 2024 · sem resposta
+
+*Comissão de Valores Mobiliários* · p. 141
+
+A NBC TA 200 estabelece que o auditor deve exprimir opinião sobre se as demonstrações contábeis foram elaboradas, em
+todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro aplicável. Consoante essa norma,
+capacita o auditor a formar essa opinião a
+
+- **A)** supervisão geral dos trabalhos de auditoria.
+- **B)** segurança indiscutível de que as demonstrações contábeis como um todo estão livres de distorção relevante.
+- **C)** auditoria conduzida em conformidade com as normas de auditoria e exigências éticas relevantes. ✅
+- **D)** certeza de que as demonstrações contábeis como um todo estão livres de distorção relevante, desde que não causadas por fraude ou erro.
+- **E)** obtenção de evidência de auditoria apropriada e suficiente para reduzir a zero o risco de auditoria.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Ao tratar do objetivo da auditoria, visto na questão anterior, a NBC TA 200 nos ensina, ainda, que a auditoria
+> conduzida em conformidade com as normas de auditoria e exigências éticas relevantes capacita o auditor a
+> formar essa opinião.
+> A emissão da opinião, referida no trecho acima, é o que permite ao auditor alcançar o objetivo da auditoria.
+> Gabarito: “C”.
+
+### Q14 · #62120766 · FGV Consultor Legislativo - Especialidade: Assessoramento em Orçamentos (ALE-RO) 2018 · sem resposta
+
+*Assembleia Legislativa do Estado de Rondônia* · p. 184
+
+Assinale a opção que indica o objetivo da auditoria de acordo com a NBC TA 200 - Objetivos Gerais do Auditor
+Independente e a Condução da Auditoria.
+
+- **A)** Detectar fraudes.
+- **B)** Prevenir fraudes.
+- **C)** Corrigir erros.
+- **D)** Aumentar a qualidade das demonstrações contábeis.
+- **E)** Aumentar o grau de confiança nas demonstrações contábeis por parte dos usuários. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Como vimos na aula, de acordo com a NBC TA 200 (R1):
+> 3. O objetivo da auditoria é aumentar o grau de confiança nas demonstrações contábeis por parte dos
+> usuários. Isso é alcançado mediante a expressão de uma opinião pelo auditor sobre se as demonstrações contábeis
+> foram elaboradas, em todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro
+> aplicável (...).
+> Prevenir e detectar fraudes e erros é responsabilidade principal dos responsáveis pela governança em conjunto com a
+> administração da entidade. Corrigir, efetivamente, erros também não é responsabilidade d o auditor (nesse caso, ele
+> pode até sugerir alguma correção). Finalmente, quem assegura a qualidade das demonstrações é que as elabora
+> propriamente (administração da entidade e, quando aplicável, responsáveis pela governança).
+>
+> Gabarito: “E”.
+
+### Q16 · #1135218745 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
+
+*Controladoria-Geral do Estado do Maranhão* · p. 186
+
+A respeito da Auditoria Independente, analise as afirmativas a seguir.
+I. A opinião do auditor expressa se as demonstrações contábeis estão apresentadas adequadamente, em todos os aspectos
+relevantes, em conformidade com a estrutura de relatório financeiro.
+II. A auditoria conduzida em conformidade com as normas de auditoria e as exigências éticas relevantes capacita o auditor a
+formar opinião sobre as demonstrações contábeis.
+III. A auditoria em conformidade com as normas de auditoria é conduzida com base na premissa de que a administração e,
+quando apropriado, os responsáveis pela governança têm conhecimento de certas responsabilidades que são fundamentais
+para a condução da auditoria.
+Assinale:
+
+- **A)** se somente a afirmativa I estiver correta.
+- **B)** se somente a afirmativa II estiver correta.
+- **C)** se somente as afirmativas I e III estiverem corretas.
+- **D)** se somente as afirmativas II e III estiverem corretas.
+- **E)** se todas as afirmativas estiverem corretas. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vejamos mais uma vez o objetivo da auditoria, previsto na NBC TA 200 (R1):
+> 3. O objetivo da auditoria é aumentar o grau de confiança nas demonstrações contábeis por parte dos usuários.
+> Isso é alcançado mediante a expressão de uma opinião pelo auditor sobre se as demonstrações contábeis foram
+> elaboradas, em todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro
+> aplicável (Item I verdadeiro). No caso da maioria das estruturas conceituais para fins gerais, essa opinião
+>
+> expressa se as demonstrações contábeis estão apresentadas adequadamente, em todos os aspectos relevantes,
+> em conformidade com a estrutura de relatório financeiro. A auditoria conduzida em conformidade com as
+> normas de auditoria e exigências éticas relevantes capacita o auditor a formar essa opinião (Item II verdadeiro).
+> Segue a NBC TA 200 (R1):
+> 4. As demonstrações contábeis sujeitas à auditoria são as da entidade, elaboradas pela sua administração, com
+> supervisão geral dos responsáveis pela governança. As NBCs TA não impõem responsabilidades à administração
+> ou aos responsáveis pela governança e não se sobrepõe às leis e regulamentos que governam as suas
+> responsabilidades. Contudo, a auditoria em conformidade com as normas de auditoria é conduzida com base na
+> premissa de que a administração e, quando apropriado, os responsáveis pela governança têm conhecimento de
+> certas responsabilidades que são fundamentais para a condução da auditoria (Item III verdadeiro). A auditoria
+> das demonstrações contábeis não exime dessas responsabilidades a administração ou os responsáveis pela
+> governança.
+> Gabarito: “E”.
+
+### Q17 · #420852395 · FGV Auditor do Tesouro Municipal - Auditoria (Pref Recife/PE) 2014 · sem resposta
+
+*Prefeitura de Recife (PE)* · p. 187
+
+O auditor, ao expressar opinião de que as demonstrações contábeis foram elaboradas, em todos os aspectos relevantes, em
+conformidade com uma estrutura de relatório financeiro aplicável, produz o seguinte efeito:
+
+- **A)** revela as distorções do planejamento da auditoria das demonstrações contábeis.
+- **B)** reduz os riscos de auditoria das demonstrações contábeis o que gera segurança para os usuários.
+- **C)** proporciona o aumento de evidências de auditoria das demonstrações contábeis.
+- **D)** aumenta o grau de confiança nas demonstrações contábeis por parte dos usuários. ✅
+- **E)** assegura que os objetivos operacionais desejados pela administração foram alcançados.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vejam como a banca explora o mesmo conceito! Ora, a emissão de opinião pelo auditor sobre a adequação das
+> demonstrações à estrutura aplicável é o meio pelo qual o objetivo da auditoria (aumentar o grau de confiança das
+> demonstrações contábeis por parte dos usuários) é atingido!
+> As demais assertivas carecem totalmente de previsão normativa.
+> Gabarito: “D”.
+
+### Q22 · #1672944738 · FGV Analista Judiciário - Auditor (TJ PI) 2015 · sem resposta
+
+*Tribunal de Justiça do Estado do Piauí* · p. 190
+
+O objetivo da auditoria ao examinar as demonstrações financeiras é expressar uma opinião sobre suas propriedades e
+assegurar que elas representem adequadamente a posição patrimonial e financeira. Nesse contexto, a responsabilidade pela
+elaboração das demonstrações financeiras é da:
+
+- **A)** administração da entidade; ✅
+- **B)** auditoria independente;
+- **C)** auditoria interna;
+- **D)** contabilidade;
+- **E)** gerência financeira.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Questão traz uma tentativa “clássica” de confusão aos candidatos menos atentos (não é o seu caso). A
+> responsabilidade pela elaboração das demonstrações financeiras é da administração da entidade, com auxílio dos
+> responsáveis pela governança. Cabe ao auditor, por outro lado, avaliar e emitir opinião acerca da adequação dessas
+> demonstrações.
+> Gabarito: “A”.
+
+## Normas Profissionais do Auditor Independente (6)
+
 ### Q2 · #4001163121 · FGV Técnico de Arrecadação de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
 
 *Secretaria de Estado da Fazenda do Amazonas* · p. 38
@@ -63,7 +224,7 @@ da condução de auditoria de demonstrações contábeis, listados a seguir, à 
 
 - **A)** Integridade.
 - **B)** Honestidade. ✅
-- **C)** Objetividade. 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
+- **C)** Objetividade.
 - **D)** Confidencialidade.
 - **E)** Competência e zelo profissional.
 
@@ -97,7 +258,6 @@ Gabarito: **B**
 > A20. O ceticismo profissional inclui estar alerta, por exemplo, a:
 > • evidências de auditoria que contradigam outras evidências obtidas;
 >  Ceticismo profissional e Julgamento Profissional
-> 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
 >
 > • informações que coloquem em dúvida a confiabilidade dos documentos e respostas
 > a indagações a serem usadas como evidências de auditoria;
@@ -111,6 +271,7 @@ Gabarito: **B**
 > •uso inadequado de premissas ao determinar a natureza, a época e a extensão dos
 > procedimentos de auditoria e ao avaliar os resultados destes.
 > Esclarecendo: o auditor deve manter o ceticismo para EVITAR as situações acima, ou
+> seja, reduzir o risco de elas venham a ocorrer.
 > […]
 
 ### Q3 · #4000900130 · FGV Auditor Fiscal Tributário (Pref Paulínia/SP) 2021 · sem resposta
@@ -149,7 +310,6 @@ Gabarito: **A**
 > para a auditoria.
 > Gabarito: “A”.
 > 1.4 Questões Resolvidas e Comentadas
-> 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
 >
 > #VamosPraticar#Questões Resolvidas e Comentadas
 > 1. (FGV / SEFAZ AM / 2022)
@@ -176,32 +336,155 @@ Gabarito: **A**
 > Gabarito: “D”.
 > 2. (FGV / SEFAZ AM / 2022)
 > De acordo com a NBC TA 200 (R1) – Objetivos Gerais do Auditor Independente e a Condução
+> da Auditoria em Conformidade com Normas de Auditoria, os princípios fundamentais de ética
 > […]
 
-### Q4 · #4001617546 · FGV Inspetor e Analista - Mercado de Capitais 1, 2 e 4 (CVM) 2024 · sem resposta
+### Q8 · #4001587596 · FGV Consultor Legislativo - Orçamento e Finanças Públicas (CM Fortaleza/CE) 2024 · sem resposta
 
-*Comissão de Valores Mobiliários* · p. 141
+*Câmara Municipal de Fortaleza (CE)* · p. 177
 
-A NBC TA 200 estabelece que o auditor deve exprimir opinião sobre se as demonstrações contábeis foram elaboradas, em
-todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro aplicável. Consoante essa norma,
-capacita o auditor a formar essa opinião a
+De acordo com a NBC TA Estrutura Conceitual - Estrutura Conceitual para Trabalhos de Asseguração, o controle de
+qualidade em firmas que executam trabalhos de asseguração, e a conformidade com os princípios éticos, é amplamente
+reconhecido como sendo de interesse público e parte integrante dos trabalhos de asseguração de alta qualidade.
+Deste modo, os membros da equipe e o revisor de controle de qualidade devem seguir, entre outros, o princípio ético da
+integridade, o qual requer que eles
 
-- **A)** supervisão geral dos trabalhos de auditoria.
-- **B)** segurança indiscutível de que as demonstrações contábeis como um todo estão livres de distorção relevante.
-- **C)** auditoria conduzida em conformidade com as normas de auditoria e exigências éticas relevantes. ✅
-- **D)** certeza de que as demonstrações contábeis como um todo estão livres de distorção relevante, desde que não causadas por fraude ou erro.
-- **E)** obtenção de evidência de auditoria apropriada e suficiente para reduzir a zero o risco de auditoria.
+- **A)** ajam de forma diligente e de acordo com os padrões técnicos e profissionais aplicáveis.
+- **B)** sejam diretos e honestos em todos os relacionamentos profissionais e comerciais. ✅
+- **C)** não realizem uma atividade profissional se uma circunstância ou relação influenciar, de forma indevida, o seu julgamento com relação a essa atividade.
+- **D)** não comprometam seu julgamento profissional ou comercial devido a comportamento tendencioso, a conflito de interesses ou a influência indevida de outros.
+- **E)** mantenham conhecimento profissional e habilidade no nível necessário para assegurar que o cliente receba serviço profissional competente, com base em padrões técnicos e profissionais atuais e legislação relevante.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Os princípios fundamentais de ética profissional são: objetividade, integridade, confidencialidade, comportamento ou
+> conduta profissional e competência/zelo profissional.
+> A integridade requer que o profissional da contabilidade seja direto e honesto em todas as relações profissionais e
+> comerciais.
+> Logo, nosso gabarito é a letra B. As letras A e E dizem respeito à competência profissional e devido zelo. As letras C e
+> D versam sobre a objetividade.
+> Gabarito: “B”.
+
+### Q11 · #4001799479 · FGV Analista Legislativo - Contador (CD) 2023 · sem resposta
+
+*Câmara dos Deputados* · p. 179
+
+Durante a realização dos trabalhos de auditoria, o auditor independente José se apaixonou por Maria, que ocupava cargo de
+gestão na empresa auditada, e com ela iniciou um relacionamento amoroso.
+Para não prejudicar Maria em seu emprego, e por influência dela, José deixou de incluir evidências que poderiam subsidiar
+a emissão de opinião adversa.
+Considerando a situação hipotética narrada e os princípios fundamentais de ética profissional aplicáveis aos
+auditores independentes, é correto afirmar que José não observou o princípio da(o)
+
+- **A)** objetividade. ✅
+- **B)** integridade.
+- **C)** zelo profissional.
+- **D)** confidencialidade.
+- **E)** eficiência.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> No caso em tela, José deixou de agir conforme suas próprias convicções, ou seja, deixou de exercer seu julgamento
+> profissional, em função de influência indevida (nesse caso, de Maria, por quem se apaixonou).
+> Pelo exposto, José deixou de observar o princípio da objetividade, segundo o qual deve-se exercer julgamentos
+> profissional ou comercial sem que seja comprometido por: (i) comportamento tendencioso; (ii) conflito de interesses;
+> ou (iii) influência indevida de, ou confiança indevida, em pessoas, organizações, tecnologia ou outros fatores.
+>
+> Gabarito: “A”.
+
+### Q24 · #61999970 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá/MT) 2016 · sem resposta
+
+*Prefeitura de Cuiabá (MT)* · p. 192
+
+Os princípios fundamentais de ética profissional, quando da condução de auditoria de demonstrações contábeis, estão
+implícitos no Código de Ética Profissional do Contabilista e na NBC PA 01, que trata do controle de qualidade.
+Assinale a opção que indica alguns dos princípios fundamentais da ética profissional relevantes para o auditor de acordo com
+a norma vigente no Brasil.
+
+- **A)** Competência, comportamento profissional e tempestividade.
+- **B)** Conduta profissional, zelo e representatividade.
+- **C)** Integridade, objetividade e confidencialidade. ✅
+- **D)** Representatividade, objetividade e tempestividade.
+- **E)** Comportamento profissional, confidencialidade e transparência.
 
 Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
-> Ao tratar do objetivo da auditoria, visto na questão anterior, a NBC TA 200 nos ensina, ainda, que a auditoria
-> conduzida em conformidade com as normas de auditoria e exigências éticas relevantes capacita o auditor a
-> formar essa opinião.
-> A emissão da opinião, referida no trecho acima, é o que permite ao auditor alcançar o objetivo da auditoria.
+> Segundo item A17, da NBC TA 200(R1), “os princípios fundamentais de ética profissional relevantes para o auditor
+> quando da condução de auditoria de demonstrações contábeis estão implícitos no Código de Ética Profissional do
+> Contabilista e na NBC PA 01, que trata do controle de qualidade. Esses princípios estão em linha com os princípios
+> do Código de Ética do IFAC, cujo cumprimento é exigido dos auditores. Esses princípios são: ”
+> (a) Integridade;
+> (b) Objetividade;
+> (c) Competência e zelo profissional;
+> (d) Confidencialidade; e
+> (e) Comportamento (ou conduta) profissional.
 > Gabarito: “C”.
 
-### Q5 · #4001623095 · FGV Analista Legislativo III - Contador (ALE SC) 2024 · sem resposta
+### Q25 · #1136613872 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
+
+*Controladoria-Geral do Estado do Maranhão* · p. 192
+
+As alternativas a seguir apresentam princípios fundamentais do Código de Ética Profissional do Contabilista, quando da
+condução de auditoria de demonstrações contábeis, à exceção de uma. Assinale-a.
+
+- **A)** Integridade.
+- **B)** Objetividade.
+- **C)** Competência e zelo profissional.
+- **D)** Confidencialidade.
+- **E)** Compromisso comportamental. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A única assertiva que não representa um princípio fundamental de ética profissional é a letra E (compromisso
+> comportamental). Vejamos mais uma vez:
+>
+> Gabarito: “E”.
+> 1.4.3 Questões Comentadas - Conceitos Iniciais - Vunesp
+> #Vamospraticar
+> 4.      (VUNESP / Pref. Guaratinguetá – 2022)
+> Sobre as responsabilidades do auditor independente, é correto afirmar que ele
+> a) deve utilizar-se de ceticismo profissional para a avaliação crítica das evidências.
+> b) é o corresponsável, juntamente com a administração da entidade, pela conclusão de
+> asseguração emitida juntamente com a administração.
+> c) necessita buscar a existência de fraudes como finalidade precípua do seu trabalho.
+> d) precisa usar julgamento profissional como justificativa para decisões que não são
+> suportadas pelos fatos e circunstâncias ou por evidências apropriadas e suficientes.
+> e) recebe da administração da entidade auditada o escopo, a natureza, a época e a
+> extensão para os procedimentos de asseguração.
+> Comentários
+> O ceticismo profissional é a postura que inclui uma mente questionadora e alerta para
+> condições que possam indicar possível distorção devido a erro ou fraude e uma avaliação
+> crítica das evidências de auditoria.
+> Questões Resolvidas e Comentadas
+>
+> Pelo exposto, nosso gabarito é a letra A. Vejamos as demais:
+> A conclusão da auditoria, que é um trabalho de asseguração, é de responsabilidade
+> exclusiva do auditor – Letra B ERRADA.
+> A responsabilidade principal, ou precípua, pela prevenção e detecção de fraudes e erros
+> NÃO é do auditor, mas sim dos responsáveis pela governança em conjunto com a
+> administração da entidade – Letra C ERRADA.
+> O auditor precisa usar o julgamento profissional ao longo de toda auditoria. No entanto, o
+> julgamento profissional não deve ser usado como justificativa para decisões que, de
+> outra forma, não são sustentados pelos fatos e circunstâncias do trabalho nem por
+> evidência de auditoria apropriada e suficiente – Letra D ERRADA.
+> Quem determina o escopo, a natureza, a época e a extensão dos procedimentos da
+> auditoria é o próprio auditor – Letra E ERRADA.
+> Gabarito: “A”.
+> 10.  (VUNESP / An. Legislativo – CMSJC / Contador – 2018)
+> A auditoria independente
+> a) observa as normas escritas por especialistas internos da entidade auditada, que são
+> considerados parte da equipe de trabalho.
+> b) aumenta a credibilidade das demonstrações contábeis.
+> c) atua conforme as diretrizes estabelecidas pela administração da entidade auditada.
+> […]
+
+## Asseguração razoável, limitações inerentes e abstenção (NBC TA 200, itens 5 e 12) (2)
+
+### Q6 · #4001623095 · FGV Analista Legislativo III - Contador (ALE SC) 2024 · sem resposta
 
 *Assembleia Legislativa do Estado de Santa Catarina* · p. 175
 
@@ -235,7 +518,40 @@ Gabarito: **C**
 > A letra E está incorreta.
 > Letras D e E: CERTAS, conforme apresentado anteriormente.
 
-### Q6 · #4001623115 · FGV Analista Legislativo III - Contador (ALE SC) 2024 · sem resposta
+### Q21 · #1635818151 · FGV Agente de Fiscalização - Administração (TCM SP) 2015 · sem resposta
+
+*Tribunal de Contas do Município de São Paulo* · p. 190
+
+Ao elaborar um contrato com uma empresa de auditoria independente, a entidade que seria auditada pela primeira vez incluiu
+no contrato uma cláusula acerca do trabalho a ser feito. A cláusula mencionava que, após o trabalho, o parecer deveria
+assegurar de forma incontestável que as demonstrações contábeis estão livres de distorção relevante devido a fraude ou erro.
+Essa cláusula é considerada inadequada em decorrência do(a):
+
+- **A)** limitação do escopo da auditoria;
+- **B)** limitação inerente à auditoria; ✅
+- **C)** risco de distorção relevante;
+- **D)** risco de controle;
+- **E)** risco inerente.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Não poderia, jamais, um contrato pré-estabelecer cláusula que garanta um parecer limpo, ou seja, que ateste (de forma
+> incontestável) que as demonstrações estão livres de distorção relevante devido à fraude e erro. Vejamos o que diz a
+> NBC TA 200 (R1) a esse respeito:
+> A47. O auditor não é obrigado e não pode reduzir o risco de auditoria a zero, e, portanto, não pode obter segurança
+> absoluta de que as demonstrações contábeis estão livres de distorção relevante devido a fraude ou erro. Isso porque
+> uma auditoria tem limitações inerentes, e, como resultado, a maior parte das evidências de auditoria que propiciam
+> ao auditor obter suas conclusões e nas quais baseia a sua opinião são persuasivas ao invés de conclusivas. As
+> limitações inerentes de uma auditoria originam-se da:
+> ∙ natureza das informações contábeis;
+> ∙ natureza dos procedimentos de auditoria; e
+> ∙ necessidade de que a auditoria seja conduzida dentro de um período de tempo razoável e a um custo razoável.
+> Gabarito: “B”.
+
+## 1. MATERIALIDADE E RELEVÂNCIA DE AUDITORIA (1)
+
+### Q7 · #4001623115 · FGV Analista Legislativo III - Contador (ALE SC) 2024 · sem resposta
 
 *Assembleia Legislativa do Estado de Santa Catarina* · p. 176
 
@@ -257,40 +573,14 @@ Gabarito: **E**
 > Em auditoria, as distorções, incluindo omissões, são consideradas relevantes quando for razoável esperar que elas
 > sejam capazes de influenciar as decisões econômicas dos usuários tomadas com base nas demonstrações. Trata-se de
 > algo subjetivo, ou seja, é questão de julgamento profissional do auditor.
-> 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
 >
 > Pelo exposto, o gabarito é a letra E. As demais são totalmente absurdas. Não se pode eliminar o risco de auditoria. As
 > distorções podem se originar tanto de fraude quanto de erro.
 > Gabarito: “E”.
 
-### Q7 · #4001587596 · FGV Consultor Legislativo - Orçamento e Finanças Públicas (CM Fortaleza/CE) 2024 · sem resposta
+## 2. RISCO DE AUDITORIA (2)
 
-*Câmara Municipal de Fortaleza (CE)* · p. 177
-
-De acordo com a NBC TA Estrutura Conceitual - Estrutura Conceitual para Trabalhos de Asseguração, o controle de
-qualidade em firmas que executam trabalhos de asseguração, e a conformidade com os princípios éticos, é amplamente
-reconhecido como sendo de interesse público e parte integrante dos trabalhos de asseguração de alta qualidade.
-Deste modo, os membros da equipe e o revisor de controle de qualidade devem seguir, entre outros, o princípio ético da
-integridade, o qual requer que eles
-
-- **A)** ajam de forma diligente e de acordo com os padrões técnicos e profissionais aplicáveis.
-- **B)** sejam diretos e honestos em todos os relacionamentos profissionais e comerciais. ✅
-- **C)** não realizem uma atividade profissional se uma circunstância ou relação influenciar, de forma indevida, o seu julgamento com relação a essa atividade.
-- **D)** não comprometam seu julgamento profissional ou comercial devido a comportamento tendencioso, a conflito de interesses ou a influência indevida de outros.
-- **E)** mantenham conhecimento profissional e habilidade no nível necessário para assegurar que o cliente receba serviço profissional competente, com base em padrões técnicos e profissionais atuais e legislação relevante.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Os princípios fundamentais de ética profissional são: objetividade, integridade, confidencialidade, comportamento ou
-> conduta profissional e competência/zelo profissional.
-> A integridade requer que o profissional da contabilidade seja direto e honesto em todas as relações profissionais e
-> comerciais.
-> Logo, nosso gabarito é a letra B. As letras A e E dizem respeito à competência profissional e devido zelo. As letras C e
-> D versam sobre a objetividade.
-> Gabarito: “B”.
-
-### Q8 · #4001670699 · FGV Inspetor - Perfil 1 - Mercado de Capitais (CVM) 2024 · sem resposta
+### Q9 · #4001670699 · FGV Inspetor - Perfil 1 - Mercado de Capitais (CVM) 2024 · sem resposta
 
 *Comissão de Valores Mobiliários* · p. 177
 
@@ -312,7 +602,7 @@ Gabarito: **B**
 >
 > Gabarito: “B”.
 
-### Q9 · #4001589612 · FGV Analista Legislativo - Auditoria e Controle Interno (AL TO) 2024 · sem resposta
+### Q10 · #4001589612 · FGV Analista Legislativo - Auditoria e Controle Interno (AL TO) 2024 · sem resposta
 
 *Assembleia Legislativa do Estado do Tocantins* · p. 178
 
@@ -337,43 +627,14 @@ Gabarito: **A**
 >
 > A letra B traz a definição do risco de auditoria. O risco de distorção relevante, ou seja, riscos inerente e de controle, é
 > que não podem ser controlados. A letra D está associada ao risco inerente. A letra E diz respeito ao risco do negócio,
-> 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
 >
 > que não faz parte do modelo do risco de auditoria.
 >
 > Gabarito: “A”.
 
-### Q10 · #4001799479 · FGV Analista Legislativo - Contador (CD) 2023 · sem resposta
+## Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16) (5)
 
-*Câmara dos Deputados* · p. 179
-
-Durante a realização dos trabalhos de auditoria, o auditor independente José se apaixonou por Maria, que ocupava cargo de
-gestão na empresa auditada, e com ela iniciou um relacionamento amoroso.
-Para não prejudicar Maria em seu emprego, e por influência dela, José deixou de incluir evidências que poderiam subsidiar
-a emissão de opinião adversa.
-Considerando a situação hipotética narrada e os princípios fundamentais de ética profissional aplicáveis aos
-auditores independentes, é correto afirmar que José não observou o princípio da(o)
-
-- **A)** objetividade. ✅
-- **B)** integridade.
-- **C)** zelo profissional.
-- **D)** confidencialidade.
-- **E)** eficiência.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> No caso em tela, José deixou de agir conforme suas próprias convicções, ou seja, deixou de exercer seu julgamento
-> profissional, em função de influência indevida (nesse caso, de Maria, por quem se apaixonou).
-> Pelo exposto, José deixou de observar o princípio da objetividade, segundo o qual deve-se exercer julgamentos
-> profissional ou comercial sem que seja comprometido por: (i) comportamento tendencioso; (ii) conflito de interesses;
-> ou (iii) influência indevida de, ou confiança indevida, em pessoas, organizações, tecnologia ou outros fatores.
->
-> Gabarito: “A”.
->
-> 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
-
-### Q11 · #4001361988 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
+### Q12 · #4001361988 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
 
 *Secretaria de Estado da Fazenda de Mato Grosso* · p. 180
 
@@ -415,171 +676,8 @@ Gabarito: **B**
 > 2022
 > FGV
 > Secretaria de Estado da Fazenda do Amazonas
-> 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
 
-### Q12 · #4000884999 · FGV Médico - Auditor (FUNSAÚDE CE) 2021 · sem resposta
-
-*Fundação Regional de Saúde do Estado do Ceará (CE)* · p. 182
-
-Em relação à auditoria externa, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa: ( ) O auditor
-externo deve examinar as demonstrações financeiras de acordo com as normas de auditoria.
-(  ) O auditor externo, no exercício de sua função, tem acesso a informações confidenciais da empresa.
-(  ) O auditor externo deve manter sigilo sobre as informações a que teve acesso durante o processo de auditoria.
-(  ) O auditor externo, no exercício funcional, não tem como objetivo principal detectar irregularidades.
-As afirmativas são, na ordem apresentada, respectivamente,
-
-- **A)** F – V – V – V.
-- **B)** V – F – V – V.
-- **C)** F – V – V – F.
-- **D)** V – V – V – V.
-- **E)** V – V – V – F. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Apesar de não se tratar de uma questão literal, podemos analisá-la com base nos ensinamentos da NBC TA 200.
-> Item I – verdadeiro. O papel do auditor é justamente examinar as demonstrações contábeis (ou financeiras) de acordo
-> com as normas para sobre elas emitir uma opinião.
-> Item II – verdadeiro. Obviamente o auditor, no decorrer de seu trabalho, tem acesso a informações da entidade da
-> mais variada natureza, desde coisas triviais até coisas mais sensíveis ou mesmo confidenciais. Tanto é verdade, que o
-> auditor deve observar o princípio da confidencialidade (ou sigilo), segundo o qual deve respeitar a confidencialidade
-> das informações obtidas em decorrência de relações profissionais e comerciais.
-> Item III – verdadeiro. O auditor deve observar o princípio da confidencialidade (ou sigilo), como comentado no item
-> anterior.
-> Item IV – falso (gabarito oficial). Apesar da banca ter dado como falso esse item, aqui eu tenho que discordar. No meu
-> entendimento, de fato, o objetivo do auditor externo não é detectar irregularidades. Penso que esse papel cabe à
-> própria entidade, que é auxiliada nesse processo pelo auditor interno (e não externo). De qualquer maneira, a banca
-> 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
->
-> manteve esse gabarito (triste ☹). Para forçar uma barra, no intuito de compreender o gabarito fornecido, se
-> entendermos a expressão “irregularidades” como “distorções relevantes”, aí de fato o item poderia estar falso, já que
-> um dos objetivos gerais do auditor é obter segurança razoável de que as demonstrações estão livres de distorção
-> relevante.
-> Gabarito: “E”.
-
-### Q13 · #62120766 · FGV Consultor Legislativo - Especialidade: Assessoramento em Orçamentos (ALE-RO) 2018 · sem resposta
-
-*Assembleia Legislativa do Estado de Rondônia* · p. 184
-
-Assinale a opção que indica o objetivo da auditoria de acordo com a NBC TA 200 - Objetivos Gerais do Auditor
-Independente e a Condução da Auditoria.
-
-- **A)** Detectar fraudes.
-- **B)** Prevenir fraudes.
-- **C)** Corrigir erros.
-- **D)** Aumentar a qualidade das demonstrações contábeis.
-- **E)** Aumentar o grau de confiança nas demonstrações contábeis por parte dos usuários. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Como vimos na aula, de acordo com a NBC TA 200 (R1):
-> 3. O objetivo da auditoria é aumentar o grau de confiança nas demonstrações contábeis por parte dos
-> usuários. Isso é alcançado mediante a expressão de uma opinião pelo auditor sobre se as demonstrações contábeis
-> foram elaboradas, em todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro
-> aplicável (...).
-> Prevenir e detectar fraudes e erros é responsabilidade principal dos responsáveis pela governança em conjunto com a
-> administração da entidade. Corrigir, efetivamente, erros também não é responsabilidade d o auditor (nesse caso, ele
-> pode até sugerir alguma correção). Finalmente, quem assegura a qualidade das demonstrações é que as elabora
-> propriamente (administração da entidade e, quando aplicável, responsáveis pela governança).
-> 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
->
-> Gabarito: “E”.
-
-### Q14 · #365274748 · FGV Analista de Desenvolvimento Econômico - Analista Estratégico de Participações (CODEMIG MG) 2015 · sem resposta
-
-*Companhia de Desenvolvimento Econômico de Minas Gerais* · p. 185
-
-A recusa da empresa Price Waterhouse Coopers em assinar o balanço da Petrobras entre outubro de 2014 e março de 2015
-provocou uma queda vertiginosa das ações da Petrobras. Essa perda no valor de mercado da companhia é um exemplo do
-que pode ocorrer em situações em que não são seguidas as boas práticas de governança corporativa. Entre essas práticas,
-está a publicação trimestral de balanços auditados. Para ratificar que as demonstrações financeiras reflitam adequadamente a
-realidade da empresa, e sejam assim devidamente aceitas pelo mercado, os balanços deverão ser auditados, em última
-instância, pelo seguinte órgão de auditoria e fiscalização:
-1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
-
-- **A)** Conselho Fiscal;
-- **B)** Comitê de Auditoria;
-- **C)** Auditoria Interna;
-- **D)** Auditoria Independente; ✅
-- **E)** Conselho de Administração.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> O objetivo da auditoria é aumentar o grau de confiança nas demonstrações. Isso é conseguido por meio de uma
-> opinião (emitida pelo auditor) sobre a adequação dessas demonstrações contábeis à estrutura aplicável, ou seja, a
-> auditoria independente é responsável por expressar sua opinião sobre se as demonstrações financeiras (ou contábeis)
-> refletem adequadamente a realidade da empresa (de acordo com as normas aplicáveis).
-> Gabarito: “D”.
-
-### Q15 · #1135218745 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
-
-*Controladoria-Geral do Estado do Maranhão* · p. 186
-
-A respeito da Auditoria Independente, analise as afirmativas a seguir.
-I. A opinião do auditor expressa se as demonstrações contábeis estão apresentadas adequadamente, em todos os aspectos
-relevantes, em conformidade com a estrutura de relatório financeiro.
-II. A auditoria conduzida em conformidade com as normas de auditoria e as exigências éticas relevantes capacita o auditor a
-formar opinião sobre as demonstrações contábeis.
-III. A auditoria em conformidade com as normas de auditoria é conduzida com base na premissa de que a administração e,
-quando apropriado, os responsáveis pela governança têm conhecimento de certas responsabilidades que são fundamentais
-para a condução da auditoria.
-Assinale:
-
-- **A)** se somente a afirmativa I estiver correta.
-- **B)** se somente a afirmativa II estiver correta.
-- **C)** se somente as afirmativas I e III estiverem corretas.
-- **D)** se somente as afirmativas II e III estiverem corretas.
-- **E)** se todas as afirmativas estiverem corretas. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vejamos mais uma vez o objetivo da auditoria, previsto na NBC TA 200 (R1):
-> 3. O objetivo da auditoria é aumentar o grau de confiança nas demonstrações contábeis por parte dos usuários.
-> Isso é alcançado mediante a expressão de uma opinião pelo auditor sobre se as demonstrações contábeis foram
-> elaboradas, em todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro
-> aplicável (Item I verdadeiro). No caso da maioria das estruturas conceituais para fins gerais, essa opinião
-> 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
->
-> expressa se as demonstrações contábeis estão apresentadas adequadamente, em todos os aspectos relevantes,
-> em conformidade com a estrutura de relatório financeiro. A auditoria conduzida em conformidade com as
-> normas de auditoria e exigências éticas relevantes capacita o auditor a formar essa opinião (Item II verdadeiro).
-> Segue a NBC TA 200 (R1):
-> 4. As demonstrações contábeis sujeitas à auditoria são as da entidade, elaboradas pela sua administração, com
-> supervisão geral dos responsáveis pela governança. As NBCs TA não impõem responsabilidades à administração
-> ou aos responsáveis pela governança e não se sobrepõe às leis e regulamentos que governam as suas
-> responsabilidades. Contudo, a auditoria em conformidade com as normas de auditoria é conduzida com base na
-> premissa de que a administração e, quando apropriado, os responsáveis pela governança têm conhecimento de
-> certas responsabilidades que são fundamentais para a condução da auditoria (Item III verdadeiro). A auditoria
-> das demonstrações contábeis não exime dessas responsabilidades a administração ou os responsáveis pela
-> governança.
-> Gabarito: “E”.
-
-### Q16 · #420852395 · FGV Auditor do Tesouro Municipal - Auditoria (Pref Recife/PE) 2014 · sem resposta
-
-*Prefeitura de Recife (PE)* · p. 187
-
-O auditor, ao expressar opinião de que as demonstrações contábeis foram elaboradas, em todos os aspectos relevantes, em
-conformidade com uma estrutura de relatório financeiro aplicável, produz o seguinte efeito:
-
-- **A)** revela as distorções do planejamento da auditoria das demonstrações contábeis.
-- **B)** reduz os riscos de auditoria das demonstrações contábeis o que gera segurança para os usuários.
-- **C)** proporciona o aumento de evidências de auditoria das demonstrações contábeis.
-- **D)** aumenta o grau de confiança nas demonstrações contábeis por parte dos usuários. ✅
-- **E)** assegura que os objetivos operacionais desejados pela administração foram alcançados.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vejam como a banca explora o mesmo conceito! Ora, a emissão de opinião pelo auditor sobre a adequação das
-> demonstrações à estrutura aplicável é o meio pelo qual o objetivo da auditoria (aumentar o grau de confiança das
-> demonstrações contábeis por parte dos usuários) é atingido!
-> As demais assertivas carecem totalmente de previsão normativa.
-> Gabarito: “D”.
-
-### Q17 · #1531333299 · FGV Auditor Legislativo (ALBA) 2014 · sem resposta
+### Q18 · #1531333299 · FGV Auditor Legislativo (ALBA) 2014 · sem resposta
 
 *Assembleia Legislativa do Estado da Bahia* · p. 187
 
@@ -590,7 +688,7 @@ podem existir circunstâncias que causarão distorções relevantes nas demonstr
 - **B)** ceticismo profissional. ✅
 - **C)** evidência de auditoria apropriada.
 - **D)** condução da auditoria em conformidade com as normas relevantes.
-- **E)** confiabilidade na conduta dos trabalhos. 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
+- **E)** confiabilidade na conduta dos trabalhos.
 
 Gabarito: **B**
 
@@ -606,7 +704,7 @@ Gabarito: **B**
 > circunstâncias que causam distorção relevante nas demonstrações contábeis.
 > Gabarito: “B”.
 
-### Q18 · #420819557 · FGV Auditor do Tesouro Municipal - Auditoria (Pref Recife/PE) 2014 · sem resposta
+### Q19 · #420819557 · FGV Auditor do Tesouro Municipal - Auditoria (Pref Recife/PE) 2014 · sem resposta
 
 *Prefeitura de Recife (PE)* · p. 188
 
@@ -627,11 +725,9 @@ Gabarito: **C**
 > circunstâncias que causam distorção relevante nas demonstrações contábeis.
 > Gabarito: “C”.
 
-### Q19 · #497473642 · FGV Analista de Controle Interno - Obras Públicas (Pref Recife/PE) 2014 · sem resposta
+### Q20 · #497473642 · FGV Analista de Controle Interno - Obras Públicas (Pref Recife/PE) 2014 · sem resposta
 
 *Prefeitura de Recife (PE)* · p. 188
-
-1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
 
 De acordo com a NBC TA 200, o julgamento profissional é necessário para a tomada de decisões nos assuntos a seguir, à
 exceção de um. Assinale-o.
@@ -669,63 +765,8 @@ Gabarito: **A**
 > A letra E está incorreta.
 > Extração de conclusões baseadas nas evidências de auditoria obtidas, por exemplo, pela avaliação da razoabilidade das
 > estimativas feitas pela administração na elaboração das demonstrações contábeis (letra E).
-> 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
 
-### Q20 · #1635818151 · FGV Agente de Fiscalização - Administração (TCM SP) 2015 · sem resposta
-
-*Tribunal de Contas do Município de São Paulo* · p. 190
-
-Ao elaborar um contrato com uma empresa de auditoria independente, a entidade que seria auditada pela primeira vez incluiu
-no contrato uma cláusula acerca do trabalho a ser feito. A cláusula mencionava que, após o trabalho, o parecer deveria
-assegurar de forma incontestável que as demonstrações contábeis estão livres de distorção relevante devido a fraude ou erro.
-Essa cláusula é considerada inadequada em decorrência do(a):
-
-- **A)** limitação do escopo da auditoria;
-- **B)** limitação inerente à auditoria; ✅
-- **C)** risco de distorção relevante;
-- **D)** risco de controle;
-- **E)** risco inerente.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Não poderia, jamais, um contrato pré-estabelecer cláusula que garanta um parecer limpo, ou seja, que ateste (de forma
-> incontestável) que as demonstrações estão livres de distorção relevante devido à fraude e erro. Vejamos o que diz a
-> NBC TA 200 (R1) a esse respeito:
-> A47. O auditor não é obrigado e não pode reduzir o risco de auditoria a zero, e, portanto, não pode obter segurança
-> absoluta de que as demonstrações contábeis estão livres de distorção relevante devido a fraude ou erro. Isso porque
-> uma auditoria tem limitações inerentes, e, como resultado, a maior parte das evidências de auditoria que propiciam
-> ao auditor obter suas conclusões e nas quais baseia a sua opinião são persuasivas ao invés de conclusivas. As
-> limitações inerentes de uma auditoria originam-se da:
-> ∙ natureza das informações contábeis;
-> ∙ natureza dos procedimentos de auditoria; e
-> ∙ necessidade de que a auditoria seja conduzida dentro de um período de tempo razoável e a um custo razoável.
-> Gabarito: “B”.
-
-### Q21 · #1672944738 · FGV Analista Judiciário - Auditor (TJ PI) 2015 · sem resposta
-
-*Tribunal de Justiça do Estado do Piauí* · p. 190
-
-O objetivo da auditoria ao examinar as demonstrações financeiras é expressar uma opinião sobre suas propriedades e
-assegurar que elas representem adequadamente a posição patrimonial e financeira. Nesse contexto, a responsabilidade pela
-elaboração das demonstrações financeiras é da:
-
-- **A)** administração da entidade; ✅
-- **B)** auditoria independente;
-- **C)** auditoria interna;
-- **D)** contabilidade;
-- **E)** gerência financeira.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Questão traz uma tentativa “clássica” de confusão aos candidatos menos atentos (não é o seu caso). A
-> responsabilidade pela elaboração das demonstrações financeiras é da administração da entidade, com auxílio dos
-> responsáveis pela governança. Cabe ao auditor, por outro lado, avaliar e emitir opinião acerca da adequação dessas
-> demonstrações.
-> Gabarito: “A”.
-
-### Q22 · #4000789498 · FGV Auditor Fiscal da Receita Municipal (Pref Angra dos Reis/RJ) 2010 · sem resposta
+### Q23 · #4000789498 · FGV Auditor Fiscal da Receita Municipal (Pref Angra dos Reis/RJ) 2010 · sem resposta
 
 *Prefeitura de Angra dos Reis (RJ)* · p. 191
 
@@ -759,98 +800,75 @@ Gabarito: **E**
 > A letra D está incorreta.
 > ∙ Circunstâncias que sugiram a necessidade de procedimentos de auditoria além dos exigidos pelas NBCs TA (letra
 > D).
-> 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
 >
 > A letra E está correta.
 
-### Q23 · #61999970 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá/MT) 2016 · sem resposta
+## Auditoria interna × externa: quadro, obrigatoriedade e formação (2)
 
-*Prefeitura de Cuiabá (MT)* · p. 192
+### Q13 · #4000884999 · FGV Médico - Auditor (FUNSAÚDE CE) 2021 · sem resposta
 
-Os princípios fundamentais de ética profissional, quando da condução de auditoria de demonstrações contábeis, estão
-implícitos no Código de Ética Profissional do Contabilista e na NBC PA 01, que trata do controle de qualidade.
-Assinale a opção que indica alguns dos princípios fundamentais da ética profissional relevantes para o auditor de acordo com
-a norma vigente no Brasil.
+*Fundação Regional de Saúde do Estado do Ceará (CE)* · p. 182
 
-- **A)** Competência, comportamento profissional e tempestividade.
-- **B)** Conduta profissional, zelo e representatividade.
-- **C)** Integridade, objetividade e confidencialidade. ✅
-- **D)** Representatividade, objetividade e tempestividade.
-- **E)** Comportamento profissional, confidencialidade e transparência.
+Em relação à auditoria externa, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa: ( ) O auditor
+externo deve examinar as demonstrações financeiras de acordo com as normas de auditoria.
+(  ) O auditor externo, no exercício de sua função, tem acesso a informações confidenciais da empresa.
+(  ) O auditor externo deve manter sigilo sobre as informações a que teve acesso durante o processo de auditoria.
+(  ) O auditor externo, no exercício funcional, não tem como objetivo principal detectar irregularidades.
+As afirmativas são, na ordem apresentada, respectivamente,
 
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Segundo item A17, da NBC TA 200(R1), “os princípios fundamentais de ética profissional relevantes para o auditor
-> quando da condução de auditoria de demonstrações contábeis estão implícitos no Código de Ética Profissional do
-> Contabilista e na NBC PA 01, que trata do controle de qualidade. Esses princípios estão em linha com os princípios
-> do Código de Ética do IFAC, cujo cumprimento é exigido dos auditores. Esses princípios são: ”
-> (a) Integridade;
-> (b) Objetividade;
-> (c) Competência e zelo profissional;
-> (d) Confidencialidade; e
-> (e) Comportamento (ou conduta) profissional.
-> Gabarito: “C”.
-
-### Q24 · #1136613872 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
-
-*Controladoria-Geral do Estado do Maranhão* · p. 192
-
-As alternativas a seguir apresentam princípios fundamentais do Código de Ética Profissional do Contabilista, quando da
-condução de auditoria de demonstrações contábeis, à exceção de uma. Assinale-a.
-
-- **A)** Integridade.
-- **B)** Objetividade.
-- **C)** Competência e zelo profissional.
-- **D)** Confidencialidade.
-- **E)** Compromisso comportamental. ✅
+- **A)** F – V – V – V.
+- **B)** V – F – V – V.
+- **C)** F – V – V – F.
+- **D)** V – V – V – V.
+- **E)** V – V – V – F. ✅
 
 Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
-> A única assertiva que não representa um princípio fundamental de ética profissional é a letra E (compromisso
-> comportamental). Vejamos mais uma vez:
+> Apesar de não se tratar de uma questão literal, podemos analisá-la com base nos ensinamentos da NBC TA 200.
+> Item I – verdadeiro. O papel do auditor é justamente examinar as demonstrações contábeis (ou financeiras) de acordo
+> com as normas para sobre elas emitir uma opinião.
+> Item II – verdadeiro. Obviamente o auditor, no decorrer de seu trabalho, tem acesso a informações da entidade da
+> mais variada natureza, desde coisas triviais até coisas mais sensíveis ou mesmo confidenciais. Tanto é verdade, que o
+> auditor deve observar o princípio da confidencialidade (ou sigilo), segundo o qual deve respeitar a confidencialidade
+> das informações obtidas em decorrência de relações profissionais e comerciais.
+> Item III – verdadeiro. O auditor deve observar o princípio da confidencialidade (ou sigilo), como comentado no item
+> anterior.
+> Item IV – falso (gabarito oficial). Apesar da banca ter dado como falso esse item, aqui eu tenho que discordar. No meu
+> entendimento, de fato, o objetivo do auditor externo não é detectar irregularidades. Penso que esse papel cabe à
+> própria entidade, que é auxiliada nesse processo pelo auditor interno (e não externo). De qualquer maneira, a banca
 >
+> manteve esse gabarito (triste ☹). Para forçar uma barra, no intuito de compreender o gabarito fornecido, se
+> entendermos a expressão “irregularidades” como “distorções relevantes”, aí de fato o item poderia estar falso, já que
+> um dos objetivos gerais do auditor é obter segurança razoável de que as demonstrações estão livres de distorção
+> relevante.
 > Gabarito: “E”.
-> 1.4.3 Questões Comentadas - Conceitos Iniciais - Vunesp
-> #Vamospraticar
-> 4.      (VUNESP / Pref. Guaratinguetá – 2022)
-> Sobre as responsabilidades do auditor independente, é correto afirmar que ele
-> a) deve utilizar-se de ceticismo profissional para a avaliação crítica das evidências.
-> b) é o corresponsável, juntamente com a administração da entidade, pela conclusão de
-> asseguração emitida juntamente com a administração.
-> c) necessita buscar a existência de fraudes como finalidade precípua do seu trabalho.
-> d) precisa usar julgamento profissional como justificativa para decisões que não são
-> suportadas pelos fatos e circunstâncias ou por evidências apropriadas e suficientes.
-> e) recebe da administração da entidade auditada o escopo, a natureza, a época e a
-> extensão para os procedimentos de asseguração.
-> Comentários
-> O ceticismo profissional é a postura que inclui uma mente questionadora e alerta para
-> condições que possam indicar possível distorção devido a erro ou fraude e uma avaliação
-> crítica das evidências de auditoria.
-> Questões Resolvidas e Comentadas
-> 1. Conceitos iniciais de Auditoria. NBC TA e PA (NBC TA 200)
->
-> Pelo exposto, nosso gabarito é a letra A. Vejamos as demais:
-> A conclusão da auditoria, que é um trabalho de asseguração, é de responsabilidade
-> exclusiva do auditor – Letra B ERRADA.
-> A responsabilidade principal, ou precípua, pela prevenção e detecção de fraudes e erros
-> NÃO é do auditor, mas sim dos responsáveis pela governança em conjunto com a
-> administração da entidade – Letra C ERRADA.
-> O auditor precisa usar o julgamento profissional ao longo de toda auditoria. No entanto, o
-> julgamento profissional não deve ser usado como justificativa para decisões que, de
-> outra forma, não são sustentados pelos fatos e circunstâncias do trabalho nem por
-> evidência de auditoria apropriada e suficiente – Letra D ERRADA.
-> Quem determina o escopo, a natureza, a época e a extensão dos procedimentos da
-> auditoria é o próprio auditor – Letra E ERRADA.
-> Gabarito: “A”.
-> 10.  (VUNESP / An. Legislativo – CMSJC / Contador – 2018)
-> A auditoria independente
-> a) observa as normas escritas por especialistas internos da entidade auditada, que são
-> considerados parte da equipe de trabalho.
-> b) aumenta a credibilidade das demonstrações contábeis.
-> c) atua conforme as diretrizes estabelecidas pela administração da entidade auditada.
-> […]
+
+### Q15 · #365274748 · FGV Analista de Desenvolvimento Econômico - Analista Estratégico de Participações (CODEMIG MG) 2015 · sem resposta
+
+*Companhia de Desenvolvimento Econômico de Minas Gerais* · p. 185
+
+A recusa da empresa Price Waterhouse Coopers em assinar o balanço da Petrobras entre outubro de 2014 e março de 2015
+provocou uma queda vertiginosa das ações da Petrobras. Essa perda no valor de mercado da companhia é um exemplo do
+que pode ocorrer em situações em que não são seguidas as boas práticas de governança corporativa. Entre essas práticas,
+está a publicação trimestral de balanços auditados. Para ratificar que as demonstrações financeiras reflitam adequadamente a
+realidade da empresa, e sejam assim devidamente aceitas pelo mercado, os balanços deverão ser auditados, em última
+instância, pelo seguinte órgão de auditoria e fiscalização:
+
+- **A)** Conselho Fiscal;
+- **B)** Comitê de Auditoria;
+- **C)** Auditoria Interna;
+- **D)** Auditoria Independente; ✅
+- **E)** Conselho de Administração.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> O objetivo da auditoria é aumentar o grau de confiança nas demonstrações. Isso é conseguido por meio de uma
+> opinião (emitida pelo auditor) sobre a adequação dessas demonstrações contábeis à estrutura aplicável, ou seja, a
+> auditoria independente é responsável por expressar sua opinião sobre se as demonstrações financeiras (ou contábeis)
+> refletem adequadamente a realidade da empresa (de acordo com as normas aplicáveis).
+> Gabarito: “D”.
 
 ## Mapa de headings
 
@@ -858,3 +876,28 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Auditoria#Objetivo da auditoria e responsabilidade pelas demonstrações (NBC TA 200, itens 3 e 4)]] | #1550741106 | curadoria |
+| 2 | [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] | #4001163121 | curadoria |
+| 3 | [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] | #4000900130 | curadoria |
+| 4 | [[P1 - Auditoria#Objetivo da auditoria e responsabilidade pelas demonstrações (NBC TA 200, itens 3 e 4)]] | #7074572023 | curadoria |
+| 5 | [[P1 - Auditoria#Objetivo da auditoria e responsabilidade pelas demonstrações (NBC TA 200, itens 3 e 4)]] | #4001617546 | curadoria |
+| 6 | [[P1 - Auditoria#Asseguração razoável, limitações inerentes e abstenção (NBC TA 200, itens 5 e 12)]] | #4001623095 | curadoria |
+| 7 | [[P1 - Auditoria#1. MATERIALIDADE E RELEVÂNCIA DE AUDITORIA]] | #4001623115 | curadoria |
+| 8 | [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] | #4001587596 | curadoria |
+| 9 | [[P1 - Auditoria#2. RISCO DE AUDITORIA]] | #4001670699 | curadoria |
+| 10 | [[P1 - Auditoria#2. RISCO DE AUDITORIA]] | #4001589612 | curadoria |
+| 11 | [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] | #4001799479 | curadoria |
+| 12 | [[P1 - Auditoria#Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)]] | #4001361988 | curadoria |
+| 13 | [[P1 - Auditoria#Auditoria interna × externa: quadro, obrigatoriedade e formação]] | #4000884999 | curadoria |
+| 14 | [[P1 - Auditoria#Objetivo da auditoria e responsabilidade pelas demonstrações (NBC TA 200, itens 3 e 4)]] | #62120766 | curadoria |
+| 15 | [[P1 - Auditoria#Auditoria interna × externa: quadro, obrigatoriedade e formação]] | #365274748 | curadoria |
+| 16 | [[P1 - Auditoria#Objetivo da auditoria e responsabilidade pelas demonstrações (NBC TA 200, itens 3 e 4)]] | #1135218745 | curadoria |
+| 17 | [[P1 - Auditoria#Objetivo da auditoria e responsabilidade pelas demonstrações (NBC TA 200, itens 3 e 4)]] | #420852395 | curadoria |
+| 18 | [[P1 - Auditoria#Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)]] | #1531333299 | curadoria |
+| 19 | [[P1 - Auditoria#Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)]] | #420819557 | curadoria |
+| 20 | [[P1 - Auditoria#Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)]] | #497473642 | curadoria |
+| 21 | [[P1 - Auditoria#Asseguração razoável, limitações inerentes e abstenção (NBC TA 200, itens 5 e 12)]] | #1635818151 | curadoria |
+| 22 | [[P1 - Auditoria#Objetivo da auditoria e responsabilidade pelas demonstrações (NBC TA 200, itens 3 e 4)]] | #1672944738 | curadoria |
+| 23 | [[P1 - Auditoria#Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)]] | #4000789498 | curadoria |
+| 24 | [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] | #61999970 | curadoria |
+| 25 | [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] | #1136613872 | curadoria |

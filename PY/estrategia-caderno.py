@@ -171,7 +171,7 @@ RE_LISTA = re.compile(r"^\s*\d+\.\s*FGV\s*/\s*(.+?)\s*/\s*(\d{4})\s*$")
 # cabeçalho na lista sem comentário do fim do PDF, e ainda não foram revistas)
 RE_PAR_INI = re.compile(r"^\s*\d+\.\s*\(\s*FGV\b")
 RE_PAR = re.compile(r"^\s*\d+\.\s*\(\s*FGV\s*/\s*(.+?)\s*[-–/]\s*(\d{4})\s*\)\s*(.*)$")
-PASTAS_PARENTESES = {"Fluencia-Dados"}
+PASTAS_PARENTESES = {"Fluencia-Dados", "Auditoria"}
 ALT_CI = re.compile(r"^([A-Ea-e])\)\s*(.*)$")
 
 
@@ -197,7 +197,8 @@ def questoes_lista(md, ls, padrao):
                 junto, n = junto + " " + ls[i + n][1].strip(), n + 1
             m = RE_PAR.match(junto)
             if m:
-                cabs[i] = (m.group(1), "", m.group(2), m.group(3).strip(), n)
+                partes = [p.strip() for p in re.split(r"\s+–\s+|\s*/\s*", m.group(1)) if p.strip()]
+                cabs[i] = (partes[0], " – ".join(partes[1:]), m.group(2), m.group(3).strip(), n)
     ini = sorted(cabs)
     if not ini:
         return []
@@ -222,10 +223,13 @@ def questoes_lista(md, ls, padrao):
             elif atual is not None:
                 atual[1] = (atual[1] + " " + l.strip()).strip()
         depois = txt[ci + 1:] if ci is not None else []
-        gi = next((i for i, l in enumerate(depois) if re.match(r"^\s*Gabarito\b", l, re.I)), None)
+        # "Gabarito: Letra D", "Gabarito: D)", "Gabarito: “D”"; "Gabarito, portanto, é a letra D" só se não houver outro
+        gi = next((i for i, l in enumerate(depois) if re.match(r"^\s*Gabarito\s*:", l, re.I)), None)
+        if gi is None:
+            gi = next((i for i, l in enumerate(depois) if re.match(r"^\s*Gabarito\b", l, re.I)), None)
         gab = None
         if gi is not None:
-            g = re.match(r"^\s*Gabarito:?\s*(?:Letra|Alternativa)?\s*([A-E])\b", depois[gi], re.I)
+            g = re.match(r"^\s*Gabarito:?\s*(?:Letra|Alternativa)?\s*[\"“”']?([A-E])\b", depois[gi], re.I)
             gab = g.group(1).upper() if g else ("anulada" if re.search(r"anulad", depois[gi], re.I) else None)
         com = "\n".join(depois[:gi] if gi is not None else depois).strip()
         if len(com) > MAX_COM:

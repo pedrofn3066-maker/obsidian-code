@@ -1,12 +1,12 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 999447714
 caderno: "Estratégia RFB · 5. Procedimentos de auditoria. Teste"
 materia: Auditoria
-questoes: 18
+questoes: 25
 banca: "FGV"
-bancas: {"FGV": 18}
+bancas: {"FGV": 25}
 ano_min: 2011
 ano_max: 2024
 fiscal_pct: 56
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Auditoria/Estratégia RFB - 5. Procedimentos de aud
 
 Questões FGV do PDF do curso (`inbox/RFB/Auditoria/md/5. Procedimentos de auditoria. Teste.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 18. No mapa de headings: 18.
+Questões: 25. No mapa de headings: 24.
 
-## Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500) (15)
+## Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500) (17)
 
 ### Q1 · #4001794658 · FGV Contador (CFC) 2024 · sem resposta
 
@@ -84,7 +84,7 @@ Gabarito: **E**
 Em consonância com o Conselho Federal de Contabilidade, assinale a alternativa correta.
 
 - **A)** O julgamento profissional é essencial para a condução apropriada da auditoria. Isso porque a interpretação das exigências éticas e profissionais relevantes, das normas de auditoria e as decisões informadas requeridas ao longo de toda a auditoria não podem ser feitas sem a aplicação do conhecimento e experiência relevantes para os fatos e circunstâncias. O julgamento profissional não é necessário, em particular, nas decisões sobre materialidade e risco de auditoria.
-- **B)** O ceticismo profissional não inclui estar alerta, por exemplo, a evidências de auditoria que contradigam outras evidências obtidas ou informações que coloquem em dúvida a confiabilidade dos documentos e respostas a indagações a serem usadas como evidências de auditoria. 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
+- **B)** O ceticismo profissional não inclui estar alerta, por exemplo, a evidências de auditoria que contradigam outras evidências obtidas ou informações que coloquem em dúvida a confiabilidade dos documentos e respostas a indagações a serem usadas como evidências de auditoria.
 - **C)** No caso de trabalho de auditoria ser de interesse público e, portanto, exigido pelo Código de Ética Profissional do Contabilista e pelas normas profissionais do CFC, exige-se que o auditor seja independente da entidade sujeita a auditoria. O Código de Ética Profissional do Contabilista e as normas profissionais descrevem a independência como abrangendo postura mental independente e independência na aparência. A independência do auditor frente à entidade salvaguarda a capacidade do auditor de formar opinião de auditoria sem ser afetado por influências que poderiam comprometer essa opinião, conforme visto no item anterior. A independência aprimora a capacidade do auditor de atuar com integridade, ser objetivo e manter postura de ceticismo profissional. ✅
 - **D)** A suficiência e adequação das evidências de auditoria estão inter-relacionadas. A adequação é a medida da quantidade de evidência de auditoria. A quantidade necessária de evidência de auditoria é afetada pela avaliação pelo auditor dos riscos de distorção (quanto mais elevados os riscos avaliados, maior a probabilidade de que seja necessária mais evidência de auditoria) e também pela qualidade de tais evidências de auditoria (quanto melhor a qualidade, menos evidência pode ser necessária). A obtenção de mais evidência de auditoria, porém, pode não compensar a sua má qualidade. A confiabilidade da evidência é influenciada pela sua fonte e sua natureza e depende das circunstâncias individuais em que são obtidas.
 - **E)** Revisão do controle de qualidade do trabalho é o processo projetado para fornecer uma avaliação objetiva, na data, ou antes, do relatório, dos julgamentos relevantes feitos pela equipe do trabalho e das conclusões obtidas ao elaborar o relatório. O processo de revisão do controle de qualidade do trabalho não é elaborado para auditoria de demonstrações contábeis de companhias abertas e os outros trabalhos, se houver, para os quais a firma determinou a necessidade de revisão do controle de qualidade do trabalho.
@@ -116,7 +116,6 @@ Gabarito: **B**
 > informação suficiente.
 > Gabarito: B
 > A letra A está incorreta.
-> 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 >
 > A letra B está correta.
 > As informações que fundamentam os resultados da Auditoria Interna são denominadas de “evidências”, que devem ser
@@ -143,6 +142,7 @@ Gabarito: **B**
 > evidência obtida em uma fonte é incompatível com a evidência obtida em outra. Pode ser esse
 > o caso, por exemplo, quando respostas a indagações junto à administração, auditoria interna e
 > outros são inconsistentes ou quando respostas a indagações feitas aos responsáveis pela
+> governança para corroborar as respostas às indagações feitas à administração forem
 > […]
 
 ### Q5 · #62130717 · FGV Técnico Superior Especializado - Ciências Contábeis (DPE RJ) 2018 · sem resposta
@@ -174,7 +174,6 @@ Gabarito: **D**
 > Quando o auditor acompanha a contagem física de estoque (inventário) feita por funcionários da entidade (outros que
 > não o próprio auditor), estamos diante da Observação. Já quando o auditor faz (ele próprio) um exame físico de um
 > ativo tangível, estamos diante do procedimento de Inspeção.
-> 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 >
 > Gabarito: D
 > A letra E está incorreta.
@@ -213,7 +212,6 @@ Gabarito: **A**
 > 
 > Para assistir ao vídeo correspondente, acesse o LDI.
 > Confirmações Externas (Circularização)
-> 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 >
 > A NBC TA 505 – Confirmações Externas trata, de forma detalhada, o procedimento de
 > confirmação externa. Detalharemos, a seguir, seus principais tópicos.
@@ -233,9 +231,71 @@ Gabarito: **A**
 > Vejamos a seguir as definições trazidas pela NBC TA 505, muitas delas já cobradas em provas:
 > 6. Para fins das normas de auditoria, os termos a seguir possuem os significados a eles
 > atribuídos:
+> Confirmação externa é a evidência de auditoria obtida como resposta por escrito
+> direta para o auditor de um terceiro (a parte que confirma), em papel, no formato
 > […]
 
-### Q8 · #4001301441 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
+### Q8 · #7193419067 · FGV SEFAZ AM 2022 · sem resposta
+
+*SEFAZ AM* · p. 51
+
+De acordo com a NBC TA 500 (R1) – Evidência de Auditoria, a maior parte do trabalho do
+auditor para formar a sua opinião consiste na obtenção e avaliação da evidência de auditoria.
+Nesse sentido, em relação à indagação e suas respostas, assinale a afirmativa correta.
+
+- **A)** Devem ser formais e por escrito.
+- **B)** São utilizadas somente em pontos específicos da auditoria.
+- **C)** A avaliação das respostas às indagações é parte integral do processo de indagação. ✅
+- **D)** As respostas às indagações devem fornecer informações convergentes com as obtidas pelo auditor. 8. Questões Resolvidas e Comentadas Questões FGV
+- **E)** Costumam fornecer, sozinhas, evidências de auditoria suficientes sobre a ausência de distorção relevante no nível da afirmação.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vejamos os comentários de cada assertiva:
+> Letra A: ERRADA. As indagações podem incluir desde indagações escritas formais até
+> indagações orais informais.
+> Letra B: ERRADA. A indagação é utilizada extensamente em toda a auditoria, além de
+> outros procedimentos de auditoria.
+> Letra C: CERTA. É exatamente essa a previsão da NBC TA 500.
+> Letra D: ERRADA. As respostas às indagações podem fornecer ao auditor informações
+> não obtidas anteriormente ou evidência de auditoria comprobatória. Alternativamente, as
+> respostas podem fornecer informações significativamente divergentes das informações
+> que o auditor obteve, por exemplo, informações referentes à possibilidade da
+> administração burlar os controles. Em alguns casos, as respostas às indagações fornecem
+> uma base para que o auditor modifique ou realize procedimentos de auditoria adicionais.
+> Letra E: ERRADA. Os procedimentos de auditoria para obter evidência de auditoria
+> podem incluir a inspeção, observação, confirmação, recálculo, reexecução e
+> procedimentos analíticos, muitas vezes em combinação, além da indagação. Embora a
+> indagação possa fornecer importante evidência de auditoria e possa produzir
+> evidência de distorção, a indagação, sozinha, geralmente não fornece evidência de
+> auditoria suficiente da ausência de distorção relevante no nível da afirmação nem da
+> eficácia operacional dos controles. Em outros termos, a indagação produz evidência
+> quanto à existência de distorção, porém (geralmente) sozinha não é capaz de produzir
+> evidência da ausência de distorção e nem tampouco da eficácia dos controles.
+
+### Q9 · #7154242905 · FGV SEFAZ AM 2022 · sem resposta
+
+*SEFAZ AM* · p. 52
+
+As evidências de auditoria são as informações utilizadas pelo auditor para fundamentar suas
+conclusões. A medida da qualidade da evidência de auditoria é a adequação da evidência, de
+modo que o fornecimento de suporte às conclusões em que se baseia a opinião do auditor seja
+
+- **A)** relevante e neutra.
+- **B)** verificável e neutra.
+- **C)** relevante e confiável. ✅
+- **D)** tempestivo e verificável.
+- **E)** confiável e tempestivo.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Adequação da evidência de auditoria é a medida da qualidade da evidência de auditoria,
+> isto é, a sua relevância e confiabilidade para fornecer suporte às conclusões em que se
+> fundamenta a opinião do auditor.
+
+### Q11 · #4001301441 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
 
 *Secretaria de Estado da Fazenda de Minas Gerais* · p. 84
 
@@ -262,12 +322,11 @@ Gabarito: **A**
 > A indagação pode ser realizada de forma escrita formal ou oral informal.
 > A letra B está incorreta.
 > A letra C está incorreta.
-> 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 >
 > A letra D está incorreta.
 > A letra E está incorreta.
 
-### Q9 · #4001161649 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+### Q12 · #4001161649 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
 
 *Secretaria de Estado da Fazenda do Amazonas* · p. 85
 
@@ -300,13 +359,12 @@ Gabarito: **D**
 > baixo.
 > A letra E está incorreta.
 
-### Q10 · #4001161660 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+### Q13 · #4001161660 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
 
 *Secretaria de Estado da Fazenda do Amazonas* · p. 85
 
 De acordo com a NBC TA 520 – Procedimentos Analíticos, se os procedimentos analíticos executados identificam flutuações
 ou relações que são inconsistentes com outras informações relevantes ou que diferem dos valores esperados de maneira
-5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 
 significativa, o auditor deve examinar essas diferenças por meio de
 
@@ -349,12 +407,11 @@ Gabarito: **A**
 > no enunciado). Segundo a NBC TA 500, os procedimentos analíticos incluem também a investigação de flutuações e
 > relações identificadas que sejam inconsistentes com outras informações relevantes ou que se desviem
 > significativamente dos valores previstos.
-> 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 >
 > A letra E está incorreta.
 >  A letra E está relacionada à confirmação externa.
 
-### Q11 · #4000819066 · FGV Auditor de Controle Externo (TCE PI) 2021 · sem resposta
+### Q14 · #4000819066 · FGV Auditor de Controle Externo (TCE PI) 2021 · sem resposta
 
 *Tribunal de Contas do Estado do Piauí* · p. 87
 
@@ -386,13 +443,12 @@ Gabarito: **C**
 > A letra E está incorreta.
 > As demais assertivas dizem respeito a outras técnicas de auditoria. Letra E (revisão analítica).
 
-### Q12 · #4000838413 · FGV Auditor Técnico de Controle Externo - Auditoria de Obras Públicas (TCE AM) 2021 · sem resposta
+### Q15 · #4000838413 · FGV Auditor Técnico de Controle Externo - Auditoria de Obras Públicas (TCE AM) 2021 · sem resposta
 
 *Tribunal de Contas do Estado do Amazonas* · p. 87
 
 A revisão analítica constitui uma forma essencial de teste substantivo nos trabalhos de auditoria, e uma das suas
 características é que:
-5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 
 - **A)** é limitada pela complexidade da estrutura das demonstrações contábeis;
 - **B)** não é aplicável para fins comparativos com os trabalhos de anos anteriores;
@@ -433,7 +489,7 @@ Gabarito: **C**
 > A letra C está correta.
 > […]
 
-### Q14 · #1588325636 · FGV Analista Judiciário - Especialidade Contador (TJ RO) 2015 · sem resposta
+### Q17 · #1588325636 · FGV Analista Judiciário - Especialidade Contador (TJ RO) 2015 · sem resposta
 
 *Tribunal de Justiça do Estado de Rondônia* · p. 90
 
@@ -462,7 +518,6 @@ Gabarito: **E**
 > b) observação da sua execução;
 > c) comparação do comportamento observado com os padrões; e
 > d) avaliação e conclusão.
-> 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 >
 > Portanto, testes flagrantes têm correlação com técnica de observação.
 > Vejamos o significado das demais técnicas mencionadas:
@@ -477,7 +532,7 @@ Gabarito: **E**
 > atipicidades.
 > Gabarito: "E"
 
-### Q15 · #34852563 · FGV Analista de Controle Interno (SEFAZ RJ) 2011 · sem resposta
+### Q18 · #34852563 · FGV Analista de Controle Interno (SEFAZ RJ) 2011 · sem resposta
 
 *Secretaria de Estado da Fazenda do Rio de Janeiro* · p. 91
 
@@ -506,7 +561,6 @@ Gabarito: **E**
 > As evidências podem ser classificadas em quatro tipos (ISSAI/Apêndice 3, 2004):
 > a) física - observação de pessoas, locais ou eventos. Pode ser obtida por meio de fotografias, vídeos, mapas.
 > Evidências físicas costumam causar grande impacto. A fotografia de uma situação insalubre ou insegura, por exemplo,
-> 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 >
 > pode ser mais convincente que uma longa descrição;
 > b) documental - é o tipo mais comum de evidência. Pode estar disponível em meio físico ou eletrônico/magnético. É
@@ -522,7 +576,7 @@ Gabarito: **E**
 > letra E.
 > As demais assertivas estão alinhadas aos conceitos expostos acima.
 
-### Q16 · #62075476 · FGV Auditor do Ministério Público (MP AL) 2018 · sem resposta
+### Q19 · #62075476 · FGV Auditor do Ministério Público (MP AL) 2018 · sem resposta
 
 *Ministério Público do Estado de Alagoas* · p. 94
 
@@ -568,11 +622,10 @@ Gabarito: **E**
 > Pelo exposto, a assertiva que mais tem relação com o conceito dos testes substantivos é a letra E (nosso gabarito). As
 > demais assertivas estão associadas aos Testes de Observância, uma vez que estão correlacionadas a algum princípio de
 > CONTROLE interno. Senão vejamos:
-> 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 >
 > […]
 
-### Q17 · #1673607699 · FGV Analista Judiciário - Auditor (TJ PI) 2015 · sem resposta
+### Q20 · #1673607699 · FGV Analista Judiciário - Auditor (TJ PI) 2015 · sem resposta
 
 *Tribunal de Justiça do Estado do Piauí* · p. 95
 
@@ -604,7 +657,6 @@ Gabarito: **C**
 > não pode assegurar ausência de distorções relevantes e nem a eficácia operacional dos controles.
 > Gabarito: “C"
 > A letra A está incorreta.
-> 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 >
 > A letra B está incorreta.
 > A letra C está correta.
@@ -615,9 +667,10 @@ Gabarito: **C**
 > errada), é necessária para fundamentar a opinião e o relatório do auditor. Ela tem natureza cumulativa (letra E errada) e
 > é obtida principalmente a partir dos procedimentos de auditoria realizados durante o curso do trabalho. Contudo, ela
 > também pode incluir informações obtidas de outras fontes, como auditorias anteriores (letra B errada) (ou
+> procedimentos de controle de qualidade da firma de auditoria para aceitação e continuidade de clientes.
 > […]
 
-### Q18 · #1136714879 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
+### Q21 · #1136714879 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
 
 *Controladoria-Geral do Estado do Maranhão* · p. 96
 
@@ -637,11 +690,10 @@ Gabarito: **A**
 > entidade (e não fontes internas). Letra A, portanto, está errada (nosso gabarito).
 > As demais assertivas apresentam de forma correta algumas das generalizações a respeito da confiabilidade da evidência
 > de auditoria.
-> 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 >
 > Gabarito: “A”
 
-## Confirmações Externas / Circularização (NBC TA 505) (3)
+## Confirmações Externas / Circularização (NBC TA 505) (4)
 
 ### Q2 · #33043658 · FGV Auditor Fiscal da Receita Estadual (SEFAZ RJ) 2011 · sem resposta
 
@@ -672,7 +724,6 @@ Gabarito: **C**
 
 Quanto à circularização, ao terminar o envio das confirmações externas individuais, o auditor deve avaliar o resultado obtido.
 Ele pode adotar a seguinte classificação:
-5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 
 I. considerada não confiável.
 II. não recebida.
@@ -712,7 +763,6 @@ Gabarito: **E**
 > - Resposta indicando exceção – item III.
 > Gabarito: E
 > A letra C está incorreta.
-> 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 >
 > como vimos, ao avaliar os resultados de confirmações externas individuais, o auditor pode os classificar da seguinte
 > maneira:
@@ -738,7 +788,7 @@ Gabarito: **E**
 > - Resposta indicando exceção – item III.
 > Gabarito: E
 
-### Q13 · #1687477891 · FGV Analista da Procuradoria - Contador (PGE RO) 2015 · sem resposta
+### Q16 · #1687477891 · FGV Analista da Procuradoria - Contador (PGE RO) 2015 · sem resposta
 
 *Procuradoria Geral do Estado de Rondônia* · p. 89
 
@@ -770,7 +820,6 @@ Gabarito: **B**
 > A letra B está correta.
 > A Resolução CNJ nº 171/2013 define circularização como sendo “a técnica que se obtém informações com a finalidade
 > de confrontar declarações de terceiros com os documentos constantes do escopo da auditoria, de natureza formal”,
-> 5. Procedimentos de auditoria. Testes substantivos e Testes de observância. Evidências de a
 >
 > classificando-a em três tipos:
 > a) positiva em branco – solicitação de informações a terceiros sem registro de quantitativos ou valores no texto da
@@ -783,6 +832,204 @@ Gabarito: **B**
 > A letra C está incorreta.
 > A letra D está incorreta.
 > A letra E está incorreta.
+
+### Q23 · #7440447536 · FGV TCE PI 2021 · sem resposta
+
+*TCE PI* · p. 153
+
+Em um trabalho de auditoria, um auditor precisou solicitar informações a um fornecedor
+da entidade auditada. A solicitação indicava a necessidade de uma resposta, em
+concordância ou não com o conteúdo informado.
+Esse procedimento corresponde a uma:
+
+- **A)** confirmação externa;
+- **B)** circularização aberta;
+- **C)** circularização fechada;
+- **D)** solicitação de confirmação positiva; ✅
+- **E)** solicitação de confirmação negativa.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Palavras chave do enunciado: “auditor solicita informações a um fornecedor”, ou seja, a
+> um terceiro de fora da entidade – trecho nos remete à confirmação externa ou
+>
+> circularização; “solicitação indicava necessidade de resposta, em concordância ou não”
+> – trecho nos remete à confirmação externa do tipo positiva (que é aquela em que uma
+> resposta sempre é exigida, independente de concordância ou discordância da parte que
+> confirma).
+> A letra A poderia ser o gabarito se não tivéssemos uma mais apropriada (letra D).
+> Confirmação aberta ou fechada, nesse caso, pode estar remetendo – respectivamente –
+> aos conceitos de confirmação positiva em branco ou em preto. Confirmação em branco
+> é aquela que não fornece os valores ou informações a confirmar. Confirmação em preto
+> é a que fornece, a priori, os valores e informações a serem confirmados.
+
+## Testes de controle: quando, como e reaproveitamento (NBC TA 330 R1) (1)
+
+### Q10 · #7940723609 · FGV TCE PI 2021 · sem resposta
+
+*TCE PI* · p. 54
+
+Durante um trabalho de auditoria, um auditor executou um procedimento para avaliar se a
+atividade de recepção e conferência de itens adquiridos para estoque era realizada por um
+funcionário adequado.
+O procedimento executado pelo auditor foi um teste:
+
+- **A)** de abrangência;
+- **B)** de inspeção;
+- **C)** de observância; ✅
+- **D)** de revisão analítica;
+- **E)** documental.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Em questões como essa, podemos ser exigidos quanto ao conhecimento das categorias
+> em que se dividem os testes e procedimentos (testes de observância, testes substantivos
+> etc.) ou quanto ao conhecimento das técnicas específicas (inspeção, observação,
+> circularização etc.).
+> Quando o enunciado diz: “auditor executou um procedimento para avaliar se a atividade
+> de recepção e conferência de itens adquiridos para estoque era realizada por um
+> funcionário adequado”, podemos estar diante da técnica da observação (exame de
+> processo ou procedimento executado por outros), bem como do teste de observância (o
+>
+> funcionário da entidade, encarregado da recepção e conferência do estoque, é um caso
+> clássico de controle interno). Como não temos “observação” nas assertivas, resta-nos a
+> letra C como gabarito.
+> Reforçando nosso entendimento inicial, no caso em tela, o auditor deseja obter evidência
+> quanto ao efetivo funcionamento de um controle interno da entidade (o funcionário
+> desempenhando a função de recepção e conferência). Esse é o escopo do teste de
+> observância (ou teste de controle).
+
+## (sem heading) (1)
+
+### Q22 · #7929005221 · FGV SEFAZ AM 2022 · sem resposta
+
+*SEFAZ AM* · p. 148
+
+De acordo com a NBC TA 500 (R1) – Evidência de Auditoria, a maior parte do trabalho
+do auditor para formar a sua opinião consiste na obtenção e avaliação da evidência de
+auditoria.
+Nesse sentido, em relação à indagação e suas respostas, assinale a afirmativa correta.
+
+- **A)** Devem ser formais e por escrito.
+- **B)** São utilizadas somente em pontos específicos da auditoria.
+- **C)** A avaliação das respostas às indagações é parte integral do processo de indagação. ✅
+- **D)** As respostas às indagações devem fornecer informações convergentes com as obtidas pelo auditor.
+- **E)** Costumam fornecer, sozinhas, evidências de auditoria suficientes sobre a ausência de distorção relevante no nível da afirmação.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vejamos os comentários de cada assertiva:
+> Letra A: ERRADA. As indagações podem incluir desde indagações escritas formais até
+> indagações orais informais.
+> Letra B: ERRADA. A indagação é utilizada extensamente em toda a auditoria, além de
+> outros procedimentos de auditoria.
+> Letra C: CERTA. É exatamente essa a previsão da NBC TA 500.
+> Letra D: ERRADA. As respostas às indagações podem fornecer ao auditor informações
+> não obtidas anteriormente ou evidência de auditoria comprobatória. Alternativamente, as
+> respostas podem fornecer informações significativamente divergentes das informações
+> que o auditor obteve, por exemplo, informações referentes à possibilidade da
+> administração burlar os controles. Em alguns casos, as respostas às indagações fornecem
+> uma base para que o auditor modifique ou realize procedimentos de auditoria adicionais.
+> Letra E: ERRADA. Os procedimentos de auditoria para obter evidência de auditoria
+> podem incluir a inspeção, observação, confirmação, recálculo, reexecução e
+> procedimentos analíticos, muitas vezes em combinação, além da indagação. Embora a
+> indagação possa fornecer importante evidência de auditoria e possa produzir
+> evidência de distorção, a indagação, sozinha, geralmente não fornece evidência de
+> auditoria suficiente da ausência de distorção relevante no nível da afirmação nem da
+> eficácia operacional dos controles. Em outros termos, a indagação produz evidência
+> quanto à existência de distorção, porém (geralmente) sozinha não é capaz de produzir
+> evidência da ausência de distorção e nem tampouco da eficácia dos controles.
+
+## Tipos de evidências (2)
+
+### Q24 · #7079078160 · FGV SEFAZ RJ 2011 · sem resposta
+
+*SEFAZ RJ* · p. 157
+
+A tarefa de traduzir conceitos abstratos em variáveis mensuráveis, definindo indicadores
+apropriados, é indispensável para que se possa medir o alcance dos objetivos
+perseguidos pela administração.
+As informações coletadas e usadas para dar suporte aos achados de auditoria de
+desempenho operacional ou de avaliação de programa são consideradas evidências e
+podem assumir as diferentes formas. Nesse sentido, é INCORRETO afirmar que a
+evidência
+
+- **A)** física diz respeito a dados coletados a partir da observação direta, podendo ser representados por fotografias, mapas, gráficos ou outras representações pictográficas.
+- **B)** oral compreende declarações geralmente obtidas em entrevistas ou pesquisas com usuários ou beneficiários da iniciativa governamental, bem como com especialistas, gestores ou membros da equipe técnica encarregada.
+- **C)** documental refere-se a dados registrados em papel ou meio magnético (em geral, os mais empregados em trabalhos de auditoria).
+- **D)** analítica contempla informações geradas a partir de outras evidências, geralmente envolvendo cálculos, comparações ou sínteses.
+- **E)** especial é aquela a partir de apuração de fraudes em entidades da mesma natureza, com foco nos testes substantivos para mapeamento do sistema de controle interno. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> As evidências podem ser classificadas em quatro tipos (ISSAI/Apêndice 3, 2004):
+> a) física - observação de pessoas, locais ou eventos. Pode ser obtida por meio de
+> fotografias, vídeos, mapas. Evidências físicas costumam causar grande impacto. A
+> fotografia de uma situação insalubre ou insegura, por exemplo, pode ser mais
+> convincente que uma longa descrição;
+>
+> b) documental - é o tipo mais comum de evidência. Pode estar disponível em meio
+> físico ou eletrônico/magnético. É obtida de informações já existentes, tais como ofícios,
+> memorandos, correspondências, contratos, extratos, relatórios. É necessário avaliar a
+> confiabilidade e a relevância dessas informações com relação aos objetivos da auditoria;
+> c) testemunhal (ou oral) - obtida por meio de entrevistas, grupos focais, questionários.
+> Para que a informação testemunhal possa ser considerada evidência, e não apenas
+> contextualização, é preciso corroborá-la, por meio de confirmação por escrito do
+> entrevistado ou existência de múltiplas fontes que confirmem os fatos;
+> d) analítica - obtida por meio de análises, comparações e interpretações de dados e
+> informações já existentes. Este trabalho pode envolver análise de taxas, padrões e
+> tendências, normalmente por meio de processamento computacional. É o tipo de
+> evidência mais difícil de obter.
+> Pelo exposto, percebe-se que não existe a classificação da evidência “especial”, de
+> maneira que nosso gabarito é a letra E.
+> As demais assertivas estão alinhadas aos conceitos expostos acima.
+
+### Q25 · #7608797687 · FGV ALERJ 2017 · sem resposta
+
+*ALERJ* · p. 160
+
+Um dos esforços do trabalho do auditor consiste em buscar evidências que possam
+fundamentar suas conclusões sobre as demonstrações contábeis. As evidências podem
+ser relacionadas à finalidade para a qual são colhidas ou à sua natureza.
+As evidências relacionadas à natureza correspondem a provas que servem para validar
+os registros contábeis.
+Dos exemplos a seguir, o que NÃO constitui evidência quanto à natureza é:
+
+- **A)** constatação de existência física de bens;
+- **B)** declaração de fontes verbalmente consultadas;
+- **C)** incapacidade financeira de pagar credores no vencimento; ✅
+- **D)** eventos subsequentes à data das demonstrações contábeis;
+- **E)** documentos comprobatórios da legitimidade de transações.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A doutrina estabelece que, para melhor conhecer os diferentes tipos de evidências, os
+> auditores classificam-nas inicialmente em dois grupos: evidências quanto à finalidade e
+>
+> evidências quanto à natureza. A questão aborda exemplos de evidências de auditoria
+> relacionadas à natureza.
+> Crepaldi, em sua obra, na versão digital, “Auditoria Contábil: teoria e prática.  10ª ed. São
+> Paulo: Atlas, 2016,p. 16/195” explicita que:
+> 1.2.1 Evidência quanto à natureza:
+> [...]
+> No decorrer do processo de obtenção de evidências, o auditor poderá encontrar os
+> seguintes tipos de provas, que servem para validar os registros contábeis:
+> - Constatação da existência física de bens, pessoalmente, pelo auditor; [Alternativa “a”]
+> - Declaração de fontes consultadas, verbal ou formalmente escrita; [Alternativa “b”]
+> - Repetição, pelo auditor, dos cálculos que produziram situações ou resultados;
+> - Documentos que comprovem a legitimidade das transações, elaboradas internamente,
+> ou preparados por fonte externa à empresa; [Alternativa “e”]
+> - Correlacionamento dos dados examinados;
+> - Procedimentos de controle interno;
+> - Acontecimentos posteriores à data das demonstrações contábeis. [Alternativa “d”]
+> Dessa forma, o único exemplo que não consta no rol acima é a incapacidade financeira
+> de pagar credores no vencimento (letra C). Esse é um exemplo de evidência quanto à
+> finalidade, especificamente sobre a continuidade.
 
 ## Mapa de headings
 
@@ -797,14 +1044,20 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 5 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #62130717 | ID |
 | 6 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #1200942392 | ID |
 | 7 | [[P1 - Auditoria#Confirmações Externas / Circularização (NBC TA 505)]] | #1200763199 | ID |
-| 8 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #4001301441 | ID |
-| 9 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #4001161649 | órgão+ano+p. |
-| 10 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #4001161660 | ID |
-| 11 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #4000819066 | ID |
-| 12 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #4000838413 | ID |
-| 13 | [[P1 - Auditoria#Confirmações Externas / Circularização (NBC TA 505)]] | #1687477891 | ID |
-| 14 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #1588325636 | ID |
-| 15 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #34852563 | ID |
-| 16 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #62075476 | ID |
-| 17 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #1673607699 | ID |
-| 18 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #1136714879 | ID |
+| 8 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #7193419067 | curadoria |
+| 9 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #7154242905 | curadoria |
+| 10 | [[P1 - Auditoria#Testes de controle: quando, como e reaproveitamento (NBC TA 330 R1)]] | #7940723609 | curadoria |
+| 11 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #4001301441 | ID |
+| 12 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #4001161649 | órgão+ano+p. |
+| 13 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #4001161660 | ID |
+| 14 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #4000819066 | ID |
+| 15 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #4000838413 | ID |
+| 16 | [[P1 - Auditoria#Confirmações Externas / Circularização (NBC TA 505)]] | #1687477891 | ID |
+| 17 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #1588325636 | ID |
+| 18 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #34852563 | ID |
+| 19 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #62075476 | ID |
+| 20 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #1673607699 | ID |
+| 21 | [[P1 - Auditoria#Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)]] | #1136714879 | ID |
+| 23 | [[P1 - Auditoria#Confirmações Externas / Circularização (NBC TA 505)]] | #7440447536 | curadoria |
+| 24 | [[P1 - Auditoria#Tipos de evidências]] | #7079078160 | curadoria |
+| 25 | [[P1 - Auditoria#Tipos de evidências]] | #7608797687 | curadoria |

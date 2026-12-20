@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 998507735
 caderno: "Estratégia RFB · 10. Relatório de Auditoria (NBC TA 7"
 materia: Auditoria
-questoes: 17
+questoes: 22
 banca: "FGV"
-bancas: {"FGV": 17}
+bancas: {"FGV": 22}
 ano_min: 2013
 ano_max: 2022
-fiscal_pct: 47
+fiscal_pct: 36
 fonte: "inbox/RFB/Auditoria/md/10. Relatório de Auditoria (NBC TA 7.md"
 pontos: "[[Questoes/Cadernos/Auditoria/Estratégia RFB - 10. Relatório de Auditoria (NBC TA 7]]"
 ---
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Auditoria/Estratégia RFB - 10. Relatório de Audit
 
 Questões FGV do PDF do curso (`inbox/RFB/Auditoria/md/10. Relatório de Auditoria (NBC TA 7.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 17. No mapa de headings: 17.
+Questões: 22. No mapa de headings: 19.
 
-## Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria (17)
+## Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria (19)
 
 ### Q1 · #1779848288 · FGV Especialidade Ciências Contábeis (Pref Salvador/BA) 2017 · sem resposta
 
@@ -51,7 +51,6 @@ Gabarito: **B**
 > 22. Se for feita divulgação adequada da incerteza significativa nas demonstrações contábeis, o auditor deve expressar
 > uma opinião não modificada e o relatório do auditor deve incluir uma seção separada sob o título “Incerteza
 > significativa relacionada com a continuidade operacional” para:
-> 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
 >
 > (a) chamar a atenção para a nota explicativa às demonstrações contábeis que divulga os assuntos especificados no
 > item 19; e
@@ -64,11 +63,69 @@ Gabarito: **B**
 > em relação a esse assunto” – é exatamente isso que o Parágrafo de ênfase faz (destaca um assunto apropriadamente
 > divulgado nas demonstrações, sem modificar sua opinião).
 
-### Q2 · #4001245358 · FGV Analista Legislativo - Contabilidade (SF) 2022 · sem resposta
+### Q2 · #7894470014 · FGV SEMSA Manaus 2022 · sem resposta
+
+*SEMSA Manaus* · p. 51
+
+De acordo com a NBC TA 706- Parágrafos de Ênfase e Parágrafos de Outros Assuntos no
+Relatório do Auditor Independente, quando o auditor independente espera incluir um parágrafo
+de ênfase ou parágrafo de outros assuntos em seu relatório, ele deve se comunicar com os
+responsáveis pela governança no que se refere a essa expectativa e à redação proposta desse
+parágrafo. De acordo com a norma, essa comunicação possibilita que os responsáveis pela
+governança
+
+- **A)** possam conversar com o auditor e tenham oportunidade de convencê-lo a modificar a sua opinião sobre os assuntos.
+- **B)** identifiquem os responsáveis dentro da entidade pelos assuntos tratados, de modo a avaliar como o seu trabalho está sendo realizado.
+- **C)** tomem ciência da natureza dos assuntos que o auditor pretende destacar e tenham oportunidade de obter esclarecimento adicional. ✅
+- **D)** destaquem na seção “Relatório da Administração” alguns pontos de defesa em contraste aos assuntos específicos que serão divulgados pelo auditor.
+- **E)** escolham o grau de evidenciação que será dado às demonstrações contábeis, de modo que os usuários externos não julguem negativamente a entidade com base nesses assuntos.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Questões Resolvidas e Comentadas
+>
+> Nos termos da NBC TA 706, se o auditor espera incluir um parágrafo de ênfase ou parágrafo de
+> outros assuntos no seu relatório, ele deve comunicar-se com os responsáveis pela
+> governança no que se refere a essa expectativa e à redação proposta desse parágrafo
+> Essa comunicação possibilita aos responsáveis pela governança tomarem ciência da natureza
+> de quaisquer assuntos específicos que o auditor pretenda destacar no seu relatório e
+> fornecer-lhes a oportunidade de obter esclarecimento adicional do auditor, quando
+> necessário.
+
+### Q3 · #7064043024 · FGV IMBEL 2021 · sem resposta
+
+*IMBEL* · p. 52
+
+De acordo com a NBC TA 700 – Formação da Opinião e Emissão do Relatório do Auditor
+Independente sobre as Demonstrações Contábeis, o relatório do auditor deve ser por escrito.
+No relatório, a seção “Base para Opinião” deve conter
+
+- **A)** a declaração de que o trabalho foi conduzido em conformidade com as normas de auditoria. ✅
+- **B)** a identificação da entidade cujas demonstrações contábeis foram auditadas.
+- **C)** a identificação do título de cada demonstração que compõe o conjunto das demonstrações contábeis.
+- **D)** a descrição das notas explicativas, incluindo o resumo das principais políticas contábeis.
+- **E)** a especificação da data ou o período de cada demonstração que compõe o conjunto das
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Como vimos, o relatório do auditor deve incluir uma seção, logo após a seção “Opinião”, com o
+> título “Base para opinião”, que:
+> (a) declare que a auditoria foi conduzida em conformidade com as normas de auditoria;
+> (b) referencie a seção que descreve as responsabilidades do auditor, segundo as normas de
+> auditoria;
+> (c) inclua a declaração de que o auditor é independente da entidade de acordo com as
+> exigências éticas relevantes relacionadas com a auditoria e que ele atendeu às outras
+> responsabilidades éticas (...); e
+> (d) declare se o auditor acredita que a evidência de auditoria obtida por ele é suficiente e
+> apropriada para fundamentar sua opinião.
+> Nosso gabarito, portanto, é a letra A. Todas as demais assertivas trazem informações que devem
+> estar presentes na seção Opinião (e não Base para Opinião).
+
+### Q4 · #4001245358 · FGV Analista Legislativo - Contabilidade (SF) 2022 · sem resposta
 
 *Senado Federal* · p. 62
-
-10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
 
 De acordo com a NBC TA 700 - Formação da Opinião e Emissão do Relatório do Auditor Independente sobre as
 Demonstrações Contábeis, uma opinião não modificada é expressa pelo auditor quando ele conclui que
@@ -87,7 +144,7 @@ Gabarito: **E**
 > conclui que as demonstrações financeiras foram elaboradas, em todos os aspectos relevantes, de acordo com a
 > estrutura de relatório financeiro aplicável.
 
-### Q3 · #4001245360 · FGV Analista Legislativo - Contabilidade (SF) 2022 · sem resposta
+### Q5 · #4001245360 · FGV Analista Legislativo - Contabilidade (SF) 2022 · sem resposta
 
 *Senado Federal* · p. 63
 
@@ -109,13 +166,12 @@ Gabarito: **C**
 > (b) afirmar que as demonstrações contábeis foram auditadas;
 > (c) identificar o título de cada demonstração que compõe as demonstrações contábeis;
 > (d) fazer referência às notas explicativas, incluindo o resumo das principais políticas contábeis; e
-> 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
 >
 > (e) especificar a data ou o período de cada demonstração que compõe as demonstrações contábeis.
 > Pelo exposto, o gabarito só pode ser a letra C. Cuidado, as assertivas B, D e E dizem respeito a informações que
 > devem estar presentes na seção Base para Opinião (e não na seção Opinião).
 
-### Q4 · #4001040854 · FGV Especialistas em Saúde - Contador (Pref Manaus/AM) 2021 · sem resposta
+### Q6 · #4001040854 · FGV Especialistas em Saúde - Contador (Pref Manaus/AM) 2021 · sem resposta
 
 *Prefeitura de Manaus (AM)* · p. 64
 
@@ -141,7 +197,7 @@ Gabarito: **C**
 > sua opinião.
 > Nosso gabarito, portanto, é a letra C.
 
-### Q5 · #4001163293 · FGV Técnico de Arrecadação de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+### Q7 · #4001163293 · FGV Técnico de Arrecadação de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
 
 *Secretaria de Estado da Fazenda do Amazonas* · p. 64
 
@@ -151,7 +207,7 @@ Assinale a opção que indica quando isso pode acontecer.
 - **A)** O auditor obteve evidência de auditoria apropriada e suficiente e concluiu que as distorções, individualmente ou em conjunto, são relevantes, mas não generalizadas nas demonstrações contábeis.
 - **B)** O auditor obteve evidência de auditoria apropriada e suficiente e concluiu que as distorções, individualmente ou em conjunto, são relevantes e generalizadas para as demonstrações contábeis. ✅
 - **C)** Não foi possível ao auditor obter evidência apropriada e suficiente de auditoria para fundamentar sua opinião e ele concluiu que os possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis poderiam ser relevantes, mas não generalizados.
-- **D)** O auditor não conseguiu obter evidência de auditoria apropriada e suficiente para fundamentar a sua opinião e concluiu que os possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis poderiam ser relevantes e 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA) generalizados.
+- **D)** O auditor não conseguiu obter evidência de auditoria apropriada e suficiente para fundamentar a sua opinião e concluiu que os possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis poderiam ser relevantes e generalizados.
 - **E)** O auditor concluiu que, independentemente de ter obtido evidência de auditoria apropriada e suficiente sobre cada uma das incertezas, não é possível expressar uma opinião sobre as demonstrações contábeis devido à interação das incertezas e seu possível efeito cumulativo sobre essas demonstrações contábeis.
 
 Gabarito: **B**
@@ -160,7 +216,7 @@ Gabarito: **B**
 > Para emitir opinião adversa, o auditor precisa obter evidência de que as demonstrações contábeis apresentam
 > distorções relevantes e generalizadas.
 
-### Q6 · #4001161702 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+### Q8 · #4001161702 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
 
 *Secretaria de Estado da Fazenda do Amazonas* · p. 65
 
@@ -188,9 +244,8 @@ Gabarito: **B**
 > em parágrafo de outros assuntos, após o parágrafo da opinião, observando os exemplos apresentados nos Anexos II e
 > III. Para manter a uniformidade dos relatórios de auditoria, a referência à DVA deve seguir essa disposição para todas
 > as entidades.
-> 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
 
-### Q7 · #4000838410 · FGV Auditor Técnico de Controle Externo - Auditoria de Obras Públicas (TCE AM) 2021 · sem resposta
+### Q9 · #4000838410 · FGV Auditor Técnico de Controle Externo - Auditoria de Obras Públicas (TCE AM) 2021 · sem resposta
 
 *Tribunal de Contas do Estado do Amazonas* · p. 66
 
@@ -221,7 +276,7 @@ Gabarito: **E**
 > A22 e A23).
 > Logo, gabarito, alternativa E.
 
-### Q8 · #4000819075 · FGV Auditor de Controle Externo (TCE PI) 2021 · sem resposta
+### Q10 · #4000819075 · FGV Auditor de Controle Externo (TCE PI) 2021 · sem resposta
 
 *Tribunal de Contas do Estado do Piauí* · p. 68
 
@@ -251,9 +306,8 @@ Gabarito: **C**
 > 2021
 > FGV
 > Tribunal de Contas do Estado do Amazonas
-> 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
 
-### Q9 · #50590113 · FGV Auditor Fiscal de Tributos Estaduais (SEFIN RO) 2017 · sem resposta
+### Q11 · #50590113 · FGV Auditor Fiscal de Tributos Estaduais (SEFIN RO) 2017 · sem resposta
 
 *Secretaria de Estado da Fazenda de Rondônia* · p. 69
 
@@ -270,15 +324,13 @@ Nesse caso, o auditor independente deve emitir um relatório com
 Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
->
 > Bateu o olho na expressão do enunciado “não é generalizada”, já pode “cravar” o gabarito opinião com ressalva.
 > Analisando a questão de forma completa, o enunciado nos diz que o “auditor concluiu que os estoques estão
 > superavaliados” (ou seja, obteve evidência apropriada e suficiente). Diz ainda que as distorções são “relevantes e não
 > generalizadas”. Pelo exposto, estamos na primeira linha e na primeira coluna de nossa tabelinha (opinião com ressalva).
 > Veja:
 
-### Q10 · #62120801 · FGV Consultor Legislativo - Especialidade: Assessoramento em Orçamentos (ALE-RO) 2018 · sem resposta
+### Q12 · #62120801 · FGV Consultor Legislativo - Especialidade: Assessoramento em Orçamentos (ALE-RO) 2018 · sem resposta
 
 *Assembleia Legislativa do Estado de Rondônia* · p. 70
 
@@ -312,7 +364,6 @@ Gabarito: **C**
 > 11.3.9.2 – Quando houver participação de outros auditores independentes no exame das demonstrações contábeis das
 > controladas e/ ou coligadas, relevantes, o auditor da controladora e/ou investidora deve destacar esse fato no seu
 > parecer.
-> 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
 >
 > 11.3.9.3 – Nessas circunstâncias, o auditor da controladora e/ou investidora deve expressar sua opinião sobre as
 > demonstrações contábeis como um todo, baseando-se exclusivamente no parecer de outro auditor com respeito às
@@ -325,7 +376,7 @@ Gabarito: **C**
 > Frisamos que a NBC T 11 foi revogada pela primeira versão da NBC TA 200, a partir de 01/01/2010. Não obstante, não
 > é incomum as bancas cobrarem alguns entendimentos desse, e outros, normativos revogados.
 
-### Q11 · #62120806 · FGV Consultor Legislativo - Especialidade: Assessoramento em Orçamentos (ALE-RO) 2018 · sem resposta
+### Q13 · #62120806 · FGV Consultor Legislativo - Especialidade: Assessoramento em Orçamentos (ALE-RO) 2018 · sem resposta
 
 *Assembleia Legislativa do Estado de Rondônia* · p. 71
 
@@ -353,13 +404,12 @@ Gabarito: **C**
 > contábeis – letra E;
 > Grande catástrofe que tenha tido, ou continue a ter, efeito significativo sobre a posição patrimonial e financeira da
 > entidade – letra B.
-> 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
 >
 > Logo, por eliminação podemos “cravar” o gabarito letra C. Entendemos que o examinador considerou a constituição
 > da conta “perdas estimadas para crédito de liquidação duvidosa com saldo insuficiente” como uma distorção relevante,
 > mas não generalizada.
 
-### Q12 · #956760120 · FGV Analista de Planejamento e Finanças (SEPOG/RO) 2017 · sem resposta
+### Q14 · #956760120 · FGV Analista de Planejamento e Finanças (SEPOG/RO) 2017 · sem resposta
 
 *Secretaria de Estado do Planejamento, Orçamento e Gestão de Rondônia* · p. 72
 
@@ -367,7 +417,7 @@ As situações a seguir são exemplos de circunstâncias em que o auditor, de ac
 necessário incluir um parágrafo de ênfase, à exceção de uma. Assinale-a.
 
 - **A)** Existência de incerteza relativa ao desfecho futuro de litígio excepcional.
-- **B)** Existência de incerteza relativa ao desfecho futuro de ação regulatória. 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
+- **B)** Existência de incerteza relativa ao desfecho futuro de ação regulatória.
 - **C)** Aplicação antecipada de nova norma contábil com efeito disseminado de forma generalizada nas demonstrações contábeis, antes da sua data de vigência, quando permitido.
 - **D)** Grande catástrofe que tenha tido, ou continue a ter, efeito significativo sobre a posição patrimonial e financeira da entidade.
 - **E)** Descumprimento de norma contábil com efeito relevante no resultado. ✅
@@ -389,7 +439,7 @@ Gabarito: **E**
 > evidência de distorção. Se há distorção com efeito relevante no resultado, estamos diante de um caso de modificação
 > de opinião (e não Parágrafo de Ênfase).
 
-### Q13 · #4000313249 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá/MT) 2014 · sem resposta
+### Q15 · #4000313249 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá/MT) 2014 · sem resposta
 
 *Prefeitura de Cuiabá (MT)* · p. 74
 
@@ -413,14 +463,13 @@ Gabarito: **B**
 > continuidade operacional pela administração. Vejam que é dito que as demonstrações não refletem a incerteza em
 > relação à capacidade de funcionamento da empresa.
 > Nesses casos, como explicado na questão anterior, o auditor deve emitir uma opinião adversa.
-> 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
 >
 > Como o enunciado diz que a empresa não possui capacidade de financiamento (saldo de financiamentos maior que o
 > patrimônio líquido) e a renegociação não é possível, o examinador entendeu que os efeitos das distorções são
 > relevantes e generalizados, sendo caso – portanto – de opinião adversa.
 > Gabarito: “B”.
 
-### Q14 · #4000762378 · FGV Supervisor - Auditor (IMBEL) 2021 · sem resposta
+### Q19 · #4000762378 · FGV Supervisor - Auditor (IMBEL) 2021 · sem resposta
 
 *Indústria de Material Bélico do Brasil* · p. 129
 
@@ -447,7 +496,6 @@ Gabarito: **C**
 > (b) segurança razoável é um alto nível de segurança, mas não é uma garantia de que uma auditoria conduzida, de
 > acordo com as normas de auditoria sempre detectará uma distorção relevante, quando ela existir; e
 > (c) as distorções podem decorrer de fraude ou erro, e:
-> 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
 >
 > (i) descrever que elas são consideradas relevantes se, individualmente ou em conjunto, pudesse ser razoavelmente
 > esperado que elas influenciassem as decisões econômicas de usuários tomadas com base nas demonstrações
@@ -465,7 +513,7 @@ Gabarito: **C**
 > Letras D e E: não se pode “garantir” que as demonstrações estarão livres de distorção relevante, sejam causadas por
 > fraude ou por erro. Do contrário, deve-se buscar uma segurança razoável nesse sentido.
 
-### Q15 · #4000838411 · FGV Auditor Técnico de Controle Externo - Auditoria de Obras Públicas (TCE AM) 2021 · sem resposta
+### Q20 · #4000838411 · FGV Auditor Técnico de Controle Externo - Auditoria de Obras Públicas (TCE AM) 2021 · sem resposta
 
 *Tribunal de Contas do Estado do Amazonas* · p. 130
 
@@ -483,9 +531,8 @@ Gabarito: **C**
 > Diante da impossibilidade de obtenção de evidência apropriada e suficiente, o auditor pode emitir uma opinião com
 > ressalva (se os possíveis efeitos forem não generalizados) ou abster-se de opinar (se os possíveis efeitos forem
 > generalizados).
-> 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
 
-### Q16 · #956736975 · FGV Analista de Planejamento e Finanças (SEPOG/RO) 2017 · sem resposta
+### Q21 · #956736975 · FGV Analista de Planejamento e Finanças (SEPOG/RO) 2017 · sem resposta
 
 *Secretaria de Estado do Planejamento, Orçamento e Gestão de Rondônia* · p. 133
 
@@ -504,14 +551,13 @@ Gabarito: **B**
 > Principais assuntos de auditoria são assuntos que, segundo o julgamento profissional do auditor, foram os mais
 > significativos na auditoria das demonstrações contábeis do período corrente. Os principais assuntos de auditoria são
 > selecionados entre os assuntos comunicados aos responsáveis pela governança.
-> 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
 >
 > A ordem de apresentação de cada assunto na seção dos “Principais assuntos de auditoria” é questão de julgamento
 > profissional. Para exemplificar, essas informações podem ser organizadas por ordem de importância, de acordo com o
 > julgamento do auditor, ou podem corresponder à maneira como esses assuntos são divulgados nas demonstrações
 > contábeis.
 
-### Q17 · #958322522 · FGV Consultor Legislativo - Orçamento Público (ALE MA) 2013 · sem resposta
+### Q22 · #958322522 · FGV Consultor Legislativo - Orçamento Público (ALE MA) 2013 · sem resposta
 
 *Assembleia Legislativa do Estado do Maranhão* · p. 136
 
@@ -535,7 +581,6 @@ Gabarito: **D**
 > "não representa um erro significativo a ponto de distorcer os valores dos resultados apresentados”.
 > Estamos diante, portanto, de uma opinião COM RESSALVA.
 > 10.9 Respostas das Questões Subjetivas
-> 10. Relatório de Auditoria (NBC TA 700, 705 e 706) (NBC TA e PA)
 >
 > 1) O que é e como é formada a opinião do auditor?
 > Resposta: O auditor deve formar sua opinião sobre se as demonstrações contábeis são
@@ -563,7 +608,86 @@ Gabarito: **D**
 > Resposta: Quando, tendo obtido evidência de auditoria apropriada e suficiente, o auditor
 > conclui que as distorções, individualmente ou em conjunto, são relevantes e generalizadas
 > para as demonstrações contábeis.
+> 7) Quando deve ser emitido relatório com abstenção de opinião?
 > […]
+
+## (sem heading) (3)
+
+### Q16 · #7888836600 · FGV Senado 2022 · sem resposta
+
+*Senado* · p. 119
+
+De acordo com a NBC TA 700, uma opinião não modificada é expressa pelo auditor
+quando ele conclui que
+
+- **A)** a auditoria foi conduzida em conformidade com as normas de auditoria.
+- **B)** todas as demonstrações contábeis auditadas no exercício devem receber o mesmo tipo de opinião.
+- **C)** há concordância em relação ao relatório emitido no exercício anterior por outro auditor.
+- **D)** as demonstrações auditadas recebem o mesmo tipo de opinião que as auditadas no exercício anterior.
+- **E)** as demonstrações são elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> São 2 os tipos de opinião em auditoria: não modificada e modificada.
+> A opinião não modificada (também conhecida como sem ressalvas, limpa ou plena) é
+> expressa pelo auditor quando ele conclui que as demonstrações financeiras foram
+> elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório
+
+### Q17 · #7003920246 · FGV Senado 2022 · sem resposta
+
+*Senado* · p. 119
+
+No relatório do auditor independente, a primeira seção é chamada de "Opinião". De
+acordo com a NBC TA 700, essa seção deve:
+
+- **A)** descrever a auditoria, especificando as responsabilidades do auditor.
+- **B)** declarar que a auditoria foi conduzida de acordo com as normas de auditoria.
+- **C)** fazer referência às notas explicativas, incluindo o resumo das principais políticas contábeis. ✅
+- **D)** referenciar a seção que descreve as responsabilidades do auditor, segundo as normas.
+- **E)** declarar que o auditor acredita que a evidência obtida por ele é suficiente e apropriada para fundamentar sua opinião.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Como vimos, a seção opinião deve trazer, além da própria opinião, também o seguinte:
+> (d) fazer referência às notas explicativas, incluindo o resumo das principais políticas
+> contábeis; e
+> (e) especificar a data ou o período de cada demonstração que compõe as
+> Pelo exposto, o gabarito só pode ser a letra C. Cuidado, as assertivas B, D e E dizem
+> respeito a informações que devem estar presentes na seção Base para Opinião (e não na
+> seção Opinião).
+
+### Q18 · #7090525770 · FGV IMBEL 2021 · sem resposta
+
+*IMBEL* · p. 122
+
+De acordo com a NBC TA 700 – Formação da Opinião e Emissão do Relatório do
+Auditor Independente sobre as Demonstrações Contábeis, o relatório do auditor deve ser
+por escrito. No relatório, a seção “Base para Opinião” deve conter
+
+- **A)** a declaração de que o trabalho foi conduzido em conformidade com as normas de auditoria. ✅
+- **B)** a identificação da entidade cujas demonstrações contábeis foram auditadas.
+- **C)** a identificação do título de cada demonstração que compõe o conjunto das
+- **D)** a descrição das notas explicativas, incluindo o resumo das principais políticas contábeis.
+- **E)** a especificação da data ou o período de cada demonstração que compõe o conjunto das demonstrações contábeis.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Como vimos, o relatório do auditor deve incluir uma seção, logo após a seção “Opinião”,
+> com o título “Base para opinião”, que:
+> (a) declare que a auditoria foi conduzida em conformidade com as normas de
+> auditoria;
+> (b) referencie a seção que descreve as responsabilidades do auditor, segundo as normas
+> de auditoria;
+> (c) inclua a declaração de que o auditor é independente da entidade de acordo com as
+> exigências éticas relevantes relacionadas com a auditoria e que ele atendeu às outras
+> responsabilidades éticas (...); e
+> (d) declare se o auditor acredita que a evidência de auditoria obtida por ele é suficiente
+> e apropriada para fundamentar sua opinião.
+> Nosso gabarito, portanto, é a letra A. Todas as demais assertivas trazem informações que
+> devem estar presentes na seção Opinião (e não Base para Opinião).
 
 ## Mapa de headings
 
@@ -572,19 +696,21 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
 | 1 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #1779848288 | órgão+ano+p. |
-| 2 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4001245358 | PDF de um tema |
-| 3 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4001245360 | PDF de um tema |
-| 4 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4001040854 | órgão+ano+p. |
-| 5 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4001163293 | órgão+ano+p. |
-| 6 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4001161702 | órgão+ano+p. |
-| 7 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4000838410 | órgão+ano+p. |
-| 8 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4000819075 | órgão+ano+p. |
-| 9 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #50590113 | órgão+ano+p. |
-| 10 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #62120801 | órgão+ano+p. |
-| 11 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #62120806 | órgão+ano+p. |
-| 12 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #956760120 | órgão+ano+p. |
-| 13 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4000313249 | órgão+ano+p. |
-| 14 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4000762378 | PDF de um tema |
-| 15 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4000838411 | órgão+ano+p. |
-| 16 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #956736975 | PDF de um tema |
-| 17 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #958322522 | PDF de um tema |
+| 2 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #7894470014 | curadoria |
+| 3 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #7064043024 | curadoria |
+| 4 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4001245358 | curadoria |
+| 5 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4001245360 | curadoria |
+| 6 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4001040854 | órgão+ano+p. |
+| 7 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4001163293 | órgão+ano+p. |
+| 8 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4001161702 | órgão+ano+p. |
+| 9 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4000838410 | órgão+ano+p. |
+| 10 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4000819075 | órgão+ano+p. |
+| 11 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #50590113 | órgão+ano+p. |
+| 12 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #62120801 | órgão+ano+p. |
+| 13 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #62120806 | órgão+ano+p. |
+| 14 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #956760120 | órgão+ano+p. |
+| 15 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4000313249 | órgão+ano+p. |
+| 19 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4000762378 | curadoria |
+| 20 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #4000838411 | órgão+ano+p. |
+| 21 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #956736975 | curadoria |
+| 22 | [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] | #958322522 | curadoria |

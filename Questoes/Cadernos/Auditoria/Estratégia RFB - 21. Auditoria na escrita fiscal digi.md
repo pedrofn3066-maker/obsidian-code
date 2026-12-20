@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 998524775
 caderno: "Estratégia RFB · 21. Auditoria na escrita fiscal digi"
 materia: Auditoria
@@ -31,7 +31,6 @@ Comunicação (ICMS) e/ou do Imposto sobre Produtos Industrializados (IPI), em c
 Escrituração Fiscal Digital – EFD ICMS/IPI (versão 3.0.6).
 
 Assinale o formato correto de assinatura com certificado digital, do tipo A1 ou A3, aceito pelo sistema EFD-ICMS/IPI:
-21. Auditoria na escrita fiscal digital (EFD) e na nota fiscal eletrônica (NFe).
 
 - **A)** e-PJ ou e-CNPJ que contenha, no mínimo, os 9 primeiros caracteres do estabelecimento.
 - **B)** e-PF ou e-CPF do microempreendedor Individual ou do representante legal da empresa no cadastro CNPJ.
@@ -62,7 +61,6 @@ Gabarito: **C**
 >
 > A letra A erra ao mencionar 9 primeiros caracteres (são os 8 primeiros). A letra B menciona de forma incorreta o MEI (o
 > correto seria produtor rural). A letra D inclui a Fazenda Estadual de forma incorreta. A letra E erra ao dizer que o
-> 21. Auditoria na escrita fiscal digital (EFD) e na nota fiscal eletrônica (NFe).
 >
 > inventariante não precisa de procuração.
 >
@@ -96,7 +94,6 @@ Gabarito: **B**
 > Redução de custos com a dispensa de emissão e armazenamento de documentos em papel;
 > Eliminação do papel;
 > Redução de custos com a racionalização e simplificação das obrigações acessórias – letra C;
-> 21. Auditoria na escrita fiscal digital (EFD) e na nota fiscal eletrônica (NFe).
 >
 > Uniformização das informações que o contribuinte presta às diversas unidades federadas – letra D;
 > Redução do envolvimento involuntário em práticas fraudulentas;
@@ -133,7 +130,6 @@ equiparado, nos termos da legislação federal.
 III. Ficam as unidades federadas autorizadas a estabelecer a obrigatoriedade da utilização da NF-e, a qual será fixada por
 intermédio de Protocolo ICMS, o qual será dispensado a partir de 1º de julho de 2011.
 Assinale
-21. Auditoria na escrita fiscal digital (EFD) e na nota fiscal eletrônica (NFe).
 
 - **A)** se apenas as afirmativas I e II estiverem corretas. ✅
 - **B)** se todas as afirmativas estiverem corretas.
@@ -170,7 +166,7 @@ Assinale:
 - **B)** se somente as afirmativas I e III estiverem corretas.
 - **C)** se somente as afirmativas II e III estiverem corretas. ✅
 - **D)** se somente a afirmativa II estiver correta.
-- **E)** se somente a afirmativa I estiver correta. 21. Auditoria na escrita fiscal digital (EFD) e na nota fiscal eletrônica (NFe).
+- **E)** se somente a afirmativa I estiver correta.
 
 Gabarito: **C**
 

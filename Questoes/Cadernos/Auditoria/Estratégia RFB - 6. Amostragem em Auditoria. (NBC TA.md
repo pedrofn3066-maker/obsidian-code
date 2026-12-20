@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 927386571
 caderno: "Estratégia RFB · 6. Amostragem em Auditoria. (NBC TA"
 materia: Auditoria
@@ -9,7 +9,7 @@ banca: "FGV"
 bancas: {"FGV": 30}
 ano_min: 2013
 ano_max: 2024
-fiscal_pct: 70
+fiscal_pct: 67
 fonte: "inbox/RFB/Auditoria/md/6. Amostragem em Auditoria. (NBC TA.md"
 pontos: "[[Questoes/Cadernos/Auditoria/Estratégia RFB - 6. Amostragem em Auditoria. (NBC TA]]"
 ---
@@ -69,7 +69,6 @@ Gabarito: **C**
 > As distorções encontradas na amostra devem ser projetadas para a população de modo a se
 > obter uma visão mais ampla da escala de distorção, mas essa projeção pode ainda não ser
 > suficiente para determinar o valor a ser registrado.
-> 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 >
 > Quando a distorção tiver sido estabelecida como uma anomalia, ela pode ser excluída da
 > projeção das distorções para a população. Entretanto, o efeito de tal distorção, se não for
@@ -109,7 +108,27 @@ Gabarito: **E**
 > de amostragem que o auditor está disposto a aceitar e o tamanho da amostra. Dessa maneira, quanto menor esse
 > risco, maior deve ser o tamanho da amostra.
 
-### Q3 · #4000816420 · FGV Auditor Técnico de Controle Externo - Auditoria Governamental (TCE AM) 2021 · sem resposta
+### Q3 · #4001163276 · FGV Técnico de Arrecadação de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+
+*Secretaria de Estado da Fazenda do Amazonas* · p. 50
+
+De acordo com a NBC TA 530 – Amostragem em Auditoria, o auditor deve determinar o tamanho da amostra suficiente, de
+modo a reduzir o risco de amostragem a um nível mínimo aceitável.
+Assinale a opção que indica um fator cujo efeito é o aumento no tamanho da amostra em testes de detalhe, considerando
+que não há modificação em outros fatores.
+
+- **A)** Aumento na distorção tolerável.
+- **B)** Estratificação da população, quando apropriado.
+- **C)** Quantidade de unidades de amostragem na população.
+- **D)** Aumento no valor da distorção que o auditor espera encontrar na população. ✅
+- **E)** Aumento no uso de outros procedimentos substantivos direcionados à mesma afirmação.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Questão aborda os fatores relevantes que o planejamento da auditoria interna deve considerar. Segundo a NBC TI 01:
+
+### Q4 · #4000816420 · FGV Auditor Técnico de Controle Externo - Auditoria Governamental (TCE AM) 2021 · sem resposta
 
 *Tribunal de Contas do Estado do Amazonas* · p. 51
 
@@ -126,8 +145,6 @@ Um aumento na taxa esperada de desvio da população a ser testada é um fator c
 Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
->
 > A taxa esperada de desvio é um fator que possui relação direta com o tamanho da amostra. Basta raciocinarmos da
 > seguinte maneira: quanto maior a taxa de desvio que o auditor espera encontrar, mais segurança ele precisa, ou seja,
 > ele tem que se precaver, aumentando também o tamanho da amostra. Raciocínio semelhante podemos adotar para a
@@ -138,7 +155,7 @@ Gabarito: **A**
 > a taxa esperada de desvio influencia o tamanho da amostra no contexto dos testes de controle (o que é lógico, uma
 > vez que se trata da taxa de desvio dos controles).
 
-### Q4 · #4000825012 · FGV Auditor Fiscal da Receita Estadual (SEFAZ ES) 2021 · sem resposta
+### Q5 · #4000825012 · FGV Auditor Fiscal da Receita Estadual (SEFAZ ES) 2021 · sem resposta
 
 *Secretaria de Estado da Fazenda do Espírito Santo* · p. 52
 
@@ -174,14 +191,13 @@ Gabarito: **E**
 > ERRADA. A quantidade de unidades de amostragem tem efeito negligenciável sobre o tamanho da amostra. Segundo
 > as normas, temos que raciocinar que, para populações grandes, um aumento na quantidade de unidades de
 > amostragem tem pouco ou nenhum efeito sobre o tamanho da amostra.
-> 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 >
 > A letra E está correta.
 > CORRETA. Um aumento da taxa esperada de desvio traz a necessidade de um nível maior de segurança, daí a relação
 > direta com o tamanho da amostra. Logo, quando temos um aumento na taxa esperada de desvio, temos também um
 > aumento do tamanho da amostra.
 
-### Q6 · #1636052411 · FGV Agente de Fiscalização - Economia (TCM SP) 2015 · sem resposta
+### Q7 · #1636052411 · FGV Agente de Fiscalização - Economia (TCM SP) 2015 · sem resposta
 
 *Tribunal de Contas do Município de São Paulo* · p. 54
 
@@ -206,7 +222,6 @@ Gabarito: **A**
 > [!quote]- Comentário do professor (Estratégia)
 > Como vimos ao longo da aula, o nível de risco de amostragem que o auditor está disposto a aceitar afeta a tamanha
 > da amostra exigida (item I correto). Quanto menor o risco que o auditor está disposto a aceitar, maior deve ser o
-> 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 >
 > tamanho da amostra – item A10 da NBC TA 530.
 > Ao definir o risco de amostragem, a NBC TA 530 apresenta tipos de conclusões errôneas a que o auditor pode chegar,
@@ -234,7 +249,7 @@ Gabarito: **A**
 > visto que, normalmente, conduziriam o auditor a realizar trabalhos adicionais, o que estabeleceria que as conclusões
 > […]
 
-### Q11 · #4001507214 · FGV Auditor Tributário Municipal (Pref São José dos Campos/SP) 2024 · sem resposta
+### Q12 · #4001507214 · FGV Auditor Tributário Municipal (Pref São José dos Campos/SP) 2024 · sem resposta
 
 *Prefeitura de São José dos Campos (SP)* · p. 95
 
@@ -257,7 +272,7 @@ Gabarito: **E**
 > auditoria. As demais assertivas são absurdas.
 > Gabarito: “E”.
 
-### Q12 · #4001507494 · FGV Auditor Tributário Municipal (Pref São José dos Campos/SP) 2024 · sem resposta
+### Q13 · #4001507494 · FGV Auditor Tributário Municipal (Pref São José dos Campos/SP) 2024 · sem resposta
 
 *Prefeitura de São José dos Campos (SP)* · p. 95
 
@@ -273,7 +288,7 @@ Está correto o que se indica em
 
 - **A)** I, somente.
 - **B)** I e II, somente.
-- **C)** I e III, somente. 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
+- **C)** I e III, somente.
 - **D)** II e III, somente.
 - **E)** I, II e III. ✅
 
@@ -287,13 +302,12 @@ Gabarito: **E**
 >
 > Gabarito: “E”.
 
-### Q15 · #4001670695 · FGV Inspetor - Perfil 1 - Mercado de Capitais (CVM) 2024 · sem resposta
+### Q16 · #4001670695 · FGV Inspetor - Perfil 1 - Mercado de Capitais (CVM) 2024 · sem resposta
 
 *Comissão de Valores Mobiliários* · p. 98
 
 Tendo em vista o objetivo do uso da amostragem em auditoria, que é o de proporcionar uma base razoável para o auditor
 chegar a uma conclusão quanto à população da qual a amostra é selecionada, analise os fatores a seguir.
-6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 
 I. Incremento na distorção tolerável.
 
@@ -325,7 +339,7 @@ Gabarito: **E**
 > Logo, o gabarito é a letra E.
 > Gabarito: “E”.
 
-### Q17 · #4001921526 · FGV Auditor Fiscal do Tesouro Municipal (Pref Nova Iguaçu/RJ) 2024 · sem resposta
+### Q18 · #4001921526 · FGV Auditor Fiscal do Tesouro Municipal (Pref Nova Iguaçu/RJ) 2024 · sem resposta
 
 *Prefeitura de Nova Iguaçu (RJ)* · p. 100
 
@@ -344,7 +358,7 @@ As afirmativas são, respectivamente:
 - **B)** V – F – F. ✅
 - **C)** V – F – V.
 - **D)** F – V – V.
-- **E)** F – V – F. 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
+- **E)** F – V – F.
 
 Gabarito: **B**
 
@@ -362,7 +376,7 @@ Gabarito: **B**
 > Gabarito seria F-F-F. Por isso a questão foi anulada.
 > Gabarito: “Anulada”.
 
-### Q18 · #4001926637 · FGV Contador (Pref Nova Iguaçu/RJ) 2024 · sem resposta
+### Q19 · #4001926637 · FGV Contador (Pref Nova Iguaçu/RJ) 2024 · sem resposta
 
 *Prefeitura de Nova Iguaçu (RJ)* · p. 101
 
@@ -382,7 +396,7 @@ Está correto o que se afirma em:
 - **A)** I, somente. ✅
 - **B)** I e II, somente.
 - **C)** I e III, somente.
-- **D)** II e III, somente. 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
+- **D)** II e III, somente.
 - **E)** I, II e III.
 
 Gabarito: **A**
@@ -395,7 +409,7 @@ Gabarito: **A**
 > III: ERRADO. Na amostragem, por definição, cada unidade deve ter a mesma chance de seleção.
 > Gabarito: “A”.
 
-### Q19 · #4001790412 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Contabilidade (Poder Judiciário da União) 2024 · sem resposta
+### Q20 · #4001790412 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Contabilidade (Poder Judiciário da União) 2024 · sem resposta
 
 *Tribunal Regional Federal (1ª Região)* · p. 102
 
@@ -417,7 +431,6 @@ Gabarito: **D**
 > ERRADA. Na amostragem não estatística (ou não probabilística) não se pode extrapolar os resultados obtidos com a
 > amostra para toda a população.
 > A letra B está incorreta.
-> 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 >
 > ERRADA. É o contrário. Essa abordagem de amostragem é utilizada quando se quer obter conclusões acerca de itens
 > com determinadas características (ex.: extremas ou atípicas).
@@ -434,7 +447,7 @@ Gabarito: **D**
 > características da população são representadas pelos elementos selecionados, uma vez que não se conhece - a priori -
 > a probabilidade que um elemento da população tem de pertencer à amostra.
 
-### Q20 · #4001834480 · FGV Auditor Fiscal Tributário (Pref Macaé/RJ) 2024 · sem resposta
+### Q21 · #4001834480 · FGV Auditor Fiscal Tributário (Pref Macaé/RJ) 2024 · sem resposta
 
 *Prefeitura de Macaé (RJ)* · p. 103
 
@@ -456,7 +469,7 @@ mesma chance de ser selecionada.
 Está correto o que se afirma em
 
 - **A)** I, somente.
-- **B)** I e II, somente. 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
+- **B)** I e II, somente.
 - **C)** I e III, somente.
 - **D)** II e III somente.
 - **E)** I, II e III. ✅
@@ -475,11 +488,9 @@ Gabarito: **E**
 > de testes de controles ou uma distorção, no caso de testes de detalhes.
 > Gabarito: “E”.
 
-### Q21 · #4001301438 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
+### Q22 · #4001301438 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
 
 *Secretaria de Estado da Fazenda de Minas Gerais* · p. 105
-
-6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 
 De acordo com a NBC TA 530 – Amostragem em Auditoria, o risco de amostragem pode levar a conclusões errôneas como,
 por exemplo, no caso de teste de controles, em que os controles são considerados menos eficazes do que realmente são ou,
@@ -511,13 +522,11 @@ Gabarito: **C**
 > “pecou por excesso”.
 > Gabarito: “C”.
 
-### Q22 · #4001301440 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
+### Q23 · #4001301440 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
 
 *Secretaria de Estado da Fazenda de Minas Gerais* · p. 106
 
 O auditor pode levar em consideração numerosos fatores para determinar o tamanho da amostra.
-
-6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 
 Assinale a opção que apresenta um fator que gera efeito negligenciável no tamanho da amostra em teste de controle em
 populações grandes.
@@ -538,7 +547,7 @@ Gabarito: **A**
 > negligenciável sobre o tamanho da amostra.
 > Gabarito: “A”
 
-### Q23 · #4001336116 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
+### Q24 · #4001336116 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
 
 *Receita Federal do Brasil* · p. 107
 
@@ -554,8 +563,6 @@ II. Aumento no uso de outros procedimentos substantivos direcionados à mesma a
 III. Aumento no valor da distorção que o auditor espera encontrar na população.
 
 IV. Quantidade de unidades de amostragem na população.
-
-6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 
 De acordo com a NBC TA 530, assinale a opção que indica os fatores que têm como efeito um aumento no tamanho da
 amostra.
@@ -574,28 +581,6 @@ Gabarito: **B**
 > O uso de outros procedimentos direcionados à mesma afirmação tem relação inversa com o tamanho da amostra. E a
 > quantidade de unidades de amostragem na população tem efeito negligenciável.
 > Gabarito: “B”.
-
-### Q25 · #4001163276 · FGV Técnico de Arrecadação de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
-
-*Secretaria de Estado da Fazenda do Amazonas* · p. 110
-
-De acordo com a NBC TA 530 – Amostragem em Auditoria, o auditor deve determinar o tamanho da amostra suficiente, de
-modo a reduzir o risco de amostragem a um nível mínimo aceitável.
-Assinale a opção que indica um fator cujo efeito é o aumento no tamanho da amostra em testes de detalhe, considerando
-que não há modificação em outros fatores.
-
-- **A)** Aumento na distorção tolerável.
-- **B)** Estratificação da população, quando apropriado.
-- **C)** Quantidade de unidades de amostragem na população.
-- **D)** Aumento no valor da distorção que o auditor espera encontrar na população. ✅
-- **E)** Aumento no uso de outros procedimentos substantivos direcionados à mesma afirmação.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
->
-> Questão aborda os fatores relevantes que o planejamento da auditoria interna deve considerar. Segundo a NBC TI 01:
 
 ### Q28 · #62120793 · FGV Consultor Legislativo - Especialidade: Assessoramento em Orçamentos (ALE-RO) 2018 · sem resposta
 
@@ -619,7 +604,7 @@ Gabarito: **A**
 
 ## Métodos de Seleção, Estratificação, Projeção e NBC T 11 (12)
 
-### Q5 · #236657684 · FGV Controladoria (CM Salvador/BA) 2017 · sem resposta
+### Q6 · #236657684 · FGV Controladoria (CM Salvador/BA) 2017 · sem resposta
 
 *Câmara Municipal de Salvador (BA)* · p. 53
 
@@ -652,9 +637,8 @@ Gabarito: **E**
 > 2018
 > FGV
 > Assembleia Legislativa do Estado de Rondônia
-> 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 
-### Q7 · #1136196394 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
+### Q8 · #1136196394 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
 
 *Controladoria-Geral do Estado do Maranhão* · p. 55
 
@@ -671,11 +655,10 @@ Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
 > São 05 os métodos de seleção da amostra trazidos pela NBC TA 530. Veja mais uma vez:
-> 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 >
 > A única assertiva que não consta no rol acima apresentado é a letra A (seleção por intervalo).
 
-### Q8 · #1576119652 · FGV Técnico Superior Especializado - Ciências Contábeis (DPE RJ) 2014 · sem resposta
+### Q9 · #1576119652 · FGV Técnico Superior Especializado - Ciências Contábeis (DPE RJ) 2014 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 56
 
@@ -706,7 +689,6 @@ Gabarito: **B**
 > conglomerados) os principais tipos de amostragem probabilística (ou estatística). Vimos, ao longo da aula, que o
 > objetivo da estratificação é reduzir a variabilidade dos itens de cada estrato, o que é feito pela divisão da população
 > em subpopulações com características homogêneas.
-> 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 >
 > Podemos dizer que a amostragem por conglomerados lembra um pouco o processo de estratificação, uma vez que em
 > ambos os casos a população é dividida em grupos semelhantes.
@@ -720,7 +702,7 @@ Gabarito: **B**
 > os maiores valores serão necessariamente testados.
 > Gabarito: “B”.
 
-### Q9 · #1531937976 · FGV Auditor Legislativo (ALBA) 2014 · sem resposta
+### Q10 · #1531937976 · FGV Auditor Legislativo (ALBA) 2014 · sem resposta
 
 *Assembleia Legislativa do Estado da Bahia* · p. 57
 
@@ -740,7 +722,7 @@ Gabarito: **C**
 > dividida pelo tamanho da amostra para dar um intervalo de amostragem como, por exemplo, 50, e após determinar um
 > ponto de início dentro das primeiras 50, toda 50ª unidade de amostragem seguinte é selecionada.
 
-### Q10 · #421125096 · FGV Auditor do Tesouro Municipal - Auditoria (Pref Recife/PE) 2014 · sem resposta
+### Q11 · #421125096 · FGV Auditor do Tesouro Municipal - Auditoria (Pref Recife/PE) 2014 · sem resposta
 
 *Prefeitura de Recife (PE)* · p. 58
 
@@ -773,7 +755,7 @@ Gabarito: **E**
 > definir a amostragem em auditoria, o auditor executa os procedimentos de auditoria para obter evidência de que a
 > população da qual a amostra de auditoria foi extraída está completa.
 
-### Q13 · #4001545733 · FGV Auditor de Contas Públicas - Auditoria Governamental (CGE PB) 2024 · sem resposta
+### Q14 · #4001545733 · FGV Auditor de Contas Públicas - Auditoria Governamental (CGE PB) 2024 · sem resposta
 
 *Controladoria-Geral do Estado da Paraíba* · p. 96
 
@@ -824,7 +806,7 @@ Gabarito: **B**
 > ERRADA. A amostragem clássica de variáveis é a amostragem possível de ser aplicada nos testes substantivos. Tem
 > […]
 
-### Q14 · #4001582869 · FGV 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA) 2024 · sem resposta
+### Q15 · #4001582869 · FGV Tribunal de Justiça do Estado do Amapá 2024 · sem resposta
 
 *Tribunal de Justiça do Estado do Amapá* · p. 97
 
@@ -861,15 +843,13 @@ Gabarito: **E**
 > contato direto em alguns casos e questionários enviados pelo correio em outros) – letra D errada.
 > Gabarito: “E”.
 
-### Q16 · #4001675786 · FGV Analista - Gestão - Perfil 5 (CVM) 2024 · sem resposta
+### Q17 · #4001675786 · FGV Analista - Gestão - Perfil 5 (CVM) 2024 · sem resposta
 
 *Comissão de Valores Mobiliários* · p. 99
 
 Um auditor está fazendo um trabalho de auditoria em uma entidade que administra 81 contratos de prestação de serviços
 continuados, para os quais foram realizadas 972 medições ao longo do exercício financeiro objeto da auditoria. Uma parte
 desses contratos estava no primeiro ano e outra parte era de contratos que já tinham sido renovados pelo menos uma vez.
-
-6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 
 O auditor precisava selecionar amostras aleatórias em cada um desses grupos de contratos e, para isso, deveria aplicar uma
 amostragem:
@@ -896,8 +876,6 @@ Gabarito: **D**
 
 Ao considerar as características da população da qual a amostra será extraída, o auditor pode determinar que a estratificação
 é apropriada.
-
-6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 
 Com relação à estratificação, analise as afirmativas a seguir.
 
@@ -936,8 +914,6 @@ Gabarito: **B**
 
 O auditor utiliza, para selecionar amostras, um método que consiste na divisão da quantidade de unidades de amostragem na
 população pelo tamanho da amostra, de modo a estabelecer um intervalo de amostragem.
-
-6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 
 O auditor utiliza o método de seleção
 
@@ -984,7 +960,6 @@ Gabarito: **C**
 > item II incorreto (a relação é inversa, e não direta).
 > 6. Ao definir uma amostra de auditoria, o auditor deve considerar a finalidade do procedimento de auditoria e as
 > características da população da qual será retirada a amostra – item III correto.
-> 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 >
 > 8. O auditor deve selecionar itens para a amostragem de forma que cada unidade de amostragem da população tenha
 > a mesma chance de ser selecionada – item IV correto.
@@ -1021,7 +996,6 @@ Gabarito: **A**
 > Resposta: O objetivo do auditor, ao usar a amostragem em auditoria, é o de proporcionar uma
 > base razoável para o auditor concluir quanto à população da qual a amostra é selecionada.
 >  Respostas das Questões Subjetivas
-> 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
 >
 > 3. O que o auditor deve considerar ao definir uma amostra de auditoria?
 > Resposta: Ao definir uma amostra de auditoria, o auditor deve considerar a finalidade do
@@ -1043,7 +1017,7 @@ Gabarito: **A**
 
 ## (sem heading) (1)
 
-### Q24 · #4000991298 · FGV Auditor Federal de Controle Externo - Área de Controle Externo (TCU) 2021 · sem resposta ⚠️ figura
+### Q25 · #4000991298 · FGV Auditor Federal de Controle Externo - Área de Controle Externo (TCU) 2021 · sem resposta ⚠️ figura
 
 *Tribunal de Contas da União* · p. 108
 
@@ -1060,7 +1034,7 @@ na população indicada deve ser de:
 - **B)** 158; ✅
 - **C)** 167;
 - **D)** 220;
-- **E)** 475. 6. Amostragem em Auditoria. (NBC TA 530) (NBC TA e PA)
+- **E)** 475.
 
 Gabarito: **B**
 
@@ -1095,28 +1069,28 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | --- | --- | --- | --- |
 | 1 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001892696 | ID |
 | 2 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001161636 | órgão+ano+p. |
-| 3 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4000816420 | ID |
-| 4 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4000825012 | ID |
-| 5 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #236657684 | ID |
-| 6 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #1636052411 | ID |
-| 7 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #1136196394 | ID |
-| 8 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #1576119652 | ID |
-| 9 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #1531937976 | ID |
-| 10 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #421125096 | ID |
-| 11 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001507214 | ID |
-| 12 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001507494 | ID |
-| 13 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #4001545733 | ID |
-| 14 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #4001582869 | ID |
-| 15 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001670695 | ID |
-| 16 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #4001675786 | ID |
-| 17 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001921526 | ID |
-| 18 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001926637 | ID |
-| 19 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001790412 | ID |
-| 20 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001834480 | ID |
-| 21 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001301438 | ID |
-| 22 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001301440 | ID |
-| 23 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001336116 | entre |
-| 25 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001163276 | ID |
+| 3 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001163276 | ID |
+| 4 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4000816420 | ID |
+| 5 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4000825012 | ID |
+| 6 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #236657684 | ID |
+| 7 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #1636052411 | ID |
+| 8 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #1136196394 | ID |
+| 9 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #1576119652 | ID |
+| 10 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #1531937976 | ID |
+| 11 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #421125096 | ID |
+| 12 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001507214 | ID |
+| 13 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001507494 | ID |
+| 14 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #4001545733 | ID |
+| 15 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #4001582869 | ID |
+| 16 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001670695 | ID |
+| 17 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #4001675786 | ID |
+| 18 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001921526 | ID |
+| 19 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001926637 | ID |
+| 20 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001790412 | ID |
+| 21 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001834480 | ID |
+| 22 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001301438 | ID |
+| 23 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001301440 | ID |
+| 24 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #4001336116 | curadoria |
 | 26 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #4000762443 | ID |
 | 27 | [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] | #4000762440 | ID |
 | 28 | [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] | #62120793 | ID |

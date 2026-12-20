@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 915839979
 caderno: "Estratégia RFB · 18. Demonstrações contábeis sujeitas"
 materia: Auditoria
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Auditoria/Estratégia RFB - 18. Demonstrações con
 
 Questões FGV do PDF do curso (`inbox/RFB/Auditoria/md/18. Demonstrações contábeis sujeitas.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 24. No mapa de headings: 19.
+Questões: 24. No mapa de headings: 24.
 
-## Auditoria do imobilizado (5)
+## Auditoria do imobilizado (6)
 
 ### Q1 · #1720020990 · FGV Analista Judiciário - Contador (TJ GO) 2014 · sem resposta
 
@@ -52,6 +52,38 @@ Gabarito: **A**
 > estar associadas ao imobilizado, mas não exatamente à inspeção física (esta, sim, tem como objetivo a verificação da
 > existência do bem).
 > Portanto, alternativa correta é A.
+
+### Q9 · #4001161689 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+
+*Secretaria de Estado da Fazenda do Amazonas* · p. 81
+
+Um auditor realiza a auditoria do ativo imobilizado de uma sociedade empresária.
+
+Assinale a opção que indica o fator que deve receber maior atenção do auditor independente, pois influencia no cálculo do
+resultado.
+
+- **A)** Qual é a procedência do ativo.
+- **B)** Como é utilizado o caixa gerado com o seu uso.
+- **C)** Se os ativos foram comprados novos ou usados.
+- **D)** Como são estimados a vida útil e o valor residual. ✅
+- **E)** Qual foi o modo de pagamento utilizado na compra do ativo.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Dentre os objetivos usuais da auditoria do imobilizado, aquele que mais tem reflexo no resultado é a verificação da
+> adequação de sua depreciação. Isso porque o lançamento do reconhecimento da depreciação se dá a débito em
+> despesa com depreciação e a crédito no próprio imobilizado.
+> Dito isso, e considerando a questão bastante abstrata (com poucos dados concretos), entendo que o melhor gabarito é
+> a letra D. A estimação da vida útil do ativo e de seu valor residual influenciam, diretamente, no cálculo da depreciação.
+>
+> Vejamos:
+> Depreciação = valor depreciável X taxa de depreciação OU valor depreciável / nº de períodos da vida útil.
+> O valor residual influencia o valor depreciável (valor contábil - valor residual).
+> Entendo que as demais assertivas até poderiam ser relevantes para a auditoria do imobilizado, porém sem reflexo
+> direto no resultado!
+>
+> Gabarito: “D”.
 
 ### Q15 · #4000871990 · FGV Auditor Administrativo (FUNSAÚDE CE) 2021 · sem resposta
 
@@ -91,7 +123,7 @@ esse erro pode trazer.
 
 - **A)** Subavaliação do ativo, melhorando a aparência da entidade junto a credores.
 - **B)** Subavaliação do ativo, indicando o correto valor da entidade.
-- **C)** Subavaliação do ativo, indicando que a entidade está em uma situação mais negativa do que a atual apresentada. 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
+- **C)** Subavaliação do ativo, indicando que a entidade está em uma situação mais negativa do que a atual apresentada.
 - **D)** Superavaliação do ativo, indicando um valor superior à atual capacidade de realização dos ativos. ✅
 - **E)** Superavaliação do ativo, indicando que a entidade necessita fazer uma nova contagem física.
 
@@ -126,7 +158,6 @@ Gabarito: **B**
 > a) determinar sua existência física e a permanência em uso; (Letra E)
 > b) determinar se pertence à companhia; (Letra E)
 > c) determinar se foram utilizados os princípios de contabilidade geralmente aceitos, em bases uniformes;
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
 >
 > d) determinar se o imobilizado não contém despesas capitalizadas e, por outro lado, a despesa não contém itens
 > capitalizáveis; (Letra C)
@@ -171,7 +202,6 @@ Gabarito: **D**
 > restariam apenas as alternativas “C” e “D”, uma vez que tanto ativo quanto passivo encontram-se subavaliados. Pelo
 > princípio da prudência, verifica-se, primeiro, se há uma subavaliação do passivo (teste principal na conta fornecedores)
 > e, caso exista, como consequência, a contrapartida em mercadorias (teste secundário) também estaria subavaliada.
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
 >
 > Adicionalmente, como vimos ao longo da aula, a doutrina diz que é mais prático dirigir os testes principais de
 > superavaliação para as contas devedoras (normalmente, as contas do ativo e despesas) e os de subavaliação para as
@@ -179,7 +209,7 @@ Gabarito: **D**
 > fornecedores a pagar (conta credora do passivo).
 > Portanto, alternativa correta é D.
 
-## (sem heading) (5)
+## Testes de superavaliação e subavaliação (5)
 
 ### Q2 · #4001161683 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
 
@@ -215,7 +245,6 @@ Gabarito: **A**
 > Valor de venda: 2000
 > Lucro ("correto") com a venda: 2000 - 500 = 1500
 > Lucro (real) com a venda: 2000 - 1000 = 1000
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
 >
 > Reparem que, no caso em tela, o lucro com a venda do imobilizado está avaliado a menor (subavaliado), justamente
 > em função da superavaliação do ativo. Diante das alternativas apresentadas, temos que raciocinar que esse lucro será,
@@ -223,149 +252,6 @@ Gabarito: **A**
 > Nesse contexto, o gabarito é a letra A e as demais assertivas são totalmente absurdas.
 >
 > Gabarito: “A”.
-
-### Q3 · #4001336119 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
-
-*Receita Federal do Brasil* · p. 76
-
-Durante um trabalho de auditoria financeira, ao analisar a conta de despesa com manutenção de equipamentos industriais,
-o auditor observou que o valor com a aquisição de uma máquina embaladora havia sido debitado nessa conta.
-
-Nessa situação, são aplicáveis
-
-- **A)** um teste principal de ativo para superavaliação e um teste secundário de despesa para subavaliação.
-- **B)** um teste principal de despesa para superavaliação e um teste secundário de ativo para subavaliação. ✅
-- **C)** um teste secundário de ativo para superavaliação e um teste principal de despesa para subavaliação.
-- **D)** um teste secundário de despesa para subavaliação e um teste principal de ativo para superavaliação.
-- **E)** um teste secundário de despesa para superavaliação e um teste principal de ativo para subavaliação.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Questão doutrinária sobre os testes de superavaliação e subavaliação das contas patrimoniais e resultado.
-> Situação apresentada:
-> 1. Ao analisar a conta de despesa com manutenção de equipamentos industriais, o auditor observou que o valor com a
-> aquisição de uma máquina embaladora havia sido debitado nesta conta.
-> Nesse contexto, devido à situação apresentada, temos as seguintes consequências:
-> 1. Superavaliação da conta Despesa
-> 2. Subavaliação da conta Máquina
-> Segundo Marcelo Cavalcanti Almeida (Auditoria: um curso moderno e completo. 8ª edição. São Paulo : Atlas, 2012):
-> 2.2.9 Teste principal de despesa para superavaliação e teste secundário de ativo para subavaliação
-> O auditor observou, na auditoria da conta de despesa de manutenção, que uma máquina foi debitada nessa
-> conta. Consequentemente, a conta de despesa de manutenção (teste principal) estava superavaliada e a conta de
-> máquina do ativo imobilizado (teste secundário) subavaliada.[grifo nosso]
->
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
->
-> Gabarito: “B”.
-
-### Q4 · #4001336122 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
-
-*Receita Federal do Brasil* · p. 77
-
-No decorrer da realização de um trabalho de auditoria, um auditor  estava analisando o saldo de contas a receber da
-entidade auditada.
-Diante da necessidade de confirmar a existência de um débito com um devedor, o auditor deve.
-
-- **A)** aplicar procedimentos de conciliação bancária com contas a receber.
-- **B)** examinar evidências internas da firma.
-- **C)** examinar os registros contábeis e a documentação hábil.
-- **D)** realizar procedimentos analíticos nos saldos de contas a receber e de créditos de liquidação duvidosa.
-- **E)** solicitar confirmação positiva para obter evidência de melhor qualidade. ✅
-
-Gabarito: **E**
-
-### Q5 · #4001336125 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
-
-*Receita Federal do Brasil* · p. 77
-
-Os passivos fictícios são associados à falta de escrituração de pagamentos efetuados e admitem a presunção de omissão
-de receitas.
-
-Uma maneira de identificar esse artifício é
-
-- **A)** aplicar testes para subavaliação de passivos e contas a receber.
-- **B)** buscar evidências a partir de procedimentos de indagação escrita.
-- **C)** comparar o saldo da conta fornecedores, existente na data do balanço, com as duplicatas representativas deste saldo. ✅
-- **D)** examinar a documentação de suporte aos registros contábeis relativos ao período coberto pelas demonstrações contábeis.
-- **E)** realizar conciliação bancária conjuntamente com a razão analítica do passivo.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
-
-### Q22 · #1986081141 · FGV Contador (CM Recife/PE) 2014 · sem resposta
-
-*Câmara Municipal de Recife (PE)* · p. 95
-
-18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
-
-No desenvolvimento dos trabalhos de auditoria, o auditor deve buscar conhecimentos sobre as diversas áreas da empresa que
-o auxiliem no planejamento e execução dos exames de acordo com as normas de auditoria. Informações relativas à existência
-de contas de clientes em atraso e limites de aprovação de compras são levantadas, respectivamente, nas áreas:
-
-- **A)** contábil e de operações;
-- **B)** contábil e de suprimentos;
-- **C)** de operações e contábil;
-- **D)** financeira e contábil;
-- **E)** financeira e de suprimentos. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Questão doutrinária acerca dos conhecimentos que o auditor deve buscar nas diversas áreas da empresa que o
-> auxiliem no planejamento e execução dos exames de auditoria.
-> Crepaldi, em sua obra, na versão digital, “Auditoria Contábil: teoria e prática.  10ª ed. São Paulo: Atlas, 2016” explicita
-> que “o auditor externo deve adquirir ou restabelecer conhecimentos sobre a empresa para que possa planejar e efetuar
-> seu exame de acordo com as normas de auditoria geralmente aceitas. Para obter esse conhecimento, deve estudar,
-> principalmente, as seguintes áreas:"
-> -- Financeira:
-> Comportamento do fluxo de caixa;
-> Se as operações da empresas estão gerando recursos suficientes para sustentá-la financeiramente;
-> Principais credores bancários, encargos financeiros e formas de pagamento;
-> Possíveis problemas de liquidez;
-> Se os fornecedores estão sendo pagos em dia;
-> Principais fornecedores e suas condições financeiras;
-> Principais clientes em atraso;
-> Principais clientes e suas condições financeiras;
-> Principais investimentos feitos ao longo do ano e a situação econômico-financeira das empresas investidas.
-> -- Contábil:
-> Princípios contábeis adotados na elaboração das demonstrações contábeis;
-> Uniformidade, de um exercício social para outro, na aplicação desses princípios;
-> Quando as demonstrações contábeis estarão prontas;
-> Se as análises das contas estão sendo preparadas regularmente ao longo do ano;
-> Se foram ou estão sendo tomadas providências para corrigir as irregularidades ou erros identificados nas análises das
-> contas;
-> -- Orçamentária:
-> Atuação atual do orçado em comparação com o incorrido;
-> Explicações para as variações significativas entre o orçado e o real;
-> Projeções até o final do exercício social;
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
->
-> -- Pessoal
-> Políticas de admissões;
-> Política de treinamento;
-> Política de avaliações;
-> Política de aumentos salariais;
-> Estrutura organizacional da empresa;
-> Saída de funcionários importantes;
-> -- Fiscal e legal
-> Situação atual de processos envolvendo o nome da empresa;
-> Livros fiscais e legais e sua escrituração;
-> Resultado das investigações realizadas pelas autoridades fiscais;
-> Mudanças no contrato social ou estatuto.
-> -- Operações
-> Principais aquisições de bens do Ativo Imobilizado;
-> Principais baixas de bens do Ativo Imobilizado;
-> Máquinas paradas, obsoletas;
-> Estoques obsoletos ou de lento movimento;
-> Novos produtos;
-> Planejamento do inventario físico anual.
-> -- Vendas
-> […]
-
-## Testes de superavaliação e subavaliação (5)
 
 ### Q6 · #4001361998 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
 
@@ -387,9 +273,6 @@ Para o caso narrado, assinale a opção que indica o(s) procedimento(s) mais ad
 
 Gabarito: **B**
 
-> [!quote]- Comentário do professor (Estratégia)
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
-
 ### Q8 · #4001361997 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
 
 *Secretaria de Estado da Fazenda de Mato Grosso* · p. 81
@@ -407,39 +290,6 @@ Neste caso,
 - **E)** tanto o teste principal como o secundário indicam superavaliação. ✅
 
 Gabarito: **E**
-
-### Q9 · #4001161689 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
-
-*Secretaria de Estado da Fazenda do Amazonas* · p. 81
-
-Um auditor realiza a auditoria do ativo imobilizado de uma sociedade empresária.
-
-Assinale a opção que indica o fator que deve receber maior atenção do auditor independente, pois influencia no cálculo do
-resultado.
-
-- **A)** Qual é a procedência do ativo.
-- **B)** Como é utilizado o caixa gerado com o seu uso.
-- **C)** Se os ativos foram comprados novos ou usados.
-- **D)** Como são estimados a vida útil e o valor residual. ✅
-- **E)** Qual foi o modo de pagamento utilizado na compra do ativo.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Dentre os objetivos usuais da auditoria do imobilizado, aquele que mais tem reflexo no resultado é a verificação da
-> adequação de sua depreciação. Isso porque o lançamento do reconhecimento da depreciação se dá a débito em
-> despesa com depreciação e a crédito no próprio imobilizado.
-> Dito isso, e considerando a questão bastante abstrata (com poucos dados concretos), entendo que o melhor gabarito é
-> a letra D. A estimação da vida útil do ativo e de seu valor residual influenciam, diretamente, no cálculo da depreciação.
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
->
-> Vejamos:
-> Depreciação = valor depreciável X taxa de depreciação OU valor depreciável / nº de períodos da vida útil.
-> O valor residual influencia o valor depreciável (valor contábil - valor residual).
-> Entendo que as demais assertivas até poderiam ser relevantes para a auditoria do imobilizado, porém sem reflexo
-> direto no resultado!
->
-> Gabarito: “D”.
 
 ### Q13 · #4001892710 · FGV Auditor Fiscal Tributário da Receita Municipal - Gestão Tributária (SMF Cuiabá/MT) 2024 · sem resposta
 
@@ -460,7 +310,6 @@ II. Não incluir a seleção de parcela do registro inicial e a conferência de
 III. Conferir a soma do registro inicial.
 
 Está correto o que se afirma em
-18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
 
 - **A)** I e III somente. ✅
 - **B)** I, II e III.
@@ -496,7 +345,6 @@ Gabarito: **A**
 > – selecionar parcela no registro inicial e conferir o seu valor com a documentação comprobatória. [Item II – ERRADO]
 > [grifos nosso]
 > Ante o exposto, verificamos que os itens I e III estão corretos.
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
 >
 >
 > Gabarito: “A”.
@@ -538,6 +386,244 @@ Gabarito: **A**
 > Letra E: ERRADA. Despesa antecipada é conta do ativo. Portanto, estamos diante da auditoria no ativo e não no
 > passivo, como pede o enunciado.
 
+## Mecanismos de combate: prevenção, detecção, investigação, correção e monitoramento (2)
+
+### Q3 · #4001336119 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
+
+*Receita Federal do Brasil* · p. 76
+
+Durante um trabalho de auditoria financeira, ao analisar a conta de despesa com manutenção de equipamentos industriais,
+o auditor observou que o valor com a aquisição de uma máquina embaladora havia sido debitado nessa conta.
+
+Nessa situação, são aplicáveis
+
+- **A)** um teste principal de ativo para superavaliação e um teste secundário de despesa para subavaliação.
+- **B)** um teste principal de despesa para superavaliação e um teste secundário de ativo para subavaliação. ✅
+- **C)** um teste secundário de ativo para superavaliação e um teste principal de despesa para subavaliação.
+- **D)** um teste secundário de despesa para subavaliação e um teste principal de ativo para superavaliação.
+- **E)** um teste secundário de despesa para superavaliação e um teste principal de ativo para subavaliação.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Questão doutrinária sobre os testes de superavaliação e subavaliação das contas patrimoniais e resultado.
+> Situação apresentada:
+> 1. Ao analisar a conta de despesa com manutenção de equipamentos industriais, o auditor observou que o valor com a
+> aquisição de uma máquina embaladora havia sido debitado nesta conta.
+> Nesse contexto, devido à situação apresentada, temos as seguintes consequências:
+> 1. Superavaliação da conta Despesa
+> 2. Subavaliação da conta Máquina
+> Segundo Marcelo Cavalcanti Almeida (Auditoria: um curso moderno e completo. 8ª edição. São Paulo : Atlas, 2012):
+> 2.2.9 Teste principal de despesa para superavaliação e teste secundário de ativo para subavaliação
+> O auditor observou, na auditoria da conta de despesa de manutenção, que uma máquina foi debitada nessa
+> conta. Consequentemente, a conta de despesa de manutenção (teste principal) estava superavaliada e a conta de
+> máquina do ativo imobilizado (teste secundário) subavaliada.[grifo nosso]
+>
+>
+> Gabarito: “B”.
+
+### Q4 · #4001336122 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
+
+*Receita Federal do Brasil* · p. 77
+
+No decorrer da realização de um trabalho de auditoria, um auditor  estava analisando o saldo de contas a receber da
+entidade auditada.
+Diante da necessidade de confirmar a existência de um débito com um devedor, o auditor deve.
+
+- **A)** aplicar procedimentos de conciliação bancária com contas a receber.
+- **B)** examinar evidências internas da firma.
+- **C)** examinar os registros contábeis e a documentação hábil.
+- **D)** realizar procedimentos analíticos nos saldos de contas a receber e de créditos de liquidação duvidosa.
+- **E)** solicitar confirmação positiva para obter evidência de melhor qualidade. ✅
+
+Gabarito: **E**
+
+## Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados) (4)
+
+### Q5 · #4001336125 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
+
+*Receita Federal do Brasil* · p. 77
+
+Os passivos fictícios são associados à falta de escrituração de pagamentos efetuados e admitem a presunção de omissão
+de receitas.
+
+Uma maneira de identificar esse artifício é
+
+- **A)** aplicar testes para subavaliação de passivos e contas a receber.
+- **B)** buscar evidências a partir de procedimentos de indagação escrita.
+- **C)** comparar o saldo da conta fornecedores, existente na data do balanço, com as duplicatas representativas deste saldo. ✅
+- **D)** examinar a documentação de suporte aos registros contábeis relativos ao período coberto pelas demonstrações contábeis.
+- **E)** realizar conciliação bancária conjuntamente com a razão analítica do passivo.
+
+Gabarito: **C**
+
+### Q11 · #4001892712 · FGV Auditor Fiscal Tributário da Receita Municipal - Gestão Tributária (SMF Cuiabá/MT) 2024 · sem resposta
+
+*Secretaria Municipal de Fazenda de Cuiabá (MT)* · p. 84
+
+Em um procedimento de auditoria, o auditor evidenciou que, ao realizar a aquisição de uma mercadoria à vista, a
+organização auditada realizou o seguinte lançamento contábil:
+D. Mercadorias
+C. Fornecedores a pagar
+Nessa situação, o registro contábil configura
+
+- **A)** passivo fictício, sujeitando o contribuinte às sanções previstas em Lei. ✅
+- **B)** ativo oculto, sujeito à multa pela autoridade fiscal.
+- **C)** superavaliação do patrimônio líquido.
+- **D)** fraude contra credores, sujeitando o contribuinte às sanções penais.
+- **E)** superavaliação de despesas.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: ALTERNATIVA A.
+> A questão aborda assunto relacionado às Operações com Estoque.
+>
+> A questão avalia a correta interpretação de um lançamento contábil efetuado pela organização auditada, em que se
+> verifica um erro ao registrar a aquisição de mercadorias à vista.
+> O lançamento apresentado está incorreto para uma aquisição à vista, pois a conta "Fornecedores a pagar" é utilizada
+> para compras a prazo. Em uma compra à vista, o crédito deveria ser feito em uma conta de disponibilidades,
+> como "Caixa" ou "Bancos".
+> O erro implica que:
+> - A dívida com fornecedores foi reconhecida indevidamente, configurando um passivo inexistente ou fictício.
+> - O lançamento simula uma obrigação que a empresa não possui, o que pode ser interpretado como tentativa de
+> manipular as demonstrações financeiras.
+> Conclusão
+> O lançamento apresentado configura um passivo fictício, pois a conta "Fornecedores a pagar" foi utilizada de forma
+> indevida em uma compra à vista. Isso sujeita a organização às sanções previstas em lei.
+> Dessa forma, a alternativa correta é a LETRA A.
+
+### Q18 · #1635970728 · FGV Agente de Fiscalização - Administração (TCM SP) 2015 · sem resposta
+
+*Tribunal de Contas do Município de São Paulo* · p. 91
+
+O contador está envolvido em um esquema de desfalques no caixa da empresa em que trabalha. A empresa mantém contas
+nos bancos X e Y. Com o objetivo de encobrir falta de dinheiro na conta do banco X, o contador deposita em 31/12 a quantia
+que faltava nessa conta, por meio de cheque da conta do banco Y. Porém, o cheque só foi registrado como desembolso na
+conta do banco Y em janeiro do ano seguinte. Na reconciliação bancária a falta de dinheiro no caixa é temporariamente
+ocultada em decorrência do tempo de compensação do cheque. Nos trabalhos de auditoria, esse tipo de desfalque é
+denominado:
+
+- **A)** desfalque encoberto;
+- **B)** desfalque sistêmico;
+- **C)** encaixe;
+- **D)** kiting; ✅
+- **E)** lapping.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Questão bem específica (e difícil), que aborda procedimentos adequados de auditoria de caixa. Segundo a doutrina,
+> existem dois tipos de desfalques de caixa: os desfalques encobertos e os desfalques não encobertos. Desfalques
+> encobertos são normalmente aqueles feitos por meio de um lançamento de compensação nos registros contábeis, de
+>
+> modo que a falta do bem não seja notada. Normalmente, o ato de encobrir o desfalque só é possível com um mau
+> controle interno, que permite ao indivíduo desonesto acesso ao caixa e autoridade para fazer lançamentos no diário. O
+> desfalque não encoberto é aquele que não se faz acompanhar de lançamento contábil em contrapartida. Portanto, as
+> faltas resultantes de desfalques não encobertos podem ser escondidas por algum tempo apenas, ou não podem ser
+> escondidas de forma nenhuma. Há dos tipos comuns de desfalques não encobertos, que são o lapping e o kiting.
+> 1. O lapping geralmente se faz com cobranças de contas a receber e consiste em desviar os resultados de cobranças,
+> substituindo-se o montante desviado por cobranças posteriores.
+> 2. O kiting é um tipo de desfalque de caixa que envolve os desembolsos aí feitos. É, essencialmente, um sistema de
+> encobrir faltas de dinheiro com transferências, em cheques não registrados.
+> É mais fácil detectar kiting do que lapping, pois, com procedimentos adequados de auditoria de caixa é possível
+> descobrir essa fraude na data da verificação. Entre esses procedimentos, estão os seguintes:
+> • Coleta de dados de caixa e conferência posterior dos mesmos com a lista de cheques em circulação;
+> • Exame de recebimentos não depositados na data da verificação, para se certificar de que não há cheques da
+> empresa entre esses recebimentos;
+> • Correto uso do extrato do banco;
+> • Preparação de uma cédula com todas as transferências bancárias ocorridas durante um período razoável, antes e
+> após a data da verificação.
+> Vejamos então a situação apresentada na questão: com o objetivo de encobrir falta de dinheiro na conta do banco X,
+> o contador deposita em 31/12 a quantia que faltava nessa conta, por meio de cheque da conta do banco Y. Porém, o
+> cheque só foi registrado como desembolso na conta do banco Y em janeiro do ano seguinte. Na reconciliação
+> bancária a falta de dinheiro no caixa é temporariamente ocultada em decorrência do tempo de compensação do
+> cheque.
+> Ante o exposto, conclui-se que se trata do desfalque Kitting.
+>
+> Gabarito: “D”.
+
+### Q24 · #4000397781 · FGV Auditor (TCM RJ) 2008 · sem resposta
+
+*Tribunal de Contas do Município do Rio de Janeiro* · p. 99
+
+Durante a aplicação dos procedimentos atinentes à espécie, o auditor detectou, com base nos documentos contábeis, que em
+determinado dia a conta “caixa” da entidade apresentava saldo contábil credor. Em relação a esse fato, assinale a melhor
+explicação.
+
+- **A)** Trata-se de ativo fictício, uma vez que há valores registrados que, de fato, inexistem.
+- **B)** Trata-se de passivo oculto, tendo em vista que dívidas contratadas foram registradas erroneamente no passível exigível a longo prazo.
+- **C)** Corresponde a “estouro de caixa”, situação decorrente, por exemplo, de receitas recebidas, mas não contabilizadas. ✅
+- **D)** Corresponde a “estouro de caixa”, decorrente, por exemplo, de mercadorias adquiridas e pagas, mas não contabilizadas.
+- **E)** Corresponde ao que culturalmente chamamos de “caixa 2”, prática sabidamente conhecida e permitida pela legislação.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A ocorrência de saldo credor na conta caixa não é algo comum (ou natural) de se observar. Se corretamente
+> escriturada, a conta “caixa”, ao contrário do que pode ocorrer com outras contas do ativo, nunca pode apresentar
+> saldo credor. Esse “fenômeno” geralmente ocorre quando se deixa de efetuar o lançamento de receitas que
+> aumentariam o saldo da conta “caixa”, habitualmente por motivos de se evadir do pagamento de tributos. Nesse
+> cenário, ao não registrar operações que aumentariam o caixa (vendas, por exemplo) e contabilizar normalmente
+> operações que reduzem o saldo da mesma conta (compras, por exemplo), pode ser observado o saldo credor de caixa.
+>
+> Dessa maneira, a observância de saldo credor no caixa (ou “estouro de caixa”) é uma situação em que há presunção
+> legal de omissão de receitas.
+>
+> Pelo exposto, concluímos que o saldo credor de caixa pode ocorrer em função da não contabilização de receitas
+> recebidas.
+>
+> Gabarito: “C”.
+> 18.7 Resumo em Mapas e Esquemas
+> 1.
+> 2.
+>  8. Resumo em Mapas e Esquemas
+>
+> 3.
+> 4.
+> 5. TESTE PARA SUPERAVALIAÇÃO
+>
+> 6. TESTE PARA SUBAVALIAÇÃO
+> 7.
+> 8.
+>
+> 18.8 Bibliografia
+> BRASIL. Site do Planalto. Lei nº 6.404, de 15 dezembro de 1976. Disponível em: <
+> http://www.planalto.gov.br/ccivil_03/leis/L6404compilada.htm>. Acesso em 02 de abril de
+> 2019.
+> _______. Oliveira & Carvalho. Auditoria. Disponível em:                                             <
+> http://www.oliveiraecarvalho.com/downloads/Auditoria%20-%20Apostila.pdf >. Acesso em 02
+> de abril de 2019.
+> _______. Manre Contabilidade. Procedimentos de auditoria em áreas específicas das
+> demonstrações
+> contábeis.
+> Disponível
+> em:
+> <http://manrecontabilidade.blogspot.com.br/2012/05/procedimentos-de-auditoria-em-
+> areas.html>. Acesso em 02 de abril de 2019.
+> _______. Krieck, Manfredo. Auditoria Independente das Demonstrações Contábeis (Universidade
+> Regional
+> de
+> Blumenau).
+> Disponível
+> em:
+> <
+> www.learned.com.br/download.php?
+> pasta=_upl/file&arquivo...>. Acesso em 02 de abril de 2019.
+> _______. Conselho Federal de Contabilidade. NBC TA – de Auditoria Independente de
+> Informação Contábil Histórica. NBC TA 200(R1) - Objetivos Gerais do Auditor Independente.
+> Disponível
+> em:
+> <
+> http://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?
+> Codigo=2016/NBCTA200(R1)>. Acesso em 02 de abril de 2019.
+>  9. Bibliografia
+>
+> _______. Site do Planalto. Lei nº 6.404, de 15 de dezembro de 1976. Disponível em: <
+> http://www.planalto.gov.br/ccivil_03/leis/L6404compilada.htm>. Acesso em 02 de abril de
+> 2019.
+> […]
+
 ## Passivo — principais erros (1)
 
 ### Q7 · #4001361999 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
@@ -575,7 +661,6 @@ Gabarito: **C**
 > • saldo no início do período;
 > • pagamentos efetuados;
 > • provisões constituídas no ano;
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
 >
 > • saldo no fim do período.
 > – Confira o saldo no início do período com os papéis de trabalho da auditoria do ano anterior.
@@ -607,9 +692,8 @@ Gabarito: **C**
 > Gabarito: “C”.
 > A letra D está incorreta.
 > A letra E está incorreta.
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
 
-## Objetivos de auditoria por conta do balanço (3)
+## Objetivos de auditoria por conta do balanço (4)
 
 ### Q10 · #4001301448 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
 
@@ -641,7 +725,6 @@ Gabarito: **D**
 > Ativo circulante em X1 (dados do enunciado):
 > Ativo circulante 80.000
 > Caixa 50.000
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
 >
 > Contas a receber 30.000
 > Lançamento que deveria ter sido feito em decorrência do recebimento do valor a receber:
@@ -680,7 +763,6 @@ Gabarito: **B**
 > A Provisão para Devedores Duvidosos (PDD) é um fundo de reserva financeira que as empresas utilizam para reduzir
 > os impactos da inadimplência de clientes. É uma estimativa de perdas futuras que deve ser registrada no balanço
 > patrimonial.
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
 >
 > O nome atual da Provisão para Devedores Duvidosos (PDD) é Perdas Estimadas em Créditos de Liquidação Duvidosa
 > (PECLD).
@@ -700,6 +782,76 @@ Gabarito: **B**
 > Ante o exposto, a alternativa correta é B.
 >
 > Gabarito: “B”.
+
+### Q22 · #1986081141 · FGV Contador (CM Recife/PE) 2014 · sem resposta
+
+*Câmara Municipal de Recife (PE)* · p. 95
+
+No desenvolvimento dos trabalhos de auditoria, o auditor deve buscar conhecimentos sobre as diversas áreas da empresa que
+o auxiliem no planejamento e execução dos exames de acordo com as normas de auditoria. Informações relativas à existência
+de contas de clientes em atraso e limites de aprovação de compras são levantadas, respectivamente, nas áreas:
+
+- **A)** contábil e de operações;
+- **B)** contábil e de suprimentos;
+- **C)** de operações e contábil;
+- **D)** financeira e contábil;
+- **E)** financeira e de suprimentos. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Questão doutrinária acerca dos conhecimentos que o auditor deve buscar nas diversas áreas da empresa que o
+> auxiliem no planejamento e execução dos exames de auditoria.
+> Crepaldi, em sua obra, na versão digital, “Auditoria Contábil: teoria e prática.  10ª ed. São Paulo: Atlas, 2016” explicita
+> que “o auditor externo deve adquirir ou restabelecer conhecimentos sobre a empresa para que possa planejar e efetuar
+> seu exame de acordo com as normas de auditoria geralmente aceitas. Para obter esse conhecimento, deve estudar,
+> principalmente, as seguintes áreas:"
+> -- Financeira:
+> Comportamento do fluxo de caixa;
+> Se as operações da empresas estão gerando recursos suficientes para sustentá-la financeiramente;
+> Principais credores bancários, encargos financeiros e formas de pagamento;
+> Possíveis problemas de liquidez;
+> Se os fornecedores estão sendo pagos em dia;
+> Principais fornecedores e suas condições financeiras;
+> Principais clientes em atraso;
+> Principais clientes e suas condições financeiras;
+> Principais investimentos feitos ao longo do ano e a situação econômico-financeira das empresas investidas.
+> -- Contábil:
+> Princípios contábeis adotados na elaboração das demonstrações contábeis;
+> Uniformidade, de um exercício social para outro, na aplicação desses princípios;
+> Quando as demonstrações contábeis estarão prontas;
+> Se as análises das contas estão sendo preparadas regularmente ao longo do ano;
+> Se foram ou estão sendo tomadas providências para corrigir as irregularidades ou erros identificados nas análises das
+> contas;
+> -- Orçamentária:
+> Atuação atual do orçado em comparação com o incorrido;
+> Explicações para as variações significativas entre o orçado e o real;
+> Projeções até o final do exercício social;
+>
+> -- Pessoal
+> Políticas de admissões;
+> Política de treinamento;
+> Política de avaliações;
+> Política de aumentos salariais;
+> Estrutura organizacional da empresa;
+> Saída de funcionários importantes;
+> -- Fiscal e legal
+> Situação atual de processos envolvendo o nome da empresa;
+> Livros fiscais e legais e sua escrituração;
+> Resultado das investigações realizadas pelas autoridades fiscais;
+> Mudanças no contrato social ou estatuto.
+> -- Operações
+> Principais aquisições de bens do Ativo Imobilizado;
+> Principais baixas de bens do Ativo Imobilizado;
+> Máquinas paradas, obsoletas;
+> Estoques obsoletos ou de lento movimento;
+> Novos produtos;
+> Planejamento do inventario físico anual.
+> -- Vendas
+> Situação da empresa no mercado em comparação com os concorrentes;
+> Política de propagando;
+> Causas de devolução de vendas;
+> […]
 
 ### Q23 · #1172136919 · FGV Analista de Finanças Públicas - Controle Interno (SAD PE) 2009 · sem resposta
 
@@ -745,171 +897,6 @@ Gabarito: **D**
 > departamento de compras.
 > […]
 
-## Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados) (3)
-
-### Q11 · #4001892712 · FGV Auditor Fiscal Tributário da Receita Municipal - Gestão Tributária (SMF Cuiabá/MT) 2024 · sem resposta
-
-*Secretaria Municipal de Fazenda de Cuiabá (MT)* · p. 84
-
-Em um procedimento de auditoria, o auditor evidenciou que, ao realizar a aquisição de uma mercadoria à vista, a
-organização auditada realizou o seguinte lançamento contábil:
-D. Mercadorias
-C. Fornecedores a pagar
-Nessa situação, o registro contábil configura
-
-- **A)** passivo fictício, sujeitando o contribuinte às sanções previstas em Lei. ✅
-- **B)** ativo oculto, sujeito à multa pela autoridade fiscal.
-- **C)** superavaliação do patrimônio líquido.
-- **D)** fraude contra credores, sujeitando o contribuinte às sanções penais.
-- **E)** superavaliação de despesas.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: ALTERNATIVA A.
-> A questão aborda assunto relacionado às Operações com Estoque.
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
->
-> A questão avalia a correta interpretação de um lançamento contábil efetuado pela organização auditada, em que se
-> verifica um erro ao registrar a aquisição de mercadorias à vista.
-> O lançamento apresentado está incorreto para uma aquisição à vista, pois a conta "Fornecedores a pagar" é utilizada
-> para compras a prazo. Em uma compra à vista, o crédito deveria ser feito em uma conta de disponibilidades,
-> como "Caixa" ou "Bancos".
-> O erro implica que:
-> - A dívida com fornecedores foi reconhecida indevidamente, configurando um passivo inexistente ou fictício.
-> - O lançamento simula uma obrigação que a empresa não possui, o que pode ser interpretado como tentativa de
-> manipular as demonstrações financeiras.
-> Conclusão
-> O lançamento apresentado configura um passivo fictício, pois a conta "Fornecedores a pagar" foi utilizada de forma
-> indevida em uma compra à vista. Isso sujeita a organização às sanções previstas em lei.
-> Dessa forma, a alternativa correta é a LETRA A.
-
-### Q18 · #1635970728 · FGV Agente de Fiscalização - Administração (TCM SP) 2015 · sem resposta
-
-*Tribunal de Contas do Município de São Paulo* · p. 91
-
-O contador está envolvido em um esquema de desfalques no caixa da empresa em que trabalha. A empresa mantém contas
-nos bancos X e Y. Com o objetivo de encobrir falta de dinheiro na conta do banco X, o contador deposita em 31/12 a quantia
-que faltava nessa conta, por meio de cheque da conta do banco Y. Porém, o cheque só foi registrado como desembolso na
-conta do banco Y em janeiro do ano seguinte. Na reconciliação bancária a falta de dinheiro no caixa é temporariamente
-ocultada em decorrência do tempo de compensação do cheque. Nos trabalhos de auditoria, esse tipo de desfalque é
-denominado:
-
-- **A)** desfalque encoberto;
-- **B)** desfalque sistêmico;
-- **C)** encaixe;
-- **D)** kiting; ✅
-- **E)** lapping.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Questão bem específica (e difícil), que aborda procedimentos adequados de auditoria de caixa. Segundo a doutrina,
-> existem dois tipos de desfalques de caixa: os desfalques encobertos e os desfalques não encobertos. Desfalques
-> encobertos são normalmente aqueles feitos por meio de um lançamento de compensação nos registros contábeis, de
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
->
-> modo que a falta do bem não seja notada. Normalmente, o ato de encobrir o desfalque só é possível com um mau
-> controle interno, que permite ao indivíduo desonesto acesso ao caixa e autoridade para fazer lançamentos no diário. O
-> desfalque não encoberto é aquele que não se faz acompanhar de lançamento contábil em contrapartida. Portanto, as
-> faltas resultantes de desfalques não encobertos podem ser escondidas por algum tempo apenas, ou não podem ser
-> escondidas de forma nenhuma. Há dos tipos comuns de desfalques não encobertos, que são o lapping e o kiting.
-> 1. O lapping geralmente se faz com cobranças de contas a receber e consiste em desviar os resultados de cobranças,
-> substituindo-se o montante desviado por cobranças posteriores.
-> 2. O kiting é um tipo de desfalque de caixa que envolve os desembolsos aí feitos. É, essencialmente, um sistema de
-> encobrir faltas de dinheiro com transferências, em cheques não registrados.
-> É mais fácil detectar kiting do que lapping, pois, com procedimentos adequados de auditoria de caixa é possível
-> descobrir essa fraude na data da verificação. Entre esses procedimentos, estão os seguintes:
-> • Coleta de dados de caixa e conferência posterior dos mesmos com a lista de cheques em circulação;
-> • Exame de recebimentos não depositados na data da verificação, para se certificar de que não há cheques da
-> empresa entre esses recebimentos;
-> • Correto uso do extrato do banco;
-> • Preparação de uma cédula com todas as transferências bancárias ocorridas durante um período razoável, antes e
-> após a data da verificação.
-> Vejamos então a situação apresentada na questão: com o objetivo de encobrir falta de dinheiro na conta do banco X,
-> o contador deposita em 31/12 a quantia que faltava nessa conta, por meio de cheque da conta do banco Y. Porém, o
-> cheque só foi registrado como desembolso na conta do banco Y em janeiro do ano seguinte. Na reconciliação
-> bancária a falta de dinheiro no caixa é temporariamente ocultada em decorrência do tempo de compensação do
-> cheque.
-> Ante o exposto, conclui-se que se trata do desfalque Kitting.
->
-> […]
-
-### Q24 · #4000397781 · FGV Auditor (TCM RJ) 2008 · sem resposta
-
-*Tribunal de Contas do Município do Rio de Janeiro* · p. 99
-
-Durante a aplicação dos procedimentos atinentes à espécie, o auditor detectou, com base nos documentos contábeis, que em
-determinado dia a conta “caixa” da entidade apresentava saldo contábil credor. Em relação a esse fato, assinale a melhor
-explicação.
-
-- **A)** Trata-se de ativo fictício, uma vez que há valores registrados que, de fato, inexistem.
-- **B)** Trata-se de passivo oculto, tendo em vista que dívidas contratadas foram registradas erroneamente no passível exigível a longo prazo.
-- **C)** Corresponde a “estouro de caixa”, situação decorrente, por exemplo, de receitas recebidas, mas não contabilizadas. ✅
-- **D)** Corresponde a “estouro de caixa”, decorrente, por exemplo, de mercadorias adquiridas e pagas, mas não contabilizadas.
-- **E)** Corresponde ao que culturalmente chamamos de “caixa 2”, prática sabidamente conhecida e permitida pela legislação.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A ocorrência de saldo credor na conta caixa não é algo comum (ou natural) de se observar. Se corretamente
-> escriturada, a conta “caixa”, ao contrário do que pode ocorrer com outras contas do ativo, nunca pode apresentar
-> saldo credor. Esse “fenômeno” geralmente ocorre quando se deixa de efetuar o lançamento de receitas que
-> aumentariam o saldo da conta “caixa”, habitualmente por motivos de se evadir do pagamento de tributos. Nesse
-> cenário, ao não registrar operações que aumentariam o caixa (vendas, por exemplo) e contabilizar normalmente
-> operações que reduzem o saldo da mesma conta (compras, por exemplo), pode ser observado o saldo credor de caixa.
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
->
-> Dessa maneira, a observância de saldo credor no caixa (ou “estouro de caixa”) é uma situação em que há presunção
-> legal de omissão de receitas.
->
-> Pelo exposto, concluímos que o saldo credor de caixa pode ocorrer em função da não contabilização de receitas
-> recebidas.
->
-> Gabarito: “C”.
-> 18.7 Resumo em Mapas e Esquemas
-> 1.
-> 2.
->  8. Resumo em Mapas e Esquemas
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
->
-> 3.
-> 4.
-> 5. TESTE PARA SUPERAVALIAÇÃO
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
->
-> 6. TESTE PARA SUBAVALIAÇÃO
-> 7.
-> 8.
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
->
-> 18.8 Bibliografia
-> BRASIL. Site do Planalto. Lei nº 6.404, de 15 dezembro de 1976. Disponível em: <
-> http://www.planalto.gov.br/ccivil_03/leis/L6404compilada.htm>. Acesso em 02 de abril de
-> 2019.
-> _______. Oliveira & Carvalho. Auditoria. Disponível em:                                             <
-> http://www.oliveiraecarvalho.com/downloads/Auditoria%20-%20Apostila.pdf >. Acesso em 02
-> de abril de 2019.
-> _______. Manre Contabilidade. Procedimentos de auditoria em áreas específicas das
-> demonstrações
-> contábeis.
-> Disponível
-> em:
-> <http://manrecontabilidade.blogspot.com.br/2012/05/procedimentos-de-auditoria-em-
-> areas.html>. Acesso em 02 de abril de 2019.
-> _______. Krieck, Manfredo. Auditoria Independente das Demonstrações Contábeis (Universidade
-> Regional
-> de
-> Blumenau).
-> Disponível
-> em:
-> <
-> www.learned.com.br/download.php?
-> pasta=_upl/file&arquivo...>. Acesso em 02 de abril de 2019.
-> _______. Conselho Federal de Contabilidade. NBC TA – de Auditoria Independente de
-> Informação Contábil Histórica. NBC TA 200(R1) - Objetivos Gerais do Auditor Independente.
-> […]
-
 ## Auditoria das contas de resultado — objetivos (1)
 
 ### Q14 · #4000825021 · FGV Auditor Fiscal da Receita Estadual (SEFAZ ES) 2021 · sem resposta
@@ -949,7 +936,6 @@ Gabarito: **A**
 > D: ERRADA. O não reconhecimento do lucro (ou ganho) com a venda de um imobilizado acarreta subavaliação do
 > resultado.
 > A letra E está incorreta.
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
 >
 > E: ERRADA. A distribuição do lucro em forma de dividendos não afeta o resultado. Trata-se de um lançamento feito
 > nas contas do ativo apenas (débito em lucro acumulado - PL - e crédito em dividendos a pagar - passivo).
@@ -973,8 +959,6 @@ decorrente de fraude em relação à quantidade do estoque,  à exceção de um
 Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 18. Demonstrações contábeis sujeitas a auditoria. Auditoria no ativo circulante. Auditoria no
->
 > Questão traz procedimentos específicos na área de estoques, enumerados no Apêndice 1, da NBC TA 240. Tal
 > normativo enumera exemplos de possíveis procedimentos de auditoria para lidar com riscos avaliados de distorção
 > relevante decorrente de fraude em relação à quantidade do estoque. Veja:
@@ -1006,10 +990,14 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
 | 1 | [[P1 - Auditoria#Auditoria do imobilizado]] | #1720020990 | órgão+ano+p. |
+| 2 | [[P1 - Auditoria#Testes de superavaliação e subavaliação]] | #4001161683 | curadoria |
+| 3 | [[P1 - Auditoria#Mecanismos de combate: prevenção, detecção, investigação, correção e monitoramento]] | #4001336119 | órgão+ano+p. |
+| 4 | [[P1 - Auditoria#Mecanismos de combate: prevenção, detecção, investigação, correção e monitoramento]] | #4001336122 | órgão+ano+p. |
+| 5 | [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] | #4001336125 | curadoria |
 | 6 | [[P1 - Auditoria#Testes de superavaliação e subavaliação]] | #4001361998 | órgão+ano+p. |
 | 7 | [[P1 - Auditoria#Passivo — principais erros]] | #4001361999 | órgão+ano+p. |
 | 8 | [[P1 - Auditoria#Testes de superavaliação e subavaliação]] | #4001361997 | órgão+ano+p. |
-| 9 | [[P1 - Auditoria#Testes de superavaliação e subavaliação]] | #4001161689 | entre |
+| 9 | [[P1 - Auditoria#Auditoria do imobilizado]] | #4001161689 | curadoria |
 | 10 | [[P1 - Auditoria#Objetivos de auditoria por conta do balanço]] | #4001301448 | órgão+ano+p. |
 | 11 | [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] | #4001892712 | órgão+ano+p. |
 | 12 | [[P1 - Auditoria#Objetivos de auditoria por conta do balanço]] | #4001892715 | órgão+ano+p. |
@@ -1022,5 +1010,6 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 19 | [[P1 - Auditoria#Auditoria do imobilizado]] | #1108595798 | órgão+ano+p. |
 | 20 | [[P1 - Auditoria#Auditoria do imobilizado]] | #1652239539 | órgão+ano+p. |
 | 21 | [[P1 - Auditoria#Auditoria do imobilizado]] | #1652036215 | órgão+ano+p. |
+| 22 | [[P1 - Auditoria#Objetivos de auditoria por conta do balanço]] | #1986081141 | curadoria |
 | 23 | [[P1 - Auditoria#Objetivos de auditoria por conta do balanço]] | #1172136919 | órgão+ano+p. |
 | 24 | [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] | #4000397781 | órgão+ano+p. |

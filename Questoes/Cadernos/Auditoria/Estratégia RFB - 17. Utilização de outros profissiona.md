@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 992004826
 caderno: "Estratégia RFB · 17. Utilização de outros profissiona"
 materia: Auditoria
@@ -17,11 +17,40 @@ pontos: "[[Questoes/Cadernos/Auditoria/Estratégia RFB - 17. Utilização de out
 
 Questões FGV do PDF do curso (`inbox/RFB/Auditoria/md/17. Utilização de outros profissiona.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 9. No mapa de headings: 7.
+Questões: 9. No mapa de headings: 8.
 
-## Utilização do trabalho da auditoria interna (NBC TA 610) (4)
+## Utilização do trabalho da auditoria interna (NBC TA 610) (5)
 
-### Q1 · #497605426 · FGV Analista de Controle Interno - Finanças Públicas (Pref Recife/PE) 2014 · sem resposta
+### Q1 · #1673613736 · FGV Analista Judiciário - Auditor (TJ PI) 2015 · sem resposta
+
+*Tribunal de Justiça do Estado do Piauí* · p. 17
+
+A NBC TA 610 dispõe sobre a utilização do trabalho de auditoria interna. Na determinação da utilização do trabalho da
+auditoria interna para os fins da auditoria, são itens a serem avaliados, EXCETO:
+
+- **A)** o nível de competência da função de auditoria interna;
+- **B)** o controle de qualidade da função da auditoria interna;
+- **C)** políticas que propiciem objetividade ao trabalho dos auditores internos;
+- **D)** se a função de auditoria interna aplica uma abordagem sistemática e disciplinada;
+- **E)** utilização da auditoria interna em trabalhos de auditoria anteriores. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Auditoria interna refere-se à função ou pessoas de uma entidade que executem atividades de asseguração e
+> consultoria projetadas para avaliar e melhorar a eficácia da governança, dos processos de controle interno e gestão de
+> risco da entidade. Segundo o item 15, da NBC TA 610, o auditor independente deve determinar se o trabalho da
+> auditoria interna pode ser utilizado para os fins da auditoria, considerando o seguinte:
+> (a) a extensão na qual a posição hierárquica da auditoria interna na organização e suas políticas e procedimentos
+> propiciam objetividade dos auditores internos (letra “c”);
+> (b) o nível de competência da função de auditoria interna (letra “a”); e
+> (c) se a função de auditoria interna aplica uma abordagem sistemática (letra “d”) e disciplinada, incluindo controle de
+> qualidade (letra “b”).
+> Analisando as alternativas e a norma supracitada, concluímos que o único item que não é avaliado quando se utiliza o
+> trabalho da auditoria interna para os fins da auditoria é sua utilização em trabalhos de auditoria anteriores.
+> Gabarito: E
+
+### Q2 · #497605426 · FGV Analista de Controle Interno - Finanças Públicas (Pref Recife/PE) 2014 · sem resposta
 
 *Prefeitura de Recife (PE)* · p. 18
 
@@ -67,16 +96,16 @@ Gabarito: **E**
 > Questão das mais clássicas (se não a mais clássica) sobre a NBC TA 610. Impressionante como
 > isso é cobrado!
 >  Questões Resolvidas e Comentadas
-> 17. Utilização de outros profissionais - auditoria interna e especialistas (NBC TA 610, 620) (
 >
 > Como vimos, o auditor independente deve determinar se o trabalho da auditoria interna pode
 > ser utilizado para os fins da auditoria, considerando o seguinte:
 > (a) a extensão na qual a posição hierárquica da auditoria interna na organização e suas
 > políticas e procedimentos propiciam objetividade dos auditores internos;
 > (b) o nível de competência da função de auditoria interna; e
+> (c) se a função de auditoria interna aplica uma abordagem sistemática e disciplinada,
 > […]
 
-### Q3 · #1532062137 · FGV Auditor Legislativo (ALBA) 2014 · sem resposta
+### Q4 · #1532062137 · FGV Auditor Legislativo (ALBA) 2014 · sem resposta
 
 *Assembleia Legislativa do Estado da Bahia* · p. 27
 
@@ -98,7 +127,6 @@ Gabarito: **D**
 > ∙ testes da eficácia operacional dos controles – Letra A;
 > ∙ procedimentos substantivos envolvendo menor grau de julgamento – Letra B
 > ∙ observação das contagens do estoque – Letra C;
-> 17. Utilização de outros profissionais - auditoria interna e especialistas (NBC TA 610, 620) (
 >
 > ∙ rastreamento de transações pelo sistema de informações aplicável para as demonstrações contábeis – Letra E;
 > ∙ testes sobre a observância dos requisitos de regulamentação; e
@@ -112,7 +140,7 @@ Gabarito: **D**
 > auditoria interna.
 > Gabarito: “D”.
 
-### Q4 · #421161253 · FGV Auditor do Tesouro Municipal - Auditoria (Pref Recife/PE) 2014 · sem resposta
+### Q5 · #421161253 · FGV Auditor do Tesouro Municipal - Auditoria (Pref Recife/PE) 2014 · sem resposta
 
 *Prefeitura de Recife (PE)* · p. 28
 
@@ -143,7 +171,6 @@ Gabarito: **C**
 > literalidade da versão anterior da NBC TA 610, segundo a qual:
 > Para determinar se é provável que o trabalho dos auditores internos seja adequado para os fins da auditoria, o auditor
 > independente deve avaliar:
-> 17. Utilização de outros profissionais - auditoria interna e especialistas (NBC TA 610, 620) (
 >
 > (a) a objetividade da função de auditoria interna; (Letra E)
 > (b) a competência técnica dos auditores internos; (Letra A)
@@ -158,7 +185,7 @@ Gabarito: **C**
 > subjetividade.
 > Gabarito: “C”.
 
-### Q5 · #4000762385 · FGV Supervisor - Auditor (IMBEL) 2021 · sem resposta
+### Q6 · #4000762385 · FGV Supervisor - Auditor (IMBEL) 2021 · sem resposta
 
 *Indústria de Material Bélico do Brasil* · p. 37
 
@@ -176,7 +203,6 @@ Gabarito: **B**
 > [!quote]- Comentário do professor (Estratégia)
 > Comentários
 > Questão das mais clássicas (se não a mais clássica) sobre a NBC TA 610. Impressionante como isso é cobrado!
-> 17. Utilização de outros profissionais - auditoria interna e especialistas (NBC TA 610, 620) (
 >
 > Como vimos, o auditor independente deve determinar se o trabalho da auditoria interna pode ser utilizado para os fins
 > da auditoria, considerando o seguinte:
@@ -188,9 +214,9 @@ Gabarito: **B**
 > Com efeito, apenas a letra B não faz sentido no contexto apresentado pela questão.
 > Gabarito: “B”.
 
-## (sem heading) (2)
+## (sem heading) (1)
 
-### Q2 · #4001163286 · FGV Técnico de Arrecadação de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta ⚠️ figura
+### Q3 · #4001163286 · FGV Técnico de Arrecadação de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta ⚠️ figura
 
 *Secretaria de Estado da Fazenda do Amazonas* · p. 25
 
@@ -226,41 +252,10 @@ Gabarito: **E**
 > revisar o trabalho executado pelos auditores internos de forma apropriada.
 > Portanto, todos os itens estão corretos!
 > Gabarito: “E”.
-> 17. Utilização de outros profissionais - auditoria interna e especialistas (NBC TA 610, 620) (
-
-### Q9 · #1673613736 · FGV Analista Judiciário - Auditor (TJ PI) 2015 · sem resposta
-
-*Tribunal de Justiça do Estado do Piauí* · p. 40
-
-A NBC TA 610 dispõe sobre a utilização do trabalho de auditoria interna. Na determinação da utilização do trabalho da
-auditoria interna para os fins da auditoria, são itens a serem avaliados, EXCETO:
-
-- **A)** o nível de competência da função de auditoria interna;
-- **B)** o controle de qualidade da função da auditoria interna;
-- **C)** políticas que propiciem objetividade ao trabalho dos auditores internos;
-- **D)** se a função de auditoria interna aplica uma abordagem sistemática e disciplinada;
-- **E)** utilização da auditoria interna em trabalhos de auditoria anteriores. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Auditoria interna refere-se à função ou pessoas de uma entidade que executem atividades de asseguração e
-> consultoria projetadas para avaliar e melhorar a eficácia da governança, dos processos de controle interno e gestão de
-> risco da entidade. Segundo o item 15, da NBC TA 610, o auditor independente deve determinar se o trabalho da
-> auditoria interna pode ser utilizado para os fins da auditoria, considerando o seguinte:
-> (a) a extensão na qual a posição hierárquica da auditoria interna na organização e suas políticas e procedimentos
-> propiciam objetividade dos auditores internos (letra “c”);
-> (b) o nível de competência da função de auditoria interna (letra “a”); e
-> (c) se a função de auditoria interna aplica uma abordagem sistemática (letra “d”) e disciplinada, incluindo controle de
-> qualidade (letra “b”).
-> Analisando as alternativas e a norma supracitada, concluímos que o único item que não é avaliado quando se utiliza o
-> trabalho da auditoria interna para os fins da auditoria é sua utilização em trabalhos de auditoria anteriores.
-> Gabarito: E
-> 17. Utilização de outros profissionais - auditoria interna e especialistas (NBC TA 610, 620) (
 
 ## Especialista do auditor e especialista da administração (NBC TA 620) (3)
 
-### Q6 · #4000762432 · FGV Supervisor - Auditor (IMBEL) 2021 · sem resposta
+### Q7 · #4000762432 · FGV Supervisor - Auditor (IMBEL) 2021 · sem resposta
 
 *Indústria de Material Bélico do Brasil* · p. 38
 
@@ -285,7 +280,7 @@ Gabarito: **C**
 > pela expressão de opinião (letra E errada).
 > Gabarito: “C”.
 
-### Q7 · #4000762436 · FGV Supervisor - Auditor (IMBEL) 2021 · sem resposta
+### Q8 · #4000762436 · FGV Supervisor - Auditor (IMBEL) 2021 · sem resposta
 
 *Indústria de Material Bélico do Brasil* · p. 38
 
@@ -293,7 +288,7 @@ De acordo com a NBC TA 620 – Utilização do Trabalho de Especialista, assinal
 não deve fazer referência ao trabalho do especialista em seu relatório.
 
 - **A)** O relatório possui opinião não modificada. ✅
-- **B)** O relatório possui opinião com ressalva. 17. Utilização de outros profissionais - auditoria interna e especialistas (NBC TA 610, 620) (
+- **B)** O relatório possui opinião com ressalva.
 - **C)** O trabalho do especialista é sigiloso.
 - **D)** O trabalho do especialista foi considerado irrelevante.
 - **E)** O especialista não autorizou que o seu trabalho seja referenciado.
@@ -311,7 +306,7 @@ Gabarito: **A**
 > referência pode ser feita, desde que essa referência seja relevante para o entendimento dos usuários.
 > Gabarito: “A”.
 
-### Q8 · #1557208482 · FGV Auditor Fiscal Tributário da Receita Municipal (SMF Cuiabá/MT) 2016 · sem resposta
+### Q9 · #1557208482 · FGV Auditor Fiscal Tributário da Receita Municipal (SMF Cuiabá/MT) 2016 · sem resposta
 
 *Secretaria Municipal de Fazenda de Cuiabá (MT)* · p. 39
 
@@ -333,7 +328,6 @@ Gabarito: **E**
 > Questão aborda exemplos de trabalho da auditoria interna que podem ser utilizados pelo auditor independente,
 > segundo a NBC TA 610. Veja:
 > A16. Os exemplos de trabalho da auditoria interna que podem ser utilizados pelo auditor independente incluem:
-> 17. Utilização de outros profissionais - auditoria interna e especialistas (NBC TA 610, 620) (
 >
 > • testes da eficácia operacional dos controles; (letra “a”)
 > • procedimentos substantivos envolvendo menor grau de julgamento;
@@ -353,10 +347,11 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
-| 1 | [[P1 - Auditoria#Utilização do trabalho da auditoria interna (NBC TA 610)]] | #497605426 | página |
-| 3 | [[P1 - Auditoria#Utilização do trabalho da auditoria interna (NBC TA 610)]] | #1532062137 | página |
-| 4 | [[P1 - Auditoria#Utilização do trabalho da auditoria interna (NBC TA 610)]] | #421161253 | página |
-| 5 | [[P1 - Auditoria#Utilização do trabalho da auditoria interna (NBC TA 610)]] | #4000762385 | página |
-| 6 | [[P1 - Auditoria#Especialista do auditor e especialista da administração (NBC TA 620)]] | #4000762432 | página |
-| 7 | [[P1 - Auditoria#Especialista do auditor e especialista da administração (NBC TA 620)]] | #4000762436 | página |
-| 8 | [[P1 - Auditoria#Especialista do auditor e especialista da administração (NBC TA 620)]] | #1557208482 | página |
+| 1 | [[P1 - Auditoria#Utilização do trabalho da auditoria interna (NBC TA 610)]] | #1673613736 | página |
+| 2 | [[P1 - Auditoria#Utilização do trabalho da auditoria interna (NBC TA 610)]] | #497605426 | página |
+| 4 | [[P1 - Auditoria#Utilização do trabalho da auditoria interna (NBC TA 610)]] | #1532062137 | página |
+| 5 | [[P1 - Auditoria#Utilização do trabalho da auditoria interna (NBC TA 610)]] | #421161253 | página |
+| 6 | [[P1 - Auditoria#Utilização do trabalho da auditoria interna (NBC TA 610)]] | #4000762385 | página |
+| 7 | [[P1 - Auditoria#Especialista do auditor e especialista da administração (NBC TA 620)]] | #4000762432 | página |
+| 8 | [[P1 - Auditoria#Especialista do auditor e especialista da administração (NBC TA 620)]] | #4000762436 | página |
+| 9 | [[P1 - Auditoria#Especialista do auditor e especialista da administração (NBC TA 620)]] | #1557208482 | página |

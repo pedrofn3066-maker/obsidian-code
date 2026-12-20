@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 974649699
 caderno: "Estratégia RFB · 19. Aspectos específicos - Auditoria"
 materia: Auditoria
@@ -48,7 +48,6 @@ Gabarito: **D**
 > procedimentos alternativos de auditoria para obter evidência de auditoria apropriada e suficiente com relação à
 > existência e às condições do estoque. Se isso não for possível, o auditor deve modificar a opinião no seu relatório de
 > auditoria.
-> 19. Aspectos específicos - Auditoria nos Estoques 28 Contabilização de reservas. 29 Subven
 >
 > Reparem que o enunciado diz apenas que o acompanhamento da contagem é impraticável. O próximo passo para o
 > auditor é aplicar procedimentos alternativos. Se a aplicação desses procedimentos alternativos não for possível, aí sim
@@ -90,7 +89,6 @@ Gabarito: **D**
 > A letra A está incorreta.
 > indagação à administração e, conforme o caso, a outros dentro da entidade, incluindo consultores jurídicos internos;
 > A letra B está incorreta.
-> 19. Aspectos específicos - Auditoria nos Estoques 28 Contabilização de reservas. 29 Subven
 >
 > revisão das atas de reuniões dos responsáveis pela governança e correspondência entre a entidade e os seus
 > consultores jurídicos externos;

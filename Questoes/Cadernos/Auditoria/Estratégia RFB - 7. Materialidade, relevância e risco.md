@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 955811354
 caderno: "Estratégia RFB · 7. Materialidade, relevância e risco"
 materia: Auditoria
@@ -50,7 +50,6 @@ Gabarito: **E**
 > ainda mais difíceis de detectar quando associadas a um conluio. O conluio pode levar o auditor a acreditar que a
 > evidência é persuasiva, quando, na verdade, ela é falsa. [...]"
 > Portanto, o gabarito da questão é a ALTERNATIVA E.
-> 7. Materialidade, relevância e risco. Identificação de Fraudes na Escrita Contábil. (NBC TA 3
 
 ### Q2 · #4000762393 · FGV Supervisor - Auditor (IMBEL) 2021 · sem resposta
 
@@ -91,7 +90,6 @@ Gabarito: **D**
 > conjunto com os responsáveis pela governança.
 >
 > Gabarito: D.
-> 7. Materialidade, relevância e risco. Identificação de Fraudes na Escrita Contábil. (NBC TA 3
 
 ### Q4 · #4000825030 · FGV Auditor Fiscal da Receita Estadual (SEFAZ ES) 2021 · sem resposta
 
@@ -128,7 +126,6 @@ Gabarito: **B**
 > • Transações que envolvam partes relacionadas não consolidadas, inclusive entidades com propósito específico, não
 > foram adequadamente revisadas ou aprovadas pelos encarregados da governança da entidade – Letra E.
 >
-> 7. Materialidade, relevância e risco. Identificação de Fraudes na Escrita Contábil. (NBC TA 3
 >
 > • Transações que envolvem partes relacionadas não identificadas anteriormente ou partes que não tem a substância ou
 > a capacidade financeira para arcar com a transação sem a ajuda da entidade sob auditoria.
@@ -170,8 +167,6 @@ não apresentem distorções relevantes, causadas por fraude ou erro.
 II. O risco de não ser detectada uma distorção relevante decorrente de fraude é mais baixo do que o risco de não ser
 detectada uma fraude decorrente de erro.
 
-7. Materialidade, relevância e risco. Identificação de Fraudes na Escrita Contábil. (NBC TA 3
-
 III. A principal responsabilidade pela prevenção e detecção da fraude é dos responsáveis pela governança da entidade e por
 sua administração.
 
@@ -202,59 +197,12 @@ Gabarito: **A**
 >
 > III. Item correto. Veja mapa mental a seguir:
 >
-> 7. Materialidade, relevância e risco. Identificação de Fraudes na Escrita Contábil. (NBC TA 3
 >
 >
 > Portanto, o único item correto é o III. Como não havia assertiva que refletisse isso, a questão foi anulada.
 > Gabarito: ANULADA.
 
-### Q7 · #34745137 · FGV Analista de Controle Interno (SEFAZ RJ) 2011 · sem resposta
-
-*Secretaria de Estado da Fazenda do Rio de Janeiro* · p. 41
-
-De acordo com o CFC, assinale a alternativa correta.
-
-- **A)** O risco de não ser detectada uma distorção relevante decorrente de fraude é mais alto do que o risco de não ser detectada uma fraude decorrente de erro. ✅
-- **B)** A capacidade do auditor de detectar uma fraude independe de fatores como a extensão da manipulação e a dimensão relativa dos valores individuais manipulados e a posição dos indivíduos envolvidos.
-- **C)** A responsabilidade primeira para evitar o cometimento de fraudes em entidades que são auditadas recai sobre o auditor.
-- **D)** A fraude, seja na forma de informações contábeis fraudulentas ou de apropriação indevida de ativos, envolve o incentivo ou a pressão para que ela seja cometida, mas não necessariamente uma oportunidade percebida para tal ou alguma racionalidade (ou seja, dar razoabilidade a algo falso) do ato.
-- **E)** São exemplos específicos de respostas à avaliação do auditor dos riscos de distorção relevante, no contexto de erros e fraudes em demonstrações contábeis, visitar locais ou executar certos testes com anúncio prévio ou solicitar que os estoques sejam contados no encerramento dos trabalhos de auditoria.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vamos analisar cada assertiva.
-> A letra A está correta.
-> É exatamente isso o que diz a NBC TA 240, conforme apresentado na seção Contextualização.
-> Entendemos que essa passagem é uma impropriedade advinda da tradução das normas para o português. O que se
-> dizer, se considerarmos o original da língua inglesa, é que o risco de não detecção de uma distorção relevante
-> 7. Materialidade, relevância e risco. Identificação de Fraudes na Escrita Contábil. (NBC TA 3
->
-> decorrente de fraude é maior que o risco de não detecção – dessa mesma distorção relevante – decorrente de erro.
-> Não obstante essa situação, prevalece a literalidade da norma.
-> Isso porque a fraude pode envolver esquemas sofisticados e cuidadosamente organizados, destinados a ocultá-la, tais
-> como falsificação, omissão deliberada no registro de operações ou prestação intencional de falsas representações ao
-> auditor. Tais tentativas de ocultação podem ser ainda mais difíceis de detectar quando associadas a um conluio. O
-> conluio pode levar o auditor a acreditar que a evidência é persuasiva, quando, na verdade, ela é falsa.
-> A letra B está incorreta.
-> A capacidade de detecção de fraudes depende, ao contrário do que diz a assertiva, de fatores como a extensão da
-> manipulação, valores individuais manipulados e posição dos envolvidos.
-> De forma completa, podemos entender que a capacidade do auditor de detectar uma fraude depende de fatores como
-> a habilidade do perpetrador, a frequência e a extensão da manipulação, o grau de conluio, a dimensão relativa dos
-> valores individuais manipulados e a posição dos indivíduos envolvidos. Embora o auditor possa ser capaz de identificar
-> oportunidades potenciais de perpetração de fraude, é difícil para ele determinar se as distorções em áreas de
-> julgamento como estimativas contábeis foram causadas por fraude ou erro.
-> A letra C está incorreta.
-> Quem detém a responsabilidade (primária ou principal) pela prevenção e detecção de fraudes e erros é a administração
-> da entidade em conjunto com os responsáveis pela governança.
-> A letra D está incorreta.
-> São 3 (três) os fatores envolvidos na fraude: incentivo/pressão, oportunidade percebida e racionalidade.
-> A letra E está incorreta.
-> Ao contrário do que diz a assertiva, é importante incorporar elementos de imprevisibilidade ao responder aos riscos
-> avaliados de distorção relevante, especialmente os decorrentes de fraude. Isso significa que o auditor deve executar
-> […]
-
-### Q8 · #4001507503 · FGV Auditor Tributário Municipal (Pref São José dos Campos/SP) 2024 · sem resposta
+### Q7 · #4001507503 · FGV Auditor Tributário Municipal (Pref São José dos Campos/SP) 2024 · sem resposta
 
 *Prefeitura de São José dos Campos (SP)* · p. 74
 
@@ -284,7 +232,7 @@ Gabarito: **E**
 > Ante o exposto, verificamos que o gabarito é E.
 > Gabarito: E.
 
-### Q9 · #4001921565 · FGV Auditor Fiscal do Tesouro Municipal (Pref Nova Iguaçu/RJ) 2024 · sem resposta
+### Q8 · #4001921565 · FGV Auditor Fiscal do Tesouro Municipal (Pref Nova Iguaçu/RJ) 2024 · sem resposta
 
 *Prefeitura de Nova Iguaçu (RJ)* · p. 75
 
@@ -307,13 +255,12 @@ Gabarito: **D**
 > (a) identificar e avaliar os riscos de distorção relevante nas demonstrações contábeis decorrente de fraude;
 > (b) obter evidências de auditoria suficientes e apropriadas sobre os riscos identificados de distorção relevante
 > decorrente de fraude, por meio da definição e implantação de respostas apropriadas; e
-> 7. Materialidade, relevância e risco. Identificação de Fraudes na Escrita Contábil. (NBC TA 3
 >
 > (c) responder adequadamente face à fraude ou à suspeita de fraudes identificada durante a auditoria.[grifo nosso]
 > Ante o exposto, verificamos que o gabarito é D.
 > Gabarito: D.
 
-### Q10 · #4001507506 · FGV Auditor Tributário Municipal (Pref São José dos Campos/SP) 2024 · sem resposta
+### Q9 · #4001507506 · FGV Auditor Tributário Municipal (Pref São José dos Campos/SP) 2024 · sem resposta
 
 *Prefeitura de São José dos Campos (SP)* · p. 76
 
@@ -349,7 +296,6 @@ Gabarito: **D**
 > representações ao auditor. Tais tentativas de ocultação podem ser ainda mais difíceis de detectar quando
 > associadas a um conluio. O conluio pode levar o auditor a acreditar que a evidência é persuasiva, quando, na
 > verdade, ela é falsa. A capacidade do auditor de detectar uma fraude depende de fatores como a habilidade do
-> 7. Materialidade, relevância e risco. Identificação de Fraudes na Escrita Contábil. (NBC TA 3
 >
 > perpetrador, a frequência e a extensão da manipulação, o grau de conluio, a dimensão relativa dos valores
 > individuais manipulados e a posição dos indivíduos envolvidos. Embora o auditor possa ser capaz de identificar
@@ -358,7 +304,7 @@ Gabarito: **D**
 > Ante o exposto, verificamos que a alternativa correta é D.
 > Gabarito: D.
 
-### Q11 · #4001921573 · FGV Auditor Fiscal do Tesouro Municipal (Pref Nova Iguaçu/RJ) 2024 · sem resposta
+### Q10 · #4001921573 · FGV Auditor Fiscal do Tesouro Municipal (Pref Nova Iguaçu/RJ) 2024 · sem resposta
 
 *Prefeitura de Nova Iguaçu (RJ)* · p. 77
 
@@ -387,7 +333,6 @@ Gabarito: **A**
 > •Registrar lançamentos fictícios no livro diário, em especial no final do período contábil, de forma a manipular
 > resultados operacionais ou alcançar outros objetivos.
 > • Ajustar indevidamente as premissas e alterar os julgamentos utilizados para estimar saldos contábeis.
-> 7. Materialidade, relevância e risco. Identificação de Fraudes na Escrita Contábil. (NBC TA 3
 >
 > •  Omitir, antecipar ou atrasar o reconhecimento, nas demonstrações contábeis, de eventos e operações que
 > tenham ocorrido durante o período das demonstrações contábeis que estão sendo apresentadas.[Letra A –
@@ -407,9 +352,10 @@ Gabarito: **A**
 > • Furtar ativos físicos ou propriedade intelectual (por exemplo, furtar estoques para uso pessoal ou venda,
 > roubar sucata para revenda, entrar em conluio com concorrentes para repassar dados tecnológicos em troca
 > de dinheiro). [Letra D]
+> • Fazer a entidade pagar por produtos e serviços não recebidos (por exemplo, pagamentos a fornecedores
 > […]
 
-### Q12 · #4001926647 · FGV Contador (Pref Nova Iguaçu/RJ) 2024 · sem resposta
+### Q11 · #4001926647 · FGV Contador (Pref Nova Iguaçu/RJ) 2024 · sem resposta
 
 *Prefeitura de Nova Iguaçu (RJ)* · p. 78
 
@@ -424,7 +370,7 @@ Assinale a alternativa cujos itens completam corretamente as lacunas do fragment
 
 - **A)** alto – baixo.
 - **B)** baixo – alto.
-- **C)** abrangente – restrito. 7. Materialidade, relevância e risco. Identificação de Fraudes na Escrita Contábil. (NBC TA 3
+- **C)** abrangente – restrito.
 - **D)** baixo – baixo.
 - **E)** alto – alto. ✅
 
@@ -454,7 +400,7 @@ Gabarito: **E**
 > Ante o exposto, verificamos que a alternativa correta é E.
 > Gabarito: E.
 
-### Q13 · #4001810531 · FGV Auditor de Controle Interno - Ciências Contábeis (Pref Vitória/ES) 2024 · sem resposta
+### Q12 · #4001810531 · FGV Auditor de Controle Interno - Ciências Contábeis (Pref Vitória/ES) 2024 · sem resposta
 
 *Prefeitura de Vitória (ES)* · p. 79
 
@@ -465,8 +411,6 @@ Demonstrações Contábeis, assinale V para a afirmativa verdadeira e F para a 
 
 (   ) Os responsáveis pela governança da entidade e a sua administração devem obter segurança razoável de que
 as demonstrações contábeis, como um todo, não contém distorções relevantes, causadas por fraude ou erro.
-
-7. Materialidade, relevância e risco. Identificação de Fraudes na Escrita Contábil. (NBC TA 3
 
 (   ) Por conta de limitações inerentes da auditoria, há um risco inevitável de que algumas distorções relevantes
 das demonstrações contábeis podem não ser detectadas, apesar de a auditoria ser devidamente planejada e realizada
@@ -506,9 +450,56 @@ Gabarito: **D**
 > responsáveis pela governança da entidade e da sua administração e do auditor estão invertidas, assim os itens I e II
 > estão FALSOS. Já o item III é VERDADEIRO.
 > Portanto, a sequência correta é F-F-V. O nosso gabarito é D..
-> 7. Materialidade, relevância e risco. Identificação de Fraudes na Escrita Contábil. (NBC TA 3
 >
 > Gabarito: D.
+
+### Q13 · #34745137 · FGV Analista de Controle Interno (SEFAZ RJ) 2011 · sem resposta
+
+*Secretaria de Estado da Fazenda do Rio de Janeiro* · p. 86
+
+De acordo com o CFC, assinale a alternativa correta.
+
+- **A)** O risco de não ser detectada uma distorção relevante decorrente de fraude é mais alto do que o risco de não ser detectada uma fraude decorrente de erro. ✅
+- **B)** A capacidade do auditor de detectar uma fraude independe de fatores como a extensão da manipulação e a dimensão relativa dos valores individuais manipulados e a posição dos indivíduos envolvidos.
+- **C)** A responsabilidade primeira para evitar o cometimento de fraudes em entidades que são auditadas recai sobre o auditor.
+- **D)** A fraude, seja na forma de informações contábeis fraudulentas ou de apropriação indevida de ativos, envolve o incentivo ou a pressão para que ela seja cometida, mas não necessariamente uma oportunidade percebida para tal ou alguma racionalidade (ou seja, dar razoabilidade a algo falso) do ato.
+- **E)** São exemplos específicos de respostas à avaliação do auditor dos riscos de distorção relevante, no contexto de erros e fraudes em demonstrações contábeis, visitar locais ou executar certos testes com anúncio prévio ou solicitar que os estoques sejam contados no encerramento dos trabalhos de auditoria.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vamos analisar cada assertiva.
+> A letra A está correta.
+> É exatamente isso o que diz a NBC TA 240, conforme apresentado na seção Contextualização.
+> Entendemos que essa passagem é uma impropriedade advinda da tradução das normas para o português. O que se
+> dizer, se considerarmos o original da língua inglesa, é que o risco de não detecção de uma distorção relevante
+> decorrente de fraude é maior que o risco de não detecção – dessa mesma distorção relevante – decorrente de erro.
+> Não obstante essa situação, prevalece a literalidade da norma.
+> Isso porque a fraude pode envolver esquemas sofisticados e cuidadosamente organizados, destinados a ocultá-la, tais
+> como falsificação, omissão deliberada no registro de operações ou prestação intencional de falsas representações ao
+> auditor. Tais tentativas de ocultação podem ser ainda mais difíceis de detectar quando associadas a um conluio. O
+> conluio pode levar o auditor a acreditar que a evidência é persuasiva, quando, na verdade, ela é falsa.
+> A letra B está incorreta.
+> A capacidade de detecção de fraudes depende, ao contrário do que diz a assertiva, de fatores como a extensão da
+> manipulação, valores individuais manipulados e posição dos envolvidos.
+> De forma completa, podemos entender que a capacidade do auditor de detectar uma fraude depende de fatores como
+> a habilidade do perpetrador, a frequência e a extensão da manipulação, o grau de conluio, a dimensão relativa dos
+> valores individuais manipulados e a posição dos indivíduos envolvidos. Embora o auditor possa ser capaz de identificar
+> oportunidades potenciais de perpetração de fraude, é difícil para ele determinar se as distorções em áreas de
+> julgamento como estimativas contábeis foram causadas por fraude ou erro.
+> A letra C está incorreta.
+> Quem detém a responsabilidade (primária ou principal) pela prevenção e detecção de fraudes e erros é a administração
+> da entidade em conjunto com os responsáveis pela governança.
+>
+> A letra D está incorreta.
+> São 3 (três) os fatores envolvidos na fraude: incentivo/pressão, oportunidade percebida e racionalidade.
+> A letra E está incorreta.
+> Ao contrário do que diz a assertiva, é importante incorporar elementos de imprevisibilidade ao responder aos riscos
+> avaliados de distorção relevante, especialmente os decorrentes de fraude. Isso significa que o auditor deve executar
+> procedimentos de auditoria em locais diferentes ou sem anúncio prévio, mudar a época em que seriam esperados os
+> procedimentos etc.
+> 7.7 Respostas das Questões Subjetivas
+> […]
 
 ## Mapa de headings
 
@@ -522,10 +513,10 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 4 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4000825030 | órgão+ano+p. |
 | 5 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #62000074 | órgão+ano+p. |
 | 6 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #420789016 | órgão+ano+p. |
-| 7 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #34745137 | órgão+ano+p. |
-| 8 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4001507503 | órgão+ano+p. |
-| 9 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4001921565 | órgão+ano+p. |
-| 10 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4001507506 | órgão+ano+p. |
-| 11 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4001921573 | órgão+ano+p. |
-| 12 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4001926647 | órgão+ano+p. |
-| 13 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4001810531 | órgão+ano+p. |
+| 7 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4001507503 | órgão+ano+p. |
+| 8 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4001921565 | órgão+ano+p. |
+| 9 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4001507506 | órgão+ano+p. |
+| 10 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4001921573 | órgão+ano+p. |
+| 11 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4001926647 | órgão+ano+p. |
+| 12 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #4001810531 | órgão+ano+p. |
+| 13 | [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] | #34745137 | curadoria |

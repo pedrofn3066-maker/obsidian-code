@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 993533277
 caderno: "Estratégia RFB · 11. Controle interno (NBC TA 315, 26"
 materia: Auditoria
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Auditoria/Estratégia RFB - 11. Controle interno (N
 
 Questões FGV do PDF do curso (`inbox/RFB/Auditoria/md/11. Controle interno (NBC TA 315, 26.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 10. No mapa de headings: 7.
+Questões: 10. No mapa de headings: 9.
 
-## Conceito, Categorias (COSO), Limitações e 5 Componentes (NBC TA 315 R2) (5)
+## Conceito, Categorias (COSO), Limitações e 5 Componentes (NBC TA 315 R2) (6)
 
 ### Q1 · #4000819061 · FGV Auditor de Controle Externo (TCE PI) 2021 · sem resposta
 
@@ -57,7 +57,7 @@ O controle interno relacionado às ações que propiciam o alcance dos objetivos
 - **B)** normativo.
 - **C)** operacional. ✅
 - **D)** financeiro.
-- **E)** patrimonial. 11. Controle interno (NBC TA 315, 265) (NBC TA e PA)
+- **E)** patrimonial.
 
 Gabarito: **C**
 
@@ -100,7 +100,6 @@ Gabarito: **E**
 > podem fazer;
 > 3. Definição Rotinas Internas: a empresa deve definir em seus manuais de organização todos os seus processos,
 > procedimentos e rotinas.
-> 11. Controle interno (NBC TA 315, 265) (NBC TA e PA)
 >
 > 4. Limitação do Acesso aos Ativos: a empresa deve limitar o acesso de seus funcionários a seus ativos e estabelecer
 > controles físicos sobre eles.
@@ -146,12 +145,42 @@ Gabarito: **D**
 > do controle interno administrativo. De acordo com o normativo:
 > Segregação de funções - a estrutura das unidades/entidades deve prever a separação entre as funções de
 > autorização/aprovação de operações, execução, controle e contabilização, de tal forma que nenhuma pessoa
-> 11. Controle interno (NBC TA 315, 265) (NBC TA e PA)
 >
 > detenha competências e atribuições em desacordo com este princípio. (Grifos nossos).
 > Gabarito: “D”.
 
-### Q8 · #367404800 · FGV Contador (SEDUC AM) 2014 · sem resposta
+### Q8 · #1532060605 · FGV Analista Judiciário - Contador (TJ PI) 2015 · sem resposta
+
+*Tribunal de Justiça do Estado do Piauí* · p. 36
+
+De acordo com as Normas internacionais para a prática profissional de auditoria interna, emitidas pelo Institute of Internal
+Auditors, a avaliação do ambiente de controle é componente essencial para se atingir os principais objetivos do sistema de
+controle interno. São elementos constituintes do ambiente de controle, EXCETO:
+
+- **A)** atividades de controle sobre a tecnologia; ✅
+- **B)** atribuição de autoridade e responsabilidade;
+- **C)** estilo operacional da administração;
+- **D)** integridade e valores éticos;
+- **E)** políticas e práticas de recursos humanos.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Há vários normativos que apresentam os componentes da estrutura de controle interno. O ambiente de controle é,
+> sem dúvida, o mais importante dos componentes. É ele que dá o tom (ou clima) de controle na organização. Ele
+> também possui influência sobre todos os demais componentes.
+> De acordo com a NBC TA 315 (R1), são elementos do ambiente de controle:
+> (a) Comunicação e aplicação de valores de integridade e ética – LETRA D
+> (b) Compromisso com a competência
+> (c) Participação dos responsáveis pela governança
+> (d) Filosofia e estilo operacional da administração – LETRA C
+> (e) Estrutura organizacional
+> (f) Atribuição de autoridade e responsabilidade – LETRA B
+> (g) Políticas e práticas de recursos humanos – LETRA E
+> Percebe-se que a única assertiva que não se encontra no rol acima é a letra A.
+> Gabarito: “A”.
+
+### Q9 · #367404800 · FGV Contador (SEDUC AM) 2014 · sem resposta
 
 *Secretaria de Estado de Educação do Amazonas* · p. 37
 
@@ -172,7 +201,6 @@ Gabarito: **C**
 > (a) operacional – relacionado às ações que propiciam o alcance dos objetivos da entidade;
 > (b) contábil – relacionado à veracidade e à fidedignidade dos registros e das demonstrações contábeis;
 > (c) normativo – relacionado à observância da regulamentação pertinente.
-> 11. Controle interno (NBC TA 315, 265) (NBC TA e PA)
 >
 > Gabarito: “C”.
 
@@ -243,9 +271,8 @@ Gabarito: **D**
 > ∙ Evidência da incapacidade da administração de supervisionar a elaboração das demonstrações contábeis – LETRA C.
 > Percebe-se que a única assertiva que não consta no rol acima é a letra D.
 > Gabarito: “D”.
-> 11. Controle interno (NBC TA 315, 265) (NBC TA e PA)
 
-## (sem heading) (3)
+## (sem heading) (1)
 
 ### Q7 · #1673001147 · FGV Analista Judiciário - Auditor (TJ PI) 2015 · sem resposta ⚠️ figura
 
@@ -274,38 +301,7 @@ Gabarito: **E**
 > que a eficiência dos controles e a amplitude (ou volume) dos testes estão inversamente correlacionadas.
 > Gabarito: “E”.
 
-### Q9 · #1532060605 · FGV Analista Judiciário - Contador (TJ PI) 2015 · sem resposta
-
-*Tribunal de Justiça do Estado do Piauí* · p. 47
-
-De acordo com as Normas internacionais para a prática profissional de auditoria interna, emitidas pelo Institute of Internal
-Auditors, a avaliação do ambiente de controle é componente essencial para se atingir os principais objetivos do sistema de
-controle interno. São elementos constituintes do ambiente de controle, EXCETO:
-
-- **A)** atividades de controle sobre a tecnologia; ✅
-- **B)** atribuição de autoridade e responsabilidade;
-- **C)** estilo operacional da administração;
-- **D)** integridade e valores éticos;
-- **E)** políticas e práticas de recursos humanos.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Há vários normativos que apresentam os componentes da estrutura de controle interno. O ambiente de controle é,
-> sem dúvida, o mais importante dos componentes. É ele que dá o tom (ou clima) de controle na organização. Ele
-> também possui influência sobre todos os demais componentes.
-> De acordo com a NBC TA 315 (R1), são elementos do ambiente de controle:
-> (a) Comunicação e aplicação de valores de integridade e ética – LETRA D
-> (b) Compromisso com a competência
-> (c) Participação dos responsáveis pela governança
-> (d) Filosofia e estilo operacional da administração – LETRA C
-> (e) Estrutura organizacional
-> (f) Atribuição de autoridade e responsabilidade – LETRA B
-> (g) Políticas e práticas de recursos humanos – LETRA E
-> Percebe-se que a única assertiva que não se encontra no rol acima é a letra A.
-> Gabarito: “A”.
->
-> 11. Controle interno (NBC TA 315, 265) (NBC TA e PA)
+## Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados) (1)
 
 ### Q10 · #1575372845 · FGV Auditor (HEMOCENTRO SP) 2013 · sem resposta
 
@@ -332,7 +328,6 @@ Gabarito: **A**
 > contabilidade.
 > Desfalque permanente ocorre quando um funcionário desvia um bem da empresa e modifica os registros contábeis, de
 > modo que os ativos existentes concordem com os valores registrados na contabilidade.
-> 11. Controle interno (NBC TA 315, 265) (NBC TA e PA)
 >
 > No caso em tela, o funcionário “desviou material de consumo (...) e modificou os registros contábeis”. Dessa maneira,
 > como houve modificação dos registros da contabilidade, o desfalque é denominado permanente.
@@ -350,4 +345,6 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 4 | [[P1 - Auditoria#Conceito, Categorias (COSO), Limitações e 5 Componentes (NBC TA 315 R2)]] | #1647963126 | órgão+ano+p. |
 | 5 | [[P1 - Auditoria#Conceito, Categorias (COSO), Limitações e 5 Componentes (NBC TA 315 R2)]] | #1576217689 | órgão+ano+p. |
 | 6 | [[P1 - Auditoria#Comunicação de Deficiências de Controle Interno (NBC TA 265)]] | #1652197756 | órgão+ano+p. |
-| 8 | [[P1 - Auditoria#Conceito, Categorias (COSO), Limitações e 5 Componentes (NBC TA 315 R2)]] | #367404800 | órgão+ano+p. |
+| 8 | [[P1 - Auditoria#Conceito, Categorias (COSO), Limitações e 5 Componentes (NBC TA 315 R2)]] | #1532060605 | órgão+ano+p. |
+| 9 | [[P1 - Auditoria#Conceito, Categorias (COSO), Limitações e 5 Componentes (NBC TA 315 R2)]] | #367404800 | órgão+ano+p. |
+| 10 | [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] | #1575372845 | curadoria |
