@@ -9,7 +9,7 @@ banca: "FGV"
 bancas: {"FGV": 40}
 ano_min: 2022
 ano_max: 2026
-fiscal_pct: 40
+fiscal_pct: 38
 pontos: "[[Questoes/Pontos/2026-12-14 DIREITO TRIBUTÁRIO - Bloco I - FGV (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — DIREITO TRIBUTÁRIO - Bloco I - FGV (Fiscal 4.0) VINTEUM (08/11/2026)

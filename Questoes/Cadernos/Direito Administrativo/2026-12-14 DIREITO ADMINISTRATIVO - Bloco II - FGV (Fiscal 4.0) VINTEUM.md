@@ -9,7 +9,7 @@ banca: "FGV"
 bancas: {"FGV": 40}
 ano_min: 2023
 ano_max: 2026
-fiscal_pct: 30
+fiscal_pct: 28
 pontos: "[[Questoes/Pontos/2026-12-14 DIREITO ADMINISTRATIVO - Bloco II - FGV (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — DIREITO ADMINISTRATIVO - Bloco II - FGV (Fiscal 4.0) VINTEUM (14/12/2026)
