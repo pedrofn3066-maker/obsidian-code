@@ -95,3 +95,23 @@ Roediger & Karpicke, Psychological Science, 2006. Dunlosky et al., Psychological
 **Story** (uma linha, se quiser escrever por cima)
 
 Cinco minutos depois, reler ganha. Uma semana depois, não.
+
+---
+
+## Abro o Obsidian. O dia já vem montado.
+
+**Feed**
+
+A primeira nota que abro de manhã não é matéria nenhuma. É o painel de abertura do cofre.
+
+No alto, a preparação inteira dividida em quatro fases até a prova: Núcleo, Amplitude, Consolidação e Reta final, cada uma com a sua data. Estou na terceira semana de dezesseis.
+
+Mais abaixo, o dia já separado em blocos, com o tempo de cada um. Hoje é domingo: começo revisando o que errei ontem, faço dois simulados, corrijo os erros no caderno e fecho a semana. Nos outros dias os blocos mudam, mas a lógica é a mesma.
+
+Não preciso decidir por onde começar. Abro o painel e sigo o primeiro bloco.
+
+#obsidian #claudecode #receitafederal #concursopublico #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+Quatro fases até a prova. Cinco blocos hoje. Começo pelo primeiro.

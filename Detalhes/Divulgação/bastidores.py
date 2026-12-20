@@ -113,8 +113,23 @@ def ciencia():
         +svg+txt+eixo+f'<p class="mao" style="left:{x0+40}px;top:640px;font-size:36px;color:var(--mudo)">quem releu saiu confiante.</p>'
         +'<div class="cap" style="left:96px;right:96px;top:1270px"><p>Num experimento clássico, quem só releu o texto foi melhor no teste feito logo depois. Uma semana mais tarde, <em>quem se testou lembrava mais.</em> Numa revisão de dez técnicas, só duas tiveram nota alta: testar-se e espaçar a revisão.</p>'
         '<small>Roediger &amp; Karpicke, 2006 · Dunlosky et al., 2013</small></div>'+ASS)
+def painel():
+    # o painel inteiro, sem vazar a borda: fases até a prova e os blocos do dia
+    img='prints/obsidian-00-inicio.png'; reg=(60,0,1420,990); X,Y,W=90,610,900
+    jan,s,h=janela(img,1480,1800,reg,X,Y,W,'00 INÍCIO')
+    P=lambda px,py:(X+(px-reg[0])*s, Y+34+(py-reg[1])*s)
+    fx,fy=P(560,196); bx=P(140,0)[0]; b0=P(0,690)[1]; b1=P(0,945)[1]; bm=(b0+b1)/2
+    return (f'<p class="k">Bastidores <b>· o painel de abertura</b></p><h1 style="font-size:94px">Abro o Obsidian.<em>O dia já vem montado.</em></h1>'+jan
+        +f'<svg class="fio" viewBox="0 0 1080 1920" aria-hidden="true">'
+        f'<path d="M820 584 C 800 660, {fx+60:.0f} {fy-10:.0f}, {fx:.0f} {fy+8:.0f}" fill="none" stroke="var(--ouro)" stroke-width="2.5"/>'
+        f'<path d="M{fx-6:.0f} {fy:.0f} L {fx:.0f} {fy+8:.0f} L {fx+10:.0f} {fy+2:.0f}" fill="none" stroke="var(--ouro)" stroke-width="2.5"/>'
+        f'<path d="M{bx+12:.0f} {b0:.0f} Q {bx:.0f} {b0:.0f} {bx:.0f} {b0+14:.0f} V {bm-12:.0f} Q {bx:.0f} {bm:.0f} {bx-10:.0f} {bm:.0f} Q {bx:.0f} {bm:.0f} {bx:.0f} {bm+12:.0f} V {b1-14:.0f} Q {bx:.0f} {b1:.0f} {bx+12:.0f} {b1:.0f}" fill="none" stroke="var(--ouro)" stroke-width="3"/>'
+        f'<path d="M120 1322 C 70 1280, 70 {bm+20:.0f}, {bx-14:.0f} {bm:.0f}" fill="none" stroke="var(--ouro)" stroke-width="2.5"/></svg>'
+        '<p class="mao" style="left:780px;top:530px;font-size:40px">quatro fases.</p>'
+        '<p class="mao" style="left:130px;top:1316px;font-size:40px">cinco blocos.</p>'
+        '<div class="cap" style="left:96px;right:96px;top:1420px"><p>Da fase do estudo ao bloco da manhã, <em>a estrutura sai do próprio cofre.</em> Eu abro e começo pelo primeiro.</p></div>'+ASS)
 FEED_S=.85; FEED_T=(40,round(84-268*FEED_S))   # do topo do kicker (268) até a assinatura cabe em 1350
-PECAS={'Errei Mahalanobis':mahalanobis,'148 mil palavras':grifos,'Marquei C, era B':erro,'Toda manhã':revisao,'22 questões':hoje,'Reler engana':ciencia}
+PECAS={'Errei Mahalanobis':mahalanobis,'148 mil palavras':grifos,'Marquei C, era B':erro,'Toda manhã':revisao,'22 questões':hoje,'Reler engana':ciencia,'O dia já vem montado':painel}
 def shot(html,png,w,h):
     p=subprocess.Popen(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--user-data-dir='+str(S/'cr'),'--no-first-run','--hide-scrollbars','--force-device-scale-factor=1',f'--window-size={w},{h}','--screenshot='+str(d/png),(d/html).as_uri()],stderr=subprocess.DEVNULL)
     try:p.wait(40)
@@ -191,7 +206,28 @@ def capa_ciencia():
         +'<circle cx="420" cy="487" r="26" fill="none" stroke="var(--ouro)" stroke-width="2.5"/></svg>'
         +'<p class="mao" style="left:452px;top:360px;font-size:34px;color:var(--ourotx)">aqui virou.</p>'
         +kk(96,96,'por que revisar testando')+'<h1 class="t" style="left:92px;top:1010px">Reler engana.<em>Testar fica.</em></h1>')
-CAPAS={'Errei Mahalanobis':capa_mahalanobis,'148 mil palavras':capa_grifos,'Marquei C, era B':capa_erro,'Toda manhã':capa_revisao,'22 questões':capa_hoje,'Reler engana':capa_ciencia}
+def capa_painel():
+    # a linha das fases até a prova (proporcional aos dias) e, embaixo, os cinco blocos do dia como barras
+    x0,x1,y=96,984,330; total=112
+    fases=[('Núcleo',26),('Amplitude',49),('Consolidação',28),('Reta final',9)]
+    s='<svg class="art" viewBox="0 0 1080 1350">'; x=x0; lab=''
+    for k,(nome,dias) in enumerate(fases):
+        w=(x1-x0)*dias/total
+        s+=f'<line x1="{x+4:.0f}" y1="{y}" x2="{x+w-4:.0f}" y2="{y}" stroke="var(--{"acao" if k==0 else "mudo"})" stroke-width="{8 if k==0 else 3}" stroke-linecap="round" opacity="{1 if k==0 else .6}"/>'
+        lab+=f'<p style="position:absolute;left:{x+4:.0f}px;top:{y+26}px;font-size:17px;letter-spacing:.18em;text-transform:uppercase;color:var(--mudo)">{nome if dias>20 else ""}</p>'
+        x+=w
+    hx=x0+(x1-x0)*21/total
+    s+=f'<circle cx="{hx:.0f}" cy="{y}" r="12" fill="var(--fundo)" stroke="var(--ouro)" stroke-width="3"/><circle cx="{x1}" cy="{y}" r="8" fill="var(--ouro)"/>'
+    blocos=[('S1',30),('S2',90),('S3',90),('S4',120),('S5',60)]; by=520
+    for k,(nome,m) in enumerate(blocos):
+        yy=by+k*74; w=m*5.6
+        s+=f'<rect x="170" y="{yy}" width="{w:.0f}" height="34" rx="6" fill="var(--{"acao" if k==0 else "texto"})" opacity="{1 if k==0 else .14}"/>'
+        lab+=f'<p style="position:absolute;left:96px;top:{yy+5}px;font-family:NY,Georgia,serif;font-size:26px;color:var(--mudo)">{nome}</p>'
+    s+='</svg>'
+    return (s+lab+f'<p class="mao" style="left:{hx-40:.0f}px;top:{y-80}px;font-size:32px;color:var(--ourotx)">hoje</p>'
+        f'<p class="mao" style="left:{x1-110}px;top:{y-80}px;font-size:32px;color:var(--ourotx)">prova</p>'
+        +kk(96,96,'o painel de abertura')+'<h1 class="t" style="left:92px;top:1010px">O dia já vem<em>montado.</em></h1>')
+CAPAS={'Errei Mahalanobis':capa_mahalanobis,'148 mil palavras':capa_grifos,'Marquei C, era B':capa_erro,'Toda manhã':capa_revisao,'22 questões':capa_hoje,'Reler engana':capa_ciencia,'O dia já vem montado':capa_painel}
 for nome,fn in PECAS.items():
     if sys.argv[1:] and nome not in sys.argv[1:]: continue
     corpo=fn()
