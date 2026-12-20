@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 933012434
 caderno: "Estratégia RFB · 3. Conjunções, Adjetivos, Advérbios,"
 materia: Língua Inglesa
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Língua Inglesa/Estratégia RFB - 3. Conjunções, 
 
 Questões FGV do PDF do curso (`inbox/RFB/Lingua-Inglesa/md/3. Conjunções, Adjetivos, Advérbios,.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 41. No mapa de headings: 1.
+Questões: 41. No mapa de headings: 40.
 
-## (sem heading) (40)
+## Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova) (9)
 
 ### Q1 · #4001379304 · FGV Analista - Perfil Tecnológico (BB) 2023 · sem resposta
 
@@ -57,7 +57,7 @@ In if somewhat stilted (2ⁿᵈ paragraph), the author thinks the responses are
 - **B)** effusive.
 - **C)** accurate.
 - **D)** contrived. ✅
-- **E)** effortless. 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
+- **E)** effortless.
 
 Gabarito: **D**
 
@@ -87,7 +87,6 @@ Gabarito: **D**
 > Os sufixos FUL, ABLE e LESS também são usados para transformar um substantivo em adjetivo.
 > We have successful and enjoyable jobs.
 > Formação dos Adjetivos:
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > Temos empregos bem-sucedidos e agradáveis.
 > The
@@ -121,7 +120,502 @@ Gabarito: **D**
 > cansativo)
 > BORING (chato, entediante, ou seja, causa tédio) – BORED (entediado, ou seja, é a
 > consequência de algo entediante)
+> EXCITING (excitante, empolgante, ou seja, causa empolgação) – EXCITED (animado, ou seja, é a
+> consequência de algo empolgante)
+> SURPRISING
 > […]
+
+### Q17 · #4001391766 · FGV Advogado (CODESP SP) 2010 · sem resposta
+
+*Companhia Docas do Estado de São Paulo* · p. 65
+
+Cargos Diversos de Nível Superior – CODESP-SP  - FGV
+            Towing ships is a dynastic business, hard to establish and harder still to give up. It's built on deep allegiance and
+cutthroat margins, and its 5 inner workings are full of intrigue and  successionary  drama: fistfights, lawsuits, power struggles,
+and disinheritances.
+
+  The early tugs were expensive to staff and almost comically difficult to steer. A twelve-hundred-horsepower boat might
+burn twenty 10 tons of coal in a day and require ten men to shovel it. Every time the tug needed to reverse direction, the
+engine had to be stopped and re-started, by which point the boat might well have run aground.
+         Modern tugs are very different beasts. They can have ten thousand horsepower and carry a hundred thousand gallons
+of fuel. Their propulsion systems have evolved from coal to diesel, from paddle wheel to propeller. Now they may go five
+thousand miles without changing course. Then, when things finally get interesting - when land heaves into view and
+headlands rise, when currents intersect and wind barrel down from surrounding slopes, when  a  narrow  channel  must  be
+negotiated
+25 under bridges, between breakwaters, and into a crowded port - the tug captain assumes control.
+         The shipping industry has gone on a construction spree lately, building ships more than a thousand feet long with as
+much cargo space 30 as eleven thousand trucks. It means that fewer but more powerful tugs are required to tow the same
+amount of cargo, and shipping schedules have accelerated dramatically. Tugs that could once afford to 35 lie at port for a
+week or two now have turn-arounds of less than twenty-four hours. It is a new era for tugboats!
+(From THE NEW YORKER, April 19, 2010)
+In the passage intersect (lines 22) means
+
+- **A)** overlap
+- **B)** diverge
+- **C)** run parallel to one another
+- **D)** cross each other ✅
+- **E)** flow slowly
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A letra A está incorreta.
+> overlap = sobrepor
+> O verbo citado na opção não expressa o significado de intersect no contexto citado. Errada.
+> A letra B está incorreta.
+> O vocábulo tem significado oposto à palavra do enunciado. Errada.
+> A letra C está incorreta.
+> Este não é o significado correto da palavra destacada. Errada.
+> A letra D está correta.
+> intersect = cortar, cruzar, encontrar-se em um ponto = cross each other = entrecruzam uma a outra
+> A opção traz o significado correto da palavra do enunciado em seu contexto. Tanto faz usar uma como outra, que não
+> vai alterar a compreensão textual. Esta é a opção correta.
+> A letra E está incorreta.
+> Um sinônimo da palavra seria circulate. Errada.
+
+### Q18 · #4001391773 · FGV Advogado (CODESP SP) 2010 · sem resposta
+
+*Companhia Docas do Estado de São Paulo* · p. 66
+
+Cargos Diversos de Nível Superior – CODESP-SP  - FGV
+            Towing ships is a dynastic business, hard to establish and harder still to give up. It's built on deep allegiance and
+cutthroat margins, and its 5 inner workings are full of intrigue and  successionary  drama: fistfights, lawsuits, power struggles,
+and disinheritances.
+  The early tugs were expensive to staff and almost comically difficult to steer. A twelve-hundred-horsepower boat might
+burn twenty 10 tons of coal in a day and require ten men to shovel it. Every time the tug needed to reverse direction, the
+engine had to be stopped and re-started, by which point the boat might well have run aground.
+         Modern tugs are very different beasts. They can have ten thousand horsepower and carry a hundred thousand gallons
+of fuel. Their propulsion systems have evolved from coal to diesel, from paddle wheel to propeller. Now they may go five
+thousand miles without changing course. Then, when things finally get interesting - when land heaves into view and
+headlands rise, when currents intersect and wind barrel down from surrounding slopes, when  a  narrow  channel  must  be
+negotiated
+25 under bridges, between breakwaters, and into a crowded port - the tug captain assumes control.
+         The shipping industry has gone on a construction spree lately, building ships more than a thousand feet long with as
+much cargo space 30 as eleven thousand trucks. It means that fewer but more powerful tugs are required to tow the same
+amount of cargo, and shipping schedules have accelerated dramatically. Tugs that could once afford to 35 lie at port for a
+week or two now have turn-arounds of less than twenty-four hours. It is a new era for tugboats!
+(From THE NEW YORKER, April 19, 2010)
+In the passage, breakwaters (line 25) means
+
+- **A)** walls built to keep back water from a reservoir
+- **B)** structures built out into sea to shelter part of harbor ✅
+- **C)** floodgates used to let water in or out
+- **D)** motor-boats able to skim very fast over the surface of water
+- **E)** dredging machines used for bringing up mud
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A letra A está incorreta.
+> A palavra do enunciado não tem o significado descrito na opção. Não se trata de reter a água de um reservatório.
+> Errada.
+> A letra B está correta.
+> Breakwater = quebra-mar; uma barreira que quebra a força das ondas, como antes de um porto.
+> A opção traz corretamente o significado da palavra em destaque. Correta.
+>
+> Fonte: http://www.surfriderpbc.org/campaigns_breakwaters.html
+> A letra C está incorreta.
+> O significado expresso na opção é errôneo. As águas são deixadas apenas fora da estrutura. Errada.
+> A letra D está incorreta.
+> Opção D: motor-boats able to skim very fast over the surface of water = lanchas capazes de deslizar muito rápido
+> sobre a superfície da água e Opção E: dredging machines used for bringing up mud = máquinas de dragagem
+> utilizadas para trazer lama
+> A palavra em destaque não significa nem lancha nem máquina. Erradas.
+> A letra E está incorreta.
+> Opção D: motor-boats able to skim very fast over the surface of water = lanchas capazes de deslizar muito rápido
+> sobre a superfície da água e Opção E: dredging machines used for bringing up mud = máquinas de dragagem
+> utilizadas para trazer lama
+> A palavra em destaque não significa nem lancha nem máquina. Erradas.
+> Translation
+> Towing ships is a dynastic business, hard to establish and harder still to give up. It's built
+> on deep allegiance and cutthroat margins, and its inner workings are full of intrigue and
+> successionary  drama: fistfights, lawsuits, power struggles, and disinheritances.
+> Rebocar navios é um negócio dinástico, difícil de estabelecer e mais difícil ainda para
+> desistir. Ele é construído em profunda fidelidade e margens acirradas, e seu
+> funcionamento interno está cheio de intrigas e dramas sucessivos: brigas, processos,
+> lutas de poder e exclusões de heranças.
+> The early tugs were expensive to staff and almost comically difficult to steer. A twelve-
+> hundred-horsepower boat might burn twenty tons of coal in a day and require ten men
+>
+> to shovel it.
+> Os rebocadores antigos eram caros para a equipe de pessoal e quase comicamente
+> difícil de conduzir. Um barco de mil duzentos e vinte cavalos de potência pode queimar
+> toneladas de carvão em um dia e necessita de dez homens para abastecê-lo.
+> Every time the tug needed to reverse direction, the engine had to be stopped and
+> restarted, by which point the boat might well have run aground.
+> Toda vez que o rebocador precisa  inverter a direção, o motor tinha que ser
+> […]
+
+### Q24 · #1159503085 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
+
+*Controladoria-Geral do Estado do Maranhão* · p. 78
+
+Text 2
+The Challenges Facing Government Auditors
+Friday, 26 July, 2013 14:57
+Written by Joe Crampton
+
+When it comes to the pressure of successfully identifying, anticipating and dealing with risks, few auditors shoulder as much
+burden as those who work with the government. As the Institute of Internal Auditors' Richard Chambers wrote in his recent
+blog, these professionals deal with career-threatening political risks on a daily basis that many private sector auditors could
+never comprehend.
+Internal auditors play a pivotal role in the relationship between the government and citizens. It's up to auditors to set the
+appropriate controls to manage federal programs and also to provide insight into the effectiveness and the soundness of the
+government's inner workings. Put simply, auditors are key to ensuring the public's trust in their government is well-founded
+and not abused.
+(from http://www.resolvergrc.com/blog/ the-challenges-facing-government-auditors/)
+When the author qualifies the role of auditors as “pivotal”, he means it is:
+
+- **A)** peripheral.
+- **B)** dangerous.
+- **C)** traditional.
+- **D)** modern.
+- **E)** central. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Quando o autor qualifical o papel dos auditores como “essencial”, ele quer dizer que é
+> A letra A está incorreta.
+>  periférico, que não é central
+> A opção expressa o oposto do que significa a palavra pivotal. Errada.
+> A letra B está incorreta.
+> perigoso
+> As palavras acima tem significados que não são sinônimos da palavra do enunciado. Opções errada.
+> A letra C está incorreta.
+>  tradicional
+> As palavras acima tem significados que não são sinônimos da palavra do enunciado. Opções errada.
+> A letra D está incorreta.
+> moderno
+> As palavras acima tem significados que não são sinônimos da palavra do enunciado. Opções errada.
+> A letra E está correta.
+> central
+> Central = central = pivotal = essencial, central, crucial;
+> Se trocarmos uma palavra pela outra, o texto não será alterado na sua compreensão, pois elas tem o mesmo
+> significado. Esta é a opção correta.
+
+### Q27 · #4001250050 · FGV Advogado (SF) 2022 · sem resposta
+
+*Senado Federal* · p. 84
+
+The New Rules of Data Privacy
+The data harvested from our personal devices, along with our trail of electronic transactions and data from other sources,
+now provides the foundation for some of the world’s largest companies. […] For the past two decades, the commercial use of
+personal data has grown in wild-west fashion. But now, because of consumer mistrust, government actions, and competition
+for customers, those days are quickly coming to an end.
+For most of its existence, the data economy was structured around a “digital curtain” designed to obscure the industry’s
+practices from lawmakers and the public. Data was considered company property and a proprietary secret, even though the
+data originated from customers’ private behavior. That curtain has since been lifted and a convergence of consumer,
+government, and market forces are now giving users more control over the data they generate. Instead of serving as a
+resource that can be freely harvested, countries in every region of the world have begun to treat personal data as an asset
+owned by individuals and held in trust by firms.
+This will be a far better organizing principle for the data economy. Giving individuals more control has the potential to curtail
+the sector’s worst excesses while generating a new wave of customer-driven innovation, as customers begin to express what
+sort of personalization and opportunity they want their data to enable. And while Adtech firms in particular will be hardest
+hit, any firm with substantial troves of customer data will have to make sweeping changes to its practices, particularly large
+firms such as financial institutions, healthcare firms, utilities, and major manufacturers and retailers.
+Leading firms are already adapting to the new reality as it unfolds. The key to this transition — based upon our research on
+data and trust, and our experience working on this issue with a wide variety of firms— is for companies to reorganize their
+data operations around the new fundamental rules of consent, insight, and flow.
+[…]
+Federal lawmakers are moving to curtail the power of big tech. Meanwhile, in 2021 state legislatures proposed or passed at
+least 27 online privacy bills regulating data markets and protecting personal digital rights. Lawmakers from California to
+China are implementing legislation that mirrors Europe’s GDPR, while the EU itself has turned its attention to regulating the
+use of AI. Where once companies were always ahead of regulators, now they struggle to keep up with compliance
+requirements across multiple jurisdictions.
+Adapted from: https://hbr.org/2022/02/the-new-rules-of-data-privacy February 25, 2022 – Retrieved September 6, 2022
+The word “troves” in “troves of customer data” (3ʳᵈ paragraph) refers to a(n):
+
+- **A)** sensible batch.
+- **B)** classified input.
+- **C)** controlled bunch.
+- **D)** sensitive network.
+- **E)** valuable collection. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A palavra “coleções valiosas” em “coleções valiosas de dados do consumidor” (3º parágrafo) refere-se a um(a):
+> A letra A está incorreta.
+> lote adequado.
+> A letra B está incorreta.
+>
+> dado confidencial.
+> A letra C está incorreta.
+> grupo controlado.
+> A letra D está incorreta.
+> rede sensível.
+> As alternativas acima não expressam o significado da palavra trove. Erradas.
+> A letra E está correta.
+> coleção valiosa.
+> And while Adtech firms in particular will be hardest hit, any firm with substantial troves of customer data will have to
+> make sweeping changes to its practices, particularly large firms such as financial institutions, healthcare firms, utilities,
+> and major manufacturers and retailers.
+> E embora as empresas Adtech em particular sejam as mais atingidas, qualquer empresa com uma considerável
+> quantidade de coleções valiosas de dados de clientes terá que fazer mudanças radicais em suas práticas,
+> principalmente grandes empresas como instituições financeiras, empresas da área de saúde, concessionárias e grandes
+> fabricantes e varejistas.
+> A palavra trove na frase significa valuable collection (coleção valiosa). Correta.
+
+### Q33 · #4001469285 · FGV Agente da Fiscalização - TI (TCE SP) 2023 · sem resposta
+
+*Tribunal de Contas do Estado de São Paulo* · p. 97
+
+READ THE TEXT AND ANSWER QUESTION:
+
+Is It Live, or Is It Deepfake?
+It’s been four decades since society was in awe of the quality of recordings available from a cassette recorder tape. Today we
+have something new to be in awe of: deepfakes. Deepfakes include hyperrealistic videos that use artificial intelligence (AI) to
+create fake digital content that looks and sounds real. The word is a portmanteau of “deep learning” and “fake.” Deepfakes
+are everywhere: from TV news to advertising, from national election campaigns to wars between states, and from
+cybercriminals’ phishing campaigns to insurance claims that fraudsters file. And deepfakes come in all shapes and sizes —
+videos, pictures, audio, text, and any other digital material that can be manipulated with AI. One estimate suggests that
+deepfake content online is growing at the rate of 400% annually.
+There appear to be legitimate uses of deepfakes, such as in the medical industry to improve the diagnostic accuracy of AI
+algorithms in identifying periodontal disease or to help medical professionals create artificial patients (from real patient data)
+to safely test new diagnoses and treatments or help physicians make medical decisions. Deepfakes are also used to entertain,
+as seen recently on America’s Got Talent, and there may be future uses where deepfake could help teachers address the
+personal needs and preferences of specific students.
+Unfortunately, there is also the obvious downside, where the most visible examples represent malicious and illegitimate uses.
+Examples already exist.
+Deepfakes also involve voice phishing, also known as vishing, which has been among the most common techniques for
+cybercriminals. This technique involves using cloned voices over the phone to exploit the victim’s professional or personal
+relationships by impersonating trusted individuals. In March 2019, cybercriminals were able to use a deepfake to fool the CEO
+of a U.K.-based energy firm into making a US$234,000 wire transfer. The British CEO who was victimized thought that the
+person speaking on the phone was the chief executive of the firm’s German parent company. The deepfake caller asked him
+to transfer the funds to a Hungarian supplier within an hour, emphasizing that the matter was extremely urgent. The
+fraudsters used AI-based software to successfully imitate the German executive’s voice. […]
+What can be done to combat deepfakes? Could we create deepfake detectors? Or create laws or a code of conduct that
+probably would be ignored?
+There are tools that can analyze the blood flow in a subject’s face and then compare it to human blood flow activity to
+detect a fake. Also, the European Union is working on addressing manipulative behaviors.
+There are downsides to both categories of solutions, but clearly something needs to be done to build trust in this emerging
+and disruptive technology. The problem isn’t going away. It is only increasing.
+Authors
+Nit Kshetri, Bryan School of Business and Economics, University of North Carolina at Greensboro, Greensboro, NC, USA
+Joanna F. DeFranco, Software Engineering, The Pennsylvania State University, Malvern, PA, USA
+Jeffrey Voas, NIST, USA
+Adapted from:
+https://www.computer.org/csdl/magazine/co/2023/07/10154234/1O1wTOn6ynC
+In the 1ˢᵗ sentence (“It’s been four decades since society was in awe of the quality of recordings available from a cassette
+recorder tape”), the reaction of society is described as being one of:
+
+- **A)** woe;
+- **B)** mishap;
+- **C)** sorrow;
+- **D)** wonder; ✅
+- **E)** distress.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Dica: Numa questão como essa, nem precisa você ir ao texto. Observe que quase todas as opções são sinônimas entre
+> si, a única que é o oposto delas é a resposta do gabarito.
+> A palavra "awe" significa "admiração", "espanto" ou "assombro", e indica uma reação de surpresa e encantamento
+> diante de algo impressionante ou extraordinário. Portanto, o termo mais adequado para descrever essa reação é
+> "maravilha", que tem o mesmo sentido. As outras alternativas são incorretas, pois têm conotações negativas que não
+> correspondem ao contexto da frase. Não faz sentido usar palavras negativas para descrever a reação da sociedade às
+> gravações em fita cassete, que eram uma novidade tecnológica positiva na época.
+> GABARITO: D
+
+### Q36 · #4001469288 · FGV Agente da Fiscalização - TI (TCE SP) 2023 · sem resposta
+
+*Tribunal de Contas do Estado de São Paulo* · p. 102
+
+READ THE TEXT AND ANSWER QUESTION:
+Is It Live, or Is It Deepfake?
+It’s been four decades since society was in awe of the quality of recordings available from a cassette recorder tape. Today we
+have something new to be in awe of: deepfakes. Deepfakes include hyperrealistic videos that use artificial intelligence (AI) to
+create fake digital content that looks and sounds real. The word is a portmanteau of “deep learning” and “fake.” Deepfakes
+are everywhere: from TV news to advertising, from national election campaigns to wars between states, and from
+cybercriminals’ phishing campaigns to insurance claims that fraudsters file. And deepfakes come in all shapes and sizes —
+videos, pictures, audio, text, and any other digital material that can be manipulated with AI. One estimate suggests that
+deepfake content online is growing at the rate of 400% annually.
+There appear to be legitimate uses of deepfakes, such as in the medical industry to improve the diagnostic accuracy of AI
+algorithms in identifying periodontal disease or to help medical professionals create artificial patients (from real patient data)
+to safely test new diagnoses and treatments or help physicians make medical decisions. Deepfakes are also used to entertain,
+as seen recently on America’s Got Talent, and there may be future uses where deepfake could help teachers address the
+personal needs and preferences of specific students.
+Unfortunately, there is also the obvious downside, where the most visible examples represent malicious and illegitimate uses.
+Examples already exist.
+Deepfakes also involve voice phishing, also known as vishing, which has been among the most common techniques for
+cybercriminals. This technique involves using cloned voices over the phone to exploit the victim’s professional or personal
+relationships by impersonating trusted individuals. In March 2019, cybercriminals were able to use a deepfake to fool the CEO
+of a U.K.-based energy firm into making a US$234,000 wire transfer. The British CEO who was victimized thought that the
+person speaking on the phone was the chief executive of the firm’s German parent company. The deepfake caller asked him
+to transfer the funds to a Hungarian supplier within an hour, emphasizing that the matter was extremely urgent. The
+fraudsters used AI-based software to successfully imitate the German executive’s voice. […]
+What can be done to combat deepfakes? Could we create deepfake detectors? Or create laws or a code of conduct that
+probably would be ignored?
+There are tools that can analyze the blood flow in a subject’s face and then compare it to human blood flow activity to
+detect a fake. Also, the European Union is working on addressing manipulative behaviors.
+There are downsides to both categories of solutions, but clearly something needs to be done to build trust in this emerging
+and disruptive technology. The problem isn’t going away. It is only increasing.
+Authors
+Nit Kshetri, Bryan School of Business and Economics, University of North Carolina at Greensboro, Greensboro, NC, USA
+Joanna F. DeFranco, Software Engineering, The Pennsylvania State University, Malvern, PA, USA
+Jeffrey Voas, NIST, USA
+
+Adapted from:
+https://www.computer.org/csdl/magazine/co/2023/07/10154234/1O1wTOn6ynC
+The word “downsides” in “There are downsides to both categories” (7ᵗʰ paragraph) means:
+
+- **A)** backgrounds;
+- **B)** countdowns;
+- **C)** drawbacks; ✅
+- **D)** backshifts;
+- **E)** sidelights.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (A) backgrounds; - fundos;
+> Errada. Um dos seus sinônimos é context (contexto). Ex:  The context of the story is very important to understand its
+> meaning. (O contexto da história é muito importante para entender seu significado).
+> (B) countdowns; - contagens regressivas;
+> Errada. Um dos seus sinônimos na linguagem figurada é prepare for (se preparar para). Ex: She had to prepare for the
+> exam by studying hard. (Ela tinha que se preparar para o exame estudando muito).
+> (C) drawbacks; - desvantagens;
+> “There are downsides to both categories”
+> "Há desvantagens para ambas as categorias de soluções"
+> downsides = desvantagens, aspectos negativos, inconvenientes = drawbacks
+> Correta. Ambas as palavras indicam os problemas ou dificuldades que podem surgir de uma situação ou escolha.
+> (D) backshifts; - retrocessos;
+> Errada. Um dos seus sinônimos é  reversal (reversão). Ex: The court ordered a reversal of the previous decision (O
+> tribunal ordenou uma reversão da decisão anterior).
+> (E) sidelights. – informações adicionais.
+> Errada. Um dos seus sinônimos na linguagem figurada é insight (perspectiva). Ex: The research offers some new
+> insights into the causes of the disease. (A pesquisa oferece algumas novas perspectivas sobre as causas da doença.
+> GABARITO: C
+> Gestão Governamental – Seplag Niterói - FGV - 2024
+>  Embarking on the ESG journey
+> Texto  8
+>
+> Efforts to mitigate the accelerating effects of climate change and address perceived historical
+> social inequities are two powerful issues driving change globally. These movements have
+> enhanced awareness of how all organizations impact, influence, and interact with society and
+> the environment.
+> They also have spurred organizations to better recognize and manage ESG risks (i.e., risks
+> associated with how organizations operate in respect to their impact on the world around
+> them). This broad risk category includes areas that are dynamic and often driven by factors that
+> can be difficult to measure objectively, such as inclusion, ethical behavior, corporate culture,
+> and embracing sustainability across the organization.
+> Still, there is growing urgency for organizations to understand and manage ESG risks,
+> particularly as investors and regulators focus on organizations producing high-quality reporting
+> on sustainability efforts. What’s more, that pressure is being reflected increasingly in executive
+> performance as more organizations tie incentive compensation metrics to ESG goals.
+> […]
+
+### Q39 · #4001875374 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão Governamental (Pref Niterói/RJ) 2024 · sem resposta
+
+*Prefeitura de Niterói (RJ)* · p. 111
+
+Text I
+Embarking on the ESG journey
+Efforts to mitigate the accelerating effects of climate change and address perceived historical social inequities are two
+powerful issues driving change globally. These movements have enhanced awareness of how all organizations impact,
+influence, and interact with society and the environment.
+They also have spurred organizations to better recognize and manage ESG risks (i.e., risks associated with how organizations
+operate in respect to their impact on the world around them). This broad risk category includes areas that are dynamic and
+often driven by factors that can be difficult to measure objectively, such as inclusion, ethical behavior, corporate culture, and
+embracing sustainability across the organization.
+Still, there is growing urgency for organizations to understand and manage ESG risks, particularly as investors and regulators
+focus on organizations producing high-quality reporting on sustainability efforts. What’s more, that pressure is being
+reflected increasingly in executive performance as more organizations tie incentive compensation metrics to ESG goals.
+Additional risk areas associated with ESG are varied and can include reliance on third-party data, potential reputational
+damage from faulty reporting, and the real possibility that an organization’s explicit commitments to meet specific
+sustainability goals could grow into a material weakness.
+As ESG reporting becomes increasingly common, it should be treated with the same care as financial reporting. Organizations
+need to recognize that ESG reporting must be built on a strategically crafted system of internal controls and accurately reflect
+
+how an organization’s ESG efforts relate to each other, the organization’s finances, and value creation. […] Seeking out
+objective assurance on all ESG-related risk management processes from a qualified, independent, and properly resourced
+internal audit function should be part of any ESG strategy.
+Adapted from: https://www.theiia.org/globalassets/documents/ communications/2021/june/white-paper-internal-audits-role-
+in-esg-reporting.pdf
+When the text informs that the efforts have “spurred organizations” (2ⁿᵈ paragraph), this means that the organizations have
+been
+
+- **A)** threatened.
+- **B)** prompted. ✅
+- **C)** hindered.
+- **D)** thwarted.
+- **E)** curbed.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vamos à avaliação da solução em cada alternativa
+> A letra A está incorreta.
+> Errada. Um sinônimo de “threatened” é “intimidated” (intimidaram). Ex: The new management policies threatened the
+> workers. (As novas políticas de gestão ameaçaram os trabalhadores.)
+> A letra B está correta.
+> Certa. "Spurred" significa “incentivar ou estimular”, o que é sinônimo de "prompted".
+> A letra C está incorreta.
+> Errada. Um sinônimo de “hindered” é “obstructed” (obstruídas). Ex: The heavy traffic hindered our timely arrival at the
+> meeting. (O trânsito intenso dificultou nossa chegada à reunião no horário previsto.)
+> A letra D está incorreta.
+> Errada. Um sinônimo de “thwarted” é “foiled” (frustradas). Ex: Unforeseen circumstances thwarted their plans.
+> (Circunstâncias imprevistas frustraram seus planos.)
+> A letra E está incorreta.
+> Errada. Um sinônimo de “curbed” é “restrained” (restritas). Ex: The new regulations curbed the company's ability to
+> expand. (As novas regulamentações contiveram a capacidade da empresa de expandir.)
+
+### Q40 · #4001875380 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão Governamental (Pref Niterói/RJ) 2024 · sem resposta
+
+*Prefeitura de Niterói (RJ)* · p. 112
+
+Text I
+
+Embarking on the ESG journey
+
+Efforts to mitigate the accelerating effects of climate change and address perceived historical social inequities are two
+powerful issues driving change globally. These movements have enhanced awareness of how all organizations impact,
+influence, and interact with society and the environment.
+
+They also have spurred organizations to better recognize and manage ESG risks (i.e., risks associated with how organizations
+operate in respect to their impact on the world around them). This broad risk category includes areas that are dynamic and
+often driven by factors that can be difficult to measure objectively, such as inclusion, ethical behavior, corporate culture, and
+embracing sustainability across the organization.
+
+Still, there is growing urgency for organizations to understand and manage ESG risks, particularly as investors and regulators
+focus on organizations producing high-quality reporting on sustainability efforts. What’s more, that pressure is being
+reflected increasingly in executive performance as more organizations tie incentive compensation metrics to ESG goals.
+
+Additional risk areas associated with ESG are varied and can include reliance on third-party data, potential reputational
+damage from faulty reporting, and the real possibility that an organization’s explicit commitments to meet specific
+sustainability goals could grow into a material weakness.
+
+As ESG reporting becomes increasingly common, it should be treated with the same care as financial reporting. Organizations
+need to recognize that ESG reporting must be built on a strategically crafted system of internal controls and accurately reflect
+how an organization’s ESG efforts relate to each other, the organization’s finances, and value creation. […] Seeking out
+objective assurance on all ESG-related risk management processes from a qualified, independent, and properly resourced
+internal audit function should be part of any ESG strategy.
+
+Adapted from: https://www.theiia.org/globalassets/documents/ communications/2021/june/white-paper-internal-audits-role-
+in-esg-reporting.pdf
+
+The opposite of the adjective in “faulty reporting” (4ᵗʰ paragraph) is
+
+- **A)** frail.
+- **B)** fickle.
+- **C)** flimsy.
+- **D)** fallible.
+- **E)** flawless. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Erradas. Todas as opções acima são sinônimas entre si, assim como são sinônimas de “faulty”. A questão pede
+> que você escolha a opção que tem um significado oposto.
+>
+> (E) flawless. - impecável.
+> Certa. A palavra “flawless” (impecável) significa “sem falhas ou perfeito”, o que é o oposto direto de “faulty”
+> (falho).
+>
+> GABARITO: E
+
+## Advérbios: funções, tipos, inversão negativa, adjunct/disjunct/conjunct e pegadinhas FGV (pretty, yet, hard × hardly, every day × everyday) (2)
 
 ### Q2 · #4001379307 · FGV Analista - Perfil Tecnológico (BB) 2023 · sem resposta
 
@@ -156,7 +650,7 @@ Adapted from: https://www.cnet.com/tech/computing/why-were-all-obsessedwith-the-
 The word pretty in The tool seems pretty knowledgeable indicates
 
 - **A)** place.
-- **B)** manner. 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
+- **B)** manner.
 - **C)** intensity. ✅
 - **D)** frequency.
 - **E)** appearance.
@@ -187,7 +681,6 @@ Text
 Why We're Obsessed With the Mind-Blowing ChatGPT AI Chatbot
 Stephen Shankland
 Feb. 19, 2023 5:00 a.m. PT
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 This artificial intelligence bot can answer questions, write essays, summarize documents and write software. But deep down,
 it doesn't know what's true.
@@ -224,7 +717,6 @@ Gabarito: **A**
 > [!quote]- Comentário do professor (Estratégia)
 > Vamos a solução nas alternativas
 > A letra A está correta.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > So far = até agora = yet (advérbio) = ainda
 > Yet (conjunção) = mas, porém, contudo
@@ -245,6 +737,96 @@ Gabarito: **A**
 > A letra E está incorreta.
 > Essa opção não é similar em significado a yet, pois tem outro sentido temporal ou contrastivo. Errada.
 
+## Conjunções, adjetivos, advérbios e afixos: mapa de cobrança (45 questões do PDF 3 — 43 FGV) (1)
+
+### Q4 · #4001800404 · FGV Professor de Educação Básica - Professor Regente - Letras - Inglês (SEDUC TO) 2023 · sem resposta
+
+*Secretaria da Administração do Estado do Tocantins* · p. 30
+
+Read Text VI and answer question.
+Text VI
+
+https://www.glasbergen.com/image-search/cartoons/search/ALPHABET%20SOUP/page/2
+The adverb “really” in the first sentence indicates
+
+- **A)** time.
+- **B)** place.
+- **C)** intensity. ✅
+- **D)** negation.
+- **E)** frequency.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vamos à solução por alternativas.
+> A letra A está incorreta.
+> Errada. Um advérbio de tempo é uma palavra que indica quando, por quanto tempo ou com que frequência algo
+> acontece. Exemplos: agora (now), ontem (yesterday).
+> A letra B está incorreta.
+> Errada. Um advérbio de lugar é uma palavra que indica onde algo acontece. Exemplos: aqui (here), lá (there).
+> A letra C está correta.
+>
+> Certa. Um advérbio de intensidade é uma palavra que modifica um adjetivo, um verbo ou outro advérbio, expressando
+> o grau ou a quantidade de algo. Neste caso, o advérbio "muita" modifica o adjetivo "fome", indicando que o menino
+> tem um alto nível de fome.
+> A letra D está incorreta.
+> Errada. Um advérbio de negação é uma palavra que nega ou contradiz algo. Exemplos: não (no), jamais (never).
+> A letra E está incorreta.
+> Errada. Um advérbio de frequência é uma palavra que indica com que frequência algo acontece. Exemplos: sempre
+> (always), às vezes (sometimes).
+> 3.4 Prefixos - Teoria
+> Os Prefixos (Prefixes) são letras extras que são adicionadas no início das palavras e quando isto
+> acontece, mudam o significado delas. Observe alguns exemplos dos prefixos mais usados na
+> Língua Inglesa:
+> The unhappy and impolite child returns from the preschool with his shoes untied.
+> A criança infeliz e mal-educada volta da pré-escola com seus sapatos desamarrados.
+> The dishonest scuba diver misbehaved underwater.
+> O mergulhador desonesto se comportou mal embaixo d’água.
+> The employee was unable to unlock the door and redo the job.
+> 
+> Para assistir ao vídeo correspondente, acesse o LDI.
+> Prefixos
+> Prefixo
+> Significado
+> DIS
+> negação, reverter ação
+> MIS
+>   erradamente
+> PRE
+>   antes
+> RE
+> novamente
+> UN
+> negação, oposição
+> UNDER
+> abaixo
+>
+> O funcionário foi incapaz de destrancar a porta e refazer o trabalho.
+> His decision was unfair and unacceptable.
+> A decisão dele foi injusta e inaceitável.
+> The unwanted approval of men is exhausting to deal with. (The Guardian)
+> A aprovação indesejada de homens é algo cansativo de se lidar.
+> Outros prefixos e seus exemplos:
+> 3.5 Sufixos - Teoria
+> Os sufixos (suffixes) na Língua Inglesa têm a função similar que os sufixos na Língua
+> Portuguesa. São o oposto dos prefixos. Eles são adicionados ao final das palavras e modificam os
+> seus significados. Mas, por que aprender sobre os sufixos? Pois eles são de grande importância,
+> A (falta de)
+> amoral (falta de moral), atheist (ateu)
+> COUNTER (em oposição a)
+> counteract
+> (neutralizar),
+> countersink
+> (escareador)
+> FORE (a parte da frente de)
+> forename
+> (primeiro
+> nome),
+> forehead
+> […]
+
+## (sem heading) (1)
+
 ### Q5 · #4000654026 · FGV Analista Legislativo - Área Comunicação Social, Eventos e Contatos - Especialidade Analista de Produção 2008 · sem resposta
 
 *Senado Federal* · p. 42
@@ -263,7 +845,6 @@ Gabarito: **C**
 > A letra A está incorreta.
 > despótico.
 > wanton = despótico, arbitrário, tirânico, desenfreado, maldoso, devasso; que age de forma perversa
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > Observe algumas das perguntas que são feitas:
 > What are your objectives?
@@ -296,13 +877,16 @@ Gabarito: **C**
 > cansado.
 > weary = cansado, esgotado, exaustivo, fatigado, enfadonho, maçante, penoso
 > Muito pelo contrário, na opinião do autor, o usuário do You-Tube como ferramenta de comunicação, não deve ser
+> exaustivo ou extenuante, mas cauteloso e ponderado. Opção incorreta.
+> A letra E está incorreta.
+> preocupado.
 > […]
+
+## Expressões idiomáticas (idioms): conceito e quadro de 53 expressões de prova (bite the dust, across the board, off the hook) (1)
 
 ### Q6 · #4000654027 · FGV Analista Legislativo - Área Comunicação Social, Eventos e Contatos - Especialidade Analista de Produção 2008 · sem resposta
 
 *Senado Federal* · p. 43
-
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 When tools are viewed as “a silver bullet” (lines 4 and 5) this means they are as seen as being able to
 
@@ -323,12 +907,13 @@ Gabarito: **C**
 > mudar táticas
 > A letra C está correta.
 > oferecer soluções
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > A letra D está incorreta.
 > induzir erros
 > A letra E está incorreta.
 > gerar fundos
+
+## Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of (1)
 
 ### Q7 · #4000654033 · FGV Analista Legislativo - Área Comunicação Social, Eventos e Contatos - Especialidade Analista de Produção 2008 · sem resposta
 
@@ -377,11 +962,13 @@ Gabarito: **A**
 > similar ao uso do like na  frase citada no enunciado e por isto é incorreta.
 > Segue abaixo um quadro com outras expressões idiomáticas com a palavra silver e
 > verbos frasais com a palavra rush. Ambas as palavras foram estudadas nesse texto.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > Translation
 > Questions To Ask Before Using YouTube As A Communications Tool
+> Indagações A Fazer Antes de Usar o YouTube Como Ferramenta de Comunicação
 > […]
+
+## Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023) (19)
 
 ### Q8 · #411373214 · FGV Analista de Desenvolvimento Econômico - Analista de Projetos de Investimentos (CODEMIG MG) 2015 · sem resposta
 
@@ -390,7 +977,6 @@ Gabarito: **A**
 Sustainable mining – oxymoron or a way of the future?
 Mining is an activity that has persisted since the start of humans using tools. However, one might argue that digging a big
 hole in the ground and selling the finite resources that come out of that hole is not sustainable, especially when the digging
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 involves the use of other finite resources (i.e. fuels) and produces a lot of greenhouse gases.
 The counter argument could go along the lines that minerals are not being lost or destroyed through mining and mineral
@@ -439,7 +1025,6 @@ Gabarito: **C**
 > a lot of greenhouse gases.
 > No entanto, pode-se argumentar que cavar um grande buraco no chão e vender os recursos finitos que saem daquele
 > buraco não é sustentável, especialmente quando a escavação envolve o uso de outros recursos finitos (ou seja,
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > combustíveis) e produz uma grande quantidade de gases de efeito estufa.
 > Finite – finito, que tem um fim
@@ -496,7 +1081,7 @@ manner.
 future. Retrieved on August 10, 2015)
 The title suggests that the expression “sustainable mining” may:
 
-- **A)** imply anger; 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
+- **A)** imply anger;
 - **B)** be contradictory; ✅
 - **C)** sound repetitive;
 - **D)** reveal impatience;
@@ -521,163 +1106,6 @@ Gabarito: **B**
 > Oxymoron = paradoxo, figura de linguagem que combina termos contraditórios.
 > Ao falar em paradoxo, o texto sugere que a expressão “mineração sustentável” pode ser contraditória, uma vez que o
 > paradoxo expressa contradição. Não se trata nem de ira, nem repetição, nem impaciência e nem tampouco monotonia.
-
-### Q10 · #411386407 · FGV Analista de Desenvolvimento Econômico - Analista de Projetos de Investimentos (CODEMIG MG) 2015 · sem resposta
-
-*Companhia de Desenvolvimento Econômico de Minas Gerais* · p. 53
-
-Sustainable mining – oxymoron or a way of the future?
-Mining is an activity that has persisted since the start of humans using tools. However, one might argue that digging a big
-hole in the ground and selling the finite resources that come out of that hole is not sustainable, especially when the digging
-involves the use of other finite resources (i.e. fuels) and produces a lot of greenhouse gases.
-The counter argument could go along the lines that minerals are not being lost or destroyed through mining and mineral
-processing – the elements are being shifted around, and converted into new forms. Metals can even be extracted from
-waste, seawater or even sewage, and recycled. But a more simple argument is possible: a mine can be sustainable if it is
-economically, socially and environmentally beneficial in the short and long term. To be sustainable, the positive benefits of
-mining should outweigh any negative impacts. […]
-Social positives are often associated with mines in regional areas, such as providing better amenities in a nearby town, or
-providing employment (an economic and social positive). Social negatives can also occur, such as dust, noise, traffic and
-visual amenity. These are commonly debated and, whilst sometimes controversial, can be managed with sufficient corporate
-commitment, stakeholder engagement, and enough time to work through the issues. Time is the key parameter - it may take
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-several years for a respectful process of community input, but as long as it is possible for social negatives to be outweighed
-by social positives, then the project will be socially sustainable.
-It is most likely that a mine development will have some environmental negatives, such as direct impacts on flora and fauna
-through clearing of vegetation and habitat within the mine footprint. Some mines will have impacts which extend beyond
-the mine site, such as disruption to groundwater, production of silt and disposal of waste. Certainly these impacts will need
-to be managed throughout the mine life, along with robust rehabilitation and closure planning. […]
-The real turning point will come when mining companies go beyond environmental compliance to create ‘heritage projects’
-that can enhance the environmental or social benefits in a substantial way – by more than the environmental offsets needed
-just to make up for the negatives created by the mine. In order to foster these innovative mining heritage projects we need to
-promote ‘sustainability assessments’ - not just ‘environmental assessments’. This will lead to a more mature appreciation of
-the whole system whereby the economic and social factors, as well as environmental factors, are considered in a holistic
-manner.
-(adapted from https://www.engineersaustralia.org.au/western- australia-division/sustainable-mining-oxymoron-or-way-
-future. Retrieved on August 10, 2015)
-When Text 3 informs that elements can be “shifted around”, it means they can be:
-
-- **A)** discarded from the mining pit;
-- **B)** maintained in the same setting;
-- **C)** unearthed from the digging site;
-- **D)** stabilized into different elements;
-- **E)** moved from one place to another. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Quando o texto informa que os elementos podem ser “mudados de lugar” (l.9), isto significa que eles podem ser:
-> A letra A está incorreta.
-> descartados do poço de mineração
-> A assertiva expressa um significado incoerente com o texto. Errada.
-> A letra B está incorreta.
-> mantidos na mesma posição
-> A assertiva expressa o oposto do que diz a frase do texto. Errada.
-> A letra C está incorreta.
-> desenterrados do sítio de escavação
-> Veja que a palavra unearthed tem prefixo e sufixo. Tirando fica earth = terra, é uma palavra conhecida. Agora já fica
-> mais fácil você deduzir que a palavra significa desterrar. Mas não reflete o significado do texto. Errada.
-> A letra D está incorreta.
-> estabilizados em elementos diferentes
-> A assertiva expressa um significado incoerente com o texto. Errada.
-> A letra E está correta.
-> deslocados de um lugar para outro
-> The counter argument could go along the lines that minerals are not being lost or destroyed through mining and
-> mineral processing – the elements are being shifted / moved around, and converted into new forms.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> O contra-argumento iria de acordo com o fato de que os minerais não estão sendo perdidos ou destruídos pela
-> mineração e processamento mineral - os elementos estão sendo mudados / trocados de lugar, e convertidos em novas
-> formas.
-> Shift = trocar, mover, mudar de posição, reposicionar, relocar, alterar = move = mudar, deslocar, mover, movimentar,
-> levar
-> A assertiva expressa a mesma informação textual usando um sinônimo de palavra. Essa é a opção correta.
-
-### Q11 · #411390010 · FGV Analista de Desenvolvimento Econômico - Analista de Projetos de Investimentos (CODEMIG MG) 2015 · sem resposta
-
-*Companhia de Desenvolvimento Econômico de Minas Gerais* · p. 55
-
-Sustainable mining – oxymoron or a way of the future?
-Mining is an activity that has persisted since the start of humans using tools. However, one might argue that digging a big
-hole in the ground and selling the finite resources that come out of that hole is not sustainable, especially when the digging
-involves the use of other finite resources (i.e. fuels) and produces a lot of greenhouse gases.
-The counter argument could go along the lines that minerals are not being lost or destroyed through mining and mineral
-processing – the elements are being shifted around, and converted into new forms. Metals can even be extracted from waste,
-seawater or even sewage, and recycled. But a more simple argument is possible: a mine can be sustainable if it is
-economically, socially and environmentally beneficial in the short and long term. To be sustainable, the positive benefits of
-mining should outweigh any negative impacts. […]
-Social positives are often associated with mines in regional areas, such as providing better amenities in a nearby town, or
-providing employment (an economic and social positive). Social negatives can also occur, such as dust, noise, traffic and
-visual amenity. These are commonly debated and, whilst sometimes controversial, can be managed with sufficient corporate
-commitment, stakeholder engagement, and enough time to work through the issues. Time is the key parameter - it may take
-several years for a respectful process of community input, but as long as it is possible for social negatives to be outweighed
-by social positives, then the project will be socially sustainable.
-It is most likely that a mine development will have some environmental negatives, such as direct impacts on flora and fauna
-through clearing of vegetation and habitat within the mine footprint. Some mines will have impacts which extend beyond
-the mine site, such as disruption to groundwater, production of silt and disposal of waste. Certainly these impacts will need
-to be managed throughout the mine life, along with robust rehabilitation and closure planning. […]
-The real turning point will come when mining companies go beyond environmental compliance to create ‘heritage projects’
-that can enhance the environmental or social benefits in a substantial way – by more than the environmental offsets  needed
-just to make up for the negatives created by the mine. In order to foster these innovative mining heritage projects we need to
-promote ‘sustainability assessments’ - not just ‘environmental assessments’. This will lead to a more mature appreciation of
-the whole system whereby the economic and social factors, as well as environmental factors, are considered in a holistic
-manner.
-(adapted from https://www.engineersaustralia.org.au/western- australia-division/sustainable-mining-oxymoron-or-way-
-future. Retrieved on August 10, 2015)
-The excerpt “one might argue” (l. 2) expresses:
-
-- **A)** denial;
-- **B)** advice;
-- **C)** ability;
-- **D)** possibility; ✅
-- **E)** improbability.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> A expressão “pode-se argumentar” (l.2) expressa:
-> A letra A está incorreta.
-> negação
-> Para indicar negação a frase deve ter uma palavra negativa ou está na negativa. Opção errada.
-> A letra B está incorreta.
-> conselho
-> Para se dar um conselho ou advertência se usa o verbo modal Should (deveria) ou seu sinônimo Ought to. Opção
-> errada.
-> A letra C está incorreta.
->  habilidade
-> Para se expressar habilidade se usa o verbo modal Can (pode). Opção errada.
-> A letra D está correta.
-> possibilidade
-> However, one might argue that digging a big hole in the ground and selling the finite resources that come out of that
-> hole is not sustainable, especially when the digging involves the use of other finite resources (i.e. fuels) and produces
-> a lot of greenhouse gases.
-> No entanto, pode-se argumentar que cavar um grande buraco no chão e vender os recursos finitos que saem daquele
-> buraco não é sustentável, especialmente quando a escavação envolve o uso de outros recursos finitos (ou seja,
-> combustíveis) e produz uma grande quantidade de gases de efeito estufa.
-> might = poderia;
-> O uso do verbo modal might + verbo é para expressar uma possibilidade de algo no Presente ou no Futuro. Quando
-> fazemos uma suposição sobre a situação no Presente, ou quando não estamos certos se algo vai acontecer no Futuro.
-> O texto apresenta a possibilidade de alguém argumentar algo, por isso foi usado o might. Essa é a opção correta.
-> A letra E está incorreta.
-> improbabilidade
-> A opção expressa exatamente o oposto do uso do might no texto. Errada.
-> Dica da Ena: Aprenda o uso desses verbos modais, pois eles caem aos montes em
-> concursos de todas as bancas.
-> Translation
-> Sustainable mining – oxymoron or a way of the future?
-> Mineração sustentável - paradoxo ou um caminho para o futuro?
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> Mining is an activity that has persisted since the start of humans using tools. However, one
-> might argue that digging a big hole in the ground and selling the finite resources that come out
-> of that hole is not sustainable, especially when the digging involves the use of other finite
-> resources (i.e. fuels) and produces a lot of greenhouse gases.
-> A mineração é uma atividade que tem persistido desde que os seres humanos começaram a
-> usar ferramentas. No entanto, pode-se argumentar que cavar um grande buraco no chão e
-> vender os recursos finitos que saem daquele buraco não é sustentável, especialmente quando a
-> […]
 
 ### Q12 · #4001391746 · FGV Advogado (CODESP SP) 2010 · sem resposta
 
@@ -712,8 +1140,6 @@ From lines 1 to 6 we infer that towing ships is a business which
 Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
 > Opção B: is easily set up = é facilmente estabelecido e C: is easily closed down = é facilmente encerrado e Opção D:
 > takes little effort to establish = necessita de pouco esforço para ser estabelecido
 > Towing ships is a dynastic business, hard to establish and harder still to give up.
@@ -759,7 +1185,6 @@ negotiated
 much cargo space 30 as eleven thousand trucks. It means that fewer but more powerful tugs are required to tow the same
 amount of cargo, and shipping schedules have accelerated dramatically. Tugs that could once afford to 35 lie at port for a
 week or two now have turn-arounds of less than twenty-four hours. It is a new era for tugboats!
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 (From THE NEW YORKER, April 19, 2010)
 According to lines 1 to 6, all the following issues are likely to be inherent in the tugboating business, EXCEPT
@@ -802,7 +1227,6 @@ and disinheritances.
   The early tugs were expensive to staff and almost comically difficult to steer. A twelve-hundred-horsepower boat might
 burn twenty 10 tons of coal in a day and require ten men to shovel it. Every time the tug needed to reverse direction, the
 engine had to be stopped and re-started, by which point the boat might well have run aground.
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
          Modern tugs are very different beasts. They can have ten thousand horsepower and carry a hundred thousand gallons
 of fuel. Their propulsion systems have evolved from coal to diesel, from paddle wheel to propeller. Now they may go five
@@ -847,7 +1271,6 @@ Gabarito: **B**
 > A twelve-hundred-horsepower boat might burn twenty tons of coal in a day and require ten men to shovel it.
 > Um barco de mil duzentos e vinte cavalos de potência pode queimar toneladas de carvão em um dia e necessita de
 > dez homens para abastecê-lo.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > O motor não era alimentado mecanicamente, mas precisava-se de dez homens para alimentá-lo com carvão. Errada.
 > Opção E: Tugs ran the risk of drifting when reversing = rebocadores corriam o risco de ficar à deriva quando em
@@ -893,7 +1316,6 @@ Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
 > A letra A está incorreta.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > used up little fuel = usavam pouco combustível
 > A twelve-hundred-horsepower boat might burn twenty tons of coal in a day and require ten men to shovel it.
@@ -938,7 +1360,6 @@ negotiated
 25 under bridges, between breakwaters, and into a crowded port - the tug captain assumes control.
          The shipping industry has gone on a construction spree lately, building ships more than a thousand feet long with as
 much cargo space 30 as eleven thousand trucks. It means that fewer but more powerful tugs are required to tow the same
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 amount of cargo, and shipping schedules have accelerated dramatically. Tugs that could once afford to 35 lie at port for a
 week or two now have turn-arounds of less than twenty-four hours. It is a new era for tugboats!
@@ -974,131 +1395,6 @@ Gabarito: **B**
 > A letra D está incorreta.
 > A letra E está incorreta.
 
-### Q17 · #4001391766 · FGV Advogado (CODESP SP) 2010 · sem resposta
-
-*Companhia Docas do Estado de São Paulo* · p. 65
-
-Cargos Diversos de Nível Superior – CODESP-SP  - FGV
-            Towing ships is a dynastic business, hard to establish and harder still to give up. It's built on deep allegiance and
-cutthroat margins, and its 5 inner workings are full of intrigue and  successionary  drama: fistfights, lawsuits, power struggles,
-and disinheritances.
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-  The early tugs were expensive to staff and almost comically difficult to steer. A twelve-hundred-horsepower boat might
-burn twenty 10 tons of coal in a day and require ten men to shovel it. Every time the tug needed to reverse direction, the
-engine had to be stopped and re-started, by which point the boat might well have run aground.
-         Modern tugs are very different beasts. They can have ten thousand horsepower and carry a hundred thousand gallons
-of fuel. Their propulsion systems have evolved from coal to diesel, from paddle wheel to propeller. Now they may go five
-thousand miles without changing course. Then, when things finally get interesting - when land heaves into view and
-headlands rise, when currents intersect and wind barrel down from surrounding slopes, when  a  narrow  channel  must  be
-negotiated
-25 under bridges, between breakwaters, and into a crowded port - the tug captain assumes control.
-         The shipping industry has gone on a construction spree lately, building ships more than a thousand feet long with as
-much cargo space 30 as eleven thousand trucks. It means that fewer but more powerful tugs are required to tow the same
-amount of cargo, and shipping schedules have accelerated dramatically. Tugs that could once afford to 35 lie at port for a
-week or two now have turn-arounds of less than twenty-four hours. It is a new era for tugboats!
-(From THE NEW YORKER, April 19, 2010)
-In the passage intersect (lines 22) means
-
-- **A)** overlap
-- **B)** diverge
-- **C)** run parallel to one another
-- **D)** cross each other ✅
-- **E)** flow slowly
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A letra A está incorreta.
-> overlap = sobrepor
-> O verbo citado na opção não expressa o significado de intersect no contexto citado. Errada.
-> A letra B está incorreta.
-> O vocábulo tem significado oposto à palavra do enunciado. Errada.
-> A letra C está incorreta.
-> Este não é o significado correto da palavra destacada. Errada.
-> A letra D está correta.
-> intersect = cortar, cruzar, encontrar-se em um ponto = cross each other = entrecruzam uma a outra
-> A opção traz o significado correto da palavra do enunciado em seu contexto. Tanto faz usar uma como outra, que não
-> vai alterar a compreensão textual. Esta é a opção correta.
-> A letra E está incorreta.
-> Um sinônimo da palavra seria circulate. Errada.
-
-### Q18 · #4001391773 · FGV Advogado (CODESP SP) 2010 · sem resposta
-
-*Companhia Docas do Estado de São Paulo* · p. 66
-
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-Cargos Diversos de Nível Superior – CODESP-SP  - FGV
-            Towing ships is a dynastic business, hard to establish and harder still to give up. It's built on deep allegiance and
-cutthroat margins, and its 5 inner workings are full of intrigue and  successionary  drama: fistfights, lawsuits, power struggles,
-and disinheritances.
-  The early tugs were expensive to staff and almost comically difficult to steer. A twelve-hundred-horsepower boat might
-burn twenty 10 tons of coal in a day and require ten men to shovel it. Every time the tug needed to reverse direction, the
-engine had to be stopped and re-started, by which point the boat might well have run aground.
-         Modern tugs are very different beasts. They can have ten thousand horsepower and carry a hundred thousand gallons
-of fuel. Their propulsion systems have evolved from coal to diesel, from paddle wheel to propeller. Now they may go five
-thousand miles without changing course. Then, when things finally get interesting - when land heaves into view and
-headlands rise, when currents intersect and wind barrel down from surrounding slopes, when  a  narrow  channel  must  be
-negotiated
-25 under bridges, between breakwaters, and into a crowded port - the tug captain assumes control.
-         The shipping industry has gone on a construction spree lately, building ships more than a thousand feet long with as
-much cargo space 30 as eleven thousand trucks. It means that fewer but more powerful tugs are required to tow the same
-amount of cargo, and shipping schedules have accelerated dramatically. Tugs that could once afford to 35 lie at port for a
-week or two now have turn-arounds of less than twenty-four hours. It is a new era for tugboats!
-(From THE NEW YORKER, April 19, 2010)
-In the passage, breakwaters (line 25) means
-
-- **A)** walls built to keep back water from a reservoir
-- **B)** structures built out into sea to shelter part of harbor ✅
-- **C)** floodgates used to let water in or out
-- **D)** motor-boats able to skim very fast over the surface of water
-- **E)** dredging machines used for bringing up mud
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A letra A está incorreta.
-> A palavra do enunciado não tem o significado descrito na opção. Não se trata de reter a água de um reservatório.
-> Errada.
-> A letra B está correta.
-> Breakwater = quebra-mar; uma barreira que quebra a força das ondas, como antes de um porto.
-> A opção traz corretamente o significado da palavra em destaque. Correta.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> Fonte: http://www.surfriderpbc.org/campaigns_breakwaters.html
-> A letra C está incorreta.
-> O significado expresso na opção é errôneo. As águas são deixadas apenas fora da estrutura. Errada.
-> A letra D está incorreta.
-> Opção D: motor-boats able to skim very fast over the surface of water = lanchas capazes de deslizar muito rápido
-> sobre a superfície da água e Opção E: dredging machines used for bringing up mud = máquinas de dragagem
-> utilizadas para trazer lama
-> A palavra em destaque não significa nem lancha nem máquina. Erradas.
-> A letra E está incorreta.
-> Opção D: motor-boats able to skim very fast over the surface of water = lanchas capazes de deslizar muito rápido
-> sobre a superfície da água e Opção E: dredging machines used for bringing up mud = máquinas de dragagem
-> utilizadas para trazer lama
-> A palavra em destaque não significa nem lancha nem máquina. Erradas.
-> Translation
-> Towing ships is a dynastic business, hard to establish and harder still to give up. It's built
-> on deep allegiance and cutthroat margins, and its inner workings are full of intrigue and
-> successionary  drama: fistfights, lawsuits, power struggles, and disinheritances.
-> Rebocar navios é um negócio dinástico, difícil de estabelecer e mais difícil ainda para
-> desistir. Ele é construído em profunda fidelidade e margens acirradas, e seu
-> funcionamento interno está cheio de intrigas e dramas sucessivos: brigas, processos,
-> lutas de poder e exclusões de heranças.
-> The early tugs were expensive to staff and almost comically difficult to steer. A twelve-
-> hundred-horsepower boat might burn twenty tons of coal in a day and require ten men
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> to shovel it.
-> Os rebocadores antigos eram caros para a equipe de pessoal e quase comicamente
-> difícil de conduzir. Um barco de mil duzentos e vinte cavalos de potência pode queimar
-> toneladas de carvão em um dia e necessita de dez homens para abastecê-lo.
-> Every time the tug needed to reverse direction, the engine had to be stopped and
-> restarted, by which point the boat might well have run aground.
-> […]
-
 ### Q19 · #1159117435 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
 
 *Controladoria-Geral do Estado do Maranhão* · p. 70
@@ -1108,7 +1404,6 @@ Technology: A Blessing or a Curse During the Audit?
 The pace of technology change continues to move at what seems to be nearly the speed of light and shows no real signs of
 slowing down. What is considered a new technology today is old technology tomorrow. In contrast to the speed of change
 Texto  4
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 in technology, consider the speed of change in the audit world. Unfortunately, audit processes and approaches have not
 changed in what seems to be light years.
@@ -1154,7 +1449,6 @@ Gabarito: **A**
 *Controladoria-Geral do Estado do Maranhão* · p. 71
 
 Text 1
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 Technology: A Blessing or a Curse During the Audit?
 The pace of technology change continues to move at what seems to be nearly the speed of light and shows no real signs of
@@ -1201,7 +1495,6 @@ Gabarito: **E**
 
 Text 1
 Technology: A Blessing or a Curse During the Audit?
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 The pace of technology change continues to move at what seems to be nearly the speed of light and shows no real signs of
 slowing down. What is considered a new technology today is old technology tomorrow. In contrast to the speed of change
@@ -1245,7 +1538,6 @@ Gabarito: **B**
 > aplicada a uma operação eficiente irá ampliar a eficiência. A segunda é que a automação aplicada a uma operação
 > ineficiente, vai engrandecer a ineficiência. "
 > Efficient = eficiente, sistemático, metódico, bem organizado = consciously = consciensiosamente, com cuidado
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > Numa questão como essa, nem precisa você ir ao texto. Observe que todas as outras opções, com exceção da B
 > refletem algo negativo e elas são sinônimos entre si, só por isso já não podem ser corretas.
@@ -1265,6 +1557,7 @@ Gabarito: **B**
 > Many firms jumped on the technology bandwagon over the past several years but frequently
 > question their return on investment through enhanced efficiency and improved audit
 > effectiveness. Bill Gates is quoted as stating, “The first rule of any technology used in a business
+> is that automation applied to an efficient operation will magnify the efficiency. The second is
 > […]
 
 ### Q22 · #1159351684 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
@@ -1295,8 +1588,6 @@ The title of Text 2 implies that government auditors may:
 Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
 > O título do Texto 2 implica que os auditores governamentais podem:
 > A letra A está incorreta.
 >  trabalhar em tarefas muito fáceis
@@ -1339,7 +1630,6 @@ government's inner workings. Put simply, auditors are key to ensuring the public
 and not abused.
 (from http://www.resolvergrc.com/blog/ the-challenges-facing-government-auditors/)
 Read the statements below and mark them as true (T) or false (F):
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 (  ) Government auditors work less than other auditors.
 (  ) The work of government auditors is more demanding.
@@ -1376,129 +1666,6 @@ Gabarito: **A**
 > As declarações são, respectivamente:
 > (A) E-C-E
 
-### Q24 · #1159503085 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
-
-*Controladoria-Geral do Estado do Maranhão* · p. 78
-
-Text 2
-The Challenges Facing Government Auditors
-Friday, 26 July, 2013 14:57
-Written by Joe Crampton
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-When it comes to the pressure of successfully identifying, anticipating and dealing with risks, few auditors shoulder as much
-burden as those who work with the government. As the Institute of Internal Auditors' Richard Chambers wrote in his recent
-blog, these professionals deal with career-threatening political risks on a daily basis that many private sector auditors could
-never comprehend.
-Internal auditors play a pivotal role in the relationship between the government and citizens. It's up to auditors to set the
-appropriate controls to manage federal programs and also to provide insight into the effectiveness and the soundness of the
-government's inner workings. Put simply, auditors are key to ensuring the public's trust in their government is well-founded
-and not abused.
-(from http://www.resolvergrc.com/blog/ the-challenges-facing-government-auditors/)
-When the author qualifies the role of auditors as “pivotal”, he means it is:
-
-- **A)** peripheral.
-- **B)** dangerous.
-- **C)** traditional.
-- **D)** modern.
-- **E)** central. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Quando o autor qualifical o papel dos auditores como “essencial”, ele quer dizer que é
-> A letra A está incorreta.
->  periférico, que não é central
-> A opção expressa o oposto do que significa a palavra pivotal. Errada.
-> A letra B está incorreta.
-> perigoso
-> As palavras acima tem significados que não são sinônimos da palavra do enunciado. Opções errada.
-> A letra C está incorreta.
->  tradicional
-> As palavras acima tem significados que não são sinônimos da palavra do enunciado. Opções errada.
-> A letra D está incorreta.
-> moderno
-> As palavras acima tem significados que não são sinônimos da palavra do enunciado. Opções errada.
-> A letra E está correta.
-> central
-> Central = central = pivotal = essencial, central, crucial;
-> Se trocarmos uma palavra pela outra, o texto não será alterado na sua compreensão, pois elas tem o mesmo
-> significado. Esta é a opção correta.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-### Q25 · #1159585287 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
-
-*Controladoria-Geral do Estado do Maranhão* · p. 80
-
-Text 2
-The Challenges Facing Government Auditors
-Friday, 26 July, 2013 14:57
-Written by Joe Crampton
-When it comes to the pressure of successfully identifying, anticipating and dealing with risks, few auditors shoulder as much
-burden as those who work with the government. As the Institute of Internal Auditors' Richard Chambers wrote in his recent
-blog, these professionals deal with career-threatening political risks on a daily basis that many private sector auditors could
-never comprehend.
-Internal auditors play a pivotal role in the relationship between the government and citizens. It's up to auditors to set the
-appropriate controls to manage federal programs and also to provide insight into the effectiveness and the soundness of the
-government's inner workings. Put simply, auditors are key to ensuring the public's trust in their government is well-founded
-and not abused.
-(from http://www.resolvergrc.com/blog/ the-challenges-facing-government-auditors/)
-The phrase that can replace “Put simply” without change in meaning is:
-
-- **A)** On the contrary.
-- **B)** In other words. ✅
-- **C)** To begin with.
-- **D)** As soon as.
-- **E)** In spite of.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A frase que pode substituir “Dito de maneira simples” sem mudar o significado é:
-> A letra A está incorreta.
-> Ao contrário
-> A expressão usada introduz uma oposição. Não tem o mesmo significado daquela do enunciado. Errada.
-> A letra B está correta.
-> Em outras palavras
-> In other words = em outras palavras = put simply = ditto de maneira simples
-> A expressão da opção pode substituir aquela do enunciado sem alterar a interpretação textual, visto que tem o mesmo
-> significado. Esta é a opção correta.
-> A letra C está incorreta.
-> Para começar
-> A expressão usada introduz o início de uma sequência de ideias. Não tem o mesmo significado daquela do enunciado.
-> Errada.
-> A letra D está incorreta.
-> Assim que
-> A expressão usada reflete tempo. Não tem o mesmo significado daquela do enunciado. Errada.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> A letra E está incorreta.
-> Apesar de
-> A expressão usada introduz um contraste. Não tem o mesmo significado daquela do enunciado. Errada.
-> #VamosPraticar#
-> Advogado – Senado Federal – FGV - 2022
-> Read text I and answer the six questions that follow it.
-> Leia o texto I e responda as seis questões que o seguem.
-> Text I
-> The New Rules of Data Privacy
-> The data harvested from our personal devices, along with our trail of electronic
-> transactions and data from other sources, now provides the foundation for some of the
-> world’s largest companies. [...] For the past two decades, the commercial use of personal
-> data has grown in wild-west fashion. But now, because of consumer mistrust,
-> government actions, and competition for customers, those days are quickly coming to an
-> end.
-> For most of its existence, the data economy was structured around a “digital curtain”
-> designed to obscure the industry’s practices from lawmakers and the public. Data was
-> considered company property and a proprietary secret, even though the data originated
-> from customers’ private behavior. That curtain has since been lifted and a convergence
-> of consumer, government, and market forces are now giving users more control over the
-> data they generate. Instead of serving as a resource that can be freely harvested,
-> countries in every region of the world have begun to treat personal data as an asset
-> owned by individuals and held in trust by firms.
-> This will be a far better organizing principle for the data economy. Giving individuals
-> more control has the potential to curtail the sector’s worst excesses while generating a
-> […]
-
 ### Q26 · #4001250038 · FGV Advogado (SF) 2022 · sem resposta
 
 *Senado Federal* · p. 82
@@ -1532,7 +1699,6 @@ Adapted from: https://hbr.org/2022/02/the-new-rules-of-data-privacy February 25,
 Based on Text, mark the statements below as true (T) or false (F).
 (   ) Advertising firms will be majorly affected by changes in data privacy rules.
 (   ) Formerly, control over personal data for commercial purposes followed tight guidelines.
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 (   ) Legislators have currently been lax on users’ assent of their data.
 The statements are, respectively,
@@ -1576,73 +1742,8 @@ Gabarito: **A**
 > A letra D está incorreta.
 > F – V - F
 > A letra E está incorreta.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > V – F - V
-
-### Q27 · #4001250050 · FGV Advogado (SF) 2022 · sem resposta
-
-*Senado Federal* · p. 84
-
-The New Rules of Data Privacy
-The data harvested from our personal devices, along with our trail of electronic transactions and data from other sources,
-now provides the foundation for some of the world’s largest companies. […] For the past two decades, the commercial use of
-personal data has grown in wild-west fashion. But now, because of consumer mistrust, government actions, and competition
-for customers, those days are quickly coming to an end.
-For most of its existence, the data economy was structured around a “digital curtain” designed to obscure the industry’s
-practices from lawmakers and the public. Data was considered company property and a proprietary secret, even though the
-data originated from customers’ private behavior. That curtain has since been lifted and a convergence of consumer,
-government, and market forces are now giving users more control over the data they generate. Instead of serving as a
-resource that can be freely harvested, countries in every region of the world have begun to treat personal data as an asset
-owned by individuals and held in trust by firms.
-This will be a far better organizing principle for the data economy. Giving individuals more control has the potential to curtail
-the sector’s worst excesses while generating a new wave of customer-driven innovation, as customers begin to express what
-sort of personalization and opportunity they want their data to enable. And while Adtech firms in particular will be hardest
-hit, any firm with substantial troves of customer data will have to make sweeping changes to its practices, particularly large
-firms such as financial institutions, healthcare firms, utilities, and major manufacturers and retailers.
-Leading firms are already adapting to the new reality as it unfolds. The key to this transition — based upon our research on
-data and trust, and our experience working on this issue with a wide variety of firms— is for companies to reorganize their
-data operations around the new fundamental rules of consent, insight, and flow.
-[…]
-Federal lawmakers are moving to curtail the power of big tech. Meanwhile, in 2021 state legislatures proposed or passed at
-least 27 online privacy bills regulating data markets and protecting personal digital rights. Lawmakers from California to
-China are implementing legislation that mirrors Europe’s GDPR, while the EU itself has turned its attention to regulating the
-use of AI. Where once companies were always ahead of regulators, now they struggle to keep up with compliance
-requirements across multiple jurisdictions.
-Adapted from: https://hbr.org/2022/02/the-new-rules-of-data-privacy February 25, 2022 – Retrieved September 6, 2022
-The word “troves” in “troves of customer data” (3ʳᵈ paragraph) refers to a(n):
-
-- **A)** sensible batch.
-- **B)** classified input.
-- **C)** controlled bunch.
-- **D)** sensitive network.
-- **E)** valuable collection. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A palavra “coleções valiosas” em “coleções valiosas de dados do consumidor” (3º parágrafo) refere-se a um(a):
-> A letra A está incorreta.
-> lote adequado.
-> A letra B está incorreta.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> dado confidencial.
-> A letra C está incorreta.
-> grupo controlado.
-> A letra D está incorreta.
-> rede sensível.
-> As alternativas acima não expressam o significado da palavra trove. Erradas.
-> A letra E está correta.
-> coleção valiosa.
-> And while Adtech firms in particular will be hardest hit, any firm with substantial troves of customer data will have to
-> make sweeping changes to its practices, particularly large firms such as financial institutions, healthcare firms, utilities,
-> and major manufacturers and retailers.
-> E embora as empresas Adtech em particular sejam as mais atingidas, qualquer empresa com uma considerável
-> quantidade de coleções valiosas de dados de clientes terá que fazer mudanças radicais em suas práticas,
-> principalmente grandes empresas como instituições financeiras, empresas da área de saúde, concessionárias e grandes
-> fabricantes e varejistas.
-> A palavra trove na frase significa valuable collection (coleção valiosa). Correta.
 
 ### Q28 · #4001250064 · FGV Advogado (SF) 2022 · sem resposta
 
@@ -1676,7 +1777,7 @@ requirements across multiple jurisdictions.
 Adapted from: https://hbr.org/2022/02/the-new-rules-of-data-privacy February 25, 2022 – Retrieved September 6, 2022
 According to the 2nd paragraph, in relation to the industry’s practices, the function of the “digital curtain” was to
 
-- **A)** spur them. 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
+- **A)** spur them.
 - **B)** forbid them.
 - **C)** endure them.
 - **D)** conceal them. ✅
@@ -1707,6 +1808,573 @@ Gabarito: **D**
 > patrociná-los.
 > Um sinônimo para sponsor é vouch (afiançar). Errada.
 
+### Q32 · #4001469284 · FGV Agente da Fiscalização - TI (TCE SP) 2023 · sem resposta
+
+*Tribunal de Contas do Estado de São Paulo* · p. 96
+
+READ THE TEXT AND ANSWER QUESTION:
+Is It Live, or Is It Deepfake?
+It’s been four decades since society was in awe of the quality of recordings available from a cassette recorder tape. Today we
+have something new to be in awe of: deepfakes. Deepfakes include hyperrealistic videos that use artificial intelligence (AI) to
+create fake digital content that looks and sounds real. The word is a portmanteau of “deep learning” and “fake.” Deepfakes
+are everywhere: from TV news to advertising, from national election campaigns to wars between states, and from
+cybercriminals’ phishing campaigns to insurance claims that fraudsters file. And deepfakes come in all shapes and sizes —
+videos, pictures, audio, text, and any other digital material that can be manipulated with AI. One estimate suggests that
+deepfake content online is growing at the rate of 400% annually.
+There appear to be legitimate uses of deepfakes, such as in the medical industry to improve the diagnostic accuracy of AI
+algorithms in identifying periodontal disease or to help medical professionals create artificial patients (from real patient data)
+to safely test new diagnoses and treatments or help physicians make medical decisions. Deepfakes are also used to entertain,
+as seen recently on America’s Got Talent, and there may be future uses where deepfake could help teachers address the
+personal needs and preferences of specific students.
+Unfortunately, there is also the obvious downside, where the most visible examples represent malicious and illegitimate uses.
+Examples already exist.
+Deepfakes also involve voice phishing, also known as vishing, which has been among the most common techniques for
+cybercriminals. This technique involves using cloned voices over the phone to exploit the victim’s professional or personal
+relationships by impersonating trusted individuals. In March 2019, cybercriminals were able to use a deepfake to fool the CEO
+of a U.K.-based energy firm into making a US$234,000 wire transfer. The British CEO who was victimized thought that the
+person speaking on the phone was the chief executive of the firm’s German parent company. The deepfake caller asked him
+to transfer the funds to a Hungarian supplier within an hour, emphasizing that the matter was extremely urgent. The
+fraudsters used AI-based software to successfully imitate the German executive’s voice. […]
+What can be done to combat deepfakes? Could we create deepfake detectors? Or create laws or a code of conduct that
+probably would be ignored?
+There are tools that can analyze the blood flow in a subject’s face and then compare it to human blood flow activity to
+detect a fake. Also, the European Union is working on addressing manipulative behaviors.
+There are downsides to both categories of solutions, but clearly something needs to be done to build trust in this emerging
+and disruptive technology. The problem isn’t going away. It is only increasing.
+Authors
+Nit Kshetri, Bryan School of Business and Economics, University of North Carolina at Greensboro, Greensboro, NC, USA
+Joanna F. DeFranco, Software Engineering, The Pennsylvania State University, Malvern, PA, USA
+Jeffrey Voas, NIST, USA
+Adapted from:
+https://www.computer.org/csdl/magazine/co/2023/07/10154234/1O1wTOn6ynC
+Based on the text, mark the statements below as true (T) or false (F).
+(  ) Deepfakes are circumscribed to certain areas of action.
+(  ) The sole aim of deepfake technology is to spread misinformation.
+
+(  ) Evidence shows that even high-ranking executives can be easy targets to vishing techniques.
+The statements are, respectively:
+
+- **A)** T;F;F;
+- **B)** T;F;T;
+- **C)** F;T;T;
+- **D)** F;T;F;
+- **E)** F;F;T. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (F) Deepfakes are circumscribed to certain areas of action.
+> (F) Deepfakes estão circunscritos a certas áreas de atuação.
+> Falsa. Deepfakes não estão limitados a certas áreas de atuação, mas podem ser usados em diversos contextos, como
+> política, entretenimento, jornalismo, etc.
+> (F) The sole aim of deepfake technology is to spread misinformation.
+> (F) O único objetivo da tecnologia deepfake é espalhar desinformação.
+> Falsa. A tecnologia deepfake não tem um único objetivo, mas pode ter diversas finalidades, tanto benignas quanto
+> maliciosas. Por exemplo, pode ser usada para criar efeitos especiais, dublagem, sátira, etc.
+> (V) Evidence shows that even high-ranking executives can be easy targets to vishing techniques.
+> (V) Evidências mostram que até executivos de alto escalão podem ser alvos fáceis de técnicas de vishing.
+> Verdadeira. Evidências mostram que executivos de alto escalão podem ser vítimas de vishing, que é uma forma de
+> engenharia social que usa voz sintética para enganar as pessoas. Por exemplo, em 2019, um executivo de uma empresa
+> britânica foi enganado por um falso chefe que usou uma voz gerada por inteligência artificial para pedir uma
+> transferência urgente de 243 mil dólares.
+> The statements are, respectively:
+> As afirmações são, respectivamente:
+> (A) T;F;F; - F;F;V;
+> (B) T;F;T; - V; F; V;
+> (C) F;T;T; - F; V; V;
+> (D) F;T;F; - F; V; F;
+> (E) F;F;T. - F; F; V;
+> GABARITO: E
+
+### Q34 · #4001469286 · FGV Agente da Fiscalização - TI (TCE SP) 2023 · sem resposta
+
+*Tribunal de Contas do Estado de São Paulo* · p. 99
+
+READ THE TEXT AND ANSWER QUESTION:
+Is It Live, or Is It Deepfake?
+It’s been four decades since society was in awe of the quality of recordings available from a cassette recorder tape. Today we
+have something new to be in awe of: deepfakes. Deepfakes include hyperrealistic videos that use artificial intelligence (AI) to
+create fake digital content that looks and sounds real. The word is a portmanteau of “deep learning” and “fake.” Deepfakes
+are everywhere: from TV news to advertising, from national election campaigns to wars between states, and from
+cybercriminals’ phishing campaigns to insurance claims that fraudsters file. And deepfakes come in all shapes and sizes —
+videos, pictures, audio, text, and any other digital material that can be manipulated with AI. One estimate suggests that
+deepfake content online is growing at the rate of 400% annually.
+There appear to be legitimate uses of deepfakes, such as in the medical industry to improve the diagnostic accuracy of AI
+algorithms in identifying periodontal disease or to help medical professionals create artificial patients (from real patient data)
+to safely test new diagnoses and treatments or help physicians make medical decisions. Deepfakes are also used to entertain,
+as seen recently on America’s Got Talent, and there may be future uses where deepfake could help teachers address the
+personal needs and preferences of specific students.
+Unfortunately, there is also the obvious downside, where the most visible examples represent malicious and illegitimate uses.
+Examples already exist.
+Deepfakes also involve voice phishing, also known as vishing, which has been among the most common techniques for
+cybercriminals. This technique involves using cloned voices over the phone to exploit the victim’s professional or personal
+relationships by impersonating trusted individuals. In March 2019, cybercriminals were able to use a deepfake to fool the CEO
+of a U.K.-based energy firm into making a US$234,000 wire transfer. The British CEO who was victimized thought that the
+person speaking on the phone was the chief executive of the firm’s German parent company. The deepfake caller asked him
+to transfer the funds to a Hungarian supplier within an hour, emphasizing that the matter was extremely urgent. The
+fraudsters used AI-based software to successfully imitate the German executive’s voice. […]
+What can be done to combat deepfakes? Could we create deepfake detectors? Or create laws or a code of conduct that
+probably would be ignored?
+There are tools that can analyze the blood flow in a subject’s face and then compare it to human blood flow activity to
+detect a fake. Also, the European Union is working on addressing manipulative behaviors.
+There are downsides to both categories of solutions, but clearly something needs to be done to build trust in this emerging
+and disruptive technology. The problem isn’t going away. It is only increasing.
+Authors
+Nit Kshetri, Bryan School of Business and Economics, University of North Carolina at Greensboro, Greensboro, NC, USA
+Joanna F. DeFranco, Software Engineering, The Pennsylvania State University, Malvern, PA, USA
+Jeffrey Voas, NIST, USA
+Adapted from:
+https://www.computer.org/csdl/magazine/co/2023/07/10154234/1O1wTOn6ynC
+
+When the authors refer to the use of deepfake in education (2ⁿᵈ paragraph), they state that ultimately teachers may find it:
+
+- **A)** suitable; ✅
+- **B)** dubious;
+- **C)** harmful;
+- **D)** threatening;
+- **E)** questionable.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (A) suitable; - adequado;
+> suitable= adequado, apropriado, conveniente, satisfatório
+> Correta. O texto diz que pode haver usos futuros onde o deepfake poderia ajudar os professores a atender às
+> necessidades e preferências pessoais de alunos específicos. Portanto, é correto concluir que os autores afirmam que,
+> em última análise, os professores podem achar isso apropriado. Isso indica uma reação de aprovação e conformidade
+> diante de algo que atende às expectativas ou necessidades.
+> (B) dubious; - duvidoso;
+> (C) harmful; - prejudicial;
+> (D) threatening; - ameaçador;
+> (E) questionable. – questionável;
+> Dica: Numa questão como essa, nem precisa você ir ao texto. Observe que quase todas as opções expressam algo
+> negativo, a única que é o oposto delas é a resposta do gabarito.
+> GABARITO: A
+
+### Q35 · #4001469287 · FGV Agente da Fiscalização - TI (TCE SP) 2023 · sem resposta
+
+*Tribunal de Contas do Estado de São Paulo* · p. 100
+
+READ THE TEXT AND ANSWER QUESTION:
+Is It Live, or Is It Deepfake?
+It’s been four decades since society was in awe of the quality of recordings available from a cassette recorder tape. Today we
+have something new to be in awe of: deepfakes. Deepfakes include hyperrealistic videos that use artificial intelligence (AI) to
+create fake digital content that looks and sounds real. The word is a portmanteau of “deep learning” and “fake.” Deepfakes
+are everywhere: from TV news to advertising, from national election campaigns to wars between states, and from
+cybercriminals’ phishing campaigns to insurance claims that fraudsters file. And deepfakes come in all shapes and sizes —
+videos, pictures, audio, text, and any other digital material that can be manipulated with AI. One estimate suggests that
+deepfake content online is growing at the rate of 400% annually.
+There appear to be legitimate uses of deepfakes, such as in the medical industry to improve the diagnostic accuracy of AI
+algorithms in identifying periodontal disease or to help medical professionals create artificial patients (from real patient data)
+to safely test new diagnoses and treatments or help physicians make medical decisions. Deepfakes are also used to entertain,
+as seen recently on America’s Got Talent, and there may be future uses where deepfake could help teachers address the
+personal needs and preferences of specific students.
+Unfortunately, there is also the obvious downside, where the most visible examples represent malicious and illegitimate uses.
+Examples already exist.
+
+Deepfakes also involve voice phishing, also known as vishing, which has been among the most common techniques for
+cybercriminals. This technique involves using cloned voices over the phone to exploit the victim’s professional or personal
+relationships by impersonating trusted individuals. In March 2019, cybercriminals were able to use a deepfake to fool the CEO
+of a U.K.-based energy firm into making a US$234,000 wire transfer. The British CEO who was victimized thought that the
+person speaking on the phone was the chief executive of the firm’s German parent company. The deepfake caller asked him
+to transfer the funds to a Hungarian supplier within an hour, emphasizing that the matter was extremely urgent. The
+fraudsters used AI-based software to successfully imitate the German executive’s voice. […]
+What can be done to combat deepfakes? Could we create deepfake detectors? Or create laws or a code of conduct that
+probably would be ignored?
+There are tools that can analyze the blood flow in a subject’s face and then compare it to human blood flow activity to
+detect a fake. Also, the European Union is working on addressing manipulative behaviors.
+There are downsides to both categories of solutions, but clearly something needs to be done to build trust in this emerging
+and disruptive technology. The problem isn’t going away. It is only increasing.
+Authors
+Nit Kshetri, Bryan School of Business and Economics, University of North Carolina at Greensboro, Greensboro, NC, USA
+Joanna F. DeFranco, Software Engineering, The Pennsylvania State University, Malvern, PA, USA
+Jeffrey Voas, NIST, USA
+Adapted from:
+https://www.computer.org/csdl/magazine/co/2023/07/10154234/1O1wTOn6ynC
+In the question “Or create laws or a code of conduct that probably would be ignored?” (5ᵗʰ paragraph), the authors imply
+that these laws and code of conduct may be:
+
+- **A)** implemented;
+- **B)** overlooked; ✅
+- **C)** sustained;
+- **D)** imposed;
+- **E)** revised.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (A) implemented; - implementados;
+> Errada. Um sinônimo dessa palavra é executed (executado). Ex: The government has implemented a new policy to
+> reduce pollution (O governo tem executado uma nova política para reduzir a poluição).
+> (B) overlooked; - desconsiderados;
+> What can be done to combat deepfakes? Could we create deepfake detectors? Or create laws or a code of conduct
+> that probably would be ignored?
+> O que pode ser feito para combater os deepfakes? Poderíamos criar detectores de deepfake? Ou criar leis ou um
+> código de conduta que provavelmente seriam ignorados?
+> Overlooked = desconsiderado, ignorado, desprezado, esquecido = Ignored
+> Correta. Ambas as palavras indicam uma reação de indiferença e negligência diante de algo que não se considera
+> importante ou relevante. Portanto, os autores sugerem que essas leis e código de conduta podem ser
+> "desconsiderados".
+> (C) sustained; - mantidos;
+>
+> Errada. Um sinônimo dessa palavra é maintained (mantido). Ex: The judge praised the lawyer for his well-maintained
+> arguments and evidence. (O juiz elogiou o advogado por seus argumentos e provas bem mantidos).
+> (D) imposed; - impostos;
+> Errada. Um sinônimo dessa palavra é enforced (imposto). Ex: The enforced law caused a lot of protests and riots
+> among the people who opposed it. (A lei imposta causou muitos protestos e tumultos entre as pessoas que a
+> opuseram).
+> (E) revised. - revisados.
+> Errada. Um sinônimo dessa palavra é reviewed (revisado). Ex: The student revised his essay before submitting it. (O
+> aluno revisou sua redação antes de enviá-la).
+> GABARITO: B
+
+### Q37 · #4001875359 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão Governamental (Pref Niterói/RJ) 2024 · sem resposta
+
+*Prefeitura de Niterói (RJ)* · p. 107
+
+Text I
+
+Embarking on the ESG journey
+
+Efforts to mitigate the accelerating effects of climate change and address perceived historical social inequities are two
+powerful issues driving change globally. These movements have enhanced awareness of how all organizations impact,
+influence, and interact with society and the environment.
+They also have spurred organizations to better recognize and manage ESG risks (i.e., risks associated with how
+organizations operate in respect to their impact on the world around them). This broad risk category includes areas that are
+dynamic and often driven by factors that can be difficult to measure objectively, such as inclusion, ethical behavior, corporate
+culture, and embracing sustainability across the organization.
+Still, there is growing urgency for organizations to understand and manage ESG risks, particularly as investors and regulators
+focus on organizations producing high-quality reporting on sustainability efforts. What’s more, that pressure is being
+reflected increasingly in executive performance as more organizations tie incentive compensation metrics to ESG goals.
+Additional risk areas associated with ESG are varied and can include reliance on third-party data, potential reputational
+damage from faulty reporting, and the real possibility that an organization’s explicit commitments to meet specific
+sustainability goals could grow into a material weakness.
+As ESG reporting becomes increasingly common, it should be treated with the same care as financial reporting.
+Organizations need to recognize that ESG reporting must be built on a strategically crafted system of internal controls and
+accurately reflect how an organization’s ESG efforts relate to each other, the organization’s finances, and value creation. […]
+Seeking out objective assurance on all ESG-related risk management processes from a qualified, independent, and properly
+resourced internal audit function should be part of any ESG strategy.
+Adapted from: https://www.theiia.org/globalassets/documents/ communications/2021/june/white-paper-internal-audits-role-
+in-esg-reporting.pdf
+Based on Text I, mark the statements below as true (T) or false (F).
+
+(   ) Social inequalities have prevented endeavors toward change in ESG.
+(   ) The standards for ESG reporting should be less rigid than those for financial reporting.
+(   ) Proper internal auditing requires precise ESG reporting.
+The statements are, respectively,
+
+- **A)** T – F – T.
+- **B)** F – F – T. ✅
+- **C)** F – T – T.
+- **D)** T – F – F.
+- **E)** T – T – F.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (F) Social inequalities have prevented endeavors toward change in ESG.
+> (F) As desigualdades sociais impediram os esforços para mudanças no ESG.
+>
+> Falsa. O texto menciona que os esforços para mitigar as mudanças climáticas e abordar as desigualdades
+> sociais históricas percebidas estão impulsionando mudanças globais. Isso significa que essas desigualdades não
+> impediram os esforços, mas sim os incentivaram.
+>
+> (F) The standards for ESG reporting should be less rigid than those for financial reporting.
+> (F) Os padrões para relatórios ESG devem ser menos rígidos do que os para relatórios financeiros.
+>
+> Falsa. O texto afirma que a elaboração de relatórios ESG deve ser tratada com o mesmo cuidado que a
+> elaboração de relatórios financeiros. Portanto, os padrões não devem ser menos rígidos.
+>
+>
+> (T) Proper internal auditing requires precise ESG reporting.
+> (V) A auditoria interna adequada requer relatórios ESG precisos.
+>
+> Verdadeira. O texto sugere que a auditoria interna deve buscar uma garantia objetiva sobre todos os processos
+> de gestão de riscos relacionados ao ESG, o que implica a necessidade de relatórios ESG precisos.
+>
+> The statements are, respectively,
+> As afirmações são, respectivamente,
+>
+> (A) T–F–T.
+> (B) F–F–T. – F – F - V
+> (C) F–T–T.
+> (D) T–F–F.
+> (E) T–T–F.
+>
+> GABARITO: B
+
+### Q41 · #4001875386 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão Governamental (Pref Niterói/RJ) 2024 · sem resposta
+
+*Prefeitura de Niterói (RJ)* · p. 114
+
+Text I
+
+Embarking on the ESG journey
+
+Efforts to mitigate the accelerating effects of climate change and address perceived historical social inequities are two
+powerful issues driving change globally. These movements have enhanced awareness of how all organizations impact,
+influence, and interact with society and the environment.
+
+They also have spurred organizations to better recognize and manage ESG risks (i.e., risks associated with how organizations
+operate in respect to their impact on the world around them). This broad risk category includes areas that are dynamic and
+often driven by factors that can be difficult to measure objectively, such as inclusion, ethical behavior, corporate culture, and
+embracing sustainability across the organization.
+
+Still, there is growing urgency for organizations to understand and manage ESG risks, particularly as investors and regulators
+focus on organizations producing high-quality reporting on sustainability efforts. What’s more, that pressure is being
+reflected increasingly in executive performance as more organizations tie incentive compensation metrics to ESG goals.
+
+Additional risk areas associated with ESG are varied and can include reliance on third-party data, potential reputational
+damage from faulty reporting, and the real possibility that an organization’s explicit commitments to meet specific
+sustainability goals could grow into a material weakness.
+
+As ESG reporting becomes increasingly common, it should be treated with the same care as financial reporting. Organizations
+need to recognize that ESG reporting must be built on a strategically crafted system of internal controls and accurately reflect
+how an organization’s ESG efforts relate to each other, the organization’s finances, and value creation. […] Seeking out
+
+objective assurance on all ESG-related risk management processes from a qualified, independent, and properly resourced
+internal audit function should be part of any ESG strategy.
+
+Adapted from: https://www.theiia.org/globalassets/documents/ communications/2021/june/white-paper-internal-audits-role-
+in-esg-reporting.pdf
+
+The text concludes with a
+
+- **A)** protest.
+- **B)** warning.
+- **C)** complaint.
+- **D)** suggestion. ✅
+- **E)** admonishment.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vamos as alternativas:
+> A letra A está incorreta.
+> (A) protest. - protesto.
+>
+> Errada. O texto não termina com uma manifestação contra algo.
+> A letra B está incorreta.
+> (B) warning. - aviso.
+>
+> Errada. O texto não termina com um aviso.
+> A letra C está incorreta.
+> (C) complaint. - reclamação.
+>
+>
+> Errada. O texto não termina com uma reclamação.
+> A letra D está correta.
+> (D) suggestion. - sugestão.
+>
+> As ESG reporting becomes increasingly common, it should be treated with the same care as financial
+> reporting.
+> À medida que os relatórios ESG se tornam cada vez mais comuns, eles devem ser tratados com o mesmo
+> cuidado que os relatórios financeiros.
+>
+> Certa. No contexto da frase que inicia o último parágrafo do texto, o uso de "should" indica uma recomendação
+> ou sugestão forte sobre como algo deve ser feito. Aqui, a frase sugere que, à medida que os relatórios ESG se
+> tornam mais comuns, eles devem ser tratados com o mesmo cuidado que os relatórios financeiros.
+> A letra E está incorreta.
+> (E) admonishment. - advertência.
+> Errada. O texto não termina com uma advertência.
+> GABARITO: D
+> 3.9 Quadros de Vocabulários e Sinônimos - FGV - Teoria
+> Vocabulários
+>
+> Vocabulário
+> Tradução
+> avoid
+> evitar
+> blaze
+> incêndio
+> blessing
+> benção
+> challenge
+> desafio, desafiar
+> customer
+> cliente, consumidor
+> curb
+> restringir, limitar, parar
+> development
+> desenvolvimento
+> goal
+> meta, objetivo, alvo
+> gun
+> arma de fogo
+> issue
+> questão, problema, assunto
+> jail term
+> pena de prisão, sentença
+> lawsuit
+> ação judicial, processo
+> lawyer
+> advogado
+> live
+> viver, morar, vivo
+> management
+> gestão, administração
+> overcrowding
+> super-lotado
+> prosecute
+> processar
+> resource
+> fonte
+> shout
+> gritar, berrar
+> steal
+> roubar
+> strength
+> força, resistência, ponto forte
+>
+> surrender
+> entregar-se, render-se
+> surveillance
+> vigilância, fiscalização
+> tool
+> ferramenta, instrumento
+> tough
+> difícil
+> trick into
+> aliciar, enganar, lograr, instigar
+> warn
+> avisar
+> weather
+> condições climáticas, tempo, clima
+>
+> Vocabulário
+> Sinônimo
+> avoid
+> prevent
+> blaze
+> fire
+> blessing
+> approval, benefit
+> challenge
+> difficult task
+> customer
+> client
+> curb
+> stop, limit, restrict
+> goal
+> purpose
+> gun
+> handgun
+> jail term
+> sentence, penalty
+> lawsuit
+> case
+> lawyer
+> attorney
+> live
+> reside
+> management
+> supervision
+> miscreant
+> criminal, offender
+> overcrowding
+> excessively crowd
+> prosecute
+> take to court
+> require
+> demand, need
+> resource
+> something useful
+> shout
+> yell
+> steal
+> rob, swipe
+> strenght
+> force
+>
+> Referências e links deste capítulo
+> 1
+> 2
+> 3
+> 4
+> 5
+> 6
+> 7
+> 8
+> 9
+> 10
+> 11
+> 12
+> http://newyorktime.com
+> http://www.belfasttelegraph.co.uk
+> http://www.businessinsider.com
+> […]
+
+## Verbos frasais (phrasal verbs): estrutura, 35 equivalências formais e famílias de to be e to do (2)
+
+### Q10 · #411386407 · FGV Analista de Desenvolvimento Econômico - Analista de Projetos de Investimentos (CODEMIG MG) 2015 · sem resposta
+
+*Companhia de Desenvolvimento Econômico de Minas Gerais* · p. 53
+
+Sustainable mining – oxymoron or a way of the future?
+Mining is an activity that has persisted since the start of humans using tools. However, one might argue that digging a big
+hole in the ground and selling the finite resources that come out of that hole is not sustainable, especially when the digging
+involves the use of other finite resources (i.e. fuels) and produces a lot of greenhouse gases.
+The counter argument could go along the lines that minerals are not being lost or destroyed through mining and mineral
+processing – the elements are being shifted around, and converted into new forms. Metals can even be extracted from
+waste, seawater or even sewage, and recycled. But a more simple argument is possible: a mine can be sustainable if it is
+economically, socially and environmentally beneficial in the short and long term. To be sustainable, the positive benefits of
+mining should outweigh any negative impacts. […]
+Social positives are often associated with mines in regional areas, such as providing better amenities in a nearby town, or
+providing employment (an economic and social positive). Social negatives can also occur, such as dust, noise, traffic and
+visual amenity. These are commonly debated and, whilst sometimes controversial, can be managed with sufficient corporate
+commitment, stakeholder engagement, and enough time to work through the issues. Time is the key parameter - it may take
+
+several years for a respectful process of community input, but as long as it is possible for social negatives to be outweighed
+by social positives, then the project will be socially sustainable.
+It is most likely that a mine development will have some environmental negatives, such as direct impacts on flora and fauna
+through clearing of vegetation and habitat within the mine footprint. Some mines will have impacts which extend beyond
+the mine site, such as disruption to groundwater, production of silt and disposal of waste. Certainly these impacts will need
+to be managed throughout the mine life, along with robust rehabilitation and closure planning. […]
+The real turning point will come when mining companies go beyond environmental compliance to create ‘heritage projects’
+that can enhance the environmental or social benefits in a substantial way – by more than the environmental offsets needed
+just to make up for the negatives created by the mine. In order to foster these innovative mining heritage projects we need to
+promote ‘sustainability assessments’ - not just ‘environmental assessments’. This will lead to a more mature appreciation of
+the whole system whereby the economic and social factors, as well as environmental factors, are considered in a holistic
+manner.
+(adapted from https://www.engineersaustralia.org.au/western- australia-division/sustainable-mining-oxymoron-or-way-
+future. Retrieved on August 10, 2015)
+When Text 3 informs that elements can be “shifted around”, it means they can be:
+
+- **A)** discarded from the mining pit;
+- **B)** maintained in the same setting;
+- **C)** unearthed from the digging site;
+- **D)** stabilized into different elements;
+- **E)** moved from one place to another. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Quando o texto informa que os elementos podem ser “mudados de lugar” (l.9), isto significa que eles podem ser:
+> A letra A está incorreta.
+> descartados do poço de mineração
+> A assertiva expressa um significado incoerente com o texto. Errada.
+> A letra B está incorreta.
+> mantidos na mesma posição
+> A assertiva expressa o oposto do que diz a frase do texto. Errada.
+> A letra C está incorreta.
+> desenterrados do sítio de escavação
+> Veja que a palavra unearthed tem prefixo e sufixo. Tirando fica earth = terra, é uma palavra conhecida. Agora já fica
+> mais fácil você deduzir que a palavra significa desterrar. Mas não reflete o significado do texto. Errada.
+> A letra D está incorreta.
+> estabilizados em elementos diferentes
+> A assertiva expressa um significado incoerente com o texto. Errada.
+> A letra E está correta.
+> deslocados de um lugar para outro
+> The counter argument could go along the lines that minerals are not being lost or destroyed through mining and
+> mineral processing – the elements are being shifted / moved around, and converted into new forms.
+>
+> O contra-argumento iria de acordo com o fato de que os minerais não estão sendo perdidos ou destruídos pela
+> mineração e processamento mineral - os elementos estão sendo mudados / trocados de lugar, e convertidos em novas
+> formas.
+> Shift = trocar, mover, mudar de posição, reposicionar, relocar, alterar = move = mudar, deslocar, mover, movimentar,
+> levar
+> A assertiva expressa a mesma informação textual usando um sinônimo de palavra. Essa é a opção correta.
+
 ### Q29 · #4001250077 · FGV Advogado (SF) 2022 · sem resposta
 
 *Senado Federal* · p. 86
@@ -1718,7 +2386,6 @@ personal data has grown in wild-west fashion. But now, because of consumer mistr
 for customers, those days are quickly coming to an end.
 For most of its existence, the data economy was structured around a “digital curtain” designed to obscure the industry’s
 practices from lawmakers and the public. Data was considered company property and a proprietary secret, even though the
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 data originated from customers’ private behavior. That curtain has since been lifted and a convergence of consumer,
 government, and market forces are now giving users more control over the data they generate. Instead of serving as a
@@ -1765,7 +2432,6 @@ Gabarito: **B**
 > reduzí-lo. Correta.
 > A letra C está incorreta.
 > tirá-lo.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > Um sinônimo para take it away é remove (remover). Errada.
 > A letra D está incorreta.
@@ -1774,6 +2440,170 @@ Gabarito: **B**
 > A letra E está incorreta.
 > confundí-lo.
 > Um sinônimo para tangle it up é confuse (confundir). Errada.
+
+## Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova (1)
+
+### Q11 · #411390010 · FGV Analista de Desenvolvimento Econômico - Analista de Projetos de Investimentos (CODEMIG MG) 2015 · sem resposta
+
+*Companhia de Desenvolvimento Econômico de Minas Gerais* · p. 55
+
+Sustainable mining – oxymoron or a way of the future?
+Mining is an activity that has persisted since the start of humans using tools. However, one might argue that digging a big
+hole in the ground and selling the finite resources that come out of that hole is not sustainable, especially when the digging
+involves the use of other finite resources (i.e. fuels) and produces a lot of greenhouse gases.
+The counter argument could go along the lines that minerals are not being lost or destroyed through mining and mineral
+processing – the elements are being shifted around, and converted into new forms. Metals can even be extracted from waste,
+seawater or even sewage, and recycled. But a more simple argument is possible: a mine can be sustainable if it is
+economically, socially and environmentally beneficial in the short and long term. To be sustainable, the positive benefits of
+mining should outweigh any negative impacts. […]
+Social positives are often associated with mines in regional areas, such as providing better amenities in a nearby town, or
+providing employment (an economic and social positive). Social negatives can also occur, such as dust, noise, traffic and
+visual amenity. These are commonly debated and, whilst sometimes controversial, can be managed with sufficient corporate
+commitment, stakeholder engagement, and enough time to work through the issues. Time is the key parameter - it may take
+several years for a respectful process of community input, but as long as it is possible for social negatives to be outweighed
+by social positives, then the project will be socially sustainable.
+It is most likely that a mine development will have some environmental negatives, such as direct impacts on flora and fauna
+through clearing of vegetation and habitat within the mine footprint. Some mines will have impacts which extend beyond
+the mine site, such as disruption to groundwater, production of silt and disposal of waste. Certainly these impacts will need
+to be managed throughout the mine life, along with robust rehabilitation and closure planning. […]
+The real turning point will come when mining companies go beyond environmental compliance to create ‘heritage projects’
+that can enhance the environmental or social benefits in a substantial way – by more than the environmental offsets  needed
+just to make up for the negatives created by the mine. In order to foster these innovative mining heritage projects we need to
+promote ‘sustainability assessments’ - not just ‘environmental assessments’. This will lead to a more mature appreciation of
+the whole system whereby the economic and social factors, as well as environmental factors, are considered in a holistic
+manner.
+(adapted from https://www.engineersaustralia.org.au/western- australia-division/sustainable-mining-oxymoron-or-way-
+future. Retrieved on August 10, 2015)
+The excerpt “one might argue” (l. 2) expresses:
+
+- **A)** denial;
+- **B)** advice;
+- **C)** ability;
+- **D)** possibility; ✅
+- **E)** improbability.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A expressão “pode-se argumentar” (l.2) expressa:
+> A letra A está incorreta.
+> negação
+> Para indicar negação a frase deve ter uma palavra negativa ou está na negativa. Opção errada.
+> A letra B está incorreta.
+> conselho
+> Para se dar um conselho ou advertência se usa o verbo modal Should (deveria) ou seu sinônimo Ought to. Opção
+> errada.
+> A letra C está incorreta.
+>  habilidade
+> Para se expressar habilidade se usa o verbo modal Can (pode). Opção errada.
+> A letra D está correta.
+> possibilidade
+> However, one might argue that digging a big hole in the ground and selling the finite resources that come out of that
+> hole is not sustainable, especially when the digging involves the use of other finite resources (i.e. fuels) and produces
+> a lot of greenhouse gases.
+> No entanto, pode-se argumentar que cavar um grande buraco no chão e vender os recursos finitos que saem daquele
+> buraco não é sustentável, especialmente quando a escavação envolve o uso de outros recursos finitos (ou seja,
+> combustíveis) e produz uma grande quantidade de gases de efeito estufa.
+> might = poderia;
+> O uso do verbo modal might + verbo é para expressar uma possibilidade de algo no Presente ou no Futuro. Quando
+> fazemos uma suposição sobre a situação no Presente, ou quando não estamos certos se algo vai acontecer no Futuro.
+> O texto apresenta a possibilidade de alguém argumentar algo, por isso foi usado o might. Essa é a opção correta.
+> A letra E está incorreta.
+> improbabilidade
+> A opção expressa exatamente o oposto do uso do might no texto. Errada.
+> Dica da Ena: Aprenda o uso desses verbos modais, pois eles caem aos montes em
+> concursos de todas as bancas.
+> Translation
+> Sustainable mining – oxymoron or a way of the future?
+> Mineração sustentável - paradoxo ou um caminho para o futuro?
+>
+> Mining is an activity that has persisted since the start of humans using tools. However, one
+> might argue that digging a big hole in the ground and selling the finite resources that come out
+> of that hole is not sustainable, especially when the digging involves the use of other finite
+> resources (i.e. fuels) and produces a lot of greenhouse gases.
+> A mineração é uma atividade que tem persistido desde que os seres humanos começaram a
+> usar ferramentas. No entanto, pode-se argumentar que cavar um grande buraco no chão e
+> vender os recursos finitos que saem daquele buraco não é sustentável, especialmente quando a
+> escavação envolve o uso de outros recursos finitos (ou seja, combustíveis) e produz uma grande
+> quantidade de gases de efeito estufa.
+> […]
+
+## Marcadores de discurso (so, well, anyway, by the way, on the other hand, moreover): organizar, contrastar, mostrar atitude e ordenar (1)
+
+### Q25 · #1159585287 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
+
+*Controladoria-Geral do Estado do Maranhão* · p. 80
+
+Text 2
+The Challenges Facing Government Auditors
+Friday, 26 July, 2013 14:57
+Written by Joe Crampton
+When it comes to the pressure of successfully identifying, anticipating and dealing with risks, few auditors shoulder as much
+burden as those who work with the government. As the Institute of Internal Auditors' Richard Chambers wrote in his recent
+blog, these professionals deal with career-threatening political risks on a daily basis that many private sector auditors could
+never comprehend.
+Internal auditors play a pivotal role in the relationship between the government and citizens. It's up to auditors to set the
+appropriate controls to manage federal programs and also to provide insight into the effectiveness and the soundness of the
+government's inner workings. Put simply, auditors are key to ensuring the public's trust in their government is well-founded
+and not abused.
+(from http://www.resolvergrc.com/blog/ the-challenges-facing-government-auditors/)
+The phrase that can replace “Put simply” without change in meaning is:
+
+- **A)** On the contrary.
+- **B)** In other words. ✅
+- **C)** To begin with.
+- **D)** As soon as.
+- **E)** In spite of.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A frase que pode substituir “Dito de maneira simples” sem mudar o significado é:
+> A letra A está incorreta.
+> Ao contrário
+> A expressão usada introduz uma oposição. Não tem o mesmo significado daquela do enunciado. Errada.
+> A letra B está correta.
+> Em outras palavras
+> In other words = em outras palavras = put simply = ditto de maneira simples
+> A expressão da opção pode substituir aquela do enunciado sem alterar a interpretação textual, visto que tem o mesmo
+> significado. Esta é a opção correta.
+> A letra C está incorreta.
+> Para começar
+> A expressão usada introduz o início de uma sequência de ideias. Não tem o mesmo significado daquela do enunciado.
+> Errada.
+> A letra D está incorreta.
+> Assim que
+> A expressão usada reflete tempo. Não tem o mesmo significado daquela do enunciado. Errada.
+>
+> A letra E está incorreta.
+> Apesar de
+> A expressão usada introduz um contraste. Não tem o mesmo significado daquela do enunciado. Errada.
+> #VamosPraticar#
+> Advogado – Senado Federal – FGV - 2022
+> Read text I and answer the six questions that follow it.
+> Leia o texto I e responda as seis questões que o seguem.
+> Text I
+> The New Rules of Data Privacy
+> The data harvested from our personal devices, along with our trail of electronic
+> transactions and data from other sources, now provides the foundation for some of the
+> world’s largest companies. [...] For the past two decades, the commercial use of personal
+> data has grown in wild-west fashion. But now, because of consumer mistrust,
+> government actions, and competition for customers, those days are quickly coming to an
+> end.
+> For most of its existence, the data economy was structured around a “digital curtain”
+> designed to obscure the industry’s practices from lawmakers and the public. Data was
+> considered company property and a proprietary secret, even though the data originated
+> from customers’ private behavior. That curtain has since been lifted and a convergence
+> of consumer, government, and market forces are now giving users more control over the
+> data they generate. Instead of serving as a resource that can be freely harvested,
+> countries in every region of the world have begun to treat personal data as an asset
+> owned by individuals and held in trust by firms.
+> This will be a far better organizing principle for the data economy. Giving individuals
+> more control has the potential to curtail the sector’s worst excesses while generating a
+> new wave of customer-driven innovation, as customers begin to express what sort of
+> […]
+
+## Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão (1)
 
 ### Q30 · #4001250081 · FGV Advogado (SF) 2022 · sem resposta
 
@@ -1836,6 +2666,8 @@ Gabarito: **E**
 > A conjunção “as” na frase indica uma simultaneidade. Ao mesmo tempo em que a nova realidade se desenrola, as
 > empresas líderes se adaptam. Correta.
 
+## Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação) (1)
+
 ### Q31 · #4001250090 · FGV Advogado (SF) 2022 · sem resposta
 
 *Senado Federal* · p. 89
@@ -1859,7 +2691,6 @@ firms such as financial institutions, healthcare firms, utilities, and major man
 Leading firms are already adapting to the new reality as it unfolds. The key to this transition — based upon our research on
 data and trust, and our experience working on this issue with a wide variety of firms— is for companies to reorganize their
 data operations around the new fundamental rules of consent, insight, and flow.
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 […]
 Federal lawmakers are moving to curtail the power of big tech. Meanwhile, in 2021 state legislatures proposed or passed at
@@ -1899,7 +2730,6 @@ Gabarito: **D**
 > A letra E está incorreta.
 > reguladores
 > Não são os reguladores que têm que se adequar aos requisitos, e sim as empresas. Errada.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > Translation
 > The New Rules of Data Privacy
@@ -1922,462 +2752,10 @@ Gabarito: **D**
 > from customers’ private behavior. That curtain has since been lifted and a convergence
 > of consumer, government, and market forces are now giving users more control over the
 > data they generate. Instead of serving as a resource that can be freely harvested,
+> countries in every region of the world have begun to treat personal data as an asset
 > […]
 
-### Q32 · #4001469284 · FGV Agente da Fiscalização - TI (TCE SP) 2023 · sem resposta
-
-*Tribunal de Contas do Estado de São Paulo* · p. 96
-
-READ THE TEXT AND ANSWER QUESTION:
-Is It Live, or Is It Deepfake?
-It’s been four decades since society was in awe of the quality of recordings available from a cassette recorder tape. Today we
-have something new to be in awe of: deepfakes. Deepfakes include hyperrealistic videos that use artificial intelligence (AI) to
-create fake digital content that looks and sounds real. The word is a portmanteau of “deep learning” and “fake.” Deepfakes
-are everywhere: from TV news to advertising, from national election campaigns to wars between states, and from
-cybercriminals’ phishing campaigns to insurance claims that fraudsters file. And deepfakes come in all shapes and sizes —
-videos, pictures, audio, text, and any other digital material that can be manipulated with AI. One estimate suggests that
-deepfake content online is growing at the rate of 400% annually.
-There appear to be legitimate uses of deepfakes, such as in the medical industry to improve the diagnostic accuracy of AI
-algorithms in identifying periodontal disease or to help medical professionals create artificial patients (from real patient data)
-to safely test new diagnoses and treatments or help physicians make medical decisions. Deepfakes are also used to entertain,
-as seen recently on America’s Got Talent, and there may be future uses where deepfake could help teachers address the
-personal needs and preferences of specific students.
-Unfortunately, there is also the obvious downside, where the most visible examples represent malicious and illegitimate uses.
-Examples already exist.
-Deepfakes also involve voice phishing, also known as vishing, which has been among the most common techniques for
-cybercriminals. This technique involves using cloned voices over the phone to exploit the victim’s professional or personal
-relationships by impersonating trusted individuals. In March 2019, cybercriminals were able to use a deepfake to fool the CEO
-of a U.K.-based energy firm into making a US$234,000 wire transfer. The British CEO who was victimized thought that the
-person speaking on the phone was the chief executive of the firm’s German parent company. The deepfake caller asked him
-to transfer the funds to a Hungarian supplier within an hour, emphasizing that the matter was extremely urgent. The
-fraudsters used AI-based software to successfully imitate the German executive’s voice. […]
-What can be done to combat deepfakes? Could we create deepfake detectors? Or create laws or a code of conduct that
-probably would be ignored?
-There are tools that can analyze the blood flow in a subject’s face and then compare it to human blood flow activity to
-detect a fake. Also, the European Union is working on addressing manipulative behaviors.
-There are downsides to both categories of solutions, but clearly something needs to be done to build trust in this emerging
-and disruptive technology. The problem isn’t going away. It is only increasing.
-Authors
-Nit Kshetri, Bryan School of Business and Economics, University of North Carolina at Greensboro, Greensboro, NC, USA
-Joanna F. DeFranco, Software Engineering, The Pennsylvania State University, Malvern, PA, USA
-Jeffrey Voas, NIST, USA
-Adapted from:
-https://www.computer.org/csdl/magazine/co/2023/07/10154234/1O1wTOn6ynC
-Based on the text, mark the statements below as true (T) or false (F).
-(  ) Deepfakes are circumscribed to certain areas of action.
-(  ) The sole aim of deepfake technology is to spread misinformation.
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-(  ) Evidence shows that even high-ranking executives can be easy targets to vishing techniques.
-The statements are, respectively:
-
-- **A)** T;F;F;
-- **B)** T;F;T;
-- **C)** F;T;T;
-- **D)** F;T;F;
-- **E)** F;F;T. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> (F) Deepfakes are circumscribed to certain areas of action.
-> (F) Deepfakes estão circunscritos a certas áreas de atuação.
-> Falsa. Deepfakes não estão limitados a certas áreas de atuação, mas podem ser usados em diversos contextos, como
-> política, entretenimento, jornalismo, etc.
-> (F) The sole aim of deepfake technology is to spread misinformation.
-> (F) O único objetivo da tecnologia deepfake é espalhar desinformação.
-> Falsa. A tecnologia deepfake não tem um único objetivo, mas pode ter diversas finalidades, tanto benignas quanto
-> maliciosas. Por exemplo, pode ser usada para criar efeitos especiais, dublagem, sátira, etc.
-> (V) Evidence shows that even high-ranking executives can be easy targets to vishing techniques.
-> (V) Evidências mostram que até executivos de alto escalão podem ser alvos fáceis de técnicas de vishing.
-> Verdadeira. Evidências mostram que executivos de alto escalão podem ser vítimas de vishing, que é uma forma de
-> engenharia social que usa voz sintética para enganar as pessoas. Por exemplo, em 2019, um executivo de uma empresa
-> britânica foi enganado por um falso chefe que usou uma voz gerada por inteligência artificial para pedir uma
-> transferência urgente de 243 mil dólares.
-> The statements are, respectively:
-> As afirmações são, respectivamente:
-> (A) T;F;F; - F;F;V;
-> (B) T;F;T; - V; F; V;
-> (C) F;T;T; - F; V; V;
-> (D) F;T;F; - F; V; F;
-> (E) F;F;T. - F; F; V;
-> GABARITO: E
-
-### Q33 · #4001469285 · FGV Agente da Fiscalização - TI (TCE SP) 2023 · sem resposta
-
-*Tribunal de Contas do Estado de São Paulo* · p. 97
-
-READ THE TEXT AND ANSWER QUESTION:
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-Is It Live, or Is It Deepfake?
-It’s been four decades since society was in awe of the quality of recordings available from a cassette recorder tape. Today we
-have something new to be in awe of: deepfakes. Deepfakes include hyperrealistic videos that use artificial intelligence (AI) to
-create fake digital content that looks and sounds real. The word is a portmanteau of “deep learning” and “fake.” Deepfakes
-are everywhere: from TV news to advertising, from national election campaigns to wars between states, and from
-cybercriminals’ phishing campaigns to insurance claims that fraudsters file. And deepfakes come in all shapes and sizes —
-videos, pictures, audio, text, and any other digital material that can be manipulated with AI. One estimate suggests that
-deepfake content online is growing at the rate of 400% annually.
-There appear to be legitimate uses of deepfakes, such as in the medical industry to improve the diagnostic accuracy of AI
-algorithms in identifying periodontal disease or to help medical professionals create artificial patients (from real patient data)
-to safely test new diagnoses and treatments or help physicians make medical decisions. Deepfakes are also used to entertain,
-as seen recently on America’s Got Talent, and there may be future uses where deepfake could help teachers address the
-personal needs and preferences of specific students.
-Unfortunately, there is also the obvious downside, where the most visible examples represent malicious and illegitimate uses.
-Examples already exist.
-Deepfakes also involve voice phishing, also known as vishing, which has been among the most common techniques for
-cybercriminals. This technique involves using cloned voices over the phone to exploit the victim’s professional or personal
-relationships by impersonating trusted individuals. In March 2019, cybercriminals were able to use a deepfake to fool the CEO
-of a U.K.-based energy firm into making a US$234,000 wire transfer. The British CEO who was victimized thought that the
-person speaking on the phone was the chief executive of the firm’s German parent company. The deepfake caller asked him
-to transfer the funds to a Hungarian supplier within an hour, emphasizing that the matter was extremely urgent. The
-fraudsters used AI-based software to successfully imitate the German executive’s voice. […]
-What can be done to combat deepfakes? Could we create deepfake detectors? Or create laws or a code of conduct that
-probably would be ignored?
-There are tools that can analyze the blood flow in a subject’s face and then compare it to human blood flow activity to
-detect a fake. Also, the European Union is working on addressing manipulative behaviors.
-There are downsides to both categories of solutions, but clearly something needs to be done to build trust in this emerging
-and disruptive technology. The problem isn’t going away. It is only increasing.
-Authors
-Nit Kshetri, Bryan School of Business and Economics, University of North Carolina at Greensboro, Greensboro, NC, USA
-Joanna F. DeFranco, Software Engineering, The Pennsylvania State University, Malvern, PA, USA
-Jeffrey Voas, NIST, USA
-Adapted from:
-https://www.computer.org/csdl/magazine/co/2023/07/10154234/1O1wTOn6ynC
-In the 1ˢᵗ sentence (“It’s been four decades since society was in awe of the quality of recordings available from a cassette
-recorder tape”), the reaction of society is described as being one of:
-
-- **A)** woe;
-- **B)** mishap;
-- **C)** sorrow;
-- **D)** wonder; ✅
-- **E)** distress.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> Dica: Numa questão como essa, nem precisa você ir ao texto. Observe que quase todas as opções são sinônimas entre
-> si, a única que é o oposto delas é a resposta do gabarito.
-> A palavra "awe" significa "admiração", "espanto" ou "assombro", e indica uma reação de surpresa e encantamento
-> diante de algo impressionante ou extraordinário. Portanto, o termo mais adequado para descrever essa reação é
-> "maravilha", que tem o mesmo sentido. As outras alternativas são incorretas, pois têm conotações negativas que não
-> correspondem ao contexto da frase. Não faz sentido usar palavras negativas para descrever a reação da sociedade às
-> gravações em fita cassete, que eram uma novidade tecnológica positiva na época.
-> GABARITO: D
-
-### Q34 · #4001469286 · FGV Agente da Fiscalização - TI (TCE SP) 2023 · sem resposta
-
-*Tribunal de Contas do Estado de São Paulo* · p. 99
-
-READ THE TEXT AND ANSWER QUESTION:
-Is It Live, or Is It Deepfake?
-It’s been four decades since society was in awe of the quality of recordings available from a cassette recorder tape. Today we
-have something new to be in awe of: deepfakes. Deepfakes include hyperrealistic videos that use artificial intelligence (AI) to
-create fake digital content that looks and sounds real. The word is a portmanteau of “deep learning” and “fake.” Deepfakes
-are everywhere: from TV news to advertising, from national election campaigns to wars between states, and from
-cybercriminals’ phishing campaigns to insurance claims that fraudsters file. And deepfakes come in all shapes and sizes —
-videos, pictures, audio, text, and any other digital material that can be manipulated with AI. One estimate suggests that
-deepfake content online is growing at the rate of 400% annually.
-There appear to be legitimate uses of deepfakes, such as in the medical industry to improve the diagnostic accuracy of AI
-algorithms in identifying periodontal disease or to help medical professionals create artificial patients (from real patient data)
-to safely test new diagnoses and treatments or help physicians make medical decisions. Deepfakes are also used to entertain,
-as seen recently on America’s Got Talent, and there may be future uses where deepfake could help teachers address the
-personal needs and preferences of specific students.
-Unfortunately, there is also the obvious downside, where the most visible examples represent malicious and illegitimate uses.
-Examples already exist.
-Deepfakes also involve voice phishing, also known as vishing, which has been among the most common techniques for
-cybercriminals. This technique involves using cloned voices over the phone to exploit the victim’s professional or personal
-relationships by impersonating trusted individuals. In March 2019, cybercriminals were able to use a deepfake to fool the CEO
-of a U.K.-based energy firm into making a US$234,000 wire transfer. The British CEO who was victimized thought that the
-person speaking on the phone was the chief executive of the firm’s German parent company. The deepfake caller asked him
-to transfer the funds to a Hungarian supplier within an hour, emphasizing that the matter was extremely urgent. The
-fraudsters used AI-based software to successfully imitate the German executive’s voice. […]
-What can be done to combat deepfakes? Could we create deepfake detectors? Or create laws or a code of conduct that
-probably would be ignored?
-There are tools that can analyze the blood flow in a subject’s face and then compare it to human blood flow activity to
-detect a fake. Also, the European Union is working on addressing manipulative behaviors.
-There are downsides to both categories of solutions, but clearly something needs to be done to build trust in this emerging
-and disruptive technology. The problem isn’t going away. It is only increasing.
-Authors
-Nit Kshetri, Bryan School of Business and Economics, University of North Carolina at Greensboro, Greensboro, NC, USA
-Joanna F. DeFranco, Software Engineering, The Pennsylvania State University, Malvern, PA, USA
-Jeffrey Voas, NIST, USA
-Adapted from:
-https://www.computer.org/csdl/magazine/co/2023/07/10154234/1O1wTOn6ynC
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-When the authors refer to the use of deepfake in education (2ⁿᵈ paragraph), they state that ultimately teachers may find it:
-
-- **A)** suitable; ✅
-- **B)** dubious;
-- **C)** harmful;
-- **D)** threatening;
-- **E)** questionable.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> (A) suitable; - adequado;
-> suitable= adequado, apropriado, conveniente, satisfatório
-> Correta. O texto diz que pode haver usos futuros onde o deepfake poderia ajudar os professores a atender às
-> necessidades e preferências pessoais de alunos específicos. Portanto, é correto concluir que os autores afirmam que,
-> em última análise, os professores podem achar isso apropriado. Isso indica uma reação de aprovação e conformidade
-> diante de algo que atende às expectativas ou necessidades.
-> (B) dubious; - duvidoso;
-> (C) harmful; - prejudicial;
-> (D) threatening; - ameaçador;
-> (E) questionable. – questionável;
-> Dica: Numa questão como essa, nem precisa você ir ao texto. Observe que quase todas as opções expressam algo
-> negativo, a única que é o oposto delas é a resposta do gabarito.
-> GABARITO: A
-
-### Q35 · #4001469287 · FGV Agente da Fiscalização - TI (TCE SP) 2023 · sem resposta
-
-*Tribunal de Contas do Estado de São Paulo* · p. 100
-
-READ THE TEXT AND ANSWER QUESTION:
-Is It Live, or Is It Deepfake?
-It’s been four decades since society was in awe of the quality of recordings available from a cassette recorder tape. Today we
-have something new to be in awe of: deepfakes. Deepfakes include hyperrealistic videos that use artificial intelligence (AI) to
-create fake digital content that looks and sounds real. The word is a portmanteau of “deep learning” and “fake.” Deepfakes
-are everywhere: from TV news to advertising, from national election campaigns to wars between states, and from
-cybercriminals’ phishing campaigns to insurance claims that fraudsters file. And deepfakes come in all shapes and sizes —
-videos, pictures, audio, text, and any other digital material that can be manipulated with AI. One estimate suggests that
-deepfake content online is growing at the rate of 400% annually.
-There appear to be legitimate uses of deepfakes, such as in the medical industry to improve the diagnostic accuracy of AI
-algorithms in identifying periodontal disease or to help medical professionals create artificial patients (from real patient data)
-to safely test new diagnoses and treatments or help physicians make medical decisions. Deepfakes are also used to entertain,
-as seen recently on America’s Got Talent, and there may be future uses where deepfake could help teachers address the
-personal needs and preferences of specific students.
-Unfortunately, there is also the obvious downside, where the most visible examples represent malicious and illegitimate uses.
-Examples already exist.
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-Deepfakes also involve voice phishing, also known as vishing, which has been among the most common techniques for
-cybercriminals. This technique involves using cloned voices over the phone to exploit the victim’s professional or personal
-relationships by impersonating trusted individuals. In March 2019, cybercriminals were able to use a deepfake to fool the CEO
-of a U.K.-based energy firm into making a US$234,000 wire transfer. The British CEO who was victimized thought that the
-person speaking on the phone was the chief executive of the firm’s German parent company. The deepfake caller asked him
-to transfer the funds to a Hungarian supplier within an hour, emphasizing that the matter was extremely urgent. The
-fraudsters used AI-based software to successfully imitate the German executive’s voice. […]
-What can be done to combat deepfakes? Could we create deepfake detectors? Or create laws or a code of conduct that
-probably would be ignored?
-There are tools that can analyze the blood flow in a subject’s face and then compare it to human blood flow activity to
-detect a fake. Also, the European Union is working on addressing manipulative behaviors.
-There are downsides to both categories of solutions, but clearly something needs to be done to build trust in this emerging
-and disruptive technology. The problem isn’t going away. It is only increasing.
-Authors
-Nit Kshetri, Bryan School of Business and Economics, University of North Carolina at Greensboro, Greensboro, NC, USA
-Joanna F. DeFranco, Software Engineering, The Pennsylvania State University, Malvern, PA, USA
-Jeffrey Voas, NIST, USA
-Adapted from:
-https://www.computer.org/csdl/magazine/co/2023/07/10154234/1O1wTOn6ynC
-In the question “Or create laws or a code of conduct that probably would be ignored?” (5ᵗʰ paragraph), the authors imply
-that these laws and code of conduct may be:
-
-- **A)** implemented;
-- **B)** overlooked; ✅
-- **C)** sustained;
-- **D)** imposed;
-- **E)** revised.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> (A) implemented; - implementados;
-> Errada. Um sinônimo dessa palavra é executed (executado). Ex: The government has implemented a new policy to
-> reduce pollution (O governo tem executado uma nova política para reduzir a poluição).
-> (B) overlooked; - desconsiderados;
-> What can be done to combat deepfakes? Could we create deepfake detectors? Or create laws or a code of conduct
-> that probably would be ignored?
-> O que pode ser feito para combater os deepfakes? Poderíamos criar detectores de deepfake? Ou criar leis ou um
-> código de conduta que provavelmente seriam ignorados?
-> Overlooked = desconsiderado, ignorado, desprezado, esquecido = Ignored
-> Correta. Ambas as palavras indicam uma reação de indiferença e negligência diante de algo que não se considera
-> importante ou relevante. Portanto, os autores sugerem que essas leis e código de conduta podem ser
-> "desconsiderados".
-> (C) sustained; - mantidos;
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> Errada. Um sinônimo dessa palavra é maintained (mantido). Ex: The judge praised the lawyer for his well-maintained
-> arguments and evidence. (O juiz elogiou o advogado por seus argumentos e provas bem mantidos).
-> (D) imposed; - impostos;
-> Errada. Um sinônimo dessa palavra é enforced (imposto). Ex: The enforced law caused a lot of protests and riots
-> among the people who opposed it. (A lei imposta causou muitos protestos e tumultos entre as pessoas que a
-> opuseram).
-> (E) revised. - revisados.
-> Errada. Um sinônimo dessa palavra é reviewed (revisado). Ex: The student revised his essay before submitting it. (O
-> aluno revisou sua redação antes de enviá-la).
-> GABARITO: B
-
-### Q36 · #4001469288 · FGV Agente da Fiscalização - TI (TCE SP) 2023 · sem resposta
-
-*Tribunal de Contas do Estado de São Paulo* · p. 102
-
-READ THE TEXT AND ANSWER QUESTION:
-Is It Live, or Is It Deepfake?
-It’s been four decades since society was in awe of the quality of recordings available from a cassette recorder tape. Today we
-have something new to be in awe of: deepfakes. Deepfakes include hyperrealistic videos that use artificial intelligence (AI) to
-create fake digital content that looks and sounds real. The word is a portmanteau of “deep learning” and “fake.” Deepfakes
-are everywhere: from TV news to advertising, from national election campaigns to wars between states, and from
-cybercriminals’ phishing campaigns to insurance claims that fraudsters file. And deepfakes come in all shapes and sizes —
-videos, pictures, audio, text, and any other digital material that can be manipulated with AI. One estimate suggests that
-deepfake content online is growing at the rate of 400% annually.
-There appear to be legitimate uses of deepfakes, such as in the medical industry to improve the diagnostic accuracy of AI
-algorithms in identifying periodontal disease or to help medical professionals create artificial patients (from real patient data)
-to safely test new diagnoses and treatments or help physicians make medical decisions. Deepfakes are also used to entertain,
-as seen recently on America’s Got Talent, and there may be future uses where deepfake could help teachers address the
-personal needs and preferences of specific students.
-Unfortunately, there is also the obvious downside, where the most visible examples represent malicious and illegitimate uses.
-Examples already exist.
-Deepfakes also involve voice phishing, also known as vishing, which has been among the most common techniques for
-cybercriminals. This technique involves using cloned voices over the phone to exploit the victim’s professional or personal
-relationships by impersonating trusted individuals. In March 2019, cybercriminals were able to use a deepfake to fool the CEO
-of a U.K.-based energy firm into making a US$234,000 wire transfer. The British CEO who was victimized thought that the
-person speaking on the phone was the chief executive of the firm’s German parent company. The deepfake caller asked him
-to transfer the funds to a Hungarian supplier within an hour, emphasizing that the matter was extremely urgent. The
-fraudsters used AI-based software to successfully imitate the German executive’s voice. […]
-What can be done to combat deepfakes? Could we create deepfake detectors? Or create laws or a code of conduct that
-probably would be ignored?
-There are tools that can analyze the blood flow in a subject’s face and then compare it to human blood flow activity to
-detect a fake. Also, the European Union is working on addressing manipulative behaviors.
-There are downsides to both categories of solutions, but clearly something needs to be done to build trust in this emerging
-and disruptive technology. The problem isn’t going away. It is only increasing.
-Authors
-Nit Kshetri, Bryan School of Business and Economics, University of North Carolina at Greensboro, Greensboro, NC, USA
-Joanna F. DeFranco, Software Engineering, The Pennsylvania State University, Malvern, PA, USA
-Jeffrey Voas, NIST, USA
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-Adapted from:
-https://www.computer.org/csdl/magazine/co/2023/07/10154234/1O1wTOn6ynC
-The word “downsides” in “There are downsides to both categories” (7ᵗʰ paragraph) means:
-
-- **A)** backgrounds;
-- **B)** countdowns;
-- **C)** drawbacks; ✅
-- **D)** backshifts;
-- **E)** sidelights.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> (A) backgrounds; - fundos;
-> Errada. Um dos seus sinônimos é context (contexto). Ex:  The context of the story is very important to understand its
-> meaning. (O contexto da história é muito importante para entender seu significado).
-> (B) countdowns; - contagens regressivas;
-> Errada. Um dos seus sinônimos na linguagem figurada é prepare for (se preparar para). Ex: She had to prepare for the
-> exam by studying hard. (Ela tinha que se preparar para o exame estudando muito).
-> (C) drawbacks; - desvantagens;
-> “There are downsides to both categories”
-> "Há desvantagens para ambas as categorias de soluções"
-> downsides = desvantagens, aspectos negativos, inconvenientes = drawbacks
-> Correta. Ambas as palavras indicam os problemas ou dificuldades que podem surgir de uma situação ou escolha.
-> (D) backshifts; - retrocessos;
-> Errada. Um dos seus sinônimos é  reversal (reversão). Ex: The court ordered a reversal of the previous decision (O
-> tribunal ordenou uma reversão da decisão anterior).
-> (E) sidelights. – informações adicionais.
-> Errada. Um dos seus sinônimos na linguagem figurada é insight (perspectiva). Ex: The research offers some new
-> insights into the causes of the disease. (A pesquisa oferece algumas novas perspectivas sobre as causas da doença.
-> GABARITO: C
-> Gestão Governamental – Seplag Niterói - FGV - 2024
->  Embarking on the ESG journey
-> Texto  8
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> Efforts to mitigate the accelerating effects of climate change and address perceived historical
-> social inequities are two powerful issues driving change globally. These movements have
-> enhanced awareness of how all organizations impact, influence, and interact with society and
-> the environment.
-> They also have spurred organizations to better recognize and manage ESG risks (i.e., risks
-> associated with how organizations operate in respect to their impact on the world around
-> them). This broad risk category includes areas that are dynamic and often driven by factors that
-> can be difficult to measure objectively, such as inclusion, ethical behavior, corporate culture,
-> and embracing sustainability across the organization.
-> Still, there is growing urgency for organizations to understand and manage ESG risks,
-> particularly as investors and regulators focus on organizations producing high-quality reporting
-> on sustainability efforts. What’s more, that pressure is being reflected increasingly in executive
-> performance as more organizations tie incentive compensation metrics to ESG goals.
-> […]
-
-### Q37 · #4001875359 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão Governamental (Pref Niterói/RJ) 2024 · sem resposta
-
-*Prefeitura de Niterói (RJ)* · p. 107
-
-Text I
-
-Embarking on the ESG journey
-
-Efforts to mitigate the accelerating effects of climate change and address perceived historical social inequities are two
-powerful issues driving change globally. These movements have enhanced awareness of how all organizations impact,
-influence, and interact with society and the environment.
-They also have spurred organizations to better recognize and manage ESG risks (i.e., risks associated with how
-organizations operate in respect to their impact on the world around them). This broad risk category includes areas that are
-dynamic and often driven by factors that can be difficult to measure objectively, such as inclusion, ethical behavior, corporate
-culture, and embracing sustainability across the organization.
-Still, there is growing urgency for organizations to understand and manage ESG risks, particularly as investors and regulators
-focus on organizations producing high-quality reporting on sustainability efforts. What’s more, that pressure is being
-reflected increasingly in executive performance as more organizations tie incentive compensation metrics to ESG goals.
-Additional risk areas associated with ESG are varied and can include reliance on third-party data, potential reputational
-damage from faulty reporting, and the real possibility that an organization’s explicit commitments to meet specific
-sustainability goals could grow into a material weakness.
-As ESG reporting becomes increasingly common, it should be treated with the same care as financial reporting.
-Organizations need to recognize that ESG reporting must be built on a strategically crafted system of internal controls and
-accurately reflect how an organization’s ESG efforts relate to each other, the organization’s finances, and value creation. […]
-Seeking out objective assurance on all ESG-related risk management processes from a qualified, independent, and properly
-resourced internal audit function should be part of any ESG strategy.
-Adapted from: https://www.theiia.org/globalassets/documents/ communications/2021/june/white-paper-internal-audits-role-
-in-esg-reporting.pdf
-Based on Text I, mark the statements below as true (T) or false (F).
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-(   ) Social inequalities have prevented endeavors toward change in ESG.
-(   ) The standards for ESG reporting should be less rigid than those for financial reporting.
-(   ) Proper internal auditing requires precise ESG reporting.
-The statements are, respectively,
-
-- **A)** T – F – T.
-- **B)** F – F – T. ✅
-- **C)** F – T – T.
-- **D)** T – F – F.
-- **E)** T – T – F.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> (F) Social inequalities have prevented endeavors toward change in ESG.
-> (F) As desigualdades sociais impediram os esforços para mudanças no ESG.
->
-> Falsa. O texto menciona que os esforços para mitigar as mudanças climáticas e abordar as desigualdades
-> sociais históricas percebidas estão impulsionando mudanças globais. Isso significa que essas desigualdades não
-> impediram os esforços, mas sim os incentivaram.
->
-> (F) The standards for ESG reporting should be less rigid than those for financial reporting.
-> (F) Os padrões para relatórios ESG devem ser menos rígidos do que os para relatórios financeiros.
->
-> Falsa. O texto afirma que a elaboração de relatórios ESG deve ser tratada com o mesmo cuidado que a
-> elaboração de relatórios financeiros. Portanto, os padrões não devem ser menos rígidos.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
->
-> (T) Proper internal auditing requires precise ESG reporting.
-> (V) A auditoria interna adequada requer relatórios ESG precisos.
->
-> Verdadeira. O texto sugere que a auditoria interna deve buscar uma garantia objetiva sobre todos os processos
-> de gestão de riscos relacionados ao ESG, o que implica a necessidade de relatórios ESG precisos.
->
-> The statements are, respectively,
-> As afirmações são, respectivamente,
->
-> (A) T–F–T.
-> (B) F–F–T. – F – F - V
-> (C) F–T–T.
-> (D) T–F–F.
-> (E) T–T–F.
->
-> GABARITO: B
+## Formação de frases: ordem canônica (SVO/SVC), orações compostas (FANBOYS) e 4 inversões (1)
 
 ### Q38 · #4001875368 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão Governamental (Pref Niterói/RJ) 2024 · sem resposta
 
@@ -2395,8 +2773,6 @@ They also have spurred organizations to better recognize and manage ESG risks (i
 operate in respect to their impact on the world around them). This broad risk category includes areas that are dynamic and
 often driven by factors that can be difficult to measure objectively, such as inclusion, ethical behavior, corporate culture, and
 embracing sustainability across the organization.
-
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 
 Still, there is growing urgency for organizations to understand and manage ESG risks, particularly as investors and regulators
 focus on organizations producing high-quality reporting on sustainability efforts. What’s more, that pressure is being
@@ -2431,7 +2807,6 @@ Gabarito: **E**
 > (A) preposition. – preposição
 > Errada. Preposições são palavras que indicam a relação entre outras palavras em uma frase, como "in", "on",
 > "at".
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
 >
 > A letra B está incorreta.
 > (B) adverb. – advérbio
@@ -2452,383 +2827,49 @@ Gabarito: **E**
 >
 > GABARITO: E
 
-### Q39 · #4001875374 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão Governamental (Pref Niterói/RJ) 2024 · sem resposta
-
-*Prefeitura de Niterói (RJ)* · p. 111
-
-Text I
-Embarking on the ESG journey
-Efforts to mitigate the accelerating effects of climate change and address perceived historical social inequities are two
-powerful issues driving change globally. These movements have enhanced awareness of how all organizations impact,
-influence, and interact with society and the environment.
-They also have spurred organizations to better recognize and manage ESG risks (i.e., risks associated with how organizations
-operate in respect to their impact on the world around them). This broad risk category includes areas that are dynamic and
-often driven by factors that can be difficult to measure objectively, such as inclusion, ethical behavior, corporate culture, and
-embracing sustainability across the organization.
-Still, there is growing urgency for organizations to understand and manage ESG risks, particularly as investors and regulators
-focus on organizations producing high-quality reporting on sustainability efforts. What’s more, that pressure is being
-reflected increasingly in executive performance as more organizations tie incentive compensation metrics to ESG goals.
-Additional risk areas associated with ESG are varied and can include reliance on third-party data, potential reputational
-damage from faulty reporting, and the real possibility that an organization’s explicit commitments to meet specific
-sustainability goals could grow into a material weakness.
-As ESG reporting becomes increasingly common, it should be treated with the same care as financial reporting. Organizations
-need to recognize that ESG reporting must be built on a strategically crafted system of internal controls and accurately reflect
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-how an organization’s ESG efforts relate to each other, the organization’s finances, and value creation. […] Seeking out
-objective assurance on all ESG-related risk management processes from a qualified, independent, and properly resourced
-internal audit function should be part of any ESG strategy.
-Adapted from: https://www.theiia.org/globalassets/documents/ communications/2021/june/white-paper-internal-audits-role-
-in-esg-reporting.pdf
-When the text informs that the efforts have “spurred organizations” (2ⁿᵈ paragraph), this means that the organizations have
-been
-
-- **A)** threatened.
-- **B)** prompted. ✅
-- **C)** hindered.
-- **D)** thwarted.
-- **E)** curbed.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vamos à avaliação da solução em cada alternativa
-> A letra A está incorreta.
-> Errada. Um sinônimo de “threatened” é “intimidated” (intimidaram). Ex: The new management policies threatened the
-> workers. (As novas políticas de gestão ameaçaram os trabalhadores.)
-> A letra B está correta.
-> Certa. "Spurred" significa “incentivar ou estimular”, o que é sinônimo de "prompted".
-> A letra C está incorreta.
-> Errada. Um sinônimo de “hindered” é “obstructed” (obstruídas). Ex: The heavy traffic hindered our timely arrival at the
-> meeting. (O trânsito intenso dificultou nossa chegada à reunião no horário previsto.)
-> A letra D está incorreta.
-> Errada. Um sinônimo de “thwarted” é “foiled” (frustradas). Ex: Unforeseen circumstances thwarted their plans.
-> (Circunstâncias imprevistas frustraram seus planos.)
-> A letra E está incorreta.
-> Errada. Um sinônimo de “curbed” é “restrained” (restritas). Ex: The new regulations curbed the company's ability to
-> expand. (As novas regulamentações contiveram a capacidade da empresa de expandir.)
-
-### Q40 · #4001875380 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão Governamental (Pref Niterói/RJ) 2024 · sem resposta
-
-*Prefeitura de Niterói (RJ)* · p. 112
-
-Text I
-
-Embarking on the ESG journey
-
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-Efforts to mitigate the accelerating effects of climate change and address perceived historical social inequities are two
-powerful issues driving change globally. These movements have enhanced awareness of how all organizations impact,
-influence, and interact with society and the environment.
-
-They also have spurred organizations to better recognize and manage ESG risks (i.e., risks associated with how organizations
-operate in respect to their impact on the world around them). This broad risk category includes areas that are dynamic and
-often driven by factors that can be difficult to measure objectively, such as inclusion, ethical behavior, corporate culture, and
-embracing sustainability across the organization.
-
-Still, there is growing urgency for organizations to understand and manage ESG risks, particularly as investors and regulators
-focus on organizations producing high-quality reporting on sustainability efforts. What’s more, that pressure is being
-reflected increasingly in executive performance as more organizations tie incentive compensation metrics to ESG goals.
-
-Additional risk areas associated with ESG are varied and can include reliance on third-party data, potential reputational
-damage from faulty reporting, and the real possibility that an organization’s explicit commitments to meet specific
-sustainability goals could grow into a material weakness.
-
-As ESG reporting becomes increasingly common, it should be treated with the same care as financial reporting. Organizations
-need to recognize that ESG reporting must be built on a strategically crafted system of internal controls and accurately reflect
-how an organization’s ESG efforts relate to each other, the organization’s finances, and value creation. […] Seeking out
-objective assurance on all ESG-related risk management processes from a qualified, independent, and properly resourced
-internal audit function should be part of any ESG strategy.
-
-Adapted from: https://www.theiia.org/globalassets/documents/ communications/2021/june/white-paper-internal-audits-role-
-in-esg-reporting.pdf
-
-The opposite of the adjective in “faulty reporting” (4ᵗʰ paragraph) is
-
-- **A)** frail.
-- **B)** fickle.
-- **C)** flimsy.
-- **D)** fallible.
-- **E)** flawless. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Erradas. Todas as opções acima são sinônimas entre si, assim como são sinônimas de “faulty”. A questão pede
-> que você escolha a opção que tem um significado oposto.
->
-> (E) flawless. - impecável.
-> Certa. A palavra “flawless” (impecável) significa “sem falhas ou perfeito”, o que é o oposto direto de “faulty”
-> (falho).
->
-> GABARITO: E
-
-### Q41 · #4001875386 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão Governamental (Pref Niterói/RJ) 2024 · sem resposta
-
-*Prefeitura de Niterói (RJ)* · p. 114
-
-Text I
-
-Embarking on the ESG journey
-
-Efforts to mitigate the accelerating effects of climate change and address perceived historical social inequities are two
-powerful issues driving change globally. These movements have enhanced awareness of how all organizations impact,
-influence, and interact with society and the environment.
-
-They also have spurred organizations to better recognize and manage ESG risks (i.e., risks associated with how organizations
-operate in respect to their impact on the world around them). This broad risk category includes areas that are dynamic and
-often driven by factors that can be difficult to measure objectively, such as inclusion, ethical behavior, corporate culture, and
-embracing sustainability across the organization.
-
-Still, there is growing urgency for organizations to understand and manage ESG risks, particularly as investors and regulators
-focus on organizations producing high-quality reporting on sustainability efforts. What’s more, that pressure is being
-reflected increasingly in executive performance as more organizations tie incentive compensation metrics to ESG goals.
-
-Additional risk areas associated with ESG are varied and can include reliance on third-party data, potential reputational
-damage from faulty reporting, and the real possibility that an organization’s explicit commitments to meet specific
-sustainability goals could grow into a material weakness.
-
-As ESG reporting becomes increasingly common, it should be treated with the same care as financial reporting. Organizations
-need to recognize that ESG reporting must be built on a strategically crafted system of internal controls and accurately reflect
-how an organization’s ESG efforts relate to each other, the organization’s finances, and value creation. […] Seeking out
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-objective assurance on all ESG-related risk management processes from a qualified, independent, and properly resourced
-internal audit function should be part of any ESG strategy.
-
-Adapted from: https://www.theiia.org/globalassets/documents/ communications/2021/june/white-paper-internal-audits-role-
-in-esg-reporting.pdf
-
-The text concludes with a
-
-- **A)** protest.
-- **B)** warning.
-- **C)** complaint.
-- **D)** suggestion. ✅
-- **E)** admonishment.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vamos as alternativas:
-> A letra A está incorreta.
-> (A) protest. - protesto.
->
-> Errada. O texto não termina com uma manifestação contra algo.
-> A letra B está incorreta.
-> (B) warning. - aviso.
->
-> Errada. O texto não termina com um aviso.
-> A letra C está incorreta.
-> (C) complaint. - reclamação.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
->
-> Errada. O texto não termina com uma reclamação.
-> A letra D está correta.
-> (D) suggestion. - sugestão.
->
-> As ESG reporting becomes increasingly common, it should be treated with the same care as financial
-> reporting.
-> À medida que os relatórios ESG se tornam cada vez mais comuns, eles devem ser tratados com o mesmo
-> cuidado que os relatórios financeiros.
->
-> Certa. No contexto da frase que inicia o último parágrafo do texto, o uso de "should" indica uma recomendação
-> ou sugestão forte sobre como algo deve ser feito. Aqui, a frase sugere que, à medida que os relatórios ESG se
-> tornam mais comuns, eles devem ser tratados com o mesmo cuidado que os relatórios financeiros.
-> A letra E está incorreta.
-> (E) admonishment. - advertência.
-> Errada. O texto não termina com uma advertência.
-> GABARITO: D
-> 3.9 Quadros de Vocabulários e Sinônimos - FGV - Teoria
-> Vocabulários
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> Vocabulário
-> Tradução
-> avoid
-> evitar
-> blaze
-> incêndio
-> blessing
-> benção
-> challenge
-> desafio, desafiar
-> customer
-> cliente, consumidor
-> curb
-> restringir, limitar, parar
-> development
-> desenvolvimento
-> goal
-> meta, objetivo, alvo
-> gun
-> arma de fogo
-> issue
-> questão, problema, assunto
-> jail term
-> pena de prisão, sentença
-> lawsuit
-> ação judicial, processo
-> lawyer
-> advogado
-> live
-> viver, morar, vivo
-> management
-> gestão, administração
-> overcrowding
-> super-lotado
-> prosecute
-> processar
-> resource
-> fonte
-> shout
-> gritar, berrar
-> steal
-> roubar
-> strength
-> força, resistência, ponto forte
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> surrender
-> entregar-se, render-se
-> surveillance
-> vigilância, fiscalização
-> tool
-> ferramenta, instrumento
-> tough
-> difícil
-> trick into
-> aliciar, enganar, lograr, instigar
-> warn
-> avisar
-> weather
-> condições climáticas, tempo, clima
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> Vocabulário
-> Sinônimo
-> avoid
-> prevent
-> blaze
-> fire
-> blessing
-> approval, benefit
-> challenge
-> difficult task
-> customer
-> client
-> curb
-> stop, limit, restrict
-> goal
-> purpose
-> gun
-> handgun
-> jail term
-> sentence, penalty
-> lawsuit
-> case
-> lawyer
-> attorney
-> live
-> reside
-> management
-> supervision
-> miscreant
-> criminal, offender
-> overcrowding
-> excessively crowd
-> prosecute
-> take to court
-> require
-> […]
-
-## Conjunções, adjetivos, advérbios e afixos: mapa de cobrança (45 questões do PDF 3 — 43 FGV) (1)
-
-### Q4 · #4001800404 · FGV Professor de Educação Básica - Professor Regente - Letras - Inglês (SEDUC TO) 2023 · sem resposta
-
-*Secretaria da Administração do Estado do Tocantins* · p. 30
-
-Read Text VI and answer question.
-Text VI
-3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
-
-https://www.glasbergen.com/image-search/cartoons/search/ALPHABET%20SOUP/page/2
-The adverb “really” in the first sentence indicates
-
-- **A)** time.
-- **B)** place.
-- **C)** intensity. ✅
-- **D)** negation.
-- **E)** frequency.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vamos à solução por alternativas.
-> A letra A está incorreta.
-> Errada. Um advérbio de tempo é uma palavra que indica quando, por quanto tempo ou com que frequência algo
-> acontece. Exemplos: agora (now), ontem (yesterday).
-> A letra B está incorreta.
-> Errada. Um advérbio de lugar é uma palavra que indica onde algo acontece. Exemplos: aqui (here), lá (there).
-> A letra C está correta.
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> Certa. Um advérbio de intensidade é uma palavra que modifica um adjetivo, um verbo ou outro advérbio, expressando
-> o grau ou a quantidade de algo. Neste caso, o advérbio "muita" modifica o adjetivo "fome", indicando que o menino
-> tem um alto nível de fome.
-> A letra D está incorreta.
-> Errada. Um advérbio de negação é uma palavra que nega ou contradiz algo. Exemplos: não (no), jamais (never).
-> A letra E está incorreta.
-> Errada. Um advérbio de frequência é uma palavra que indica com que frequência algo acontece. Exemplos: sempre
-> (always), às vezes (sometimes).
-> 3.4 Prefixos - Teoria
-> Os Prefixos (Prefixes) são letras extras que são adicionadas no início das palavras e quando isto
-> acontece, mudam o significado delas. Observe alguns exemplos dos prefixos mais usados na
-> Língua Inglesa:
-> The unhappy and impolite child returns from the preschool with his shoes untied.
-> A criança infeliz e mal-educada volta da pré-escola com seus sapatos desamarrados.
-> The dishonest scuba diver misbehaved underwater.
-> O mergulhador desonesto se comportou mal embaixo d’água.
-> The employee was unable to unlock the door and redo the job.
-> 
-> Para assistir ao vídeo correspondente, acesse o LDI.
-> Prefixos
-> Prefixo
-> Significado
-> DIS
-> negação, reverter ação
-> MIS
->   erradamente
-> PRE
->   antes
-> RE
-> novamente
-> UN
-> negação, oposição
-> UNDER
-> abaixo
-> 3. Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos - FGV
->
-> O funcionário foi incapaz de destrancar a porta e refazer o trabalho.
-> His decision was unfair and unacceptable.
-> A decisão dele foi injusta e inaceitável.
-> The unwanted approval of men is exhausting to deal with. (The Guardian)
-> A aprovação indesejada de homens é algo cansativo de se lidar.
-> Outros prefixos e seus exemplos:
-> 3.5 Sufixos - Teoria
-> Os sufixos (suffixes) na Língua Inglesa têm a função similar que os sufixos na Língua
-> Portuguesa. São o oposto dos prefixos. Eles são adicionados ao final das palavras e modificam os
-> seus significados. Mas, por que aprender sobre os sufixos? Pois eles são de grande importância,
-> A (falta de)
-> amoral (falta de moral), atheist (ateu)
-> […]
-
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)]] | #4001379304 | curadoria |
+| 2 | [[P1 - Língua Inglesa#Advérbios: funções, tipos, inversão negativa, adjunct/disjunct/conjunct e pegadinhas FGV (pretty, yet, hard × hardly, every day × everyday)]] | #4001379307 | curadoria |
+| 3 | [[P1 - Língua Inglesa#Advérbios: funções, tipos, inversão negativa, adjunct/disjunct/conjunct e pegadinhas FGV (pretty, yet, hard × hardly, every day × everyday)]] | #4001379308 | curadoria |
 | 4 | [[P1 - Língua Inglesa#Conjunções, adjetivos, advérbios e afixos: mapa de cobrança (45 questões do PDF 3 — 43 FGV)]] | #4001800404 | órgão+ano+p. |
+| 6 | [[P1 - Língua Inglesa#Expressões idiomáticas (idioms): conceito e quadro de 53 expressões de prova (bite the dust, across the board, off the hook)]] | #4000654027 | curadoria |
+| 7 | [[P1 - Língua Inglesa#Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of]] | #4000654033 | curadoria |
+| 8 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #411373214 | curadoria |
+| 9 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #411380639 | curadoria |
+| 10 | [[P1 - Língua Inglesa#Verbos frasais (phrasal verbs): estrutura, 35 equivalências formais e famílias de to be e to do]] | #411386407 | curadoria |
+| 11 | [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]] | #411390010 | curadoria |
+| 12 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #4001391746 | curadoria |
+| 13 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #4001391751 | curadoria |
+| 14 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #4001391755 | curadoria |
+| 15 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #4001391757 | curadoria |
+| 16 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #4001391763 | curadoria |
+| 17 | [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)]] | #4001391766 | curadoria |
+| 18 | [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)]] | #4001391773 | curadoria |
+| 19 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #1159117435 | curadoria |
+| 20 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #1159177350 | curadoria |
+| 21 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #1159247944 | curadoria |
+| 22 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #1159351684 | curadoria |
+| 23 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #1159438917 | curadoria |
+| 24 | [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)]] | #1159503085 | curadoria |
+| 25 | [[P1 - Língua Inglesa#Marcadores de discurso (so, well, anyway, by the way, on the other hand, moreover): organizar, contrastar, mostrar atitude e ordenar]] | #1159585287 | curadoria |
+| 26 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #4001250038 | curadoria |
+| 27 | [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)]] | #4001250050 | curadoria |
+| 28 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #4001250064 | curadoria |
+| 29 | [[P1 - Língua Inglesa#Verbos frasais (phrasal verbs): estrutura, 35 equivalências formais e famílias de to be e to do]] | #4001250077 | curadoria |
+| 30 | [[P1 - Língua Inglesa#Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão]] | #4001250081 | curadoria |
+| 31 | [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] | #4001250090 | curadoria |
+| 32 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #4001469284 | curadoria |
+| 33 | [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)]] | #4001469285 | curadoria |
+| 34 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #4001469286 | curadoria |
+| 35 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #4001469287 | curadoria |
+| 36 | [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)]] | #4001469288 | curadoria |
+| 37 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #4001875359 | curadoria |
+| 38 | [[P1 - Língua Inglesa#Formação de frases: ordem canônica (SVO/SVC), orações compostas (FANBOYS) e 4 inversões]] | #4001875368 | curadoria |
+| 39 | [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)]] | #4001875374 | curadoria |
+| 40 | [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 3: 30 verbetes + 16 pares de prova)]] | #4001875380 | curadoria |
+| 41 | [[P1 - Língua Inglesa#Técnicas de interpretação de textos: contexto, sinônimos, skimming, scanning e padrão FGV (AFRFB 2023)]] | #4001875386 | curadoria |

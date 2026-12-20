@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 906916064
 caderno: "Estratégia RFB · 8. Questões Comentadas  FGV"
 materia: Língua Inglesa

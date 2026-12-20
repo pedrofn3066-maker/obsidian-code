@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 930441287
 caderno: "Estratégia RFB · 7. Expressões (Idioms)"
 materia: Língua Inglesa
