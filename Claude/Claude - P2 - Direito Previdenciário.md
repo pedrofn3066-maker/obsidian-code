@@ -59,6 +59,55 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Previdenciário#Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")]] — P2 - Direito Previdenciário.md, Parcelas que não integram (I), alínea "e", item 1 (Lei 8.036/1990, art. 18, §§ 1º e 2º)
 
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · no cálculo do GILRAT, a remuneração do contribuinte individual fica fora (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Cálculo do GILRAT: ==alíquota (1/2/3%) × FAP × remuneração de empregados e avulsos==; contribuinte individual não entra na base.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário.md:1842 (Lei 8.212, art. 22, II: 'aos segurados empregados e trabalhadores avulsos')
+
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · FAP abaixo de 1 reduz o RAT (até 50%) (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> ==RAT ajustado = GILRAT × FAP==; FAP de 0,5 a 2,0 (reduz até 50%, aumenta até 100%); faixa efetiva de 0,5% a 6%.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário.md:1849 (RPS, art. 202-A, § 1º: multiplicador variável de cinco décimos a dois inteiros)
+
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · cooperativa de trabalho: tomadora paga 9/7/5 sobre a fatura (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> Adicional da aposentadoria especial: empresa e ==cooperativa de produção== 12/9/6% sobre a remuneração do exposto; ==cooperativa de trabalho== 9/7/5 pontos a cargo da ==tomadora== sobre a nota fiscal ou fatura.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário.md:1859-1860 (Lei 10.666/2003, art. 1º, §§ 1º e 2º)
+
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · esqueceu de somar o GILRAT (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> Total patronal = ==22,5% (banco) × (empregados + CI)== + ==GILRAT × FAP × empregados e avulsos==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário.md:1834-1842 (Lei 8.212, art. 22, I, II e III e § 1º)
+
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · pôs o contribuinte individual na base do GILRAT (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> Total patronal = ==20% × (empregados + CI)== + ==GILRAT × FAP × (empregados + avulsos)==: bases diferentes.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário.md:1834-1842 (Lei 8.212, art. 22, I, II e III)
+
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · empresa: 6% aos 25 anos (5 é da cooperativa de trabalho) (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> Adicional da aposentadoria especial na ==empresa: 12/9/6%== sobre a remuneração ==só do exposto==; ==9/7/5== é a cooperativa de trabalho, sobre a fatura.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário.md:1856-1860 (Lei 8.213, art. 57, §§ 6º e 7º; Lei 10.666, art. 1º, § 1º)
+
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · 22,5% também sobre o contribuinte individual (reincidente) (análise enxuta do lote 4 da /aula)
+> **Explicação do Tutor:**
+> Instituição financeira e equiparadas (corretoras inclusive): ==22,5%== sobre empregados, avulsos ==e== contribuintes individuais, sem teto.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário.md:1836 (Lei 8.212, art. 22, § 1º, conferido no Planalto em 14/12/2026)
+
 ### 18/12
 
 > [!question]- 18/12/2026 · P2 - Direito Previdenciário · advocacia paga a CPP fora do DAS; não há retenção de 11% (análise enxuta do lote P2 da /slot S5)

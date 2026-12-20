@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P5"
 situacao: ainda errando
 volta_em: 2026-12-20
-erros_heading: 2
+erros_heading: 9
 ---
 # base é a folha de empregados e avulsos, não a receita
 

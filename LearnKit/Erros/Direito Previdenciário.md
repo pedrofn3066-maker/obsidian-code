@@ -98,3 +98,66 @@ O | (C) só o terço integra. |
 O | (D) a dobra integra, por ter natureza de penalidade salarial. |
 O | (E) tudo integra, por ser pago na rescisão. |
 I | Você marcou D; gabarito B. Causa: chute. A alínea "d" do § 9º tira do salário de contribuição as férias indenizadas e o respectivo terço, inclusive a dobra do art. 137 da CLT. Férias vencidas ou proporcionais pagas na rescisão não remuneram trabalho: indenizam o descanso que não foi gozado. A dobra segue a mesma lógica, e a lei a cita expressamente. Fonte: P2 - Direito Previdenciário.md, Parcelas que não integram (I), alínea "d" (Lei 8.212, art. 28, § 9º, d). [[P2 - Direito Previdenciário#Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")]] |
+
+T | 19/12 22:50 · no cálculo do GILRAT, a remuneração do contribuinte individual fica fora |
+MCQ | A Seguradora Alfa pagou, no mês, R$ 100.000 a empregados e R$ 20.000 a contribuintes individuais. Sua atividade preponderante é de risco leve e o FAP é 1,0000. O GILRAT devido no mês é de |
+A | (A) R$ 1.000. |
+O | (B) R$ 1.200. |
+O | (C) R$ 2.500. |
+O | (D) R$ 3.000. |
+O | (E) zero, porque seguradora paga o adicional de 2,5% no lugar do GILRAT. |
+I | Você marcou B; gabarito A. Causa: chute. O GILRAT incide só sobre a remuneração de empregados e trabalhadores avulsos: 1% × R$ 100.000 = R$ 1.000. Os R$ 20.000 dos contribuintes individuais ficam fora. R$ 1.200 é o erro de somar a base dos CI. O fato de ser seguradora mexe na cota patronal (22,5%), não no GILRAT. Fonte: P2 - Direito Previdenciário.md:1842 (Lei 8.212, art. 22, II: 'aos segurados empregados e trabalhadores avulsos'). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
+
+T | 19/12 22:53 · cooperativa de trabalho: tomadora paga 9/7/5 sobre a fatura |
+MCQ | Uma empresa contrata uma cooperativa de trabalho, cujo cooperado presta serviço exposto a agente nocivo que permite aposentadoria especial aos 25 anos. Sobre o adicional destinado ao custeio dessa aposentadoria, é correto afirmar que |
+A | (A) é de 5 pontos percentuais, a cargo da empresa tomadora, sobre o valor bruto da nota fiscal ou fatura. |
+O | (B) é de 6%, a cargo da cooperativa, sobre a remuneração do cooperado. |
+O | (C) é de 9 pontos percentuais, a cargo da empresa tomadora, sobre o valor bruto da nota fiscal ou fatura. |
+O | (D) é de 5%, descontado da remuneração do próprio cooperado. |
+O | (E) não existe, porque cooperado não tem direito a aposentadoria especial. |
+I | Você marcou B; gabarito A. Causa: chute. Na cooperativa de trabalho, quem paga é a empresa tomadora, sobre o valor bruto da nota fiscal ou fatura, com adicional de 9, 7 ou 5 pontos (15, 20 ou 25 anos): aos 25 anos, 5 pontos. A alternativa B descreve a cooperativa de produção: 12, 9 ou 6%, a cargo da própria cooperativa, sobre a remuneração do cooperado. Fonte: P2 - Direito Previdenciário.md:1859-1860 (Lei 10.666/2003, art. 1º, §§ 1º e 2º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
+
+T | 19/12 22:53 · FAP abaixo de 1 reduz o RAT (até 50%) |
+MCQ | Uma empresa cuja atividade preponderante tem risco médio (GILRAT de 2%) teve, pelo baixo índice de acidentes, o FAP fixado em 0,5000. A alíquota do RAT ajustado é de |
+A | (E) 1%, porque o FAP multiplica a alíquota. |
+O | (A) 2,5%, porque o FAP se soma à alíquota. |
+O | (B) 2%, porque o FAP só pode majorar a alíquota. |
+O | (C) 4%, porque o FAP dobra a alíquota. |
+O | (D) 0,5%, porque o FAP substitui a alíquota. |
+I | Você marcou B; gabarito E. Causa: chute. O FAP é um multiplicador de 0,5000 a 2,0000 aplicado à alíquota do GILRAT: pode reduzir o RAT em até 50% ou aumentá-lo em até 100%. Aqui, 2% × 0,5 = 1%. Ele premia quem tem poucos acidentes, não só pune. Fonte: P2 - Direito Previdenciário.md:1849 (RPS, art. 202-A, § 1º: multiplicador variável de cinco décimos a dois inteiros). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
+
+T | 19/12 22:59 · esqueceu de somar o GILRAT |
+MCQ | O Banco Beta pagou, no mês, R$ 200.000 a empregados e R$ 50.000 a contribuintes individuais. Sua atividade preponderante é de risco leve e o FAP é 1,0000. Sem adicional de aposentadoria especial, a soma da cota patronal com o GILRAT é de |
+A | (B) R$ 58.250. |
+O | (A) R$ 58.750. |
+O | (C) R$ 52.000. |
+O | (D) R$ 47.000. |
+O | (E) R$ 56.250. |
+I | Você marcou E; gabarito B. Causa: chute. Duas parcelas, cada uma com sua base. Cota patronal: banco paga 22,5% sobre empregados e contribuintes individuais: 22,5% × R$ 250.000 = R$ 56.250. GILRAT: 1% × FAP 1,0 só sobre empregados e avulsos: 1% × R$ 200.000 = R$ 2.000. Total: R$ 58.250. R$ 56.250 é só a cota patronal, sem o GILRAT. Fonte: P2 - Direito Previdenciário.md:1834-1842 (Lei 8.212, art. 22, I, II e III e § 1º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
+
+T | 19/12 23:08 · 22,5% também sobre o contribuinte individual (reincidente) |
+MCQ | Uma corretora de títulos e valores mobiliários remunera empregados e contribuintes individuais. Sobre a sua cota patronal básica (sem o GILRAT), é correto afirmar que é de |
+A | (D) 22,5% sobre a remuneração de empregados, avulsos e contribuintes individuais, sem teto. |
+O | (A) 22,5% sobre a remuneração dos empregados e de 20% sobre a dos contribuintes individuais. |
+O | (B) 20%, acrescida de 2,5% de GILRAT, por ser atividade financeira. |
+O | (C) 22,5%, limitada ao teto do salário de contribuição. |
+O | (E) 20%, porque corretora não se equipara a instituição financeira. |
+I | Você marcou A; gabarito D. Causa: chute. Corretora está no rol das equiparadas a instituição financeira do § 1º do art. 22. O adicional de 2,5% incide sobre as bases dos incisos I e III: empregados e avulsos e contribuintes individuais, sem teto. É a mesma alternativa errada do P5 (22,5% e 20%). Fonte: P2 - Direito Previdenciário.md:1836 (Lei 8.212, art. 22, § 1º, conferido no Planalto em 14/12/2026). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
+
+T | 19/12 23:08 · empresa: 6% aos 25 anos (5 é da cooperativa de trabalho) |
+MCQ | Uma indústria tem folha mensal de R$ 50.000, com 10 empregados. Apenas um deles, com salário de R$ 5.000, trabalha exposto a agente nocivo que permite aposentadoria especial aos 25 anos. O adicional destinado ao custeio dessa aposentadoria, no mês, é de |
+A | (E) R$ 300. |
+O | (A) R$ 3.000. |
+O | (B) R$ 450. |
+O | (C) R$ 600. |
+O | (D) R$ 250. |
+I | Você marcou D; gabarito E. Causa: chute. Na empresa, o adicional é de 12, 9 ou 6 pontos (15, 20 ou 25 anos) e incide exclusivamente sobre a remuneração do segurado exposto: 6% × 5.000 = R$ 300. Os 5 pontos (R$ 250) são da cooperativa de trabalho, sobre a fatura; R$ 3.000 seria aplicar sobre a folha inteira. Fonte: P2 - Direito Previdenciário.md:1856-1860 (Lei 8.213, art. 57, §§ 6º e 7º; Lei 10.666, art. 1º, § 1º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
+
+T | 19/12 23:08 · pôs o contribuinte individual na base do GILRAT |
+MCQ | A Indústria Gama (empresa comum, não financeira) pagou, no mês, R$ 100.000 a empregados e R$ 10.000 a contribuintes individuais. Sua atividade preponderante é de risco médio, e o FAP é 1,0000. A soma da cota patronal com o GILRAT é de |
+A | (A) R$ 24.000. |
+O | (B) R$ 22.000. |
+O | (C) R$ 24.200. |
+O | (D) R$ 26.950. |
+O | (E) R$ 2.000. |
+I | Você marcou C; gabarito A. Causa: chute. Cota patronal: 20% × (100.000 + 10.000) = R$ 22.000, sobre empregados e contribuintes individuais. GILRAT: 2% × 1,0 × 100.000 = R$ 2.000, só sobre empregados e avulsos. Total R$ 24.000. R$ 24.200 é o erro de pôr os R$ 10.000 do CI também na base do GILRAT. Fonte: P2 - Direito Previdenciário.md:1834-1842 (Lei 8.212, art. 22, I, II e III). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |

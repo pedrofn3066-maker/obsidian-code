@@ -64,6 +64,20 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
 >   * **Assunto:** 40% ou 20%, a multa do FGTS nunca integra (lote P6 da /slot S6).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** no cálculo do GILRAT, a remuneração do contribuinte individual fica fora (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** FAP abaixo de 1 reduz o RAT (até 50%) (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** cooperativa de trabalho: tomadora paga 9/7/5 sobre a fatura (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** esqueceu de somar o GILRAT (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** pôs o contribuinte individual na base do GILRAT (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** empresa: 6% aos 25 anos (5 é da cooperativa de trabalho) (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** 22,5% também sobre o contribuinte individual (reincidente) (lote 4 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
 
 > [!calendar]- 📅 18/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]

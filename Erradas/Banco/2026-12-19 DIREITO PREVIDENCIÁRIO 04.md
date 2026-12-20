@@ -13,14 +13,14 @@ gab: "B"
 heading: "[[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]"
 nota: "P2 - Direito Previdenciário"
 secao: "Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)"
-conceito: "adicional de 2,5% das instituições financeiras incide sobre empregados e contribuintes individuais (22,5%)"
+conceito: "GILRAT incide só sobre a remuneração de empregados e avulsos, não sobre contribuintes individuais"
 conf: "?"
 causa: "chute"
-nivel: "iniciante"
-lote: "P5"
+nivel: "intermediário"
+lote: "1"
 situacao: ainda errando
 volta_em: 2026-12-20
-erros_heading: 2
+erros_heading: 9
 ---
 # 22,5% vale também para a base dos contribuintes individuais
 

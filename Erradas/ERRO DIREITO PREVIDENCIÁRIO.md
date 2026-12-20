@@ -22,7 +22,7 @@ tags:
 
 ### 19/12
 
-> [!calendar]- 📅 19/12/2026 (7 dúvidas · clique para expandir)
+> [!calendar]- 📅 19/12/2026 (14 dúvidas · clique para expandir)
 > > [!question]- 19/12 21:09 · Direito Previdenciário · Treino de segurados obrigatórios do RGPS pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — facultativo não sumiu com a CF/88; segurado especial não é todo rural
 > > Sobre os segurados obrigatórios do RGPS, assinale a afirmativa correta.
 > >
@@ -187,6 +187,174 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Previdenciário#Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")]]
 > > > **Fonte:** P2 - Direito Previdenciário.md, Parcelas que não integram (I), alínea "e", item 1 (Lei 8.036/1990, art. 18, §§ 1º e 2º)
+>
+> > [!question]- 19/12 22:50 · Direito Previdenciário · Treino de GILRAT: base de cálculo (cálculo) pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — no cálculo do GILRAT, a remuneração do contribuinte individual fica fora
+> > A Seguradora Alfa pagou, no mês, R$ 100.000 a empregados e R$ 20.000 a contribuintes individuais. Sua atividade preponderante é de risco leve e o FAP é 1,0000. O GILRAT devido no mês é de
+> >
+> > (A) <mark style="background:#affad1">R$ 1.000.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 1.200.</mark>
+> > (C) R$ 2.500.
+> > (D) R$ 3.000.
+> > (E) zero, porque seguradora paga o adicional de 2,5% no lugar do GILRAT.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O GILRAT incide <span class="g-cond">só sobre a remuneração de empregados e trabalhadores avulsos</span>: 1% × R$ 100.000 = ==R$ 1.000==. Os R$ 20.000 dos contribuintes individuais ficam fora. R$ 1.200 é o erro de somar a base dos CI. O fato de ser seguradora mexe na cota patronal (22,5%), não no GILRAT.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Somar a remuneração dos contribuintes individuais na base do GILRAT.
+> >
+> > > [!tip] 💡 Macete
+> > > GILRAT = seguro do chão de fábrica: só quem é empregado ou avulso entra na conta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md:1842 (Lei 8.212, art. 22, II: 'aos segurados empregados e trabalhadores avulsos')
+>
+> > [!question]- 19/12 22:53 · Direito Previdenciário · Treino de FAP: reduz ou majora pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — FAP abaixo de 1 reduz o RAT (até 50%)
+> > Uma empresa cuja atividade preponderante tem risco médio (GILRAT de 2%) teve, pelo baixo índice de acidentes, o FAP fixado em 0,5000. A alíquota do RAT ajustado é de
+> >
+> > (A) 2,5%, porque o FAP se soma à alíquota.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">2%, porque o FAP só pode majorar a alíquota.</mark>
+> > (C) 4%, porque o FAP dobra a alíquota.
+> > (D) 0,5%, porque o FAP substitui a alíquota.
+> > (E) <mark style="background:#affad1">1%, porque o FAP multiplica a alíquota.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O FAP é um ==multiplicador== de <span class="g-num">0,5000 a 2,0000</span> aplicado à alíquota do GILRAT: <span class="g-cond">pode reduzir o RAT em até 50% ou aumentá-lo em até 100%</span>. Aqui, 2% × 0,5 = ==1%==. Ele premia quem tem poucos acidentes, não só pune.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que o FAP só aumenta; abaixo de 1 ele reduz.
+> >
+> > > [!tip] 💡 Macete
+> > > FAP é nota da empresa: acidente pouco, multiplica por menos de 1; muito, por até 2.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md:1849 (RPS, art. 202-A, § 1º: multiplicador variável de cinco décimos a dois inteiros)
+>
+> > [!question]- 19/12 22:53 · Direito Previdenciário · Treino de adicional da aposentadoria especial: cooperativa de trabalho × de produção pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — cooperativa de trabalho: tomadora paga 9/7/5 sobre a fatura
+> > Uma empresa contrata uma cooperativa de trabalho, cujo cooperado presta serviço exposto a agente nocivo que permite aposentadoria especial aos 25 anos. Sobre o adicional destinado ao custeio dessa aposentadoria, é correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">é de 5 pontos percentuais, a cargo da empresa tomadora, sobre o valor bruto da nota fiscal ou fatura.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">é de 6%, a cargo da cooperativa, sobre a remuneração do cooperado.</mark>
+> > (C) é de 9 pontos percentuais, a cargo da empresa tomadora, sobre o valor bruto da nota fiscal ou fatura.
+> > (D) é de 5%, descontado da remuneração do próprio cooperado.
+> > (E) não existe, porque cooperado não tem direito a aposentadoria especial.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na ==cooperativa de trabalho==, quem paga é a <span class="g-comp">empresa tomadora</span>, sobre o <span class="g-cond">valor bruto da nota fiscal ou fatura</span>, com adicional de <span class="g-num">9, 7 ou 5 pontos</span> (15, 20 ou 25 anos): aos 25 anos, 5 pontos. A alternativa B descreve a ==cooperativa de produção==: 12, 9 ou 6%, a cargo da própria cooperativa, sobre a remuneração do cooperado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a regra da cooperativa de produção (12/9/6, a cargo da cooperativa) pela da cooperativa de trabalho (9/7/5, a cargo da tomadora, sobre a fatura).
+> >
+> > > [!tip] 💡 Macete
+> > > Cooperativa de trabalho = quem contrata paga, na fatura, 3 pontos a menos (9/7/5).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md:1859-1860 (Lei 10.666/2003, art. 1º, §§ 1º e 2º)
+>
+> > [!question]- 19/12 22:59 · Direito Previdenciário · Treino de cálculo combinado: cota patronal + GILRAT pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — esqueceu de somar o GILRAT
+> > O Banco Beta pagou, no mês, R$ 200.000 a empregados e R$ 50.000 a contribuintes individuais. Sua atividade preponderante é de risco leve e o FAP é 1,0000. Sem adicional de aposentadoria especial, a soma da cota patronal com o GILRAT é de
+> >
+> > (A) R$ 58.750.
+> > (B) <mark style="background:#affad1">R$ 58.250.</mark>
+> > (C) R$ 52.000.
+> > (D) R$ 47.000.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 56.250.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Duas parcelas, cada uma com sua base. ==Cota patronal==: banco paga 22,5% <span class="g-cond">sobre empregados e contribuintes individuais</span>: 22,5% × R$ 250.000 = R$ 56.250. ==GILRAT==: 1% × FAP 1,0 <span class="g-cond">só sobre empregados e avulsos</span>: 1% × R$ 200.000 = R$ 2.000. Total: ==R$ 58.250==. R$ 56.250 é só a cota patronal, sem o GILRAT.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Parar na primeira parcela; ou pôr o CI na base do GILRAT (R$ 58.750).
+> >
+> > > [!tip] 💡 Macete
+> > > Folha da empresa = duas contas: 20/22,5% sobre todos + GILRAT só sobre os de dentro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md:1834-1842 (Lei 8.212, art. 22, I, II e III e § 1º)
+>
+> > [!question]- 19/12 23:08 · Direito Previdenciário · Treino de cálculo combinado: cota patronal + GILRAT pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — pôs o contribuinte individual na base do GILRAT
+> > A Indústria Gama (empresa comum, não financeira) pagou, no mês, R$ 100.000 a empregados e R$ 10.000 a contribuintes individuais. Sua atividade preponderante é de risco médio, e o FAP é 1,0000. A soma da cota patronal com o GILRAT é de
+> >
+> > (A) <mark style="background:#affad1">R$ 24.000.</mark>
+> > (B) R$ 22.000.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 24.200.</mark>
+> > (D) R$ 26.950.
+> > (E) R$ 2.000.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > ==Cota patronal==: 20% × (100.000 + 10.000) = R$ 22.000, <span class="g-cond">sobre empregados e contribuintes individuais</span>. ==GILRAT==: 2% × 1,0 × 100.000 = R$ 2.000, <span class="g-cond">só sobre empregados e avulsos</span>. Total ==R$ 24.000==. R$ 24.200 é o erro de pôr os R$ 10.000 do CI também na base do GILRAT.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Usar a mesma base (110 mil) para as duas parcelas.
+> >
+> > > [!tip] 💡 Macete
+> > > Duas contas, duas bases: 20% sobre todos; GILRAT só sobre os de dentro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md:1834-1842 (Lei 8.212, art. 22, I, II e III)
+>
+> > [!question]- 19/12 23:08 · Direito Previdenciário · Treino de adicional da aposentadoria especial: cálculo pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — empresa: 6% aos 25 anos (5 é da cooperativa de trabalho)
+> > Uma indústria tem folha mensal de R$ 50.000, com 10 empregados. Apenas um deles, com salário de R$ 5.000, trabalha exposto a agente nocivo que permite aposentadoria especial aos 25 anos. O adicional destinado ao custeio dessa aposentadoria, no mês, é de
+> >
+> > (A) R$ 3.000.
+> > (B) R$ 450.
+> > (C) R$ 600.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 250.</mark>
+> > (E) <mark style="background:#affad1">R$ 300.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Na ==empresa==, o adicional é de <span class="g-num">12, 9 ou 6 pontos</span> (15, 20 ou 25 anos) e incide <span class="g-cond">exclusivamente sobre a remuneração do segurado exposto</span>: 6% × 5.000 = ==R$ 300==. Os 5 pontos (R$ 250) são da ==cooperativa de trabalho==, sobre a fatura; R$ 3.000 seria aplicar sobre a folha inteira.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar o 9/7/5 da cooperativa de trabalho para a empresa comum.
+> >
+> > > [!tip] 💡 Macete
+> > > Empresa: 12/9/6. Cooperativa de trabalho: 3 a menos (9/7/5).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md:1856-1860 (Lei 8.213, art. 57, §§ 6º e 7º; Lei 10.666, art. 1º, § 1º)
+>
+> > [!question]- 19/12 23:08 · Direito Previdenciário · Treino de adicional de 2,5% das instituições financeiras pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — 22,5% também sobre o contribuinte individual (reincidente)
+> > Uma corretora de títulos e valores mobiliários remunera empregados e contribuintes individuais. Sobre a sua cota patronal básica (sem o GILRAT), é correto afirmar que é de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">22,5% sobre a remuneração dos empregados e de 20% sobre a dos contribuintes individuais.</mark>
+> > (B) 20%, acrescida de 2,5% de GILRAT, por ser atividade financeira.
+> > (C) 22,5%, limitada ao teto do salário de contribuição.
+> > (D) <mark style="background:#affad1">22,5% sobre a remuneração de empregados, avulsos e contribuintes individuais, sem teto.</mark>
+> > (E) 20%, porque corretora não se equipara a instituição financeira.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Corretora está no rol das ==equiparadas a instituição financeira== do § 1º do art. 22. O adicional de <span class="g-num">2,5%</span> incide <span class="g-cond">sobre as bases dos incisos I e III</span>: empregados e avulsos ==e== contribuintes individuais, sem teto. É a mesma alternativa errada do P5 (22,5% e 20%).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Separar 22,5% para empregados e 20% para CI; o adicional acompanha a cota inteira.
+> >
+> > > [!tip] 💡 Macete
+> > > Banco e equiparados: 22,5% em tudo que a cota de 20% alcança.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md:1836 (Lei 8.212, art. 22, § 1º, conferido no Planalto em 14/12/2026)
 
 ### 18/12
 
