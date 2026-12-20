@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 966382568
 caderno: "Estratégia RFB · 5. Computação em nuvens"
 materia: Fluência de Dados BD
-questoes: 13
+questoes: 14
 banca: "FGV"
-bancas: {"FGV": 13}
+bancas: {"FGV": 14}
 ano_min: 2014
 ano_max: 2022
-fiscal_pct: 31
+fiscal_pct: 29
 fonte: "inbox/RFB/Fluencia-Dados/md/5. Computação em nuvens.md"
 pontos: "[[Questoes/Cadernos/Fluência de Dados BD/Estratégia RFB - 5. Computação em nuvens]]"
 ---
@@ -17,7 +17,7 @@ pontos: "[[Questoes/Cadernos/Fluência de Dados BD/Estratégia RFB - 5. Computa�
 
 Questões FGV do PDF do curso (`inbox/RFB/Fluencia-Dados/md/5. Computação em nuvens.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 13. No mapa de headings: 13.
+Questões: 14. No mapa de headings: 14.
 
 ## Modelos de serviço: quem gerencia o quê (8)
 
@@ -353,7 +353,7 @@ Gabarito: **A**
 > A letra E está incorreta.
 > Errado, não há nenhuma relação direta com Sistemas de ERP.
 
-### Q13 · #2379527236 · FGV Oficial Administrativo (Pref Osasco/SP) 2014 · sem resposta
+### Q14 · #2379527236 · FGV Oficial Administrativo (Pref Osasco/SP) 2014 · sem resposta
 
 *Prefeitura de Osasco (SP)* · p. 78
 
@@ -409,7 +409,7 @@ Gabarito: **E**
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
 
-## Armazenamento em nuvem e ferramentas colaborativas (3)
+## Armazenamento em nuvem e ferramentas colaborativas (4)
 
 ### Q9 · #4001033524 · FGV Assistente de Informática (MP GO) 2022 · sem resposta
 
@@ -536,6 +536,53 @@ Gabarito: **D**
 > A letra E está incorreta.
 > Errado, Android é um sistema operacional móvel e Ubuntu é uma distribuição Linux.
 
+### Q13 · #7352358069 · FGV DPE-MT 2015 · sem resposta
+
+*DPE-MT* · p. 77
+
+A respeito do armazenamento de dados na nuvem, analise as afirmativas a seguir.
+I. A principal função da nuvem é o armazenamento de dados.
+II. A robustez da conexão à Internet é essencial para o uso da nuvem.
+III. Uma nuvem descartável é indicada para projetos que são realizados uma única vez.
+Assinale:
+
+- **A)** se somente a afirmativa I estiver correta.
+- **B)** se somente a afirmativa II estiver correta.
+- **C)** se somente a afirmativa III estiver correta.
+- **D)** se somente as afirmativas I e II estiverem corretas. ✅
+- **E)** se somente as afirmativas II e III estiverem corretas.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (I) Errado, a principal função de uma nuvem é fornecer serviços sob demanda acessíveis,
+> escaláveis, etc; (II) Correto, é realmente necessário ter uma conexão estável de internet; (III)
+> Correto, de acordo com a banca. No entanto, acredito ser uma grande viagem... nunca ouvi
+> falar em uma nuvem descartável e não acho que esse item faça qualquer sentido lógico.
+> Questão
+> 4001385757
+> 2014
+> FGV
+> Secretaria de Estado de Educação do Amazonas
+> Assistente Técnico (SEDUC AM)
+> Cloud Computing ou Computação em Nuvem é uma tecnologia que permite acesso remoto a softwares e a arquivos de
+> documentos, músicas, jogos, fotos, vídeos e serviços por meio da Internet. O sistema permite rodar aplicativos e utilitários em
+> nuvem e guardar os dados do usuário, dispensando o disco rígido do computador.
+>
+> Assinale a opção que indica três exemplos de serviços atualmente disponíveis de computação em nuvem.
+> A)
+> Dropbox, iCloud e Android
+>
+> B)
+> Ubuntu, SkyDrive e Dropbox
+> C)
+> iCloud, Android e Ubuntu
+> D)
+> SkyDrive, Dropbox e iCloud
+> E)
+> Android, Ubuntu e SkyDrive
+> Solução:
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
@@ -554,4 +601,5 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 10 | [[P2 - Fluência de Dados BD#Modelos de serviço: quem gerencia o quê]] | #4001392448 | página |
 | 11 | [[P2 - Fluência de Dados BD#Armazenamento em nuvem e ferramentas colaborativas]] | #1174401248 | página |
 | 12 | [[P2 - Fluência de Dados BD#Armazenamento em nuvem e ferramentas colaborativas]] | #4001385757 | página |
-| 13 | [[P2 - Fluência de Dados BD#Definição NIST e características essenciais]] | #2379527236 | página |
+| 13 | [[P2 - Fluência de Dados BD#Armazenamento em nuvem e ferramentas colaborativas]] | #7352358069 | página |
+| 14 | [[P2 - Fluência de Dados BD#Definição NIST e características essenciais]] | #2379527236 | página |

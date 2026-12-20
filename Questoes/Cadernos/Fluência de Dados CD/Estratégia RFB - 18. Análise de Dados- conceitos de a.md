@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 954051506
 caderno: "Estratégia RFB · 18. Análise de Dados- conceitos de a"
 materia: Fluência de Dados CD

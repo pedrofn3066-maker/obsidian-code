@@ -1,13 +1,13 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 967661763
 caderno: "Estratégia RFB · 6. Linguagens de programação- Python"
 materia: Fluência de Dados BD
-questoes: 3
+questoes: 6
 banca: "FGV"
-bancas: {"FGV": 3}
-ano_min: 2018
+bancas: {"FGV": 6}
+ano_min: 2015
 ano_max: 2024
 fiscal_pct: 0
 fonte: "inbox/RFB/Fluencia-Dados/md/6. Linguagens de programação- Python.md"
@@ -17,7 +17,7 @@ pontos: "[[Questoes/Cadernos/Fluência de Dados BD/Estratégia RFB - 6. Linguage
 
 Questões FGV do PDF do curso (`inbox/RFB/Fluencia-Dados/md/6. Linguagens de programação- Python.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 3. No mapa de headings: 2.
+Questões: 6. No mapa de headings: 5.
 
 ## Características, sintaxe e operadores (2)
 
@@ -212,6 +212,119 @@ Gabarito: **A**
 > uma string com o valor formatado com duas casas decimais.
 > […]
 
+## Tipos e coleções: lista, tupla, set e dicionário (1)
+
+### Q4 · #7199966400 · FGV SEDUC-SP 2024 · sem resposta
+
+*SEDUC-SP* · p. 119
+
+Considere o trecho de código-fonte a seguir, escrito na linguagem de programação Python.
+mat = [
+[1, 2, 3, 4],
+[5, 6, 7, 8],
+[9, 10, 11, 12]
+]
+A estrutura criada pelo código-fonte
+
+- **A)** não é uma matriz.
+- **B)** é uma matriz tridimensional de 12 elementos.
+- **C)** é uma matriz unidimensional de 4 elementos.
+- **D)** é uma matriz bidimensional de 12 elementos. ✅
+- **E)** é uma matriz bidimensional de 8 elementos.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A estrutura criada é:
+> mat = [
+> [1, 2, 3, 4],
+> [5, 6, 7, 8],
+> [9, 10, 11, 12]
+> ]
+> Ela é composta por 3 listas internas, cada uma contendo 4 elementos. Logo, trata-se de uma:
+> matriz bidimensional (listas dentro de uma lista)
+> com um total de 3 × 4 = 12 elementos
+> Dito isso, vamos analisar as alternativas:
+> (a) Errado. É sim uma matriz (representada por listas aninhadas); (b) Errado. A estrutura possui
+> apenas duas dimensões (linhas e colunas), não três; (c) Errado. A matriz é bidimensional e
+> possui 12 elementos, não 4; (d) Correto. É uma matriz bidimensional de 12 elementos; (e) Errado.
+> O total de elementos é 12, não 8.
+
+## Funções, lambda, controle de fluxo e iteradores (1)
+
+### Q5 · #7072910207 · FGV TCU 2022 · sem resposta
+
+*TCU* · p. 120
+
+Considere o código Python a seguir.
+def xpto(S):
+ for k in range(0,len(S)):
+ if k%2 == 0:
+ yield(S[k]);
+S=[1,2,3,4,5,6]
+for x in xpto(S[::-1]):
+ print (x)
+A execução desse código na IDLE Shell produz, na ordem e exclusivamente, os números:
+
+- **A)** 6, 1
+- **B)** 5, 3, 1
+- **C)** 6, 4, 2 ✅
+- **D)** 1, 3, 5
+- **E)** 2, 4, 6
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Note que foi definida uma função xpto, que receber uma lista S:
+> def xpto(S):
+> Essa função percorre essa lista do seu início até o seu fim:
+> for k in range(0,len(S)):
+> Para cada valor contido na lista, verifica-se se o resto da divisão por 2 é 0. Na prática, o que se
+> está verificando é se o valor é par (dado que valores pares retornam resto zero quando
+> divididos por 2):
+> if k%2 == 0:
+> O yield é parte de tópicos avançadíssimos dentro de Python, sendo é utilizado para criar
+> geradores – ele basicamente permite retornar uma série de valores (e, não, apenas um).
+> yield(S[k]);
+> Agora que analisamos a definição da função, vamos para o código em si. Note que é definida
+> uma lista S:
+> S=[1,2,3,4,5,6]
+>
+> E o pulo do gato: para cada valor dessa lista, será chamada a função xpto, porém com os
+> valores invertidos, dado que o parâmetro -1 indica que ela deve ser lida de forma invertida
+> [6,5,4,3,2,1].
+> for x in xpto(S[::-1]):
+> E para cada valor retornado da função, ele é impresso em tela:
+> print (x)
+> Logo, a lista será percorrida de forma invertida e, à medida que os valores pares forem
+> encontrados, eles serão impressos em tela: 6, 4, 2.
+
+## APIs (1)
+
+### Q6 · #7178808054 · FGV TCE-SE 2015 · sem resposta
+
+*TCE-SE* · p. 121
+
+No âmbito das APIs RESTful para acesso e manipulação de uma coleção de recursos
+designados por URIs específicas, o método do protocolo HTTP utilizado para criação de uma
+nova entrada na coleção de recursos é:
+
+- **A)** OPTIONS;
+- **B)** PUT;
+- **C)** POST; ✅
+- **D)** CREATE;
+- **E)** GENERATE.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (a) Errado. OPTIONS é usado para descobrir os métodos HTTP suportados por um recurso, não
+> para criar dados; (b) Errado. PUT pode ser usado para substituir ou atualizar um recurso
+> existente em uma URI conhecida; (c) Correto. POST é o método HTTP utilizado para criar uma
+> nova entrada em uma coleção de recursos. O servidor define a URI do novo recurso; (d) Errado.
+> CREATE não é um método HTTP válido; (e) Errado. GENERATE também não é um método
+> HTTP válido.
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
@@ -220,3 +333,6 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | --- | --- | --- | --- |
 | 1 | [[P2 - Fluência de Dados BD#Características, sintaxe e operadores]] | #4001640634 | página |
 | 2 | [[P2 - Fluência de Dados BD#Características, sintaxe e operadores]] | #61985368 | página |
+| 4 | [[P2 - Fluência de Dados BD#Tipos e coleções: lista, tupla, set e dicionário]] | #7199966400 | página |
+| 5 | [[P2 - Fluência de Dados BD#Funções, lambda, controle de fluxo e iteradores]] | #7072910207 | página |
+| 6 | [[P2 - Fluência de Dados CD#APIs]] | #7178808054 | curadoria |

@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 952893975
 caderno: "Estratégia RFB · 3. Riscos humanos e engenharia socia"
 materia: Tecnologia da Informação
@@ -83,7 +83,6 @@ Buscam possibilitar o retorno do invasor a
 propria, mantendo-se escondidos
 Possuem realizar ataques coordenados a
 máquinas de terceiros.
-3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
 
 É possível concluir que esse comportamento é típico de um malware denominado:
 
@@ -107,7 +106,6 @@ Gabarito: **E**
 > usados para obter acesso privilegiado a um computador, mas – sim – para mantê-lo.
 > O conjunto de programas e técnicas fornecido pelos rootkits pode ser usado para:
 > INCIDÊNCIA EM PROVA: MÉDIA
-> 3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
 >
 > Remover evidências em arquivos de logs (arquivos de registro de ações de um sistema);
 > Instalar códigos maliciosos (ex: backdoors), para assegurar acesso futuro à máquina
@@ -131,6 +129,8 @@ Gabarito: **E**
 > sua presença tanto das soluções antimalware quanto do próprio sistema operacional. Ao
 > contrário do malwares tradicionais, os rootkits introduzem uma falha fundamental nos
 > computadores que infectam: eles não comprometem arquivos ou pastas – em vez disso, eles
+> alteram tudo o que o sistema operacional informa de acordo com as necessidades do
+> criador.
 > […]
 
 ### Q4 · #1677239974 · FGV Analista Portuário - Tecnologia de Informação (CODEBA) 2015 · sem resposta
@@ -220,12 +220,12 @@ Gabarito: **E**
 > sobre você, inclusive suas senhas, como códigos maliciosos, ataques de força bruta e
 > interceptação de tráfego. Caso a sua identidade seja furtada, você poderá arcar com
 > INCIDÊNCIA EM PROVA: BAIXÍSSIMA
-> 3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
 >
 > consequências como perdas financeiras, perda de reputação e falta de crédito. Além disto,
 > pode levar muito tempo e ser bastante desgastante até que você consiga reverter todos os
 > problemas causados pelo impostor.
 > E como me prevenir, professor?  A melhor forma de impedir que sua identidade seja furtada é
+> evitar que o impostor tenha acesso aos seus dados e às suas contas de usuário. Além disto, para
 > […]
 
 ### Q7 · #4001987133 · FGV Técnico Administrativo (TCE RR) 2025 · sem resposta
@@ -291,7 +291,6 @@ X
 Para assistir ao vídeo correspondente, acesse o LDI.
 
 Para assistir ao vídeo correspondente, acesse o LDI.
-3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
 
 Golpes digitais atingem 24% da população brasileira, revela DataSenado
 Os golpes digitais vitimaram 24% dos brasileiros com mais de 16 anos nos últimos 12 meses. São mais de 40,85 milhões de
@@ -375,7 +374,7 @@ Gabarito: **E**
 >
 > Gabarito: Letra E
 
-### Q10 · #4001247116 · FGV 3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f 2022 · sem resposta
+### Q10 · #4001247116 · FGV Senado Federal 2022 · sem resposta
 
 *Senado Federal* · p. 121
 
@@ -450,7 +449,6 @@ Com relação às políticas de segurança da informação, analise as afirmativ
 I. Política de senhas: define o conjunto de regras do uso de senhas em uma rede, bem como recursos computacionais que
 fazem parte na mesma. Entre as informações contidas na política estão a periodicidade da troca de senha, o tamanho mínimo
 e máximo e a composição.
-3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
 
 II. Política de backup: define regras específicas da realização das cópias de segurança, como os tipos de mídia a serem
 utilizado no backup, a frequência de execução (diária, semanal, mensal) e o período de retenção das cópias.
@@ -496,7 +494,7 @@ A técnica empregada pelo falso funcionário para conseguir as informações de 
 - **A)** poisoning;
 - **B)** flooding;
 - **C)** engenharia social; ✅
-- **D)** suborno; 3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
+- **D)** suborno;
 - **E)** sniffer.
 
 Gabarito: **C**
@@ -532,7 +530,6 @@ Gabarito: **D**
 > uma prática de isolar um ambiente em uma rede.
 >
 > Gabarito: Letra D
-> 3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
 
 ### Q16 · #4001067716 · FGV Analista Judiciário - Área Apoio Especializado - Segurança da Informação (TJDFT) 2022 · sem resposta
 
@@ -576,8 +573,6 @@ envio de e-mails e páginas web falsas, denomina-se
 Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
->
 > Esse é o típico caso de phishing: o atacante envia geralmente um e-mail com pretextos falsos com um link que
 > redireciona para uma página falsa em que ele captura informações sensíveis do usuário. Lembrando que o IP Spoofing
 > é basicamente um mascaramento do endereço IP verdadeiro; Pharming é um tipo de phishing que altera o endereço
@@ -663,7 +658,7 @@ falsifica endereços IP, e-mails e DNS, chamado
 - **A)** spoofing. ✅
 - **B)** flood.
 - **C)** DoS.
-- **D)** DDoS. 3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
+- **D)** DDoS.
 - **E)** worm.
 
 Gabarito: **A**
@@ -705,7 +700,7 @@ especificamente desenvolvidos para executar ações danosas e atividades malicio
 maliciosos, é correto afirmar que:
 
 - **A)** spyware é um programa que permite o retorno de um invasor a um computador comprometido, por meio da inclusão de serviços criados ou modificados para esse fim;
-- **B)** backdoor é um programa capaz de se propagar automaticamente pelas redes, enviando cópias de si mesmo, de computador para computador; 3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
+- **B)** backdoor é um programa capaz de se propagar automaticamente pelas redes, enviando cópias de si mesmo, de computador para computador;
 - **C)** bot é um programa que dispõe de mecanismos de comunicação com o invasor que permitem que ele seja controlado remotamente; ✅
 - **D)** rootkit é um programa projetado para monitorar as atividades de um sistema e enviar as informações coletadas para terceiros;
 - **E)** worm é um conjunto de programas e técnicas que permite esconder e assegurar a presença de um invasor ou de outro código malicioso em um computador comprometido.
@@ -742,8 +737,6 @@ Gabarito: **A**
 ### Q25 · #916072606 · FGV Técnico em Política e Gestão Governamental (SEPOG/RO) 2017 · sem resposta
 
 *Secretaria de Estado do Planejamento, Orçamento e Gestão de Rondônia* · p. 130
-
-3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
 
 Um usuário recebe um e-mail anônimo dizendo que o arquivo anexo, fotos.exe, contém algumas fotos antigas desse mesmo
 usuário. Este usuário então clica no arquivo anexo, mas nada acontece.
@@ -784,7 +777,7 @@ João foi vítima de um ataque cibernético denominado:
 - **B)** sniffer;
 - **C)** spam;
 - **D)** phishing; ✅
-- **E)** spoofing. 3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
+- **E)** spoofing.
 
 Gabarito: **D**
 
@@ -826,7 +819,7 @@ Uma forma frequente de realizar esse ataque é por meio de:
 - **A)** phishing;
 - **B)** botnets; ✅
 - **C)** ransomware;
-- **D)** sniffing; 3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
+- **D)** sniffing;
 - **E)** scams.
 
 Gabarito: **B**
@@ -867,8 +860,6 @@ Gabarito: **A**
 ### Q30 · #4001390553 · FGV Guarda Portuário (CODEBA) 2015 · sem resposta
 
 *Companhia das Docas do Estado da Bahia* · p. 133
-
-3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
 
 No contexto do correio eletrônico, muitas vezes um tipo de mensagem chega ao usuário sem que ele tenha solicitado ou
 considerado a hipótese de recebê-la. Essas mensagens são transmitidas e inseridas com finalidade comercial, tentando fazer
@@ -968,7 +959,6 @@ máquina.
 II. São malwares capazes de entrar em uma máquina sem qualquer interação do usuário. O exemplo clássico é o de um
 usuário que está executando uma aplicação de rede frágil para o qual um atacante pode enviar um malware, que varre a
 Internet em busca de outros hospedeiros que estejam executando a mesma aplicação de rede vulnerável.
-3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
 
 Essas descrições definem, respectivamente, os seguintes termos:
 
@@ -1008,7 +998,6 @@ Gabarito: **A**
 > Gabarito: Letra A
 > Referências e links deste capítulo
 > 1 http://www.cert.br
-> 3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
 >
 > 2
 > 3
@@ -1045,7 +1034,6 @@ Gabarito: **A**
 > inserção, atualização, exclusão e recuperação de dados em um banco de dados, além de
 > definir e manipular sua estrutura.
 > http://www.instagram.com/professordiegocarvalho
-> 3. Riscos humanos e engenharia social phishing, smishing, golpes por e-mail e mensagens f
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -1055,6 +1043,8 @@ Gabarito: **A**
 > os cursos.
 > As pessoas que compram os cursos para revenda desenvolvem atividade ilegal, e já estão em curso
 > diversas ações judiciais nos Tribunais de Justiça por este motivo.
+> Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
+> link (ou e-mail) enviado pelos piratas.
 > […]
 
 ## Mapa de headings

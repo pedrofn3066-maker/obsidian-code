@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 953581390
 caderno: "Estratégia RFB · 11. Governança de Dados- conceitos,"
 materia: Fluência de Dados CD
-questoes: 22
+questoes: 23
 banca: "FGV"
-bancas: {"FGV": 22}
+bancas: {"FGV": 23}
 ano_min: 2021
 ano_max: 2025
-fiscal_pct: 50
+fiscal_pct: 48
 fonte: "inbox/RFB/Fluencia-Dados/md/11. Governança de Dados- conceitos,.md"
 pontos: "[[Questoes/Cadernos/Fluência de Dados CD/Estratégia RFB - 11. Governança de Dados- conceitos,]]"
 ---
@@ -17,7 +17,7 @@ pontos: "[[Questoes/Cadernos/Fluência de Dados CD/Estratégia RFB - 11. Governa
 
 Questões FGV do PDF do curso (`inbox/RFB/Fluencia-Dados/md/11. Governança de Dados- conceitos,.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 22. No mapa de headings: 20.
+Questões: 23. No mapa de headings: 21.
 
 ## Governança × Gestão, papéis, documentos e modelos operacionais (7)
 
@@ -874,6 +874,39 @@ Gabarito: **D**
 > governança da informação deve considerar a segurança e acessibilidade dos dados;
 > […]
 
+## 5 Qualidade de Dados: completude, consistência, acurácia, unicidade, atualidade e integridade (1)
+
+### Q23 · #7998236559 · FGV Prefeitura de São José dos Campos-SP 2024 · sem resposta
+
+*Prefeitura de São José dos Campos-SP* · p. 170
+
+As dimensões de qualidade de
+dados discutidas no DAMA- DMBOK2 descrevem características mensuráveis dos
+dados que ajudam a definir seus requisitos de qualidade. A dimensão que se refere ao
+grau em que os dados representam corretamente entidades da “vida real” é
+denominada
+
+- **A)** validity.
+- **B)** accuracy. ✅
+- **C)** consistency.
+- **D)** uniqueness.
+- **E)** completeness.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (a) Errado. A dimensão "validity" está relacionada à conformidade dos dados com regras e
+> formatos definidos, mas não necessariamente à representação correta da realidade.
+> (b) Correto. A dimensão "accuracy" refere-se ao grau em que os dados representam
+> corretamente as entidades da "vida real". Essa característica é fundamental para garantir a
+> confiabilidade e a precisão das informações utilizadas nas análises e decisões.
+> (c) Errado. "Consistency" diz respeito à uniformidade dos dados em diferentes fontes ou
+> sistemas, não à precisão na representação da realidade.
+> (d) Errado. "Uniqueness" refere-se à ausência de duplicatas nos dados, o que não está
+> diretamente relacionado à precisão na representação de entidades reais.
+> (e) Errado. "Completeness" trata da integridade dos dados, ou seja, se todos os dados
+> necessários estão presentes, mas não aborda a precisão em relação à realidade.
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
@@ -900,3 +933,4 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 19 | [[P2 - Fluência de Dados CD#Governança × Gestão, papéis, documentos e modelos operacionais]] | #4001892041 | página |
 | 20 | [[P2 - Fluência de Dados CD#Governança × Gestão, papéis, documentos e modelos operacionais]] | #4001301613 | página |
 | 21 | [[P2 - Fluência de Dados CD#Dados Mestres, de Referência e Transacionais (MDM/RDM)]] | #4000991265 | página |
+| 23 | [[P2 - Fluência de Dados CD#- 5 Qualidade de Dados: completude, consistência, acurácia, unicidade, atualidade e integridade.]] | #7998236559 | curadoria |

@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 990892132
 caderno: "Estratégia RFB · 14. Bancos de dados relacionais"
 materia: Fluência de Dados BD

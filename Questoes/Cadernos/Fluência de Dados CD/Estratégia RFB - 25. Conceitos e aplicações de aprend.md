@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 908498237
 caderno: "Estratégia RFB · 25. Conceitos e aplicações de aprend"
 materia: Fluência de Dados CD
@@ -26,7 +26,6 @@ Questões: 42. No mapa de headings: 38.
 *Secretaria de Estado da Fazenda do Amazonas* · p. 69
 
 Sobre aprendizado profundo (Deep Learning), é correto afirmar que
-25. Conceitos e aplicações de aprendizado de máquina
 
 - **A)** só pode ser aplicado para produzir classificações binárias.
 - **B)** consiste em aprendizado de um perceptron de uma camada única.
@@ -55,7 +54,6 @@ Gabarito: **C**
 > Classificação de Redes Neurais
 > Redes Neurais Feed-Forward
 > INCIDÊNCIA EM PROVA: BAIXA
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > As Feed-Forward Neural Network (FFNN) são, digamos, o “arroz com feijão” do mundo das
 > Redes Neurais Artificiais. Elas estão entre os modelos mais tradicionais e fáceis de entender —
@@ -126,7 +124,6 @@ Gabarito: **A**
 > áudio, texto, design molecular e outros tipos de dados. Exemplos de abordagens incluem GANs,
 > VAEs e modelos de difusão, todos com o objetivo de modelar e amostrar distribuições complexas
 > de maneira estável e expressiva.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > de modelos discriminativos, que aprendem a classificar ou distinguir categorias (Ex: “gato vs.
 > cachorro”), modelos generativos aprendem a modelar a distribuição dos dados — ou seja,
@@ -136,6 +133,7 @@ Gabarito: **A**
 > A intuição básica é: se você treina um modelo com milhares de imagens de rostos, ele aprende
 > os padrões estatísticos que caracterizam um rosto humano — posição dos olhos, texturas,
 > sombras, proporções — e, quando solicitado, pode criar um rosto totalmente novo, que nunca
+> existiu, mas que parece plausível. Esse processo envolve a aprendizagem de representações
 > […]
 
 ### Q4 · #4002130229 · FGV Analista - Suporte e Infraestrutura (MPU) 2025 · sem resposta
@@ -178,7 +176,6 @@ Gabarito: **C**
 Texto de apoio 
 Redes neurais profundas revolucionaram áreas como reconhecimento de fala, visão computacional e processamento de
 linguagem natural, ao permitir a modelagem de padrões complexos por meio de múltiplas camadas ocultas.
-25. Conceitos e aplicações de aprendizado de máquina
 
 Enunciado
 A respeito das redes neurais profundas, assinale a afirmativa correta.
@@ -203,7 +200,6 @@ Gabarito: **C**
 > Correto. Com múltiplas camadas, a rede aprende representações hierárquicas e extrai automaticamente características
 > de alto nível a partir dos dados.
 > A letra D está incorreta.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > Errado. Não há objetivo de “substituir” SVM/árvores em qualquer contexto; a escolha do modelo depende do
 > problema, dados e restrições.
@@ -234,7 +230,6 @@ Gabarito: **B**
 > Errado. Redes recorrentes (RNN) são mais usadas para dados sequenciais (texto, séries temporais), não sendo a
 > arquitetura típica para visão computacional.
 > A letra B está correta.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > Correto. Redes neurais convolucionais (CNN) exploram convoluções e pooling para extrair características espaciais,
 > sendo referência em reconhecimento de imagens e padrões.
@@ -275,7 +270,6 @@ Gabarito: **C**
 > [!quote]- Comentário do professor (Estratégia)
 > (I) Correto. ReLU é função de ativação: para entradas negativas, devolve 0; para entradas não negativas, devolve o
 > próprio valor (max(0,x)).
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > (II) Errado. Feedforward não possui retroalimentação (não há ciclos); retroalimentação é característica de redes
 > recorrentes, comuns em tarefas como PLN.
@@ -290,7 +284,6 @@ Gabarito: **C**
 As redes neurais artificiais (Artificial Neural Networks - ANN) constituem um grupo de algoritmos inspirados nas funções dos
 neurônios no cérebro humano. Diversas arquiteturas de redes neurais são utilizadas para diferentes problemas, conforme suas
 funcionalidades.
-25. Conceitos e aplicações de aprendizado de máquina
 
 Existe uma arquitetura de rede neural específica, especialmente apropriada ao reconhecimento de padrões de imagens e
 vídeos, por possuir as seguintes propriedades:
@@ -322,7 +315,6 @@ Gabarito: **C**
 > principalmente por camadas de convolução e pooling para reconhecimento conforme as propriedades listadas.
 > (e) Errado. Redes de Hopfield são recorrentes e associativas (memória), não voltadas à extração hierárquica de features
 > e redução de dimensionalidade típicas de visão computacional.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > Gabarito: Letra C
 
@@ -356,7 +348,6 @@ Gabarito: **C**
 > (c) Correto. Transformação afim é essencialmente linear (com viés) e, sozinha, não introduz não linearidade; por isso é
 > a que menos se adequa ao objetivo de ativação.
 > (d) Errado. Tangente hiperbólica é não linear, diferenciável e mapeia para (-1,1), sendo comum em redes recorrentes.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > (e) Errado. ReLU é não linear e simples, muito usada por reduzir saturação em parte do domínio e facilitar o
 > treinamento.
@@ -387,7 +378,6 @@ Gabarito: **B**
 > aprimorando o desempenho conforme recebem mais exemplos.
 > (c) Errado. Lógica booleana trata de operações lógicas (verdadeiro/falso) e regras, não de aprendizado a partir de
 > dados.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > (d) Errado. Busca heurística orienta a exploração de soluções com heurísticas, mas não implica aprendizado contínuo
 > com dados.
@@ -413,8 +403,6 @@ Os valores de w1, w2 e T são, respectivamente
 Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 25. Conceitos e aplicações de aprendizado de máquina
->
 > A saída do neurônio será:
 > - y = 1, se (w1·x1 + w2·x2) ≥ T
 > - y = 0, caso contrário
@@ -446,7 +434,6 @@ Gabarito: **D**
 
 Considere um neurônio com três entradas x1, x2 e x3. A cada entrada é atribuído um peso: w1, w2 e w3, de acordo com a
 tabela. O limiar é representado por T.
-25. Conceitos e aplicações de aprendizado de máquina
 
 O valor de y quando x1 = 1, x2 = 1 e x3 = 0 é igual a
 
@@ -463,7 +450,6 @@ Gabarito: **B**
 > for maior ou igual a T; caso contrário, a saída é 0.
 > Temos que: y = (x1​⋅w1​) + (x2​⋅w2​) + (x3​⋅w3​). Agora substituindo os valores apresentados na tabela e no enunciado,
 > temos que:
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > Y = (1 ⋅ 0,4) + (1 ⋅ -0,5) + (0 ⋅ 0,6)
 > Y = 0,4 - 0,5 + 0,0 = -0,1
@@ -496,7 +482,6 @@ Gabarito: **D**
 > não é o processo de atualizar pesos pela perda.
 > (c) Errado. Forward propagation apenas calcula as saídas e a perda a partir das entradas e pesos atuais; não realiza a
 > correção/atualização dos pesos.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > (d) Correto. Backpropagation calcula os gradientes da função de perda em relação aos pesos e permite ajustá-los para
 > reduzir o erro durante o treinamento.
@@ -553,7 +538,6 @@ Gabarito: **A**
 > como teste ao menos uma vez. O resultado é obtido pela média das métricas de desempenho de
 > todos os ciclos, produzindo uma estimativa mais estável e confiável da capacidade de
 > generalização do modelo, especialmente útil quando a quantidade de dados é limitada.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > A Validação Cruzada pode ocorrer de forma exaustiva ou não-exaustiva. Vejamos os detalhes de
 > cada uma dessas formas a seguir:
@@ -562,6 +546,7 @@ Gabarito: **A**
 > (Ex: Leave-P-Out – LpO e Leave-One-Out – LoO).
 > Para provas de concurso, a forma não-exaustiva é mais cobrada, portanto – nesse momento –
 > basta saber que o LpO é uma abordagem que deixa de fora p observações ao fazer a validação
+> cruzada, isto é, havendo n observações, haverá n-p amostras para treinamento e p observações
 > […]
 
 ### Q12 · #4001545894 · FGV Auditor de Contas Públicas - Auditoria de Tecnologia da Informação (CGE PB) 2024 · sem resposta
@@ -600,7 +585,6 @@ Gabarito: **B**
 O auditor de contas públicas João está desenvolvendo um modelo de aprendizado de máquina para identificar transações
 financeiras suspeitas em uma auditoria de contas. Após treinar o modelo, João observa que esse tem um desempenho
 excelente nos dados de treinamento, mas apresenta um desempenho ruim nos dados de teste, com uma alta taxa de erro.
-25. Conceitos e aplicações de aprendizado de máquina
 
 Nesse contexto, o problema observado por João, do modelo ajustar-se excessivamente aos dados de treinamento, é
 denominado:
@@ -645,7 +629,6 @@ correspondentes
 3,8
 4,8
 4,5
-25. Conceitos e aplicações de aprendizado de máquina
 
 Isso indica um(a)
 
@@ -694,7 +677,6 @@ Gabarito: **E**
 > baixo desempenho preditivo já nos dados de treinamento.
 > (II) Correto. No overfitting, o modelo “decora” particularidades do treino e perde capacidade de generalizar, piorando
 > o desempenho em dados novos.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > (III) Correto. Ruído (variações aleatórias/erros) pode ser aprendido como se fosse padrão, aumentando a chance de
 > overfitting.
@@ -734,8 +716,6 @@ Gabarito: **B**
 ### Q28 · #4001677843 · FGV Analista - Tecnologia da Informação - Ciências de Dados - Perfil 7 (CVM) 2024 · sem resposta
 
 *Comissão de Valores Mobiliários* · p. 198
-
-25. Conceitos e aplicações de aprendizado de máquina
 
 Considere um modelo de rede neural projetado para tarefas de classificação de imagens. A arquitetura da rede consiste em
 várias camadas, incluindo camadas de entrada, ocultas e de saída. Durante o treinamento, o modelo aprende a atribuir
@@ -860,8 +840,6 @@ Preocupado, ele busca os resultados apresentados no treino e pode concluir que o
 Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 25. Conceitos e aplicações de aprendizado de máquina
->
 > (a) Errado. Treino ótimo e teste ruim caracteriza overfitting, não underfitting; além disso, “reduzir tempo de
 > treinamento” não é a medida típica para esse cenário.
 > (b) Errado. Se treino e teste são ruins, o quadro é de underfitting, mas a solução proposta (modelo menos complexo)
@@ -889,7 +867,6 @@ Gabarito: **D**
 > uma rede neural como rede profunda.
 > Apesar de complexo, é até possível modelar a aleatoriedade de um conjunto de dados, mas
 > não de dados individuais.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -902,7 +879,6 @@ Gabarito: **D**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 25. Conceitos e aplicações de aprendizado de máquina
 
 ## (sem heading) (4)
 
@@ -917,7 +893,7 @@ comportamento linear e não linear. Assinale a opção que define uma função s
 - **A)** σ(x) = (exp(x) – exp (-x))/ (1 + a(exp(x) + exp (-x))) onde a é o parâmetro de variação da função sigmoide.
 - **B)** σ(x) = (exp(x) + exp (-x))/ (1 - a(exp(x) - exp (x))) onde a é o parâmetro de crescimento da função sigmoide.
 - **C)** σ(x) = 1 / (exp(x) - exp (-ax)) onde a é o parâmetro de expansão da função sigmoide.
-- **D)** σ(x) = 1/ (1 - exp (ax)), onde a é o parâmetro de desenvolvimento da função sigmoide. 25. Conceitos e aplicações de aprendizado de máquina
+- **D)** σ(x) = 1/ (1 - exp (ax)), onde a é o parâmetro de desenvolvimento da função sigmoide.
 - **E)** σ(x) = 1/ (1 + exp (-ax)), onde a é o parâmetro de inclinação da função sigmoide. ✅
 
 Gabarito: **E**
@@ -954,7 +930,6 @@ que utilizam um sistema de rotulagem para categorizar dados visuais; e, redes ne
 vídeos e entender as relações entre as imagens.
 ( ) A visão computacional altera a imagem dando sentido ao seu conteúdo visual e realiza tarefas, como a rotulagem.
 As afirmativas são, segundo a ordem apresentada,
-25. Conceitos e aplicações de aprendizado de máquina
 
 - **A)** F - V - V.
 - **B)** V - V - F. ✅
@@ -986,7 +961,6 @@ confiabilidade das previsões por introduzir modelos orientados a dados obtidos 
 modelos de aprendizado de máquina pode ser medida por algumas métricas, como por exemplo a métrica Mean Absolute
 Error (MAE).
 Considere um modelo de regressão usado para prever valores de uma variável, conforme a tabela a seguir.
-25. Conceitos e aplicações de aprendizado de máquina
 
 O MAE para o conjunto de dados representado na tabela será
 
@@ -1036,7 +1010,6 @@ Gabarito: **B**
 > A letra C está incorreta.
 > Errado. Previsão de séries temporais é típica de modelos voltados a sequências (Ex: RNN/LSTM/Transformers), não a
 > característica distintiva de CNNs em imagens.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > A letra D está incorreta.
 > Errado. Validação cruzada é técnica de avaliação/validação de modelos e pode ser usada com qualquer algoritmo, não
@@ -1075,7 +1048,6 @@ energia ao meio-dia, quando normalmente nenhum membro da família está em casa.
 discrepante quando comparado ao consumo de energia pela manhã ou à noite (quando as pessoas geralmente estão em
 casa), mas é anômalo em relação ao horário em que ocorreu.
 A relação correta, na ordem dada, é:
-25. Conceitos e aplicações de aprendizado de máquina
 
 - **A)** 4 – 3 – 1 – 2.
 - **B)** 2 – 4 – 1 – 3. ✅
@@ -1101,7 +1073,6 @@ Em aplicações modernas de ciência de dados, como reconhecimento de padrões e
 aprendizado supervisionado tem se destacado por utilizar conjuntos de dados rotulados para treinar modelos capazes de
 generalizar para novos exemplos.
 Enunciado
-25. Conceitos e aplicações de aprendizado de máquina
 
 Assinale a afirmativa que descreve corretamente uma característica fundamental do aprendizado supervisionado em Machine
 Learning.
@@ -1127,7 +1098,7 @@ Gabarito: **B**
 > classificação binária.
 > Gabarito: Letra B
 
-### Q11 · #4001516230 · FGV 25. Conceitos e aplicações de aprendizado de máquina 2024 · sem resposta
+### Q11 · #4001516230 · FGV Prefeitura de Belo Horizonte (MG) 2024 · sem resposta
 
 *Prefeitura de Belo Horizonte (MG)* · p. 180
 
@@ -1160,7 +1131,6 @@ Gabarito: **D**
 > (F) Aprendizado por reforço não é usado para prever variável dependente com base em independentes. Trata-se de um
 > agente que aprende com base em recompensas e punições, interagindo com o ambiente
 > Gabarito: Letra D
-> 25. Conceitos e aplicações de aprendizado de máquina
 
 ### Q14 · #4001662295 · FGV Analista de Controle Externo - Especialidade: Tecnologia da Informação (TCE GO) 2024 · sem resposta
 
@@ -1171,7 +1141,6 @@ variedade de domínios.
 
 Uma característica dos modelos de aprendizado de máquina supervisionados e não supervisionados é que modelos
 supervisionados
-25. Conceitos e aplicações de aprendizado de máquina
 
 - **A)** exploram a detecção de outliers, enquanto modelos não supervisionados usam dados representados em formatos como XML ou JSON para treinamento..
 - **B)** geralmente têm menos tendência ao overfitting do que modelos não supervisionados.
@@ -1203,7 +1172,6 @@ Relacione os algoritmos populares listados a seguir, às suas respectivas defin
 
 2. Algoritmos de clustering
 3. Algoritmos de gradient boosting
-25. Conceitos e aplicações de aprendizado de máquina
 
 4. Algoritmos de regressão linear
 
@@ -1241,8 +1209,6 @@ desenvolvimento de algoritmos que podem aprender com dados. Seus três principai
 Supervisionado, Aprendizado Não Supervisionado e Aprendizado por Reforço.
 
 Com relação aos três tipos de algoritmos mencionados, avalie as afirmativas a seguir:
-
-25. Conceitos e aplicações de aprendizado de máquina
 
 I. No aprendizado supervisionado, os algoritmos são treinados com dados rotulados, ou seja, dados que contêm exemplos de
 entrada e saída correspondentes, e, portanto, associam tais entradas às saídas correspondentes.
@@ -1283,7 +1249,6 @@ Em Inteligência Artificial existem diversos tipos de aprendizado sendo que cada
 Com relação aos tipos de aprendizado, analise os itens a seguir.
 I. No aprendizado não supervisionado, o agente aprende a partir de padrões na entrada, mesmo que nenhum feedback
 explícito tenha sido fornecido anteriormente, sendo empregadas como as técnicas mais comuns a regressão e a classificação.
-25. Conceitos e aplicações de aprendizado de máquina
 
 II. No aprendizado acelerado, o agente usa grandes modelos de linguagens pré-existentes e aprende a partir de série de
 contribuições de uma rede semântica composta por conceitos, recompensas ou punições. Por exemplo, a falta de gorjeta no
@@ -1311,7 +1276,7 @@ Gabarito: **C**
 > mapeia entradas para as saídas.
 > Gabarito: Letra C
 
-### Q21 · #4001995541 · FGV 25. Conceitos e aplicações de aprendizado de máquina 2025 · sem resposta
+### Q21 · #4001995541 · FGV Tribunal de Contas do Estado de Roraima 2025 · sem resposta
 
 *Tribunal de Contas do Estado de Roraima* · p. 190
 
@@ -1338,7 +1303,6 @@ Gabarito: **A**
 > dados.
 > (V) SVM, árvores de decisão e regressão logística aprendem a partir de exemplos rotulados para prever classes ou
 > valores, sendo supervisionados.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > Gabarito: Letra A
 
@@ -1371,7 +1335,6 @@ Gabarito: **D**
 > um modelo que mapeia entradas para saídas.
 > (e) Errado. Buscar relacionamentos/padrões diretamente nos dados, sem rótulos, caracteriza o aprendizado não
 > supervisionado, não o supervisionado.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > Gabarito: Letra D
 
@@ -1395,7 +1358,6 @@ Gabarito: **A**
 > [!quote]- Comentário do professor (Estratégia)
 > (a) Correto. Agrupamento (clustering) trabalha com dados não rotulados, buscando formar grupos por similaridade;
 > classificação é supervisionada, usa dados rotulados no treino para prever a classe de novos exemplos.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > (b) Errado. Aqui os papéis foram invertidos: classes predefinidas e rótulos são típicos de classificação, enquanto
 > agrupamento não parte de classes previamente definidas.
@@ -1433,7 +1395,6 @@ Gabarito: **A**
 > sem depender de um sinal explícito de erro/custo.
 > (d) Errado. A aprendizagem competitiva ajusta pesos por competição entre neurônios (vencedor-leva-tudo), típica de
 > agrupamento, não por minimização do erro entre saída desejada e saída da rede.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > (e) Errado. A aprendizagem de Boltzmann está associada a redes estocásticas e otimização probabilística/energia, não é
 > a formulação direta de “diferença entre desejado e obtido” como função custo.
@@ -1518,7 +1479,6 @@ fiscalização, se um exame detalhado de documentação é ou não necessário.
 
 Idealmente, o sistema permitiria aos auditores direcionar mais tempo às auditorias complexas e agilizar a análise dos casos
 mais simples, otimizando o custo de pessoal e equipamento especializado. Contudo, não examinar detalhadamente um caso
-25. Conceitos e aplicações de aprendizado de máquina
 
 complexo pode custar muito caro ao governo, a ponto de anular quaisquer ganhos obtidos usando o sistema com um
 pequeno número de erros.
@@ -1603,7 +1563,6 @@ Gabarito: **C**
 > (d) Errado. Reinforcement Learning é um paradigma de aprendizado por recompensa, não um fenômeno de erro de
 > generalização.
 > (e) Errado. “Kerneling” remete a métodos com kernels (Ex: SVM), não ao fenômeno descrito.
-> 25. Conceitos e aplicações de aprendizado de máquina
 >
 > Gabarito: Letra C
 

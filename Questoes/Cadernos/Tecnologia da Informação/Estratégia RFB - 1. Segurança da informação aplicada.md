@@ -1,14 +1,14 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 926936935
 caderno: "Estratégia RFB · 1. Segurança da informação aplicada"
 materia: Tecnologia da Informação
-questoes: 60
+questoes: 66
 banca: "FGV"
-bancas: {"FGV": 60}
+bancas: {"FGV": 66}
 ano_min: 2008
-ano_max: 2022
+ano_max: 2023
 fiscal_pct: 12
 fonte: "inbox/RFB/Fluencia-Dados/md/1. Segurança da informação aplicada.md"
 pontos: "[[Questoes/Cadernos/Tecnologia da Informação/Estratégia RFB - 1. Segurança da informação aplicada]]"
@@ -17,11 +17,447 @@ pontos: "[[Questoes/Cadernos/Tecnologia da Informação/Estratégia RFB - 1. Seg
 
 Questões FGV do PDF do curso (`inbox/RFB/Fluencia-Dados/md/1. Segurança da informação aplicada.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 60. No mapa de headings: 57.
+Questões: 66. No mapa de headings: 63.
 
-## Criptografia: algoritmos, garantias e sentido das chaves (24)
+## Outros Atributos Essenciais (12)
 
-### Q1 · #4001245797 · FGV Analista Judiciário - Área Administrativa - Tecnologia da Informação (Poder Judiciário da União) 2022 · sem resposta
+### Q1 · #7731762423 · FGV Câmara dos Deputados 2023 · sem resposta
+
+*Câmara dos Deputados* · p. 98
+
+Na área da Segurança da Informação, há aspectos fundamentais para o desenvolvimento de
+políticas de armazenamento e uso de dados, tais como Confidencialidade, Integridade,
+Disponibilidade e Autenticidade. No campo da Tecnologia da Informação, dada a necessidade
+de trafegar dados pela Internet, a confidencialidade torna-se um ponto crítico. Nesse contexto,
+assinale a estratégia de proteção mais adequada para preservar a confiabilidade de dados.
+
+- **A)** Criação de backups em tempo real.
+- **B)** Emprego de software antivírus.
+- **C)** Instalação de centros de supercomputação.
+- **D)** Redundância nos dispositivos de armazenamento.
+- **E)** Uso de criptografia. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A confidencialidade dos dados, especialmente na área de Segurança da Informação, é um
+> aspecto crítico que garante que as informações sejam acessíveis somente a pessoas
+> autorizadas. Ao considerar o tráfego de dados pela Internet, a proteção da confidencialidade
+> torna-se ainda mais crucial. Vamos analisar as opções:
+> (a) Errado. Esta prática é essencial para garantir a disponibilidade dos dados, mas não aborda
+> diretamente a confidencialidade.
+> (b) Errado. Embora os antivírus sejam importantes para a segurança dos dados, eles são mais
+> focados em proteger contra malware e não garantem especificamente a confidencialidade dos
+> dados.
+> (c) Errado. Os centros de supercomputação não são diretamente relacionados à proteção da
+> confidencialidade dos dados. Eles são mais voltados para processamento de dados em grande
+> escala.
+> (d) Errado. A redundância é uma estratégia para garantir a disponibilidade e a integridade dos
+> dados, mas não aborda a confidencialidade.
+> 
+> 
+> 
+>
+> (e) Correto. A criptografia é a técnica mais adequada para proteger a confidencialidade dos
+> dados. Ela garante que os dados, mesmo se interceptados durante a transmissão pela Internet,
+> não possam ser lidos ou compreendidos sem a chave de descriptografia apropriada.
+> Portanto, para preservar a confidencialidade dos dados, especialmente no tráfego pela Internet,
+> a estratégia mais adequada é o uso de criptografia.
+
+### Q4 · #7876448616 · FGV TCE-TO 2022 · sem resposta
+
+*TCE-TO* · p. 100
+
+O auditor José recebeu o arquivo AnexoJ em formato digital. Antes de proceder com a
+abertura do AnexoJ, José determinou a fidedignidade do referido arquivo, avaliando a
+conformidade dos dados do AnexoJ por ele recebido com os dados do AnexoJ transmitido
+pelo emissor.
+Essa avaliação feita por José em AnexoJ está diretamente relacionada com o seguinte princípio
+da segurança de informações:
+
+- **A)** integridade; ✅
+- **B)** confidencialidade;
+- **C)** autenticidade;
+- **D)** disponibilidade;
+- **E)** qualidade.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> José quer saber se os dados recebidos são fidedignos em relação aos dados enviados, logo se
+> trata de uma preocupação com relação à integridade.
+
+### Q10 · #4001069297 · FGV Analista Judiciário - Área Apoio Especializado - Suporte em Tecnologia da Informação (TJDFT) 2022 · sem resposta
+
+*Tribunal de Justiça do Distrito Federal e dos Territórios* · p. 105
+
+Lucas é um trader profissional que trabalha em uma corretora de valores. Ele efetua muitas operações durante o período em
+que a bolsa negocia seus ativos. Após fazer uma revisão em suas operações do dia, não validou, como sendo efetuadas por
+ele, algumas das operações que obtiveram prejuízo. Lucas, então, entrou em contato com a corretora e esta demonstrou, a
+partir de registros de auditoria e garantia de identidade, que as operações em questão realmente foram executadas por ele.
+
+Para que a corretora prove que foi Lucas quem realmente executou as operações, ela deve fazer uso do conceito de
+segurança chamado:
+
+- **A)** confidencialidade;
+- **B)** autenticidade;
+- **C)** integridade;
+- **D)** disponibilidade;
+- **E)** irretratabilidade. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Para que a corretora prove que foi Lucas quem realmente executou as operações, ela deve fazer uso do conceito de
+> segurança chamado Irretratabilidade ou Não-Repúdio, que é a garantia de que o autor não possa negar que ele
+>
+> realizou as operações.
+>
+> Gabarito: Letra E
+
+### Q29 · #2379458350 · FGV Fiscal de Tributos (Pref Niterói/RJ) 2015 · sem resposta
+
+*Prefeitura de Niterói (RJ)* · p. 118
+
+A Segurança da Informação (SI) está associada a um conjunto de atributos básicos que devem ser respeitados na análise e
+planejamento de mecanismos e procedimentos para proteção. Considere uma suposta lista desses atributos, mostrada a
+seguir.
+I. Autenticidade
+II. Confidencialidade
+III. Conformidade
+IV. Disponibilidade
+V. Integridade
+VI. Irretratabilidade
+VII. Presteza
+Dessa lista, um item que NÃO é usualmente reconhecido como um dos atributos básicos da SI é:
+
+- **A)** Presteza; ✅
+- **B)** Integridade;
+- **C)** Disponibilidade;
+- **D)** Confidencialidade;
+- **E)** Autenticidade.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Confidencialidade, Integridade e Disponibilidade são atributos básicos da Segurança da Informação – assim como a
+> Autenticidade. Presteza, não!
+> Gabarito: Letra A
+
+### Q40 · #4000876348 · FGV Técnico da Defensoria Pública - Técnico em Informática (DPE RO) 2015 · sem resposta
+
+*Defensoria Pública do Estado de Rondônia* · p. 126
+
+Em relação à segurança da informação, analise as afirmativas a seguir:
+I. As normas de segurança da informação orientam a dar maior atenção à confidencialidade, por ser a dimensão mais
+importante.
+II. Aspectos administrativos, como contratação e demissão de funcionários, não afetam a segurança da informação.
+III. Segurança da informação envolve aspectos tecnológicos, físicos e humanos.
+Está correto somente o que se afirma em:
+
+- **A)** I;
+- **B)** II;
+- **C)** III; ✅
+- **D)** I e II;
+- **E)** II e III.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (I) Errado, não há uma dimensão de segurança mais importante que o outra; (II) Errado, claro que afetam... um
+> funcionário demitido que queira se vingar de alguma forma e tenha acesso a dados importantes pode afetar a
+> segurança da informação; (III) Correto, não se trata apenas de aspectos tecnológicos.
+> Gabarito: Letra C
+
+### Q41 · #62045606 · FGV Analista de Tecnologia da Informação - Segurança da Informação (TCE SE) 2015 · sem resposta
+
+*Tribunal de Contas do Estado de Sergipe* · p. 126
+
+Um analista de segurança da informação de uma empresa deve escolher algoritmos para implementar dois mecanismos
+criptográficos básicos: a assinatura digital para assegurar a autenticidade de documentos e o hashing para verificação de
+integridade de arquivos.
+Em relação ao algoritmo para assinatura digital e ao algoritmo de hashing, o analista deve escolher, respectivamente:
+
+- **A)** MD5 e SHA;
+- **B)** RSA e IDEA;
+- **C)** RSA e MD5; ✅
+- **D)** AES e DES;
+- **E)** IDEA e SHA.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A letra A está incorreta.
+> Errado, ambos são algoritmos de hashing;
+> A letra B está incorreta.
+> Errado, IDEA não é um algoritmo de hashing;
+> A letra C está correta.
+> Correto;
+> A letra D está incorreta.
+> Errado, AES não é um algoritmo para assinatura digital e DES não é um algoritmo de hashing;
+> A letra E está incorreta.
+> Errado, IDEA não é um algoritmo para assinatura digital.
+
+### Q43 · #4001435951 · FGV Analista de Sistemas (DPE MT) 2015 · sem resposta
+
+*Defensoria Pública do Estado de Mato Grosso* · p. 128
+
+As funções de hashes criptográficos devem possuir determinadas características para o seu funcionamento adequado:
+
+- **A)** O valor de saída da função tenha tamanho variável.
+- **B)** O valor de entrada da função tenha um tamanho fixo.
+- **C)** O valor de entrada possa ser facilmente achado, dado o hash de saída.
+- **D)** Os dois tipos de chaves assimétricas sejam utilizados.
+- **E)** O número de colisões seja o menor possível. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A letra A está incorreta.
+> Errado, deve ter tamanho fixo;
+> A letra B está incorreta.
+> Errado, pode ter um tamanho variável;
+> A letra C está incorreta.
+> Errado, deve ser extremamente difícil de encontrá-lo;
+> A letra D está incorreta.
+> Errado, não se utilizam chaves assimétricas;
+> A letra E está correta.
+> Correto.
+
+### Q44 · #1187047940 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
+
+*Controladoria-Geral do Estado do Maranhão* · p. 128
+
+Com relação aos aspectos da segurança da informação, analise as afirmativas a seguir.
+I. Autenticação – visa garantir ao remetente e ao destinatário a identidade da outra parte envolvida na comunicação,
+confirmando ou não se é de fato quem alega ser.
+II. Integridade – visa garantir que apenas o remetente e o destinatário pretendido devem poder entender o conteúdo da
+mensagem transmitida.
+III. Confidencialidade – visa garantir que o conteúdo da comunicação, durante a transmissão, não seja alterado por acidente
+ou por má intenção.
+Assinale:
+
+- **A)** se somente a afirmativa I estiver correta. ✅
+- **B)** se somente a afirmativa II estiver correta.
+- **C)** se somente a afirmativa III estiver correta.
+- **D)** se somente as afirmativas I e II estiverem corretas.
+- **E)** se todas as afirmativas estiverem corretas.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (I) Correto. A autenticidade/autenticação garante que quem envia a informação é quem diz ser. Uma maneira de
+> garanti-la é com a autenticação de usuários.
+> (II) Errado. A questão trata da Confidencialidade, ou seja, visa garantir que a informação não seja acessada por alguém
+> não autorizado. Uma maneira de garanti-la seria a criptografia dos dados.
+> (III) Errado. A questão trata da Integridade, ou seja, visa garantir que a informação não será perdida ou modificada por
+> alguém não autorizado.
+> A questão trocou as definições dos itens II e III e, portanto, apenas o item I está correto.
+> Gabarito: Letra A
+
+### Q47 · #4001435952 · FGV Analista de Sistemas (SUS AM) 2014 · sem resposta
+
+*Secretaria de Estado de Saúde do Amazonas* · p. 130
+
+Um certificado digital é um arquivo de dados contendo segmentos ou seções que possuem informações obrigatórias e
+adicionais armazenada em extensões. A utilização de certificados digitais permite que sejam agregados requisitos de
+segurança na tramitação de informações. Dentre esses requisitos, está a garantia da impossibilidade de que o autor recuse a
+autoria. Esse é o requisito de:
+
+- **A)** integridade.
+- **B)** não-repúdio. ✅
+- **C)** privacidade.
+- **D)** autenticidade.
+- **E)** sigilo.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> O requisito que garante a impossibilidade de que o autor recuse a autoria é o não-repúdio (ou irretratabilidade).
+>
+> Gabarito: Letra B
+
+### Q57 · #1790641176 · FGV Assistente Judiciário - Programador (TJ AM) 2013 · sem resposta
+
+*Tribunal de Justiça do Estado do Amazonas* · p. 136
+
+Com relação à Segurança da Informação, assinale V para a afirmativa verdadeira e F para a falsa.
+(   ) o termo INTEGRIDADE é caracterizado por uma situação em que a informação deve estar correta, ser verdadeira e não
+estar corrompida.
+(   ) o termo AUTENTICAÇÃO é caracterizado por uma situação que garante a um usuário ser quem de fato alega ser.
+(   ) o termo CONFIDENCIALIDADE é caracterizado pela situação que garante a um sistema estar aderente à legislação
+pertinente.
+As afirmativas são, respectivamente,
+
+- **A)** F, V e F.
+- **B)** F, V e V.
+- **C)** V, F e F.
+- **D)** V, V e F. ✅
+- **E)** F, F e V.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (V) A integridade realmente se caracteriza por uma situação em que a informação deve estar correta, ser verdadeira e
+> não estar corrompida; (V) A autenticação realmente se caracteriza por uma situação que garante a um usuário ser
+> quem de fato alega ser; (F) Isso seria mais próximo à legalidade.
+> Gabarito: Letra D
+
+### Q61 · #4001435962 · FGV Analista de Informática Legislativa - Especialidade Análise de Sistemas (SF) 2011 · sem resposta
+
+*Senado Federal* · p. 139
+
+Um certificado digital é um arquivo eletrônico que identifica quem é o seu titular, pessoa física ou jurídica, ou seja, é um
+documento eletrônico de identidade. Quando são realizadas transações, de forma presencial, muitas vezes é solicitada uma
+identificação, por meio de um registro que comprove a identidade. Na Internet, quando as transações são feitas de forma
+eletrônica, o Certificado Digital surge como forma de garantir a identidade das partes envolvidas. Entre os fatores garantidos
+pela Certificação Digital, dois são descritos a seguir:
+I. É a garantia de que somente o titular do Certificado poderia ter realizado determinada operação.
+II. É a garantia de que as informações trocadas nas transações eletrônicas não foram alteradas no caminho que percorreram.
+Esses fatores são conhecidos, respectivamente, por:
+
+- **A)** Não-repúdio e Privacidade nas transações.
+- **B)** Não-repúdio e Integridade das mensagens. ✅
+- **C)** Confidencialidade e Integridade das mensagens.
+- **D)** Autenticidade e Integridade das mensagens.
+- **E)** Autenticidade e Privacidade nas transações.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (I) Trata-se do Não-Repúdio; (II) Trata-se da Integridade das mensagens.
+> Professor, o primeiro não deveria ser Autenticidade? Não, a autenticidade seria a garantia da garantia da identidade da
+> origem e destino da informação.
+> Gabarito: Letra B
+
+### Q62 · #32902330 · FGV Auditor Fiscal da Receita Estadual (SEFAZ RJ) 2011 · sem resposta
+
+*Secretaria de Estado da Fazenda do Rio de Janeiro* · p. 139
+
+Segurança da Informação é um tema que se reveste atualmente de alta importância para os negócios. Um de seus aspectos
+mais relevantes está associado à capacidade do sistema de permitir que alguns usuários acessem determinadas informações e
+paralelamente impede que outros, não autorizados, a vejam. O aspecto abordado é denominado
+
+- **A)** Integridade.
+- **B)** Privacidade.
+- **C)** Confidencialidade. ✅
+- **D)** Vulnerabilidade.
+- **E)** Disponibilidade.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A capacidade do sistema de permitir que alguns usuários acessem determinadas informações e paralelamente impede
+> que outros, não autorizados, a vejam trata da confidencialidade.
+> Gabarito: Letra C
+
+## Criptografia: algoritmos, garantias e sentido das chaves (28)
+
+### Q2 · #7660486972 · FGV SEFAZ-MT 2023 · sem resposta
+
+*SEFAZ-MT* · p. 99
+
+Algoritmos de ciframento são frequentemente utilizados para proteger informações, transações
+comerciais e financeiras realizadas por meio de meios eletrônicos, em particular, pela internet.
+Sobra esses algoritmos, assinale a afirmativa correta.
+
+- **A)** 3DES é uma função de espelhamento unidirecional.
+- **B)** ElGamal é um algoritmo de chave privada.
+- **C)** AES é um algoritmo assimétrico com chaves de tamanho fixo.
+- **D)** Blowfish é uma cifra simétrica de blocos. ✅
+- **E)** SHA é um algoritmo de chave pública de tamanho variável.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (a) Errado. 3DES (Triple Data Encryption Standard) é um algoritmo simétrico de criptografia que
+> utiliza três vezes a aplicação do algoritmo DES;
+> (b) Errado. ElGamal é um algoritmo de criptografia assimétrica que utiliza um par de chaves:
+> uma chave pública e uma chave privada;
+> (c) Errado. AES (Advanced Encryption Standard) é um algoritmo simétrico de criptografia com
+> chaves de tamanho variável (128, 192 ou 256 bits);
+> (d) Correto. Blowfish é de fato uma cifra simétrica de blocos amplamente utilizada para
+> criptografia de dados;
+> (e) Errado. Trata-se de uma família de algoritmos de hash criptográficos que produzem um
+> resumo único (hash) de tamanho fixo para dados de entrada. Não é um algoritmo de chave
+> pública.
+
+### Q3 · #7571382550 · FGV SEAD-AP 2022 · sem resposta
+
+*SEAD-AP* · p. 99
+
+Com relação aos métodos de criptografia de chave pública, considere as afirmativas a seguir.
+
+I. Cada participante em um sistema de chave pública possui um par de chaves, uma pública e
+outra, privada.
+II. Qualquer participante pode criptografar e decriptografar uma mensagem usando a própria
+chave privada.
+III. Quando o participante P1 envia uma mensagem criptografada para P2, é preciso que P2
+conheça a chave privada de P1.
+É correto somente o que se afirma em
+
+- **A)** I. ✅
+- **B)** II.
+- **C)** III.
+- **D)** I e II.
+- **E)** II e III.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (I) Correto; (II) Errado, só é possível decriptografar uma mensagem usando a própria chave
+> privada se ela foi criptografada usando sua chave pública; (III) Errado, a chave privada é...
+> privada, logo P2 não pode conhecer a chave privada de P1.
+
+### Q5 · #7041530355 · FGV TCE-TO 2022 · sem resposta
+
+*TCE-TO* · p. 101
+
+As funções de hash são comumente empregadas nos mecanismos de segurança da
+informação.
+Quanto às suas propriedades básicas, para que o algoritmo de hash seja considerado forte, é
+correto afirmar que:
+
+- **A)** a mesma entrada deve produzir saídas diferentes;
+- **B)** deve ser difícil encontrar duas entradas que produzam o mesmo hash; ✅
+- **C)** deve ser possível produzir a entrada original a partir do hash resultante;
+- **D)** pequenas mudanças na entrada devem produzir pequenas mudanças no hash resultante;
+- **E)** mesmo que as entradas possuam o mesmo tamanho, os resultados de hash terão tamanhos diferentes.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (a) Errado, deve produzir a mesma saída; (b) Correto; (c) Errado, idealmente deve ser impossível
+> produzir a enrada original a partir do hash resultante; (d) Errado, pequenas mudanças na
+> entrada devem produzir grandes mudanças no hash resultante; (e) Errado, o hash resultante
+> sempre terá o mesmo tamanho.
+
+### Q6 · #7375624513 · FGV TCE-TO 2022 · sem resposta
+
+*TCE-TO* · p. 101
+
+Bernardo e João são auditores recém-concursados no TCE/TO. Bernardo precisa enviar
+documentos sigilosos para João e vice-versa, contudo, nenhum deles utilizou ainda a
+ferramenta de criptografia disponível na instituição.
+Sabendo-se que é utilizada a criptografia por chave pública, o procedimento que deve ser
+seguido por cada auditor antes de tramitar os documentos é:
+
+- **A)** gerar um par de chaves a ser usado para encriptação e decriptação dos documentos; importar a chave pública no registrador público da instituição; guardar a chave privada; e encriptar os documentos utilizando a chave pública do destinatário; ✅
+- **B)** gerar um par de chaves a ser usado para encriptação e decriptação dos documentos; importar a chave pública no registrador público da instituição; enviar a chave privada para o destinatário; e encriptar um documento utilizando a chave privada enviada;
+- **C)** gerar um par de chaves a ser usado para encriptação e decriptação dos documentos; importar a chave pública no registrador público da instituição; guardar a chave privada; e encriptar os documentos utilizando a chave privada do remetente;
+- **D)** gerar a chave pública para encriptação e decriptação dos documentos; enviar a chave pública para o destinatário; e encriptar os documentos utilizando a chave pública enviada;
+- **E)** combinar uma senha entre eles; encriptar e decriptar os documentos utilizando a senha combinada.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (a) Correto; (b) Errado, não se envia sua chave privada para o destinatário, porque a chave é
+> privada. E encripta-se o documento utilizando a chave pública do destinatário; (c) Errado,
+> encripta-se os documentos utilizando a chave pública do destinatário; (d) Errado, deve-se gerar
+> o par de chaves e não é necessário enviar a chave pública para o destinatário; (e) Errado, não
+> faz nenhum sentido.
+
+### Q7 · #4001245797 · FGV Analista Judiciário - Área Administrativa - Tecnologia da Informação (Poder Judiciário da União) 2022 · sem resposta
 
 *Tribunal Regional do Trabalho do Maranhão (16ª Região)* · p. 102
 
@@ -54,7 +490,7 @@ Gabarito: **A**
 >
 > Gabarito: Letra A
 
-### Q3 · #4001069110 · FGV Analista Judiciário - Área Apoio Especializado - Análise de Sistemas (TJDFT) 2022 · sem resposta
+### Q9 · #4001069110 · FGV Analista Judiciário - Área Apoio Especializado - Análise de Sistemas (TJDFT) 2022 · sem resposta
 
 *Tribunal de Justiça do Distrito Federal e dos Territórios* · p. 104
 
@@ -93,7 +529,6 @@ Gabarito: **D**
 > verificar a autenticidade, integridade e não-repúdio da mensagem. Professor, onde entra a criptografia? E também
 > não entendi como Bráulio vai saber qual é a chave secreta?
 >
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 >
 > Ana junta a chave secreta com a assinatura da mensagem, criptografa tudo com a chave pública de Bráulio e envia o
 > conjunto todo (garantindo a confidencialidade). Quando Bráulio receber, somente ele poderá descriptografar porque
@@ -106,9 +541,10 @@ Gabarito: **D**
 > Basta gerar outro hash da mensagem em claro e comparar com o hash da mensagem recebido: se forem iguais,
 > significa que a mensagem é íntegra, autêntica e irretratável.
 >
+> E por que fazer esse processo todo complicado, professor? Porque algoritmos de criptografia simétrica possuem uma
 > […]
 
-### Q5 · #4001073093 · FGV Agente de Tributos Estaduais - Administração Tributária (SEFAZ BA) 2022 · sem resposta
+### Q11 · #4001073093 · FGV Agente de Tributos Estaduais - Administração Tributária (SEFAZ BA) 2022 · sem resposta
 
 *Secretaria de Estado da Fazenda da Bahia* · p. 106
 
@@ -139,7 +575,7 @@ Gabarito: **B**
 > A letra E está incorreta.
 > Errado, é um algoritmo de criptografia simétrica.
 
-### Q10 · #190677670 · FGV Analista Legislativo - Especialidade: Tecnologia da Informação - Infraestrutura de Redes e Comunicação (ALE-RO) 2018 · sem resposta
+### Q16 · #190677670 · FGV Analista Legislativo - Especialidade: Tecnologia da Informação - Infraestrutura de Redes e Comunicação (ALE-RO) 2018 · sem resposta
 
 *Assembleia Legislativa do Estado de Rondônia* · p. 110
 
@@ -161,11 +597,9 @@ Gabarito: **A**
 > Errado, não faz nenhum sentido; (e) Errado, isso garantiria a integridade e, não, a confidencialidade.
 > Gabarito: Letra A
 
-### Q11 · #1019001906 · FGV Analista de Gestão - Tecnologia da Informação (COMPESA PE) 2018 · sem resposta
+### Q17 · #1019001906 · FGV Analista de Gestão - Tecnologia da Informação (COMPESA PE) 2018 · sem resposta
 
 *Companhia Pernambucana de Saneamento* · p. 110
-
-1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 
 O usuário U1 precisa compartilhar uma chave simétrica K com o usuário U2. Para prover controle de integridade,
 autenticidade e sigilo para a chave K, o usuário U1 deve gerar a sua assinatura digital para essa chave e, em seguida,
@@ -188,7 +622,7 @@ Gabarito: **D**
 > para descriptografar a chave K (garantindo o sigilo) e a sua assinatura (garantindo a integridade e a autenticidade).
 > Gabarito: Letra D
 
-### Q15 · #4001107903 · FGV Analista Censitário - Análise de Sistema - Suporte a Comunicação e Rede (IBGE) 2017 · sem resposta
+### Q21 · #4001107903 · FGV Analista Censitário - Análise de Sistema - Suporte a Comunicação e Rede (IBGE) 2017 · sem resposta
 
 *Instituto Brasileiro de Geografia e Estatística* · p. 113
 
@@ -214,7 +648,7 @@ Gabarito: **A**
 > cadeia de certificados.
 > Gabarito: Letra A
 
-### Q16 · #4001107897 · FGV Analista Censitário - Análise de Sistema - Suporte a Comunicação e Rede (IBGE) 2017 · sem resposta
+### Q22 · #4001107897 · FGV Analista Censitário - Análise de Sistema - Suporte a Comunicação e Rede (IBGE) 2017 · sem resposta
 
 *Instituto Brasileiro de Geografia e Estatística* · p. 113
 
@@ -224,7 +658,7 @@ A opção correta em relação ao protocolo SSL é:
 - **B)** combina criptografia assimétrica e simétrica para garantir segurança no tráfego de dados; ✅
 - **C)** garante a autenticação através da utilização necessária de certificados digitais X.509 em ambos os lados da comunicação;
 - **D)** o lado cliente é quem define unilateralmente os algoritmos de criptografia a serem usados na comunicação;
-- **E)** nem todos os protocolos de roteamento de tráfego são suportados pelo SSL. 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
+- **E)** nem todos os protocolos de roteamento de tráfego são suportados pelo SSL.
 
 Gabarito: **B**
 
@@ -240,7 +674,7 @@ Gabarito: **B**
 > A letra E está incorreta.
 > Errado, todos são suportados.
 
-### Q17 · #1654144998 · FGV Especialista Legislativo - Informática (ALE RJ) 2016 · sem resposta
+### Q23 · #1654144998 · FGV Especialista Legislativo - Informática (ALE RJ) 2016 · sem resposta
 
 *Assembleia Legislativa do Estado do Rio de Janeiro* · p. 114
 
@@ -260,7 +694,7 @@ Gabarito: **E**
 > Algoritmos simétricos: IDEA, AES; algoritmos assimétricos: RSA; algoritmos de hash: SHA, MD5.
 > Gabarito: Letra E
 
-### Q18 · #1681272946 · FGV 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf 2015 · sem resposta
+### Q24 · #1681272946 · FGV Tribunal de Justiça do Estado do Piauí 2015 · sem resposta
 
 *Tribunal de Justiça do Estado do Piauí* · p. 114
 
@@ -301,7 +735,7 @@ Gabarito: **B**
 > A letra E está incorreta.
 > Errado, corresponde aos certificados de autenticidade.
 
-### Q24 · #2350967417 · FGV Fiscal de Posturas (Pref Niterói/RJ) 2015 · sem resposta
+### Q30 · #2350967417 · FGV Fiscal de Posturas (Pref Niterói/RJ) 2015 · sem resposta
 
 *Prefeitura de Niterói (RJ)* · p. 119
 
@@ -325,7 +759,7 @@ Gabarito: **B**
 > Criptografia Assimétrica, em que temos um par de chaves: uma privada/secreta e uma pública.
 > Gabarito: Letra B
 
-### Q27 · #1684946691 · FGV Analista da Procuradoria - Analista de Sistemas Negócios Suporte e Microinformática (PGE RO) 2015 · sem resposta
+### Q33 · #1684946691 · FGV Analista da Procuradoria - Analista de Sistemas Negócios Suporte e Microinformática (PGE RO) 2015 · sem resposta
 
 *Procuradoria Geral do Estado de Rondônia* · p. 121
 
@@ -353,7 +787,7 @@ Gabarito: **E**
 > A letra E está correta.
 > Correto.
 
-### Q28 · #1683392847 · FGV Analista da Procuradoria - Analista de Sistemas Desenvolvimento (PGE RO) 2015 · sem resposta
+### Q34 · #1683392847 · FGV Analista da Procuradoria - Analista de Sistemas Desenvolvimento (PGE RO) 2015 · sem resposta
 
 *Procuradoria Geral do Estado de Rondônia* · p. 121
 
@@ -362,7 +796,6 @@ I. Uma desvantagem da criptografia assimétrica é o baixo desempenho, por exigi
 II. O não repúdio é obtido através de criptografia simétrica.
 III. Um exemplo de uso de cifra de transposição é a cifra de César, usada pelo político romano para se comunicar com seus
 generais.
-1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 
 Está correto somente o que se afirma em:
 
@@ -380,7 +813,7 @@ Gabarito: **A**
 > obtido a partir da criptografia assimétrica; (III) Errado, a Cifra de César é uma cifra de substituição e, não, transposição.
 > Gabarito: Letra A
 
-### Q29 · #982791947 · FGV Analista da Defensoria Pública - Analista de Redes e Comunicação de Dados (DPE RO) 2015 · sem resposta
+### Q35 · #982791947 · FGV Analista da Defensoria Pública - Analista de Redes e Comunicação de Dados (DPE RO) 2015 · sem resposta
 
 *Defensoria Pública do Estado de Rondônia* · p. 122
 
@@ -407,14 +840,13 @@ Gabarito: **A**
 > conhece nenhum algoritmo que resolva eficientemente este problema. Uma recente iniciativa de diversos
 > pesquisadores concluída em 2009, de fatorar um número de 232 dígitos (RSA-768) utilizando centenas de máquinas
 > demorou 3 anos e os pesquisadores estimaram que um modulo RSA de 1024 bits demoraria mais ou menos 3000
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 >
 > anos. Logo, a dificuldade de quebrar o algoritmo RSA realmente reside na impossibilidade prática de fatoração de
 > números inteiros suficientemente grandes; (II) Errado, são utilizadas chaves diferentes: pública e privada; (III) Errado,
 > apenas a chave pública deve ser conhecida por todas as partes.
 > Gabarito: Letra A
 
-### Q30 · #982483543 · FGV Analista da Defensoria Pública - Analista de Redes e Comunicação de Dados (DPE RO) 2015 · sem resposta
+### Q36 · #982483543 · FGV Analista da Defensoria Pública - Analista de Redes e Comunicação de Dados (DPE RO) 2015 · sem resposta
 
 *Defensoria Pública do Estado de Rondônia* · p. 123
 
@@ -440,7 +872,7 @@ Gabarito: **A**
 > A letra E está incorreta.
 > Errado, qualquer autoridade certificadora pode revogar certificados.
 
-### Q31 · #1608941620 · FGV Agente de Fiscalização - Tecnologia da Informação (TCM SP) 2015 · sem resposta
+### Q37 · #1608941620 · FGV Agente de Fiscalização - Tecnologia da Informação (TCM SP) 2015 · sem resposta
 
 *Tribunal de Contas do Município de São Paulo* · p. 123
 
@@ -451,7 +883,7 @@ Para garantir a autenticação do autor e a confidencialidade dos dados, será n
 - **A)** dois algoritmos fortes de criptografia simétrica;
 - **B)** criptografia simétrica para garantir a autoria e assimétrica para ciframento dos dados;
 - **C)** dois pares de chaves públicas e privadas; ✅
-- **D)** criptografia assimétrica para assinatura digital; 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
+- **D)** criptografia assimétrica para assinatura digital;
 - **E)** assinatura digital para autoria e um algoritmo de hashing para assegurar a confidencialidade.
 
 Gabarito: **C**
@@ -476,7 +908,7 @@ Gabarito: **C**
 > A letra E está incorreta.
 > Errado, algoritmo de hashing assegura integridade e, não, confidencialidade.
 
-### Q32 · #1656248349 · FGV Analista Judiciário Analista de Sistemas - Banco de Dados (TJ PI) 2015 · sem resposta
+### Q38 · #1656248349 · FGV Analista Judiciário Analista de Sistemas - Banco de Dados (TJ PI) 2015 · sem resposta
 
 *Tribunal de Justiça do Estado do Piauí* · p. 124
 
@@ -499,7 +931,7 @@ Gabarito: **E**
 > realmente mais rápida.
 > Gabarito: Letra E
 
-### Q33 · #1512854998 · FGV Analista Judiciário Analista de Sistemas - Desenvolvimento (TJ PI) 2015 · sem resposta
+### Q39 · #1512854998 · FGV Analista Judiciário Analista de Sistemas - Desenvolvimento (TJ PI) 2015 · sem resposta
 
 *Tribunal de Justiça do Estado do Piauí* · p. 125
 
@@ -526,11 +958,10 @@ Gabarito: **A**
 > A letra D está incorreta.
 > Errado, faz uso no total de três chaves (pública, privada e secreta);
 > A letra E está incorreta.
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 >
 > Errado, faz uso no total de três chaves (pública, privada e secreta).
 
-### Q36 · #1547949091 · FGV Analista Judiciário - Apoio Especializado - Tecnologia da Informação (TJ BA) 2014 · sem resposta
+### Q42 · #1547949091 · FGV Analista Judiciário - Apoio Especializado - Tecnologia da Informação (TJ BA) 2014 · sem resposta
 
 *Tribunal de Justiça do Estado da Bahia* · p. 127
 
@@ -554,11 +985,10 @@ Gabarito: **A**
 > A letra D está incorreta.
 > Errado, não é necessário ter uma chave autoassinada para realizar codificação de textos;
 > A letra E está incorreta.
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 >
 > Errado, essa não é uma característica da criptografia assimétrica – pode ser utilizado por criptografia simétrica.
 
-### Q39 · #1452008034 · FGV Analista de Sistemas (CM Recife/PE) 2014 · sem resposta
+### Q45 · #1452008034 · FGV Analista de Sistemas (CM Recife/PE) 2014 · sem resposta
 
 *Câmara Municipal de Recife (PE)* · p. 129
 
@@ -577,13 +1007,12 @@ Gabarito: **E**
 > assimétrico.
 > Gabarito: Letra E
 
-### Q40 · #1726284145 · FGV Analista Judiciário - Analista de Sistemas Infraestrutura de Redes e Comunicação de Dados (TJ GO) 2014 · sem resposta
+### Q46 · #1726284145 · FGV Analista Judiciário - Analista de Sistemas Infraestrutura de Redes e Comunicação de Dados (TJ GO) 2014 · sem resposta
 
 *Tribunal de Justiça do Estado de Goiás* · p. 129
 
 Dois estagiários de TI discutiram o uso de criptografia simétrica, levantando vários argumentos, e analisando as características
 desse tipo de criptografia. A única afirmativa verdadeira nessa discussão foi que os algoritmos de criptografia simétrica:
-1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 
 - **A)** são mais lentos que os de criptografia assimétrica;
 - **B)** precisam de um mecanismo de distribuição de chaves públicas;
@@ -605,7 +1034,7 @@ Gabarito: **C**
 > A letra E está incorreta.
 > Errado, essa seria a criptografia assimétrica.
 
-### Q43 · #1563011322 · FGV Técnico Superior Especializado - Redes de Computadores (DPE RJ) 2014 · sem resposta
+### Q49 · #1563011322 · FGV Técnico Superior Especializado - Redes de Computadores (DPE RJ) 2014 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 131
 
@@ -620,8 +1049,6 @@ Com relação aos algoritmos de criptografia simétrica, pode-se afirmar que
 Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
->
 > A letra A está incorreta.
 > Errado, são geralmente mais rápidos;
 > A letra B está correta.
@@ -634,7 +1061,7 @@ Gabarito: **B**
 > Errado, é a criptografia assimétrica que é utilizada como base para o funcionamento de autenticação com certificados
 > digitais.
 
-### Q45 · #1563780096 · FGV Técnico Superior Especializado - Segurança da Informação (DPE RJ) 2014 · sem resposta
+### Q51 · #1563780096 · FGV Técnico Superior Especializado - Segurança da Informação (DPE RJ) 2014 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 133
 
@@ -660,7 +1087,7 @@ Gabarito: **A**
 > A letra E está incorreta.
 > Errado, utiliza-se apenas uma chave pública.
 
-### Q46 · #1563771413 · FGV Técnico Superior Especializado - Segurança da Informação (DPE RJ) 2014 · sem resposta
+### Q52 · #1563771413 · FGV Técnico Superior Especializado - Segurança da Informação (DPE RJ) 2014 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 133
 
@@ -676,8 +1103,6 @@ abaixo, a escolha deve recair no algoritmo
 Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
->
 > A letra A está incorreta.
 > Errado, é simétrico;
 > A letra B está incorreta.
@@ -689,7 +1114,7 @@ Gabarito: **E**
 > A letra E está correta.
 > Correto.
 
-### Q54 · #4001435959 · FGV Analista Legislativo - Análise de Suporte de Sistemas - Reaplicação (SF) 2011 · sem resposta
+### Q60 · #4001435959 · FGV Analista Legislativo - Análise de Suporte de Sistemas - Reaplicação (SF) 2011 · sem resposta
 
 *Senado Federal* · p. 138
 
@@ -710,13 +1135,12 @@ Gabarito: **D**
 > (I) Errado, não vejo erro algum nessa questão, mas a banca a considerou como errada; (II) Correto, toda criptografia
 > pode ser quebrada teoricamente por métodos de força bruta; (III) Correto, a chave pública é utilizada para
 > descriptografar e verificar assinaturas, logo ela deve ser publicada.
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 >
 > Gabarito: Letra D
 
 ## Autenticação: os 3 Fatores e MFA (13)
 
-### Q2 · #4001033501 · FGV Assistente de Informática (MP GO) 2022 · sem resposta
+### Q8 · #4001033501 · FGV Assistente de Informática (MP GO) 2022 · sem resposta
 
 *Ministério Público do Estado de Goiás* · p. 103
 
@@ -748,12 +1172,11 @@ Gabarito: **A**
 > contas. Pode ser necessário inserir um código de segurança no primeiro acesso. Ele não será́ necessário nos demais,
 > pois seu dispositivo será “lembrado” – não tem relação com um aplicativo autenticador;
 > A letra E está incorreta.
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 >
 > Errado, chave de recuperação é um código que permite recuperar uma senha ou o acesso a alguma aplicação – não
 > tem relação com um aplicativo autenticador.
 
-### Q7 · #2145699631 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão de Tecnologia (Pref Niterói/RJ) 2018 · sem resposta
+### Q13 · #2145699631 · FGV Analista de Políticas Públicas e Gestão Governamental - Gestão de Tecnologia (Pref Niterói/RJ) 2018 · sem resposta
 
 *Prefeitura de Niterói (RJ)* · p. 108
 
@@ -771,7 +1194,7 @@ Gabarito: **B**
 > AES: criptografia simétrica; RSA: criptografia assimétrica; RC4:criptografia simétrica.
 > Gabarito: Letra B
 
-### Q8 · #190500221 · FGV Analista Legislativo - Especialidade: Tecnologia da Informação - Infraestrutura de Redes e Comunicação (ALE-RO) 2018 · sem resposta
+### Q14 · #190500221 · FGV Analista Legislativo - Especialidade: Tecnologia da Informação - Infraestrutura de Redes e Comunicação (ALE-RO) 2018 · sem resposta
 
 *Assembleia Legislativa do Estado de Rondônia* · p. 108
 
@@ -792,7 +1215,7 @@ Gabarito: **B**
 >
 > Gabarito: Letra B
 
-### Q12 · #4001088656 · FGV Agente Censitário de Informática (IBGE) 2017 · sem resposta
+### Q18 · #4001088656 · FGV Agente Censitário de Informática (IBGE) 2017 · sem resposta
 
 *Instituto Brasileiro de Geografia e Estatística* · p. 111
 
@@ -816,11 +1239,10 @@ Gabarito: **C**
 > autenticação. Na primeira, utiliza-se a senha! Na segunda, diversos métodos podem ser adotados, dentre eles: pergunta
 > secreta; código enviado a um dispositivo que só o usuário possui; uma característica do próprio usuário (leitura
 > biométrica).
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 >
 > Gabarito: Letra C
 
-### Q13 · #942630072 · FGV Analista em Tecnologia da Informação e Comunicação (SEPOG/RO) 2017 · sem resposta
+### Q19 · #942630072 · FGV Analista em Tecnologia da Informação e Comunicação (SEPOG/RO) 2017 · sem resposta
 
 *Secretaria de Estado do Planejamento, Orçamento e Gestão de Rondônia* · p. 112
 
@@ -842,7 +1264,7 @@ Gabarito: **A**
 > impressão digital.
 > Gabarito: Letra A
 
-### Q14 · #1794839402 · FGV Analista Técnico - Tecnologia (MP BA) 2017 · sem resposta
+### Q20 · #1794839402 · FGV Analista Técnico - Tecnologia (MP BA) 2017 · sem resposta
 
 *Ministério Público do Estado da Bahia* · p. 112
 
@@ -867,7 +1289,7 @@ Gabarito: **D**
 > Correto, ambos são algoritmos de chave simétrica.
 > Gabarito: Letra D
 
-### Q47 · #1563753259 · FGV Técnico Superior Especializado - Segurança da Informação (DPE RJ) 2014 · sem resposta
+### Q53 · #1563753259 · FGV Técnico Superior Especializado - Segurança da Informação (DPE RJ) 2014 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 134
 
@@ -886,7 +1308,7 @@ Gabarito: **C**
 > questionável porque depende de qual recurso ela está protegendo.
 > Gabarito: Letra C
 
-### Q48 · #1563708187 · FGV Técnico Superior Especializado - Segurança da Informação (DPE RJ) 2014 · sem resposta
+### Q54 · #1563708187 · FGV Técnico Superior Especializado - Segurança da Informação (DPE RJ) 2014 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 134
 
@@ -912,7 +1334,7 @@ Gabarito: **B**
 > A letra E está incorreta.
 > Errado, a validade máxima é de cinco anos.
 
-### Q49 · #1490842147 · FGV Técnico Médio de Defensoria Pública (DPE RJ) 2014 · sem resposta
+### Q55 · #1490842147 · FGV Técnico Médio de Defensoria Pública (DPE RJ) 2014 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 135
 
@@ -931,14 +1353,14 @@ Gabarito: **C**
 > Um fator que fortalece uma senha é o emprego de letras, números e símbolos do teclado.
 > Gabarito: Letra C
 
-### Q50 · #4001435955 · FGV Técnico de Gestão Administrativa - Analista de Sistemas (ALE MA) 2013 · sem resposta
+### Q56 · #4001435955 · FGV Técnico de Gestão Administrativa - Analista de Sistemas (ALE MA) 2013 · sem resposta
 
 *Assembleia Legislativa do Estado do Maranhão* · p. 135
 
 Com relação aos algoritmos de criptografia usados pelos sistemas computacionais, assinale a afirmativa correta:
 
 - **A)** DES é um algoritmo de criptografia de chave única. ✅
-- **B)** RSA é um algoritmo de criptografia simétrica. 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
+- **B)** RSA é um algoritmo de criptografia simétrica.
 - **C)** AES é um algoritmo de criptografia assimétrica.
 - **D)** 3DES é um algoritmo de criptografia de chave pública.
 - **E)** Diffie‐Hellman é um algoritmo de criptografia de chave única.
@@ -957,7 +1379,7 @@ Gabarito: **A**
 > A letra E está incorreta.
 > Errado, é assimétrica.
 
-### Q57 · #1036931180 · FGV Técnico de Fomento C - Analista de Sistema em Suporte Técnico e Gerência de Redes de Computadores 2010 · sem resposta
+### Q63 · #1036931180 · FGV Técnico de Fomento C - Analista de Sistema em Suporte Técnico e Gerência de Redes de Computadores 2010 · sem resposta
 
 *Agência de Fomento do Estado de Santa Catarina* · p. 140
 
@@ -977,7 +1399,7 @@ Gabarito: **C**
 > usada tanto na codificação como na decodificação da informação, é conhecido por chave simétrica.
 > Gabarito: Letra C
 
-### Q58 · #4001435966 · FGV Tecnologista em Saúde Pública - Segurança da Informação (FIOCRUZ) 2010 · sem resposta
+### Q64 · #4001435966 · FGV Tecnologista em Saúde Pública - Segurança da Informação (FIOCRUZ) 2010 · sem resposta
 
 *Fundação Oswaldo Cruz* · p. 140
 
@@ -996,7 +1418,7 @@ Gabarito: **B**
 > A ordem correta é: Identificação, Autenticação, Autorização e Auditoria.
 > Gabarito: Letra B
 
-### Q59 · #4001435967 · FGV Tecnologista em Saúde Pública - Segurança da Informação (FIOCRUZ) 2010 · sem resposta
+### Q65 · #4001435967 · FGV Tecnologista em Saúde Pública - Segurança da Informação (FIOCRUZ) 2010 · sem resposta
 
 *Fundação Oswaldo Cruz* · p. 141
 
@@ -1014,279 +1436,9 @@ Gabarito: **C**
 > O processo de autenticação consiste na validação de um usuário como realmente quem diz ser.
 > Gabarito: Letra C
 
-## Outros Atributos Essenciais (10)
-
-### Q4 · #4001069297 · FGV Analista Judiciário - Área Apoio Especializado - Suporte em Tecnologia da Informação (TJDFT) 2022 · sem resposta
-
-*Tribunal de Justiça do Distrito Federal e dos Territórios* · p. 105
-
-Lucas é um trader profissional que trabalha em uma corretora de valores. Ele efetua muitas operações durante o período em
-que a bolsa negocia seus ativos. Após fazer uma revisão em suas operações do dia, não validou, como sendo efetuadas por
-ele, algumas das operações que obtiveram prejuízo. Lucas, então, entrou em contato com a corretora e esta demonstrou, a
-partir de registros de auditoria e garantia de identidade, que as operações em questão realmente foram executadas por ele.
-
-Para que a corretora prove que foi Lucas quem realmente executou as operações, ela deve fazer uso do conceito de
-segurança chamado:
-
-- **A)** confidencialidade;
-- **B)** autenticidade;
-- **C)** integridade;
-- **D)** disponibilidade;
-- **E)** irretratabilidade. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Para que a corretora prove que foi Lucas quem realmente executou as operações, ela deve fazer uso do conceito de
-> segurança chamado Irretratabilidade ou Não-Repúdio, que é a garantia de que o autor não possa negar que ele
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
->
-> realizou as operações.
->
-> Gabarito: Letra E
-
-### Q23 · #2379458350 · FGV Fiscal de Tributos (Pref Niterói/RJ) 2015 · sem resposta
-
-*Prefeitura de Niterói (RJ)* · p. 118
-
-A Segurança da Informação (SI) está associada a um conjunto de atributos básicos que devem ser respeitados na análise e
-planejamento de mecanismos e procedimentos para proteção. Considere uma suposta lista desses atributos, mostrada a
-seguir.
-I. Autenticidade
-II. Confidencialidade
-III. Conformidade
-IV. Disponibilidade
-V. Integridade
-VI. Irretratabilidade
-VII. Presteza
-Dessa lista, um item que NÃO é usualmente reconhecido como um dos atributos básicos da SI é:
-
-- **A)** Presteza; ✅
-- **B)** Integridade;
-- **C)** Disponibilidade;
-- **D)** Confidencialidade;
-- **E)** Autenticidade.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Confidencialidade, Integridade e Disponibilidade são atributos básicos da Segurança da Informação – assim como a
-> Autenticidade. Presteza, não!
-> Gabarito: Letra A
-
-### Q34 · #4000876348 · FGV Técnico da Defensoria Pública - Técnico em Informática (DPE RO) 2015 · sem resposta
-
-*Defensoria Pública do Estado de Rondônia* · p. 126
-
-Em relação à segurança da informação, analise as afirmativas a seguir:
-I. As normas de segurança da informação orientam a dar maior atenção à confidencialidade, por ser a dimensão mais
-importante.
-II. Aspectos administrativos, como contratação e demissão de funcionários, não afetam a segurança da informação.
-III. Segurança da informação envolve aspectos tecnológicos, físicos e humanos.
-Está correto somente o que se afirma em:
-
-- **A)** I;
-- **B)** II;
-- **C)** III; ✅
-- **D)** I e II;
-- **E)** II e III.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> (I) Errado, não há uma dimensão de segurança mais importante que o outra; (II) Errado, claro que afetam... um
-> funcionário demitido que queira se vingar de alguma forma e tenha acesso a dados importantes pode afetar a
-> segurança da informação; (III) Correto, não se trata apenas de aspectos tecnológicos.
-> Gabarito: Letra C
-
-### Q35 · #62045606 · FGV Analista de Tecnologia da Informação - Segurança da Informação (TCE SE) 2015 · sem resposta
-
-*Tribunal de Contas do Estado de Sergipe* · p. 126
-
-Um analista de segurança da informação de uma empresa deve escolher algoritmos para implementar dois mecanismos
-criptográficos básicos: a assinatura digital para assegurar a autenticidade de documentos e o hashing para verificação de
-integridade de arquivos.
-Em relação ao algoritmo para assinatura digital e ao algoritmo de hashing, o analista deve escolher, respectivamente:
-
-- **A)** MD5 e SHA;
-- **B)** RSA e IDEA;
-- **C)** RSA e MD5; ✅
-- **D)** AES e DES;
-- **E)** IDEA e SHA.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A letra A está incorreta.
-> Errado, ambos são algoritmos de hashing;
-> A letra B está incorreta.
-> Errado, IDEA não é um algoritmo de hashing;
-> A letra C está correta.
-> Correto;
-> A letra D está incorreta.
-> Errado, AES não é um algoritmo para assinatura digital e DES não é um algoritmo de hashing;
-> A letra E está incorreta.
-> Errado, IDEA não é um algoritmo para assinatura digital.
-
-### Q37 · #4001435951 · FGV Analista de Sistemas (DPE MT) 2015 · sem resposta
-
-*Defensoria Pública do Estado de Mato Grosso* · p. 128
-
-As funções de hashes criptográficos devem possuir determinadas características para o seu funcionamento adequado:
-
-- **A)** O valor de saída da função tenha tamanho variável.
-- **B)** O valor de entrada da função tenha um tamanho fixo.
-- **C)** O valor de entrada possa ser facilmente achado, dado o hash de saída.
-- **D)** Os dois tipos de chaves assimétricas sejam utilizados.
-- **E)** O número de colisões seja o menor possível. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A letra A está incorreta.
-> Errado, deve ter tamanho fixo;
-> A letra B está incorreta.
-> Errado, pode ter um tamanho variável;
-> A letra C está incorreta.
-> Errado, deve ser extremamente difícil de encontrá-lo;
-> A letra D está incorreta.
-> Errado, não se utilizam chaves assimétricas;
-> A letra E está correta.
-> Correto.
-
-### Q38 · #1187047940 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
-
-*Controladoria-Geral do Estado do Maranhão* · p. 128
-
-Com relação aos aspectos da segurança da informação, analise as afirmativas a seguir.
-I. Autenticação – visa garantir ao remetente e ao destinatário a identidade da outra parte envolvida na comunicação,
-confirmando ou não se é de fato quem alega ser.
-II. Integridade – visa garantir que apenas o remetente e o destinatário pretendido devem poder entender o conteúdo da
-mensagem transmitida.
-III. Confidencialidade – visa garantir que o conteúdo da comunicação, durante a transmissão, não seja alterado por acidente
-ou por má intenção.
-Assinale:
-
-- **A)** se somente a afirmativa I estiver correta. ✅
-- **B)** se somente a afirmativa II estiver correta.
-- **C)** se somente a afirmativa III estiver correta. 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
-- **D)** se somente as afirmativas I e II estiverem corretas.
-- **E)** se todas as afirmativas estiverem corretas.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> (I) Correto. A autenticidade/autenticação garante que quem envia a informação é quem diz ser. Uma maneira de
-> garanti-la é com a autenticação de usuários.
-> (II) Errado. A questão trata da Confidencialidade, ou seja, visa garantir que a informação não seja acessada por alguém
-> não autorizado. Uma maneira de garanti-la seria a criptografia dos dados.
-> (III) Errado. A questão trata da Integridade, ou seja, visa garantir que a informação não será perdida ou modificada por
-> alguém não autorizado.
-> A questão trocou as definições dos itens II e III e, portanto, apenas o item I está correto.
-> Gabarito: Letra A
-
-### Q41 · #4001435952 · FGV Analista de Sistemas (SUS AM) 2014 · sem resposta
-
-*Secretaria de Estado de Saúde do Amazonas* · p. 130
-
-Um certificado digital é um arquivo de dados contendo segmentos ou seções que possuem informações obrigatórias e
-adicionais armazenada em extensões. A utilização de certificados digitais permite que sejam agregados requisitos de
-segurança na tramitação de informações. Dentre esses requisitos, está a garantia da impossibilidade de que o autor recuse a
-autoria. Esse é o requisito de:
-
-- **A)** integridade.
-- **B)** não-repúdio. ✅
-- **C)** privacidade.
-- **D)** autenticidade.
-- **E)** sigilo.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> O requisito que garante a impossibilidade de que o autor recuse a autoria é o não-repúdio (ou irretratabilidade).
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
->
-> Gabarito: Letra B
-
-### Q51 · #1790641176 · FGV Assistente Judiciário - Programador (TJ AM) 2013 · sem resposta
-
-*Tribunal de Justiça do Estado do Amazonas* · p. 136
-
-Com relação à Segurança da Informação, assinale V para a afirmativa verdadeira e F para a falsa.
-(   ) o termo INTEGRIDADE é caracterizado por uma situação em que a informação deve estar correta, ser verdadeira e não
-estar corrompida.
-(   ) o termo AUTENTICAÇÃO é caracterizado por uma situação que garante a um usuário ser quem de fato alega ser.
-(   ) o termo CONFIDENCIALIDADE é caracterizado pela situação que garante a um sistema estar aderente à legislação
-pertinente.
-As afirmativas são, respectivamente,
-
-- **A)** F, V e F.
-- **B)** F, V e V.
-- **C)** V, F e F.
-- **D)** V, V e F. ✅
-- **E)** F, F e V.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
->
-> (V) A integridade realmente se caracteriza por uma situação em que a informação deve estar correta, ser verdadeira e
-> não estar corrompida; (V) A autenticação realmente se caracteriza por uma situação que garante a um usuário ser
-> quem de fato alega ser; (F) Isso seria mais próximo à legalidade.
-> Gabarito: Letra D
-
-### Q55 · #4001435962 · FGV Analista de Informática Legislativa - Especialidade Análise de Sistemas (SF) 2011 · sem resposta
-
-*Senado Federal* · p. 139
-
-Um certificado digital é um arquivo eletrônico que identifica quem é o seu titular, pessoa física ou jurídica, ou seja, é um
-documento eletrônico de identidade. Quando são realizadas transações, de forma presencial, muitas vezes é solicitada uma
-identificação, por meio de um registro que comprove a identidade. Na Internet, quando as transações são feitas de forma
-eletrônica, o Certificado Digital surge como forma de garantir a identidade das partes envolvidas. Entre os fatores garantidos
-pela Certificação Digital, dois são descritos a seguir:
-I. É a garantia de que somente o titular do Certificado poderia ter realizado determinada operação.
-II. É a garantia de que as informações trocadas nas transações eletrônicas não foram alteradas no caminho que percorreram.
-Esses fatores são conhecidos, respectivamente, por:
-
-- **A)** Não-repúdio e Privacidade nas transações.
-- **B)** Não-repúdio e Integridade das mensagens. ✅
-- **C)** Confidencialidade e Integridade das mensagens.
-- **D)** Autenticidade e Integridade das mensagens.
-- **E)** Autenticidade e Privacidade nas transações.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> (I) Trata-se do Não-Repúdio; (II) Trata-se da Integridade das mensagens.
-> Professor, o primeiro não deveria ser Autenticidade? Não, a autenticidade seria a garantia da garantia da identidade da
-> origem e destino da informação.
-> Gabarito: Letra B
-
-### Q56 · #32902330 · FGV Auditor Fiscal da Receita Estadual (SEFAZ RJ) 2011 · sem resposta
-
-*Secretaria de Estado da Fazenda do Rio de Janeiro* · p. 139
-
-Segurança da Informação é um tema que se reveste atualmente de alta importância para os negócios. Um de seus aspectos
-mais relevantes está associado à capacidade do sistema de permitir que alguns usuários acessem determinadas informações e
-paralelamente impede que outros, não autorizados, a vejam. O aspecto abordado é denominado
-
-- **A)** Integridade.
-- **B)** Privacidade.
-- **C)** Confidencialidade. ✅
-- **D)** Vulnerabilidade.
-- **E)** Disponibilidade.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A capacidade do sistema de permitir que alguns usuários acessem determinadas informações e paralelamente impede
-> que outros, não autorizados, a vejam trata da confidencialidade.
-> Gabarito: Letra C
-
 ## Hash, certificado digital e ICP-Brasil: complementos (10)
 
-### Q6 · #557424654 · FGV Oficial de Justiça (TJ RS) 2020 · sem resposta
+### Q12 · #557424654 · FGV Oficial de Justiça (TJ RS) 2020 · sem resposta
 
 *Tribunal de Justiça do Estado do Rio Grande do Sul* · p. 107
 
@@ -1305,7 +1457,7 @@ Gabarito: **A**
 > autoridade certificadora.
 > Gabarito: Letra A
 
-### Q9 · #190670710 · FGV Analista Legislativo - Especialidade: Tecnologia da Informação - Infraestrutura de Redes e Comunicação (ALE-RO) 2018 · sem resposta
+### Q15 · #190670710 · FGV Analista Legislativo - Especialidade: Tecnologia da Informação - Infraestrutura de Redes e Comunicação (ALE-RO) 2018 · sem resposta
 
 *Assembleia Legislativa do Estado de Rondônia* · p. 109
 
@@ -1333,11 +1485,9 @@ Gabarito: **E**
 > A letra E está correta.
 > Correto.
 
-### Q19 · #944011046 · FGV Analista em Tecnologia da Informação e Comunicação (SEPOG/RO) 2017 · sem resposta
+### Q25 · #944011046 · FGV Analista em Tecnologia da Informação e Comunicação (SEPOG/RO) 2017 · sem resposta
 
 *Secretaria de Estado do Planejamento, Orçamento e Gestão de Rondônia* · p. 115
-
-1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 
 Para fazer o controle de integridade e autenticidade de uma mensagem que será enviada para o servidor S, dentre os padrões
 de assinatura digital, o cliente C deve calcular o resumo (digest) da mensagem e, em seguida, deve criptografar esse resumo
@@ -1356,7 +1506,7 @@ Gabarito: **B**
 > chave privada.
 > Gabarito: Letra B
 
-### Q20 · #942180971 · FGV Analista em Tecnologia da Informação e Comunicação (SEPOG/RO) 2017 · sem resposta
+### Q26 · #942180971 · FGV Analista em Tecnologia da Informação e Comunicação (SEPOG/RO) 2017 · sem resposta
 
 *Secretaria de Estado do Planejamento, Orçamento e Gestão de Rondônia* · p. 116
 
@@ -1382,14 +1532,13 @@ Gabarito: **C**
 > Errado, a chave privada não fica armazenada no certificado digital;
 > A letra C está correta.
 > Correto, a chave pública do servidor está presenta no certificado;
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 >
 > A letra D está incorreta.
 > Errado, a chave privada não fica armazenada no certificado digital;
 > A letra E está incorreta.
 > Errado, a chave pública da autoridade certificadora fica no certificado digital da autoridade certificadora.
 
-### Q21 · #1795249419 · FGV Analista Técnico - Tecnologia (MP BA) 2017 · sem resposta
+### Q27 · #1795249419 · FGV Analista Técnico - Tecnologia (MP BA) 2017 · sem resposta
 
 *Ministério Público do Estado da Bahia* · p. 117
 
@@ -1415,7 +1564,7 @@ Gabarito: **E**
 > meios eletrônicos; (III) Correto, por meio de algoritmos de hash, a assinatura digital é capaz de garantir a integridade.
 > Gabarito: Letra E
 
-### Q22 · #4001089723 · FGV Analista Censitário - Análise de Sistema - Desenvolvimento de Aplicações (IBGE) 2017 · sem resposta
+### Q28 · #4001089723 · FGV Analista Censitário - Análise de Sistema - Desenvolvimento de Aplicações (IBGE) 2017 · sem resposta
 
 *Instituto Brasileiro de Geografia e Estatística* · p. 117
 
@@ -1445,7 +1594,7 @@ Gabarito: **B**
 > A letra E está incorreta.
 > Errado, isso é um protocolo de segurança.
 
-### Q26 · #1685210695 · FGV Analista da Procuradoria - Analista de Sistemas Negócios Suporte e Microinformática (PGE RO) 2015 · sem resposta
+### Q32 · #1685210695 · FGV Analista da Procuradoria - Analista de Sistemas Negócios Suporte e Microinformática (PGE RO) 2015 · sem resposta
 
 *Procuradoria Geral do Estado de Rondônia* · p. 120
 
@@ -1466,14 +1615,12 @@ Está correto o que se afirma em:
 Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
->
 > (I) Errado, não há nenhum problema em ter acesso à chave pública – o autor da alteração não deve ter acesso à chave
 > privada; (II) Errado, elas são passíveis de verificação por meio da chave pública do remetente; (III) Correto, basta gerar
 > um hash da mensagem original e comparar ao hash recebido.
 > Gabarito: Letra C
 
-### Q44 · #1563005660 · FGV Técnico Superior Especializado - Redes de Computadores (DPE RJ) 2014 · sem resposta
+### Q50 · #1563005660 · FGV Técnico Superior Especializado - Redes de Computadores (DPE RJ) 2014 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 132
 
@@ -1500,9 +1647,8 @@ Gabarito: **E**
 > A letra E está correta.
 > Correto, a revogação simplesmente significa que a autoridade certificadora não garante mais a validade do
 > determinado certificado.
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 
-### Q52 · #1629784907 · FGV Tecnologia da Informação (CONDER BA) 2013 · sem resposta
+### Q58 · #1629784907 · FGV Tecnologia da Informação (CONDER BA) 2013 · sem resposta
 
 *Companhia de Desenvolvimento Urbano do Estado da Bahia* · p. 137
 
@@ -1528,7 +1674,7 @@ Gabarito: **B**
 > A letra E está incorreta.
 > Correto, trata-se da Certificate Revocation List (Lista de Certificados Revogados)
 
-### Q53 · #1629562698 · FGV Tecnologia da Informação (CONDER BA) 2013 · sem resposta
+### Q59 · #1629562698 · FGV Tecnologia da Informação (CONDER BA) 2013 · sem resposta
 
 *Companhia de Desenvolvimento Urbano do Estado da Bahia* · p. 137
 
@@ -1538,7 +1684,7 @@ Assinale a alternativa que apresenta uma característica presente nos algoritmos
 - **B)** Transformam a informação em uma sequência de no máximo 256 bits.
 - **C)** Geram um baixo número de colisões. ✅
 - **D)** Permitem que os dados originais sejam obtidos a partir do hash gerado.
-- **E)** Utilizam o conceito de geração de par de chaves, como na criptografia assimétrica. 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
+- **E)** Utilizam o conceito de geração de par de chaves, como na criptografia assimétrica.
 
 Gabarito: **C**
 
@@ -1557,13 +1703,12 @@ Gabarito: **C**
 
 ## (sem heading) (3)
 
-### Q25 · #1554938614 · FGV Técnico Judiciário - Área Administrativa (TJ BA) 2014 · sem resposta ⚠️ figura
+### Q31 · #1554938614 · FGV Técnico Judiciário - Área Administrativa (TJ BA) 2014 · sem resposta ⚠️ figura
 
 *Tribunal de Justiça do Estado da Bahia* · p. 119
 
 A criptografia é um dos principais mecanismos de segurança utilizado para proteger a transmissão de informações na Internet
 por meio de codificação que transforma um texto claro em um texto cifrado, conforme ilustrado na figura a seguir.
-1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 
 Dentre outras finalidades, a criptografia é usada para autenticar a identidade de usuários. Para isso, o código usado para
 comprovar a autenticidade e a integridade de uma informação, ou seja, que ela foi realmente gerada por quem diz ter feito e
@@ -1587,7 +1732,7 @@ Gabarito: **B**
 > de um determinado conjunto de dados (um arquivo, um e-mail ou uma transação).
 > Gabarito: Letra B
 
-### Q42 · #4001435953 · FGV Analista de Sistemas (SUS AM) 2014 · sem resposta ⚠️ figura
+### Q48 · #4001435953 · FGV Analista de Sistemas (SUS AM) 2014 · sem resposta ⚠️ figura
 
 *Secretaria de Estado de Saúde do Amazonas* · p. 131
 
@@ -1611,7 +1756,7 @@ Gabarito: **D**
 > criptografia assimétrica.
 > Gabarito: Letra D
 
-### Q60 · #4001435970 · FGV Fiscal de Rendas (SEFAZ RJ) 2008 · sem resposta ⚠️ figura
+### Q66 · #4001435970 · FGV Fiscal de Rendas (SEFAZ RJ) 2008 · sem resposta ⚠️ figura
 
 *Secretaria de Estado da Fazenda do Rio de Janeiro* · p. 141
 
@@ -1621,7 +1766,6 @@ II. Quando um desses sites quiser enviar uma informação criptografada para Inf
 III. Quando InfoGold receber a informação, apenas será possível extraí-la com o uso da chave privada, que só InfoGold
 possui.
 IV. Caso InfoGold queira enviar uma informação criptografada ao site 3, por exemplo, deverá conhecer sua chave pública.
-1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 
 O esquema é conhecido como de chave:
 
@@ -1651,7 +1795,6 @@ Gabarito: **C**
 >  (b) Disponibilidade; (c) Confidencialidade; (d) Integridade; (e) Autenticidade.
 >  (b) Disponibilidade; (c) Confidencialidade; (d) Integridade; (e) Autenticidade.
 > https://www1.folha.uol.com.br/fsp/cotidian/ff1003200801.htm
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 >
 > 7
 > 8
@@ -1671,7 +1814,6 @@ Gabarito: **C**
 > como sinônimos.
 > https://www.md5hashgenerator.com
 >  Em inglês,
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -1684,7 +1826,6 @@ Gabarito: **C**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 1. Segurança da informação aplicada à fluência em dados. Conceitos fundamentais de conf
 
 ## Mapa de headings
 
@@ -1692,60 +1833,66 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
-| 1 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #4001245797 | página |
-| 2 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #4001033501 | página |
-| 3 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #4001069110 | página |
-| 4 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #4001069297 | página |
-| 5 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #4001073093 | página |
-| 6 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #557424654 | página |
-| 7 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #2145699631 | página |
-| 8 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #190500221 | página |
-| 9 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #190670710 | página |
-| 10 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #190677670 | página |
-| 11 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1019001906 | página |
-| 12 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #4001088656 | página |
-| 13 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #942630072 | página |
-| 14 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #1794839402 | página |
-| 15 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #4001107903 | página |
-| 16 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #4001107897 | página |
-| 17 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1654144998 | página |
-| 18 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1681272946 | página |
-| 19 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #944011046 | página |
-| 20 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #942180971 | página |
-| 21 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #1795249419 | página |
-| 22 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #4001089723 | página |
-| 23 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #2379458350 | página |
-| 24 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #2350967417 | página |
-| 26 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #1685210695 | página |
-| 27 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1684946691 | página |
-| 28 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1683392847 | página |
-| 29 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #982791947 | página |
-| 30 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #982483543 | página |
-| 31 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1608941620 | página |
-| 32 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1656248349 | página |
-| 33 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1512854998 | página |
-| 34 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #4000876348 | página |
-| 35 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #62045606 | página |
-| 36 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1547949091 | página |
-| 37 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #4001435951 | página |
-| 38 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #1187047940 | página |
-| 39 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1452008034 | página |
-| 40 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1726284145 | página |
-| 41 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #4001435952 | página |
-| 43 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1563011322 | página |
-| 44 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #1563005660 | página |
-| 45 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1563780096 | página |
-| 46 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1563771413 | página |
-| 47 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #1563753259 | página |
-| 48 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #1563708187 | página |
-| 49 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #1490842147 | página |
-| 50 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #4001435955 | página |
-| 51 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #1790641176 | página |
-| 52 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #1629784907 | página |
-| 53 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #1629562698 | página |
-| 54 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #4001435959 | página |
-| 55 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #4001435962 | página |
-| 56 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #32902330 | página |
-| 57 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #1036931180 | página |
-| 58 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #4001435966 | página |
-| 59 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #4001435967 | página |
+| 1 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #7731762423 | página |
+| 2 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #7660486972 | página |
+| 3 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #7571382550 | página |
+| 4 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #7876448616 | página |
+| 5 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #7041530355 | página |
+| 6 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #7375624513 | página |
+| 7 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #4001245797 | página |
+| 8 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #4001033501 | página |
+| 9 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #4001069110 | página |
+| 10 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #4001069297 | página |
+| 11 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #4001073093 | página |
+| 12 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #557424654 | página |
+| 13 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #2145699631 | página |
+| 14 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #190500221 | página |
+| 15 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #190670710 | página |
+| 16 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #190677670 | página |
+| 17 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1019001906 | página |
+| 18 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #4001088656 | página |
+| 19 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #942630072 | página |
+| 20 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #1794839402 | página |
+| 21 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #4001107903 | página |
+| 22 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #4001107897 | página |
+| 23 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1654144998 | página |
+| 24 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1681272946 | página |
+| 25 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #944011046 | página |
+| 26 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #942180971 | página |
+| 27 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #1795249419 | página |
+| 28 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #4001089723 | página |
+| 29 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #2379458350 | página |
+| 30 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #2350967417 | página |
+| 32 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #1685210695 | página |
+| 33 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1684946691 | página |
+| 34 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1683392847 | página |
+| 35 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #982791947 | página |
+| 36 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #982483543 | página |
+| 37 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1608941620 | página |
+| 38 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1656248349 | página |
+| 39 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1512854998 | página |
+| 40 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #4000876348 | página |
+| 41 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #62045606 | página |
+| 42 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1547949091 | página |
+| 43 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #4001435951 | página |
+| 44 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #1187047940 | página |
+| 45 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1452008034 | página |
+| 46 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1726284145 | página |
+| 47 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #4001435952 | página |
+| 49 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1563011322 | página |
+| 50 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #1563005660 | página |
+| 51 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1563780096 | página |
+| 52 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #1563771413 | página |
+| 53 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #1563753259 | página |
+| 54 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #1563708187 | página |
+| 55 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #1490842147 | página |
+| 56 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #4001435955 | página |
+| 57 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #1790641176 | página |
+| 58 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #1629784907 | página |
+| 59 | [[P2 - Tecnologia da Informação#Hash, certificado digital e ICP-Brasil: complementos]] | #1629562698 | página |
+| 60 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] | #4001435959 | página |
+| 61 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #4001435962 | página |
+| 62 | [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]] | #32902330 | página |
+| 63 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #1036931180 | página |
+| 64 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #4001435966 | página |
+| 65 | [[P2 - Tecnologia da Informação#Autenticação: os 3 Fatores e MFA]] | #4001435967 | página |

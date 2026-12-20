@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 946128813
 caderno: "Estratégia RFB · 28. Versionamento de códigos- ferram"
 materia: Fluência de Dados BD

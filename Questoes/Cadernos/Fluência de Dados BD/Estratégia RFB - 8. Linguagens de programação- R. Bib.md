@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 942697253
 caderno: "Estratégia RFB · 8. Linguagens de programação- R. Bib"
 materia: Fluência de Dados BD
-questoes: 4
+questoes: 8
 banca: "FGV"
-bancas: {"FGV": 4}
+bancas: {"FGV": 8}
 ano_min: 2022
-ano_max: 2023
-fiscal_pct: 50
+ano_max: 2024
+fiscal_pct: 25
 fonte: "inbox/RFB/Fluencia-Dados/md/8. Linguagens de programação- R. Bib.md"
 pontos: "[[Questoes/Cadernos/Fluência de Dados BD/Estratégia RFB - 8. Linguagens de programação- R. Bib]]"
 ---
@@ -17,7 +17,7 @@ pontos: "[[Questoes/Cadernos/Fluência de Dados BD/Estratégia RFB - 8. Linguage
 
 Questões FGV do PDF do curso (`inbox/RFB/Fluencia-Dados/md/8. Linguagens de programação- R. Bib.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 4. No mapa de headings: 3.
+Questões: 8. No mapa de headings: 6.
 
 ## Vetores, c() e indexação (1)
 
@@ -81,7 +81,7 @@ Gabarito: **B**
 > [1] 1 3 5 7 9
 > […]
 
-## Matrizes, arrays e data frames (2)
+## Matrizes, arrays e data frames (3)
 
 ### Q2 · #4001328550 · FGV Auditor de Controle Externo - Estatística (TCE ES) 2022 · sem resposta
 
@@ -250,7 +250,52 @@ Gabarito: **B**
 > armazenar dados de maneira tabular (tabela), com colunas de diferentes tipos de dados
 > […]
 
-## (sem heading) (1)
+### Q6 · #7108087463 · FGV AL-PR 2024 · sem resposta
+
+*AL-PR* · p. 187
+
+Analise o código, escrito na linguagem R, a seguir.
+a.x <- c(1,2,5:8)
+b.x <- as.matrix(a.x)
+(dim(b.x))
+is.matrix(b.x)
+A saída por ele produzida será:
+
+- **A)** [1] 3 1 [1] TRUE
+- **B)** [1] 3 1 [1] FALSE
+- **C)** [1] 4 1 [1] FALSE
+- **D)** [1] 6 1 [1] TRUE ✅
+- **E)** [1] 6 1 [1] FALSE
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na primeira linha, cria-se um vetor a.x utilizando a função c() (que concatena ou cria um vetor).
+> O vetor a.x contém os valores: 1, 2, 5, 6, 7, 8. O operador 5:8 cria uma sequência de números
+> de 5 até 8. Assim, o vetor completo será: 1, 2, 5, 6, 7, 8.
+> [1] 1 2 5 6 7 8
+> Na segunda linha, o vetor a.x é convertido para uma matriz usando a função as.matrix(). A
+> função as.matrix() transforma o vetor em uma matriz com uma única coluna. Cada elemento do
+> vetor a.x será um elemento da matriz b.x.
+>
+>      [,1]
+> [1,]    1
+> [2,]    2
+> [3,]    5
+> [4,]    6
+> [5,]    7
+> [6,]    8
+> Na terceira linha, utiliza-se a função dim() para obter as dimensões da matriz b.x. Como b.x foi
+> gerada a partir de um vetor de 6 elementos, a matriz terá 6 linhas e 1 coluna.
+> [1] 6 1  # 6 linhas e 1 coluna
+> Na quarta linha, verifica-se se b.x é uma matriz utilizando a função is.matrix(). Como b.x foi
+> convertido para matriz, o resultado será TRUE.
+> [1] TRUE
+> Logo, o resultado será:
+> [1] 6 1
+> [1] TRUE
+
+## (sem heading) (2)
 
 ### Q4 · #4001425909 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta ⚠️ figura
 
@@ -302,6 +347,151 @@ Gabarito: **E**
 > indicando a variabilidade fora do quartil superior e do quartil inferior. E os valores atípicos ou
 > outliers (valores discrepantes) podem ser plotados como pontos individuais.
 
+### Q8 · #7150030270 · FGV RECEITA FEDERAL 2023 · sem resposta
+
+*RECEITA FEDERAL* · p. 197
+
+Analise o código R a seguir.:
+
+Assinale os valores exibidos pela execução desse código, na ordem.
+
+- **A)** 45, 30, 18, 9, 3, 0
+- **B)** 63, 45, 30, 18, 9, 3
+- **C)** 0, 0, 0, 0, 0, 0
+- **D)** 0, 3, 9, 18, 30, 45 ✅
+- **E)** 3, 9, 18, 30, 45, 63
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Análise do código
+> A função lista() é uma função recursiva que continua chamando a si mesma até que o valor de
+> param seja menor ou igual a -3. Nesse ponto, a função retorna 0. Durante cada chamada
+> recursiva, ela soma o valor de param com o resultado da chamada recursiva anterior e imprime
+> o resultado. Ao ser chamada com param = 15, a função executa da seguinte forma:
+> 1. Primeira chamada: param = 15
+>    - Chama lista(15 - 3) = lista(12).
+> 2. Segunda chamada: param = 12
+>    - Chama lista(12 - 3) = lista(9).
+> 3. Terceira chamada: param = 9
+>    - Chama lista(9 - 3) = lista(6).
+> 4. Quarta chamada: param = 6
+>    - Chama lista(6 - 3) = lista(3).
+> 5. Quinta chamada: param = 3
+>    - Chama lista(3 - 3) = lista(0).
+> 6. Sexta chamada: param = 0
+>    - Chama lista(0 - 3) = lista(-3).
+>
+> 7. Sétima chamada: param = -3
+>    - Aqui, a função retorna 0.
+> Agora, a recursão começa a retornar e imprimir valores:
+> - Para param = 0: temp = 0 + 0 = 0, então imprime 0.
+> - Para param = 3: temp = 3 + 0 = 3, então imprime 3.
+> - Para param = 6: temp = 6 + 3 = 9, então imprime 9.
+> - Para param = 9: temp = 9 + 9 = 18, então imprime 18.
+> - Para param = 12: temp = 12 + 18 = 30, então imprime 30.
+> - Para param = 15: temp = 15 + 30 = 45, então imprime 45.
+
+## Gráficos, estatística e pacotes (1)
+
+### Q5 · #7271489077 · FGV EPE 2024 · sem resposta
+
+*EPE* · p. 184
+
+Na Ciência de Dados é muito comum a utilização da linguagem Python e do R para visualização
+de dados.
+Sobre as diferenças entre essas duas ferramentas, analise as afirmativas a seguir.
+I. Python possui um padrão mais bem definido, permitindo que diferentes tipos de
+funcionalidades sejam escritos da mesma forma, enquanto no R, a mesma funcionalidade pode
+ser escrita de diversas formas diferentes.
+II. Python é principalmente usada quando a análise de dados precisa ser integrada com
+aplicativos web ou se o código estatístico precisa ser integrado em um servidor em ambiente
+de produção, que vai servir muitos usuários, enquanto o R é principalmente usado quando as
+atividades de análise de dados requerem computação standalone (em um único computador) ou
+análise em servidores individuais.
+III. Tanto o Python quanto o R foram criados inicialmente para análise de dados.
+Está correto o que se afirma em:
+
+- **A)** I, apenas.
+- **B)** I e II, apenas. ✅
+- **C)** I e III, apenas.
+- **D)** II e III, apenas.
+- **E)** I, II e III.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (I) Correto. Python possui um estilo mais uniforme e consistente, seguindo o princípio "There
+> should be one – and preferably only one – obvious way to do it". Isso facilita a padronização e
+> manutenção do código. Em R, há mais flexibilidade, permitindo diferentes abordagens para
+> resolver o mesmo problema, o que pode resultar em menor consistência no código.
+> (II) Correto. Python é amplamente utilizada para integração com aplicações web e ambientes de
+> produção devido à sua versatilidade e robustez. Já R é mais comum em análises estatísticas
+> standalone ou em servidores específicos, sendo preferido por estatísticos e pesquisadores
+> devido às suas bibliotecas especializadas em análises de dados. Python se destaca em cenários
+> de produção e escalabilidade, enquanto R é forte em análises acadêmicas e estatísticas.
+> (III) Errado. Python foi criado em 1991 como uma linguagem de propósito geral, focada em
+> simplicidade e legibilidade, e só mais tarde foi amplamente adotado para análise de dados com
+> o desenvolvimento de bibliotecas como Pandas e NumPy. R, por outro lado, foi criado em 1993
+> especificamente para análise estatística e gráfica, sendo direcionado desde o início para
+> cientistas de dados e estatísticos.
+
+## Funções, laços e recursão (1)
+
+### Q7 · #7100953149 · FGV SMPOG de Belo Horizonte-MG 2023 · sem resposta
+
+*SMPOG de Belo Horizonte-MG* · p. 190
+
+Analise o código R a seguir.
+xpto <- function(k) {
+   if (k > 0) {
+       a <- k + xpto(k - 2)
+       print(a)
+  } else {
+     a = 0
+
+     return(a)
+  }
+}
+xpto(7)
+Assinale o conjunto completo de valores exibidos na execução desse código, na ordem em que
+foram gerados.
+
+- **A)** 1 4 9
+- **B)** 1 4 9 16 ✅
+- **C)** 9 4 1
+- **D)** 1 6 9 4 1
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Este código define uma função recursiva chamada xpto(), que opera sobre um número k. A
+> função chama a si mesma repetidamente, diminuindo o valor de k em 2 a cada vez, até que k
+> seja igual ou menor que zero. Quando isso ocorre, ela começa a "desempilhar" as chamadas
+> recursivas, somando os valores intermediários e imprimindo o valor de a a cada etapa. A função
+> é chamada com k = 7, logo vejamos passo a passo:
+> Primeira chamada: xpto(7): k = 7 (maior que 0), então a função chama xpto(5).
+> Segunda chamada: xpto(5): k = 5 (maior que 0), então a função chama xpto(3).
+> Terceira chamada: xpto(3): k = 3 (maior que 0), então a função chama xpto(1).
+> Quarta chamada: xpto(1): k = 1 (maior que 0), então a função chama xpto(-1).
+> Quinta chamada: xpto(-1): k = -1 (não é maior que 0), então a função retorna 0.
+> Agora, começamos a retornar os valores a cada chamada recursiva anterior:
+> Quarta chamada: xpto(1): o retorno de xpto(-1) é 0, então a <- 1 + 0, ou seja, a = 1. A função
+> imprime 1 e retorna a = 1.
+> Terceira chamada: xpto(3): o retorno de xpto(1) é 1, então a <- 3 + 1, ou seja, a = 4. A função
+> imprime 4 e retorna a = 4.
+> Segunda chamada: xpto(5): o retorno de xpto(3) é 4, então, a <- 5 + 4, ou seja, a = 9. A função
+> imprime 9 e retorna a = 9.
+> Primeira chamada: xpto(7): o retorno de xpto(5) é 9, então a <- 7 + 9, ou seja, a = 16. A função
+> imprime 16 e retorna a = 16.
+> Logo, ao chamar xpto(7), o programa imprime os seguintes valores à medida que a função
+> desempilha as chamadas recursivas:
+> 1
+>
+> 4
+> 9
+> 16
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
@@ -311,3 +501,6 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 1 | [[P2 - Fluência de Dados BD#Vetores, c() e indexação]] | #4001328549 | página |
 | 2 | [[P2 - Fluência de Dados BD#Matrizes, arrays e data frames]] | #4001328550 | página |
 | 3 | [[P2 - Fluência de Dados BD#Matrizes, arrays e data frames]] | #4001080695 | página |
+| 5 | [[P2 - Fluência de Dados BD#Gráficos, estatística e pacotes]] | #7271489077 | página |
+| 6 | [[P2 - Fluência de Dados BD#Matrizes, arrays e data frames]] | #7108087463 | página |
+| 7 | [[P2 - Fluência de Dados BD#Funções, laços e recursão]] | #7100953149 | página |

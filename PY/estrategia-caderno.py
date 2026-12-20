@@ -167,37 +167,57 @@ def questoes_do_md(md):
 
 
 RE_LISTA = re.compile(r"^\s*\d+\.\s*FGV\s*/\s*(.+?)\s*/\s*(\d{4})\s*$")
+# "N. (FGV / órgão[ - UF] - ano) enunciado…" com alternativas a)…e): só nas pastas conferidas (outras pastas usam o mesmo
+# cabeçalho na lista sem comentário do fim do PDF, e ainda não foram revistas)
+RE_PAR_INI = re.compile(r"^\s*\d+\.\s*\(\s*FGV\b")
+RE_PAR = re.compile(r"^\s*\d+\.\s*\(\s*FGV\s*/\s*(.+?)\s*[-–/]\s*(\d{4})\s*\)\s*(.*)$")
+PASTAS_PARENTESES = {"Fluencia-Dados"}
+ALT_CI = re.compile(r"^([A-Ea-e])\)\s*(.*)$")
 
 
 def questoes_lista(md, ls, padrao):
-    """Layout "N. FGV / órgão[ / cargo] / ano" (Português, desde 20/12/2026): enunciado, "A)"…"E)", "Comentário:" e
-    "Gabarito Letra X". Sem #id no PDF: o id é sintético (10 dígitos começando por 7, crc32 do enunciado e das
+    """Layout "N. FGV / órgão[ / cargo] / ano" (Português, desde 20/12/2026) e "N. (FGV / órgão - ano) enunciado"
+    (PASTAS_PARENTESES, desde 20/12/2026): enunciado, "A)"…"E)" ou "a)"…"e)", "Comentário(s):" e "Gabarito Letra X".
+    Item certo/errado fica de fora. Sem #id no PDF: o id é sintético (10 dígitos começando por 7, crc32 do enunciado e das
     alternativas), estável enquanto o texto não mudar. Questão que já veio no layout padrão (mesmo texto) não repete."""
     freq = Counter(l.strip() for _, l in ls if len(l.strip()) > 15)
     # cabeçalho/rodapé corrido (linha longa que se repete em muitas páginas); "Gabarito Letra B." também se repete
     ruido = lambda s: (s.startswith(("#VamosPraticar", "Questões Comentadas"))
-                       or (freq[s] >= 5 and not re.match(r"^(Gabarito|Coment|Está|[A-E]\))", s)))
-    ini = [i for i, (_, l) in enumerate(ls) if RE_LISTA.match(l)]
+                       or (freq[s] >= 5 and not re.match(r"^(Gabarito|Coment|Está|[A-Ea-e]\))", s)))
+    par = md.parent.parent.name in PASTAS_PARENTESES
+    cabs = {}  # índice → (órgão, cargo, ano, resto da 1ª linha, linhas consumidas)
+    for i, (_, l) in enumerate(ls):
+        m = RE_LISTA.match(l)
+        if m:
+            partes = [p.strip() for p in m.group(1).split("/")]
+            cabs[i] = (partes[0], " / ".join(partes[1:]), m.group(2), "", 1)
+        elif par and RE_PAR_INI.match(l):
+            junto, n = l.strip(), 1
+            while ")" not in junto and n < 3 and i + n < len(ls):
+                junto, n = junto + " " + ls[i + n][1].strip(), n + 1
+            m = RE_PAR.match(junto)
+            if m:
+                cabs[i] = (m.group(1), "", m.group(2), m.group(3).strip(), n)
+    ini = sorted(cabs)
     if not ini:
         return []
     ja = {norm(q["enun"])[:160] for q in padrao}
     out = []
     for k, a in enumerate(ini):
         b = ini[k + 1] if k + 1 < len(ini) else len(ls)
-        m = RE_LISTA.match(ls[a][1])
-        partes = [p.strip() for p in m.group(1).split("/")]
-        orgao, cargo, ano = partes[0], " / ".join(partes[1:]), m.group(2)
-        txt = [l for _, l in ls[a + 1:b] if not ruido(l.strip())]
-        j = next((i for i, l in enumerate(txt) if ALT.match(l.strip())), None)
+        orgao, cargo, ano, resto, n = cabs[a]
+        txt = ([resto] if resto else []) + [l for _, l in ls[a + n:b] if not ruido(l.strip())]
+        j = next((i for i, l in enumerate(txt) if ALT_CI.match(l.strip())), None)
         ci = next((i for i, l in enumerate(txt) if re.match(r"^\s*Coment[aá]rios?( do professor)?:?\s*$", l)), None)
         if j is None or (ci is not None and ci < j):
             continue
         enun = txt[:j]
         alts, atual = [], None
         for l in txt[j:ci if ci is not None else len(txt)]:
-            mm = ALT.match(l.strip())
-            if mm and (not alts or ord(mm.group(1)) == ord(alts[-1][0]) + 1) and (alts or mm.group(1) == "A"):
-                atual = [mm.group(1), mm.group(2).strip()]
+            mm = ALT_CI.match(l.strip())
+            le = mm.group(1).upper() if mm else None
+            if mm and (not alts or ord(le) == ord(alts[-1][0]) + 1) and (alts or le == "A"):
+                atual = [le, mm.group(2).strip()]
                 alts.append(atual)
             elif atual is not None:
                 atual[1] = (atual[1] + " " + l.strip()).strip()
@@ -213,6 +233,8 @@ def questoes_lista(md, ls, padrao):
         enun_t = re.sub(r"\n{3,}", "\n\n", "\n".join(enun)).strip()
         if not enun_t or norm(enun_t)[:160] in ja:
             continue
+        if len(alts) <= 2 and all(norm(t).strip(" .") in ("certo", "errado", "correto", "incorreto") for _, t in alts):
+            continue  # item certo/errado escrito como "A) Certo / B) Errado"
         corpo = enun_t + " " + " ".join(t for _, t in alts)
         qid = str(7000000000 + zlib.crc32(norm(corpo).encode()) % 1000000000)
         avisos = []
@@ -575,14 +597,21 @@ def main():
         idc = id_caderno(a.pasta, md.stem)
         rel = md.relative_to(VAULT).as_posix()
         destino, texto = nota_caderno(a.pasta, md, qs, mapa, idc, rel, pares.principal)
+        antigo = None
         if idc in existentes and existentes[idc].resolve() != destino.resolve():
-            sys.exit(f"idCaderno {idc} já usado por {existentes[idc]}")
+            # o mesmo PDF mudou de matéria (a maioria dos headings agora é de outra nota): o caderno muda de pasta
+            if "tipo: caderno-estrategia" not in existentes[idc].read_text(encoding="utf-8")[:400]:
+                sys.exit(f"idCaderno {idc} já usado por {existentes[idc]}")
+            antigo = existentes[idc]
+            print(f"  ↳ muda de pasta: {antigo.relative_to(VAULT)} → {destino.relative_to(VAULT)}")
         n_map = sum(1 for v in mapa.values() if v)
         print(f"PDF {num:2d} · {len(qs):3d} FGV · {n_map:3d} no mapa → {destino.relative_to(VAULT)}")
         amostras += [(destino, texto)]
         if a.gravar:
             destino.parent.mkdir(parents=True, exist_ok=True)
             destino.write_text(texto, encoding="utf-8")
+            if antigo:
+                antigo.unlink()
     print("\nTotal: " + " · ".join(f"{k} {v}" for k, v in tot.items()))
     if a.amostra and amostras:
         import random

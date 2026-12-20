@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 911871997
 caderno: "Estratégia RFB · 15. Linguagens de programação- SQL"
 materia: Fluência de Dados BD
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Fluência de Dados BD/Estratégia RFB - 15. Linguag
 
 Questões FGV do PDF do curso (`inbox/RFB/Fluencia-Dados/md/15. Linguagens de programação- SQL.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 60. No mapa de headings: 54.
+Questões: 60. No mapa de headings: 56.
 
-## (sem heading) (6)
+## NULL e lógica de três valores (3)
 
 ### Q1 · #4001336427 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
 
@@ -112,6 +112,140 @@ Gabarito: **D**
 > poderia ser usada para armazenar isso.
 > […]
 
+### Q10 · #4001685497 · FGV Auditor Federal de Finanças e Controle - Tecnologia da Informação - Operação e Infraestrutura (STN) 2024 · sem resposta
+
+*Secretaria do Tesouro Nacional* · p. 140
+
+No contexto da lógica de três estados, normalmente utilizada em expressões lógicas que envolvem valores nulos, considere
+uma tabela relacional T com colunas X, Y, Z, com apenas uma linha, cujos valores das colunas são, respectivamente, 10, 20 e
+null.
+
+Assinale o comando que retornaria o valor 1 no resultado.
+15. Linguagens de programação SQL
+
+- **A)** select 1 from T where (Z is null or Z = null) ✅
+- **B)** select 1 from T where not Z is null or Y = 15
+- **C)** select 1 from T where not Z is null or Z = null
+- **D)** select 1 from T where Z < X or Z > X
+- **E)** select 1 from T where Z = null or Y <> null
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vamos ás Soluções das Alternativas
+> A letra A está correta.
+> Correto. Z IS NULL retorna TRUE porque Z é NULL. E Z = NULL retorna UNKNOWN. Quando fazemos TRUE OR
+> UNKNOWN, o resultado será TRUE, logo retornará 1;
+> A letra B está incorreta.
+> Errado. Z IS NULL é TRUE, logo NOT Z IS NULL é FALSE. Y = 15, logo 20 = 15 é FALSE. Quando fazemos FALSE OR
+> FALSE, o resultado será FALSE, logo não retornará 1;
+> A letra C está incorreta.
+> Errado. Z IS NULL é TRUE, logo NOT Z IS NULL é FALSE. Z = NULL retorna UNKNOWN. Quando fazemos
+> UNKOWN OR UNKNOWN, o resultado será UNKNOWN, logo não retornará 1;
+> A letra D está incorreta.
+> Errado. Z é NULL, então qualquer comparação com Z resulta em UNKNOWN. Quando fazemos UNKNOWN OR
+> UNKNOWN, o resultado será UNKNOWN, logo não retornará 1;
+> A letra E está incorreta.
+> Errado. Z = NULL retorna UNKNOWN. Y = 20, logo 20 <> NULL retorna UNKNOWN. Quando fazemos UNKNOWN
+> OR UNKNOWN, o resultado será UNKNOWN, o resultado será UNKNOWN, logo não retornará 1
+> OPERADOR IN
+> Esse operador é utilizado para filtrar registros com base em múltiplos valores, ou seja, ele
+> permite especificar uma lista de valores possíveis para uma coluna. Ele é uma maneira
+> conveniente e eficiente de substituir múltiplas condições de comparação com OR, tornando a
+> consulta mais limpa e legível. Em vez de escrever uma consulta com várias comparações, você
+> pode usar IN para verificar se um valor pertence a uma lista de valores.
+> O operador IN pode ser usado com valores numéricos, strings, ou até mesmo com
+> subconsultas, para facilitar a verificação de pertencimento a um conjunto de valores. Além de
+> 15. Linguagens de programação SQL
+>
+> uma lista explícita de valores, o operador IN também pode ser usado com subconsultas, o que
+> permite verificar se um valor existe em uma outra tabela ou conjunto de registros. Esse
+> operador permite especificar múltiplos valores dentro de uma cláusula WHERE. Ele também
+> pode ser utilizado como NOT IN.
+> SINTAXE DO COMANDO
+> SELECT NOME_COLUNA1, NOME_COLUNA2, ...
+> FROM NOME_DA_TABELA1
+> WHERE NOME_COLUNA1 IN (VALOR1, VALOR2,...);
+> EXEMPLO DO COMANDO
+> SELECT *
+> FROM ALUNO_ESTRATEGIA
+> WHERE CIDADE IN (‘SALVADOR’, ’GOIANIA’);
+> RESULTADO DO COMANDO
+> ALUNO_ESTRATEGIA
+> NOME
+> CPF
+> EMAIL
+> DATA_NASCIMENTO
+> CIDADE
+> VALOR_PAGO
+> ALICE
+> 11111111111
+> ALICE@ALICE.COM
+> 01-01-2001
+> BRASÍLIA
+> 200.00
+> BRUNO
+> 22222222222
+> BRUNO@BRUNO.COM
+> 02-02-2002
+> SÃO PAULO
+> 100.00
+> CAIO
+> 33333333333
+> CAIO@CAIO.COM
+> 03-03-2003
+> GOIÂNIA
+> 150.00
+> DIOGO
+> 44444444444
+> DIOGO@DIOGO.COM
+> 04-04-2004
+> SALVADOR
+> 250.00
+> ELIS
+> 55555555555
+> ELIS@ELIS.COM
+> […]
+
+### Q46 · #4000918115 · FGV Analista em Tecnologia da Informação - Desenvolvimento de Sistemas (BANESTES) 2021 · sem resposta
+
+*Banco do Estado do Espírito Santo* · p. 334
+
+Na próxima questão, considere as tabelas T1, T2 e T3, cujas estruturas e instâncias são exibidas a seguir. O valor NULL deve
+ser tratado como unknown (desconhecido).
+Para as tabelas T1 e T3, descritas anteriormente, a execução do comando SQL
+15. Linguagens de programação SQL
+
+causaria na instância da tabela T3 a:
+
+- **A)** preservação de todas as linhas;
+- **B)** remoção da linha 2, 110, 10;
+- **C)** remoção da linha 2, 120, 10;
+- **D)** remoção das linhas 2, 120, 10 / 2, 110, 10; ✅
+- **E)** remoção de todas as linhas.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vamos ás Soluções das Alternativas
+> A letra A está incorreta.
+> Errado. A preservação de todas as linhas não ocorre, pois o comando delete é específico e irá remover linhas que
+> atendem à condição.
+> A letra B está incorreta.
+> Errado. A remoção da linha 2, 110, 10 não é correta, pois a condição do delete não se aplica a essa linha, considerando
+> a lógica do comando.
+> A letra C está incorreta.
+> Errado. A remoção da linha 2, 120, 10 não é a ação correta, pois a condição do delete não se aplica a essa linha,
+> levando em conta a lógica do comando.
+> A letra D está correta.
+> Correto. O comando delete remove as linhas 2, 120, 10 e 2, 110, 10, pois ambas têm o mesmo valor em A e a condição
+> de contagem é maior que 1, além de E ser o mínimo.
+> A letra E está incorreta.
+> Errado. A remoção de todas as linhas não ocorre, pois o comando delete é específico e apenas remove as linhas que
+> atendem às condições estabelecidas.
+
+## Sublinguagens SQL (DDL, DML, DQL, DCL e DTL) (5)
+
 ### Q2 · #4001946724 · FGV Analista Administrativo - Tecnologia da Informação Especialidade em Desenvolvimento de Sistemas (TCE RR) 2025 · sem resposta
 
 *Tribunal de Contas do Estado de Roraima* · p. 24
@@ -159,150 +293,175 @@ Gabarito: **B**
 > não com a definição de estruturas de dados.
 > Gabarito: Letra B
 
-### Q14 · #4001995528 · FGV Auditor de Controle Externo - Tecnologia com Especialidade em Análise de Dados (TCE RR) 2025 · sem resposta ⚠️ texto misturado
+### Q7 · #4001678677 · FGV Tecnologista Júnior I - Desenvolvimento de Software Para Operação de Satélites (INPE) 2024 · sem resposta
 
-*Tribunal de Contas do Estado de Roraima* · p. 287
+*Instituto Nacional de Pesquisas Espaciais* · p. 72
 
-Na linguagem SQL, funções de agregação são utilizadas para resumir informações de várias tuplas em uma síntese de tupla
-única.
-As opções a seguir apresentam exemplos de funções de agregação, à exceção de uma. Assinale-a.
+Os comandos SQL do tipo DML (Data Manipulation Language) são utilizados para manipular os dados no banco de dados.
 
-- **A)** SUM.
-- **B)** MIN. ELEMENTOS FUNÇÃO CARACTERÍSTICA PRINCIPAL USO COMUM OVER() Define a janela de linhas usada no cálculo analítico. Mantém todas as linhas no resultado, diferentemente do GROUP BY. Aplicar funções analíticas sobre um conjunto relacionado à linha atual. PARTITION BY Divide a janela em grupos lógicos independentes. Reinicia o cálculo em cada partição sem agrupar ou eliminar linhas. Calcular rankings, totais ou médias por departamento, categoria etc. ROW_NUMBER() Atribui um número sequencial único a cada linha. Não permite empates: cada linha recebe uma posição diferente. Numerar registros e selecionar a primeira linha de cada grupo. RANK() Cria um ranking que permite empates. Após um empate, pula posições: 1, 2, 2, 4. Classificações semelhantes às de competições esportivas. DENSE_RANK() Cria um ranking com empates e sem lacunas. Após um empate, continua a sequência: 1, 2, 2, 3. Classificações contínuas por faixas ou categorias. LEAD() Acessa o valor de uma linha posterior. Permite consultar um valor futuro sem subconsulta. Comparar o período atual com o seguinte. LAG() Acessa o valor de uma linha anterior. Permite consultar um valor passado sem subconsulta. Calcular diferenças e variações entre períodos consecutivos. 15. Linguagens de programação SQL
-- **C)** AVG.
-- **D)** COUNT.
-- **E)** HAVING. ✅
+Esses comandos permitem aos usuários interagirem com o banco de dados para executar operações.
+
+Assinale a opção que apresenta apenas exemplos de comandos do tipo DML.
+
+- **A)** SELECT, INSERT, DROP e UPDATE.
+- **B)** INSERT, DROP e UPDATE.
+- **C)** SELECT, INSERT, DELETE e UPDATE. ✅
+- **D)** CREATE, ALTER e DELETE.
+- **E)** SELECT, CREATE e TRUNCATE.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> (a) Errado. DROP é um comando DDL (Data Definition Language), usado para remover objetos como tabelas, não
+> pertence à DML; (b) Errado. DROP novamente aparece aqui, e não faz parte da DML, mas sim da DDL; (c) Correto. Os
+> comandos SELECT, INSERT, DELETE e UPDATE são comandos da DML, usados para consultar, inserir, remover e
+> atualizar dados em tabelas; (d) Errado. CREATE e ALTER são comandos DDL, não DML; (e) Errado. CREATE e
+> TRUNCATE são DDL; apenas SELECT pertence à DML (Letra C).
+
+### Q13 · #4001328563 · FGV Auditor de Controle Externo - Tecnologia da Informação (TCE ES) 2022 · sem resposta
+
+*Tribunal de Contas do Estado do Espírito Santo* · p. 198
+
+Junior é o administrador do Banco de Dados da sua empresa e percebeu que um programador tinha acesso de alteração
+indevido a uma tabela.
+
+Para cancelar a permissão previamente concedida ao programador, Junior deve usar o comando SQL:
+
+- **A)** GRANT
+- **B)** REVOKE ✅
+- **C)** UPDATE
+- **D)** DELETE
+- **E)** TRUNCATE 15. Linguagens de programação SQL
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vamos ás Soluções das Alternativas
+> A letra A está incorreta.
+> Errado. GRANT é usado para conceder permissões, não para removê-las;
+> A letra B está correta.
+> Correto. O comando REVOKE pertence à DCL (Data Control Language) e é utilizado para remover permissões
+> previamente concedidas a usuários ou roles;
+> A letra C está incorreta.
+> Errado. UPDATE é usado para alterar dados em uma tabela, não controla permissões;
+> A letra D está incorreta.
+> Errado. DELETE remove registros de uma tabela, mas não afeta permissões de acesso;
+> A letra E está incorreta.
+> Errado. TRUNCATE remove todos os dados de uma tabela, mas também não lida com controle de acesso
+> 15. Linguagens de programação SQL
+>
+> 15.14 SQL - Databases
+> Databases
+> INCIDÊNCIA EM PROVA: BAIXÍSSIMA
+> CREATE DATABASE
+> Esse comando é utilizado para criar um novo banco de dados no SGBD. Esse comando define a
+> estrutura básica de um banco de dados, em que as tabelas, índices, visualizações e outros
+> objetos relacionados podem ser armazenados e manipulados. Vejamos sintaxe e exemplo:
+> SINTAXE DO COMANDO
+> CREATE DATABASE NOME_BANCO;
+> O NOME_BANCO é o nome que você deseja atribuir ao novo banco de dados. O nome deve
+> ser único dentro do sistema de gerenciamento de banco de dados, ou seja, dois bancos de
+> dados não podem ter o mesmo nome no mesmo servidor. Quando você executa esse comando,
+> o SGBD cria um novo banco de dados vazio, pronto para receber tabelas e outros objetos. Após
+> a criação do banco de dados, você pode começar a definir suas tabelas, índices, visões e outras
+> entidades no banco.
+> Conceitos avançados
+> 15. Linguagens de programação SQL
+>
+> EXEMPLO DO COMANDO
+> CREATE DATABASE BANCO_ESTRATEGIA;
+> DROP DATABASE
+> Esse comando é utilizado para excluir um banco de dados existente. Quando você executa esse
+> comando, o banco de dados especificado é removido permanentemente do sistema, juntamente
+> com todos os dados, tabelas, índices, vistas e quaisquer outros objetos associados a ele. Tanto
+> para criar quanto para excluir bancos de dados, o usuário precisa ter permissões administrativas
+> específicas. Vejamos sintaxe e exemplo:
+> SINTAXE DO COMANDO
+> DROP DATABASE NOME_BANCO;
+> EXEMPLO DO COMANDO
+> DROP DATABASE BANCO_ESTRATEGIA;
+> Apesar de estarmos estudando em tópicos separados e ao final da aula, ambos os comandos de
+> bancos de dados fazem parte da DDL e precedem todos os outros, visto que é necessário criar
+> um banco de dados para poder manipulá-lo.
+> 15. Linguagens de programação SQL
+>
+> 15.15 SQL - Views
+> Views
+> INCIDÊNCIA EM PROVA: BAIXA
+> […]
+
+### Q22 · #4002272926 · FGV Analista de Gestão - Administração (TCE PE) 2025 · sem resposta
+
+*Tribunal de Contas do Estado de Pernambuco* · p. 298
+
+Texto de apoio 
+Um estagiário do Tribunal de Contas está estudando a linguagem SQL padrão e aprendeu que seus comandos são agrupados
+de acordo com suas funcionalidades.
+Enunciado
+Com base nesse aprendizado, assinale a opção que apresenta apenas comandos pertencentes à categoria de definição de
+dados (DDL).
+
+- **A)** GRANT e REVOKE.
+- **B)** RESTOR e BACKUP.
+- **C)** ALTER, GRANT e SELECT.
+- **D)** DELETE, INSERT, SELECT e UPDATE.
+- **E)** ALTER, CREATE, DROP e TRUNCATE. ✅
 
 Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Comentários:
-> (a) Errado. A função SUM é uma função de agregação que soma valores de uma coluna específica em várias tuplas.
-> (b) Errado. A função MIN retorna o menor valor de uma coluna em um conjunto de tuplas, sendo uma função de
-> agregação.
-> (c) Errado. A função AVG calcula a média dos valores de uma coluna, resumindo informações de várias tuplas em uma
-> única tupla.
-> (d) Errado. A função COUNT conta o número de tuplas que atendem a uma condição, também sendo uma função de
-> agregação.
-> (e) Correto. A cláusula HAVING não é uma função de agregação, mas sim uma condição que filtra resultados após a
-> aplicação de funções de agregação.
+> (a) Errado. GRANT e REVOKE são comandos de controle de acesso (DCL), não de definição de dados (DDL);
+>  (b) Errado. RESTORE e BACKUP são comandos relacionados à recuperação e cópia de dados, não se enquadrando na
+> definição de dados (DDL);
+> (c) Errado. ALTER é um comando DDL, mas GRANT e SELECT pertencem a DCL e DML, respectivamente;
+> (d) Errado. DELETE, INSERT e UPDATE são comandos de manipulação de dados (DML), enquanto SELECT é um
+> comando de consulta;
+> (e) Correto. ALTER, CREATE, DROP e TRUNCATE são todos comandos de definição de dados (DDL), utilizados para
+> definir e modificar estruturas de banco de dados.
 > Gabarito: Letra E
 
-### Q24 · #4001584931 · FGV Analista de Informática (CM Fortaleza/CE) 2024 · sem resposta ⚠️ figura
+### Q33 · #4001584927 · FGV Analista de Informática (CM Fortaleza/CE) 2024 · sem resposta
 
-*Câmara Municipal de Fortaleza (CE)* · p. 301
+*Câmara Municipal de Fortaleza (CE)* · p. 320
 
-Em um banco de dados relacional, considere a tabela a seguir, que possui informações sobre diferentes tipos de produtos,
-incluindo eletrônicos, roupas, eletrodomésticos, entre outros:
+No contexto das linguagens de manipulação de dados, relacione as linguagens com seus respectivos comandos:
 
-Produto (ID, Nome, Tipo, Preço, Fabricante)
+1. DDL
+2. DML
+3. DQL
+4. DTL
+5. DCL
 
-Assinale a alternativa que corresponde à consulta que retornará o nome e o preço dos produtos que possuem a palavra
-“Smart” em seu tipo, somente do fabricante “Banana Inc.” e preço abaixo de R$2000,00.
+(  ) GRANT
+(  ) TRANSACTION
+(  ) SELECT
+(  ) INSERT
+(  ) DROP
 
-- **A)** SELECT Nome FROM Produto WHERE Fabricante = 'Banana Inc.' AND Nome = 'Smart' AND Preço < 2000;
-- **B)** SELECT Nome, Preço FROM Produto WHERE Tipo = 'Smart' AND Fabricante = 'Banana Inc.' AND Preço < 2000;
-- **C)** SELECT Nome, Preço FROM Produto WHERE Tipo LIKE '%Smart%' AND Fabricante = 'Banana Inc.' AND Preço < 2000; 15. Linguagens de programação SQL ✅
-- **D)** SELECT Fabricante, Preço FROM Produto WHERE Fabricante = 'Banana Inc.' AND Tipo = 'Smart' AND Preço < 2000;
-- **E)** SELECT Tipo, Preço FROM Produto WHERE Tipo LIKE '%Smart%' AND Fabricante = 'Banana Inc.' AND Preço > 2000;
+Assinale a opção que indica a relação correta na ordem apresentada.
 
-Gabarito: **C**
+- **A)** 1 – 2 – 3 – 4 – 5.
+- **B)** 2 – 1 – 5 – 3 – 4.
+- **C)** 3 – 4 – 1 – 5 – 2.
+- **D)** 4 – 3 – 2 – 1 – 5.
+- **E)** 5 – 4 – 3 – 2 – 1. 15. Linguagens de programação SQL ✅
+
+Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Comentários:
-> (a) Errado. A consulta busca por produtos cujo nome seja exatamente "Smart", o que não atende ao critério de buscar
-> a palavra "Smart" no tipo do produto.
-> (b) Errado. A consulta filtra apenas produtos cujo tipo seja exatamente "Smart", em vez de buscar produtos que
-> contenham "Smart" em seu tipo.
-> (c) Correto. A consulta utiliza o operador LIKE com '%Smart%', permitindo encontrar produtos que tenham "Smart" em
-> qualquer parte do tipo, além de filtrar pelo fabricante e preço corretamente.
-> (d) Errado. A consulta retorna o fabricante e o preço, mas não inclui o nome do produto, que é um dos requisitos da
-> questão.
-> (e) Errado. A consulta busca produtos com preço acima de R$2000,00, o que contraria a condição de preço abaixo
-> desse valor.
-> Gabarito: Letra C
-> 15. Linguagens de programação SQL
-
-### Q32 · #4001593347 · FGV Analista Legislativo - T.I. - Desenvolvimento de Sistemas (AL TO) 2024 · sem resposta ⚠️ fórmula
-
-*Assembleia Legislativa do Estado do Tocantins* · p. 315
-
-Considere o seguinte script SQL de um banco de dados relacional:
-Assinale a consulta que imprime a descrição dos produtos que não são fornecidos por nenhum fornecedor
-
-- **A)** 
-- **B)** 15. Linguagens de programação SQL
-- **C)** 
-- **D)**  ✅
-- **E)** 
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vamos ás Soluções das Alternativas
-> A letra A está incorreta.
-> Errado. A condição produto.id != fornecimento.id_produto não garante que o produto não seja fornecido por ninguém
-> — essa comparação cria combinações incorretas com múltiplas linhas;
-> A letra B está incorreta.
-> Errado. A cláusula where id_fornecedor > all (...) não garante que o produto não tenha fornecedor — apenas que o ID
-> do fornecedor seja maior que todos os IDs existentes;
-> A letra C está incorreta.
-> Errado. A junção interna (JOIN) retorna apenas produtos que têm correspondência na tabela fornecimento, ou seja,
-> produtos que são fornecidos, não os que não são;
-> A letra D está correta.
-> Correto. A junção LEFT JOIN traz todos os produtos, mesmo sem correspondência na tabela fornecimento. O filtro
-> WHERE fornecimento.id_fornecedor IS NULL seleciona apenas os que não têm fornecedor, ou seja, não são fornecidos
-> por ninguém;
-> 15. Linguagens de programação SQL
->
-> A letra E está incorreta.
-> Errado. A consulta com RIGHT JOIN retorna dados da tabela fornecimento, e como o foco é encontrar produtos sem
-> fornecedores, esse tipo de junção não atende ao objetivo.
-
-### Q52 · #62133559 · FGV Técnico Superior Especializado - Tecnologia da Informação (DPE RJ) 2018 · sem resposta ⚠️ fórmula
-
-*Defensoria Pública do Estado do Rio de Janeiro* · p. 346
-
-Considere a tabela FAMILIA descrita anteriormente e o comando SQL a seguir.
-Os valores exibidos pela execução desse comando, na ordem, são:
-
-- **A)** 
-- **B)** 
-- **C)** 
-- **D)**  ✅
-- **E)** 
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> O comando SQL apresentado realiza um agrupamento dos registros da tabela FAMILIA com base na coluna relação, e
-> para cada grupo, soma o número 1 (ou seja, conta quantas linhas há por tipo de relação), mas com um detalhe
-> 15. Linguagens de programação SQL
->
-> importante: apenas os grupos com mais de um registro são considerados, conforme a cláusula HAVING COUNT(*) > 1.
-> Inicialmente, a tabela tem sete registros, com os seguintes valores na coluna relação: pai (2 vezes), mãe (4 vezes), avo
-> (1 vez). Aplicando o GROUP BY relação, temos três grupos distintos. A função SUM(1) é equivalente a contar o número
-> de linhas por grupo, assim como o COUNT(*), portanto os resultados serão: pai → 2, mãe → 4 e avo → 1. Contudo, o
-> HAVING COUNT(*) > 1 elimina o grupo avo, já que aparece apenas uma vez. Os grupos restantes são pai e mãe.
-> Na cláusula ORDER BY 2 DESC, 1, a ordenação é feita primeiro pela segunda coluna do SELECT (SUM(1), ou seja, a
-> quantidade), em ordem decrescente, e em caso de empate, pelo nome da relação em ordem alfabética. Com isso, a
-> ordem dos resultados será: mãe → 4 e pai → 2. Assim, a execução do comando resultará em duas linhas, com os
-> pares: mãe 4 pai 2. Dito isso, vamos analisar as alternativas:
-> A letra A está incorreta.
-> Errado. A soma apresentada não corresponde aos resultados do comando SQL, que filtra apenas relações com mais de
-> uma ocorrência. Logo, a contagem não pode ser 4 para mãe e 2 para pai.
-> A letra B está incorreta.
-> Errado. A soma de 2 para mãe e 4 para pai não é compatível com o comando SQL, que exige que as relações tenham
-> mais de uma ocorrência.
-> A letra C está incorreta.
-> Errado. A ordem apresentada não está de acordo com o comando SQL, que ordena os resultados pela soma em ordem
-> decrescente, e não pela relação.
-> A letra D está correta.
-> Correto. O comando SQL agrupa as relações e conta as ocorrências, resultando em 4 para mãe e 2 para pai, que são
-> as únicas relações com mais de uma ocorrência, apresentadas na ordem correta.
-> A letra E está incorreta.
-> Errado. A relação "avo" não aparece no resultado, pois o comando SQL filtra apenas relações com contagem maior
-> que 1, e a soma apresentada não é válida.
+> (a) Errado. A relação entre DDL e DROP está correta, mas DML não inclui TRANSACTION, que é um conceito mais
+> amplo, não um comando específico.
+> (b) Errado. DML refere-se a comandos como INSERT, enquanto DDL é para DROP. A ordem não corresponde aos
+> comandos corretos para cada linguagem.
+> (c) Errado. DQL refere-se a SELECT, e DTL não é uma linguagem padrão reconhecida. A ordem não está correta para
+> os comandos apresentados.
+> (d) Errado. A ordem apresentada não corresponde às definições das linguagens. DTL não é um termo comum, e
+> TRANSACTION não é um comando específico de DML.
+> (e) Correto. A relação correta é: 5 (GRANT) - DCL, 4 (TRANSACTION) - DTL, 3 (SELECT) - DQL, 2 (INSERT) - DML,
+> 1 (DROP) - DDL. Essa sequência reflete a categorização correta dos comandos.
+> Gabarito: Letra E
 
 ## CREATE TABLE, tipos e restrições (13)
 
@@ -846,178 +1005,6 @@ Gabarito: **D**
 > (e) Errado. A cláusula HAVING deve ser usada após o GROUP BY, não pode ser aplicada diretamente na tabela sem
 > agrupamento. Portanto, a consulta não está correta.
 > Gabarito: Letra D
-
-## Sublinguagens SQL (DDL, DML, DQL, DCL e DTL) (4)
-
-### Q7 · #4001678677 · FGV Tecnologista Júnior I - Desenvolvimento de Software Para Operação de Satélites (INPE) 2024 · sem resposta
-
-*Instituto Nacional de Pesquisas Espaciais* · p. 72
-
-Os comandos SQL do tipo DML (Data Manipulation Language) são utilizados para manipular os dados no banco de dados.
-
-Esses comandos permitem aos usuários interagirem com o banco de dados para executar operações.
-
-Assinale a opção que apresenta apenas exemplos de comandos do tipo DML.
-
-- **A)** SELECT, INSERT, DROP e UPDATE.
-- **B)** INSERT, DROP e UPDATE.
-- **C)** SELECT, INSERT, DELETE e UPDATE. ✅
-- **D)** CREATE, ALTER e DELETE.
-- **E)** SELECT, CREATE e TRUNCATE.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> (a) Errado. DROP é um comando DDL (Data Definition Language), usado para remover objetos como tabelas, não
-> pertence à DML; (b) Errado. DROP novamente aparece aqui, e não faz parte da DML, mas sim da DDL; (c) Correto. Os
-> comandos SELECT, INSERT, DELETE e UPDATE são comandos da DML, usados para consultar, inserir, remover e
-> atualizar dados em tabelas; (d) Errado. CREATE e ALTER são comandos DDL, não DML; (e) Errado. CREATE e
-> TRUNCATE são DDL; apenas SELECT pertence à DML (Letra C).
-
-### Q13 · #4001328563 · FGV Auditor de Controle Externo - Tecnologia da Informação (TCE ES) 2022 · sem resposta
-
-*Tribunal de Contas do Estado do Espírito Santo* · p. 198
-
-Junior é o administrador do Banco de Dados da sua empresa e percebeu que um programador tinha acesso de alteração
-indevido a uma tabela.
-
-Para cancelar a permissão previamente concedida ao programador, Junior deve usar o comando SQL:
-
-- **A)** GRANT
-- **B)** REVOKE ✅
-- **C)** UPDATE
-- **D)** DELETE
-- **E)** TRUNCATE 15. Linguagens de programação SQL
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vamos ás Soluções das Alternativas
-> A letra A está incorreta.
-> Errado. GRANT é usado para conceder permissões, não para removê-las;
-> A letra B está correta.
-> Correto. O comando REVOKE pertence à DCL (Data Control Language) e é utilizado para remover permissões
-> previamente concedidas a usuários ou roles;
-> A letra C está incorreta.
-> Errado. UPDATE é usado para alterar dados em uma tabela, não controla permissões;
-> A letra D está incorreta.
-> Errado. DELETE remove registros de uma tabela, mas não afeta permissões de acesso;
-> A letra E está incorreta.
-> Errado. TRUNCATE remove todos os dados de uma tabela, mas também não lida com controle de acesso
-> 15. Linguagens de programação SQL
->
-> 15.14 SQL - Databases
-> Databases
-> INCIDÊNCIA EM PROVA: BAIXÍSSIMA
-> CREATE DATABASE
-> Esse comando é utilizado para criar um novo banco de dados no SGBD. Esse comando define a
-> estrutura básica de um banco de dados, em que as tabelas, índices, visualizações e outros
-> objetos relacionados podem ser armazenados e manipulados. Vejamos sintaxe e exemplo:
-> SINTAXE DO COMANDO
-> CREATE DATABASE NOME_BANCO;
-> O NOME_BANCO é o nome que você deseja atribuir ao novo banco de dados. O nome deve
-> ser único dentro do sistema de gerenciamento de banco de dados, ou seja, dois bancos de
-> dados não podem ter o mesmo nome no mesmo servidor. Quando você executa esse comando,
-> o SGBD cria um novo banco de dados vazio, pronto para receber tabelas e outros objetos. Após
-> a criação do banco de dados, você pode começar a definir suas tabelas, índices, visões e outras
-> entidades no banco.
-> Conceitos avançados
-> 15. Linguagens de programação SQL
->
-> EXEMPLO DO COMANDO
-> CREATE DATABASE BANCO_ESTRATEGIA;
-> DROP DATABASE
-> Esse comando é utilizado para excluir um banco de dados existente. Quando você executa esse
-> comando, o banco de dados especificado é removido permanentemente do sistema, juntamente
-> com todos os dados, tabelas, índices, vistas e quaisquer outros objetos associados a ele. Tanto
-> para criar quanto para excluir bancos de dados, o usuário precisa ter permissões administrativas
-> específicas. Vejamos sintaxe e exemplo:
-> SINTAXE DO COMANDO
-> DROP DATABASE NOME_BANCO;
-> EXEMPLO DO COMANDO
-> DROP DATABASE BANCO_ESTRATEGIA;
-> Apesar de estarmos estudando em tópicos separados e ao final da aula, ambos os comandos de
-> bancos de dados fazem parte da DDL e precedem todos os outros, visto que é necessário criar
-> um banco de dados para poder manipulá-lo.
-> 15. Linguagens de programação SQL
->
-> 15.15 SQL - Views
-> Views
-> INCIDÊNCIA EM PROVA: BAIXA
-> […]
-
-### Q22 · #4002272926 · FGV Analista de Gestão - Administração (TCE PE) 2025 · sem resposta
-
-*Tribunal de Contas do Estado de Pernambuco* · p. 298
-
-Texto de apoio 
-Um estagiário do Tribunal de Contas está estudando a linguagem SQL padrão e aprendeu que seus comandos são agrupados
-de acordo com suas funcionalidades.
-Enunciado
-Com base nesse aprendizado, assinale a opção que apresenta apenas comandos pertencentes à categoria de definição de
-dados (DDL).
-
-- **A)** GRANT e REVOKE.
-- **B)** RESTOR e BACKUP.
-- **C)** ALTER, GRANT e SELECT.
-- **D)** DELETE, INSERT, SELECT e UPDATE.
-- **E)** ALTER, CREATE, DROP e TRUNCATE. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Comentários:
-> (a) Errado. GRANT e REVOKE são comandos de controle de acesso (DCL), não de definição de dados (DDL);
->  (b) Errado. RESTORE e BACKUP são comandos relacionados à recuperação e cópia de dados, não se enquadrando na
-> definição de dados (DDL);
-> (c) Errado. ALTER é um comando DDL, mas GRANT e SELECT pertencem a DCL e DML, respectivamente;
-> (d) Errado. DELETE, INSERT e UPDATE são comandos de manipulação de dados (DML), enquanto SELECT é um
-> comando de consulta;
-> (e) Correto. ALTER, CREATE, DROP e TRUNCATE são todos comandos de definição de dados (DDL), utilizados para
-> definir e modificar estruturas de banco de dados.
-> Gabarito: Letra E
-
-### Q33 · #4001584927 · FGV Analista de Informática (CM Fortaleza/CE) 2024 · sem resposta
-
-*Câmara Municipal de Fortaleza (CE)* · p. 320
-
-No contexto das linguagens de manipulação de dados, relacione as linguagens com seus respectivos comandos:
-
-1. DDL
-2. DML
-3. DQL
-4. DTL
-5. DCL
-
-(  ) GRANT
-(  ) TRANSACTION
-(  ) SELECT
-(  ) INSERT
-(  ) DROP
-
-Assinale a opção que indica a relação correta na ordem apresentada.
-
-- **A)** 1 – 2 – 3 – 4 – 5.
-- **B)** 2 – 1 – 5 – 3 – 4.
-- **C)** 3 – 4 – 1 – 5 – 2.
-- **D)** 4 – 3 – 2 – 1 – 5.
-- **E)** 5 – 4 – 3 – 2 – 1. 15. Linguagens de programação SQL ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Comentários:
-> (a) Errado. A relação entre DDL e DROP está correta, mas DML não inclui TRANSACTION, que é um conceito mais
-> amplo, não um comando específico.
-> (b) Errado. DML refere-se a comandos como INSERT, enquanto DDL é para DROP. A ordem não corresponde aos
-> comandos corretos para cada linguagem.
-> (c) Errado. DQL refere-se a SELECT, e DTL não é uma linguagem padrão reconhecida. A ordem não está correta para
-> os comandos apresentados.
-> (d) Errado. A ordem apresentada não corresponde às definições das linguagens. DTL não é um termo comum, e
-> TRANSACTION não é um comando específico de DML.
-> (e) Correto. A relação correta é: 5 (GRANT) - DCL, 4 (TRANSACTION) - DTL, 3 (SELECT) - DQL, 2 (INSERT) - DML,
-> 1 (DROP) - DDL. Essa sequência reflete a categorização correta dos comandos.
-> Gabarito: Letra E
 
 ## Consultas (SELECT) (8)
 
@@ -1774,140 +1761,6 @@ Gabarito: **C**
 > Errado. Assim como na alternativa anterior, um resultado de 1000 linhas é impossível, já que a tabela possui apenas 10
 > registros. O número de linhas retornadas não pode ser maior que a quantidade de registros na tabela.
 
-## NULL e lógica de três valores (2)
-
-### Q10 · #4001685497 · FGV Auditor Federal de Finanças e Controle - Tecnologia da Informação - Operação e Infraestrutura (STN) 2024 · sem resposta
-
-*Secretaria do Tesouro Nacional* · p. 140
-
-No contexto da lógica de três estados, normalmente utilizada em expressões lógicas que envolvem valores nulos, considere
-uma tabela relacional T com colunas X, Y, Z, com apenas uma linha, cujos valores das colunas são, respectivamente, 10, 20 e
-null.
-
-Assinale o comando que retornaria o valor 1 no resultado.
-15. Linguagens de programação SQL
-
-- **A)** select 1 from T where (Z is null or Z = null) ✅
-- **B)** select 1 from T where not Z is null or Y = 15
-- **C)** select 1 from T where not Z is null or Z = null
-- **D)** select 1 from T where Z < X or Z > X
-- **E)** select 1 from T where Z = null or Y <> null
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vamos ás Soluções das Alternativas
-> A letra A está correta.
-> Correto. Z IS NULL retorna TRUE porque Z é NULL. E Z = NULL retorna UNKNOWN. Quando fazemos TRUE OR
-> UNKNOWN, o resultado será TRUE, logo retornará 1;
-> A letra B está incorreta.
-> Errado. Z IS NULL é TRUE, logo NOT Z IS NULL é FALSE. Y = 15, logo 20 = 15 é FALSE. Quando fazemos FALSE OR
-> FALSE, o resultado será FALSE, logo não retornará 1;
-> A letra C está incorreta.
-> Errado. Z IS NULL é TRUE, logo NOT Z IS NULL é FALSE. Z = NULL retorna UNKNOWN. Quando fazemos
-> UNKOWN OR UNKNOWN, o resultado será UNKNOWN, logo não retornará 1;
-> A letra D está incorreta.
-> Errado. Z é NULL, então qualquer comparação com Z resulta em UNKNOWN. Quando fazemos UNKNOWN OR
-> UNKNOWN, o resultado será UNKNOWN, logo não retornará 1;
-> A letra E está incorreta.
-> Errado. Z = NULL retorna UNKNOWN. Y = 20, logo 20 <> NULL retorna UNKNOWN. Quando fazemos UNKNOWN
-> OR UNKNOWN, o resultado será UNKNOWN, o resultado será UNKNOWN, logo não retornará 1
-> OPERADOR IN
-> Esse operador é utilizado para filtrar registros com base em múltiplos valores, ou seja, ele
-> permite especificar uma lista de valores possíveis para uma coluna. Ele é uma maneira
-> conveniente e eficiente de substituir múltiplas condições de comparação com OR, tornando a
-> consulta mais limpa e legível. Em vez de escrever uma consulta com várias comparações, você
-> pode usar IN para verificar se um valor pertence a uma lista de valores.
-> O operador IN pode ser usado com valores numéricos, strings, ou até mesmo com
-> subconsultas, para facilitar a verificação de pertencimento a um conjunto de valores. Além de
-> 15. Linguagens de programação SQL
->
-> uma lista explícita de valores, o operador IN também pode ser usado com subconsultas, o que
-> permite verificar se um valor existe em uma outra tabela ou conjunto de registros. Esse
-> operador permite especificar múltiplos valores dentro de uma cláusula WHERE. Ele também
-> pode ser utilizado como NOT IN.
-> SINTAXE DO COMANDO
-> SELECT NOME_COLUNA1, NOME_COLUNA2, ...
-> FROM NOME_DA_TABELA1
-> WHERE NOME_COLUNA1 IN (VALOR1, VALOR2,...);
-> EXEMPLO DO COMANDO
-> SELECT *
-> FROM ALUNO_ESTRATEGIA
-> WHERE CIDADE IN (‘SALVADOR’, ’GOIANIA’);
-> RESULTADO DO COMANDO
-> ALUNO_ESTRATEGIA
-> NOME
-> CPF
-> EMAIL
-> DATA_NASCIMENTO
-> CIDADE
-> VALOR_PAGO
-> ALICE
-> 11111111111
-> ALICE@ALICE.COM
-> 01-01-2001
-> BRASÍLIA
-> 200.00
-> BRUNO
-> 22222222222
-> BRUNO@BRUNO.COM
-> 02-02-2002
-> SÃO PAULO
-> 100.00
-> CAIO
-> 33333333333
-> CAIO@CAIO.COM
-> 03-03-2003
-> GOIÂNIA
-> 150.00
-> DIOGO
-> 44444444444
-> DIOGO@DIOGO.COM
-> 04-04-2004
-> SALVADOR
-> 250.00
-> ELIS
-> 55555555555
-> ELIS@ELIS.COM
-> […]
-
-### Q46 · #4000918115 · FGV Analista em Tecnologia da Informação - Desenvolvimento de Sistemas (BANESTES) 2021 · sem resposta
-
-*Banco do Estado do Espírito Santo* · p. 334
-
-Na próxima questão, considere as tabelas T1, T2 e T3, cujas estruturas e instâncias são exibidas a seguir. O valor NULL deve
-ser tratado como unknown (desconhecido).
-Para as tabelas T1 e T3, descritas anteriormente, a execução do comando SQL
-15. Linguagens de programação SQL
-
-causaria na instância da tabela T3 a:
-
-- **A)** preservação de todas as linhas;
-- **B)** remoção da linha 2, 110, 10;
-- **C)** remoção da linha 2, 120, 10;
-- **D)** remoção das linhas 2, 120, 10 / 2, 110, 10; ✅
-- **E)** remoção de todas as linhas.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Vamos ás Soluções das Alternativas
-> A letra A está incorreta.
-> Errado. A preservação de todas as linhas não ocorre, pois o comando delete é específico e irá remover linhas que
-> atendem à condição.
-> A letra B está incorreta.
-> Errado. A remoção da linha 2, 110, 10 não é correta, pois a condição do delete não se aplica a essa linha, considerando
-> a lógica do comando.
-> A letra C está incorreta.
-> Errado. A remoção da linha 2, 120, 10 não é a ação correta, pois a condição do delete não se aplica a essa linha,
-> levando em conta a lógica do comando.
-> A letra D está correta.
-> Correto. O comando delete remove as linhas 2, 120, 10 e 2, 110, 10, pois ambas têm o mesmo valor em A e a condição
-> de contagem é maior que 1, além de E ser o mínimo.
-> A letra E está incorreta.
-> Errado. A remoção de todas as linhas não ocorre, pois o comando delete é específico e apenas remove as linhas que
-> atendem às condições estabelecidas.
-
 ## Subconsultas: IN, EXISTS e anti-junção (6)
 
 ### Q11 · #4000838622 · FGV Auditor Técnico de Controle Externo - Auditoria de Tecnologia da Informação (TCE AM) 2021 · sem resposta
@@ -2208,6 +2061,153 @@ Gabarito: **C**
 > Errado. O primeiro comando utiliza "NOT IN", que pode falhar se houver valores nulos em R2.A, mas ainda retorna os
 > registros de R1 que não têm correspondência em R2.
 > […]
+
+## (sem heading) (4)
+
+### Q14 · #4001995528 · FGV Auditor de Controle Externo - Tecnologia com Especialidade em Análise de Dados (TCE RR) 2025 · sem resposta ⚠️ texto misturado
+
+*Tribunal de Contas do Estado de Roraima* · p. 287
+
+Na linguagem SQL, funções de agregação são utilizadas para resumir informações de várias tuplas em uma síntese de tupla
+única.
+As opções a seguir apresentam exemplos de funções de agregação, à exceção de uma. Assinale-a.
+
+- **A)** SUM.
+- **B)** MIN. ELEMENTOS FUNÇÃO CARACTERÍSTICA PRINCIPAL USO COMUM OVER() Define a janela de linhas usada no cálculo analítico. Mantém todas as linhas no resultado, diferentemente do GROUP BY. Aplicar funções analíticas sobre um conjunto relacionado à linha atual. PARTITION BY Divide a janela em grupos lógicos independentes. Reinicia o cálculo em cada partição sem agrupar ou eliminar linhas. Calcular rankings, totais ou médias por departamento, categoria etc. ROW_NUMBER() Atribui um número sequencial único a cada linha. Não permite empates: cada linha recebe uma posição diferente. Numerar registros e selecionar a primeira linha de cada grupo. RANK() Cria um ranking que permite empates. Após um empate, pula posições: 1, 2, 2, 4. Classificações semelhantes às de competições esportivas. DENSE_RANK() Cria um ranking com empates e sem lacunas. Após um empate, continua a sequência: 1, 2, 2, 3. Classificações contínuas por faixas ou categorias. LEAD() Acessa o valor de uma linha posterior. Permite consultar um valor futuro sem subconsulta. Comparar o período atual com o seguinte. LAG() Acessa o valor de uma linha anterior. Permite consultar um valor passado sem subconsulta. Calcular diferenças e variações entre períodos consecutivos. 15. Linguagens de programação SQL
+- **C)** AVG.
+- **D)** COUNT.
+- **E)** HAVING. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Comentários:
+> (a) Errado. A função SUM é uma função de agregação que soma valores de uma coluna específica em várias tuplas.
+> (b) Errado. A função MIN retorna o menor valor de uma coluna em um conjunto de tuplas, sendo uma função de
+> agregação.
+> (c) Errado. A função AVG calcula a média dos valores de uma coluna, resumindo informações de várias tuplas em uma
+> única tupla.
+> (d) Errado. A função COUNT conta o número de tuplas que atendem a uma condição, também sendo uma função de
+> agregação.
+> (e) Correto. A cláusula HAVING não é uma função de agregação, mas sim uma condição que filtra resultados após a
+> aplicação de funções de agregação.
+> Gabarito: Letra E
+
+### Q24 · #4001584931 · FGV Analista de Informática (CM Fortaleza/CE) 2024 · sem resposta ⚠️ figura
+
+*Câmara Municipal de Fortaleza (CE)* · p. 301
+
+Em um banco de dados relacional, considere a tabela a seguir, que possui informações sobre diferentes tipos de produtos,
+incluindo eletrônicos, roupas, eletrodomésticos, entre outros:
+
+Produto (ID, Nome, Tipo, Preço, Fabricante)
+
+Assinale a alternativa que corresponde à consulta que retornará o nome e o preço dos produtos que possuem a palavra
+“Smart” em seu tipo, somente do fabricante “Banana Inc.” e preço abaixo de R$2000,00.
+
+- **A)** SELECT Nome FROM Produto WHERE Fabricante = 'Banana Inc.' AND Nome = 'Smart' AND Preço < 2000;
+- **B)** SELECT Nome, Preço FROM Produto WHERE Tipo = 'Smart' AND Fabricante = 'Banana Inc.' AND Preço < 2000;
+- **C)** SELECT Nome, Preço FROM Produto WHERE Tipo LIKE '%Smart%' AND Fabricante = 'Banana Inc.' AND Preço < 2000; 15. Linguagens de programação SQL ✅
+- **D)** SELECT Fabricante, Preço FROM Produto WHERE Fabricante = 'Banana Inc.' AND Tipo = 'Smart' AND Preço < 2000;
+- **E)** SELECT Tipo, Preço FROM Produto WHERE Tipo LIKE '%Smart%' AND Fabricante = 'Banana Inc.' AND Preço > 2000;
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Comentários:
+> (a) Errado. A consulta busca por produtos cujo nome seja exatamente "Smart", o que não atende ao critério de buscar
+> a palavra "Smart" no tipo do produto.
+> (b) Errado. A consulta filtra apenas produtos cujo tipo seja exatamente "Smart", em vez de buscar produtos que
+> contenham "Smart" em seu tipo.
+> (c) Correto. A consulta utiliza o operador LIKE com '%Smart%', permitindo encontrar produtos que tenham "Smart" em
+> qualquer parte do tipo, além de filtrar pelo fabricante e preço corretamente.
+> (d) Errado. A consulta retorna o fabricante e o preço, mas não inclui o nome do produto, que é um dos requisitos da
+> questão.
+> (e) Errado. A consulta busca produtos com preço acima de R$2000,00, o que contraria a condição de preço abaixo
+> desse valor.
+> Gabarito: Letra C
+> 15. Linguagens de programação SQL
+
+### Q32 · #4001593347 · FGV Analista Legislativo - T.I. - Desenvolvimento de Sistemas (AL TO) 2024 · sem resposta ⚠️ fórmula
+
+*Assembleia Legislativa do Estado do Tocantins* · p. 315
+
+Considere o seguinte script SQL de um banco de dados relacional:
+Assinale a consulta que imprime a descrição dos produtos que não são fornecidos por nenhum fornecedor
+
+- **A)** 
+- **B)** 15. Linguagens de programação SQL
+- **C)** 
+- **D)**  ✅
+- **E)** 
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vamos ás Soluções das Alternativas
+> A letra A está incorreta.
+> Errado. A condição produto.id != fornecimento.id_produto não garante que o produto não seja fornecido por ninguém
+> — essa comparação cria combinações incorretas com múltiplas linhas;
+> A letra B está incorreta.
+> Errado. A cláusula where id_fornecedor > all (...) não garante que o produto não tenha fornecedor — apenas que o ID
+> do fornecedor seja maior que todos os IDs existentes;
+> A letra C está incorreta.
+> Errado. A junção interna (JOIN) retorna apenas produtos que têm correspondência na tabela fornecimento, ou seja,
+> produtos que são fornecidos, não os que não são;
+> A letra D está correta.
+> Correto. A junção LEFT JOIN traz todos os produtos, mesmo sem correspondência na tabela fornecimento. O filtro
+> WHERE fornecimento.id_fornecedor IS NULL seleciona apenas os que não têm fornecedor, ou seja, não são fornecidos
+> por ninguém;
+> 15. Linguagens de programação SQL
+>
+> A letra E está incorreta.
+> Errado. A consulta com RIGHT JOIN retorna dados da tabela fornecimento, e como o foco é encontrar produtos sem
+> fornecedores, esse tipo de junção não atende ao objetivo.
+
+### Q52 · #62133559 · FGV Técnico Superior Especializado - Tecnologia da Informação (DPE RJ) 2018 · sem resposta ⚠️ fórmula
+
+*Defensoria Pública do Estado do Rio de Janeiro* · p. 346
+
+Considere a tabela FAMILIA descrita anteriormente e o comando SQL a seguir.
+Os valores exibidos pela execução desse comando, na ordem, são:
+
+- **A)** 
+- **B)** 
+- **C)** 
+- **D)**  ✅
+- **E)** 
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> O comando SQL apresentado realiza um agrupamento dos registros da tabela FAMILIA com base na coluna relação, e
+> para cada grupo, soma o número 1 (ou seja, conta quantas linhas há por tipo de relação), mas com um detalhe
+> 15. Linguagens de programação SQL
+>
+> importante: apenas os grupos com mais de um registro são considerados, conforme a cláusula HAVING COUNT(*) > 1.
+> Inicialmente, a tabela tem sete registros, com os seguintes valores na coluna relação: pai (2 vezes), mãe (4 vezes), avo
+> (1 vez). Aplicando o GROUP BY relação, temos três grupos distintos. A função SUM(1) é equivalente a contar o número
+> de linhas por grupo, assim como o COUNT(*), portanto os resultados serão: pai → 2, mãe → 4 e avo → 1. Contudo, o
+> HAVING COUNT(*) > 1 elimina o grupo avo, já que aparece apenas uma vez. Os grupos restantes são pai e mãe.
+> Na cláusula ORDER BY 2 DESC, 1, a ordenação é feita primeiro pela segunda coluna do SELECT (SUM(1), ou seja, a
+> quantidade), em ordem decrescente, e em caso de empate, pelo nome da relação em ordem alfabética. Com isso, a
+> ordem dos resultados será: mãe → 4 e pai → 2. Assim, a execução do comando resultará em duas linhas, com os
+> pares: mãe 4 pai 2. Dito isso, vamos analisar as alternativas:
+> A letra A está incorreta.
+> Errado. A soma apresentada não corresponde aos resultados do comando SQL, que filtra apenas relações com mais de
+> uma ocorrência. Logo, a contagem não pode ser 4 para mãe e 2 para pai.
+> A letra B está incorreta.
+> Errado. A soma de 2 para mãe e 4 para pai não é compatível com o comando SQL, que exige que as relações tenham
+> mais de uma ocorrência.
+> A letra C está incorreta.
+> Errado. A ordem apresentada não está de acordo com o comando SQL, que ordena os resultados pela soma em ordem
+> decrescente, e não pela relação.
+> A letra D está correta.
+> Correto. O comando SQL agrupa as relações e conta as ocorrências, resultando em 4 para mãe e 2 para pai, que são
+> as únicas relações com mais de uma ocorrência, apresentadas na ordem correta.
+> A letra E está incorreta.
+> Errado. A relação "avo" não aparece no resultado, pois o comando SQL filtra apenas relações com contagem maior
+> que 1, e a soma apresentada não é válida.
 
 ## Remover, limpar, inserir e atualizar (6)
 
@@ -2713,6 +2713,8 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P2 - Fluência de Dados BD#NULL e lógica de três valores]] | #4001336427 | curadoria |
+| 2 | [[P2 - Fluência de Dados BD#- Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)]] | #4001946724 | curadoria |
 | 3 | [[P2 - Fluência de Dados BD#CREATE TABLE, tipos e restrições]] | #4001851015 | página |
 | 4 | [[P2 - Fluência de Dados BD#CREATE TABLE, tipos e restrições]] | #4001427985 | página |
 | 5 | [[P2 - Fluência de Dados BD#CREATE TABLE, tipos e restrições]] | #4001788715 | página |
