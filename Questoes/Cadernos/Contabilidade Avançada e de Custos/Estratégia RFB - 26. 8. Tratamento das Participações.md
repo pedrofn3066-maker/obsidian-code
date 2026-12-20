@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 996665690
 caderno: "Estratégia RFB · 26. 8. Tratamento das Participações"
 materia: Contabilidade Avançada e de Custos
-questoes: 27
+questoes: 28
 banca: "FGV"
-bancas: {"FGV": 27}
+bancas: {"FGV": 28}
 ano_min: 2021
 ano_max: 2026
-fiscal_pct: 33
+fiscal_pct: 32
 fonte: "inbox/RFB/Contabilidade-Geral/md/26. 8. Tratamento das Participações.md"
 pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB - 26. 8. Tratamento das Participações]]"
 ---
@@ -17,7 +17,7 @@ pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB
 
 Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/26. 8. Tratamento das Participações.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 27. No mapa de headings: 26.
+Questões: 28. No mapa de headings: 28.
 
 ## 5. Aplicação do MEP (12)
 
@@ -50,7 +50,6 @@ Gabarito: **D**
 > b. Errado. Não há erro na apresentação. A DRE deve apresentar linha específica com a parcela dos resultados de
 > investidas avaliadas pelo MEP. A Lei nº 6.404/1976 classifica esse resultado como operacional. Apresentar a conta
 > entre as despesas operacionais, com identificação própria, atende plenamente à norma.
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 >
 > c. Errado. O resultado de equivalência transita pelo resultado do exercício. O que vai direto ao patrimônio líquido da
 > investidora são as variações do PL da investida que não passaram pelo resultado dela, como ajustes de avaliação
@@ -85,8 +84,6 @@ Na Demonstração do Resultado individual da Cia Laranja, em 31/12/2025, o resul
 Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
->
 > O segredo é lembrar que a DRE individual da controladora tem o resultado próprio dela mais o resultado de
 > equivalência patrimonial. Não se somam receitas com receitas: isso é consolidação. Vejamos o cálculo:
 > Resultado próprio da Cia Laranja = R$ 120.000 − R$ 70.000 = R$ 50.000
@@ -118,7 +115,6 @@ participação da Cia X, e redução na conta de investimentos. A contrapartida 
 Demonstração do Resultado.
 Enunciado
 O lançamento está
-26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 
 - **A)** correto, uma vez que a variação independe do desempenho da Cia Y.
 - **B)** correto, uma vez que houve diminuição no saldo do investimento.
@@ -153,7 +149,6 @@ Gabarito: **E**
 > Atenção: se a operação resultasse em perda de controle, a lógica mudaria completamente. Nesse caso, a
 > controladora baixaria o investimento, remensuraria a participação remanescente a valor justo e reconheceria o ganho
 > ou a perda no resultado (CPC 36 (R3), item 25).
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 >
 > Gabarito: E
 
@@ -228,7 +223,6 @@ Gabarito: **C**
 > equivalência.
 > b. Errado. Pelo gabarito da banca, o passivo é de R$ 5.000, e não de R$ 4.500. Veja o comentário adicional abaixo,
 > porque essa alternativa merece atenção.
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 >
 > c. Certo. A Cia Y fecha 2024 com patrimônio líquido negativo de R$ 5.000, e a controladora reconhece essa
 > obrigação como provisão para passivo a descoberto no seu balanço individual.
@@ -241,9 +235,10 @@ Gabarito: **C**
 > 5.000 = R$ 4.500, o que levaria à letra B. A FGV, contudo, adotou o passivo a descoberto integral da investida.
 > Guarde o padrão da banca: quando a investida fecha com patrimônio líquido negativo, o valor do passivo a
 > descoberto é o parâmetro da provisão. Quando a participação é de 100%, como na prova da SEFAZ-ES (questão
-> […]
+> estudada na sequência), as duas leituras coincidem e a polêmica desaparece.
+> Gabarito: C
 
-### Q16 · #4002360517 · FGV Analista em Geociências - Contabilidade (CPRM) 2025 · sem resposta
+### Q17 · #4002360517 · FGV Analista em Geociências - Contabilidade (CPRM) 2025 · sem resposta
 
 *Companhia de Pesquisa de Recursos Minerais* · p. 44
 
@@ -274,11 +269,10 @@ Gabarito: **D**
 > O efeito líquido no investimento é de R$ 30.000, mas o efeito no resultado é de R$ 40.000. A questão pergunta pelo
 > resultado. O fato de os dividendos só terem sido pagos em 2025 é irrelevante: o direito nasceu com a deliberação, em
 > 2024.
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 >
 > Gabarito: D
 
-### Q17 · #4002373216 · FGV Analista Legislativo - Contador (ALE AM) 2025 · sem resposta
+### Q18 · #4002373216 · FGV Analista Legislativo - Contador (ALE AM) 2025 · sem resposta
 
 *Assembleia Legislativa do Estado do Amazonas* · p. 46
 
@@ -307,7 +301,6 @@ Gabarito: **A**
 > balanço individual da Cia A, a participação está representada por uma única conta: Investimentos.
 > d. Errado. Não há qualquer efeito no passivo. Passivo só surgiria se os prejuízos da Cia B ultrapassassem o valor do
 > investimento, gerando passivo a descoberto com obrigação de cobertura.
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 >
 > e. Errado. Participações societárias permanentes ficam em Investimentos, e não no Realizável a Longo Prazo (art. 179,
 > incisos II e III, da Lei nº 6.404/1976).
@@ -315,7 +308,7 @@ Gabarito: **A**
 > Investimentos, com a contrapartida no resultado de equivalência patrimonial.
 > Gabarito: A
 
-### Q18 · #4001507205 · FGV Auditor Tributário Municipal (Pref São José dos Campos/SP) 2024 · sem resposta
+### Q19 · #4001507205 · FGV Auditor Tributário Municipal (Pref São José dos Campos/SP) 2024 · sem resposta
 
 *Prefeitura de São José dos Campos (SP)* · p. 47
 
@@ -341,13 +334,12 @@ Gabarito: **D**
 >
 > Gabarito: D
 
-### Q19 · #4001301471 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
+### Q20 · #4001301471 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
 
 *Secretaria de Estado da Fazenda de Minas Gerais* · p. 47
 
 Uma sociedade empresária tinha 80% de participação na Cia. X. Em 30/12/X0, a sociedade empresária apresentava o seguinte
 balanço patrimonial:
-26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 
 No ano de X0, a Cia. X auferiu lucro de R$ 10.000 e distribuiu dividendos no total de R$ 2.000. Assinale a opção que indica
 o saldo da conta “Investimentos” no balanço patrimonial da sociedade empresária em 31/12/X0, após a apuração do lucro e o
@@ -391,14 +383,13 @@ Gabarito: **B**
 > 78.000
 > PL Total
 > 78.000
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 >
 >
 > Logo, o saldo da conta “Investimentos”, após esses registros, será 54.400,00 (48.000 + 8.000 – 1.600)
 >
 > Gabarito: B
 
-### Q24 · #4001386421 · FGV Técnico de Gestão Administrativa - Contador (ALE MA) 2023 · sem resposta
+### Q25 · #4001386421 · FGV Técnico de Gestão Administrativa - Contador (ALE MA) 2023 · sem resposta
 
 *Assembleia Legislativa do Estado do Maranhão* · p. 55
 
@@ -426,12 +417,11 @@ Gabarito: **B**
 >
 > Gabarito: B
 
-### Q26 · #4000972283 · FGV Consultor do Tesouro Estadual - Ciências Contábeis (SEFAZ ES) 2021 · sem resposta
+### Q27 · #4000972283 · FGV Consultor do Tesouro Estadual - Ciências Contábeis (SEFAZ ES) 2021 · sem resposta
 
 *Secretaria de Estado da Fazenda do Espírito Santo* · p. 56
 
 A Cia. A tem 100% de participação na Cia B, sua subsidiária integral. O valor do investimento é de R$ 30.000.
-26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 
 Em X1, a Cia. B reconheceu receita de prestação de serviços com  terceiros de R$ 50.000 e despesas com terceiros de R$
 90.000.
@@ -460,14 +450,13 @@ Gabarito: **D**
 > Esse é o resultado da CIA A.
 >
 > E os dividendos?
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 >
 >
 > O dividendo é uma exigibilidade, uma obrigação de fazer e não tem impacto no resultado nesse momento.
 >
 > Gabarito: D
 
-### Q27 · #4002408030 · FGV Analista Especializado - Analista Contábil (IMBEL) 2021 · sem resposta
+### Q28 · #4002408030 · FGV Analista Especializado - Analista Contábil (IMBEL) 2021 · sem resposta
 
 *Indústria de Material Bélico do Brasil* · p. 58
 
@@ -491,7 +480,6 @@ Gabarito: **D**
 > sentido, a receita (ganho) de equivalência patrimonial é a parcela que resulta do investimento em empresas investidas,
 > por meio do resultado.
 > Gabarito: D
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 >
 > 26.3 Resumo - CPC 18 - Investimento em Coligada, em
 > Controlada e em Empreendimento Controlado em
@@ -516,6 +504,7 @@ Gabarito: **D**
 > investidor não necessariamente impede que um investidor tenha influência significativa sobre
 > ela.
 > Quando a investida apura um lucro líquido a investidora reconhecerá no resultado do
+> exercício um Ganho de Equivalência Patrimonial (GEP). Por outro lado, quando a investida
 > […]
 
 ## Goodwill (4)
@@ -544,7 +533,6 @@ Gabarito: **D**
 > [!quote]- Comentário do professor (Estratégia)
 > Na data da aquisição, o investimento é registrado pelo custo de aquisição. E o custo, no balanço individual, engloba
 > tudo o que foi pago: a participação no valor justo dos ativos líquidos e o eventual ágio por expectativa de
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 >
 > rentabilidade futura (goodwill). Como o enunciado informa que o valor justo é igual ao valor patrimonial, não há
 > mais-valia de ativos, e a diferença é goodwill puro. Assim, temos:
@@ -581,7 +569,6 @@ Em 2025, a Cia X adquiriu 100% de participação na Cia Y. Na aquisição, recon
 do goodwill.
 Enunciado
 O fato foi considerado incorreto, uma vez que
-26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 
 - **A)** a amortização do goodwill não é permitida. ✅
 - **B)** a perda de recuperabilidade do goodwill não deve ser reconhecida.
@@ -609,7 +596,6 @@ Gabarito: **A**
 > A letra D está incorreta.
 > Errado. Erra duas vezes: não existe amortização de goodwill e, se existisse, seria despesa do exercício.
 > A letra E está incorreta.
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 >
 > Errado. Não há qualquer regra de exclusão entre amortização e impairment. O problema não é a coexistência dos dois
 > no mesmo período, e sim a existência da amortização em qualquer período.
@@ -638,8 +624,6 @@ Assinale a opção que indica o valor pago pela Cia Beta pela aquisição da par
 Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
->
 > A questão pede o caminho inverso do usual: em vez de calcular o goodwill a partir do preço, calcula-se o preço a
 > partir do goodwill. A relação do CPC 15 (R1), item 32, é sempre a mesma:
 > Goodwill = Contraprestação transferida (Valor Pago) − Participação no valor justo dos ativos líquidos
@@ -696,8 +680,6 @@ acordo com o método da equivalência patrimonial:
 Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
->
 > Patrimônio líquido da Cia X = Disponibilidades R$ 4.000 + Terreno R$ 8.000 − Fornecedores R$ 2.000 = R$ 10.000
 > (compatível com o capital social informado)
 > Participação adquirida = 80% × R$ 10.000 = R$ 8.000
@@ -714,7 +696,7 @@ Gabarito: **A**
 > 80%.
 > Gabarito: A
 
-## Investimentos MEP (CPC 18) (8)
+## Investimentos MEP (CPC 18) (10)
 
 ### Q7 · #4002446379 · FGV Assistente Legislativo - Especialidade: Técnico em Contabilidade (ALE-RO) 2026 · sem resposta
 
@@ -745,7 +727,6 @@ Gabarito: **D**
 > A aplicação financeira de longo prazo é um ativo financeiro, classificado no Realizável a Longo Prazo, e não em
 > Investimentos. Ela representa um direito de receber caixa, não uma participação societária permanente.
 > A participação permanente em outras sociedades, de R$ 30.000, é o caso literal do inciso III: entra em Investimentos.
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 >
 > O imóvel destinado a aluguel a terceiros é propriedade para investimento, disciplinada pelo CPC 28. Como não se
 > destina à manutenção da atividade da empresa (que é consultoria, e não locação), também entra em Investimentos,
@@ -776,8 +757,6 @@ CONTROLADO EM CONJUNTO, nas demonstrações contábeis do investidor, esse inves
 Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
->
 > Dois dados resolvem a questão: 35% do capital votante e participação nas decisões financeiras e operacionais
 > relevantes. Isso caracteriza influência significativa, e a investida é uma coligada (CPC 18 (R2) / NBC TG 18, item 5, e
 > art. 243, § 1º, da Lei nº 6.404/1976). Havendo influência significativa, o investimento é avaliado pelo MEP.
@@ -805,7 +784,6 @@ Enunciado
 Analise as seguintes afirmativas acerca de influência significativa:
 I. Presume-se que a investidora tenha influência significativa sobre a investida se detiver, direta ou indiretamente, 20% ou
 mais do poder de voto da investida, a menos que possa ser claramente demonstrado o contrário.
-26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 
 II. Caso a investidora detenha menos de 20% do poder de voto da investida, não é admissível supor influência significativa,
 em nenhuma hipótese.
@@ -839,206 +817,6 @@ Gabarito: **D**
 > Mnemônico: para as cinco evidências acima descritas, guarde “RE-PO-OP-IN-FO”: REpresentação, POlíticas,
 > OPerações materiais, INtercâmbio de administradores e FOrnecimento de informação técnica essencial.
 > Gabarito: D
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
-
-### Q14 · #4002408026 · FGV Bacharel em Ciências Contábeis (CFC) 2025 · sem resposta
-
-*Conselho Federal de Contabilidade* · p. 41
-
-Texto de apoio 
-Influência significativa é o poder de participar das decisões sobre políticas financeiras e operacionais de uma investida, mas
-sem que haja o controle individual ou o conjunto dessas políticas.
-Enunciado
-A NBC TG 18 (R4) - INVESTIMENTO EM COLIGADA determina que a existência de influência significativa por investidor
-geralmente é evidenciada por uma ou mais das seguintes formas, à exceção de uma. Assinale-a.
-
-- **A)** Indicação de funcionários para a investida. ✅
-- **B)** Operações materiais entre o investidor e a investida.
-- **C)** Intercâmbio de diretores ou gerentes. 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
-- **D)** Fornecimento de informação técnica essencial.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Questão de letra de lei. O item 6 do CPC 18 (R2) / NBC TG 18 lista cinco evidências de influência significativa:
-> “(a) representação no conselho de administração ou na diretoria da investida; (b) participação nos processos de
-> elaboração de políticas, inclusive em decisões sobre dividendos e outras distribuições; (c) operações materiais entre o
-> investidor e a investida; (d) intercâmbio de diretores ou gerentes; (e) fornecimento de informação técnica essencial.”
-> a. Certo. Esta é a exceção pedida pela questão, ou seja, a alternativa que não consta da lista. A norma fala em
-> representação no conselho de administração ou na diretoria e em intercâmbio de diretores ou gerentes, isto é, de
-> administradores. Indicar funcionários comuns não evidencia participação nas decisões sobre políticas financeiras e
-> operacionais.
-> b. Errado. Consta expressamente da alínea (c). Não é a exceção.
-> c. Errado. Consta expressamente da alínea (d). Não é a exceção.
-> d. Errado. Consta expressamente da alínea (e). Não é a exceção.
-> Gabarito: A
-> #VamosPraticar#
-
-### Q15 · #4002311212 · FGV Contador (Nittrans) 2025 · sem resposta
-
-*Niterói Transporte e Trânsito S.A* · p. 43
-
-A Cia W detém as seguintes participações em outras sociedades empresárias:
-• Cia X: controlada com 100% de participação.
-• Cia Y: controlada com 80% de participação.
-• Cia Z: coligada com influência participativa.
-A Cia W deve avaliar por equivalência patrimonial a participação nas seguintes empresas:
-26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
-
-- **A)** Cia X, somente.
-- **B)** Cias X e Y, somente.
-- **C)** Cias X e Z, somente.
-- **D)** Cias Y e Z, somente.
-- **E)** Cias X, Y e Z. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Lei nº 6.404/1976, art. 248: “No balanço patrimonial da companhia, os investimentos em coligadas ou em
-> controladas e em outras sociedades que façam parte de um mesmo grupo ou estejam sob controle comum serão
-> avaliados pelo método da equivalência patrimonial (...)”
-> A regra é ampla: controladas, coligadas e sociedades do mesmo grupo ou sob controle comum, todas por
-> equivalência patrimonial. Não importa se a participação é de 100%, de 80% ou apenas suficiente para gerar influência
-> significativa.
-> a. Errado. Restringe o MEP à subsidiária integral. O percentual de 100% não é requisito, é apenas uma das formas de
-> controle.
-> b. Errado. Inclui as duas controladas, mas exclui a coligada, que também é avaliada por equivalência.
-> c. Errado. Exclui indevidamente a Cia Y, que é controlada com 80% de participação.
-> d. Errado. Exclui indevidamente a Cia X, subsidiária integral. Curiosamente, é a controlada com a participação mais
-> evidente de todas.
-> e. Certo. As três participações são avaliadas por equivalência patrimonial: duas controladas e uma coligada.
-> Atenção: a banca escreveu “coligada com influência participativa”. A expressão correta da norma é influência
-> significativa. O deslize não compromete o gabarito, mas serve de alerta para você ler o sentido do enunciado, e não
-> apenas as palavras isoladas.
-> Gabarito: E
-
-### Q20 · #4001446073 · FGV Auditor do Estado - Ciências Contábeis (CGE SC) 2023 · sem resposta
-
-*Controladoria-Geral do Estado de Santa Catarina* · p. 49
-
-De acordo com o Pronunciamento Técnico CPC 18(R2)-  Investimento em Coligada, em Controlada e em
-Empreendimento Controlado em Conjunto, coligada é a entidade sobre a qual o investidor tem influência significativa.
-A existência de influência significativa por investidor geralmente  é evidenciada pelas seguintes formas, à exceção de
-uma. Assinale-a.
-
-- **A)** Intercâmbio frequente de empregados. ✅
-- **B)** Fornecimento de informação técnica essencial.
-- **C)** Operações materiais entre o investidor e a investida.
-- **D)** Representação no conselho de administração ou na diretoria da investida.
-- **E)** Participação nos processos de elaboração de políticas, inclusive em decisões sobre dividendos e outras distribuições.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Segundo o CPC 18,
->
-> 6. A existência de influência significativa por investidor geralmente é evidenciada por uma ou mais das
-> seguintes formas
->
-> (a) representação no conselho de administração ou na diretoria da investida; [opção D]
->
-> (b) participação nos processos de elaboração de políticas, inclusive em decisões sobre dividendos e outras
-> distribuições; [opção E]
->
-> (c) operações materiais entre o investidor e a investida; [opção C]
->
-> (d) intercâmbio de diretores ou gerentes;
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
->
->
-> (e) fornecimento de informação técnica essencial. [opção B]
->
-> Gabarito: A
-
-### Q22 · #4001335453 · FGV Analista Tributário da Receita Federal do Brasil (RFB) 2023 · sem resposta
-
-*Receita Federal do Brasil* · p. 52
-
-A Lei nº 11.941/09 trouxe alterações em relação à  Lei nº 6.404/76, que estão alinhadas com o texto da  NBC TG 18 (R3) –
-Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto.
-Com base na norma contábil, são coligadas as sociedades nas quais  a investidora tem influência significativa. Considera-se
-que há efetivamente influência significativa quando
-
-- **A)** a investidora considera relevante o investimento na coligada.
-- **B)** a investidora exerce controle por meio de uma subsidiária integral.
-- **C)** o valor contábil do investimento é igual a 10% do valor do patrimônio líquido da investidora.
-- **D)** a investidora é titular de, no mínimo, 15% das ações preferenciais do capital da investida.
-- **E)** a investidora detém ou exerce o poder de participar nas decisões das políticas financeira ou operacional da investida, sem controlá-la. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Segundo o CPC 18,
->
-> Influência significativa  o poder de participar das decisões sobre políticas financeiras e operacionais de uma
-> investida, mas sem que haja o controle individual ou conjunto dessas políticas.
-> 6. A existência de influência significativa por investidor geralmente é evidenciada por uma ou mais das
-> seguintes formas:
->
-> (a) representação no conselho de administração ou na diretoria da investida;(despenca na FGV)
->
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
->
-> (b) participação nos processos de elaboração de políticas, inclusive em decisões sobre dividendos e outras
-> distribuições;
->
-> (c) operações materiais entre o investidor e a investida;
->
-> (d) intercâmbio de diretores ou gerentes;
->
-> (e) fornecimento de informação técnica essencial.
->
-> Segundo a Lei 6.404/76,
->
-> Art. 243 § 4º Considera-se que há influência significativa quando a investidora detém ou exerce o poder de
-> participar nas decisões das políticas financeira ou operacional da investida, sem controlá-la.
->
-> § 5º É presumida influência significativa quando a investidora for titular de 20% (vinte por cento) ou mais dos
-> votos conferidos pelo capital da investida, sem controlá-la.
->
-> Gabarito: E
-
-### Q25 · #4001217197 · FGV Auditor de Controle Externo - Especialidade Ciências Contábeis (TCE TO) 2022 · sem resposta
-
-*Tribunal de Contas do Estado do Tocantins* · p. 55
-
-A empresa Z adquiriu uma participação de 14,7% na empresa X.  Com a transação, a empresa Z terá direito de indicar
-dois  membros para o conselho de administração da empresa X e,  também, dará à compradora a preferência na distribuição
-dos produtos da empresa investida.
-Nessa operação, a empresa Z aplicará o método de:
-
-- **A)** valor justo;
-- **B)** custo;
-- **C)** equivalência patrimonial; ✅
-- **D)** custo corrente; 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
-- **E)** marcação a mercado.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Segundo o CPC 18,
->
-> 6. A existência de influência significativa por investidor geralmente é evidenciada por uma ou mais das
-> seguintes formas:
->
-> (a) representação no conselho de administração ou na diretoria da investida;
->
-> (b) participação nos processos de elaboração de políticas, inclusive em decisões sobre dividendos e outras
-> distribuições;
->
-> (c) operações materiais entre o investidor e a investida;
->
-> (d) intercâmbio de diretores ou gerentes;
->
-> (e) fornecimento de informação técnica essencial.
->
-> Como a empresa Z adquiriu 14,7% da empresa X e terá o direito de indicar membros ao conselho de administração
-> (dois), ela terá influência significativa no capital de X e, portanto, passará a avaliar esse investimento pelo método da
-> equivalência patrimonial, conforme previsão do CPC 18.
->
-> Gabarito: C
-
-## (sem heading) (1)
 
 ### Q12 · #4002131435 · FGV Em 31/12/2023, a Cia. X apresentava, em seu balanço patrimonial, os seguintes saldos: 2025 · sem resposta
 
@@ -1057,7 +835,7 @@ Assinale a opção que indica o resultado com equivalência patrimonial da Cia. 
 
 - **A)** zero.
 - **B)** -R$ 6.000,00. ✅
-- **C)** R$ 15.000,00. 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
+- **C)** R$ 15.000,00.
 - **D)** R$ 21.000,00.
 - **E)** R$ 40.000,00.
 
@@ -1093,11 +871,250 @@ Gabarito: **B**
 > resultado de equivalência sem os ajustes devidos.
 > Tome Nota: o lucro não realizado não desaparece, apenas é diferido. Ele será realizado ao longo dos exercícios
 > seguintes, à medida que a Cia X depreciar o veículo, ou de uma só vez, caso o bem seja vendido a terceiros.
-> […]
+>
+> Gabarito: B
+
+### Q14 · #4002408026 · FGV Bacharel em Ciências Contábeis (CFC) 2025 · sem resposta
+
+*Conselho Federal de Contabilidade* · p. 41
+
+Texto de apoio 
+Influência significativa é o poder de participar das decisões sobre políticas financeiras e operacionais de uma investida, mas
+sem que haja o controle individual ou o conjunto dessas políticas.
+Enunciado
+A NBC TG 18 (R4) - INVESTIMENTO EM COLIGADA determina que a existência de influência significativa por investidor
+geralmente é evidenciada por uma ou mais das seguintes formas, à exceção de uma. Assinale-a.
+
+- **A)** Indicação de funcionários para a investida. ✅
+- **B)** Operações materiais entre o investidor e a investida.
+- **C)** Intercâmbio de diretores ou gerentes.
+- **D)** Fornecimento de informação técnica essencial.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Questão de letra de lei. O item 6 do CPC 18 (R2) / NBC TG 18 lista cinco evidências de influência significativa:
+> “(a) representação no conselho de administração ou na diretoria da investida; (b) participação nos processos de
+> elaboração de políticas, inclusive em decisões sobre dividendos e outras distribuições; (c) operações materiais entre o
+> investidor e a investida; (d) intercâmbio de diretores ou gerentes; (e) fornecimento de informação técnica essencial.”
+> a. Certo. Esta é a exceção pedida pela questão, ou seja, a alternativa que não consta da lista. A norma fala em
+> representação no conselho de administração ou na diretoria e em intercâmbio de diretores ou gerentes, isto é, de
+> administradores. Indicar funcionários comuns não evidencia participação nas decisões sobre políticas financeiras e
+> operacionais.
+> b. Errado. Consta expressamente da alínea (c). Não é a exceção.
+> c. Errado. Consta expressamente da alínea (d). Não é a exceção.
+> d. Errado. Consta expressamente da alínea (e). Não é a exceção.
+> Gabarito: A
+> #VamosPraticar#
+
+### Q15 · #7471426141 · FGV CFC 2025 · sem resposta
+
+*Perito* · p. 42
+
+A Holding Beta S/A detém 18% das ações ordinárias com direito a voto da Empresa Delta Ltda.,
+uma companhia do setor químico. A Holding Beta não possui nenhum acordo formal de
+acionistas, porém tem direito contratual de indicar um membro no Conselho Administrativo da
+Empresa Delta, participa ativamente das decisões estratégicas da companhia, além de fornecer
+tecnologia exclusiva para processos produtivos essenciais da investida. Durante a instrução, o
+juiz determinou a prova pericial para apurar o valor justo da participação, e surgiu uma
+controvérsia sobre a existência de influência significativa da Holding Beta sobre a investida,
+considerando a NBC TG 18 - INVESTIMENTO EM COLIGADA E EM EMPREENDIMENTO
+CONTROLADO EM CONJUNTO.
+Com base no caso apresentado e conforme as diretrizes da NBC TG 18, o perito contábil
+certificará que a seguinte afirmativa caracteriza corretamente a relação entre a Holding Beta
+S/A e a Empresa Delta Ltda.:
+
+- **A)** Não há influência significativa por não atingir 20% das ações.
+- **B)** A influência significativa depende somente do percentual de ações.
+- **C)** Há influência significativa, comprovada por participação no conselho. ✅
+- **D)** A influência significativa só ocorre com poder de voto acima de 50%.
+- **E)** Não há influência significativa, pois não há controle acionário majoritário.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Aqui a banca cobra a relatividade da presunção dos 20%. Com 18% do capital votante,
+> presume-se, à primeira vista, que não há influência significativa. Mas essa presunção cai quando
+> a influência é claramente demonstrada, e o enunciado entrega três evidências do item 6 do
+> CPC 18 (R2): direito de indicar membro do conselho de administração, participação ativa nas
+> decisões estratégicas e fornecimento de tecnologia essencial. Três de cinco. Está caracterizada
+> a influência significativa, e o investimento deve ser avaliado por equivalência patrimonial.
+> a. Errado. Transforma uma presunção relativa em regra absoluta. O percentual é ponto de
+> partida, não ponto de chegada.
+> b. Errado. A palavra “somente” condena a alternativa. A norma expressamente admite outras
+> evidências além do poder de voto.
+> c. Certo. A participação no conselho, somada às demais evidências, demonstra claramente a
+> influência significativa, ainda que a participação seja de apenas 18%.
+> d. Errado. Confunde influência significativa com controle. Acima de 50% do poder de voto há
+> controle, e a investida passa a ser controlada, não coligada.
+> e. Errado. Exige controle majoritário para reconhecer influência significativa, o que inverte por
+> completo a lógica da norma: se houvesse controle, não estaríamos falando de influência
+> significativa.
+
+### Q16 · #4002311212 · FGV Contador (Nittrans) 2025 · sem resposta
+
+*Niterói Transporte e Trânsito S.A* · p. 43
+
+A Cia W detém as seguintes participações em outras sociedades empresárias:
+• Cia X: controlada com 100% de participação.
+• Cia Y: controlada com 80% de participação.
+• Cia Z: coligada com influência participativa.
+A Cia W deve avaliar por equivalência patrimonial a participação nas seguintes empresas:
+
+- **A)** Cia X, somente.
+- **B)** Cias X e Y, somente.
+- **C)** Cias X e Z, somente.
+- **D)** Cias Y e Z, somente.
+- **E)** Cias X, Y e Z. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Lei nº 6.404/1976, art. 248: “No balanço patrimonial da companhia, os investimentos em coligadas ou em
+> controladas e em outras sociedades que façam parte de um mesmo grupo ou estejam sob controle comum serão
+> avaliados pelo método da equivalência patrimonial (...)”
+> A regra é ampla: controladas, coligadas e sociedades do mesmo grupo ou sob controle comum, todas por
+> equivalência patrimonial. Não importa se a participação é de 100%, de 80% ou apenas suficiente para gerar influência
+> significativa.
+> a. Errado. Restringe o MEP à subsidiária integral. O percentual de 100% não é requisito, é apenas uma das formas de
+> controle.
+> b. Errado. Inclui as duas controladas, mas exclui a coligada, que também é avaliada por equivalência.
+> c. Errado. Exclui indevidamente a Cia Y, que é controlada com 80% de participação.
+> d. Errado. Exclui indevidamente a Cia X, subsidiária integral. Curiosamente, é a controlada com a participação mais
+> evidente de todas.
+> e. Certo. As três participações são avaliadas por equivalência patrimonial: duas controladas e uma coligada.
+> Atenção: a banca escreveu “coligada com influência participativa”. A expressão correta da norma é influência
+> significativa. O deslize não compromete o gabarito, mas serve de alerta para você ler o sentido do enunciado, e não
+> apenas as palavras isoladas.
+> Gabarito: E
+
+### Q21 · #4001446073 · FGV Auditor do Estado - Ciências Contábeis (CGE SC) 2023 · sem resposta
+
+*Controladoria-Geral do Estado de Santa Catarina* · p. 49
+
+De acordo com o Pronunciamento Técnico CPC 18(R2)-  Investimento em Coligada, em Controlada e em
+Empreendimento Controlado em Conjunto, coligada é a entidade sobre a qual o investidor tem influência significativa.
+A existência de influência significativa por investidor geralmente  é evidenciada pelas seguintes formas, à exceção de
+uma. Assinale-a.
+
+- **A)** Intercâmbio frequente de empregados. ✅
+- **B)** Fornecimento de informação técnica essencial.
+- **C)** Operações materiais entre o investidor e a investida.
+- **D)** Representação no conselho de administração ou na diretoria da investida.
+- **E)** Participação nos processos de elaboração de políticas, inclusive em decisões sobre dividendos e outras distribuições.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo o CPC 18,
+>
+> 6. A existência de influência significativa por investidor geralmente é evidenciada por uma ou mais das
+> seguintes formas
+>
+> (a) representação no conselho de administração ou na diretoria da investida; [opção D]
+>
+> (b) participação nos processos de elaboração de políticas, inclusive em decisões sobre dividendos e outras
+> distribuições; [opção E]
+>
+> (c) operações materiais entre o investidor e a investida; [opção C]
+>
+> (d) intercâmbio de diretores ou gerentes;
+>
+>
+> (e) fornecimento de informação técnica essencial. [opção B]
+>
+> Gabarito: A
+
+### Q23 · #4001335453 · FGV Analista Tributário da Receita Federal do Brasil (RFB) 2023 · sem resposta
+
+*Receita Federal do Brasil* · p. 52
+
+A Lei nº 11.941/09 trouxe alterações em relação à  Lei nº 6.404/76, que estão alinhadas com o texto da  NBC TG 18 (R3) –
+Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto.
+Com base na norma contábil, são coligadas as sociedades nas quais  a investidora tem influência significativa. Considera-se
+que há efetivamente influência significativa quando
+
+- **A)** a investidora considera relevante o investimento na coligada.
+- **B)** a investidora exerce controle por meio de uma subsidiária integral.
+- **C)** o valor contábil do investimento é igual a 10% do valor do patrimônio líquido da investidora.
+- **D)** a investidora é titular de, no mínimo, 15% das ações preferenciais do capital da investida.
+- **E)** a investidora detém ou exerce o poder de participar nas decisões das políticas financeira ou operacional da investida, sem controlá-la. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo o CPC 18,
+>
+> Influência significativa  o poder de participar das decisões sobre políticas financeiras e operacionais de uma
+> investida, mas sem que haja o controle individual ou conjunto dessas políticas.
+> 6. A existência de influência significativa por investidor geralmente é evidenciada por uma ou mais das
+> seguintes formas:
+>
+> (a) representação no conselho de administração ou na diretoria da investida;(despenca na FGV)
+>
+>
+> (b) participação nos processos de elaboração de políticas, inclusive em decisões sobre dividendos e outras
+> distribuições;
+>
+> (c) operações materiais entre o investidor e a investida;
+>
+> (d) intercâmbio de diretores ou gerentes;
+>
+> (e) fornecimento de informação técnica essencial.
+>
+> Segundo a Lei 6.404/76,
+>
+> Art. 243 § 4º Considera-se que há influência significativa quando a investidora detém ou exerce o poder de
+> participar nas decisões das políticas financeira ou operacional da investida, sem controlá-la.
+>
+> § 5º É presumida influência significativa quando a investidora for titular de 20% (vinte por cento) ou mais dos
+> votos conferidos pelo capital da investida, sem controlá-la.
+>
+> Gabarito: E
+
+### Q26 · #4001217197 · FGV Auditor de Controle Externo - Especialidade Ciências Contábeis (TCE TO) 2022 · sem resposta
+
+*Tribunal de Contas do Estado do Tocantins* · p. 55
+
+A empresa Z adquiriu uma participação de 14,7% na empresa X.  Com a transação, a empresa Z terá direito de indicar
+dois  membros para o conselho de administração da empresa X e,  também, dará à compradora a preferência na distribuição
+dos produtos da empresa investida.
+Nessa operação, a empresa Z aplicará o método de:
+
+- **A)** valor justo;
+- **B)** custo;
+- **C)** equivalência patrimonial; ✅
+- **D)** custo corrente;
+- **E)** marcação a mercado.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo o CPC 18,
+>
+> 6. A existência de influência significativa por investidor geralmente é evidenciada por uma ou mais das
+> seguintes formas:
+>
+> (a) representação no conselho de administração ou na diretoria da investida;
+>
+> (b) participação nos processos de elaboração de políticas, inclusive em decisões sobre dividendos e outras
+> distribuições;
+>
+> (c) operações materiais entre o investidor e a investida;
+>
+> (d) intercâmbio de diretores ou gerentes;
+>
+> (e) fornecimento de informação técnica essencial.
+>
+> Como a empresa Z adquiriu 14,7% da empresa X e terá o direito de indicar membros ao conselho de administração
+> (dois), ela terá influência significativa no capital de X e, portanto, passará a avaliar esse investimento pelo método da
+> equivalência patrimonial, conforme previsão do CPC 18.
+>
+> Gabarito: C
 
 ## 6. Resultado da Equivalência Patrimonial (REP) (2)
 
-### Q21 · #4001446098 · FGV Auditor do Estado - Ciências Contábeis (CGE SC) 2023 · sem resposta
+### Q22 · #4001446098 · FGV Auditor do Estado - Ciências Contábeis (CGE SC) 2023 · sem resposta
 
 *Controladoria-Geral do Estado de Santa Catarina* · p. 50
 
@@ -1122,8 +1139,6 @@ do Resultado do Exercício individual da Cia X em 31/12/X1.
 Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
->
 > Inicialmente, precisamos calcular o lucro líquido:
 >
 > Receita 70.000,00
@@ -1155,7 +1170,6 @@ Gabarito: **B**
 >
 > (+) Ganho de equivalência patrimonial 38.000,00
 >
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 >
 > (-) Perda recuperabilidade (marca) (1.000,00)
 >
@@ -1163,7 +1177,7 @@ Gabarito: **B**
 >
 > Gabarito: B
 
-### Q23 · #4001361934 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
+### Q24 · #4001361934 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
 
 *Secretaria de Estado da Fazenda de Mato Grosso* · p. 53
 
@@ -1174,7 +1188,6 @@ No ano de X1, a Cia. X reconheceu receita de prestação de serviços  para ter
 despesas relacionadas à prestação foram de R$30.000. Já a Cia. Y reconheceu receita de prestação de serviços para terceiros
 de R$80.000, enquanto os custos e as despesas relacionadas à prestação foram de R$40.000. Ainda, em X1, a Cia. X vendeu
 o terreno para terceiros por R$24.000 à vista.
-26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 
 Assinale a opção que indica a receita com equivalência  patrimonial, contabilizada na Demonstração do Resultado
 do Exercício individual da Cia. Y em 31/12/X1, considerando que seu único investimento era na Cia. X.
@@ -1207,7 +1220,6 @@ Gabarito: **C**
 > fosse, o lucro não realizado deveria ser retirado integralmente para o cálculo do resultado pelo MEP.
 >
 > Gabarito: C
-> 26. 8. Tratamento das Participações Societárias, conceito de coligadas e controladas, defini
 
 ## Mapa de headings
 
@@ -1226,18 +1238,20 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 9 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4002551856 | órgão+ano+p. |
 | 10 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | #4002551859 | órgão+ano+p. |
 | 11 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4001991790 | órgão+ano+p. |
+| 12 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | #4002131435 | curadoria |
 | 13 | [[P2 - Contabilidade Avançada e de Custos#- Goodwill]] | #4002280031 | órgão+ano+p. |
 | 14 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | #4002408026 | órgão+ano+p. |
-| 15 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | #4002311212 | órgão+ano+p. |
-| 16 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4002360517 | órgão+ano+p. |
-| 17 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4002373216 | órgão+ano+p. |
-| 18 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4001507205 | órgão+ano+p. |
-| 19 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4001301471 | órgão+ano+p. |
-| 20 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | #4001446073 | órgão+ano+p. |
-| 21 | [[P2 - Contabilidade Avançada e de Custos#6. Resultado da Equivalência Patrimonial (REP)]] | #4001446098 | órgão+ano+p. |
-| 22 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | #4001335453 | órgão+ano+p. |
-| 23 | [[P2 - Contabilidade Avançada e de Custos#6. Resultado da Equivalência Patrimonial (REP)]] | #4001361934 | órgão+ano+p. |
-| 24 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4001386421 | órgão+ano+p. |
-| 25 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | #4001217197 | órgão+ano+p. |
-| 26 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4000972283 | órgão+ano+p. |
-| 27 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4002408030 | órgão+ano+p. |
+| 15 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | #7471426141 | curadoria |
+| 16 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | #4002311212 | órgão+ano+p. |
+| 17 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4002360517 | órgão+ano+p. |
+| 18 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4002373216 | órgão+ano+p. |
+| 19 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4001507205 | órgão+ano+p. |
+| 20 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4001301471 | órgão+ano+p. |
+| 21 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | #4001446073 | órgão+ano+p. |
+| 22 | [[P2 - Contabilidade Avançada e de Custos#6. Resultado da Equivalência Patrimonial (REP)]] | #4001446098 | órgão+ano+p. |
+| 23 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | #4001335453 | órgão+ano+p. |
+| 24 | [[P2 - Contabilidade Avançada e de Custos#6. Resultado da Equivalência Patrimonial (REP)]] | #4001361934 | órgão+ano+p. |
+| 25 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4001386421 | órgão+ano+p. |
+| 26 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | #4001217197 | órgão+ano+p. |
+| 27 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4000972283 | órgão+ano+p. |
+| 28 | [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] | #4002408030 | órgão+ano+p. |

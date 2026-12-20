@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 958048967
 caderno: "Estratégia RFB · 2. 1.1. Patrimônio- componentes patr"
 materia: Contabilidade Avançada e de Custos
@@ -582,15 +582,15 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 2 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4001587571 | órgão+ano+p. |
 | 3 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4001817083 | órgão+ano+p. |
 | 4 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4001817089 | órgão+ano+p. |
-| 5 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4001853333 | PDF de um tema |
+| 5 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4001853333 | curadoria |
 | 6 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4001587593 | órgão+ano+p. |
 | 7 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4000867383 | órgão+ano+p. |
 | 8 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4001370801 | órgão+ano+p. |
 | 9 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #1560806646 | órgão+ano+p. |
 | 10 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #1542703938 | órgão+ano+p. |
 | 11 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4001757336 | órgão+ano+p. |
-| 12 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4001461081 | PDF de um tema |
-| 13 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4001240459 | PDF de um tema |
+| 12 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4001461081 | curadoria |
+| 13 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4001240459 | curadoria |
 | 14 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4000779222 | órgão+ano+p. |
 | 15 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4000818726 | órgão+ano+p. |
 | 16 | [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] | #4000762466 | órgão+ano+p. |

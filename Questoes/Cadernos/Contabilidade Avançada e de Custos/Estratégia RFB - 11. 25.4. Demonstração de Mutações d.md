@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 930869602
 caderno: "Estratégia RFB · 11. 25.4. Demonstração de Mutações d"
 materia: Contabilidade Avançada e de Custos
@@ -40,7 +40,6 @@ Gabarito: **E**
 > A letra A está incorreta.
 > Errado. No reconhecimento da alienação de partes beneficiárias e bônus de subscrição há um aumento do PL, mais
 > especificamente das reservas de capital.
-> 11. 25.4. Demonstração de Mutações do Patrimônio Líquido conceito, conteúdo e forma de
 >
 > A letra B está incorreta.
 > Errado. Na emissão de ações por um valor superior ao nominal temos um ágio que aumentará o PL. Esse ágio na

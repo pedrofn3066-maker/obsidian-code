@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 968566008
 caderno: "Estratégia RFB · 3. 3. Sistema de contas, contas patr"
 materia: Contabilidade Avançada e de Custos
@@ -29,7 +29,7 @@ Na elaboração das demonstrações contábeis, assinale a conta de origem deved
 
 - **A)** Depreciação acumulada.
 - **B)** Perdas estimadas com créditos de liquidação duvidosa.
-- **C)** Reversão da despesa com perdas por teste de recuperabilidade. TEORIA DAS CONTAS PERSONALISTA MATERIALISTA PATRIMONIALISTA Proprietários PL, Receitas e Despesas Agentes Consignatários Pessoa a quem o proprietário confia a guarda dos bens da empresa. Agentes Correspondentes Pessoas que não pertencem à entidade. São os direitos e as obrigações da empresa. Contas Integrais Ativo e Passivo Contas Diferenciais PL, Receitas e Despesas Contas Patrimoniais Ativo, Passivo, PL Contas de Resultado Receitas e Despesas 3. 3. Sistema de contas, contas patrimoniais, de resultado e plano de contas.
+- **C)** Reversão da despesa com perdas por teste de recuperabilidade. TEORIA DAS CONTAS PERSONALISTA MATERIALISTA PATRIMONIALISTA Proprietários PL, Receitas e Despesas Agentes Consignatários Pessoa a quem o proprietário confia a guarda dos bens da empresa. Agentes Correspondentes Pessoas que não pertencem à entidade. São os direitos e as obrigações da empresa. Contas Integrais Ativo e Passivo Contas Diferenciais PL, Receitas e Despesas Contas Patrimoniais Ativo, Passivo, PL Contas de Resultado Receitas e Despesas
 - **D)** Ajuste a valor presente na conta clientes.
 - **E)** Adiantamento a fornecedores. ✅
 
@@ -66,7 +66,7 @@ Um exemplo de conta que tem saldo de natureza devedora é:
 - **B)** estoques; ✅
 - **C)** empréstimos;
 - **D)** impostos a pagar;
-- **E)** receita de vendas. 3. 3. Sistema de contas, contas patrimoniais, de resultado e plano de contas.
+- **E)** receita de vendas.
 
 Gabarito: **B**
 
@@ -133,7 +133,6 @@ Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Lembre-se:
-> 3. 3. Sistema de contas, contas patrimoniais, de resultado e plano de contas.
 >
 > Gabarito: C
 

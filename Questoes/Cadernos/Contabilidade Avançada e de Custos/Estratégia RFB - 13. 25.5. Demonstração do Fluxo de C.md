@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 974081684
 caderno: "Estratégia RFB · 13. 25.5. Demonstração do Fluxo de C"
 materia: Contabilidade Avançada e de Custos
@@ -52,7 +52,6 @@ Gabarito: **B**
 > Errado. O risco de mudança de valor é um fator primário.
 > A letra E está incorreta.
 > Errado. Conforme comentário à opção C.
-> 13. 25.5. Demonstração do Fluxo de Caixa obrigatoriedade, conceito, métodos de elaboraçã
 >
 > Gabarito: B
 
@@ -138,7 +137,6 @@ Gabarito: **D**
 > Certo. O pagamento do principal representa atividade de financiamento. Já o pagamento dos juros representa
 > atividade operacional (segundo o encorajamento/recomendação do CPC). Segundo o CPC 03,
 >
-> 13. 25.5. Demonstração do Fluxo de Caixa obrigatoriedade, conceito, métodos de elaboraçã
 >
 > 12. Uma única transação pode incluir fluxos de caixa classificados em mais de uma atividade. Por exemplo, quando o
 > desembolso de caixa para pagamento de empréstimo inclui tanto os juros como o principal, a parte dos juros pode
@@ -185,7 +183,6 @@ Em 01/01/X0, uma sociedade empresária contrai um empréstimo bancário de longo
 empréstimo, ela reconhece e paga juros trimestrais de R$10.000.
 Na elaboração de sua Demonstração dos Fluxos de Caixa, os contadores da sociedade empresária optam por não seguir o
 encorajamento do Pronunciamento Técnico CPC 03 (02) - Demonstração dos Fluxos de Caixa, evidenciando o fato em nota
-13. 25.5. Demonstração do Fluxo de Caixa obrigatoriedade, conceito, métodos de elaboraçã
 
 explicativa.
 Assinale a opção que indica o impacto gerado na Demonstração dos Fluxos de Caixa da sociedade empresária, em 31/12/X0.
@@ -229,7 +226,6 @@ Gabarito: **A**
 > Segundo o CPC 03, nas atividades de investimento estão inclusos os pagamentos em caixa referentes à aquisição de
 > ativos de longo prazo (caso dos móveis para escritório). Cabe destacar que, nesse caso apresentado pela questão, não
 > há impacto no fluxo de caixa das atividades operacionais.
-> 13. 25.5. Demonstração do Fluxo de Caixa obrigatoriedade, conceito, métodos de elaboraçã
 >
 > Gabarito: A
 
@@ -315,7 +311,6 @@ Gabarito: **A**
 > A letra D está incorreta.
 > Certo. A atividade de financiamento consumiu R$ 63.000 (30 + 18 + 15)
 > A letra E está incorreta.
-> 13. 25.5. Demonstração do Fluxo de Caixa obrigatoriedade, conceito, métodos de elaboraçã
 >
 > Errado. A atividade de financiamento consumiu R$ 63.000.
 > Gabarito:D
@@ -344,7 +339,6 @@ Gabarito: **C**
 *Secretaria de Estado da Fazenda de Rondônia* · p. 36
 
 Uma sociedade empresária apresentava os seguintes balanços patrimoniais, em 31/12/2016 e em 31/12/2017.
-13. 25.5. Demonstração do Fluxo de Caixa obrigatoriedade, conceito, métodos de elaboraçã
 
 Além disso, a Demonstração do Resultado do Exercício, em 31/12/2017, era a seguinte:
 Assinale a opção que indica o fluxo de caixa gerado pela atividade operacional da sociedade empresária, em 2017.
@@ -389,7 +383,6 @@ Gabarito: **D**
 > (+) Despesa de Depreciação 3.000,00
 > (+) Prejuízo na venda de imobilizado 5.000,00 (30.000 – 25.000)
 > (+) Provisão para Créd. Liq. Duvidosa600,00 (30.000 x 2%)
-> 13. 25.5. Demonstração do Fluxo de Caixa obrigatoriedade, conceito, métodos de elaboraçã
 >
 > (-) Reversão PCLD 2.400,00
 > (=) Total dos ajustes 6.200,00
@@ -460,7 +453,7 @@ patrimônio líquido seja:
 - **A)** inferior a R$ 2.500.000,00, nos últimos trimestres.
 - **B)** inferior a R$ 2.000.000,00, na data do balanço. ✅
 - **C)** superior a R$ 2.500.000,00, nos últimos trimestres.
-- **D)** superior a R$ 2.000.000,00, no data do balanço. 13. 25.5. Demonstração do Fluxo de Caixa obrigatoriedade, conceito, métodos de elaboraçã
+- **D)** superior a R$ 2.000.000,00, no data do balanço.
 - **E)** superior a R$ 2.500.000,00, na data do balanço.
 
 Gabarito: **B**

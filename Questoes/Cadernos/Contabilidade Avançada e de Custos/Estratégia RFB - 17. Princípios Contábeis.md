@@ -1,12 +1,12 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 957847388
 caderno: "Estratégia RFB · 17. Princípios Contábeis"
 materia: Contabilidade Avançada e de Custos
-questoes: 7
+questoes: 9
 banca: "FGV"
-bancas: {"FGV": 7}
+bancas: {"FGV": 9}
 ano_min: 2025
 ano_max: 2025
 fiscal_pct: 0
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB
 
 Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/17. Princípios Contábeis.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 7. No mapa de headings: 7.
+Questões: 9. No mapa de headings: 8.
 
-## Questões Comentadas de Provas Anteriores (Princípios Contábeis) (7)
+## Questões Comentadas de Provas Anteriores (Princípios Contábeis) (6)
 
 ### Q1 · #4002098825 · FGV Bacharel em Ciências Contábeis (CFC) 2025 · sem resposta
 
@@ -122,58 +122,6 @@ Gabarito: **B**
 > Dezembro de X1. Errado. Data sem qualquer vínculo com os fatos geradores ou financeiros descritos no enunciado.
 > Se a questão pedir o Resultado pelo Regime de Competência, risque todas as datas de pagamento e recebimento
 > do enunciado. Foque apenas nas palavras "prestou", "consumiu", "utilizou" ou "ocorreu". Isso limpa a sua mente e
-> […]
-
-### Q3 · #4002121309 · FGV Analista Judiciário - Área Administrativa - Contabilidade (Poder Judiciário da União) 2025 · sem resposta
-
-*Tribunal Regional do Trabalho de Mato Grosso do Sul (24ª Região)* · p. 28
-
-Em 31/12/2022, uma sociedade empresária apresentava os seguintes saldos em seu balanço patrimonial:
-Disponibilidades: R$100.000,00.
-Patrimônio Líquido: R$100.000,00.
-Em 01/01/2023, essa sociedade empresária pagou, antecipadamente, o aluguel de três anos de seu escritório
-A sociedade empresária utilizava, internamente, o regime de caixa. Em 2024, ela decidiu utilizar o regime de competência,
-apenas.
-Ao reapresentar o balanço patrimonial corrigido de 31/12/2023, assinale a opção que indica um impacto que pode ser
-observado pela mudança de regime.
-
-- **A)** Aumento do ativo e do passivo.
-- **B)** Diminuição do ativo e do passivo.
-- **C)** Aumento do ativo e do patrimônio líquido. ✅
-- **D)** Diminuição do passivo e aumento no patrimônio líquido.
-- **E)** Aumento do passivo e diminuição no patrimônio líquido.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A transição do Regime de Caixa para o Regime de Competência é um tema recorrente que testa a capacidade do
-> aluno de enxergar o Balanço Patrimonial como um estoque de recursos e obrigações, e não apenas um fluxo de
-> dinheiro. Quando uma entidade paga um serviço que será usufruído em vários anos (como o aluguel), o Regime de
-> Competência exige que esse gasto seja "estacionado" no Ativo (Direito) e levado ao resultado (DRE) apenas à medida
-> que o tempo passa.
-> Ao corrigir ou reapresentar um Balanço sob a ótica da Competência (que é o exigido pelas normas brasileiras e pelo
-> CPC 23/26), o impacto imediato é a "ressurreição" de ativos que haviam sido baixados indevidamente como despesa
-> no Regime de Caixa. Essa correção altera não apenas o Ativo, mas também o lucro acumulado no Patrimônio Líquido.
-> Para resolver essa questão, você precisa comparar mentalmente as duas "fotografias" do Balanço em 31/12/2023:
-> No Regime de Caixa (o que a empresa fez):
->
-> Em 01/01/2023, ela pagou 3 anos de aluguel. Pelo caixa, ela registrou o valor total como Despesa imediatamente.
-> Resultado em 31/12/2023: O lucro estava reduzido pelo valor de 3 anos de aluguel. No Ativo, não havia registro do
-> direito de uso dos anos futuros.
-> No Regime de Competência (o que deveria ter sido feito):
-> Em 01/01/2023, o pagamento geraria uma conta de Despesas Antecipadas (Ativo). Ao final de 2023, apenas 1 ano
-> de aluguel deveria ter sido reconhecido como despesa. Resultado em 31/12/2023: O lucro (PL) estaria reduzido por
-> apenas 1 ano de despesa. No Ativo, ainda existiria o direito referente aos 2 anos restantes.
-> Análise da Mudança (Impacto na Reapresentação)
-> Ao "corrigir" o balanço de 31/12/2023 para o regime de competência, observamos o seguinte:
-> Impacto no Ativo: No regime de caixa, o valor gasto com os anos de 2024 e 2025 "sumiu" (foi despesa). No regime
-> de competência, esse valor ressurge como um direito (Despesas Antecipadas). Portanto, o Ativo aumenta.
-> Impacto no Passivo: A questão não menciona novas obrigações ou dívidas criadas pela mudança de regime, apenas o
-> ajuste do aluguel já pago. Logo, o Passivo permanece inalterado.
-> Impacto no Patrimônio Líquido (PL): No regime de caixa, a empresa "perdeu" 3 anos de aluguel no resultado de
-> 2023. No regime de competência, ela deveria ter perdido apenas 1 ano. Ao corrigir, estamos "devolvendo" 2 anos de
-> despesa indevida ao lucro acumulado. Consequentemente, o Patrimônio Líquido aumenta.
-> a. Errado. Não há evidência de aumento no passivo.
 > […]
 
 ### Q4 · #4002154286 · FGV Técnico da Defensoria Pública - Técnico em Contabilidade - Classe A (DPE RO) 2025 · sem resposta
@@ -418,6 +366,175 @@ Gabarito: **D**
 >
 > Gabarito: D
 
+## 3. Confronto Sistemático: Regime de Competência × Regime de Caixa (2)
+
+### Q3 · #4002121309 · FGV Analista Judiciário - Área Administrativa - Contabilidade (Poder Judiciário da União) 2025 · sem resposta
+
+*Tribunal Regional do Trabalho de Mato Grosso do Sul (24ª Região)* · p. 28
+
+Em 31/12/2022, uma sociedade empresária apresentava os seguintes saldos em seu balanço patrimonial:
+Disponibilidades: R$100.000,00.
+Patrimônio Líquido: R$100.000,00.
+Em 01/01/2023, essa sociedade empresária pagou, antecipadamente, o aluguel de três anos de seu escritório
+A sociedade empresária utilizava, internamente, o regime de caixa. Em 2024, ela decidiu utilizar o regime de competência,
+apenas.
+Ao reapresentar o balanço patrimonial corrigido de 31/12/2023, assinale a opção que indica um impacto que pode ser
+observado pela mudança de regime.
+
+- **A)** Aumento do ativo e do passivo.
+- **B)** Diminuição do ativo e do passivo.
+- **C)** Aumento do ativo e do patrimônio líquido. ✅
+- **D)** Diminuição do passivo e aumento no patrimônio líquido.
+- **E)** Aumento do passivo e diminuição no patrimônio líquido.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A transição do Regime de Caixa para o Regime de Competência é um tema recorrente que testa a capacidade do
+> aluno de enxergar o Balanço Patrimonial como um estoque de recursos e obrigações, e não apenas um fluxo de
+> dinheiro. Quando uma entidade paga um serviço que será usufruído em vários anos (como o aluguel), o Regime de
+> Competência exige que esse gasto seja "estacionado" no Ativo (Direito) e levado ao resultado (DRE) apenas à medida
+> que o tempo passa.
+> Ao corrigir ou reapresentar um Balanço sob a ótica da Competência (que é o exigido pelas normas brasileiras e pelo
+> CPC 23/26), o impacto imediato é a "ressurreição" de ativos que haviam sido baixados indevidamente como despesa
+> no Regime de Caixa. Essa correção altera não apenas o Ativo, mas também o lucro acumulado no Patrimônio Líquido.
+> Para resolver essa questão, você precisa comparar mentalmente as duas "fotografias" do Balanço em 31/12/2023:
+> No Regime de Caixa (o que a empresa fez):
+>
+> Em 01/01/2023, ela pagou 3 anos de aluguel. Pelo caixa, ela registrou o valor total como Despesa imediatamente.
+> Resultado em 31/12/2023: O lucro estava reduzido pelo valor de 3 anos de aluguel. No Ativo, não havia registro do
+> direito de uso dos anos futuros.
+> No Regime de Competência (o que deveria ter sido feito):
+> Em 01/01/2023, o pagamento geraria uma conta de Despesas Antecipadas (Ativo). Ao final de 2023, apenas 1 ano
+> de aluguel deveria ter sido reconhecido como despesa. Resultado em 31/12/2023: O lucro (PL) estaria reduzido por
+> apenas 1 ano de despesa. No Ativo, ainda existiria o direito referente aos 2 anos restantes.
+> Análise da Mudança (Impacto na Reapresentação)
+> Ao "corrigir" o balanço de 31/12/2023 para o regime de competência, observamos o seguinte:
+> Impacto no Ativo: No regime de caixa, o valor gasto com os anos de 2024 e 2025 "sumiu" (foi despesa). No regime
+> de competência, esse valor ressurge como um direito (Despesas Antecipadas). Portanto, o Ativo aumenta.
+> Impacto no Passivo: A questão não menciona novas obrigações ou dívidas criadas pela mudança de regime, apenas o
+> ajuste do aluguel já pago. Logo, o Passivo permanece inalterado.
+> Impacto no Patrimônio Líquido (PL): No regime de caixa, a empresa "perdeu" 3 anos de aluguel no resultado de
+> 2023. No regime de competência, ela deveria ter perdido apenas 1 ano. Ao corrigir, estamos "devolvendo" 2 anos de
+> despesa indevida ao lucro acumulado. Consequentemente, o Patrimônio Líquido aumenta.
+> a. Errado. Não há evidência de aumento no passivo.
+> […]
+
+### Q8 · #7912470042 · FGV Pref. SJC 2025 · sem resposta
+
+*Analista* · p. 77
+
+Uma empresa presta serviços contábeis. A remuneração
+por todos os serviços é recebida no mês seguinte ao de sua prestação. Os funcionários da
+empresa recebem, no mês da prestação dos serviços, um salário fixo mensal de R$
+80.000,00 e uma remuneração variável que corresponde a 20% do valor dos serviços
+prestados no mês. Em dezembro de 2024, a receita reconhecida foi de R$ 320.000,00. Já
+no primeiro trimestre de 2025, as receitas reconhecidas nos meses de janeiro, fevereiro e
+março foram, respectivamente, de R$ 300.000,00, R$ 280.000,00 e R$ 350.000,00.
+Considerando que a empresa utiliza o Regime de Caixa, assinale a opção que indica o mês
+com maior resultado líquido e o caixa líquido gerado.
+
+- **A)** Janeiro, com R$ 176.000,00.
+- **B)** Janeiro, com R$ 180.000,00. ✅
+- **C)** Fevereiro, com R$ 160.000,00.
+- **D)** Março, com R$ 144.000,00.
+- **E)** Março, com R$ 200.000,00.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> O Regime de Caixa foca exclusivamente no momento em que o recurso financeiro "troca de
+> mãos". Diferente do Regime de Competência, onde o lucro é apurado pelo fato gerador, no
+> Regime de Caixa o resultado líquido é a diferença entre as entradas (recebimentos) e as saídas
+> (pagamentos) ocorridas dentro do mesmo mês.
+> Em provas de alto nível, as bancas costumam criar cenários com descompasso temporal, em
+> que o serviço é prestado em um mês, mas o dinheiro entra no outro. O segredo para você não
+> se perder é criar uma tabela de fluxos, separando claramente o que é "receita reconhecida"
+> (competência) do que é "caixa gerado".
+> Para resolver esta questão, você deve aplicar as seguintes regras extraídas do enunciado:
+> Entrada de Caixa (Recebimento): Ocorre sempre no mês seguinte ao serviço.
+> Exemplo: O dinheiro de dezembro entra em janeiro.
+> Saída de Caixa (Pagamento): Ocorre no mesmo mês da prestação.
+> Composto por: Fixo (R$ 80.000) + Variável (20% sobre o serviço do próprio mês).
+> Análise dos Fluxos (1º Trimestre de 2025)
+> Vamos montar o cálculo do caixa líquido gerado em cada mês do período solicitado:
+>
+> a) Janeiro, com R$ 176.000,00. Incorreta. Este valor ocorreria se você calculasse o variável
+> sobre a receita de dezembro, mas o enunciado diz que o salário é referente à prestação do
+> próprio mês.
+> b) Janeiro, com R$ 180.000,00. Correta. Como demonstrado na tabela, Janeiro é o mês com
+> maior geração de caixa (R$ 180.000), pois recebeu o valor alto de dezembro e teve um custo
+> variável moderado sobre janeiro.
+> c) Fevereiro, com R$ 160.000,00. Incorreta. O valor correto de fevereiro é R$ 164.000.
+> d) Março, com R$ 144.000,00. Incorreta. O valor correto de março é R$ 130.000.
+> e) Março, com R$ 200.000,00. Incorreta. Este valor ignora totalmente o descompasso de
+> recebimento ou erra o cálculo do salário variável.
+> em questões de Regime de Caixa com remuneração variável, a banca tenta "bugar" o seu
+> cérebro (que fase!) ao misturar as bases de cálculo. O recebimento olha para o passado (mês
+> anterior), mas o pagamento da comissão olha para o presente (mês atual). Organizar os dados
+> em colunas é uma forma segura de não “trocar as bolas”.
+
+## (sem heading) (1)
+
+### Q9 · #7976036544 · FGV Pref. SJC 2025 · sem resposta ⚠️ texto misturado
+
+*Analista* · p. 78
+
+Com o intuito de aumentar o seu faturamento, uma
+sociedade empresária planeja enviar cinco funcionários a uma feira de negócios. Com esse
+objetivo, ela comprou, em janeiro de 2025, as passagens aéreas, por R$ 25.000,00. A
+viagem para a feira aconteceu em fevereiro do mesmo ano. A empresa estima que como
+resultado direto da participação na feira, irá obter um aumento de 30% e 40% sobre o seu
+faturamento nos meses de março e abril, respectivamente.
+Considerando que a empresa elabora as suas demonstrações contábeis de acordo com o
+Regime de Competência, a despesa com a compra das passagens aéreas foi reconhecida no(s)
+mês(meses) de
+
+- **A)** janeiro.
+- **B)** fevereiro. Mês Entrada de Caixa (Receita do mês anterior) Saída de Caixa (Salário Fixo + 20% de Variável) Caixa Líquido (Resultado de Caixa) Janeiro R$ 320.000 (de Dez/24) R$80.000 + (0,20 x R$300.000) = R$140.000 R$320.000 – R$140.000 = R$180.000 Fevereiro R$ 300.000 (de Jan/25) R$80.000 + (0,20 x R$280.000) = R$136.000 R$300.000 – R$136.000 = R$164.000 Março R$ 280.000 (de Fev/25) R$80.000 + (0,20 x R$350.000) = R$150.000 R$280.000 – R$150.000 = R$130.000 ✅
+- **C)** março.
+- **D)** abril.
+- **E)** março e abril.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Nessa questão, o ponto central é você identificar quando o serviço contratado (o transporte
+> aéreo) foi efetivamente utilizado pela empresa. Você não deve se deixar levar pelo mês do
+> pagamento (janeiro) nem pela expectativa de ganho futuro (março e abril), mas focar
+> estritamente no momento em que a entidade "consumiu" o serviço de transporte para realizar
+> sua atividade na feira de negócios.
+> Nesse sentido, você deve distinguir três marcos temporais apresentados pela banca:
+> Momento do Desembolso (Janeiro): A compra das passagens gera, inicialmente, um direito
+> (Ativo) ou apenas uma saída de caixa. Pelo Regime de Competência, o pagamento não
+> define a despesa.
+> Momento do Fato Gerador (Fevereiro): A viagem acontece. É neste momento que o
+> serviço de transporte é prestado pela companhia aérea e consumido pela empresa. O ativo
+> (direito de voar) "vence" e transforma-se em despesa.
+> Momento da Correlação com a Receita (Março/Abril): Embora o objetivo da despesa seja
+> gerar receita futura, o reconhecimento da despesa de passagens não fica "suspenso"
+> aguardando o aumento do faturamento. A despesa de viagem é uma despesa do período
+> em que ocorre o esforço de venda.
+> a) Janeiro. (Incorreta) Em janeiro ocorreu apenas a compra (ato administrativo/financeiro). Se o
+> pagamento fosse à vista, teríamos o reconhecimento pelo Regime de Caixa. No balanço de
+> janeiro, esse valor seria classificado como um Ativo (Adiantamento ou Direito), pois o serviço
+> ainda não foi prestado.
+> b) Fevereiro. (CORRETA) Pelo Regime de Competência, a despesa deve ser reconhecida no
+> período em que o serviço é usufruído. Como a viagem ocorreu em fevereiro, este é o mês em
+> que a empresa efetivamente consumiu o serviço de transporte para realizar a sua atividade
+> operacional.
+> c),
+> d) e
+> e) Março, Abril ou ambos. (Incorretas) Estas alternativas tentam induzir o aluno a
+> aplicar de forma equivocada o princípio da correlação entre receita e despesa (matching
+> principle). Embora a despesa vise o lucro futuro, a contabilidade não difere despesas
+> administrativas ou de vendas (como passagens aéreas) para meses futuros com base em
+> estimativas de faturamento. Elas devem ser reconhecidas quando incorridas.
+> se a questão fala em estimativa de faturamento futuro, a banca quer que você "viaje" no
+> tempo. Não persiga a receita; foque no consumo. Se o funcionário viajou em fevereiro, o
+> gasto é de fevereiro, ponto final. O sucesso da feira em março é um evento subsequente que
+> […]
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
@@ -426,8 +543,9 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | --- | --- | --- | --- |
 | 1 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Princípios Contábeis)]] | #4002098825 | órgão+ano+p. |
 | 2 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Princípios Contábeis)]] | #4002098831 | órgão+ano+p. |
-| 3 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Princípios Contábeis)]] | #4002121309 | PDF de um tema |
+| 3 | [[P2 - Contabilidade Avançada e de Custos#3. Confronto Sistemático: Regime de Competência × Regime de Caixa]] | #4002121309 | curadoria |
 | 4 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Princípios Contábeis)]] | #4002154286 | órgão+ano+p. |
 | 5 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Princípios Contábeis)]] | #4002280022 | órgão+ano+p. |
 | 6 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Princípios Contábeis)]] | #4002280023 | órgão+ano+p. |
 | 7 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Princípios Contábeis)]] | #4002511152 | órgão+ano+p. |
+| 8 | [[P2 - Contabilidade Avançada e de Custos#3. Confronto Sistemático: Regime de Competência × Regime de Caixa]] | #7912470042 | curadoria |

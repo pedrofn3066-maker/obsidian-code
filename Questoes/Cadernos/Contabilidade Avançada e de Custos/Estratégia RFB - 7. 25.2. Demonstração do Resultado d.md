@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 948848450
 caderno: "Estratégia RFB · 7. 25.2. Demonstração do Resultado d"
 materia: Contabilidade Avançada e de Custos
@@ -49,7 +49,6 @@ Gabarito: **C**
 
 Uma entidade que presta serviços de consultoria incorreu em R$ 20.000 referentes a despesa de juros sobre
 empréstimos bancários.
-7. 25.2. Demonstração do Resultado do Exercício estrutura, evidenciação, características e
 
 Assinale a opção que indica o reconhecimento contábil dessa despesa na Demonstração do Resultado do Exercício.
 
@@ -88,7 +87,6 @@ Gabarito: **D**
 > entra em detalhes, pelas próprias opções disponíveis, infere-se que houve ganho nessa venda. Destaca-se que não
 > existe mais a rubrica “receitas não operacionais”.
 > Gabarito: D
-> 7. 25.2. Demonstração do Resultado do Exercício estrutura, evidenciação, características e
 
 ### Q4 · #4001163055 · FGV Técnico de Arrecadação de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
 
@@ -129,7 +127,6 @@ Gabarito: **D**
 > Comissões e despesas bancárias 8.000
 > Variações monetárias das obrigações 18.000
 > Total 41.000
-> 7. 25.2. Demonstração do Resultado do Exercício estrutura, evidenciação, características e
 >
 > Resultado Financeiro = 87.000 – 41.000 = 46.000
 > *Observação: Para se chegar ao gabarito proposto pela banca, teria de considerar os “descontos concedidos” como
@@ -174,7 +171,7 @@ alterações da Lei nº 6.404/1976.
 
 - **A)** Contabilização das perdas estimadas com crédito de liquidação duvidosa como “Dedução da Receita Bruta”.
 - **B)** Contabilização da despesa de depreciação como “Despesas Operacionais”.
-- **C)** Contabilização da venda do ativo imobilizado como “Outras receitas operacionais”. 7. 25.2. Demonstração do Resultado do Exercício estrutura, evidenciação, características e ✅
+- **C)** Contabilização da venda do ativo imobilizado como “Outras receitas operacionais”. ✅
 - **D)** Contabilização da receita de aluguel como “Receitas Financeiras”.
 - **E)** Contabilização da distribuição dos dividendos como “Despesas não Operacionais”.
 
@@ -216,8 +213,6 @@ Assinale a opção que contém apenas as contas classificadas de acordo com esse
 Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 7. 25.2. Demonstração do Resultado do Exercício estrutura, evidenciação, características e
->
 > A letra A está incorreta.
 > Errado.
 > Despesa com Benefícios a Empregados 🡪 funcional
@@ -255,7 +250,6 @@ municipais. Em 31/12/2017, ela apresentava os seguintes saldos:
 ◦ custo das mercadorias vendidas: R$ 120.000;
 ◦ devolução de compras: R$ 15.000;
 ◦ ajuste a valor presente de contas a pagar: R$ 5.000;
-7. 25.2. Demonstração do Resultado do Exercício estrutura, evidenciação, características e
 
 ◦ ajuste a valor presente de clientes: R$ 12.000;
 ◦ ICMS sobre vendas: R$ 40.000;
@@ -290,7 +284,6 @@ Gabarito: **B**
 > * Não é muito comum essa exigência da dedução do Ajuste a Valor Presente, pois envolve um conhecimento
 > específico do Regulamento do Imposto de Renda (Decreto n. 9.580/2018):
 >
-> 7. 25.2. Demonstração do Resultado do Exercício estrutura, evidenciação, características e
 >
 > Art. 208. A receita bruta compreende:
 > I - o produto da venda de bens nas operações de conta própria;
@@ -318,7 +311,6 @@ Compras de mercadorias: R$ 100.000;
 Abatimentos concedidos: R$ 20.000;
 Descontos financeiros obtidos: R$ 22.000;
 Descontos financeiros concedidos: R$ 28.000;
-7. 25.2. Demonstração do Resultado do Exercício estrutura, evidenciação, características e
 
 Devolução de vendas: R$ 15.000;
 Devolução de compras: R$ 10.000;
@@ -359,7 +351,7 @@ uma entidade, à exceção de uma. Assinale-a:
 
 - **A)** Devolução de vendas.
 - **B)** Provisão para imposto sobre a renda.
-- **C)** Resultado de operações descontinuadas. 7. 25.2. Demonstração do Resultado do Exercício estrutura, evidenciação, características e
+- **C)** Resultado de operações descontinuadas.
 - **D)** Variação cambial.
 - **E)** Distribuição de dividendos. ✅
 
@@ -401,7 +393,6 @@ Gabarito: **B**
 > (-) Custo das mercadorias vendidas (40.000)
 > (=) Lucro Bruto 42.000
 > (+) Ganho c/ Venda Imobilizado (outras receitas) 20.000 (50.000-30.000)
-> 7. 25.2. Demonstração do Resultado do Exercício estrutura, evidenciação, características e
 >
 > (-) PECLD (5.000)
 > (-) Despesas gerais (15.000)
@@ -438,7 +429,6 @@ No ano de 2017, aconteceram os seguintes fatos:
 • Reconhecimento e pagamento de despesas gerais, no valor de R$ 50.000.
 Assinale a opção que indica o valor do lucro antes do imposto sobre a renda (LAIR), em 31/12/2017, considerando alíquota do
 ICMS de 18%.
-7. 25.2. Demonstração do Resultado do Exercício estrutura, evidenciação, características e
 
 - **A)** R$ 37.000. ✅
 - **B)** R$ 73.000.
@@ -525,6 +515,6 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 9 | [[P2 - Contabilidade Avançada e de Custos#Aspectos Teóricos e Divulgações Complementares]] | #956689353 | órgão+ano+p. |
 | 10 | [[P2 - Contabilidade Avançada e de Custos#Aspectos Teóricos e Divulgações Complementares]] | #191769321 | órgão+ano+p. |
 | 11 | [[P2 - Contabilidade Avançada e de Custos#Aspectos Teóricos e Divulgações Complementares]] | #191663605 | órgão+ano+p. |
-| 12 | [[P2 - Contabilidade Avançada e de Custos#Aspectos Teóricos e Divulgações Complementares]] | #1055255401 | PDF de um tema |
-| 13 | [[P2 - Contabilidade Avançada e de Custos#Aspectos Teóricos e Divulgações Complementares]] | #1055173205 | PDF de um tema |
+| 12 | [[P2 - Contabilidade Avançada e de Custos#Aspectos Teóricos e Divulgações Complementares]] | #1055255401 | curadoria |
+| 13 | [[P2 - Contabilidade Avançada e de Custos#Aspectos Teóricos e Divulgações Complementares]] | #1055173205 | curadoria |
 | 14 | [[P2 - Contabilidade Avançada e de Custos#Aspectos Teóricos e Divulgações Complementares]] | #1679585946 | órgão+ano+p. |

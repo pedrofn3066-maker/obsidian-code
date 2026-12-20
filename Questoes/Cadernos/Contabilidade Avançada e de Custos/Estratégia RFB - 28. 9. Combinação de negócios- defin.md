@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 911592860
 caderno: "Estratégia RFB · 28. 9. Combinação de negócios- defin"
 materia: Contabilidade Avançada e de Custos

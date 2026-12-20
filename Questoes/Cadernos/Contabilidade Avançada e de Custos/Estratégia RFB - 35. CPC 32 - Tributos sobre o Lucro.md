@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 989142272
 caderno: "Estratégia RFB · 35. CPC 32 - Tributos sobre o Lucro"
 materia: Contabilidade Avançada e de Custos
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB
 
 Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/35. CPC 32 - Tributos sobre o Lucro.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 6. No mapa de headings: 2.
+Questões: 6. No mapa de headings: 6.
 
-## (sem heading) (4)
+## Tributos sobre Lucro (CPC 32); e (6)
 
 ### Q1 · #62128369 · FGV Analista Legislativo - Especialidade: Contabilidade (ALE-RO) 2018 · sem resposta
 
@@ -143,6 +143,76 @@ Gabarito: **D**
 > Gabarito: D
 > […]
 
+### Q3 · #62076309 · FGV Contador (MP AL) 2018 · sem resposta
+
+*Ministério Público do Estado de Alagoas* · p. 18
+
+Na elaboração do Balanço Patrimonial de uma entidade, o imposto sobre a renda diferido, quando ativo, deve ser
+contabilizado
+
+- **A)** sempre como ativo circulante.
+- **B)** sempre como ativo realizável a longo prazo. ✅
+- **C)** sempre como investimento.
+- **D)** como ativo circulante ou ativo realizável a longo prazo.
+- **E)** sempre como ativo circulante ou investimento.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na verdade, essa questão exige conhecimento do previsto no CPC 26, senão vejamos:
+> 56. Na situação em que a entidade apresente separadamente seus ativos e passivos circulantes e não
+> circulantes, os impostos diferidos ativos (passivos) não devem ser classificados como ativos circulantes
+> (passivos circulantes).
+> Logo, temos o seguinte:
+> Imposto de renda diferido ativo (ativo fiscal diferido): classificado sempre no ativo não circulante realizável a longo
+> prazo.
+> Imposto de renda diferido passivo (passivo fiscal diferido): classificado sempre no passivo não circulante.
+> Gabarito: B
+
+### Q4 · #62076246 · FGV Contador (MP AL) 2018 · sem resposta
+
+*Ministério Público do Estado de Alagoas* · p. 19
+
+Uma sociedade empresária, em 31/12/2016, apresentou receitas de serviços no valor de R$ 400.000 e despesas tributáveis no
+valor de R$ 600.000. Ela possuía perspectivas de lucros futuros e, em 31/12/2017, apresentou Receitas de R$ 700.000 e
+despesas de R$ 500.000. As receitas reconhecidas, em 2016 e em 2017, eram tributáveis e as despesas dedutíveis.
+De acordo com o Pronunciamento Técnico CPC 32 - Tributos sobre o Lucro e considerando imposto sobre a renda e
+contribuição social de 34%, o Lucro Líquido apresentado na Demonstração do Resultado do Exercício da sociedade
+empresária, em 31/12/2017, foi de
+
+- **A)** R$ 132.000,00.
+- **B)** R$ 134.720,00.
+- **C)** R$ 152.400,00.
+- **D)** R$ 172.800,00. ✅
+- **E)** R$ 179.600,00.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Nessa questão temos informações referentes a dois exercícios. Logo, pode haver compensação (geralmente há).
+> Resultado Fiscal – Exercício 2016
+> Receitas 400.000,00
+> (-) Despesas operacionais (600.000,00)
+> (=) Resultado Antes do IR (200.000,00)
+> (=) Prejuízo Fiscal (200.000,00)
+> Como a questão não informa nada de despesas indedutíveis, o prejuízo contábil é igual ao prejuízo fiscal. Como
+> houve prejuízo fiscal, não há nada a pagar de IR neste ano de 2016. No entanto, a empresa poderá compensar até 30%
+> em exercício futuro, nesse caso 60.000,00 (30% de 200.000,00). Logo, em 2016 devemos reconhecer o ativo fiscal
+> diferido decorrente dessa compensação futura de prejuízos fiscais não utilizados.
+> O lançamento é o seguinte:
+> D – Ativo Fiscal Diferido (AÑC realizável a longo prazo)
+> C – IR Diferido (receita - DRE) ... 20.400,00 (34% x 60.000,00)
+> Essa receita reconhecida irá impactar o resultado contábil de 2016.
+> Resultado Contábil – Exercício 2016
+> Receitas 4000.000,00
+> (-) Despesas operacionais (600.000,00)
+> (=) Resultado Antes do IR (200.000,00)
+> (+) IR Diferido 20.400,00 (34% x 60.000,00)
+> (=) Resultado líquido (179.600,00)
+> Exercício 2017
+>
+> Gabarito: D
+
 ### Q5 · #62000130 · FGV Auditor Fiscal Tributário da Receita Municipal (SMF Cuiabá/MT) 2016 · sem resposta
 
 *Secretaria Municipal de Fazenda de Cuiabá (MT)* · p. 20
@@ -246,83 +316,15 @@ Gabarito: **B**
 > (=) Resultado Líquido (lucro) 59.000,00
 > Gabarito: B
 
-## Tributos sobre Lucro (CPC 32); e (2)
-
-### Q3 · #62076309 · FGV Contador (MP AL) 2018 · sem resposta
-
-*Ministério Público do Estado de Alagoas* · p. 18
-
-Na elaboração do Balanço Patrimonial de uma entidade, o imposto sobre a renda diferido, quando ativo, deve ser
-contabilizado
-
-- **A)** sempre como ativo circulante.
-- **B)** sempre como ativo realizável a longo prazo. ✅
-- **C)** sempre como investimento.
-- **D)** como ativo circulante ou ativo realizável a longo prazo.
-- **E)** sempre como ativo circulante ou investimento.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Na verdade, essa questão exige conhecimento do previsto no CPC 26, senão vejamos:
-> 56. Na situação em que a entidade apresente separadamente seus ativos e passivos circulantes e não
-> circulantes, os impostos diferidos ativos (passivos) não devem ser classificados como ativos circulantes
-> (passivos circulantes).
-> Logo, temos o seguinte:
-> Imposto de renda diferido ativo (ativo fiscal diferido): classificado sempre no ativo não circulante realizável a longo
-> prazo.
-> Imposto de renda diferido passivo (passivo fiscal diferido): classificado sempre no passivo não circulante.
-> Gabarito: B
-
-### Q4 · #62076246 · FGV Contador (MP AL) 2018 · sem resposta
-
-*Ministério Público do Estado de Alagoas* · p. 19
-
-Uma sociedade empresária, em 31/12/2016, apresentou receitas de serviços no valor de R$ 400.000 e despesas tributáveis no
-valor de R$ 600.000. Ela possuía perspectivas de lucros futuros e, em 31/12/2017, apresentou Receitas de R$ 700.000 e
-despesas de R$ 500.000. As receitas reconhecidas, em 2016 e em 2017, eram tributáveis e as despesas dedutíveis.
-De acordo com o Pronunciamento Técnico CPC 32 - Tributos sobre o Lucro e considerando imposto sobre a renda e
-contribuição social de 34%, o Lucro Líquido apresentado na Demonstração do Resultado do Exercício da sociedade
-empresária, em 31/12/2017, foi de
-
-- **A)** R$ 132.000,00.
-- **B)** R$ 134.720,00.
-- **C)** R$ 152.400,00.
-- **D)** R$ 172.800,00. ✅
-- **E)** R$ 179.600,00.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Nessa questão temos informações referentes a dois exercícios. Logo, pode haver compensação (geralmente há).
-> Resultado Fiscal – Exercício 2016
-> Receitas 400.000,00
-> (-) Despesas operacionais (600.000,00)
-> (=) Resultado Antes do IR (200.000,00)
-> (=) Prejuízo Fiscal (200.000,00)
-> Como a questão não informa nada de despesas indedutíveis, o prejuízo contábil é igual ao prejuízo fiscal. Como
-> houve prejuízo fiscal, não há nada a pagar de IR neste ano de 2016. No entanto, a empresa poderá compensar até 30%
-> em exercício futuro, nesse caso 60.000,00 (30% de 200.000,00). Logo, em 2016 devemos reconhecer o ativo fiscal
-> diferido decorrente dessa compensação futura de prejuízos fiscais não utilizados.
-> O lançamento é o seguinte:
-> D – Ativo Fiscal Diferido (AÑC realizável a longo prazo)
-> C – IR Diferido (receita - DRE) ... 20.400,00 (34% x 60.000,00)
-> Essa receita reconhecida irá impactar o resultado contábil de 2016.
-> Resultado Contábil – Exercício 2016
-> Receitas 4000.000,00
-> (-) Despesas operacionais (600.000,00)
-> (=) Resultado Antes do IR (200.000,00)
-> (+) IR Diferido 20.400,00 (34% x 60.000,00)
-> (=) Resultado líquido (179.600,00)
-> Exercício 2017
->
-> Gabarito: D
-
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] | #62128369 | curadoria |
+| 2 | [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] | #62128384 | curadoria |
 | 3 | [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] | #62076309 | órgão+ano+p. |
 | 4 | [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] | #62076246 | órgão+ano+p. |
+| 5 | [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] | #62000130 | curadoria |
+| 6 | [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] | #4001348885 | curadoria |

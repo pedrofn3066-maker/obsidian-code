@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 993867141
 caderno: "Estratégia RFB · 32. 26. Políticas Contábeis, Mudança"
 materia: Contabilidade Avançada e de Custos
@@ -29,7 +29,6 @@ Uma sociedade empresária apresentava o seguinte Balanço Patrimonial em 31/12/
 Os erros materiais devem ser ajustados de forma retrospectiva;
 Os erros decorrentes de fraudes, ou seja, os erros intencionais (materiais ou imateriais) devem
 ter aplicação retrospectiva.
-32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 
 No ano de 2023, a sociedade empresária passou a avaliar e contabilizar o terreno e a marca pelo valor justo que eram,
 respectivamente, de R$80.000 e de R$50.000.
@@ -65,7 +64,6 @@ Em 2022, um supermercado foi acionado na justiça por um grupo de clientes, que 
 após a data de validade. Os advogados do supermercado julgaram que a perda era provável e conseguiram estimar um valor
 que pagariam como indenização. Em 2023, os advogados obtiveram informações adicionais e conseguiram provar que os
 produtos não estavam com a validade vencida.
-32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 
 Deste modo, passaram a julgar a perda da causa como remota. De acordo com o Pronunciamento Técnico CPC 23 –
 Políticas Contábeis, Mudanças de Estimativa e Retificação de Erro, a mudança representa
@@ -105,7 +103,6 @@ Relacione o fato e o tratamento contábil aplicável:
 1. Mudança na política contábil
 2. Mudança de estimativa
 3. Retificação de erro
-32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 
 (  ) Aplicação prospectiva
 (  ) Aplicação retrospectiva
@@ -143,7 +140,6 @@ tratamento contábil, por conta da emissão de um pronunciamento contábil, que 
 A sociedade empresária verificou que era possível aplicar o novo tratamento contábil de modo retrospectivo.
 
 A adoção do novo tratamento contábil é considerada mudança de
-32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 
 - **A)** estimativa, com aplicação futura.
 - **B)** estimativa, com aplicação prospectiva.
@@ -217,7 +213,6 @@ Gabarito: **B**
 > ativo.
 > Como a mudança é uma mudança de estimativa, ela deve ser aplicada apenas a partir do período em que foi
 > identificada, ou seja, a partir de 2023, sem afetar os anos anteriores.
-> 32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 >
 >
 > Gabarito: B
@@ -288,12 +283,13 @@ Gabarito: **B**
 > mantido para valorização do capital, não para uso no negócio nem para venda no curso normal das operações. O
 > CPC 28 permite que a entidade escolha como política contábil o método do valor justo ou o método do custo para
 > mensuração subsequente. Como o terreno estava sendo avaliado pelo valor justo de R$ 57.000, e essa é uma política
-> 32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 >
 > permitida pela norma, a mensuração está correta. O valor permanece R$ 57.000 em 2022 e 2023, pois o enunciado
 > informa que o valor justo era igual nos dois períodos.
 >
 > Dessa forma, não há erro a corrigir neste ativo.
+>
+> 2) Terreno destinado ao uso no próprio negócio: R$ 60.000 (valor justo) / R$ 55.000 (custo)
 >
 > […]
 
@@ -333,7 +329,6 @@ Gabarito: **D**
 > ser corrigido na informação comparativa, conforme CPC 23:
 > Um erro de período anterior deve ser corrigido por reapresentação retrospectiva.
 >
-> 32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 >
 > Gabarito: D
 
@@ -368,7 +363,6 @@ Gabarito: **B**
 > Segundo o CPC 23, isso caracteriza uma mudança de estimativa contábil, pois:
 > Não há erro (a empresa antes utilizava um critério válido).
 > Não é mudança de política contábil (continua seguindo o mesmo princípio de reconhecimento de perdas).
-> 32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 >
 > Estimativas podem ser ajustadas conforme novas informações, afetando apenas os períodos futuros (aplicação
 > prospectiva).
@@ -402,7 +396,6 @@ Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
 > GABARITO: ALTERNATIVA C.
-> 32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 >
 > De acordo com o item 14 da NBC TG 23 (R2):
 > "14. A entidade deve alterar uma política contábil apenas se a mudança:
@@ -449,7 +442,6 @@ Gabarito: **B**
 > passivos, especialmente em relação a propriedades para investimentos. A mudança no método de mensuração de
 > propriedades para investimentos é uma alteração significativa na política contábil e requer a apresentação de um
 > terceiro balanço patrimonial, que reflete o início do período anterior.
-> 32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 >
 >
 > Gabarito: B
@@ -489,7 +481,7 @@ entanto, durante o décimo primeiro ano, a empresa reestimou que usará a máq
 
 Nesse período, considerando-se as informações apresentadas e o método linear utilizado, a empresa:
 
-- **A)** deve registrar uma depreciação de 1/40 de R$ 90.000 ou R$ 2.250 por ano; 32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
+- **A)** deve registrar uma depreciação de 1/40 de R$ 90.000 ou R$ 2.250 por ano;
 - **B)** deve ajustar os saldos anteriores de depreciação desde a compra da máquina;
 - **C)** superestimou a depreciação e subestimou o lucro líquido em R$ 2.250 para cada um dos últimos dez anos, ou um valor total de R$ 22.500;
 - **D)** deve divulgar uma mudança de estimativa contábil no período atual e nos períodos futuros; ✅
@@ -527,7 +519,6 @@ Gabarito: **B**
 > Quando a vida útil de um ativo depreciável é reavaliada, a mudança na estimativa afeta prospectivamente a
 > depreciação do ativo, ou seja, ela impacta o período atual e os períodos futuros, já que a depreciação será recalculada
 > com base na nova vida útil. Logo, correta a opção “B”.
-> 32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 >
 >
 > Gabarito: B
@@ -563,7 +554,7 @@ decorrentes da mudança do método de avaliação do estoque e da diminuição n
 - **B)** Demonstração do Resultado do Exercício e Demonstração dos Resultados Abrangentes.
 - **C)** Demonstração do Resultado do Exercício e Demonstração das Mutações do Patrimônio Líquido.
 - **D)** Demonstração das Mutações do Patrimônio Líquido e Demonstração das Mutações do Patrimônio Líquido. ✅
-- **E)** Demonstração das Mutações do Patrimônio Líquido e Demonstração do Resultado do Exercício. 32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
+- **E)** Demonstração das Mutações do Patrimônio Líquido e Demonstração do Resultado do Exercício.
 
 Gabarito: **D**
 
@@ -614,7 +605,6 @@ Gabarito: **C**
 > opção “C”.
 >
 > Gabarito: C
-> 32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -627,7 +617,6 @@ Gabarito: **C**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 32. 26. Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).
 
 ## Mapa de headings
 
@@ -637,17 +626,17 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | --- | --- | --- | --- |
 | 1 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001507204 | órgão+ano+p. |
 | 2 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001582386 | órgão+ano+p. |
-| 3 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001720150 | PDF de um tema |
+| 3 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001720150 | curadoria |
 | 4 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001750974 | órgão+ano+p. |
 | 5 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001921428 | órgão+ano+p. |
 | 6 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001926498 | órgão+ano+p. |
 | 7 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001834469 | órgão+ano+p. |
-| 8 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001854796 | PDF de um tema |
-| 9 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001892720 | PDF de um tema |
-| 10 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001301466 | PDF de um tema |
-| 11 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001328362 | PDF de um tema |
-| 12 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001462529 | PDF de um tema |
-| 13 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001396019 | PDF de um tema |
+| 8 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001854796 | curadoria |
+| 9 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001892720 | curadoria |
+| 10 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001301466 | curadoria |
+| 11 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001328362 | curadoria |
+| 12 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001462529 | curadoria |
+| 13 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001396019 | curadoria |
 | 14 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001014026 | órgão+ano+p. |
-| 15 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001161002 | PDF de um tema |
-| 16 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001240786 | PDF de um tema |
+| 15 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001161002 | curadoria |
+| 16 | [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] | #4001240786 | curadoria |

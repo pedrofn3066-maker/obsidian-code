@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 936644669
 caderno: "Estratégia RFB · 14. 25.6. Demonstração do Valor Adic"
 materia: Contabilidade Avançada e de Custos
-questoes: 26
+questoes: 31
 banca: "FGV"
-bancas: {"FGV": 26}
+bancas: {"FGV": 31}
 ano_min: 2009
 ano_max: 2024
-fiscal_pct: 42
+fiscal_pct: 39
 fonte: "inbox/RFB/Contabilidade-Geral/md/14. 25.6. Demonstração do Valor Adic.md"
 pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB - 14. 25.6. Demonstração do Valor Adic]]"
 ---
@@ -17,7 +17,7 @@ pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB
 
 Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/14. 25.6. Demonstração do Valor Adic.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 26. No mapa de headings: 26.
+Questões: 31. No mapa de headings: 31.
 
 ## Casos Especiais de Alta Cobrança (25)
 
@@ -57,7 +57,6 @@ Gabarito: **A**
 > contábeis informações relativas à riqueza criada pela entidade em determinado período e a
 > forma como tais riquezas foram distribuídas.
 > Objetivo e Benefícios das Informações da DVA
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 >
 > O CPC 09 destaca, ainda, que para os investidores e outros usuários, essa demonstração
 > proporciona o conhecimento de informações de natureza econômica e social e oferece a
@@ -69,9 +68,10 @@ Gabarito: **A**
 > Por fim, o CPC 09 informa que a DVA elaborada por segmento (tipo de clientes, atividades,
 > produtos, área geográfica e outros) pode representar informações ainda mais valiosas no auxílio
 > da formulação de predições e, enquanto não houver um pronunciamento específico do CPC
+> sobre segmentos, sua divulgação é incentivada.
 > […]
 
-### Q2 · #4001505210 · FGV Consultor Técnico Legislativo - Contador (CM São Paulo/SP) 2024 · sem resposta
+### Q7 · #4001505210 · FGV Consultor Técnico Legislativo - Contador (CM São Paulo/SP) 2024 · sem resposta
 
 *Câmara Municipal de São Paulo (SP)* · p. 24
 
@@ -82,7 +82,6 @@ Receita de vendas:R$800.000;
 Receita de aluguel de imóvel a terceiros:R$100.000;
 
 Receita de juros: R$50.000;
-14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 
 Receita de dividendos relativo a investimento avaliado ao custo:R$36.000;
 
@@ -112,8 +111,6 @@ do Valor Adicionado da sociedade empresária em 2023.
 Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
->
 > Segundo o CPC 09,
 > Valor adicionado recebido em transferência representa a riqueza que não tenha sido criada pela própria entidade, e sim
 > por terceiros, e que a ela é transferida, como por exemplo receitas financeiras, de equivalência patrimonial,
@@ -126,12 +123,11 @@ Gabarito: **B**
 >
 > Gabarito: B.
 
-### Q3 · #4001582347 · FGV Contador (CM Fortaleza/CE) 2024 · sem resposta
+### Q8 · #4001582347 · FGV Contador (CM Fortaleza/CE) 2024 · sem resposta
 
 *Câmara Municipal de Fortaleza (CE)* · p. 26
 
 Uma sociedade empresária apresentava a seguinte demonstração do resultado do exercício em 31/12/2023:
-14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 
 Com base apenas nos dados desta demonstração, assinale a opção que indica o valor adicionado recebido em transferência.
 
@@ -156,14 +152,13 @@ Gabarito: **E**
 > Outras receitas - inclui os dividendos relativos a investimentos avaliados ao custo, aluguéis, direitos de franquia, etc
 >
 > Assim, temos:
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 >
 >
 >
 >
 > Gabarito: E.
 
-### Q4 · #4001587590 · FGV Técnico Legislativo - Contabilidade (ALEP) 2024 · sem resposta
+### Q9 · #4001587590 · FGV Técnico Legislativo - Contabilidade (ALEP) 2024 · sem resposta
 
 *Assembleia Legislativa do Estado do Paraná* · p. 28
 
@@ -195,12 +190,11 @@ Gabarito: **B**
 > Errado. Depreciação, amortização e exaustão: primeira parte.
 > A letra D está incorreta.
 >  Errado. Materiais, energia, serviços de terceiros: primeira parte.
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 >
 > A letra E está incorreta.
 > Errado. Impostos, taxas e contribuições que são ônus do empregador: segunda parte.
 
-### Q6 · #4001633525 · FGV Contador (SES-MT) 2024 · sem resposta
+### Q11 · #4001633525 · FGV Contador (SES-MT) 2024 · sem resposta
 
 *Secretaria de Estado de Saúde de Mato Grosso* · p. 30
 
@@ -224,12 +218,11 @@ Gabarito: **B**
 >
 > Gabarito: B.
 
-### Q7 · #4001328364 · FGV Auditor de Controle Externo - Ciências Contábeis (TCE ES) 2022 · sem resposta
+### Q12 · #4001328364 · FGV Auditor de Controle Externo - Ciências Contábeis (TCE ES) 2022 · sem resposta
 
 *Tribunal de Contas do Estado do Espírito Santo* · p. 30
 
 Uma entidade elaborou sua Demonstração do Resultado do Exercício (DRE) de 2022 conforme apresentado.
-14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 
 Considerando-se apenas as informações apresentadas pela DRE, o Valor Adicionado Recebido em Transferência é de:
 
@@ -253,11 +246,10 @@ Gabarito: **D**
 > de sua origem.
 > Outras receitas - inclui os dividendos relativos a investimentos avaliados ao custo, aluguéis, direitos de franquia, etc.
 > Assim, temos:
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 >
 > Gabarito: D
 
-### Q8 · #4001336140 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
+### Q13 · #4001336140 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
 
 *Receita Federal do Brasil* · p. 32
 
@@ -299,7 +291,7 @@ Gabarito: **C**
 > V. Certo. Conforme evidenciado acima.
 > Gabarito: C
 
-### Q9 · #4001405141 · FGV Analista de Gestão e Assistência à Saúde - AGAS - Contador (FHEMIG) 2023 · sem resposta
+### Q14 · #4001405141 · FGV Analista de Gestão e Assistência à Saúde - AGAS - Contador (FHEMIG) 2023 · sem resposta
 
 *Fundação Hospitalar do Estado de Minas Gerais* · p. 33
 
@@ -309,8 +301,6 @@ entidade foi distribuída.
 Relacione o item de distribuição à sua respectiva classificação.
 
 1. Direitos autorais
-
-14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 
 2. Juros sobre o capital próprio
 
@@ -343,7 +333,6 @@ Gabarito: **A**
 > Remuneração direta - representada pelos valores relativos a salários, 13º salário, honorários da administração
 > (inclusive os pagamentos baseados em ações), férias, comissões, horas extras, participação de empregados nos
 > resultados, etc.
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 >
 > (3. Contribuição sindical patronal) Impostos, taxas e contribuições.
 > Impostos, taxas e contribuições - valores relativos ao imposto de renda, contribuição social sobre o lucro,
@@ -365,9 +354,10 @@ Gabarito: **A**
 > Remuneração de capitais próprios - valores relativos à remuneração atribuída aos sócios e acionistas.
 > ∙ Juros sobre o capital próprio (JCP) e dividendos - inclui os valores pagos ou creditados aos sócios e acionistas por
 > conta do resultado do período, ressalvando-se os valores dos JCP transferidos para conta de reserva de lucros.
+> Devem ser incluídos apenas os valores distribuídos com base no resultado do próprio exercício, desconsiderando-se os
 > […]
 
-### Q10 · #4000972348 · FGV Consultor do Tesouro Estadual - Ciências Contábeis (SEFAZ ES) 2021 · sem resposta
+### Q15 · #4000972348 · FGV Consultor do Tesouro Estadual - Ciências Contábeis (SEFAZ ES) 2021 · sem resposta
 
 *Secretaria de Estado da Fazenda do Espírito Santo* · p. 35
 
@@ -377,7 +367,7 @@ Interno Bruto (PIB).
 O conceito econômico e o conceito contábil irão convergir quando
 
 - **A)** não existirem estoques inicial e final. ✅
-- **B)** toda a receita auferida pela venda do estoque for recebida. 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
+- **B)** toda a receita auferida pela venda do estoque for recebida.
 - **C)** todas as despesas forem pagas à vista.
 - **D)** não incidirem tributos sobre a venda.
 - **E)** a entidade utilizar o regime de competência para reconhecimento de suas transações.
@@ -396,7 +386,7 @@ Gabarito: **A**
 > conceitos econômicos e contábeis convergirão.
 > Gabarito: A
 
-### Q11 · #4001014092 · FGV Perito Criminal 4ª Classe - Contabilidade (PC AM) 2021 · sem resposta
+### Q16 · #4001014092 · FGV Perito Criminal 4ª Classe - Contabilidade (PC AM) 2021 · sem resposta
 
 *Polícia Civil do Estado do Amazonas* · p. 36
 
@@ -419,14 +409,13 @@ Gabarito: **C**
 > Errado. A depreciação, amortização e exaustão entram no grupo “retenções” da DVA.
 > A letra C está correta.
 > Certo. De fato, a perda e recuperação de valores ativos entram dentro do grupo “insumos adquiridos de terceiros”.
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 >
 > A letra D está incorreta.
 > Errado. O resultado de equivalência patrimonial entra como valor adicionado recebido em transferência.
 > A letra E está incorreta.
 > Errado. A receita relativa à construção de ativos próprios no grupo “receitas” da DVA.
 
-### Q12 · #4001160959 · FGV Técnico da Fazenda Estadual (SEFAZ AM) 2022 · sem resposta
+### Q17 · #4001160959 · FGV Técnico da Fazenda Estadual (SEFAZ AM) 2022 · sem resposta
 
 *Secretaria de Estado da Fazenda do Amazonas* · p. 37
 
@@ -490,16 +479,16 @@ Gabarito: **D**
 > Capital de Terceiros = 36.000,00/98.000,00 = 36,73%
 > Capital Próprio = 31.920,00/98.000,00 = 32,57%
 > A própria FGV, na justificativa dos recursos (não acatados) apresentou a DVA pronta:
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 >
 > Dicas para resolução rápida:
 > 1) sempre observar o padrão das respostas. Nesse caso, o examinador facilitou, pois os percentuais são diferentes, logo
 > bastaria você calcular uma distribuição e pronto!
 > 2) Você não precisaria desenvolver a DRE. Poderia elaborar a DVA e encontrar o valor adicionado a distribuir (no caso
 > 98.000). Pegar a remuneração direta (20.000) e achar o percentual (20/98).
+> 3) Alternativamente, você não precisaria desenvolver a DVA. Poderia elaborar a DRE e dela extrair a distribuição para
 > […]
 
-### Q13 · #4000762767 · FGV Analista Especializado - Analista Contábil (IMBEL) 2021 · sem resposta
+### Q18 · #4000762767 · FGV Analista Especializado - Analista Contábil (IMBEL) 2021 · sem resposta
 
 *Indústria de Material Bélico do Brasil* · p. 39
 
@@ -514,8 +503,6 @@ Uma empresa de consultoria auferiu as seguintes receitas, em determinado períod
 • Financeiras: R$ 30.000
 
 • Aluguel: R$ 20.000
-
-14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 
 Assinale a opção que indica o valor adicionado recebido em transferência, evidenciado na Demonstração do Valor Adicionado
 da entidade.
@@ -538,7 +525,7 @@ Gabarito: **C**
 >
 > Gabarito: C
 
-### Q14 · #4000869272 · FGV Analista Administrativo - Contabilidade (FUNSAÚDE CE) 2021 · sem resposta
+### Q19 · #4000869272 · FGV Analista Administrativo - Contabilidade (FUNSAÚDE CE) 2021 · sem resposta
 
 *Fundação Regional de Saúde do Estado do Ceará (CE)* · p. 40
 
@@ -567,7 +554,7 @@ Gabarito: **B**
 >
 > Gabarito: B
 
-### Q15 · #4000869274 · FGV Analista Administrativo - Contabilidade (FUNSAÚDE CE) 2021 · sem resposta
+### Q20 · #4000869274 · FGV Analista Administrativo - Contabilidade (FUNSAÚDE CE) 2021 · sem resposta
 
 *Fundação Regional de Saúde do Estado do Ceará (CE)* · p. 41
 
@@ -585,7 +572,6 @@ Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Segundo o CPC 09,
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 >
 > Remuneração de capitais próprios - valores relativos à remuneração atribuída aos sócios e acionistas.
 > Juros sobre o capital próprio (JCP) e dividendos - inclui os valores pagos ou creditados aos sócios e acionistas por
@@ -601,7 +587,7 @@ Gabarito: **E**
 >
 > Gabarito: E
 
-### Q16 · #4000869277 · FGV Analista Administrativo - Contabilidade (FUNSAÚDE CE) 2021 · sem resposta
+### Q21 · #4000869277 · FGV Analista Administrativo - Contabilidade (FUNSAÚDE CE) 2021 · sem resposta
 
 *Fundação Regional de Saúde do Estado do Ceará (CE)* · p. 42
 
@@ -622,7 +608,7 @@ Assinale a opção que indica o Valor Adicionado Bruto da entidade, em 31/12/X0.
 - **A)** R$ 32.000
 - **B)** R$ 38.000
 - **C)** R$ 44.000
-- **D)** R$ 50.000 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração ✅
+- **D)** R$ 50.000 ✅
 - **E)** R$ 63.000
 
 Gabarito: **D**
@@ -644,7 +630,7 @@ Gabarito: **D**
 >
 > Gabarito: D
 
-### Q17 · #62076375 · FGV Contador (MP AL) 2018 · sem resposta
+### Q22 · #62076375 · FGV Contador (MP AL) 2018 · sem resposta
 
 *Ministério Público do Estado de Alagoas* · p. 43
 
@@ -668,7 +654,7 @@ Gabarito: **B**
 > Outras receitas – inclui os dividendos relativos a investimentos avaliados ao custo, aluguéis, direitos de franquia, etc.
 > Gabarito: B
 
-### Q18 · #50558406 · FGV Auditor Fiscal de Tributos Estaduais (SEFIN RO) 2017 · sem resposta
+### Q23 · #50558406 · FGV Auditor Fiscal de Tributos Estaduais (SEFIN RO) 2017 · sem resposta
 
 *Secretaria de Estado da Fazenda de Rondônia* · p. 44
 
@@ -717,7 +703,7 @@ Gabarito: **A**
 > e. Errado. Os sócios receberam R$ 39.534,00 de dividendos.
 > Gabarito: C
 
-### Q19 · #1592176297 · FGV Analista Econômico Financeiro - Gestão Contábil (BANESTES) 2018 · sem resposta
+### Q24 · #1592176297 · FGV Analista Econômico Financeiro - Gestão Contábil (BANESTES) 2018 · sem resposta
 
 *Banco do Estado do Espírito Santo* · p. 45
 
@@ -742,11 +728,10 @@ Gabarito: **A**
 > própria empresa, e por isso seu valor contábil integral precisa ser considerado como RECEITA. A mão-de-obra própria
 > alocada é considerada como distribuição dessa riqueza criada, e eventuais juros ativados e tributos também recebem
 > esse mesmo tratamento. Os gastos com serviços de terceiros e materiais são apropriados como insumos
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 >
 > Gabarito: A
 
-### Q20 · #1573597327 · FGV Técnico Superior Especializado - Ciências Contábeis (DPE RJ) 2014 · sem resposta
+### Q25 · #1573597327 · FGV Técnico Superior Especializado - Ciências Contábeis (DPE RJ) 2014 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 46
 
@@ -776,7 +761,7 @@ Gabarito: **A**
 > Logo, apenas a alternativa “A” descreve apenas componentes da distribuição do valor adicionado.
 > Gabarito: A
 
-### Q21 · #1119253898 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
+### Q26 · #1119253898 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
 
 *Controladoria-Geral do Estado do Maranhão* · p. 46
 
@@ -787,7 +772,7 @@ Assinale a alternativa que apresenta, na elaboração da DVA, exemplos de valor 
 
 - **A)** Aluguel recebido e reversão da provisão por crédito de liquidação duvidosa.
 - **B)** Royalties recebidos e reconhecimento do valor justo de ativos biológicos.
-- **C)** Dividendos recebidos e receita da venda de ativo imobilizado. 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
+- **C)** Dividendos recebidos e receita da venda de ativo imobilizado.
 - **D)** Juros sobre capital próprio recebidos e lucro com a venda de ativo imobilizado.
 - **E)** Juros recebidos em aplicações financeiras e resultado de equivalência patrimonial. ✅
 
@@ -802,7 +787,7 @@ Gabarito: **E**
 >
 > Gabarito: E.
 
-### Q22 · #1569592986 · FGV Técnico Legislativo - Técnico em Contabilidade (ALBA) 2014 · sem resposta
+### Q27 · #1569592986 · FGV Técnico Legislativo - Técnico em Contabilidade (ALBA) 2014 · sem resposta
 
 *Assembleia Legislativa do Estado da Bahia* · p. 47
 
@@ -821,7 +806,6 @@ Provisão para créditos de liquidação duvidosa ............. R$ 6.000,00
 Dividendos .................................................................. R$ 40.000,00
 Juros sobre capital próprio ......................................... R$ 30.000,00
 Impostos ..................................................................... R$ 43.000,00
-14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 
 Baseado nas informações acima, o valor adicionado a distribuir da Cia. Laranja, em 31/12/2013, foi
 
@@ -838,7 +822,7 @@ Gabarito: **C**
 > Demonstração do Valor Adicionado
 > Gabarito: C
 
-### Q23 · #4001372074 · FGV Auditor da Receita Estadual (SEFAZ AP) 2010 · sem resposta
+### Q28 · #4001372074 · FGV Auditor da Receita Estadual (SEFAZ AP) 2010 · sem resposta
 
 *Secretaria de Estado da Fazenda do Amapá* · p. 48
 
@@ -851,7 +835,6 @@ Receitas financeiras......................................................R$ 355
 Resultado de equivalência patrimonial ............................. R$ 50.000,00.
 FGTS .......................................................................... R$ 25.000,00.
 Aluguéis......................................................................R$ 15.000,00.
-14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 
 Dividendos pagos...........................................................R$ 10.000,00.
 Lucros retidos ................................................................R$38.000,00.
@@ -872,7 +855,7 @@ Gabarito: **A**
 > Demonstração do Valor Adicionado
 > Gabarito: A
 
-### Q24 · #4001372068 · FGV Auditor da Receita Estadual (SEFAZ AP) 2010 · sem resposta
+### Q29 · #4001372068 · FGV Auditor da Receita Estadual (SEFAZ AP) 2010 · sem resposta
 
 *Secretaria de Estado da Fazenda do Amapá* · p. 49
 
@@ -883,7 +866,6 @@ Materiais, energia e serviços de terceiros.........................R$ 220.000,0
 Depreciação e amortização............................................R$ 120.000,00.
 Receitas financeiras......................................................R$ 355.000,00.
 Resultado de equivalência patrimonial ............................. R$ 50.000,00.
-14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 
 FGTS .......................................................................... R$ 25.000,00.
 Aluguéis......................................................................R$ 15.000,00.
@@ -905,12 +887,11 @@ Gabarito: **D**
 > Demonstração do Valor Adicionado
 > Gabarito: D
 
-### Q25 · #4000778162 · FGV Auditor Fiscal da Receita Estadual (SEFAZ RJ) 2010 · sem resposta
+### Q30 · #4000778162 · FGV Auditor Fiscal da Receita Estadual (SEFAZ RJ) 2010 · sem resposta
 
 *Secretaria de Estado da Fazenda do Rio de Janeiro* · p. 50
 
 A Cia Petrópolis apresentava os seguintes dados para a montagem da Demonstração do Valor Adicionado em 31.12.X0:
-14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 
 Assinale a alternativa que indique corretamente o valor adicionado a distribuir da Cia Petrópolis em 31.12.X0.
 
@@ -930,14 +911,13 @@ Gabarito: **E**
 >
 > Gabarito: E
 
-### Q26 · #4000797622 · FGV Auditor Fiscal da Receita Estadual (SEFAZ RJ) 2009 · sem resposta
+### Q31 · #4000797622 · FGV Auditor Fiscal da Receita Estadual (SEFAZ RJ) 2009 · sem resposta
 
 *Secretaria de Estado da Fazenda do Rio de Janeiro* · p. 51
 
 A Cia. Rubi efetuou as seguintes operações durante o ano de 2009:
 Vendas:..........................................................................................$100.000.
 Consumo de materiais adquiridos de terceiros:.........................$20.000.
-14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 
 Receitas financeiras: ....................................................................$8.000.
 Despesas de aluguel:....................................................................$2.000.
@@ -965,10 +945,8 @@ Gabarito: **A**
 > [!quote]- Comentário do professor (Estratégia)
 > Elaborando a primeira parte da DVA, temos:
 > Demonstração do Valor Adicionado
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 >
 > Gabarito: A
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -981,11 +959,217 @@ Gabarito: **A**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
+
+## Demonstração do Valor Adicionado (CPC 09) (5)
+
+### Q2 · #7716130088 · FGV BANESTES 2023 · sem resposta
+
+*Analista* · p. 19
+
+A Demonstração do Valor Adicionado proporciona aos usuários das demonstrações contábeis
+informações relativas à riqueza criada pela entidade em determinado período e a forma como
+tais riquezas foram distribuídas. Nessa demonstração, são exemplos de remuneração de capitais
+de terceiros:
+
+- **A)** despesas de juros e de aluguel. ✅
+- **B)** distribuição de dividendos e reconhecimento de juros sobre capital próprio.
+- **C)** despesas de depreciação de ativo imobilizado e originadas em capital intelectual.
+- **D)** despesa de salários de empregados e baixa de ativo imobilizado vendido.
+- **E)** despesas de honorários de empregados terceirizados e de amortização de direitos autorais.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Remuneração de capitais de terceiros - valores pagos ou creditados aos financiadores
+> externos de capital.
+> ∙ Juros - inclui as despesas financeiras, inclusive as variações cambiais passivas, relativas a
+> quaisquer tipos de empréstimos e financiamentos junto a instituições financeiras, empresas do
+> grupo ou outras formas de obtenção de recursos. Inclui os valores que tenham sido
+> capitalizados no período.
+> ∙ Aluguéis - inclui os aluguéis (inclusive as despesas com arrendamento operacional) pagos ou
+> creditados a terceiros, inclusive os acrescidos aos ativos.
+> ∙ Outras - inclui outras remunerações que configurem transferência de riqueza a terceiros,
+> mesmo que originadas em capital intelectual, tais como royalties, franquia, direitos autorais, etc.
+> a. Certo. Conforme acima descrito.
+> b. Errado. São exemplos de remuneração de capitais próprios:
+> Remuneração de capitais próprios - valores relativos à remuneração atribuída aos sócios e
+> acionistas.
+>
+> ∙ Juros sobre o capital próprio (JCP) e dividendos - inclui os valores pagos ou creditados aos
+> sócios e acionistas por conta do resultado do período, ressalvando-se os valores dos JCP
+> transferidos para conta de reserva de lucros. Devem ser incluídos apenas os valores distribuídos
+> com base no resultado do próprio exercício, desconsiderando-se os dividendos distribuídos com
+> base em lucros acumulados de exercícios anteriores, uma vez que já foram tratados como
+> “lucros retidos” no exercício em que foram gerados.
+> c. Errado. A depreciação não é evidenciada como distribuição de valor adicionado. Ela é
+> deduzida no valor adicionado bruto para se chegar ao valor adicionado líquido prduzido pela
+> entidade.
+> d. Errado. A despesa de salários de empregados é evidenciada como remuneração direta
+> (pessoal) e a baixa de ativo imobilizado vendido, quando há ganho, entra como outras receitas.
+> e. Errado. A amortização segue o mesmo raciocínio da depreciação (opção “c”). Já as despesas
+> de honorários de empregados terceirizados entram como “insumos adquiridos de terceiros”
+
+### Q3 · #7447485151 · FGV IMBEL 2021 · sem resposta
+
+*Contador* · p. 20
+
+Uma empresa apresenta a seguinte Demonstração do Resultado do Exercício, em 31/12/X0.
+Em relação à Demonstração do Valor Adicionado da empresa, em 31/12/X0, assinale a afirmativa
+correta.
+
+- **A)** O valor adicionado bruto é de R$ 270.000.
+- **B)** O valor adicionado a distribuir é de R$ 230.000.
+- **C)** O valor adicionado recebido em transferência é de R$ 20.000.
+- **D)** A remuneração de capital de terceiros é de 37,04% do valor adicionado a distribuir.
+- **E)** A remuneração do capital próprio é de 41,56% do valor adicionado a distribuir. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Elaborando-se a DVA, temos:
+> salários; *IR/CSLL; *** despesa financeira; **** Lucro líquido
+> DESCRIÇÃO
+> 1 – RECEITAS
+> 520.000,00
+> 1.1 Vendas de mercadorias, produtos e serviços
+> 500.000,00
+> 1.2 Outras receitas
+> 20.000,00
+> 2 – INSUMOS ADQUIRIDOS DE TERCEIROS
+>     (inclui os valores dos impostos – ICMS, IPI, PIS e COFINS)
+> 200.000,00
+> 2.1 CMV
+> 200.000,00
+> 3 – VALOR ADICIONADO BRUTO (1-2)
+> 320.000,00
+> 4 – DEPRECIAÇÃO, AMORTIZAÇÃO E EXAUSTÃO
+> 50.000,00
+> 5 – VALOR ADICIONADO LÍQUIDO PRODUZIDO PELA ENTIDADE (3-4)
+> 270.000,00
+> 6 – VALOR ADICIONADO RECEBIDO EM TRANSFERÊNCIA
+> 0,00
+> 7 – VALOR ADICIONADO TOTAL A DISTRIBUIR (5+6)
+> 270.000,00
+> 8 – DISTRIBUIÇÃO DO VALOR ADICIONADO
+> 270.000,00
+> 8.1) Pessoal
+> 60.000,00*
+> 8.2) Impostos, taxas e contribuições
+> 57.800,00**
+> 8.3) Remuneração de capitais de terceiros
+> 40.000,00***
+> 8.4) Remuneração de capitais próprios
+> 112.000,00****
+>
+> Logo, a remuneração de capitais próprio corresponde a: 12.200/270.000 = 41,56%
+
+### Q4 · #7283536372 · FGV SEFAZ-ES 2021 · sem resposta
+
+*Auditor* · p. 22
+
+Uma sociedade empresária reconhece um terreno mantido para valorização pelo seu valor
+justo. Em 31/12/X1 a sociedade empresária constatou que o valor justo do terreno passou de R$
+100.000 para R$ 120.000. Assinale a opção que indica a correta contabilização destes R$
+20.000 na Demonstração do Valor Adicionado da empresa, em 31/12/X1.
+
+- **A)** Outras Receitas. ✅
+- **B)** Valor Adicionado recebido em transferência.
+- **C)** Remuneração de capital próprio.
+- **D)** Remuneração de capital de terceiros.
+- **E)** O valor não é evidenciado na Demonstração do Valor Adicionado.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Trata-se de exigência do item 17 do CPC 09, senão vejamos:
+> 17. Os resultados da empresa são afetados sempre que houver a realização dos respectivos
+> ativos reavaliados ou avaliados ao valor justo. Quando a realização de determinado ativo
+> ocorrer pelo processo normal de depreciação, por consequência, a DVA também é afetada.
+> Assim, no momento da realização da reavaliação ou da avaliação ao valor justo, deve-se
+> incluir esse valor como “outras receitas” na DVA, bem como se reconhecem os respectivos
+> tributos na linha própria de impostos, taxas e contribuições.
+
+### Q5 · #7613514960 · FGV IMBEL 2021 · sem resposta
+
+*Contador* · p. 22
+
+Dica para resolução rápida: Partimos das informações presentes na DRE. No caso dessa
+questão, temos:
+Lucro líquido = remuneração de capitais próprios
+Despesa financeira = remuneração de capitais de terceiros
+IRCS = Impostos, taxas e contribuições
+Salários (empregados próprios) = pessoal
+O total desses valores será a nossa distribuição do valor adicionado (270.000,00). Aí bastaria
+executar a participação, conforme cálculo acima (12.200/270.000).
+
+Uma entidade construiu uma máquina para utilizar em seus negócios. Na construção, ela
+incorreu nos seguintes gastos:
+• Materiais: R$ 30.000.
+• Juros sobre empréstimos tomados para a construção da máquina: R$ 8.000.
+• Mão de obra da entidade: R$ 40.000.
+• Mão de obra terceirizada: R$ 15.000.
+Assinale a opção que indica a contabilização dos fatores incorridos durante a construção na
+Demonstração do Valor Adicionado da entidade.
+
+- **A)** Insumos adquiridos de terceiros: R$ 30.000; Distribuição do Valor Adicionado: R$ 63.000.
+- **B)** Insumos adquiridos de terceiros: R$ 38.000; Distribuição do Valor Adicionado: R$ 55.000.
+- **C)** Insumos adquiridos de terceiros: R$ 45.000; Distribuição do Valor Adicionado: R$ 48.000. ✅
+- **D)** Insumos adquiridos de terceiros: R$ 53.000; Distribuição do Valor Adicionado: R$ 40.000.
+- **E)** Insumos adquiridos de terceiros: R$ 85.000; Distribuição do Valor Adicionado: R$ 8.000.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Ativos construídos pela empresa para uso próprio
+> 19. A construção de ativos dentro da própria empresa para seu próprio uso é procedimento
+> comum. Nessa construção diversos fatores de produção são utilizados, inclusive a contratação
+> de recursos externos (por exemplo, materiais e mão-de-obra terceirizada) e a utilização de
+> fatores internos como mão-de-obra, com os conseqüentes custos que essa contratação e
+> utilização provocam. Para elaboração da DVA, essa construção equivale a produção vendida
+> para a própria empresa, e por isso seu valor contábil integral precisa ser considerado como
+> receita. A mão-de-obra própria alocada é considerada como distribuição dessa riqueza criada,
+> e eventuais juros ativados e tributos também recebem esse mesmo tratamento. Os gastos com
+> serviços de terceiros e materiais são apropriados como insumos.
+> Assim, temos:
+> • Materiais = Insumos Adquiridos de Terceiros (R$ 30 mil)
+> • Juros s/ empréstimos tomados p/ construção máquina = Distribuição Valor Adicionado (R$ 8
+> mil)
+> • Mão de obra da entidade = Distribuição Valor Adicionado (R$ 40 mil)
+> • Mão de obra terceirizada = Insumos Adquiridos de Terceiros (R$ 15 mil)
+
+### Q6 · #7216505884 · FGV IMBEL 2021 · sem resposta
+
+*Contador* · p. 23
+
+Uma entidade comercial incide em tributos sobre as vendas
+ao realizar as suas operações. Na Demonstração do Valor Adicionado, os valores destes tributos
+
+devem ser contabilizados em
+
+- **A)** receitas de vendas de mercadorias. ✅
+- **B)** insumos adquiridos de terceiros.
+- **C)** valor adicionado recebido em transferência.
+- **D)** distribuição da riqueza-impostos, taxas e contribuições.
+- **E)** distribuição da riqueza-remuneração de capitais de terceiros.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Objetivamente, saiba que:
+> Tributos incidentes sobre a venda (ICMS, por exemplo): entra no grupo “receitas” da DVA (1ª
+> parte).
+> Tributos incidentes sobre o lucro (IR/CSLL): entra na distribuição da riqueza (2ª parte da DVA).
+> Além disso, vale destacar que:
+> ICMS sobre vendas = compõe a receita = grupo “receitas” da DVA
+> ICMS sobre compras = compõe o CMV = grupo “insumos adquiridos de terceiros” da DVA
+> Logo, apenas o efetivamente recolhido é que vai constar na 2ª parte da DVA como distribuição
+> (ICMS s/ vendas – ICMS s/ Compras). Segundo o CPC 09,
+> [...] Os impostos não cumulativos devem ser considerados pelos valores efetivamente recolhidos
+> ou devidos ao fisco [...]
 
 ## Estrutura Matricial (Linhas × Colunas) (1)
 
-### Q5 · #4001663499 · FGV Analista de Controle Externo - Especialidade: Ciências Contábeis (TCE GO) 2024 · sem resposta
+### Q10 · #4001663499 · FGV Analista de Controle Externo - Especialidade: Ciências Contábeis (TCE GO) 2024 · sem resposta
 
 *Tribunal de Contas do Estado de Goiás* · p. 29
 
@@ -1021,7 +1205,6 @@ Gabarito: **C**
 >
 > Dividendos de R$200.000 (relativos ao lucro de 2023) >> são incluídos na DVA de 2023 (relativos aos resultados do
 > próprio período);
-> 14. 25.6. Demonstração do Valor Adicionado conceito, forma de apresentação e elaboração
 >
 >
 > Dividendos adicionais de R$70.000 (declarados em 2023, porém relativos ao lucro de 2022) >> não devem ser
@@ -1036,28 +1219,33 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
 | 1 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001372041 | órgão+ano+p. |
-| 2 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001505210 | órgão+ano+p. |
-| 3 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001582347 | órgão+ano+p. |
-| 4 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001587590 | órgão+ano+p. |
-| 5 | [[P2 - Contabilidade Avançada e de Custos#Estrutura Matricial (Linhas × Colunas)]] | #4001663499 | órgão+ano+p. |
-| 6 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001633525 | órgão+ano+p. |
-| 7 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001328364 | órgão+ano+p. |
-| 8 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001336140 | órgão+ano+p. |
-| 9 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001405141 | órgão+ano+p. |
-| 10 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000972348 | órgão+ano+p. |
-| 11 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001014092 | órgão+ano+p. |
-| 12 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001160959 | órgão+ano+p. |
-| 13 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000762767 | órgão+ano+p. |
-| 14 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000869272 | órgão+ano+p. |
-| 15 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000869274 | órgão+ano+p. |
-| 16 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000869277 | órgão+ano+p. |
-| 17 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #62076375 | órgão+ano+p. |
-| 18 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #50558406 | órgão+ano+p. |
-| 19 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #1592176297 | órgão+ano+p. |
-| 20 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #1573597327 | órgão+ano+p. |
-| 21 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #1119253898 | órgão+ano+p. |
-| 22 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #1569592986 | órgão+ano+p. |
-| 23 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001372074 | órgão+ano+p. |
-| 24 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001372068 | órgão+ano+p. |
-| 25 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000778162 | órgão+ano+p. |
-| 26 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000797622 | órgão+ano+p. |
+| 2 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Valor Adicionado (CPC 09);]] | #7716130088 | curadoria |
+| 3 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Valor Adicionado (CPC 09);]] | #7447485151 | curadoria |
+| 4 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Valor Adicionado (CPC 09);]] | #7283536372 | curadoria |
+| 5 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Valor Adicionado (CPC 09);]] | #7613514960 | curadoria |
+| 6 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Valor Adicionado (CPC 09);]] | #7216505884 | curadoria |
+| 7 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001505210 | órgão+ano+p. |
+| 8 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001582347 | órgão+ano+p. |
+| 9 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001587590 | órgão+ano+p. |
+| 10 | [[P2 - Contabilidade Avançada e de Custos#Estrutura Matricial (Linhas × Colunas)]] | #4001663499 | órgão+ano+p. |
+| 11 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001633525 | órgão+ano+p. |
+| 12 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001328364 | órgão+ano+p. |
+| 13 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001336140 | órgão+ano+p. |
+| 14 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001405141 | órgão+ano+p. |
+| 15 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000972348 | órgão+ano+p. |
+| 16 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001014092 | órgão+ano+p. |
+| 17 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001160959 | órgão+ano+p. |
+| 18 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000762767 | órgão+ano+p. |
+| 19 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000869272 | órgão+ano+p. |
+| 20 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000869274 | órgão+ano+p. |
+| 21 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000869277 | órgão+ano+p. |
+| 22 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #62076375 | órgão+ano+p. |
+| 23 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #50558406 | órgão+ano+p. |
+| 24 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #1592176297 | órgão+ano+p. |
+| 25 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #1573597327 | órgão+ano+p. |
+| 26 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #1119253898 | órgão+ano+p. |
+| 27 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #1569592986 | órgão+ano+p. |
+| 28 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001372074 | órgão+ano+p. |
+| 29 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4001372068 | órgão+ano+p. |
+| 30 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000778162 | órgão+ano+p. |
+| 31 | [[P2 - Contabilidade Avançada e de Custos#Casos Especiais de Alta Cobrança]] | #4000797622 | órgão+ano+p. |

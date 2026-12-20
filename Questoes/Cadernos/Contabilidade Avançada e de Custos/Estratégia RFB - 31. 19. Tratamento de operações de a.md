@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 911471265
 caderno: "Estratégia RFB · 31. 19. Tratamento de operações de a"
 materia: Contabilidade Avançada e de Custos
@@ -32,7 +32,7 @@ Em se tratando dos efeitos no Balanço Patrimonial, a norma estabelece que:
 - **A)** o ativo de direito de uso deve ser mensurado inicialmente ao valor justo;
 - **B)** o passivo de arrendamento deve ser mensurado, inicialmente, pelo custo;
 - **C)** para o arrendatário, há um modelo simétrico, ou seja, arrendamentos operacionais e financeiros possuem o mesmo tratamento contábil; ✅
-- **D)** arrendamentos de curto prazo, ou seja, arrendamentos que, na data de início, possuem prazo igual ou inferior a 24 meses possuem isenção de reconhecimento; 31. 19. Tratamento de operações de arrendamento mercantil (NBC TG 06 (R3)).
+- **D)** arrendamentos de curto prazo, ou seja, arrendamentos que, na data de início, possuem prazo igual ou inferior a 24 meses possuem isenção de reconhecimento;
 - **E)** para o arrendador, há um modelo simétrico, ou seja, arrendamentos operacionais e financeiros possuem o mesmo tratamento contábil.
 
 Gabarito: **C**
@@ -66,7 +66,6 @@ de renovação, obrigando-se a pagamentos iguais de R$ 20.711,11 no início de
 do arrendamento é de, aproximadamente, R$ 95.890,35.
 • A máquina tem um valor justo no início do arrendamento de R$ 100.000, uma vida econômica estimada de cinco anos e
 um valor residual garantido de R$ 5.000 (o arrendatário espera que seja provável que o valor esperado do valor residual no
-31. 19. Tratamento de operações de arrendamento mercantil (NBC TG 06 (R3)).
 
 final do arrendamento seja superior ao valor garantido de R$ 5.000).
 • A taxa de empréstimo incremental do arrendatário é de 5% ao ano.
@@ -110,7 +109,6 @@ Gabarito: **D**
 O CPC 06 (R2) objetiva garantir que arrendatários e arrendadores  forneçam informações relevantes, de modo que
 representem fielmente essas transações.
 Nesse contexto, conforme a norma:
-31. 19. Tratamento de operações de arrendamento mercantil (NBC TG 06 (R3)).
 
 - **A)** o arrendamento é classificado como arrendamento operacional se transferir substancialmente todos os riscos e benefícios inerentes à propriedade do ativo subjacente;
 - **B)** o fato de o arrendamento ser arrendamento financeiro ou arrendamento operacional depende da essência da transação, em vez da forma do contrato; ✅
@@ -144,7 +142,6 @@ Gabarito: **B**
 Em 02/01/X0, uma sociedade empresária alugou de terceiros um  imóvel por dois anos, com pagamentos mensais de R$
 3.000 durante 24 meses. Os encargos financeiros totais sobre o passivo eram de R$ 5.000.
 Assinale a opção que indica o impacto do aluguel no balanço patrimonial da sociedade empresária em 02/01/X0.
-31. 19. Tratamento de operações de arrendamento mercantil (NBC TG 06 (R3)).
 
 - **A)** Aumento de R$ 36.000 no ativo imobilizado e no passivo.
 - **B)** Aumento de R$ 67.000 no ativo imobilizado e no passivo. ✅
@@ -174,7 +171,6 @@ Gabarito: **B**
 
 Em 02/01/X0, uma sociedade empresária alugou uma aeronave  por cinco anos, assumindo o compromisso de devolver
 a aeronave nas mesmas condições em que estava no momento inicial do aluguel.
-31. 19. Tratamento de operações de arrendamento mercantil (NBC TG 06 (R3)).
 
 Na data, as despesas anuais com manutenção eram estimadas  em R$ 5.000, sendo seu valor presente de R$ 4.000. Já os
 custos para reconfiguração para devolução eram estimados em R$ 12.000, sendo seu valor presente de R$ 10.000.
@@ -217,7 +213,6 @@ Gabarito: **B**
 Uma sociedade empresária comercial tem ativo total de R$400 milhões. No ano de X1, ela resolve começar a atuar no
 comércio eletrônico, efetuando o arrendamento de um galpão, que será usado entre os meses de junho a dezembro. O valor
 do arrendamento é de R$1 milhão e a taxa de desconto, utilizada no período, é de 5%.
-31. 19. Tratamento de operações de arrendamento mercantil (NBC TG 06 (R3)).
 
 A sociedade empresária avalia o melhor modo de contabilização do galpão em suas demonstrações contábeis, seguindo as
 diretrizes do Pronunciamento Técnico CPC 06 (R2)- Arrendamentos, ponderadas com a restrição de custo prevista no
@@ -288,7 +283,6 @@ Gabarito: **A**
 > d. Errado. Segundo o CPC 06,
 >
 > 22. Na data de início, o arrendatário deve reconhecer o ativo de direito de uso e o passivo de arrendamento.
-> 31. 19. Tratamento de operações de arrendamento mercantil (NBC TG 06 (R3)).
 >
 >
 > e. Errado. Segundo o CPC 06,
@@ -326,7 +320,6 @@ Gabarito: **A**
 >
 > (I) o cliente tem o direito de operar o ativo (ou de orientar outros para operar o ativo da forma como determina)
 > durante todo o período de uso, sem o fornecedor ter o direito de alterar essas instruções operacionais; ou (opção D)
-> 31. 19. Tratamento de operações de arrendamento mercantil (NBC TG 06 (R3)).
 >
 >
 > (II) o cliente projetou o ativo (ou aspectos específicos do ativo) de modo que predetermina como e para qual
@@ -363,7 +356,6 @@ Gabarito: **C**
 >
 > C – Arrendamentos a pagar (P) ... 240.000
 >
-> 31. 19. Tratamento de operações de arrendamento mercantil (NBC TG 06 (R3)).
 >
 > Gabarito: C
 
@@ -399,7 +391,6 @@ Gabarito: **A**
 > Subarrendamento é a transação na qual o ativo subjacente é novamente arrendado pelo
 > arrendatário (arrendador intermediário) a um terceiro, e o arrendamento (arrendamento
 > principal) entre o arrendador principal e o arrendatário permanece vigente.
-> 31. 19. Tratamento de operações de arrendamento mercantil (NBC TG 06 (R3)).
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -412,7 +403,6 @@ Gabarito: **A**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 31. 19. Tratamento de operações de arrendamento mercantil (NBC TG 06 (R3)).
 
 ## Mapa de headings
 
@@ -425,7 +415,7 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 3 | [[P2 - Contabilidade Avançada e de Custos#Venda e retroarrendamento (sale and leaseback) (itens 98 a 103)]] | #4001217231 | órgão+ano+p. |
 | 4 | [[P2 - Contabilidade Avançada e de Custos#Venda e retroarrendamento (sale and leaseback) (itens 98 a 103)]] | #4000972278 | órgão+ano+p. |
 | 5 | [[P2 - Contabilidade Avançada e de Custos#Venda e retroarrendamento (sale and leaseback) (itens 98 a 103)]] | #4000972320 | órgão+ano+p. |
-| 6 | [[P2 - Contabilidade Avançada e de Custos#Venda e retroarrendamento (sale and leaseback) (itens 98 a 103)]] | #4001161097 | PDF de um tema |
+| 6 | [[P2 - Contabilidade Avançada e de Custos#Venda e retroarrendamento (sale and leaseback) (itens 98 a 103)]] | #4001161097 | curadoria |
 | 7 | [[P2 - Contabilidade Avançada e de Custos#Venda e retroarrendamento (sale and leaseback) (itens 98 a 103)]] | #4001080983 | órgão+ano+p. |
 | 8 | [[P2 - Contabilidade Avançada e de Custos#Venda e retroarrendamento (sale and leaseback) (itens 98 a 103)]] | #4000871877 | órgão+ano+p. |
 | 9 | [[P2 - Contabilidade Avançada e de Custos#Venda e retroarrendamento (sale and leaseback) (itens 98 a 103)]] | #62128391 | órgão+ano+p. |

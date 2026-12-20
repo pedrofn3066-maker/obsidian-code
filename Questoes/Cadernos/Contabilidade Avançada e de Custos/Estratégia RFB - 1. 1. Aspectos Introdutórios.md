@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 912825205
 caderno: "Estratégia RFB · 1. 1. Aspectos Introdutórios"
 materia: Contabilidade Avançada e de Custos
@@ -19,7 +19,7 @@ Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/1. 1. Aspectos 
 
 Questões: 6. No mapa de headings: 6.
 
-## Questões Comentadas de Provas Anteriores (Aspectos Introdutórios) (6)
+## Questões Comentadas de Provas Anteriores (Aspectos Introdutórios) (5)
 
 ### Q1 · #4001012044 · FGV Investigador (PC AM) 2021 · sem resposta
 
@@ -127,25 +127,6 @@ Gabarito: **B**
 > Errado. A Contabilidade Pública objetiva fornecer informações úteis aos seus respectivos usuários (cidadãos e seus
 > representantes, investidores e credores). O governo também usa essas informações, porém são usuários secundários.
 
-### Q4 · #1568519581 · FGV Técnico Legislativo - Técnico em Contabilidade (ALBA) 2014 · sem resposta
-
-*Assembleia Legislativa do Estado da Bahia* · p. 21
-
-Assinale a opção que indica o objeto da Contabilidade.
-
-- **A)** Os ativos.
-- **B)** As receitas.
-- **C)** O patrimônio. ✅
-- **D)** As demonstrações contábeis.
-- **E)** O balanço patrimonial.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Questão clássica e bem tranquila. O objeto da Contabilidade é o patrimônio, conjunto de bens, direitos e obrigações.
->
-> Gabarito: C
-
 ### Q5 · #4001368567 · FGV Técnico de Gestão Administrativa - Contador (ALE MA) 2013 · sem resposta
 
 *Assembleia Legislativa do Estado do Maranhão* · p. 22
@@ -207,6 +188,27 @@ Gabarito: **D**
 > Não há uma relação direta com os objetivos da área contábil.
 > Gabarito: D
 
+## Aspectos Introdutórios e Teoria da Contabilidade (1)
+
+### Q4 · #1568519581 · FGV Técnico Legislativo - Técnico em Contabilidade (ALBA) 2014 · sem resposta
+
+*Assembleia Legislativa do Estado da Bahia* · p. 21
+
+Assinale a opção que indica o objeto da Contabilidade.
+
+- **A)** Os ativos.
+- **B)** As receitas.
+- **C)** O patrimônio. ✅
+- **D)** As demonstrações contábeis.
+- **E)** O balanço patrimonial.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Questão clássica e bem tranquila. O objeto da Contabilidade é o patrimônio, conjunto de bens, direitos e obrigações.
+>
+> Gabarito: C
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
@@ -216,6 +218,6 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 1 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Aspectos Introdutórios)]] | #4001012044 | órgão+ano+p. |
 | 2 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Aspectos Introdutórios)]] | #4000818708 | órgão+ano+p. |
 | 3 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Aspectos Introdutórios)]] | #4000867380 | órgão+ano+p. |
-| 4 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Aspectos Introdutórios)]] | #1568519581 | PDF de um tema |
+| 4 | [[P2 - Contabilidade Avançada e de Custos#- Aspectos Introdutórios e Teoria da Contabilidade;]] | #1568519581 | curadoria |
 | 5 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Aspectos Introdutórios)]] | #4001368567 | órgão+ano+p. |
 | 6 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Aspectos Introdutórios)]] | #473239042 | órgão+ano+p. |

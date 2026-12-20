@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 901168675
 caderno: "Estratégia RFB · 24. 20. Ativo Não Circulante Mantido"
 materia: Contabilidade Avançada e de Custos
@@ -19,7 +19,7 @@ Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/24. 20. Ativo N
 
 Questões: 20. No mapa de headings: 20.
 
-## 6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques (20)
+## 6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques (18)
 
 ### Q1 · #1633370906 · FGV Técnico Superior - Ciências Contábeis (ALBA) 2014 · sem resposta
 
@@ -51,7 +51,6 @@ Gabarito: **E**
 > 100,00
 > Valor Justo
 > 1.200,00
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 >
 > O terreno A, destinado à venda, estava contabilizado a R$ 200.000,00 no Ativo Circulante.
 > Terreno A era estoque e irá para propriedade para investimento. Estava avaliado por R$ 200.000,00 (custo) e irá para
@@ -70,7 +69,6 @@ Gabarito: **E**
 > questões sobre esse assunto?
 > Contabilização das diferenças entre o valor contábil e o valor justo nos processos de
 > transferências de imóveis para propriedade para investimento
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 >
 > Segundo o CPC 28, a propriedade para investimento deve ser baixada (eliminada do balanço
 > patrimonial) na alienação ou quando a propriedade para investimento for permanentemente
@@ -84,6 +82,12 @@ Gabarito: **E**
 > No que se refere ao valor da contrapartida da alienação de propriedade para investimento, o
 > CPC 28 estabelece que deve ser estabelecido de acordo com os requisitos para determinar o
 > preço de transação previstos no CPC 47. As alterações subsequentes no valor estimado da
+> contrapartida, incluído no ganho ou na perda, devem ser contabilizadas de acordo com os
+> requisitos para alterações no preço de transação no CPC 47.
+> Alienação
+> Divulgação
+>
+> Nos termos do CPC 28, a entidade deve divulgar:
 > […]
 
 ### Q2 · #4001582403 · FGV Contador (CM Fortaleza/CE) 2024 · sem resposta
@@ -164,7 +168,6 @@ Gabarito: **B**
 > trabalhos de reforma com vista à ocupação pela empresa. Temos, assim, a configuração do “início de
 > desenvolvimento com vista à ocupação pelo proprietário”. Logo, a empresa deveria ter reclassificado a propriedade
 > nessa data.
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 >
 >
 > Gabarito: B
@@ -203,7 +206,6 @@ Gabarito: **B**
 >
 > D - Propriedade para Investimento (terreno)
 > C - Ganho c/ variação a valor justo (receita) ... 30.000,00
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 >
 >
 > Gabarito: B
@@ -234,7 +236,6 @@ Gabarito: **B**
 >
 > 32A. A entidade pode:
 >
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 >
 > (a) escolher o método do valor justo ou o método do custo para todas as propriedades para investimento que
 > suportem passivos que pagam retorno diretamente associado ao valor justo de, ou aos retornos de ativos
@@ -272,7 +273,6 @@ Gabarito: **D**
 > Observe que o caso apresentado pela questão se enquadra exatamente nesse exemplo.
 >
 > Gabarito: D
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 
 ### Q7 · #4001335446 · FGV Analista Tributário da Receita Federal do Brasil (RFB) 2023 · sem resposta
 
@@ -308,7 +308,6 @@ Gabarito: **A**
 > Terreno B: 140.000 (VJ) – 150.000 (VC) = -10.000 (despesa)
 >
 > Gabarito: A
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 
 ### Q8 · #4001335452 · FGV Analista Tributário da Receita Federal do Brasil (RFB) 2023 · sem resposta
 
@@ -348,7 +347,6 @@ Gabarito: **E**
 >
 > (d) edifício que esteja desocupado, mas mantido para ser arrendado sob um ou mais arrendamentos
 > operacionais;
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 >
 >
 > (e) propriedade que esteja sendo construída ou desenvolvida para futura utilização como propriedade para
@@ -437,8 +435,6 @@ Nesse caso, considerando-se as informações apresentadas, o estacionamento dev
 Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
->
 > Essa questão, em tese, permite duas conclusões: classificação como imobilizado, por se tratar de uma empresa de
 > estacionamento e classificação como propriedade para investimento, conforme justificativa apresentada pela banca
 > após os recursos:
@@ -462,41 +458,9 @@ Gabarito: **B**
 > especificasse uma vaga para o cliente, assim o cliente poderia estacionar em quaisquer vagas. Dessa forma, a vaga não
 > designada de forma específica não envolve também um ativo específico, e a empresa somente prestaria um serviço ao
 > cliente. Nesse sentido, as vagas não estão sendo mantidas para obter aluguéis, mas sim, sendo mantidas para oferta de
+> bens ou serviços. Assim, a alternativa “Imobilizado” está incorreta.
+>
 > […]
-
-### Q11 · #4001814886 · FGV Analista Legislativo - Contador (CD) 2023 · sem resposta
-
-*Câmara dos Deputados* · p. 32
-
-A Cia. Bela tem como atividade exclusiva a venda de roupas. Ela possuía uma loja própria em um shopping, onde mantinha
-as suas atividades. Em 31/12/2021, a Cia. Bela adquiriu uma nova loja por R$100.000, para pagamento em 3 anos. Caso o
-pagamento tivesse sido à vista, o valor pago seria de R$80.000. No momento da compra, esta loja foi alugada a terceiros.
-Após o reconhecimento inicial, a Cia. Bela optou por mensurar a nova loja ao valor justo, que era de R$120.000.
-24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
-
-Em 31/12/2022, o valor justo da loja era de R$130.000. Na data, a sociedade empresária decidiu utilizar esta loja também para
-a venda de roupas, ampliando os seus negócios. Na data, a sociedade empresária estimava utilizar a loja por 25 anos.
-Assinale a opção que indica o valor da loja no balanço patrimonial da Cia. Bela em 01/01/2023.
-
-- **A)** R$130.000. ✅
-- **B)** R$124.000.
-- **C)** R$120.000.
-- **D)** R$100.000.
-- **E)** R$80.000.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A questão ilustra um contexto de transferência de propriedade para investimento contabilizada pelo valor justo para
-> propriedade ocupada pelo proprietário. Nesse caso, usa-se o valor justo na data da alteração de uso, conforme
-> previsto no CPC 28:
->
-> 60. Para a transferência de propriedade para investimento contabilizada pelo valor justo para propriedade
-> ocupada pelo proprietário ou para estoque, o custo considerado da propriedade para subsequente
-> contabilização, de acordo com o CPC 27, o CPC 06 ou o CPC 16, deve ser o seu valor justo na data da alteração
-> de uso.
->
->  Gabarito: A
 
 ### Q12 · #4001012049 · FGV Investigador (PC AM) 2021 · sem resposta
 
@@ -548,7 +512,6 @@ Gabarito: **D**
 > A questão se insere em um contexto de mensuração subsequente, pois é informado que a empresa “possui um
 > terreno”.
 >
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 >
 > Gabarito: D
 
@@ -590,38 +553,8 @@ Gabarito: **D**
 > material didático, orientação pedagógica e alimentação), todos relacionados à atividade fim de uma escola. Logo, esses
 > serviços são considerados relevantes e, portanto, devemos classificar a propriedade como ocupada (imobilizado).
 >
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 >
 > Gabarito: D
-
-### Q15 · #4001245277 · FGV Analista Legislativo - Contabilidade (SF) 2022 · sem resposta
-
-*Senado Federal* · p. 36
-
-Uma instituição de ensino adquiriu dois terrenos, para serem utilizados para aluguel a terceiros, por R$80.000 e por
-R$100.000 respectivamente. Os terrenos são mensurados a valor justo, com efeito nas Demonstrações Contábeis.
-No ano seguinte, avaliou-se que cada terreno tinha valor justo de R$90.000.
-O ganho e a perda proveniente da alteração no valor justo dos terrenos devem ser apresentados, respectivamente, na(s)
-seguinte(s) demonstração(ões) contábil(eis):
-
-- **A)** Demonstração do Resultado do Exercício e Demonstração do Resultado do Exercício. ✅
-- **B)** Demonstrações das Mutações do Patrimônio Líquido e Demonstrações das Mutações do Patrimônio Líquido.
-- **C)** Demonstração dos Resultados Abrangentes e Demonstração dos Resultados Abrangentes.
-- **D)** Demonstração do Resultado do Exercício e Demonstração dos Resultados Abrangentes.
-- **E)** Demonstrações das Mutações do Patrimônio Líquido e Demonstração do Resultado do Exercício.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Como os terrenos são alugados a terceiros, são classificados como propriedades para investimento. Segundo o CPC
-> 28,
->
-> 35. O ganho ou a perda proveniente de alteração no valor justo de propriedade para investimento deve ser
-> reconhecido no resultado do período em que ocorra.
->
-> Logo, nesse caso temos a evidenciação na demonstração do resultado do exercício.
->
-> Gabarito: A
 
 ### Q16 · #4000921057 · FGV Contador (CM Aracaju/SE) 2021 · sem resposta
 
@@ -630,7 +563,6 @@ Gabarito: **A**
 Conceitualmente, propriedade para investimento se refere à uma propriedade (terreno ou edificação – ou parte da edificação
 – ou ambos) mantida pela entidade para auferir receitas de aluguel ou para valorização do capital, ou para ambas.
 No Balanço Patrimonial, esse item deve ser apresentado no subgrupo:
-24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 
 - **A)** ativo imobilizado;
 - **B)** ativo realizável a longo prazo;
@@ -669,7 +601,6 @@ Gabarito: **D**
 > Observe que os terrenos estavam classificados no ativo imobilizado (destinados ao uso), ou seja, devemos enquadrar o
 > caso como uma transferência de um imóvel ocupado pelo proprietário para propriedade para investimento. Nesse
 > sentido, devemos aplicar a seguinte regra:
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 >
 > (a) qualquer diminuição resultante no valor contábil da propriedade é reconhecida no resultado (despesa). Porém,
 > até o ponto em que a quantia esteja incluída em reavaliação anteriormente procedida nessa propriedade, a
@@ -703,7 +634,6 @@ Gabarito: **D**
 >
 > * a nomenclatura vai variar, o importante é saber que se trata de uma despesa.
 >
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 >
 > Gabarito: D
 
@@ -741,7 +671,6 @@ Gabarito: **C**
 > Pronunciamento Técnico CPC 27 ou o CPC 16 deve ser o seu valor justo à data da alteração de uso.
 >
 > Gabarito: C
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 
 ### Q19 · #1737646031 · FGV Analista Portuário - Gestão Portuária (CODEBA) 2015 · sem resposta
 
@@ -780,7 +709,6 @@ Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Vamos à avaliação da solução em cada alternativa:
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 >
 > A letra A está incorreta.
 > Errado. Ativo biológico é um animal e/ou uma planta viva! Gado em frigorífico é classificado como estoque!
@@ -805,7 +733,6 @@ Gabarito: **D**
 > são atuais ou preços de transação observadas indicam que o vendedor foi forçado a vender) e
 > quando não estão disponíveis mensurações alternativas confiáveis de valor justo (por
 > exemplo, com base em projeções de fluxos de caixa descontados).
-> 24. 20. Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade pa
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -818,7 +745,70 @@ Gabarito: **D**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> […]
+
+## Propriedades para Investimento (2)
+
+### Q11 · #4001814886 · FGV Analista Legislativo - Contador (CD) 2023 · sem resposta
+
+*Câmara dos Deputados* · p. 32
+
+A Cia. Bela tem como atividade exclusiva a venda de roupas. Ela possuía uma loja própria em um shopping, onde mantinha
+as suas atividades. Em 31/12/2021, a Cia. Bela adquiriu uma nova loja por R$100.000, para pagamento em 3 anos. Caso o
+pagamento tivesse sido à vista, o valor pago seria de R$80.000. No momento da compra, esta loja foi alugada a terceiros.
+Após o reconhecimento inicial, a Cia. Bela optou por mensurar a nova loja ao valor justo, que era de R$120.000.
+
+Em 31/12/2022, o valor justo da loja era de R$130.000. Na data, a sociedade empresária decidiu utilizar esta loja também para
+a venda de roupas, ampliando os seus negócios. Na data, a sociedade empresária estimava utilizar a loja por 25 anos.
+Assinale a opção que indica o valor da loja no balanço patrimonial da Cia. Bela em 01/01/2023.
+
+- **A)** R$130.000. ✅
+- **B)** R$124.000.
+- **C)** R$120.000.
+- **D)** R$100.000.
+- **E)** R$80.000.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A questão ilustra um contexto de transferência de propriedade para investimento contabilizada pelo valor justo para
+> propriedade ocupada pelo proprietário. Nesse caso, usa-se o valor justo na data da alteração de uso, conforme
+> previsto no CPC 28:
+>
+> 60. Para a transferência de propriedade para investimento contabilizada pelo valor justo para propriedade
+> ocupada pelo proprietário ou para estoque, o custo considerado da propriedade para subsequente
+> contabilização, de acordo com o CPC 27, o CPC 06 ou o CPC 16, deve ser o seu valor justo na data da alteração
+> de uso.
+>
+>  Gabarito: A
+
+### Q15 · #4001245277 · FGV Analista Legislativo - Contabilidade (SF) 2022 · sem resposta
+
+*Senado Federal* · p. 36
+
+Uma instituição de ensino adquiriu dois terrenos, para serem utilizados para aluguel a terceiros, por R$80.000 e por
+R$100.000 respectivamente. Os terrenos são mensurados a valor justo, com efeito nas Demonstrações Contábeis.
+No ano seguinte, avaliou-se que cada terreno tinha valor justo de R$90.000.
+O ganho e a perda proveniente da alteração no valor justo dos terrenos devem ser apresentados, respectivamente, na(s)
+seguinte(s) demonstração(ões) contábil(eis):
+
+- **A)** Demonstração do Resultado do Exercício e Demonstração do Resultado do Exercício. ✅
+- **B)** Demonstrações das Mutações do Patrimônio Líquido e Demonstrações das Mutações do Patrimônio Líquido.
+- **C)** Demonstração dos Resultados Abrangentes e Demonstração dos Resultados Abrangentes.
+- **D)** Demonstração do Resultado do Exercício e Demonstração dos Resultados Abrangentes.
+- **E)** Demonstrações das Mutações do Patrimônio Líquido e Demonstração do Resultado do Exercício.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Como os terrenos são alugados a terceiros, são classificados como propriedades para investimento. Segundo o CPC
+> 28,
+>
+> 35. O ganho ou a perda proveniente de alteração no valor justo de propriedade para investimento deve ser
+> reconhecido no resultado do período em que ocorra.
+>
+> Logo, nesse caso temos a evidenciação na demonstração do resultado do exercício.
+>
+> Gabarito: A
 
 ## Mapa de headings
 
@@ -836,11 +826,11 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 8 | [[P2 - Contabilidade Avançada e de Custos#6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques]] | #4001335452 | órgão+ano+p. |
 | 9 | [[P2 - Contabilidade Avançada e de Custos#6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques]] | #4001535632 | órgão+ano+p. |
 | 10 | [[P2 - Contabilidade Avançada e de Custos#6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques]] | #4001396012 | órgão+ano+p. |
-| 11 | [[P2 - Contabilidade Avançada e de Custos#6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques]] | #4001814886 | PDF de um tema |
+| 11 | [[P2 - Contabilidade Avançada e de Custos#- Propriedades para Investimento]] | #4001814886 | curadoria |
 | 12 | [[P2 - Contabilidade Avançada e de Custos#6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques]] | #4001012049 | órgão+ano+p. |
 | 13 | [[P2 - Contabilidade Avançada e de Custos#6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques]] | #4001160930 | órgão+ano+p. |
 | 14 | [[P2 - Contabilidade Avançada e de Custos#6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques]] | #4001031667 | órgão+ano+p. |
-| 15 | [[P2 - Contabilidade Avançada e de Custos#6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques]] | #4001245277 | PDF de um tema |
+| 15 | [[P2 - Contabilidade Avançada e de Custos#- Propriedades para Investimento]] | #4001245277 | curadoria |
 | 16 | [[P2 - Contabilidade Avançada e de Custos#6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques]] | #4000921057 | órgão+ano+p. |
 | 17 | [[P2 - Contabilidade Avançada e de Custos#6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques]] | #62075626 | órgão+ano+p. |
 | 18 | [[P2 - Contabilidade Avançada e de Custos#6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques]] | #62120541 | órgão+ano+p. |

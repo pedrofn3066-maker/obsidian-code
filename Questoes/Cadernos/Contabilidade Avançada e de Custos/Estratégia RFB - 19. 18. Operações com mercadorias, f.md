@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 901568018
 caderno: "Estratégia RFB · 19. 18. Operações com mercadorias, f"
 materia: Contabilidade Avançada e de Custos
-questoes: 19
+questoes: 24
 banca: "FGV"
-bancas: {"FGV": 19}
+bancas: {"FGV": 24}
 ano_min: 2016
-ano_max: 2023
-fiscal_pct: 47
+ano_max: 2026
+fiscal_pct: 38
 fonte: "inbox/RFB/Contabilidade-Geral/md/19. 18. Operações com mercadorias, f.md"
 pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB - 19. 18. Operações com mercadorias, f]]"
 ---
@@ -17,228 +17,137 @@ pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB
 
 Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/19. 18. Operações com mercadorias, f.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 19. No mapa de headings: 18.
+Questões: 24. No mapa de headings: 24.
 
-## Critérios de Valoração de Estoques (Inventário Permanente e Periódico) (10)
+## Estoques (CPC 16) (5)
 
-### Q1 · #4000762934 · FGV Analista Especializado - Analista de Custos (IMBEL) 2021 · sem resposta
+### Q1 · #7861757832 · FGV PC PI 2026 · sem resposta
 
-*Indústria de Material Bélico do Brasil* · p. 23
+*Perito Criminal* · p. 20
 
-Uma fábrica produz e vende camisetas. O custo unitário de produção da camiseta é de R$16. No processo de fabricação de
-duzentas camisetas, houve um erro e metade delas saiu com defeito, de modo que não poderão ser utilizadas.
-Assinale a opção que indica o reconhecimento das camisetas da fábrica em suas demonstrações contábeis.
+Uma sociedade empresária apresentava os
+seguintes saldos em seu Balanço Patrimonial, em 31/12/2024: Disponibilidades:
+R$50.000; Terreno: R$70.000; Capital Social: R$120.000.
+  Em janeiro de 2025, foi adquirido R$80.000 em estoque para revenda, com pagamento
+previsto para 120 dias. A alíquota incidente de ICMS era de 12%.
+Um perito contábil, ao analisar a situação, certificou a correta contabilização pela sociedade
+empresária do valor do estoque no Balanço Patrimonial, após a compra de
 
-- **A)** Balanço patrimonial - Ativo Circulante - Estoques - R$3.200.
-- **B)** Demonstração do Resultado do Exercício - Custo dos Produtos Vendidos - R$3.200.
-- **C)** Balanço patrimonial - Ativo Circulante - Estoques R$1.600; Demonstração do Resultado do Exercício - Despesas Operacionais - R$1.600. ✅
-- **D)** Demonstração do Resultado do Exercício - Custo dos Produtos Vendidos - R$1.600; Demonstração do Resultado do Exercício - Despesas Operacionais R$1.600.
-- **E)** Demonstração do Resultado do Exercício - Custo dos Produtos Vendidos - R$1.600; Demonstração do Resultado do Exercício - Perdas R$1.600.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Segundo o CPC 16,
->
-> 34. Quando os estoques são vendidos, o custo escriturado desses itens deve ser reconhecido como despesa do
-> período em que a respectiva receita é reconhecida. A quantia de qualquer redução dos estoques para o valor
-> realizável líquido e todas as perdas de estoques devem ser reconhecidas como despesa do período em que a
-> redução ou a perda ocorrerem. A quantia de toda reversão de redução de estoques, proveniente de aumento no
-> valor realizável líquido, deve ser registrada como redução do item em que for reconhecida a despesa ou a perda, no
-> período em que a reversão ocorrer.
->
-> O custo de produção foi de R$ 16,00 e foram produzidas 200 camisetas. Logo, o custo total foi de R$ 3.200,00.
-> Como a metade foi danificada, trata-se de uma perda de estoque. Assim, o valor de R$ 1.600,00 (metade) deverá ser
-> reconhecido na DRE como Despesas Operacionais e a outra metade será reconhecida no estoque da empresa.
->
-> Gabarito: C
-
-### Q2 · #4000762878 · FGV Analista Especializado - Comprador Técnico (IMBEL) 2021 · sem resposta
-
-*Indústria de Material Bélico do Brasil* · p. 24
-
-Uma empresa teve todo o seu estoque destruído em um incêndio. O fato será contabilizado nas demonstrações contábeis da
-empresa como
-
-- **A)** custo do estoque, na Demonstração do Resultado do Exercício.
-- **B)** redutora da receita, na Demonstração do Resultado do Exercício.
-- **C)** despesa, na Demonstração do Resultado do Exercício. 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma ✅
-- **D)** custo do estoque, no Balanço Patrimonial.
-- **E)** perdas com estoques, no Balanço Patrimonial.
+- **A)** zero.
+- **B)** R$9.600.
+- **C)** R$70.400. ✅
+- **D)** R$80.000.
+- **E)** R$89.600.
 
 Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
-> Mais um sobre o item 34. O estoque totalmente destruído por um incêndio configura uma perda anormal. Lembre-se:
+> Segundo o CPC 16, o custo de aquisição dos estoques compreende o preço de compra, os
+> impostos de importação e outros tributos (exceto os recuperáveis junto ao fisco), bem como os
+> custos de transporte, seguro, manuseio e outros diretamente atribuíveis à aquisição de produtos
+> acabados, materiais e serviços. Descontos comerciais, abatimentos e outros itens semelhantes
+> devem ser deduzidos na determinação do custo de aquisição. Assim, temos:
+> Preço pago 80.000
 >
-> Perdas Normais: apropriadas aos estoques (custo de produção)
->
-> Perdas Anormais: apropriadas ao resultado (despesa do exercício)
->
-> Gabarito: C
+> (-) Tributos Recuperáveis (ICMS) 9.600 (R$ 80.000 x 12%)
+> Total 70.400
 
-### Q4 · #1892231367 · FGV Auditor Municipal de Controle Interno - Auditoria Governamental (Pref Niterói/RJ) 2018 · sem resposta
+### Q2 · #7431964681 · FGV Pref. Caraguatatuba 2024 · sem resposta
 
-*Prefeitura de Niterói (RJ)* · p. 26
+*Contador* · p. 21
 
-Uma loja de esportes vendia bolas. Em 01/11/2016, o estoque de bolas estava avaliado em R$ 2.000 e era composto por 100
-bolas. O preço unitário da bola era de R$ 25,00.
-No mês de novembro, nenhuma bola foi vendida. A loja fez uma promoção, diminuindo o preço da bola para R$ 15,00. Em
-dezembro nenhuma bola foi vendida.
-Assinale a opção que indica o correto reconhecimento contábil do efeito decorrente da redução do ativo nas demonstrações
-contábeis de 31/12/2016.
+Em 01/01/2023, uma loja adquiriu 20 relógios
+para revenda por R$1.400. Para levar o estoque do fornecedor à loja, alugou um veículo por
+R$400 e contratou um motorista, cujos honorários pelo serviço foram de R$200. Além disso, a
+gasolina gasta diretamente no trajeto foi de R$100. Assinale a opção que indica o custo unitário
+do relógio em 01/01/2023.
 
-- **A)** D - despesa operacional e C - conta redutora do ativo. ✅
-- **B)** D - conta redutora da receita bruta e C - conta redutora do ativo.
-- **C)** D - outras despesas operacionais e C - patrimônio líquido.
-- **D)** D - despesa financeira e C - passivo.
-- **E)** Não deve haver reconhecimento até que as bolas sejam vendidas.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Segundo o CPC 16, os estoques devem ser mensurados pelo valor de custo ou pelo valor realizável líquido, dos dois o
-> menor. Vamos identificar os valores para melhor clareza:
->
-> Novembro (antes da promoção)
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
->
->
-> Valor de custo: 20,00 (2.000,00/100)
->
-> Valor realizável líquido: 25,00
->
-> Antes da promoção o estoque era avaliado em 20,00 a unidade (menor valor)
->
-> Novembro (após a promoção)
->
-> Valor de custo: 20,00 (2.000,00/100)
->
-> Valor realizável líquido: 15,00
->
-> Após a promoção o estoque passou a ser avaliado a 15,00 a unidade. Logo, houve uma redução de 5,00. Essa redução
-> deve ser registrada no resultado em contrapartida de uma conta redutora do ativo. A nomenclatura das contas pode
-> variar, mas o importante é saber a essência do lançamento, justamente o que é solicitado nessa questão.
->
-> D – Despesa c/ Ajustes de Estoques (despesa operacional)
->
-> C – Ajustes de Estoques a valor de mercado (conta redutora de ativo) ... 500,00 (5,00 x 100 unidades)
->
-> Gabarito: A
-
-### Q5 · #4000762651 · FGV Supervisor - Contador (IMBEL) 2021 · sem resposta
-
-*Indústria de Material Bélico do Brasil* · p. 27
-
-Na contabilização do custo dos estoques, os itens a seguir devem ser reconhecidos na Demonstração do Resultado do
-Exercício como despesa do período em que são incorridos, à exceção de um. Assinale-o.
-
-- **A)** Valor anormal de desperdício de materiais, mão de obra ou outros insumos de produção.
-- **B)** Impostos de importação e outros tributos, exceto os recuperáveis junto ao Fisco. ✅
-- **C)** Despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.
-- **D)** Despesas administrativas que não contribuem para trazer o estoque ao seu local e condição atuais.
-- **E)** Gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre uma e outra fase de produção.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Exigência clássica do CPC 16, itens 11 e 16:
->
-> 11. O custo de aquisição dos estoques compreende o preço de compra, os impostos de importação e outros tributos
-> (exceto os recuperáveis junto ao fisco), bem como os custos de transporte, seguro, manuseio e outros diretamente
-> atribuíveis à aquisição de produtos acabados, materiais e serviços. Descontos comerciais, abatimentos e outros itens
-> semelhantes devem ser deduzidos na determinação do custo de aquisição
->
-> 16. Exemplos de itens não incluídos no custo dos estoques e reconhecidos como despesa do período em que são
-> incorridos:
->
-> a. valor anormal de desperdício de materiais, mão-de-obra ou outros insumos de produção;
->
-> b. gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre uma e outra
-> fase de produção;
->
-> c. despesas administrativas que não contribuem para trazer o estoque ao seu local e condição atuais; e
->
-> d. despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.
->
-> Gabarito: B
-
-### Q9 · #4001335454 · FGV Analista Tributário da Receita Federal do Brasil (RFB) 2023 · sem resposta
-
-*Receita Federal do Brasil* · p. 31
-
-Na contabilização do estoque de uma entidade do setor industrial,  os gastos com armazenamento foram incluídos no valor
-dos estoques, reconhecidos no ativo.
-19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
-
-Em relação a esses gastos, pode-se afirmar que
-
-- **A)** foram pagos à vista.
-- **B)** seu montante é considerado material, frente ao custo das mercadorias.
-- **C)** foram incorridos para trazer os estoques à sua condição e localização atuais.
-- **D)** foram necessários ao processo produtivo entre uma e outra fase de produção. ✅
-- **E)** deverão ser amortizados mensalmente, com base na vida útil estimada do estoque.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Essa questão foi bem polêmica, pois se seguirmos o “pé da letra” do CPC16, sem a contextualização do comando da
-> questão, teríamos duas opções igualmente válidas “C” e “D”. Apesar dos recursos, a banca manteve o gabarito.
-> Segundo o CPC 16,
->
-> 16. Exemplos de itens não incluídos no custo dos estoques e reconhecidos como despesa do período em que são
-> incorridos:
->
-> a. valor anormal de desperdício de materiais, mão-de-obra ou outros insumos de produção;
->
-> b. gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre uma e
-> outra fase de produção;
->
-> c. despesas administrativas que não contribuem para trazer o estoque ao seu local e condição atuais; e
->
-> d. despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.
->
-> Observe que a opção “D” está irrefutavelmente certa, pois relaciona-se ao contexto da questão: “gastos com
-> armazenamento”. Já a opção “C”, apesar de indicar algo que entraria no custo do estoque, pois seria um custo
-> diretamente atribuível, não se relaciona ao contexto de armazenamento.
->
-> Gabarito: D
-
-### Q12 · #4001335455 · FGV Analista Tributário da Receita Federal do Brasil (RFB) 2023 · sem resposta
-
-*Receita Federal do Brasil* · p. 35
-
-O custo dos estoques de bens ou serviços produzidos e segregados para projetos específicos deve ser atribuído pelo uso
-
-- **A)** do custo médio ponderado fixo.
-- **B)** do custo médio ponderado móvel.
-- **C)** do último que entra, primeiro que sai.
-- **D)** do primeiro que entra, primeiro que sai.
-- **E)** da identificação específica dos custos individuais. ✅
+- **A)** R$70,00.
+- **B)** R$80,00.
+- **C)** R$90,00.
+- **D)** R$95,00.
+- **E)** R$105,00. ✅
 
 Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
-> Segundo o CPC 16,
->
-> 23. O custo dos estoques de itens que não são normalmente intercambiáveis e de bens ou serviços produzidos
-> e segregados para projetos específicos deve ser atribuído pelo uso da identificação específica dos seus custos
-> individuais.
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
->
->
-> 24. A identificação específica do custo significa que são atribuídos custos específicos a itens identificados do
-> estoque. Este é o tratamento apropriado para itens que sejam segregados para um projeto específico,
-> independentemente de eles terem sido comprados ou produzidos. Porém, quando há grandes quantidades de
-> itens de estoque que sejam geralmente intercambiáveis, a identificação específica de custos não é apropriada.
-> Em tais circunstâncias, um critério de valoração dos itens que permanecem nos estoques deve ser usado.
->
-> Esses projetos específicos normalmente se referem a estoques de ativos qualificáveis, que demandam um tempo
-> considerável de produção como um avião, por exemplo.
->
-> Gabarito: E
+> Segundo o CPC 16, o custo de aquisição dos estoques compreende o preço de compra, os
+> impostos de importação e outros tributos (exceto os recuperáveis junto ao fisco), bem como os
+> custos de transporte, seguro, manuseio e outros diretamente atribuíveis à aquisição de produtos
+> acabados, materiais e serviços. Descontos comerciais, abatimentos e outros itens semelhantes
+> devem ser deduzidos na determinação do custo de aquisição. Assim, temos:
+> Preço pago 1.400
+> (+) Aluguel Veículo 400
+> (+) Honorários do motorista           200
+> (+) Gasolina do trajeto 100
+> Total 2.100
+> Custo Unitário = 2.100/20 = 105,00
 
-### Q13 · #4001336141 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
+### Q3 · #7589446776 · FGV IMBEL 2021 · sem resposta
+
+*Contador* · p. 21
+
+Assinale a opção que indica um exemplo do que deve ser
+incluído no custo do estoque
+
+- **A)** Impostos de importação e outros tributos que não são recuperáveis junto ao Fisco. ✅
+- **B)** Valor anormal de desperdício de materiais, mão-de-obra ou outros insumos de produção.
+- **C)** Gastos com armazenamento que não é necessário ao processo produtivo.
+- **D)** Despesas administrativas que não contribuem para trazer o estoque ao seu local e condição atuais.
+- **E)** Despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Novamente os itens 11 e 16 na área! Para fixar!
+> 11. O custo de aquisição dos estoques compreende o preço de compra, os impostos de
+> importação e outros tributos (exceto os recuperáveis junto ao fisco), bem como os custos de
+> transporte, seguro, manuseio e outros diretamente atribuíveis à aquisição de produtos
+> acabados, materiais e serviços. Descontos comerciais, abatimentos e outros itens semelhantes
+> devem ser deduzidos na determinação do custo de aquisição
+> 16. Exemplos de itens não incluídos no custo dos estoques e reconhecidos como despesa do
+> período em que são incorridos:
+> (a) valor anormal de desperdício de materiais, mão-de-obra ou outros insumos de produção;
+> (b) gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre
+> uma e outra fase de produção;
+> (c) despesas administrativas que não contribuem para trazer o estoque ao seu local e condição
+> atuais; e
+> (d) despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos
+> clientes.
+
+### Q4 · #7673323167 · FGV IMBEL 2021 · sem resposta
+
+*Analista* · p. 22
+
+Uma entidade possui em seu estoque grande quantidade de
+itens que possuem margens semelhantes. Ela mensura o custo dos estoques pela redução do
+seu preço de venda na percentagem apropriada da margem bruta.
+Assinale a opção que indica o método de mensuração de custo dos estoques utilizado pela
+entidade.
+
+- **A)** Primeiro que entra, primeiro que sai.
+- **B)** Custo Médio Ponderado.
+- **C)** Custo Padrão.
+- **D)** Método do Varejo. ✅
+- **E)** Identificação Específica.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> 22. O método de varejo é muitas vezes usado no setor de varejo para mensurar estoques de
+> grande quantidade de itens que mudam rapidamente, itens que têm margens semelhantes e
+> para os quais não é praticável usar outros métodos de custeio. O custo do estoque deve ser
+> determinado pela redução do seu preço de venda na percentagem apropriada da margem
+> bruta. A percentagem usada deve levar em consideração o estoque que tenha tido seu preço
+>
+> de venda reduzido abaixo do preço de venda original. É usada muitas vezes uma percentagem
+> média para cada departamento de varejo.
+> Esse método é pouco explorado em prova. Basicamente, com valores hipotéticos, temos:
+> Preço de Venda = R$ 1.000,00
+> Margem Bruta: 20%
+> Custo do estoque = 1.000,00 – 20% = 800,00
+
+### Q18 · #4001336141 · FGV Auditor Fiscal da Receita Federal do Brasil (RFB) 2023 · sem resposta
 
 *Receita Federal do Brasil* · p. 36
 
@@ -266,7 +175,6 @@ Gabarito: **C**
 > Efetuando-se os cálculos, temos:
 >
 > Preço de compra 5.000,00 (500 x 10,00)
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 >
 >
 > (+) Frete 800
@@ -303,7 +211,6 @@ Gabarito: **C**
 > entre uma e outra fase de produção.
 >
 > c) Comissão de vendedores: é reconhecida como despesa.
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 >
 >
 > d) Depreciação: nesse caso, o bem é empregado diretamente na produção. Logo, entra no custo de produção.
@@ -316,9 +223,256 @@ Gabarito: **C**
 > relativamente constantes independentemente do volume de produção, tais como a depreciação e a manutenção
 > de edifícios e instalações fabris, máquinas, equipamentos e ativos de direito de uso utilizados no processo de
 > produção e o custo de gestão e de administração da fábrica. Os custos indiretos de produção variáveis são
-> […]
+> aqueles que variam diretamente, ou quase diretamente, com o volume de produção, tais como materiais
+> indiretos e certos tipos de mão de obra indireta.
+>
+> Gabarito: C
 
-### Q14 · #4001535624 · FGV Analista de Planejamento e Orçamento (Pref Rio de Janeiro/RJ) 2023 · sem resposta
+## Critérios de Valoração de Estoques (Inventário Permanente e Periódico) (10)
+
+### Q5 · #4000762934 · FGV Analista Especializado - Analista de Custos (IMBEL) 2021 · sem resposta
+
+*Indústria de Material Bélico do Brasil* · p. 23
+
+Uma fábrica produz e vende camisetas. O custo unitário de produção da camiseta é de R$16. No processo de fabricação de
+duzentas camisetas, houve um erro e metade delas saiu com defeito, de modo que não poderão ser utilizadas.
+Assinale a opção que indica o reconhecimento das camisetas da fábrica em suas demonstrações contábeis.
+
+- **A)** Balanço patrimonial - Ativo Circulante - Estoques - R$3.200.
+- **B)** Demonstração do Resultado do Exercício - Custo dos Produtos Vendidos - R$3.200.
+- **C)** Balanço patrimonial - Ativo Circulante - Estoques R$1.600; Demonstração do Resultado do Exercício - Despesas Operacionais - R$1.600. ✅
+- **D)** Demonstração do Resultado do Exercício - Custo dos Produtos Vendidos - R$1.600; Demonstração do Resultado do Exercício - Despesas Operacionais R$1.600.
+- **E)** Demonstração do Resultado do Exercício - Custo dos Produtos Vendidos - R$1.600; Demonstração do Resultado do Exercício - Perdas R$1.600.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo o CPC 16,
+>
+> 34. Quando os estoques são vendidos, o custo escriturado desses itens deve ser reconhecido como despesa do
+> período em que a respectiva receita é reconhecida. A quantia de qualquer redução dos estoques para o valor
+> realizável líquido e todas as perdas de estoques devem ser reconhecidas como despesa do período em que a
+> redução ou a perda ocorrerem. A quantia de toda reversão de redução de estoques, proveniente de aumento no
+> valor realizável líquido, deve ser registrada como redução do item em que for reconhecida a despesa ou a perda, no
+> período em que a reversão ocorrer.
+>
+> O custo de produção foi de R$ 16,00 e foram produzidas 200 camisetas. Logo, o custo total foi de R$ 3.200,00.
+> Como a metade foi danificada, trata-se de uma perda de estoque. Assim, o valor de R$ 1.600,00 (metade) deverá ser
+> reconhecido na DRE como Despesas Operacionais e a outra metade será reconhecida no estoque da empresa.
+>
+> Gabarito: C
+
+### Q6 · #7941484499 · FGV IMBEL 2021 · sem resposta
+
+*Analista* · p. 23
+
+Uma loja revendia caixas de madeira. Em 01/01/X0 ela não
+possuía caixas em seu estoque. Na data, ela adquiriu trinta caixas por R$20 cada. Além disso,
+ela pagou o frete para a entrega das caixas, no valor total de R$150. No mês de janeiro, ela
+vendeu dez caixas por R$30 cada. Em fevereiro, as caixas passaram a ser vendidas por R$22.
+No mês, quinze caixas foram vendidas. Assinale a opção que indica o estoque de caixas em
+28/02/X0.
+
+- **A)** R$100.
+- **B)** R$110. ✅
+- **C)** R$125.
+- **D)** R$150.
+- **E)** R$330.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Inicialmente, vamos calcular o custo do estoque:
+> 30 caixas x R$ 20 cada = 600,00 + 150,00 (frete) = R$ 750,00 ou R$ 25,00/unidade
+> Em janeiro foram vendidas 10 caixas. Logo, restaram 20 unidades.
+> Além disso, em fevereiro foram vendidas mais 15 caixas. Assim, restaram 5 unidades.
+> Como as caixas passaram a ser vendidas por R$ 22,00 e esse valor é menor que o custo (R$
+> 25,00), o estoque final será:
+> Estoque final = 5 unidades x 22,00 = 110,00
+
+### Q7 · #4000762878 · FGV Analista Especializado - Comprador Técnico (IMBEL) 2021 · sem resposta
+
+*Indústria de Material Bélico do Brasil* · p. 24
+
+Uma empresa teve todo o seu estoque destruído em um incêndio. O fato será contabilizado nas demonstrações contábeis da
+empresa como
+
+- **A)** custo do estoque, na Demonstração do Resultado do Exercício.
+- **B)** redutora da receita, na Demonstração do Resultado do Exercício.
+- **C)** despesa, na Demonstração do Resultado do Exercício. ✅
+- **D)** custo do estoque, no Balanço Patrimonial.
+- **E)** perdas com estoques, no Balanço Patrimonial.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Mais um sobre o item 34. O estoque totalmente destruído por um incêndio configura uma perda anormal. Lembre-se:
+>
+> Perdas Normais: apropriadas aos estoques (custo de produção)
+>
+> Perdas Anormais: apropriadas ao resultado (despesa do exercício)
+>
+> Gabarito: C
+
+### Q9 · #1892231367 · FGV Auditor Municipal de Controle Interno - Auditoria Governamental (Pref Niterói/RJ) 2018 · sem resposta
+
+*Prefeitura de Niterói (RJ)* · p. 26
+
+Uma loja de esportes vendia bolas. Em 01/11/2016, o estoque de bolas estava avaliado em R$ 2.000 e era composto por 100
+bolas. O preço unitário da bola era de R$ 25,00.
+No mês de novembro, nenhuma bola foi vendida. A loja fez uma promoção, diminuindo o preço da bola para R$ 15,00. Em
+dezembro nenhuma bola foi vendida.
+Assinale a opção que indica o correto reconhecimento contábil do efeito decorrente da redução do ativo nas demonstrações
+contábeis de 31/12/2016.
+
+- **A)** D - despesa operacional e C - conta redutora do ativo. ✅
+- **B)** D - conta redutora da receita bruta e C - conta redutora do ativo.
+- **C)** D - outras despesas operacionais e C - patrimônio líquido.
+- **D)** D - despesa financeira e C - passivo.
+- **E)** Não deve haver reconhecimento até que as bolas sejam vendidas.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo o CPC 16, os estoques devem ser mensurados pelo valor de custo ou pelo valor realizável líquido, dos dois o
+> menor. Vamos identificar os valores para melhor clareza:
+>
+> Novembro (antes da promoção)
+>
+>
+> Valor de custo: 20,00 (2.000,00/100)
+>
+> Valor realizável líquido: 25,00
+>
+> Antes da promoção o estoque era avaliado em 20,00 a unidade (menor valor)
+>
+> Novembro (após a promoção)
+>
+> Valor de custo: 20,00 (2.000,00/100)
+>
+> Valor realizável líquido: 15,00
+>
+> Após a promoção o estoque passou a ser avaliado a 15,00 a unidade. Logo, houve uma redução de 5,00. Essa redução
+> deve ser registrada no resultado em contrapartida de uma conta redutora do ativo. A nomenclatura das contas pode
+> variar, mas o importante é saber a essência do lançamento, justamente o que é solicitado nessa questão.
+>
+> D – Despesa c/ Ajustes de Estoques (despesa operacional)
+>
+> C – Ajustes de Estoques a valor de mercado (conta redutora de ativo) ... 500,00 (5,00 x 100 unidades)
+>
+> Gabarito: A
+
+### Q10 · #4000762651 · FGV Supervisor - Contador (IMBEL) 2021 · sem resposta
+
+*Indústria de Material Bélico do Brasil* · p. 27
+
+Na contabilização do custo dos estoques, os itens a seguir devem ser reconhecidos na Demonstração do Resultado do
+Exercício como despesa do período em que são incorridos, à exceção de um. Assinale-o.
+
+- **A)** Valor anormal de desperdício de materiais, mão de obra ou outros insumos de produção.
+- **B)** Impostos de importação e outros tributos, exceto os recuperáveis junto ao Fisco. ✅
+- **C)** Despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.
+- **D)** Despesas administrativas que não contribuem para trazer o estoque ao seu local e condição atuais.
+- **E)** Gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre uma e outra fase de produção.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Exigência clássica do CPC 16, itens 11 e 16:
+>
+> 11. O custo de aquisição dos estoques compreende o preço de compra, os impostos de importação e outros tributos
+> (exceto os recuperáveis junto ao fisco), bem como os custos de transporte, seguro, manuseio e outros diretamente
+> atribuíveis à aquisição de produtos acabados, materiais e serviços. Descontos comerciais, abatimentos e outros itens
+> semelhantes devem ser deduzidos na determinação do custo de aquisição
+>
+> 16. Exemplos de itens não incluídos no custo dos estoques e reconhecidos como despesa do período em que são
+> incorridos:
+>
+> a. valor anormal de desperdício de materiais, mão-de-obra ou outros insumos de produção;
+>
+> b. gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre uma e outra
+> fase de produção;
+>
+> c. despesas administrativas que não contribuem para trazer o estoque ao seu local e condição atuais; e
+>
+> d. despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.
+>
+> Gabarito: B
+
+### Q14 · #4001335454 · FGV Analista Tributário da Receita Federal do Brasil (RFB) 2023 · sem resposta
+
+*Receita Federal do Brasil* · p. 31
+
+Na contabilização do estoque de uma entidade do setor industrial,  os gastos com armazenamento foram incluídos no valor
+dos estoques, reconhecidos no ativo.
+
+Em relação a esses gastos, pode-se afirmar que
+
+- **A)** foram pagos à vista.
+- **B)** seu montante é considerado material, frente ao custo das mercadorias.
+- **C)** foram incorridos para trazer os estoques à sua condição e localização atuais.
+- **D)** foram necessários ao processo produtivo entre uma e outra fase de produção. ✅
+- **E)** deverão ser amortizados mensalmente, com base na vida útil estimada do estoque.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Essa questão foi bem polêmica, pois se seguirmos o “pé da letra” do CPC16, sem a contextualização do comando da
+> questão, teríamos duas opções igualmente válidas “C” e “D”. Apesar dos recursos, a banca manteve o gabarito.
+> Segundo o CPC 16,
+>
+> 16. Exemplos de itens não incluídos no custo dos estoques e reconhecidos como despesa do período em que são
+> incorridos:
+>
+> a. valor anormal de desperdício de materiais, mão-de-obra ou outros insumos de produção;
+>
+> b. gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre uma e
+> outra fase de produção;
+>
+> c. despesas administrativas que não contribuem para trazer o estoque ao seu local e condição atuais; e
+>
+> d. despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.
+>
+> Observe que a opção “D” está irrefutavelmente certa, pois relaciona-se ao contexto da questão: “gastos com
+> armazenamento”. Já a opção “C”, apesar de indicar algo que entraria no custo do estoque, pois seria um custo
+> diretamente atribuível, não se relaciona ao contexto de armazenamento.
+>
+> Gabarito: D
+
+### Q17 · #4001335455 · FGV Analista Tributário da Receita Federal do Brasil (RFB) 2023 · sem resposta
+
+*Receita Federal do Brasil* · p. 35
+
+O custo dos estoques de bens ou serviços produzidos e segregados para projetos específicos deve ser atribuído pelo uso
+
+- **A)** do custo médio ponderado fixo.
+- **B)** do custo médio ponderado móvel.
+- **C)** do último que entra, primeiro que sai.
+- **D)** do primeiro que entra, primeiro que sai.
+- **E)** da identificação específica dos custos individuais. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo o CPC 16,
+>
+> 23. O custo dos estoques de itens que não são normalmente intercambiáveis e de bens ou serviços produzidos
+> e segregados para projetos específicos deve ser atribuído pelo uso da identificação específica dos seus custos
+> individuais.
+>
+>
+> 24. A identificação específica do custo significa que são atribuídos custos específicos a itens identificados do
+> estoque. Este é o tratamento apropriado para itens que sejam segregados para um projeto específico,
+> independentemente de eles terem sido comprados ou produzidos. Porém, quando há grandes quantidades de
+> itens de estoque que sejam geralmente intercambiáveis, a identificação específica de custos não é apropriada.
+> Em tais circunstâncias, um critério de valoração dos itens que permanecem nos estoques deve ser usado.
+>
+> Esses projetos específicos normalmente se referem a estoques de ativos qualificáveis, que demandam um tempo
+> considerável de produção como um avião, por exemplo.
+>
+> Gabarito: E
+
+### Q19 · #4001535624 · FGV Analista de Planejamento e Orçamento (Pref Rio de Janeiro/RJ) 2023 · sem resposta
 
 *Prefeitura de Rio de Janeiro (RJ)* · p. 38
 
@@ -344,7 +498,6 @@ Gabarito: **E**
 >
 > VRL = 40,00 – 15,00 = 25,00
 >
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 >
 > Agora, precisamos analisar a questão das perdas citadas na questão. Segundo o CPC 16, “o custo dos estoques pode
 > não ser recuperável se esses estoques estiverem danificados, se se tornarem total ou parcialmente obsoletos ou se os
@@ -366,7 +519,7 @@ Gabarito: **E**
 >
 > Gabarito: E
 
-### Q15 · #4001480452 · FGV Auditor de Controle Externo (TCE BA) 2023 · sem resposta
+### Q20 · #4001480452 · FGV Auditor de Controle Externo (TCE BA) 2023 · sem resposta
 
 *Tribunal de Contas do Estado da Bahia* · p. 39
 
@@ -386,7 +539,6 @@ Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Temos duas situações:
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 >
 >
 > a. armazenamento em depósitos antes de serem entregues em suas diversas lojas;
@@ -403,7 +555,7 @@ Gabarito: **E**
 >
 > Gabarito: E
 
-### Q16 · #4001031711 · FGV Analista Contábil (MP GO) 2022 · sem resposta
+### Q21 · #4001031711 · FGV Analista Contábil (MP GO) 2022 · sem resposta
 
 *Ministério Público do Estado de Goiás* · p. 40
 
@@ -425,7 +577,6 @@ Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Questão que trata de custo dos estoques. Conforme o Pronunciamento CPC 16 (R1) – Estoques:
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 >
 >
 > Mensuração de estoque
@@ -455,7 +606,6 @@ Gabarito: **A**
 > recuperabilidade nesses estoques para verificarmos alguma perda?
 >
 > Custo = 160
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 >
 >
 > Valor Realizável Líquido = 200 - 10% x 200 = 180
@@ -485,7 +635,7 @@ Gabarito: **A**
 
 ## Tratamento do Frete e Seguro de Transporte (3)
 
-### Q3 · #4000762888 · FGV Analista Especializado - Comprador Técnico (IMBEL) 2021 · sem resposta
+### Q8 · #4000762888 · FGV Analista Especializado - Comprador Técnico (IMBEL) 2021 · sem resposta
 
 *Indústria de Material Bélico do Brasil* · p. 25
 
@@ -505,7 +655,6 @@ Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Preço de aquisição 60.000,00
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 >
 >
 > ( + ) Seguro 5.000,00
@@ -520,7 +669,7 @@ Gabarito: **A**
 >
 > Gabarito: A
 
-### Q10 · #4001446068 · FGV Auditor do Estado - Ciências Contábeis (CGE SC) 2023 · sem resposta
+### Q15 · #4001446068 · FGV Auditor do Estado - Ciências Contábeis (CGE SC) 2023 · sem resposta
 
 *Controladoria-Geral do Estado de Santa Catarina* · p. 32
 
@@ -552,14 +701,14 @@ Gabarito: **A**
 >
 > Gabarito: A
 
-### Q17 · #4001163872 · FGV Técnico da Fazenda Estadual (SEFAZ AM) 2022 · sem resposta
+### Q22 · #4001163872 · FGV Técnico da Fazenda Estadual (SEFAZ AM) 2022 · sem resposta
 
 *Secretaria de Estado da Fazenda do Amazonas* · p. 42
 
 Uma entidade adquire mercadorias para revenda no valor de R$50.000 à vista. A alíquota incidente do ICMS é de 18%.
 Assinale a opção que indica os lançamentos contábeis na entidade, no momento da compra.
 
-- **A)** D – Estoque: R$50.000. C - ICMS a recuperar: R$9.000. 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma C – Caixa: R$41.000.
+- **A)** D – Estoque: R$50.000. C - ICMS a recuperar: R$9.000. C – Caixa: R$41.000.
 - **B)** D – Estoque: R$50.000. D - ICMS a recuperar: R$9.000. C - ICMS a pagar: R$9.000. C – Caixa: R$50.000.
 - **C)** D – Estoque: R$50.000. D - ICMS a recuperar: R$9.000. C – Caixa: R$59.000.
 - **D)** D – Estoque: R$41.000. D - ICMS a recuperar: R$9.000. C – Caixa: R$50.000. ✅
@@ -576,11 +725,10 @@ Gabarito: **D**
 > C – Caixa 50.000,00
 >
 > Gabarito: D
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 
 ## Subvenções (CPC 07) (5)
 
-### Q6 · #4000762900 · FGV Analista Especializado - Comprador Técnico (IMBEL) 2021 · sem resposta
+### Q11 · #4000762900 · FGV Analista Especializado - Comprador Técnico (IMBEL) 2021 · sem resposta
 
 *Indústria de Material Bélico do Brasil* · p. 28
 
@@ -593,7 +741,7 @@ Assinale a opção que indica o valor do estoque final de bolsas, em 31/01/X0.
 - **B)** R$ 500,00
 - **C)** R$ 1.350,00 ✅
 - **D)** R$ 1.500,00
-- **E)** R$ 1.800,00 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
+- **E)** R$ 1.800,00
 
 Gabarito: **C**
 
@@ -612,7 +760,7 @@ Gabarito: **C**
 >
 > Gabarito: C
 
-### Q7 · #4001424738 · FGV Analista Judiciário - Área Apoio Especializado - Contabilidade (TJ SE) 2023 · sem resposta
+### Q12 · #4001424738 · FGV Analista Judiciário - Área Apoio Especializado - Contabilidade (TJ SE) 2023 · sem resposta
 
 *Tribunal de Justiça do Estado de Sergipe* · p. 29
 
@@ -625,7 +773,6 @@ Valor justo R$ 95.000.
 Considerando-se as informações apresentadas, o valor que a empresa deve mensurar no estoque no Balanço Patrimonial é de:
 D – Despesa com perdas para redução ao valor realizável líquida (despesa)
 C – Perdas estimadas para redução ao valor realizável líquido (redutora de ativo) ... 10,00
-19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 
 - **A)** R$ 70.000;
 - **B)** R$ 85.000;
@@ -641,7 +788,7 @@ Gabarito: **C**
 >
 > Gabarito: C
 
-### Q8 · #62000145 · FGV Auditor Fiscal Tributário da Receita Municipal (SMF Cuiabá/MT) 2016 · sem resposta
+### Q13 · #62000145 · FGV Auditor Fiscal Tributário da Receita Municipal (SMF Cuiabá/MT) 2016 · sem resposta
 
 *Secretaria Municipal de Fazenda de Cuiabá (MT)* · p. 30
 
@@ -665,8 +812,6 @@ Assinale a opção que indica o valor contábil unitário da mochila em 30/04/15
 Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
->
 > Inicialmente vamos identificar qual o custo total. Assim, temos:
 >
 > Matéria-Prima 1.200,00
@@ -695,7 +840,7 @@ Gabarito: **B**
 >
 > Gabarito: B
 
-### Q18 · #4001031707 · FGV Analista Contábil (MP GO) 2022 · sem resposta
+### Q23 · #4001031707 · FGV Analista Contábil (MP GO) 2022 · sem resposta
 
 *Ministério Público do Estado de Goiás* · p. 44
 
@@ -731,9 +876,8 @@ Gabarito: **D**
 > (d) despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.
 >
 > Gabarito: D
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 
-### Q19 · #4000779267 · FGV Agente de Polícia Civil (PC RN) 2020 · sem resposta
+### Q24 · #4000779267 · FGV Agente de Polícia Civil (PC RN) 2020 · sem resposta
 
 *Polícia Civil do Estado do Rio Grande do Norte* · p. 45
 
@@ -767,7 +911,6 @@ Gabarito: **A**
 > Valor realizável líquido: valor que a entidade espera receber pela venda do estoque;
 > Valor Justo: preço pelo qual ocorreria a venda do estoque no mercado.
 > Resumo da Aula
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 >
 > Os estoques devem ser mensurados pelo valor de custo ou pelo valor realizável líquido, dos
 > dois o menor.
@@ -794,20 +937,21 @@ Gabarito: **A**
 > Despesas administrativas que não contribuem para trazer o estoque ao seu local e condição
 > atuais
 > Despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 >
 > Denuncie a pirataria
+> Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
+> 9.610/98, que altera, atualiza e consolida a legislação sobre direitos autorais e dá outras
+> providências.
 > […]
 
-## (sem heading) (1)
+## Operações com Mercadoria(CMV, RCM, Tributos, Frete, etc.) (1)
 
-### Q11 · #4001301348 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
+### Q16 · #4001301348 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
 
 *Secretaria de Estado da Fazenda de Minas Gerais* · p. 33
 
 D – Estoques (ativo circulante)
 C – Caixa (ativo circulante) ... 4.800
-19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 
 Uma loja vendia calculadoras. Em 31/12/X0, não havia calculadoras no estoque.
 Em 02/01/X1, a loja adquiriu 100 calculadoras. O preço unitário cobrado pelo fabricante foi de R$ 100,00, mas a loja recebeu
@@ -844,7 +988,6 @@ Gabarito: **E**
 >
 > Segundo o CPC 16, os estoques devem ser mensurados pelo custo ou valor realizável líquido, dos dois o menor.
 > Assim, temos:
-> 19. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 >
 >
 > Próximo passo é calcular o lucro bruto de cada período. Assim, temos:
@@ -859,21 +1002,27 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
-| 1 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4000762934 | órgão+ano+p. |
-| 2 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4000762878 | órgão+ano+p. |
-| 3 | [[P2 - Contabilidade Avançada e de Custos#Tratamento do Frete e Seguro de Transporte]] | #4000762888 | órgão+ano+p. |
-| 4 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #1892231367 | órgão+ano+p. |
-| 5 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4000762651 | órgão+ano+p. |
-| 6 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #4000762900 | página |
-| 7 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #4001424738 | página |
-| 8 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #62000145 | página |
-| 9 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4001335454 | órgão+ano+p. |
-| 10 | [[P2 - Contabilidade Avançada e de Custos#Tratamento do Frete e Seguro de Transporte]] | #4001446068 | órgão+ano+p. |
-| 12 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4001335455 | órgão+ano+p. |
-| 13 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4001336141 | entre |
-| 14 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4001535624 | órgão+ano+p. |
-| 15 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4001480452 | órgão+ano+p. |
-| 16 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4001031711 | órgão+ano+p. |
-| 17 | [[P2 - Contabilidade Avançada e de Custos#Tratamento do Frete e Seguro de Transporte]] | #4001163872 | órgão+ano+p. |
-| 18 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #4001031707 | página |
-| 19 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #4000779267 | página |
+| 1 | [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]] | #7861757832 | curadoria |
+| 2 | [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]] | #7431964681 | curadoria |
+| 3 | [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]] | #7589446776 | curadoria |
+| 4 | [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]] | #7673323167 | curadoria |
+| 5 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4000762934 | órgão+ano+p. |
+| 6 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #7941484499 | curadoria |
+| 7 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4000762878 | órgão+ano+p. |
+| 8 | [[P2 - Contabilidade Avançada e de Custos#Tratamento do Frete e Seguro de Transporte]] | #4000762888 | órgão+ano+p. |
+| 9 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #1892231367 | órgão+ano+p. |
+| 10 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4000762651 | órgão+ano+p. |
+| 11 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #4000762900 | página |
+| 12 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #4001424738 | página |
+| 13 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #62000145 | página |
+| 14 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4001335454 | órgão+ano+p. |
+| 15 | [[P2 - Contabilidade Avançada e de Custos#Tratamento do Frete e Seguro de Transporte]] | #4001446068 | órgão+ano+p. |
+| 16 | [[P2 - Contabilidade Avançada e de Custos#Operações com Mercadoria(CMV, RCM, Tributos, Frete, etc.)]] | #4001301348 | curadoria |
+| 17 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4001335455 | órgão+ano+p. |
+| 18 | [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]] | #4001336141 | curadoria |
+| 19 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4001535624 | órgão+ano+p. |
+| 20 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4001480452 | órgão+ano+p. |
+| 21 | [[P2 - Contabilidade Avançada e de Custos#Critérios de Valoração de Estoques (Inventário Permanente e Periódico)]] | #4001031711 | órgão+ano+p. |
+| 22 | [[P2 - Contabilidade Avançada e de Custos#Tratamento do Frete e Seguro de Transporte]] | #4001163872 | órgão+ano+p. |
+| 23 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #4001031707 | página |
+| 24 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #4000779267 | página |

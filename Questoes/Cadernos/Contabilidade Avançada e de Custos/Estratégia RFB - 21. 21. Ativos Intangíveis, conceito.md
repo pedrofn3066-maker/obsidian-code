@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 992174917
 caderno: "Estratégia RFB · 21. 21. Ativos Intangíveis, conceito"
 materia: Contabilidade Avançada e de Custos
@@ -45,7 +45,6 @@ Gabarito: **B**
 > ressalva, apenas a opção “B” descreve um requisito válido.
 > Gabarito: B
 > Pessoal, vamos visualizar o que estudamos e esquematizamos acima por meio de um exemplo.
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 >
 > Conforme comentamos anteriormente, a Coca-Cola detém a propriedade ou usa sob licença
 > diversas marcas, sendo que grande parte foi gerada internamente (Exemplo: Coca-Cola Zero) e
@@ -71,10 +70,11 @@ Gabarito: **B**
 > Sim.  Os benefícios econômicos gerados pela venda dos produtos que utilizam a marca Coca-
 > Cola Zero fluirão para a Companhia Coca-Cola, não é mesmo?
 > 3. O custo da Marca Coca-Cola Zero pode ser mensurado com confiabilidade?
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 >
 >  A resposta a essa pergunta é um sonoro NÃO!
 > Como assim, professor? Quer dizer que a Marca Coca-Cola Zero não deve ser reconhecida no
+> balanço patrimonial, pois não atende a esse critério de reconhecimento?
+> Isso mesmo... e digo mais: QUALQUER marca gerada internamente não deve ser reconhecida
 > […]
 
 ### Q2 · #4000313739 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá/MT) 2014 · sem resposta
@@ -123,7 +123,6 @@ Gabarito: **D**
 > Aspectos temporais da amortização
 > Nos termos do CPC 04, o valor amortizável de ativo intangível com vida útil definida deve ser
 > apropriado de forma sistemática ao longo da sua vida útil estimada.
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 >
 > Início da amortização: A amortização deve ser iniciada a partir do momento em que o ativo
 > estiver disponível para uso, ou seja, quando se encontrar no local e nas condições necessários
@@ -157,7 +156,6 @@ Gabarito: **A**
 > Essa questão exige conhecimentos do CPC 04 e do CPC 01.
 > Conforme estudamos, os gastos com pesquisa devem ser reconhecidos como despesa. Além disso, os gastos com
 > publicidade também devem ser considerados como despesa. Assim, vamos considerar como valor contábil os R$
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 >
 > 200.000,00 gastos no desenvolvimento, pois a banca informa que já foi comprovada a viabilidade para produzir e
 > utilizar o ativo. A questão não fala em valor residual, logo devemos considerar como sendo zero. Assim, temos:
@@ -189,6 +187,9 @@ Gabarito: **A**
 > amortização ou exaustão do ativo deve ser ajustada em períodos futuros para alocar o valor contábil revisado do
 > ativo, menos seu valor residual (se houver), em base sistemática ao longo de sua vida útil remanescente.
 > Logo, as amortizações seguintes serão calculadas da seguinte forma:
+> Amortização Anual = 150.000,00/4 anos = 37.500,00
+> Portanto, em 31/12/2013 temos o seguinte cenário:
+> Valor Contábil (histórico) 200.000,00
 > […]
 
 ### Q4 · #4001725651 · FGV Analista em Gestão Municipal - Ciências Contábeis (Pref São José dos Campos/SP) 2024 · sem resposta
@@ -215,7 +216,6 @@ Gabarito: **D**
 > Exemplo: a amortização de ativos intangíveis utilizados em processo de produção faz parte do valor contábil dos
 > estoques.
 >
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 >
 >  Gabarito: D
 
@@ -292,7 +292,6 @@ projetos de dutos de ar-condicionado em aeronaves. Para esse projeto, a empres
 gastos em que a empresa incorreu em seu projeto de pesquisa e desenvolvimento foram:
 • 15 de janeiro de 20X3: pagou R$ 175.000 em salários aos engenheiros.
 • 31 de março de 20X3: gastos de R$ 250.000 em projeto do duto e produção do modelo de teste.
-21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 
 • 15 de junho de 20X3: gastos de R$ 300.000 adicionais para  revisar o projeto de dutos para garantir que o produto
 pudesse ser introduzido no mercado.
@@ -334,7 +333,7 @@ De acordo com o Pronunciamento Técnico CPC 04 (R1) - Ativo  Intangível, pode-
 
 - **A)** o ativo intangível é identificável. ✅
 - **B)** o ativo intangível é mensurável com objetividade.
-- **C)** o ativo intangível deve ser amortizado. 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
+- **C)** o ativo intangível deve ser amortizado.
 - **D)** o goodwill é avaliado anualmente pelo valor de mercado.
 - **E)** o goodwill pode ser reavaliado.
 
@@ -376,8 +375,6 @@ de pagamento da sociedade empresária, em 31/12/X1 e em 31/12/X2, respectivamen
 Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
->
 > Trata-se de uma questão complexa que requer muita atenção com as datas e alguns detalhes. Vamos resolver ela por
 > partes.
 > Em 01/01/X0, uma instituição financeira adquiriu o direito de administrar a folha de pagamento de uma sociedade
@@ -427,7 +424,7 @@ consiste no(a):
 - **B)** custo de um ativo ou outro valor que substitua o custo, menos o seu valor residual; ✅
 - **C)** montante de caixa ou equivalente de caixa pago ou o valor justo de qualquer outra contraprestação dada para adquirir um ativo na data da sua aquisição ou construção;
 - **D)** valor que uma entidade obteria com a venda do ativo, após deduzir as despesas de venda, caso o ativo já tivesse a idade e a condição esperadas para o fim de sua vida útil;
-- **E)** valor pelo qual um ativo é reconhecido no balanço patrimonial após a dedução da amortização acumulada e da perda por desvalorização. 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
+- **E)** valor pelo qual um ativo é reconhecido no balanço patrimonial após a dedução da amortização acumulada e da perda por desvalorização.
 
 Gabarito: **B**
 
@@ -460,8 +457,6 @@ entidade, são geralmente contabilizados no Balanço Patrimonial como Ativo Inta
 Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
->
 > Segundo o CPC 04, “Marcas, títulos de publicações, listas de clientes e outros itens similares, gerados internamente,
 > não devem ser reconhecidos como ativos intangíveis”. Os equipamentos são ativos imobilizados. Logo, resta-nos, a
 > opção “B”.
@@ -497,7 +492,6 @@ Gabarito: **B**
 > usar ou vender o ativo intangível; e (opção E)
 > (f) capacidade de mensurar com confiabilidade os gastos atribuíveis ao ativo intangível durante seu desenvolvimento.
 > (opção D)
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 >
 > Gabarito: B
 
@@ -528,7 +522,6 @@ Gabarito: **C**
 > Errado. Esse é um exemplo de atividade de desenvolvimento.
 > A letra E está incorreta.
 > Errado. Esse é um exemplo de atividade de desenvolvimento.
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 
 ### Q14 · #4001474907 · FGV Fiscal de Tributos (Pref Niterói/RJ) 2015 · sem resposta
 
@@ -575,7 +568,6 @@ Gabarito: **A**
 > é o caso da questão.
 > - Um ativo intangível que atende ao critério legal-contratual é identificável mesmo se ele não puder ser transferido ou
 > separado da adquirida ou de outros direitos e obrigações. Por exemplo:
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 >
 > (a) (...);
 > (b) a adquirida possui e opera uma usina geradora de energia nuclear. A licença para operar essa usina é um ativo
@@ -678,7 +670,6 @@ Em 31/12/2012, o banco constatou que os funcionários da empresa não estavam ut
 que poderia ter retorno total de R$ 100.000,00 com a folha de pagamento nos anos remanescentes.
 Já em 31/12/2013, o banco realizou um novo estudo e verificou que, nos anos seguintes, poderia obter retorno total de R$
 80.000,00.
-21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 
 Em 31/12/2014, o valor contábil do direito era de
 
@@ -715,7 +706,6 @@ Gabarito: **B**
 > Amortização em 2014: 80.000 / 3 anos = 26.667
 > Valor contábil em 31/12/2014 = 80.000 – 26.667 = 53.333
 > Gabarito: B
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 
 ### Q18 · #983256072 · FGV Analista da Defensoria Pública - Analista Contábil (DPE RO) 2015 · sem resposta
 
@@ -762,9 +752,9 @@ Gabarito: **E**
 > como se trata de aquisição de Ativo Intangível, tal contabilização não se aplica.
 > b) $ 3.000.000,00 como intangível e $ 4.600.000,00 como goodwill;
 > Errado. O custo registrado na contabilidade da empresa vendedora não será contabilizado na empresa compradora.
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 >
 > c) $ 6.100.000,00 como investimento e $ 1.500.000,00 como despesa;
+> Errado. Não é caso de aquisição de investimento; mas, mesmo na hipótese de aquisição de investimento, o valor de
 > […]
 
 ### Q19 · #1721003358 · FGV Analista Judiciário - Contador (TJ GO) 2014 · sem resposta
@@ -806,7 +796,6 @@ Gabarito: **A**
 > Gabarito: A
 > Referências e links deste capítulo
 > 1 http://www.coca-colacompany.com/brands/all/
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -819,7 +808,6 @@ Gabarito: **A**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 21. 21. Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (
 
 ## Mapa de headings
 
@@ -827,7 +815,7 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
-| 1 | [[P2 - Contabilidade Avançada e de Custos#Mensuração Subsequente e Vida Útil (Definida vs Indefinida)]] | #1193451471 | PDF de um tema |
+| 1 | [[P2 - Contabilidade Avançada e de Custos#Mensuração Subsequente e Vida Útil (Definida vs Indefinida)]] | #1193451471 | curadoria |
 | 2 | [[P2 - Contabilidade Avançada e de Custos#Mensuração Subsequente e Vida Útil (Definida vs Indefinida)]] | #4000313739 | órgão+ano+p. |
 | 3 | [[P2 - Contabilidade Avançada e de Custos#Mensuração Subsequente e Vida Útil (Definida vs Indefinida)]] | #450620993 | órgão+ano+p. |
 | 4 | [[P2 - Contabilidade Avançada e de Custos#Mensuração Subsequente e Vida Útil (Definida vs Indefinida)]] | #4001725651 | órgão+ano+p. |

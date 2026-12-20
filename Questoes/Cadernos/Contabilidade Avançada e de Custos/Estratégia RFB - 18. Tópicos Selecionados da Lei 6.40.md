@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 960924384
 caderno: "Estratégia RFB · 18. Tópicos Selecionados da Lei 6.40"
 materia: Contabilidade Avançada e de Custos
@@ -19,7 +19,7 @@ Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/18. Tópicos Se
 
 Questões: 8. No mapa de headings: 8.
 
-## Descumprimento de Cláusulas Contratuais (*Covenants*) e Perdão (*Waiver*) (CPC 26, itens 74 e 75) (8)
+## Descumprimento de Cláusulas Contratuais (*Covenants*) e Perdão (*Waiver*) (CPC 26, itens 74 e 75) (6)
 
 ### Q1 · #4002154287 · FGV Técnico da Defensoria Pública - Técnico em Contabilidade - Classe A (DPE RO) 2025 · sem resposta
 
@@ -44,7 +44,6 @@ Gabarito: **B**
 > Quando a empresa empresta dinheiro ao sócio (Ativo), há uma regra de classificação rígida. Contudo, quando a
 > empresa toma um empréstimo do sócio (Passivo), voltamos à regra geral da contabilidade baseada no prazo de
 > exigibilidade. Você precisa estar alerta para não aplicar uma analogia que a lei não autoriza.
-> 18. Tópicos Selecionados da Lei 6.40476
 >
 > Para nunca mais errar esse tema, memorize a assimetria entre o Ativo e o Passivo na Lei das S.A.:
 > No Ativo (Art. 179, II): Adiantamentos ou empréstimos feitos pela companhia a diretores, acionistas ou coligadas (não
@@ -74,43 +73,9 @@ Gabarito: **B**
 > A letra E está incorreta.
 > […]
 
-### Q2 · #4002154544 · FGV Dica! Pare e pergunte: "O dinheiro está saindo ou entrando?". 2025 · sem resposta
-
-*Defensoria Pública do Estado de Rondônia* · p. 85
-
-Se a empresa empresta para o sócio (não usual): Não Circulante.
-Se a empresa pega emprestado do sócio: Olhe o prazo! (Se < 1 ano, é Circulante).
-18. Tópicos Selecionados da Lei 6.40476
-
-Analista da Defensoria Pública - Analista Contábil - Classe A (DPE RO)
-Em relação às notas explicativas, analise o que se afirma a seguir:
-I. cálculos de depreciação, amortização e exaustão
-II. constituição de provisões para encargos ou riscos
-III. ajustes para atender a perdas prováveis na realização de elementos do ativo
-De acordo com a Lei nº 6.404/76 e alterações, as notas explicativas devem indicar os critérios de avaliação que se afirma em
-
-- **A)** I, apenas.
-- **B)** I e II, apenas.
-- **C)** I e III, apenas.
-- **D)** II e III, apenas.
-- **E)** I, II e III. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Segundo a Lei nº 6.404/1976,
-> Art. 176, § 5º As notas explicativas devem: [...]
-> IV – indicar:
-> a) os principais critérios de avaliação dos elementos patrimoniais, especialmente estoques, dos cálculos de
-> depreciação, amortização e exaustão, de constituição de provisões para encargos ou riscos, e dos ajustes para
-> atender a perdas prováveis na realização de elementos do ativo;
-> Gabarito: E
-
 ### Q3 · #4002098833 · FGV Bacharel em Ciências Contábeis (CFC) 2025 · sem resposta
 
 *Conselho Federal de Contabilidade* · p. 86
-
-18. Tópicos Selecionados da Lei 6.40476
 
 Assinale a opção que contempla apenas componentes do Patrimônio Líquido, descritos na Lei nº 6.404/76 e alterações
 posteriores.
@@ -139,39 +104,6 @@ Gabarito: **C**
 > 2025
 > FGV
 > Tribunal de Contas do Estado de Roraima
-> 18. Tópicos Selecionados da Lei 6.40476
-
-### Q4 · #4002377284 · FGV Auditor Estadual de Controle - Contabilidade Pública e Finanças (CGE SP) 2025 · sem resposta
-
-*Controladoria-Geral do Estado de São Paulo* · p. 89
-
-Conforme o disposto no Art. 176 da Lei Federal nº 6.404/1976 (Lei das S.A.), em seu Capítulo XV (Exercício Social e
-Demonstrações Financeiras), assinale a opção que indica a demonstração financeira cuja elaboração e publicação é
-obrigatória para todas as companhias abertas, mas da qual a legislação dispensa as companhias fechadas que apresentarem,
-na data do balanço, um patrimônio líquido inferior a R$ 2.000.000,00 (dois milhões de reais).
-
-- **A)** Demonstração do Resultado do Exercício (DRE), que deve discriminar o lucro ou prejuízo líquido por ação do capital social.
-- **B)** Balanço Patrimonial (BP), que deve classificar as contas do ativo em ordem decrescente de grau de liquidez.
-- **C)** Demonstração dos Fluxos de Caixa (DFC), que segrega as alterações do saldo de caixa em, no mínimo, três fluxos: das operações, dos investimentos e dos financiamentos. 18. Tópicos Selecionados da Lei 6.40476 ✅
-- **D)** Demonstração de Lucros ou Prejuízos Acumulados (DLPA), que discrimina o saldo do início do período, os ajustes de exercícios anteriores e as transferências para reservas.
-- **E)** Demonstração do Valor Adicionado (DVA), que registra os elementos que contribuíram para a geração da riqueza e sua distribuição, como empregados, financiadores e acionistas.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Segundo a Lei n. 6.404/76,
-> Art. 176. Ao fim de cada exercício social, a diretoria fará elaborar, com base na escrituração mercantil da companhia,
-> as seguintes demonstrações financeiras, que deverão exprimir com clareza a situação do patrimônio da companhia e
-> as mutações ocorridas no exercício:
-> I - balanço patrimonial;
-> II - demonstração dos lucros ou prejuízos acumulados;
-> III - demonstração do resultado do exercício; e
-> IV – demonstração dos fluxos de caixa; e
-> V – se companhia aberta, demonstração do valor adicionado.
-> [...]
->  § 6º A companhia fechada com patrimônio líquido, na data do balanço, inferior a R$ 2.000.000,00 (dois milhões de
-> reais) não será obrigada à elaboração e publicação da demonstração dos fluxos de caixa.
-> Gabarito: C
 
 ### Q5 · #4001733941 · FGV Auditor de Controle Externo - Área Administrativa - Especialidade Contabilidade (TCE PA) 2024 · sem resposta
 
@@ -184,7 +116,7 @@ ativo realizável a longo prazo quando
 - **A)** envolvem valores considerados sem verificabilidade.
 - **B)** constituem negócios usuais na exploração do objeto da companhia. ✅
 - **C)** apresentam prazo de realização de até um ano a partir da data final do balanço.
-- **D)** apresentam prazo de realização no exercício social corrente ao da data final do balanço. 18. Tópicos Selecionados da Lei 6.40476
+- **D)** apresentam prazo de realização no exercício social corrente ao da data final do balanço.
 - **E)** têm por objeto bens corpóreos destinados à manutenção das atividades ou exercidos com essa finalidade.
 
 Gabarito: **B**
@@ -215,7 +147,6 @@ Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Segundo a Lei n. 6.404/76,
-> 18. Tópicos Selecionados da Lei 6.40476
 >
 > Art. 179. As contas serão classificadas do seguinte modo:
 >  VI – no intangível: os direitos que tenham por objeto bens incorpóreos destinados à manutenção da companhia ou
@@ -253,7 +184,6 @@ Gabarito: **D**
 > b. dos bens ou direitos destinados à venda, o preço líquido de realização mediante venda no mercado, deduzidos
 > os impostos e demais despesas necessárias para a venda, e a margem de lucro;
 > c. dos investimentos, o valor líquido pelo qual possam ser alienados a terceiros;
-> 18. Tópicos Selecionados da Lei 6.40476
 >
 > d. dos instrumentos financeiros, o valor que pode se obter em um mercado ativo, decorrente de transação não
 > compulsória realizada entre partes independentes; [...]
@@ -291,7 +221,6 @@ Gabarito: **B**
 > natureza, prazo e risco similares;
 > 2. o valor presente líquido dos fluxos de caixa futuros para instrumentos financeiros de natureza, prazo e
 > risco similares; ou
-> 18. Tópicos Selecionados da Lei 6.40476
 >
 > 3. o valor obtido por meio de modelos matemático-estatísticos de precificação de instrumentos financeiros.
 >
@@ -327,7 +256,75 @@ Gabarito: **B**
 > http://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2007/Lei/L11638.htm#art1
 > http://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2007/Lei/L11638.htm#art1
 > http://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2009/Lei/L11941.htm#art37
+> Os equivalentes de caixa são aplicações ou investimentos a curto prazo, de alta liquidez,
 > […]
+
+## Lei 6.404 e suas alterações (1)
+
+### Q2 · #4002154544 · FGV Dica! Pare e pergunte: "O dinheiro está saindo ou entrando?". 2025 · sem resposta
+
+*Defensoria Pública do Estado de Rondônia* · p. 85
+
+Se a empresa empresta para o sócio (não usual): Não Circulante.
+Se a empresa pega emprestado do sócio: Olhe o prazo! (Se < 1 ano, é Circulante).
+
+Analista da Defensoria Pública - Analista Contábil - Classe A (DPE RO)
+Em relação às notas explicativas, analise o que se afirma a seguir:
+I. cálculos de depreciação, amortização e exaustão
+II. constituição de provisões para encargos ou riscos
+III. ajustes para atender a perdas prováveis na realização de elementos do ativo
+De acordo com a Lei nº 6.404/76 e alterações, as notas explicativas devem indicar os critérios de avaliação que se afirma em
+
+- **A)** I, apenas.
+- **B)** I e II, apenas.
+- **C)** I e III, apenas.
+- **D)** II e III, apenas.
+- **E)** I, II e III. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo a Lei nº 6.404/1976,
+> Art. 176, § 5º As notas explicativas devem: [...]
+> IV – indicar:
+> a) os principais critérios de avaliação dos elementos patrimoniais, especialmente estoques, dos cálculos de
+> depreciação, amortização e exaustão, de constituição de provisões para encargos ou riscos, e dos ajustes para
+> atender a perdas prováveis na realização de elementos do ativo;
+> Gabarito: E
+
+## Demonstração de Fluxo de Caixa (CPC 03) (1)
+
+### Q4 · #4002377284 · FGV Auditor Estadual de Controle - Contabilidade Pública e Finanças (CGE SP) 2025 · sem resposta
+
+*Controladoria-Geral do Estado de São Paulo* · p. 89
+
+Conforme o disposto no Art. 176 da Lei Federal nº 6.404/1976 (Lei das S.A.), em seu Capítulo XV (Exercício Social e
+Demonstrações Financeiras), assinale a opção que indica a demonstração financeira cuja elaboração e publicação é
+obrigatória para todas as companhias abertas, mas da qual a legislação dispensa as companhias fechadas que apresentarem,
+na data do balanço, um patrimônio líquido inferior a R$ 2.000.000,00 (dois milhões de reais).
+
+- **A)** Demonstração do Resultado do Exercício (DRE), que deve discriminar o lucro ou prejuízo líquido por ação do capital social.
+- **B)** Balanço Patrimonial (BP), que deve classificar as contas do ativo em ordem decrescente de grau de liquidez.
+- **C)** Demonstração dos Fluxos de Caixa (DFC), que segrega as alterações do saldo de caixa em, no mínimo, três fluxos: das operações, dos investimentos e dos financiamentos. ✅
+- **D)** Demonstração de Lucros ou Prejuízos Acumulados (DLPA), que discrimina o saldo do início do período, os ajustes de exercícios anteriores e as transferências para reservas.
+- **E)** Demonstração do Valor Adicionado (DVA), que registra os elementos que contribuíram para a geração da riqueza e sua distribuição, como empregados, financiadores e acionistas.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo a Lei n. 6.404/76,
+> Art. 176. Ao fim de cada exercício social, a diretoria fará elaborar, com base na escrituração mercantil da companhia,
+> as seguintes demonstrações financeiras, que deverão exprimir com clareza a situação do patrimônio da companhia e
+> as mutações ocorridas no exercício:
+> I - balanço patrimonial;
+> II - demonstração dos lucros ou prejuízos acumulados;
+> III - demonstração do resultado do exercício; e
+> IV – demonstração dos fluxos de caixa; e
+> V – se companhia aberta, demonstração do valor adicionado.
+> [...]
+>  § 6º A companhia fechada com patrimônio líquido, na data do balanço, inferior a R$ 2.000.000,00 (dois milhões de
+> reais) não será obrigada à elaboração e publicação da demonstração dos fluxos de caixa.
+> Gabarito: C
 
 ## Mapa de headings
 
@@ -336,9 +333,9 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
 | 1 | [[P2 - Contabilidade Avançada e de Custos#Descumprimento de Cláusulas Contratuais (*Covenants*) e Perdão (*Waiver*) (CPC 26, itens 74 e 75)]] | #4002154287 | órgão+ano+p. |
-| 2 | [[P2 - Contabilidade Avançada e de Custos#Descumprimento de Cláusulas Contratuais (*Covenants*) e Perdão (*Waiver*) (CPC 26, itens 74 e 75)]] | #4002154544 | PDF de um tema |
+| 2 | [[P2 - Contabilidade Avançada e de Custos#- Lei 6.404 e suas alterações]] | #4002154544 | curadoria |
 | 3 | [[P2 - Contabilidade Avançada e de Custos#Descumprimento de Cláusulas Contratuais (*Covenants*) e Perdão (*Waiver*) (CPC 26, itens 74 e 75)]] | #4002098833 | órgão+ano+p. |
-| 4 | [[P2 - Contabilidade Avançada e de Custos#Descumprimento de Cláusulas Contratuais (*Covenants*) e Perdão (*Waiver*) (CPC 26, itens 74 e 75)]] | #4002377284 | PDF de um tema |
+| 4 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)]] | #4002377284 | curadoria |
 | 5 | [[P2 - Contabilidade Avançada e de Custos#Descumprimento de Cláusulas Contratuais (*Covenants*) e Perdão (*Waiver*) (CPC 26, itens 74 e 75)]] | #4001733941 | órgão+ano+p. |
 | 6 | [[P2 - Contabilidade Avançada e de Custos#Descumprimento de Cláusulas Contratuais (*Covenants*) e Perdão (*Waiver*) (CPC 26, itens 74 e 75)]] | #4001301341 | órgão+ano+p. |
 | 7 | [[P2 - Contabilidade Avançada e de Custos#Descumprimento de Cláusulas Contratuais (*Covenants*) e Perdão (*Waiver*) (CPC 26, itens 74 e 75)]] | #4001785003 | órgão+ano+p. |

@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 962206710
 caderno: "Estratégia RFB · 30. 24. Subvenção e Assistência Gove"
 materia: Contabilidade Avançada e de Custos
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB
 
 Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/30. 24. Subvenção e Assistência Gove.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 6. No mapa de headings: 1.
+Questões: 6. No mapa de headings: 6.
 
-## (sem heading) (5)
+## Subvenções (CPC 07) (5)
 
 ### Q1 · #1574300228 · FGV Técnico Superior Especializado - Ciências Contábeis (DPE RJ) 2014 · sem resposta
 
@@ -53,7 +53,6 @@ Gabarito: **C**
 > C – Receita Diferida – Subvenção (passivo)
 > D – Receita Diferida – Subvenção (passivo)
 > C – Outras Receitas
-> 30. 24. Subvenção e Assistência Governamentais conceitos, tratamento contábil, avaliação
 >
 > D – Caixa/bancos (Ativo)
 > C – Subvenção a pagar (Passivo)
@@ -88,38 +87,33 @@ Gabarito: **C**
 > devemos apropriar o valor da subvenção diretamente no resultado (veja que não é diretamente
 > no PL!!).
 > Agora vamos ver outro caso possível... imagine essa mesma situação (subvenção sem condições
+> impostas), mas agora o objeto é depreciável. Vamos imaginar que uma entidade recebeu um
 > […]
 
-### Q3 · #191668695 · FGV Assistente Legislativo - Especialidade: Técnico em Contabilidade (ALE-RO) 2018 · sem resposta
+### Q2 · #62076507 · FGV Contador (MP AL) 2018 · sem resposta
 
-*Assembleia Legislativa do Estado de Rondônia* · p. 20
+*Ministério Público do Estado de Alagoas* · p. 19
 
-Em 2017, uma entidade recebeu subvenções governamentais no valor de R$ 100.000,00.
-Assinale a opção que indica a classificação do valor no balanço patrimonial da entidade, em 31/12/2017, considerando que a
-entidade não pretende distribuir o valor como dividendos.
+Uma entidade recebeu uma subvenção governamental por meio de um terreno para uso em suas atividades. De acordo com o
+Pronunciamento Técnico CPC 07 (R1) - Subvenção e Assistência Governamentais, o terreno deve ser reconhecido pelo
 
-- **A)** Capital social.
-- **B)** Reserva de capital.
-- **C)** Reserva de lucros. ✅
-- **D)** Reserva legal.
-- **E)** Resultado de exercícios futuros.
+- **A)** custo.
+- **B)** custo histórico corrigido.
+- **C)** custo corrente de reposição.
+- **D)** valor justo. ✅
+- **E)** valor realizável líquido.
 
-Gabarito: **C**
+Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
-> Segundo o CPC 07,
-> 15B. Há situações em que é necessário que o valor da subvenção governamental não seja distribuído ou de qualquer
-> forma repassado aos sócios ou acionistas, fazendo-se necessária a retenção, após trânsito pela demonstração do
-> resultado, em conta apropriada de patrimônio líquido, para comprovação do atendimento dessa condição. Nessas
-> situações, tal valor, após ter sido reconhecido na demonstração do resultado, pode ser creditado à reserva própria, a
-> partir da conta de lucros ou prejuízos acumulados.
-> A reserva citada no CPC 07 é a reserva de incentivos fiscais, prevista pela Lei n. 6.404/76, senão vejamos:
-> Art. 195-A.  A assembleia geral poderá, por proposta dos órgãos de administração, destinar para a reserva de incentivos
-> fiscais a parcela do lucro líquido decorrente de doações ou subvenções governamentais para investimentos, que
-> poderá ser excluída da base de cálculo do dividendo obrigatório.
-> Gabarito: C
+> Nos termos do CPC 07,
+> 23. A subvenção governamental pode estar representada por ativo não monetário, como terrenos e outros, para uso da
+> entidade. Nessas circunstâncias, tanto esse ativo quanto a subvenção governamental devem ser reconhecidos pelo seu
+> valor justo. Apenas na impossibilidade de verificação desse valor justo é que o ativo e a subvenção governamental
+> podem ser registrados pelo valor nominal.
+> Gabarito: D
 
-### Q4 · #62128244 · FGV 30. 24. Subvenção e Assistência Governamentais conceitos, tratamento contábil, avaliação 2018 · sem resposta
+### Q4 · #62128244 · FGV Assembleia Legislativa do Estado de Rondônia 2018 · sem resposta
 
 *Assembleia Legislativa do Estado de Rondônia* · p. 20
 
@@ -175,7 +169,6 @@ Gabarito: **D**
 > contrapartida, exigir algo como, por exemplo, uma construção que beneficiará a população ou atenderá alguma
 > política pública (vide questão abaixo).
 > Gabarito: D
-> 30. 24. Subvenção e Assistência Governamentais conceitos, tratamento contábil, avaliação
 
 ### Q6 · #367059949 · FGV Analista de Desenvolvimento Econômico - Contador Corporativo (CODEMIG MG) 2015 · sem resposta
 
@@ -202,30 +195,36 @@ Gabarito: **C**
 > fábrica esse passivo vai sendo baixado em contrapartida a uma receita no resultado.
 > Gabarito: C
 
-## Subvenções (CPC 07) (1)
+## Reservas de Lucros (1)
 
-### Q2 · #62076507 · FGV Contador (MP AL) 2018 · sem resposta
+### Q3 · #191668695 · FGV Assistente Legislativo - Especialidade: Técnico em Contabilidade (ALE-RO) 2018 · sem resposta
 
-*Ministério Público do Estado de Alagoas* · p. 19
+*Assembleia Legislativa do Estado de Rondônia* · p. 20
 
-Uma entidade recebeu uma subvenção governamental por meio de um terreno para uso em suas atividades. De acordo com o
-Pronunciamento Técnico CPC 07 (R1) - Subvenção e Assistência Governamentais, o terreno deve ser reconhecido pelo
+Em 2017, uma entidade recebeu subvenções governamentais no valor de R$ 100.000,00.
+Assinale a opção que indica a classificação do valor no balanço patrimonial da entidade, em 31/12/2017, considerando que a
+entidade não pretende distribuir o valor como dividendos.
 
-- **A)** custo.
-- **B)** custo histórico corrigido.
-- **C)** custo corrente de reposição.
-- **D)** valor justo. ✅
-- **E)** valor realizável líquido.
+- **A)** Capital social.
+- **B)** Reserva de capital.
+- **C)** Reserva de lucros. ✅
+- **D)** Reserva legal.
+- **E)** Resultado de exercícios futuros.
 
-Gabarito: **D**
+Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
-> Nos termos do CPC 07,
-> 23. A subvenção governamental pode estar representada por ativo não monetário, como terrenos e outros, para uso da
-> entidade. Nessas circunstâncias, tanto esse ativo quanto a subvenção governamental devem ser reconhecidos pelo seu
-> valor justo. Apenas na impossibilidade de verificação desse valor justo é que o ativo e a subvenção governamental
-> podem ser registrados pelo valor nominal.
-> Gabarito: D
+> Segundo o CPC 07,
+> 15B. Há situações em que é necessário que o valor da subvenção governamental não seja distribuído ou de qualquer
+> forma repassado aos sócios ou acionistas, fazendo-se necessária a retenção, após trânsito pela demonstração do
+> resultado, em conta apropriada de patrimônio líquido, para comprovação do atendimento dessa condição. Nessas
+> situações, tal valor, após ter sido reconhecido na demonstração do resultado, pode ser creditado à reserva própria, a
+> partir da conta de lucros ou prejuízos acumulados.
+> A reserva citada no CPC 07 é a reserva de incentivos fiscais, prevista pela Lei n. 6.404/76, senão vejamos:
+> Art. 195-A.  A assembleia geral poderá, por proposta dos órgãos de administração, destinar para a reserva de incentivos
+> fiscais a parcela do lucro líquido decorrente de doações ou subvenções governamentais para investimentos, que
+> poderá ser excluída da base de cálculo do dividendo obrigatório.
+> Gabarito: C
 
 ## Mapa de headings
 
@@ -233,4 +232,9 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #1574300228 | curadoria |
 | 2 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #62076507 | órgão+ano+p. |
+| 3 | [[P2 - Contabilidade Avançada e de Custos#- Reservas de Lucros]] | #191668695 | curadoria |
+| 4 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #62128244 | curadoria |
+| 5 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #1543000947 | curadoria |
+| 6 | [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);]] | #367059949 | curadoria |

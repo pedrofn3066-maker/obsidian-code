@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 906085128
 caderno: "Estratégia RFB · 12. 25. Demonstrações Contábeis, obr"
 materia: Contabilidade Avançada e de Custos
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB
 
 Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/12. 25. Demonstrações Contábeis, obr.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 20. No mapa de headings: 18.
+Questões: 20. No mapa de headings: 20.
 
-## Questões Comentadas de Provas Anteriores (CPC 26) (16)
+## Questões Comentadas de Provas Anteriores (CPC 26) (15)
 
 ### Q1 · #1679694648 · FGV Analista Portuário - Contador (CODEBA) 2015 · sem resposta
 
@@ -55,7 +55,6 @@ Gabarito: **B**
 > “tupiniquins” a Demonstração da Posição Financeira continua (e continuará) sendo
 > denominada de Balanço Patrimonial.
 > Distinção entre circulante e não circulante
-> 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
 >
 > O CPC 26 determina que a entidade deve apresentar ativos circulantes e não circulantes, e
 > passivos circulantes e não circulantes, como grupos de contas separados no balanço
@@ -71,6 +70,7 @@ Gabarito: **B**
 > procedimento proporcionar informação confiável e mais relevante. A necessidade de
 > apresentação em base mista pode surgir quando a entidade tem diversos tipos de operações.
 > A Norma Internacional (IAS 1), em relação à nomenclatura dos grupos, utiliza os termos
+> “correntes” e “não correntes”. No Brasil, a legislação societária utiliza os termos
 > […]
 
 ### Q2 · #4001825867 · FGV Contador (Pref Caraguatatuba/SP) 2024 · sem resposta
@@ -78,7 +78,6 @@ Gabarito: **B**
 *Prefeitura de Caraguatatuba (SP)* · p. 40
 
 Em uma entidade, os passivos podem ser circulantes e não circulantes.
-12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
 
 De acordo com a NBC TG 26 (R5) – Apresentação das Demonstrações Contábeis, assinale a opção que indica um critério
 para que o passivo seja classificado como não circulante.
@@ -109,7 +108,6 @@ Gabarito: **D**
 > A letra D está correta.
 > Certo. Nesse caso, de fato, classificamos como passivo não circulante.
 > A letra E está incorreta.
-> 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
 >
 > Errado. Nesse caso classificamos como passivo circulante.
 
@@ -184,7 +182,6 @@ negócios.
 II. a descrição da natureza das operações da entidade e das suas principais atividades.
 III. o nome da entidade controladora e a entidade controladora do grupo em última instância.
 Está correto o que se afirma em
-12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
 
 - **A)** I, somente.
 - **B)** I e II, somente.
@@ -269,7 +266,6 @@ Gabarito: **E**
 > pressuposto da continuidade, a menos que a administração tenha intenção de liquidar a entidade ou cessar seus
 > negócios, ou ainda não possua uma alternativa realista senão a descontinuidade de suas atividades. Quando a
 > administração tiver ciência, ao fazer a sua avaliação, de incertezas relevantes relacionadas com eventos ou
-> 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
 >
 > condições que possam lançar dúvidas significativas acerca da capacidade da entidade continuar em operação
 > no futuro previsível, essas incertezas devem ser divulgadas. Quando as demonstrações contábeis não forem
@@ -307,7 +303,6 @@ Gabarito: **B**
 > A letra B está correta.
 > Certo.
 >
-> 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
 >
 > Segundo o CPC 26,
 >
@@ -341,47 +336,6 @@ Gabarito: **B**
 > dentro do qual a entidade poderá retificar a quebra de covenant contratual (reenquadramento nos índices de
 > endividamento e cobertura de juros, por exemplo) e durante o qual o credor não poderá exigir a liquidação imediata
 > do passivo em questão.
-
-### Q8 · #4001923248 · FGV Analista de Planejamento e Gestão Governamental - Ciências Contábeis (SMPOG Belo Horizonte/MG) 2023 · sem resposta
-
-*Prefeitura de Belo Horizonte (MG)* · p. 47
-
-De acordo com a NBC TG 26 (R5) – Apresentação das Demonstrações Contábeis, assinale a opção que indica a informação
-que pode ser apresentada tanto na Demonstração das Mutações do Patrimônio Líquido como nas Notas Explicativas.
-
-- **A)** O montante de dividendos reconhecidos como distribuição aos proprietários durante o período e o respectivo montante dos dividendos por ação. ✅
-- **B)** A conciliação do saldo no início e no final do período para cada componente do patrimônio líquido, demonstrando-se separadamente as mutações decorrentes do resultado líquido.
-- **C)** O resultado abrangente do período, sendo apresentado separadamente o montante total atribuível aos proprietários da entidade controladora e o montante correspondente à participação de não controladores.
-- **D)** Os efeitos da aplicação retrospectiva ou da reapresentação retrospectiva, reconhecidos de acordo com a NBC TG 23, para cada componente do patrimônio líquido.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> A letra A está correta.
-> Certo. Segundo o CPC 26,
-> 107. A entidade deve apresentar na demonstração das mutações do patrimônio líquido, ou nas notas explicativas,
-> o montante de dividendos reconhecidos como distribuição aos proprietários durante o período e o respectivo
-> montante por ação.
-> A letra B está incorreta.
-> Errado. Segundo o CPC 26,
-> A demonstração das mutações do patrimônio líquido inclui as seguintes informações: [...]
-> (d) para cada componente do patrimônio líquido, a conciliação do saldo no início e no final do período,
-> demonstrando-se separadamente (no mínimo) as mutações decorrentes:
-> (i) do resultado líquido; [...]
-> A letra C está incorreta.
-> Errado. Segundo o CPC 26,
-> A demonstração das mutações do patrimônio líquido inclui as seguintes informações:
-> 1. o resultado abrangente do período, apresentando separadamente o montante total atribuível aos
-> proprietários da entidade controladora e o montante correspondente à participação de não controladores; [...]
->
-> A letra D está incorreta.
-> Errado. Segundo o CPC 26,
-> Segundo o CPC 26,
-> A demonstração das mutações do patrimônio líquido inclui as seguintes informações: [...]
-> 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
->
-> (b) para cada componente do patrimônio líquido, os efeitos da aplicação retrospectiva ou da reapresentação
-> retrospectiva, reconhecidos de acordo com o CPC 23 [...]
 
 ### Q9 · #4001163575 · FGV Técnico da Fazenda Estadual (SEFAZ AM) 2022 · sem resposta
 
@@ -423,7 +377,7 @@ dão origem à divulgação separada de itens de receitas e despesas incluem as
 - **B)** Baixas de itens do ativo imobilizado.
 - **C)** Reestruturações das atividades da entidade e reversões de quaisquer provisões para gastos de reestruturação.
 - **D)** Reduções nos estoques ao seu valor realizável líquido e reversões de tais reduções.
-- **E)** Contraprestações pagas a prestadores de serviços. 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4 ✅
+- **E)** Contraprestações pagas a prestadores de serviços. ✅
 
 Gabarito: **E**
 
@@ -455,7 +409,6 @@ Gabarito: **E**
 > 2022
 > FGV
 > Tribunal Regional do Trabalho da Paraíba (13ª Região)
-> 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
 
 ### Q15 · #1984043849 · FGV Fiscal Tributário (Pref Osasco/SP) 2014 · sem resposta
 
@@ -553,7 +506,6 @@ Gabarito: **E**
 > [!quote]- Comentário do professor (Estratégia)
 > Segundo o CPC 26, a entidade deve apresentar na DMPL ou nas notas explicativas o montante de dividendos
 > reconhecidos como distribuição aos proprietários durante o período e o respectivo montante dos dividendos por ação.
-> 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
 >
 > Gabarito: Letra E
 
@@ -633,7 +585,7 @@ Nesse cenário, o CPC 26 (R1) orienta que a entidade:
 
 - **A)** aplicará o critério de reconhecimento e divulgará os desdobramentos de outro critério em notas explicativas;
 - **B)** aplicará o critério de reconhecimento e divulgará em notas explicativas a extensão da apresentação distorcida pelo critério de reconhecimento adotado;
-- **C)** aplicará o critério de reconhecimento definido pela administração como apropriado, conforme orientação dos auditores independentes; 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
+- **C)** aplicará o critério de reconhecimento definido pela administração como apropriado, conforme orientação dos auditores independentes;
 - **D)** poderá não aplicar o critério de reconhecimento e divulgará a opção pela política contábil adotada em notas explicativas; ✅
 - **E)** não poderá afirmar que suas demonstrações contábeis estão em conformidade com os Pronunciamentos Técnicos do CPC.
 
@@ -649,7 +601,6 @@ Gabarito: **D**
 > Gabarito: Letra D
 > Referências e links deste capítulo
 > 1 https://www.youtube.com/watch?v=PUZVhcBrgzQ
-> 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -662,9 +613,48 @@ Gabarito: **D**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
 
-## (sem heading) (2)
+## Apresentação das Demonstrações Contábeis (CPC 26) (3)
+
+### Q8 · #4001923248 · FGV Analista de Planejamento e Gestão Governamental - Ciências Contábeis (SMPOG Belo Horizonte/MG) 2023 · sem resposta
+
+*Prefeitura de Belo Horizonte (MG)* · p. 47
+
+De acordo com a NBC TG 26 (R5) – Apresentação das Demonstrações Contábeis, assinale a opção que indica a informação
+que pode ser apresentada tanto na Demonstração das Mutações do Patrimônio Líquido como nas Notas Explicativas.
+
+- **A)** O montante de dividendos reconhecidos como distribuição aos proprietários durante o período e o respectivo montante dos dividendos por ação. ✅
+- **B)** A conciliação do saldo no início e no final do período para cada componente do patrimônio líquido, demonstrando-se separadamente as mutações decorrentes do resultado líquido.
+- **C)** O resultado abrangente do período, sendo apresentado separadamente o montante total atribuível aos proprietários da entidade controladora e o montante correspondente à participação de não controladores.
+- **D)** Os efeitos da aplicação retrospectiva ou da reapresentação retrospectiva, reconhecidos de acordo com a NBC TG 23, para cada componente do patrimônio líquido.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A letra A está correta.
+> Certo. Segundo o CPC 26,
+> 107. A entidade deve apresentar na demonstração das mutações do patrimônio líquido, ou nas notas explicativas,
+> o montante de dividendos reconhecidos como distribuição aos proprietários durante o período e o respectivo
+> montante por ação.
+> A letra B está incorreta.
+> Errado. Segundo o CPC 26,
+> A demonstração das mutações do patrimônio líquido inclui as seguintes informações: [...]
+> (d) para cada componente do patrimônio líquido, a conciliação do saldo no início e no final do período,
+> demonstrando-se separadamente (no mínimo) as mutações decorrentes:
+> (i) do resultado líquido; [...]
+> A letra C está incorreta.
+> Errado. Segundo o CPC 26,
+> A demonstração das mutações do patrimônio líquido inclui as seguintes informações:
+> 1. o resultado abrangente do período, apresentando separadamente o montante total atribuível aos
+> proprietários da entidade controladora e o montante correspondente à participação de não controladores; [...]
+>
+> A letra D está incorreta.
+> Errado. Segundo o CPC 26,
+> Segundo o CPC 26,
+> A demonstração das mutações do patrimônio líquido inclui as seguintes informações: [...]
+>
+> (b) para cada componente do patrimônio líquido, os efeitos da aplicação retrospectiva ou da reapresentação
+> retrospectiva, reconhecidos de acordo com o CPC 23 [...]
 
 ### Q11 · #4001267059 · FGV Analista Judiciário - Área Administrativa - Contabilidade (Poder Judiciário da União) 2022 · sem resposta
 
@@ -684,8 +674,6 @@ de uma. Assinale-a.
 Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
->
 > Segundo o CPC 26,
 > 98. As circunstâncias que dão origem à divulgação separada de itens de receitas e despesas incluem:
 > (a) reduções nos estoques ao seu valor realizável líquido ou no ativo imobilizado ao seu valor recuperável, bem como
@@ -759,7 +747,6 @@ Gabarito: **E**
 > basicamente):
 > a) Hedge de Valor Justo;
 > b) Hedge de Fluxo de Caixa; e
-> 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
 >
 > c) Hedge de investimento líquido em operação no exterior.
 > Isso é abordado no CPC 48 – Instrumentos Financeiros.
@@ -797,7 +784,6 @@ Gabarito: **A**
 >
 > b) ganhos e perdas atuariais em planos de pensão com benefício definido;
 >
-> 12. 25. Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.4
 >
 > c) ganhos e perdas derivados de conversão de demonstrações contábeis de operações no exterior; [= efeito
 > cambial sobre investimentos no exterior;
@@ -838,9 +824,11 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 5 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (CPC 26)]] | #4001446090 | órgão+ano+p. |
 | 6 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (CPC 26)]] | #4001535619 | órgão+ano+p. |
 | 7 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (CPC 26)]] | #4001480448 | órgão+ano+p. |
-| 8 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (CPC 26)]] | #4001923248 | entre |
+| 8 | [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);]] | #4001923248 | curadoria |
 | 9 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (CPC 26)]] | #4001163575 | órgão+ano+p. |
 | 10 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (CPC 26)]] | #4001031669 | órgão+ano+p. |
+| 11 | [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);]] | #4001267059 | curadoria |
+| 12 | [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);]] | #4001267073 | curadoria |
 | 13 | [[P2 - Contabilidade Avançada e de Custos#Reclassificação (Reciclagem) para a DRE]] | #50545754 | órgão+ano+p. |
 | 14 | [[P2 - Contabilidade Avançada e de Custos#Reclassificação (Reciclagem) para a DRE]] | #1119398486 | órgão+ano+p. |
 | 15 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (CPC 26)]] | #1984043849 | órgão+ano+p. |

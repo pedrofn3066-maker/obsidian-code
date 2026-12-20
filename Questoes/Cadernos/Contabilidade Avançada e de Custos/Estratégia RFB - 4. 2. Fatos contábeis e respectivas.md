@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 929683186
 caderno: "Estratégia RFB · 4. 2. Fatos contábeis e respectivas"
 materia: Contabilidade Avançada e de Custos
@@ -62,7 +62,7 @@ fato contábil:
 - **A)** modificativo aumentativo;
 - **B)** modificativo diminutivo;
 - **C)** misto;
-- **D)** misto aumentativo; 4. 2. Fatos contábeis e respectivas variações patrimoniais
+- **D)** misto aumentativo;
 - **E)** permutativo. ✅
 
 Gabarito: **E**
@@ -105,7 +105,6 @@ A Fit Alimentos Saudáveis adquiriu em 30/06/14, da Farinhas & Farinhas, 5 kg de
 amêndoas e 3 kg de polvilho doce, sendo que cada um dos itens custaram R$35, R$480 e R$20, respectivamente. A data de
 vencimento da compra realizada pela Fit Alimentos era 30/07/14. No dia 02/08/14 o Contas a Pagar informou que não havia
 sido feito o pagamento a Farinha & farinhas, e que o mesmo estaria sujeito a multa de 10%. O Gerente Financeiro da Fit
-4. 2. Fatos contábeis e respectivas variações patrimoniais
 
 Alimentos solicitou que fosse realizado o pagamento no dia seguinte. As operações realizadas nos dias 30/06 e 03/08
 configuram, respectivamente, os fatos contábeis:
@@ -149,7 +148,6 @@ Gabarito: **A**
 > Errado. Trata-se de um fato misto diminutivo.
 > A letra C está incorreta.
 > Errado. Trata-se de um fato misto diminutivo.
-> 4. 2. Fatos contábeis e respectivas variações patrimoniais
 >
 > A letra D está incorreta.
 > Errado. Trata-se de um fato misto diminutivo.
@@ -194,7 +192,6 @@ Gabarito: **D**
 > Aumento de equipamentos (+ ativo); aumento de financiamento a pagar (+ passivo)
 > VI. Pagamento de fornecedores no valor do título de $3.000 com desconto ainda de $300 sobre o mesmo: fato misto
 > aumentativo
-> 4. 2. Fatos contábeis e respectivas variações patrimoniais
 >
 > Diminuição de obrigação a pagar junto a fornecedores (-passivo); diminuição das disponibilidades (-ativo); apropriação
 > de receita financeira pelo desconto obtido (+PL)

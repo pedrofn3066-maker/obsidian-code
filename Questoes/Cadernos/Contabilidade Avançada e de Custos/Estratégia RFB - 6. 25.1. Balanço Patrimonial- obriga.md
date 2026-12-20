@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 903469897
 caderno: "Estratégia RFB · 6. 25.1. Balanço Patrimonial- obriga"
 materia: Contabilidade Avançada e de Custos

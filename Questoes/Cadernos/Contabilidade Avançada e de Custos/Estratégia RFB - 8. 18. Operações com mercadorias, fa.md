@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 968037668
 caderno: "Estratégia RFB · 8. 18. Operações com mercadorias, fa"
 materia: Contabilidade Avançada e de Custos
@@ -48,7 +48,6 @@ Gabarito: **B**
 > Assim, temos:
 > Valor da aquisição (60 bonecas) 1.800,00
 > (+) Frete 120,00
-> 8. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 >
 > (=) Custo total 1.920,00 🡪 custo unitário = 32,00
 > O custo da estante para exposição, o custo com a publicidade e o custo com a arrumação para exposição são
@@ -77,7 +76,6 @@ Gabarito: **B**
 > Descontos Incondicionais Concedidos;
 > Impostos e contribuições sobre as vendas e serviços (ICMS, ISS, Cofins, PIS/Pasep)
 > Fatores que Alteram o Valor das Vendas
-> 8. 18. Operações com mercadorias, fatores que alteram valores de compra e venda, forma
 >
 > As vendas anuladas (devolução de vendas) representam todas as devoluções de vendas
 > ocorridas dentro do exercício social. Destaca-se que as devoluções de vendas de exercícios
@@ -85,6 +83,9 @@ Gabarito: **B**
 > O Abatimento sobre Venda representa os descontos que são concedidos posteriormente à
 > entrega dos produtos. Geralmente, decorrem por defeitos de qualidade, quantidade e de
 > transportes. Destaca-se que o abatimento é concedido após a emissão da nota fiscal. Assim, não
+> afeta a base de cálculo dos impostos.
+> Não confunda os descontos incondicionais (comerciais) com os descontos
+> condicionais (financeiros).
 > […]
 
 ## Mapa de headings

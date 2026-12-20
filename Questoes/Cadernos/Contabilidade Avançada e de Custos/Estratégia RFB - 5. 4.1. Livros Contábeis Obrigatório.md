@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 907175171
 caderno: "Estratégia RFB · 5. 4.1. Livros Contábeis Obrigatório"
 materia: Contabilidade Avançada e de Custos
@@ -46,7 +46,6 @@ Gabarito: **B**
 >
 > C - Caixa ... 90.000,00
 > BALANCETE DE VERIFICAÇÃO
-> 5. 4.1. Livros Contábeis Obrigatórios, 5. Balancete de verificação conceito, forma, apresenta
 >
 >
 > Gabarito: B
@@ -86,7 +85,6 @@ Gabarito: **E**
 > Lançamento de transferência:
 > D - Estoques
 > C - Despesa
-> 5. 4.1. Livros Contábeis Obrigatórios, 5. Balancete de verificação conceito, forma, apresenta
 >
 >
 > Dessa forma, a alternativa correta é a LETRA E.
@@ -130,7 +128,6 @@ Gabarito: **A**
 > reduzindo, o valor anteriormente registrado."
 > III - Segunda Fórmula: são os lançamentos que envolvem mais de uma conta a débito e apenas uma conta a crédito.
 > ERRADO. A Segunda Fórmula envolve 1 Débito e 2 ou mais Créditos.
-> 5. 4.1. Livros Contábeis Obrigatórios, 5. Balancete de verificação conceito, forma, apresenta
 >
 > Portanto, está correta apenas a Assertiva I.
 
@@ -249,6 +246,6 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 1 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Balancete de Verificação e Livros)]] | #4000779249 | órgão+ano+p. |
 | 2 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Balancete de Verificação e Livros)]] | #4000779238 | órgão+ano+p. |
 | 3 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Balancete de Verificação e Livros)]] | #1664361609 | órgão+ano+p. |
-| 4 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Balancete de Verificação e Livros)]] | #1193435933 | PDF de um tema |
+| 4 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Balancete de Verificação e Livros)]] | #1193435933 | curadoria |
 | 5 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Balancete de Verificação e Livros)]] | #4001371006 | órgão+ano+p. |
 | 6 | [[P2 - Contabilidade Avançada e de Custos#Questões Comentadas de Provas Anteriores (Balancete de Verificação e Livros)]] | #1177480181 | órgão+ano+p. |

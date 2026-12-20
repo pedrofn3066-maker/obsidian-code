@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 935515038
 caderno: "Estratégia RFB · 23. 7. Provisões, Passivos Contingen"
 materia: Contabilidade Avançada e de Custos
@@ -17,7 +17,7 @@ pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB
 
 Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/23. 7. Provisões, Passivos Contingen.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 44. No mapa de headings: 41.
+Questões: 44. No mapa de headings: 44.
 
 ## Casos Peculiares e Exemplos Oficiais do Apêndice do CPC 25 (11)
 
@@ -61,7 +61,6 @@ Gabarito: **E**
 > A provisão para reestruturação deve incluir somente os desembolsos diretos decorrentes da
 > reestruturação, que simultaneamente sejam:
 > a) necessariamente ocasionados pela reestruturação; e
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > b) não associados às atividades em andamento da entidade.
 > A provisão para reestruturação não inclui custos como:
@@ -74,6 +73,7 @@ Gabarito: **E**
 > Pessoal, esse tópico do CPC 25 não é muito explorado e se for exigido em sua prova não vai
 > passar da literalidade das disposições abaixo estudadas.
 > Para ficar mais interessante a aula e visualizarmos como ocorre na prática, inclui alguns
+> exemplos reais dessas informações divulgadas (não precisa ler se estiver “atucanado”).
 > […]
 
 ### Q9 · #4002451785 · FGV Consultor Legislativo - Especialidade: Assessoramento em Orçamentos (ALE-RO) 2026 · sem resposta
@@ -154,7 +154,6 @@ Divulgação em Notas Explicativas
 Sim
 Sim
 Não
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 - **A)** manter a provisão de R$ 50.000. ✅
 - **B)** diminuir a provisão para R$ 20.000.
@@ -188,7 +187,6 @@ II. mudanças na estrutura da administração.
 III. fechamento de locais de negócios de uma região.
 De acordo com o Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes são exemplos
 de eventos que podem se enquadrar na definição de reestruturação o que se afirma em
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 - **A)** I, somente.
 - **B)** I e II, somente.
@@ -220,7 +218,6 @@ Em 12 de dezembro de 2023, uma empresa decide encerrar uma divisão que fabricav
 2023, foi finalizado o plano detalhado de encerramento da divisão. Cartas foram enviadas aos clientes alertando-os para
 procurarem uma fonte alternativa de fornecimento e avisos de rescisão foram enviados ao pessoal da divisão.
 A empresa estima que terá 675 mil reais em gastos, detalhados em:
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 Considerando-se as informações apresentadas, a empresa deve reconhecer um montante de provisões de reestruturação de:
 
@@ -244,7 +241,6 @@ Gabarito: **C**
 > (c) investimento em novos sistemas e redes de distribuição.
 >
 > Assim, temos:
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 >
 > Observe que mesmo sendo provável, os investimentos em novos sistemas e redes de distribuição. Assim, o valor total a
@@ -290,7 +286,6 @@ Gabarito: **C**
 
 O governo de uma determinada jurisdição realizou mudanças na legislação relativas à tributação do ICMS. Como resultado
 dessas mudanças, uma entidade do setor comercial precisará oferecer treinamento para atualização de grande número de seus
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 empregados da área administrativa e de vendas para garantir a conformidade contínua com a legislação tributária. Até a data
 de encerramento do exercício, nenhum treinamento havia sido realizado.
@@ -331,7 +326,6 @@ cinco anos. Caso a sociedade empresária não faça a troca, ela é obrigada a p
 
 A sociedade empresária deveria trocar suas máquinas em 2015. O valor das máquinas era de R$ 500.000. Como a sociedade
 empresária não fez a troca, ela considera que o risco de ser autuada é muito alto.
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 Considerando apenas esse fato, assinale a opção que indica, em 31/12/2015, o total das provisões da Cia. X.
 
@@ -398,8 +392,6 @@ sobre as quais não cabem mais recursos é
 Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
->
 > Segundo o CPC 25,
 > Os ativos contingentes não são reconhecidos nas demonstrações contábeis, uma vez que pode tratar-se de
 > resultado que nunca venha a ser realizado. Porém, quando a realização do ganho é praticamente certa, então o
@@ -439,7 +431,6 @@ Gabarito: **B**
 > surgissem independentemente da reestruturação.
 > Sendo assim, apenas a opção “B” descreve um fato que deve ser levado em consideração na constituição da provisão
 > para reestruturação.
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > Gabarito: B
 
@@ -510,7 +501,6 @@ Gabarito: **E**
 > de benefícios econômicos, o ativo e o correspondente ganho são reconhecidos nas demonstrações contábeis
 > do período em que ocorrer a mudança de estimativa. Se a entrada de benefícios econômicos se tornar
 > provável, a entidade divulga o ativo contingente
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > Gabarito: E
 
@@ -539,8 +529,6 @@ Nesse caso, a companhia de turismo deve
 Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
->
 > A questão exige conhecimento sobre as provisões. Para resolver a questão devemos saber que:
 > i. Se a saída futura de recursos for provável, deve ser contabilizada a provisão e divulgada em nota explicativa.
 > ii. Se a saída for possível (mas não provável), não deve ser contabilizada, mas deve ser divulgada em nota explicativa.
@@ -566,7 +554,6 @@ Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Segundo o CPC 25,
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > 1. A entidade não deve reconhecer um ativo contingente.
 > 32. Os ativos contingentes surgem normalmente de evento não planejado ou de outros não esperados que dão
@@ -599,7 +586,6 @@ Gabarito: **D**
 > [!quote]- Comentário do professor (Estratégia)
 > 1 - O CPC 25 traz um quadro que resume a questão do reconhecimento e divulgação dos ativos contingentes.
 > Referido quadro foi adaptado para o nosso propósito:
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > O enunciado informou que não foi reconhecido/contabilizada, mas foi divulgado em notas explicativas. Trata-se de
 > um ativo contingente provável.
@@ -625,7 +611,6 @@ sendo então considerada provável. O valor da causa foi estipulado em R$ 10 mil
 calcula que a melhor estimativa de recuperação do crédito seja de R$ 6 milhões.
 De acordo com o CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes, a empresa deve proceder da seguinte
 forma:
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 - **A)** deixar de divulgar qualquer valor relacionado ao ativo contingente, uma vez que o caso não é considerado praticamente certo;
 - **B)** divulgar o ativo contingente nas notas explicativas, mencionando o valor de R$ 6 milhões como a melhor estimativa, sem reconhecer o valor no balanço patrimonial; ✅
@@ -667,7 +652,6 @@ Gabarito: **B**
 > Divulgação é exigida.
 > Nenhuma divulgação é
 > exigida.
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > Gabarito: B
 
@@ -699,7 +683,6 @@ Gabarito: **A**
 > necessário para a sua liquidação. Por contraste:
 > (a) as contas a pagar são passivos a pagar por conta de bens ou serviços fornecidos ou recebidos e que
 > tenham sido faturados ou formalmente acordados com o fornecedor
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > (b) os passivos derivados de apropriações por competência (accruals) são passivos a pagar por bens ou serviços
 > fornecidos ou recebidos, mas que não tenham sido pagos, faturados ou formalmente acordados com o fornecedor,
@@ -722,6 +705,7 @@ Gabarito: **A**
 > empregados da área administrativa e de vendas para garantir a conformidade contínua com a regulação bancária.
 > Na data do balanço, nenhum treinamento do pessoal havia sido feito.
 > Obrigação presente como resultado de evento passado que gera obrigação – Não há obrigação porque o evento
+> que gera a obrigação (treinamento para atualização) não foi realizado.
 > […]
 
 ### Q17 · #4002131433 · FGV Uma loja de computadores compra seu estoque de um fornecedor específico e os revende. Os computadores são vendidos 2025 · sem resposta
@@ -739,7 +723,6 @@ R$ 120.000,00.
 A loja estima, também, que 30% dos computadores irão apresentar defeitos menores e 10% defeitos maiores e o restante não
 irá apresentar problemas.
 Em janeiro de 2025, a loja deverá reconhecer e/ou evidenciar
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 - **A)** Passivo contingente de R$ 24.000,00.
 - **B)** Provisão para contingências de R$ 24.000,00.
@@ -771,7 +754,6 @@ Em março de 2025, uma empresa do setor de shopping center foi acionada na justi
 diferentes problemas no estacionamento. Na primeira causa, pede-se R$ 10.000 e os advogados da empresa julgaram que a
 perda é possível. Na segunda causa, pede-se R$ 12.000 e os advogados da empresa julgaram que a perda é provável. Já a
 perda da terceira causa, que pede R$ 15.000, foi julgada pelos advogados da empresa como remota.
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 Assinale a opção que indica a provisão para contingências relacionada às causas reconhecida no Balanço Patrimonial do
 shopping center
@@ -812,7 +794,6 @@ Cliente 3
 15.000
 Remota
 Não reconhece. Não divulga
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 - **A)** não deve ser reconhecido. ✅
 - **B)** deve ser reconhecido como receita.
@@ -854,8 +835,6 @@ descrição da natureza, as incertezas sobre o valor e um montante total de:
 Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
->
 > Logo, o montante total a ser divulgado é de R$ 628.000,00 (100 + 300 + 28 + 200)
 > Gabarito: D
 
@@ -881,7 +860,6 @@ Gabarito: **A**
 > Para questões de CPC 25 - Provisões, precisamos ter sempre esse esquema em mente:
 >
 >
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > A questão fala que a empresa foi acionada na justiça e é provável que ela terá perda, todavia, não foi possível
 > efetuarmos uma estimativa confiável da mensuração.  Vejam o que o CPC 25, nos apresenta:
@@ -989,7 +967,6 @@ reconhecido.
 Divulgação é exigida.
 Nenhuma divulgação é
 exigida.
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 Enunciado
 Em janeiro de 2026, a despesa com a provisão para reembolso foi de
@@ -1045,7 +1022,6 @@ Reparos de defeitos maiores = R$ 500.000 x 2% = R$
 Total = 50.000 + 10.000 = R$ 60.000
 Nenhuma provisão
 é reconhecida
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 de recursos deverá ocorrer dentro de três anos, e o valor da provisão foi calculado a valor presente, utilizando uma taxa de
 desconto de 10% ao ano.
@@ -1077,7 +1053,6 @@ Gabarito: **A**
 > financeira:
 > Despesa financeira ano 1 = R$ 620.000.000 x 10 % = R$ 62.000.000
 > D – Despesa Financeira (resultado 🡪 - PL)
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > C – Provisão para contingências (passivo) .... R$ 62.000.000
 > Enfim, o reconhecimento contábil subsequente no primeiro ano para essa provisão será: débito em despesa financeira
@@ -1154,7 +1129,6 @@ Gabarito: **B**
 > Risco possível e incerteza na confiabilidade da mensuração
 > 200.000
 > Não reconhece. Divulga.
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > Nesse caso, aplicamos o método do valor esperado.
 > Não terão defeito = 70% (não há provisão)
@@ -1195,7 +1169,6 @@ Gabarito: **A**
 *Prefeitura de Recife (PE)* · p. 73
 
 Uma loja vende celulares pelo preço de R$ 1.000,00.
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 Em julho de 2014, a loja vendeu trinta celulares, sendo metade à vista e o restante no cartão de crédito, cujo recebimento
 será em agosto. A loja oferece garantia de um ano sobre os aparelhos vendidos. Além disso, estima que cada celular que
@@ -1228,7 +1201,6 @@ Gabarito: **C**
 Texto de apoio 
 Em 31/12/2025, uma entidade apresentava, em seu Balanço Patrimonial, uma provisão para contingências de R$ 30.000,
 referente a uma causa na justiça.
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 Em janeiro de 2026, a entidade ganhou a causa.
 Enunciado
@@ -1256,7 +1228,6 @@ Gabarito: **A**
 > Passo 3 – Confrontar os dois valores (ano 2025 versus ano 2026)
 > Nesse caso, vamos ter uma diminuição de provisão de um ano para outro, logo na reversão da provisão há o
 > reconhecimento de um ganho (receita)! Assim, temos:
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > Ano 2025 > Ano 2026 = ganho líquido (receita)
 > Ganho líquido (receita) = 30.000 – 0 🡪 30.000
@@ -1273,7 +1244,7 @@ relacionadas à garantia dos produtos.
 Deste modo, a loja deve reconhecer, em 2024, em relação ao reconhecimento no exercício anterior
 
 - **A)** despesa financeira.
-- **B)** receita financeira. 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
+- **B)** receita financeira.
 - **C)** aumento no estoque.
 - **D)** reversão da provisão. ✅
 - **E)** ajuste de exercícios anteriores.
@@ -1303,7 +1274,7 @@ Assinale a opção que indica o lançamento contábil em 02/01/X0.
 - **A)** D- Despesa operacional R$10.000 C- Passivo contingente R$10.000
 - **B)** D- Despesa operacional R$10.000 C- Provisão para contingências R$10.000 ✅
 - **C)** D- Despesa operacional R$15.000 C- Provisão para contingências R$15.000
-- **D)** D- Despesa operacional R$15.000 C- Causa a pagar R$10.000 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25). C-Provisão para perdas R$5.000
+- **D)** D- Despesa operacional R$15.000 C- Causa a pagar R$10.000 C-Provisão para perdas R$5.000
 - **E)** Não deve haver contabilização
 
 Gabarito: **B**
@@ -1318,7 +1289,7 @@ Gabarito: **B**
 >
 > Gabarito: B
 
-## Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404) (7)
+## Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404) (10)
 
 ### Q7 · #4002454696 · FGV Analista Legislativo - Especialidade: Contabilidade (ALE-RO) 2026 · sem resposta
 
@@ -1367,7 +1338,6 @@ Rio de Janeiro. Metade dos passageiros entraram na justiça contra a companhia a
 indenização. Os advogados da companhia aérea e da empresa terceirizada estimaram, com confiabilidade e com base em sua
 experiência, que a perda era provável e de R$ 200.000. Do valor, 20% é de responsabilidade da companhia aérea e o restante
 da empresa terceirizada.
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 Em relação à causa, a companhia reconheceu uma provisão, para contingência, de
 
@@ -1390,12 +1360,45 @@ Gabarito: **B**
 > Passivo Contingente (Parte da terceirizada; apenas divulga em notas explicativas) = R$ 200.000 x 80% = R$ 160.000
 > Gabarito: B
 
+### Q22 · #4001462526 · FGV Contador (CGM Rio de Janeiro) 2023 · sem resposta
+
+*Controladoria-Geral do Município do Rio de Janeiro (RJ)* · p. 56
+
+Uma empresa foi processada por três supostas violações:
+
+(a) uso não autorizado de uma marca registrada e a reivindicação é de R$ 100 milhões;
+(b) não pagamento de uma gratificação a 2.000 empregados que foram demitidos, no montante de R$ 50 milhões; e
+(c) prejuízos ambientais causados pela deposição de resíduos no rio próximo à fábrica em que ambientalistas estão
+reivindicando danos e custos de despoluição do rio.
+Os advogados da empresa acreditam que nem todos os casos têm a mesma chance de ocorrerem e comunicou à empresa a
+seguinte avaliação:
+Ação 1: As chances desse processo são remotas.
+Ação 2: É provável que a empresa tenha que pagar os empregados demitidos, mas a melhor estimativa do montante seria de
+R$ 30 milhões.
+Ação 3: Não há nenhuma lei que obrigue uma entidade a pagar por tais danos, somente políticas ambientais da empresa e
+propagandas nas mídias (obrigação não formalizada), contudo, o valor dos danos não pode ser estimado com confiabilidade.
+Considerando as informações apresentadas, a empresa deve:
+
+- **A)** divulgar em notas explicativas todas as ações, sem a necessidade de provisionamento de valores;
+- **B)** provisionar a ação 2 no valor de R$ 50 milhões e divulgar em nota explicativa a ação 3;
+- **C)** provisionar a ação 2 no valor de R$ 50 milhões, sem a necessidade de divulgação em notas explicativas das ações 1 e 3;
+- **D)** provisionar a ação 2 no valor de R$ 30 milhões, divulgar em nota explicativa a ação 3 e para a ação 1 nenhuma divulgação é exigida; ✅
+- **E)** provisionar as ações 1 e 2 no valor de R$ 100 milhões e R$ 50 milhões, respectivamente, e para a ação 3 nenhuma divulgação é exigida.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Ação 1: Como as chances são remotas, não reconhece, nem divulga.
+> Ação 2: Como a saída é provável, reconhece uma provisão pela melhor estimativa (R$ 30 milhões).
+> Ação 3: Como o valor dos danos não pode ser estimado com confiabilidade, não reconhece a provisão, porém divulga
+> em notas explicativas, por se tratar de um passivo contingente.
+> Gabarito: D
+
 ### Q23 · #4001461108 · FGV Assistente Técnico de Regulação (AGENERSA) 2023 · sem resposta
 
 *AGENERSA - Agência Reguladora de Energia e Saneamento Básico do Estado do Rio de Janeiro* · p. 57
 
 Em relação às provisões, assinale a afirmativa correta.
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 - **A)** Apresentam valor ou prazo incertos. ✅
 - **B)** Derivam de eventos que irão ocorrer.
@@ -1409,6 +1412,99 @@ Gabarito: **A**
 > Segundo o CPC 25, as provisões são passivos de prazo ou valor incerto. Como são passivos, derivam de eventos
 > passados e podem ser classificadas no circulante ou no não circulante, a depender do prazo.
 > Gabarito: A
+
+### Q26 · #4001535636 · FGV Analista de Planejamento e Orçamento (Pref Rio de Janeiro/RJ) 2023 · sem resposta
+
+*Prefeitura de Rio de Janeiro (RJ)* · p. 60
+
+Em 20X3, a administração de uma empresa S/A aprovou o plano  de substituição de sua frota de caminhões, incluindo
+o  arrendamento de 53 caminhões, seguindo a estratégia de  acelerar a substituição de toda a frota por caminhões maiores
+e  de próxima geração, com menor consumo de combustível devido  à nova tecnologia do motor. A frota apresenta valor
+contábil de  R$ 220 milhões. Essa alteração no uso pretendido dos ativos  desencadeou uma revisão de impairment. Como
+resultado dessa revisão, a empresa identificou um valor justo de R$ 200 milhões, um valor em uso de R$ 180 milhões e um
+contrato oneroso de R$ 20 milhões.
+A partir das informações apresentadas, a empresa deve:
+
+- **A)** excluir a possibilidade de perda por impairment;
+- **B)** considerar um ganho no montante de R$ 20 milhões;
+- **C)** reconhecer uma provisão no passivo para o contrato oneroso; ✅
+- **D)** considerar o valor em uso como valor realizável líquido;
+- **E)** reconhecer os gastos de manutenção que serão realizados imediatamente antes da devolução do arrendamento como despesas.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo o CPC 25,
+>
+> Contrato oneroso é um contrato em que os custos inevitáveis de satisfazer as obrigações do contrato
+> excedem os benefícios econômicos que se esperam sejam recebidos ao longo do mesmo contrato.
+>
+> Se a entidade tiver um contrato oneroso, a obrigação presente de acordo com o contrato deve ser
+> reconhecida e mensurada como provisão.
+>
+>
+> Além disso, há o reconhecimento da perda por recuperabilidade de R$ 20 milhões, pois o valor contábil (R$ 220
+> milhões) é maior que o valor recuperável (R$ 200 milhões).
+>
+> Gabarito: C
+
+### Q27 · #4001396033 · FGV Fiscal de Rendas do Município (Pref Rio de Janeiro/RJ) 2023 · sem resposta
+
+*Prefeitura de Rio de Janeiro (RJ)* · p. 61
+
+Uma empresa construiu uma usina nuclear que foi concluída no final de 2022 a um custo de R$ 10.000. O valor presente
+estimado dos custos de desmontagem da usina e restauração do local pelos danos causados por sua construção ao final de
+sua vida útil de 25 anos é de R$ 980, que não está incluído no custo de construção de R$ 10.000. Além disso, haverá danos
+contínuos ao meio ambiente pelas emissões de vários poluentes ao longo da vida operacional da usina, que deverá exigir
+remediação nos próximos 25 anos, custando aproximadamente R$ 175 para cada ano de operação. A reparação decorrente de
+danos contínuos será realizada ao final da vida útil da usina. Assuma 10% de taxa de desconto.
+Nesse caso, considerando-se as informações apresentadas, a empresa deve contabilizar:
+
+- **A)** uma depreciação linear da usina nuclear no valor de R$ 400;
+- **B)** os juros da provisão de desmontagem da usina e restauração do local no valor de R$ 98 anualmente;
+- **C)** uma provisão de desmontagem da usina e restauração do local no valor de R$ 1.155;
+- **D)** uma provisão de desmontagem da usina e restauração do local no valor de R$ 980; ✅
+- **E)** uma provisão de desmontagem da usina e restauração do local no valor de R$ 175.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Essa questão explora duas frentes. A primeira refere-se ao custo do imobilizado, o qual inclui os custos de remoção, e
+> respectiva depreciação. Assim, temos:
+>
+> Custo do imobilizado = 10.000,00 + 980,00 = 10.980,00
+>
+> Depreciação = 10.980,00/25 anos = 439,20
+>
+> A segunda frente de exigência tomou como base o exemplo 2, do apêndice D do CPC 25, senão vejamos:
+>
+> Em 2000, uma entidade envolvida em atividades nucleares reconhece uma provisão para custos de
+> desmontagem de $300 milhões. A provisão é estimada usando a premissa de que a desmontagem irá ocorrer
+> daqui a um período de 60 a 70 anos. Entretanto, há a possibilidade de que a desmontagem não irá ocorrer daqui
+> até o período de 100 a 110 anos, e nesse caso o valor presente dos custos será significativamente reduzido.
+>
+>
+> A informação seguinte é divulgada: Uma provisão de $300 milhões foi reconhecida para custos de
+> desmontagem. Espera-se incorrer nesses custos entre 2060 e 2070; entretanto, há a possibilidade de que a
+> desmontagem não ocorrerá antes de 2100–2110. Se os custos fossem mensurados baseados na expectativa de
+> que eles não incorreriam até antes de 2100–2110, a provisão seria reduzida para $136 milhões. A provisão foi
+> estimada utilizando a tecnologia hoje existente, a preços correntes, é descontada utilizando a taxa de desconto
+> real de 2% a.a.
+>
+> Gabarito: D
+> A letra A está incorreta.
+> Errado. A depreciação é de R$ 439,20.
+> A letra B está incorreta.
+> Errado. Não se trata de juros, mas sim da taxa de desconto usada para trazer a valor presente a provisão.
+> A letra C está incorreta.
+> Errado. A provisão é de R$ 980,00.
+> A letra D está correta.
+> Certo. Exatamente. Trata-se do valor correto a ser provisionado, conforme exemplo acima descrito do CPC 25,
+> tomado como base.
+>
+> Gabarito: D
+> A letra E está incorreta.
+> Errado. A provisão é de R$ 980,00.
 
 ### Q31 · #4001072419 · FGV Agente de Tributos Estaduais - Administração e Finanças (SEFAZ BA) 2022 · sem resposta
 
@@ -1452,7 +1548,6 @@ Gabarito: **E**
 > gabarito definitivo para opção “E”.
 >
 > Gabarito: E
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 
 ### Q35 · #4001040791 · FGV Especialistas em Saúde - Contador (Pref Manaus/AM) 2021 · sem resposta
 
@@ -1500,7 +1595,6 @@ Gabarito: **E**
 > O que “mata” a questão é o seguinte trecho da “conversa”:
 > O processo já está em trâmite desde 2013 e ainda não há previsão para o julgamento final. Apesar de estimarem
 > desde o início que é mais provável que essa causa seja perdida [...]
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > Logo, seguindo as orientações do CPC 25, a empresa deveria ter reconhecido em 2013 uma provisão, pois é provável
 > que ela perca essa ação e, portanto, um passivo (não circulante) deve ser reconhecido.
@@ -1539,11 +1633,9 @@ Gabarito: **A**
 > A letra D está incorreta.
 > Errado. O descrito na opção está relacionado ao conceito de passivo contingente.
 > A letra E está incorreta.
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > Errado. As provisões são contabilizadas como passivo no balanço patrimonial. Além disso, são divulgadas em notas
 > explicativas.
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -1556,139 +1648,6 @@ Gabarito: **A**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
-
-## (sem heading) (3)
-
-### Q22 · #4001462526 · FGV Contador (CGM Rio de Janeiro) 2023 · sem resposta
-
-*Controladoria-Geral do Município do Rio de Janeiro (RJ)* · p. 56
-
-Uma empresa foi processada por três supostas violações:
-23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
-
-(a) uso não autorizado de uma marca registrada e a reivindicação é de R$ 100 milhões;
-(b) não pagamento de uma gratificação a 2.000 empregados que foram demitidos, no montante de R$ 50 milhões; e
-(c) prejuízos ambientais causados pela deposição de resíduos no rio próximo à fábrica em que ambientalistas estão
-reivindicando danos e custos de despoluição do rio.
-Os advogados da empresa acreditam que nem todos os casos têm a mesma chance de ocorrerem e comunicou à empresa a
-seguinte avaliação:
-Ação 1: As chances desse processo são remotas.
-Ação 2: É provável que a empresa tenha que pagar os empregados demitidos, mas a melhor estimativa do montante seria de
-R$ 30 milhões.
-Ação 3: Não há nenhuma lei que obrigue uma entidade a pagar por tais danos, somente políticas ambientais da empresa e
-propagandas nas mídias (obrigação não formalizada), contudo, o valor dos danos não pode ser estimado com confiabilidade.
-Considerando as informações apresentadas, a empresa deve:
-
-- **A)** divulgar em notas explicativas todas as ações, sem a necessidade de provisionamento de valores;
-- **B)** provisionar a ação 2 no valor de R$ 50 milhões e divulgar em nota explicativa a ação 3;
-- **C)** provisionar a ação 2 no valor de R$ 50 milhões, sem a necessidade de divulgação em notas explicativas das ações 1 e 3;
-- **D)** provisionar a ação 2 no valor de R$ 30 milhões, divulgar em nota explicativa a ação 3 e para a ação 1 nenhuma divulgação é exigida; ✅
-- **E)** provisionar as ações 1 e 2 no valor de R$ 100 milhões e R$ 50 milhões, respectivamente, e para a ação 3 nenhuma divulgação é exigida.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Ação 1: Como as chances são remotas, não reconhece, nem divulga.
-> Ação 2: Como a saída é provável, reconhece uma provisão pela melhor estimativa (R$ 30 milhões).
-> Ação 3: Como o valor dos danos não pode ser estimado com confiabilidade, não reconhece a provisão, porém divulga
-> em notas explicativas, por se tratar de um passivo contingente.
-> Gabarito: D
-
-### Q26 · #4001535636 · FGV Analista de Planejamento e Orçamento (Pref Rio de Janeiro/RJ) 2023 · sem resposta
-
-*Prefeitura de Rio de Janeiro (RJ)* · p. 60
-
-Em 20X3, a administração de uma empresa S/A aprovou o plano  de substituição de sua frota de caminhões, incluindo
-o  arrendamento de 53 caminhões, seguindo a estratégia de  acelerar a substituição de toda a frota por caminhões maiores
-e  de próxima geração, com menor consumo de combustível devido  à nova tecnologia do motor. A frota apresenta valor
-contábil de  R$ 220 milhões. Essa alteração no uso pretendido dos ativos  desencadeou uma revisão de impairment. Como
-resultado dessa revisão, a empresa identificou um valor justo de R$ 200 milhões, um valor em uso de R$ 180 milhões e um
-contrato oneroso de R$ 20 milhões.
-A partir das informações apresentadas, a empresa deve:
-
-- **A)** excluir a possibilidade de perda por impairment;
-- **B)** considerar um ganho no montante de R$ 20 milhões;
-- **C)** reconhecer uma provisão no passivo para o contrato oneroso; ✅
-- **D)** considerar o valor em uso como valor realizável líquido;
-- **E)** reconhecer os gastos de manutenção que serão realizados imediatamente antes da devolução do arrendamento como despesas.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Segundo o CPC 25,
->
-> Contrato oneroso é um contrato em que os custos inevitáveis de satisfazer as obrigações do contrato
-> excedem os benefícios econômicos que se esperam sejam recebidos ao longo do mesmo contrato.
->
-> Se a entidade tiver um contrato oneroso, a obrigação presente de acordo com o contrato deve ser
-> reconhecida e mensurada como provisão.
->
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
->
-> Além disso, há o reconhecimento da perda por recuperabilidade de R$ 20 milhões, pois o valor contábil (R$ 220
-> milhões) é maior que o valor recuperável (R$ 200 milhões).
->
-> Gabarito: C
-
-### Q27 · #4001396033 · FGV Fiscal de Rendas do Município (Pref Rio de Janeiro/RJ) 2023 · sem resposta
-
-*Prefeitura de Rio de Janeiro (RJ)* · p. 61
-
-Uma empresa construiu uma usina nuclear que foi concluída no final de 2022 a um custo de R$ 10.000. O valor presente
-estimado dos custos de desmontagem da usina e restauração do local pelos danos causados por sua construção ao final de
-sua vida útil de 25 anos é de R$ 980, que não está incluído no custo de construção de R$ 10.000. Além disso, haverá danos
-contínuos ao meio ambiente pelas emissões de vários poluentes ao longo da vida operacional da usina, que deverá exigir
-remediação nos próximos 25 anos, custando aproximadamente R$ 175 para cada ano de operação. A reparação decorrente de
-danos contínuos será realizada ao final da vida útil da usina. Assuma 10% de taxa de desconto.
-Nesse caso, considerando-se as informações apresentadas, a empresa deve contabilizar:
-
-- **A)** uma depreciação linear da usina nuclear no valor de R$ 400;
-- **B)** os juros da provisão de desmontagem da usina e restauração do local no valor de R$ 98 anualmente;
-- **C)** uma provisão de desmontagem da usina e restauração do local no valor de R$ 1.155;
-- **D)** uma provisão de desmontagem da usina e restauração do local no valor de R$ 980; ✅
-- **E)** uma provisão de desmontagem da usina e restauração do local no valor de R$ 175.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Essa questão explora duas frentes. A primeira refere-se ao custo do imobilizado, o qual inclui os custos de remoção, e
-> respectiva depreciação. Assim, temos:
->
-> Custo do imobilizado = 10.000,00 + 980,00 = 10.980,00
->
-> Depreciação = 10.980,00/25 anos = 439,20
->
-> A segunda frente de exigência tomou como base o exemplo 2, do apêndice D do CPC 25, senão vejamos:
->
-> Em 2000, uma entidade envolvida em atividades nucleares reconhece uma provisão para custos de
-> desmontagem de $300 milhões. A provisão é estimada usando a premissa de que a desmontagem irá ocorrer
-> daqui a um período de 60 a 70 anos. Entretanto, há a possibilidade de que a desmontagem não irá ocorrer daqui
-> até o período de 100 a 110 anos, e nesse caso o valor presente dos custos será significativamente reduzido.
-> 23. 7. Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).
->
->
-> A informação seguinte é divulgada: Uma provisão de $300 milhões foi reconhecida para custos de
-> desmontagem. Espera-se incorrer nesses custos entre 2060 e 2070; entretanto, há a possibilidade de que a
-> desmontagem não ocorrerá antes de 2100–2110. Se os custos fossem mensurados baseados na expectativa de
-> que eles não incorreriam até antes de 2100–2110, a provisão seria reduzida para $136 milhões. A provisão foi
-> estimada utilizando a tecnologia hoje existente, a preços correntes, é descontada utilizando a taxa de desconto
-> real de 2% a.a.
->
-> Gabarito: D
-> A letra A está incorreta.
-> Errado. A depreciação é de R$ 439,20.
-> A letra B está incorreta.
-> Errado. Não se trata de juros, mas sim da taxa de desconto usada para trazer a valor presente a provisão.
-> A letra C está incorreta.
-> Errado. A provisão é de R$ 980,00.
-> A letra D está correta.
-> Certo. Exatamente. Trata-se do valor correto a ser provisionado, conforme exemplo acima descrito do CPC 25,
-> tomado como base.
->
-> Gabarito: D
-> A letra E está incorreta.
-> Errado. A provisão é de R$ 980,00.
 
 ## Mapa de headings
 
@@ -1711,15 +1670,18 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 13 | [[P2 - Contabilidade Avançada e de Custos#Casos Peculiares e Exemplos Oficiais do Apêndice do CPC 25]] | #4002373231 | órgão+ano+p. |
 | 14 | [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]] | #4002311252 | órgão+ano+p. |
 | 15 | [[P2 - Contabilidade Avançada e de Custos#Provisão × passivo contingente × ativo contingente]] | #4002118888 | órgão+ano+p. |
-| 16 | [[P2 - Contabilidade Avançada e de Custos#Provisão × passivo contingente × ativo contingente]] | #4002121316 | entre |
-| 17 | [[P2 - Contabilidade Avançada e de Custos#Provisão × passivo contingente × ativo contingente]] | #4002131433 | entre |
+| 16 | [[P2 - Contabilidade Avançada e de Custos#Provisão × passivo contingente × ativo contingente]] | #4002121316 | curadoria |
+| 17 | [[P2 - Contabilidade Avançada e de Custos#Provisão × passivo contingente × ativo contingente]] | #4002131433 | curadoria |
 | 18 | [[P2 - Contabilidade Avançada e de Custos#Provisão × passivo contingente × ativo contingente]] | #4002154552 | órgão+ano+p. |
 | 19 | [[P2 - Contabilidade Avançada e de Custos#Provisão × passivo contingente × ativo contingente]] | #4002154553 | órgão+ano+p. |
 | 20 | [[P2 - Contabilidade Avançada e de Custos#Lançamentos]] | #4002154299 | órgão+ano+p. |
 | 21 | [[P2 - Contabilidade Avançada e de Custos#Casos Peculiares e Exemplos Oficiais do Apêndice do CPC 25]] | #4002154300 | órgão+ano+p. |
+| 22 | [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]] | #4001462526 | curadoria |
 | 23 | [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]] | #4001461108 | órgão+ano+p. |
 | 24 | [[P2 - Contabilidade Avançada e de Custos#Provisão × passivo contingente × ativo contingente]] | #4001418278 | órgão+ano+p. |
 | 25 | [[P2 - Contabilidade Avançada e de Custos#Métodos de Mensuração da Provisão (itens 36 a 41)]] | #4001382837 | órgão+ano+p. |
+| 26 | [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]] | #4001535636 | curadoria |
+| 27 | [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]] | #4001396033 | curadoria |
 | 28 | [[P2 - Contabilidade Avançada e de Custos#Casos Peculiares e Exemplos Oficiais do Apêndice do CPC 25]] | #4001480451 | órgão+ano+p. |
 | 29 | [[P2 - Contabilidade Avançada e de Custos#Provisão × passivo contingente × ativo contingente]] | #4001014024 | órgão+ano+p. |
 | 30 | [[P2 - Contabilidade Avançada e de Custos#Lançamentos]] | #4001031663 | órgão+ano+p. |
@@ -1734,6 +1696,6 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 39 | [[P2 - Contabilidade Avançada e de Custos#Provisão × passivo contingente × ativo contingente]] | #473157662 | órgão+ano+p. |
 | 40 | [[P2 - Contabilidade Avançada e de Custos#Métodos de Mensuração da Provisão (itens 36 a 41)]] | #450443688 | órgão+ano+p. |
 | 41 | [[P2 - Contabilidade Avançada e de Custos#Casos Peculiares e Exemplos Oficiais do Apêndice do CPC 25]] | #983301218 | órgão+ano+p. |
-| 42 | [[P2 - Contabilidade Avançada e de Custos#Casos Peculiares e Exemplos Oficiais do Apêndice do CPC 25]] | #1193389120 | entre |
+| 42 | [[P2 - Contabilidade Avançada e de Custos#Casos Peculiares e Exemplos Oficiais do Apêndice do CPC 25]] | #1193389120 | curadoria |
 | 43 | [[P2 - Contabilidade Avançada e de Custos#Casos Peculiares e Exemplos Oficiais do Apêndice do CPC 25]] | #1633824225 | órgão+ano+p. |
 | 44 | [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]] | #4001039844 | órgão+ano+p. |

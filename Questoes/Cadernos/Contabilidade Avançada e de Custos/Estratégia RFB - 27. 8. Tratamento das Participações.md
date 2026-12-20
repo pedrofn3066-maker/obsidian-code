@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 902500047
 caderno: "Estratégia RFB · 27. 8. Tratamento das Participações"
 materia: Contabilidade Avançada e de Custos
-questoes: 14
+questoes: 18
 banca: "FGV"
-bancas: {"FGV": 14}
+bancas: {"FGV": 18}
 ano_min: 2015
 ano_max: 2025
-fiscal_pct: 29
+fiscal_pct: 22
 fonte: "inbox/RFB/Contabilidade-Geral/md/27. 8. Tratamento das Participações.md"
 pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB - 27. 8. Tratamento das Participações]]"
 ---
@@ -17,7 +17,7 @@ pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB
 
 Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/27. 8. Tratamento das Participações.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 14. No mapa de headings: 12.
+Questões: 18. No mapa de headings: 16.
 
 ## (sem heading) (2)
 
@@ -35,7 +35,7 @@ controladores no balanço consolidado da investidora Alfa S.A. em 31/12/2023 dev
 - **A)** R$ 100.000,00.
 - **B)** R$ 310.000,00. ✅
 - **C)** R$ 760.000,00.
-- **D)** R$ 1.525.000,00. Investida % de participação de Alfa S.A. PL da investida em 31/12/2023 Kappa (controlada) 90 R$ 1.000.000,00 Sigma (controlada) 70 R$ 700.000,00 Zeta (coligada) 25 R$ 600.000,00 Delta (sem influência significativa) 15 R$ 900.000,00 27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
+- **D)** R$ 1.525.000,00. Investida % de participação de Alfa S.A. PL da investida em 31/12/2023 Kappa (controlada) 90 R$ 1.000.000,00 Sigma (controlada) 70 R$ 700.000,00 Zeta (coligada) 25 R$ 600.000,00 Delta (sem influência significativa) 15 R$ 900.000,00
 
 Gabarito: **B**
 
@@ -59,7 +59,7 @@ Gabarito: **B**
 > Portanto, o montante correto a ser registrado é de R$ 310.000.
 > Gabarito: B
 
-### Q12 · #1592167153 · FGV Analista Econômico Financeiro - Gestão Contábil (BANESTES) 2018 · sem resposta ⚠️ texto misturado
+### Q16 · #1592167153 · FGV Analista Econômico Financeiro - Gestão Contábil (BANESTES) 2018 · sem resposta ⚠️ texto misturado
 
 *Banco do Estado do Espírito Santo* · p. 33
 
@@ -68,7 +68,7 @@ capacidade de afetar esses retornos, diz-se que esse investidor:
 
 - **A)** é um financiador externo;
 - **B)** é membro do conselho;
-- **C)** tem influência significativa; PATRIMÔNIO LÍQUIDO R$ 8.500,00 R$ 5.200,00 Capital Social e Reservas R$ 8.500,00 R$ 5.200,00 TOTAL DO PASSIVO + PL R$ 18.000,00 R$ 7.600,00 27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
+- **C)** tem influência significativa; PATRIMÔNIO LÍQUIDO R$ 8.500,00 R$ 5.200,00 Capital Social e Reservas R$ 8.500,00 R$ 5.200,00 TOTAL DO PASSIVO + PL R$ 18.000,00 R$ 7.600,00
 - **D)** tem controle; ✅
 - **E)** tem poder.
 
@@ -81,7 +81,7 @@ Gabarito: **D**
 > sobre a investida.
 > Gabarito: D
 
-## 5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35) (12)
+## 5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35) (9)
 
 ### Q2 · #4001901158 · FGV Bacharel em Ciências Contábeis (CFC) 2024 · sem resposta
 
@@ -90,7 +90,6 @@ Gabarito: **D**
 De acordo com a NBC TG 36 (R3) – DEMONSTRAÇÕES CONSOLIDADAS, o investidor, independentemente da natureza de
 seu envolvimento com a investida, deve determinar se é controlador avaliando se controla a investida.
 Em relação ao controle, considere os itens a seguir:
-27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
 
 I. Poder sobre a investida.
 II. Exposição a, ou direitos sobre, retornos variáveis decorrentes de seu envolvimento com a investida.
@@ -130,53 +129,16 @@ Gabarito: **D**
 > capacidade de usar esse poder para afetar os retornos.
 > Gabarito: D
 > #VamosPraticar#
-> 27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
 >
 > 3.(FGV/Exame CFC/2024.1) As Cias Alfa e Beta apresentavam os seguintes balanços
 > patrimoniais em 31/12/2023:
 > Em 10/01/2024, a Cia Beta adquiriu terreno que pertencia à Cia Alfa, por R$280.000, à vista.
 > Assinale a opção que indica os valores de mensuração do terreno, em 31/01/2024, no balanço
 > patrimonial individual da Cia Beta e no balanço patrimonial consolidado, respectivamente.
+> a) R$250.000 e R$250.000.
+> b) R$250.000 e R$280.000.
+> c) R$280.000 e R$250.000.
 > […]
-
-### Q3 · #4002051195 · FGV Analista Legislativo - Área III - Direito Tributário, Tributação (CD) 2024 · sem resposta
-
-*Câmara dos Deputados* · p. 18
-
-De acordo com o Pronunciamento Técnico CPC 36 (R3) – Demonstrações Consolidadas, a entidade controladora que
-controla uma ou mais entidades deve apresentar as suas demonstrações consolidadas.
-O investidor controla a investida quando possui os seguintes atributos, com exceção de um. Assinale-o.
-
-- **A)** Poder sobre a investida.
-- **B)** Detenção de mais do que 50% das ações preferenciais. ✅
-- **C)** Capacidade de utilizar o seu poder sobre a investida para afetar o valor de seus retornos.
-- **D)** Direitos sobre retornos variáveis decorrentes de seu envolvimento com a investida.
-- **E)** Exposição a retornos variáveis decorrentes de seu envolvimento com a investida.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> 27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
->
-> Segundo a NBC TG 36,
-> 6. O investidor controla a investida quando está exposto a, ou tem direitos sobre, retornos variáveis decorrentes de
-> seu envolvimento com a investida e tem a capacidade de afetar esses retornos por meio de seu poder sobre a
-> investida.
-> 7. Assim, o investidor controla a investida se, e somente se, o investidor possuir todos os atributos seguintes:
-> (a) Poder sobre a investida;
-> (b) Exposição a, ou Direitos sobre, retornos variáveis decorrentes de seu envolvimento com a investida; e
-> (c) a capacidade de utilizar seu poder sobre a investida para afetar o valor de seus retornos.
-> Quanto à detenção de 50% das ações preferenciais, dois destaques são importantes:
-> Tipo de Ação: As ações preferenciais, em regra, não conferem direito a voto. Elas geralmente dão preferência no
-> recebimento de dividendos ou no reembolso do capital em caso de liquidação da empresa. O "poder", que é o
-> primeiro pilar do controle, está quase sempre associado às ações com direito a voto (ações ordinárias).
-> Critério Quantitativo vs. Qualitativo:  A definição de controle pelo CPC 36 abandonou uma regra puramente
-> quantitativa (como ter >50% das ações). O foco é na  análise qualitativa  dos três pilares (poder sobre a investida;
-> exposição oudireitos a retornos variáveis; e capacidade de usar o poder para afetar seus retornos). É possível ter
-> controle com menos de 50% dos votos e, em casos raros, não ter controle mesmo com mais de 50% dos votos (se
-> houver, por exemplo, um acordo de acionistas que dê o poder de decisão a outra parte).
-> Portanto, a detenção de ações preferenciais não é, de forma alguma, um atributo que define o controle.
-> Gabarito: B
 
 ### Q4 · #4001583655 · FGV Analista Legislativo - Contador (ALEP) 2024 · sem resposta
 
@@ -185,7 +147,6 @@ Gabarito: **B**
 As Cias A e B apresentavam os seguintes balanços patrimoniais em 31/12/2023:
 Assinale a opção que indica, respectivamente, o saldo, no balanço patrimonial consolidado, de Contas a receber,
 Investimentos, Contas a pagar e Capital Social.
-27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
 
 - **A)** zero; zero; zero; R$180.000. ✅
 - **B)** zero; R$60.000; zero; R$180.000.
@@ -210,7 +171,7 @@ Gabarito: **A**
 > Gabarito: A
 > #VamosPraticar#
 
-### Q5 · #4001328363 · FGV Auditor de Controle Externo - Ciências Contábeis (TCE ES) 2022 · sem resposta
+### Q8 · #4001328363 · FGV Auditor de Controle Externo - Ciências Contábeis (TCE ES) 2022 · sem resposta
 
 *Tribunal de Contas do Estado do Espírito Santo* · p. 24
 
@@ -248,7 +209,6 @@ Gabarito: **B**
 > E
 > Controle
 > F
-> 27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
 >
 > Cabe destacar que no controle conjunto nenhum investidor pode dirigir as atividades sem a cooperação dos demais.
 > Logo, nenhum investidor individualmente controla a investida. E se não há controle não há consolidação.
@@ -268,7 +228,7 @@ Gabarito: **B**
 > A letra D está incorreta.
 > A letra E está incorreta.
 
-### Q6 · #4001333863 · FGV Analista Econômico Financeiro - Gestão Contábil (BANESTES) 2023 · sem resposta
+### Q9 · #4001333863 · FGV Analista Econômico Financeiro - Gestão Contábil (BANESTES) 2023 · sem resposta
 
 *Banco do Estado do Espírito Santo* · p. 25
 
@@ -280,7 +240,6 @@ I. O caixa é de R$110.000.
 II. O investimento é de R$30.000.
 III. O terreno é de R$25.000.
 IV. O goodwill é de R$5.000.
-27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
 
 V. O capital social é de R$130.000.
 Está correto o que se afirma em
@@ -320,11 +279,10 @@ Gabarito: **B**
 > V. Errado. O capital social é de R$ 100 mil.
 > Cabe destacar, por fim, que na demonstração consolidada, o ágio mais-valia é reabsorvido pelos ativos que lhe deram
 > origem (nesse caso, os terrenos). Já o goodwill é transferido para o intangível.
-> 27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
 >
 > Gabarito: B
 
-### Q7 · #4001462530 · FGV Contador (CGM Rio de Janeiro) 2023 · sem resposta
+### Q10 · #4001462530 · FGV Contador (CGM Rio de Janeiro) 2023 · sem resposta
 
 *Controladoria-Geral do Município do Rio de Janeiro (RJ)* · p. 27
 
@@ -354,7 +312,7 @@ Gabarito: **B**
 > titular a capacidade de dirigir as atividades relevantes.
 > Gabarito: B
 
-### Q8 · #4001820744 · FGV Analista Legislativo - Contador (CD) 2023 · sem resposta
+### Q11 · #4001820744 · FGV Analista Legislativo - Contador (CD) 2023 · sem resposta
 
 *Câmara dos Deputados* · p. 27
 
@@ -366,7 +324,7 @@ Demonstrações Consolidadas, é correto afirmar que
 
 - **A)** as Cias. X e Y devem elaborar informações contábeis adicionais e publicar as demonstrações consolidadas em 31/12.
 - **B)** a Cia. X deve divulgar em nota explicativa que não é possível elaborar as demonstrações contábeis consolidadas, considerando a Cia. Y.
-- **C)** a Cia. X deve utilizar as demonstrações contábeis originais da Cia. Y e divulgar a defasagem em nota explicativa, de modo a publicar as demonstrações consolidadas em 30/11. 27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
+- **C)** a Cia. X deve utilizar as demonstrações contábeis originais da Cia. Y e divulgar a defasagem em nota explicativa, de modo a publicar as demonstrações consolidadas em 30/11.
 - **D)** a Cia. Y deve elaborar informações contábeis adicionais de mesma data que as demonstrações contábeis da Cia. X, de modo a publicar as demonstrações consolidadas em 30/11. ✅
 - **E)** a Cia. X deve elaborar informações contábeis adicionais de mesma data que as demonstrações contábeis da Cia. Y, de modo a publicar as demonstrações consolidadas em 31/01.
 
@@ -384,7 +342,7 @@ Gabarito: **D**
 > Gabarito: D
 > #VamosPraticar#
 
-### Q9 · #4001161015 · FGV Técnico de Arrecadação de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+### Q13 · #4001161015 · FGV Técnico de Arrecadação de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
 
 *Secretaria de Estado da Fazenda do Amazonas* · p. 29
 
@@ -408,7 +366,6 @@ Gabarito: **B**
 > % de participação = 16/20 = 0,8 (80%)
 > Passo 2 – Apurar o lucro da transação intragrupo e aplicar o percentual
 > Lucro = 20.000 – 12.000 = 8.000
-> 27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
 >
 > Percentual (lucro realizado) =  8.000 x 80% = 6.400
 > Passo 3 – Apurar o lucro não realizado
@@ -420,7 +377,7 @@ Gabarito: **B**
 > 16.000,00 + 3.200,00 = 19.200,00
 > Gabarito: B
 
-### Q10 · #4001161032 · FGV Técnico de Arrecadação de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+### Q14 · #4001161032 · FGV Técnico de Arrecadação de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
 
 *Secretaria de Estado da Fazenda do Amazonas* · p. 30
 
@@ -440,7 +397,6 @@ Gabarito: **A**
 > [!quote]- Comentário do professor (Estratégia)
 > Questão que ilustra o cuidado que devemos ter na interpretação do que está sendo solicitado. Observe que o
 > examinador solicita o resultado apurado com a venda do terreno na DRE da Cia Y.
-> 27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
 >
 > Na Cia Y, temos apenas um fato permutativo:
 > D – Terreno
@@ -454,7 +410,240 @@ Gabarito: **A**
 > (intragrupo), o qual deve ser eliminado.
 > Gabarito: A
 
-### Q11 · #4001064621 · FGV Analista Judiciário - Área Apoio Especializado - Contabilidade (TJDFT) 2022 · sem resposta
+### Q17 · #1679136010 · FGV Analista Portuário - Contador (CODEBA) 2015 · sem resposta
+
+*Companhia das Docas do Estado da Bahia* · p. 34
+
+Em 31/12/2015, a Cia. Alfa possuía 80% de participação na Cia. Beta.
+As sociedades empresárias apresentavam o seguinte Balanço Patrimonial nesta data:
+De acordo com Pronunciamento Técnico CPC 36- Demonstrações Consolidadas em 31/12/2015, assinale a opção que indica
+o valor do Patrimônio Líquido Consolidado:
+
+- **A)** R$ 50.000.
+- **B)** R$ 70.000. ✅
+- **C)** R$ 80.000.
+- **D)** R$ 100.000.
+- **E)** R$ 150.000.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Pessoal, nesse tipo de questão basta somar o PL das entidades e diminuir o valor do investimento. Simples assim!
+> Patrimônio Líquido Consolidado = 100.000 + 50.000 − 80.000 = 70.000
+>
+> Gabarito: B
+
+## CPC 36 - Demonstrações Consolidadas (6)
+
+### Q3 · #4002051195 · FGV Analista Legislativo - Área III - Direito Tributário, Tributação (CD) 2024 · sem resposta
+
+*Câmara dos Deputados* · p. 18
+
+De acordo com o Pronunciamento Técnico CPC 36 (R3) – Demonstrações Consolidadas, a entidade controladora que
+controla uma ou mais entidades deve apresentar as suas demonstrações consolidadas.
+O investidor controla a investida quando possui os seguintes atributos, com exceção de um. Assinale-o.
+
+- **A)** Poder sobre a investida.
+- **B)** Detenção de mais do que 50% das ações preferenciais. ✅
+- **C)** Capacidade de utilizar o seu poder sobre a investida para afetar o valor de seus retornos.
+- **D)** Direitos sobre retornos variáveis decorrentes de seu envolvimento com a investida.
+- **E)** Exposição a retornos variáveis decorrentes de seu envolvimento com a investida.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo a NBC TG 36,
+> 6. O investidor controla a investida quando está exposto a, ou tem direitos sobre, retornos variáveis decorrentes de
+> seu envolvimento com a investida e tem a capacidade de afetar esses retornos por meio de seu poder sobre a
+> investida.
+> 7. Assim, o investidor controla a investida se, e somente se, o investidor possuir todos os atributos seguintes:
+> (a) Poder sobre a investida;
+> (b) Exposição a, ou Direitos sobre, retornos variáveis decorrentes de seu envolvimento com a investida; e
+> (c) a capacidade de utilizar seu poder sobre a investida para afetar o valor de seus retornos.
+> Quanto à detenção de 50% das ações preferenciais, dois destaques são importantes:
+> Tipo de Ação: As ações preferenciais, em regra, não conferem direito a voto. Elas geralmente dão preferência no
+> recebimento de dividendos ou no reembolso do capital em caso de liquidação da empresa. O "poder", que é o
+> primeiro pilar do controle, está quase sempre associado às ações com direito a voto (ações ordinárias).
+> Critério Quantitativo vs. Qualitativo:  A definição de controle pelo CPC 36 abandonou uma regra puramente
+> quantitativa (como ter >50% das ações). O foco é na  análise qualitativa  dos três pilares (poder sobre a investida;
+> exposição oudireitos a retornos variáveis; e capacidade de usar o poder para afetar seus retornos). É possível ter
+> controle com menos de 50% dos votos e, em casos raros, não ter controle mesmo com mais de 50% dos votos (se
+> houver, por exemplo, um acordo de acionistas que dê o poder de decisão a outra parte).
+> Portanto, a detenção de ações preferenciais não é, de forma alguma, um atributo que define o controle.
+> Gabarito: B
+
+### Q5 · #7306976449 · FGV CM São Paulo 2024 · sem resposta
+
+*Consultor* · p. 20
+
+A Cia X tem participação de 80% da Cia Y. Na
+consolidação das demonstrações contábeis, o seguinte item deve ser incluído:
+
+- **A)** o valor da participação societária da Cia X na Cia Y.
+- **B)** os saldos das contas a receber e a pagar entre as Cias X e Y.
+- **C)** a participação dos acionistas não controladores da Cia Y. ✅
+- **D)** as parcelas dos lucros do exercício ainda não realizada resultante de negócios entre as Cias X e Y.
+- **E)** a parcela do acréscimo do ativo não circulante decorrente de transações entre as Cias X e Y.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Essa questão tomou como base as disposições da legislação societária. Segundo a Lei n.
+> 6.404/76,
+> Art. 250. Das demonstrações financeiras consolidadas serão excluídas:
+> I - as participações de uma sociedade em outra; [opção A e E]
+> II - os saldos de quaisquer contas entre as sociedades; [opção B]
+> III – as parcelas dos resultados do exercício, dos lucros ou prejuízos acumulados e do custo de
+> estoques ou do ativo não circulante que corresponderem a resultados, ainda não realizados, de
+> negócios entre as sociedades. [opção D]
+> § 1º A participação dos acionistas não controladores no patrimônio líquido e no lucro do
+> exercício será destacada, respectivamente, no balanço patrimonial e na demonstração do
+> resultado do exercício.
+>  § 2º A parcela do custo de aquisição do investimento em controlada, que não for absorvida na
+> consolidação, deverá ser mantida no ativo não circulante, com dedução da provisão adequada
+> para perdas já comprovadas, e será objeto de nota explicativa.
+> § 3º O valor da participação que exceder do custo de aquisição constituirá parcela destacada
+> dos resultados de exercícios futuros até que fique comprovada a existência de ganho efetivo.
+> § 4º Para fins deste artigo, as sociedades controladas, cujo exercício social termine mais de 60
+> (sessenta) dias antes da data do encerramento do exercício da companhia, elaborarão, com
+> observância das normas desta Lei, demonstrações financeiras extraordinárias em data
+> compreendida nesse prazo.
+> Logo, a participação dos acionistas não controladores deve ser incluída.
+
+### Q6 · #7916675568 · FGV Pref. SJC 2024 · sem resposta
+
+*Analista* · p. 21
+
+Em 31/12/2022, as Cias Rosa e Vermelho apresentavam os
+seguintes balanços patrimoniais:
+
+Em janeiro de 2023, a Cia Rosa adquiriu 100% de participação na Cia Vermelho por R$50.000.
+O patrimônio líquido apresentado no Balanço Patrimonial Consolidado, após a compra, é de
+
+- **A)** R$130.000. ✅
+- **B)** R$155.000.
+- **C)** R$165.000.
+- **D)** R$170.000.
+- **E)** R$180.000.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Observe que o PL da controlada era de R$ 25.000,00. Porém, a controladora pagou R$
+> 50.000,00. Assim, devemos deduzir esses 50.000,00 e somar os 25.000,00 (investimento).
+> PL Consolidado = PL controladora + PL controlada – Investimento (participação)
+> PL Consolidado = 130 + 25 – (50 – 25) = 130 + 25 – 25 = 130
+> Outra forma de observar é o fato de que não há valor a ser incluído da participação dos não
+> controladores, pois a controladora adquiriu 100% da controlada (130 + 0 = 130).
+
+### Q7 · #7529409495 · FGV TJ-RR 2024 · sem resposta
+
+*Analista* · p. 22
+
+A Cia X possui 100% de participação na Cia Y. Nas
+demonstrações contábeis individuais da Cia X, em 31/12/2023, havia o reconhecimento de
+“Empréstimos concedidos à Cia Y” de R$20.000. Já nas demonstrações contábeis individuais da
+Cia Y em 31/12/2023, havia o reconhecimento de “Empréstimos a pagar à Cia X” de R$20.000.
+No entanto, as duas contas não eram apresentadas nas demonstrações consolidadas.
+Pode-se deduzir que a não inclusão no Balanço Consolidado acontece porque
+
+- **A)** representam contas intragrupo. ✅
+- **B)** a soma das duas contas é zero.
+- **C)** o fato não é relevante.
+- **D)** o empréstimo contraído já foi pago.
+- **E)** os valores são considerados imateriais
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A questão aborda um dos princípios mais fundamentais da contabilidade de consolidação.
+> Vamos reforçar o porquê de a alternativa A ser a resposta certa.
+> O Princípio da Entidade Única
+> O objetivo das demonstrações financeiras consolidadas é apresentar a Cia X e a Cia Y (o grupo)
+> como se fossem uma única entidade econômica.
+> Pense nisso da seguinte forma: você pode transferir dinheiro do seu bolso esquerdo para o seu
+> bolso direito. Na sua contabilidade pessoal, você não registraria que seu "bolso esquerdo" tem
+> um valor a receber e seu "bolso direito" tem uma dívida. Para você, como uma entidade única,
+> seu patrimônio total não mudou; o dinheiro apenas mudou de lugar.
+> É exatamente o mesmo princípio aqui:
+> Do ponto de vista da Cia X (individual): Ela tem um direito a receber (ativo) de R$ 20.000.
+> Do ponto de vista da Cia Y (individual):  Ela tem uma obrigação a pagar (passivo) de R$
+> 20.000.
+> Do ponto de vista do Grupo Consolidado (entidade única): A "entidade única" não pode dever
+> dinheiro a si mesma. O "ativo" da Cia X e o "passivo" da Cia Y são as duas faces da mesma
+> moeda interna.
+> a. Certo. Este é o motivo técnico. A eliminação é necessária porque são saldos resultantes de
+> transações entre empresas do mesmo grupo econômico (intragrupo ou intercompanhia). Para
+> que o balanço consolidado reflita apenas as transações com terceiros (externos ao grupo), essas
+> contas internas são canceladas uma contra a outra.
+> b. Errado. Isto é uma consequência da eliminação, não a causa. O cancelamento de um ativo
+> contra um passivo de mesmo valor resulta em zero, mas a razão para o cancelamento é a
+> natureza das contas, não o resultado matemático.
+> c. Errado. A regra de eliminação de saldos intragrupo se aplica independentemente do valor.
+> Seja R$ 20.000 ou R$ 20 milhões, o princípio é o mesmo e a eliminação é obrigatória. Não é
+> uma questão de relevância ou materialidade.
+> d. Errado. Isto contradiz o enunciado, que afirma que os saldos existiam nos balanços individuais
+> em 31/12/2023, indicando que a dívida estava ativa naquela data.
+> e. Errado. Idem C
+> Portanto, a não inclusão ocorre porque as contas são  intragrupo, e a consolidação busca
+> apresentar o grupo como uma entidade única, eliminando todas as transações internas.
+
+### Q12 · #7012455519 · FGV Pref. BH 2023 · sem resposta
+
+*Analista* · p. 28
+
+A Cia. A tem participação de 90% na Cia. B. Na elaboração
+das demonstrações financeiras consolidadas devem ser incluídos os seguintes fatos:
+
+- **A)** os saldos de contas entre as Cias A e B.
+- **B)** as participações de uma sociedade em outra.
+- **C)** as parcelas dos lucros ou prejuízos acumulados ainda não realizados de negócios entre as Cias A e B.
+- **D)** a participação dos acionistas não controladores no patrimônio líquido e no lucro do exercício. ✅
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Segundo a Lei n. 6.404/76,
+> Art. 250. Das demonstrações financeiras consolidadas serão excluídas:
+> I - as participações de uma sociedade em outra; [opção B]
+> II - os saldos de quaisquer contas entre as sociedades; [opção A]
+> III – as parcelas dos resultados do exercício, dos lucros ou prejuízos acumulados e do custo de
+> estoques ou do ativo não circulante que corresponderem a resultados, ainda não realizados, de
+>
+> negócios entre as sociedades. [opção C]
+> § 1º A participação dos acionistas não controladores no patrimônio líquido e no lucro do
+> exercício será destacada, respectivamente, no balanço patrimonial e na demonstração do
+> resultado do exercício. [opção D]
+
+### Q18 · #231403277 · FGV Analista de Gestão - Especialidade: Contador (COMPESA PE) 2016 · sem resposta
+
+*Companhia Pernambucana de Saneamento* · p. 35
+
+Em 31/12/X0 a Cia. Alfa tinha 80% de participação da Cia. Beta.
+Os balanços patrimoniais da Cia. Alfa e da Cia. Beta, em 31/12/X0, eram os seguintes:
+No ano X1 a Cia. Beta vendeu o terreno para a Cia. Alfa por R$ 1.500,00, a prazo.
+Assinale a opção que indica o valor total do Patrimônio Líquido Consolidado, em 31/12/X1, considerando apenas essa
+operação.
+
+- **A)** R$ 1.000,00.
+- **B)** R$ 1.200,00.
+- **C)** R$ 1.400,00. ✅
+- **D)** R$ 1.500,00.
+- **E)** R$ 2.200,00.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Patrimônio Líquido Consolidado = 1.200 + 1.000 − 800 = 1.400
+> Ah, professor, e essa informação do terreno? Basicamente, não interessa, pois essa transação intragrupo é eliminada na
+> consolidação. Segundo o CPC 36, os resultados decorrentes de transações intragrupo que sejam reconhecidos em
+>
+> ativos, tais como estoques e ativos fixos (caso dos terrenos), são eliminados integralmente.
+> Gabarito: C
+
+## 4. Eliminação de Lucros Não Realizados (Vendas Downstream vs Upstream) (1)
+
+### Q15 · #4001064621 · FGV Analista Judiciário - Área Apoio Especializado - Contabilidade (TJDFT) 2022 · sem resposta
 
 *Tribunal de Justiça do Distrito Federal e dos Territórios* · p. 31
 
@@ -463,7 +652,6 @@ Cia. Alfa, a qual mantém 50% das compras feitas junto à Cia. Beta em seus esto
 vendas intercompanhias seriam realizadas com um lucro de 30% sobre o valor das vendas.
 Os saldos do Balanço Patrimonial de ambas estão apresentados a seguir.
 Quadro I
-27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
 
 Balanço Patrimonial
 Cia. Alfa
@@ -529,7 +717,6 @@ R$ 760,00
 Financiamentos
 R$ 2.000,00
 R$ 0,00
-27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
 
 Após os ajustes de consolidação (Quadro I), o saldo de estoque consolidado é de:
 
@@ -554,57 +741,6 @@ Gabarito: **C**
 >
 > Gabarito: C
 
-### Q13 · #1679136010 · FGV Analista Portuário - Contador (CODEBA) 2015 · sem resposta
-
-*Companhia das Docas do Estado da Bahia* · p. 34
-
-Em 31/12/2015, a Cia. Alfa possuía 80% de participação na Cia. Beta.
-As sociedades empresárias apresentavam o seguinte Balanço Patrimonial nesta data:
-De acordo com Pronunciamento Técnico CPC 36- Demonstrações Consolidadas em 31/12/2015, assinale a opção que indica
-o valor do Patrimônio Líquido Consolidado:
-
-- **A)** R$ 50.000.
-- **B)** R$ 70.000. ✅
-- **C)** R$ 80.000.
-- **D)** R$ 100.000.
-- **E)** R$ 150.000.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Pessoal, nesse tipo de questão basta somar o PL das entidades e diminuir o valor do investimento. Simples assim!
-> Patrimônio Líquido Consolidado = 100.000 + 50.000 − 80.000 = 70.000
-> 27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
->
-> Gabarito: B
-
-### Q14 · #231403277 · FGV Analista de Gestão - Especialidade: Contador (COMPESA PE) 2016 · sem resposta
-
-*Companhia Pernambucana de Saneamento* · p. 35
-
-Em 31/12/X0 a Cia. Alfa tinha 80% de participação da Cia. Beta.
-Os balanços patrimoniais da Cia. Alfa e da Cia. Beta, em 31/12/X0, eram os seguintes:
-No ano X1 a Cia. Beta vendeu o terreno para a Cia. Alfa por R$ 1.500,00, a prazo.
-Assinale a opção que indica o valor total do Patrimônio Líquido Consolidado, em 31/12/X1, considerando apenas essa
-operação.
-
-- **A)** R$ 1.000,00.
-- **B)** R$ 1.200,00.
-- **C)** R$ 1.400,00. ✅
-- **D)** R$ 1.500,00.
-- **E)** R$ 2.200,00.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Patrimônio Líquido Consolidado = 1.200 + 1.000 − 800 = 1.400
-> Ah, professor, e essa informação do terreno? Basicamente, não interessa, pois essa transação intragrupo é eliminada na
-> consolidação. Segundo o CPC 36, os resultados decorrentes de transações intragrupo que sejam reconhecidos em
-> 27. 8. Tratamento das Participações Societárias [...] NBC TG 36 (R3)). Parte II.
->
-> ativos, tais como estoques e ativos fixos (caso dos terrenos), são eliminados integralmente.
-> Gabarito: C
-
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
@@ -612,14 +748,18 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
 | 2 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001901158 | órgão+ano+p. |
-| 3 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4002051195 | PDF de um tema |
+| 3 | [[P2 - Contabilidade Avançada e de Custos#CPC 36 - Demonstrações Consolidadas;]] | #4002051195 | curadoria |
 | 4 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001583655 | órgão+ano+p. |
-| 5 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001328363 | órgão+ano+p. |
-| 6 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001333863 | órgão+ano+p. |
-| 7 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001462530 | órgão+ano+p. |
-| 8 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001820744 | PDF de um tema |
-| 9 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001161015 | órgão+ano+p. |
-| 10 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001161032 | órgão+ano+p. |
-| 11 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001064621 | PDF de um tema |
-| 13 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #1679136010 | órgão+ano+p. |
-| 14 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #231403277 | PDF de um tema |
+| 5 | [[P2 - Contabilidade Avançada e de Custos#CPC 36 - Demonstrações Consolidadas;]] | #7306976449 | curadoria |
+| 6 | [[P2 - Contabilidade Avançada e de Custos#CPC 36 - Demonstrações Consolidadas;]] | #7916675568 | curadoria |
+| 7 | [[P2 - Contabilidade Avançada e de Custos#CPC 36 - Demonstrações Consolidadas;]] | #7529409495 | curadoria |
+| 8 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001328363 | órgão+ano+p. |
+| 9 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001333863 | órgão+ano+p. |
+| 10 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001462530 | órgão+ano+p. |
+| 11 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001820744 | curadoria |
+| 12 | [[P2 - Contabilidade Avançada e de Custos#CPC 36 - Demonstrações Consolidadas;]] | #7012455519 | curadoria |
+| 13 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001161015 | órgão+ano+p. |
+| 14 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #4001161032 | órgão+ano+p. |
+| 15 | [[P2 - Contabilidade Avançada e de Custos#4. Eliminação de Lucros Não Realizados (Vendas Downstream vs Upstream)]] | #4001064621 | curadoria |
+| 17 | [[P2 - Contabilidade Avançada e de Custos#5. Requisitos Temporais, Políticas Contábeis e Demonstrações Separadas (CPC 35)]] | #1679136010 | órgão+ano+p. |
+| 18 | [[P2 - Contabilidade Avançada e de Custos#CPC 36 - Demonstrações Consolidadas;]] | #231403277 | curadoria |

@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 967967707
 caderno: "Estratégia RFB · 20. 11. Tratamento das Depreciações,"
 materia: Contabilidade Avançada e de Custos
-questoes: 15
+questoes: 17
 banca: "FGV"
-bancas: {"FGV": 15}
+bancas: {"FGV": 17}
 ano_min: 2014
 ano_max: 2024
-fiscal_pct: 47
+fiscal_pct: 53
 fonte: "inbox/RFB/Contabilidade-Geral/md/20. 11. Tratamento das Depreciações,.md"
 pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB - 20. 11. Tratamento das Depreciações,]]"
 ---
@@ -17,7 +17,7 @@ pontos: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/Estratégia RFB
 
 Questões FGV do PDF do curso (`inbox/RFB/Contabilidade-Geral/md/20. 11. Tratamento das Depreciações,.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 15. No mapa de headings: 12.
+Questões: 17. No mapa de headings: 16.
 
 ## Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação (9)
 
@@ -46,7 +46,6 @@ Gabarito: **E**
 >
 > A letra A está incorreta.
 > Errado.
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 >
 >
 > Os melhoramentos e as obras integradas aos terrenos utilizados são classificados como bens em operação, assim
@@ -82,8 +81,10 @@ Gabarito: **E**
 > Os bens em uso durante a fase pré-operacional, relativos ao desenvolvimento de um projeto são classificados como
 > Imobilizado em Andamento. Segundo o Manual de Contabilidade Societária,
 >
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 >
+> IMOBILIZADO EM ANDAMENTO, em que se classificam todas as aplicações de recursos de imobilizações, mas que
+> ainda não estão operando.
+> I – Bens em Uso na Fase da Implantação
 > […]
 
 ### Q2 · #4001505193 · FGV Consultor Técnico Legislativo - Contador (CM São Paulo/SP) 2024 · sem resposta
@@ -106,8 +107,6 @@ as diretrizes dos pronunciamentos contábeis.
 Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
->
 > Segundo o CPC 27,
 >
 > 11. Itens do ativo imobilizado podem ser adquiridos por razões de segurança ou ambientais. A aquisição de tal
@@ -124,7 +123,7 @@ Gabarito: **A**
 >
 > Gabarito: Letra A
 
-### Q6 · #4001335451 · FGV Analista Tributário da Receita Federal do Brasil (RFB) 2023 · sem resposta
+### Q7 · #4001335451 · FGV Analista Tributário da Receita Federal do Brasil (RFB) 2023 · sem resposta
 
 *Receita Federal do Brasil* · p. 27
 
@@ -157,14 +156,13 @@ Gabarito: **B**
 > ou na essência oferecidos como garantia de obrigações e os adquiridos mediante operação de leasing, conforme o
 > CPC 06;
 > (b) o valor dos gastos reconhecidos no valor contábil de um item do ativo imobilizado durante a sua construção;
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 >
 > (c) o valor dos compromissos contratuais advindos da aquisição de ativos imobilizados; e
 > (d) se não for divulgada separadamente no corpo da demonstração do resultado, o valor das indenizações de terceiros
 > por itens do ativo imobilizado que tenham sido desvalorizados, perdidos ou abandonados, incluído no resultado.
 > Gabarito: Letra B
 
-### Q7 · #4001369437 · FGV Analista Judiciário – Administrativa – Contabilidade (TJ RN) 2023 · sem resposta
+### Q8 · #4001369437 · FGV Analista Judiciário – Administrativa – Contabilidade (TJ RN) 2023 · sem resposta
 
 *Tribunal de Justiça do Estado do Rio Grande do Norte* · p. 28
 
@@ -194,7 +192,6 @@ Gabarito: **C**
 > Custo de preparação do local 600.000
 > Honorários profissionais          700.000
 > Custos de desmontagem         300.000
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 >
 > Total                                         4.300.000
 >
@@ -205,7 +202,7 @@ Gabarito: **C**
 >
 > Gabarito: Letra C
 
-### Q8 · #4001014034 · FGV Perito Criminal 4ª Classe - Contabilidade (PC AM) 2021 · sem resposta
+### Q9 · #4001014034 · FGV Perito Criminal 4ª Classe - Contabilidade (PC AM) 2021 · sem resposta
 
 *Polícia Civil do Estado do Amazonas* · p. 29
 
@@ -232,11 +229,10 @@ Gabarito: **E**
 > Tanto os encargos como o financiamento referentes à primeira parcela serão classificados no passivo circulante.  Os
 > valores referentes às demais parcelas no passivo não circulante.
 >
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 >
 > Gabarito: Letra E
 
-### Q9 · #4001072414 · FGV Agente de Tributos Estaduais - Administração e Finanças (SEFAZ BA) 2022 · sem resposta
+### Q10 · #4001072414 · FGV Agente de Tributos Estaduais - Administração e Finanças (SEFAZ BA) 2022 · sem resposta
 
 *Secretaria de Estado da Fazenda da Bahia* · p. 30
 
@@ -270,14 +266,13 @@ Gabarito: **E**
 >
 > Gabarito: Letra E
 
-### Q10 · #4001223428 · FGV Analista Técnico - Especialidade Ciências Contábeis (TCE TO) 2022 · sem resposta
+### Q11 · #4001223428 · FGV Analista Técnico - Especialidade Ciências Contábeis (TCE TO) 2022 · sem resposta
 
 *Tribunal de Contas do Estado do Tocantins* · p. 30
 
 A empresa XYZ adquiriu à vista um caminhão por R$ 350.000. Para entregar o veículo, a concessionária revendedora cobrou
 o  valor de R$ 15.000. Ainda, a empresa XYZ incorreu em outros  gastos relacionados ao caminhão. Foram pagos R$ 35.000
 pela apólice de seguro anual e R$ 14.000 referentes ao IPVA do caminhão.
-20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 
 A partir dessas informações, o registro do custo contábil do caminhão no ativo da empresa XYZ é de:
 
@@ -312,7 +307,6 @@ Gabarito: **B**
 > a)  D - Computadores ............ R$ 28.000
 >      C - Caixa ............................. R$ 28.000
 > b)  D - Computadores ............ R$ 28.000
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 >
 >      D - Desconto obtido ........... R$ 2.000
 >      C - Caixa ............................. R$ 28.000
@@ -338,7 +332,7 @@ Gabarito: **B**
 > receita financeira.
 > Gabarito: Letra A.
 
-### Q11 · #4000824976 · FGV Auditor Fiscal da Receita Estadual (SEFAZ ES) 2021 · sem resposta
+### Q13 · #4000824976 · FGV Auditor Fiscal da Receita Estadual (SEFAZ ES) 2021 · sem resposta
 
 *Secretaria de Estado da Fazenda do Espírito Santo* · p. 32
 
@@ -348,7 +342,7 @@ utilizá-las no período de vida útil dos computadores.
 Assinale a opção que indica, respectivamente, a contabilização dos computadores e das peças de reposição no balanço
 patrimonial da sociedade empresária ZZ.
 
-- **A)** Investimentos / Ativo Realizável a Longo Prazo. 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
+- **A)** Investimentos / Ativo Realizável a Longo Prazo.
 - **B)** Investimentos / Investimentos.
 - **C)** Ativo Imobilizado / Ativo Circulante.
 - **D)** Ativo Imobilizado / Ativo Realizável a Longo Prazo.
@@ -372,12 +366,11 @@ Gabarito: **E**
 >
 > Gabarito: Letra E
 
-### Q12 · #4000867480 · FGV Técnico em Contabilidade (FUNSAÚDE CE) 2021 · sem resposta
+### Q14 · #4000867480 · FGV Técnico em Contabilidade (FUNSAÚDE CE) 2021 · sem resposta
 
 *Fundação Regional de Saúde do Estado do Ceará (CE)* · p. 33
 
 Uma empresa de auditoria exerce suas atividades em um prédio próprio e aluga as vagas da garagem a seus funcionários.
-20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 
 Assinale a opção que indica a classificação contábil das vagas no balanço patrimonial da empresa.
 
@@ -430,8 +423,6 @@ Considerando-se as informações apresentadas, os componentes serão depreciados
 Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
->
 > Segundo o CPC 27,
 > Cada componente de um item do ativo imobilizado com custo significativo em relação ao custo total do item deve ser
 > depreciado separadamente.
@@ -469,13 +460,12 @@ Gabarito: **E**
 > exercício e, se houver alteração significativa no padrão de consumo previsto, o método de depreciação deve ser
 > alterado para refletir essa mudança.
 > Tal mudança deve ser registrada como mudança na estimativa contábil.
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 >
 > Logo, observa-se que a vida útil, o valor residual e o método de depreciação serão revisados pelo menos uma vez ao
 > final de cada exercício e, portanto, podem sofrer mudanças em suas estimativas.
 > Gabarito: Letra E
 
-### Q14 · #51335284 · FGV Técnico Tributário (SEFIN RO) 2017 · sem resposta
+### Q16 · #51335284 · FGV Técnico Tributário (SEFIN RO) 2017 · sem resposta
 
 *Secretaria de Estado da Fazenda de Rondônia* · p. 35
 
@@ -484,7 +474,6 @@ sociedade empresária pagou o seguro anual, no valor de R$ 36.000, e mais R$ 2.0
 veículo.
 A sociedade empresária esperava que o veículo fosse utilizado por quatro anos e depois vendido por R$ 20.000. A legislação
 permite a depreciação do carro à taxa de 20% ao ano.
-20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 
 Em 31/12/2015, a sociedade empresária passou por uma reestruturação e foi definido que o veículo passaria a ser utilizado
 por outro diretor. Ela estima que o veículo seja utilizado por mais dois anos e não seja aproveitado depois disso.
@@ -521,7 +510,6 @@ Gabarito: **B**
 >
 > (=) Valor Depreciável               42.000,00
 >
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 >
 > Depreciação Anual = 42.000,00/4 anos 🡪 10.500,00
 >
@@ -553,7 +541,7 @@ Gabarito: **B**
 >
 > Gabarito: Letra B
 
-## (sem heading) (3)
+## Ajuste a Valor Presente (CPC 12); e (1)
 
 ### Q5 · #4001301334 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
 
@@ -605,13 +593,75 @@ Gabarito: **A**
 > caso, por exemplo, de a empresa ter construção em andamento e um almoxarifado de materiais
 > de construção, quando tais materiais são comprados pela própria empresa. É o caso ainda de
 > bens ou peças já adquiridas para atender à expansão do Imobilizado, por exemplo, aparelhos
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 >
 > de telefone em companhias telefônicas, postes e medidores em empresas de energia elétrica
 > etc.”.
 > Gabarito: Letra D.
 
-### Q13 · #4000921059 · FGV Contador (CM Aracaju/SE) 2021 · sem resposta ⚠️ figura
+## Imobilizado (CPC 27) (2)
+
+### Q6 · #7403084069 · FGV SEFAZ-MG 2023 · sem resposta
+
+*Auditor* · p. 26
+
+Uma sociedade empresária deu início a obras para expansão de seu escritório. Estima-se
+que a obra tenha dois anos de duração, com início em 02/01/X0 e término em 31/12/X1.
+Para a obra, foram adquiridos R$ 40.000 em material de construção. Assinale a opção que
+indica a contabilização do material de construção no balanço patrimonial da sociedade
+empresária.
+
+- **A)** R$ 40.000 em ativo circulante.
+- **B)** R$ 40.000 em ativo realizável a longo prazo.
+- **C)** R$ 40.000 em investimentos.
+- **D)** R$ 40.000 em ativo imobilizado. ✅
+- **E)** R$ 20.000 em ativo circulante e R$ 20.000 em ativo realizável a longo prazo.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Nesse caso, o material de construção entra no ativo não circulante imobilizado, dentro da conta
+> “imobilizado em andamento”. Segundo o Manual de Contabilidade Societária, essa conta é usada
+> para registrar “todos os materiais e bens da empresa destinados à aplicação no Imobilizado. É o
+> caso, por exemplo, de a empresa ter construção em andamento e um almoxarifado de materiais
+> de construção, quando tais materiais são comprados pela própria empresa. É o caso ainda de
+> bens ou peças já adquiridas para atender à expansão do Imobilizado, por exemplo, aparelhos
+>
+> de telefone em companhias telefônicas, postes e medidores em empresas de energia elétrica
+> etc.”.
+
+### Q12 · #7562232626 · FGV SEFAZ-ES 2021 · sem resposta
+
+*Auditor* · p. 31
+
+Uma sociedade empresária adquiriu computadores para utilizar em seus negócios. Na data
+da aquisição, o preço dos computadores era de R$ 30.000, com pagamento em doze
+meses. Como a sociedade empresária realizou o pagamento à vista, pagou R$ 28.000. O
+pagamento do valor e o recebimento dos computadores foram feitos em 10/01/X0. Assinale
+a opção que indica o lançamento contábil realizado pela sociedade empresária nesta data,
+de acordo com o Pronunciamento Técnico CPC 27 - Ativo Imobilizado.
+
+- **A)** D - Computadores ............ R$ 28.000 C - Caixa ............................. R$ 28.000 ✅
+- **B)** D - Computadores ............ R$ 28.000 D - Desconto obtido ........... R$ 2.000 C - Caixa ............................. R$ 28.000 C - Receita financeira ......... R$ 2.000
+- **C)** D - Computadores ............ R$ 30.000 C - Juros a incorrer ............. R$ 2.000 C - Caixa ............................. R$ 28.000
+- **D)** D - Computadores ............ R$ 30.000 C - Desconto obtido ........... R$ 2.000 C - Caixa ............................. R$ 28.000
+- **E)** D - Computadores ............. R$ 30.000 C - Receita financeira .. ... R$ 2.000 C- Caixa ............................. R$ 28.000
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Trata-se de uma aquisição de imobilizado com desconto comercial (incondicional) incidente.
+> Nesse caso, esse desconto deve ser deduzido do valor, não integra o custo do imobilizado.
+> Logo, temos o seguinte lançamento:
+> D – Computadores (ativo imobilizado)
+> C – Caixa
+> Destaca-se que a contabilização de desconto comercial somente ocorre na contabilidade de
+> quem concede o desconto (como redutora de receita de vendas). Quem recebe o desconto não
+> contabiliza. É diferente do desconto financeiro obtido, o qual gera o reconhecimento de uma
+> receita financeira.
+
+## (sem heading) (1)
+
+### Q15 · #4000921059 · FGV Contador (CM Aracaju/SE) 2021 · sem resposta ⚠️ figura
 
 *Câmara Municipal de Aracaju (SE)* · p. 34
 
@@ -619,7 +669,6 @@ Uma entidade adquiriu um equipamento para uso em suas operações, cujo detalha
 Apesar de a entidade ter planejado comprar o equipamento à  vista, no fechamento do negócio acertou que o valor seria
 pago em 5 parcelas de R$ 100.000,00, o que gerou despesas financeiras adicionais de R$ 60.000,00.
 Após receber e instalar o bem, o valor a ser reconhecido no ativo é de:
-20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 
 - **A)** R$ 512.800,00;
 - **B)** R$ 520.000,00;
@@ -647,7 +696,9 @@ Gabarito: **C**
 >
 > Gabarito: Letra C
 
-### Q15 · #1573830210 · FGV 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da 2014 · sem resposta
+## Depreciação, Amortização e Exaustão (1)
+
+### Q17 · #1573830210 · FGV Defensoria Pública do Estado do Rio de Janeiro 2014 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 37
 
@@ -688,7 +739,6 @@ Gabarito: **C**
 > no fornecimento de produtos agrícolas; (b) é cultivada para produzir frutos por mais de um
 > período; e (c) tem uma probabilidade remota de ser vendida como produto agrícola, exceto
 > para eventual venda como sucata.
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 >
 > 2
 > 3
@@ -700,7 +750,6 @@ Gabarito: **C**
 > nas operações da entidade. São exemplos de classes individuais: a) terrenos; b) terrenos e
 > edifícios; c) máquinas; d) navios; e) aviões; f) veículos a motor; g) móveis e utensílios; g)
 > móveis e utensílios; e h) plantas portadoras.
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -713,7 +762,6 @@ Gabarito: **C**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 20. 11. Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da
 
 ## Mapa de headings
 
@@ -725,11 +773,15 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 2 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4001505193 | órgão+ano+p. |
 | 3 | [[P2 - Contabilidade Avançada e de Custos#Exaustão (Lei 6.404/1976, art. 183, § 2º, "c")]] | #4001545860 | órgão+ano+p. |
 | 4 | [[P2 - Contabilidade Avançada e de Custos#Exaustão (Lei 6.404/1976, art. 183, § 2º, "c")]] | #4001792383 | órgão+ano+p. |
-| 6 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4001335451 | órgão+ano+p. |
-| 7 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4001369437 | órgão+ano+p. |
-| 8 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4001014034 | órgão+ano+p. |
-| 9 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4001072414 | órgão+ano+p. |
-| 10 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4001223428 | órgão+ano+p. |
-| 11 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4000824976 | órgão+ano+p. |
-| 12 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4000867480 | órgão+ano+p. |
-| 14 | [[P2 - Contabilidade Avançada e de Custos#Exaustão (Lei 6.404/1976, art. 183, § 2º, "c")]] | #51335284 | órgão+ano+p. |
+| 5 | [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]] | #4001301334 | curadoria |
+| 6 | [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] | #7403084069 | curadoria |
+| 7 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4001335451 | órgão+ano+p. |
+| 8 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4001369437 | órgão+ano+p. |
+| 9 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4001014034 | órgão+ano+p. |
+| 10 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4001072414 | órgão+ano+p. |
+| 11 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4001223428 | órgão+ano+p. |
+| 12 | [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] | #7562232626 | curadoria |
+| 13 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4000824976 | órgão+ano+p. |
+| 14 | [[P2 - Contabilidade Avançada e de Custos#Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação]] | #4000867480 | órgão+ano+p. |
+| 16 | [[P2 - Contabilidade Avançada e de Custos#Exaustão (Lei 6.404/1976, art. 183, § 2º, "c")]] | #51335284 | órgão+ano+p. |
+| 17 | [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;]] | #1573830210 | curadoria |

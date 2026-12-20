@@ -171,7 +171,7 @@ RE_LISTA = re.compile(r"^\s*\d+\.\s*FGV\s*/\s*(.+?)\s*/\s*(\d{4})\s*$")
 # cabeçalho na lista sem comentário do fim do PDF, e ainda não foram revistas)
 RE_PAR_INI = re.compile(r"^\s*\d+\.\s*\(\s*FGV\b")
 RE_PAR = re.compile(r"^\s*\d+\.\s*\(\s*FGV\s*/\s*(.+?)\s*[-–/]\s*(\d{4})\s*\)\s*(.*)$")
-PASTAS_PARENTESES = {"Fluencia-Dados", "Auditoria"}
+PASTAS_PARENTESES = {"Fluencia-Dados", "Auditoria", "Contabilidade-Geral"}
 ALT_CI = re.compile(r"^([A-Ea-e])\)\s*(.*)$")
 
 
@@ -208,6 +208,7 @@ def questoes_lista(md, ls, padrao):
         b = ini[k + 1] if k + 1 < len(ini) else len(ls)
         orgao, cargo, ano, resto, n = cabs[a]
         txt = ([resto] if resto else []) + [l for _, l in ls[a + n:b] if not ruido(l.strip())]
+        txt = [x for l in txt for x in alts_na_linha(l)]
         j = next((i for i, l in enumerate(txt) if ALT_CI.match(l.strip())), None)
         ci = next((i for i, l in enumerate(txt) if re.match(r"^\s*Coment[aá]rios?( do professor)?:?\s*$", l)), None)
         if j is None or (ci is not None and ci < j):
@@ -253,7 +254,25 @@ def questoes_lista(md, ls, padrao):
             avisos.append("texto misturado")
         out.append(dict(id=qid, ano=ano, banca="FGV", orgao=orgao, cargo=cargo, pag=ls[a][0],
                         enun=enun_t, alts=alts, gab=gab, com=com, avisos=avisos))
-    return out
+    # a mesma questão na seção comentada e na lista sem comentário do fim do PDF: fica a que tem gabarito
+    melhor = {}
+    for q in out:
+        k = norm(q["enun"])[:160]
+        if k not in melhor or (melhor[k]["gab"] is None and q["gab"] is not None):
+            melhor[k] = q
+    return [q for q in out if melhor[norm(q["enun"])[:160]] is q]
+
+
+def alts_na_linha(l):
+    """"a) 24%. b) 28%. c) 52%." numa linha só vira uma linha por alternativa (letras em sequência a partir da 1ª)."""
+    m = ALT_CI.match(l.strip())
+    if not m:
+        return [l]
+    pedacos = re.split(r"\s+(?=[B-Eb-e]\)\s)", l.strip())
+    letras = [p[0].upper() for p in pedacos]
+    if len(pedacos) > 1 and all(ord(letras[i]) == ord(letras[0]) + i for i in range(len(letras))):
+        return pedacos
+    return [l]
 
 
 # ---------------------------------------------------------------- mapa PDF/página → heading
