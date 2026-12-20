@@ -39,6 +39,11 @@ STOP = set("a o e de da do das dos em na no nas nos para por com sem sobre ao ao
            "especies classificacao natureza juridica".split())
 
 
+# Blocos liberados do filtro de lastro (20/12/2026): o caderno cobre o bloco, mas a nota ainda não cita as questões.
+# Entram marcadas "⚠ sem lastro": o gabarito sai do heading e do cálculo, na hora. Tire daqui quando a nota citar.
+LIBERAR_SEM_LASTRO = set()  # Estatística Bloco A saiu em 20/12/2026, depois de a nota citar as questões
+
+
 def carregar(nome, arq):
     spec = importlib.util.spec_from_file_location(nome, VAULT / "PY" / arq)
     mod = importlib.util.module_from_spec(spec)
@@ -149,6 +154,8 @@ def main():
     ap.add_argument("--assuntos-todos", action="store_true")
     ap.add_argument("--blocos", action="store_true")
     ap.add_argument("--hoje")
+    ap.add_argument("--incluir-sem-lastro", action="store_true",
+                    help="mantém as questões que a nota não cita (PY/questao-compacta.py, tem_lastro)")
     a = ap.parse_args()
     hoje = date.fromisoformat(a.hoje) if a.hoje else date.today()
     nota = achar_nota(a.nota)
@@ -232,12 +239,32 @@ def main():
         if not (a.pendentes and r["cob"]):
             por[k]["provas"].append((r, f"{arq.relative_to(VAULT)}:{linha}"))
 
+    fora_lastro = 0
+    liberado = any(nota.stem == n and bloco["txt"].startswith(b) for n, b in LIBERAR_SEM_LASTRO)
+    marcadas = 0
+    if not a.incluir_sem_lastro:  # desde 20/12/2026, como no simulado-banco: questão que a nota não cita fica fora
+        qc = carregar("qc", "questao-compacta.py")
+        for p in por:
+            n0 = len(p["tec"]) + len(p["provas"])
+            for q in p["tec"]:
+                q["sem_lastro"] = not qc.tem_lastro(nota.stem, q["end"])
+            if liberado:
+                marcadas += sum(q["sem_lastro"] for q in p["tec"])
+                continue
+            p["tec"] = [q for q in p["tec"] if not q["sem_lastro"]]
+            p["provas"] = [(r, end) for r, end in p["provas"] if end.endswith(":?") or qc.tem_lastro(nota.stem, end)]
+            fora_lastro += n0 - len(p["tec"]) - len(p["provas"])
+
     tot_tec = sum(len(p["tec"]) for p in por)
     pend_tec = sum(1 for p in por for q in p["tec"] if not q["cob"])
     print(f"# Banco do bloco — {nota.stem} › {bloco['txt']} (linha {bloco['i']}) · {hoje.strftime('%d/%m/%Y')}")
     print(f"{len(tops)} tópico(s) · TEC ligado por pontos {tot_tec} (não cobertas {pend_tec}) · "
           f"provas {sum(len(p['provas']) for p in por)} · fila {sum(len(p['fila']) for p in por)} · "
           f"log {sum(len(p['log']) for p in por)} item(ns)")
+    if fora_lastro:
+        print(f"Sem lastro na nota (fora do banco): {fora_lastro} · --incluir-sem-lastro para usar")
+    if marcadas:
+        print(f"Bloco liberado do filtro (LIBERAR_SEM_LASTRO): {marcadas} questão(ões) ⚠ sem lastro, gabarito pelo heading e pelo cálculo")
     print("chave da coluna Questão: `<idCaderno>:Q<n>` (TEC) ou `<prova>#Q<n>` (prova resolvida)\n")
 
     for k, (t, p) in enumerate(zip(tops, por), 1):
@@ -261,7 +288,7 @@ def main():
             print(f"   TEC ({len(tec)}):")
             for q in sorted(tec, key=lambda q: (q["cob"], ordem.get(q["status"], 1))):
                 print(f"   - {q['key']} · {q['status']} · gab {q['gab']} · {q['end']} · {q['pontos'][1]}"
-                      + (" · ✓ coberta" if q["cob"] else ""))
+                      + (" · ✓ coberta" if q["cob"] else "") + (" · ⚠ sem lastro" if q.get("sem_lastro") else ""))
         if p["provas"]:
             print(f"   provas ({len(p['provas'])}):")
             for r, end in p["provas"]:

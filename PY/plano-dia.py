@@ -43,6 +43,7 @@ import tempfile
 import unicodedata
 import webbrowser
 from datetime import date, datetime, timedelta
+from functools import lru_cache
 from html import escape, unescape
 from pathlib import Path
 import sys as _sys
@@ -420,10 +421,12 @@ def nfc(s):
     return unicodedata.normalize("NFC", s)
 
 
+@lru_cache(maxsize=None)  # função pura de texto: guarda o resultado
 def sem_acento(s):
     return "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c))
 
 
+@lru_cache(maxsize=None)  # função pura de texto: guarda o resultado
 def chave(s):
     return re.sub(r"\s+", " ", sem_acento(s).lower()).strip()
 
@@ -530,6 +533,7 @@ def semelhanca(alvo, candidato, dist=None, estrito=True):
     return melhor
 
 
+@lru_cache(maxsize=None)  # função pura de texto: guarda o resultado
 def limpar_titulo(txt):
     t = re.sub(r"^[-\s]+", "", txt)
     t = re.sub(r"^\d+(\.\d+)*\.?\s+", "", t)
@@ -675,6 +679,14 @@ class Nota:
         return sum(1 for j in self.escopo(i, nivel) if substantiva(self.linhas[j])) >= MIN_CONTEUDO
 
     def escopo(self, i, nivel):
+        # A nota não muda depois de lida: o alcance de cada (heading, nível) é calculado uma vez só.
+        cache = self.__dict__.setdefault("_escopo", {})
+        r = cache.get((i, nivel))
+        if r is None:
+            r = cache[(i, nivel)] = self._escopo_calc(i, nivel)
+        return r
+
+    def _escopo_calc(self, i, nivel):
         j = i + 1
         while j < len(self.linhas):
             if j not in self.fence:
@@ -687,16 +699,20 @@ class Nota:
     def blame(self):
         if self._blame is None:
             self._blame = {}
-            try:
-                out = subprocess.run(
-                    ["git", "blame", "--line-porcelain", "--", self.path.relative_to(VAULT).as_posix()],
-                    cwd=VAULT, capture_output=True, check=True,
-                ).stdout.decode("utf-8", errors="replace")
-            except (subprocess.CalledProcessError, FileNotFoundError):
+            out = _blame_pronto.pop(self.path, None)
+            if out is None:
+                try:
+                    out = subprocess.run(
+                        ["git", "blame", "--line-porcelain", "--", self.path.relative_to(VAULT).as_posix()],
+                        cwd=VAULT, capture_output=True, check=True,
+                    ).stdout.decode("utf-8", errors="replace")
+                except (subprocess.CalledProcessError, FileNotFoundError):
+                    return self._blame
+            elif out is False:  # o git blame adiantado falhou: mesmo retorno de antes
                 return self._blame
             linha, t = None, None
             for l in out.split("\n"):
-                m = re.match(r"^[0-9a-f]{40} \d+ (\d+)", l)
+                m = RE_BLAME_LINHA.match(l)
                 if m:
                     linha = int(m.group(1)) - 1
                 elif l.startswith("author-time "):
@@ -704,6 +720,39 @@ class Nota:
                 elif l.startswith("\t") and linha is not None and t is not None:
                     self._blame[linha] = datetime.fromtimestamp(t).date()
         return self._blame
+
+
+RE_BLAME_LINHA = re.compile(r"^[0-9a-f]{40} \d+ (\d+)")
+_blame_pronto = {}  # path -> saída do git blame adiantada (False se falhou)
+
+
+def adiantar_blame(stems, paralelos=8):
+    """Roda o git blame das notas em paralelo antes de usar (o Nota.blame pega daqui).
+    Só adianta o mesmo comando: o resultado é igual ao de chamar um por um."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def um(path):
+        try:
+            return path, subprocess.run(
+                ["git", "blame", "--line-porcelain", "--", path.relative_to(VAULT).as_posix()],
+                cwd=VAULT, capture_output=True, check=True,
+            ).stdout.decode("utf-8", errors="replace")
+        except (subprocess.CalledProcessError, FileNotFoundError):
+            return path, False
+
+    paths = []
+    for st in stems:
+        try:
+            if not existe_nota(st):
+                continue
+            n = carregar(st)
+        except Exception:  # nota quebrada: o analisar() avisa depois, como antes
+            continue
+        if n._blame is None and n.path not in _blame_pronto:
+            paths.append(n.path)
+    with ThreadPoolExecutor(max_workers=paralelos) as ex:
+        for path, out in ex.map(um, paths):
+            _blame_pronto[path] = out
 
 
 _notas = {}
@@ -1066,6 +1115,7 @@ def montar_unidades(pares):
     return unidades
 
 
+@lru_cache(maxsize=None)  # função pura de texto: guarda o resultado
 def chave_heading(txt):
     # o PY/aula-diario.py troca " — " por " - " ao gravar o heading (o " — " separa o placar)
     return chave(limpar_titulo(txt).replace(" — ", " - "))

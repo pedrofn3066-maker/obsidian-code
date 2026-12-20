@@ -129,6 +129,8 @@ def main():
     ap.add_argument("nota")
     ap.add_argument("heading", nargs="?")
     ap.add_argument("--sem-filhos", action="store_true", help="só o heading pedido")
+    ap.add_argument("--incluir-sem-lastro", action="store_true",
+                    help="não marca as questões que a nota não cita (questao-compacta.tem_lastro)")
     a = ap.parse_args()
     nota = Path(a.nota)
     if not nota.is_absolute():
@@ -148,6 +150,11 @@ def main():
         print("nenhum ponto de caderno neste território: itens só de nota e lei (iniciante e intermediário simples).")
         return
     achados.sort(key=lambda x: x[0])
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("questao_compacta", VAULT / "PY" / "questao-compacta.py")
+    qc = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(qc)
+    fora = 0
     atual = None
     for h, p, idc, nc, d in achados:
         if h != atual:
@@ -161,7 +168,14 @@ def main():
         print(f"  {info}")
         cad = achar_caderno(idc, nc)
         for qid in re.findall(r"#(\d{4,})", col(d, "ref")):
-            print(f"  #{qid} → {questao(cad, qid) or 'questão não achada na nota do caderno'}")
+            q = questao(cad, qid)
+            marca = ""
+            if q and not a.incluir_sem_lastro and not qc.tem_lastro(nota.stem, q.split(".md:", 1)[0] + ".md:" + q.split(".md:", 1)[1].split(" ", 1)[0]):
+                fora += 1  # desde 20/12/2026: a nota não cita a questão; serve de caso e distrator, não de gabarito
+                marca = " · ⚠ sem lastro: gabarito só pela nota e pela lei"
+            print(f"  #{qid} → {q or 'questão não achada na nota do caderno'}{marca}")
+    if fora:
+        print(f"\nSem lastro na nota: {fora} questão(ões) marcadas ⚠ (use como caso e distrator; o gabarito vem da nota e da lei)")
 
 
 if __name__ == "__main__":

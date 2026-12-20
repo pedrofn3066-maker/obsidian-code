@@ -438,6 +438,8 @@ def main():
     ap.add_argument("--incluir-cobertas", action="store_true")
     ap.add_argument("--modulo", choices=("1", "2"), help="só um módulo do formato (FGV: manhã 1, tarde 2)")
     ap.add_argument("--especifico", action="store_true", help="o mesmo que --modulo 2")
+    ap.add_argument("--incluir-sem-lastro", action="store_true",
+                    help="não tira do sorteio as questões que a nota não cita (PY/questao-compacta.py, tem_lastro)")
     ap.add_argument("--sem-pesos", action="store_true",
                     help="comportamento antigo: não cobertas, depois provas antes do TEC (sem prioridade nem cotas por fonte)")
     a = ap.parse_args()
@@ -471,10 +473,21 @@ def main():
             return
     if not a.incluir_cobertas:
         banco = [q for q in banco if not q["coberta"]]
+    fora_lastro = 0
+    if not a.incluir_sem_lastro:  # desde 20/12/2026: questão que a nota não cita fica fora (era ~23% do sorteio)
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("questao_compacta", Path(__file__).with_name("questao-compacta.py"))
+        qc = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(qc)
+        antes = len(banco)
+        banco = [q for q in banco if qc.tem_lastro(q["nota"], q["onde"])]
+        fora_lastro = antes - len(banco)
     escolha, cota = sortear(banco, a.sortear, a.semente, filtro, a.sem_pesos)
     print(f"SIMULADO — {len(escolha)} questões · semente {date.today().isoformat()}-{a.semente}")
     print("Cotas: " + " · ".join(f"{k.split(' - ', 1)[-1]} {v}" for k, v in sorted(cota.items(), key=lambda x: -x[1])))
     print("Tamanhos: " + " · ".join(f"{t} {sum(q['tam'] == t for q in escolha)}" for t in MISTURA))
+    if fora_lastro:
+        print(f"Sem lastro na nota (fora do sorteio): {fora_lastro} · --incluir-sem-lastro para usar")
     if not a.sem_pesos:
         alvo = cotas_fonte(a.sortear)
         anos = [q["ano"] for q in escolha if q["ano"]]

@@ -122,6 +122,9 @@ Vale notar duas outras importantes relações:
 > - **Conceitos Iniciais (1):** TJ-AP 2024 (população, amostra e parâmetro no tempo de espera em fila, gab. C, p. 11).
 > - **Variáveis e Escalas (5):** PC-PI 2026 (temperatura em °C — quantitativa contínua/intervalar, gab. B, p. 22) · TJ-MS 2024 (relações entre variáveis quantitativas e qualitativas, gab. A, p. 23) · TJ-MS 2024 (identificação de variável qualitativa, gab. B, p. 24) · TJ-MS 2024 (classificação de altura — quantitativa contínua, gab. B, p. 25) · COMPESA 2018 (pesquisa de satisfação — qualitativa ordinal, gab. B, p. 25).
 
+> [!question]- Cobrado nos cadernos do cofre (FCC 1): 1 questão(ões)
+> - #3846397 · FCC SEFAZ SP 2026 · gab. a conferir (TEC sem gabarito confiável)
+
 ## Distribuição de frequências
 
 > [!tip]- Bizu do Guruja: tipos de frequência
@@ -199,6 +202,10 @@ Vale notar duas outras importantes relações:
 > - **Histograma (1):** **TCU 2021** (histograma de faixas de preço de refeições, gab. D, p. 76).
 > - **Outros Gráficos e Representações (4):** IBGE 2017 (crítica de dados / representação gráfica, gab. E, p. 110) · **CGE-MA 2013** (auditoria de ligações — tabela/gráfico de frequências, gab. D, p. 113) · CODEBA 2010 (gráfico de setores/pizza com 20 mulheres, gab. C, p. 115) · Senado 2008 (representação gráfica incompatível com variável contínua, gab. C, p. 119).
 
+> [!question]- Cobrado nos cadernos do cofre (FCC 2): 2 questão(ões)
+> - #2872860 · FCC MPE AM 2024 · gab. a conferir (TEC sem gabarito confiável)
+> - #3407064 · FCC SEAD PI 2024 · gab. a conferir (TEC sem gabarito confiável)
+
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q33 (gab. E · oficial, definitivo)
 > **Trecho usado:** "Histograma com classes de amplitudes diferentes *(p. 65–76)*: a área do retângulo representa a frequência (absoluta ou relativa) e a altura representa a densidade de…"
 > **Como cobrou:** Tabela de distribuição de frequências — frequência relativa acumulada — Calcular apenas a frequência relativa da classe 31–40 ($4/30 = 13,33\%$, alternativa A) em vez da acumulada; a certa é "(E) 90,00%."
@@ -226,6 +233,18 @@ Vale notar duas outras importantes relações:
 > **Como cobrou:** cálculo — Média, moda e mediana; a certa é "(C) 95."
 > **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q23]]
 
+
+> [!question]- Cobrado nos cadernos do cofre (FCC 10): 10 questão(ões)
+> - #3863449 · FCC MT 2026 · gab. a conferir (TEC sem gabarito confiável)
+> - #3804524 · FCC Analista do Ministério Público de Sergipe 2026 · gab. a conferir (TEC sem gabarito confiável)
+> - #3843006 · FCC SEFAZ SP 2026 · gab. a conferir (TEC sem gabarito confiável)
+> - #3357871 · FCC Pref SP 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #3362700 · FCC CGM SP 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #2235608 · FCC SEFAZ PE 2022 · gab. a conferir (TEC sem gabarito confiável)
+> - #3383080 · FCC TRT 15ª Região 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #3170284 · FCC TRT 7ª Região 2024 · gab. a conferir (TEC sem gabarito confiável)
+> - #3932188 · FCC ALMS 2026 · gab. a conferir (TEC sem gabarito confiável)
+> - #3932192 · FCC ALMS 2026 · gab. a conferir (TEC sem gabarito confiável)
 ### Médias
 
 > [!tip]- Média Aritmética Simples: definição e propriedades operatórias
@@ -354,6 +373,17 @@ Vale notar duas outras importantes relações:
 > - **Média para Dados Agrupados (3):** AMAZUL 2026 (gab. A, p. 87) · BANESTES 2018 (gab. B, p. 89) · **CGE-MA 2013** (gab. D, p. 90).
 > - **Média Geométrica e Desigualdade (2):** Secretaria de Estado da Fazenda do Rio de Janeiro 2011 (gab. C, p. 98) · Câmara 2023 (gab. B, p. 108).
 
+> [!question]- Cobrado nos cadernos do cofre (FCC 9): 9 questão(ões)
+> - #3858414 · FCC ARTESP 2026 · gab. a conferir (TEC sem gabarito confiável)
+> - #3842989 · FCC SEFAZ SP 2026 · gab. a conferir (TEC sem gabarito confiável)
+> - #3454633 · FCC TRT 1ª Região 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #3454440 · FCC TRT 1ª Região 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #3452829 · FCC TRT 1ª Região 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #3569992 · FCC TRT 2ª Região 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #3446343 · FCC TRT 1ª Região 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #3218866 · FCC SEAD PI 2024 · gab. a conferir (TEC sem gabarito confiável)
+> - #3169683 · FCC TRT 7ª Região 2024 · gab. a conferir (TEC sem gabarito confiável)
+
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q32 (gab. C · oficial)
 > **Trecho usado:** "Quociente entre a soma… / Dados não agrupados (sempre ordenar em rol primeiro!)"
 > **Como cobrou:** cálculo — média (2,5) − mediana ordenada (2,3) = 0,2 (armadilha D = 0,3 pega o 6º termo sem ordenar o rol)
@@ -429,6 +459,11 @@ Vale notar duas outras importantes relações:
 > - **Moda — Dados Não Agrupados e Agrupados em Classes (9):** **SEFAZ-MG 2023** (gab. E, p. 8) · MP-GO 2022 (gab. C, p. 9) · CBM-AM 2021 (gab. E, p. 10) · **SEFAZ-AM 2022** (gab. C, p. 11) · IMBEL 2021 (gab. E, p. 13) · AMAZUL 2026 (gab. B, p. 51) · IBGE 2017 (gab. D, p. 52) · MPE-BA 2017 (gab. B, p. 53) · DPE-RJ 2014 (gab. A, p. 54).
 > - *Nota de deduplicação:* ALE-RO 2018 (p. 14), IBGE 2016 (p. 19) também constam no PDF 04 (contabilizadas em [[#Mediana e Separatrizes]]).
 
+> [!question]- Cobrado nos cadernos do cofre (FCC 2, FGV 1): 3 questão(ões)
+> - #2872893 · FCC MPE AM 2024 · gab. a conferir (TEC sem gabarito confiável)
+> - #878019 · FCC SEFAZ BA 2019 · gab. a conferir (TEC sem gabarito confiável)
+> - #1600504100 · FGV DPE RJ 2014 · gab. D
+
 ### Mediana e Separatrizes
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q9 (gab. D · oficial)
@@ -492,6 +527,11 @@ Vale notar duas outras importantes relações:
 > - **Mediana (22):** AMAZUL 2026 (gab. D, p. 45) · Tribunal de Contas do Estado do Pará 2024 (gab. C, p. 46) · TJ-AP 2024 (gab. D, p. 48) · Receita Federal do Brasil 2023 (gab. C, p. 48) · **SEFAZ-MG 2023** (gab. D, p. 49) · Tribunal de Contas do Estado do Espírito Santo 2022 (gab. B, p. 51) · CBM-AM 2021 (gab. B, p. 53) · Secretaria de Estado da Fazenda do Espírito Santo 2021 (gab. C, p. 53) · **TCE-TO 2022** (gab. B, p. 54) · TRT-16 MA 2022 (gab. ver PDF, p. 54) · TRT-13 PB 2022 (gab. B, p. 60) · TRT-13 PB 2022 (gab. B, p. 61) · IMBEL 2021 (gab. B, p. 62) · FUNSAÚDE-CE 2021 (gab. C, p. 63) · FUNSAÚDE-CE 2021 (gab. E, p. 64) · ALE-RO 2018 (gab. E, p. 65) · ALE-RO 2018 (gab. A, p. 66) · CODEBA 2015 (gab. B, p. 68) · IBGE 2016 (gab. E, p. 68) · **ALBA 2014** (gab. B, p. 69) · **CGE-MA 2013** (gab. B, p. 70) · Pref. Recife 2014 (gab. B, p. 71).
 > - **Quartis, Decis e Percentis (3):** DPE-RJ 2014 (gab. A, p. 105) · TJ-AL 2017 (gab. D, p. 107) · IBGE 2016 (gab. B, p. 109).
 > - **Box Plot e Outliers (5):** MP-BA 2017 (gab. E, p. 121) · **CGE-SP 2025** (gab. E, p. 131) · **CVM 2024** (gab. ver PDF, p. 132) · Câmara 2023 (gab. A, p. 137) · TRT-13 PB 2022 (gab. D, p. 138).
+
+> [!question]- Cobrado nos cadernos do cofre (FCC 3): 3 questão(ões)
+> - #3930592 · FCC ALMS 2026 · gab. a conferir (TEC sem gabarito confiável)
+> - #3681771 · FCC TRT 2ª Região 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #3113178 · FCC Pref J Guararapes 2024 · gab. a conferir (TEC sem gabarito confiável)
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q32 (gab. C · oficial)
 > **Trecho usado:** "Quociente entre a soma… / Dados não agrupados (sempre ordenar em rol primeiro!)"
@@ -627,6 +667,32 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 > - **Desvio-Padrão (8):** PC-PI 2026 (30 notas com média $M$ e desvio-padrão $D$, gab. A = 0, p. 95) · AMAZUL 2026 (comparação de 4 turmas, I, II e III corretas, gab. E, p. 96) · Pref. SJC 2024 (V.A. com momentos: $\sigma = \sqrt{E(X^2) - [E(X)]^2}$, gab. A, p. 98) · **AFRFB 2023 (Q27)** (menor desvio-padrão entre 5 amostras sem conta: amostra 3, gab. C, p. 99) · BANESTES 2023 (4 grupos de 4 crianças: II e III, gab. D, p. 101) · TRT-13 PB 2022 (amostra de idades, $s = 4$, gab. C, p. 102) · Pref. Paulínia 2021 (10 notas, $\sigma \approx 1{,}1$, gab. C, p. 104) · IMBEL 2021 (desvio-padrão $\approx 2{,}6$, gab. C, p. 105).
 > - **Coeficiente de Variação (4):** PC-PI 2026 (álcool na gasolina: $s = 0{,}79$ e $CV = 2{,}7\%$, gab. E, p. 113) · TJ-MS 2024 (amostra de pesos: média coincide com mediana, gab. C, p. 114) · TJ-AP 2024 (salários com $\sigma = 1$ mil + aumento linear de $2{,}5$ mil $\rightarrow$ CV anterior = $25\%$, gab. E, p. 116) · PC-AM 2021 ($\bar{x}=5$, $s^2=25$ $\rightarrow$ $CV = 1$, gab. A, p. 117).
 
+> [!question]- Cobrado nos cadernos do cofre (FCC 24): 24 questão(ões)
+> - #3362715 · FCC CGM SP 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #2875992 · FCC MPE AM 2024 · gab. a conferir (TEC sem gabarito confiável)
+> - #2273753 · FCC TRT 17ª Região 2022 · gab. a conferir (TEC sem gabarito confiável)
+> - #2112462 · FCC TRT 4ª Região 2022 · gab. a conferir (TEC sem gabarito confiável)
+> - #2165243 · FCC TRT 23ª Região 2022 · gab. a conferir (TEC sem gabarito confiável)
+> - #2235609 · FCC SEFAZ PE 2022 · gab. a conferir (TEC sem gabarito confiável)
+> - #877380 · FCC SEFAZ BA 2019 · gab. a conferir (TEC sem gabarito confiável)
+> - #675511 · FCC TCE-RS 2018 · gab. a conferir (TEC sem gabarito confiável)
+> - #674224 · FCC TRT 14ª Região 2018 · gab. a conferir (TEC sem gabarito confiável)
+> - #3358297 · FCC Pref SP 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #3560061 · FCC SEFAZ PI 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #2338934 · FCC TRT 18ª Região 2023 · gab. a conferir (TEC sem gabarito confiável)
+> - #758687 · FCC Pref Recife 2019 · gab. a conferir (TEC sem gabarito confiável)
+> - #758239 · FCC Pref Recife 2019 · gab. a conferir (TEC sem gabarito confiável)
+> - #3407062 · FCC SEAD PI 2024 · gab. a conferir (TEC sem gabarito confiável)
+> - #2339197 · FCC TRT 18ª Região 2023 · gab. a conferir (TEC sem gabarito confiável)
+> - #2294607 · FCC TRT 5ª Região 2022 · gab. a conferir (TEC sem gabarito confiável)
+> - #489891 · FCC ARTESP 2017 · gab. a conferir (TEC sem gabarito confiável)
+> - #3863297 · FCC MT 2026 · gab. a conferir (TEC sem gabarito confiável)
+> - #3549887 · FCC SEFAZ PI 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #3297353 · FCC TRT 6ª Região 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #2297070 · FCC SEC BA 2022 · gab. a conferir (TEC sem gabarito confiável)
+> - #1240050 · FCC ALAP 2020 · gab. a conferir (TEC sem gabarito confiável)
+> - #687266 · FCC TRT 2ª Região 2018 · gab. a conferir (TEC sem gabarito confiável)
+
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q34 (gab. E · oficial, definitivo)
 > **Trecho usado:** "Essas duas regras valem só para as medidas absolutas. O coeficiente de variação (relativa) faz o oposto: soma/subtração de constante altera o CV (muda a…"
 > **Como cobrou:** Medidas de posição, dispersão e correlação de Pearson — Achar que correlação de Pearson igual a zero significa independência ou ausência de *qualquer* relação; a certa é "(E) F – F – F."
@@ -717,6 +783,11 @@ Mede o grau de achatamento ou afilamento de uma distribuição em relação à *
 > - A dedução do 2º Coeficiente de Pearson ($A_{Md}$) usa diretamente a fórmula empírica da **Moda de Pearson** ($M_o = 3 M_d - 2\bar{x}$) vista em [[MATERIAS/P1 - Estatística#Moda]].
 > - O numerador do Coeficiente Percentílico de Curtose ($C_P$) é a **Amplitude Semi-interquartílica / Desvio Quartílico** ($D_Q$) detalhada em [[MATERIAS/P1 - Estatística#Medidas de Dispersão]].
 
+
+> [!question]- Cobrado nos cadernos do cofre (FCC 3): 3 questão(ões)
+> - #2112463 · FCC TRT 4ª Região 2022 · gab. a conferir (TEC sem gabarito confiável)
+> - #674219 · FCC TRT 14ª Região 2018 · gab. a conferir (TEC sem gabarito confiável)
+> - #2872909 · FCC MPE AM 2024 · gab. a conferir (TEC sem gabarito confiável)
 
 # - Análise Bidimensional
     

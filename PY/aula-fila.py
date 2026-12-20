@@ -101,22 +101,50 @@ def data_do_arquivo(stem, hoje):
         return hoje
 
 
-def semelhantes(a, b):
-    return a == b or a in b or b in a or SequenceMatcher(None, a, b).ratio() >= SIM_MIN
+def semelhantes(a, b, sm=None):
+    """`sm`, se vier, é um SequenceMatcher com b já posto (set_seq2): poupa refazer o índice de b."""
+    if a == b or a in b or b in a:
+        return True
+    # Teto barato antes do ratio(): se nem o teto chega a SIM_MIN, o ratio() também não chega.
+    la, lb = len(a), len(b)
+    if not la or not lb or 2.0 * min(la, lb) / (la + lb) < SIM_MIN:
+        return False
+    if sm is None:
+        sm = SequenceMatcher(None, a, b)
+    else:
+        sm.set_seq1(a)
+    return sm.quick_ratio() >= SIM_MIN and sm.ratio() >= SIM_MIN
 
 
 def agrupar(linhas):
-    """Junta as linhas do log em conceitos: mesmo heading e texto parecido. Ordem cronológica."""
+    """Junta as linhas do log em conceitos: mesmo heading e texto parecido. Ordem cronológica.
+    Compara só com os conceitos do mesmo (nota, heading), na mesma ordem de antes. Texto repetido no
+    mesmo heading cai no mesmo conceito da vez anterior (os conceitos de um grupo só crescem no fim
+    e o texto deles não muda, então o resultado é o mesmo da comparação completa)."""
     conceitos = []
+    por_head = {}
+    memo = {}
     for r in linhas:
         tn = norm(r["conceito"])
-        for c in conceitos:
-            if c["nota"] == r["nota"] and c["head"] == r["head"] and semelhantes(c["tn"], tn):
+        chave = (r["nota"], r["head"])
+        c = memo.get((chave, tn))
+        if c is not None:
+            c["hist"].append(r)
+            continue
+        grupo = por_head.setdefault(chave, [])
+        sm = SequenceMatcher(None)
+        sm.set_seq2(tn)
+        for c in grupo:
+            if semelhantes(c["tn"], tn, sm):
                 c["hist"].append(r)
+                memo[(chave, tn)] = c
                 break
         else:
-            conceitos.append({"nota": r["nota"], "head": r["head"], "nota_txt": r["nota_txt"],
-                              "head_txt": r["head_txt"], "texto": r["conceito"], "tn": tn, "hist": [r]})
+            c = {"nota": r["nota"], "head": r["head"], "nota_txt": r["nota_txt"],
+                 "head_txt": r["head_txt"], "texto": r["conceito"], "tn": tn, "hist": [r]}
+            conceitos.append(c)
+            grupo.append(c)
+            memo[(chave, tn)] = c
     return conceitos
 
 

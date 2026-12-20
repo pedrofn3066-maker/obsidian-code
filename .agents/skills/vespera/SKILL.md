@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Paths relativos à raiz do cofre (`nexus/`). Premissa do Pedro: os conceitos mais importantes foram vistos **antes, um a um, na `/aula`**. Aqui o objetivo é **fixar e misturar**: rodadas curtas, várias matérias por rodada, sem aula. Ninguém aprende matéria nova na véspera; o que nunca foi coberto não vira questão a frio.
 
-Reaproveita a `/aula` em vez de repetir: **estilo da banca, regra do endereço, ângulo e correção** são os do Passo 4 e do Passo 5 de `.agents/skills/aula/SKILL.md` (leia esses dois passos antes da primeira rodada). **Registro** é o `.agents/skills/aula/registro.md`, com uma diferença: o `Lote` das rodadas é `V1`, `V2`… (assim "lotes diferentes" do critério de dominado continua valendo).
+Reaproveita a `/aula` em vez de repetir: **estilo da banca, regra do endereço, ângulo e correção** são os do Passo 4 e do Passo 5 de `.agents/skills/aula/SKILL.md` (antes da primeira rodada, leia o resumo deles em `.agents/skills/_shared/questao-nucleo.md`; não abra a `/aula`). **Registro** é o `.agents/skills/aula/registro.md`, com uma diferença: o `Lote` das rodadas é `V1`, `V2`… (assim "lotes diferentes" do critério de dominado continua valendo).
 
 ## Passo 0 — situar
 

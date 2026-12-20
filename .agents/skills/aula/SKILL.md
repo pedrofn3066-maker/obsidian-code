@@ -99,11 +99,13 @@ Sem Palácio da Memória, a menos que ele peça (isso é do `/tutor`).
 
 ## Passo 4 — lote de questões no chat
 
+> Resumo destes Passos 4 e 5 para as outras skills: `_shared/questao-nucleo.md`. Mudou regra aqui, mude lá no mesmo dia.
+
 **3 questões** por padrão, **no chat, numeradas, sem gabarito**; a resposta dele é a próxima mensagem. Nada de Artifact nem arquivo.
 
 **O que entra.** Siga o alvo: pelo menos **2 dos 3 itens** são de conceito **reincidente**, quando há. Reincidente que volta usa **outro ângulo** (definição, caso prático, exceção, comparação, sequência) e outra redação; o erro dele vira o distrator mais tentador, e a direção LITERAL × TROCADO decide se o item é cópia fiel ou detalhe trocado. Cada lote cobre pontos diferentes dos anteriores. Alvo esgotado: conceitos, números e prazos, listas e sujeitos, exceções, comparações, sequência. Pelo menos **1 item por lote** sobre algo que a nota omitiu ou resumiu, quando houver. A partir do intermediário, pelo menos 1 item usa ponto de caderno, quando o território tem.
 
-**Banco de questões.** Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist). Estilo de referência: `_shared/banca-alvo.md` e `Questoes/Provas/FGV*.md`; prova FCC (`Questoes/Provas/FCC*.md`) é fonte de conteúdo, reescrita em estilo FGV; passe os dois checklists antes de enviar. Índice: `python3 PY/banco-questoes.py --buscar --heading "<heading>" --banca FCC --fiscal`. Item **gerado** (inédito ou combinado): rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>` e siga a seção 10 de `_shared/busca-questoes.md`; cite na ficha o que veio de caderno, prova, nota e externa.
+**Banco de questões.** Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist). Estilo de referência: `_shared/banca-alvo.md` e `Questoes/Provas/FGV*.md`; prova FCC (`Questoes/Provas/FCC*.md`) é fonte de conteúdo, reescrita em estilo FGV; passe os dois checklists antes de enviar. Índice: `python3 PY/banco-questoes.py --buscar --heading "<heading>" --banca FGV --fiscal` (depois `--banca FCC`, reescrita em estilo FGV). Item **gerado** (inédito ou combinado): rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>` e siga a seção 10 de `_shared/busca-questoes.md`; cite na ficha o que veio de caderno, prova, nota e externa.
 
 **Níveis.** Fonte única; `/revisao`, `/slot`, `/vespera` e `/caderno` apontam para cá.
 

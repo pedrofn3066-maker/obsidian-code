@@ -338,6 +338,19 @@ def publico(q):
 
 
 # ---------------------------------------------------------------- filtros
+_QC = None
+
+
+def com_lastro(q, a):
+    """Desde 20/12/2026, como no simulado-banco e no bloco-banco: questão que a nota não cita fica fora."""
+    global _QC
+    if getattr(a, "incluir_sem_lastro", False):
+        return True
+    if _QC is None:
+        _QC = _importar("questao-compacta.py", "questao_compacta")
+    return bool(q["nota"]) and _QC.tem_lastro(q["nota"], q["onde"])
+
+
 def filtrar(banco, a):
     out = []
     for q in banco:
@@ -505,7 +518,7 @@ def bateria(banco, n, materias, a):
         if a.so_gabarito and q["gabarito"] == "sem":
             continue
         ok, rep = elegivel(q)
-        if not ok:
+        if not ok or not com_lastro(q, a):
             continue
         q["_reprise"] = rep
         q["_cat"] = categoria(q, None)
@@ -569,7 +582,7 @@ def imprimir_bateria(escolha, n, quota, faltas_materia):
     print(f"Variedade — comandos: {sorted({q['comando'] for q in escolha})} · "
           f"faixas de ano: {sorted({faixa_ano(q['ano']) for q in escolha if q['ano']})} · "
           f"matérias: {len({q['materia'] for q in escolha})}")
-    print("Regra para as skills: confira o checklist FCC (seção 8) e releia o lastro na nota antes de enviar.")
+    print("Regra para as skills: confira o checklist da seção 8 e o de _shared/banca-alvo.md (estilo FGV) e releia o lastro na nota antes de enviar.")
 
 
 # ---------------------------------------------------------------- resumo
@@ -615,6 +628,8 @@ def main():
     ap.add_argument("--materias")
     ap.add_argument("--so-gabarito", action="store_true", help="só gabarito oficial ou confiável (/simulado)")
     ap.add_argument("--incluir-fora", action="store_true")
+    ap.add_argument("--incluir-sem-lastro", action="store_true",
+                    help="mantém na busca e na bateria as questões que a nota não cita (questao-compacta.tem_lastro)")
     ap.add_argument("--semente", default="0")
     a = ap.parse_args()
     banco = construir()
@@ -628,7 +643,7 @@ def main():
     if a.resumo:
         resumo(banco)
     if a.buscar:
-        achadas = filtrar(banco, a)
+        achadas = [q for q in filtrar(banco, a) if com_lastro(q, a)]
         for q in achadas[:a.limite]:
             print(linha(q) + "\n")
         print(f"{min(len(achadas), a.limite)} de {len(achadas)} que casam.")

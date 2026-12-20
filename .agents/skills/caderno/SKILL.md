@@ -16,7 +16,7 @@ Paths relativos à raiz do cofre (`nexus/`). Um caderno do Guruja é um **bloco*
 
 Vizinhos: a `/aula` ensina e aprofunda um heading (é para lá que vai o que travar); a `/slot` cumpre o Plano do dia; a `/revisao` puxa as filas de todas as matérias. A `/caderno` treina um bloco inteiro, misturado.
 
-Reaproveita, sem repetir aqui: **níveis, estilo da banca-alvo (FGV), regra do endereço e resposta com confiança** são o Passo 4 de `.agents/skills/aula/SKILL.md`; **correção** é o Passo 5 de lá; **registro** é o `.agents/skills/aula/registro.md`, um comando por bateria (`PY/aula-registrar.py`), com `Lote` = `CD1`, `CD2`… (numerados pelo dia), `origem` = `/caderno` e o campo `questao`. Antes da primeira bateria, e só uma vez na sessão: `grep -n '^## Passo' .agents/skills/aula/SKILL.md` e leia com `offset`/`limit` só os Passos 4 e 5, mais o `registro.md`.
+Reaproveita, sem repetir aqui: **níveis, estilo da banca-alvo (FGV), regra do endereço e resposta com confiança** são o Passo 4 de `.agents/skills/aula/SKILL.md`; **correção** é o Passo 5 de lá; **registro** é o `.agents/skills/aula/registro.md`, um comando por bateria (`PY/aula-registrar.py`), com `Lote` = `CD1`, `CD2`… (numerados pelo dia), `origem` = `/caderno` e o campo `questao`. Antes da primeira bateria, e só uma vez na sessão: leia `.agents/skills/_shared/questao-nucleo.md` (resumo desses dois passos) e o `registro.md`; não abra a `/aula`.
 
 ## Passo 0 — escolher o bloco
 
@@ -46,6 +46,8 @@ Rode `python3 PY/bloco-banco.py "<nota>" "<bloco>"` uma vez na sessão (`--pende
 2. **TEC:** questão não coberta do tópico, nesta ordem: errou, sem resposta, acertou. Vira **questão leve** (layout abaixo).
 3. **Provas antigas:** questão não coberta marcada no tópico, lida no endereço `### Q<n>`, também em questão leve. Prova FCC entra como conteúdo, reescritas em estilo FGV.
 4. **Nota:** sub-heading sem nenhuma questão de banco recebe uma questão lida da nota (iniciante se nunca treinado). É a única fonte sem banco, e serve para o rodízio não pular sub-heading.
+
+Para ler cada questão de banco, use `python3 PY/questao-compacta.py "<arquivo>:<linha>" --nota "<Nota#Heading>"` (enxuta, com gabarito e lastro) em vez de abrir o bloco `### Q<n>` na mão.
 
 Questão de banco já coberta só volta como fila (fonte 1). Nunca invente questão sem linha lida para fechar número: o tópico sem material fica abaixo da cota, e a falta é dita na tabela.
 

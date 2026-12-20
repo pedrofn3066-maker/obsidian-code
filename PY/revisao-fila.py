@@ -48,6 +48,7 @@ def headings_de_revisar(hoje):
     """[(acao, score, nota, heading_txt, linha, razoes, peso, dom)] dos headings que o plano manda revisar/reler."""
     cadernos = pd.ler_cadernos()
     saida, avisos = [], []
+    pd.adiantar_blame(pares_do_rs())  # git blame das notas em paralelo (mesmo resultado, mais rápido)
     for stem in pares_do_rs():
         try:
             unidades = pd.analisar([(stem, None)], cadernos, hoje)
