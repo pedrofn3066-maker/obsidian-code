@@ -45,6 +45,10 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta, com quadro).
 >   * **Assunto:** princípio × etapa do processo (lote P4 da /slot S3).
 >   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta).
+>   * **Assunto:** capacidade de resposta é princípio; monitorar desempenho é diretriz (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta).
+>   * **Assunto:** atender às demandas dos cidadãos = responsividade, não PSO (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta).
 > * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
 >   * **Assunto:** facultativo não sumiu com a CF/88; segurado especial não é todo rural (lote P5 da /slot S6).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
@@ -53,6 +57,12 @@ tags:
 >   * **Assunto:** 4 módulos só para agropecuária; seringueiro sem limite (lote P5 da /slot S6).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
 >   * **Assunto:** 22,5% vale também para a base dos contribuintes individuais (lote P5 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** benefício só para baixa renda = distributividade (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** a dobra das férias também não integra (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** 40% ou 20%, a multa do FGTS nunca integra (lote P6 da /slot S6).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
 
 > [!calendar]- 📅 18/12/2026 (Clique para expandir)

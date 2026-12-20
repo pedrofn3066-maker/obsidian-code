@@ -31,6 +31,20 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P1 - Administração e Governança Pública#Gestão de riscos e controles internos]] — P1 - Administração e Governança Pública.md:2468 (Referencial TCU; FGV CAGE-RS 2025, Q73)
 
+> [!question]- 19/12/2026 · P1 - Administração e Governança Pública · capacidade de resposta é princípio; monitorar desempenho é diretriz (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> Decreto 9.203/2017: ==princípios== (capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, transparência) × ==diretrizes== (ex.: monitorar o desempenho).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração e Governança Pública#Princípios da boa governança]] — P1 - Administração e Governança Pública.md, Princípios da boa governança e Decreto 9.203/2017, diretrizes (linha 928); FGV CAGE-RS 2025, Q76
+
+> [!question]- 19/12/2026 · P1 - Administração e Governança Pública · atender às demandas dos cidadãos = responsividade, não PSO (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> Accountability: ==responsividade== = atender às demandas e escolhas dos cidadãos; ==PSO== é estágio da NGP, não dimensão de accountability.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração e Governança Pública#Accountability, transparência e controle social]] — P1 - Administração e Governança Pública.md, Accountability, transparência e controle social (linha 2490); FGV CAGE-RS 2025, Q75
+
 ### 17/12
 
 > [!question]- 17/12/2026 · P1 - Administração e Governança Pública · Judiciário é núcleo estratégico; energia é produção para o mercado (análise enxuta do lote P5 da /slot S5)

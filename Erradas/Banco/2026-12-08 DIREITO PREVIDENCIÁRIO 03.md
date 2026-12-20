@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
 volta_em: 2026-12-09
-erros_heading: 1
+erros_heading: 2
 ---
 # cobertura = riscos, atendimento = pessoas; seletividade = escolha, distributividade = entrega
 

@@ -71,3 +71,30 @@ O | (B) a receita bruta da empresa, conforme o grau de risco preponderante. |
 O | (C) a remuneração dos contribuintes individuais, apenas. |
 O | (E) o lucro líquido, ajustado pelo FAP. |
 I | Você marcou B; gabarito D. O GILRAT é contribuição sobre a folha: incide apenas sobre a remuneração de empregados e trabalhadores avulsos, com alíquota de 1%, 2% ou 3% pelo grau de risco. O grau de risco escolhe a alíquota, não a base. A receita bruta é base de substituição (CPRB, produtor rural), não do GILRAT; e contribuinte individual fica fora. Fonte: P2 - Direito Previdenciário.md, Contribuição patronal (Lei 8.212, art. 22, II); FGV AFRFB 2023, Q24. [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
+
+T | 19/12 21:43 · benefício só para baixa renda = distributividade |
+MCQ | Restringir o salário-família e o auxílio-reclusão aos segurados de baixa renda concretiza, principalmente, |
+A | (C) a distributividade na prestação dos benefícios. |
+O | (A) a universalidade do atendimento. |
+O | (B) a uniformidade dos benefícios. |
+O | (D) a irredutibilidade do valor dos benefícios. |
+O | (E) a equivalência entre populações urbanas e rurais. |
+I | Você marcou B; gabarito C. Causa: chute. Distributividade é entregar as prestações priorizando quem mais necessita, com foco em redistribuição de renda: salário-família e auxílio-reclusão restritos à baixa renda são o exemplo clássico. Uniformidade é o mesmo plano de riscos cobertos para urbanos e rurais, nada a ver com renda. Fonte: P2 - Direito Previdenciário.md, Princípios (I a III), inciso III. [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (I a III): universalidade, uniformidade/equivalência e seletividade/distributividade (CF, art. 194, parágrafo único, I a III)]] |
+
+T | 19/12 21:43 · 40% ou 20%, a multa do FGTS nunca integra |
+MCQ | Na dispensa sem justa causa, o empregador paga a multa de 40% sobre o FGTS (20% na culpa recíproca reconhecida pela Justiça do Trabalho). Essa multa |
+A | (D) não integra o salário de contribuição, por ser indenização. |
+O | (A) integra o salário de contribuição, por ser paga em dinheiro. |
+O | (B) integra apenas na culpa recíproca. |
+O | (C) integra se superar o teto do RGPS. |
+O | (E) integra pela metade, na proporção da culpa. |
+I | Você marcou B; gabarito D. Causa: chute. A multa do FGTS é a indenização do ADCT, art. 10, I, listada no item 1 da alínea "e" do § 9º: não integra o salário de contribuição. Os 20% da culpa recíproca são só o mesmo instituto com valor menor; a natureza indenizatória não muda. Fonte: P2 - Direito Previdenciário.md, Parcelas que não integram (I), alínea "e", item 1 (Lei 8.036/1990, art. 18, §§ 1º e 2º). [[P2 - Direito Previdenciário#Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")]] |
+
+T | 19/12 21:43 · a dobra das férias também não integra |
+MCQ | Na rescisão, o empregado recebe férias vencidas com o terço e também a dobra pelas férias concedidas fora do período concessivo. Quanto ao salário de contribuição, |
+A | (B) as férias vencidas, o terço e a dobra não integram. |
+O | (A) as férias vencidas integram, e a dobra não. |
+O | (C) só o terço integra. |
+O | (D) a dobra integra, por ter natureza de penalidade salarial. |
+O | (E) tudo integra, por ser pago na rescisão. |
+I | Você marcou D; gabarito B. Causa: chute. A alínea "d" do § 9º tira do salário de contribuição as férias indenizadas e o respectivo terço, inclusive a dobra do art. 137 da CLT. Férias vencidas ou proporcionais pagas na rescisão não remuneram trabalho: indenizam o descanso que não foi gozado. A dobra segue a mesma lógica, e a lei a cita expressamente. Fonte: P2 - Direito Previdenciário.md, Parcelas que não integram (I), alínea "d" (Lei 8.212, art. 28, § 9º, d). [[P2 - Direito Previdenciário#Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")]] |

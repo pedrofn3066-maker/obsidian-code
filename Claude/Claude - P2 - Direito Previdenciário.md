@@ -38,6 +38,27 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário.md, Contribuição patronal (Lei 8.212, art. 22, § 1º, conferido no Planalto em 14/12/2026)
 
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · benefício só para baixa renda = distributividade (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> ==Seletividade== = escolha dos riscos protegidos (escassez); ==distributividade== = entrega a quem mais precisa (salário-família e auxílio-reclusão só para baixa renda).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (I a III): universalidade, uniformidade/equivalência e seletividade/distributividade (CF, art. 194, parágrafo único, I a III)]] — P2 - Direito Previdenciário.md, Princípios (I a III), inciso III
+
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · a dobra das férias também não integra (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> Art. 28, § 9º, d: ==férias indenizadas + 1/3 + dobra do art. 137 da CLT== não integram o salário de contribuição.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")]] — P2 - Direito Previdenciário.md, Parcelas que não integram (I), alínea "d" (Lei 8.212, art. 28, § 9º, d)
+
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · 40% ou 20%, a multa do FGTS nunca integra (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> Multa do FGTS (==40%==, ou ==20%== na culpa recíproca) é indenização (ADCT, art. 10, I) e ==não integra== o salário de contribuição.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")]] — P2 - Direito Previdenciário.md, Parcelas que não integram (I), alínea "e", item 1 (Lei 8.036/1990, art. 18, §§ 1º e 2º)
+
 ### 18/12
 
 > [!question]- 18/12/2026 · P2 - Direito Previdenciário · advocacia paga a CPP fora do DAS; não há retenção de 11% (análise enxuta do lote P2 da /slot S5)

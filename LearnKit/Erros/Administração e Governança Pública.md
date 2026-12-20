@@ -61,3 +61,25 @@ O | (B) inovação. |
 O | (D) efetividade. |
 O | (E) customização. |
 I | Você marcou E; gabarito C. Eficiência é fazer bem com o que se tem: usar os recursos da melhor forma, com foco interno, nos meios e nos custos. As palavras do enunciado (custo-benefício, eliminar desperdício) são a assinatura dela. Customização é adaptar o serviço ao usuário, e efetividade é o impacto na realidade. Fonte: P1 - Administração e Governança Pública.md, NGP (tabela dos três conceitos; PDF Modelos, p. 34). [[P1 - Administração e Governança Pública#Nova Gestão Pública: eficiência, eficácia, efetividade e os três estágios]] |
+
+T | 19/12 21:43 · capacidade de resposta é princípio; monitorar desempenho é diretriz |
+MCQ | Avalie se são princípios da governança pública:
+I. Capacidade de resposta.
+II. Integridade.
+III. Confiabilidade.
+IV. Monitoramento do desempenho. São princípios: |
+A | (B) I, II e III, apenas. |
+O | (A) I e II, apenas. |
+O | (C) II e III, apenas. |
+O | (D) II, III e IV, apenas. |
+O | (E) I, II e IV, apenas. |
+I | Você marcou C; gabarito B. Causa: chute. O Decreto 9.203/2017, art. 3º, lista seis princípios: capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência. Logo I, II e III são princípios. Monitorar o desempenho está entre as diretrizes (art. 4º, III), não entre os princípios. Você tirou justamente a capacidade de resposta, que é o primeiro da lista. Fonte: P1 - Administração e Governança Pública.md, Princípios da boa governança e Decreto 9.203/2017, diretrizes (linha 928); FGV CAGE-RS 2025, Q76. [[P1 - Administração e Governança Pública#Princípios da boa governança]] |
+
+T | 19/12 21:43 · atender às demandas dos cidadãos = responsividade, não PSO |
+MCQ | A dimensão da accountability em que os governos promovem os interesses dos cidadãos, adotando as políticas escolhidas por eles e atendendo às suas demandas, denomina-se |
+A | (E) responsividade. |
+O | (A) prestação de contas. |
+O | (B) Public Service Orientation. |
+O | (C) responsabilidade. |
+O | (D) interconectividade social. |
+I | Você marcou B; gabarito E. Responsividade é a dimensão da accountability em que o governo responde às demandas dos cidadãos, adotando as políticas que eles escolheram. PSO não é dimensão de accountability: é um estágio da Nova Gestão Pública (que até valoriza accountability, daí a isca). Prestação de contas é informar e justificar; responsabilidade é responder pelos atos. Fonte: P1 - Administração e Governança Pública.md, Accountability, transparência e controle social (linha 2490); FGV CAGE-RS 2025, Q75. [[P1 - Administração e Governança Pública#Accountability, transparência e controle social]] |

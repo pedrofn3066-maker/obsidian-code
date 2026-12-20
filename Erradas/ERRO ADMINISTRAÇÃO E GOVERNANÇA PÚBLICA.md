@@ -28,7 +28,7 @@ tags:
 
 ### 19/12
 
-> [!calendar]- 📅 19/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 19/12/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 19/12 18:52 · Administração e Governança Pública · Treino de eficiência na NGP pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — custo-benefício e sem desperdício = eficiência
 > > Um programa de qualidade no setor público que busca usar os recursos com boa relação custo-benefício, eliminando desperdícios, tem foco em:
 > >
@@ -77,6 +77,51 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Administração e Governança Pública#Gestão de riscos e controles internos]]
 > > > **Fonte:** P1 - Administração e Governança Pública.md:2468 (Referencial TCU; FGV CAGE-RS 2025, Q73)
+>
+> > [!question]- 19/12 21:43 · Administração e Governança Pública · Treino de princípios da governança pública (Decreto 9.203/2017) pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — capacidade de resposta é princípio; monitorar desempenho é diretriz
+> > Avalie se são princípios da governança pública: I. Capacidade de resposta. II. Integridade. III. Confiabilidade. IV. Monitoramento do desempenho. São princípios:
+> >
+> > (A) I e II, apenas.
+> > (B) <mark style="background:#affad1">I, II e III, apenas.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">II e III, apenas.</mark>
+> > (D) II, III e IV, apenas.
+> > (E) I, II e IV, apenas.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O Decreto 9.203/2017, art. 3º, lista seis ==princípios==: <span class="g-cond">capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência</span>. Logo I, II e III são princípios. ==Monitorar o desempenho== está entre as <span class="g-comp">diretrizes</span> (art. 4º, III), não entre os princípios. Você tirou justamente a capacidade de resposta, que é o primeiro da lista.
+> >
+> > > [!tip] 💡 Macete
+> > > Princípios = 'CIC MPT': Capacidade de resposta, Integridade, Confiabilidade, Melhoria regulatória, Prestação de contas, Transparência.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração e Governança Pública#Princípios da boa governança]]
+> > > **Fonte:** P1 - Administração e Governança Pública.md, Princípios da boa governança e Decreto 9.203/2017, diretrizes (linha 928); FGV CAGE-RS 2025, Q76
+>
+> > [!question]- 19/12 21:43 · Administração e Governança Pública · Treino de dimensões da accountability pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — atender às demandas dos cidadãos = responsividade, não PSO
+> > A dimensão da accountability em que os governos promovem os interesses dos cidadãos, adotando as políticas escolhidas por eles e atendendo às suas demandas, denomina-se
+> >
+> > (A) prestação de contas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Public Service Orientation.</mark>
+> > (C) responsabilidade.
+> > (D) interconectividade social.
+> > (E) <mark style="background:#affad1">responsividade.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > ==Responsividade== é a dimensão da accountability em que o governo <span class="g-cond">responde às demandas dos cidadãos</span>, adotando as políticas que eles escolheram. ==PSO== não é dimensão de accountability: é um estágio da Nova Gestão Pública (que até valoriza accountability, daí a isca). Prestação de contas é informar e justificar; responsabilidade é responder pelos atos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > PSO aparece porque o estágio 'agrega accountability', mas não é uma dimensão dela.
+> >
+> > > [!tip] 💡 Macete
+> > > Responsividade = responder ao que o cidadão pede.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração e Governança Pública#Accountability, transparência e controle social]]
+> > > **Fonte:** P1 - Administração e Governança Pública.md, Accountability, transparência e controle social (linha 2490); FGV CAGE-RS 2025, Q75
 
 ### 17/12
 

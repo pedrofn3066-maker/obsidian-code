@@ -12,10 +12,12 @@ assuntos:
   - "Reforma de 1967: Decreto-Lei 200/67"
   - "2. REFORMAS NO BRASIL"
   - "PDRAE (1995): diretrizes, dimensões e objetivos"
+  - "Princípios da boa governança"
+  - "Accountability, transparência e controle social"
 slot:
-total: 14
-acertos: 12
-tempo_min: 23
+total: 17
+acertos: 13
+tempo_min: 29
 erro_tipo:
 banca: FGV
 origem: aula
@@ -26,6 +28,8 @@ obs: "Gerado de Questoes/Aula/2026-12-19.md pela /aula. Itens inéditos curtos, 
 ## Erros a revisar
 
 - Nova Gestão Pública: eficiência, eficácia, efetividade e os três estágios — 4/5
-- Gestão de riscos e controles internos — 1/2
+- Gestão de riscos e controles internos — 2/3
+- Princípios da boa governança — 0/1
+- Accountability, transparência e controle social — 0/1
 
 Log completo: [[2026-12-19]] (`Questoes/Aula/`).

@@ -22,7 +22,7 @@ tags:
 
 ### 19/12
 
-> [!calendar]- 📅 19/12/2026 (4 dúvidas · clique para expandir)
+> [!calendar]- 📅 19/12/2026 (7 dúvidas · clique para expandir)
 > > [!question]- 19/12 21:09 · Direito Previdenciário · Treino de segurados obrigatórios do RGPS pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — facultativo não sumiu com a CF/88; segurado especial não é todo rural
 > > Sobre os segurados obrigatórios do RGPS, assinale a afirmativa correta.
 > >
@@ -115,6 +115,78 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
 > > > **Fonte:** P2 - Direito Previdenciário.md, Contribuição patronal (Lei 8.212, art. 22, § 1º, conferido no Planalto em 14/12/2026)
+>
+> > [!question]- 19/12 21:43 · Direito Previdenciário · Treino de seletividade e distributividade pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — benefício só para baixa renda = distributividade
+> > Restringir o salário-família e o auxílio-reclusão aos segurados de baixa renda concretiza, principalmente,
+> >
+> > (A) a universalidade do atendimento.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a uniformidade dos benefícios.</mark>
+> > (C) <mark style="background:#affad1">a distributividade na prestação dos benefícios.</mark>
+> > (D) a irredutibilidade do valor dos benefícios.
+> > (E) a equivalência entre populações urbanas e rurais.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > ==Distributividade== é entregar as prestações <span class="g-cond">priorizando quem mais necessita</span>, com foco em redistribuição de renda: salário-família e auxílio-reclusão restritos à baixa renda são o exemplo clássico. ==Uniformidade== é o mesmo plano de riscos cobertos para urbanos e rurais, nada a ver com renda.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Uniformidade soa como 'regra igual'; mas ela fala de urbano × rural, não de renda.
+> >
+> > > [!tip] 💡 Macete
+> > > Seletividade escolhe O QUÊ proteger; distributividade escolhe PARA QUEM entregar primeiro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (I a III): universalidade, uniformidade/equivalência e seletividade/distributividade (CF, art. 194, parágrafo único, I a III)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md, Princípios (I a III), inciso III
+>
+> > [!question]- 19/12 21:43 · Direito Previdenciário · Treino de férias indenizadas e dobra pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — a dobra das férias também não integra
+> > Na rescisão, o empregado recebe férias vencidas com o terço e também a dobra pelas férias concedidas fora do período concessivo. Quanto ao salário de contribuição,
+> >
+> > (A) as férias vencidas integram, e a dobra não.
+> > (B) <mark style="background:#affad1">as férias vencidas, o terço e a dobra não integram.</mark>
+> > (C) só o terço integra.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a dobra integra, por ter natureza de penalidade salarial.</mark>
+> > (E) tudo integra, por ser pago na rescisão.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A alínea "d" do § 9º tira do salário de contribuição as ==férias indenizadas e o respectivo terço==, <span class="g-cond">inclusive a dobra do art. 137 da CLT</span>. Férias vencidas ou proporcionais pagas na rescisão não remuneram trabalho: indenizam o descanso que não foi gozado. A dobra segue a mesma lógica, e a lei a cita expressamente.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Chamar a dobra de 'penalidade salarial' para parecer remuneração.
+> >
+> > > [!tip] 💡 Macete
+> > > Férias que não foram gozadas = indenização = fora, com terço e dobra.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")]]
+> > > **Fonte:** P2 - Direito Previdenciário.md, Parcelas que não integram (I), alínea "d" (Lei 8.212, art. 28, § 9º, d)
+>
+> > [!question]- 19/12 21:43 · Direito Previdenciário · Treino de multa do FGTS na rescisão pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — 40% ou 20%, a multa do FGTS nunca integra
+> > Na dispensa sem justa causa, o empregador paga a multa de 40% sobre o FGTS (20% na culpa recíproca reconhecida pela Justiça do Trabalho). Essa multa
+> >
+> > (A) integra o salário de contribuição, por ser paga em dinheiro.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">integra apenas na culpa recíproca.</mark>
+> > (C) integra se superar o teto do RGPS.
+> > (D) <mark style="background:#affad1">não integra o salário de contribuição, por ser indenização.</mark>
+> > (E) integra pela metade, na proporção da culpa.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A multa do FGTS é a ==indenização do ADCT, art. 10, I==, listada no item 1 da alínea "e" do § 9º: <span class="g-cond">não integra</span> o salário de contribuição. Os 20% da culpa recíproca são só o mesmo instituto com valor menor; a natureza indenizatória não muda.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que a culpa recíproca muda a natureza da verba; só muda o percentual.
+> >
+> > > [!tip] 💡 Macete
+> > > Multa do FGTS indeniza a dispensa: 40% ou 20%, fora sempre.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")]]
+> > > **Fonte:** P2 - Direito Previdenciário.md, Parcelas que não integram (I), alínea "e", item 1 (Lei 8.036/1990, art. 18, §§ 1º e 2º)
 
 ### 18/12
 
