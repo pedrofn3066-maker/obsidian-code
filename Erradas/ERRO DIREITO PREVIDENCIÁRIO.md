@@ -20,6 +20,102 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 19/12
+
+> [!calendar]- 📅 19/12/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 19/12 21:09 · Direito Previdenciário · Treino de segurados obrigatórios do RGPS pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — facultativo não sumiu com a CF/88; segurado especial não é todo rural
+> > Sobre os segurados obrigatórios do RGPS, assinale a afirmativa correta.
+> >
+> > (A) Todo segurado empregado é trabalhador regido pela CLT.
+> > (B) <mark style="background:#affad1">O segurado especial é segurado obrigatório e não abrange todo trabalhador rural.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O segurado facultativo deixou de existir com a Constituição de 1988.</mark>
+> > (D) O trabalhador avulso existe somente na atividade portuária, com intermediação do OGMO.
+> > (E) Somente trabalhadores subordinados são segurados obrigatórios.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==segurado especial== é <span class="g-cond">segurado obrigatório</span>, mas só o rural que preenche os requisitos (área, regime de economia familiar, sem empregados permanentes); o rural com empregados permanentes ou acima de 4 módulos é contribuinte individual. O ==segurado facultativo== <span class="g-comp">continua existindo</span>: a universalidade abriu a previdência a quem não exerce atividade remunerada, justamente por meio dele.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A universalidade da CF/88 não extinguiu o facultativo: é ele que realiza a universalidade na previdência contributiva.
+> >
+> > > [!tip] 💡 Macete
+> > > Especial = rural qualificado, não todo rural; facultativo = porta da universalidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md, Segurado especial (Lei 8.212, art. 12, VII) e Princípios (universalidade, abertura ao facultativo); FGV ATRFB 2023, Q37
+>
+> > [!question]- 19/12 21:09 · Direito Previdenciário · Treino de GILRAT: base de cálculo pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — base é a folha de empregados e avulsos, não a receita
+> > A contribuição que financia os benefícios por incapacidade decorrentes dos riscos ambientais do trabalho incide sobre
+> >
+> > (A) a remuneração de empregados, avulsos e contribuintes individuais a serviço da empresa.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a receita bruta da empresa, conforme o grau de risco preponderante.</mark>
+> > (C) a remuneração dos contribuintes individuais, apenas.
+> > (D) <mark style="background:#affad1">a remuneração de segurados empregados e trabalhadores avulsos.</mark>
+> > (E) o lucro líquido, ajustado pelo FAP.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O ==GILRAT== é contribuição sobre a ==folha==: incide <span class="g-cond">apenas sobre a remuneração de empregados e trabalhadores avulsos</span>, com alíquota de 1%, 2% ou 3% pelo grau de risco. O grau de risco escolhe a alíquota, não a base. A receita bruta é base de substituição (CPRB, produtor rural), não do GILRAT; e contribuinte individual fica fora.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar a alíquota pelo risco (que existe) com uma base em receita (que não existe).
+> >
+> > > [!tip] 💡 Macete
+> > > GILRAT: base = folha de empregado e avulso; risco = só a alíquota.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md, Contribuição patronal (Lei 8.212, art. 22, II); FGV AFRFB 2023, Q24
+>
+> > [!question]- 19/12 21:09 · Direito Previdenciário · Treino de segurado especial: limite de área pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — 4 módulos só para agropecuária; seringueiro sem limite
+> > João, residente em imóvel rural, trabalha com a família, sem empregados, como seringueiro em área de 10 módulos fiscais, seu principal meio de vida. Maria, vizinha, explora agropecuária em área de 6 módulos fiscais, nas mesmas condições. Quanto ao enquadramento como segurado especial:
+> >
+> > (A) <mark style="background:#affad1">somente João pode ser segurado especial.</mark>
+> > (B) somente Maria pode ser segurada especial.
+> > (C) ambos podem, pois o regime de economia familiar dispensa limite de área.
+> > (D) nenhum pode, pois o limite de 4 módulos fiscais vale para qualquer atividade rural.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">ambos podem, desde que contribuam como facultativos.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O limite de <span class="g-num">4 módulos fiscais</span> vale para a ==atividade agropecuária==; o ==seringueiro ou extrativista vegetal== que faz disso o principal meio de vida é segurado especial <span class="g-exc">sem limite de área</span>. João (10 módulos, seringueiro) é; Maria (6 módulos, agropecuária) não é. Contribuir como facultativo não cria a condição de especial: só serve para benefício acima do mínimo.
+> >
+> > > [!tip] 💡 Macete
+> > > Planta e cria: até 4 módulos. Seringa e extrativismo: sem régua.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md:1402 (Lei 8.212, art. 12, VII, a, 1 e 2)
+>
+> > [!question]- 19/12 21:09 · Direito Previdenciário · Treino de adicional de 2,5% das instituições financeiras pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — 22,5% vale também para a base dos contribuintes individuais
+> > Uma cooperativa de crédito remunera empregados e contribuintes individuais. Sobre a contribuição patronal básica (sem o GILRAT), é correto afirmar que
+> >
+> > (A) é de 20% sobre os empregados, e não há contribuição patronal sobre os contribuintes individuais.
+> > (B) <mark style="background:#affad1">é de 22,5% sobre a remuneração dos empregados e também sobre a dos contribuintes individuais.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">é de 22,5% sobre os empregados e de 20% sobre os contribuintes individuais.</mark>
+> > (D) é de 20% sobre ambos, pois cooperativa não se equipara a instituição financeira.
+> > (E) é de 22,5%, limitada ao teto do salário de contribuição.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O adicional de <span class="g-num">2,5%</span> das instituições financeiras e equiparadas (cooperativas de crédito incluídas) incide <span class="g-cond">sobre as bases dos incisos I e III</span> do art. 22: empregados e avulsos (I) ==e== contribuintes individuais (III). Logo, 22,5% nas duas bases, sem teto. Quem fica restrito a empregados e avulsos é o GILRAT, não o adicional.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Transportar para o adicional de 2,5% a restrição de base do GILRAT.
+> >
+> > > [!tip] 💡 Macete
+> > > Banco paga 22,5% em tudo (I e III); o GILRAT é que fica só no empregado e avulso.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md, Contribuição patronal (Lei 8.212, art. 22, § 1º, conferido no Planalto em 14/12/2026)
+
 ### 18/12
 
 > [!calendar]- 📅 18/12/2026 (2 dúvidas · clique para expandir)

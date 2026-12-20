@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 19/12
+
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · facultativo não sumiu com a CF/88; segurado especial não é todo rural (análise enxuta do lote P5 da /slot S6)
+> **Explicação do Tutor:**
+> Segurado especial é ==obrigatório== e não abrange todo rural; o ==facultativo== existe e é o meio da universalidade na previdência.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]] — P2 - Direito Previdenciário.md, Segurado especial (Lei 8.212, art. 12, VII) e Princípios (universalidade, abertura ao facultativo); FGV ATRFB 2023, Q37
+
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · base é a folha de empregados e avulsos, não a receita (análise enxuta do lote P5 da /slot S6)
+> **Explicação do Tutor:**
+> GILRAT: ==base== = remuneração de empregados e avulsos (sem CI); ==alíquota== 1/2/3% pelo risco da atividade preponderante.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário.md, Contribuição patronal (Lei 8.212, art. 22, II); FGV AFRFB 2023, Q24
+
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · 4 módulos só para agropecuária; seringueiro sem limite (análise enxuta do lote P5 da /slot S6)
+> **Explicação do Tutor:**
+> Segurado especial produtor: ==agropecuária até 4 módulos fiscais==; ==seringueiro/extrativista vegetal sem limite de área==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]] — P2 - Direito Previdenciário.md:1402 (Lei 8.212, art. 12, VII, a, 1 e 2)
+
+> [!question]- 19/12/2026 · P2 - Direito Previdenciário · 22,5% vale também para a base dos contribuintes individuais (análise enxuta do lote P5 da /slot S6)
+> **Explicação do Tutor:**
+> Instituição financeira: ==20% + 2,5% = 22,5%== sobre empregados/avulsos ==e== sobre contribuintes individuais (art. 22, § 1º), sem teto.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário.md, Contribuição patronal (Lei 8.212, art. 22, § 1º, conferido no Planalto em 14/12/2026)
+
 ### 18/12
 
 > [!question]- 18/12/2026 · P2 - Direito Previdenciário · advocacia paga a CPP fora do DAS; não há retenção de 11% (análise enxuta do lote P2 da /slot S5)

@@ -45,6 +45,15 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta, com quadro).
 >   * **Assunto:** princípio × etapa do processo (lote P4 da /slot S3).
 >   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** facultativo não sumiu com a CF/88; segurado especial não é todo rural (lote P5 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** base é a folha de empregados e avulsos, não a receita (lote P5 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** 4 módulos só para agropecuária; seringueiro sem limite (lote P5 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** 22,5% vale também para a base dos contribuintes individuais (lote P5 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
 
 > [!calendar]- 📅 18/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
